@@ -1,5 +1,5 @@
 {
- "ai_calls": 140,
+ "ai_calls": 141,
  "alerts": [],
  "blocked": [
   {
@@ -116,6 +116,11 @@
    "conf": 100,
    "reason": "Military drone strikes on civilian ships in the Black Sea linked to the Russia-Ukraine conflict",
    "title": "Romania Blames Russia After Drones Strike Three Black Sea Ships"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Romania has accused Russia of launching drone strikes from Crimea against civilian vessels"
   }
  ],
  "items": [
@@ -867,6 +872,27 @@
    "story": "ecuador-fishers-attacks",
    "title": "Ecuador’s Fishers Face Attacks and Unanswered Questions",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "iran-tanker-truck-bus-collision",
+   "title": "Iran: 16 killed as tanker truck collides with bus",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "nagaur-tourist-bus-tanker-collision",
+   "title": "Six tourists killed and 28 injured in a horrific bus tanker collision in Nagaur",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "westport-i95-tractor-trailer-crash",
+   "title": "Person Hospitalized Following Crash Involving Tractor Trailer On I 95 In Westport",
+   "us": true
   }
  ],
  "morning_sent": true,

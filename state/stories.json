@@ -13391,7 +13391,7 @@
   "yt": [
    {
     "channel": "The Megaship Files",
-    "hours": 226,
+    "hours": 227,
     "id": "x646Nnhy8C8",
     "published": "2026-12-10T21:46:49+00:00",
     "ratio": 71.1,
@@ -19933,6 +19933,41 @@
   ],
   "title": "News - Inverlussa to name new vessel after beloved deckhand who died in tragic accident",
   "topic": "Vessel named after deckhand",
+  "us": false
+ },
+ "iran-tanker-truck-bus-collision": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-20T09:32:18+00:00",
+  "brk_score": 15,
+  "first_seen": "2026-12-20T09:32:18+00:00",
+  "headlines": [
+   "Iran: 16 killed as tanker truck collides with bus"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-20T09:32:18+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMTNFOURYTlBVM0dzSjFWWnBSd0ZEay11M0JNSXhFb0tJQmdsX1FGM3JPeWJVa2dZZXVibDFtdFNmS3RaaTFEdGlwaWR5ajRzVzl3MnlHTmhyQWZtWDhhcTFyaWNQTmFBakdZLUxCUWNBUlY5dnBRWTJ2TFp1Q3Q5bVhiSVhRdFo2eHBYckxsckU?oc=5",
+   "published": "2026-12-19T22:35:28+00:00",
+   "title": "Iran: 16 killed as tanker truck collides with bus"
+  },
+  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMTNFOURYTlBVM0dzSjFWWnBSd0ZEay11M0JNSXhFb0tJQmdsX1FGM3JPeWJVa2dZZXVibDFtdFNmS3RaaTFEdGlwaWR5ajRzVzl3MnlHTmhyQWZtWDhhcTFyaWNQTmFBakdZLUxCUWNBUlY5dnBRWTJ2TFp1Q3Q5bVhiSVhRdFo2eHBYckxsckU?oc=5",
+  "names": [],
+  "one_line": "A collision between a tanker truck and a bus in Iran resulted in 16 fatalities.",
+  "recent": [
+   {
+    "published": "2026-12-19T22:35:28+00:00",
+    "source": "Yeni Safak English",
+    "trade": false
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "Yeni Safak English"
+  ],
+  "title": "Iran: 16 killed as tanker truck collides with bus",
+  "topic": "Iran tanker bus collision",
   "us": false
  },
  "ireland-celebrates-season-advisors": {
@@ -27775,15 +27810,15 @@
   "eff": 15,
   "first_seen": "2026-12-19T16:08:48+00:00",
   "headlines": [
-   "Rajasthan: 6 dead as mini bus collides with trailer in Nagaur, PM expresses grief",
    "6 Killed, 32 Injured In Bus-Tanker Head-On Collision In Rajasthan",
    "Nagaur Bus Accident: Six Killed, 32 Injured in Tourist Bus-Tanker Collision; PM Modi Expresses Grief",
    "6 killed, 32 injured as tourist bus collides with tanker in Rajasthan; PM Modi mourns loss",
    "Six Killed, 32 Injured As Bus And Tanker Collide Head-On In Rajasthan’s Nagaur",
-   "PM Modi condoles loss of lives due to bus-tanker collision in Nagaur, Rajasthan"
+   "PM Modi condoles loss of lives due to bus-tanker collision in Nagaur, Rajasthan",
+   "Six tourists killed and 28 injured in a horrific bus tanker collision in Nagaur"
   ],
   "hot": null,
-  "last_seen": "2026-12-20T08:34:00+00:00",
+  "last_seen": "2026-12-20T09:32:18+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOclpYcWNZcWtmUUpfYkEweXRfNVVmYUNOVDJONkM0M1hFU3hHZHlJVXBIMUNxNm9UQTFqaExBdFBpQ1dBOWQ2RktpZzU4RWNrSkZFMHJIOWlPbkIzcVo1RF9nZlhNbFFLR0RvWXY0bkpFdU5PcUt0RzRHTjBldGxwUjQ5d1JCcTBveFAtZGQweUxoZmM0LS12bkdCOWNWR3RLZ3J5NGhsZnNpbXZ1eVE?oc=5",
    "published": "2026-12-20T08:23:47+00:00",
@@ -27862,6 +27897,11 @@
     "published": "2026-12-20T08:23:47+00:00",
     "source": "DD India",
     "trade": false
+   },
+   {
+    "published": "2026-12-20T07:46:15+00:00",
+    "source": "Zoom News",
+    "trade": false
    }
   ],
   "score": 15,
@@ -27882,7 +27922,8 @@
    "Udaipur Kiran",
    "Kalinga TV",
    "Odisha Bytes",
-   "DD India"
+   "DD India",
+   "Zoom News"
   ],
   "title": "Six Killed, More Than 20 Injured As Minibusus Carrying Wedding Guests Collides With Trailer In Rajasthan’s Nagaur",
   "topic": "Tourist bus tanker collision",
@@ -30004,12 +30045,12 @@
   "yt": [
    {
     "channel": "The Megaship Files",
-    "hours": 188,
+    "hours": 189,
     "id": "qQsZu7GYLJk",
     "published": "2026-12-12T12:21:12+00:00",
     "ratio": 29.7,
     "title": "Oasis of the Seas Was Longer Than Its Dry Dock. Then the Crane Fell.",
-    "views": 30265
+    "views": 30269
    }
   ]
  },
@@ -31891,12 +31932,12 @@
   "yt": [
    {
     "channel": "Vibe with Mike ⚓️",
-    "hours": 105,
+    "hours": 106,
     "id": "M9Kb24iwgYM",
     "published": "2026-12-15T23:29:31+00:00",
     "ratio": 2.1,
     "title": "⚓ Captain Retires: Largest Great Lakes Ship in Duluth Snow",
-    "views": 132397
+    "views": 132662
    }
   ]
  },
@@ -36583,12 +36624,12 @@
   "yt": [
    {
     "channel": "Historic Travels",
-    "hours": 39,
+    "hours": 40,
     "id": "eAcQJQ-IhaM",
     "published": "2026-12-18T16:54:45+00:00",
     "ratio": 1.6,
     "title": "THEY GOT INSIDE BRITANNIC WRECK (complete series)",
-    "views": 53959
+    "views": 54604
    }
   ]
  },
@@ -43482,12 +43523,12 @@
   "yt": [
    {
     "channel": "Final Berth",
-    "hours": 225,
+    "hours": 226,
     "id": "cTSzYhPTxGI",
     "published": "2026-12-10T22:45:33+00:00",
     "ratio": 5.9,
     "title": "Why the Battleship Missouri Keeps Going Back to a Navy Yard",
-    "views": 110106
+    "views": 110173
    }
   ]
  },
@@ -44826,6 +44867,41 @@
   "topic": "Head-on crash in Town of Westport",
   "us": true
  },
+ "westport-i95-tractor-trailer-crash": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-20T09:32:18+00:00",
+  "brk_score": 10,
+  "first_seen": "2026-12-20T09:32:18+00:00",
+  "headlines": [
+   "Person Hospitalized Following Crash Involving Tractor Trailer On I 95 In Westport"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-20T09:32:18+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPRHl6NXNDdGo3TGJnMDl0bl8tVUxqUW1tY1JmUVBGY2xCWWNpOWVheVVZdXh2WFZfUkhMM1FsXzU0cFhVWlNSNzR6YjBvVU1LNno3N0lHZGJ6ZEZ2OXRnWnNDMFdxSUtQcWNDVzlzbnhkckM2SS1NeFVCT1lic2R4VG01cFE4aEEtUDMyQldSbVBtMG9LYUh0OW9mTnNab0J0ZWZUZHQzbDdTVzJMRlR3Vi1RNWY2N0t5UzRiSS14WUJuWV84WHJ6VFZyQ2VtbWpoWUNlZWJ5Vlh2N1Nz?oc=5",
+   "published": "2026-12-20T09:30:56+00:00",
+   "title": "Person Hospitalized Following Crash Involving Tractor Trailer On I 95 In Westport"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPRHl6NXNDdGo3TGJnMDl0bl8tVUxqUW1tY1JmUVBGY2xCWWNpOWVheVVZdXh2WFZfUkhMM1FsXzU0cFhVWlNSNzR6YjBvVU1LNno3N0lHZGJ6ZEZ2OXRnWnNDMFdxSUtQcWNDVzlzbnhkckM2SS1NeFVCT1lic2R4VG01cFE4aEEtUDMyQldSbVBtMG9LYUh0OW9mTnNab0J0ZWZUZHQzbDdTVzJMRlR3Vi1RNWY2N0t5UzRiSS14WUJuWV84WHJ6VFZyQ2VtbWpoWUNlZWJ5Vlh2N1Nz?oc=5",
+  "names": [],
+  "one_line": "One person was hospitalized following a crash involving a tractor-trailer on I-95 in Westport.",
+  "recent": [
+   {
+    "published": "2026-12-20T09:30:56+00:00",
+    "source": "News12 | New Jersey",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "News12 | New Jersey"
+  ],
+  "title": "Person Hospitalized Following Crash Involving Tractor Trailer On I 95 In Westport",
+  "topic": "I-95 tractor trailer crash",
+  "us": true
+ },
  "westside-seattle-crime-report": {
   "alerted": null,
   "big_sent": false,
@@ -46020,12 +46096,12 @@
   "yt": [
    {
     "channel": "Embrace Today",
-    "hours": 67,
+    "hours": 68,
     "id": "5QwCRAbR-Oc",
     "published": "2026-12-17T13:00:22+00:00",
     "ratio": 1.6,
     "title": "Cruise Casual Goes to Far! Cruise News",
-    "views": 54480
+    "views": 54751
    }
   ]
  },
@@ -46094,16 +46170,16 @@
    },
    {
     "channel": "Unreal Zone",
-    "hours": 234,
+    "hours": 235,
     "id": "JQa3d3qhHW4",
     "published": "2026-12-10T13:59:56+00:00",
     "ratio": 1.9,
     "title": "Idiots in Boats Caught on Camera | Ep. 29 (Best of 2026)",
-    "views": 92738
+    "views": 92798
    },
    {
     "channel": "Unreal Zone",
-    "hours": 90,
+    "hours": 91,
     "id": "en050LEYOZw",
     "published": "2026-12-16T14:00:03+00:00",
     "ratio": 1.4,
@@ -46152,7 +46228,7 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 162,
+    "hours": 163,
     "id": "X9JkkYPwxrc",
     "published": "2026-12-13T13:59:33+00:00",
     "ratio": 3.5,
@@ -46161,12 +46237,12 @@
    },
    {
     "channel": "Unreal Zone",
-    "hours": 42,
+    "hours": 43,
     "id": "iccmuTyekGc",
     "published": "2026-12-18T14:00:14+00:00",
     "ratio": 1.9,
     "title": "Idiots in Boats Caught on Camera | Ep. 34 (Best of 2026)",
-    "views": 91395
+    "views": 91544
    },
    {
     "channel": "Unreal Zone",
@@ -46204,12 +46280,12 @@
   "yt": [
    {
     "channel": "Neu",
-    "hours": 163,
+    "hours": 164,
     "id": "GVPEZs--aRY",
     "published": "2026-12-13T13:07:55+00:00",
     "ratio": 4.7,
     "title": "Maersk Isn't Really a Shipping Company Anymore (Kinda)",
-    "views": 348065
+    "views": 349005
    }
   ]
  },
@@ -46235,12 +46311,12 @@
   "yt": [
    {
     "channel": "Maritime Ledger",
-    "hours": 76,
+    "hours": 77,
     "id": "Xpl3qJgNr1s",
     "published": "2026-12-17T04:00:34+00:00",
     "ratio": 10.3,
     "title": "How Philippines Built a Fishing Powerhouse (without anyone noticing)",
-    "views": 37932
+    "views": 38230
    }
   ]
  },
@@ -46266,12 +46342,12 @@
   "yt": [
    {
     "channel": "Cruise News Today",
-    "hours": 68,
+    "hours": 69,
     "id": "62UmQnIcGLE",
     "published": "2026-12-17T12:29:20+00:00",
     "ratio": 1.6,
     "title": "Royal Caribbean Cracks Down on Cruise Passengers",
-    "views": 71876
+    "views": 71923
    }
   ]
  },
