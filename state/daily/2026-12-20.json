@@ -1,5 +1,5 @@
 {
- "ai_calls": 230,
+ "ai_calls": 235,
  "alerts": [],
  "blocked": [
   {
@@ -206,6 +206,11 @@
    "conf": 100,
    "reason": "Connected to military conflict and a Ukrainian attack on a Russian warship.",
    "title": "DW News. . The Ukrainian attack on a Russian war ship at a Libyan port poses the question, what the vessel was doing there in the first place. So, what is Russia's strategy in Libya? #dwgeopolitics"
+  },
+  {
+   "conf": 90,
+   "reason": "Attacks on commercial oil tankers in Middle Eastern waters connected to regional conflict.",
+   "title": "Two tankers targeted in fresh attacks off Iraq"
   }
  ],
  "items": [
@@ -1384,6 +1389,27 @@
    "story": "old-bethpage-commercial-building-fire",
    "title": "Massive fire burns through roof of commercial cement facility in Old Bethpage",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "iphone-18-design-leaks",
+   "title": "iPhone 18 Series Design Leaks Ahead of Launch",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "exeter-fatal-fire",
+   "title": "87-year-old man dead after Exeter fire",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "seaspan-longest-canadian-naval-vessel",
+   "title": "Seaspan hosts naming ceremony for longest naval vessel built in Canada",
+   "us": false
   }
  ],
  "morning_sent": true,
