@@ -1,5 +1,5 @@
 {
- "ai_calls": 220,
+ "ai_calls": 221,
  "alerts": [],
  "blocked": [
   {
@@ -186,6 +186,26 @@
    "conf": 90,
    "reason": "U.S. military boat strike and counter-narcotics armed operation in the Caribbean",
    "title": "U.S. military says it killed four more people in Caribbean boat strike"
+  },
+  {
+   "conf": 90,
+   "reason": "Military strikes on alleged drug boats are explicitly counted as war-related per instructions.",
+   "title": "US strikes alleged drug-smuggling vessel, three survive"
+  },
+  {
+   "conf": 95,
+   "reason": "Drone strikes on oil tankers in an active regional conflict zone (Iraq/Basra ports).",
+   "title": "Two Oil Tankers Struck By Drone At Iraq’s Basra Ports"
+  },
+  {
+   "conf": 100,
+   "reason": "Directly connected to the ongoing Russia-Ukraine war and Black Sea ship attacks.",
+   "title": "Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea"
+  },
+  {
+   "conf": 100,
+   "reason": "Connected to military conflict and a Ukrainian attack on a Russian warship.",
+   "title": "DW News. . The Ukrainian attack on a Russian war ship at a Libyan port poses the question, what the vessel was doing there in the first place. So, what is Russia's strategy in Libya? #dwgeopolitics"
   }
  ],
  "items": [
@@ -1293,6 +1313,13 @@
    "score": 35,
    "story": "sunset-cliffs-missing-swimmer-search",
    "title": "Swimmer missing after being pulled out to sea at popular SoCal beach destination",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "tonga-cruise-ship-emergency-stop",
+   "title": "Cruise ship makes Sunday emergency stop in Tonga as Tourism Ministry denies tours took place",
    "us": true
   }
  ],
