@@ -1,4 +1,4 @@
-# News board — Sun 20 Dec 20:24 Vilnius
+# News board — Sun 20 Dec 20:53 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -29,16 +29,16 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 25 outlets · first report 44 h ago · [news](https://news.google.com/rss/articles/CBMirgFBVV95cUxQWHBLUGotTU91RkhiSU43Sm51ME1vVTFfMEFmaWlvdENibXVVMW5tcWVhOVg4Znc3RWNPay1tQ1dfV09uX24zUEJ0REdwWWNRS1EtOWNZbkphbGZrQ0dYQmxBWFJYUkxVSm9wMVNEb2xxX2lEWmp1MzBDbF9hRHhoNUlhRndlcmJ2ODYyNWRwdVN0M2dCM3QxTTQ3Z1RvemJqV1UtNkJCMEhSbGJSdnc?oc=5)
 - **49** 🇺🇸 **Landman season 3 cast changes** — Landman Season 3 officially confirms star-studded cast changes with Tommy Norris facing a new rival.
   - Angle: Landman Season 3 Officially Confirms Major Cast Changes · Show: cast photos
-  - 3 outlets · first report 26 h ago · [news](https://collider.com/taylor-sheridan-landman-season-3-cast-change-pay-raises/)
+  - 3 outlets · first report 27 h ago · [news](https://collider.com/taylor-sheridan-landman-season-3-cast-change-pay-raises/)
 - **47** 🇺🇸 **Robert Maschio domestic violence arrest** — 'Scrubs' actor Robert Maschio was arrested on suspicion of domestic violence, while calling the allegations false.
   - Angle: 'Scrubs' Star Robert Maschio Arrested on Suspicion of Domestic Violence · Show: actor headshot and police booking photos · Next: Arraignment hearing
-  - 6 outlets · first report 45 h ago · [news](https://news.google.com/rss/articles/CBMingFBVV95cUxPZ2xrRUZwV1FqanV4OGJsR1RfbkJjemFaQm5UTWdVVzBQRXZBRXVxRE5xY093ZkhqYW54OWRUbklXdUgyV3pfeEdVTnBRUXBHMzRxNU5PM1QxT1pHSUUzQ25sYUJlZ2Y1MkdFUDlPS3ZPWUlBcEFXSzZZN1ZsWkJlVDl4ODJOTHZkSllQVkpYT0x1bUZoeURZSlBPSFNLUQ?oc=5)
+  - 6 outlets · first report 46 h ago · [news](https://news.google.com/rss/articles/CBMingFBVV95cUxPZ2xrRUZwV1FqanV4OGJsR1RfbkJjemFaQm5UTWdVVzBQRXZBRXVxRE5xY093ZkhqYW54OWRUbklXdUgyV3pfeEdVTnBRUXBHMzRxNU5PM1QxT1pHSUUzQ25sYUJlZ2Y1MkdFUDlPS3ZPWUlBcEFXSzZZN1ZsWkJlVDl4ODJOTHZkSllQVkpYT0x1bUZoeURZSlBPSFNLUQ?oc=5)
 - **47** 🇺🇸 **Scrubs actor Robert Maschio arrested on suspicion of domestic violence** — 'Scrubs' actor Robert Maschio was arrested in Los Angeles on suspicion of domestic violence, with the actor denying the allegations.
   - Angle: 'Scrubs' Actor Robert Maschio Arrested on Suspicion of Domestic Violence · Show: actor headshot and police booking photo · Next: arraignment hearing
-  - 4 outlets · first report 45 h ago · [news](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQd2NGOWJtV0N6Z0NkbjljSVBmaWtLYUtZMWl0MEJmQ3ZXRjlPRGEtbjZDMXZPcm5rN0tGUFA3emttZm5qT1poRlA3c0VxU0YzdlROMlRFR2dHTlZ5NHJ4VkwzQlRWbWxvWkFaQ25HTlhpMXpwSU5JRE5iNEY2M05pSFdBYkNzUWs1RjNxUldSbnpVVmlYZWQ2QkFyV2lWZFhvSGotcU9UZzdBZjFkNDNZb2pfWW5EbmNu?oc=5)
+  - 4 outlets · first report 46 h ago · [news](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQd2NGOWJtV0N6Z0NkbjljSVBmaWtLYUtZMWl0MEJmQ3ZXRjlPRGEtbjZDMXZPcm5rN0tGUFA3emttZm5qT1poRlA3c0VxU0YzdlROMlRFR2dHTlZ5NHJ4VkwzQlRWbWxvWkFaQ25HTlhpMXpwSU5JRE5iNEY2M05pSFdBYkNzUWs1RjNxUldSbnpVVmlYZWQ2QkFyV2lWZFhvSGotcU9UZzdBZjFkNDNZb2pfWW5EbmNu?oc=5)
 - **47** 🇺🇸 **Scrubs actor Robert Maschio arrested** — Scrubs actor Robert Maschio was arrested on suspicion of domestic violence.
   - Angle: 'Scrubs' Star Robert Maschio Arrested on Domestic Violence Charges · Show: mugshot and photos · Next: arraignment
-  - 5 outlets · first report 42 h ago · [news](https://news.google.com/rss/articles/CBMingFBVV95cUxPZ2xrRUZwV1FqanV4OGJsR1RfbkJjemFaQm5UTWdVVzBQRXZBRXVxRE5xY093ZkhqYW54OWRUbklXdUgyV3pfeEdVTnBRUXBHMzRxNU5PM1QxT1pHSUUzQ25sYUJlZ2Y1MkdFUDlPS3ZPWUlBcEFXSzZZN1ZsWkJlVDl4ODJOTHZkSllQVkpYT0x1bUZoeURZSlBPSFNLUQ?oc=5)
+  - 5 outlets · first report 43 h ago · [news](https://news.google.com/rss/articles/CBMingFBVV95cUxPZ2xrRUZwV1FqanV4OGJsR1RfbkJjemFaQm5UTWdVVzBQRXZBRXVxRE5xY093ZkhqYW54OWRUbklXdUgyV3pfeEdVTnBRUXBHMzRxNU5PM1QxT1pHSUUzQ25sYUJlZ2Y1MkdFUDlPS3ZPWUlBcEFXSzZZN1ZsWkJlVDl4ODJOTHZkSllQVkpYT0x1bUZoeURZSlBPSFNLUQ?oc=5)
 - **43** 🇺🇸 **Former Mets infielder Mike Phillips dies at 76** — Former New York Mets infielder Mike Phillips has died at age 76 after suffering a heart attack.
   - Angle: Former Mets Infielder Mike Phillips Dies at 76 After Heart Attack · Show: player photos
   - 3 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMilgFBVV95cUxQY1BXanQzYUZBa2NWMTJkZThwQlNxUFU4UFpBZTh4dHhZRDJzTDhDaURHZzl0RS1EY1VZUWZzbnlXWUp2U1pZLXE0NjNuai1UcGx3aFZyNnhPaXNDcE50TlZuOHgxZFduZDBwTVRicElEVmRzeE1IbldTTVYxNlpKUjgyZ2FVU2U3bjhMeUsxUXZwb3hfNHc?oc=5)
