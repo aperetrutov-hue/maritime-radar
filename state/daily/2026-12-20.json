@@ -1,5 +1,5 @@
 {
- "ai_calls": 141,
+ "ai_calls": 160,
  "alerts": [],
  "blocked": [
   {
@@ -121,6 +121,16 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Romania has accused Russia of launching drone strikes from Crimea against civilian vessels"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Black Sea Drone Attack: 2 Indian Seafarers Aboard Panama-Flagged Oil Tanker ORIS SOFI Safe, Embassy Arranges"
+  },
+  {
+   "conf": 100,
+   "reason": "Drone attack on merchant ships leaving a captain missing in an active conflict zone",
+   "title": "Ships carrying 10 Azerbaijanis hit by drones – Captain missing"
   }
  ],
  "items": [
@@ -893,6 +903,13 @@
    "story": "westport-i95-tractor-trailer-crash",
    "title": "Person Hospitalized Following Crash Involving Tractor Trailer On I 95 In Westport",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "turkish-coast-guard-rescues-asylum-seekers-dec-2026",
+   "title": "Turkish Coast Guard rescues 67 asylum seekers",
+   "us": false
   }
  ],
  "morning_sent": true,
