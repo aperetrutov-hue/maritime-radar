@@ -1,5 +1,5 @@
 {
- "ai_calls": 97,
+ "ai_calls": 98,
  "alerts": [],
  "blocked": [
   {
@@ -504,6 +504,27 @@
    "score": 10,
    "story": "sonipat-bus-truck-collision",
    "title": "One killed, several injured in bus-truck collision in Haryana's Sonipat",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "jalpaiguri-dense-fog-road-accident",
+   "title": "Three women killed as SUV rams into truck amid dense fog in Jaipur",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "united-states-coast-guard-news",
+   "title": "261101-G-MR731-1002",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 80,
+   "story": "ponza-hydrofoil-crashes-into-rocks",
+   "title": "The Rigel hydrofoil crashes into the Scoglio Rosso reef and sinks in Ponza",
    "us": false
   }
  ],
