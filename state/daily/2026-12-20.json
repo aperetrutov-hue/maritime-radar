@@ -1,5 +1,5 @@
 {
- "ai_calls": 41,
+ "ai_calls": 46,
  "alerts": [],
  "blocked": [
   {
@@ -16,6 +16,11 @@
    "conf": 90,
    "reason": "Merchant ships with Azerbaijani crews attacked in the Black Sea amidst ongoing regional conflict.",
    "title": "Merchant ships with Azerbaijanis among their crews attacked in the Black Sea"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Three Survivors Rescued After US Military Strike in Pacific"
   }
  ],
  "items": [
@@ -185,6 +190,34 @@
    "score": 45,
    "story": "mauritius-crystal-meth-bust",
    "title": "India-Mauritius joint operation leads to Rs 500 crore drug bust in Indian Ocean; 4 Pak nationals caught",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "lampedusa-migrant-shipwreck-dec-2026",
+   "title": "Italy Lampedusa Migrant Boat Disaster Death Toll Reaches 19",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "lampedusa-migrant-shipwreck-dec-2026",
+   "title": "Death Toll Reaches 19 After Migrant Boat Hits Lampedusa Rocks",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "nagaur-tourist-bus-tanker-collision",
+   "title": "4 Killed, 27 Injured As Tourist Bus Returning From Wedding Collides With Tanker On Nagaur-Jodhpur Highway",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "mauritius-crystal-meth-bust",
+   "title": "Major anti-drug operation in the Indian Ocean, India and Mauritius recover narcotics worth ₹1,050 crore",
    "us": false
   }
  ],
