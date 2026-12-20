@@ -3674,42 +3674,6 @@
   "topic": "aircraft wreckage bodies recovered",
   "us": false
  },
- "bogura-pickup-drum-truck-crash": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-13T06:09:32+00:00",
-  "brk_score": 10,
-  "eff": -46,
-  "first_seen": "2026-12-13T06:09:32+00:00",
-  "headlines": [
-   "2 killed as pickup rams into drum truck in Bogura"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-13T06:09:32+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1EWnFYMEhXVGlFZXBtY3I4THY2Ti1vOS1zZ0kwQ2dOX0QzR2NYVzVHOXI0NmpOSGVwY01oVC02UEJnNTZJNjQxMHpIY2J4eHV5bkM1Nm9mdjR5VmVtSUE?oc=5",
-   "published": "2026-12-13T05:43:02+00:00",
-   "title": "2 killed as pickup rams into drum truck in Bogura"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1EWnFYMEhXVGlFZXBtY3I4THY2Ti1vOS1zZ0kwQ2dOX0QzR2NYVzVHOXI0NmpOSGVwY01oVC02UEJnNTZJNjQxMHpIY2J4eHV5bkM1Nm9mdjR5VmVtSUE?oc=5",
-  "names": [],
-  "one_line": "A pickup truck crashed into a drum truck in Bogura, resulting in two fatalities.",
-  "recent": [
-   {
-    "published": "2026-12-13T05:43:02+00:00",
-    "source": "Jagonews24",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "Jagonews24"
-  ],
-  "title": "2 killed as pickup rams into drum truck in Bogura",
-  "topic": "Pickup and truck crash in Bogura",
-  "us": false
- },
  "boise-greenbelt-tree-injury": {
   "alerted": null,
   "big_sent": false,
@@ -8542,57 +8506,6 @@
   "title": "Coast Guard seizes peas in Noakhali",
   "topic": "Coast Guard seizes peas in Noakhali",
   "us": false
- },
- "coast-guard-smuggling-boat-biscayne": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-12T18:43:19+00:00",
-  "brk_score": 45,
-  "eff": -11,
-  "first_seen": "2026-12-12T18:43:19+00:00",
-  "headlines": [
-   "Coast Guard Stops Smuggling Boat Near Biscayne National Park",
-   "Coast Guard Busts Boat Smuggling 22 Migrants Near Biscayne, Three Men Denied Bond",
-   "Judge in Miami Denies Bail for Cuban Accused of Smuggling 21 Migrants from Bahamas to Biscayne"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-13T06:09:32+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1rcHdZemxwU21CVnNCS2dZQnRGUm5EYVpFbjVzdHJFX2tfTFdtTjdHc0dITTN3TmpOLTRFTXNpMUdDUzJCNFJmRzFxQnJodEkwa3JMU2lCVWk?oc=5",
-   "published": "2026-12-13T06:03:03+00:00",
-   "title": "Judge in Miami Denies Bail for Cuban Accused of Smuggling 21 Migrants from Bahamas to Biscayne"
-  },
-  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMFJ3aHhYX1NaVEdnUlpySWdXNnRWZE00Z0FNWlQ3MUY4ZnRSQjlmdGFLamdobXlmWE41SHhmd0NjTmR0ZGp5T2RubU82MUZTQ1JvV0dLS09yRGJSVTFmSlpoemtmYnlRelpWR0hHd0NvT0lwVmF1Ql9tZWF5bHRKa1lmTUc4QzBEOFdSLXVDQ2wyTzR6eVpXc205M0pJVGNxV2NoVWVTQk41OUtEaG1n?oc=5",
-  "names": [
-   "Ethan Adams"
-  ],
-  "one_line": "The Coast Guard intercepted a smuggling boat near Biscayne National Park.",
-  "recent": [
-   {
-    "published": "2026-12-12T18:19:20+00:00",
-    "source": "Hoodline",
-    "trade": false
-   },
-   {
-    "published": "2026-12-12T18:19:20+00:00",
-    "source": "Hoodline",
-    "trade": false
-   },
-   {
-    "published": "2026-12-13T06:03:03+00:00",
-    "source": "CubaHeadlines",
-    "trade": false
-   }
-  ],
-  "score": 45,
-  "sources": [
-   "Hoodline",
-   "CubaHeadlines"
-  ],
-  "title": "Coast Guard Stops Smuggling Boat Near Biscayne National Park",
-  "topic": "Coast Guard smuggling boat Biscayne",
-  "us": true
  },
  "coast-guard-smuggling-myanmar": {
   "alerted": null,
