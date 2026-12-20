@@ -1845,6 +1845,39 @@
   "topic": "Army autonomous cargo ship",
   "us": true
  },
+ "arsenal-manchester-united-match": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-20T14:35:38+00:00",
+  "headlines": [
+   "Arsenal vs Manchester United LIVE: Premier League match stream, latest team news, lineups, TV, prediction"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-20T14:35:38+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPc21tY2NSZHhaY2tjMTRkQTB6WXVaU0xlQmR3RE13NzNjWWRON0NtUE9YMlptbzNQSjc5a3J2bEdvenVKbGtsU25oaF92ZkVwNWtwZ09DZFZobDNhd3U5T2JRTEoyVmVoLW9aRDJNMzhhQzhLSi11bmpFekFiT184X3g5Slo5UQ?oc=5",
+   "published": "2026-12-20T14:05:10+00:00",
+   "title": "Arsenal vs Manchester United LIVE: Premier League match stream, latest team news, lineups, TV, prediction"
+  },
+  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPc21tY2NSZHhaY2tjMTRkQTB6WXVaU0xlQmR3RE13NzNjWWRON0NtUE9YMlptbzNQSjc5a3J2bEdvenVKbGtsU25oaF92ZkVwNWtwZ09DZFZobDNhd3U5T2JRTEoyVmVoLW9aRDJNMzhhQzhLSi11bmpFekFiT184X3g5Slo5UQ?oc=5",
+  "names": [],
+  "one_line": "A live preview and streaming details for the Premier League match between Arsenal and Manchester United.",
+  "recent": [
+   {
+    "published": "2026-12-20T14:05:10+00:00",
+    "source": "AOL.co.uk",
+    "trade": false
+   }
+  ],
+  "score": 0,
+  "sources": [
+   "AOL.co.uk"
+  ],
+  "title": "Arsenal vs Manchester United LIVE: Premier League match stream, latest team news, lineups, TV, prediction",
+  "topic": "Arsenal vs Manchester United preview",
+  "us": false
+ },
  "asheville-pedestrian-collision": {
   "alerted": null,
   "big_sent": false,
@@ -21074,31 +21107,37 @@
   "alerted": "2026-12-10T10:13:09+00:00",
   "big_sent": true,
   "breaking": true,
-  "brk_at": "2026-12-18T19:20:24+00:00",
+  "brk_at": "2026-12-20T14:35:38+00:00",
   "brk_score": 75,
   "eff": 82,
   "first_seen": "2026-12-06T18:52:30+00:00",
   "headlines": [
-   "Bulgaria’s Transport Ministry: Practical operation to raise and tow the tanker Kairos has begun",
    "Maritime Administration Begins Hydrographic Survey of Area Around Tanker Kairos",
    "Tanker Kairos to be pulled off rocks near Sozopol",
    "Tanker Kairos Breaks Anchor and Runs Aground Near Sozopol Amid Strong Winds and Rough Seas",
    "Vazrazhdane Party Calls for Resignation of Burgas Maritime Administration Chief over Kairos Incident",
-   "BTA :: Bulgarian Navy Secures Access to Grounded Tanker Kairos Ahead of Hull Inspection"
+   "BTA :: Bulgarian Navy Secures Access to Grounded Tanker Kairos Ahead of Hull Inspection",
+   "BTA :: Greenpeace Activists Paint \"No Gas + Oil\" on Kairos Tanker in Burgas Bay"
   ],
   "hot": "kairos-tanker-grounding-sozopol",
-  "last_seen": "2026-12-19T12:34:36+00:00",
+  "last_seen": "2026-12-20T14:35:38+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNM3M2eHY3QlNjVm1VQjNyc2JMWEVENTdHVE5zaHFLWlEyV2UxX2h6NjBiYkVOYnZfdFROTWg5anBRUHh4WDhNVWNIUEpWaDZPcnhCWWFNV3lYX2xPcGlNTXlWRDJRakJpano3cEdiSXNVSGJiS281VC1RVFRQa005blVrOWNqQVhLZS1NTG44eURRazRrbzBrWGxUNUo3cWx4dEZtWHlMZFgzWDhGSlR6cWFCamVWQXZnbC1pQkxrVQ?oc=5",
-   "published": "2026-12-18T23:54:20+00:00",
-   "title": "Vazrazhdane Party Calls for Resignation of Burgas Maritime Administration Chief over Kairos Incident"
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOZTNyRFpMNzJ2QXVqc3VtNkh4NzFBOGpxNDlFYjNTWE1obVg5MjlsdDhOMmhycERFOWN4QnZKY1VxLTNYUmJ5US1yd2tJOUs1dWZjMmJPWktESDhSVVNGRkRNSXNRTUU4Mmc1bzh5VE1MdXYtWDBPQ00zSTRHcEh2eUhOdUZZUjdQcUFWcGp2ZERmbXdMdTRueU9Md1JwR1JNRVpZXzFVc09qSDNqeUFVb0lpYXI0MU40YVJWRmJuWmdLR1dnR0lETENicw?oc=5",
+   "published": "2026-12-20T11:58:24+00:00",
+   "title": "BTA :: Greenpeace Activists Paint \"No Gas + Oil\" on Kairos Tanker in Burgas Bay"
   },
   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcTVaM2FVczgxdUJXVHNYSmQxOTJCRlRnR3dhcHFLYU51NXBnNmVwQUpEVlZ3OERER3NqWm1YZTFOd2RaME9yVXdrWFFidGtnSjRxQ0RzazdZLVlpNjlXeHFvNUl6enNGdk5ZT01NNnEzWlhvNHlsZkFoRG9PNUk5eUxLb2FtcGhWU1ZJNF9JcXBZZmtyN2RqS0YtVF95TWo5M2lpclJwQ1cxdXMweGVZQktZbDNHUQ?oc=5",
   "names": [
    "Kairos"
   ],
   "one_line": "The tanker Kairos broke its anchor and ran aground near Sozopol amid strong winds and rough seas.",
-  "recent": [],
+  "recent": [
+   {
+    "published": "2026-12-20T11:58:24+00:00",
+    "source": "БТА",
+    "trade": false
+   }
+  ],
   "score": 85,
   "sources": [
    "BurgasMedia",
@@ -22053,29 +22092,33 @@
   "first_seen": "2026-12-19T14:21:44+00:00",
   "headlines": [
    "Ferry carrying 66 vehicles crashes into building at Kuala Perlis jetty",
-   "RoRo ferry crashes into Kuala Perlis terminal, causing RM300,000 in damage"
+   "RoRo ferry crashes into Kuala Perlis terminal, causing RM300,000 in damage",
+   "Wantas RoRo ferry hits Kuala Perlis jetty, causing RM300k damage"
   ],
   "hot": null,
-  "last_seen": "2026-12-20T03:01:40+00:00",
+  "last_seen": "2026-12-20T14:35:38+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSkllTTQ1LTJTQ2lETVJydTlSM1pRWHBOaDkyVTZ4dnU3VEJxOEdwTndqLVZmUFBZdXdIRElmN2RmcFcxQUtUT3ktWTUwWkVJcnZ0bzE3eE1iY3ZzZnUxUzE0RDdmclN0QkRXbHlROGQySWxVVlBVQjlNbVpvdEpldFFIUUFwcEt0X3JTalhRc0ZkMEIwbDlTVkVpS3pvajZmeXZMZGZlaDBqOFBUUkY3WENjN2NaOUd6Qm16a29RZw?oc=5",
-   "published": "2026-12-20T02:35:00+00:00",
-   "title": "RoRo ferry crashes into Kuala Perlis terminal, causing RM300,000 in damage"
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNcjE2WGZRZTB2U01tSjIyX2huRXpPOGhrM01XdjlVTnJiYVZVSEVuYmhCV21pRW52dmJjUnZLRkNxQXB5SVk1TVhoOVh4UjdNTDl6MmR3c2FHNXdBVldyZlZwalRMNllsNzJlcElFUElDZlpnOWxqZVZpSFp4UDVOSGJsQkFaaElHWVhkdTl3?oc=5",
+   "published": "2026-12-20T14:00:00+00:00",
+   "title": "Wantas RoRo ferry hits Kuala Perlis jetty, causing RM300k damage"
   },
   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNYlphREExQjJ6SzA3cTF0eUt1TXUyTFk1XzJGZUs3amY5Nm9vc2s2dUhTUFFhNzU3NUVSd0hhZ2w1RWlrVkFnMUpkem43MXQ5Sl9DV0JIRHJfQU1uekJrQ2lWTEhYRkk2eUxkNHJsRDEyakE3TmhKaXBHcklmU3VxX3hmalFOM2w0dXVSRzVjb1NxRWZZLU1BVkp0dWdONl9OVEFvV3FQblpxLUZ0QmlZS2JoRG1mQdIBuwFBVV95cUxPTG9sWFVHZXNYbm93MzRSUjN2NHcyTU1iYnBTVWxwclp6THN4TXhDRmJyS1daU3pkNWFDUy1IWTdrQU93S1ZWaEdpbF9Ec182OUFBY3pCeTRNTXNueGo4aUR2VFR5aEJGNEZNVTR3dDMzRmd3TkYxaHhCWG1ocm1Wc0FGMFlFck9UZzg2WDVGVXRjaXl3VGJ5MzZ1bmhMNHU3eXhpT1FmSWx3Y2s5VzFWYzdkbTNmaHczQUhj?oc=5",
-  "names": [],
+  "names": [
+   "Wantas"
+  ],
   "one_line": "A ferry carrying 66 vehicles crashed into a building at the Kuala Perlis jetty.",
   "recent": [
    {
-    "published": "2026-12-20T02:35:00+00:00",
-    "source": "The Star",
+    "published": "2026-12-20T14:00:00+00:00",
+    "source": "Citizens Journal Malaysia",
     "trade": false
    }
   ],
   "score": 65,
   "sources": [
    "NST Online",
-   "The Star"
+   "The Star",
+   "Citizens Journal Malaysia"
   ],
   "title": "Ferry carrying 66 vehicles crashes into building at Kuala Perlis jetty",
   "topic": "Ferry crashes into building",

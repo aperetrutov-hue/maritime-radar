@@ -1,5 +1,5 @@
 {
- "ai_calls": 195,
+ "ai_calls": 200,
  "alerts": [],
  "blocked": [
   {
@@ -171,6 +171,11 @@
    "conf": 75,
    "reason": "Naval drone deployment monitoring Russian corvette in Baltic/Danish waters",
    "title": "A 43-foot carbon-fiber drone boat built with offshore-wind production methods and rated for 1,400 nautical miles and a top speed above 40 knots is going to the Danish navy, in the waters where another Danish drone boat filmed a Russian corvette passing 65"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Pakistani Engineer Among 4 Missing After Red Sea Drone Attack Sinks Ship"
   }
  ],
  "items": [
@@ -1118,6 +1123,27 @@
    "story": "hazleton-camera-club-winners",
    "title": "Hazleton Camera Club names November competition winners",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "kuala-perlis-ferry-building-crash",
+   "title": "Wantas RoRo ferry hits Kuala Perlis jetty, causing RM300k damage",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "arsenal-manchester-united-match",
+   "title": "Arsenal vs Manchester United LIVE: Premier League match stream, latest team news, lineups, TV, prediction",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 40,
+   "story": "kairos-tanker-grounding-sozopol",
+   "title": "BTA :: Greenpeace Activists Paint \"No Gas + Oil\" on Kairos Tanker in Burgas Bay",
+   "us": false
   }
  ],
  "morning_sent": true,
