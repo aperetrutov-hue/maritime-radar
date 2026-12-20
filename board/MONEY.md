@@ -1,4 +1,4 @@
-# News board — Sun 20 Dec 14:58 Vilnius
+# News board — Sun 20 Dec 15:26 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -26,16 +26,16 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 3 outlets · first report 31 h ago · [news](https://news.google.com/rss/articles/CBMisAFBVV95cUxOV3pjOFFPWjlvc3pMY2NvM1Q0WkQ2U3hsWnExQTF3ejBIY3RRNUN3WVc5MGUzZXFPTi05cFRuLWozZFJaYjV4WWVyMmNBRUZJang5SHZzM1ZZdmQwS3p2MTdFUlR2Z0ZlTlFWcjU0QnNQdVNOakxuc3lQVmVzUWlqdW9LRDNnZTkyaDM0Rncwalo2SEYxMG5ibVIyWG1qa2VucHRsN1BZNDBCZkQxQlhsWA?oc=5)
 - **43** 🇺🇸 **Mega Millions ticket Garden Grove** — A Mega Millions prize ticket worth $1 million was sold in Garden Grove, California, while the jackpot rises to $80 million.
   - Angle: California player wins $1 million Mega Millions prize in Garden Grove · Show: lotto store photos
-  - 3 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMirAFBVV95cUxPR1JNelU4dTZrMWtfZ0RDdktnS3BFWTBaTlgzLXp6ZmxRdEREQUMtNUtHQ1FNdDdQVDJQYm1Yb1lGZXc2TlJQeFBUR1hJVVU5cVUxQWNOUHl4bWRLM0NHWnFYS1pnRHg1eU9wY0RKWmlUNEh1WjJ6ekdMemFXNFZNZ1J1djU0Mk91SnNMZmhHZnJHNFVrYlM3WmRONUVvN0xWZzhBNl9tTlRjZmtB?oc=5)
+  - 3 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMirAFBVV95cUxPR1JNelU4dTZrMWtfZ0RDdktnS3BFWTBaTlgzLXp6ZmxRdEREQUMtNUtHQ1FNdDdQVDJQYm1Yb1lGZXc2TlJQeFBUR1hJVVU5cVUxQWNOUHl4bWRLM0NHWnFYS1pnRHg1eU9wY0RKWmlUNEh1WjJ6ekdMemFXNFZNZ1J1djU0Mk91SnNMZmhHZnJHNFVrYlM3WmRONUVvN0xWZzhBNl9tTlRjZmtB?oc=5)
 - **43** 🇺🇸 **Optimum and restaurant bankruptcy filings** — Optimum files for Chapter 11 bankruptcy to cut $17.9 billion in debt alongside restaurant closures.
   - Angle: Optimum Files For Chapter 11 Bankruptcy With Plan To Cut $17.9B Debt · Show: company logos
   - 7 outlets · first report 42 h ago · [news](https://news.google.com/rss/articles/CBMilwFBVV95cUxQZHVJYzVEN1h1MHJpQnNZOVdfN3BVc2R1OERyOFVzUk4wR0FZT0VXSXU2RGZEcUg0OUZ2STZjU19naE9TOGNMVDhtR1gwekgwMzFLeFZSRUgzTEtPTlpHVzBkY3ZKRUNpNEdFMFFrM1k0Szcyb0xhWnM4VzlEUDhwZ2FFeTFZdjNna1UxMHd1QzhCblhkTnc4?oc=5)
 - **41** 🇺🇸 **Mega Millions December 18 jackpot** — The Mega Millions $70 million jackpot drawing took place on December 18 with winning numbers announced across multiple states.
   - Angle: Mega Millions $70 Million Jackpot Winning Numbers for December 18 · Show: numbers
-  - 23 outlets · first report 40 h ago · [news](https://news.google.com/rss/articles/CBMixwFBVV95cUxOcGs4TGxZVjR4TFVuWWNWMEJqT2lqbnhPQ0t1V2ZwWVQ1YlRzb3ZodVdPRk5sS1BKNC10YUhFUFctOHZUeHBFODN3dWZnZE5HU2J4TElWRUZmN1UxeTRxMmRHaTA1MjNyZ1Bvb3FERWM1Yk1SRzFXQUlPalFSQnhIN0N1MmMtX3AydzFNcDdHSFcxR2lsLWNxYjl0c1kyS2h5MDEtYnBMdDV3VXJPdk1lUVFMalZlQXZ5bVlzRDlFbWlmNmZFSUdZ?oc=5)
+  - 23 outlets · first report 41 h ago · [news](https://news.google.com/rss/articles/CBMixwFBVV95cUxOcGs4TGxZVjR4TFVuWWNWMEJqT2lqbnhPQ0t1V2ZwWVQ1YlRzb3ZodVdPRk5sS1BKNC10YUhFUFctOHZUeHBFODN3dWZnZE5HU2J4TElWRUZmN1UxeTRxMmRHaTA1MjNyZ1Bvb3FERWM1Yk1SRzFXQUlPalFSQnhIN0N1MmMtX3AydzFNcDdHSFcxR2lsLWNxYjl0c1kyS2h5MDEtYnBMdDV3VXJPdk1lUVFMalZlQXZ5bVlzRDlFbWlmNmZFSUdZ?oc=5)
 - **41** 🇺🇸 **Windsor police gift card scam warning** — Police issued warnings for holiday shoppers to check gift cards for tampering after scammers drained funds following purchase.
   - Angle: Police Issue Urgent Warning Over Tampered Gift Card Scam Draining Shopper Funds · Show: tampered gift card photos
-  - 4 outlets · first report 43 h ago · [news](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQN285VTVTSlJyVXVhRUNQZmlkanQ1U2VENmVDUVRFZ2tya0Y1T204UGszOFd2VE5PQzJvVXcxYWRmeFMwbjdKQXdYTjQ3aUo1MlE3V3pLcFdJTUM2XzhlTkZodDRYMmxZd05BYmljTEpiYzhENkdqSkJEOG9IbjUzb1h5ZFZkVFcyRGhyX3BfTVR2VlE5UU1iTVNpNThMaVF2eFk3NkFMQjl5SGM?oc=5)
+  - 4 outlets · first report 44 h ago · [news](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQN285VTVTSlJyVXVhRUNQZmlkanQ1U2VENmVDUVRFZ2tya0Y1T204UGszOFd2VE5PQzJvVXcxYWRmeFMwbjdKQXdYTjQ3aUo1MlE3V3pLcFdJTUM2XzhlTkZodDRYMmxZd05BYmljTEpiYzhENkdqSkJEOG9IbjUzb1h5ZFZkVFcyRGhyX3BfTVR2VlE5UU1iTVNpNThMaVF2eFk3NkFMQjl5SGM?oc=5)
 - **41** 🇺🇸 **Windsor police gift card tampering scam warning** — Police issued warnings for holiday shoppers to check gift cards for tampering after a scam drained funds post-purchase.
   - Angle: Police Issue Urgent Holiday Warning Over Gift Card Scam Draining Funds After Purchase · Show: tampered gift card photos
-  - 4 outlets · first report 43 h ago · [news](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQN285VTVTSlJyVXVhRUNQZmlkanQ1U2VENmVDUVRFZ2tya0Y1T204UGszOFd2VE5PQzJvVXcxYWRmeFMwbjdKQXdYTjQ3aUo1MlE3V3pLcFdJTUM2XzhlTkZodDRYMmxZd05BYmljTEpiYzhENkdqSkJEOG9IbjUzb1h5ZFZkVFcyRGhyX3BfTVR2VlE5UU1iTVNpNThMaVF2eFk3NkFMQjl5SGM?oc=5)
+  - 4 outlets · first report 44 h ago · [news](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQN285VTVTSlJyVXVhRUNQZmlkanQ1U2VENmVDUVRFZ2tya0Y1T204UGszOFd2VE5PQzJvVXcxYWRmeFMwbjdKQXdYTjQ3aUo1MlE3V3pLcFdJTUM2XzhlTkZodDRYMmxZd05BYmljTEpiYzhENkdqSkJEOG9IbjUzb1h5ZFZkVFcyRGhyX3BfTVR2VlE5UU1iTVNpNThMaVF2eFk3NkFMQjl5SGM?oc=5)

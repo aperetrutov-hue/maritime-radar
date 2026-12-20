@@ -41,7 +41,7 @@
   "next": "Underwater exploration documentary release",
   "next_date": "2027-01-20",
   "niche": "SCIENCE",
-  "one_line": "An 1880 shipwreck has been discovered intact in Lake Superior with underwater photos released.",
+  "one_line": "The 1880 shipwreck of the Tom Boy was discovered intact in Lake Superior after more than a century.",
   "topic": "1880 Lake Superior shipwreck found intact",
   "waves": []
  },
@@ -1087,7 +1087,7 @@
  "australia-runway-near-collision-delivery-van": {
   "added": "2026-12-19T11:55:32+00:00",
   "first": "2026-12-18T10:32:13+00:00",
-  "last_check": "2026-12-19T11:55:32+00:00",
+  "last_check": "2026-12-20T13:26:57+00:00",
   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQYThiYUNjdjVjcndmUTdKbG9WeFRlcnRsMl9hNFppRXlqZ2hjRFhLN3ZhQm9kVURDU3FmWjlhV1I1ZkdhWWFYdEVyZDg1a2ZCc0l6dlJoYmZqbGZlam51cFp4VWUwcHpQODN1X2VxRXppNmNyLVVWaWVRaXNvOGtQN3VkVTRiYXROdXNZQQ?oc=5",
   "next": "official safety report",
   "next_date": "2027-01-19",
@@ -1387,19 +1387,30 @@
  "brooklyn-building-collapse-pregnant-survivor-speaks": {
   "added": "2026-12-19T11:55:32+00:00",
   "first": "2026-12-18T12:50:31+00:00",
-  "last_check": "2026-12-19T11:55:32+00:00",
+  "last_check": "2026-12-20T13:26:57+00:00",
   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNY1hWcWZzWTYzdnZlZ19oN0Q5QlBlTmxLZjlvSloxeGt1aUM4THY0ODdVWHRZbFluZ1pyMDVIWVFybGxrSUdwN1NadndiNENwQ3ZRc1UzdEx6OXdKT283THp3dHFKS2d2VnV0RWdOMEZ6cFJHYnNIMWJsZGdJNGtnQ21Wc092aWtBOW1MbkQ0QkdTMHdsaXI0?oc=5",
-  "next": "Investigation findings",
-  "next_date": "2027-01-15",
+  "next": "Official cause of collapse or civil lawsuit filings",
+  "next_date": "2027-02-01",
   "niche": "ENG",
   "one_line": "The pregnant woman who survived the deadly Brooklyn building collapse has spoken out about her harrowing ordeal.",
   "topic": "Pregnant survivor of Brooklyn building collapse speaks",
-  "waves": []
+  "waves": [
+   {
+    "at": "2026-12-20T13:26:57+00:00",
+    "headline": "Pregnant Woman Rescued from Deadly Brooklyn Building Collapse Breaks Down in Tears as She Meets the Heroes Who Saved Her",
+    "kind": "video",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZXlMN3pnM2o3VmwtaHRNTmhPQnhKQVpxZnI4czhTYjlMTzJnRXdteHRoaTdDVWJ6V3lmZU93dkpLRHVOckRLd0RLc3dvM3hsTVBqeXVoeTltSy1pelVULUxTdkpuelp2WXZHUDlKT0tZdHBxT09qTklybXcxVWxnLUNQWWdTYXpsV0l4bmVsRFd6WEVxRFZPSzhPMW0?oc=5",
+    "outlets": 2,
+    "size": 7,
+    "tg": "2026-12-20T13:26:57+00:00",
+    "what": "The pregnant survivor of the Brooklyn building collapse publicly spoke out and met the first responders who rescued her."
+   }
+  ]
  },
  "brooklyn-building-collapse-pregnant-woman-heroes": {
   "added": "2026-12-19T11:55:32+00:00",
   "first": "2026-12-18T13:55:40+00:00",
-  "last_check": "2026-12-19T11:55:32+00:00",
+  "last_check": "2026-12-20T13:26:57+00:00",
   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZXlMN3pnM2o3VmwtaHRNTmhPQnhKQVpxZnI4czhTYjlMTzJnRXdteHRoaTdDVWJ6V3lmZU93dkpLRHVOckRLd0RLc3dvM3hsTVBqeXVoeTltSy1pelVULUxTdkpuelp2WXZHUDlKT0tZdHBxT09qTklybXcxVWxnLUNQWWdTYXpsV0l4bmVsRFd6WEVxRFZPSzhPMW0?oc=5",
   "next": "City safety investigation",
   "next_date": "2027-01-15",
@@ -3002,6 +3013,16 @@
     "what": "Three Vandalur zoo staff members, including the additional director, have been officially transferred following the tiger escape incident."
    }
   ]
+ },
+ "faa-nationwide-ground-stop-router-outage": {
+  "added": "2026-12-20T13:26:57+00:00",
+  "first": "2026-12-19T15:23:33+00:00",
+  "last_check": "2026-12-20T13:26:57+00:00",
+  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSGtmU3BzdllUMng4SXBOQzk1TWdnOFRTLUZQNkJManhIb1RQNXFNRWh3b3JNZnlhcVhydlNUa1VCWDc2Z01Lem5vOVZ3eFhKRUt0ZmdjLV9rbTFjRUNjLVJOSTBycmlGbVRZMjRodUhWWVpfaEt1Ny1jUWQybW5kd0U4MVZEYUdZa3dhT0d0NlfSAZYBQVVfeXFMTzhqZl81M2hodnN2dl8xYjFWay01bXNZRnF1aWdTejdKZUxGZ2lWa3pNWldIdlAwMC1YVjhZSUFHaTNHdnozUmZ0YkI0OHZJOFNmRVYtU1BneldYTHZTclZ4d0NZR1ZSdlhMbnJrY3VFd0pGUXNBdEw2T05relZIbFRDbkJ3UGYyNDhwTS1naEt3WDBTR1h3?oc=5",
+  "niche": "TECH",
+  "one_line": "A single router failure across 17 air traffic centers triggered a nationwide FAA ground stop before air travel fully resumed.",
+  "topic": "FAA nationwide ground stop router outage",
+  "waves": []
  },
  "fatal-florida-jet-crash-new-details": {
   "added": "2026-12-19T11:26:09+00:00",
@@ -4901,10 +4922,10 @@
  "i-64-afton-mountain-rockslide-virginia": {
   "added": "2026-12-19T11:55:32+00:00",
   "first": "2026-12-18T18:53:00+00:00",
-  "last_check": "2026-12-19T11:55:32+00:00",
+  "last_check": "2026-12-20T13:26:57+00:00",
   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOekZHZV9ZeWtxSWl4TjFoNEMwNks1TFpwbVRFTXdwY0ZURERjNXZKMjBiRU5HQnllYzZ6REpoSWJ6TW5SWV9KSE9JN3hucTZmZS1pZUlaTUhtb0NDdlhoQVhXclJialdFMHEwazl3SHV1OHZyQlRnWjRkdFZ2LVNkclpMbUpHbDB2eWtXcFJyS1Q3OEpDVDZMMm5GVHdTT3ZabDREaFRZRmVZM1k1Nll5VUp6NWhDX0dqSklz?oc=5",
-  "next": "I-64 reopening timeline update",
-  "next_date": "2026-12-23",
+  "next": "Full highway reopening and ongoing slope stabilization updates",
+  "next_date": "2026-12-21",
   "niche": "ROAD",
   "one_line": "Virginia Governor Abigail Spanberger and state leaders outlined a phased cleanup approach as the massive rockslide kept I-64 at Afton Mountain shut down.",
   "topic": "I-64 Afton Mountain rockslide Virginia",
@@ -4917,6 +4938,16 @@
     "outlets": 7,
     "size": 7,
     "what": "VDOT announced a phased cleanup plan estimating repairs at $5 million, with eastbound lanes reopening soon and westbound closure lasting weeks."
+   },
+   {
+    "at": "2026-12-20T13:26:57+00:00",
+    "dup": "R4 same event, same news under another label",
+    "headline": "Eastbound I-64 to open Monday after large rockslide caused state of emergency",
+    "kind": "other",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSlpjb1ktWlNPMzRaZUEzeFBSaDRxZGRjdndYUm5RT01IYjFnbGd4Yk5oNlZVVlAzcngxZzYxVmtnakY2LUhFNzJNOExYcTIxSHQ4dlcxd29WUUtqbGRWZVZQSW9mOEZKc1huWHc5S2RrUnhpd0pIMnd0amNadEYtZS03eEvSAYoBQVVfeXFMT2pFeWZFRDUtdHhiQ0JBRUVDYWFGRzVIMDVRbjhhV25VU214MGVNVHdXZ0lJQ3pYSjNIWTNVMkR0RXVXVnhCWXQ1WU1zMkpjMS1tNWZ6WWdRZEN2REsxcnBfellTN3lpLVBVZW1uWE0xMWdoR1pqQnpPSkVLdUxUcWhzbWh1dkg1a2p3?oc=5",
+    "outlets": 5,
+    "size": 8,
+    "what": "State officials announced a phased cleanup plan and confirmed that eastbound I-64 at Afton Mountain will reopen on Monday following the massive rockslide."
    }
   ]
  },
@@ -4972,6 +5003,18 @@
     "what": "A state of emergency was declared in Virginia following the massive rockslide that shut down Interstate 64 on Afton Mountain."
    }
   ]
+ },
+ "i80-lambs-canyon-semis-fire-oil-spill": {
+  "added": "2026-12-20T13:26:57+00:00",
+  "first": "2026-12-19T19:04:27+00:00",
+  "last_check": "2026-12-20T13:26:57+00:00",
+  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPd3hhX1FyQXgyaHV6ZnRHaDQ5OUoyelZDZkFBX0NIZmg1MC1tNDNGRlpKRTVJNW1MRXBJbjFIMmJURDZaQzl5a1Q5Q1k2X3lTd3Y5VXQxOWpNOENwc1F1Q1JLRTh4bXlqTjc5b3B6SGxqMlEyc0M4a2pZTEdiZVBuaUV2bFotRUIxT2V0TXNUMk9VcVQ5Yjk5RjZLWmpnTmtR?oc=5",
+  "next": "highway reopening",
+  "next_date": "2026-12-21",
+  "niche": "ROAD",
+  "one_line": "Semi-trucks catch fire and spill oil on Interstate 80 near Lambs Canyon, snarling traffic.",
+  "topic": "I-80 Lambs Canyon semis fire oil spill",
+  "waves": []
  },
  "india-coal-mine-explosion": {
   "added": "2026-12-14T10:00:56+00:00",
@@ -6004,10 +6047,10 @@
  "learjet-60-crash-cockpit-storm-warnings-ignored": {
   "added": "2026-12-19T11:26:09+00:00",
   "first": "2026-12-18T15:09:50+00:00",
-  "last_check": "2026-12-19T11:55:32+00:00",
+  "last_check": "2026-12-20T13:26:57+00:00",
   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQk9WZnYtRENpTEFXQ3N3SkZoT3JYYllSeHhjWU9lZ1dCTGp4SVk2MVl3Y1JDeDlIOTR6RzJRMlZOeS1LUS1Oa2hZVUVFWGJMOVF0VnRqbFBrMktxZUx3cFBPU3Zabk9ObWQwZGlITkZXUXhFd29vcVhYeW54RC13d0tOQThOdDVJWlJ0enFmdTVxSFAyT2U3MFVHWTFwZXdLemFKMDNNREl2Q3h2aFVWZkZaVk94RE5CVm5tbXk4b2FXOUI4RkE?oc=5",
-  "next": "NTSB final report",
-  "next_date": "2027-12-19",
+  "next": "Public hearing or final probable cause determination",
+  "next_date": "2027-08-10",
   "niche": "FLIGHT",
   "one_line": "A preliminary NTSB report details the final moments inside the cockpit of a fatal Learjet 60 crash, indicating pilots ignored storm warnings.",
   "topic": "Preliminary NTSB report on fatal Learjet 60 crash",
@@ -6020,6 +6063,16 @@
     "outlets": 4,
     "size": 6,
     "what": "The preliminary NTSB report was released detailing the final moments and critical details of the fatal Florida Learjet crash."
+   },
+   {
+    "at": "2026-12-20T13:26:57+00:00",
+    "dup": "R2 same event under another name",
+    "headline": "Preliminary NTSB Report Details Final Moments of Fatal Learjet 60 Crash",
+    "kind": "report",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQk9WZnYtRENpTEFXQ3N3SkZoT3JYYllSeHhjWU9lZ1dCTGp4SVk2MVl3Y1JDeDlIOTR6RzJRMlZOeS1LUS1Oa2hZVUVFWGJMOVF0VnRqbFBrMktxZUx3cFBPU3Zabk9ObWQwZGlITkZXUXhFd29vcVhYeW54RC13d0tOQThOdDVJWlJ0enFmdTVxSFAyT2U3MFVHWTFwZXdLemFKMDNNREl2Q3h2aFVWZkZaVk94RE5CVm5tbXk4b2FXOUI4RkE?oc=5",
+    "outlets": 1,
+    "size": 7,
+    "what": "The preliminary NTSB report for the fatal Learjet 60 crash revealed that cockpit voice recorder data indicates pilots ignored severe storm warnings."
    }
   ]
  },
@@ -6159,14 +6212,24 @@
  "learjet-crash-damaged-blackbox-recovered": {
   "added": "2026-12-19T11:26:09+00:00",
   "first": "2026-12-18T19:08:00+00:00",
-  "last_check": "2026-12-19T11:26:09+00:00",
+  "last_check": "2026-12-20T13:26:57+00:00",
   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPRFZ4WnpBVV9ONmM4b1E3ZUVMSnNBVDFWVUJ5dGVPNGRnT2M5NzhSVGZPRWRxSjVxMy0wb3I3RWN5YVhGRG1YX3cyelNOQXNkckl6UHV2b29KN09aNTU3R1ZGQzlpTjhpRENkbUtIOWdvOVJuUm8wYzJnaGhDSm85NTdzaGNOUkpoaHo1d3h6Y19uR1lWQzZVUnNOS3FLenY1TzVwMG9OUldhWWEzeV83MWY5VndOZVNVRHhlbUFBNFFuZUlHdzNnVW84OGozdGlDTVI2bHRmX2F1U25FSzFPNGlqMXNLdUl6aDZ1Vw?oc=5",
-  "next": "Blackbox data readout",
-  "next_date": "2027-01-05",
+  "next": "Full NTSB final accident report",
+  "next_date": "2027-06-20",
   "niche": "FLIGHT",
   "one_line": "Investigators confirmed that one blackbox was damaged and one was removed from the wreckage of the fatal Learjet crash.",
   "topic": "Learjet blackbox recovery and investigation",
-  "waves": []
+  "waves": [
+   {
+    "at": "2026-12-20T13:26:57+00:00",
+    "headline": "New Info From NTSB Preliminary Investigation On Learjet Crash-1 Blackbox Damaged, 1 Removed",
+    "kind": "report",
+    "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPRFZ4WnpBVV9ONmM4b1E3ZUVMSnNBVDFWVUJ5dGVPNGRnT2M5NzhSVGZPRWRxSjVxMy0wb3I3RWN5YVhGRG1YX3cyelNOQXNkckl6UHV2b29KN09aNTU3R1ZGQzlpTjhpRENkbUtIOWdvOVJuUm8wYzJnaGhDSm85NTdzaGNOUkpoaHo1d3h6Y19uR1lWQzZVUnNOS3FLenY1TzVwMG9OUldhWWEzeV83MWY5VndOZVNVRHhlbUFBNFFuZUlHdzNnVW84OGozdGlDTVI2bHRmX2F1U25FSzFPNGlqMXNLdUl6aDZ1Vw?oc=5",
+    "outlets": 1,
+    "size": 5,
+    "what": "The NTSB released its preliminary investigation report confirming that one blackbox was damaged and one was removed from the Learjet crash wreckage."
+   }
+  ]
  },
  "learjet-crash-final-moments-cockpit-ntsb": {
   "added": "2026-12-19T14:50:41+00:00",
@@ -7564,7 +7627,7 @@
  "mississippi-family-plane-crash-ntsb": {
   "added": "2026-12-19T11:26:09+00:00",
   "first": "2026-12-18T11:30:00+00:00",
-  "last_check": "2026-12-19T11:26:09+00:00",
+  "last_check": "2026-12-20T13:26:57+00:00",
   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVXpNZ3J1R2lMemV2M1B4amhLRUlyS3NmeEpCWUhCSl90ZXI3Mm5iaW9jejcxNGt2ZWpRbGV1LV9FZ0txYTRBVXFfUkxUX19EbzhLV3VBYVNLY2xXTnFWQUgyQ1hjdHplVkltYjhHUkRwdXhDRFRwQTRfQ1Vsa19PR0wyRGo?oc=5",
   "next": "NTSB preliminary report",
   "next_date": "2027-01-19",
@@ -7867,8 +7930,8 @@
   "next": "Police identification and charges against the driver",
   "next_date": "2026-12-23",
   "niche": "ROAD",
-  "one_line": "A car slammed into a Missouri home and the driver attempted to flip it back over.",
-  "topic": "Car slams into Missouri home",
+  "one_line": "A car slams into a Missouri home and the driver attempts to flip it back over.",
+  "topic": "Missouri car slams into home",
   "waves": [
    {
     "at": "2026-12-20T12:58:14+00:00",
@@ -8173,10 +8236,10 @@
  "ntsb-report-helicopter-crash-mcminnville-horn-island": {
   "added": "2026-12-19T11:26:09+00:00",
   "first": "2026-12-18T20:11:27+00:00",
-  "last_check": "2026-12-19T11:26:09+00:00",
+  "last_check": "2026-12-20T13:26:57+00:00",
   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPTFpNTzE3dW0yb1NMMjB4NS1aS0RVb2c0czhFczRlZ1A2VlBfSHdQbE1lYmVBSk9YUXBWUHljQkZjOEwxV0ctZE1xWUxpSUZjcTExdU5feVdXOUpsdlpvU1h2OExlczd1Rk52d3NuRzVLaEJjUWkxdmI0dzllcXB3SVpnd0dMd04yWEtnakVzdTlubnhQdGZUUUVqdVpjVWRKTGw1WXM5YXdzUmw3aHFXUHJMUXY4dGUyaS16OGszRlR2TjRqbnI0dVdjX1VBOXcxeXdwNUFKc0ZLMFM3VjRLNnZ4c0p0dDQ?oc=5",
-  "next": "NTSB final report",
-  "next_date": "2027-12-19",
+  "next": "NTSB docket release with maintenance records and transcripts",
+  "next_date": "2027-04-15",
   "niche": "FLIGHT",
   "one_line": "The NTSB released preliminary findings regarding the deadly plane crash near Horn Island and the helicopter crash near McMinnville.",
   "topic": "NTSB preliminary report on Horn Island plane crash",
@@ -8189,6 +8252,15 @@
     "outlets": 4,
     "size": 6,
     "what": "The NTSB released its preliminary report revealing that the plane entered heavy rain showers before the deadly crash near Horn Island."
+   },
+   {
+    "at": "2026-12-20T13:26:57+00:00",
+    "headline": "Plane entered rain showers before deadly crash near Horn Island, preliminary report says",
+    "kind": "report",
+    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdFU5Rm1udmhPNEhxRVVQSmtKTlphM0k2M2RMUEp1QVNuSVotN3I1bkJQbzVqa0FpSTg0V0V5VXhKc0trWFU0NW56aXpteHI5bUhFWGJJNGQ0aldSNk43ZEFnWE5aRWw3QVNqam8wRXFrN0J1NVBlMHhpbDFXcFhJOF9DdGhQbkJIbDBTZEl5VUFIQkVCVFQ3a0drRTBZbTBtZ3dzX1ZVeDFuQWdWVEk5V1ZsUENmRTBTNlJia0dGdGduQ2NoMzZXVTdaVGR4Q1lkM1RieTRKcw?oc=5",
+    "outlets": 2,
+    "size": 6,
+    "what": "The NTSB released its preliminary report revealing the aircraft entered rain showers prior to the deadly crash near Horn Island."
    }
   ]
  },
@@ -10178,8 +10250,8 @@
   "next": "NTSB preliminary report",
   "next_date": "2027-01-20",
   "niche": "FLIGHT",
-  "one_line": "A small plane bound for Oxnard Airport made an emergency landing on the field of a Ventura elementary school.",
-  "topic": "Small plane emergency landing Ventura school",
+  "one_line": "A small plane bound for Oxnard Airport makes an emergency landing on the field of a Ventura elementary school.",
+  "topic": "Small plane emergency landing Ventura elementary school",
   "waves": []
  },
  "snowy-weekend-mountain-driving-conditions": {
@@ -10852,7 +10924,8 @@
  "tpusa-americafest-2026-live": {
   "added": "2026-12-20T04:10:24+00:00",
   "aka": [
-   "jd-vance-heckled-americafest-2026"
+   "jd-vance-heckled-americafest-2026",
+   "jd-vance-heckled-tpusa-americafest"
   ],
   "first": "2026-12-20T02:10:24+00:00",
   "last_check": "2026-12-20T04:10:24+00:00",

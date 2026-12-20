@@ -2286,15 +2286,6 @@
  {
   "alts": [
    [
-    "24000",
-    "call",
-    "distress",
-    "feet",
-    "killing",
-    "minute",
-    "plunged"
-   ],
-   [
     "mayday",
     "plunge",
     "turbulence"
@@ -2611,6 +2602,18 @@
     "killing",
     "minute",
     "plunged"
+   ],
+   [
+    "60",
+    "cockpit",
+    "data",
+    "ignored",
+    "indicate",
+    "recorder",
+    "severe",
+    "storm",
+    "voice",
+    "warning"
    ]
   ],
   "at": "2026-12-16T20:44:43+00:00",
@@ -4374,5 +4377,32 @@
    "tanker"
   ],
   "what": "Six people were killed and 32 injured in a head-on collision between a bus and a tanker in Nagaur, Rajasthan."
+ },
+ {
+  "alts": [],
+  "at": "2026-12-20T13:26:57+00:00",
+  "id": [
+   "brooklyn",
+   "pregnant"
+  ],
+  "key": "brooklyn-building-collapse-pregnant-survivor-speaks",
+  "kind": "video",
+  "niche": "ENG",
+  "src": "followup",
+  "tid": [
+   "brooklyn",
+   "pregnant"
+  ],
+  "tk": [
+   "building",
+   "collapse",
+   "first",
+   "publicly",
+   "rescued",
+   "responder",
+   "spoke",
+   "survivor"
+  ],
+  "what": "The pregnant survivor of the Brooklyn building collapse publicly spoke out and met the first responders who rescued her."
  }
 ]

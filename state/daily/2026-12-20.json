@@ -1,5 +1,5 @@
 {
- "ai_calls": 185,
+ "ai_calls": 190,
  "alerts": [],
  "blocked": [
   {
@@ -1083,6 +1083,27 @@
    "story": "nfl-football-match-preview",
    "title": "AFC Leopards out to steady sinking ship against Mathare United",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 52,
+   "story": "miami-downed-helicopter-coast-guard",
+   "title": "Coast Guard, partner agencies respond to downed helicopter off Miami",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 38,
+   "story": "studland-beach-shipwreck-excavation",
+   "title": "Shipwreck excavated from Studland beach in race against waves",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "old-bethpage-commercial-building-fire",
+   "title": "Massive fire burns through roof of commercial building in Old Bethpage",
+   "us": true
   }
  ],
  "morning_sent": true,

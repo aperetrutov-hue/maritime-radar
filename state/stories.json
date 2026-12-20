@@ -13495,12 +13495,12 @@
   "yt": [
    {
     "channel": "The Megaship Files",
-    "hours": 230,
+    "hours": 231,
     "id": "x646Nnhy8C8",
     "published": "2026-12-10T21:46:49+00:00",
     "ratio": 71.2,
     "title": "She Left Him to Nap on Their Cruise. He Went Overboard",
-    "views": 72504
+    "views": 72508
    }
   ]
  },
@@ -15693,42 +15693,6 @@
   "title": "18-year-old charged after fatal crash in Grand Pré, N.S.",
   "topic": "Grand Pre fatal crash charges",
   "us": false
- },
- "grandeur-of-the-seas-drydock-2026": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -37,
-  "first_seen": "2026-12-13T13:04:53+00:00",
-  "headlines": [
-   "Royal Caribbean’s Grandeur in Drydock Ahead of Winter Season"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-13T13:04:53+00:00",
-  "latest": {
-   "link": "https://cruiseindustrynews.com/cruise-news/2026/12/royal-caribbeans-grandeur-in-drydock-ahead-of-winter-season/",
-   "published": "2026-12-13T12:39:11+00:00",
-   "title": "Royal Caribbean’s Grandeur in Drydock Ahead of Winter Season"
-  },
-  "link": "https://cruiseindustrynews.com/cruise-news/2026/12/royal-caribbeans-grandeur-in-drydock-ahead-of-winter-season/",
-  "names": [
-   "Grandeur of the Seas"
-  ],
-  "one_line": "The Grandeur of the Seas is undergoing scheduled drydock maintenance at the Grand Bahama Shipyard.",
-  "recent": [
-   {
-    "published": "2026-12-13T12:39:11+00:00",
-    "source": "Cruise Industry News",
-    "trade": true
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "Cruise Industry News"
-  ],
-  "title": "Royal Caribbean’s Grandeur in Drydock Ahead of Winter Season",
-  "topic": "Grandeur of the Seas drydock",
-  "us": true
  },
  "grant-county-tanker-accident-evacuation": {
   "alerted": null,
@@ -25731,6 +25695,41 @@
   "topic": "Suspects detained for homicide",
   "us": false
  },
+ "miami-downed-helicopter-coast-guard": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-20T13:26:57+00:00",
+  "brk_score": 52,
+  "first_seen": "2026-12-20T13:26:57+00:00",
+  "headlines": [
+   "Coast Guard, partner agencies respond to downed helicopter off Miami"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-20T13:26:57+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBET0JWVjZGd1lLaG9ReXZGXzZtU1hmNGZlWDZ0MTVXU29ZeHV6bV8wZW9pQWliLWZ1Y29VUWgtZU9vbExRNHpJLUpxOFNVVW4wallZQjlySmM0N1F2cVEwUDJnX05JRU5RRGpTNWlGOTc1alNydnc?oc=5",
+   "published": "2026-12-20T12:03:11+00:00",
+   "title": "Coast Guard, partner agencies respond to downed helicopter off Miami"
+  },
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBET0JWVjZGd1lLaG9ReXZGXzZtU1hmNGZlWDZ0MTVXU29ZeHV6bV8wZW9pQWliLWZ1Y29VUWgtZU9vbExRNHpJLUpxOFNVVW4wallZQjlySmM0N1F2cVEwUDJnX05JRU5RRGpTNWlGOTc1alNydnc?oc=5",
+  "names": [],
+  "one_line": "The US Coast Guard and partner agencies respond to a downed helicopter off the coast of Miami.",
+  "recent": [
+   {
+    "published": "2026-12-20T12:03:11+00:00",
+    "source": "United States Coast Guard News (.mil)",
+    "trade": false
+   }
+  ],
+  "score": 52,
+  "sources": [
+   "United States Coast Guard News (.mil)"
+  ],
+  "title": "Coast Guard, partner agencies respond to downed helicopter off Miami",
+  "topic": "Coast Guard responds to downed helicopter",
+  "us": true
+ },
  "miami-fedex-plane-runway-slip": {
   "alerted": null,
   "big_sent": false,
@@ -30137,7 +30136,7 @@
   "yt": [
    {
     "channel": "The Megaship Files",
-    "hours": 192,
+    "hours": 193,
     "id": "qQsZu7GYLJk",
     "published": "2026-12-12T12:21:12+00:00",
     "ratio": 29.7,
@@ -30762,6 +30761,41 @@
   "title": "Man charged in Okotoks impaired driving crash that killed 2 women granted $50K bail",
   "topic": "Okotoks impaired driving crash",
   "us": false
+ },
+ "old-bethpage-commercial-building-fire": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-20T13:26:57+00:00",
+  "brk_score": 15,
+  "first_seen": "2026-12-20T13:26:57+00:00",
+  "headlines": [
+   "Massive fire burns through roof of commercial building in Old Bethpage"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-20T13:26:57+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcWRTb0JJU1NzTEIwVFhMNENheWZwYXNzcWI0Qjkya1RVR05ZTHJma1IwZW5rblZVZ3ZvS1FZZHBIUE9YOGx2WG44Yk1HdnEwMmlqWHY5RGw2aDJ3d2tXbms0OEJneWxvWnFlbGxnaVR6X2VLYW45Y0d3ZWZFU3NCSHg1ZmVtNlU?oc=5",
+   "published": "2026-12-20T11:44:27+00:00",
+   "title": "Massive fire burns through roof of commercial building in Old Bethpage"
+  },
+  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcWRTb0JJU1NzTEIwVFhMNENheWZwYXNzcWI0Qjkya1RVR05ZTHJma1IwZW5rblZVZ3ZvS1FZZHBIUE9YOGx2WG44Yk1HdnEwMmlqWHY5RGw2aDJ3d2tXbms0OEJneWxvWnFlbGxnaVR6X2VLYW45Y0d3ZWZFU3NCSHg1ZmVtNlU?oc=5",
+  "names": [],
+  "one_line": "A massive fire burns through the roof of a commercial building in Old Bethpage.",
+  "recent": [
+   {
+    "published": "2026-12-20T11:44:27+00:00",
+    "source": "Newsday",
+    "trade": false
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "Newsday"
+  ],
+  "title": "Massive fire burns through roof of commercial building in Old Bethpage",
+  "topic": "Commercial building fire in Old Bethpage",
+  "us": true
  },
  "old-saybrook-fatal-boat-crash-sentencing": {
   "alerted": null,
@@ -31996,12 +32030,12 @@
   "yt": [
    {
     "channel": "Vibe with Mike ⚓️",
-    "hours": 109,
+    "hours": 110,
     "id": "M9Kb24iwgYM",
     "published": "2026-12-15T23:29:31+00:00",
     "ratio": 2.1,
     "title": "⚓ Captain Retires: Largest Great Lakes Ship in Duluth Snow",
-    "views": 133076
+    "views": 133142
    }
   ]
  },
@@ -36655,12 +36689,12 @@
   "yt": [
    {
     "channel": "Historic Travels",
-    "hours": 43,
+    "hours": 44,
     "id": "eAcQJQ-IhaM",
     "published": "2026-12-18T16:54:45+00:00",
     "ratio": 1.7,
     "title": "THEY GOT INSIDE BRITANNIC WRECK (complete series)",
-    "views": 56905
+    "views": 57709
    }
   ]
  },
@@ -39615,6 +39649,39 @@
   ],
   "title": "Families Speak at Strathmerton Crash Inquest",
   "topic": "Strathmerton crash inquest",
+  "us": false
+ },
+ "studland-beach-shipwreck-excavation": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-20T13:26:57+00:00",
+  "headlines": [
+   "Shipwreck excavated from Studland beach in race against waves"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-20T13:26:57+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOeW5LYjFYeVZSLUpwTF9Da2dtZnQwU3d3bVJ5QmI2aTBqYXZXNU9yMGRCSi01RTBZbVJoNmc2eEx0bHMxaHlvRTN5TTAyb2I4YUNyenUzTDdKV0ZoanpZN1JyZzRsaFFVV2VfRlJmVjZjSFNJMVAwZ1dqQk50aDNCYk5wRkNLQkNCTUZ3b2FaazY?oc=5",
+   "published": "2026-12-20T06:23:28+00:00",
+   "title": "Shipwreck excavated from Studland beach in race against waves"
+  },
+  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOeW5LYjFYeVZSLUpwTF9Da2dtZnQwU3d3bVJ5QmI2aTBqYXZXNU9yMGRCSi01RTBZbVJoNmc2eEx0bHMxaHlvRTN5TTAyb2I4YUNyenUzTDdKV0ZoanpZN1JyZzRsaFFVV2VfRlJmVjZjSFNJMVAwZ1dqQk50aDNCYk5wRkNLQkNCTUZ3b2FaazY?oc=5",
+  "names": [],
+  "one_line": "Archaeologists race against the waves to excavate a historic shipwreck from Studland beach.",
+  "recent": [
+   {
+    "published": "2026-12-20T06:23:28+00:00",
+    "source": "Swanage News",
+    "trade": false
+   }
+  ],
+  "score": 38,
+  "sources": [
+   "Swanage News"
+  ],
+  "title": "Shipwreck excavated from Studland beach in race against waves",
+  "topic": "Studland beach shipwreck excavation",
   "us": false
  },
  "subway-attack-nyc-chef": {
@@ -43582,12 +43649,12 @@
   "yt": [
    {
     "channel": "Final Berth",
-    "hours": 229,
+    "hours": 230,
     "id": "cTSzYhPTxGI",
     "published": "2026-12-10T22:45:33+00:00",
     "ratio": 5.9,
     "title": "Why the Battleship Missouri Keeps Going Back to a Navy Yard",
-    "views": 110196
+    "views": 110298
    }
   ]
  },
@@ -44536,50 +44603,6 @@
   ],
   "title": "Water Rescue Team Air Mobility Exercise",
   "topic": "Water rescue air mobility exercise",
-  "us": true
- },
- "weather-forecast-rain-wind": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -57,
-  "first_seen": "2026-12-12T18:43:19+00:00",
-  "headlines": [
-   "Sunny this afternoon, milder tomorrow before rain and gusty winds arrive Monday",
-   "Greers Ferry Christmas Parade Canceled Due to Weather, Santa Moves Indoors",
-   "Saturday morning weather update (Dec. 12)",
-   "Eric's First Alert: heavy rain overnight, strong winds, another round Sunday night",
-   "STORM WATCH: More clouds with mild temperatures on Sunday before rain and wind impact New Jersey on Monday"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-13T13:04:53+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQWnBtQ0tqVjEyRVJHMjB6YU9RNl9KQUVsMEFWR2tKSWRiSVRoZ3NJeTNHZmZpZzI5VnI1WWVuUkU0U1RRbnNzQnFMbWJaZlAyZVhyMUZlckZ4bG80SHJnYXNRcXpTM3JsWl9lb3NXSnRmb3YxMk1Rd2JNOE11Yjc1M3JFRktzRXdfQTBBT1hlMVVSRUo4QWpRVFlTclE4bWo0S3VyM042NXlCc0NkNFdYdVBISEdFOWtwSFVZa2hIRFBrQVI5SmtUZDR2TmpkUTBVVlJOTU1LbEZEanZ4SnFWRU92MUFMTnlWcDBHenNIWG9jTHM?oc=5",
-   "published": "2026-12-13T03:52:00+00:00",
-   "title": "STORM WATCH: More clouds with mild temperatures on Sunday before rain and wind impact New Jersey on Monday"
-  },
-  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVUdoXy1KNmpQMTU3SjRHTFJVSTd1MGNhSmE2QjFobUpLWUpTSzgyQkZnbVF3SEY3Q2hKSFd5YmwxQ0NtZ3UtTUpRU3MzWFE4a0kybkZyQ0JOcnQ0VEFaT242bndiZFJJRlk0VVlRZExZb010UXFZeEVRZWJ0QVZVT05zYTl6RWlWZFNIY0JxX2ZKMlNB?oc=5",
-  "names": [],
-  "one_line": "A weather update provides the latest forecast for Saturday morning.",
-  "recent": [
-   {
-    "published": "2026-12-13T03:04:04+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   },
-   {
-    "published": "2026-12-13T03:52:00+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 5,
-  "sources": [
-   "NewsBreak: Local News & Alerts",
-   "Arkansas Radio"
-  ],
-  "title": "Saturday morning weather update (Dec. 12)",
-  "topic": "Weather forecast rain and wind",
   "us": true
  },
  "weather-forecast-weekend-temperature": {
@@ -46183,12 +46206,12 @@
   "yt": [
    {
     "channel": "Embrace Today",
-    "hours": 71,
+    "hours": 72,
     "id": "5QwCRAbR-Oc",
     "published": "2026-12-17T13:00:22+00:00",
     "ratio": 1.6,
     "title": "Cruise Casual Goes to Far! Cruise News",
-    "views": 55356
+    "views": 55451
    }
   ]
  },
@@ -46257,7 +46280,7 @@
    },
    {
     "channel": "Unreal Zone",
-    "hours": 238,
+    "hours": 239,
     "id": "JQa3d3qhHW4",
     "published": "2026-12-10T13:59:56+00:00",
     "ratio": 1.9,
@@ -46266,12 +46289,12 @@
    },
    {
     "channel": "Unreal Zone",
-    "hours": 94,
+    "hours": 95,
     "id": "en050LEYOZw",
     "published": "2026-12-16T14:00:03+00:00",
     "ratio": 1.4,
     "title": "Idiots in Boats Caught on Camera | Ep. 33 (Best of 2026)",
-    "views": 67361
+    "views": 67525
    },
    {
     "channel": "Unreal Zone",
@@ -46315,21 +46338,21 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 166,
+    "hours": 167,
     "id": "X9JkkYPwxrc",
     "published": "2026-12-13T13:59:33+00:00",
     "ratio": 3.6,
     "title": "Idiots in Boats Caught on Camera | Ep. 31 (Best of 2026)",
-    "views": 174124
+    "views": 175516
    },
    {
     "channel": "Unreal Zone",
-    "hours": 46,
+    "hours": 47,
     "id": "iccmuTyekGc",
     "published": "2026-12-18T14:00:14+00:00",
     "ratio": 1.9,
     "title": "Idiots in Boats Caught on Camera | Ep. 34 (Best of 2026)",
-    "views": 92572
+    "views": 93031
    },
    {
     "channel": "Unreal Zone",
@@ -46367,12 +46390,12 @@
   "yt": [
    {
     "channel": "Neu",
-    "hours": 167,
+    "hours": 168,
     "id": "GVPEZs--aRY",
     "published": "2026-12-13T13:07:55+00:00",
     "ratio": 4.7,
     "title": "Maersk Isn't Really a Shipping Company Anymore (Kinda)",
-    "views": 352867
+    "views": 354313
    }
   ]
  },
@@ -46398,12 +46421,12 @@
   "yt": [
    {
     "channel": "Maritime Ledger",
-    "hours": 80,
+    "hours": 81,
     "id": "Xpl3qJgNr1s",
     "published": "2026-12-17T04:00:34+00:00",
     "ratio": 10.5,
     "title": "How Philippines Built a Fishing Powerhouse (without anyone noticing)",
-    "views": 38823
+    "views": 38919
    }
   ]
  },
@@ -46429,7 +46452,7 @@
   "yt": [
    {
     "channel": "Cruise News Today",
-    "hours": 72,
+    "hours": 73,
     "id": "62UmQnIcGLE",
     "published": "2026-12-17T12:29:20+00:00",
     "ratio": 1.6,
