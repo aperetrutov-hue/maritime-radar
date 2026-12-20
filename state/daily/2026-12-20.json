@@ -1,5 +1,5 @@
 {
- "ai_calls": 258,
+ "ai_calls": 259,
  "alerts": [],
  "blocked": [
   {
@@ -231,6 +231,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "What We Know About the Drone Attacks on Three Ships Off Romania"
+  },
+  {
+   "conf": 100,
+   "reason": "Oil tankers struck by drones in Iraq, a direct attack in a conflict zone.",
+   "title": "Two oil tankers struck by drone at Iraq’s Basra ports, say sources"
   }
  ],
  "items": [
@@ -1521,6 +1526,34 @@
    "story": "sri-lanka-navy-seizes-indian-boat",
    "title": "Indian dhow with smuggled Kendu leaves seized off Puttalam",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "seaspan-longest-canadian-naval-vessel",
+   "title": "Seaspan Hosts Naming Ceremony for the Longest Naval Vessel Built in Canada",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 68,
+   "story": "nieuw-amsterdam-tender-half-moon-cay",
+   "title": "Rough Water Stops Tender Reaching Nieuw Amsterdam at Half Moon Cay",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 62,
+   "story": "lake-superior-wreck-discovery-19th-century",
+   "title": "The New York Times. . A team of historians and researchers have discovered a cargo ship that sank in Lake Superior nearly 150 years ago. https://nyti.ms/49xf1Ti",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 62,
+   "story": "lake-superior-wreck-discovery-19th-century",
+   "title": "A team of historians and researchers have discovered a cargo ship that sank in Lake Superior nearly 150 years ago. https://nyti.ms/49xf1Ti",
+   "us": true
   }
  ],
  "morning_sent": true,
