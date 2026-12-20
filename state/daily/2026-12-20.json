@@ -1,5 +1,5 @@
 {
- "ai_calls": 68,
+ "ai_calls": 70,
  "alerts": [],
  "blocked": [
   {
@@ -316,6 +316,20 @@
    "story": "nfl-football-match-preview",
    "title": "Bryce Young faces Joe Burrow with more than a Panthers title at stake",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "titanic-movie-anniversary-parade",
+   "title": "Titanic at 29: The second weekend that outdid its opening by 24%",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "indonesia-ferry-capsizes",
+   "title": "Dozens missing after ferry sinks in Indonesia's Lake Toba",
+   "us": false
   }
  ],
  "morning_sent": false,
