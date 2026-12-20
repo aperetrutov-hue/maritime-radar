@@ -1,5 +1,5 @@
 {
- "ai_calls": 256,
+ "ai_calls": 257,
  "alerts": [],
  "blocked": [
   {
@@ -1494,6 +1494,27 @@
    "score": 10,
    "story": "nagaur-tourist-bus-tanker-collision",
    "title": "Nigeria: At least 94 killed, 50 injured in fuel tanker explosion",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "rusty-junkyard-small-block-chevy-blower",
+   "title": "A Rusty Junkyard Small-Block Chevy Got a 6-71 Blower, and He Calls It ‘Pretty Healthy’",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 38,
+   "story": "halima-shipwreck-artemisa-reef-damage",
+   "title": "Underwater images reveal severe damage to reefs in Artemisa following the sinking of the Halima",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "sri-lanka-navy-seizes-indian-boat",
+   "title": "Indian dhow with smuggled Kendu leaves seized off Puttalam",
    "us": false
   }
  ],
