@@ -571,6 +571,29 @@
    }
   ]
  },
+ "asansol-chinakuri-coal-mine-explosion": {
+  "added": "2026-12-20T15:04:51+00:00",
+  "first": "2026-12-18T18:12:00+00:00",
+  "last_check": "2026-12-20T15:04:51+00:00",
+  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOREx0OU9PVXp2cXZsbUtjOU0zbDZwdU1mNUV0S2dyX0FXYUI1XzhEd3ZvWjZQT3BDMlZKTXhUVTEyRVVrWDI2U1VZMTBaV24xOHpERVU0cHBxUXRmRURRSTBjRTU3S2xSSnAxdG9mMmZmU05NQUJXdVJfeFJVRTRKQS0tR1RwUXVtc2k3ZHd3?oc=5",
+  "next": "Completion of rescue operations for the remaining missing miners",
+  "next_date": "2026-12-23",
+  "niche": "ENG",
+  "one_line": "Thirty-five bodies have been recovered as rescue teams race against time eight days after the deadly Asansol coal mine explosion.",
+  "topic": "Asansol coal mine disaster bodies recovered",
+  "waves": [
+   {
+    "at": "2026-12-20T15:04:51+00:00",
+    "dup": "R4 same event, same news under another label",
+    "headline": "Asansol coal mine blast: 50 dead, 35 bodies recovered, eight still missing as rescue enters eighth day",
+    "kind": "arrest",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQaVN0azlIOUwxcXdEbzc5SXp5MUNtNkg0cGdfcHBjUDVIbmQzUThKb1FvdmVhTXhmZTh2aVFwd3RWdnFHZnYtSU9Qcm9KRXFiTm1PRHdVa1g2Mm1kdXE4ZmtmYnZTVDNrZTBLRmZTM3d1bkY4dHRiSWF3RXo0cTh3ZHZpcXRKU2M5UUZXSEZ5SU10d24zX2xWZC1yaDM3UTRnblJhS3FibW5fWGRpTnkya3dhTzUzdGhUV3RCcHhIS0hvSU1XckExNWVGb1VWQQ?oc=5",
+    "outlets": 7,
+    "size": 7,
+    "what": "The death toll rose to 50 dead with 35 bodies recovered, army divers joined the rescue, and a man was arrested for smashing CCTV."
+   }
+  ]
+ },
  "asansol-coal-mine-explosion": {
   "added": "2026-12-16T21:24:43+00:00",
   "aka": [
@@ -1525,12 +1548,12 @@
   "added": "2026-12-19T18:54:18+00:00",
   "first": "2026-12-18T19:36:37+00:00",
   "last_check": "2026-12-19T18:54:18+00:00",
-  "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOVTZwN2l2OHFlb1pvaGE5R1F1ZW1CR19odTRPYVcyOERWMnNjOHJKckFGejJqMUhscmtoN3pNSWJHOHZhVEtmTmRoYm9mQnJzZkZqb3lTTlJyLXNoTkcwQ3E3QnBUbjJNWGM3RHJKMzBPdjdSVTJNNjBJUE5HUDNRSVhKd21oU0I4cVMxR0pROERuXzc2dThEazV5c0NtLS1DXzQ2bDZvd3FKTjNCNTYydnFVSUEwUmdwbXhjQlJkM2JIVXRHb0lMRXRFN19qMzNZd0w0UVJhNmtfZ2JyTkpVbmxLSEo2QQ?oc=5",
-  "next": "repair progress update",
-  "next_date": "2026-12-22",
+  "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPa1E1amtfcDJlOTE4ZnU3clI2TDd3MXlWMExYVkVHQWF5d0N1Rm5pZzFCcUI0NkY0bjY1Q0tBVGlORjdJMnRyVGM4WldiS2hFam01dTduTWxRZE9vM3ZNaDZKQzRXRnlPQU5uV01sNnFRSG92YnVGamRYZ1NhOG41eGpSNjZybHFVT3R5SzJmcjhFcFZ5ZXJ4OFBVMnNBZ00wQXVuVkRBVXN1QnV0RWw1ZGpFZndKNmF1TUZaQUlJTmR4MGFBX3lZS2RHajYtVW9aVER0ekI2UFpLYzM1R3MtVEVfZmNGVWNnWjBVQXVvNnc?oc=5",
+  "next": "repairs update",
+  "next_date": "2026-12-23",
   "niche": "ENG",
-  "one_line": "A massive sinkhole opened in Sunset Park, Brooklyn, forcing the evacuation of 30 people and disrupting local water service.",
-  "topic": "Brooklyn Sunset Park sinkhole evacuation",
+  "one_line": "A massive sinkhole opened in Brooklyn's Sunset Park due to a water main break, forcing dozens of evacuations.",
+  "topic": "Sunset Park Brooklyn massive sinkhole",
   "waves": []
  },
  "brooklyn-sunset-park-sinkhole-water-main": {
@@ -1815,7 +1838,7 @@
   "next": "Police report",
   "next_date": "2026-12-22",
   "niche": "ROAD",
-  "one_line": "A car crashed into a Missouri home while the driver attempted to flip it back over.",
+  "one_line": "A car crashed into a Missouri home and the driver attempted to flip the vehicle back over.",
   "topic": "Car crashes into Missouri home",
   "waves": []
  },
@@ -5630,12 +5653,12 @@
   "added": "2026-12-16T03:08:46+00:00",
   "first": "2026-12-16T00:19:09+00:00",
   "last_check": "2026-12-20T06:36:33+00:00",
-  "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5WRFdhVHVnT0xsX2hFVmxMa0xvNUg5RU9scTJlUk93UjdlNWRjVk5KNGpnRk9KSGZTMzVjeDFrMUhZQmdvQVlmZmZjcTNjVDdKYkNWVzhaSlhJUUU?oc=5",
-  "next": "NTSB final report",
-  "next_date": "2027-11-17",
+  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQT0lKSUZxd2RuX0JmUUJNYVYzY2pCTTI3N1J4aS01ZU5Db2VpQWRQb015bUdUUlFtRi03SlRZM0prU0c0RllkNHB2SzNDZlRWR2xVdzk1V3RPTTJ5aWk4WDVCdmxUeGwxS1FadmFWMEZKSUM4NnFfWEhQZVUzRFBvOEFhN2FXMWhhTkFpa0xBYW1FX3hsNjFhS0pn0gGfAUFVX3lxTE9QY2dqNnNHMnpjWF96YkUyNFhTX2lvTWRET0NVWDR3X3BEZnl4d1dyYVlueG01Q25Yb2VoS1pUeDhNZ3VxTFFLQXJPa21PRlhpRzBsbFFGYmMtXzljVksxMUpfd2FTblRjcUR6SDhVVnBGOFZRZFB6MHNQYWZvcnJNd2g3UTkyUFJ5R2hPMDkzSUJaUFZnamU3Ml9iQTFzbw?oc=5",
+  "next": "investigation update",
+  "next_date": "2027-01-10",
   "niche": "FLIGHT",
-  "one_line": "Two air traffic controllers were fired for leaving early before the fatal LaGuardia crash.",
-  "topic": "LaGuardia air traffic controllers fired",
+  "one_line": "Air traffic controllers were disciplined following investigations into shifts prior to the LaGuardia crash that killed pilots.",
+  "topic": "LaGuardia crash air traffic controllers disciplined",
   "waves": [
    {
     "at": "2026-12-16T13:19:11+00:00",
@@ -8122,6 +8145,18 @@
   "topic": "New Orleans riverboat sinks tanker collision",
   "waves": []
  },
+ "new-orleans-riverboat-tanker-collision": {
+  "added": "2026-12-20T15:04:51+00:00",
+  "first": "2026-12-19T21:50:05+00:00",
+  "last_check": null,
+  "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9yZDU1OC1MSngySTM2VVVnYjhRc3FGVnE4RE5zOFJ1YjJ6MzhhZUpVUTFBaFlGQTR4WVc0OHVXM0w4V3NpT0hwVllQVmQ5cEhlMjhZUUVHVjE1Ym1KbkFCVjl2bVU?oc=5",
+  "next": "Coast Guard investigation report",
+  "next_date": "2027-01-10",
+  "niche": "BOAT",
+  "one_line": "All passengers were rescued in a miraculous operation after a New Orleans riverboat capsized following a tanker collision on the Mississippi River.",
+  "topic": "New Orleans riverboat tanker collision rescue",
+  "waves": []
+ },
  "new-york-power-plant-explosion": {
   "added": "2026-12-18T03:39:51+00:00",
   "first": "2026-12-17T23:58:49+00:00",
@@ -8535,7 +8570,7 @@
  "our-alalunga-v": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-12-10T00:00:00+00:00",
-  "last_check": "2026-12-20T08:43:40+00:00",
+  "last_check": "2026-12-20T15:04:51+00:00",
   "next": "Possible recovery operations or international maritime investigation reports",
   "next_date": "2026-12-24",
   "niche": "BOAT",
@@ -8576,7 +8611,7 @@
  "our-bayesian": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2024-08-19T00:00:00+00:00",
-  "last_check": "2026-12-20T08:43:40+00:00",
+  "last_check": "2026-12-20T15:04:51+00:00",
   "niche": "BOAT",
   "one_line": "superyacht Bayesian sank off Porticello Sicily, 7 dead, MAIB and Italian probe",
   "ours": true,
@@ -8586,7 +8621,7 @@
  "our-california-levee": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-12-01T00:00:00+00:00",
-  "last_check": "2026-12-20T08:43:40+00:00",
+  "last_check": "2026-12-20T15:04:51+00:00",
   "niche": "ENG",
   "one_line": "California levee broke during the record 2026 El Nino storms",
   "ours": true,
@@ -8763,12 +8798,25 @@
  "our-key-bridge-dali": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2024-03-26T00:00:00+00:00",
-  "last_check": "2026-12-20T08:43:40+00:00",
+  "last_check": "2026-12-20T15:04:51+00:00",
+  "next": "Court proceedings and settlement disbursement updates",
+  "next_date": "2027-01-15",
   "niche": "BOAT",
   "one_line": "Dali struck the Francis Scott Key Bridge, new bridge built",
   "ours": true,
   "topic": "Baltimore Key Bridge Dali",
-  "waves": []
+  "waves": [
+   {
+    "at": "2026-12-20T15:04:51+00:00",
+    "headline": "2 foreign companies, supervisor indicted in Baltimore bridge crash as $2.5B settlement reached with state of Maryland - ABC News",
+    "kind": "charges",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPb1U4REd0cjc2ektVTzdzZDE3SjV0NTdUeFhtM0E5aF9pakNwa2N1RkY4d2pWTEhKU2ZmREhicDBtdTdYSEdVZ21hdFQtbDhFTE15TThtMVdBUlAweTVxdnV5RGllVy15QTRyR2ZzaXg2NW00VEpBZkhmdVkwTGNtNmVweDFGMlBVX0U5VHFuSm5mWHVLcWFMb2tMNEJmYm1pMDNtRmNR0gGrAUFVX3lxTE1OUGdnTTk3TmpNQTVHbVpGeHlqS0YyNjI3ci1ScDRCdkNTVFBHTmxCSktNSVhVZDR4V05MVHhlbnQzSkFZQzhkRm9LUFpoSVpfY0JGM0JqSzlyMkdQdlRRSDhldUlsLXhEWk1lMVRkaEtyN0MyZWp1NmFjeUtrZjhqSW5KNDhoN2Vob3liX0Z0SVZCZzVxUTZ5ZGMwa1F0aTg5Y05HMnAyQktDUQ?oc=5",
+    "outlets": 1,
+    "size": 8,
+    "tg": "2026-12-20T15:04:51+00:00",
+    "what": "Two foreign companies and a supervisor were indicted in the Baltimore bridge crash as a $2.5B settlement was reached with the state of Maryland."
+   }
+  ]
  },
  "our-laguardia-ac8646": {
   "added": "2026-12-16T22:22:25+00:00",
@@ -9028,7 +9076,7 @@
  "our-mh370": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2014-03-08T00:00:00+00:00",
-  "last_check": "2026-12-20T08:43:40+00:00",
+  "last_check": "2026-12-20T15:04:51+00:00",
   "niche": "FLIGHT",
   "one_line": "Malaysia Airlines MH370 new seabed search by Ocean Infinity",
   "ours": true,
@@ -9038,7 +9086,7 @@
  "our-new-orleans-riverboat": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-11-20T00:00:00+00:00",
-  "last_check": "2026-12-20T08:43:40+00:00",
+  "last_check": "2026-12-20T15:04:51+00:00",
   "niche": "BOAT",
   "one_line": "riverboat capsized in New Orleans, cofferdam and airbag salvage",
   "ours": true,
@@ -9048,7 +9096,7 @@
  "our-new-orleans-tanker": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-11-16T00:00:00+00:00",
-  "last_check": "2026-12-20T08:43:40+00:00",
+  "last_check": "2026-12-20T15:04:51+00:00",
   "next": "Release of preliminary NTSB accident report",
   "next_date": "2027-01-15",
   "niche": "BOAT",
@@ -9071,7 +9119,7 @@
  "our-siloam-springs-tornado": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-12-01T00:00:00+00:00",
-  "last_check": "2026-12-20T08:43:40+00:00",
+  "last_check": "2026-12-20T15:04:51+00:00",
   "niche": "ENG",
   "one_line": "tornado hit Siloam Springs, Arkansas",
   "ours": true,
@@ -9081,7 +9129,7 @@
  "our-titan-sub": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2023-06-18T00:00:00+00:00",
-  "last_check": "2026-12-20T08:43:40+00:00",
+  "last_check": "2026-12-20T15:04:51+00:00",
   "niche": "BOAT",
   "one_line": "OceanGate Titan submersible implosion, Coast Guard final report",
   "ours": true,
@@ -10261,8 +10309,8 @@
   "next": "NTSB preliminary report",
   "next_date": "2027-01-20",
   "niche": "FLIGHT",
-  "one_line": "A small plane bound for Oxnard Airport makes an emergency landing on the field of a Ventura elementary school.",
-  "topic": "Small plane emergency landing Ventura elementary school",
+  "one_line": "A small aircraft bound for Oxnard Airport made an emergency landing on the field of a Ventura elementary school.",
+  "topic": "Plane emergency landing Ventura elementary school",
   "waves": []
  },
  "snowy-weekend-mountain-driving-conditions": {
@@ -10281,8 +10329,8 @@
   "last_check": "2026-12-20T05:08:48+00:00",
   "link": "https://youtu.be/e4q0C_7u_7A",
   "niche": "WEATHER",
-  "one_line": "A snowy weekend arrives in the mountains, prompting winter driving warnings.",
-  "topic": "Mountain snow weekend driving",
+  "one_line": "A snowy weekend arrives in the mountains creating winter driving conditions.",
+  "topic": "Snowy weekend mountain driving conditions",
   "waves": []
  },
  "southern-california-windstorm": {
@@ -10935,6 +10983,7 @@
  "tpusa-americafest-2026-live": {
   "added": "2026-12-20T04:10:24+00:00",
   "aka": [
+   "jd-vance-heckled-americafest",
    "jd-vance-heckled-americafest-2026",
    "jd-vance-heckled-tpusa-americafest"
   ],
