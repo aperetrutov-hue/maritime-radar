@@ -1,5 +1,5 @@
 {
- "ai_calls": 70,
+ "ai_calls": 71,
  "alerts": [],
  "blocked": [
   {
@@ -330,6 +330,20 @@
    "story": "indonesia-ferry-capsizes",
    "title": "Dozens missing after ferry sinks in Indonesia's Lake Toba",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "capsized-diesel-tanker-cartagena",
+   "title": "Capsized diesel ship to be towed to Spanish port of Cartagena",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "harbor-pilots-busy-port-feature",
+   "title": "Being Harbor Pilots in One of the World’s Busiest Ports",
+   "us": true
   }
  ],
  "morning_sent": false,
