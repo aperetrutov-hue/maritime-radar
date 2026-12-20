@@ -1,5 +1,5 @@
 {
- "ai_calls": 179,
+ "ai_calls": 180,
  "alerts": [],
  "blocked": [
   {
@@ -166,6 +166,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Three people survive strike on drug boat in Pacific, US military says"
+  },
+  {
+   "conf": 75,
+   "reason": "Naval drone deployment monitoring Russian corvette in Baltic/Danish waters",
+   "title": "A 43-foot carbon-fiber drone boat built with offshore-wind production methods and rated for 1,400 nautical miles and a top speed above 40 knots is going to the Danish navy, in the waters where another Danish drone boat filmed a Russian corvette passing 65"
   }
  ],
  "items": [
@@ -1035,6 +1040,34 @@
    "score": 0,
    "story": "yankees-parts-ways-with-slugger",
    "title": "Yankees Officially Part Ways With Titanic 6-foot-6 Slugger",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "jammu-road-accident-death",
+   "title": "Jammu Woman Killed in Batote Road Accident",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "lampedusa-migrant-shipwreck-dec-2026",
+   "title": "Shipwreck Kills 19 Migrants Off Italy's Lampedusa Island",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "matsya-6000-deep-sea-trials",
+   "title": "Matsya 6000: India achieves major milestone in deep-sea exploration with successful 500-metre sea trials",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 5,
+   "story": "burnett-ferry-road-medical-incident",
+   "title": "Patient fell at Burnett Ferry Road needs lift assistance, Rome GA",
    "us": true
   }
  ],
