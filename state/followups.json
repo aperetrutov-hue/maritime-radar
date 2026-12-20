@@ -496,6 +496,9 @@
  },
  "asansol-chinakuri-coal-mine-blast": {
   "added": "2026-12-20T05:08:48+00:00",
+  "aka": [
+   "asansol-chinakuri-coal-mine-blast-50-dead"
+  ],
   "first": "2026-12-19T00:50:17+00:00",
   "last_check": "2026-12-20T05:08:48+00:00",
   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQa2xEX2FtTmtwbUkyTDFPcDZYWnhXTHRGMWJJdDJaTC1Gd2laREVlY29jdXR5NGJ3Q3VaUGlndHh3MDJwZzRkeEZvbENRNVBuQ1F5VU9zQmt3X0tpenVaYmI1bmF3Z3ZVQlJaMldMT3lmZ1dYRlBUQWRJemRYSVU4TTI5MHFiaVE4QXg3S0otdjBJVnhScFAzU2kyc0RZQ01VdlBtQmlSMWgwM2huX1ZMSmhsRQ?oc=5",
@@ -1731,6 +1734,16 @@
   "topic": "Car crashes into Missouri home",
   "waves": []
  },
+ "car-slams-into-missouri-home-driver-flips": {
+  "added": "2026-12-20T08:14:32+00:00",
+  "first": "2026-12-19T19:26:32+00:00",
+  "last_check": null,
+  "link": "https://youtu.be/1S3XJlhBo3A",
+  "niche": "ROAD",
+  "one_line": "A car crashed into a Missouri home, with the driver subsequently attempting to flip the vehicle back over.",
+  "topic": "Car crashes into Missouri home",
+  "waves": []
+ },
  "carlin-tunnel-fire-nevada": {
   "added": "2026-12-14T10:00:56+00:00",
   "first": "2026-12-12T16:36:56+00:00",
@@ -2008,8 +2021,8 @@
   "next": "Media network updates",
   "next_date": "2026-12-22",
   "niche": "TECH",
-  "one_line": "Chinese authorities pulled CNN off the air during a broadcast reporting on Nvidia.",
-  "topic": "China pulls CNN off air Nvidia report",
+  "one_line": "China pulled CNN off the air during a broadcast reporting on Nvidia.",
+  "topic": "China pulls CNN off air over Nvidia report",
   "waves": []
  },
  "china-tied-crypto-web-oklahoma-grid": {
@@ -2111,11 +2124,11 @@
   "first": "2026-12-19T18:05:34+00:00",
   "last_check": "2026-12-20T05:38:16+00:00",
   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPM3FPay1RWmZEcms0RUpPcFFIVW9mMXF5cTE4a0ZVQ0RGR1oxZEYzZnJIdFR2V3lGQXdjQTk0N0lucGFPOEV6Ym1TZThoN1IzbFJUbWc1bzZSTGVOd2RMZjVUMFZ1MExnWkhDM2NzRDloeENhaHVMczktTWxNbWFwclFFcENwVlQxc1NKU0V0QUQ0YVJ6RW5ORE5iZ2dFTVZLa2hXZlpR0gGrAUFVX3lxTFBUWXpFYXNtd1JBNFNPWld4dlR6SGhTYlRFU3d6YndwUHVyNW9aR0doU1RsZ1ROUVlxZ0hnS09SbWhfOV8zS3B5S2hjb2g4Um9ZSS1nS0FFSWE3bXlOdjRiNzdRcWZhd0MtRmxhUWtBb0ktZU9GUFV3MGNySmZ4UURrVHZUVnpfRDBONHhWRG85SE9Gc0tVeXQycVA3TjluU1FuZjRVTml2MTdGYw?oc=5",
-  "next": "Storm travel impact reports",
-  "next_date": "2026-12-23",
+  "next": "Updated National Weather Service advisory",
+  "next_date": "2026-12-21",
   "niche": "WEATHER",
-  "one_line": "A powerful winter storm threatens Christmas travel for millions across the US with heavy snow, severe weather, and flooding.",
-  "topic": "Christmas week winter storm travel threat",
+  "one_line": "A powerful winter storm threatened holiday travel for millions across the US with heavy snow, severe weather, and flooding warnings.",
+  "topic": "Powerful Christmas week storm travel disruption",
   "waves": []
  },
  "cicero-fireworks-explosion-injury": {
@@ -2558,11 +2571,11 @@
   "first": "2026-12-19T18:16:20+00:00",
   "last_check": "2026-12-19T21:20:50+00:00",
   "link": "https://static.klipy.com/ii/4e7bea9f7a3371424e6c16ebc93252fe/eb/39/dliwS51tc9jrQP.gif?hh=156&ww=320&mp4=lY0iEHLSUeHTmkOOncJ7&webm=GJ7daPhhmCHKyP",
-  "next": "Preliminary accident report",
+  "next": "NTSB crash investigation update",
   "next_date": "2027-01-20",
   "niche": "FLIGHT",
-  "one_line": "Dramatic footage captures a severe plane crash and subsequent explosion.",
-  "topic": "Dramatic plane crash explosion",
+  "one_line": "Dramatic footage captured the explosive moment of a plane crash, prompting immediate emergency response and investigation.",
+  "topic": "Dramatic Plane Crash Explosion",
   "waves": []
  },
  "dramatic-plane-crash-explosion-footage": {
@@ -3336,8 +3349,8 @@
   "first": "2026-12-17T20:43:18+00:00",
   "last_check": "2026-12-20T07:45:36+00:00",
   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPV1NJRHAxWW1NUlhPeXZnWVA2U29meWtxbm9fLU9obUFWNnpxMjMzSEdQanFKekJvdjhucFhUclRDZWp1NlBiVlF3bDRWSU9DVTIxYlVRNUstMXlpREZqalp6d2txVXZaR01sMVlmOHU5STh2ZkpZb0Fxbmx4bXpVUFdSV1p1Qy00TllUdmZ0SUhvbDR2emtxRDJRcVpTUzFsa0dtcHpwMmU1RFdUVFFFbDFaSDN3YkRkWmpmTzlma1dxSkpMdmRaa2JB?oc=5",
-  "next": "FAA response regarding recorder regulations",
-  "next_date": "2027-01-10",
+  "next": "NTSB update",
+  "next_date": "2027-01-18",
   "niche": "FLIGHT",
   "one_line": "The lawyer for a family killed in the Florida Learjet crash criticized the lack of a flight data recorder.",
   "topic": "Florida Learjet crash missing flight data recorder",
@@ -3813,8 +3826,8 @@
   "first": "2026-12-17T16:28:01+00:00",
   "last_check": "2026-12-20T07:45:36+00:00",
   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNOWF0b3l3WDl6a1NpanlwVERQRTdUVjhoSUtQbnNpaEZNMlQ2eTRreVd1enhDN1dDektLUTNfNFBFbzY4ejA0Z2ZVbExSb09DZGtqQXM4NnBNVkFZQnVHN0VMZ0tndVNoZnY4bXZVaGllaHhfTTZtSHNGVjMzY1JxSVkyZDhZdGVnZHduMk5xdmRTa0xPdlJTXw?oc=5",
-  "next": "NTSB updates on the investigation",
-  "next_date": "2027-01-15",
+  "next": "NTSB investigative update",
+  "next_date": "2027-01-18",
   "niche": "FLIGHT",
   "one_line": "The NTSB reveals that the Learjet which crashed in Florida killing 9 descended at over 50,000 fpm while breaking apart.",
   "topic": "Florida Learjet crash NTSB preliminary report",
@@ -8142,7 +8155,7 @@
  "our-amazon-767-miami": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-12-01T00:00:00+00:00",
-  "last_check": "2026-12-20T02:13:02+00:00",
+  "last_check": "2026-12-20T08:14:32+00:00",
   "niche": "FLIGHT",
   "one_line": "Amazon Air Boeing 767 cargo jet crash at Miami, could not stop",
   "ours": true,
@@ -8172,7 +8185,7 @@
  "our-carlin-tunnel": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-12-10T00:00:00+00:00",
-  "last_check": "2026-12-20T02:13:02+00:00",
+  "last_check": "2026-12-20T08:14:32+00:00",
   "next": "Official cause determination and final investigation report",
   "next_date": "2027-01-15",
   "niche": "ENG",
@@ -8233,7 +8246,7 @@
  "our-hudson-helicopter": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2025-04-10T00:00:00+00:00",
-  "last_check": "2026-12-20T02:13:02+00:00",
+  "last_check": "2026-12-20T08:14:32+00:00",
   "next": "Final NTSB safety recommendations regarding helicopter routes over the Hudson River",
   "next_date": "2027-02-15",
   "niche": "FLIGHT",
@@ -8256,9 +8269,9 @@
  "our-i64-afton-rockslide": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-12-15T00:00:00+00:00",
-  "last_check": "2026-12-20T02:13:02+00:00",
-  "next": "Reopening of eastbound lanes",
-  "next_date": "2026-12-21",
+  "last_check": "2026-12-20T08:14:32+00:00",
+  "next": "Full reopening of all remaining lanes",
+  "next_date": "2026-12-22",
   "niche": "ENG",
   "one_line": "rockslide closed I-64 on Afton Mountain, Virginia",
   "ours": true,
@@ -8303,13 +8316,23 @@
     "size": 7,
     "tg": "2026-12-18T19:20:24+00:00",
     "what": "Virginia Governor Abigail Spanberger declared a state of emergency as VDOT warns of extended I-64 closures on Afton Mountain, with westbound lanes expected to remain closed for weeks."
+   },
+   {
+    "at": "2026-12-20T08:14:32+00:00",
+    "dup": "R4 same event, same news under another label",
+    "headline": "I-64 Afton Mountain Access Restored Eastbound December 21 Rush",
+    "kind": "other",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPN21OM084cUwwQTQ5T2JQNVF0QndHS1JId2YzN1pLeUc2STh3Tk1sNnJRZS03dGd2TV9QWmZ3d3U4TmZzTjd1WTU2RDYzRUFsek5QVXRvVEs4NzE4QlFmR19VQ1o2RWJDdHk3UWxQenJmdWVXTkJiU00zTVBxRW52dWtoZ0J1RHUtaWU3UlBpMA?oc=5",
+    "outlets": 1,
+    "size": 5,
+    "what": "Eastbound access on I-64 at Afton Mountain has been restored just in time for the December 21 rush."
    }
   ]
  },
  "our-jeju-air-2216": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2024-12-29T00:00:00+00:00",
-  "last_check": "2026-12-20T02:13:02+00:00",
+  "last_check": "2026-12-20T08:14:32+00:00",
   "niche": "FLIGHT",
   "one_line": "Jeju Air flight 2216 belly landing and mound crash at Muan",
   "ours": true,
@@ -8319,7 +8342,7 @@
  "our-jfk-el-al-crj": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-12-15T00:00:00+00:00",
-  "last_check": "2026-12-20T02:13:02+00:00",
+  "last_check": "2026-12-20T08:14:32+00:00",
   "niche": "FLIGHT",
   "one_line": "towed El Al 787 struck a Delta Connection CRJ-900 at JFK",
   "ours": true,
@@ -8339,24 +8362,14 @@
  "our-laguardia-ac8646": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-03-22T00:00:00+00:00",
-  "last_check": "2026-12-20T02:13:02+00:00",
-  "next": "Official NTSB final report and disciplinary hearings",
-  "next_date": "2027-02-15",
+  "last_check": "2026-12-20T08:14:32+00:00",
+  "next": "Federal disciplinary hearings or further NTSB findings",
+  "next_date": "2027-01-15",
   "niche": "FLIGHT",
   "one_line": "Air Canada Express CRJ-900 hit a fire truck on LaGuardia runway 4, 2 pilots dead",
   "ours": true,
   "topic": "LaGuardia Air Canada Express crash controllers",
   "waves": [
-   {
-    "at": "2026-12-16T22:22:25+00:00",
-    "headline": "Two LaGuardia air traffic controllers fired after leaving early before deadly crash",
-    "kind": "report",
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRjdYcExNeU00NjRNZVI4VU5nbzBQb1kxTkhtVWVidFFNcnlxZUVrbUlKdlhITkFYRnRybHUtdDRkbF9nQ1dmTnEyclJCZzVNWDlUYmZ6R3NXbVd2TWZkMzBqdERTdk5oT2MwS3J4YU1XNXV2eDFXVnJKelJfaXlOdjN1YnMzcW5lendCVTRBQktHbVBfYVY3NWk2a3JEemM0czA5U3pjbXhsczVyS3N2Q0J4eGxTcHM?oc=5",
-    "outlets": 8,
-    "size": 8,
-    "tg": "2026-12-16T22:22:25+00:00",
-    "what": "Two LaGuardia air traffic controllers were fired for leaving work early on the night of the deadly Air Canada runway crash."
-   },
    {
     "at": "2026-12-17T04:40:20+00:00",
     "headline": "Two air traffic controllers fired in connection with deadly Air Canada crash at LaGuardia",
@@ -8461,13 +8474,23 @@
     "outlets": 2,
     "size": 6,
     "what": "Two air traffic controllers who left the tower early before the deadly LaGuardia crash were suspended rather than fired."
+   },
+   {
+    "at": "2026-12-20T08:14:32+00:00",
+    "dup": "R4 same event, same news under another label",
+    "headline": "Air Traffic Controllers Who Left Tower Early Before Deadly LaGuardia Crash Were NOT Fired",
+    "kind": "report",
+    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQX0QzejctRDNpLXpORFdWdkVfM2tfRVMxVFBEN19ONmlUQVRMRzc3RzlWR3dvSndBSVNnMWpsX2RubkVwTUZrX0RnUHoyYUdNRFd1M2U1Z3gzVm9UUHNERGZpNzloVndJRWVFd2syR1FrYWRsTjFvUHhJZkIzM0trMXdhWmYzZ3hYbDMyRVdvb1NUM21mSkFZUHlZN1dsLXVsY216V3FhaUNKeVJxU3owQ1BmcXdUdVVmVHBqaXdtYkFXRG1nTkFONlhtektGSmdCa0E?oc=5",
+    "outlets": 1,
+    "size": 6,
+    "what": "Air traffic controllers who left the tower early before the deadly LaGuardia crash were revealed to have not been fired."
    }
   ]
  },
  "our-learjet60-greenacres": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-11-01T00:00:00+00:00",
-  "last_check": "2026-12-20T02:13:02+00:00",
+  "last_check": "2026-12-20T08:14:32+00:00",
   "next": "NTSB preliminary investigation report",
   "next_date": "2027-01-10",
   "niche": "FLIGHT",
@@ -8584,7 +8607,7 @@
  "our-maine-silo": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-12-01T00:00:00+00:00",
-  "last_check": "2026-12-20T02:13:02+00:00",
+  "last_check": "2026-12-20T08:14:32+00:00",
   "niche": "ENG",
   "one_line": "grain silo explosion in Maine",
   "ours": true,
@@ -8660,7 +8683,7 @@
    "1880-lake-superior-shipwreck-found-intact"
   ],
   "first": "2026-12-16T00:00:00+00:00",
-  "last_check": "2026-12-20T02:13:02+00:00",
+  "last_check": "2026-12-20T08:14:32+00:00",
   "next": "Further historical documentation and mapping of the schooner wreck",
   "next_date": "",
   "niche": "BOAT",
@@ -10786,11 +10809,11 @@
   "first": "2026-12-18T11:01:14+00:00",
   "last_check": "2026-12-19T09:48:46+00:00",
   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQ0tscGtwenFKZUVrOEhqVnlOUHNHOFVpRUQxYWhxb3hWSjJyajRBRWotd3oxMlBHbGpsY3c1eXRnSWk5RDBHSVFFTHc0RzN3QzN0Y2xZR0xBLXNnNnlVTnRyN2NQRmlnTE1TcEEyNEFPSE54ZlRFa245VzFlOE9BLXA0dmRBZGZaZk1mOWpzckVNT2NGWjBiQ19hUjRXUEtUQ2hycUhIX29NNTJqclN1bmxZUk9ZT3Fxbmc?oc=5",
-  "next": "Storm progression updates",
+  "next": "Storm progression report",
   "next_date": "2026-12-22",
   "niche": "WEATHER",
-  "one_line": "Winter Storm Arabella brings heavy snow, high winds, and flooding across the Pacific Northwest over the weekend.",
-  "topic": "Winter Storm Arabella Pacific Northwest",
+  "one_line": "Winter Storm Arabella brought heavy rain, mountain snow, and high winds across the Pacific Northwest ahead of the weekend.",
+  "topic": "Winter Storm Arabella Pacific Northwest rain snow",
   "waves": []
  },
  "wrongfully-convicted-men-260m-settlement": {
