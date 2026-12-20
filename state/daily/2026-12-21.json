@@ -1,5 +1,5 @@
 {
- "ai_calls": 5,
+ "ai_calls": 6,
  "alerts": [],
  "blocked": [
   {
@@ -55,6 +55,13 @@
    "score": 60,
    "story": "india-mauritius-maritime-drug-bust",
    "title": "India and Mauritius Seize Narcotics Worth Rs 1,050 Crore in Joint Maritime Operation",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "turkish-coast-guard-rescues-asylum-seekers-dec-2026",
+   "title": "Turkish coast guard rescues 63 asylum seekers",
    "us": false
   }
  ],
