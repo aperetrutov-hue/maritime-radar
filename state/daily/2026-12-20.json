@@ -1,5 +1,5 @@
 {
- "ai_calls": 190,
+ "ai_calls": 195,
  "alerts": [],
  "blocked": [
   {
@@ -1103,6 +1103,20 @@
    "score": 15,
    "story": "old-bethpage-commercial-building-fire",
    "title": "Massive fire burns through roof of commercial building in Old Bethpage",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "seabourn-2029-arctic-season",
+   "title": "Seabourn Unveils 2029 Arctic Season With 96-Day Pole-to-Pole Voyage",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "hazleton-camera-club-winners",
+   "title": "Hazleton Camera Club names November competition winners",
    "us": true
   }
  ],

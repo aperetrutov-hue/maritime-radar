@@ -6806,47 +6806,6 @@
   "topic": "Chilly Saturday weather forecast",
   "us": true
  },
- "china-65000-ton-semi-submersible": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -32,
-  "first_seen": "2026-12-13T12:26:17+00:00",
-  "headlines": [
-   "China builds massive 65,000-ton semi-submersible ship",
-   "China lays keel on a 65,000-ton salvage ship that can lift 33,000 tons"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-13T13:43:26+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWHBLYTZIVTVJbDNnVG1MQkJnQlhOUzM1Vkg2MEVqY0FLUnlzR0JIYzNPWE5vTUpOLWlfVTBuVF8xLTM3dzhEZXhWNVh2Ti0yT1NoV1NhUlVPMVptUzFBM0ZSX2JKYkVZZ0Q4YkJ0enhHaF9RcThZdExKbDkwWGxnS21rWkFJTmMzTllVQWZwdmM1VDA?oc=5",
-   "published": "2026-12-13T12:22:38+00:00",
-   "title": "China lays keel on a 65,000-ton salvage ship that can lift 33,000 tons"
-  },
-  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQLU9BTWxENzNUSTl4ZVFwYkRkVGN4S0VpY0c2TDNSTmZZeWdZVVZhRDczM3B3NU05anpvdzNELWZzRHF3WEhNRGVpajhnNkxvaENPTGRSVzYyc0VIQzZnMkYyWFRadWtnZHRITXdOWTlrOTZhak5qNy1wTXRoUjhpUHZZLWlnQm00NGFHNGtn?oc=5",
-  "names": [],
-  "one_line": "China has built a massive 65,000-ton semi-submersible cargo vessel.",
-  "recent": [
-   {
-    "published": "2026-12-13T12:01:00+00:00",
-    "source": "Interesting Engineering",
-    "trade": false
-   },
-   {
-    "published": "2026-12-13T12:22:38+00:00",
-    "source": "MLQ.ai",
-    "trade": false
-   }
-  ],
-  "score": 30,
-  "sources": [
-   "Interesting Engineering",
-   "MLQ.ai"
-  ],
-  "title": "China builds massive 65,000-ton semi-submersible ship",
-  "topic": "China semi-submersible ship",
-  "us": false
- },
  "china-crewed-deep-sea-breakthroughs": {
   "alerted": null,
   "big_sent": false,
@@ -16688,6 +16647,33 @@
   ],
   "title": "PSP investigating $61,144 copper wire heist at PPL site in Hazle Twp.",
   "topic": "Copper wire theft investigation",
+  "us": true
+ },
+ "hazleton-camera-club-winners": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-20T14:00:33+00:00",
+  "headlines": [
+   "Hazleton Camera Club names November competition winners"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-20T14:00:33+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbF9sUEZMZktRY1JfSTJSMmtGd0x0SnZGbm90ZG4zRjdxLWR5ZnNjc1R3WGtmdTdYQ01CMFZRMGFPYWNLLVFDWW8zOWNJUDVIVGd2LUdKUHZEMDhTMlkwZ2tmRkViYXFBakZEbmpUSXk0QzVYNUNxME1JMkYzNnlweUQ3N1c0SVFpUDFOODhHS3NIclNRVmQtUWtSSUpzTXRv?oc=5",
+   "published": "2026-12-20T01:30:05+00:00",
+   "title": "Hazleton Camera Club names November competition winners"
+  },
+  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbF9sUEZMZktRY1JfSTJSMmtGd0x0SnZGbm90ZG4zRjdxLWR5ZnNjc1R3WGtmdTdYQ01CMFZRMGFPYWNLLVFDWW8zOWNJUDVIVGd2LUdKUHZEMDhTMlkwZ2tmRkViYXFBakZEbmpUSXk0QzVYNUNxME1JMkYzNnlweUQ3N1c0SVFpUDFOODhHS3NIclNRVmQtUWtSSUpzTXRv?oc=5",
+  "names": [],
+  "one_line": "The Hazleton Camera Club announced the winners of its November competition.",
+  "recent": [],
+  "score": 0,
+  "sources": [
+   "The Standard-Speaker"
+  ],
+  "title": "Hazleton Camera Club names November competition winners",
+  "topic": "Hazleton Camera Club winners",
   "us": true
  },
  "hc-directs-igp-coast-guard-missing-person": {
@@ -36902,28 +36888,38 @@
   "breaking": false,
   "first_seen": "2026-12-20T12:08:39+00:00",
   "headlines": [
-   "Seabourn announces 2029 Arctic season across 5 regions"
+   "Seabourn announces 2029 Arctic season across 5 regions",
+   "Seabourn Unveils 2029 Arctic Season With 96-Day Pole-to-Pole Voyage"
   ],
   "hot": null,
-  "last_seen": "2026-12-20T12:08:39+00:00",
+  "last_seen": "2026-12-20T14:00:33+00:00",
   "latest": {
-   "link": "https://www.cruisemapper.com/news/17079-seabourn-announces-2029-arctic-season",
-   "published": "2026-12-20T12:08:39+00:00",
-   "title": "Seabourn announces 2029 Arctic season across 5 regions"
+   "link": "https://cruiseindustrynews.com/cruise-news/2026/12/seabourn-unveils-2029-arctic-season-with-96-day-pole-to-pole-voyage/",
+   "published": "2026-12-20T13:32:13+00:00",
+   "title": "Seabourn Unveils 2029 Arctic Season With 96-Day Pole-to-Pole Voyage"
   },
   "link": "https://www.cruisemapper.com/news/17079-seabourn-announces-2029-arctic-season",
-  "names": [],
+  "names": [
+   "Seabourn Venture",
+   "Seabourn Pursuit"
+  ],
   "one_line": "Seabourn announced its 2029 Arctic cruise season spanning five regions.",
   "recent": [
    {
     "published": "2026-12-20T12:08:39+00:00",
     "source": "CruiseMapper cruise news",
     "trade": true
+   },
+   {
+    "published": "2026-12-20T13:32:13+00:00",
+    "source": "Cruise Industry News",
+    "trade": true
    }
   ],
   "score": 15,
   "sources": [
-   "CruiseMapper cruise news"
+   "CruiseMapper cruise news",
+   "Cruise Industry News"
   ],
   "title": "Seabourn announces 2029 Arctic season across 5 regions",
   "topic": "Seabourn Arctic cruise season",
