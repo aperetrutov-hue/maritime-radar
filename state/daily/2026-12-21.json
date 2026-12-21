@@ -1,5 +1,5 @@
 {
- "ai_calls": 357,
+ "ai_calls": 365,
  "alerts": [],
  "blocked": [
   {
@@ -421,6 +421,11 @@
    "conf": 85,
    "reason": "Concerns ongoing armed attacks on merchant vessels globally.",
    "title": "IMO Chief Demands Action After 15 Ships Attacked in a Single Week"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Two Vessels Struck, On Fire In Hormuz"
   }
  ],
  "items": [
@@ -2019,6 +2024,20 @@
    "story": "titanic-titan",
    "title": "Titanique film: Broadway cast and Céline Dion songs",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "suffolk-drift-kayak-found",
+   "title": "Unmanned 10-foot green kayak found adrift off Suffolk, New York NY",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "titanique-live-capture-movie",
+   "title": "‘Titanique’ Live Capture Movie in the Works From Universal, Bleecker Street and LD Entertainment",
+   "us": true
   }
  ],
  "morning_sent": true,

@@ -1,4 +1,4 @@
-# News board — Mon 21 Dec 20:53 Vilnius
+# News board — Mon 21 Dec 21:22 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -6,12 +6,12 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **72** 🇺🇸 🎥 **Sunset Park Brooklyn sinkhole water main break** — A massive sinkhole opens and buildings are evacuated following a water main break in Sunset Park, Brooklyn, with water service later restored.
   - Angle: Massive Sinkhole Opens After Water Main Break in Brooklyn · Show: massive sinkhole street footage · Next: Repairs update
   - 9 outlets · first report 43 h ago · [news](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQaHJsRHExLTZidUVySU9XUkQtaXJyMi1JU1dqaXZyZWxwQ292dEtXajR5U2pyU3VtYVJsRHR3YkdSenNwWFpaZ1hOajNaQ0lqMmlHeHB6VlFqdGZhOWM2RjNRNHEwZHduUzVkdkE3M19zaVgwMDZKdVdIaGpHczNFb0tmWUg3aHlHcFcyT0o2RXprUXYwXzZkRzduanVRZnNXQTJYTzZtM1pEWnBxMEZCbUhvM0VRNFozMnJBNERyc21OcHBJblRhbF9yN3RYWHBzc2c?oc=5)
+- **64** 📹 **Egypt archaeologists discover tomb Ramses II son** — Egyptian archaeologists discovered a burial shaft and sarcophagi linked to a son of Pharaoh Ramses II.
+  - Angle: Archaeologists Uncover Tomb and Burial Shaft Linked to Son of Pharaoh Ramses II in Egypt · Show: ancient burial shaft and sarcophagi · Next: Ministry of Antiquities exhibition
+  - 13 outlets · first report 5 h ago · [news](https://news.google.com/rss/articles/CBMiW0FVX3lxTE4yZUV1VmRreUVsT2ltMU5hRGRNc2tRQWdwTGlFR0ZXT0luQndENjVKRGM0dHdpS0ZQdWo1Mjh0dWpUSmowNWFVQjdIeTJZNS1NVzgxZk8walJKWjA?oc=5)
 - **64** 🇺🇸 🎥 **Lake Superior 1880 shipwreck found intact** — A ship that sank in Lake Superior in 1880 has been discovered intact and upright after 145 years.
   - Angle: 145-Year-Old Shipwreck Found Intact and Upright at Bottom of Lake Superior · Show: underwater shipwreck sonar and video · Next: Maritime museum artifact display announcement
   - 5 outlets · first report 47 h ago · YT best: Earth Unexplained 322 in 26h · [news](https://news.google.com/rss/articles/CBMif0FVX3lxTE1VeGZGbU05WUstbURzYjZDdWg1d05UQ3M2b1BSbGNjRkZ1VllMc2JyVkpBRVRubUZxcEpNOEQ2NzR4aVFIaGJuaXdvTmRtLWUtTDlwXzFLR0lINEtjR1AwckJyZXlLRjV4MXBuRHA5aEhZMVlDVHpReFFMZi0wQ3M?oc=5)
-- **64** 📹 **Egypt archaeologists discover tomb Ramses II son** — Egyptian archaeologists discovered a burial shaft and sarcophagi linked to a son of Pharaoh Ramses II.
-  - Angle: Archaeologists Uncover Tomb and Burial Shaft Linked to Son of Pharaoh Ramses II in Egypt · Show: ancient burial shaft and sarcophagi · Next: Ministry of Antiquities exhibition
-  - 13 outlets · first report 4 h ago · [news](https://news.google.com/rss/articles/CBMiW0FVX3lxTE4yZUV1VmRreUVsT2ltMU5hRGRNc2tRQWdwTGlFR0ZXT0luQndENjVKRGM0dHdpS0ZQdWo1Mjh0dWpUSmowNWFVQjdIeTJZNS1NVzgxZk8walJKWjA?oc=5)
 - **58** 📹 **Ramses II son burial shaft discovery** — Archaeologists in Egypt have uncovered an ancient burial shaft and treasures linked to a son of the legendary King Ramses II.
   - Angle: Archaeologists Discover Ancient Burial Shaft Linked to Son of King Ramses II in Egypt · Show: archaeological excavation site · Next: Ministry of Tourism and Antiquities press conference
   - 4 outlets · first report 4 h ago · [news](https://news.google.com/rss/articles/CBMigAFBVV95cUxNWWh4blVFRWxWR21UMERLeERacVJtMHExVnY5dVlqYnUzVlp2WkxCNl92QllrNTN2cUJIUE5MRVIxNHNyUGNWXzVTbHJweFA1T1h2Ti1kQU9HN0hwc1VRSHA4RmhWVFU1djZkYzhmX1BENWN6SEpZZ19TRmdsSmdyTA?oc=5)
