@@ -668,11 +668,11 @@
   "first": "2026-12-18T18:12:00+00:00",
   "last_check": "2026-12-20T15:04:51+00:00",
   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE11cXpOMlpuLTZ1eWhWRzRLUVN0ZDRSUWxlS0R5R3NnNmpMS1p2dllOWDJKaG1Va1NMOXNjUHlzZGpKWWpEdGlEalF5RUFuc01pbV9NRmRpUDZ5a2h4SU0w?oc=5",
-  "next": "Final rescue phase report for Chinakuri mine",
+  "next": "Final recovery phase update",
   "next_date": "2026-12-24",
   "niche": "ENG",
-  "one_line": "Army divers joined rescue efforts at the disaster-hit Chinakuri coal mine in Asansol, India, as the death toll climbed to 50.",
-  "topic": "Asansol Chinakuri coal mine blast rescue",
+  "one_line": "Indian Army divers joined the desperate search at the Asansol coal mine after an explosion killed 42 workers, with scant hope of finding survivors.",
+  "topic": "Army divers join India coal mine rescue 42 dead",
   "waves": [
    {
     "at": "2026-12-20T15:04:51+00:00",
@@ -1863,6 +1863,9 @@
  },
  "bucks-county-small-plane-emergency-landing": {
   "added": "2026-12-21T02:52:05+00:00",
+  "aka": [
+   "buckingham-township-small-plane-parachute"
+  ],
   "first": "2026-12-20T04:46:00+00:00",
   "last_check": "2026-12-21T02:52:05+00:00",
   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQlJkZXd3bVBNWUJSMHFncXZxczBELXV1OV8yZTZ3QmNMNGF3dmZJQzRzeWVqR3VHS2ZURnh2NXJoSTI1Y1gxSWJtOHJOMjVlMDlGY29JSlJ3MXR5dFdfX0xoaTd2Njk4ZHNVMlBXN1dvVDl0d0ZqRW5Nd211d1hKeFdSb0hlRUZlRzAwTElQUFJDcENnNm1rdHFRa0UzVFkydkY5US1oeGwxc1dXNTZQUNIBuAFBVV95cUxOOWdhbFNvZnVrdklKSE14OVZPbTRkUmJETkpIbEx2VU0zWHd0RFRNbEhDc0RsZVI1N18yM2oyaktCM2UwQUNGWTBOeTZjYzJXeEcxTzA4WmN3ZEVXeUpjc1JyT3hnQk5UV1ZlNzFPTElSRW1Tekh3bElPZHNTeEs2cDd0TU94RUd1bkJaU2Fhb3Rva1N2WklZQjI4cW8xc0I0blhBWldWR2NMVU1GRU9rREFoa0xzVDZY?oc=5",
@@ -3172,12 +3175,24 @@
  "ecuador-el-nino-floods-landslides": {
   "added": "2026-12-21T04:04:38+00:00",
   "first": "2026-12-20T05:00:00+00:00",
-  "last_check": null,
+  "last_check": "2026-12-21T04:33:49+00:00",
   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcHJYdExtcmk4VXVhRng2MXZhY1R5TTVVU0xHajNYdnlyaEI2MnMwckp2eWZFZzdKMFIxNk9WTkRqc0ExNXZweWg3MnhtYm80U1FnQjJndHhSVkZUOFd6c1ZpOEdQT3JtN2pVVGhZWFRnY3NzMER5eFFsMHRoS1Y0TkpyNFk0MFU0YUlXdQ?oc=5",
+  "next": "Updated death toll and emergency rescue updates",
+  "next_date": "2026-12-23",
   "niche": "WEATHER",
   "one_line": "At least 19 people were killed and many missing in Ecuador after El Nino-linked rains triggered floods and landslides.",
   "topic": "Ecuador flash flooding and landslides",
-  "waves": []
+  "waves": [
+   {
+    "at": "2026-12-21T04:33:49+00:00",
+    "headline": "At least 12 dead, many missing in Ecuador after flash flooding, landslides",
+    "kind": "toll",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcHJYdExtcmk4VXVhRng2MXZhY1R5TTVVU0xHajNYdnlyaEI2MnMwckp2eWZFZzdKMFIxNk9WTkRqc0ExNXZweWg3MnhtYm80U1FnQjJndHhSVkZUOFd6c1ZpOEdQT3JtN2pVVGhZWFRnY3NzMER5eFFsMHRoS1Y0TkpyNFk0MFU0YUlXdQ?oc=5",
+    "outlets": 6,
+    "size": 6,
+    "what": "Search and rescue operations are underway in Ecuador after El Nino-triggered flash flooding and landslides left at least 12 people dead and many missing."
+   }
+  ]
  },
  "ecuador-el-nino-state-of-emergency": {
   "added": "2026-12-15T19:44:12+00:00",
@@ -5631,6 +5646,18 @@
   "niche": "FLIGHT",
   "one_line": "The Indonesian military launched an investigation after a helicopter crash killed six soldiers.",
   "topic": "Indonesian military helicopter crash investigation",
+  "waves": []
+ },
+ "israel-anti-government-protests-eisenkot": {
+  "added": "2026-12-21T04:33:49+00:00",
+  "first": "2026-12-20T06:20:52+00:00",
+  "last_check": null,
+  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUW1hZGNSV1RaNVdiSlk3QmUzUC1peF9aMmNzWGN1MWxMYnpsdmM5MkV1SEJ1RXg0c2NfWXZ6ZnY2Qk9WWDgzUElNZ1E5Z0hSQ0dWNkdYTFR4WV85TVZMVTNtczc0eC1LdHRqLU9wRVhEUFBKMUY3Z3dUREsybHVpVUh1UQ?oc=5",
+  "next": "Government emergency security cabinet meeting",
+  "next_date": "2026-12-22",
+  "niche": "ROAD",
+  "one_line": "Thousands gathered in Tel Aviv for Israel's biggest anti-government protest under Prime Minister Eisenkot, which turned violent and drew official condemnation.",
+  "topic": "Thousands protest in Israel against new government",
   "waves": []
  },
  "jacky-liang-funeral-brooklyn": {
@@ -8565,9 +8592,11 @@
   "first": "2026-12-20T09:09:00+00:00",
   "last_check": "2026-12-20T22:57:50+00:00",
   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVXB5ZWkySV9IbGlacW5oTmx1alJaeDJBSlY0OGR3SHRYSG5QQ2NIa3dsS3VGYjZJaktYcWRreF9sV01wek5uQ1QxWFplTG9fd3Z6azdrSlJ3bGt1U2Nnb3lHNEcwdm05VDAzMzFyQkVGSUFVQVRCU0xNMW4wZkp5YmFXSVFqVkZhSkRTUmg5VDVqX0VFY0tYSmZrbHU4NDg?oc=5",
+  "next": "Defense analysts official identification report",
+  "next_date": "2027-01-05",
   "niche": "MILITARY",
-  "one_line": "Unverified footage sparked global speculation after a mystery single-engine fighter jet was spotted flying in China.",
-  "topic": "Mystery Chinese single-engine fighter jet",
+  "one_line": "Unverified video footage circulated showing a mysterious new single-engine fighter jet test flying in southwestern China.",
+  "topic": "Unverified video shows mystery Chinese single-engine fighter",
   "waves": []
  },
  "na-pali-coast-helicopter-wreckage-recovered": {
@@ -9216,7 +9245,7 @@
  "our-bayesian": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2024-08-19T00:00:00+00:00",
-  "last_check": "2026-12-20T21:59:07+00:00",
+  "last_check": "2026-12-21T04:33:49+00:00",
   "niche": "BOAT",
   "one_line": "superyacht Bayesian sank off Porticello Sicily, 7 dead, MAIB and Italian probe",
   "ours": true,
@@ -9226,7 +9255,7 @@
  "our-california-levee": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-12-01T00:00:00+00:00",
-  "last_check": "2026-12-20T21:59:07+00:00",
+  "last_check": "2026-12-21T04:33:49+00:00",
   "niche": "ENG",
   "one_line": "California levee broke during the record 2026 El Nino storms",
   "ours": true,
@@ -9412,7 +9441,7 @@
  "our-key-bridge-dali": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2024-03-26T00:00:00+00:00",
-  "last_check": "2026-12-20T21:59:07+00:00",
+  "last_check": "2026-12-21T04:33:49+00:00",
   "next": "Court proceedings and settlement disbursement updates",
   "next_date": "2027-01-15",
   "niche": "BOAT",
@@ -9690,7 +9719,7 @@
  "our-mh370": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2014-03-08T00:00:00+00:00",
-  "last_check": "2026-12-20T21:59:07+00:00",
+  "last_check": "2026-12-21T04:33:49+00:00",
   "niche": "FLIGHT",
   "one_line": "Malaysia Airlines MH370 new seabed search by Ocean Infinity",
   "ours": true,
@@ -9700,7 +9729,7 @@
  "our-new-orleans-riverboat": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-11-20T00:00:00+00:00",
-  "last_check": "2026-12-20T21:59:07+00:00",
+  "last_check": "2026-12-21T04:33:49+00:00",
   "niche": "BOAT",
   "one_line": "riverboat capsized in New Orleans, cofferdam and airbag salvage",
   "ours": true,
@@ -9710,7 +9739,7 @@
  "our-new-orleans-tanker": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-11-16T00:00:00+00:00",
-  "last_check": "2026-12-20T21:59:07+00:00",
+  "last_check": "2026-12-21T04:33:49+00:00",
   "next": "Release of preliminary NTSB accident report",
   "next_date": "2027-01-15",
   "niche": "BOAT",
@@ -9733,7 +9762,7 @@
  "our-siloam-springs-tornado": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-12-01T00:00:00+00:00",
-  "last_check": "2026-12-20T21:59:07+00:00",
+  "last_check": "2026-12-21T04:33:49+00:00",
   "niche": "ENG",
   "one_line": "tornado hit Siloam Springs, Arkansas",
   "ours": true,
@@ -9743,7 +9772,7 @@
  "our-titan-sub": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2023-06-18T00:00:00+00:00",
-  "last_check": "2026-12-20T21:59:07+00:00",
+  "last_check": "2026-12-21T04:33:49+00:00",
   "niche": "BOAT",
   "one_line": "OceanGate Titan submersible implosion, Coast Guard final report",
   "ours": true,
@@ -11877,9 +11906,11 @@
   "first": "2026-12-19T23:02:03+00:00",
   "last_check": "2026-12-20T17:26:03+00:00",
   "link": "https://youtu.be/Au6Az76MDUI",
+  "next": "Hotel closure date",
+  "next_date": "2027-01-01",
   "niche": "MONEY",
-  "one_line": "The iconic Plaza hotel in New York City, featured in 'Home Alone 2,' is scheduled to close for four years for extensive renovations.",
-  "topic": "The Plaza NYC closing for renovations",
+  "one_line": "The Plaza in New York City, famous for 'Home Alone 2,' is set to close for four years for extensive renovations.",
+  "topic": "The Plaza NYC closing for 4-year renovation",
   "waves": []
  },
  "the-plaza-nyc-close-renovations": {
@@ -12027,6 +12058,18 @@
   "niche": "WEATHER",
   "one_line": "A powerful winter storm threatened holiday travel and brought heavy snow and high winds across dozens of US states.",
   "topic": "US winter storm threatens Christmas holiday travel",
+  "waves": []
+ },
+ "us-winter-storm-power-outages-christmas-travel": {
+  "added": "2026-12-21T04:33:49+00:00",
+  "first": "2026-12-20T17:11:35+00:00",
+  "last_check": null,
+  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNODQ1NGJEc3l3d2RROVhmd3BkZE9WRjF2Zm1mZndLQjQxd3dKR3BnX1JEMHFTcV9yaVJhUlFKR2FVS21GV25zUTZPNnhtOWhfMlNjRUowRVNRUE9wS3p5OHd2MFBtZ3hTSW43ZjFqalZTMTZabjhqcUt2c1NFajc3SE9FaWhIRDRQOWFCTThEZXBsX191WW4wdGowOVEteFU4VGs1dFo5dzlXWWw3NUsweUlCaUQ0Mi0tMEhSdlMwV2tUQdIBzwFBVV95cUxPRHp1QnNRaGFyaDgzaHliRFRvQ1dqT0ZYRlJQZjRheV96Q2JJdmlFOTM0TXgtZUdJbXFSN0RtVzVzZWJlZ1MyeWFYZDFybFhIcHZIS1huQlJhUnVJTF9BdG5TQXFfcVJxb2JhWTVjLW51NlZsNXdwTXNuRXVLUFRvaVFrbWFTbXJucnFreHpaUHEzdXNncWw1NnZXc01aVXdLeExhakdTcl8wdHRPQnZ1b2ZFc2tZeGtsdWRpdjNNOUY1azhocVEwbjNMLTRPUkU?oc=5",
+  "next": "Updated power outage and storm track maps",
+  "next_date": "2026-12-22",
+  "niche": "WEATHER",
+  "one_line": "A sweeping winter storm left over 230,000 customers without power across the US and severely disrupted holiday travel ahead of Christmas.",
+  "topic": "US winter storm leaves 230000 without power",
   "waves": []
  },
  "ventura-elementary-school-plane-emergency-landing": {
@@ -12336,7 +12379,7 @@
  "winter-storm-mountain-snow": {
   "added": "2026-12-21T04:04:38+00:00",
   "first": "2026-12-19T19:46:38+00:00",
-  "last_check": null,
+  "last_check": "2026-12-21T04:33:49+00:00",
   "link": "https://youtu.be/e4q0C_7u_7A",
   "niche": "WEATHER",
   "one_line": "Winter storms bring heavy snow to mountain passes and metro areas, impacting holiday travel.",
