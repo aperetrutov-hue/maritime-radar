@@ -1412,6 +1412,41 @@
   "topic": "Andaman ferry connectivity upgrade",
   "us": false
  },
+ "anderson-county-pedestrian-fatal-crash": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-21T14:40:16+00:00",
+  "brk_score": 15,
+  "first_seen": "2026-12-21T14:40:16+00:00",
+  "headlines": [
+   "Pedestrian Killed on East Shockley Ferry Road in Anderson County"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-21T14:40:16+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMnZwMmxIa0tVa3kyUmZ1UFNqUExBSzVyandWaVNkVXE2UHpzSnN4WUdVeDBZREZMQU1pM1lBcTc4a0ZRMUs3a1lYWi1ySWlsdVpoSVZkaGhjNVdnZG5mRTIwVW1SOUpBSFl0ZnA5OTRlRm5WT2tLd1NVTEV5RlJfV0VJaE0wX3pRbS1MMF80OTNyMnVUQWFVTGQ2WGpRdzgzRFJGeUdJSVdpUQ?oc=5",
+   "published": "2026-12-21T14:03:07+00:00",
+   "title": "Pedestrian Killed on East Shockley Ferry Road in Anderson County"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMnZwMmxIa0tVa3kyUmZ1UFNqUExBSzVyandWaVNkVXE2UHpzSnN4WUdVeDBZREZMQU1pM1lBcTc4a0ZRMUs3a1lYWi1ySWlsdVpoSVZkaGhjNVdnZG5mRTIwVW1SOUpBSFl0ZnA5OTRlRm5WT2tLd1NVTEV5RlJfV0VJaE0wX3pRbS1MMF80OTNyMnVUQWFVTGQ2WGpRdzgzRFJGeUdJSVdpUQ?oc=5",
+  "names": [],
+  "one_line": "A pedestrian was killed in a traffic accident on East Shockley Ferry Road in Anderson County.",
+  "recent": [
+   {
+    "published": "2026-12-21T14:03:07+00:00",
+    "source": "Hoodline",
+    "trade": false
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "Hoodline"
+  ],
+  "title": "Pedestrian Killed on East Shockley Ferry Road in Anderson County",
+  "topic": "Pedestrian killed in road accident",
+  "us": true
+ },
  "anduril-fury-emerald-flag-test": {
   "alerted": null,
   "big_sent": false,
@@ -7064,17 +7099,20 @@
    "China's upgraded manned submersible completes 7,000-meter-class dive tests",
    "China's manned deep-sea submersible completes 7,000-meter sea trials",
    "China's upgraded submersible completes 7,000-meter dive tests",
-   "Xinhua News | China's manned deep-sea submersible completes 7,000-meter sea trials"
+   "Xinhua News | China's manned deep-sea submersible completes 7,000-meter sea trials",
+   "Research vessel returns after Jiaolong’s two dives below 7,000 meters"
   ],
   "hot": null,
-  "last_seen": "2026-12-21T13:41:30+00:00",
+  "last_seen": "2026-12-21T14:40:16+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5kc1p6MjVnWHhocFM0SmRLWWZOWE01S3ZsNEVuZW94ZGNlc3VORzlOVlVpVkhLQllhSk1rSVR2ZXE1aGZJMkxUOWxYNS1TUm9lR0lkRnJMZ2NIV1NSN2EyRFhOVVRyVXRLeFBEdXJabTdDZTJ4X3EyMWNNUlE?oc=5",
-   "published": "2026-12-21T12:49:15+00:00",
-   "title": "Xinhua News | China's manned deep-sea submersible completes 7,000-meter sea trials"
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9vcU5EZ1I0VFRLYzN2ZXF6cFFSTk5jZTVSeldrZDhCSE9ORDEzR0J2WVhEVnR4Y1VEcTFPSWhWNlg2TVctdlZfOEo2Um56YnpWczVIV3M2bExQUk5PYjR2aUp3?oc=5",
+   "published": "2026-12-21T13:57:00+00:00",
+   "title": "Research vessel returns after Jiaolong’s two dives below 7,000 meters"
   },
   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9FeDZiWGJSUXotcFFLWEtscGlqNXM3TmZoMXdxa1Y4UElUeWFRVmx0N2NWQnBZU2dQb0VvbUxvUzhwb1VhdjhvOWxNRUJCU0QtMFcyTGhYbUQyQnJqRWR4SDd6OFNxaWh0c05SY2dza3luY3lWRHNkWUxKNk1zUQ?oc=5",
-  "names": [],
+  "names": [
+   "Jiaolong"
+  ],
   "one_line": "China's manned deep-sea submersible has completed 7,000-meter sea trials.",
   "recent": [
    {
@@ -7096,6 +7134,11 @@
     "published": "2026-12-21T12:49:15+00:00",
     "source": "Xinhua",
     "trade": false
+   },
+   {
+    "published": "2026-12-21T13:57:00+00:00",
+    "source": "Global Times",
+    "trade": false
    }
   ],
   "score": 40,
@@ -7103,7 +7146,8 @@
    "巴士的報",
    "China Daily",
    "CGTN",
-   "Xinhua"
+   "Xinhua",
+   "Global Times"
   ],
   "title": "China's manned deep-sea submersible completes 7,000-meter sea trials",
   "topic": "China deep submersible dive tests",
@@ -8088,14 +8132,15 @@
    "Christmas lights and Santa hats concealed sinister secret aboard boat intercepted off California coast",
    "US Coast Guard seizes 5,650 kg of cocaine in Eastern Pacific",
    "Florida Coast Guard seizes 2,400 pounds of suspected marijuana near Bahamas",
-   "Coast Guard Cutter charles Sexton stops 2 suspected drug vessels at sea"
+   "Coast Guard Cutter charles Sexton stops 2 suspected drug vessels at sea",
+   "Operation Trident: Colombia Deals Blow to Drug Trafficking in Pacific, Seizes More Than 16 Tons of Narcotics"
   ],
   "hot": null,
-  "last_seen": "2026-12-21T10:55:18+00:00",
+  "last_seen": "2026-12-21T14:40:16+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9RbFVzS2xVQzRjdXJGemt1RFpkLXA0Qk9EaUhsb1pySEt2dkpEQkhRcS1fdHRQY1VxRWR5OTJpZEJuUTNxYUNUN3Z3dTA2WDBza1poSXBDWWNTRWVEeTk5VWtiZzlsXzNHNWRBUWk5QTNaTHhhSnc?oc=5",
-   "published": "2026-12-21T09:03:55+00:00",
-   "title": "Coast Guard Cutter charles Sexton stops 2 suspected drug vessels at sea"
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNbHlRTTF4emFQT0cxX1JKSWowV2Z1V19fV2pRZHdMc3pNQUlKNWhFOTdVQWtySWFrVU0tMksyTjF0WDk1QnU0cEdudWNUeFRPRks5N2dQbFUxWmxZZFhXN2xWZmNkbUExcVdRTXRvY1h0c0JOZ2JyYVR5M1RhcXdlT0VQZXlkUGl6NldfSVVoOVdJTk96ZFd0QkxaUEdHYUZQTE1yRWo2WF95LUR3anJHN2gtaVI3TnJZdUtzTHY3NnhxdUdXcGJ0UjZFY1lDOEtiZzZFSnpFeTd0S1d5SUE?oc=5",
+   "published": "2026-12-21T11:00:07+00:00",
+   "title": "Operation Trident: Colombia Deals Blow to Drug Trafficking in Pacific, Seizes More Than 16 Tons of Narcotics"
   },
   "link": "https://www.bairdmaritime.com/security/non-naval-security/coast-guard/coast-guard-pacific-cocaine-seizure",
   "names": [
@@ -8117,6 +8162,11 @@
     "published": "2026-12-21T09:03:55+00:00",
     "source": "United States Coast Guard News (.mil)",
     "trade": false
+   },
+   {
+    "published": "2026-12-21T11:00:07+00:00",
+    "source": "Diálogo Américas",
+    "trade": false
    }
   ],
   "score": 70,
@@ -8126,7 +8176,8 @@
    "NY Post tag coast-guard",
    "Baird Maritime",
    "WPEC",
-   "United States Coast Guard News (.mil)"
+   "United States Coast Guard News (.mil)",
+   "Diálogo Américas"
   ],
   "started": "2026-02-05T08:00:00+00:00",
   "title": "US Coast Guard seizes 5,650 kg of cocaine in Eastern Pacific",
@@ -8556,15 +8607,15 @@
   "eff": 85,
   "first_seen": "2026-12-07T00:30:47+00:00",
   "headlines": [
-   "Coast Guard airlifts Virgin Voyages cruiser near Puerto Rico",
    "Coast Guard evacuates passenger suffering suspected heart attack",
    "Passenger Airlifted From Cruise Ship After Medical Emergency",
    "Carnival Sunrise Airlift Unfolds Night Before Miami Return",
    "PCG evacuates Chinese ship captain with heart palpitations off Eastern Samar",
-   "Coast Guard airlifts woman from Carnival Sunrise near Miami"
+   "Coast Guard airlifts woman from Carnival Sunrise near Miami",
+   "Coast Guard medically evacuates 69-year-old from cruise ship to Broward Health"
   ],
   "hot": "coast-guard-medevac-cruise-ship",
-  "last_seen": "2026-12-21T06:31:13+00:00",
+  "last_seen": "2026-12-21T14:40:16+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPd0Y4VFJKcWdTejhuMHRtUUwxdVBpQkZ2X0ZvNVZJVjZXQUk5ZWoxUnNvSnQ0NS1jdU12a1poemFROTZFYkMtYUZDTmNOaG5DLXN6VG51SkJsdzNreGwzeUd2dnNqdHJQSmRvTTRfeGZReHNGQ082MGJnVU9OQnE2OHcyLVVUajIwSU8xYk5mWi1teVpQR2pMcg?oc=5",
    "published": "2026-12-21T06:05:47+00:00",
@@ -12344,6 +12395,41 @@
   ],
   "title": "Eidesvik Puts Viking Wind Power on Course for New Aker BP Job",
   "topic": "Viking Wind Power vessel contract",
+  "us": false
+ },
+ "electric-cars-ship-fire-greece": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-21T14:40:16+00:00",
+  "brk_score": 60,
+  "first_seen": "2026-12-21T14:40:16+00:00",
+  "headlines": [
+   "Fire engulfs hundreds of electric cars – The ship had also delivered cars to Greece"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-21T14:40:16+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNmZ2M2hCUEFOS09GY0dTT1VyRVlmWmhDSk4waFJ1MmtZWS1DcWpLNmwtQXRzQm1TRE5WZnI5RnotRHdWWThQRExOQnRHS1pWRmtnTDY5T25udWZDWlZrTTRyQVU1dkd2ZnZTMkM5NGxMeFZ2a2FvN2ZyX0Y2WmNFek1aMkY4THJoZDIzZllCX3A5ZnhsWjhyMEJ3QU9fLWpZdGpXaU8zMFdTSVFVTjZQNkVKM19RTDVLOHc?oc=5",
+   "published": "2026-12-21T14:19:39+00:00",
+   "title": "Fire engulfs hundreds of electric cars – The ship had also delivered cars to Greece"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNmZ2M2hCUEFOS09GY0dTT1VyRVlmWmhDSk4waFJ1MmtZWS1DcWpLNmwtQXRzQm1TRE5WZnI5RnotRHdWWThQRExOQnRHS1pWRmtnTDY5T25udWZDWlZrTTRyQVU1dkd2ZnZTMkM5NGxMeFZ2a2FvN2ZyX0Y2WmNFek1aMkY4THJoZDIzZllCX3A5ZnhsWjhyMEJ3QU9fLWpZdGpXaU8zMFdTSVFVTjZQNkVKM19RTDVLOHc?oc=5",
+  "names": [],
+  "one_line": "A massive fire engulfed hundreds of electric cars aboard a cargo vessel that had previously delivered vehicles to Greece.",
+  "recent": [
+   {
+    "published": "2026-12-21T14:19:39+00:00",
+    "source": "ProtoThema English",
+    "trade": false
+   }
+  ],
+  "score": 60,
+  "sources": [
+   "ProtoThema English"
+  ],
+  "title": "Fire engulfs hundreds of electric cars – The ship had also delivered cars to Greece",
+  "topic": "Fire engulfs electric cars on ship",
   "us": false
  },
  "ellipal-titan-pqc-upgrade": {
@@ -19631,28 +19717,37 @@
   "breaking": false,
   "first_seen": "2026-12-21T13:04:53+00:00",
   "headlines": [
-   "Indian Coast Guard Inducts Samudra Prachet, Its Second Indigenous Pollution Control Vessel"
+   "Indian Coast Guard Inducts Samudra Prachet, Its Second Indigenous Pollution Control Vessel",
+   "Indian Coast Guard commissions ICGS Aparajit, completes ₹473 crore patrol-ship programme"
   ],
   "hot": null,
-  "last_seen": "2026-12-21T13:04:53+00:00",
+  "last_seen": "2026-12-21T14:40:16+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5VRmE5eGVKanBaUS1ZWUlYNTNMbWpJSlFTODZKNDNKV282YTFjYU9iRVR0VmRtdHhRejRXZWtOWkZIMjhDZnJZNnIxUHVUV2VkbWZ5TjN6VDlkQ1o4a012RWsteTRNd2xkQ002emJVUUFKOURRcmlB?oc=5",
-   "published": "2026-12-21T12:20:11+00:00",
-   "title": "Indian Coast Guard Inducts Samudra Prachet, Its Second Indigenous Pollution Control Vessel"
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOdERVdUtZbmdUbEN5RHV5TDBkLTR5R194dE51T3dER0lBU29Eal9JVGFaVERFeDB6OHNvMGMxUFhkWFY3UWNXUVU0UWN5MjJUTlVZV2xqOXVCOVJWdUxyckNmcWM5Mk5QQndjS2ZpZmVSTV90NDF5c0VQVkpodnh2RDV3RTgtRW56bE5xU2w4UnZEeGwySzBoNXJnUzRISTliSGs3MFBYdWV0REhoUE1JYWtxRG9RczFVdG94ZjROZ2FoV1cxSXE4OEp4VG14cmhGM3hXWUlR?oc=5",
+   "published": "2026-12-21T14:39:19+00:00",
+   "title": "Indian Coast Guard commissions ICGS Aparajit, completes ₹473 crore patrol-ship programme"
   },
   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5VRmE5eGVKanBaUS1ZWUlYNTNMbWpJSlFTODZKNDNKV282YTFjYU9iRVR0VmRtdHhRejRXZWtOWkZIMjhDZnJZNnIxUHVUV2VkbWZ5TjN6VDlkQ1o4a012RWsteTRNd2xkQ002emJVUUFKOURRcmlB?oc=5",
-  "names": [],
+  "names": [
+   "ICGS Aparajit"
+  ],
   "one_line": "The Indian Coast Guard inducted its second indigenous pollution control vessel, Samudra Prachet.",
   "recent": [
    {
     "published": "2026-12-21T12:20:11+00:00",
     "source": "Marine Insight",
     "trade": false
+   },
+   {
+    "published": "2026-12-21T14:39:19+00:00",
+    "source": "India Sentinels",
+    "trade": false
    }
   ],
   "score": 25,
   "sources": [
-   "Marine Insight"
+   "Marine Insight",
+   "India Sentinels"
   ],
   "title": "Indian Coast Guard Inducts Samudra Prachet, Its Second Indigenous Pollution Control Vessel",
   "topic": "Indian Coast Guard new vessel",
@@ -21173,6 +21268,39 @@
   "topic": "Local obituary notice",
   "us": true
  },
+ "jsi-alliance-reef-loading-platform": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-21T14:40:16+00:00",
+  "headlines": [
+   "JSI Alliance Completes Installation of REEF Loading Platform"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-21T14:40:16+00:00",
+  "latest": {
+   "link": "https://www.marinelink.com/news/jsi-alliance-completes-installation-reef-545250",
+   "published": "2026-12-21T14:27:34+00:00",
+   "title": "JSI Alliance Completes Installation of REEF Loading Platform"
+  },
+  "link": "https://www.marinelink.com/news/jsi-alliance-completes-installation-reef-545250",
+  "names": [],
+  "one_line": "The JSI Alliance completed the transport and installation of a loading platform module at a Canadian energy export facility.",
+  "recent": [
+   {
+    "published": "2026-12-21T14:27:34+00:00",
+    "source": "MarineLink",
+    "trade": true
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "MarineLink"
+  ],
+  "title": "JSI Alliance Completes Installation of REEF Loading Platform",
+  "topic": "REEF loading platform installation Canada",
+  "us": false
+ },
  "jurupa-freeway-motorcycle-collision": {
   "alerted": null,
   "big_sent": false,
@@ -22643,19 +22771,19 @@
   "eff": 75,
   "first_seen": "2026-12-17T18:43:43+00:00",
   "headlines": [
-   "Explore a centuries-old Lake Superior shipwreck through underwater photos",
    "The New York Times. . A team of historians and researchers have discovered a cargo ship that sank in Lake Superior nearly 150 years ago. https://nyti.ms/49xf1Ti",
    "A team of historians and researchers have discovered a cargo ship that sank in Lake Superior nearly 150 years ago. https://nyti.ms/49xf1Ti",
    "Video: Ship That Sank in Lake Superior in 1880 Is Found Intact and Upright",
    "Underwater explorers accidentally find pristine 19th Century shipwreck while searching for downed jet in Lake Superior",
-   "Great Lakes Shipwreck Historical Society discovers wooden schooner sunk in 1880"
+   "Great Lakes Shipwreck Historical Society discovers wooden schooner sunk in 1880",
+   "Explorers find ship off Michigan that sank with more than 2,000 kegs of black powder"
   ],
   "hot": "lake-superior-wreck-discovery-19th-century",
-  "last_seen": "2026-12-21T12:13:11+00:00",
+  "last_seen": "2026-12-21T14:40:16+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdFFHbThuRU92Y09PMTBfbFlFckVSNVA4Rlo1WlZ3eE5MX1VVRVZpNXdDQm1oU25POXJuMXFuaXFSdGgzSTlJd2dqcUpLRFAtMHZxMEhsTEp6OXl0M0tCcmVJUi1Cc2s1T1V2eW1GOHJtSHptZEFLaWV3X240SzV4UkJfVHVIaTFfeXNCeGN1U2RTbXVz?oc=5",
-   "published": "2026-12-21T06:37:46+00:00",
-   "title": "Underwater explorers accidentally find pristine 19th Century shipwreck while searching for downed jet in Lake Superior"
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOOXF5cWhNT1FLTFhpR21Day1sRjNlOFNpMnZRZ19RcC1SdjdjTFRlM0Fkd0tJTGNiOWoyUVJFSEo4S2s5eGZ4LTE4VlRDMHkyQ2NNZXZRcG1yU3VWNG1Odm9WRDJ2VmN1Z3hTM2lNRktsblFwWXlQc3lhR093Qll2a3lKdC16NkdoVi1Na3FXbVRhWEhsNXc?oc=5",
+   "published": "2026-12-21T13:46:00+00:00",
+   "title": "Explorers find ship off Michigan that sank with more than 2,000 kegs of black powder"
   },
   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcTRiZmpuUVBSbWJ1TmNUc2pZRUFsMno2WVRudDB5RmVoLVNPeDN4WU43YV9EdTFJd2hOR1pfVnE4SHFjeEFuUGlkS3o4OVZlQmR1S2M4RDJUSVA1dkFwWmp4eXY1QkZuNE5WX21tQkxYWE1CS0cxOS1YbDFucmM4NG9PdFlSSEhkaGNN?oc=5",
   "names": [],
@@ -22664,6 +22792,11 @@
    {
     "published": "2026-12-21T06:37:46+00:00",
     "source": "Daily Mail",
+    "trade": false
+   },
+   {
+    "published": "2026-12-21T13:46:00+00:00",
+    "source": "Yahoo",
     "trade": false
    }
   ],
@@ -22685,7 +22818,8 @@
    "USA Today",
    "Facebook",
    "Daily Mail",
-   "dailypress.net"
+   "dailypress.net",
+   "Yahoo"
   ],
   "title": "Video: Ship That Sank in Lake Superior in 1880 Is Found Intact and Upright",
   "topic": "Lake Superior historic schooner found",
@@ -31554,12 +31688,12 @@
   "yt": [
    {
     "channel": "Vibe with Mike ⚓️",
-    "hours": 134,
+    "hours": 135,
     "id": "M9Kb24iwgYM",
     "published": "2026-12-15T23:29:31+00:00",
     "ratio": 2.2,
     "title": "⚓ Captain Retires: Largest Great Lakes Ship in Duluth Snow",
-    "views": 136666
+    "views": 136869
    }
   ]
  },
@@ -35855,12 +35989,12 @@
   "yt": [
    {
     "channel": "Historic Travels",
-    "hours": 68,
+    "hours": 70,
     "id": "eAcQJQ-IhaM",
     "published": "2026-12-18T16:54:45+00:00",
-    "ratio": 2.1,
+    "ratio": 2.2,
     "title": "THEY GOT INSIDE BRITANNIC WRECK (complete series)",
-    "views": 73956
+    "views": 74217
    }
   ]
  },
@@ -42715,12 +42849,12 @@
   "yt": [
    {
     "channel": "Final Berth",
-    "hours": 159,
+    "hours": 160,
     "id": "0FEbpcfV0d4",
     "published": "2026-12-14T22:45:28+00:00",
     "ratio": 2.5,
     "title": "How Did USS Batfish End Up This Far Inland?",
-    "views": 47213
+    "views": 47245
    }
   ]
  },
@@ -45422,12 +45556,12 @@
   "yt": [
    {
     "channel": "Embrace Today",
-    "hours": 96,
+    "hours": 98,
     "id": "5QwCRAbR-Oc",
     "published": "2026-12-17T13:00:22+00:00",
     "ratio": 1.8,
     "title": "Cruise Casual Goes to Far! Cruise News",
-    "views": 60670
+    "views": 60836
    }
   ]
  },
@@ -45468,12 +45602,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 23,
+    "hours": 25,
     "id": "47a6wDfNC_M",
     "published": "2026-12-20T14:00:06+00:00",
     "ratio": 1.4,
     "title": "Most Incredible Cruise Ship Videos Ever Captured in 2026, Ep 14",
-    "views": 68646
+    "views": 68283
    }
   ]
  },
@@ -45533,12 +45667,12 @@
   "yt": [
    {
     "channel": "Final Berth",
-    "hours": 208,
+    "hours": 209,
     "id": "2limGUPBX7A",
     "published": "2026-12-12T21:45:21+00:00",
     "ratio": 2.5,
     "title": "Where Are All 12 Hamilton-Class Cutters Now?",
-    "views": 47205
+    "views": 47381
    }
   ]
  },
@@ -45582,12 +45716,12 @@
    },
    {
     "channel": "Unreal Zone",
-    "hours": 119,
+    "hours": 121,
     "id": "en050LEYOZw",
     "published": "2026-12-16T14:00:03+00:00",
-    "ratio": 1.4,
+    "ratio": 1.5,
     "title": "Idiots in Boats Caught on Camera | Ep. 33 (Best of 2026)",
-    "views": 70885
+    "views": 71056
    },
    {
     "channel": "Unreal Zone",
@@ -45631,21 +45765,21 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 191,
+    "hours": 193,
     "id": "X9JkkYPwxrc",
     "published": "2026-12-13T13:59:33+00:00",
     "ratio": 4.0,
     "title": "Idiots in Boats Caught on Camera | Ep. 31 (Best of 2026)",
-    "views": 194129
+    "views": 194786
    },
    {
     "channel": "Unreal Zone",
-    "hours": 71,
+    "hours": 73,
     "id": "iccmuTyekGc",
     "published": "2026-12-18T14:00:14+00:00",
     "ratio": 2.0,
     "title": "Idiots in Boats Caught on Camera | Ep. 34 (Best of 2026)",
-    "views": 99871
+    "views": 100111
    },
    {
     "channel": "Unreal Zone",
@@ -45683,12 +45817,12 @@
   "yt": [
    {
     "channel": "Shaft Alley",
-    "hours": 39,
+    "hours": 41,
     "id": "reGApIzZ6fg",
     "published": "2026-12-19T22:00:10+00:00",
-    "ratio": 1.9,
+    "ratio": 2.0,
     "title": "John Wayne's Yacht Was a World War II Minesweeper — Is She Still Sailing?",
-    "views": 79834
+    "views": 81490
    }
   ]
  },
@@ -45714,12 +45848,12 @@
   "yt": [
    {
     "channel": "Maritime Ledger",
-    "hours": 105,
+    "hours": 106,
     "id": "Xpl3qJgNr1s",
     "published": "2026-12-17T04:00:34+00:00",
     "ratio": 11.2,
     "title": "How Philippines Built a Fishing Powerhouse (without anyone noticing)",
-    "views": 41491
+    "views": 41580
    }
   ]
  },
@@ -45745,12 +45879,12 @@
   "yt": [
    {
     "channel": "Cruise News Today",
-    "hours": 97,
+    "hours": 98,
     "id": "62UmQnIcGLE",
     "published": "2026-12-17T12:29:20+00:00",
     "ratio": 1.6,
     "title": "Royal Caribbean Cracks Down on Cruise Passengers",
-    "views": 74076
+    "views": 74212
    }
   ]
  },

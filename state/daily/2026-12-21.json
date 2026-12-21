@@ -1,5 +1,5 @@
 {
- "ai_calls": 202,
+ "ai_calls": 204,
  "alerts": [],
  "blocked": [
   {
@@ -336,6 +336,16 @@
    "conf": 90,
    "reason": "War-linked sanctions targeting Iran and its shadow fleet tankers",
    "title": "US imposes new Iran-related sanctions and delists nine tankers"
+  },
+  {
+   "conf": 75,
+   "reason": "Tanker struck by unknown object off Oman in a region affected by Middle East shipping threats",
+   "title": "Unknown Object Strikes Tanker Off Oman; Crew Safe, UK Maritime Agency Says"
+  },
+  {
+   "conf": 90,
+   "reason": "Iranian military warnings regarding ongoing regional armed conflict",
+   "title": "Iranian Guards Warn UAE of Further Response if Military Actions Continue"
   }
  ],
  "items": [
@@ -1374,6 +1384,62 @@
    "story": "portland-residential-alarm",
    "title": "Residential alarm on Southwest 25th Avenue, Portland OR",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 50,
+   "story": "coast-guard-medevac-cruise-ship",
+   "title": "Coast Guard medically evacuates 69-year-old from cruise ship to Broward Health",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "china-deep-submersible-tests",
+   "title": "Research vessel returns after Jiaolong’s two dives below 7,000 meters",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "anderson-county-pedestrian-fatal-crash",
+   "title": "Pedestrian Killed on East Shockley Ferry Road in Anderson County",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 65,
+   "story": "lake-superior-wreck-discovery-19th-century",
+   "title": "Explorers find ship off Michigan that sank with more than 2,000 kegs of black powder",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "coast-guard-cocaine-seizure-pacific",
+   "title": "Operation Trident: Colombia Deals Blow to Drug Trafficking in Pacific, Seizes More Than 16 Tons of Narcotics",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 60,
+   "story": "electric-cars-ship-fire-greece",
+   "title": "Fire engulfs hundreds of electric cars – The ship had also delivered cars to Greece",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "indian-coast-guard-pollution-control-vessel",
+   "title": "Indian Coast Guard commissions ICGS Aparajit, completes ₹473 crore patrol-ship programme",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "jsi-alliance-reef-loading-platform",
+   "title": "JSI Alliance Completes Installation of REEF Loading Platform",
+   "us": false
   }
  ],
  "morning_sent": true,
