@@ -1,5 +1,5 @@
 {
- "ai_calls": 153,
+ "ai_calls": 180,
  "alerts": [],
  "blocked": [
   {
@@ -306,6 +306,11 @@
    "conf": 75,
    "reason": "Relates to geopolitical security threats and protection of key global shipping lanes.",
    "title": "Eight nations call for protection of key global shipping routes"
+  },
+  {
+   "conf": 90,
+   "reason": "US military strike on a suspected drug vessel in the Eastern Pacific",
+   "title": "3 People Rescued After US Strike On Suspected Drug Vessel In Eastern Pacific"
   }
  ],
  "items": [
@@ -1155,6 +1160,20 @@
    "story": "historic-arctic-shipwreck-survival",
    "title": "With their ship sinking in Arctic Ocean this might be history’s greatest survival story",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "kuala-perlis-ferry-building-crash",
+   "title": "Ferry Carrying Over 60 Vehicles Hits Kuala Perlis Jetty In Malaysia Causing RM300,000 Damage",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "ship-masts-educational-guide",
+   "title": "Go With the Flow Part 3: Proper Use of Current to Save Time and Money",
+   "us": false
   }
  ],
  "morning_sent": true,
@@ -1166,7 +1185,8 @@
   "small-plane-parachute-landing-buckingham",
   "ecuador-peru-el-nino-mudslide-deaths",
   "florida-learjet-crash-final-minutes",
-  "seatac-airport-snow-ground-stop"
+  "seatac-airport-snow-ground-stop",
+  "seatac-snow-ice-airport-shutdown"
  ],
  "yt_searches": 0
 }

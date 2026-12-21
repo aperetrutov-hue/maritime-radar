@@ -5261,5 +5261,34 @@
    "sudden"
   ],
   "what": "Hundreds of passengers were stranded on planes at Sea-Tac Airport as a sudden snowstorm led to over 500 flight cancellations."
+ },
+ {
+  "alts": [],
+  "at": "2026-12-21T12:52:12+00:00",
+  "id": [
+   "seatac"
+  ],
+  "key": "seatac-snow-ice-airport-shutdown",
+  "kind": "event",
+  "niche": "FLIGHT",
+  "src": "first",
+  "tid": [
+   "seatac"
+  ],
+  "tk": [
+   "airport",
+   "down",
+   "ground",
+   "holiday",
+   "runway",
+   "shut",
+   "snow",
+   "stop",
+   "stranding",
+   "thousand",
+   "traveler",
+   "triggering"
+  ],
+  "what": "Snow and ice shut down Sea-Tac Airport runways, triggering FAA ground stops and stranding thousands of holiday travelers."
  }
 ]
