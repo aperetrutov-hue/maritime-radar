@@ -1,5 +1,5 @@
 {
- "ai_calls": 50,
+ "ai_calls": 51,
  "alerts": [],
  "blocked": [
   {
@@ -56,6 +56,16 @@
    "conf": 100,
    "reason": "Oil tankers catching fire after striking sea mines during navigation",
    "title": "Two Oil Tankers Catch Fire After Striking Sea Mines While Navigating Unauthorised Routes Through Strait Of"
+  },
+  {
+   "conf": 90,
+   "reason": "Seafarers safe after armed conflict-related tanker attacks near Iraq and Red Sea",
+   "title": "40 Indian Seafarers Safe After Tanker Attacks Near Iraq, Red Sea"
+  },
+  {
+   "conf": 80,
+   "reason": "Ukrainian scientist imprisoned by Russia amidst the ongoing war",
+   "title": "Ukrainian Antarctic Scientist Sentenced to 14 Years in a Russian Prison"
   }
  ],
  "items": [
@@ -282,6 +292,90 @@
    "story": "coal-vessel-sinks-sundarbans",
    "title": "Coal-laden vessel remains submerged for six days, raising Sundarbans pollution fears",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "temerloh-fuel-tanker-car-crash",
+   "title": "Tanker driver killed after crashing into parked trailer near Vadodara: Cabin crushed in impact, boiler comp...",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "coast-guard-medevac-cruise-ship",
+   "title": "PCG evacuates Chinese ship captain with heart palpitations off Eastern Samar",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "local-matters-retirement",
+   "title": "Fresh out of jail and back in a white coat? Woman allegedly poses as doctor again at Serdang clinic",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 5,
+   "story": "flanagan-road-medical-incident",
+   "title": "Outside gas leak reported near Ferry Road, Fredericksburg VA",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "bengal-mine-disaster-body-retrieved",
+   "title": "Pike River: Man charged with 29 counts of manslaughter being extradited this week",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "social-media-post",
+   "title": "The New York Times. . Play on the weekends.",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "rugby-match-report",
+   "title": "Wellington Phoenix women preview their match against Brisbane Roar",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "titanic-movie-anniversary-parade",
+   "title": "Titanic on OTT: When and where to watch Kalaiyarasan-Anandhi's much-delayed film",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "lake-superior-wreck-discovery-19th-century",
+   "title": "Video: Ship That Sank in Lake Superior in 1880 Is Found Intact and Upright",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 60,
+   "story": "lampedusa-migrant-shipwreck-dec-2026",
+   "title": "20 dead after refugee boat sinks off Lampedusa",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "halima-shipwreck-artemisa-reef-damage",
+   "title": "Underwater Footage Exposes Extensive Damage to Artemisa Reefs Following Halima Shipwreck",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 70,
+   "story": "coast-guard-cocaine-seizure-pacific",
+   "title": "US Coast Guard seizes 5,650 kg of cocaine in Eastern Pacific",
+   "us": true
   }
  ],
  "morning_sent": false,
