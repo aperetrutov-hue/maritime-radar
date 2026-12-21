@@ -20030,29 +20030,35 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-17T23:46:29+00:00",
-  "brk_score": 75,
+  "brk_at": "2026-12-21T09:07:30+00:00",
+  "brk_score": 85,
   "eff": 79,
   "first_seen": "2026-12-16T12:40:19+00:00",
   "headlines": [
-   "PCG sea marshals bag IMO award for saving 300 in Basilan ferry sinking",
    "Philippine rescuers pull more victims from charred ferry",
    "PCG sea marshals cited by IMO for rescuing 316 passengers from sinking vessel off Basilan",
    "One dead, 172 rescued as second ferry in days catches fire in Indonesia",
    "Indonesia resumes search for 53 shipwreck victims missing since Sept",
-   "Dozens missing after ferry sinks in Indonesia's Lake Toba"
+   "Dozens missing after ferry sinks in Indonesia's Lake Toba",
+   "Indonesia lists 180 missing on doomed ferry, launches underwater search"
   ],
   "hot": "indonesia-ferry-capsizes",
-  "last_seen": "2026-12-20T03:50:30+00:00",
+  "last_seen": "2026-12-21T09:07:30+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUnFxRjBnTVJvTHZpeE5Rci1STWpWVXFGNXoyOXFOZ3dWajhkYXhJdXlhQnpjeGxOZzRpOWJaQkNOVHhWeU9kVklHM3JQWnNmeTVmTzNyanp2ZWZGakFUUWxEWTE2VUFHX1RZZjFZM2VrTkQzQWVYanpfZ0ttMXlSd0t2d1dPNEYxX2dzczEwbVE5WVo2RWNyOUxlSnotb3lZTFpxUXY1U01SU3M?oc=5",
-   "published": "2026-12-19T15:10:54+00:00",
-   "title": "Dozens missing after ferry sinks in Indonesia's Lake Toba"
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMDFNV1hKMURSMklJSGJYN01BWGo1VGx0a0Y3MXMxWGpIRUxQdjFrNnNicHg1Uk5sTFM2LTFMUFFSXzVnRUtOdnZQNWF3WTNuQzl4UHFwRTl2M2RTemhjeFhlMWhUUWdOYkgyTmdoOFlESTBUWThKM1JCTE9EY21jVUpKb21QbF9WRFFpZ3pFTWhzTVB2RFBkYjJYMkJ3T0RwcHJKYVhmb0cxbmFrSXc?oc=5",
+   "published": "2026-12-21T00:37:31+00:00",
+   "title": "Indonesia lists 180 missing on doomed ferry, launches underwater search"
   },
   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUnFxRjBnTVJvTHZpeE5Rci1STWpWVXFGNXoyOXFOZ3dWajhkYXhJdXlhQnpjeGxOZzRpOWJaQkNOVHhWeU9kVklHM3JQWnNmeTVmTzNyanp2ZWZGakFUUWxEWTE2VUFHX1RZZjFZM2VrTkQzQWVYanpfZ0ttMXlSd0t2d1dPNEYxX2dzczEwbVE5WVo2RWNyOUxlSnotb3lZTFpxUXY1U01SU3M?oc=5",
   "names": [],
   "one_line": "Dozens of people are missing after a ferry sinks in Indonesia's Lake Toba.",
-  "recent": [],
+  "recent": [
+   {
+    "published": "2026-12-21T00:37:31+00:00",
+    "source": "Yeni Safak English",
+    "trade": false
+   }
+  ],
   "score": 85,
   "sources": [
    "Philippine News Agency",
@@ -23900,6 +23906,33 @@
   "title": "Retirement – Best present of all",
   "topic": "Local retirement story",
   "us": false
+ },
+ "local-traffic-stop": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-21T09:07:30+00:00",
+  "headlines": [
+   "Driver refuses to stop for traffic stop in Seymour, Seymour CT"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-21T09:07:30+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcXJwak0tSFo1OG9BRHJHUEJXQjlVcl9uQWhYVU9hZXp4ejUyN1ZpTV9icXU4X3RveUNMMjhxMmlMdTNBMlBIUkZYUG9qOHdHYzZjX2xtZHpUSFkyRzdZaFhuWDBIOUIxS1ZYaEFWdDR2RVhPZGFfY3hfbVVsYlB2aTZkMjdNY2NXY0hnbXpYblM2Y1pRYTJpLUtfU3Fld3BVSEo5d2t0cVctbWtEZG8xU05rMFZIQjExM1BN?oc=5",
+   "published": "2026-12-20T16:57:19+00:00",
+   "title": "Driver refuses to stop for traffic stop in Seymour, Seymour CT"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcXJwak0tSFo1OG9BRHJHUEJXQjlVcl9uQWhYVU9hZXp4ejUyN1ZpTV9icXU4X3RveUNMMjhxMmlMdTNBMlBIUkZYUG9qOHdHYzZjX2xtZHpUSFkyRzdZaFhuWDBIOUIxS1ZYaEFWdDR2RVhPZGFfY3hfbVVsYlB2aTZkMjdNY2NXY0hnbXpYblM2Y1pRYTJpLUtfU3Fld3BVSEo5d2t0cVctbWtEZG8xU05rMFZIQjExM1BN?oc=5",
+  "names": [],
+  "one_line": "A driver refused to stop for a traffic stop in Seymour, Connecticut.",
+  "recent": [],
+  "score": 10,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Driver refuses to stop for traffic stop in Seymour, Seymour CT",
+  "topic": "Local traffic stop",
+  "us": true
  },
  "london-santa-charity-run": {
   "alerted": null,

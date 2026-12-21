@@ -1,5 +1,5 @@
 {
- "ai_calls": 104,
+ "ai_calls": 105,
  "alerts": [],
  "blocked": [
   {
@@ -770,6 +770,20 @@
    "score": 25,
    "story": "sweden-lulea-class-frigates-gun",
    "title": "Naval gun selected for Sweden's Lulea-class frigates",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "local-traffic-stop",
+   "title": "Driver refuses to stop for traffic stop in Seymour, Seymour CT",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "indonesia-ferry-capsizes",
+   "title": "Indonesia lists 180 missing on doomed ferry, launches underwater search",
    "us": false
   }
  ],
