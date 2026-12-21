@@ -3132,18 +3132,19 @@
   "headlines": [
    "Lebanese Judge Issues Long-awaited Indictment over 2020 Port Blast",
    "Lebanese Judge Issues 2020 Beirut Port Blast Indictment",
-   "Long-awaited indictment issued over 2020 Beirut port explosion"
+   "Long-awaited indictment issued over 2020 Beirut port explosion",
+   "Lebanon Arrests Ex-Government and Military in 2020 Port Explosion Probe"
   ],
   "hot": null,
-  "last_seen": "2026-12-21T18:33:57+00:00",
+  "last_seen": "2026-12-21T20:41:17+00:00",
   "latest": {
-   "link": "https://www.bairdmaritime.com/security/incidents/long-awaited-indictment-issued-over-2020-beirut-port-explosion",
-   "published": "2026-12-21T18:31:35+00:00",
-   "title": "Long-awaited indictment issued over 2020 Beirut port explosion"
+   "link": "https://maritime-executive.com/article/lebanon-arrests-ex-government-and-military-in-2020-port-explosion-probe",
+   "published": "2026-12-21T20:37:48+00:00",
+   "title": "Lebanon Arrests Ex-Government and Military in 2020 Port Explosion Probe"
   },
-  "link": "https://gcaptain.com/lebanese-judge-issues-long-awaited-indictment-over-2020-port-blast/",
+  "link": "https://maritime-executive.com/article/lebanon-arrests-ex-government-and-military-in-2020-port-explosion-probe",
   "names": [],
-  "one_line": "A Lebanese judge issues a long-awaited indictment regarding the devastating 2020 Beirut port explosion.",
+  "one_line": "Lebanese authorities have arrested former government and military officials in an ongoing probe into the 2020 Beirut port explosion.",
   "recent": [
    {
     "published": "2026-12-21T16:42:26+00:00",
@@ -3159,17 +3160,23 @@
     "published": "2026-12-21T18:31:35+00:00",
     "source": "Baird Maritime",
     "trade": true
+   },
+   {
+    "published": "2026-12-21T20:37:48+00:00",
+    "source": "The Maritime Executive",
+    "trade": true
    }
   ],
-  "score": 35,
+  "score": 45,
   "sources": [
    "gCaptain",
    "MarineLink",
-   "Baird Maritime"
+   "Baird Maritime",
+   "The Maritime Executive"
   ],
-  "title": "Lebanese Judge Issues Long-awaited Indictment over 2020 Port Blast",
+  "title": "Lebanon Arrests Ex-Government and Military in 2020 Port Explosion Probe",
   "topic": "Beirut port blast indictment",
-  "us": false
+  "us": true
  },
  "belfast-titanic-quarter-whiskey-bottling": {
   "alerted": null,

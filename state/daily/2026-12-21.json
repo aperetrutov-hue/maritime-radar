@@ -1,5 +1,5 @@
 {
- "ai_calls": 384,
+ "ai_calls": 386,
  "alerts": [],
  "blocked": [
   {
@@ -2140,6 +2140,13 @@
    "score": 0,
    "story": "columbia-county-townhouse-fire",
    "title": "Columbia County crews battle townhouse fire",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "beirut-port-blast-indictment",
+   "title": "Lebanon Arrests Ex-Government and Military in 2020 Port Explosion Probe",
    "us": true
   }
  ],
