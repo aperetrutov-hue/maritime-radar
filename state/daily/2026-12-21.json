@@ -1,5 +1,5 @@
 {
- "ai_calls": 18,
+ "ai_calls": 23,
  "alerts": [],
  "blocked": [
   {
@@ -26,6 +26,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Pentagon Confirms 4 Killed in Caribbean Drug Boat Strike"
+  },
+  {
+   "conf": 90,
+   "reason": "Tanker attack resulting in missing crew members",
+   "title": "2 Pakistanis missing after tanker attack"
   }
  ],
  "items": [
@@ -91,11 +96,33 @@
    "story": "kuala-perlis-ferry-building-crash",
    "title": "Ferry carrying 66 vehicles crashes into Kuala Perlis terminal, Malaysia News",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "godzilla-anime-movie-review",
+   "title": "The Godzilla Movie Where Humanity Comes Home 20,000 Years Too Late",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "sri-lanka-navy-seizes-indian-boat",
+   "title": "Coast Guard intercepts Indian dhow with Kendu leaves off Chilaw",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "hawkes-bay-cruise-passenger-overboard",
+   "title": "Police suspend search for missing cruise ship passenger off Māhia",
+   "us": false
   }
  ],
  "morning_sent": false,
  "world_sent": [
-  "mesa-police-shooting-armed-teen-bodycam"
+  "mesa-police-shooting-armed-teen-bodycam",
+  "golden-bc-avalanche-calgary-boy-killed"
  ],
  "yt_searches": 0
 }

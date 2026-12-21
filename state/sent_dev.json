@@ -2320,12 +2320,29 @@
     "rockslide",
     "shut",
     "state"
+   ],
+   [
+    "64",
+    "approach",
+    "down",
+    "governor",
+    "interstate",
+    "keep",
+    "leader",
+    "massive",
+    "phased",
+    "rockslide",
+    "shared",
+    "shut",
+    "state",
+    "virginia"
    ]
   ],
   "at": "2026-12-16T19:46:51+00:00",
   "id": [
    "abigail",
    "afton",
+   "gov",
    "i64",
    "spanberger",
    "virginia"
@@ -2336,7 +2353,9 @@
   "src": "first",
   "tid": [
    "afton",
+   "gov",
    "i64",
+   "spanberger",
    "virginia"
   ],
   "tk": [
@@ -4174,6 +4193,19 @@
     "massive",
     "sinkhole",
     "water"
+   ],
+   [
+    "136",
+    "burst",
+    "creating",
+    "main",
+    "massive",
+    "resident",
+    "restored",
+    "service",
+    "sinkhole",
+    "water",
+    "year"
    ]
   ],
   "at": "2026-12-19T12:54:08+00:00",
@@ -4248,6 +4280,11 @@
     "located",
     "missing",
     "successfully"
+   ],
+   [
+    "fled",
+    "missing",
+    "protection"
    ]
   ],
   "at": "2026-12-19T18:25:00+00:00",
@@ -4255,6 +4292,9 @@
    "american",
    "canada",
    "hackers",
+   "hampshire",
+   "massport",
+   "quebec",
    "russia"
   ],
   "key": "missing-hacker-plane-found-canada",
@@ -4641,5 +4681,30 @@
    "toll"
   ],
   "what": "Authorities confirmed a death toll of 8 people, including 2 children, following the building collapse in Brooklyn."
+ },
+ {
+  "alts": [],
+  "at": "2026-12-21T00:45:14+00:00",
+  "id": [
+   "calgary",
+   "golden"
+  ],
+  "key": "golden-bc-avalanche-calgary-boy-killed",
+  "kind": "event",
+  "niche": "DISASTER",
+  "src": "first",
+  "tid": [
+   "calgary",
+   "golden"
+  ],
+  "tk": [
+   "14",
+   "avalanche",
+   "died",
+   "father",
+   "snowmobiling",
+   "year"
+  ],
+  "what": "A 14-year-old Calgary boy died in an avalanche near Golden, B.C., while snowmobiling with his father."
  }
 ]
