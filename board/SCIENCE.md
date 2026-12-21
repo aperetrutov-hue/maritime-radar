@@ -1,4 +1,4 @@
-# News board — Mon 21 Dec 07:32 Vilnius
+# News board — Mon 21 Dec 08:01 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -17,16 +17,16 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 3 outlets · first report 19 h ago · [news](https://news.google.com/rss/articles/CBMikwFBVV95cUxOUktKUktsczV6elowNGsyOFRxbS1HRUE5dDJKNlpnLUVHM0w2MktUNDlORUIxTnJtcWtwaENmaTByVzRJai1ySTFJcDZxUHdSdk5VWVprdk41X29uZnV2S0dsZVNVdS1qN2pXelZFaEtTelczdzZ2Q2pxN2xtS19LbDVqc043UHoySF9Pb0FjREttREk?oc=5)
 - **52** 🇺🇸 📹 **New U.S. land mammal Colorado shrew discovered** — The Colorado shrew is the first new U.S. land mammal discovered in the field in 88 years, weighing less than a nickel.
   - Angle: First New U.S. Land Mammal Found In 88 Years Is Tiny Colorado Shrew · Show: shrew specimen photos
-  - 3 outlets · first report 43 h ago · [news](https://news.google.com/rss/articles/CBMiSEFVX3lxTE44Nk5CU2d3dmlZN3prNWJlM0taWHVrcks5bEZndVA4S2x4Uk5sQlBNS2xFeVZPN0EwbGhqY19UN29Bc19XTU96bw?oc=5)
+  - 3 outlets · first report 44 h ago · [news](https://news.google.com/rss/articles/CBMiSEFVX3lxTE44Nk5CU2d3dmlZN3prNWJlM0taWHVrcks5bEZndVA4S2x4Uk5sQlBNS2xFeVZPN0EwbGhqY19UN29Bc19XTU96bw?oc=5)
 - **49** 🇺🇸 **Colorado fossils show post dinosaur recovery** — Colorado trace fossils and burrows reveal new details on how life rebuilt after the dinosaur asteroid impact.
   - Angle: Fossil Burrows Show How Colorado Life Recovered After Dinosaur Asteroid · Show: fossils and burrows
   - 3 outlets · first report 19 h ago · [news](https://news.google.com/rss/articles/CBMikwFBVV95cUxOUktKUktsczV6elowNGsyOFRxbS1HRUE5dDJKNlpnLUVHM0w2MktUNDlORUIxTnJtcWtwaENmaTByVzRJai1ySTFJcDZxUHdSdk5VWVprdk41X29uZnV2S0dsZVNVdS1qN2pXelZFaEtTelczdzZ2Q2pxN2xtS19LbDVqc043UHoySF9Pb0FjREttREk?oc=5)
 - **47** 🇺🇸 **First new US land mammal in 88 years Colorado shrew** — A tiny Colorado shrew weighing less than a nickel is the first new US land mammal discovered in the field since 1938.
   - Angle: Tiny Colorado Shrew Discovered as First New U.S. Land Mammal in 88 Years · Show: photos of tiny shrew
-  - 3 outlets · first report 43 h ago · [news](https://news.google.com/rss/articles/CBMiSEFVX3lxTE44Nk5CU2d3dmlZN3prNWJlM0taWHVrcks5bEZndVA4S2x4Uk5sQlBNS2xFeVZPN0EwbGhqY19UN29Bc19XTU96bw?oc=5)
+  - 3 outlets · first report 44 h ago · [news](https://news.google.com/rss/articles/CBMiSEFVX3lxTE44Nk5CU2d3dmlZN3prNWJlM0taWHVrcks5bEZndVA4S2x4Uk5sQlBNS2xFeVZPN0EwbGhqY19UN29Bc19XTU96bw?oc=5)
 - **47** 🇺🇸 **Colorado shrew Sorex miipuvuchi** — The Colorado shrew Sorex miipuvuchi under 3 grams is described as the first new U.S. land mammal since 1938.
   - Angle: Tiny Colorado Shrew is First New U.S. Land Mammal Since 1938 · Show: colorado shrew photos
-  - 3 outlets · first report 43 h ago · [news](https://news.google.com/rss/articles/CBMihwFBVV95cUxPMlpud0VYUmZFWTlObE1fTFdlbUxyLXBGdk80RURCckUzdWREdG00VTRVOHhtWnFSUzVQOHNNZ1A4Mmg3Y0hMSE01YUxRdlFtNDBISWZZblVrYUROTFNBaVBKcG12VlRORHpfNXFETGFfRXQ2cHY1QW5sQngyenRLVkhjNXg3ZFU?oc=5)
+  - 3 outlets · first report 44 h ago · [news](https://news.google.com/rss/articles/CBMihwFBVV95cUxPMlpud0VYUmZFWTlObE1fTFdlbUxyLXBGdk80RURCckUzdWREdG00VTRVOHhtWnFSUzVQOHNNZ1A4Mmg3Y0hMSE01YUxRdlFtNDBISWZZblVrYUROTFNBaVBKcG12VlRORHpfNXFETGFfRXQ2cHY1QW5sQngyenRLVkhjNXg3ZFU?oc=5)
 - **43** 🇺🇸 **Colorado Corral Bluffs fossil discoveries** — Corral Bluffs fossils in Colorado reveal how life recovered after the dinosaur asteroid impact.
   - Angle: Colorado Trace Fossils Show How Life Rebuilt After Dinosaur Asteroid · Show: fossil photos
   - 3 outlets · first report 19 h ago · [news](https://news.google.com/rss/articles/CBMikwFBVV95cUxOUktKUktsczV6elowNGsyOFRxbS1HRUE5dDJKNlpnLUVHM0w2MktUNDlORUIxTnJtcWtwaENmaTByVzRJai1ySTFJcDZxUHdSdk5VWVprdk41X29uZnV2S0dsZVNVdS1qN2pXelZFaEtTelczdzZ2Q2pxN2xtS19LbDVqc043UHoySF9Pb0FjREttREk?oc=5)

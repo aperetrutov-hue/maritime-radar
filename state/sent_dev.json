@@ -3723,6 +3723,18 @@
     "overran",
     "resurfaced",
     "runway"
+   ],
+   [
+    "adequately",
+    "brake",
+    "condition",
+    "incident",
+    "occurred",
+    "overrun",
+    "runway",
+    "slow",
+    "ungrooved",
+    "without"
    ]
   ],
   "at": "2026-12-18T13:06:22+00:00",
@@ -4058,6 +4070,18 @@
     "factory",
     "million",
     "pledged",
+    "toll"
+   ],
+   [
+    "20",
+    "2200",
+    "damaged",
+    "death",
+    "defense",
+    "explosion",
+    "house",
+    "plant",
+    "rise",
     "toll"
    ]
   ],
@@ -4935,5 +4959,82 @@
    "video"
   ],
   "what": "Dramatic video captures a small plane deploying its emergency parachute and landing safely in a Buckingham Township field in Bucks County, Pennsylvania."
+ },
+ {
+  "alts": [
+   [
+    "affecting",
+    "airport",
+    "ground",
+    "heavy",
+    "international",
+    "seattle",
+    "snow",
+    "stop",
+    "tacoma",
+    "thousand",
+    "traveler",
+    "trigger"
+   ]
+  ],
+  "at": "2026-12-21T06:01:58+00:00",
+  "id": [
+   "seatac",
+   "seattletacoma"
+  ],
+  "key": "seatac-airport-snow-ground-stop",
+  "kind": "other",
+  "niche": "FLIGHT",
+  "src": "followup",
+  "tid": [
+   "seatac"
+  ],
+  "tk": [
+   "airport",
+   "canceled",
+   "delayed",
+   "extended",
+   "ground",
+   "heavy",
+   "hundred",
+   "international",
+   "seattle",
+   "snow",
+   "stop",
+   "tacoma"
+  ],
+  "what": "The FAA extended a ground stop and hundreds of flights were canceled or delayed at Seattle-Tacoma International Airport due to heavy snow and ice."
+ },
+ {
+  "alts": [],
+  "at": "2026-12-21T06:01:58+00:00",
+  "id": [
+   "ecuador",
+   "nino",
+   "peru"
+  ],
+  "key": "ecuador-peru-el-nino-mudslide-deaths",
+  "kind": "event",
+  "niche": "DISASTER",
+  "src": "first",
+  "tid": [
+   "ecuador",
+   "nino",
+   "peru"
+  ],
+  "tk": [
+   "19",
+   "21",
+   "displaced",
+   "hundred",
+   "kill",
+   "least",
+   "leaving",
+   "mudslide",
+   "powerful",
+   "rain",
+   "triggered"
+  ],
+  "what": "Powerful mudslides triggered by El Niño rains kill at least 19 in Ecuador and 21 in Peru, leaving hundreds displaced."
  }
 ]
