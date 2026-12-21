@@ -3130,14 +3130,15 @@
   "breaking": false,
   "first_seen": "2026-12-21T17:06:27+00:00",
   "headlines": [
-   "Lebanese Judge Issues Long-awaited Indictment over 2020 Port Blast"
+   "Lebanese Judge Issues Long-awaited Indictment over 2020 Port Blast",
+   "Lebanese Judge Issues 2020 Beirut Port Blast Indictment"
   ],
   "hot": null,
-  "last_seen": "2026-12-21T17:06:27+00:00",
+  "last_seen": "2026-12-21T17:55:04+00:00",
   "latest": {
-   "link": "https://gcaptain.com/lebanese-judge-issues-long-awaited-indictment-over-2020-port-blast/",
-   "published": "2026-12-21T16:42:26+00:00",
-   "title": "Lebanese Judge Issues Long-awaited Indictment over 2020 Port Blast"
+   "link": "https://www.marinelink.com/news/lebanese-judge-issues-beirut-port-blast-545253",
+   "published": "2026-12-21T17:27:22+00:00",
+   "title": "Lebanese Judge Issues 2020 Beirut Port Blast Indictment"
   },
   "link": "https://gcaptain.com/lebanese-judge-issues-long-awaited-indictment-over-2020-port-blast/",
   "names": [],
@@ -3147,11 +3148,17 @@
     "published": "2026-12-21T16:42:26+00:00",
     "source": "gCaptain",
     "trade": true
+   },
+   {
+    "published": "2026-12-21T17:27:22+00:00",
+    "source": "MarineLink",
+    "trade": true
    }
   ],
   "score": 35,
   "sources": [
-   "gCaptain"
+   "gCaptain",
+   "MarineLink"
   ],
   "title": "Lebanese Judge Issues Long-awaited Indictment over 2020 Port Blast",
   "topic": "Beirut port blast indictment",
@@ -5203,34 +5210,42 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-21T17:25:51+00:00",
-  "brk_score": 45,
+  "brk_at": "2026-12-21T17:55:04+00:00",
+  "brk_score": 65,
+  "checked_old": null,
   "first_seen": "2026-12-21T17:25:51+00:00",
   "headlines": [
-   "Storms stir up oil from 1953 shipwreck in northern California, coating seabirds"
+   "Storms stir up oil from 1953 shipwreck in northern California, coating seabirds",
+   "A freighter lying 180 feet down off San Francisco since 1953 is leaking again, and more than 480 seabirds coated in its oil have washed ashore since November, from the same wreck crews sealed in 2002 after pumping out 85,000 gallons"
   ],
   "hot": null,
-  "last_seen": "2026-12-21T17:25:51+00:00",
+  "last_seen": "2026-12-21T17:55:04+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRm1yZnpPaWlaMVlFaHd4LURXZjZHNS1yOTl5cnpYRGlTZjdEVkRmNFdUMXBZbWJicWZRQlZwVmkwQ0tnWnFfQml3RDV1SFI3YUVZd2oxazNWQm01NmJ6OU1aeVVBYmpfNEtYZkk3WEhycUxpdFh1QlJ2YU83ZThjZFJqLVlYeDhWSW9qNUZGT2xxa1ZYQkZWTU13ekoxMDJxVkRV?oc=5",
-   "published": "2026-12-21T17:10:00+00:00",
-   "title": "Storms stir up oil from 1953 shipwreck in northern California, coating seabirds"
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVVM5YW5zTWRXOG94WWdDTm5EbEpfX05KTUNJYjBaZ0M1YTRVT2c3ZGRDS3Q5dWk4OFNZYURSX3ZzWG9kdURHdHlnTWhUQ3dpNU1Cd2FRbUhPY1pzZlRXSEVBTTBPV0hzNUdPR1g1TWtPamhqeHBBc0gtRlZiT2ZnbFl1Xzk?oc=5",
+   "published": "2026-12-21T17:30:00+00:00",
+   "title": "A freighter lying 180 feet down off San Francisco since 1953 is leaking again, and more than 480 seabirds coated in its oil have washed ashore since November, from the same wreck crews sealed in 2002 after pumping out 85,000 gallons"
   },
-  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRm1yZnpPaWlaMVlFaHd4LURXZjZHNS1yOTl5cnpYRGlTZjdEVkRmNFdUMXBZbWJicWZRQlZwVmkwQ0tnWnFfQml3RDV1SFI3YUVZd2oxazNWQm01NmJ6OU1aeVVBYmpfNEtYZkk3WEhycUxpdFh1QlJ2YU83ZThjZFJqLVlYeDhWSW9qNUZGT2xxa1ZYQkZWTU13ekoxMDJxVkRV?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVVM5YW5zTWRXOG94WWdDTm5EbEpfX05KTUNJYjBaZ0M1YTRVT2c3ZGRDS3Q5dWk4OFNZYURSX3ZzWG9kdURHdHlnTWhUQ3dpNU1Cd2FRbUhPY1pzZlRXSEVBTTBPV0hzNUdPR1g1TWtPamhqeHBBc0gtRlZiT2ZnbFl1Xzk?oc=5",
   "names": [],
-  "one_line": "Storms in northern California stirred up oil from a 1953 shipwreck, coating seabirds.",
+  "one_line": "A sunken 1953 freighter off San Francisco is leaking oil again, coating hundreds of seabirds along the coast.",
   "recent": [
    {
     "published": "2026-12-21T17:10:00+00:00",
     "source": "The Guardian",
     "trade": false
+   },
+   {
+    "published": "2026-12-21T17:30:00+00:00",
+    "source": "Autonocion.com",
+    "trade": false
    }
   ],
-  "score": 45,
+  "score": 65,
   "sources": [
-   "The Guardian"
+   "The Guardian",
+   "Autonocion.com"
   ],
-  "title": "Storms stir up oil from 1953 shipwreck in northern California, coating seabirds",
+  "title": "A freighter lying 180 feet down off San Francisco since 1953 is leaking again, and more than 480 seabirds coated in its oil have washed ashore since November, from the same wreck crews sealed in 2002 after pumping out 85,000 gallons",
   "topic": "Shipwreck oil spill California",
   "us": true
  },
@@ -7214,19 +7229,19 @@
   "breaking": false,
   "first_seen": "2026-12-21T10:37:21+00:00",
   "headlines": [
-   "China's manned deep-sea submersible completes 7,000-meter sea trials",
    "China's upgraded submersible completes 7,000-meter dive tests",
    "Xinhua News | China's manned deep-sea submersible completes 7,000-meter sea trials",
    "Research vessel returns after Jiaolong’s two dives below 7,000 meters",
    "China's upgraded Jiaolong submersible completes 7,000-meter-class sea trials",
-   "China's upgraded Jiaolong submersible completes 7,000-meter-class sea trials #CoolChina"
+   "China's upgraded Jiaolong submersible completes 7,000-meter-class sea trials #CoolChina",
+   "Chinese aircraft carrier wraps up record two-month combat training"
   ],
   "hot": null,
-  "last_seen": "2026-12-21T15:38:47+00:00",
+  "last_seen": "2026-12-21T17:55:04+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAwZE5GNHNyQndWQmNLRzllaUNaU2lpU2JLcDBBQmZtcmpfOHZVV2M1WlY1Ul9QbDdkM1ZGVjNvS2RuOEhKVkwzT2tQVkRkaDR4elZ3V1pOZjhabE05WjlTMNIBXEFVX3lxTE80b09TNUh3LUhFUVpxcUJlVXdiSnVOUmtoaE1NdjVTNWI2QTFrcG9MYURlSk56WmtUODhobmgwUlhKUGR6dnctaEl3TkxmbVFmYkJMeUhGNE5GMF9D?oc=5",
-   "published": "2026-12-21T15:20:00+00:00",
-   "title": "China's upgraded Jiaolong submersible completes 7,000-meter-class sea trials #CoolChina"
+   "link": "https://www.bairdmaritime.com/security/naval/naval-ships/chinese-aircraft-carrier-wraps-up-record-two-month-combat-training",
+   "published": "2026-12-21T17:50:32+00:00",
+   "title": "Chinese aircraft carrier wraps up record two-month combat training"
   },
   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9FeDZiWGJSUXotcFFLWEtscGlqNXM3TmZoMXdxa1Y4UElUeWFRVmx0N2NWQnBZU2dQb0VvbUxvUzhwb1VhdjhvOWxNRUJCU0QtMFcyTGhYbUQyQnJqRWR4SDd6OFNxaWh0c05SY2dza3luY3lWRHNkWUxKNk1zUQ?oc=5",
   "names": [
@@ -7268,6 +7283,11 @@
     "published": "2026-12-21T15:20:00+00:00",
     "source": "Modern Ghana",
     "trade": false
+   },
+   {
+    "published": "2026-12-21T17:50:32+00:00",
+    "source": "Baird Maritime",
+    "trade": true
    }
   ],
   "score": 40,
@@ -7277,7 +7297,8 @@
    "CGTN",
    "Xinhua",
    "Global Times",
-   "Modern Ghana"
+   "Modern Ghana",
+   "Baird Maritime"
   ],
   "title": "China's manned deep-sea submersible completes 7,000-meter sea trials",
   "topic": "China deep submersible dive tests",
@@ -8058,19 +8079,19 @@
   "eff": 88,
   "first_seen": "2026-12-04T14:19:17+00:00",
   "headlines": [
-   "Zr.Ms. Friesland intercepts more than 1,500 kilos of cocaine",
    "Second interdiction by HNLMS Friesland in the Caribbean Region",
    "Coast Guard interdicts 67 aliens near San Diego",
    "U.S. Coast Guard intercepts suspected smuggling boat decorated with holiday lights",
    "US Coast Guard seizes nearly 150 tons of cocaine in Pacific over 16 months",
-   "U.S. Coast Guard offloads more than $18.2 million in seized cocaine"
+   "U.S. Coast Guard offloads more than $18.2 million in seized cocaine",
+   "Coast Guard Dumps 17,750 Pounds of Cocaine at Port Everglades, Worth $133.5M"
   ],
   "hot": "coast-guard-cocaine-seizure-19000",
-  "last_seen": "2026-12-20T19:03:42+00:00",
+  "last_seen": "2026-12-21T17:55:04+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5rcy1wVy1uSWdyMVBWZHVzOVpxckpJLTFOaHczeF95ZlkwMlQ5aXR5VG1kQXdzb0s5eGdaZEpYRTA1RWMtU0RXOUdHS1NVb1Q5bUUtbEJzSEl3OHdyU19Uc0RaOA?oc=5",
-   "published": "2026-12-20T11:14:25+00:00",
-   "title": "U.S. Coast Guard offloads more than $18.2 million in seized cocaine"
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObHNtN2E0d1ZwUWpLVmVMYXF3cXBTcW1BbHlkc0h3VkFLSDlFTzBkY3JQOGt0M2IwNHN6SUtOeU1jd1U5QUQ2N2lydVZhYzh5LVoycTZxTXNWMjFOUEhFSERjT3FoUk8yTDMzQWtBTHZjckZaRmNxRnJnMGR6QTZwNjNDLWtUNmtWcThJcFkyUDJ3bUtJenFZYWxWREhaVWNveWZKdkpzNA?oc=5",
+   "published": "2026-12-21T17:06:56+00:00",
+   "title": "Coast Guard Dumps 17,750 Pounds of Cocaine at Port Everglades, Worth $133.5M"
   },
   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOM2Fvd0psNk1YeHRlZUw4d0JROWoyQjd0dU45SW4tMExJQUlvZV9hZ09uSDZJbTRHYXRkNUh4eURmYmdGSFhoRm5zX3NxQ1RYWlBXblNWOVNPV2RTaWV4TFB5UkVKMFY3RGdqZ25CRU5LOWg5dmV0WHJUQVlQeEhpakZTcmxsOE1kQldzMTNTUnliS2gyV21ZWW5GWjAyR09WMTgxeGltdEJGY3RXQTk4ZVZzSFBOZ201TjdhVmJzTDl0WDNta05sSUR3?oc=5",
   "names": [
@@ -8079,8 +8100,8 @@
   "one_line": "Video footage shows the U.S. Coast Guard seizing over 19,000 pounds of cocaine in the Eastern Pacific.",
   "recent": [
    {
-    "published": "2026-12-20T11:14:25+00:00",
-    "source": "Florida Today",
+    "published": "2026-12-21T17:06:56+00:00",
+    "source": "Hoodline",
     "trade": false
    }
   ],
@@ -8104,7 +8125,8 @@
    "SMN News",
    "San Diego Union-Tribune",
    "Gazeta Express",
-   "Florida Today"
+   "Florida Today",
+   "Hoodline"
   ],
   "started": "2026-05-14T07:00:00+00:00",
   "title": "VIDEO: U.S. Coast Guard seizes over 19,000 pounds of cocaine in Eastern Pacific",
@@ -17307,14 +17329,15 @@
   "breaking": false,
   "first_seen": "2026-12-21T12:32:39+00:00",
   "headlines": [
-   "With their ship sinking in Arctic Ocean this might be history’s greatest survival story"
+   "With their ship sinking in Arctic Ocean this might be history’s greatest survival story",
+   "Did bad weather sink the Christmas Tree Ship?"
   ],
   "hot": null,
-  "last_seen": "2026-12-21T12:32:39+00:00",
+  "last_seen": "2026-12-21T17:55:04+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBzSTFXbnJ1bkZoNkkza1FLekpwWktRN1FqNUMtVzhhZFlsQXY1LTdUYU9RNmtmSUVNWVVLaFcyQlo3QUZuaUtvTjJrUEF5UnMwb2pEdEt6dDZIY3FzZTAxbnFyOU9CYVBhXzlXN0dRcktPMlZ2cDRyTkdRVW0zQdIBgwFBVV95cUxQV3BZbnJOMEV0dzFzWjNHYzM2Ry16Umo2NDlXM0JhbkRPNmFMQkJkR1loeUY1Wnd4U2VLbWxMeDFCQ19UZTByNVYxNUJ6UlkyMWlqOHkzZFRpQnZPblh1alE0bnk3d1ZCamdmMm02eE9zbUQxak5nMlRHYW5Ic19TMUxzaw?oc=5",
-   "published": "2026-12-21T12:00:00+00:00",
-   "title": "With their ship sinking in Arctic Ocean this might be history’s greatest survival story"
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcDdRNmZLcEgtczVqZXJrTDNKQ0ZsNHVTSEVJOUVQTlNNbTl6U1h6LWdjSFZLU1VGYjhKTnNLbTRrWndNeFowdEdnbHZQcnYxUFlubjhZMm95dmZDSjlWRk9mTzZOV2lpTzd3NnBHcDIxQnRUdVo5N0djOXZwbGlpcGNPaXBwZWpabjFNczBObDZTU19qT1F6eWFQYi1nQQ?oc=5",
+   "published": "2026-12-21T15:40:00+00:00",
+   "title": "Did bad weather sink the Christmas Tree Ship?"
   },
   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBzSTFXbnJ1bkZoNkkza1FLekpwWktRN1FqNUMtVzhhZFlsQXY1LTdUYU9RNmtmSUVNWVVLaFcyQlo3QUZuaUtvTjJrUEF5UnMwb2pEdEt6dDZIY3FzZTAxbnFyOU9CYVBhXzlXN0dRcktPMlZ2cDRyTkdRVW0zQdIBgwFBVV95cUxQV3BZbnJOMEV0dzFzWjNHYzM2Ry16Umo2NDlXM0JhbkRPNmFMQkJkR1loeUY1Wnd4U2VLbWxMeDFCQ19UZTByNVYxNUJ6UlkyMWlqOHkzZFRpQnZPblh1alE0bnk3d1ZCamdmMm02eE9zbUQxak5nMlRHYW5Ic19TMUxzaw?oc=5",
   "names": [],
@@ -17324,15 +17347,21 @@
     "published": "2026-12-21T12:00:00+00:00",
     "source": "Daily Express",
     "trade": false
+   },
+   {
+    "published": "2026-12-21T15:40:00+00:00",
+    "source": "Wisconsin State Journal",
+    "trade": false
    }
   ],
   "score": 40,
   "sources": [
-   "Daily Express"
+   "Daily Express",
+   "Wisconsin State Journal"
   ],
   "title": "With their ship sinking in Arctic Ocean this might be history’s greatest survival story",
   "topic": "Historic Arctic ship survival",
-  "us": false
+  "us": true
  },
  "historic-baltic-sea-warship-wreck": {
   "alerted": null,
@@ -26917,14 +26946,15 @@
   "first_seen": "2026-12-21T16:18:20+00:00",
   "headlines": [
    "MSC Reveals Next Generation Frontier Class Newbuilds",
-   "MSC Cruises Finalizes Mega-Order for Four Cruise Ships at Meyer Werft, Eyes Potential Stake in Shipyard"
+   "MSC Cruises Finalizes Mega-Order for Four Cruise Ships at Meyer Werft, Eyes Potential Stake in Shipyard",
+   "MSC Cruises Orders Four Smaller New Frontier Class Ships"
   ],
   "hot": null,
-  "last_seen": "2026-12-21T17:06:27+00:00",
+  "last_seen": "2026-12-21T17:55:04+00:00",
   "latest": {
-   "link": "https://gcaptain.com/msc-cruises-finalizes-mega-order-for-four-cruise-ships-at-meyer-werft-eyes-potential-stake-in-shipyard/",
-   "published": "2026-12-21T16:46:20+00:00",
-   "title": "MSC Cruises Finalizes Mega-Order for Four Cruise Ships at Meyer Werft, Eyes Potential Stake in Shipyard"
+   "link": "https://www.cruisehive.com/msc-cruises-orders-four-smaller-new-frontier-class-ships/228614",
+   "published": "2026-12-21T17:45:36+00:00",
+   "title": "MSC Cruises Orders Four Smaller New Frontier Class Ships"
   },
   "link": "https://cruiseindustrynews.com/cruise-news/2026/12/msc-reveals-next-generation-frontier-class-newbuilds/",
   "names": [],
@@ -26939,12 +26969,18 @@
     "published": "2026-12-21T16:46:20+00:00",
     "source": "gCaptain",
     "trade": true
+   },
+   {
+    "published": "2026-12-21T17:45:36+00:00",
+    "source": "Cruise Hive",
+    "trade": true
    }
   ],
   "score": 30,
   "sources": [
    "Cruise Industry News",
-   "gCaptain"
+   "gCaptain",
+   "Cruise Hive"
   ],
   "title": "MSC Reveals Next Generation Frontier Class Newbuilds",
   "topic": "MSC Cruises new Frontier class ships",
@@ -37747,24 +37783,20 @@
    "The New York Times. . Play on the weekends.",
    "Krull Commentary: Trump 2026, the Titanic redux",
    "Gen Z tells the story of their heroic grandfather.",
-   "Newly found tape reveals a creepier 1970s Woody the Talking Tree"
+   "Newly found tape reveals a creepier 1970s Woody the Talking Tree",
+   "New footage of 1976 Woody the talking Christmas tree"
   ],
   "hot": null,
-  "last_seen": "2026-12-21T10:55:18+00:00",
+  "last_seen": "2026-12-21T17:55:04+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1aZGZLOUE4Rm9ISmw1MDV1NXNfRnVYQlpuQ0xqV2lpRERrRkFhcndlMzNkRlQ2bUZCdUFSeXNIU2NIOExvcTZBSTJLZkJKcHd2WEdzV0pvVjdZeU9vQy1qMlpLMHJnalpGaG9CTA?oc=5",
-   "published": "2026-12-21T09:47:48+00:00",
-   "title": "Gen Z tells the story of their heroic grandfather."
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUWhIYXR3ajBpekpDMGg2bWpJSGdJUzh1enBKcV9TSzk1Ym0wNFM4Q002Q3EteGQ5NWNhS05lSXQteEZ3ZWE1TldwUGR4aUdaM1lVNU1WM1g4VlZjU1dNeFpUY2VtVS1xR29vc2w4MUhSNmpqMEVPclJ0WV9Jc200VkI3N2J2aXc3WEhocTkyb1h1WUE?oc=5",
+   "published": "2026-12-21T17:42:59+00:00",
+   "title": "New footage of 1976 Woody the talking Christmas tree"
   },
   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1aZGZLOUE4Rm9ISmw1MDV1NXNfRnVYQlpuQ0xqV2lpRERrRkFhcndlMzNkRlQ2bUZCdUFSeXNIU2NIOExvcTZBSTJLZkJKcHd2WEdzV0pvVjdZeU9vQy1qMlpLMHJnalpGaG9CTA?oc=5",
   "names": [],
   "one_line": "A social media video features a Gen Z individual sharing the story of their grandfather.",
   "recent": [
-   {
-    "published": "2026-12-20T23:19:47+00:00",
-    "source": "Facebook",
-    "trade": false
-   },
    {
     "published": "2026-12-21T07:22:17+00:00",
     "source": "the indiana citizen",
@@ -37774,6 +37806,11 @@
     "published": "2026-12-21T09:47:48+00:00",
     "source": "Vietnam.vn",
     "trade": false
+   },
+   {
+    "published": "2026-12-21T17:42:59+00:00",
+    "source": "Your Tri Counties",
+    "trade": false
    }
   ],
   "score": 5,
@@ -37781,7 +37818,8 @@
    "Facebook",
    "the indiana citizen",
    "Vietnam.vn",
-   "CBC"
+   "CBC",
+   "Your Tri Counties"
   ],
   "title": "Gen Z tells the story of their heroic grandfather.",
   "topic": "Social media post",
@@ -41205,19 +41243,19 @@
   "eff": 30,
   "first_seen": "2026-12-19T11:55:32+00:00",
   "headlines": [
-   "29 Years Since Titanic's Release: How Celine Dion's 'My Heart Will Go On' Became Iconic",
-   "Titanic at 29: The second weekend that outdid its opening by 24%",
    "Titanic on OTT: When and where to watch Kalaiyarasan-Anandhi's much-delayed film",
    "A year of records for Titanic Belfast as tourist attraction surpasses pre-pandemic numbers",
    "Permanent Titanic exhibition to open on Liverpool waterfront",
-   "Titanic 666 (2022)"
+   "Titanic 666 (2022)",
+   "‘Titanique’ Live Capture Film in the Works",
+   "‘Titanique’ Live-Capture Coming to Movie Theaters in 2027 After Broadway Success"
   ],
   "hot": null,
-  "last_seen": "2026-12-21T16:29:17+00:00",
+  "last_seen": "2026-12-21T17:55:04+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOWlIzMEg5UzNybVBrSEgtWDFDLUhuaFUtczB1eEoyUHdjUmFhZmdGLUxqcUpJZ1lWOXJDdlFyRTVIUFk2eDUzM1BGVVFMQ1YyQ2x4ZjZPQ2VWcGJtUHpmZlM1WXRlUFE1YnJRMmpZNW5ta2pnSU90MHhCNkhGb2hmSXV4cw?oc=5",
-   "published": "2026-12-21T15:34:36+00:00",
-   "title": "Titanic 666 (2022)"
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBkbVN1elJ4WFZ4R3J6UU5na2Q4OWlDenVxUUhFMlYwZ3laMzVlcGw5ZHdveThXMEtxbGFnTnQ1a3ZLVy1lQkRreGNMSVdSNUhtMDZick5YdTM2dUt0V2NqUHJkbDNfMzQ?oc=5",
+   "published": "2026-12-21T17:38:22+00:00",
+   "title": "‘Titanique’ Live-Capture Coming to Movie Theaters in 2027 After Broadway Success"
   },
   "link": "https://marineindustrynews.co.uk/titanic-exhibition-liverpool-opening/",
   "names": [
@@ -41239,6 +41277,16 @@
    },
    {
     "published": "2026-12-21T15:34:36+00:00",
+    "source": "IMDb",
+    "trade": false
+   },
+   {
+    "published": "2026-12-21T17:11:46+00:00",
+    "source": "IMDb",
+    "trade": false
+   },
+   {
+    "published": "2026-12-21T17:38:22+00:00",
     "source": "IMDb",
     "trade": false
    }
@@ -41335,20 +41383,20 @@
   "eff": 32,
   "first_seen": "2026-12-02T12:20:38+00:00",
   "headlines": [
-   "Why did the Titanic sink in under three hours? Scientists looked beyond the iceberg for answers",
    "How many passengers and crew members were aboard the Titanic?",
    "What happened to the Titanic’s musicians during the sinking?",
    "Why James Horner Won Two Music Oscars for Titanic",
    "Biltmore announces Titanic exhibit with 200+ artifacts, stories, more",
-   "Titanic artefacts go on display as exhibition opens in Ingliston"
+   "Titanic artefacts go on display as exhibition opens in Ingliston",
+   "When the Titanic sank 3,800m into the Atlantic Ocean over 100 years ago, strange animals moved in"
   ],
   "hot": "titanic-titan",
   "kind": "past_story",
-  "last_seen": "2026-12-16T13:28:45+00:00",
+  "last_seen": "2026-12-21T17:55:04+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPaUV2bGhsaEFmWGZOUGNyNzZuM2ZMd05sb2lJTkdoVUZwbEdqaER2ZzUzTF9lVXRtaEVjMzd2Y0pxT3lEZy1OLVZROW15T0dxTkd3Z1lfNjVNNk4ySEhSNFpwbU1YT1dQTUgxOXpybnFzZmRRaGVjUUdTSFF6MU5ReTNRQTRxTk8zN1c4Nlg3RUJWaTg?oc=5",
-   "published": "2026-12-16T11:00:00+00:00",
-   "title": "Biltmore announces Titanic exhibit with 200+ artifacts, stories, more"
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQVF9idW12SVlydWNuck5OYTE2TlJxN1VlQjFQa1Z3ZUtHMjRVTW5QWlZNNEJGcFlBR0xQRTNGN090NFMzWG1ZWGdOX3VjWWIzQXpvVTRqdEJsLU1WcHlPa1Q4QmRURC1qd1dzLWd1QWJkN3FjM3hHZk94UkI3Vks5YklGTkxmOEc3UUVPdHdHcw?oc=5",
+   "published": "2026-12-21T17:43:56+00:00",
+   "title": "When the Titanic sank 3,800m into the Atlantic Ocean over 100 years ago, strange animals moved in"
   },
   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeTZ0SG9FZkhrYjh2RjRhdmFELWl6SlcyX3RFaTVJNHdMampvbkhNVTZKM2VuMVFudEVudDVEdnJ0QXhVUGk3QTFKZFhLZTJSUU5YeFowZEJ6VzQ5M04xdU04V3VjV1QyYzZqMFBDQkVNbk9TdmVuTlg1V253OER5Z3U2MkcweDBOclAxZ0M1dktqSUh2eHAzTTJDR2JOZw?oc=5",
   "names": [
@@ -41359,13 +41407,8 @@
   "one_line": "An iconic Titanic door prop has been sold for $718,750 after spending 20 years in storage.",
   "recent": [
    {
-    "published": "2026-12-16T11:00:00+00:00",
-    "source": "Cardinal & Pine",
-    "trade": false
-   },
-   {
-    "published": "2026-12-16T07:01:18+00:00",
-    "source": "ScottishNews.com",
+    "published": "2026-12-21T17:43:56+00:00",
+    "source": "BBC Wildlife Magazine",
     "trade": false
    }
   ],
@@ -41383,7 +41426,8 @@
    "The Economic Times",
    "Britannica",
    "Hiptoro",
-   "Cardinal & Pine"
+   "Cardinal & Pine",
+   "BBC Wildlife Magazine"
   ],
   "title": "Iconic Titanic Door Prop Sells for $718,750 After 20 Years in Storage",
   "topic": "Titanic door prop sale",

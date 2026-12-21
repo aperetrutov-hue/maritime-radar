@@ -4716,6 +4716,21 @@
     "military",
     "munition",
     "spie"
+   ],
+   [
+    "200",
+    "2000",
+    "damaged",
+    "defense",
+    "destroyed",
+    "explosion",
+    "house",
+    "intelligence",
+    "linked",
+    "nearly",
+    "other",
+    "plant",
+    "russia"
    ]
   ],
   "at": "2026-12-20T10:30:55+00:00",
@@ -4735,7 +4750,8 @@
   "src": "followup",
   "tid": [
    "russia",
-   "serbia"
+   "serbia",
+   "serbian"
   ],
   "tk": [
    "assessed",

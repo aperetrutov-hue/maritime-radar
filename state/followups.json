@@ -620,12 +620,12 @@
   ],
   "first": "2026-12-19T00:50:17+00:00",
   "last_check": "2026-12-20T05:08:48+00:00",
-  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNUjdPeWc3cVAxZXdrQTlMcEZvYmtGYWtrMmJPYVpiZlg2TW50RnRFTmdDSnFYSGY1WXlNcEkydHFmWWEteXVKY2phSXk0MUU5MFNOM1Jnb2xTU0oxOHRmMXppNHRwck54eE9wd2h5c2tWNGlFVU84dFh5czlacUhjcmlCWFZWZw?oc=5",
-  "next": "pumping and rescue progress",
-  "next_date": "2026-12-23",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9vVGdMaXp5N0Z4QlR5dkxVY190NlRxeml1UTcwLWxWRl9pQV9HRmtydDRPalBJVHI1WHMwcXlMOTZIWWJwTFl3UVJ1TVBOLXBUTkU0NGdGd18?oc=5",
+  "next": "Recovery of remaining trapped miners",
+  "next_date": "2026-12-22",
   "niche": "ENG",
-  "one_line": "Severe flooding severely hampered and stalled recovery operations for missing miners following the deadly Asansol coal mine blast in India.",
-  "topic": "Flooding stalls India coal mine rescue",
+  "one_line": "Flooding hampered recovery efforts as the death toll reached 50 following an explosion at the Chinakuri coal mine in Asansol, India.",
+  "topic": "Asansol Chinakuri coal mine blast flooding",
   "waves": [
    {
     "at": "2026-12-20T05:08:48+00:00",
@@ -2049,8 +2049,8 @@
   "first": "2026-12-20T19:54:41+00:00",
   "last_check": "2026-12-21T17:25:51+00:00",
   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZ1hpdVM2SURBeklPRFRpRTZOU2g2czlvMWlYZTJLUmxMM1VoVzNaVjBBRk9XeWtCaHg0SHBVU1NPdHZPZHA0cXJHVkhjMi1RZXVOSVI3MFBraG1vRWVwZTVHeXJoZm11bVVxVERtWk0tNjVOemhYZW5Yems4WHc2OWF6QmpJQ25Mdjhn?oc=5",
-  "next": "FAA and NTSB investigation report",
-  "next_date": "2027-01-10",
+  "next": "NTSB preliminary report",
+  "next_date": "2027-01-21",
   "niche": "FLIGHT",
   "one_line": "A small plane deploys a parachute and makes an emergency landing in Bucks County, Pennsylvania, with no serious injuries reported.",
   "topic": "Bucks County small plane emergency landing parachute",
@@ -2088,6 +2088,28 @@
     "outlets": 6,
     "size": 5,
     "what": "Video footage was released showing a small plane successfully deploying an emergency parachute system to land in a Bucks County field."
+   }
+  ]
+ },
+ "bucks-county-small-plane-parachute-landing": {
+  "added": "2026-12-21T17:55:04+00:00",
+  "first": "2026-12-20T19:54:41+00:00",
+  "last_check": "2026-12-21T17:55:04+00:00",
+  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZ1hpdVM2SURBeklPRFRpRTZOU2g2czlvMWlYZTJLUmxMM1VoVzNaVjBBRk9XeWtCaHg0SHBVU1NPdHZPZHA0cXJHVkhjMi1RZXVOSVI3MFBraG1vRWVwZTVHeXJoZm11bVVxVERtWk0tNjVOemhYZW5Yems4WHc2OWF6QmpJQ25Mdjhn?oc=5",
+  "next": "NTSB preliminary investigation report",
+  "next_date": "2026-12-28",
+  "niche": "FLIGHT",
+  "one_line": "A small plane successfully used an emergency ballistic parachute to land safely in a Bucks County field with no serious injuries.",
+  "topic": "Bucks County small plane parachute landing",
+  "waves": [
+   {
+    "at": "2026-12-21T17:55:04+00:00",
+    "headline": "Video shows small plane deploying parachute during emergency landing in Buckingham Township, Bucks County",
+    "kind": "video",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORXNhM1d0b1pzaVZ6TGRqTmxTM3FVUWl3WDk4em50bTU1YWZjR1BKRU5QZmdTVXU0YmxKcFRveGo3SFhuLWpGbjlZMVJGem5MQS1UZHZKbVNMU3k5b0NQOGR1UkVTWGRabHBqTkVRbjJBUUpNSkpMUW9zWkNCUElfUGx5bTNSVGxXWXk0VFl6ajlCQQ?oc=5",
+    "outlets": 7,
+    "size": 6,
+    "what": "Video footage was released showing a small plane deploying its emergency ballistic parachute to land safely in a Bucks County field with no serious injuries."
    }
   ]
  },
@@ -2740,7 +2762,7 @@
  "christmas-week-storm-holiday-travel-disruption": {
   "added": "2026-12-21T17:25:51+00:00",
   "first": "2026-12-21T04:10:24+00:00",
-  "last_check": null,
+  "last_check": "2026-12-21T17:55:04+00:00",
   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQ2Z4aEZKYkt0TVE0UXdXTUdSRUM1aDZpSVJ6ZEVPdlNwVWl1M2p1dk9JWXBiRUZWandfWkVlVm1OdmJRbEw1bS0zU1h6UnMwZmhuQ1VLMUh3YXZ1QnhZTFExN1hFVE16ZmRkcklWNHo1dklFSF9JZHdlSUo4MmVxckF2Z3VJc0lvOFhV?oc=5",
   "next": "Flight delay and cancellation tracker",
   "next_date": "2026-12-22",
@@ -3311,10 +3333,10 @@
   "first": "2026-12-21T08:54:02+00:00",
   "last_check": "2026-12-21T16:06:26+00:00",
   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOS2NPa0ZNY2ZYRF9zSWpKTjBXRXF0Mi1EU1I3ZFpoUlZ0OWZNVC1RQ05mc1hhQmJqeVhyYkVFMFJUYUloTE9wYm9PcTBHa1pDTjFYQ0U4UnlHY2ExMTR1YThWaHdiQV84RmdFTnZ5U0tKNmRCQnRBZGIyNm40NG12TElKNndUdXpsTmhwTEdyODNpQWljVi1sLVdVT2RmbUtDYm9fVmdoYw?oc=5",
-  "next": "Police investigation report",
-  "next_date": "2026-12-28",
+  "next": "Police investigation and driver arraignment",
+  "next_date": "2026-12-23",
   "niche": "ROAD",
-  "one_line": "At least 7 people were killed and 30 injured when a DTC electric bus plowed into vehicles and pedestrians in Delhi.",
+  "one_line": "A runaway Delhi DTC bus plowed into multiple vehicles in Sangam Vihar, leaving 7 people dead and over 30 injured.",
   "topic": "Delhi DTC bus crash",
   "waves": [
    {
@@ -5823,7 +5845,7 @@
  "i64-afton-mountain-rockslide": {
   "added": "2026-12-18T13:35:33+00:00",
   "first": "2026-12-17T15:32:48+00:00",
-  "last_check": "2026-12-20T04:39:24+00:00",
+  "last_check": "2026-12-21T17:55:04+00:00",
   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOOEJvOTgyQ3p3N0RHODlrQV92UXFKRUpfbk9Oay16Vk00OU1sRHk4Q2RzMF9xaDRrOFlibzl1X1JSdGxkZC1ybldSRlVtNzFaaVZDenRzTG96MzhZZjF4ajVuTC0taDQ2MzdDVEROc0lMOWdtcVJJQ0Mta1BucVRLUFoxSk03ODZMVkNIX0lWZHNwalU2R2pSNTRCMXJtTlBRUC1MUVZUb01iSTluQmx5ZXhPOXhjd284eUpZa3Q3VHc5V05BVTZv?oc=5",
   "next": "Interstate reopening schedule",
   "next_date": "2026-12-25",
@@ -6572,7 +6594,7 @@
  "laguardia-controllers-suspended-runway-collision": {
   "added": "2026-12-18T13:06:22+00:00",
   "first": "2026-12-17T23:38:00+00:00",
-  "last_check": "2026-12-20T04:39:24+00:00",
+  "last_check": "2026-12-21T17:55:04+00:00",
   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVHpIV2lDMS1ZeWZVV0hlSGl6eHQ1RlNmVU15OFRiNHpfZW9qTWNwa0hfdDFLYTRzYUlHcGR3RlZGYXJZU2tzNy1oSVlpekF0YWNKZDhlRC1CcmJrd2YzVGNaUFZERG52Z3YzUnZ0OEpiWlk2cVY2T25lUzVQMGVmdWpkcGNMakN0MzVXeDFzV3M3QzRnZi1HbHhlLUprZw?oc=5",
   "next": "NTSB final findings",
   "next_date": "2027-01-18",
@@ -7285,7 +7307,7 @@
  "learjet-crash-ntsb-preliminary-report": {
   "added": "2026-12-18T13:35:33+00:00",
   "first": "2026-12-17T13:45:12+00:00",
-  "last_check": "2026-12-20T04:39:24+00:00",
+  "last_check": "2026-12-21T17:55:04+00:00",
   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNQmxWWDMyMjY0REhVLU9WUUVhOUkxQnhVZnI0TVZNMHZGcmdlclNYdUFuZ3FtR05ObXlST05QRTNaNzNEMlFtZ3hvcUE4QlVDR05GWFJ1ODhhbGpKTEdWblVlZERPbW5yOGQzWDFkM1JBSnNhUUtUZHdGN0NsdmJiU21xbDktellPZ0RDVGxzRDF6WG5SeDJESWdDMl9qTFhzbVhEMkktSXRLeWFoaHNpemZhR0V1T2lqZHZ2LW90Y3JJNVM2RVdROGR4VVdQTEY2VHE4eGY2N0d6TjQ?oc=5",
   "next": "NTSB update",
   "next_date": "2027-01-15",
@@ -9216,6 +9238,28 @@
    }
   ]
  },
+ "nantucket-ocean-air-ambulance-crash": {
+  "added": "2026-12-21T17:55:04+00:00",
+  "first": "2026-12-20T18:18:12+00:00",
+  "last_check": "2026-12-21T17:55:04+00:00",
+  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBIWkItbG4zUk9iZ2J4dmJWZjF5RXM2VlRFS1RWcFZSWHVjRzd6UWVfMzNjdFU5VjBDWFZZdkhMWjF6azlkVkVhYUF5V2FNdDZMbGNRd1A0ZEY4VVdxbHAxZUtGR0xtbGNtcUpqRS0xWQ?oc=5",
+  "next": "Coast Guard search update or NTSB briefing",
+  "next_date": "2026-12-23",
+  "niche": "FLIGHT",
+  "one_line": "An air ambulance crashed into the ocean near Nantucket after reporting electrical problems.",
+  "topic": "Nantucket air ambulance ocean crash",
+  "waves": [
+   {
+    "at": "2026-12-21T17:55:04+00:00",
+    "headline": "Air ambulance reported electrical problems moments before crashing into ocean near Nantucket",
+    "kind": "report",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1zcTY3VWJLOVFoUlFzT21jRzJwNWtlNXNpYVVCYmN5ampZZ3FqTmdTcVpOdVZBZjZ4UFRiS3VRakRLOGtyc0l0ZXRxaDVVQ0NkMDY2cTlnSmpKcndlWUxFa29GenBZOEpuZDB5Qkk4RGY?oc=5",
+    "outlets": 2,
+    "size": 6,
+    "what": "New details emerged revealing that the Canadian air ambulance reported electrical problems moments before crashing into the ocean near Nantucket."
+   }
+  ]
+ },
  "nc12-state-of-emergency": {
   "added": "2026-12-15T18:45:54+00:00",
   "first": "2026-12-14T18:48:08+00:00",
@@ -9910,7 +9954,7 @@
  "our-flagler-biplane": {
   "added": "2026-12-18T16:25:32+00:00",
   "first": "2026-12-01T00:00:00+00:00",
-  "last_check": "2026-12-21T11:53:42+00:00",
+  "last_check": "2026-12-21T17:55:04+00:00",
   "niche": "FLIGHT",
   "one_line": "biplane crashed upside down in the surf at Flagler Beach, Florida",
   "ours": true,
@@ -11500,14 +11544,25 @@
    "seattle-airport-passengers-stuck-planes"
   ],
   "first": "2026-12-21T07:51:09+00:00",
-  "last_check": null,
+  "last_check": "2026-12-21T17:55:04+00:00",
   "link": "https://youtu.be/Op_42A-6n_0",
-  "next": "airline delay updates",
-  "next_date": "2026-12-22",
+  "next": "Airline investigations or official response from airport authorities",
+  "next_date": "2026-12-23",
   "niche": "FLIGHT",
   "one_line": "Passengers endure hours stuck in grounded planes at Seattle-Tacoma International Airport due to winter weather.",
   "topic": "Passengers stuck in grounded planes Seattle",
-  "waves": []
+  "waves": [
+   {
+    "at": "2026-12-21T17:55:04+00:00",
+    "dup": "R5 same kind, nearly the same sentence",
+    "headline": "Passengers stuck on SEA tarmac for up to 9 hours amid snowstorm, ground stop",
+    "kind": "other",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQa1dqemZ0dkdlOGQzRndrN2FKYzZZWHpvSldULXJTXzZqQlIwS281V2taZFdnMllRSzNXOW9laUZRcXltTFJTUE16WlRaVWk1QXFidnZucWI1aldrVnNCTl9UdXkzYlJmQVpGemZTazNIc0l2alhrdHd4ZkVEeEZOS2d1cUI0YVViU19HT1pkaERHX0NETVZqUUNKT2pDRzRCSzNpSXBCNWJWWGZ1YVFhVi1VMVRkcEVjZU9LUUdIVkdzOUxnZ05LWU1pYXJGSWfSAeMBQVVfeXFMTWd4c04zVXRpTHQ5UVFVNnBZSHRBZlV3eVh6bHNCaFZJYU1qci1TQjVkM1d2cDB4b3pqRXdXenFKeHl6bXFFOVNtSWN4LWxUYzZ3eDhqTXhMTmNmcFhKb3I4bUt5eEpXeUg2cDVCMDlQODQzQS0tZ2lLamdSQm9zRVo0TDZzM0ZRY29JVWRueEU4a0phbWVmOTRPLU14bTR0Z2RaS2Ztc3A0dmQ3elJSVTM4NzhTTFoxQUpyelFuUDQzYWllSTdyOWIyVEZFQlQxX3lTZTllT2RaSEJmd2VaRm9pZlE?oc=5",
+    "outlets": 8,
+    "size": 8,
+    "what": "Airlines and airport officials faced severe backlash after snowstorms triggered a ground stop at Seattle-Tacoma International Airport, leaving passengers trapped on planes for up to 10 hours."
+   }
+  ]
  },
  "seattle-airport-snow-ground-stop": {
   "added": "2026-12-21T16:06:26+00:00",
@@ -11541,8 +11596,8 @@
   "first": "2026-12-20T23:27:01+00:00",
   "last_check": "2026-12-21T17:25:51+00:00",
   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMEVNOVhNeFNkZ0dlRWZYcmwzc3JQRTRZY0NWT0hycjJHQVNtOE45WXFTdWZjMlh1ZzNKWEc3WEpxMWNRNWI1Y3B0TWNxU053NFF5aGFVTkJyamZhU0lTcGxYUEo1a2RhOUFDTHFBQUZ1bUxIdURlNlA4N1gtaC14T1JzM3drTV93OWVJYW1RVmdSYVN3Z0g0dFdHQWstSVBNQnpPbkZiUElFQ1ZUOWJjQk45QkZSZw?oc=5",
-  "next": "Airlines clear stranded holiday passenger backlog",
-  "next_date": "2026-12-23",
+  "next": "Airport operations normalisation and flight delay updates",
+  "next_date": "2026-12-22",
   "niche": "WEATHER",
   "one_line": "Snow and ice triggered hundreds of flight cancellations and ground stops at Seattle-Tacoma International Airport, stranding thousands of travelers.",
   "topic": "Seattle-Tacoma International Airport snow storm runway closures",
@@ -11697,10 +11752,10 @@
   "first": "2026-12-21T02:07:13+00:00",
   "last_check": "2026-12-21T06:31:13+00:00",
   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMEVNOVhNeFNkZ0dlRWZYcmwzc3JQRTRZY0NWT0hycjJHQVNtOE45WXFTdWZjMlh1ZzNKWEc3WEpxMWNRNWI1Y3B0TWNxU053NFF5aGFVTkJyamZhU0lTcGxYUEo1a2RhOUFDTHFBQUZ1bUxIdURlNlA4N1gtaC14T1JzM3drTV93OWVJYW1RVmdSYVN3Z0g0dFdHQWstSVBNQnpPbkZiUElFQ1ZUOWJjQk45QkZSZw?oc=5",
-  "next": "Airport reopening schedule",
+  "next": "FAA flight operations resumption update",
   "next_date": "2026-12-22",
   "niche": "WEATHER",
-  "one_line": "Heavy snow and ice shut down runways at Seattle-Tacoma International Airport, triggering FAA ground stops and over 500 flight cancellations.",
+  "one_line": "Heavy snow and ice triggered 500+ flight cancellations and a ground stop at Seattle-Tacoma International Airport.",
   "topic": "Sea-Tac airport snow ground stop",
   "waves": []
  },
@@ -11947,14 +12002,25 @@
  "serbia-munitions-plant-explosion-destroys-houses": {
   "added": "2026-12-21T16:57:09+00:00",
   "first": "2026-12-21T02:45:00+00:00",
-  "last_check": null,
+  "last_check": "2026-12-21T17:55:04+00:00",
   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE96aEJHQ2JrZEJqOTNQcUY0Rm9uTHl0RUpYc1B1bTdoZ0dkQlIxRG93djA4TGo4SEo0N1FiTVFiMnNWWDhzc3p2dEE2anhLeHdfRk1IV3lIY3hSd3ZZbzd3VXpzUUXSAXBBVV95cUxQYmcweHk3UlBUZ0N1VFhDY09CYVBHQ0hGbE9HdGdHOVNJZE9MakZRUkdqVHZILTJnM3ZCWkZUcFYtekExTlN2QUxnVlVTZTlHNjVlc0M5ZjlIRFBWcGtwX1BEWFAyNWduZVF3Rnd0Vkh2?oc=5",
-  "next": "Damage compensation and reconstruction plan",
-  "next_date": "2027-01-10",
+  "next": "Official statements from Serbian or Russian governments",
+  "next_date": "2026-12-23",
   "niche": "ENG",
   "one_line": "An explosion at a Serbian defense plant destroyed nearly 200 houses and damaged 2,000 others.",
   "topic": "Serbian defense plant explosion destroys 200 houses",
-  "waves": []
+  "waves": [
+   {
+    "at": "2026-12-21T17:55:04+00:00",
+    "dup": "R2 same event under another name",
+    "headline": "Explosion at Serbian defence plant destroys nearly 200 houses and damages another 2,000",
+    "kind": "report",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE96aEJHQ2JrZEJqOTNQcUY0Rm9uTHl0RUpYc1B1bTdoZ0dkQlIxRG93djA4TGo4SEo0N1FiTVFiMnNWWDhzc3p2dEE2anhLeHdfRk1IV3lIY3hSd3ZZbzd3VXpzUUXSAXBBVV95cUxQYmcweHk3UlBUZ0N1VFhDY09CYVBHQ0hGbE9HdGdHOVNJZE9MakZRUkdqVHZILTJnM3ZCWkZUcFYtekExTlN2QUxnVlVTZTlHNjVlc0M5ZjlIRFBWcGtwX1BEWFAyNWduZVF3Rnd0Vkh2?oc=5",
+    "outlets": 4,
+    "size": 7,
+    "what": "U.S. intelligence officials linked Russia's GRU to the deadly explosions at a Serbian defense plant that destroyed nearly 200 houses and damaged over 2,000 others."
+   }
+  ]
  },
  "serbia-prva-iskra-factory-accident-death-toll": {
   "added": "2026-12-19T11:55:32+00:00",
@@ -13096,7 +13162,7 @@
  "us-winter-storm-half-million-power-outages": {
   "added": "2026-12-21T16:57:09+00:00",
   "first": "2026-12-21T03:58:00+00:00",
-  "last_check": null,
+  "last_check": "2026-12-21T17:55:04+00:00",
   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQaWM5b0g5bGFBQ29LaENsbEVSMFFZOVMxdmtJU0d0c0l2Q0xaUVR2QVE4RDdFNFBmMmszYl8wajhyZ0FqdFl4UzBWSjJPQmM0Nkw4MGRZd3BHWUJEdEpVMDdTT1BMWm5tUUJUYlFOb2hnT0NTeDN3Yk9xa1JQVHZFNU9KVFk4VEZhZ0czNWZPNlJHa2pYWDUydlBfQlZFUQ?oc=5",
   "next": "Utility restoration progress report",
   "next_date": "2026-12-22",

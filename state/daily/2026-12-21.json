@@ -1,5 +1,5 @@
 {
- "ai_calls": 317,
+ "ai_calls": 324,
  "alerts": [],
  "blocked": [
   {
@@ -1805,6 +1805,76 @@
    "story": "california-shipwreck-oil-spill-storm",
    "title": "Storms stir up oil from 1953 shipwreck in northern California, coating seabirds",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "titanic-movie-anniversary-parade",
+   "title": "‘Titanique’ Live Capture Film in the Works",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "historic-arctic-shipwreck-survival",
+   "title": "Did bad weather sink the Christmas Tree Ship?",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "coast-guard-cocaine-seizure-19000",
+   "title": "Coast Guard Dumps 17,750 Pounds of Cocaine at Port Everglades, Worth $133.5M",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "titanic-movie-anniversary-parade",
+   "title": "‘Titanique’ Live-Capture Coming to Movie Theaters in 2027 After Broadway Success",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "social-media-post",
+   "title": "New footage of 1976 Woody the talking Christmas tree",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "msc-frontier-class-newbuilds",
+   "title": "MSC Cruises Orders Four Smaller New Frontier Class Ships",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "beirut-port-blast-indictment",
+   "title": "Lebanese Judge Issues 2020 Beirut Port Blast Indictment",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "titanic-titan",
+   "title": "When the Titanic sank 3,800m into the Atlantic Ocean over 100 years ago, strange animals moved in",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "california-shipwreck-oil-spill-storm",
+   "title": "A freighter lying 180 feet down off San Francisco since 1953 is leaking again, and more than 480 seabirds coated in its oil have washed ashore since November, from the same wreck crews sealed in 2002 after pumping out 85,000 gallons",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "china-deep-submersible-tests",
+   "title": "Chinese aircraft carrier wraps up record two-month combat training",
+   "us": false
   }
  ],
  "morning_sent": true,
