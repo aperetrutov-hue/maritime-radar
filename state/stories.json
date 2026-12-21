@@ -5258,6 +5258,41 @@
   "topic": "Cambridgeshire road fatal crash",
   "us": false
  },
+ "camden-abandoned-building-fire": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-21T11:24:13+00:00",
+  "brk_score": 10,
+  "first_seen": "2026-12-21T11:24:13+00:00",
+  "headlines": [
+   "Crews work to put out flames at abandoned building in Camden"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-21T11:24:13+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQa2h6WXVGZlRBVFk5d1lud3hKT05uUnJIWHYxeGJBNkNNbEROdGhSWHA4Tlg2M1RkVWhTLUlDME1oNFk5NU9zbWRnVTUtLWJfZnkxN24yZzlNbXNNU2w3bWhCcHFxUEo1bDVTN2hKek50dUN4TEpfX19PNGIyOUdVakFsY014MTh0VWNPZ1lNRUlVTkhlYVhLZUhaR1BCc195akw1RXNSVVJBMFZvbGpfVlJR0gG6AUFVX3lxTFBpaTFEeGNWZVFpampnMDN3WkZUR1llZWdrOW9qQl9ZQy1DU19LNF9vSDg2ek5pSDhwNy0xSi01MHRtVWJGUHphYmZuR2xWdWVKdzhDd0o4SEdZajNHWi1jMndDSFROY25WMlZNZlA1c3MzZDNnQ3hON2JVZDlzd05EMkk4c1ZIUDJJZzZHalN4VkFOTXpsN296ZHV3aVN0Vi14UUJ3a1o4RUZyX0RaUGpPRUhQWlgyWF9wZw?oc=5",
+   "published": "2026-12-21T10:38:07+00:00",
+   "title": "Crews work to put out flames at abandoned building in Camden"
+  },
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQa2h6WXVGZlRBVFk5d1lud3hKT05uUnJIWHYxeGJBNkNNbEROdGhSWHA4Tlg2M1RkVWhTLUlDME1oNFk5NU9zbWRnVTUtLWJfZnkxN24yZzlNbXNNU2w3bWhCcHFxUEo1bDVTN2hKek50dUN4TEpfX19PNGIyOUdVakFsY014MTh0VWNPZ1lNRUlVTkhlYVhLZUhaR1BCc195akw1RXNSVVJBMFZvbGpfVlJR0gG6AUFVX3lxTFBpaTFEeGNWZVFpampnMDN3WkZUR1llZWdrOW9qQl9ZQy1DU19LNF9vSDg2ek5pSDhwNy0xSi01MHRtVWJGUHphYmZuR2xWdWVKdzhDd0o4SEdZajNHWi1jMndDSFROY25WMlZNZlA1c3MzZDNnQ3hON2JVZDlzd05EMkk4c1ZIUDJJZzZHalN4VkFOTXpsN296ZHV3aVN0Vi14UUJ3a1o4RUZyX0RaUGpPRUhQWlgyWF9wZw?oc=5",
+  "names": [],
+  "one_line": "Crews work to put out flames at an abandoned building in Camden.",
+  "recent": [
+   {
+    "published": "2026-12-21T10:38:07+00:00",
+    "source": "NBC10 Philadelphia",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "NBC10 Philadelphia"
+  ],
+  "title": "Crews work to put out flames at abandoned building in Camden",
+  "topic": "Abandoned building fire",
+  "us": true
+ },
  "canada-impaired-driving-fatal-collision": {
   "alerted": null,
   "big_sent": false,
@@ -5588,34 +5623,6 @@
   "title": "One person dead after jetboat flipped in Canterbury; four in hospital",
   "topic": "Canterbury jetboat flip",
   "us": false
- },
- "canton-head-on-crash": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "eff": -53,
-  "first_seen": "2026-12-14T11:08:35+00:00",
-  "headlines": [
-   "Firefighters extricate occupants after head-on crash in Canton, officials say"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-14T11:08:35+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPYXFyN1gzWFpGcnlfb2hvbmg5bnlIaGg3STkyckNzVFpYc2JpYzdORlE0UDRhdUlQTl9DTGtBdU9Oelh0QUF0SndPM2JwR0Q2N3N3NTJZaWRDMXE0d284RjVLaDhjSzZ0QlRYcG04MWpzcTlsQS11MmNiT01YTUlmTm5XUU5ETzlFTzkxTEdkZkc5czFmV1Z2cm0yaUItWXhwUEgwMm1PWUU5OXB3WjVlTEhPMW9GUlNzVkxuS1N3?oc=5",
-   "published": "2026-12-13T15:53:07+00:00",
-   "title": "Firefighters extricate occupants after head-on crash in Canton, officials say"
-  },
-  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPYXFyN1gzWFpGcnlfb2hvbmg5bnlIaGg3STkyckNzVFpYc2JpYzdORlE0UDRhdUlQTl9DTGtBdU9Oelh0QUF0SndPM2JwR0Q2N3N3NTJZaWRDMXE0d284RjVLaDhjSzZ0QlRYcG04MWpzcTlsQS11MmNiT01YTUlmTm5XUU5ETzlFTzkxTEdkZkc5czFmV1Z2cm0yaUItWXhwUEgwMm1PWUU5OXB3WjVlTEhPMW9GUlNzVkxuS1N3?oc=5",
-  "names": [],
-  "one_line": "Firefighters extricate occupants following a head-on car crash in Canton.",
-  "recent": [],
-  "score": 10,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Firefighters extricate occupants after head-on crash in Canton, officials say",
-  "topic": "Canton head-on crash",
-  "us": true
  },
  "capsized-diesel-tanker-cartagena": {
   "alerted": "2026-12-09T15:10:24+00:00",
@@ -6837,42 +6844,6 @@
   "topic": "Chapin traffic crash",
   "us": true
  },
- "charlotte-fatal-crash": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-14T11:08:35+00:00",
-  "brk_score": 10,
-  "eff": -53,
-  "first_seen": "2026-12-14T11:08:35+00:00",
-  "headlines": [
-   "Passenger killed in north Charlotte crash; driver faces felony charge"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-14T11:08:35+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbFJLamowbkRKYXg1RTBpWEtkbVBuSHdoUURzQTRBVHJkWWg4VVRDMDhFV2hjXzVRNFdNLUdCN0s1UGd4d3NfV1RWUEp1bEs1U2RBVTMtOFItOV94UlFwclJac1Fqc19iR0xmaFlRQXlOSDlsWWdvOGJRZkpqcjlpRS1oZjJvdVItaXhFaXRLZGxKNzZVbVdtVHlQUjRfdXltTFpYSEFmTnc3MzB3UlpEU2NmM0RkbzFzanlxNQ?oc=5",
-   "published": "2026-12-14T10:36:06+00:00",
-   "title": "Passenger killed in north Charlotte crash; driver faces felony charge"
-  },
-  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbFJLamowbkRKYXg1RTBpWEtkbVBuSHdoUURzQTRBVHJkWWg4VVRDMDhFV2hjXzVRNFdNLUdCN0s1UGd4d3NfV1RWUEp1bEs1U2RBVTMtOFItOV94UlFwclJac1Fqc19iR0xmaFlRQXlOSDlsWWdvOGJRZkpqcjlpRS1oZjJvdVItaXhFaXRLZGxKNzZVbVdtVHlQUjRfdXltTFpYSEFmTnc3MzB3UlpEU2NmM0RkbzFzanlxNQ?oc=5",
-  "names": [],
-  "one_line": "A passenger is killed in a north Charlotte crash, and the driver faces felony charges.",
-  "recent": [
-   {
-    "published": "2026-12-14T10:36:06+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Passenger killed in north Charlotte crash; driver faces felony charge",
-  "topic": "Charlotte fatal crash",
-  "us": true
- },
  "charred-restaurant-carmel": {
   "alerted": null,
   "big_sent": false,
@@ -7090,30 +7061,37 @@
   "breaking": false,
   "first_seen": "2026-12-21T10:37:21+00:00",
   "headlines": [
-   "China's upgraded manned submersible completes 7,000-meter-class dive tests"
+   "China's upgraded manned submersible completes 7,000-meter-class dive tests",
+   "China's manned deep-sea submersible completes 7,000-meter sea trials"
   ],
   "hot": null,
-  "last_seen": "2026-12-21T10:37:21+00:00",
+  "last_seen": "2026-12-21T11:24:13+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZFZVVjRGaGNGT0JBaTR0VnZiVGtoMHExNzhaUTlVVU55eXVnRW1qcVBTbHcxTWlsZzRIY2Y4Vm0xMS02QXVlTDBTTXk2cTRaWUtfTHNoTVc0Rml5ck1aZF9qRnhXTWx4MHFwQ29ITGQxWlU1TnhhVGc3Y3B1by1tckpOcUl4WGVJV2dsMzU2SDh3Y3JyQVJpa2M0clZVdmNDY1FCLWtlQm9BSlRQNHdWU2hKblJlNFpMcWpoSHVkZjRSUQ?oc=5",
-   "published": "2026-12-21T10:17:21+00:00",
-   "title": "China's upgraded manned submersible completes 7,000-meter-class dive tests"
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9FeDZiWGJSUXotcFFLWEtscGlqNXM3TmZoMXdxa1Y4UElUeWFRVmx0N2NWQnBZU2dQb0VvbUxvUzhwb1VhdjhvOWxNRUJCU0QtMFcyTGhYbUQyQnJqRWR4SDd6OFNxaWh0c05SY2dza3luY3lWRHNkWUxKNk1zUQ?oc=5",
+   "published": "2026-12-21T11:15:32+00:00",
+   "title": "China's manned deep-sea submersible completes 7,000-meter sea trials"
   },
-  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZFZVVjRGaGNGT0JBaTR0VnZiVGtoMHExNzhaUTlVVU55eXVnRW1qcVBTbHcxTWlsZzRIY2Y4Vm0xMS02QXVlTDBTTXk2cTRaWUtfTHNoTVc0Rml5ck1aZF9qRnhXTWx4MHFwQ29ITGQxWlU1TnhhVGc3Y3B1by1tckpOcUl4WGVJV2dsMzU2SDh3Y3JyQVJpa2M0clZVdmNDY1FCLWtlQm9BSlRQNHdWU2hKblJlNFpMcWpoSHVkZjRSUQ?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9FeDZiWGJSUXotcFFLWEtscGlqNXM3TmZoMXdxa1Y4UElUeWFRVmx0N2NWQnBZU2dQb0VvbUxvUzhwb1VhdjhvOWxNRUJCU0QtMFcyTGhYbUQyQnJqRWR4SDd6OFNxaWh0c05SY2dza3luY3lWRHNkWUxKNk1zUQ?oc=5",
   "names": [],
-  "one_line": "China's upgraded manned submersible successfully completed 7,000-meter-class dive tests.",
+  "one_line": "China's manned deep-sea submersible has completed 7,000-meter sea trials.",
   "recent": [
    {
     "published": "2026-12-21T10:17:21+00:00",
     "source": "巴士的報",
     "trade": false
+   },
+   {
+    "published": "2026-12-21T11:15:32+00:00",
+    "source": "China Daily",
+    "trade": false
    }
   ],
-  "score": 30,
+  "score": 40,
   "sources": [
-   "巴士的報"
+   "巴士的報",
+   "China Daily"
   ],
-  "title": "China's upgraded manned submersible completes 7,000-meter-class dive tests",
+  "title": "China's manned deep-sea submersible completes 7,000-meter sea trials",
   "topic": "China deep submersible dive tests",
   "us": false
  },
@@ -15102,40 +15080,6 @@
   "topic": "County Avenue holiday illumination",
   "us": true
  },
- "ge-shipping-jag-apurva": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -48,
-  "first_seen": "2026-12-14T11:08:35+00:00",
-  "headlines": [
-   "GE Shipping takes delivery of 2019 built Kamsarmax dry bulk carrier, Jag Apurva"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-14T11:08:35+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOUzZZdWpNZm4xa3BxSEtLaEdmS3ZHOEFUaFBua3B6Y1llQlo3RFlDUWlEekdwYnJzZ1J6RmNvY01JaHVlX3FuM2JDWC1IbmJ1b0N5V3pSelBQUGMtQTRjaXpvZ0dJMW5nTEhEVVQ3RTNhbXZyX2M1OGFkTWhZaTdPQl9pWExaQVdTMUtSODVKMzZtMjRzM3k0c0h0SXlBY0Fhb3pxeWhqSUoxS2FKRFp4c0hFLWtYWF82Z1RUZXhuUXpkT0NVRDNoTg?oc=5",
-   "published": "2026-12-14T11:01:48+00:00",
-   "title": "GE Shipping takes delivery of 2019 built Kamsarmax dry bulk carrier, Jag Apurva"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOUzZZdWpNZm4xa3BxSEtLaEdmS3ZHOEFUaFBua3B6Y1llQlo3RFlDUWlEekdwYnJzZ1J6RmNvY01JaHVlX3FuM2JDWC1IbmJ1b0N5V3pSelBQUGMtQTRjaXpvZ0dJMW5nTEhEVVQ3RTNhbXZyX2M1OGFkTWhZaTdPQl9pWExaQVdTMUtSODVKMzZtMjRzM3k0c0h0SXlBY0Fhb3pxeWhqSUoxS2FKRFp4c0hFLWtYWF82Z1RUZXhuUXpkT0NVRDNoTg?oc=5",
-  "names": [],
-  "one_line": "GE Shipping takes delivery of a 2019-built Kamsarmax dry bulk carrier named Jag Apurva.",
-  "recent": [
-   {
-    "published": "2026-12-14T11:01:48+00:00",
-    "source": "Dry Bulk",
-    "trade": false
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "Dry Bulk"
-  ],
-  "title": "GE Shipping takes delivery of 2019 built Kamsarmax dry bulk carrier, Jag Apurva",
-  "topic": "Kamsarmax dry bulk carrier delivery",
-  "us": false
- },
  "general-jackson-showboat-shuts-down": {
   "alerted": null,
   "big_sent": false,
@@ -17284,6 +17228,39 @@
   "title": "Coast Guard rescues 2 people aboard vessel off Hilton Head Island",
   "topic": "Coast Guard vessel rescue",
   "us": true
+ },
+ "historic-baltic-sea-warship-wreck": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-21T11:24:13+00:00",
+  "headlines": [
+   "A British warship sank in the Baltic Sea in 1918 with a capacity for 1,100 cubic metres of fuel oil; a su"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-21T11:24:13+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMitgNBVV95cUxPMVpZd2ZtY3BsS0ljbGNabjlHckMtMVdseUpQZ2M1TDB0c3NQZmFkb0trZDhVODc1RmF0bnlkLTItOVVPejhDazFWVGdBZGZYX2VMWDh0b2NBRVNKSlNJNEI5WU9UblFzMUlWT21xWnM3QWY2eFdDVE1GTnFiMUw4ZEpHdnRGRHNBMld3TGJzMldQWHJuMDVDQWZCWXEyVUJhT1hOaUtVTlJ1NEZHc0RVT1dlZV93aFA4VTBWX0pPX085NVZqTVE4NHpqWTVIWTBKdXd0MFRiVkV6Tnh4N0EwYzkxSkJHWGRJa0ZWeURJWmt3V211clVuZF9jWHQ5Qzg2dFExaVBQa3NFZi14bk1Ja2lsX2FydHNqRHE5UjJnTmtOdV9qU2tLNnl4MUY3TWUtUXRNZjFwS0FmUVlDcDBISC1wTUx6anZ3VTVvdkZFanZMbjdxdl9lUTFtQU5BdWxmdWEzY0dVVk5Ib1BwRFdMMDB0VFA4bzBPcGNjTzVhQlV3X2VlaVE5YVRnMDREc1IxZXI1OERkcXFKQnVLcGVWVVM4NldFR3Y3MGhOSW5lSzVsMWh5dHfSAesCQVVfeXFMTnhjT2NRTmhUM3c0RHFVNmFwTDh2ZmJJTEFzWDFidEJnc2lCNnFwN0Y2MmFiQ1o1dUlfTFM0OTN4bnZUTWVHR0k3YnY4WC1YNFhidERkMDlzNnZ2Qnp4amZxVmJQWC1WbkNmUUIxT0RjYTNaa05WV0JxVHVmS2k5UFBCVmprZHBSVnVzcWQyUzJvdmswUi1pVzJHaG1PSWdRaWtvRDdrWmJ3eWUzbWNMSGhxdEtOLTd5NzNsdTJOOGp1Y3YzOF9oeGF2VXZ4eHpGbk5BWGFkOFJzODZDMTdxNnlEMFBlZHRvTktUTDFpTlFjOVN5R1dPSlpfbEJBNnJtU0VZelZoOGN2Ti1QQXU1bS1Md25rY1BJdEwxdmVnSVUzSGVpMHFra3dZdHJCMmFobWxSeHlnRnNabzdielNjNmxiUWptdjJMUlExQWsxQVpZTi1CT0V3Y2V1cE5RRjY2c0tLV04tSGIxM184?oc=5",
+   "published": "2026-12-21T10:01:00+00:00",
+   "title": "A British warship sank in the Baltic Sea in 1918 with a capacity for 1,100 cubic metres of fuel oil; a su"
+  },
+  "link": "https://news.google.com/rss/articles/CBMitgNBVV95cUxPMVpZd2ZtY3BsS0ljbGNabjlHckMtMVdseUpQZ2M1TDB0c3NQZmFkb0trZDhVODc1RmF0bnlkLTItOVVPejhDazFWVGdBZGZYX2VMWDh0b2NBRVNKSlNJNEI5WU9UblFzMUlWT21xWnM3QWY2eFdDVE1GTnFiMUw4ZEpHdnRGRHNBMld3TGJzMldQWHJuMDVDQWZCWXEyVUJhT1hOaUtVTlJ1NEZHc0RVT1dlZV93aFA4VTBWX0pPX085NVZqTVE4NHpqWTVIWTBKdXd0MFRiVkV6Tnh4N0EwYzkxSkJHWGRJa0ZWeURJWmt3V211clVuZF9jWHQ5Qzg2dFExaVBQa3NFZi14bk1Ja2lsX2FydHNqRHE5UjJnTmtOdV9qU2tLNnl4MUY3TWUtUXRNZjFwS0FmUVlDcDBISC1wTUx6anZ3VTVvdkZFanZMbjdxdl9lUTFtQU5BdWxmdWEzY0dVVk5Ib1BwRFdMMDB0VFA4bzBPcGNjTzVhQlV3X2VlaVE5YVRnMDREc1IxZXI1OERkcXFKQnVLcGVWVVM4NldFR3Y3MGhOSW5lSzVsMWh5dHfSAesCQVVfeXFMTnhjT2NRTmhUM3c0RHFVNmFwTDh2ZmJJTEFzWDFidEJnc2lCNnFwN0Y2MmFiQ1o1dUlfTFM0OTN4bnZUTWVHR0k3YnY4WC1YNFhidERkMDlzNnZ2Qnp4amZxVmJQWC1WbkNmUUIxT0RjYTNaa05WV0JxVHVmS2k5UFBCVmprZHBSVnVzcWQyUzJvdmswUi1pVzJHaG1PSWdRaWtvRDdrWmJ3eWUzbWNMSGhxdEtOLTd5NzNsdTJOOGp1Y3YzOF9oeGF2VXZ4eHpGbk5BWGFkOFJzODZDMTdxNnlEMFBlZHRvTktUTDFpTlFjOVN5R1dPSlpfbEJBNnJtU0VZelZoOGN2Ti1QQXU1bS1Md25rY1BJdEwxdmVnSVUzSGVpMHFra3dZdHJCMmFobWxSeHlnRnNabzdielNjNmxiUWptdjJMUlExQWsxQVpZTi1CT0V3Y2V1cE5RRjY2c0tLV04tSGIxM184?oc=5",
+  "names": [],
+  "one_line": "A British warship that sank in the Baltic Sea in 1918 holds fuel oil that presents environmental concerns.",
+  "recent": [
+   {
+    "published": "2026-12-21T10:01:00+00:00",
+    "source": "The Times of India",
+    "trade": false
+   }
+  ],
+  "score": 35,
+  "sources": [
+   "The Times of India"
+  ],
+  "title": "A British warship sank in the Baltic Sea in 1918 with a capacity for 1,100 cubic metres of fuel oil; a su",
+  "topic": "Baltic Sea historical shipwreck",
+  "us": false
  },
  "historic-pedicab-tour": {
   "alerted": null,
@@ -37156,6 +37133,39 @@
   "topic": "Shetland Times historical news roundup",
   "us": false
  },
+ "ship-masts-educational-guide": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-21T11:24:13+00:00",
+  "headlines": [
+   "Ship Masts & Their Working On Sailing Ships & Modern Merchant Vessels"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-21T11:24:13+00:00",
+  "latest": {
+   "link": "https://www.marineinsight.com/ship-masts/?utm_source=rss&utm_medium=rss&utm_campaign=ship-masts",
+   "published": "2026-12-21T10:12:36+00:00",
+   "title": "Ship Masts & Their Working On Sailing Ships & Modern Merchant Vessels"
+  },
+  "link": "https://www.marineinsight.com/ship-masts/?utm_source=rss&utm_medium=rss&utm_campaign=ship-masts",
+  "names": [],
+  "one_line": "An educational guide explains ship masts, their working on sailing ships, and modern merchant vessels.",
+  "recent": [
+   {
+    "published": "2026-12-21T10:12:36+00:00",
+    "source": "Marine Insight",
+    "trade": true
+   }
+  ],
+  "score": 20,
+  "sources": [
+   "Marine Insight"
+  ],
+  "title": "Ship Masts & Their Working On Sailing Ships & Modern Merchant Vessels",
+  "topic": "Ship masts guide",
+  "us": false
+ },
  "shippax-newsletter-week-51": {
   "alerted": null,
   "big_sent": false,
@@ -37263,47 +37273,6 @@
   "title": "Silversea Cruise Ship Diverts to Aid Yacht in the Atlantic",
   "topic": "Silversea cruise ship yacht rescue",
   "us": true
- },
- "silverstream-air-lubrication-cruise": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -38,
-  "first_seen": "2026-12-14T11:08:35+00:00",
-  "headlines": [
-   "LR confirms power savings from Silverstream® System on cruise ship | LR",
-   "Silverstream air lubrication system achieves 6.5% propulsion power savings on cruise ship"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-14T11:08:35+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSW5SdXdVd2phQS1BaHNtMDJ1TmpWak8xLXhMdlZ3OVFpUzVXU0lMQUZvaVpjZVBITGg4SXlVYnJFOVRmd0ZIZXRaWFRsVFlQSi1TRGF5aWVTekxVODY2QXU3enVhZ0NIVzNkNU5yd3dtT1E3VmUteHBzT3pHUVlGSVFadEUxUVJLMWFPYTVLTHRSdkZEU0tsTEhnYlpLb2d1V0N3U1NSbzNaX01pRnNyaGN0dGk2SElzU2tqb3F3?oc=5",
-   "published": "2026-12-14T11:06:51+00:00",
-   "title": "Silverstream air lubrication system achieves 6.5% propulsion power savings on cruise ship"
-  },
-  "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNSkYyZ0piTE1oNTZyNzVHaW5DNEpaWWFIOU96Y3RjbFp5ZzY3eTVOai1zbzI3ZWlxNVNHYndDN29ldm9xVDVPeV9VWWt5Yi13RTRpVGNrcmhDajF4bGd1VllxTUdGQk1wRGZPZjZuRjNUUGtiSW42aFh6Q25OOGwyR1dUX2Nyb1VGSzNCeHZZZmw1NWRfSzdxLXlPeWx4RDFON194TFlxLUR0VlNvMFNlTTZtdS1ndzdTMlZDWTVYVVR1MjBzVW5qV2UwcXI1ck1oR1ZsaXNkVW85S3gyZDZzcl9KQl9WWkFuZktpOWZnb3E0UTRqNE5HWWNtdVlJYnJKN2p4ZUwyUmFUdmZLX2ZJ?oc=5",
-  "names": [],
-  "one_line": "Lloyd's Register confirms propulsion power savings from the Silverstream system on a cruise ship.",
-  "recent": [
-   {
-    "published": "2026-12-14T09:16:36+00:00",
-    "source": "Lloyd's Register",
-    "trade": false
-   },
-   {
-    "published": "2026-12-14T11:06:51+00:00",
-    "source": "ship.energy",
-    "trade": false
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "Lloyd's Register",
-   "ship.energy"
-  ],
-  "title": "LR confirms power savings from Silverstream® System on cruise ship | LR",
-  "topic": "Air lubrication system power savings",
-  "us": false
  },
  "sindia-shipwreck-anniversary": {
   "alerted": null,
@@ -40573,40 +40542,6 @@
   ],
   "title": "A Tiny Octopus Named for Cthulhu Laid 124 Eggs Inside a Discarded Beer Can",
   "topic": "Octopus lays eggs in beer can",
-  "us": false
- },
- "tipperary-gaa-match": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -63,
-  "first_seen": "2026-12-14T11:08:35+00:00",
-  "headlines": [
-   "Woodlock’s young guns lay down a marker with impressive win over Carlow seniors"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-14T11:08:35+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPYzQtZUNCOUt3WVhhNkFTZnVkMk9RbFNqc1NaZ2VRVWh1TnhTcWV0dWx3X1JaUjZhUkx0S1BPQmhNcE1rZ3FMaEZlX0RYbTNBUTNJSGM1Z09zbnpybjJyRHdFTDZfaUlVV04xQm5iOENnX0JZb1lzRU4yODNudkppakRkSXZSZ19sUVZkbHdYQjJfUTRnd0RjLWphWlNJUTRxY3FzNUVBV190T0RKdHJlR3Q0Z3NMOU5KY1pqSTJn?oc=5",
-   "published": "2026-12-14T10:47:00+00:00",
-   "title": "Woodlock’s young guns lay down a marker with impressive win over Carlow seniors"
-  },
-  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPYzQtZUNCOUt3WVhhNkFTZnVkMk9RbFNqc1NaZ2VRVWh1TnhTcWV0dWx3X1JaUjZhUkx0S1BPQmhNcE1rZ3FMaEZlX0RYbTNBUTNJSGM1Z09zbnpybjJyRHdFTDZfaUlVV04xQm5iOENnX0JZb1lzRU4yODNudkppakRkSXZSZ19sUVZkbHdYQjJfUTRnd0RjLWphWlNJUTRxY3FzNUVBV190T0RKdHJlR3Q0Z3NMOU5KY1pqSTJn?oc=5",
-  "names": [],
-  "one_line": "Woodlock’s team secures a victory over Carlow seniors in a local sports match.",
-  "recent": [
-   {
-    "published": "2026-12-14T10:47:00+00:00",
-    "source": "Tipperary Live",
-    "trade": false
-   }
-  ],
-  "score": 0,
-  "sources": [
-   "Tipperary Live"
-  ],
-  "title": "Woodlock’s young guns lay down a marker with impressive win over Carlow seniors",
-  "topic": "Tipperary sports match",
   "us": false
  },
  "titan-agragrow-tires": {

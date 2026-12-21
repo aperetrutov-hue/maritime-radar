@@ -1,5 +1,5 @@
 {
- "ai_calls": 140,
+ "ai_calls": 141,
  "alerts": [],
  "blocked": [
   {
@@ -256,6 +256,21 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Two Ships Catch Fire After Projectile Strikes in Strait of Hormuz"
+  },
+  {
+   "conf": 100,
+   "reason": "Black Sea ship strikes connected to the Russia-Ukraine war",
+   "title": "Russia \"without a doubt\" behind Black Sea ship strikes, Romania's president says"
+  },
+  {
+   "conf": 100,
+   "reason": "Escalating tensions and incidents in the Black Sea conflict zone",
+   "title": "Russia blames Ukraine for escalating tensions in Black Sea"
+  },
+  {
+   "conf": 90,
+   "reason": "US military strike on alleged drug trafficking boat in Eastern Pacific",
+   "title": "US forces strike drug trafficking boat in Eastern Pacific, three survive"
   }
  ],
  "items": [
@@ -965,6 +980,34 @@
    "story": "norwegian-cruise-line-60th-birthday",
    "title": "15 Royal Caribbean Perks Most Passengers Never Actually Use",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "camden-abandoned-building-fire",
+   "title": "Crews work to put out flames at abandoned building in Camden",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "china-deep-submersible-tests",
+   "title": "China's manned deep-sea submersible completes 7,000-meter sea trials",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "ship-masts-educational-guide",
+   "title": "Ship Masts & Their Working On Sailing Ships & Modern Merchant Vessels",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "historic-baltic-sea-warship-wreck",
+   "title": "A British warship sank in the Baltic Sea in 1918 with a capacity for 1,100 cubic metres of fuel oil; a su",
+   "us": false
   }
  ],
  "morning_sent": true,
