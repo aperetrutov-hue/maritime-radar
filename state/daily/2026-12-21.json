@@ -1,5 +1,5 @@
 {
- "ai_calls": 180,
+ "ai_calls": 189,
  "alerts": [],
  "blocked": [
   {
@@ -1331,6 +1331,20 @@
    "score": 40,
    "story": "shipping-company-oily-waste-fine",
    "title": "Shipping company fined $2 million for concealing oily waste discharges",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "nauta-air-110-ammonite-delivery",
+   "title": "First look inside newly delivered 33m Nauta Air 110 explorer yacht Ammonite",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "sharjah-truck-bus-collision-dec-2026",
+   "title": "12 Killed, 31 Injured in Truck-Bus Collision in Sharjah",
    "us": false
   }
  ],
