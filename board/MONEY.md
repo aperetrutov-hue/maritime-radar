@@ -1,17 +1,17 @@
-# News board — Mon 21 Dec 23:01 Vilnius
+# News board — Mon 21 Dec 23:29 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## MONEY
 - **72** 🇺🇸 📹 **Avengers Doomsday Dune Three box office** — Avengers: Doomsday rakes in $975 million globally while domestic box office sets records with $377M for Avengers and $79M for Dune: Part Three.
   - Angle: ‘Avengers: Doomsday’ Rakes In $975 Million Globally Despite Poor Reviews · Show: movie poster and box office graphics
-  - 6 outlets · first report 25 h ago · [news](https://www.nytimes.com/2026/12/19/business/media/avengers-doomsday-dune-part-three-box-office.html)
+  - 6 outlets · first report 26 h ago · [news](https://www.nytimes.com/2026/12/19/business/media/avengers-doomsday-dune-part-three-box-office.html)
 - **68** 🇺🇸 📹 **The Plaza NYC closing renovations** — New York City's famous Plaza Hotel is set to close for four years for extensive renovations.
   - Angle: NYC landmark The Plaza Hotel to close for 4 years for renovations · Show: Plaza hotel exterior
   - 0 outlets · first report 46 h ago · YT best: CBS News 566K in 26.9h · [news](https://youtu.be/Au6Az76MDUI)
 - **68** 🇺🇸 📹 **The Plaza NYC close four years renovations** — The iconic Plaza hotel in New York City is closing for four years for extensive renovations.
   - Angle: The Plaza, New York City hotel from 'Home Alone 2,' to close for 4 years for renovations · Show: Plaza hotel exterior video
-  - 0 outlets · first report 45 h ago · YT best: CBS News 682K in 34.4h · [news](https://youtu.be/Au6Az76MDUI)
+  - 0 outlets · first report 46 h ago · YT best: CBS News 682K in 34.4h · [news](https://youtu.be/Au6Az76MDUI)
 - **68** 🇺🇸 📹 **The Plaza Hotel NYC closure for renovations** — New York City's historic Plaza Hotel, famous for its appearance in Home Alone 2, announced plans to close for 4 years for major renovations.
   - Angle: The Plaza, New York City hotel featured in Home Alone 2, to close for 4 years for renovations · Show: The Plaza Hotel exterior · Next: hotel closure date
   - 0 outlets · first report 46 h ago · YT best: CBS News 712K in 40.8h · [news](https://youtu.be/Au6Az76MDUI)
@@ -20,16 +20,16 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 0 outlets · first report 46 h ago · YT best: CBS News 574K in 27.3h · [news](https://youtu.be/Au6Az76MDUI)
 - **68** 🇺🇸 📹 **The Plaza NYC closing for renovations** — The historic Plaza hotel in New York City is closing for 4 years for major renovations.
   - Angle: The Plaza, New York City hotel that appeared in Home Alone 2, to close for 4 years for renovations · Show: The Plaza exterior
-  - 0 outlets · first report 45 h ago · YT best: CBS News 547K in 25.8h · [news](https://youtu.be/Au6Az76MDUI)
+  - 0 outlets · first report 46 h ago · YT best: CBS News 547K in 25.8h · [news](https://youtu.be/Au6Az76MDUI)
 - **68** 🇺🇸 📹 **The Plaza NYC closing for renovations** — The iconic Plaza Hotel in New York City is closing for four years for major renovations.
   - Angle: The Plaza, New York City hotel that appeared in 'Home Alone 2,' to close for 4 years for renovations · Show: The Plaza hotel exterior
   - 0 outlets · first report 46 h ago · YT best: CBS News 622K in 30h · [news](https://youtu.be/Au6Az76MDUI)
 - **66** 🇺🇸 📹 **FBI arrests Nigerian woman bank fraud** — The FBI arrested a Nigerian-born woman in Texas for an alleged $2.56 million multi-bank fraud scheme targeting major US financial institutions.
   - Angle: FBI Arrests Woman in Texas Over Alleged $2.56 Million Bank Fraud Scheme · Show: court documents mugshot · Next: Arraignment and court appearance
-  - 30 outlets · first report 14 h ago · [news](https://news.google.com/rss/articles/CBMioAFBVV95cUxNSi15NmROTjhPZWdsY19wUXU5Wm15aUJJMXBKN0hKY2pvTzB0SnBOMFQxUjRGelI0TV9CeW5HU3pxRnQ0bk9Na1NQS2cxSklTV1lpdEZWaGN0RzZXVU92a1B3azg2R0g3d2gwQmwxZlAzcTAxYmllN190MVBOTEhnd3c1dzd1VGhScjN2dm1PSlZiX0pZakdJcHRwZjcwS0l2?oc=5)
+  - 30 outlets · first report 15 h ago · [news](https://news.google.com/rss/articles/CBMioAFBVV95cUxNSi15NmROTjhPZWdsY19wUXU5Wm15aUJJMXBKN0hKY2pvTzB0SnBOMFQxUjRGelI0TV9CeW5HU3pxRnQ0bk9Na1NQS2cxSklTV1lpdEZWaGN0RzZXVU92a1B3azg2R0g3d2gwQmwxZlAzcTAxYmllN190MVBOTEhnd3c1dzd1VGhScjN2dm1PSlZiX0pZakdJcHRwZjcwS0l2?oc=5)
 - **66** 🇺🇸 📹 **FBI arrests Nigerian woman $2.56m bank fraud** — The FBI raided a Texas home and arrested Oluwakemi Adeyemi for an alleged $2.56 million bank and tax fraud scheme.
   - Angle: FBI Raids Texas Home And Arrests Nigerian Woman For Alleged $2.56M Bank Fraud · Show: FBI raid and mugshot footage · Next: Federal court arraignment
-  - 10 outlets · first report 14 h ago · [news](https://news.google.com/rss/articles/CBMioAFBVV95cUxNSi15NmROTjhPZWdsY19wUXU5Wm15aUJJMXBKN0hKY2pvTzB0SnBOMFQxUjRGelI0TV9CeW5HU3pxRnQ0bk9Na1NQS2cxSklTV1lpdEZWaGN0RzZXVU92a1B3azg2R0g3d2gwQmwxZlAzcTAxYmllN190MVBOTEhnd3c1dzd1VGhScjN2dm1PSlZiX0pZakdJcHRwZjcwS0l2?oc=5)
+  - 10 outlets · first report 15 h ago · [news](https://news.google.com/rss/articles/CBMioAFBVV95cUxNSi15NmROTjhPZWdsY19wUXU5Wm15aUJJMXBKN0hKY2pvTzB0SnBOMFQxUjRGelI0TV9CeW5HU3pxRnQ0bk9Na1NQS2cxSklTV1lpdEZWaGN0RzZXVU92a1B3azg2R0g3d2gwQmwxZlAzcTAxYmllN190MVBOTEhnd3c1dzd1VGhScjN2dm1PSlZiX0pZakdJcHRwZjcwS0l2?oc=5)
 - **62** 🇺🇸 📹 **California pastor church funds fraud** — A California pastor is charged with using nearly 2 million dollars in church funds for Tesla cars, a beachfront home, and luxury trips.
   - Angle: California Pastor Accused of Blowing $2M in Church Funds on Teslas and Beachfront Home · Show: mugshot and luxury home photos · Next: 2026-12-23
   - 3 outlets · first report 31 h ago · [news](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUk5lUy0wOWZuMDZyTm9QdnJ6SDZabTVnOXkwSkVOZkx0eDhidUw5bnRJeDlkc3BITlM1RDZKaGVMZ1FhX0Rvek5DYkY0ajJ3ZjVjM1pPaS1TNW5YMUVNT2U3ZGtqYm0yNmNQVko3a3V2S255TmpjZVE5cnJUSDlZaG5FdWFJZnJvbDYxNzF0UEQ4RFBIUVpWNXpVSTdiOVV4dnpqaDhiWENENHFJUGJ4T1JxTTQ1bTRFa2pmRmFDNjlfUQ?oc=5)
@@ -42,9 +42,12 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **57** 🇺🇸 **WellSky healthcare platform cybersecurity shutdown** — WellSky shuts down its healthcare and care platforms following an urgent cybersecurity alert.
   - Angle: WellSky Shuts Down Healthcare Platforms After Cybersecurity Alert · Show: cybersecurity warning screen · Next: Platform restoration update
   - 3 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMiakFVX3lxTE9rc01DUjJZNjRaNElXY2pTdHV1NFZ6ZmhVZnZnb0pfSTlEN0V4cVAwcVF1RjIzOW5oanA4dksxVlBaTkQ2OVBKemZxT253cHJRdkw2N08yY29SdlJTZFBkSnlzdW1aeEU1aGc?oc=5)
+- **55** 🇺🇸 **Bank of America BBB holiday scams warning** — Bank of America and the Better Business Bureau have issued warnings regarding holiday scams and double dip traps targeting consumers.
+  - Angle: Bank of America and BBB Issue Urgent Warnings Against Holiday Toll Scams and 'Double Dip' Trap · Show: ATM and warning signs · Next: Consumer protection alerts
+  - 2 outlets · first report 23 h ago · [news](https://news.google.com/rss/articles/CBMikwFBVV95cUxOMnNCWFI3Uk1qbkpMNWRFYmp1TnFhdzYtWjBiZkNuWE8wOG1WV0pEQ1hYYk9YX0NTRExfWWV3c050SFNoRmN1RE9WQTRqdmdVOElpRVBJVGdOSnJJR0ZqenBfTE1NRlpyREctQTlWMFJJRDJLWGV2NnRxWWJUdWNjX3dTekI4dHdCaVdLbU13Ri1mVjQ?oc=5)
 - **55** 🇺🇸 **FBI arrests Nigerian woman bank fraud** — The FBI arrested Nigerian-born Oluwakemi Adeyemi in Texas over an alleged $2.56 million US bank fraud scheme.
   - Angle: FBI Arrests Nigerian-Born Woman Over Alleged $2.56M US Bank Fraud · Show: mugshot / FBI seal · Next: Arraignment of Oluwakemi Adeyemi
-  - 27 outlets · first report 14 h ago · [news](https://news.google.com/rss/articles/CBMimAFBVV95cUxNQkhNSkZZbkpJV3l1MHI5VFY4c21oWjh3NzBaSDhSd3VkMzd0MGl6WUZPd0ozTmxKVHAzR0hYME5XWWZvZWFGTDd5VU5KNnFpUVBZRXY3dzZTVVVTanQ4djdTNlR4N3ZkNDBsVjNKMXJaS0RndjM4MlNUbl9QSXFwVDYxQUs1cVE4UDRtbzk4YXNrSTNncXFTN9IBngFBVV95cUxNX0ltY05DbnRDNldKNmlVUmZIalktVmwxNHZSbXRLdm1RWnEzTVdMZWtoaVpZNTNsNVpnUldnVVBsRXhFOVhuQ19wdWRhZWRvWEF5bTI4NkhVOXExdUNVb25RdEhfN2ZJQ0lwR0pfWk8tSEFKZUdBaHVMN29sNlpPaDR3ZHo3VGN6YnVkTmIwZnRyOGhhRU9RSVc4Sk4tZw?oc=5)
+  - 27 outlets · first report 15 h ago · [news](https://news.google.com/rss/articles/CBMimAFBVV95cUxNQkhNSkZZbkpJV3l1MHI5VFY4c21oWjh3NzBaSDhSd3VkMzd0MGl6WUZPd0ozTmxKVHAzR0hYME5XWWZvZWFGTDd5VU5KNnFpUVBZRXY3dzZTVVVTanQ4djdTNlR4N3ZkNDBsVjNKMXJaS0RndjM4MlNUbl9QSXFwVDYxQUs1cVE4UDRtbzk4YXNrSTNncXFTN9IBngFBVV95cUxNX0ltY05DbnRDNldKNmlVUmZIalktVmwxNHZSbXRLdm1RWnEzTVdMZWtoaVpZNTNsNVpnUldnVVBsRXhFOVhuQ19wdWRhZWRvWEF5bTI4NkhVOXExdUNVb25RdEhfN2ZJQ0lwR0pfWk8tSEFKZUdBaHVMN29sNlpPaDR3ZHo3VGN6YnVkTmIwZnRyOGhhRU9RSVc4Sk4tZw?oc=5)
 - **55** 🇺🇸 **Lottery jackpot winning tickets sold** — Winning lottery tickets worth $26.25 million in Texas and $1 million in California are sold ahead of the holiday draws.
   - Angle: $26.25 Million Lotto Texas and $1 Million Mega Millions Tickets Sold · Show: gas station store · Next: Winner claims jackpot
   - 9 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcVJoMEgyQlEzcDdnM1djdFk5c3poSkR6VWpTNkZXQ1l5YnJGMHRaOFRNczZJMjdrbTA5Q0FCcGlZWVZLZnF0STJvS0Z2Sm1xNkJUbTJXV3V2U0JiR2NrOUlEV3NQMHc1Y2dHUUY5bVpiV1VWRHliVHNrZWI4N0tVTFB1OHFZczhy0gGOAUFVX3lxTE5uUnlKM3E4bWpwaHktUmJRY0dxb0FTcTR5WW1kTTdfbGtVUGtzdWhLdGlyV1dsNk15UHBXQzBSNE1ydmlCMG1zQ2pVX2Y3RGZwUlRKaERMbmV0Ym41SkI2Nm5kZnZnQW56QTR1X1M2bzJhZ2IyRnVoVGZCX252TTVIQlJ2eWkwUnVNNVJZN2c?oc=5)
@@ -56,7 +59,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 4 outlets · first report 40 h ago · [news](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVlVQbktQUUtSVTNBOU5Nd2dBejVUTi1GbGJkVXFjak5GX05yS2hoZVIyVGNob0VKNE8zazF3Z0RNU0d4UE5scUhnZ0tmSGhSR1NhTFlTUW4yMlVsZ0Rjem9VWW9iZ1RwNDRlS2xydUtMNk4zQy1wRF9YT241bmFfLUZ0UkYtUWNzYTk2Z29icXRvQWZaUGRXcTh1Qm5ldHkyQl9uS3BpSXlPR2cwdm53dmcwMmgzci01ejNR?oc=5)
 - **49** 🇺🇸 **Miami lottery jackpot win** — Saturday lottery draws produced a Miami jackpot win alongside 12 winners taking prizes over $10,000.
   - Angle: Major Saturday lottery draws result in Miami jackpot win and 12 major winners · Show: lottery ticket and numbers
-  - 3 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMib0FVX3lxTE81T29OeFVERHItV3MwUS1Vb094djltd0NQajRHMlZ4RGNZY3RmbHNicTJvM2w3NVdYcGN5NFptRU9kOXZRYXRQM2IzOHJ4SW51aFNXaDBVNjhFWEhMMWdTN3hOb2JTZXAtREZQbHBwZ9IBb0FVX3lxTFBrX0t0YWZmVUlMRlZDTGVESHV0UGNvWmd2emhQalFGeVBlTDJZV2dWbXFVVEV6MHRCTHoxVWQ0YVFSam5jbmp6R0ZHOWIxSXN0VktHMWJ4UHVkWUM4eE5zU3AyMWwzckIyeS12anl3MA?oc=5)
+  - 3 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMib0FVX3lxTE81T29OeFVERHItV3MwUS1Vb094djltd0NQajRHMlZ4RGNZY3RmbHNicTJvM2w3NVdYcGN5NFptRU9kOXZRYXRQM2IzOHJ4SW51aFNXaDBVNjhFWEhMMWdTN3hOb2JTZXAtREZQbHBwZ9IBb0FVX3lxTFBrX0t0YWZmVUlMRlZDTGVESHV0UGNvWmd2emhQalFGeVBlTDJZV2dWbXFVVEV6MHRCTHoxVWQ0YVFSam5jbmp6R0ZHOWIxSXN0VktHMWJ4UHVkWUM4eE5zU3AyMWwzckIyeS12anl3MA?oc=5)
 - **47** **Budget airline shuts down permanently** — Asiana Airlines and Norse Atlantic ceased operations alongside a 38-year-old budget airline shutting down permanently and canceling all flights.
   - Angle: Asiana and Norse Atlantic Cease Flights as 38-Year-Old Budget Airline Shuts Down Forever · Show: grounded airline planes · Next: Customer refund guidelines
   - 3 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPaUJkZExWb0E1RTRUckxPdkt5WU5XT0JBWlhMNl9NN0EydWJqUzI0UWNyU2I2MlNucm1JUE1HQmNXam16ZUo0dzdzX1pIY2RaY0x3LWxmS04yZHJIeFVDRG5WT2JTZlZtZWpfVE83S0tGNW50ajVPLS05S3pFWS1yMUp0NHo0Tnlid3FPRzVkQ1Y5dFBXSktWYkpyeGZIRXllaFhIYzFIRXRzUQ?oc=5)
@@ -68,7 +71,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 3 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPaUJkZExWb0E1RTRUckxPdkt5WU5XT0JBWlhMNl9NN0EydWJqUzI0UWNyU2I2MlNucm1JUE1HQmNXam16ZUo0dzdzX1pIY2RaY0x3LWxmS04yZHJIeFVDRG5WT2JTZlZtZWpfVE83S0tGNW50ajVPLS05S3pFWS1yMUp0NHo0Tnlid3FPRzVkQ1Y5dFBXSktWYkpyeGZIRXllaFhIYzFIRXRzUQ?oc=5)
 - **45** 🇺🇸 **Winning lottery ticket 26.25 million San Antonio** — A winning lottery ticket worth $26.25 million was sold at a Northwest Side gas station in San Antonio.
   - Angle: Winning Lotto Texas Ticket Worth $26.25 Million Sold at San Antonio Store · Show: winning lottery store exterior
-  - 17 outlets · first report 31 h ago · [news](https://news.google.com/rss/articles/CBMitgFBVV95cUxQRUo0LTZ3SmkzejNZT1lwWFA4ZmowazVJLTY5dTBRMk13UnpXOHFJX0FKZHFlamF4QktKYkN2LUtIQ1VYNUROMHVFRUV4cjMxSWJmZWMzWlRKSnFKVjBKdVpXZU9qVzdqeHdPaTRidHRqZnJMQ3VBOGxicEZjVGRrUUxyMWJzaUNkV0cybUs2WENMdDMxZlpwX1ViQUdiWWZuUVo5TllNempVVGo5dmJDY05DdHNYQQ?oc=5)
+  - 17 outlets · first report 32 h ago · [news](https://news.google.com/rss/articles/CBMitgFBVV95cUxQRUo0LTZ3SmkzejNZT1lwWFA4ZmowazVJLTY5dTBRMk13UnpXOHFJX0FKZHFlamF4QktKYkN2LUtIQ1VYNUROMHVFRUV4cjMxSWJmZWMzWlRKSnFKVjBKdVpXZU9qVzdqeHdPaTRidHRqZnJMQ3VBOGxicEZjVGRrUUxyMWJzaUNkV0cybUs2WENMdDMxZlpwX1ViQUdiWWZuUVo5TllNempVVGo5dmJDY05DdHNYQQ?oc=5)
 - **43** 🇺🇸 **San Antonio $26.25M Lotto win** — A winning lottery ticket worth $26.25 million was sold at a store in San Antonio, Texas.
   - Angle: $26.25M Winning Lotto Ticket Sold at San Antonio Store · Show: store photos · Next: winner claims prize
   - 8 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMitgFBVV95cUxQRUo0LTZ3SmkzejNZT1lwWFA4ZmowazVJLTY5dTBRMk13UnpXOHFJX0FKZHFlamF4QktKYkN2LUtIQ1VYNUROMHVFRUV4cjMxSWJmZWMzWlRKSnFKVjBKdVpXZU9qVzdqeHdPaTRidHRqZnJMQ3VBOGxicEZjVGRrUUxyMWJzaUNkV0cybUs2WENMdDMxZlpwX1ViQUdiWWZuUVo5TllNempVVGo5dmJDY05DdHNYQQ?oc=5)

@@ -1,5 +1,5 @@
 {
- "ai_calls": 391,
+ "ai_calls": 399,
  "alerts": [],
  "blocked": [
   {
@@ -436,6 +436,16 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Romania faces ‘full spectrum’ of Russian hybrid warfare as drone attacks intensify"
+  },
+  {
+   "conf": 70,
+   "reason": "Political statements concerning alleged cross-border terrorism between Pakistan and India.",
+   "title": "Qasim Noon urges Pakistan to raise alleged Indian terrorism at global forums"
+  },
+  {
+   "conf": 90,
+   "reason": "Historical military intervention by the US in Nicaragua.",
+   "title": "Why did U.S. military intervention occur in Nicaragua during William Howard Taft’s presidency?"
   }
  ],
  "items": [
@@ -2166,6 +2176,118 @@
    "score": 70,
    "story": "costa-favolosa-passenger-missing-st-kitts",
    "title": "Missing Cruise Passenger Case Takes New Turn as Police Probe Passport Misuse",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "walmer-rnli-volunteers-itv",
+   "title": "Walmer RNLI volunteers feature on popular ITV show",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "tampa-sunken-oldsmobile-investigation",
+   "title": "Police seek tips about sunken car found near Howard Frankland Bridge",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 60,
+   "story": "coast-guard-christmas-parade-migrants",
+   "title": "Christmas boat disguise fails to fool Coast Guard in suspected smuggling plot",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "legend-of-the-seas-crowd-review",
+   "title": "How Crowded Is Legend of the Seas? We Sailed to Find Out",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "california-teacher-dies-on-cruise",
+   "title": "Adored California elementary school teacher dies on cruise ship after warning from family",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "north-east-port-harbour-feature",
+   "title": "Inside the North East's 'friendliest port' with a colourful harbour and seafood gems",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 60,
+   "story": "california-migrant-boat-landing",
+   "title": "19 suspected undocumented immigrants arrested on vessel trying to blend into holiday boat parade near Point Loma",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "indian-ocean-drug-seizure-charges",
+   "title": "Iranian and Pakistani nationals charged following record Indian Ocean drug seizure",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "greece-organized-crime-arrests",
+   "title": "Greece: Three suspects arrested in 'blow to organized crime'",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "mediterranean-migrant-boat-rescue-dec-2026",
+   "title": "Night patrols in the waters off Ceuta: ‘We’ve rescued the same people several times in a row’",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "indian-coast-guard-pollution-control-vessel",
+   "title": "India Commissions Final Adamya-Class Fast Patrol Vessel for Coast Guard",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 60,
+   "story": "california-migrant-boat-landing",
+   "title": "Video shows CBP intercept 31 illegal aliens aboard smuggling boat off California",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "indian-ocean-drug-seizure-charges",
+   "title": "Indian Navy, Mauritius Coast Guard seize 360 kg of drugs worth over Rs 500 crore in Indian Ocean",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "morocco-airport-drug-seizure",
+   "title": "Morocco joins 38-country airport operation that seizes 1.36 tonnes of drugs",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "lampedusa-migrant-shipwreck-dec-2026",
+   "title": "A girl wore a shirt saying ‘Hope.’ She was among 19 killed in a boat tragedy",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "electric-cars-ship-fire-greece",
+   "title": "Video: Saltwater Flooding Sparks Massive Electric Car Fire at Port of Gijon",
    "us": false
   }
  ],
