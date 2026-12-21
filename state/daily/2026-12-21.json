@@ -1,5 +1,5 @@
 {
- "ai_calls": 69,
+ "ai_calls": 72,
  "alerts": [],
  "blocked": [
   {
@@ -101,6 +101,11 @@
    "conf": 100,
    "reason": "Military drone shootdown and drone strikes hitting commercial ships in the Black Sea conflict zone.",
    "title": "Romanian F-16s shoot down drone over Black Sea, three ships hit by drones off country’s coast"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Missing Turkish captain found dead after Black Sea drone strike"
   }
  ],
  "items": [
@@ -515,6 +520,41 @@
    "score": 15,
    "story": "nagaur-tourist-bus-tanker-collision",
    "title": "Rajasthan: 6 people killed, 25 injured in road accident on NH between Jodhpur and Nagaur",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "temerloh-fuel-tanker-car-crash",
+   "title": "Temerloh crash: Police identify four victims, including family of three [WATCH]",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "fishing-boat-fire-gapado-island",
+   "title": "Fishing Boat Catches Fire Off Gapado Island... All 8 Crew Members Rescued",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "ballet-soundtrack-bangkok",
+   "title": "From Interstellar to Kung Fu Panda: Ballet Soundtrack Show returns to Bangkok",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "sea-of-cortez-wildlife-trips",
+   "title": "Bucket-List Wildlife Trips: Swimming With Orcas and Mobulas in the Sea of Cortez",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "german-u-boat-seabed-dispute",
+   "title": "A relic from the reign of Kaiser Wilhelm II",
    "us": false
   }
  ],
