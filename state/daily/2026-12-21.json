@@ -1,5 +1,5 @@
 {
- "ai_calls": 141,
+ "ai_calls": 142,
  "alerts": [],
  "blocked": [
   {
@@ -271,6 +271,16 @@
    "conf": 90,
    "reason": "US military strike on alleged drug trafficking boat in Eastern Pacific",
    "title": "US forces strike drug trafficking boat in Eastern Pacific, three survive"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Drone strikes two oil tankers in Iraqi waters, no casualties"
+  },
+  {
+   "conf": 90,
+   "reason": "Corporate withdrawal from Russia following the Ukraine invasion and international sanctions",
+   "title": "AkzoNobel completes exit from Russia after four-year withdrawal"
   }
  ],
  "items": [
@@ -1007,6 +1017,20 @@
    "score": 35,
    "story": "historic-baltic-sea-warship-wreck",
    "title": "A British warship sank in the Baltic Sea in 1918 with a capacity for 1,100 cubic metres of fuel oil; a su",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "historic-baltic-sea-warship-wreck",
+   "title": "Squabble over 100yo submarine",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "smyril-line-freight-ship-fire",
+   "title": "Smyril Line's new Ro-Ro ship suffers engine room fire",
    "us": false
   }
  ],
