@@ -1,4 +1,4 @@
-# News board — Tue 22 Dec 01:27 Vilnius
+# News board — Tue 22 Dec 01:38 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -11,4 +11,4 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 6 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNa3pMdDh6QUN4TEI4SzQ4enJNaWRiZmx3QlRDVTBOVGdiZ2Q1Y1hjYklpSVZGX0NBVWZpZlBNcGdKOUQ5TjdySzZ0dWZEQmhuZHJwcjZWbFYybUtFMTZ5azltZDFJYWFYN1Q5ZWVLa0l3NVROc19UM1kwTlhwclViQW9yaXNXd1Y3R2ZFRmZUN3hraW5vNWFTN1YxNTJpZU1PNWhFOTdTNkgtSGQwYmoxbmRkUkVHZ1g0MzFZTzllMVBqc3FMNEpYQXhuVGx0VEJwdURWQXVGTQ?oc=5)
 - **56** 🇺🇸 📹 **SoCal beach missing swimmer** — Emergency crews are searching for a swimmer missing after being pulled out to sea at a popular Southern California beach.
   - Angle: Search underway for swimmer missing after being pulled out to sea at SoCal beach · Show: beach search rescue
-  - 2 outlets · first report 30 h ago · [news](https://news.google.com/rss/articles/CBMipgFBVV95cUxPZ1lSZmV6UWR1Z2FnOGhjZmdLRW05MDRZZkRpT3I2aWtscVFQa2NZc2YxRGp5bHM0ZzN3dFFOX2NRLTNEcEZJa3d3bnFXVk5Fd3dzWEZhVXRkTndCMzlHcEFUN1p3WXNodTIwa0kwRlhwV3BUUUZmLV9oczVwSFItQjVzUTlvTV9RTm12QmxTNlhSTFh2UUFoUWE2em5MRFVsSUk3dGRB?oc=5)
+  - 2 outlets · first report 31 h ago · [news](https://news.google.com/rss/articles/CBMipgFBVV95cUxPZ1lSZmV6UWR1Z2FnOGhjZmdLRW05MDRZZkRpT3I2aWtscVFQa2NZc2YxRGp5bHM0ZzN3dFFOX2NRLTNEcEZJa3d3bnFXVk5Fd3dzWEZhVXRkTndCMzlHcEFUN1p3WXNodTIwa0kwRlhwV3BUUUZmLV9oczVwSFItQjVzUTlvTV9RTm12QmxTNlhSTFh2UUFoUWE2em5MRFVsSUk3dGRB?oc=5)

@@ -1,4 +1,4 @@
-# News board — Tue 22 Dec 01:27 Vilnius
+# News board — Tue 22 Dec 01:38 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -14,7 +14,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 3 outlets · first report 38 h ago · [news](https://news.google.com/rss/articles/CBMiygFBVV95cUxNVTBTNWNiaC1GTmJ5d3ZVeXYySy14YXp5U05XTFBETGpYZS0zMmZRZGhkYVl0STlBLUZoTElmSEw3ZnFlS0ZxQ3JzR05MV2M4TXlXb1QzOXNodUJIMXBGeGg4bjhWNmc0aGJqczFmQ1gxQ3J1UTc0eWd1dW9rbjdZRzFxazdIeXRwYTQ4dVFQZ19WX3VIcFF2QnItcW9oT2RIbVh3YlpoMFNTbjN2QjMxLXJEQVN3Ul9SclU5UzVadDkzcVJDeHV0bXdR?oc=5)
 - **58** 🇺🇸 🎥 **South Jersey ICE arrest footage** — Lawmakers demanded answers after an ICE arrest in South Jersey was caught on camera, sparking intense public debate.
   - Angle: Lawmakers Seek Answers After ICE Arrest in South Jersey Caught on Camera · Show: cellphone arrest video · Next: Legislative hearing
-  - 2 outlets · first report 42 h ago · [news](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQdmpCWGMyS1lZR1Vja1M1ZzRqSFY0NEZJVUt0dmgyMzNxbjZKbUdnUlJvMVI0Zk9IZzBUNmIxTzVOSGR2MEczLU9OWE9OUl9rTFFjb0x1VTFfLTlJYmZOZjVleXA0SHIxRllqMDlXU1UwVDFzYWNYSVRiTHo1MHlZbDZJUzFROVhPaXdDWlhMXy1TM2VRRUpHYXVYUVNNeVhsQ1JzY2tMYXJwNk5NaV9iNkNjUXp5TTFUc21Sa1dOcnBUTlBRY201RFVHWU5yNmJVRl9lcA?oc=5)
+  - 2 outlets · first report 43 h ago · [news](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQdmpCWGMyS1lZR1Vja1M1ZzRqSFY0NEZJVUt0dmgyMzNxbjZKbUdnUlJvMVI0Zk9IZzBUNmIxTzVOSGR2MEczLU9OWE9OUl9rTFFjb0x1VTFfLTlJYmZOZjVleXA0SHIxRllqMDlXU1UwVDFzYWNYSVRiTHo1MHlZbDZJUzFROVhPaXdDWlhMXy1TM2VRRUpHYXVYUVNNeVhsQ1JzY2tMYXJwNk5NaV9iNkNjUXp5TTFUc21Sa1dOcnBUTlBRY201RFVHWU5yNmJVRl9lcA?oc=5)
 - **55** 🎥 **Boy struck by lightning football match CCTV** — CCTV captured the terrifying moment a 13-year-old boy was struck by lightning while playing football in Indonesia.
   - Angle: CCTV Captures Terrifying Moment 13-Year-Old Boy Is Struck by Lightning During Football Match · Show: CCTV lightning strike
   - 3 outlets · first report 44 h ago · [news](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOeVNobHY4cVdDb3hmRkRTbnNESmZzd2JhOHU0a1lWMjdXekFpTE91WFNIbkhFN3hMOUkxNC05MzBhVklvS3BOSFM5VTBIT2NRXy1tVUFWMnVSdXIyMEs5N19MNFp1TjdqaGdzTEVPbzU3RXJzRmtSTjdqSVIzRS14QUY5VXNzX3MxcEhDTGJSNGlscnRSXzZjQWtWSnFhX0h1RDc0akg5NWc1WkYxc3pTSFFJemlMbS1EWkhVQk9fUlc4czRwRnpFSHBJQllUY2JKVjJPQTUtM0ZPZEV3dEpyWjZBUE9MY3R3THVJTNIB8gFBVV95cUxOOVFWelRhVGVQUTAtMGg0eHd0QVBDOHlkckRVcGQyYlFrWkQ3WTFUeFlPV3BQVXJFOU85a1g5Mkx6dTR4Z05RN0VVS0x4aUdUckhhNDY4VXN5VGdkdERIbFFlMHBsN0xWYWd2ZWJiaGNCVHN3SkNUVWk1X2ROcG5jV0EzUGxtTkZtbk1DSHdSYUd4bmtsYS0zUEZkM2wxTW1KTTFDdzRlM2Z2ZktYc3JPWnQzYUJsRTEzNHB4N2JmYnNNclVENFFJdzlYdkxLSlJjTVMydERuY1dtT092YTNHczNQMzJXYzZRdUE2Qmpxa3JDUQ?oc=5)

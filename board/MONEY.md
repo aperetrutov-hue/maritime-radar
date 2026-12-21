@@ -1,4 +1,4 @@
-# News board — Tue 22 Dec 01:27 Vilnius
+# News board — Tue 22 Dec 01:38 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -12,6 +12,9 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **66** 🇺🇸 📹 **FBI arrests Nigerian woman $2.56m bank fraud** — The FBI raided a Texas home and arrested Oluwakemi Adeyemi for an alleged $2.56 million bank and tax fraud scheme.
   - Angle: FBI Raids Texas Home And Arrests Nigerian Woman For Alleged $2.56M Bank Fraud · Show: FBI raid and mugshot footage · Next: Federal court arraignment
   - 10 outlets · first report 17 h ago · [news](https://news.google.com/rss/articles/CBMioAFBVV95cUxNSi15NmROTjhPZWdsY19wUXU5Wm15aUJJMXBKN0hKY2pvTzB0SnBOMFQxUjRGelI0TV9CeW5HU3pxRnQ0bk9Na1NQS2cxSklTV1lpdEZWaGN0RzZXVU92a1B3azg2R0g3d2gwQmwxZlAzcTAxYmllN190MVBOTEhnd3c1dzd1VGhScjN2dm1PSlZiX0pZakdJcHRwZjcwS0l2?oc=5)
+- **66** 🇺🇸 📹 **FBI Arrests Woman $2.56M Bank Fraud Texas** — The FBI arrests Oluwakemi Adeyemi in Texas over an alleged $2.56 million bank fraud targeting top US banks.
+  - Angle: FBI Arrests Nigerian-Born Woman Over Alleged $2.56M US Bank Fraud · Show: FBI and courthouse exterior · Next: Federal court arraignment
+  - 30 outlets · first report 17 h ago · [news](https://news.google.com/rss/articles/CBMimAFBVV95cUxNQkhNSkZZbkpJV3l1MHI5VFY4c21oWjh3NzBaSDhSd3VkMzd0MGl6WUZPd0ozTmxKVHAzR0hYME5XWWZvZWFGTDd5VU5KNnFpUVBZRXY3dzZTVVVTanQ4djdTNlR4N3ZkNDBsVjNKMXJaS0RndjM4MlNUbl9QSXFwVDYxQUs1cVE4UDRtbzk4YXNrSTNncXFTN9IBngFBVV95cUxNX0ltY05DbnRDNldKNmlVUmZIalktVmwxNHZSbXRLdm1RWnEzTVdMZWtoaVpZNTNsNVpnUldnVVBsRXhFOVhuQ19wdWRhZWRvWEF5bTI4NkhVOXExdUNVb25RdEhfN2ZJQ0lwR0pfWk8tSEFKZUdBaHVMN29sNlpPaDR3ZHo3VGN6YnVkTmIwZnRyOGhhRU9RSVc4Sk4tZw?oc=5)
 - **62** 🇺🇸 📹 **California pastor church funds fraud** — A California pastor is charged with using nearly 2 million dollars in church funds for Tesla cars, a beachfront home, and luxury trips.
   - Angle: California Pastor Accused of Blowing $2M in Church Funds on Teslas and Beachfront Home · Show: mugshot and luxury home photos · Next: 2026-12-23
   - 3 outlets · first report 33 h ago · [news](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUk5lUy0wOWZuMDZyTm9QdnJ6SDZabTVnOXkwSkVOZkx0eDhidUw5bnRJeDlkc3BITlM1RDZKaGVMZ1FhX0Rvek5DYkY0ajJ3ZjVjM1pPaS1TNW5YMUVNT2U3ZGtqYm0yNmNQVko3a3V2S255TmpjZVE5cnJUSDlZaG5FdWFJZnJvbDYxNzF0UEQ4RFBIUVpWNXpVSTdiOVV4dnpqaDhiWENENHFJUGJ4T1JxTTQ1bTRFa2pmRmFDNjlfUQ?oc=5)

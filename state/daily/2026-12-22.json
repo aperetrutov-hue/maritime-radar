@@ -1,5 +1,5 @@
 {
- "ai_calls": 48,
+ "ai_calls": 24,
  "alerts": [],
  "blocked": [
   {
@@ -184,50 +184,22 @@
    "breaking": false,
    "score": 0,
    "story": "social-media-post",
+   "title": "Our holiday cookie generator is here for your last-minute baking needs",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "social-media-post",
    "title": "HP Fortis G1m Chromebook Recall: Loose Screw Fire Risk Prompts Battery Limit",
    "us": false
   },
   {
-   "breaking": false,
-   "score": 0,
-   "story": "social-media-post",
-   "title": "Killer virus edges towards city of 17 million people - 'nearly impossible to contain'",
+   "breaking": true,
+   "score": 55,
+   "story": "malaysian-ro-ro-terminal-allision",
+   "title": "Malaysian Ro/Ro Allides With New Ferry Terminal Just Before Inauguration",
    "us": false
-  },
-  {
-   "breaking": false,
-   "score": 0,
-   "story": "social-media-post",
-   "title": "Take a look back at the 1980s in Monmouth and Ocean counties",
-   "us": true
-  },
-  {
-   "breaking": false,
-   "score": 30,
-   "story": "lampedusa-migrant-shipwreck-dec-2026",
-   "title": "Pope mourns Lampedusa shipwreck victims as rescuers assess who may be missing",
-   "us": false
-  },
-  {
-   "breaking": false,
-   "score": 30,
-   "story": "lampedusa-migrant-shipwreck-dec-2026",
-   "title": "Italy Receives Mediterranean Shipwreck Survivors As Death Toll Rises To 19 -",
-   "us": false
-  },
-  {
-   "breaking": false,
-   "score": 35,
-   "story": "california-shipwreck-oil-spill-storm",
-   "title": "Oil From 1953 Shipwreck Fouls California Birds",
-   "us": true
-  },
-  {
-   "breaking": false,
-   "score": 30,
-   "story": "coast-guard-christmas-parade-migrants",
-   "title": "Suspected illegal aliens storm wealthy beach town amid wave of smuggling busts off coast",
-   "us": true
   }
  ],
  "morning_sent": false,

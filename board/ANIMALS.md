@@ -1,4 +1,4 @@
-# News board — Tue 22 Dec 01:27 Vilnius
+# News board — Tue 22 Dec 01:38 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -50,10 +50,10 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 5 outlets · first report 31 h ago · [news](https://news.google.com/rss/articles/CBMilwFBVV95cUxPWUxnTEE4aWozWVJlMWEzNGphMWs4aTI1NGJqWFRrME9SdEVNVXRZTUt0VGFBeHRPUlVVUUo3bWtiTnhJOVJQSFJ3RzliUUtmQ2dvdDNmcW4xbWg5WjVNVkt1WUJkNkEzaUNsZUpsQzJoLUFLbGlYNzNhd1dkcUpWcWVaaHN6T21WbUNqaXRvZnkwRzQtY0Zz?oc=5)
 - **55** 🇺🇸 **New US land mammal discovery** — Scientists discover a tiny shrew, marking the first new US land mammal found in 80 years.
   - Angle: Scientists Discover First New US Land Mammal in 80 Years · Show: tiny shrew photos
-  - 4 outlets · first report 22 h ago · [news](https://news.google.com/rss/articles/CBMipgFBVV95cUxQcWpaajlpaTBJSjhBVDB6UXJFTS03V1o2RnBsNG9CVjcyY19FV2ZZODVqZXM2d2EtclhFR1J2RWh6cXVRWjlOMXNkV19OYTgzYjRHWUduMEVRejVGTzhFSkZhUVkzeENTU3NKOEpXR0hJZlJvWTN5clowaGcyUzJmYlFpUkhXOU9qTXJRajYxcjZzcTQyNjB4SU1YOFMtYnloRzh3TXlB?oc=5)
+  - 4 outlets · first report 23 h ago · [news](https://news.google.com/rss/articles/CBMipgFBVV95cUxQcWpaajlpaTBJSjhBVDB6UXJFTS03V1o2RnBsNG9CVjcyY19FV2ZZODVqZXM2d2EtclhFR1J2RWh6cXVRWjlOMXNkV19OYTgzYjRHWUduMEVRejVGTzhFSkZhUVkzeENTU3NKOEpXR0hJZlJvWTN5clowaGcyUzJmYlFpUkhXOU9qTXJRajYxcjZzcTQyNjB4SU1YOFMtYnloRzh3TXlB?oc=5)
 - **55** 🇺🇸 **New US land mammal discovered** — Scientists announced the discovery of a tiny shrew, marking the first new US land mammal discovered in decades.
   - Angle: Scientists Discover First New U.S. Land Mammal in Decades · Show: tiny shrew photo
-  - 4 outlets · first report 22 h ago · [news](https://news.google.com/rss/articles/CBMipgFBVV95cUxQcWpaajlpaTBJSjhBVDB6UXJFTS03V1o2RnBsNG9CVjcyY19FV2ZZODVqZXM2d2EtclhFR1J2RWh6cXVRWjlOMXNkV19OYTgzYjRHWUduMEVRejVGTzhFSkZhUVkzeENTU3NKOEpXR0hJZlJvWTN5clowaGcyUzJmYlFpUkhXOU9qTXJRajYxcjZzcTQyNjB4SU1YOFMtYnloRzh3TXlB?oc=5)
+  - 4 outlets · first report 23 h ago · [news](https://news.google.com/rss/articles/CBMipgFBVV95cUxQcWpaajlpaTBJSjhBVDB6UXJFTS03V1o2RnBsNG9CVjcyY19FV2ZZODVqZXM2d2EtclhFR1J2RWh6cXVRWjlOMXNkV19OYTgzYjRHWUduMEVRejVGTzhFSkZhUVkzeENTU3NKOEpXR0hJZlJvWTN5clowaGcyUzJmYlFpUkhXOU9qTXJRajYxcjZzcTQyNjB4SU1YOFMtYnloRzh3TXlB?oc=5)
 - **55** **NSW Central Coast dog attack children** — Two young girls, aged 2 and 4, were rushed to the hospital in critical condition after being mauled by a relative's dog on the NSW Central Coast.
   - Angle: Two Young Girls Mauled by Relative's Dog in Horror NSW Attack · Show: emergency response vehicles
   - 7 outlets · first report 41 h ago · [news](https://news.google.com/rss/articles/CBMilwFBVV95cUxPWUxnTEE4aWozWVJlMWEzNGphMWs4aTI1NGJqWFRrME9SdEVNVXRZTUt0VGFBeHRPUlVVUUo3bWtiTnhJOVJQSFJ3RzliUUtmQ2dvdDNmcW4xbWg5WjVNVkt1WUJkNkEzaUNsZUpsQzJoLUFLbGlYNzNhd1dkcUpWcWVaaHN6T21WbUNqaXRvZnkwRzQtY0Zz?oc=5)
@@ -152,7 +152,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 5 outlets · first report 31 h ago · [news](https://news.google.com/rss/articles/CBMitgFBVV95cUxOX2lBRGFmNllKQmJ0MFZmUm5iYzktZXAtN3BkOXhDMGVoRTdkWHBPWUJ4ekFFd19OZ0FubnpNMmJySnU0RllYUTBSZG1wTXdPak5TSEhFVWpZWG1qYTRoRXgxTUoyYjQ2eHBLTTdrUTQtN2RFbHRPalloQ3BsZW5zTU54dWdCTmVwbVBqVFVIMExLQURfdzE2NXpjbTNnY05Hak1kR0ttNTUtM09QZmU1NTlnNTNtQQ?oc=5)
 - **41** 📹 **Kodagu rogue elephant capture** — A wild tusker responsible for four deaths in Kodagu was captured with over 30 gunshot pellets found in its body.
   - Angle: Rogue tusker linked to four deaths captured in Sakleshpur · Show: captured rogue elephant
-  - 3 outlets · first report 40 h ago · [news](https://news.google.com/rss/articles/CBMiswFBVV95cUxNb2RSWlJmb2l5elJDRVRVYk1VSTNxNTk1OXBQcHNfQlJ6bERrM01US0x3MDFfdEpMa3NVYXY3aVQ0aFRIbG1Oc1VGTzM3N1hJSlNnRDZDT05OZ2RrMDg3T01MYXN6cHlTaFBBZDcxSHg3c1l1ZlFOWUp5c2YwVXVNN1ZfNWt0ZXFQbWJScUktTjJrVjJ2ampUR2xtS1hOUUQxZHpYN0tmajJQakc0N3NtMU5Ibw?oc=5)
+  - 3 outlets · first report 41 h ago · [news](https://news.google.com/rss/articles/CBMiswFBVV95cUxNb2RSWlJmb2l5elJDRVRVYk1VSTNxNTk1OXBQcHNfQlJ6bERrM01US0x3MDFfdEpMa3NVYXY3aVQ0aFRIbG1Oc1VGTzM3N1hJSlNnRDZDT05OZ2RrMDg3T01MYXN6cHlTaFBBZDcxSHg3c1l1ZlFOWUp5c2YwVXVNN1ZfNWt0ZXFQbWJScUktTjJrVjJ2ampUR2xtS1hOUUQxZHpYN0tmajJQakc0N3NtMU5Ibw?oc=5)
 - **41** 📹 **Narooma surfers honor shark attack victim** — Surfers gather in Narooma for a memorial paddle out to honor shark attack victim Phil Davies.
   - Angle: Surfers Honor Shark Attack Victim Phil Davies at Narooma Memorial · Show: paddle out memorial
   - 5 outlets · first report 40 h ago · [news](https://news.google.com/rss/articles/CBMiekFVX3lxTE9qWlZ0R3JEUVFlVFJfYVpxNF9YRHc0aXRlQldrTmFZZ3VObzVaOElKNzhlcVJlMV9NUTJxYzZZVVNpYlNEMHdYb1daU3RDLUUxamhKejFDLUIyOGtXelBZOW0wS09JeUNXS1JMbk95bkkydm1tQUdqcWFR?oc=5)
