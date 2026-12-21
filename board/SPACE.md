@@ -1,4 +1,4 @@
-# News board — Mon 21 Dec 22:51 Vilnius
+# News board — Mon 21 Dec 23:01 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -17,13 +17,13 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 55 outlets · first report 42 h ago · YT best: Spaceflight Now 298K in 19.3h · [news](https://news.google.com/rss/articles/CBMihAFBVV95cUxOSnE5UzZicVhoWXFKbmRXRkI4b1dDYTNXc19xQjYxN0o1VWdZODE1LVBqYWxmVFdfNmwzY0I2aWZFMHFnS19zaDJFOUhhREhydzdZU0VaNE1tMm5IYU1oSlNQcmFtRXZjZW5JMkRHVUkyQnVuc184anRPX3VIYXFTTUYwcFU?oc=5)
 - **94** 🇺🇸 🎥 **Fuel leak halts Starship countdown** — A fuel leak halted the launch countdown for SpaceX's super-sized Starship as stock jumped despite the abort.
   - Angle: Fuel leak halts launch countdown for SpaceX's super-sized Starship · Show: Starship rocket on launchpad · Next: Starship launch retry
-  - 3 outlets · first report 23 h ago · YT best: Spaceflight Now 300K in 21.4h · [news](https://apnews.com/article/musk-rocket-spacex-starship-f585cfb6b1850622b7a9dac5c770d985)
-- **94** 🇺🇸 🎥 **Starship Flight 16 megarocket test** — Elon Musk and SpaceX push back the Starship double-catch flight test due to weather and launchpad glitches.
-  - Angle: Watch SpaceX Launch Starship Flight 16 Megarocket Test · Show: Starship rocket test · Next: Launch retry
-  - 71 outlets · first report 38 h ago · YT best: Associated Press 58K in 16.7h · [news](https://www.space.com/space-exploration/launches-spacecraft/spacex-launching-starship-megarockets-flight-16-on-dec-20-watch-it-live)
+  - 3 outlets · first report 24 h ago · YT best: Spaceflight Now 300K in 21.4h · [news](https://apnews.com/article/musk-rocket-spacex-starship-f585cfb6b1850622b7a9dac5c770d985)
+- **94** 🇺🇸 🎥 **SpaceX Starship Flight 16 scrub** — SpaceX scrubbed the Starship Flight 16 launch attempt, delaying the flight test and booster catch try.
+  - Angle: SpaceX Starship Flight 16 Launch Scrubbed · Show: Starship launch pad · Next: Starship Flight 16 launch retry
+  - 71 outlets · first report 38 h ago · YT best: Ryan Shaw 103K in 29.5h · [news](https://youtu.be/kzja17_1Lmc)
 - **94** 🇺🇸 🎥 **SpaceX Starship Flight 16 scrubbed** — SpaceX scrubbed the launch attempt for Starship Flight 16 featuring a booster catch attempt.
   - Angle: SpaceX Starship Flight 16 launch scrubbed · Show: Starship rocket launchpad · Next: Launch retry
-  - 0 outlets · first report 23 h ago · YT best: Spaceflight Now 299K in 18h · [news](https://youtu.be/kzja17_1Lmc)
+  - 0 outlets · first report 24 h ago · YT best: Spaceflight Now 299K in 18h · [news](https://youtu.be/kzja17_1Lmc)
 - **88** 🇺🇸 🎥 **SpaceX Starship Flight 16 fuel leak scrub** — A ground-side fuel leak halts the launch countdown for SpaceX's supersized Starship rocket during its historic 16th test flight.
   - Angle: Fuel Leak Halts Launch Countdown for SpaceX's Super-Sized Starship Rocket · Show: Starship rocket launchpad steam and fuel leak · Next: Starship launch retry
   - 4 outlets · first report 22 h ago · YT best: Spaceflight Now 288K in 8h · [news](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNb01jOGZkRVZ1VmtmWUtOV1phQ3o4SXVzUlc5cmdUNm9kSnFObDU5R2daYVFNdFpBbDVfczk2dDJuSzRmQ21wLXVya1REYWllZ3lxZkU1VVZnVG03aEhwNERCbG1YTkRiUFVtSGo1UW5YdXlSeDJJT3E1Ujl0ZTlxTUFiSjlnN2xpcnpsWV9mUzZRZDZNRFlfd1RiTE1SSWp6OVJ1U0NMcjdxWTZCc1Nsb2pSSDNCbERWTFE3ay1Oc3VpS3JkZ3lFQi1Uam9GemIzbDRLYjkwMUZQemtZa3AxUDBLb3h6R0JtbV9YZw?oc=5)
@@ -44,16 +44,16 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 3 outlets · first report 42 h ago · YT best: NASASpaceflight 141K in 14.2h · [news](https://news.google.com/rss/articles/CBMi9gFBVV95cUxPSzNEZDJ6ZXFWWWFSZWdnZ09IbG1Xc0YxNl9xemg2cGwyWXVjVk5kMXhrNUpZajdJUTZjbmZNejJ3VkFXS0hEZjF3TWdYWlN2U3MtZ0M5eUkyeE5lWlBKVGhlUHo3bEtyV3BHb3k1MXl1RmQ4VF9GeEtSb3ZMWGFYeU9VdXl2VUw3dm5md2lzbEV1RTdoVjdYTE4zWW9kS3JvaHZUWGlRajloN05NM0J1b1BLdjRzMm1ONXFGalM2RmtpMl9NUkxyM2RDQXJrbzNYVUR3aWtJNnNGZzllRmZzT2ppSGw4R0Q3eFQ5U1piQk9BQlNkOFE?oc=5)
 - **68** 🇺🇸 🎥 **Northern lights solar storm** — Strong solar storms brought the Northern Lights to skies across 20 US states, with record photo submissions.
   - Angle: Solar Storms Drive Record Northern Lights Photos Across 20 US States · Show: aurora borealis photos
-  - 5 outlets · first report 32 h ago · [news](https://news.google.com/rss/articles/CBMivAFBVV95cUxQVTRlZUJnbzN5RC04SmRPTW1tbWxPbkxBVGdpRGNleC1qWUNQRjlHSjgxWnBiUjRwNUJqa0xUZU94UFhlSVB2NmlEa2d4TXFVRjlFR0RWa2d5VUNNZWJPeVVOUFI5U2M0NnlPSldsS1lybHNFenRmT3djMjhiZEdDSE1qN0d2bDhCUDZJZ09Kd2hRQUtKb2VjSmpYR0h4TzdDWEdoVWduRzRHSE9aTkdibmpBZlpqcE5PLW8ycA?oc=5)
+  - 5 outlets · first report 33 h ago · [news](https://news.google.com/rss/articles/CBMivAFBVV95cUxQVTRlZUJnbzN5RC04SmRPTW1tbWxPbkxBVGdpRGNleC1qWUNQRjlHSjgxWnBiUjRwNUJqa0xUZU94UFhlSVB2NmlEa2d4TXFVRjlFR0RWa2d5VUNNZWJPeVVOUFI5U2M0NnlPSldsS1lybHNFenRmT3djMjhiZEdDSE1qN0d2bDhCUDZJZ09Kd2hRQUtKb2VjSmpYR0h4TzdDWEdoVWduRzRHSE9aTkdibmpBZlpqcE5PLW8ycA?oc=5)
 - **62** 🇺🇸 🎥 **Northern Lights visible across US states** — Geomagnetic solar storms have brought record Northern Lights sightings visible across 20 U.S. states.
   - Angle: Northern Lights Visible Across 20 US States in Weekend Solar Storm · Show: aurora borealis photos
-  - 4 outlets · first report 32 h ago · [news](https://news.google.com/rss/articles/CBMivAFBVV95cUxQVTRlZUJnbzN5RC04SmRPTW1tbWxPbkxBVGdpRGNleC1qWUNQRjlHSjgxWnBiUjRwNUJqa0xUZU94UFhlSVB2NmlEa2d4TXFVRjlFR0RWa2d5VUNNZWJPeVVOUFI5U2M0NnlPSldsS1lybHNFenRmT3djMjhiZEdDSE1qN0d2bDhCUDZJZ09Kd2hRQUtKb2VjSmpYR0h4TzdDWEdoVWduRzRHSE9aTkdibmpBZlpqcE5PLW8ycA?oc=5)
+  - 4 outlets · first report 33 h ago · [news](https://news.google.com/rss/articles/CBMivAFBVV95cUxQVTRlZUJnbzN5RC04SmRPTW1tbWxPbkxBVGdpRGNleC1qWUNQRjlHSjgxWnBiUjRwNUJqa0xUZU94UFhlSVB2NmlEa2d4TXFVRjlFR0RWa2d5VUNNZWJPeVVOUFI5U2M0NnlPSldsS1lybHNFenRmT3djMjhiZEdDSE1qN0d2bDhCUDZJZ09Kd2hRQUtKb2VjSmpYR0h4TzdDWEdoVWduRzRHSE9aTkdibmpBZlpqcE5PLW8ycA?oc=5)
 - **58** 🇺🇸 📹 **SpaceX Super Heavy booster Kennedy Space Center** — A SpaceX Super Heavy booster arrived at Kennedy Space Center as teams fueled up for the first-ever Florida Starship launch.
   - Angle: SpaceX Fuels Super Heavy Booster Ahead of First-Ever Florida Starship Launch · Show: booster photos · Next: Florida Starship launch
   - 3 outlets · first report 42 h ago · [news](https://news.google.com/rss/articles/CBMi9gFBVV95cUxPSzNEZDJ6ZXFWWWFSZWdnZ09IbG1Xc0YxNl9xemg2cGwyWXVjVk5kMXhrNUpZajdJUTZjbmZNejJ3VkFXS0hEZjF3TWdYWlN2U3MtZ0M5eUkyeE5lWlBKVGhlUHo3bEtyV3BHb3k1MXl1RmQ4VF9GeEtSb3ZMWGFYeU9VdXl2VUw3dm5md2lzbEV1RTdoVjdYTE4zWW9kS3JvaHZUWGlRajloN05NM0J1b1BLdjRzMm1ONXFGalM2RmtpMl9NUkxyM2RDQXJrbzNYVUR3aWtJNnNGZzllRmZzT2ppSGw4R0Q3eFQ5U1piQk9BQlNkOFE?oc=5)
 - **56** 🇺🇸 📹 **Northern Lights visible across US** — Solar storms drive record Northern Lights sightings visible across 20 US states.
   - Angle: Northern lights could be visible across 20 US states this weekend · Show: aurora photos
-  - 4 outlets · first report 32 h ago · [news](https://news.google.com/rss/articles/CBMivAFBVV95cUxQVTRlZUJnbzN5RC04SmRPTW1tbWxPbkxBVGdpRGNleC1qWUNQRjlHSjgxWnBiUjRwNUJqa0xUZU94UFhlSVB2NmlEa2d4TXFVRjlFR0RWa2d5VUNNZWJPeVVOUFI5U2M0NnlPSldsS1lybHNFenRmT3djMjhiZEdDSE1qN0d2bDhCUDZJZ09Kd2hRQUtKb2VjSmpYR0h4TzdDWEdoVWduRzRHSE9aTkdibmpBZlpqcE5PLW8ycA?oc=5)
+  - 4 outlets · first report 33 h ago · [news](https://news.google.com/rss/articles/CBMivAFBVV95cUxQVTRlZUJnbzN5RC04SmRPTW1tbWxPbkxBVGdpRGNleC1qWUNQRjlHSjgxWnBiUjRwNUJqa0xUZU94UFhlSVB2NmlEa2d4TXFVRjlFR0RWa2d5VUNNZWJPeVVOUFI5U2M0NnlPSldsS1lybHNFenRmT3djMjhiZEdDSE1qN0d2bDhCUDZJZ09Kd2hRQUtKb2VjSmpYR0h4TzdDWEdoVWduRzRHSE9aTkdibmpBZlpqcE5PLW8ycA?oc=5)
 - **56** 🇺🇸 📹 **Ursid meteor shower and full moon 2026** — The Ursid meteor shower and the brightest full moon of the year converged for a final celestial display of 2026.
   - Angle: The Ursid meteor shower and cold moon offer one final celestial show of 2026 · Show: meteor shower night sky footage · Next: Meteor shower peak tonight
   - 24 outlets · first report 33 h ago · [news](https://news.google.com/rss/articles/CBMimgFBVV95cUxOS3RaOF9uZnNNWk1jTnBlaWYxTjN0d2o2ZUNrT1l6Mi1CbGcydUx3YWFSYUEzcEVFQWNfVmw4V2g0Z0lkd3NZRXBhS3dSLWhscXlfQ0ptNkxXdWRNQzZ6dDkyQXJWcUlDTnlORjhFUWQ5bElLVHgzUmxjS1VUY0ZVMkFxclhhQjFfTjhtdHFkczd1Q29qQmVlTUZB?oc=5)

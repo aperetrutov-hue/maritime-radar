@@ -1,5 +1,5 @@
 {
- "ai_calls": 412,
+ "ai_calls": 391,
  "alerts": [],
  "blocked": [
   {
@@ -2151,17 +2151,17 @@
   },
   {
    "breaking": true,
-   "score": 45,
-   "story": "northlink-christmas-disruption",
+   "score": 30,
+   "story": "washington-state-ferries-snow-disruption",
    "title": "Snow causes ferry disruptions, cancellations across multiple Washington State Ferries routes",
    "us": true
   },
   {
    "breaking": false,
-   "score": 85,
+   "score": 70,
    "story": "costa-favolosa-passenger-missing-st-kitts",
    "title": "Missing Cruise Passenger Case Takes New Turn as Police Probe Passport Misuse",
-   "us": true
+   "us": false
   }
  ],
  "morning_sent": true,
