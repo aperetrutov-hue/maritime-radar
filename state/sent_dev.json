@@ -1500,6 +1500,35 @@
     "rose",
     "toll",
     "west"
+   ],
+   [
+    "access",
+    "blast",
+    "clashed",
+    "demanding",
+    "familie",
+    "mine",
+    "missing",
+    "police",
+    "rescue",
+    "site",
+    "west",
+    "worker"
+   ],
+   [
+    "access",
+    "blast",
+    "clashed",
+    "coal",
+    "demanding",
+    "familie",
+    "mine",
+    "missing",
+    "police",
+    "rescue",
+    "site",
+    "west",
+    "worker"
    ]
   ],
   "at": "2026-12-14T23:05:05+00:00",
@@ -3765,6 +3794,16 @@
     "slow",
     "ungrooved",
     "without"
+   ],
+   [
+    "brake",
+    "compounded",
+    "failed",
+    "lack",
+    "overrun",
+    "runway",
+    "slow",
+    "ungrooved"
    ]
   ],
   "at": "2026-12-18T13:06:22+00:00",
@@ -3773,6 +3812,7 @@
    "md11",
    "miami",
    "notam",
+   "notams",
    "overrun"
   ],
   "key": "fedex-md11-miami-runway-overrun-ntsb",
@@ -3783,6 +3823,7 @@
    "fedex",
    "md11",
    "miami",
+   "notam",
    "overrun"
   ],
   "tk": [
@@ -4122,6 +4163,15 @@
     "home",
     "plant",
     "surrounding"
+   ],
+   [
+    "2200",
+    "damaged",
+    "defense",
+    "explosion",
+    "house",
+    "massive",
+    "plant"
    ]
   ],
   "at": "2026-12-19T08:50:14+00:00",
@@ -5031,6 +5081,40 @@
     "thousand",
     "traveler",
     "trigger"
+   ],
+   [
+    "affecting",
+    "airport",
+    "down",
+    "ground",
+    "heavy",
+    "holiday",
+    "international",
+    "runway",
+    "seattle",
+    "shut",
+    "snow",
+    "stop",
+    "tacoma",
+    "thousand",
+    "traveler",
+    "triggering"
+   ],
+   [
+    "500",
+    "airport",
+    "cancelling",
+    "ground",
+    "hundred",
+    "international",
+    "seattle",
+    "severe",
+    "snowstorm",
+    "stop",
+    "stranding",
+    "tacoma",
+    "tarmac",
+    "trigger"
    ]
   ],
   "at": "2026-12-21T06:01:58+00:00",
@@ -5119,7 +5203,16 @@
   "what": "A Learjet carrying a Southwest Florida family plunged over 50,000 feet per minute before a fatal crash that killed 9 people."
  },
  {
-  "alts": [],
+  "alts": [
+   [
+    "aboard",
+    "ambulance",
+    "electrical",
+    "missing",
+    "problem",
+    "vanishing"
+   ]
+  ],
   "at": "2026-12-21T11:53:42+00:00",
   "id": [
    "g100",
@@ -5143,5 +5236,30 @@
    "vanishing"
   ],
   "what": "The Transportation Safety Board confirmed that the missing Ontario air ambulance reported an electrical problem prior to vanishing near Nantucket."
+ },
+ {
+  "alts": [],
+  "at": "2026-12-21T12:22:56+00:00",
+  "id": [
+   "seatac"
+  ],
+  "key": "seatac-airport-snow-ground-stop",
+  "kind": "event",
+  "niche": "FLIGHT",
+  "src": "first",
+  "tid": [
+   "seatac"
+  ],
+  "tk": [
+   "500",
+   "airport",
+   "cancellation",
+   "hundred",
+   "passenger",
+   "snowstorm",
+   "stranded",
+   "sudden"
+  ],
+  "what": "Hundreds of passengers were stranded on planes at Sea-Tac Airport as a sudden snowstorm led to over 500 flight cancellations."
  }
 ]
