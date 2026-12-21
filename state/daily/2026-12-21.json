@@ -1,5 +1,5 @@
 {
- "ai_calls": 152,
+ "ai_calls": 153,
  "alerts": [],
  "blocked": [
   {
@@ -301,6 +301,11 @@
    "conf": 100,
    "reason": "Active US naval blockade and military enforcement actions against commercial shipping involving Iran",
    "title": "US Forces Divert 174 Commercial Ships And Disable 7 During Blockade Of Iran"
+  },
+  {
+   "conf": 75,
+   "reason": "Relates to geopolitical security threats and protection of key global shipping lanes.",
+   "title": "Eight nations call for protection of key global shipping routes"
   }
  ],
  "items": [
@@ -1128,6 +1133,27 @@
    "score": 25,
    "story": "ship-masts-educational-guide",
    "title": "What Is A Ship Mast & How It Works On Sailing Ships & Modern Merchant Vessels",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "united-states-coast-guard-news",
+   "title": "261201-G-GK178-1126",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "camden-abandoned-building-fire",
+   "title": "Smoke pours from fire at abandoned building in Camden, New Jersey",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "historic-arctic-shipwreck-survival",
+   "title": "With their ship sinking in Arctic Ocean this might be history’s greatest survival story",
    "us": false
   }
  ],

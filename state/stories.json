@@ -5264,15 +5264,16 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-21T11:24:13+00:00",
+  "brk_at": "2026-12-21T12:32:39+00:00",
   "brk_score": 10,
   "first_seen": "2026-12-21T11:24:13+00:00",
   "headlines": [
    "Crews work to put out flames at abandoned building in Camden",
-   "Fire breaks out at vacant building in Camden, New Jersey"
+   "Fire breaks out at vacant building in Camden, New Jersey",
+   "Smoke pours from fire at abandoned building in Camden, New Jersey"
   ],
   "hot": null,
-  "last_seen": "2026-12-21T11:43:55+00:00",
+  "last_seen": "2026-12-21T12:32:39+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOcHBuUGQxVXoycnYyd25vUWVaeHotc2ViVG9hZ3dkeWt3b2VVUEMtYmtIcTRxTTdhQ3RlZlUzZWNzX0Z4TXlDMkZVNXZ4NXA5TlI1MzVHdFM5ZXQ0UG0yOXJ1Qmc5SEZhVTFBVldyMnhLS1F3WllVMzhKVFpGS09SWHVoa9IBiAFBVV95cUxNcE1tbkx1eDIxNC1jTXdldHI0T2p2bnZva2hxcDJhU1VpeGVaRmtyQXBKT0JUY3VaS19NVVpfZFNseWdlTzg0ZnkyN2Y2TmpHdzVrVUd5Umppbnktb2MzYkp0QUhNNGxrNW9jMlU2ZHk1amR2bFNoNVhHM09rWDNsYnpSLUhBR3dF?oc=5",
    "published": "2026-12-21T11:37:03+00:00",
@@ -5290,6 +5291,11 @@
    {
     "published": "2026-12-21T11:37:03+00:00",
     "source": "6abc Philadelphia",
+    "trade": false
+   },
+   {
+    "published": "2026-12-21T10:38:07+00:00",
+    "source": "NBC10 Philadelphia",
     "trade": false
    }
   ],
@@ -17196,6 +17202,39 @@
   "topic": "Coast Guard vessel rescue",
   "us": true
  },
+ "historic-arctic-shipwreck-survival": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-21T12:32:39+00:00",
+  "headlines": [
+   "With their ship sinking in Arctic Ocean this might be history’s greatest survival story"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-21T12:32:39+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBzSTFXbnJ1bkZoNkkza1FLekpwWktRN1FqNUMtVzhhZFlsQXY1LTdUYU9RNmtmSUVNWVVLaFcyQlo3QUZuaUtvTjJrUEF5UnMwb2pEdEt6dDZIY3FzZTAxbnFyOU9CYVBhXzlXN0dRcktPMlZ2cDRyTkdRVW0zQdIBgwFBVV95cUxQV3BZbnJOMEV0dzFzWjNHYzM2Ry16Umo2NDlXM0JhbkRPNmFMQkJkR1loeUY1Wnd4U2VLbWxMeDFCQ19UZTByNVYxNUJ6UlkyMWlqOHkzZFRpQnZPblh1alE0bnk3d1ZCamdmMm02eE9zbUQxak5nMlRHYW5Ic19TMUxzaw?oc=5",
+   "published": "2026-12-21T12:00:00+00:00",
+   "title": "With their ship sinking in Arctic Ocean this might be history’s greatest survival story"
+  },
+  "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBzSTFXbnJ1bkZoNkkza1FLekpwWktRN1FqNUMtVzhhZFlsQXY1LTdUYU9RNmtmSUVNWVVLaFcyQlo3QUZuaUtvTjJrUEF5UnMwb2pEdEt6dDZIY3FzZTAxbnFyOU9CYVBhXzlXN0dRcktPMlZ2cDRyTkdRVW0zQdIBgwFBVV95cUxQV3BZbnJOMEV0dzFzWjNHYzM2Ry16Umo2NDlXM0JhbkRPNmFMQkJkR1loeUY1Wnd4U2VLbWxMeDFCQ19UZTByNVYxNUJ6UlkyMWlqOHkzZFRpQnZPblh1alE0bnk3d1ZCamdmMm02eE9zbUQxak5nMlRHYW5Ic19TMUxzaw?oc=5",
+  "names": [],
+  "one_line": "A retrospective look at an historic ship sinking and survival story in the Arctic Ocean.",
+  "recent": [
+   {
+    "published": "2026-12-21T12:00:00+00:00",
+    "source": "Daily Express",
+    "trade": false
+   }
+  ],
+  "score": 40,
+  "sources": [
+   "Daily Express"
+  ],
+  "title": "With their ship sinking in Arctic Ocean this might be history’s greatest survival story",
+  "topic": "Historic Arctic ship survival",
+  "us": false
+ },
  "historic-baltic-sea-warship-wreck": {
   "alerted": null,
   "big_sent": false,
@@ -17685,40 +17724,6 @@
   ],
   "title": "Couple faces thousands in repairs after holiday flotilla boat sinks",
   "topic": "Holiday flotilla boat sinks",
-  "us": true
- },
- "holland-america-book-club-2027": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -48,
-  "first_seen": "2026-12-14T12:16:26+00:00",
-  "headlines": [
-   "Holland America Brings Back Book Club for 2027 Grand Voyages"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-14T12:16:26+00:00",
-  "latest": {
-   "link": "https://cruiseindustrynews.com/cruise-news/2026/12/holland-america-brings-back-book-club-for-2027-grand-voyages/",
-   "published": "2026-12-14T12:05:04+00:00",
-   "title": "Holland America Brings Back Book Club for 2027 Grand Voyages"
-  },
-  "link": "https://cruiseindustrynews.com/cruise-news/2026/12/holland-america-brings-back-book-club-for-2027-grand-voyages/",
-  "names": [],
-  "one_line": "Holland America Line brings back its Book Club for 2027 Grand Voyages.",
-  "recent": [
-   {
-    "published": "2026-12-14T12:05:04+00:00",
-    "source": "Cruise Industry News",
-    "trade": true
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "Cruise Industry News"
-  ],
-  "title": "Holland America Brings Back Book Club for 2027 Grand Voyages",
-  "topic": "Holland America Book Club",
   "us": true
  },
  "holland-america-european-cruises-2028": {
@@ -26773,40 +26778,6 @@
   "topic": "MSC Cruises Caribbean winter schedule",
   "us": true
  },
- "msc-cruises-grand-bahama-beach-club-2029": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -43,
-  "first_seen": "2026-12-14T12:16:26+00:00",
-  "headlines": [
-   "MSC Cruises to Introduce Exclusive Beach Club on Grand Bahama in 2029"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-14T12:16:26+00:00",
-  "latest": {
-   "link": "https://cruiseindustrynews.com/cruise-news/2026/12/msc-cruises-to-introduce-exclusive-beach-club-on-grand-bahama-in-2029/",
-   "published": "2026-12-14T11:58:05+00:00",
-   "title": "MSC Cruises to Introduce Exclusive Beach Club on Grand Bahama in 2029"
-  },
-  "link": "https://cruiseindustrynews.com/cruise-news/2026/12/msc-cruises-to-introduce-exclusive-beach-club-on-grand-bahama-in-2029/",
-  "names": [],
-  "one_line": "MSC Cruises announces plans for an exclusive beach club on Grand Bahama opening in 2029.",
-  "recent": [
-   {
-    "published": "2026-12-14T11:58:05+00:00",
-    "source": "Cruise Industry News",
-    "trade": true
-   }
-  ],
-  "score": 20,
-  "sources": [
-   "Cruise Industry News"
-  ],
-  "title": "MSC Cruises to Introduce Exclusive Beach Club on Grand Bahama in 2029",
-  "topic": "MSC Grand Bahama Beach Club",
-  "us": true
- },
  "msc-lirica-port-said-alexandria": {
   "alerted": null,
   "big_sent": false,
@@ -35638,42 +35609,6 @@
   "topic": "Tanker sinks off Djibouti",
   "us": false
  },
- "saxdor-partner-factory-fire-poland": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-14T12:16:26+00:00",
-  "brk_score": 30,
-  "eff": -33,
-  "first_seen": "2026-12-14T12:16:26+00:00",
-  "headlines": [
-   "Major fire at Saxdor’s production partner in Poland"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-14T12:16:26+00:00",
-  "latest": {
-   "link": "https://marineindustrynews.co.uk/major-fire-at-saxdors-production-partner-in-poland/",
-   "published": "2026-12-14T12:00:22+00:00",
-   "title": "Major fire at Saxdor’s production partner in Poland"
-  },
-  "link": "https://marineindustrynews.co.uk/major-fire-at-saxdors-production-partner-in-poland/",
-  "names": [],
-  "one_line": "A major fire destroys two production halls at Saxdor Yachts manufacturing partner BWP in Poland.",
-  "recent": [
-   {
-    "published": "2026-12-14T12:00:22+00:00",
-    "source": "Marine Industry News",
-    "trade": true
-   }
-  ],
-  "score": 30,
-  "sources": [
-   "Marine Industry News"
-  ],
-  "title": "Major fire at Saxdor’s production partner in Poland",
-  "topic": "Saxdor production partner fire",
-  "us": false
- },
  "scarborough-truck-crash-ditch": {
   "alerted": null,
   "big_sent": false,
@@ -42131,29 +42066,24 @@
   "eff": 25,
   "first_seen": "2026-12-19T08:06:40+00:00",
   "headlines": [
-   "261112-G-G0200-1002",
    "261101-G-MR731-1002",
    "A1C Ownbey perfroms testing on a gas mask",
    "Coast Guard repatriates two aliens to Cuba",
    "261031-G-G0200-1001",
-   "261101-G-G0200-1001"
+   "261101-G-G0200-1001",
+   "261201-G-GK178-1126"
   ],
   "hot": null,
-  "last_seen": "2026-12-21T04:04:38+00:00",
+  "last_seen": "2026-12-21T12:32:39+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9MRTFWUVVvNGh1MTNueGRjdE9WU3pMUzJ1V1V5VF84U2FZYjVheXRyWnJ5Z2ZCVHB4S0ItNDdOaEFLQzA3N2RSY0ZlTTljTkJwUXZaRzI0bFhlUlhkODZPRFFySEpiakxjYmpndHpNVzVsb0Y2NkE?oc=5",
-   "published": "2026-12-21T01:42:38+00:00",
-   "title": "261101-G-G0200-1001"
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE10RXVtWmc4QUxGbXZfQlE0QVladHhFZnhoeG1rQkd1amJjcUczR3ZQZU11ZUFOZHZrejMyWlNRcEc4aHhUcHJ0TFlGa1l5UkVZVzVqTG9OVmNkMEVhTUF6ZXI4QkRHNzZyUHZqWmhDUmNXdHJmaWc?oc=5",
+   "published": "2026-12-21T07:33:36+00:00",
+   "title": "261201-G-GK178-1126"
   },
   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5iVFR5SUtySHJJVURKNTlvRFZiMzQ1MU92RlRVZU5HclJBN0NNd2JreGhETTVnM09ualVNUlJIZV85TmNiT3E5NlBYMk9YVGw3RUNJck1hNTh4RlQyUTdrMDlGS2QxOGI1N3JCVE5MV2RIR0d3RVE?oc=5",
   "names": [],
   "one_line": "Coast Guard Cutter Oliver Berry returns home after a 42-day Operation Blue Pacific patrol.",
   "recent": [
-   {
-    "published": "2026-12-20T20:55:53+00:00",
-    "source": "United States Coast Guard News (.mil)",
-    "trade": false
-   },
    {
     "published": "2026-12-21T01:34:03+00:00",
     "source": "United States Coast Guard News (.mil)",
@@ -42161,6 +42091,11 @@
    },
    {
     "published": "2026-12-21T01:42:38+00:00",
+    "source": "United States Coast Guard News (.mil)",
+    "trade": false
+   },
+   {
+    "published": "2026-12-21T07:33:36+00:00",
     "source": "United States Coast Guard News (.mil)",
     "trade": false
    }
