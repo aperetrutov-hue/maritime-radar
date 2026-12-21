@@ -1,5 +1,5 @@
 {
- "ai_calls": 330,
+ "ai_calls": 288,
  "alerts": [],
  "blocked": [
   {
@@ -1629,7 +1629,35 @@
   },
   {
    "breaking": false,
-   "score": 25,
+   "score": 15,
+   "story": "celebrity-cruises-nirvana-series",
+   "title": "MSC Reveals Next Generation Frontier Class Newbuilds",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "cozumel-playa-del-carmen-robbery-sentencing",
+   "title": "Cancun judge sentences five for 2023 attempted murder of three",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "congo-landslides-dec-2026",
+   "title": "About 20 people die in landslides caused by torrential rain in Congo's capital",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "cancun-airport-busiest-day",
+   "title": "You can't take your luggage: Cuban Embassy working with airline to move travelers left behind in Cancun International",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
    "story": "mask-architects-siren-g70",
    "title": "Mask Architects unveils Siren G70 with 'colour-shifting' hull and stern waterfall",
    "us": false
@@ -1637,43 +1665,64 @@
   {
    "breaking": true,
    "score": 75,
-   "story": "indian-ocean-tanker-fire-rescue",
+   "story": "burning-tanker-indian-ocean-rescue",
    "title": "All 23 Crew Rescued From Burning Tanker in Indian Ocean",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "titanic-movie-anniversary-parade",
+   "title": "Titanic 666 (2022)",
    "us": false
   },
   {
    "breaking": false,
-   "score": 20,
+   "score": 5,
    "story": "belfast-titanic-quarter-whiskey-bottling",
    "title": "Belfast whiskey is back: Titanic Distillers unveils the city’s first single malt since 1936",
    "us": false
   },
   {
    "breaking": false,
-   "score": 20,
+   "score": 5,
    "story": "belfast-titanic-quarter-whiskey-bottling",
-   "title": "Belfast whiskey is back after almost 90 years",
+   "title": "Titanic Distillers unveils Belfast’s first whiskey since 1936",
    "us": false
   },
   {
    "breaking": false,
-   "score": 45,
-   "story": "maoc-n-atlantic-cocaine-seizure",
+   "score": 20,
+   "story": "deep-sea-bamboo-coral-discovery",
+   "title": "Deep-sea robots discover bamboo coral gardens thriving in the abyss",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "french-navy-narco-sub",
    "title": "MAOC-N Supports French Authorities in Seizure of Over 7 Tonnes of Cocaine in the Atlantic Ocean",
    "us": false
   },
   {
    "breaking": false,
-   "score": 40,
+   "score": 45,
    "story": "royal-caribbean-stowaway-owl",
    "title": "Royal Caribbean's adorable stowaway owl is getting a ride home after weeks at sea",
    "us": true
   },
   {
    "breaking": false,
-   "score": 30,
-   "story": "msc-frontier-class-newbuilds",
-   "title": "MSC Reveals Next Generation Frontier Class Newbuilds",
+   "score": 15,
+   "story": "marseille-fos-shore-power-drydock",
+   "title": "Marseille Fos Extends First Shore Power to Dry Dock for AIDA Overhaul",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "viking-sjofn-river-cruise-delivery",
+   "title": "Viking takes delivery of new Rhine river cruise ship Viking Sjofn",
    "us": false
   }
  ],

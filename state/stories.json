@@ -3132,14 +3132,14 @@
   "headlines": [
    "History made as first Irish whiskey made in Belfast since the 1930s is bottled in the city’s Titanic Quarter",
    "Belfast whiskey is back: Titanic Distillers unveils the city’s first single malt since 1936",
-   "Belfast whiskey is back after almost 90 years"
+   "Titanic Distillers unveils Belfast’s first whiskey since 1936"
   ],
   "hot": null,
-  "last_seen": "2026-12-21T16:18:20+00:00",
+  "last_seen": "2026-12-21T16:29:17+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYXZGUndpXzY3WUJTZTZkOWZ5M3NsYXVDV3RMQWdHNUFqZFlCNUJUY1hSMWVMdnJtaTk5c2JYV3JmWmdPeGV6ZllaOUE0QWxoNkJyUHJDSjkxN1VJV0lwVzczUVJIanNzV0tQaE43X1ZsRHVxYWdiZUVwSmJqZU9ZcFk2c3c2MG5RQzItLW9Sa2c1T0N4ZU53WjZWTFg?oc=5",
-   "published": "2026-12-21T15:51:50+00:00",
-   "title": "Belfast whiskey is back: Titanic Distillers unveils the city’s first single malt since 1936"
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNckFLTDhXMWRXVms1Q21EeTdIN0RoRHhzZDVaaUJFZXBZdUowcjl3VVo0dkxUQnAtWDEzc2ZnVVVkT0I0YlVjcWo2YWpPa1FHcHI4UGd6V25mVldMcTF3Mkw2NHIzYVpZVVJLc0hfYnh4OVdOWHpWSk9oTFlFSzQyNEdJbmFIdG5HNmhzbS1XZkNGQzVIVkVLWWlQd3NMbGdaYjREWi1Xel9VejJBMHNYdnRwckR0SDI3?oc=5",
+   "published": "2026-12-21T16:14:00+00:00",
+   "title": "Titanic Distillers unveils Belfast’s first whiskey since 1936"
   },
   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYXZGUndpXzY3WUJTZTZkOWZ5M3NsYXVDV3RMQWdHNUFqZFlCNUJUY1hSMWVMdnJtaTk5c2JYV3JmWmdPeGV6ZllaOUE0QWxoNkJyUHJDSjkxN1VJV0lwVzczUVJIanNzV0tQaE43X1ZsRHVxYWdiZUVwSmJqZU9ZcFk2c3c2MG5RQzItLW9Sa2c1T0N4ZU53WjZWTFg?oc=5",
   "names": [],
@@ -3156,8 +3156,8 @@
     "trade": false
    },
    {
-    "published": "2026-12-21T15:48:00+00:00",
-    "source": "Farming Life",
+    "published": "2026-12-21T16:14:00+00:00",
+    "source": "NorthernIrelandWorld",
     "trade": false
    }
   ],
@@ -3165,7 +3165,7 @@
   "sources": [
    "The Irish News",
    "LoveBelfast",
-   "Farming Life"
+   "NorthernIrelandWorld"
   ],
   "title": "Belfast whiskey is back: Titanic Distillers unveils the city’s first single malt since 1936",
   "topic": "First Belfast whiskey bottled",
@@ -4828,6 +4828,41 @@
   "topic": "Patient lift assistance Rome GA",
   "us": true
  },
+ "burning-tanker-indian-ocean-rescue": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-21T16:29:17+00:00",
+  "brk_score": 75,
+  "first_seen": "2026-12-21T16:29:17+00:00",
+  "headlines": [
+   "All 23 Crew Rescued From Burning Tanker in Indian Ocean"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-21T16:29:17+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTEhoVENsOGpWRnRZSG4zWDhmSERHZW91ekNWLXZLMHA4ZDVXYUExSThQQ2U5Y2ZvUGhnRGE3ZXRFano0T1U3OGJPU3RaQkxuMzUwNXMxU3plZkUyQ0U0ZUJhRXJDMjFYQ1paUDEzWF9RS1ExVUtRbUNOdmQtZi1naEgtRQ?oc=5",
+   "published": "2026-12-21T16:09:41+00:00",
+   "title": "All 23 Crew Rescued From Burning Tanker in Indian Ocean"
+  },
+  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTEhoVENsOGpWRnRZSG4zWDhmSERHZW91ekNWLXZLMHA4ZDVXYUExSThQQ2U5Y2ZvUGhnRGE3ZXRFano0T1U3OGJPU3RaQkxuMzUwNXMxU3plZkUyQ0U0ZUJhRXJDMjFYQ1paUDEzWF9RS1ExVUtRbUNOdmQtZi1naEgtRQ?oc=5",
+  "names": [],
+  "one_line": "All 23 crew members were rescued from a burning tanker in the Indian Ocean.",
+  "recent": [
+   {
+    "published": "2026-12-21T16:09:41+00:00",
+    "source": "gCaptain",
+    "trade": false
+   }
+  ],
+  "score": 75,
+  "sources": [
+   "gCaptain"
+  ],
+  "title": "All 23 Crew Rescued From Burning Tanker in Indian Ocean",
+  "topic": "Burning tanker crew rescue",
+  "us": true
+ },
  "burton-bradstock-whale-stranding": {
   "alerted": null,
   "big_sent": false,
@@ -5323,21 +5358,22 @@
   "eff": 10,
   "first_seen": "2026-12-20T17:49:18+00:00",
   "headlines": [
-   "Cancun International records one of busiest days on heels of extreme weather improvement"
+   "Cancun International records one of busiest days on heels of extreme weather improvement",
+   "You can't take your luggage: Cuban Embassy working with airline to move travelers left behind in Cancun International"
   ],
   "hot": null,
-  "last_seen": "2026-12-20T17:49:18+00:00",
+  "last_seen": "2026-12-21T16:29:17+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcVlkeW5LaXB1cXktQktfQkc3SnpMaXpVY0NvM3dHUUUta3VRMzliN0pKUGR1UGJURFc4ZVFBclVYcm1Ld3ZnMjdqRGR5UDJURU90OFRBN1NxdENVQ0Myb1ppaVlqWWJfT2xIaHAxTGlnUEpFVmpkOUZTNy1mOXNjVDY3dDl3VEJMYVE0NXlfWG9PNHJwNUtsdjZDZDRUNi0ydEhCOWV2NVEtTjF5ZkNabERJcHNFU0Q4MXdiT0FXbjdwRGdRTllZ?oc=5",
-   "published": "2026-12-20T17:17:14+00:00",
-   "title": "Cancun International records one of busiest days on heels of extreme weather improvement"
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPeXE5RGNMNU5oTERBQno2SHhTVGt5dWFRdGhfeWgzSTlBTWZ5V0NlaWNGT0hsV190WE9RREQxUlhjOUE3ZFlfQkIzV211RTFFNlFMTVJRaFk1UHMyWHhkQW9EWVFmX01tWVR5amFpLU1CSjl6N1poV25EX1duV1QtUkdmaWZUZWF0WDBwU0RQdm0yNkpMRi1MWDZYOGtsYVR1UENvTks3YmhhY2lYVG1QWV9xalpxRzZBXzRyX0JXbUt6cDRpRk5lbHNwUk1TUzdHZHl1b2FnMlhnVDRneVB1TUxYM2c5SUM4TVNj?oc=5",
+   "published": "2026-12-21T16:23:40+00:00",
+   "title": "You can't take your luggage: Cuban Embassy working with airline to move travelers left behind in Cancun International"
   },
   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcVlkeW5LaXB1cXktQktfQkc3SnpMaXpVY0NvM3dHUUUta3VRMzliN0pKUGR1UGJURFc4ZVFBclVYcm1Ld3ZnMjdqRGR5UDJURU90OFRBN1NxdENVQ0Myb1ppaVlqWWJfT2xIaHAxTGlnUEpFVmpkOUZTNy1mOXNjVDY3dDl3VEJMYVE0NXlfWG9PNHJwNUtsdjZDZDRUNi0ydEhCOWV2NVEtTjF5ZkNabERJcHNFU0Q4MXdiT0FXbjdwRGdRTllZ?oc=5",
   "names": [],
   "one_line": "Cancun International Airport records one of its busiest days following weather improvements.",
   "recent": [
    {
-    "published": "2026-12-20T17:17:14+00:00",
+    "published": "2026-12-21T16:23:40+00:00",
     "source": "Riviera Maya News",
     "trade": false
    }
@@ -6557,14 +6593,15 @@
    "Celebrity Cruises Plans Its First Nirvana Ship for 2031",
    "Celebrity Cruises to debut new ship class in 2031",
    "Celebrity Cruises unveils its new Nirvana ship class",
-   "Celebrity Cruises Unveils Nirvana Series, Its First New Ship Class Since 2018"
+   "Celebrity Cruises Unveils Nirvana Series, Its First New Ship Class Since 2018",
+   "MSC Reveals Next Generation Frontier Class Newbuilds"
   ],
   "hot": null,
-  "last_seen": "2026-12-21T13:04:53+00:00",
+  "last_seen": "2026-12-21T16:29:17+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE53anEweGlPd0J6aUtNalc2YmpYY1VMWGlIN3NCOFJLZ1hGenJmU1djX0xmdEhvNEZ0Ylp2YklLNHZIaHRQUnJlSDJsOTR6dGxsY05jbUxETEhST0RDWkNQQm1Ua01wMFFUc1FOREoyMmZWX0JoQ3R6MA?oc=5",
-   "published": "2026-12-21T12:10:27+00:00",
-   "title": "Celebrity Cruises Unveils Nirvana Series, Its First New Ship Class Since 2018"
+   "link": "https://cruiseindustrynews.com/cruise-news/2026/12/msc-reveals-next-generation-frontier-class-newbuilds/",
+   "published": "2026-12-21T16:01:27+00:00",
+   "title": "MSC Reveals Next Generation Frontier Class Newbuilds"
   },
   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUUYxbi1ISDZhRUFWbkxIcDNCVU1HMFRyODNBNThzXzgwN1RTUzNJN25QenZxRkp2bGgteElJcXlQeVhjWWJSUDZFYVBXeklCWjVRYjBnRDU0TlpCem9vck1Ubklyc09NRmlQU3FDc3FEWlBKWXAzdllMVnRibXRNWGtyWnNhWUtJM20zQnJiRnU4WmFRYWFNZGNWbnI4X29RaEV6ZnVzSQ?oc=5",
   "names": [],
@@ -6574,6 +6611,11 @@
     "published": "2026-12-21T12:10:27+00:00",
     "source": "Marine Insight",
     "trade": false
+   },
+   {
+    "published": "2026-12-21T16:01:27+00:00",
+    "source": "Cruise Industry News",
+    "trade": true
    }
   ],
   "score": 30,
@@ -6581,7 +6623,8 @@
    "deeparrival.com",
    "Cruise Trade News",
    "KarloBag.eu",
-   "Marine Insight"
+   "Marine Insight",
+   "Cruise Industry News"
   ],
   "title": "Celebrity Cruises Plans Its First Nirvana Ship for 2031",
   "topic": "Celebrity Cruises new ship class",
@@ -9238,6 +9281,39 @@
   "topic": "COMAC rejects faulty tanker claims",
   "us": false
  },
+ "congo-landslides-dec-2026": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-21T16:29:17+00:00",
+  "headlines": [
+   "About 20 people die in landslides caused by torrential rain in Congo's capital"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-21T16:29:17+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5QVWdOZnAxX1lxRzZqc3JYMFN5ODN6TXpZM1dvQWlKVGJvRlhoUlRYa1Z6bmdqV0YwWm1GZFd1VUUtUzAyMGNJbVh6T0Y3eE1iNk5QUkNLUmhNZUdfMXRXRkd1cDZVRzRNekM5RFplNlFMQnpjMjdDRFhBc2hIZw?oc=5",
+   "published": "2026-12-21T15:08:48+00:00",
+   "title": "About 20 people die in landslides caused by torrential rain in Congo's capital"
+  },
+  "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5QVWdOZnAxX1lxRzZqc3JYMFN5ODN6TXpZM1dvQWlKVGJvRlhoUlRYa1Z6bmdqV0YwWm1GZFd1VUUtUzAyMGNJbVh6T0Y3eE1iNk5QUkNLUmhNZUdfMXRXRkd1cDZVRzRNekM5RFplNlFMQnpjMjdDRFhBc2hIZw?oc=5",
+  "names": [],
+  "one_line": "Torrential rain caused deadly landslides in Congo's capital.",
+  "recent": [
+   {
+    "published": "2026-12-21T15:08:48+00:00",
+    "source": "Newsday",
+    "trade": false
+   }
+  ],
+  "score": 0,
+  "sources": [
+   "Newsday"
+  ],
+  "title": "About 20 people die in landslides caused by torrential rain in Congo's capital",
+  "topic": "Congo landslides",
+  "us": false
+ },
  "congress-original-fat-cat-history": {
   "alerted": null,
   "big_sent": false,
@@ -9785,21 +9861,22 @@
   "eff": 9,
   "first_seen": "2026-12-20T16:37:26+00:00",
   "headlines": [
-   "Suspect who left Cozumel to rob Playa del Carmen guards of over 2.7 million sentenced for robbery, kidnapping and murder"
+   "Suspect who left Cozumel to rob Playa del Carmen guards of over 2.7 million sentenced for robbery, kidnapping and murder",
+   "Cancun judge sentences five for 2023 attempted murder of three"
   ],
   "hot": null,
-  "last_seen": "2026-12-20T16:37:26+00:00",
+  "last_seen": "2026-12-21T16:29:17+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPQThIcU56SmdnVHlSaU12Wi1lX1ZOOUs4Z3lYVnh5RGFLUHp2dFNVTHE2WUhxV0dvXzRTTzVoU2dkSVhoeW54V2d5cC1zRUJ1QXhOOGZ0TzJKcllWeUJ6NFNuX2poTkd2WUZMQzB6Vll0U2hlUE1EZ29lNk1pNkpxSXNBYzRvQmExeFZJdHAyeURNR1M1UTFrb0RiMy1NeGxRNHk4djNRclRNVFpjaWRidjFtTTg5Y1hFZm1CYU5mdGF1VEZiOFJjTDVCbExlVF9sVzRFVUtuNDRkaWdERkdSZXQ4LWswSTdaOVF2dDhIOFI?oc=5",
-   "published": "2026-12-20T16:32:28+00:00",
-   "title": "Suspect who left Cozumel to rob Playa del Carmen guards of over 2.7 million sentenced for robbery, kidnapping and murder"
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNks2ZU5CdDZWRE1aS0NtU2lCcEtyZmpIUkFxZExydnAzbWN5SXdnZm5MMkZ4dmlRbS02eGVqdDJMMHhnaVkwYWdWM2xDT3AyWi1tbFZjMzduTXZiYzhQM3RYcU1XMzM4S0ZzbV9QelhlZFFFb0hqbFRnQVhvbTBYWkhIRkR4OVdrbHhMSjV3WDd1c3lOVHIzUWNkYkxjbXVkbk1waQ?oc=5",
+   "published": "2026-12-21T15:58:39+00:00",
+   "title": "Cancun judge sentences five for 2023 attempted murder of three"
   },
   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPQThIcU56SmdnVHlSaU12Wi1lX1ZOOUs4Z3lYVnh5RGFLUHp2dFNVTHE2WUhxV0dvXzRTTzVoU2dkSVhoeW54V2d5cC1zRUJ1QXhOOGZ0TzJKcllWeUJ6NFNuX2poTkd2WUZMQzB6Vll0U2hlUE1EZ29lNk1pNkpxSXNBYzRvQmExeFZJdHAyeURNR1M1UTFrb0RiMy1NeGxRNHk4djNRclRNVFpjaWRidjFtTTg5Y1hFZm1CYU5mdGF1VEZiOFJjTDVCbExlVF9sVzRFVUtuNDRkaWdERkdSZXQ4LWswSTdaOVF2dDhIOFI?oc=5",
   "names": [],
   "one_line": "A suspect involved in a multimillion-dollar robbery, kidnapping, and murder originating from Cozumel has been sentenced.",
   "recent": [
    {
-    "published": "2026-12-20T16:32:28+00:00",
+    "published": "2026-12-21T15:58:39+00:00",
     "source": "Riviera Maya News",
     "trade": false
    }
@@ -10127,40 +10204,6 @@
   ],
   "title": "Luxury Cruise Ship Loses Power and Reportedly Drifts at Sea After Engine Room Fire",
   "topic": "Cruise ship generator fire",
-  "us": true
- },
- "cruise-ship-latecomers-miss-departure": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -21,
-  "first_seen": "2026-12-14T16:18:51+00:00",
-  "headlines": [
-   "Passengers aboard a cruise ship were left watching as two latecomers rushed back to the vessel in a cart, only to miss their departure. Despite waiting an extra 30 minutes for the pair, the ship eventually ran out of patience ..."
-  ],
-  "hot": null,
-  "last_seen": "2026-12-14T16:18:51+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMikgNBVV95cUxOQmlOYnZXa0k1SDR0V0c5RG5TdmdoTDhaVDZSUF9Bc1dOZGw1c1p0WVh2LWdpV2dNcXhSOE5GQ3Y4VDFNLUxJYkdyaVlNTnpxQ0YtZFd6TVJGeHNxWDRMSEp2NllydFR3TTV5dzVMZVFjTUwtaGpXUVU1cldNZ2ZRREZOdjN0YTZzcjhMZmM0X0tFeXZtS3JOQUV0WUhTWEpEYVBHX08zdzVNakgxWTFHUklnS1NFR3NfZTZhRUJoQUx6OWFkLWx1NHA2WHZmOGNEd2NaUU1YUkgwV0hPWXp1NEZXSjVCMDZZUW1LTDB4cEtXM1NJRkhoWGdoRU9vLWxaZy0tX21NNkRLcmZGa20yLVIwRW1BQ3F6WURxUlhoX1ExMWtiSjZpeVpWWFE1NmNCZFNpTTJsNkgxeXYxRWh4bi1TZGpsMFI4UWdkVDBNd3Npb2RnWTlMXzA4WkVTU1lpWUFKSEI2bUJBT2hWUGJxSDQyVjBleUNRZjZaMVltR3lvZlRZS0JBc2ZTUHlka1JVSHc?oc=5",
-   "published": "2026-12-14T12:22:31+00:00",
-   "title": "Passengers aboard a cruise ship were left watching as two latecomers rushed back to the vessel in a cart, only to miss their departure. Despite waiting an extra 30 minutes for the pair, the ship eventually ran out of patience ..."
-  },
-  "link": "https://news.google.com/rss/articles/CBMikgNBVV95cUxOQmlOYnZXa0k1SDR0V0c5RG5TdmdoTDhaVDZSUF9Bc1dOZGw1c1p0WVh2LWdpV2dNcXhSOE5GQ3Y4VDFNLUxJYkdyaVlNTnpxQ0YtZFd6TVJGeHNxWDRMSEp2NllydFR3TTV5dzVMZVFjTUwtaGpXUVU1cldNZ2ZRREZOdjN0YTZzcjhMZmM0X0tFeXZtS3JOQUV0WUhTWEpEYVBHX08zdzVNakgxWTFHUklnS1NFR3NfZTZhRUJoQUx6OWFkLWx1NHA2WHZmOGNEd2NaUU1YUkgwV0hPWXp1NEZXSjVCMDZZUW1LTDB4cEtXM1NJRkhoWGdoRU9vLWxaZy0tX21NNkRLcmZGa20yLVIwRW1BQ3F6WURxUlhoX1ExMWtiSjZpeVpWWFE1NmNCZFNpTTJsNkgxeXYxRWh4bi1TZGpsMFI4UWdkVDBNd3Npb2RnWTlMXzA4WkVTU1lpWUFKSEI2bUJBT2hWUGJxSDQyVjBleUNRZjZaMVltR3lvZlRZS0JBc2ZTUHlka1JVSHc?oc=5",
-  "names": [],
-  "one_line": "Passengers on a cruise ship watched as two latecomers rushed back in a cart but ultimately missed the ship's departure.",
-  "recent": [
-   {
-    "published": "2026-12-14T12:22:31+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 40,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Passengers aboard a cruise ship were left watching as two latecomers rushed back to the vessel in a cart, only to miss their departure. Despite waiting an extra 30 minutes for the pair, the ship eventually ran out of patience ...",
-  "topic": "Cruise passengers miss ship departure",
   "us": true
  },
  "cruise-ship-passenger-missing-grounding": {
@@ -10928,6 +10971,39 @@
   "title": "Rare December Air Ahead of Midweek Storm System",
   "topic": "December storm weather report",
   "us": true
+ },
+ "deep-sea-bamboo-coral-discovery": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-21T16:29:17+00:00",
+  "headlines": [
+   "Deep-sea robots discover bamboo coral gardens thriving in the abyss"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-21T16:29:17+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZ0c0N0dNM1NyMzRxMnphOEdDZU9ZVXFKYmFZSEt2TGZ5N1Y1YzlSTXBvekpSZzEzT2RxTHBfSnNDc1RORTk1aFhaRHpQN3piRTdFdVFaaXFSaG9RdWZHSEVtSmZOYjNqcmRoM3ZRTzFEYURIY0UwSnZfajYxZnpOT2JOTUpnRktxQWVkWGp0X210V3M?oc=5",
+   "published": "2026-12-21T08:13:05+00:00",
+   "title": "Deep-sea robots discover bamboo coral gardens thriving in the abyss"
+  },
+  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZ0c0N0dNM1NyMzRxMnphOEdDZU9ZVXFKYmFZSEt2TGZ5N1Y1YzlSTXBvekpSZzEzT2RxTHBfSnNDc1RORTk1aFhaRHpQN3piRTdFdVFaaXFSaG9RdWZHSEVtSmZOYjNqcmRoM3ZRTzFEYURIY0UwSnZfajYxZnpOT2JOTUpnRktxQWVkWGp0X210V3M?oc=5",
+  "names": [],
+  "one_line": "Deep-sea robots discovered thriving bamboo coral gardens in the abyss.",
+  "recent": [
+   {
+    "published": "2026-12-21T08:13:05+00:00",
+    "source": "Fix The News",
+    "trade": false
+   }
+  ],
+  "score": 20,
+  "sources": [
+   "Fix The News"
+  ],
+  "title": "Deep-sea robots discover bamboo coral gardens thriving in the abyss",
+  "topic": "Deep-sea bamboo coral",
+  "us": false
  },
  "deep-sea-robots-abyss-discovery": {
   "alerted": null,
@@ -14684,27 +14760,27 @@
   "eff": 78,
   "first_seen": "2026-12-11T03:21:49+00:00",
   "headlines": [
-   "7-ton drug bust by the French navy in the Atlantic! Macron on his way to the Antilles",
    "French Polish Navy thwarted the smuggling of over 7 tonnes of cocaine in the Atlantic",
    "Huge cocaine haul reported by France’s military",
    "Colombian navy seizes 3.4 tonnes of cocaine from semi-submersible in Pacific | Hindustan Times",
    "Submarine drifting off Suriname found carrying 6,268 kg of cocaine; Record bust",
-   "After narco submarine has been spotted by fishermen:"
+   "After narco submarine has been spotted by fishermen:",
+   "MAOC-N Supports French Authorities in Seizure of Over 7 Tonnes of Cocaine in the Atlantic Ocean"
   ],
   "hot": "french-navy-narco-sub",
-  "last_seen": "2026-12-20T02:22:46+00:00",
+  "last_seen": "2026-12-21T16:29:17+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORXZaeDVBRE1iR2drd2RsV0ZlTHJfYXZseEtfem9LN0xJeTEyWlhIdVEyWUFsXzRLQUFETDg2SDNjZ0VOejFmREV4NWZiNkZTeElFNGk0VURKRExGNW44Y003WVdxU0JiaHZuZHlScEwxZS1GWWxaVGhqTGhKRFFydXpscw?oc=5",
-   "published": "2026-12-20T02:02:27+00:00",
-   "title": "After narco submarine has been spotted by fishermen:"
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdEZuN0F0OWgxMnhzTW1heGdSeWhCeDNoalE4MDdjb25CZ0dBb0ZubTROUTAtZFpkdUdNa0NTSC02NllFZTVuSF8xN2lwVWtrZVc4OVhfRW5vdU9adm5VNVlGbDVnN3Y0N2tpZEUyT3JnMEJlQnR1M003bmVxc2Q5a2NmamNaX0c3d1pLc2RaREtlc1dNREphUG1UMGYxMXV4dzExb1E5WnFWSElNai1JZTdaVU1XX3c5VV8xc3Q2d2tjSHBDdTZXSGxB?oc=5",
+   "published": "2026-12-21T16:11:46+00:00",
+   "title": "MAOC-N Supports French Authorities in Seizure of Over 7 Tonnes of Cocaine in the Atlantic Ocean"
   },
   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOaER0VW5Jbmw3UjJZWnktcmVQWlhBNXhlTHJfZEtYX3hZeDVHQUh5UldfV3RSV2IteXM5QzFXbVRvcldNVXh6S1VtN2RpZHFPc2U5SkhWb3cyMFFJRGVhU0lSbXQ5ZGFod1d2WWhRY3NuSVFQR2ZTT2hDMWptTGtHcUxhUWM0U0FwTmZLV1NBMTFBSzJOWWZyNThnOEY1RVp4Rmc?oc=5",
   "names": [],
   "one_line": "A semi-submersible drifting off Suriname was found carrying a record 6,268 kilograms of cocaine.",
   "recent": [
    {
-    "published": "2026-12-20T02:02:27+00:00",
-    "source": "Times of Suriname",
+    "published": "2026-12-21T16:11:46+00:00",
+    "source": "World Border Security Congress",
     "trade": false
    }
   ],
@@ -14723,7 +14799,8 @@
    "Insurance Marine News",
    "Hindustan Times",
    "NL Times",
-   "Times of Suriname"
+   "Times of Suriname",
+   "World Border Security Congress"
   ],
   "title": "Submarine drifting off Suriname found carrying 6,268 kg of cocaine; Record bust",
   "topic": "French Navy cocaine seizure",
@@ -18820,42 +18897,6 @@
   "topic": "I-95 overpass damage closures",
   "us": true
  },
- "i20-waskom-crash": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-14T16:18:51+00:00",
-  "brk_score": 0,
-  "eff": -61,
-  "first_seen": "2026-12-14T16:18:51+00:00",
-  "headlines": [
-   "Crash closes inside westbound lane of Interstate 20 near Waskom"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-14T16:18:51+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQaTNSbGx6QWFjcDNKQk5vZzNBdWppVHU5a1hCMTRWX2NwN29zdW8yekNIMENjaXpCS0M3TFZwWjAwbHBDYnA3NE5kcTFVMkp3enBNNGlLUUpYMThWV0FEUzlDNURZcGpCS2xvY0lFQXFTN2FaNng3WTZEZHpjbjhZcUFyMkp5d3gxOGZFMWhfMlhGU250emZHckxrWmZuZlBRNHgta1RVQ3RNN1R6MXlUbXh5dFE2eUFsTDJzYUptdGZOOC03ZlJ6NHROLUJkMzZhZEZTQlJn?oc=5",
-   "published": "2026-12-14T15:29:00+00:00",
-   "title": "Crash closes inside westbound lane of Interstate 20 near Waskom"
-  },
-  "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQaTNSbGx6QWFjcDNKQk5vZzNBdWppVHU5a1hCMTRWX2NwN29zdW8yekNIMENjaXpCS0M3TFZwWjAwbHBDYnA3NE5kcTFVMkp3enBNNGlLUUpYMThWV0FEUzlDNURZcGpCS2xvY0lFQXFTN2FaNng3WTZEZHpjbjhZcUFyMkp5d3gxOGZFMWhfMlhGU250emZHckxrWmZuZlBRNHgta1RVQ3RNN1R6MXlUbXh5dFE2eUFsTDJzYUptdGZOOC03ZlJ6NHROLUJkMzZhZEZTQlJn?oc=5",
-  "names": [],
-  "one_line": "A crash closes the westbound lane of Interstate 20 near Waskom.",
-  "recent": [
-   {
-    "published": "2026-12-14T15:29:00+00:00",
-    "source": "KTBS 3",
-    "trade": false
-   }
-  ],
-  "score": 0,
-  "sources": [
-   "KTBS 3"
-  ],
-  "title": "Crash closes inside westbound lane of Interstate 20 near Waskom",
-  "topic": "Interstate 20 crash Waskom",
-  "us": true
- },
  "i40-reopened-semi-overturned": {
   "alerted": null,
   "big_sent": false,
@@ -21416,42 +21457,6 @@
   ],
   "title": "Tanker Kairos Breaks Anchor and Runs Aground Near Sozopol Amid Strong Winds and Rough Seas",
   "topic": "Kairos tanker grounding Sozopol",
-  "us": false
- },
- "kakinada-coast-guard-turtle-rescue": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-14T16:18:51+00:00",
-  "brk_score": 25,
-  "eff": -36,
-  "first_seen": "2026-12-14T16:18:51+00:00",
-  "headlines": [
-   "Operation Olivia: Coast Guard rescues ridley turtle off Kakinada coast"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-14T16:18:51+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYjdjcFFjVWlyLW1kMUJzdlFtNUtBNllqd0NOQzlaZ1ViNVJNcnlBWWctc19tR2t1NFI2VHQ2M3NVR2VFZWVZeXdqZGRQd3VwTXZxVzlEaXU3OGtDX0VlT09ONk9NQ1BjR2ZTVHpvMlBGb0ozWnZjYVExb1Y3SF9hVHJMX3BNVDBqZ2ZjMXh0U25fczY2M2RsNlBwRDVHQkZ0OHVFVC1OZFdWY1V1b0FyRjVvT2XSAboBQVVfeXFMTm81Y1VmeUVYaDJ0ZFFDajhjcTBHZml6SGk3WGMtZ29LcWVONC1hVTYyMXUta2dDeG9iUjl6bENPS2V1RWlCN1RKSHdXMlB1UEVkQXdySElYZnZhbk5LTzdBc0ZkbFRnWUYyLV9WeVExWjdiZncwYnNkZjNmc0F2QVQ2UFMzV190ZkRCTDNxQjAxTmJwOXdzYTBVQ2hZQmJaRjhuNkZLZXFKZnJ1bC1Lb0ZUTm1DbUhqeVpR?oc=5",
-   "published": "2026-12-14T16:03:47+00:00",
-   "title": "Operation Olivia: Coast Guard rescues ridley turtle off Kakinada coast"
-  },
-  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYjdjcFFjVWlyLW1kMUJzdlFtNUtBNllqd0NOQzlaZ1ViNVJNcnlBWWctc19tR2t1NFI2VHQ2M3NVR2VFZWVZeXdqZGRQd3VwTXZxVzlEaXU3OGtDX0VlT09ONk9NQ1BjR2ZTVHpvMlBGb0ozWnZjYVExb1Y3SF9hVHJMX3BNVDBqZ2ZjMXh0U25fczY2M2RsNlBwRDVHQkZ0OHVFVC1OZFdWY1V1b0FyRjVvT2XSAboBQVVfeXFMTm81Y1VmeUVYaDJ0ZFFDajhjcTBHZml6SGk3WGMtZ29LcWVONC1hVTYyMXUta2dDeG9iUjl6bENPS2V1RWlCN1RKSHdXMlB1UEVkQXdySElYZnZhbk5LTzdBc0ZkbFRnWUYyLV9WeVExWjdiZncwYnNkZjNmc0F2QVQ2UFMzV190ZkRCTDNxQjAxTmJwOXdzYTBVQ2hZQmJaRjhuNkZLZXFKZnJ1bC1Lb0ZUTm1DbUhqeVpR?oc=5",
-  "names": [],
-  "one_line": "The Indian Coast Guard rescued an olive ridley turtle off the Kakinada coast during Operation Olivia.",
-  "recent": [
-   {
-    "published": "2026-12-14T16:03:47+00:00",
-    "source": "The Hans India",
-    "trade": false
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "The Hans India"
-  ],
-  "title": "Operation Olivia: Coast Guard rescues ridley turtle off Kakinada coast",
-  "topic": "Coast Guard turtle rescue",
   "us": false
  },
  "kansas-murder-accused": {
@@ -24987,19 +24992,25 @@
   "breaking": false,
   "first_seen": "2026-12-21T15:38:47+00:00",
   "headlines": [
-   "Maseille Fos Extends First Shore Power to Dry Dock for AIDA Overhaul"
+   "Maseille Fos Extends First Shore Power to Dry Dock for AIDA Overhaul",
+   "Marseille Fos Extends First Shore Power to Dry Dock for AIDA Overhaul"
   ],
   "hot": null,
-  "last_seen": "2026-12-21T15:38:47+00:00",
+  "last_seen": "2026-12-21T16:29:17+00:00",
   "latest": {
-   "link": "https://maritime-executive.com/article/maseille-fos-extends-first-shore-power-to-dry-dock-for-aida-overhaul",
+   "link": "https://maritime-executive.com/article/marseille-fos-extends-first-shore-power-to-dry-dock-for-aida-overhaul",
    "published": "2026-12-21T15:33:35+00:00",
-   "title": "Maseille Fos Extends First Shore Power to Dry Dock for AIDA Overhaul"
+   "title": "Marseille Fos Extends First Shore Power to Dry Dock for AIDA Overhaul"
   },
   "link": "https://maritime-executive.com/article/maseille-fos-extends-first-shore-power-to-dry-dock-for-aida-overhaul",
   "names": [],
   "one_line": "The Port of Marseille Fos extends shore power capabilities to a dry dock for cruise ship overhauls.",
   "recent": [
+   {
+    "published": "2026-12-21T15:33:35+00:00",
+    "source": "The Maritime Executive",
+    "trade": true
+   },
    {
     "published": "2026-12-21T15:33:35+00:00",
     "source": "The Maritime Executive",
@@ -25052,12 +25063,12 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "first_seen": "2026-12-21T16:18:20+00:00",
+  "first_seen": "2026-12-21T16:29:17+00:00",
   "headlines": [
    "Mask Architects unveils Siren G70 with 'colour-shifting' hull and stern waterfall"
   ],
   "hot": null,
-  "last_seen": "2026-12-21T16:18:20+00:00",
+  "last_seen": "2026-12-21T16:29:17+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOb1VmZG1iZFg0dEg0M0pQbjNrV0tSYUZ5STZ0SXZKUldJblNwNnhOVVZHWnd3Nmk2QkdNMlhaVU1FQ2JuY25LOVhWZW5lT3hhRlRGY043VUZxckh1UmNXX05KdTRPSlVyc203SGlabV8yRlhmUGpLS3FZblhDcWdtczdDd2pMN2tCd3NSUDVzQWQ3NW1TQlVqN2FGeHo4OFRnNjlz?oc=5",
    "published": "2026-12-21T15:51:19+00:00",
@@ -25065,7 +25076,7 @@
   },
   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOb1VmZG1iZFg0dEg0M0pQbjNrV0tSYUZ5STZ0SXZKUldJblNwNnhOVVZHWnd3Nmk2QkdNMlhaVU1FQ2JuY25LOVhWZW5lT3hhRlRGY043VUZxckh1UmNXX05KdTRPSlVyc203SGlabV8yRlhmUGpLS3FZblhDcWdtczdDd2pMN2tCd3NSUDVzQWQ3NW1TQlVqN2FGeHo4OFRnNjlz?oc=5",
   "names": [],
-  "one_line": "Mask Architects has unveiled the Siren G70 superyacht concept featuring a color-shifting hull and stern waterfall.",
+  "one_line": "Mask Architects unveiled the Siren G70 superyacht concept with a color-shifting hull.",
   "recent": [
    {
     "published": "2026-12-21T15:51:19+00:00",
@@ -25073,12 +25084,12 @@
     "trade": false
    }
   ],
-  "score": 25,
+  "score": 10,
   "sources": [
    "BOAT International"
   ],
   "title": "Mask Architects unveils Siren G70 with 'colour-shifting' hull and stern waterfall",
-  "topic": "Mask Architects Siren G70 superyacht",
+  "topic": "Mask Architects Siren G70",
   "us": false
  },
  "massachusetts-car-collision-death": {
@@ -28299,40 +28310,6 @@
   "title": "NCL Turns 60, Six Decades After Its First Bahamas Cruise",
   "topic": "Norwegian Cruise Line anniversary",
   "us": true
- },
- "nepal-flood-survivors-rebuild": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -61,
-  "first_seen": "2026-12-14T16:18:51+00:00",
-  "headlines": [
-   "Nepal flood survivors rebuild their lives, one stitch at a time"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-14T16:18:51+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdnppOHNsYlBiWU9xR1FHLWhEaEl4bGFNX3lGaXQ4N2IzNWJHM01yZTdRc3dBVV8zSmJKTTBocEhvSUZWLXUtVFM0ZEFMY0plTlA0VHNaWEk5SUdHZGZTRzRpaGRXTlpRcEVfdkJfRW1YeFlCc3R5WEZhdkZCQzUta09rYlVVMFBvM2c?oc=5",
-   "published": "2026-12-14T14:39:05+00:00",
-   "title": "Nepal flood survivors rebuild their lives, one stitch at a time"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdnppOHNsYlBiWU9xR1FHLWhEaEl4bGFNX3lGaXQ4N2IzNWJHM01yZTdRc3dBVV8zSmJKTTBocEhvSUZWLXUtVFM0ZEFMY0plTlA0VHNaWEk5SUdHZGZTRzRpaGRXTlpRcEVfdkJfRW1YeFlCc3R5WEZhdkZCQzUta09rYlVVMFBvM2c?oc=5",
-  "names": [],
-  "one_line": "Flood survivors in Nepal work to rebuild their lives and livelihoods.",
-  "recent": [
-   {
-    "published": "2026-12-14T14:39:05+00:00",
-    "source": "Abb Takk News",
-    "trade": false
-   }
-  ],
-  "score": 0,
-  "sources": [
-   "Abb Takk News"
-  ],
-  "title": "Nepal flood survivors rebuild their lives, one stitch at a time",
-  "topic": "Nepal flood survivors rebuild",
-  "us": false
  },
  "nevada-fatal-crash-lghs-alumni": {
   "alerted": null,
@@ -34837,12 +34814,12 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "first_seen": "2026-12-21T16:18:20+00:00",
+  "first_seen": "2026-12-21T16:29:17+00:00",
   "headlines": [
    "Royal Caribbean's adorable stowaway owl is getting a ride home after weeks at sea"
   ],
   "hot": null,
-  "last_seen": "2026-12-21T16:18:20+00:00",
+  "last_seen": "2026-12-21T16:29:17+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBSbms1MTdRY2oxbG1Zbk96WHdhcmdycVlKZmcxMTdkRXhmQjZKQ3BMMi1DSV9GT2JVbk9JamRfazhvVWotd04xWVVGMVJ6YVA3eU9BcnFjWEwwMFBVSklnd0syQ0pET3dodDVFanNKeVFpUVZCWjNiTFQxMGxlVzA?oc=5",
    "published": "2026-12-21T15:24:45+00:00",
@@ -34850,7 +34827,7 @@
   },
   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBSbms1MTdRY2oxbG1Zbk96WHdhcmdycVlKZmcxMTdkRXhmQjZKQ3BMMi1DSV9GT2JVbk9JamRfazhvVWotd04xWVVGMVJ6YVA3eU9BcnFjWEwwMFBVSklnd0syQ0pET3dodDVFanNKeVFpUVZCWjNiTFQxMGxlVzA?oc=5",
   "names": [],
-  "one_line": "A stowaway owl found on a Royal Caribbean cruise ship is being transported home after weeks at sea.",
+  "one_line": "A small owl found as a stowaway on a Royal Caribbean cruise ship is being sent home.",
   "recent": [
    {
     "published": "2026-12-21T15:24:45+00:00",
@@ -34858,12 +34835,12 @@
     "trade": false
    }
   ],
-  "score": 40,
+  "score": 45,
   "sources": [
    "Royal Caribbean Blog"
   ],
   "title": "Royal Caribbean's adorable stowaway owl is getting a ride home after weeks at sea",
-  "topic": "Royal Caribbean stowaway owl rescue",
+  "topic": "Cruise ship stowaway owl",
   "us": true
  },
  "royal-princess-world-cruise": {
@@ -41233,19 +41210,19 @@
   "eff": 30,
   "first_seen": "2026-12-19T11:55:32+00:00",
   "headlines": [
-   "Leonardo DiCaprio Classic That Won 11 Oscars Was Released 29 Years Ago Today",
    "29 Years Since Titanic's Release: How Celine Dion's 'My Heart Will Go On' Became Iconic",
    "Titanic at 29: The second weekend that outdid its opening by 24%",
    "Titanic on OTT: When and where to watch Kalaiyarasan-Anandhi's much-delayed film",
    "A year of records for Titanic Belfast as tourist attraction surpasses pre-pandemic numbers",
-   "Permanent Titanic exhibition to open on Liverpool waterfront"
+   "Permanent Titanic exhibition to open on Liverpool waterfront",
+   "Titanic 666 (2022)"
   ],
   "hot": null,
-  "last_seen": "2026-12-21T12:13:11+00:00",
+  "last_seen": "2026-12-21T16:29:17+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNam04N3BIdkw1S0d4X0t3SzhpTlB3LThxZTA5YzdxdlZGcmJpcWZXMFlyUU9ZUzlQd0NPdzBFOWtXRVJyaTMwU21FU2RQOU1LWjF4RGZRblJqdktMb0djNDdwU2NVNzU5VTJtcDV1MU9BQ3M1aURtUFRNM3E0QkRnYTV4RWFiNjI4ZXFrXzNYWnE3TVNvMFU5T0dBdVM1RWZoRlJNT1Y5LVpDLWlMNUQydEJSRW5Qd0NYQ3NJNEVRR0hPUjJramNBVkFqSEJFMG1GMFhTVmxVY0puWERMQkdJSTNiQTd4Y2x2T1Zrdjc2SQ?oc=5",
-   "published": "2026-12-21T11:43:35+00:00",
-   "title": "A year of records for Titanic Belfast as tourist attraction surpasses pre-pandemic numbers"
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOWlIzMEg5UzNybVBrSEgtWDFDLUhuaFUtczB1eEoyUHdjUmFhZmdGLUxqcUpJZ1lWOXJDdlFyRTVIUFk2eDUzM1BGVVFMQ1YyQ2x4ZjZPQ2VWcGJtUHpmZlM1WXRlUFE1YnJRMmpZNW5ta2pnSU90MHhCNkhGb2hmSXV4cw?oc=5",
+   "published": "2026-12-21T15:34:36+00:00",
+   "title": "Titanic 666 (2022)"
   },
   "link": "https://marineindustrynews.co.uk/titanic-exhibition-liverpool-opening/",
   "names": [
@@ -41256,11 +41233,6 @@
   "one_line": "A permanent Titanic exhibition featuring over 250 artifacts is set to open on the Liverpool waterfront.",
   "recent": [
    {
-    "published": "2026-12-21T04:25:45+00:00",
-    "source": "Cinema Express",
-    "trade": false
-   },
-   {
     "published": "2026-12-21T11:43:35+00:00",
     "source": "The Irish News",
     "trade": false
@@ -41269,6 +41241,11 @@
     "published": "2026-12-21T08:45:07+00:00",
     "source": "Marine Industry News",
     "trade": true
+   },
+   {
+    "published": "2026-12-21T15:34:36+00:00",
+    "source": "IMDb",
+    "trade": false
    }
   ],
   "score": 35,
@@ -41279,7 +41256,8 @@
    "UrduPoint",
    "Cinema Express",
    "The Irish News",
-   "Marine Industry News"
+   "Marine Industry News",
+   "IMDb"
   ],
   "title": "Permanent Titanic exhibition to open on Liverpool waterfront",
   "topic": "Titanic movie anniversary",
@@ -43765,6 +43743,39 @@
   "topic": "Viking river cruise ship delivered",
   "us": true
  },
+ "viking-sjofn-river-cruise-delivery": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-21T16:29:17+00:00",
+  "headlines": [
+   "Viking takes delivery of new Rhine river cruise ship Viking Sjofn"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-21T16:29:17+00:00",
+  "latest": {
+   "link": "https://www.cruisemapper.com/news/17080-viking-takes-delivery-viking-sjofn",
+   "published": "2026-12-21T16:29:17+00:00",
+   "title": "Viking takes delivery of new Rhine river cruise ship Viking Sjofn"
+  },
+  "link": "https://www.cruisemapper.com/news/17080-viking-takes-delivery-viking-sjofn",
+  "names": [],
+  "one_line": "Viking took delivery of its new Rhine river cruise ship Viking Sjofn.",
+  "recent": [
+   {
+    "published": "2026-12-21T16:29:17+00:00",
+    "source": "CruiseMapper cruise news",
+    "trade": true
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "CruiseMapper cruise news"
+  ],
+  "title": "Viking takes delivery of new Rhine river cruise ship Viking Sjofn",
+  "topic": "Viking river cruise delivery",
+  "us": false
+ },
  "viking-sky-status": {
   "alerted": null,
   "big_sent": false,
@@ -43792,42 +43803,6 @@
   "title": "The cruise ship “Viking Sky” is out of danger",
   "topic": "Viking Sky cruise ship safety",
   "us": false
- },
- "vinalhaven-scallop-diver-missing": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-14T16:18:51+00:00",
-  "brk_score": 45,
-  "eff": -16,
-  "first_seen": "2026-12-14T16:18:51+00:00",
-  "headlines": [
-   "Search for missing Vinalhaven scallop diver enters 3rd day"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-14T16:18:51+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZDFacG5JTEVma2FiSlRpem9oRWhSTS13dm0tWm5WbDR2ZFRHYjhmYXQyRXFJMWk4TW5fTjE2QVlGMjFRZ3ZMUG42QklpU2lKSS1aQ1NGM2E1NC1RV1NDbFJINVFMWU5FQ19yRzFwVEZfanhhQk9VNng4REx1bGJwb2lqSVh1ZGEtTlpGZGhfVkttQlNtZndhWEc1TEs4WWdEOVp1SE5rckdPbDRqemNMV0FUcDdwNVBMVkFwS0EwUmtCZw?oc=5",
-   "published": "2026-12-14T15:13:27+00:00",
-   "title": "Search for missing Vinalhaven scallop diver enters 3rd day"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZDFacG5JTEVma2FiSlRpem9oRWhSTS13dm0tWm5WbDR2ZFRHYjhmYXQyRXFJMWk4TW5fTjE2QVlGMjFRZ3ZMUG42QklpU2lKSS1aQ1NGM2E1NC1RV1NDbFJINVFMWU5FQ19yRzFwVEZfanhhQk9VNng4REx1bGJwb2lqSVh1ZGEtTlpGZGhfVkttQlNtZndhWEc1TEs4WWdEOVp1SE5rckdPbDRqemNMV0FUcDdwNVBMVkFwS0EwUmtCZw?oc=5",
-  "names": [],
-  "one_line": "The search for a missing scallop diver near Vinalhaven enters its third day.",
-  "recent": [
-   {
-    "published": "2026-12-14T15:13:27+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 45,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Search for missing Vinalhaven scallop diver enters 3rd day",
-  "topic": "Missing Vinalhaven scallop diver",
-  "us": true
  },
  "vineland-teens-weapon-arrest": {
   "alerted": null,
