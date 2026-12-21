@@ -1,8 +1,11 @@
-# News board — Mon 21 Dec 11:27 Vilnius
+# News board — Mon 21 Dec 11:56 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## MONEY
+- **72** 🇺🇸 📹 **The Plaza NYC close four years renovations** — The iconic Plaza hotel in New York City is closing for four years for extensive renovations.
+  - Angle: The Plaza, New York City hotel from 'Home Alone 2,' to close for 4 years for renovations · Show: Plaza hotel exterior video
+  - 0 outlets · first report 34 h ago · YT best: CBS News 682K in 34.4h · [news](https://youtu.be/Au6Az76MDUI)
 - **72** 🇺🇸 📹 **Plaza Hotel NYC close renovations** — The iconic Plaza Hotel in New York City is closing for four years for extensive renovations.
   - Angle: The Plaza, New York City hotel that appeared in 'Home Alone 2,' to close for 4 years for renovations · Show: Plaza hotel exterior footage
   - 0 outlets · first report 34 h ago · YT best: CBS News 678K in 33.9h · [news](https://youtu.be/Au6Az76MDUI)
@@ -18,9 +21,6 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **72** 🇺🇸 📹 **The Plaza NYC closing for renovations** — The iconic Plaza Hotel in New York City is closing for four years for major renovations.
   - Angle: The Plaza, New York City hotel that appeared in 'Home Alone 2,' to close for 4 years for renovations · Show: The Plaza hotel exterior
   - 0 outlets · first report 34 h ago · YT best: CBS News 622K in 30h · [news](https://youtu.be/Au6Az76MDUI)
-- **72** 🇺🇸 📹 **The Plaza NYC close four years renovations** — The iconic Plaza hotel in New York City is closing for four years for extensive renovations.
-  - Angle: The Plaza, New York City hotel from 'Home Alone 2,' to close for 4 years for renovations · Show: Plaza hotel exterior video
-  - 0 outlets · first report 34 h ago · YT best: CBS News 682K in 34.4h · [news](https://youtu.be/Au6Az76MDUI)
 - **66** 🇺🇸 📹 **California pastor church funds fraud** — A California pastor is charged with using nearly 2 million dollars in church funds for Tesla cars, a beachfront home, and luxury trips.
   - Angle: California Pastor Accused of Blowing $2M in Church Funds on Teslas and Beachfront Home · Show: mugshot and luxury home photos · Next: 2026-12-23
   - 3 outlets · first report 19 h ago · [news](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUk5lUy0wOWZuMDZyTm9QdnJ6SDZabTVnOXkwSkVOZkx0eDhidUw5bnRJeDlkc3BITlM1RDZKaGVMZ1FhX0Rvek5DYkY0ajJ3ZjVjM1pPaS1TNW5YMUVNT2U3ZGtqYm0yNmNQVko3a3V2S255TmpjZVE5cnJUSDlZaG5FdWFJZnJvbDYxNzF0UEQ4RFBIUVpWNXpVSTdiOVV4dnpqaDhiWENENHFJUGJ4T1JxTTQ1bTRFa2pmRmFDNjlfUQ?oc=5)
@@ -35,9 +35,12 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 3 outlets · first report 14 h ago · [news](https://news.google.com/rss/articles/CBMiakFVX3lxTE9rc01DUjJZNjRaNElXY2pTdHV1NFZ6ZmhVZnZnb0pfSTlEN0V4cVAwcVF1RjIzOW5oanA4dksxVlBaTkQ2OVBKemZxT253cHJRdkw2N08yY29SdlJTZFBkSnlzdW1aeEU1aGc?oc=5)
 - **55** 🇺🇸 **Winning lottery ticket $26.25 million sold** — A winning lottery ticket worth $26.25 million and other million-dollar Mega Millions tickets are sold in California and local gas stations.
   - Angle: Winning lottery ticket worth $26.25 million sold at Northwest Side gas station · Show: winning lottery store · Next: Next drawing
-  - 4 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVlVQbktQUUtSVTNBOU5Nd2dBejVUTi1GbGJkVXFjak5GX05yS2hoZVIyVGNob0VKNE8zazF3Z0RNU0d4UE5scUhnZ0tmSGhSR1NhTFlTUW4yMlVsZ0Rjem9VWW9iZ1RwNDRlS2xydUtMNk4zQy1wRF9YT241bmFfLUZ0UkYtUWNzYTk2Z29icXRvQWZaUGRXcTh1Qm5ldHkyQl9uS3BpSXlPR2cwdm53dmcwMmgzci01ejNR?oc=5)
+  - 4 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVlVQbktQUUtSVTNBOU5Nd2dBejVUTi1GbGJkVXFjak5GX05yS2hoZVIyVGNob0VKNE8zazF3Z0RNU0d4UE5scUhnZ0tmSGhSR1NhTFlTUW4yMlVsZ0Rjem9VWW9iZ1RwNDRlS2xydUtMNk4zQy1wRF9YT241bmFfLUZ0UkYtUWNzYTk2Z29icXRvQWZaUGRXcTh1Qm5ldHkyQl9uS3BpSXlPR2cwdm53dmcwMmgzci01ejNR?oc=5)
 - **53** **Budget airline shuts down forever 38 years** — A major budget airline operating for 38 years has shut down permanently, canceling all flights and stranding passengers.
   - Angle: Major International Budget Airline Shuts Down Forever After 38 Years · Show: airline planes and closed ticket counters · Next: Bankruptcy court proceedings
+  - 3 outlets · first report 14 h ago · [news](https://news.google.com/rss/articles/CBMinwFBVV95cUxNeGctbHpfbWdTNnpickQ5ems4V3Z0TC1KLXI2OG5oQU5oYmxLNU1BZE91Q1JKbFBpZEZVcTdmUGRqaHlualpBQlBkdmpuN2xkV0l6MDlOZmYxX3pnTlgycGp1a3pQRGtJZGhZbzlDbEF3SDBMd0xWLTVJTk9XOFhIMXRRc0F5c19Dd28wX2UySkRKT01yNjE0dW9HSEdMN0U?oc=5)
+- **47** **Budget airline shuts down after 38 years** — An international budget airline has shut down forever after 38 years in operation, cancelling all flights and stranding passengers.
+  - Angle: Major Budget Airline Shuts Down Forever After 38 Years, Cancelling All Flights · Show: grounded airline aircraft · Next: Customer refund announcements
   - 3 outlets · first report 14 h ago · [news](https://news.google.com/rss/articles/CBMinwFBVV95cUxNeGctbHpfbWdTNnpickQ5ems4V3Z0TC1KLXI2OG5oQU5oYmxLNU1BZE91Q1JKbFBpZEZVcTdmUGRqaHlualpBQlBkdmpuN2xkV0l6MDlOZmYxX3pnTlgycGp1a3pQRGtJZGhZbzlDbEF3SDBMd0xWLTVJTk9XOFhIMXRRc0F5c19Dd28wX2UySkRKT01yNjE0dW9HSEdMN0U?oc=5)
 - **45** 🇺🇸 **Powerball winning numbers jackpot rises to 70M** — The Powerball jackpot climbs to $70 million for the upcoming drawing after no ticket matched all numbers in Saturday's $64 million drawing.
   - Angle: Powerball Jackpot Rises To $70M After No Winner In Saturday Drawing · Show: lottery numbers graphic

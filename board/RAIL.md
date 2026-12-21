@@ -1,4 +1,4 @@
-# News board — Mon 21 Dec 11:27 Vilnius
+# News board — Mon 21 Dec 11:56 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -35,7 +35,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 15 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMiowFBVV95cUxQVVVBRm92ajJQS1ZfN3lXVFE5Ny1VYlUxQzR3bGs3c01yZ1d5clluNFduSTF6UzZ2RnktdHNCOHVMLUoxSzMzbWswXzlkYld5QWZzMk9CbmJBam8tMWpqcm9CV05jb1lfbmJfMk5BdUxlNHo0ck1LaXdQbnlYUExhTEs1S2w4UUtNNXpyVFJyb19JeGM1VnpIclBhQ05NY21zM1dF?oc=5)
 - **45** 📹 **Mangaluru-CSMT Express derails in Ratnagiri** — The Mumbai-bound Mangaluru-CSMT Express derailed in Ratnagiri, Maharashtra, with no injuries reported.
   - Angle: Mumbai-Bound Mangaluru Express Derails in Maharashtra's Ratnagiri · Show: derailed train footage
-  - 10 outlets · first report 23 h ago · [news](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOczg4YUludU1vN2pubFhlSFlUSjNVeGVaaDJVdWItU016WGluLXRxWF81X2lUU3Y1Z3pNOWVNVVhfcXhIbDJvS0FzZFk4WDlobVEwNE1LSVlKOTBVbzhselo4aTdvbjBKeDFkemctSjViSncwQ0xRN2l3OGVad2V4V1FrZzE2dFV6QmZqSkFEWXpjbVBucWFwckN3bzI2dHZOUEh2dEFGRGhMcUlTQll6Y1Q3UzU5N2ptUHFiZ21PWnRJOWVWSTZZN2lKbmxjZ1BkV2E3S091aV9rNHM?oc=5)
+  - 10 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOczg4YUludU1vN2pubFhlSFlUSjNVeGVaaDJVdWItU016WGluLXRxWF81X2lUU3Y1Z3pNOWVNVVhfcXhIbDJvS0FzZFk4WDlobVEwNE1LSVlKOTBVbzhselo4aTdvbjBKeDFkemctSjViSncwQ0xRN2l3OGVad2V4V1FrZzE2dFV6QmZqSkFEWXpjbVBucWFwckN3bzI2dHZOUEh2dEFGRGhMcUlTQll6Y1Q3UzU5N2ptUHFiZ21PWnRJOWVWSTZZN2lKbmxjZ1BkV2E3S091aV9rNHM?oc=5)
 - **43** 📹 **High-speed train hits car in Germany leaving 2 dead** — Two people were killed when a high-speed train crashed into a car at a railway crossing in Germany.
   - Angle: Two Dead After High-Speed Train Collides with Car at German Railway Crossing · Show: train crash scene video · Next: Police investigation report
   - 3 outlets · first report 47 h ago · [news](https://news.google.com/rss/articles/CBMipwFBVV95cUxNSURmWmltUEdzdXJEbjdfU0dIcjZDaDRxeGkxb2RrV0VLOWRCR0JUQUpKVkpIcG9DdUJha01zSm41ejExR0Y2VlB3a3kzUVNJbi1oZVEwV21LZm1ONGs3TmgzOXdyamc5bDh4WGVmOTEtcDZ4Y0g0N0FnZnVvMG1yVXI1TFFMc3BZa0pyeHJXS0FxeVRXODdEaU9YdGd1dGFRRHdzQl9zUdIBrAFBVV95cUxNMTZ2dnQzR1hHa1lYUFVmdWcxeUU3cWZOUXNZS0dWREoyVDFZZ1dKMFRjUjhYQUFlQ2o0ME1QYUVsZVAwQ29vQkoyWmpMTjZpbUdlSVhyTUtFWm9LbzB3RU9CSFlyc3VtdHgtQ2pmSnR1b2xvRk9Tdzdwd0hZN1FmOWczZl9qdk0wQW5WSkwxM2E1d0UtVEQyRktFZm0yNFZ6UU9HcnRTMEozY2Fq?oc=5)
