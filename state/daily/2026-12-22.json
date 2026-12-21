@@ -1,5 +1,5 @@
 {
- "ai_calls": 7,
+ "ai_calls": 8,
  "alerts": [],
  "blocked": [
   {
@@ -118,6 +118,27 @@
    "story": "smyril-line-freight-ship-fire",
    "title": "New Symril Line RoRo Heavily Damaged by Fire Days After Naming Ceremony",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "wilson-sons-ws-canopus-tugboat-delivery",
+   "title": "Wilson Sons Delivers WS Canopus Tugboat",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "moby-prince-agip-abruzzo-collision-investigation",
+   "title": "The Agip Abruzzo officer: \"They put the automatic rudder on and left. Everyone on the Moby Prince was asleep.\" Collision with Pittalis",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 0,
+   "story": "fort-pierce-infant-toilet-death",
+   "title": "Fort Pierce infant dies after being found in toilet; investigation underway",
+   "us": true
   }
  ],
  "morning_sent": false,

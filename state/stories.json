@@ -7433,47 +7433,6 @@
   "topic": "Offshore solar demonstration project",
   "us": false
  },
- "china-semi-submersible-salvage-ship": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -33,
-  "first_seen": "2026-12-14T14:12:48+00:00",
-  "headlines": [
-   "China Starts Building 65,000-Tonne Semi-Submersible Salvage Ship That Can Lift 33,000 Tonnes",
-   "Security Vessel News Roundup | December 15 – Portuguese drone carrier, Chinese semi-submersible salvage ship and more"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-14T22:36:15+00:00",
-  "latest": {
-   "link": "https://www.bairdmaritime.com/security/security-vessel-news-roundup-december-15-portuguese-drone-carrier-chinese-semi-submersible-salvage-ship-and-more",
-   "published": "2026-12-14T22:13:55+00:00",
-   "title": "Security Vessel News Roundup | December 15 – Portuguese drone carrier, Chinese semi-submersible salvage ship and more"
-  },
-  "link": "https://www.marineinsight.com/china-semi-submersible-salvage-ship-keel-china-65000-tonne-salvage-ship-33000-to/?utm_source=rss&utm_medium=rss&utm_campaign=china-semi-submersible-salvage-ship-keel-china-65000-tonne-salvage-ship-33000-to",
-  "names": [],
-  "one_line": "Guangzhou Shipyard laid the keel for a massive 65,000-tonne semi-submersible salvage vessel.",
-  "recent": [
-   {
-    "published": "2026-12-14T13:45:58+00:00",
-    "source": "Marine Insight",
-    "trade": true
-   },
-   {
-    "published": "2026-12-14T22:13:55+00:00",
-    "source": "Baird Maritime",
-    "trade": true
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "Marine Insight",
-   "Baird Maritime"
-  ],
-  "title": "China Starts Building 65,000-Tonne Semi-Submersible Salvage Ship That Can Lift 33,000 Tonnes",
-  "topic": "New heavy salvage ship build",
-  "us": false
- },
  "china-submersibles-deep-sea-dives": {
   "alerted": null,
   "big_sent": false,
@@ -14715,6 +14674,41 @@
   "topic": "Fort Bragg DUI crash",
   "us": true
  },
+ "fort-pierce-infant-toilet-death": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-21T22:38:22+00:00",
+  "brk_score": 0,
+  "first_seen": "2026-12-21T22:38:22+00:00",
+  "headlines": [
+   "Fort Pierce infant dies after being found in toilet; investigation underway"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-21T22:38:22+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPYVJzVFJjNk5OdFpKOHF1ZzZFa04yX0ZGWVItN09waWFfYmVVek5lSk1yTkNaQzZSTXpVRGpoM29raHVJV2xLVFppRmZuVDdOeVRQUVZORXdOdWJvOS1wTGY5SXJOSW80UXRlbWhCRWJoT1VPRDZmZXptVzdkZ0J6cUwtX09fRGVBRVJNQWJsY29RWGk3OGliSDUzMzVVNDJVNVNEbTloTk5mek1ndEhGdzQ5c000X0QwMmRwN0d6d28wVGt3cUt4djZ3MXlUVVU0bXFodTV6SHFSWTBYWlBlSGN5SE1HOVJVc3Vma2l1cDg?oc=5",
+   "published": "2026-12-21T22:28:32+00:00",
+   "title": "Fort Pierce infant dies after being found in toilet; investigation underway"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPYVJzVFJjNk5OdFpKOHF1ZzZFa04yX0ZGWVItN09waWFfYmVVek5lSk1yTkNaQzZSTXpVRGpoM29raHVJV2xLVFppRmZuVDdOeVRQUVZORXdOdWJvOS1wTGY5SXJOSW80UXRlbWhCRWJoT1VPRDZmZXptVzdkZ0J6cUwtX09fRGVBRVJNQWJsY29RWGk3OGliSDUzMzVVNDJVNVNEbTloTk5mek1ndEhGdzQ5c000X0QwMmRwN0d6d28wVGt3cUt4djZ3MXlUVVU0bXFodTV6SHFSWTBYWlBlSGN5SE1HOVJVc3Vma2l1cDg?oc=5",
+  "names": [],
+  "one_line": "An investigation is underway in Fort Pierce after an infant was found dead in a toilet.",
+  "recent": [
+   {
+    "published": "2026-12-21T22:28:32+00:00",
+    "source": "cw34.com",
+    "trade": false
+   }
+  ],
+  "score": 0,
+  "sources": [
+   "cw34.com"
+  ],
+  "title": "Fort Pierce infant dies after being found in toilet; investigation underway",
+  "topic": "Fort Pierce infant investigation",
+  "us": true
+ },
  "fort-wayne-snowstorm-crashes": {
   "alerted": null,
   "big_sent": false,
@@ -15015,59 +15009,6 @@
   ],
   "title": "Firefighters rescue woman and dog from frozen Colorado pond",
   "topic": "Dog and owner ice rescue",
-  "us": true
- },
- "gabe-newell-leviathan-superyacht": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": 12,
-  "first_seen": "2026-12-04T04:48:05+00:00",
-  "headlines": [
-   "Oceanco unveils crew-focused refit of Gabe Newell’s 72m Indratus",
-   "Good guy Gabe Newell listened to his crew again, spending eight months removing every guest room on his 236-foot superyacht so 26 workers could get a private cinema, games room, gym, and hospital.",
-   "The yacht that supports Valve CEO Gabe Newell’s superyacht just got a facelift",
-   "Jeff Bezos' $500 million Koru needed three massive fuel trucks and over 26,000 gallons of diesel to leave New Zealand, a $150,000 fill-up that covers barely a day of the sailing yacht's upkeep",
-   "Valve recruits Gabe Newell and explores Half-Life 2's \"unfinished third episode\" in an update to a book that was out of print for over 20 years",
-   "Half-Life 2 history book Raising the Bar is returning to print in 2027 with a new forward by Gabe Newell"
-  ],
-  "hot": "gabe-newell-leviathan-superyacht",
-  "last_seen": "2026-12-14T22:36:15+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQclh0Q1M5N3NJNm1UZFJEMktUaXIzQ3I4S0hCU1dRWGl4Sk5zVkVkRHZVazhqVU1nbFhFVHFxN2pQaGIwOFRRZWYyZURZUEQ0eHFkNWs0Rlg5X2d2enhyVE1GS0FKbGFhdC1NSTZSNWtfMHcyTkx6aXNoUHJpNGwwSVNmeU1ybkx4N25mT09mUjJ2X3NmdjVuSGZQZERiTmV6YlpnalBtenk5YXJCVGdCVWZRaUJ0cmdidWVkbWotZklvdXd5TV9CaW51Ukt6N2NFWVZhZ2dB?oc=5",
-   "published": "2026-12-14T20:17:01+00:00",
-   "title": "Half-Life 2 history book Raising the Bar is returning to print in 2027 with a new forward by Gabe Newell"
-  },
-  "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE05cU1ETXRFeDlNVXNsUnV4dWtONW54VzhQdEZGZnBzNm1BUlU2bkVvbFdtbW15cU4tVUlIXzJDcGxRazlBbm1CZ05NdDA1OWpuamVGVUJhRXNiZ2NYUXZZWmF5bTB4aHc5VUtycUxweGU4OWJKWnpSeHVReFcyQQ?oc=5",
-  "names": [
-   "Gabe Newell",
-   "Draak",
-   "Koru"
-  ],
-  "one_line": "Tech billionaire Gabe Newell removed guest cabins on his superyacht to build recreational facilities for his crew.",
-  "recent": [
-   {
-    "published": "2026-12-14T16:48:51+00:00",
-    "source": "GamesRadar+",
-    "trade": false
-   },
-   {
-    "published": "2026-12-14T20:17:01+00:00",
-    "source": "PC Gamer",
-    "trade": false
-   }
-  ],
-  "score": 70,
-  "sources": [
-   "Dexerto",
-   "SuperYacht Times",
-   "Luxurylaunches",
-   "Business Insider",
-   "GamesRadar+",
-   "PC Gamer"
-  ],
-  "title": "Good guy Gabe Newell listened to his crew again, spending eight months removing every guest room on his 236-foot superyacht so 26 workers could get a private cinema, games room, gym, and hospital.",
-  "topic": "Valve and Gabe Newell interview history",
   "us": true
  },
  "gabriel-house-fire-charges": {
@@ -19051,40 +18992,6 @@
   "topic": "I-95 overpass damage closures",
   "us": true
  },
- "i40-reopened-semi-overturned": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -48,
-  "first_seen": "2026-12-14T22:36:15+00:00",
-  "headlines": [
-   "I-40 reopened after semi overturned"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-14T22:36:15+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbDYxX3dNMDhBQXBTSzBPRDc3OGs5T1AtRkc2al9reXZBV2lSOHhEMWVyZkV5bTRWTHJwVThWdGs2YVZJV2FjUzBsMVhCa2h1OENFbk1KXzhKTDBmSnhIMTdsNllrUGV0SjgyNmpPOURCbWxSaEs1V1dFYjduUHZkaTJmNy1KU3FCYXZidWZ2ZVJFY1ZN?oc=5",
-   "published": "2026-12-14T21:03:25+00:00",
-   "title": "I-40 reopened after semi overturned"
-  },
-  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbDYxX3dNMDhBQXBTSzBPRDc3OGs5T1AtRkc2al9reXZBV2lSOHhEMWVyZkV5bTRWTHJwVThWdGs2YVZJV2FjUzBsMVhCa2h1OENFbk1KXzhKTDBmSnhIMTdsNllrUGV0SjgyNmpPOURCbWxSaEs1V1dFYjduUHZkaTJmNy1KU3FCYXZidWZ2ZVJFY1ZN?oc=5",
-  "names": [],
-  "one_line": "Interstate 40 reopened following an overturned semi-truck incident.",
-  "recent": [
-   {
-    "published": "2026-12-14T21:03:25+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "I-40 reopened after semi overturned",
-  "topic": "I-40 highway semi-truck crash",
-  "us": true
- },
  "i83-york-county-tractor-trailer-crash": {
   "alerted": null,
   "big_sent": false,
@@ -19117,34 +19024,6 @@
   ],
   "title": "I-83 Southbound Reopens in York County After Two Tractor-Trailer Crash",
   "topic": "I-83 tractor-trailer crash",
-  "us": true
- },
- "i84-baker-city-closure": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "eff": -53,
-  "first_seen": "2026-12-14T22:36:15+00:00",
-  "headlines": [
-   "Section of westbound I-84 closed between Baker City and La Grande"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-14T22:36:15+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOaWg5c3FuWHBfQUduZ0VETEtwLWUxdGd2d3d0YTVBM3llMVZuWE5QN0ZacnAtWEVlQVhacVpDODFTLUg0NVNGV01KUnJ4aUdYTjR6LU5zMnlOdkFhS3BrWEoxZjR5T2RKTVpmRkpkSEhMUE96NXV1YkhVQnVud3RtUV8xbS1tRnBqc3FLSG53QWZtU1VHUzJjQjF0dFpUcHFqS2kwUTNjdU5oa0t1Tm04TksyM1lJTGJ3b2NCT2xnaVVBX1B2Y1c1bG5yY01DVkE?oc=5",
-   "published": "2026-12-13T23:45:24+00:00",
-   "title": "Section of westbound I-84 closed between Baker City and La Grande"
-  },
-  "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOaWg5c3FuWHBfQUduZ0VETEtwLWUxdGd2d3d0YTVBM3llMVZuWE5QN0ZacnAtWEVlQVhacVpDODFTLUg0NVNGV01KUnJ4aUdYTjR6LU5zMnlOdkFhS3BrWEoxZjR5T2RKTVpmRkpkSEhMUE96NXV1YkhVQnVud3RtUV8xbS1tRnBqc3FLSG53QWZtU1VHUzJjQjF0dFpUcHFqS2kwUTNjdU5oa0t1Tm04TksyM1lJTGJ3b2NCT2xnaVVBX1B2Y1c1bG5yY01DVkE?oc=5",
-  "names": [],
-  "one_line": "A section of westbound Interstate 84 was closed between Baker City and La Grande.",
-  "recent": [],
-  "score": 5,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Section of westbound I-84 closed between Baker City and La Grande",
-  "topic": "I-84 highway section closed",
   "us": true
  },
  "i90-tanker-crash-multiple-vehicles": {
@@ -26460,6 +26339,42 @@
   "title": "Mobile measles vaccination clinic to make stop in Halifax County",
   "topic": "Mobile measles vaccination clinic",
   "us": true
+ },
+ "moby-prince-agip-abruzzo-collision-investigation": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-21T22:38:22+00:00",
+  "headlines": [
+   "The Agip Abruzzo officer: \"They put the automatic rudder on and left. Everyone on the Moby Prince was asleep.\" Collision with Pittalis"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-21T22:38:22+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQWkNjaDlDdTIwb0VYejktT2VzT0dmVDVsXzZtOGFOSFNhalRtT3lYNG5LOG5GdjRDNTcxR1lwWEZVemVKX3hPd2V5c0EwREVOcDlWM3JTNmRjTVRvSWpYaFJwc1EtMXZTOUcxby1teXFaMmlVak9UcEtPbjJLRDRzM0dScGR0dFNBWWNJclRCSDd3SWFCNnVIdXJ4M1lveDF6SE1WYzladGlFMlA0dHVORlZ5b0VEWUR6aWRwdU16R2VrX3hGblZGYXJqLXZoYnQ5bUFBNnBqeWh6QVA4WWp0alZKTmhKT2hhbmpCdHhkUlQtcFdpWjZkNEpvRVVzNU9fWUNrZWw0T0l0ZjZxcnhva9IBmAJBVV95cUxPcDlBODYzUjNwZnJPSnF5TWN0OXVfX3RSRVViRno5Vk4xeER1U1E0NTlUTGhXYkhMY1hQWW9LVHMxUm1lNm1zZEJ3ZmM3b2xMRHFrY3QxQnZKMkRFa0JfN2pleTMzLXRlN2dWdDUxMWtvaTFDeEZhWHhnYlQzZnB1RjduOThYQmNKc2dCVE8yRkhYZG00WHZtcDNrb25taFo5QmQ1c09UeDlkZkxHX05LZlJJc19yOGhkT1pCSFFyVndnMTFOMlpqQjk2MThXMVY0a0c2Y2RKZ3pqa25pWGZJMlhNUmU3X2dYUWFqMDczRERXdnRwdkc0MUMxS0REOElVaTIzVTVOX0VmVlRMTDB3ZGxSeWVlcHlv?oc=5",
+   "published": "2026-12-21T18:06:33+00:00",
+   "title": "The Agip Abruzzo officer: \"They put the automatic rudder on and left. Everyone on the Moby Prince was asleep.\" Collision with Pittalis"
+  },
+  "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQWkNjaDlDdTIwb0VYejktT2VzT0dmVDVsXzZtOGFOSFNhalRtT3lYNG5LOG5GdjRDNTcxR1lwWEZVemVKX3hPd2V5c0EwREVOcDlWM3JTNmRjTVRvSWpYaFJwc1EtMXZTOUcxby1teXFaMmlVak9UcEtPbjJLRDRzM0dScGR0dFNBWWNJclRCSDd3SWFCNnVIdXJ4M1lveDF6SE1WYzladGlFMlA0dHVORlZ5b0VEWUR6aWRwdU16R2VrX3hGblZGYXJqLXZoYnQ5bUFBNnBqeWh6QVA4WWp0alZKTmhKT2hhbmpCdHhkUlQtcFdpWjZkNEpvRVVzNU9fWUNrZWw0T0l0ZjZxcnhva9IBmAJBVV95cUxPcDlBODYzUjNwZnJPSnF5TWN0OXVfX3RSRVViRno5Vk4xeER1U1E0NTlUTGhXYkhMY1hQWW9LVHMxUm1lNm1zZEJ3ZmM3b2xMRHFrY3QxQnZKMkRFa0JfN2pleTMzLXRlN2dWdDUxMWtvaTFDeEZhWHhnYlQzZnB1RjduOThYQmNKc2dCVE8yRkhYZG00WHZtcDNrb25taFo5QmQ1c09UeDlkZkxHX05LZlJJc19yOGhkT1pCSFFyVndnMTFOMlpqQjk2MThXMVY0a0c2Y2RKZ3pqa25pWGZJMlhNUmU3X2dYUWFqMDczRERXdnRwdkc0MUMxS0REOElVaTIzVTVOX0VmVlRMTDB3ZGxSeWVlcHlv?oc=5",
+  "names": [
+   "Agip Abruzzo",
+   "Moby Prince"
+  ],
+  "one_line": "An officer from the Agip Abruzzo gave testimony regarding the tragic Moby Prince collision.",
+  "recent": [
+   {
+    "published": "2026-12-21T18:06:33+00:00",
+    "source": "L'Unione Sarda",
+    "trade": false
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "L'Unione Sarda"
+  ],
+  "title": "The Agip Abruzzo officer: \"They put the automatic rudder on and left. Everyone on the Moby Prince was asleep.\" Collision with Pittalis",
+  "topic": "Moby Prince collision testimony",
+  "us": false
  },
  "modesto-electric-motorbike-collision": {
   "alerted": null,
@@ -34200,37 +34115,6 @@
   "topic": "Vessel video game codes",
   "us": false
  },
- "romania-cargo-ship-sinking": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "eff": -18,
-  "first_seen": "2026-12-14T22:36:15+00:00",
-  "headlines": [
-   "They sank 20 miles from Romania: PROGRESS IV and ROYAD MAMMADOV"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-14T22:36:15+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVEljeUlaMjliUnBBZFNqQ1ZkQU1FYXU5eFpibDZLOFY5VzNvYTg2T29iZ0o0amNBM2xhSC11WHI5eTRTcmRJU2hGYndhX1RwSVlzMThTZ1ZSTXgtdzRNckVNdW90WGQtMGtFLXppTFhub3N5WkNmUndHMENtLW95UE0wVmNibV9tdFZDNGM1SE1hbDhHcDloaS01M3BGbzRrMmc?oc=5",
-   "published": "2026-12-13T22:38:31+00:00",
-   "title": "They sank 20 miles from Romania: PROGRESS IV and ROYAD MAMMADOV"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVEljeUlaMjliUnBBZFNqQ1ZkQU1FYXU5eFpibDZLOFY5VzNvYTg2T29iZ0o0amNBM2xhSC11WHI5eTRTcmRJU2hGYndhX1RwSVlzMThTZ1ZSTXgtdzRNckVNdW90WGQtMGtFLXppTFhub3N5WkNmUndHMENtLW95UE0wVmNibV9tdFZDNGM1SE1hbDhHcDloaS01M3BGbzRrMmc?oc=5",
-  "names": [
-   "Progress IV",
-   "Royad Mammadov"
-  ],
-  "one_line": "Two vessels, Progress IV and Royad Mammadov, sank 20 miles off the coast of Romania.",
-  "recent": [],
-  "score": 40,
-  "sources": [
-   "GreenPost.ua"
-  ],
-  "title": "They sank 20 miles from Romania: PROGRESS IV and ROYAD MAMMADOV",
-  "topic": "Cargo ships sink near Romania",
-  "us": false
- },
  "rotor-act-congress-passage": {
   "alerted": null,
   "big_sent": false,
@@ -35368,49 +35252,6 @@
   ],
   "title": "Search underway for au pair from Brazil reported missing in Santa Monica",
   "topic": "Missing au pair Santa Monica",
-  "us": true
- },
- "sapphire-princess-tokyo-debut": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -33,
-  "first_seen": "2026-12-14T20:30:30+00:00",
-  "headlines": [
-   "Tokyo Welcomes Sapphire Princess for the First Time as Princess Cruises Deepens Its Commitment to Japan",
-   "First Tokyo Call Marks Japan Homecoming for Sapphire Princess"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-14T22:36:15+00:00",
-  "latest": {
-   "link": "https://cruiseindustrynews.com/cruise-news/2026/12/first-tokyo-call-marks-japan-homecoming-for-sapphire-princess/",
-   "published": "2026-12-14T22:03:49+00:00",
-   "title": "First Tokyo Call Marks Japan Homecoming for Sapphire Princess"
-  },
-  "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQWWwydG03UFR1MGREUGVsaTByUVBrWWFvMElXUFZla1YtRU96WTBic3VXd2RyaE9tYlpweUQybko4bGNVT1pEOVMwLVBia2R6NGVFMWl0dVYwd2hOZ1JycFNsbE1OYkY1Z2FqR0RCMG9vZkVVVnY4YnR4REI5aXNTcFdaN2tjcW8waGcwQVlYUGE1Qy1RNDF3bGNsVEJxUlZiR3R5RlI5MTVCZkQzYzVyTzNBSGFSS2g5QXV4N29od1pHTEJpa05Ya1MxZFlqaEh1VmppT0EyMkRXa1RNREUwelBFbE4yZ3NRZkE5QkM1YmE?oc=5",
-  "names": [
-   "Sapphire Princess"
-  ],
-  "one_line": "Tokyo welcomes the Sapphire Princess for the first time as Princess Cruises expands in Japan.",
-  "recent": [
-   {
-    "published": "2026-12-14T20:07:00+00:00",
-    "source": "PR Newswire",
-    "trade": false
-   },
-   {
-    "published": "2026-12-14T22:03:49+00:00",
-    "source": "Cruise Industry News",
-    "trade": true
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "PR Newswire",
-   "Cruise Industry News"
-  ],
-  "title": "Tokyo Welcomes Sapphire Princess for the First Time as Princess Cruises Deepens Its Commitment to Japan",
-  "topic": "Sapphire Princess Tokyo debut",
   "us": true
  },
  "sarvatra-offshore-patrol-vessel-keel": {
@@ -42968,42 +42809,6 @@
    }
   ]
  },
- "uss-zumwalt-eastern-pacific": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -23,
-  "first_seen": "2026-12-14T22:36:15+00:00",
-  "headlines": [
-   "USS Zumwalt Now in the Eastern Pacific After Panama Canal Transit"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-14T22:36:15+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZ1Y0c2xtVE1EV0t4bV9CRXgyREowd3I3WXBuT21sTmI5SHMtYkE5Q0NEVWxpWVV4VjlWT0xNb2N2U2JXMUdWZkJBQ0p1Q2dNSVFfTnkxUHAtc1JhOFdnN2lkV0JqWjVzdlREYXhjWDNDZUlqcWRadVhuTjltVktmS0h6MjBZV09SWVF5cTlsbWdqajhtN1ZNcVNRa25RSW8?oc=5",
-   "published": "2026-12-14T21:56:00+00:00",
-   "title": "USS Zumwalt Now in the Eastern Pacific After Panama Canal Transit"
-  },
-  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZ1Y0c2xtVE1EV0t4bV9CRXgyREowd3I3WXBuT21sTmI5SHMtYkE5Q0NEVWxpWVV4VjlWT0xNb2N2U2JXMUdWZkJBQ0p1Q2dNSVFfTnkxUHAtc1JhOFdnN2lkV0JqWjVzdlREYXhjWDNDZUlqcWRadVhuTjltVktmS0h6MjBZV09SWVF5cTlsbWdqajhtN1ZNcVNRa25RSW8?oc=5",
-  "names": [
-   "USS Zumwalt"
-  ],
-  "one_line": "The USS Zumwalt is now in the Eastern Pacific following a transit through the Panama Canal.",
-  "recent": [
-   {
-    "published": "2026-12-14T21:56:00+00:00",
-    "source": "USNI News",
-    "trade": false
-   }
-  ],
-  "score": 35,
-  "sources": [
-   "USNI News"
-  ],
-  "title": "USS Zumwalt Now in the Eastern Pacific After Panama Canal Transit",
-  "topic": "USS Zumwalt Eastern Pacific transit",
-  "us": true
- },
  "uss-zumwalt-eastern-pacific-panama-canal": {
   "alerted": null,
   "big_sent": false,
@@ -44347,6 +44152,41 @@
   "title": "Highway 109 reopens in Wilson County after crash",
   "topic": "Highway 109 crash in Wilson County",
   "us": true
+ },
+ "wilson-sons-ws-canopus-tugboat-delivery": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-21T22:38:22+00:00",
+  "headlines": [
+   "Wilson Sons Delivers WS Canopus Tugboat"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-21T22:38:22+00:00",
+  "latest": {
+   "link": "https://www.marinelink.com/news/wilson-sons-delivers-ws-canopus-tugboat-545256",
+   "published": "2026-12-21T21:31:30+00:00",
+   "title": "Wilson Sons Delivers WS Canopus Tugboat"
+  },
+  "link": "https://www.marinelink.com/news/wilson-sons-delivers-ws-canopus-tugboat-545256",
+  "names": [
+   "WS Canopus"
+  ],
+  "one_line": "Wilson Sons delivered and christened the new tugboat WS Canopus at its shipyard in Guarujá, Brazil.",
+  "recent": [
+   {
+    "published": "2026-12-21T21:31:30+00:00",
+    "source": "MarineLink",
+    "trade": true
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "MarineLink"
+  ],
+  "title": "Wilson Sons Delivers WS Canopus Tugboat",
+  "topic": "Wilson Sons tugboat delivery",
+  "us": false
  },
  "wimbledon-school-crash-trial": {
   "alerted": null,
