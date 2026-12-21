@@ -1,5 +1,5 @@
 {
- "ai_calls": 383,
+ "ai_calls": 384,
  "alerts": [],
  "blocked": [
   {
@@ -2134,6 +2134,13 @@
    "story": "thailand-islands-search-operation",
    "title": "More Than 250 Souls Cast Adrift on Thailand's Islands",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "columbia-county-townhouse-fire",
+   "title": "Columbia County crews battle townhouse fire",
+   "us": true
   }
  ],
  "morning_sent": true,
