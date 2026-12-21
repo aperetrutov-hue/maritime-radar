@@ -10136,13 +10136,15 @@
   "breaking": true,
   "brk_at": "2026-12-21T02:03:00+00:00",
   "brk_score": 68,
+  "checked_old": "2026-03-25T07:00:00+00:00",
   "eff": 68,
   "first_seen": "2026-12-21T02:03:00+00:00",
   "headlines": [
-   "‘Difficult decision’: Police suspend search for woman missing from cruise ship"
+   "‘Difficult decision’: Police suspend search for woman missing from cruise ship",
+   "Search called off for woman missing at sea"
   ],
   "hot": null,
-  "last_seen": "2026-12-21T02:03:00+00:00",
+  "last_seen": "2026-12-21T07:19:54+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWUFYZkRLOFZRbFA4NUFVOEdqR2I4dTRXZ0hza0JTcHlpUmppMXhub1hwTUJOSjBzdnlYcjBVMFR2OFRNOUhBQVZzSHFQWEVRWGRSY05ZVzBKRWd0UHRaa1UwT0ItYzNRZ09VTjZBQW80ZUZFeENPXzlOaE1yVWFncUc0MHQ4MnJTbU1PUFlzaHVsb3E2WjJpbmpNRW9PbzRVZS1uWm1HNEpKbk5NQ05Z?oc=5",
    "published": "2026-12-21T01:48:15+00:00",
@@ -10156,12 +10158,19 @@
     "published": "2026-12-21T01:48:15+00:00",
     "source": "Stuff",
     "trade": false
+   },
+   {
+    "published": "2026-12-20T21:35:35+00:00",
+    "source": "RNZ",
+    "trade": false
    }
   ],
   "score": 68,
   "sources": [
-   "Stuff"
+   "Stuff",
+   "RNZ"
   ],
+  "started": "2026-03-25T07:00:00+00:00",
   "title": "‘Difficult decision’: Police suspend search for woman missing from cruise ship",
   "topic": "Cruise passenger search suspended",
   "us": false
@@ -35970,15 +35979,15 @@
   "eff": 60,
   "first_seen": "2026-12-16T23:20:35+00:00",
   "headlines": [
-   "Djibouti says 19 rescued, 7 missing after oil tanker catches fire",
    "Djibouti tanker fire: 19 sailors rescued and seven missing after Lilac sinks",
    "Two Indian Sailors Missing After MT LILAC Sinks Off Djibouti",
    "Seven missing after oil tanker fire off African coast",
    "Two Indians missing after oil vessel sinks off Djibouti",
-   "Djibouti reports on rescue of sailors from ablaze Lilac"
+   "Djibouti reports on rescue of sailors from ablaze Lilac",
+   "Good Samaritans Rescue 23 From Burning Product Tanker in Bay of Bengal"
   ],
   "hot": "saudi-linked-tanker-sinks-djibouti",
-  "last_seen": "2026-12-21T07:10:09+00:00",
+  "last_seen": "2026-12-21T07:19:54+00:00",
   "latest": {
    "link": "https://insurancemarinenews.com/insurance-marine-news/djibouti-reports-on-rescue-of-sailors-from-ablaze-lilac/",
    "published": "2026-12-21T06:59:44+00:00",
@@ -35993,6 +36002,11 @@
    {
     "published": "2026-12-21T06:59:44+00:00",
     "source": "Insurance Marine News",
+    "trade": true
+   },
+   {
+    "published": "2026-12-21T02:52:00+00:00",
+    "source": "The Maritime Executive",
     "trade": true
    }
   ],
@@ -36012,7 +36026,8 @@
    "Dainik Jagran MP CG",
    "Big News Network.com",
    "The Hans India",
-   "Insurance Marine News"
+   "Insurance Marine News",
+   "The Maritime Executive"
   ],
   "title": "Two Indian Sailors Missing After MT LILAC Sinks Off Djibouti",
   "topic": "Tanker sinks off Djibouti",
@@ -40134,30 +40149,32 @@
   "eff": 30,
   "first_seen": "2026-12-20T19:03:42+00:00",
   "headlines": [
-   "TAIC: Oversight Failures and Vessel Limitations Behind NZ Barge Grounding"
+   "TAIC: Oversight Failures and Vessel Limitations Behind NZ Barge Grounding",
+   "New Zealand accident investigators call for stronger coastal shipping oversight after barge grounding"
   ],
   "hot": null,
-  "last_seen": "2026-12-20T19:03:42+00:00",
+  "last_seen": "2026-12-21T07:19:54+00:00",
   "latest": {
-   "link": "https://maritime-executive.com/article/taic-oversight-failures-and-vessel-limitations-behind-nz-barge-grounding",
-   "published": "2026-12-20T18:35:00+00:00",
-   "title": "TAIC: Oversight Failures and Vessel Limitations Behind NZ Barge Grounding"
+   "link": "https://www.bairdmaritime.com/security/incidents/accidents/manahau-grounding-coastal-shipping-oversight",
+   "published": "2026-12-21T06:46:07+00:00",
+   "title": "New Zealand accident investigators call for stronger coastal shipping oversight after barge grounding"
   },
-  "link": "https://maritime-executive.com/article/taic-oversight-failures-and-vessel-limitations-behind-nz-barge-grounding",
+  "link": "https://www.bairdmaritime.com/security/incidents/accidents/manahau-grounding-coastal-shipping-oversight",
   "names": [],
-  "one_line": "A safety report on a New Zealand barge grounding reveals oversight failures and foreign vessel limitations.",
+  "one_line": "New Zealand accident investigators have called for stronger coastal shipping oversight following a barge grounding.",
   "recent": [
    {
-    "published": "2026-12-20T18:35:00+00:00",
-    "source": "The Maritime Executive",
+    "published": "2026-12-21T06:46:07+00:00",
+    "source": "Baird Maritime",
     "trade": true
    }
   ],
-  "score": 30,
+  "score": 35,
   "sources": [
-   "The Maritime Executive"
+   "The Maritime Executive",
+   "Baird Maritime"
   ],
-  "title": "TAIC: Oversight Failures and Vessel Limitations Behind NZ Barge Grounding",
+  "title": "New Zealand accident investigators call for stronger coastal shipping oversight after barge grounding",
   "topic": "New Zealand barge grounding report",
   "us": false
  },

@@ -1,5 +1,5 @@
 {
- "ai_calls": 74,
+ "ai_calls": 77,
  "alerts": [],
  "blocked": [
   {
@@ -604,6 +604,27 @@
    "score": 75,
    "story": "saudi-linked-tanker-sinks-djibouti",
    "title": "Djibouti reports on rescue of sailors from ablaze Lilac",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "cruise-passenger-missing-search-suspended",
+   "title": "Search called off for woman missing at sea",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "saudi-linked-tanker-sinks-djibouti",
+   "title": "Good Samaritans Rescue 23 From Burning Product Tanker in Bay of Bengal",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "taic-nz-barge-grounding-report",
+   "title": "New Zealand accident investigators call for stronger coastal shipping oversight after barge grounding",
    "us": false
   }
  ],
