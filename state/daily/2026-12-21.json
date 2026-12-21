@@ -1,5 +1,5 @@
 {
- "ai_calls": 28,
+ "ai_calls": 29,
  "alerts": [],
  "blocked": [
   {
@@ -154,6 +154,20 @@
    "score": 15,
    "story": "russian-crab-group-newest-vessel",
    "title": "Russian Crab Group's newest vessel hits the water",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "wreaths-across-america-houston",
+   "title": "Wreaths across American Houston ceremony",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 68,
+   "story": "cruise-passenger-missing-search-suspended",
+   "title": "‘Difficult decision’: Police suspend search for woman missing from cruise ship",
    "us": false
   }
  ],

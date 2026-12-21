@@ -9999,6 +9999,41 @@
   "topic": "Cruise operator wastewater fine",
   "us": true
  },
+ "cruise-passenger-missing-search-suspended": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-21T02:03:00+00:00",
+  "brk_score": 68,
+  "first_seen": "2026-12-21T02:03:00+00:00",
+  "headlines": [
+   "‘Difficult decision’: Police suspend search for woman missing from cruise ship"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-21T02:03:00+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWUFYZkRLOFZRbFA4NUFVOEdqR2I4dTRXZ0hza0JTcHlpUmppMXhub1hwTUJOSjBzdnlYcjBVMFR2OFRNOUhBQVZzSHFQWEVRWGRSY05ZVzBKRWd0UHRaa1UwT0ItYzNRZ09VTjZBQW80ZUZFeENPXzlOaE1yVWFncUc0MHQ4MnJTbU1PUFlzaHVsb3E2WjJpbmpNRW9PbzRVZS1uWm1HNEpKbk5NQ05Z?oc=5",
+   "published": "2026-12-21T01:48:15+00:00",
+   "title": "‘Difficult decision’: Police suspend search for woman missing from cruise ship"
+  },
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWUFYZkRLOFZRbFA4NUFVOEdqR2I4dTRXZ0hza0JTcHlpUmppMXhub1hwTUJOSjBzdnlYcjBVMFR2OFRNOUhBQVZzSHFQWEVRWGRSY05ZVzBKRWd0UHRaa1UwT0ItYzNRZ09VTjZBQW80ZUZFeENPXzlOaE1yVWFncUc0MHQ4MnJTbU1PUFlzaHVsb3E2WjJpbmpNRW9PbzRVZS1uWm1HNEpKbk5NQ05Z?oc=5",
+  "names": [],
+  "one_line": "Police suspend the search for a woman reported missing from a cruise ship.",
+  "recent": [
+   {
+    "published": "2026-12-21T01:48:15+00:00",
+    "source": "Stuff",
+    "trade": false
+   }
+  ],
+  "score": 68,
+  "sources": [
+   "Stuff"
+  ],
+  "title": "‘Difficult decision’: Police suspend search for woman missing from cruise ship",
+  "topic": "Cruise passenger search suspended",
+  "us": false
+ },
  "cruise-rough-seas-la-hawaii": {
   "alerted": null,
   "big_sent": false,
@@ -45302,6 +45337,39 @@
   ],
   "title": "At 116, Georgia-born Naomi Whitehead becomes the world’s oldest living person; born before the Titanic sa",
   "topic": "Death of oldest person",
+  "us": true
+ },
+ "wreaths-across-america-houston": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-21T02:03:00+00:00",
+  "headlines": [
+   "Wreaths across American Houston ceremony"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-21T02:03:00+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObWMwQnBBckU1UGtvVU81WnBxTW1qQ0hUZkVHNld2S3B6YmlMb29qWnJOYXNfQ3I2VGdaNmVXbm55T3drUWJVQTI3US01eTRtYktMcmw5cmJYYklMWDZvaFFReVFTUjUxZl9TbmRzdE5INHlhMnlYRzhnZTh4c2JiOGZLM19sRWNmS0JDSWllYzdSMENGQU5J?oc=5",
+   "published": "2026-12-20T18:05:06+00:00",
+   "title": "Wreaths across American Houston ceremony"
+  },
+  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObWMwQnBBckU1UGtvVU81WnBxTW1qQ0hUZkVHNld2S3B6YmlMb29qWnJOYXNfQ3I2VGdaNmVXbm55T3drUWJVQTI3US01eTRtYktMcmw5cmJYYklMWDZvaFFReVFTUjUxZl9TbmRzdE5INHlhMnlYRzhnZTh4c2JiOGZLM19sRWNmS0JDSWllYzdSMENGQU5J?oc=5",
+  "names": [],
+  "one_line": "Wreaths Across America holds a memorial ceremony in Houston.",
+  "recent": [
+   {
+    "published": "2026-12-20T18:05:06+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Wreaths across American Houston ceremony",
+  "topic": "Wreaths Across America Houston",
   "us": true
  },
  "wrightsville-beach-christmas-flotilla-boat-recovery": {
