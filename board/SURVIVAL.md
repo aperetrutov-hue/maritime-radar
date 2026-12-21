@@ -1,14 +1,14 @@
-# News board — Mon 21 Dec 17:48 Vilnius
+# News board — Mon 21 Dec 18:06 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## SURVIVAL
-- **84** 🇺🇸 🎥 **Prison inmates rescue family from fire** — Prison inmates rushed through heavy smoke to rescue a family from a fast-moving fire.
-  - Angle: Prison inmates run through heavy smoke to rescue family from dangerous house fire · Show: heavy smoke and rescue footage
-  - 0 outlets · first report 40 h ago · YT best: CBS News 220K in 27.9h · [news](https://youtu.be/wmCIvKZN-Ck)
+- **84** 🇺🇸 🎥 **Inmates rescue family from fire** — Prison inmates ran through heavy smoke to rescue a family from a fire.
+  - Angle: Prison inmates run through heavy smoke to rescue family from fire · Show: smoke and rescue
+  - 0 outlets · first report 41 h ago · YT best: CBS News 220K in 27.9h · [news](https://youtu.be/wmCIvKZN-Ck)
 - **84** 🇺🇸 🎥 **Prison inmates rescue family fire** — Prison inmates ran through heavy smoke to rescue a family from a dangerous house fire where 'you couldn't even see.'
   - Angle: Prison Inmates Run Through Heavy Smoke to Rescue Family From Fire · Show: heavy smoke and rescue scene
-  - 0 outlets · first report 40 h ago · YT best: CBS News 212K in 25.9h · [news](https://youtu.be/wmCIvKZN-Ck)
+  - 0 outlets · first report 41 h ago · YT best: CBS News 212K in 25.9h · [news](https://youtu.be/wmCIvKZN-Ck)
 - **78** 🇺🇸 🎥 **NYPD bodycam Harlem River rescue 6-year-old** — Bodycam video captured an NYPD officer jumping into the frigid Harlem River in New York City to rescue a 6-year-old girl.
   - Angle: Bodycam Shows NYPD Officer Jump Into Freezing Harlem River to Rescue 6-Year-Old Girl · Show: bodycam river rescue footage
   - 4 outlets · first report 22 h ago · [news](https://news.google.com/rss/articles/CBMilAFBVV95cUxQZm0zNTV4SXdWcUNYb3FaOXpaVDhnZ0tLZVVNM3NQMWFfSE1WM2lNMDhYYVQwSXhBX2x4ZUR2UFVCTmdQbWt1UVlQaE9sQWxsV1I1NWZPclJWMEp4NDVjUU41NXFfMWNwbldyc05vdy1od1UxM0xxY3pFcEF6NmlHaWJfRkpQaGN5VWtzbkhZUjZVZVFS0gGaAUFVX3lxTE5rZ2hFb2pxVGw4VmtpTVlCeW9oQXhGc29Lc1RCYXBJSlV6NU9UaGlna0pVdE96Zkx2YWpZdTdaanlza29pSnZ4U0stU29zWXFVbklhLXpLU0ZQbEdKSEtudFJPWGZaclZEZlRicXhzdUJmRW1aMG83SzBBQk5FQ0dQVUdLcjh2bW9McmN6VUFOVWhEWXBlbExGM0E?oc=5)

@@ -5302,5 +5302,100 @@
    "triggering"
   ],
   "what": "Snow and ice shut down Sea-Tac Airport runways, triggering FAA ground stops and stranding thousands of holiday travelers."
+ },
+ {
+  "alts": [],
+  "at": "2026-12-21T16:06:26+00:00",
+  "id": [
+   "seattle",
+   "seattletacoma"
+  ],
+  "key": "seattle-airport-snow-ground-stop",
+  "kind": "report",
+  "niche": "FLIGHT",
+  "src": "followup",
+  "tid": [
+   "seattle"
+  ],
+  "tk": [
+   "500",
+   "airport",
+   "cancellation",
+   "extended",
+   "ground",
+   "heavy",
+   "international",
+   "snow",
+   "stop",
+   "tacoma",
+   "trapped",
+   "traveler",
+   "triggered"
+  ],
+  "what": "The FAA extended the ground stop at Seattle-Tacoma International Airport as heavy snow and ice triggered over 500 flight cancellations and trapped travelers."
+ },
+ {
+  "alts": [],
+  "at": "2026-12-21T16:06:26+00:00",
+  "id": [
+   "christmas",
+   "northwest",
+   "oregon",
+   "pacific",
+   "washington"
+  ],
+  "key": "pacific-northwest-winter-storm-power-outages",
+  "kind": "report",
+  "niche": "ENG",
+  "src": "followup",
+  "tid": [
+   "northwest",
+   "pacific"
+  ],
+  "tk": [
+   "across",
+   "customer",
+   "disrupted",
+   "hundred",
+   "knocked",
+   "power",
+   "severe",
+   "severely",
+   "storm",
+   "thousand",
+   "travel",
+   "winter"
+  ],
+  "what": "A severe winter storm across the Pacific Northwest knocked out power for hundreds of thousands of customers and severely disrupted Christmas travel."
+ },
+ {
+  "alts": [],
+  "at": "2026-12-21T16:06:26+00:00",
+  "id": [
+   "delhi",
+   "dtc"
+  ],
+  "key": "delhi-dtc-bus-crash",
+  "kind": "arrest",
+  "niche": "ROAD",
+  "src": "followup",
+  "tid": [
+   "delhi",
+   "dtc"
+  ],
+  "tk": [
+   "arrested",
+   "death",
+   "driver",
+   "electric",
+   "pedestrian",
+   "plowed",
+   "rose",
+   "south",
+   "speeding",
+   "toll",
+   "vehicle"
+  ],
+  "what": "The death toll rose to 8 and the bus driver was arrested after a speeding DTC electric bus plowed into vehicles and pedestrians in South Delhi."
  }
 ]
