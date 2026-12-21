@@ -2362,6 +2362,35 @@
     "shut",
     "state",
     "virginia"
+   ],
+   [
+    "64",
+    "boulder",
+    "closing",
+    "crashing",
+    "debri",
+    "indefinitely",
+    "interstate",
+    "massive",
+    "onto",
+    "rockslide",
+    "sent",
+    "smashing",
+    "vehicle"
+   ],
+   [
+    "64",
+    "boulder",
+    "crashing",
+    "injuring",
+    "massive",
+    "mountain",
+    "onto",
+    "overturning",
+    "rockslide",
+    "sent",
+    "vehicle",
+    "virginia"
    ]
   ],
   "at": "2026-12-16T19:46:51+00:00",
@@ -2371,7 +2400,8 @@
    "gov",
    "i64",
    "spanberger",
-   "virginia"
+   "virginia",
+   "virginias"
   ],
   "key": "virginia-rockslide-i64",
   "kind": "event",
@@ -4230,6 +4260,19 @@
     "opened",
     "sinkhole",
     "water"
+   ],
+   [
+    "136",
+    "burst",
+    "creating",
+    "main",
+    "massive",
+    "resident",
+    "restored",
+    "service",
+    "sinkhole",
+    "water",
+    "year"
    ]
   ],
   "at": "2026-12-19T12:54:08+00:00",
@@ -4812,5 +4855,30 @@
    "year"
   ],
   "what": "A 14-year-old Calgary boy was killed in an avalanche while snowmobiling with his father near Golden, B.C."
+ },
+ {
+  "alts": [],
+  "at": "2026-12-21T03:35:43+00:00",
+  "id": [
+   "spacex",
+   "starship"
+  ],
+  "key": "spacex-starship-flight-16-launch",
+  "kind": "update",
+  "niche": "SPACE",
+  "src": "update",
+  "tid": [
+   "spacex",
+   "starship"
+  ],
+  "tk": [
+   "16",
+   "attempt",
+   "attempted",
+   "booster",
+   "catch",
+   "scrubbing"
+  ],
+  "what": "SpaceX attempted Starship Flight 16 with a booster catch attempt before scrubbing."
  }
 ]

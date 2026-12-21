@@ -19669,6 +19669,39 @@
   "topic": "India pollution control vessel induction",
   "us": false
  },
+ "indian-navy-commissions-new-vessels": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-21T03:35:43+00:00",
+  "headlines": [
+   "Indian Navy commissions anti-submarine craft, diving support vessel on same day"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-21T03:35:43+00:00",
+  "latest": {
+   "link": "https://www.bairdmaritime.com/security/naval/indian-navy-amini-dsc-a22",
+   "published": "2026-12-21T03:28:25+00:00",
+   "title": "Indian Navy commissions anti-submarine craft, diving support vessel on same day"
+  },
+  "link": "https://www.bairdmaritime.com/security/naval/indian-navy-amini-dsc-a22",
+  "names": [],
+  "one_line": "The Indian Navy commissions a new anti-submarine craft and a diving support vessel.",
+  "recent": [
+   {
+    "published": "2026-12-21T03:28:25+00:00",
+    "source": "Baird Maritime",
+    "trade": true
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "Baird Maritime"
+  ],
+  "title": "Indian Navy commissions anti-submarine craft, diving support vessel on same day",
+  "topic": "Indian Navy commissions new vessels",
+  "us": false
+ },
  "indian-navy-inducts-amini-diving-support": {
   "alerted": null,
   "big_sent": false,
@@ -21172,42 +21205,6 @@
   "topic": "Local obituary notice",
   "us": true
  },
- "journey-drummer-sudden-death": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-14T03:14:52+00:00",
-  "brk_score": 10,
-  "eff": -46,
-  "first_seen": "2026-12-14T03:14:52+00:00",
-  "headlines": [
-   "Journey drummer dies suddenly just weeks after leaving band"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-14T03:14:52+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTTlLdk1sRHRfNWpRaldLTkREVTV0UUV1THVZd1hTTkJJQ25Kby1XVy1ZR3c4V2ptRE1Ec3VuVWlmOC1JZHpWdmxYaFd0QTBJaFJWOEk2bmVabWE3WVJWc1Z2TDY1dWhtWDNmYlBVaVJzOGwtMkdUWFBBTXpDVGM3SVJaXzA5QkNPTVdhR1pneFV3TVFUMDVBQ1BMZmdCRjVuZEtaZGpNdjMtQi1CT1NPVGhSbUJQZw?oc=5",
-   "published": "2026-12-13T21:46:20+00:00",
-   "title": "Journey drummer dies suddenly just weeks after leaving band"
-  },
-  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTTlLdk1sRHRfNWpRaldLTkREVTV0UUV1THVZd1hTTkJJQ25Kby1XVy1ZR3c4V2ptRE1Ec3VuVWlmOC1JZHpWdmxYaFd0QTBJaFJWOEk2bmVabWE3WVJWc1Z2TDY1dWhtWDNmYlBVaVJzOGwtMkdUWFBBTXpDVGM3SVJaXzA5QkNPTVdhR1pneFV3TVFUMDVBQ1BMZmdCRjVuZEtaZGpNdjMtQi1CT1NPVGhSbUJQZw?oc=5",
-  "names": [],
-  "one_line": "A former drummer for the band Journey has died suddenly.",
-  "recent": [
-   {
-    "published": "2026-12-13T21:46:20+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Journey drummer dies suddenly just weeks after leaving band",
-  "topic": "Journey drummer sudden death",
-  "us": true
- },
  "jurupa-freeway-motorcycle-collision": {
   "alerted": null,
   "big_sent": false,
@@ -22441,40 +22438,6 @@
   "title": "Person who died in multiple-vehicle crash on Lady's Island identified as Beaufort man",
   "topic": "Lady's Island multi-vehicle crash",
   "us": true
- },
- "lagos-gas-tanker-fire": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -46,
-  "first_seen": "2026-12-14T03:24:36+00:00",
-  "headlines": [
-   "Blackout Hits Lagos Following Gas Tanker Fire Accident"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-14T03:24:36+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVGh4UF9MQjVIVnJra2tLU2xzdDh2SzhBRklRYjlJUFA1TndpWlBKbDdBbnRHeW5FZndnUGlKUzVxTzZSUF9FRnJ5Q2NKSjNUT2ZWT0E0VThiWVRlVV9nRXZiVnlFbk5BOHR6Skx1YlBDaWtna3MtbWR5Q1R4bk9ybFNNbEdoQQ?oc=5",
-   "published": "2026-12-13T19:48:56+00:00",
-   "title": "Blackout Hits Lagos Following Gas Tanker Fire Accident"
-  },
-  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVGh4UF9MQjVIVnJra2tLU2xzdDh2SzhBRklRYjlJUFA1TndpWlBKbDdBbnRHeW5FZndnUGlKUzVxTzZSUF9FRnJ5Q2NKSjNUT2ZWT0E0VThiWVRlVV9nRXZiVnlFbk5BOHR6Skx1YlBDaWtna3MtbWR5Q1R4bk9ybFNNbEdoQQ?oc=5",
-  "names": [],
-  "one_line": "A gas tanker fire accident in Lagos causes a blackout.",
-  "recent": [
-   {
-    "published": "2026-12-13T19:48:56+00:00",
-    "source": "Hetty's Media",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "Hetty's Media"
-  ],
-  "title": "Blackout Hits Lagos Following Gas Tanker Fire Accident",
-  "topic": "Gas tanker fire in Lagos",
-  "us": false
  },
  "laguardia-air-traffic-controllers-fired": {
   "alerted": null,
@@ -31735,40 +31698,6 @@
    }
   ]
  },
- "pdc-highway-dump-truck-collision": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -46,
-  "first_seen": "2026-12-14T03:14:52+00:00",
-  "headlines": [
-   "Driver serious from PDC highway collision with dump truck"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-14T03:14:52+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNLVZIWkkxajVYWVFldllzb1lpWjg5ZnNaTTAwcjNSdHJHc0FRdFd6eHdhX2hqUVh5VGR2STFZZjVaeGtnYlFBLUg5MWI5M1pvS2VMX0NrUi1pUG13OGRlaUxJRGhpZzFxNG5lT2VMckIxYmF2MEJvTk1lYktaTVhReTA1X0hIR3RvdWZjaDhOQ0x3VzRTaXh6UjAzY0Vrdw?oc=5",
-   "published": "2026-12-14T03:12:09+00:00",
-   "title": "Driver serious from PDC highway collision with dump truck"
-  },
-  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNLVZIWkkxajVYWVFldllzb1lpWjg5ZnNaTTAwcjNSdHJHc0FRdFd6eHdhX2hqUVh5VGR2STFZZjVaeGtnYlFBLUg5MWI5M1pvS2VMX0NrUi1pUG13OGRlaUxJRGhpZzFxNG5lT2VMckIxYmF2MEJvTk1lYktaTVhReTA1X0hIR3RvdWZjaDhOQ0x3VzRTaXh6UjAzY0Vrdw?oc=5",
-  "names": [],
-  "one_line": "A driver is in serious condition following a highway collision with a dump truck in Playa del Carmen.",
-  "recent": [
-   {
-    "published": "2026-12-14T03:12:09+00:00",
-    "source": "Riviera Maya News",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "Riviera Maya News"
-  ],
-  "title": "Driver serious from PDC highway collision with dump truck",
-  "topic": "PDC highway dump truck collision",
-  "us": false
- },
  "pecos-texas-train-collision-ntsb": {
   "alerted": null,
   "big_sent": false,
@@ -35572,42 +35501,6 @@
   "started": "2026-07-14T07:00:00+00:00",
   "title": "3 boaters missing after boat capsizes off San Francisco; 1 rescued",
   "topic": "San Francisco boat capsizes",
-  "us": true
- },
- "san-francisco-water-rescue": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-14T03:14:52+00:00",
-  "brk_score": 45,
-  "eff": -11,
-  "first_seen": "2026-12-14T03:14:52+00:00",
-  "headlines": [
-   "Coast Guard rescues man in freezing water near San Francisco"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-14T03:14:52+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTGdLYjJ2WjkzbTZ4NEVfRnlSdW5UZUFGR0lSNjZGQzhCQzVRS3oxTldtS2J3dC1xVmJOYVFLTzQxU3otMFZWbWFYa2lqVXFGVlFKZTYwdndmQWVncEhCWS1NRVdRLS0xdEJfM1FtU0RiMWJhczlnUXRjS0N0em9EM215dm1KeEVkcG5yMTFxZkhxV1BkSE1NUzRVS3hnUXQwUm9YRTZHbzhjMXF3VFNmMzdKMnNoVWlzdFE?oc=5",
-   "published": "2026-12-13T16:32:46+00:00",
-   "title": "Coast Guard rescues man in freezing water near San Francisco"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTGdLYjJ2WjkzbTZ4NEVfRnlSdW5UZUFGR0lSNjZGQzhCQzVRS3oxTldtS2J3dC1xVmJOYVFLTzQxU3otMFZWbWFYa2lqVXFGVlFKZTYwdndmQWVncEhCWS1NRVdRLS0xdEJfM1FtU0RiMWJhczlnUXRjS0N0em9EM215dm1KeEVkcG5yMTFxZkhxV1BkSE1NUzRVS3hnUXQwUm9YRTZHbzhjMXF3VFNmMzdKMnNoVWlzdFE?oc=5",
-  "names": [],
-  "one_line": "The Coast Guard rescued a man from freezing water near San Francisco.",
-  "recent": [
-   {
-    "published": "2026-12-13T16:32:46+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 45,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Coast Guard rescues man in freezing water near San Francisco",
-  "topic": "Coast Guard water rescue",
   "us": true
  },
  "san-joaquin-county-crash": {
@@ -41954,42 +41847,6 @@
   "topic": "Truman Parkway crash",
   "us": true
  },
- "tulum-hotel-fire": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-14T03:05:11+00:00",
-  "brk_score": 10,
-  "eff": -47,
-  "first_seen": "2026-12-14T03:05:11+00:00",
-  "headlines": [
-   "Authorities confirm fire out and six palapas of Tulum hotel devoured"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-14T03:05:11+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOU0tKVUItQ2ZRblFLQldWclpuNDN0RjM4NzZEQ0xyOUlfQ0ZzaUVZWHJiMUVnbVVmRlBaNWJXbmpxYXJlbWs2UEFXd1RnLXJVQl9uY3lnTlhQTHJfZ3JLY3BrWFJvZEtRemhoaVdpV3IwWUNhVnRRLWlIMG5GdGxBSHNXa0hUVjdfZnQtSFJwU0xRaWpZMGR4MDl3c1RMR0R5RUxWeUl5OU1VZ2hK?oc=5",
-   "published": "2026-12-14T02:57:48+00:00",
-   "title": "Authorities confirm fire out and six palapas of Tulum hotel devoured"
-  },
-  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOU0tKVUItQ2ZRblFLQldWclpuNDN0RjM4NzZEQ0xyOUlfQ0ZzaUVZWHJiMUVnbVVmRlBaNWJXbmpxYXJlbWs2UEFXd1RnLXJVQl9uY3lnTlhQTHJfZ3JLY3BrWFJvZEtRemhoaVdpV3IwWUNhVnRRLWlIMG5GdGxBSHNXa0hUVjdfZnQtSFJwU0xRaWpZMGR4MDl3c1RMR0R5RUxWeUl5OU1VZ2hK?oc=5",
-  "names": [],
-  "one_line": "A fire at a Tulum hotel destroyed six palapas before being extinguished by authorities.",
-  "recent": [
-   {
-    "published": "2026-12-14T02:57:48+00:00",
-    "source": "Riviera Maya News",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "Riviera Maya News"
-  ],
-  "title": "Authorities confirm fire out and six palapas of Tulum hotel devoured",
-  "topic": "Tulum hotel fire",
-  "us": false
- },
  "tulum-market-drive-by-shooting": {
   "alerted": null,
   "big_sent": false,
@@ -46057,40 +45914,6 @@
     "views": 72870
    }
   ]
- },
- "zachary-vehicle-theft-suspect": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -46,
-  "first_seen": "2026-12-14T03:14:52+00:00",
-  "headlines": [
-   "Zachary police seek suspect in vehicle theft, debit card fraud"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-14T03:14:52+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQkstdW9hRGRwQk55VGlKM3FQckM4OFZlZGtWOWhSWmh3UVlEc3FEWW5wbVBWc0UxS244SXZEVlVCelZVdjF4T2hRSUg4VUhfTmpMWnBFTDgzbTZMNmFVaHRKdDJuWDEtbkhYMFNBUHMwbm5qaG9LU2lXY3pKTXREeE5fRU1mcTJWWjhCZ2R6T1V1OGxIbXExRWZzenpWRlB5UEtONUwydW00Q0xEeHV3V19hZU5tY19j?oc=5",
-   "published": "2026-12-13T23:50:25+00:00",
-   "title": "Zachary police seek suspect in vehicle theft, debit card fraud"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQkstdW9hRGRwQk55VGlKM3FQckM4OFZlZGtWOWhSWmh3UVlEc3FEWW5wbVBWc0UxS244SXZEVlVCelZVdjF4T2hRSUg4VUhfTmpMWnBFTDgzbTZMNmFVaHRKdDJuWDEtbkhYMFNBUHMwbm5qaG9LU2lXY3pKTXREeE5fRU1mcTJWWjhCZ2R6T1V1OGxIbXExRWZzenpWRlB5UEtONUwydW00Q0xEeHV3V19hZU5tY19j?oc=5",
-  "names": [],
-  "one_line": "Zachary police are searching for a suspect involved in vehicle theft and debit card fraud.",
-  "recent": [
-   {
-    "published": "2026-12-13T23:50:25+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Zachary police seek suspect in vehicle theft, debit card fraud",
-  "topic": "Zachary police vehicle theft",
-  "us": true
  },
  "zenobia-wreck-cyprus-lorries": {
   "alerted": null,
