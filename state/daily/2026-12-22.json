@@ -1,11 +1,16 @@
 {
- "ai_calls": 3,
+ "ai_calls": 7,
  "alerts": [],
  "blocked": [
   {
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Houthi Strike Kills One Worker at Saudi Port of Jazan"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "NATO Allies Deploy Anti-Drone Equipment to Romania Amidst Black Sea Attacks"
   }
  ],
  "items": [
@@ -116,5 +121,8 @@
   }
  ],
  "morning_sent": false,
+ "world_sent": [
+  "sudan-gold-mine-collapse-43-dead"
+ ],
  "yt_searches": 0
 }

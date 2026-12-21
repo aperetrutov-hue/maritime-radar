@@ -2542,21 +2542,6 @@
   "alts": [
    [
     "50000",
-    "feet",
-    "minute",
-    "plunged",
-    "turbulence"
-   ],
-   [
-    "carrying",
-    "entered",
-    "heavy",
-    "plunging",
-    "rain",
-    "shower"
-   ],
-   [
-    "50000",
     "60",
     "descended",
     "exceeding",
@@ -2868,6 +2853,22 @@
     "midair",
     "plunging",
     "rapidly"
+   ],
+   [
+    "50000",
+    "carrying",
+    "feet",
+    "finding",
+    "killing",
+    "minute",
+    "plunged"
+   ],
+   [
+    "apart",
+    "breaking",
+    "ground",
+    "midair",
+    "plummeted"
    ]
   ],
   "at": "2026-12-16T20:44:43+00:00",
@@ -5361,9 +5362,59 @@
   "what": "Snow and ice shut down Sea-Tac Airport runways, triggering FAA ground stops and stranding thousands of holiday travelers."
  },
  {
-  "alts": [],
+  "alts": [
+   [
+    "10",
+    "airport",
+    "alaska",
+    "blamed",
+    "delay",
+    "grounded",
+    "hour",
+    "passenger",
+    "removal",
+    "snow",
+    "trapped"
+   ],
+   [
+    "airport",
+    "endure",
+    "grounded",
+    "hour",
+    "international",
+    "passenger",
+    "stuck",
+    "tacoma",
+    "weather",
+    "winter"
+   ],
+   [
+    "airport",
+    "grounded",
+    "hour",
+    "inside",
+    "passenger",
+    "severe",
+    "storm",
+    "stuck",
+    "winter"
+   ],
+   [
+    "airport",
+    "cancellation",
+    "ground",
+    "hundred",
+    "international",
+    "snow",
+    "stop",
+    "tacoma",
+    "triggered"
+   ]
+  ],
   "at": "2026-12-21T16:06:26+00:00",
   "id": [
+   "airlines",
+   "seatac",
    "seattle",
    "seattletacoma"
   ],
@@ -5480,5 +5531,31 @@
    "winter"
   ],
   "what": "Passengers were trapped on grounded planes at Sea-Tac airport for up to 6 hours during a severe winter storm."
+ },
+ {
+  "alts": [],
+  "at": "2026-12-21T22:28:36+00:00",
+  "id": [
+   "sudan"
+  ],
+  "key": "sudan-gold-mine-collapse-43-dead",
+  "kind": "event",
+  "niche": "ENG",
+  "src": "first",
+  "tid": [
+   "sudan"
+  ],
+  "tk": [
+   "43",
+   "collapse",
+   "eastern",
+   "gold",
+   "injured",
+   "least",
+   "mine",
+   "other",
+   "worker"
+  ],
+  "what": "A gold mine collapse in eastern Sudan killed at least 43 workers and injured 9 others."
  }
 ]
