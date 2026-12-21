@@ -1,5 +1,5 @@
 {
- "ai_calls": 147,
+ "ai_calls": 148,
  "alerts": [],
  "blocked": [
   {
@@ -296,6 +296,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Russia to transport passengers to occupied Crimea by ferry following Ukrainian attack on Crimean Bridge"
+  },
+  {
+   "conf": 100,
+   "reason": "Active US naval blockade and military enforcement actions against commercial shipping involving Iran",
+   "title": "US Forces Divert 174 Commercial Ships And Disable 7 During Blockade Of Iran"
   }
  ],
  "items": [
@@ -1060,6 +1065,69 @@
    "score": 15,
    "story": "swan-alloy-44-la-spezia",
    "title": "Swan Alloy 44 arrives in La Spezia for outfitting",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "titanic-movie-anniversary-parade",
+   "title": "A year of records for Titanic Belfast as tourist attraction surpasses pre-pandemic numbers",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "yt-cruise-ship-incidents-compilation",
+   "title": "Key Cruise Ship Drydocks in December",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "titanic-movie-anniversary-parade",
+   "title": "Permanent Titanic exhibition to open on Liverpool waterfront",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "seattle-bainbridge-ferry-crew-shortage",
+   "title": "Viking Line Resumes Turku Ferries at 8:55 p.m. Christmas Day",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 65,
+   "story": "dali-key-bridge",
+   "title": "Four minutes to disaster: what the Dali bridge disaster reveals about the need for escort tugs",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "china-deep-submersible-tests",
+   "title": "China's upgraded submersible completes 7,000-meter dive tests",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "lake-superior-wreck-discovery-19th-century",
+   "title": "Great Lakes Shipwreck Historical Society discovers wooden schooner sunk in 1880",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 60,
+   "story": "alaska-overturned-boat-rescue",
+   "title": "Three teenagers among five rescued after boat capsizes off Struisbaai",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "ship-masts-educational-guide",
+   "title": "What Is A Ship Mast & How It Works On Sailing Ships & Modern Merchant Vessels",
    "us": false
   }
  ],
