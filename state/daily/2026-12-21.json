@@ -1,5 +1,5 @@
 {
- "ai_calls": 386,
+ "ai_calls": 412,
  "alerts": [],
  "blocked": [
   {
@@ -2147,6 +2147,20 @@
    "score": 45,
    "story": "beirut-port-blast-indictment",
    "title": "Lebanon Arrests Ex-Government and Military in 2020 Port Explosion Probe",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "northlink-christmas-disruption",
+   "title": "Snow causes ferry disruptions, cancellations across multiple Washington State Ferries routes",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 85,
+   "story": "costa-favolosa-passenger-missing-st-kitts",
+   "title": "Missing Cruise Passenger Case Takes New Turn as Police Probe Passport Misuse",
    "us": true
   }
  ],

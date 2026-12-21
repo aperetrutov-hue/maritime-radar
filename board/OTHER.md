@@ -1,4 +1,4 @@
-# News board — Mon 21 Dec 22:21 Vilnius
+# News board — Mon 21 Dec 22:51 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -8,7 +8,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 3 outlets · first report 11 h ago · YT best: Fox News 123K in 8.9h · [news](https://www.bbc.com/news/articles/c933g3k08dd7o)
 - **74** 🎥 **Israel government protests violent** — Thousands protested in Tel Aviv against Israel's new government, with demonstrations turning violent.
   - Angle: Violent Protests Erupt in Tel Aviv Against Israel's New Government · Show: violent street clashes
-  - 0 outlets · first report 24 h ago · YT best: Eyewitness News ABC7NY 181K in 13h · [news](https://youtu.be/MW9b4UJ1ZPI)
+  - 0 outlets · first report 25 h ago · YT best: Eyewitness News ABC7NY 181K in 13h · [news](https://youtu.be/MW9b4UJ1ZPI)
 - **68** 🇺🇸 📹 **Avengers Doomsday ending and infinity vision** — Fans search for meaning behind Avengers: Doomsday's divisive ending and post-credits scene.
   - Angle: Avengers: Doomsday Ending Explained and Infinity Vision Details · Show: movie poster and scene stills
   - 3 outlets · first report 38 h ago · YT best: keramagz 78K in 6.8h · [news](https://www.engadget.com/2351268/disney-infinity-vision-is-the-only-good-thing-to-come-out-of-avengers-doomsday/)

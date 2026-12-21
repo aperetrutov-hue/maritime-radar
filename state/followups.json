@@ -745,11 +745,11 @@
   "first": "2026-12-18T18:12:00+00:00",
   "last_check": "2026-12-21T14:11:04+00:00",
   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOV1EwSXVSSHBLcV9EZDJPV3FRdlRCSEVRVDdMREJfWnp3dzc3Yi1MaUsxeGNWQy05aDk3a2FIVmdzR2I2Zmh3eVRRcFpSLWhhUFVJNkZiTzdjWEFBS2F2VjZUY3hMNjlnaWN2eVdyOERhR3NMTzVZN1hnV3RaSnJuU2ln?oc=5",
-  "next": "Final recovery phase",
-  "next_date": "2026-12-22",
+  "next": "Final rescue phase and worker safety reports",
+  "next_date": "2026-12-24",
   "niche": "ENG",
-  "one_line": "The death toll from the coal mine explosion in Asansol, India, rose to 50.",
-  "topic": "Asansol coal mine explosion death toll 50",
+  "one_line": "Death toll from the Asansol coal mine explosion in West Bengal has risen to 50 as rescue operations continue.",
+  "topic": "Asansol coal mine blast 50 dead",
   "waves": [
    {
     "at": "2026-12-21T14:11:04+00:00",
@@ -9561,6 +9561,18 @@
   "topic": "Thousands without power in Northwest US winter storm",
   "waves": []
  },
+ "northwest-winter-storm-holiday-travel": {
+  "added": "2026-12-21T20:51:02+00:00",
+  "first": "2026-12-21T13:06:00+00:00",
+  "last_check": "2026-12-21T20:51:02+00:00",
+  "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBETzRMLUVSdXJfempMV0JOZVlQYTlZcVlHdGVmS1FGc1FyeVAtUlI2cGFVa1JPYlFWM1ozSVBhZF9mcWp2Z3pLb3pMNWVzNlRMUG4wVDZ6M2pEbms?oc=5",
+  "next": "Storm landfall and power outage updates",
+  "next_date": "2026-12-22",
+  "niche": "WEATHER",
+  "one_line": "Thousands are left without power in the northwest US as a major winter storm threatens Christmas travel across the country.",
+  "topic": "US winter storm holiday travel",
+  "waves": []
+ },
  "norwegian-cruise-ship-rescues-drifting-boat": {
   "added": "2026-12-18T15:03:28+00:00",
   "first": "2026-12-17T16:43:00+00:00",
@@ -10628,8 +10640,8 @@
   "next": "Storm recovery and road clearance",
   "next_date": "2026-12-22",
   "niche": "ENG",
-  "one_line": "Over 28,000 customers are without power after a massive winter storm hit Oregon and Washington.",
-  "topic": "Pacific Northwest winter storm power outages",
+  "one_line": "Over 28,000 customers remain without power after a severe winter storm hits Oregon and Washington.",
+  "topic": "Pacific Northwest winter storm outages",
   "waves": [
    {
     "at": "2026-12-21T16:06:26+00:00",
@@ -11666,7 +11678,8 @@
  "seattle-airport-ground-stop-stranded-passengers": {
   "added": "2026-12-21T17:25:51+00:00",
   "aka": [
-   "seattle-airport-passengers-stuck-planes"
+   "seattle-airport-passengers-stuck-planes",
+   "seattle-airport-snow-storm-cancellations"
   ],
   "first": "2026-12-21T07:51:09+00:00",
   "last_check": "2026-12-21T17:55:04+00:00",
@@ -11765,12 +11778,12 @@
   "added": "2026-12-21T18:53:24+00:00",
   "first": "2026-12-21T04:10:24+00:00",
   "last_check": "2026-12-21T19:22:44+00:00",
-  "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBETzRMLUVSdXJfempMV0JOZVlQYTlZcVlHdGVmS1FGc1FyeVAtUlI2cGFVa1JPYlFWM1ozSVBhZF9mcWp2Z3pLb3pMNWVzNlRMUG4wVDZ6M2pEbms?oc=5",
-  "next": "Storm progression and travel disruptions",
+  "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBSVjV6RXNNMHljUm92bEQzN05MSzNvSGxGYzlqdjJpaHlTM2Qwc0tPeEtRUFNpV294LXJCOVAyU1BNUzduLWVfNG5wdXZCYUVrS3VnS0tUWHpCeHNkZ1dvVk9pWDFEUV9yOVJMbUFrVTFtd25tbTNocw?oc=5",
+  "next": "Power restoration updates",
   "next_date": "2026-12-22",
   "niche": "WEATHER",
-  "one_line": "A massive cross-country winter storm brings snow, airport ground stops, and power outages ahead of the holidays.",
-  "topic": "Winter storm holiday travel disruption",
+  "one_line": "A massive winter storm struck Seattle, leaving thousands of residents without power ahead of Christmas.",
+  "topic": "Seattle massive winter storm power outages",
   "waves": []
  },
  "seattle-metro-snow-storm": {
@@ -13787,6 +13800,16 @@
     "what": "A winter snowstorm cut power to nearly 400,000 Washington customers and caused major delays at Sea-Tac airport."
    }
   ]
+ },
+ "washington-winter-storm-hundreds-thousands-dark": {
+  "added": "2026-12-21T20:51:02+00:00",
+  "first": "2026-12-21T13:48:28+00:00",
+  "last_check": "2026-12-21T20:51:02+00:00",
+  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBGZlpNcHVNUWVZOEgxQk1rX05aaTJiSTgyTWlma0Y4RVZCQ2pHQlVRWWdZMy03Rk1pNW5fSVh1U21CNUlMMW5DS25YdHZIUjQxaXkwV0hPQXpQcHM1eVkxRTBxVGhsTjRKVmfSAW9BVV95cUxNRkktVkFyY2x5V0ctMzRmbG5NNjBSZjJrS2pvY21Od0t5TDZ5OG1zNzZOOU9Uajg4OHlJdURuQXN4SjY4Vm10MjlHN0NkR0RyOTJIbFg0aU01VVFfWlA5QkxYUFJ4WjkxQlNWYlNwZ1U?oc=5",
+  "niche": "WEATHER",
+  "one_line": "Hundreds of thousands are left in the dark after a massive winter storm hits the Washington region.",
+  "topic": "Washington winter storm power outages",
+  "waves": []
  },
  "washington-winter-storm-power-outages": {
   "added": "2026-12-21T12:22:56+00:00",

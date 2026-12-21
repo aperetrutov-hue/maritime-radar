@@ -9711,19 +9711,19 @@
   "eff": 41,
   "first_seen": "2026-12-07T19:54:35+00:00",
   "headlines": [
-   "Hungarian cruise passenger left ship with passport and personal belongings, St. Kitts police confirm",
    "Authorities Say Cruise Passenger Is Still Missing in the Caribbean Despite Reports Circulating That He’s Been Found",
    "Who Is Zoltan Ignácz? Missing Cruise Passenger Update",
    "What Is Port Zante? Missing Cruise Passenger Explained",
    "Further Update: Missing Hungarian National Zoltan Ignacz",
-   "RSCNPF Investigating Possible Identity Fraud in Missing Cruise Passenger Case ZoltÁn IgnÁcz"
+   "RSCNPF Investigating Possible Identity Fraud in Missing Cruise Passenger Case ZoltÁn IgnÁcz",
+   "Missing Cruise Passenger Case Takes New Turn as Police Probe Passport Misuse"
   ],
   "hot": "costa-favolosa-passenger-missing-st-kitts",
-  "last_seen": "2026-12-21T18:24:15+00:00",
+  "last_seen": "2026-12-21T20:51:02+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUDU4TDhZMXBiaHJLTnh1UnVCQWNtUVN6SklUekpGdXg0SEpELVYxbWZhYjQ0NnZqUUNsV1ZlRkl3V3RPd29ycm1JMmpRSE5sX3ZvMWc4NFhHeEItN29CYU5GeDc0OGZhSjJsT1ZKdkI5WmpZVExnSjV6NldnQUF2bThqYTdLZmJvSFhPSkhJdVd2czdYVzFOaEdVNlF6MUJSdWkwemNwa1BBcnVybnpmc2htenZndGREUEZj?oc=5",
-   "published": "2026-12-21T17:35:39+00:00",
-   "title": "RSCNPF Investigating Possible Identity Fraud in Missing Cruise Passenger Case ZoltÁn IgnÁcz"
+   "link": "https://www.cruisehive.com/missing-cruise-passenger-case-takes-new-turn-as-police-probe-passport-misuse/228656",
+   "published": "2026-12-21T20:42:39+00:00",
+   "title": "Missing Cruise Passenger Case Takes New Turn as Police Probe Passport Misuse"
   },
   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ac0N2TmJGUFllMi1jRUswaW1GZm56RGoweHZzZTYzQ2R3YXdTc09xaVRJa3ptYVpjeXRROGFYU09fd2VTaVpyRVl5dWQwQU53Rk9HUlhB?oc=5",
   "names": [
@@ -9737,6 +9737,11 @@
     "published": "2026-12-21T17:35:39+00:00",
     "source": "NevisPages.com",
     "trade": false
+   },
+   {
+    "published": "2026-12-21T20:42:39+00:00",
+    "source": "Cruise Hive",
+    "trade": true
    }
   ],
   "score": 92,
@@ -28662,35 +28667,44 @@
  "northlink-christmas-disruption": {
   "alerted": null,
   "big_sent": false,
-  "breaking": false,
+  "breaking": true,
+  "brk_at": "2026-12-21T20:51:02+00:00",
+  "brk_score": 45,
   "first_seen": "2026-12-21T13:21:37+00:00",
   "headlines": [
-   "Possibility of NorthLink disruption over Christmas period"
+   "Possibility of NorthLink disruption over Christmas period",
+   "Snow causes ferry disruptions, cancellations across multiple Washington State Ferries routes"
   ],
   "hot": null,
-  "last_seen": "2026-12-21T13:21:37+00:00",
+  "last_seen": "2026-12-21T20:51:02+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNOUhBS0J0N1ZsTlgwM2RZN2NKYWQzel9JSHBCNDdNZ1dndTN3ODI3ci00UU9pRERtcWZnRzJuRjhlTVBzaVotY3BaVUJyRk5SYndWV3R5UmFCU3djZkNGTURQVnFfWWtaV1RZMkllSVBOU0w4Mk9fV0pHRjVFN1ZHcTBvaGdhazh5c2xFNlUyX054TWZaTm95cDdyXzk?oc=5",
-   "published": "2026-12-21T09:43:27+00:00",
-   "title": "Possibility of NorthLink disruption over Christmas period"
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPTXZnbWJLMmtvenB5Y3o0M2FDbHhXU2tHWkwtQ1JETzFKUWduV2pPQUE4WkZ5a1hxV1Q2YWd1WnM4blktNThBbktfbWhqbE5vQWpsOEZLYnVCVmh1UE5jclEybmtOdF8yaUxYUEJSMHViWXQ0dlBuNFlvN05kcmdOUHJMZ0JBS0NncmxmWGFrZE5RR011c2plZVFETkZ4cFdhUWRmYTdSNGQ0aFN2bW8wUTIyVmprMXR6aFNjd0g3T0dFak8weEl6TnRGS1pGOWUtTTlfYjZFOFhIODlUd3dRVEVTTnpTbUnSAfsBQVVfeXFMUFlCNmtPcjN6NWg0YTlZQ3VBVHc3V2RRZDRRRWJrQ2NwYkFSWnQyQk9nQ1pOVU1yTXM2MEtZaVB5MUZYbDhEakl5RDByZVNkbFNINjdvcFZXMEhtTy0zeGRUcUVkSmpoSzBOcFZMbk9UNnh4LTczQmxqWDh4OVdNel93UkxBVk1ZNXNTcTFDWGNiLWpteG5MMy1WRnNhQ1VnNmdSVGt0ay1zT0EydGlpc0NaTGZITDV6ZDJ0R1ZXaWlCWE1vbWx1VlNjMHQycWE0YlU2SFU2aklCXzVraXdIYndtTXhLbWhUaUpkdDdYSHJKUnUzY0Y5LXYtNWc?oc=5",
+   "published": "2026-12-21T15:58:40+00:00",
+   "title": "Snow causes ferry disruptions, cancellations across multiple Washington State Ferries routes"
   },
-  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNOUhBS0J0N1ZsTlgwM2RZN2NKYWQzel9JSHBCNDdNZ1dndTN3ODI3ci00UU9pRERtcWZnRzJuRjhlTVBzaVotY3BaVUJyRk5SYndWV3R5UmFCU3djZkNGTURQVnFfWWtaV1RZMkllSVBOU0w4Mk9fV0pHRjVFN1ZHcTBvaGdhazh5c2xFNlUyX054TWZaTm95cDdyXzk?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPTXZnbWJLMmtvenB5Y3o0M2FDbHhXU2tHWkwtQ1JETzFKUWduV2pPQUE4WkZ5a1hxV1Q2YWd1WnM4blktNThBbktfbWhqbE5vQWpsOEZLYnVCVmh1UE5jclEybmtOdF8yaUxYUEJSMHViWXQ0dlBuNFlvN05kcmdOUHJMZ0JBS0NncmxmWGFrZE5RR011c2plZVFETkZ4cFdhUWRmYTdSNGQ0aFN2bW8wUTIyVmprMXR6aFNjd0g3T0dFak8weEl6TnRGS1pGOWUtTTlfYjZFOFhIODlUd3dRVEVTTnpTbUnSAfsBQVVfeXFMUFlCNmtPcjN6NWg0YTlZQ3VBVHc3V2RRZDRRRWJrQ2NwYkFSWnQyQk9nQ1pOVU1yTXM2MEtZaVB5MUZYbDhEakl5RDByZVNkbFNINjdvcFZXMEhtTy0zeGRUcUVkSmpoSzBOcFZMbk9UNnh4LTczQmxqWDh4OVdNel93UkxBVk1ZNXNTcTFDWGNiLWpteG5MMy1WRnNhQ1VnNmdSVGt0ay1zT0EydGlpc0NaTGZITDV6ZDJ0R1ZXaWlCWE1vbWx1VlNjMHQycWE0YlU2SFU2aklCXzVraXdIYndtTXhLbWhUaUpkdDdYSHJKUnUzY0Y5LXYtNWc?oc=5",
   "names": [],
-  "one_line": "There is a possibility of NorthLink ferry disruptions over the Christmas period.",
+  "one_line": "Snow storms cause ferry disruptions and cancellations across multiple Washington State Ferries routes.",
   "recent": [
    {
     "published": "2026-12-21T09:43:27+00:00",
     "source": "Shetland News",
     "trade": false
+   },
+   {
+    "published": "2026-12-21T15:58:40+00:00",
+    "source": "KIRO 7 News Seattle",
+    "trade": false
    }
   ],
-  "score": 15,
+  "score": 45,
   "sources": [
-   "Shetland News"
+   "Shetland News",
+   "KIRO 7 News Seattle"
   ],
-  "title": "Possibility of NorthLink disruption over Christmas period",
+  "title": "Snow causes ferry disruptions, cancellations across multiple Washington State Ferries routes",
   "topic": "NorthLink ferry Christmas disruption",
-  "us": false
+  "us": true
  },
  "norway-floating-wind-data-center": {
   "alerted": null,
