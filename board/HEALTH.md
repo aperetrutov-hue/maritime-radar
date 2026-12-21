@@ -1,4 +1,4 @@
-# News board — Mon 21 Dec 13:14 Vilnius
+# News board — Mon 21 Dec 13:17 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -11,7 +11,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 26 outlets · first report 16 h ago · [news](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWWdOZHlNbHotRkI1SmtMR1FYRmJKRVFyRXh0dFJEWmVqU3FTZDZSakZvcmV1cHF0VWJNYkpQemU5VlJJb0c3b3B3ME9vekZjR2hPWEl4a0J3QUs1cHZHNWhKQkF4Wm1fMXFYVTZQbjdyRW1rcF9SRG5NV3NKZGtRUVozcmVpTzZJc1FWSVkzRTk5YU9ybnRSaTFmZTREWEpvalA5ZWIzQ3nSAbsBQVVfeXFMUE9NX2NqQ3p4ZnpBLWpVMHd6UWktVEFtdkJrM05SZ2hZekhjbkx0X3Ftc3JaNjBPeVhiNHRNZ3NzUGFwclg1bGZuNHZNbS03eGVpVFFqbENVbWdSMnN0S1dsTHhCMjdNVFdiRDlpN3RVZG8xaUV4YVFFaW5YYWxJX3hMZG9EeGp3MU5KQTdWcF9MdV9RLVNsQXJQVloxLVpyY0tRZ2Fwdm9qWHh2VEhiMmY2YnpyckVJT3ZUMA?oc=5)
 - **64** 📹 **DRC Ebola outbreak deaths 6800** — The Ebola outbreak death toll in the Democratic Republic of Congo passes 6,800 with over 13,400 cases as armed violence derails relief efforts.
   - Angle: DRC Ebola Outbreak Death Toll Surpasses 6,800 as Armed Attacks Hinder Response · Show: medical response workers · Next: WHO containment update
-  - 4 outlets · first report 22 h ago · [news](https://news.google.com/rss/articles/CBMilAFBVV95cUxORVFLa3hNMXNVdDh1R2djd1lOT1oxblZfTEhYYjBPR0ZyMEVTVmdfQnhFbkVXQjJmN2Y2RktGbHM1cTlQcDRlVU1DTE9ZR09sZGdZbG5WWDhCazYyWk5mZm1HcHJrSGNFSVB4LUIyekhrZFA0Qk11bnkyaGFSYWh6aElUby03VXFQQ3I1WjB0eUhZWXlC?oc=5)
+  - 4 outlets · first report 23 h ago · [news](https://news.google.com/rss/articles/CBMilAFBVV95cUxORVFLa3hNMXNVdDh1R2djd1lOT1oxblZfTEhYYjBPR0ZyMEVTVmdfQnhFbkVXQjJmN2Y2RktGbHM1cTlQcDRlVU1DTE9ZR09sZGdZbG5WWDhCazYyWk5mZm1HcHJrSGNFSVB4LUIyekhrZFA0Qk11bnkyaGFSYWh6aElUby03VXFQQ3I1WjB0eUhZWXlC?oc=5)
 - **62** 🇺🇸 📹 **California enterovirus D68 paralysis virus** — A severe respiratory virus that can cause rare paralysis in children has been detected circulating across California.
   - Angle: Rare respiratory virus capable of causing paralysis in children detected across California · Show: medical graphics and pediatric hospital · Next: CDPH health advisory
   - 4 outlets · first report 40 h ago · [news](https://news.google.com/rss/articles/CBMixAFBVV95cUxOUF9uNkxyWllQeWRRREZoV19kMGxRRW5taXpJX3NEenlQZ0pEQTRERmVxcGQ3Q2hpbHd0bWFMQThZZkFZTzlSX2lORHVwanZmTlZ3UTZ2bHhBRE9pZjZaX2lKbUVacS0zajFtWHNiTjUxam9ZRDBmQ1dKTmRRTUM3dzRaWW5VTGJMWnZYWGlrMm0yNDZIWHZRd3FEX3VqT3EwR192cWlJNXBEb1NOMk5QUXp1QlRJcVNxa3pMa1IwRGVaX09m?oc=5)
@@ -60,9 +60,9 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **53** **China MERS outbreak 2026** — China confirms three MERS coronavirus cases, marking the first outbreak since 2015 and resulting in one death.
   - Angle: China Confirms First MERS Coronavirus Cases Since 2015, Leaving One Dead · Show: medical briefing · Next: WHO outbreak update
   - 16 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMib0FVX3lxTE56QVV2b182eVRkS1VCNUZtdjNqOTQ2NldKemdNTHhCVmFtX1lTYmZkQ3dEZUlQbi10WGZqSDdQQjZPdGhTVnZjeTR4elp4dHFZMmdyUWFpZXVXVUNZNzdjaUJCVDRrTGZOZWVCa1JaVQ?oc=5)
-- **53** **Measles outbreak deaths Pennsylvania Bangladesh** — Two more Pennsylvanians die from measles raising the toll to 11, while Bangladesh reports thousands of suspected cases.
-  - Angle: Measles Death Toll Rises as Pennsylvania and Bangladesh Report Fatalities · Show: medical clinic
-  - 8 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMinwFBVV95cUxPVXVaOXg5U0xOa2FUMFBEY3pITGxzOHhwY1BvUjJSd3YtTDFhZmlBX2hudjI3X1JxaHlpbHpvdUZwQl9MNS02ZkR1THNkcWR1aHdBOFFXZWdyVXpqd2laRDlCaUxtZDRNcTN1RENnSW1sWkZVUEVCVDJyUGp6ZVE4VzVxWHFaVjRKOHk0VlVkaGZqckZSSG5LOThwdURacEU?oc=5)
+- **53** **Global measles outbreak deaths** — Pennsylvania reported two additional measles deaths bringing its toll to 11, while international reports raised global outbreak fatalities.
+  - Angle: Measles Death Toll Rises as Authorities Report New Fatalities · Show: hospital and vaccination clinic · Next: Health department vaccination update
+  - 12 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMiaEFVX3lxTE8zeTJnaHZmMWhDOVF4bVIzbnJGZzVnVnNfUS1EdjdtY1FDbEpoVDV6ZGhXbmpmWnI4YmwwMEIyMVRNZVZVN096QjFiZV9MR25LQW1mUVJMX1BFZXJiX3FZdHBwUE93b3di?oc=5)
 - **53** **Measles outbreak deaths Pennsylvania Bangladesh** — Measles deaths rose with two more fatalities in Pennsylvania bringing its toll to 11, alongside a severe ongoing outbreak in Bangladesh.
   - Angle: Measles death toll rises as Pennsylvania reports more deaths and Bangladesh sees surge · Show: vaccination clinic
   - 8 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMinwFBVV95cUxPVXVaOXg5U0xOa2FUMFBEY3pITGxzOHhwY1BvUjJSd3YtTDFhZmlBX2hudjI3X1JxaHlpbHpvdUZwQl9MNS02ZkR1THNkcWR1aHdBOFFXZWdyVXpqd2laRDlCaUxtZDRNcTN1RENnSW1sWkZVUEVCVDJyUGp6ZVE4VzVxWHFaVjRKOHk0VlVkaGZqckZSSG5LOThwdURacEU?oc=5)
@@ -71,7 +71,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 8 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMinwFBVV95cUxPVXVaOXg5U0xOa2FUMFBEY3pITGxzOHhwY1BvUjJSd3YtTDFhZmlBX2hudjI3X1JxaHlpbHpvdUZwQl9MNS02ZkR1THNkcWR1aHdBOFFXZWdyVXpqd2laRDlCaUxtZDRNcTN1RENnSW1sWkZVUEVCVDJyUGp6ZVE4VzVxWHFaVjRKOHk0VlVkaGZqckZSSG5LOThwdURacEU?oc=5)
 - **53** 🇺🇸 **Michigan measles outbreak surge** — Michigan recorded its highest measles case count since 1991, prompting health officials to urge early MMR shots for infants.
   - Angle: Michigan Measles Cases Reach Highest Level Since 1991 · Show: health official briefing · Next: State health department update
-  - 3 outlets · first report 45 h ago · [news](https://news.google.com/rss/articles/CBMikwFBVV95cUxPQUxILTl4LUpzUWx6Zm5UdlhqRXo3QnpnVUZnMzVBRnJjYnZ4YV9qaGN6RTQ0LXdyRDQ1dGp4UFRQbkJRVmFKRU54SUFreUxtSkVDQVFlUHdxcGNQSDZpdzQtdGFFX0JWTlZMRHZWdzgxcnBpOUhUb0FCMUVDYzNHdGpfWEJxbnFvbzdaRm92ejhfTHM?oc=5)
+  - 3 outlets · first report 46 h ago · [news](https://news.google.com/rss/articles/CBMikwFBVV95cUxPQUxILTl4LUpzUWx6Zm5UdlhqRXo3QnpnVUZnMzVBRnJjYnZ4YV9qaGN6RTQ0LXdyRDQ1dGp4UFRQbkJRVmFKRU54SUFreUxtSkVDQVFlUHdxcGNQSDZpdzQtdGFFX0JWTlZMRHZWdzgxcnBpOUhUb0FCMUVDYzNHdGpfWEJxbnFvbzdaRm92ejhfTHM?oc=5)
 - **53** **New monkeypox variant detected in Europe** — The WHO issued a warning after a potentially deadly new variant of monkeypox was detected in Europe for the first time.
   - Angle: New Variant of Monkeypox Detected in Europe as WHO Issues Warning · Show: WHO press briefing
   - 5 outlets · first report 21 h ago · [news](https://news.google.com/rss/articles/CBMigwFBVV95cUxQblRZak9hS2xUbTBDeFRVTkJSU1JGckhtWUF4clNtX1g3OWhtZ0RVLXNtMFkxcU4xMFpKSlNFR1hvaFRfWlc0ZU5hSzZmR01ONnVITGZKeC1NcE1BTU85LW12VkdiUHhfSlNFdGVtQ0NFcEYyeVd1cXV3WEhBaG8yVTFiTQ?oc=5)
@@ -86,7 +86,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 3 outlets · first report 21 h ago · [news](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPb3hfN2VFWE9XbG1jSEQxaG1HZlJWSF9FWm9ybW4tWUk5dXpVMVR4bS1JVU9ZTkd6a1lxN0tUTlU4eTBNNk1JLTJKX1JrY0pVREdGcC1HNkpGQjA4cUxUcnZxSFRHZDNxcXZONEZYMzNFMUJxN1J6ejFuMGZZYjMxX3dFdE51a3dHN0ROQ0pPREJWYkU0WGNGQkxMczlUWktaeWp6NGU5Xy3SAa4BQVVfeXFMTzgxOVh4WVNkWDRpcF84d3AzWnZTRDQwSVZuYjVET1ZSVmE1Z2Qtd1VWRnJ0d2VNdGFnWWZvSUdHTmFzLTNOVlhHU2YwWDRQMDhhdEJHVWxNMnUwamZTX20yemdkSzlsSl9hYk1SLWsxTkk3bHN4TEhvYkpFQlpKYmYyNTRxVWpMbGZBRmVlMm1iNjRQaTd6YWZKQm1FMC1lLXZtQVd0MnRoeWNMeml3?oc=5)
 - **52** 📹 **DRC Ebola outbreak death toll** — DRC Ebola outbreak death toll reaches 6,800 with over 13,400 cases as armed violence hinders response.
   - Angle: DRC Ebola Outbreak Surpasses 13,400 Cases and 6,800 Deaths · Show: medical response team · Next: WHO update on Ebola response
-  - 3 outlets · first report 22 h ago · [news](https://news.google.com/rss/articles/CBMilAFBVV95cUxORVFLa3hNMXNVdDh1R2djd1lOT1oxblZfTEhYYjBPR0ZyMEVTVmdfQnhFbkVXQjJmN2Y2RktGbHM1cTlQcDRlVU1DTE9ZR09sZGdZbG5WWDhCazYyWk5mZm1HcHJrSGNFSVB4LUIyekhrZFA0Qk11bnkyaGFSYWh6aElUby03VXFQQ3I1WjB0eUhZWXlC?oc=5)
+  - 3 outlets · first report 23 h ago · [news](https://news.google.com/rss/articles/CBMilAFBVV95cUxORVFLa3hNMXNVdDh1R2djd1lOT1oxblZfTEhYYjBPR0ZyMEVTVmdfQnhFbkVXQjJmN2Y2RktGbHM1cTlQcDRlVU1DTE9ZR09sZGdZbG5WWDhCazYyWk5mZm1HcHJrSGNFSVB4LUIyekhrZFA0Qk11bnkyaGFSYWh6aElUby03VXFQQ3I1WjB0eUhZWXlC?oc=5)
 - **52** 📹 **WHO chief visits DRC Ebola zone** — The WHO chief visits eastern DR Congo to address fighting and attacks disrupting efforts to contain the deadly Ebola outbreak.
   - Angle: WHO Chief Visits Ebola-Stricken DR Congo Town Amid Disruptive Attacks · Show: WHO chief visiting clinic · Next: WHO policy announcements
   - 4 outlets · first report 21 h ago · [news](https://news.google.com/rss/articles/CBMiV0FVX3lxTE0yREQ5a3hjMUtRRER6MTN0OXVBLXZxbXByTHlhY0JUQm0xRkdma3BfcDFhMjVSUVlWRkNmLXZwVFJzejVlRkkyVmFvdG0yMXlVak43b21CVQ?oc=5)
@@ -162,9 +162,9 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **45** 🇺🇸 **Expanded battery recall ingestion risk** — Battery recall expanded due to severe ingestion risk.
   - Angle: Battery Recall Expanded Due to Dangerous Ingestion Risk · Show: product photos
   - 3 outlets · first report 38 h ago · [news](https://news.google.com/rss/articles/CBMigAFBVV95cUxPRzVERnhIbVE4R09QNVNQdmFkTFBQVFhHbS1mdGJTS2VlWEMyWGhOQU9JTzJLTWp6eXh4aDQ3N3JHSnJuMTJDbFB6ZlBidG91SXdKNU1VZ2E5bFJpRzRUQk9vQk50bVBENW91WXMwR0pMWVN0bkhWTUFVbHBFbExQetIBlAFBVV95cUxPeGxZd1NnbEVBTmY1X1d3bnhxdVNZUWs4TGhER20wMzM1Mml6QmgzcUpnSFcwam9hLWpNZ2dDWFBSYi1ha1lYaERPV0hpRWZLNURYSkJQV1RyMGF1c0p1SGV2V3I1ZWFtME52RlY0UTFSWmtEeUktZWxMQ1ZFakt5QTFZeGNWVmtSSUh1UHRqQWQ0X3RF?oc=5)
-- **45** **China MERS virus cases confirmed** — China confirmed new cases of the MERS virus resulting in one death, prompting health assessments across neighboring countries.
-  - Angle: China confirms new MERS virus cases including one death, prompting Thailand to assess risk · Show: health briefing graphics · Next: WHO health advisory
-  - 5 outlets · first report 45 h ago · [news](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1tSmtrZzVyTll4cFNCcExES0tIZm5GS1YtSWdMa3p1MW5scEZUVUNpSk5jSE1VTlN0OUZFWlg3eFV2MnNpd3BzbjkwYlV2ajg3TUJkTGVibFIzekh4Rmdvd0V6OS1pZw?oc=5)
+- **45** **China MERS virus outbreak** — The WHO confirmed three MERS coronavirus cases in China, including one death, marking the country's first cases of the virus since 2015.
+  - Angle: China Confirms First MERS Virus Cases Since 2015, Including One Death · Show: WHO health briefing graphics · Next: WHO epidemiological update
+  - 17 outlets · first report 45 h ago · [news](https://news.google.com/rss/articles/CBMikAFBVV95cUxQNHVVTjVydXM3TWFWUjFtdzFWenB0TGlFVDVLRjViNEJHaTk1N0daa3p5UFl1WGtYY25iQlRrTVNneDBLWnAzR09aRENwUllUQVJxcFlNSE13Zml2eEE1TnFBcDNHQmZPX1NuNE05Y3hyY2kwQVNCT0o5Z2JLeHMyaVpWZ1JiVVRNRE5jbUZ3NjQ?oc=5)
 - **45** **China MERS virus confirmed cases** — China confirmed three new cases of the MERS virus resulting in one death, prompting regional risk assessments.
   - Angle: Thailand Assesses MERS Risk As China Confirms Three Cases And One Death · Show: medical screening photos · Next: WHO MERS advisory release
   - 3 outlets · first report 42 h ago · [news](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1tSmtrZzVyTll4cFNCcExES0tIZm5GS1YtSWdMa3p1MW5scEZUVUNpSk5jSE1VTlN0OUZFWlg3eFV2MnNpd3BzbjkwYlV2ajg3TUJkTGVibFIzekh4Rmdvd0V6OS1pZw?oc=5)

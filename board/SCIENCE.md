@@ -1,11 +1,8 @@
-# News board — Mon 21 Dec 13:14 Vilnius
+# News board — Mon 21 Dec 13:17 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## SCIENCE
-- **74** 🇺🇸 🎥 **Lake Superior shipwreck found intact** — A shipwreck that sank in Lake Superior in 1880, known as the Tom Boy, was discovered intact and upright after 145 years.
-  - Angle: Lake Superior Shipwreck From 1880 Found Intact And Upright After 145 Years · Show: underwater sonar and wreck footage · Next: Exploration documentary release
-  - 7 outlets · first report 39 h ago · YT best: En Pocas Historias 474 in 14.1h · [news](https://news.google.com/rss/articles/CBMif0FVX3lxTE1VeGZGbU05WUstbURzYjZDdWg1d05UQ3M2b1BSbGNjRkZ1VllMc2JyVkpBRVRubUZxcEpNOEQ2NzR4aVFIaGJuaXdvTmRtLWUtTDlwXzFLR0lINEtjR1AwckJyZXlLRjV4MXBuRHA5aEhZMVlDVHpReFFMZi0wQ3M?oc=5)
 - **72** 🇺🇸 🎥 **Sunset Park Brooklyn sinkhole water main break** — A massive sinkhole opens and buildings are evacuated following a water main break in Sunset Park, Brooklyn, with water service later restored.
   - Angle: Massive Sinkhole Opens After Water Main Break in Brooklyn · Show: massive sinkhole street footage · Next: Repairs update
   - 9 outlets · first report 35 h ago · [news](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQaHJsRHExLTZidUVySU9XUkQtaXJyMi1JU1dqaXZyZWxwQ292dEtXajR5U2pyU3VtYVJsRHR3YkdSenNwWFpaZ1hOajNaQ0lqMmlHeHB6VlFqdGZhOWM2RjNRNHEwZHduUzVkdkE3M19zaVgwMDZKdVdIaGpHczNFb0tmWUg3aHlHcFcyT0o2RXprUXYwXzZkRzduanVRZnNXQTJYTzZtM1pEWnBxMEZCbUhvM0VRNFozMnJBNERyc21OcHBJblRhbF9yN3RYWHBzc2c?oc=5)

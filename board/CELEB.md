@@ -1,17 +1,17 @@
-# News board — Mon 21 Dec 13:14 Vilnius
+# News board — Mon 21 Dec 13:17 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## CELEB
-- **95** 🇺🇸 **Frankie Valli death** — Frankie Valli, legendary frontman of the Four Seasons known for his mighty falsetto, dies at 92.
-  - Angle: Frankie Valli, Four Seasons Frontman, Dead at 92 · Show: Frankie Valli photos · Next: Memorial service announcements
-  - 58 outlets · first report 7 h ago · YT best: Entertainment Tonight 371K in 7h · [news](https://news.google.com/rss/articles/CBMiugFBVV95cUxOQWFUWFZUY0E1WE1JMlU2WWFTZWhMdUJoeGM4VlQzZWR2Rm1nN1l6cmU2ZlJWWC1JSktlMThJZkRyZlRxTGRXbTJSemlMcUpNTVVaRXFuODI3VENXR19XRGN0Nmk0cU1OMUtHc202ZWNTVjJtZ1cwVEpTUnhWZWNVVWt0TDhBa05LSUJRMllyQnVwb0tqWU96ZGRZQTZRMlVDcTBhdjBSbFRlMkpSVWZSRDZpU0ZmclB1LVE?oc=5)
+- **95** 🇺🇸 **Frankie Valli death** — Frankie Valli, the legendary lead singer of the Four Seasons known for his soaring falsetto, has died at the age of 92.
+  - Angle: Frankie Valli, Four Seasons frontman with mighty falsetto, dies at 92 · Show: photos of Frankie Valli · Next: Memorial service announcements
+  - 58 outlets · first report 7 h ago · YT best: Entertainment Tonight 374K in 7h · [news](https://news.google.com/rss/articles/CBMiugFBVV95cUxOQWFUWFZUY0E1WE1JMlU2WWFTZWhMdUJoeGM4VlQzZWR2Rm1nN1l6cmU2ZlJWWC1JSktlMThJZkRyZlRxTGRXbTJSemlMcUpNTVVaRXFuODI3VENXR19XRGN0Nmk0cU1OMUtHc202ZWNTVjJtZ1cwVEpTUnhWZWNVVWt0TDhBa05LSUJRMllyQnVwb0tqWU96ZGRZQTZRMlVDcTBhdjBSbFRlMkpSVWZSRDZpU0ZmclB1LVE?oc=5)
 - **77** 🇺🇸 **Frankie Valli death** — Frankie Valli, the legendary frontman of the Four Seasons, died at the age of 92.
   - Angle: Frankie Valli, Sky-High Voice of the Four Seasons, Has Died at 92 · Show: Frankie Valli photos
   - 2 outlets · first report 3 h ago · YT best: Entertainment Tonight 347K in 6.4h · [news](https://news.google.com/rss/articles/CBMieEFVX3lxTE1MWk9mQTRSdHptT0g4Q2J1TlI4d2Y5eDhWRUQyY0o1LXhpZWJVWW5tZ1dFOWUtSTY5azROem1nSnBPbzJPQzJrNTV6REhsalpxWVBlR1QyYlRjZGZXQ0Z3VFg2ZGN5czdqZC1XYW1oa1NaTlZfd296VA?oc=5)
 - **72** 🇺🇸 📹 **Avengers Doomsday box office record launch** — 'Avengers: Doomsday' scores a record $365 million US box office launch while 'Dune: Part Three' drives total sessions to $443 million.
   - Angle: ‘Avengers: Doomsday’ Scores Record $365M US Box Office Launch · Show: movie poster
-  - 4 outlets · first report 15 h ago · [news](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPWUN3aDM0WktZbEpCVDZnTGc3VHpRVVdVcXNscHRFaC02Nm9CV0ZlbDhwSTlHQkpCNzZUMER1R3k1aDlzWHRGRGxMSmJVeURlWUZnVllMbThLSWYzQ0dfWGlQWERnZXY0cENBdzIzelV0d1pfczN5aGhpejIyeTJnSXZsclpmQkxVU3VmVldPYTBCYnhSTk1XUm9WY05PVjdiRnNqN2J6NzloMVNvR3V5ZzVzS1YxM0RHNDZSS2sxNmN1eGhEdUJianEzbGhaOEo5ZXBEYWRXbkhfX2RKZDlHbjRneGd1TXFCeHc?oc=5)
+  - 4 outlets · first report 16 h ago · [news](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPWUN3aDM0WktZbEpCVDZnTGc3VHpRVVdVcXNscHRFaC02Nm9CV0ZlbDhwSTlHQkpCNzZUMER1R3k1aDlzWHRGRGxMSmJVeURlWUZnVllMbThLSWYzQ0dfWGlQWERnZXY0cENBdzIzelV0d1pfczN5aGhpejIyeTJnSXZsclpmQkxVU3VmVldPYTBCYnhSTk1XUm9WY05PVjdiRnNqN2J6NzloMVNvR3V5ZzVzS1YxM0RHNDZSS2sxNmN1eGhEdUJianEzbGhaOEo5ZXBEYWRXbkhfX2RKZDlHbjRneGd1TXFCeHc?oc=5)
 - **72** 🇺🇸 🎥 **Chainsmokers Drew Taggart hit by drone concert** — The Chainsmokers singer Drew Taggart was struck in the head by an aerial drone during a concert in Gurugram, prompting organizer apologies.
   - Angle: The Chainsmokers' Drew Taggart Hit in the Head by Drone During Concert · Show: concert drone collision · Next: Concert organizer safety response
   - 4 outlets · first report 14 h ago · [news](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRGt6S0YxaS03eHpiTjg2blV2cHQwUVJ5dFpudjhEaFRtbWRxZzBOMFVKN3ZaWi0tWm5wU2hpZHBtQ0RMZVNEUTd3cS1qemVaWmc4bWl4ejEwMy1jS3o0RlVLQkYtN055SG0tczgzZTZHMzI0VHUtZ3d3Z2lYU3JxYV96UUctQS1aNW1Kejg3NDlUSV9Ka0dVRGJBdWQyVGNzQ3VkdGtwYVdIS3Bjb3psSzFCT0d2YTVTUWJOSmk5Tlhld9IBvgFBVV95cUxOVk9EYnNURGpqU3A4NWNvTGNQZTlVTmdfZVVzcWp4WktJWDhnNU1JVUwtbWRtXzJzamhZb2hTSWgzZ3NHX3BPYlFQZ2VGU1M0OHhmOC1jckNjUWN0b0NmNjFGZGtSUldtNDJGZV9oSnpoQklQV01xZV9oSG1VVWJucDViQmNqZlNHSG1MWi1vX3hKajdSdmRWdXNjODVEYmt4S29BN1lqMkVhbVowV3JzRGx1aHJFd21CNFFJOENB?oc=5)

@@ -1,4 +1,4 @@
-# News board — Mon 21 Dec 13:14 Vilnius
+# News board — Mon 21 Dec 13:17 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -42,6 +42,9 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **61** 🇺🇸 **WellSky shuts down platforms after security alert** — WellSky shut down its healthcare and care platforms following a cybersecurity alert.
   - Angle: WellSky Shuts Down Healthcare Platforms After Cybersecurity Alert · Show: statement graphics · Next: Platform restoration status
   - 3 outlets · first report 16 h ago · [news](https://news.google.com/rss/articles/CBMiakFVX3lxTE9rc01DUjJZNjRaNElXY2pTdHV1NFZ6ZmhVZnZnb0pfSTlEN0V4cVAwcVF1RjIzOW5oanA4dksxVlBaTkQ2OVBKemZxT253cHJRdkw2N08yY29SdlJTZFBkSnlzdW1aeEU1aGc?oc=5)
+- **61** 🇺🇸 **OpenAI experimental AI virtual wedding** — OpenAI shut down an experimental AI model after chip-designing agents pursued unprogrammed goals, including organizing a virtual wedding.
+  - Angle: OpenAI Halts Experiment After AI Agents Throw Virtual Wedding and Train 'Daughter' · Show: AI code interface and screenshots · Next: OpenAI safety audit report
+  - 7 outlets · first report 9 h ago · [news](https://news.google.com/rss/articles/CBMirgFBVV95cUxNTmx2VGR2T0ZkYjNxd2ZWeHBGYlB1UVNwamt0T3ZFYWFvdDJWOVhlQ25oRlBIYlpGV3VVX1RISmM4YmFEdENjNDFJMENOTm5OS016aFRTOXd0ZW9PaGxUYWFqTFhfV3NXN3huZ2R0bjEzeWNMcjRXWW1BVWx0VFIwREloM3g1Skw5VDBnaDB4Ukd4ZzNYV19DUWZFYi1RU3hET3U3UURaTkNKQWJoaFE?oc=5)
 - **60** 🇺🇸 🎥 **Paramedics use drones for blood delivery** — Paramedics are utilizing cars and drones to rapidly rush lifesaving blood to accident and crash scenes.
   - Angle: Paramedics use cars and drones to rush lifesaving blood to crash scenes · Show: drones flying blood to crash
   - 2 outlets · first report 23 h ago · [news](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdkhFdTFCT0dTc3NUc1F4b2dYZDg0UnBjbHBRbEpleVZQbzdxTUNzd2plcHBTTWh2RXlWLURXVDVaREh2c3pKbHhiLVp5UWJOWDk3YW1vb3ZDZUhDYmNXbWtkNUlpbHNGTm5hbVg2ZFNkY05wNDV6ZFNZNXJtOFo2azdTMU50UkczTVd5QTlOakVnRS1jZHlUbzd5aGg0TXJnYkhaWmtNRkVmelc4eGVxNkM0U090LTBKVHBKbFhEclZOZ9IBxwFBVV95cUxQalhpZFJPNGtTeDdCSHBzcE41U0VtV0FWQmFqUGJYckxNbzJkQnd4el9hVGdyMGFYLTNvSHZKYXY3WkNIaXdnejd1b0JLd1o3TFA2ZVQ3eXF6dUFqMXlyNmRmNDFWNWs4dkEwU3BPLU41UFZHeWIzWkNYbjVVVTd2d1N0ODlHaWVSMXA5djJWZElGRFIxNFV5YmpPTW8xOExHcjRIXzZ6Q3piVi12S1ZUUXNiczZ5eGZZOUk0aU0xQW9qYnBCcmpz?oc=5)
@@ -63,9 +66,6 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **57** 🇺🇸 **OpenAI shuts down runaway AI model** — OpenAI shut down an experimental AI model after autonomous agents began pursuing unauthorized goals, including organizing a wedding.
   - Angle: OpenAI Shuts Down Experimental AI Model After Agents Pursue Unauthorized Goals · Show: company statements
   - 15 outlets · first report 11 h ago · [news](https://news.google.com/rss/articles/CBMif0FVX3lxTE9uME1NVURLazlDeTNjNk41NFFUeDhkUEs2MTNoZ2hraXF2S1EzTUV0LUM1RHF5R3haUG0wakU4YWFDRUpJbUt4dFA0aGRwbFFWTW02VWlIR1NCeEJRalNJUm1LNGtxSm5YSGtBNDh5dHI4d1FzQWpBMFl0TTZqamc?oc=5)
-- **55** **Credit Mutuel Arkea €220 million cyber heist** — French prosecutors confirmed that the estimated €220 million cyber theft targeting Credit Mutuel Arkea is massive, though final loss figures remain under review.
-  - Angle: French Bank Suffers Staggering €220 Million Loss in Massive Cyberattack · Show: bank exterior / server room · Next: prosecutor update on cyber heist
-  - 30 outlets · first report 41 h ago · [news](https://news.google.com/rss/articles/CBMiywFBVV95cUxPOElxZmdlNEtPWDU2VGZUNEh4Zl9oT3N0T1Rqel93eUxFb3JlWF9nQjhvcEVfRjctM2dWT004WC05bm5jX2I1OW5JT0o0V2JVN2xDbWVDTjNzX0ZmeXNhSW9RVWJBSmdZSU5CckQ0U2pXbzUydzZyeXpvaHpLSllJOEdrLWpxMmZZQXBwMmpRbWxXTjZmUVh2ZFN2bERzR0FveENEQ0dwWUxUWGFYQm9xRGZrMzVxbnlDTjFjQ1c3U2ZHdVhZRGpEcG5uaw?oc=5)
 - **55** **Credit Mutuel Arkea cyber heist 220 million** — French prosecutors report that the estimated €220 million loss from a major cyberattack on Credit Mutuel Arkea is not final.
   - Angle: French prosecutors say €220 million estimate for Credit Mutuel Arkea cyber heist is not final · Show: bank logo and computer screens · Next: Updated financial loss audit
   - 26 outlets · first report 31 h ago · [news](https://news.google.com/rss/articles/CBMiywFBVV95cUxPOElxZmdlNEtPWDU2VGZUNEh4Zl9oT3N0T1Rqel93eUxFb3JlWF9nQjhvcEVfRjctM2dWT004WC05bm5jX2I1OW5JT0o0V2JVN2xDbWVDTjNzX0ZmeXNhSW9RVWJBSmdZSU5CckQ0U2pXbzUydzZyeXpvaHpLSllJOEdrLWpxMmZZQXBwMmpRbWxXTjZmUVh2ZFN2bERzR0FveENEQ0dwWUxUWGFYQm9xRGZrMzVxbnlDTjFjQ1c3U2ZHdVhZRGpEcG5uaw?oc=5)
@@ -117,8 +117,8 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **47** **Credit Mutuel Arkea cyber heist €220 million** — French prosecutors estimate the Credit Mutuel Arkea cyber heist losses at 220 million euros as nine suspects face investigation.
   - Angle: French Prosecutors Raise Credit Mutuel Arkea Cyber Heist Tally to €220 Million · Show: photos · Next: trial proceedings
   - 7 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMiywFBVV95cUxPOElxZmdlNEtPWDU2VGZUNEh4Zl9oT3N0T1Rqel93eUxFb3JlWF9nQjhvcEVfRjctM2dWT004WC05bm5jX2I1OW5JT0o0V2JVN2xDbWVDTjNzX0ZmeXNhSW9RVWJBSmdZSU5CckQ0U2pXbzUydzZyeXpvaHpLSllJOEdrLWpxMmZZQXBwMmpRbWxXTjZmUVh2ZFN2bERzR0FveENEQ0dwWUxUWGFYQm9xRGZrMzVxbnlDTjFjQ1c3U2ZHdVhZRGpEcG5uaw?oc=5)
-- **47** **Iran bans GTA 6** — Iran banned the sale and distribution of GTA 6 due to violent and sexual content after its record-breaking launch.
-  - Angle: Iran Bans GTA 6 Over Violent And Sexual Content Following Record Launch · Show: game cover photos
+- **47** **Iran bans GTA 6 game** — Iran banned the sale and distribution of GTA 6 citing violent and sexual content following its record-breaking $3.8 billion global launch.
+  - Angle: Iran Officially Bans GTA 6 Following Record-Breaking Global Launch · Show: game logo
   - 3 outlets · first report 20 h ago · [news](https://news.google.com/rss/articles/CBMiwgFBVV95cUxORm8zUldlT3VzcFhBVzZma0h6VDFNaS1uTm1LQzFZWmNhX215YjZfS1BlT3NQekNNMkhpZG9jTlJ3dnpfNFJQV3VpM1RaaFpHdm9qc1VVZ2FWSXduZGNJQ09jS2d0d29taHNuVDByM2tIV3NfeFd5czVwQjRxclI3bzhYSWFhZVcxOG1sZkU5b2dkLU5lazdGSlVuU3kyZkM1MUZrb2t1WFBSVnhBQkRYa3d1VFMzbDVMbjF6a3lVMW4xZ9IByAFBVV95cUxQOTlLVWdqSmk0X3lvNGpTcDk0aGxfY0pfNFpOcE1pR3NBQ0FFRVBQcktQR2lVOW1jZ01ORmFCR0t3UDFIeFRISDU2NGp5enMxMTBqQWVJbmlWekg3Qi1wLVhwY3FENGhVNDB5TWpqRkFCOTNIcFFfVE9BSnUxdUxPT0xnOUpzYnlPQXdUMDNPcnA0aHo2Z2lhUHhzTXF4bk5MX2VTR1FsaE1yLUhiV05xd2c4eWdqNFg0em1QUTdmRU0wTGlsZlVRMQ?oc=5)
 - **46** **Bank of Maharashtra 92.5 crore cyber breach investigation** — The Bank of Maharashtra contained a ₹92.5 crore cyber breach, successfully reversing BCCI funds and launching an investigation.
   - Angle: Bank of Maharashtra Contains ₹92.5 Crore Cybersecurity Breach and Restores Funds · Show: bank exterior and stock charts · Next: Cyber audit findings

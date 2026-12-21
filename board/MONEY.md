@@ -1,4 +1,4 @@
-# News board — Mon 21 Dec 13:14 Vilnius
+# News board — Mon 21 Dec 13:17 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -30,9 +30,15 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **61** 🇺🇸 **Budget airline shuts down forever** — A major budget international airline shuts down forever after 38 years, cancelling all flights and ending service to the US.
   - Angle: Major International Airline Shuts Down After 38 Years, Ending Flights to the US · Show: airline logo
   - 3 outlets · first report 16 h ago · [news](https://news.google.com/rss/articles/CBMinwFBVV95cUxNeGctbHpfbWdTNnpickQ5ems4V3Z0TC1KLXI2OG5oQU5oYmxLNU1BZE91Q1JKbFBpZEZVcTdmUGRqaHlualpBQlBkdmpuN2xkV0l6MDlOZmYxX3pnTlgycGp1a3pQRGtJZGhZbzlDbEF3SDBMd0xWLTVJTk9XOFhIMXRRc0F5c19Dd28wX2UySkRKT01yNjE0dW9HSEdMN0U?oc=5)
+- **61** 🇺🇸 **FBI arrests woman in Texas bank fraud** — The FBI arrested a Nigerian woman in Texas over an alleged $2.56 million bank fraud and tax refund scheme involving fake IDs.
+  - Angle: FBI Arrests Nigerian Woman in Texas Over Alleged $2.56M Bank and Tax Fraud · Show: FBI raid photos · Next: Court arraignment
+  - 14 outlets · first report 4 h ago · [news](https://news.google.com/rss/articles/CBMioAFBVV95cUxNSi15NmROTjhPZWdsY19wUXU5Wm15aUJJMXBKN0hKY2pvTzB0SnBOMFQxUjRGelI0TV9CeW5HU3pxRnQ0bk9Na1NQS2cxSklTV1lpdEZWaGN0RzZXVU92a1B3azg2R0g3d2gwQmwxZlAzcTAxYmllN190MVBOTEhnd3c1dzd1VGhScjN2dm1PSlZiX0pZakdJcHRwZjcwS0l2?oc=5)
 - **57** 🇺🇸 **WellSky healthcare platform cybersecurity shutdown** — WellSky shuts down its healthcare and care platforms following an urgent cybersecurity alert.
   - Angle: WellSky Shuts Down Healthcare Platforms After Cybersecurity Alert · Show: cybersecurity warning screen · Next: Platform restoration update
   - 3 outlets · first report 16 h ago · [news](https://news.google.com/rss/articles/CBMiakFVX3lxTE9rc01DUjJZNjRaNElXY2pTdHV1NFZ6ZmhVZnZnb0pfSTlEN0V4cVAwcVF1RjIzOW5oanA4dksxVlBaTkQ2OVBKemZxT253cHJRdkw2N08yY29SdlJTZFBkSnlzdW1aeEU1aGc?oc=5)
+- **55** **Credit Mutuel Arkea cyber heist** — French prosecutors confirmed that estimates for the massive cyber heist targeting Credit Mutuel Arkéa have reached €220 million.
+  - Angle: French Bank Cyberattack Losses Surge to Staggering €220 Million · Show: bank logo and press conference · Next: Prosecutor financial fraud update
+  - 34 outlets · first report 41 h ago · [news](https://news.google.com/rss/articles/CBMiywFBVV95cUxPOElxZmdlNEtPWDU2VGZUNEh4Zl9oT3N0T1Rqel93eUxFb3JlWF9nQjhvcEVfRjctM2dWT004WC05bm5jX2I1OW5JT0o0V2JVN2xDbWVDTjNzX0ZmeXNhSW9RVWJBSmdZSU5CckQ0U2pXbzUydzZyeXpvaHpLSllJOEdrLWpxMmZZQXBwMmpRbWxXTjZmUVh2ZFN2bERzR0FveENEQ0dwWUxUWGFYQm9xRGZrMzVxbnlDTjFjQ1c3U2ZHdVhZRGpEcG5uaw?oc=5)
 - **53** **Budget airline shuts down forever 38 years** — A major budget airline operating for 38 years has shut down permanently, canceling all flights and stranding passengers.
   - Angle: Major International Budget Airline Shuts Down Forever After 38 Years · Show: airline planes and closed ticket counters · Next: Bankruptcy court proceedings
   - 3 outlets · first report 16 h ago · [news](https://news.google.com/rss/articles/CBMinwFBVV95cUxNeGctbHpfbWdTNnpickQ5ems4V3Z0TC1KLXI2OG5oQU5oYmxLNU1BZE91Q1JKbFBpZEZVcTdmUGRqaHlualpBQlBkdmpuN2xkV0l6MDlOZmYxX3pnTlgycGp1a3pQRGtJZGhZbzlDbEF3SDBMd0xWLTVJTk9XOFhIMXRRc0F5c19Dd28wX2UySkRKT01yNjE0dW9HSEdMN0U?oc=5)

@@ -1,4 +1,4 @@
-# News board — Mon 21 Dec 13:14 Vilnius
+# News board — Mon 21 Dec 13:17 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -15,6 +15,9 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **60** 🇺🇸 📹 **Swimmer missing SoCal beach** — A swimmer is missing after being pulled out to sea at a popular Southern California beach destination.
   - Angle: Swimmer missing after being pulled out to sea at popular SoCal beach destination · Show: rescue boats searching ocean
   - 2 outlets · first report 18 h ago · [news](https://news.google.com/rss/articles/CBMipgFBVV95cUxPZ1lSZmV6UWR1Z2FnOGhjZmdLRW05MDRZZkRpT3I2aWtscVFQa2NZc2YxRGp5bHM0ZzN3dFFOX2NRLTNEcEZJa3d3bnFXVk5Fd3dzWEZhVXRkTndCMzlHcEFUN1p3WXNodTIwa0kwRlhwV3BUUUZmLV9oczVwSFItQjVzUTlvTV9RTm12QmxTNlhSTFh2UUFoUWE2em5MRFVsSUk3dGRB?oc=5)
+- **56** 🇺🇸 📹 **Sunset Cliffs San Diego missing swimmer search suspended** — The US Coast Guard suspended its active search for a missing swimmer off Sunset Cliffs in San Diego after an exhaustive multi-agency effort.
+  - Angle: Coast Guard suspends search for missing swimmer off Sunset Cliffs in San Diego · Show: Coast Guard search helicopter and coastline · Next: Search updates
+  - 11 outlets · first report 37 h ago · [news](https://news.google.com/rss/articles/CBMinAFBVV95cUxNZmV4dGd3SmoxeG1yY1NrQTdjZmt2ckhTVFZTUmoxd0JTdzIyeGVSNV9iZlpiQkExakRCVDBfXzVnc0hWM1VLQkx0aFYwRGNLb0o0U3ppaHFSY2VhdzNSQThEMVpYVXFtc2hfaTFMalladGNwMDZjODB6MFV6anpEOXZfX0lGMHlmMEFPT1R1aFJPNnBaX25uLWY4SmzSAbgBQVVfeXFMTnVjMmNiZ0VBM01jRXZDcmNFWF9Rd01RTS1sdkhLOHA1RlhHb1FQcUVfbHFnbWQxcXdMWXlWWlloeS1Hc3hiSW51c0hkRFUxTUM1MFotbkRiZFJER0Q2aTVsUzFFVVJrcF9PYlZDWV95UTV5UEJHU0phWTAxc3lrM0tNcGhNLXR4cjZOcVZVZDZpTU12c2o4M1RXTC12Mk1jSVY5cHBlWTNKLUFnR05sLUdnbjJERVNIOQ?oc=5)
 - **46** 🇺🇸 📹 **North Carolina crash child saved** — A child was saved by a restraint in a North Carolina crash that killed an impaired driver.
   - Angle: Child Saved by Restraint in Crash That Killed Impaired Driver · Show: crash aftermath photos
   - 4 outlets · first report 43 h ago · [news](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRGZmNW5pVEZDZktFV18zYTlYRGZKWTRSME5tNlhsYl9xX0VPcGM5V2d1eWRKU0lRT1ZCcy1rOHhZTnRzVFdUQktCZUd1TzVHSE1zYjQ3ajl4TEd5SkY1Ri13dkYzc2VWOGN5cUJMTnhlRF9nQWtzUFpwUVdVQjEzTFA3Ml8xOUlB0gGIAUFVX3lxTE9tMVBtU0F4am9GcU4zR3VxYlFhOWlrRGxRZFJMMEFqZ0FMcG5mMW9PWld1eDYyY1dPQWJhdnBfSVFhWmttY2l3T3BFUUd1a3dsc3ZUaTBZNFBMSnhkNHhqams4ZmZqclFNTzV2OElNWDJNZG0wcEpESElCVWdFWk5WV3VmU1hDSUc?oc=5)

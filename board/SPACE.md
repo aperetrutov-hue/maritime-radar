@@ -1,4 +1,4 @@
-# News board — Mon 21 Dec 13:14 Vilnius
+# News board — Mon 21 Dec 13:17 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -11,13 +11,13 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 0 outlets · first report 13 h ago · YT best: NASASpaceflight 876K in 2.7h · [news](https://youtu.be/HP8cnsgYsn8)
 - **94** 🇺🇸 🎥 **SpaceX Starship Flight 16 launch scrubbed** — SpaceX aborted the historic Starship Flight 16 double-catch launch attempt in Texas due to a propellant leak.
   - Angle: SpaceX Starship Flight 16 Launch Scrubbed Due to Propellant Leak · Show: rocket launch pad video · Next: Starship Flight 16 launch retry
-  - 42 outlets · first report 32 h ago · YT best: Everyday Astronaut 1.2M in 12h · [news](https://news.google.com/rss/articles/CBMixgFBVV95cUxQQUc2bWlmT3A1cldpMWJkdlFDMlBla3MxZ0tyc3dMY1lZUngxVWZ0SkNxclpvS2ZyRUxmM0JMaXFMTjh3Sm9kNU44ejVqYW11VGI4WUhCS25uTkJIZGR0M3VvUnprM0ZPTVYzTUNpdFFzV3JlUDdxV1F0ckMta3VoNm9yUEZJbEh4a2M0ZmFSdmxaWVI2UkVtQzEzclc2eEVkTzBtc0F1dVZaQmpWUEdidTY4R0ZlUVd6NE4yRzZlYk05OGw4dWc?oc=5)
+  - 42 outlets · first report 33 h ago · YT best: Everyday Astronaut 1.2M in 12h · [news](https://news.google.com/rss/articles/CBMixgFBVV95cUxQQUc2bWlmT3A1cldpMWJkdlFDMlBla3MxZ0tyc3dMY1lZUngxVWZ0SkNxclpvS2ZyRUxmM0JMaXFMTjh3Sm9kNU44ejVqYW11VGI4WUhCS25uTkJIZGR0M3VvUnprM0ZPTVYzTUNpdFFzV3JlUDdxV1F0ckMta3VoNm9yUEZJbEh4a2M0ZmFSdmxaWVI2UkVtQzEzclc2eEVkTzBtc0F1dVZaQmpWUEdidTY4R0ZlUVd6NE4yRzZlYk05OGw4dWc?oc=5)
 - **94** 🇺🇸 🎥 **SpaceX Starship Flight 16 scrubbed** — SpaceX scrubbed the Flight 16 launch of its Starship rocket due to a ground-side pad leak.
   - Angle: SpaceX Scrubs Starship Flight 16 Launch Due to Ground Pad Leak · Show: Starship on launchpad · Next: Next launch attempt
   - 0 outlets · first report 14 h ago · YT best: Everyday Astronaut 1.2M in 12h · [news](https://youtu.be/kzja17_1Lmc)
-- **94** 🇺🇸 🎥 **SpaceX Starship Flight 16 scrub** — SpaceX Starship Flight 16 launch is scrubbed due to a ground-side pad leak.
-  - Angle: SpaceX Starship Flight 16 launch scrubbed due to ground leak · Show: launch pad footage · Next: Launch retry
-  - 44 outlets · first report 29 h ago · YT best: Spaceflight Now 295K in 14.2h · [news](https://youtu.be/kzja17_1Lmc)
+- **94** 🇺🇸 🎥 **SpaceX Starship Flight 16 fuel leak scrub** — SpaceX was forced to abort the historic launch countdown for Starship Flight 16 in Texas after a propellant fuel leak halted operations.
+  - Angle: SpaceX aborts Starship Flight 16 launch attempt in Texas after propellant leak · Show: Starship rocket on pad with vapor leak · Next: Starship Flight 16 launch retry
+  - 55 outlets · first report 29 h ago · YT best: Spaceflight Now 295K in 14.3h · [news](https://news.google.com/rss/articles/CBMic0FVX3lxTFB0Rl90MTg1ZF9NLXk4c3MweDlZWmxTVU5IalhMUGt0dk9XQWwyV2RvWlZZZUp5dC1FNXpkeEJqTlV1N3pMaExvTVE2aXlfUmF3VlN2Nk12c0RsSndJbU1MYXJNUHBlRWpzT2RaZk9CSmxzZG8?oc=5)
 - **94** 🇺🇸 🎥 **SpaceX Starship Flight 16 scrubbed** — SpaceX scrubbed the Starship Flight 16 launch attempt due to a ground-side pad leak.
   - Angle: SpaceX Starship Flight 16 launch scrubbed due to ground side pad leak · Show: rocket launch pad live stream · Next: Launch retry
   - 0 outlets · first report 14 h ago · YT best: Everyday Astronaut 1.2M in 12.5h · [news](https://youtu.be/kzja17_1Lmc)
@@ -32,7 +32,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 5 outlets · first report 32 h ago · YT best: NASASpaceflight 133K in 12h · [news](https://news.google.com/rss/articles/CBMi9gFBVV95cUxPSzNEZDJ6ZXFWWWFSZWdnZ09IbG1Xc0YxNl9xemg2cGwyWXVjVk5kMXhrNUpZajdJUTZjbmZNejJ3VkFXS0hEZjF3TWdYWlN2U3MtZ0M5eUkyeE5lWlBKVGhlUHo3bEtyV3BHb3k1MXl1RmQ4VF9GeEtSb3ZMWGFYeU9VdXl2VUw3dm5md2lzbEV1RTdoVjdYTE4zWW9kS3JvaHZUWGlRajloN05NM0J1b1BLdjRzMm1ONXFGalM2RmtpMl9NUkxyM2RDQXJrbzNYVUR3aWtJNnNGZzllRmZzT2ppSGw4R0Q3eFQ5U1piQk9BQlNkOFE?oc=5)
 - **74** 🇺🇸 🎥 **SpaceX Starship Flight 16 double catch** — SpaceX aims for a historic double catch test during the 16th Starship rocket flight test.
   - Angle: SpaceX aims again for double catch on Starship rocket launch · Show: Starship rocket stack · Next: Starship Flight 16 launch attempt
-  - 26 outlets · first report 32 h ago · [news](https://news.google.com/rss/articles/CBMixgFBVV95cUxQQUc2bWlmT3A1cldpMWJkdlFDMlBla3MxZ0tyc3dMY1lZUngxVWZ0SkNxclpvS2ZyRUxmM0JMaXFMTjh3Sm9kNU44ejVqYW11VGI4WUhCS25uTkJIZGR0M3VvUnprM0ZPTVYzTUNpdFFzV3JlUDdxV1F0ckMta3VoNm9yUEZJbEh4a2M0ZmFSdmxaWVI2UkVtQzEzclc2eEVkTzBtc0F1dVZaQmpWUEdidTY4R0ZlUVd6NE4yRzZlYk05OGw4dWc?oc=5)
+  - 26 outlets · first report 33 h ago · [news](https://news.google.com/rss/articles/CBMixgFBVV95cUxQQUc2bWlmT3A1cldpMWJkdlFDMlBla3MxZ0tyc3dMY1lZUngxVWZ0SkNxclpvS2ZyRUxmM0JMaXFMTjh3Sm9kNU44ejVqYW11VGI4WUhCS25uTkJIZGR0M3VvUnprM0ZPTVYzTUNpdFFzV3JlUDdxV1F0ckMta3VoNm9yUEZJbEh4a2M0ZmFSdmxaWVI2UkVtQzEzclc2eEVkTzBtc0F1dVZaQmpWUEdidTY4R0ZlUVd6NE4yRzZlYk05OGw4dWc?oc=5)
 - **74** 🇺🇸 🎥 **SpaceX Starship Kennedy Space Center** — SpaceX moves the massive Super Heavy booster to Kennedy Space Center for the first-ever Florida Starship launch.
   - Angle: SpaceX Fuels Up Starship Super Heavy Booster Ahead of Historic Florida Launch · Show: rocket booster photos · Next: First Starship launch attempt from Florida
   - 3 outlets · first report 32 h ago · YT best: NASASpaceflight 141K in 14.2h · [news](https://news.google.com/rss/articles/CBMi9gFBVV95cUxPSzNEZDJ6ZXFWWWFSZWdnZ09IbG1Xc0YxNl9xemg2cGwyWXVjVk5kMXhrNUpZajdJUTZjbmZNejJ3VkFXS0hEZjF3TWdYWlN2U3MtZ0M5eUkyeE5lWlBKVGhlUHo3bEtyV3BHb3k1MXl1RmQ4VF9GeEtSb3ZMWGFYeU9VdXl2VUw3dm5md2lzbEV1RTdoVjdYTE4zWW9kS3JvaHZUWGlRajloN05NM0J1b1BLdjRzMm1ONXFGalM2RmtpMl9NUkxyM2RDQXJrbzNYVUR3aWtJNnNGZzllRmZzT2ppSGw4R0Q3eFQ5U1piQk9BQlNkOFE?oc=5)

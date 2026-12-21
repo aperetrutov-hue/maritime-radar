@@ -1,4 +1,4 @@
-# News board — Mon 21 Dec 13:14 Vilnius
+# News board — Mon 21 Dec 13:17 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -6,6 +6,9 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **74** 🇺🇸 🎥 **1880 Lake Superior shipwreck found intact** — A 146-year-old shipwreck that sank in Lake Superior in 1880 has been discovered intact and upright in remarkably good condition.
   - Angle: 146-Year-Old Shipwreck Found Intact and Upright in Lake Superior in Remarkable Condition · Show: underwater intact shipwreck footage · Next: archaeological survey release
   - 9 outlets · first report 39 h ago · YT best: En Pocas Historias 472 in 13.5h · [news](https://news.google.com/rss/articles/CBMif0FVX3lxTE1VeGZGbU05WUstbURzYjZDdWg1d05UQ3M2b1BSbGNjRkZ1VllMc2JyVkpBRVRubUZxcEpNOEQ2NzR4aVFIaGJuaXdvTmRtLWUtTDlwXzFLR0lINEtjR1AwckJyZXlLRjV4MXBuRHA5aEhZMVlDVHpReFFMZi0wQ3M?oc=5)
+- **74** 🇺🇸 🎥 **Lake Superior 1880 shipwreck found intact** — Explorers discovered the 1880 Lake Superior shipwreck 'Tom Boy' intact and upright on the lake floor after 145 years.
+  - Angle: Remarkable Discovery: 1880 Lake Superior Shipwreck Found Intact and Upright After 145 Years · Show: underwater shipwreck footage · Next: Marine archaeologist analysis
+  - 8 outlets · first report 39 h ago · YT best: En Pocas Historias 474 in 14.1h · [news](https://news.google.com/rss/articles/CBMif0FVX3lxTE1VeGZGbU05WUstbURzYjZDdWg1d05UQ3M2b1BSbGNjRkZ1VllMc2JyVkpBRVRubUZxcEpNOEQ2NzR4aVFIaGJuaXdvTmRtLWUtTDlwXzFLR0lINEtjR1AwckJyZXlLRjV4MXBuRHA5aEhZMVlDVHpReFFMZi0wQ3M?oc=5)
 - **74** 🇺🇸 🎥 🟢 open field **New Orleans riverboat tanker collision** — All passengers and crew were safely rescued after a New Orleans riverboat sank following a collision with a tanker on the Mississippi River.
   - Angle: Miracle Rescue: All Persons Accounted For After New Orleans Riverboat Sinks in Tanker Collision · Show: sinking riverboat rescue · Next: Coast Guard investigation report
   - 2 outlets · first report 37 h ago · [news](https://news.google.com/rss/articles/CBMipAFBVV95cUxPek41NDJkQzhoRExGSVh1a2VOUWQzNkdrRzU3Mk1nRVdHOVRET3dwLTVaN25yRGVLcy1YYnVhS3JQSXptbXIwcmhGUDZfV1Y3bEhQS1IyRVZtUTFPcm1FMlZPeWdoaVFZNmxneE9TQ0ItR0RKR1I2Zm1KeVR1SXJLZzgxbzdsbHU3YkZlY0VWZTBhNnZwUklabk1RMDg5aDBZb1lsZNIBqgFBVV95cUxQWFhpaU15cE1tOHdQSHo1TjZEVExVMERBMERIcE9YNzIwTmttd0pnaFlYTFB3Z3RmcWtoa3pQUE54cGxJSmZjOEpTODdsUHlrcko1dDlHN3ZHOHJERnp1Q3RfN2JKdnVoX1ZSckl0d2lQOUZlTERYRXN1Ynd5b1hjZXRfV0JHS0xSVEFrdlF3UUNRbUZtYXc2d2pyVGRuaC0tUlJHam1vdm1Wdw?oc=5)
@@ -54,9 +57,9 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **60** 🇺🇸 📹 **Sunset Cliffs San Diego missing swimmer search suspended** — The Coast Guard suspended the search for a missing swimmer off Sunset Cliffs in San Diego.
   - Angle: Coast Guard suspends search for missing swimmer off Sunset Cliffs · Show: Coast Guard boats searching off cliffs
   - 6 outlets · first report 15 h ago · [news](https://news.google.com/rss/articles/CBMinAFBVV95cUxNZmV4dGd3SmoxeG1yY1NrQTdjZmt2ckhTVFZTUmoxd0JTdzIyeGVSNV9iZlpiQkExakRCVDBfXzVnc0hWM1VLQkx0aFYwRGNLb0o0U3ppaHFSY2VhdzNSQThEMVpYVXFtc2hfaTFMalladGNwMDZjODB6MFV6anpEOXZfX0lGMHlmMEFPT1R1aFJPNnBaX25uLWY4SmzSAbgBQVVfeXFMTnVjMmNiZ0VBM01jRXZDcmNFWF9Rd01RTS1sdkhLOHA1RlhHb1FQcUVfbHFnbWQxcXdMWXlWWlloeS1Hc3hiSW51c0hkRFUxTUM1MFotbkRiZFJER0Q2aTVsUzFFVVJrcF9PYlZDWV95UTV5UEJHU0phWTAxc3lrM0tNcGhNLXR4cjZOcVZVZDZpTU12c2o4M1RXTC12Mk1jSVY5cHBlWTNKLUFnR05sLUdnbjJERVNIOQ?oc=5)
-- **60** 🇺🇸 📹 **Sunset Cliffs missing swimmer search suspended** — The Coast Guard suspends the search for a missing swimmer off Sunset Cliffs in San Diego.
-  - Angle: Coast Guard Suspends Search for Missing Swimmer Off Sunset Cliffs · Show: Coast Guard search helicopter · Next: Recovery updates
-  - 5 outlets · first report 18 h ago · [news](https://news.google.com/rss/articles/CBMinAFBVV95cUxNZmV4dGd3SmoxeG1yY1NrQTdjZmt2ckhTVFZTUmoxd0JTdzIyeGVSNV9iZlpiQkExakRCVDBfXzVnc0hWM1VLQkx0aFYwRGNLb0o0U3ppaHFSY2VhdzNSQThEMVpYVXFtc2hfaTFMalladGNwMDZjODB6MFV6anpEOXZfX0lGMHlmMEFPT1R1aFJPNnBaX25uLWY4SmzSAbgBQVVfeXFMTnVjMmNiZ0VBM01jRXZDcmNFWF9Rd01RTS1sdkhLOHA1RlhHb1FQcUVfbHFnbWQxcXdMWXlWWlloeS1Hc3hiSW51c0hkRFUxTUM1MFotbkRiZFJER0Q2aTVsUzFFVVJrcF9PYlZDWV95UTV5UEJHU0phWTAxc3lrM0tNcGhNLXR4cjZOcVZVZDZpTU12c2o4M1RXTC12Mk1jSVY5cHBlWTNKLUFnR05sLUdnbjJERVNIOQ?oc=5)
+- **60** 🇺🇸 📹 **Carnival Sunrise cruise ship medical airlift** — The US Coast Guard successfully airlifted a woman from the Carnival Sunrise cruise ship near Miami the night before its scheduled return.
+  - Angle: Coast Guard airlifts woman from Carnival Sunrise near Miami · Show: coast guard helicopter airlift
+  - 2 outlets · first report 5 h ago · [news](https://news.google.com/rss/articles/CBMimAFBVV95cUxPd0Y4VFJKcWdTejhuMHRtUUwxdVBpQkZ2X0ZvNVZJVjZXQUk5ZWoxUnNvSnQ0NS1jdU12a1poemFROTZFYkMtYUZDTmNOaG5DLXN6VG51SkJsdzNreGwzeUd2dnNqdHJQSmRvTTRfeGZReHNGQ082MGJnVU9OQnE2OHcyLVVUajIwSU8xYk5mWi1teVpQR2pMcg?oc=5)
 - **56** 📹 **Lampedusa migrant boat hits rocks 19 dead** — At least 19 migrants are dead after a rubber boat hits rocks and sinks off the coast of Italy's Lampedusa Island.
   - Angle: Death toll rises to 19 after migrant boat hits rocks off Italy's Lampedusa Island · Show: migrant rescue operations at sea · Next: survivor interviews
   - 7 outlets · first report 44 h ago · [news](https://news.google.com/rss/articles/CBMie0FVX3lxTE80Z2VCZXNpYXhTdVM4WnllODRFQlljOXNWNGR3bzhwSFJzTHhuSEZEZTNfX3RjdGRUX3hla25waDFFc2t5TGhhSW8xV3pER01DTHR6ZG9FaWRzY21HYmota1h0RjhWZzg1UjhhWlZJQlVQRk0xbjcyR2pKVQ?oc=5)
@@ -75,8 +78,8 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **53** 📹 **Lampedusa migrant boat sinks 20 dead** — The death toll rose to 20 after a refugee boat carrying migrants sank off the coast of Lampedusa.
   - Angle: Death Toll Rises to 20 After Refugee Boat Sinks Off Lampedusa · Show: coast guard rescue boat and survivors
   - 2 outlets · first report 41 h ago · [news](https://news.google.com/rss/articles/CBMingFBVV95cUxPVl9JdWNSUkRxT1IzVnFQOExFaHp4V0FWbXFTQzlfQnB0dEM0VHYzR3o3OE5ENjdxOWJCV2JNVDliNHRSOC1XNGhwNm5mS2g4ZzdOOTVxUHdTOVB0N1I1VGlWV0tHRjRFV1pORUZuVGVkZW1LUEVZcHFTVU9xclo5cGZrb0pHdkN0N3FIUVBPU2pfOUVKV3BJWXU5eGRjZw?oc=5)
-- **52** 📹 **Cruise ship passenger missing Māhia** — New Zealand police made the difficult decision to suspend the search for a woman missing from a cruise ship off Māhia.
-  - Angle: Police Suspend Search for Woman Missing From Cruise Ship Off Māhia · Show: police rescue boat search
+- **52** 📹 **Cruise ship passenger missing off Mahia** — New Zealand police made the difficult decision to suspend the search for a female passenger missing from a cruise ship off Māhia.
+  - Angle: Police Suspend Search for Woman Missing From Cruise Ship Off New Zealand Coast · Show: police coast guard search · Next: Coroner's inquest
   - 2 outlets · first report 10 h ago · [news](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNYlpibWdTNXltaUJ2V1l4bWRMcHJPT05NekpVSENsYU80aXFmM2hNMzFkUlVNbkY4VDFOWTFNeV9ua3AxTW1YRVc3SFQzRGR4VDBScTc0WnBqSEJzWVhUeVdQbG0xaEpZeWY3Q0JsM2hobjJwb0RFWjFCZFlvZ3RKQ1cyTERCWUxPeXdseG5HWVhBeFlWV2lJcUVMRTVOa3hVQ3VrQmtNaXpXR1BUdVRGZGJ5NGl5UHZSaGhLZ29kakxuczlkT2cxU3hIUHEydWxGbko4THM1TTROTUpIeENKdlNvUQ?oc=5)
 - **52** 📹 **Missing cruise ship passenger Mahia search suspended** — Police made the difficult decision to suspend the search for a woman missing from a cruise ship off Mahia.
   - Angle: Police Suspend Search For Missing Cruise Ship Passenger Off Mahia · Show: cruise ship and rescue boat footage
@@ -114,9 +117,6 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **51** 📹 **Seven wedding guests drown boat River Benue** — Seven wedding guests drown after a boat capsizes and sinks in the River Benue.
   - Angle: Seven Wedding Guests Drown After Boat Sinks in River Benue · Show: River Benue rescue boats · Next: body recovery update
   - 4 outlets · first report 18 h ago · [news](https://news.google.com/rss/articles/CBMilAFBVV95cUxPUVIwMG43b2VSRkpBWTFBWHJlTXdzY2VxWWNGOVZ1eWYwTTVIZnVERVpFU3hQZlF6N19mSHJRa0RwbXBCV2RQSGNZMVdaZnZaVXJ6cWlaZjR0dlktZ292eVlHSHpCZVdQRGVNSGM2WEx3cGNLZHJmZVc0RTV5LTQ5ZWZOeVEwSFVXQ2pSVnNocnN3X1o2?oc=5)
-- **51** 📹 **Nasarawa wedding boat accident River Benue** — Seven wedding guests drown after a boat sinks in the River Benue in Nasarawa state.
-  - Angle: Seven wedding guests drown as boat sinks in River Benue in Nasarawa · Show: River Benue search boats · Next: Search operation update
-  - 7 outlets · first report 19 h ago · [news](https://news.google.com/rss/articles/CBMif0FVX3lxTFBYNVhOSmJTNWNyeXZvMktNVEtGU1NEVTVlNnlPVlFsZkVMTE9kTzN5NGhKVzlHTHVQajZrMjdrVlFTeGtHdGd3YktmajZsdnZqRlZnZ0x1aGlYbGgxMDJfY1J4UzF2WGZFeUIwem9TZW9DT1NjTFBQUjZJUnlXdnc?oc=5)
 - **50** 🇺🇸 📹 **Sunset Cliffs missing swimmer search suspended** — The Coast Guard suspended the search for a missing swimmer off Sunset Cliffs after two days of operations.
   - Angle: Coast Guard suspends multi-day search for missing swimmer off Sunset Cliffs · Show: Coast Guard boat searching ocean
   - 6 outlets · first report 35 h ago · [news](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNa3pMdDh6QUN4TEI4SzQ4enJNaWRiZmx3QlRDVTBOVGdiZ2Q1Y1hjYklpSVZGX0NBVWZpZlBNcGdKOUQ5TjdySzZ0dWZEQmhuZHJwcjZWbFYybUtFMTZ5azltZDFJYWFYN1Q5ZWVLa0l3NVROc19UM1kwTlhwclViQW9yaXNXd1Y3R2ZFRmZUN3hraW5vNWFTN1YxNTJpZU1PNWhFOTdTNkgtSGQwYmoxbmRkUkVHZ1g0MzFZTzllMVBqc3FMNEpYQXhuVGx0VEJwdURWQXVGTQ?oc=5)
@@ -140,7 +140,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 6 outlets · first report 40 h ago · [news](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNRUpnWGdHSlc3UWxFaHBfMW1LQTUxQzRxUEpTRUZNTmJVc0lFSU54OUZGazJkUEFYeGxBRzdjSUtrQzJsalFEeUU5ci1oOXhyRGQ2TjRjUU04Tll0MjVRVDJESmd3N3JjWmhlVUFmNWItbl9yWTNIYW5YSUROb1RsV1NjUnYtSVBZUzg4MklLUThxdkJ2NFZXYzd3SHExLUxOSktURERMdEdGazVMRmVuLWdqLTZyTWM5dFZOWmVGbGpXRlVxRVN1a1JQNlNSYlZSX1NvNHdCTERjX2xUQWc?oc=5)
 - **46** **Nasarawa boat mishap kills six one missing canoe** — A 16-passenger canoe capsized in Nasarawa, killing six people and leaving one missing.
   - Angle: Nasarawa River Boat Mishap Kills Six, One Missing as Canoe Capsizes · Show: river rescue boats
-  - 2 outlets · first report 19 h ago · [news](https://news.google.com/rss/articles/CBMimwFBVV95cUxQZ0I5S282aUN4RnBpenFXUDJHX0gxcUV1UlhjUV9JbHc3cjVaR1F2cGg0VVFfSlBKYVdXMi1KYVpDSFZxbzlua2ZhNTA5M1RlcUl2bjJMMHlGdU01VUlXMFJvZDZNOEc2ajVRaDMxVXllTEg1VDl6M0lVaF9FX0hWZnlwb252MWN3bzFvQ0sxYnUzOHJoVmhRc2hicw?oc=5)
+  - 2 outlets · first report 20 h ago · [news](https://news.google.com/rss/articles/CBMimwFBVV95cUxQZ0I5S282aUN4RnBpenFXUDJHX0gxcUV1UlhjUV9JbHc3cjVaR1F2cGg0VVFfSlBKYVdXMi1KYVpDSFZxbzlua2ZhNTA5M1RlcUl2bjJMMHlGdU01VUlXMFJvZDZNOEc2ajVRaDMxVXllTEg1VDl6M0lVaF9FX0hWZnlwb252MWN3bzFvQ0sxYnUzOHJoVmhRc2hicw?oc=5)
 - **46** **River Benue wedding boat sinking** — Seven wedding guests drowned when a boat sank in Nigeria's River Benue.
   - Angle: Seven wedding guests drown as boat sinks in River Benue in Nigeria · Show: river search photos
   - 3 outlets · first report 18 h ago · [news](https://news.google.com/rss/articles/CBMiggFBVV95cUxPT24wb1BJVlZUTlR6UkdJWnZxMGlkYms1RllsREtsZTZNNHpDSDZFUmsxUzdKazd6b2hqVVVyNFhXVFlVTHFnR0VDUWpmclFfdk5MRHlLTVhxc1dnUHN3WnhTb05oV3paVE8zbjlnSG1YMkxnc2IxNWloOW1XLUlJTjhn?oc=5)
@@ -156,9 +156,9 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **45** 📹 **Kleinmond lagoon boat capsizes 1 dead** — A 19-year-old man drowned after a boat carrying five people capsized at Kleinmond's Palmiet Lagoon.
   - Angle: 19-year-old man drowns after boat capsizes at Kleinmond’s Palmiet Lagoon · Show: lagoon search and rescue
   - 4 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMioAFBVV95cUxNWGlKdDluTG1hUEpTXzhUbGszUHB0WUR2ZGFvUGJMU1Z5TVQ1ZElfVmNibElzM2ZDV09yam03Y09Pcy1Gc1JxZ0FPcFpIbnJTQVhvSVQ4elZ5cFlheDNvS3dPVVhIckh4TDZzaWtYX3JrQ1BiVExRZVhwbXYySjJabVo4aVczN01iMnk1ZEdua2FhcGUwV3FZdlJLTUdmNjVp?oc=5)
-- **45** 📹 **Kleinmond lagoon boat capsizing** — A 19-year-old teenager drowns after a boat carrying five people capsizes at Kleinmond lagoon.
-  - Angle: Teenager Dies After Boat Carrying Five People Capsizes Near Kleinmond · Show: lagoon search area · Next: Police recovery update
-  - 11 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMioAFBVV95cUxNWGlKdDluTG1hUEpTXzhUbGszUHB0WUR2ZGFvUGJMU1Z5TVQ1ZElfVmNibElzM2ZDV09yam03Y09Pcy1Gc1JxZ0FPcFpIbnJTQVhvSVQ4elZ5cFlheDNvS3dPVVhIckh4TDZzaWtYX3JrQ1BiVExRZVhwbXYySjJabVo4aVczN01iMnk1ZEdua2FhcGUwV3FZdlJLTUdmNjVp?oc=5)
+- **45** 📹 **Kleinmond lagoon boat capsizes teen drowns** — A 19-year-old teenager drowned after a boat carrying five people capsized at Kleinmond's Palmiet Lagoon.
+  - Angle: Teenager Drowns After Boat Carrying Five Capsizes at Palmiet Lagoon · Show: lagoon search photos · Next: Drowning inquest findings
+  - 10 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMioAFBVV95cUxNWGlKdDluTG1hUEpTXzhUbGszUHB0WUR2ZGFvUGJMU1Z5TVQ1ZElfVmNibElzM2ZDV09yam03Y09Pcy1Gc1JxZ0FPcFpIbnJTQVhvSVQ4elZ5cFlheDNvS3dPVVhIckh4TDZzaWtYX3JrQ1BiVExRZVhwbXYySjJabVo4aVczN01iMnk1ZEdua2FhcGUwV3FZdlJLTUdmNjVp?oc=5)
 - **45** 📹 **Kleinmond lagoon boat capsizes teenager drowns** — A 19-year-old teenager drowned after a boat carrying five people capsized at South Africa's Kleinmond Palmiet Lagoon.
   - Angle: 19-Year-Old Teenager Drowns After Boat Capsizes at Kleinmond's Palmiet Lagoon · Show: lagoon search rescue boats
   - 8 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMingFBVV95cUxNdHd0SUE3b2tLaUZGdlQ2NTh0aUw2RWJGWjVRYkpyTWIyZmNnaHV5eUx4RTZNdUNRbXQyLUwwTEpyMS1icDRqSG9UaWFSc2tYWDB5aFJaT1NVbmNtdW1oeGJESU4weEYtdzZsNUtWb2RtRk5mSFlWS3ZMaF85OEhYbkJoWmVOQk0wQ3VOZ1hpZi1MZFZ1SVN1d3F3UjdZdw?oc=5)
@@ -182,7 +182,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 9 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUzdfRDhTY1EyNjIxZEU1NXF1Q2xDdFp1OTEyTXFjbkFOZU51dktEYVhWV29YN25LWmttWjJJOWJqRHRFUTAxNV9Oamx0M0k4OTlaWXVLRTZxV2VGdTRKRFNEM3p4ZGVwbzNtQmZ6MW9meTBObWV4d0lhSnVIeGoxNlh3UzA2QUhjZ2RQY0xTYnk4SmdSaFl4alJEQjFhMF9ONVYwdWFDa244UVAwNDM0LUcwN0NBQm14TG1tTjU3X1ZvbU9teUZkT1VrNk5GOXViS0piWURn?oc=5)
 - **45** 📹 **Nasarawa River Benue boat accident 7 drown** — Seven wedding guests tragically drowned when their boat capsized and sank in the River Benue within Nasarawa State.
   - Angle: Seven wedding guests drown as boat sinks in River Benue in Nasarawa · Show: River Benue rescue search
-  - 6 outlets · first report 19 h ago · [news](https://news.google.com/rss/articles/CBMiggFBVV95cUxNdjJkQURmeUlQeXBVTnJDanNJQzRXQXU1VXNrRWRma2RycWlINDE2Vk1VMUFxRnZteFg0WkFUT1NYQUFodzVqN2MzeklxNXlnN0x6NTBOYkNDMmlwaHpTQlp4UjhFdDhscFlrTkRRYW9pQzVJNDBNaW5PQWRTdUdpR1dR?oc=5)
+  - 6 outlets · first report 20 h ago · [news](https://news.google.com/rss/articles/CBMiggFBVV95cUxNdjJkQURmeUlQeXBVTnJDanNJQzRXQXU1VXNrRWRma2RycWlINDE2Vk1VMUFxRnZteFg0WkFUT1NYQUFodzVqN2MzeklxNXlnN0x6NTBOYkNDMmlwaHpTQlp4UjhFdDhscFlrTkRRYW9pQzVJNDBNaW5PQWRTdUdpR1dR?oc=5)
 - **45** 📹 **Palmiet Lagoon Kleinmond boat capsize drowning** — A 19-year-old teenager drowns after a boat carrying five people capsizes on the Palmiet Lagoon in Kleinmond, South Africa.
   - Angle: 19-Year-Old Teen Drowns After Boat Capsizes on Palmiet Lagoon in Kleinmond · Show: rescue boats on lagoon water · Next: inquest findings
   - 6 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUzdfRDhTY1EyNjIxZEU1NXF1Q2xDdFp1OTEyTXFjbkFOZU51dktEYVhWV29YN25LWmttWjJJOWJqRHRFUTAxNV9Oamx0M0k4OTlaWXVLRTZxV2VGdTRKRFNEM3p4ZGVwbzNtQmZ6MW9meTBObWV4d0lhSnVIeGoxNlh3UzA2QUhjZ2RQY0xTYnk4SmdSaFl4alJEQjFhMF9ONVYwdWFDa244UVAwNDM0LUcwN0NBQm14TG1tTjU3X1ZvbU9teUZkT1VrNk5GOXViS0piWURn?oc=5)
@@ -194,13 +194,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 4 outlets · first report 18 h ago · [news](https://news.google.com/rss/articles/CBMilAFBVV95cUxPUVIwMG43b2VSRkpBWTFBWHJlTXdzY2VxWWNGOVZ1eWYwTTVIZnVERVpFU3hQZlF6N19mSHJRa0RwbXBCV2RQSGNZMVdaZnZaVXJ6cWlaZjR0dlktZ292eVlHSHpCZVdQRGVNSGM2WEx3cGNLZHJmZVc0RTV5LTQ5ZWZOeVEwSFVXQ2pSVnNocnN3X1o2?oc=5)
 - **45** 📹 **River Benue boat disaster** — Seven wedding guests drowned and one is missing after their canoe capsized in River Benue, Nasarawa.
   - Angle: Seven Wedding Guests Drown as Boat Capsizes in River Benue · Show: River Benue search scene
-  - 7 outlets · first report 19 h ago · [news](https://news.google.com/rss/articles/CBMif0FVX3lxTFBYNVhOSmJTNWNyeXZvMktNVEtGU1NEVTVlNnlPVlFsZkVMTE9kTzN5NGhKVzlHTHVQajZrMjdrVlFTeGtHdGd3YktmajZsdnZqRlZnZ0x1aGlYbGgxMDJfY1J4UzF2WGZFeUIwem9TZW9DT1NjTFBQUjZJUnlXdnc?oc=5)
-- **45** 🇺🇸 **Boat fire Vieques investigation** — Authorities investigate a suspicious boat fire in Vieques.
-  - Angle: Boat Fire Under Investigation in Vieques · Show: burned boat wreckage · Next: Fire marshal report
-  - 2 outlets · first report 32 h ago · [news](https://news.google.com/rss/articles/CBMirAFBVV95cUxNUHh5b0w1YUNvNnZheHJRZkhZZ2ZLNW05dUd4QkFVb0RXNXFzTE1VcE1ROERtb0ctSktVNXhVS2w4cUxkaXc0SGx5UVZWQUF0RE1HNkZmSjJnWC1yTFc2NmJBM0JEbHFhRldGcmRnSVVxS1pkYm5QN1RfZzkyeDBNd2Fxdm52UkcxMklKN0lxNi1WUmxsbFppY0ZXRzhPb2FTcENMY1kwQ2FhR1hE0gGyAUFVX3lxTE8xd3dyY1N2VGxCVFN4WkhTT2F1bzJKQU1PZy03VFhxUmVpZ0I1MGgwOHBpRVphQU5SYjJTOWptNWoxbWN3RGlrRF84TnBoMTJ4VEgwSUZaZ3ZPR3ViOTNtOFU1NVRnVzRzX3ZJaWtHMlY5ZXNiTWZNMzlsbUZzS0JLRDBXTU9yZnJCS0J0WGtJYjBSVlBuTUF4X3pBSWVuaEhHeW1UMnd6U0t1UUcwclQ3THc?oc=5)
-- **45** 📹 **Ferry crashes into Kuala Perlis terminal** — A ferry carrying 66 vehicles crashes into the Kuala Perlis terminal, hitting a bay set for an official launch.
-  - Angle: Ferry Carrying 66 Vehicles Crashes Into Kuala Perlis Terminal in Malaysia · Show: damaged ferry and terminal · Next: Terminal damage assessment
-  - 2 outlets · first report 11 h ago · [news](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYVQ5Yl9CTE5VR21YR3B6cjcxbFZqeFM2RFVwaFJOWVNYZThBQmpGdlRqUVhmTUxsUVJ1ZEVBd01UcVNLWDlpaVB5WkozTUYxLUlxd3JoUW9fa0FuZWVBZWJXTzdMQ0xRQ0lCQ0NUM1FtUnUxVDZfX1JxQ3FZbm9Lb2pOX29yQ29tVVphSmlhazBwaDJLZzEwQ0g1c05TS3c1MGl6NXNiNUt5T21KRXE3d1NZbXVfQmhY?oc=5)
+  - 7 outlets · first report 20 h ago · [news](https://news.google.com/rss/articles/CBMif0FVX3lxTFBYNVhOSmJTNWNyeXZvMktNVEtGU1NEVTVlNnlPVlFsZkVMTE9kTzN5NGhKVzlHTHVQajZrMjdrVlFTeGtHdGd3YktmajZsdnZqRlZnZ0x1aGlYbGgxMDJfY1J4UzF2WGZFeUIwem9TZW9DT1NjTFBQUjZJUnlXdnc?oc=5)
 - **43** 📹 **Lampedusa migrant shipwreck 19 dead** — At least 19 people, including 9 children, died after a migrant boat crashed into rocks off the coast of Lampedusa, Italy.
   - Angle: At least 19 dead, including 9 children, after migrant boat crashes into rocks off Lampedusa · Show: rescue boat and coast guard · Next: search and rescue updates
   - 6 outlets · first report 44 h ago · [news](https://news.google.com/rss/articles/CBMihgFBVV95cUxQbW92MXBOWGpHZ1pRS3dyLXdvcklKb3RCN29LMlpmRFU2RS0yYjUxWmhuckdsdUc3NVpQUkIyYWFtUFVQMU4yRUF2N0VqUnhwcEN0elVUdmQ2VjhUTUR3U3N2SlBXQ3RSZldZQzJVcVd6MjFIeUhDTHBUM2RmTmc1S3NfdjBiQQ?oc=5)
@@ -219,15 +213,18 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **41** 📹 **RoRo ferry terminal crash Malaysia** — A RoRo ferry carrying 66 vehicles crashed into the Kuala Perlis terminal in Malaysia, causing RM300,000 in damage.
   - Angle: RoRo Ferry Carrying 66 Vehicles Crashes Into Kuala Perlis Terminal · Show: damaged ferry at dock
   - 2 outlets · first report 32 h ago · [news](https://news.google.com/rss/articles/CBMidEFVX3lxTFB1cmVialJSYTlnNjNCTjFwUHdDYS11eEcxZGNTYjZTYk1YLXF0YWYzbFZFdTJVUndNQjNqVnhhX29UZ3dXdldYdWtuSl9EN3RILUs3T3Q0WHRVQlZ5OWVBa05INjNIcFYzY29oZVQ3YlloNXdX?oc=5)
+- **40** **Kleinmond lagoon teen drowning** — A 19-year-old teenager drowned after a boat carrying five people capsized at the Palmiet Lagoon in South Africa.
+  - Angle: 19-Year-Old Teen Drowns After Boat Carrying Five Capsizes at Kleinmond Lagoon · Show: lagoon search aftermath · Next: Inquest findings
+  - 2 outlets · first report 23 h ago · [news](https://news.google.com/rss/articles/CBMioAFBVV95cUxNWGlKdDluTG1hUEpTXzhUbGszUHB0WUR2ZGFvUGJMU1Z5TVQ1ZElfVmNibElzM2ZDV09yam03Y09Pcy1Gc1JxZ0FPcFpIbnJTQVhvSVQ4elZ5cFlheDNvS3dPVVhIckh4TDZzaWtYX3JrQ1BiVExRZVhwbXYySjJabVo4aVczN01iMnk1ZEdua2FhcGUwV3FZdlJLTUdmNjVp?oc=5)
 - **40** **Police suspend search missing cruise ship passenger Mahia** — Police suspended the search for a woman who went missing from a cruise ship off the coast of Mahia.
   - Angle: Police Suspend Search for Woman Missing From Cruise Ship Off Mahia · Show: search boats ocean
   - 2 outlets · first report 9 h ago · [news](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNYlpibWdTNXltaUJ2V1l4bWRMcHJPT05NekpVSENsYU80aXFmM2hNMzFkUlVNbkY4VDFOWTFNeV9ua3AxTW1YRVc3SFQzRGR4VDBScTc0WnBqSEJzWVhUeVdQbG0xaEpZeWY3Q0JsM2hobjJwb0RFWjFCZFlvZ3RKQ1cyTERCWUxPeXdseG5HWVhBeFlWV2lJcUVMRTVOa3hVQ3VrQmtNaXpXR1BUdVRGZGJ5NGl5UHZSaGhLZ29kakxuczlkT2cxU3hIUHEydWxGbko4THM1TTROTUpIeENKdlNvUQ?oc=5)
 - **40** **Nasarawa boat mishap six dead** — A 16-passenger canoe capsized in Nasarawa, killing six people and leaving one missing.
   - Angle: Nasarawa Boat Mishap Kills Six, Leaving One Missing After Canoe Capsizes · Show: river search photos
-  - 2 outlets · first report 19 h ago · [news](https://news.google.com/rss/articles/CBMimwFBVV95cUxQZ0I5S282aUN4RnBpenFXUDJHX0gxcUV1UlhjUV9JbHc3cjVaR1F2cGg0VVFfSlBKYVdXMi1KYVpDSFZxbzlua2ZhNTA5M1RlcUl2bjJMMHlGdU01VUlXMFJvZDZNOEc2ajVRaDMxVXllTEg1VDl6M0lVaF9FX0hWZnlwb252MWN3bzFvQ0sxYnUzOHJoVmhRc2hicw?oc=5)
+  - 2 outlets · first report 20 h ago · [news](https://news.google.com/rss/articles/CBMimwFBVV95cUxQZ0I5S282aUN4RnBpenFXUDJHX0gxcUV1UlhjUV9JbHc3cjVaR1F2cGg0VVFfSlBKYVdXMi1KYVpDSFZxbzlua2ZhNTA5M1RlcUl2bjJMMHlGdU01VUlXMFJvZDZNOEc2ajVRaDMxVXllTEg1VDl6M0lVaF9FX0hWZnlwb252MWN3bzFvQ0sxYnUzOHJoVmhRc2hicw?oc=5)
 - **40** **Nasarawa River Benue boat mishap** — Seven wedding guests drowned and one remains missing after a 16-passenger canoe capsized in River Benue, Nasarawa.
   - Angle: Seven Wedding Guests Drown After Boat Capsizes in Nigeria's River Benue · Show: river search photos · Next: Recovery operations update
-  - 6 outlets · first report 19 h ago · [news](https://news.google.com/rss/articles/CBMif0FVX3lxTFBYNVhOSmJTNWNyeXZvMktNVEtGU1NEVTVlNnlPVlFsZkVMTE9kTzN5NGhKVzlHTHVQajZrMjdrVlFTeGtHdGd3YktmajZsdnZqRlZnZ0x1aGlYbGgxMDJfY1J4UzF2WGZFeUIwem9TZW9DT1NjTFBQUjZJUnlXdnc?oc=5)
+  - 6 outlets · first report 20 h ago · [news](https://news.google.com/rss/articles/CBMif0FVX3lxTFBYNVhOSmJTNWNyeXZvMktNVEtGU1NEVTVlNnlPVlFsZkVMTE9kTzN5NGhKVzlHTHVQajZrMjdrVlFTeGtHdGd3YktmajZsdnZqRlZnZ0x1aGlYbGgxMDJfY1J4UzF2WGZFeUIwem9TZW9DT1NjTFBQUjZJUnlXdnc?oc=5)
 - **40** **Seven wedding guests drown River Benue boat accident** — Seven wedding guests drown after a boat capsizes and sinks in Nigeria's River Benue.
   - Angle: Seven Wedding Guests Drown After Boat Sinks In River Benue In Nigeria · Show: river search and rescue photos
   - 4 outlets · first report 18 h ago · [news](https://news.google.com/rss/articles/CBMilAFBVV95cUxPUVIwMG43b2VSRkpBWTFBWHJlTXdzY2VxWWNGOVZ1eWYwTTVIZnVERVpFU3hQZlF6N19mSHJRa0RwbXBCV2RQSGNZMVdaZnZaVXJ6cWlaZjR0dlktZ292eVlHSHpCZVdQRGVNSGM2WEx3cGNLZHJmZVc0RTV5LTQ5ZWZOeVEwSFVXQ2pSVnNocnN3X1o2?oc=5)
@@ -246,6 +243,6 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **40** **River Benue boat capsizes wedding guests** — Seven wedding guests drowned when their boat capsized and sank in the River Benue.
   - Angle: Seven wedding guests drown after boat capsizes and sinks in River Benue · Show: River Benue search boat
   - 4 outlets · first report 18 h ago · [news](https://news.google.com/rss/articles/CBMilAFBVV95cUxPUVIwMG43b2VSRkpBWTFBWHJlTXdzY2VxWWNGOVZ1eWYwTTVIZnVERVpFU3hQZlF6N19mSHJRa0RwbXBCV2RQSGNZMVdaZnZaVXJ6cWlaZjR0dlktZ292eVlHSHpCZVdQRGVNSGM2WEx3cGNLZHJmZVc0RTV5LTQ5ZWZOeVEwSFVXQ2pSVnNocnN3X1o2?oc=5)
-- **40** **Cruise ship missing passenger Māhia search suspended** — Police make the difficult decision to suspend the search for a woman missing from a cruise ship off Māhia.
-  - Angle: Police Suspend Search for Woman Missing from Cruise Ship Off Māhia · Show: cruise ship and rescue boats · Next: Police further updates
-  - 2 outlets · first report 9 h ago · [news](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNYlpibWdTNXltaUJ2V1l4bWRMcHJPT05NekpVSENsYU80aXFmM2hNMzFkUlVNbkY4VDFOWTFNeV9ua3AxTW1YRVc3SFQzRGR4VDBScTc0WnBqSEJzWVhUeVdQbG0xaEpZeWY3Q0JsM2hobjJwb0RFWjFCZFlvZ3RKQ1cyTERCWUxPeXdseG5HWVhBeFlWV2lJcUVMRTVOa3hVQ3VrQmtNaXpXR1BUdVRGZGJ5NGl5UHZSaGhLZ29kakxuczlkT2cxU3hIUHEydWxGbko4THM1TTROTUpIeENKdlNvUQ?oc=5)
+- **40** **River Benue wedding boat capsize** — Seven wedding guests drowned and one remains missing after a 16-passenger canoe capsized in Nigeria's River Benue in Nasarawa.
+  - Angle: Seven Wedding Guests Drown After Boat Capsizes in Nigeria's River Benue · Show: river rescue photos · Next: Search operation update
+  - 6 outlets · first report 20 h ago · [news](https://news.google.com/rss/articles/CBMif0FVX3lxTFBYNVhOSmJTNWNyeXZvMktNVEtGU1NEVTVlNnlPVlFsZkVMTE9kTzN5NGhKVzlHTHVQajZrMjdrVlFTeGtHdGd3YktmajZsdnZqRlZnZ0x1aGlYbGgxMDJfY1J4UzF2WGZFeUIwem9TZW9DT1NjTFBQUjZJUnlXdnc?oc=5)
