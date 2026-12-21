@@ -9244,14 +9244,15 @@
   "first_seen": "2026-12-21T19:12:59+00:00",
   "headlines": [
    "Columbia County crews battling townhouse fire",
-   "Crews respond to active townhome fire in Columbia County, road blocked"
+   "Crews respond to active townhome fire in Columbia County, road blocked",
+   "Crews respond to active townhome fire in Columbia County"
   ],
   "hot": null,
-  "last_seen": "2026-12-21T19:42:14+00:00",
+  "last_seen": "2026-12-21T19:51:54+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQaUd3ajctV3loM0MxdkMtT2NIX0tad0NTVlE2YnFmZ2FwYzVJV0FiUjRCLWlzTkJpOG5GaG5yU3pWdnk5S3BTb0hCNGpfYzljOFQ0WVFacEtmWlhlbHBSNkgzZzVkYTFDd3o5b2FJUDBiSWFpME9aaDN3V2hSRnlNWjZYM2hDYjBNWHZSdTRuODZuMGlWSHE2eTZOZnVGa2swenUzZVM0UEJ3YzNfREkySUhiUTNfOENLb0xCVl83ZGh0NzFoTHJvX1ItNi1CQ1Z5eF9UWmNkSVNCZWJrdmc?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPLW5sQ2VSQTdJRFlEbmdTRzVlQ1lDMVpDcjB1MTI1VG1kODNJUUh6c056bGlsbXFPd2FmT1RWQlNkOW93ei1JZHhnVzFTZWdDX3Rsc1BIV1NJeXhHWHloN2RjYm43SXNrWWFMdHNfdEJKZVhKUk9fd3dVMS0yYWxhSkt2TXRBbDB1NDI3Z1Q1WnY5UnFiQzctbXFYNHgtVVFTZUZkcEVCYjQtWGVrdEJGY2stU1E2ZExKN3BoMFRpN3l6dkZtbUE1Z19wSXc?oc=5",
    "published": "2026-12-21T19:13:00+00:00",
-   "title": "Crews respond to active townhome fire in Columbia County, road blocked"
+   "title": "Crews respond to active townhome fire in Columbia County"
   },
   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdGZRVVR0ZE9RMnlVd2RXcXVzY01FZ19OVFFnWDdFc1RsVmJhUXlUNlRiTEVqeUo5UE40bUI5M2dIamxvVlVydlBzcWNrWWVXeFhpbGN1MEtLX3hITV9LTk96LUlTRnRmVzNYR2l6NXIwRjdnSFBiT3B3QjJQLW53MXdWWEs?oc=5",
   "names": [],
@@ -9260,6 +9261,11 @@
    {
     "published": "2026-12-21T19:02:00+00:00",
     "source": "WRDW",
+    "trade": false
+   },
+   {
+    "published": "2026-12-21T19:13:00+00:00",
+    "source": "WFXG",
     "trade": false
    },
    {
@@ -27802,6 +27808,39 @@
   "topic": "Dashcam truck crash Namibia",
   "us": false
  },
+ "nantucket-air-ambulance-crash": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-21T19:51:54+00:00",
+  "headlines": [
+   "Electrical issue reported moments before air ambulance crashed off Nantucket coast"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-21T19:51:54+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOcnMyaFRqNlVKQnNpWVBuSFFrSUJjd1Jvb1QyNjFXOFI3XzhXOFlFTEZjZW9nMlEzc2Z3MmJiNFNBYjBRNk1EaWYzYUlNWWgwVmxGbkdKbHhTOWZOeXoyNjRpQ1NHVHV0MF8zVktqOXk1aXhjbUdHSWtpSTlKOENfQ1R5NDRQUU5iMVRjbmNWLXhOSUJwUnJYUk83NnVPVDN0Ri1TU0pKOTU0MDFfcnFHSHVoUzJsQVNUeTd4dGFjbVpyTXpxZV9Ja0kwNlc2cFRCMHhYbXNBVWVacmQweGlsWDdVYUt0d25xbGxSNWRmdHE4Y091QzhVSmU0R2tOcXM?oc=5",
+   "published": "2026-12-21T19:48:02+00:00",
+   "title": "Electrical issue reported moments before air ambulance crashed off Nantucket coast"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOcnMyaFRqNlVKQnNpWVBuSFFrSUJjd1Jvb1QyNjFXOFI3XzhXOFlFTEZjZW9nMlEzc2Z3MmJiNFNBYjBRNk1EaWYzYUlNWWgwVmxGbkdKbHhTOWZOeXoyNjRpQ1NHVHV0MF8zVktqOXk1aXhjbUdHSWtpSTlKOENfQ1R5NDRQUU5iMVRjbmNWLXhOSUJwUnJYUk83NnVPVDN0Ri1TU0pKOTU0MDFfcnFHSHVoUzJsQVNUeTd4dGFjbVpyTXpxZV9Ja0kwNlc2cFRCMHhYbXNBVWVacmQweGlsWDdVYUt0d25xbGxSNWRmdHE4Y091QzhVSmU0R2tOcXM?oc=5",
+  "names": [],
+  "one_line": "An electrical issue was reported just before an air ambulance crashed off the coast of Nantucket.",
+  "recent": [
+   {
+    "published": "2026-12-21T19:48:02+00:00",
+    "source": "WLNE-TV (ABC6)",
+    "trade": false
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "WLNE-TV (ABC6)"
+  ],
+  "title": "Electrical issue reported moments before air ambulance crashed off Nantucket coast",
+  "topic": "Nantucket air ambulance crash",
+  "us": true
+ },
  "naples-san-gennaro-blood": {
   "alerted": null,
   "big_sent": false,
@@ -31312,6 +31351,41 @@
   "title": "Panama Canal Transfers Record $3.73 Billion to National Treasury",
   "topic": "Panama Canal treasury transfer",
   "us": true
+ },
+ "panama-lagoon-fishing-boat-rescue": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-21T19:51:54+00:00",
+  "brk_score": 40,
+  "first_seen": "2026-12-21T19:51:54+00:00",
+  "headlines": [
+   "Navy rescues man after fishing boat overturns near Panama Lagoon"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-21T19:51:54+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUGZEWmlRTlpReVY4clBRYjdEN0FPSWxfbUlhSUltUUZXajMtTTQ2NjlKVlY0b2xwS0l3dEFaM3dMbExFWHNZNnkyZG1GWnIwZE5RbGZjNDh5TXp1cXE3R3JQTzI4U2s3aExKWDE2VHVTd0xMc3YzNDZ2XzQ4dWF6aE9yU01Wemt6QTZYUXBmNlVFRkVlUU1yVTEzR0RNM2RodWtZ?oc=5",
+   "published": "2026-12-21T11:30:30+00:00",
+   "title": "Navy rescues man after fishing boat overturns near Panama Lagoon"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUGZEWmlRTlpReVY4clBRYjdEN0FPSWxfbUlhSUltUUZXajMtTTQ2NjlKVlY0b2xwS0l3dEFaM3dMbExFWHNZNnkyZG1GWnIwZE5RbGZjNDh5TXp1cXE3R3JQTzI4U2s3aExKWDE2VHVTd0xMc3YzNDZ2XzQ4dWF6aE9yU01Wemt6QTZYUXBmNlVFRkVlUU1yVTEzR0RNM2RodWtZ?oc=5",
+  "names": [],
+  "one_line": "The navy rescued a man after his fishing boat overturned near Panama Lagoon.",
+  "recent": [
+   {
+    "published": "2026-12-21T11:30:30+00:00",
+    "source": "Hiru News",
+    "trade": false
+   }
+  ],
+  "score": 40,
+  "sources": [
+   "Hiru News"
+  ],
+  "title": "Navy rescues man after fishing boat overturns near Panama Lagoon",
+  "topic": "Fishing boat overturns Panama Lagoon",
+  "us": false
  },
  "pascagoula-chevron-refinery-fire": {
   "alerted": null,

@@ -1,5 +1,5 @@
 {
- "ai_calls": 366,
+ "ai_calls": 377,
  "alerts": [],
  "blocked": [
   {
@@ -2066,6 +2066,27 @@
    "story": "united-states-coast-guard-news",
    "title": "U.S. Coast Guard presents Silver Lifesaving Medal",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "columbia-county-townhouse-fire",
+   "title": "Crews respond to active townhome fire in Columbia County",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "nantucket-air-ambulance-crash",
+   "title": "Electrical issue reported moments before air ambulance crashed off Nantucket coast",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 40,
+   "story": "panama-lagoon-fishing-boat-rescue",
+   "title": "Navy rescues man after fishing boat overturns near Panama Lagoon",
+   "us": false
   }
  ],
  "morning_sent": true,
