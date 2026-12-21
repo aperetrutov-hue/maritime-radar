@@ -1484,6 +1484,22 @@
     "seventh",
     "suspect",
     "toll"
+   ],
+   [
+    "50",
+    "army",
+    "coal",
+    "death",
+    "diver",
+    "explosion",
+    "joined",
+    "mine",
+    "ongoing",
+    "operation",
+    "rescue",
+    "rose",
+    "toll",
+    "west"
    ]
   ],
   "at": "2026-12-14T23:05:05+00:00",
@@ -4631,20 +4647,35 @@
     "responsible",
     "russia",
     "service"
+   ],
+   [
+    "16",
+    "agency",
+    "arms",
+    "behind",
+    "concluded",
+    "explosion",
+    "factory",
+    "intelligence",
+    "least",
+    "military"
    ]
   ],
   "at": "2026-12-20T10:30:55+00:00",
   "id": [
    "gru",
+   "russia",
    "russias",
    "serbia",
-   "serbian"
+   "serbian",
+   "tnt"
   ],
   "key": "serbia-ammunition-factory-explosion-16-dead",
   "kind": "report",
   "niche": "ENG",
   "src": "followup",
   "tid": [
+   "russia",
    "serbia"
   ],
   "tk": [
