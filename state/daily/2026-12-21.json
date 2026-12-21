@@ -1,5 +1,5 @@
 {
- "ai_calls": 324,
+ "ai_calls": 326,
  "alerts": [],
  "blocked": [
   {
@@ -396,6 +396,16 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Oil Prices Rise Amidst Increased Middle East Attacks"
+  },
+  {
+   "conf": 85,
+   "reason": "Connected to shadow fleet and sanctions on Russian crude oil exports due to the war in Ukraine.",
+   "title": "Tight tanker supply lifts December freight rates for Russian crude to India"
+  },
+  {
+   "conf": 100,
+   "reason": "Directly deals with consequences of an attack on the Crimea Bridge, a key military and transport target in the Russia-Ukraine war.",
+   "title": "Russia shifts Crimea train passengers to ferries after bridge attack"
   }
  ],
  "items": [
@@ -1875,6 +1885,27 @@
    "story": "china-deep-submersible-tests",
    "title": "Chinese aircraft carrier wraps up record two-month combat training",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "florida-firm-usv-contract",
+   "title": "US awards $28m contract to Florida-based firm to build USVs",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "cruise-line-rhinestone-ducks",
+   "title": "Why this cruise line is hiding rhinestone ducks across its ships",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 0,
+   "story": "paintsville-kentucky-road-collision",
+   "title": "One Killed in Two-Vehicle Collision in Paintsville, Kentucky",
+   "us": true
   }
  ],
  "morning_sent": true,

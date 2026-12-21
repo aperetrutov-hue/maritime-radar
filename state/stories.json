@@ -10084,6 +10084,39 @@
   "topic": "Cruise deals guide",
   "us": true
  },
+ "cruise-line-rhinestone-ducks": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-21T18:14:27+00:00",
+  "headlines": [
+   "Why this cruise line is hiding rhinestone ducks across its ships"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-21T18:14:27+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9abk9jSGhKOFB6NUI5VGhEME5jNlVSSm41WmFPRENSVnNoRmI5M1BreDhBUjdTR1hWRzlnMnVqVnJuRksxLWZvRjZIMnlNbnZtcms5UzlraGZmeFVuRkRJX1NROXg0Wk14bVB1ZGE2VnVySHJpWnZMbUdlWDFQV3M?oc=5",
+   "published": "2026-12-21T17:55:50+00:00",
+   "title": "Why this cruise line is hiding rhinestone ducks across its ships"
+  },
+  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9abk9jSGhKOFB6NUI5VGhEME5jNlVSSm41WmFPRENSVnNoRmI5M1BreDhBUjdTR1hWRzlnMnVqVnJuRksxLWZvRjZIMnlNbnZtcms5UzlraGZmeFVuRkRJX1NROXg0Wk14bVB1ZGE2VnVySHJpWnZMbUdlWDFQV3M?oc=5",
+  "names": [],
+  "one_line": "A cruise line is hiding rhinestone ducks across its ships for passengers to find.",
+  "recent": [
+   {
+    "published": "2026-12-21T17:55:50+00:00",
+    "source": "Yahoo News New Zealand",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "Yahoo News New Zealand"
+  ],
+  "title": "Why this cruise line is hiding rhinestone ducks across its ships",
+  "topic": "Cruise line rhinestone ducks",
+  "us": false
+ },
  "cruise-line-vape-ban": {
   "alerted": null,
   "big_sent": false,
@@ -13862,47 +13895,6 @@
   "topic": "Medical emergency response",
   "us": true
  },
- "fleet-nuclear-hanwha-ocean-barges": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -30,
-  "first_seen": "2026-12-14T13:53:20+00:00",
-  "headlines": [
-   "Fleet Nuclear, Hanwha Ocean Chart Course for Shipyard-Built Nuclear Barges",
-   "VIDEO: Fleet Nuclear in nuclear barge partnership with Hanwha Ocean"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-14T17:55:33+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWUVrX2NaMmRHRldjT1dYYXAtb0RyME5hNkdOLS1ZM3N5d25XemxKX0t2R3dpcHhOazctRmh6bzVQODZzdlNVYzJKSlVyaEM3M2cyeDUtR09ONHNBblhXaVJkLWxqQWRhRU1oM2RHdmt3endNQlNhX214TjJORW53REQtZUlrUlJIZDloWmZmRmFUSFlsMUloSDlwdkVKQ3c?oc=5",
-   "published": "2026-12-14T17:41:00+00:00",
-   "title": "VIDEO: Fleet Nuclear in nuclear barge partnership with Hanwha Ocean"
-  },
-  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWUVrX2NaMmRHRldjT1dYYXAtb0RyME5hNkdOLS1ZM3N5d25XemxKX0t2R3dpcHhOazctRmh6bzVQODZzdlNVYzJKSlVyaEM3M2cyeDUtR09ONHNBblhXaVJkLWxqQWRhRU1oM2RHdmt3endNQlNhX214TjJORW53REQtZUlrUlJIZDloWmZmRmFUSFlsMUloSDlwdkVKQ3c?oc=5",
-  "names": [],
-  "one_line": "Fleet Nuclear enters a partnership with Hanwha Ocean to develop nuclear-powered barges.",
-  "recent": [
-   {
-    "published": "2026-12-14T13:25:42+00:00",
-    "source": "MarineLink",
-    "trade": true
-   },
-   {
-    "published": "2026-12-14T17:41:00+00:00",
-    "source": "Marine Log",
-    "trade": false
-   }
-  ],
-  "score": 30,
-  "sources": [
-   "MarineLink",
-   "Marine Log"
-  ],
-  "title": "VIDEO: Fleet Nuclear in nuclear barge partnership with Hanwha Ocean",
-  "topic": "Shipyard nuclear barges",
-  "us": true
- },
  "fleet-nuclear-hanwha-ocean-nuclear-barge": {
   "alerted": null,
   "big_sent": false,
@@ -13937,34 +13929,6 @@
   ],
   "title": "Fleet Nuclear and Hanwha Ocean Partner on Nuclear Barge Demonstration Plant",
   "topic": "Nuclear barge demonstration",
-  "us": true
- },
- "flint-river-car-crash": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "eff": -35,
-  "first_seen": "2026-12-14T17:55:33+00:00",
-  "headlines": [
-   "Driver dies after pickup truck crashes into Flint River"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-14T17:55:33+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQemZfYkJJX1duTUt1TTRxZG55SlREZjlBNDlKb0h6QThybDVRQVNXNW1ya3RleXJPSWtPdEFscFZhTExjWDZPdlloUUFFRjdtM3hWRHdjT2pPXy1OQ2lsOG5IOEdEdFdYQmQ2VTJmT0YtOW5LSVcyV0hVR25nSEZZVlJJZGR1RG9RdDFfbTBnM05pVkNxOVhRSElPYnlMakIycUE?oc=5",
-   "published": "2026-12-13T21:04:21+00:00",
-   "title": "Driver dies after pickup truck crashes into Flint River"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQemZfYkJJX1duTUt1TTRxZG55SlREZjlBNDlKb0h6QThybDVRQVNXNW1ya3RleXJPSWtPdEFscFZhTExjWDZPdlloUUFFRjdtM3hWRHdjT2pPXy1OQ2lsOG5IOEdEdFdYQmQ2VTJmT0YtOW5LSVcyV0hVR25nSEZZVlJJZGR1RG9RdDFfbTBnM05pVkNxOVhRSElPYnlMakIycUE?oc=5",
-  "names": [],
-  "one_line": "A driver died after a pickup truck crashed into the Flint River.",
-  "recent": [],
-  "score": 25,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Driver dies after pickup truck crashes into Flint River",
-  "topic": "Driver dies in Flint River crash",
   "us": true
  },
  "flipped-truck-highway-95": {
@@ -14093,6 +14057,39 @@
   ],
   "title": "Florida deputies rescue four from sinking boat",
   "topic": "Florida deputies rescue sinking boat",
+  "us": true
+ },
+ "florida-firm-usv-contract": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-21T18:14:27+00:00",
+  "headlines": [
+   "US awards $28m contract to Florida-based firm to build USVs"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-21T18:14:27+00:00",
+  "latest": {
+   "link": "https://www.bairdmaritime.com/security/naval/unmanned-naval-systems/marcurius-uncrewed-surface-vessels-award",
+   "published": "2026-12-21T17:55:11+00:00",
+   "title": "US awards $28m contract to Florida-based firm to build USVs"
+  },
+  "link": "https://www.bairdmaritime.com/security/naval/unmanned-naval-systems/marcurius-uncrewed-surface-vessels-award",
+  "names": [],
+  "one_line": "A Florida firm secures a $28 million US contract to build unmanned surface vessels and expands its workforce.",
+  "recent": [
+   {
+    "published": "2026-12-21T17:55:11+00:00",
+    "source": "Baird Maritime",
+    "trade": true
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "Baird Maritime"
+  ],
+  "title": "US awards $28m contract to Florida-based firm to build USVs",
+  "topic": "USVs building contract Florida",
   "us": true
  },
  "florida-highway-violent-pileup-fire": {
@@ -16314,40 +16311,6 @@
   ],
   "title": "27.5-Metre Motor Yacht Haigan Catches Fire At Dubai Harbour With No Injuries Reported",
   "topic": "Yacht fire Dubai Harbour",
-  "us": false
- },
- "hainan-semi-submersible-hydrogen-platform": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -35,
-  "first_seen": "2026-12-14T17:55:33+00:00",
-  "headlines": [
-   "Shenergy Group Unveils World’s First Semi-Submersible Hydrogen Platform off Hainan Coast"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-14T17:55:33+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNWl6MGxyZmZ2YTN3V1lpUHdqc3dnT05zNURuLVRqeDRidTZtSGFSWnhGSmZwRnp4czdyMDkyN2c4ZGdSSWhaVEdXNzRZc0lYanJVa0JnXzFoYml5c0dVVVJJYXcyQkVFODA3ZWdTMDc3bUR2clI0Z3prV3hydzhUQ0QzRGdTejFhOVdMOEpqZG1tdWFGYVY0cERyUlpGR2xKT25WZ0JSd2t4ZTVfU3phWTRfdHJDWTJVUThjRS1FSGTSAcYBQVVfeXFMT2F2VVlzNm11b0d0UXprbDczY2cyM3FwVTlIQ2JxcDdyelpkNUwwSHRJb1BrekxqSzhpWU9yMnlrYUI1OTJZWUZtT0tyU2VWTjZ2MFFNUFlxWnlpY2luUEVsc1JELTdfb3dOMGpaZnJJSlNIWV9oSTZXXzhDS0x1TUV0ZnAzcjZUZGg0WUNKVV9DeUhhdU9BUUZlV2x0UURtT1U2VDktVmRoY0MydU1xbEtsTlNibmY3WHFJb1NYOUpyam5QLXJB?oc=5",
-   "published": "2026-12-14T10:48:44+00:00",
-   "title": "Shenergy Group Unveils World’s First Semi-Submersible Hydrogen Platform off Hainan Coast"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNWl6MGxyZmZ2YTN3V1lpUHdqc3dnT05zNURuLVRqeDRidTZtSGFSWnhGSmZwRnp4czdyMDkyN2c4ZGdSSWhaVEdXNzRZc0lYanJVa0JnXzFoYml5c0dVVVJJYXcyQkVFODA3ZWdTMDc3bUR2clI0Z3prV3hydzhUQ0QzRGdTejFhOVdMOEpqZG1tdWFGYVY0cERyUlpGR2xKT25WZ0JSd2t4ZTVfU3phWTRfdHJDWTJVUThjRS1FSGTSAcYBQVVfeXFMT2F2VVlzNm11b0d0UXprbDczY2cyM3FwVTlIQ2JxcDdyelpkNUwwSHRJb1BrekxqSzhpWU9yMnlrYUI1OTJZWUZtT0tyU2VWTjZ2MFFNUFlxWnlpY2luUEVsc1JELTdfb3dOMGpaZnJJSlNIWV9oSTZXXzhDS0x1TUV0ZnAzcjZUZGg0WUNKVV9DeUhhdU9BUUZlV2x0UURtT1U2VDktVmRoY0MydU1xbEtsTlNibmY3WHFJb1NYOUpyam5QLXJB?oc=5",
-  "names": [],
-  "one_line": "Shenergy Group unveils the world's first semi-submersible hydrogen platform off the Hainan coast.",
-  "recent": [
-   {
-    "published": "2026-12-14T10:48:44+00:00",
-    "source": "Inkorr",
-    "trade": false
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "Inkorr"
-  ],
-  "title": "Shenergy Group Unveils World’s First Semi-Submersible Hydrogen Platform off Hainan Coast",
-  "topic": "Hydrogen platform off Hainan coast",
   "us": false
  },
  "halifax-incident-sailor-phone-call": {
@@ -26894,51 +26857,6 @@
   "topic": "MSC cruise ship detained in Miami",
   "us": true
  },
- "msc-cruises-caribbean-winter-2028": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -40,
-  "first_seen": "2026-12-13T17:06:17+00:00",
-  "headlines": [
-   "MSC Cruises opens bookings for Winter 2028-2029 Caribbean schedule",
-   "MSC Cruises Opens Bookings for Winter 2028/29 Caribbean Season",
-   "MSC Opens Sales for First-Ever Singapore Homeport Season"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-14T17:55:33+00:00",
-  "latest": {
-   "link": "https://cruiseindustrynews.com/cruise-news/2026/12/msc-opens-sales-for-first-ever-singapore-homeport-season/",
-   "published": "2026-12-14T17:45:41+00:00",
-   "title": "MSC Opens Sales for First-Ever Singapore Homeport Season"
-  },
-  "link": "https://cruiseindustrynews.com/cruise-news/2026/12/msc-opens-sales-for-first-ever-singapore-homeport-season/",
-  "names": [
-   "MSC Orchestra"
-  ],
-  "one_line": "MSC Cruises opens sales for its first-ever Singapore homeport season starting in December 2028.",
-  "recent": [
-   {
-    "published": "2026-12-14T12:48:50+00:00",
-    "source": "Open Jaw",
-    "trade": false
-   },
-   {
-    "published": "2026-12-14T17:45:41+00:00",
-    "source": "Cruise Industry News",
-    "trade": true
-   }
-  ],
-  "score": 20,
-  "sources": [
-   "CruiseMapper cruise news",
-   "Open Jaw",
-   "Cruise Industry News"
-  ],
-  "title": "MSC Opens Sales for First-Ever Singapore Homeport Season",
-  "topic": "MSC Cruises Caribbean winter schedule",
-  "us": true
- },
  "msc-frontier-class-newbuilds": {
   "alerted": null,
   "big_sent": false,
@@ -31317,6 +31235,33 @@
   "topic": "Bus falls into Padma River",
   "us": false
  },
+ "paintsville-kentucky-road-collision": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "first_seen": "2026-12-21T18:14:27+00:00",
+  "headlines": [
+   "One Killed in Two-Vehicle Collision in Paintsville, Kentucky"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-21T18:14:27+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNHNuOGNoVGZUX2xSQVNnaUcwcnVsQnNNZEo5QUw2M3d1YlNKVDBEQnJGUTBWZEItbTdCc3ZDZzM5SzZqWWg1cHdveWZvMVhCRzJsSFpCOTBtRUdSbmNtbkVyRkdKbU5lX2FZUzY5Z1ZBSE4teE5QWEN3UHNFU3lDVUM4WlpmNm5hWEdJVlBJZS1CQlY0N0JBME1LOU1XM2Z4OG95cnZRYXg0UXhHMmJDYkVxRGNORExf?oc=5",
+   "published": "2026-12-21T00:16:00+00:00",
+   "title": "One Killed in Two-Vehicle Collision in Paintsville, Kentucky"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNHNuOGNoVGZUX2xSQVNnaUcwcnVsQnNNZEo5QUw2M3d1YlNKVDBEQnJGUTBWZEItbTdCc3ZDZzM5SzZqWWg1cHdveWZvMVhCRzJsSFpCOTBtRUdSbmNtbkVyRkdKbU5lX2FZUzY5Z1ZBSE4teE5QWEN3UHNFU3lDVUM4WlpmNm5hWEdJVlBJZS1CQlY0N0JBME1LOU1XM2Z4OG95cnZRYXg0UXhHMmJDYkVxRGNORExf?oc=5",
+  "names": [],
+  "one_line": "One person is killed in a two-vehicle collision in Paintsville, Kentucky.",
+  "recent": [],
+  "score": 0,
+  "sources": [
+   "ClayCoNews"
+  ],
+  "title": "One Killed in Two-Vehicle Collision in Paintsville, Kentucky",
+  "topic": "Paintsville Kentucky road collision",
+  "us": true
+ },
  "paintsville-tanker-truck-crash": {
   "alerted": null,
   "big_sent": false,
@@ -34798,40 +34743,6 @@
   "started": "2026-09-20T07:00:00+00:00",
   "title": "Cruise Passenger Plunges Overboard From Eighth-Floor Balcony",
   "topic": "Cruise passenger overboard footage",
-  "us": true
- },
- "royal-caribbean-passenger-seagull-dispute": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -45,
-  "first_seen": "2026-12-14T17:55:33+00:00",
-  "headlines": [
-   "Royal Caribbean Passenger \"Snitches\" on Influencer Feeding Seagulls from Balcony"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-14T17:55:33+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZTR6dnhUOF9BY1NPUHJCN2x2QlhHSlFSTWV6UGN6ZmFPczliWVZ4eWxDOE9BY2VuMlhSaDQwUEVNV2h1Vy1HZkZkY3VSS1J4bzcweFNnc3M3RTFKaHJ6eTg0X0QtYk0tVXJ5QjR6OGFJakJmaElNVjhOMU9zWUdyRnFnc3duSFo3Uy1KWHk0a2JnSjhQSjRZOWpnRzdkWF9IX0JMckh3?oc=5",
-   "published": "2026-12-14T17:41:11+00:00",
-   "title": "Royal Caribbean Passenger \"Snitches\" on Influencer Feeding Seagulls from Balcony"
-  },
-  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZTR6dnhUOF9BY1NPUHJCN2x2QlhHSlFSTWV6UGN6ZmFPczliWVZ4eWxDOE9BY2VuMlhSaDQwUEVNV2h1Vy1HZkZkY3VSS1J4bzcweFNnc3M3RTFKaHJ6eTg0X0QtYk0tVXJ5QjR6OGFJakJmaElNVjhOMU9zWUdyRnFnc3duSFo3Uy1KWHk0a2JnSjhQSjRZOWpnRzdkWF9IX0JMckh3?oc=5",
-  "names": [],
-  "one_line": "A Royal Caribbean passenger reports an influencer for feeding seagulls from a balcony.",
-  "recent": [
-   {
-    "published": "2026-12-14T17:41:11+00:00",
-    "source": "Cruise Fever",
-    "trade": false
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "Cruise Fever"
-  ],
-  "title": "Royal Caribbean Passenger \"Snitches\" on Influencer Feeding Seagulls from Balcony",
-  "topic": "Passenger reports influencer feeding seagulls",
   "us": true
  },
  "royal-caribbean-stowaway-owl": {
@@ -40406,42 +40317,6 @@
   ],
   "title": "Teen E-Bike Rider Dies in Collision with Pickup in Anza",
   "topic": "Teen E-Bike Rider Dies",
-  "us": true
- },
- "teen-fatal-four-vehicle-crash": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-14T17:55:33+00:00",
-  "brk_score": 10,
-  "eff": -50,
-  "first_seen": "2026-12-14T17:55:33+00:00",
-  "headlines": [
-   "17-Year-Old Arrested After Four-Vehicle Crash Kills Two People"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-14T17:55:33+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTVpGcnVtZ0hIUVU5OExNNTZwTU1PeDFYRmtGdjJBX3BjTDhrWW53dmpfQ0RZdjVmSEFfN1l3UTNyWFl3RUZmMUVyMG1HV2pPaGNJRHExY3Itd09yeVp2UW9QS2V6Y0hlN09RZ3BneHN6YlpTX1U4UVZZRGVPRUYzeVBPcUVBYUozT0l5Z056TnNFZ3NNeEFXcDR5dXFfSjVNcnBCbW96bk4xRURBQUo1aUpNY3AzRGc5VkJPU05pLW9abTNjZWc?oc=5",
-   "published": "2026-12-14T17:16:39+00:00",
-   "title": "17-Year-Old Arrested After Four-Vehicle Crash Kills Two People"
-  },
-  "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTVpGcnVtZ0hIUVU5OExNNTZwTU1PeDFYRmtGdjJBX3BjTDhrWW53dmpfQ0RZdjVmSEFfN1l3UTNyWFl3RUZmMUVyMG1HV2pPaGNJRHExY3Itd09yeVp2UW9QS2V6Y0hlN09RZ3BneHN6YlpTX1U4UVZZRGVPRUYzeVBPcUVBYUozT0l5Z056TnNFZ3NNeEFXcDR5dXFfSjVNcnBCbW96bk4xRURBQUo1aUpNY3AzRGc5VkJPU05pLW9abTNjZWc?oc=5",
-  "names": [],
-  "one_line": "A 17-year-old is arrested following a four-vehicle crash that resulted in two fatalities.",
-  "recent": [
-   {
-    "published": "2026-12-14T17:16:39+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "17-Year-Old Arrested After Four-Vehicle Crash Kills Two People",
-  "topic": "Teen arrested after fatal crash",
   "us": true
  },
  "teknaf-yaba-pills-seizure": {
