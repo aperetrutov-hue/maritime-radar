@@ -4239,9 +4239,20 @@
   "what": "The plane of a convicted fugitive hacker was found in Canada as reports indicate he successfully escaped to Russia."
  },
  {
-  "alts": [],
+  "alts": [
+   [
+    "abandoned",
+    "emerged",
+    "fled",
+    "hacker",
+    "located",
+    "missing",
+    "successfully"
+   ]
+  ],
   "at": "2026-12-19T18:25:00+00:00",
   "id": [
+   "american",
    "canada",
    "hackers",
    "russia"
@@ -4606,5 +4617,29 @@
    "traffic"
   ],
   "what": "Police released bodycam footage of the fatal officer-involved shooting of an armed teen following a traffic stop in Mesa."
+ },
+ {
+  "alts": [],
+  "at": "2026-12-21T00:01:02+00:00",
+  "id": [
+   "brooklyn"
+  ],
+  "key": "brooklyn-building-collapse",
+  "kind": "toll",
+  "niche": "ENG",
+  "src": "followup",
+  "tid": [
+   "brooklyn"
+  ],
+  "tk": [
+   "authoritie",
+   "building",
+   "children",
+   "collapse",
+   "death",
+   "including",
+   "toll"
+  ],
+  "what": "Authorities confirmed a death toll of 8 people, including 2 children, following the building collapse in Brooklyn."
  }
 ]

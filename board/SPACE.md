@@ -1,14 +1,11 @@
-# News board — Mon 21 Dec 01:55 Vilnius
+# News board — Mon 21 Dec 02:01 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## SPACE
-- **88** 🇺🇸 🎥 **SpaceX Starship Flight 16 launch scrubbed** — SpaceX scrubs the Starship Flight 16 launch and booster catch attempt.
-  - Angle: SpaceX Scrubs Starship Flight 16 Launch and Booster Catch Attempt · Show: rocket launch scrub · Next: launch retry
-  - 0 outlets · first report 2 h ago · YT best: Spaceflight Now 240K in 2.4h · [news](https://youtu.be/HP8cnsgYsn8)
-- **88** 🇺🇸 🎥 **SpaceX Starship Flight 16 launch scrubbed Dec 20** — SpaceX scrubs the Starship Flight 16 launch on December 20, 2026.
-  - Angle: SpaceX Starship Flight 16 Launch Scrubbed on Dec. 20 · Show: rocket launch pad · Next: launch retry
-  - 0 outlets · first report 2 h ago · YT best: Spaceflight Now 246K in 2.9h · [news](https://youtu.be/kzja17_1Lmc)
+- **88** 🇺🇸 🎥 **SpaceX Starship Flight 16 scrub** — SpaceX scrubs the Starship Flight 16 launch and booster catch attempt.
+  - Angle: SpaceX Scrubs Starship Flight 16 Launch and Booster Catch · Show: Starship launch pad · Next: Starship Flight 16 launch retry
+  - 0 outlets · first report 3 h ago · YT best: Spaceflight Now 251K in 3h · [news](https://youtu.be/HP8cnsgYsn8)
 - **84** 🇺🇸 🎥 **SpaceX launching Starship megarocket's Flight 16** — SpaceX launches Starship Flight 16 from the Space Coast, attempting an unprecedented double rocket catch.
   - Angle: SpaceX Launches Starship Flight 16 And Attempts First Double Rocket Catch · Show: live rocket launch and tower catch footage · Next: next launch window
   - 3 outlets · first report 14 h ago · YT best: Tech Updates Guru 78 in 11.5h · [news](https://www.space.com/space-exploration/launches-spacecraft/spacex-launching-starship-megarockets-flight-16-on-dec-20-watch-it-live)
@@ -20,7 +17,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 3 outlets · first report 21 h ago · YT best: NASASpaceflight 141K in 14.2h · [news](https://news.google.com/rss/articles/CBMi9gFBVV95cUxPSzNEZDJ6ZXFWWWFSZWdnZ09IbG1Xc0YxNl9xemg2cGwyWXVjVk5kMXhrNUpZajdJUTZjbmZNejJ3VkFXS0hEZjF3TWdYWlN2U3MtZ0M5eUkyeE5lWlBKVGhlUHo3bEtyV3BHb3k1MXl1RmQ4VF9GeEtSb3ZMWGFYeU9VdXl2VUw3dm5md2lzbEV1RTdoVjdYTE4zWW9kS3JvaHZUWGlRajloN05NM0J1b1BLdjRzMm1ONXFGalM2RmtpMl9NUkxyM2RDQXJrbzNYVUR3aWtJNnNGZzllRmZzT2ppSGw4R0Q3eFQ5U1piQk9BQlNkOFE?oc=5)
 - **74** 🇺🇸 🎥 🟢 open field **SpaceX Flight 16 dual Starship booster recovery** — SpaceX scheduled Flight 16 to attempt the world's first simultaneous catch and recovery of both the Starship and Super Heavy booster.
   - Angle: SpaceX Targets First Simultaneous Starship and Booster Recovery on Flight 16 · Show: animation of dual catch · Next: Flight 16 launch attempt
-  - 3 outlets · first report 38 h ago · YT best: Terminal Value 50 in 16.2h · [news](https://news.google.com/rss/articles/CBMibEFVX3lxTE02dW5yTEN0bFZyd3JnUkZUMndSUk9mM1RCam1KOUhOZm9SZG9TRm9Felp1aXB0QkNIV2owWjlYVVIyUjEtdmhOZFdteHhBQzFYRXV1Vks1TGhpZGt4WU9qdzhEOFJYY0ZnWThfXw?oc=5)
+  - 3 outlets · first report 39 h ago · YT best: Terminal Value 50 in 16.2h · [news](https://news.google.com/rss/articles/CBMibEFVX3lxTE02dW5yTEN0bFZyd3JnUkZUMndSUk9mM1RCam1KOUhOZm9SZG9TRm9Felp1aXB0QkNIV2owWjlYVVIyUjEtdmhOZFdteHhBQzFYRXV1Vks1TGhpZGt4WU9qdzhEOFJYY0ZnWThfXw?oc=5)
 - **74** 🇺🇸 🎥 **SpaceX Starship Florida booster fueling test** — SpaceX Super Heavy booster arrives at Kennedy Space Center and undergoes its first fueling test ahead of the historic Florida launch.
   - Angle: SpaceX Fuels Super Heavy Booster Ahead of Historic First Florida Starship Launch · Show: massive rocket booster at launch pad · Next: first Florida Starship launch
   - 5 outlets · first report 33 h ago · YT best: Stack & Catch 2K in 13.6h · [news](https://news.google.com/rss/articles/CBMi9gFBVV95cUxPSzNEZDJ6ZXFWWWFSZWdnZ09IbG1Xc0YxNl9xemg2cGwyWXVjVk5kMXhrNUpZajdJUTZjbmZNejJ3VkFXS0hEZjF3TWdYWlN2U3MtZ0M5eUkyeE5lWlBKVGhlUHo3bEtyV3BHb3k1MXl1RmQ4VF9GeEtSb3ZMWGFYeU9VdXl2VUw3dm5md2lzbEV1RTdoVjdYTE4zWW9kS3JvaHZUWGlRajloN05NM0J1b1BLdjRzMm1ONXFGalM2RmtpMl9NUkxyM2RDQXJrbzNYVUR3aWtJNnNGZzllRmZzT2ppSGw4R0Q3eFQ5U1piQk9BQlNkOFE?oc=5)
@@ -50,7 +47,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 3 outlets · first report 23 h ago · [news](https://news.google.com/rss/articles/CBMirAFBVV95cUxNdlptZDNWVlNsYTRwT2RnZXFXdWtObVd5ZnE3RjEzVHlnVmRqZHdHQ2Nxd0VjZFJWUVFwaXJnYkRuSktQcWc5VXNxUkhPbENIeDhIMXYzMmEzeGJvQUVTS1lGQ0FHMHo2YXF5b3pVbXpTX3BpVENkakF1NGRGRXpXS3NzRHMxZE41LW5WUURsQklWUm54bnJudFJWdHQyaVpTVEF6Y0Vsc3ZjX0Qw?oc=5)
 - **48** 📹 **Kenya night sky mysterious object SpaceX** — A mysterious bright object spotted moving across Kenya's night sky sparked an online frenzy before being linked to a SpaceX satellite re-entry.
   - Angle: Mysterious Bright Object Lit Up Kenya’s Night Sky Linked to SpaceX Satellite Re-entry · Show: night sky object footage
-  - 3 outlets · first report 33 h ago · [news](https://news.google.com/rss/articles/CBMirgFBVV95cUxOTUNxdkh6cGtTLXI4dFBXQ09lWVN1aEU1QlZGcVNBc1hrUzhvQnJ6TWlVYk5MVHlmRi1oaXFKWkhsSkxfOGtCWjRJM0RNUFQzVzB4Wmp4UnBhVDMtQzRNSFA2NTFDdnE0QWNSMllDX2lHWE5DSGRvQWNkeTVjWjMyVGd1OXNTeUxPOENYWWEzMEYyNVhoTkROc3dnMWNudFRsSGVxeGV2bzdBMHlEZUE?oc=5)
+  - 3 outlets · first report 34 h ago · [news](https://news.google.com/rss/articles/CBMirgFBVV95cUxOTUNxdkh6cGtTLXI4dFBXQ09lWVN1aEU1QlZGcVNBc1hrUzhvQnJ6TWlVYk5MVHlmRi1oaXFKWkhsSkxfOGtCWjRJM0RNUFQzVzB4Wmp4UnBhVDMtQzRNSFA2NTFDdnE0QWNSMllDX2lHWE5DSGRvQWNkeTVjWjMyVGd1OXNTeUxPOENYWWEzMEYyNVhoTkROc3dnMWNudFRsSGVxeGV2bzdBMHlEZUE?oc=5)
 - **45** 🇺🇸 **Ursid meteor shower peak** — The Ursid meteor shower is set to peak overnight on December 21-22, offering skywatchers a final major celestial show of the year.
   - Angle: How to watch the Ursid meteor shower peak overnight · Show: meteor footage · Next: Meteor shower peak
   - 3 outlets · first report 31 h ago · [news](https://news.google.com/rss/articles/CBMiygFBVV95cUxPaG1ic01HZE9rc3pjQ3p1WnZTTVV3eGk0UmpHUGNkV3RmNk5BbVFFNllmdjdjaUVYS2F5QUtvOHQ0QkhLajZ4WURobG5VUVgtY1YxcnBET21Oa0Qwd1ZaUXozSXk2TkozdFlmLTBpNWx4WkZ0M3FyVUIwN0pHVFF3aWdobzVLN3FyeDhRMmpMS0NBYm15OVJKVFIwa1MzOHBabGRfcHJMT1Q0SkR5a3lzNmpKNXJQTzAzYXZPNHJJMVFFRkZHdDZZckN3?oc=5)

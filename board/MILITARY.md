@@ -1,4 +1,4 @@
-# News board — Mon 21 Dec 01:55 Vilnius
+# News board — Mon 21 Dec 02:01 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -17,7 +17,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 6 outlets · first report 37 h ago · [news](https://news.google.com/rss/articles/CBMipAFBVV95cUxQNEpPS2FXLXROYjJldnoxQUJ2UTBBd0RMMkpYODBRRlF5NWR3LXJrRVk4bVljMDJDZkUwV0hzWTI1UHdwMWpSLUVEVTdSTjczS0toR0lYMkc5OUU4dXl3eFlEU0RVeklVMlN3UGxPa3VzbUptYm5QdFc3Z2lZSEhndF9vX0pyMk9HeW03VHFFdk9tcGV1NHV3WmN4T1pUQVlvWTVSXw?oc=5)
 - **58** 🎥 **Singapore first F-35B Lockheed unveiled** — Singapore unveiled its very first F-35B Lightning II stealth fighter at a Lockheed Martin facility in Texas as part of a $4 billion fleet upgrade.
   - Angle: Singapore Unveils Its First F-35B Stealth Fighter Jet at Lockheed Martin Facility in Texas · Show: F-35B stealth fighter rollout footage · Next: Delivery flight to Singapore
-  - 4 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMipAFBVV95cUxQNEpPS2FXLXROYjJldnoxQUJ2UTBBd0RMMkpYODBRRlF5NWR3LXJrRVk4bVljMDJDZkUwV0hzWTI1UHdwMWpSLUVEVTdSTjczS0toR0lYMkc5OUU4dXl3eFlEU0RVeklVMlN3UGxPa3VzbUptYm5QdFc3Z2lZSEhndF9vX0pyMk9HeW03VHFFdk9tcGV1NHV3WmN4T1pUQVlvWTVSXw?oc=5)
+  - 4 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMipAFBVV95cUxQNEpPS2FXLXROYjJldnoxQUJ2UTBBd0RMMkpYODBRRlF5NWR3LXJrRVk4bVljMDJDZkUwV0hzWTI1UHdwMWpSLUVEVTdSTjczS0toR0lYMkc5OUU4dXl3eFlEU0RVeklVMlN3UGxPa3VzbUptYm5QdFc3Z2lZSEhndF9vX0pyMk9HeW03VHFFdk9tcGV1NHV3WmN4T1pUQVlvWTVSXw?oc=5)
 - **56** 🎥 **Singapore first F-35B stealth fighter** — Singapore unveils its first F-35B Lightning II fighter jet at the Lockheed Martin facility in Texas under a $4 billion fleet replacement plan.
   - Angle: Singapore Unveils First F-35B Stealth Fighter at Lockheed Plant · Show: jet rollout ceremony · Next: Delivery flight to Singapore
   - 15 outlets · first report 46 h ago · [news](https://news.google.com/rss/articles/CBMipAFBVV95cUxQNEpPS2FXLXROYjJldnoxQUJ2UTBBd0RMMkpYODBRRlF5NWR3LXJrRVk4bVljMDJDZkUwV0hzWTI1UHdwMWpSLUVEVTdSTjczS0toR0lYMkc5OUU4dXl3eFlEU0RVeklVMlN3UGxPa3VzbUptYm5QdFc3Z2lZSEhndF9vX0pyMk9HeW03VHFFdk9tcGV1NHV3WmN4T1pUQVlvWTVSXw?oc=5)

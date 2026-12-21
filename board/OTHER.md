@@ -1,4 +1,4 @@
-# News board — Mon 21 Dec 01:55 Vilnius
+# News board — Mon 21 Dec 02:01 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -12,9 +12,6 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **57** 📹 📨 sent **Bangladesh clashes 7 dead** — The death toll rose to 7 after political activists and law enforcers clashed during a lockdown in Gopalganj and Madaripur.
   - Angle: Death Toll Rises to 7 in Violent Clashes During Bangladesh Lockdown · Show: street clashes and protests · Next: security situation update
   - 11 outlets · first report 35 h ago · [news](https://news.google.com/rss/articles/CBMiqgFBVV95cUxObWROTnRnUF9XRkU1UVJCcmpIZkRROGRieTBWNFcxRlNkQWdlZTRQRElJV3Jrd3NLMEFaVzRja0hDYVZOOHpxN0VGSEFrZXV4REZrMlJOVHhvZUFTYjFPQWZLbmhNZEMtbUdDUkNncmVnQkxNQXRiUFNTZzVNQnRvV3R1eXZwNy1rMWk5M2RLVzNTY3ZkYlFDd3FoSzk4VXJsVjB0YUxIWlREQQ?oc=5)
-- **51** 📹 **Bangladesh clashes Awami League blockades** — The death toll rose to nine in violent clashes across Bangladesh as Awami League supporters continued road blockades.
-  - Angle: Death Toll Rises to 9 in Bangladesh Clashes Amid Awami League Blockades · Show: street clashes and road blockades
-  - 7 outlets · first report 20 h ago · [news](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQUptWUo5TXpXVUlnWTdBRXczNDZpUlpWSG5BbFJUZk5ZMzFQTFNSU0JFT2loTVZQT1J0a0JObGtNVS1IeFdZMkZWcFNHYV8yMElIXzRubW5Pd21rVi1DeHJQSUhGbjhtcXB0TlNSSnZScWE3dVVXcWtBUjZEdlBUTEVpeFJLSFByM1QyeUtuLS1FYmhyUzF6MXdIeWktb2JxQnBpMDdDeC1nVU5fZk82UmFmckdBM1phUlJYcVdMWFNyRmY3MDRZTg?oc=5)
 - **47** 📹 **Bangladesh Awami League clashes death toll** — Death toll rises to nine in violent clashes during Awami League road blockades and lockdown in Bangladesh, with 50 injured.
   - Angle: Death Toll Rises To Nine In Violent Clashes During Awami League Lockdown In Bangladesh · Show: street clash footage
   - 12 outlets · first report 34 h ago · [news](https://news.google.com/rss/articles/CBMiqgFBVV95cUxObWROTnRnUF9XRkU1UVJCcmpIZkRROGRieTBWNFcxRlNkQWdlZTRQRElJV3Jrd3NLMEFaVzRja0hDYVZOOHpxN0VGSEFrZXV4REZrMlJOVHhvZUFTYjFPQWZLbmhNZEMtbUdDUkNncmVnQkxNQXRiUFNTZzVNQnRvV3R1eXZwNy1rMWk5M2RLVzNTY3ZkYlFDd3FoSzk4VXJsVjB0YUxIWlREQQ?oc=5)

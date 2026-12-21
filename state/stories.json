@@ -5035,13 +5035,15 @@
  "california-migrant-boat-landing": {
   "alerted": null,
   "big_sent": false,
-  "breaking": false,
-  "first_seen": "2026-12-20T23:55:54+00:00",
+  "breaking": true,
+  "brk_at": "2026-12-21T00:01:02+00:00",
+  "brk_score": 45,
+  "first_seen": "2026-12-21T00:01:02+00:00",
   "headlines": [
    "Boat carrying more than a dozen illegal immigrants lands at popular California surf spot"
   ],
   "hot": null,
-  "last_seen": "2026-12-20T23:55:54+00:00",
+  "last_seen": "2026-12-21T00:01:02+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcWQ2d3FpQU5ZeDVxNjl6Q0ZKSnZrelpiZ25lZWNiaGp3cVZJLVhsQVFqNExLb0w2LWZESTl4ejBReTYtSFdQNFI3YVAtMXIxNlFfM0F6d25yQnFOOWktMExNaVNvWFNwN3UxSVJvc1I1YzY1LUg0X2pYdW9iMFJxVWxUZFZDOUV2Zy04LW55ZFYzOE1fOEZ3bVJXOEhzeEVt?oc=5",
    "published": "2026-12-20T23:18:00+00:00",
@@ -5049,7 +5051,7 @@
   },
   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcWQ2d3FpQU5ZeDVxNjl6Q0ZKSnZrelpiZ25lZWNiaGp3cVZJLVhsQVFqNExLb0w2LWZESTl4ejBReTYtSFdQNFI3YVAtMXIxNlFfM0F6d25yQnFOOWktMExNaVNvWFNwN3UxSVJvc1I1YzY1LUg0X2pYdW9iMFJxVWxUZFZDOUV2Zy04LW55ZFYzOE1fOEZ3bVJXOEhzeEVt?oc=5",
   "names": [],
-  "one_line": "A boat carrying more than a dozen undocumented migrants landed at a popular California surf spot.",
+  "one_line": "A boat carrying over a dozen migrants landed at a popular California surf spot.",
   "recent": [
    {
     "published": "2026-12-20T23:18:00+00:00",
@@ -5057,12 +5059,12 @@
     "trade": false
    }
   ],
-  "score": 38,
+  "score": 45,
   "sources": [
    "New York Post"
   ],
   "title": "Boat carrying more than a dozen illegal immigrants lands at popular California surf spot",
-  "topic": "Migrant boat lands in California",
+  "topic": "Migrant boat lands California",
   "us": true
  },
  "california-oil-covered-birds": {
@@ -22189,7 +22191,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-20T23:55:54+00:00",
+  "brk_at": "2026-12-21T00:01:02+00:00",
   "brk_score": 65,
   "checked_old": null,
   "eff": 65,
@@ -22201,7 +22203,7 @@
    "Ferry carrying 66 vehicles crashes into Kuala Perlis terminal, Malaysia News"
   ],
   "hot": null,
-  "last_seen": "2026-12-20T23:55:54+00:00",
+  "last_seen": "2026-12-21T00:01:02+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB1cmVialJSYTlnNjNCTjFwUHdDYS11eEcxZGNTYjZTYk1YLXF0YWYzbFZFdTJVUndNQjNqVnhhX29UZ3dXdldYdWtuSl9EN3RILUs3T3Q0WHRVQlZ5OWVBa05INjNIcFYzY29oZVQ3YlloNXdX?oc=5",
    "published": "2026-12-20T23:30:00+00:00",

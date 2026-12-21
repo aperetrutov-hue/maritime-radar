@@ -1,4 +1,4 @@
-# News board — Mon 21 Dec 01:55 Vilnius
+# News board — Mon 21 Dec 02:01 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -29,7 +29,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 3 outlets · first report 13 h ago · [news](https://news.google.com/rss/articles/CBMikwFBVV95cUxOUktKUktsczV6elowNGsyOFRxbS1HRUE5dDJKNlpnLUVHM0w2MktUNDlORUIxTnJtcWtwaENmaTByVzRJai1ySTFJcDZxUHdSdk5VWVprdk41X29uZnV2S0dsZVNVdS1qN2pXelZFaEtTelczdzZ2Q2pxN2xtS19LbDVqc043UHoySF9Pb0FjREttREk?oc=5)
 - **47** 🇺🇸 **Colorado shrew new US land mammal** — The Colorado shrew weighing less than a nickel has been described as the first new US land mammal found in the field since 1938.
   - Angle: First New U.S. Land Mammal Found in 88 Years: The Colorado Shrew · Show: tiny shrew photos · Next: Scientific journal publication
-  - 6 outlets · first report 44 h ago · [news](https://news.google.com/rss/articles/CBMiSEFVX3lxTE44Nk5CU2d3dmlZN3prNWJlM0taWHVrcks5bEZndVA4S2x4Uk5sQlBNS2xFeVZPN0EwbGhqY19UN29Bc19XTU96bw?oc=5)
+  - 6 outlets · first report 45 h ago · [news](https://news.google.com/rss/articles/CBMiSEFVX3lxTE44Nk5CU2d3dmlZN3prNWJlM0taWHVrcks5bEZndVA4S2x4Uk5sQlBNS2xFeVZPN0EwbGhqY19UN29Bc19XTU96bw?oc=5)
 - **47** 🇺🇸 **New mammal species Colorado Brazil** — Scientists discover new mammal species in Colorado mountains and two new howler monkey species in Brazil.
   - Angle: Scientists Discover New Colorado Shrew and Howler Monkey Species · Show: shrew and monkey photos
   - 3 outlets · first report 46 h ago · [news](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNamVfUXUybFBQOVFjMW5ZR2R0b0EydlBBNFNVR1pTTVhXT2NYSTEzQU1Ec0JWODdSQThlOXJka1VPb1l2d0Z6akYxejVRNDFtcVp6TEdnTW53NzBWTkgwY2xwakNrbzZWa3BSakhURDdqSjYyamlfbGV0R0oyX1h4UnlaakstUVJo?oc=5)

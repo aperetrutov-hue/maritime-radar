@@ -1,4 +1,4 @@
-# News board — Mon 21 Dec 01:55 Vilnius
+# News board — Mon 21 Dec 02:01 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -14,7 +14,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 8 outlets · first report 5 h ago · [news](https://news.google.com/rss/articles/CBMi2gFBVV95cUxObVpZelRSUTdlbWpKQXlVQndLLTdzQ1NFUnNqbjZkMDcwOERtQVF2RW1uS3dsV1NBdHpRWmdVa3BMcldaRHdTcjhia3VtaGNNdzJwLW9Cc0JNVDlBNVB1YkhUbEVXangwbmpoVk41aUhEWW90T04zby1FOTFoT1BteU9PYV9jWHZLMDk2SzRYRTRYQklOX1hVa1R5dlFERFlBOGJacnppU1FHQklVNGxPUHByQmZVcmtaZDV2Nno3Umw3dlo5QkY2clZUckJuVjMxU1Q0V1FpWVlmQQ?oc=5)
 - **67** 🇺🇸 **Don McLean death at 81** — American Pie singer-songwriter Don McLean dies at age 81.
   - Angle: 'American Pie' Singer-Songwriter Don McLean Dead at 81 · Show: archive photos
-  - 3 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9iTW83UWVtZTk0dnVVVHpxOVlabWpDOGw4TS0ta0M4NXBSS2ZXbERGY0lGWWMyajdWQXRsOEVNdVZQeEM5U1AyWjJqdGphNlFP?oc=5)
+  - 3 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9iTW83UWVtZTk0dnVVVHpxOVlabWpDOGw4TS0ta0M4NXBSS2ZXbERGY0lGWWMyajdWQXRsOEVNdVZQeEM5U1AyWjJqdGphNlFP?oc=5)
 - **64** 🎥 **Chainsmokers Drew Taggart drone hit** — The Chainsmokers singer Drew Taggart was struck in the head by an unauthorized drone during a performance at the Indian Sneaker Festival in Gurugram.
   - Angle: The Chainsmokers’ Drew Taggart hit in the head by unauthorized drone at Indian concert · Show: concert drone strike video
   - 3 outlets · first report 9 h ago · [news](https://news.google.com/rss/articles/CBMifkFVX3lxTE1kakIyQmJ6QTlBb0ZPOXFkRnJJTm5MWlllVFBELUlMMmlpTXFwMk1RbWpWRmF2d0xkbjQ2ZmEtQXZmanRLV1pISmpmdFp1ODJONUdLa0lqUXNmZmhUb0ZUN1I3Y21TNXA0Wlc5VjQ4THZFMzQwQ2daVUdacENpZw?oc=5)

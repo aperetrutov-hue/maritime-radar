@@ -1,4 +1,4 @@
-# News board — Mon 21 Dec 01:55 Vilnius
+# News board — Mon 21 Dec 02:01 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -11,7 +11,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 5 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMixAFBVV95cUxOUF9uNkxyWllQeWRRREZoV19kMGxRRW5taXpJX3NEenlQZ0pEQTRERmVxcGQ3Q2hpbHd0bWFMQThZZkFZTzlSX2lORHVwanZmTlZ3UTZ2bHhBRE9pZjZaX2lKbUVacS0zajFtWHNiTjUxam9ZRDBmQ1dKTmRRTUM3dzRaWW5VTGJMWnZYWGlrMm0yNDZIWHZRd3FEX3VqT3EwR192cWlJNXBEb1NOMk5QUXp1QlRJcVNxa3pMa1IwRGVaX09m?oc=5)
 - **66** 🇺🇸 🎥 **Medical drone blood delivery** — Paramedics deployed specialized cars and drones to rush lifesaving blood supplies directly to active crash scenes.
   - Angle: Paramedics use cars and drones to rush lifesaving blood to crash scenes · Show: drones delivering medical supplies
-  - 5 outlets · first report 11 h ago · [news](https://news.google.com/rss/articles/CBMirgFBVV95cUxOc3F3U3FqdWxZdngzQ0RXS294R2VMSjlVSDJBMmcxSWdmUFE0MUFsaG5DaG1jNDJiYWJDY2QzT243bVZVdzcwVGIxMVdYTnV1OW1WZDZVbjFUTmltOXYwNVBUYTkxRHFVOUtvbEFUVDV5ZGpOa2JTOGlFbk52UFN4aGVjbDJlQnV2T3ZSVjJwc1BZU3JJR2Yxb2NvUHA3NmFweUVWT3laZ3R5Nzdfb3c?oc=5)
+  - 5 outlets · first report 12 h ago · [news](https://news.google.com/rss/articles/CBMirgFBVV95cUxOc3F3U3FqdWxZdngzQ0RXS294R2VMSjlVSDJBMmcxSWdmUFE0MUFsaG5DaG1jNDJiYWJDY2QzT243bVZVdzcwVGIxMVdYTnV1OW1WZDZVbjFUTmltOXYwNVBUYTkxRHFVOUtvbEFUVDV5ZGpOa2JTOGlFbk52UFN4aGVjbDJlQnV2T3ZSVjJwc1BZU3JJR2Yxb2NvUHA3NmFweUVWT3laZ3R5Nzdfb3c?oc=5)
 - **64** 📹 **WHO reports 7 Nipah cases 5 deaths Telangana** — The WHO has confirmed seven Nipah virus cases and five deaths in Telangana, assessing the public health risk as low nationally.
   - Angle: WHO Confirms 7 Nipah Virus Cases and 5 Deaths in Telangana, Rates National Risk Low · Show: WHO health officials presser · Next: WHO health status update
   - 16 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQVHE5QWFXVUNXdm50Y28xa0dNVWduNWdQVmp2VmJUQmNhM1NRS3pNN21DVERuMlZud0k2NG1Dc0l2RHhNWlF6Y2ttcTF1bGhEUG1UWEFkOTlCdlF0eGcwXzVDYlpfcmNvcEYzSGRHVFJjdUhXMTN4RjgzRWxWRlJ6c3plczRIT3Z0c0tkTVhYMzVpNEo5MExIZFl2a24xeE5zRVdyQnR1WUswdkdkSkRCQW1rVVNNWUwxUDBodkUtTE1HaS1XZ2lHRTdwd3FXZXhjdDRZSHRYb2VZS2Q1M2tDadIB4AFBVV95cUxQVHE5QWFXVUNXdm50Y28xa0dNVWduNWdQVmp2VmJUQmNhM1NRS3pNN21DVERuMlZud0k2NG1Dc0l2RHhNWlF6Y2ttcTF1bGhEUG1UWEFkOTlCdlF0eGcwXzVDYlpfcmNvcEYzSGRHVFJjdUhXMTN4RjgzRWxWRlJ6c3plczRIT3Z0c0tkTVhYMzVpNEo5MExIZFl2a24xeE5zRVdyQnR1WUswdkdkSkRCQW1rVVNNWUwxUDBodkUtTE1HaS1XZ2lHRTdwd3FXZXhjdDRZSHRYb2VZS2Q1M2tDaQ?oc=5)
@@ -77,7 +77,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 8 outlets · first report 17 h ago · [news](https://news.google.com/rss/articles/CBMinwFBVV95cUxPVXVaOXg5U0xOa2FUMFBEY3pITGxzOHhwY1BvUjJSd3YtTDFhZmlBX2hudjI3X1JxaHlpbHpvdUZwQl9MNS02ZkR1THNkcWR1aHdBOFFXZWdyVXpqd2laRDlCaUxtZDRNcTN1RENnSW1sWkZVUEVCVDJyUGp6ZVE4VzVxWHFaVjRKOHk0VlVkaGZqckZSSG5LOThwdURacEU?oc=5)
 - **53** 🇺🇸 **Indiana measles outbreak two more deaths** — Indiana health officials confirmed two additional measles deaths, including an infant, pushing the national toll to 22 amid over 9,000 US cases.
   - Angle: Indiana Confirms Two Additional Measles Deaths as US Toll Reaches 22 · Show: health officials briefing · Next: CDC measles update
-  - 6 outlets · first report 45 h ago · [news](https://news.google.com/rss/articles/CBMiowFBVV95cUxOZkI1QmNjUURzeVhpUF9VXzFHeS1KTGh6RU9FMlVCMjVtMjZVby01UnVoaC1oQjlJZ2Jpc3R5azNMTzU2YW0yQkV5NFRHMjd3THNvSnpXQ0hnSjhHSVZvWUhRUnFETzlEZHNHeHBlV3hGMl91a0xseUl2UmdRdzYwaHF5YjF3Q3FiX1loQ2k4QmN5TUV4d0t0ckdQSXJCTjJHRWhJ?oc=5)
+  - 6 outlets · first report 46 h ago · [news](https://news.google.com/rss/articles/CBMiowFBVV95cUxOZkI1QmNjUURzeVhpUF9VXzFHeS1KTGh6RU9FMlVCMjVtMjZVby01UnVoaC1oQjlJZ2Jpc3R5azNMTzU2YW0yQkV5NFRHMjd3THNvSnpXQ0hnSjhHSVZvWUhRUnFETzlEZHNHeHBlV3hGMl91a0xseUl2UmdRdzYwaHF5YjF3Q3FiX1loQ2k4QmN5TUV4d0t0ckdQSXJCTjJHRWhJ?oc=5)
 - **53** **Measles outbreak death toll reaches 1474** — Pennsylvania reported two more measles deaths bringing its toll to 11, while global totals climbed amid hundreds of new suspected cases.
   - Angle: Measles Death Toll Rises as Pennsylvania and Bangladesh Report New Fatalities · Show: medical clinic and patients · Next: Health agency weekly update
   - 7 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMinwFBVV95cUxPVXVaOXg5U0xOa2FUMFBEY3pITGxzOHhwY1BvUjJSd3YtTDFhZmlBX2hudjI3X1JxaHlpbHpvdUZwQl9MNS02ZkR1THNkcWR1aHdBOFFXZWdyVXpqd2laRDlCaUxtZDRNcTN1RENnSW1sWkZVUEVCVDJyUGp6ZVE4VzVxWHFaVjRKOHk0VlVkaGZqckZSSG5LOThwdURacEU?oc=5)
@@ -143,7 +143,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 3 outlets · first report 32 h ago · [news](https://news.google.com/rss/articles/CBMitgFBVV95cUxPZlUtNzNnNVlENnNqWWUwNjdMLWFEdzFfZGNGUjdSa25nUU9MX240WDRoUzRXTklRSHRpWGlzNmc5LUNwbll5U2tyVko4MndvTnJsZGhoWThVdFNsVkhOX215LWJaRGt4YmV3Wno5ZmpscU5FdWtCM3hmZjVZM0RfQ19rRmo3S3FYYUVXWnh6dnR1U3ZGbUdNRVItM04tMU1rTG50YU9ES3hKQ0lsaVhjXzVyZTZrdw?oc=5)
 - **45** 📹 **WHO chief Congo Ebola visit** — The WHO chief visited an eastern Congo town stricken by Ebola as ongoing fighting disrupted containment efforts.
   - Angle: WHO Chief Visits Eastern Congo Amid Ebola Outbreak and Fighting · Show: WHO chief visit footage
-  - 5 outlets · first report 11 h ago · [news](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9rekZ2MWxaMnVOTmFVV2xPbkxwZTRoazB2R2c5cVhodUE4cHk5VUxzYnRkbHpaRDNuX3pOZEtTNE1xQXJsNl9ncXdTY3J5X0RfR2FWV1BlQQ?oc=5)
+  - 5 outlets · first report 12 h ago · [news](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9rekZ2MWxaMnVOTmFVV2xPbkxwZTRoazB2R2c5cVhodUE4cHk5VUxzYnRkbHpaRDNuX3pOZEtTNE1xQXJsNl9ncXdTY3J5X0RfR2FWV1BlQQ?oc=5)
 - **43** **China MERS outbreak** — China confirms three new MERS cases and one death, marking the first cases in over a decade.
   - Angle: China Confirms First MERS Cases in Over a Decade With 1 Death · Show: photos · Next: WHO official briefing on MERS cases
   - 5 outlets · first report 34 h ago · [news](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1tSmtrZzVyTll4cFNCcExES0tIZm5GS1YtSWdMa3p1MW5scEZUVUNpSk5jSE1VTlN0OUZFWlg3eFV2MnNpd3BzbjkwYlV2ajg3TUJkTGVibFIzekh4Rmdvd0V6OS1pZw?oc=5)

@@ -1,4 +1,4 @@
-# News board — Mon 21 Dec 01:55 Vilnius
+# News board — Mon 21 Dec 02:01 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -9,9 +9,9 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **88** 🇺🇸 🎥 **Christmas week winter storms US travel** — Multiple winter storms are expected across Washington, Oregon, California, and the Eastern US, threatening Christmas week travel for millions.
   - Angle: Multiple major winter storms threaten holiday travel across the US for Christmas week · Show: storm radar and snow
   - 3 outlets · first report 6 h ago · YT best: FOX Weather 56K in 5.9h · [news](https://www.nytimes.com/2026/12/19/weather/king-tides-christmas-storm-oregon-washington-california.html)
-- **82** 🇺🇸 📹 **Christmas week storm northern US** — A massive Christmas week storm threatens heavy rain, snow, and travel across the northern US.
-  - Angle: Christmas Week Winter Storm Threatens Travel Across the Northern US · Show: weather radar maps · Next: storm landfall
-  - 0 outlets · first report 11 h ago · YT best: FOX Weather 93K in 6.9h · [news](https://youtu.be/LrXpt-eKsSQ)
+- **82** 🇺🇸 📹 **Christmas week storm Northern US** — A massive Christmas week storm is expected to bring rain and snow across the northern US, threatening travel.
+  - Angle: Massive Christmas Week Storm Threatens Travel Across Northern US · Show: weather radar maps · Next: Christmas week storm landfall
+  - 0 outlets · first report 12 h ago · YT best: FOX Weather 93K in 6.9h · [news](https://youtu.be/LrXpt-eKsSQ)
 - **80** 🇺🇸 🎥 **Christmas week US winter storm travel chaos** — A powerful Christmas week winter storm threatens holiday travel for millions with heavy snow, severe weather, and flooding across 35 states.
   - Angle: Christmas Week Storm Threatens Holiday Travel Nightmare Across 35 States · Show: heavy snow and storm radar
   - 5 outlets · first report 33 h ago · YT best: KATU News 111K in 33.6h · [news](https://news.google.com/rss/articles/CBMipgFBVV95cUxPM3FPay1RWmZEcms0RUpPcFFIVW9mMXF5cTE4a0ZVQ0RGR1oxZEYzZnJIdFR2V3lGQXdjQTk0N0lucGFPOEV6Ym1TZThoN1IzbFJUbWc1bzZSTGVOd2RMZjVUMFZ1MExnWkhDM2NzRDloeENhaHVMczktTWxNbWFwclFFcENwVlQxc1NKU0V0QUQ0YVJ6RW5ORE5iZ2dFTVZLa2hXZlpR0gGrAUFVX3lxTFBUWXpFYXNtd1JBNFNPWld4dlR6SGhTYlRFU3d6YndwUHVyNW9aR0doU1RsZ1ROUVlxZ0hnS09SbWhfOV8zS3B5S2hjb2g4Um9ZSS1nS0FFSWE3bXlOdjRiNzdRcWZhd0MtRmxhUWtBb0ktZU9GUFV3MGNySmZ4UURrVHZUVnpfRDBONHhWRG85SE9Gc0tVeXQycVA3TjluU1FuZjRVTml2MTdGYw?oc=5)
@@ -23,16 +23,16 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 7 outlets · first report 33 h ago · YT best: CYCLENVARA NETWORK 130K in 13.4h · [news](https://news.google.com/rss/articles/CBMipgFBVV95cUxPM3FPay1RWmZEcms0RUpPcFFIVW9mMXF5cTE4a0ZVQ0RGR1oxZEYzZnJIdFR2V3lGQXdjQTk0N0lucGFPOEV6Ym1TZThoN1IzbFJUbWc1bzZSTGVOd2RMZjVUMFZ1MExnWkhDM2NzRDloeENhaHVMczktTWxNbWFwclFFcENwVlQxc1NKU0V0QUQ0YVJ6RW5ORE5iZ2dFTVZLa2hXZlpR0gGrAUFVX3lxTFBUWXpFYXNtd1JBNFNPWld4dlR6SGhTYlRFU3d6YndwUHVyNW9aR0doU1RsZ1ROUVlxZ0hnS09SbWhfOV8zS3B5S2hjb2g4Um9ZSS1nS0FFSWE3bXlOdjRiNzdRcWZhd0MtRmxhUWtBb0ktZU9GUFV3MGNySmZ4UURrVHZUVnpfRDBONHhWRG85SE9Gc0tVeXQycVA3TjluU1FuZjRVTml2MTdGYw?oc=5)
 - **78** 🇺🇸 🎥 **Pacific Northwest heavy snow and rain** — A powerful storm brings heavy rain and up to 3 feet of mountain snow to the Pacific Northwest.
   - Angle: Up to 3 feet of snow expected in Cascades as storm hits Pacific Northwest · Show: heavy snow and rain footage · Next: storm system progression
-  - 3 outlets · first report 39 h ago · YT best: KOMO News 69K in 5.7h · [news](https://weather.com/2026/12/18/storms/winter/heavy-rain-snow-pacific-northwest-washington-oregon-winter-storm-arabella)
+  - 3 outlets · first report 40 h ago · YT best: KOMO News 69K in 5.7h · [news](https://weather.com/2026/12/18/storms/winter/heavy-rain-snow-pacific-northwest-washington-oregon-winter-storm-arabella)
 - **76** 🇺🇸 📹 **Christmas week winter storm northern US** — A Christmas week storm is expected to bring rain and snow across the northern US, impacting holiday travel.
   - Angle: Christmas Week Storm Threatens Travel Across Northern US · Show: storm forecast maps
-  - 0 outlets · first report 11 h ago · YT best: FOX Weather 107K in 10h · [news](https://youtu.be/LrXpt-eKsSQ)
+  - 0 outlets · first report 12 h ago · YT best: FOX Weather 107K in 10h · [news](https://youtu.be/LrXpt-eKsSQ)
 - **76** 🇺🇸 📹 **Northern US Christmas week winter storm** — A major Christmas week storm threatens holiday travel for millions with rain and snow across the northern US.
   - Angle: Christmas Week Winter Storm Expected To Bring Rain And Snow Across Northern US · Show: snow and radar maps · Next: storm landfall
-  - 0 outlets · first report 11 h ago · YT best: FOX Weather 105K in 8.4h · [news](https://youtu.be/LrXpt-eKsSQ)
+  - 0 outlets · first report 12 h ago · YT best: FOX Weather 105K in 8.4h · [news](https://youtu.be/LrXpt-eKsSQ)
 - **72** 🇺🇸 📹 **Christmas travel weather storm delays** — A major winter storm threatens holiday travel across multiple states, bringing heavy rain and snow.
   - Angle: Christmas Travel Nightmare: Massive Holiday Storm Threatens Severe Delays · Show: weather radar maps · Next: Updated storm track forecasts
-  - 2 outlets · first report 35 h ago · YT best: FOX Weather 24K in 3.5h · [news](https://news.google.com/rss/articles/CBMieEFVX3lxTE5nOEQwd1RwMlR5aHN1akRHcVQxdkxpcVVtMGJZWkxramxadnhBOWVheUwxNE9DVUx1SWVGYUpOekVkWC1UdVYxMGtiOXBobnBpV25NQ21HdllHWmhNb3N3S1AwYjAwX3pMS0h4UTFYYk5FcXJfZ2xqRQ?oc=5)
+  - 2 outlets · first report 36 h ago · YT best: FOX Weather 24K in 3.5h · [news](https://news.google.com/rss/articles/CBMieEFVX3lxTE5nOEQwd1RwMlR5aHN1akRHcVQxdkxpcVVtMGJZWkxramxadnhBOWVheUwxNE9DVUx1SWVGYUpOekVkWC1UdVYxMGtiOXBobnBpV25NQ21HdllHWmhNb3N3S1AwYjAwX3pMS0h4UTFYYk5FcXJfZ2xqRQ?oc=5)
 - **72** 🇺🇸 📹 **Christmas week winter storm across US** — A powerful Christmas week storm threatens travel across 35 states with heavy rain, severe weather, and snow.
   - Angle: Powerful Christmas week storm threatens travel across 35 states with heavy rain and snow · Show: weather map and snow forecast · Next: storm landfall and delays
   - 3 outlets · first report 23 h ago · YT best: CYCLENVARA NETWORK 365K in 20.9h · [news](https://www.foxweather.com/weather-news/potentially-powerful-christmas-week-storm-damaging-winds-heavy-rain-snow)
@@ -48,9 +48,6 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **68** 🇺🇸 📹 **Christmas week US storm** — A powerful Christmas week storm threatens holiday travel for millions across 35 states with heavy snow, severe storms and flooding.
   - Angle: Massive Christmas Week Storm Threatens Travel Across US · Show: storm and snow radar · Next: Storm landfall and travel delays
   - 6 outlets · first report 33 h ago · YT best: Info World Map 291K in 26.1h · [news](https://www.foxweather.com/weather-news/powerful-christmas-week-storm-threatens-travel-across-35-states)
-- **68** 🇺🇸 📹 **Winter Storm Arabella Pacific Northwest rain snow** — Winter Storm Arabella brings heavy rain and up to 3 feet of mountain snow to the Pacific Northwest.
-  - Angle: Winter Storm Arabella Brings Heavy Rain and 3 Feet of Mountain Snow to Pacific Northwest · Show: heavy rain and mountain snow
-  - 5 outlets · first report 47 h ago · YT best: KOMO News 86K in 13.7h · [news](https://news.google.com/rss/articles/CBMiugFBVV95cUxNM21Ydi1TZFYwV3V3TThEMDBpdk5iN2VjeFdCZGVGcE1PNm43bE9IdVdRV3h2UnNpczgyLWJ4ZkpZQXlQOHJOX1JWVEZlLWZXcjdCcG9lYTlPM3o1TkdJbmpJTXlhODhaZDZVMWZDUHl6TmY2WHVVUFFwMEY4Mmh3U3ZRQlJFZ1liallla0RaN1lDZllBbkdvS3JrVUtOb2hDYjZMT08wN01Ua09GT1FfNC03ZWM5RkVUanc?oc=5)
 - **68** 🇺🇸 📹 **Christmas week winter storm holiday travel threat** — A powerful Christmas week winter storm threatens holiday travel for millions across the US with snow, severe storms, and flooding.
   - Angle: Powerful Christmas week storm threatens holiday travel for millions with snow, severe storms and flooding · Show: severe weather forecast maps · Next: Storm landfall and travel disruption reports
   - 3 outlets · first report 39 h ago · YT best: WDSU 12K in 14.9h · [news](https://www.foxweather.com/weather-news/powerful-christmas-week-storm-threatens-travel-across-35-states)
@@ -125,7 +122,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 4 outlets · first report 30 h ago · [news](https://news.google.com/rss/articles/CBMioAFBVV95cUxPdGI2bU1ILTl4Y29fUVY2Rlh6ckZRaW1qYXJhZ05RazZhSWR3SWp0TFl5dVM4RF94SG9vTjNGbUxxUWgyNzJGV0RQWF84WTh4RWFRdEp2Y0cyQzBCX2c2VWgtVU5vMjYzVzVsbl9JMmIyQ0o5WGtCbzdFOG9BMUh4RzNfZzNPNmY4dU9zNEhJZWhRY1ZEU2ZEd3pfRXF6d3hG0gGmAUFVX3lxTE5qdHQ2WFU1QklkODVNVjViZGVZelpJd1dzaXgtLXdoUThOMDktNWtYRld4VWNQWDJ5em5sYjZqdFF6NExveUxLNEZpem9XMDdvM3lfWmYzZWhFdGpQOG1QMDIyXzMyZGR0WnU2aVlJbnVCTFRfWG1VMEJhbERtR3E3cEpNcUc5MnVobm9fWWZoSk1nRWZoZHJCRUlwbkV4MkFQUjE4aFE?oc=5)
 - **54** 🇺🇸 📹 **Weather forecast chilly night mild Sunday** — Forecasters issued weather updates for a chilly night before a mild Sunday across the region.
   - Angle: Chilly night gives way to mild Sunday winter weather forecast · Show: weather radar graphics
-  - 2 outlets · first report 22 h ago · [news](https://news.google.com/rss/articles/CBMiakFVX3lxTFA1OF82b0ZMdGNHb09MTlRuaDUweWJfM1prU2FUZ1VvRDQyMWZXeUlBU0RDZldsclNfUjRmMGIxRV84alhuY2xrY194Nlh2Um1WaDJRclV1eHdSaXJYdXEteWJ3a2lMUWwtQUHSAW9BVV95cUxNT1FfXzAtMTVGQnV6dW1nWXlqTjlMWFlRRENob09GS2tzRjB3emlMTlBlQkFaenkzYWtEd1ZLdS0wQjh3Vi1UYnNLdERibTR6Uy1EUThxOUszbzBIN25LODZVZ09JOFhNbXdkM29sTlE?oc=5)
+  - 2 outlets · first report 23 h ago · [news](https://news.google.com/rss/articles/CBMiakFVX3lxTFA1OF82b0ZMdGNHb09MTlRuaDUweWJfM1prU2FUZ1VvRDQyMWZXeUlBU0RDZldsclNfUjRmMGIxRV84alhuY2xrY194Nlh2Um1WaDJRclV1eHdSaXJYdXEteWJ3a2lMUWwtQUHSAW9BVV95cUxNT1FfXzAtMTVGQnV6dW1nWXlqTjlMWFlRRENob09GS2tzRjB3emlMTlBlQkFaenkzYWtEd1ZLdS0wQjh3Vi1UYnNLdERibTR6Uy1EUThxOUszbzBIN25LODZVZ09JOFhNbXdkM29sTlE?oc=5)
 - **52** 🇺🇸 📹 **California winter storm warnings** — Winter storm warnings have been issued across parts of California including Yosemite and Humboldt with heavy snow and 65 mph gusts.
   - Angle: Winter Storm Warnings Issued for California Mountains with Gusts to 65 MPH · Show: snow and mountain wind
   - 4 outlets · first report 43 h ago · [news](https://news.google.com/rss/articles/CBMiekFVX3lxTE92b2JTd2NacVQ3NzVVal8wXzZuek5lQWNsZnNlUTJsZDRyMDNNcjJFZ0xMVmJNNUFvMVhsbGpteUJrem9HaE00aFc1UEN2dkc2cko4QkxMaXBybjNPcV9NblBHMVE4NjRER3FIeWU2ZHdlWHhKeVFfTlhB?oc=5)

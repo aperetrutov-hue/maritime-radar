@@ -1,5 +1,5 @@
 {
- "ai_calls": 20,
+ "ai_calls": 18,
  "alerts": [],
  "blocked": [
   {
@@ -79,15 +79,15 @@
    "us": true
   },
   {
-   "breaking": false,
-   "score": 38,
+   "breaking": true,
+   "score": 45,
    "story": "california-migrant-boat-landing",
    "title": "Boat carrying more than a dozen illegal immigrants lands at popular California surf spot",
    "us": true
   },
   {
    "breaking": true,
-   "score": 65,
+   "score": 62,
    "story": "kuala-perlis-ferry-building-crash",
    "title": "Ferry carrying 66 vehicles crashes into Kuala Perlis terminal, Malaysia News",
    "us": false
