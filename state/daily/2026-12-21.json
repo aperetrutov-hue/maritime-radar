@@ -1,5 +1,5 @@
 {
- "ai_calls": 365,
+ "ai_calls": 366,
  "alerts": [],
  "blocked": [
   {
@@ -2037,6 +2037,34 @@
    "score": 20,
    "story": "titanique-live-capture-movie",
    "title": "‘Titanique’ Live Capture Movie in the Works From Universal, Bleecker Street and LD Entertainment",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "california-shipwreck-oil-spill-storm",
+   "title": "Storms stir oil from 1953 shipwreck, coating northern California seabirds",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 0,
+   "story": "columbia-county-townhouse-fire",
+   "title": "Crews respond to active townhome fire in Columbia County, road blocked",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 0,
+   "story": "south-carolina-multi-vehicle-collision",
+   "title": "Reckless truck and trailer reported on I-85, Anderson SC",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "united-states-coast-guard-news",
+   "title": "U.S. Coast Guard presents Silver Lifesaving Medal",
    "us": true
   }
  ],
