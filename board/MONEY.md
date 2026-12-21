@@ -1,11 +1,11 @@
-# News board — Mon 21 Dec 08:01 Vilnius
+# News board — Mon 21 Dec 08:31 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## MONEY
 - **72** 🇺🇸 📹 **The Plaza NYC closing for renovations** — The historic Plaza hotel in New York City is closing for 4 years for major renovations.
   - Angle: The Plaza, New York City hotel that appeared in Home Alone 2, to close for 4 years for renovations · Show: The Plaza exterior
-  - 0 outlets · first report 30 h ago · YT best: CBS News 547K in 25.8h · [news](https://youtu.be/Au6Az76MDUI)
+  - 0 outlets · first report 31 h ago · YT best: CBS News 547K in 25.8h · [news](https://youtu.be/Au6Az76MDUI)
 - **72** 🇺🇸 📹 **The Plaza NYC closing for renovations** — The iconic Plaza Hotel in New York City is closing for four years for major renovations.
   - Angle: The Plaza, New York City hotel that appeared in 'Home Alone 2,' to close for 4 years for renovations · Show: The Plaza hotel exterior
   - 0 outlets · first report 31 h ago · YT best: CBS News 622K in 30h · [news](https://youtu.be/Au6Az76MDUI)

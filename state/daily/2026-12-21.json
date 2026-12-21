@@ -1,5 +1,5 @@
 {
- "ai_calls": 64,
+ "ai_calls": 68,
  "alerts": [],
  "blocked": [
   {
@@ -91,6 +91,16 @@
    "conf": 90,
    "reason": "Indian seafarers reported safe in active conflict zones (Red Sea and Iraq tanker operations)",
    "title": "All 40 Indian seafarers across two commercial tankers—21 off Iraq and 19 in the Red Sea—are safe: Minister"
+  },
+  {
+   "conf": 100,
+   "reason": "Attacks on merchant oil and LPG tankers in West Asia and the Gulf of Aden.",
+   "title": "2 ships attacked in West Asia, 40 Indians on board: Oil tanker near Iraq, LPG vessel in Gulf of Aden target..."
+  },
+  {
+   "conf": 100,
+   "reason": "Military drone shootdown and drone strikes hitting commercial ships in the Black Sea conflict zone.",
+   "title": "Romanian F-16s shoot down drone over Black Sea, three ships hit by drones off country’s coast"
   }
  ],
  "items": [
@@ -463,6 +473,48 @@
    "score": 45,
    "story": "matsya-6000-deep-sea-trials",
    "title": "India's Matsya6000 passes uncrewed 500-meter deep-sea trial, tests emergency system",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "svpd-electric-motorcycle-warning",
+   "title": "NTSB investigates deadly e-bike crashes, including teen’s Las Vegas crash",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "st-marys-challenger-great-lakes",
+   "title": "A 767-foot steam freighter that was the last ship in contact with the Edmund Fitzgerald has been towed out of a nearly two-year layup into a Toledo dry dock built for ships up to 806 feet, for the inspections that could put it back on the Great Lakes",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "local-matters-retirement",
+   "title": "Coast Guard Cooktown volunteers hop on board with Marine Rescue",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "coast-guard-medevac-cruise-ship",
+   "title": "Coast Guard airlifts woman from Carnival Sunrise near Miami",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "sri-lanka-navy-drug-smuggling-operation",
+   "title": "Three Indians arrested with 65 sacks of smuggled Kendu leaves off Puttalam",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "nagaur-tourist-bus-tanker-collision",
+   "title": "Rajasthan: 6 people killed, 25 injured in road accident on NH between Jodhpur and Nagaur",
    "us": false
   }
  ],
