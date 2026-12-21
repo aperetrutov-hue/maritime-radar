@@ -1,5 +1,5 @@
 {
- "ai_calls": 338,
+ "ai_calls": 339,
  "alerts": [],
  "blocked": [
   {
@@ -1924,6 +1924,13 @@
    "score": 15,
    "story": "beirut-port-blast-indictment",
    "title": "Long-awaited indictment issued over 2020 Beirut port explosion",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "gnv-phoenix-naples-fire",
+   "title": "Fire Declared on Italian Ferry “GNV Phoenix” During Renovation Work in Naples Port",
    "us": false
   }
  ],
