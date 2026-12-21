@@ -1,5 +1,5 @@
 {
- "ai_calls": 41,
+ "ai_calls": 42,
  "alerts": [],
  "blocked": [
   {
@@ -230,6 +230,27 @@
    "story": "indian-navy-commissions-new-vessels",
    "title": "Indian Navy commissions anti-submarine craft, diving support vessel on same day",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "columbia-mccords-ferry-road-crash",
+   "title": "2 killed in 3-vehicle crash on McCords Ferry Road, Columbia police say",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "burela-hang-glider-capsizes",
+   "title": "A dead man and a missing person after a hang glider capsized in Burela",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "california-migrant-boat-landing",
+   "title": "Boat carrying suspected illegal migrants pulls onto California beach as occupants scramble to shore",
+   "us": true
   }
  ],
  "morning_sent": false,
