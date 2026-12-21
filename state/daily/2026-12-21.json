@@ -1,5 +1,5 @@
 {
- "ai_calls": 142,
+ "ai_calls": 135,
  "alerts": [],
  "blocked": [
   {
@@ -219,13 +219,33 @@
   },
   {
    "conf": 100,
-   "reason": "Projectile attack on Jazan port connected to ongoing regional armed conflict",
+   "reason": "conflict word (safety layer)",
+   "title": "Russia's military advantage continues to be overestimated — Fire Point CEO Terekh on strikes against the Crimean Bridge"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "UNCTAD: Five economic risks to watch in 2027 amid Strait of Hormuz disruptions"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "EU adopts 22nd sanctions package targeting 74 more shadow fleet vessels"
+  },
+  {
+   "conf": 100,
+   "reason": "Attack on port facility linked to regional armed conflict involving the Houthis and Saudi Arabia.",
    "title": "Filipino worker killed as projectile hits Saudi Jazan port"
   },
   {
    "conf": 95,
-   "reason": "Attacks on Gulf shipping linked to regional conflict and maritime security threats",
+   "reason": "Ongoing threats and attacks on commercial shipping in the Gulf linked to regional armed conflicts.",
    "title": "Fresh wave of attacks threatens Gulf shipping and seafarer safety"
+  },
+  {
+   "conf": 90,
+   "reason": "US military strikes on alleged drug boats categorized under military operations against armed targets.",
+   "title": "US Executes Seven People in Three Days of Boat Strikes"
   }
  ],
  "items": [
@@ -818,11 +838,81 @@
    "us": false
   },
   {
+   "breaking": false,
+   "score": 0,
+   "story": "nfl-football-match-preview",
+   "title": "Free Press sports writer Rainer Sabin highlights the best and worst performances from the Detroit Lions' victory Sunday in Minneapolis. See link below ⬇️\n\n📸 Junfu Han, Detroit Free Press",
+   "us": true
+  },
+  {
    "breaking": true,
-   "score": 20,
-   "story": "highway-120-milk-tanker-crash",
+   "score": 10,
+   "story": "hwy-120-milk-tanker-crash",
    "title": "Driver Killed in Crash With Milk Tanker Big Rig on Highway 120 at French Camp Road Near Ripon",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 0,
+   "story": "fredericksburg-medical-emergency",
+   "title": "64-year-old man with breathing issues at S Ferry St, Albany NY",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "lam-dong-cargo-ship-warning",
+   "title": "Warning ships to avoid areas where cargo ships sink at sea in Lam Dong",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 40,
+   "story": "faroese-newbuild-engine-fire",
+   "title": "Faroese newbuild suffers engine-room fire in Tórshavn",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "china-deep-submersible-tests",
+   "title": "China's upgraded manned submersible completes 7,000-meter-class dive tests",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "borgland-dolphin-oil-well-sealing",
+   "title": "The semi-submersible platform \"Borgland Dolphin\" arrives in Tarragona to seal the oil wells of Casablanca",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 40,
+   "story": "coast-guard-cocaine-seizure-pacific",
+   "title": "Florida Coast Guard seizes 2,400 pounds of suspected marijuana near Bahamas",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "tamil-nadu-narcotics-arrests",
+   "title": "3 Arrested As Police Seize 18 KG Of Sri Lanka-Bound Narcotics In Tamil Nadu",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 35,
+   "story": "sri-lanka-navy-drug-smuggling-operation",
+   "title": "Navy seizes multi-day fishing trawler with over 111kg heroin haul off southern coast",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 60,
+   "story": "saudi-linked-tanker-sinks-djibouti",
+   "title": "Sri Lanka coordinates rescue of 23 seafarers from fire-hit tanker",
+   "us": false
   }
  ],
  "morning_sent": true,

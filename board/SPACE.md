@@ -1,4 +1,4 @@
-# News board — Mon 21 Dec 12:25 Vilnius
+# News board — Mon 21 Dec 12:37 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -15,18 +15,18 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **94** 🇺🇸 🎥 **SpaceX Starship Flight 16 scrubbed** — SpaceX scrubbed the Flight 16 launch of its Starship rocket due to a ground-side pad leak.
   - Angle: SpaceX Scrubs Starship Flight 16 Launch Due to Ground Pad Leak · Show: Starship on launchpad · Next: Next launch attempt
   - 0 outlets · first report 13 h ago · YT best: Everyday Astronaut 1.2M in 12h · [news](https://youtu.be/kzja17_1Lmc)
-- **94** 🇺🇸 🎥 **SpaceX Starship Flight 16 scrub** — SpaceX scrubbed the Flight 16 launch attempt of Starship due to a ground-side pad leak.
-  - Angle: SpaceX scrubs Starship Flight 16 launch due to ground-side pad leak · Show: rocket launch pad live view · Next: Launch retry
+- **94** 🇺🇸 🎥 **SpaceX Starship Flight 16 launch scrub** — SpaceX Starship Flight 16 launch was scrubbed due to a ground-side pad leak.
+  - Angle: SpaceX Starship Flight 16 launch scrubbed due to leak · Show: launch pad footage · Next: Starship Flight 16 launch retry
   - 44 outlets · first report 28 h ago · YT best: Spaceflight Now 294K in 12.9h · [news](https://youtu.be/kzja17_1Lmc)
 - **94** 🇺🇸 🎥 **SpaceX Starship Flight 16 scrubbed** — SpaceX scrubbed the Starship Flight 16 launch attempt due to a ground-side pad leak.
   - Angle: SpaceX Starship Flight 16 launch scrubbed due to ground side pad leak · Show: rocket launch pad live stream · Next: Launch retry
   - 0 outlets · first report 13 h ago · YT best: Everyday Astronaut 1.2M in 12.5h · [news](https://youtu.be/kzja17_1Lmc)
 - **88** 🇺🇸 🎥 **SpaceX Starship Flight 16 fuel leak scrub** — A ground-side fuel leak halts the launch countdown for SpaceX's supersized Starship rocket during its historic 16th test flight.
   - Angle: Fuel Leak Halts Launch Countdown for SpaceX's Super-Sized Starship Rocket · Show: Starship rocket launchpad steam and fuel leak · Next: Starship launch retry
-  - 4 outlets · first report 11 h ago · YT best: Spaceflight Now 288K in 8h · [news](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNb01jOGZkRVZ1VmtmWUtOV1phQ3o4SXVzUlc5cmdUNm9kSnFObDU5R2daYVFNdFpBbDVfczk2dDJuSzRmQ21wLXVya1REYWllZ3lxZkU1VVZnVG03aEhwNERCbG1YTkRiUFVtSGo1UW5YdXlSeDJJT3E1Ujl0ZTlxTUFiSjlnN2xpcnpsWV9mUzZRZDZNRFlfd1RiTE1SSWp6OVJ1U0NMcjdxWTZCc1Nsb2pSSDNCbERWTFE3ay1Oc3VpS3JkZ3lFQi1Uam9GemIzbDRLYjkwMUZQemtZa3AxUDBLb3h6R0JtbV9YZw?oc=5)
+  - 4 outlets · first report 12 h ago · YT best: Spaceflight Now 288K in 8h · [news](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNb01jOGZkRVZ1VmtmWUtOV1phQ3o4SXVzUlc5cmdUNm9kSnFObDU5R2daYVFNdFpBbDVfczk2dDJuSzRmQ21wLXVya1REYWllZ3lxZkU1VVZnVG03aEhwNERCbG1YTkRiUFVtSGo1UW5YdXlSeDJJT3E1Ujl0ZTlxTUFiSjlnN2xpcnpsWV9mUzZRZDZNRFlfd1RiTE1SSWp6OVJ1U0NMcjdxWTZCc1Nsb2pSSDNCbERWTFE3ay1Oc3VpS3JkZ3lFQi1Uam9GemIzbDRLYjkwMUZQemtZa3AxUDBLb3h6R0JtbV9YZw?oc=5)
 - **84** 🇺🇸 🎥 **SpaceX launching Starship megarocket's Flight 16** — SpaceX launches Starship Flight 16 from the Space Coast, attempting an unprecedented double rocket catch.
   - Angle: SpaceX Launches Starship Flight 16 And Attempts First Double Rocket Catch · Show: live rocket launch and tower catch footage · Next: next launch window
-  - 3 outlets · first report 24 h ago · YT best: Tech Updates Guru 78 in 11.5h · [news](https://www.space.com/space-exploration/launches-spacecraft/spacex-launching-starship-megarockets-flight-16-on-dec-20-watch-it-live)
+  - 3 outlets · first report 25 h ago · YT best: Tech Updates Guru 78 in 11.5h · [news](https://www.space.com/space-exploration/launches-spacecraft/spacex-launching-starship-megarockets-flight-16-on-dec-20-watch-it-live)
 - **74** 🇺🇸 🎥 **Starship booster arrives Kennedy Space Center** — SpaceX massive Super Heavy booster arrives at Kennedy Space Center ahead of historic first Starship launch from Florida.
   - Angle: First Starship Super Heavy Booster Arrives at Kennedy Space Center · Show: Super Heavy booster at Pad 39A · Next: First Florida Starship launch attempt
   - 5 outlets · first report 31 h ago · YT best: NASASpaceflight 133K in 12h · [news](https://news.google.com/rss/articles/CBMi9gFBVV95cUxPSzNEZDJ6ZXFWWWFSZWdnZ09IbG1Xc0YxNl9xemg2cGwyWXVjVk5kMXhrNUpZajdJUTZjbmZNejJ3VkFXS0hEZjF3TWdYWlN2U3MtZ0M5eUkyeE5lWlBKVGhlUHo3bEtyV3BHb3k1MXl1RmQ4VF9GeEtSb3ZMWGFYeU9VdXl2VUw3dm5md2lzbEV1RTdoVjdYTE4zWW9kS3JvaHZUWGlRajloN05NM0J1b1BLdjRzMm1ONXFGalM2RmtpMl9NUkxyM2RDQXJrbzNYVUR3aWtJNnNGZzllRmZzT2ppSGw4R0Q3eFQ5U1piQk9BQlNkOFE?oc=5)

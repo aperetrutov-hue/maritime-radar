@@ -1,4 +1,4 @@
-# News board — Mon 21 Dec 12:25 Vilnius
+# News board — Mon 21 Dec 12:37 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -6,6 +6,9 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **72** 🇺🇸 📹 **The Plaza NYC close four years renovations** — The iconic Plaza hotel in New York City is closing for four years for extensive renovations.
   - Angle: The Plaza, New York City hotel from 'Home Alone 2,' to close for 4 years for renovations · Show: Plaza hotel exterior video
   - 0 outlets · first report 35 h ago · YT best: CBS News 682K in 34.4h · [news](https://youtu.be/Au6Az76MDUI)
+- **72** 🇺🇸 📹 **Plaza Hotel NYC close renovations** — The iconic Plaza Hotel in New York City is closing for four years for extensive renovations.
+  - Angle: The Plaza, New York City hotel that appeared in 'Home Alone 2,' to close for 4 years for renovations · Show: Plaza hotel exterior footage
+  - 0 outlets · first report 35 h ago · YT best: CBS News 678K in 33.9h · [news](https://youtu.be/Au6Az76MDUI)
 - **72** 🇺🇸 📹 **The Plaza Hotel closing** — The historic Plaza hotel in New York City is closing for four years of renovations.
   - Angle: The Plaza, New York City hotel to close for 4 years for renovations · Show: hotel exterior · Next: Renovations begin
   - 0 outlets · first report 35 h ago · YT best: CBS News 574K in 27.3h · [news](https://youtu.be/Au6Az76MDUI)
@@ -48,6 +51,9 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **45** 🇺🇸 **Powerball jackpot rises 70M Monday drawing** — The Powerball jackpot rises to $70 million for Monday's drawing after no jackpot winner on Saturday.
   - Angle: Powerball Jackpot Rises to $70 Million for Monday's Drawing · Show: lottery numbers graphic · Next: lottery drawing
   - 25 outlets · first report 32 h ago · [news](https://news.google.com/rss/articles/CBMixwFBVV95cUxNUnlRMUhKVGR2ODhBUHNIbXE3THNsNVBsNDNNNnlnU0JpTG81NnZXSFp6ekRSdEhIc0tnWXh1bDZDNWRHNVlZaEM0RGVKZ1FGOFVuZVAyVlBMeGF1cFgtTDZMSmpYc1MzREFPdDBRWGNyTmxNX3djbkFCMDVXZmVxMG9OMDc2RjQzLVk2RXJySTZPazNfNDlDWlEtaThybFhpanByX1NPNy0xR1NsVkJzQXhkUXJxT1hzRFlYRWlHajZ2SFZycEFB?oc=5)
+- **43** 🇺🇸 **San Antonio $26.25M Lotto win** — A winning lottery ticket worth $26.25 million was sold at a store in San Antonio, Texas.
+  - Angle: $26.25M Winning Lotto Ticket Sold at San Antonio Store · Show: store photos · Next: winner claims prize
+  - 8 outlets · first report 18 h ago · [news](https://news.google.com/rss/articles/CBMitgFBVV95cUxQRUo0LTZ3SmkzejNZT1lwWFA4ZmowazVJLTY5dTBRMk13UnpXOHFJX0FKZHFlamF4QktKYkN2LUtIQ1VYNUROMHVFRUV4cjMxSWJmZWMzWlRKSnFKVjBKdVpXZU9qVzdqeHdPaTRidHRqZnJMQ3VBOGxicEZjVGRrUUxyMWJzaUNkV0cybUs2WENMdDMxZlpwX1ViQUdiWWZuUVo5TllNempVVGo5dmJDY05DdHNYQQ?oc=5)
 - **40** **Paintings Nearly Sold Revealed as 14th-Century Masterpieces** — Paintings that were nearly sold for a nominal sum of around 200 to 290,000 Won have been surprisingly identified as 14th-century Nazi-looted masterpieces.
   - Angle: Paintings Nearly Sold for Euros Revealed as 14th-Century Nazi-Looted Masterpieces · Show: painting close-ups · Next: Auction house and provenance investigation
   - 4 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMilwFBVV95cUxNYndiNGVjeTVpcEZNWWNwU2dmWjB0NkFVWHZFalRaaHRXM292RFo3bjNQLU5DdFdyUVNRRk5QWmNZYmlKTFJ4Yzl1clBtQjNJcGZYbnVyQ3ZqZ3dUSTBFT3lFS2l5WXRZT1ZwRW1qaGJKd0t0OExNODFuUERSZE1lUlJlNUNiaG1zenZ5SHFLYTB0RjNzRTBB?oc=5)

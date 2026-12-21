@@ -1,23 +1,23 @@
-# News board — Mon 21 Dec 12:25 Vilnius
+# News board — Mon 21 Dec 12:37 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## VIRAL
 - **84** 🇺🇸 🎥 **JD Vance heckled at AmericaFest** — VP JD Vance was heckled during his speech at Turning Point USA's AmericaFest, inviting the heckler on stage.
   - Angle: JD Vance heckled by attendees during speech at Turning Point USA AmericaFest · Show: stage confrontation video
-  - 0 outlets · first report 35 h ago · YT best: Pondering Politics 1.4M in 20.9h · [news](https://youtu.be/8SG8wttZY3Y)
+  - 0 outlets · first report 36 h ago · YT best: Pondering Politics 1.4M in 20.9h · [news](https://youtu.be/8SG8wttZY3Y)
 - **84** 🇺🇸 🎥 🟢 open field **TPUSA AmericaFest Day 3 live coverage** — Turning Point USA hosts MAGA voices at AmericaFest 2026 in Phoenix, Arizona, with high-profile speakers.
   - Angle: LIVE: JD Vance, Riley Gaines & Others Address TPUSA AmericaFest Day 3 · Show: live stage stream
   - 0 outlets · first report 32 h ago · YT best: Forbes Breaking News 80K in 2h · [news](https://youtu.be/J1UZ77TMeik)
 - **72** 🇺🇸 📹 **The Plaza NYC hotel close for 4 years renovations** — The iconic Plaza Hotel in New York City is closing for four years for extensive renovations.
   - Angle: Historic NYC Plaza Hotel From 'Home Alone 2' To Close For 4 Years For Major Renovations · Show: historic hotel exterior footage
   - 0 outlets · first report 35 h ago · YT best: CBS News 497K in 23.4h · [news](https://youtu.be/Au6Az76MDUI)
-- **66** 🇺🇸 🎥 **South Jersey ICE arrest footage** — Lawmakers demanded answers after an ICE arrest in South Jersey was caught on camera, sparking intense public debate.
-  - Angle: Lawmakers Seek Answers After ICE Arrest in South Jersey Caught on Camera · Show: cellphone arrest video · Next: Legislative hearing
-  - 2 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQdmpCWGMyS1lZR1Vja1M1ZzRqSFY0NEZJVUt0dmgyMzNxbjZKbUdnUlJvMVI0Zk9IZzBUNmIxTzVOSGR2MEczLU9OWE9OUl9rTFFjb0x1VTFfLTlJYmZOZjVleXA0SHIxRllqMDlXU1UwVDFzYWNYSVRiTHo1MHlZbDZJUzFROVhPaXdDWlhMXy1TM2VRRUpHYXVYUVNNeVhsQ1JzY2tMYXJwNk5NaV9iNkNjUXp5TTFUc21Sa1dOcnBUTlBRY201RFVHWU5yNmJVRl9lcA?oc=5)
 - **64** 🎥 **Reporter phone stolen live on air** — A thief stole Brazilian news reporter Bruna Carvalho's phone during a live television broadcast, with the incident captured on camera.
   - Angle: Thief Steals Brazilian TV Reporter Bruna Carvalho's Phone Live on Air · Show: live broadcast theft footage
   - 3 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMiygFBVV95cUxNVTBTNWNiaC1GTmJ5d3ZVeXYySy14YXp5U05XTFBETGpYZS0zMmZRZGhkYVl0STlBLUZoTElmSEw3ZnFlS0ZxQ3JzR05MV2M4TXlXb1QzOXNodUJIMXBGeGg4bjhWNmc0aGJqczFmQ1gxQ3J1UTc0eWd1dW9rbjdZRzFxazdIeXRwYTQ4dVFQZ19WX3VIcFF2QnItcW9oT2RIbVh3YlpoMFNTbjN2QjMxLXJEQVN3Ul9SclU5UzVadDkzcVJDeHV0bXdR?oc=5)
+- **62** 🇺🇸 🎥 **South Jersey ICE arrest footage** — Lawmakers demanded answers after an ICE arrest in South Jersey was caught on camera, sparking intense public debate.
+  - Angle: Lawmakers Seek Answers After ICE Arrest in South Jersey Caught on Camera · Show: cellphone arrest video · Next: Legislative hearing
+  - 2 outlets · first report 30 h ago · [news](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQdmpCWGMyS1lZR1Vja1M1ZzRqSFY0NEZJVUt0dmgyMzNxbjZKbUdnUlJvMVI0Zk9IZzBUNmIxTzVOSGR2MEczLU9OWE9OUl9rTFFjb0x1VTFfLTlJYmZOZjVleXA0SHIxRllqMDlXU1UwVDFzYWNYSVRiTHo1MHlZbDZJUzFROVhPaXdDWlhMXy1TM2VRRUpHYXVYUVNNeVhsQ1JzY2tMYXJwNk5NaV9iNkNjUXp5TTFUc21Sa1dOcnBUTlBRY201RFVHWU5yNmJVRl9lcA?oc=5)
 - **61** 🇺🇸 **Bozoma Saint John hospitalized balcony fall** — 'RHOBH' star Bozoma Saint John is hospitalized with severe injuries following a devastating balcony fall at a hotel.
   - Angle: 'RHOBH' Star Bozoma Saint John Hospitalized With Severe Injuries After Balcony Fall · Show: photos of Bozoma Saint John · Next: Medical update
   - 4 outlets · first report 15 h ago · [news](https://news.google.com/rss/articles/CBMi2gFBVV95cUxObVpZelRSUTdlbWpKQXlVQndLLTdzQ1NFUnNqbjZkMDcwOERtQVF2RW1uS3dsV1NBdHpRWmdVa3BMcldaRHdTcjhia3VtaGNNdzJwLW9Cc0JNVDlBNVB1YkhUbEVXangwbmpoVk41aUhEWW90T04zby1FOTFoT1BteU9PYV9jWHZLMDk2SzRYRTRYQklOX1hVa1R5dlFERFlBOGJacnppU1FHQklVNGxPUHByQmZVcmtaZDV2Nno3Umw3dlo5QkY2clZUckJuVjMxU1Q0V1FpWVlmQQ?oc=5)
@@ -60,9 +60,6 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **42** **Ex-MLAs son found dead Jaipur hotel bathtub** — The son of a former MLA was found dead in a bathtub at a Jaipur five-star hotel, leading to the arrest of a woman following a physical scuffle.
   - Angle: Ex-MLA’s Son Found Dead in Jaipur 5-Star Hotel Bathtub; Woman Arrested · Show: police arrest and hotel photos · Next: Autopsy report and court arraignment
   - 6 outlets · first report 30 h ago · [news](https://news.google.com/rss/articles/CBMi7wFBVV95cUxQNXV5ZE0zWlZTem9jd0VNaHc3cW1DRWtkdVlJWWhFcWhiOXdXNi1rQVhFcmdRTXVPZVZ2TENmNFJvVHpRc1JIemFLdDJiRmZWN3RKdldqTWtGQ2RZMDl0MW5XSVgxdmhEYTRMQkp3SDZyZW0wbmRBS2xJQk5yX1d5N1FtbmoyT216YnppeEIxRzdnb1VheTNmMlRBajRhVmQtS01QUGliVV81TEI4d1otZVRBb3dzbWJsaUxYVXRKTm15NzBFNnRrOUxlYll4Q1BXZHppQzVDNWhPS0xxeU1mb2VmSG12NGI2X3FSTlNId9IB7wFBVV95cUxQNXV5ZE0zWlZTem9jd0VNaHc3cW1DRWtkdVlJWWhFcWhiOXdXNi1rQVhFcmdRTXVPZVZ2TENmNFJvVHpRc1JIemFLdDJiRmZWN3RKdldqTWtGQ2RZMDl0MW5XSVgxdmhEYTRMQkp3SDZyZW0wbmRBS2xJQk5yX1d5N1FtbmoyT216YnppeEIxRzdnb1VheTNmMlRBajRhVmQtS01QUGliVV81TEI4d1otZVRBb3dzbWJsaUxYVXRKTm15NzBFNnRrOUxlYll4Q1BXZHppQzVDNWhPS0xxeU1mb2VmSG12NGI2X3FSTlNIdw?oc=5)
-- **41** 🎥 **Virat Kohli Gautam Gambhir handshake viral** — An awkward post-match handshake between Virat Kohli and Gautam Gambhir after India's win in the 3rd Sri Lanka ODI went viral.
-  - Angle: Awkward Kohli-Gambhir Handshake After India’s Win Goes Viral · Show: match broadcast video
-  - 4 outlets · first report 41 h ago · [news](https://news.google.com/rss/articles/CBMiywFBVV95cUxQRS1iZlhzVHlYeTNvV1F5b29OY3hwc1h6WmxfbGVNTHNWbWVuQ0Z3T1RsOTROaXJSMk40WUs3X01nNzhaVTJpUVhUODRTNlZxNWFaQ0FRMGR2SkNKZk92eEdBUE5jVUlfWmZNdV9EWFJXbkYtZlc5WDhHcEFpMThjZ0ljQzQ1RUFJWXVvanhlRG1vaTJnOXo5NTM5LW05eVFwcFZWamh4NFRqNk9OY2RXT2lleTlydVFYUW1YM1JHTkVMM1EzWXVFTG1rONIB0AFBVV95cUxNVDRCcnhBS3phTlVLR0pITmNDV1pCaTRKR3BJZmxORGJQWlpydThKMW05ZV9kOTEzSVhzM2doQVpIZ1pKaUJPRWxLTnRyT3hHWU1SRWJ5TnBTUlVwUXNSQUJZSVBIRWw2eEpBalRlSWFlN0ZoeVcxYnM5VlVzODlIU2ZSaWhZVFRzN1VaNlhIZlZDNFZFWUZ6TTRHQXVJb2dBQ3ZMWWpycFFEVno4Tk9KeUc1RFI5YXlianYzOThSWjdKY3U1S3lRdmxDUXVrSWEz?oc=5)
 - **41** 🇺🇸 **Sia awards Survivor 51 Ori Jean-Charles** — Sia awards Survivor 51 castaway Ori Jean-Charles $100,000.
   - Angle: Sia Awards Survivor 51 Castaway Ori Jean-Charles $100,000 · Show: survivor show clips
   - 3 outlets · first report 45 h ago · [news](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1tOGhHa1pFNXA1VDdaN1U3S2QxdnRSb3BnZ0RuOUdQNi14WllEbTUtV0xzOExfclhSN1FxQzBrbnBYckxraFZVcWtQVlhLY2t3MkF2ZmRzcjNXWS15RUE?oc=5)

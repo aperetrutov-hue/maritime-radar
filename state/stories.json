@@ -3957,6 +3957,39 @@
   "topic": "High school basketball broadcast",
   "us": true
  },
+ "borgland-dolphin-oil-well-sealing": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-21T10:37:21+00:00",
+  "headlines": [
+   "The semi-submersible platform \"Borgland Dolphin\" arrives in Tarragona to seal the oil wells of Casablanca"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-21T10:37:21+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOekZqLUU1b1FxMkFSdTJJaFBBZkxxUXNNbXJzUF9la2RnQ2U5RXAyZl9HVktOOGhJSzYtem9qY3NvaXpsZ0xndjlJVEZfazVHQnhTTTJ1VTg5SmpheURDUnlEZTRuYUdJVzdJb0xCNFV2aXBfb0FyODc4YllsSDNibDVKaw?oc=5",
+   "published": "2026-12-21T09:13:51+00:00",
+   "title": "The semi-submersible platform \"Borgland Dolphin\" arrives in Tarragona to seal the oil wells of Casablanca"
+  },
+  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOekZqLUU1b1FxMkFSdTJJaFBBZkxxUXNNbXJzUF9la2RnQ2U5RXAyZl9HVktOOGhJSzYtem9qY3NvaXpsZ0xndjlJVEZfazVHQnhTTTJ1VTg5SmpheURDUnlEZTRuYUdJVzdJb0xCNFV2aXBfb0FyODc4YllsSDNibDVKaw?oc=5",
+  "names": [],
+  "one_line": "The semi-submersible platform Borgland Dolphin arrived in Tarragona to seal the Casablanca oil wells.",
+  "recent": [
+   {
+    "published": "2026-12-21T09:13:51+00:00",
+    "source": "Puente de Mando",
+    "trade": false
+   }
+  ],
+  "score": 35,
+  "sources": [
+   "Puente de Mando"
+  ],
+  "title": "The semi-submersible platform \"Borgland Dolphin\" arrives in Tarragona to seal the oil wells of Casablanca",
+  "topic": "Platform Borgland Dolphin arrives to seal oil wells",
+  "us": false
+ },
  "bossier-city-head-on-collision": {
   "alerted": null,
   "big_sent": false,
@@ -7087,6 +7120,39 @@
   "topic": "China deep-sea exploration breakthroughs",
   "us": false
  },
+ "china-deep-submersible-tests": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-21T10:37:21+00:00",
+  "headlines": [
+   "China's upgraded manned submersible completes 7,000-meter-class dive tests"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-21T10:37:21+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZFZVVjRGaGNGT0JBaTR0VnZiVGtoMHExNzhaUTlVVU55eXVnRW1qcVBTbHcxTWlsZzRIY2Y4Vm0xMS02QXVlTDBTTXk2cTRaWUtfTHNoTVc0Rml5ck1aZF9qRnhXTWx4MHFwQ29ITGQxWlU1TnhhVGc3Y3B1by1tckpOcUl4WGVJV2dsMzU2SDh3Y3JyQVJpa2M0clZVdmNDY1FCLWtlQm9BSlRQNHdWU2hKblJlNFpMcWpoSHVkZjRSUQ?oc=5",
+   "published": "2026-12-21T10:17:21+00:00",
+   "title": "China's upgraded manned submersible completes 7,000-meter-class dive tests"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZFZVVjRGaGNGT0JBaTR0VnZiVGtoMHExNzhaUTlVVU55eXVnRW1qcVBTbHcxTWlsZzRIY2Y4Vm0xMS02QXVlTDBTTXk2cTRaWUtfTHNoTVc0Rml5ck1aZF9qRnhXTWx4MHFwQ29ITGQxWlU1TnhhVGc3Y3B1by1tckpOcUl4WGVJV2dsMzU2SDh3Y3JyQVJpa2M0clZVdmNDY1FCLWtlQm9BSlRQNHdWU2hKblJlNFpMcWpoSHVkZjRSUQ?oc=5",
+  "names": [],
+  "one_line": "China's upgraded manned submersible successfully completed 7,000-meter-class dive tests.",
+  "recent": [
+   {
+    "published": "2026-12-21T10:17:21+00:00",
+    "source": "巴士的報",
+    "trade": false
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "巴士的報"
+  ],
+  "title": "China's upgraded manned submersible completes 7,000-meter-class dive tests",
+  "topic": "China deep submersible dive tests",
+  "us": false
+ },
  "china-earthquake-freezing": {
   "alerted": null,
   "big_sent": false,
@@ -8119,7 +8185,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-21T04:43:52+00:00",
+  "brk_at": "2026-12-21T10:37:21+00:00",
   "brk_score": 70,
   "checked_old": "2026-02-05T08:00:00+00:00",
   "eff": 70,
@@ -8127,14 +8193,15 @@
   "headlines": [
    "Coast Guard Seizes Over 330,000 Pounds of Cocaine in Pacific Operation",
    "Christmas lights and Santa hats concealed sinister secret aboard boat intercepted off California coast",
-   "US Coast Guard seizes 5,650 kg of cocaine in Eastern Pacific"
+   "US Coast Guard seizes 5,650 kg of cocaine in Eastern Pacific",
+   "Florida Coast Guard seizes 2,400 pounds of suspected marijuana near Bahamas"
   ],
   "hot": null,
-  "last_seen": "2026-12-21T04:43:52+00:00",
+  "last_seen": "2026-12-21T10:37:21+00:00",
   "latest": {
-   "link": "https://www.bairdmaritime.com/security/non-naval-security/coast-guard/coast-guard-pacific-cocaine-seizure",
-   "published": "2026-12-21T04:32:48+00:00",
-   "title": "US Coast Guard seizes 5,650 kg of cocaine in Eastern Pacific"
+   "link": "https://news.google.com/rss/articles/CBMiogNBVV95cUxPMFk2S1d3UTlnWTM3ZmFrVmkzR2FoWFV1QVFLNmVaaUFOd2dmN3NaZHRuUkhPVTdRNDA0MlpZRXQ2UTRhVFUyT0RhcjhwRkRRQ19HNnJwV0VIY0JaLThYX3hCdkxReXpkNjZ0c0x4NjA5eE5VVjMyN1VjcUR2eHhqLWJTNjg4ZVc2bTd0d3pMZ1h5cjVWUzJORXREalNiZklZb2FfU3A4MnBNSi10WDBqUjN6SWkzSGwwTk84aEZFUi1VU3k1U2xROUQ1V05TQUJrTEowNUpVTzJtYjAwV3hfU1RWSnU1ZWhRUWozTmJUNUxVWXJRMVYxWGhjYWNpWWc2T2RkWEFyNXhvdTIwWXFDQzVoNFlIZ3NKNmlXQzc5TWJJamQ4dk14dGFVNkcwRl9Vd3pVUDhKb0J0V0VFOXh1aHkyb0ZrWUhmZFMyVlZVY1FJaEN1VUlzNTJaWTlGMFBBNnJqa2xpTGZhcTNNYjR6SWtQT2xhUWRqeXpJUVc0U1ZHZURhR1hTRXdyc2FlZDhNVXVTVkx5R3ZZR1BvaUlBdjB3?oc=5",
+   "published": "2026-12-21T05:38:15+00:00",
+   "title": "Florida Coast Guard seizes 2,400 pounds of suspected marijuana near Bahamas"
   },
   "link": "https://www.bairdmaritime.com/security/non-naval-security/coast-guard/coast-guard-pacific-cocaine-seizure",
   "names": [],
@@ -8144,6 +8211,11 @@
     "published": "2026-12-21T04:32:48+00:00",
     "source": "Baird Maritime",
     "trade": true
+   },
+   {
+    "published": "2026-12-21T05:38:15+00:00",
+    "source": "WPEC",
+    "trade": false
    }
   ],
   "score": 70,
@@ -8151,7 +8223,8 @@
    "NewsBreak: Local News & Alerts",
    "New York Post",
    "NY Post tag coast-guard",
-   "Baird Maritime"
+   "Baird Maritime",
+   "WPEC"
   ],
   "started": "2026-02-05T08:00:00+00:00",
   "title": "US Coast Guard seizes 5,650 kg of cocaine in Eastern Pacific",
@@ -12938,6 +13011,41 @@
   "topic": "American tourist attraction replicas",
   "us": true
  },
+ "faroese-newbuild-engine-fire": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-21T10:37:21+00:00",
+  "brk_score": 40,
+  "first_seen": "2026-12-21T10:37:21+00:00",
+  "headlines": [
+   "Faroese newbuild suffers engine-room fire in Tórshavn"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-21T10:37:21+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNb1c3V0lIWUt2WHFYZ1gzQnFGNWQ2RWRlNTFIaFJ4b0tHUUVNNnJaTGtWS2xPakl0VVBRblhJUDF3MlRUaTVHV0lZMlZnaGxoc2xVX0FpNUFIZUR3cjBGOEo0QjZCMFBwRG9laTRsd3VOaDYzS00yRDhwVGdGcThicWk2NjdfalRZSWVUaEo2NFJYSzQ?oc=5",
+   "published": "2026-12-21T07:05:08+00:00",
+   "title": "Faroese newbuild suffers engine-room fire in Tórshavn"
+  },
+  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNb1c3V0lIWUt2WHFYZ1gzQnFGNWQ2RWRlNTFIaFJ4b0tHUUVNNnJaTGtWS2xPakl0VVBRblhJUDF3MlRUaTVHV0lZMlZnaGxoc2xVX0FpNUFIZUR3cjBGOEo0QjZCMFBwRG9laTRsd3VOaDYzS00yRDhwVGdGcThicWk2NjdfalRZSWVUaEo2NFJYSzQ?oc=5",
+  "names": [],
+  "one_line": "A newly built Faroese vessel suffered an engine-room fire while in port at Tórshavn.",
+  "recent": [
+   {
+    "published": "2026-12-21T07:05:08+00:00",
+    "source": "Shippax",
+    "trade": false
+   }
+  ],
+  "score": 40,
+  "sources": [
+   "Shippax"
+  ],
+  "title": "Faroese newbuild suffers engine-room fire in Tórshavn",
+  "topic": "Faroese newbuild engine room fire",
+  "us": false
+ },
  "fatal-collision-grandmother-charged": {
   "alerted": null,
   "big_sent": false,
@@ -14659,19 +14767,20 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-21T05:51:59+00:00",
+  "brk_at": "2026-12-21T10:37:21+00:00",
   "brk_score": 10,
   "eff": 10,
   "first_seen": "2026-12-21T05:51:59+00:00",
   "headlines": [
-   "Priority 1 medical emergency near shackelford well road, Fredericksburg VA"
+   "Priority 1 medical emergency near shackelford well road, Fredericksburg VA",
+   "64-year-old man with breathing issues at S Ferry St, Albany NY"
   ],
   "hot": null,
-  "last_seen": "2026-12-21T05:51:59+00:00",
+  "last_seen": "2026-12-21T10:37:21+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOb2pocVFwbjlVd3JYaE04OXhyZl9sdzNYaWkwYmJMZTV1UGpldG1jVnNnTWpKNjZoWWhwRElhQXJBS2RkXzA4blB0SENRQWd2b2VjQWxCVk0zT2JHTENSNmhkZmRrNFRzZlBpSjJhZ1dUSU5BWXdfeW1FOWh6Y2RLcVVFWTd4WkZQM1JFcjBOVWk0SmRrRlV5VDJYaXRyeGwzTS1yc3BlbDhYUHBXamgzQk1SX1RFN3RiQ2ZoeGpoczhKa0FLc3FYU2l3?oc=5",
-   "published": "2026-12-21T03:07:18+00:00",
-   "title": "Priority 1 medical emergency near shackelford well road, Fredericksburg VA"
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQeXhkNFdndGp6V05NNDF2dWV1ZTRTc3hEdUY0NzRBQ0lmWEhlSmlGcDlwQ1ZxLWY1dzhnWTM4OVZUX0V5QmJ1Z2Z1UU9pRThTWDVsalFwRmJYNkt4WjBrcEctaFozczAxazB1ZGlJUlZkVGtxeG81dXB1MnloTkR0VkpHN0lFZUUzQk5JLS03amtHRW13TE1qQk1obDFOQ21WRlVCNjJpZ0dDZWV1U2RoRFVuQl9kaEJOd3d1WHdzVnFIUQ?oc=5",
+   "published": "2026-12-21T07:45:24+00:00",
+   "title": "64-year-old man with breathing issues at S Ferry St, Albany NY"
   },
   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOb2pocVFwbjlVd3JYaE04OXhyZl9sdzNYaWkwYmJMZTV1UGpldG1jVnNnTWpKNjZoWWhwRElhQXJBS2RkXzA4blB0SENRQWd2b2VjQWxCVk0zT2JHTENSNmhkZmRrNFRzZlBpSjJhZ1dUSU5BWXdfeW1FOWh6Y2RLcVVFWTd4WkZQM1JFcjBOVWk0SmRrRlV5VDJYaXRyeGwzTS1yc3BlbDhYUHBXamgzQk1SX1RFN3RiQ2ZoeGpoczhKa0FLc3FYU2l3?oc=5",
   "names": [],
@@ -14679,6 +14788,11 @@
   "recent": [
    {
     "published": "2026-12-21T03:07:18+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   },
+   {
+    "published": "2026-12-21T07:45:24+00:00",
     "source": "NewsBreak: Local News & Alerts",
     "trade": false
    }
@@ -18021,6 +18135,41 @@
   "title": "Serious two-vehicle crash under investigation in Huron East",
   "topic": "Huron East vehicle crash",
   "us": false
+ },
+ "hwy-120-milk-tanker-crash": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-21T10:37:21+00:00",
+  "brk_score": 10,
+  "first_seen": "2026-12-21T10:37:21+00:00",
+  "headlines": [
+   "Driver Killed in Crash With Milk Tanker Big Rig on Highway 120 at French Camp Road Near Ripon"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-21T10:37:21+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNk5sMlZhUFpZa3VsYTlHRHhnT1lFbzM3X2ZWVjdPZXFoektHTFNEcXhkaHpXV2Q4RGhVVWxQYXRaMTBYWlQ4aU9zel9ETHA1YS15eW8zRTZjdTJ2MHEyWjVoaFhKSGhrMkYzV1pxdnpReC1RalV1cmRWVkF2bTRlLTNDcTNsYzdGYlZ5TmcwLWxIRXR3X1ZDLU1CRTZLZUVhdmM0RW54dk9wMmdoNXpseHRGdw?oc=5",
+   "published": "2026-12-21T09:23:27+00:00",
+   "title": "Driver Killed in Crash With Milk Tanker Big Rig on Highway 120 at French Camp Road Near Ripon"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNk5sMlZhUFpZa3VsYTlHRHhnT1lFbzM3X2ZWVjdPZXFoektHTFNEcXhkaHpXV2Q4RGhVVWxQYXRaMTBYWlQ4aU9zel9ETHA1YS15eW8zRTZjdTJ2MHEyWjVoaFhKSGhrMkYzV1pxdnpReC1RalV1cmRWVkF2bTRlLTNDcTNsYzdGYlZ5TmcwLWxIRXR3X1ZDLU1CRTZLZUVhdmM0RW54dk9wMmdoNXpseHRGdw?oc=5",
+  "names": [],
+  "one_line": "A driver was killed in a crash involving a milk tanker big rig on Highway 120.",
+  "recent": [
+   {
+    "published": "2026-12-21T09:23:27+00:00",
+    "source": "Carrazco Law",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "Carrazco Law"
+  ],
+  "title": "Driver Killed in Crash With Milk Tanker Big Rig on Highway 120 at French Camp Road Near Ripon",
+  "topic": "Highway milk tanker fatal crash",
+  "us": true
  },
  "hyattsville-teen-fatal-crash": {
   "alerted": null,
@@ -22885,6 +23034,39 @@
   "topic": "Severe storm over Lake Wylie",
   "us": true
  },
+ "lam-dong-cargo-ship-warning": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-21T10:37:21+00:00",
+  "headlines": [
+   "Warning ships to avoid areas where cargo ships sink at sea in Lam Dong"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-21T10:37:21+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMnlEeWN3VmNsVTB5QW1oa1VRVDhPYmg3WkdwLXUwcHN1N0QxTWVFYUVQaFhPNVJKQ2lqaF9nNVE4LTloRGpuY0NiMTVqWnhlWlFEZ1pVMkMwcFpfdHRMcnZBMXVweEpUbkl3OVZGN2pUaDJiSkdLTkNTMmtsdlpxczJ6WE4ySC1LS0ljYkJmNXdGUzVxMGJDVm5XOVhnbi1LdklhSlRPd19jQ1NJOEFnZkhUUQ?oc=5",
+   "published": "2026-12-21T10:22:42+00:00",
+   "title": "Warning ships to avoid areas where cargo ships sink at sea in Lam Dong"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMnlEeWN3VmNsVTB5QW1oa1VRVDhPYmg3WkdwLXUwcHN1N0QxTWVFYUVQaFhPNVJKQ2lqaF9nNVE4LTloRGpuY0NiMTVqWnhlWlFEZ1pVMkMwcFpfdHRMcnZBMXVweEpUbkl3OVZGN2pUaDJiSkdLTkNTMmtsdlpxczJ6WE4ySC1LS0ljYkJmNXdGUzVxMGJDVm5XOVhnbi1LdklhSlRPd19jQ1NJOEFnZkhUUQ?oc=5",
+  "names": [],
+  "one_line": "Authorities issued warnings for ships to avoid areas where cargo ships have sunk off Lam Dong.",
+  "recent": [
+   {
+    "published": "2026-12-21T10:22:42+00:00",
+    "source": "Laodong.vn",
+    "trade": false
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "Laodong.vn"
+  ],
+  "title": "Warning ships to avoid areas where cargo ships sink at sea in Lam Dong",
+  "topic": "Navigation warning for sunken ships in Lam Dong",
+  "us": false
+ },
  "lampedusa-migrant-shipwreck-dec-2026": {
   "alerted": null,
   "big_sent": false,
@@ -25828,34 +26010,6 @@
   "topic": "Michigan deputies shot",
   "us": true
  },
- "mickle-trafford-pedestrian-collision": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -63,
-  "first_seen": "2026-12-14T10:29:55+00:00",
-  "headlines": [
-   "Police appeal for footage after pedestrian, 87, dies in Mickle Trafford collision"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-14T10:29:55+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSWFMdUxTTUFYZnJIYVlrVjQwZGRrU0ZaVlN5NDhYdXJRQVNzWEJVcmJsVDJnaldjTDMyQUNDS292S1ByV3V4MGdPZUVWbk1KZ1VpNklJWGhtTEJ1VEFuNGprZFRqTllfdkhMT0VEOFBxSDFnYnpHcFA5R1RuemdmdlpKTFdpRkdSQTg2SFU1M2h1azA5UVhES3V6Qm12bGswVlR3UEY4aw?oc=5",
-   "published": "2026-12-13T22:21:33+00:00",
-   "title": "Police appeal for footage after pedestrian, 87, dies in Mickle Trafford collision"
-  },
-  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSWFMdUxTTUFYZnJIYVlrVjQwZGRrU0ZaVlN5NDhYdXJRQVNzWEJVcmJsVDJnaldjTDMyQUNDS292S1ByV3V4MGdPZUVWbk1KZ1VpNklJWGhtTEJ1VEFuNGprZFRqTllfdkhMT0VEOFBxSDFnYnpHcFA5R1RuemdmdlpKTFdpRkdSQTg2SFU1M2h1azA5UVhES3V6Qm12bGswVlR3UEY4aw?oc=5",
-  "names": [],
-  "one_line": "Police appealed for footage following a fatal collision involving an 87-year-old pedestrian in Mickle Trafford.",
-  "recent": [],
-  "score": 0,
-  "sources": [
-   "Deeside.com"
-  ],
-  "title": "Police appeal for footage after pedestrian, 87, dies in Mickle Trafford collision",
-  "topic": "Mickle Trafford pedestrian collision appeal",
-  "us": false
- },
  "midwest-snowstorm-chicago-minneapolis": {
   "alerted": null,
   "big_sent": false,
@@ -28588,14 +28742,15 @@
   "headlines": [
    "Bryce Young faces Joe Burrow with more than a Panthers title at stake",
    "AFC Leopards out to steady sinking ship against Mathare United",
-   "Another TD for Pat Bryant in Week 15 vs. Raiders"
+   "Another TD for Pat Bryant in Week 15 vs. Raiders",
+   "Free Press sports writer Rainer Sabin highlights the best and worst performances from the Detroit Lions' victory Sunday in Minneapolis. See link below ⬇️\n\n📸 Junfu Han, Detroit Free Press"
   ],
   "hot": null,
-  "last_seen": "2026-12-21T04:04:38+00:00",
+  "last_seen": "2026-12-21T10:37:21+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBFeEFTT2JpamladmxncGFOZVRINkpRa01fRzV2MENlcFh1UEhxSWxCYk8xN1psU3VFTTRoRlNWSFByenRiMncxak5VaVRHeTM0bVVUb3JGMlVRb1JsX3pqSjhJSUg3d01sanNkSXVtSUZITGFDTG9tMkZ1MUJxVm8?oc=5",
-   "published": "2026-12-21T03:47:00+00:00",
-   "title": "Another TD for Pat Bryant in Week 15 vs. Raiders"
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNY2Y5OS1hSGtMUVg2NTJKNl95LWFENkplbGtRWlBNaXRBNzd5MGJNOWVmbWVpZEJsYm9Wa3BpTVljNUVGRWR3QVhiSmNhRUMzWWo4Ujg3VERTWWt3UVVvdlFmX2l0NVJUUVhzbFB6UUdIQ1NpLTFkQWE1bENyM3BKNVYxUXA0U3lmZkdWYkdrQ2hqTUJ5NEE1QUNsejcxcUFudGliNzRocnBfZ21hb2p6X3VXNjdMWTItV3piNEVHcDhFMXdhdlFMN01pS0J2NWc1Ums3QV90QXFKazlyc1RUUA?oc=5",
+   "published": "2026-12-21T10:00:10+00:00",
+   "title": "Free Press sports writer Rainer Sabin highlights the best and worst performances from the Detroit Lions' victory Sunday in Minneapolis. See link below ⬇️\n\n📸 Junfu Han, Detroit Free Press"
   },
   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdk1taGZ6UDJqVVU3RGtCSHNVT19SNEl0QVEwR3BqT21heU5WbUYxN1hTcmlkZUZiclF0LXhpclU0SWhjUm9VQmJ1ejZSWGNOTFdleGtpcXZHM0lpYnpJMEFhckNOaDQwUHV2MVh0Z1FoQk13Sko5aVA2T1VUaUpSMlVfNlZwUzkyRTNvVWx5ZXBJVUk?oc=5",
   "names": [
@@ -28609,13 +28764,19 @@
     "published": "2026-12-21T03:47:00+00:00",
     "source": "Yahoo",
     "trade": false
+   },
+   {
+    "published": "2026-12-21T10:00:10+00:00",
+    "source": "Facebook",
+    "trade": false
    }
   ],
   "score": 5,
   "sources": [
    "Cat Crave",
    "SportPesa Blog",
-   "Yahoo"
+   "Yahoo",
+   "Facebook"
   ],
   "title": "Bryce Young faces Joe Burrow with more than a Panthers title at stake",
   "topic": "NFL football match preview",
@@ -31623,12 +31784,12 @@
   "yt": [
    {
     "channel": "Vibe with Mike ⚓️",
-    "hours": 130,
+    "hours": 131,
     "id": "M9Kb24iwgYM",
     "published": "2026-12-15T23:29:31+00:00",
     "ratio": 2.1,
     "title": "⚓ Captain Retires: Largest Great Lakes Ship in Duluth Snow",
-    "views": 136137
+    "views": 136191
    }
   ]
  },
@@ -35702,25 +35863,25 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-21T07:10:09+00:00",
+  "brk_at": "2026-12-21T10:37:21+00:00",
   "brk_score": 80,
   "checked_old": null,
   "eff": 60,
   "first_seen": "2026-12-16T23:20:35+00:00",
   "headlines": [
-   "Djibouti tanker fire: 19 sailors rescued and seven missing after Lilac sinks",
    "Two Indian Sailors Missing After MT LILAC Sinks Off Djibouti",
    "Seven missing after oil tanker fire off African coast",
    "Two Indians missing after oil vessel sinks off Djibouti",
    "Djibouti reports on rescue of sailors from ablaze Lilac",
-   "Good Samaritans Rescue 23 From Burning Product Tanker in Bay of Bengal"
+   "Good Samaritans Rescue 23 From Burning Product Tanker in Bay of Bengal",
+   "Sri Lanka coordinates rescue of 23 seafarers from fire-hit tanker"
   ],
   "hot": "saudi-linked-tanker-sinks-djibouti",
-  "last_seen": "2026-12-21T07:19:54+00:00",
+  "last_seen": "2026-12-21T10:37:21+00:00",
   "latest": {
-   "link": "https://insurancemarinenews.com/insurance-marine-news/djibouti-reports-on-rescue-of-sailors-from-ablaze-lilac/",
-   "published": "2026-12-21T06:59:44+00:00",
-   "title": "Djibouti reports on rescue of sailors from ablaze Lilac"
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNb3VtU1FDNkhoTjNDWUVObl9WSHUxMzZZWW84bXZqWnV1bm4weW9BdDU5RmJvZHVyUDh0N3lyMk1XVmxwZXU0RnBGMzViMnVnUjhjYUIxRkdFMzY4ekVJQ1ExX3RMdWhXR25mTkxBY3lLM1Vfbm1zVHZMVlVIWS1MbHoyTGRMU2tycE5lMGFtdVc1b1U?oc=5",
+   "published": "2026-12-21T10:23:33+00:00",
+   "title": "Sri Lanka coordinates rescue of 23 seafarers from fire-hit tanker"
   },
   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPc1RPUEN1RTB1WmhBdVF1T3JnVGJlYk1wVENiNm0tdFBHWlVvWTNQTkNDcUxEVWF4Yk9aLXlTdHBZQXI0djVWX0lwMldFaXhTOFg4RzdWa2hxZ3RDUmtpX3VXNi1QTUFzM0NBLXdubFRsS3R5bUZzTEktUzdfU2NFLXZZV3FPSktUYXR2aW9CX1hRV2pSeFkyLVpiUXRvcml3dHhfR2h6dEZ5bXBlb251S3RjcWJZb2wtcjFMUA?oc=5",
   "names": [
@@ -35737,6 +35898,11 @@
     "published": "2026-12-21T02:52:00+00:00",
     "source": "The Maritime Executive",
     "trade": true
+   },
+   {
+    "published": "2026-12-21T10:23:33+00:00",
+    "source": "safety4sea",
+    "trade": false
    }
   ],
   "score": 80,
@@ -35756,7 +35922,8 @@
    "Big News Network.com",
    "The Hans India",
    "Insurance Marine News",
-   "The Maritime Executive"
+   "The Maritime Executive",
+   "safety4sea"
   ],
   "title": "Two Indian Sailors Missing After MT LILAC Sinks Off Djibouti",
   "topic": "Tanker sinks off Djibouti",
@@ -36025,12 +36192,12 @@
   "yt": [
    {
     "channel": "Historic Travels",
-    "hours": 64,
+    "hours": 65,
     "id": "eAcQJQ-IhaM",
     "published": "2026-12-18T16:54:45+00:00",
     "ratio": 2.1,
     "title": "THEY GOT INSIDE BRITANNIC WRECK (complete series)",
-    "views": 72874
+    "views": 73136
    }
   ]
  },
@@ -38391,20 +38558,20 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-21T06:31:13+00:00",
-  "brk_score": 25,
+  "brk_at": "2026-12-21T10:37:21+00:00",
+  "brk_score": 35,
   "eff": 45,
   "first_seen": "2026-12-19T15:39:21+00:00",
   "headlines": [
-   "Navy seizes multi-day fishing trawler suspected of smuggling narcotics off southern coast",
    "Navy seizes fishing trawler suspected of drug smuggling off Dondra",
    "Sri Lanka arrests six suspects in major drug seizure",
    "Indian fishing boat seized with over two tonnes of beedi leaves off Chilaw",
    "Coast Guard seizes Indian fishing vessel carrying over two tonnes of beedi leaves off Chilaw",
-   "Three Indians arrested with 65 sacks of smuggled Kendu leaves off Puttalam"
+   "Three Indians arrested with 65 sacks of smuggled Kendu leaves off Puttalam",
+   "Navy seizes multi-day fishing trawler with over 111kg heroin haul off southern coast"
   ],
   "hot": null,
-  "last_seen": "2026-12-21T06:31:13+00:00",
+  "last_seen": "2026-12-21T10:37:21+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNzV4bWhGM3lTYTZZNU9IY1pYRTdCY1FUcVd6WU9wak9SLUg5NW5jdDByMXlzQTMtRGJGeHQ0TGI2SEFFT3g5Zm80RXM0dXRMNU9qblpNajRQbzQ1SEl0SXBHRmxtZzdXMGFtMENia0VjNEREb1Y3LWV1Tkw5dTVxc09Pd1Fza1FmWTFIbHFTQ21RRXlrNXBzSEx5VHBNWC1Wa0l0bDExWjhqNEtNS004?oc=5",
    "published": "2026-12-21T06:11:28+00:00",
@@ -38418,6 +38585,11 @@
     "published": "2026-12-21T06:11:28+00:00",
     "source": "Newswire",
     "trade": false
+   },
+   {
+    "published": "2026-12-21T03:29:36+00:00",
+    "source": "Colombo Gazette",
+    "trade": false
    }
   ],
   "score": 45,
@@ -38427,7 +38599,8 @@
    "Daily Mirror - Sri Lanka",
    "Latest news from Azerbaijan",
    "Hiru News",
-   "Newswire"
+   "Newswire",
+   "Colombo Gazette"
   ],
   "title": "Navy seizes multi-day fishing trawler suspected of smuggling narcotics off southern coast",
   "topic": "Navy drug seizure operation",
@@ -39972,6 +40145,41 @@
   ],
   "title": "Tallin Christmas Market Old Town",
   "topic": "Tallin Christmas Market Old Town",
+  "us": false
+ },
+ "tamil-nadu-narcotics-arrests": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-21T10:37:21+00:00",
+  "brk_score": 25,
+  "first_seen": "2026-12-21T10:37:21+00:00",
+  "headlines": [
+   "3 Arrested As Police Seize 18 KG Of Sri Lanka-Bound Narcotics In Tamil Nadu"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-21T10:37:21+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcjlEU282MWZBWTg3dUctbmxsZnhoMUh4ekRkeHRfUEJmamdmY3dlOE1zbGZrT2FUUHFBSXdBd0o2VG1STkZibWVjODBnaVZGcGZkZDVSakJaQUdQMEFCeENSUTR0ZV9ZOU9EdWRheV9FekFJTzRCRjFxNFhsdmZTWGh0WDA2QVBTaWhINXNES0l4Y3FGcTI2dm44OU1RTC1uc1ZGWHdSc3BBT01mRjBJRGQ3bFlGWFJ0YnBYN0tRUXFYYjlp0gHKAUFVX3lxTFBtSnBmVWxTRm1SaFFQcTN4ZzNyVk52cGpyMVNlbWdHa2ZnYWo1dnlleHd1UHUxeU9zdGZHX0I4YkVuVTc1UV9tOGNCb2p5SEpXZXNaNTI3LWVhWWtlUjUtS20tdDdNakJmTUx1NHZqQndfN3NmZHZra1A4dlBPR0ExdFNVTnRKMFJoQmtyMzdKREd0dDU0ajVvZDJ1aW9wMjY3Y2l3em5jblVia0VTYk0wQjAwTGtFbHB0V0V2cWRHVW9XZWFGS0p5a3c?oc=5",
+   "published": "2026-12-21T04:17:30+00:00",
+   "title": "3 Arrested As Police Seize 18 KG Of Sri Lanka-Bound Narcotics In Tamil Nadu"
+  },
+  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcjlEU282MWZBWTg3dUctbmxsZnhoMUh4ekRkeHRfUEJmamdmY3dlOE1zbGZrT2FUUHFBSXdBd0o2VG1STkZibWVjODBnaVZGcGZkZDVSakJaQUdQMEFCeENSUTR0ZV9ZOU9EdWRheV9FekFJTzRCRjFxNFhsdmZTWGh0WDA2QVBTaWhINXNES0l4Y3FGcTI2dm44OU1RTC1uc1ZGWHdSc3BBT01mRjBJRGQ3bFlGWFJ0YnBYN0tRUXFYYjlp0gHKAUFVX3lxTFBtSnBmVWxTRm1SaFFQcTN4ZzNyVk52cGpyMVNlbWdHa2ZnYWo1dnlleHd1UHUxeU9zdGZHX0I4YkVuVTc1UV9tOGNCb2p5SEpXZXNaNTI3LWVhWWtlUjUtS20tdDdNakJmTUx1NHZqQndfN3NmZHZra1A4dlBPR0ExdFNVTnRKMFJoQmtyMzdKREd0dDU0ajVvZDJ1aW9wMjY3Y2l3em5jblVia0VTYk0wQjAwTGtFbHB0V0V2cWRHVW9XZWFGS0p5a3c?oc=5",
+  "names": [],
+  "one_line": "Police arrested three individuals and seized 18 kg of Sri Lanka-bound narcotics in Tamil Nadu.",
+  "recent": [
+   {
+    "published": "2026-12-21T04:17:30+00:00",
+    "source": "ETV Bharat",
+    "trade": false
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "ETV Bharat"
+  ],
+  "title": "3 Arrested As Police Seize 18 KG Of Sri Lanka-Bound Narcotics In Tamil Nadu",
+  "topic": "Police seize narcotics bound for Sri Lanka",
   "us": false
  },
  "tampa-ebicycle-crash": {
@@ -45542,12 +45750,12 @@
   "yt": [
    {
     "channel": "Embrace Today",
-    "hours": 92,
+    "hours": 93,
     "id": "5QwCRAbR-Oc",
     "published": "2026-12-17T13:00:22+00:00",
     "ratio": 1.8,
     "title": "Cruise Casual Goes to Far! Cruise News",
-    "views": 60338
+    "views": 60398
    }
   ]
  },
@@ -45573,12 +45781,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 19,
+    "hours": 20,
     "id": "47a6wDfNC_M",
     "published": "2026-12-20T14:00:06+00:00",
     "ratio": 1.4,
     "title": "Most Incredible Cruise Ship Videos Ever Captured in 2026, Ep 14",
-    "views": 68322
+    "views": 68405
    }
   ]
  },
@@ -45643,7 +45851,7 @@
     "published": "2026-12-12T21:45:21+00:00",
     "ratio": 2.5,
     "title": "Where Are All 12 Hamilton-Class Cutters Now?",
-    "views": 46668
+    "views": 46770
    }
   ]
  },
@@ -45687,7 +45895,7 @@
    },
    {
     "channel": "Unreal Zone",
-    "hours": 115,
+    "hours": 116,
     "id": "en050LEYOZw",
     "published": "2026-12-16T14:00:03+00:00",
     "ratio": 1.4,
@@ -45736,21 +45944,21 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 187,
+    "hours": 188,
     "id": "X9JkkYPwxrc",
     "published": "2026-12-13T13:59:33+00:00",
     "ratio": 3.9,
     "title": "Idiots in Boats Caught on Camera | Ep. 31 (Best of 2026)",
-    "views": 192564
+    "views": 192917
    },
    {
     "channel": "Unreal Zone",
-    "hours": 67,
+    "hours": 68,
     "id": "iccmuTyekGc",
     "published": "2026-12-18T14:00:14+00:00",
     "ratio": 2.0,
     "title": "Idiots in Boats Caught on Camera | Ep. 34 (Best of 2026)",
-    "views": 98976
+    "views": 99089
    },
    {
     "channel": "Unreal Zone",
@@ -45788,12 +45996,12 @@
   "yt": [
    {
     "channel": "Shaft Alley",
-    "hours": 35,
+    "hours": 36,
     "id": "reGApIzZ6fg",
     "published": "2026-12-19T22:00:10+00:00",
     "ratio": 1.8,
     "title": "John Wayne's Yacht Was a World War II Minesweeper — Is She Still Sailing?",
-    "views": 75409
+    "views": 76372
    }
   ]
  },
@@ -45822,12 +46030,12 @@
   "yt": [
    {
     "channel": "Neu",
-    "hours": 188,
+    "hours": 189,
     "id": "GVPEZs--aRY",
     "published": "2026-12-13T13:07:55+00:00",
-    "ratio": 5.1,
+    "ratio": 5.2,
     "title": "Maersk Isn't Really a Shipping Company Anymore (Kinda)",
-    "views": 384667
+    "views": 385706
    }
   ]
  },
@@ -45853,12 +46061,12 @@
   "yt": [
    {
     "channel": "Maritime Ledger",
-    "hours": 101,
+    "hours": 102,
     "id": "Xpl3qJgNr1s",
     "published": "2026-12-17T04:00:34+00:00",
     "ratio": 11.1,
     "title": "How Philippines Built a Fishing Powerhouse (without anyone noticing)",
-    "views": 41030
+    "views": 41091
    }
   ]
  },
@@ -45884,12 +46092,12 @@
   "yt": [
    {
     "channel": "Cruise News Today",
-    "hours": 93,
+    "hours": 94,
     "id": "62UmQnIcGLE",
     "published": "2026-12-17T12:29:20+00:00",
     "ratio": 1.6,
     "title": "Royal Caribbean Cracks Down on Cruise Passengers",
-    "views": 73760
+    "views": 73813
    }
   ]
  },

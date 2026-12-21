@@ -645,12 +645,12 @@
   ],
   "first": "2026-12-19T00:50:17+00:00",
   "last_check": "2026-12-20T11:58:56+00:00",
-  "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQaVN0azlIOUwxcXdEbzc5SXp5MUNtNkg0cGdfcHBjUDVIbmQzUThKb1FvdmVhTXhmZTh2aVFwd3RWdnFHZnYtSU9Qcm9KRXFiTm1PRHdVa1g2Mm1kdXE4ZmtmYnZTVDNrZTBLRmZTM3d1bkY4dHRiSWF3RXo0cTh3ZHZpcXRKU2M5UUZXSEZ5SU10d24zX2xWZC1yaDM3UTRnblJhS3FibW5fWGRpTnkya3dhTzUzdGhUV3RCcHhIS0hvSU1XckExNWVGb1VWQQ?oc=5",
-  "next": "Rescue operation conclusion",
+  "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQdm5mVVBhdVRaUXY1bjFDVjlYVFNWZXpRM3hGQUlPOVBXUFhWNVJTbDlyQUp1NTZBbG5XRjVEWWItVTlWX05rTVduYmVIeWNBaHBpVmp5OEp0Z1duTHFPR3hESTNQNkprT0pMZzhCZ0tQUXRwUlVxWXFmenFDX3N5Nnh6UmYtUHFfb25kN3Y4UkFNOWVFTUx4Q3BwWFkyS1ZobUVTd09aTW5GaXFIUVcxOWp3TUtNc0ZPWVJBLTJDaGtWTERhN21pWFF30gHQAUFVX3lxTE1Sd1AtRW5HWjNadndGZXlmOU1fQThsS2dtdjBkLWVhLXRZb0ZDOWdMM1JHc0NRVWJHQlVnS3VTbHBiQmUxSVlxSWRhZy1wLThRZXRLRk9DMlhYZy1sc0ZfS2lYdDFRMTAwWWtzODlVRVNpdHhscVlpdmJLUVBVNHBrZWxnMzhjcTR4aGluZGdyRGJEMG13ZVdid1Q3SDVRZUFPM3pObUZKNHVfNkpSWEQ1eEdYUkRnaWlPUG5XSUZjYk9zTllveThweFhLT3RUNWw?oc=5",
+  "next": "final rescue phase",
   "next_date": "2026-12-22",
   "niche": "ENG",
-  "one_line": "Death toll reaches 50 with 35 bodies recovered as the Asansol Chinakuri coal mine rescue enters its eighth day.",
-  "topic": "Asansol Chinakuri coal mine disaster",
+  "one_line": "The death toll at the Asansol Chinakuri mine blast rose to 50 with 35-42 bodies recovered and army rescue efforts intensifying.",
+  "topic": "Asansol Chinakuri coal mine blast 50 dead",
   "waves": [
    {
     "at": "2026-12-20T11:58:56+00:00",
@@ -1906,6 +1906,7 @@
  "buckingham-township-plane-parachute-landing": {
   "added": "2026-12-21T07:59:18+00:00",
   "aka": [
+   "buckingham-township-pa-small-plane-parachute-landing",
    "buckingham-township-small-plane-parachute",
    "buckingham-township-small-plane-parachute-landing",
    "bucks-county-small-plane-emergency-parachute-landing",
@@ -2640,6 +2641,18 @@
   "niche": "WEATHER",
   "one_line": "A powerful winter storm threatens Christmas travel across 35 states with heavy snow, strong winds, and flooding affecting millions.",
   "topic": "Powerful Christmas week winter storm",
+  "waves": []
+ },
+ "christmas-week-winter-storm-cross-country": {
+  "added": "2026-12-21T10:37:21+00:00",
+  "first": "2026-12-21T10:20:00+00:00",
+  "last_check": null,
+  "link": "https://www.cnn.com/2026/12/20/weather/a-storm-sweeping-the-country-could-disrupt-christmas-travel-climate",
+  "next": "storm landfall and travel disruptions",
+  "next_date": "2026-12-23",
+  "niche": "WEATHER",
+  "one_line": "A massive Christmas week winter storm threatened millions of travelers across the US with blizzard conditions and heavy snow.",
+  "topic": "Christmas week winter storm cross-country",
   "waves": []
  },
  "christmas-week-winter-storm-holiday-travel": {
@@ -3514,6 +3527,16 @@
     "what": "Three Vandalur zoo staff members, including the additional director, have been officially transferred following the tiger escape incident."
    }
   ]
+ },
+ "faa-nationwide-air-traffic-router-ground-stop": {
+  "added": "2026-12-21T10:37:21+00:00",
+  "first": "2026-12-20T14:00:38+00:00",
+  "last_check": null,
+  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNR0F3dEI2SXE0VFJQaHFhai1UZ3lxc2doQnI4LTRxbzJPM2NQQVhzcE1yVWNTRng4amc0eVFVdEJEZkoydC01bTZ0QzRuSFozY0RGU3hEN29DenpwM183MzVsRGhGYzFlZ3pXQjktYkFnTG5zbUtlOWVfdmh0NTRxWA?oc=5",
+  "niche": "TECH",
+  "one_line": "A router issue affecting seventeen air traffic centers alongside winter weather triggered a nationwide FAA ground stop.",
+  "topic": "FAA grounds air traffic winter weather router ground stop",
+  "waves": []
  },
  "faa-nationwide-ground-stop-router": {
   "added": "2026-12-20T20:22:03+00:00",
@@ -4969,6 +4992,9 @@
  },
  "frankie-valli-dies-at-92": {
   "added": "2026-12-21T05:03:18+00:00",
+  "aka": [
+   "frankie-valli-death"
+  ],
   "first": "2026-12-21T04:00:00+00:00",
   "last_check": "2026-12-21T05:03:18+00:00",
   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcFQzX0dZdWhMZFpWMWVKNlIzc3FYMWxzU2VpeGlrYVQxS2M4SzZ3RHFyZ2szZ2lMVmQwV29aTVU4d3QxcHh3Ujg3aXB3RTItaHo5eF9yX211QTJBVFpyNlpJcHZOODVsZHoyaEtsbkhMNWg3eE0zc0hXcWVCQW81NWlwamgzdnRzaF9ZMGNMUUh6eUcwOEtoNHQ5Y0FEUmdoYnI1XzhESnBySG81TzV6S2Zn?oc=5",
@@ -8844,11 +8870,11 @@
   "first": "2026-12-20T09:09:00+00:00",
   "last_check": "2026-12-20T22:57:50+00:00",
   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVXB5ZWkySV9IbGlacW5oTmx1alJaeDJBSlY0OGR3SHRYSG5QQ2NIa3dsS3VGYjZJaktYcWRreF9sV01wek5uQ1QxWFplTG9fd3Z6azdrSlJ3bGt1U2Nnb3lHNEcwdm05VDAzMzFyQkVGSUFVQVRCU0xNMW4wZkp5YmFXSVFqVkZhSkRTUmg5VDVqX0VFY0tYSmZrbHU4NDg?oc=5",
-  "next": "Defense analysts official identification report",
-  "next_date": "2027-01-05",
+  "next": "military analyst identification",
+  "next_date": "2026-12-28",
   "niche": "MILITARY",
-  "one_line": "Unverified video footage circulated showing a mysterious new single-engine fighter jet test flying in southwestern China.",
-  "topic": "Unverified video shows mystery Chinese single-engine fighter",
+  "one_line": "Unverified video shows a mystery single-engine fighter jet spotted flying over southwestern China.",
+  "topic": "Mystery Chinese fighter jet",
   "waves": []
  },
  "na-pali-coast-helicopter-wreckage-recovered": {
@@ -9478,7 +9504,7 @@
  "our-alalunga-v": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-12-10T00:00:00+00:00",
-  "last_check": "2026-12-21T10:25:51+00:00",
+  "last_check": "2026-12-21T10:37:21+00:00",
   "next": "Possible recovery operations or international maritime investigation reports",
   "next_date": "2026-12-24",
   "niche": "BOAT",
@@ -9539,7 +9565,7 @@
  "our-carlin-tunnel": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-12-10T00:00:00+00:00",
-  "last_check": "2026-12-21T10:25:51+00:00",
+  "last_check": "2026-12-21T10:37:21+00:00",
   "next": "Official cause determination and final investigation report",
   "next_date": "2027-01-15",
   "niche": "ENG",
@@ -9600,7 +9626,7 @@
  "our-hudson-helicopter": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2025-04-10T00:00:00+00:00",
-  "last_check": "2026-12-21T10:25:51+00:00",
+  "last_check": "2026-12-21T10:37:21+00:00",
   "next": "Final NTSB safety recommendations regarding helicopter routes over the Hudson River",
   "next_date": "2027-02-15",
   "niche": "FLIGHT",
@@ -9623,8 +9649,8 @@
  "our-i64-afton-rockslide": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-12-15T00:00:00+00:00",
-  "last_check": "2026-12-21T10:25:51+00:00",
-  "next": "Clearing of the rockslide and reopening of I-64",
+  "last_check": "2026-12-21T10:37:21+00:00",
+  "next": "Cleanup progress and reopening schedule of the highway",
   "next_date": "2026-12-25",
   "niche": "ENG",
   "one_line": "rockslide closed I-64 on Afton Mountain, Virginia",
@@ -9691,7 +9717,7 @@
     "what": "Eastbound lanes of I-64 on Afton Mountain are scheduled to reopen following the recent rockslide."
    },
    {
-    "at": "2026-12-21T10:25:51+00:00",
+    "at": "2026-12-21T10:37:21+00:00",
     "headline": "Rockslide closes I-64, activating Virginia anti-price gouging laws",
     "kind": "other",
     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYWlKXzlwVUJrUkxIcHN0QjlKTGRwcHZXSmZFVkdBYWw4LXE3aG5JVzVZR2lSaGNseDRnVy1OQ1B6QVNJZ0FBUmQyaTh5UC1YQlVzNGhxOGNzUXRrLVpkSzhockRaVkpZY1Z4ZHhWSlZSTXAzaXpicUhEUnBEUlcyV28xU09BN0s5eVRyOTlyM2JaWE43UkswQU1TWjY5NkwtT21N0gGoAUFVX3lxTE5HcXV1akdIaVhiUE5feXFKRk1Yb2o0cENORVhxbzJZSlcybnk3U3l5UkI3a2V6TVJZV29QeDdVWkJhTjFMTFJHNzdjajZxeEx6MW4zTlphdkczY0R0ek9wZTlPX0FHdGxVMWVVOWFmT2tWMngwbmEzeTlMbm5nYXNVNzNXRlNiRkpFOUxRa1VIMUdnSE5mOGppTkdwSmE5SlU5b3B5ek93MQ?oc=5",
@@ -9704,7 +9730,7 @@
  "our-jeju-air-2216": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2024-12-29T00:00:00+00:00",
-  "last_check": "2026-12-21T10:25:51+00:00",
+  "last_check": "2026-12-21T10:37:21+00:00",
   "niche": "FLIGHT",
   "one_line": "Jeju Air flight 2216 belly landing and mound crash at Muan",
   "ours": true,
@@ -9714,7 +9740,7 @@
  "our-jfk-el-al-crj": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-12-15T00:00:00+00:00",
-  "last_check": "2026-12-21T10:25:51+00:00",
+  "last_check": "2026-12-21T10:37:21+00:00",
   "niche": "FLIGHT",
   "one_line": "towed El Al 787 struck a Delta Connection CRJ-900 at JFK",
   "ours": true,
@@ -9747,7 +9773,7 @@
  "our-laguardia-ac8646": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-03-22T00:00:00+00:00",
-  "last_check": "2026-12-21T10:25:51+00:00",
+  "last_check": "2026-12-21T10:37:21+00:00",
   "next": "Federal disciplinary hearings or further NTSB findings",
   "next_date": "2027-01-15",
   "niche": "FLIGHT",
@@ -11087,16 +11113,14 @@
    }
   ]
  },
- "seatac-airport-snowstorm-stranded-passengers": {
-  "added": "2026-12-21T10:25:51+00:00",
+ "seatac-snowstorm-tarmac-stranded-passengers": {
+  "added": "2026-12-21T10:37:21+00:00",
   "first": "2026-12-21T05:02:29+00:00",
   "last_check": null,
   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUDFpVGNna192d2U3WUZCU1BaT1BGdVNlWU5ld2RWY0ZrWTh5SGtFd3RlX3ZPWEN3Wk5rYS1ndXN4RUFQa0FibnhvcEZ5aEhvQ3o1SEN3S1hjTi1xT0lrcS1Xd1N3bFRYY0x1bEJ2ckFOTm1zMXBIRWctTlFiVFhLV1RkWTdqYnA2N0FEdEdiRGNaZVZCdHNfdlJxU1luLTVqSUtFXzBnd2MyYnRFZ25FSE9ZUHY1Y1dmb0V1Ug?oc=5",
-  "next": "Flight schedule restoration",
-  "next_date": "2026-12-22",
   "niche": "FLIGHT",
-  "one_line": "Hundreds of passengers were stranded on planes and in terminals as a surprise snowstorm forced the cancellation of over 500 flights at Sea-Tac Airport.",
-  "topic": "Sea-Tac snowstorm stranded flights",
+  "one_line": "Hundreds of passengers were stranded on Sea-Tac tarmacs as a snowstorm forced hundreds of flight cancellations.",
+  "topic": "Sea-Tac snowstorm tarmac stranded passengers",
   "waves": []
  },
  "seattle-metro-snow-storm": {
@@ -11223,8 +11247,8 @@
   "next": "Airport operations resumption updates",
   "next_date": "2026-12-22",
   "niche": "WEATHER",
-  "one_line": "Heavy snow triggers a ground stop at Seattle-Tacoma International Airport, impacting thousands of travelers.",
-  "topic": "Sea-Tac airport snow ground stop",
+  "one_line": "Snow triggered a ground stop at Seattle-Tacoma International Airport, affecting thousands of travelers.",
+  "topic": "Seattle-Tacoma airport snow ground stop",
   "waves": []
  },
  "serbia-ammunition-factory-explosion-16-dead": {
