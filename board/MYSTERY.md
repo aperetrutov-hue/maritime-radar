@@ -1,4 +1,4 @@
-# News board — Mon 21 Dec 06:33 Vilnius
+# News board — Mon 21 Dec 07:03 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -11,7 +11,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 8 outlets · first report 43 h ago · [news](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYk5SOFNiX3l2bDR1V0VfdGdySkxYSmVfUmdsN3dIdDI4T1A0UDVWeDBkUkY3ZzBqRGJJdm5IOXhpUGphZHIzVnJUeUhpTWJVM2lHS1JiNjA5Nm9JYVJTTWFDOGdGdDFLWHFPU0QwQ3hYbW5DbGxTM2ZDajAzeTRxT29SSkNMTEth?oc=5)
 - **51** 📹 **William Tyrrell coroner findings after 12 years** — An Australian coroner delivered long-awaited findings concluding that missing toddler William Tyrrell has died, though the disappearance remains a mystery.
   - Angle: Missing Toddler William Tyrrell Deceased, Coroner Finds After 12-Year Mystery · Show: coroner court press conference · Next: Police statement on new leads
-  - 9 outlets · first report 19 h ago · [news](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPdmFnNjdDUlpkU3dPZG82OHlqamZ0MHpUUDJFa2s2UlJHQlh1cnZYb09BeURnalVmSnNZaGRiX3FvdGZfWUlBZ1RmMkZZZTFnZWhXLUVFcnR4RlRqNTd4bkpxTk9XdS05cFdDX0JwSnZRbWozMlVXa3BXTE05QzFKdEVxMUFKNmtjYkRnaVVzT2xNUWZlMEtMSnZlYlppLVM2cnF3eUJfN2Vucl91Q2hLN3prOXVWVWRvZzVyb200M1ZvT1ZtZ3VHR1dHWDRlNVBhUkhSaTJQVFVFSUQ5Q2F1R3ZTSzM?oc=5)
+  - 9 outlets · first report 20 h ago · [news](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPdmFnNjdDUlpkU3dPZG82OHlqamZ0MHpUUDJFa2s2UlJHQlh1cnZYb09BeURnalVmSnNZaGRiX3FvdGZfWUlBZ1RmMkZZZTFnZWhXLUVFcnR4RlRqNTd4bkpxTk9XdS05cFdDX0JwSnZRbWozMlVXa3BXTE05QzFKdEVxMUFKNmtjYkRnaVVzT2xNUWZlMEtMSnZlYlppLVM2cnF3eUJfN2Vucl91Q2hLN3prOXVWVWRvZzVyb200M1ZvT1ZtZ3VHR1dHWDRlNVBhUkhSaTJQVFVFSUQ5Q2F1R3ZTSzM?oc=5)
 - **46** 🇺🇸 📹 **Mysterious object spotted in sky and near Sun** — NASA images and pilots report a mysterious object spotted near the Sun and over Chicago and Kenya.
   - Angle: Pilots And NASA Cameras Spot Mysterious Object In The Sky · Show: photos of object
   - 7 outlets · first report 43 h ago · [news](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYk5SOFNiX3l2bDR1V0VfdGdySkxYSmVfUmdsN3dIdDI4T1A0UDVWeDBkUkY3ZzBqRGJJdm5IOXhpUGphZHIzVnJUeUhpTWJVM2lHS1JiNjA5Nm9JYVJTTWFDOGdGdDFLWHFPU0QwQ3hYbW5DbGxTM2ZDajAzeTRxT29SSkNMTEth?oc=5)

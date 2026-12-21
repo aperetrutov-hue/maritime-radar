@@ -1,5 +1,5 @@
 {
- "ai_calls": 52,
+ "ai_calls": 56,
  "alerts": [],
  "blocked": [
   {
@@ -76,6 +76,11 @@
    "conf": 100,
    "reason": "Multiple tanker strikes in conflict zones (Iraq, Red Sea, Black Sea).",
    "title": "Indian Seafarers Safe After Multiple Tanker Strikes In Iraq, Red Sea And Black Sea"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Two Vessels Struck By Projectiles In Strait Of Hormuz"
   }
  ],
  "items": [
@@ -400,7 +405,8 @@
   "mesa-police-shooting-armed-teen-bodycam",
   "asansol-coal-mine-explosion-death-toll-33",
   "golden-bc-avalanche-teen-killed",
-  "spacex-starship-flight-16-launch"
+  "spacex-starship-flight-16-launch",
+  "small-plane-parachute-landing-buckingham"
  ],
  "yt_searches": 0
 }

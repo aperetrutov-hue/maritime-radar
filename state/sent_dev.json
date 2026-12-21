@@ -1453,6 +1453,22 @@
     "pushed",
     "rescue",
     "toll"
+   ],
+   [
+    "42",
+    "coal",
+    "desperate",
+    "diver",
+    "explosion",
+    "finding",
+    "hope",
+    "indian",
+    "joined",
+    "mine",
+    "scant",
+    "search",
+    "survivor",
+    "worker"
    ]
   ],
   "at": "2026-12-14T23:05:05+00:00",
@@ -4361,6 +4377,14 @@
     "missing",
     "police",
     "protection"
+   ],
+   [
+    "abandoned",
+    "escape",
+    "fled",
+    "government",
+    "located",
+    "missing"
    ]
   ],
   "at": "2026-12-19T18:25:00+00:00",
@@ -4880,5 +4904,36 @@
    "scrubbing"
   ],
   "what": "SpaceX attempted Starship Flight 16 with a booster catch attempt before scrubbing."
+ },
+ {
+  "alts": [],
+  "at": "2026-12-21T05:03:18+00:00",
+  "id": [
+   "buckingham",
+   "bucks",
+   "pennsylvania",
+   "township"
+  ],
+  "key": "small-plane-parachute-landing-buckingham",
+  "kind": "event",
+  "niche": "FLIGHT",
+  "src": "first",
+  "tid": [
+   "bucks"
+  ],
+  "tk": [
+   "capture",
+   "county",
+   "deploying",
+   "dramatic",
+   "emergency",
+   "field",
+   "landing",
+   "parachute",
+   "safely",
+   "small",
+   "video"
+  ],
+  "what": "Dramatic video captures a small plane deploying its emergency parachute and landing safely in a Buckingham Township field in Bucks County, Pennsylvania."
  }
 ]
