@@ -1,5 +1,5 @@
 {
- "ai_calls": 250,
+ "ai_calls": 218,
  "alerts": [],
  "blocked": [
   {
@@ -346,6 +346,26 @@
    "conf": 90,
    "reason": "Iranian military warnings regarding ongoing regional armed conflict",
    "title": "Iranian Guards Warn UAE of Further Response if Military Actions Continue"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Saudi Aramco Headquarters Suffered Extensive Damage in Houthi Attack, Sources Say"
+  },
+  {
+   "conf": 100,
+   "reason": "Projectile strike on port facility linked to regional conflict",
+   "title": "Saudi Arabia Says Projectile Strike on Jazan Port Killed a Worker"
+  },
+  {
+   "conf": 90,
+   "reason": "Naval aircraft carrier combat training deployment",
+   "title": "China’s ‘Liaoning’ Carrier Returns After Record Two-month Combat Training Mission"
+  },
+  {
+   "conf": 100,
+   "reason": "Attacks on oil refineries as part of ongoing armed conflict",
+   "title": "Refinery Attacks Push Russia’s Oil Output to 23-Year Low"
   }
  ],
  "items": [
@@ -1439,6 +1459,83 @@
    "score": 25,
    "story": "jsi-alliance-reef-loading-platform",
    "title": "JSI Alliance Completes Installation of REEF Loading Platform",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "sharjah-truck-bus-collision-dec-2026",
+   "title": "12 Killed, 31 Injured as Truck Collision Overturns Bus in Sharjah",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 5,
+   "story": "columbia-mccords-ferry-road-crash",
+   "title": "Two killed in three vehicle collision on McCords Ferry Road",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 5,
+   "story": "camden-abandoned-building-fire",
+   "title": "Abandoned Camden building partially collapses after early morning fire",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 40,
+   "story": "massachusetts-grounded-vessel-rescue",
+   "title": "Coast Guard rescues four fishermen from grounded vessel off Massachusetts",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "historic-us-schooner-nova-scotia",
+   "title": "Historic schooner makes it to Maine’s water after its last owner abandoned it in Canada",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "china-deep-submersible-tests",
+   "title": "China's upgraded Jiaolong submersible completes 7,000-meter-class sea trials",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "cacace-defeats-ball-belfast",
+   "title": "‘Today, we reconnect the city with a part of its identity that was lost for generations’: First Belfast whiskey produced after almost 90 years",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 35,
+   "story": "sunset-cliffs-missing-swimmer-search",
+   "title": "Coast Guard Suspends Search For Missing Swimmer Off San Diego Coast",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "strait-shooter-ii-catamaran-delivery",
+   "title": "Carpentaria Marine takes delivery of new multi-function OSV Strait Shooter II",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "disney-cruise-line-simulator-training",
+   "title": "Wärtsilä Simulators to Support Disney Cruise Line's Growing Fleet",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "oceania-marina-europe-program",
+   "title": "Marina Joining Allura for Oceania’s Year-Round 2028-29 Europe Program",
    "us": false
   }
  ],
