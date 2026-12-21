@@ -1,5 +1,5 @@
 {
- "ai_calls": 23,
+ "ai_calls": 24,
  "alerts": [],
  "blocked": [
   {
@@ -121,6 +121,20 @@
    "score": 50,
    "story": "disney-castaway-cay-coast-guard-medevac",
    "title": "Coast Guard Helicopter Lands on Castaway Cay to Evacuate Disney Guest",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "nagaur-tourist-bus-tanker-collision",
+   "title": "Rajasthan: Six persons killed in bus-tanker collision",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "sturgis-man-found-safe",
+   "title": "23-year-old Sturgis man found safe after months-long search",
    "us": true
   }
  ],
