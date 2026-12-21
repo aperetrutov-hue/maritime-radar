@@ -4098,11 +4098,22 @@
     "plant",
     "rise",
     "toll"
+   ],
+   [
+    "2200",
+    "damaged",
+    "defense",
+    "explosion",
+    "home",
+    "plant",
+    "surrounding"
    ]
   ],
   "at": "2026-12-19T08:50:14+00:00",
   "id": [
+   "interior",
    "iskra",
+   "ministry",
    "prva",
    "russian",
    "serbia",
@@ -5051,5 +5062,30 @@
    "triggered"
   ],
   "what": "Powerful mudslides triggered by El Niño rains kill at least 19 in Ecuador and 21 in Peru, leaving hundreds displaced."
+ },
+ {
+  "alts": [],
+  "at": "2026-12-21T07:59:18+00:00",
+  "id": [
+   "florida",
+   "learjet",
+   "southwest"
+  ],
+  "key": "florida-learjet-crash-final-minutes",
+  "kind": "update",
+  "niche": "FLIGHT",
+  "src": "update",
+  "tid": [
+   "florida",
+   "learjet"
+  ],
+  "tk": [
+   "50000",
+   "carrying",
+   "feet",
+   "minute",
+   "plunged"
+  ],
+  "what": "A Learjet carrying a Southwest Florida family plunged over 50,000 feet per minute before a fatal crash that killed 9 people."
  }
 ]

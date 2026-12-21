@@ -1,4 +1,4 @@
-# News board — Mon 21 Dec 09:29 Vilnius
+# News board — Mon 21 Dec 09:59 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -14,13 +14,10 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 6 outlets · first report 45 h ago · [news](https://news.google.com/rss/articles/CBMipAFBVV95cUxQNEpPS2FXLXROYjJldnoxQUJ2UTBBd0RMMkpYODBRRlF5NWR3LXJrRVk4bVljMDJDZkUwV0hzWTI1UHdwMWpSLUVEVTdSTjczS0toR0lYMkc5OUU4dXl3eFlEU0RVeklVMlN3UGxPa3VzbUptYm5QdFc3Z2lZSEhndF9vX0pyMk9HeW03VHFFdk9tcGV1NHV3WmN4T1pUQVlvWTVSXw?oc=5)
 - **54** 🎥 **Singapore first F-35B Lockheed unveiled** — Singapore unveiled its very first F-35B Lightning II stealth fighter at a Lockheed Martin facility in Texas as part of a $4 billion fleet upgrade.
   - Angle: Singapore Unveils Its First F-35B Stealth Fighter Jet at Lockheed Martin Facility in Texas · Show: F-35B stealth fighter rollout footage · Next: Delivery flight to Singapore
-  - 4 outlets · first report 35 h ago · [news](https://news.google.com/rss/articles/CBMipAFBVV95cUxQNEpPS2FXLXROYjJldnoxQUJ2UTBBd0RMMkpYODBRRlF5NWR3LXJrRVk4bVljMDJDZkUwV0hzWTI1UHdwMWpSLUVEVTdSTjczS0toR0lYMkc5OUU4dXl3eFlEU0RVeklVMlN3UGxPa3VzbUptYm5QdFc3Z2lZSEhndF9vX0pyMk9HeW03VHFFdk9tcGV1NHV3WmN4T1pUQVlvWTVSXw?oc=5)
+  - 4 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMipAFBVV95cUxQNEpPS2FXLXROYjJldnoxQUJ2UTBBd0RMMkpYODBRRlF5NWR3LXJrRVk4bVljMDJDZkUwV0hzWTI1UHdwMWpSLUVEVTdSTjczS0toR0lYMkc5OUU4dXl3eFlEU0RVeklVMlN3UGxPa3VzbUptYm5QdFc3Z2lZSEhndF9vX0pyMk9HeW03VHFFdk9tcGV1NHV3WmN4T1pUQVlvWTVSXw?oc=5)
 - **50** 🎥 **Singapore first F-35B stealth fighter rollout** — Singapore unveiled its first F-35B Lightning II stealth fighter at a Lockheed Martin facility in Texas, marking a major milestone in RSAF modernization.
   - Angle: Singapore Unveils Its First F-35B Lightning II Stealth Fighter at Lockheed Martin Facility in Texas · Show: F-35B stealth jet rollout video · Next: Delivery flight to Singapore
   - 8 outlets · first report 47 h ago · [news](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPUzd3VFQ1ck9YUFVHTlJGWDZ1bmtGTGlwdUg0OHB0WTV2V2tjVUxqM1V5Ujc1bklVQUpfcF9xc19oR21sT1NKWk9TazJxVVY3T3F2R0NjV193c29FMXJETDRCOFJ4aThtdkFnZ04wdFZUVm9td2VxOWV1SENqQWRNeUM3d0tya181NzFqOXM4NGpXSEJzLVFCVVhOSEU3SEhNVWhOZTdnQzRidUhwZlJaZHg5Q3ZRS09TSU5uV2U4NXlpZUs5SE5PbE44bFRielVqZjZjMXUxR0JxNy1SSGtj?oc=5)
-- **50** 🎥 **Singapore first F-35B stealth fighter** — Singapore unveiled its first F-35B Lightning II stealth fighter at a Lockheed Martin facility in Texas under a $4 billion modernization plan.
-  - Angle: Singapore Unveils First F-35B Stealth Fighter at Lockheed Martin Plant · Show: F-35B stealth fighter jet unveiling · Next: Delivery flight to Singapore
-  - 10 outlets · first report 47 h ago · [news](https://news.google.com/rss/articles/CBMipAFBVV95cUxQNEpPS2FXLXROYjJldnoxQUJ2UTBBd0RMMkpYODBRRlF5NWR3LXJrRVk4bVljMDJDZkUwV0hzWTI1UHdwMWpSLUVEVTdSTjczS0toR0lYMkc5OUU4dXl3eFlEU0RVeklVMlN3UGxPa3VzbUptYm5QdFc3Z2lZSEhndF9vX0pyMk9HeW03VHFFdk9tcGV1NHV3WmN4T1pUQVlvWTVSXw?oc=5)
 - **44** 📹 **Singapore unveils first F-35B stealth fighter Lockheed** — Singapore unveiled its first F-35B stealth fighter jet at a Lockheed Martin facility in Texas under a $4 billion fleet modernization plan.
   - Angle: Singapore Unveils First F-35B Lightning II Stealth Fighter at Lockheed Plant · Show: F-35B stealth fighter jet rollout · Next: delivery flight
   - 6 outlets · first report 45 h ago · [news](https://news.google.com/rss/articles/CBMipAFBVV95cUxQNEpPS2FXLXROYjJldnoxQUJ2UTBBd0RMMkpYODBRRlF5NWR3LXJrRVk4bVljMDJDZkUwV0hzWTI1UHdwMWpSLUVEVTdSTjczS0toR0lYMkc5OUU4dXl3eFlEU0RVeklVMlN3UGxPa3VzbUptYm5QdFc3Z2lZSEhndF9vX0pyMk9HeW03VHFFdk9tcGV1NHV3WmN4T1pUQVlvWTVSXw?oc=5)

@@ -1781,8 +1781,8 @@
   "first": "2026-12-18T19:38:56+00:00",
   "last_check": "2026-12-21T07:29:52+00:00",
   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1UX0lRaVozbzVTbzh1akpwVWlzUmFVd2lGUUx4WkZnTmV1OGlOaUZlWTNtc1AwQXhlb0dwSTlNVWJKV25nTFh3NTVjYUdNT3RLaFZUdWhrV1NQS0l5aEHSAWNBVV95cUxQSmcxUUdzZ0pPMzE1LTNhdktCSXVmNDZTb0VGMEpZOExsYlF6aXA5TFVMSTAwMXpJQk1sZG9KRXRSMkNNR2RyMy0wZVJBeHpLbUpHM01ZdC1RMGJzcktlOUdTd2M?oc=5",
-  "next": "Repair completion and street reopening report",
-  "next_date": "2026-12-23",
+  "next": "Road repair and reopening updates",
+  "next_date": "2026-12-24",
   "niche": "ENG",
   "one_line": "A broken water main created a massive sinkhole in Sunset Park, Brooklyn, forcing building evacuations.",
   "topic": "Brooklyn Sunset Park sinkhole water main break",
@@ -1880,6 +1880,23 @@
     "what": "Four buildings were evacuated in Brooklyn after a broken water main created a massive sinkhole and caused a building to lean."
    }
   ]
+ },
+ "buckingham-township-plane-parachute-landing": {
+  "added": "2026-12-21T07:59:18+00:00",
+  "aka": [
+   "buckingham-township-small-plane-parachute",
+   "buckingham-township-small-plane-parachute-landing",
+   "small-plane-parachute-landing-buckingham"
+  ],
+  "first": "2026-12-20T19:54:41+00:00",
+  "last_check": "2026-12-21T07:59:18+00:00",
+  "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5PRW5hUWdfclpsdkNJZDZrQXhWNTQ1ZXdYWUZRZUQtaU94TXJNTXM4QWF6Q0c4LXJTSlNUVTE1WlNSUEJ2RmxLd0h3ZHU?oc=5",
+  "next": "NTSB preliminary report",
+  "next_date": "2027-01-20",
+  "niche": "FLIGHT",
+  "one_line": "Dramatic video captured a small airplane deploying its emergency parachute system before landing safely in a Buckingham Township field without serious injuries.",
+  "topic": "Small plane emergency parachute landing Bucks County",
+  "waves": []
  },
  "bucks-county-small-plane-emergency-landing": {
   "added": "2026-12-21T02:52:05+00:00",
@@ -10908,6 +10925,16 @@
    }
   ]
  },
+ "seattle-mountains-snowy-weekend": {
+  "added": "2026-12-21T07:59:18+00:00",
+  "first": "2026-12-19T19:47:18+00:00",
+  "last_check": null,
+  "link": "https://youtu.be/e4q0C_7u_7A",
+  "niche": "WEATHER",
+  "one_line": "A heavy snowy weekend arrived in the mountains, creating hazardous winter driving conditions.",
+  "topic": "Mountain snow winter driving",
+  "waves": []
+ },
  "seattle-police-chief-mall-crash-hit-run": {
   "added": "2026-12-18T15:03:28+00:00",
   "first": "2026-12-18T02:41:00+00:00",
@@ -10973,7 +11000,7 @@
   "last_check": "2026-12-21T06:31:13+00:00",
   "link": "https://youtu.be/uPTv_fri6yY",
   "niche": "WEATHER",
-  "one_line": "Snow triggers a ground stop at Seattle-Tacoma International Airport, impacting thousands of travelers during a winter storm.",
+  "one_line": "Heavy snow triggered a ground stop at Seattle-Tacoma International Airport, impacting thousands of travelers.",
   "topic": "Seattle-Tacoma airport snow ground stop",
   "waves": []
  },
@@ -11174,6 +11201,7 @@
  "serbia-prva-iskra-factory-explosion-16-dead": {
   "added": "2026-12-19T10:27:44+00:00",
   "aka": [
+   "serbia-defense-plant-explosion-houses-damaged",
    "serbia-tnt-plant-explosion-damage"
   ],
   "first": "2026-12-18T15:23:57+00:00",

@@ -1,5 +1,5 @@
 {
- "ai_calls": 82,
+ "ai_calls": 85,
  "alerts": [],
  "blocked": [
   {
@@ -151,6 +151,16 @@
    "conf": 95,
    "reason": "Connected to the ongoing conflict in Sudan involving civilian casualties.",
    "title": "Sudanese rights group reports 13 civilian deaths at Nyala camp football pitch"
+  },
+  {
+   "conf": 100,
+   "reason": "Attacks on vessels near Iraq and the Red Sea connected to ongoing regional armed conflict",
+   "title": "40 Indian Seafarers Safe After Attacks On Two Vessels Near Iraq, Red Sea: Sonowal"
+  },
+  {
+   "conf": 90,
+   "reason": "Oil tanker attack off Djibouti linked to regional conflict and maritime security threats",
+   "title": "Two Pakistanis Missing After Oil Tanker Attack Off Djibouti"
   }
  ],
  "items": [
@@ -666,7 +676,8 @@
   "golden-bc-avalanche-teen-killed",
   "spacex-starship-flight-16-launch",
   "small-plane-parachute-landing-buckingham",
-  "ecuador-peru-el-nino-mudslide-deaths"
+  "ecuador-peru-el-nino-mudslide-deaths",
+  "florida-learjet-crash-final-minutes"
  ],
  "yt_searches": 0
 }
