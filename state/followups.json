@@ -670,12 +670,12 @@
   ],
   "first": "2026-12-18T18:12:00+00:00",
   "last_check": "2026-12-20T15:04:51+00:00",
-  "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOQ1FqRlpzZllHeVJ3SV9xRG84WWY5dXNnU0hjQl9teEIzT0ViTkUzN0hxZXpUdlpyV3k1aDVnRW5sblpWWGFpeEZvZUdZRWN1Nk1EdDBNa2o1ZU52R0VFbHhsRHl3SFBTTEZvaWJDZlJCUk04V245R2lPbEFfRjZpcndUNVNpRTQtQnlQaXNFMkp6TnZvNkdIaGk2ZUUtQnRjTW1OZFBNYWRJUWR5d3Jubi1FTkRnTmw0T256M2pkS29uX3BnTFo1X3U0WmFGZk5hRklmV1V6eHhsc3NuQ0hkMEViTjZmVTkzWTIwUEo0MEJfZ9IB9wFBVV95cUxQM3ZkRFFxcC1pSzJxdndDaXJWU1lWNEZ3Qkx2cGhYR29DOG5YYVdBRmNIcmRYOU1OQTd1N2hHZmVNa0dwWWhjNTI4QlhoeDZUUXhWWnNvcVdMc0xTQnlYeFpOOVNwUjZaQ3FhZ3I0U0pOamxwUWxuTDEtRW80T1hvVEY1V0owRmZqMkFwVFpvVEhScDc0bm1CV3ZnMk41UE9BMWczWGtyWHI2LWRTQmduQWlsVV9UbmJtWU5PUXpURnlTTFZkM3JHUUpGdFpWeWRRVWFZd05sY3JzNFFhZ2hoT280a3BKUTBEQmFITjBDalg2RjR2a29j?oc=5",
-  "next": "Final rescue phase updates",
+  "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPZFhKN3UtMUlMckZuR1JNSkUxVzNUazB4eGQ2ekx6cEFPQ0J3ZkJjU1NjRTl5Zmw2bEpoQW1RSUlHZTNsbmJhd09RLXBhNXRKMDBadjFaNk4zdGotWHRhVi1lU0QxSnVyd2hPS2o5Q2dUUHljdFhQZTBzRlo2T3FxRWJ1Q0JHejU4R2lvMkRKbGNCcDQ5UUFSTGlXUU9tcEwycXRUYmJHcThJc2Y5Q2ttNm5XelAyRmVla2diNGNTQUpYMUM1VV95ZXY0bTJacWVZRUZYbzZDODVVSXkyV3ZydmtjT0pLVmMxOFZhQkh4SU81bTlQYXfSAYMCQVVfeXFMTUVyQW5qaVZhOWxhQlg0Zk9EQ3BCNjVKZEY3YmgzVDM4NUJIUF9TcjhkU29fckdERUhGcFM1eUl3QzFraVdkN0NsaHY3RUZqUUJ0MnJSY2sxVC1YTGxPZWlBamNTTDhYV3UyendzQ1ZrNE5zaUJ0UlZYdGFWUUVXeU1XTVpYZGJOR0ZsUzBhN3pUT3NHVXBBMHhXZmpBLXQxbjk1SEV1aWFaUUtvZmZPMklIMHQxN3hackZMVzRQam5tMnFxNHNHTVp1MTdENzAwUEVhZHY5OVRmXzNDT2I2UVNhMFR4d3phLVo3Ym9ySGlRLXJxTjF3VXFBTnZRaUlqMjdhdw?oc=5",
+  "next": "Final recovery phase",
   "next_date": "2026-12-22",
   "niche": "ENG",
-  "one_line": "Rescuers at the blast-hit Chinakuri coal mine in West Bengal reached the bottommost point, bringing the total bodies recovered to 36 with 20 workers still feared trapped on day nine.",
-  "topic": "Bengal mine blast 36 bodies 20 trapped",
+  "one_line": "Rescuers bring 36 bodies to the surface as the West Bengal mine blast rescue enters its ninth day with 20 workers still feared trapped.",
+  "topic": "Bengal mine blast 36 bodies recovered",
   "waves": [
    {
     "at": "2026-12-20T15:04:51+00:00",
@@ -2643,10 +2643,22 @@
   "topic": "Powerful Christmas week winter storm",
   "waves": []
  },
+ "christmas-week-winter-storm-blizzard-tornadoes": {
+  "added": "2026-12-21T11:14:29+00:00",
+  "first": "2026-12-20T14:14:23+00:00",
+  "last_check": null,
+  "link": "https://www.cnn.com/2026/12/20/weather/a-storm-sweeping-the-country-could-disrupt-christmas-travel-climate",
+  "next": "Storm landfall and impact updates",
+  "next_date": "2026-12-23",
+  "niche": "WEATHER",
+  "one_line": "A major Christmas week storm threatens millions of travelers across the US with blizzard conditions and tornadoes.",
+  "topic": "Christmas week winter storm forecast",
+  "waves": []
+ },
  "christmas-week-winter-storm-cross-country": {
   "added": "2026-12-21T10:37:21+00:00",
   "first": "2026-12-21T10:20:00+00:00",
-  "last_check": null,
+  "last_check": "2026-12-21T11:14:29+00:00",
   "link": "https://www.cnn.com/2026/12/20/weather/a-storm-sweeping-the-country-could-disrupt-christmas-travel-climate",
   "next": "storm landfall and travel disruptions",
   "next_date": "2026-12-23",
@@ -4997,11 +5009,11 @@
   ],
   "first": "2026-12-21T04:00:00+00:00",
   "last_check": "2026-12-21T05:03:18+00:00",
-  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcFQzX0dZdWhMZFpWMWVKNlIzc3FYMWxzU2VpeGlrYVQxS2M4SzZ3RHFyZ2szZ2lMVmQwV29aTVU4d3QxcHh3Ujg3aXB3RTItaHo5eF9yX211QTJBVFpyNlpJcHZOODVsZHoyaEtsbkhMNWg3eE0zc0hXcWVCQW81NWlwamgzdnRzaF9ZMGNMUUh6eUcwOEtoNHQ5Y0FEUmdoYnI1XzhESnBySG81TzV6S2Zn?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQWFUWFZUY0E1WE1JMlU2WWFTZWhMdUJoeGM4VlQzZWR2Rm1nN1l6cmU2ZlJWWC1JSktlMThJZkRyZlRxTGRXbTJSemlMcUpNTVVaRXFuODI3VENXR19XRGN0Nmk0cU1OMUtHc202ZWNTVjJtZ1cwVEpTUnhWZWNVVWt0TDhBa05LSUJRMllyQnVwb0tqWU96ZGRZQTZRMlVDcTBhdjBSbFRlMkpSVWZSRDZpU0ZmclB1LVE?oc=5",
   "next": "Memorial service announcements",
   "next_date": "2026-12-28",
   "niche": "CELEB",
-  "one_line": "Frankie Valli, legendary lead singer of The Four Seasons known for his soaring falsetto hits, passed away at the age of 92.",
+  "one_line": "Frankie Valli, legendary frontman of the Four Seasons known for his mighty falsetto, dies at 92.",
   "topic": "Frankie Valli death",
   "waves": []
  },
@@ -9545,7 +9557,7 @@
  "our-bayesian": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2024-08-19T00:00:00+00:00",
-  "last_check": "2026-12-21T04:33:49+00:00",
+  "last_check": "2026-12-21T11:14:29+00:00",
   "niche": "BOAT",
   "one_line": "superyacht Bayesian sank off Porticello Sicily, 7 dead, MAIB and Italian probe",
   "ours": true,
@@ -9555,7 +9567,7 @@
  "our-california-levee": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-12-01T00:00:00+00:00",
-  "last_check": "2026-12-21T04:33:49+00:00",
+  "last_check": "2026-12-21T11:14:29+00:00",
   "niche": "ENG",
   "one_line": "California levee broke during the record 2026 El Nino storms",
   "ours": true,
@@ -9750,7 +9762,7 @@
  "our-key-bridge-dali": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2024-03-26T00:00:00+00:00",
-  "last_check": "2026-12-21T04:33:49+00:00",
+  "last_check": "2026-12-21T11:14:29+00:00",
   "next": "Court proceedings and settlement disbursement updates",
   "next_date": "2027-01-15",
   "niche": "BOAT",
@@ -10028,7 +10040,7 @@
  "our-mh370": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2014-03-08T00:00:00+00:00",
-  "last_check": "2026-12-21T04:33:49+00:00",
+  "last_check": "2026-12-21T11:14:29+00:00",
   "niche": "FLIGHT",
   "one_line": "Malaysia Airlines MH370 new seabed search by Ocean Infinity",
   "ours": true,
@@ -10038,7 +10050,7 @@
  "our-new-orleans-riverboat": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-11-20T00:00:00+00:00",
-  "last_check": "2026-12-21T04:33:49+00:00",
+  "last_check": "2026-12-21T11:14:29+00:00",
   "niche": "BOAT",
   "one_line": "riverboat capsized in New Orleans, cofferdam and airbag salvage",
   "ours": true,
@@ -10048,7 +10060,7 @@
  "our-new-orleans-tanker": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-11-16T00:00:00+00:00",
-  "last_check": "2026-12-21T04:33:49+00:00",
+  "last_check": "2026-12-21T11:14:29+00:00",
   "next": "Release of preliminary NTSB accident report",
   "next_date": "2027-01-15",
   "niche": "BOAT",
@@ -10071,7 +10083,7 @@
  "our-siloam-springs-tornado": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-12-01T00:00:00+00:00",
-  "last_check": "2026-12-21T04:33:49+00:00",
+  "last_check": "2026-12-21T11:14:29+00:00",
   "niche": "ENG",
   "one_line": "tornado hit Siloam Springs, Arkansas",
   "ours": true,
@@ -10081,7 +10093,7 @@
  "our-titan-sub": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2023-06-18T00:00:00+00:00",
-  "last_check": "2026-12-21T04:33:49+00:00",
+  "last_check": "2026-12-21T11:14:29+00:00",
   "niche": "BOAT",
   "one_line": "OceanGate Titan submersible implosion, Coast Guard final report",
   "ours": true,
@@ -11163,8 +11175,8 @@
   "next": "Weather advisory updates",
   "next_date": "2026-12-22",
   "niche": "WEATHER",
-  "one_line": "Heavy snow swept across the Seattle metro area during a winter storm, impacting traffic and Sea-Tac airport travel.",
-  "topic": "Seattle metro winter storm snow",
+  "one_line": "Snow sweeps over the Seattle metro area during a winter storm, impacting traffic and Sea-Tac airport travel.",
+  "topic": "Seattle metro winter storm",
   "waves": []
  },
  "seattle-mountains-snowy-weekend": {
@@ -11243,12 +11255,12 @@
   "added": "2026-12-21T06:31:13+00:00",
   "first": "2026-12-21T02:07:13+00:00",
   "last_check": "2026-12-21T06:31:13+00:00",
-  "link": "https://youtu.be/uPTv_fri6yY",
-  "next": "Airport operations resumption updates",
+  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUDFpVGNna192d2U3WUZCU1BaT1BGdVNlWU5ld2RWY0ZrWTh5SGtFd3RlX3ZPWEN3Wk5rYS1ndXN4RUFQa0FibnhvcEZ5aEhvQ3o1SEN3S1hjTi1xT0lrcS1Xd1N3bFRYY0x1bEJ2ckFOTm1zMXBIRWctTlFiVFhLV1RkWTdqYnA2N0FEdEdiRGNaZVZCdHNfdlJxU1luLTVqSUtFXzBnd2MyYnRFZ25FSE9ZUHY1Y1dmb0V1Ug?oc=5",
+  "next": "Airport operations resume update",
   "next_date": "2026-12-22",
   "niche": "WEATHER",
-  "one_line": "Snow triggered a ground stop at Seattle-Tacoma International Airport, affecting thousands of travelers.",
-  "topic": "Seattle-Tacoma airport snow ground stop",
+  "one_line": "A severe snowstorm triggers a ground stop at Seattle-Tacoma International Airport, stranding hundreds on the tarmac and cancelling over 500 flights.",
+  "topic": "Sea-Tac airport snow ground stop",
   "waves": []
  },
  "serbia-ammunition-factory-explosion-16-dead": {
@@ -12384,6 +12396,7 @@
  "the-plaza-hotel-closing-renovations": {
   "added": "2026-12-20T17:26:03+00:00",
   "aka": [
+   "nyc-plaza-hotel-closing-renovations",
    "nyc-the-plaza-hotel-close-four-years-renovations",
    "plaza-hotel-closing-4-years-renovations",
    "plaza-hotel-nyc-closure-renovation",
