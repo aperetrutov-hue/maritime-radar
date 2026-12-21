@@ -1,4 +1,4 @@
-# News board — Mon 21 Dec 18:47 Vilnius
+# News board — Mon 21 Dec 18:57 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -44,7 +44,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 9 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcVJoMEgyQlEzcDdnM1djdFk5c3poSkR6VWpTNkZXQ1l5YnJGMHRaOFRNczZJMjdrbTA5Q0FCcGlZWVZLZnF0STJvS0Z2Sm1xNkJUbTJXV3V2U0JiR2NrOUlEV3NQMHc1Y2dHUUY5bVpiV1VWRHliVHNrZWI4N0tVTFB1OHFZczhy0gGOAUFVX3lxTE5uUnlKM3E4bWpwaHktUmJRY0dxb0FTcTR5WW1kTTdfbGtVUGtzdWhLdGlyV1dsNk15UHBXQzBSNE1ydmlCMG1zQ2pVX2Y3RGZwUlRKaERMbmV0Ym41SkI2Nm5kZnZnQW56QTR1X1M2bzJhZ2IyRnVoVGZCX252TTVIQlJ2eWkwUnVNNVJZN2c?oc=5)
 - **57** 🇺🇸 **WellSky healthcare platform cybersecurity shutdown** — WellSky shuts down its healthcare and care platforms following an urgent cybersecurity alert.
   - Angle: WellSky Shuts Down Healthcare Platforms After Cybersecurity Alert · Show: cybersecurity warning screen · Next: Platform restoration update
-  - 3 outlets · first report 21 h ago · [news](https://news.google.com/rss/articles/CBMiakFVX3lxTE9rc01DUjJZNjRaNElXY2pTdHV1NFZ6ZmhVZnZnb0pfSTlEN0V4cVAwcVF1RjIzOW5oanA4dksxVlBaTkQ2OVBKemZxT253cHJRdkw2N08yY29SdlJTZFBkSnlzdW1aeEU1aGc?oc=5)
+  - 3 outlets · first report 22 h ago · [news](https://news.google.com/rss/articles/CBMiakFVX3lxTE9rc01DUjJZNjRaNElXY2pTdHV1NFZ6ZmhVZnZnb0pfSTlEN0V4cVAwcVF1RjIzOW5oanA4dksxVlBaTkQ2OVBKemZxT253cHJRdkw2N08yY29SdlJTZFBkSnlzdW1aeEU1aGc?oc=5)
 - **55** 🇺🇸 **Lottery jackpot winning tickets sold** — Winning lottery tickets worth $26.25 million in Texas and $1 million in California are sold ahead of the holiday draws.
   - Angle: $26.25 Million Lotto Texas and $1 Million Mega Millions Tickets Sold · Show: gas station store · Next: Winner claims jackpot
   - 9 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcVJoMEgyQlEzcDdnM1djdFk5c3poSkR6VWpTNkZXQ1l5YnJGMHRaOFRNczZJMjdrbTA5Q0FCcGlZWVZLZnF0STJvS0Z2Sm1xNkJUbTJXV3V2U0JiR2NrOUlEV3NQMHc1Y2dHUUY5bVpiV1VWRHliVHNrZWI4N0tVTFB1OHFZczhy0gGOAUFVX3lxTE5uUnlKM3E4bWpwaHktUmJRY0dxb0FTcTR5WW1kTTdfbGtVUGtzdWhLdGlyV1dsNk15UHBXQzBSNE1ydmlCMG1zQ2pVX2Y3RGZwUlRKaERMbmV0Ym41SkI2Nm5kZnZnQW56QTR1X1M2bzJhZ2IyRnVoVGZCX252TTVIQlJ2eWkwUnVNNVJZN2c?oc=5)
@@ -69,9 +69,6 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **47** **Budget airline shuts down** — A major budget airline has shut down forever after 38 years of operation, canceling all flights and stranding travelers.
   - Angle: Major International Budget Airline Shuts Down Forever After 38 Years · Show: airline planes on tarmac · Next: Customer refund announcements
   - 3 outlets · first report 21 h ago · [news](https://news.google.com/rss/articles/CBMinwFBVV95cUxNeGctbHpfbWdTNnpickQ5ems4V3Z0TC1KLXI2OG5oQU5oYmxLNU1BZE91Q1JKbFBpZEZVcTdmUGRqaHlualpBQlBkdmpuN2xkV0l6MDlOZmYxX3pnTlgycGp1a3pQRGtJZGhZbzlDbEF3SDBMd0xWLTVJTk9XOFhIMXRRc0F5c19Dd28wX2UySkRKT01yNjE0dW9HSEdMN0U?oc=5)
-- **47** **Paintings nearly sold for cheap revealed as 14th-century masterpieces** — Paintings that were nearly sold for a nominal sum were surprisingly traced back and identified as 14th-century masterpieces.
-  - Angle: Paintings Nearly Sold for Pendants Revealed as Rare 14th-Century Masterpieces · Show: 14th-century art painting photos · Next: Art authentication auction
-  - 3 outlets · first report 14 h ago · [news](https://news.google.com/rss/articles/CBMilwFBVV95cUxNYndiNGVjeTVpcEZNWWNwU2dmWjB0NkFVWHZFalRaaHRXM292RFo3bjNQLU5DdFdyUVNRRk5QWmNZYmlKTFJ4Yzl1clBtQjNJcGZYbnVyQ3ZqZ3dUSTBFT3lFS2l5WXRZT1ZwRW1qaGJKd0t0OExNODFuUERSZE1lUlJlNUNiaG1zenZ5SHFLYTB0RjNzRTBB?oc=5)
 - **45** 🇺🇸 **Powerball winning numbers jackpot rises to 70M** — The Powerball jackpot climbs to $70 million for the upcoming drawing after no ticket matched all numbers in Saturday's $64 million drawing.
   - Angle: Powerball Jackpot Rises To $70M After No Winner In Saturday Drawing · Show: lottery numbers graphic
   - 25 outlets · first report 38 h ago · [news](https://news.google.com/rss/articles/CBMixwFBVV95cUxNUnlRMUhKVGR2ODhBUHNIbXE3THNsNVBsNDNNNnlnU0JpTG81NnZXSFp6ekRSdEhIc0tnWXh1bDZDNWRHNVlZaEM0RGVKZ1FGOFVuZVAyVlBMeGF1cFgtTDZMSmpYc1MzREFPdDBRWGNyTmxNX3djbkFCMDVXZmVxMG9OMDc2RjQzLVk2RXJySTZPazNfNDlDWlEtaThybFhpanByX1NPNy0xR1NsVkJzQXhkUXJxT1hzRFlYRWlHajZ2SFZycEFB?oc=5)

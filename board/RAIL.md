@@ -1,4 +1,4 @@
-# News board — Mon 21 Dec 18:47 Vilnius
+# News board — Mon 21 Dec 18:57 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -23,7 +23,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 3 outlets · first report 20 h ago · [news](https://news.google.com/rss/articles/CBMie0FVX3lxTE9TWVFuVG5fV2FxQTVWNDhidHZpZWw5Rl81SklnbWU0V3RYSkZrWmZOcDhDYmxWanpkcGlTMTFxT1ZZTTBzdnNTUEFNWk5WUU9FZHRPNlpwQWthNlJZRUdERGZSeXN6S3MyWExwZkxoR0FMTWRWeWxJNGlXWQ?oc=5)
 - **55** 🇺🇸 **Biloxi deadly train crash** — A deadly train crash closed three crossings in Biloxi.
   - Angle: Deadly train crash closes three crossings in Biloxi · Show: crossing crash scene
-  - 3 outlets · first report 16 h ago · [news](https://news.google.com/rss/articles/CBMikgFBVV95cUxQSEJRdG5Rck9SMTIyR1N3MjVLQ0JSd3BzWmNiakEzT3hKTlhranc2aTY2alNmRzQtTGh2cXpXa3hpQ3c0b2xVdkcwd2FZTTVEU2tWcEcyc29ydXdDV0xMSU9uM0RJcDV0SWp4VjRCSXI4WjdPMjBhdGZCWEZvZHFHY2N0R2l2M21TdkRzVFk3LVB4UQ?oc=5)
+  - 3 outlets · first report 17 h ago · [news](https://news.google.com/rss/articles/CBMikgFBVV95cUxQSEJRdG5Rck9SMTIyR1N3MjVLQ0JSd3BzWmNiakEzT3hKTlhranc2aTY2alNmRzQtTGh2cXpXa3hpQ3c0b2xVdkcwd2FZTTVEU2tWcEcyc29ydXdDV0xMSU9uM0RJcDV0SWp4VjRCSXI4WjdPMjBhdGZCWEZvZHFHY2N0R2l2M21TdkRzVFk3LVB4UQ?oc=5)
 - **53** 📹 **Mangaluru CSMT Express train derailment Ratnagiri** — The Mangaluru-CSMT Express derailed near Ratnagiri in Maharashtra, with all passengers reported safe and no casualties.
   - Angle: Mangaluru-CSMT Express Derails in Maharashtra's Ratnagiri With No Casualties · Show: derailed train coaches on tracks · Next: Railway inquiry report
   - 23 outlets · first report 37 h ago · [news](https://news.google.com/rss/articles/CBMi-gFBVV95cUxQT1JvdDNxQ2x1Q3BRaV9OR3JpSzEwazFWekxxTnY3a0dBbEtxWTdRN2wtbmdzcFJndFd4Z1Y0dE9ZZVoxWUVrb1ZibjdXY3FhQS1nVG92QjFjdXR5c2Vrc0ZxanB3anNDMWpOdE03ak1DdHhQcnZHVVp5dVk0c29VbGZ2QW5uaEd0bzBwOUwydDZlWWh5VFN2b05iS2RwYkZWdkdZSlh2VVFZbzhmbzdjWWVPRTkteDl1aU9GNENFOTg1THZnSURvN0Z1SjZVWi1YLWtuWm5FNEVxNGZTdXBvYm1yRlJ5UjZpMUtoNlN5eVpXbDhYR3BLZ19R0gH_AUFVX3lxTFB6TUh3ajBwN1dIcEJydHdldUFLSEN5dXo3YzB4OUh5M0Z1bUh5dWtUZG5DT1FDalhnSnJqYW0xaDdNaFN4NHJiY2JuRmdtTFROR3ZGYkx5Tk1XUW5veVowcWhTeU9UYVdJaGZPOG1Yd19EalFzWEZpZG9kbHFxZHF5VmpjWEtGYXk4LWFDZ0pPOFlmSVJFbHR4a1kwWmNyVGl3REM5SlJnWlB1M1IzSkdpUWtlVFFXN1JZQ3Fod19YSjRlVGZ5U2ROUVVsRjI2UDJ0enZURlFJQzlBUlhQZTluS1RQUTdtNUQ5R090bGtqUTluSmc0QUdTclBiSGtINA?oc=5)

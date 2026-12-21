@@ -1,4 +1,4 @@
-# News board — Mon 21 Dec 18:47 Vilnius
+# News board — Mon 21 Dec 18:57 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -18,8 +18,8 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **94** 🇺🇸 🎥 **SpaceX Starship Flight 16 scrubbed** — SpaceX scrubbed the Flight 16 launch of its Starship rocket due to a ground-side pad leak.
   - Angle: SpaceX Scrubs Starship Flight 16 Launch Due to Ground Pad Leak · Show: Starship on launchpad · Next: Next launch attempt
   - 0 outlets · first report 19 h ago · YT best: Everyday Astronaut 1.2M in 12h · [news](https://youtu.be/kzja17_1Lmc)
-- **94** 🇺🇸 🎥 **SpaceX Starship Flight 16 scrub** — SpaceX scrubbed the Starship Flight 16 test launch following a fuel leak and weather concerns.
-  - Angle: SpaceX Aborts Starship Flight 16 Test Due to Fuel Leak and Weather Glitches · Show: Starship rocket launchpad · Next: Launch retry
+- **94** 🇺🇸 🎥 **SpaceX Starship test flight aborted fuel leak** — SpaceX aborts Starship test flight due to a fuel leak and adverse weather conditions, pushing back the double-catch flight.
+  - Angle: SpaceX aborts Starship test flight due to fuel leak and weather · Show: Starship rocket abort · Next: second launch attempt
   - 61 outlets · first report 34 h ago · YT best: Associated Press 58K in 16.7h · [news](https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-21-2026-starship-launch-double-landing-attempt)
 - **94** 🇺🇸 🎥 **SpaceX Starship Flight 16 scrubbed** — SpaceX scrubbed the launch attempt for Starship Flight 16 featuring a booster catch attempt.
   - Angle: SpaceX Starship Flight 16 launch scrubbed · Show: Starship rocket launchpad · Next: Launch retry

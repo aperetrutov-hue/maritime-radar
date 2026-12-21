@@ -1,5 +1,5 @@
 {
- "ai_calls": 311,
+ "ai_calls": 304,
  "alerts": [],
  "blocked": [
   {
@@ -371,6 +371,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Violating Oil Tankers Caught in Minefield in the Strait of Hormuz"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Three More Ships Attacked as Gulf Shipping Security Crisis Deepens"
   }
  ],
  "items": [

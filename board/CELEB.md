@@ -1,11 +1,11 @@
-# News board — Mon 21 Dec 18:47 Vilnius
+# News board — Mon 21 Dec 18:57 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## CELEB
-- **100** 🇺🇸 📹 **Frankie Valli death at 92** — Frankie Valli, the legendary frontman of The Four Seasons known for his soaring falsetto, has died at the age of 92.
-  - Angle: Frankie Valli, legendary Four Seasons frontman, dead at 92 · Show: archival photos and clips · Next: Memorial arrangements
-  - 70 outlets · first report 12 h ago · YT best: Entertainment Tonight 540K in 12.5h · [news](https://news.google.com/rss/articles/CBMilgFBVV95cUxNZ2pCLS1hSVZac0k1T3BkNVlDNnZGdFg1UXRSbnlQV2Q2dWtlOXY3eW1zMjhhVk00WEJYWVViV19sc1k1eE9tZWRFTk9QcnBEUHVoWV9ya3J1M0lSYXZwWVRZTDNHeGVibWlWb0VtVHRXV252TW9jcWY0MWpEUjJMWThrN01URUhHb2hucUE2SGJuVUNoZ2c?oc=5)
+- **100** 🇺🇸 📹 **Frankie Valli lead singer of Four Seasons dies at 92** — Frankie Valli, the legendary frontman of the Four Seasons and inspiration for Jersey Boys, died at age 92.
+  - Angle: Frankie Valli, frontman of Four Seasons and inspiration behind Jersey Boys, dies at 92 · Show: photos of Frankie Valli · Next: Memorial service announcements
+  - 70 outlets · first report 13 h ago · YT best: Entertainment Tonight 545K in 12.7h · [news](https://news.google.com/rss/articles/CBMihwFBVV95cUxPVnNNbVF5aE02RXdIZGY4aTVyMVBTVWRpdGM0SVBUTmlKZWVkRHkyWnlKR2Y3eWUzd3hVTVNCY1J5QVNDb3N2ZnFFNGo2RlBwanQtYVJMbzExZExBNmtfNUZjZE9tQk5teHRJOUxTSjdnUm1lV2FBVVg4bTZTYWtCd0puTjItQ2c?oc=5)
 - **83** 🇺🇸 **Frankie Valli death** — Frankie Valli, the Four Seasons frontman with an enduring falsetto, has died at the age of 92.
   - Angle: Frankie Valli, Legendary Four Seasons Singer and Jersey Boys Inspiration, Dies at 92 · Show: celebrity archive photos · Next: Memorial service announcements
   - 3 outlets · first report 8 h ago · YT best: Entertainment Tonight 424K in 8.6h · [news](https://news.google.com/rss/articles/CBMilgFBVV95cUxNZ2pCLS1hSVZac0k1T3BkNVlDNnZGdFg1UXRSbnlQV2Q2dWtlOXY3eW1zMjhhVk00WEJYWVViV19sc1k1eE9tZWRFTk9QcnBEUHVoWV9ya3J1M0lSYXZwWVRZTDNHeGVibWlWb0VtVHRXV252TW9jcWY0MWpEUjJMWThrN01URUhHb2hucUE2SGJuVUNoZ2c?oc=5)
@@ -23,7 +23,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 3 outlets · first report 20 h ago · [news](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRGt6S0YxaS03eHpiTjg2blV2cHQwUVJ5dFpudjhEaFRtbWRxZzBOMFVKN3ZaWi0tWm5wU2hpZHBtQ0RMZVNEUTd3cS1qemVaWmc4bWl4ejEwMy1jS3o0RlVLQkYtN055SG0tczgzZTZHMzI0VHUtZ3d3Z2lYU3JxYV96UUctQS1aNW1Kejg3NDlUSV9Ka0dVRGJBdWQyVGNzQ3VkdGtwYVdIS3Bjb3psSzFCT0d2YTVTUWJOSmk5Tlhld9IBvgFBVV95cUxOVk9EYnNURGpqU3A4NWNvTGNQZTlVTmdfZVVzcWp4WktJWDhnNU1JVUwtbWRtXzJzamhZb2hTSWgzZ3NHX3BPYlFQZ2VGU1M0OHhmOC1jckNjUWN0b0NmNjFGZGtSUldtNDJGZV9oSnpoQklQV01xZV9oSG1VVWJucDViQmNqZlNHSG1MWi1vX3hKajdSdmRWdXNjODVEYmt4S29BN1lqMkVhbVowV3JzRGx1aHJFd21CNFFJOENB?oc=5)
 - **67** 🇺🇸 **Antti Niemi death Stanley Cup goalie** — Ex-NHL goalie and Stanley Cup champion Antti Niemi has died at the age of 43, leaving the hockey world in shock.
   - Angle: Stanley Cup-Winning NHL Star Antti Niemi Dies Aged 43 · Show: hockey career photos · Next: Memorial arrangements
-  - 5 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMilAFBVV95cUxOdFU0cVN0UjRDbzh4WjgzcnI2WWotNXN6UWIwTlpBN2tXTHdBZ2EwOExXUUV1cVB2aDRYalFHTjg5NVU5MXVyRmhyY0lvaFJib3pmc19PQUtBZ08tQl8tcXMyTnNMTVRPdkc0cTk2T1J1Q0NhVHBWSXNGRzBMZ0FoVzUwa1dSX2g1X091Yko5OEVhQ3Vf?oc=5)
+  - 5 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMilAFBVV95cUxOdFU0cVN0UjRDbzh4WjgzcnI2WWotNXN6UWIwTlpBN2tXTHdBZ2EwOExXUUV1cVB2aDRYalFHTjg5NVU5MXVyRmhyY0lvaFJib3pmc19PQUtBZ08tQl8tcXMyTnNMTVRPdkc0cTk2T1J1Q0NhVHBWSXNGRzBMZ0FoVzUwa1dSX2g1X091Yko5OEVhQ3Vf?oc=5)
 - **67** 🇺🇸 **Bozoma Saint John hospitalized balcony fall honeymoon** — 'Real Housewives of Beverly Hills' star Bozoma Saint John suffered severe injuries after falling three stories from a balcony during her honeymoon.
   - Angle: ‘Real Housewives’ Star Bozoma Saint John Hospitalized After 3-Story Fall on Honeymoon · Show: celebrity photos and hospital · Next: Hospital medical update
   - 8 outlets · first report 22 h ago · [news](https://news.google.com/rss/articles/CBMi2gFBVV95cUxObVpZelRSUTdlbWpKQXlVQndLLTdzQ1NFUnNqbjZkMDcwOERtQVF2RW1uS3dsV1NBdHpRWmdVa3BMcldaRHdTcjhia3VtaGNNdzJwLW9Cc0JNVDlBNVB1YkhUbEVXangwbmpoVk41aUhEWW90T04zby1FOTFoT1BteU9PYV9jWHZLMDk2SzRYRTRYQklOX1hVa1R5dlFERFlBOGJacnppU1FHQklVNGxPUHByQmZVcmtaZDV2Nno3Umw3dlo5QkY2clZUckJuVjMxU1Q0V1FpWVlmQQ?oc=5)
@@ -80,7 +80,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 2 outlets · first report 19 h ago · [news](https://news.google.com/rss/articles/CBMivgFBVV95cUxQdlJlSkNVM3Q2N1VYbE5wWGtESkdwOWY5Qy1abENyWUQtUmgwdE9jS1ZvRm5EUlQzNUZ1azJaaVg5eEl6bmJEYVdWR2p4R0dYczBVOFZGZTZ4ekxWVXpVWWs0OTh2VHJEWTJSdDFlbEFndlVjdDFaWTdzWGlZUEZrZGhPMGowVmladE9Dd092b0tHUlVsMkZiTHF2T2VmV1JUUTdfY3RLVjFMektlbWU1SzRxMXY2VTdUelFOdEtn?oc=5)
 - **53** 🇺🇸 **Genevieve Bujold Oscar-nominated star dies at 84** — Geneviève Bujold, the Oscar-nominated star of 'Anne of the Thousand Days,' passed away at the age of 84.
   - Angle: Geneviève Bujold, Oscar-Nominated Star of ‘Anne of the Thousand Days,’ Dies at 84 · Show: archive portrait photos · Next: Memorial service announcements
-  - 5 outlets · first report 44 h ago · [news](https://news.google.com/rss/articles/CBMixwFBVV95cUxPYkh3dF9jYWpfX2RQdjRGMDdEN2ZmMFQ4cUx4UWxBVGp1Q2FZSGVSaC03UGVZX3NzbllyN3Q5SXh5dFpiUVg1M0xBQVJPbTNCWm43QUo1dW1tal9CNk5nNHN3dVVSclNJemdEcHhNcHA2YWZzY0pzY3lPS2x0b1VrOG5fRWhQdWMzMC05TlZiNUlabXFhSTlvSXo0aFNUSTQxdUFtX0J5RDFiVzZES2lwbF92Y3BteDU5M1R4OEhMdjlzWGJxYW5F?oc=5)
+  - 5 outlets · first report 45 h ago · [news](https://news.google.com/rss/articles/CBMixwFBVV95cUxPYkh3dF9jYWpfX2RQdjRGMDdEN2ZmMFQ4cUx4UWxBVGp1Q2FZSGVSaC03UGVZX3NzbllyN3Q5SXh5dFpiUVg1M0xBQVJPbTNCWm43QUo1dW1tal9CNk5nNHN3dVVSclNJemdEcHhNcHA2YWZzY0pzY3lPS2x0b1VrOG5fRWhQdWMzMC05TlZiNUlabXFhSTlvSXo0aFNUSTQxdUFtX0J5RDFiVzZES2lwbF92Y3BteDU5M1R4OEhMdjlzWGJxYW5F?oc=5)
 - **53** **Mohamed Mounir death** — Renowned Egyptian singer Mohamed Mounir, dubbed 'The King,' has died at the age of 72.
   - Angle: Renowned Egyptian Singer Mohamed Mounir Known As 'The King' Dies At 72 · Show: archival performance photos · Next: Funeral services
   - 18 outlets · first report 7 h ago · [news](https://news.google.com/rss/articles/CBMilwFBVV95cUxPTW02M3FobVQyV0xsakRNQVhTdmJEMXM5a012WEprcWYzcUZSOVRDcDN0Q0laQkE4dE55N01yV3dCeDBQM3BrMXFGNnNab0ZXMWNuc0dCU1QxZXlfSUZWQk02V3l2TWFoSEc5MlRndzNITnRjNzVJUFFEamRuU3BualFTd1ROd0dWSE9iMUxEdGdrRjF0aWY0?oc=5)
