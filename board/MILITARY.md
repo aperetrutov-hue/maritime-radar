@@ -1,20 +1,20 @@
-# News board — Mon 21 Dec 18:57 Vilnius
+# News board — Mon 21 Dec 19:25 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## MILITARY
 - **68** 🇺🇸 📹 **Mystery Chinese fighter jet spotted over China** — Unverified video footage captured a mysterious new single-engine fighter jet test-flying in southwestern China.
   - Angle: Mystery Single-Engine Fighter Jet Spotted Flying in China Sparks F-35 Rival Speculation · Show: unverified aerial jet video · Next: Official military aviation analysis
-  - 7 outlets · first report 31 h ago · [news](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNR2dHanhsaVJJdzJkOXp2TjcyU1FTVTFHSnpOaEhITzQ1dDY3cmVvTlI0ZnM3QXhzNVNwWnRseVhNVXU5UGw5Y3FqZXB3azEzX1BFTUJyZm5WMlpjWldXdjgzVV9uM2NZRVRlbU1rVER5VVJndWFDekVQcG5nd0d6NlJRdENlRU9H?oc=5)
+  - 7 outlets · first report 32 h ago · [news](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNR2dHanhsaVJJdzJkOXp2TjcyU1FTVTFHSnpOaEhITzQ1dDY3cmVvTlI0ZnM3QXhzNVNwWnRseVhNVXU5UGw5Y3FqZXB3azEzX1BFTUJyZm5WMlpjWldXdjgzVV9uM2NZRVRlbU1rVER5VVJndWFDekVQcG5nd0d6NlJRdENlRU9H?oc=5)
 - **66** 🎥 **Mystery Chinese fighter jet** — Unverified video shows a mystery single-engine fighter jet spotted flying over southwestern China.
   - Angle: New Mystery Single-Engine Fighter Jet Spotted Flying in China · Show: unverified jet video · Next: military analyst identification
-  - 7 outlets · first report 31 h ago · [news](https://news.google.com/rss/articles/CBMinwFBVV95cUxPVXB5ZWkySV9IbGlacW5oTmx1alJaeDJBSlY0OGR3SHRYSG5QQ2NIa3dsS3VGYjZJaktYcWRreF9sV01wek5uQ1QxWFplTG9fd3Z6azdrSlJ3bGt1U2Nnb3lHNEcwdm05VDAzMzFyQkVGSUFVQVRCU0xNMW4wZkp5YmFXSVFqVkZhSkRTUmg5VDVqX0VFY0tYSmZrbHU4NDg?oc=5)
-- **64** 🎥 **China new single engine stealth fighter** — Footage captured China's new single-engine stealth fighter conducting flight tests with potential vertical landing capabilities.
-  - Angle: China unveils new single-engine stealth jump jet in maiden flight test footage · Show: flight test footage
-  - 5 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMinwFBVV95cUxPVXB5ZWkySV9IbGlacW5oTmx1alJaeDJBSlY0OGR3SHRYSG5QQ2NIa3dsS3VGYjZJaktYcWRreF9sV01wek5uQ1QxWFplTG9fd3Z6azdrSlJ3bGt1U2Nnb3lHNEcwdm05VDAzMzFyQkVGSUFVQVRCU0xNMW4wZkp5YmFXSVFqVkZhSkRTUmg5VDVqX0VFY0tYSmZrbHU4NDg?oc=5)
+  - 7 outlets · first report 32 h ago · [news](https://news.google.com/rss/articles/CBMinwFBVV95cUxPVXB5ZWkySV9IbGlacW5oTmx1alJaeDJBSlY0OGR3SHRYSG5QQ2NIa3dsS3VGYjZJaktYcWRreF9sV01wek5uQ1QxWFplTG9fd3Z6azdrSlJ3bGt1U2Nnb3lHNEcwdm05VDAzMzFyQkVGSUFVQVRCU0xNMW4wZkp5YmFXSVFqVkZhSkRTUmg5VDVqX0VFY0tYSmZrbHU4NDg?oc=5)
 - **64** 📹 **New Chinese stealth fighter spotted** — A mysterious new single-engine stealth fighter jet has been spotted flying over southwestern China, sparking international aviation interest.
   - Angle: Mysterious new Chinese single-engine stealth fighter spotted in flight · Show: fighter jet flight footage · Next: Military analyst evaluations
-  - 4 outlets · first report 23 h ago · [news](https://news.google.com/rss/articles/CBMioAFBVV95cUxQN1hkWUVOUV90eGFBc0ZxSTNSdUVfUW5CdmVUcjZ4SDFPWHhqS1g0eGVFU3JvaFQ0eHUyMVF1VUJWd1pTaHk0STRSNk1zalpXWGx5YVoxZUFubklwelpUWlZlcE1XeDc5MWZDd01XaHhJcU1zTUFvOWVhLVY4bTQzZl9WblpQTHFtM09oOGlMYTYyTHAtaWFrUWhVTHRtQnho?oc=5)
+  - 4 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMioAFBVV95cUxQN1hkWUVOUV90eGFBc0ZxSTNSdUVfUW5CdmVUcjZ4SDFPWHhqS1g0eGVFU3JvaFQ0eHUyMVF1VUJWd1pTaHk0STRSNk1zalpXWGx5YVoxZUFubklwelpUWlZlcE1XeDc5MWZDd01XaHhJcU1zTUFvOWVhLVY4bTQzZl9WblpQTHFtM09oOGlMYTYyTHAtaWFrUWhVTHRtQnho?oc=5)
+- **64** 🎥 **China new single engine stealth fighter** — Footage captured China's new single-engine stealth fighter conducting flight tests with potential vertical landing capabilities.
+  - Angle: China unveils new single-engine stealth jump jet in maiden flight test footage · Show: flight test footage
+  - 5 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMinwFBVV95cUxPVXB5ZWkySV9IbGlacW5oTmx1alJaeDJBSlY0OGR3SHRYSG5QQ2NIa3dsS3VGYjZJaktYcWRreF9sV01wek5uQ1QxWFplTG9fd3Z6azdrSlJ3bGt1U2Nnb3lHNEcwdm05VDAzMzFyQkVGSUFVQVRCU0xNMW4wZkp5YmFXSVFqVkZhSkRTUmg5VDVqX0VFY0tYSmZrbHU4NDg?oc=5)
 - **58** 📹 **Beirut port blast arrests** — Nine former Lebanese military officials and ministers, including army and intelligence chiefs, were arrested in the ongoing probe into the 2020 Beirut port explosion.
   - Angle: Ex-Lebanese military and intelligence chiefs arrested over 2020 Beirut port blast · Show: archive photos · Next: Court arraignment
   - 18 outlets · first report 8 h ago · [news](https://news.google.com/rss/articles/CBMiswFBVV95cUxNVDd1S0ZOZ2NtN2lDeFlBb1hSTFV2SGhxSmR5b09qblNpVmpBUGxpektCcXd1cHRlb3RieFVvUUFZajBRX09ycUF3cXhuaE4yRmlhNUZSVGQ3VTFsUlNxY3U2Z1pWU00zVlZMWE8xQlR4WktmRTlIWGxXazFMZy1SdnFWOHJqVjlrWFRaN0IwbGhZaEZCLTdaYVBmRnlPeU9RN1Z1MTRraDVoMnlPR2ozbndXc9IBuAFBVV95cUxQNVIyNWxTWENRS09LQU93aU93dFB5S1F6NUtrd1ZpaEwwSGJRVDF4aHVWNl9YN3IzMTNoRHliLW9nS3hMeFRKa2xmaFY5Q1V5bU1QQmtNc20yOFBleFlRSFdQWmQycnFicHZMVkhfUkgwTE50LU9NZm04c1NyYnBYLTU2cURpMUZVOVNtN2YwYldBRVBnX1V6UDBmVEJHU1I0RW10aDZpMGRoRTNKRUFTaFpJSzdWbVUx?oc=5)

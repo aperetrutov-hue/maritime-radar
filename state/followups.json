@@ -671,12 +671,12 @@
   ],
   "first": "2026-12-18T18:12:00+00:00",
   "last_check": "2026-12-20T15:04:51+00:00",
-  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9vVGdMaXp5N0Z4QlR5dkxVY190NlRxeml1UTcwLWxWRl9pQV9HRmtydDRPalBJVHI1WHMwcXlMOTZIWWJwTFl3UVJ1TVBOLXBUTkU0NGdGd18?oc=5",
-  "next": "Rescue operation conclusion",
-  "next_date": "2026-12-25",
+  "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOV1EwSXVSSHBLcV9EZDJPV3FRdlRCSEVRVDdMREJfWnp3dzc3Yi1MaUsxeGNWQy05aDk3a2FIVmdzR2I2Zmh3eVRRcFpSLWhhUFVJNkZiTzdjWEFBS2F2VjZUY3hMNjlnaWN2eVdyOERhR3NMTzVZN1hnV3RaSnJuU2ln?oc=5",
+  "next": "Final rescue operation report",
+  "next_date": "2026-12-23",
   "niche": "ENG",
-  "one_line": "Flooding has stalled the recovery of missing miners following a coal mine explosion in West Bengal, India, where the death toll has reached 50.",
-  "topic": "Asansol coal mine disaster",
+  "one_line": "The death toll from the coal mine explosion in Asansol, India, climbed to 50 as rescue operations continued.",
+  "topic": "India coal mine death toll reaches 50",
   "waves": [
    {
     "at": "2026-12-20T15:04:51+00:00",
@@ -2047,14 +2047,24 @@
  "bucks-county-small-plane-emergency-landing-parachute": {
   "added": "2026-12-21T16:57:09+00:00",
   "first": "2026-12-20T19:54:41+00:00",
-  "last_check": null,
-  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObG1hY3hDY21QRmJBZGtRUk92aGo5cDh3aXFLV0tPQzFfMXlZY0tsOXM0eHctc1dGZHM0RFJvcEFLaUplWk9XVnBJbll0WWM0eUNlRk5LdjJXODFUWDl6RkRSQmVUTmtrcUF1MncxR0lPN3Q1bW1qeHJsLXloWXQ5WTJjYW1jUFpSWThZZmdtTTJTQ2hmQjl1VVl1YlRqXzNvaW1OYmhn?oc=5",
-  "next": "NTSB incident investigation report",
-  "next_date": "2027-01-21",
+  "last_check": "2026-12-21T17:25:51+00:00",
+  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZ1hpdVM2SURBeklPRFRpRTZOU2g2czlvMWlYZTJLUmxMM1VoVzNaVjBBRk9XeWtCaHg0SHBVU1NPdHZPZHA0cXJHVkhjMi1RZXVOSVI3MFBraG1vRWVwZTVHeXJoZm11bVVxVERtWk0tNjVOemhYZW5Yems4WHc2OWF6QmpJQ25Mdjhn?oc=5",
+  "next": "FAA and NTSB investigation report",
+  "next_date": "2027-01-10",
   "niche": "FLIGHT",
-  "one_line": "A small aircraft avoided a catastrophic crash by deploying an emergency parachute to land safely in Buckingham.",
-  "topic": "Small plane emergency landing by parachute Buckingham",
-  "waves": []
+  "one_line": "A small plane deploys a parachute and makes an emergency landing in Bucks County, Pennsylvania, with no serious injuries reported.",
+  "topic": "Bucks County small plane emergency landing parachute",
+  "waves": [
+   {
+    "at": "2026-12-21T17:25:51+00:00",
+    "headline": "Video shows small plane deploying parachute during emergency landing in Buckingham Township, Bucks County",
+    "kind": "video",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORXNhM1d0b1pzaVZ6TGRqTmxTM3FVUWl3WDk4em50bTU1YWZjR1BKRU5QZmdTVXU0YmxKcFRveGo3SFhuLWpGbjlZMVJGem5MQS1UZHZKbVNMU3k5b0NQOGR1UkVTWGRabHBqTkVRbjJBUUpNSkpMUW9zWkNCUElfUGx5bTNSVGxXWXk0VFl6ajlCQQ?oc=5",
+    "outlets": 7,
+    "size": 6,
+    "what": "Newly released video footage shows a small plane deploying its emergency parachute and landing safely in a Bucks County field."
+   }
+  ]
  },
  "bucks-county-small-plane-emergency-parachute-landing": {
   "added": "2026-12-21T13:41:30+00:00",
@@ -2725,6 +2735,18 @@
   "niche": "WEATHER",
   "one_line": "A powerful winter storm threatens Christmas holiday travel for 121 million people across 35 states with heavy snow, tornadoes, and flooding.",
   "topic": "Christmas week winter storm travel disruption",
+  "waves": []
+ },
+ "christmas-week-storm-holiday-travel-disruption": {
+  "added": "2026-12-21T17:25:51+00:00",
+  "first": "2026-12-21T04:10:24+00:00",
+  "last_check": null,
+  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQ2Z4aEZKYkt0TVE0UXdXTUdSRUM1aDZpSVJ6ZEVPdlNwVWl1M2p1dk9JWXBiRUZWandfWkVlVm1OdmJRbEw1bS0zU1h6UnMwZmhuQ1VLMUh3YXZ1QnhZTFExN1hFVE16ZmRkcklWNHo1dklFSF9JZHdlSUo4MmVxckF2Z3VJc0lvOFhV?oc=5",
+  "next": "Flight delay and cancellation tracker",
+  "next_date": "2026-12-22",
+  "niche": "WEATHER",
+  "one_line": "Airports across Detroit, Austin, and the nation prepared for massive holiday travel rushes as a major Christmas week storm threatened disruptions.",
+  "topic": "Christmas week storm holiday travel",
   "waves": []
  },
  "christmas-week-storm-northern-us": {
@@ -5214,12 +5236,12 @@
   ],
   "first": "2026-12-21T04:00:00+00:00",
   "last_check": "2026-12-21T05:03:18+00:00",
-  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVnNNbVF5aE02RXdIZGY4aTVyMVBTVWRpdGM0SVBUTmlKZWVkRHkyWnlKR2Y3eWUzd3hVTVNCY1J5QVNDb3N2ZnFFNGo2RlBwanQtYVJMbzExZExBNmtfNUZjZE9tQk5teHRJOUxTSjdnUm1lV2FBVVg4bTZTYWtCd0puTjItQ2c?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZ2pCLS1hSVZac0k1T3BkNVlDNnZGdFg1UXRSbnlQV2Q2dWtlOXY3eW1zMjhhVk00WEJYWVViV19sc1k1eE9tZWRFTk9QcnBEUHVoWV9ya3J1M0lSYXZwWVRZTDNHeGVibWlWb0VtVHRXV252TW9jcWY0MWpEUjJMWThrN01URUhHb2hucUE2SGJuVUNoZ2c?oc=5",
   "next": "Memorial service announcements",
-  "next_date": "2026-12-24",
+  "next_date": "2026-12-28",
   "niche": "CELEB",
-  "one_line": "Frankie Valli, the legendary frontman of the Four Seasons and inspiration for Jersey Boys, died at age 92.",
-  "topic": "Frankie Valli lead singer of Four Seasons dies at 92",
+  "one_line": "Frankie Valli, legendary lead singer of the Four Seasons known for his soaring falsetto, died at the age of 92.",
+  "topic": "Frankie Valli death at 92",
   "waves": []
  },
  "g20-summit-florida-2026": {
@@ -9817,7 +9839,7 @@
  "our-bayesian": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2024-08-19T00:00:00+00:00",
-  "last_check": "2026-12-21T11:17:24+00:00",
+  "last_check": "2026-12-21T17:25:51+00:00",
   "niche": "BOAT",
   "one_line": "superyacht Bayesian sank off Porticello Sicily, 7 dead, MAIB and Italian probe",
   "ours": true,
@@ -9827,7 +9849,7 @@
  "our-california-levee": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-12-01T00:00:00+00:00",
-  "last_check": "2026-12-21T11:17:24+00:00",
+  "last_check": "2026-12-21T17:25:51+00:00",
   "niche": "ENG",
   "one_line": "California levee broke during the record 2026 El Nino storms",
   "ours": true,
@@ -10031,7 +10053,7 @@
  "our-key-bridge-dali": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2024-03-26T00:00:00+00:00",
-  "last_check": "2026-12-21T11:17:24+00:00",
+  "last_check": "2026-12-21T17:25:51+00:00",
   "next": "Court proceedings and settlement disbursement updates",
   "next_date": "2027-01-15",
   "niche": "BOAT",
@@ -10309,7 +10331,7 @@
  "our-mh370": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2014-03-08T00:00:00+00:00",
-  "last_check": "2026-12-21T11:17:24+00:00",
+  "last_check": "2026-12-21T17:25:51+00:00",
   "niche": "FLIGHT",
   "one_line": "Malaysia Airlines MH370 new seabed search by Ocean Infinity",
   "ours": true,
@@ -10319,7 +10341,7 @@
  "our-new-orleans-riverboat": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-11-20T00:00:00+00:00",
-  "last_check": "2026-12-21T11:17:24+00:00",
+  "last_check": "2026-12-21T17:25:51+00:00",
   "niche": "BOAT",
   "one_line": "riverboat capsized in New Orleans, cofferdam and airbag salvage",
   "ours": true,
@@ -10329,7 +10351,7 @@
  "our-new-orleans-tanker": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-11-16T00:00:00+00:00",
-  "last_check": "2026-12-21T11:17:24+00:00",
+  "last_check": "2026-12-21T17:25:51+00:00",
   "next": "Release of preliminary NTSB accident report",
   "next_date": "2027-01-15",
   "niche": "BOAT",
@@ -10352,7 +10374,7 @@
  "our-siloam-springs-tornado": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-12-01T00:00:00+00:00",
-  "last_check": "2026-12-21T11:17:24+00:00",
+  "last_check": "2026-12-21T17:25:51+00:00",
   "niche": "ENG",
   "one_line": "tornado hit Siloam Springs, Arkansas",
   "ours": true,
@@ -10362,7 +10384,7 @@
  "our-titan-sub": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2023-06-18T00:00:00+00:00",
-  "last_check": "2026-12-21T11:17:24+00:00",
+  "last_check": "2026-12-21T17:25:51+00:00",
   "niche": "BOAT",
   "one_line": "OceanGate Titan submersible implosion, Coast Guard final report",
   "ours": true,
@@ -11093,8 +11115,8 @@
   "last_check": "2026-12-21T00:01:02+00:00",
   "link": "https://youtu.be/wmCIvKZN-Ck",
   "niche": "SURVIVAL",
-  "one_line": "Prison inmates ran through heavy smoke to rescue a family from a fire.",
-  "topic": "Inmates rescue family from fire",
+  "one_line": "Prison inmates bravely run through heavy smoke to rescue a family trapped in a house fire.",
+  "topic": "Prison inmates rescue family fire",
   "waves": []
  },
  "prison-inmates-rescue-family-from-fire": {
@@ -11472,6 +11494,21 @@
    }
   ]
  },
+ "seattle-airport-ground-stop-stranded-passengers": {
+  "added": "2026-12-21T17:25:51+00:00",
+  "aka": [
+   "seattle-airport-passengers-stuck-planes"
+  ],
+  "first": "2026-12-21T07:51:09+00:00",
+  "last_check": null,
+  "link": "https://youtu.be/Op_42A-6n_0",
+  "next": "airline delay updates",
+  "next_date": "2026-12-22",
+  "niche": "FLIGHT",
+  "one_line": "Passengers endure hours stuck in grounded planes at Seattle-Tacoma International Airport due to winter weather.",
+  "topic": "Passengers stuck in grounded planes Seattle",
+  "waves": []
+ },
  "seattle-airport-snow-ground-stop": {
   "added": "2026-12-21T16:06:26+00:00",
   "aka": [
@@ -11502,14 +11539,24 @@
  "seattle-airport-snow-runway-closure": {
   "added": "2026-12-21T16:47:10+00:00",
   "first": "2026-12-20T23:27:01+00:00",
-  "last_check": null,
+  "last_check": "2026-12-21T17:25:51+00:00",
   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMEVNOVhNeFNkZ0dlRWZYcmwzc3JQRTRZY0NWT0hycjJHQVNtOE45WXFTdWZjMlh1ZzNKWEc3WEpxMWNRNWI1Y3B0TWNxU053NFF5aGFVTkJyamZhU0lTcGxYUEo1a2RhOUFDTHFBQUZ1bUxIdURlNlA4N1gtaC14T1JzM3drTV93OWVJYW1RVmdSYVN3Z0g0dFdHQWstSVBNQnpPbkZiUElFQ1ZUOWJjQk45QkZSZw?oc=5",
-  "next": "Airport operations normalisation and flight delay updates",
-  "next_date": "2026-12-22",
+  "next": "Airlines clear stranded holiday passenger backlog",
+  "next_date": "2026-12-23",
   "niche": "WEATHER",
   "one_line": "Snow and ice triggered hundreds of flight cancellations and ground stops at Seattle-Tacoma International Airport, stranding thousands of travelers.",
   "topic": "Seattle-Tacoma International Airport snow storm runway closures",
-  "waves": []
+  "waves": [
+   {
+    "at": "2026-12-21T17:25:51+00:00",
+    "headline": "Sea-Tac runways now operational after hundreds of delays, cancellations from winter storm",
+    "kind": "other",
+    "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQUXdvODVtb1dvRzFHOVpvNmNLSXZmZDYtLTM5RU9pYl9rSnRHdFZvZ3NfWVNUQ0RjYWFyQldCUE1zQmtRSS0zaUJTOVdjaGF1S0J1bVpibWtJMXBIZTE5bm55N2NrRmxoVFNmbFk1cE9vdWJPNGdJMTUxM0o0aDcxSlBOaXdBQVZ3Wlh0Y1RhU3BOVkx2NHV1ZW0yVjY0Mzl6S0E4ZXZOM09zdjdvbDktVjJDdGJ3bjA5d0lBN1hQOTltQTZiVVk2NEhFV05JbjhORk5tX0toZjN4YUZkMjNuVkVManF5X1VNdEhyTVk2VEJOWkxIalBuQlpZa3NqU1NBamJJZ3A5WlY4RFk?oc=5",
+    "outlets": 7,
+    "size": 7,
+    "what": "Sea-Tac Airport runways have officially reopened and become operational after hundreds of cancellations and delays caused by a heavy winter snowstorm."
+   }
+  ]
  },
  "seattle-metro-snow-storm": {
   "added": "2026-12-21T08:57:46+00:00",
@@ -11649,11 +11696,11 @@
   ],
   "first": "2026-12-21T02:07:13+00:00",
   "last_check": "2026-12-21T06:31:13+00:00",
-  "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOM2dwaklVdXV5S0FVcWZWQVZIbDhHZ2tRdHROcjB3R1ZOcmRVb2M1UTBtRVhOWGJMSUVjbkNGYWMyR0syNXpoWmJKR01zMlZOdVlMWTJBcmpQVlh4SXZRZHgyb1FwNTZmdjdlanlDcGpqSTNXWFloQVV1T0dmNG9jcnNNVUZockVRQWdDZ2psSzBVSTZyVFZlcEVDOGFSYUhBNUotRzNuakNMNmpnYmQ2UGQ4LTZWRUU1U2Y4OVVJNWZtUW5GUUR6eWtFb3BLZ3d0aUU2N0ZqdmxkUkpkRmx3R3gtZTcya0xMajdtZXEzdER5OVRoYTNyZkdvWE5SZk54cXllR3dkSV9yMjV0VGhZSmNjV19RME0?oc=5",
-  "next": "Airport operations resume",
+  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMEVNOVhNeFNkZ0dlRWZYcmwzc3JQRTRZY0NWT0hycjJHQVNtOE45WXFTdWZjMlh1ZzNKWEc3WEpxMWNRNWI1Y3B0TWNxU053NFF5aGFVTkJyamZhU0lTcGxYUEo1a2RhOUFDTHFBQUZ1bUxIdURlNlA4N1gtaC14T1JzM3drTV93OWVJYW1RVmdSYVN3Z0g0dFdHQWstSVBNQnpPbkZiUElFQ1ZUOWJjQk45QkZSZw?oc=5",
+  "next": "Airport reopening schedule",
   "next_date": "2026-12-22",
   "niche": "WEATHER",
-  "one_line": "Snow and ice triggered over 500 flight cancellations and a ground stop at Seattle-Tacoma International Airport, stranding passengers on planes for hours.",
+  "one_line": "Heavy snow and ice shut down runways at Seattle-Tacoma International Airport, triggering FAA ground stops and over 500 flight cancellations.",
   "topic": "Sea-Tac airport snow ground stop",
   "waves": []
  },
@@ -11661,12 +11708,12 @@
   "added": "2026-12-21T13:04:53+00:00",
   "first": "2026-12-21T03:40:27+00:00",
   "last_check": "2026-12-21T13:04:53+00:00",
-  "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9Bb3VKSWxxQmFfRndNRWFweEJnSVpNWE8yRTRhSE5nOW9oMlpfYm94anVaWkw2SjZPQk1rY3AyWU51eVVCZDIzTTR5Ri1Cb2NNTzRoSlhTMVhrNkFEZzNPZFVEM1dsM21nNENkWWRCa00tOURDSThWVjl6WkpYZw?oc=5",
-  "next": "Utility crew restoration updates",
-  "next_date": "2026-12-23",
+  "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBSVjV6RXNNMHljUm92bEQzN05MSzNvSGxGYzlqdjJpaHlTM2Qwc0tPeEtRUFNpV294LXJCOVAyU1BNUzduLWVfNG5wdXZCYUVrS3VnS0tUWHpCeHNkZ1dvVk9pWDFEUV9yOVJMbUFrVTFtd25tbTNocw?oc=5",
+  "next": "power restoration updates",
+  "next_date": "2026-12-24",
   "niche": "WEATHER",
-  "one_line": "A powerful winter storm left nearly 400,000 customers without power across Washington state and the Seattle area.",
-  "topic": "Washington state winter storm 400k without power",
+  "one_line": "A massive winter storm hits Seattle, leaving hundreds of thousands of residents without power ahead of Christmas.",
+  "topic": "Seattle massive winter storm power outages",
   "waves": []
  },
  "serbia-ammunition-factory-explosion-16-dead": {
@@ -12100,11 +12147,11 @@
   "first": "2026-12-19T04:21:09+00:00",
   "last_check": "2026-12-21T01:53:17+00:00",
   "link": "https://youtu.be/rYBHnp6Zi_U",
-  "next": "Community protest updates",
-  "next_date": "2026-12-24",
+  "next": "protests and legal challenges",
+  "next_date": "2026-12-28",
   "niche": "MONEY",
-  "one_line": "Somali refugee deportation orders spark intense backlash and protests across Minnesota.",
-  "topic": "Somali refugee deportation Minnesota",
+  "one_line": "Somali refugee deportation orders spark intense backlash and political debate across Minnesota.",
+  "topic": "Somali refugee deportation order Minnesota",
   "waves": []
  },
  "somali-refugee-deportation-order-minnesota": {

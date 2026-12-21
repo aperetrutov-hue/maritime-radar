@@ -5199,6 +5199,41 @@
   "topic": "California oil-covered birds",
   "us": true
  },
+ "california-shipwreck-oil-spill-storm": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-21T17:25:51+00:00",
+  "brk_score": 45,
+  "first_seen": "2026-12-21T17:25:51+00:00",
+  "headlines": [
+   "Storms stir up oil from 1953 shipwreck in northern California, coating seabirds"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-21T17:25:51+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRm1yZnpPaWlaMVlFaHd4LURXZjZHNS1yOTl5cnpYRGlTZjdEVkRmNFdUMXBZbWJicWZRQlZwVmkwQ0tnWnFfQml3RDV1SFI3YUVZd2oxazNWQm01NmJ6OU1aeVVBYmpfNEtYZkk3WEhycUxpdFh1QlJ2YU83ZThjZFJqLVlYeDhWSW9qNUZGT2xxa1ZYQkZWTU13ekoxMDJxVkRV?oc=5",
+   "published": "2026-12-21T17:10:00+00:00",
+   "title": "Storms stir up oil from 1953 shipwreck in northern California, coating seabirds"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRm1yZnpPaWlaMVlFaHd4LURXZjZHNS1yOTl5cnpYRGlTZjdEVkRmNFdUMXBZbWJicWZRQlZwVmkwQ0tnWnFfQml3RDV1SFI3YUVZd2oxazNWQm01NmJ6OU1aeVVBYmpfNEtYZkk3WEhycUxpdFh1QlJ2YU83ZThjZFJqLVlYeDhWSW9qNUZGT2xxa1ZYQkZWTU13ekoxMDJxVkRV?oc=5",
+  "names": [],
+  "one_line": "Storms in northern California stirred up oil from a 1953 shipwreck, coating seabirds.",
+  "recent": [
+   {
+    "published": "2026-12-21T17:10:00+00:00",
+    "source": "The Guardian",
+    "trade": false
+   }
+  ],
+  "score": 45,
+  "sources": [
+   "The Guardian"
+  ],
+  "title": "Storms stir up oil from 1953 shipwreck in northern California, coating seabirds",
+  "topic": "Shipwreck oil spill California",
+  "us": true
+ },
  "callaway-epic-fairway-woods": {
   "alerted": null,
   "big_sent": false,
@@ -7794,47 +7829,6 @@
   "title": "Man killed in Clarks Summit house fire identified",
   "topic": "Clarks Summit house fire fatality",
   "us": true
- },
- "classnk-co2-capture-approval": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -41,
-  "first_seen": "2026-12-14T12:35:47+00:00",
-  "headlines": [
-   "ClassNK Gives Early-Stage Nod to New CO2 Capture Technology for Ships",
-   "ClassNK Issues AiP for CO2 Capture Systems Using Solid Adsorption Method"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-14T17:07:27+00:00",
-  "latest": {
-   "link": "https://maritime-executive.com/article/classnk-issues-aip-for-co2-capture-systems-using-solid-adsorption-method",
-   "published": "2026-12-14T16:39:15+00:00",
-   "title": "ClassNK Issues AiP for CO2 Capture Systems Using Solid Adsorption Method"
-  },
-  "link": "https://www.marinelink.com/news/classnk-gives-earlystage-nod-new-co-545036",
-  "names": [],
-  "one_line": "ClassNK granted Approval in Principle to a new onboard carbon dioxide capture system for ships.",
-  "recent": [
-   {
-    "published": "2026-12-14T12:30:48+00:00",
-    "source": "MarineLink",
-    "trade": true
-   },
-   {
-    "published": "2026-12-14T16:39:15+00:00",
-    "source": "The Maritime Executive",
-    "trade": true
-   }
-  ],
-  "score": 20,
-  "sources": [
-   "MarineLink",
-   "The Maritime Executive"
-  ],
-  "title": "ClassNK Gives Early-Stage Nod to New CO2 Capture Technology for Ships",
-  "topic": "Ship carbon capture technology",
-  "us": false
  },
  "classnk-cydome-maritime-cyber-risks": {
   "alerted": null,
@@ -18097,40 +18091,6 @@
   ],
   "title": "Driver Killed in Crash With Milk Tanker Big Rig on Highway 120 at French Camp Road Near Ripon",
   "topic": "Highway milk tanker fatal crash",
-  "us": true
- },
- "hyattsville-teen-fatal-crash": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -61,
-  "first_seen": "2026-12-14T17:07:27+00:00",
-  "headlines": [
-   "Teen Killed In Hyattsville Crash That Hospitalized Five Others Identified By Police"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-14T17:07:27+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOSmYwQ1U1c1NrZVlnVmVwbE5rSVF5U254eEtPM1Y2V3lmVWZCZk54T29xNzFhNlE4amFQVmtkNGt0enloTnRrdncxWWphS0dKSFAyaHcyR29LU1VmU2ttTm85Q3YxNm1CMmtMR2Rlb2M0MTF4S1BKWFFoZ1lGdHNIZHA4NXJJWm1mZXdIVDg3VVZfZjNuNmFTLUNua3pfbkZ5ZmJpMjNVM0J3d2lyVXdYZy1BNkZYOWtGVUVGaWhPSFB5X2NGcThySURyQWRLc3FNOFZJdlV4SlNZUQ?oc=5",
-   "published": "2026-12-14T16:08:54+00:00",
-   "title": "Teen Killed In Hyattsville Crash That Hospitalized Five Others Identified By Police"
-  },
-  "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOSmYwQ1U1c1NrZVlnVmVwbE5rSVF5U254eEtPM1Y2V3lmVWZCZk54T29xNzFhNlE4amFQVmtkNGt0enloTnRrdncxWWphS0dKSFAyaHcyR29LU1VmU2ttTm85Q3YxNm1CMmtMR2Rlb2M0MTF4S1BKWFFoZ1lGdHNIZHA4NXJJWm1mZXdIVDg3VVZfZjNuNmFTLUNua3pfbkZ5ZmJpMjNVM0J3d2lyVXdYZy1BNkZYOWtGVUVGaWhPSFB5X2NGcThySURyQWRLc3FNOFZJdlV4SlNZUQ?oc=5",
-  "names": [],
-  "one_line": "A teenager was killed and five others hospitalized in a Hyattsville car crash.",
-  "recent": [
-   {
-    "published": "2026-12-14T16:08:54+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 0,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Teen Killed In Hyattsville Crash That Hospitalized Five Others Identified By Police",
-  "topic": "Teen killed in car crash",
   "us": true
  },
  "hybrid-windfarm-sov-launch": {
@@ -31812,12 +31772,12 @@
   "yt": [
    {
     "channel": "Vibe with Mike ⚓️",
-    "hours": 136,
+    "hours": 138,
     "id": "M9Kb24iwgYM",
     "published": "2026-12-15T23:29:31+00:00",
     "ratio": 2.2,
     "title": "⚓ Captain Retires: Largest Great Lakes Ship in Duluth Snow",
-    "views": 137304
+    "views": 137663
    }
   ]
  },
@@ -36145,12 +36105,12 @@
   "yt": [
    {
     "channel": "Historic Travels",
-    "hours": 71,
+    "hours": 72,
     "id": "eAcQJQ-IhaM",
     "published": "2026-12-18T16:54:45+00:00",
     "ratio": 2.2,
     "title": "THEY GOT INSIDE BRITANNIC WRECK (complete series)",
-    "views": 74529
+    "views": 74831
    }
   ]
  },
@@ -43051,12 +43011,12 @@
   "yt": [
    {
     "channel": "Final Berth",
-    "hours": 161,
+    "hours": 162,
     "id": "0FEbpcfV0d4",
     "published": "2026-12-14T22:45:28+00:00",
     "ratio": 2.5,
     "title": "How Did USS Batfish End Up This Far Inland?",
-    "views": 47393
+    "views": 47493
    }
   ]
  },
@@ -43551,56 +43511,6 @@
   ],
   "title": "Seven children among 10 killed as vehicle plunges into canal in Sindh’s Matiari",
   "topic": "Vehicle plunges into canal in Sindh",
-  "us": false
- },
- "vessel-incident-oman-coast": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-14T17:16:54+00:00",
-  "brk_score": 62,
-  "eff": 1,
-  "first_seen": "2026-12-14T12:35:47+00:00",
-  "headlines": [
-   "Six Indian sailors rescued, three injured, two missing in vessel incident off Oman coast",
-   "Six Indian Sailors Rescued, Three Injured and Two Missing After Vessel Incident off Oman",
-   "Tanker repels suspected pirate attack in Gulf of Aden"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-14T17:16:54+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUGZiUkVNT3BvZ0JxMHdIaWdBWUQ2OVVmWGxXa29UbWRBdnNwUlEyM19BLVNQRy1qeVRTYjRQTHJBR0dqMUFpc2VRRlRfZzNjZzRiTFZjYkExbGN3OVlyS1E2NVRtdEt0T2c0a0tnTWFNcnNUNnpablMzNFZLMFVrV1A3RV9LTi1UYWRaRTQ5SThmSWk4ZzNaQmFDd1hZTktxNWtjcTdXd0dweVNMTmtaYTNOb2lMODg?oc=5",
-   "published": "2026-12-14T16:54:54+00:00",
-   "title": "Six Indian Sailors Rescued, Three Injured and Two Missing After Vessel Incident off Oman"
-  },
-  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNE1DTjg3SjE2T1YwQldvbHRVREl0cVp2RFRUVGZSQkd4aVN0TlE1dHI2dS1LU2dFWDMzd2xWNEw0SGJ4OE42QWZ1eUNPMloxaXhRUk11V2FNX1JsQmFVNGYyNEdyUm1SdmY0VU1oNjN4dVBqcVc5bnMtVnpvNmtwR3Y1RGxYdW5OUS1OcU82WFlhN014ZTRNUEdKaG1ZU29nSS1zblFnLXh0NDM3azRKdWNidk8zempEZFVheUlSYw?oc=5",
-  "names": [],
-  "one_line": "Six Indian sailors were rescued, three injured, and two are missing following a vessel incident off the Oman coast.",
-  "recent": [
-   {
-    "published": "2026-12-14T12:09:00+00:00",
-    "source": "IANS LIVE",
-    "trade": false
-   },
-   {
-    "published": "2026-12-14T16:54:54+00:00",
-    "source": "INDIA New England News",
-    "trade": false
-   },
-   {
-    "published": "2026-12-14T15:04:29+00:00",
-    "source": "safety4sea",
-    "trade": false
-   }
-  ],
-  "score": 62,
-  "sources": [
-   "IANS LIVE",
-   "INDIA New England News",
-   "safety4sea"
-  ],
-  "title": "Six Indian sailors rescued, three injured, two missing in vessel incident off Oman coast",
-  "topic": "Vessel incident off Oman coast",
   "us": false
  },
  "vestas-wind-turbine-defect-ruling": {
@@ -45789,12 +45699,12 @@
   "yt": [
    {
     "channel": "Embrace Today",
-    "hours": 99,
+    "hours": 100,
     "id": "5QwCRAbR-Oc",
     "published": "2026-12-17T13:00:22+00:00",
     "ratio": 1.8,
     "title": "Cruise Casual Goes to Far! Cruise News",
-    "views": 61287
+    "views": 61608
    }
   ]
  },
@@ -45842,12 +45752,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 26,
+    "hours": 27,
     "id": "47a6wDfNC_M",
     "published": "2026-12-20T14:00:06+00:00",
     "ratio": 1.4,
     "title": "Most Incredible Cruise Ship Videos Ever Captured in 2026, Ep 14",
-    "views": 68443
+    "views": 68694
    }
   ]
  },
@@ -45907,12 +45817,12 @@
   "yt": [
    {
     "channel": "Final Berth",
-    "hours": 210,
+    "hours": 211,
     "id": "2limGUPBX7A",
     "published": "2026-12-12T21:45:21+00:00",
-    "ratio": 2.5,
+    "ratio": 2.6,
     "title": "Where Are All 12 Hamilton-Class Cutters Now?",
-    "views": 47579
+    "views": 47683
    }
   ]
  },
@@ -45956,12 +45866,12 @@
    },
    {
     "channel": "Unreal Zone",
-    "hours": 122,
+    "hours": 123,
     "id": "en050LEYOZw",
     "published": "2026-12-16T14:00:03+00:00",
     "ratio": 1.5,
     "title": "Idiots in Boats Caught on Camera | Ep. 33 (Best of 2026)",
-    "views": 71262
+    "views": 71637
    },
    {
     "channel": "Unreal Zone",
@@ -46005,21 +45915,21 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 194,
+    "hours": 195,
     "id": "X9JkkYPwxrc",
     "published": "2026-12-13T13:59:33+00:00",
     "ratio": 4.0,
     "title": "Idiots in Boats Caught on Camera | Ep. 31 (Best of 2026)",
-    "views": 195836
+    "views": 196225
    },
    {
     "channel": "Unreal Zone",
-    "hours": 74,
+    "hours": 75,
     "id": "iccmuTyekGc",
     "published": "2026-12-18T14:00:14+00:00",
     "ratio": 2.1,
     "title": "Idiots in Boats Caught on Camera | Ep. 34 (Best of 2026)",
-    "views": 100383
+    "views": 100543
    },
    {
     "channel": "Unreal Zone",
@@ -46057,12 +45967,12 @@
   "yt": [
    {
     "channel": "Shaft Alley",
-    "hours": 42,
+    "hours": 43,
     "id": "reGApIzZ6fg",
     "published": "2026-12-19T22:00:10+00:00",
-    "ratio": 2.0,
+    "ratio": 2.1,
     "title": "John Wayne's Yacht Was a World War II Minesweeper — Is She Still Sailing?",
-    "views": 83611
+    "views": 85396
    }
   ]
  },
@@ -46088,7 +45998,7 @@
   "yt": [
    {
     "channel": "Maritime Ledger",
-    "hours": 108,
+    "hours": 109,
     "id": "Xpl3qJgNr1s",
     "published": "2026-12-17T04:00:34+00:00",
     "ratio": 11.2,
@@ -46119,12 +46029,12 @@
   "yt": [
    {
     "channel": "Cruise News Today",
-    "hours": 99,
+    "hours": 101,
     "id": "62UmQnIcGLE",
     "published": "2026-12-17T12:29:20+00:00",
     "ratio": 1.7,
     "title": "Royal Caribbean Cracks Down on Cruise Passengers",
-    "views": 74438
+    "views": 74603
    }
   ]
  },

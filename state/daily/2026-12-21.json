@@ -1,5 +1,5 @@
 {
- "ai_calls": 307,
+ "ai_calls": 317,
  "alerts": [],
  "blocked": [
   {
@@ -381,6 +381,16 @@
    "conf": 95,
    "reason": "Russian cargo fleet movements directly linked to fleeing a Ukrainian military attack on the MV Angara and Russian naval frigate RFS Merkury.",
    "title": "Russian Med Cargo Fleet Now Cruising the Indian Ocean"
+  },
+  {
+   "conf": 90,
+   "reason": "Rerouting train passengers to Crimea via ferry due to war-related bridge vulnerabilities and conflict logistics.",
+   "title": "Russia Plans to Send Long-Distance Train Passengers to Crimea by Ferry: 15 outlets compared"
+  },
+  {
+   "conf": 100,
+   "reason": "Directly connected to Ukrainian strikes on the Crimea Bridge during the ongoing war.",
+   "title": "Russia Routes Long-Distance Crimea Passengers By Ferry After Ukrainian Bridge Strike: how 22 outlets framed it"
   }
  ],
  "items": [
@@ -1782,6 +1792,13 @@
    "score": 25,
    "story": "canada-port-strike-propane",
    "title": "Port strike ends after nearly three months of disrupted Canadian propane exports to Asia",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "california-shipwreck-oil-spill-storm",
+   "title": "Storms stir up oil from 1953 shipwreck in northern California, coating seabirds",
    "us": true
   }
  ],
