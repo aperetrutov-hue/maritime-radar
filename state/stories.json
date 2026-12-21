@@ -3130,30 +3130,44 @@
   "breaking": false,
   "first_seen": "2026-12-21T15:48:31+00:00",
   "headlines": [
-   "History made as first Irish whiskey made in Belfast since the 1930s is bottled in the city’s Titanic Quarter"
+   "History made as first Irish whiskey made in Belfast since the 1930s is bottled in the city’s Titanic Quarter",
+   "Belfast whiskey is back: Titanic Distillers unveils the city’s first single malt since 1936",
+   "Belfast whiskey is back after almost 90 years"
   ],
   "hot": null,
-  "last_seen": "2026-12-21T15:48:31+00:00",
+  "last_seen": "2026-12-21T16:18:20+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPM3JWWERKdFI5M3U1RWZoOVVXRnNQaUtsNnl2Nmhua05HcmpCaWJ0Zk04eEctYUprTTI5ZDVZeGFEaWZoOEFFd2hVaVAtY2ZLdjlkb1BNLVpJZ1lmWFZTWG1XT1lvUVBXc0FJSWt2allvQmpUTzlyNzRQLWJWVkhrQThZaG52T1RWQUFGakYyU2M0Z2NQUjZsWlZQbEUtajVsWHhXT3hGaElncDNmOUhoYkNLMzFHVkxhSVNrZzZNNHNhNGdRd0FyTnBVNmlrUUt5dmZPYXc2SWg4djhxZF9zZDJKNDdLdHpzNktKZzczcVptRUpPS3M0ak9yUC1rNVFZUFFKTWNB?oc=5",
-   "published": "2026-12-21T15:41:10+00:00",
-   "title": "History made as first Irish whiskey made in Belfast since the 1930s is bottled in the city’s Titanic Quarter"
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYXZGUndpXzY3WUJTZTZkOWZ5M3NsYXVDV3RMQWdHNUFqZFlCNUJUY1hSMWVMdnJtaTk5c2JYV3JmWmdPeGV6ZllaOUE0QWxoNkJyUHJDSjkxN1VJV0lwVzczUVJIanNzV0tQaE43X1ZsRHVxYWdiZUVwSmJqZU9ZcFk2c3c2MG5RQzItLW9Sa2c1T0N4ZU53WjZWTFg?oc=5",
+   "published": "2026-12-21T15:51:50+00:00",
+   "title": "Belfast whiskey is back: Titanic Distillers unveils the city’s first single malt since 1936"
   },
-  "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPM3JWWERKdFI5M3U1RWZoOVVXRnNQaUtsNnl2Nmhua05HcmpCaWJ0Zk04eEctYUprTTI5ZDVZeGFEaWZoOEFFd2hVaVAtY2ZLdjlkb1BNLVpJZ1lmWFZTWG1XT1lvUVBXc0FJSWt2allvQmpUTzlyNzRQLWJWVkhrQThZaG52T1RWQUFGakYyU2M0Z2NQUjZsWlZQbEUtajVsWHhXT3hGaElncDNmOUhoYkNLMzFHVkxhSVNrZzZNNHNhNGdRd0FyTnBVNmlrUUt5dmZPYXc2SWg4djhxZF9zZDJKNDdLdHpzNktKZzczcVptRUpPS3M0ak9yUC1rNVFZUFFKTWNB?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYXZGUndpXzY3WUJTZTZkOWZ5M3NsYXVDV3RMQWdHNUFqZFlCNUJUY1hSMWVMdnJtaTk5c2JYV3JmWmdPeGV6ZllaOUE0QWxoNkJyUHJDSjkxN1VJV0lwVzczUVJIanNzV0tQaE43X1ZsRHVxYWdiZUVwSmJqZU9ZcFk2c3c2MG5RQzItLW9Sa2c1T0N4ZU53WjZWTFg?oc=5",
   "names": [],
-  "one_line": "History is made as the first Irish whiskey produced in Belfast since the 1930s is bottled in the Titanic Quarter.",
+  "one_line": "Titanic Distillers has unveiled Belfast's first single malt whiskey since 1936.",
   "recent": [
    {
     "published": "2026-12-21T15:41:10+00:00",
     "source": "The Irish News",
     "trade": false
+   },
+   {
+    "published": "2026-12-21T15:51:50+00:00",
+    "source": "LoveBelfast",
+    "trade": false
+   },
+   {
+    "published": "2026-12-21T15:48:00+00:00",
+    "source": "Farming Life",
+    "trade": false
    }
   ],
-  "score": 15,
+  "score": 20,
   "sources": [
-   "The Irish News"
+   "The Irish News",
+   "LoveBelfast",
+   "Farming Life"
   ],
-  "title": "History made as first Irish whiskey made in Belfast since the 1930s is bottled in the city’s Titanic Quarter",
+  "title": "Belfast whiskey is back: Titanic Distillers unveils the city’s first single malt since 1936",
   "topic": "First Belfast whiskey bottled",
   "us": false
  },
@@ -19800,6 +19814,41 @@
   "topic": "Indian Navy commissions INS Amini",
   "us": false
  },
+ "indian-ocean-tanker-fire-rescue": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-21T16:18:20+00:00",
+  "brk_score": 75,
+  "first_seen": "2026-12-21T16:18:20+00:00",
+  "headlines": [
+   "All 23 Crew Rescued From Burning Tanker in Indian Ocean"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-21T16:18:20+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTEhoVENsOGpWRnRZSG4zWDhmSERHZW91ekNWLXZLMHA4ZDVXYUExSThQQ2U5Y2ZvUGhnRGE3ZXRFano0T1U3OGJPU3RaQkxuMzUwNXMxU3plZkUyQ0U0ZUJhRXJDMjFYQ1paUDEzWF9RS1ExVUtRbUNOdmQtZi1naEgtRQ?oc=5",
+   "published": "2026-12-21T16:09:41+00:00",
+   "title": "All 23 Crew Rescued From Burning Tanker in Indian Ocean"
+  },
+  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTEhoVENsOGpWRnRZSG4zWDhmSERHZW91ekNWLXZLMHA4ZDVXYUExSThQQ2U5Y2ZvUGhnRGE3ZXRFano0T1U3OGJPU3RaQkxuMzUwNXMxU3plZkUyQ0U0ZUJhRXJDMjFYQ1paUDEzWF9RS1ExVUtRbUNOdmQtZi1naEgtRQ?oc=5",
+  "names": [],
+  "one_line": "All 23 crew members have been successfully rescued from a burning oil tanker in the Indian Ocean.",
+  "recent": [
+   {
+    "published": "2026-12-21T16:09:41+00:00",
+    "source": "gCaptain",
+    "trade": false
+   }
+  ],
+  "score": 75,
+  "sources": [
+   "gCaptain"
+  ],
+  "title": "All 23 Crew Rescued From Burning Tanker in Indian Ocean",
+  "topic": "Tanker fire Indian Ocean rescue",
+  "us": false
+ },
  "indiana-jones-comic-dracula": {
   "alerted": null,
   "big_sent": false,
@@ -24552,6 +24601,39 @@
   "topic": "North Carolina beach nourishment project",
   "us": true
  },
+ "maoc-n-atlantic-cocaine-seizure": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-21T16:18:20+00:00",
+  "headlines": [
+   "MAOC-N Supports French Authorities in Seizure of Over 7 Tonnes of Cocaine in the Atlantic Ocean"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-21T16:18:20+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdEZuN0F0OWgxMnhzTW1heGdSeWhCeDNoalE4MDdjb25CZ0dBb0ZubTROUTAtZFpkdUdNa0NTSC02NllFZTVuSF8xN2lwVWtrZVc4OVhfRW5vdU9adm5VNVlGbDVnN3Y0N2tpZEUyT3JnMEJlQnR1M003bmVxc2Q5a2NmamNaX0c3d1pLc2RaREtlc1dNREphUG1UMGYxMXV4dzExb1E5WnFWSElNai1JZTdaVU1XX3c5VV8xc3Q2d2tjSHBDdTZXSGxB?oc=5",
+   "published": "2026-12-21T16:11:46+00:00",
+   "title": "MAOC-N Supports French Authorities in Seizure of Over 7 Tonnes of Cocaine in the Atlantic Ocean"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdEZuN0F0OWgxMnhzTW1heGdSeWhCeDNoalE4MDdjb25CZ0dBb0ZubTROUTAtZFpkdUdNa0NTSC02NllFZTVuSF8xN2lwVWtrZVc4OVhfRW5vdU9adm5VNVlGbDVnN3Y0N2tpZEUyT3JnMEJlQnR1M003bmVxc2Q5a2NmamNaX0c3d1pLc2RaREtlc1dNREphUG1UMGYxMXV4dzExb1E5WnFWSElNai1JZTdaVU1XX3c5VV8xc3Q2d2tjSHBDdTZXSGxB?oc=5",
+  "names": [],
+  "one_line": "French authorities supported by MAOC-N seized over 7 tonnes of cocaine in the Atlantic Ocean.",
+  "recent": [
+   {
+    "published": "2026-12-21T16:11:46+00:00",
+    "source": "World Border Security Congress",
+    "trade": false
+   }
+  ],
+  "score": 45,
+  "sources": [
+   "World Border Security Congress"
+  ],
+  "title": "MAOC-N Supports French Authorities in Seizure of Over 7 Tonnes of Cocaine in the Atlantic Ocean",
+  "topic": "Atlantic cocaine seizure operation",
+  "us": false
+ },
  "margaritaville-at-sea-beachcomber-makeover": {
   "alerted": null,
   "big_sent": false,
@@ -24965,6 +25047,39 @@
   "title": "Martins Ferry vs HCHS - Boys Varsity Basketball 02/05/2027 | Live & On Demand",
   "topic": "High school basketball broadcast",
   "us": true
+ },
+ "mask-architects-siren-g70": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-21T16:18:20+00:00",
+  "headlines": [
+   "Mask Architects unveils Siren G70 with 'colour-shifting' hull and stern waterfall"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-21T16:18:20+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOb1VmZG1iZFg0dEg0M0pQbjNrV0tSYUZ5STZ0SXZKUldJblNwNnhOVVZHWnd3Nmk2QkdNMlhaVU1FQ2JuY25LOVhWZW5lT3hhRlRGY043VUZxckh1UmNXX05KdTRPSlVyc203SGlabV8yRlhmUGpLS3FZblhDcWdtczdDd2pMN2tCd3NSUDVzQWQ3NW1TQlVqN2FGeHo4OFRnNjlz?oc=5",
+   "published": "2026-12-21T15:51:19+00:00",
+   "title": "Mask Architects unveils Siren G70 with 'colour-shifting' hull and stern waterfall"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOb1VmZG1iZFg0dEg0M0pQbjNrV0tSYUZ5STZ0SXZKUldJblNwNnhOVVZHWnd3Nmk2QkdNMlhaVU1FQ2JuY25LOVhWZW5lT3hhRlRGY043VUZxckh1UmNXX05KdTRPSlVyc203SGlabV8yRlhmUGpLS3FZblhDcWdtczdDd2pMN2tCd3NSUDVzQWQ3NW1TQlVqN2FGeHo4OFRnNjlz?oc=5",
+  "names": [],
+  "one_line": "Mask Architects has unveiled the Siren G70 superyacht concept featuring a color-shifting hull and stern waterfall.",
+  "recent": [
+   {
+    "published": "2026-12-21T15:51:19+00:00",
+    "source": "BOAT International",
+    "trade": false
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "BOAT International"
+  ],
+  "title": "Mask Architects unveils Siren G70 with 'colour-shifting' hull and stern waterfall",
+  "topic": "Mask Architects Siren G70 superyacht",
+  "us": false
  },
  "massachusetts-car-collision-death": {
   "alerted": null,
@@ -26802,6 +26917,39 @@
   "title": "MSC Opens Sales for First-Ever Singapore Homeport Season",
   "topic": "MSC Cruises Caribbean winter schedule",
   "us": true
+ },
+ "msc-frontier-class-newbuilds": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-21T16:18:20+00:00",
+  "headlines": [
+   "MSC Reveals Next Generation Frontier Class Newbuilds"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-21T16:18:20+00:00",
+  "latest": {
+   "link": "https://cruiseindustrynews.com/cruise-news/2026/12/msc-reveals-next-generation-frontier-class-newbuilds/",
+   "published": "2026-12-21T16:01:27+00:00",
+   "title": "MSC Reveals Next Generation Frontier Class Newbuilds"
+  },
+  "link": "https://cruiseindustrynews.com/cruise-news/2026/12/msc-reveals-next-generation-frontier-class-newbuilds/",
+  "names": [],
+  "one_line": "MSC Cruises has announced a landmark agreement with Meyer Werft for four new Frontier-class cruise ships.",
+  "recent": [
+   {
+    "published": "2026-12-21T16:01:27+00:00",
+    "source": "Cruise Industry News",
+    "trade": true
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "Cruise Industry News"
+  ],
+  "title": "MSC Reveals Next Generation Frontier Class Newbuilds",
+  "topic": "MSC Cruises new Frontier class ships",
+  "us": false
  },
  "msc-lirica-port-said-alexandria": {
   "alerted": null,
@@ -31664,7 +31812,7 @@
     "published": "2026-12-15T23:29:31+00:00",
     "ratio": 2.2,
     "title": "⚓ Captain Retires: Largest Great Lakes Ship in Duluth Snow",
-    "views": 137260
+    "views": 137304
    }
   ]
  },
@@ -34685,6 +34833,39 @@
   "topic": "Passenger reports influencer feeding seagulls",
   "us": true
  },
+ "royal-caribbean-stowaway-owl": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-21T16:18:20+00:00",
+  "headlines": [
+   "Royal Caribbean's adorable stowaway owl is getting a ride home after weeks at sea"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-21T16:18:20+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBSbms1MTdRY2oxbG1Zbk96WHdhcmdycVlKZmcxMTdkRXhmQjZKQ3BMMi1DSV9GT2JVbk9JamRfazhvVWotd04xWVVGMVJ6YVA3eU9BcnFjWEwwMFBVSklnd0syQ0pET3dodDVFanNKeVFpUVZCWjNiTFQxMGxlVzA?oc=5",
+   "published": "2026-12-21T15:24:45+00:00",
+   "title": "Royal Caribbean's adorable stowaway owl is getting a ride home after weeks at sea"
+  },
+  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBSbms1MTdRY2oxbG1Zbk96WHdhcmdycVlKZmcxMTdkRXhmQjZKQ3BMMi1DSV9GT2JVbk9JamRfazhvVWotd04xWVVGMVJ6YVA3eU9BcnFjWEwwMFBVSklnd0syQ0pET3dodDVFanNKeVFpUVZCWjNiTFQxMGxlVzA?oc=5",
+  "names": [],
+  "one_line": "A stowaway owl found on a Royal Caribbean cruise ship is being transported home after weeks at sea.",
+  "recent": [
+   {
+    "published": "2026-12-21T15:24:45+00:00",
+    "source": "Royal Caribbean Blog",
+    "trade": false
+   }
+  ],
+  "score": 40,
+  "sources": [
+   "Royal Caribbean Blog"
+  ],
+  "title": "Royal Caribbean's adorable stowaway owl is getting a ride home after weeks at sea",
+  "topic": "Royal Caribbean stowaway owl rescue",
+  "us": true
+ },
  "royal-princess-world-cruise": {
   "alerted": null,
   "big_sent": false,
@@ -35964,7 +36145,7 @@
     "published": "2026-12-18T16:54:45+00:00",
     "ratio": 2.2,
     "title": "THEY GOT INSIDE BRITANNIC WRECK (complete series)",
-    "views": 74435
+    "views": 74529
    }
   ]
  },
@@ -42862,7 +43043,7 @@
     "published": "2026-12-14T22:45:28+00:00",
     "ratio": 2.5,
     "title": "How Did USS Batfish End Up This Far Inland?",
-    "views": 47371
+    "views": 47393
    }
   ]
  },
@@ -45564,7 +45745,7 @@
     "published": "2026-12-17T13:00:22+00:00",
     "ratio": 1.8,
     "title": "Cruise Casual Goes to Far! Cruise News",
-    "views": 61211
+    "views": 61287
    }
   ]
  },
@@ -45610,7 +45791,7 @@
     "published": "2026-12-20T14:00:06+00:00",
     "ratio": 1.4,
     "title": "Most Incredible Cruise Ship Videos Ever Captured in 2026, Ep 14",
-    "views": 68415
+    "views": 68443
    }
   ]
  },
@@ -45675,7 +45856,7 @@
     "published": "2026-12-12T21:45:21+00:00",
     "ratio": 2.5,
     "title": "Where Are All 12 Hamilton-Class Cutters Now?",
-    "views": 47556
+    "views": 47579
    }
   ]
  },
@@ -45724,7 +45905,7 @@
     "published": "2026-12-16T14:00:03+00:00",
     "ratio": 1.5,
     "title": "Idiots in Boats Caught on Camera | Ep. 33 (Best of 2026)",
-    "views": 71229
+    "views": 71262
    },
    {
     "channel": "Unreal Zone",
@@ -45773,16 +45954,16 @@
     "published": "2026-12-13T13:59:33+00:00",
     "ratio": 4.0,
     "title": "Idiots in Boats Caught on Camera | Ep. 31 (Best of 2026)",
-    "views": 195702
+    "views": 195836
    },
    {
     "channel": "Unreal Zone",
     "hours": 74,
     "id": "iccmuTyekGc",
     "published": "2026-12-18T14:00:14+00:00",
-    "ratio": 2.0,
+    "ratio": 2.1,
     "title": "Idiots in Boats Caught on Camera | Ep. 34 (Best of 2026)",
-    "views": 100352
+    "views": 100383
    },
    {
     "channel": "Unreal Zone",
@@ -45825,7 +46006,7 @@
     "published": "2026-12-19T22:00:10+00:00",
     "ratio": 2.0,
     "title": "John Wayne's Yacht Was a World War II Minesweeper — Is She Still Sailing?",
-    "views": 83312
+    "views": 83611
    }
   ]
  },
@@ -45887,7 +46068,7 @@
     "published": "2026-12-17T12:29:20+00:00",
     "ratio": 1.7,
     "title": "Royal Caribbean Cracks Down on Cruise Passengers",
-    "views": 74408
+    "views": 74438
    }
   ]
  },

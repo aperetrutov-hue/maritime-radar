@@ -1,14 +1,14 @@
-# News board — Mon 21 Dec 18:06 Vilnius
+# News board — Mon 21 Dec 18:18 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## MILITARY
 - **68** 🇺🇸 📹 **Mystery Chinese fighter jet spotted over China** — Unverified video footage captured a mysterious new single-engine fighter jet test-flying in southwestern China.
   - Angle: Mystery Single-Engine Fighter Jet Spotted Flying in China Sparks F-35 Rival Speculation · Show: unverified aerial jet video · Next: Official military aviation analysis
-  - 7 outlets · first report 30 h ago · [news](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNR2dHanhsaVJJdzJkOXp2TjcyU1FTVTFHSnpOaEhITzQ1dDY3cmVvTlI0ZnM3QXhzNVNwWnRseVhNVXU5UGw5Y3FqZXB3azEzX1BFTUJyZm5WMlpjWldXdjgzVV9uM2NZRVRlbU1rVER5VVJndWFDekVQcG5nd0d6NlJRdENlRU9H?oc=5)
+  - 7 outlets · first report 31 h ago · [news](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNR2dHanhsaVJJdzJkOXp2TjcyU1FTVTFHSnpOaEhITzQ1dDY3cmVvTlI0ZnM3QXhzNVNwWnRseVhNVXU5UGw5Y3FqZXB3azEzX1BFTUJyZm5WMlpjWldXdjgzVV9uM2NZRVRlbU1rVER5VVJndWFDekVQcG5nd0d6NlJRdENlRU9H?oc=5)
 - **66** 🎥 **Mystery Chinese fighter jet** — Unverified video shows a mystery single-engine fighter jet spotted flying over southwestern China.
   - Angle: New Mystery Single-Engine Fighter Jet Spotted Flying in China · Show: unverified jet video · Next: military analyst identification
-  - 7 outlets · first report 30 h ago · [news](https://news.google.com/rss/articles/CBMinwFBVV95cUxPVXB5ZWkySV9IbGlacW5oTmx1alJaeDJBSlY0OGR3SHRYSG5QQ2NIa3dsS3VGYjZJaktYcWRreF9sV01wek5uQ1QxWFplTG9fd3Z6azdrSlJ3bGt1U2Nnb3lHNEcwdm05VDAzMzFyQkVGSUFVQVRCU0xNMW4wZkp5YmFXSVFqVkZhSkRTUmg5VDVqX0VFY0tYSmZrbHU4NDg?oc=5)
+  - 7 outlets · first report 31 h ago · [news](https://news.google.com/rss/articles/CBMinwFBVV95cUxPVXB5ZWkySV9IbGlacW5oTmx1alJaeDJBSlY0OGR3SHRYSG5QQ2NIa3dsS3VGYjZJaktYcWRreF9sV01wek5uQ1QxWFplTG9fd3Z6azdrSlJ3bGt1U2Nnb3lHNEcwdm05VDAzMzFyQkVGSUFVQVRCU0xNMW4wZkp5YmFXSVFqVkZhSkRTUmg5VDVqX0VFY0tYSmZrbHU4NDg?oc=5)
 - **64** 🎥 **China new single engine stealth fighter** — Footage captured China's new single-engine stealth fighter conducting flight tests with potential vertical landing capabilities.
   - Angle: China unveils new single-engine stealth jump jet in maiden flight test footage · Show: flight test footage
   - 5 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMinwFBVV95cUxPVXB5ZWkySV9IbGlacW5oTmx1alJaeDJBSlY0OGR3SHRYSG5QQ2NIa3dsS3VGYjZJaktYcWRreF9sV01wek5uQ1QxWFplTG9fd3Z6azdrSlJ3bGt1U2Nnb3lHNEcwdm05VDAzMzFyQkVGSUFVQVRCU0xNMW4wZkp5YmFXSVFqVkZhSkRTUmg5VDVqX0VFY0tYSmZrbHU4NDg?oc=5)

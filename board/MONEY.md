@@ -1,19 +1,22 @@
-# News board — Mon 21 Dec 18:06 Vilnius
+# News board — Mon 21 Dec 18:18 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## MONEY
 - **72** 🇺🇸 📹 **Avengers Doomsday Dune Three box office** — Avengers: Doomsday rakes in $975 million globally while domestic box office sets records with $377M for Avengers and $79M for Dune: Part Three.
   - Angle: ‘Avengers: Doomsday’ Rakes In $975 Million Globally Despite Poor Reviews · Show: movie poster and box office graphics
-  - 6 outlets · first report 20 h ago · [news](https://www.nytimes.com/2026/12/19/business/media/avengers-doomsday-dune-part-three-box-office.html)
+  - 6 outlets · first report 21 h ago · [news](https://www.nytimes.com/2026/12/19/business/media/avengers-doomsday-dune-part-three-box-office.html)
 - **72** 🇺🇸 📹 **The Plaza NYC closing renovations** — New York City's famous Plaza Hotel is set to close for four years for extensive renovations.
   - Angle: NYC landmark The Plaza Hotel to close for 4 years for renovations · Show: Plaza hotel exterior
   - 0 outlets · first report 41 h ago · YT best: CBS News 566K in 26.9h · [news](https://youtu.be/Au6Az76MDUI)
 - **72** 🇺🇸 📹 **The Plaza NYC close four years renovations** — The iconic Plaza hotel in New York City is closing for four years for extensive renovations.
   - Angle: The Plaza, New York City hotel from 'Home Alone 2,' to close for 4 years for renovations · Show: Plaza hotel exterior video
   - 0 outlets · first report 41 h ago · YT best: CBS News 682K in 34.4h · [news](https://youtu.be/Au6Az76MDUI)
-- **72** 🇺🇸 📹 **The Plaza NYC closing** — The Plaza hotel in New York City is set to close for four years for renovations.
-  - Angle: The Plaza, New York City hotel to close for 4 years for renovations · Show: Plaza hotel exterior · Next: Renovations begin
+- **72** 🇺🇸 📹 **The Plaza Hotel NYC closure for renovations** — New York City's historic Plaza Hotel, famous for its appearance in Home Alone 2, announced plans to close for 4 years for major renovations.
+  - Angle: The Plaza, New York City hotel featured in Home Alone 2, to close for 4 years for renovations · Show: The Plaza Hotel exterior · Next: hotel closure date
+  - 0 outlets · first report 41 h ago · YT best: CBS News 712K in 40.8h · [news](https://youtu.be/Au6Az76MDUI)
+- **72** 🇺🇸 📹 **The Plaza Hotel closing for renovations** — The historic Plaza Hotel in New York City announces a four-year closure for extensive renovations.
+  - Angle: New York City's iconic Plaza Hotel to close for 4 years for massive renovations · Show: Plaza Hotel exterior · Next: Renovations begin
   - 0 outlets · first report 41 h ago · YT best: CBS News 574K in 27.3h · [news](https://youtu.be/Au6Az76MDUI)
 - **72** 🇺🇸 📹 **The Plaza NYC closing for renovations** — The historic Plaza hotel in New York City is closing for 4 years for major renovations.
   - Angle: The Plaza, New York City hotel that appeared in Home Alone 2, to close for 4 years for renovations · Show: The Plaza exterior
@@ -53,10 +56,10 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 4 outlets · first report 35 h ago · [news](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVlVQbktQUUtSVTNBOU5Nd2dBejVUTi1GbGJkVXFjak5GX05yS2hoZVIyVGNob0VKNE8zazF3Z0RNU0d4UE5scUhnZ0tmSGhSR1NhTFlTUW4yMlVsZ0Rjem9VWW9iZ1RwNDRlS2xydUtMNk4zQy1wRF9YT241bmFfLUZ0UkYtUWNzYTk2Z29icXRvQWZaUGRXcTh1Qm5ldHkyQl9uS3BpSXlPR2cwdm53dmcwMmgzci01ejNR?oc=5)
 - **49** 🇺🇸 **Winning lottery ticket 26.25 million San Antonio** — A winning lottery ticket worth $26.25 million was sold at a Northwest Side gas station in San Antonio.
   - Angle: Winning Lotto Texas Ticket Worth $26.25 Million Sold at San Antonio Store · Show: winning lottery store exterior
-  - 17 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMitgFBVV95cUxQRUo0LTZ3SmkzejNZT1lwWFA4ZmowazVJLTY5dTBRMk13UnpXOHFJX0FKZHFlamF4QktKYkN2LUtIQ1VYNUROMHVFRUV4cjMxSWJmZWMzWlRKSnFKVjBKdVpXZU9qVzdqeHdPaTRidHRqZnJMQ3VBOGxicEZjVGRrUUxyMWJzaUNkV0cybUs2WENMdDMxZlpwX1ViQUdiWWZuUVo5TllNempVVGo5dmJDY05DdHNYQQ?oc=5)
+  - 17 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMitgFBVV95cUxQRUo0LTZ3SmkzejNZT1lwWFA4ZmowazVJLTY5dTBRMk13UnpXOHFJX0FKZHFlamF4QktKYkN2LUtIQ1VYNUROMHVFRUV4cjMxSWJmZWMzWlRKSnFKVjBKdVpXZU9qVzdqeHdPaTRidHRqZnJMQ3VBOGxicEZjVGRrUUxyMWJzaUNkV0cybUs2WENMdDMxZlpwX1ViQUdiWWZuUVo5TllNempVVGo5dmJDY05DdHNYQQ?oc=5)
 - **49** 🇺🇸 **Miami lottery jackpot win** — Saturday lottery draws produced a Miami jackpot win alongside 12 winners taking prizes over $10,000.
   - Angle: Major Saturday lottery draws result in Miami jackpot win and 12 major winners · Show: lottery ticket and numbers
-  - 3 outlets · first report 23 h ago · [news](https://news.google.com/rss/articles/CBMib0FVX3lxTE81T29OeFVERHItV3MwUS1Vb094djltd0NQajRHMlZ4RGNZY3RmbHNicTJvM2w3NVdYcGN5NFptRU9kOXZRYXRQM2IzOHJ4SW51aFNXaDBVNjhFWEhMMWdTN3hOb2JTZXAtREZQbHBwZ9IBb0FVX3lxTFBrX0t0YWZmVUlMRlZDTGVESHV0UGNvWmd2emhQalFGeVBlTDJZV2dWbXFVVEV6MHRCTHoxVWQ0YVFSam5jbmp6R0ZHOWIxSXN0VktHMWJ4UHVkWUM4eE5zU3AyMWwzckIyeS12anl3MA?oc=5)
+  - 3 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMib0FVX3lxTE81T29OeFVERHItV3MwUS1Vb094djltd0NQajRHMlZ4RGNZY3RmbHNicTJvM2w3NVdYcGN5NFptRU9kOXZRYXRQM2IzOHJ4SW51aFNXaDBVNjhFWEhMMWdTN3hOb2JTZXAtREZQbHBwZ9IBb0FVX3lxTFBrX0t0YWZmVUlMRlZDTGVESHV0UGNvWmd2emhQalFGeVBlTDJZV2dWbXFVVEV6MHRCTHoxVWQ0YVFSam5jbmp6R0ZHOWIxSXN0VktHMWJ4UHVkWUM4eE5zU3AyMWwzckIyeS12anl3MA?oc=5)
 - **47** **Arkea cyber heist losses rise to 220 million euros** — French prosecutors confirmed that the massive cyberattack on Credit Mutuel Arkea resulted in staggering losses estimated at €220 million.
   - Angle: French Bank Cyber Heist Losses Rise to €220 Million · Show: bank exterior and prosecutors · Next: Prosecutor investigation update
   - 12 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMimgFBVV95cUxNd0hsRkhhbXRsQUNOV2J6aFl5cTdJV0FBYUpUWFZyclljNnM3Y1F2b0xEMnVoeGZSNGZWYVV2MEtWNzdMNk9UWFowbDlHaHg5Y2FRZS1WRHV2Zm5NRkFaQ1U1cnY0UEl1U0hnbDFKRTRPZFhycl9iZjVJTDI3MXZqaEg3N3NES25VRUlfbHJRdXU4TVdQR0dwMm9R?oc=5)
@@ -66,6 +69,9 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **47** **Paintings nearly sold for cheap revealed as 14th-century masterpieces** — Paintings that were nearly sold for a nominal sum were surprisingly traced back and identified as 14th-century masterpieces.
   - Angle: Paintings Nearly Sold for Pendants Revealed as Rare 14th-Century Masterpieces · Show: 14th-century art painting photos · Next: Art authentication auction
   - 3 outlets · first report 14 h ago · [news](https://news.google.com/rss/articles/CBMilwFBVV95cUxNYndiNGVjeTVpcEZNWWNwU2dmWjB0NkFVWHZFalRaaHRXM292RFo3bjNQLU5DdFdyUVNRRk5QWmNZYmlKTFJ4Yzl1clBtQjNJcGZYbnVyQ3ZqZ3dUSTBFT3lFS2l5WXRZT1ZwRW1qaGJKd0t0OExNODFuUERSZE1lUlJlNUNiaG1zenZ5SHFLYTB0RjNzRTBB?oc=5)
+- **47** **Budget airline shuts down permanently** — Asiana Airlines and Norse Atlantic ceased operations alongside a 38-year-old budget airline shutting down permanently and canceling all flights.
+  - Angle: Asiana and Norse Atlantic Cease Flights as 38-Year-Old Budget Airline Shuts Down Forever · Show: grounded airline planes · Next: Customer refund guidelines
+  - 3 outlets · first report 21 h ago · [news](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPaUJkZExWb0E1RTRUckxPdkt5WU5XT0JBWlhMNl9NN0EydWJqUzI0UWNyU2I2MlNucm1JUE1HQmNXam16ZUo0dzdzX1pIY2RaY0x3LWxmS04yZHJIeFVDRG5WT2JTZlZtZWpfVE83S0tGNW50ajVPLS05S3pFWS1yMUp0NHo0Tnlid3FPRzVkQ1Y5dFBXSktWYkpyeGZIRXllaFhIYzFIRXRzUQ?oc=5)
 - **45** 🇺🇸 **Powerball winning numbers jackpot rises to 70M** — The Powerball jackpot climbs to $70 million for the upcoming drawing after no ticket matched all numbers in Saturday's $64 million drawing.
   - Angle: Powerball Jackpot Rises To $70M After No Winner In Saturday Drawing · Show: lottery numbers graphic
   - 25 outlets · first report 38 h ago · [news](https://news.google.com/rss/articles/CBMixwFBVV95cUxNUnlRMUhKVGR2ODhBUHNIbXE3THNsNVBsNDNNNnlnU0JpTG81NnZXSFp6ekRSdEhIc0tnWXh1bDZDNWRHNVlZaEM0RGVKZ1FGOFVuZVAyVlBMeGF1cFgtTDZMSmpYc1MzREFPdDBRWGNyTmxNX3djbkFCMDVXZmVxMG9OMDc2RjQzLVk2RXJySTZPazNfNDlDWlEtaThybFhpanByX1NPNy0xR1NsVkJzQXhkUXJxT1hzRFlYRWlHajZ2SFZycEFB?oc=5)

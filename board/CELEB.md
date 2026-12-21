@@ -1,17 +1,17 @@
-# News board — Mon 21 Dec 18:06 Vilnius
+# News board — Mon 21 Dec 18:18 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## CELEB
-- **100** 🇺🇸 📹 **Frankie Valli death** — Frankie Valli, frontman of The Four Seasons and the inspiration behind the Jersey Boys musical, has died at 92.
-  - Angle: Frankie Valli, Lead Singer of The Four Seasons and Jersey Boys Inspiration, Dead at 92 · Show: archive photos of Frankie Valli · Next: Memorial arrangements
-  - 70 outlets · first report 12 h ago · YT best: Entertainment Tonight 524K in 11.8h · [news](https://news.google.com/rss/articles/CBMifEFVX3lxTE54UUhCbk9KMVAzaXZmUzk5U2RRYkNvQ01EVjlCOVdCZGxZN08zMm1rYTZXQUtpLV94UlFRVC1OX1FQY0RSaWJDU2ZsdS1Nb0JUeW01eldpTjVtQjhwMXJpdm9NRWVaTWVVYS1HOXFPN05QLWtocFNEZzZIMkE?oc=5)
+- **100** 🇺🇸 📹 **Frankie Valli death** — Frankie Valli, the legendary frontman of the Four Seasons, has died at the age of 92.
+  - Angle: Legendary 'Four Seasons' Singer Frankie Valli Dies at 92 · Show: archive photos · Next: Memorial service details
+  - 70 outlets · first report 12 h ago · YT best: Entertainment Tonight 503K in 11.1h · [news](https://news.google.com/rss/articles/CBMieEFVX3lxTE1MWk9mQTRSdHptT0g4Q2J1TlI4d2Y5eDhWRUQyY0o1LXhpZWJVWW5tZ1dFOWUtSTY5azROem1nSnBPbzJPQzJrNTV6REhsalpxWVBlR1QyYlRjZGZXQ0Z3VFg2ZGN5czdqZC1XYW1oa1NaTlZfd296VA?oc=5)
 - **83** 🇺🇸 **Frankie Valli death** — Frankie Valli, the Four Seasons frontman with an enduring falsetto, has died at the age of 92.
   - Angle: Frankie Valli, Legendary Four Seasons Singer and Jersey Boys Inspiration, Dies at 92 · Show: celebrity archive photos · Next: Memorial service announcements
   - 3 outlets · first report 8 h ago · YT best: Entertainment Tonight 424K in 8.6h · [news](https://news.google.com/rss/articles/CBMilgFBVV95cUxNZ2pCLS1hSVZac0k1T3BkNVlDNnZGdFg1UXRSbnlQV2Q2dWtlOXY3eW1zMjhhVk00WEJYWVViV19sc1k1eE9tZWRFTk9QcnBEUHVoWV9ya3J1M0lSYXZwWVRZTDNHeGVibWlWb0VtVHRXV252TW9jcWY0MWpEUjJMWThrN01URUhHb2hucUE2SGJuVUNoZ2c?oc=5)
 - **72** 🇺🇸 📹 **Avengers Doomsday box office record launch** — 'Avengers: Doomsday' scores a record $365 million US box office launch while 'Dune: Part Three' drives total sessions to $443 million.
   - Angle: ‘Avengers: Doomsday’ Scores Record $365M US Box Office Launch · Show: movie poster
-  - 4 outlets · first report 20 h ago · [news](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPWUN3aDM0WktZbEpCVDZnTGc3VHpRVVdVcXNscHRFaC02Nm9CV0ZlbDhwSTlHQkpCNzZUMER1R3k1aDlzWHRGRGxMSmJVeURlWUZnVllMbThLSWYzQ0dfWGlQWERnZXY0cENBdzIzelV0d1pfczN5aGhpejIyeTJnSXZsclpmQkxVU3VmVldPYTBCYnhSTk1XUm9WY05PVjdiRnNqN2J6NzloMVNvR3V5ZzVzS1YxM0RHNDZSS2sxNmN1eGhEdUJianEzbGhaOEo5ZXBEYWRXbkhfX2RKZDlHbjRneGd1TXFCeHc?oc=5)
+  - 4 outlets · first report 21 h ago · [news](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPWUN3aDM0WktZbEpCVDZnTGc3VHpRVVdVcXNscHRFaC02Nm9CV0ZlbDhwSTlHQkpCNzZUMER1R3k1aDlzWHRGRGxMSmJVeURlWUZnVllMbThLSWYzQ0dfWGlQWERnZXY0cENBdzIzelV0d1pfczN5aGhpejIyeTJnSXZsclpmQkxVU3VmVldPYTBCYnhSTk1XUm9WY05PVjdiRnNqN2J6NzloMVNvR3V5ZzVzS1YxM0RHNDZSS2sxNmN1eGhEdUJianEzbGhaOEo5ZXBEYWRXbkhfX2RKZDlHbjRneGd1TXFCeHc?oc=5)
 - **72** 🇺🇸 🎥 **Chainsmokers Drew Taggart hit by drone concert** — The Chainsmokers singer Drew Taggart was struck in the head by an aerial drone during a concert in Gurugram, prompting organizer apologies.
   - Angle: The Chainsmokers' Drew Taggart Hit in the Head by Drone During Concert · Show: concert drone collision · Next: Concert organizer safety response
   - 4 outlets · first report 19 h ago · [news](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRGt6S0YxaS03eHpiTjg2blV2cHQwUVJ5dFpudjhEaFRtbWRxZzBOMFVKN3ZaWi0tWm5wU2hpZHBtQ0RMZVNEUTd3cS1qemVaWmc4bWl4ejEwMy1jS3o0RlVLQkYtN055SG0tczgzZTZHMzI0VHUtZ3d3Z2lYU3JxYV96UUctQS1aNW1Kejg3NDlUSV9Ka0dVRGJBdWQyVGNzQ3VkdGtwYVdIS3Bjb3psSzFCT0d2YTVTUWJOSmk5Tlhld9IBvgFBVV95cUxOVk9EYnNURGpqU3A4NWNvTGNQZTlVTmdfZVVzcWp4WktJWDhnNU1JVUwtbWRtXzJzamhZb2hTSWgzZ3NHX3BPYlFQZ2VGU1M0OHhmOC1jckNjUWN0b0NmNjFGZGtSUldtNDJGZV9oSnpoQklQV01xZV9oSG1VVWJucDViQmNqZlNHSG1MWi1vX3hKajdSdmRWdXNjODVEYmt4S29BN1lqMkVhbVowV3JzRGx1aHJFd21CNFFJOENB?oc=5)
@@ -33,9 +33,9 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **67** 🇺🇸 **Frankie Valli death at 92** — Frankie Valli, the legendary frontman of the Four Seasons, passes away at the age of 92.
   - Angle: Frankie Valli, Legendary Four Seasons Singer, Dies at 92 · Show: photos of Frankie Valli · Next: Memorial service
   - 2 outlets · first report 8 h ago · YT best: ABC7 Chicago 7K in 8.3h · [news](https://news.google.com/rss/articles/CBMieEFVX3lxTE1MWk9mQTRSdHptT0g4Q2J1TlI4d2Y5eDhWRUQyY0o1LXhpZWJVWW5tZ1dFOWUtSTY5azROem1nSnBPbzJPQzJrNTV6REhsalpxWVBlR1QyYlRjZGZXQ0Z3VFg2ZGN5czdqZC1XYW1oa1NaTlZfd296VA?oc=5)
-- **67** 🇺🇸 **Lance Henriksen death at 86** — Renowned actor Lance Henriksen, famous for his iconic roles in 'Aliens' and 'Millennium', passed away at the age of 86.
-  - Angle: Actor Lance Henriksen, star of ‘Millennium’ and ‘Aliens,’ dies at 86 · Show: actor film photos · Next: Memorial tributes
-  - 92 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMipgFBVV95cUxNcGVLcFJoaGtCNEdPbkpnX2JsdE1sRWZtMl9wZktZZ25aektmSWJtdDVzZS1saTlWTGo5eV9CY3A4a3ZfUzV0QU5OTkVtaWNxclRGbnNkTTEzTlFpSTNTcFZVMU1lQTQxd2RraWx2VlF4MXp0bV9MX3B4cHpnMkVqb05jR1pNU0pCY2NPUWZTWllrVEFVRmFVRkY4TVhWaTBRMHdmc0Zn?oc=5)
+- **67** 🇺🇸 **Lance Henriksen dead at 86 Aliens actor** — Actor Lance Henriksen, famed for his roles in 'Aliens' and 'Millennium,' died at the age of 86.
+  - Angle: Actor Lance Henriksen, star of 'Millennium' and 'Aliens,' dies at 86 · Show: actor photos and film clips · Next: Memorial tributes
+  - 112 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMipgFBVV95cUxNcGVLcFJoaGtCNEdPbkpnX2JsdE1sRWZtMl9wZktZZ25aektmSWJtdDVzZS1saTlWTGo5eV9CY3A4a3ZfUzV0QU5OTkVtaWNxclRGbnNkTTEzTlFpSTNTcFZVMU1lQTQxd2RraWx2VlF4MXp0bV9MX3B4cHpnMkVqb05jR1pNU0pCY2NPUWZTWllrVEFVRmFVRkY4TVhWaTBRMHdmc0Zn?oc=5)
 - **66** 🇺🇸 🎥 **Drew Taggart Chainsmokers hit by drone** — The Chainsmokers' lead singer Drew Taggart calls out concert organizers after being struck in the face and head by an aerial drone during a live show.
   - Angle: The Chainsmokers' Drew Taggart Hit in the Head by Aerial Drone During Concert · Show: concert footage of drone hitting artist
   - 3 outlets · first report 19 h ago · [news](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRGt6S0YxaS03eHpiTjg2blV2cHQwUVJ5dFpudjhEaFRtbWRxZzBOMFVKN3ZaWi0tWm5wU2hpZHBtQ0RMZVNEUTd3cS1qemVaWmc4bWl4ejEwMy1jS3o0RlVLQkYtN055SG0tczgzZTZHMzI0VHUtZ3d3Z2lYU3JxYV96UUctQS1aNW1Kejg3NDlUSV9Ka0dVRGJBdWQyVGNzQ3VkdGtwYVdIS3Bjb3psSzFCT0d2YTVTUWJOSmk5Tlhld9IBvgFBVV95cUxOVk9EYnNURGpqU3A4NWNvTGNQZTlVTmdfZVVzcWp4WktJWDhnNU1JVUwtbWRtXzJzamhZb2hTSWgzZ3NHX3BPYlFQZ2VGU1M0OHhmOC1jckNjUWN0b0NmNjFGZGtSUldtNDJGZV9oSnpoQklQV01xZV9oSG1VVWJucDViQmNqZlNHSG1MWi1vX3hKajdSdmRWdXNjODVEYmt4S29BN1lqMkVhbVowV3JzRGx1aHJFd21CNFFJOENB?oc=5)
@@ -81,9 +81,6 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **53** 🇺🇸 **Genevieve Bujold Oscar-nominated star dies at 84** — Geneviève Bujold, the Oscar-nominated star of 'Anne of the Thousand Days,' passed away at the age of 84.
   - Angle: Geneviève Bujold, Oscar-Nominated Star of ‘Anne of the Thousand Days,’ Dies at 84 · Show: archive portrait photos · Next: Memorial service announcements
   - 5 outlets · first report 44 h ago · [news](https://news.google.com/rss/articles/CBMixwFBVV95cUxPYkh3dF9jYWpfX2RQdjRGMDdEN2ZmMFQ4cUx4UWxBVGp1Q2FZSGVSaC03UGVZX3NzbllyN3Q5SXh5dFpiUVg1M0xBQVJPbTNCWm43QUo1dW1tal9CNk5nNHN3dVVSclNJemdEcHhNcHA2YWZzY0pzY3lPS2x0b1VrOG5fRWhQdWMzMC05TlZiNUlabXFhSTlvSXo0aFNUSTQxdUFtX0J5RDFiVzZES2lwbF92Y3BteDU5M1R4OEhMdjlzWGJxYW5F?oc=5)
-- **53** **Mohamed Mounir death** — Renowned Egyptian singer Mohamed Mounir, dubbed 'The King,' has died at the age of 72.
-  - Angle: Renowned Egyptian Singer Mohamed Mounir Known As 'The King' Dies At 72 · Show: archival performance photos · Next: Funeral services
-  - 18 outlets · first report 6 h ago · [news](https://news.google.com/rss/articles/CBMilwFBVV95cUxPTW02M3FobVQyV0xsakRNQVhTdmJEMXM5a012WEprcWYzcUZSOVRDcDN0Q0laQkE4dE55N01yV3dCeDBQM3BrMXFGNnNab0ZXMWNuc0dCU1QxZXlfSUZWQk02V3l2TWFoSEc5MlRndzNITnRjNzVJUFFEamRuU3BualFTd1ROd0dWSE9iMUxEdGdrRjF0aWY0?oc=5)
 - **49** 🇺🇸 **Ray Gunn Brad Bird Rotten Tomatoes** — Brad Bird's 'Ray Gunn' sets a new Rotten Tomatoes audience score record and arrives on Netflix with character posters.
   - Angle: Brad Bird's 'Ray Gunn' Sets New Rotten Tomatoes Audience Score Record · Show: movie character posters
-  - 3 outlets · first report 10 h ago · [news](https://www.forbes.com/sites/timlammers/2026/12/19/ray-gunn-sets-new-rotten-tomatoes-audience-score-record-for-brad-bird/)
+  - 3 outlets · first report 11 h ago · [news](https://www.forbes.com/sites/timlammers/2026/12/19/ray-gunn-sets-new-rotten-tomatoes-audience-score-record-for-brad-bird/)

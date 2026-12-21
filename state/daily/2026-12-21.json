@@ -1,5 +1,5 @@
 {
- "ai_calls": 286,
+ "ai_calls": 330,
  "alerts": [],
  "blocked": [
   {
@@ -366,6 +366,11 @@
    "conf": 100,
    "reason": "Attacks on oil refineries as part of ongoing armed conflict",
    "title": "Refinery Attacks Push Russia’s Oil Output to 23-Year Low"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Violating Oil Tankers Caught in Minefield in the Strait of Hormuz"
   }
  ],
  "items": [
@@ -1620,6 +1625,55 @@
    "score": 0,
    "story": "social-media-gas-station-robbery",
    "title": "Alleged thief boasted on social media after robbing gas station: ‘So easy’",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "mask-architects-siren-g70",
+   "title": "Mask Architects unveils Siren G70 with 'colour-shifting' hull and stern waterfall",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "indian-ocean-tanker-fire-rescue",
+   "title": "All 23 Crew Rescued From Burning Tanker in Indian Ocean",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "belfast-titanic-quarter-whiskey-bottling",
+   "title": "Belfast whiskey is back: Titanic Distillers unveils the city’s first single malt since 1936",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "belfast-titanic-quarter-whiskey-bottling",
+   "title": "Belfast whiskey is back after almost 90 years",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "maoc-n-atlantic-cocaine-seizure",
+   "title": "MAOC-N Supports French Authorities in Seizure of Over 7 Tonnes of Cocaine in the Atlantic Ocean",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "royal-caribbean-stowaway-owl",
+   "title": "Royal Caribbean's adorable stowaway owl is getting a ride home after weeks at sea",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "msc-frontier-class-newbuilds",
+   "title": "MSC Reveals Next Generation Frontier Class Newbuilds",
    "us": false
   }
  ],

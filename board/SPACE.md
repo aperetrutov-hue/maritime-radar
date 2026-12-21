@@ -1,4 +1,4 @@
-# News board — Mon 21 Dec 18:06 Vilnius
+# News board — Mon 21 Dec 18:18 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -8,18 +8,18 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 9 outlets · first report 34 h ago · YT best: Everyday Astronaut 1.2M in 11h · [news](https://news.google.com/rss/articles/CBMixgFBVV95cUxQQUc2bWlmT3A1cldpMWJkdlFDMlBla3MxZ0tyc3dMY1lZUngxVWZ0SkNxclpvS2ZyRUxmM0JMaXFMTjh3Sm9kNU44ejVqYW11VGI4WUhCS25uTkJIZGR0M3VvUnprM0ZPTVYzTUNpdFFzV3JlUDdxV1F0ckMta3VoNm9yUEZJbEh4a2M0ZmFSdmxaWVI2UkVtQzEzclc2eEVkTzBtc0F1dVZaQmpWUEdidTY4R0ZlUVd6NE4yRzZlYk05OGw4dWc?oc=5)
 - **94** 🇺🇸 🎥 **SpaceX Starship Flight 16 launch attempt** — SpaceX prepared for Starship Flight 16 featuring a launch and booster catch attempt before a scrub.
   - Angle: SPACEX LAUNCHES STARSHIP FLIGHT 16 - Launch & Booster Catch Attempt · Show: Starship rocket pad · Next: Launch retry
-  - 0 outlets · first report 17 h ago · YT best: Everyday Astronaut 1.2M in 15.6h · [news](https://youtu.be/HP8cnsgYsn8)
+  - 0 outlets · first report 18 h ago · YT best: Everyday Astronaut 1.2M in 15.6h · [news](https://youtu.be/HP8cnsgYsn8)
 - **94** 🇺🇸 🎥 **SpaceX Starship Flight 16 launch attempt** — SpaceX prepares for historic Starship Flight 16 launch and booster catch attempt.
   - Angle: SPACEX LAUNCHES STARSHIP FLIGHT 16 - Launch & Booster Catch Attempt · Show: Starship launch live · Next: Starship Flight 16 launch
-  - 0 outlets · first report 17 h ago · YT best: NASASpaceflight 876K in 2.7h · [news](https://youtu.be/HP8cnsgYsn8)
-- **94** 🇺🇸 🎥 **SpaceX Starship Flight 16 launch scrubbed** — SpaceX aborted the historic Starship Flight 16 double-catch launch attempt in Texas due to a propellant leak.
-  - Angle: SpaceX Starship Flight 16 Launch Scrubbed Due to Propellant Leak · Show: rocket launch pad video · Next: Starship Flight 16 launch retry
-  - 42 outlets · first report 37 h ago · YT best: Everyday Astronaut 1.2M in 12h · [news](https://news.google.com/rss/articles/CBMixgFBVV95cUxQQUc2bWlmT3A1cldpMWJkdlFDMlBla3MxZ0tyc3dMY1lZUngxVWZ0SkNxclpvS2ZyRUxmM0JMaXFMTjh3Sm9kNU44ejVqYW11VGI4WUhCS25uTkJIZGR0M3VvUnprM0ZPTVYzTUNpdFFzV3JlUDdxV1F0ckMta3VoNm9yUEZJbEh4a2M0ZmFSdmxaWVI2UkVtQzEzclc2eEVkTzBtc0F1dVZaQmpWUEdidTY4R0ZlUVd6NE4yRzZlYk05OGw4dWc?oc=5)
+  - 0 outlets · first report 18 h ago · YT best: NASASpaceflight 876K in 2.7h · [news](https://youtu.be/HP8cnsgYsn8)
+- **94** 🇺🇸 🎥 **SpaceX Starship Flight 16 launch scrubbed** — SpaceX scrubbed the launch attempt for Starship Flight 16, delaying the planned booster catch attempt.
+  - Angle: SpaceX Starship Flight 16 launch scrubbed · Show: Starship launch pad scrub footage · Next: Starship Flight 16 launch retry
+  - 42 outlets · first report 38 h ago · YT best: Spaceflight Now 298K in 19.3h · [news](https://youtu.be/kzja17_1Lmc)
 - **94** 🇺🇸 🎥 **SpaceX Starship Flight 16 scrubbed** — SpaceX scrubbed the Flight 16 launch of its Starship rocket due to a ground-side pad leak.
   - Angle: SpaceX Scrubs Starship Flight 16 Launch Due to Ground Pad Leak · Show: Starship on launchpad · Next: Next launch attempt
   - 0 outlets · first report 19 h ago · YT best: Everyday Astronaut 1.2M in 12h · [news](https://youtu.be/kzja17_1Lmc)
-- **94** 🇺🇸 🎥 **SpaceX Starship Flight 16 scrubbed** — SpaceX scrubbed the Starship Flight 16 launch attempt on December 20, 2026.
-  - Angle: SpaceX Starship Flight 16 launch scrubbed · Show: Starship rocket pad · Next: Launch retry
+- **94** 🇺🇸 🎥 **SpaceX Starship Flight 16 launch scrub** — SpaceX scrubbed the launch attempt for Starship Flight 16, which was scheduled to feature a booster catch attempt.
+  - Angle: SpaceX Starship Flight 16 launch scrubbed with booster catch attempt pending · Show: Starship rocket on launch pad · Next: launch retry
   - 61 outlets · first report 34 h ago · YT best: Associated Press 58K in 16.7h · [news](https://youtu.be/kzja17_1Lmc)
 - **94** 🇺🇸 🎥 **SpaceX Starship Flight 16 scrubbed** — SpaceX scrubbed the launch attempt for Starship Flight 16 featuring a booster catch attempt.
   - Angle: SpaceX Starship Flight 16 launch scrubbed · Show: Starship rocket launchpad · Next: Launch retry
@@ -35,7 +35,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 5 outlets · first report 37 h ago · YT best: NASASpaceflight 133K in 12h · [news](https://news.google.com/rss/articles/CBMi9gFBVV95cUxPSzNEZDJ6ZXFWWWFSZWdnZ09IbG1Xc0YxNl9xemg2cGwyWXVjVk5kMXhrNUpZajdJUTZjbmZNejJ3VkFXS0hEZjF3TWdYWlN2U3MtZ0M5eUkyeE5lWlBKVGhlUHo3bEtyV3BHb3k1MXl1RmQ4VF9GeEtSb3ZMWGFYeU9VdXl2VUw3dm5md2lzbEV1RTdoVjdYTE4zWW9kS3JvaHZUWGlRajloN05NM0J1b1BLdjRzMm1ONXFGalM2RmtpMl9NUkxyM2RDQXJrbzNYVUR3aWtJNnNGZzllRmZzT2ppSGw4R0Q3eFQ5U1piQk9BQlNkOFE?oc=5)
 - **74** 🇺🇸 🎥 **SpaceX Starship Flight 16 double catch** — SpaceX aims for a historic double catch test during the 16th Starship rocket flight test.
   - Angle: SpaceX aims again for double catch on Starship rocket launch · Show: Starship rocket stack · Next: Starship Flight 16 launch attempt
-  - 26 outlets · first report 37 h ago · [news](https://news.google.com/rss/articles/CBMixgFBVV95cUxQQUc2bWlmT3A1cldpMWJkdlFDMlBla3MxZ0tyc3dMY1lZUngxVWZ0SkNxclpvS2ZyRUxmM0JMaXFMTjh3Sm9kNU44ejVqYW11VGI4WUhCS25uTkJIZGR0M3VvUnprM0ZPTVYzTUNpdFFzV3JlUDdxV1F0ckMta3VoNm9yUEZJbEh4a2M0ZmFSdmxaWVI2UkVtQzEzclc2eEVkTzBtc0F1dVZaQmpWUEdidTY4R0ZlUVd6NE4yRzZlYk05OGw4dWc?oc=5)
+  - 26 outlets · first report 38 h ago · [news](https://news.google.com/rss/articles/CBMixgFBVV95cUxQQUc2bWlmT3A1cldpMWJkdlFDMlBla3MxZ0tyc3dMY1lZUngxVWZ0SkNxclpvS2ZyRUxmM0JMaXFMTjh3Sm9kNU44ejVqYW11VGI4WUhCS25uTkJIZGR0M3VvUnprM0ZPTVYzTUNpdFFzV3JlUDdxV1F0ckMta3VoNm9yUEZJbEh4a2M0ZmFSdmxaWVI2UkVtQzEzclc2eEVkTzBtc0F1dVZaQmpWUEdidTY4R0ZlUVd6NE4yRzZlYk05OGw4dWc?oc=5)
 - **74** 🇺🇸 🎥 **SpaceX Starship Kennedy Space Center** — SpaceX moves the massive Super Heavy booster to Kennedy Space Center for the first-ever Florida Starship launch.
   - Angle: SpaceX Fuels Up Starship Super Heavy Booster Ahead of Historic Florida Launch · Show: rocket booster photos · Next: First Starship launch attempt from Florida
   - 3 outlets · first report 37 h ago · YT best: NASASpaceflight 141K in 14.2h · [news](https://news.google.com/rss/articles/CBMi9gFBVV95cUxPSzNEZDJ6ZXFWWWFSZWdnZ09IbG1Xc0YxNl9xemg2cGwyWXVjVk5kMXhrNUpZajdJUTZjbmZNejJ3VkFXS0hEZjF3TWdYWlN2U3MtZ0M5eUkyeE5lWlBKVGhlUHo3bEtyV3BHb3k1MXl1RmQ4VF9GeEtSb3ZMWGFYeU9VdXl2VUw3dm5md2lzbEV1RTdoVjdYTE4zWW9kS3JvaHZUWGlRajloN05NM0J1b1BLdjRzMm1ONXFGalM2RmtpMl9NUkxyM2RDQXJrbzNYVUR3aWtJNnNGZzllRmZzT2ppSGw4R0Q3eFQ5U1piQk9BQlNkOFE?oc=5)
@@ -56,13 +56,16 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 4 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMivAFBVV95cUxQVTRlZUJnbzN5RC04SmRPTW1tbWxPbkxBVGdpRGNleC1qWUNQRjlHSjgxWnBiUjRwNUJqa0xUZU94UFhlSVB2NmlEa2d4TXFVRjlFR0RWa2d5VUNNZWJPeVVOUFI5U2M0NnlPSldsS1lybHNFenRmT3djMjhiZEdDSE1qN0d2bDhCUDZJZ09Kd2hRQUtKb2VjSmpYR0h4TzdDWEdoVWduRzRHSE9aTkdibmpBZlpqcE5PLW8ycA?oc=5)
 - **60** 🇺🇸 📹 **Ursid meteor shower and full moon** — The Ursid meteor shower peak and the brightest full moon of the year offer a major celestial show to welcome winter.
   - Angle: Ursid meteor shower peak and brightest full moon mark the arrival of winter · Show: meteor shower night sky footage
-  - 18 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRWJ2WVNydC1aU2I1RWtoTWxFTlJLR1VRSVl4UXJycGlfUDItZXVpdDdUTE1KV1FWd29aRExOVFZpSXlfdkxudzV4dVd1QTdJZEwtcTF2ODBCWlpjbnhFQ0hnaWZueUxVRmtBXzNGbGdfeWVBRGFjQ0xPdlJfbHV5TzBCSzVmaWlKVFJsd0pFMVBFcGljLWZqclYxekkweU9hUUZGcnlJZ2dkMk5tT3ZmeTFLd2lwblpp?oc=5)
+  - 18 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRWJ2WVNydC1aU2I1RWtoTWxFTlJLR1VRSVl4UXJycGlfUDItZXVpdDdUTE1KV1FWd29aRExOVFZpSXlfdkxudzV4dVd1QTdJZEwtcTF2ODBCWlpjbnhFQ0hnaWZueUxVRmtBXzNGbGdfeWVBRGFjQ0xPdlJfbHV5TzBCSzVmaWlKVFJsd0pFMVBFcGljLWZqclYxekkweU9hUUZGcnlJZ2dkMk5tT3ZmeTFLd2lwblpp?oc=5)
+- **60** 🇺🇸 📹 **Ursid meteor shower and full moon 2026** — The Ursid meteor shower and the brightest full moon of the year converged for a final celestial display of 2026.
+  - Angle: The Ursid meteor shower and cold moon offer one final celestial show of 2026 · Show: meteor shower night sky footage · Next: Meteor shower peak tonight
+  - 24 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMimgFBVV95cUxOS3RaOF9uZnNNWk1jTnBlaWYxTjN0d2o2ZUNrT1l6Mi1CbGcydUx3YWFSYUEzcEVFQWNfVmw4V2g0Z0lkd3NZRXBhS3dSLWhscXlfQ0ptNkxXdWRNQzZ6dDkyQXJWcUlDTnlORjhFUWQ5bElLVHgzUmxjS1VUY0ZVMkFxclhhQjFfTjhtdHFkczd1Q29qQmVlTUZB?oc=5)
 - **56** 🇺🇸 📹 **Ursid meteor shower peak December 2026** — The Ursid meteor shower peaks overnight on December 21-22 during a narrow viewing window.
   - Angle: Ursid Meteor Shower Peaks Dec. 21-22: How and When to Watch · Show: meteor shower night sky · Next: Peak viewing window
   - 8 outlets · first report 30 h ago · [news](https://news.google.com/rss/articles/CBMifkFVX3lxTFBUbEFpbkJVNWtWMkFzQVVGdWFScFFtWl9nbGtjTVAzU3JvQWRndThiS05EUU5IMHRLRGJIajFjVjRLUnVQMGVuZEdBUXM4X0d3YzdrOVc0VTdBM2kwRE5jcVllMVQ0X1FNUUhUSDctajJDckJ3cmlPWFd2MDVVUQ?oc=5)
-- **55** 🇺🇸 **Ursid meteor shower peak** — The Ursid meteor shower and cold moon peak overnight on December 21-22, 2026.
-  - Angle: Ursid meteor shower and cold moon offer final celestial show of 2026 · Show: meteor shower
-  - 24 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMimgFBVV95cUxOS3RaOF9uZnNNWk1jTnBlaWYxTjN0d2o2ZUNrT1l6Mi1CbGcydUx3YWFSYUEzcEVFQWNfVmw4V2g0Z0lkd3NZRXBhS3dSLWhscXlfQ0ptNkxXdWRNQzZ6dDkyQXJWcUlDTnlORjhFUWQ5bElLVHgzUmxjS1VUY0ZVMkFxclhhQjFfTjhtdHFkczd1Q29qQmVlTUZB?oc=5)
+- **55** 🇺🇸 **Ursid meteor shower and winter full moon** — Winter arrives alongside the peak of the Ursid meteor shower and the brightest full moon of the year.
+  - Angle: Ursid meteor shower peak and brightest full moon arrive to kick off winter · Show: meteor shower and full moon stock footage
+  - 22 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMibEFVX3lxTE9zNTVlNC1MQlNZM2J0QjVyNG9BX1pVT09STHNDR2xUOVpVZHRsdG0yRnJVR0ZNU2FrQ3UyY2dfRk81OWg3Y3lMOW0yQTh5SjBOQXhtVXhiYnI2T0hKelZHTkowTklCVTVYVVp4aA?oc=5)
 - **54** 🇺🇸 📹 **Ursid meteor shower 2026** — Stargazers prepared to view the Ursid meteor shower and cold moon closing out celestial events for 2026.
   - Angle: The Ursid meteor shower and cold moon offer one final celestial show of 2026 · Show: Night sky and meteor streak · Next: Peak viewing results
   - 16 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMibEFVX3lxTFByRlZoU2dIcEF2NkV6VHJJaXlRWURBajczT2h3eGpiWUdWNFZQZWN1RFgxZFdVYlR5cFQ5WXlZeUZpU0Z6ZzJ5dHBkeHctWXA1UDc3LXRqclJkX2NtN1RYMHBDb2lMaEI4VnZ1TQ?oc=5)
@@ -71,7 +74,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 9 outlets · first report 47 h ago · [news](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQ2F3VWRWMHc2cGlRamxKeWdOYXpQOWd2eVdjNW5qRkVvMkczWW4waE1ORXh0d2lJek5Bd0xlUXl3eVlIbE9USExpZDc3cTZmWGFvSVZnYWlhc3dFdjlSUXV1TzI1Y1pLNmU0NmhONmt4T3RtVFVSQzlLWk1PNjlDWnZFVjBwSDBSWG04S3d2RVNhOUtMY1BQWjNVQVlRWmdNX2pLZEZuSm9RTWd2NlROemkyczlMRTZTVFFBbzdPSU5TalIwT1pHSA?oc=5)
 - **45** 🇺🇸 **Record US aurora photos** — A record number of U.S. aurora photos are featured in the Northern Lights contest.
   - Angle: Record number of U.S. aurora photos featured in Northern Lights contest · Show: aurora photos
-  - 3 outlets · first report 39 h ago · [news](https://news.google.com/rss/articles/CBMirAFBVV95cUxNdlptZDNWVlNsYTRwT2RnZXFXdWtObVd5ZnE3RjEzVHlnVmRqZHdHQ2Nxd0VjZFJWUVFwaXJnYkRuSktQcWc5VXNxUkhPbENIeDhIMXYzMmEzeGJvQUVTS1lGQ0FHMHo2YXF5b3pVbXpTX3BpVENkakF1NGRGRXpXS3NzRHMxZE41LW5WUURsQklWUm54bnJudFJWdHQyaVpTVEF6Y0Vsc3ZjX0Qw?oc=5)
+  - 3 outlets · first report 40 h ago · [news](https://news.google.com/rss/articles/CBMirAFBVV95cUxNdlptZDNWVlNsYTRwT2RnZXFXdWtObVd5ZnE3RjEzVHlnVmRqZHdHQ2Nxd0VjZFJWUVFwaXJnYkRuSktQcWc5VXNxUkhPbENIeDhIMXYzMmEzeGJvQUVTS1lGQ0FHMHo2YXF5b3pVbXpTX3BpVENkakF1NGRGRXpXS3NzRHMxZE41LW5WUURsQklWUm54bnJudFJWdHQyaVpTVEF6Y0Vsc3ZjX0Qw?oc=5)
 - **41** 🇺🇸 **Ursid meteor shower peak** — The Ursid meteor shower is set to peak overnight on December 21-22, offering skywatchers a final major celestial show of the year.
   - Angle: How to watch the Ursid meteor shower peak overnight · Show: meteor footage · Next: Meteor shower peak
   - 3 outlets · first report 47 h ago · [news](https://news.google.com/rss/articles/CBMiygFBVV95cUxPaG1ic01HZE9rc3pjQ3p1WnZTTVV3eGk0UmpHUGNkV3RmNk5BbVFFNllmdjdjaUVYS2F5QUtvOHQ0QkhLajZ4WURobG5VUVgtY1YxcnBET21Oa0Qwd1ZaUXozSXk2TkozdFlmLTBpNWx4WkZ0M3FyVUIwN0pHVFF3aWdobzVLN3FyeDhRMmpMS0NBYm15OVJKVFIwa1MzOHBabGRfcHJMT1Q0SkR5a3lzNmpKNXJQTzAzYXZPNHJJMVFFRkZHdDZZckN3?oc=5)
