@@ -1,5 +1,5 @@
 {
- "ai_calls": 142,
+ "ai_calls": 143,
  "alerts": [],
  "blocked": [
   {
@@ -281,6 +281,11 @@
    "conf": 90,
    "reason": "Corporate withdrawal from Russia following the Ukraine invasion and international sanctions",
    "title": "AkzoNobel completes exit from Russia after four-year withdrawal"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "A beach full of cigarettes: Viral Oman video sparks concern on Hormuz shipwreck"
   }
  ],
  "items": [
@@ -1031,6 +1036,20 @@
    "score": 45,
    "story": "smyril-line-freight-ship-fire",
    "title": "Smyril Line's new Ro-Ro ship suffers engine room fire",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "camden-abandoned-building-fire",
+   "title": "Fire breaks out at vacant building in Camden, New Jersey",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "swan-alloy-44-la-spezia",
+   "title": "Swan Alloy 44 arrives in La Spezia for outfitting",
    "us": false
   }
  ],
