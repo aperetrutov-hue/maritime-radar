@@ -1,5 +1,5 @@
 {
- "ai_calls": 92,
+ "ai_calls": 104,
  "alerts": [],
  "blocked": [
   {
@@ -181,6 +181,41 @@
    "conf": 80,
    "reason": "Russian seaborne crude oil exports and tankers tied to wartime sanctions and trade shifts.",
    "title": "Russian seaborne crude exports rise 10 per cent as Saudi shipments fall"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Iran live updates: Bulk carrier hit by projectile in Strait of Hormuz, UKMTO says"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "More ships hit in Hormuz as Iran seeks new routes to evade US blockade"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Houthi drone strikes Jeddah LPG facility, Saudi-led coalition says"
+  },
+  {
+   "conf": 90,
+   "reason": "Rescue of individuals after US military strike on suspected drug boat",
+   "title": "Peter Dohle ship rescues three ‘narco-terrorists’ after US blows up their boat"
+  },
+  {
+   "conf": 85,
+   "reason": "Preparation for warship construction and launch in North Korea",
+   "title": "New North Korean dry dock moved to shipyard in possible warship launch prep"
+  },
+  {
+   "conf": 90,
+   "reason": "Attack on a ship off the coast of Libya amid ongoing conflict",
+   "title": "UN urges probe after Russian ship attacked off Libya"
+  },
+  {
+   "conf": 95,
+   "reason": "Tanker sunk following a drone attack in the Red Sea region",
+   "title": "vessel-mt-lilac-sinks-in-red-sea-after-drone-attack-pakistani-engineer-among-four-crew-missing Archives"
   }
  ],
  "items": [
@@ -722,6 +757,20 @@
    "story": "lake-superior-wreck-discovery-19th-century",
    "title": "Underwater explorers accidentally find pristine 19th Century shipwreck while searching for downed jet in Lake Superior",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "gozo-ferry-previous-collisions",
+   "title": "Italian Media Reports Reveal Two Previous Collisions Involving Gozo’s Incoming Ferry",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "sweden-lulea-class-frigates-gun",
+   "title": "Naval gun selected for Sweden's Lulea-class frigates",
+   "us": false
   }
  ],
  "morning_sent": true,
