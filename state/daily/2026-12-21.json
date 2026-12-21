@@ -1,5 +1,5 @@
 {
- "ai_calls": 59,
+ "ai_calls": 60,
  "alerts": [],
  "blocked": [
   {
@@ -422,6 +422,48 @@
    "story": "uscgc-marvin-perrett-commissioned",
    "title": "Coast Guard commissions fast response cutter USCGC Marvin Perrett, bound for San Juan",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "dharbandora-car-tanker-collision",
+   "title": "32-Tonne Cement Tanker Overtuns On Dharbandora Roadside After Clamp Failure, Car Occupants Injured",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "butuan-balangay-river-cruise",
+   "title": "Butuan pushes Balangay River Cruise as new tourism draw",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "fredericksburg-medical-emergency",
+   "title": "Priority 1 medical emergency near shackelford well road, Fredericksburg VA",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "matsya-6000-deep-sea-trials",
+   "title": "Inside details of what happened when Samudrayaan dived into the ocean",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "nawalparasi-tanker-fire-crash",
+   "title": "1 killed, another injured as bitumen tanker overturns and catches fire in Nawalparasi",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "matsya-6000-deep-sea-trials",
+   "title": "India's Matsya6000 passes uncrewed 500-meter deep-sea trial, tests emergency system",
+   "us": false
   }
  ],
  "morning_sent": false,
