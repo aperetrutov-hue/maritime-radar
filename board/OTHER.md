@@ -1,4 +1,4 @@
-# News board — Mon 21 Dec 23:29 Vilnius
+# News board — Mon 21 Dec 23:59 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -17,7 +17,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 0 outlets · first report 46 h ago · YT best: CBS News 543K in 25.7h · [news](https://youtu.be/Au6Az76MDUI)
 - **47** 📹 **Kaziranga road accident death toll rises to 28** — The death toll from a tragic Kaziranga road accident rose to 28 after a 22-year-old student succumbed to injuries at JMCH.
   - Angle: Kaziranga Road Accident Death Toll Rises to 28 After 22-Year-Old Student Succumbs to Injuries · Show: hospital and crash aftermath scenes · Next: Traffic safety measures announcement by local administration
-  - 3 outlets · first report 38 h ago · [news](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOam5SQzg3YnlWOGQ5MjRmMkJGTExuVEVLM3hYOVBGM2lvb0loMFpzXzhaOXk2Ml9qdUpYT0gwbVlDSDJsTDhzb1piYlNzU0RtTWtaNGtlVlVrQ0JZRVNqakVuUlJPaENnVzVrUi0tTWJoT2pPVHBhdktua0kwakJwdk5EODBwVzNMQm1yM19FU25wZ1MyRGthdnpwNTdSc0dpWEVWdW5xclo?oc=5)
+  - 3 outlets · first report 39 h ago · [news](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOam5SQzg3YnlWOGQ5MjRmMkJGTExuVEVLM3hYOVBGM2lvb0loMFpzXzhaOXk2Ml9qdUpYT0gwbVlDSDJsTDhzb1piYlNzU0RtTWtaNGtlVlVrQ0JZRVNqakVuUlJPaENnVzVrUi0tTWJoT2pPVHBhdktua0kwakJwdk5EODBwVzNMQm1yM19FU25wZ1MyRGthdnpwNTdSc0dpWEVWdW5xclo?oc=5)
 - **45** 🇺🇸 **Greenland prepared for US capture of PM** — Greenland's leaders stated they were prepared for potential US action against their prime minister.
   - Angle: Greenland Government Prepared for US Capture of Prime Minister Like Venezuela's Maduro · Show: Greenland government buildings
   - 2 outlets · first report 6 h ago · [news](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQM0o4SFdqVUxONmw1TWFFcWU2NFFzODRmTmNGR1QyREVGeHVMdkVoOUJFMUZzQ3BQdmh4ZW5jdjhlcnhHalpKamJiOUxSZ1FtNDNqYWNEek1TNlhxM09EWHVOd0RWOWlMd1ZINDN0TkNONlZNTkNPcXE5RWsxbHVsQjlPRFR6Y0ZjeEJ6bm9jcG1xdUtpR21fTm52RDlMUy00RjZldmNxRHA?oc=5)
