@@ -3131,14 +3131,15 @@
   "first_seen": "2026-12-21T17:06:27+00:00",
   "headlines": [
    "Lebanese Judge Issues Long-awaited Indictment over 2020 Port Blast",
-   "Lebanese Judge Issues 2020 Beirut Port Blast Indictment"
+   "Lebanese Judge Issues 2020 Beirut Port Blast Indictment",
+   "Long-awaited indictment issued over 2020 Beirut port explosion"
   ],
   "hot": null,
-  "last_seen": "2026-12-21T17:55:04+00:00",
+  "last_seen": "2026-12-21T18:33:57+00:00",
   "latest": {
-   "link": "https://www.marinelink.com/news/lebanese-judge-issues-beirut-port-blast-545253",
-   "published": "2026-12-21T17:27:22+00:00",
-   "title": "Lebanese Judge Issues 2020 Beirut Port Blast Indictment"
+   "link": "https://www.bairdmaritime.com/security/incidents/long-awaited-indictment-issued-over-2020-beirut-port-explosion",
+   "published": "2026-12-21T18:31:35+00:00",
+   "title": "Long-awaited indictment issued over 2020 Beirut port explosion"
   },
   "link": "https://gcaptain.com/lebanese-judge-issues-long-awaited-indictment-over-2020-port-blast/",
   "names": [],
@@ -3153,12 +3154,18 @@
     "published": "2026-12-21T17:27:22+00:00",
     "source": "MarineLink",
     "trade": true
+   },
+   {
+    "published": "2026-12-21T18:31:35+00:00",
+    "source": "Baird Maritime",
+    "trade": true
    }
   ],
   "score": 35,
   "sources": [
    "gCaptain",
-   "MarineLink"
+   "MarineLink",
+   "Baird Maritime"
   ],
   "title": "Lebanese Judge Issues Long-awaited Indictment over 2020 Port Blast",
   "topic": "Beirut port blast indictment",

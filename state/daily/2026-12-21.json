@@ -1,5 +1,5 @@
 {
- "ai_calls": 337,
+ "ai_calls": 338,
  "alerts": [],
  "blocked": [
   {
@@ -1917,6 +1917,13 @@
    "score": 55,
    "story": "costa-favolosa-passenger-missing-st-kitts",
    "title": "RSCNPF Investigating Possible Identity Fraud in Missing Cruise Passenger Case ZoltÁn IgnÁcz",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "beirut-port-blast-indictment",
+   "title": "Long-awaited indictment issued over 2020 Beirut port explosion",
    "us": false
   }
  ],
