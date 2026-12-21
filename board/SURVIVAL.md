@@ -1,14 +1,14 @@
-# News board — Mon 21 Dec 05:35 Vilnius
+# News board — Mon 21 Dec 06:04 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## SURVIVAL
 - **88** 🇺🇸 🎥 **Prison inmates rescue family from house fire** — Prison inmates ran through heavy smoke to rescue a family from a dangerous house fire.
   - Angle: Prison inmates ran through heavy smoke to rescue family from fire · Show: smoke and rescue footage
-  - 0 outlets · first report 28 h ago · YT best: CBS News 220K in 27.9h · [news](https://youtu.be/wmCIvKZN-Ck)
+  - 0 outlets · first report 29 h ago · YT best: CBS News 220K in 27.9h · [news](https://youtu.be/wmCIvKZN-Ck)
 - **82** 🇺🇸 📹 **Prison inmates rescue family from fire** — Prison inmates ran through heavy smoke to rescue a family from a dangerous house fire.
   - Angle: Prison inmates ran through heavy smoke to rescue family from fire · Show: fire smoke aftermath
-  - 0 outlets · first report 28 h ago · YT best: CBS News 212K in 25.9h · [news](https://youtu.be/wmCIvKZN-Ck)
+  - 0 outlets · first report 29 h ago · YT best: CBS News 212K in 25.9h · [news](https://youtu.be/wmCIvKZN-Ck)
 - **64** 🇺🇸 🎥 **Drone video firefighters rescue woman dog** — Drone video captured firefighters rescuing a woman and her dog from fast-moving flames.
   - Angle: Drone Video Captures Dramatic Firefighter Rescue of Woman and Dog From Flames · Show: drone rescue footage
   - 4 outlets · first report 47 h ago · [news](https://news.google.com/rss/articles/CBMijAFBVV95cUxOUVRDTmpULWVuYUlpbzc1bXpkbFZ6MnpEVjFCRFd2bnZ5a0ZWa255U2tnTjZ6d3h2em1HdTZiWlZoOVhjWkJEZ012dnJid1BIOUlrMjlUV0Z2a1FoUzRpQU9LbUFQSnZIUGRmM211UW9Md0h5b3RWc2VKOERndWpTUFRmS3BHQVJFQS1BUw?oc=5)
@@ -23,7 +23,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 8 outlets · first report 40 h ago · [news](https://www.unilad.com/news/world-news/andes-plane-crash-survivor-desperate-rive-message-103334-20261219?utm_term=Autofeed&utm_medium=Social&utm_source=bluesky#Echobox=1797685046)
 - **45** 🇺🇸 **Sia awards Survivor 51 castaway** — Singer Sia awards Survivor 51 castaway Ori Jean-Charles $100,000.
   - Angle: Sia Awards Survivor 51 Castaway Ori Jean-Charles $100,000 · Show: photos of castaway
-  - 3 outlets · first report 38 h ago · [news](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1tOGhHa1pFNXA1VDdaN1U3S2QxdnRSb3BnZ0RuOUdQNi14WllEbTUtV0xzOExfclhSN1FxQzBrbnBYckxraFZVcWtQVlhLY2t3MkF2ZmRzcjNXWS15RUE?oc=5)
+  - 3 outlets · first report 39 h ago · [news](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1tOGhHa1pFNXA1VDdaN1U3S2QxdnRSb3BnZ0RuOUdQNi14WllEbTUtV0xzOExfclhSN1FxQzBrbnBYckxraFZVcWtQVlhLY2t3MkF2ZmRzcjNXWS15RUE?oc=5)
 - **45** 🇺🇸 **Sia awards Survivor 51 castaway** — Sia awarded Survivor 51 castaway Ori Jean-Charles $100,000 following the show's finale.
   - Angle: Sia Awards Survivor 51 Castaway Ori Jean-Charles $100,000 · Show: show photos
-  - 4 outlets · first report 38 h ago · [news](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1tOGhHa1pFNXA1VDdaN1U3S2QxdnRSb3BnZ0RuOUdQNi14WllEbTUtV0xzOExfclhSN1FxQzBrbnBYckxraFZVcWtQVlhLY2t3MkF2ZmRzcjNXWS15RUE?oc=5)
+  - 4 outlets · first report 39 h ago · [news](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1tOGhHa1pFNXA1VDdaN1U3S2QxdnRSb3BnZ0RuOUdQNi14WllEbTUtV0xzOExfclhSN1FxQzBrbnBYckxraFZVcWtQVlhLY2t3MkF2ZmRzcjNXWS15RUE?oc=5)

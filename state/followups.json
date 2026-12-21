@@ -3169,6 +3169,16 @@
    }
   ]
  },
+ "ecuador-el-nino-floods-landslides": {
+  "added": "2026-12-21T04:04:38+00:00",
+  "first": "2026-12-20T05:00:00+00:00",
+  "last_check": null,
+  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcHJYdExtcmk4VXVhRng2MXZhY1R5TTVVU0xHajNYdnlyaEI2MnMwckp2eWZFZzdKMFIxNk9WTkRqc0ExNXZweWg3MnhtYm80U1FnQjJndHhSVkZUOFd6c1ZpOEdQT3JtN2pVVGhZWFRnY3NzMER5eFFsMHRoS1Y0TkpyNFk0MFU0YUlXdQ?oc=5",
+  "niche": "WEATHER",
+  "one_line": "At least 19 people were killed and many missing in Ecuador after El Nino-linked rains triggered floods and landslides.",
+  "topic": "Ecuador flash flooding and landslides",
+  "waves": []
+ },
  "ecuador-el-nino-state-of-emergency": {
   "added": "2026-12-15T19:44:12+00:00",
   "first": "2026-12-14T05:37:45+00:00",
@@ -9165,7 +9175,7 @@
  "our-alalunga-v": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-12-10T00:00:00+00:00",
-  "last_check": "2026-12-20T21:59:07+00:00",
+  "last_check": "2026-12-21T04:04:38+00:00",
   "next": "Possible recovery operations or international maritime investigation reports",
   "next_date": "2026-12-24",
   "niche": "BOAT",
@@ -9226,7 +9236,7 @@
  "our-carlin-tunnel": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-12-10T00:00:00+00:00",
-  "last_check": "2026-12-20T21:23:32+00:00",
+  "last_check": "2026-12-21T04:04:38+00:00",
   "next": "Official cause determination and final investigation report",
   "next_date": "2027-01-15",
   "niche": "ENG",
@@ -9287,7 +9297,7 @@
  "our-hudson-helicopter": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2025-04-10T00:00:00+00:00",
-  "last_check": "2026-12-20T21:23:32+00:00",
+  "last_check": "2026-12-21T04:04:38+00:00",
   "next": "Final NTSB safety recommendations regarding helicopter routes over the Hudson River",
   "next_date": "2027-02-15",
   "niche": "FLIGHT",
@@ -9310,9 +9320,9 @@
  "our-i64-afton-rockslide": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-12-15T00:00:00+00:00",
-  "last_check": "2026-12-20T21:23:32+00:00",
-  "next": "Full reopening of all remaining lanes",
-  "next_date": "2026-12-22",
+  "last_check": "2026-12-21T04:04:38+00:00",
+  "next": "Full reopening of all remaining lanes and traffic normalization",
+  "next_date": "2026-12-23",
   "niche": "ENG",
   "one_line": "rockslide closed I-64 on Afton Mountain, Virginia",
   "ours": true,
@@ -9367,13 +9377,22 @@
     "outlets": 1,
     "size": 5,
     "what": "Eastbound access on I-64 at Afton Mountain has been restored just in time for the December 21 rush."
+   },
+   {
+    "at": "2026-12-21T04:04:38+00:00",
+    "headline": "Eastbound I-64 set to reopen on Afton Mountain after rockslide",
+    "kind": "other",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQX3Q3am5sWkFjNzR5R1BhN1dra2xnNkp5WUdYRkppUlYwWkE0TmNjb3J4MjlMOVpDNU9CNlBYell2S3hkQ1NfLXdvNC1QVjJmTlhVaENPS0w2N0VZN05xSE9vaExQeHpraFF5Zl9vc3dZcm04LVIzcHlNT1gwelZrb0h0bVl1aDBJYnNCeW9sNnUwdUHSAacBQVVfeXFMTTYza3dPQXJhcjk2TWt3M2ZhaU1OLXNrbVVTY2JxdXRjN3dpOVpzV1RwUXBqWEZMZFFzRDZidGdvY3FHc2dJQVItQ1lxSUxkbUZqYXVjUThOUWQwUTVsVENvcDY3V0ZkWHZfWVY2UTFRVlc2S1RRQjNIVExyWHYtX3VDOHlJYXlzUkxzMk1mVEZidWEyRl9sMDRDbFc1bGdYRTk4Z3RBUFE?oc=5",
+    "outlets": 2,
+    "size": 4,
+    "what": "Eastbound lanes of I-64 on Afton Mountain are scheduled to reopen following the recent rockslide."
    }
   ]
  },
  "our-jeju-air-2216": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2024-12-29T00:00:00+00:00",
-  "last_check": "2026-12-20T21:23:32+00:00",
+  "last_check": "2026-12-21T04:04:38+00:00",
   "niche": "FLIGHT",
   "one_line": "Jeju Air flight 2216 belly landing and mound crash at Muan",
   "ours": true,
@@ -9383,7 +9402,7 @@
  "our-jfk-el-al-crj": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-12-15T00:00:00+00:00",
-  "last_check": "2026-12-20T21:23:32+00:00",
+  "last_check": "2026-12-21T04:04:38+00:00",
   "niche": "FLIGHT",
   "one_line": "towed El Al 787 struck a Delta Connection CRJ-900 at JFK",
   "ours": true,
@@ -9416,7 +9435,7 @@
  "our-laguardia-ac8646": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-03-22T00:00:00+00:00",
-  "last_check": "2026-12-20T21:23:32+00:00",
+  "last_check": "2026-12-21T04:04:38+00:00",
   "next": "Federal disciplinary hearings or further NTSB findings",
   "next_date": "2027-01-15",
   "niche": "FLIGHT",
@@ -9544,7 +9563,7 @@
  "our-learjet60-greenacres": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-11-01T00:00:00+00:00",
-  "last_check": "2026-12-20T21:23:32+00:00",
+  "last_check": "2026-12-21T04:04:38+00:00",
   "next": "NTSB preliminary investigation report",
   "next_date": "2027-01-10",
   "niche": "FLIGHT",
@@ -9661,7 +9680,7 @@
  "our-maine-silo": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-12-01T00:00:00+00:00",
-  "last_check": "2026-12-20T21:23:32+00:00",
+  "last_check": "2026-12-21T04:04:38+00:00",
   "niche": "ENG",
   "one_line": "grain silo explosion in Maine",
   "ours": true,
@@ -9737,7 +9756,7 @@
    "1880-lake-superior-shipwreck-found-intact"
   ],
   "first": "2026-12-16T00:00:00+00:00",
-  "last_check": "2026-12-20T21:23:32+00:00",
+  "last_check": "2026-12-21T04:04:38+00:00",
   "next": "Release of underwater exploration footage and museum exhibits of artifacts",
   "next_date": "2027-01-15",
   "niche": "BOAT",
@@ -10762,6 +10781,9 @@
  },
  "seattle-puget-sound-winter-storm": {
   "added": "2026-12-21T01:53:17+00:00",
+  "aka": [
+   "puget-sound-winter-storm-snow"
+  ],
   "first": "2026-12-20T14:50:00+00:00",
   "last_check": "2026-12-21T01:53:17+00:00",
   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNX2xmQ0MxZGxreFgzZzZMUXdabWZkTlRqMktHZENZdHNIXzRNVE1qUWFfN01MVkxQWk9pdjVUQWs5YVRQOGRNcHBCanBPY00wVk5FY3lTZ3NDREY5UFZkdnRxcmNobmVPYkhqeHV1Wm9zc19tR21qZHhDSnVzUFJ2M1FDaTgwQWZNdUJocVJ4aXBTdU5NZUlYdGNDUEphZG56TkhmNlFLNk1tVmhWbmdDSm8xb1JCRi1RdzVibENIOWhGcXE5bXc2RXoxWURfOWZCQmhLaFozR3o4ZXM?oc=5",
@@ -12307,8 +12329,18 @@
   "next": "Storm progression updates",
   "next_date": "2026-12-22",
   "niche": "WEATHER",
-  "one_line": "Winter Storm Arabella brought heavy rain, mountain snow, and flooding threats to the Pacific Northwest through Monday.",
-  "topic": "Winter Storm Arabella PNW rain snow",
+  "one_line": "Winter Storm Arabella brought heavy rain and snow across the Pacific Northwest.",
+  "topic": "Winter Storm Arabella Pacific Northwest",
+  "waves": []
+ },
+ "winter-storm-mountain-snow": {
+  "added": "2026-12-21T04:04:38+00:00",
+  "first": "2026-12-19T19:46:38+00:00",
+  "last_check": null,
+  "link": "https://youtu.be/e4q0C_7u_7A",
+  "niche": "WEATHER",
+  "one_line": "Winter storms bring heavy snow to mountain passes and metro areas, impacting holiday travel.",
+  "topic": "Mountain snow storm winter driving",
   "waves": []
  },
  "wrongfully-convicted-men-260m-settlement": {

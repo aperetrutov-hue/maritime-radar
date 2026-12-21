@@ -1,5 +1,5 @@
 {
- "ai_calls": 43,
+ "ai_calls": 47,
  "alerts": [],
  "blocked": [
   {
@@ -46,6 +46,16 @@
    "conf": 85,
    "reason": "Smuggling essential goods and cement to Myanmar involves sanction evasion and supply routes linked to the ongoing civil conflict.",
    "title": "Coast Guard arrests 19 while ‘smuggling’ cement, daily essentials to Myanmar"
+  },
+  {
+   "conf": 100,
+   "reason": "Tanker attacks in the Red Sea and near Iraq connected to regional armed conflict",
+   "title": "40 Indian seafarers safe after tanker attacks near Iraq and in Red Sea as maritime threats grow"
+  },
+  {
+   "conf": 100,
+   "reason": "Oil tankers catching fire after striking sea mines during navigation",
+   "title": "Two Oil Tankers Catch Fire After Striking Sea Mines While Navigating Unauthorised Routes Through Strait Of"
   }
  ],
  "items": [
@@ -251,6 +261,27 @@
    "story": "california-migrant-boat-landing",
    "title": "Boat carrying suspected illegal migrants pulls onto California beach as occupants scramble to shore",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "nfl-football-match-preview",
+   "title": "Another TD for Pat Bryant in Week 15 vs. Raiders",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "united-states-coast-guard-news",
+   "title": "261101-G-G0200-1001",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "coal-vessel-sinks-sundarbans",
+   "title": "Coal-laden vessel remains submerged for six days, raising Sundarbans pollution fears",
+   "us": false
   }
  ],
  "morning_sent": false,
