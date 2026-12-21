@@ -1,5 +1,5 @@
 {
- "ai_calls": 2,
+ "ai_calls": 3,
  "alerts": [],
  "blocked": [
   {
@@ -99,6 +99,20 @@
    "story": "carnival-cruise-high-prices-bookings",
    "title": "Carnival announces nearly two-thirds of 2027 cruises already sold — despite ‘historic high prices’",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "california-shipwreck-oil-spill-storm",
+   "title": "A ship sank off California in 1953. Now hundreds of birds are paying the price",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "smyril-line-freight-ship-fire",
+   "title": "New Symril Line RoRo Heavily Damaged by Fire Days After Naming Ceremony",
+   "us": false
   }
  ],
  "morning_sent": false,
