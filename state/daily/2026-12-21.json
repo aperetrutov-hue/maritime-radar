@@ -1,5 +1,5 @@
 {
- "ai_calls": 81,
+ "ai_calls": 82,
  "alerts": [],
  "blocked": [
   {
@@ -141,6 +141,16 @@
    "conf": 60,
    "reason": "Dispute over a tanker likely tied to war-linked sanctions or shadow fleet legal battles.",
    "title": "Mercuria wants its tanker back after Baltic Exchange court decision"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Containership rescues three survivors of US strike on suspected drug boat off Colombia"
+  },
+  {
+   "conf": 95,
+   "reason": "Connected to the ongoing conflict in Sudan involving civilian casualties.",
+   "title": "Sudanese rights group reports 13 civilian deaths at Nyala camp football pitch"
   }
  ],
  "items": [
@@ -626,6 +636,27 @@
    "story": "taic-nz-barge-grounding-report",
    "title": "New Zealand accident investigators call for stronger coastal shipping oversight after barge grounding",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "social-media-post",
+   "title": "Krull Commentary: Trump 2026, the Titanic redux",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "nz-resident-killed-in-india-crash",
+   "title": "NZ resident killed in India crash on day he was due to fly home",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "nba-fans-react-76ers-joel-embiid",
+   "title": "‘Going Down With the Ship Sinking,’ ‘He Was Never Going Anywhere’ — NBA Fans Have Mixed Feelings Over Report 76ers ‘Would Never Trade’ Joel Embiid",
+   "us": true
   }
  ],
  "morning_sent": true,

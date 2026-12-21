@@ -3112,34 +3112,6 @@
   "topic": "Beaverton red-light camera lawsuit",
   "us": true
  },
- "beech-island-motorcycle-crash": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -55,
-  "first_seen": "2026-12-14T07:35:51+00:00",
-  "headlines": [
-   "Beech Island man, 19, dies after motorcycle collides with SUV leaving driveway, coroner says"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-14T07:35:51+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNeXFtZjlfcFh5WjdXR1VCOUltRmVrSVhSeFI4QzByc19lemNESnBmSVhpOVNUQUlHT3pQRHlTM181MS1rOFNjaEJGVHhoZlFoc3M0akRadzBodVd3dDJQUHhMWG83MzNBcl9zZmpfQ0dWT0l5WjBBWmstbzJlaGVEdmNOak5OUEdkRzJoSjVsQ2VkbUNQZU9fbkNBNWVwaVBhR3I5eURjMDc3dGd0Mm1hazRYcTc1M2trc1Rya1J5OGd6N1VaVC1rMm1aU3QzTWs?oc=5",
-   "published": "2026-12-13T11:25:37+00:00",
-   "title": "Beech Island man, 19, dies after motorcycle collides with SUV leaving driveway, coroner says"
-  },
-  "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNeXFtZjlfcFh5WjdXR1VCOUltRmVrSVhSeFI4QzByc19lemNESnBmSVhpOVNUQUlHT3pQRHlTM181MS1rOFNjaEJGVHhoZlFoc3M0akRadzBodVd3dDJQUHhMWG83MzNBcl9zZmpfQ0dWT0l5WjBBWmstbzJlaGVEdmNOak5OUEdkRzJoSjVsQ2VkbUNQZU9fbkNBNWVwaVBhR3I5eURjMDc3dGd0Mm1hazRYcTc1M2trc1Rya1J5OGd6N1VaVC1rMm1aU3QzTWs?oc=5",
-  "names": [],
-  "one_line": "A 19-year-old man died after his motorcycle collided with an SUV in Beech Island.",
-  "recent": [],
-  "score": 10,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Beech Island man, 19, dies after motorcycle collides with SUV leaving driveway, coroner says",
-  "topic": "Beech Island motorcycle crash",
-  "us": true
- },
  "beirut-explosion-orient-queen-ii": {
   "alerted": null,
   "big_sent": false,
@@ -10748,49 +10720,6 @@
   "topic": "Dan Ewing court hearing",
   "us": false
  },
- "danaos-container-ship-grounded-tugs": {
-  "alerted": "2026-12-14T07:26:13+00:00",
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-14T02:55:41+00:00",
-  "brk_score": 75,
-  "eff": 10,
-  "first_seen": "2026-12-14T02:55:41+00:00",
-  "headlines": [
-   "Seventeen tugs mobilised to free grounded Danaos container ship",
-   "Video: 16 Tugs Refloat Grounded Container Ship Near Antwerp"
-  ],
-  "hot": "danaos-container-ship-grounded-tugs",
-  "last_seen": "2026-12-14T07:26:13+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOWhjVWxVYm5vYXZOdThONk04SHRvWmMtYV9VbWE5cTdBY09CYlRmd0pVUnRobEtrTk1RemtHUDA5c28wdHZOOUhKQm0tYVdHc3ZPaURXVVdkTURNWEVFZDFCeU1ZaW1aM2RBc29Idmhnd3JYcmNwNG1SZlNENlZjY1lia1lOeUc5ZS03OEluSU1laE13WkdwZnlxX29yU0JvY2VBT3FtT0hBTDZnTmo5R3QwRXRmXzVq?oc=5",
-   "published": "2026-12-14T02:53:20+00:00",
-   "title": "Seventeen tugs mobilised to free grounded Danaos container ship"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOWhjVWxVYm5vYXZOdThONk04SHRvWmMtYV9VbWE5cTdBY09CYlRmd0pVUnRobEtrTk1RemtHUDA5c28wdHZOOUhKQm0tYVdHc3ZPaURXVVdkTURNWEVFZDFCeU1ZaW1aM2RBc29Idmhnd3JYcmNwNG1SZlNENlZjY1lia1lOeUc5ZS03OEluSU1laE13WkdwZnlxX29yU0JvY2VBT3FtT0hBTDZnTmo5R3QwRXRmXzVq?oc=5",
-  "names": [],
-  "one_line": "Seventeen tugs are mobilized to free a grounded Danaos container ship.",
-  "recent": [
-   {
-    "published": "2026-12-14T02:53:20+00:00",
-    "source": "TradeWinds News",
-    "trade": false
-   },
-   {
-    "published": "2026-12-14T02:48:00+00:00",
-    "source": "The Maritime Executive",
-    "trade": false
-   }
-  ],
-  "score": 75,
-  "sources": [
-   "TradeWinds News",
-   "The Maritime Executive"
-  ],
-  "title": "Seventeen tugs mobilised to free grounded Danaos container ship",
-  "topic": "Grounded container ship salvage",
-  "us": true
- },
  "danube-cargo-ship-tanker-collision": {
   "alerted": null,
   "big_sent": false,
@@ -13187,42 +13116,6 @@
   "title": "Woman Charged in Fatal Wayne County Crash That Killed 2-Year-Old",
   "topic": "Fatal Wayne County crash",
   "us": true
- },
- "fatehpur-road-accident-children": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-14T07:26:13+00:00",
-  "brk_score": 0,
-  "eff": -65,
-  "first_seen": "2026-12-14T07:26:13+00:00",
-  "headlines": [
-   "3 children killed in road accident near Fatehpur"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-14T07:26:13+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPR19veHNELTZlYkpveWRXOHFwVHUtZWlhRnZYR3dTanJZbWwwSncwYWhJajFVQUxMeFVwcUMzRjlTSlRGNThQN19kNUs2aVVSRkdYbnV6cVJ1T0djX2prbGNodVBFYnh6RU1nZVRMbTlIaEtwNWVGRXA5ZEJ4VHhCTnZybnBrSVlhTHVN?oc=5",
-   "published": "2026-12-14T02:21:00+00:00",
-   "title": "3 children killed in road accident near Fatehpur"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPR19veHNELTZlYkpveWRXOHFwVHUtZWlhRnZYR3dTanJZbWwwSncwYWhJajFVQUxMeFVwcUMzRjlTSlRGNThQN19kNUs2aVVSRkdYbnV6cVJ1T0djX2prbGNodVBFYnh6RU1nZVRMbTlIaEtwNWVGRXA5ZEJ4VHhCTnZybnBrSVlhTHVN?oc=5",
-  "names": [],
-  "one_line": "Three children were killed in a road accident near Fatehpur.",
-  "recent": [
-   {
-    "published": "2026-12-14T02:21:00+00:00",
-    "source": "The Nation (Pakistan )",
-    "trade": false
-   }
-  ],
-  "score": 0,
-  "sources": [
-   "The Nation (Pakistan )"
-  ],
-  "title": "3 children killed in road accident near Fatehpur",
-  "topic": "Road accident in Fatehpur",
-  "us": false
  },
  "fauntleroy-ferry-terminal-closures": {
   "alerted": null,
@@ -21747,40 +21640,6 @@
   "topic": "Tyre theft from crusher units",
   "us": false
  },
- "karnataka-goods-vehicle-collision": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -55,
-  "first_seen": "2026-12-14T07:35:51+00:00",
-  "headlines": [
-   "Eight killed, 22 injured as goods vehicle collides with truck in Karnataka"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-14T07:35:51+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOS0NQSE5Pc2RsZ1diTFZuaTlweFdvMVdVQXhYdUMwT1ptU1lMWnQzRkZyZEswT3JLU3F6ZUF2RndnWjRCSjNHSEVwbXB0VzVfSUVYa21qWVVkcmpNZUhZbnZiS3Y0WFRHamNGdHNIbHpuZHBMak9CRktVdlFHNkV2T3puVnpRODdRNVVzZEFtcWdKbFNYd0hCa1pNaVpfS1FoaWVPVE5aY3RXclRzSVNYTUpTUTV3UVM3SGE1Wm1zQnZzaFF5VnNBSHF2Zzd3QTNP0gHeAUFVX3lxTE90amdKRU1YUWJjNjBEQ245YWtHUllxRFVqUXkydjVfY01DeU5ueDc4QnFONFZib3lGTFFyeFhHZnpRTlhUWDJjT1VqdUlqRF95YUR2WlFsRkhYU3lqUEVOQVdCcVFYeEFFaUZaNmd6aFRoZjBzLW13ZU5BU3NHeHV0cmdQTjgySDh6ZEpVVG5ITFhlRmo0LWdRbGRVLUtQMm05MTlwVmJHZW1kM1Z4Wkw1eWQwR0dwTVFkT3o4NDJGQmYtWDlQanFRbXcwSjRZanFtc2htUi01ajlxV0hlZw?oc=5",
-   "published": "2026-12-14T07:23:08+00:00",
-   "title": "Eight killed, 22 injured as goods vehicle collides with truck in Karnataka"
-  },
-  "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOS0NQSE5Pc2RsZ1diTFZuaTlweFdvMVdVQXhYdUMwT1ptU1lMWnQzRkZyZEswT3JLU3F6ZUF2RndnWjRCSjNHSEVwbXB0VzVfSUVYa21qWVVkcmpNZUhZbnZiS3Y0WFRHamNGdHNIbHpuZHBMak9CRktVdlFHNkV2T3puVnpRODdRNVVzZEFtcWdKbFNYd0hCa1pNaVpfS1FoaWVPVE5aY3RXclRzSVNYTUpTUTV3UVM3SGE1Wm1zQnZzaFF5VnNBSHF2Zzd3QTNP0gHeAUFVX3lxTE90amdKRU1YUWJjNjBEQ245YWtHUllxRFVqUXkydjVfY01DeU5ueDc4QnFONFZib3lGTFFyeFhHZnpRTlhUWDJjT1VqdUlqRF95YUR2WlFsRkhYU3lqUEVOQVdCcVFYeEFFaUZaNmd6aFRoZjBzLW13ZU5BU3NHeHV0cmdQTjgySDh6ZEpVVG5ITFhlRmo0LWdRbGRVLUtQMm05MTlwVmJHZW1kM1Z4Wkw1eWQwR0dwTVFkT3o4NDJGQmYtWDlQanFRbXcwSjRZanFtc2htUi01ajlxV0hlZw?oc=5",
-  "names": [],
-  "one_line": "Eight people were killed and 22 injured when a goods vehicle collided with a truck in Karnataka.",
-  "recent": [
-   {
-    "published": "2026-12-14T07:23:08+00:00",
-    "source": "The New Indian Express",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "The New Indian Express"
-  ],
-  "title": "Eight killed, 22 injured as goods vehicle collides with truck in Karnataka",
-  "topic": "Goods vehicle collision in Karnataka",
-  "us": false
- },
  "kaufman-county-plane-crash-report": {
   "alerted": null,
   "big_sent": false,
@@ -28264,6 +28123,41 @@
   "topic": "Bitumen tanker fire crash",
   "us": false
  },
+ "nba-fans-react-76ers-joel-embiid": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-21T07:49:33+00:00",
+  "headlines": [
+   "‘Going Down With the Ship Sinking,’ ‘He Was Never Going Anywhere’ — NBA Fans Have Mixed Feelings Over Report 76ers ‘Would Never Trade’ Joel Embiid"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-21T07:49:33+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVjEyX0NFSTRCUFRhdVVBUnh6VGdDWkU0UjQxRkF4RTd4SFJpNnlyV3Y4akRnR3JPakNjd09janYyTjVMSHZMVWVoQ3hXSGpKaWM1N3JxZDhlU0tUWlBieEwyZnBEOHpTeWY2bDhuM0tKUlF3VzhLcW1xSTYxMDVlRWRnVGpHbG5TV1E?oc=5",
+   "published": "2026-12-21T07:13:00+00:00",
+   "title": "‘Going Down With the Ship Sinking,’ ‘He Was Never Going Anywhere’ — NBA Fans Have Mixed Feelings Over Report 76ers ‘Would Never Trade’ Joel Embiid"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVjEyX0NFSTRCUFRhdVVBUnh6VGdDWkU0UjQxRkF4RTd4SFJpNnlyV3Y4akRnR3JPakNjd09janYyTjVMSHZMVWVoQ3hXSGpKaWM1N3JxZDhlU0tUWlBieEwyZnBEOHpTeWY2bDhuM0tKUlF3VzhLcW1xSTYxMDVlRWRnVGpHbG5TV1E?oc=5",
+  "names": [
+   "Joel Embiid"
+  ],
+  "one_line": "NBA fans share mixed feelings over a report regarding Joel Embiid and the 76ers.",
+  "recent": [
+   {
+    "published": "2026-12-21T07:13:00+00:00",
+    "source": "Yahoo Sports",
+    "trade": false
+   }
+  ],
+  "score": 0,
+  "sources": [
+   "Yahoo Sports"
+  ],
+  "title": "‘Going Down With the Ship Sinking,’ ‘He Was Never Going Anywhere’ — NBA Fans Have Mixed Feelings Over Report 76ers ‘Would Never Trade’ Joel Embiid",
+  "topic": "NBA trade rumors and fan reactions",
+  "us": true
+ },
  "nc-12-task-force-meeting": {
   "alerted": null,
   "big_sent": false,
@@ -30048,6 +29942,39 @@
   ],
   "title": "New Zealand navy tests high-speed drone boat for interception",
   "topic": "Navy tests high-speed drone boat",
+  "us": false
+ },
+ "nz-resident-killed-in-india-crash": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-21T07:49:33+00:00",
+  "headlines": [
+   "NZ resident killed in India crash on day he was due to fly home"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-21T07:49:33+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONEIyOGctdHBzbWtIeUx3RlpWeVlCLWwyRVJhMDZrVFhWS0JIU0J0MF9rMW5oVlBMZkhUdWU3MUVDUDd1MlBEeEpUeXMtSjBNVzdEV0h2NjBhRlBnQ1dOQXlFVWRObGZHdlNLWVU4VTJ5NUoxcTlBWnhwNTZDdGZpcmE0RVU5X2duUXU3U25LOThHQ2E0OGRzSThhbENLVmRtb0xvdFdYQ2hDRzA3c1g5M2NVcUNUTW45b3ZR?oc=5",
+   "published": "2026-12-20T21:43:00+00:00",
+   "title": "NZ resident killed in India crash on day he was due to fly home"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONEIyOGctdHBzbWtIeUx3RlpWeVlCLWwyRVJhMDZrVFhWS0JIU0J0MF9rMW5oVlBMZkhUdWU3MUVDUDd1MlBEeEpUeXMtSjBNVzdEV0h2NjBhRlBnQ1dOQXlFVWRObGZHdlNLWVU4VTJ5NUoxcTlBWnhwNTZDdGZpcmE0RVU5X2duUXU3U25LOThHQ2E0OGRzSThhbENLVmRtb0xvdFdYQ2hDRzA3c1g5M2NVcUNUTW45b3ZR?oc=5",
+  "names": [],
+  "one_line": "A New Zealand resident was killed in a road crash in India on the day he was due to fly home.",
+  "recent": [
+   {
+    "published": "2026-12-20T21:43:00+00:00",
+    "source": "Newstalk ZB",
+    "trade": false
+   }
+  ],
+  "score": 5,
+  "sources": [
+   "Newstalk ZB"
+  ],
+  "title": "NZ resident killed in India crash on day he was due to fly home",
+  "topic": "Road traffic accident in India",
   "us": false
  },
  "oakville-u-haul-jewelry-store-crash": {
@@ -31861,12 +31788,12 @@
   "yt": [
    {
     "channel": "Vibe with Mike ⚓️",
-    "hours": 127,
+    "hours": 128,
     "id": "M9Kb24iwgYM",
     "published": "2026-12-15T23:29:31+00:00",
     "ratio": 2.1,
     "title": "⚓ Captain Retires: Largest Great Lakes Ship in Duluth Snow",
-    "views": 135982
+    "views": 136040
    }
   ]
  },
@@ -36330,12 +36257,12 @@
   "yt": [
    {
     "channel": "Historic Travels",
-    "hours": 61,
+    "hours": 62,
     "id": "eAcQJQ-IhaM",
     "published": "2026-12-18T16:54:45+00:00",
     "ratio": 2.1,
     "title": "THEY GOT INSIDE BRITANNIC WRECK (complete series)",
-    "views": 71965
+    "views": 72286
    }
   ]
  },
@@ -37921,14 +37848,15 @@
   "eff": 0,
   "first_seen": "2026-12-21T04:43:52+00:00",
   "headlines": [
-   "The New York Times. . Play on the weekends."
+   "The New York Times. . Play on the weekends.",
+   "Krull Commentary: Trump 2026, the Titanic redux"
   ],
   "hot": null,
-  "last_seen": "2026-12-21T04:43:52+00:00",
+  "last_seen": "2026-12-21T07:49:33+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQWVPWVFZSHU2ZTRXUmo2VWxUNTlQcUg5SEtocmI0S2ZkVXFwZURzQ1pQbHJZVHVjNGhkdlBxbndUTmdYMkRGX2Q5UDVXTFZtelpkMXBMYVFCOFBzdU5DcGxnRmhKajAzLURNeDRaaFB4Q01kNFFmaFoxa09HSjZKYnl4WUU?oc=5",
-   "published": "2026-12-20T23:19:47+00:00",
-   "title": "The New York Times. . Play on the weekends."
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5DWVJSUVp2eU52RkxKa3VvTEtVeHFGNTVTMjFLZEQ0MTZmLWZrdnpYdzJrY21JeV9CR0tpM1duSk5jUWVWeFZYS1lCS2xPSDkwdnRwR0t3N3E2MUk1VU1oamVFbWpLZVdZSHI3Ulpuc0ZXdkRlOGI2MHcxQ3BsUQ?oc=5",
+   "published": "2026-12-21T07:22:17+00:00",
+   "title": "Krull Commentary: Trump 2026, the Titanic redux"
   },
   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQWVPWVFZSHU2ZTRXUmo2VWxUNTlQcUg5SEtocmI0S2ZkVXFwZURzQ1pQbHJZVHVjNGhkdlBxbndUTmdYMkRGX2Q5UDVXTFZtelpkMXBMYVFCOFBzdU5DcGxnRmhKajAzLURNeDRaaFB4Q01kNFFmaFoxa09HSjZKYnl4WUU?oc=5",
   "names": [],
@@ -37938,15 +37866,21 @@
     "published": "2026-12-20T23:19:47+00:00",
     "source": "Facebook",
     "trade": false
+   },
+   {
+    "published": "2026-12-21T07:22:17+00:00",
+    "source": "the indiana citizen",
+    "trade": false
    }
   ],
   "score": 0,
   "sources": [
-   "Facebook"
+   "Facebook",
+   "the indiana citizen"
   ],
   "title": "The New York Times. . Play on the weekends.",
   "topic": "Social media post",
-  "us": false
+  "us": true
  },
  "soholmen-battery-ferry-review": {
   "alerted": null,
@@ -43133,12 +43067,12 @@
   "yt": [
    {
     "channel": "Final Berth",
-    "hours": 152,
+    "hours": 153,
     "id": "0FEbpcfV0d4",
     "published": "2026-12-14T22:45:28+00:00",
     "ratio": 2.5,
     "title": "How Did USS Batfish End Up This Far Inland?",
-    "views": 46792
+    "views": 46863
    }
   ]
  },
@@ -45841,12 +45775,12 @@
   "yt": [
    {
     "channel": "Embrace Today",
-    "hours": 89,
+    "hours": 90,
     "id": "5QwCRAbR-Oc",
     "published": "2026-12-17T13:00:22+00:00",
-    "ratio": 1.7,
+    "ratio": 1.8,
     "title": "Cruise Casual Goes to Far! Cruise News",
-    "views": 60069
+    "views": 60181
    }
   ]
  },
@@ -45872,12 +45806,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 16,
+    "hours": 17,
     "id": "47a6wDfNC_M",
     "published": "2026-12-20T14:00:06+00:00",
     "ratio": 1.4,
     "title": "Most Incredible Cruise Ship Videos Ever Captured in 2026, Ep 14",
-    "views": 68109
+    "views": 68185
    }
   ]
  },
@@ -45937,12 +45871,12 @@
   "yt": [
    {
     "channel": "Final Berth",
-    "hours": 201,
+    "hours": 202,
     "id": "2limGUPBX7A",
     "published": "2026-12-12T21:45:21+00:00",
     "ratio": 2.5,
     "title": "Where Are All 12 Hamilton-Class Cutters Now?",
-    "views": 46278
+    "views": 46400
    }
   ]
  },
@@ -45986,7 +45920,7 @@
    },
    {
     "channel": "Unreal Zone",
-    "hours": 112,
+    "hours": 113,
     "id": "en050LEYOZw",
     "published": "2026-12-16T14:00:03+00:00",
     "ratio": 1.4,
@@ -46035,21 +45969,21 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 184,
+    "hours": 185,
     "id": "X9JkkYPwxrc",
     "published": "2026-12-13T13:59:33+00:00",
     "ratio": 3.9,
     "title": "Idiots in Boats Caught on Camera | Ep. 31 (Best of 2026)",
-    "views": 191699
+    "views": 191908
    },
    {
     "channel": "Unreal Zone",
-    "hours": 64,
+    "hours": 65,
     "id": "iccmuTyekGc",
     "published": "2026-12-18T14:00:14+00:00",
     "ratio": 2.0,
     "title": "Idiots in Boats Caught on Camera | Ep. 34 (Best of 2026)",
-    "views": 98671
+    "views": 98747
    },
    {
     "channel": "Unreal Zone",
@@ -46087,12 +46021,12 @@
   "yt": [
    {
     "channel": "Shaft Alley",
-    "hours": 32,
+    "hours": 33,
     "id": "reGApIzZ6fg",
     "published": "2026-12-19T22:00:10+00:00",
-    "ratio": 1.7,
+    "ratio": 1.8,
     "title": "John Wayne's Yacht Was a World War II Minesweeper — Is She Still Sailing?",
-    "views": 70996
+    "views": 73085
    }
   ]
  },
@@ -46121,12 +46055,12 @@
   "yt": [
    {
     "channel": "Neu",
-    "hours": 185,
+    "hours": 186,
     "id": "GVPEZs--aRY",
     "published": "2026-12-13T13:07:55+00:00",
     "ratio": 5.1,
     "title": "Maersk Isn't Really a Shipping Company Anymore (Kinda)",
-    "views": 381214
+    "views": 382265
    }
   ]
  },
@@ -46152,12 +46086,12 @@
   "yt": [
    {
     "channel": "Maritime Ledger",
-    "hours": 98,
+    "hours": 99,
     "id": "Xpl3qJgNr1s",
     "published": "2026-12-17T04:00:34+00:00",
-    "ratio": 11.0,
+    "ratio": 11.1,
     "title": "How Philippines Built a Fishing Powerhouse (without anyone noticing)",
-    "views": 40821
+    "views": 40885
    }
   ]
  },
@@ -46183,12 +46117,12 @@
   "yt": [
    {
     "channel": "Cruise News Today",
-    "hours": 90,
+    "hours": 91,
     "id": "62UmQnIcGLE",
     "published": "2026-12-17T12:29:20+00:00",
     "ratio": 1.6,
     "title": "Royal Caribbean Cracks Down on Cruise Passengers",
-    "views": 73477
+    "views": 73577
    }
   ]
  },
