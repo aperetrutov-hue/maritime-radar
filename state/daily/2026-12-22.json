@@ -1,5 +1,5 @@
 {
- "ai_calls": 14,
+ "ai_calls": 17,
  "alerts": [],
  "blocked": [
   {
@@ -11,6 +11,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "NATO Allies Deploy Anti-Drone Equipment to Romania Amidst Black Sea Attacks"
+  },
+  {
+   "conf": 100,
+   "reason": "NATO allies deploying anti-drone systems to Romania following active ship attacks in the region.",
+   "title": "NATO Allies Deploy Anti Drone Systems to Romania After Ship Attacks"
   }
  ],
  "items": [
@@ -138,6 +143,41 @@
    "score": 0,
    "story": "fort-pierce-infant-toilet-death",
    "title": "Fort Pierce infant dies after being found in toilet; investigation underway",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "lake-superior-wreck-discovery-19th-century",
+   "title": "Shipwreck From 1880 Found By Accident In Lake Superior",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "saltchuk-mariners-labor-dispute",
+   "title": "Lawmakers Demand Saltchuk End Refusal to Bargain With U.S. Mariners",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "dali-key-bridge",
+   "title": "Maryland’s $2.25B Dali settlement puts focus on Key Bridge collapse claim against shipbuilder",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "local-traffic-stop",
+   "title": "Expect to see plenty of law enforcement on the roads over the holidays",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "dali-key-bridge",
+   "title": "$2.25B Dali settlement shifts focus to claim against shipbuilder",
    "us": true
   }
  ],
