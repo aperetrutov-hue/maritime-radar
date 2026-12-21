@@ -1,14 +1,14 @@
-# News board — Mon 21 Dec 11:56 Vilnius
+# News board — Mon 21 Dec 12:25 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## CELEB
-- **95** 🇺🇸 **Frankie Valli dead at 92** — Legendary singer Frankie Valli, frontman of the Four Seasons, passes away at the age of 92.
-  - Angle: Frankie Valli, Four Seasons lead singer, dead at 92 · Show: archival photos and concert footage · Next: Memorial details
-  - 57 outlets · first report 6 h ago · YT best: Entertainment Tonight 321K in 5.7h · [news](https://news.google.com/rss/articles/CBMikgFBVV95cUxNa0p0bDdCVVprVFU4bUtIRjRnaHd4VWVVN2czeVJaTGRreC1RckRSblFtbHdaalpNS1ZDZ1BUSzhleUJReWRGTXQ3Y1NnQzM4RjNEY2lrWDZMeXM3STE5NkxFMkhid2hvU0xyYW1xa2pFNEFzT1lFZi0yMW5TNUFIN2pwbGlCSWxyNG1veG01ZWNnUQ?oc=5)
+- **95** 🇺🇸 **Frankie Valli death** — Frankie Valli, legendary lead singer of The Four Seasons known for his soaring falsetto hits, passed away at the age of 92.
+  - Angle: Frankie Valli, legendary Four Seasons frontman with soaring falsetto, dead at 92 · Show: archival photos of Frankie Valli · Next: Memorial service announcements
+  - 57 outlets · first report 6 h ago · YT best: Entertainment Tonight 341K in 6.2h · [news](https://news.google.com/rss/articles/CBMisgFBVV95cUxNcFQzX0dZdWhMZFpWMWVKNlIzc3FYMWxzU2VpeGlrYVQxS2M4SzZ3RHFyZ2szZ2lMVmQwV29aTVU4d3QxcHh3Ujg3aXB3RTItaHo5eF9yX211QTJBVFpyNlpJcHZOODVsZHoyaEtsbkhMNWg3eE0zc0hXcWVCQW81NWlwamgzdnRzaF9ZMGNMUUh6eUcwOEtoNHQ5Y0FEUmdoYnI1XzhESnBySG81TzV6S2Zn?oc=5)
 - **72** 🇺🇸 📹 **Avengers Doomsday box office record launch** — 'Avengers: Doomsday' scores a record $365 million US box office launch while 'Dune: Part Three' drives total sessions to $443 million.
   - Angle: ‘Avengers: Doomsday’ Scores Record $365M US Box Office Launch · Show: movie poster
-  - 4 outlets · first report 14 h ago · [news](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPWUN3aDM0WktZbEpCVDZnTGc3VHpRVVdVcXNscHRFaC02Nm9CV0ZlbDhwSTlHQkpCNzZUMER1R3k1aDlzWHRGRGxMSmJVeURlWUZnVllMbThLSWYzQ0dfWGlQWERnZXY0cENBdzIzelV0d1pfczN5aGhpejIyeTJnSXZsclpmQkxVU3VmVldPYTBCYnhSTk1XUm9WY05PVjdiRnNqN2J6NzloMVNvR3V5ZzVzS1YxM0RHNDZSS2sxNmN1eGhEdUJianEzbGhaOEo5ZXBEYWRXbkhfX2RKZDlHbjRneGd1TXFCeHc?oc=5)
+  - 4 outlets · first report 15 h ago · [news](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPWUN3aDM0WktZbEpCVDZnTGc3VHpRVVdVcXNscHRFaC02Nm9CV0ZlbDhwSTlHQkpCNzZUMER1R3k1aDlzWHRGRGxMSmJVeURlWUZnVllMbThLSWYzQ0dfWGlQWERnZXY0cENBdzIzelV0d1pfczN5aGhpejIyeTJnSXZsclpmQkxVU3VmVldPYTBCYnhSTk1XUm9WY05PVjdiRnNqN2J6NzloMVNvR3V5ZzVzS1YxM0RHNDZSS2sxNmN1eGhEdUJianEzbGhaOEo5ZXBEYWRXbkhfX2RKZDlHbjRneGd1TXFCeHc?oc=5)
 - **72** 🇺🇸 🎥 **Chainsmokers Drew Taggart hit by drone concert** — The Chainsmokers singer Drew Taggart was struck in the head by an aerial drone during a concert in Gurugram, prompting organizer apologies.
   - Angle: The Chainsmokers' Drew Taggart Hit in the Head by Drone During Concert · Show: concert drone collision · Next: Concert organizer safety response
   - 4 outlets · first report 13 h ago · [news](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRGt6S0YxaS03eHpiTjg2blV2cHQwUVJ5dFpudjhEaFRtbWRxZzBOMFVKN3ZaWi0tWm5wU2hpZHBtQ0RMZVNEUTd3cS1qemVaWmc4bWl4ejEwMy1jS3o0RlVLQkYtN055SG0tczgzZTZHMzI0VHUtZ3d3Z2lYU3JxYV96UUctQS1aNW1Kejg3NDlUSV9Ka0dVRGJBdWQyVGNzQ3VkdGtwYVdIS3Bjb3psSzFCT0d2YTVTUWJOSmk5Tlhld9IBvgFBVV95cUxOVk9EYnNURGpqU3A4NWNvTGNQZTlVTmdfZVVzcWp4WktJWDhnNU1JVUwtbWRtXzJzamhZb2hTSWgzZ3NHX3BPYlFQZ2VGU1M0OHhmOC1jckNjUWN0b0NmNjFGZGtSUldtNDJGZV9oSnpoQklQV01xZV9oSG1VVWJucDViQmNqZlNHSG1MWi1vX3hKajdSdmRWdXNjODVEYmt4S29BN1lqMkVhbVowV3JzRGx1aHJFd21CNFFJOENB?oc=5)
@@ -38,34 +38,37 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 3 outlets · first report 19 h ago · [news](https://news.google.com/rss/articles/CBMifkFVX3lxTE1kakIyQmJ6QTlBb0ZPOXFkRnJJTm5MWlllVFBELUlMMmlpTXFwMk1RbWpWRmF2d0xkbjQ2ZmEtQXZmanRLV1pISmpmdFp1ODJONUdLa0lqUXNmZmhUb0ZUN1I3Y21TNXA0Wlc5VjQ4THZFMzQwQ2daVUdacENpZw?oc=5)
 - **63** 🇺🇸 **Don McLean death at 81** — American Pie singer-songwriter Don McLean dies at age 81.
   - Angle: 'American Pie' Singer-Songwriter Don McLean Dead at 81 · Show: archive photos
-  - 3 outlets · first report 38 h ago · [news](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9iTW83UWVtZTk0dnVVVHpxOVlabWpDOGw4TS0ta0M4NXBSS2ZXbERGY0lGWWMyajdWQXRsOEVNdVZQeEM5U1AyWjJqdGphNlFP?oc=5)
+  - 3 outlets · first report 39 h ago · [news](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9iTW83UWVtZTk0dnVVVHpxOVlabWpDOGw4TS0ta0M4NXBSS2ZXbERGY0lGWWMyajdWQXRsOEVNdVZQeEM5U1AyWjJqdGphNlFP?oc=5)
 - **61** 🇺🇸 **Bozoma Saint John honeymoon fall** — Real Housewives star Bozoma Saint John was airlifted to hospital following a devastating fall from a third floor during her honeymoon.
   - Angle: RHOBH Star Bozoma Saint John Airlifted To Hospital After Devastating Honeymoon Fall · Show: hospital and social media photos · Next: Medical condition update
-  - 2 outlets · first report 11 h ago · [news](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSmhqcUVWUlR1Rk5HR0JjcTdFNXpuNW5YSmhnc3Y0ZW1Dc2xCMGhTZXRnNmhnZHZwM0JPU0ZkTEFPOU1HdTNWVVVqV05xRGE0U1k0ME4tT1k4SG5pdUpDS2FxbVhlYmpzOTZ4Q3VzSnVwS0JvYU5QNlJLdmhaVnVUZE81NW9UclBJT3JXbVN1bGhJMHIyMVlYbHBHS2pkS3dhbGVtT25zcUJ6RWVVZmNZUHVISEQyMzR0UXQw?oc=5)
+  - 2 outlets · first report 12 h ago · [news](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSmhqcUVWUlR1Rk5HR0JjcTdFNXpuNW5YSmhnc3Y0ZW1Dc2xCMGhTZXRnNmhnZHZwM0JPU0ZkTEFPOU1HdTNWVVVqV05xRGE0U1k0ME4tT1k4SG5pdUpDS2FxbVhlYmpzOTZ4Q3VzSnVwS0JvYU5QNlJLdmhaVnVUZE81NW9UclBJT3JXbVN1bGhJMHIyMVlYbHBHS2pkS3dhbGVtT25zcUJ6RWVVZmNZUHVISEQyMzR0UXQw?oc=5)
 - **61** 🇺🇸 **Real Housewives star fall honeymoon** — A 'Real Housewives of Beverly Hills' star suffered a three-story fall during her honeymoon and was airlifted to a hospital.
   - Angle: Real Housewives star airlifted to hospital following horror honeymoon fall from third floor · Show: reality star photo · Next: Medical update on star condition
   - 2 outlets · first report 12 h ago · [news](https://news.google.com/rss/articles/CBMivgFBVV95cUxQdlJlSkNVM3Q2N1VYbE5wWGtESkdwOWY5Qy1abENyWUQtUmgwdE9jS1ZvRm5EUlQzNUZ1azJaaVg5eEl6bmJEYVdWR2p4R0dYczBVOFZGZTZ4ekxWVXpVWWs0OTh2VHJEWTJSdDFlbEFndlVjdDFaWTdzWGlZUEZrZGhPMGowVmladE9Dd092b0tHUlVsMkZiTHF2T2VmV1JUUTdfY3RLVjFMektlbWU1SzRxMXY2VTdUelFOdEtn?oc=5)
 - **61** 🇺🇸 **Real Housewives star honeymoon fall** — A Real Housewives of Beverly Hills star was airlifted to the hospital after suffering a three-story fall during her honeymoon.
   - Angle: Real Housewives star airlifted to hospital following horror honeymoon fall from third floor · Show: hospital exterior · Next: Medical update on Real Housewives star
   - 2 outlets · first report 12 h ago · [news](https://news.google.com/rss/articles/CBMivgFBVV95cUxQdlJlSkNVM3Q2N1VYbE5wWGtESkdwOWY5Qy1abENyWUQtUmgwdE9jS1ZvRm5EUlQzNUZ1azJaaVg5eEl6bmJEYVdWR2p4R0dYczBVOFZGZTZ4ekxWVXpVWWs0OTh2VHJEWTJSdDFlbEFndlVjdDFaWTdzWGlZUEZrZGhPMGowVmladE9Dd092b0tHUlVsMkZiTHF2T2VmV1JUUTdfY3RLVjFMektlbWU1SzRxMXY2VTdUelFOdEtn?oc=5)
+- **61** 🇺🇸 **Bozoma Saint John hospital airlift fall** — Real Housewives star Bozoma Saint John was airlifted to a hospital following a severe fall from the third floor during her honeymoon.
+  - Angle: 'RHOBH' Star Bozoma Saint John Airlifted to Hospital After Devastating Honeymoon Fall · Show: hospital photos · Next: Medical update
+  - 2 outlets · first report 12 h ago · [news](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSmhqcUVWUlR1Rk5HR0JjcTdFNXpuNW5YSmhnc3Y0ZW1Dc2xCMGhTZXRnNmhnZHZwM0JPU0ZkTEFPOU1HdTNWVVVqV05xRGE0U1k0ME4tT1k4SG5pdUpDS2FxbVhlYmpzOTZ4Q3VzSnVwS0JvYU5QNlJLdmhaVnVUZE81NW9UclBJT3JXbVN1bGhJMHIyMVlYbHBHS2pkS3dhbGVtT25zcUJ6RWVVZmNZUHVISEQyMzR0UXQw?oc=5)
 - **57** 🇺🇸 **Genevieve Bujold Oscar-nominated star dies at 84** — Geneviève Bujold, the Oscar-nominated star of 'Anne of the Thousand Days,' passed away at the age of 84.
   - Angle: Geneviève Bujold, Oscar-Nominated Star of ‘Anne of the Thousand Days,’ Dies at 84 · Show: archive portrait photos · Next: Memorial service announcements
   - 5 outlets · first report 38 h ago · [news](https://news.google.com/rss/articles/CBMixwFBVV95cUxPYkh3dF9jYWpfX2RQdjRGMDdEN2ZmMFQ4cUx4UWxBVGp1Q2FZSGVSaC03UGVZX3NzbllyN3Q5SXh5dFpiUVg1M0xBQVJPbTNCWm43QUo1dW1tal9CNk5nNHN3dVVSclNJemdEcHhNcHA2YWZzY0pzY3lPS2x0b1VrOG5fRWhQdWMzMC05TlZiNUlabXFhSTlvSXo0aFNUSTQxdUFtX0J5RDFiVzZES2lwbF92Y3BteDU5M1R4OEhMdjlzWGJxYW5F?oc=5)
+- **55** 🇺🇸 **Real Housewives star hospitalized fall** — A Real Housewives of Beverly Hills star was airlifted to the hospital following a harrowing three-story fall on her honeymoon.
+  - Angle: Real Housewives Star Airlifted to Hospital After Horrific Three-Story Fall on Honeymoon · Show: celebrity photos
+  - 2 outlets · first report 11 h ago · [news](https://news.google.com/rss/articles/CBMijgFBVV95cUxQVkdFMHdiWEUyZVZzMkdhUS1aZ2FTZzVHaXk1TjJiaUNwdkdXbGpoNDI4V2VCQzNvbG1uaEQtYUhuRjZSRHJlVzJWY2k1cXNfOWhBQmE1X3R3UWZ1akh6ZTFZTXdRVF8xYm5GeW0xTGJTZnR3ampqUEktbFpSTHRoemtvV2xZYVpDd2otS0ZR?oc=5)
 - **55** 🇺🇸 **Real Housewives star hospital fall** — A Real Housewives of Beverly Hills star was airlifted to the hospital following a three-story fall during her honeymoon.
   - Angle: Real Housewives Star Airlifted to Hospital After Three-Story Fall on Honeymoon · Show: hospital photos
-  - 2 outlets · first report 10 h ago · [news](https://news.google.com/rss/articles/CBMijgFBVV95cUxQVkdFMHdiWEUyZVZzMkdhUS1aZ2FTZzVHaXk1TjJiaUNwdkdXbGpoNDI4V2VCQzNvbG1uaEQtYUhuRjZSRHJlVzJWY2k1cXNfOWhBQmE1X3R3UWZ1akh6ZTFZTXdRVF8xYm5GeW0xTGJTZnR3ampqUEktbFpSTHRoemtvV2xZYVpDd2otS0ZR?oc=5)
+  - 2 outlets · first report 11 h ago · [news](https://news.google.com/rss/articles/CBMijgFBVV95cUxQVkdFMHdiWEUyZVZzMkdhUS1aZ2FTZzVHaXk1TjJiaUNwdkdXbGpoNDI4V2VCQzNvbG1uaEQtYUhuRjZSRHJlVzJWY2k1cXNfOWhBQmE1X3R3UWZ1akh6ZTFZTXdRVF8xYm5GeW0xTGJTZnR3ampqUEktbFpSTHRoemtvV2xZYVpDd2otS0ZR?oc=5)
 - **55** 🇺🇸 **Real Housewives star honeymoon fall** — A 'Real Housewives of Beverly Hills' star suffered a severe three-story fall during her honeymoon and was airlifted to a hospital.
   - Angle: Real Housewives star airlifted to hospital after horror honeymoon fall from third floor · Show: reality star photos
   - 2 outlets · first report 12 h ago · [news](https://news.google.com/rss/articles/CBMivgFBVV95cUxQdlJlSkNVM3Q2N1VYbE5wWGtESkdwOWY5Qy1abENyWUQtUmgwdE9jS1ZvRm5EUlQzNUZ1azJaaVg5eEl6bmJEYVdWR2p4R0dYczBVOFZGZTZ4ekxWVXpVWWs0OTh2VHJEWTJSdDFlbEFndlVjdDFaWTdzWGlZUEZrZGhPMGowVmladE9Dd092b0tHUlVsMkZiTHF2T2VmV1JUUTdfY3RLVjFMektlbWU1SzRxMXY2VTdUelFOdEtn?oc=5)
-- **55** 🇺🇸 **Real Housewives star hospitalized fall** — A Real Housewives of Beverly Hills star was airlifted to the hospital following a harrowing three-story fall on her honeymoon.
-  - Angle: Real Housewives Star Airlifted to Hospital After Horrific Three-Story Fall on Honeymoon · Show: celebrity photos
-  - 2 outlets · first report 10 h ago · [news](https://news.google.com/rss/articles/CBMijgFBVV95cUxQVkdFMHdiWEUyZVZzMkdhUS1aZ2FTZzVHaXk1TjJiaUNwdkdXbGpoNDI4V2VCQzNvbG1uaEQtYUhuRjZSRHJlVzJWY2k1cXNfOWhBQmE1X3R3UWZ1akh6ZTFZTXdRVF8xYm5GeW0xTGJTZnR3ampqUEktbFpSTHRoemtvV2xZYVpDd2otS0ZR?oc=5)
 - **49** 🇺🇸 **Ray Gunn Brad Bird Rotten Tomatoes** — Brad Bird's 'Ray Gunn' sets a new Rotten Tomatoes audience score record and arrives on Netflix with character posters.
   - Angle: Brad Bird's 'Ray Gunn' Sets New Rotten Tomatoes Audience Score Record · Show: movie character posters
-  - 3 outlets · first report 4 h ago · [news](https://www.forbes.com/sites/timlammers/2026/12/19/ray-gunn-sets-new-rotten-tomatoes-audience-score-record-for-brad-bird/)
+  - 3 outlets · first report 5 h ago · [news](https://www.forbes.com/sites/timlammers/2026/12/19/ray-gunn-sets-new-rotten-tomatoes-audience-score-record-for-brad-bird/)
 - **47** 🇺🇸 **Former Mets infielder Mike Phillips dies at 76** — Former MLB star and New York Mets infielder Mike Phillips has died at age 76 after suffering a heart attack.
   - Angle: Former Mets Infielder Mike Phillips Dies at 76 · Show: photos
-  - 4 outlets · first report 42 h ago · [news](https://news.google.com/rss/articles/CBMilgFBVV95cUxQY1BXanQzYUZBa2NWMTJkZThwQlNxUFU4UFpBZTh4dHhZRDJzTDhDaURHZzl0RS1EY1VZUWZzbnlXWUp2U1pZLXE0NjNuai1UcGx3aFZyNnhPaXNDcE50TlZuOHgxZFduZDBwTVRicElEVmRzeE1IbldTTVYxNlpKUjgyZ2FVU2U3bjhMeUsxUXZwb3hfNHc?oc=5)
+  - 4 outlets · first report 43 h ago · [news](https://news.google.com/rss/articles/CBMilgFBVV95cUxQY1BXanQzYUZBa2NWMTJkZThwQlNxUFU4UFpBZTh4dHhZRDJzTDhDaURHZzl0RS1EY1VZUWZzbnlXWUp2U1pZLXE0NjNuai1UcGx3aFZyNnhPaXNDcE50TlZuOHgxZFduZDBwTVRicElEVmRzeE1IbldTTVYxNlpKUjgyZ2FVU2U3bjhMeUsxUXZwb3hfNHc?oc=5)
 - **41** 🇺🇸 **Landman season 3 cast changes** — Landman Season 3 officially confirms star-studded cast changes with Tommy Norris facing a new rival.
   - Angle: Landman Season 3 Officially Confirms Major Cast Changes · Show: cast photos
   - 3 outlets · first report 42 h ago · [news](https://collider.com/taylor-sheridan-landman-season-3-cast-change-pay-raises/)

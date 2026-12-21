@@ -1,17 +1,23 @@
-# News board — Mon 21 Dec 11:56 Vilnius
+# News board — Mon 21 Dec 12:25 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## OTHER
+- **76** 🇺🇸 🎥 **JD Vance booed AmericaFest** — Vice President-elect JD Vance was booed and heckled by young conservatives and Trump loyalists during an appearance at Turning Point USA's AmericaFest in Phoenix.
+  - Angle: JD Vance booed and heckled by conservatives at AmericaFest conference · Show: convention hall stage booing · Next: Conference aftermath statements
+  - 3 outlets · first report 1 h ago · YT best: Fox News 123K in 8.9h · [news](https://www.bbc.com/news/articles/c933g3k08dd7o)
 - **74** 🎥 **Israel government protests violent** — Thousands protested in Tel Aviv against Israel's new government, with demonstrations turning violent.
   - Angle: Violent Protests Erupt in Tel Aviv Against Israel's New Government · Show: violent street clashes
   - 0 outlets · first report 14 h ago · YT best: Eyewitness News ABC7NY 181K in 13h · [news](https://youtu.be/MW9b4UJ1ZPI)
 - **72** 🇺🇸 📹 **Avengers Doomsday ending and infinity vision** — Fans search for meaning behind Avengers: Doomsday's divisive ending and post-credits scene.
   - Angle: Avengers: Doomsday Ending Explained and Infinity Vision Details · Show: movie poster and scene stills
-  - 3 outlets · first report 27 h ago · YT best: keramagz 78K in 6.8h · [news](https://www.engadget.com/2351268/disney-infinity-vision-is-the-only-good-thing-to-come-out-of-avengers-doomsday/)
+  - 3 outlets · first report 28 h ago · YT best: keramagz 78K in 6.8h · [news](https://www.engadget.com/2351268/disney-infinity-vision-is-the-only-good-thing-to-come-out-of-avengers-doomsday/)
+- **72** 🇺🇸 📹 **Plaza Hotel NYC close renovations** — The iconic Plaza Hotel in New York City, featured in Home Alone 2, announced plans to close for 4 years for extensive renovations.
+  - Angle: Famous New York City Plaza Hotel to close for 4 years for massive renovations · Show: Plaza Hotel exterior · Next: Renovation start date
+  - 0 outlets · first report 35 h ago · YT best: CBS News 678K in 33.9h · [news](https://youtu.be/Au6Az76MDUI)
 - **72** 🇺🇸 📹 **The Plaza hotel NYC closing** — The iconic Plaza hotel in New York City announces a 4-year closure for major renovations.
   - Angle: The Plaza, New York City Hotel to Close for 4 Years for Renovations · Show: Plaza hotel exterior
-  - 0 outlets · first report 34 h ago · YT best: CBS News 543K in 25.7h · [news](https://youtu.be/Au6Az76MDUI)
+  - 0 outlets · first report 35 h ago · YT best: CBS News 543K in 25.7h · [news](https://youtu.be/Au6Az76MDUI)
 - **57** 📹 📨 sent **Bangladesh clashes 7 dead** — The death toll rose to 7 after political activists and law enforcers clashed during a lockdown in Gopalganj and Madaripur.
   - Angle: Death Toll Rises to 7 in Violent Clashes During Bangladesh Lockdown · Show: street clashes and protests · Next: security situation update
   - 11 outlets · first report 45 h ago · [news](https://news.google.com/rss/articles/CBMiqgFBVV95cUxObWROTnRnUF9XRkU1UVJCcmpIZkRROGRieTBWNFcxRlNkQWdlZTRQRElJV3Jrd3NLMEFaVzRja0hDYVZOOHpxN0VGSEFrZXV4REZrMlJOVHhvZUFTYjFPQWZLbmhNZEMtbUdDUkNncmVnQkxNQXRiUFNTZzVNQnRvV3R1eXZwNy1rMWk5M2RLVzNTY3ZkYlFDd3FoSzk4VXJsVjB0YUxIWlREQQ?oc=5)
@@ -26,7 +32,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 7 outlets · first report 30 h ago · [news](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQUptWUo5TXpXVUlnWTdBRXczNDZpUlpWSG5BbFJUZk5ZMzFQTFNSU0JFT2loTVZQT1J0a0JObGtNVS1IeFdZMkZWcFNHYV8yMElIXzRubW5Pd21rVi1DeHJQSUhGbjhtcXB0TlNSSnZScWE3dVVXcWtBUjZEdlBUTEVpeFJLSFByM1QyeUtuLS1FYmhyUzF6MXdIeWktb2JxQnBpMDdDeC1nVU5fZk82UmFmckdBM1phUlJYcVdMWFNyRmY3MDRZTg?oc=5)
 - **43** 📹 **Bangladesh Awami League clashes death toll** — Death toll rises to nine in violent clashes during Awami League road blockades and lockdown in Bangladesh, with 50 injured.
   - Angle: Death Toll Rises To Nine In Violent Clashes During Awami League Lockdown In Bangladesh · Show: street clash footage
-  - 12 outlets · first report 44 h ago · [news](https://news.google.com/rss/articles/CBMiqgFBVV95cUxObWROTnRnUF9XRkU1UVJCcmpIZkRROGRieTBWNFcxRlNkQWdlZTRQRElJV3Jrd3NLMEFaVzRja0hDYVZOOHpxN0VGSEFrZXV4REZrMlJOVHhvZUFTYjFPQWZLbmhNZEMtbUdDUkNncmVnQkxNQXRiUFNTZzVNQnRvV3R1eXZwNy1rMWk5M2RLVzNTY3ZkYlFDd3FoSzk4VXJsVjB0YUxIWlREQQ?oc=5)
+  - 12 outlets · first report 45 h ago · [news](https://news.google.com/rss/articles/CBMiqgFBVV95cUxObWROTnRnUF9XRkU1UVJCcmpIZkRROGRieTBWNFcxRlNkQWdlZTRQRElJV3Jrd3NLMEFaVzRja0hDYVZOOHpxN0VGSEFrZXV4REZrMlJOVHhvZUFTYjFPQWZLbmhNZEMtbUdDUkNncmVnQkxNQXRiUFNTZzVNQnRvV3R1eXZwNy1rMWk5M2RLVzNTY3ZkYlFDd3FoSzk4VXJsVjB0YUxIWlREQQ?oc=5)
 - **43** 📹 **Bangladesh Gopalganj Madaripur political clashes death toll** — The death toll rose to 7 with 50 injured following violent clashes between banned Awami League activists and law enforcement in Bangladesh.
   - Angle: Death Toll Rises to Seven in Clashes During Awami League Lockdown in Bangladesh · Show: street clashes aftermath · Next: Official government security statement
   - 13 outlets · first report 45 h ago · [news](https://news.google.com/rss/articles/CBMiqgFBVV95cUxObWROTnRnUF9XRkU1UVJCcmpIZkRROGRieTBWNFcxRlNkQWdlZTRQRElJV3Jrd3NLMEFaVzRja0hDYVZOOHpxN0VGSEFrZXV4REZrMlJOVHhvZUFTYjFPQWZLbmhNZEMtbUdDUkNncmVnQkxNQXRiUFNTZzVNQnRvV3R1eXZwNy1rMWk5M2RLVzNTY3ZkYlFDd3FoSzk4VXJsVjB0YUxIWlREQQ?oc=5)

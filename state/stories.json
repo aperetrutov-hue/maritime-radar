@@ -33,42 +33,6 @@
   "topic": "Car crashes into cemetery",
   "us": false
  },
- "a-guarda-vessel-cocaine-seizure": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-14T10:10:37+00:00",
-  "brk_score": 50,
-  "eff": -14,
-  "first_seen": "2026-12-14T10:10:37+00:00",
-  "headlines": [
-   "National Police Seizes 5,581 Kilos of Cocaine Hidden in a Vessel at a Shipyard in A Guarda"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-14T10:10:37+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9SN3NITTVtbUxwQ0ViS3hudzVHalM1bm9saTl3bktHRVZWMTlCSHlZTF82YVEyLXRFeC1XOUozeXFnVEtObTZ3dHBxRWIybTdkSmk4ZURQaVVkSUN1MlUwbmRHM2JmREc2SUVra2NEZmFyeExKQl9HTmlIelF0UQ?oc=5",
-   "published": "2026-12-14T07:53:47+00:00",
-   "title": "National Police Seizes 5,581 Kilos of Cocaine Hidden in a Vessel at a Shipyard in A Guarda"
-  },
-  "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9SN3NITTVtbUxwQ0ViS3hudzVHalM1bm9saTl3bktHRVZWMTlCSHlZTF82YVEyLXRFeC1XOUozeXFnVEtObTZ3dHBxRWIybTdkSmk4ZURQaVVkSUN1MlUwbmRHM2JmREc2SUVra2NEZmFyeExKQl9HTmlIelF0UQ?oc=5",
-  "names": [],
-  "one_line": "National Police seize over 5,500 kilos of cocaine hidden inside a vessel at a shipyard in A Guarda.",
-  "recent": [
-   {
-    "published": "2026-12-14T07:53:47+00:00",
-    "source": "Puente de Mando",
-    "trade": false
-   }
-  ],
-  "score": 50,
-  "sources": [
-   "Puente de Mando"
-  ],
-  "title": "National Police Seizes 5,581 Kilos of Cocaine Hidden in a Vessel at a Shipyard in A Guarda",
-  "topic": "Cocaine seized in shipyard vessel",
-  "us": false
- },
  "abandoned-building-arson-investigation": {
   "alerted": null,
   "big_sent": false,
@@ -17079,6 +17043,41 @@
   "topic": "Highway 1 bridge crash",
   "us": true
  },
+ "highway-120-milk-tanker-crash": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-21T10:25:51+00:00",
+  "brk_score": 20,
+  "first_seen": "2026-12-21T10:25:51+00:00",
+  "headlines": [
+   "Driver Killed in Crash With Milk Tanker Big Rig on Highway 120 at French Camp Road Near Ripon"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-21T10:25:51+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNk5sMlZhUFpZa3VsYTlHRHhnT1lFbzM3X2ZWVjdPZXFoektHTFNEcXhkaHpXV2Q4RGhVVWxQYXRaMTBYWlQ4aU9zel9ETHA1YS15eW8zRTZjdTJ2MHEyWjVoaFhKSGhrMkYzV1pxdnpReC1RalV1cmRWVkF2bTRlLTNDcTNsYzdGYlZ5TmcwLWxIRXR3X1ZDLU1CRTZLZUVhdmM0RW54dk9wMmdoNXpseHRGdw?oc=5",
+   "published": "2026-12-21T09:23:27+00:00",
+   "title": "Driver Killed in Crash With Milk Tanker Big Rig on Highway 120 at French Camp Road Near Ripon"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNk5sMlZhUFpZa3VsYTlHRHhnT1lFbzM3X2ZWVjdPZXFoektHTFNEcXhkaHpXV2Q4RGhVVWxQYXRaMTBYWlQ4aU9zel9ETHA1YS15eW8zRTZjdTJ2MHEyWjVoaFhKSGhrMkYzV1pxdnpReC1RalV1cmRWVkF2bTRlLTNDcTNsYzdGYlZ5TmcwLWxIRXR3X1ZDLU1CRTZLZUVhdmM0RW54dk9wMmdoNXpseHRGdw?oc=5",
+  "names": [],
+  "one_line": "A driver was killed in a crash with a milk tanker big rig on Highway 120.",
+  "recent": [
+   {
+    "published": "2026-12-21T09:23:27+00:00",
+    "source": "Carrazco Law",
+    "trade": false
+   }
+  ],
+  "score": 20,
+  "sources": [
+   "Carrazco Law"
+  ],
+  "title": "Driver Killed in Crash With Milk Tanker Big Rig on Highway 120 at French Camp Road Near Ripon",
+  "topic": "Highway 120 milk tanker crash",
+  "us": true
+ },
  "highway-544-traffic-crash": {
   "alerted": null,
   "big_sent": false,
@@ -30967,40 +30966,6 @@
   "topic": "Overdue sailing vessel tow discussion",
   "us": true
  },
- "overseas-worker-car-crash-australia": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -54,
-  "first_seen": "2026-12-14T10:10:37+00:00",
-  "headlines": [
-   "Parents of overseas worker killed in crash regret letting her come to Australia"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-14T10:10:37+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQTZOMXN5anNUb1BLandYcHdrVWtKcVpuMlJMQWI1WFVvejVIMW9zUk5EM3lhX0NJQUhXaXRtRkNWb3JVSmg1emVkbWxZNzVweFIwZFdOTGs4dkxCSF9zeVozNjdQVnUxTVh2TWdZbkYxWDVjOTRaLUVlcHR3aWY5OXY3ZHAxV2N6MGpHb2IxdHNlMFJ5d3h2bGNXVDVGZ0d1ekRzQTRSSQ?oc=5",
-   "published": "2026-12-14T08:10:38+00:00",
-   "title": "Parents of overseas worker killed in crash regret letting her come to Australia"
-  },
-  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQTZOMXN5anNUb1BLandYcHdrVWtKcVpuMlJMQWI1WFVvejVIMW9zUk5EM3lhX0NJQUhXaXRtRkNWb3JVSmg1emVkbWxZNzVweFIwZFdOTGs4dkxCSF9zeVozNjdQVnUxTVh2TWdZbkYxWDVjOTRaLUVlcHR3aWY5OXY3ZHAxV2N6MGpHb2IxdHNlMFJ5d3h2bGNXVDVGZ0d1ekRzQTRSSQ?oc=5",
-  "names": [],
-  "one_line": "Parents express regret after an overseas worker is killed in an Australian crash.",
-  "recent": [
-   {
-    "published": "2026-12-14T08:10:38+00:00",
-    "source": "ABC News & Headlines – Australian Broadcasting Corporation",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "ABC News & Headlines – Australian Broadcasting Corporation"
-  ],
-  "title": "Parents of overseas worker killed in crash regret letting her come to Australia",
-  "topic": "Overseas worker crash Australia",
-  "us": false
- },
  "oyarifa-madina-road-accident": {
   "alerted": null,
   "big_sent": false,
@@ -33175,40 +33140,6 @@
   "title": "Four people aboard sinking boat rescued near Port Tampa Bay",
   "topic": "Four rescued from sinking boat",
   "us": true
- },
- "portchester-motorcycle-car-crash": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -54,
-  "first_seen": "2026-12-14T10:10:37+00:00",
-  "headlines": [
-   "Motorcyclist suffers serious injuries after crash with car in Portchester"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-14T10:10:37+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQLThBQTFtdDFDRVNuSUI0ZGpmZnIxMGo3UE9qWTBRUW5mRUliek9wUTd6YkM5NGN4R0RWUXNmOWdobE1PQ0tLUFQ0LWdkMEdVUlNSOEpLcUY4cm93Sjk4T2F3UHdXV1oxUXB0MjhlQ0s3UHg5TnEzckMxUl9mV3h3VUp6SExoMmFBWTZRaGNHYkphMjhCcjNyZg?oc=5",
-   "published": "2026-12-14T09:35:39+00:00",
-   "title": "Motorcyclist suffers serious injuries after crash with car in Portchester"
-  },
-  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQLThBQTFtdDFDRVNuSUI0ZGpmZnIxMGo3UE9qWTBRUW5mRUliek9wUTd6YkM5NGN4R0RWUXNmOWdobE1PQ0tLUFQ0LWdkMEdVUlNSOEpLcUY4cm93Sjk4T2F3UHdXV1oxUXB0MjhlQ0s3UHg5TnEzckMxUl9mV3h3VUp6SExoMmFBWTZRaGNHYkphMjhCcjNyZg?oc=5",
-  "names": [],
-  "one_line": "A motorcyclist suffers serious injuries in a collision with a car in Portchester.",
-  "recent": [
-   {
-    "published": "2026-12-14T09:35:39+00:00",
-    "source": "Daily Echo",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "Daily Echo"
-  ],
-  "title": "Motorcyclist suffers serious injuries after crash with car in Portchester",
-  "topic": "Motorcycle car crash Portchester",
-  "us": false
  },
  "portland-campus-medical-response": {
   "alerted": null,
@@ -36879,42 +36810,6 @@
   "topic": "Senegal migrant boat rescue",
   "us": true
  },
- "senegal-navy-migrant-rescue-dakar": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-14T10:20:17+00:00",
-  "brk_score": 30,
-  "eff": -34,
-  "first_seen": "2026-12-14T10:20:17+00:00",
-  "headlines": [
-   "The Senegalese Navy rescues 173 migrants on a vessel south of Dakar"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-14T10:20:17+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVWRvd0J0Skt4NHFaR1lRUE93Q1R5NEF0cWtzLVJMdFZ5aGcxeDcwclZaYmE4REczTlluQVdHSUhSNWxWaWZYRmRnUGQtSVIxOXJ5UnlON01vTTBEYk1VRU1IajMwTkJ4c3hERS1JNFZJRVZySXU4MnM3Z3lyU2dHR1NWdEdqNTNQS3BDUjN1QnhWZ3Jsd3RxcXBGSmhCaFp2OVZWYjd5TnJDUXlKemRv0gG0AUFVX3lxTE1iSUxoMWdRclN1bEpYc1drSGJFMXM4bjhJa1ZmbkwzVjBqb2wyZUVjdW9NczVreHJlTk8wRUJTR25BclZmRlMwV0EwbGExUXV0QUlrWkFkMzdCSlFwSXgzSGkzbjNTRnlsUHNVZ0lWdXl3NUpyR0hzQjV5SlVOZWVNRFVLck5RcTU5ZXc0SEg2SFY0a1pDdnhHaFNTai1xR0lzSmVBNzQyRWdOX3ItWUd4QTg4Xw?oc=5",
-   "published": "2026-12-14T09:56:28+00:00",
-   "title": "The Senegalese Navy rescues 173 migrants on a vessel south of Dakar"
-  },
-  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVWRvd0J0Skt4NHFaR1lRUE93Q1R5NEF0cWtzLVJMdFZ5aGcxeDcwclZaYmE4REczTlluQVdHSUhSNWxWaWZYRmRnUGQtSVIxOXJ5UnlON01vTTBEYk1VRU1IajMwTkJ4c3hERS1JNFZJRVZySXU4MnM3Z3lyU2dHR1NWdEdqNTNQS3BDUjN1QnhWZ3Jsd3RxcXBGSmhCaFp2OVZWYjd5TnJDUXlKemRv0gG0AUFVX3lxTE1iSUxoMWdRclN1bEpYc1drSGJFMXM4bjhJa1ZmbkwzVjBqb2wyZUVjdW9NczVreHJlTk8wRUJTR25BclZmRlMwV0EwbGExUXV0QUlrWkFkMzdCSlFwSXgzSGkzbjNTRnlsUHNVZ0lWdXl3NUpyR0hzQjV5SlVOZWVNRFVLck5RcTU5ZXc0SEg2SFY0a1pDdnhHaFNTai1xR0lzSmVBNzQyRWdOX3ItWUd4QTg4Xw?oc=5",
-  "names": [],
-  "one_line": "The Senegalese Navy rescued 173 migrants from a vessel south of Dakar.",
-  "recent": [
-   {
-    "published": "2026-12-14T09:56:28+00:00",
-    "source": "Demócrata",
-    "trade": false
-   }
-  ],
-  "score": 30,
-  "sources": [
-   "Demócrata"
-  ],
-  "title": "The Senegalese Navy rescues 173 migrants on a vessel south of Dakar",
-  "topic": "Senegalese Navy migrant rescue",
-  "us": false
- },
  "senegalese-survivor-migrant-crossing": {
   "alerted": null,
   "big_sent": false,
@@ -40015,40 +39910,6 @@
   ],
   "title": "New Zealand accident investigators call for stronger coastal shipping oversight after barge grounding",
   "topic": "New Zealand barge grounding report",
-  "us": false
- },
- "taiwan-bird-flu-vaccine-smuggling": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -44,
-  "first_seen": "2026-12-14T10:10:37+00:00",
-  "headlines": [
-   "Taiwan Coast Guard breaks up bird flu vaccine smuggling ring"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-14T10:10:37+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE44WmFzVllwVHpSaE1hUHhsVWcyWWVIVXZOak5sLUNpejI4OXlfNDJ1OVRaSWowVEZtT1Z5dThIZWg2SW15Mkh1TWRqT1YtdERDN2NyV0d6RWc?oc=5",
-   "published": "2026-12-14T09:55:00+00:00",
-   "title": "Taiwan Coast Guard breaks up bird flu vaccine smuggling ring"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE44WmFzVllwVHpSaE1hUHhsVWcyWWVIVXZOak5sLUNpejI4OXlfNDJ1OVRaSWowVEZtT1Z5dThIZWg2SW15Mkh1TWRqT1YtdERDN2NyV0d6RWc?oc=5",
-  "names": [],
-  "one_line": "Taiwan Coast Guard breaks up an illegal bird flu vaccine smuggling ring.",
-  "recent": [
-   {
-    "published": "2026-12-14T09:55:00+00:00",
-    "source": "Taiwan News",
-    "trade": false
-   }
-  ],
-  "score": 20,
-  "sources": [
-   "Taiwan News"
-  ],
-  "title": "Taiwan Coast Guard breaks up bird flu vaccine smuggling ring",
-  "topic": "Taiwan vaccine smuggling ring",
   "us": false
  },
  "taiwan-cga-auctions-chinese-vessel": {

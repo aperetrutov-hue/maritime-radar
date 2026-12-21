@@ -1,5 +1,5 @@
 {
- "ai_calls": 124,
+ "ai_calls": 142,
  "alerts": [],
  "blocked": [
   {
@@ -216,6 +216,16 @@
    "conf": 95,
    "reason": "Tanker sunk following a drone attack in the Red Sea region",
    "title": "vessel-mt-lilac-sinks-in-red-sea-after-drone-attack-pakistani-engineer-among-four-crew-missing Archives"
+  },
+  {
+   "conf": 100,
+   "reason": "Projectile attack on Jazan port connected to ongoing regional armed conflict",
+   "title": "Filipino worker killed as projectile hits Saudi Jazan port"
+  },
+  {
+   "conf": 95,
+   "reason": "Attacks on Gulf shipping linked to regional conflict and maritime security threats",
+   "title": "Fresh wave of attacks threatens Gulf shipping and seafarer safety"
   }
  ],
  "items": [
@@ -806,6 +816,13 @@
    "story": "tonga-cruise-ship-emergency-stop",
    "title": "Cruise ship patient transfer footage emerges as Tonga’s Sunday laws face renewed scrutiny",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "highway-120-milk-tanker-crash",
+   "title": "Driver Killed in Crash With Milk Tanker Big Rig on Highway 120 at French Camp Road Near Ripon",
+   "us": true
   }
  ],
  "morning_sent": true,
