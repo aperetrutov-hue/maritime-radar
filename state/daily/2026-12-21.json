@@ -1,5 +1,5 @@
 {
- "ai_calls": 135,
+ "ai_calls": 136,
  "alerts": [],
  "blocked": [
   {
@@ -246,6 +246,11 @@
    "conf": 90,
    "reason": "US military strikes on alleged drug boats categorized under military operations against armed targets.",
    "title": "US Executes Seven People in Three Days of Boat Strikes"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Strait of Hormuz Latest: Two More Ships Struck and Set Ablaze as Attacks Choke World's Vital Oil Route"
   }
  ],
  "items": [
@@ -913,6 +918,48 @@
    "story": "saudi-linked-tanker-sinks-djibouti",
    "title": "Sri Lanka coordinates rescue of 23 seafarers from fire-hit tanker",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "social-media-post",
+   "title": "Gen Z tells the story of their heroic grandfather.",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "coast-guard-cocaine-seizure-pacific",
+   "title": "Coast Guard Cutter charles Sexton stops 2 suspected drug vessels at sea",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "nagaur-tourist-bus-tanker-collision",
+   "title": "Dashcam Captures Super Metro Bus Crashing at Fort Ternan After Risky Overtaking Attempt",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "old-bethpage-commercial-building-fire",
+   "title": "Crews work to put out flames as fire tears through abandoned building in Camden",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "social-media-post",
+   "title": "Newly found tape reveals a creepier 1970s Woody the Talking Tree",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "norwegian-cruise-line-60th-birthday",
+   "title": "15 Royal Caribbean Perks Most Passengers Never Actually Use",
+   "us": true
   }
  ],
  "morning_sent": true,

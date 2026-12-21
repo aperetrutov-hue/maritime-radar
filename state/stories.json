@@ -447,42 +447,6 @@
   "topic": "Aganan Flyover southbound lane",
   "us": false
  },
- "ai-locate-british-shipwreck": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-14T10:39:33+00:00",
-  "brk_score": 55,
-  "eff": -8,
-  "first_seen": "2026-12-14T10:39:33+00:00",
-  "headlines": [
-   "AI helps locate the likely wreck of a British ship that sank 109 years ago"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-14T10:39:33+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1WWk9qY3BTbUx6aHhGbU1ZWVBNY0F4eUg2RVZFeUlsTjlMT2pHU2VLSmhaS3FqdjZIZ2JHUDJaUUd4aGpTVWFJMw?oc=5",
-   "published": "2026-12-14T10:31:00+00:00",
-   "title": "AI helps locate the likely wreck of a British ship that sank 109 years ago"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1WWk9qY3BTbUx6aHhGbU1ZWVBNY0F4eUg2RVZFeUlsTjlMT2pHU2VLSmhaS3FqdjZIZ2JHUDJaUUd4aGpTVWFJMw?oc=5",
-  "names": [],
-  "one_line": "Artificial intelligence has helped locate the likely wreck of a British ship that sank 109 years ago.",
-  "recent": [
-   {
-    "published": "2026-12-14T10:31:00+00:00",
-    "source": "NEWS.am TECH",
-    "trade": false
-   }
-  ],
-  "score": 55,
-  "sources": [
-   "NEWS.am TECH"
-  ],
-  "title": "AI helps locate the likely wreck of a British ship that sank 109 years ago",
-  "topic": "AI locates historic shipwreck",
-  "us": false
- },
  "aida-cruises-booking-system-outage": {
   "alerted": null,
   "big_sent": false,
@@ -8185,7 +8149,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-21T10:37:21+00:00",
+  "brk_at": "2026-12-21T10:55:18+00:00",
   "brk_score": 70,
   "checked_old": "2026-02-05T08:00:00+00:00",
   "eff": 70,
@@ -8194,17 +8158,20 @@
    "Coast Guard Seizes Over 330,000 Pounds of Cocaine in Pacific Operation",
    "Christmas lights and Santa hats concealed sinister secret aboard boat intercepted off California coast",
    "US Coast Guard seizes 5,650 kg of cocaine in Eastern Pacific",
-   "Florida Coast Guard seizes 2,400 pounds of suspected marijuana near Bahamas"
+   "Florida Coast Guard seizes 2,400 pounds of suspected marijuana near Bahamas",
+   "Coast Guard Cutter charles Sexton stops 2 suspected drug vessels at sea"
   ],
   "hot": null,
-  "last_seen": "2026-12-21T10:37:21+00:00",
+  "last_seen": "2026-12-21T10:55:18+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiogNBVV95cUxPMFk2S1d3UTlnWTM3ZmFrVmkzR2FoWFV1QVFLNmVaaUFOd2dmN3NaZHRuUkhPVTdRNDA0MlpZRXQ2UTRhVFUyT0RhcjhwRkRRQ19HNnJwV0VIY0JaLThYX3hCdkxReXpkNjZ0c0x4NjA5eE5VVjMyN1VjcUR2eHhqLWJTNjg4ZVc2bTd0d3pMZ1h5cjVWUzJORXREalNiZklZb2FfU3A4MnBNSi10WDBqUjN6SWkzSGwwTk84aEZFUi1VU3k1U2xROUQ1V05TQUJrTEowNUpVTzJtYjAwV3hfU1RWSnU1ZWhRUWozTmJUNUxVWXJRMVYxWGhjYWNpWWc2T2RkWEFyNXhvdTIwWXFDQzVoNFlIZ3NKNmlXQzc5TWJJamQ4dk14dGFVNkcwRl9Vd3pVUDhKb0J0V0VFOXh1aHkyb0ZrWUhmZFMyVlZVY1FJaEN1VUlzNTJaWTlGMFBBNnJqa2xpTGZhcTNNYjR6SWtQT2xhUWRqeXpJUVc0U1ZHZURhR1hTRXdyc2FlZDhNVXVTVkx5R3ZZR1BvaUlBdjB3?oc=5",
-   "published": "2026-12-21T05:38:15+00:00",
-   "title": "Florida Coast Guard seizes 2,400 pounds of suspected marijuana near Bahamas"
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9RbFVzS2xVQzRjdXJGemt1RFpkLXA0Qk9EaUhsb1pySEt2dkpEQkhRcS1fdHRQY1VxRWR5OTJpZEJuUTNxYUNUN3Z3dTA2WDBza1poSXBDWWNTRWVEeTk5VWtiZzlsXzNHNWRBUWk5QTNaTHhhSnc?oc=5",
+   "published": "2026-12-21T09:03:55+00:00",
+   "title": "Coast Guard Cutter charles Sexton stops 2 suspected drug vessels at sea"
   },
   "link": "https://www.bairdmaritime.com/security/non-naval-security/coast-guard/coast-guard-pacific-cocaine-seizure",
-  "names": [],
+  "names": [
+   "Charles Sexton"
+  ],
   "one_line": "The US Coast Guard seized 5,650 kilograms of cocaine in the Eastern Pacific.",
   "recent": [
    {
@@ -8216,6 +8183,11 @@
     "published": "2026-12-21T05:38:15+00:00",
     "source": "WPEC",
     "trade": false
+   },
+   {
+    "published": "2026-12-21T09:03:55+00:00",
+    "source": "United States Coast Guard News (.mil)",
+    "trade": false
    }
   ],
   "score": 70,
@@ -8224,7 +8196,8 @@
    "New York Post",
    "NY Post tag coast-guard",
    "Baird Maritime",
-   "WPEC"
+   "WPEC",
+   "United States Coast Guard News (.mil)"
   ],
   "started": "2026-02-05T08:00:00+00:00",
   "title": "US Coast Guard seizes 5,650 kg of cocaine in Eastern Pacific",
@@ -9482,52 +9455,6 @@
   "topic": "Containership Ambition grounds in Western Scheldt",
   "us": false
  },
- "containership-ambition-grounding-western-scheldt": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-14T10:29:55+00:00",
-  "brk_score": 65,
-  "checked_old": null,
-  "eff": 2,
-  "first_seen": "2026-12-14T10:29:55+00:00",
-  "headlines": [
-   "Containership Ambition Runs Aground in the Western Scheldt, Later Refloated",
-   "Grounded container ship refloated in Western Scheldt following major salvage operation"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-14T10:39:33+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNaWs2dHg2VHlSNGwtd2RDY2lhWGRZRUZIejlxRGVOeVNEcXhmWnlqUnlRRnlOUmFSTllfRnhmQm9WbUhOVGl5NDJuaEZ0b3BOdzg0NlZrRjZ5SE95NWNEemQwdGxhWFB1U3hsZ3N3S3c0VG5WRzNtQjl4TkdiQ0liNENXTFh6b0pHS0FXeTlzb3M3cUxCMlR1Z2VCVkN5bTA0blNwUDl0b0txWEY0NzVN?oc=5",
-   "published": "2026-12-14T10:34:55+00:00",
-   "title": "Grounded container ship refloated in Western Scheldt following major salvage operation"
-  },
-  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMkZMQklIUlliWExwdDNzSjRlelZDUVVwRXRlRHFvT2E5ZS16QUxIYjNPLW5RUHIyVHQxQWhSb0Y5QURqbmNPMHhZZnR0VVpSNmV4blR1NDhMU1ZHV1l0MmhodWh0ZXozY21iZzFYWW5wc2w0allOd1AzRHBmMlVzNU5UdWZQLVBSLVZpTFpBaElXYUc3ZkpQQ3dqREYxaGJlSGpTYVNFTmFvZ2piZnJNNGd0di1KLTRJVldlVWNn?oc=5",
-  "names": [
-   "Ambition"
-  ],
-  "one_line": "Containership Ambition ran aground in the Western Scheldt before being successfully refloated.",
-  "recent": [
-   {
-    "published": "2026-12-14T05:55:20+00:00",
-    "source": "Data Portuaria",
-    "trade": false
-   },
-   {
-    "published": "2026-12-14T10:34:55+00:00",
-    "source": "safety4sea",
-    "trade": false
-   }
-  ],
-  "score": 65,
-  "sources": [
-   "Data Portuaria",
-   "safety4sea"
-  ],
-  "title": "Containership Ambition Runs Aground in the Western Scheldt, Later Refloated",
-  "topic": "Containership Ambition aground Western Scheldt",
-  "us": false
- },
  "contships-feeder-container-ships-order": {
   "alerted": null,
   "big_sent": false,
@@ -10584,40 +10511,6 @@
   ],
   "title": "Draw 1: Kyle Waddell 5, Joel Retornaz 6 (Final)",
   "topic": "Curling match final result",
-  "us": false
- },
- "daesan-port-cruise-tourism": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -48,
-  "first_seen": "2026-12-14T10:39:33+00:00",
-  "headlines": [
-   "Daesan Port Emerges as Gateway for West Coast Cruise Tourism"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-14T10:39:33+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcDFYTDRnOHlSY2RIel83QXpsbzZCN25ndlhqMG0wMjRmUnpNd2hJaTltVThZNHpYdnR0Z1FGc1BOdVVtVXBrQW5wbEpRSGw1REhEeGRIeEFpUVpncnlfUHd3OHllMzgzTnVVbHBrZ0FIUFhYbS1HQnBnRERUSVNQVF81emV3Mkc0dmN4RzR1VjZUM04zdExJZng0ZmJnQ1Y2TnZKbg?oc=5",
-   "published": "2026-12-14T04:16:04+00:00",
-   "title": "Daesan Port Emerges as Gateway for West Coast Cruise Tourism"
-  },
-  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcDFYTDRnOHlSY2RIel83QXpsbzZCN25ndlhqMG0wMjRmUnpNd2hJaTltVThZNHpYdnR0Z1FGc1BOdVVtVXBrQW5wbEpRSGw1REhEeGRIeEFpUVpncnlfUHd3OHllMzgzTnVVbHBrZ0FIUFhYbS1HQnBnRERUSVNQVF81emV3Mkc0dmN4RzR1VjZUM04zdExJZng0ZmJnQ1Y2TnZKbg?oc=5",
-  "names": [],
-  "one_line": "Daesan Port is developing as a new hub for West Coast cruise tourism.",
-  "recent": [
-   {
-    "published": "2026-12-14T04:16:04+00:00",
-    "source": "Seoul Economic Daily",
-    "trade": false
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "Seoul Economic Daily"
-  ],
-  "title": "Daesan Port Emerges as Gateway for West Coast Cruise Tourism",
-  "topic": "Daesan Port cruise tourism",
   "us": false
  },
  "dali-key-bridge": {
@@ -23891,40 +23784,6 @@
   "topic": "Titanic exhibition Liverpool",
   "us": true
  },
- "livestock-carrier-incidents-safety": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -28,
-  "first_seen": "2026-12-14T10:39:33+00:00",
-  "headlines": [
-   "Livestock carrier incidents raise concerns over maritime safety and animal welfare"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-14T10:39:33+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOb21JTDVlYlFXTXBIYW5KcU80dDZGVlFXdmc1V250a0hLejNGTWV3enRJZk5lVGl1eXRXQU9uSnhTQ19kZDVidVp1VVM3RGEtMEVtTm5fWGFRYmk3M1lDOGVIemNLTWJGQzc3cDFsWVdCQS1mWk1CSHJQa2l0ZTFtSXM4V2t1VVNGZUthUDdacTNoNG1jd3ExQnBVS1ZEZjFNZEhZVHA5MTZwQQ?oc=5",
-   "published": "2026-12-14T10:34:49+00:00",
-   "title": "Livestock carrier incidents raise concerns over maritime safety and animal welfare"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOb21JTDVlYlFXTXBIYW5KcU80dDZGVlFXdmc1V250a0hLejNGTWV3enRJZk5lVGl1eXRXQU9uSnhTQ19kZDVidVp1VVM3RGEtMEVtTm5fWGFRYmk3M1lDOGVIemNLTWJGQzc3cDFsWVdCQS1mWk1CSHJQa2l0ZTFtSXM4V2t1VVNGZUthUDdacTNoNG1jd3ExQnBVS1ZEZjFNZEhZVHA5MTZwQQ?oc=5",
-  "names": [],
-  "one_line": "Recent livestock carrier incidents have raised fresh concerns over maritime safety and animal welfare.",
-  "recent": [
-   {
-    "published": "2026-12-14T10:34:49+00:00",
-    "source": "safety4sea",
-    "trade": false
-   }
-  ],
-  "score": 35,
-  "sources": [
-   "safety4sea"
-  ],
-  "title": "Livestock carrier incidents raise concerns over maritime safety and animal welfare",
-  "topic": "Livestock carrier safety concerns",
-  "us": false
- },
  "local-matters-retirement": {
   "alerted": null,
   "big_sent": false,
@@ -26494,40 +26353,6 @@
   "topic": "Modesto electric motorbike crash",
   "us": true
  },
- "mol-wind-propulsion-bulk-carrier": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -33,
-  "first_seen": "2026-12-14T10:39:33+00:00",
-  "headlines": [
-   "MOL takes delivery of first bulk carrier combining two wind propulsion technologies"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-14T10:39:33+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZjJLUzBtS0NyUHZDbXlMeHZoclBZcWdGUlZpdUhnQ3RnOVFGS25YYlg5NlNxRmdVVFVBQVRVVTdoSlRoVWZRb1JRdFNtZlFTbDFBb01OZktTOFhsb2JELXlxTlZkVTZLWl9pWl9PNWpnWl9Pa3V4OVZMbERWMDVidUNQVHZEZmJJNHZITTY4X2lxTnNJY0JzLXBwV2ZYMDYtMnlBeXEyMkNZWnM?oc=5",
-   "published": "2026-12-14T10:34:01+00:00",
-   "title": "MOL takes delivery of first bulk carrier combining two wind propulsion technologies"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZjJLUzBtS0NyUHZDbXlMeHZoclBZcWdGUlZpdUhnQ3RnOVFGS25YYlg5NlNxRmdVVFVBQVRVVTdoSlRoVWZRb1JRdFNtZlFTbDFBb01OZktTOFhsb2JELXlxTlZkVTZLWl9pWl9PNWpnWl9Pa3V4OVZMbERWMDVidUNQVHZEZmJJNHZITTY4X2lxTnNJY0JzLXBwV2ZYMDYtMnlBeXEyMkNZWnM?oc=5",
-  "names": [],
-  "one_line": "MOL has taken delivery of its first bulk carrier combining two distinct wind propulsion technologies.",
-  "recent": [
-   {
-    "published": "2026-12-14T10:34:01+00:00",
-    "source": "safety4sea",
-    "trade": false
-   }
-  ],
-  "score": 30,
-  "sources": [
-   "safety4sea"
-  ],
-  "title": "MOL takes delivery of first bulk carrier combining two wind propulsion technologies",
-  "topic": "Wind propulsion bulk carrier delivery",
-  "us": false
- },
  "mombasa-cruise-market-europa-2": {
   "alerted": null,
   "big_sent": false,
@@ -27876,19 +27701,19 @@
   "eff": 20,
   "first_seen": "2026-12-19T16:08:48+00:00",
   "headlines": [
-   "Six Killed, 32 Injured in Nagaur Bus-Tanker Collision",
    "Six Killed, 32 Injured in Bus-Tanker Collision in Rajasthan",
    "PM Modi Expresses Grief Over Loss of Lives in Rajasthan’s Nagaur Road Accident",
    "Nigeria: At least 94 killed, 50 injured in fuel tanker explosion",
    "Rajasthan: Six persons killed in bus-tanker collision",
-   "Rajasthan: 6 people killed, 25 injured in road accident on NH between Jodhpur and Nagaur"
+   "Rajasthan: 6 people killed, 25 injured in road accident on NH between Jodhpur and Nagaur",
+   "Dashcam Captures Super Metro Bus Crashing at Fort Ternan After Risky Overtaking Attempt"
   ],
   "hot": null,
-  "last_seen": "2026-12-21T06:31:13+00:00",
+  "last_seen": "2026-12-21T10:55:18+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNmJOTFVKZ0J4ZEJ5RFpOMTlXdUVaaV9Ca3hKbzZqeVZnRnRBbW9JZmdIcXg4ZDZueUFXcUxjbkFOSkoxNFM1QVEwTXRqU1VUQ1dHMFBuXzJUb3RRWlhnbTBxcGhraTNaSE5qZ21iclNib2VVeWVYTnVYa0s0dG9nUUlvZkJfYWxGRVJ2SEE4dFpZNmZBanEyMQ?oc=5",
-   "published": "2026-12-21T01:17:08+00:00",
-   "title": "Rajasthan: Six persons killed in bus-tanker collision"
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOLTJGcHZ1V2lfaW4wb3JRMjBpRlVGcEV1UDBCOXdCVHVBT0kycS1fdmhNc1FyLVVqdVdZaTN3cW1wdHRVSnJHOExKclB4Q1hnOFhzeFJWcUYxeXBEMXp5VGFqOFVlcmZjT2llME5LaVpRYWQ5dzI4MzlteEZ6UkdYUE01SEFMTGh6X3VLZlBnR3ZKdTFoSjZkSzhUSGxUNk1zeE5HMjEyekNwN0h5WU8xenA1Vno?oc=5",
+   "published": "2026-12-21T10:49:59+00:00",
+   "title": "Dashcam Captures Super Metro Bus Crashing at Fort Ternan After Risky Overtaking Attempt"
   },
   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZE8tQXEwa3ZPS2M4QS1Ydmt5a3dmeU5wWkVUTG1iVnplbVQyT09WcHVCeHZmZno3YjkyX3BzLWJ2d2xSMGZGUXVhcTgwNU5kUFdoWk00RzdXTzJydEV0elUzeVIwYklSMXpFNGc3ek9MVXN1OGdjY2NGNXdZM2FyaWNjcXdwb1J0N3BFeg?oc=5",
   "names": [],
@@ -27897,6 +27722,11 @@
    {
     "published": "2026-12-21T01:17:08+00:00",
     "source": "The Shillong Times",
+    "trade": false
+   },
+   {
+    "published": "2026-12-21T10:49:59+00:00",
+    "source": "Uzalendo News",
     "trade": false
    }
   ],
@@ -27924,7 +27754,8 @@
    "G Plus News",
    "Hindusthan Samachar English",
    "News On AIR",
-   "The Shillong Times"
+   "The Shillong Times",
+   "Uzalendo News"
   ],
   "title": "PM Modi Expresses Grief Over Loss of Lives in Rajasthan’s Nagaur Road Accident",
   "topic": "Tourist bus tanker collision",
@@ -29099,14 +28930,15 @@
   "eff": 25,
   "first_seen": "2026-12-21T02:42:04+00:00",
   "headlines": [
-   "Norwegian Goes All In on a Fan Tradition for Its 60th Birthday"
+   "Norwegian Goes All In on a Fan Tradition for Its 60th Birthday",
+   "15 Royal Caribbean Perks Most Passengers Never Actually Use"
   ],
   "hot": null,
-  "last_seen": "2026-12-21T02:42:04+00:00",
+  "last_seen": "2026-12-21T10:55:18+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYWRqVVZzQ1FjOUJ1VkxISXFZcnhDelc0M2tqbWJkYmZtWk1ZaDNJSVgtVWpmdk13eGkxOVZMWnd2bXllbk9aS21zUnNmR2ZsYzJMOEtGTHA1MFh4ZGVNZ2ZuYXFCaVRzLUc1ZWNXSmswVlNFVEF2MjluclNVS19FSGJibWotZ3hNU3E3MURQUUwwS1puWnh4Tko1alFyNTZKMVpIc0VhOEF6M2RKSGZhYk5n?oc=5",
-   "published": "2026-12-21T01:33:00+00:00",
-   "title": "Norwegian Goes All In on a Fan Tradition for Its 60th Birthday"
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSXViejJESW9zd1ZLQloyUjlyTmdjU0VYMHMzdTNPYzNwaUx2TzRQVzlzNkpfV084Q1JNUEZqWkJZREl1aXRSdmJxTV9wX0VWMFNnVmQ4QTN6cUJOWEdOOHpQMG8xeTVHM1R2VTRUbUhmcmhPOTQ2MWZkc0FxdXJMSGRQeHVxVUhvd2NyM0VYQ2g?oc=5",
+   "published": "2026-12-21T09:32:57+00:00",
+   "title": "15 Royal Caribbean Perks Most Passengers Never Actually Use"
   },
   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYWRqVVZzQ1FjOUJ1VkxISXFZcnhDelc0M2tqbWJkYmZtWk1ZaDNJSVgtVWpmdk13eGkxOVZMWnd2bXllbk9aS21zUnNmR2ZsYzJMOEtGTHA1MFh4ZGVNZ2ZuYXFCaVRzLUc1ZWNXSmswVlNFVEF2MjluclNVS19FSGJibWotZ3hNU3E3MURQUUwwS1puWnh4Tko1alFyNTZKMVpIc0VhOEF6M2RKSGZhYk5n?oc=5",
   "names": [],
@@ -29116,11 +28948,17 @@
     "published": "2026-12-21T01:33:00+00:00",
     "source": "https://travelhost.com/",
     "trade": false
+   },
+   {
+    "published": "2026-12-21T09:32:57+00:00",
+    "source": "Cruise Mummy",
+    "trade": false
    }
   ],
   "score": 25,
   "sources": [
-   "https://travelhost.com/"
+   "https://travelhost.com/",
+   "Cruise Mummy"
   ],
   "title": "Norwegian Goes All In on a Fan Tradition for Its 60th Birthday",
   "topic": "Norwegian Cruise Line anniversary",
@@ -30664,39 +30502,36 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-20T17:55:14+00:00",
+  "brk_at": "2026-12-21T10:55:18+00:00",
   "brk_score": 25,
   "eff": 25,
   "first_seen": "2026-12-20T13:26:57+00:00",
   "headlines": [
    "Massive fire burns through roof of commercial building in Old Bethpage",
-   "Massive fire burns through roof of commercial cement facility in Old Bethpage"
+   "Massive fire burns through roof of commercial cement facility in Old Bethpage",
+   "Crews work to put out flames as fire tears through abandoned building in Camden"
   ],
   "hot": null,
-  "last_seen": "2026-12-20T17:55:14+00:00",
+  "last_seen": "2026-12-21T10:55:18+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcWRTb0JJU1NzTEIwVFhMNENheWZwYXNzcWI0Qjkya1RVR05ZTHJma1IwZW5rblZVZ3ZvS1FZZHBIUE9YOGx2WG44Yk1HdnEwMmlqWHY5RGw2aDJ3d2tXbms0OEJneWxvWnFlbGxnaVR6X2VLYW45Y0d3ZWZFU3NCSHg1ZmVtNlU?oc=5",
-   "published": "2026-12-20T16:15:20+00:00",
-   "title": "Massive fire burns through roof of commercial cement facility in Old Bethpage"
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQWWs1YXcxdzJkT0hQSmRxSWZueUhFTXg2TGtudS1JZ05SYzFEQXdGVmhFTXp6R2x0eDBlN0FCT2J5MUVDS0Z5V2U2a1I3dGNTUThqMWV3WXhnYWRtZGVmbTNSOHQ0clR1RFlEcEVfbjBLRGhYYV9kRXU1Wm9rY3FxZGRUSGpGcXZyWGszbTBCSXY1Q2xXTEVEc2pNTkE3N0FvQllWaWtNVVlGSUFGNDFqQ2tfMmJCN0VGb2QzVTZTLWZja29BQllkNXR0MNIB0wFBVV95cUxOa20yWXQyX1VXNHR1V1hsdUhsaGRPNzNhQWhNNDdINEtubUxNanVxWWNzQUZKYWJHVTVNMkVibHAwclBWNG9HbHhNa0x1d2ZnTExMVDllTk1BVXRMcXpnNkxKWHNWd3gxMGJRSU1oeFNzaThOTFZQUy1mX0tlNGNkVkpDVlBwUV9lRVBXSmZHZWtqd2N3ZFRlY2V1T3ZMSEN5dFRIRlZrSURfNWdtU2VhTEFsc2otWmU3c3dHSXY0MzdtcDd5N0c5UkdzSnVuT1pMMGxZ?oc=5",
+   "published": "2026-12-21T10:38:07+00:00",
+   "title": "Crews work to put out flames as fire tears through abandoned building in Camden"
   },
   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcWRTb0JJU1NzTEIwVFhMNENheWZwYXNzcWI0Qjkya1RVR05ZTHJma1IwZW5rblZVZ3ZvS1FZZHBIUE9YOGx2WG44Yk1HdnEwMmlqWHY5RGw2aDJ3d2tXbms0OEJneWxvWnFlbGxnaVR6X2VLYW45Y0d3ZWZFU3NCSHg1ZmVtNlU?oc=5",
   "names": [],
   "one_line": "A massive fire heavily damaged the roof of a commercial cement facility in Old Bethpage, New York.",
   "recent": [
    {
-    "published": "2026-12-20T11:44:27+00:00",
-    "source": "Newsday",
-    "trade": false
-   },
-   {
-    "published": "2026-12-20T16:15:20+00:00",
-    "source": "Newsday",
+    "published": "2026-12-21T10:38:07+00:00",
+    "source": "NBC10 Philadelphia",
     "trade": false
    }
   ],
   "score": 25,
   "sources": [
-   "Newsday"
+   "Newsday",
+   "NBC10 Philadelphia"
   ],
   "title": "Massive fire burns through roof of commercial cement facility in Old Bethpage",
   "topic": "Commercial building fire in Old Bethpage",
@@ -36560,42 +36395,6 @@
   "topic": "Seabourn Encore drydock enhancements",
   "us": true
  },
- "seafarer-killed-mooring-indonesia": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-14T10:39:33+00:00",
-  "brk_score": 45,
-  "eff": -18,
-  "first_seen": "2026-12-14T10:39:33+00:00",
-  "headlines": [
-   "Seafarer killed in mooring line accident in Indonesia"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-14T10:39:33+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTlBEejFDbnpoR3hRbzIzWWQzWmg0bU9kbmFRS0JXcXpKcFhLZnEtLWY5ZlFYUzRCN0htMFlWYlV2azJsYl9qNFd4OWNWOWJrZXE1NkVVRS05Y2w1RTVhSXFjcnIzMXZmOS0xOC1heXpub0FnYWRtS1YyTFVLejhLVEtpWQ?oc=5",
-   "published": "2026-12-14T10:34:53+00:00",
-   "title": "Seafarer killed in mooring line accident in Indonesia"
-  },
-  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTlBEejFDbnpoR3hRbzIzWWQzWmg0bU9kbmFRS0JXcXpKcFhLZnEtLWY5ZlFYUzRCN0htMFlWYlV2azJsYl9qNFd4OWNWOWJrZXE1NkVVRS05Y2w1RTVhSXFjcnIzMXZmOS0xOC1heXpub0FnYWRtS1YyTFVLejhLVEtpWQ?oc=5",
-  "names": [],
-  "one_line": "A seafarer was killed in a mooring line accident in Indonesia.",
-  "recent": [
-   {
-    "published": "2026-12-14T10:34:53+00:00",
-    "source": "safety4sea",
-    "trade": false
-   }
-  ],
-  "score": 45,
-  "sources": [
-   "safety4sea"
-  ],
-  "title": "Seafarer killed in mooring line accident in Indonesia",
-  "topic": "Seafarer killed in mooring accident",
-  "us": false
- },
  "seafarers-christmas-campaign": {
   "alerted": null,
   "big_sent": false,
@@ -37783,18 +37582,20 @@
   "first_seen": "2026-12-21T04:43:52+00:00",
   "headlines": [
    "The New York Times. . Play on the weekends.",
-   "Krull Commentary: Trump 2026, the Titanic redux"
+   "Krull Commentary: Trump 2026, the Titanic redux",
+   "Gen Z tells the story of their heroic grandfather.",
+   "Newly found tape reveals a creepier 1970s Woody the Talking Tree"
   ],
   "hot": null,
-  "last_seen": "2026-12-21T07:49:33+00:00",
+  "last_seen": "2026-12-21T10:55:18+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5DWVJSUVp2eU52RkxKa3VvTEtVeHFGNTVTMjFLZEQ0MTZmLWZrdnpYdzJrY21JeV9CR0tpM1duSk5jUWVWeFZYS1lCS2xPSDkwdnRwR0t3N3E2MUk1VU1oamVFbWpLZVdZSHI3Ulpuc0ZXdkRlOGI2MHcxQ3BsUQ?oc=5",
-   "published": "2026-12-21T07:22:17+00:00",
-   "title": "Krull Commentary: Trump 2026, the Titanic redux"
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1aZGZLOUE4Rm9ISmw1MDV1NXNfRnVYQlpuQ0xqV2lpRERrRkFhcndlMzNkRlQ2bUZCdUFSeXNIU2NIOExvcTZBSTJLZkJKcHd2WEdzV0pvVjdZeU9vQy1qMlpLMHJnalpGaG9CTA?oc=5",
+   "published": "2026-12-21T09:47:48+00:00",
+   "title": "Gen Z tells the story of their heroic grandfather."
   },
-  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQWVPWVFZSHU2ZTRXUmo2VWxUNTlQcUg5SEtocmI0S2ZkVXFwZURzQ1pQbHJZVHVjNGhkdlBxbndUTmdYMkRGX2Q5UDVXTFZtelpkMXBMYVFCOFBzdU5DcGxnRmhKajAzLURNeDRaaFB4Q01kNFFmaFoxa09HSjZKYnl4WUU?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1aZGZLOUE4Rm9ISmw1MDV1NXNfRnVYQlpuQ0xqV2lpRERrRkFhcndlMzNkRlQ2bUZCdUFSeXNIU2NIOExvcTZBSTJLZkJKcHd2WEdzV0pvVjdZeU9vQy1qMlpLMHJnalpGaG9CTA?oc=5",
   "names": [],
-  "one_line": "A social media post referencing weekend play.",
+  "one_line": "A social media video features a Gen Z individual sharing the story of their grandfather.",
   "recent": [
    {
     "published": "2026-12-20T23:19:47+00:00",
@@ -37805,14 +37606,21 @@
     "published": "2026-12-21T07:22:17+00:00",
     "source": "the indiana citizen",
     "trade": false
+   },
+   {
+    "published": "2026-12-21T09:47:48+00:00",
+    "source": "Vietnam.vn",
+    "trade": false
    }
   ],
-  "score": 0,
+  "score": 5,
   "sources": [
    "Facebook",
-   "the indiana citizen"
+   "the indiana citizen",
+   "Vietnam.vn",
+   "CBC"
   ],
-  "title": "The New York Times. . Play on the weekends.",
+  "title": "Gen Z tells the story of their heroic grandfather.",
   "topic": "Social media post",
   "us": true
  },
@@ -39353,40 +39161,6 @@
   ],
   "title": "Australia's Carpentaria Marine takes delivery of catamaran OSV",
   "topic": "Carpentaria Marine OSV delivery",
-  "us": false
- },
- "strathmerton-crash-inquest": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -53,
-  "first_seen": "2026-12-14T10:39:33+00:00",
-  "headlines": [
-   "Families Speak at Strathmerton Crash Inquest"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-14T10:39:33+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1TSFg3OU9OTzVvelZieFVDY0szWExraEF6a0kxRUhwNDZoVmRuNnB3UVJUZ3Zad29KSE0xeVZaQ2NqVW8wcUllSkdRSk0wVVdlWFA5VENySUxfajA1anhyRUk0V3lOTjgwVERxaWFQWnVnVFZL?oc=5",
-   "published": "2026-12-14T10:31:08+00:00",
-   "title": "Families Speak at Strathmerton Crash Inquest"
-  },
-  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1TSFg3OU9OTzVvelZieFVDY0szWExraEF6a0kxRUhwNDZoVmRuNnB3UVJUZ3Zad29KSE0xeVZaQ2NqVW8wcUllSkdRSk0wVVdlWFA5VENySUxfajA1anhyRUk0V3lOTjgwVERxaWFQWnVnVFZL?oc=5",
-  "names": [],
-  "one_line": "Families spoke at the inquest regarding a fatal crash in Strathmerton.",
-  "recent": [
-   {
-    "published": "2026-12-14T10:31:08+00:00",
-    "source": "Oz Arab Media",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "Oz Arab Media"
-  ],
-  "title": "Families Speak at Strathmerton Crash Inquest",
-  "topic": "Strathmerton crash inquest",
   "us": false
  },
  "studland-beach-shipwreck-excavation": {
