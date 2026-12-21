@@ -1,5 +1,5 @@
 {
- "ai_calls": 189,
+ "ai_calls": 193,
  "alerts": [],
  "blocked": [
   {
@@ -1346,6 +1346,34 @@
    "story": "sharjah-truck-bus-collision-dec-2026",
    "title": "12 Killed, 31 Injured in Truck-Bus Collision in Sharjah",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "capsized-diesel-tanker-cartagena",
+   "title": "Capsized ship carrying diesel off Spanish island Ibiza to be towed to port",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "domestic-assault-incident",
+   "title": "Father Brutally Beats Two Young Sons; Both Injured, One Suffers Broken Arm",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 0,
+   "story": "columbia-mccords-ferry-road-crash",
+   "title": "Two killed in three-vehicle crash on McCords Ferry Road",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 0,
+   "story": "portland-residential-alarm",
+   "title": "Residential alarm on Southwest 25th Avenue, Portland OR",
+   "us": true
   }
  ],
  "morning_sent": true,

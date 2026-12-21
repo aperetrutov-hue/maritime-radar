@@ -3743,40 +3743,6 @@
   "topic": "Blue Dream Melody auction",
   "us": false
  },
- "bluebarge-floating-battery-trial-cyprus": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -37,
-  "first_seen": "2026-12-14T14:12:48+00:00",
-  "headlines": [
-   "Floating Battery Powers Chemical Tanker At Anchor Off Cyprus In First Offshore Trial"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-14T14:12:48+00:00",
-  "latest": {
-   "link": "https://www.marineinsight.com/floating-battery-powers-tanker-cyprus-bluebarge-bluebarge-floating-battery-tanke/?utm_source=rss&utm_medium=rss&utm_campaign=floating-battery-powers-tanker-cyprus-bluebarge-bluebarge-floating-battery-tanke",
-   "published": "2026-12-14T13:39:56+00:00",
-   "title": "Floating Battery Powers Chemical Tanker At Anchor Off Cyprus In First Offshore Trial"
-  },
-  "link": "https://www.marineinsight.com/floating-battery-powers-tanker-cyprus-bluebarge-bluebarge-floating-battery-tanke/?utm_source=rss&utm_medium=rss&utm_campaign=floating-battery-powers-tanker-cyprus-bluebarge-bluebarge-floating-battery-tanke",
-  "names": [],
-  "one_line": "A chemical tanker was successfully powered at anchor by a floating battery system off Cyprus in a first-of-its-kind trial.",
-  "recent": [
-   {
-    "published": "2026-12-14T13:39:56+00:00",
-    "source": "Marine Insight",
-    "trade": true
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "Marine Insight"
-  ],
-  "title": "Floating Battery Powers Chemical Tanker At Anchor Off Cyprus In First Offshore Trial",
-  "topic": "Floating battery chemical tanker trial",
-  "us": false
- },
  "bodies-recovered-aircraft-off-oia": {
   "alerted": null,
   "big_sent": false,
@@ -5669,24 +5635,24 @@
   "alerted": "2026-12-09T15:10:24+00:00",
   "big_sent": true,
   "breaking": true,
-  "brk_at": "2026-12-18T19:29:30+00:00",
+  "brk_at": "2026-12-21T14:21:06+00:00",
   "brk_score": 85,
   "eff": 79,
   "first_seen": "2026-12-02T12:20:38+00:00",
   "headlines": [
-   "An 8,267-ton upside-down tanker in a Spanish port let a small slick of engine-room oil slip out as air was pumped in to level it, and engineers have now dropped the plan to move the hull 330 feet before they pump out its diesel",
    "Med Emre Capsized tanker secured",
    "An 8,267-ton tanker upside down in a Spanish port has started giving up the 2.1 million gallons of diesel still inside it, with over 166,000 gallons pumped out on day one, and Spain wants every gallon out before Christmas",
    "Extraction of 7,000 Tons of Diesel Begins in Cartagena for the Tanker \"Med Emre\"",
    "Med Emre: Transfer of 7,000 metric tons of diesel begins in Cartagena",
-   "Capsized diesel ship to be towed to Spanish port of Cartagena"
+   "Capsized diesel ship to be towed to Spanish port of Cartagena",
+   "Capsized ship carrying diesel off Spanish island Ibiza to be towed to port"
   ],
   "hot": "capsized-diesel-tanker-cartagena",
-  "last_seen": "2026-12-20T04:00:24+00:00",
+  "last_seen": "2026-12-21T14:21:06+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBab2cxb3R1YTA2TU8wZ3RKTHBzNmRVQndPZUdESEdYeHNhbGljTDhYSW12SnYxOGJQeTY3RGx5bTRoNjh2S0ZYOTBHQQ?oc=5",
-   "published": "2026-12-20T00:45:43+00:00",
-   "title": "Capsized diesel ship to be towed to Spanish port of Cartagena"
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4ySmpCdEhnazlld245TTRiQ1dPcEdpdllnUG1NTWdwVkZlUGc2UXRnMk5Wb2tqYmdqaEFCNlNvV1JlOHVHdkEwcW5zdw?oc=5",
+   "published": "2026-12-21T12:01:59+00:00",
+   "title": "Capsized ship carrying diesel off Spanish island Ibiza to be towed to port"
   },
   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9sWTBPeURyQnBYSTZNcjlHNGduOFBrLVlwd294ZDBKYW5SODRuR0RBbXpZZVViVk5xQThOWTVKcUpkWTFoX3pGaEFRbXE5ZXpSMXdfZ2hXM2JuVGJTalpwNG5qTVQ5bzE1RWhlc2xoTjFDdw?oc=5",
   "names": [
@@ -5695,7 +5661,7 @@
   "one_line": "An 8,267-ton tanker is being towed upside down across the Mediterranean with millions of gallons of diesel.",
   "recent": [
    {
-    "published": "2026-12-20T00:45:43+00:00",
+    "published": "2026-12-21T12:01:59+00:00",
     "source": "AFP.com",
     "trade": false
    }
@@ -9121,46 +9087,43 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-21T03:43:32+00:00",
+  "brk_at": "2026-12-21T14:21:06+00:00",
   "brk_score": 20,
   "eff": 20,
   "first_seen": "2026-12-20T17:49:18+00:00",
   "headlines": [
    "Two people killed in three-vehicle crash on McCords Ferry Road, Columbia Police say",
    "Two people dead after three-vehicle crash on McCords Ferry Road, Columbia Police say",
-   "2 killed in 3-vehicle crash on McCords Ferry Road, Columbia police say"
+   "2 killed in 3-vehicle crash on McCords Ferry Road, Columbia police say",
+   "Two killed in three-vehicle crash on McCords Ferry Road"
   ],
   "hot": null,
-  "last_seen": "2026-12-21T03:43:32+00:00",
+  "last_seen": "2026-12-21T14:21:06+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPNzZJU0Q5Yk96eG1FVFJYQXR4UVNTbnFQRjc5cDZLa1YwdFN4M2Z5cmw1UTkzc2NKVDlZZk5QNFZ3ZGlJN01DVlNmbHJwd1FWRGRYeHZZV2Y3WmtoRWRQMXk2V2RMZmsyQmdNbWF4TmVuUHRNWG9xbEhxNWthalFELWVqWXNJQnVHYmpjZXBXcFdxcElXQzRveGN4WkZKVmp0Y01vcFJTUUpxcVBrVHlmTWZrVEw1MHQwMEVUT1VHYjNjRjFHaDdGUXdVYWNTMGxtVVhHcDZxVTlBdHhTUUE?oc=5",
-   "published": "2026-12-21T03:12:00+00:00",
-   "title": "2 killed in 3-vehicle crash on McCords Ferry Road, Columbia police say"
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNV19PRjJXUXNWemg5ZkhDYkI1bGQwUHhLYWc2cUN1S0c1ZEY0dEt2bElqV1YyYS1qSlE4b0xqZ2JseHNmSDFTb1NmVHJsQ0VUdFR0aXhzb3RIQnI5Q3ZYMW82NXhqYWdVem0zeXFRUDhOd0lXTjNZRE5xbjJFamJGNVBIeS1NRkhSb1VzZXo4cWRmQ3hzM04wOFV1Zk8yVmc4YUJyYjFnbWlxMlBjX1ZWdE5FQlZPU3hGd0UzUzd0VHVfd2p5eUE5RzBoUzBXNDN3b2xoZGRvYlBvWS1qLXp4dnhsSEVRMWs?oc=5",
+   "published": "2026-12-21T14:00:00+00:00",
+   "title": "Two killed in three-vehicle crash on McCords Ferry Road"
   },
   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQS0zcFB0Y0FjLXdKY0NITk9YdkRCREJyM0lVWjR1Yy1KZV83dDd1bFFQM0pxRDR6Qll4OXZRV0JkNjR5NWpVY0phRnhzWE5hdEM5YmlpWDdkc1p1OGY4NlVDRkY4cGNtWjJfQWc2RUJQbVBITGdOTl81c0JLNXNkTTdhbzMxVUI4c0NPZ3c4MFNCUV9PTDRsS3lFYnpCRjg4S2Vuem5FZ2hCbkk0cDFJ?oc=5",
   "names": [],
   "one_line": "Two people are killed in a three-vehicle crash on McCords Ferry Road in Columbia.",
   "recent": [
    {
-    "published": "2026-12-20T17:35:00+00:00",
-    "source": "WIS News 10",
-    "trade": false
-   },
-   {
-    "published": "2026-12-20T17:35:00+00:00",
-    "source": "WIS News 10",
-    "trade": false
-   },
-   {
     "published": "2026-12-21T03:12:00+00:00",
     "source": "WLTX",
+    "trade": false
+   },
+   {
+    "published": "2026-12-21T14:00:00+00:00",
+    "source": "coladaily.com",
     "trade": false
    }
   ],
   "score": 20,
   "sources": [
    "WIS News 10",
-   "WLTX"
+   "WLTX",
+   "coladaily.com"
   ],
   "title": "Two people killed in three-vehicle crash on McCords Ferry Road, Columbia Police say",
   "topic": "McCords Ferry Road fatal crash",
@@ -11596,6 +11559,39 @@
   "title": "Doechii’s team responds to Gotye’s $10M lawsuit over the sampling of his song on her hit single",
   "topic": "Doechii and Gotye music lawsuit",
   "us": true
+ },
+ "domestic-assault-incident": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-21T14:21:06+00:00",
+  "headlines": [
+   "Father Brutally Beats Two Young Sons; Both Injured, One Suffers Broken Arm"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-21T14:21:06+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUWw0RDlJTV9RckpvWm5Ha3BvYUZ5YVhJNlZVN3VDZTZSdUZVTFVPSFFBbU5xYlhWbVExODBRaElnZ2d6OVlqVFBBcGJfR01aeDRQZWJlcVBBcDBDUHZVY2VRVk0wSDBfRjQ4SVZVV3lMamJPQlBBaUNyb1c5WkFRazcxTnk5TFlHdVY4aUxmRjVITjc4U3lLN3Rn?oc=5",
+   "published": "2026-12-21T08:09:19+00:00",
+   "title": "Father Brutally Beats Two Young Sons; Both Injured, One Suffers Broken Arm"
+  },
+  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUWw0RDlJTV9RckpvWm5Ha3BvYUZ5YVhJNlZVN3VDZTZSdUZVTFVPSFFBbU5xYlhWbVExODBRaElnZ2d6OVlqVFBBcGJfR01aeDRQZWJlcVBBcDBDUHZVY2VRVk0wSDBfRjQ4SVZVV3lMamJPQlBBaUNyb1c5WkFRazcxTnk5TFlHdVY4aUxmRjVITjc4U3lLN3Rn?oc=5",
+  "names": [],
+  "one_line": "A father brutally beats his two young sons, leaving one with a broken arm.",
+  "recent": [
+   {
+    "published": "2026-12-21T08:09:19+00:00",
+    "source": "UrduPoint",
+    "trade": false
+   }
+  ],
+  "score": 0,
+  "sources": [
+   "UrduPoint"
+  ],
+  "title": "Father Brutally Beats Two Young Sons; Both Injured, One Suffers Broken Arm",
+  "topic": "Domestic assault incident",
+  "us": false
  },
  "dominican-republic-missing-boat-feds": {
   "alerted": null,
@@ -33006,40 +33002,6 @@
   "topic": "Methyl bromide container leak LA port",
   "us": true
  },
- "port-of-long-beach-10-million-teu": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -27,
-  "first_seen": "2026-12-14T14:12:48+00:00",
-  "headlines": [
-   "US Port Of Long Beach Set To Cross 10 Million TEUs In A Year For The First Time"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-14T14:12:48+00:00",
-  "latest": {
-   "link": "https://www.marineinsight.com/port-long-beach-10-million-teu-first-time-long-beach-port-busiest-november-recor/?utm_source=rss&utm_medium=rss&utm_campaign=port-long-beach-10-million-teu-first-time-long-beach-port-busiest-november-recor",
-   "published": "2026-12-14T13:42:30+00:00",
-   "title": "US Port Of Long Beach Set To Cross 10 Million TEUs In A Year For The First Time"
-  },
-  "link": "https://www.marineinsight.com/port-long-beach-10-million-teu-first-time-long-beach-port-busiest-november-recor/?utm_source=rss&utm_medium=rss&utm_campaign=port-long-beach-10-million-teu-first-time-long-beach-port-busiest-november-recor",
-  "names": [],
-  "one_line": "The Port of Long Beach is on track to handle 10 million TEUs in a single year for the first time.",
-  "recent": [
-   {
-    "published": "2026-12-14T13:42:30+00:00",
-    "source": "Marine Insight",
-    "trade": true
-   }
-  ],
-  "score": 35,
-  "sources": [
-   "Marine Insight"
-  ],
-  "title": "US Port Of Long Beach Set To Cross 10 Million TEUs In A Year For The First Time",
-  "topic": "Port of Long Beach cargo record",
-  "us": true
- },
  "port-tampa-bay-boat-rescue": {
   "alerted": null,
   "big_sent": false,
@@ -33172,6 +33134,41 @@
   ],
   "title": "Fall tree closes SW Portland road, causes power outages",
   "topic": "Fall tree closes road",
+  "us": true
+ },
+ "portland-residential-alarm": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-21T14:21:06+00:00",
+  "brk_score": 0,
+  "first_seen": "2026-12-21T14:21:06+00:00",
+  "headlines": [
+   "Residential alarm on Southwest 25th Avenue, Portland OR"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-21T14:21:06+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQLVpMUVg3bGM5a0VEYnM4Undjd0ZxTEkyWURKeDZfMHQ5VTFXZlRiSWIyQUF4eHc1VXB2WjBBUnRMczlQa1FKUE53YWt5aVRvZlB1Q0o3RW1WOFhQU2pKb2pOQXlsSzB6bENQcDlPSV95MVd6UnZqc1BORTRTNHlkVFJZZnBqYURTVlp3N2VVbExQU2ozQjZhUXQtbzVDSEJUUVM5RXhIYVpGMEZwSS1qMEJB?oc=5",
+   "published": "2026-12-21T09:59:09+00:00",
+   "title": "Residential alarm on Southwest 25th Avenue, Portland OR"
+  },
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQLVpMUVg3bGM5a0VEYnM4Undjd0ZxTEkyWURKeDZfMHQ5VTFXZlRiSWIyQUF4eHc1VXB2WjBBUnRMczlQa1FKUE53YWt5aVRvZlB1Q0o3RW1WOFhQU2pKb2pOQXlsSzB6bENQcDlPSV95MVd6UnZqc1BORTRTNHlkVFJZZnBqYURTVlp3N2VVbExQU2ozQjZhUXQtbzVDSEJUUVM5RXhIYVpGMEZwSS1qMEJB?oc=5",
+  "names": [],
+  "one_line": "Emergency services responded to a residential alarm on Southwest 25th Avenue in Portland, Oregon.",
+  "recent": [
+   {
+    "published": "2026-12-21T09:59:09+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 0,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Residential alarm on Southwest 25th Avenue, Portland OR",
+  "topic": "Residential alarm Portland OR",
   "us": true
  },
  "portree-kyle-lifeboats-rescue-capsized-vessel": {
@@ -33875,42 +33872,6 @@
   "title": "Regina King explains why she’s not who she was after her son died by suicide",
   "topic": "Regina King interview on grief",
   "us": true
- },
- "rem-pioneer-energy-recovering-crane": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -37,
-  "first_seen": "2026-12-14T14:12:48+00:00",
-  "headlines": [
-   "Norway’s Hybrid Offshore Vessel REM Pioneer Features 250-Tonne Crane That Recharges Its Batteries"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-14T14:12:48+00:00",
-  "latest": {
-   "link": "https://www.marineinsight.com/rem-pioneer-hybrid-vessel-crane-recharges-batteries-rem-pioneer-methanol-ready-e/?utm_source=rss&utm_medium=rss&utm_campaign=rem-pioneer-hybrid-vessel-crane-recharges-batteries-rem-pioneer-methanol-ready-e",
-   "published": "2026-12-14T13:39:04+00:00",
-   "title": "Norway’s Hybrid Offshore Vessel REM Pioneer Features 250-Tonne Crane That Recharges Its Batteries"
-  },
-  "link": "https://www.marineinsight.com/rem-pioneer-hybrid-vessel-crane-recharges-batteries-rem-pioneer-methanol-ready-e/?utm_source=rss&utm_medium=rss&utm_campaign=rem-pioneer-hybrid-vessel-crane-recharges-batteries-rem-pioneer-methanol-ready-e",
-  "names": [
-   "Rem Pioneer"
-  ],
-  "one_line": "Rem Offshore's hybrid vessel features an innovative electric crane that recharges the ship's batteries during lifting operations.",
-  "recent": [
-   {
-    "published": "2026-12-14T13:39:04+00:00",
-    "source": "Marine Insight",
-    "trade": true
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "Marine Insight"
-  ],
-  "title": "Norway’s Hybrid Offshore Vessel REM Pioneer Features 250-Tonne Crane That Recharges Its Batteries",
-  "topic": "Hybrid offshore vessel energy-recovery crane",
-  "us": false
  },
  "rheinmetall-tampa-frigate-shipyard": {
   "alerted": null,
@@ -36844,40 +36805,6 @@
   ],
   "title": "China Delivers World’s First Wind-Assisted Methanol Dual-Fuel Ore Carrier",
   "topic": "First wind-assisted methanol ore carrier",
-  "us": false
- },
- "shanghai-port-automated-terminal-west-i": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -32,
-  "first_seen": "2026-12-14T14:12:48+00:00",
-  "headlines": [
-   "World’s Busiest Container Port In China Opens Its Third Fully Automated Terminal With 1.5 Million TEU Capacity"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-14T14:12:48+00:00",
-  "latest": {
-   "link": "https://www.marineinsight.com/shanghai-port-third-automated-container-terminal-worlds-busiest-container-port-t/?utm_source=rss&utm_medium=rss&utm_campaign=shanghai-port-third-automated-container-terminal-worlds-busiest-container-port-t",
-   "published": "2026-12-14T13:47:51+00:00",
-   "title": "World’s Busiest Container Port In China Opens Its Third Fully Automated Terminal With 1.5 Million TEU Capacity"
-  },
-  "link": "https://www.marineinsight.com/shanghai-port-third-automated-container-terminal-worlds-busiest-container-port-t/?utm_source=rss&utm_medium=rss&utm_campaign=shanghai-port-third-automated-container-terminal-worlds-busiest-container-port-t",
-  "names": [],
-  "one_line": "Shanghai Port opened its third fully automated container terminal at Northern Xiaoyangshan.",
-  "recent": [
-   {
-    "published": "2026-12-14T13:47:51+00:00",
-    "source": "Marine Insight",
-    "trade": true
-   }
-  ],
-  "score": 30,
-  "sources": [
-   "Marine Insight"
-  ],
-  "title": "World’s Busiest Container Port In China Opens Its Third Fully Automated Terminal With 1.5 Million TEU Capacity",
-  "topic": "Shanghai port automated terminal",
   "us": false
  },
  "shanghai-undersea-data-centre": {
