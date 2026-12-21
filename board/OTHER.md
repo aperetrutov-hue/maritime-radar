@@ -1,10 +1,10 @@
-# News board — Mon 21 Dec 02:45 Vilnius
+# News board — Mon 21 Dec 02:50 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## OTHER
-- **76** 🇺🇸 📹 **Minnesota Somali deportation backlash** — Deportation orders targeting Somali refugees sparked widespread backlash and protests in Minnesota.
-  - Angle: Somali refugee deportation order sparks massive Minnesota backlash · Show: protest footage
+- **76** 🇺🇸 📹 **Minnesota Somali deportation backlash** — Somali refugee deportation orders spark strong political and community backlash in Minnesota.
+  - Angle: Somali refugee deportation order sparks Minnesota backlash · Show: protest signs
   - 0 outlets · first report 44 h ago · YT best: KARE 11 60K in 21.2h · [news](https://youtu.be/rYBHnp6Zi_U)
 - **72** 🇺🇸 📹 **Avengers Doomsday ending and infinity vision** — Fans search for meaning behind Avengers: Doomsday's divisive ending and post-credits scene.
   - Angle: Avengers: Doomsday Ending Explained and Infinity Vision Details · Show: movie poster and scene stills

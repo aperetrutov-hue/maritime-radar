@@ -1,4 +1,4 @@
-# News board — Mon 21 Dec 02:45 Vilnius
+# News board — Mon 21 Dec 02:50 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -9,9 +9,12 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **88** 🇺🇸 🎥 **SpaceX Starship Flight 16 launch scrubbed** — SpaceX scrubs the Starship Flight 16 launch and booster catch attempt.
   - Angle: SpaceX Scrubs Starship Flight 16 Launch and Booster Catch · Show: Starship launch pad · Next: Starship Flight 16 launch retry
   - 0 outlets · first report 3 h ago · YT best: Spaceflight Now 251K in 3h · [news](https://youtu.be/HP8cnsgYsn8)
-- **88** 🇺🇸 🎥 **SpaceX Starship fuel leak scrub** — A fuel leak halted the launch countdown for SpaceX's super-sized Starship rocket, postponing the historic double catch attempt.
-  - Angle: Fuel leak halts launch countdown for SpaceX's super-sized Starship Flight 16 · Show: Starship rocket countdown · Next: Starship Flight 16 launch retry
-  - 28 outlets · first report 22 h ago · YT best: Spaceflight Now 262K in 3.7h · [news](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNb01jOGZkRVZ1VmtmWUtOV1phQ3o4SXVzUlc5cmdUNm9kSnFObDU5R2daYVFNdFpBbDVfczk2dDJuSzRmQ21wLXVya1REYWllZ3lxZkU1VVZnVG03aEhwNERCbG1YTkRiUFVtSGo1UW5YdXlSeDJJT3E1Ujl0ZTlxTUFiSjlnN2xpcnpsWV9mUzZRZDZNRFlfd1RiTE1SSWp6OVJ1U0NMcjdxWTZCc1Nsb2pSSDNCbERWTFE3ay1Oc3VpS3JkZ3lFQi1Uam9GemIzbDRLYjkwMUZQemtZa3AxUDBLb3h6R0JtbV9YZw?oc=5)
+- **88** 🇺🇸 🎥 **SpaceX Starship Flight 16 scrubbed** — SpaceX Starship Flight 16 launch was scrubbed on Dec. 20, 2026, due to a ground side pad leak.
+  - Angle: SpaceX Starship Flight 16 launch scrubbed due to ground side pad leak · Show: Starship launch pad · Next: Starship Flight 16 launch retry
+  - 0 outlets · first report 3 h ago · YT best: Spaceflight Now 265K in 3.8h · [news](https://youtu.be/kzja17_1Lmc)
+- **88** 🇺🇸 🎥 **SpaceX Starship Flight 16 launch attempt** — SpaceX prepares for historic Starship Flight 16 launch and booster catch attempt.
+  - Angle: SPACEX LAUNCHES STARSHIP FLIGHT 16 - Launch & Booster Catch Attempt · Show: Starship launch live · Next: Starship Flight 16 launch
+  - 0 outlets · first report 2 h ago · YT best: NASASpaceflight 876K in 2.7h · [news](https://youtu.be/HP8cnsgYsn8)
 - **84** 🇺🇸 🎥 **SpaceX launching Starship megarocket's Flight 16** — SpaceX launches Starship Flight 16 from the Space Coast, attempting an unprecedented double rocket catch.
   - Angle: SpaceX Launches Starship Flight 16 And Attempts First Double Rocket Catch · Show: live rocket launch and tower catch footage · Next: next launch window
   - 3 outlets · first report 15 h ago · YT best: Tech Updates Guru 78 in 11.5h · [news](https://www.space.com/space-exploration/launches-spacecraft/spacex-launching-starship-megarockets-flight-16-on-dec-20-watch-it-live)
@@ -21,6 +24,9 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **78** 🇺🇸 🎥 **SpaceX Starship Kennedy Space Center** — SpaceX moves the massive Super Heavy booster to Kennedy Space Center for the first-ever Florida Starship launch.
   - Angle: SpaceX Fuels Up Starship Super Heavy Booster Ahead of Historic Florida Launch · Show: rocket booster photos · Next: First Starship launch attempt from Florida
   - 3 outlets · first report 22 h ago · YT best: NASASpaceflight 141K in 14.2h · [news](https://news.google.com/rss/articles/CBMi9gFBVV95cUxPSzNEZDJ6ZXFWWWFSZWdnZ09IbG1Xc0YxNl9xemg2cGwyWXVjVk5kMXhrNUpZajdJUTZjbmZNejJ3VkFXS0hEZjF3TWdYWlN2U3MtZ0M5eUkyeE5lWlBKVGhlUHo3bEtyV3BHb3k1MXl1RmQ4VF9GeEtSb3ZMWGFYeU9VdXl2VUw3dm5md2lzbEV1RTdoVjdYTE4zWW9kS3JvaHZUWGlRajloN05NM0J1b1BLdjRzMm1ONXFGalM2RmtpMl9NUkxyM2RDQXJrbzNYVUR3aWtJNnNGZzllRmZzT2ppSGw4R0Q3eFQ5U1piQk9BQlNkOFE?oc=5)
+- **78** 🇺🇸 🎥 **SpaceX Starship Flight 16 double catch** — SpaceX aims for a historic double catch test during the 16th Starship rocket flight test.
+  - Angle: SpaceX aims again for double catch on Starship rocket launch · Show: Starship rocket stack · Next: Starship Flight 16 launch attempt
+  - 26 outlets · first report 22 h ago · [news](https://news.google.com/rss/articles/CBMixgFBVV95cUxQQUc2bWlmT3A1cldpMWJkdlFDMlBla3MxZ0tyc3dMY1lZUngxVWZ0SkNxclpvS2ZyRUxmM0JMaXFMTjh3Sm9kNU44ejVqYW11VGI4WUhCS25uTkJIZGR0M3VvUnprM0ZPTVYzTUNpdFFzV3JlUDdxV1F0ckMta3VoNm9yUEZJbEh4a2M0ZmFSdmxaWVI2UkVtQzEzclc2eEVkTzBtc0F1dVZaQmpWUEdidTY4R0ZlUVd6NE4yRzZlYk05OGw4dWc?oc=5)
 - **74** 🇺🇸 🎥 🟢 open field **SpaceX Flight 16 dual Starship booster recovery** — SpaceX scheduled Flight 16 to attempt the world's first simultaneous catch and recovery of both the Starship and Super Heavy booster.
   - Angle: SpaceX Targets First Simultaneous Starship and Booster Recovery on Flight 16 · Show: animation of dual catch · Next: Flight 16 launch attempt
   - 3 outlets · first report 39 h ago · YT best: Terminal Value 50 in 16.2h · [news](https://news.google.com/rss/articles/CBMibEFVX3lxTE02dW5yTEN0bFZyd3JnUkZUMndSUk9mM1RCam1KOUhOZm9SZG9TRm9Felp1aXB0QkNIV2owWjlYVVIyUjEtdmhOZFdteHhBQzFYRXV1Vks1TGhpZGt4WU9qdzhEOFJYY0ZnWThfXw?oc=5)
@@ -29,7 +35,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 5 outlets · first report 34 h ago · YT best: Stack & Catch 2K in 13.6h · [news](https://news.google.com/rss/articles/CBMi9gFBVV95cUxPSzNEZDJ6ZXFWWWFSZWdnZ09IbG1Xc0YxNl9xemg2cGwyWXVjVk5kMXhrNUpZajdJUTZjbmZNejJ3VkFXS0hEZjF3TWdYWlN2U3MtZ0M5eUkyeE5lWlBKVGhlUHo3bEtyV3BHb3k1MXl1RmQ4VF9GeEtSb3ZMWGFYeU9VdXl2VUw3dm5md2lzbEV1RTdoVjdYTE4zWW9kS3JvaHZUWGlRajloN05NM0J1b1BLdjRzMm1ONXFGalM2RmtpMl9NUkxyM2RDQXJrbzNYVUR3aWtJNnNGZzllRmZzT2ppSGw4R0Q3eFQ5U1piQk9BQlNkOFE?oc=5)
 - **68** 🇺🇸 🎥 **SpaceX launches Amazon internet satellites Falcon 9** — SpaceX successfully launches 24 Amazon Leo internet satellites into orbit from Florida on a Falcon 9 rocket.
   - Angle: SpaceX Falcon 9 Launches 24 Amazon Internet Satellites to Orbit from Florida · Show: Falcon 9 rocket launch
-  - 6 outlets · first report 35 h ago · [news](https://news.google.com/rss/articles/CBMiugFBVV95cUxOVEIyTU5WYWx3VThZdTJKdFJTMmg0Y0FUVW15MDNoVGlhd2tmYVFjX0JIUkp5TlItbktQbTZZcVZWY1J1SXAzb0xjeWprMEUyX0VKZTc3R21JaFl0cTdudGowSk9CakxUSWtmZDR4MGVwUFhkZTNZN25mSWpjS2VCd2FKTGN5VjhIRC1vcDNiZ0xQVndwVUhlNGw1M1BucXJVWEkxOGxkTkRWcFBudFduUHhUajJpZGEybVE?oc=5)
+  - 6 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMiugFBVV95cUxOVEIyTU5WYWx3VThZdTJKdFJTMmg0Y0FUVW15MDNoVGlhd2tmYVFjX0JIUkp5TlItbktQbTZZcVZWY1J1SXAzb0xjeWprMEUyX0VKZTc3R21JaFl0cTdudGowSk9CakxUSWtmZDR4MGVwUFhkZTNZN25mSWpjS2VCd2FKTGN5VjhIRC1vcDNiZ0xQVndwVUhlNGw1M1BucXJVWEkxOGxkTkRWcFBudFduUHhUajJpZGEybVE?oc=5)
 - **66** 🇺🇸 📹 **SpaceX Super Heavy booster Kennedy Space Center** — A SpaceX Super Heavy booster arrived at Kennedy Space Center as teams fueled up for the first-ever Florida Starship launch.
   - Angle: SpaceX Fuels Super Heavy Booster Ahead of First-Ever Florida Starship Launch · Show: booster photos · Next: Florida Starship launch
   - 3 outlets · first report 22 h ago · [news](https://news.google.com/rss/articles/CBMi9gFBVV95cUxPSzNEZDJ6ZXFWWWFSZWdnZ09IbG1Xc0YxNl9xemg2cGwyWXVjVk5kMXhrNUpZajdJUTZjbmZNejJ3VkFXS0hEZjF3TWdYWlN2U3MtZ0M5eUkyeE5lWlBKVGhlUHo3bEtyV3BHb3k1MXl1RmQ4VF9GeEtSb3ZMWGFYeU9VdXl2VUw3dm5md2lzbEV1RTdoVjdYTE4zWW9kS3JvaHZUWGlRajloN05NM0J1b1BLdjRzMm1ONXFGalM2RmtpMl9NUkxyM2RDQXJrbzNYVUR3aWtJNnNGZzllRmZzT2ppSGw4R0Q3eFQ5U1piQk9BQlNkOFE?oc=5)

@@ -4195,17 +4195,15 @@
     "water"
    ],
    [
-    "136",
-    "burst",
-    "creating",
+    "break",
+    "building",
+    "evacuated",
     "main",
+    "major",
     "massive",
-    "resident",
-    "restored",
-    "service",
+    "opened",
     "sinkhole",
-    "water",
-    "year"
+    "water"
    ]
   ],
   "at": "2026-12-19T12:54:08+00:00",
@@ -4282,8 +4280,17 @@
     "successfully"
    ],
    [
+    "airplane",
     "fled",
+    "located",
+    "missing"
+   ],
+   [
+    "fled",
+    "government",
+    "hacker",
     "missing",
+    "police",
     "protection"
    ]
   ],
@@ -4302,8 +4309,10 @@
   "niche": "FLIGHT",
   "src": "followup",
   "tid": [
+   "american",
    "canada",
-   "hackers"
+   "hackers",
+   "russia"
   ],
   "tk": [
    "escape",
@@ -4684,18 +4693,23 @@
  },
  {
   "alts": [],
-  "at": "2026-12-21T00:45:14+00:00",
+  "at": "2026-12-21T00:50:18+00:00",
   "id": [
+   "british",
    "calgary",
-   "golden"
+   "columbia",
+   "creek",
+   "golden",
+   "quartz"
   ],
-  "key": "golden-bc-avalanche-calgary-boy-killed",
+  "key": "calgary-boy-killed-avalanche-bc",
   "kind": "event",
   "niche": "DISASTER",
   "src": "first",
   "tid": [
    "calgary",
-   "golden"
+   "creek",
+   "quartz"
   ],
   "tk": [
    "14",
@@ -4705,6 +4719,6 @@
    "snowmobiling",
    "year"
   ],
-  "what": "A 14-year-old Calgary boy died in an avalanche near Golden, B.C., while snowmobiling with his father."
+  "what": "A 14-year-old Calgary boy died in an avalanche while snowmobiling with his father near Golden, British Columbia."
  }
 ]

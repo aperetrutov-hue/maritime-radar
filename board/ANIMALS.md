@@ -1,4 +1,4 @@
-# News board — Mon 21 Dec 02:45 Vilnius
+# News board — Mon 21 Dec 02:50 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -50,7 +50,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 5 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMiswFBVV95cUxNb2RSWlJmb2l5elJDRVRVYk1VSTNxNTk1OXBQcHNfQlJ6bERrM01US0x3MDFfdEpMa3NVYXY3aVQ0aFRIbG1Oc1VGTzM3N1hJSlNnRDZDT05OZ2RrMDg3T01MYXN6cHlTaFBBZDcxSHg3c1l1ZlFOWUp5c2YwVXVNN1ZfNWt0ZXFQbWJScUktTjJrVjJ2ampUR2xtS1hOUUQxZHpYN0tmajJQakc0N3NtMU5Ibw?oc=5)
 - **57** 🎥 **Kodagu tusker elephant captured pellet wounds** — A 16-year-old rogue tusker responsible for four deaths in Kodagu was captured after a 21-hour operation, revealing over 30 gunshot pellet wounds in its body.
   - Angle: 16-Year-Old Tusker That Killed 4 Captured in Nagarahole After 21-Hour Operation · Show: captured rogue elephant · Next: Wildlife department health report
-  - 5 outlets · first report 23 h ago · [news](https://news.google.com/rss/articles/CBMiswFBVV95cUxNb2RSWlJmb2l5elJDRVRVYk1VSTNxNTk1OXBQcHNfQlJ6bERrM01US0x3MDFfdEpMa3NVYXY3aVQ0aFRIbG1Oc1VGTzM3N1hJSlNnRDZDT05OZ2RrMDg3T01MYXN6cHlTaFBBZDcxSHg3c1l1ZlFOWUp5c2YwVXVNN1ZfNWt0ZXFQbWJScUktTjJrVjJ2ampUR2xtS1hOUUQxZHpYN0tmajJQakc0N3NtMU5Ibw?oc=5)
+  - 5 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMiswFBVV95cUxNb2RSWlJmb2l5elJDRVRVYk1VSTNxNTk1OXBQcHNfQlJ6bERrM01US0x3MDFfdEpMa3NVYXY3aVQ0aFRIbG1Oc1VGTzM3N1hJSlNnRDZDT05OZ2RrMDg3T01MYXN6cHlTaFBBZDcxSHg3c1l1ZlFOWUp5c2YwVXVNN1ZfNWt0ZXFQbWJScUktTjJrVjJ2ampUR2xtS1hOUUQxZHpYN0tmajJQakc0N3NtMU5Ibw?oc=5)
 - **55** 🎥 **Kodagu rogue elephant capture pellet wounds** — A 16-year-old tusker linked to four human deaths is captured in Kodagu after a 21-hour operation revealing over 30 pellet wounds.
   - Angle: Rogue elephant linked to four deaths captured in Kodagu after intense 21-hour operation · Show: captured elephant footage · Next: wildlife veterinary report
   - 29 outlets · first report 46 h ago · [news](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPV2c2YXNjM2dEdUUxS2h3LTlWZmotcjZPaWd6bkl6dEtCSmxvUnVjelBoOEt1UVJvaFFpR3NyUEtPdnhnaVZ5TXR1bFNrRmM4cU1QVWhnYWJsbm9yVFplbHRGNldwRkZpQ0EtUm95d3RXOVVUcHVVSFA3YTZNWHBmNHZWUkJQanZRc21KTGpaLWpFRTExVEp1aXRSdkF6T3NQdWJ1YlA0X28zejdUQUJucnZGZXZoU0tuaGVoMVlRUExfcnBVQmlIZtIB3gFBVV95cUxNXy1yaXozNUdPNG15SW51YmhHYVFCUkZYcEF2bjRLMVFfMXFJQjdNbUtBQ21zUUFzZXY0b1RBMkVsVzJQV09FXzVvLUF4eHY2UUZtRXU2SU9iNUozQVlsaHR1VjFkMlRUQ0Z2MHR3amh6ejA5OXhyRGU0RmhUX1BYUVY3dnhwT0xzRGlRcnRmT2pyUFl0UHNzbmo2dVBsZjViNTFIM0Y3ZllIUEdZNmxsUnI4UVlSSFQtYlZqSG1PLU80YS1iZjg2QVppWTdZeWQ4c0NGUXNrTWlMZkh2Unc?oc=5)
@@ -80,7 +80,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 4 outlets · first report 18 h ago · [news](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYWFoLVRyWlNqeFBiTEgwQTlKVm1GR0JDYVF5dnNUai01dDUxMDlPbGx4M1gwbGdTZDEzOVk0SEhMVDUxVFNDdVdOb29EQm1RVTVfTHdDYmEzR0g2Y0lNT0RYVGlQZktRUGdQSllpUm1yZmJTeUwtcXJydnBwWHJuQ2w4OHhOVE9oOThTMjhSYy1ZTGVmZUtEZldiQ1ZIOEJ1MG5DVkhQMlU?oc=5)
 - **51** 🇺🇸 **Colorado shrew discovery Sorex miipuvuchi** — Researchers described the Colorado shrew (Sorex miipuvuchi) as a new U.S. land mammal species weighing under 3 grams.
   - Angle: Scientists Discover First New US Land Mammal Since 1938: The Colorado Shrew · Show: tiny shrew photos
-  - 3 outlets · first report 38 h ago · [news](https://news.google.com/rss/articles/CBMihwFBVV95cUxPMlpud0VYUmZFWTlObE1fTFdlbUxyLXBGdk80RURCckUzdWREdG00VTRVOHhtWnFSUzVQOHNNZ1A4Mmg3Y0hMSE01YUxRdlFtNDBISWZZblVrYUROTFNBaVBKcG12VlRORHpfNXFETGFfRXQ2cHY1QW5sQngyenRLVkhjNXg3ZFU?oc=5)
+  - 3 outlets · first report 39 h ago · [news](https://news.google.com/rss/articles/CBMihwFBVV95cUxPMlpud0VYUmZFWTlObE1fTFdlbUxyLXBGdk80RURCckUzdWREdG00VTRVOHhtWnFSUzVQOHNNZ1A4Mmg3Y0hMSE01YUxRdlFtNDBISWZZblVrYUROTFNBaVBKcG12VlRORHpfNXFETGFfRXQ2cHY1QW5sQngyenRLVkhjNXg3ZFU?oc=5)
 - **51** 🎥 **Phil Davies Narooma memorial paddle out shark attack** — Surfers gathered for a memorial paddle out in Narooma to honor shark attack victim Phil Davies.
   - Angle: Surfers Honor Shark Attack Victim Phil Davies at Narooma Memorial Paddle Out · Show: surfers memorial paddle out
   - 4 outlets · first report 17 h ago · [news](https://news.google.com/rss/articles/CBMiekFVX3lxTE9qWlZ0R3JEUVFlVFJfYVpxNF9YRHc0aXRlQldrTmFZZ3VObzVaOElKNzhlcVJlMV9NUTJxYzZZVVNpYlNEMHdYb1daU3RDLUUxamhKejFDLUIyOGtXelBZOW0wS09JeUNXS1JMbk95bkkydm1tQUdqcWFR?oc=5)

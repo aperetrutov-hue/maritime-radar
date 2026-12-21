@@ -14303,42 +14303,6 @@
   "topic": "Police recover stolen Nvidia chips in Fontana",
   "us": true
  },
- "fordham-apartment-building-fire": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-14T00:49:55+00:00",
-  "brk_score": 10,
-  "eff": -47,
-  "first_seen": "2026-12-14T00:49:55+00:00",
-  "headlines": [
-   "Firefighter hurt after 3-alarm fire rips through Fordham apartment building"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-14T00:49:55+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNVlRhZkY0WUZvV0k1M3JUYm1ZYUM0dXc5eFNRMkI1V01fUzlEMmJuOGh2Q0YyX0hCYmZlbjZQZWQzMHFZWmdwUlRzMlNIQ3preFJPdDNMNi04aVVyZ0d0ZFRaeGRxcHNrbE1JZWZUc3VqMXF0XzE2RUhtVVQ1bUxRQ2dZMU14QmU4cUczcGlZekkwd0d4WVU3V1AxOExGQW9jaFJJc1ZidEJhZ21GVnlsbk91cTBjemN3bmlZMkdvdVJKZnUycGtaZkVVZw?oc=5",
-   "published": "2026-12-13T23:41:00+00:00",
-   "title": "Firefighter hurt after 3-alarm fire rips through Fordham apartment building"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNVlRhZkY0WUZvV0k1M3JUYm1ZYUM0dXc5eFNRMkI1V01fUzlEMmJuOGh2Q0YyX0hCYmZlbjZQZWQzMHFZWmdwUlRzMlNIQ3preFJPdDNMNi04aVVyZ0d0ZFRaeGRxcHNrbE1JZWZUc3VqMXF0XzE2RUhtVVQ1bUxRQ2dZMU14QmU4cUczcGlZekkwd0d4WVU3V1AxOExGQW9jaFJJc1ZidEJhZ21GVnlsbk91cTBjemN3bmlZMkdvdVJKZnUycGtaZkVVZw?oc=5",
-  "names": [],
-  "one_line": "A firefighter was injured after a 3-alarm fire ripped through a Fordham apartment building.",
-  "recent": [
-   {
-    "published": "2026-12-13T23:41:00+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Firefighter hurt after 3-alarm fire rips through Fordham apartment building",
-  "topic": "Fordham apartment fire",
-  "us": true
- },
  "fort-bend-school-bus-crash": {
   "alerted": null,
   "big_sent": false,
@@ -31694,12 +31658,12 @@
   "yt": [
    {
     "channel": "Vibe with Mike ⚓️",
-    "hours": 120,
+    "hours": 121,
     "id": "M9Kb24iwgYM",
     "published": "2026-12-15T23:29:31+00:00",
     "ratio": 2.1,
     "title": "⚓ Captain Retires: Largest Great Lakes Ship in Duluth Snow",
-    "views": 135025
+    "views": 135102
    }
   ]
  },
@@ -36244,7 +36208,7 @@
     "published": "2026-12-18T16:54:45+00:00",
     "ratio": 2.0,
     "title": "THEY GOT INSIDE BRITANNIC WRECK (complete series)",
-    "views": 68824
+    "views": 69180
    }
   ]
  },
@@ -45619,7 +45583,7 @@
     "published": "2026-12-17T13:00:22+00:00",
     "ratio": 1.7,
     "title": "Cruise Casual Goes to Far! Cruise News",
-    "views": 58637
+    "views": 58711
    }
   ]
  },
@@ -45649,7 +45613,7 @@
     "published": "2026-12-20T14:00:06+00:00",
     "ratio": 1.4,
     "title": "Most Incredible Cruise Ship Videos Ever Captured in 2026, Ep 14",
-    "views": 67422
+    "views": 67466
    }
   ]
  },
@@ -45732,7 +45696,7 @@
     "published": "2026-12-16T14:00:03+00:00",
     "ratio": 1.4,
     "title": "Idiots in Boats Caught on Camera | Ep. 33 (Best of 2026)",
-    "views": 70292
+    "views": 70333
    },
    {
     "channel": "Unreal Zone",
@@ -45781,7 +45745,7 @@
     "published": "2026-12-13T13:59:33+00:00",
     "ratio": 3.9,
     "title": "Idiots in Boats Caught on Camera | Ep. 31 (Best of 2026)",
-    "views": 189263
+    "views": 189427
    },
    {
     "channel": "Unreal Zone",
@@ -45790,7 +45754,7 @@
     "published": "2026-12-18T14:00:14+00:00",
     "ratio": 2.0,
     "title": "Idiots in Boats Caught on Camera | Ep. 34 (Best of 2026)",
-    "views": 97767
+    "views": 97843
    },
    {
     "channel": "Unreal Zone",
@@ -45800,6 +45764,39 @@
     "ratio": 1.2,
     "title": "Idiots in Boats Caught on Camera | Ep. 25 (Best of 2026)",
     "views": 49742
+   }
+  ]
+ },
+ "yt-john-wayne-yacht-wild-goose-history": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-21T00:53:43+00:00",
+  "headlines": [],
+  "hot": null,
+  "kind": "evergreen",
+  "last_seen": "2026-12-21T00:53:43+00:00",
+  "link": "https://youtu.be/reGApIzZ6fg",
+  "names": [
+   "Wild Goose",
+   "John Wayne"
+  ],
+  "one_line": "A retrospective look at John Wayne's historic yacht Wild Goose, its origins as a WWII minesweeper, and its surviving engines.",
+  "recent": [],
+  "score": 49,
+  "sources": [],
+  "title": "John Wayne's Yacht Was a World War II Minesweeper — Is She Still Sailing?",
+  "topic": "John Wayne yacht Wild Goose history",
+  "us": false,
+  "yt": [
+   {
+    "channel": "Shaft Alley",
+    "hours": 26,
+    "id": "reGApIzZ6fg",
+    "published": "2026-12-19T22:00:10+00:00",
+    "ratio": 1.3,
+    "title": "John Wayne's Yacht Was a World War II Minesweeper — Is She Still Sailing?",
+    "views": 52764
    }
   ]
  },
@@ -45833,7 +45830,7 @@
     "published": "2026-12-13T13:07:55+00:00",
     "ratio": 5.0,
     "title": "Maersk Isn't Really a Shipping Company Anymore (Kinda)",
-    "views": 374348
+    "views": 374960
    }
   ]
  },
@@ -45864,7 +45861,7 @@
     "published": "2026-12-17T04:00:34+00:00",
     "ratio": 10.9,
     "title": "How Philippines Built a Fishing Powerhouse (without anyone noticing)",
-    "views": 40202
+    "views": 40234
    }
   ]
  },
@@ -45890,12 +45887,12 @@
   "yt": [
    {
     "channel": "Cruise News Today",
-    "hours": 83,
+    "hours": 84,
     "id": "62UmQnIcGLE",
     "published": "2026-12-17T12:29:20+00:00",
     "ratio": 1.6,
     "title": "Royal Caribbean Cracks Down on Cruise Passengers",
-    "views": 72719
+    "views": 72745
    }
   ]
  },

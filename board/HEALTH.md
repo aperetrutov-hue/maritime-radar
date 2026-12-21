@@ -1,4 +1,4 @@
-# News board — Mon 21 Dec 02:45 Vilnius
+# News board — Mon 21 Dec 02:50 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -63,11 +63,11 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **55** **WHO confirms Nipah virus cases deaths Telangana** — The WHO confirmed 7 cases and 5 deaths exhibiting neurological symptoms in a Nipah virus outbreak in Telangana, India.
   - Angle: WHO Confirms 7 Nipah Virus Cases and 5 Deaths in Telangana, India · Show: WHO health briefing photos · Next: WHO health update
   - 4 outlets · first report 30 h ago · [news](https://news.google.com/rss/articles/CBMitgFBVV95cUxPNU1wTmNEa0p6Y1VGVmF6ZHJUa09NYTRpSUUxejBYenlKSlBZdGVlWHUxWFFLeGxyY1NRalQxNnlwdU9mbXJzenA0Y0FtbFZTSFhkSThJVy1PYTdjSG9lakJYc2VpTGptWkg5WklUSVZYMlJfeDdlaXFEV3lybVBKNXZBWF9QLXdOVU1uQ3pzdG9DcFlwYzNzbkIxUEVWZERxZXBIeGhPVW9ONVhqTjdEYkJNV0R2dw?oc=5)
-- **55** 🇺🇸 **Wisconsin health secretary measles undercount** — Wisconsin's Health Secretary warned that the state's measles cases may be severely undercounted and urged vaccinations.
-  - Angle: Wisconsin Health Secretary Warns State Measles Cases Are Undercounted · Show: health department press conference
+- **55** 🇺🇸 **Wisconsin measles cases undercounted** — Wisconsin's Health Secretary warned that the state's measles cases may be undercounted by up to 75 percent, calling for increased vaccinations.
+  - Angle: Wisconsin Health Secretary warns state's measles cases are severely undercounted · Show: Wisconsin health official press conference
   - 6 outlets · first report 8 h ago · [news](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNT1VQZlVORVViMmEwR2pYbHczQlpZUWxrMGp5SnJSNGUtRk1qMWk2M1kwWDJuT1M5TEpQWEpOekcxblFBQkFpTUVhN09xckhFSmZIeXA5eXI1azY2N2Q1RmYzZ1dUanQyZWF5Zy1NTlZ0ZzEtQjJ6UVRHaFJiQ1RjRUIyWmdlR3l2eWJVU0pQTXFncVlLUk1VX1F2T1QweUJpX0tZTEtFWUx4RElHdExiZzJ4VmFwSlZINmF0VlBHclY?oc=5)
-- **54** 📹 **Telangana Nipah virus outbreak WHO** — The WHO confirmed 7 Nipah virus cases and 5 deaths in Telangana while assessing the national risk as low.
-  - Angle: WHO Confirms 7 Nipah Cases and 5 Deaths in Telangana, Rates Global Risk Low · Show: WHO health briefing graphics · Next: WHO health update
+- **54** 📹 **Telangana Nipah virus cases and WHO assessment** — The WHO confirmed seven Nipah virus cases and five deaths in Telangana while assessing the national risk as low.
+  - Angle: WHO Confirms 7 Nipah Virus Cases and 5 Deaths in Telangana · Show: medical workers and testing · Next: WHO health update
   - 23 outlets · first report 33 h ago · [news](https://news.google.com/rss/articles/CBMirwFBVV95cUxPTVM3RGkyVFB0TDh3TWt2TEY3VkIyaFlaeDZaNEV4LVM4N09mTVgzQzUtN051dGpMdHJ0TnZBZTlQd2xKME9xbVc2Y181Z0hfdlpJZ3JGRmRxMTdDeUdRQkZvc2gwckZYZFpqU3o0TnRKNGx1V3Z2ZVFrQ2FiZ2RWcjI5aXYxZUc5RUM2ZWYzeWFPZ254T1JreHVxUk1VdllVSFNrLWZmWnpjZ1pZNTFN0gG2AUFVX3lxTE1LdXBULXRiQUt5WkV2a3Z1bHRIaWV1d3kyb2lyWEYta0xRTmpQUkpMRWhNUzNCTDNaT25kRk9OY0JzNU1qR29hQmhjQl9VOVZWQ2lfNi1LU0VRdkVYdFhGN1FnNXZBN3pHOXZZc1FlZTk4UERTQnNTNGVRUTlWZUpuWll3bHJXekNLY0lxY2tlWU1xdnJtV0hma29ESE0zOHMwdjNhNU9UdjFXVUZEdHlqbm1TVTRn?oc=5)
 - **53** **China MERS cases confirmed** — China confirmed three camel-linked MERS coronavirus cases, the first since 2015, resulting in one patient's death.
   - Angle: China Confirms First MERS Cases in 11 Years with One Death · Show: medical quarantine photos
@@ -75,8 +75,8 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **53** **China confirms first MERS cases since 2015** — China confirmed three camel-linked MERS cases, its first since 2015, resulting in one death and sparking mystery.
   - Angle: China Confirms First MERS Cases Since 2015, One Patient Dies · Show: medical quarantine photos
   - 4 outlets · first report 20 h ago · [news](https://news.google.com/rss/articles/CBMipgFBVV95cUxQRUhIeTZyTVp4QnpCWnRaWF9lNDFhMjVFRlIzR2JuNVpvUEVpT2pHYjREVnRNZVlVR3lRQmRVV0dlTXhyVkxzQWF1Ml9jQ09hM0JIRHVLQ3pTdTNDZUNzQXcxaDQ2M1hWeWp3aHJoeFhUQ0V3UzR1dHptQzIxS0pHcjcyeXo3SlczcWUxMGNUV203cnZBMm90dnpQNU1FbjhQMTFFcHhn?oc=5)
-- **53** **Measles outbreak deaths Pennsylvania Bangladesh** — Two more Pennsylvanians died from measles bringing the state toll to 11, while Bangladesh reported extensive cases.
-  - Angle: Measles Outbreak Death Toll Climbs as Pennsylvania Reports Two More Deaths · Show: hospital vaccination clinic footage
+- **53** **Global measles outbreak deaths** — Measles outbreaks resulted in 11 deaths in Pennsylvania and additional fatalities internationally, with the global toll reaching 1,474.
+  - Angle: Measles Outbreak Death Toll Climbs to 1,474 with New Fatalities · Show: hospital and medical photos
   - 8 outlets · first report 18 h ago · [news](https://news.google.com/rss/articles/CBMinwFBVV95cUxPVXVaOXg5U0xOa2FUMFBEY3pITGxzOHhwY1BvUjJSd3YtTDFhZmlBX2hudjI3X1JxaHlpbHpvdUZwQl9MNS02ZkR1THNkcWR1aHdBOFFXZWdyVXpqd2laRDlCaUxtZDRNcTN1RENnSW1sWkZVUEVCVDJyUGp6ZVE4VzVxWHFaVjRKOHk0VlVkaGZqckZSSG5LOThwdURacEU?oc=5)
 - **53** 🇺🇸 **Indiana measles outbreak two more deaths** — Indiana health officials confirmed two additional measles deaths, including an infant, pushing the national toll to 22 amid over 9,000 US cases.
   - Angle: Indiana Confirms Two Additional Measles Deaths as US Toll Reaches 22 · Show: health officials briefing · Next: CDC measles update
@@ -90,14 +90,11 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **53** **New monkeypox variant detected in Europe** — The WHO issued a warning after a potentially deadly new variant of monkeypox was detected in Europe for the first time.
   - Angle: New Variant of Monkeypox Detected in Europe as WHO Issues Warning · Show: WHO press briefing
   - 5 outlets · first report 11 h ago · [news](https://news.google.com/rss/articles/CBMigwFBVV95cUxQblRZak9hS2xUbTBDeFRVTkJSU1JGckhtWUF4clNtX1g3OWhtZ0RVLXNtMFkxcU4xMFpKSlNFR1hvaFRfWlc0ZU5hSzZmR01ONnVITGZKeC1NcE1BTU85LW12VkdiUHhfSlNFdGVtQ0NFcEYyeVd1cXV3WEhBaG8yVTFiTQ?oc=5)
-- **52** 📹 **China MERS outbreak** — China confirms its first MERS cases since 2015 resulting in one death.
-  - Angle: China Confirms First MERS Cases Since 2015 With One Death · Show: news conference
-  - 5 outlets · first report 20 h ago · [news](https://news.google.com/rss/articles/CBMib0FVX3lxTE56QVV2b182eVRkS1VCNUZtdjNqOTQ2NldKemdNTHhCVmFtX1lTYmZkQ3dEZUlQbi10WGZqSDdQQjZPdGhTVnZjeTR4elp4dHFZMmdyUWFpZXVXVUNZNzdjaUJCVDRrTGZOZWVCa1JaVQ?oc=5)
-- **52** 📹 **Europe mpox variant** — A new variant of mpox is detected in five people in Europe, prompting a WHO warning.
-  - Angle: WHO Issues Warning As New Mpox Variant Detected In Europe · Show: WHO briefing
-  - 5 outlets · first report 11 h ago · [news](https://news.google.com/rss/articles/CBMigwFBVV95cUxQblRZak9hS2xUbTBDeFRVTkJSU1JGckhtWUF4clNtX1g3OWhtZ0RVLXNtMFkxcU4xMFpKSlNFR1hvaFRfWlc0ZU5hSzZmR01ONnVITGZKeC1NcE1BTU85LW12VkdiUHhfSlNFdGVtQ0NFcEYyeVd1cXV3WEhBaG8yVTFiTQ?oc=5)
-- **52** 📹 **DR Congo Ebola outbreak** — WHO chief visits eastern DR Congo as fighting disrupts efforts to contain an Ebola outbreak.
-  - Angle: WHO Chief Visits DR Congo Town Stricken By Ebola and Attacks · Show: WHO chief visit
+- **53** **Measles outbreak deaths Pennsylvania Bangladesh** — Measles deaths rose with two more fatalities in Pennsylvania bringing its toll to 11, alongside a severe ongoing outbreak in Bangladesh.
+  - Angle: Measles death toll rises as Pennsylvania reports more deaths and Bangladesh sees surge · Show: vaccination clinic
+  - 8 outlets · first report 18 h ago · [news](https://news.google.com/rss/articles/CBMinwFBVV95cUxPVXVaOXg5U0xOa2FUMFBEY3pITGxzOHhwY1BvUjJSd3YtTDFhZmlBX2hudjI3X1JxaHlpbHpvdUZwQl9MNS02ZkR1THNkcWR1aHdBOFFXZWdyVXpqd2laRDlCaUxtZDRNcTN1RENnSW1sWkZVUEVCVDJyUGp6ZVE4VzVxWHFaVjRKOHk0VlVkaGZqckZSSG5LOThwdURacEU?oc=5)
+- **52** 📹 **DR Congo Ebola outbreak** — WHO chief visits eastern Congo as fighting disrupts efforts to contain an Ebola outbreak.
+  - Angle: WHO Chief Visits Ebola-Stricken Area in DR Congo Amid Fighting · Show: WHO chief visit
   - 3 outlets · first report 10 h ago · [news](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPb3hfN2VFWE9XbG1jSEQxaG1HZlJWSF9FWm9ybW4tWUk5dXpVMVR4bS1JVU9ZTkd6a1lxN0tUTlU4eTBNNk1JLTJKX1JrY0pVREdGcC1HNkpGQjA4cUxUcnZxSFRHZDNxcXZONEZYMzNFMUJxN1J6ejFuMGZZYjMxX3dFdE51a3dHN0ROQ0pPREJWYkU0WGNGQkxMczlUWktaeWp6NGU5Xy3SAa4BQVVfeXFMTzgxOVh4WVNkWDRpcF84d3AzWnZTRDQwSVZuYjVET1ZSVmE1Z2Qtd1VWRnJ0d2VNdGFnWWZvSUdHTmFzLTNOVlhHU2YwWDRQMDhhdEJHVWxNMnUwamZTX20yemdkSzlsSl9hYk1SLWsxTkk3bHN4TEhvYkpFQlpKYmYyNTRxVWpMbGZBRmVlMm1iNjRQaTd6YWZKQm1FMC1lLXZtQVd0MnRoeWNMeml3?oc=5)
 - **49** 🇺🇸 **Expanded battery recall ingestion risk** — Battery recall expanded due to severe ingestion risk.
   - Angle: Battery Recall Expanded Due to Dangerous Ingestion Risk · Show: product photos
@@ -110,28 +107,22 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 3 outlets · first report 32 h ago · [news](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1tSmtrZzVyTll4cFNCcExES0tIZm5GS1YtSWdMa3p1MW5scEZUVUNpSk5jSE1VTlN0OUZFWlg3eFV2MnNpd3BzbjkwYlV2ajg3TUJkTGVibFIzekh4Rmdvd0V6OS1pZw?oc=5)
 - **49** 🇺🇸 **GoMacro MacroBar recall cherry pits** — GoMacro recalls its Cherries + Berries bars after customers found hazardous cherry pits inside.
   - Angle: GoMacro Recalls Cherries + Berries Bars After Cherry Pits Found · Show: product packaging photos
-  - 3 outlets · first report 18 h ago · [news](https://news.google.com/rss/articles/CBMiowFBVV95cUxPX1pJV1ZsVGllaUdRa3M2eHNqZW9Cakd3cGQ2NV8xbjBTNElwS25qb0FUS0lEY1RqVnNwVEpicHFsZm5QaWpjb3RhQU5sYXprOUhIMEpHYWswQnFQNnZPbTBCQ29KRVROZDFjc2cwOFlxbk5MemlqMVNvOG9rRV92M3Zic2FuR0sybjNMdG90OEFCcWtuRThKRzdpNldzRFZWSHdv?oc=5)
+  - 3 outlets · first report 19 h ago · [news](https://news.google.com/rss/articles/CBMiowFBVV95cUxPX1pJV1ZsVGllaUdRa3M2eHNqZW9Cakd3cGQ2NV8xbjBTNElwS25qb0FUS0lEY1RqVnNwVEpicHFsZm5QaWpjb3RhQU5sYXprOUhIMEpHYWswQnFQNnZPbTBCQ29KRVROZDFjc2cwOFlxbk5MemlqMVNvOG9rRV92M3Zic2FuR0sybjNMdG90OEFCcWtuRThKRzdpNldzRFZWSHdv?oc=5)
 - **49** **MERS virus China cases death Thailand risk** — China confirmed three new MERS virus cases and one death—the first in over a decade—prompting risk assessments in Thailand.
   - Angle: China Confirms First MERS Cases in Over a Decade with One Death as Thailand Assesses Risk · Show: medical testing footage · Next: WHO MERS update
   - 4 outlets · first report 35 h ago · [news](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1tSmtrZzVyTll4cFNCcExES0tIZm5GS1YtSWdMa3p1MW5scEZUVUNpSk5jSE1VTlN0OUZFWlg3eFV2MnNpd3BzbjkwYlV2ajg3TUJkTGVibFIzekh4Rmdvd0V6OS1pZw?oc=5)
-- **49** 🇺🇸 **Wells County measles** — An elementary school in Wells County confirms its first case of measles.
-  - Angle: Wells County Elementary School Confirms First Measles Case · Show: school exterior
-  - 3 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMinwFBVV95cUxOQWdtMWcxT2ltLTliVXowSTFySDF5a01vT05qdDkyLXNZTnZrVlYzeXZtX1FKYTdSNHFPREVoTG4ybkpjWG1fSW9UV3ZEMmlPMDZjbEE4WWdGMGtRUnRhZ3Y1ZXBUQlU2N0YxY2VUWHpZUjYtUTkzZF9DTUR6Mi1TYW9xdTVkTjAtNXU3UkpjZ2dwVXU0UmRCdThmZWRtVUE?oc=5)
+- **49** **Nipah virus outbreak Telangana WHO** — The WHO confirmed 7 Nipah virus cases and 5 deaths in Telangana, India, while assessing the national and global risk as low.
+  - Angle: WHO confirms 7 Nipah cases and 5 deaths in Telangana, rates global risk low · Show: medical health workers · Next: WHO health update
+  - 16 outlets · first report 30 h ago · [news](https://news.google.com/rss/articles/CBMirwFBVV95cUxPTVM3RGkyVFB0TDh3TWt2TEY3VkIyaFlaeDZaNEV4LVM4N09mTVgzQzUtN051dGpMdHJ0TnZBZTlQd2xKME9xbVc2Y181Z0hfdlpJZ3JGRmRxMTdDeUdRQkZvc2gwckZYZFpqU3o0TnRKNGx1V3Z2ZVFrQ2FiZ2RWcjI5aXYxZUc5RUM2ZWYzeWFPZ254T1JreHVxUk1VdllVSFNrLWZmWnpjZ1pZNTFN0gG2AUFVX3lxTE1LdXBULXRiQUt5WkV2a3Z1bHRIaWV1d3kyb2lyWEYta0xRTmpQUkpMRWhNUzNCTDNaT25kRk9OY0JzNU1qR29hQmhjQl9VOVZWQ2lfNi1LU0VRdkVYdFhGN1FnNXZBN3pHOXZZc1FlZTk4UERTQnNTNGVRUTlWZUpuWll3bHJXekNLY0lxY2tlWU1xdnJtV0hma29ESE0zOHMwdjNhNU9UdjFXVUZEdHlqbm1TVTRn?oc=5)
 - **48** **Telangana Nipah virus outbreak WHO** — The WHO confirmed seven Nipah virus cases and five deaths in Telangana, prompting public health assessments.
   - Angle: WHO Confirms 7 Nipah Virus Cases and 5 Deaths in Telangana Outbreak · Show: medical health officials
-  - 13 outlets · first report 31 h ago · [news](https://news.google.com/rss/articles/CBMitgFBVV95cUxPNU1wTmNEa0p6Y1VGVmF6ZHJUa09NYTRpSUUxejBYenlKSlBZdGVlWHUxWFFLeGxyY1NRalQxNnlwdU9mbXJzenA0Y0FtbFZTSFhkSThJVy1PYTdjSG9lakJYc2VpTGptWkg5WklUSVZYMlJfeDdlaXFEV3lybVBKNXZBWF9QLXdOVU1uQ3pzdG9DcFlwYzNzbkIxUEVWZERxZXBIeGhPVW9ONVhqTjdEYkJNV0R2dw?oc=5)
+  - 13 outlets · first report 32 h ago · [news](https://news.google.com/rss/articles/CBMitgFBVV95cUxPNU1wTmNEa0p6Y1VGVmF6ZHJUa09NYTRpSUUxejBYenlKSlBZdGVlWHUxWFFLeGxyY1NRalQxNnlwdU9mbXJzenA0Y0FtbFZTSFhkSThJVy1PYTdjSG9lakJYc2VpTGptWkg5WklUSVZYMlJfeDdlaXFEV3lybVBKNXZBWF9QLXdOVU1uQ3pzdG9DcFlwYzNzbkIxUEVWZERxZXBIeGhPVW9ONVhqTjdEYkJNV0R2dw?oc=5)
 - **47** **Deadly rash virus Europe WHO warning** — The WHO has issued a new warning after cases of a potentially deadly rash virus were detected in Europe for the first time.
   - Angle: WHO issues warning as deadly rash virus strain detected in Europe · Show: WHO press conference photos · Next: WHO epidemiological update
   - 4 outlets · first report 16 h ago · [news](https://news.google.com/rss/articles/CBMigwFBVV95cUxQblRZak9hS2xUbTBDeFRVTkJSU1JGckhtWUF4clNtX1g3OWhtZ0RVLXNtMFkxcU4xMFpKSlNFR1hvaFRfWlc0ZU5hSzZmR01ONnVITGZKeC1NcE1BTU85LW12VkdiUHhfSlNFdGVtQ0NFcEYyeVd1cXV3WEhBaG8yVTFiTQ?oc=5)
 - **47** 🇺🇸 **Iowa measles cases holiday travel** — Iowa measles cases hit their highest level in 40 years as the holiday travel season gets underway.
   - Angle: Iowa Measles Cases Reach 40-Year High as Holiday Travel Season Begins · Show: medical graphics · Next: CDC health update
   - 3 outlets · first report 47 h ago · [news](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQUVKbFVwaXhSN3E3UTNDX0wxNEQwcU40Umc1c0RNeGZVXzIxN2k0ZXIxOW9MajZadVRReDI3b3RJeGU0MkprSmVsblZxWld3clFPYjVHbzZRTXdWNl82ak1mNWNvRkdWT2VoTmdVOEkyNTlhWmNmSUl6UXpxS3hoY3JrbWowd0xESTliT0RQeVpLX2toQktrRDdzMm4xYS1JUGR6QVJRdDR5NkU?oc=5)
-- **47** 🇺🇸 **King County infant measles exposure Seattle** — An infant in King County is diagnosed with measles, prompting health warnings for potential exposures in Seattle's Madrona and SoDo neighborhoods.
-  - Angle: King County Infant Diagnosed with Measles with Possible Exposures in Seattle · Show: health advisory photos · Next: public health trace report
-  - 3 outlets · first report 47 h ago · [news](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPUzY4b1BnTVkxbHFrX1VyRkFLeDRubWJBbkFNbURremQxdF9ZWWxMUGRuaE9Pc1kwNFV4Qk9ZUURCRE5rYlB0SU1LbGFwVUluc0VCclFxMmZFZmo4RHNnLUV1Q2IxWWFFaDZMdVlIWXM2ZFVYWFcwTGk1VWtOaWxDTWIxNFE2WXVOV2lvaUF0NFhwNGJEV1NPdHE4bVdlSTAzT01QLUxZRG1IZGN6UUpvR1JBZ284Z1JkUTIxamVKWXBLb1JlRVh0bkNudWw3QjVCRVRCcG9uVkFCd9IB3wFBVV95cUxObDJpVExqcjFGM09vNWlUWDYyZmZNd0NaR3hzbVlSOEc2M2ZCVHRyMUdYQkVndVBzZE9xN05wUzdXWldaVktCZGNYNldHa1pUZ0JuVUhabkZoU0lYTTJ2WEhqTy1UYWFKdjRtOWJFM3B3Y19zSEZoU1Q3bVNUR1ZUdmQ2Q1RmcndVbVBNai1XQS1pREIxckVMaXBRdl9vS25Vd3Qtb1ZkSFNPMFpKNGIyWVhreVNsYnBxcnk2OHRRcVdJZWVPWDZjczh6enh3cDlWWS1vSEtiWHcxdVNOb3A4?oc=5)
-- **47** 🇺🇸 **King County infant measles case Seattle exposure** — A King County infant was diagnosed with measles, prompting public health authorities to issue potential exposure warnings in Seattle's Madrona and SoDo neighborhoods.
-  - Angle: King County Infant Diagnosed With Measles Sparks Seattle Exposure Warnings · Show: health department advisory · Next: Public health exposure tracking update
-  - 3 outlets · first report 47 h ago · [news](https://news.google.com/rss/articles/CBMijAFBVV95cUxORV8yYXpsRVM5Z0ZVUklIN2NPb3RlWGdQVWthSnk4VHZNdlRzdmlISjFiT0x5UjNzeS1BSlIxQzdYb21JWmVrbXFsTVZNcWtNY1NkN3U0VTZLbl9kSUhyb0xMWldKTzRPNmtEdmJrZW1QcFBOcHRNdmtDelZSeTk3V21XNW04ZVJnQUpDag?oc=5)
 - **47** **New monkeypox variant in Europe** — The WHO issued a warning after a new variant of monkeypox was detected in five people in Europe for the first time.
   - Angle: WHO Issues Warning as New Monkeypox Variant Detected in Europe · Show: WHO press conference photos
   - 5 outlets · first report 11 h ago · [news](https://news.google.com/rss/articles/CBMigwFBVV95cUxQblRZak9hS2xUbTBDeFRVTkJSU1JGckhtWUF4clNtX1g3OWhtZ0RVLXNtMFkxcU4xMFpKSlNFR1hvaFRfWlc0ZU5hSzZmR01ONnVITGZKeC1NcE1BTU85LW12VkdiUHhfSlNFdGVtQ0NFcEYyeVd1cXV3WEhBaG8yVTFiTQ?oc=5)
@@ -141,6 +132,12 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **47** 📹 **Telangana Nipah virus outbreak WHO** — The WHO confirmed 7 Nipah virus cases and 5 deaths in Telangana, noting that all cases exhibited neurological symptoms.
   - Angle: WHO Reports 7 Nipah Cases and 5 Deaths in Telangana, Rates Global Risk Low · Show: medical health officials briefing · Next: WHO health update
   - 15 outlets · first report 33 h ago · [news](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQVHE5QWFXVUNXdm50Y28xa0dNVWduNWdQVmp2VmJUQmNhM1NRS3pNN21DVERuMlZud0k2NG1Dc0l2RHhNWlF6Y2ttcTF1bGhEUG1UWEFkOTlCdlF0eGcwXzVDYlpfcmNvcEYzSGRHVFJjdUhXMTN4RjgzRWxWRlJ6c3plczRIT3Z0c0tkTVhYMzVpNEo5MExIZFl2a24xeE5zRVdyQnR1WUswdkdkSkRCQW1rVVNNWUwxUDBodkUtTE1HaS1XZ2lHRTdwd3FXZXhjdDRZSHRYb2VZS2Q1M2tDadIB4AFBVV95cUxQVHE5QWFXVUNXdm50Y28xa0dNVWduNWdQVmp2VmJUQmNhM1NRS3pNN21DVERuMlZud0k2NG1Dc0l2RHhNWlF6Y2ttcTF1bGhEUG1UWEFkOTlCdlF0eGcwXzVDYlpfcmNvcEYzSGRHVFJjdUhXMTN4RjgzRWxWRlJ6c3plczRIT3Z0c0tkTVhYMzVpNEo5MExIZFl2a24xeE5zRVdyQnR1WUswdkdkSkRCQW1rVVNNWUwxUDBodkUtTE1HaS1XZ2lHRTdwd3FXZXhjdDRZSHRYb2VZS2Q1M2tDaQ?oc=5)
+- **47** **China MERS cases** — China confirms first MERS cases since 2015 with one death reported.
+  - Angle: China Confirms First MERS Cases Since 2015, One Dead · Show: photos
+  - 5 outlets · first report 20 h ago · [news](https://news.google.com/rss/articles/CBMib0FVX3lxTE56QVV2b182eVRkS1VCNUZtdjNqOTQ2NldKemdNTHhCVmFtX1lTYmZkQ3dEZUlQbi10WGZqSDdQQjZPdGhTVnZjeTR4elp4dHFZMmdyUWFpZXVXVUNZNzdjaUJCVDRrTGZOZWVCa1JaVQ?oc=5)
+- **47** **Mpox variant in Europe** — A new variant of monkeypox has been detected in 5 people in Europe, prompting a WHO warning.
+  - Angle: New Variant of Monkeypox Detected in Europe as WHO Issues Warning · Show: WHO briefing
+  - 5 outlets · first report 11 h ago · [news](https://news.google.com/rss/articles/CBMigwFBVV95cUxQblRZak9hS2xUbTBDeFRVTkJSU1JGckhtWUF4clNtX1g3OWhtZ0RVLXNtMFkxcU4xMFpKSlNFR1hvaFRfWlc0ZU5hSzZmR01ONnVITGZKeC1NcE1BTU85LW12VkdiUHhfSlNFdGVtQ0NFcEYyeVd1cXV3WEhBaG8yVTFiTQ?oc=5)
 - **46** **Nipah virus Telangana WHO cases** — The WHO confirmed 7 Nipah virus cases and 5 deaths in Telangana while assessing the national risk as low.
   - Angle: WHO Confirms 7 Nipah Virus Cases and 5 Deaths in Telangana, Assessing National Risk as Low · Show: medical health officials · Next: WHO health update
   - 14 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMirwFBVV95cUxPTVM3RGkyVFB0TDh3TWt2TEY3VkIyaFlaeDZaNEV4LVM4N09mTVgzQzUtN051dGpMdHJ0TnZBZTlQd2xKME9xbVc2Y181Z0hfdlpJZ3JGRmRxMTdDeUdRQkZvc2gwckZYZFpqU3o0TnRKNGx1V3Z2ZVFrQ2FiZ2RWcjI5aXYxZUc5RUM2ZWYzeWFPZ254T1JreHVxUk1VdllVSFNrLWZmWnpjZ1pZNTFN0gG2AUFVX3lxTE1LdXBULXRiQUt5WkV2a3Z1bHRIaWV1d3kyb2lyWEYta0xRTmpQUkpMRWhNUzNCTDNaT25kRk9OY0JzNU1qR29hQmhjQl9VOVZWQ2lfNi1LU0VRdkVYdFhGN1FnNXZBN3pHOXZZc1FlZTk4UERTQnNTNGVRUTlWZUpuWll3bHJXekNLY0lxY2tlWU1xdnJtV0hma29ESE0zOHMwdjNhNU9UdjFXVUZEdHlqbm1TVTRn?oc=5)

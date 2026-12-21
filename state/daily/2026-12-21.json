@@ -1,5 +1,5 @@
 {
- "ai_calls": 23,
+ "ai_calls": 24,
  "alerts": [],
  "blocked": [
   {
@@ -28,9 +28,9 @@
    "title": "Pentagon Confirms 4 Killed in Caribbean Drug Boat Strike"
   },
   {
-   "conf": 90,
-   "reason": "Tanker attack resulting in missing crew members",
-   "title": "2 Pakistanis missing after tanker attack"
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Pakistani among four missing after Red Sea drone attack sinks ship"
   }
  ],
  "items": [
@@ -122,7 +122,7 @@
  "morning_sent": false,
  "world_sent": [
   "mesa-police-shooting-armed-teen-bodycam",
-  "golden-bc-avalanche-calgary-boy-killed"
+  "calgary-boy-killed-avalanche-bc"
  ],
  "yt_searches": 0
 }

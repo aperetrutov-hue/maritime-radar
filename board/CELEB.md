@@ -1,4 +1,4 @@
-# News board — Mon 21 Dec 02:45 Vilnius
+# News board — Mon 21 Dec 02:50 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -8,7 +8,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 5 outlets · first report 40 h ago · YT best: Dublin City Today 2K in 16.6h · [news](https://news.google.com/rss/articles/CBMirAFBVV95cUxPbXJfWllFWngyd2hjTnFfd2h5OXYtZHJ3Sl9rdFE0T2VnMmdoNlh3aXpxQ05FeUl5N0ZTWVdDZkNMVGh2X2NCak9fZHZELW4yZ09YQ25UZVpsSVFRUnVjVFJ0NGUzMmxtenlBbU9IX3JSX3QxbjNrUHZybTVLWXU3LU9mWTNQMmZ4QnN6TXdhZk1qd2loQnZERzMwTU5kNlRBT1lxXzZaZ2RwdktH?oc=5)
 - **67** 🇺🇸 **Antti Niemi Stanley Cup champion goalie dies at 43** — Stanley Cup-winning NHL goaltender Antti Niemi died suddenly at the age of 43, leaving the hockey world in shock.
   - Angle: Stanley Cup-Winning NHL Star Antti Niemi Dies at Age 43 · Show: hockey goalie playing photos · Next: Memorial service announcements
-  - 4 outlets · first report 11 h ago · [news](https://news.google.com/rss/articles/CBMilAFBVV95cUxOdFU0cVN0UjRDbzh4WjgzcnI2WWotNXN6UWIwTlpBN2tXTHdBZ2EwOExXUUV1cVB2aDRYalFHTjg5NVU5MXVyRmhyY0lvaFJib3pmc19PQUtBZ08tQl8tcXMyTnNMTVRPdkc0cTk2T1J1Q0NhVHBWSXNGRzBMZ0FoVzUwa1dSX2g1X091Yko5OEVhQ3Vf?oc=5)
+  - 4 outlets · first report 12 h ago · [news](https://news.google.com/rss/articles/CBMilAFBVV95cUxOdFU0cVN0UjRDbzh4WjgzcnI2WWotNXN6UWIwTlpBN2tXTHdBZ2EwOExXUUV1cVB2aDRYalFHTjg5NVU5MXVyRmhyY0lvaFJib3pmc19PQUtBZ08tQl8tcXMyTnNMTVRPdkc0cTk2T1J1Q0NhVHBWSXNGRzBMZ0FoVzUwa1dSX2g1X091Yko5OEVhQ3Vf?oc=5)
 - **67** 🇺🇸 **Bozoma Saint John hospitalized balcony fall honeymoon** — 'Real Housewives of Beverly Hills' star Bozoma Saint John suffered severe injuries after falling three stories from a balcony during her honeymoon.
   - Angle: ‘Real Housewives’ Star Bozoma Saint John Hospitalized After 3-Story Fall on Honeymoon · Show: celebrity photos and hospital · Next: Hospital medical update
   - 8 outlets · first report 6 h ago · [news](https://news.google.com/rss/articles/CBMi2gFBVV95cUxObVpZelRSUTdlbWpKQXlVQndLLTdzQ1NFUnNqbjZkMDcwOERtQVF2RW1uS3dsV1NBdHpRWmdVa3BMcldaRHdTcjhia3VtaGNNdzJwLW9Cc0JNVDlBNVB1YkhUbEVXangwbmpoVk41aUhEWW90T04zby1FOTFoT1BteU9PYV9jWHZLMDk2SzRYRTRYQklOX1hVa1R5dlFERFlBOGJacnppU1FHQklVNGxPUHByQmZVcmtaZDV2Nno3Umw3dlo5QkY2clZUckJuVjMxU1Q0V1FpWVlmQQ?oc=5)
@@ -24,11 +24,14 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **63** 🇺🇸 **Don McLean death** — Legendary 'American Pie' singer-songwriter Don McLean has died at the age of 81.
   - Angle: Don McLean, Singer of 'American Pie', Dies at 81 · Show: photos
   - 4 outlets · first report 40 h ago · [news](https://news.google.com/rss/articles/CBMickFVX3lxTE5rTjJNdW5GZEZaOFlNMTRuSmpDaXc2a3NLQnllVllmMHpMWVI5ZVJUNTgtcWhtbGVCd0tHWW1tSWJNOVJYQ0c3TUptM2l6eTZKY29kVUdVNDhQb3NwTGdweFozTF9ERTVuYS1vU2ZXRXJPQQ?oc=5)
+- **61** 🇺🇸 **Avengers Doomsday box office record** — Avengers: Doomsday scored a record $365 million US box office launch, driving a massive $443 million weekend session.
+  - Angle: Avengers: Doomsday scores record $365m US box office launch · Show: movie poster and box office stats
+  - 4 outlets · first report 5 h ago · [news](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPWUN3aDM0WktZbEpCVDZnTGc3VHpRVVdVcXNscHRFaC02Nm9CV0ZlbDhwSTlHQkpCNzZUMER1R3k1aDlzWHRGRGxMSmJVeURlWUZnVllMbThLSWYzQ0dfWGlQWERnZXY0cENBdzIzelV0d1pfczN5aGhpejIyeTJnSXZsclpmQkxVU3VmVldPYTBCYnhSTk1XUm9WY05PVjdiRnNqN2J6NzloMVNvR3V5ZzVzS1YxM0RHNDZSS2sxNmN1eGhEdUJianEzbGhaOEo5ZXBEYWRXbkhfX2RKZDlHbjRneGd1TXFCeHc?oc=5)
 - **61** 🇺🇸 **Genevieve Bujold Oscar-nominated star dies at 84** — Geneviève Bujold, the Oscar-nominated star of 'Anne of the Thousand Days,' passed away at the age of 84.
   - Angle: Geneviève Bujold, Oscar-Nominated Star of ‘Anne of the Thousand Days,’ Dies at 84 · Show: archive portrait photos · Next: Memorial service announcements
   - 5 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMixwFBVV95cUxPYkh3dF9jYWpfX2RQdjRGMDdEN2ZmMFQ4cUx4UWxBVGp1Q2FZSGVSaC03UGVZX3NzbllyN3Q5SXh5dFpiUVg1M0xBQVJPbTNCWm43QUo1dW1tal9CNk5nNHN3dVVSclNJemdEcHhNcHA2YWZzY0pzY3lPS2x0b1VrOG5fRWhQdWMzMC05TlZiNUlabXFhSTlvSXo0aFNUSTQxdUFtX0J5RDFiVzZES2lwbF92Y3BteDU5M1R4OEhMdjlzWGJxYW5F?oc=5)
-- **55** 🇺🇸 **Real Housewives star fall honeymoon** — A 'Real Housewives of Beverly Hills' star was airlifted to the hospital following a harrowing three-story fall during her honeymoon.
-  - Angle: Real Housewives star airlifted to hospital after horror three-story honeymoon fall · Show: hospital exterior and photos · Next: Medical update
+- **61** 🇺🇸 **Real Housewives star honeymoon fall** — A Real Housewives of Beverly Hills star was airlifted to the hospital after suffering a three-story fall during her honeymoon.
+  - Angle: Real Housewives star airlifted to hospital following horror honeymoon fall from third floor · Show: hospital exterior · Next: Medical update on Real Housewives star
   - 2 outlets · first report 3 h ago · [news](https://news.google.com/rss/articles/CBMivgFBVV95cUxQdlJlSkNVM3Q2N1VYbE5wWGtESkdwOWY5Qy1abENyWUQtUmgwdE9jS1ZvRm5EUlQzNUZ1azJaaVg5eEl6bmJEYVdWR2p4R0dYczBVOFZGZTZ4ekxWVXpVWWs0OTh2VHJEWTJSdDFlbEFndlVjdDFaWTdzWGlZUEZrZGhPMGowVmladE9Dd092b0tHUlVsMkZiTHF2T2VmV1JUUTdfY3RLVjFMektlbWU1SzRxMXY2VTdUelFOdEtn?oc=5)
 - **51** 🇺🇸 **Former Mets infielder Mike Phillips dies at 76** — Former MLB star and New York Mets infielder Mike Phillips has died at age 76 after suffering a heart attack.
   - Angle: Former Mets Infielder Mike Phillips Dies at 76 · Show: photos
