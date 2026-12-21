@@ -1,5 +1,5 @@
 {
- "ai_calls": 91,
+ "ai_calls": 92,
  "alerts": [],
  "blocked": [
   {
@@ -171,6 +171,16 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "U.S. Can't Destroy Iran's Missiles. China's Will Be a Far Greater Challenge"
+  },
+  {
+   "conf": 75,
+   "reason": "Acquisition of a towage company in Ukraine during the ongoing war.",
+   "title": "Boluda Towage Buys Ukraine's Biggest Tug Company"
+  },
+  {
+   "conf": 80,
+   "reason": "Russian seaborne crude oil exports and tankers tied to wartime sanctions and trade shifts.",
+   "title": "Russian seaborne crude exports rise 10 per cent as Saudi shipments fall"
   }
  ],
  "items": [
@@ -676,6 +686,41 @@
    "score": 0,
    "story": "nba-fans-react-76ers-joel-embiid",
    "title": "‘Going Down With the Ship Sinking,’ ‘He Was Never Going Anywhere’ — NBA Fans Have Mixed Feelings Over Report 76ers ‘Would Never Trade’ Joel Embiid",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "abl-maritime-archaeology-shipwrecks",
+   "title": "ABL and Maritime Archaeology Trust map 489 shipwrecks",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "dci-dredge-godavari-trials",
+   "title": "VESSEL REVIEW | DCI Dredge Godavari – India's largest locally built dredger provides 12,000 cubic metres of hopper capacity",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "kuala-perlis-ferry-building-crash",
+   "title": "Ferry Crashes Into Kuala Perlis Terminal, Hits Bay Set For Anwar Launch",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 70,
+   "story": "smyril-line-freight-ship-fire",
+   "title": "Fire breaks out on brand-new Smyril Line freight ship days after entering service",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 65,
+   "story": "lake-superior-wreck-discovery-19th-century",
+   "title": "Underwater explorers accidentally find pristine 19th Century shipwreck while searching for downed jet in Lake Superior",
    "us": true
   }
  ],
