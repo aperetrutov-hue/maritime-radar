@@ -1,5 +1,5 @@
 {
- "ai_calls": 326,
+ "ai_calls": 337,
  "alerts": [],
  "blocked": [
   {
@@ -406,6 +406,11 @@
    "conf": 100,
    "reason": "Directly deals with consequences of an attack on the Crimea Bridge, a key military and transport target in the Russia-Ukraine war.",
    "title": "Russia shifts Crimea train passengers to ferries after bridge attack"
+  },
+  {
+   "conf": 85,
+   "reason": "Shadow fleet tanker insurance related to EU sanctions and ongoing conflict-driven restrictions on Russia",
+   "title": "Russian insurers cover a third of Baltic tanker traffic ahead of EU ban"
   }
  ],
  "items": [
@@ -1906,6 +1911,13 @@
    "story": "paintsville-kentucky-road-collision",
    "title": "One Killed in Two-Vehicle Collision in Paintsville, Kentucky",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "costa-favolosa-passenger-missing-st-kitts",
+   "title": "RSCNPF Investigating Possible Identity Fraud in Missing Cruise Passenger Case ZoltÁn IgnÁcz",
+   "us": false
   }
  ],
  "morning_sent": true,

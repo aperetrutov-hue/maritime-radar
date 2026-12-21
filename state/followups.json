@@ -2,7 +2,7 @@
  "146-year-old-shipwreck-found-air-force-jet-search": {
   "added": "2026-12-18T14:33:50+00:00",
   "first": "2026-12-17T16:28:59+00:00",
-  "last_check": "2026-12-20T05:08:48+00:00",
+  "last_check": "2026-12-21T18:24:15+00:00",
   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1WZVdNVmJ4NTBqWl9ORllnZUoyTktNZmdHQnRUT09ZVXBDQzl2TFBaNzNMYlR1cmIwVF82ZE5SeHBxMkgtSlRacUUxMmVpSUtheTBldDc0b082V3J0b2lRdkZxMEtFTEhXMkE4U2Z3?oc=5",
   "next": "archaeological survey report",
   "next_date": "2027-01-15",
@@ -25,12 +25,12 @@
   "added": "2026-12-20T09:13:11+00:00",
   "first": "2026-12-19T19:23:00+00:00",
   "last_check": "2026-12-20T09:13:11+00:00",
-  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1VeGZGbU05WUstbURzYjZDdWg1d05UQ3M2b1BSbGNjRkZ1VllMc2JyVkpBRVRubUZxcEpNOEQ2NzR4aVFIaGJuaXdvTmRtLWUtTDlwXzFLR0lINEtjR1AwckJyZXlLRjV4MXBuRHA5aEhZMVlDVHpReFFMZi0wQ3M?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNVdNYkFoSHF6RWdwZzJDY1RBc3JtcUo3ZDZXd25JSFBUZk5DOEZlTFdHNUxycG41ejRJeTE1UXI3Z2xLcmUzTC02ejU2WkZCTFB2RzdZQlVvc3VmdGVKTURaSjZJTmVxcEFHWnhTU0ZHc25rUFJwV25iZVl5WUdyZ2pDc21Idw?oc=5",
   "next": "Archaeological artifact recovery updates",
   "next_date": "2027-01-15",
   "niche": "SCIENCE",
-  "one_line": "The Tom Boy shipwreck that sank in Lake Superior in 1880 has been found intact and upright after 145 years.",
-  "topic": "1880 Lake Superior shipwreck found intact",
+  "one_line": "A search for a missing Air Force jet in Lake Superior led to the discovery of an intact 146-year-old shipwreck.",
+  "topic": "Lake Superior 1880 shipwreck discovery",
   "waves": []
  },
  "1880-lake-superior-shipwreck-found-intact": {
@@ -304,6 +304,9 @@
  },
  "afton-mountain-rockslide-i64-repairs-cost": {
   "added": "2026-12-19T13:52:24+00:00",
+  "aka": [
+   "afton-mountain-rockslide-i64-reopening"
+  ],
   "first": "2026-12-18T15:09:17+00:00",
   "last_check": "2026-12-20T17:26:03+00:00",
   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaWlYTVd1cms3WUZNdkk0b2RVTlZIMDh2Uk1GS0FYZ1VSVGtMUXZiWU5wVWcxOWxNRjZITWpQMk4teHpPems1elQ2RE9iLVFkcDh1czBzdWZueU1KODhQVWg3ZGUwT2xHQmlzSzF4NzdtTi10RVpDdXlyOGZkZl9TNVhPM05OdzdJRmxucUljTXJENnkySXNlN1FDQjZaeEQ1TlktemR5Ui1sejBtd1ZR?oc=5",
@@ -619,9 +622,9 @@
    "asansol-chinakuri-coal-mine-explosion-final-phase"
   ],
   "first": "2026-12-19T00:50:17+00:00",
-  "last_check": "2026-12-20T05:08:48+00:00",
+  "last_check": "2026-12-21T18:24:15+00:00",
   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9vVGdMaXp5N0Z4QlR5dkxVY190NlRxeml1UTcwLWxWRl9pQV9HRmtydDRPalBJVHI1WHMwcXlMOTZIWWJwTFl3UVJ1TVBOLXBUTkU0NGdGd18?oc=5",
-  "next": "Recovery of remaining trapped miners",
+  "next": "Continuation of rescue and recovery operations",
   "next_date": "2026-12-22",
   "niche": "ENG",
   "one_line": "Flooding hampered recovery efforts as the death toll reached 50 following an explosion at the Chinakuri coal mine in Asansol, India.",
@@ -636,6 +639,16 @@
     "outlets": 8,
     "size": 7,
     "what": "The death toll in the West Bengal coal mine disaster has risen to 42 as rescue operations face toxic gases and ventilation failures."
+   },
+   {
+    "at": "2026-12-21T18:24:15+00:00",
+    "dup": "R2 same event under another name",
+    "headline": "Asansol coal mine blast: 50 dead, 35 bodies recovered, eight still missing as rescue enters eighth day",
+    "kind": "toll",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQaVN0azlIOUwxcXdEbzc5SXp5MUNtNkg0cGdfcHBjUDVIbmQzUThKb1FvdmVhTXhmZTh2aVFwd3RWdnFHZnYtSU9Qcm9KRXFiTm1PRHdVa1g2Mm1kdXE4ZmtmYnZTVDNrZTBLRmZTM3d1bkY4dHRiSWF3RXo0cTh3ZHZpcXRKU2M5UUZXSEZ5SU10d24zX2xWZC1yaDM3UTRnblJhS3FibW5fWGRpTnkya3dhTzUzdGhUV3RCcHhIS0hvSU1XckExNWVGb1VWQQ?oc=5",
+    "outlets": 7,
+    "size": 7,
+    "what": "The death toll reached 50 as underground flooding and waterlogging hampered rescue efforts following the Chinakuri coal mine blast."
    }
   ]
  },
@@ -738,12 +751,12 @@
   "added": "2026-12-21T15:18:43+00:00",
   "first": "2026-12-21T05:59:02+00:00",
   "last_check": "2026-12-21T15:18:43+00:00",
-  "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxObkxiYXc5M25qZDdSRVo2Q1NQdUs5Q1ZDeVpvckQ3bXBNQTdXdlZ0UExEb0dQb25MVUtIb2FBLTRkb1V4aWpFOUx1WjV1S25SVDl5SjBma3dtYjJzNEZXYWk2VUpVTWxYMzJzYmFpWWpIYVUzdjNibjQtTjQzV1BGUFo5SldqU1F1dEM2b29BaUo0R0xtempPR3kwY3YxMDlwSnZ1aDFvMjVya1dPbDd4LXdnM1pGenY0RDlkVElyMUNCalB5bFhXSGVjNmhVMTFHZjk2dk1iZF9yN2pqZG9BTzRvWjJMNTl30gHuAUFVX3lxTE1fR2Rzd3lmZnY3WFljZHJUVHdMQ3hWTlNuc2tsTV9mRVJCOG50aFNnRklJRXdqTmdxZnZsTUZCVGZzWC1sVER0ZkhRdi1nMVJ5VXo0SW9DVG9UTVNnR3BjaGR2ajZQTC1uYVNMdnFmTGh3ejBNb3RyaU9RTTB5T3VjRnFwRlU0dXdCcXZKdERzLWJQM2VwVFR2cEVMMGxFblI3NnB3aTNTcUNnUmVRdW15LTEwM041Tlp3SndBSC1SVHJwdFJiMEtBc1g1WjBkQi1FSHh5elliU3o4Q0E5cUNLTHlXOTVRcDV0V3Q4T2c?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNVjdRdnlneTB4bW8tX2lRYTNmTFNWTUM4RENRb2tmUnV6V2ZpUmRYb3c4UXc4a0ZtdTgyS3JBdWpkb193VjRJcmtyT2QyVGFYMEdvUzk1eUxtbXhSRk9ncjhwUzVCVldobTYwMnJqREl0YktUVmFaNDJMX1hPYmxtc0dfTFhDcS1hWEwzYURiM3N6UndSUFoyRWJwX1V1bVdCVmZfUmdzczctWWxfSzR4WkJ1U2pZNk1DRTQ3dmVoaHVWRkc2WkZTSzk1TjVtdWRvUkt0TjR2eG03Zko0YkY1c0ZzWEMtZ2ZaOUl2RXY4eDdxYWJSNVYxSmVuOA?oc=5",
   "next": "Rescue updates",
   "next_date": "2026-12-22",
   "niche": "ENG",
-  "one_line": "Angry relatives of trapped miners clashed with police outside the Asansol coal mine site amid rescue delays.",
-  "topic": "Asansol mine families clash with police",
+  "one_line": "Angry relatives of trapped miners clashed with police at the Asansol coal mine site, decrying rescue delays and demanding answers.",
+  "topic": "Relatives of trapped miners clash with police at Asansol mine",
   "waves": [
    {
     "at": "2026-12-21T15:18:43+00:00",
@@ -2013,6 +2026,7 @@
    "bucks-county-small-plane-emergency-landing-parachute",
    "bucks-county-small-plane-emergency-parachute",
    "bucks-county-small-plane-emergency-parachute-landing",
+   "bucks-county-small-plane-parachute-emergency-landing",
    "bucks-county-small-plane-parachute-landing",
    "small-plane-parachute-landing-buckingham"
   ],
@@ -2096,8 +2110,8 @@
   "first": "2026-12-20T19:54:41+00:00",
   "last_check": "2026-12-21T17:55:04+00:00",
   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZ1hpdVM2SURBeklPRFRpRTZOU2g2czlvMWlYZTJLUmxMM1VoVzNaVjBBRk9XeWtCaHg0SHBVU1NPdHZPZHA0cXJHVkhjMi1RZXVOSVI3MFBraG1vRWVwZTVHeXJoZm11bVVxVERtWk0tNjVOemhYZW5Yems4WHc2OWF6QmpJQ25Mdjhn?oc=5",
-  "next": "NTSB preliminary investigation report",
-  "next_date": "2026-12-28",
+  "next": "FAA preliminary incident report",
+  "next_date": "2027-01-20",
   "niche": "FLIGHT",
   "one_line": "A small plane successfully used an emergency ballistic parachute to land safely in a Bucks County field with no serious injuries.",
   "topic": "Bucks County small plane parachute landing",
@@ -9243,8 +9257,8 @@
   "first": "2026-12-20T18:18:12+00:00",
   "last_check": "2026-12-21T17:55:04+00:00",
   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBIWkItbG4zUk9iZ2J4dmJWZjF5RXM2VlRFS1RWcFZSWHVjRzd6UWVfMzNjdFU5VjBDWFZZdkhMWjF6azlkVkVhYUF5V2FNdDZMbGNRd1A0ZEY4VVdxbHAxZUtGR0xtbGNtcUpqRS0xWQ?oc=5",
-  "next": "Coast Guard search update or NTSB briefing",
-  "next_date": "2026-12-23",
+  "next": "TSB preliminary report",
+  "next_date": "2027-01-21",
   "niche": "FLIGHT",
   "one_line": "An air ambulance crashed into the ocean near Nantucket after reporting electrical problems.",
   "topic": "Nantucket air ambulance ocean crash",
@@ -9470,6 +9484,16 @@
   "niche": "WEATHER",
   "one_line": "A major Christmas week storm threatens holiday travel for millions with rain and snow across the northern US.",
   "topic": "Northern US Christmas week winter storm",
+  "waves": []
+ },
+ "northwest-us-winter-storm-power-outages": {
+  "added": "2026-12-21T18:24:15+00:00",
+  "first": "2026-12-21T13:06:00+00:00",
+  "last_check": "2026-12-21T18:24:15+00:00",
+  "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBETzRMLUVSdXJfempMV0JOZVlQYTlZcVlHdGVmS1FGc1FyeVAtUlI2cGFVa1JPYlFWM1ozSVBhZF9mcWp2Z3pLb3pMNWVzNlRMUG4wVDZ6M2pEbms?oc=5",
+  "niche": "WEATHER",
+  "one_line": "Thousands of residents lost power in the Northwest US as a powerful winter storm threatened holiday travel across the region.",
+  "topic": "Thousands without power in Northwest US winter storm",
   "waves": []
  },
  "norwegian-cruise-ship-rescues-drifting-boat": {
@@ -11538,6 +11562,16 @@
    }
   ]
  },
+ "seating-tacoma-airport-snow-runway-closures-faa": {
+  "added": "2026-12-21T18:24:15+00:00",
+  "first": "2026-12-20T23:27:01+00:00",
+  "last_check": "2026-12-21T18:24:15+00:00",
+  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdElYUjRFM0czTGtxTUg1OWY5RHpXSzJfMTR6ZEZSbndNeVZCUjlSb0dXVllZc2lXWFlGbVFESm54N2N2ckkwam9ObzQxdmgwRklmUGU4dHBNc3gyeGJmZ1BUNDkxVVNNMFdWMW13NlI5c29sQ25QeENKTmZueVFoanM2QktjNGZuSWRoUGUweFctNkZ5VnYyZ3BUY1hhRktaa2pmVF9WelNIMV9zaE9JUFhtOTZtdw?oc=5",
+  "niche": "FLIGHT",
+  "one_line": "Snow and ice forced the closure of Sea-Tac airport runways, triggering FAA flight holds and over 500 flight cancellations.",
+  "topic": "Sea-Tac runway closures prompt FAA flight holds",
+  "waves": []
+ },
  "seattle-airport-ground-stop-stranded-passengers": {
   "added": "2026-12-21T17:25:51+00:00",
   "aka": [
@@ -11546,8 +11580,8 @@
   "first": "2026-12-21T07:51:09+00:00",
   "last_check": "2026-12-21T17:55:04+00:00",
   "link": "https://youtu.be/Op_42A-6n_0",
-  "next": "Airline investigations or official response from airport authorities",
-  "next_date": "2026-12-23",
+  "next": "airline delay updates",
+  "next_date": "2026-12-22",
   "niche": "FLIGHT",
   "one_line": "Passengers endure hours stuck in grounded planes at Seattle-Tacoma International Airport due to winter weather.",
   "topic": "Passengers stuck in grounded planes Seattle",
@@ -11561,6 +11595,29 @@
     "outlets": 8,
     "size": 8,
     "what": "Airlines and airport officials faced severe backlash after snowstorms triggered a ground stop at Seattle-Tacoma International Airport, leaving passengers trapped on planes for up to 10 hours."
+   }
+  ]
+ },
+ "seattle-airport-passengers-stuck-grounded-planes": {
+  "added": "2026-12-21T18:24:15+00:00",
+  "first": "2026-12-21T07:54:15+00:00",
+  "last_check": "2026-12-21T18:24:15+00:00",
+  "link": "https://youtu.be/Op_42A-6n_0",
+  "next": "Airport operations restoration update",
+  "next_date": "2026-12-22",
+  "niche": "FLIGHT",
+  "one_line": "Passengers were stuck inside grounded planes for 7 hours after a severe winter storm hit Sea-Tac airport.",
+  "topic": "Passengers stuck in grounded planes in Seattle",
+  "waves": [
+   {
+    "at": "2026-12-21T18:24:15+00:00",
+    "headline": "Sea-Tac passengers trapped on tarmac for 6 hours with dwindling water and fraying tempers after freak storm",
+    "kind": "other",
+    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQVGpjc2FmaFpFaUl5dXVMTGhIVDUtUmQ2RmpvMURmVEJ1ajl2d2M3eloyX05OOFMwMzFWLXp5czhOdVF3WWg1RUFkdUJTRGdfUFo1OURMakc0RDE3eUdyOG5EeUV2YVlGUXNhRk9Ca3JjTHVKZzVTb2NrLUxENHJ1UDVvZW1JVm9uRHBuSUNJZDkzVW5fLUVpc3BHaGhjaW1qdHF0cVFBWklHbnFqendJZDczajFmOGt5OFpaeklpSTY1T1BHVnlOUjZGVkx2SFB0cDNJSURxX0NiNTJpcGlr?oc=5",
+    "outlets": 2,
+    "size": 7,
+    "tg": "2026-12-21T18:24:15+00:00",
+    "what": "Passengers were trapped on grounded planes at Sea-Tac airport for up to 6 hours during a severe winter storm."
    }
   ]
  },
@@ -11670,6 +11727,28 @@
   "topic": "Seattle metro winter storm snow",
   "waves": []
  },
+ "seattle-metro-winter-storm-snow-travel": {
+  "added": "2026-12-21T18:24:15+00:00",
+  "first": "2026-12-21T00:54:15+00:00",
+  "last_check": "2026-12-21T18:24:15+00:00",
+  "link": "https://youtu.be/9Q7nTmKsGLU",
+  "next": "Power restoration and weather updates",
+  "next_date": "2026-12-22",
+  "niche": "WEATHER",
+  "one_line": "A heavy winter storm swept over the Seattle metro area, dumping snow and severely impacting traffic and airport travel.",
+  "topic": "Snow sweeps over Seattle metro area",
+  "waves": [
+   {
+    "at": "2026-12-21T18:24:15+00:00",
+    "headline": "Snow, ice trigger hundreds of cancellations for Seattle-Tacoma International Airport",
+    "kind": "other",
+    "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNX01WMzBxLXNKUlkxdG5sT0EzQTRYZEp1M01NeHJsZllGNUlZU0IzdEROcEFteVJHUkx5N3pIM21TQk8tY1FtRGNaaV95M0tjb19zZ2VVd0UzQVRockcxRTd0ajR1MWZRTVNtTmU5LVQ2SkF6WERUZ1A3VV9RN1o2TDhYandFNk5rZWRILVNuZkFneFpYaXJqME4yOGdBR1duU0x5bkZCdTBWUFZhNGlySHVnd1dHdTdPZklSNUtmb3AwWmE3WmQ5SXgxLXhhSzdyWUh4V2xxQnQ0VVkzQTd6cnNmekwtQlNmUDEwNm9uYUtkTFFNVWE2MllsSXlDaDIzOHpfUXdDR3ctY1FlS290MllwQXdHMXJZRWln?oc=5",
+    "outlets": 5,
+    "size": 8,
+    "what": "A heavy winter storm dumped snow across the Seattle metro area, triggering hundreds of flight cancellations and leaving over 320,000 without power."
+   }
+  ]
+ },
  "seattle-mountains-snowy-weekend": {
   "added": "2026-12-21T07:59:18+00:00",
   "first": "2026-12-19T19:47:18+00:00",
@@ -11751,12 +11830,12 @@
   ],
   "first": "2026-12-21T02:07:13+00:00",
   "last_check": "2026-12-21T06:31:13+00:00",
-  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMEVNOVhNeFNkZ0dlRWZYcmwzc3JQRTRZY0NWT0hycjJHQVNtOE45WXFTdWZjMlh1ZzNKWEc3WEpxMWNRNWI1Y3B0TWNxU053NFF5aGFVTkJyamZhU0lTcGxYUEo1a2RhOUFDTHFBQUZ1bUxIdURlNlA4N1gtaC14T1JzM3drTV93OWVJYW1RVmdSYVN3Z0g0dFdHQWstSVBNQnpPbkZiUElFQ1ZUOWJjQk45QkZSZw?oc=5",
+  "link": "https://youtu.be/uPTv_fri6yY",
   "next": "FAA flight operations resumption update",
   "next_date": "2026-12-22",
   "niche": "WEATHER",
-  "one_line": "Heavy snow and ice triggered 500+ flight cancellations and a ground stop at Seattle-Tacoma International Airport.",
-  "topic": "Sea-Tac airport snow ground stop",
+  "one_line": "Snow and ice triggered a ground stop and hundreds of cancellations at Seattle-Tacoma International Airport, affecting thousands of travelers.",
+  "topic": "Seattle airport snow ground stop",
   "waves": []
  },
  "seattle-winter-storm-power-outages": {
@@ -12004,8 +12083,8 @@
   "first": "2026-12-21T02:45:00+00:00",
   "last_check": "2026-12-21T17:55:04+00:00",
   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE96aEJHQ2JrZEJqOTNQcUY0Rm9uTHl0RUpYc1B1bTdoZ0dkQlIxRG93djA4TGo4SEo0N1FiTVFiMnNWWDhzc3p2dEE2anhLeHdfRk1IV3lIY3hSd3ZZbzd3VXpzUUXSAXBBVV95cUxQYmcweHk3UlBUZ0N1VFhDY09CYVBHQ0hGbE9HdGdHOVNJZE9MakZRUkdqVHZILTJnM3ZCWkZUcFYtekExTlN2QUxnVlVTZTlHNjVlc0M5ZjlIRFBWcGtwX1BEWFAyNWduZVF3Rnd0Vkh2?oc=5",
-  "next": "Official statements from Serbian or Russian governments",
-  "next_date": "2026-12-23",
+  "next": "Damage compensation and reconstruction plan",
+  "next_date": "2027-01-10",
   "niche": "ENG",
   "one_line": "An explosion at a Serbian defense plant destroyed nearly 200 houses and damaged 2,000 others.",
   "topic": "Serbian defense plant explosion destroys 200 houses",
@@ -12449,6 +12528,28 @@
   "one_line": "SpaceX prepared for its 16th Starship flight featuring a historic dual-stage catch attempt in Texas.",
   "topic": "SpaceX Starship Flight 16 launch",
   "waves": []
+ },
+ "spacex-starship-flight-16-launch-scrubbed-dec-20": {
+  "added": "2026-12-21T18:24:15+00:00",
+  "first": "2026-12-20T20:58:39+00:00",
+  "last_check": "2026-12-21T18:24:15+00:00",
+  "link": "https://apnews.com/article/musk-rocket-spacex-starship-f585cfb6b1850622b7a9dac5c770d985",
+  "next": "New launch window announcement",
+  "next_date": "2026-12-22",
+  "niche": "SPACE",
+  "one_line": "A fuel leak halted the launch countdown for SpaceX's super-sized Starship as stock jumped despite the abort.",
+  "topic": "Fuel leak halts Starship countdown",
+  "waves": [
+   {
+    "at": "2026-12-21T18:24:15+00:00",
+    "headline": "SpaceX scrubs Starship Flight 16, delays bid to catch both rocket stages",
+    "kind": "other",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbEk2czhVdDJtZy13aGFnWHo5aXpra2I5QklITlREaU1qclVVdmp3VFF2dk5tT09MN1pWallKYThTMzR1QlNLR2tkRHE2RkhueXljYl9CSlRPVDVoaXBqeU0xc0M5cEZUbHBYMUNMazduV250MnFRU3FsNmVxMmlZanozYV9kQnBJQlhQVjctLVVLbzA3b0ZMdWI1T3VCY18ySlJN?oc=5",
+    "outlets": 8,
+    "size": 6,
+    "what": "SpaceX scrubbed Starship Flight 16 and delayed its double-catch test flight due to a fuel leak."
+   }
+  ]
  },
  "spacex-starship-flight-16-preparations": {
   "added": "2026-12-18T06:35:22+00:00",
@@ -13468,6 +13569,40 @@
    }
   ]
  },
+ "washington-state-winter-storm-power-outages": {
+  "added": "2026-12-21T18:24:15+00:00",
+  "first": "2026-12-20T22:40:06+00:00",
+  "last_check": "2026-12-21T18:24:15+00:00",
+  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBGZlpNcHVNUWVZOEgxQk1rX05aaTJiSTgyTWlma0Y4RVZCQ2pHQlVRWWdZMy03Rk1pNW5fSVh1U21CNUlMMW5DS25YdHZIUjQxaXkwV0hPQXpQcHM1eVkxRTBxVGhsTjRKVmfSAW9BVV95cUxNRkktVkFyY2x5V0ctMzRmbG5NNjBSZjJrS2pvY21Od0t5TDZ5OG1zNzZOOU9Uajg4OHlJdURuQXN4SjY4Vm10MjlHN0NkR0RyOTJIbFg0aU01VVFfWlA5QkxYUFJ4WjkxQlNWYlNwZ1U?oc=5",
+  "next": "Power restoration and storm travel updates",
+  "next_date": "2026-12-23",
+  "niche": "WEATHER",
+  "one_line": "Hundreds of thousands of customers remained without power across Washington state after a major winter storm pummeled the region.",
+  "topic": "Washington power outages hundreds of thousands in dark",
+  "waves": []
+ },
+ "washington-state-winter-storm-power-outages-400k": {
+  "added": "2026-12-21T18:24:15+00:00",
+  "first": "2026-12-21T08:05:51+00:00",
+  "last_check": "2026-12-21T18:24:15+00:00",
+  "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNQW1ldDl6THU5b0E1bHNiNzNpOE5yNjl6TFE0eTVVa0FiNk1DMVhNcEtyajFZc3gtc3hWUXhIVlJBaUFWOGxyVTJGbU1VanM4cEJ0eHpkMEhIZmlZbGNRdG5DSy05bDNfd2s5UEFDUE1aZG5HRUhJR1pQUUl1eWs5Y191RnMtMzFpZ1RIb2s3Z1d2UWcxU00yZkVDTWVaVGx5RlZIaHdUUGluMDZNN2dMUzJSUU1URE16SVpSRW14OUhMcFl0dC13Y1BjcVdycjFFbjA5bG5vaUJXXzJKNUpoMWdTUUllelRrTGc?oc=5",
+  "next": "Power grid recovery progress reports",
+  "next_date": "2026-12-22",
+  "niche": "WEATHER",
+  "one_line": "A severe winter snowstorm left nearly 400,000 customers without power across Washington state and severely disrupted Seattle flights.",
+  "topic": "Winter storm cuts power to nearly 400,000 Washington customers",
+  "waves": [
+   {
+    "at": "2026-12-21T18:24:15+00:00",
+    "headline": "Winter Storm Cuts Power To Nearly 400,000 Washington Customers: how 12 outlets framed it",
+    "kind": "other",
+    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNQW1ldDl6THU5b0E1bHNiNzNpOE5yNjl6TFE0eTVVa0FiNk1DMVhNcEtyajFZc3gtc3hWUXhIVlJBaUFWOGxyVTJGbU1VanM4cEJ0eHpkMEhIZmlZbGNRdG5DSy05bDNfd2s5UEFDUE1aZG5HRUhJR1pQUUl1eWs5Y191RnMtMzFpZ1RIb2s3Z1d2UWcxU00yZkVDTWVaVGx5RlZIaHdUUGluMDZNN2dMUzJSUU1URE16SVpSRW14OUhMcFl0dC13Y1BjcVdycjFFbjA5bG5vaUJXXzJKNUpoMWdTUUllelRrTGc?oc=5",
+    "outlets": 6,
+    "size": 8,
+    "what": "A winter snowstorm cut power to nearly 400,000 Washington customers and caused major delays at Sea-Tac airport."
+   }
+  ]
+ },
  "washington-winter-storm-power-outages": {
   "added": "2026-12-21T12:22:56+00:00",
   "aka": [
@@ -13530,7 +13665,7 @@
  "wrongfully-convicted-men-260m-settlement": {
   "added": "2026-12-20T04:39:24+00:00",
   "first": "2026-12-19T04:45:24+00:00",
-  "last_check": "2026-12-20T04:39:24+00:00",
+  "last_check": "2026-12-21T18:24:15+00:00",
   "link": "https://youtu.be/ly0HV03VB20",
   "next": "Settlement payout distributions",
   "next_date": "2027-01-15",
