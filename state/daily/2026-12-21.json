@@ -1,5 +1,5 @@
 {
- "ai_calls": 25,
+ "ai_calls": 28,
  "alerts": [],
  "blocked": [
   {
@@ -36,6 +36,11 @@
    "conf": 90,
    "reason": "Tanker attack resulting in missing crew members, connected to regional maritime conflict or armed attacks.",
    "title": "2 Pakistanis missing after tanker attack"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Bulker and tanker hit within 90 minutes in Strait of Hormuz"
   }
  ],
  "items": [
