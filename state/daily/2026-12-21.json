@@ -1,5 +1,5 @@
 {
- "ai_calls": 32,
+ "ai_calls": 33,
  "alerts": [],
  "blocked": [
   {
@@ -169,6 +169,55 @@
    "story": "cruise-passenger-missing-search-suspended",
    "title": "‘Difficult decision’: Police suspend search for woman missing from cruise ship",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 18,
+   "story": "dilbar-superyacht-3d-tour-ai",
+   "title": "ChatGPT 6.3 Astra is so powerful that a Redditor built a walkable 3D tour of the $800M superyacht Dilbar in just 7.5 hours for a mere $18, a job human designers would easily charge $10M+ for and take months to do",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "united-states-coast-guard-news",
+   "title": "261031-G-G0200-1001",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "norwegian-cruise-line-60th-birthday",
+   "title": "Norwegian Goes All In on a Fan Tradition for Its 60th Birthday",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "local-matters-retirement",
+   "title": "Retirement – Best present of all",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "i-64-repairs-reopening",
+   "title": "I-64 repairs ahead of schedule; Eastbound lanes reopening today",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "strait-shooter-ii-catamaran-delivery",
+   "title": "Australia's Carpentaria Marine takes delivery of catamaran OSV",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "december-storm-weather-forecast",
+   "title": "Rare December Air Ahead of Midweek Storm System",
+   "us": true
   }
  ],
  "morning_sent": false,
