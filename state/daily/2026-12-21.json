@@ -1,5 +1,5 @@
 {
- "ai_calls": 355,
+ "ai_calls": 357,
  "alerts": [],
  "blocked": [
   {
@@ -411,6 +411,16 @@
    "conf": 85,
    "reason": "Shadow fleet tanker insurance related to EU sanctions and ongoing conflict-driven restrictions on Russia",
    "title": "Russian insurers cover a third of Baltic tanker traffic ahead of EU ban"
+  },
+  {
+   "conf": 90,
+   "reason": "Directly connected to ongoing merchant ship attacks and military deployment in a conflict-adjacent region.",
+   "title": "After deadly merchant ship attacks, NATO allies move anti-drone equipment into Romania"
+  },
+  {
+   "conf": 85,
+   "reason": "Concerns ongoing armed attacks on merchant vessels globally.",
+   "title": "IMO Chief Demands Action After 15 Ships Attacked in a Single Week"
   }
  ],
  "items": [
@@ -1931,6 +1941,83 @@
    "score": 65,
    "story": "gnv-phoenix-naples-fire",
    "title": "Fire Declared on Italian Ferry “GNV Phoenix” During Renovation Work in Naples Port",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "belfast-titanic-quarter-whiskey-bottling",
+   "title": "First Irish whiskey made in Belfast since the 1930s is bottled in Titanic Quarter",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "titanic-titan",
+   "title": "Titanique to be filmed in West End for international cinema release",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "historic-arctic-shipwreck-survival",
+   "title": "Researchers search for Nordenskjöld’s research vessel",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "eastern-shipbuilding-coast-guard-probe",
+   "title": "US House committee staff seek criminal probe of Eastern Shipbuilding over undelivered coast guard cutters",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "california-migrant-boat-landing",
+   "title": "Migrant Boat Lands at Pipes Beach in Cardiff-by-the-Sea",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "royal-caribbean-stowaway-owl",
+   "title": "Stowaway Owl’s Royal Caribbean Cruise Vacation Is Set to Come to an End",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 0,
+   "story": "columbia-county-townhouse-fire",
+   "title": "Columbia County crews battling townhouse fire",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "disney-castaway-cay-coast-guard-medevac",
+   "title": "Coast Guard airlifts a Disney cruise guest from Castaway Cay to Miami",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "titanic-titan",
+   "title": "‘Titanique’ Live Capture Movie in the Works From Universal",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "belfast-titanic-quarter-whiskey-bottling",
+   "title": "'An extraordinary moment in the history': Belfast whiskey is back after almost 90 years",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "titanic-titan",
+   "title": "Titanique film: Broadway cast and Céline Dion songs",
    "us": false
   }
  ],
