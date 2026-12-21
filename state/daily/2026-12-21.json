@@ -1,5 +1,5 @@
 {
- "ai_calls": 260,
+ "ai_calls": 305,
  "alerts": [],
  "blocked": [
   {
@@ -1599,6 +1599,27 @@
    "score": 25,
    "story": "wind-surf-dry-dock-renovation",
    "title": "Windstar Unveils Wind Surf’s New Look After Her Largest Dry Dock",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "playa-del-carmen-road-collision",
+   "title": "Paramedics pronounce a Playa del Carmen driver dead in two vehicle collision",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "belfast-titanic-quarter-whiskey-bottling",
+   "title": "History made as first Irish whiskey made in Belfast since the 1930s is bottled in the city’s Titanic Quarter",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "social-media-gas-station-robbery",
+   "title": "Alleged thief boasted on social media after robbing gas station: ‘So easy’",
    "us": false
   }
  ],
