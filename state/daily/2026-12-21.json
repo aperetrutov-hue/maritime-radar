@@ -1,5 +1,5 @@
 {
- "ai_calls": 143,
+ "ai_calls": 147,
  "alerts": [],
  "blocked": [
   {
@@ -286,6 +286,16 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "A beach full of cigarettes: Viral Oman video sparks concern on Hormuz shipwreck"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Two vessels struck by projectiles in Strait of Hormuz, UKMTO says"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Russia to transport passengers to occupied Crimea by ferry following Ukrainian attack on Crimean Bridge"
   }
  ],
  "items": [
