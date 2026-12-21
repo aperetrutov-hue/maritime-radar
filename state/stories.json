@@ -3975,6 +3975,41 @@
   "topic": "High school basketball broadcast",
   "us": true
  },
+ "bossier-city-head-on-collision": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-21T01:33:52+00:00",
+  "brk_score": 10,
+  "first_seen": "2026-12-21T01:33:52+00:00",
+  "headlines": [
+   "Head-on collision leaves one dead in Bossier City"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-21T01:33:52+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSWgtRUlMSFZJRmxRd2E5NWZJdVpucUNaVThvM05LTm5sQjBkejRSbHdGRFVBYkpwbl9uMHZWSjBReXItSGRLRjREV3M4MUlLSG13c21yWElGVjBjSWFmVXkxa2dVUDJPOXhKaW5HLTlCbWFhZWRDQjZtc1puT1g4NnRJZEtYbGM3dzBpR1pISTZVVnVsdml5NVZVZmpQNzFLRWZIWF9kVlJvVWFlb3pNRnA4UTJhYjlfQlpGWjJsWkZmSG8?oc=5",
+   "published": "2026-12-20T22:08:00+00:00",
+   "title": "Head-on collision leaves one dead in Bossier City"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSWgtRUlMSFZJRmxRd2E5NWZJdVpucUNaVThvM05LTm5sQjBkejRSbHdGRFVBYkpwbl9uMHZWSjBReXItSGRLRjREV3M4MUlLSG13c21yWElGVjBjSWFmVXkxa2dVUDJPOXhKaW5HLTlCbWFhZWRDQjZtc1puT1g4NnRJZEtYbGM3dzBpR1pISTZVVnVsdml5NVZVZmpQNzFLRWZIWF9kVlJvVWFlb3pNRnA4UTJhYjlfQlpGWjJsWkZmSG8?oc=5",
+  "names": [],
+  "one_line": "A head-on road collision in Bossier City leaves one person dead.",
+  "recent": [
+   {
+    "published": "2026-12-20T22:08:00+00:00",
+    "source": "KTBS 3",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "KTBS 3"
+  ],
+  "title": "Head-on collision leaves one dead in Bossier City",
+  "topic": "Bossier City fatal road crash",
+  "us": true
+ },
  "bournemouth-fatal-crash-investigation": {
   "alerted": null,
   "big_sent": false,
@@ -24543,40 +24578,6 @@
   "topic": "North Carolina beach nourishment project",
   "us": true
  },
- "maple-leafs-unrecoverable-move": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -57,
-  "first_seen": "2026-12-14T01:28:36+00:00",
-  "headlines": [
-   "Maple Leafs Doomed To Repeat \"Unrecoverable Move\"?"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-14T01:28:36+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNF9EdnlQeUVkV3A0WlFqWHBzV19uZlQzbTdJYTFGZG1udy1fd01mSm1sMkxBd0ZkUUVvT1ZvZ01aRlQyZnRQbng4TVhGRE1JM21ycXJNZDliZ0tTTDNWODhSV1owVjlOMlR1U0tWdlFFNkVab3N6OHlrU3NwN2owbTg0a2U1TTVsNTE1RTY0ejhVaXc?oc=5",
-   "published": "2026-12-14T01:15:00+00:00",
-   "title": "Maple Leafs Doomed To Repeat \"Unrecoverable Move\"?"
-  },
-  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNF9EdnlQeUVkV3A0WlFqWHBzV19uZlQzbTdJYTFGZG1udy1fd01mSm1sMkxBd0ZkUUVvT1ZvZ01aRlQyZnRQbng4TVhGRE1JM21ycXJNZDliZ0tTTDNWODhSV1owVjlOMlR1U0tWdlFFNkVab3N6OHlrU3NwN2owbTg0a2U1TTVsNTE1RTY0ejhVaXc?oc=5",
-  "names": [],
-  "one_line": "Sports analysis discusses the Toronto Maple Leafs and their season outlook.",
-  "recent": [
-   {
-    "published": "2026-12-14T01:15:00+00:00",
-    "source": "Heavy.com",
-    "trade": false
-   }
-  ],
-  "score": 0,
-  "sources": [
-   "Heavy.com"
-  ],
-  "title": "Maple Leafs Doomed To Repeat \"Unrecoverable Move\"?",
-  "topic": "Maple Leafs sports commentary",
-  "us": true
- },
  "margaritaville-at-sea-beachcomber-makeover": {
   "alerted": null,
   "big_sent": false,
@@ -34932,6 +34933,39 @@
   "topic": "Nuclear icebreaker frees cargo ships",
   "us": false
  },
+ "russian-crab-group-newest-vessel": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-21T01:33:52+00:00",
+  "headlines": [
+   "Russian Crab Group's newest vessel hits the water"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-21T01:33:52+00:00",
+  "latest": {
+   "link": "https://www.bairdmaritime.com/fishing/catching/potting/kapitan-vetrov-crab-catcher-launch",
+   "published": "2026-12-21T01:32:38+00:00",
+   "title": "Russian Crab Group's newest vessel hits the water"
+  },
+  "link": "https://www.bairdmaritime.com/fishing/catching/potting/kapitan-vetrov-crab-catcher-launch",
+  "names": [],
+  "one_line": "Russian Crab Group's newest crab-harvesting vessel has been successfully launched into the water.",
+  "recent": [
+   {
+    "published": "2026-12-21T01:32:38+00:00",
+    "source": "Baird Maritime",
+    "trade": true
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "Baird Maritime"
+  ],
+  "title": "Russian Crab Group's newest vessel hits the water",
+  "topic": "Russian crabber vessel launch",
+  "us": false
+ },
  "rusty-junkyard-small-block-chevy-blower": {
   "alerted": null,
   "big_sent": false,
@@ -41148,49 +41182,6 @@
   "title": "Hit Titanic musical packed with Celine Dion classics announces Glasgow debut",
   "topic": "Titanic musical Glasgow debut",
   "us": false
- },
- "titanic-passenger-william-hipkins": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -22,
-  "first_seen": "2026-12-13T16:27:47+00:00",
-  "headlines": [
-   "Remembering William Hipkins: Titanic Passenger",
-   "A Chinese Titanic survivor's son runs this century-old restaurant"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-14T01:28:36+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5DdEh2UU1vMTg5emRpckhfVG1lYXZsbkVQZHA4LUlrZWpXNmJ2bnh2OTYwRWlHeHdQRmczYzk4b2FQbjE4LUR5ampnT0tZRXdBbERMa1VHZ3hQb3JkbWl3VjRR?oc=5",
-   "published": "2026-12-14T00:19:00+00:00",
-   "title": "A Chinese Titanic survivor's son runs this century-old restaurant"
-  },
-  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUFEtMEdpN0hYYl9IOUR0a09iNVpfd3JNTHRDX0tUNUhrUEhzNWZvaXRoY0ZsSUhCOW9XcUhNWnlmWVhMdzJtLWJOb3VnMW1iUmZVNEZnbEhUNGNONFVLMWx3TDdtUWY3S2lnYkZMTUtQcWp3dTMzQnplc0J6TkJsaU1GdXE2M0JKeG5YcWZMemk?oc=5",
-  "names": [
-   "William Hipkins"
-  ],
-  "one_line": "A retrospective article remembers William Hipkins, a passenger who died on the Titanic.",
-  "recent": [
-   {
-    "published": "2026-12-13T16:00:02+00:00",
-    "source": "southlondon.co.uk",
-    "trade": false
-   },
-   {
-    "published": "2026-12-14T00:19:00+00:00",
-    "source": "NextShark",
-    "trade": false
-   }
-  ],
-  "score": 35,
-  "sources": [
-   "southlondon.co.uk",
-   "NextShark"
-  ],
-  "title": "Remembering William Hipkins: Titanic Passenger",
-  "topic": "Titanic passenger remembrance",
-  "us": true
  },
  "titanic-postcard-auction": {
   "alerted": null,
