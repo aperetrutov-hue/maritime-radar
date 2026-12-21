@@ -1,4 +1,4 @@
-# News board — Mon 21 Dec 21:51 Vilnius
+# News board — Mon 21 Dec 22:21 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -12,6 +12,9 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **58** 📹 **Ramses II son burial shaft discovery** — Archaeologists in Egypt have uncovered an ancient burial shaft and treasures linked to a son of the legendary King Ramses II.
   - Angle: Archaeologists Discover Ancient Burial Shaft Linked to Son of King Ramses II in Egypt · Show: archaeological excavation site · Next: Ministry of Tourism and Antiquities press conference
   - 4 outlets · first report 5 h ago · [news](https://news.google.com/rss/articles/CBMigAFBVV95cUxNWWh4blVFRWxWR21UMERLeERacVJtMHExVnY5dVlqYnUzVlp2WkxCNl92QllrNTN2cUJIUE5MRVIxNHNyUGNWXzVTbHJweFA1T1h2Ti1kQU9HN0hwc1VRSHA4RmhWVFU1djZkYzhmX1BENWN6SEpZZ19TRmdsSmdyTA?oc=5)
+- **58** 📹 **Egypt Ramses II son tomb discovery** — Archaeologists in Egypt uncovered a burial shaft and sarcophagi linked to the royal family of Pharaoh Ramses II.
+  - Angle: Archaeologists discover burial shaft linked to son of King Ramses II in Egypt · Show: archaeological site aerials
+  - 17 outlets · first report 6 h ago · [news](https://news.google.com/rss/articles/CBMisgFBVV95cUxOd1g4R2NkYlQzR1h5NlVkX28tUnFHSnU5ZV9Zd0dycDE3bG4wdE1aSlRQeGFMTjJfaUQ2dWIwbjFlWG5vUWtHOGFGSlozeEliVWJ0LWdkMzRPSmotZUdZdkJVNUYwTmM2NTRWZHk1Z0p4ZnlCYTV1Q0ZFM3Y0X3oyRmhqeGluVjF2NUlnNG5DQkUtZ1JoNTlvYTVLd05ROEVqWnlYdFdMeEY4WW1IUmRlSmhn0gG3AUFVX3lxTE9DUzk2aGJuOWpKaGJQUXpPQUw0UEJMcXZoWWZXTzFFdmpDNDRlM2g2eUJ6Uk9nTUZhXzk5TWFLZVZNTlFYS29BN0Nwc3JkZXEtUk0xcUVydUtYRmVYazJXY0R3TVo4THlGR2hsS2lFaFFOMXl4aGJBb1p3NVNVMXNRX3RKS3MySVFWaWZGc3FsZHN3WnFMLXI4OVhtZl8xLWl0WW1heWU2UEkzWW9fcGNZVGRYbTRmbw?oc=5)
 - **56** 🇺🇸 📹 **Colorado Corral Bluffs fossils** — Corral Bluffs trace fossils show how life rebuilt and recovered in Colorado after the asteroid impact.
   - Angle: Colorado fossils reveal how life recovered after dinosaur asteroid · Show: fossil burrows and teeth
   - 3 outlets · first report 33 h ago · [news](https://news.google.com/rss/articles/CBMikwFBVV95cUxOUktKUktsczV6elowNGsyOFRxbS1HRUE5dDJKNlpnLUVHM0w2MktUNDlORUIxTnJtcWtwaENmaTByVzRJai1ySTFJcDZxUHdSdk5VWVprdk41X29uZnV2S0dsZVNVdS1qN2pXelZFaEtTelczdzZ2Q2pxN2xtS19LbDVqc043UHoySF9Pb0FjREttREk?oc=5)

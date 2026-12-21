@@ -1,14 +1,14 @@
-# News board — Mon 21 Dec 21:51 Vilnius
+# News board — Mon 21 Dec 22:21 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## SURVIVAL
 - **80** 🇺🇸 🎥 **Prison inmates rescue family fire** — Prison inmates bravely run through heavy smoke to rescue a family trapped in a house fire.
   - Angle: Prison Inmates Ran Through Heavy Smoke to Rescue Family From Fire · Show: heavy smoke and rescue
-  - 0 outlets · first report 44 h ago · YT best: CBS News 220K in 27.9h · [news](https://youtu.be/wmCIvKZN-Ck)
+  - 0 outlets · first report 45 h ago · YT best: CBS News 220K in 27.9h · [news](https://youtu.be/wmCIvKZN-Ck)
 - **80** 🇺🇸 🎥 **Prison inmates rescue family fire** — Prison inmates ran through heavy smoke to rescue a family from a dangerous house fire where 'you couldn't even see.'
   - Angle: Prison Inmates Run Through Heavy Smoke to Rescue Family From Fire · Show: heavy smoke and rescue scene
-  - 0 outlets · first report 44 h ago · YT best: CBS News 212K in 25.9h · [news](https://youtu.be/wmCIvKZN-Ck)
+  - 0 outlets · first report 45 h ago · YT best: CBS News 212K in 25.9h · [news](https://youtu.be/wmCIvKZN-Ck)
 - **78** 🇺🇸 🎥 **NYPD bodycam Harlem River rescue 6-year-old** — Bodycam video captured an NYPD officer jumping into the frigid Harlem River in New York City to rescue a 6-year-old girl.
   - Angle: Bodycam Shows NYPD Officer Jump Into Freezing Harlem River to Rescue 6-Year-Old Girl · Show: bodycam river rescue footage
   - 4 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMilAFBVV95cUxQZm0zNTV4SXdWcUNYb3FaOXpaVDhnZ0tLZVVNM3NQMWFfSE1WM2lNMDhYYVQwSXhBX2x4ZUR2UFVCTmdQbWt1UVlQaE9sQWxsV1I1NWZPclJWMEp4NDVjUU41NXFfMWNwbldyc05vdy1od1UxM0xxY3pFcEF6NmlHaWJfRkpQaGN5VWtzbkhZUjZVZVFS0gGaAUFVX3lxTE5rZ2hFb2pxVGw4VmtpTVlCeW9oQXhGc29Lc1RCYXBJSlV6NU9UaGlna0pVdE96Zkx2YWpZdTdaanlza29pSnZ4U0stU29zWXFVbklhLXpLU0ZQbEdKSEtudFJPWGZaclZEZlRicXhzdUJmRW1aMG83SzBBQk5FQ0dQVUdLcjh2bW9McmN6VUFOVWhEWXBlbExGM0E?oc=5)

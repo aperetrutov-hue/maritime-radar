@@ -1,5 +1,5 @@
 {
- "ai_calls": 377,
+ "ai_calls": 383,
  "alerts": [],
  "blocked": [
   {
@@ -2091,6 +2091,48 @@
    "score": 40,
    "story": "panama-lagoon-fishing-boat-rescue",
    "title": "Navy rescues man after fishing boat overturns near Panama Lagoon",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "titanique-live-capture-movie",
+   "title": "‘Titanique’ to Release Live Capture Movie, Broadway Cast to Reunite in London in January",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "tampa-sunken-oldsmobile-investigation",
+   "title": "Who Owned The Sunken 1979 Oldsmobile? Bumper Stickers Lead Tampa Police To North Carolina",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "coast-guard-christmas-parade-migrants",
+   "title": "Christmas boat parade disguise fails as Coast Guard intercepts 19 suspected illegal immigrants",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 95,
+   "story": "ss-united-states-reef",
+   "title": "Record-holder SS United States goes underwater on Florida's Gulf Coast",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "queen-mary-nye-event",
+   "title": "Queen Mary to host New Year’s Eve masquerade soirée, ‘Glitz and Glamour’ • Eat. See. Do.",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 35,
+   "story": "thailand-islands-search-operation",
+   "title": "More Than 250 Souls Cast Adrift on Thailand's Islands",
    "us": false
   }
  ],

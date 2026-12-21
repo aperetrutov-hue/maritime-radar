@@ -3260,34 +3260,6 @@
   "topic": "Bellingham homicide investigation",
   "us": true
  },
- "belt-parkway-crash-brooklyn": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "eff": -44,
-  "first_seen": "2026-12-14T20:11:08+00:00",
-  "headlines": [
-   "18-Year-Old BMW Driver Dies After Belt Parkway Crash in Brooklyn"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-14T20:11:08+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdE94N19IZk9yMEZnX04wTHRoWGFYbHZkSlI5SUd4dDlZbGh1cFBHQjBrNGYwcTA0MlB3UFlyeFcySkJEakJtV2c4cmpCS01KZmJ1eEc2eGI3Vk44ZUlSYlpPVXNMTEI2VFI0NkJrWkJDM19aQnhkVGFkZGR4NGJLUjN2VzlHOGo0bkZvWEVvZnR0NkY3Wms3MWI0TG1SbzE3WXFqRnN3cmlIc3JBN2c?oc=5",
-   "published": "2026-12-13T21:52:32+00:00",
-   "title": "18-Year-Old BMW Driver Dies After Belt Parkway Crash in Brooklyn"
-  },
-  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdE94N19IZk9yMEZnX04wTHRoWGFYbHZkSlI5SUd4dDlZbGh1cFBHQjBrNGYwcTA0MlB3UFlyeFcySkJEakJtV2c4cmpCS01KZmJ1eEc2eGI3Vk44ZUlSYlpPVXNMTEI2VFI0NkJrWkJDM19aQnhkVGFkZGR4NGJLUjN2VzlHOGo0bkZvWEVvZnR0NkY3Wms3MWI0TG1SbzE3WXFqRnN3cmlIc3JBN2c?oc=5",
-  "names": [],
-  "one_line": "An 18-year-old driver died following a crash on the Belt Parkway in Brooklyn.",
-  "recent": [],
-  "score": 15,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "18-Year-Old BMW Driver Dies After Belt Parkway Crash in Brooklyn",
-  "topic": "Belt Parkway crash Brooklyn",
-  "us": true
- },
  "ben-harlow-panto-accident": {
   "alerted": null,
   "big_sent": false,
@@ -8058,6 +8030,41 @@
   ],
   "title": "Coast Guard Stops Smuggling Boat Decked Out in Holiday Lights Off San Diego",
   "topic": "Coast Guard arrests cement smugglers",
+  "us": true
+ },
+ "coast-guard-christmas-parade-migrants": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-21T20:21:12+00:00",
+  "brk_score": 45,
+  "first_seen": "2026-12-21T20:21:12+00:00",
+  "headlines": [
+   "Christmas boat parade disguise fails as Coast Guard intercepts 19 suspected illegal immigrants"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-21T20:21:12+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQa0twQm1EWTMta280WGV6MlZ5RlZ6cGFTamZSbWlobTVEWHB6NG8xU0pucm8wd2RJRDF2WHBkTEw5dE9iMGlXRDV0OEFuUHVaQmUxOVRLZ0xXYjlCbFdwMEhfTUJaSXJkR213dXJKQVhDUHY1dlBhRWV1TlExMjJKTF9vWDJmWjNDQ0JiWmQxb3Znei1zYkgwYkVFSW5iR3dBRm9oY0MyYVZWRzFxNktzbW1SeVFsY3pOVEHSAb8BQVVfeXFMTzBhMGR1R1JuYnlrdUlBdzB1RnlDaTROaVFWcFdZNl9HYW53ZG85eUpJM2kwRUNTWUNOWW8tSjRGVmpGaUVPWjFXYUs2eFFISVVvUGR6X1BRX2FCalNNaXVvS05xVzVfX2hQX2lXeDlfbDdhZkxPMExKNmNzUURZel9GMUw1bllHU1N4dlJ6eno0d0kza2dEWXE4SkRfY3ZGZlVCbTNNanpHWlRFaDB1N3BPa2tRaWIwbHBHUnBTR28?oc=5",
+   "published": "2026-12-21T20:08:42+00:00",
+   "title": "Christmas boat parade disguise fails as Coast Guard intercepts 19 suspected illegal immigrants"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQa0twQm1EWTMta280WGV6MlZ5RlZ6cGFTamZSbWlobTVEWHB6NG8xU0pucm8wd2RJRDF2WHBkTEw5dE9iMGlXRDV0OEFuUHVaQmUxOVRLZ0xXYjlCbFdwMEhfTUJaSXJkR213dXJKQVhDUHY1dlBhRWV1TlExMjJKTF9vWDJmWjNDQ0JiWmQxb3Znei1zYkgwYkVFSW5iR3dBRm9oY0MyYVZWRzFxNktzbW1SeVFsY3pOVEHSAb8BQVVfeXFMTzBhMGR1R1JuYnlrdUlBdzB1RnlDaTROaVFWcFdZNl9HYW53ZG85eUpJM2kwRUNTWUNOWW8tSjRGVmpGaUVPWjFXYUs2eFFISVVvUGR6X1BRX2FCalNNaXVvS05xVzVfX2hQX2lXeDlfbDdhZkxPMExKNmNzUURZel9GMUw1bllHU1N4dlJ6eno0d0kza2dEWXE4SkRfY3ZGZlVCbTNNanpHWlRFaDB1N3BPa2tRaWIwbHBHUnBTR28?oc=5",
+  "names": [],
+  "one_line": "The Coast Guard intercepts 19 suspected illegal immigrants attempting to land using a Christmas boat parade disguise.",
+  "recent": [
+   {
+    "published": "2026-12-21T20:08:42+00:00",
+    "source": "Fox News",
+    "trade": false
+   }
+  ],
+  "score": 45,
+  "sources": [
+   "Fox News"
+  ],
+  "title": "Christmas boat parade disguise fails as Coast Guard intercepts 19 suspected illegal immigrants",
+  "topic": "Coast Guard intercepts migrant boat",
   "us": true
  },
  "coast-guard-cocaine-seizure-19000": {
@@ -14033,34 +14040,6 @@
   "topic": "Flipped truck on Highway 95",
   "us": true
  },
- "florida-beach-plane-crash-survivors": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "eff": -34,
-  "first_seen": "2026-12-14T20:11:08+00:00",
-  "headlines": [
-   "Miracle as Dad And Son Survive Plane Crash on Florida Beach"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-14T20:11:08+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQV0lFN3F3X2cydzh5WmMtaG1lZHFOa3YxQVViQ2g5aW00X1NqZ3JkRlpib0Y1UlRtdjlrekNJdER3QUxzNFVEYnRMaVN6M09iZkNKQ09Vbmd1YlhNeTU4eTh6QmdRQmxzbDVCaDV3dXVYTUozeDZsRG5lSnlvakZUbTlFOWZWUDNVelA1bXZxd3pYVEtQdHJqQnlBSlFYNmdpZTJvVnhVbzFpMXVwOEdTOGVuQXdzNWlPYS13Wg?oc=5",
-   "published": "2026-12-13T20:30:21+00:00",
-   "title": "Miracle as Dad And Son Survive Plane Crash on Florida Beach"
-  },
-  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQV0lFN3F3X2cydzh5WmMtaG1lZHFOa3YxQVViQ2g5aW00X1NqZ3JkRlpib0Y1UlRtdjlrekNJdER3QUxzNFVEYnRMaVN6M09iZkNKQ09Vbmd1YlhNeTU4eTh6QmdRQmxzbDVCaDV3dXVYTUozeDZsRG5lSnlvakZUbTlFOWZWUDNVelA1bXZxd3pYVEtQdHJqQnlBSlFYNmdpZTJvVnhVbzFpMXVwOEdTOGVuQXdzNWlPYS13Wg?oc=5",
-  "names": [],
-  "one_line": "A father and son miraculously survived after their plane crashed on a Florida beach.",
-  "recent": [],
-  "score": 25,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Miracle as Dad And Son Survive Plane Crash on Florida Beach",
-  "topic": "Florida beach plane crash",
-  "us": true
- },
  "florida-boat-taking-water-rescue": {
   "alerted": null,
   "big_sent": false,
@@ -14789,42 +14768,6 @@
   "title": "VESSEL REVIEW | FPSO Raia – Equinor's new gas production and export unit for deployment off Brazil",
   "topic": "FPSO Raia vessel review",
   "us": false
- },
- "frederick-fatal-car-crash": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-14T20:11:08+00:00",
-  "brk_score": 10,
-  "eff": -49,
-  "first_seen": "2026-12-14T20:11:08+00:00",
-  "headlines": [
-   "Two Frederick Men Killed, Two Backseat Passengers Seriously Hurt In Violent Crash: Sheriff"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-14T20:11:08+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNWjJ2dHR1MjNFQmpYa2JERTlTdzczSTc4QlpmU2F0ckNUZTlNcG1Xbmp6Z2Z3MUlGYzgwZURHMzlHOC04TU1xSWZPQ3IwQ1NwZHF3X2VfN2JJU2tnZ2hxVkNkY1RITWZDekIzVGNJbnhUVUt2dUNKa2R0X1hIY09xVW5wYXd3ZXlDbnhpbkl5NzNIYjJYSjVPREV4VWJsZVJ2RWM3cDFMaXpXZm5lTTV4c1RDWHB6RDF6U0MzdEROT2dEQ3NRbHZHLVJya0tMZjVkcUVTR1lYbTBoUEgtT0VtdQ?oc=5",
-   "published": "2026-12-14T19:08:26+00:00",
-   "title": "Two Frederick Men Killed, Two Backseat Passengers Seriously Hurt In Violent Crash: Sheriff"
-  },
-  "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNWjJ2dHR1MjNFQmpYa2JERTlTdzczSTc4QlpmU2F0ckNUZTlNcG1Xbmp6Z2Z3MUlGYzgwZURHMzlHOC04TU1xSWZPQ3IwQ1NwZHF3X2VfN2JJU2tnZ2hxVkNkY1RITWZDekIzVGNJbnhUVUt2dUNKa2R0X1hIY09xVW5wYXd3ZXlDbnhpbkl5NzNIYjJYSjVPREV4VWJsZVJ2RWM3cDFMaXpXZm5lTTV4c1RDWHB6RDF6U0MzdEROT2dEQ3NRbHZHLVJya0tMZjVkcUVTR1lYbTBoUEgtT0VtdQ?oc=5",
-  "names": [],
-  "one_line": "Two men were killed and two passengers seriously hurt in a violent car crash in Frederick.",
-  "recent": [
-   {
-    "published": "2026-12-14T19:08:26+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Two Frederick Men Killed, Two Backseat Passengers Seriously Hurt In Violent Crash: Sheriff",
-  "topic": "Frederick fatal car crash",
-  "us": true
  },
  "fredericksburg-medical-emergency": {
   "alerted": null,
@@ -21585,40 +21528,6 @@
   "topic": "Kansas domestic murder charge",
   "us": true
  },
- "kapahulu-moped-collision": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -50,
-  "first_seen": "2026-12-14T20:01:25+00:00",
-  "headlines": [
-   "20-year-old moped passenger critically injured in Kapahulu collision"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-14T20:01:25+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdXh6MmUzd2VIT3VjZllvVVIzazJaSjFjeU1FOFRXcDVXUTAtZDY1NDRLOUw5aGotUEpEMzZ0cktVMUIzNTBJWS1BQXgyNUpOa0p4a2ozaHBEb0c5ZTE1WVkyalppQ2xiS1BpdHBlVTNWekZIbUttTGplaHJMc1VoVUpreHduSGNlUGJBQkdDcFA5Mlp4S1Nlb2RwXzh0cFA3NlJWanlaQ0FuLTlDY0Z1alBNYw?oc=5",
-   "published": "2026-12-14T17:52:32+00:00",
-   "title": "20-year-old moped passenger critically injured in Kapahulu collision"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdXh6MmUzd2VIT3VjZllvVVIzazJaSjFjeU1FOFRXcDVXUTAtZDY1NDRLOUw5aGotUEpEMzZ0cktVMUIzNTBJWS1BQXgyNUpOa0p4a2ozaHBEb0c5ZTE1WVkyalppQ2xiS1BpdHBlVTNWekZIbUttTGplaHJMc1VoVUpreHduSGNlUGJBQkdDcFA5Mlp4S1Nlb2RwXzh0cFA3NlJWanlaQ0FuLTlDY0Z1alBNYw?oc=5",
-  "names": [],
-  "one_line": "A 20-year-old moped passenger was critically injured in a traffic collision in Kapahulu.",
-  "recent": [
-   {
-    "published": "2026-12-14T17:52:32+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "20-year-old moped passenger critically injured in Kapahulu collision",
-  "topic": "Kapahulu moped collision",
-  "us": true
- },
  "karachi-port-dredging-campaign": {
   "alerted": null,
   "big_sent": false,
@@ -24113,42 +24022,6 @@
   "title": "At Luigi Mangione’s Sentencing, Brian Thompson’s Mother Recalled the Text She Sent Her Son the Morning He Was Killed",
   "topic": "Luigi Mangione sentencing",
   "us": true
- },
- "luxury-yacht-strikes-reef-private-island": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-14T20:11:08+00:00",
-  "brk_score": 60,
-  "eff": 1,
-  "first_seen": "2026-12-14T20:11:08+00:00",
-  "headlines": [
-   "150ft luxury yacht partially sinks on its side after striking a reef off the coast of a private island"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-14T20:11:08+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBhZFlRZEM4TklPZTN5SG1XdWJ0WHBiMGkxckVhZUdVUnVlal8xa1UzMk1hbDJSXzZQZjJ3T0pJU2ZsSm9aSUR6dHB5ekVxMUJieTJTcFplNWNtU29GU2JZM0Z1T24zSnRnWWlhT1BKZ3hKUmNMUDA3LWxoaHU?oc=5",
-   "published": "2026-12-14T20:02:00+00:00",
-   "title": "150ft luxury yacht partially sinks on its side after striking a reef off the coast of a private island"
-  },
-  "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBhZFlRZEM4TklPZTN5SG1XdWJ0WHBiMGkxckVhZUdVUnVlal8xa1UzMk1hbDJSXzZQZjJ3T0pJU2ZsSm9aSUR6dHB5ekVxMUJieTJTcFplNWNtU29GU2JZM0Z1T24zSnRnWWlhT1BKZ3hKUmNMUDA3LWxoaHU?oc=5",
-  "names": [],
-  "one_line": "A 150-foot luxury yacht partially sank on its side after striking a reef off a private island.",
-  "recent": [
-   {
-    "published": "2026-12-14T20:02:00+00:00",
-    "source": "Supercar Blondie",
-    "trade": false
-   }
-  ],
-  "score": 60,
-  "sources": [
-   "Supercar Blondie"
-  ],
-  "title": "150ft luxury yacht partially sinks on its side after striking a reef off the coast of a private island",
-  "topic": "Luxury yacht strikes reef",
-  "us": false
  },
  "ly-son-high-speed-boats-issue": {
   "alerted": null,
@@ -30004,40 +29877,6 @@
   "topic": "Obituary notice",
   "us": true
  },
- "ocean-city-sindia-anniversary": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -39,
-  "first_seen": "2026-12-14T20:11:08+00:00",
-  "headlines": [
-   "GALLERY: Ocean City commemorates 125th anniversary of Sindia shipwreck"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-14T20:11:08+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNi1QNU5UVm9fR3hsa2piMGpHMHBaWTlYWno3YW41RVNHdWRJUUoydUlZaHFzaFJvZ2lxU3duS0JtZVpPQUJNaHE5RUx6VnBqQ0VMTGY2WmZPTGNMQ3ZDWU1makFwMEFkbHIwVDhTMXlsdlNTTzROZ0JjM2t6NEN4bVQ2VzVDTzJWeHhBbVNxZ1BGdk5qeGFwbUtXVQ?oc=5",
-   "published": "2026-12-14T19:45:00+00:00",
-   "title": "GALLERY: Ocean City commemorates 125th anniversary of Sindia shipwreck"
-  },
-  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNi1QNU5UVm9fR3hsa2piMGpHMHBaWTlYWno3YW41RVNHdWRJUUoydUlZaHFzaFJvZ2lxU3duS0JtZVpPQUJNaHE5RUx6VnBqQ0VMTGY2WmZPTGNMQ3ZDWU1makFwMEFkbHIwVDhTMXlsdlNTTzROZ0JjM2t6NEN4bVQ2VzVDTzJWeHhBbVNxZ1BGdk5qeGFwbUtXVQ?oc=5",
-  "names": [],
-  "one_line": "Ocean City commemorated the 125th anniversary of the historic Sindia shipwreck.",
-  "recent": [
-   {
-    "published": "2026-12-14T19:45:00+00:00",
-    "source": "Press of Atlantic City",
-    "trade": false
-   }
-  ],
-  "score": 20,
-  "sources": [
-   "Press of Atlantic City"
-  ],
-  "title": "GALLERY: Ocean City commemorates 125th anniversary of Sindia shipwreck",
-  "topic": "Sindia shipwreck anniversary",
-  "us": true
- },
  "ocean-hackathon-victoria-team": {
   "alerted": null,
   "big_sent": false,
@@ -31546,12 +31385,12 @@
   "yt": [
    {
     "channel": "Vibe with Mike ⚓️",
-    "hours": 139,
+    "hours": 140,
     "id": "M9Kb24iwgYM",
     "published": "2026-12-15T23:29:31+00:00",
     "ratio": 2.2,
     "title": "⚓ Captain Retires: Largest Great Lakes Ship in Duluth Snow",
-    "views": 138265
+    "views": 138751
    }
   ]
  },
@@ -33535,6 +33374,41 @@
   "title": "Grounded cargo ship poses oil spill risk in Quang Ngai",
   "topic": "cargo ship grounding oil risk",
   "us": false
+ },
+ "queen-mary-nye-event": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-21T20:21:12+00:00",
+  "headlines": [
+   "Queen Mary to host New Year’s Eve masquerade soirée, ‘Glitz and Glamour’ • Eat. See. Do."
+  ],
+  "hot": null,
+  "last_seen": "2026-12-21T20:21:12+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUDBUVnBiejRHZklQTEFwdTBicFhYWThfQi1LU09GUzF2U2RJWTVta2NPTUk4WXBiZGpjQjRfeGlLMDdfU0NsaU54SUFkMURETEZzLWhCV2cxNWJ0bWU0a0xLZHhiRFMtNDNjeDVXODYyM25WOXl2Yk5iUWNkRlpZOXZBX2Y?oc=5",
+   "published": "2026-12-21T20:00:00+00:00",
+   "title": "Queen Mary to host New Year’s Eve masquerade soirée, ‘Glitz and Glamour’ • Eat. See. Do."
+  },
+  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUDBUVnBiejRHZklQTEFwdTBicFhYWThfQi1LU09GUzF2U2RJWTVta2NPTUk4WXBiZGpjQjRfeGlLMDdfU0NsaU54SUFkMURETEZzLWhCV2cxNWJ0bWU0a0xLZHhiRFMtNDNjeDVXODYyM25WOXl2Yk5iUWNkRlpZOXZBX2Y?oc=5",
+  "names": [
+   "Queen Mary"
+  ],
+  "one_line": "The historic Queen Mary prepares to host a New Year's Eve masquerade soirée in Long Beach.",
+  "recent": [
+   {
+    "published": "2026-12-21T20:00:00+00:00",
+    "source": "Long Beach Post",
+    "trade": false
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "Long Beach Post"
+  ],
+  "title": "Queen Mary to host New Year’s Eve masquerade soirée, ‘Glitz and Glamour’ • Eat. See. Do.",
+  "topic": "Queen Mary New Years Eve",
+  "us": true
  },
  "queensferry-crossing-lorry-fire": {
   "alerted": null,
@@ -35744,12 +35618,12 @@
   "yt": [
    {
     "channel": "Historic Travels",
-    "hours": 74,
+    "hours": 75,
     "id": "eAcQJQ-IhaM",
     "published": "2026-12-18T16:54:45+00:00",
     "ratio": 2.2,
     "title": "THEY GOT INSIDE BRITANNIC WRECK (complete series)",
-    "views": 75390
+    "views": 75708
    }
   ]
  },
@@ -38393,32 +38267,26 @@
   "eff": 76,
   "first_seen": "2026-12-03T03:30:43+00:00",
   "headlines": [
-   "Bigger Than the Titanic: The World’s Largest Artificial Reef Gives Divers a New Reason to Visit Florida’s Emerald Coast",
    "SS United States sinking schedule has ship down in just 45 minutes",
    "The SS United States Broke the Atlantic Record. Now the Fish Are Moving In.",
    "Dive Program at FSU Panama City receives donation of $91k for SS United States reef research",
    "With The Sinking Of The SS United States, Is The Ocean Liner Era Over?",
-   "990-foot ocean liner sunk off Florida becomes world's largest artificial reef — and a living lab"
+   "990-foot ocean liner sunk off Florida becomes world's largest artificial reef — and a living lab",
+   "Record-holder SS United States goes underwater on Florida's Gulf Coast"
   ],
   "hot": "ss-united-states-reef",
-  "last_seen": "2026-12-18T09:21:29+00:00",
+  "last_seen": "2026-12-21T20:21:12+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTzdEM005Nll0S3dlcVdWZ1REMjN4TkRXekNNLUJzZ0FrMGxCcUNnd1NUUld2aDJjcUxMVFlvUEUxRVM4dENxRHVYZzJQSW9vZEFzMElfN2pDRmsxTmhDeTh3ZGZZM0xvR2xCeEdCdDlTc3ZTQTNyV0FrSk00RnFCcV95MUVsMy15NmxxdGgxME4?oc=5",
-   "published": "2026-12-18T09:16:00+00:00",
-   "title": "990-foot ocean liner sunk off Florida becomes world's largest artificial reef — and a living lab"
+   "link": "https://news.google.com/rss/articles/CBMivANBVV95cUxPZkN1TXZMV0MtS0ZYdHd4TnR2dFo0SnF1Q21MenB3TmU1Q2NkN1A1SGNqZVcxYU9iRktkOHR3WVpwRjQtZUhtRmkzcVZvNzhMSGotenhHVHI5R1oyWHFTYjVLM0RCSS1TSDNCMjJ6UUVVd09rVXFsM2ktSXJmMXFRT1V6NEI4WC05TmlSdUZqNEpfSXJiNnFLMm5mOGo2eWRQQ1JjcU1tMWtfZFQ3cWlob0RxQkxnZmFKN1FpdllHTVhwN0Fsd2p1T1djM0xxU1lFa2tmMXIxdWlmWDFhQkZhb2l6QkdRb3hTc2dRTThZR2pqUHVOWmx0Sm5ZdE9MVTQ2OEg5emxDeEpmR1RlTU96emVUZldIZ3RRclpoT1hRVlhmdHNENS1SWkgyZ29URzhQYi1zT01CcWFybzItMy1sU0tXOW1oM0dqdU9qRXRIeTduWFFIc2ZkeDhXUVR4b2F0YWFiNGswUTlTYjJ1NFBJdk95SkZvX1ctU0YxWlFEZWw1YVNkdGF4Tk8tRlluYW9WYmxvOThHQ1hzMjJDV2ExaEZNNGVVdFJpYWlubmVYaW11OUNfc2laeDItdU4?oc=5",
+   "published": "2026-12-21T08:14:22+00:00",
+   "title": "Record-holder SS United States goes underwater on Florida's Gulf Coast"
   },
   "link": "https://news.google.com/rss/articles/CBMirgNBVV95cUxPWm5Qd0hHVFBGZTBCZXk0aWdWSU1ZNjVQOEN2UmlFMVJRY1BtZkJPc2VhVG4ybzNMY1Nja2h4eE12SGhXZXN5aGNGa00xV1NIN1AwRXhNMTR1X1I3NU5wcml0RWtGdU5qY1hnUVVWQWVFWm5rTEpTVmR5YW8yYk9aTlBadVF4QkJWYUIxdGpiN05VZlp5MlE1UDdVTU11S015U3FMU0ZwTVdDd2dXWktqVklFQVRvVklHQ1R1VmxhU2pVbVhCTlR4SFN1aGhyRGtiUFN2UWlURldma3NNYjJ0N0djRTZnTHpiaUlCMnl4cHdmMnJMZVlCSVhGWXdzckVzX3FYWTkyRzZRZ0dBaWh6UWJBa2JGVnFhdjdwU1lhUHdBd19CMmlmcTU1LXdnSU5xM2tiSzZZbm5idDdLb25BMUx6bWhfMDhUNFF5elhnbWRvb3BtUHczZ3lGTWxINXc2UmZCQXNSSlROeTc1dk56Qld2Q29pUGg0aDF1dlJyTXRvQXNtZmdtbnJVazRnd0xkalZ1eWFuRDdiNUdFUjBiTGFPRjVxZHB2RXg2VlJ3?oc=5",
   "names": [
    "SS United States"
   ],
   "one_line": "The historic ocean liner SS United States has been sunk off Florida's Gulf Coast to become an artificial reef.",
-  "recent": [
-   {
-    "published": "2026-12-18T09:16:00+00:00",
-    "source": "The Cool Down",
-    "trade": false
-   }
-  ],
+  "recent": [],
   "score": 100,
   "sources": [
    "KEYE",
@@ -38449,7 +38317,8 @@
    "The Palm Beach Post",
    "PJ Media",
    "Forbes",
-   "The Cool Down"
+   "The Cool Down",
+   "The National News Desk"
   ],
   "started": "2026-11-06T08:00:00+00:00",
   "title": "Record-holder SS United States goes underwater on Florida's Gulf Coast",
@@ -38489,47 +38358,6 @@
   "title": "SSA Marine's Panama terminal handles 3 million TEU in a year for the first time",
   "topic": "Panama terminal handles 3M TEU",
   "us": true
- },
- "sse-cadeler-berwick-bank": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -34,
-  "first_seen": "2026-12-14T11:08:35+00:00",
-  "headlines": [
-   "SSE Lines Up Cadeler Installation Vessel for Scottish Offshore Wind Project",
-   "Cadeler signs vessel reservation agreement with SSE for Berwick Bank B"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-14T20:11:08+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRkFrUjdOMlpSNWZ3THlzSXB1T0diOTgtSmU2alB6Rl9VdDFaRU9PUl9QS3ZmWFZHUkZtT3lsVDV5YzZhSG4takVGUmVpRDUzelFJV01ZTmpzdGVELUMweTBaclFnTTZnN1I0LWk4S3RONG95aEtqWjcyWXVaZW93Y2xkN1hLRTdIZFJPTU1XMm95UFlDS1FVdEJNRmlUWThld3VfNDB1VWdydw?oc=5",
-   "published": "2026-12-14T19:05:58+00:00",
-   "title": "Cadeler signs vessel reservation agreement with SSE for Berwick Bank B"
-  },
-  "link": "https://www.marinelink.com/news/sse-lines-cadeler-installation-vessel-545032",
-  "names": [],
-  "one_line": "Cadeler signs a vessel reservation agreement with SSE for turbine installation at the Berwick Bank wind farm.",
-  "recent": [
-   {
-    "published": "2026-12-14T10:58:08+00:00",
-    "source": "MarineLink",
-    "trade": true
-   },
-   {
-    "published": "2026-12-14T19:05:58+00:00",
-    "source": "Marine Log",
-    "trade": false
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "MarineLink",
-   "Marine Log"
-  ],
-  "title": "SSE Lines Up Cadeler Installation Vessel for Scottish Offshore Wind Project",
-  "topic": "Offshore wind vessel contract",
-  "us": false
  },
  "st-louis-snow-forecast": {
   "alerted": null,
@@ -39880,6 +39708,39 @@
   "topic": "Tampa e-bicycle crash",
   "us": true
  },
+ "tampa-sunken-oldsmobile-investigation": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-21T20:21:12+00:00",
+  "headlines": [
+   "Who Owned The Sunken 1979 Oldsmobile? Bumper Stickers Lead Tampa Police To North Carolina"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-21T20:21:12+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObklYTXZVNW1YREoyUFA5Y0JtcmdVZGtfMFFRLURMV3dIdHNSaV9RVjRQMHJUNVg4R2tFTUxHSkIwZXBLdFdjRVpuaTdlUzgwS1FhYXIyMXVLcHN5RVpQRnEzaGt6MzdtM015RHZPek1tTXFsRVlqME1ZMnIwMUpGWl9FbExCbEFhWDByYmJoVzBYajJrdFlxUDU4X3RlM0tnN1BuZVQxaU00Wkg2YnBOY2hoaw?oc=5",
+   "published": "2026-12-21T20:01:27+00:00",
+   "title": "Who Owned The Sunken 1979 Oldsmobile? Bumper Stickers Lead Tampa Police To North Carolina"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObklYTXZVNW1YREoyUFA5Y0JtcmdVZGtfMFFRLURMV3dIdHNSaV9RVjRQMHJUNVg4R2tFTUxHSkIwZXBLdFdjRVpuaTdlUzgwS1FhYXIyMXVLcHN5RVpQRnEzaGt6MzdtM015RHZPek1tTXFsRVlqME1ZMnIwMUpGWl9FbExCbEFhWDByYmJoVzBYajJrdFlxUDU4X3RlM0tnN1BuZVQxaU00Wkg2YnBOY2hoaw?oc=5",
+  "names": [],
+  "one_line": "Tampa police use bumper stickers to trace the owner of a sunken 1979 Oldsmobile to North Carolina.",
+  "recent": [
+   {
+    "published": "2026-12-21T20:01:27+00:00",
+    "source": "Tampa Free Press",
+    "trade": false
+   }
+  ],
+  "score": 20,
+  "sources": [
+   "Tampa Free Press"
+  ],
+  "title": "Who Owned The Sunken 1979 Oldsmobile? Bumper Stickers Lead Tampa Police To North Carolina",
+  "topic": "Sunken Oldsmobile investigation Tampa",
+  "us": true
+ },
  "tampa-surplus-store-demolition": {
   "alerted": null,
   "big_sent": false,
@@ -40220,6 +40081,41 @@
   "title": "Search Continues for Missing Terre Haute 17-Year-Old",
   "topic": "Missing Terre Haute teenager",
   "us": true
+ },
+ "thailand-islands-search-operation": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-21T20:21:12+00:00",
+  "brk_score": 35,
+  "first_seen": "2026-12-21T20:21:12+00:00",
+  "headlines": [
+   "More Than 250 Souls Cast Adrift on Thailand's Islands"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-21T20:21:12+00:00",
+  "latest": {
+   "link": "https://maritime-executive.com/article/more-than-250-souls-cast-adrift-on-desert-islands",
+   "published": "2026-12-21T20:10:00+00:00",
+   "title": "More Than 250 Souls Cast Adrift on Thailand's Islands"
+  },
+  "link": "https://maritime-executive.com/article/more-than-250-souls-cast-adrift-on-desert-islands",
+  "names": [],
+  "one_line": "Park rangers and police in Thailand mount coordinated search operations on uninhabited islands in Krabi and Satun provinces.",
+  "recent": [
+   {
+    "published": "2026-12-21T20:10:00+00:00",
+    "source": "The Maritime Executive",
+    "trade": true
+   }
+  ],
+  "score": 35,
+  "sources": [
+   "The Maritime Executive"
+  ],
+  "title": "More Than 250 Souls Cast Adrift on Thailand's Islands",
+  "topic": "Thailand islands search operation",
+  "us": false
  },
  "the-deep-vocal": {
   "alerted": null,
@@ -41038,30 +40934,37 @@
   "breaking": false,
   "first_seen": "2026-12-21T19:22:44+00:00",
   "headlines": [
-   "‘Titanique’ Live Capture Movie in the Works From Universal, Bleecker Street and LD Entertainment"
+   "‘Titanique’ Live Capture Movie in the Works From Universal, Bleecker Street and LD Entertainment",
+   "‘Titanique’ to Release Live Capture Movie, Broadway Cast to Reunite in London in January"
   ],
   "hot": null,
-  "last_seen": "2026-12-21T19:22:44+00:00",
+  "last_seen": "2026-12-21T20:21:12+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZHBJemhRWHkyUVIwa1RVUGR0Z3BncjBvbm9wUkNXbDJHcUE5SzZoc3hWWjRmZ0N5YWxiUlRUaERhZkhWUFo4SUcwTGN4a3BYTW9Pem1KRElsamJMSEc2Tm83bFJHRjgwRmpEUWNSeEp0b0dqYXl0MWxYcnhHYUpubVZ2OXUzMEc4M2Iwcm5CX0h4Z3ptX2k3eQ?oc=5",
-   "published": "2026-12-21T19:03:00+00:00",
-   "title": "‘Titanique’ Live Capture Movie in the Works From Universal, Bleecker Street and LD Entertainment"
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE92N2p4bERudGw0bHV0T09VT0Fab3BwVEsxTGNnTjdITS1SLUl3aExKdm94cFgzYWw4YWlkNEh4VjYwQnJNNHRIdFZGdWtyTHdlSWU5YTJ4TktFVTRpVVphb0NELUM1Zw?oc=5",
+   "published": "2026-12-21T19:58:25+00:00",
+   "title": "‘Titanique’ to Release Live Capture Movie, Broadway Cast to Reunite in London in January"
   },
-  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZHBJemhRWHkyUVIwa1RVUGR0Z3BncjBvbm9wUkNXbDJHcUE5SzZoc3hWWjRmZ0N5YWxiUlRUaERhZkhWUFo4SUcwTGN4a3BYTW9Pem1KRElsamJMSEc2Tm83bFJHRjgwRmpEUWNSeEp0b0dqYXl0MWxYcnhHYUpubVZ2OXUzMEc4M2Iwcm5CX0h4Z3ptX2k3eQ?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE92N2p4bERudGw0bHV0T09VT0Fab3BwVEsxTGNnTjdITS1SLUl3aExKdm94cFgzYWw4YWlkNEh4VjYwQnJNNHRIdFZGdWtyTHdlSWU5YTJ4TktFVTRpVVphb0NELUM1Zw?oc=5",
   "names": [],
-  "one_line": "Universal, Bleecker Street, and LD Entertainment are developing a live capture movie adaptation of Titanique.",
+  "one_line": "The musical production Titanique announces a live capture movie release and London reunion.",
   "recent": [
    {
     "published": "2026-12-21T19:03:00+00:00",
     "source": "Variety",
     "trade": false
+   },
+   {
+    "published": "2026-12-21T19:58:25+00:00",
+    "source": "IMDb",
+    "trade": false
    }
   ],
-  "score": 20,
+  "score": 25,
   "sources": [
-   "Variety"
+   "Variety",
+   "IMDb"
   ],
-  "title": "‘Titanique’ Live Capture Movie in the Works From Universal, Bleecker Street and LD Entertainment",
+  "title": "‘Titanique’ to Release Live Capture Movie, Broadway Cast to Reunite in London in January",
   "topic": "Titanique live capture movie",
   "us": true
  },
@@ -42666,12 +42569,12 @@
   "yt": [
    {
     "channel": "Final Berth",
-    "hours": 164,
+    "hours": 165,
     "id": "0FEbpcfV0d4",
     "published": "2026-12-14T22:45:28+00:00",
     "ratio": 2.6,
     "title": "How Did USS Batfish End Up This Far Inland?",
-    "views": 47661
+    "views": 47783
    }
   ]
  },
@@ -45318,12 +45221,12 @@
   "yt": [
    {
     "channel": "Embrace Today",
-    "hours": 102,
+    "hours": 103,
     "id": "5QwCRAbR-Oc",
     "published": "2026-12-17T13:00:22+00:00",
     "ratio": 1.8,
     "title": "Cruise Casual Goes to Far! Cruise News",
-    "views": 62049
+    "views": 62337
    }
   ]
  },
@@ -45371,12 +45274,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 29,
+    "hours": 30,
     "id": "47a6wDfNC_M",
     "published": "2026-12-20T14:00:06+00:00",
     "ratio": 1.4,
     "title": "Most Incredible Cruise Ship Videos Ever Captured in 2026, Ep 14",
-    "views": 69108
+    "views": 69324
    }
   ]
  },
@@ -45436,7 +45339,7 @@
   "yt": [
    {
     "channel": "Final Berth",
-    "hours": 213,
+    "hours": 214,
     "id": "2limGUPBX7A",
     "published": "2026-12-12T21:45:21+00:00",
     "ratio": 2.6,
@@ -45485,12 +45388,12 @@
    },
    {
     "channel": "Unreal Zone",
-    "hours": 125,
+    "hours": 126,
     "id": "en050LEYOZw",
     "published": "2026-12-16T14:00:03+00:00",
     "ratio": 1.5,
     "title": "Idiots in Boats Caught on Camera | Ep. 33 (Best of 2026)",
-    "views": 72864
+    "views": 73898
    },
    {
     "channel": "Unreal Zone",
@@ -45534,21 +45437,21 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 197,
+    "hours": 198,
     "id": "X9JkkYPwxrc",
     "published": "2026-12-13T13:59:33+00:00",
     "ratio": 4.0,
     "title": "Idiots in Boats Caught on Camera | Ep. 31 (Best of 2026)",
-    "views": 196808
+    "views": 197086
    },
    {
     "channel": "Unreal Zone",
-    "hours": 77,
+    "hours": 78,
     "id": "iccmuTyekGc",
     "published": "2026-12-18T14:00:14+00:00",
     "ratio": 2.1,
     "title": "Idiots in Boats Caught on Camera | Ep. 34 (Best of 2026)",
-    "views": 100800
+    "views": 101031
    },
    {
     "channel": "Unreal Zone",
@@ -45586,12 +45489,12 @@
   "yt": [
    {
     "channel": "Shaft Alley",
-    "hours": 45,
+    "hours": 46,
     "id": "reGApIzZ6fg",
     "published": "2026-12-19T22:00:10+00:00",
-    "ratio": 2.1,
+    "ratio": 2.2,
     "title": "John Wayne's Yacht Was a World War II Minesweeper — Is She Still Sailing?",
-    "views": 88333
+    "views": 90278
    }
   ]
  },
@@ -45617,12 +45520,12 @@
   "yt": [
    {
     "channel": "Maritime Ledger",
-    "hours": 111,
+    "hours": 112,
     "id": "Xpl3qJgNr1s",
     "published": "2026-12-17T04:00:34+00:00",
     "ratio": 11.3,
     "title": "How Philippines Built a Fishing Powerhouse (without anyone noticing)",
-    "views": 41744
+    "views": 41781
    }
   ]
  },
@@ -45648,12 +45551,12 @@
   "yt": [
    {
     "channel": "Cruise News Today",
-    "hours": 102,
+    "hours": 103,
     "id": "62UmQnIcGLE",
     "published": "2026-12-17T12:29:20+00:00",
     "ratio": 1.7,
     "title": "Royal Caribbean Cracks Down on Cruise Passengers",
-    "views": 74842
+    "views": 74975
    }
   ]
  },
