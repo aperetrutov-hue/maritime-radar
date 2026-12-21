@@ -5032,6 +5032,39 @@
   "topic": "King tides return to California",
   "us": true
  },
+ "california-migrant-boat-landing": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-20T23:55:54+00:00",
+  "headlines": [
+   "Boat carrying more than a dozen illegal immigrants lands at popular California surf spot"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-20T23:55:54+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcWQ2d3FpQU5ZeDVxNjl6Q0ZKSnZrelpiZ25lZWNiaGp3cVZJLVhsQVFqNExLb0w2LWZESTl4ejBReTYtSFdQNFI3YVAtMXIxNlFfM0F6d25yQnFOOWktMExNaVNvWFNwN3UxSVJvc1I1YzY1LUg0X2pYdW9iMFJxVWxUZFZDOUV2Zy04LW55ZFYzOE1fOEZ3bVJXOEhzeEVt?oc=5",
+   "published": "2026-12-20T23:18:00+00:00",
+   "title": "Boat carrying more than a dozen illegal immigrants lands at popular California surf spot"
+  },
+  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcWQ2d3FpQU5ZeDVxNjl6Q0ZKSnZrelpiZ25lZWNiaGp3cVZJLVhsQVFqNExLb0w2LWZESTl4ejBReTYtSFdQNFI3YVAtMXIxNlFfM0F6d25yQnFOOWktMExNaVNvWFNwN3UxSVJvc1I1YzY1LUg0X2pYdW9iMFJxVWxUZFZDOUV2Zy04LW55ZFYzOE1fOEZ3bVJXOEhzeEVt?oc=5",
+  "names": [],
+  "one_line": "A boat carrying more than a dozen undocumented migrants landed at a popular California surf spot.",
+  "recent": [
+   {
+    "published": "2026-12-20T23:18:00+00:00",
+    "source": "New York Post",
+    "trade": false
+   }
+  ],
+  "score": 38,
+  "sources": [
+   "New York Post"
+  ],
+  "title": "Boat carrying more than a dozen illegal immigrants lands at popular California surf spot",
+  "topic": "Migrant boat lands in California",
+  "us": true
+ },
  "california-oil-covered-birds": {
   "alerted": null,
   "big_sent": false,
@@ -22156,21 +22189,23 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-19T14:21:44+00:00",
+  "brk_at": "2026-12-20T23:55:54+00:00",
   "brk_score": 65,
+  "checked_old": null,
   "eff": 65,
   "first_seen": "2026-12-19T14:21:44+00:00",
   "headlines": [
    "Ferry carrying 66 vehicles crashes into building at Kuala Perlis jetty",
    "RoRo ferry crashes into Kuala Perlis terminal, causing RM300,000 in damage",
-   "Wantas RoRo ferry hits Kuala Perlis jetty, causing RM300k damage"
+   "Wantas RoRo ferry hits Kuala Perlis jetty, causing RM300k damage",
+   "Ferry carrying 66 vehicles crashes into Kuala Perlis terminal, Malaysia News"
   ],
   "hot": null,
-  "last_seen": "2026-12-20T14:35:38+00:00",
+  "last_seen": "2026-12-20T23:55:54+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNcjE2WGZRZTB2U01tSjIyX2huRXpPOGhrM01XdjlVTnJiYVZVSEVuYmhCV21pRW52dmJjUnZLRkNxQXB5SVk1TVhoOVh4UjdNTDl6MmR3c2FHNXdBVldyZlZwalRMNllsNzJlcElFUElDZlpnOWxqZVZpSFp4UDVOSGJsQkFaaElHWVhkdTl3?oc=5",
-   "published": "2026-12-20T14:00:00+00:00",
-   "title": "Wantas RoRo ferry hits Kuala Perlis jetty, causing RM300k damage"
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB1cmVialJSYTlnNjNCTjFwUHdDYS11eEcxZGNTYjZTYk1YLXF0YWYzbFZFdTJVUndNQjNqVnhhX29UZ3dXdldYdWtuSl9EN3RILUs3T3Q0WHRVQlZ5OWVBa05INjNIcFYzY29oZVQ3YlloNXdX?oc=5",
+   "published": "2026-12-20T23:30:00+00:00",
+   "title": "Ferry carrying 66 vehicles crashes into Kuala Perlis terminal, Malaysia News"
   },
   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNYlphREExQjJ6SzA3cTF0eUt1TXUyTFk1XzJGZUs3amY5Nm9vc2s2dUhTUFFhNzU3NUVSd0hhZ2w1RWlrVkFnMUpkem43MXQ5Sl9DV0JIRHJfQU1uekJrQ2lWTEhYRkk2eUxkNHJsRDEyakE3TmhKaXBHcklmU3VxX3hmalFOM2w0dXVSRzVjb1NxRWZZLU1BVkp0dWdONl9OVEFvV3FQblpxLUZ0QmlZS2JoRG1mQdIBuwFBVV95cUxPTG9sWFVHZXNYbm93MzRSUjN2NHcyTU1iYnBTVWxwclp6THN4TXhDRmJyS1daU3pkNWFDUy1IWTdrQU93S1ZWaEdpbF9Ec182OUFBY3pCeTRNTXNueGo4aUR2VFR5aEJGNEZNVTR3dDMzRmd3TkYxaHhCWG1ocm1Wc0FGMFlFck9UZzg2WDVGVXRjaXl3VGJ5MzZ1bmhMNHU3eXhpT1FmSWx3Y2s5VzFWYzdkbTNmaHczQUhj?oc=5",
   "names": [
@@ -22182,13 +22217,19 @@
     "published": "2026-12-20T14:00:00+00:00",
     "source": "Citizens Journal Malaysia",
     "trade": false
+   },
+   {
+    "published": "2026-12-20T23:30:00+00:00",
+    "source": "AsiaOne.com",
+    "trade": false
    }
   ],
   "score": 65,
   "sources": [
    "NST Online",
    "The Star",
-   "Citizens Journal Malaysia"
+   "Citizens Journal Malaysia",
+   "AsiaOne.com"
   ],
   "title": "Ferry carrying 66 vehicles crashes into building at Kuala Perlis jetty",
   "topic": "Ferry crashes into building",
@@ -30062,40 +30103,6 @@
   ],
   "title": "Susan Lynn WILLIAMS",
   "topic": "Obituary notice",
-  "us": true
- },
- "ocean-city-shipwreck-anniversary": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -38,
-  "first_seen": "2026-12-13T23:42:22+00:00",
-  "headlines": [
-   "125 years later, famed Ocean City shipwreck still holds mysteries"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-13T23:42:22+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTU9pLUluR3BVWVNZNlpGek8zUWJVT1c5RENYem5acUR1bV9uUDJIcTN6d3BSR2FaY0w3eTVNZzFnR192VmN4NnJCLWRjSWo4b0ZKaGhNajloX1hkWlM5VEtqZ1JERnNiMFJEejNvOS1YUHRxcUwyRDRLZ2FTaFU3enY2LVB1ZFR1WXF2c3BkTnU2aGJlUkFGak4xUFNQQi1xaHc?oc=5",
-   "published": "2026-12-13T23:30:00+00:00",
-   "title": "125 years later, famed Ocean City shipwreck still holds mysteries"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTU9pLUluR3BVWVNZNlpGek8zUWJVT1c5RENYem5acUR1bV9uUDJIcTN6d3BSR2FaY0w3eTVNZzFnR192VmN4NnJCLWRjSWo4b0ZKaGhNajloX1hkWlM5VEtqZ1JERnNiMFJEejNvOS1YUHRxcUwyRDRLZ2FTaFU3enY2LVB1ZFR1WXF2c3BkTnU2aGJlUkFGak4xUFNQQi1xaHc?oc=5",
-  "names": [],
-  "one_line": "An article looks back at the mysteries of a famed Ocean City shipwreck 125 years later.",
-  "recent": [
-   {
-    "published": "2026-12-13T23:30:00+00:00",
-    "source": "Press of Atlantic City",
-    "trade": false
-   }
-  ],
-  "score": 20,
-  "sources": [
-   "Press of Atlantic City"
-  ],
-  "title": "125 years later, famed Ocean City shipwreck still holds mysteries",
-  "topic": "Ocean City shipwreck anniversary",
   "us": true
  },
  "ocean-city-sindia-anniversary": {

@@ -1,5 +1,5 @@
 {
- "ai_calls": 15,
+ "ai_calls": 20,
  "alerts": [],
  "blocked": [
   {
@@ -77,6 +77,20 @@
    "story": "sunset-cliffs-missing-swimmer-search",
    "title": "Coast Guard suspends search for missing swimmer off Sunset Cliffs",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 38,
+   "story": "california-migrant-boat-landing",
+   "title": "Boat carrying more than a dozen illegal immigrants lands at popular California surf spot",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "kuala-perlis-ferry-building-crash",
+   "title": "Ferry carrying 66 vehicles crashes into Kuala Perlis terminal, Malaysia News",
+   "us": false
   }
  ],
  "morning_sent": false,
