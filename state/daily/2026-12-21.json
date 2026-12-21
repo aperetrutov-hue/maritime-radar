@@ -1,5 +1,5 @@
 {
- "ai_calls": 163,
+ "ai_calls": 164,
  "alerts": [],
  "blocked": [
   {
@@ -1233,6 +1233,69 @@
    "story": "ship-masts-educational-guide",
    "title": "Go With the Flow Part 3: Proper Use of Current to Save Time and Money",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "india-us-submarine-rescue-pact",
+   "title": "India And US Sign 10-Year Submarine Rescue Pact To Help Each Other’s Distressed Submarines",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "norway-floating-wind-data-center",
+   "title": "Floating Data Center Powered By Wind Turbine To Operate Off Norway",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "uss-higgins-returns-to-japan",
+   "title": "US Navy Destroyer USS Higgins Returns To Japan After 316-Day Deployment Covering 75,000 Nautical Miles",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "seaspan-longest-canadian-naval-vessel",
+   "title": "Canada Names Longest Naval Vessel Ever Built In The Country",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "norwegian-star-25th-anniversary",
+   "title": "Norwegian Star Celebrates 25 Years as Ship Prepares for Future South America Cruises",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "car-crashes-into-house-cleo-fields",
+   "title": "Car crashes into house owned by Congressman Cleo Fields on Sunday morning",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "south-carolina-multi-vehicle-collision",
+   "title": "Two people killed in multi-vehicle collision in South Carolina, police say",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "northlink-christmas-disruption",
+   "title": "Possibility of NorthLink disruption over Christmas period",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "atlas-ocean-voyages-speakers",
+   "title": "Guest Speakers Announced for Atlas Ocean’s 2027 Cultural Expeditions",
+   "us": true
   }
  ],
  "morning_sent": true,
