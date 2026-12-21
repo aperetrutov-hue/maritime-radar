@@ -1,5 +1,5 @@
 {
- "ai_calls": 56,
+ "ai_calls": 59,
  "alerts": [],
  "blocked": [
   {
@@ -86,6 +86,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "21 Indian seafarers safe after Iraq drone attack; 19 safe after Red Sea tanker hit: Sonowal"
+  },
+  {
+   "conf": 90,
+   "reason": "Indian seafarers reported safe in active conflict zones (Red Sea and Iraq tanker operations)",
+   "title": "All 40 Indian seafarers across two commercial tankers—21 off Iraq and 19 in the Red Sea—are safe: Minister"
   }
  ],
  "items": [
@@ -403,6 +408,20 @@
    "story": "princes-highway-collision-cctv",
    "title": "CCTV Released in Princes Highway Collision Investigation",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 0,
+   "story": "oyarifa-madina-road-accident",
+   "title": "Oyarifa-Madina accident: One dead, another battles for life",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "uscgc-marvin-perrett-commissioned",
+   "title": "Coast Guard commissions fast response cutter USCGC Marvin Perrett, bound for San Juan",
+   "us": true
   }
  ],
  "morning_sent": false,

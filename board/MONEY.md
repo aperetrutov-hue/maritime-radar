@@ -1,4 +1,4 @@
-# News board — Mon 21 Dec 07:03 Vilnius
+# News board — Mon 21 Dec 07:32 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -32,10 +32,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 25 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMixwFBVV95cUxNUnlRMUhKVGR2ODhBUHNIbXE3THNsNVBsNDNNNnlnU0JpTG81NnZXSFp6ekRSdEhIc0tnWXh1bDZDNWRHNVlZaEM0RGVKZ1FGOFVuZVAyVlBMeGF1cFgtTDZMSmpYc1MzREFPdDBRWGNyTmxNX3djbkFCMDVXZmVxMG9OMDc2RjQzLVk2RXJySTZPazNfNDlDWlEtaThybFhpanByX1NPNy0xR1NsVkJzQXhkUXJxT1hzRFlYRWlHajZ2SFZycEFB?oc=5)
 - **47** 🇺🇸 **Michael Jordan patch card record sale** — An iconic 1998 Michael Jordan basketball card sells for a record US$5.55 million.
   - Angle: Iconic 1998 Michael Jordan Patch Card Sells for Record US$5.55M · Show: historic jordan card photos
-  - 3 outlets · first report 46 h ago · [news](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQ2hWZkdCYklxSnprdkpEX0FEVmZwSnU2Z0d1UEl0M0dVMTZsOHVuWGtMZ1l6MjNtejA2OW12NEhnSnJobnRkWVZYOUQ0UkxNV0NIRlY4azl6alZNOTVkR01SeTFBR2wzSklKUXItZ2FuNHVWdGwwMkdGallJcDg5ZTNTNm9CVHhzT2Nmd1hpYmNLeHlIY0RZa1lJSy1JU2ZMeWFGWHMyMHhzdw?oc=5)
-- **47** 🇺🇸 **Powerball winning numbers for Dec 19 2026** — State lotteries released winning numbers for the $64 million Powerball drawing on Saturday, Dec. 19, 2026.
-  - Angle: Powerball Winning Numbers for the $64 Million Jackpot on Dec. 19, 2026 · Show: lottery numbers graphic · Next: Next Powerball drawing
-  - 41 outlets · first report 47 h ago · [news](https://news.google.com/rss/articles/CBMixwFBVV95cUxNUnlRMUhKVGR2ODhBUHNIbXE3THNsNVBsNDNNNnlnU0JpTG81NnZXSFp6ekRSdEhIc0tnWXh1bDZDNWRHNVlZaEM0RGVKZ1FGOFVuZVAyVlBMeGF1cFgtTDZMSmpYc1MzREFPdDBRWGNyTmxNX3djbkFCMDVXZmVxMG9OMDc2RjQzLVk2RXJySTZPazNfNDlDWlEtaThybFhpanByX1NPNy0xR1NsVkJzQXhkUXJxT1hzRFlYRWlHajZ2SFZycEFB?oc=5)
+  - 3 outlets · first report 47 h ago · [news](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQ2hWZkdCYklxSnprdkpEX0FEVmZwSnU2Z0d1UEl0M0dVMTZsOHVuWGtMZ1l6MjNtejA2OW12NEhnSnJobnRkWVZYOUQ0UkxNV0NIRlY4azl6alZNOTVkR01SeTFBR2wzSklKUXItZ2FuNHVWdGwwMkdGallJcDg5ZTNTNm9CVHhzT2Nmd1hpYmNLeHlIY0RZa1lJSy1JU2ZMeWFGWHMyMHhzdw?oc=5)
 - **43** 🇺🇸 **Powerball winning numbers for Dec 19 2026** — The Powerball winning numbers for the $64 million jackpot on Saturday, Dec. 19, 2026, are announced with no jackpot winner.
   - Angle: Winning Powerball Numbers for the $64 Million Jackpot on Dec. 19, 2026 · Show: lottery numbers display
   - 22 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMixwFBVV95cUxNUnlRMUhKVGR2ODhBUHNIbXE3THNsNVBsNDNNNnlnU0JpTG81NnZXSFp6ekRSdEhIc0tnWXh1bDZDNWRHNVlZaEM0RGVKZ1FGOFVuZVAyVlBMeGF1cFgtTDZMSmpYc1MzREFPdDBRWGNyTmxNX3djbkFCMDVXZmVxMG9OMDc2RjQzLVk2RXJySTZPazNfNDlDWlEtaThybFhpanByX1NPNy0xR1NsVkJzQXhkUXJxT1hzRFlYRWlHajZ2SFZycEFB?oc=5)

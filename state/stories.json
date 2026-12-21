@@ -16947,40 +16947,6 @@
   "topic": "Helicopter hits tree",
   "us": true
  },
- "hialeah-bomb-threat-arrest": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -51,
-  "first_seen": "2026-12-14T05:20:24+00:00",
-  "headlines": [
-   "Man arrested after falsely reporting bomb inside car in Hialeah, prompting evacuations, police say"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-14T05:20:24+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOX2paY1JCV0ozWVFFOEVFa3RQV2RoNzVnSm04UWxLczNSSEhNLTA1dDFPQ21fY1h3RXViLXBHYVVFZ2JzOFhmX09uQ1NLdUtvcTJKWlZVRFl6dUZjdG1jSGVJckwxQ1JRWTVsYlVLQUZOWVhVWEt2R0Fxd2RfNTdiSjladlRNaU1qMXF0T0t4eDQzSElXS2ZDZTNGb29jVVR6UmxMcjM0eURadGNJbGtySXk0VEgxS0R3eVdWNGxuaHVDV2lYeFpicklhT1hTWm1ISVB2MVlDWm8?oc=5",
-   "published": "2026-12-13T23:44:53+00:00",
-   "title": "Man arrested after falsely reporting bomb inside car in Hialeah, prompting evacuations, police say"
-  },
-  "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOX2paY1JCV0ozWVFFOEVFa3RQV2RoNzVnSm04UWxLczNSSEhNLTA1dDFPQ21fY1h3RXViLXBHYVVFZ2JzOFhmX09uQ1NLdUtvcTJKWlZVRFl6dUZjdG1jSGVJckwxQ1JRWTVsYlVLQUZOWVhVWEt2R0Fxd2RfNTdiSjladlRNaU1qMXF0T0t4eDQzSElXS2ZDZTNGb29jVVR6UmxMcjM0eURadGNJbGtySXk0VEgxS0R3eVdWNGxuaHVDV2lYeFpicklhT1hTWm1ISVB2MVlDWm8?oc=5",
-  "names": [],
-  "one_line": "A man was arrested in Hialeah after falsely reporting a bomb inside a car.",
-  "recent": [
-   {
-    "published": "2026-12-13T23:44:53+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 5,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Man arrested after falsely reporting bomb inside car in Hialeah, prompting evacuations, police say",
-  "topic": "Hialeah bomb threat arrest",
-  "us": true
- },
  "higden-home-fire": {
   "alerted": null,
   "big_sent": false,
@@ -31071,6 +31037,33 @@
   "topic": "Overseas worker crash Australia",
   "us": false
  },
+ "oyarifa-madina-road-accident": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "first_seen": "2026-12-21T05:32:38+00:00",
+  "headlines": [
+   "Oyarifa-Madina accident: One dead, another battles for life"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-21T05:32:38+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMHMwX2Z4UXp5aFJSQXpFM1R3bVZvU1JwVlFfSm5RZy1yZTlWTzBCci1RV204cGQ4WEdhWkphUklDNE5kYUhxMmVLUkJoZnEtYnF0eFQxRG1kdjU4amZaWDc1M09VWEVBd1Z0ZWNBT1BWV1RHSE9ZTVpEazEySHN6cGRwWTlaNUwzRG42ZVJYMA?oc=5",
+   "published": "2026-12-20T13:19:39+00:00",
+   "title": "Oyarifa-Madina accident: One dead, another battles for life"
+  },
+  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMHMwX2Z4UXp5aFJSQXpFM1R3bVZvU1JwVlFfSm5RZy1yZTlWTzBCci1RV204cGQ4WEdhWkphUklDNE5kYUhxMmVLUkJoZnEtYnF0eFQxRG1kdjU4amZaWDc1M09VWEVBd1Z0ZWNBT1BWV1RHSE9ZTVpEazEySHN6cGRwWTlaNUwzRG42ZVJYMA?oc=5",
+  "names": [],
+  "one_line": "A road accident in Oyarifa-Madina leaves one person dead and another in critical condition.",
+  "recent": [],
+  "score": 0,
+  "sources": [
+   "MyJoyOnline"
+  ],
+  "title": "Oyarifa-Madina accident: One dead, another battles for life",
+  "topic": "Oyarifa-Madina road accident",
+  "us": false
+ },
  "pa-turnpike-tractor-trailer-crash": {
   "alerted": null,
   "big_sent": false,
@@ -32331,42 +32324,6 @@
   "title": "Philippines Suspends Ferry Master And Crew For 30 Days After Grounding With 345 Passengers",
   "topic": "Philippines ferry grounding suspension",
   "us": false
- },
- "phoenix-canal-body-recovery": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-14T05:20:24+00:00",
-  "brk_score": 15,
-  "eff": -41,
-  "first_seen": "2026-12-14T05:20:24+00:00",
-  "headlines": [
-   "Crews work to recover body from Phoenix canal"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-14T05:20:24+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQa2RxRE0wYlhpWGFMZzkyVTZnVGJkNk9Say1RM0V2azkxNUI5M0M2RE50TEt1VUNQc2xmS1I4WURYenVHcHFkekVSMkZnZG04OXlDelhYMFV4VnJNVm5wdTU1dWFEMzJ2emZ6RTR2S1dZQzhaLUdRRHp1dXZOSTVoZWc4eWZ1ZHkzcWVDcGRHeXdMVDFfY0NCaDFGX1V6ak1CM2c?oc=5",
-   "published": "2026-12-14T04:09:41+00:00",
-   "title": "Crews work to recover body from Phoenix canal"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQa2RxRE0wYlhpWGFMZzkyVTZnVGJkNk9Say1RM0V2azkxNUI5M0M2RE50TEt1VUNQc2xmS1I4WURYenVHcHFkekVSMkZnZG04OXlDelhYMFV4VnJNVm5wdTU1dWFEMzJ2emZ6RTR2S1dZQzhaLUdRRHp1dXZOSTVoZWc4eWZ1ZHkzcWVDcGRHeXdMVDFfY0NCaDFGX1V6ak1CM2c?oc=5",
-  "names": [],
-  "one_line": "Emergency crews worked to recover a body from a Phoenix canal.",
-  "recent": [
-   {
-    "published": "2026-12-14T04:09:41+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Crews work to recover body from Phoenix canal",
-  "topic": "Phoenix canal body recovery",
-  "us": true
  },
  "pierce-county-crash-fatality": {
   "alerted": null,
@@ -40267,34 +40224,6 @@
   "topic": "Teen arrested after fatal crash",
   "us": true
  },
- "teknaf-human-trafficking-rescue": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "eff": -26,
-  "first_seen": "2026-12-14T05:20:24+00:00",
-  "headlines": [
-   "Coast Guard, SRB rescue 67 from human trafficking in Teknaf"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-14T05:20:24+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZ0ZTdk9mcjBfTnFPcHlsTWVrTzU0SVEwbWlqdWpCQ3pZTDJUbV9mZUhSVktkQk13bk8xanJTTVgxdW16V3hmOUtBeWRUeTdVdERKLWZYWWFhWTRYR0ZPVXRQSTdCLUgtSlRKTG1Pc252Z0E2alU2WkhVXzdqajhOMw?oc=5",
-   "published": "2026-12-13T09:08:12+00:00",
-   "title": "Coast Guard, SRB rescue 67 from human trafficking in Teknaf"
-  },
-  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZ0ZTdk9mcjBfTnFPcHlsTWVrTzU0SVEwbWlqdWpCQ3pZTDJUbV9mZUhSVktkQk13bk8xanJTTVgxdW16V3hmOUtBeWRUeTdVdERKLWZYWWFhWTRYR0ZPVXRQSTdCLUgtSlRKTG1Pc252Z0E2alU2WkhVXzdqajhOMw?oc=5",
-  "names": [],
-  "one_line": "The Bangladesh Coast Guard rescued 67 victims from a human trafficking ring in Teknaf.",
-  "recent": [],
-  "score": 30,
-  "sources": [
-   "Daily Times Of Bangladesh"
-  ],
-  "title": "Coast Guard, SRB rescue 67 from human trafficking in Teknaf",
-  "topic": "Coast Guard human trafficking rescue",
-  "us": false
- },
  "teknaf-yaba-pills-seizure": {
   "alerted": null,
   "big_sent": false,
@@ -42846,6 +42775,39 @@
   ],
   "title": "Coast Guard urges Bay Area residents, mariners to prepare for king tides, hazardous surf",
   "topic": "Coast Guard hazardous surf warning",
+  "us": true
+ },
+ "uscgc-marvin-perrett-commissioned": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-21T05:32:38+00:00",
+  "headlines": [
+   "Coast Guard commissions fast response cutter USCGC Marvin Perrett, bound for San Juan"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-21T05:32:38+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBybHJrZE9ocExWMGpsLTUwRlJKQU9HeHJQSGlIN3cxZkw3ZmtoTHJwdm5SamlUTG5rSjFtTlJWM2NJRGt1QlFNMHZmVnVVZnBCQjhfT0x3QmVZRV9uRGRjYWotZDBZejJ2QzU4b3hmNnZldm92Wnc?oc=5",
+   "published": "2026-12-21T04:02:49+00:00",
+   "title": "Coast Guard commissions fast response cutter USCGC Marvin Perrett, bound for San Juan"
+  },
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBybHJrZE9ocExWMGpsLTUwRlJKQU9HeHJQSGlIN3cxZkw3ZmtoTHJwdm5SamlUTG5rSjFtTlJWM2NJRGt1QlFNMHZmVnVVZnBCQjhfT0x3QmVZRV9uRGRjYWotZDBZejJ2QzU4b3hmNnZldm92Wnc?oc=5",
+  "names": [],
+  "one_line": "The United States Coast Guard commissions the fast response cutter USCGC Marvin Perrett, bound for San Juan.",
+  "recent": [
+   {
+    "published": "2026-12-21T04:02:49+00:00",
+    "source": "United States Coast Guard News (.mil)",
+    "trade": false
+   }
+  ],
+  "score": 35,
+  "sources": [
+   "United States Coast Guard News (.mil)"
+  ],
+  "title": "Coast Guard commissions fast response cutter USCGC Marvin Perrett, bound for San Juan",
+  "topic": "Coast Guard commissions new cutter",
   "us": true
  },
  "uss-abraham-lincoln-maintenance-arrival": {
