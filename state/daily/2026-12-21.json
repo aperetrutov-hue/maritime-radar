@@ -1,5 +1,5 @@
 {
- "ai_calls": 259,
+ "ai_calls": 260,
  "alerts": [],
  "blocked": [
   {
@@ -1536,6 +1536,69 @@
    "score": 15,
    "story": "oceania-marina-europe-program",
    "title": "Marina Joining Allura for Oceania’s Year-Round 2028-29 Europe Program",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "margaritaville-at-sea-beachcomber-miami",
+   "title": "Margaritaville at Sea's Beachcomber Sails Transatlantic to Miami for Debut",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "cedar-cove-cargo-ship-scrapping",
+   "title": "Weather is having an impact on scrapping the final portion of a grounded cargo ship in Cedar Cove",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "jeff-bezos-yacht-koru-australia",
+   "title": "After stealing the limelight for three consecutive New Year's Eves in St. Barts, Jeff Bezos' $500 million yacht Koru is more than 10,500 miles away in Australia, giving other billionaires' superyachts a chance to shine in the Caribbean",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "nausicaa-superyacht-charter",
+   "title": "A Japanese billionaire spent 13 years building his $500 million Nausicaä superyacht, and just months after taking delivery, he is offering the 375-foot vessel for charter at $3 million a week, giving 18 guests a $13 million submarine, Kusama pumpkins, and a gl",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "china-deep-submersible-tests",
+   "title": "China's upgraded Jiaolong submersible completes 7,000-meter-class sea trials #CoolChina",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "europa-2-kenya-maiden-arrival",
+   "title": "Maiden Arrival in Kenya Highlights Cruise Opportunities for East Africa",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "marseille-fos-shore-power-drydock",
+   "title": "Maseille Fos Extends First Shore Power to Dry Dock for AIDA Overhaul",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "carnival-liberty-year-round-brooklyn",
+   "title": "Carnival Cruise Line to Sail Year-Round From Brooklyn for the First Time",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "wind-surf-dry-dock-renovation",
+   "title": "Windstar Unveils Wind Surf’s New Look After Her Largest Dry Dock",
    "us": false
   }
  ],

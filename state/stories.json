@@ -2895,46 +2895,6 @@
   "topic": "Banderas Bay rock removal order",
   "us": false
  },
- "bangladesh-coast-guard-battery-scrap": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-14T15:20:41+00:00",
-  "brk_score": 20,
-  "eff": -41,
-  "first_seen": "2026-12-13T18:23:39+00:00",
-  "headlines": [
-   "Coast Guard seizes Tk31.5 lakh battery scrap near Patenga",
-   "Four detained with 15 tonnes of battery scrap in Chattogram ​",
-   "Battery scrap worth Tk 31.5 lakh seized in Patenga, 4 held"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-14T15:20:41+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFA0V2JMRVpEQzBWdVpxM0ZWX1liNF9vaVFDczkwelBZOU9FZ0luTlZIY29XeWFyWlVGX1Z5alo2bWE3WlI5Uk9LYUNR?oc=5",
-   "published": "2026-12-14T13:57:25+00:00",
-   "title": "Battery scrap worth Tk 31.5 lakh seized in Patenga, 4 held"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFA0V2JMRVpEQzBWdVpxM0ZWX1liNF9vaVFDczkwelBZOU9FZ0luTlZIY29XeWFyWlVGX1Z5alo2bWE3WlI5Uk9LYUNR?oc=5",
-  "names": [],
-  "one_line": "Authorities seized battery scrap worth 31.5 lakh taka and arrested four people in Patenga.",
-  "recent": [
-   {
-    "published": "2026-12-14T13:57:25+00:00",
-    "source": "Daily Observer",
-    "trade": false
-   }
-  ],
-  "score": 20,
-  "sources": [
-   "Daily Times Of Bangladesh",
-   "dailycountrytodaybd.com",
-   "Daily Observer"
-  ],
-  "title": "Battery scrap worth Tk 31.5 lakh seized in Patenga, 4 held",
-  "topic": "Coast Guard seizes battery scrap",
-  "us": false
- },
  "bangladesh-ferry-capsize-death-toll": {
   "alerted": null,
   "big_sent": false,
@@ -6278,6 +6238,35 @@
   "topic": "Carnival Liberty Brooklyn homeport",
   "us": true
  },
+ "carnival-liberty-year-round-brooklyn": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-21T15:38:47+00:00",
+  "headlines": [
+   "Carnival Cruise Line to Sail Year-Round From Brooklyn for the First Time"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-21T15:38:47+00:00",
+  "latest": {
+   "link": "https://maritime-executive.com/article/carnival-cruise-line-to-sail-year-round-from-brooklyn-for-the-first-time",
+   "published": "2026-12-20T14:29:30+00:00",
+   "title": "Carnival Cruise Line to Sail Year-Round From Brooklyn for the First Time"
+  },
+  "link": "https://maritime-executive.com/article/carnival-cruise-line-to-sail-year-round-from-brooklyn-for-the-first-time",
+  "names": [
+   "Carnival Liberty"
+  ],
+  "one_line": "Carnival Cruise Line announces that Carnival Liberty will sail year-round from Brooklyn for the first time.",
+  "recent": [],
+  "score": 35,
+  "sources": [
+   "The Maritime Executive"
+  ],
+  "title": "Carnival Cruise Line to Sail Year-Round From Brooklyn for the First Time",
+  "topic": "Carnival Liberty year-round Brooklyn",
+  "us": true
+ },
  "carnival-luminosa-brisbane-summer-season": {
   "alerted": null,
   "big_sent": false,
@@ -6504,6 +6493,39 @@
   "title": "CDC reports oyster outbreak is over",
   "topic": "CDC oyster outbreak over",
   "us": true
+ },
+ "cedar-cove-cargo-ship-scrapping": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-21T15:38:47+00:00",
+  "headlines": [
+   "Weather is having an impact on scrapping the final portion of a grounded cargo ship in Cedar Cove"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-21T15:38:47+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPUEpDbU9LLUZiV3J4RlU4NExzQzFiZE5QR2FBMVpYQk1PWHM2eWFVYzZ1VVYxS2M2ZEtMcTJ0a3gtdHNVWTZjV2tkTlVqbmJNS1Q4Z3VYN0gwVFUyRGota2hXSm1MMzNBM2MzaFY5eEJJejVQZ2E1RS03LVN0dU1YaDQ3bHZ3RERhOGt4NXZLUXJaUWxoVW1BUHVKbWJaN1I0bWY3V2o0NlFIT1dWSmVOWEUyLV9MOXd3T3Flc3JYWElPYjZCVUk1YlVB?oc=5",
+   "published": "2026-12-21T15:34:25+00:00",
+   "title": "Weather is having an impact on scrapping the final portion of a grounded cargo ship in Cedar Cove"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPUEpDbU9LLUZiV3J4RlU4NExzQzFiZE5QR2FBMVpYQk1PWHM2eWFVYzZ1VVYxS2M2ZEtMcTJ0a3gtdHNVWTZjV2tkTlVqbmJNS1Q4Z3VYN0gwVFUyRGota2hXSm1MMzNBM2MzaFY5eEJJejVQZ2E1RS03LVN0dU1YaDQ3bHZ3RERhOGt4NXZLUXJaUWxoVW1BUHVKbWJaN1I0bWY3V2o0NlFIT1dWSmVOWEUyLV9MOXd3T3Flc3JYWElPYjZCVUk1YlVB?oc=5",
+  "names": [],
+  "one_line": "Bad weather impacts the scrapping of the final portion of a grounded cargo ship in Cedar Cove.",
+  "recent": [
+   {
+    "published": "2026-12-21T15:34:25+00:00",
+    "source": "100.1 BayFM",
+    "trade": false
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "100.1 BayFM"
+  ],
+  "title": "Weather is having an impact on scrapping the final portion of a grounded cargo ship in Cedar Cove",
+  "topic": "Cargo ship scrapping weather delay",
+  "us": false
  },
  "celebrity-carnival-ships-close-encounter": {
   "alerted": null,
@@ -7105,19 +7127,19 @@
   "breaking": false,
   "first_seen": "2026-12-21T10:37:21+00:00",
   "headlines": [
-   "China's upgraded manned submersible completes 7,000-meter-class dive tests",
    "China's manned deep-sea submersible completes 7,000-meter sea trials",
    "China's upgraded submersible completes 7,000-meter dive tests",
    "Xinhua News | China's manned deep-sea submersible completes 7,000-meter sea trials",
    "Research vessel returns after Jiaolong’s two dives below 7,000 meters",
-   "China's upgraded Jiaolong submersible completes 7,000-meter-class sea trials"
+   "China's upgraded Jiaolong submersible completes 7,000-meter-class sea trials",
+   "China's upgraded Jiaolong submersible completes 7,000-meter-class sea trials #CoolChina"
   ],
   "hot": null,
-  "last_seen": "2026-12-21T15:18:43+00:00",
+  "last_seen": "2026-12-21T15:38:47+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOeVR4VmsxUkhyWUhxMV9FcWM1WkFlZUx2dW1xQjEtaVR2QWszRjVIV1F2RHpYbG1iWWN0eGZfVmRHbUlhS1lwNXRHY1FQUEZ5MFVtV3VyUElUNjdGOC1pZWRJdzVFU0Z4dU54ekppMEUwN0FJdDdneEYzYmhOVE0wNzhvOUtvdTlHWnYxMVUtckg0V1BoUzEtQ1NKcGYwRXUyTUNGbGllRThvZjZKcklZZEVaRVVXRGQxZWtTTmtBMEo5cmpoWWUtZVhOWVlOZw?oc=5",
-   "published": "2026-12-21T14:52:42+00:00",
-   "title": "China's upgraded Jiaolong submersible completes 7,000-meter-class sea trials"
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAwZE5GNHNyQndWQmNLRzllaUNaU2lpU2JLcDBBQmZtcmpfOHZVV2M1WlY1Ul9QbDdkM1ZGVjNvS2RuOEhKVkwzT2tQVkRkaDR4elZ3V1pOZjhabE05WjlTMNIBXEFVX3lxTE80b09TNUh3LUhFUVpxcUJlVXdiSnVOUmtoaE1NdjVTNWI2QTFrcG9MYURlSk56WmtUODhobmgwUlhKUGR6dnctaEl3TkxmbVFmYkJMeUhGNE5GMF9D?oc=5",
+   "published": "2026-12-21T15:20:00+00:00",
+   "title": "China's upgraded Jiaolong submersible completes 7,000-meter-class sea trials #CoolChina"
   },
   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9FeDZiWGJSUXotcFFLWEtscGlqNXM3TmZoMXdxa1Y4UElUeWFRVmx0N2NWQnBZU2dQb0VvbUxvUzhwb1VhdjhvOWxNRUJCU0QtMFcyTGhYbUQyQnJqRWR4SDd6OFNxaWh0c05SY2dza3luY3lWRHNkWUxKNk1zUQ?oc=5",
   "names": [
@@ -7154,6 +7176,11 @@
     "published": "2026-12-21T14:52:42+00:00",
     "source": "CGTN",
     "trade": false
+   },
+   {
+    "published": "2026-12-21T15:20:00+00:00",
+    "source": "Modern Ghana",
+    "trade": false
    }
   ],
   "score": 40,
@@ -7162,7 +7189,8 @@
    "China Daily",
    "CGTN",
    "Xinhua",
-   "Global Times"
+   "Global Times",
+   "Modern Ghana"
   ],
   "title": "China's manned deep-sea submersible completes 7,000-meter sea trials",
   "topic": "China deep submersible dive tests",
@@ -12685,6 +12713,41 @@
   "topic": "Winter weather preparation",
   "us": true
  },
+ "europa-2-kenya-maiden-arrival": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-21T15:38:47+00:00",
+  "headlines": [
+   "Maiden Arrival in Kenya Highlights Cruise Opportunities for East Africa"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-21T15:38:47+00:00",
+  "latest": {
+   "link": "https://maritime-executive.com/article/maiden-arrival-in-kenya-highlights-cruise-opportunities-for-east-africa",
+   "published": "2026-12-21T15:37:13+00:00",
+   "title": "Maiden Arrival in Kenya Highlights Cruise Opportunities for East Africa"
+  },
+  "link": "https://maritime-executive.com/article/maiden-arrival-in-kenya-highlights-cruise-opportunities-for-east-africa",
+  "names": [
+   "Europa 2"
+  ],
+  "one_line": "Luxury cruise ship Europa 2 arrives in Kenya for the first time, boosting East African cruise tourism.",
+  "recent": [
+   {
+    "published": "2026-12-21T15:37:13+00:00",
+    "source": "The Maritime Executive",
+    "trade": true
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "The Maritime Executive"
+  ],
+  "title": "Maiden Arrival in Kenya Highlights Cruise Opportunities for East Africa",
+  "topic": "Europa 2 cruise maiden arrival Kenya",
+  "us": false
+ },
  "europe-cocaine-tsunami-seizures": {
   "alerted": null,
   "big_sent": false,
@@ -14934,34 +14997,6 @@
   "title": "Authorities: Galena-area fire damages residence, kills dog",
   "topic": "Galena area house fire",
   "us": true
- },
- "galicia-plane-crash-sunken-tecnam": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "eff": -16,
-  "first_seen": "2026-12-14T15:20:41+00:00",
-  "headlines": [
-   "Galicia Plane Crash: Three Found Inside Sunken Tecnam"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-14T15:20:41+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Nc0MzbzBTS3MySzloQm0yRmFlUFpPSTctYk1FeUd0eW10RXBRZ3dObTA2Rlpld2lqa1Vkd2drM1F1SWJVVGpVdUZmUUc3cTNMbFNoSXBhOGNibmNfSmotMnd5SVVTak5Z?oc=5",
-   "published": "2026-12-13T21:49:33+00:00",
-   "title": "Galicia Plane Crash: Three Found Inside Sunken Tecnam"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Nc0MzbzBTS3MySzloQm0yRmFlUFpPSTctYk1FeUd0eW10RXBRZ3dObTA2Rlpld2lqa1Vkd2drM1F1SWJVVGpVdUZmUUc3cTNMbFNoSXBhOGNibmNfSmotMnd5SVVTak5Z?oc=5",
-  "names": [],
-  "one_line": "Three bodies were found inside a sunken Tecnam plane following a crash in Galicia.",
-  "recent": [],
-  "score": 45,
-  "sources": [
-   "Aviation Nepal"
-  ],
-  "title": "Galicia Plane Crash: Three Found Inside Sunken Tecnam",
-  "topic": "Galicia plane crash wreckage",
-  "us": false
  },
  "gambia-migrants-day-memorial": {
   "alerted": null,
@@ -20921,6 +20956,41 @@
   "topic": "Jaw patient medical abandonment fears",
   "us": false
  },
+ "jeff-bezos-yacht-koru-australia": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-21T15:38:47+00:00",
+  "headlines": [
+   "After stealing the limelight for three consecutive New Year's Eves in St. Barts, Jeff Bezos' $500 million yacht Koru is more than 10,500 miles away in Australia, giving other billionaires' superyachts a chance to shine in the Caribbean"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-21T15:38:47+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTzNiYkxNWDF4RlRpajFwMmhnMVkyWHhxN0NmdE05cVllZHNGd25HcVNBOTlRVzdZQXBEb0N6eERWZmw1VzBWZGZtaVhGZmMzUU5yREJtbzE3RkZLUldpYmNUdjg5c0U3Vk45QzZ1b1hYc0FNVjhYbFV5QURSdnh1LQ?oc=5",
+   "published": "2026-12-21T13:47:07+00:00",
+   "title": "After stealing the limelight for three consecutive New Year's Eves in St. Barts, Jeff Bezos' $500 million yacht Koru is more than 10,500 miles away in Australia, giving other billionaires' superyachts a chance to shine in the Caribbean"
+  },
+  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTzNiYkxNWDF4RlRpajFwMmhnMVkyWHhxN0NmdE05cVllZHNGd25HcVNBOTlRVzdZQXBEb0N6eERWZmw1VzBWZGZtaVhGZmMzUU5yREJtbzE3RkZLUldpYmNUdjg5c0U3Vk45QzZ1b1hYc0FNVjhYbFV5QURSdnh1LQ?oc=5",
+  "names": [
+   "Koru"
+  ],
+  "one_line": "Jeff Bezos's superyacht Koru is located in Australia instead of St. Barts for New Year's Eve.",
+  "recent": [
+   {
+    "published": "2026-12-21T13:47:07+00:00",
+    "source": "Luxurylaunches",
+    "trade": false
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "Luxurylaunches"
+  ],
+  "title": "After stealing the limelight for three consecutive New Year's Eves in St. Barts, Jeff Bezos' $500 million yacht Koru is more than 10,500 miles away in Australia, giving other billionaires' superyachts a chance to shine in the Caribbean",
+  "topic": "Superyacht Koru in Australia",
+  "us": false
+ },
  "jema-market-fuel-tanker-explosion": {
   "alerted": null,
   "big_sent": false,
@@ -24765,6 +24835,35 @@
   "topic": "Margaritaville at Sea makeover",
   "us": true
  },
+ "margaritaville-at-sea-beachcomber-miami": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-21T15:38:47+00:00",
+  "headlines": [
+   "Margaritaville at Sea's Beachcomber Sails Transatlantic to Miami for Debut"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-21T15:38:47+00:00",
+  "latest": {
+   "link": "https://maritime-executive.com/article/margaritaville-at-sea-s-beachcomber-sails-transatlantic-to-miami-for-debut",
+   "published": "2026-12-20T16:10:18+00:00",
+   "title": "Margaritaville at Sea's Beachcomber Sails Transatlantic to Miami for Debut"
+  },
+  "link": "https://maritime-executive.com/article/margaritaville-at-sea-s-beachcomber-sails-transatlantic-to-miami-for-debut",
+  "names": [
+   "Beachcomber"
+  ],
+  "one_line": "Margaritaville at Sea's newest and largest ship, Beachcomber, sails across the Atlantic to Miami for its debut.",
+  "recent": [],
+  "score": 45,
+  "sources": [
+   "The Maritime Executive"
+  ],
+  "title": "Margaritaville at Sea's Beachcomber Sails Transatlantic to Miami for Debut",
+  "topic": "Beachcomber transatlantic delivery",
+  "us": true
+ },
  "marietta-fiery-i75-crash": {
   "alerted": null,
   "big_sent": false,
@@ -25032,6 +25131,39 @@
   "title": "Marksheffel Road project finished four years early",
   "topic": "Road project finished early",
   "us": true
+ },
+ "marseille-fos-shore-power-drydock": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-21T15:38:47+00:00",
+  "headlines": [
+   "Maseille Fos Extends First Shore Power to Dry Dock for AIDA Overhaul"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-21T15:38:47+00:00",
+  "latest": {
+   "link": "https://maritime-executive.com/article/maseille-fos-extends-first-shore-power-to-dry-dock-for-aida-overhaul",
+   "published": "2026-12-21T15:33:35+00:00",
+   "title": "Maseille Fos Extends First Shore Power to Dry Dock for AIDA Overhaul"
+  },
+  "link": "https://maritime-executive.com/article/maseille-fos-extends-first-shore-power-to-dry-dock-for-aida-overhaul",
+  "names": [],
+  "one_line": "The Port of Marseille Fos extends shore power capabilities to a dry dock for cruise ship overhauls.",
+  "recent": [
+   {
+    "published": "2026-12-21T15:33:35+00:00",
+    "source": "The Maritime Executive",
+    "trade": true
+   }
+  ],
+  "score": 20,
+  "sources": [
+   "The Maritime Executive"
+  ],
+  "title": "Maseille Fos Extends First Shore Power to Dry Dock for AIDA Overhaul",
+  "topic": "Marseille Fos shore power drydock",
+  "us": false
  },
  "martins-ferry-basketball-broadcast": {
   "alerted": null,
@@ -27986,6 +28118,41 @@
   "title": "2 pedestrians struck, killed by vehicles in Nassau and Suffolk, police say",
   "topic": "Pedestrian vehicle collision",
   "us": true
+ },
+ "nausicaa-superyacht-charter": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-21T15:38:47+00:00",
+  "headlines": [
+   "A Japanese billionaire spent 13 years building his $500 million Nausicaä superyacht, and just months after taking delivery, he is offering the 375-foot vessel for charter at $3 million a week, giving 18 guests a $13 million submarine, Kusama pumpkins, and a gl"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-21T15:38:47+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNc2ttaGJnQXdtLWdGWTJ4aWRrQ3dpbkJBNzB3Sk8yTHpQN0dKMFNIenE5ZkZQSzl5R3U5aUxPaFQzeXVxWVo1RW1kV09PMWJBU0xMRXo3WnNQWjFISXNMekJNcXJMNEpNdXEzc2ZJMWk2aEpGWTNtR0t4UWhSTmg4bF9KTUEzR0E?oc=5",
+   "published": "2026-12-21T13:08:27+00:00",
+   "title": "A Japanese billionaire spent 13 years building his $500 million Nausicaä superyacht, and just months after taking delivery, he is offering the 375-foot vessel for charter at $3 million a week, giving 18 guests a $13 million submarine, Kusama pumpkins, and a gl"
+  },
+  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNc2ttaGJnQXdtLWdGWTJ4aWRrQ3dpbkJBNzB3Sk8yTHpQN0dKMFNIenE5ZkZQSzl5R3U5aUxPaFQzeXVxWVo1RW1kV09PMWJBU0xMRXo3WnNQWjFISXNMekJNcXJMNEpNdXEzc2ZJMWk2aEpGWTNtR0t4UWhSTmg4bF9KTUEzR0E?oc=5",
+  "names": [
+   "Nausicaä"
+  ],
+  "one_line": "A newly delivered 375-foot superyacht is offered for charter at $3 million a week.",
+  "recent": [
+   {
+    "published": "2026-12-21T13:08:27+00:00",
+    "source": "Luxurylaunches",
+    "trade": false
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "Luxurylaunches"
+  ],
+  "title": "A Japanese billionaire spent 13 years building his $500 million Nausicaä superyacht, and just months after taking delivery, he is offering the 375-foot vessel for charter at $3 million a week, giving 18 guests a $13 million submarine, Kusama pumpkins, and a gl",
+  "topic": "Nausicaa superyacht charter",
+  "us": false
  },
  "nauta-air-110-ammonite-delivery": {
   "alerted": null,
@@ -34977,40 +35144,6 @@
   "title": "A Rusty Junkyard Small-Block Chevy Got a 6-71 Blower, and He Calls It ‘Pretty Healthy’",
   "topic": "Small block Chevy blower",
   "us": true
- },
- "saab-cb90-cx-combat-boat-delivery": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -36,
-  "first_seen": "2026-12-14T15:20:41+00:00",
-  "headlines": [
-   "Saab hands over first CB90 CX combat boat"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-14T15:20:41+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9kTHpYVHlLUkNfWGthRS1JY2VDSDZ6NnFRU1JLeThjQmJKZ3lYWm9xZHY2elRfb2pOT0h0MzMtUVBlSkNfS29qVEd2ZXdUWDdZbm5TN1NHSjN2VlBKYVM2Ny1CbXRQTVlhX0VCbzlXLUlodm5fMDZGOGRkUWlkUQ?oc=5",
-   "published": "2026-12-14T15:02:23+00:00",
-   "title": "Saab hands over first CB90 CX combat boat"
-  },
-  "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9kTHpYVHlLUkNfWGthRS1JY2VDSDZ6NnFRU1JLeThjQmJKZ3lYWm9xZHY2elRfb2pOT0h0MzMtUVBlSkNfS29qVEd2ZXdUWDdZbm5TN1NHSjN2VlBKYVM2Ny1CbXRQTVlhX0VCbzlXLUlodm5fMDZGOGRkUWlkUQ?oc=5",
-  "names": [],
-  "one_line": "Saab has handed over the first CB90 CX combat boat.",
-  "recent": [
-   {
-    "published": "2026-12-14T15:02:23+00:00",
-    "source": "Marine Log",
-    "trade": false
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "Marine Log"
-  ],
-  "title": "Saab hands over first CB90 CX combat boat",
-  "topic": "Saab CB90 CX delivery",
-  "us": false
  },
  "saam-atalaya-panama-fleet": {
   "alerted": null,
@@ -44685,6 +44818,35 @@
   ],
   "title": "Driver in Wimbledon school crash denies charges three years after deaths of two girls",
   "topic": "Wimbledon school crash trial",
+  "us": false
+ },
+ "wind-surf-dry-dock-renovation": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-21T15:38:47+00:00",
+  "headlines": [
+   "Windstar Unveils Wind Surf’s New Look After Her Largest Dry Dock"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-21T15:38:47+00:00",
+  "latest": {
+   "link": "https://maritime-executive.com/article/windstar-unveils-wind-surfs-new-look-after-her-largest-dry-dock",
+   "published": "2026-12-20T13:32:50+00:00",
+   "title": "Windstar Unveils Wind Surf’s New Look After Her Largest Dry Dock"
+  },
+  "link": "https://maritime-executive.com/article/windstar-unveils-wind-surfs-new-look-after-her-largest-dry-dock",
+  "names": [
+   "Wind Surf"
+  ],
+  "one_line": "Windstar unveils Wind Surf's new look following its largest dry dock overhaul.",
+  "recent": [],
+  "score": 25,
+  "sources": [
+   "The Maritime Executive"
+  ],
+  "title": "Windstar Unveils Wind Surf’s New Look After Her Largest Dry Dock",
+  "topic": "Wind Surf dry dock renovation",
   "us": false
  },
  "wind-surf-drydock-refurbishment": {
