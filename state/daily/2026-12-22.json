@@ -1,0 +1,106 @@
+{
+ "ai_calls": 2,
+ "alerts": [],
+ "blocked": [
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Houthi Strike Kills One Worker at Saudi Port of Jazan"
+  }
+ ],
+ "items": [
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "mansehra-gas-leak-deaths",
+   "title": "Man and Wife Die After Gas Leak in Mansehra Home",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "texas-driver-sentenced-cycling-crash",
+   "title": "Driver sentenced to spend every Christmas in jail after fatal North Texas cycling crash",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "massachusetts-grounded-vessel-rescue",
+   "title": "Coast Guard rescues sailboat off coast of Maine",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "titanique-live-capture-movie",
+   "title": "Titanique’s Original Broadway Cast to Reunite for Big-Screen Adaptation of Céline Dion Musical",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "hudson-valley-storm-travel-disruption",
+   "title": "STORM WATCH: Mostly cloudy Tuesday before pre-holiday storm disrupts travel for the Hudson Valley",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "nantucket-air-ambulance-crash",
+   "title": "Air ambulance reported electrical problems moments before crashing into ocean near Nantucket",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "poseidon-vs-quark-expeditions",
+   "title": "Poseidon Expeditions vs Quark Expeditions",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 5,
+   "story": "troy-ny-woman-fall",
+   "title": "79-year-old woman conscious after fall at Shepherd Lane, Troy NY",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 50,
+   "story": "massachusetts-grounded-vessel-rescue",
+   "title": "Coast Guard rescues historic ship flooding off Maine coast",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "queensferry-waste-site-fire-investigation",
+   "title": "Queensferry waste site investigation continues two years after devastating fire",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "cruise-passenger-overboard-legal-advice",
+   "title": "Chalik & Chalik Urges Independent Investigations After Cruise Ship Overboard Incidents",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "seattle-airport-snow-disruption",
+   "title": "Heavy Snow Disrupts Flights at Seattle Airport",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "carnival-cruise-high-prices-bookings",
+   "title": "Carnival announces nearly two-thirds of 2027 cruises already sold — despite ‘historic high prices’",
+   "us": true
+  }
+ ],
+ "morning_sent": false,
+ "yt_searches": 0
+}
