@@ -1,5 +1,5 @@
 {
- "ai_calls": 115,
+ "ai_calls": 116,
  "alerts": [],
  "blocked": [
   {
@@ -784,6 +784,27 @@
    "score": 85,
    "story": "indonesia-ferry-capsizes",
    "title": "Indonesia lists 180 missing on doomed ferry, launches underwater search",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "mediterranean-migrant-boat-rescue-dec-2026",
+   "title": "SOS Mediterranee rescues 113 people across three operations",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 60,
+   "story": "quang-ngai-grounded-cargo-ship",
+   "title": "Grounded cargo ship poses oil spill risk in Quang Ngai",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "tonga-cruise-ship-emergency-stop",
+   "title": "Cruise ship patient transfer footage emerges as Tonga’s Sunday laws face renewed scrutiny",
    "us": false
   }
  ],

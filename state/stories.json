@@ -9491,49 +9491,6 @@
   "topic": "Containership Ambition aground Western Scheldt",
   "us": false
  },
- "containership-stabilized-kenya": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-14T09:41:45+00:00",
-  "brk_score": 55,
-  "eff": -9,
-  "first_seen": "2026-12-14T06:08:54+00:00",
-  "headlines": [
-   "Containership stabilized after listing off Kenya",
-   "Container ship lists off Lamu, loses containers overboard"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-14T09:41:45+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOR1NXWlV3UHd5VnVJZU13UU9EU1JHVU40a1k1ZXI3ellfNHpoMmJlVGFqam45T0syMG1CeXp0S0pqYVl1SFd1TjZEc0R0cFlWc0dnY3E1bEdwN2xtYnNnQzhFRW9RYzNqM1Y2bFhDZVd6NVhFNjZQaWl0cVA3ZndyRTYzcHpMWjJENWdSODF3al85OEFQd2U1WWloLTdWLWFYampj?oc=5",
-   "published": "2026-12-14T09:29:13+00:00",
-   "title": "Container ship lists off Lamu, loses containers overboard"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOR1NXWlV3UHd5VnVJZU13UU9EU1JHVU40a1k1ZXI3ellfNHpoMmJlVGFqam45T0syMG1CeXp0S0pqYVl1SFd1TjZEc0R0cFlWc0dnY3E1bEdwN2xtYnNnQzhFRW9RYzNqM1Y2bFhDZVd6NVhFNjZQaWl0cVA3ZndyRTYzcHpMWjJENWdSODF3al85OEFQd2U1WWloLTdWLWFYampj?oc=5",
-  "names": [],
-  "one_line": "A container ship develops a severe list and loses containers overboard off the coast of Lamu.",
-  "recent": [
-   {
-    "published": "2026-12-14T06:08:08+00:00",
-    "source": "Insurance Marine News",
-    "trade": true
-   },
-   {
-    "published": "2026-12-14T09:29:13+00:00",
-    "source": "WorldCargo News",
-    "trade": false
-   }
-  ],
-  "score": 55,
-  "sources": [
-   "Insurance Marine News",
-   "WorldCargo News"
-  ],
-  "title": "Container ship lists off Lamu, loses containers overboard",
-  "topic": "Containership stabilized off Kenya",
-  "us": false
- },
  "contships-feeder-container-ships-order": {
   "alerted": null,
   "big_sent": false,
@@ -12183,42 +12140,6 @@
   ],
   "title": "Dutch builder to supply new landing craft for Netherlands Marine Corps",
   "topic": "New landing craft procurement",
-  "us": false
- },
- "dutch-containership-sandbank-grounding": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-14T09:25:06+00:00",
-  "brk_score": 65,
-  "eff": 1,
-  "first_seen": "2026-12-14T09:25:06+00:00",
-  "headlines": [
-   "Giant container ship refloated after running aground on sandbank"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-14T09:25:06+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSnpuSUNjZHZLOGRfNGZFV3Vyb3VKUzF4TXM5eGhBM05pbmsyaWZxUkFTWVg3ZzJZU1hyelRoLU9CZGx4ZnB3WjNtMWpYVjMtdFhxVWxET1lGZExsRlVFams3a3pMS3RmdUdlbDNMQmhNSS0zZFp3ajlmUDhvMDFnZXZEUjBvZ01tUDdSMEtyOGtEUFBUM1ctY1k1NnNzOFU?oc=5",
-   "published": "2026-12-14T09:14:41+00:00",
-   "title": "Giant container ship refloated after running aground on sandbank"
-  },
-  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSnpuSUNjZHZLOGRfNGZFV3Vyb3VKUzF4TXM5eGhBM05pbmsyaWZxUkFTWVg3ZzJZU1hyelRoLU9CZGx4ZnB3WjNtMWpYVjMtdFhxVWxET1lGZExsRlVFams3a3pMS3RmdUdlbDNMQmhNSS0zZFp3ajlmUDhvMDFnZXZEUjBvZ01tUDdSMEtyOGtEUFBUM1ctY1k1NnNzOFU?oc=5",
-  "names": [],
-  "one_line": "A giant container ship has been refloated after running aground on a sandbank in Dutch waters.",
-  "recent": [
-   {
-    "published": "2026-12-14T09:14:41+00:00",
-    "source": "DutchNews.nl",
-    "trade": false
-   }
-  ],
-  "score": 65,
-  "sources": [
-   "DutchNews.nl"
-  ],
-  "title": "Giant container ship refloated after running aground on sandbank",
-  "topic": "Container ship refloated sandbank",
   "us": false
  },
  "eagles-notebook-injuries": {
@@ -15476,42 +15397,6 @@
   ],
   "title": "106 years on the seabed: new dispute over an imperial German U-boat",
   "topic": "Imperial German U-boat dispute",
-  "us": false
- },
- "giant-containership-grounding-netherlands": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-14T09:17:08+00:00",
-  "brk_score": 62,
-  "eff": -2,
-  "first_seen": "2026-12-14T09:17:08+00:00",
-  "headlines": [
-   "Giant container ship refloated after running aground on sandbank"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-14T09:17:08+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSnpuSUNjZHZLOGRfNGZFV3Vyb3VKUzF4TXM5eGhBM05pbmsyaWZxUkFTWVg3ZzJZU1hyelRoLU9CZGx4ZnB3WjNtMWpYVjMtdFhxVWxET1lGZExsRlVFams3a3pMS3RmdUdlbDNMQmhNSS0zZFp3ajlmUDhvMDFnZXZEUjBvZ01tUDdSMEtyOGtEUFBUM1ctY1k1NnNzOFU?oc=5",
-   "published": "2026-12-14T09:14:41+00:00",
-   "title": "Giant container ship refloated after running aground on sandbank"
-  },
-  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSnpuSUNjZHZLOGRfNGZFV3Vyb3VKUzF4TXM5eGhBM05pbmsyaWZxUkFTWVg3ZzJZU1hyelRoLU9CZGx4ZnB3WjNtMWpYVjMtdFhxVWxET1lGZExsRlVFams3a3pMS3RmdUdlbDNMQmhNSS0zZFp3ajlmUDhvMDFnZXZEUjBvZ01tUDdSMEtyOGtEUFBUM1ctY1k1NnNzOFU?oc=5",
-  "names": [],
-  "one_line": "A massive container ship was successfully refloated by tugboats after running aground on a Dutch sandbank.",
-  "recent": [
-   {
-    "published": "2026-12-14T09:14:41+00:00",
-    "source": "DutchNews.nl",
-    "trade": false
-   }
-  ],
-  "score": 62,
-  "sources": [
-   "DutchNews.nl"
-  ],
-  "title": "Giant container ship refloated after running aground on sandbank",
-  "topic": "Grounded containership refloated Netherlands",
   "us": false
  },
  "giles-county-house-fire": {
@@ -25514,35 +25399,37 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-20T20:12:00+00:00",
-  "brk_score": 30,
+  "brk_at": "2026-12-21T09:46:39+00:00",
+  "brk_score": 45,
   "eff": 30,
   "first_seen": "2026-12-20T20:12:00+00:00",
   "headlines": [
-   "A small boat loses its engine, leaving migrants adrift for three days: a massive rescue operation is called."
+   "A small boat loses its engine, leaving migrants adrift for three days: a massive rescue operation is called.",
+   "SOS Mediterranee rescues 113 people across three operations"
   ],
   "hot": null,
-  "last_seen": "2026-12-20T20:12:00+00:00",
+  "last_seen": "2026-12-21T09:46:39+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQbWdWa3U2WnVxZWVneUR5RS1UWlVwWWNVQy1WaDh1eS1CckhXZ1dhbVZQa21VMGRaNlBzc1VMVmx1NjdObl96QXV6QWdsdy1GTWJEdkZCZ05waEIwV0xQaTYtOHlHbjdvaUl6STlVTW9iWVQxR0YyeUY4ZU5xQUFLWEtFb2N5T0UwY3FLeHFJQ2JwMWxpU1lCOHJ5akhjdVdfQzVvLVV1UWI4MW5yejhuTU9EU2N2ZkNpUHI2Y2d6NWFJRHYwc2VJQThRYWo1cWczekFuZExLbGFSclZfQXd6NndMMXpVRWZW0gHwAUFVX3lxTE1rWnhaTzRuLTFFLUZnZlJ6U0JKU0ZzWVloZm9xUjU4UDAtTzdxN0phVXBQUVNTS1NUYmZTdjdtLWFWNExSUVJoMnlFOEpSMmlXOWJ4T1N0WFBpRWZrbmR5WjdQMU91S2JpdkQzQjlTTG1Ldkh6d0RUdzc2YlZLRzVlQTJzSGdYbVhkdkhCWGRUOEFXOURmUEYwQ2VBRGxqVnlna3RBbEMxWVlfTjhiMXJnbWE0bjQzeHYxYmtDU1V1MDlxcHE3NmtRWXZqeUFKek5oSEhmTHRvZzBuSGpFRTE1WUdHU3VVOVpxVXJGaENHRA?oc=5",
-   "published": "2026-12-20T19:01:30+00:00",
-   "title": "A small boat loses its engine, leaving migrants adrift for three days: a massive rescue operation is called."
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUzFqYTNkV0FqZTdFeDZ3REY0OXlQY2VGcnFFRHo0MWZMVE1XdUt0VUoyUmFFemd6ZWhLSVY3VHZmMWwwMW1EZFRkSmhVd1VrYlZCSm1UcUFTdWFCdEt4NDVKYko4SWd0ZjdCUGs5U0loZHNRaEZHam01TUlWXzVFTGtOYlpraTJubV9ySU5YaUNjNDhPcTBEUW9vYmtCOFhHSmFFcQ?oc=5",
+   "published": "2026-12-21T09:22:30+00:00",
+   "title": "SOS Mediterranee rescues 113 people across three operations"
   },
-  "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQbWdWa3U2WnVxZWVneUR5RS1UWlVwWWNVQy1WaDh1eS1CckhXZ1dhbVZQa21VMGRaNlBzc1VMVmx1NjdObl96QXV6QWdsdy1GTWJEdkZCZ05waEIwV0xQaTYtOHlHbjdvaUl6STlVTW9iWVQxR0YyeUY4ZU5xQUFLWEtFb2N5T0UwY3FLeHFJQ2JwMWxpU1lCOHJ5akhjdVdfQzVvLVV1UWI4MW5yejhuTU9EU2N2ZkNpUHI2Y2d6NWFJRHYwc2VJQThRYWo1cWczekFuZExLbGFSclZfQXd6NndMMXpVRWZW0gHwAUFVX3lxTE1rWnhaTzRuLTFFLUZnZlJ6U0JKU0ZzWVloZm9xUjU4UDAtTzdxN0phVXBQUVNTS1NUYmZTdjdtLWFWNExSUVJoMnlFOEpSMmlXOWJ4T1N0WFBpRWZrbmR5WjdQMU91S2JpdkQzQjlTTG1Ldkh6d0RUdzc2YlZLRzVlQTJzSGdYbVhkdkhCWGRUOEFXOURmUEYwQ2VBRGxqVnlna3RBbEMxWVlfTjhiMXJnbWE0bjQzeHYxYmtDU1V1MDlxcHE3NmtRWXZqeUFKek5oSEhmTHRvZzBuSGpFRTE1WUdHU3VVOVpxVXJGaENHRA?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUzFqYTNkV0FqZTdFeDZ3REY0OXlQY2VGcnFFRHo0MWZMVE1XdUt0VUoyUmFFemd6ZWhLSVY3VHZmMWwwMW1EZFRkSmhVd1VrYlZCSm1UcUFTdWFCdEt4NDVKYko4SWd0ZjdCUGs5U0loZHNRaEZHam01TUlWXzVFTGtOYlpraTJubV9ySU5YaUNjNDhPcTBEUW9vYmtCOFhHSmFFcQ?oc=5",
   "names": [],
-  "one_line": "A small boat lost its engine, leaving migrants adrift for three days before a massive rescue operation.",
+  "one_line": "SOS Mediterranee rescued 113 people across three operations in the Mediterranean.",
   "recent": [
    {
-    "published": "2026-12-20T19:01:30+00:00",
-    "source": "L'Unione Sarda",
+    "published": "2026-12-21T09:22:30+00:00",
+    "source": "InfoMigrants",
     "trade": false
    }
   ],
-  "score": 30,
+  "score": 45,
   "sources": [
-   "L'Unione Sarda"
+   "L'Unione Sarda",
+   "InfoMigrants"
   ],
-  "title": "A small boat loses its engine, leaving migrants adrift for three days: a massive rescue operation is called.",
+  "title": "SOS Mediterranee rescues 113 people across three operations",
   "topic": "Migrant boat rescue Mediterranean",
   "us": false
  },
@@ -31018,40 +30905,6 @@
   "topic": "Orwell Bridge car collision",
   "us": false
  },
- "ostheim-titanic-revival-dance": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -64,
-  "first_seen": "2026-12-14T09:25:06+00:00",
-  "headlines": [
-   "Titanic Revival Tanzabend in Ostheim: a vinyl dance evening"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-14T09:25:06+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdWNfVTktMDdTNTg1Mzk1a3ZobzZJYjNEYkFHNTFzcmtBaW1nelViTVlDTmNwMDhsRmh1Yi1PTDJZYjBDa2dvbklDUHp5MHNCWWl6RkptV2wwalUtdW0wWDAwNnpmdnI4NXhBaVJRMHIzMDZEc3lqSzdBTHdtcTFzbWFXV3V4Nkt3c0tWNVRaR3V1MGhmTHRmUTkydGNKT0sydjdIa09yWTVndw?oc=5",
-   "published": "2026-12-13T23:03:33+00:00",
-   "title": "Titanic Revival Tanzabend in Ostheim: a vinyl dance evening"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdWNfVTktMDdTNTg1Mzk1a3ZobzZJYjNEYkFHNTFzcmtBaW1nelViTVlDTmNwMDhsRmh1Yi1PTDJZYjBDa2dvbklDUHp5MHNCWWl6RkptV2wwalUtdW0wWDAwNnpmdnI4NXhBaVJRMHIzMDZEc3lqSzdBTHdtcTFzbWFXV3V4Nkt3c0tWNVRaR3V1MGhmTHRmUTkydGNKT0sydjdIa09yWTVndw?oc=5",
-  "names": [],
-  "one_line": "A vinyl dance party called Titanic Revival was held in Ostheim.",
-  "recent": [
-   {
-    "published": "2026-12-13T23:03:33+00:00",
-    "source": "Foro3D",
-    "trade": false
-   }
-  ],
-  "score": 0,
-  "sources": [
-   "Foro3D"
-  ],
-  "title": "Titanic Revival Tanzabend in Ostheim: a vinyl dance evening",
-  "topic": "Ostheim dance evening",
-  "us": false
- },
  "otjiwarongo-kalkfeld-road-collision": {
   "alerted": null,
   "big_sent": false,
@@ -31805,12 +31658,12 @@
   "yt": [
    {
     "channel": "Vibe with Mike ⚓️",
-    "hours": 129,
+    "hours": 130,
     "id": "M9Kb24iwgYM",
     "published": "2026-12-15T23:29:31+00:00",
     "ratio": 2.1,
     "title": "⚓ Captain Retires: Largest Great Lakes Ship in Duluth Snow",
-    "views": 136093
+    "views": 136137
    }
   ]
  },
@@ -32596,40 +32449,6 @@
   "title": "Pistons outlast Wizards in double-overtime thriller",
   "topic": "NBA basketball game",
   "us": true
- },
- "plane-crash-wreckage-bodies-spain": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -39,
-  "first_seen": "2026-12-14T09:41:45+00:00",
-  "headlines": [
-   "Bodies of reality TV star, girlfriend & brother found trapped inside wreckage after plane crashed into sea off Spain"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-14T09:41:45+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPS1dudGNKM2R6WF9XdVptREltMm1HTTRSbmpZZW8xM243NnV3ZGtvc0tMNmFYSGZFOWlEZkM1azM3YUZXYkJsLWxCUTBsdTI1MkV5YWtfOXlwOGFKVTljRWQ3VFZkUWZmMUpsdDFBYzVBLXZ1YzhqcnlzVmxtaTVMZ3pLZmlVVWNlN016STJSRzI?oc=5",
-   "published": "2026-12-14T09:39:40+00:00",
-   "title": "Bodies of reality TV star, girlfriend & brother found trapped inside wreckage after plane crashed into sea off Spain"
-  },
-  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPS1dudGNKM2R6WF9XdVptREltMm1HTTRSbmpZZW8xM243NnV3ZGtvc0tMNmFYSGZFOWlEZkM1azM3YUZXYkJsLWxCUTBsdTI1MkV5YWtfOXlwOGFKVTljRWQ3VFZkUWZmMUpsdDFBYzVBLXZ1YzhqcnlzVmxtaTVMZ3pLZmlVVWNlN016STJSRzI?oc=5",
-  "names": [],
-  "one_line": "Bodies of a reality TV star and family are found trapped inside plane wreckage off Spain.",
-  "recent": [
-   {
-    "published": "2026-12-14T09:39:40+00:00",
-    "source": "The Irish Sun",
-    "trade": false
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "The Irish Sun"
-  ],
-  "title": "Bodies of reality TV star, girlfriend & brother found trapped inside wreckage after plane crashed into sea off Spain",
-  "topic": "Plane crash wreckage found off Spain",
-  "us": false
  },
  "playa-del-carmen-highway-body": {
   "alerted": null,
@@ -33828,6 +33647,41 @@
   ],
   "title": "Driver whose ‘brake-checking’ caused QEW tanker crash and 15,000-litre diesel spill awaits sentence",
   "topic": "QEW tanker crash",
+  "us": false
+ },
+ "quang-ngai-grounded-cargo-ship": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-21T09:46:39+00:00",
+  "brk_score": 60,
+  "first_seen": "2026-12-21T09:46:39+00:00",
+  "headlines": [
+   "Grounded cargo ship poses oil spill risk in Quang Ngai"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-21T09:46:39+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUF8tdHdaRlhEQ3QzSFhENTM1VnZsYUFNSFMwTnlHeUhLVkJ0ZUhPOFVlczh0emZLNHBpQkRlNjJHQ3lacjkxaWVWYS1lbXhfaVdsa0xrQkhkcnFhaUlYbVRsWkczUU83RGpCYTllZGVyTFJ2R21mZjZ3aDJYX252Z2QzZFh3NGlzWXhKZ1NwOHlxUXpMaW82bEdnb2NQaXBMc3g0el9aTmVrZ3FLMkduWXM4WFpTZG9iVzF3Sw?oc=5",
+   "published": "2026-12-21T09:34:00+00:00",
+   "title": "Grounded cargo ship poses oil spill risk in Quang Ngai"
+  },
+  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUF8tdHdaRlhEQ3QzSFhENTM1VnZsYUFNSFMwTnlHeUhLVkJ0ZUhPOFVlczh0emZLNHBpQkRlNjJHQ3lacjkxaWVWYS1lbXhfaVdsa0xrQkhkcnFhaUlYbVRsWkczUU83RGpCYTllZGVyTFJ2R21mZjZ3aDJYX252Z2QzZFh3NGlzWXhKZ1NwOHlxUXpMaW82bEdnb2NQaXBMc3g0el9aTmVrZ3FLMkduWXM4WFpTZG9iVzF3Sw?oc=5",
+  "names": [],
+  "one_line": "A grounded cargo ship poses an oil spill risk off the coast of Quang Ngai.",
+  "recent": [
+   {
+    "published": "2026-12-21T09:34:00+00:00",
+    "source": "DTiNews",
+    "trade": false
+   }
+  ],
+  "score": 60,
+  "sources": [
+   "DTiNews"
+  ],
+  "title": "Grounded cargo ship poses oil spill risk in Quang Ngai",
+  "topic": "cargo ship grounding oil risk",
   "us": false
  },
  "queensferry-crossing-lorry-fire": {
@@ -36199,40 +36053,6 @@
   "topic": "School bus parked cars collision",
   "us": false
  },
- "schottel-spj-s-auxiliary-thruster": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -49,
-  "first_seen": "2026-12-14T09:41:45+00:00",
-  "headlines": [
-   "SCHOTTEL SPJ-S: Compact auxiliary thruster for precise manoeuvring in underwater operations"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-14T09:41:45+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObXNDWHlOT2hkQ1BFa214SzZPRTR2WVJ3b0k0Rm5jZ09SRlRQQzU3ZzZ6NjlQOVhxczR6NnI2U09qMmZidVdWMXRTTXFKckFKZkQyTGZFUjZrMHpvYXRFNk4yYlR0VlFwNnVhdWNxQkFfSGlISW5lOUt3NjhPUWM3UHg2N3JJdXhERERWNV9wQkpGVVdNN0E?oc=5",
-   "published": "2026-12-14T09:32:30+00:00",
-   "title": "SCHOTTEL SPJ-S: Compact auxiliary thruster for precise manoeuvring in underwater operations"
-  },
-  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObXNDWHlOT2hkQ1BFa214SzZPRTR2WVJ3b0k0Rm5jZ09SRlRQQzU3ZzZ6NjlQOVhxczR6NnI2U09qMmZidVdWMXRTTXFKckFKZkQyTGZFUjZrMHpvYXRFNk4yYlR0VlFwNnVhdWNxQkFfSGlISW5lOUt3NjhPUWM3UHg2N3JJdXhERERWNV9wQkpGVVdNN0E?oc=5",
-  "names": [],
-  "one_line": "SCHOTTEL presents a compact auxiliary thruster designed for precise manoeuvring in underwater operations.",
-  "recent": [
-   {
-    "published": "2026-12-14T09:32:30+00:00",
-    "source": "Naval News",
-    "trade": false
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "Naval News"
-  ],
-  "title": "SCHOTTEL SPJ-S: Compact auxiliary thruster for precise manoeuvring in underwater operations",
-  "topic": "Schottel auxiliary thruster tech",
-  "us": false
- },
  "scientists-explore-historic-sunken-liner": {
   "alerted": null,
   "big_sent": false,
@@ -36274,12 +36094,12 @@
   "yt": [
    {
     "channel": "Historic Travels",
-    "hours": 63,
+    "hours": 64,
     "id": "eAcQJQ-IhaM",
     "published": "2026-12-18T16:54:45+00:00",
     "ratio": 2.1,
     "title": "THEY GOT INSIDE BRITANNIC WRECK (complete series)",
-    "views": 72619
+    "views": 72874
    }
   ]
  },
@@ -41689,30 +41509,31 @@
   "eff": 44,
   "first_seen": "2026-12-20T17:16:18+00:00",
   "headlines": [
-   "Cruise ship makes Sunday emergency stop in Tonga as Tourism Ministry denies tours took place"
+   "Cruise ship makes Sunday emergency stop in Tonga as Tourism Ministry denies tours took place",
+   "Cruise ship patient transfer footage emerges as Tonga’s Sunday laws face renewed scrutiny"
   ],
   "hot": null,
-  "last_seen": "2026-12-20T17:16:18+00:00",
+  "last_seen": "2026-12-21T09:46:39+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOODQza3hoUEJpUldFNzZJaFJ4Qms1X0R2aXhsYWw3YWtlTE5EcTMxWmZzeVA2MmhLVW1lQnRyR0JHSkdvQUZ2WGs4LXY0WTdFYUhXZzkwRHVMZ2lTUkl5dmh3b2JHWlpTbkNZa0tNRmpMVks1WTNjbEtJODRHTjgyOVhucjlnTTdsTmxmR2F4ZGRucDJfa3BzbEZCa2tpVUdZNGp1TkRMVWcwOU5KMG9mZ05UbDR5bTN1anl1aEFMN0NMYlE4RFE?oc=5",
-   "published": "2026-12-20T10:45:23+00:00",
-   "title": "Cruise ship makes Sunday emergency stop in Tonga as Tourism Ministry denies tours took place"
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbm41Qy0xQzc3dVBkMEV2Nkk0cldVeXNEM2kyNVBTZkYzOWc1STR0V3pkbzFBMkJqQVNVREE4eVpoWUZiRUU2NjktQnpFZnJEQnFFNDFWeVh4M2lHXzE0SDBJd01GU04yOXJsV2NPWTAwRHd2MGkxQnhqZ205YmdKWFJnUlUxLTVsaThrakpFSU1FTWRiNXJnUTJFX2lBckJYSU9kazNjSGt4QzlJRTM3akh4TXZYcEdlcWdzd0hLeDc?oc=5",
+   "published": "2026-12-21T09:36:19+00:00",
+   "title": "Cruise ship patient transfer footage emerges as Tonga’s Sunday laws face renewed scrutiny"
   },
-  "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOODQza3hoUEJpUldFNzZJaFJ4Qms1X0R2aXhsYWw3YWtlTE5EcTMxWmZzeVA2MmhLVW1lQnRyR0JHSkdvQUZ2WGs4LXY0WTdFYUhXZzkwRHVMZ2lTUkl5dmh3b2JHWlpTbkNZa0tNRmpMVks1WTNjbEtJODRHTjgyOVhucjlnTTdsTmxmR2F4ZGRucDJfa3BzbEZCa2tpVUdZNGp1TkRMVWcwOU5KMG9mZ05UbDR5bTN1anl1aEFMN0NMYlE4RFE?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbm41Qy0xQzc3dVBkMEV2Nkk0cldVeXNEM2kyNVBTZkYzOWc1STR0V3pkbzFBMkJqQVNVREE4eVpoWUZiRUU2NjktQnpFZnJEQnFFNDFWeVh4M2lHXzE0SDBJd01GU04yOXJsV2NPWTAwRHd2MGkxQnhqZ205YmdKWFJnUlUxLTVsaThrakpFSU1FTWRiNXJnUTJFX2lBckJYSU9kazNjSGt4QzlJRTM3akh4TXZYcEdlcWdzd0hLeDc?oc=5",
   "names": [],
-  "one_line": "A cruise ship made an unscheduled emergency stop in Tonga amid local tour disputes.",
+  "one_line": "Footage emerges of a cruise ship patient transfer in Tonga amid scrutiny of Sunday laws.",
   "recent": [
    {
-    "published": "2026-12-20T10:45:23+00:00",
+    "published": "2026-12-21T09:36:19+00:00",
     "source": "Kaniva Tonga News",
     "trade": false
    }
   ],
-  "score": 45,
+  "score": 50,
   "sources": [
    "Kaniva Tonga News"
   ],
-  "title": "Cruise ship makes Sunday emergency stop in Tonga as Tourism Ministry denies tours took place",
+  "title": "Cruise ship patient transfer footage emerges as Tonga’s Sunday laws face renewed scrutiny",
   "topic": "Cruise ship emergency stop Tonga",
   "us": true
  },
@@ -43152,12 +42973,12 @@
   "yt": [
    {
     "channel": "Final Berth",
-    "hours": 154,
+    "hours": 155,
     "id": "0FEbpcfV0d4",
     "published": "2026-12-14T22:45:28+00:00",
     "ratio": 2.5,
     "title": "How Did USS Batfish End Up This Far Inland?",
-    "views": 46930
+    "views": 46972
    }
   ]
  },
@@ -45860,12 +45681,12 @@
   "yt": [
    {
     "channel": "Embrace Today",
-    "hours": 91,
+    "hours": 92,
     "id": "5QwCRAbR-Oc",
     "published": "2026-12-17T13:00:22+00:00",
     "ratio": 1.8,
     "title": "Cruise Casual Goes to Far! Cruise News",
-    "views": 60265
+    "views": 60338
    }
   ]
  },
@@ -45891,12 +45712,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 18,
+    "hours": 19,
     "id": "47a6wDfNC_M",
     "published": "2026-12-20T14:00:06+00:00",
     "ratio": 1.4,
     "title": "Most Incredible Cruise Ship Videos Ever Captured in 2026, Ep 14",
-    "views": 68254
+    "views": 68322
    }
   ]
  },
@@ -45956,12 +45777,12 @@
   "yt": [
    {
     "channel": "Final Berth",
-    "hours": 203,
+    "hours": 204,
     "id": "2limGUPBX7A",
     "published": "2026-12-12T21:45:21+00:00",
     "ratio": 2.5,
     "title": "Where Are All 12 Hamilton-Class Cutters Now?",
-    "views": 46541
+    "views": 46668
    }
   ]
  },
@@ -46005,12 +45826,12 @@
    },
    {
     "channel": "Unreal Zone",
-    "hours": 114,
+    "hours": 115,
     "id": "en050LEYOZw",
     "published": "2026-12-16T14:00:03+00:00",
     "ratio": 1.4,
     "title": "Idiots in Boats Caught on Camera | Ep. 33 (Best of 2026)",
-    "views": 70598
+    "views": 70719
    },
    {
     "channel": "Unreal Zone",
@@ -46054,21 +45875,21 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 186,
+    "hours": 187,
     "id": "X9JkkYPwxrc",
     "published": "2026-12-13T13:59:33+00:00",
     "ratio": 3.9,
     "title": "Idiots in Boats Caught on Camera | Ep. 31 (Best of 2026)",
-    "views": 192225
+    "views": 192564
    },
    {
     "channel": "Unreal Zone",
-    "hours": 66,
+    "hours": 67,
     "id": "iccmuTyekGc",
     "published": "2026-12-18T14:00:14+00:00",
     "ratio": 2.0,
     "title": "Idiots in Boats Caught on Camera | Ep. 34 (Best of 2026)",
-    "views": 98856
+    "views": 98976
    },
    {
     "channel": "Unreal Zone",
@@ -46106,12 +45927,12 @@
   "yt": [
    {
     "channel": "Shaft Alley",
-    "hours": 34,
+    "hours": 35,
     "id": "reGApIzZ6fg",
     "published": "2026-12-19T22:00:10+00:00",
     "ratio": 1.8,
     "title": "John Wayne's Yacht Was a World War II Minesweeper — Is She Still Sailing?",
-    "views": 74404
+    "views": 75409
    }
   ]
  },
@@ -46140,12 +45961,12 @@
   "yt": [
    {
     "channel": "Neu",
-    "hours": 187,
+    "hours": 188,
     "id": "GVPEZs--aRY",
     "published": "2026-12-13T13:07:55+00:00",
     "ratio": 5.1,
     "title": "Maersk Isn't Really a Shipping Company Anymore (Kinda)",
-    "views": 383539
+    "views": 384667
    }
   ]
  },
@@ -46171,12 +45992,12 @@
   "yt": [
    {
     "channel": "Maritime Ledger",
-    "hours": 100,
+    "hours": 101,
     "id": "Xpl3qJgNr1s",
     "published": "2026-12-17T04:00:34+00:00",
     "ratio": 11.1,
     "title": "How Philippines Built a Fishing Powerhouse (without anyone noticing)",
-    "views": 40964
+    "views": 41030
    }
   ]
  },
@@ -46202,12 +46023,12 @@
   "yt": [
    {
     "channel": "Cruise News Today",
-    "hours": 92,
+    "hours": 93,
     "id": "62UmQnIcGLE",
     "published": "2026-12-17T12:29:20+00:00",
     "ratio": 1.6,
     "title": "Royal Caribbean Cracks Down on Cruise Passengers",
-    "views": 73686
+    "views": 73760
    }
   ]
  },
