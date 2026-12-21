@@ -1,4 +1,4 @@
-# News board — Mon 21 Dec 20:24 Vilnius
+# News board — Mon 21 Dec 20:53 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -17,7 +17,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 5 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMinwFBVV95cUxPVXB5ZWkySV9IbGlacW5oTmx1alJaeDJBSlY0OGR3SHRYSG5QQ2NIa3dsS3VGYjZJaktYcWRreF9sV01wek5uQ1QxWFplTG9fd3Z6azdrSlJ3bGt1U2Nnb3lHNEcwdm05VDAzMzFyQkVGSUFVQVRCU0xNMW4wZkp5YmFXSVFqVkZhSkRTUmg5VDVqX0VFY0tYSmZrbHU4NDg?oc=5)
 - **58** 📹 **Beirut port blast arrests** — Nine former Lebanese military officials and ministers, including army and intelligence chiefs, were arrested in the ongoing probe into the 2020 Beirut port explosion.
   - Angle: Ex-Lebanese military and intelligence chiefs arrested over 2020 Beirut port blast · Show: archive photos · Next: Court arraignment
-  - 18 outlets · first report 9 h ago · [news](https://news.google.com/rss/articles/CBMiswFBVV95cUxNVDd1S0ZOZ2NtN2lDeFlBb1hSTFV2SGhxSmR5b09qblNpVmpBUGxpektCcXd1cHRlb3RieFVvUUFZajBRX09ycUF3cXhuaE4yRmlhNUZSVGQ3VTFsUlNxY3U2Z1pWU00zVlZMWE8xQlR4WktmRTlIWGxXazFMZy1SdnFWOHJqVjlrWFRaN0IwbGhZaEZCLTdaYVBmRnlPeU9RN1Z1MTRraDVoMnlPR2ozbndXc9IBuAFBVV95cUxQNVIyNWxTWENRS09LQU93aU93dFB5S1F6NUtrd1ZpaEwwSGJRVDF4aHVWNl9YN3IzMTNoRHliLW9nS3hMeFRKa2xmaFY5Q1V5bU1QQmtNc20yOFBleFlRSFdQWmQycnFicHZMVkhfUkgwTE50LU9NZm04c1NyYnBYLTU2cURpMUZVOVNtN2YwYldBRVBnX1V6UDBmVEJHU1I0RW10aDZpMGRoRTNKRUFTaFpJSzdWbVUx?oc=5)
+  - 18 outlets · first report 10 h ago · [news](https://news.google.com/rss/articles/CBMiswFBVV95cUxNVDd1S0ZOZ2NtN2lDeFlBb1hSTFV2SGhxSmR5b09qblNpVmpBUGxpektCcXd1cHRlb3RieFVvUUFZajBRX09ycUF3cXhuaE4yRmlhNUZSVGQ3VTFsUlNxY3U2Z1pWU00zVlZMWE8xQlR4WktmRTlIWGxXazFMZy1SdnFWOHJqVjlrWFRaN0IwbGhZaEZCLTdaYVBmRnlPeU9RN1Z1MTRraDVoMnlPR2ozbndXc9IBuAFBVV95cUxQNVIyNWxTWENRS09LQU93aU93dFB5S1F6NUtrd1ZpaEwwSGJRVDF4aHVWNl9YN3IzMTNoRHliLW9nS3hMeFRKa2xmaFY5Q1V5bU1QQmtNc20yOFBleFlRSFdQWmQycnFicHZMVkhfUkgwTE50LU9NZm04c1NyYnBYLTU2cURpMUZVOVNtN2YwYldBRVBnX1V6UDBmVEJHU1I0RW10aDZpMGRoRTNKRUFTaFpJSzdWbVUx?oc=5)
 - **58** 📹 **Royal Navy investigates tracker on aircraft carrier** — The Royal Navy investigated claims by Australian comedians that they sneaked a tracking device onto a British aircraft carrier.
   - Angle: Royal Navy Investigates Claims Comedians Planted Tracker on Aircraft Carrier · Show: aircraft carrier footage · Next: Navy security report
   - 4 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMiogFBVV95cUxQbVRkZXRoRng2TmVDOFVQem91RTFTcS1HRGI3dGtYaGhLR3VaS0R1X3NaMTBodkdOOHRKN2hsMUs2NzJTOTA5enZMZU9YaTVlWVMwWk01MUxrQnNfaW80R2ttdTFiTWstbkVxMlJzOEpWRG91cWY1VDZ6TzQ4aEVNbTNnVEZYX2hVMmF1UWFjUFpWR2dpVEFZTnFCekljOXUxTGc?oc=5)
@@ -32,4 +32,4 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 5 outlets · first report 10 h ago · [news](https://news.google.com/rss/articles/CBMixAFBVV95cUxPNVlpWnBnOVo2Wmdham9MYzNMMWd5dW5oUVRCSER0TlZNZmZZQi1XRGl0UFVKZnJ0cVd5S25qTEd0V3VveGU1eHpYRWxKRDBveE55UkJUMTBLc0U2cjg3d3NCaklMTUFYUVYxVWF0X3JzMkhjdjFqNThBVmNINmI3NW5VNmRCcHFDZHhYUTBfcDJJYnNVNFhTSERpUXlhaDZpMkNYWHh6cllEVjJ6amhjM2ZCYndtNmJEeWhSSFhrc2lLMEVp?oc=5)
 - **47** **Mystery single-engine fighter jet in China** — A mysterious new single-engine stealth fighter has been spotted and photographed flying in southwestern China.
   - Angle: Mysterious new single-engine stealth fighter spotted flying in China · Show: photos of jet
-  - 6 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMinwFBVV95cUxPVXB5ZWkySV9IbGlacW5oTmx1alJaeDJBSlY0OGR3SHRYSG5QQ2NIa3dsS3VGYjZJaktYcWRreF9sV01wek5uQ1QxWFplTG9fd3Z6azdrSlJ3bGt1U2Nnb3lHNEcwdm05VDAzMzFyQkVGSUFVQVRCU0xNMW4wZkp5YmFXSVFqVkZhSkRTUmg5VDVqX0VFY0tYSmZrbHU4NDg?oc=5)
+  - 6 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMinwFBVV95cUxPVXB5ZWkySV9IbGlacW5oTmx1alJaeDJBSlY0OGR3SHRYSG5QQ2NIa3dsS3VGYjZJaktYcWRreF9sV01wek5uQ1QxWFplTG9fd3Z6azdrSlJ3bGt1U2Nnb3lHNEcwdm05VDAzMzFyQkVGSUFVQVRCU0xNMW4wZkp5YmFXSVFqVkZhSkRTUmg5VDVqX0VFY0tYSmZrbHU4NDg?oc=5)
