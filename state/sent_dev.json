@@ -1428,6 +1428,31 @@
     "search",
     "toll",
     "worker"
+   ],
+   [
+    "50",
+    "coal",
+    "diver",
+    "explosion",
+    "indian",
+    "joined",
+    "mine",
+    "mission",
+    "rescue"
+   ],
+   [
+    "42",
+    "coal",
+    "death",
+    "diver",
+    "explosion",
+    "indian",
+    "joined",
+    "mine",
+    "operation",
+    "pushed",
+    "rescue",
+    "toll"
    ]
   ],
   "at": "2026-12-14T23:05:05+00:00",
@@ -1452,6 +1477,7 @@
    "army",
    "asansol",
    "bengal",
+   "chinakuri",
    "india"
   ],
   "tk": [
@@ -4692,33 +4718,99 @@
   "what": "Authorities confirmed a death toll of 8 people, including 2 children, following the building collapse in Brooklyn."
  },
  {
-  "alts": [],
-  "at": "2026-12-21T00:50:18+00:00",
-  "id": [
-   "british",
-   "calgary",
-   "columbia",
-   "creek",
-   "golden",
-   "quartz"
+  "alts": [
+   [
+    "admitted",
+    "convicted",
+    "country",
+    "fled",
+    "fraudster",
+    "government",
+    "missing",
+    "protection"
+   ]
   ],
-  "key": "calgary-boy-killed-avalanche-bc",
+  "at": "2026-12-21T01:17:22+00:00",
+  "id": [
+   "american",
+   "canada",
+   "hampshire",
+   "massport",
+   "russia"
+  ],
+  "key": "missing-american-pilot-russia-plane-found",
+  "kind": "report",
+  "niche": "FLIGHT",
+  "src": "followup",
+  "tid": [
+   "american",
+   "canada",
+   "russia"
+  ],
+  "tk": [
+   "airplane",
+   "fled",
+   "indicate",
+   "judge",
+   "located",
+   "missing",
+   "mistake",
+   "protection"
+  ],
+  "what": "The missing pilot's airplane was located in Canada while new reports indicate he has fled to Russia for protection following a judge's mistake."
+ },
+ {
+  "alts": [],
+  "at": "2026-12-21T01:17:22+00:00",
+  "id": [
+   "asansol"
+  ],
+  "key": "asansol-coal-mine-explosion-death-toll-33",
+  "kind": "event",
+  "niche": "ENG",
+  "src": "first",
+  "tid": [
+   "asansol"
+  ],
+  "tk": [
+   "17",
+   "33",
+   "blast",
+   "coal",
+   "death",
+   "effort",
+   "free",
+   "mine",
+   "rose",
+   "search",
+   "toll",
+   "trapped",
+   "tried",
+   "underground"
+  ],
+  "what": "The coal mine blast death toll rose to 33 as search efforts tried to free 17 more trapped underground."
+ },
+ {
+  "alts": [],
+  "at": "2026-12-21T01:17:22+00:00",
+  "id": [
+   "calgary",
+   "golden"
+  ],
+  "key": "golden-bc-avalanche-teen-killed",
   "kind": "event",
   "niche": "DISASTER",
   "src": "first",
   "tid": [
-   "calgary",
-   "creek",
-   "quartz"
+   "golden"
   ],
   "tk": [
    "14",
    "avalanche",
-   "died",
    "father",
    "snowmobiling",
    "year"
   ],
-  "what": "A 14-year-old Calgary boy died in an avalanche while snowmobiling with his father near Golden, British Columbia."
+  "what": "A 14-year-old Calgary boy was killed in an avalanche while snowmobiling with his father near Golden, B.C."
  }
 ]

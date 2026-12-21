@@ -1,5 +1,5 @@
 {
- "ai_calls": 24,
+ "ai_calls": 23,
  "alerts": [],
  "blocked": [
   {
@@ -31,6 +31,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Pakistani among four missing after Red Sea drone attack sinks ship"
+  },
+  {
+   "conf": 90,
+   "reason": "Tanker attack resulting in missing crew members, connected to regional maritime conflict or armed attacks.",
+   "title": "2 Pakistanis missing after tanker attack"
   }
  ],
  "items": [
@@ -98,31 +103,32 @@
    "us": false
   },
   {
-   "breaking": false,
-   "score": 0,
-   "story": "godzilla-anime-movie-review",
-   "title": "The Godzilla Movie Where Humanity Comes Home 20,000 Years Too Late",
-   "us": false
-  },
-  {
    "breaking": true,
-   "score": 30,
+   "score": 40,
    "story": "sri-lanka-navy-seizes-indian-boat",
    "title": "Coast Guard intercepts Indian dhow with Kendu leaves off Chilaw",
    "us": false
   },
   {
    "breaking": false,
-   "score": 55,
+   "score": 75,
    "story": "hawkes-bay-cruise-passenger-overboard",
    "title": "Police suspend search for missing cruise ship passenger off Māhia",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 50,
+   "story": "disney-castaway-cay-coast-guard-medevac",
+   "title": "Coast Guard Helicopter Lands on Castaway Cay to Evacuate Disney Guest",
+   "us": true
   }
  ],
  "morning_sent": false,
  "world_sent": [
   "mesa-police-shooting-armed-teen-bodycam",
-  "calgary-boy-killed-avalanche-bc"
+  "asansol-coal-mine-explosion-death-toll-33",
+  "golden-bc-avalanche-teen-killed"
  ],
  "yt_searches": 0
 }

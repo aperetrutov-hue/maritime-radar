@@ -11350,6 +11350,41 @@
   "topic": "Dingman's Bridge viral video",
   "us": true
  },
+ "disney-castaway-cay-coast-guard-medevac": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-21T01:17:22+00:00",
+  "brk_score": 50,
+  "first_seen": "2026-12-21T01:17:22+00:00",
+  "headlines": [
+   "Coast Guard Helicopter Lands on Castaway Cay to Evacuate Disney Guest"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-21T01:17:22+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcDBMTGg4eE9qQ2dhN2FBUmFpZGd1RVNOVUNnMTFVaVJnOGFfNDN1a0JwVkl0RVdBcGlrRENZMXFDSHhsa1JJai1SaDZDVU52RTVENV9CZUVPQVJHYk00bDVMU1JKc1JCYXZGT0lyMXlvNThMLTdGMnlZOWFXNlB5YmFic0JTbmpfSHNaWnBoclJ2bFBab1pVelZyWVRsekF1QlRHY2FR?oc=5",
+   "published": "2026-12-21T01:11:57+00:00",
+   "title": "Coast Guard Helicopter Lands on Castaway Cay to Evacuate Disney Guest"
+  },
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcDBMTGg4eE9qQ2dhN2FBUmFpZGd1RVNOVUNnMTFVaVJnOGFfNDN1a0JwVkl0RVdBcGlrRENZMXFDSHhsa1JJai1SaDZDVU52RTVENV9CZUVPQVJHYk00bDVMU1JKc1JCYXZGT0lyMXlvNThMLTdGMnlZOWFXNlB5YmFic0JTbmpfSHNaWnBoclJ2bFBab1pVelZyWVRsekF1QlRHY2FR?oc=5",
+  "names": [],
+  "one_line": "A Coast Guard helicopter landed at Disney's Castaway Cay to evacuate a cruise guest requiring urgent medical care.",
+  "recent": [
+   {
+    "published": "2026-12-21T01:11:57+00:00",
+    "source": "Cruise Hive",
+    "trade": false
+   }
+  ],
+  "score": 50,
+  "sources": [
+   "Cruise Hive"
+  ],
+  "title": "Coast Guard Helicopter Lands on Castaway Cay to Evacuate Disney Guest",
+  "topic": "Coast Guard medevac at Castaway Cay",
+  "us": true
+ },
  "disney-cruise-line-fireworks-party": {
   "alerted": null,
   "big_sent": false,
@@ -16606,10 +16641,10 @@
    "Police suspend search for missing cruise ship passenger off Māhia"
   ],
   "hot": "hawkes-bay-cruise-passenger-overboard",
-  "last_seen": "2026-12-21T00:45:14+00:00",
+  "last_seen": "2026-12-21T01:17:22+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNYlpibWdTNXltaUJ2V1l4bWRMcHJPT05NekpVSENsYU80aXFmM2hNMzFkUlVNbkY4VDFOWTFNeV9ua3AxTW1YRVc3SFQzRGR4VDBScTc0WnBqSEJzWVhUeVdQbG0xaEpZeWY3Q0JsM2hobjJwb0RFWjFCZFlvZ3RKQ1cyTERCWUxPeXdseG5HWVhBeFlWV2lJcUVMRTVOa3hVQ3VrQmtNaXpXR1BUdVRGZGJ5NGl5UHZSaGhLZ29kakxuczlkT2cxU3hIUHEydWxGbko4THM1TTROTUpIeENKdlNvUQ?oc=5",
-   "published": "2026-12-21T00:25:56+00:00",
+   "published": "2026-12-21T00:27:17+00:00",
    "title": "Police suspend search for missing cruise ship passenger off Māhia"
   },
   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTHpsakFIVXJaMHVMNG5PVUN0YmpxVk5UOFA1SUwwLTU5Q0h0RnFxUk1SdDdnVENPbUpHeW5Bb0NCeE1Ka3huZVJDUDRQbmpQN3FzQ3Z6TXctNm9LRlJvVi1ncVJoZi1adk5hMWlDd3UxVkVzWW5FVXRHWE93UlVpX1lpSjJ4LVVwSVlNVk1zU1pCOUNzYW1hbWl5MklrRF9NbFHSAbIBQVVfeXFMTklmZ2l4VGlJV25XR016V3JJT0hMWTlrNGRsNUNnWkRCd3ExWTZEX1VXWHBWR3hUUWNDa3E0SjBYLVRpTXlZa3h0Q1FXaGpqM0NaaUszNUJkLUFXSGZldTh2WnVGMnJlYUFTV21xZ0tGUzYyNk13TGJ3ZUh4NGdEa3ZRdUJsOTNxOHZWeWU1TkRqdzJXSXRyd21GV0JFU2ZMdV9rWFZUTFFadU5hWmVPdFgxQQ?oc=5",
@@ -16617,7 +16652,7 @@
   "one_line": "A search is underway for a cruise ship passenger who went overboard off Hawke's Bay.",
   "recent": [
    {
-    "published": "2026-12-21T00:25:56+00:00",
+    "published": "2026-12-21T00:27:17+00:00",
     "source": "NZ Herald",
     "trade": false
    }
@@ -38542,23 +38577,23 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-21T00:45:14+00:00",
-  "brk_score": 30,
+  "brk_at": "2026-12-21T01:17:22+00:00",
+  "brk_score": 40,
   "first_seen": "2026-12-20T20:41:14+00:00",
   "headlines": [
    "Indian dhow with smuggled Kendu leaves seized off Puttalam",
    "Coast Guard intercepts Indian dhow with Kendu leaves off Chilaw"
   ],
   "hot": null,
-  "last_seen": "2026-12-21T00:45:14+00:00",
+  "last_seen": "2026-12-21T01:17:22+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNYXM2YWtQcm15Q3F6cFFuVFlsa05zcG53OE5Gc19VclR2NUhraFNZUUgzMWhLb2EtUTROa3gycXpvWWUwVmZpR3l0TnBDYVE5dk95dUhDWnNXWUtiUFJnVE1WcWZ4MUlzelBNNlIwbHFaQnVWR2ZnMWdmekdUamdMNEhqNzNGeUNZYUE?oc=5",
    "published": "2026-12-21T00:03:00+00:00",
    "title": "Coast Guard intercepts Indian dhow with Kendu leaves off Chilaw"
   },
-  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZEIzbmpZSS1kbW8yOE1COFpORzlWeGJueWdrZFcyWTZ0OXo3TjZHSEwzRGpOa2pGTENXZDdFb21JZ0dBU0l5aVJaYXFoaHJTem1Xb1ZYQ05uUmJTR2hTRWxxNEhhN09hamVaRmpqOUdpNjJmeTRMUU90ZjZPX1dpUFFFck9ZcUkydUp1V2NNLVplVEtPN0hJMmg2RnNPMXlhYkFXTGN5b3F4dm45OVY1V1Bya0Q?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNYXM2YWtQcm15Q3F6cFFuVFlsa05zcG53OE5Gc19VclR2NUhraFNZUUgzMWhLb2EtUTROa3gycXpvWWUwVmZpR3l0TnBDYVE5dk95dUhDWnNXWUtiUFJnVE1WcWZ4MUlzelBNNlIwbHFaQnVWR2ZnMWdmekdUamdMNEhqNzNGeUNZYUE?oc=5",
   "names": [],
-  "one_line": "The Sri Lankan Navy seized an Indian dhow smuggling Kendu leaves off the coast of Puttalam.",
+  "one_line": "The Sri Lankan Coast Guard intercepted an Indian dhow carrying contraband off the coast of Chilaw.",
   "recent": [
    {
     "published": "2026-12-20T19:38:02+00:00",
@@ -38571,12 +38606,12 @@
     "trade": false
    }
   ],
-  "score": 30,
+  "score": 40,
   "sources": [
    "Sri Lanka Navy",
    "Island.lk"
   ],
-  "title": "Indian dhow with smuggled Kendu leaves seized off Puttalam",
+  "title": "Coast Guard intercepts Indian dhow with Kendu leaves off Chilaw",
   "topic": "Sri Lankan Navy seizes Indian dhow",
   "us": false
  },
