@@ -1,5 +1,5 @@
 {
- "ai_calls": 51,
+ "ai_calls": 52,
  "alerts": [],
  "blocked": [
   {
@@ -66,6 +66,16 @@
    "conf": 80,
    "reason": "Ukrainian scientist imprisoned by Russia amidst the ongoing war",
    "title": "Ukrainian Antarctic Scientist Sentenced to 14 Years in a Russian Prison"
+  },
+  {
+   "conf": 100,
+   "reason": "Drone attack on an oil tanker off Iraq is connected to armed conflict in the region.",
+   "title": "Drone hits oil tanker off Iraq: authorities"
+  },
+  {
+   "conf": 100,
+   "reason": "Multiple tanker strikes in conflict zones (Iraq, Red Sea, Black Sea).",
+   "title": "Indian Seafarers Safe After Multiple Tanker Strikes In Iraq, Red Sea And Black Sea"
   }
  ],
  "items": [
@@ -376,6 +386,13 @@
    "story": "coast-guard-cocaine-seizure-pacific",
    "title": "US Coast Guard seizes 5,650 kg of cocaine in Eastern Pacific",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "princes-highway-collision-cctv",
+   "title": "CCTV Released in Princes Highway Collision Investigation",
+   "us": false
   }
  ],
  "morning_sent": false,
