@@ -1,17 +1,17 @@
-# News board — Tue 22 Dec 00:28 Vilnius
+# News board — Tue 22 Dec 00:57 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## RAIL
 - **60** 🇺🇸 📹 **Biloxi deadly train crash** — A deadly train crash closed three railroad crossings in Biloxi, causing major traffic disruptions.
   - Angle: Deadly Train Crash Shuts Down Three Crossings in Biloxi · Show: scene crash photos · Next: Police press conference on crash
-  - 9 outlets · first report 22 h ago · [news](https://news.google.com/rss/articles/CBMimAFBVV95cUxQemVlaWNjZFF5SnFlZFpkeXpUUDlHNHV3bTdhbldCeFR1S05UY1JueEwtTnBWSnZrWDJncGRGWEdHSW5xZ3lMRk5qdnFlSWVCRlpweFl3RThQMTk1cktKc0lKcjE3bTdHcGdoY0JURlJSbkJqQ1RBeW1qcmhRUjZTRk5SbExTUkViaDVab2pCSGdnWFRaakVGbw?oc=5)
+  - 9 outlets · first report 23 h ago · [news](https://news.google.com/rss/articles/CBMimAFBVV95cUxQemVlaWNjZFF5SnFlZFpkeXpUUDlHNHV3bTdhbldCeFR1S05UY1JueEwtTnBWSnZrWDJncGRGWEdHSW5xZ3lMRk5qdnFlSWVCRlpweFl3RThQMTk1cktKc0lKcjE3bTdHcGdoY0JURlJSbkJqQ1RBeW1qcmhRUjZTRk5SbExTUkViaDVab2pCSGdnWFRaakVGbw?oc=5)
 - **60** 🇺🇸 📹 **Deadly train crash Biloxi crossings** — A deadly train crash in Biloxi forced the emergency closure of three major rail crossings.
   - Angle: Deadly Train Crash Closes Multiple Crossings in Biloxi · Show: train crash site and closed crossings · Next: Police and NTSB update
-  - 6 outlets · first report 9 h ago · [news](https://news.google.com/rss/articles/CBMimAFBVV95cUxQemVlaWNjZFF5SnFlZFpkeXpUUDlHNHV3bTdhbldCeFR1S05UY1JueEwtTnBWSnZrWDJncGRGWEdHSW5xZ3lMRk5qdnFlSWVCRlpweFl3RThQMTk1cktKc0lKcjE3bTdHcGdoY0JURlJSbkJqQ1RBeW1qcmhRUjZTRk5SbExTUkViaDVab2pCSGdnWFRaakVGbw?oc=5)
+  - 6 outlets · first report 10 h ago · [news](https://news.google.com/rss/articles/CBMimAFBVV95cUxQemVlaWNjZFF5SnFlZFpkeXpUUDlHNHV3bTdhbldCeFR1S05UY1JueEwtTnBWSnZrWDJncGRGWEdHSW5xZ3lMRk5qdnFlSWVCRlpweFl3RThQMTk1cktKc0lKcjE3bTdHcGdoY0JURlJSbkJqQ1RBeW1qcmhRUjZTRk5SbExTUkViaDVab2pCSGdnWFRaakVGbw?oc=5)
 - **60** 🇺🇸 📹 **Biloxi deadly train crash** — A deadly train crash closed three railroad crossings in Biloxi.
   - Angle: Deadly train crash closes three crossings in Biloxi · Show: train crash crossing scene
-  - 8 outlets · first report 22 h ago · [news](https://news.google.com/rss/articles/CBMimAFBVV95cUxQemVlaWNjZFF5SnFlZFpkeXpUUDlHNHV3bTdhbldCeFR1S05UY1JueEwtTnBWSnZrWDJncGRGWEdHSW5xZ3lMRk5qdnFlSWVCRlpweFl3RThQMTk1cktKc0lKcjE3bTdHcGdoY0JURlJSbkJqQ1RBeW1qcmhRUjZTRk5SbExTUkViaDVab2pCSGdnWFRaakVGbw?oc=5)
+  - 8 outlets · first report 23 h ago · [news](https://news.google.com/rss/articles/CBMimAFBVV95cUxQemVlaWNjZFF5SnFlZFpkeXpUUDlHNHV3bTdhbldCeFR1S05UY1JueEwtTnBWSnZrWDJncGRGWEdHSW5xZ3lMRk5qdnFlSWVCRlpweFl3RThQMTk1cktKc0lKcjE3bTdHcGdoY0JURlJSbkJqQ1RBeW1qcmhRUjZTRk5SbExTUkViaDVab2pCSGdnWFRaakVGbw?oc=5)
 - **60** 🇺🇸 📹 **Downtown LA Metro train motorcyclist crash** — A motorcyclist was struck and killed by a Metro Blue Line train in downtown Los Angeles, halting transit lines.
   - Angle: Motorcyclist Killed in Collision with Metro Train in Downtown L.A. · Show: CCTV and scene footage · Next: LAPD traffic report
   - 6 outlets · first report 20 h ago · [news](https://news.google.com/rss/articles/CBMitwFBVV95cUxQTU8ycGEtT1VXSnRDdHA2cExGZnAyT1ZLWUxNcDlyYnRybDE3WlBTdEl5Nm1URVZULVZrX09kUDdIa2RqbzJZMTNrTFFqQnM4OF9rYWNCbmRvUkRJdTI4UDdqVnE4RzhLbUZoY2RYRWVENWRqWWpYNVVrVk9LX2xJX0VidU9IaVRVcERWak5jTE1TdWxiODctVjg2Z0w1a09GT3JQN1h2TE1qc1NpTk90TUE0QUlNS28?oc=5)
@@ -35,7 +35,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 4 outlets · first report 20 h ago · [news](https://news.google.com/rss/articles/CBMilwFBVV95cUxObS1OSjN3RkZsdGRNRjNOTW5jN2UyM1pGY3VYZGNmZVBUMW81TGNHQ2JTQmkxUUpqTXg0amN4bGxVcjhzdkIzdjh5cXM3Rk1jRDdGS2tpVzJfbnVfR2tnR3Z0MEhoZjY3ZkpwRmZKRks3T3pJMC0zY1pmM09CcXUybkpVQU9EU1QyQTd5QUFqSDFkMFUxMm840gGcAUFVX3lxTFAzT1ZJWktNdDRMWlJsNzFiTnlUMWxJSVQ4X25HbHR3c1VBWU5hRmRESnhCSzBuTUFNVndsUzF4Umt6dW1JQ2NVaGdqemlkdU5oSjNnVnV6S0JKOHBOODNYbm95SHVvSkFIMy02NHJ2LTFsVnJWT2hLazJoY0NyQmVyQnFvS0ZuWG1aQTB6MURsejRkSHhvRUdBM3RYTg?oc=5)
 - **60** 🇺🇸 📹 **Person killed by Muni train in Inner Sunset SF** — A person was fatally struck by a Muni light rail train in San Francisco's Inner Sunset neighborhood.
   - Angle: Person Fatally Struck by Muni Light Rail Train in San Francisco · Show: transit scene footage · Next: SFMTA incident report
-  - 3 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMie0FVX3lxTE9TWVFuVG5fV2FxQTVWNDhidHZpZWw5Rl81SklnbWU0V3RYSkZrWmZOcDhDYmxWanpkcGlTMTFxT1ZZTTBzdnNTUEFNWk5WUU9FZHRPNlpwQWthNlJZRUdERGZSeXN6S3MyWExwZkxoR0FMTWRWeWxJNGlXWQ?oc=5)
+  - 3 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMie0FVX3lxTE9TWVFuVG5fV2FxQTVWNDhidHZpZWw5Rl81SklnbWU0V3RYSkZrWmZOcDhDYmxWanpkcGlTMTFxT1ZZTTBzdnNTUEFNWk5WUU9FZHRPNlpwQWthNlJZRUdERGZSeXN6S3MyWExwZkxoR0FMTWRWeWxJNGlXWQ?oc=5)
 - **49** 🇺🇸 **LA Metro train motorcycle crash** — A motorcyclist was struck and killed by a Metro Blue Line train in downtown Los Angeles.
   - Angle: Motorcyclist killed in collision with LA Metro train in downtown Los Angeles · Show: scene photos
   - 4 outlets · first report 20 h ago · [news](https://news.google.com/rss/articles/CBMilwFBVV95cUxObS1OSjN3RkZsdGRNRjNOTW5jN2UyM1pGY3VYZGNmZVBUMW81TGNHQ2JTQmkxUUpqTXg0amN4bGxVcjhzdkIzdjh5cXM3Rk1jRDdGS2tpVzJfbnVfR2tnR3Z0MEhoZjY3ZkpwRmZKRks3T3pJMC0zY1pmM09CcXUybkpVQU9EU1QyQTd5QUFqSDFkMFUxMm840gGcAUFVX3lxTFAzT1ZJWktNdDRMWlJsNzFiTnlUMWxJSVQ4X25HbHR3c1VBWU5hRmRESnhCSzBuTUFNVndsUzF4Umt6dW1JQ2NVaGdqemlkdU5oSjNnVnV6S0JKOHBOODNYbm95SHVvSkFIMy02NHJ2LTFsVnJWT2hLazJoY0NyQmVyQnFvS0ZuWG1aQTB6MURsejRkSHhvRUdBM3RYTg?oc=5)
@@ -68,4 +68,4 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 15 outlets · first report 39 h ago · [news](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOczg4YUludU1vN2pubFhlSFlUSjNVeGVaaDJVdWItU016WGluLXRxWF81X2lUU3Y1Z3pNOWVNVVhfcXhIbDJvS0FzZFk4WDlobVEwNE1LSVlKOTBVbzhselo4aTdvbjBKeDFkemctSjViSncwQ0xRN2l3OGVad2V4V1FrZzE2dFV6QmZqSkFEWXpjbVBucWFwckN3bzI2dHZOUEh2dEFGRGhMcUlTQll6Y1Q3UzU5N2ptUHFiZ21PWnRJOWVWSTZZN2lKbmxjZ1BkV2E3S091aV9rNHM?oc=5)
 - **41** 📹 **Mangaluru-CSMT Express derails in Ratnagiri** — The Mumbai-bound Mangaluru-CSMT Express derailed in Ratnagiri, Maharashtra, with no injuries reported.
   - Angle: Mumbai-Bound Mangaluru Express Derails in Maharashtra's Ratnagiri · Show: derailed train footage
-  - 10 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOczg4YUludU1vN2pubFhlSFlUSjNVeGVaaDJVdWItU016WGluLXRxWF81X2lUU3Y1Z3pNOWVNVVhfcXhIbDJvS0FzZFk4WDlobVEwNE1LSVlKOTBVbzhselo4aTdvbjBKeDFkemctSjViSncwQ0xRN2l3OGVad2V4V1FrZzE2dFV6QmZqSkFEWXpjbVBucWFwckN3bzI2dHZOUEh2dEFGRGhMcUlTQll6Y1Q3UzU5N2ptUHFiZ21PWnRJOWVWSTZZN2lKbmxjZ1BkV2E3S091aV9rNHM?oc=5)
+  - 10 outlets · first report 37 h ago · [news](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOczg4YUludU1vN2pubFhlSFlUSjNVeGVaaDJVdWItU016WGluLXRxWF81X2lUU3Y1Z3pNOWVNVVhfcXhIbDJvS0FzZFk4WDlobVEwNE1LSVlKOTBVbzhselo4aTdvbjBKeDFkemctSjViSncwQ0xRN2l3OGVad2V4V1FrZzE2dFV6QmZqSkFEWXpjbVBucWFwckN3bzI2dHZOUEh2dEFGRGhMcUlTQll6Y1Q3UzU5N2ptUHFiZ21PWnRJOWVWSTZZN2lKbmxjZ1BkV2E3S091aV9rNHM?oc=5)
