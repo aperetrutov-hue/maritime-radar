@@ -615,6 +615,7 @@
   "added": "2026-12-20T05:08:48+00:00",
   "aka": [
    "asansol-chinakuri-coal-mine-blast-50-dead",
+   "asansol-chinakuri-coal-mine-explosion-death-toll-50",
    "asansol-chinakuri-coal-mine-explosion-final-phase"
   ],
   "first": "2026-12-19T00:50:17+00:00",
@@ -686,6 +687,28 @@
     "outlets": 7,
     "size": 7,
     "what": "The death toll rose to 50 dead with 35 bodies recovered, army divers joined the rescue, and a man was arrested for smashing CCTV."
+   }
+  ]
+ },
+ "asansol-chinakuri-coal-mine-explosion-50-dead": {
+  "added": "2026-12-21T13:41:30+00:00",
+  "first": "2026-12-18T18:12:00+00:00",
+  "last_check": "2026-12-21T13:41:30+00:00",
+  "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPZFhKN3UtMUlMckZuR1JNSkUxVzNUazB4eGQ2ekx6cEFPQ0J3ZkJjU1NjRTl5Zmw2bEpoQW1RSUlHZTNsbmJhd09RLXBhNXRKMDBadjFaNk4zdGotWHRhVi1lU0QxSnVyd2hPS2o5Q2dUUHljdFhQZTBzRlo2T3FxRWJ1Q0JHejU4R2lvMkRKbGNCcDQ5UUFSTGlXUU9tcEwycXRUYmJHcThJc2Y5Q2ttNm5XelAyRmVla2diNGNTQUpYMUM1VV95ZXY0bTJacWVZRUZYbzZDODVVSXkyV3ZydmtjT0pLVmMxOFZhQkh4SU81bTlQYXfSAYMCQVVfeXFMTUVyQW5qaVZhOWxhQlg0Zk9EQ3BCNjVKZEY3YmgzVDM4NUJIUF9TcjhkU29fckdERUhGcFM1eUl3QzFraVdkN0NsaHY3RUZqUUJ0MnJSY2sxVC1YTGxPZWlBamNTTDhYV3UyendzQ1ZrNE5zaUJ0UlZYdGFWUUVXeU1XTVpYZGJOR0ZsUzBhN3pUT3NHVXBBMHhXZmpBLXQxbjk1SEV1aWFaUUtvZmZPMklIMHQxN3hackZMVzRQam5tMnFxNHNHTVp1MTdENzAwUEVhZHY5OVRmXzNDT2I2UVNhMFR4d3phLVo3Ym9ySGlRLXJxTjF3VXFBTnZRaUlqMjdhdw?oc=5",
+  "next": "Recovery of remaining trapped workers",
+  "next_date": "2026-12-22",
+  "niche": "ENG",
+  "one_line": "Rescue workers brought 36 bodies to the surface as operations entered the ninth day following the West Bengal coal mine explosion, with 20 workers still feared trapped.",
+  "topic": "Bengal mine blast 36 bodies recovered",
+  "waves": [
+   {
+    "at": "2026-12-21T13:41:30+00:00",
+    "headline": "Chinakuri Coal Mine Blast: Death Toll Reaches 36 in West Bengal",
+    "kind": "toll",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdVBObWdLQlBKcFJCc2RxM3p3WmtOUWt2VHNMUTFSaGh3OVNzTHRKSXJyQzZsTy1jQ0F3anZzcUdwNUNsTWdMSU5velptSHRlU0IyQmVtVjdaVUpHMEtqVUpZMkw4TzEtWElwb28xQ21FZUZXaTJGR0tYQ1RsbEhta2w3b09aSHc3VkFqTUpDTXE5Z3hWT3ZDUjc4UEkwQktfSnFhU1lpbUlQUdIBrwFBVV95cUxOX1p2bHdYbTZsSU1nX0FfTEdHOExQX0I4eDlKdEhrRXBsWVExNmp6d1FaMmZ1R1ZuMl9ZZExyME1zdkdnR2tHemdDdDFNQ3RmUnV6bExrM2c5MUpMZkNFckhlTDd4TmlibHZDRVFZV3NqZWpJZmtNcktSWEVIYlhjal9ybUgyaHdCdEMtMDBnUnZZcnNKeXp5TUpxQl9CbUg3T0VFbUloMHpHNVNEaWNj?oc=5",
+    "outlets": 7,
+    "size": 6,
+    "what": "The death toll in the West Bengal coal mine explosion rose to 36 with bodies brought to the surface, and an arrest was made for damaging CCTV cameras."
    }
   ]
  },
@@ -1795,8 +1818,8 @@
   "next": "Street repair completion report",
   "next_date": "2026-12-24",
   "niche": "ENG",
-  "one_line": "Water service was restored to Sunset Park residents in Brooklyn after a 136-year-old water main burst, causing a massive sinkhole.",
-  "topic": "Brooklyn Sunset Park sinkhole water main break",
+  "one_line": "A massive sinkhole opened in Sunset Park, Brooklyn, following a water main break, forcing home evacuations.",
+  "topic": "Brooklyn sinkhole water main break",
   "waves": [
    {
     "at": "2026-12-19T12:54:08+00:00",
@@ -1963,6 +1986,28 @@
   "one_line": "A small aircraft executed an emergency landing in a Bucks County field.",
   "topic": "Bucks County small plane emergency landing",
   "waves": []
+ },
+ "bucks-county-small-plane-emergency-parachute-landing": {
+  "added": "2026-12-21T13:41:30+00:00",
+  "first": "2026-12-20T19:54:41+00:00",
+  "last_check": "2026-12-21T13:41:30+00:00",
+  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZ1hpdVM2SURBeklPRFRpRTZOU2g2czlvMWlYZTJLUmxMM1VoVzNaVjBBRk9XeWtCaHg0SHBVU1NPdHZPZHA0cXJHVkhjMi1RZXVOSVI3MFBraG1vRWVwZTVHeXJoZm11bVVxVERtWk0tNjVOemhYZW5Yems4WHc2OWF6QmpJQ25Mdjhn?oc=5",
+  "next": "NTSB preliminary investigation report",
+  "next_date": "2026-12-28",
+  "niche": "FLIGHT",
+  "one_line": "A small plane successfully deployed an emergency parachute system to land safely in a Bucks County, Pennsylvania field with no serious injuries reported.",
+  "topic": "Bucks County small plane emergency parachute landing",
+  "waves": [
+   {
+    "at": "2026-12-21T13:41:30+00:00",
+    "headline": "Video shows small plane deploying parachute during emergency landing in Buckingham Township, Bucks County",
+    "kind": "video",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORXNhM1d0b1pzaVZ6TGRqTmxTM3FVUWl3WDk4em50bTU1YWZjR1BKRU5QZmdTVXU0YmxKcFRveGo3SFhuLWpGbjlZMVJGem5MQS1UZHZKbVNMU3k5b0NQOGR1UkVTWGRabHBqTkVRbjJBUUpNSkpMUW9zWkNCUElfUGx5bTNSVGxXWXk0VFl6ajlCQQ?oc=5",
+    "outlets": 6,
+    "size": 5,
+    "what": "Video footage was released showing a small plane successfully deploying an emergency parachute system to land in a Bucks County field."
+   }
+  ]
  },
  "calgary-boy-killed-avalanche-bc": {
   "added": "2026-12-21T01:53:17+00:00",
@@ -3335,6 +3380,9 @@
  },
  "ecuador-el-nino-floods-landslides": {
   "added": "2026-12-21T04:04:38+00:00",
+  "aka": [
+   "ecuador-el-nino-floods-death-toll-19"
+  ],
   "first": "2026-12-20T05:00:00+00:00",
   "last_check": "2026-12-21T04:33:49+00:00",
   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMVROc0JkTk9STWdXSzh2cDQtZU8yUnN5dDQ2U0N6MzN2UFdIdS1VMFNGTFhER21nYWdGNzFTOFlqSkhGYzhMZW5YcTE1YTFKT0kybjU3dmZLbXYtbTR1RnpnT25zWU8xUzRzQ3h3OU92UTI3ek11NFEzcUVNc1pMUEhoZk5hbjN2d2otakY2aExGSXVmUExFMnhUZHVsQmdGX3fSAacBQVVfeXFMTXdkTWhsTlljUkd6dFRWSGc3bHVjdGI5ZWZZTjBYbWE4WVBqYTV2U05tVTNxZnBrUDIyMEszZ2Z3d2FOaW1xLXQtaFdvZUlseHRhbDJEZkUtUnZnbW1qb1hwRE1DRlBwbGlCZUJiWnJTRUdFNVJyTUpEaDdTTzlGSng0NUo1eDJDLW1JUlZHaEE0dG05WEtCS3FTTUhyZGdOQjB5OVZzekk?oc=5",
@@ -4883,7 +4931,7 @@
  "florida-mom-dating-app-disappearance": {
   "added": "2026-12-14T18:14:54+00:00",
   "first": "2026-12-13T00:57:22+00:00",
-  "last_check": "2026-12-18T13:35:33+00:00",
+  "last_check": "2026-12-21T13:41:30+00:00",
   "link": "https://youtu.be/kQaFIp_-nlc",
   "next": "Police press conference",
   "next_date": "2026-12-16",
@@ -5053,8 +5101,8 @@
   "next": "Memorial service announcements",
   "next_date": "2026-12-28",
   "niche": "CELEB",
-  "one_line": "Frankie Valli, legendary lead singer of the Four Seasons and inspiration for 'Jersey Boys', died at the age of 92.",
-  "topic": "Frankie Valli death at 92",
+  "one_line": "Frankie Valli, legendary lead singer of The Four Seasons and the inspiration behind 'Jersey Boys,' has died at age 92.",
+  "topic": "Frankie Valli dies at 92",
   "waves": []
  },
  "g20-summit-florida-2026": {
@@ -6596,8 +6644,8 @@
   "first": "2026-12-16T22:15:47+00:00",
   "last_check": "2026-12-21T12:52:12+00:00",
   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdjRoY09MRzBnUmVEbWhlenlEYlNiZEthSFg3NFhQOGFmRUx5U1MyQ2lxSmVQS2J5LWllN2JIWEt6NU5wcXd2OHdUeWVrdjJqYnJFRHNJVUhTNU9mQWhISHFHcXQ5bmFDb3U0SnRUSW5xN2p1RE56NDlPOUhheHRPdlZYX3liRDdUZ1BaNnM3dWhmT2FKR3o4RTBUMnAzMjB5OGk2akFjb0RhVmhxNExLTk5ETkYxbm04UVJxYlJR?oc=5",
-  "next": "Release of underwater exploration footage and further artifact details",
-  "next_date": "2026-12-28",
+  "next": "archaeological survey report",
+  "next_date": "2027-01-17",
   "niche": "BOAT",
   "one_line": "A remarkably intact 150-year-old shipwreck from 1880 was discovered in Lake Superior during a search for a missing Air Force jet.",
   "topic": "150-year-old shipwreck discovered in Lake Superior",
@@ -8875,7 +8923,7 @@
   "next": "Weather update",
   "next_date": "2026-12-21",
   "niche": "WEATHER",
-  "one_line": "Heavy snowfall hits mountain passes and triggers winter driving conditions.",
+  "one_line": "A heavy snowy weekend hit mountain passes, bringing hazardous winter driving conditions.",
   "topic": "Mountain snow winter driving conditions",
   "waves": []
  },
@@ -11213,6 +11261,10 @@
  },
  "seatac-airport-snow-runway-closure": {
   "added": "2026-12-21T13:04:53+00:00",
+  "aka": [
+   "seatac-airport-snow-runway-closures-faa-holds",
+   "seattle-airport-snow-ground-stop"
+  ],
   "first": "2026-12-21T05:02:29+00:00",
   "last_check": "2026-12-21T13:04:53+00:00",
   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOT0ozb2RVV1BiaWxLZlItd1VKNXh0NFcxdVhjWXJYcUhwNk5vS2haS1VMMkJvZ0w0Mk9DaVhxZF9fSHdfY0NnVlBEWUhNc3o2TkRkSlpKRXpCeGhKZUNFci1IZndXaFgzNkliUnp5X2FiQUVmZHBTdC1lX25lQ3BGOU5TUnFybDByZ253djBWVFRUUmZsUTN4S3pfV3V3SjFySFBWbHNRaHFIR05JdERSNi1lbG5xZw?oc=5",
@@ -11221,6 +11273,18 @@
   "niche": "FLIGHT",
   "one_line": "Heavy snow and ice shut down runways at Seattle-Tacoma International Airport, triggering an FAA ground stop and affecting thousands of holiday travelers.",
   "topic": "Sea-Tac airport snow ground stop and closures",
+  "waves": []
+ },
+ "seatac-snow-ice-airport-shutdown": {
+  "added": "2026-12-21T13:41:30+00:00",
+  "first": "2026-12-21T06:08:20+00:00",
+  "last_check": "2026-12-21T13:41:30+00:00",
+  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOT0ozb2RVV1BiaWxLZlItd1VKNXh0NFcxdVhjWXJYcUhwNk5vS2haS1VMMkJvZ0w0Mk9DaVhxZF9fSHdfY0NnVlBEWUhNc3o2TkRkSlpKRXpCeGhKZUNFci1IZndXaFgzNkliUnp5X2FiQUVmZHBTdC1lX25lQ3BGOU5TUnFybDByZ253djBWVFRUUmZsUTN4S3pfV3V3SjFySFBWbHNRaHFIR05JdERSNi1lbG5xZw?oc=5",
+  "next": "Airport reopening and flight schedule normalization",
+  "next_date": "2026-12-22",
+  "niche": "FLIGHT",
+  "one_line": "Snow and ice shut down Sea-Tac Airport runways, triggering FAA ground stops and stranding thousands of holiday travelers.",
+  "topic": "Sea-Tac airport snow ice runway shutdown",
   "waves": []
  },
  "seatac-snowstorm-tarmac-stranded-passengers": {
@@ -11288,7 +11352,7 @@
   "next": "Weather advisory updates",
   "next_date": "2026-12-22",
   "niche": "WEATHER",
-  "one_line": "A winter storm sweeps across the Seattle metro area, impacting local traffic and airport travel.",
+  "one_line": "A powerful winter storm swept over the Seattle metropolitan area, severely impacting traffic and airport travel.",
   "topic": "Seattle metro winter storm snow",
   "waves": []
  },
@@ -11388,7 +11452,7 @@
   "next": "Power restoration progress",
   "next_date": "2026-12-23",
   "niche": "WEATHER",
-  "one_line": "A heavy winter storm knocked out power to more than 250,000 customers and triggered a ground stop at Sea-Tac Airport in Seattle.",
+  "one_line": "A severe winter storm cut power to over 250,000 customers in the Seattle region and triggered a ground stop at Sea-Tac Airport.",
   "topic": "Seattle winter storm power outages",
   "waves": []
  },
@@ -11597,6 +11661,29 @@
    }
   ]
  },
+ "serbia-munitions-factory-blast": {
+  "added": "2026-12-21T13:41:30+00:00",
+  "first": "2026-12-20T10:49:42+00:00",
+  "last_check": "2026-12-21T13:41:30+00:00",
+  "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPV2hveWJYdHc1VzJiMWx0SDNuNkZUWWMyZFhFQ1ctQmkzclhOc0xobjF5d2FIcVJqaG1jZ0VUYV9sYmNkaTRlcjBGSGtoT01DeVdhNklFTk1qNXdEcjJCdjBNeE1WQms2THpySGI0emxyUVhXWkdTYW1NaWRhcVB0RlhHZklYeEpnMTVydjQxV0pTLS1ROFBtcnFBeWVwWUt5VlpGTkRTT3B4cW93TzRLcVdYTmZtV0FyN2tOSUtCaTlZWWlOc3FkbjY4Y0MtOU1MTS02NWRrTl9haW5TTXJYdDlpalF0REdKNmU1RFJleDdWS0FTbjJCcXRWSTJTdjRRNXUwdGRjbFBIeV8t?oc=5",
+  "next": "Official joint investigation findings",
+  "next_date": "2027-01-10",
+  "niche": "ENG",
+  "one_line": "European investigators arrived in Serbia to assist in probing a deadly munitions factory explosion that killed 16 people amid suspected Russian involvement.",
+  "topic": "Serbia munitions factory blast investigation",
+  "waves": [
+   {
+    "at": "2026-12-21T13:41:30+00:00",
+    "dup": "R3 same place, same kind, same words",
+    "headline": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions",
+    "kind": "report",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVnZYaVAxR3NJM1prWlQ5Z3BlbXVINDdiNEZ4V3hQZkZCd1pnVHFmQ2Q1bGNkUV9KWVlNMms1dzF2WHBSSm5fNzRHOU92SjFfQlFrWGFQcjJvY0lGSkpHVkJsdlFPVXlHRmZsN3RpRF9NX2F0TldjX25rOGNoSUs1bTZMR0IxdmZ1OVhvM0FldEltOWVwTUJVWg?oc=5",
+    "outlets": 8,
+    "size": 7,
+    "what": "US intelligence and European investigators concluded that Russian military spies were behind the deadly munitions factory explosions in Serbia."
+   }
+  ]
+ },
  "serbia-prva-iskra-factory-accident-death-toll": {
   "added": "2026-12-19T11:55:32+00:00",
   "first": "2026-12-18T23:46:05+00:00",
@@ -11719,8 +11806,8 @@
   "next": "Power restoration updates",
   "next_date": "2026-12-23",
   "niche": "WEATHER",
-  "one_line": "Thousands of residents were left without power after heavy snow blankets South Snohomish County, triggering airport disruptions in Seattle.",
-  "topic": "Snohomish County snow storm",
+  "one_line": "Thousands of residents lost power after heavy snow blanketed South Snohomish County.",
+  "topic": "Snohomish County snow power outages",
   "waves": [
    {
     "at": "2026-12-21T11:53:42+00:00",
@@ -11771,6 +11858,16 @@
   "niche": "WEATHER",
   "one_line": "A heavy snowy weekend hits the mountains, prompting winter driving warnings.",
   "topic": "Mountain snow winter driving",
+  "waves": []
+ },
+ "solar-storm-aurora-northern-lights-us": {
+  "added": "2026-12-21T13:41:30+00:00",
+  "first": "2026-12-20T20:26:25+00:00",
+  "last_check": "2026-12-21T13:41:30+00:00",
+  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVTRlZUJnbzN5RC04SmRPTW1tbWxPbkxBVGdpRGNleC1qWUNQRjlHSjgxWnBiUjRwNUJqa0xUZU94UFhlSVB2NmlEa2d4TXFVRjlFR0RWa2d5VUNNZWJPeVVOUFI5U2M0NnlPSldsS1lybHNFenRmT3djMjhiZEdDSE1qN0d2bDhCUDZJZ09Kd2hRQUtKb2VjSmpYR0h4TzdDWEdoVWduRzRHSE9aTkdibmpBZlpqcE5PLW8ycA?oc=5",
+  "niche": "SPACE",
+  "one_line": "Strong solar storms made the northern lights visible across up to 20 US states.",
+  "topic": "Northern lights aurora forecast US",
   "waves": []
  },
  "somali-refugee-deportation-minnesota-backlash": {

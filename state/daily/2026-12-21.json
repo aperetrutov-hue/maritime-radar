@@ -1,5 +1,5 @@
 {
- "ai_calls": 164,
+ "ai_calls": 180,
  "alerts": [],
  "blocked": [
   {
@@ -321,6 +321,21 @@
    "conf": 90,
    "reason": "US military strike on a suspected drug smuggling boat",
    "title": "3 People Rescued After US Strike On Suspected Drug Vessel In Eastern Pacific"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Houthis threaten Saudi ports following coalition operation in Yemen"
+  },
+  {
+   "conf": 100,
+   "reason": "Drone attacks on vessels in the Black Sea conflict zone",
+   "title": "Black Sea: Three vessels struck by drones leaving one captain missing"
+  },
+  {
+   "conf": 90,
+   "reason": "War-linked sanctions targeting Iran and its shadow fleet tankers",
+   "title": "US imposes new Iran-related sanctions and delists nine tankers"
   }
  ],
  "items": [
@@ -1296,6 +1311,27 @@
    "story": "atlas-ocean-voyages-speakers",
    "title": "Guest Speakers Announced for Atlas Ocean’s 2027 Cultural Expeditions",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "china-deep-submersible-tests",
+   "title": "Xinhua News | China's manned deep-sea submersible completes 7,000-meter sea trials",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "deepwater-horizon-health-risks",
+   "title": "Deepwater Horizon: Norway investigates long-term health risks for seafarers",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "shipping-company-oily-waste-fine",
+   "title": "Shipping company fined $2 million for concealing oily waste discharges",
+   "us": false
   }
  ],
  "morning_sent": true,
