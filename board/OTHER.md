@@ -1,4 +1,4 @@
-# News board — Mon 21 Dec 14:52 Vilnius
+# News board — Mon 21 Dec 15:04 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -11,10 +11,10 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 0 outlets · first report 17 h ago · YT best: Eyewitness News ABC7NY 181K in 13h · [news](https://youtu.be/MW9b4UJ1ZPI)
 - **72** 🇺🇸 📹 **Plaza Hotel NYC close renovations** — The iconic Plaza Hotel in New York City, featured in Home Alone 2, announced plans to close for 4 years for extensive renovations.
   - Angle: Famous New York City Plaza Hotel to close for 4 years for massive renovations · Show: Plaza Hotel exterior · Next: Renovation start date
-  - 0 outlets · first report 37 h ago · YT best: CBS News 678K in 33.9h · [news](https://youtu.be/Au6Az76MDUI)
+  - 0 outlets · first report 38 h ago · YT best: CBS News 678K in 33.9h · [news](https://youtu.be/Au6Az76MDUI)
 - **72** 🇺🇸 📹 **The Plaza hotel NYC closing** — The iconic Plaza hotel in New York City announces a 4-year closure for major renovations.
   - Angle: The Plaza, New York City Hotel to Close for 4 Years for Renovations · Show: Plaza hotel exterior
-  - 0 outlets · first report 37 h ago · YT best: CBS News 543K in 25.7h · [news](https://youtu.be/Au6Az76MDUI)
+  - 0 outlets · first report 38 h ago · YT best: CBS News 543K in 25.7h · [news](https://youtu.be/Au6Az76MDUI)
 - **68** 🇺🇸 📹 **Avengers Doomsday ending and infinity vision** — Fans search for meaning behind Avengers: Doomsday's divisive ending and post-credits scene.
   - Angle: Avengers: Doomsday Ending Explained and Infinity Vision Details · Show: movie poster and scene stills
   - 3 outlets · first report 30 h ago · YT best: keramagz 78K in 6.8h · [news](https://www.engadget.com/2351268/disney-infinity-vision-is-the-only-good-thing-to-come-out-of-avengers-doomsday/)

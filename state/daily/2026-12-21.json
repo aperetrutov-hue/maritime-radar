@@ -1,5 +1,5 @@
 {
- "ai_calls": 180,
+ "ai_calls": 163,
  "alerts": [],
  "blocked": [
   {
@@ -308,8 +308,18 @@
    "title": "Eight nations call for protection of key global shipping routes"
   },
   {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Romania Blames Russia After Drone Strikes Hit 3 Merchant Ships Near Danube Mouth"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic"
+  },
+  {
    "conf": 90,
-   "reason": "US military strike on a suspected drug vessel in the Eastern Pacific",
+   "reason": "US military strike on a suspected drug smuggling boat",
    "title": "3 People Rescued After US Strike On Suspected Drug Vessel In Eastern Pacific"
   }
  ],
@@ -1162,15 +1172,64 @@
    "us": false
   },
   {
+   "breaking": false,
+   "score": 15,
+   "story": "united-states-coast-guard-news",
+   "title": "261118-G-FK377-1216",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "india-first-lng-ship-transfer-gujarat",
+   "title": "India’s First LNG Ship-To-Ship Transfer Begins At Gujarat’s Deendayal Port",
+   "us": false
+  },
+  {
    "breaking": true,
-   "score": 55,
+   "score": 50,
    "story": "kuala-perlis-ferry-building-crash",
    "title": "Ferry Carrying Over 60 Vehicles Hits Kuala Perlis Jetty In Malaysia Causing RM300,000 Damage",
    "us": false
   },
   {
    "breaking": false,
-   "score": 5,
+   "score": 40,
+   "story": "blue-dream-melody-auction",
+   "title": "Cruise Ship Blue Dream Melody Heads To Auction After Chinese Operator Collapses",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "bangladesh-ferry-capsize-death-toll",
+   "title": "Death toll from Bangladesh ferry capsize rises to 34",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "indian-coast-guard-pollution-control-vessel",
+   "title": "Indian Coast Guard Inducts Samudra Prachet, Its Second Indigenous Pollution Control Vessel",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "celebrity-cruises-nirvana-series",
+   "title": "Celebrity Cruises Unveils Nirvana Series, Its First New Ship Class Since 2018",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "strait-shooter-ii-catamaran-delivery",
+   "title": "Carpentaria Marine Expands Fleet with New Offshore Support Vessel",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
    "story": "ship-masts-educational-guide",
    "title": "Go With the Flow Part 3: Proper Use of Current to Save Time and Money",
    "us": false

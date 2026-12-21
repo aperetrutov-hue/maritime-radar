@@ -2903,6 +2903,33 @@
   "topic": "Coast Guard seizes battery scrap",
   "us": false
  },
+ "bangladesh-ferry-capsize-death-toll": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-21T13:04:53+00:00",
+  "headlines": [
+   "Death toll from Bangladesh ferry capsize rises to 34"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-21T13:04:53+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNY2pZUThEekNvbE05dlp4VDB5ZTlpM2o5VTBuTEtjbDIxYmZGVFRYSDNpSVBKeTM5RjEyemJPdi1PbG9kSmZIdldzb3RGQVpmS0JRbEFYUjVuUFJVUkRxaE5MeXY5TklZOE9jay01X0pFbEs5YlQ4b3E2Qi0xalBQakZ4TDNUbElqSjlrQWpLWHZYbWR5YkE?oc=5",
+   "published": "2026-12-20T20:16:20+00:00",
+   "title": "Death toll from Bangladesh ferry capsize rises to 34"
+  },
+  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNY2pZUThEekNvbE05dlp4VDB5ZTlpM2o5VTBuTEtjbDIxYmZGVFRYSDNpSVBKeTM5RjEyemJPdi1PbG9kSmZIdldzb3RGQVpmS0JRbEFYUjVuUFJVUkRxaE5MeXY5TklZOE9jay01X0pFbEs5YlQ4b3E2Qi0xalBQakZ4TDNUbElqSjlrQWpLWHZYbWR5YkE?oc=5",
+  "names": [],
+  "one_line": "The death toll from a ferry capsize in Bangladesh has risen to 34.",
+  "recent": [],
+  "score": 45,
+  "sources": [
+   "Yeni Safak English"
+  ],
+  "title": "Death toll from Bangladesh ferry capsize rises to 34",
+  "topic": "Bangladesh ferry capsize fatalities",
+  "us": false
+ },
  "bangladesh-security-clashes-hasina": {
   "alerted": null,
   "big_sent": false,
@@ -3688,32 +3715,34 @@
   "eff": 27,
   "first_seen": "2026-12-20T11:29:38+00:00",
   "headlines": [
-   "Blue Dream Melody to be auctioned following Chinese cruise operator’s collapse"
+   "Blue Dream Melody to be auctioned following Chinese cruise operator’s collapse",
+   "Cruise Ship Blue Dream Melody Heads To Auction After Chinese Operator Collapses"
   ],
   "hot": null,
-  "last_seen": "2026-12-20T11:29:38+00:00",
+  "last_seen": "2026-12-21T13:04:53+00:00",
   "latest": {
-   "link": "https://www.cruisemapper.com/news/17078-blue-dream-melody-auctioned-following-chinese-cruise-operator-collapse",
-   "published": "2026-12-20T11:29:38+00:00",
-   "title": "Blue Dream Melody to be auctioned following Chinese cruise operator’s collapse"
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1hMHdGZkg0NTZIRnZXcWhaYmRYbEFDQ2tUaGxaampxVDlLeFR1Q0sxVkFYeEtWeVViTzBEa182Yzc1b3hwbnFWVFRDM2J0QTVGbktwTm5ZT2VQSUkxdHZDS3djX2hzb21OSkU0d3lPVVRKeUtKekww?oc=5",
+   "published": "2026-12-21T12:05:34+00:00",
+   "title": "Cruise Ship Blue Dream Melody Heads To Auction After Chinese Operator Collapses"
   },
-  "link": "https://www.cruisemapper.com/news/17078-blue-dream-melody-auctioned-following-chinese-cruise-operator-collapse",
+  "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1hMHdGZkg0NTZIRnZXcWhaYmRYbEFDQ2tUaGxaampxVDlLeFR1Q0sxVkFYeEtWeVViTzBEa182Yzc1b3hwbnFWVFRDM2J0QTVGbktwTm5ZT2VQSUkxdHZDS3djX2hzb21OSkU0d3lPVVRKeUtKekww?oc=5",
   "names": [
    "Blue Dream Melody"
   ],
-  "one_line": "The cruise ship Blue Dream Melody is set to be auctioned following the collapse of its Chinese operator.",
+  "one_line": "The cruise ship Blue Dream Melody is heading to auction after its Chinese operator collapsed.",
   "recent": [
    {
-    "published": "2026-12-20T11:29:38+00:00",
-    "source": "CruiseMapper cruise news",
-    "trade": true
+    "published": "2026-12-21T12:05:34+00:00",
+    "source": "Marine Insight",
+    "trade": false
    }
   ],
-  "score": 30,
+  "score": 40,
   "sources": [
-   "CruiseMapper cruise news"
+   "CruiseMapper cruise news",
+   "Marine Insight"
   ],
-  "title": "Blue Dream Melody to be auctioned following Chinese cruise operator’s collapse",
+  "title": "Cruise Ship Blue Dream Melody Heads To Auction After Chinese Operator Collapses",
   "topic": "Blue Dream Melody auction",
   "us": false
  },
@@ -6528,22 +6557,23 @@
   "headlines": [
    "Celebrity Cruises Plans Its First Nirvana Ship for 2031",
    "Celebrity Cruises to debut new ship class in 2031",
-   "Celebrity Cruises unveils its new Nirvana ship class"
+   "Celebrity Cruises unveils its new Nirvana ship class",
+   "Celebrity Cruises Unveils Nirvana Series, Its First New Ship Class Since 2018"
   ],
   "hot": null,
-  "last_seen": "2026-12-17T09:50:19+00:00",
+  "last_seen": "2026-12-21T13:04:53+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNHBoVmxsMElHZFYyX29tTHN0eVVBNUk5UVhDejE1aVNoZk1HMC1QN3FwTnZMVnJMYXNrRzMxMDNNNWpkWi0zRmVxc01GcVFGSEZJZlhlcXJlUTBIN0NZRHZUZV9BbjJweFl4Q04xdkJPMXlYMjRaaHd2OGp1b2ZURjJPczZrZVdwOGhjNnJlbHRCQ0Q4bGVXQXVYSmxjWVFndFNTUkRvMW1NdTZIeG5PUkgxczNpWFJx?oc=5",
-   "published": "2026-12-17T09:29:27+00:00",
-   "title": "Celebrity Cruises unveils its new Nirvana ship class"
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE53anEweGlPd0J6aUtNalc2YmpYY1VMWGlIN3NCOFJLZ1hGenJmU1djX0xmdEhvNEZ0Ylp2YklLNHZIaHRQUnJlSDJsOTR6dGxsY05jbUxETEhST0RDWkNQQm1Ua01wMFFUc1FOREoyMmZWX0JoQ3R6MA?oc=5",
+   "published": "2026-12-21T12:10:27+00:00",
+   "title": "Celebrity Cruises Unveils Nirvana Series, Its First New Ship Class Since 2018"
   },
   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUUYxbi1ISDZhRUFWbkxIcDNCVU1HMFRyODNBNThzXzgwN1RTUzNJN25QenZxRkp2bGgteElJcXlQeVhjWWJSUDZFYVBXeklCWjVRYjBnRDU0TlpCem9vck1Ubklyc09NRmlQU3FDc3FEWlBKWXAzdllMVnRibXRNWGtyWnNhWUtJM20zQnJiRnU4WmFRYWFNZGNWbnI4X29RaEV6ZnVzSQ?oc=5",
   "names": [],
   "one_line": "Celebrity Cruises announces plans for its first Nirvana-class ship for 2031.",
   "recent": [
    {
-    "published": "2026-12-17T09:29:27+00:00",
-    "source": "KarloBag.eu",
+    "published": "2026-12-21T12:10:27+00:00",
+    "source": "Marine Insight",
     "trade": false
    }
   ],
@@ -6551,7 +6581,8 @@
   "sources": [
    "deeparrival.com",
    "Cruise Trade News",
-   "KarloBag.eu"
+   "KarloBag.eu",
+   "Marine Insight"
   ],
   "title": "Celebrity Cruises Plans Its First Nirvana Ship for 2031",
   "topic": "Celebrity Cruises new ship class",
@@ -19387,6 +19418,39 @@
   "topic": "India coal mine rescue",
   "us": false
  },
+ "india-first-lng-ship-transfer-gujarat": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-21T13:04:53+00:00",
+  "headlines": [
+   "India’s First LNG Ship-To-Ship Transfer Begins At Gujarat’s Deendayal Port"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-21T13:04:53+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9JVWdBem1oN2hRYjJhNWUxYUVvNlJuRkxieVBhVXhBZ1dfSVhjWTdsclkwRzNuLUhRd1ZRcUxNOFlqU1dNSmFpYmh3WUhlbzlwQXI0V1lCTWVYUFpuX1JrVU95U0M0VlU1enpjeUljOG5MZDc5NzBJ?oc=5",
+   "published": "2026-12-21T11:45:25+00:00",
+   "title": "India’s First LNG Ship-To-Ship Transfer Begins At Gujarat’s Deendayal Port"
+  },
+  "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9JVWdBem1oN2hRYjJhNWUxYUVvNlJuRkxieVBhVXhBZ1dfSVhjWTdsclkwRzNuLUhRd1ZRcUxNOFlqU1dNSmFpYmh3WUhlbzlwQXI0V1lCTWVYUFpuX1JrVU95U0M0VlU1enpjeUljOG5MZDc5NzBJ?oc=5",
+  "names": [],
+  "one_line": "India began its first LNG ship-to-ship transfer at Gujarat’s Deendayal Port.",
+  "recent": [
+   {
+    "published": "2026-12-21T11:45:25+00:00",
+    "source": "Marine Insight",
+    "trade": false
+   }
+  ],
+  "score": 20,
+  "sources": [
+   "Marine Insight"
+  ],
+  "title": "India’s First LNG Ship-To-Ship Transfer Begins At Gujarat’s Deendayal Port",
+  "topic": "LNG ship-to-ship transfer India",
+  "us": false
+ },
  "india-hydrogen-containership-launch": {
   "alerted": null,
   "big_sent": false,
@@ -19565,6 +19629,39 @@
   ],
   "title": "India inducts Samudra Prachet, its 2nd indigenous maritime pollution control vessel",
   "topic": "India pollution control vessel induction",
+  "us": false
+ },
+ "indian-coast-guard-pollution-control-vessel": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-21T13:04:53+00:00",
+  "headlines": [
+   "Indian Coast Guard Inducts Samudra Prachet, Its Second Indigenous Pollution Control Vessel"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-21T13:04:53+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5VRmE5eGVKanBaUS1ZWUlYNTNMbWpJSlFTODZKNDNKV282YTFjYU9iRVR0VmRtdHhRejRXZWtOWkZIMjhDZnJZNnIxUHVUV2VkbWZ5TjN6VDlkQ1o4a012RWsteTRNd2xkQ002emJVUUFKOURRcmlB?oc=5",
+   "published": "2026-12-21T12:20:11+00:00",
+   "title": "Indian Coast Guard Inducts Samudra Prachet, Its Second Indigenous Pollution Control Vessel"
+  },
+  "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5VRmE5eGVKanBaUS1ZWUlYNTNMbWpJSlFTODZKNDNKV282YTFjYU9iRVR0VmRtdHhRejRXZWtOWkZIMjhDZnJZNnIxUHVUV2VkbWZ5TjN6VDlkQ1o4a012RWsteTRNd2xkQ002emJVUUFKOURRcmlB?oc=5",
+  "names": [],
+  "one_line": "The Indian Coast Guard inducted its second indigenous pollution control vessel, Samudra Prachet.",
+  "recent": [
+   {
+    "published": "2026-12-21T12:20:11+00:00",
+    "source": "Marine Insight",
+    "trade": false
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "Marine Insight"
+  ],
+  "title": "Indian Coast Guard Inducts Samudra Prachet, Its Second Indigenous Pollution Control Vessel",
+  "topic": "Indian Coast Guard new vessel",
   "us": false
  },
  "indian-navy-commissions-new-vessels": {
@@ -22111,7 +22208,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-21T12:52:12+00:00",
+  "brk_at": "2026-12-21T13:04:53+00:00",
   "brk_score": 65,
   "checked_old": null,
   "eff": 65,
@@ -22125,7 +22222,7 @@
    "Ferry Carrying Over 60 Vehicles Hits Kuala Perlis Jetty In Malaysia Causing RM300,000 Damage"
   ],
   "hot": null,
-  "last_seen": "2026-12-21T12:52:12+00:00",
+  "last_seen": "2026-12-21T13:04:53+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9VZkxJU0NFdTJfT2FxWG1aaERNd3ZDTGZnamdfWm1ScnI1dkxQX3k4THE3MklrUGZIS3doOHpNbnRtRzJ4VHhpVS10NWRSbExoNG5ELW9SeEdtRHNfUjB3TDRFdEVSWlVqN1NSZmdBc3k4dTJQOEE?oc=5",
    "published": "2026-12-21T11:50:54+00:00",
@@ -36805,7 +36902,7 @@
    "Go With the Flow Part 3: Proper Use of Current to Save Time and Money"
   ],
   "hot": null,
-  "last_seen": "2026-12-21T12:52:12+00:00",
+  "last_seen": "2026-12-21T13:04:53+00:00",
   "latest": {
    "link": "https://www.marinelink.com/news/go-flow-part-proper-current-save-time-545244",
    "published": "2026-12-21T12:44:07+00:00",
@@ -38785,32 +38882,39 @@
   "eff": 20,
   "first_seen": "2026-12-21T02:42:04+00:00",
   "headlines": [
-   "Australia's Carpentaria Marine takes delivery of catamaran OSV"
+   "Australia's Carpentaria Marine takes delivery of catamaran OSV",
+   "Carpentaria Marine Expands Fleet with New Offshore Support Vessel"
   ],
   "hot": null,
-  "last_seen": "2026-12-21T02:42:04+00:00",
+  "last_seen": "2026-12-21T13:04:53+00:00",
   "latest": {
-   "link": "https://www.bairdmaritime.com/offshore/offshore-support-maintenance/strait-shooter-ii-cairns-delivery",
-   "published": "2026-12-21T02:05:29+00:00",
-   "title": "Australia's Carpentaria Marine takes delivery of catamaran OSV"
+   "link": "https://www.marinelink.com/news/carpentaria-marine-expands-fleet-new-545245",
+   "published": "2026-12-21T12:39:56+00:00",
+   "title": "Carpentaria Marine Expands Fleet with New Offshore Support Vessel"
   },
-  "link": "https://www.bairdmaritime.com/offshore/offshore-support-maintenance/strait-shooter-ii-cairns-delivery",
+  "link": "https://www.marinelink.com/news/carpentaria-marine-expands-fleet-new-545245",
   "names": [
    "Strait Shooter II"
   ],
-  "one_line": "Carpentaria Marine has taken delivery of the new catamaran offshore support vessel Strait Shooter II in Australia.",
+  "one_line": "Carpentaria Marine Services took delivery of the new multi-purpose offshore support vessel Strait Shooter II.",
   "recent": [
    {
     "published": "2026-12-21T02:05:29+00:00",
     "source": "Baird Maritime",
     "trade": true
+   },
+   {
+    "published": "2026-12-21T12:39:56+00:00",
+    "source": "MarineLink",
+    "trade": true
    }
   ],
-  "score": 20,
+  "score": 25,
   "sources": [
-   "Baird Maritime"
+   "Baird Maritime",
+   "MarineLink"
   ],
-  "title": "Australia's Carpentaria Marine takes delivery of catamaran OSV",
+  "title": "Carpentaria Marine Expands Fleet with New Offshore Support Vessel",
   "topic": "Carpentaria Marine OSV delivery",
   "us": false
  },
@@ -41900,19 +42004,19 @@
   "eff": 25,
   "first_seen": "2026-12-19T08:06:40+00:00",
   "headlines": [
-   "261101-G-MR731-1002",
    "A1C Ownbey perfroms testing on a gas mask",
    "Coast Guard repatriates two aliens to Cuba",
    "261031-G-G0200-1001",
    "261101-G-G0200-1001",
-   "261201-G-GK178-1126"
+   "261201-G-GK178-1126",
+   "261118-G-FK377-1216"
   ],
   "hot": null,
-  "last_seen": "2026-12-21T12:32:39+00:00",
+  "last_seen": "2026-12-21T13:04:53+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE10RXVtWmc4QUxGbXZfQlE0QVladHhFZnhoeG1rQkd1amJjcUczR3ZQZU11ZUFOZHZrejMyWlNRcEc4aHhUcHJ0TFlGa1l5UkVZVzVqTG9OVmNkMEVhTUF6ZXI4QkRHNzZyUHZqWmhDUmNXdHJmaWc?oc=5",
-   "published": "2026-12-21T07:33:36+00:00",
-   "title": "261201-G-GK178-1126"
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1BNVMxS1FGUThFNkVIaUJSR0diUHFpQTZiRzUxVUZHMmFLNGdTZjh3cGxldFJDNlNfbElMcV9RZlJfZmQ4VlJuVEhoUmZTRElkNHJfNkNlYV9KZ09NZVJjT1lBLWtVSVpxUlo5b0NySE9xN3BtdlE?oc=5",
+   "published": "2026-12-21T10:33:58+00:00",
+   "title": "261118-G-FK377-1216"
   },
   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5iVFR5SUtySHJJVURKNTlvRFZiMzQ1MU92RlRVZU5HclJBN0NNd2JreGhETTVnM09ualVNUlJIZV85TmNiT3E5NlBYMk9YVGw3RUNJck1hNTh4RlQyUTdrMDlGS2QxOGI1N3JCVE5MV2RIR0d3RVE?oc=5",
   "names": [],
@@ -41930,6 +42034,11 @@
    },
    {
     "published": "2026-12-21T07:33:36+00:00",
+    "source": "United States Coast Guard News (.mil)",
+    "trade": false
+   },
+   {
+    "published": "2026-12-21T10:33:58+00:00",
     "source": "United States Coast Guard News (.mil)",
     "trade": false
    }
