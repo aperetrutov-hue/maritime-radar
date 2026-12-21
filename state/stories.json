@@ -5259,6 +5259,39 @@
   "topic": "Callaway fairway woods",
   "us": true
  },
+ "cambridgeshire-road-crash": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-21T07:10:09+00:00",
+  "headlines": [
+   "Drivers complained about 'cracked' Cambridgeshire road before mum and daughter died in crash"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-21T07:10:09+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUGZGZ3JLSkRDd2hmMVQxNW5WTzcwLXpFX2RhWG84ODZXemNySEppMkc0enN2LVl1dHZVMHo1WldjSEVhVVBnU09xOG5RcTBRQ21HeXREaG9ybEJwQVRGRFozS2hqaUViRUdjV3JUTFZPYy1oTmJzZDZZeW14YlVHSklvUXRMVEJnWENabWtCMV9FeWZtNFU2YWxhUS00RnJVc25BTVlhc9IBrAFBVV95cUxObEpuTWxyWnlhbEMzdjBiTjNfWFZ1VElJWFlJS245Ul95VHRBMmJJT0xCVkE3a2dNejNMaW9KdEpWR3Z5N0xMRTcwUnZxMXdmcHBoU2hMRk44RlhSTkdRdGN3RWFSSG9BRGpaTHhrT3lpSWU4RldwWHdNSWpSd1loZk9RaTk3SlpMODYzSm51ZDhvckpiY3l3OGZFR0NUZmNoUnRLSTQ5a2ZaOFlS?oc=5",
+   "published": "2026-12-21T07:00:00+00:00",
+   "title": "Drivers complained about 'cracked' Cambridgeshire road before mum and daughter died in crash"
+  },
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUGZGZ3JLSkRDd2hmMVQxNW5WTzcwLXpFX2RhWG84ODZXemNySEppMkc0enN2LVl1dHZVMHo1WldjSEVhVVBnU09xOG5RcTBRQ21HeXREaG9ybEJwQVRGRFozS2hqaUViRUdjV3JUTFZPYy1oTmJzZDZZeW14YlVHSklvUXRMVEJnWENabWtCMV9FeWZtNFU2YWxhUS00RnJVc25BTVlhc9IBrAFBVV95cUxObEpuTWxyWnlhbEMzdjBiTjNfWFZ1VElJWFlJS245Ul95VHRBMmJJT0xCVkE3a2dNejNMaW9KdEpWR3Z5N0xMRTcwUnZxMXdmcHBoU2hMRk44RlhSTkdRdGN3RWFSSG9BRGpaTHhrT3lpSWU4RldwWHdNSWpSd1loZk9RaTk3SlpMODYzSm51ZDhvckpiY3l3OGZFR0NUZmNoUnRLSTQ5a2ZaOFlS?oc=5",
+  "names": [],
+  "one_line": "Drivers complained about a cracked Cambridgeshire road before a fatal crash claimed the lives of a mother and daughter.",
+  "recent": [
+   {
+    "published": "2026-12-21T07:00:00+00:00",
+    "source": "Cambridge News",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "Cambridge News"
+  ],
+  "title": "Drivers complained about 'cracked' Cambridgeshire road before mum and daughter died in crash",
+  "topic": "Cambridgeshire road fatal crash",
+  "us": false
+ },
  "canada-impaired-driving-fatal-collision": {
   "alerted": null,
   "big_sent": false,
@@ -35931,25 +35964,25 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-18T13:35:33+00:00",
+  "brk_at": "2026-12-21T07:10:09+00:00",
   "brk_score": 80,
   "checked_old": null,
   "eff": 60,
   "first_seen": "2026-12-16T23:20:35+00:00",
   "headlines": [
-   "Seven missing after fire breaks out on tanker off Djibouti's coast",
    "Djibouti says 19 rescued, 7 missing after oil tanker catches fire",
    "Djibouti tanker fire: 19 sailors rescued and seven missing after Lilac sinks",
    "Two Indian Sailors Missing After MT LILAC Sinks Off Djibouti",
    "Seven missing after oil tanker fire off African coast",
-   "Two Indians missing after oil vessel sinks off Djibouti"
+   "Two Indians missing after oil vessel sinks off Djibouti",
+   "Djibouti reports on rescue of sailors from ablaze Lilac"
   ],
   "hot": "saudi-linked-tanker-sinks-djibouti",
-  "last_seen": "2026-12-18T17:50:43+00:00",
+  "last_seen": "2026-12-21T07:10:09+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYnU2WWJoYlUxaEV6bkdCTzVodVcwYkNKMkZ1Y1k5ODduajFlYUVZZ05jSmgwckZqNGpXOXhhWTI2TXZ2Q2ljMi1jcEU4RnFyZ2c1TVZ0OG9DY3NwTGtaQVhxMFB0VkZwcmxwb3VUX24tXzFjOXI2R0xSdW1RaHF5ei1wZzZKcWZIU3NvSC1xcXFPRHFkSDg4aVRMR0xlSm9Q?oc=5",
-   "published": "2026-12-18T11:25:00+00:00",
-   "title": "Seven missing after oil tanker fire off African coast"
+   "link": "https://insurancemarinenews.com/insurance-marine-news/djibouti-reports-on-rescue-of-sailors-from-ablaze-lilac/",
+   "published": "2026-12-21T06:59:44+00:00",
+   "title": "Djibouti reports on rescue of sailors from ablaze Lilac"
   },
   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPc1RPUEN1RTB1WmhBdVF1T3JnVGJlYk1wVENiNm0tdFBHWlVvWTNQTkNDcUxEVWF4Yk9aLXlTdHBZQXI0djVWX0lwMldFaXhTOFg4RzdWa2hxZ3RDUmtpX3VXNi1QTUFzM0NBLXdubFRsS3R5bUZzTEktUzdfU2NFLXZZV3FPSktUYXR2aW9CX1hRV2pSeFkyLVpiUXRvcml3dHhfR2h6dEZ5bXBlb251S3RjcWJZb2wtcjFMUA?oc=5",
   "names": [
@@ -35958,19 +35991,9 @@
   "one_line": "Two Indian sailors are missing after the MT Lilac sank off the coast of Djibouti.",
   "recent": [
    {
-    "published": "2026-12-18T07:30:00+00:00",
-    "source": "Mereja",
-    "trade": false
-   },
-   {
-    "published": "2026-12-18T08:33:49+00:00",
-    "source": "Dainik Jagran MP CG",
-    "trade": false
-   },
-   {
-    "published": "2026-12-18T11:25:00+00:00",
-    "source": "Big News Network.com",
-    "trade": false
+    "published": "2026-12-21T06:59:44+00:00",
+    "source": "Insurance Marine News",
+    "trade": true
    }
   ],
   "score": 80,
@@ -35988,7 +36011,8 @@
    "Mereja",
    "Dainik Jagran MP CG",
    "Big News Network.com",
-   "The Hans India"
+   "The Hans India",
+   "Insurance Marine News"
   ],
   "title": "Two Indian Sailors Missing After MT LILAC Sinks Off Djibouti",
   "topic": "Tanker sinks off Djibouti",

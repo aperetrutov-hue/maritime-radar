@@ -1,5 +1,5 @@
 {
- "ai_calls": 72,
+ "ai_calls": 74,
  "alerts": [],
  "blocked": [
   {
@@ -106,6 +106,41 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Missing Turkish captain found dead after Black Sea drone strike"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Hormuz war insurance costs rise"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Germany threatens shadow fleet boardings"
+  },
+  {
+   "conf": 90,
+   "reason": "Attacks linked to Iran in regional maritime conflict zones.",
+   "title": "Attacks continue from Iran"
+  },
+  {
+   "conf": 95,
+   "reason": "Ships hit and on fire near Constanta, Romania, indicating Black Sea conflict zone attacks.",
+   "title": "Three ships reported as hit / on fire near Constanta, Romania"
+  },
+  {
+   "conf": 70,
+   "reason": "Foreign Ministers meeting to discuss maritime security in the context of ongoing geopolitical conflicts.",
+   "title": "Foreign Ministers meet in Berlin to consider maritime security"
+  },
+  {
+   "conf": 90,
+   "reason": "EU sanctions package directly targeting war-related shipping and shadow fleets.",
+   "title": "EU Sanctions package 22. Details"
+  },
+  {
+   "conf": 60,
+   "reason": "Dispute over a tanker likely tied to war-linked sanctions or shadow fleet legal battles.",
+   "title": "Mercuria wants its tanker back after Baltic Exchange court decision"
   }
  ],
  "items": [
@@ -555,6 +590,20 @@
    "score": 15,
    "story": "german-u-boat-seabed-dispute",
    "title": "A relic from the reign of Kaiser Wilhelm II",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "cambridgeshire-road-crash",
+   "title": "Drivers complained about 'cracked' Cambridgeshire road before mum and daughter died in crash",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "saudi-linked-tanker-sinks-djibouti",
+   "title": "Djibouti reports on rescue of sailors from ablaze Lilac",
    "us": false
   }
  ],
