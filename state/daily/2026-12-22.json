@@ -1,5 +1,5 @@
 {
- "ai_calls": 391,
+ "ai_calls": 396,
  "alerts": [],
  "blocked": [
   {
@@ -366,6 +366,11 @@
    "conf": 90,
    "reason": "Ship hit in suspected Iranian-linked attack",
    "title": "GasLog LNG carrier reportedly hit in new wave of Iranian attacks"
+  },
+  {
+   "conf": 100,
+   "reason": "Directly concerns military operations and logistics targeting occupied Crimea in the ongoing Russia-Ukraine war.",
+   "title": "Operation Griffin’s Claws and Fire Point’s $37.5M investment: Ukraine intensifies pressure on Russia’s logistics in occupied Crimea."
   }
  ],
  "items": [
@@ -1879,6 +1884,20 @@
    "score": 25,
    "story": "indonesian-seafarer-archaeology",
    "title": "Gulf of Carpentaria Dig Finds Traces of Indonesian Seafarers From 1750s",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "houston-i-610-crash",
+   "title": "Overturned tanker on IH-45 blocking exit ramp, frontage road lanes at Longstreet, Houston TranStar cameras show",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "lampedusa-migrant-shipwreck-dec-2026",
+   "title": "Death toll climbs to 20 in illegal migrant shipwreck off Italy",
    "us": false
   }
  ],
