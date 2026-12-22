@@ -1,4 +1,4 @@
-# News board — Tue 22 Dec 13:41 Vilnius
+# News board — Tue 22 Dec 14:10 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -8,16 +8,16 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 9 outlets · first report 33 h ago · [news](https://news.google.com/rss/articles/CBMipAFBVV95cUxQS19RTExWMjBibU42Ymt4b3FjTFJsUk12bFpaYWdjdEtYcnNEaWYyY1h4dEdBYlczRkl4RUFjaGxJZldsNWx3Ynd2aFFMN0tpLTE2aG5OY1Q0OWg1ZEVzUGVWaVpGVElKWlJnVzg5anV3ck11d3ZkQ0J3NGxRWkNhdXlSVjRrSTh2U0Z6TjVXeW1COHBSb0xUT1A0QUQwdDJqWnJNYQ?oc=5)
 - **62** 🇺🇸 📹 **Biloxi deadly train crash crossing closures** — A deadly train crash forced the closure of three railroad crossings in Biloxi.
   - Angle: Deadly Train Crash Closes Three Crossings in Biloxi · Show: train and vehicle wreckage at crossing · Next: Police accident investigation report
-  - 11 outlets · first report 35 h ago · [news](https://news.google.com/rss/articles/CBMimAFBVV95cUxQemVlaWNjZFF5SnFlZFpkeXpUUDlHNHV3bTdhbldCeFR1S05UY1JueEwtTnBWSnZrWDJncGRGWEdHSW5xZ3lMRk5qdnFlSWVCRlpweFl3RThQMTk1cktKc0lKcjE3bTdHcGdoY0JURlJSbkJqQ1RBeW1qcmhRUjZTRk5SbExTUkViaDVab2pCSGdnWFRaakVGbw?oc=5)
+  - 11 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMimAFBVV95cUxQemVlaWNjZFF5SnFlZFpkeXpUUDlHNHV3bTdhbldCeFR1S05UY1JueEwtTnBWSnZrWDJncGRGWEdHSW5xZ3lMRk5qdnFlSWVCRlpweFl3RThQMTk1cktKc0lKcjE3bTdHcGdoY0JURlJSbkJqQ1RBeW1qcmhRUjZTRk5SbExTUkViaDVab2pCSGdnWFRaakVGbw?oc=5)
 - **60** 🇺🇸 📹 **Deadly train crash Biloxi crossings** — A deadly train crash in Biloxi forced the emergency closure of three major rail crossings.
   - Angle: Deadly Train Crash Closes Multiple Crossings in Biloxi · Show: train crash site and closed crossings · Next: Police and NTSB update
   - 6 outlets · first report 23 h ago · [news](https://news.google.com/rss/articles/CBMimAFBVV95cUxQemVlaWNjZFF5SnFlZFpkeXpUUDlHNHV3bTdhbldCeFR1S05UY1JueEwtTnBWSnZrWDJncGRGWEdHSW5xZ3lMRk5qdnFlSWVCRlpweFl3RThQMTk1cktKc0lKcjE3bTdHcGdoY0JURlJSbkJqQ1RBeW1qcmhRUjZTRk5SbExTUkViaDVab2pCSGdnWFRaakVGbw?oc=5)
 - **56** 🇺🇸 📹 **Biloxi deadly train crash** — A deadly train crash forces the closure of three railroad crossings in Biloxi.
   - Angle: Deadly train crash closes three railway crossings in Biloxi · Show: train crash scene
-  - 8 outlets · first report 35 h ago · [news](https://news.google.com/rss/articles/CBMimAFBVV95cUxQemVlaWNjZFF5SnFlZFpkeXpUUDlHNHV3bTdhbldCeFR1S05UY1JueEwtTnBWSnZrWDJncGRGWEdHSW5xZ3lMRk5qdnFlSWVCRlpweFl3RThQMTk1cktKc0lKcjE3bTdHcGdoY0JURlJSbkJqQ1RBeW1qcmhRUjZTRk5SbExTUkViaDVab2pCSGdnWFRaakVGbw?oc=5)
+  - 8 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMimAFBVV95cUxQemVlaWNjZFF5SnFlZFpkeXpUUDlHNHV3bTdhbldCeFR1S05UY1JueEwtTnBWSnZrWDJncGRGWEdHSW5xZ3lMRk5qdnFlSWVCRlpweFl3RThQMTk1cktKc0lKcjE3bTdHcGdoY0JURlJSbkJqQ1RBeW1qcmhRUjZTRk5SbExTUkViaDVab2pCSGdnWFRaakVGbw?oc=5)
 - **56** 🇺🇸 📹 **Biloxi train crash** — A deadly train crash has resulted in the closure of three crossings in Biloxi.
   - Angle: Deadly train crash closes crossings in Biloxi · Show: crash scene footage
-  - 11 outlets · first report 35 h ago · [news](https://news.google.com/rss/articles/CBMikgFBVV95cUxNN094aE9na21DUDVvbUZjQnhTa2hreENEeEJlRTdhN3gxNnNGNEVmODZRT21mbFVtM1V0UlEzTW9qUWlHOWg5SXBJX0w1eHNfQ3V2dF8tMjFURXhsZEtaM0xidEM2LV84VDFLR0I4NHMwaEo5c0NMMXlnNGZLRE1FWTFjWGF0Q1lSdjA0U1FsSk8xZw?oc=5)
+  - 11 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMikgFBVV95cUxNN094aE9na21DUDVvbUZjQnhTa2hreENEeEJlRTdhN3gxNnNGNEVmODZRT21mbFVtM1V0UlEzTW9qUWlHOWg5SXBJX0w1eHNfQ3V2dF8tMjFURXhsZEtaM0xidEM2LV84VDFLR0I4NHMwaEo5c0NMMXlnNGZLRE1FWTFjWGF0Q1lSdjA0U1FsSk8xZw?oc=5)
 - **56** 🇺🇸 📹 **LA Metro Train Motorcycle Collision Death** — A motorcyclist is struck and killed by an LA Metro Blue Line train in downtown Los Angeles.
   - Angle: Motorcyclist Struck and Killed by Metro Train in Downtown L.A. · Show: Metro train accident scene
   - 9 outlets · first report 33 h ago · [news](https://news.google.com/rss/articles/CBMipAFBVV95cUxQS19RTExWMjBibU42Ymt4b3FjTFJsUk12bFpaYWdjdEtYcnNEaWYyY1h4dEdBYlczRkl4RUFjaGxJZldsNWx3Ynd2aFFMN0tpLTE2aG5OY1Q0OWg1ZEVzUGVWaVpGVElKWlJnVzg5anV3ck11d3ZkQ0J3NGxRWkNhdXlSVjRrSTh2U0Z6TjVXeW1COHBSb0xUT1A0QUQwdDJqWnJNYQ?oc=5)
