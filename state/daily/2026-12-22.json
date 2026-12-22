@@ -1,5 +1,5 @@
 {
- "ai_calls": 296,
+ "ai_calls": 301,
  "alerts": [],
  "blocked": [
   {
@@ -201,6 +201,11 @@
    "conf": 100,
    "reason": "Tanker attacks in conflict zone",
    "title": "All Indian Seafarers Safe After Multiple Tanker Attacks, Says Sonowal"
+  },
+  {
+   "conf": 90,
+   "reason": "Suez Canal traffic is heavily impacted by the ongoing Red Sea conflict and Houthi attacks.",
+   "title": "Suez Canal matches Cape of Good Hope route in containership traffic"
   }
  ],
  "items": [
@@ -952,6 +957,20 @@
    "story": "one-green-naming",
    "title": "ONE's First Methanol Dual-Fuel Containership Gets Its Name",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "oil-dislodged-1953-shipwreck",
+   "title": "Oiled Birds From 1953 Shipwreck Pass 530",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "costa-favolosa-passenger-missing-st-kitts",
+   "title": "Missing Hungarian cruise passenger may have travelled using someone else’s passport",
+   "us": true
   }
  ],
  "morning_sent": true,
