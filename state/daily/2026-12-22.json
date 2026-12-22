@@ -1,5 +1,5 @@
 {
- "ai_calls": 372,
+ "ai_calls": 373,
  "alerts": [],
  "blocked": [
   {
@@ -326,6 +326,21 @@
    "conf": 100,
    "reason": "Drone shot down by military aircraft over Black Sea following attacks on merchant vessels in a conflict zone.",
    "title": "Romanian F-16s shoot down drone over Black Sea after attacks on three vessels — Romania Insider"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Three German torpedo boats sank off Estonia in 1916 carrying fuel oil; a new underwater survey suggests t"
+  },
+  {
+   "conf": 80,
+   "reason": "Military submarine cooperation and strategic defense pact",
+   "title": "Saving a sinking submarine: Why India’s new pact with the US matters"
+  },
+  {
+   "conf": 90,
+   "reason": "Military drone defense policy in a conflict-adjacent region",
+   "title": "Bulgaria Votes to Shoot Down Drones, but Not Where the Ships Sank"
   }
  ],
  "items": [
@@ -1525,6 +1540,69 @@
    "story": "statue-of-liberty-boat-capsizing",
    "title": "Boat operator pleads guilty in deadly New York Harbor capsizing",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 65,
+   "story": "statue-of-liberty-boat-capsizing",
+   "title": "Boat Captain Pleads Guilty to Misconduct ADeadly Capsizing",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "houston-i-610-crash",
+   "title": "Deadly crash shuts down I-610 East Loop northbound lanes past Highway 225, HCSO says",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 65,
+   "story": "statue-of-liberty-boat-capsizing",
+   "title": "Operator of boat that capsized near Statue of Liberty, killing mother and infant, pleads guilty",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "chicago-river-sunken-boats",
+   "title": "Shedd Aquarium and Urban Rivers team up to remove sunken boats from the Chicago River",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "lake-koshkonong-boat-crash",
+   "title": "Milton man charged in 2025 boat crash on Lake Koshkonong",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "benue-wedding-boat-capsizing",
+   "title": "Seven wedding guests drown in boat mishap",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "benue-wedding-boat-capsizing",
+   "title": "Seven wedding guests drowned while returning home after a wedding ceremony in Benue",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "indonesia-bullying-case",
+   "title": "Indonesia charges schoolgirls in fatal bullying case",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 40,
+   "story": "indonesia-speedboat-collision",
+   "title": "Female Tourist Dies After Speedboat Crashes Into Banana Boat Carrying Her Family at Indonesian Beach",
+   "us": false
   }
  ],
  "morning_sent": true,

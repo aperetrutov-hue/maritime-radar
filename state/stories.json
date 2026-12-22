@@ -3330,6 +3330,48 @@
   "topic": "Bengal mine disaster body",
   "us": false
  },
+ "benue-wedding-boat-capsizing": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-22T16:44:31+00:00",
+  "brk_score": 45,
+  "first_seen": "2026-12-22T16:44:31+00:00",
+  "headlines": [
+   "Seven wedding guests drown in boat mishap",
+   "Seven wedding guests drowned while returning home after a wedding ceremony in Benue"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-22T16:44:31+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNzZVM2g3MkF0MUstU2V6OWNSVU0yWlBNWGZCWDhZZlhtb3hpX1hzNVZyN0xrQmpqbDFVQTZQOTFtSTk0VXFCb25ORzEtVG5WWHZ5U2hrYU13RXdvdWpSem9EMEpGQ2JhX0Jha0k4cWtjRkQ1ejU0T1Z2SUtHYWdObVlENEE3ckFockU2UkZSa2NmUUNidWlkb3RGWjRfdE0?oc=5",
+   "published": "2026-12-22T10:16:15+00:00",
+   "title": "Seven wedding guests drown in boat mishap"
+  },
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNzZVM2g3MkF0MUstU2V6OWNSVU0yWlBNWGZCWDhZZlhtb3hpX1hzNVZyN0xrQmpqbDFVQTZQOTFtSTk0VXFCb25ORzEtVG5WWHZ5U2hrYU13RXdvdWpSem9EMEpGQ2JhX0Jha0k4cWtjRkQ1ejU0T1Z2SUtHYWdObVlENEE3ckFockU2UkZSa2NmUUNidWlkb3RGWjRfdE0?oc=5",
+  "names": [],
+  "one_line": "Seven wedding guests have drowned following a boat mishap in Nigeria.",
+  "recent": [
+   {
+    "published": "2026-12-22T10:16:15+00:00",
+    "source": "Premium Times Nigeria",
+    "trade": false
+   },
+   {
+    "published": "2026-12-22T10:11:07+00:00",
+    "source": "Pulse Nigeria",
+    "trade": false
+   }
+  ],
+  "score": 45,
+  "sources": [
+   "Premium Times Nigeria",
+   "Pulse Nigeria"
+  ],
+  "title": "Seven wedding guests drown in boat mishap",
+  "topic": "Nigeria wedding boat disaster",
+  "us": false
+ },
  "berks-couple-straw-purchases": {
   "alerted": null,
   "big_sent": false,
@@ -6915,6 +6957,39 @@
   "title": "A Chemical Tanker Runs Aground in the Ares Estuary",
   "topic": "Chemical tanker aground Ares Estuary",
   "us": false
+ },
+ "chicago-river-sunken-boats": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-22T16:44:31+00:00",
+  "headlines": [
+   "Shedd Aquarium and Urban Rivers team up to remove sunken boats from the Chicago River"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-22T16:44:31+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQR3lDVy1pUHFvQlMwVE5qdXNmU1gwUlF2R3ZkN3pOS095OFhoczJvYkc2NFpMNHNSS2pmYWJJUzBFY3p6RVFGZUd5S3pzT0xRZGNiaU9CQWIxQ3pwTHo4aUl1eUtTX1FTNzVCSlhYWnlFdFdkZU1MOWdzbi1UYktOcEg2aU1ycDE2YjlKVQ?oc=5",
+   "published": "2026-12-22T12:33:13+00:00",
+   "title": "Shedd Aquarium and Urban Rivers team up to remove sunken boats from the Chicago River"
+  },
+  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQR3lDVy1pUHFvQlMwVE5qdXNmU1gwUlF2R3ZkN3pOS095OFhoczJvYkc2NFpMNHNSS2pmYWJJUzBFY3p6RVFGZUd5S3pzT0xRZGNiaU9CQWIxQ3pwTHo4aUl1eUtTX1FTNzVCSlhYWnlFdFdkZU1MOWdzbi1UYktOcEg2aU1ycDE2YjlKVQ?oc=5",
+  "names": [],
+  "one_line": "Environmental groups are working to remove sunken boats from the Chicago River.",
+  "recent": [
+   {
+    "published": "2026-12-22T12:33:13+00:00",
+    "source": "Chicago Tribune",
+    "trade": false
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "Chicago Tribune"
+  ],
+  "title": "Shedd Aquarium and Urban Rivers team up to remove sunken boats from the Chicago River",
+  "topic": "Chicago River boat removal",
+  "us": true
  },
  "chilly-saturday-weather-forecast": {
   "alerted": null,
@@ -16852,6 +16927,41 @@
   "topic": "Chemical plant fire Houston",
   "us": true
  },
+ "houston-i-610-crash": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-22T16:44:31+00:00",
+  "brk_score": 20,
+  "first_seen": "2026-12-22T16:44:31+00:00",
+  "headlines": [
+   "Deadly crash shuts down I-610 East Loop northbound lanes past Highway 225, HCSO says"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-22T16:44:31+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPOXNqTjNkRWVkdm0zNTZ5X1lkamtEalZPX1hjM0hleGw1THJLUmdUNWtPT0xOZ05NVjgwREhUTnF1c2lBV05SbElGQ3VQZzl0Z2NBdVRQbTQ5SV9hWlVPbWE1ODh5dFI1cmpscDI3d3hGenJtNmJaYjBmczQ0Q1Rmd1BmUm9mQ0w3SVR3dGJqdGl1X0w1dDZCUFQ1dU5PZEg4alNxMS1aeXFzc0R4aFg1dmtKcEwxU0xHWXhBSEw0VUs2NUk5NUtvVUs1TTZGSlRiSllkOA?oc=5",
+   "published": "2026-12-22T13:41:30+00:00",
+   "title": "Deadly crash shuts down I-610 East Loop northbound lanes past Highway 225, HCSO says"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPOXNqTjNkRWVkdm0zNTZ5X1lkamtEalZPX1hjM0hleGw1THJLUmdUNWtPT0xOZ05NVjgwREhUTnF1c2lBV05SbElGQ3VQZzl0Z2NBdVRQbTQ5SV9hWlVPbWE1ODh5dFI1cmpscDI3d3hGenJtNmJaYjBmczQ0Q1Rmd1BmUm9mQ0w3SVR3dGJqdGl1X0w1dDZCUFQ1dU5PZEg4alNxMS1aeXFzc0R4aFg1dmtKcEwxU0xHWXhBSEw0VUs2NUk5NUtvVUs1TTZGSlRiSllkOA?oc=5",
+  "names": [],
+  "one_line": "A deadly road crash has shut down lanes on the I-610 East Loop in Houston.",
+  "recent": [
+   {
+    "published": "2026-12-22T13:41:30+00:00",
+    "source": "ABC13 Houston",
+    "trade": false
+   }
+  ],
+  "score": 20,
+  "sources": [
+   "ABC13 Houston"
+  ],
+  "title": "Deadly crash shuts down I-610 East Loop northbound lanes past Highway 225, HCSO says",
+  "topic": "Houston highway crash",
+  "us": true
+ },
  "howard-university-student-found": {
   "alerted": null,
   "big_sent": false,
@@ -18704,6 +18814,39 @@
   "topic": "Road rage trucker arrested",
   "us": true
  },
+ "indonesia-bullying-case": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-22T16:44:31+00:00",
+  "headlines": [
+   "Indonesia charges schoolgirls in fatal bullying case"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-22T16:44:31+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPYmFpTWFkbWg5LTdveWNyOGNaZ3o5S2taamczMERRa0ZoaFdsMWZwb3ZOOTl5UWZ6U2g5Mnl5NGdUR3VRNThVTmVZbm5Oa3QyUEhKZ1Z1Njl3M241cDFtNzBKcVVZTTAyLVZaOWNsYi1uOHlwM0dmenBrYUtZNkEwZllBRXd4bmpKcWY3NTdDU2hnc0J1T3FhRXMwMWZRRl9pTFpj0gGoAUFVX3lxTE0xN2N3cjQ0a05OLUFna2w1eWpYN1NzSWlpREcwSUNIMHVna2VJXzBlUHpWTVE3YTFNLWQybFNfaG5jTzI4VXpRZ3V5RjZjMjhpdHJuUTR4dHBIUHJlOG9razhCWTFWOVVsRTJtYlo1VVRaT25hRkR1eFpncjZFalR0dXhGM1VfNGxLUzNjc0V5bkh4ZnkyNWtteU1Id0tVQnRxaXd0V2Nocw?oc=5",
+   "published": "2026-12-22T12:59:37+00:00",
+   "title": "Indonesia charges schoolgirls in fatal bullying case"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPYmFpTWFkbWg5LTdveWNyOGNaZ3o5S2taamczMERRa0ZoaFdsMWZwb3ZOOTl5UWZ6U2g5Mnl5NGdUR3VRNThVTmVZbm5Oa3QyUEhKZ1Z1Njl3M241cDFtNzBKcVVZTTAyLVZaOWNsYi1uOHlwM0dmenBrYUtZNkEwZllBRXd4bmpKcWY3NTdDU2hnc0J1T3FhRXMwMWZRRl9pTFpj0gGoAUFVX3lxTE0xN2N3cjQ0a05OLUFna2w1eWpYN1NzSWlpREcwSUNIMHVna2VJXzBlUHpWTVE3YTFNLWQybFNfaG5jTzI4VXpRZ3V5RjZjMjhpdHJuUTR4dHBIUHJlOG9razhCWTFWOVVsRTJtYlo1VVRaT25hRkR1eFpncjZFalR0dXhGM1VfNGxLUzNjc0V5bkh4ZnkyNWtteU1Id0tVQnRxaXd0V2Nocw?oc=5",
+  "names": [],
+  "one_line": "Indonesian authorities have charged schoolgirls in a fatal bullying case.",
+  "recent": [
+   {
+    "published": "2026-12-22T12:59:37+00:00",
+    "source": "NST Online",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "NST Online"
+  ],
+  "title": "Indonesia charges schoolgirls in fatal bullying case",
+  "topic": "Indonesia bullying case",
+  "us": false
+ },
  "indonesia-ferry-capsizes": {
   "alerted": null,
   "big_sent": false,
@@ -18747,6 +18890,33 @@
   ],
   "title": "Dozens missing after ferry sinks in Indonesia's Lake Toba",
   "topic": "Sea marshals receive IMO award",
+  "us": false
+ },
+ "indonesia-speedboat-collision": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "first_seen": "2026-12-22T16:44:31+00:00",
+  "headlines": [
+   "Female Tourist Dies After Speedboat Crashes Into Banana Boat Carrying Her Family at Indonesian Beach"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-22T16:44:31+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSFBYM3E1dzdqQXZRMUlkTE52TjRTUUJ1eDZybWI1d1pOMDhfMDlzNExyUWtuT2hNRHpwNGRiSnZ1REkwVnl6MVBuSzQzYTdXRWM4ZXlNOFNsMGR5cGdkWXNBOG9vMDJVZDk1bXo5VUR6OGdOVVNEdzJwNW55OXc5UFlKN2k2SFJ2eGxMVHdfX2VsdXFoY1RiYjRxcjN1cVhoaWNTSFdlMDlvZ185T1BKc1FmeENpMXNieDhYQVVLWnZidEE?oc=5",
+   "published": "2026-12-22T01:29:32+00:00",
+   "title": "Female Tourist Dies After Speedboat Crashes Into Banana Boat Carrying Her Family at Indonesian Beach"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSFBYM3E1dzdqQXZRMUlkTE52TjRTUUJ1eDZybWI1d1pOMDhfMDlzNExyUWtuT2hNRHpwNGRiSnZ1REkwVnl6MVBuSzQzYTdXRWM4ZXlNOFNsMGR5cGdkWXNBOG9vMDJVZDk1bXo5VUR6OGdOVVNEdzJwNW55OXc5UFlKN2k2SFJ2eGxMVHdfX2VsdXFoY1RiYjRxcjN1cVhoaWNTSFdlMDlvZ185T1BKc1FmeENpMXNieDhYQVVLWnZidEE?oc=5",
+  "names": [],
+  "one_line": "A female tourist died after a speedboat collided with a banana boat at an Indonesian beach.",
+  "recent": [],
+  "score": 40,
+  "sources": [
+   "world of buzz"
+  ],
+  "title": "Female Tourist Dies After Speedboat Crashes Into Banana Boat Carrying Her Family at Indonesian Beach",
+  "topic": "Indonesia speedboat crash",
   "us": false
  },
  "industrial-scale-ais-fraud": {
@@ -21366,6 +21536,33 @@
   "title": "Fatal Saskatchewan crop-spraying crash prompts safety changes",
   "topic": "Aircraft collision report",
   "us": false
+ },
+ "lake-koshkonong-boat-crash": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-22T16:44:31+00:00",
+  "headlines": [
+   "Milton man charged in 2025 boat crash on Lake Koshkonong"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-22T16:44:31+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVHJYdmdMazdndW9NV2R4ck1hZGZNbUtQQ052aXdNTlQ2MnpMMDBqaEQzcjM4THREY2lpVHcyVVFtbEMzbGN0WFo2N3U3TG42OHBKWkpZSmtsWEtiano3MHc2cnRaakVMZmNwS0cweEQtSEtBRVpYV0JvamVjbEZGYzhSNmhubTZKdmVVcXhyS3hiY3IyejAwcXBBbnI3SGFHX19DdG93?oc=5",
+   "published": "2026-12-21T23:45:00+00:00",
+   "title": "Milton man charged in 2025 boat crash on Lake Koshkonong"
+  },
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVHJYdmdMazdndW9NV2R4ck1hZGZNbUtQQ052aXdNTlQ2MnpMMDBqaEQzcjM4THREY2lpVHcyVVFtbEMzbGN0WFo2N3U3TG42OHBKWkpZSmtsWEtiano3MHc2cnRaakVMZmNwS0cweEQtSEtBRVpYV0JvamVjbEZGYzhSNmhubTZKdmVVcXhyS3hiY3IyejAwcXBBbnI3SGFHX19DdG93?oc=5",
+  "names": [],
+  "one_line": "A Wisconsin man has been charged in connection with a 2025 boat crash on Lake Koshkonong.",
+  "recent": [],
+  "score": 35,
+  "sources": [
+   "Kenosha News"
+  ],
+  "title": "Milton man charged in 2025 boat crash on Lake Koshkonong",
+  "topic": "Lake Koshkonong boat crash",
+  "us": true
  },
  "lake-superior-wreck-discovery-19th-century": {
   "alerted": null,
@@ -36150,14 +36347,16 @@
    "Manuel Hernandez expected to plead guilty in deadly Statue of Liberty boat capsizing",
    "Captain in tour boat capsizing that killed mother and baby due in court",
    "Boat operator expected to plead guilty in deadly New York Harbor capsizing that killed mother, baby",
-   "Boat operator pleads guilty in deadly New York Harbor capsizing"
+   "Boat operator pleads guilty in deadly New York Harbor capsizing",
+   "Boat Captain Pleads Guilty to Misconduct ADeadly Capsizing",
+   "Operator of boat that capsized near Statue of Liberty, killing mother and infant, pleads guilty"
   ],
   "hot": null,
-  "last_seen": "2026-12-22T16:34:49+00:00",
+  "last_seen": "2026-12-22T16:44:31+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOb29nSm5hU1U2cE10SW5kTXpNUlJkUlRLaVByRGItUHF2NGFPemJiWXZFQldfMXJTdU83OUhoLXBTaDhKakl6LURtYVZSZlFPdXkzNW8xLTNUWnBNVWVMX3BxSTB6WTRyNGdkN2dXQ1hmMkV3Zk1McXc0Z19WYl9GRGJIZ1RlS2dGUFBPVWwyaFdXbWVaQ3NfdtIBngFBVV95cUxPTk9YWElsaDNiMExET2RCYVhWSnJRb2RoZ2h6TmZYR2NDbWlXc1JjOGVxT3lrV1l6R09uQVFzdDNVRExxMzFTRGFKaTZMVG5IV2NCcHcxRDRVQ2g0ei1GVk9MRHZpQkU4UzJSZkk2SExsdEk5SWNoUUhvUGZvNzRub052TkVMeHpUNTdFWUpYcGRiLUlLUlM0c1Z0Tkdydw?oc=5",
-   "published": "2026-12-22T16:17:13+00:00",
-   "title": "Boat operator pleads guilty in deadly New York Harbor capsizing"
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOandJWTJEbTdTWUVRYUJRcEppUjhtUEdPbG11RTV1eEh1di13M0s0SW9nbjZQQ0lQeXdEUnMxMWVGdE5zU1E1MzhJZjk4LVlnS3pQQVMzblRKNGMwVTdzV1NFOHdERTFNWWdwMWRrWjN4TWlUUENzdjByZTBHZHB1LUIzZGNYMUkxLUgw?oc=5",
+   "published": "2026-12-22T16:27:46+00:00",
+   "title": "Operator of boat that capsized near Statue of Liberty, killing mother and infant, pleads guilty"
   },
   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOb29nSm5hU1U2cE10SW5kTXpNUlJkUlRLaVByRGItUHF2NGFPemJiWXZFQldfMXJTdU83OUhoLXBTaDhKakl6LURtYVZSZlFPdXkzNW8xLTNUWnBNVWVMX3BxSTB6WTRyNGdkN2dXQ1hmMkV3Zk1McXc0Z19WYl9GRGJIZ1RlS2dGUFBPVWwyaFdXbWVaQ3NfdtIBngFBVV95cUxPTk9YWElsaDNiMExET2RCYVhWSnJRb2RoZ2h6TmZYR2NDbWlXc1JjOGVxT3lrV1l6R09uQVFzdDNVRExxMzFTRGFKaTZMVG5IV2NCcHcxRDRVQ2g0ei1GVk9MRHZpQkU4UzJSZkk2SExsdEk5SWNoUUhvUGZvNzRub052TkVMeHpUNTdFWUpYcGRiLUlLUlM0c1Z0Tkdydw?oc=5",
   "names": [
@@ -36184,6 +36383,16 @@
     "published": "2026-12-22T16:17:13+00:00",
     "source": "ABC News - Breaking News, Latest News and Videos",
     "trade": false
+   },
+   {
+    "published": "2026-12-22T15:42:57+00:00",
+    "source": "The New York Times",
+    "trade": false
+   },
+   {
+    "published": "2026-12-22T16:27:46+00:00",
+    "source": "Newsday",
+    "trade": false
    }
   ],
   "score": 70,
@@ -36191,7 +36400,9 @@
    "ABC7 New York",
    "CBS News",
    "ABC11 News",
-   "ABC News - Breaking News, Latest News and Videos"
+   "ABC News - Breaking News, Latest News and Videos",
+   "The New York Times",
+   "Newsday"
   ],
   "title": "Boat operator pleads guilty in deadly New York Harbor capsizing",
   "topic": "Statue of Liberty capsizing",
