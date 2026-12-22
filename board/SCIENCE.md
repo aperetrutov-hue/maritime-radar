@@ -1,4 +1,4 @@
-# News board — Tue 22 Dec 18:34 Vilnius
+# News board — Tue 22 Dec 19:04 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -23,15 +23,15 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 8 outlets · first report 40 h ago · [news](https://news.google.com/rss/articles/CBMifkFVX3lxTE0zZ0lJX2xQSUNTYnE5SktoT3c3cXZITXBVNEQ2eW91WkNhNzZZY0pOUGJFM0Z2SFJxcTNXQ0dyaG83d2N5TG00ZVZTS3BITW5MTTRPTGM4WThzR1NBRVZIbUpCU19XUS1OWnNqeXhnMktndXRwaGlEcldjWGN0dw?oc=5)
 - **60** 🇺🇸 📹 **3.82-carat diamond found Arkansas** — A Minnesota family unearths a 3.82-carat diamond during a road trip stop at the Crater of Diamonds State Park in Arkansas.
   - Angle: Minnesota Family Finds 3.82-Carat Sunshine Diamond at Arkansas State Park · Show: family with diamond · Next: State park gemstone certification update
-  - 5 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMimAFBVV95cUxOSFFYbTVKLTc1dTZrRGRuYkhSUkxULU9VZ21CNVZOZ1FMV3R3S3dweHZ1cV84REZfblQyNmhoOWM3M0J2eTlRUU1TZkhvOXBHLVlNTVpEczNmbTJ1OEhFdnZuYUlQREhSMFpJVHVjMHhTSi1ROV9SVUJ0dFN2NHpqUmtQUXpXVzdTZ2MySHlfZFRzYjhrZFJwSg?oc=5)
+  - 5 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMimAFBVV95cUxOSFFYbTVKLTc1dTZrRGRuYkhSUkxULU9VZ21CNVZOZ1FMV3R3S3dweHZ1cV84REZfblQyNmhoOWM3M0J2eTlRUU1TZkhvOXBHLVlNTVpEczNmbTJ1OEhFdnZuYUlQREhSMFpJVHVjMHhTSi1ROV9SVUJ0dFN2NHpqUmtQUXpXVzdTZ2MySHlfZFRzYjhrZFJwSg?oc=5)
 - **60** 🇺🇸 🎥 **Sunset Park sinkhole** — A massive sinkhole caused by a water main break has destroyed a street in Brooklyn's Sunset Park.
   - Angle: Massive sinkhole destroys Brooklyn street after water main break · Show: sinkhole
   - 6 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMifkFVX3lxTE0zZ0lJX2xQSUNTYnE5SktoT3c3cXZITXBVNEQ2eW91WkNhNzZZY0pOUGJFM0Z2SFJxcTNXQ0dyaG83d2N5TG00ZVZTS3BITW5MTTRPTGM4WThzR1NBRVZIbUpCU19XUS1OWnNqeXhnMktndXRwaGlEcldjWGN0dw?oc=5)
 - **58** 📹 **Egypt Ramses II son burial shaft discovery** — Archaeologists in Egypt unveiled a 3,200-year-old burial shaft and sarcophagi linked to the family of King Ramses II.
   - Angle: Archaeologists in Egypt discover 3,200-year-old burial shaft linked to son of King Ramses II · Show: archaeological site excavation · Next: Artifact exhibition
   - 19 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMisgFBVV95cUxOd1g4R2NkYlQzR1h5NlVkX28tUnFHSnU5ZV9Zd0dycDE3bG4wdE1aSlRQeGFMTjJfaUQ2dWIwbjFlWG5vUWtHOGFGSlozeEliVWJ0LWdkMzRPSmotZUdZdkJVNUYwTmM2NTRWZHk1Z0p4ZnlCYTV1Q0ZFM3Y0X3oyRmhqeGluVjF2NUlnNG5DQkUtZ1JoNTlvYTVLd05ROEVqWnlYdFdMeEY4WW1IUmRlSmhn0gG3AUFVX3lxTE9DUzk2aGJuOWpKaGJQUXpPQUw0UEJMcXZoWWZXTzFFdmpDNDRlM2g2eUJ6Uk9nTUZhXzk5TWFLZVZNTlFYS29BN0Nwc3JkZXEtUk0xcUVydUtYRmVYazJXY0R3TVo4THlGR2hsS2lFaFFOMXl4aGJBb1p3NVNVMXNRX3RKS3MySVFWaWZGc3FsZHN3WnFMLXI4OVhtZl8xLWl0WW1heWU2UEkzWW9fcGNZVGRYbTRmbw?oc=5)
-- **58** 🎥 **Ramses II tomb discovery** — Archaeologists in Egypt have unearthed a 3,200-year-old burial shaft linked to the wife and son of King Ramses II.
-  - Angle: 3,200-year-old burial shaft linked to King Ramses II discovered in Egypt · Show: tomb excavation footage · Next: archaeological report publication
+- **58** 🎥 **Ramses II tomb discovery** — Archaeologists in Egypt have discovered a 3,200-year-old burial shaft linked to the wife and son of King Ramses II.
+  - Angle: Archaeologists uncover 3,200-year-old tomb linked to Ramses II's family · Show: tomb excavation · Next: archaeological report publication
   - 24 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMinwFBVV95cUxObGZEZlhQTHdreTVzVHZZVFNFZGh1YlZkQ1Awcy1IX1VBQzgwaWZLcDlPdnNzeFNaX2JHc1NXRG9TN0wyV2Q4LVRWYjl1cll6bEp6dWpaUGdPTUkxbHRHSU5KbDU1QVJkZkVHSVFXUEZsdUQ3bTVMZjlBVnR6TkxJdW1PLXBoUFpxNEJVTm83dzJaOVZGcl83SFZ2RXpkYm8?oc=5)
 - **52** 📹 **Aristotle school ancient mosaic discovery** — A huge mosaic was unearthed at the ancient school where Aristotle taught Alexander the Great.
   - Angle: Large mosaic found at world's first university where Aristotle taught Alexander the Great · Show: ancient mosaic archaeological discovery · Next: archaeological exhibition
@@ -45,12 +45,12 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **48** 📹 **3,000-year-old skeletons unearthed in Tamil Nadu** — Archaeologists in Tenkasi, Tamil Nadu, unearthed two 3,000-year-old human skeletons over 6 feet tall.
   - Angle: 3,000-Year-Old Skeletons Unearthed in Tamil Nadu · Show: archaeological excavation footage · Next: Laboratory analysis results
   - 5 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOMW1UUG9fZXhxSHllU2Vsa2JiZ1ZndXZMNG5pZDQ4eERRT05nbFpuYkJvRF9ibjRuLTNPZGh4WXZRV0Z4QzBuZ3VXaTMyMUJOYjMzUjFBRUt4SFI0N3ZMZmg3dFBFMVBFS1NTNUUxaXptdnYyenJvUl9qTkdfWUE4V2JRRlRaODNyTUhTYXlGSlNQbzlPbWZRNG90eVRzMkVfU29XRXp0YmlHWUZ6Zi1SbFpBY2Vhd2xveUwwTVdsckM0VnRIZGJRQjQ2ZXMyZ0pwMUMwTThFQm03cUhKWkkxc2ln?oc=5)
-- **46** 📹 **Aristotle school mosaic** — Archaeologists discovered an ancient mosaic at the site in Greece where Aristotle taught Alexander the Great.
-  - Angle: Ancient mosaic found at Aristotle’s school in Greece · Show: ancient mosaic
-  - 11 outlets · first report 17 h ago · [news](https://news.google.com/rss/articles/CBMioAFBVV95cUxQeG9ZdkJqdWlKWHMtNUozNkpocV9zQWRiZFBWVElDRkFwbDNaQmlmVFBseVJVRzVXeFdGelZvM0piVkZMQldkOGFWLVRGRlZwOWpIYm10ZXUwUUxERDlXazMwN2xDMEhTdzZ4UjZ1ek5wSXkzYjhBMlNZNXNxaW4ydHExZDc2Z1dHYm1nXzhDRElrSDRWbTBLYXVyQWk5eFBr?oc=5)
 - **46** 📹 **Aristotle school mosaic discovery** — Archaeologists discovered a 2,400-year-old mosaic at the site where Aristotle taught Alexander the Great.
   - Angle: 2,400-year-old mosaic found at Aristotle's school · Show: ancient mosaic
-  - 13 outlets · first report 19 h ago · [news](https://news.google.com/rss/articles/CBMioAFBVV95cUxQeG9ZdkJqdWlKWHMtNUozNkpocV9zQWRiZFBWVElDRkFwbDNaQmlmVFBseVJVRzVXeFdGelZvM0piVkZMQldkOGFWLVRGRlZwOWpIYm10ZXUwUUxERDlXazMwN2xDMEhTdzZ4UjZ1ek5wSXkzYjhBMlNZNXNxaW4ydHExZDc2Z1dHYm1nXzhDRElrSDRWbTBLYXVyQWk5eFBr?oc=5)
+  - 13 outlets · first report 20 h ago · [news](https://news.google.com/rss/articles/CBMioAFBVV95cUxQeG9ZdkJqdWlKWHMtNUozNkpocV9zQWRiZFBWVElDRkFwbDNaQmlmVFBseVJVRzVXeFdGelZvM0piVkZMQldkOGFWLVRGRlZwOWpIYm10ZXUwUUxERDlXazMwN2xDMEhTdzZ4UjZ1ek5wSXkzYjhBMlNZNXNxaW4ydHExZDc2Z1dHYm1nXzhDRElrSDRWbTBLYXVyQWk5eFBr?oc=5)
+- **46** 📹 **Aristotle school mosaic discovery** — Archaeologists in Greece have uncovered a 2,400-year-old mosaic at the site where Aristotle taught Alexander the Great.
+  - Angle: 2,400-Year-Old Mosaic Found at Aristotle’s School · Show: ancient mosaic
+  - 14 outlets · first report 20 h ago · [news](https://news.google.com/rss/articles/CBMioAFBVV95cUxQeG9ZdkJqdWlKWHMtNUozNkpocV9zQWRiZFBWVElDRkFwbDNaQmlmVFBseVJVRzVXeFdGelZvM0piVkZMQldkOGFWLVRGRlZwOWpIYm10ZXUwUUxERDlXazMwN2xDMEhTdzZ4UjZ1ek5wSXkzYjhBMlNZNXNxaW4ydHExZDc2Z1dHYm1nXzhDRElrSDRWbTBLYXVyQWk5eFBr?oc=5)
 - **41** 📹 **3000-year-old skeletons unearthed in Tamil Nadu** — Two unusually tall 3,000-year-old human skeletons were unearthed at a depth of 170 cm in Tenkasi, Tamil Nadu.
   - Angle: 3,000-Year-Old Skeletons Over Six Feet Tall Unearthed in Tamil Nadu · Show: archaeological excavation site · Next: Anthropological analysis results
   - 5 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOMW1UUG9fZXhxSHllU2Vsa2JiZ1ZndXZMNG5pZDQ4eERRT05nbFpuYkJvRF9ibjRuLTNPZGh4WXZRV0Z4QzBuZ3VXaTMyMUJOYjMzUjFBRUt4SFI0N3ZMZmg3dFBFMVBFS1NTNUUxaXptdnYyenJvUl9qTkdfWUE4V2JRRlRaODNyTUhTYXlGSlNQbzlPbWZRNG90eVRzMkVfU29XRXp0YmlHWUZ6Zi1SbFpBY2Vhd2xveUwwTVdsckM0VnRIZGJRQjQ2ZXMyZ0pwMUMwTThFQm03cUhKWkkxc2ln?oc=5)

@@ -1,5 +1,5 @@
 {
- "ai_calls": 373,
+ "ai_calls": 377,
  "alerts": [],
  "blocked": [
   {
@@ -341,6 +341,11 @@
    "conf": 90,
    "reason": "Military drone defense policy in a conflict-adjacent region",
    "title": "Bulgaria Votes to Shoot Down Drones, but Not Where the Ships Sank"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Yemen's Houthis say they carried out multiple attacks across Saudi Arabia"
   }
  ],
  "items": [
