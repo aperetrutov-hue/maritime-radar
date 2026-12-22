@@ -1,5 +1,5 @@
 {
- "ai_calls": 263,
+ "ai_calls": 266,
  "alerts": [],
  "blocked": [
   {
@@ -156,6 +156,11 @@
    "conf": 95,
    "reason": "Attack on tankers in a conflict-prone region.",
    "title": "Oil tanker hit off Iraq; debris falls on second tanker"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "LPG Tanker with 5 Indians Struck by Projectile in Strait of Hormuz"
   }
  ],
  "items": [
