@@ -1,5 +1,5 @@
 {
- "ai_calls": 284,
+ "ai_calls": 285,
  "alerts": [],
  "blocked": [
   {
@@ -176,6 +176,11 @@
    "conf": 95,
    "reason": "Refers to ongoing maritime security threats and attacks in the Middle East.",
    "title": "Fatal strikes heighten Middle East maritime security concerns"
+  },
+  {
+   "conf": 90,
+   "reason": "Military exercises in a region of heightened geopolitical tension",
+   "title": "Amid rising Cuba tension, US military runs maritime exercises in the Caribbean"
   }
  ],
  "items": [
@@ -884,6 +889,13 @@
    "score": 65,
    "story": "alicante-boat-fire",
    "title": "WATCH: Plumes of black smoke over port of Alicante after boat catches fire at docks due to 'faulty heater'",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "northlink-christmas-disruption",
+   "title": "Ferry cancellations likely between Christmas and New Year, NorthLink warns",
    "us": false
   }
  ],
