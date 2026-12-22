@@ -1,7 +1,13 @@
 {
- "ai_calls": 6,
+ "ai_calls": 7,
  "alerts": [],
- "blocked": [],
+ "blocked": [
+  {
+   "conf": 90,
+   "reason": "Business collapse directly attributed to international sanctions against Russia.",
+   "title": "Yacht Broker Says Russia Sanctions ‘Destroyed’ Its Business"
+  }
+ ],
  "items": [
   {
    "breaking": false,
@@ -44,6 +50,20 @@
    "story": "maritime-safety-lessons",
    "title": "FastCat operator probed amid violations",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "california-migrant-boat-landing",
+   "title": "Half of migrants detained after California surf-beach landing have criminal past: feds",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "villa-vie-odyssey",
+   "title": "Failed Cruise Start-Up Disembarks Crew After More Court Orders",
+   "us": true
   }
  ],
  "morning_sent": false,
