@@ -1,5 +1,5 @@
 {
- "ai_calls": 174,
+ "ai_calls": 137,
  "alerts": [],
  "blocked": [
   {
@@ -66,6 +66,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Iran's war on shipping has spread beyond Hormuz to Djibouti"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Braemar turns to verse in Hormuz update of Christmas classic"
   }
  ],
  "items": [
