@@ -1,5 +1,5 @@
 {
- "ai_calls": 85,
+ "ai_calls": 89,
  "alerts": [],
  "blocked": [
   {
@@ -51,6 +51,11 @@
    "conf": 90,
    "reason": "Military strike/attack on a port infrastructure in Saudi Arabia (Jazan port strike).",
    "title": "Filipino worker killed, 2 injured in Jazan port strike, Saudi Arabia says"
+  },
+  {
+   "conf": 100,
+   "reason": "Directly connected to geopolitical conflict and shipping attacks involving Iran and the US.",
+   "title": "Oil Tanker Rates Hit Record Highs Following Iran, US Shipping Attacks"
   }
  ],
  "items": [
@@ -305,6 +310,41 @@
    "story": "social-media-post",
    "title": "Judge orders release of woman arrested on the jet bridge at Seattle's airport",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "chemical-tanker-aground-ares-estuary",
+   "title": "A Chemical Tanker Runs Aground in the Ares Estuary",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 62,
+   "story": "sto-pimlico-bilbao-knutsen-collision-huelva",
+   "title": "\"STO Pimlico\" collides with LNG \"Bilbao Knutsen\" in Huelva",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "temerloh-crash-family-killed",
+   "title": "Temerloh crash: Three family members killed on journey home from National Day celebrations [WATCH]",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "kuala-perlis-ferry-building-crash",
+   "title": "Kuala Perlis Vehicle Ferry Returns to Service After Striking Terminal Annex",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 50,
+   "story": "man-rescued-yacht-sinks-australia",
+   "title": "Man rescued 9km off coast after yacht sinks in late-night emergency",
+   "us": false
   }
  ],
  "morning_sent": false,
