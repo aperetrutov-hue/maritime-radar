@@ -1,5 +1,5 @@
 {
- "ai_calls": 258,
+ "ai_calls": 262,
  "alerts": [],
  "blocked": [
   {
@@ -146,6 +146,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "LPG tanker with 5 Indians hit by projectile in Hormuz, crew safe"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Projectile hits LPG tanker in Hormuz; 5 Indian crew safe"
   }
  ],
  "items": [
