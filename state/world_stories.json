@@ -1588,7 +1588,7 @@
    "WNCT",
    "cbs19news.com"
   ],
-  "pot": 60,
+  "pot": 56,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -2520,7 +2520,7 @@
    "WXII",
    "cbs19news.com"
   ],
-  "pot": 34,
+  "pot": 30,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -7682,7 +7682,7 @@
    "WMTW",
    "WMUR"
   ],
-  "pot": 72,
+  "pot": 68,
   "proven": true,
   "sent": null,
   "size": 7,
@@ -7803,18 +7803,18 @@
   "war": false
  },
  "anthropic-data-center-collapse": {
-  "angle": "Partial Collapse Hits Anthropic Data Center",
+  "angle": "Partial Collapse Hits $45B Anthropic Data Center",
   "event": true,
   "first": "2026-12-21T09:27:53+00:00",
   "first_seen": "2026-12-22T08:15:04+00:00",
   "fresh": true,
-  "last_dev": "2026-12-21T09:27:53+00:00",
-  "last_seen": "2026-12-22T19:01:40+00:00",
-  "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5iQVNQVVhQbVBseEl5XzB0dW9pQWpWZ1p2WWpvem1nQlBtb2p6YjRIeU1wMzMydFBTemM5azc3YXpEa0pTYnpWSXZjM0kwNnBrblFOa3cwZVVLX0tGaGV4UW43SU9lLUpYRm5UWDM1dVp1OW5OUjFKeUxmZHFJZw?oc=5",
-  "next": "official damage report",
-  "next_date": "2026-12-29",
+  "last_dev": "2026-12-22T19:30:56+00:00",
+  "last_seen": "2026-12-22T19:30:56+00:00",
+  "link": "https://www.ft.com/content/ac56e6f7-6a0a-4a51-a34d-f51168271509?syn-25a6b1a6=1",
+  "next": "Structural safety report",
+  "next_date": "2027-01-10",
   "niche": "ENG",
-  "one_line": "A partial collapse has been reported at an Anthropic data center project.",
+  "one_line": "A $45 billion data center project for Anthropic suffered a partial collapse, halting construction.",
   "outlets": [
    "BusinessCloud",
    "Data Center Dynamics",
@@ -7828,15 +7828,16 @@
    "TipRanks",
    "WHTC",
    "Yahoo Finance",
+   "groda.eu",
    "judas23.bsky.social",
    "jumpdailyen.bsky.social"
   ],
-  "pot": 62,
+  "pot": 66,
   "proven": false,
   "sent": null,
   "size": 7,
-  "title": "Nscale’s Flagship Project Hit By Partial Collapse",
-  "topic": "Anthropic data center collapse",
+  "title": "Nscale’s $45bn data centre suffered partial collapse days before work halt",
+  "topic": "Nscale data center collapse",
   "us": 2,
   "visual": 2,
   "visual_what": "site photos",
@@ -16563,7 +16564,7 @@
    "ThePrint",
    "Vartha Bharati"
   ],
-  "pot": 35,
+  "pot": 31,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -17718,7 +17719,7 @@
    "The Straits Times",
    "TradingView"
   ],
-  "pot": 41,
+  "pot": 37,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -19189,7 +19190,7 @@
    "safety4sea",
    "شبكة تواصل الإخبارية"
   ],
-  "pot": 28,
+  "pot": 24,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -19883,7 +19884,7 @@
    "Daily Mail",
    "The Independent"
   ],
-  "pot": 33,
+  "pot": 29,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -20571,32 +20572,6 @@
   "us": 0,
   "visual": 1,
   "visual_what": "Austrian Airlines plane",
-  "war": false
- },
- "austrian-airlines-direct-australia-flights": {
-  "angle": "Austrian Airlines Announces Historic Nonstop Flights Between Europe and Australia",
-  "event": false,
-  "first": "2026-12-16T10:04:00+00:00",
-  "first_seen": "2026-12-17T17:06:36+00:00",
-  "fresh": true,
-  "last_dev": "2026-12-16T10:04:00+00:00",
-  "last_seen": "2026-12-17T19:02:46+00:00",
-  "link": "https://airlive.net/news/2026/12/16/airline-to-launch-flights-between-austria-and-australia/",
-  "niche": "FLIGHT",
-  "one_line": "Austrian Airlines announced new flights connecting Austria and Australia, marking the first European nonstop route to Australia.",
-  "outlets": [
-   "AIRLIVE",
-   "AeroTime"
-  ],
-  "pot": 0,
-  "proven": false,
-  "sent": null,
-  "size": 3,
-  "title": "Airline to launch flights between Austria and Australia",
-  "topic": "Austrian Airlines Austria to Australia flights",
-  "us": 0,
-  "visual": 1,
-  "visual_what": "airline aircraft photos",
   "war": false
  },
  "austrian-airlines-perth-flight": {
@@ -21827,7 +21802,7 @@
    "Views Bangladesh",
    "দৈনিক আগামীর সময়"
   ],
-  "pot": 35,
+  "pot": 31,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -26131,7 +26106,7 @@
    "Detroit Lakes Tribune",
    "becker-county-mn.eventmonitor.social.ap.brid.gy"
   ],
-  "pot": 11,
+  "pot": 7,
   "proven": false,
   "sent": null,
   "size": 4,
@@ -26320,7 +26295,7 @@
    "ESPN",
    "The Detroit News"
   ],
-  "pot": 33,
+  "pot": 29,
   "proven": false,
   "sent": null,
   "size": 3,
@@ -28181,7 +28156,7 @@
    "People.com",
    "chinklacamoose.bsky.social"
   ],
-  "pot": 64,
+  "pot": 60,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -28751,7 +28726,7 @@
    "The Straits Times",
    "The Times of India"
   ],
-  "pot": 52,
+  "pot": 48,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -36487,7 +36462,7 @@
    "Hoodline",
    "upi"
   ],
-  "pot": 27,
+  "pot": 23,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -36523,7 +36498,7 @@
    "Utkarsh Classes",
    "upi"
   ],
-  "pot": 31,
+  "pot": 27,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -38292,7 +38267,7 @@
    "The SOFX Report",
    "Мілітарний"
   ],
-  "pot": 39,
+  "pot": 35,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -39794,7 +39769,7 @@
    "CBS News",
    "The Weather Channel"
   ],
-  "pot": 56,
+  "pot": 76,
   "proven": true,
   "sent": null,
   "size": 7,
@@ -41118,7 +41093,7 @@
    "AIRLIVE",
    "Kyiv Post"
   ],
-  "pot": 24,
+  "pot": 20,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -41147,7 +41122,7 @@
    "FL360aero",
    "Kyiv Post"
   ],
-  "pot": 29,
+  "pot": 25,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -41203,7 +41178,7 @@
    "AIRLIVE",
    "Kyiv Post"
   ],
-  "pot": 24,
+  "pot": 20,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -41488,7 +41463,7 @@
   "niche": "CELEB",
   "one_line": "A CNBC anchor declines money after being named in Warren Buffett's will.",
   "outlets": [],
-  "pot": 54,
+  "pot": 50,
   "proven": true,
   "sent": null,
   "size": 7,
@@ -45621,7 +45596,7 @@
    "RNZ",
    "Stuff"
   ],
-  "pot": 22,
+  "pot": 18,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -47607,7 +47582,7 @@
    "Howl.link",
    "teleSUR English"
   ],
-  "pot": 21,
+  "pot": 17,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -47637,7 +47612,7 @@
    "Howl.link",
    "teleSUR English"
   ],
-  "pot": 21,
+  "pot": 17,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -47667,7 +47642,7 @@
    "Howl.link",
    "teleSUR English"
   ],
-  "pot": 21,
+  "pot": 17,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -48979,7 +48954,7 @@
    "The Aviation Hub",
    "cwibc.co.id"
   ],
-  "pot": 43,
+  "pot": 39,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -49082,7 +49057,7 @@
    "The Aviation Hub",
    "cwibc.co.id"
   ],
-  "pot": 58,
+  "pot": 54,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -49117,7 +49092,7 @@
    "Simple Flying",
    "cwibc.co.id"
   ],
-  "pot": 49,
+  "pot": 45,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -49186,7 +49161,7 @@
    "Simple Flying",
    "cwibc.co.id"
   ],
-  "pot": 48,
+  "pot": 44,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -49264,7 +49239,7 @@
    "Simple Flying",
    "cwibc.co.id"
   ],
-  "pot": 49,
+  "pot": 45,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -49299,7 +49274,7 @@
    "Simple Flying",
    "cwibc.co.id"
   ],
-  "pot": 54,
+  "pot": 50,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -49396,7 +49371,7 @@
    "The Aviation Hub",
    "cwibc.co.id"
   ],
-  "pot": 58,
+  "pot": 54,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -49480,7 +49455,7 @@
    "Howl.link",
    "Simple Flying"
   ],
-  "pot": 43,
+  "pot": 39,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -49515,7 +49490,7 @@
    "Simple Flying",
    "cwibc.co.id"
   ],
-  "pot": 54,
+  "pot": 50,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -49600,7 +49575,7 @@
    "Howl.link",
    "Simple Flying"
   ],
-  "pot": 37,
+  "pot": 33,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -49628,7 +49603,7 @@
    "Howl.link",
    "Simple Flying"
   ],
-  "pot": 43,
+  "pot": 39,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -49723,7 +49698,7 @@
    "The Aviation Hub",
    "cwibc.co.id"
   ],
-  "pot": 54,
+  "pot": 50,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -50426,7 +50401,7 @@
    "Howl.link",
    "Simple Flying"
   ],
-  "pot": 37,
+  "pot": 33,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -51824,7 +51799,7 @@
    "Yahoo",
    "cfo.economictimes.indiatimes.com"
   ],
-  "pot": 26,
+  "pot": 22,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -53606,7 +53581,7 @@
    "Yahoo News UK",
    "airlive"
   ],
-  "pot": 60,
+  "pot": 56,
   "proven": true,
   "sent": null,
   "size": 8,
@@ -54882,7 +54857,7 @@
    "NewsCord",
    "Newswav"
   ],
-  "pot": 48,
+  "pot": 44,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -55678,7 +55653,7 @@
    "cedarnews.net",
    "fox10tv.com"
   ],
-  "pot": 50,
+  "pot": 46,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -57370,7 +57345,7 @@
    "Yahoo Sports",
    "Yorkshire Post"
   ],
-  "pot": 25,
+  "pot": 21,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -57769,7 +57744,7 @@
    "LADbible",
    "The Mirror"
   ],
-  "pot": 39,
+  "pot": 35,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -58201,7 +58176,7 @@
   "niche": "OTHER",
   "one_line": "Former allies slam President Trump over his veto of the Epstein files bill.",
   "outlets": [],
-  "pot": 33,
+  "pot": 29,
   "proven": true,
   "sent": null,
   "size": 4,
@@ -58529,7 +58504,7 @@
    "Adelaide Now",
    "The Australian"
   ],
-  "pot": 54,
+  "pot": 50,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -59200,7 +59175,7 @@
    "Digg",
    "TradingView"
   ],
-  "pot": 42,
+  "pot": 38,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -59583,7 +59558,7 @@
    "Digg",
    "TradingView"
   ],
-  "pot": 42,
+  "pot": 38,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -60718,33 +60693,6 @@
   "us": 2,
   "visual": 2,
   "visual_what": "boat rescue scene",
-  "war": false
- },
- "false-river-boat-capsizing-rescue": {
-  "angle": "Two Rescued After Boat Capsizes in False River Waters",
-  "event": true,
-  "first": "2026-12-17T16:35:12+00:00",
-  "first_seen": "2026-12-17T19:02:46+00:00",
-  "fresh": true,
-  "last_dev": "2026-12-17T16:35:12+00:00",
-  "last_seen": "2026-12-17T19:02:46+00:00",
-  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQY0FXc044eURkZnNuNzZncW44YmlTS2ZyX0s5VXRNXzBWQ3h6YWlVYXBBLVdsTjNpa2pFMlBzNmI5QTRWLWNBa2hHN1FxYnhmaHBqczJ2dXZDVDBsVUppTTZ4X19VMnRNTGQxUlRUMWc1ZERjUU5RN3ZyYXdfNFR4amVXQ2JvdzJUNmc?oc=5",
-  "niche": "BOAT",
-  "one_line": "Two people were safely rescued in False River after their boat capsized in the water.",
-  "outlets": [
-   "Unfiltered with Kiran",
-   "WBRZ",
-   "wbrznews2.bsky.social"
-  ],
-  "pot": 11,
-  "proven": false,
-  "sent": null,
-  "size": 4,
-  "title": "Two rescued in False River after boat capsizes in water",
-  "topic": "Two rescued in False River after boat capsizes",
-  "us": 2,
-  "visual": 1,
-  "visual_what": "False River water photos",
   "war": false
  },
  "false-river-boat-capssize-rescue": {
@@ -63632,32 +63580,6 @@
   "us": 2,
   "visual": 2,
   "visual_what": "coast guard rescue footage",
-  "war": false
- },
- "florida-boat-taking-on-water": {
-  "angle": "Coast Guard Rescues 4 People After Boat Takes on Water Off Florida Coast",
-  "event": true,
-  "first": "2026-12-17T16:30:30+00:00",
-  "first_seen": "2026-12-17T19:02:46+00:00",
-  "fresh": true,
-  "last_dev": "2026-12-17T16:30:30+00:00",
-  "last_seen": "2026-12-17T19:02:46+00:00",
-  "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5UYUg2QWE0OFlnSDh0SG9kVl9NaUVVM1pMZk05TGJYcy1HMWRFZjlxeV9qeDRock9QV29rNl9NZzFCa3hWejA2eU5VUElwRjR6U2RDOHI0NGtfbm1HaS1XdGE0SFd2b0JSeVA5UTJpSkV1cWljTDVHb2N0NlY?oc=5",
-  "niche": "BOAT",
-  "one_line": "Four people were rescued after their boat began taking on water off the Florida coast.",
-  "outlets": [
-   "AOL.com",
-   "nationalenquirer.com"
-  ],
-  "pot": 22,
-  "proven": false,
-  "sent": null,
-  "size": 5,
-  "title": "4 Rescued After Boat Begins Taking On Water Off Florida Coast",
-  "topic": "Florida coast boat rescue",
-  "us": 2,
-  "visual": 2,
-  "visual_what": "boat rescue footage",
   "war": false
  },
  "florida-california-king-tides-flooding": {
@@ -68469,6 +68391,34 @@
   "visual_what": "wreckage debris aerials",
   "war": false
  },
+ "fond-du-lac-highway-plane-crash": {
+  "angle": "Pilot Makes Emergency Highway Landing in Wisconsin",
+  "event": true,
+  "first": "2026-12-22T13:30:26+00:00",
+  "first_seen": "2026-12-22T19:30:56+00:00",
+  "fresh": true,
+  "last_dev": "2026-12-22T13:30:26+00:00",
+  "last_seen": "2026-12-22T19:30:56+00:00",
+  "link": "https://studenthelp9641.blogspot.com/2026/12/pilot-makes-emergency-crash-landing-on.html",
+  "next": "NTSB preliminary report",
+  "next_date": "2027-01-22",
+  "niche": "FLIGHT",
+  "one_line": "A pilot successfully executed an emergency crash landing on a highway in Fond du Lac County, Wisconsin.",
+  "outlets": [
+   "620wtmj.bsky.social",
+   "letestnews.bsky.social"
+  ],
+  "pot": 54,
+  "proven": false,
+  "sent": null,
+  "size": 5,
+  "title": "Pilot Makes Emergency Crash Landing on Highway in Fond du Lac County",
+  "topic": "Fond du Lac plane crash",
+  "us": 2,
+  "visual": 2,
+  "visual_what": "crash site video",
+  "war": false
+ },
  "fond-du-lac-plane-crash": {
   "angle": "Pilot survives small plane crash on Highway 49 in Fond du Lac County",
   "event": true,
@@ -70753,7 +70703,7 @@
    "Detroit Lakes Tribune",
    "becker-county-mn.eventmonitor.social.ap.brid.gy"
   ],
-  "pot": 16,
+  "pot": 12,
   "proven": false,
   "sent": null,
   "size": 4,
@@ -70779,7 +70729,7 @@
    "Detroit Lakes Tribune",
    "becker-county-mn.eventmonitor.social.ap.brid.gy"
   ],
-  "pot": 16,
+  "pot": 12,
   "proven": false,
   "sent": null,
   "size": 4,
@@ -70842,32 +70792,6 @@
   "us": 2,
   "visual": 2,
   "visual_what": "award ceremony",
-  "war": false
- },
- "frazee-boat-rescue-honored": {
-  "angle": "Rescuers Honored for Heroic Action After October Boat Capsizing Near Frazee",
-  "event": true,
-  "first": "2026-12-17T13:08:33+00:00",
-  "first_seen": "2026-12-17T14:41:08+00:00",
-  "fresh": true,
-  "last_dev": "2026-12-17T13:08:33+00:00",
-  "last_seen": "2026-12-17T19:02:46+00:00",
-  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPc0trZXBOdTg4dmNla3cxWW81Z19VY0xDNXdPRW5vZnk0eDU3R3dURWtvWHE4SUNEa1VuNGF0d2ZhdUVkSkJwd0M3WF8yTXNjWVB6bEc2dFJiWEdxU0JtR0ptcnVKeHpNOWc5N1pIY1BVd0dQdUZLcllYNGN6ZUZsR2g1QlhJNzN2YzRJWFNkTDk5Y2xtVGNsdnZZV0NMWEp4bmJEazRKd0I2ekVZ?oc=5",
-  "niche": "BOAT",
-  "one_line": "Local rescuers were officially honored for their life-saving actions following an October boat capsizing incident near Frazee.",
-  "outlets": [
-   "Detroit Lakes Tribune",
-   "becker-county-mn.eventmonitor.social.ap.brid.gy"
-  ],
-  "pot": 16,
-  "proven": false,
-  "sent": null,
-  "size": 4,
-  "title": "Rescuers honored for their action after boat capsized Oct. 2 near Frazee",
-  "topic": "Rescuers honored after boat capsized near Frazee",
-  "us": 2,
-  "visual": 2,
-  "visual_what": "Award ceremony photos",
   "war": false
  },
  "freida-pinto-cory-tran-husband": {
@@ -71450,7 +71374,7 @@
    "NASA Science (.gov)",
    "The Economic Times"
   ],
-  "pot": 24,
+  "pot": 20,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -71956,7 +71880,7 @@
    "WSB-TV",
    "Yahoo"
   ],
-  "pot": 17,
+  "pot": 13,
   "proven": false,
   "sent": null,
   "size": 3,
@@ -73399,7 +73323,7 @@
    "USA Today",
    "WFMZ.com"
   ],
-  "pot": 45,
+  "pot": 41,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -75571,7 +75495,7 @@
    "People.com",
    "WGRZ"
   ],
-  "pot": 25,
+  "pot": 21,
   "proven": false,
   "sent": null,
   "size": 3,
@@ -76095,7 +76019,7 @@
    "NBA.com",
    "Sports Mole"
   ],
-  "pot": 2,
+  "pot": 0,
   "proven": false,
   "sent": null,
   "size": 0,
@@ -76124,7 +76048,7 @@
    "Variety",
    "WSJ"
   ],
-  "pot": 49,
+  "pot": 45,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -76888,7 +76812,7 @@
    "Just Jared",
    "USA Today"
   ],
-  "pot": 15,
+  "pot": 11,
   "proven": false,
   "sent": null,
   "size": 4,
@@ -77284,7 +77208,7 @@
    "Santa Cruz Sentinel",
    "WHIO TV"
   ],
-  "pot": 22,
+  "pot": 18,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -80943,7 +80867,7 @@
    "NewsBreak: Local News & Alerts",
    "WFAA"
   ],
-  "pot": 48,
+  "pot": 44,
   "proven": false,
   "sent": null,
   "size": 4,
@@ -83617,7 +83541,7 @@
    "The Straits Times",
    "TradingView"
   ],
-  "pot": 41,
+  "pot": 37,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -84504,7 +84428,7 @@
    "The News Mill",
    "The Times of India"
   ],
-  "pot": 1,
+  "pot": 0,
   "proven": false,
   "sent": null,
   "size": 4,
@@ -85437,7 +85361,7 @@
    "WLWT",
    "WSBT"
   ],
-  "pot": 37,
+  "pot": 33,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -86121,7 +86045,7 @@
    "WQAD",
    "Yahoo"
   ],
-  "pot": 35,
+  "pot": 31,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -86177,7 +86101,7 @@
    "On3",
    "Yahoo Sports"
   ],
-  "pot": 33,
+  "pot": 29,
   "proven": false,
   "sent": null,
   "size": 3,
@@ -86272,44 +86196,6 @@
   "us": 0,
   "visual": 1,
   "visual_what": "auction photos",
-  "war": false
- },
- "ipl-auction-2027-results": {
-  "angle": "IPL 2027 Auction Results: Record Bids, Biggest Buys and Unsold Star Players",
-  "event": true,
-  "first": "2026-12-16T19:06:00+00:00",
-  "first_seen": "2026-12-17T18:33:40+00:00",
-  "fresh": true,
-  "last_dev": "2026-12-16T19:06:00+00:00",
-  "last_seen": "2026-12-17T19:02:46+00:00",
-  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNREtpRzdzdTU2Wl9BT0liTGRVcUJ4dXRycVZGWlVFR3cweUwtZnpmNFNhNDNqd2RWZVUtNUVkNS1WTUtwWC1JVzZGdHZJcGtfZzJWN2ZFTEJQVU55a3VUR3pFMHNaRDUtUjlmNTBTbmoyTDJfbWhTYU1oTE9kaGhkdk1kazF4ZEVhYVgyeVlpWQ?oc=5",
-  "next": "IPL season start",
-  "next_date": "2027-03-25",
-  "niche": "SPORTS",
-  "one_line": "The IPL 2027 auction concluded with record bids for select players while several prominent names went unsold.",
-  "outlets": [
-   "Brut",
-   "Goa Chronicle",
-   "IRIE FM",
-   "Inshorts",
-   "Moneycontrol.com",
-   "NDTV Profit",
-   "Olympics",
-   "Rediff.com",
-   "The Economic Times",
-   "The Hindu",
-   "The Indian Express",
-   "Yahoo Sports"
-  ],
-  "pot": 0,
-  "proven": false,
-  "sent": null,
-  "size": 6,
-  "title": "IPL 2027 Auction Full Results: All Teams' Squads, Complete Sold And Unsold Players List, Biggest Buys And Remaining Purse",
-  "topic": "IPL 2027 auction results and record bids",
-  "us": 0,
-  "visual": 1,
-  "visual_what": "cricket auction graphics",
   "war": false
  },
  "ipl-wpl-2027-auction-tracker": {
@@ -87834,7 +87720,7 @@
    "Orange County Register",
    "The Economist"
   ],
-  "pot": 56,
+  "pot": 52,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -88308,37 +88194,6 @@
   "us": 0,
   "visual": 1,
   "visual_what": "press conference photos",
-  "war": true
- },
- "israeli-strike-un-syria": {
-  "angle": "Death Toll Rises to 4 After Israeli Shelling Hits UN Post in Syria",
-  "event": true,
-  "first": "2026-12-16T17:50:03+00:00",
-  "first_seen": "2026-12-17T11:48:58+00:00",
-  "fresh": true,
-  "last_dev": "2026-12-17T05:42:02+00:00",
-  "last_seen": "2026-12-17T19:02:46+00:00",
-  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPeWdYTXpoV2VJXzgxUHBEck4yMGhXcHROLXFpM1h5eDAwLXA2SHYzUHIzYVc4bTd2SFJaVExIdXI5U3NWSmhhM2c0TU1WOUxIQWVac0dXSEFQQUtlYnotaEdFRW43MVlyYUdyZngyOTltTVFQUTY4dkZ4ekFrcU5QdzJoM3g3cEMzM21iUGxwZTc2T18wRDFqQmEtTnlVQjRj0gGmAUFVX3lxTFBNWVJaOEZOSVU2TWR5TlNCZ2s1YldtWUhZMTBKTE9YekhYQ1R6TmtGTWx1QjJJZDgtWXdMY2JDRVZWWV9BUU8yT0VCUHhzUlc1V2o5WHhGZGFOQk8xUXdPaGJ2V0pIbWthTHR2Mm9qNkhfaV9pQllhdl9EZF9yRWVHVVNrdDRUeFE5b0JBYlJTTFhjcHlpU3ZVNW13bUxhbGpsNVJUNFE?oc=5",
-  "next": "UN Security Council briefing",
-  "next_date": "2026-12-19",
-  "niche": "MILITARY",
-  "one_line": "The death toll rose to 4 after Israeli shelling hit a UN position in Syria, affecting Nepalese peacekeepers.",
-  "outlets": [
-   "Aaj English TV",
-   "Al Jazeera",
-   "Daily Observer",
-   "Reuters",
-   "The Times of Israel"
-  ],
-  "pot": 28,
-  "proven": false,
-  "sent": null,
-  "size": 8,
-  "title": "Strike on UN peacekeepers: Why are Israeli troops in Syria?",
-  "topic": "Israeli shelling hits UN position in Syria",
-  "us": 1,
-  "visual": 2,
-  "visual_what": "damaged UN position",
   "war": true
  },
  "israeli-strike-un-syria-peacekeepers": {
@@ -89423,7 +89278,7 @@
    "The Detroit News",
    "Yahoo Sports"
   ],
-  "pot": 50,
+  "pot": 46,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -90709,7 +90564,7 @@
    "firstcoastnews.com",
    "jiji press"
   ],
-  "pot": 46,
+  "pot": 42,
   "proven": false,
   "sent": null,
   "size": 9,
@@ -90919,7 +90774,7 @@
    "cwibc.co.id",
    "samaa tv"
   ],
-  "pot": 40,
+  "pot": 36,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -90980,7 +90835,7 @@
    "cwibc.co.id",
    "firstcoastnews.com"
   ],
-  "pot": 40,
+  "pot": 36,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -94592,7 +94447,7 @@
    "People.com",
    "Yahoo"
   ],
-  "pot": 41,
+  "pot": 37,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -94814,7 +94669,7 @@
    "AIRLIVE",
    "Kyiv Post"
   ],
-  "pot": 23,
+  "pot": 19,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -94843,7 +94698,7 @@
    "FL360aero",
    "Kyiv Post"
   ],
-  "pot": 24,
+  "pot": 20,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -94870,7 +94725,7 @@
    "FL360aero",
    "Kyiv Post"
   ],
-  "pot": 18,
+  "pot": 14,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -95624,7 +95479,7 @@
    "NBC Sports",
    "The Detroit News"
   ],
-  "pot": 33,
+  "pot": 29,
   "proven": false,
   "sent": null,
   "size": 3,
@@ -96913,7 +96768,7 @@
    "Zamin.uz",
    "ԱՐՑԱԽ ԼՐԱՏՎԱԿԱՆ"
   ],
-  "pot": 39,
+  "pot": 35,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -98598,7 +98453,7 @@
    "The New Indian Express",
    "The News Mill"
   ],
-  "pot": 2,
+  "pot": 0,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -99036,32 +98891,6 @@
   "visual_what": "press conference / ATC audio",
   "war": false
  },
- "laguardia-air-traffic-controllers-fired": {
-  "angle": "US Fires Six Air Traffic Controllers Over Timecard Fraud Following LaGuardia Collision",
-  "event": false,
-  "first": "2026-12-16T20:55:32+00:00",
-  "first_seen": "2026-12-17T19:02:46+00:00",
-  "fresh": true,
-  "last_dev": "2026-12-16T20:55:32+00:00",
-  "last_seen": "2026-12-17T19:02:46+00:00",
-  "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQb1VTQ1A4LWZWSF95NVV0TEtXVjJFN2c2ODFHM0NvSlJvRzhPVk40NkIyd0lMRmg1SEJWY0QxSFhrQmx5VlBkdU9EX2QtWVkwMGJPWG1tY2tYbTZGOC1PYlFxaDRmTUZwQmJacDFMUVllQURDZzRJMTBDTUVEX04wSmpmSlVnVU1Zcmhzcm9PRUg1RnE0NlBqTG5lV0ZCTEZ6VWwzS0Z5VDc3THlteDVHUUVmY0M3RmJ4ZU5PSEtTaGZRMWF3bTBQcGNlQVFNQmVPLXN6S1lxaEFVb2hX?oc=5",
-  "niche": "FLIGHT",
-  "one_line": "The US fired six air traffic controllers over timecard fraud following a LaGuardia runway collision incident.",
-  "outlets": [
-   "AeroTime",
-   "Firehouse.com"
-  ],
-  "pot": 0,
-  "proven": false,
-  "sent": null,
-  "size": 4,
-  "title": "Two LaGuardia Air Traffic Controllers Fired for Leaving Prior to Jet, Fire Apparatus Crash",
-  "topic": "LaGuardia air traffic controllers fired timecard fraud",
-  "us": 2,
-  "visual": 0,
-  "visual_what": "FAA building and air traffic tower",
-  "war": false
- },
  "laguardia-air-traffic-controllers-suspended": {
   "angle": "Air Traffic Controllers Suspended After Leaving Shifts Early Prior to Deadly LaGuardia Crash",
   "dup_of_sent": true,
@@ -99217,7 +99046,7 @@
    "Travel Industry Today",
    "socialistschreiber.bsky.social"
   ],
-  "pot": 46,
+  "pot": 42,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -99283,7 +99112,7 @@
    "Travel Industry Today",
    "socialistschreiber.bsky.social"
   ],
-  "pot": 40,
+  "pot": 36,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -100439,7 +100268,7 @@
    "The Detroit News",
    "The Guardian"
   ],
-  "pot": 44,
+  "pot": 40,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -100694,7 +100523,7 @@
    "GreekReporter.com",
    "Smithsonian Magazine"
   ],
-  "pot": 42,
+  "pot": 38,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -100756,64 +100585,6 @@
    "n": 8
   },
   "ytc_at": "2026-12-19T10:27:44+00:00"
- },
- "lake-superior-shipwreck-1880": {
-  "angle": "Bermuda Triangle Shipwreck Found in Lake Superior After 146 Years",
-  "dup_of_sent": true,
-  "event": true,
-  "first": "2026-12-16T16:42:28+00:00",
-  "first_seen": "2026-12-17T15:58:48+00:00",
-  "fresh": true,
-  "last_dev": "2026-12-18T09:11:58+00:00",
-  "last_seen": "2026-12-17T19:02:46+00:00",
-  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdjRoY09MRzBnUmVEbWhlenlEYlNiZEthSFg3NFhQOGFmRUx5U1MyQ2lxSmVQS2J5LWllN2JIWEt6NU5wcXd2OHdUeWVrdjJqYnJFRHNJVUhTNU9mQWhISHFHcXQ5bmFDb3U0SnRUSW5xN2p1RE56NDlPOUhheHRPdlZYX3liRDdUZ1BaNnM3dWhmT2FKR3o4RTBUMnAzMjB5OGk2akFjb0RhVmhxNExLTk5ETkYxbm04UVJxYlJR?oc=5",
-  "next": "Further underwater exploration footage",
-  "next_date": "2027-01-17",
-  "niche": "BOAT",
-  "one_line": "A shipwreck that sank in Lake Superior in 1880 has been discovered in remarkably good condition.",
-  "outlets": [
-   "CTV News",
-   "KOAA News 5",
-   "KSHB 41 Kansas City",
-   "NBC26",
-   "News Channel 5 Nashville",
-   "TMJ4 News",
-   "The Guardian"
-  ],
-  "pot": 48,
-  "proven": true,
-  "sent": null,
-  "size": 6,
-  "title": "Ship that sank in Lake Superior in 1880 found in 'remarkably good condition'",
-  "topic": "1880 Lake Superior shipwreck discovery",
-  "us": 2,
-  "visual": 3,
-  "visual_what": "deep sea drone footage",
-  "war": false,
-  "yt_best": {
-   "channel": "Ambrose Discovery",
-   "comp": true,
-   "hours": 27.0,
-   "title": "Finally, They Sent a Drone to the Bottom Of The Bermuda Triangle — The Footage Is Disturbing!",
-   "vid": "K8bCMBQPBY0",
-   "views": 596663,
-   "vph": 22068,
-   "x": 18
-  },
-  "ytc": {
-   "best": {
-    "channel": "CBS Detroit",
-    "hours": 44.0,
-    "title": "Long-lost ship from 1880 accidentally found \"fully intact\" in Lake Superior",
-    "vid": "u5hcY6M-VXY",
-    "views": 599906,
-    "vph": 13636
-   },
-   "best_vph": 13636,
-   "footage": false,
-   "n": 10
-  },
-  "ytc_at": "2026-12-18T12:37:01+00:00"
  },
  "lake-superior-shipwreck-air-force-jet-search": {
   "angle": "Search for Missing Air Force Jet Reveals 145-Year-Old Shipwreck in Lake Superior",
@@ -101182,7 +100953,7 @@
    "Addis Standard",
    "Facebook"
   ],
-  "pot": 21,
+  "pot": 17,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -101210,7 +100981,7 @@
    "Addis Standard",
    "Facebook"
   ],
-  "pot": 34,
+  "pot": 30,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -101917,7 +101688,7 @@
    "Addis Standard",
    "Facebook"
   ],
-  "pot": 34,
+  "pot": 30,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -102137,7 +101908,7 @@
    "İlke Haber Ajansı",
    "سانا"
   ],
-  "pot": 33,
+  "pot": 29,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -102165,7 +101936,7 @@
    "Addis Standard",
    "Facebook"
   ],
-  "pot": 21,
+  "pot": 17,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -102290,7 +102061,7 @@
    "Addis Standard",
    "Facebook"
   ],
-  "pot": 16,
+  "pot": 12,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -102407,7 +102178,7 @@
    "Addis Standard",
    "Facebook"
   ],
-  "pot": 29,
+  "pot": 25,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -102435,7 +102206,7 @@
    "Addis Standard",
    "Facebook"
   ],
-  "pot": 29,
+  "pot": 25,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -103758,7 +103529,7 @@
    "Patch",
    "WGN-TV"
   ],
-  "pot": 40,
+  "pot": 36,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -103795,7 +103566,7 @@
    "Yahoo",
    "nwitimes.com"
   ],
-  "pot": 52,
+  "pot": 48,
   "proven": true,
   "sent": null,
   "size": 8,
@@ -104774,7 +104545,7 @@
    "AOL.com",
    "The Boca Raton Tribune"
   ],
-  "pot": 74,
+  "pot": 70,
   "proven": true,
   "sent": null,
   "size": 8,
@@ -104872,7 +104643,7 @@
    "MLQ.ai",
    "miramarnews.bsky.social"
   ],
-  "pot": 56,
+  "pot": 52,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -105135,7 +104906,7 @@
    "NewsBreak: Local News & Alerts",
    "Newsradio WFLA Orlando"
   ],
-  "pot": 68,
+  "pot": 64,
   "proven": true,
   "sent": null,
   "size": 7,
@@ -105525,7 +105296,7 @@
    "AOL.com",
    "The Boca Raton Tribune"
   ],
-  "pot": 56,
+  "pot": 52,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -106444,7 +106215,7 @@
    "AIRLIVE",
    "Kyiv Post"
   ],
-  "pot": 29,
+  "pot": 25,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -107403,7 +107174,7 @@
    "kens5.com",
    "wicz.com"
   ],
-  "pot": 27,
+  "pot": 23,
   "proven": false,
   "sent": null,
   "size": 2,
@@ -107567,7 +107338,7 @@
    "cwibc.co.id",
    "kens5.com"
   ],
-  "pot": 41,
+  "pot": 37,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -108196,7 +107967,7 @@
    "Quantum Commodity Intelligence",
    "bsfavourite.bsky.social"
   ],
-  "pot": 62,
+  "pot": 58,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -108248,7 +108019,7 @@
    "Quantum Commodity Intelligence",
    "TODAY.com"
   ],
-  "pot": 50,
+  "pot": 46,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -109373,7 +109144,7 @@
    "Tampa Bay Times",
    "Yahoo Sports"
   ],
-  "pot": 36,
+  "pot": 32,
   "proven": false,
   "sent": null,
   "size": 4,
@@ -112453,7 +112224,7 @@
    "WTAE",
    "wicz.com"
   ],
-  "pot": 29,
+  "pot": 25,
   "proven": false,
   "sent": null,
   "size": 3,
@@ -113139,7 +112910,7 @@
    "STAT",
    "The Japan Times"
   ],
-  "pot": 43,
+  "pot": 39,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -113876,34 +113647,6 @@
   "visual_what": "historic jordan card photos",
   "war": false
  },
- "michigan-lottery-school-aid-contribution": {
-  "angle": "Michigan Lottery Contributes Over $1.17 Billion to State Schools for 8th Consecutive Year",
-  "event": false,
-  "first": "2026-12-17T13:46:04+00:00",
-  "first_seen": "2026-12-17T19:02:46+00:00",
-  "fresh": true,
-  "last_dev": "2026-12-17T13:46:04+00:00",
-  "last_seen": "2026-12-17T19:02:46+00:00",
-  "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNbGV0Vm5weFl5ajdUQy1iLXRrWTFWYXNxNGpvRmRYYTVPVDlnV19ZTmdLSUlRdEo2VVpZdjNnMDRkeWdBQjkzYU1CQVBVdjJOc3hNZVN1RVVOTlR4dE9wcFFTM2RtTEZUZ204MmFoYzdKQVRKaEhfNXFIc0g4Tm14bTNnWUxhemVJalVnQmVHWGktclBjbDhpRFZ6UXhzMDc4U0RqQmlBQTdwUDhnNXJDRURiS05oOFNHdnNHU0c4M3lYYmZkcGRYX1Z1RjgtOFBJRXBhcHQxQ0VFOWVlUHc?oc=5",
-  "niche": "MONEY",
-  "one_line": "The Michigan Lottery contributed more than $1.17 billion to the School Aid Fund for the eighth consecutive year.",
-  "outlets": [
-   "MLive.com",
-   "Michigan Lottery Connect",
-   "WJRT ABC12",
-   "WZZM13.com"
-  ],
-  "pot": 0,
-  "proven": false,
-  "sent": null,
-  "size": 2,
-  "title": "Michigan Lottery contributes $1.17 billion to School Aid Fund",
-  "topic": "Michigan Lottery contributes $1.17 billion to schools",
-  "us": 2,
-  "visual": 1,
-  "visual_what": "press conference photos",
-  "war": false
- },
  "michigan-measles-outbreak-highest-since-1991": {
   "angle": "Michigan Measles Cases Reach Highest Level Since 1991",
   "event": true,
@@ -113922,7 +113665,7 @@
    "Medical Daily",
    "inkl"
   ],
-  "pot": 45,
+  "pot": 41,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -114472,7 +114215,7 @@
   "niche": "OTHER",
   "one_line": "House Speaker Mike Johnson explains his vote to override President Trump's veto.",
   "outlets": [],
-  "pot": 52,
+  "pot": 48,
   "proven": true,
   "sent": null,
   "size": 5,
@@ -114505,7 +114248,7 @@
   "niche": "OTHER",
   "one_line": "House Speaker Mike Johnson explained his vote to override President Trump's veto.",
   "outlets": [],
-  "pot": 47,
+  "pot": 43,
   "proven": true,
   "sent": null,
   "size": 5,
@@ -114538,7 +114281,7 @@
   "niche": "OTHER",
   "one_line": "House Speaker Mike Johnson explains his vote to override President Trump's veto.",
   "outlets": [],
-  "pot": 52,
+  "pot": 48,
   "proven": true,
   "sent": null,
   "size": 5,
@@ -114571,7 +114314,7 @@
   "niche": "MONEY",
   "one_line": "House Speaker Mike Johnson explains his vote to override President Trump's presidential veto.",
   "outlets": [],
-  "pot": 40,
+  "pot": 36,
   "proven": true,
   "sent": null,
   "size": 3,
@@ -114945,7 +114688,7 @@
    "Detroit Lakes Tribune",
    "becker-county-mn.eventmonitor.social.ap.brid.gy"
   ],
-  "pot": 16,
+  "pot": 12,
   "proven": false,
   "sent": null,
   "size": 4,
@@ -115180,7 +114923,7 @@
    "Breitbart",
    "Fox News"
   ],
-  "pot": 68,
+  "pot": 64,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -116454,7 +116197,7 @@
    "Wide Open Country",
    "cedarnews.net"
   ],
-  "pot": 48,
+  "pot": 44,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -116908,7 +116651,7 @@
    "LADbible",
    "The Mirror"
   ],
-  "pot": 39,
+  "pot": 35,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -116937,7 +116680,7 @@
    "LADbible",
    "The Mirror"
   ],
-  "pot": 45,
+  "pot": 41,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -117329,7 +117072,7 @@
   "niche": "OTHER",
   "one_line": "Morning news headlines for December 21, 2026.",
   "outlets": [],
-  "pot": 31,
+  "pot": 27,
   "proven": true,
   "sent": null,
   "size": 1,
@@ -117362,7 +117105,7 @@
   "niche": "OTHER",
   "one_line": "NBC News broadcasts morning news headlines for December 21, 2026.",
   "outlets": [],
-  "pot": 40,
+  "pot": 36,
   "proven": true,
   "sent": null,
   "size": 1,
@@ -117820,7 +117563,7 @@
   "niche": "WEATHER",
   "one_line": "A snowy weekend arrived in the mountains bringing difficult winter driving conditions.",
   "outlets": [],
-  "pot": 54,
+  "pot": 70,
   "proven": true,
   "sent": null,
   "size": 6,
@@ -118008,7 +117751,7 @@
   "first": "2026-12-19T19:42:34+00:00",
   "first_seen": "2026-12-20T18:24:34+00:00",
   "fresh": true,
-  "last_dev": "2026-12-19T19:42:34+00:00",
+  "last_dev": "2026-12-22T19:30:56+00:00",
   "last_seen": "2026-12-21T00:50:18+00:00",
   "link": "https://youtu.be/e4q0C_7u_7A",
   "niche": "WEATHER",
@@ -118119,7 +117862,7 @@
    "Daily Express",
    "The Mirror"
   ],
-  "pot": 39,
+  "pot": 35,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -118147,7 +117890,7 @@
    "The Mirror",
    "Yorkshire Live"
   ],
-  "pot": 39,
+  "pot": 35,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -118179,7 +117922,7 @@
    "LADbible",
    "The Mirror"
   ],
-  "pot": 45,
+  "pot": 41,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -118491,7 +118234,7 @@
   "niche": "OTHER",
   "one_line": "Marjorie Taylor Greene comments on President Trump's veto of the Epstein files bill.",
   "outlets": [],
-  "pot": 24,
+  "pot": 20,
   "proven": true,
   "sent": null,
   "size": 3,
@@ -118817,7 +118560,7 @@
    "The Pioneer",
    "theopenpress.in"
   ],
-  "pot": 37,
+  "pot": 33,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -118845,7 +118588,7 @@
    "Mid-Day",
    "theopenpress.in"
   ],
-  "pot": 37,
+  "pot": 33,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -118873,7 +118616,7 @@
    "Mid-Day",
    "theopenpress.in"
   ],
-  "pot": 37,
+  "pot": 33,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -118903,7 +118646,7 @@
    "The Pioneer",
    "theopenpress.in"
   ],
-  "pot": 37,
+  "pot": 33,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -118931,7 +118674,7 @@
    "Mid-Day",
    "theopenpress.in"
   ],
-  "pot": 37,
+  "pot": 33,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -118959,7 +118702,7 @@
    "The Pioneer",
    "theopenpress.in"
   ],
-  "pot": 37,
+  "pot": 33,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -118987,7 +118730,7 @@
    "The Pioneer",
    "theopenpress.in"
   ],
-  "pot": 31,
+  "pot": 27,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -119013,7 +118756,7 @@
    "Mid-Day",
    "theopenpress.in"
   ],
-  "pot": 37,
+  "pot": 33,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -119302,7 +119045,7 @@
    "UkrMedia News",
    "Utkarsh Classes"
   ],
-  "pot": 40,
+  "pot": 36,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -119437,7 +119180,7 @@
    "UkrMedia News",
    "Utkarsh Classes"
   ],
-  "pot": 40,
+  "pot": 36,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -119974,7 +119717,7 @@
    "Udaipur Kiran",
    "Zoom News"
   ],
-  "pot": 39,
+  "pot": 35,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -120001,7 +119744,7 @@
    "The Economic Times",
    "The Times of India"
   ],
-  "pot": 33,
+  "pot": 29,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -120027,7 +119770,7 @@
    "Republic World",
    "The Times of India"
   ],
-  "pot": 33,
+  "pot": 29,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -120054,7 +119797,7 @@
    "The Economic Times",
    "The Times of India"
   ],
-  "pot": 33,
+  "pot": 29,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -120089,7 +119832,7 @@
    "Udaipur Kiran",
    "Zoom News"
   ],
-  "pot": 39,
+  "pot": 35,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -122731,7 +122474,7 @@
    "WLKY",
    "gocards.com"
   ],
-  "pot": 36,
+  "pot": 32,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -122874,7 +122617,7 @@
    "Newsweek",
    "The New York Times"
   ],
-  "pot": 15,
+  "pot": 11,
   "proven": false,
   "sent": null,
   "size": 4,
@@ -122903,7 +122646,7 @@
    "ESPN",
    "The New York Times"
   ],
-  "pot": 31,
+  "pot": 27,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -123074,7 +122817,7 @@
    "GOODNET - Gateway to Doing Good",
    "Türkiye Today"
   ],
-  "pot": 35,
+  "pot": 31,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -123806,7 +123549,7 @@
    "CityNews Halifax",
    "NewsCord"
   ],
-  "pot": 52,
+  "pot": 48,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -123964,7 +123707,7 @@
    "ScreenRant",
    "Seattle Seahawks"
   ],
-  "pot": 56,
+  "pot": 52,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -124704,7 +124447,7 @@
    "Scified",
    "Seattle Seahawks"
   ],
-  "pot": 50,
+  "pot": 46,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -124731,7 +124474,7 @@
    "NFL.com",
    "Seattle Seahawks"
   ],
-  "pot": 64,
+  "pot": 60,
   "proven": true,
   "sent": null,
   "size": 6,
@@ -124768,7 +124511,7 @@
    "NFL.com",
    "Seattle Seahawks"
   ],
-  "pot": 58,
+  "pot": 54,
   "proven": true,
   "sent": null,
   "size": 5,
@@ -125396,7 +125139,7 @@
    "Vanguard News",
    "allAfrica.com"
   ],
-  "pot": 14,
+  "pot": 10,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -127321,7 +127064,7 @@
    "Newswire",
    "Sri Lanka Mirror"
   ],
-  "pot": 18,
+  "pot": 14,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -127948,7 +127691,7 @@
    "CBS News",
    "cna.al"
   ],
-  "pot": 72,
+  "pot": 68,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -127992,7 +127735,7 @@
    "The American Bazaar",
    "The Mirror US - News, Sports, Celebrities and Showbiz"
   ],
-  "pot": 94,
+  "pot": 90,
   "proven": true,
   "sent": null,
   "size": 8,
@@ -128050,7 +127793,7 @@
    "VOCO News",
    "cna.al"
   ],
-  "pot": 88,
+  "pot": 84,
   "proven": true,
   "sent": null,
   "size": 8,
@@ -128137,33 +127880,6 @@
   "us": 2,
   "visual": 2,
   "visual_what": "cruise ship at sea",
-  "war": false
- },
- "norwegian-cruise-ship-rescue-adrift-boat": {
-  "angle": "Norwegian Cruise Ship Rescues Person From Boat Adrift at Sea",
-  "event": true,
-  "first": "2026-12-17T16:43:00+00:00",
-  "first_seen": "2026-12-17T19:02:46+00:00",
-  "fresh": true,
-  "last_dev": "2026-12-17T16:43:00+00:00",
-  "last_seen": "2026-12-17T19:02:46+00:00",
-  "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFByNEl4SUVJUUlsbnd0dUNPVFdwQWRQZHRwSjZFWFEzRWRLalM1QlZYWFRabFRCNjA2ZTBIZHdURF9jbjhWUkJrREZ5UzZ1QXo0S1VKM1NTQ2h0VTZOVF9xRWFwQkJ5NzlJaDZ3Wlcxdllxdw?oc=5",
-  "niche": "BOAT",
-  "one_line": "A Norwegian cruise ship successfully rescued a person from a small boat found drifting alone at sea.",
-  "outlets": [
-   "AOL.co.uk",
-   "AOL.com",
-   "Rock Hill Herald"
-  ],
-  "pot": 22,
-  "proven": false,
-  "sent": null,
-  "size": 5,
-  "title": "Norwegian cruise ship rescues person from boat adrift at sea",
-  "topic": "Norwegian cruise ship rescues person from boat adrift",
-  "us": 2,
-  "visual": 2,
-  "visual_what": "Cruise ship deck rescue footage",
   "war": false
  },
  "norwegian-cruise-ship-rescue-at-sea": {
@@ -129600,7 +129316,7 @@
    "WXXV News 25",
    "kgw.com.web.brid.gy"
   ],
-  "pot": 74,
+  "pot": 70,
   "proven": true,
   "sent": null,
   "size": 8,
@@ -130008,7 +129724,7 @@
    "Reuters",
    "The Motley Fool"
   ],
-  "pot": 15,
+  "pot": 11,
   "proven": false,
   "sent": null,
   "size": 2,
@@ -131128,7 +130844,7 @@
    "Quartz",
    "Reuters"
   ],
-  "pot": 1,
+  "pot": 0,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -131159,7 +130875,7 @@
    "Quartz",
    "Reuters"
   ],
-  "pot": 5,
+  "pot": 1,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -133141,7 +132857,7 @@
    "Open Magazine",
    "Reuters"
   ],
-  "pot": 57,
+  "pot": 53,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -133182,7 +132898,7 @@
    "The New York Times",
    "Yahoo Finance"
   ],
-  "pot": 51,
+  "pot": 47,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -133238,7 +132954,7 @@
    "PBS",
    "Reuters"
   ],
-  "pot": 55,
+  "pot": 51,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -133477,7 +133193,7 @@
    "Fast Company",
    "Reuters"
   ],
-  "pot": 61,
+  "pot": 57,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -133561,7 +133277,7 @@
    "TradingView",
    "gadget.qoo10.co.id"
   ],
-  "pot": 57,
+  "pot": 53,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -133591,7 +133307,7 @@
    "France 24",
    "Reuters"
   ],
-  "pot": 57,
+  "pot": 53,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -133682,7 +133398,7 @@
    "Reuters",
    "The Indian Express"
   ],
-  "pot": 57,
+  "pot": 53,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -133754,7 +133470,7 @@
    "The Indian Express",
    "The New York Times"
   ],
-  "pot": 51,
+  "pot": 47,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -134064,7 +133780,7 @@
    "The National",
    "The New York Times"
   ],
-  "pot": 73,
+  "pot": 69,
   "proven": true,
   "sent": null,
   "size": 8,
@@ -134107,7 +133823,7 @@
    "The Indian Express",
    "The National"
   ],
-  "pot": 57,
+  "pot": 53,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -134263,7 +133979,7 @@
    "The National",
    "The New York Times"
   ],
-  "pot": 57,
+  "pot": 53,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -134661,7 +134377,7 @@
    "WFMZ.com",
    "Yahoo Finance"
   ],
-  "pot": 57,
+  "pot": 53,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -134925,7 +134641,7 @@
    "autoX",
    "edhat"
   ],
-  "pot": 13,
+  "pot": 9,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -135670,7 +135386,7 @@
    "KGW",
    "NewsBreak: Local News & Alerts"
   ],
-  "pot": 34,
+  "pot": 30,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -137939,7 +137655,7 @@
    "The Hans India",
    "UrduPoint"
   ],
-  "pot": 45,
+  "pot": 41,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -138244,7 +137960,7 @@
    "upi",
    "www.mcgoo.com.au"
   ],
-  "pot": 70,
+  "pot": 66,
   "proven": true,
   "sent": null,
   "size": 9,
@@ -138332,7 +138048,7 @@
    "upi",
    "www.mcgoo.com.au"
   ],
-  "pot": 64,
+  "pot": 60,
   "proven": true,
   "sent": "2026-12-18T13:06:22+00:00",
   "size": 8,
@@ -139219,7 +138935,7 @@
    "USA Today",
    "Yahoo"
   ],
-  "pot": 27,
+  "pot": 23,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -139600,32 +139316,6 @@
   "us": 0,
   "visual": 1,
   "visual_what": "mine entrance photos",
-  "war": false
- },
- "penhalonga-mining-tragedy-zimbabwe": {
-  "angle": "All Nine Trapped Miners Confirmed Dead in Penhalonga Shaft Tragedy",
-  "event": true,
-  "first": "2026-12-17T07:20:06+00:00",
-  "first_seen": "2026-12-17T19:02:46+00:00",
-  "fresh": true,
-  "last_dev": "2026-12-17T07:20:06+00:00",
-  "last_seen": "2026-12-17T19:02:46+00:00",
-  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSE5nYmpycnR2SE9qRHBzdGVEV0toMnpoSHpDXzEydEdXdER3cFh1cWVuX05UNkRaaWFROGtMdk9pVWFJMnFHYktSbUtuVFIxZFFCdk1CbDRTbmQ0dVVVTHhrRXMxUE0zZ0R0ME9JdjhxSGFHNDFMYUJxLVdqaFZUZ3ZHeU5na1NPVk9WLTRIRU5jeDRvVjlvdElkZURGdw?oc=5",
-  "niche": "ENG",
-  "one_line": "All nine miners trapped in the Penhalonga shaft at Mabanana Mine were confirmed dead.",
-  "outlets": [
-   "Pindula News",
-   "iHarare News"
-  ],
-  "pot": 15,
-  "proven": false,
-  "sent": null,
-  "size": 7,
-  "title": "All nine miners trapped in Penhalonga shaft confirmed dead",
-  "topic": "Penhalonga mining tragedy all nine trapped miners dead",
-  "us": 0,
-  "visual": 2,
-  "visual_what": "mine shaft rescue site",
   "war": false
  },
  "pennsylvania-indiana-measles-deaths": {
@@ -140274,7 +139964,7 @@
    "ԱՐՑԱԽ ԼՐԱՏՎԱԿԱՆ",
    "صوت الإمارات"
   ],
-  "pot": 32,
+  "pot": 28,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -141106,7 +140796,7 @@
    "NewsBreak: Local News & Alerts",
    "WFAA"
   ],
-  "pot": 48,
+  "pot": 44,
   "proven": false,
   "sent": null,
   "size": 4,
@@ -141219,7 +140909,7 @@
    "6abc Philadelphia",
    "phillyfinest369.com"
   ],
-  "pot": 34,
+  "pot": 30,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -141247,7 +140937,7 @@
    "6abc Philadelphia",
    "phillyfinest369.com"
   ],
-  "pot": 40,
+  "pot": 36,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -141275,7 +140965,7 @@
    "6abc Philadelphia",
    "phillyfinest369.com"
   ],
-  "pot": 40,
+  "pot": 36,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -144748,7 +144438,7 @@
   "niche": "CRIME",
   "one_line": "A teacher was murdered weeks after getting engaged in a shocking crime story.",
   "outlets": [],
-  "pot": 53,
+  "pot": 49,
   "proven": true,
   "sent": null,
   "size": 6,
@@ -144783,7 +144473,7 @@
   "niche": "CRIME",
   "one_line": "A teacher was found murdered just weeks after getting engaged, sparking a major police investigation.",
   "outlets": [],
-  "pot": 37,
+  "pot": 33,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -144806,7 +144496,7 @@
   "niche": "CRIME",
   "one_line": "Investigation details the tragic murder of a teacher just weeks after getting engaged.",
   "outlets": [],
-  "pot": 37,
+  "pot": 33,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -145224,7 +144914,7 @@
    "ScreenRant",
    "Seattle Seahawks"
   ],
-  "pot": 3,
+  "pot": 0,
   "proven": false,
   "sent": null,
   "size": 2,
@@ -145251,7 +144941,7 @@
    "Nova.ie",
    "Scified"
   ],
-  "pot": 19,
+  "pot": 15,
   "proven": false,
   "sent": null,
   "size": 4,
@@ -145279,7 +144969,7 @@
    "Scified",
    "ScreenRant"
   ],
-  "pot": 6,
+  "pot": 2,
   "proven": false,
   "sent": null,
   "size": 3,
@@ -145804,7 +145494,7 @@
   "niche": "ROAD",
   "one_line": "Black ice turned a Quebec highway into a disaster zone as up to 50 cars smashed together, trapping 62 people.",
   "outlets": [],
-  "pot": 54,
+  "pot": 50,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -145827,7 +145517,7 @@
   "niche": "ROAD",
   "one_line": "A highway in Quebec turned to ice, causing a massive crash involving up to 50 cars and trapping 62 people.",
   "outlets": [],
-  "pot": 54,
+  "pot": 50,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -145875,7 +145565,7 @@
   "niche": "ROAD",
   "one_line": "Up to 50 cars smash together on an icy Quebec highway, trapping 62 people.",
   "outlets": [],
-  "pot": 54,
+  "pot": 50,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -145910,7 +145600,7 @@
   "niche": "ROAD",
   "one_line": "Up to 50 cars smashed in a massive ice pileup on a Quebec highway, trapping 62 people.",
   "outlets": [],
-  "pot": 54,
+  "pot": 50,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -145968,7 +145658,7 @@
   "niche": "ROAD",
   "one_line": "A Quebec highway turned to ice, causing up to 50 cars to crash and trapping 62 people.",
   "outlets": [],
-  "pot": 54,
+  "pot": 50,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -146609,7 +146299,7 @@
    "The Economic Times",
    "The Times of India"
   ],
-  "pot": 39,
+  "pot": 35,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -146635,7 +146325,7 @@
    "Republic World",
    "The Times of India"
   ],
-  "pot": 33,
+  "pot": 29,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -147436,7 +147126,7 @@
    "Detroit Lakes Tribune",
    "becker-county-mn.eventmonitor.social.ap.brid.gy"
   ],
-  "pot": 5,
+  "pot": 1,
   "proven": false,
   "sent": null,
   "size": 3,
@@ -147494,7 +147184,7 @@
    "Adelaide Now",
    "The Australian"
   ],
-  "pot": 53,
+  "pot": 49,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -147522,7 +147212,7 @@
    "Adelaide Now",
    "The Australian"
   ],
-  "pot": 53,
+  "pot": 49,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -147550,7 +147240,7 @@
    "Adelaide Now",
    "The Australian"
   ],
-  "pot": 60,
+  "pot": 56,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -147576,7 +147266,7 @@
    "Adelaide Now",
    "The Australian"
   ],
-  "pot": 53,
+  "pot": 49,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -150438,7 +150128,7 @@
    "The Times",
    "Yahoo"
   ],
-  "pot": 35,
+  "pot": 31,
   "proven": false,
   "sent": null,
   "size": 4,
@@ -151195,7 +150885,7 @@
    "AIRLIVE",
    "Kyiv Post"
   ],
-  "pot": 18,
+  "pot": 14,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -151221,7 +150911,7 @@
    "AIRLIVE",
    "Kyiv Post"
   ],
-  "pot": 25,
+  "pot": 21,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -151477,7 +151167,7 @@
    "The News Mill",
    "urbanacres.in"
   ],
-  "pot": 7,
+  "pot": 3,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -151817,32 +151507,6 @@
   "us": 2,
   "visual": 2,
   "visual_what": "police press conference and scene photos",
-  "war": false
- },
- "san-francisco-fishing-boat-capsizing": {
-  "angle": "Community Remembers Fishermen Who Died After Boat Capsized Near San Francisco",
-  "event": true,
-  "first": "2026-12-17T07:14:04+00:00",
-  "first_seen": "2026-12-17T13:52:40+00:00",
-  "fresh": true,
-  "last_dev": "2026-12-17T07:14:04+00:00",
-  "last_seen": "2026-12-17T19:02:46+00:00",
-  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONmJmT293UV83Tnl6Tm9fNGVkNlIzWWlVam9RWmw2bnVKWFNuTms5b0w4d3UwdTdrNUdlRWRDUEFEWlg2dmpxNDZ6dmxVT1RTOVdWbjlWZ0Q3a25TV05Ob1dQMVhhVnFDNUxHVW0xR1Y1X29MTmppWHF3ZzdzZTJKOXVQRmV3Yk42V3YxMXR1MVVYZ9IBmgFBVV95cUxPWm5Ka2pZcUlNTy1RUE9fdXgzbDhscUdLdnBMOS0xZk94c1lXZ0tYNExWYVdkbEhQdXB4Skk3RnlVQnNKQWpYVjlyVC13VGhWRFRYLUFjTnhPUFJleHppa09FZE0xbFB6YjNNMHFwZ0VwMC0zNGZVYUFYdjJFUUpRV3hyZnZkVFVfN0ZnaGxUVVNaUnpWZi1oVXJn?oc=5",
-  "niche": "BOAT",
-  "one_line": "The community remembered fishermen who died after a boat capsized near San Francisco.",
-  "outlets": [
-   "NBC Bay Area",
-   "bayarea.bsky.social"
-  ],
-  "pot": 24,
-  "proven": false,
-  "sent": null,
-  "size": 6,
-  "title": "Community remembers fishermen who died after boat capsized off San Francisco",
-  "topic": "Fishermen memorial after boat capsizes San Francisco",
-  "us": 2,
-  "visual": 2,
-  "visual_what": "memorial photos and candle lighting",
   "war": false
  },
  "san-francisco-hostage-shooting": {
@@ -152350,34 +152014,6 @@
   "visual_what": "marathon medical tents",
   "war": false
  },
- "saskatchewan-plane-crash-grease": {
-  "angle": "Unapproved Grease Led to Northern Saskatchewan Plane Crash, TSB Finds",
-  "event": true,
-  "first": "2026-12-17T17:57:08+00:00",
-  "first_seen": "2026-12-17T19:02:46+00:00",
-  "fresh": true,
-  "last_dev": "2026-12-17T17:57:08+00:00",
-  "last_seen": "2026-12-17T19:02:46+00:00",
-  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPU0lCMDZfczgzbGFObzRuclJfWDEtTFN2ZnA1bFdvcHZzNVl0dTE4VHREdDVOeXUtWHBYRTF5Z25DTjFzRHdXRVZnOFV0aGxISG81YUc1RUhBRVZGVGY3RE5NTXpjX3duQlVsb2k1NHpkT0F5akYwMlNpT3BNTk00ajVBdUxFa2I5aWVldmZjcjJyLWdGY0JDMzBzRmczaDlXVUFRWEVvTDhjV2ZYZlB6Tkpn?oc=5",
-  "next": "TSB safety advisory",
-  "next_date": "2027-01-30",
-  "niche": "FLIGHT",
-  "one_line": "Canada's Transportation Safety Board determined that unapproved grease led to a plane crash in northern Saskatchewan.",
-  "outlets": [
-   "CBC",
-   "alexanderquon.bsky.social"
-  ],
-  "pot": 2,
-  "proven": false,
-  "sent": null,
-  "size": 5,
-  "title": "Unapproved grease led to northern Sask. plane crash: TSB",
-  "topic": "Unapproved grease northern Saskatchewan plane crash TSB",
-  "us": 0,
-  "visual": 1,
-  "visual_what": "TSB report documents",
-  "war": false
- },
  "saskatchewan-plane-crash-grease-blame": {
   "angle": "Wrong Grease Blamed in Northern Saskatchewan Plane Crash Investigation",
   "event": true,
@@ -152663,35 +152299,6 @@
   "us": 1,
   "visual": 2,
   "visual_what": "tanker on fire at sea",
-  "war": false
- },
- "savannah-chrisley-chase-baby": {
-  "angle": "Savannah Chrisley Addresses Parents' Silence Following Brother Chase's Secret Baby News",
-  "event": false,
-  "first": "2026-12-17T18:10:00+00:00",
-  "first_seen": "2026-12-17T19:02:46+00:00",
-  "fresh": true,
-  "last_dev": "2026-12-17T18:10:00+00:00",
-  "last_seen": "2026-12-17T19:02:46+00:00",
-  "link": "https://people.com/savannah-chrisley-addresses-parents-silence-brother-chase-baby-announcement-12387438",
-  "niche": "CELEB",
-  "one_line": "Savannah Chrisley spoke out about her parents' silence following the surprise newborn and secret wedding announcement by her brother Chase Chrisley.",
-  "outlets": [
-   "FOX 5 Atlanta",
-   "People.com",
-   "USA Today"
-  ],
-  "pot": 17,
-  "proven": false,
-  "sent": null,
-  "size": 5,
-  "title": "Savannah Chrisley Addresses Parents’ Silence Following Brother Chase’s Baby Announcement",
-  "topic": "Savannah Chrisley addresses Chase Chrisley baby announcement",
-  "trend": "savannah chrisley comments chase baby",
-  "trend_traffic": 2000,
-  "us": 2,
-  "visual": 1,
-  "visual_what": "Social media photos",
   "war": false
  },
  "save-what-matters-campaign": {
@@ -153212,7 +152819,7 @@
    "NFL.com",
    "Seattle Seahawks"
   ],
-  "pot": 52,
+  "pot": 48,
   "proven": true,
   "sent": null,
   "size": 4,
@@ -153281,7 +152888,7 @@
    "ScreenRant",
    "Seattle Seahawks"
   ],
-  "pot": 60,
+  "pot": 56,
   "proven": true,
   "sent": null,
   "size": 6,
@@ -153357,7 +152964,7 @@
    "NFL.com",
    "Seattle Seahawks"
   ],
-  "pot": 64,
+  "pot": 60,
   "proven": true,
   "sent": null,
   "size": 6,
@@ -153394,7 +153001,7 @@
    "NFL.com",
    "Seattle Seahawks"
   ],
-  "pot": 64,
+  "pot": 60,
   "proven": true,
   "sent": null,
   "size": 6,
@@ -155030,6 +154637,41 @@
   "visual_what": "snow-covered streets and power lines",
   "war": false
  },
+ "seattle-snow-storm-december-2026": {
+  "angle": "Seattle Snow Chaos: 500+ Flights Canceled, 500K Without Power",
+  "event": true,
+  "first": "2026-12-21T15:48:56+00:00",
+  "first_seen": "2026-12-22T19:30:56+00:00",
+  "fresh": true,
+  "last_dev": "2026-12-21T15:48:56+00:00",
+  "last_seen": "2026-12-22T19:30:56+00:00",
+  "link": "https://youtu.be/TohIXPLeIvA",
+  "next": "Power restoration updates",
+  "next_date": "2026-12-23",
+  "niche": "WEATHER",
+  "one_line": "A surprise winter storm in Seattle caused 500+ flight cancellations and left 500,000 residents without power.",
+  "outlets": [],
+  "pot": 88,
+  "proven": true,
+  "sent": null,
+  "size": 8,
+  "title": "Holiday Travel Nightmare Hits Seattle",
+  "topic": "Seattle winter storm impact",
+  "us": 2,
+  "visual": 3,
+  "visual_what": "snow chaos footage",
+  "war": false,
+  "yt_best": {
+   "channel": "The Weather Channel",
+   "comp": false,
+   "hours": 27.7,
+   "title": "Holiday Travel Nightmare Hits Seattle",
+   "vid": "TohIXPLeIvA",
+   "views": 472357,
+   "vph": 17046,
+   "x": 54
+  }
+ },
  "seattle-snow-storm-outages": {
   "angle": "Seattle paralyzed: 500,000 without power after surprise snowstorm",
   "event": true,
@@ -155501,7 +155143,7 @@
    "New York Post",
    "NewsBreak: Local News & Alerts"
   ],
-  "pot": 84,
+  "pot": 80,
   "proven": false,
   "sent": null,
   "size": 9,
@@ -155553,7 +155195,7 @@
    "NewsBreak: Local News & Alerts",
    "The Mirror US - News, Sports, Celebrities and Showbiz"
   ],
-  "pot": 94,
+  "pot": 90,
   "proven": true,
   "sent": null,
   "size": 9,
@@ -157528,6 +157170,34 @@
   "visual": 1,
   "visual_what": "damaged factory images",
   "war": false
+ },
+ "serbia-arms-plant-explosion": {
+  "angle": "Drones Ignite Serbian Arms Plant: Sabotage Suspected",
+  "event": true,
+  "first": "2026-12-22T18:18:15+00:00",
+  "first_seen": "2026-12-22T19:30:56+00:00",
+  "fresh": true,
+  "last_dev": "2026-12-22T18:18:15+00:00",
+  "last_seen": "2026-12-22T19:30:56+00:00",
+  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSjZkS2lyRkw1NmVzUHU1R29LVFJSMW80VXB4Z2o5c1ZWLVh4RkN4TmhISXFvNTZlX0FKQVN6T2RSSG8xSWM3MExudmZGNGxneGxIR0ZmTDl5TWRUUTZLVFZubUIySEZoMmFqTGNrSmd3eUNkcmxHSERYUlg0QTB6WkFvaGZ4dW9sMU51Yg?oc=5",
+  "next": "Official investigation report",
+  "next_date": "2027-01-22",
+  "niche": "ENG",
+  "one_line": "Drones reportedly ignited the Prva Iskra arms plant in Serbia, with suspicions of Russian involvement.",
+  "outlets": [
+   "The New York Times",
+   "rikefranke.eu"
+  ],
+  "pot": 58,
+  "proven": false,
+  "sent": null,
+  "size": 7,
+  "title": "Drones Appear to Have Ignited Serbian Arms Plant on Russian Orders",
+  "topic": "Prva Iskra plant explosion",
+  "us": 1,
+  "visual": 2,
+  "visual_what": "explosion aftermath",
+  "war": true
  },
  "serbia-baric-factory-explosion": {
   "angle": "Explosion at Baric Plant Shakes European Shell Market",
@@ -163805,7 +163475,7 @@
    "صوت الإمارات",
    "국민일보"
   ],
-  "pot": 52,
+  "pot": 48,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -166088,7 +165758,7 @@
    "Yahoo",
    "cwibc.co.id"
   ],
-  "pot": 56,
+  "pot": 52,
   "proven": true,
   "sent": null,
   "size": 7,
@@ -167393,32 +167063,6 @@
   "visual_what": "lifeboat rescue video",
   "war": false
  },
- "skye-boat-capsizes-rescue": {
-  "angle": "Dramatic Crew Rescue After Boat Capsizes in Horror Conditions Off Skye",
-  "event": true,
-  "first": "2026-12-17T18:45:00+00:00",
-  "first_seen": "2026-12-17T19:02:46+00:00",
-  "fresh": true,
-  "last_dev": "2026-12-17T18:45:00+00:00",
-  "last_seen": "2026-12-17T19:02:46+00:00",
-  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNOEx2dzJ6NGlrRDUwTVd4SjduZ1Y3X2JaWDRrMEI5ckNiem1nLWFBX3gyM2prNGZvbHdsS0RHZFBxeVZqZkhXX0NydElXZjFNWmtsODh5SDE4WWVNbnhBa3RGbERLS0xDcldINzZaaE5uZlRsVm1FY0tPc0tJcm9pMkE4a2E5MDdwLUNBa2RCalJnSTJiVUFKRjhjaw?oc=5",
-  "niche": "BOAT",
-  "one_line": "Crew members were rescued from the sea after a boat capsized in severe conditions off the coast of Skye.",
-  "outlets": [
-   "Daily Record",
-   "umlegacypress.com"
-  ],
-  "pot": 7,
-  "proven": false,
-  "sent": null,
-  "size": 5,
-  "title": "Boat capsizes in horror conditions off coast of Skye as crew rescued from sea",
-  "topic": "Skye boat capsizes rescue",
-  "us": 0,
-  "visual": 2,
-  "visual_what": "rough sea rescue",
-  "war": false
- },
  "skye-coast-boat-capsize-rescue": {
   "angle": "Boat Capsizes in Horror Conditions Off Coast of Skye as Crew Rescued",
   "event": true,
@@ -167710,7 +167354,7 @@
    "wfmz.com",
    "xpodtech.com"
   ],
-  "pot": 74,
+  "pot": 70,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -167881,7 +167525,7 @@
    "AIRLIVE",
    "Kyiv Post"
   ],
-  "pot": 29,
+  "pot": 25,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -167935,7 +167579,7 @@
    "AIRLIVE",
    "Kyiv Post"
   ],
-  "pot": 18,
+  "pot": 14,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -167990,7 +167634,7 @@
    "FL360aero",
    "Kyiv Post"
   ],
-  "pot": 29,
+  "pot": 25,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -168017,7 +167661,7 @@
    "FL360aero",
    "Kyiv Post"
   ],
-  "pot": 29,
+  "pot": 25,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -168045,7 +167689,7 @@
    "AIRLIVE",
    "Kyiv Post"
   ],
-  "pot": 29,
+  "pot": 25,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -168097,7 +167741,7 @@
    "AIRLIVE",
    "Kyiv Post"
   ],
-  "pot": 29,
+  "pot": 25,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -168126,7 +167770,7 @@
    "AIRLIVE",
    "Kyiv Post"
   ],
-  "pot": 36,
+  "pot": 32,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -170225,44 +169869,6 @@
   "visual_what": "corporate signing photos",
   "war": false
  },
- "south-korean-banks-ai-hack-breach": {
-  "angle": "All Four Major South Korean Banks Hit by Massive AI-Aided Hacking Breach",
-  "event": true,
-  "first": "2026-12-17T04:06:38+00:00",
-  "first_seen": "2026-12-17T19:02:46+00:00",
-  "fresh": true,
-  "last_dev": "2026-12-17T04:06:38+00:00",
-  "last_seen": "2026-12-17T19:02:46+00:00",
-  "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBpSGExSmltaTJ0aENLMUFCdzkwdVVpUjd4NEd5eVhvV3dYaFVYZnY2bWtlcnZ6ZkJtMmlOdVJrUG04anNuX1JFNmpXaFVNTDdfc3YwUnZ2bw?oc=5",
-  "next": "cybersecurity audit findings",
-  "next_date": "2027-01-17",
-  "niche": "TECH",
-  "one_line": "All four major South Korean banks suffered data breaches and hacking incidents, prompting security overhauls.",
-  "outlets": [
-   "BigGo Finance",
-   "Bitcoin Sistemi",
-   "Chosunbiz",
-   "The Korea Herald",
-   "news.sbs.co.kr",
-   "내외경제TV",
-   "뉴스웍스",
-   "매일경제",
-   "아시아경제",
-   "재경일보",
-   "조선일보",
-   "헤럴드경제"
-  ],
-  "pot": 23,
-  "proven": false,
-  "sent": null,
-  "size": 8,
-  "title": "Woori Bank chief vows security overhaul after AI-aided hack",
-  "topic": "South Korean major banks AI hack data breach",
-  "us": 1,
-  "visual": 1,
-  "visual_what": "bank app security screens",
-  "war": false
- },
  "south-snohomish-county-power-outages-snow": {
   "angle": "Thousands Without Power After Heavy Snow Blankets South Snohomish County",
   "event": true,
@@ -170837,7 +170443,7 @@
    "Hoodline",
    "MLive.com"
   ],
-  "pot": 31,
+  "pot": 27,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -171588,17 +171194,17 @@
   "ytc_at": "2026-12-20T09:41:58+00:00"
  },
  "spacex-starship-flight-16": {
-  "angle": "SpaceX Starship Flight 16: Historic Booster Catch Attempt",
+  "angle": "SpaceX Starship Flight 16: Historic Double Catch Attempt",
   "dup_of_sent": true,
   "event": true,
   "first": "2026-12-16T23:42:13+00:00",
   "first_seen": "2026-12-18T00:54:13+00:00",
   "fresh": true,
   "last_dev": "2026-12-22T18:03:13+00:00",
-  "last_seen": "2026-12-22T19:01:40+00:00",
+  "last_seen": "2026-12-22T19:30:56+00:00",
   "link": "https://youtu.be/DWlRPs8MSBM",
-  "next": "NTSB or FAA post-flight report",
-  "next_date": "2027-01-22",
+  "next": "NTSB or SpaceX post-flight analysis",
+  "next_date": "2026-12-23",
   "niche": "SPACE",
   "one_line": "SpaceX successfully launched Starship Flight 16 and attempted a historic double catch of the ship and booster.",
   "outlets": [
@@ -171676,7 +171282,7 @@
   "sent": null,
   "size": 10,
   "title": "LIVE: SpaceX Starship Flight 16 launch and booster catch",
-  "topic": "SpaceX Starship Flight 16",
+  "topic": "SpaceX Starship Flight 16 launch",
   "us": 2,
   "visual": 3,
   "visual_what": "rocket launch footage",
@@ -172253,7 +171859,7 @@
    "cedarnews.net",
    "myRepublica"
   ],
-  "pot": 100,
+  "pot": 98,
   "proven": true,
   "sent": null,
   "size": 10,
@@ -174420,6 +174026,46 @@
   "us": 2,
   "visual": 0,
   "visual_what": "none",
+  "war": false
+ },
+ "statue-of-liberty-boat-capsizing": {
+  "angle": "Boat Captain Pleads Guilty in Deadly Statue of Liberty Capsizing",
+  "event": true,
+  "first": "2026-12-22T13:28:39+00:00",
+  "first_seen": "2026-12-22T19:30:56+00:00",
+  "fresh": true,
+  "last_dev": "2026-12-22T13:28:39+00:00",
+  "last_seen": "2026-12-22T19:30:56+00:00",
+  "link": "https://www.wktv.com/news/state/operator-of-boat-that-capsized-near-statue-of-liberty-killing-mother-and-infant-pleads-guilty/article_84f5d1ad-faee-5ff1-a3ab-6eac21ece19f.html",
+  "next": "Sentencing hearing",
+  "next_date": "2027-01-15",
+  "niche": "BOAT",
+  "one_line": "The operator of a boat that capsized near the Statue of Liberty, killing a mother and her infant, has pleaded guilty.",
+  "outlets": [
+   "abc7chicago.com.web.brid.gy",
+   "chicagonewsbot.bertshouse.social.ap.brid.gy",
+   "eyewitnessnews20.bsky.social",
+   "fox26houston.bsky.social",
+   "fox5atlanta.bsky.social",
+   "fox5ny.bsky.social",
+   "fox7austin.bsky.social",
+   "millmessenger.bsky.social",
+   "nonpolinews.bsky.social",
+   "nydailynews.com",
+   "pingen.ai",
+   "sandiegouniontribune.com",
+   "upstract.com.web.brid.gy",
+   "wktv.bsky.social"
+  ],
+  "pot": 60,
+  "proven": false,
+  "sent": null,
+  "size": 6,
+  "title": "Operator of Boat that Capsized Near Statue of Liberty, Killing Mother and Infant, Pleads Guilty",
+  "topic": "Statue of Liberty boat capsizing",
+  "us": 2,
+  "visual": 2,
+  "visual_what": "courtroom footage",
   "war": false
  },
  "steam-free-games-december": {
@@ -178882,7 +178528,7 @@
   "niche": "CRIME",
   "one_line": "Authorities investigate the disappearance of a firefighter from a remote New Mexico mansion amid ongoing crime investigations.",
   "outlets": [],
-  "pot": 43,
+  "pot": 39,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -178940,7 +178586,7 @@
   "niche": "CRIME",
   "one_line": "A teacher was murdered just weeks after getting engaged in a shocking crime.",
   "outlets": [],
-  "pot": 58,
+  "pot": 54,
   "proven": true,
   "sent": null,
   "size": 6,
@@ -179008,7 +178654,7 @@
   "niche": "CRIME",
   "one_line": "A teacher was found murdered in a remote New Mexico mansion weeks after getting engaged.",
   "outlets": [],
-  "pot": 43,
+  "pot": 39,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -179076,7 +178722,7 @@
   "niche": "CRIME",
   "one_line": "A teacher is found murdered just weeks after getting engaged.",
   "outlets": [],
-  "pot": 43,
+  "pot": 39,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -180900,7 +180546,7 @@
    "Mid-Day",
    "theopenpress.in"
   ],
-  "pot": 37,
+  "pot": 33,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -180926,7 +180572,7 @@
    "Mid-Day",
    "theopenpress.in"
   ],
-  "pot": 31,
+  "pot": 27,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -182184,37 +181830,6 @@
   "us": 2,
   "visual": 1,
   "visual_what": "photos of agent",
-  "war": false
- },
- "tommy-tuberville-farewell-washington": {
-  "angle": "Governor-Elect Tommy Tuberville Chokes Up During Emotional Senate Farewell Speech",
-  "event": false,
-  "first": "2026-12-17T18:30:00+00:00",
-  "first_seen": "2026-12-17T19:02:46+00:00",
-  "fresh": true,
-  "last_dev": "2026-12-17T18:30:00+00:00",
-  "last_seen": "2026-12-17T19:02:46+00:00",
-  "link": "https://www.wsfa.com/2026/12/17/governor-elect-tommy-tuberville-says-goodbye-washington-dc-one-month-before-becoming-alabamas-55th-governor/",
-  "next": "Inauguration as Alabama Governor",
-  "next_date": "2027-01-18",
-  "niche": "OTHER",
-  "one_line": "Senator and Alabama Governor-elect Tommy Tuberville delivered an emotional farewell speech in Washington D.C. one month before taking office.",
-  "outlets": [
-   "AL.com",
-   "USA Today",
-   "WSFA"
-  ],
-  "pot": 22,
-  "proven": false,
-  "sent": null,
-  "size": 5,
-  "title": "Governor-elect Tommy Tuberville says ‘goodbye’ to Washington, D.C. one month before becoming Alabama’s 55th governor",
-  "topic": "Tommy Tuberville farewell speech Washington DC",
-  "trend": "tommy tuberville",
-  "trend_traffic": 2000,
-  "us": 2,
-  "visual": 2,
-  "visual_what": "Senate farewell speech video",
   "war": false
  },
  "top-movies-and-tv-episodes-2026": {
@@ -184641,7 +184256,7 @@
   "niche": "OTHER",
   "one_line": "Former allies criticize Donald Trump after Congress successfully overrides his veto of the Epstein bill.",
   "outlets": [],
-  "pot": 38,
+  "pot": 34,
   "proven": true,
   "sent": null,
   "size": 4,
@@ -184674,7 +184289,7 @@
   "niche": "OTHER",
   "one_line": "Ex-allies slam President Trump after Congress overrides his Epstein bill veto.",
   "outlets": [],
-  "pot": 56,
+  "pot": 52,
   "proven": true,
   "sent": null,
   "size": 7,
@@ -184707,7 +184322,7 @@
   "niche": "OTHER",
   "one_line": "Congress overwhelmingly overrides President Trump's veto of the Epstein bill, drawing sharp reactions from former allies.",
   "outlets": [],
-  "pot": 35,
+  "pot": 31,
   "proven": true,
   "sent": null,
   "size": 5,
@@ -184740,7 +184355,7 @@
   "niche": "OTHER",
   "one_line": "Ex-allies slam Donald Trump over his Epstein files veto override.",
   "outlets": [],
-  "pot": 17,
+  "pot": 13,
   "proven": true,
   "sent": null,
   "size": 2,
@@ -184773,7 +184388,7 @@
   "niche": "OTHER",
   "one_line": "Ex-allies slam Trump over Epstein veto, stating the Trump era is done.",
   "outlets": [],
-  "pot": 29,
+  "pot": 25,
   "proven": true,
   "sent": null,
   "size": 4,
@@ -184905,7 +184520,7 @@
   "niche": "OTHER",
   "one_line": "Ex-allies slammed Donald Trump after Congress overrode his veto on the Epstein files bill.",
   "outlets": [],
-  "pot": 32,
+  "pot": 28,
   "proven": true,
   "sent": null,
   "size": 3,
@@ -186548,7 +186163,7 @@
    "Morocco World News",
    "The Sun Nigeria"
   ],
-  "pot": 39,
+  "pot": 35,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -187129,7 +186744,7 @@
    "azərtac",
    "İlke Haber Ajansı"
   ],
-  "pot": 41,
+  "pot": 37,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -187157,7 +186772,7 @@
    "اسلام تايمز",
    "وردنا"
   ],
-  "pot": 37,
+  "pot": 33,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -187249,7 +186864,7 @@
    "İlke Haber Ajansı",
    "اسلام تايمز"
   ],
-  "pot": 53,
+  "pot": 49,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -189402,7 +189017,7 @@
    "WLKY",
    "lousvillefocal.bsky.social"
   ],
-  "pot": 56,
+  "pot": 52,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -191999,7 +191614,7 @@
    "VOCO News",
    "cna.al"
   ],
-  "pot": 100,
+  "pot": 96,
   "proven": true,
   "sent": null,
   "size": 9,
@@ -192732,7 +192347,7 @@
    "VOCO News",
    "cna.al"
   ],
-  "pot": 94,
+  "pot": 90,
   "proven": true,
   "sent": null,
   "size": 9,
@@ -193661,6 +193276,38 @@
    "x": 17
   }
  },
+ "vancouver-military-helicopter-crash": {
+  "angle": "Canadian Military Helicopter Sustains Serious Damage in Vancouver",
+  "event": true,
+  "first": "2026-12-22T16:20:29+00:00",
+  "first_seen": "2026-12-22T19:30:56+00:00",
+  "fresh": true,
+  "last_dev": "2026-12-22T16:20:29+00:00",
+  "last_seen": "2026-12-22T19:30:56+00:00",
+  "link": "https://bit.ly/3WflIGv",
+  "next": "Safety investigation report",
+  "next_date": "2027-02-22",
+  "niche": "FLIGHT",
+  "one_line": "A Canadian military helicopter sustained serious damage during an emergency landing at a Vancouver naval facility.",
+  "outlets": [
+   "castanet.net",
+   "cheknews.ca",
+   "citynews-van-un.yvr.whims.io",
+   "ctvnewsvancouver.bsky.social",
+   "dbliuvas.bsky.social",
+   "toddcoyne.bsky.social"
+  ],
+  "pot": 46,
+  "proven": false,
+  "sent": null,
+  "size": 5,
+  "title": "Canadian military helicopter ‘sustained serious damage’ in Vancouver incident: safety report",
+  "topic": "Vancouver military helicopter incident",
+  "us": 1,
+  "visual": 2,
+  "visual_what": "damaged helicopter",
+  "war": false
+ },
  "vandalur-zoo-bengal-tigress-nethra-dies": {
   "angle": "Vandalur Zoo Loses 14-Year-Old Royal Bengal Tigress Nethra to Lung Complications",
   "event": true,
@@ -194181,7 +193828,7 @@
    "cedarnews.net",
    "worldscopedaily.bsky.social"
   ],
-  "pot": 48,
+  "pot": 44,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -195928,7 +195575,7 @@
    "WFSB",
    "fox61.com"
   ],
-  "pot": 48,
+  "pot": 44,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -196016,7 +195663,7 @@
    "WFSB",
    "fox61.com"
   ],
-  "pot": 48,
+  "pot": 44,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -196192,7 +195839,7 @@
    "Bangalore Mirror",
    "fox61.com"
   ],
-  "pot": 48,
+  "pot": 44,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -196249,7 +195896,7 @@
    "Bangalore Mirror",
    "fox61.com"
   ],
-  "pot": 40,
+  "pot": 36,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -196286,53 +195933,6 @@
   "visual": 1,
   "visual_what": "hospital exterior sign",
   "war": false
- },
- "weasel-chases-man-michigan": {
-  "angle": "Fearless Little Weasel Caught on Camera Chasing Man and Chickens in Michigan",
-  "event": true,
-  "first": "2026-12-16T23:40:29+00:00",
-  "first_seen": "2026-12-17T15:27:09+00:00",
-  "fresh": true,
-  "last_dev": "2026-12-16T23:45:09+00:00",
-  "last_seen": "2026-12-17T19:02:46+00:00",
-  "link": "https://youtu.be/XFTIbA4QtaI",
-  "niche": "ANIMALS",
-  "one_line": "A home security camera captured a fearless little weasel chasing a man and chickens outside a Michigan home.",
-  "outlets": [],
-  "pot": 36,
-  "proven": true,
-  "sent": null,
-  "size": 6,
-  "title": "Fearless little weasel chases man, chickens outside Michigan home",
-  "topic": "Weasel chases man in Michigan",
-  "us": 2,
-  "visual": 3,
-  "visual_what": "Home security footage",
-  "war": false,
-  "yt_best": {
-   "channel": "ABC13 Houston",
-   "comp": false,
-   "hours": 19.3,
-   "title": "Fearless little weasel chases man, chickens outside Michigan home",
-   "vid": "XFTIbA4QtaI",
-   "views": 109292,
-   "vph": 5654,
-   "x": 96
-  },
-  "ytc": {
-   "best": {
-    "channel": "ABC13 Houston",
-    "hours": 17.4,
-    "title": "Fearless little weasel chases man, chickens outside Michigan home",
-    "vid": "XFTIbA4QtaI",
-    "views": 100699,
-    "vph": 5790
-   },
-   "best_vph": 5790,
-   "footage": false,
-   "n": 3
-  },
-  "ytc_at": "2026-12-17T17:06:36+00:00"
  },
  "wedding-boat-drowning-benue": {
   "angle": "Seven wedding guests drown in boat mishap",
@@ -198838,7 +198438,7 @@
    "VOCO News",
    "cna.al"
   ],
-  "pot": 78,
+  "pot": 74,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -199410,7 +199010,7 @@
    "Milwaukee Journal Sentinel",
    "Wisconsin Badgers"
   ],
-  "pot": 14,
+  "pot": 10,
   "proven": false,
   "sent": null,
   "size": 3,
@@ -200094,7 +199694,7 @@
    "6abc Philadelphia",
    "phillyfinest369.com"
   ],
-  "pot": 34,
+  "pot": 30,
   "proven": false,
   "sent": null,
   "size": 5,

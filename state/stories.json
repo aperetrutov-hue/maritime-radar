@@ -1927,40 +1927,6 @@
   "topic": "Arsenal vs Manchester United preview",
   "us": false
  },
- "asheville-pedestrian-collision": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -60,
-  "first_seen": "2026-12-15T19:15:00+00:00",
-  "headlines": [
-   "Asheville driver charged in fatal pedestrian collision"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-15T19:15:00+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUnZWc3d6MEp6V1JnZmgxVl8tek5qV21ta0IzSzEtbHdJc0dHbWdNeU9RNS02Qnd1LV8zcTRpZC1VMVhuc29UbXlrSUMyZk5ldDFIcEppOFNHTUx2Q1BVZkFWdnphUnBVY3ppOWdhYkNiNkMwRGlTM3FuUWltZzdsY3I5NEFqRWRDa2pja3FSRmhEYm85OUVxRlZCUFFHcDZzWkpSV1BUb2dEYlk?oc=5",
-   "published": "2026-12-15T18:38:47+00:00",
-   "title": "Asheville driver charged in fatal pedestrian collision"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUnZWc3d6MEp6V1JnZmgxVl8tek5qV21ta0IzSzEtbHdJc0dHbWdNeU9RNS02Qnd1LV8zcTRpZC1VMVhuc29UbXlrSUMyZk5ldDFIcEppOFNHTUx2Q1BVZkFWdnphUnBVY3ppOWdhYkNiNkMwRGlTM3FuUWltZzdsY3I5NEFqRWRDa2pja3FSRmhEYm85OUVxRlZCUFFHcDZzWkpSV1BUb2dEYlk?oc=5",
-  "names": [],
-  "one_line": "An Asheville driver has been charged following a fatal pedestrian collision.",
-  "recent": [
-   {
-    "published": "2026-12-15T18:38:47+00:00",
-    "source": "Greensboro News and Record",
-    "trade": false
-   }
-  ],
-  "score": 0,
-  "sources": [
-   "Greensboro News and Record"
-  ],
-  "title": "Asheville driver charged in fatal pedestrian collision",
-  "topic": "Asheville fatal pedestrian collision",
-  "us": true
- },
  "ashley-phosphate-crash": {
   "alerted": null,
   "big_sent": false,
@@ -3476,20 +3442,20 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-22T14:28:02+00:00",
-  "brk_score": 20,
+  "brk_at": "2026-12-22T19:30:56+00:00",
+  "brk_score": 40,
   "eff": 10,
   "first_seen": "2026-12-22T01:24:46+00:00",
   "headlines": [
-   "‘Serious injuries’ reported in crash on Route 9 in Berlin",
    "One dead after crash on Route 9 in Berlin",
    "‘Serious injuries’ reported in tanker crash on Route 9 in Berlin",
    "East Hartford Man Killed In Berlin Crash Involving Tractor-Trailer: State Police",
    "1 dead after tanker crash on Route 9 in Berlin",
-   "Crash on Route 9 in Berlin leaves one dead, police seek witnesses"
+   "Crash on Route 9 in Berlin leaves one dead, police seek witnesses",
+   "Box truck driver dies after crashing into tanker truck on Route 9 in Berlin"
   ],
   "hot": null,
-  "last_seen": "2026-12-22T17:43:26+00:00",
+  "last_seen": "2026-12-22T19:30:56+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQME1KT2djRGR6SEh5dTZHTUNzYlFGU0JQWUg0Y3hPMUlSb1RxMkp4Z0daQXVFVW1xME9UMHpuREctNUkzVEducHFoQjRUeFNLc09tQ0FESE50VjM0bFIwdW8wUGJsTUxBZHpsS05aX2JGZ3doa3E5U3ZZaGFYY2hhUjlLaVZaa0ZvQVBUdUE2Qy11azBiOG91cUpDbzhfYmhtM2JIcncxTVJINkhsZm5NNERkd9IByAFBVV95cUxPT1plbFVnd0ZYTzFwa0tDazJ6QmtCMnkxYjJxWS1FTzBtNGVHV19JSGZqakFTdzc4QVhkd1Z0dmVjWlM2c1ZMWlNFUG9aY0w5ZkFJNTBvN0xLclUtUTNzX3ZZZnA2bm1VamlWQTFyZTZPMVZ4dlZ5dFhURDUwMmY0NzV4TlBva3JoZFBVVTZmb2x6Tk9sYTFpOGFNYVB2QTRzdHBMZ01rQWZ6bnpGbFFINXlDOXVQdlRTRVZHS0QxNVo4b0J0dW0yQw?oc=5",
    "published": "2026-12-22T13:59:16+00:00",
@@ -3513,6 +3479,11 @@
     "published": "2026-12-22T13:40:00+00:00",
     "source": "fox61.com",
     "trade": false
+   },
+   {
+    "published": "2026-12-22T13:50:02+00:00",
+    "source": "Hartford Courant",
+    "trade": false
    }
   ],
   "score": 55,
@@ -3520,7 +3491,8 @@
    "WTNH.com",
    "NBC Connecticut",
    "Patch",
-   "fox61.com"
+   "fox61.com",
+   "Hartford Courant"
   ],
   "title": "‘Serious injuries’ reported in tanker crash on Route 9 in Berlin",
   "topic": "Route 9 serious crash",
@@ -10029,34 +10001,6 @@
   "topic": "New cruise ship launches",
   "us": false
  },
- "cruise-ship-stranded-cambodia-fuel": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "eff": -10,
-  "first_seen": "2026-12-15T19:15:00+00:00",
-  "headlines": [
-   "Dream of world tour ends as cruise ship gets stranded in Cambodia for soaring fuel price"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-15T19:15:00+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMC1JUFlzY2puZzlKZFhuUFlSalU3LWNJdC1XRnU3ekxNcTFpOV9KWGxDYkFlUEVUVTA0d0xFYWktTHFOYU4yUHE2Sm9SU3k0T3N5NGpUS0dFRjhJaVJTMXhVS3lvYjRiNWE3NjN5dUVGTVR6bnRXaUZvVU13eDY4WUxmdk4yS1hZZHlkNXozaw?oc=5",
-   "published": "2026-12-14T19:48:00+00:00",
-   "title": "Dream of world tour ends as cruise ship gets stranded in Cambodia for soaring fuel price"
-  },
-  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMC1JUFlzY2puZzlKZFhuUFlSalU3LWNJdC1XRnU3ekxNcTFpOV9KWGxDYkFlUEVUVTA0d0xFYWktTHFOYU4yUHE2Sm9SU3k0T3N5NGpUS0dFRjhJaVJTMXhVS3lvYjRiNWE3NjN5dUVGTVR6bnRXaUZvVU13eDY4WUxmdk4yS1hZZHlkNXozaw?oc=5",
-  "names": [],
-  "one_line": "A cruise ship world tour has been halted as the vessel became stranded in Cambodia due to soaring fuel prices.",
-  "recent": [],
-  "score": 50,
-  "sources": [
-   "New Age BD"
-  ],
-  "title": "Dream of world tour ends as cruise ship gets stranded in Cambodia for soaring fuel price",
-  "topic": "Cruise ship stranded in Cambodia",
-  "us": false
- },
  "cruise-ships-painted-white-reason": {
   "alerted": null,
   "big_sent": false,
@@ -12799,40 +12743,6 @@
   "topic": "Fatal Wayne County crash",
   "us": true
  },
- "fauntleroy-ferry-terminal-closures": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -45,
-  "first_seen": "2026-12-15T19:15:00+00:00",
-  "headlines": [
-   "Fauntleroy ferry terminal closing early for repairs Dec. 15, Dec. 29 and Jan. 5"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-15T19:15:00+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPd2JGV19JQnhpRWtWSU9xTDBNMTdXMFhRMDgzM1N4S1RiRmhud0dIcS1ZYkpOUmd1OXVMYnVvcW1nVjhFN2U0TFlTRng2a2RNb202QUVaNklvZ3Q3WG0zWmlzejZoVjV3TnA1d0tONzAyb0RZd0E2NWZxSDBLZVVjVmNNT2dkWmlPNC1BNVc5YjUtWnFrRUdKYXlfMFNKTWxrcll5NE90OXIwUnZldlFjdXBmSlBxYVFfcEg3bmxvRm9zVG1BVk530gHbAUFVX3lxTFBYSXVIWmtJSk1IQl9vS1dVSWpaNkpERzh2X0l5Q1BVeXNvZGdkb2NobVMzYVdKOGtDV19FX3JoVXpyZlppakp6Z2VCNGNyX3pEWFRLRHdKdWlPMVRPS3Z2eHd1bHkzMjloMFR1YklHTDJwcmFEaXlWT3lzdkJaNnY2RUMyODFXUHd5OW90NzdsVHdRMmJSWDhiTmJJVEZMRFhnMVUtOUlJcG82VTVRUVVuZGhKb3BmNjBhaFNPd1V3X2ItV0hPeVFpTnRjZ0s2VUdtWHo4SGwxejJ1QQ?oc=5",
-   "published": "2026-12-15T17:08:16+00:00",
-   "title": "Fauntleroy ferry terminal closing early for repairs Dec. 15, Dec. 29 and Jan. 5"
-  },
-  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPd2JGV19JQnhpRWtWSU9xTDBNMTdXMFhRMDgzM1N4S1RiRmhud0dIcS1ZYkpOUmd1OXVMYnVvcW1nVjhFN2U0TFlTRng2a2RNb202QUVaNklvZ3Q3WG0zWmlzejZoVjV3TnA1d0tONzAyb0RZd0E2NWZxSDBLZVVjVmNNT2dkWmlPNC1BNVc5YjUtWnFrRUdKYXlfMFNKTWxrcll5NE90OXIwUnZldlFjdXBmSlBxYVFfcEg3bmxvRm9zVG1BVk530gHbAUFVX3lxTFBYSXVIWmtJSk1IQl9vS1dVSWpaNkpERzh2X0l5Q1BVeXNvZGdkb2NobVMzYVdKOGtDV19FX3JoVXpyZlppakp6Z2VCNGNyX3pEWFRLRHdKdWlPMVRPS3Z2eHd1bHkzMjloMFR1YklHTDJwcmFEaXlWT3lzdkJaNnY2RUMyODFXUHd5OW90NzdsVHdRMmJSWDhiTmJJVEZMRFhnMVUtOUlJcG82VTVRUVVuZGhKb3BmNjBhaFNPd1V3X2ItV0hPeVFpTnRjZ0s2VUdtWHo4SGwxejJ1QQ?oc=5",
-  "names": [],
-  "one_line": "The Fauntleroy ferry terminal in Seattle is closing early on select dates for repairs.",
-  "recent": [
-   {
-    "published": "2026-12-15T17:08:16+00:00",
-    "source": "KIRO 7 News Seattle",
-    "trade": false
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "KIRO 7 News Seattle"
-  ],
-  "title": "Fauntleroy ferry terminal closing early for repairs Dec. 15, Dec. 29 and Jan. 5",
-  "topic": "Fauntleroy ferry terminal repairs",
-  "us": true
- },
  "fda-cancer-blood-test": {
   "alerted": null,
   "big_sent": false,
@@ -14269,40 +14179,6 @@
   "topic": "Geomarin V survey vessel build",
   "us": false
  },
- "george-chatzis-fleet-expansion": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -40,
-  "first_seen": "2026-12-15T19:15:00+00:00",
-  "headlines": [
-   "Greek owner George Chatzis breaks 50-ship barrier with newbuild and S&P deals"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-15T19:15:00+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNejJyeXVFM3RMRl9YMy1XQS1hZlJncHVQQ1BPTXRXOThNMGFVUFY4LVFrbUJySmFxTld0MWRHRW5sZ0NwTlVMYnVYdDFUWVlYZFQwNlV5eDVrVVpKdlRnVlVSZEc4QjdFOXh2c2NJcnVVY0pUOVNxM214S01nd0haalZxM3BqNEw3Q3VOVmlQQjVPVVBCNHc1c0ZYeDdXZGtaWVZGVXhLU1gxODR2a0ZCTHVqaGdOSzR2Zm5hRkgzRlFBbnNfakRN?oc=5",
-   "published": "2026-12-15T13:24:46+00:00",
-   "title": "Greek owner George Chatzis breaks 50-ship barrier with newbuild and S&P deals"
-  },
-  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNejJyeXVFM3RMRl9YMy1XQS1hZlJncHVQQ1BPTXRXOThNMGFVUFY4LVFrbUJySmFxTld0MWRHRW5sZ0NwTlVMYnVYdDFUWVlYZFQwNlV5eDVrVVpKdlRnVlVSZEc4QjdFOXh2c2NJcnVVY0pUOVNxM214S01nd0haalZxM3BqNEw3Q3VOVmlQQjVPVVBCNHc1c0ZYeDdXZGtaWVZGVXhLU1gxODR2a0ZCTHVqaGdOSzR2Zm5hRkgzRlFBbnNfakRN?oc=5",
-  "names": [],
-  "one_line": "Greek shipowner George Chatzis has surpassed the 50-ship mark following newbuild and purchase deals.",
-  "recent": [
-   {
-    "published": "2026-12-15T13:24:46+00:00",
-    "source": "TradeWinds News",
-    "trade": false
-   }
-  ],
-  "score": 20,
-  "sources": [
-   "TradeWinds News"
-  ],
-  "title": "Greek owner George Chatzis breaks 50-ship barrier with newbuild and S&P deals",
-  "topic": "Greek shipowner fleet expansion",
-  "us": false
- },
  "georgetown-teen-killed-oak-orchard-crash": {
   "alerted": null,
   "big_sent": false,
@@ -15529,20 +15405,21 @@
   "first_seen": "2026-12-22T17:43:26+00:00",
   "headlines": [
    "Egyptian survivors recount how the Halima sank after calling for assistance at the port of Mariel",
-   "Egyptian survivors recount how the Halima sank after requesting assistance at the port of Mariel"
+   "Egyptian survivors recount how the Halima sank after requesting assistance at the port of Mariel",
+   "Egyptian sailor survived 36 hours swimming off the coast of Cuba after the sinking of the Halima"
   ],
   "hot": null,
-  "last_seen": "2026-12-22T18:12:40+00:00",
+  "last_seen": "2026-12-22T19:30:56+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZ1huc3JYUHpmcEpTbWgtdHZsa2dLeVdkWmcxZUJTTDNFTnVaSmZhdVFuc0dYUWctR1RvU2E2OGIwRExkZ0VKckR0Ym01UGl4MjJhMHhSVGIyTWJxQ1UyaWlOWVllZktfWWl1bGJYSzlVamNBMUtWQ096QUZ1WlV1d2N5MUJWU2ExcVNlQVpWNml6ZVNzOWJpME1YUUNrVEpJMkUyNlpTNFd1SDZDaVdET2ZXc1ZTZ0U1blBoMTdQaFkzZlU?oc=5",
-   "published": "2026-12-22T17:26:17+00:00",
-   "title": "Egyptian survivors recount how the Halima sank after requesting assistance at the port of Mariel"
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaUZOd0JabGJIZ3lEZEdnODQ3RUhzZTBpc3FyZGNqb0xLRXVJU1o1OUJTeE1taU5La3c3a3BKVkR1ajYwSXo1VzRwR05JZDQ4OUxoQUVxOVljTkFYVHdYVnlUMzExcVdHc1dTakJtTWttOWlYc202Q01IWklneWVOeDA1VkJFQmJJQUNUa2t5VkFHUnJBY25SQ3JHQVNWeEE1Y2JmTWVFb0VDaFZaeENfbm5tTUhBSVg0ZzBlRDg1ckRlZw?oc=5",
+   "published": "2026-12-22T19:10:35+00:00",
+   "title": "Egyptian sailor survived 36 hours swimming off the coast of Cuba after the sinking of the Halima"
   },
-  "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZ1huc3JYUHpmcEpTbWgtdHZsa2dLeVdkWmcxZUJTTDNFTnVaSmZhdVFuc0dYUWctR1RvU2E2OGIwRExkZ0VKckR0Ym01UGl4MjJhMHhSVGIyTWJxQ1UyaWlOWVllZktfWWl1bGJYSzlVamNBMUtWQ096QUZ1WlV1d2N5MUJWU2ExcVNlQVpWNml6ZVNzOWJpME1YUUNrVEpJMkUyNlpTNFd1SDZDaVdET2ZXc1ZTZ0U1blBoMTdQaFkzZlU?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaUZOd0JabGJIZ3lEZEdnODQ3RUhzZTBpc3FyZGNqb0xLRXVJU1o1OUJTeE1taU5La3c3a3BKVkR1ajYwSXo1VzRwR05JZDQ4OUxoQUVxOVljTkFYVHdYVnlUMzExcVdHc1dTakJtTWttOWlYc202Q01IWklneWVOeDA1VkJFQmJJQUNUa2t5VkFHUnJBY25SQ3JHQVNWeEE1Y2JmTWVFb0VDaFZaeENfbm5tTUhBSVg0ZzBlRDg1ckRlZw?oc=5",
   "names": [
    "Halima"
   ],
-  "one_line": "Survivors recount the sinking of the vessel Halima near the port of Mariel.",
+  "one_line": "An Egyptian sailor survived 36 hours at sea after the sinking of the vessel Halima off the coast of Cuba.",
   "recent": [
    {
     "published": "2026-12-22T17:26:17+00:00",
@@ -15553,13 +15430,18 @@
     "published": "2026-12-22T17:26:17+00:00",
     "source": "CiberCuba",
     "trade": false
+   },
+   {
+    "published": "2026-12-22T19:10:35+00:00",
+    "source": "CiberCuba",
+    "trade": false
    }
   ],
-  "score": 45,
+  "score": 70,
   "sources": [
    "CiberCuba"
   ],
-  "title": "Egyptian survivors recount how the Halima sank after calling for assistance at the port of Mariel",
+  "title": "Egyptian sailor survived 36 hours swimming off the coast of Cuba after the sinking of the Halima",
   "topic": "Halima ship sinking",
   "us": true
  },
@@ -29306,12 +29188,12 @@
   "yt": [
    {
     "channel": "Vibe with Mike ⚓️",
-    "hours": 163,
+    "hours": 164,
     "id": "M9Kb24iwgYM",
     "published": "2026-12-15T23:29:31+00:00",
     "ratio": 2.3,
     "title": "⚓ Captain Retires: Largest Great Lakes Ship in Duluth Snow",
-    "views": 143620
+    "views": 143899
    }
   ]
  },
@@ -31825,33 +31707,42 @@
  "road-collision-shapadu": {
   "alerted": null,
   "big_sent": false,
-  "breaking": false,
+  "breaking": true,
+  "brk_at": "2026-12-22T19:30:56+00:00",
+  "brk_score": 30,
   "first_seen": "2026-12-22T13:09:34+00:00",
   "headlines": [
-   "Man killed, wife and infant son injured in car-tanker crash on Shapadu Highway"
+   "Man killed, wife and infant son injured in car-tanker crash on Shapadu Highway",
+   "Two injured after 'reckless' tricycle rider crashed with fuel tanker at Osino"
   ],
   "hot": null,
-  "last_seen": "2026-12-22T13:09:34+00:00",
+  "last_seen": "2026-12-22T19:30:56+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWmJnUmpZZ2FkYnd6OHFpb1QyNkNQbTVBNWpDQnNraTIyZ3M2dzFBWVJ1T0FtTEFCTXpXdkpvZHRXd1lpd0lZRkc0VmVRV0NlN3RBekw0UG5xa2pBdi1YaC1FSDEyWHJGX2RhMWxES3Zfd2otZWc0VEF6VFRZRzFRcy0zVGNmZW9TZ2ZKT2RLQndqSjFSSlcyN0UzcmYxbGZXZUJkR0wzWm5QUzRsNzdrT1hVbGwxZTRQQnpJeTJ5Sl9GeXZUQ1E?oc=5",
-   "published": "2026-12-22T12:52:00+00:00",
-   "title": "Man killed, wife and infant son injured in car-tanker crash on Shapadu Highway"
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWG9TbHlFcE9ORi1tVXpMX1VSTkNITFBrRC14aU5IYnAxc25TZzlWc2hFLUZsOUVWZG9wbXN4M1hIRUZlNXVmQ1BLWmNiS1JBaHdjZmZqbnpXcUZCX1RqTEdUMUVpRXUtaGxsSnVUZFd0TURvT2V0SE1QNEFOYnpmbzZnNGNLcTZIN2JPRFVyYkJSYXlMTHJtTVJPNWlwUnYtSXc?oc=5",
+   "published": "2026-12-22T15:03:49+00:00",
+   "title": "Two injured after 'reckless' tricycle rider crashed with fuel tanker at Osino"
   },
-  "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWmJnUmpZZ2FkYnd6OHFpb1QyNkNQbTVBNWpDQnNraTIyZ3M2dzFBWVJ1T0FtTEFCTXpXdkpvZHRXd1lpd0lZRkc0VmVRV0NlN3RBekw0UG5xa2pBdi1YaC1FSDEyWHJGX2RhMWxES3Zfd2otZWc0VEF6VFRZRzFRcy0zVGNmZW9TZ2ZKT2RLQndqSjFSSlcyN0UzcmYxbGZXZUJkR0wzWm5QUzRsNzdrT1hVbGwxZTRQQnpJeTJ5Sl9GeXZUQ1E?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWG9TbHlFcE9ORi1tVXpMX1VSTkNITFBrRC14aU5IYnAxc25TZzlWc2hFLUZsOUVWZG9wbXN4M1hIRUZlNXVmQ1BLWmNiS1JBaHdjZmZqbnpXcUZCX1RqTEdUMUVpRXUtaGxsSnVUZFd0TURvT2V0SE1QNEFOYnpmbzZnNGNLcTZIN2JPRFVyYkJSYXlMTHJtTVJPNWlwUnYtSXc?oc=5",
   "names": [],
-  "one_line": "A man was killed and his family injured in a collision between a car and a tanker truck on the Shapadu Highway.",
+  "one_line": "Two people were injured following a collision between a tricycle and a fuel tanker in Osino.",
   "recent": [
    {
     "published": "2026-12-22T12:52:00+00:00",
     "source": "The Star",
     "trade": false
+   },
+   {
+    "published": "2026-12-22T15:03:49+00:00",
+    "source": "Graphic Online",
+    "trade": false
    }
   ],
-  "score": 10,
+  "score": 30,
   "sources": [
-   "The Star"
+   "The Star",
+   "Graphic Online"
   ],
-  "title": "Man killed, wife and infant son injured in car-tanker crash on Shapadu Highway",
+  "title": "Two injured after 'reckless' tricycle rider crashed with fuel tanker at Osino",
   "topic": "Road tanker collision",
   "us": false
  },
@@ -33111,34 +33002,6 @@
   "topic": "Roman shipwreck jars on Šćedro",
   "us": false
  },
- "schenectady-fatal-head-on-wreck": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -60,
-  "first_seen": "2026-12-15T19:15:00+00:00",
-  "headlines": [
-   "Deadly Head-On Wreck Leads To Murder Charge Against Schenectady Man: Prosecutors"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-15T19:15:00+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPME54MjF5ZEFIUFlvZ0FIY2VDaV9ZZ2lDaUVSZjRuVEFfQjBhb21FNHVqOS1lc0lTZ01VQnFNVURlZ19vanVuSktIOEtiUDZKaWxPR3hTLWxmNlM4TkkyNFdVN0k1aEVQNExxOXFWR1VabEhVNmM1alVIQ3h0SW9xR3VtTk9pdklJR1dGM2w1QU81MGtCTm5rMFFTUzB3N3BEQTNQX2FRUkszYUVkWUJHbHc5ZkZtVzgxTTNDa0xTQ1dsRVJ6TDd3VmE0QnRvUkpwdDh2SA?oc=5",
-   "published": "2026-12-14T21:01:32+00:00",
-   "title": "Deadly Head-On Wreck Leads To Murder Charge Against Schenectady Man: Prosecutors"
-  },
-  "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPME54MjF5ZEFIUFlvZ0FIY2VDaV9ZZ2lDaUVSZjRuVEFfQjBhb21FNHVqOS1lc0lTZ01VQnFNVURlZ19vanVuSktIOEtiUDZKaWxPR3hTLWxmNlM4TkkyNFdVN0k1aEVQNExxOXFWR1VabEhVNmM1alVIQ3h0SW9xR3VtTk9pdklJR1dGM2w1QU81MGtCTm5rMFFTUzB3N3BEQTNQX2FRUkszYUVkWUJHbHc5ZkZtVzgxTTNDa0xTQ1dsRVJ6TDd3VmE0QnRvUkpwdDh2SA?oc=5",
-  "names": [],
-  "one_line": "A deadly head-on vehicle crash in Schenectady has resulted in murder charges against a local man.",
-  "recent": [],
-  "score": 0,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Deadly Head-On Wreck Leads To Murder Charge Against Schenectady Man: Prosecutors",
-  "topic": "Schenectady fatal head-on crash",
-  "us": true
- },
  "school-bus-parked-cars-collision": {
   "alerted": null,
   "big_sent": false,
@@ -33280,12 +33143,12 @@
   "yt": [
    {
     "channel": "Historic Travels",
-    "hours": 97,
+    "hours": 98,
     "id": "eAcQJQ-IhaM",
     "published": "2026-12-18T16:54:45+00:00",
     "ratio": 2.3,
     "title": "THEY GOT INSIDE BRITANNIC WRECK (complete series)",
-    "views": 79613
+    "views": 79779
    }
   ]
  },
@@ -33839,20 +33702,21 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-22T19:01:40+00:00",
+  "brk_at": "2026-12-22T19:30:56+00:00",
   "brk_score": 20,
   "eff": 20,
   "first_seen": "2026-12-21T22:09:07+00:00",
   "headlines": [
    "Heavy Snow Disrupts Flights at Seattle Airport",
-   "Vehicles were stuck in the snow at Seattle-Tacoma International Airport as a snowstorm hit the area. Video shows multiple vehicles stopped on a roadway near the airport and a group of people trying to push a car through the sn..."
+   "Vehicles were stuck in the snow at Seattle-Tacoma International Airport as a snowstorm hit the area. Video shows multiple vehicles stopped on a roadway near the airport and a group of people trying to push a car through the sn...",
+   "Severe storms threaten to snarl holiday travel as Seattle faces lingering power outages"
   ],
   "hot": null,
-  "last_seen": "2026-12-22T19:01:40+00:00",
+  "last_seen": "2026-12-22T19:30:56+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMilgNBVV95cUxOb2VaeTFmTFIwSGRGUWxKYlZIc05GMHhPWDZIUDJQMm1mZnJ2enowWXBjYmF6cGs3TDFfYl9YMy1sRmtrQkhya2RnNURNdHQ0Vi1aNnVFMUFuNVJ3OVEwdzQ0UFVMZmZzWVU4d0NyMmhoWHVscXd1WUhMS1VRSml5eTdIU1VlRnNtTlNuWHBRdm4wQ3p0X1NjTXBiLW55UnpObkVsWWlhUkhlRmhOcEtKZUw3aGJ3QmZjRXhZcXhseVJ2bjVNcm5JWGNuZDhvVm1fdV8wVThVMmVCejNiQ1ItYnZKQ0pvbDZUT0hpV3ZDalVndDVGeTZPUnZHaFM4VzdiSDc0M083dTNNMGhibTRZYUFrSU9reHVEX2NKU3U1aXFlSmIwNTFBQ3ltTGpRbmpvb1RUX0l0a1lTSFhubTFXLWRrNWp5YkdjQnpMVmt6blpZZXE3c3diZnVIX1U5Qmhfc3llZ2dkYVhrbHh1UE5fdmhyQ1g3Q0pRUW5sVzZGMm1BTWxsY3lINk1BY3BTMzNoT1FCR1l3?oc=5",
-   "published": "2026-12-22T12:06:11+00:00",
-   "title": "Vehicles were stuck in the snow at Seattle-Tacoma International Airport as a snowstorm hit the area. Video shows multiple vehicles stopped on a roadway near the airport and a group of people trying to push a car through the sn..."
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB2Qm1BVFp5X1lraE1iZVI3QzRpYjhOTzFQeHdOeWswSTAyeTJldjloOGNyTGhFQTFyZnVrNlprYjh2QWdrZzQtSkVxVi0weFlfcmdpWjdlV2JVbFFaQWQ4ejBfeUxzTEFsSVh6VnpPTHh6S0RYU25YMTN3?oc=5",
+   "published": "2026-12-22T17:41:53+00:00",
+   "title": "Severe storms threaten to snarl holiday travel as Seattle faces lingering power outages"
   },
   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTWlBdjZEZXlyanA5ZXpXbTZrS2I1QUVGdF92TEM5TEc3SkdYa3BhOHVDd0p5WkRRaUp2VTMyWXQ3em96TlVaWXdfdVA5ZGluZ3hNMDF1cm13NkhqX0RWQl9vSDRMbUZYaG5UemRSQ1B5dTc4WFFBaFpLUVY3M0xoUXFtQmR1QVlQOXhGNXpqZHA?oc=5",
   "names": [],
@@ -33862,12 +33726,18 @@
     "published": "2026-12-22T12:06:11+00:00",
     "source": "NewsBreak: Local News & Alerts",
     "trade": false
+   },
+   {
+    "published": "2026-12-22T17:41:53+00:00",
+    "source": "The Mercury",
+    "trade": false
    }
   ],
   "score": 20,
   "sources": [
    "NTD News",
-   "NewsBreak: Local News & Alerts"
+   "NewsBreak: Local News & Alerts",
+   "The Mercury"
   ],
   "title": "Heavy Snow Disrupts Flights at Seattle Airport",
   "topic": "Heavy snow disrupts Seattle airport flights",
@@ -34100,42 +33970,6 @@
   "title": "\"Sensory Santa\" gives safe space for children to share holiday wishes",
   "topic": "Sensory Santa holiday event",
   "us": true
- },
- "shandong-zhihai-delivery": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -35,
-  "first_seen": "2026-12-15T19:15:00+00:00",
-  "headlines": [
-   "Wind-assisted methanol dual-fuel VLOC delivered to China’s Shandong Shipping for Vale trade"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-15T19:15:00+00:00",
-  "latest": {
-   "link": "https://www.bairdmaritime.com/shipping/dry-cargo/bulkers/shandong-zhihai-methanol-ore-carrier",
-   "published": "2026-12-15T18:29:15+00:00",
-   "title": "Wind-assisted methanol dual-fuel VLOC delivered to China’s Shandong Shipping for Vale trade"
-  },
-  "link": "https://www.bairdmaritime.com/shipping/dry-cargo/bulkers/shandong-zhihai-methanol-ore-carrier",
-  "names": [
-   "Shandong Zhihai"
-  ],
-  "one_line": "The wind-assisted methanol dual-fuel VLOC Shandong Zhihai has been delivered early to Shandong Shipping.",
-  "recent": [
-   {
-    "published": "2026-12-15T18:29:15+00:00",
-    "source": "Baird Maritime",
-    "trade": true
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "Baird Maritime"
-  ],
-  "title": "Wind-assisted methanol dual-fuel VLOC delivered to China’s Shandong Shipping for Vale trade",
-  "topic": "Wind-assisted VLOC delivery",
-  "us": false
  },
  "shandong-zhihai-methanol-ore-carrier": {
   "alerted": null,
@@ -35656,34 +35490,6 @@
   ],
   "title": "Long-lost ship found fully intact nearly 150 years later in Lake Superior",
   "topic": "Long-lost ship found Lake Superior",
-  "us": true
- },
- "ss-morro-castle-memorial": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -35,
-  "first_seen": "2026-12-15T19:15:00+00:00",
-  "headlines": [
-   "SS Morro Castle Memorial Dedicated at Neptune City Cemetery 92 Years After the Disaster"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-15T19:15:00+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPdTYzOUFIcDZnaldyLVhvQWZESjR1WDdncnl5VkZIZ3g3T3FCTzhVNDh5U0x0Z1dLbkNHWkRGNERJWVRScG13YnppNFVVNUxzRnlxSGRJa0JPNGZWT3VqVG83Q0RWMGNPT3J2dUZCMjJlUDZSbHJlMnVZU0h6SjFMQUdKVnZrYjlrdm90dFhIMnlNNHNzcFY3c3VJVkZLYlNhX2tRTERNMXdMdXRQdzNYRlRab3dpdktsWWstWEkwSVlwdEcwRnVmVGpGOGtvcjkwMm9vRnprVURkU1NBSmJqcllyTkVha1dtaFg5N2g3Sl9qcjhVVnNyOXd6dGpNQzJweGc?oc=5",
-   "published": "2026-12-14T21:13:14+00:00",
-   "title": "SS Morro Castle Memorial Dedicated at Neptune City Cemetery 92 Years After the Disaster"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPdTYzOUFIcDZnaldyLVhvQWZESjR1WDdncnl5VkZIZ3g3T3FCTzhVNDh5U0x0Z1dLbkNHWkRGNERJWVRScG13YnppNFVVNUxzRnlxSGRJa0JPNGZWT3VqVG83Q0RWMGNPT3J2dUZCMjJlUDZSbHJlMnVZU0h6SjFMQUdKVnZrYjlrdm90dFhIMnlNNHNzcFY3c3VJVkZLYlNhX2tRTERNMXdMdXRQdzNYRlRab3dpdktsWWstWEkwSVlwdEcwRnVmVGpGOGtvcjkwMm9vRnprVURkU1NBSmJqcllyTkVha1dtaFg5N2g3Sl9qcjhVVnNyOXd6dGpNQzJweGc?oc=5",
-  "names": [],
-  "one_line": "A memorial for the SS Morro Castle disaster has been dedicated at a Neptune City cemetery 92 years later.",
-  "recent": [],
-  "score": 25,
-  "sources": [
-   "TAPinto"
-  ],
-  "title": "SS Morro Castle Memorial Dedicated at Neptune City Cemetery 92 Years After the Disaster",
-  "topic": "SS Morro Castle memorial dedication",
   "us": true
  },
  "ss-united-states-reef": {
@@ -39815,12 +39621,12 @@
   "yt": [
    {
     "channel": "Final Berth",
-    "hours": 187,
+    "hours": 188,
     "id": "0FEbpcfV0d4",
     "published": "2026-12-14T22:45:28+00:00",
     "ratio": 2.7,
     "title": "How Did USS Batfish End Up This Far Inland?",
-    "views": 49628
+    "views": 49699
    }
   ]
  },
@@ -40960,34 +40766,6 @@
   ],
   "title": "Fire leaves West 38th Street home damaged Monday morning",
   "topic": "Residential fire",
-  "us": true
- },
- "west-caln-child-abuse-trial": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -60,
-  "first_seen": "2026-12-15T19:15:00+00:00",
-  "headlines": [
-   "Trial underway for West Caln man in multi-generational child abuse case"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-15T19:15:00+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWGR6NW50RFgxZ2NLZkV6R0k3R2tDa2ZOUmVianBvYURkcjl4UGFnVlNQV2JKRlJrUnBCb2x4SV9wM3NuTUdtdHA1MTBUY3pvcWwySGRYSGxLT2Vka2UxRmM1QTc2WmNaWW9aNHlQeFZyREozV2tnRHdMTFNBUmF0dHBkcFdISEJPbEpNVjBrNkk2Nm9vVnZfZ2dTRkt4dGJxaHhic3l6WnJWQ0R1REE?oc=5",
-   "published": "2026-12-14T20:24:59+00:00",
-   "title": "Trial underway for West Caln man in multi-generational child abuse case"
-  },
-  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWGR6NW50RFgxZ2NLZkV6R0k3R2tDa2ZOUmVianBvYURkcjl4UGFnVlNQV2JKRlJrUnBCb2x4SV9wM3NuTUdtdHA1MTBUY3pvcWwySGRYSGxLT2Vka2UxRmM1QTc2WmNaWW9aNHlQeFZyREozV2tnRHdMTFNBUmF0dHBkcFdISEJPbEpNVjBrNkk2Nm9vVnZfZ2dTRkt4dGJxaHhic3l6WnJWQ0R1REE?oc=5",
-  "names": [],
-  "one_line": "A trial is underway in West Caln for a man involved in a multi-generational child abuse case.",
-  "recent": [],
-  "score": 0,
-  "sources": [
-   "The Mercury"
-  ],
-  "title": "Trial underway for West Caln man in multi-generational child abuse case",
-  "topic": "Child abuse trial in West Caln",
   "us": true
  },
  "west-charleston-motorcycle-collision": {
@@ -42428,12 +42206,12 @@
   "yt": [
    {
     "channel": "Embrace Today",
-    "hours": 125,
+    "hours": 126,
     "id": "5QwCRAbR-Oc",
     "published": "2026-12-17T13:00:22+00:00",
     "ratio": 1.9,
     "title": "Cruise Casual Goes to Far! Cruise News",
-    "views": 65882
+    "views": 66012
    }
   ]
  },
@@ -42481,12 +42259,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 52,
+    "hours": 53,
     "id": "47a6wDfNC_M",
     "published": "2026-12-20T14:00:06+00:00",
     "ratio": 1.4,
     "title": "Most Incredible Cruise Ship Videos Ever Captured in 2026, Ep 14",
-    "views": 69796
+    "views": 69852
    }
   ]
  },
@@ -42546,12 +42324,12 @@
   "yt": [
    {
     "channel": "Final Berth",
-    "hours": 236,
+    "hours": 237,
     "id": "2limGUPBX7A",
     "published": "2026-12-12T21:45:21+00:00",
     "ratio": 2.7,
     "title": "Where Are All 12 Hamilton-Class Cutters Now?",
-    "views": 50252
+    "views": 50447
    }
   ]
  },
@@ -42595,12 +42373,12 @@
    },
    {
     "channel": "Unreal Zone",
-    "hours": 148,
+    "hours": 149,
     "id": "en050LEYOZw",
     "published": "2026-12-16T14:00:03+00:00",
     "ratio": 1.7,
     "title": "Idiots in Boats Caught on Camera | Ep. 33 (Best of 2026)",
-    "views": 81048
+    "views": 81473
    },
    {
     "channel": "Unreal Zone",
@@ -42644,21 +42422,21 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 220,
+    "hours": 221,
     "id": "X9JkkYPwxrc",
     "published": "2026-12-13T13:59:33+00:00",
     "ratio": 4.1,
     "title": "Idiots in Boats Caught on Camera | Ep. 31 (Best of 2026)",
-    "views": 200767
+    "views": 200944
    },
    {
     "channel": "Unreal Zone",
-    "hours": 100,
+    "hours": 101,
     "id": "iccmuTyekGc",
     "published": "2026-12-18T14:00:14+00:00",
     "ratio": 2.2,
     "title": "Idiots in Boats Caught on Camera | Ep. 34 (Best of 2026)",
-    "views": 106288
+    "views": 106602
    },
    {
     "channel": "Unreal Zone",
@@ -42696,12 +42474,12 @@
   "yt": [
    {
     "channel": "Shaft Alley",
-    "hours": 68,
+    "hours": 69,
     "id": "reGApIzZ6fg",
     "published": "2026-12-19T22:00:10+00:00",
-    "ratio": 2.9,
+    "ratio": 3.0,
     "title": "John Wayne's Yacht Was a World War II Minesweeper — Is She Still Sailing?",
-    "views": 121713
+    "views": 122791
    }
   ]
  },
@@ -42727,7 +42505,7 @@
   "yt": [
    {
     "channel": "Maritime Ledger",
-    "hours": 134,
+    "hours": 135,
     "id": "Xpl3qJgNr1s",
     "published": "2026-12-17T04:00:34+00:00",
     "ratio": 11.7,
@@ -42758,12 +42536,12 @@
   "yt": [
    {
     "channel": "Cruise News Today",
-    "hours": 126,
+    "hours": 127,
     "id": "62UmQnIcGLE",
     "published": "2026-12-17T12:29:20+00:00",
     "ratio": 1.7,
     "title": "Royal Caribbean Cracks Down on Cruise Passengers",
-    "views": 76173
+    "views": 76202
    }
   ]
  },
