@@ -1,5 +1,5 @@
 {
- "ai_calls": 165,
+ "ai_calls": 128,
  "alerts": [],
  "blocked": [
   {
@@ -61,6 +61,11 @@
    "conf": 100,
    "reason": "Vessel was hit by a drone strike in an armed conflict zone.",
    "title": "Drone-hit LNG carrier ‘unsold’ after Chinese auction"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Iran's war on shipping has spread beyond Hormuz to Djibouti"
   }
  ],
  "items": [
