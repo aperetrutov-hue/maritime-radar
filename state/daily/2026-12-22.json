@@ -1,5 +1,5 @@
 {
- "ai_calls": 367,
+ "ai_calls": 372,
  "alerts": [],
  "blocked": [
   {
@@ -321,6 +321,11 @@
    "conf": 100,
    "reason": "Military strike on bridge in conflict zone",
    "title": "Ukraine strikes bridge linking Crimea to Russian-occupied part of Kherson Oblast, General Staff confirms"
+  },
+  {
+   "conf": 100,
+   "reason": "Drone shot down by military aircraft over Black Sea following attacks on merchant vessels in a conflict zone.",
+   "title": "Romanian F-16s shoot down drone over Black Sea after attacks on three vessels — Romania Insider"
   }
  ],
  "items": [
@@ -1470,6 +1475,55 @@
    "score": 80,
    "story": "new-york-harbor-boat-capsizing",
    "title": "New York Harbor Capsized Boat",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "titanique-live-capture-movie",
+   "title": "\"Titanique\" Live Capture Movie in Works",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "saudi-port-seafarer-death",
+   "title": "Pinoy seafarer killed in Saudi port strike",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "american-heritage-new-orleans",
+   "title": "american heritage salvage.0007.jpg",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "american-heritage-new-orleans",
+   "title": "american heritage salvage.0005.jpg",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "yacht-deliveries-2027",
+   "title": "Sanlorenzo's 74Steel superyacht Virtuosity delivered and joins charter fleet",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 65,
+   "story": "statue-of-liberty-boat-capsizing",
+   "title": "Boat operator expected to plead guilty in deadly New York Harbor capsizing that killed mother, baby",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 70,
+   "story": "statue-of-liberty-boat-capsizing",
+   "title": "Boat operator pleads guilty in deadly New York Harbor capsizing",
    "us": true
   }
  ],
