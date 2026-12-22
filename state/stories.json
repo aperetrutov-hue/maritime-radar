@@ -1547,6 +1547,39 @@
   "topic": "Anduril Fury drone test",
   "us": true
  },
+ "antarctica-shipwreck-search": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-22T18:12:40+00:00",
+  "headlines": [
+   "Researchers Plan to Locate Wreck of Swedish Explorer's Ship in Antarctica"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-22T18:12:40+00:00",
+  "latest": {
+   "link": "https://maritime-executive.com/article/researchers-plan-to-locate-wreck-of-swedish-explorer-s-ship-in-antarctica",
+   "published": "2026-12-22T18:10:00+00:00",
+   "title": "Researchers Plan to Locate Wreck of Swedish Explorer's Ship in Antarctica"
+  },
+  "link": "https://maritime-executive.com/article/researchers-plan-to-locate-wreck-of-swedish-explorer-s-ship-in-antarctica",
+  "names": [],
+  "one_line": "Swedish researchers are planning an expedition to locate a historic shipwreck in Antarctica.",
+  "recent": [
+   {
+    "published": "2026-12-22T18:10:00+00:00",
+    "source": "The Maritime Executive",
+    "trade": true
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "The Maritime Executive"
+  ],
+  "title": "Researchers Plan to Locate Wreck of Swedish Explorer's Ship in Antarctica",
+  "topic": "Antarctic shipwreck search",
+  "us": false
+ },
  "anthony-delisanti-korn-ferry-tour": {
   "alerted": null,
   "big_sent": false,
@@ -4825,6 +4858,41 @@
   "topic": "Burtonport ferry Christmas surprise",
   "us": false
  },
+ "busan-fishing-boat-sinking": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-22T18:12:40+00:00",
+  "brk_score": 65,
+  "first_seen": "2026-12-22T18:12:40+00:00",
+  "headlines": [
+   "South Korean fishing vessel sinks after collision off Busan coast"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-22T18:12:40+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQN2ttYlZmVFlfX25QVk5uQXJDTzR4LXJIUDFfOFJobndZXzJZT2lOcUt6QmRsRl9OQ1hUOXgyYVhvZDg1WGRZY21iVzdpZzJ0UU1SY1FXblQyS3poUWJYQXl2SzhCYjFxa1pBejBZYnNDNGlYRGZBbkNUNC01aWI0WEx3Z3E1cGxaM1FCTUJ2LWIyTFVNVTJURmk3dzBLc3RKRDlOSA?oc=5",
+   "published": "2026-12-22T17:36:32+00:00",
+   "title": "South Korean fishing vessel sinks after collision off Busan coast"
+  },
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQN2ttYlZmVFlfX25QVk5uQXJDTzR4LXJIUDFfOFJobndZXzJZT2lOcUt6QmRsRl9OQ1hUOXgyYVhvZDg1WGRZY21iVzdpZzJ0UU1SY1FXblQyS3poUWJYQXl2SzhCYjFxa1pBejBZYnNDNGlYRGZBbkNUNC01aWI0WEx3Z3E1cGxaM1FCTUJ2LWIyTFVNVTJURmk3dzBLc3RKRDlOSA?oc=5",
+  "names": [],
+  "one_line": "A South Korean fishing vessel has sunk following a collision off the coast of Busan.",
+  "recent": [
+   {
+    "published": "2026-12-22T17:36:32+00:00",
+    "source": "De Último Minuto",
+    "trade": false
+   }
+  ],
+  "score": 65,
+  "sources": [
+   "De Último Minuto"
+  ],
+  "title": "South Korean fishing vessel sinks after collision off Busan coast",
+  "topic": "Fishing boat sinks Busan",
+  "us": false
+ },
  "butuan-balangay-river-cruise": {
   "alerted": null,
   "big_sent": false,
@@ -5077,14 +5145,15 @@
   "eff": 65,
   "first_seen": "2026-12-21T21:29:59+00:00",
   "headlines": [
-   "Adored California elementary school teacher dies on cruise ship after warning from family"
+   "Adored California elementary school teacher dies on cruise ship after warning from family",
+   "California Teacher Dies at Sea After Family Urged Him Not to Cruise"
   ],
   "hot": null,
-  "last_seen": "2026-12-21T21:29:59+00:00",
+  "last_seen": "2026-12-22T18:12:40+00:00",
   "latest": {
-   "link": "https://nypost.com/2026/12/21/us-news/young-los-angeles-teacher-dies-while-on-cruise-ship/",
-   "published": "2026-12-21T21:14:07+00:00",
-   "title": "Adored California elementary school teacher dies on cruise ship after warning from family"
+   "link": "https://www.cruisehive.com/california-teacher-dies-at-sea-after-family-urged-him-not-to-cruise/228715",
+   "published": "2026-12-22T18:10:11+00:00",
+   "title": "California Teacher Dies at Sea After Family Urged Him Not to Cruise"
   },
   "link": "https://nypost.com/2026/12/21/us-news/young-los-angeles-teacher-dies-while-on-cruise-ship/",
   "names": [
@@ -5093,14 +5162,15 @@
   "one_line": "A California elementary school teacher passes away while out at sea on a cruise with friends.",
   "recent": [
    {
-    "published": "2026-12-21T21:14:07+00:00",
-    "source": "NY Post tag cruises",
+    "published": "2026-12-22T18:10:11+00:00",
+    "source": "Cruise Hive",
     "trade": true
    }
   ],
   "score": 65,
   "sources": [
-   "NY Post tag cruises"
+   "NY Post tag cruises",
+   "Cruise Hive"
   ],
   "title": "Adored California elementary school teacher dies on cruise ship after warning from family",
   "topic": "Cruise passenger death investigation",
@@ -15500,14 +15570,15 @@
   "breaking": false,
   "first_seen": "2026-12-22T17:43:26+00:00",
   "headlines": [
-   "Egyptian survivors recount how the Halima sank after calling for assistance at the port of Mariel"
+   "Egyptian survivors recount how the Halima sank after calling for assistance at the port of Mariel",
+   "Egyptian survivors recount how the Halima sank after requesting assistance at the port of Mariel"
   ],
   "hot": null,
-  "last_seen": "2026-12-22T17:43:26+00:00",
+  "last_seen": "2026-12-22T18:12:40+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZ1huc3JYUHpmcEpTbWgtdHZsa2dLeVdkWmcxZUJTTDNFTnVaSmZhdVFuc0dYUWctR1RvU2E2OGIwRExkZ0VKckR0Ym01UGl4MjJhMHhSVGIyTWJxQ1UyaWlOWVllZktfWWl1bGJYSzlVamNBMUtWQ096QUZ1WlV1d2N5MUJWU2ExcVNlQVpWNml6ZVNzOWJpME1YUUNrVEpJMkUyNlpTNFd1SDZDaVdET2ZXc1ZTZ0U1blBoMTdQaFkzZlU?oc=5",
    "published": "2026-12-22T17:26:17+00:00",
-   "title": "Egyptian survivors recount how the Halima sank after calling for assistance at the port of Mariel"
+   "title": "Egyptian survivors recount how the Halima sank after requesting assistance at the port of Mariel"
   },
   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZ1huc3JYUHpmcEpTbWgtdHZsa2dLeVdkWmcxZUJTTDNFTnVaSmZhdVFuc0dYUWctR1RvU2E2OGIwRExkZ0VKckR0Ym01UGl4MjJhMHhSVGIyTWJxQ1UyaWlOWVllZktfWWl1bGJYSzlVamNBMUtWQ096QUZ1WlV1d2N5MUJWU2ExcVNlQVpWNml6ZVNzOWJpME1YUUNrVEpJMkUyNlpTNFd1SDZDaVdET2ZXc1ZTZ0U1blBoMTdQaFkzZlU?oc=5",
   "names": [
@@ -15515,6 +15586,11 @@
   ],
   "one_line": "Survivors recount the sinking of the vessel Halima near the port of Mariel.",
   "recent": [
+   {
+    "published": "2026-12-22T17:26:17+00:00",
+    "source": "CiberCuba",
+    "trade": false
+   },
    {
     "published": "2026-12-22T17:26:17+00:00",
     "source": "CiberCuba",
@@ -15527,7 +15603,7 @@
   ],
   "title": "Egyptian survivors recount how the Halima sank after calling for assistance at the port of Mariel",
   "topic": "Halima ship sinking",
-  "us": false
+  "us": true
  },
  "hantavirus-outbreak-cdc-level-3": {
   "alerted": null,

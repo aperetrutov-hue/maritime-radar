@@ -1,5 +1,5 @@
 {
- "ai_calls": 389,
+ "ai_calls": 390,
  "alerts": [],
  "blocked": [
   {
@@ -1791,6 +1791,34 @@
    "story": "msc-baltic-iii-salvage",
    "title": "Salvage of MSC Baltic III Suspended Due to Winter Conditions",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "busan-fishing-boat-sinking",
+   "title": "South Korean fishing vessel sinks after collision off Busan coast",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "halima-sinking",
+   "title": "Egyptian survivors recount how the Halima sank after requesting assistance at the port of Mariel",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "antarctica-shipwreck-search",
+   "title": "Researchers Plan to Locate Wreck of Swedish Explorer's Ship in Antarctica",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "california-teacher-dies-on-cruise",
+   "title": "California Teacher Dies at Sea After Family Urged Him Not to Cruise",
+   "us": true
   }
  ],
  "morning_sent": true,
