@@ -698,11 +698,11 @@
   ],
   "first": "2026-12-19T00:50:17+00:00",
   "last_check": "2026-12-21T18:24:15+00:00",
-  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQzJ0eHU3R1FBb0dBcGcxcWlnVFRreFpsbXF1b0p1R1hhOTJ4SnJoX2RNV3FMN3NUR2VzR250M05vMXliOUlldmFuMmI5M1hRSGRmOWNQYy0ydDJrZmItX3IwSGdqVlhwdXQzaW1kME5ELW9GMXphNW9oSkM2akVoZ29Fb2ttb2FGX3BoWWtTbmFHOE13UTRBcHNwV0ZsMGJoeHZkdUI3aEZZcl9YWFN3?oc=5",
-  "next": "Final investigation report",
-  "next_date": "2027-03-22",
+  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ZNWFJVTNlYmdFX25pU1h1T2RwUWpEV3dqYzc1RVItVE0xLWZOU2hmZXRyNS1ZRk5Ga09mX0NMLU1TSzFOb040VEVGUmFQa0lHRzlIaXhNczNLc084ZzJkZmwyRmF5Yms?oc=5",
+  "next": "final death toll confirmation",
+  "next_date": "2026-12-25",
   "niche": "ENG",
-  "one_line": "The deadly coal mine explosion in Asansol, India, has prompted a nationwide safety review.",
+  "one_line": "Families clashed with police as rescue efforts continue at the Chinakuri coal mine where 50 are feared dead.",
   "topic": "Asansol coal mine disaster",
   "waves": [
    {
@@ -6308,10 +6308,10 @@
  "india-coal-mine-explosion": {
   "added": "2026-12-14T10:00:56+00:00",
   "first": "2026-12-13T21:07:18+00:00",
-  "last_check": "2026-12-19T20:51:44+00:00",
+  "last_check": "2026-12-22T23:05:26+00:00",
   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdGVtejFGb3dNeHJEQmNZWVNtTWFUd0R0LVdDQ3BheWhadzVTTTJWQ3VhcDNTNldjNGRpYmhKdFZELXdXMnd6Y3ZKbEFBY2tMSllyMS1CeGNoWl9PSEZLY2ZwTTk5SlRkRjlEMEdmcWE1dlNGSzlDckR4andZTC11Um9VQkJIdElXN01BS0NfMUV2Y2c4OV9RenIzeFEzWVBJTE9zQnZPTXFSbUN4M19ZOGJSS0xVR3NGaFBvTjN3?oc=5",
-  "next": "Rescue and recovery updates",
-  "next_date": "2026-12-18",
+  "next": "Conclusion of rescue efforts",
+  "next_date": "",
   "niche": "ENG",
   "one_line": "The death toll in the Indian coal mine explosion rose to 33 as rescue efforts continued for trapped workers.",
   "topic": "India coal mine blast death toll rises",
@@ -6409,16 +6409,25 @@
     "outlets": 8,
     "size": 8,
     "what": "The death toll in the Indian coal mine explosion rose to 50 as rescue operations faced setbacks from toxic gas and broken equipment."
+   },
+   {
+    "at": "2026-12-22T23:05:26+00:00",
+    "headline": "Families' patience wears thin as India coal mine rescue enters 10th day",
+    "kind": "toll",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcHFXZHVjWlgzV3lDMHZ6WXB3VDhtTlNGZG83dWwyd3ptQTZ4ZnZ2cnFCVXpJcVktaDRyTDhRUWVCLWlKNnIxS0Z2aHBEc3p4TmpKUkVEYS1BcHJ1UlhEZTdtVGl5ZVhsLVhaZXhCcnZrTnNZZGtGUms2RFdrQWUxN0dfcE8tTUYyUTVYRE5NRFhBMlJwczBZdWRLOHZZY1pPaEk3RWZOTXFvdkXSAbMBQVVfeXFMTW9CdmRJWGJNUVhULWtWUVF6b19nMG1OeVZHZWRVTmp1YS1SMnhwcFhLU0RSWldGTnBxMTZMQmxRWENfblJ6aDR3b3RQbFFFSlBwZTY2ZFRiZGZaVU52bVpQNXNOZnk0N0RHNXdxRDd4bFlUMzN0dGtZLU10Q25LME0tOVFQbjhlZlpnd0NCVUItMTJpQW0yWXBZNmk0cThMNko1bEFSQkhtOW03MHlvdl9mZHc?oc=5",
+    "outlets": 2,
+    "size": 5,
+    "what": "The death toll from the coal mine explosion has increased to 50 as rescue operations continue."
    }
   ]
  },
  "indiana-mall-shooting": {
   "added": "2026-12-14T22:36:15+00:00",
   "first": "2026-12-13T23:00:57+00:00",
-  "last_check": "2026-12-19T20:51:44+00:00",
+  "last_check": "2026-12-22T23:05:26+00:00",
   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZ2wwMFY4Ni11NU5Pc01WUFBqOXpMcndRQU9MeUFud2hSdjN2ZXk3VUFoWV9LM00wY2ZSWWdWS0p3OU0wak90UlAxVVllQ0NxeGV2SGgxMmkyUFpnZ2RjSXBOeTZXTTNXLVo4Qnd2LTBfT2ZoUU0td0JCR3RoNFBseDVmRFFwaXJVR2RPenFhUTlJR1FZbklZWFdNM21LYWdKMWpiYmxQUl9qOElMSHdsYTVSYTdieXhXWGVzVUNiM2c?oc=5",
-  "next": "Independent prosecutorial review of the officer's actions",
-  "next_date": "2027-01-05",
+  "next": "Internal investigation findings",
+  "next_date": "",
   "niche": "VIRAL",
   "one_line": "Law enforcement agencies released bodycam and surveillance footage from recent officer-involved shooting incidents.",
   "topic": "Police bodycam video release of shooting",
@@ -6485,6 +6494,15 @@
     "outlets": 4,
     "size": 6,
     "what": "Illinois State Police released bodycam video capturing the fatal police shooting of a 21-year-old man in Lansing."
+   },
+   {
+    "at": "2026-12-22T23:05:26+00:00",
+    "headline": "N.J. prosecutors release bodycam footage of an officer fatally shooting a man in Millville",
+    "kind": "video",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSmZQamcxWDluSFlwdDhocXBvbE16VDlnYVdwZVBBeU93blVZZVpxQ0ZoaHZaUWV4LXh4aENOSXpjV0FLS2I2LW0wUnR4dEQyZGVaYURMQlctak1xQWRNYm9GdUVaT1lCN1BfeGFGMktRQ3VpUWJoTFVLT2pHVnBKb3hJT3hLMm9kb3czN0FfYw?oc=5",
+    "outlets": 8,
+    "size": 7,
+    "what": "Police departments in multiple jurisdictions have released bodycam and surveillance footage related to recent officer-involved shootings."
    }
   ]
  },
@@ -6503,7 +6521,7 @@
  "indonesia-military-helicopter-crash": {
   "added": "2026-12-14T10:00:56+00:00",
   "first": "2026-12-13T12:43:39+00:00",
-  "last_check": "2026-12-19T21:50:01+00:00",
+  "last_check": "2026-12-22T23:05:26+00:00",
   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZVR1S20zS1ZiZTRFOWpOcUZJUlQ4a1Q3REY0cUhfT3hOZWs2VEExOHBPazNaYzlrR0U4d1M5WFNKZEVVM0FVSWlrU0haYkZhV0Vkd0JaM2tCZHpMd2lzUGJqZFQwcDNsWTFKamsyblI2Y3JFVHJOZ3duT1J3NDJqaTNlWVBDYkhTaW9kc0JzZW01c3VvT0xFNnVBOW5fakd3Tm9qNWk5N1hxZEFZa3F2QVhXVjBmcDJwOW84aQ?oc=5",
   "next": "Investigation findings",
   "next_date": "2027-01-17",
@@ -8508,7 +8526,7 @@
    "midtown-manhattan-building-evacuation-beams"
   ],
   "first": "2026-12-19T11:50:58+00:00",
-  "last_check": "2026-12-20T22:57:50+00:00",
+  "last_check": "2026-12-22T23:05:26+00:00",
   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZ09oZGhJSm9sOWJfSXFJTTBWUWNyeEdhZzktWHpoeHRnX1hGLV82b2NnWkRYRlBrSDhBSHl3MmRJWTdQUmtsb2ZEc0J2RHktM0x1eXp6Vlc3a0t2VXJoWkUxbk5Iay1MNEU4R3otYm1yWmcweEJocVJGajVOaE56VnZnbnpwR3lDNVZkM0wzcVZsdkJoQkJVd3lmeWtNZTVWeTRGbDR30gGrAUFVX3lxTE1XWmltTWg2WlNCNlBTLVlFWFAxZWFNOFJXM1VTd2N6UlJlVU95czJFd29LQVllUV9XbnViN3ZfT2RBYnlQZlBsdktsbmVYSFFmek5pWC0zWFlKbUNqcGRFN29qVGNJVVNjTk9NMWFCd0VXdHBGc1JjT1Ewb1pNdnVmTi11T0kxSjYyLXQ3amJRSDZ4ajF5c0hCcTRwVE5PTlhGbjhfbXJpX2J5bw?oc=5",
   "next": "DOB safety inspection report",
   "next_date": "2026-12-22",
@@ -9703,7 +9721,7 @@
  "mystery-chinese-single-engine-fighter-jet": {
   "added": "2026-12-20T22:28:36+00:00",
   "first": "2026-12-20T09:09:00+00:00",
-  "last_check": "2026-12-20T22:57:50+00:00",
+  "last_check": "2026-12-22T23:05:26+00:00",
   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVXB5ZWkySV9IbGlacW5oTmx1alJaeDJBSlY0OGR3SHRYSG5QQ2NIa3dsS3VGYjZJaktYcWRreF9sV01wek5uQ1QxWFplTG9fd3Z6azdrSlJ3bGt1U2Nnb3lHNEcwdm05VDAzMzFyQkVGSUFVQVRCU0xNMW4wZkp5YmFXSVFqVkZhSkRTUmg5VDVqX0VFY0tYSmZrbHU4NDg?oc=5",
   "next": "military analyst identification",
   "next_date": "2026-12-28",
@@ -10002,7 +10020,7 @@
  "nigeria-nationwide-blackout-grid-collapse": {
   "added": "2026-12-18T01:52:36+00:00",
   "first": "2026-12-17T00:34:49+00:00",
-  "last_check": "2026-12-20T22:57:50+00:00",
+  "last_check": "2026-12-22T23:05:26+00:00",
   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcmVORXFzUVZjelNGTnc3VlB1S0JCSnNGa3lmaGRtZTNWYWJyWWNYbnpLb0JuRlhJbE9kYWxqUlFjdU4yQWpfbWxaR2hOaFIxUl9mcHJyME1oYkhlMUN0WDhkRnFoVlF4R1BKbzg2SkhiWk1Zd0lvcTlyUmE5MmRPdTBoSWJSRkNhcUZza1p3S0poNk5ZLXQxU1ZLZnQ3Wm0tTVk1OVl4Vno?oc=5",
   "next": "power restoration updates",
   "next_date": "2026-12-21",
@@ -10192,14 +10210,24 @@
  "ny-harbor-boat-capsizing-guilty-plea": {
   "added": "2026-12-22T22:36:19+00:00",
   "first": "2026-12-22T10:00:35+00:00",
-  "last_check": null,
+  "last_check": "2026-12-22T23:05:26+00:00",
   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOaG9zdVI3aTg5NEVTWnhIZmFvQ01IeFRKckVhSEJDeFlFTktOLW9UYXFZNURfZWhfbUR4STU5Y3N3Y0I3US1oaERtdGRsaFFPZTFIUWdfQTdvUVA2TEVzcDlfTzR2UGNNejlCSGVHM1o2NmlPVDNUU2Q3UnVUTDRNTm5DeGNQLTJwVXRlZ1VuVFJ2cTZYanBPWi1lWkVyS2NlUVE?oc=5",
-  "next": "sentencing",
-  "next_date": "2027-03-01",
+  "next": "Sentencing hearing",
+  "next_date": "",
   "niche": "BOAT",
   "one_line": "The operator of a boat that capsized near the Statue of Liberty, killing a mother and infant, has pleaded guilty.",
   "topic": "NY Harbor boat capsizing guilty plea",
-  "waves": []
+  "waves": [
+   {
+    "at": "2026-12-22T23:05:26+00:00",
+    "headline": "Boat Captain Pleads Guilty to Misconduct After Deadly Capsizing",
+    "kind": "verdict",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOT3E2akRiNWNBYjVQZnlxcTVfWm5JUDRXNWdhV2c5a1hZamdmbzBIRjJzaG11ZUllR2s4NW9ydklNcDB6UFhLdHBZZ0VicTZ0bEFKc0JMc3pGcG8yN1pPcE8xYkhpdWpQVEJMZ2RESUZhUFVWSzc0c2pYSXJyX2h0TzZNQXRoeUVYLTRfYw?oc=5",
+    "outlets": 8,
+    "size": 6,
+    "what": "Boat operator Manuel Hernandez has pleaded guilty to federal charges following the capsizing that killed a mother and her infant."
+   }
+  ]
  },
  "nyc-construction-site-building-collapse": {
   "added": "2026-12-20T05:08:48+00:00",
@@ -12119,7 +12147,7 @@
  "rocket-lab-space-force-contract-launch": {
   "added": "2026-12-19T17:21:26+00:00",
   "first": "2026-12-18T17:15:00+00:00",
-  "last_check": "2026-12-20T22:57:50+00:00",
+  "last_check": "2026-12-22T23:05:26+00:00",
   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOeXpBX3NkMDFUQjkycGJFT1RsLTJvODFPM2pHT1ZxY2xOZkdkV3QtQVNidW5RZXNJQ3o5RGZxVzdMVGNWc05mby16a2pabFVjTjVUYlFqQzgyb2NBVXVPYU5ubDl4SE1MZTFGUUhvM3Y4T0RiVldIMHFHenVsV0JSQ3IwZXJpMkJJTERoOTUwUzBVNVpGVTloZV8zSElPQkRJYUhsU0tFR01WclR6cnB6UjhVY3JxY0E?oc=5",
   "next": "Next Rocket Lab launch mission",
   "next_date": "2027-01-15",
@@ -12824,6 +12852,7 @@
    "seattle-snow-storm-shutdown",
    "seattle-snowstorm-december-2026",
    "seattle-snowstorm-power-outage",
+   "seattle-snowstorm-shutdown",
    "seattle-winter-storm-airport-chaos",
    "seattle-winter-storm-airport-ground-stop",
    "seattle-winter-storm-december-2026",
@@ -13470,6 +13499,16 @@
   "niche": "FLIGHT",
   "one_line": "A small plane made an emergency landing on the field of an elementary school in Ventura, Southern California.",
   "topic": "Small plane emergency landing Ventura school",
+  "waves": []
+ },
+ "snohomish-county-power-outage": {
+  "added": "2026-12-22T23:05:26+00:00",
+  "first": "2026-12-22T02:36:12+00:00",
+  "last_check": "2026-12-22T23:05:26+00:00",
+  "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE44dTFrdGEzNVk0bnk5N2JvNDVoTnpvck9mVFJvQl9yWGkzYVlPbjlQdUVmc2ZtYWpoNUI4U1JzRVVVaDFWQkdpLWZaVzhpVkUxMU1EZkhpVG05ek5wOG5wYTFicnM5UlNFUkFhd1otMWpIbmNRa2owcmU1SQ?oc=5",
+  "niche": "ENG",
+  "one_line": "",
+  "topic": "snohomish-county-power-outage",
   "waves": []
  },
  "snohomish-county-snow-power-outages": {
@@ -14746,7 +14785,7 @@
   "added": "2026-12-22T00:36:00+00:00",
   "first": "2026-12-21T13:06:00+00:00",
   "last_check": "2026-12-22T01:05:17+00:00",
-  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPb1p5TFJMdnk5SFhBdVVzdGxTWnNxaE41RS1vWEc1SW01SmYzSWFOV2xqUktFMzF3UzhMTW9taFdibTBMeUQ5RGkyWXgzcDBjUHFVaGJTR1dwbzVGZVI4MllmQjl4dDRFSGthaWNINVVsbzd5a1ZGV1RtMWtjZEpUMTI1Qm1CTUxlSnczOWhSblVlWFE4dGlUMFhySG1mSGpoUXp1ekRQN0RzcDdDenc?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBETzRMLUVSdXJfempMV0JOZVlQYTlZcVlHdGVmS1FGc1FyeVAtUlI2cGFVa1JPYlFWM1ozSVBhZF9mcWp2Z3pLb3pMNWVzNlRMUG4wVDZ6M2pEbms?oc=5",
   "next": "Storm system movement updates",
   "next_date": "2026-12-23",
   "niche": "WEATHER",
@@ -15246,7 +15285,7 @@
  "west-coast-king-tides": {
   "added": "2026-12-22T22:36:19+00:00",
   "first": "2026-12-22T00:37:00+00:00",
-  "last_check": null,
+  "last_check": "2026-12-22T23:05:26+00:00",
   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONEVGa3hRbndSR25HS3BHS0RaX3FCYzFFcV9BWnhnaG1UUFl4T0xqRV9RUkxaMXgtcUpveXhoWWNRWVdaX2pMdXd4U1hONDQxdUkyWkpobUZFTEZTMGF5ejFOcVVMTzdxV1VCdXRkVVBlQ3dJQlZjdzV5NjRRTU1mdGlDU1ZONlRuM2Q3aGdyTkNQLVQ1WWRxQ2x2ZmxXbElLbm9tVUl30gGrAUFVX3lxTE5qdERsWFZxOFJyb2EyelBfNjJCcXZoM25YZTUwcl9VQm81emxTZWNIT05PVVdQWmtCU2pjTjJXUlhKaXFaTEE2YlhuNk1WTzhPS0s1WXctUEEya2h1Sm9IQzNyUHR4RlhWTlYyLXlYaF9GYjBFSzIzamprZjQ5dENwaXlsUXRWMTFST3lZbnk1Q2FjUW5XRE5OakFpeV9SWjA5N0syV3dWUHY0RQ?oc=5",
   "niche": "WEATHER",
   "one_line": "Coastal areas along the West Coast are preparing for potential record-breaking flooding due to king tides this Christmas.",

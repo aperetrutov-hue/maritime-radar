@@ -18150,6 +18150,33 @@
   "topic": "India and Mauritius drug seizure",
   "us": false
  },
+ "india-mine-blast": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-22T23:05:26+00:00",
+  "headlines": [
+   "Grieving families claim bodies of India coal mine blast victims"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-22T23:05:26+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPa0hSRmZmcmQ4LVdTS2RzUmItYkhyZzFkUTNPM1A0UVd3NGM4elVKaXlJYm51enNVcWZKcW9PZDlTUG5rRWN4NDFGa21SblJXOG51ekFVcktTRFpFWFJ1YzFUaWlJNnZWQ2JQb2pYZVJsQ011d1AtaDhwQmphS3JiR1lTbzFEUzBlNHMycHZxZ21pdGkxNzNaanNnekQwNTl6MzNaQVBVamw4RXNhckdUS1RqWjB5MnpMeUE?oc=5",
+   "published": "2026-12-22T09:00:35+00:00",
+   "title": "Grieving families claim bodies of India coal mine blast victims"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPa0hSRmZmcmQ4LVdTS2RzUmItYkhyZzFkUTNPM1A0UVd3NGM4elVKaXlJYm51enNVcWZKcW9PZDlTUG5rRWN4NDFGa21SblJXOG51ekFVcktTRFpFWFJ1YzFUaWlJNnZWQ2JQb2pYZVJsQ011d1AtaDhwQmphS3JiR1lTbzFEUzBlNHMycHZxZ21pdGkxNzNaanNnekQwNTl6MzNaQVBVamw4RXNhckdUS1RqWjB5MnpMeUE?oc=5",
+  "names": [],
+  "one_line": "Families in India are claiming the bodies of victims following a fatal coal mine explosion.",
+  "recent": [],
+  "score": 10,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Grieving families claim bodies of India coal mine blast victims",
+  "topic": "India mine blast",
+  "us": false
+ },
  "india-nuclear-submarines-construction": {
   "alerted": null,
   "big_sent": false,
@@ -21128,6 +21155,39 @@
   "title": "Deadly LaGuardia Airport crash: Runway safety system 'did not alert,' NTSB says",
   "topic": "LaGuardia Airport crash runway safety",
   "us": true
+ },
+ "lake-issyk-kul-archaeology": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-22T23:05:26+00:00",
+  "headlines": [
+   "Sunken settlement reveals evidence of Silk Road trade beneath Lake Issyk-Kul"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-22T23:05:26+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbThMZXNPU1VLRDlIZjVwVTh6Y3RkNEpmZnFqZzhIc0dLN21TbFZzVmJGUmxJNkNXZlE2N3M2Y1NCdjhkSHlSZzRaUDJWaE1ELWpXaVhMYWo4Nkd6ajA1bHlhRE1xcjJyN1VXcXdOOWJMT01mSEJQTFRzcUZIMGtaVzFDX0tHc3VHMDc5RnkyeUdESW11NFVDLWVnSnotbW53LXR4VFpHTjNLV2YzZkVhZ0R1UnkyTHNha0pfQXJR?oc=5",
+   "published": "2026-12-22T22:43:24+00:00",
+   "title": "Sunken settlement reveals evidence of Silk Road trade beneath Lake Issyk-Kul"
+  },
+  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbThMZXNPU1VLRDlIZjVwVTh6Y3RkNEpmZnFqZzhIc0dLN21TbFZzVmJGUmxJNkNXZlE2N3M2Y1NCdjhkSHlSZzRaUDJWaE1ELWpXaVhMYWo4Nkd6ajA1bHlhRE1xcjJyN1VXcXdOOWJMT01mSEJQTFRzcUZIMGtaVzFDX0tHc3VHMDc5RnkyeUdESW11NFVDLWVnSnotbW53LXR4VFpHTjNLV2YzZkVhZ0R1UnkyTHNha0pfQXJR?oc=5",
+  "names": [],
+  "one_line": "Archaeologists have discovered evidence of an ancient Silk Road settlement submerged beneath Lake Issyk-Kul.",
+  "recent": [
+   {
+    "published": "2026-12-22T22:43:24+00:00",
+    "source": "HeritageDaily",
+    "trade": false
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "HeritageDaily"
+  ],
+  "title": "Sunken settlement reveals evidence of Silk Road trade beneath Lake Issyk-Kul",
+  "topic": "Silk Road underwater discovery",
+  "us": false
  },
  "lake-koshkonong-boat-crash": {
   "alerted": null,
@@ -31067,6 +31127,41 @@
   ],
   "title": "Fire leaves West 38th Street home damaged Monday morning",
   "topic": "Residential fire",
+  "us": true
+ },
+ "residential-fire-goodlettsville": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-22T23:05:26+00:00",
+  "brk_score": 10,
+  "first_seen": "2026-12-22T23:05:26+00:00",
+  "headlines": [
+   "Deadly house fire in Goodlettsville"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-22T23:05:26+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZC1MRHdNVTIyQzl5ZTRiZVR3cy04NFd0bENBUFl6dWQyeVFObDVlbXBzWkw1VDJtYXVfMURwaVhjS1ZlN0NONWg1RmFWVGZOSVhhZHFIcVZMZ29SN1FHd2x4Zng5OTJPMlRmdFh6WllfYmdCbW9pZlZJUkt2QUpweTRuMmZsVWt3YkplSmtaelBIOElNS0tyV19Oaw?oc=5",
+   "published": "2026-12-22T18:21:00+00:00",
+   "title": "Deadly house fire in Goodlettsville"
+  },
+  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZC1MRHdNVTIyQzl5ZTRiZVR3cy04NFd0bENBUFl6dWQyeVFObDVlbXBzWkw1VDJtYXVfMURwaVhjS1ZlN0NONWg1RmFWVGZOSVhhZHFIcVZMZ29SN1FHd2x4Zng5OTJPMlRmdFh6WllfYmdCbW9pZlZJUkt2QUpweTRuMmZsVWt3YkplSmtaelBIOElNS0tyV19Oaw?oc=5",
+  "names": [],
+  "one_line": "A deadly house fire has occurred in Goodlettsville, Tennessee.",
+  "recent": [
+   {
+    "published": "2026-12-22T18:21:00+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Deadly house fire in Goodlettsville",
+  "topic": "Goodlettsville house fire",
   "us": true
  },
  "rheinmetall-tampa-frigate-shipyard": {
