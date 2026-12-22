@@ -1,5 +1,5 @@
 {
- "ai_calls": 366,
+ "ai_calls": 367,
  "alerts": [],
  "blocked": [
   {
@@ -306,6 +306,21 @@
    "conf": 90,
    "reason": "Relates to naval vessels involved in historical armed conflict",
    "title": "Yeonpyeong Battle Heroes Risk Becoming Scrap Again"
+  },
+  {
+   "conf": 80,
+   "reason": "Training for Taiwan Coast Guard in context of regional tensions",
+   "title": "11 Taiwan Coast Guard Personnel Graduate From USV Operations Training Program"
+  },
+  {
+   "conf": 100,
+   "reason": "Military engagement in Black Sea conflict",
+   "title": "Boat Decked in Holiday Lights Was Carrying 19 Suspected Illegal Immigrants Before Coast Guard Intervened"
+  },
+  {
+   "conf": 100,
+   "reason": "Military strike on bridge in conflict zone",
+   "title": "Ukraine strikes bridge linking Crimea to Russian-occupied part of Kherson Oblast, General Staff confirms"
   }
  ],
  "items": [
@@ -1434,6 +1449,27 @@
    "score": 75,
    "story": "cruise-passenger-death-investigation",
    "title": "Stepbrother charged with murder, sex abuse in teen girl's cruise ship death: DOJ",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "american-heritage-new-orleans",
+   "title": "american heritage salvage.0004.jpg",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "cruise-ship-launches-2027",
+   "title": "AIDAmar Back at Sea after Shore-Powered Evolution Refit",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 80,
+   "story": "new-york-harbor-boat-capsizing",
+   "title": "New York Harbor Capsized Boat",
    "us": true
   }
  ],
