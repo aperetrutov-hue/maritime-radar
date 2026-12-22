@@ -133,12 +133,12 @@
   ],
   "first": "2026-12-15T23:44:29+00:00",
   "last_check": "2026-12-21T02:52:05+00:00",
-  "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQcVNjbGZ1cEdKY0hkcDh1Smc1QTROWHFQbGs1MmZpRmpJQ1ZrYWRubzNqdWpMZ3R4eWNhaXFnaUM1ZXIxaWpyNENlU1djT0FKZVl1OWxldU8tS0phay1jWXRpRjU4V2lTVDJYSlp4V0xpNUF0TExLTjhWY1dkTFlZTVlNd2I4eVRVQmd2SnljMW9XaXRydFlBWW9pX05hMDdBa2xKVS1SRHV4WGRudmZpb3lyaUZlUjZXN3NpeFBQRkZhYTJFWkZQdHNkNGg?oc=5",
-  "next": "Westbound lanes reopening updates",
-  "next_date": "2026-12-25",
+  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNY0JROUlvNnpfNnZ6YUUxQncxNlpLWWhqbUFXQnZJMmdtSV9Zd1QzcE1kOE1kTEVvNjl4cHRpNWVFT1NWbGw1RENxTVRGbWczanl2VlFYT1djU0IwZjB2UENPM0ttemNzVFZKRUs1SV9tSGFrbkdGNG5jQV90Z2hjaGRHX0FhWU9RNDZ0amZkeUZoV2otcGZCX1pWSFc0X0JQQjk5Mk1DUkQ0UHAxdDBWMjUteVJmT0xsbXhVeg?oc=5",
+  "next": "Full reopening of I-64",
+  "next_date": "2027-01-20",
   "niche": "ROAD",
-  "one_line": "Eastbound lanes of I-64 on Afton Mountain reopen ahead of schedule following a massive rockslide that flipped cars, while westbound lanes remain closed.",
-  "topic": "Eastbound I-64 reopening Afton Mountain rockslide",
+  "one_line": "Eastbound I-64 has reopened, but westbound lanes remain closed following a major rockslide on Afton Mountain.",
+  "topic": "Afton Mountain rockslide",
   "waves": [
    {
     "at": "2026-12-17T00:47:58+00:00",
@@ -1744,7 +1744,7 @@
  "brooklyn-building-collapse-pregnant-survivor": {
   "added": "2026-12-19T09:19:25+00:00",
   "first": "2026-12-18T00:15:22+00:00",
-  "last_check": "2026-12-20T10:30:55+00:00",
+  "last_check": "2026-12-22T09:13:50+00:00",
   "link": "https://news-usa.cyou/s/share.php?id=a5253c0d",
   "next": "investigation report",
   "next_date": "2027-01-20",
@@ -2027,14 +2027,24 @@
    "brooklyn-sinkhole-water-main-break"
   ],
   "first": "2026-12-18T14:15:00+00:00",
-  "last_check": "2026-12-20T10:30:55+00:00",
+  "last_check": "2026-12-22T09:13:50+00:00",
   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZElhMWNzbjZOaVlKaU14WHVDQ3N5RUgzWkJ5NUNfaUxIeWFhRDhEV0o2VERuWkh2RWExX0pUSUUyUVhZNFRQR3VsUl9rc0M3N2N3WG9kallvdncycjNwNk1xa2F6YXFUWmFZRnR1WlNSOVByQzVUelZ5NlFjVlNNamRpNG1nM0cyeHpxSXFXZmVsSGpaWW1jX1Rabi1PNWgxUFZGVFhMVTNWckd4U3VMVzFkWG9vdmZ0QXY1WnZR?oc=5",
-  "next": "Street repair updates",
+  "next": "Final report on infrastructure repair and street reopening",
   "next_date": "2026-12-24",
   "niche": "ENG",
   "one_line": "A 136-year-old water main break triggered a massive sinkhole in Brooklyn's Sunset Park, forcing building evacuations and transit disruptions.",
   "topic": "Brooklyn water main break sinkhole Sunset Park",
-  "waves": []
+  "waves": [
+   {
+    "at": "2026-12-22T09:13:50+00:00",
+    "headline": "Brooklyn sinkhole: Water restored after main break in Sunset Park",
+    "kind": "other",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVXBxY0s1U1FTc1FrVHZqZmlxcE9rQmNPTDh4QU10bmRMN0xKQmF3RlNmb1pHSmE1cmNpeTNsWExNelhuc1ZsVURKb0RSM0l3cEw5UUlVVFBUTnFBajdmUVlCQ21Tb1ZDWDhQTTJVdlQ5eDJwdmlhVW9JajZvTV9wYUhRVFVMWVVkbmp2NG5KM1FKVGtVcXdYMDlUaTVnd9IBowFBVV95cUxNSnlsQlVzUXJaWHIzOGdQSnJMbmJlQS1jemxUZ2xxTjJEQjgxSkhGQURfVFlYVEtZVjFVZVhhVmVsMVBnYzFyeHQ5cHEzaFJfTDF0NzR5cGJrczhEOHNsbkk3MW13cFJ0c1VpZXRwY1E0YXlaSHhoREdfQUJybWt6TW9IaERzZVRwR1ZSMHlYOEwwWWN4UmV6V3VMT2U1czBQdDFv?oc=5",
+    "outlets": 2,
+    "size": 3,
+    "what": "Water service has been officially restored to residents in Sunset Park following the massive sinkhole incident."
+   }
+  ]
  },
  "brooklyn-water-main-break-massive-sinkhole": {
   "added": "2026-12-19T17:16:05+00:00",
@@ -2963,7 +2973,7 @@
  "christmas-week-us-winter-storm-travel-nightmare": {
   "added": "2026-12-20T10:30:55+00:00",
   "first": "2026-12-19T14:31:53+00:00",
-  "last_check": "2026-12-20T10:30:55+00:00",
+  "last_check": "2026-12-22T09:13:50+00:00",
   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPM3FPay1RWmZEcms0RUpPcFFIVW9mMXF5cTE4a0ZVQ0RGR1oxZEYzZnJIdFR2V3lGQXdjQTk0N0lucGFPOEV6Ym1TZThoN1IzbFJUbWc1bzZSTGVOd2RMZjVUMFZ1MExnWkhDM2NzRDloeENhaHVMczktTWxNbWFwclFFcENwVlQxc1NKU0V0QUQ0YVJ6RW5ORE5iZ2dFTVZLa2hXZlpR0gGrAUFVX3lxTFBUWXpFYXNtd1JBNFNPWld4dlR6SGhTYlRFU3d6YndwUHVyNW9aR0doU1RsZ1ROUVlxZ0hnS09SbWhfOV8zS3B5S2hjb2g4Um9ZSS1nS0FFSWE3bXlOdjRiNzdRcWZhd0MtRmxhUWtBb0ktZU9GUFV3MGNySmZ4UURrVHZUVnpfRDBONHhWRG85SE9Gc0tVeXQycVA3TjluU1FuZjRVTml2MTdGYw?oc=5",
   "niche": "WEATHER",
   "one_line": "A powerful Christmas week winter storm threatens holiday travel for millions with heavy snow, severe weather, and flooding across 35 states.",
@@ -3617,7 +3627,7 @@
  "don-mclean-death": {
   "added": "2026-12-20T09:54:50+00:00",
   "first": "2026-12-19T08:08:51+00:00",
-  "last_check": "2026-12-20T09:54:50+00:00",
+  "last_check": "2026-12-22T09:13:50+00:00",
   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbXJfWllFWngyd2hjTnFfd2h5OXYtZHJ3Sl9rdFE0T2VnMmdoNlh3aXpxQ05FeUl5N0ZTWVdDZkNMVGh2X2NCak9fZHZELW4yZ09YQ25UZVpsSVFRUnVjVFJ0NGUzMmxtenlBbU9IX3JSX3QxbjNrUHZybTVLWXU3LU9mWTNQMmZ4QnN6TXdhZk1qd2loQnZERzMwTU5kNlRBT1lxXzZaZ2RwdktH?oc=5",
   "next": "Public memorial service details",
   "next_date": "2027-01-05",
@@ -5760,7 +5770,7 @@
    "japan-hokkaido-megaquake-advisory"
   ],
   "first": "2026-12-18T01:00:00+00:00",
-  "last_check": "2026-12-20T09:54:50+00:00",
+  "last_check": "2026-12-22T09:13:50+00:00",
   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNl9feGh3ZUN6cHFTV1JNTVdNY3ZvdVU2X18wc1BBUFFUX0xEblByZTh5eGluQXpzUS10RTFrZ1phbjZiVnE4c1FkZlBhSEpFM3l1a19DS3lPbEdtbkRadnFXYlp3RDRUYTJ4bEFWS2lMT21zQVZtaG9WcEVJbG1YeElGOXZBam4zbHVwOTJJNXZwVlVSRTgwSXJfNldaVXpaYWJSUnRzdVlBc0VubGxOYWJtV3NBeFpyZW9fZA?oc=5",
   "next": "Updates on seismic activity or lifting of the advisory",
   "next_date": "2026-12-25",
@@ -6380,7 +6390,7 @@
  "jacky-liang-funeral-brooklyn": {
   "added": "2026-12-18T17:50:43+00:00",
   "first": "2026-12-18T11:56:00+00:00",
-  "last_check": "2026-12-20T09:54:50+00:00",
+  "last_check": "2026-12-22T09:13:50+00:00",
   "link": "https://youtu.be/Fi7P8cBVBFw",
   "niche": "VIRAL",
   "one_line": "Funeral services are held in Brooklyn for Jacky Liang, the chef killed in a subway attack.",
@@ -6501,7 +6511,7 @@
  "japan-hokkaido-7-4-earthquake-megaquake-advisory": {
   "added": "2026-12-19T08:50:14+00:00",
   "first": "2026-12-18T13:08:00+00:00",
-  "last_check": "2026-12-20T09:54:50+00:00",
+  "last_check": "2026-12-22T09:13:50+00:00",
   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWW02Wm91aENlYUI0c0JsSHpmRHQ0TUE0UTNiMndhbTNBWUhRbUo4QVZVNW5hR1RkRWZiREZJcnRpcm5nYjN2NmVEVVlUVDNmNWFIWFIxMVNaMC02U3pvMmowMlJGODFDdmwxZXBtVERwcnh6V3o4aW9ROXlmbGVXRW9VX3dnVDFlY3RJUG1qT1ptUFhnMDRtSXhOR1NHbElMbEFwbmpB?oc=5",
   "next": "Seismic activity updates",
   "next_date": "2026-12-21",
@@ -7148,7 +7158,7 @@
  "lake-superior-shipwreck-air-force-jet-search": {
   "added": "2026-12-18T19:20:24+00:00",
   "first": "2026-12-17T21:02:00+00:00",
-  "last_check": "2026-12-20T09:54:50+00:00",
+  "last_check": "2026-12-22T09:13:50+00:00",
   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPLTdHWE5MbTZHd25kUEhsVFBmcF85UTVHVWpndGQ3SFN1WnFzUGlwUG94VmdiczFsTjRFV2ZrMHRKUEJfaFRubkZZZ2VjWGZWcG0yZENfM3pIVDJXcVRVVlhESFEtRUlxUjZZWjdDOTNWWkFoalJWcXFNUkNHTzRGSnZfZjlDdTdqWk5sNGZjRjRvTHRwNmQ2amJMbnp3VUR1TnJUZ3ZzSFVreWpzVGV2aFdzdE5XOGFDcWlQaDZXZUJONGpuSmRQRDJsUjFJZTBudkRtM1RIOEp5UlluRzgxd09XSE9IUXlBd2F5Tk9mN3dSZnptcWRwVVlmazdSeDBiS3NjODlzWUZhZmYzU3F3Qg?oc=5",
   "next": "Further archaeological analysis",
   "next_date": "2027-01-30",
@@ -8972,7 +8982,7 @@
  "mississippi-coast-plane-crash-six-dead": {
   "added": "2026-12-19T08:20:41+00:00",
   "first": "2026-12-18T11:30:00+00:00",
-  "last_check": "2026-12-20T09:54:50+00:00",
+  "last_check": "2026-12-22T09:13:50+00:00",
   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVXpNZ3J1R2lMemV2M1B4amhLRUlyS3NmeEpCWUhCSl90ZXI3Mm5iaW9jejcxNGt2ZWpRbGV1LV9FZ0txYTRBVXFfUkxUX19EbzhLV3VBYVNLY2xXTnFWQUgyQ1hjdHplVkltYjhHUkRwdXhDRFRwQTRfQ1Vsa19PR0wyRGo?oc=5",
   "next": "NTSB preliminary report",
   "next_date": "2027-01-18",
@@ -12091,6 +12101,9 @@
  },
  "seattle-airport-passengers-stuck-grounded-planes": {
   "added": "2026-12-21T18:24:15+00:00",
+  "aka": [
+   "seattle-airport-snow-cancellations"
+  ],
   "first": "2026-12-21T07:54:15+00:00",
   "last_check": "2026-12-21T18:24:15+00:00",
   "link": "https://youtu.be/Op_42A-6n_0",
@@ -12427,12 +12440,12 @@
   "added": "2026-12-21T13:04:53+00:00",
   "first": "2026-12-21T03:40:27+00:00",
   "last_check": "2026-12-21T13:04:53+00:00",
-  "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBSVjV6RXNNMHljUm92bEQzN05MSzNvSGxGYzlqdjJpaHlTM2Qwc0tPeEtRUFNpV294LXJCOVAyU1BNUzduLWVfNG5wdXZCYUVrS3VnS0tUWHpCeHNkZ1dvVk9pWDFEUV9yOVJMbUFrVTFtd25tbTNocw?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE45Ym1QcHNNUHhES0FFZmZuT2dPLTJScndvN2JlT0lQa1dPNGFESW9KU1pUSnhzdG5QUHQ0UzluLXVHUEkza2J0c09KaDR1UmZpTmc0UVp2VWh6MnZJYjZuNmt5eG9jRlVYRkRBZ0VrODdUeWlFTDFWNTVVYWlRd1XSAX9BVV95cUxPTzVVSHdpdm4zVHV3T2dYWkhVUHhONmNPVVo2eVE3c19YVk8yc2hzaHpBZkFxb0MtQWVnbzc3ZVdTbFFlUXNVOXA1SW9RR1NGa1p3elBJd0hkMHF1QlZoUU92VUFPWUtfRjhVdEFXY3VzY1ZlOUk5ZUhiWGNkQ3Nj?oc=5",
   "next": "Power restoration timeline",
   "next_date": "2026-12-25",
   "niche": "WEATHER",
-  "one_line": "A massive winter storm struck Seattle, dumping heavy snow and leaving thousands of residents without power.",
-  "topic": "Seattle Hit With Massive Winter Storm, Thousands Left Without Power",
+  "one_line": "A surprise winter storm in Washington has caused major travel chaos and power outage concerns.",
+  "topic": "Seattle winter storm",
   "waves": []
  },
  "seattle-winter-storm-seatac-shutdown": {
@@ -14044,12 +14057,24 @@
  "us-winter-storm-december-2026": {
   "added": "2026-12-22T07:43:01+00:00",
   "first": "2026-12-22T00:55:01+00:00",
-  "last_check": null,
-  "link": "https://youtu.be/UCQvcMEfBdQ",
+  "last_check": "2026-12-22T09:13:50+00:00",
+  "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBETzRMLUVSdXJfempMV0JOZVlQYTlZcVlHdGVmS1FGc1FyeVAtUlI2cGFVa1JPYlFWM1ozSVBhZF9mcWp2Z3pLb3pMNWVzNlRMUG4wVDZ6M2pEbms?oc=5",
+  "next": "Updated flight cancellation and power outage statistics",
+  "next_date": "2026-12-23",
   "niche": "WEATHER",
-  "one_line": "A massive coast-to-coast winter storm has left hundreds of thousands without power and shut down Sea-Tac airport runways.",
-  "topic": "US winter storm",
-  "waves": []
+  "one_line": "A massive winter storm is causing travel chaos across the US, leaving hundreds of thousands without power and grounding flights.",
+  "topic": "US winter storm travel chaos",
+  "waves": [
+   {
+    "at": "2026-12-22T09:13:50+00:00",
+    "headline": "Winter storms bringing travel chaos to US",
+    "kind": "other",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRmhYR2VVanEzSnNtY0dDZnJaem5pVzdLcV9KcTAtMTBZV25FMHdTTmFvQ0NxNmtaXzVkWk1rMlEyQm1DYU5TTkNyc3FTckRqNThaaW5oSVlVNzEtV3pGb0ltNGFCb1NRTjlIbTB1UTJVeUdVQy1oLXV4TmNYYTIxbHFJVU1jVU82Q2p6QnV0NkNHU2s?oc=5",
+    "outlets": 4,
+    "size": 6,
+    "what": "A fire erupted on the Seattle airport tarmac as part of the ongoing winter storm travel disruptions."
+   }
+  ]
  },
  "us-winter-storm-half-million-power-outages": {
   "added": "2026-12-21T16:57:09+00:00",

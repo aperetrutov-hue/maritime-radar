@@ -245,6 +245,41 @@
   "topic": "Uncrewed surface vessel sea trials",
   "us": false
  },
+ "ad-ports-al-qurm-acquisition": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-22T09:13:50+00:00",
+  "headlines": [
+   "AD Ports Group buys South Korean containership for feeder routes"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-22T09:13:50+00:00",
+  "latest": {
+   "link": "https://www.bairdmaritime.com/shipping/boxships/ad-ports-buys-panstar-acro",
+   "published": "2026-12-22T09:02:10+00:00",
+   "title": "AD Ports Group buys South Korean containership for feeder routes"
+  },
+  "link": "https://www.bairdmaritime.com/shipping/boxships/ad-ports-buys-panstar-acro",
+  "names": [
+   "Al Qurm"
+  ],
+  "one_line": "AD Ports Group has acquired a South Korean containership, renamed Al Qurm, for feeder route operations.",
+  "recent": [
+   {
+    "published": "2026-12-22T09:02:10+00:00",
+    "source": "Baird Maritime",
+    "trade": true
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "Baird Maritime"
+  ],
+  "title": "AD Ports Group buys South Korean containership for feeder routes",
+  "topic": "Containership acquisition",
+  "us": false
+ },
  "adora-flora-city-silk-road-voyage": {
   "alerted": null,
   "big_sent": false,
@@ -452,15 +487,16 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-22T07:43:01+00:00",
+  "brk_at": "2026-12-22T09:13:50+00:00",
   "brk_score": 30,
   "first_seen": "2026-12-22T07:43:01+00:00",
   "headlines": [
    "3 killed as SUV hits stationary tanker, bus rams into it on fog-hit Agra-Lucknow Expressway",
-   "3 Killed, One Injured as SUV Hits Parked Tanker Amid Dense Fog, Bus Rams Vehicle From Behind on Agra-Lucknow Expressway"
+   "3 Killed, One Injured as SUV Hits Parked Tanker Amid Dense Fog, Bus Rams Vehicle From Behind on Agra-Lucknow Expressway",
+   "Three killed on Lucknow-Agra Expressway: XUV hits stationary tanker, bus crashes into it from behind amid fog"
   ],
   "hot": null,
-  "last_seen": "2026-12-22T07:43:01+00:00",
+  "last_seen": "2026-12-22T09:13:50+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZ2p4T0NTNlViYkpaejlIS1NlUXRIdU5rbngyWHQ4U3EzQnR1cHRzdUMySmhWNWxuakxBVUotbkNQTUozQ1pmcEJZaGhwZnNwcHY5eWp0V1RPQTczVHJJTTNJdjBlY09uUGhVSHFuTlIzY2hNb0NxMXpvd3dIajZ1MlBSMVdlNGVuTTBFTmJRTGxLSjE2QlMwazEtOXpSdlUzVW5DZE1QWlFqbXNPNUwwRjJRaFRlNGQ5SldIaUlIcC1DakpNTmdEUDdVQlQ1T2JiNVpoMEk3bXpMOXQ2LUt2cURNUEt1REVYTHZDMnN30gHzAUFVX3lxTFBWSU0zRTczbDZnMFVoWVIwLUVCRXdFemhhMDB4Z0t6R1JtWXB0ZjlMM0NiR2VRV3JzT2tKWW5mTUk0aW96blBrTk5NZE1ReEhFcEFtMzg4ZlVsUm5UWXk3UUhrM0U0ZlRjdnV4SWlNQ2tGQzlsWG9XSnJibkNGVnFfVkZwSG91LTJtQU9vaEFnM2wzTUd2VmQ1NGlwRE9ZN1N5NUYzdGJiSG9pY0tfZGVyaHhxMUpmMGEyRlktb1hZcXpIN24xWEtHb29LNzkwWWhtZ1kxbm9tWG14N2ltYVZYWV9rZlpKSW5oQkhlaEJ6aTQ4NA?oc=5",
    "published": "2026-12-22T07:16:17+00:00",
@@ -479,12 +515,18 @@
     "published": "2026-12-22T07:16:17+00:00",
     "source": "NewsX",
     "trade": false
+   },
+   {
+    "published": "2026-12-22T02:25:04+00:00",
+    "source": "Bhaskar English",
+    "trade": false
    }
   ],
   "score": 30,
   "sources": [
    "The Times of India",
-   "NewsX"
+   "NewsX",
+   "Bhaskar English"
   ],
   "title": "3 Killed, One Injured as SUV Hits Parked Tanker Amid Dense Fog, Bus Rams Vehicle From Behind on Agra-Lucknow Expressway",
   "topic": "Agra-Lucknow expressway collision",
@@ -14165,42 +14207,6 @@
   "topic": "Plane crash preliminary report",
   "us": true
  },
- "florida-storm-system-weather": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-15T08:45:42+00:00",
-  "brk_score": 10,
-  "eff": -54,
-  "first_seen": "2026-12-15T08:45:42+00:00",
-  "headlines": [
-   "First Alert Weather Extra: Strong storm system impacts central Florida"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-15T08:45:42+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSU1XRG11VFZzTzVuNE01ZWRWbHg5MkNFcXNzMWhqQk5fdWtPY0x3NW05akNvenFsRENFcFQzbVZGM3ZfZjVxSXRtbDBucmRGdDV3S24wdE1wQUpESDQwWDF3TXdwbjVCWlN0ODJ4UmpaejRCWnBidjRVRENQSG1RS1k1bmZsZHZWMDVZNEFPeGhabnU1M1poWXNiQzZKcm5LNVFIWVhFRzR2UjBCMVBiYmd2S2Qtd2tuN3RiS2RMNA?oc=5",
-   "published": "2026-12-14T22:55:00+00:00",
-   "title": "First Alert Weather Extra: Strong storm system impacts central Florida"
-  },
-  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSU1XRG11VFZzTzVuNE01ZWRWbHg5MkNFcXNzMWhqQk5fdWtPY0x3NW05akNvenFsRENFcFQzbVZGM3ZfZjVxSXRtbDBucmRGdDV3S24wdE1wQUpESDQwWDF3TXdwbjVCWlN0ODJ4UmpaejRCWnBidjRVRENQSG1RS1k1bmZsZHZWMDVZNEFPeGhabnU1M1poWXNiQzZKcm5LNVFIWVhFRzR2UjBCMVBiYmd2S2Qtd2tuN3RiS2RMNA?oc=5",
-  "names": [],
-  "one_line": "A strong storm system impacts central Florida.",
-  "recent": [
-   {
-    "published": "2026-12-14T22:55:00+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "First Alert Weather Extra: Strong storm system impacts central Florida",
-  "topic": "Florida storm system weather",
-  "us": true
- },
  "flytahoe-electric-ferry-lake-tahoe": {
   "alerted": null,
   "big_sent": false,
@@ -16478,40 +16484,6 @@
   ],
   "title": "HD Hyundai completes 1st vessel at Philippine shipyard",
   "topic": "HD Hyundai Philippine shipyard vessel",
-  "us": false
- },
- "hd-hyundai-safety-deficiencies": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -39,
-  "first_seen": "2026-12-15T08:45:42+00:00",
-  "headlines": [
-   "Inspectors Find Nearly 800 Safety Deficiencies at HD Hyundai's Shipyards"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-15T08:45:42+00:00",
-  "latest": {
-   "link": "https://maritime-executive.com/article/inspectors-find-nearly-800-safety-deficiencies-at-hd-hyundai-s-shipyards",
-   "published": "2026-12-15T08:45:42+00:00",
-   "title": "Inspectors Find Nearly 800 Safety Deficiencies at HD Hyundai's Shipyards"
-  },
-  "link": "https://maritime-executive.com/article/inspectors-find-nearly-800-safety-deficiencies-at-hd-hyundai-s-shipyards",
-  "names": [],
-  "one_line": "Inspectors found nearly 800 safety deficiencies at HD Hyundai shipyards following recent fatal accidents.",
-  "recent": [
-   {
-    "published": "2026-12-15T08:45:42+00:00",
-    "source": "The Maritime Executive",
-    "trade": true
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "The Maritime Executive"
-  ],
-  "title": "Inspectors Find Nearly 800 Safety Deficiencies at HD Hyundai's Shipyards",
-  "topic": "HD Hyundai safety deficiencies",
   "us": false
  },
  "helicopter-hits-tree": {
@@ -21819,6 +21791,41 @@
   "title": "LA Commuter Ferry — New Coastal Waterway Service Planned for Next Year",
   "topic": "LA commuter ferry coastal waterway service",
   "us": true
+ },
+ "la-gi-fishing-boat-sinking": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-22T09:13:50+00:00",
+  "brk_score": 45,
+  "first_seen": "2026-12-22T09:13:50+00:00",
+  "headlines": [
+   "Big waves sink fishing boat at La Gi port, 6 crew members escape"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-22T09:13:50+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUnBVbTRZZURHbTRpbzg4LTFRcnJDMkZQYUdZMHJ2djlGVlUyV0QwbmlJcVFtS3JzUzlGcHZnTXU4Sno2SUswNEIwUmNQd3BEQWZZelVkLVlHdng4SEo1VmxBVUVvZU14ZFgwZXIzZkExSzMzRmd0XzVIWjJvS09sUTVQdFYtMHpndkFDVUZmd2t3N0R6aU1HYW5hOTlTZ3dHVmp4QmZwN1ZoMzVsRHc?oc=5",
+   "published": "2026-12-22T08:36:45+00:00",
+   "title": "Big waves sink fishing boat at La Gi port, 6 crew members escape"
+  },
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUnBVbTRZZURHbTRpbzg4LTFRcnJDMkZQYUdZMHJ2djlGVlUyV0QwbmlJcVFtS3JzUzlGcHZnTXU4Sno2SUswNEIwUmNQd3BEQWZZelVkLVlHdng4SEo1VmxBVUVvZU14ZFgwZXIzZkExSzMzRmd0XzVIWjJvS09sUTVQdFYtMHpndkFDVUZmd2t3N0R6aU1HYW5hOTlTZ3dHVmp4QmZwN1ZoMzVsRHc?oc=5",
+  "names": [],
+  "one_line": "A fishing boat sank at La Gi port due to high waves, with all six crew members safely escaping.",
+  "recent": [
+   {
+    "published": "2026-12-22T08:36:45+00:00",
+    "source": "Laodong.vn",
+    "trade": false
+   }
+  ],
+  "score": 45,
+  "sources": [
+   "Laodong.vn"
+  ],
+  "title": "Big waves sink fishing boat at La Gi port, 6 crew members escape",
+  "topic": "Fishing boat sinks",
+  "us": false
  },
  "lacey-car-fence-crash": {
   "alerted": null,
@@ -27946,34 +27953,41 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-22T07:43:01+00:00",
-  "brk_score": 15,
+  "brk_at": "2026-12-22T09:13:50+00:00",
+  "brk_score": 30,
   "first_seen": "2026-12-22T07:43:01+00:00",
   "headlines": [
-   "Greater Noida fog chaos: Multiple vehicles collide on Dadri Bypass, several injured | Watch"
+   "Greater Noida fog chaos: Multiple vehicles collide on Dadri Bypass, several injured | Watch",
+   "WATCH VIDEO: Dense Fog Turns Uttar Pradesh Highways Into Accident Zones! Multiple Vehicles Collide In Greater Noida, 3 Killed In Unnao"
   ],
   "hot": null,
-  "last_seen": "2026-12-22T07:43:01+00:00",
+  "last_seen": "2026-12-22T09:13:50+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQek9iUE5fc21fVW5NWHBfbXluOTdYamo1TG9Yb3UwU2dzRm9sWkR5ZUJ5cURhc1YzTlJvZ19YeU02SUdSdXh0UzBycmNOQ0p6dERTSmVkd0xBN3lrZFAzenVVd1VnMjFpckRFa1lGeVpILV9rVGM5bkVqUWQ2UTlWV2l0RXZDTFBtT21sbXpGamhsamVhWkY4YnBDZFhMSGg3ZFFJOF9SMl92ejNid056SzBYM29iSmZkWHREamYwT2lXQ0Exc1QybDJSYXAzNzJkcTg0YXNKRzlBU1XSAeABQVVfeXFMT0tKbUpUZEx5QjYyc1REZXlFZG1MVTNFYlJOcTlzYXBySWlXeGlJTklYT01mYkctd2MzdnZKTTB6dy0tcVFoTmU5Y1dfU05hbVBJd1BLdUtWal85S0RKUERlT2JqU0hwSVVSN3VKbHQ3TG5tVlphZFFzVl9rel9td0N3N3hkajBEVXl2NzNfdG1MS3VJeEd1eU80ellBNTJocDJQYXVCRVEzOXBfdkFxNTVhVk1QQUtFSEU5bV9JbS1rTHRsOGVrV1hTdTZMUXBUMm9oaVJvTm9JQkFyNVhRTDU?oc=5",
-   "published": "2026-12-22T05:24:51+00:00",
-   "title": "Greater Noida fog chaos: Multiple vehicles collide on Dadri Bypass, several injured | Watch"
+   "link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxPZmI1SW9Kd0VJMGRIVUZFbTIwZ3ZZZDRJZmkweTA1TkVBSUhpd3M2RFJOYi1OMUhFNEZsMllWZkYxOUFWSlg5SXRTcFVSQ1NmdEVYSzRqeTMtdWFZZzhEcWs4M2VPcXNaOU11MU8tSHdrS3o2Wno3b0pmTXVheVFhQ2ozSU5KTjVXd2h3bVgycTZ2QUk2eWZxYXhmWHhTZzB6S3BwMXNyejR6VjBOUENMd295U2s5VDhEWFVCS0R0VDR2cHdvVkNsZFk4T0ZyQ05pU1ZxZHRHUkhWZWpsaE5nZzMwZUlpa29yYzRLRUxOOVA5alJSUEJkTlhpSkhLemtUQ0FQRUpKLUlyOUxfZWVjbF90TnFvMmRuOHdPS2NNekRCMGRUckEtczhDUFF5UHV2aU1zN19oOA?oc=5",
+   "published": "2026-12-22T06:07:22+00:00",
+   "title": "WATCH VIDEO: Dense Fog Turns Uttar Pradesh Highways Into Accident Zones! Multiple Vehicles Collide In Greater Noida, 3 Killed In Unnao"
   },
-  "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQek9iUE5fc21fVW5NWHBfbXluOTdYamo1TG9Yb3UwU2dzRm9sWkR5ZUJ5cURhc1YzTlJvZ19YeU02SUdSdXh0UzBycmNOQ0p6dERTSmVkd0xBN3lrZFAzenVVd1VnMjFpckRFa1lGeVpILV9rVGM5bkVqUWQ2UTlWV2l0RXZDTFBtT21sbXpGamhsamVhWkY4YnBDZFhMSGg3ZFFJOF9SMl92ejNid056SzBYM29iSmZkWHREamYwT2lXQ0Exc1QybDJSYXAzNzJkcTg0YXNKRzlBU1XSAeABQVVfeXFMT0tKbUpUZEx5QjYyc1REZXlFZG1MVTNFYlJOcTlzYXBySWlXeGlJTklYT01mYkctd2MzdnZKTTB6dy0tcVFoTmU5Y1dfU05hbVBJd1BLdUtWal85S0RKUERlT2JqU0hwSVVSN3VKbHQ3TG5tVlphZFFzVl9rel9td0N3N3hkajBEVXl2NzNfdG1MS3VJeEd1eU80ellBNTJocDJQYXVCRVEzOXBfdkFxNTVhVk1QQUtFSEU5bV9JbS1rTHRsOGVrV1hTdTZMUXBUMm9oaVJvTm9JQkFyNVhRTDU?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxPZmI1SW9Kd0VJMGRIVUZFbTIwZ3ZZZDRJZmkweTA1TkVBSUhpd3M2RFJOYi1OMUhFNEZsMllWZkYxOUFWSlg5SXRTcFVSQ1NmdEVYSzRqeTMtdWFZZzhEcWs4M2VPcXNaOU11MU8tSHdrS3o2Wno3b0pmTXVheVFhQ2ozSU5KTjVXd2h3bVgycTZ2QUk2eWZxYXhmWHhTZzB6S3BwMXNyejR6VjBOUENMd295U2s5VDhEWFVCS0R0VDR2cHdvVkNsZFk4T0ZyQ05pU1ZxZHRHUkhWZWpsaE5nZzMwZUlpa29yYzRLRUxOOVA5alJSUEJkTlhpSkhLemtUQ0FQRUpKLUlyOUxfZWVjbF90TnFvMmRuOHdPS2NNekRCMGRUckEtczhDUFF5UHV2aU1zN19oOA?oc=5",
   "names": [],
-  "one_line": "Multiple vehicles collided on the Dadri Bypass due to heavy fog, resulting in several injuries.",
+  "one_line": "Dense fog caused multiple vehicle collisions on highways in Uttar Pradesh, resulting in three fatalities.",
   "recent": [
    {
     "published": "2026-12-22T05:24:51+00:00",
     "source": "Moneycontrol.com",
     "trade": false
+   },
+   {
+    "published": "2026-12-22T06:07:22+00:00",
+    "source": "The Sunday Guardian",
+    "trade": false
    }
   ],
-  "score": 15,
+  "score": 30,
   "sources": [
-   "Moneycontrol.com"
+   "Moneycontrol.com",
+   "The Sunday Guardian"
   ],
-  "title": "Greater Noida fog chaos: Multiple vehicles collide on Dadri Bypass, several injured | Watch",
+  "title": "WATCH VIDEO: Dense Fog Turns Uttar Pradesh Highways Into Accident Zones! Multiple Vehicles Collide In Greater Noida, 3 Killed In Unnao",
   "topic": "Noida fog collision",
   "us": false
  },
@@ -29762,6 +29776,42 @@
   ],
   "title": "The 116-year-old Christmas tree that is still used every year",
   "topic": "Oldest surviving Christmas tree",
+  "us": false
+ },
+ "oman-naval-landing-craft-delivery": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-22T09:13:50+00:00",
+  "headlines": [
+   "Oman's two new naval landing craft christened in Thailand"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-22T09:13:50+00:00",
+  "latest": {
+   "link": "https://www.bairdmaritime.com/security/naval/naval-auxiliary-support/marsun-names-oman-landing-craft",
+   "published": "2026-12-22T08:42:33+00:00",
+   "title": "Oman's two new naval landing craft christened in Thailand"
+  },
+  "link": "https://www.bairdmaritime.com/security/naval/naval-auxiliary-support/marsun-names-oman-landing-craft",
+  "names": [
+   "Salamah",
+   "Al-Anber"
+  ],
+  "one_line": "Oman has christened two new naval landing craft built in Thailand, with delivery expected in 2027.",
+  "recent": [
+   {
+    "published": "2026-12-22T08:42:33+00:00",
+    "source": "Baird Maritime",
+    "trade": true
+   }
+  ],
+  "score": 35,
+  "sources": [
+   "Baird Maritime"
+  ],
+  "title": "Oman's two new naval landing craft christened in Thailand",
+  "topic": "New naval landing craft",
   "us": false
  },
  "operation-olivia-olive-ridley-rescue": {

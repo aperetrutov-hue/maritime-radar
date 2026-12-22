@@ -1,5 +1,5 @@
 {
- "ai_calls": 266,
+ "ai_calls": 271,
  "alerts": [],
  "blocked": [
   {
@@ -792,6 +792,41 @@
    "score": 25,
    "story": "titanic-exhibition-liverpool",
    "title": "Titanic: An Immersive Voyage",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "la-gi-fishing-boat-sinking",
+   "title": "Big waves sink fishing boat at La Gi port, 6 crew members escape",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "noida-fog-collision",
+   "title": "WATCH VIDEO: Dense Fog Turns Uttar Pradesh Highways Into Accident Zones! Multiple Vehicles Collide In Greater Noida, 3 Killed In Unnao",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "oman-naval-landing-craft-delivery",
+   "title": "Oman's two new naval landing craft christened in Thailand",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "agra-lucknow-expressway-collision",
+   "title": "Three killed on Lucknow-Agra Expressway: XUV hits stationary tanker, bus crashes into it from behind amid fog",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "ad-ports-al-qurm-acquisition",
+   "title": "AD Ports Group buys South Korean containership for feeder routes",
    "us": false
   }
  ],

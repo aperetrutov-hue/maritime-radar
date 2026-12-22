@@ -1,11 +1,11 @@
-# News board — Tue 22 Dec 10:44 Vilnius
+# News board — Tue 22 Dec 11:13 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## OTHER
 - **94** 🇺🇸 🎥 **Lauren Boebert resignation** — Congresswoman Lauren Boebert has resigned immediately from Congress following her reelection loss.
-  - Angle: Lauren Boebert resigns immediately from Congress in shocking House floor moment · Show: house floor video
-  - 0 outlets · first report 8 h ago · YT best: LiveNOW from FOX 376K in 6.4h · [news](https://youtu.be/9rSBRfDNBds)
+  - Angle: Lauren Boebert resigns immediately from Congress · Show: house floor video
+  - 0 outlets · first report 9 h ago · YT best: 9NEWS Denver 67K in 9.2h · [news](https://youtu.be/9rSBRfDNBds)
 - **76** 🇺🇸 🎥 **JD Vance booed AmericaFest** — Vice President-elect JD Vance was booed and heckled by young conservatives and Trump loyalists during an appearance at Turning Point USA's AmericaFest in Phoenix.
   - Angle: JD Vance booed and heckled by conservatives at AmericaFest conference · Show: convention hall stage booing · Next: Conference aftermath statements
   - 3 outlets · first report 23 h ago · YT best: Fox News 123K in 8.9h · [news](https://www.bbc.com/news/articles/c933g3k08dd7o)
