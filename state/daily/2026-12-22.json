@@ -1,5 +1,5 @@
 {
- "ai_calls": 42,
+ "ai_calls": 43,
  "alerts": [],
  "blocked": [
   {
@@ -31,6 +31,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Romania Accuses Russia of Drone Strikes on Three Black Sea Ships"
+  },
+  {
+   "conf": 100,
+   "reason": "Connected to Russian attacks on commercial shipping in the Black Sea conflict zone.",
+   "title": "Romania Says It Has Proof of Russian Attacks on Black Sea Shipping"
   }
  ],
  "items": [
@@ -236,6 +241,20 @@
    "story": "napoles-collision-investigation",
    "title": "There Was a Lot of Luck in the Collision of the Ship \"Nápoles\"",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "oil-dislodged-1953-shipwreck",
+   "title": "Oil dislodged from 1953 shipwreck prompts big rescue effort of seabirds",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "providence-fire-engine-bus-collision",
+   "title": "Fire engine, RIPTA bus collide in front of fire station in Providence",
+   "us": true
   }
  ],
  "morning_sent": false,
