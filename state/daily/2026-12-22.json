@@ -1,5 +1,5 @@
 {
- "ai_calls": 416,
+ "ai_calls": 419,
  "alerts": [],
  "blocked": [
   {
@@ -421,6 +421,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Second Jeongjo the Great-class destroyer delivered to Republic of Korea Navy"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "EU Expands Shadow Fleet Crackdown With Russian Tanker Insurance Restrictions"
   }
  ],
  "items": [

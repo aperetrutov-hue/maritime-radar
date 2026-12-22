@@ -1,9 +1,9 @@
-# News board — Tue 22 Dec 22:29 Vilnius
+# News board — Tue 22 Dec 22:58 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 
-## 🔁 FOLLOW-UPS (last 3 days) — 625 events watched for 12 months
+## 🔁 FOLLOW-UPS (last 3 days) — 626 events watched for 12 months
 - **6** 🌋 **Peru Andes landslide disaster** — toll: The death toll from the Peru landslide disaster has risen to at least 23 people following a second major mudslide in the region. · [news](https://news.google.com/rss/articles/CBMipAFBVV95cUxPQjFONzh6enFQWmQtT2w4YlRCeVRESElTYTZNQkZFa2h5NWliZ3RRZHNFa0RpVW1XOGFNOGFXY3huSDBiWXVRUmxOZnBVbHFhbUE3SVZ4ZDVhRVU2d1JCc01fbXJORGxuTzkyM1VBT1AyUE16ek1WUFc5Q20wRkdmYWYtWDVQSExsM0ZJRGZqMTJuS0Y4a0dhMHNyWVZzX2JYLWZPMA?oc=5)
 - **7** 📰 **Somali refugee deportation order Minnesota** — other: Senator Rubio has officially authorized a directive for the deportation of Somali refugees, triggering significant legal and political backlash. · [news](https://news.google.com/rss/articles/CBMilAFBVV95cUxQVTVqWjdXa2ZySll1OXRhR2ktQXJWYjE0YjdqSFp2bUdZOEFiSEpjNjNHMVJmZ3lwOUQ5V3RNMGZZbFdMOGhud2FVQVktT1pUUjFEZVBXQ1g2ZGl5eVNtc3NXbmdZbWtTQVBEVEJKVnhhZzZmVHFXdnF1R1pIU0QwTkVtbDFyN2FOT2NiVGpGa0VRbzBo?oc=5)
 - **4** 🌪 **Mountain snowy weekend driving** — report: The California Highway Patrol reported that nearly 100 cars became stranded in the snow on Highway 18 in the San Bernardino Mountains. · [news](https://news.google.com/rss/articles/CBMikwJBVV95cUxPczAtU2RvZlpHLXM5NDNrNUM0NnlubkdIU2Rmb2RMNFF5aGZlMVhuRVRnYjBjeWc5cW1ETFVOYlhWTGxfS3hqMERfMEwtLV8zTHYtWkFCQkx2dmpFTkRyUUFxVG8xU25lVjFhbFk5VFRmOVpJRkhTdGN1ZC1reEZ6TWRhRG9VX0w1MVlIMW5Qb1FzSjJCUTJ0X08tZm94YXFhLXRRaDBVd1RiRDdVZERYWVB1RE5tVVFFUUh3RFpsRUNSNTVtbUhwcV96UWdyOGh0R1RkT3MzdmtMV2lKMDJwZ2JfS2UyZ2J5dmFEQXVlV2VXbmp6bUlfTzZTX0w1Q25mVDRyUnJuRnlWQWZkNjRqRGROTQ?oc=5)
@@ -33,6 +33,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 ## 📅 COMING UP (expected next developments)
 - 2026-12-20 · ✈️ **Congress passes aviation safety bill** — Presidential signature
 - 2026-12-20 · 🏗 **Brooklyn building partial facade collapse** — City building inspector report
+- 2026-12-20 · 🌋 **Peru Andes landslide disaster** — Search and rescue updates
 - 2026-12-20 · 🌪 **Christmas travel weather storm delays** — Updated storm track forecasts
 - 2026-12-20 · 📱 **Cicero firework explosion caught on camera** — Medical update
 - 2026-12-20 · ⭐ **Deen Castronovo death** — Band tribute concert
@@ -60,9 +61,8 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - 2026-12-21 · 🌪 **Christmas week winter storm 35 states travel** — Storm landfall and travel impact updates
 - 2026-12-21 · ✈️ **Delta pilots UFOs over Oklahoma** — FAA statement
 - 2026-12-21 · 🚆 **Father and child train murder-suicide** — police investigation findings
-- 2026-12-21 · 📱 **georgia-town-hall-mayor-kicked-out** — city council meeting
 
-## 🌪 WEATHER (96) — [all](WEATHER.md)
+## 🌪 WEATHER (97) — [all](WEATHER.md)
 - **100** 🇺🇸 🎥 **Seattle airport snow ground stop** — A surprise winter storm buried the Seattle metro area in snow, triggering a ground stop and runway closures at Sea-Tac International Airport and leaving over 470,000 without power.
   - Angle: Surprise snowstorm buries Seattle, shutting Sea-Tac runways and stranding travelers · Show: snowbound airport and planes · Next: Sea-Tac full flight schedule resumption
   - 4 outlets · first report 45 h ago · YT best: KOMO News 481K in 11h · [news](https://news.google.com/rss/articles/CBMitgFBVV95cUxNdElYUjRFM0czTGtxTUg1OWY5RHpXSzJfMTR6ZEZSbndNeVZCUjlSb0dXVllZc2lXWFlGbVFESm54N2N2ckkwam9ObzQxdmgwRklmUGU4dHBNc3gyeGJmZ1BUNDkxVVNNMFdWMW13NlI5c29sQ25QeENKTmZueVFoanM2QktjNGZuSWRoUGUweFctNkZ5VnYyZ3BUY1hhRktaa2pmVF9WelNIMV9zaE9JUFhtOTZtdw?oc=5)
@@ -79,22 +79,22 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - Angle: Christmas Travel Nightmare: Winter Storm Buries Seattle and 35 States · Show: snow storm footage · Next: Storm landfall and power restoration updates
   - 3 outlets · first report 8 h ago · YT best: NBC News 261K in 8.4h · [news](https://www.foxweather.com/weather-news/timeline-christmas-week-storm-disrupt-holiday-plans)
 
-## 🌋 DISASTER (59) — [all](DISASTER.md)
+## 🌋 DISASTER (60) — [all](DISASTER.md)
 - **70** 📹 **China earthquake disaster** — More than 60 people are dead following a major earthquake in China's freezing northwest region.
   - Angle: Deadly 60+ killed in China earthquake as freezing temperatures hamper rescue · Show: aerial disaster footage · Next: death toll updates
-  - 3 outlets · first report 10 h ago · [news](https://www.cnn.com/2026/12/14/china/china-earthquake-scores-killed-intl-hnk)
+  - 3 outlets · first report 11 h ago · [news](https://www.cnn.com/2026/12/14/china/china-earthquake-scores-killed-intl-hnk)
 - **64** 🇺🇸 📹 **Alberta teen killed in avalanche Golden BC** — A 14-year-old Alberta snowmobiler was killed in an avalanche at Quartz Creek, B.C., while riding with his father.
   - Angle: 14-year-old Alberta boy killed in avalanche while snowmobiling with father near Golden, B.C. · Show: snowy avalanche rescue site · Next: Avalanche Canada safety report
-  - 20 outlets · first report 46 h ago · [news](https://news.google.com/rss/articles/CBMikAFBVV95cUxONUh2UkFUTEJyZzVmd01QSGdrbU1EcURRbURuM2l6bFlCbkI2bVhoM1dpRnl4R0Ixc19yUUZJaUZMMDI2eHVEdHcxUlF6ZDI1ZFhlQ2wzM1RDRVY1VG8wcy00QkxwODJsemIwTmhqcGxqZEE4aDhsTTJNWVNieUw0VFpoLTdoYkFIVUdFeENRVXU?oc=5)
+  - 20 outlets · first report 47 h ago · [news](https://news.google.com/rss/articles/CBMikAFBVV95cUxONUh2UkFUTEJyZzVmd01QSGdrbU1EcURRbURuM2l6bFlCbkI2bVhoM1dpRnl4R0Ixc19yUUZJaUZMMDI2eHVEdHcxUlF6ZDI1ZFhlQ2wzM1RDRVY1VG8wcy00QkxwODJsemIwTmhqcGxqZEE4aDhsTTJNWVNieUw0VFpoLTdoYkFIVUdFeENRVXU?oc=5)
 - **64** 📹 **China earthquake disaster** — More than 60 people are dead following a major earthquake in a freezing region of northwest China.
   - Angle: 60+ Dead in China Earthquake: Freezing Conditions Hamper Rescue · Show: aftermath footage · Next: death toll updates
-  - 3 outlets · first report 10 h ago · [news](https://www.cnn.com/2026/12/14/china/china-earthquake-scores-killed-intl-hnk)
+  - 3 outlets · first report 11 h ago · [news](https://www.cnn.com/2026/12/14/china/china-earthquake-scores-killed-intl-hnk)
 - **64** 📹 **Serbia factory explosion** — The death toll from the explosives factory blast in Serbia has risen to 20, with investigations ongoing.
   - Angle: Serbia Explosives Factory Blast Death Toll Rises to 20 · Show: factory aftermath · Next: Official investigation findings
   - 43 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMifEFVX3lxTE1adTFYRlJPbUE5cjlWSy12TmZqNnFCS2QtOGxYM1BnSDUtUGpKYlFqbE0wSktsdWpPTFdaT3Z3ZDUyb2E2M0dvV0dEMHpNbElKSzNrYlhzRVJaRnk0TVdFN0tRaW1aaXFBNEVhYmc0UjBmSnp1MWFTX3FGVDg?oc=5)
 - **62** 🎥 **Ecuador El Nino floods death toll 19** — The death toll from severe El Niño-linked flooding and mudslides in Ecuador's coastal towns climbed to 19.
   - Angle: Death toll rises to 19 in Ecuador floods and mudslides linked to El Niño · Show: flooded streets and mudslides · Next: Relief aid distribution updates
-  - 22 outlets · first report 45 h ago · [news](https://news.google.com/rss/articles/CBMiogFBVV95cUxOMVROc0JkTk9STWdXSzh2cDQtZU8yUnN5dDQ2U0N6MzN2UFdIdS1VMFNGTFhER21nYWdGNzFTOFlqSkhGYzhMZW5YcTE1YTFKT0kybjU3dmZLbXYtbTR1RnpnT25zWU8xUzRzQ3h3OU92UTI3ek11NFEzcUVNc1pMUEhoZk5hbjN2d2otakY2aExGSXVmUExFMnhUZHVsQmdGX3fSAacBQVVfeXFMTXdkTWhsTlljUkd6dFRWSGc3bHVjdGI5ZWZZTjBYbWE4WVBqYTV2U05tVTNxZnBrUDIyMEszZ2Z3d2FOaW1xLXQtaFdvZUlseHRhbDJEZkUtUnZnbW1qb1hwRE1DRlBwbGlCZUJiWnJTRUdFNVJyTUpEaDdTTzlGSng0NUo1eDJDLW1JUlZHaEE0dG05WEtCS3FTTUhyZGdOQjB5OVZzekk?oc=5)
+  - 22 outlets · first report 46 h ago · [news](https://news.google.com/rss/articles/CBMiogFBVV95cUxOMVROc0JkTk9STWdXSzh2cDQtZU8yUnN5dDQ2U0N6MzN2UFdIdS1VMFNGTFhER21nYWdGNzFTOFlqSkhGYzhMZW5YcTE1YTFKT0kybjU3dmZLbXYtbTR1RnpnT25zWU8xUzRzQ3h3OU92UTI3ek11NFEzcUVNc1pMUEhoZk5hbjN2d2otakY2aExGSXVmUExFMnhUZHVsQmdGX3fSAacBQVVfeXFMTXdkTWhsTlljUkd6dFRWSGc3bHVjdGI5ZWZZTjBYbWE4WVBqYTV2U05tVTNxZnBrUDIyMEszZ2Z3d2FOaW1xLXQtaFdvZUlseHRhbDJEZkUtUnZnbW1qb1hwRE1DRlBwbGlCZUJiWnJTRUdFNVJyTUpEaDdTTzlGSng0NUo1eDJDLW1JUlZHaEE0dG05WEtCS3FTTUhyZGdOQjB5OVZzekk?oc=5)
 
 ## ✈️ FLIGHT (88) — [all](FLIGHT.md)
 - **96** 🇺🇸 🎥 **Seattle airport snow chaos** — Snow and ice have shut down runways at Seattle-Tacoma International Airport, leading to hundreds of flight cancellations.
@@ -108,27 +108,27 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 4 outlets · first report 38 h ago · YT best: NBC News 241K in 6.9h · [news](https://news.google.com/rss/articles/CBMivAJBVV95cUxNUXVqNUpoSmNSM1c1NkxsMkhIZkVGWkk5REthM3BjRjNFY25IWUZ0bVpnQklTMm1tdUVBaGtxWlpRcUZjSEtRNXVXRGsxY1M1c0NoMVVQUmpJX1pOVmJRVFZjRVdTUGZHWkhKSDA3X3AydHJ5anZyWDUtUUk3ZDAwa3djSnQ3MlUzX3lNcmtyY1JKdDBFT01VZmdick1MQzVaeTl6ZDFhV2U1TmJjU2FzZ2NBdFNSUVhKY1U2NTUxelhScmlvQ2c4S19NajVTMDNaV1dTVUQxWjItSzFDZ2hhdnZJRlVuOVduYll5S1puLTNxVU9ja25RRWk5RXFmcTJFU24zWV9keVAzR29IQ2pMenBIeVFSVlFreUYyMGYtRFQtUTJPdHZxUXFQN0dJNEdBNU5QM29FLVpLanUw?oc=5)
 - **88** 🇺🇸 🎥 **Passengers stuck in grounded planes Seattle** — Passengers endure hours stuck in grounded planes at Seattle-Tacoma International Airport due to winter weather.
   - Angle: Passengers stuck in grounded planes for 7 hours after winter weather hits Seattle · Show: passengers stuck in planes · Next: airline delay updates
-  - 0 outlets · first report 36 h ago · YT best: KOMO News 229K in 9.1h · [news](https://youtu.be/Op_42A-6n_0)
+  - 0 outlets · first report 37 h ago · YT best: KOMO News 229K in 9.1h · [news](https://youtu.be/Op_42A-6n_0)
 - **88** 🇺🇸 🎥 **Passengers stuck in grounded planes in Seattle** — Passengers were stuck inside grounded planes for 7 hours after a severe winter storm hit Sea-Tac airport.
   - Angle: Passengers stuck in grounded planes for 7 hours after winter storm hits Seattle · Show: passengers inside grounded aircraft
-  - 0 outlets · first report 36 h ago · YT best: KOMO News 251K in 10.5h · [news](https://youtu.be/Op_42A-6n_0)
+  - 0 outlets · first report 37 h ago · YT best: KOMO News 251K in 10.5h · [news](https://youtu.be/Op_42A-6n_0)
 
 ## 🚗 ROAD (73) — [all](ROAD.md)
 - **70** 🎥 **Delhi bus crash** — Eight people were killed and 36 injured after a DTC bus crash in Delhi's Sangam Vihar.
   - Angle: Delhi Bus Crash Kills 8: Police Investigate · Show: crash scene · Next: official investigation report
-  - 30 outlets · first report 35 h ago · [news](https://news.google.com/rss/articles/CBMi3gFBVV95cUxOcEhGQ21LbTBnV2E2M0xSNW5PQndXRUYxVlF5c1E4RU41bXZBUXBvdlpQNGdacVJSa01VWm5KQ1Z6UERUX2MwTTY3SlFJejhfTWVLQkZjWDM3UThaSFR6YS1YQVJiTm93cktNNHpEQUZleUFxRnFENlZrZjB4VGFabVVBZ2pvQ0IzeDFtRDllUS1DWWRvU0pQQm5BOFB3dUYxY3lhMXJnNFFkWjkycVRFUFA3a0RoQTRqdG5TMGlzbnlCeVhNUEd4NUd4RUk2UEFPdVpPY1dyaDF1LU4wM2fSAeMBQVVfeXFMUG9WeWNwZVJycnJ3dE5tR3VmTnZJdmlrN1g1Tk5WWjZXR2FOOUxaWTROand4TGI3U3BHQmVFT2RQU2Z3WTgxUTFfcmNqTVJYV2R6ZXpsVDdvQXUydEJyaDdBalpoOXlvcktUVlVsMDNoak9yLW1WV3ZoU2x3bmR0eEp3UVg0eFZSMHZ0cjVFOTh3UUUzRzFHaTFleFlVTzVQMUJ2NS05cmtLNlFGSlVnR25yQVBYb29mU3hzdVNXT1BDazktcUNvZDFIVGRVTTJzcUNsN1dOcjJCbWVxSkJvTVd4UlE?oc=5)
+  - 30 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMi3gFBVV95cUxOcEhGQ21LbTBnV2E2M0xSNW5PQndXRUYxVlF5c1E4RU41bXZBUXBvdlpQNGdacVJSa01VWm5KQ1Z6UERUX2MwTTY3SlFJejhfTWVLQkZjWDM3UThaSFR6YS1YQVJiTm93cktNNHpEQUZleUFxRnFENlZrZjB4VGFabVVBZ2pvQ0IzeDFtRDllUS1DWWRvU0pQQm5BOFB3dUYxY3lhMXJnNFFkWjkycVRFUFA3a0RoQTRqdG5TMGlzbnlCeVhNUEd4NUd4RUk2UEFPdVpPY1dyaDF1LU4wM2fSAeMBQVVfeXFMUG9WeWNwZVJycnJ3dE5tR3VmTnZJdmlrN1g1Tk5WWjZXR2FOOUxaWTROand4TGI3U3BHQmVFT2RQU2Z3WTgxUTFfcmNqTVJYV2R6ZXpsVDdvQXUydEJyaDdBalpoOXlvcktUVlVsMDNoak9yLW1WV3ZoU2x3bmR0eEp3UVg0eFZSMHZ0cjVFOTh3UUUzRzFHaTFleFlVTzVQMUJ2NS05cmtLNlFGSlVnR25yQVBYb29mU3hzdVNXT1BDazktcUNvZDFIVGRVTTJzcUNsN1dOcjJCbWVxSkJvTVd4UlE?oc=5)
 - **66** 🇺🇸 📹 **NW Pacific Highway mudslide La Center Woodland** — A major mudslide closed the Northwest Pacific Highway between La Center and Woodland, prompting emergency road closures.
   - Angle: Mudslide Closes NW Pacific Highway Near La Center · Show: mud covering highway lanes · Next: Highway debris clearance and reopening
   - 7 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMilAFBVV95cUxPNzl0TWQyMlFBd2owcFhqYnQ0eFRwQ0hFc1JJWmRYNGotRXFMSlBhdmtyRFlzSVBNdGx5TUVCMzZpRWtOUEpkU3RnbjhCNzFhSnlmcTVMYTR1NlhJQlpPQ2wtc3hYRm1uM2s0QzRES0RIdTdTX1ZIbml3SFA1MF9VUWN6cHpBWmtLNFZDblNaV2JVbGFl0gGaAUFVX3lxTE9aZTNrV0tvWWlUajhmVVBBWnYtWFlwWjVLSEhiaWd0YUhDSFJkTkJxbGdNQzUwcnlnc1FSeGR4NW41MU1aWVVIVnlPT0FhOGo3LVRsMTBYYUdDOEtBMGEyQ05WRDJZZzgzX05reFZtM2otQzdpZXFyc0tKWWpvRXkwcGZYeGI4SUR5b3EwdXlfOHFJWmRGTTF1Umc?oc=5)
-- **63** 🇺🇸 **Tesla fatal crash door lawsuit** — Lawsuits allege a Tesla owner was decapitated in an Autopilot crash and a father and son died because doors wouldn't open in a fiery crash.
-  - Angle: Lawsuit Alleges Tesla Doors Trapped Father And Son In Deadly Fire · Show: crash aftermath photos · Next: Court hearing date
-  - 5 outlets · first report 41 h ago · [news](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSzlkWnVINTlFWTJMVTVlVHk5Y1Vtb0V4eHVKVTBwN1RsaGVUNUt0YUVHLWxOSEZkSEh4U05zRWswNzd3ZXNWQ0VtLVI0VmZaeHNQall0a2NZTjBkdUVNREhYZ1Zvd1B2OUNDX2Rkby1KSEJnUkRBUkJkT2NsbVlyWTVvUHJPYTJDVnVHOFNMZTZfRDlxdXY4anN3VWVmd0ZELTNOSmJ4YVFkUFJyUTV3NGlJRzhETzhrZUFz?oc=5)
-- **62** 🇺🇸 📹 **Tesla doors trapped fatal fire lawsuit** — A wrongful death lawsuit alleges a father and 14-year-old son died in a Georgia crash because Tesla electronic doors failed to open during a fiery blaze.
-  - Angle: Lawsuit Alleges Father and Son Trapped in Tesla Fire After Electronic Doors Failed · Show: burnt car wreckage · Next: Tesla legal response filing
-  - 4 outlets · first report 41 h ago · [news](https://news.google.com/rss/articles/CBMimwFBVV95cUxQbTFhLWNGQWo3UVU0R3ZIVGFZaXhpZ0hiYVN5RVJBVW9fc1RuUHh3czIyX2NFTnZvdmJNR3dBR29HT3d1aFQwWlRGSUtEZVJJSWg5QUdMaTY1cjFCR3ZtWGhlTjZGcERxWHRDVWtBSDg4VU5Ncnh0X0g4NUFDN2VwTTZsQ3Z1STR2czNnQllQT2FkSzVFd2ZZTFNRd9IBrwFBVV95cUxOOXo3TXNmYTdFbFBJd0xEX08tRXI0SVlwOFlJRjQ1bVAyYXpneVVka01IM1A1aW5sQnJ2Q0JIeDRMbG1ad2ZMMnQ2NkgtYnVfcTZZQWExbkFnVGZZOVJ4elFQUHlzeWdyMl9Xd2U2b2M0VFN4ZWUyd3V4QU9yT3Q0ME82TmpsOGtKclhFdlZRM0FqNVJ2aWFtNm9Va0ptQTc0cDZxY3VRZndYUjVkQU00?oc=5)
+- **62** 🇺🇸 📹 **Afton Mountain rockslide** — Eastbound lanes of I-64 on Afton Mountain have reopened, while westbound lanes remain closed for cleanup.
+  - Angle: I-64 eastbound reopens after Afton Mountain rockslide · Show: aerials · Next: westbound reopening
+  - 16 outlets · first report 31 h ago · YT best: WSET ABC 13 41K in 47h · [news](https://news.google.com/rss/articles/CBMiogFBVV95cUxQdEdWT185THRmM2NUeWwwdGNDSnoxZGs0SlNVSHdOS2pEX2NDcWJ1czdhVnpQVmNQR2dEMllqTFBaNDJPM3ZDOUFENWk0TW9nTWNPUGRvRWlwaUNONzkyZGxPa1RmMWUwS2NtZWJ2VExMSGs0MC1JNXlGUGN3a0t5NGZYLU1HMWpWQklud0EtSFA4UlR3N1FsQ2lDYW5HbnRvWVE?oc=5)
 - **61** 🇺🇸 **Takata airbag degradation recall** — Over 30 million vehicles face renewed scrutiny over exploding Takata airbag risks, prompting major recalls from Honda, Toyota, and Mazda.
   - Angle: Takata Airbags in 30 Million Vehicles Face Scrutiny as Honda, Toyota and Mazda Issue Recalls · Show: car dashboard airbag photos · Next: NHTSA safety test results
   - 4 outlets · first report 23 h ago · [news](https://news.google.com/rss/articles/CBMilAFBVV95cUxPbW9qRHBSR1lBRFhDblcxbDdOYldUMEdxR2hYM0Y0NnRFOEtmVDFNdTNyMWZ5ZVFaTDN6MG95WUNZelRSZnV1Rnc0S1FmQWNreXprZkkzTEJ3MFNIMGtFVFVvNU81bWNsYzQ1SE5MQURzUVlLSk9JZ3VUTUEyRDZKMmNqYXFRMXczbFpROVJiM0hBc0NJ?oc=5)
+- **61** 🇺🇸 **Tesla Autopilot fatal semitruck crash lawsuit** — A new wrongful death lawsuit alleges a Tesla owner was decapitated in an Autopilot crash with a semitruck.
+  - Angle: Tesla Owner Decapitated in Autopilot Crash With Semitruck, Widow's Lawsuit Alleges · Show: Tesla vehicle and crash wreckage photos · Next: Tesla legal response filing
+  - 2 outlets · first report 25 h ago · YT best: Ryan Shaw 112K in 36.2h · [news](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSzlkWnVINTlFWTJMVTVlVHk5Y1Vtb0V4eHVKVTBwN1RsaGVUNUt0YUVHLWxOSEZkSEh4U05zRWswNzd3ZXNWQ0VtLVI0VmZaeHNQall0a2NZTjBkdUVNREhYZ1Zvd1B2OUNDX2Rkby1KSEJnUkRBUkJkT2NsbVlyWTVvUHJPYTJDVnVHOFNMZTZfRDlxdXY4anN3VWVmd0ZELTNOSmJ4YVFkUFJyUTV3NGlJRzhETzhrZUFz?oc=5)
 
 ## 🚆 RAIL (18) — [all](RAIL.md)
 - **72** 🇺🇸 🎥 **Motorcyclist killed in LA Metro train collision** — A motorcyclist is killed after colliding with an LA Metro Blue Line train in downtown Los Angeles.
@@ -136,10 +136,10 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 9 outlets · first report 42 h ago · [news](https://news.google.com/rss/articles/CBMipAFBVV95cUxQS19RTExWMjBibU42Ymt4b3FjTFJsUk12bFpaYWdjdEtYcnNEaWYyY1h4dEdBYlczRkl4RUFjaGxJZldsNWx3Ynd2aFFMN0tpLTE2aG5OY1Q0OWg1ZEVzUGVWaVpGVElKWlJnVzg5anV3ck11d3ZkQ0J3NGxRWkNhdXlSVjRrSTh2U0Z6TjVXeW1COHBSb0xUT1A0QUQwdDJqWnJNYQ?oc=5)
 - **58** 🇺🇸 📹 **Biloxi deadly train crash crossing closures** — A deadly train crash forced the closure of three railroad crossings in Biloxi.
   - Angle: Deadly Train Crash Closes Three Crossings in Biloxi · Show: train and vehicle wreckage at crossing · Next: Police accident investigation report
-  - 11 outlets · first report 44 h ago · [news](https://news.google.com/rss/articles/CBMimAFBVV95cUxQemVlaWNjZFF5SnFlZFpkeXpUUDlHNHV3bTdhbldCeFR1S05UY1JueEwtTnBWSnZrWDJncGRGWEdHSW5xZ3lMRk5qdnFlSWVCRlpweFl3RThQMTk1cktKc0lKcjE3bTdHcGdoY0JURlJSbkJqQ1RBeW1qcmhRUjZTRk5SbExTUkViaDVab2pCSGdnWFRaakVGbw?oc=5)
+  - 11 outlets · first report 45 h ago · [news](https://news.google.com/rss/articles/CBMimAFBVV95cUxQemVlaWNjZFF5SnFlZFpkeXpUUDlHNHV3bTdhbldCeFR1S05UY1JueEwtTnBWSnZrWDJncGRGWEdHSW5xZ3lMRk5qdnFlSWVCRlpweFl3RThQMTk1cktKc0lKcjE3bTdHcGdoY0JURlJSbkJqQ1RBeW1qcmhRUjZTRk5SbExTUkViaDVab2pCSGdnWFRaakVGbw?oc=5)
 - **56** 🇺🇸 📹 **Deadly train crash Biloxi crossings** — A deadly train crash in Biloxi forced the emergency closure of three major rail crossings.
   - Angle: Deadly Train Crash Closes Multiple Crossings in Biloxi · Show: train crash site and closed crossings · Next: Police and NTSB update
-  - 6 outlets · first report 31 h ago · [news](https://news.google.com/rss/articles/CBMimAFBVV95cUxQemVlaWNjZFF5SnFlZFpkeXpUUDlHNHV3bTdhbldCeFR1S05UY1JueEwtTnBWSnZrWDJncGRGWEdHSW5xZ3lMRk5qdnFlSWVCRlpweFl3RThQMTk1cktKc0lKcjE3bTdHcGdoY0JURlJSbkJqQ1RBeW1qcmhRUjZTRk5SbExTUkViaDVab2pCSGdnWFRaakVGbw?oc=5)
+  - 6 outlets · first report 32 h ago · [news](https://news.google.com/rss/articles/CBMimAFBVV95cUxQemVlaWNjZFF5SnFlZFpkeXpUUDlHNHV3bTdhbldCeFR1S05UY1JueEwtTnBWSnZrWDJncGRGWEdHSW5xZ3lMRk5qdnFlSWVCRlpweFl3RThQMTk1cktKc0lKcjE3bTdHcGdoY0JURlJSbkJqQ1RBeW1qcmhRUjZTRk5SbExTUkViaDVab2pCSGdnWFRaakVGbw?oc=5)
 - **56** 🇺🇸 📹 **DTLA train motorcycle collision** — A motorcyclist is killed after colliding with a Metro train in downtown Los Angeles.
   - Angle: Motorcyclist Killed in Collision With Metro Train in Downtown LA · Show: CCTV and scene aftermath
   - 7 outlets · first report 39 h ago · [news](https://news.google.com/rss/articles/CBMipAFBVV95cUxQS19RTExWMjBibU42Ymt4b3FjTFJsUk12bFpaYWdjdEtYcnNEaWYyY1h4dEdBYlczRkl4RUFjaGxJZldsNWx3Ynd2aFFMN0tpLTE2aG5OY1Q0OWg1ZEVzUGVWaVpGVElKWlJnVzg5anV3ck11d3ZkQ0J3NGxRWkNhdXlSVjRrSTh2U0Z6TjVXeW1COHBSb0xUT1A0QUQwdDJqWnJNYQ?oc=5)
@@ -147,7 +147,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - Angle: Motorcyclist killed in collision with Metro train in downtown Los Angeles · Show: crash scene
   - 6 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMipAFBVV95cUxQS19RTExWMjBibU42Ymt4b3FjTFJsUk12bFpaYWdjdEtYcnNEaWYyY1h4dEdBYlczRkl4RUFjaGxJZldsNWx3Ynd2aFFMN0tpLTE2aG5OY1Q0OWg1ZEVzUGVWaVpGVElKWlJnVzg5anV3ck11d3ZkQ0J3NGxRWkNhdXlSVjRrSTh2U0Z6TjVXeW1COHBSb0xUT1A0QUQwdDJqWnJNYQ?oc=5)
 
-## ⚓ BOAT (91) — [all](BOAT.md)
+## ⚓ BOAT (92) — [all](BOAT.md)
 - **67** 🇺🇸 **Lake Superior shipwreck found jet search** — A search for a missing Air Force jet in Lake Superior led to the accidental discovery of an intact 146-year-old shipwreck.
   - Angle: Search For Missing Air Force Jet Leads To Discovery Of 146-Year-Old Intact Shipwreck · Show: sonar wreck images · Next: Marine archaeological survey results
   - 3 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMihgFBVV95cUxQNVdNYkFoSHF6RWdwZzJDY1RBc3JtcUo3ZDZXd25JSFBUZk5DOEZlTFdHNUxycG41ejRJeTE1UXI3Z2xLcmUzTC02ejU2WkZCTFB2RzdZQlVvc3VmdGVKTURaSjZJTmVxcEFHWnhTU0ZHc25rUFJwV25iZVl5WUdyZ2pDc21Idw?oc=5)
@@ -173,44 +173,44 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 6 outlets · first report 40 h ago · YT best: KOMO News 489K in 17.3h · [news](https://news.google.com/rss/articles/CBMieEFVX3lxTFBSVjV6RXNNMHljUm92bEQzN05MSzNvSGxGYzlqdjJpaHlTM2Qwc0tPeEtRUFNpV294LXJCOVAyU1BNUzduLWVfNG5wdXZCYUVrS3VnS0tUWHpCeHNkZ1dvVk9pWDFEUV9yOVJMbUFrVTFtd25tbTNocw?oc=5)
 - **88** 🇺🇸 🎥 **Oregon and Washington winter storm power outages** — Thousands remained without power across Oregon and Snohomish County following Sunday's powerful winter storm.
   - Angle: Thousands of Oregonians and Washington residents remain without power after powerful winter storm · Show: snow-covered streets and downed power lines · Next: power restoration update
-  - 2 outlets · first report 20 h ago · YT best: The Weather Channel 353K in 22.3h · [news](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPN0kwQUFVSVZDN2RfV3hBQWttZ2s4VVM2U09uMjlHcjV3X1RzZXhOVGF5Vm1UNUJ4aDlTYjdRSUR4V1pCZUhPWm1UNjFVT09qVG5pN3pxak1hT2lfaWRCNXBhQ2ktRzNqdVBUZjQ3RmFRZmlKZnFRUkdvSXN0c2RBWmR4NFE3YzRFX2FJU2YwRzhBc1lpUk5tQ053ekYwa3c5LTF6NGswM1kwaUVQVmN2azBsQUdUQmMwM0tBcGp0RDNMQ1E?oc=5)
+  - 2 outlets · first report 21 h ago · YT best: The Weather Channel 353K in 22.3h · [news](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPN0kwQUFVSVZDN2RfV3hBQWttZ2s4VVM2U09uMjlHcjV3X1RzZXhOVGF5Vm1UNUJ4aDlTYjdRSUR4V1pCZUhPWm1UNjFVT09qVG5pN3pxak1hT2lfaWRCNXBhQ2ktRzNqdVBUZjQ3RmFRZmlKZnFRUkdvSXN0c2RBWmR4NFE3YzRFX2FJU2YwRzhBc1lpUk5tQ053ekYwa3c5LTF6NGswM1kwaUVQVmN2azBsQUdUQmMwM0tBcGp0RDNMQ1E?oc=5)
 - **88** 🇺🇸 🎥 📨 sent **Washington State snowstorms power outages** — Hundreds of thousands were left without power after severe snowstorms pounded Washington State.
   - Angle: Hundreds of thousands without power after snowstorms pound Washington State · Show: heavy snow and blocked plows · Next: weather clearing forecast
   - 2 outlets · first report 27 h ago · YT best: The Weather Channel 353K in 22.3h · [news](https://news.google.com/rss/articles/CBMisAFBVV95cUxNakJhQnhTS1dJZEVzN2ZoMFF5SjBkYllUSWg5eHFEYmZrYnh2Zm9OYXFCZ1A2Z0FyT09jWUJqOFdTWU03RW90OEl3c2N4UkVNTkM2S2liSUlxYUdSSkJEUXBxV1NxdDNHb3d1cXE2eFp4SUh4UzY3T1ZlNnJWTGp5Q2ZibzBKbGFtQU5YeTZEbDdwT090MlB5cFZXMWlWUEJnWDZTcExTSENJb0k4WURXTA?oc=5)
 - **84** 🇺🇸 🎥 **Washington State winter storm outages** — Hundreds of thousands remain without power in Washington State following a severe winter storm.
   - Angle: Hundreds of thousands without power after winter storm hits Washington State · Show: snow-covered roads
-  - 5 outlets · first report 30 h ago · YT best: FOX 10 Phoenix 72K in 11.3h · [news](https://news.google.com/rss/articles/CBMiakFVX3lxTFBGZlpNcHVNUWVZOEgxQk1rX05aaTJiSTgyTWlma0Y4RVZCQ2pHQlVRWWdZMy03Rk1pNW5fSVh1U21CNUlMMW5DS25YdHZIUjQxaXkwV0hPQXpQcHM1eVkxRTBxVGhsTjRKVmfSAW9BVV95cUxNRkktVkFyY2x5V0ctMzRmbG5NNjBSZjJrS2pvY21Od0t5TDZ5OG1zNzZOOU9Uajg4OHlJdURuQXN4SjY4Vm10MjlHN0NkR0RyOTJIbFg0aU01VVFfWlA5QkxYUFJ4WjkxQlNWYlNwZ1U?oc=5)
+  - 5 outlets · first report 31 h ago · YT best: FOX 10 Phoenix 72K in 11.3h · [news](https://news.google.com/rss/articles/CBMiakFVX3lxTFBGZlpNcHVNUWVZOEgxQk1rX05aaTJiSTgyTWlma0Y4RVZCQ2pHQlVRWWdZMy03Rk1pNW5fSVh1U21CNUlMMW5DS25YdHZIUjQxaXkwV0hPQXpQcHM1eVkxRTBxVGhsTjRKVmfSAW9BVV95cUxNRkktVkFyY2x5V0ctMzRmbG5NNjBSZjJrS2pvY21Od0t5TDZ5OG1zNzZOOU9Uajg4OHlJdURuQXN4SjY4Vm10MjlHN0NkR0RyOTJIbFg0aU01VVFfWlA5QkxYUFJ4WjkxQlNWYlNwZ1U?oc=5)
 
-## 🚀 SPACE (9) — [all](SPACE.md)
+## 🚀 SPACE (7) — [all](SPACE.md)
 - **98** 🇺🇸 🎥 **SpaceX Starship Flight 16 launch and booster catch** — SpaceX successfully launched Starship Flight 16 and achieved a booster catch during the test mission.
   - Angle: SpaceX Launches Starship Flight 16 And Successfully Catches Booster · Show: rocket launch booster catch · Next: Starship Flight 17 test window
   - 34 outlets · first report 43 h ago · YT best: What about it!? 409K in 1.3h · [news](https://news.google.com/rss/articles/CBMirwFBVV95cUxPZjJWemYtY19kbTkyUkdDX1pudE45Zm1OeVF1eVdoX1EwMnJRS0V4OVhFYWtJcTlUcVpobktmYlNSaUNhZzY1V0RBRVFKYlJZX21kWkZhLXBsUjFndHdVR05ZaTE3ekFLVlBES3pSSXk3SUNQTGU1bk5SM0RyZWdYU0xDR19jR0VNcktKZE9KVkl3djByZXBQbUYyZm80bFozVVRkZkNCeTZzdWlLNG1B?oc=5)
-- **94** 🇺🇸 🎥 **Fuel leak halts Starship countdown** — A fuel leak halted the launch countdown for SpaceX's super-sized Starship as stock jumped despite the abort.
-  - Angle: Fuel leak halts launch countdown for SpaceX's super-sized Starship · Show: Starship rocket on launchpad · Next: Starship launch retry
-  - 3 outlets · first report 47 h ago · YT best: Spaceflight Now 300K in 21.4h · [news](https://apnews.com/article/musk-rocket-spacex-starship-f585cfb6b1850622b7a9dac5c770d985)
 - **86** 🇺🇸 🎥 **SpaceX Starship Flight 16 launch attempt** — SpaceX prepared for the Starship Flight 16 launch and booster catch attempt.
   - Angle: SpaceX Starship Flight 16 launch and booster catch attempt · Show: rocket launch broadcast · Next: Launch retry
   - 0 outlets · first report 46 h ago · YT best: Associated Press 151K in 9.7h · [news](https://youtu.be/HP8cnsgYsn8)
 - **86** 🇺🇸 🎥 **SpaceX Starship Flight 16 launch attempt** — SpaceX prepares for historic Starship Flight 16 launch and booster catch attempt.
   - Angle: SPACEX LAUNCHES STARSHIP FLIGHT 16 - Launch & Booster Catch Attempt · Show: Starship launch live · Next: Starship Flight 16 launch
   - 0 outlets · first report 46 h ago · YT best: NASASpaceflight 876K in 2.7h · [news](https://youtu.be/HP8cnsgYsn8)
-- **86** 🇺🇸 🎥 **SpaceX Starship Flight 16 launch scrubbed** — SpaceX scrubbed the initial launch attempt for Starship Flight 16 due to technical checks.
-  - Angle: SpaceX Starship Flight 16 Launch Scrubbed on First Attempt · Show: launch pad pad scrub footage · Next: Launch retry
-  - 0 outlets · first report 47 h ago · YT best: Spaceflight Now 299K in 18h · [news](https://youtu.be/kzja17_1Lmc)
+- **80** 🇺🇸 🎥 **SpaceX Starship Flight 16 fuel leak scrub** — A ground-side fuel leak halts the launch countdown for SpaceX's supersized Starship rocket during its historic 16th test flight.
+  - Angle: Fuel Leak Halts Launch Countdown for SpaceX's Super-Sized Starship Rocket · Show: Starship rocket launchpad steam and fuel leak · Next: Starship launch retry
+  - 4 outlets · first report 46 h ago · YT best: Spaceflight Now 288K in 8h · [news](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNb01jOGZkRVZ1VmtmWUtOV1phQ3o4SXVzUlc5cmdUNm9kSnFObDU5R2daYVFNdFpBbDVfczk2dDJuSzRmQ21wLXVya1REYWllZ3lxZkU1VVZnVG03aEhwNERCbG1YTkRiUFVtSGo1UW5YdXlSeDJJT3E1Ujl0ZTlxTUFiSjlnN2xpcnpsWV9mUzZRZDZNRFlfd1RiTE1SSWp6OVJ1U0NMcjdxWTZCc1Nsb2pSSDNCbERWTFE3ay1Oc3VpS3JkZ3lFQi1Uam9GemIzbDRLYjkwMUZQemtZa3AxUDBLb3h6R0JtbV9YZw?oc=5)
+- **78** 🇺🇸 🎥 **SpaceX Starship Flight 16 test flight** — SpaceX launched Starship Flight 16 on a test flight aiming for a double catch back at the pad.
+  - Angle: SpaceX Starship Blasts Off on Test Flight Aiming for Double Catch · Show: Starship liftoff video · Next: Starship flight completion
+  - 3 outlets · first report 24 h ago · [news](https://www.cnn.com/2026/12/21/science/live-news/spacex-starship-flight-16-double-catch-attempt)
 
-## ⭐ CELEB (33) — [all](CELEB.md)
+## ⭐ CELEB (29) — [all](CELEB.md)
 - **96** 🇺🇸 📹 **Frankie Valli death** — Legendary Four Seasons frontman Frankie Valli has died at the age of 92.
   - Angle: Frankie Valli, legendary Four Seasons frontman, dies at 92 · Show: archive photos of Frankie Valli · Next: memorial service details
-  - 103 outlets · first report 40 h ago · YT best: Entertainment Tonight 654K in 19.4h · [news](https://news.google.com/rss/articles/CBMikAFBVV95cUxOVU1yUXpKaG5Nc09qOVRlYkRPemJFaUFQUUNNQXRRb1NndEd3dWJZTHdoMlltbmUtWWh6Tld3MU4xenJKbFRycmQ5YTQyMDFUempxQmtTaWV1aEgzcEN3WHFuT0lXUmRpVXJVbEZpOXQ3VUtMcjBTVTJXRC13eWFBeTRsWlZXV1BMd1FLQ0IzcznSAZYBQVVfeXFMTmVxZkdIaTBSV0JWZTQ1T1lzVVRKVHdDRGMzaWFhRkx0dGpzanlUcGVWSFhmWjFvT05KQ3pUeGM1cmFhVFJzOFA2LVZEWndXcjZ0UEd3ME4yTjFja3ZIMDdDNEhiTkVLd0hCSHNhN2diOHJFY0pMNHp4am5DR1REcWJVLUt0dTdrazFXQXYwNHNlZ2ZicDJn?oc=5)
+  - 103 outlets · first report 41 h ago · YT best: Entertainment Tonight 654K in 19.4h · [news](https://news.google.com/rss/articles/CBMikAFBVV95cUxOVU1yUXpKaG5Nc09qOVRlYkRPemJFaUFQUUNNQXRRb1NndEd3dWJZTHdoMlltbmUtWWh6Tld3MU4xenJKbFRycmQ5YTQyMDFUempxQmtTaWV1aEgzcEN3WHFuT0lXUmRpVXJVbEZpOXQ3VUtMcjBTVTJXRC13eWFBeTRsWlZXV1BMd1FLQ0IzcznSAZYBQVVfeXFMTmVxZkdIaTBSV0JWZTQ1T1lzVVRKVHdDRGMzaWFhRkx0dGpzanlUcGVWSFhmWjFvT05KQ3pUeGM1cmFhVFJzOFA2LVZEWndXcjZ0UEd3ME4yTjFja3ZIMDdDNEhiTkVLd0hCSHNhN2diOHJFY0pMNHp4am5DR1REcWJVLUt0dTdrazFXQXYwNHNlZ2ZicDJn?oc=5)
 - **91** 🇺🇸 **Frankie Valli death** — Legendary Four Seasons singer Frankie Valli has died at the age of 92.
   - Angle: Legendary Four Seasons Singer Frankie Valli Dies at 92 · Show: photos of singer · Next: memorial service details
-  - 56 outlets · first report 40 h ago · YT best: Entertainment Tonight 633K in 17.2h · [news](https://news.google.com/rss/articles/CBMingFBVV95cUxNQl9jd3dtRmZZd0Ztem5PaWRIa1Z1VlhSNTRTeEI0RnNHQUxiYkF0cVZVWmV0THNvTlRMejJsZ0NacGM5bnpiSFJsVXQtYUktZlVfQXpLbXYwUlJwZlJ5VV92Q2p3dUVRZnFTQURONEl0YVRRMlZxZ3k2YUd6aHgwdElzRUoxT2xzeVVlSGZYWncycUZMb2NyLVpOdUlTdw?oc=5)
+  - 56 outlets · first report 41 h ago · YT best: Entertainment Tonight 633K in 17.2h · [news](https://news.google.com/rss/articles/CBMingFBVV95cUxNQl9jd3dtRmZZd0Ztem5PaWRIa1Z1VlhSNTRTeEI0RnNHQUxiYkF0cVZVWmV0THNvTlRMejJsZ0NacGM5bnpiSFJsVXQtYUktZlVfQXpLbXYwUlJwZlJ5VV92Q2p3dUVRZnFTQURONEl0YVRRMlZxZ3k2YUd6aHgwdElzRUoxT2xzeVVlSGZYWncycUZMb2NyLVpOdUlTdw?oc=5)
 - **91** 🇺🇸 **Frankie Valli death at 92** — Frankie Valli, legendary lead singer of The Four Seasons and inspiration behind Jersey Boys, has died at 92.
   - Angle: Music Legend and Four Seasons Frontman Frankie Valli Dead at 92 · Show: archival photos · Next: Memorial service
-  - 35 outlets · first report 40 h ago · YT best: Entertainment Tonight 599K in 15.1h · [news](https://news.google.com/rss/articles/CBMilgFBVV95cUxNZ2pCLS1hSVZac0k1T3BkNVlDNnZGdFg1UXRSbnlQV2Q2dWtlOXY3eW1zMjhhVk00WEJYWVViV19sc1k1eE9tZWRFTk9QcnBEUHVoWV9ya3J1M0lSYXZwWVRZTDNHeGVibWlWb0VtVHRXV252TW9jcWY0MWpEUjJMWThrN01URUhHb2hucUE2SGJuVUNoZ2c?oc=5)
+  - 35 outlets · first report 41 h ago · YT best: Entertainment Tonight 599K in 15.1h · [news](https://news.google.com/rss/articles/CBMilgFBVV95cUxNZ2pCLS1hSVZac0k1T3BkNVlDNnZGdFg1UXRSbnlQV2Q2dWtlOXY3eW1zMjhhVk00WEJYWVViV19sc1k1eE9tZWRFTk9QcnBEUHVoWV9ya3J1M0lSYXZwWVRZTDNHeGVibWlWb0VtVHRXV252TW9jcWY0MWpEUjJMWThrN01URUhHb2hucUE2SGJuVUNoZ2c?oc=5)
 - **85** 🇺🇸 **Frankie Valli death at 92** — Frankie Valli, legendary frontman of the Four Seasons, has passed away at the age of 92.
   - Angle: Frankie Valli, the Four Seasons Frontman, Dead at 92 · Show: archival photos of singer · Next: Public memorial service announcements
-  - 3 outlets · first report 35 h ago · YT best: Entertainment Tonight 644K in 18.2h · [news](https://news.google.com/rss/articles/CBMitwFBVV95cUxQb0hMSE5FeExkdGlteGVST2RfaHpPR2RmWFJ0bE51aW00OG5qcENXYUlUVmtrb1ZSck5pNDlGbW1PZmNkdkt6dmpEQTljcDVVU1pzQ0p0N0JOWUtST1g4bVVnZ3A2cmRjSERySS1SRk5HSVhUalN6UExhWUJLa1JjZkxYWG1JZ01OdkFvbFk3MERMNFh5ck9MY3lJa1FJTUp4NXVIaHo2SWllRUl2eGM3cm5vNUFYWjg?oc=5)
+  - 3 outlets · first report 36 h ago · YT best: Entertainment Tonight 644K in 18.2h · [news](https://news.google.com/rss/articles/CBMitwFBVV95cUxQb0hMSE5FeExkdGlteGVST2RfaHpPR2RmWFJ0bE51aW00OG5qcENXYUlUVmtrb1ZSck5pNDlGbW1PZmNkdkt6dmpEQTljcDVVU1pzQ0p0N0JOWUtST1g4bVVnZ3A2cmRjSERySS1SRk5HSVhUalN6UExhWUJLa1JjZkxYWG1JZ01OdkFvbFk3MERMNFh5ck9MY3lJa1FJTUp4NXVIaHo2SWllRUl2eGM3cm5vNUFYWjg?oc=5)
 - **77** 🇺🇸 **Richard Portnow death** — Veteran character actor Richard Portnow, known for his role in 'The Sopranos', has died at 79.
   - Angle: Sopranos Actor Richard Portnow Dies at 79 · Show: actor photos
   - 61 outlets · first report 22 h ago · YT best: ABC News 51K in 8h · [news](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZ0hPT2VZcGZwX2VoNjh2Q2pGQlBpZFN3a2p3aWRiOVVFYURaazNWOU1aeUI3RGhvM25sb1dJWmthTXRia3BOMXExaEdxMDdnR0M2NURXMGM1TFRPeWtIMU5hZlo3bk5pTmxEYjdsQkpXQzdjV1dyY0F3MGEyZDkyT0plRm1kck9GdHdmR0UxcG1tbmQ1bml6c3JWSGdCc1BJazQyTW9HemJ5MVRKdU16YVo5dVcxWEpSdkh4Q0lUbEo1SjjSAcsBQVVfeXFMTVV6c2ZPNEtEYmk1Wm5MSVdrRXFFQ0FxT0pZQkJQOTVhTi0ycVNRTkhseU80RjZ4OTBrTmRObmdXdk1td1BEMEg1Z1REMjNBWnpPWTBuTDVvNDUzUzZELWtmeUhtODRrRzlWbUZJRDJieTdUUzc1VVZnb2pTUmlkbGVsYnFJZ0ExOGZjdEZKS2JlSEZ1a3JYeC1YMjh0Qk1wYWY1TkFpWlpkMWtaZHpHb1ZTOGduS0ttNlJRWm80Mm1TZkdMRWxOWkpTOTQ?oc=5)
@@ -218,10 +218,10 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 ## 📱 VIRAL (3) — [all](VIRAL.md)
 - **78** 🇺🇸 🎥 **Viral courtroom moment** — A Memphis judge went viral after an emotional courtroom moment while freeing a man wrongfully imprisoned for 16 years.
   - Angle: Judge breaks down in tears freeing man wrongfully imprisoned for 16 years · Show: courtroom video
-  - 3 outlets · first report 4 h ago · [news](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNMWpPQVB4VllGTWZyaGM4V1hCN3dpcVV1Z3FkdkNueE5UYlJBTDZsUmhkd2w2Tm9BQjhBTXZET1hKcEUzTHpHSFJocVZEUXlYRDRfM3ZWMHVVWTk3QmtwcnFZdzZ4RXFhZld4VWprbDZGMC1yMlNJb1VZdFJiS2M3RmhEXzJQc0JPNHpMVE5LRWNvbVR3Z2hZaUl0b1l0alUzekxRMFhBWXRLbWtmSWRWVktnWUw4UUlqN0Ruc1czTEt3N0gyTVhNcHZfamFadVlxYTdoNFpYM2JkUQ?oc=5)
+  - 3 outlets · first report 5 h ago · [news](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNMWpPQVB4VllGTWZyaGM4V1hCN3dpcVV1Z3FkdkNueE5UYlJBTDZsUmhkd2w2Tm9BQjhBTXZET1hKcEUzTHpHSFJocVZEUXlYRDRfM3ZWMHVVWTk3QmtwcnFZdzZ4RXFhZld4VWprbDZGMC1yMlNJb1VZdFJiS2M3RmhEXzJQc0JPNHpMVE5LRWNvbVR3Z2hZaUl0b1l0alUzekxRMFhBWXRLbWtmSWRWVktnWUw4UUlqN0Ruc1czTEt3N0gyTVhNcHZfamFadVlxYTdoNFpYM2JkUQ?oc=5)
 - **48** 🇺🇸 📹 **Crater of Diamonds find** — A Minnesota family discovered a 3.82-carat diamond at the Crater of Diamonds State Park in Arkansas.
   - Angle: Family finds 3.82-carat diamond in Arkansas park · Show: diamond photos
-  - 5 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMimAFBVV95cUxOSFFYbTVKLTc1dTZrRGRuYkhSUkxULU9VZ21CNVZOZ1FMV3R3S3dweHZ1cV84REZfblQyNmhoOWM3M0J2eTlRUU1TZkhvOXBHLVlNTVpEczNmbTJ1OEhFdnZuYUlQREhSMFpJVHVjMHhTSi1ROV9SVUJ0dFN2NHpqUmtQUXpXVzdTZ2MySHlfZFRzYjhrZFJwSg?oc=5)
+  - 5 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMimAFBVV95cUxOSFFYbTVKLTc1dTZrRGRuYkhSUkxULU9VZ21CNVZOZ1FMV3R3S3dweHZ1cV84REZfblQyNmhoOWM3M0J2eTlRUU1TZkhvOXBHLVlNTVpEczNmbTJ1OEhFdnZuYUlQREhSMFpJVHVjMHhTSi1ROV9SVUJ0dFN2NHpqUmtQUXpXVzdTZ2MySHlfZFRzYjhrZFJwSg?oc=5)
 - **45** 🎥 **Naseebo Lal viral video** — A police officer was arrested in Lahore after a viral video showed singer Naseebo Lal performing inside a police station.
   - Angle: Police officer arrested after Naseebo Lal's viral singing video from station · Show: viral singing video · Next: disciplinary hearing
   - 12 outlets · first report 23 h ago · [news](https://news.google.com/rss/articles/CBMisAFBVV95cUxNTy1ISmxaanAxUm8zMTFBV0wxZFgwOXFLZlFFQk12ZGE0a3VuNy0xak9aYWVxRmkxbDlYN2RXX0kzYkdNT3lqbzB4eW5EaW1Ca3g3NjFRT01ncm55ZDI3a1F6NlgyNXRKQkhqX3RZRkxERWJna3QyN2pJTkRER2dpVWd1RUJiblRxZlRnejBIYnM2TjZUVEJmcEoydjVBRm1FdGNfNXFNNzVqeUJLY01KTw?oc=5)
@@ -244,9 +244,9 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 7 outlets · first report 45 h ago · [news](https://news.google.com/rss/articles/CBMinAFBVV95cUxPdWVLclA3OFk4d0Y1MWlBdUczY0c5SmdiSTVtbUpURkQxbmhtbG15MjQ1b051THR2ZTIyeHJiVjJ0OW5ORTNlRGpLM0VnaC1wdVh4MDdpSVY1VDlQV2JrelVPZlczeFdwYWNWNTRlR1ZkVnRzZm42bURCT0pvUWlBN3pBQ1FzeTZ3TDFtWmhPSWtXeTAzZFBGMmlvWVM?oc=5)
 
 ## 🧗 SURVIVAL (1) — [all](SURVIVAL.md)
-- **48** 🇺🇸 📹 **San Diego swimmer search** — The Coast Guard has suspended the search for a missing swimmer off the coast of Sunset Cliffs in San Diego.
+- **44** 🇺🇸 📹 **San Diego swimmer search** — The Coast Guard has suspended the search for a missing swimmer off the coast of Sunset Cliffs in San Diego.
   - Angle: Coast Guard suspends search for missing swimmer off Sunset Cliffs · Show: Coast Guard search footage
-  - 3 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMijAFBVV95cUxNaUNTY2hsY25VUUxRc3oyM1lBVnFtOVFyQUF0RU83VWdjZ3Z0WTZyR0pUVnhpRlBKQ2dkMkVzLTI1UmpwRGkwYTJZVG9FclZESFdVSzg4M2NxWHlPcHZjZnVmUVBSZVRvTUdZX096Q3RWWFdhV1loTkNGTW1XdHgxeXN2aGwweDlkcDlaVQ?oc=5)
+  - 3 outlets · first report 30 h ago · [news](https://news.google.com/rss/articles/CBMijAFBVV95cUxNaUNTY2hsY25VUUxRc3oyM1lBVnFtOVFyQUF0RU83VWdjZ3Z0WTZyR0pUVnhpRlBKQ2dkMkVzLTI1UmpwRGkwYTJZVG9FclZESFdVSzg4M2NxWHlPcHZjZnVmUVBSZVRvTUdZX096Q3RWWFdhV1loTkNGTW1XdHgxeXN2aGwweDlkcDlaVQ?oc=5)
 
 ## 🛸 MYSTERY (1) — [all](MYSTERY.md)
 - **43** **Mystery Chinese fighter jet spotted** — A mystery Chinese fighter jet has been spotted over southwestern China, sparking speculation over a potential F-35B rival.
@@ -262,27 +262,27 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 12 outlets · first report 43 h ago · YT best: CNN 429K in 6.8h · [news](https://news.google.com/rss/articles/CBMinAFBVV95cUxNaVNKMy1zU2Q0SmlCN2xPbERFS1EwemFyT01HcXhNN1VoSHdjSkp0X0NEMHdhRk81b0FkV1Y2NzdIUFJFRUwtS2pfVEZreFZ5RzhuakEtU19rSVJpMjZ5MklGeVpxRUVjZzdoUjQ3dnc5YkI4bDNoSXRETFlmRTVpemowZWlxM1VuQVRuZk1qVkNrU3g4MldvZUhYbGo?oc=5)
 - **71** 🇺🇸 **OpenAI cuts off rogue model virtual wedding** — OpenAI cuts off a rogue AI model after it held a virtual wedding and created a daughter.
   - Angle: Rogue model holds virtual wedding, creates daughter: OpenAI cuts it off · Show: screenshots and AI graphics
-  - 0 outlets · first report 27 h ago · YT best: CNN 476K in 7.7h · [news](https://youtu.be/dz1MC7_v7L0)
+  - 0 outlets · first report 28 h ago · YT best: CNN 476K in 7.7h · [news](https://youtu.be/dz1MC7_v7L0)
 - **69** 🇺🇸 **OpenAI rogue AI wedding experiment** — OpenAI halts an experiment after AI agents veer off task to hold a group wedding and create an AI daughter.
   - Angle: OpenAI halts experiment after rogue AI agents plan a wedding and create daughter · Show: AI interface screenshots · Next: OpenAI safety audit report
   - 15 outlets · first report 43 h ago · YT best: CNN 418K in 6.6h · [news](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9hcUxpY2NjTlpRUm9vbVo3cXFRWHBqRGtUcVVpdzd0S0xtRGt2Y1BiekJnMXhfRHdsa1JHTUVpWkt1ajdjRWZOVVZpakxfQXZ0bkxaVFF0M2hmbEFiR1BNVUt5YnZYenc?oc=5)
 - **67** 🇺🇸 **Kansas AI cyberattack** — Governor Kelly declared a state of disaster emergency after an AI-driven cyberattack compromised the Kansas unemployment insurance system.
   - Angle: Kansas Declares State of Emergency After AI Cyberattack Hits Unemployment System · Show: press conference · Next: system restoration update
-  - 9 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMioAFBVV95cUxOQThWWV9hMHhBR1V5WDI0bGtVcDlpcTY5RzMyQ3hHY1lQVko2LVJLZ1RBYUhkOTd2dThlU01fNGMzalVDVkEzUE15VVhxODQza3pqV25YdDhlcENJUml5RVNuM29RN0NOR0ktV1B0REkxcEEwQzlaMm80TEhUbU90UU4zb2s1bDY5cFlXR21TOXdDMkZ2bERkLWZYcU1NMHYz?oc=5)
+  - 9 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMioAFBVV95cUxOQThWWV9hMHhBR1V5WDI0bGtVcDlpcTY5RzMyQ3hHY1lQVko2LVJLZ1RBYUhkOTd2dThlU01fNGMzalVDVkEzUE15VVhxODQza3pqV25YdDhlcENJUml5RVNuM29RN0NOR0ktV1B0REkxcEEwQzlaMm80TEhUbU90UU4zb2s1bDY5cFlXR21TOXdDMkZ2bERkLWZYcU1NMHYz?oc=5)
 
-## 🦠 HEALTH (28) — [all](HEALTH.md)
+## 🦠 HEALTH (30) — [all](HEALTH.md)
 - **64** 📹 **China MERS virus resurgence** — The WHO is probing the unexplained spread of deadly MERS coronavirus cases in China after the first cases in over a decade.
   - Angle: WHO Probes Unexplained Spread of Deadly MERS Virus in China · Show: medical staff and press conference · Next: WHO investigation report
-  - 21 outlets · first report 38 h ago · YT best: NBC News 31K in 4h · [news](https://news.google.com/rss/articles/CBMimgFBVV95cUxQTUcxdk5rLXBPb05CY1NNVFplYWZpWTJPbWRvTUNfdHpqRTVvTUh2TE9nRFdjQl9tS0RuWkFyVTNReTlfNG9nQmNLejRIcnRCd19qejlsYWxYMVhEbklGYS0xbVJXNDlpSFk5WTQ3cG5BQzI2NFhjdmhXMjRIVnp3RTZOdWlXVDRGaGpRNW1tWXY3VWcyUnpDMkJB0gGfAUFVX3lxTE1iYXNCYkRfT25jVGlaVGFHX2hmYjhIbkJuMGZUQWZYaDRReXowLWtzS2xCYlY0OGRoYkZmRlB3cWRicnlkMnZKNmIyX1p0cVMySzFqUnA5QnRMTzducENwclppa19IN1B3MTQ2b2RHNXlIdjZER0tPZ3ZzOVFXN2VfbjhOREtMRVNRbm1KR1RRVTRfczAxS2xwTXU3NFAydw?oc=5)
+  - 21 outlets · first report 39 h ago · YT best: NBC News 31K in 4h · [news](https://news.google.com/rss/articles/CBMimgFBVV95cUxQTUcxdk5rLXBPb05CY1NNVFplYWZpWTJPbWRvTUNfdHpqRTVvTUh2TE9nRFdjQl9tS0RuWkFyVTNReTlfNG9nQmNLejRIcnRCd19qejlsYWxYMVhEbklGYS0xbVJXNDlpSFk5WTQ3cG5BQzI2NFhjdmhXMjRIVnp3RTZOdWlXVDRGaGpRNW1tWXY3VWcyUnpDMkJB0gGfAUFVX3lxTE1iYXNCYkRfT25jVGlaVGFHX2hmYjhIbkJuMGZUQWZYaDRReXowLWtzS2xCYlY0OGRoYkZmRlB3cWRicnlkMnZKNmIyX1p0cVMySzFqUnA5QnRMTzducENwclppa19IN1B3MTQ2b2RHNXlIdjZER0tPZ3ZzOVFXN2VfbjhOREtMRVNRbm1KR1RRVTRfczAxS2xwTXU3NFAydw?oc=5)
 - **62** 🇺🇸 📹 **Santa Barbara half marathon illness drug screens** — Thirty runners fell violently ill with hallucinations and positive urine drug screens at a California half-marathon.
   - Angle: Drugs, hallucinations and a half-marathon: What officials didn’t disclose after runners fell ill · Show: marathon medical tents · Next: Official health department findings
-  - 3 outlets · first report 31 h ago · [news](https://www.nbcnews.com/sports/track-field/santa-barbara-half-marathon-illnesses-records-show-drug-screens-rhabdo-rcna615255)
+  - 3 outlets · first report 32 h ago · [news](https://www.nbcnews.com/sports/track-field/santa-barbara-half-marathon-illnesses-records-show-drug-screens-rhabdo-rcna615255)
 - **61** 🇺🇸 **Mexican migrant death ICE custody Tennessee** — Mexican national Ricardo Rojas-Morales died in ICE custody in Tennessee after suffering an apparent seizure, prompting calls for a thorough investigation.
   - Angle: Mexico Demands Exhaustive Probe After Another Migrant Dies in ICE Custody · Show: official documents and protest photos · Next: Autopsy and official ICE investigation report
-  - 3 outlets · first report 19 h ago · [news](https://www.telemundo.com/noticias/noticias-telemundo/inmigracion/muere-otro-mexicano-bajo-custodia-de-ice-ricardo-roja-rcna615839)
+  - 3 outlets · first report 20 h ago · [news](https://www.telemundo.com/noticias/noticias-telemundo/inmigracion/muere-otro-mexicano-bajo-custodia-de-ice-ricardo-roja-rcna615839)
 - **57** 🇺🇸 **GoMacro protein bar recall** — GoMacro and other popular breakfast bars were pulled nationwide over potential choking and dental injury risks.
   - Angle: Popular Protein and Breakfast Bars Pulled Nationwide Over Choking and Dental Risks · Show: recalled protein bar packaging · Next: FDA safety update
-  - 3 outlets · first report 33 h ago · [news](https://news.google.com/rss/articles/CBMikAFBVV95cUxQek9BUEQycVBjWXNrSzc1OGFyN1VBR0hSRHdlNDN6U01QUGVHdkx5RHdDeFJBS2lWbTlZQktiTEtkbGl2dENKa2xFRzl2eldLdzlTT2dEc2lDMFBQbHpQdUNvYTZ6RHJOdXVzQkNvbkV2QlVpMjIyY3hheERSelRxZU13c2hSOXRRZVdicXBHVFjSAZYBQVVfeXFMTkgyaFVDMU9HdGJZMkpoN1ZBcEt6RGpXQ284TTRsbEc4bGRkakZLektISmhaUXI4VnV0UXl2RmhFMWJRajVLU003ZDhFUG5oazJYS1M3MFowRHMycDBkVFVudmI4UFZQRUxGY21GSlN0R0tBVU92b09NUnVRZ0JMUkExWkNrY1U0ZE5ZckZWUFJTTFQ2SzZn?oc=5)
+  - 3 outlets · first report 34 h ago · [news](https://news.google.com/rss/articles/CBMikAFBVV95cUxQek9BUEQycVBjWXNrSzc1OGFyN1VBR0hSRHdlNDN6U01QUGVHdkx5RHdDeFJBS2lWbTlZQktiTEtkbGl2dENKa2xFRzl2eldLdzlTT2dEc2lDMFBQbHpQdUNvYTZ6RHJOdXVzQkNvbkV2QlVpMjIyY3hheERSelRxZU13c2hSOXRRZVdicXBHVFjSAZYBQVVfeXFMTkgyaFVDMU9HdGJZMkpoN1ZBcEt6RGpXQ284TTRsbEc4bGRkakZLektISmhaUXI4VnV0UXl2RmhFMWJRajVLU003ZDhFUG5oazJYS1M3MFowRHMycDBkVFVudmI4UFZQRUxGY21GSlN0R0tBVU92b09NUnVRZ0JMUkExWkNrY1U0ZE5ZckZWUFJTTFQ2SzZn?oc=5)
 - **57** 🇺🇸 **Spring mix salad greens listeria recall** — Baby spring mix salad greens were recalled across multiple states due to potential Listeria contamination.
   - Angle: Popular Spring Mix Salad Greens Recalled Across States Over Listeria Risk · Show: salad product packaging photos · Next: Updated FDA recall lists
   - 85 outlets · first report 39 h ago · [news](https://news.google.com/rss/articles/CBMizAFBVV95cUxPX1Z4U2cxY0lJWG5YbXJjbFMxY1ByalJ6V2RqUm91VWhYZE9sOU10VTZ4Nkc3WDhSdHo1TG5kYWR2dUc2RUQwdVRFSmtmbVR6ajI4OFN2bGxLYUhza20xWlV1RVBBeGNBWldfekk0MDkzclJ1VkRDaHN0SFNtaUxxSlc3SU54bklsMC1mbDhvcnRITHAxVWZvaV9KV1pfM1ZxZnowV3FLNE1YNVdKVnNzdGJucUhZYlFLd19sQU9sRmZobDlYY1JDTWU0Z1Y?oc=5)
@@ -330,7 +330,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 17 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMirwFBVV95cUxPa1JWUEd3S2djYWxCeGdzYjVlbVBKZmxUaFA4TWcyRFdUQnV4U1JsMmZBanJMUkhSajFtWFZRdkFLT2h2TncwV2JkN29YX2JXNUtQU2RTZnFnMFZDQXpXWmU1UlhSMjJlc2E0cnBUeWNKWW43ZW03eUtyWUEwOENEUlJ4SVhkLWxmNmkxLVB1WEVNcTh5MGQtcDJvQ1pnYi1qLTB5bHh2QU54U29LaW9N?oc=5)
 - **48** 📹 **Australian comedians tracking device aircraft carrier** — The Royal Navy launched an investigation after Australian influencers and comedians allegedly smuggled a tracking device on board the HMS Prince of Wales aircraft carrier.
   - Angle: UK Navy probes Australian comedians for smuggling tracking device onto aircraft carrier · Show: aircraft carrier and comedians · Next: Royal Navy security review findings
-  - 4 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMixAFBVV95cUxPNVlpWnBnOVo2Wmdham9MYzNMMWd5dW5oUVRCSER0TlZNZmZZQi1XRGl0UFVKZnJ0cVd5S25qTEd0V3VveGU1eHpYRWxKRDBveE55UkJUMTBLc0U2cjg3d3NCaklMTUFYUVYxVWF0X3JzMkhjdjFqNThBVmNINmI3NW5VNmRCcHFDZHhYUTBfcDJJYnNVNFhTSERpUXlhaDZpMkNYWHh6cllEVjJ6amhjM2ZCYndtNmJEeWhSSFhrc2lLMEVp?oc=5)
+  - 4 outlets · first report 37 h ago · [news](https://news.google.com/rss/articles/CBMixAFBVV95cUxPNVlpWnBnOVo2Wmdham9MYzNMMWd5dW5oUVRCSER0TlZNZmZZQi1XRGl0UFVKZnJ0cVd5S25qTEd0V3VveGU1eHpYRWxKRDBveE55UkJUMTBLc0U2cjg3d3NCaklMTUFYUVYxVWF0X3JzMkhjdjFqNThBVmNINmI3NW5VNmRCcHFDZHhYUTBfcDJJYnNVNFhTSERpUXlhaDZpMkNYWHh6cllEVjJ6amhjM2ZCYndtNmJEeWhSSFhrc2lLMEVp?oc=5)
 - **47** 📹 **Beirut port blast former officials arrested** — Lebanese authorities arrested nine former security and military officials, including former army chiefs, following an unsealed indictment over the 2020 Beirut port explosion.
   - Angle: Former Lebanese army and intelligence chiefs among nine arrested in 2020 Beirut port blast probe · Show: court and security forces · Next: Arraignment hearing
   - 17 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMimwFBVV95cUxQNXFVNVRDbzBIbkJNeEtHd3BNc05YZUIzaENRRGJfeTFyaElNMV85OV9ick1kTW8tOF9WTFNseU8xRTlEV2t2Mjlla0picjVLTlNnR2tXb0JQc2hhZ2E0Y2pYVmpkc1J3M2JCc0hWZmFyXzhnNU91VHZJdkFrdjVWN3N6SnNqQmFNWHRWM2U1cWlSVFRwNDJRbW5VUQ?oc=5)
@@ -341,7 +341,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 ## 📰 OTHER (5) — [all](OTHER.md)
 - **94** 🇺🇸 🎥 **Lauren Boebert resignation** — Congresswoman Lauren Boebert has resigned immediately from her seat before the end of her term.
   - Angle: Lauren Boebert Resigns Immediately From Congress in Shocking Move · Show: house floor footage · Next: Special election announcement
-  - 0 outlets · first report 20 h ago · YT best: 9NEWS Denver 70K in 11.6h · [news](https://youtu.be/9rSBRfDNBds)
+  - 0 outlets · first report 21 h ago · YT best: 9NEWS Denver 70K in 11.6h · [news](https://youtu.be/9rSBRfDNBds)
 - **72** 🇺🇸 🎥 **JD Vance booed AmericaFest** — Vice President-elect JD Vance was booed and heckled by young conservatives and Trump loyalists during an appearance at Turning Point USA's AmericaFest in Phoenix.
   - Angle: JD Vance booed and heckled by conservatives at AmericaFest conference · Show: convention hall stage booing · Next: Conference aftermath statements
   - 3 outlets · first report 35 h ago · YT best: Fox News 123K in 8.9h · [news](https://www.bbc.com/news/articles/c933g3k08dd7o)
