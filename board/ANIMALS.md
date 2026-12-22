@@ -1,23 +1,23 @@
-# News board — Wed 23 Dec 00:07 Vilnius
+# News board — Wed 23 Dec 00:36 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## ANIMALS
 - **67** 🇺🇸 **New Mexico dog attack** — A 49-year-old doctor was mauled to death by a pack of feral dogs while on a morning run in New Mexico.
   - Angle: Rural doctor mauled to death by pack of wild dogs in New Mexico · Show: victim photo
-  - 5 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMirAFBVV95cUxNU2pQTi1XOTdBYnk1TFoyMEJGbDBfNGVTTnNlT1FQQkE1eW1zOWlPRlVPeWhyMFFERkRfYi1WTnBQYjBpb2I2UWFTRFdRQmNkSEswZ05FYlc5RzB3dEQ2bjZ0dlRRbWNjZU9oYi1jdHRmVkxsTHlmVkljYlc5RDJ4dEFGeDg4RkVSZENkbVNYNy1NNno0cDFGLU9USktzdVRSaGhNVWQ2ZkhqbVRq?oc=5)
+  - 5 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMirAFBVV95cUxNU2pQTi1XOTdBYnk1TFoyMEJGbDBfNGVTTnNlT1FQQkE1eW1zOWlPRlVPeWhyMFFERkRfYi1WTnBQYjBpb2I2UWFTRFdRQmNkSEswZ05FYlc5RzB3dEQ2bjZ0dlRRbWNjZU9oYi1jdHRmVkxsTHlmVkljYlc5RDJ4dEFGeDg4RkVSZENkbVNYNy1NNno0cDFGLU9USktzdVRSaGhNVWQ2ZkhqbVRq?oc=5)
 - **64** 🇺🇸 📹 **Central Coast dog attack two girls** — Two young girls, ages 2 and 4, suffered serious injuries after being mauled by a relative's dog at a family home, with one child airlifted to the hospital.
   - Angle: Two Young Girls Mauled by Relative's Dog in Horror Attack Days Before Christmas · Show: emergency response hospital · Next: Condition update from hospital
-  - 7 outlets · first report 46 h ago · [news](https://news.google.com/rss/articles/CBMinAFBVV95cUxPdWVLclA3OFk4d0Y1MWlBdUczY0c5SmdiSTVtbUpURkQxbmhtbG15MjQ1b051THR2ZTIyeHJiVjJ0OW5ORTNlRGpLM0VnaC1wdVh4MDdpSVY1VDlQV2JrelVPZlczeFdwYWNWNTRlR1ZkVnRzZm42bURCT0pvUWlBN3pBQ1FzeTZ3TDFtWmhPSWtXeTAzZFBGMmlvWVM?oc=5)
+  - 7 outlets · first report 47 h ago · [news](https://news.google.com/rss/articles/CBMinAFBVV95cUxPdWVLclA3OFk4d0Y1MWlBdUczY0c5SmdiSTVtbUpURkQxbmhtbG15MjQ1b051THR2ZTIyeHJiVjJ0OW5ORTNlRGpLM0VnaC1wdVh4MDdpSVY1VDlQV2JrelVPZlczeFdwYWNWNTRlR1ZkVnRzZm42bURCT0pvUWlBN3pBQ1FzeTZ3TDFtWmhPSWtXeTAzZFBGMmlvWVM?oc=5)
 - **61** 🇺🇸 **Navajo Nation doctor killed by feral dogs** — The FBI confirmed that the mysterious death of a beloved doctor on the Navajo Nation was caused by an attack by feral dogs.
   - Angle: FBI confirms feral dogs caused mysterious death of beloved doctor on the Navajo Nation · Show: FBI and tribal police scene photos · Next: Tribal stray animal control policy hearing
-  - 4 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMioAFBVV95cUxOdXRxZDFDYUFwUkJjQTJHcHJBVVJ0Qm9NLVI0VmRHYVBTaWFFaE8weG1DbldyeGlLRWlvTlhSdWtfT0hTZ1NKVC1RRkhSTWFxdkhqc1RESm5neGtHUFNTdFMxUUF1dG1yUFNNalYxVldJWXZfbUNIdFhhWmMzSUotUTgyMFp3WElEMVBVcjJQS2xUREtoMjZXdFZCY3Y0LUxq?oc=5)
+  - 4 outlets · first report 30 h ago · [news](https://news.google.com/rss/articles/CBMioAFBVV95cUxOdXRxZDFDYUFwUkJjQTJHcHJBVVJ0Qm9NLVI0VmRHYVBTaWFFaE8weG1DbldyeGlLRWlvTlhSdWtfT0hTZ1NKVC1RRkhSTWFxdkhqc1RESm5neGtHUFNTdFMxUUF1dG1yUFNNalYxVldJWXZfbUNIdFhhWmMzSUotUTgyMFp3WElEMVBVcjJQS2xUREtoMjZXdFZCY3Y0LUxq?oc=5)
 - **61** 🇺🇸 **Navajo Nation dog attack** — A family doctor was mauled to death by stray dogs on the Navajo Nation, renewing concerns about feral dog populations.
   - Angle: Navajo Nation Doctor Mauled to Death by Stray Dogs · Show: photos · Next: official investigation report
-  - 5 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMiswFBVV95cUxOUllmMms2RnJWZHlLYzZESHJsd2c5RHdQcjJ1ZGdrMWpDaGM5QXJySEZndFZlTWthUzdTT0NlN0NCS2NIYVRBbDh6dndtY2hHWnU0dlRZM0d1VzhXN3BTbjByT2FNNE1hLTRLNTFocW1IRkJYOWFEbzdkQzczNkxGVkVuUzV4eWdUSTlFYU01VkxlRlp3cFZFYlVXREhqOUpuR2RPWWF6QnRaZUQtNlE5UmkxNA?oc=5)
+  - 5 outlets · first report 30 h ago · [news](https://news.google.com/rss/articles/CBMiswFBVV95cUxOUllmMms2RnJWZHlLYzZESHJsd2c5RHdQcjJ1ZGdrMWpDaGM5QXJySEZndFZlTWthUzdTT0NlN0NCS2NIYVRBbDh6dndtY2hHWnU0dlRZM0d1VzhXN3BTbjByT2FNNE1hLTRLNTFocW1IRkJYOWFEbzdkQzczNkxGVkVuUzV4eWdUSTlFYU01VkxlRlp3cFZFYlVXREhqOUpuR2RPWWF6QnRaZUQtNlE5UmkxNA?oc=5)
 - **58** 🇺🇸 📹 **Two children mauled by family dog in Central Coast** — Two young girls, ages 2 and 4, suffered serious injuries and were rushed to the hospital after being mauled by a relative's dog on the Central Coast.
   - Angle: Two little girls mauled by relative's dog days before Christmas · Show: hospital and scene aerials
-  - 7 outlets · first report 46 h ago · [news](https://news.google.com/rss/articles/CBMinAFBVV95cUxPdWVLclA3OFk4d0Y1MWlBdUczY0c5SmdiSTVtbUpURkQxbmhtbG15MjQ1b051THR2ZTIyeHJiVjJ0OW5ORTNlRGpLM0VnaC1wdVh4MDdpSVY1VDlQV2JrelVPZlczeFdwYWNWNTRlR1ZkVnRzZm42bURCT0pvUWlBN3pBQ1FzeTZ3TDFtWmhPSWtXeTAzZFBGMmlvWVM?oc=5)
+  - 7 outlets · first report 47 h ago · [news](https://news.google.com/rss/articles/CBMinAFBVV95cUxPdWVLclA3OFk4d0Y1MWlBdUczY0c5SmdiSTVtbUpURkQxbmhtbG15MjQ1b051THR2ZTIyeHJiVjJ0OW5ORTNlRGpLM0VnaC1wdVh4MDdpSVY1VDlQV2JrelVPZlczeFdwYWNWNTRlR1ZkVnRzZm42bURCT0pvUWlBN3pBQ1FzeTZ3TDFtWmhPSWtXeTAzZFBGMmlvWVM?oc=5)
 - **54** 📹 **Polar bears shot dead in Iceland** — Two polar bears, likely a mother and cub, came ashore in Iceland and were shot and killed by police.
   - Angle: Two Polar Bears Shot Dead After Rare Sighting In Iceland · Show: aftermath and police photos
   - 17 outlets · first report 40 h ago · [news](https://news.google.com/rss/articles/CBMif0FVX3lxTE9kbi1lbEh6bG9oUVVLUzkwc1pOTDdudFNvbHNjQmlEZkF4LVV0WVJTVXJ0QldTbmF1Ri04bDRYQkpjWHVIZWZYLWMzUzAyVWlvZkZpVGZWNUQzaWRJaWhTbGhvVGc0ZVZmQ2VEN1RvM19jWWU5RGhLLXNnbDdwVzg?oc=5)
@@ -32,13 +32,13 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 5 outlets · first report 42 h ago · [news](https://news.google.com/rss/articles/CBMinAFBVV95cUxPdWVLclA3OFk4d0Y1MWlBdUczY0c5SmdiSTVtbUpURkQxbmhtbG15MjQ1b051THR2ZTIyeHJiVjJ0OW5ORTNlRGpLM0VnaC1wdVh4MDdpSVY1VDlQV2JrelVPZlczeFdwYWNWNTRlR1ZkVnRzZm42bURCT0pvUWlBN3pBQ1FzeTZ3TDFtWmhPSWtXeTAzZFBGMmlvWVM?oc=5)
 - **53** 🇺🇸 **Children mauled by family dog** — Two young girls, ages 2 and 4, suffered serious injuries after being mauled by a relative's dog, with the 4-year-old airlifted to the hospital.
   - Angle: Two young girls severely mauled by relative's dog days before Christmas · Show: family photos and hospital · Next: Condition update on hospitalized children
-  - 5 outlets · first report 46 h ago · [news](https://news.google.com/rss/articles/CBMinAFBVV95cUxPdWVLclA3OFk4d0Y1MWlBdUczY0c5SmdiSTVtbUpURkQxbmhtbG15MjQ1b051THR2ZTIyeHJiVjJ0OW5ORTNlRGpLM0VnaC1wdVh4MDdpSVY1VDlQV2JrelVPZlczeFdwYWNWNTRlR1ZkVnRzZm42bURCT0pvUWlBN3pBQ1FzeTZ3TDFtWmhPSWtXeTAzZFBGMmlvWVM?oc=5)
+  - 5 outlets · first report 47 h ago · [news](https://news.google.com/rss/articles/CBMinAFBVV95cUxPdWVLclA3OFk4d0Y1MWlBdUczY0c5SmdiSTVtbUpURkQxbmhtbG15MjQ1b051THR2ZTIyeHJiVjJ0OW5ORTNlRGpLM0VnaC1wdVh4MDdpSVY1VDlQV2JrelVPZlczeFdwYWNWNTRlR1ZkVnRzZm42bURCT0pvUWlBN3pBQ1FzeTZ3TDFtWmhPSWtXeTAzZFBGMmlvWVM?oc=5)
 - **53** 🇺🇸 **Dog attack on two girls** — Two young girls ages 2 and 4 suffered serious injuries after being mauled by a relative's dog just days before Christmas.
   - Angle: Two Little Girls Mauled by Family Dog Days Before Christmas · Show: aerial hospital footage
-  - 7 outlets · first report 46 h ago · [news](https://news.google.com/rss/articles/CBMinAFBVV95cUxPdWVLclA3OFk4d0Y1MWlBdUczY0c5SmdiSTVtbUpURkQxbmhtbG15MjQ1b051THR2ZTIyeHJiVjJ0OW5ORTNlRGpLM0VnaC1wdVh4MDdpSVY1VDlQV2JrelVPZlczeFdwYWNWNTRlR1ZkVnRzZm42bURCT0pvUWlBN3pBQ1FzeTZ3TDFtWmhPSWtXeTAzZFBGMmlvWVM?oc=5)
+  - 7 outlets · first report 47 h ago · [news](https://news.google.com/rss/articles/CBMinAFBVV95cUxPdWVLclA3OFk4d0Y1MWlBdUczY0c5SmdiSTVtbUpURkQxbmhtbG15MjQ1b051THR2ZTIyeHJiVjJ0OW5ORTNlRGpLM0VnaC1wdVh4MDdpSVY1VDlQV2JrelVPZlczeFdwYWNWNTRlR1ZkVnRzZm42bURCT0pvUWlBN3pBQ1FzeTZ3TDFtWmhPSWtXeTAzZFBGMmlvWVM?oc=5)
 - **52** 📹 **Polar bears killed in Iceland** — Icelandic authorities shot and killed two polar bears, believed to be a mother and cub, after they drifted ashore and posed a danger.
   - Angle: Rare Sighting Ends as Authorities Shoot and Kill Two Polar Bears in Iceland · Show: polar bears footage · Next: Wildlife authority report on polar bear origin
-  - 19 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMingFBVV95cUxNNFFrSi1fVV9rMmNrdXZsVXRzdERyejlRcWlJT0Zzcm5WZmtmNmJjMURrUFNVNWhlUHFFRkZaelVOZ18zMURvMHRvcUNIcGdMVW9sbEN0dlRyMlBHM3ZGc1Z5cGFEb3VzMXhKaGd5MVJCSURST1M2OGNKbURFTTY4endteWNQQ0FOSmJHREJSVFhJZWVpQmpXMEZzRlVEQQ?oc=5)
+  - 19 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMingFBVV95cUxNNFFrSi1fVV9rMmNrdXZsVXRzdERyejlRcWlJT0Zzcm5WZmtmNmJjMURrUFNVNWhlUHFFRkZaelVOZ18zMURvMHRvcUNIcGdMVW9sbEN0dlRyMlBHM3ZGc1Z5cGFEb3VzMXhKaGd5MVJCSURST1M2OGNKbURFTTY4endteWNQQ0FOSmJHREJSVFhJZWVpQmpXMEZzRlVEQQ?oc=5)
 - **50** 📹 **Iceland polar bear incident** — Two polar bears were shot and killed by authorities in Iceland after coming ashore.
   - Angle: Two polar bears killed in Iceland after rare sighting · Show: polar bears
   - 22 outlets · first report 46 h ago · [news](https://news.google.com/rss/articles/CBMif0FVX3lxTE9kbi1lbEh6bG9oUVVLUzkwc1pOTDdudFNvbHNjQmlEZkF4LVV0WVJTVXJ0QldTbmF1Ri04bDRYQkpjWHVIZWZYLWMzUzAyVWlvZkZpVGZWNUQzaWRJaWhTbGhvVGc0ZVZmQ2VEN1RvM19jWWU5RGhLLXNnbDdwVzg?oc=5)
@@ -50,10 +50,10 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 3 outlets · first report 31 h ago · [news](https://www.cbsnews.com/news/polar-bears-killed-iceland-likely-mother-cub/)
 - **47** 🇺🇸 **New US land mammal discovery** — Scientists discover a tiny shrew, marking the first new US land mammal found in 80 years.
   - Angle: Scientists Discover First New US Land Mammal in 80 Years · Show: tiny shrew photos
-  - 4 outlets · first report 45 h ago · [news](https://news.google.com/rss/articles/CBMipgFBVV95cUxQcWpaajlpaTBJSjhBVDB6UXJFTS03V1o2RnBsNG9CVjcyY19FV2ZZODVqZXM2d2EtclhFR1J2RWh6cXVRWjlOMXNkV19OYTgzYjRHWUduMEVRejVGTzhFSkZhUVkzeENTU3NKOEpXR0hJZlJvWTN5clowaGcyUzJmYlFpUkhXOU9qTXJRajYxcjZzcTQyNjB4SU1YOFMtYnloRzh3TXlB?oc=5)
+  - 4 outlets · first report 46 h ago · [news](https://news.google.com/rss/articles/CBMipgFBVV95cUxQcWpaajlpaTBJSjhBVDB6UXJFTS03V1o2RnBsNG9CVjcyY19FV2ZZODVqZXM2d2EtclhFR1J2RWh6cXVRWjlOMXNkV19OYTgzYjRHWUduMEVRejVGTzhFSkZhUVkzeENTU3NKOEpXR0hJZlJvWTN5clowaGcyUzJmYlFpUkhXOU9qTXJRajYxcjZzcTQyNjB4SU1YOFMtYnloRzh3TXlB?oc=5)
 - **47** 🇺🇸 **New US land mammal discovered** — Scientists announced the discovery of a tiny shrew, marking the first new US land mammal discovered in decades.
   - Angle: Scientists Discover First New U.S. Land Mammal in Decades · Show: tiny shrew photo
-  - 4 outlets · first report 45 h ago · [news](https://news.google.com/rss/articles/CBMipgFBVV95cUxQcWpaajlpaTBJSjhBVDB6UXJFTS03V1o2RnBsNG9CVjcyY19FV2ZZODVqZXM2d2EtclhFR1J2RWh6cXVRWjlOMXNkV19OYTgzYjRHWUduMEVRejVGTzhFSkZhUVkzeENTU3NKOEpXR0hJZlJvWTN5clowaGcyUzJmYlFpUkhXOU9qTXJRajYxcjZzcTQyNjB4SU1YOFMtYnloRzh3TXlB?oc=5)
+  - 4 outlets · first report 46 h ago · [news](https://news.google.com/rss/articles/CBMipgFBVV95cUxQcWpaajlpaTBJSjhBVDB6UXJFTS03V1o2RnBsNG9CVjcyY19FV2ZZODVqZXM2d2EtclhFR1J2RWh6cXVRWjlOMXNkV19OYTgzYjRHWUduMEVRejVGTzhFSkZhUVkzeENTU3NKOEpXR0hJZlJvWTN5clowaGcyUzJmYlFpUkhXOU9qTXJRajYxcjZzcTQyNjB4SU1YOFMtYnloRzh3TXlB?oc=5)
 - **47** 🇺🇸 **Orphaned right whale Calvin gives birth** — Calvin, a North Atlantic right whale orphaned by a ship strike years ago, has given birth to her fifth calf, marking one of five newborns recorded in NOAA's 2027 season.
   - Angle: Orphaned right whale Calvin gives birth to fifth calf in NOAA season · Show: whale and calf aerial photos · Next: NOAA calving season updates
   - 4 outlets · first report 47 h ago · [news](https://news.google.com/rss/articles/CBMiY0FVX3lxTE56bWNSd01qV3FiREh2S0N4M19DT2poTEM1RkROdWNNU2pZOC1PeEl3VFB1TDVkRndtX1Q5cUhPSUtWUko4ME9XbnNzZ3RsTkZQcEVzWXlpVXlNa3VVc3V2X0E5dw?oc=5)
