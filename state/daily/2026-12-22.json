@@ -1,5 +1,5 @@
 {
- "ai_calls": 315,
+ "ai_calls": 320,
  "alerts": [],
  "blocked": [
   {
@@ -271,6 +271,16 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Record 13 Ships Attacked In A Single Week Around Strait Of Hormuz And Gulf"
+  },
+  {
+   "conf": 95,
+   "reason": "Directly linked to US naval blockade and sanctions against Iran.",
+   "title": "Iran Turns to Caspian Trade Route as US Tries to Expand Blockade"
+  },
+  {
+   "conf": 80,
+   "reason": "Military buildup in Greenland by US and Denmark.",
+   "title": "Greenland Wants Prosperity Payoff from US and Danish Military Buildup"
   }
  ],
  "items": [
@@ -1141,6 +1151,62 @@
    "story": "lam-dong-cargo-ship-sinking",
    "title": "Lam Dong province promptly provided assistance to two fishing boats that sank after being hit by large waves.",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "road-collision-shapadu",
+   "title": "Man killed, wife and infant son injured in car-tanker crash on Shapadu Highway",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "chuuk-lagoon-wrecks",
+   "title": "Jacques Cousteau Made the 1944 Chuuk Lagoon Wrecks Famous, and Some Sailors Who Went Down with Them Are Still on Board",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "charles-lightoller-dunkirk",
+   "title": "Titanic Survivor Who Returned as a Hero at Dunkirk Charles Lightollers Incredible Story(720P_HD)",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "kodiak-pier-upgrade",
+   "title": "Coast Guard Adds $60 Million to Kodiak Pier Upgrade for Arctic Security Cutters",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "vard-cable-layer-order",
+   "title": "Vard Books $320M-Plus Order for Two Cable Layers from NCT Offshore",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "inheritance-fraud-case",
+   "title": "Caretaker accused of draining disabled man's $330K inheritance to buy cryptocurrency",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "yacht-deliveries-2027",
+   "title": "The biggest yacht deliveries to look out for in 2027",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "statue-of-liberty-boat-capsizing",
+   "title": "Manuel Hernandez expected to plead guilty in deadly Statue of Liberty boat capsizing",
+   "us": true
   }
  ],
  "morning_sent": true,
