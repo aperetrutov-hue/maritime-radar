@@ -153,34 +153,85 @@ def prefilter(items, max_age_h):
         out.append(it)
     return out
 
+# ---------- run clock (2026-12-22: runs hit GitHub's 20-min job timeout, were cancelled and saved nothing) ----------
+# RADAR_JOB_START (set by alerts.yml at the start of the job) makes radar.py and ytwatch.py share one clock;
+# without it the clock starts with this process.
+START = float(os.environ.get("RADAR_JOB_START") or time.time())
+_LATE = set()
+def time_left(): return START + CFG.get("run_deadline_min", 15) * 60 - time.time()
+def past_deadline(where):
+    """True once the run's time is used: no new AI call starts, the run saves and ends. One log line per place."""
+    if time_left() > 0: return False
+    if where not in _LATE: _LATE.add(where); print(f"run deadline ({CFG.get('run_deadline_min', 15)} min): {where} stops here, saving")
+    return True
+
+def pacific_day(): return datetime.now(ZoneInfo("America/Los_Angeles")).date().isoformat()  # Google quotas reset at Pacific midnight
+
 # ---------- Gemini ----------
 class AIError(Exception): pass
+class AIQuota(AIError): pass  # 2026-12-22: no model has quota left (or the run deadline passed): fail at once, never wait
 DEAD = set()  # keys that were refused in this run: the run ends red so GitHub emails the owner
 
+def quota_429(r):
+    """A 429 body -> (per_day, retry_seconds). Per day = QuotaFailure quotaId with "PerDay" or the message says so."""
+    try: err = r.json().get("error") or {}
+    except ValueError: err = {}
+    per_day, wait = "per day" in str(err.get("message", "")).lower(), None
+    for d in err.get("details") or []:
+        if not isinstance(d, dict): continue
+        if any("PerDay" in str(v.get("quotaId", "")) for v in d.get("violations") or [] if isinstance(v, dict)): per_day = True
+        m = re.fullmatch(r"([\d.]+)s", str(d.get("retryDelay") or ""))
+        if m: wait = float(m.group(1))
+    return per_day, wait
+
 def gemini(prompt, day):
-    if day["ai_calls"] >= CFG["gemini_max_calls_per_day"]: raise AIError("daily AI budget used")
+    # 2026-12-22: each model has its own free DAILY quota (500 requests, Pacific day). A per-day 429 marks the model
+    # used up until its RetryInfo delay passes (state/ai_quota.json) and the next model is tried at once, no sleep;
+    # used-up models are skipped up front. The old 8/16/24 s waits x 3 models x 2 tries made every run pass 20 min.
+    if past_deadline("AI"): raise AIQuota("run deadline passed")
+    q = load("ai_quota.json", {})
+    if q.get("day") != pacific_day(): q.update(day=pacific_day(), n=0, sent={})
+    if q["n"] >= CFG["gemini_max_calls_per_day"]: raise AIQuota("daily AI budget used")
     key = os.environ.get("GEMINI_API_KEY")
     if not key: raise AIError("no GEMINI_API_KEY")
     body = {"contents": [{"parts": [{"text": prompt}]}],
             "generationConfig": {"responseMimeType": "application/json", "temperature": 0.2, "maxOutputTokens": 32768}}
+    now = lambda: datetime.now(timezone.utc)
+    out = q.setdefault("exhausted", {})
+    for m_ in [m_ for m_, u in out.items() if parse(u) <= now()]: out.pop(m_)
+    models = [m_ for m_ in CFG["gemini_models"] if m_ not in out]
+    if not models: raise AIQuota("every model's daily quota is used: " + ", ".join(f"{m_} until {u[11:16]}Z" for m_, u in out.items()))
     last = None
-    for model in CFG["gemini_models"]:
-        for attempt in range(3):
-            day["ai_calls"] += 1
-            try:
-                r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
-                                  headers={"x-goog-api-key": key}, json=body, timeout=120)
-                if r.status_code == 429 or r.status_code >= 500:
-                    last = f"{model} HTTP {r.status_code}"; time.sleep(8 * (attempt + 1)); continue
-                if r.status_code != 200:
-                    last = f"{model} HTTP {r.status_code}: {r.text[:200]}"
-                    if r.status_code in (401, 403): DEAD.add("GEMINI_API_KEY")
-                    break
-                txt = "".join(p.get("text", "") for p in r.json()["candidates"][0]["content"]["parts"])
-                txt = re.sub(r"^```(json)?|```$", "", txt.strip()).strip()
-                return json.loads(txt)
-            except (requests.RequestException, KeyError, ValueError) as ex:
-                last = f"{model}: {ex}"; time.sleep(4)
+    try:
+        for model in models:
+            for attempt in range(2):
+                if q["n"] >= CFG["gemini_max_calls_per_day"]: raise AIQuota("daily AI budget used")
+                q["n"] += 1; q["sent"][model] = q["sent"].get(model, 0) + 1; day["ai_calls"] = day.get("ai_calls", 0) + 1  # sent requests only
+                try:
+                    r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
+                                      headers={"x-goog-api-key": key}, json=body, timeout=max(20, min(120, time_left() + 90)))
+                    per_day, wait = quota_429(r) if r.status_code == 429 else (False, None)
+                    if per_day:  # used up for today: remember it, next model now
+                        until = now() + timedelta(seconds=wait) if wait else \
+                            datetime.fromisoformat(pacific_day()).replace(tzinfo=ZoneInfo("America/Los_Angeles")) + timedelta(days=1)
+                        out[model] = iso(until); last = f"{model} daily quota used (until {iso(until)[11:16]}Z)"; print(last); break
+                    if r.status_code == 429 or r.status_code >= 500:  # per-minute limit or overload: one short wait, then the next model
+                        last = f"{model} HTTP {r.status_code}"
+                        if attempt == 0 and time_left() > 30: time.sleep(min(wait or 5, 10))
+                        continue
+                    if r.status_code != 200:
+                        last = f"{model} HTTP {r.status_code}: {r.text[:200]}"
+                        if r.status_code in (401, 403): DEAD.add("GEMINI_API_KEY")
+                        break
+                    txt = "".join(p.get("text", "") for p in r.json()["candidates"][0]["content"]["parts"])
+                    txt = re.sub(r"^```(json)?|```$", "", txt.strip()).strip()
+                    return json.loads(txt)
+                except (requests.RequestException, KeyError, ValueError) as ex:
+                    last = f"{model}: {ex}"
+                    if attempt == 0 and time_left() > 30: time.sleep(3)
+    finally:
+        save("ai_quota.json", q)
+    if all(m_ in out for m_ in CFG["gemini_models"]): raise AIQuota(last)
     raise AIError(last)
 
 CLASSIFY = """You screen news for a US YouTube channel about maritime news (ships, cruise ships, boats,
@@ -275,11 +326,15 @@ def classify(items, day):
     known = known_stories()
     out = {}
     for i in range(0, len(items), 30):
+        if i and past_deadline("classify"): break  # 2026-12-22: the rest waits in pending.json for the next run
         batch = items[i:i + 30]
         lines = "\n".join(json.dumps({"id": it["id"], "title": it["title"], "source": it["source"],
                                       "summary": it["summary"]}, ensure_ascii=False) for it in batch)
         known_txt = "\n".join(f"{k_}: {v}" for k_, v in known.items()) or "(none)"
-        res = gemini(CLASSIFY.format(today=local_today(), known=known_txt, items=lines), day)
+        try: res = gemini(CLASSIFY.format(today=local_today(), known=known_txt, items=lines), day)
+        except AIError as ex:
+            if not out: raise
+            print("classify stopped:", ex); break  # 2026-12-22: keep the batches already judged; the rest waits
         for r in res if isinstance(res, list) else []:
             if isinstance(r, dict) and isinstance(r.get("id"), str):
                 out[r["id"]] = clean(r)
@@ -849,19 +904,101 @@ def world_cluster(items):
     out.sort(key=lambda c: -c["n"])
     return out
 
+def rss_down():
+    """2026-12-22: YouTube's public RSS answers 503 for almost every channel (outage since mid-December, on and off).
+    The last yt_pulse probe is shared with ytwatch.py through state/yt_rss.json (trusted for 2 h)."""
+    st = load("yt_rss.json", {})
+    return bool(st.get("down")) and NOW - parse(st["at"]) < timedelta(hours=2)
+
+def pulse_rows(ch, vids):
+    """Rows of one channel: videos of the last 48 h with views, hours, views per hour and x the median of its
+    newest uploads (vids = newest first, each {title, vid, views, pub})."""
+    med = statistics.median([v["views"] for v in vids]) if vids else 0
+    out = []
+    for v in vids:
+        h = max(0.5, (NOW - v["pub"]).total_seconds() / 3600)
+        if h > 48 or v["views"] < 1000: continue
+        out.append({"channel": ch["name"], "comp": bool(ch.get("comp")), "title": v["title"], "vid": v["vid"], "views": v["views"],
+                    "hours": round(h, 1), "vph": int(v["views"] / h), "x": (lambda x: round(x) if x >= 10 else round(x, 1))(v["views"] / med) if med else 0})
+    return out
+
+def pulse_api(chans):
+    """2026-12-22: RSS fallback through the Data API: uploads playlist (1 unit) + videos.list per 50 ids (1 unit).
+    Own budget per Pacific day (world.yt_pulse_api_units_per_day, apart from the searches), spread over the runs
+    left in that day and capped per run. Competitors first, then fast niches, the rest in turn (longest unchecked)."""
+    if not chans or not os.environ.get("YOUTUBE_API_KEY"): return []
+    qs = load("yt_pulse_quota.json", {})
+    if qs.get("day") != pacific_day(): qs.update(day=pacific_day(), units=0)
+    last = qs.setdefault("last", {})
+    left = W.get("yt_pulse_api_units_per_day", 2500) - qs["units"]
+    la = datetime.now(ZoneInfo("America/Los_Angeles"))
+    runs_left = max(1, ((la.replace(hour=0, minute=0, second=0, microsecond=0) + timedelta(days=1)) - la).total_seconds()
+                    / 60 / W.get("every_minutes", 30))
+    allow = int(min(W.get("yt_pulse_api_units_per_run", 150), left, max(26, -(-left // runs_left))))  # 26 = 20 channels at least
+    fast = set(W.get("fast_niches") or [])
+    def need(ch):  # minutes since the last API look, weighted: competitors x4, fast niches x2; never looked = first
+        t = last.get(ch["id"])
+        age = (NOW - parse(t)).total_seconds() / 60 if t else 1e9
+        return age * (4 if ch.get("comp") else 2 if ch.get("niche") in fast else 1)
+    order = sorted(chans, key=lambda ch: -need(ch))
+    n = 0
+    while n < len(order) and (n + 1) + -(-(n + 1) * 15 // 50) <= allow: n += 1  # n playlists + their videos.list calls
+    pick = order[:n]
+    if len(order) > n: print(f"youtube pulse API: {n} of {len(order)} channels this run ({qs['units']} units used today, {left} left)")
+    if not pick: save("yt_pulse_quota.json", qs); return []
+    def ids_of(ch):
+        try:
+            items = yt("playlistItems", part="contentDetails", playlistId="UU" + ch["id"][2:], maxResults=15).get("items", [])
+            return ch, [x["contentDetails"]["videoId"] for x in items], None
+        except Exception as ex: return ch, [], ex
+    from concurrent.futures import ThreadPoolExecutor
+    with ThreadPoolExecutor(12) as ex:
+        got = list(ex.map(ids_of, pick))
+    qs["units"] += len(got)
+    fails = [str(err)[:80] for _, _, err in got if err]
+    if fails: print(f"youtube pulse API: {len(fails)} playlist fails, e.g. {fails[0]}")
+    ids = [v for _, vs, _ in got for v in vs]
+    stats = {}
+    for i in range(0, len(ids), 50):
+        qs["units"] += 1
+        try:
+            for v in yt("videos", part="statistics,snippet", id=",".join(ids[i:i + 50])).get("items", []):
+                stats[v["id"]] = v
+        except Exception as ex_:
+            print("youtube pulse API: videos fail", str(ex_)[:120]); break  # quota or key trouble: stop this run
+    rows = []
+    for ch, vs, err in got:
+        if err or (vs and not any(v in stats for v in vs)): continue  # not seen: stays first in line
+        last[ch["id"]] = iso(NOW)
+        vids = []
+        for vid in vs:
+            v = stats.get(vid)
+            if not v: continue
+            try: vids.append({"title": v["snippet"]["title"], "vid": vid, "views": int(v["statistics"].get("viewCount", 0)),
+                              "pub": parse(v["snippet"]["publishedAt"].replace("Z", "+00:00"))})
+            except (KeyError, TypeError, ValueError): continue
+        rows += pulse_rows(ch, vids)
+    keep = {c["id"] for c in W.get("watch_channels") or []}
+    qs["last"] = {k_: v for k_, v in last.items() if k_ in keep}
+    save("yt_pulse_quota.json", qs)
+    return rows
+
 def yt_pulse():
     """YouTube is the judge: every watched channel's newest uploads (free RSS, view counts included). For each video
-    of the last 48 h: views, hours, views per hour, and x its channel's normal (median of its last 15 uploads)."""
+    of the last 48 h: views, hours, views per hour, and x its channel's normal (median of its last 15 uploads).
+    2026-12-22: RSS outage -> the first 10 tries decide; if 7+ fail, RSS is skipped for the run and the channels go
+    to the Data API (pulse_api, own unit budget). Single RSS failures go there too."""
     import xml.etree.ElementTree as ET
     ns = {"a": "http://www.w3.org/2005/Atom", "m": "http://search.yahoo.com/mrss/",
           "yt": "http://www.youtube.com/xml/schemas/2015"}
     rows = []
-    def one(ch):
+    def one(ch):  # rows, or None when RSS failed
         try:
-            root = ET.fromstring(requests.get(f"https://www.youtube.com/feeds/videos.xml?channel_id={ch['id']}",
-                                              headers=UA, timeout=20).content)
-        except Exception as ex:
-            print("yt feed fail", ch["name"], type(ex).__name__); return []
+            r = requests.get(f"https://www.youtube.com/feeds/videos.xml?channel_id={ch['id']}", headers=UA, timeout=10)
+            if r.status_code != 200: return None
+            root = ET.fromstring(r.content)
+        except Exception:
+            return None
         vids = []
         for en in root.findall("a:entry", ns):
             st = en.find(".//m:statistics", ns)
@@ -870,17 +1007,23 @@ def yt_pulse():
             except (AttributeError, TypeError, ValueError): continue
             vids.append({"title": en.findtext("a:title", "", ns), "vid": en.findtext("yt:videoId", "", ns),
                          "views": views, "pub": pub})
-        med = statistics.median([v["views"] for v in vids]) if vids else 0
-        out = []
-        for v in vids:
-            h = max(0.5, (NOW - v["pub"]).total_seconds() / 3600)
-            if h > 48 or v["views"] < 1000: continue
-            out.append({"channel": ch["name"], "comp": bool(ch.get("comp")), "title": v["title"], "vid": v["vid"], "views": v["views"],
-                        "hours": round(h, 1), "vph": int(v["views"] / h), "x": (lambda x: round(x) if x >= 10 else round(x, 1))(v["views"] / med) if med else 0})
-        return out
+        return pulse_rows(ch, vids)
     from concurrent.futures import ThreadPoolExecutor
+    chans = W.get("watch_channels") or []
+    failed = []
     with ThreadPoolExecutor(12) as ex:
-        for out in ex.map(one, W.get("watch_channels") or []): rows += out
+        probe = list(ex.map(one, chans[:10]))
+        down = sum(1 for p in probe if p is None) >= 7
+        save("yt_rss.json", {"at": iso(NOW), "down": down, "probe_fail": sum(1 for p in probe if p is None)})
+        rest = [None] * len(chans[10:]) if down else list(ex.map(one, chans[10:]))
+    for ch, out in zip(chans, probe + rest):
+        if out is None: failed.append(ch)
+        else: rows += out
+    if failed:
+        print(f"youtube pulse: RSS {'down (probe ' + str(sum(1 for p in probe if p is None)) + '/10 failed), skipped' if down else 'failed'} "
+              f"for {len(failed)} channels, Data API fallback")
+        try: rows += pulse_api(failed)
+        except Exception as ex_: print("youtube pulse API failed:", repr(ex_))
     rows.sort(key=lambda r: -(r["x"] * 2 + r["vph"] / 5000))
     print(f"youtube pulse: {len(rows)} videos of the last 48 h")
     return rows
@@ -1077,15 +1220,19 @@ def run_world(send=True, force=False):
     groups = "\n".join(json.dumps({"cid": c["cid"], "outlets": c["n"], "first_report": ago(parse(c["first"])),
                                    "search_niche": c["niches"], "headlines": c["headlines"]}, ensure_ascii=False)
                        for c in pick)
-    res = []
+    res, no_ai = [], False
     for b in range(0, len(pick), 40):  # 40 groups per call; later calls reuse the keys of earlier ones
+        if no_ai or past_deadline("world batches"): break  # 2026-12-22: stop starting AI calls; what is judged gets saved
         part = "\n".join(groups.split("\n")[b:b + 40])
         got = None
         for attempt in range(2):  # Gemini is sometimes overloaded (503): wait and try the whole chain once more
             try:
                 got = gemini(WORLD.format(today=local_today(), known=known_txt, yt=yt_txt, trends=tr_txt, groups=part), day); break
+            except AIQuota as ex:  # 2026-12-22: no quota left (or out of time): no wait, no more batches this run
+                print("world AI stopped:", ex); no_ai = True; break
             except AIError as ex:
-                print("world AI failed:", ex); time.sleep(20)
+                print("world AI failed:", ex)
+                if attempt == 0 and time_left() > 60: time.sleep(5)  # was 20 s: with the per-model fallback a short pause is enough
         if got is None: continue  # this batch is lost; the next batches still run
         got = [r for r in got if isinstance(r, dict)] if isinstance(got, list) else []
         res += got
@@ -1403,6 +1550,7 @@ def followups(stories, day, send):
     todo = todo[: W.get("followup_checks_per_run", 6) + W.get("our_checks_per_run", 4)]
     found = {}
     for key in todo:
+        if past_deadline("follow-up searches"): break  # 2026-12-22: unchecked ones stay due for the next run
         f = wl[key]; f["last_check"] = iso(NOW)
         words = " ".join(w for w in re.findall(r"[A-Za-z0-9-]+", f["topic"] or "") if w.lower() not in WSTOP)[:80]
         if not words: continue
@@ -1425,6 +1573,9 @@ def followups(stories, day, send):
         if heads: found[key] = heads[:8]
     save("followups.json", wl)
     if not found: print(f"followups: {len(wl)} watched, {len(todo)} checked, nothing new"); return
+    if past_deadline("follow-up AI"):  # 2026-12-22: the fresh headlines are found again next run (no wave was saved)
+        for k_ in found: wl[k_]["last_check"] = None
+        save("followups.json", wl); return
     ev = "\n".join(json.dumps({"key": k_, "event": wl[k_]["topic"], "what_happened": wl[k_].get("one_line", ""),
                                "first_report": (wl[k_].get("first") or "")[:10],
                                "fresh_headlines": [h["t"] + " (" + h["src"] + ")" for h in hs]}, ensure_ascii=False)
@@ -1432,7 +1583,9 @@ def followups(stories, day, send):
     try:
         res = gemini(FOLLOW.format(today=local_today(), events=ev), day)
     except AIError as ex:
-        print("followup AI failed:", ex); return
+        print("followup AI failed:", ex)
+        for k_ in found: wl[k_]["last_check"] = None  # 2026-12-22: look again next run, not in 6 h / 3 days
+        save("followups.json", wl); return
     sent_dev = sent_devs()
     for r in res if isinstance(res, list) else []:
         if not isinstance(r, dict) or r.get("key") not in found: continue

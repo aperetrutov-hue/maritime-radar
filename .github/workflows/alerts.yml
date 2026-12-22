@@ -13,6 +13,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
+      - run: echo "RADAR_JOB_START=$(date +%s)" >> "$GITHUB_ENV"   # 2026-12-22: radar.py and ytwatch.py share one clock (run_deadline_min)
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:

@@ -39,14 +39,20 @@ def video_stats(ids):
                             "desc": (v["snippet"].get("description") or "")[:300].replace("\n", " ")}
     return out
 
+RSS = {"ok": 0, "fail": 0}
+
 def uploads(cid, n):
-    """Newest video ids of a channel: free RSS first, API (1 unit) if RSS fails."""
-    try:
-        r = requests.get(f"https://www.youtube.com/feeds/videos.xml?channel_id={cid}", headers=R.UA, timeout=20)
-        ids = [x.get("yt_videoid") for x in feedparser.parse(r.content).entries if x.get("yt_videoid")]
-        if ids and n <= 15: return ids
-    except requests.RequestException:
-        pass
+    """Newest video ids of a channel: free RSS first, API (1 unit) if RSS fails.
+    2026-12-22: RSS is skipped when radar's probe found it down (R.rss_down) or the first 5 tries here all failed,
+    and a try waits 8 s at most (the 503 outage cost 20 s per channel)."""
+    if n <= 15 and not R.rss_down() and not (RSS["fail"] >= 5 and not RSS["ok"]):
+        try:
+            r = requests.get(f"https://www.youtube.com/feeds/videos.xml?channel_id={cid}", headers=R.UA, timeout=8)
+            ids = [x.get("yt_videoid") for x in feedparser.parse(r.content).entries if x.get("yt_videoid")] if r.status_code == 200 else []
+            if ids: RSS["ok"] += 1; return ids
+        except requests.RequestException:
+            pass
+        RSS["fail"] += 1
     items = R.yt("playlistItems", part="contentDetails", playlistId="UU" + cid[2:], maxResults=min(n, 50)).get("items", [])
     return [x["contentDetails"]["videoId"] for x in items]
 
@@ -108,6 +114,7 @@ def _run(force=False):
     st = load("ytwatch.json", {"last": None, "videos": {}})
     if not force and st["last"] and NOW - parse(st["last"]) < timedelta(minutes=W.get("every_minutes", 55)):
         print("ytwatch: not due"); return
+    if R.past_deadline("ytwatch"): return  # 2026-12-22: the job's time is used; the next run does it (not marked as done)
     st["last"] = iso(NOW)
     save("ytwatch.json", st)  # mark the hour as used first, so a crash cannot make it retry every 10 minutes
     day = R.daily()

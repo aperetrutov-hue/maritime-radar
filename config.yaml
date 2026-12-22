@@ -4,8 +4,9 @@ label: "⚓ BOAT NEWS"          # first words of every Telegram message
 timezone: Europe/Vilnius
 morning_time: "08:45"
 my_channel_id: UCyvtTEPAZf_xDKoJcaj5JbA
-gemini_models: ["gemini-3.1-flash-lite", "gemini-3.5-flash-lite", "gemini-flash-lite-latest", "gemini-flash-latest"]   # 2026-12-22: 3.1-flash-lite has its own 500/day free quota (3.5-lite ran out at 02 UTC)
-gemini_max_calls_per_day: 1500   # 2026-12-16: 400 ran out by morning since the 30-min fast niches (402-407 a day) and the radar went silent; free flash-lite tiers allow ~1000+ a day per model, and a real 429 falls through to the next model
+gemini_models: ["gemini-3.1-flash-lite", "gemini-3.5-flash-lite", "gemini-flash-lite-latest", "gemini-flash-latest"]   # 2026-12-22: each has its own 500-a-day free quota (Pacific day); a used-up model is skipped until its quota returns (state/ai_quota.json)
+gemini_max_calls_per_day: 1500   # requests sent, per Pacific day (2026-12-22, was the Vilnius day). 2026-12-16: 400 ran out by morning since the 30-min fast niches (402-407 a day) and the radar went silent; free flash-lite tiers allow ~1000+ a day per model, and a real 429 falls through to the next model
+run_deadline_min: 15   # 2026-12-22: the alerts job is killed at 20 min; after 15 no new AI call starts and the run saves
 youtube_max_searches_per_day: 30   # 100 quota units each, of 10,000 free a day
 
 alert:
@@ -143,6 +144,8 @@ world:
   yt_check_min_pot: 62   # YouTube Data API search (100 units) for strong events: demand, competition, footage
   yt_checks_per_run: 3
   yt_checks_per_day: 60  # 6,000 of the key's 10,000 free units; ytwatch uses the rest
+  yt_pulse_api_units_per_day: 2500   # 2026-12-22: YouTube RSS outage -> the pulse reads uploads through the Data API (Pacific day, apart from searches)
+  yt_pulse_api_units_per_run: 150    # ~115 channels a run at most; the day's units are spread over the runs left
   trends_url: https://trends.google.com/trending/rss?geo=US   # Google Trends US: what Americans search right now
   yt_outlier_ratio: 5    # a big channel's video at 5x its normal within 48 h = proof of demand
   yt_outlier_views: 200000
