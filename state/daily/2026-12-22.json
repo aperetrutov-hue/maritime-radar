@@ -1,5 +1,5 @@
 {
- "ai_calls": 357,
+ "ai_calls": 362,
  "alerts": [],
  "blocked": [
   {
@@ -1413,6 +1413,27 @@
    "score": 60,
    "story": "costa-favolosa-passenger-missing-st-kitts",
    "title": "Case of cruise passenger who vanished on tiny Caribbean island now even more mysterious",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "history-trivia-list",
+   "title": "VOCM Year in Review: March",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "groton-vehicle-fire",
+   "title": "Vehicle fire reported near Long Cove Trail Park, Groton CT",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "cruise-passenger-death-investigation",
+   "title": "Stepbrother charged with murder, sex abuse in teen girl's cruise ship death: DOJ",
    "us": true
   }
  ],
