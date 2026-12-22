@@ -1,5 +1,5 @@
 {
- "ai_calls": 326,
+ "ai_calls": 327,
  "alerts": [],
  "blocked": [
   {
@@ -286,6 +286,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Russia Ferries Train Passengers to Occupied Crimea as Kerch Bridge Rail Section Undergoes Repairs"
+  },
+  {
+   "conf": 100,
+   "reason": "Military strike on infrastructure and shipping in a conflict zone.",
+   "title": "Russia Hits Bridge in Ukraine’s Zaporizhzhia, Cargo Ships, Defense Ministry Says"
   }
  ],
  "items": [
@@ -1232,6 +1237,34 @@
    "score": 65,
    "story": "new-york-harbor-boat-capsizing",
    "title": "Boat operator expected to plead guilty in deadly New York Harbor capsizing",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "sailing-maintenance-advice",
+   "title": "Don’t Lose the Stick",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "south-carolina-multi-vehicle-collision",
+   "title": "Injury crash on 12th Street Extension, West Columbia SC",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "whale-cargo-ship-bow-incident",
+   "title": "A young fin whale rode into a New Jersey port on a cargo ship’s bow. Florida scientists found a ship is quietest right in front of its bow",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "berlin-route-9-crash",
+   "title": "‘Serious injuries’ reported in tanker crash on Route 9 in Berlin",
    "us": true
   }
  ],
