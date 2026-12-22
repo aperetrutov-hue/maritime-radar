@@ -1,5 +1,5 @@
 {
- "ai_calls": 301,
+ "ai_calls": 302,
  "alerts": [],
  "blocked": [
   {
@@ -206,6 +206,21 @@
    "conf": 90,
    "reason": "Suez Canal traffic is heavily impacted by the ongoing Red Sea conflict and Houthi attacks.",
    "title": "Suez Canal matches Cape of Good Hope route in containership traffic"
+  },
+  {
+   "conf": 100,
+   "reason": "Attacks on tankers in conflict zones (Red Sea and Iraq region)",
+   "title": "All 40 Indian Seafarers Safe After 2 Tankers Are Attacked Near Iraq And In Red Sea"
+  },
+  {
+   "conf": 100,
+   "reason": "Projectile strike on port infrastructure linked to regional conflict",
+   "title": "Projectile Strike On Saudi Arabia’s Jazan Port Pier Kills Filipino Worker And Injures 2 Others"
+  },
+  {
+   "conf": 90,
+   "reason": "US military/law enforcement strike on suspected drug-running vessel",
+   "title": "US and Colombia Offer Conflicting Accounts of Three Survivors From Suspected Drug-Running Boat"
   }
  ],
  "items": [
@@ -971,6 +986,34 @@
    "story": "costa-favolosa-passenger-missing-st-kitts",
    "title": "Missing Hungarian cruise passenger may have travelled using someone else’s passport",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "schooner-maine-rescue",
+   "title": "A 26-year-old from Maine paid $1 for a 137-foot schooner left taking on water in a Canadian harbor. Her captain and four of her crew got off before the overnight crossing, so three people brought her home, and the pumps quit off the coast of Maine",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "buenavista-arrest-order",
+   "title": "Corazul’s Buenavista Faces Second Arrest Order",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "jeju-fishing-boat-sinking",
+   "title": "Fishing boat sinks off the coast of Gimnyeong Port, Jeju; all 16 on board safe",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "msc-world-europa-antigua",
+   "title": "Antigua Welcomes MSC World Europa as Its Largest Ship Ever",
+   "us": false
   }
  ],
  "morning_sent": true,

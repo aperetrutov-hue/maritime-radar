@@ -4782,6 +4782,41 @@
   "topic": "Traffic crash Ocean Highway",
   "us": true
  },
+ "buenavista-arrest-order": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-22T12:00:31+00:00",
+  "headlines": [
+   "Corazul’s Buenavista Faces Second Arrest Order"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-22T12:00:31+00:00",
+  "latest": {
+   "link": "https://cruiseindustrynews.com/cruise-news/2026/12/corazuls-buenavista-faces-second-arrest-order/",
+   "published": "2026-12-22T11:43:34+00:00",
+   "title": "Corazul’s Buenavista Faces Second Arrest Order"
+  },
+  "link": "https://cruiseindustrynews.com/cruise-news/2026/12/corazuls-buenavista-faces-second-arrest-order/",
+  "names": [
+   "Buenavista"
+  ],
+  "one_line": "A Brazilian court has issued a second arrest order for the cruise ship Buenavista amid ongoing crew repatriation issues.",
+  "recent": [
+   {
+    "published": "2026-12-22T11:43:34+00:00",
+    "source": "Cruise Industry News",
+    "trade": true
+   }
+  ],
+  "score": 40,
+  "sources": [
+   "Cruise Industry News"
+  ],
+  "title": "Corazul’s Buenavista Faces Second Arrest Order",
+  "topic": "Buenavista arrest order",
+  "us": false
+ },
  "bulk-carrier-oily-water-fine-australia": {
   "alerted": null,
   "big_sent": false,
@@ -7319,40 +7354,6 @@
   ],
   "title": "Car slides out of control down icy mountain road in China",
   "topic": "Car slides on icy road",
-  "us": false
- },
- "china-submersibles-deep-sea-dives": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -33,
-  "first_seen": "2026-12-15T11:49:20+00:00",
-  "headlines": [
-   "China’s two crewed submersibles complete 235 deep-sea dives in 2026"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-15T11:49:20+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNX3F5X1ZmcjZCMWZ3T29Vb0l4REQyTW9ta19VX0FxLUd0aGNtbEp0MFluN0JhY0RRQWM3NHhKb0dlWXlXaTNNMGQzOGNoa0NFejdaZzdSRTlaR2JfQ3hZNVp1TWxRZllwMVJVNTlOaEQtQUVHWWVRanZQaGlzTUhQa29wWFVmZEU?oc=5",
-   "published": "2026-12-15T11:46:00+00:00",
-   "title": "China’s two crewed submersibles complete 235 deep-sea dives in 2026"
-  },
-  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNX3F5X1ZmcjZCMWZ3T29Vb0l4REQyTW9ta19VX0FxLUd0aGNtbEp0MFluN0JhY0RRQWM3NHhKb0dlWXlXaTNNMGQzOGNoa0NFejdaZzdSRTlaR2JfQ3hZNVp1TWxRZllwMVJVNTlOaEQtQUVHWWVRanZQaGlzTUhQa29wWFVmZEU?oc=5",
-  "names": [],
-  "one_line": "China's two crewed submersibles successfully complete 235 deep-sea dives throughout the year.",
-  "recent": [
-   {
-    "published": "2026-12-15T11:46:00+00:00",
-    "source": "Interesting Engineering",
-    "trade": false
-   }
-  ],
-  "score": 30,
-  "sources": [
-   "Interesting Engineering"
-  ],
-  "title": "China’s two crewed submersibles complete 235 deep-sea dives in 2026",
-  "topic": "Chinese deep-sea submersibles milestones",
   "us": false
  },
  "chios-court-shipwreck-sentencing": {
@@ -20417,6 +20418,41 @@
   "topic": "Fishing boat fire",
   "us": false
  },
+ "jeju-fishing-boat-sinking": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-22T12:00:31+00:00",
+  "brk_score": 65,
+  "first_seen": "2026-12-22T12:00:31+00:00",
+  "headlines": [
+   "Fishing boat sinks off the coast of Gimnyeong Port, Jeju; all 16 on board safe"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-22T12:00:31+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE41ekliTEZEa05jckdZNHFGaUpBLVRNQ2t5ZUI4NXBWVnJtQ1A2Tjd6QU9nclNWOXk1aGVoWlpHN1ZqY1ZuYmFpRVhSYW5McVRPd0VOUmduMzBMcDhnODBRd0J3?oc=5",
+   "published": "2026-12-22T11:45:04+00:00",
+   "title": "Fishing boat sinks off the coast of Gimnyeong Port, Jeju; all 16 on board safe"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE41ekliTEZEa05jckdZNHFGaUpBLVRNQ2t5ZUI4NXBWVnJtQ1A2Tjd6QU9nclNWOXk1aGVoWlpHN1ZqY1ZuYmFpRVhSYW5McVRPd0VOUmduMzBMcDhnODBRd0J3?oc=5",
+  "names": [],
+  "one_line": "A fishing boat sank off the coast of Jeju, but all 16 people on board were safely rescued.",
+  "recent": [
+   {
+    "published": "2026-12-22T11:45:04+00:00",
+    "source": "재경일보",
+    "trade": false
+   }
+  ],
+  "score": 65,
+  "sources": [
+   "재경일보"
+  ],
+  "title": "Fishing boat sinks off the coast of Gimnyeong Port, Jeju; all 16 on board safe",
+  "topic": "Fishing boat sinks Jeju",
+  "us": false
+ },
  "jema-tanker-explosion-investigation": {
   "alerted": null,
   "big_sent": false,
@@ -25950,40 +25986,6 @@
   "topic": "Suspected murder on cruise ship",
   "us": true
  },
- "msc-south-america-season": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -38,
-  "first_seen": "2026-12-15T11:49:20+00:00",
-  "headlines": [
-   "MSC’s Five-Ship Season in South America in Full Swing"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-15T11:49:20+00:00",
-  "latest": {
-   "link": "https://cruiseindustrynews.com/cruise-news/2026/12/mscs-five-ship-season-in-south-america-in-full-swing/",
-   "published": "2026-12-15T11:35:49+00:00",
-   "title": "MSC’s Five-Ship Season in South America in Full Swing"
-  },
-  "link": "https://cruiseindustrynews.com/cruise-news/2026/12/mscs-five-ship-season-in-south-america-in-full-swing/",
-  "names": [],
-  "one_line": "MSC Cruises' five-ship deployment for the 2026-27 season in South America is in full swing.",
-  "recent": [
-   {
-    "published": "2026-12-15T11:35:49+00:00",
-    "source": "Cruise Industry News",
-    "trade": true
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "Cruise Industry News"
-  ],
-  "title": "MSC’s Five-Ship Season in South America in Full Swing",
-  "topic": "MSC cruise season South America",
-  "us": false
- },
  "msc-world-asia-passenger-evacuation-sicily": {
   "alerted": null,
   "big_sent": false,
@@ -26090,6 +26092,41 @@
   ],
   "title": "New ship review: MSC Cruises’ MSC World Asia",
   "topic": "MSC World Asia ship review",
+  "us": false
+ },
+ "msc-world-europa-antigua": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-22T12:00:31+00:00",
+  "headlines": [
+   "Antigua Welcomes MSC World Europa as Its Largest Ship Ever"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-22T12:00:31+00:00",
+  "latest": {
+   "link": "https://cruiseindustrynews.com/cruise-news/2026/12/antigua-welcomes-msc-world-europa-as-its-largest-ship-ever/",
+   "published": "2026-12-22T11:52:37+00:00",
+   "title": "Antigua Welcomes MSC World Europa as Its Largest Ship Ever"
+  },
+  "link": "https://cruiseindustrynews.com/cruise-news/2026/12/antigua-welcomes-msc-world-europa-as-its-largest-ship-ever/",
+  "names": [
+   "MSC World Europa"
+  ],
+  "one_line": "The MSC World Europa became the largest cruise ship to ever dock in Antigua.",
+  "recent": [
+   {
+    "published": "2026-12-22T11:52:37+00:00",
+    "source": "Cruise Industry News",
+    "trade": true
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "Cruise Industry News"
+  ],
+  "title": "Antigua Welcomes MSC World Europa as Its Largest Ship Ever",
+  "topic": "MSC World Europa arrival",
   "us": false
  },
  "msc-world-europa-saint-lucia": {
@@ -34491,6 +34528,41 @@
   "topic": "School bus parked cars collision",
   "us": false
  },
+ "schooner-maine-rescue": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-22T12:00:31+00:00",
+  "brk_score": 85,
+  "first_seen": "2026-12-22T12:00:31+00:00",
+  "headlines": [
+   "A 26-year-old from Maine paid $1 for a 137-foot schooner left taking on water in a Canadian harbor. Her captain and four of her crew got off before the overnight crossing, so three people brought her home, and the pumps quit off the coast of Maine"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-22T12:00:31+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBWcWdNS0tFU1dVcWhVczRmY0xzdUgzcXljYm44N3Nsa2I5eS13VmF1d19RNXgwRXhLR241ZlB6R29KMER4LTFkdjJRQ1Qwc3MzakNmMXVVZEZKSzdMZEJxc0kweHZWcWhLSGJxYl92QzdrRXc5V2xGUE1vQXk?oc=5",
+   "published": "2026-12-22T11:00:00+00:00",
+   "title": "A 26-year-old from Maine paid $1 for a 137-foot schooner left taking on water in a Canadian harbor. Her captain and four of her crew got off before the overnight crossing, so three people brought her home, and the pumps quit off the coast of Maine"
+  },
+  "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBWcWdNS0tFU1dVcWhVczRmY0xzdUgzcXljYm44N3Nsa2I5eS13VmF1d19RNXgwRXhLR241ZlB6R29KMER4LTFkdjJRQ1Qwc3MzakNmMXVVZEZKSzdMZEJxc0kweHZWcWhLSGJxYl92QzdrRXc5V2xGUE1vQXk?oc=5",
+  "names": [],
+  "one_line": "A 137-foot schooner purchased for $1 required a rescue off the coast of Maine after its pumps failed during a delivery.",
+  "recent": [
+   {
+    "published": "2026-12-22T11:00:00+00:00",
+    "source": "Autonocion.com",
+    "trade": false
+   }
+  ],
+  "score": 85,
+  "sources": [
+   "Autonocion.com"
+  ],
+  "title": "A 26-year-old from Maine paid $1 for a 137-foot schooner left taking on water in a Canadian harbor. Her captain and four of her crew got off before the overnight crossing, so three people brought her home, and the pumps quit off the coast of Maine",
+  "topic": "Schooner rescue off Maine",
+  "us": true
+ },
  "scientists-explore-historic-sunken-liner": {
   "alerted": null,
   "big_sent": false,
@@ -37860,34 +37932,6 @@
   ],
   "title": "Tragic Fire Claims Lives of Nine Workers in Surat",
   "topic": "Surat factory fire fatalities",
-  "us": false
- },
- "surfing-aging-shane-dorian": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -53,
-  "first_seen": "2026-12-15T11:49:20+00:00",
-  "headlines": [
-   "Sexy Senior Shane Dorian On The Decrepitude That Spares No Surfer, Kelly Slater Included"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-15T11:49:20+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWXphVXZHQnVOU0t2eUhnUjRZTUZ1OGk1RjVVZ3Jjc1JCZXkwUVcyYmNCNnhxVmhJbWV4ZGpXazdiMmNjVk5URXVFaHBiUklDSklqYzY3SnR0d1VLRG9DMkxwMERJUHE1Y0Q4WmRNdG52bWtxZHNpSl9TMm52NjZDZ0RWRnRxbjhvVjdVWjZETVRqQjVlU1NNUVdHdkdkWDNfaklYVmFYTU9ZYlMwYlQzcUNkc21TN3FfcUE?oc=5",
-   "published": "2026-12-14T23:15:26+00:00",
-   "title": "Sexy Senior Shane Dorian On The Decrepitude That Spares No Surfer, Kelly Slater Included"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWXphVXZHQnVOU0t2eUhnUjRZTUZ1OGk1RjVVZ3Jjc1JCZXkwUVcyYmNCNnhxVmhJbWV4ZGpXazdiMmNjVk5URXVFaHBiUklDSklqYzY3SnR0d1VLRG9DMkxwMERJUHE1Y0Q4WmRNdG52bWtxZHNpSl9TMm52NjZDZ0RWRnRxbjhvVjdVWjZETVRqQjVlU1NNUVdHdkdkWDNfaklYVmFYTU9ZYlMwYlQzcUNkc21TN3FfcUE?oc=5",
-  "names": [],
-  "one_line": "An opinion piece discusses aging and decrepitude among professional surfers like Shane Dorian and Kelly Slater.",
-  "recent": [],
-  "score": 10,
-  "sources": [
-   "BeachGrit.com"
-  ],
-  "title": "Sexy Senior Shane Dorian On The Decrepitude That Spares No Surfer, Kelly Slater Included",
-  "topic": "Surfing aging and athletes",
   "us": false
  },
  "suriname-coast-guard-smugglers-rescue": {
@@ -44445,40 +44489,6 @@
   ],
   "title": "World: Zimbabwe arrests official after boat sinking that kil",
   "topic": "Zimbabwe boat sinking arrest",
-  "us": false
- },
- "zurich-sailor-disappearance-updates": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -18,
-  "first_seen": "2026-12-15T11:49:20+00:00",
-  "headlines": [
-   "A Zurich-based round-the-world sailor disappeared without a trace four years ago—now there are new developments"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-15T11:49:20+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOTTNXWjB2aXZ4cGxFZ2UxenFGVUJJWDF1aFNhT0VyRUUxdk8wb2pmSFhuRWxDYm5hSHZDS1RhSWgtRzFzRDlPWmRESDhhLTBySmdzUVVTR0o0N1o1UkQwdXNKOVpjQ1lFOWczQ1J3aXNCSkVSM0NEcFVPa1o1dU5pNmo5MGxaZWVONzA0X09TYkVaR2dLWHlLbGNyclhZZmtLX3ExSlpoUmk1OUtSWUJ3ZnVORTQxNjdDTXlVY3NpcF9TMjNVOE51NFF2ZXBpRDdyNUtXNWtkYXhoTlJkZU5Cc3VVcWtGaDd2X1hzaVg0c0RDQy1aV1hFa3R1WQ?oc=5",
-   "published": "2026-12-15T11:19:37+00:00",
-   "title": "A Zurich-based round-the-world sailor disappeared without a trace four years ago—now there are new developments"
-  },
-  "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOTTNXWjB2aXZ4cGxFZ2UxenFGVUJJWDF1aFNhT0VyRUUxdk8wb2pmSFhuRWxDYm5hSHZDS1RhSWgtRzFzRDlPWmRESDhhLTBySmdzUVVTR0o0N1o1UkQwdXNKOVpjQ1lFOWczQ1J3aXNCSkVSM0NEcFVPa1o1dU5pNmo5MGxaZWVONzA0X09TYkVaR2dLWHlLbGNyclhZZmtLX3ExSlpoUmk1OUtSWUJ3ZnVORTQxNjdDTXlVY3NpcF9TMjNVOE51NFF2ZXBpRDdyNUtXNWtkYXhoTlJkZU5Cc3VVcWtGaDd2X1hzaVg0c0RDQy1aV1hFa3R1WQ?oc=5",
-  "names": [],
-  "one_line": "New developments emerge four years after a Zurich-based round-the-world sailor vanished without a trace.",
-  "recent": [
-   {
-    "published": "2026-12-15T11:19:37+00:00",
-    "source": "blue News",
-    "trade": false
-   }
-  ],
-  "score": 45,
-  "sources": [
-   "blue News"
-  ],
-  "title": "A Zurich-based round-the-world sailor disappeared without a trace four years ago—now there are new developments",
-  "topic": "Round-the-world sailor disappearance",
   "us": false
  }
 }
