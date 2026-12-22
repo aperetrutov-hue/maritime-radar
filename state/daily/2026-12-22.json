@@ -1,5 +1,5 @@
 {
- "ai_calls": 309,
+ "ai_calls": 314,
  "alerts": [],
  "blocked": [
   {
@@ -251,6 +251,21 @@
    "conf": 90,
    "reason": "Attack on a tanker in a conflict-prone region.",
    "title": "Adnoc tanker linked to new attack off Oman"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Iranian Military: fire breaks out on oil Tanker east of strait of Hormuz"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "IEA: Hormuz crisis pushes global coal demand to record levels"
+  },
+  {
+   "conf": 90,
+   "reason": "Procurement of military submarines for naval defense.",
+   "title": "India Nears ₹33,000 Crore Deal For 3 More Scorpene Submarines With 60% Local Content"
   }
  ],
  "items": [
@@ -1086,6 +1101,27 @@
    "story": "costa-favolosa-passenger-missing-st-kitts",
    "title": "Cruise Passenger Who Went Missing After Leaving Ship Allegedly Using Stolen Passport",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "lam-dong-cargo-ship-sinking",
+   "title": "Ships warned to avoid the area where a cargo ship sank off the coast of Lam Dong province.",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "zimbabwe-ferry-capsizing",
+   "title": "World: Death toll in Zimbabwe ferry capsizing rises to 68",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "india-lng-ammonia-transfer",
+   "title": "India completes its first LNG and ammonia ship-to-ship transfers",
+   "us": false
   }
  ],
  "morning_sent": true,

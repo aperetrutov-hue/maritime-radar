@@ -4480,42 +4480,6 @@
   "topic": "Bread recalled in several states",
   "us": true
  },
- "bristol-route-72-crash": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-15T12:37:56+00:00",
-  "brk_score": 0,
-  "eff": -63,
-  "first_seen": "2026-12-15T12:37:56+00:00",
-  "headlines": [
-   "Route 72 in Bristol closed in both directions following crash"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-15T12:37:56+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPblFOQi16S0lKclBSazhMMGM4WEhRRW9YaXdGMHBxM09NNExYNFRyYUlpazhUaUxycFpwREZxTDl0UFZfRk1IT3NTRUZkVVREeVZabmhlaTJrckVrVWpTUTUyLU1xV21NSGl4bzlPZkI5ZDdUYWdkRnJPSXMyZjgzUjVFVzFMN1pwMmcyV1R3TmJ4a1F1OFd1NU8tdGtrT1pnVzU4eEdSdW1meEt2YnFTQ1I2LWc?oc=5",
-   "published": "2026-12-15T09:47:00+00:00",
-   "title": "Route 72 in Bristol closed in both directions following crash"
-  },
-  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPblFOQi16S0lKclBSazhMMGM4WEhRRW9YaXdGMHBxM09NNExYNFRyYUlpazhUaUxycFpwREZxTDl0UFZfRk1IT3NTRUZkVVREeVZabmhlaTJrckVrVWpTUTUyLU1xV21NSGl4bzlPZkI5ZDdUYWdkRnJPSXMyZjgzUjVFVzFMN1pwMmcyV1R3TmJ4a1F1OFd1NU8tdGtrT1pnVzU4eEdSdW1meEt2YnFTQ1I2LWc?oc=5",
-  "names": [],
-  "one_line": "Route 72 in Bristol is closed in both directions following a traffic crash.",
-  "recent": [
-   {
-    "published": "2026-12-15T09:47:00+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 0,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Route 72 in Bristol closed in both directions following crash",
-  "topic": "road traffic crash Bristol",
-  "us": false
- },
  "british-sub-tanker-collision-gibraltar": {
   "alerted": null,
   "big_sent": false,
@@ -18862,6 +18826,39 @@
   "topic": "India launches hydrogen containership",
   "us": false
  },
+ "india-lng-ammonia-transfer": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-22T12:40:17+00:00",
+  "headlines": [
+   "India completes its first LNG and ammonia ship-to-ship transfers"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-22T12:40:17+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSHZ3Rks0dy1CdktabjVYT2dVSXluYkw5cE1yMldCejU1RmdyaVM4UVgzZlJPS2podzZILV9NSXlGcEZ0OTFka3BRa1JoWkVLVmtINUJGYTRVWDNERk5FYkVBVHlsTldnZGNpT1N0blgtUUQwUUpnMDNjaU1VVXBRUnZ5MzRTQTdZWEdHaTBkXzR4UQ?oc=5",
+   "published": "2026-12-22T12:22:02+00:00",
+   "title": "India completes its first LNG and ammonia ship-to-ship transfers"
+  },
+  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSHZ3Rks0dy1CdktabjVYT2dVSXluYkw5cE1yMldCejU1RmdyaVM4UVgzZlJPS2podzZILV9NSXlGcEZ0OTFka3BRa1JoWkVLVmtINUJGYTRVWDNERk5FYkVBVHlsTldnZGNpT1N0blgtUUQwUUpnMDNjaU1VVXBRUnZ5MzRTQTdZWEdHaTBkXzR4UQ?oc=5",
+  "names": [],
+  "one_line": "India has successfully completed its first ship-to-ship transfers of LNG and ammonia, marking a shift in maritime energy logistics.",
+  "recent": [
+   {
+    "published": "2026-12-22T12:22:02+00:00",
+    "source": "safety4sea",
+    "trade": false
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "safety4sea"
+  ],
+  "title": "India completes its first LNG and ammonia ship-to-ship transfers",
+  "topic": "LNG ammonia transfer",
+  "us": false
+ },
  "india-matsya-6000-deep-sea": {
   "alerted": null,
   "big_sent": false,
@@ -22212,6 +22209,33 @@
   "topic": "LNG bunkering for Lake Victoria",
   "us": true
  },
+ "lam-dong-cargo-ship-sinking": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "first_seen": "2026-12-22T12:40:17+00:00",
+  "headlines": [
+   "Ships warned to avoid the area where a cargo ship sank off the coast of Lam Dong province."
+  ],
+  "hot": null,
+  "last_seen": "2026-12-22T12:40:17+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSngyMTlLejBCS216MkZTNC1VdGJJSjQwVzVoRTBiS191aFJ5aFpCR0lJVVFqMHpmUWV6TjNoRjJHaXNHMmtTaGJLTy1XNThTczYyT3VqcUg1ZUhUNDJnd2ZTM2lVdUVpQkhOZzZXX3N3bVl5Q0RKcWlDRjhqbkdsb2dNZFJqczh2MmQ0QnRvOEhxZVpKS1Y0?oc=5",
+   "published": "2026-12-21T13:06:12+00:00",
+   "title": "Ships warned to avoid the area where a cargo ship sank off the coast of Lam Dong province."
+  },
+  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSngyMTlLejBCS216MkZTNC1VdGJJSjQwVzVoRTBiS191aFJ5aFpCR0lJVVFqMHpmUWV6TjNoRjJHaXNHMmtTaGJLTy1XNThTczYyT3VqcUg1ZUhUNDJnd2ZTM2lVdUVpQkhOZzZXX3N3bVl5Q0RKcWlDRjhqbkdsb2dNZFJqczh2MmQ0QnRvOEhxZVpKS1Y0?oc=5",
+  "names": [],
+  "one_line": "A cargo ship has sunk off the coast of Lam Dong province, prompting authorities to issue a navigation warning to nearby vessels.",
+  "recent": [],
+  "score": 45,
+  "sources": [
+   "Vietnam.vn"
+  ],
+  "title": "Ships warned to avoid the area where a cargo ship sank off the coast of Lam Dong province.",
+  "topic": "Cargo ship sinks Vietnam",
+  "us": false
+ },
  "lam-dong-cargo-ship-warning": {
   "alerted": null,
   "big_sent": false,
@@ -23499,40 +23523,6 @@
   "topic": "M6 HGV van crash",
   "us": false
  },
- "madrid-alan-settlement-archaeology": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -53,
-  "first_seen": "2026-12-15T12:37:56+00:00",
-  "headlines": [
-   "Sunken huts and chamber tombs near Madrid may reveal a rare Alan settlement from 409 CE"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-15T12:37:56+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORVowZHJkMHNyNDVUQmFhVUc4VGZiZ1lHQWxlSmhId2diakh3UEphanBrODFlandwV2VnU0ZPc2VzUlpiOVpSbUI5aERIdUFzMFE2LWR6N3d5MFhDNkM3QkxCaDYzaDJ4cVlLTEtjNlpGOVdNT1VtUzZJXzB3OTF1blVCSnBFeG5fSHVvZkd0dw?oc=5",
-   "published": "2026-12-15T12:20:31+00:00",
-   "title": "Sunken huts and chamber tombs near Madrid may reveal a rare Alan settlement from 409 CE"
-  },
-  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORVowZHJkMHNyNDVUQmFhVUc4VGZiZ1lHQWxlSmhId2diakh3UEphanBrODFlandwV2VnU0ZPc2VzUlpiOVpSbUI5aERIdUFzMFE2LWR6N3d5MFhDNkM3QkxCaDYzaDJ4cVlLTEtjNlpGOVdNT1VtUzZJXzB3OTF1blVCSnBFeG5fSHVvZkd0dw?oc=5",
-  "names": [],
-  "one_line": "Archaeologists discover sunken huts and tombs near Madrid revealing a rare settlement from 409 CE.",
-  "recent": [
-   {
-    "published": "2026-12-15T12:20:31+00:00",
-    "source": "Archaeology News Online Magazine",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "Archaeology News Online Magazine"
-  ],
-  "title": "Sunken huts and chamber tombs near Madrid may reveal a rare Alan settlement from 409 CE",
-  "topic": "ancient settlement discovery near Madrid",
-  "us": false
- },
  "maersk-line-us-flag-fleet-upgrade": {
   "alerted": null,
   "big_sent": false,
@@ -23988,40 +23978,6 @@
   ],
   "title": "Lessons learned: Proper crew familiarization is essential for safe mooring operations",
   "topic": "Mooring safety lessons",
-  "us": false
- },
- "maritime-salvage-doctrine-growth": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -48,
-  "first_seen": "2026-12-15T12:37:56+00:00",
-  "headlines": [
-   "The Salvage Doctrine: How method turns crisis into entrepreneurial growth"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-15T12:37:56+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1JYmt2QmEzWGhwd0FBcW1NM3lqWmUyQXcwZU02aTNDeHRkUUJEeFdUbkxUbDR5YzBlVDlVTFBfZkR1NTNOVXNOMFBNNFJ0dXkwWWtaUDBpVmllcVU2V0E?oc=5",
-   "published": "2026-12-15T12:21:35+00:00",
-   "title": "The Salvage Doctrine: How method turns crisis into entrepreneurial growth"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1JYmt2QmEzWGhwd0FBcW1NM3lqWmUyQXcwZU02aTNDeHRkUUJEeFdUbkxUbDR5YzBlVDlVTFBfZkR1NTNOVXNOMFBNNFJ0dXkwWWtaUDBpVmllcVU2V0E?oc=5",
-  "names": [],
-  "one_line": "An article discusses how maritime salvage doctrine transforms marine crises into business growth.",
-  "recent": [
-   {
-    "published": "2026-12-15T12:21:35+00:00",
-    "source": "Jagonews24",
-    "trade": false
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "Jagonews24"
-  ],
-  "title": "The Salvage Doctrine: How method turns crisis into entrepreneurial growth",
-  "topic": "maritime salvage doctrine business",
   "us": false
  },
  "maritimo-m70-yacht-launch": {
@@ -30265,12 +30221,12 @@
   "yt": [
    {
     "channel": "Vibe with Mike ⚓️",
-    "hours": 156,
+    "hours": 157,
     "id": "M9Kb24iwgYM",
     "published": "2026-12-15T23:29:31+00:00",
     "ratio": 2.2,
     "title": "⚓ Captain Retires: Largest Great Lakes Ship in Duluth Snow",
-    "views": 142292
+    "views": 142380
    }
   ]
  },
@@ -30885,42 +30841,6 @@
   ],
   "title": "Big Holiday fun at dinner shows in Pigeon Forge",
   "topic": "Pigeon Forge holiday dinner shows",
-  "us": true
- },
- "pipe-freezing-temperature": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -63,
-  "first_seen": "2026-12-15T06:10:45+00:00",
-  "headlines": [
-   "What temperature do pipes freeze? The number to watch for",
-   "AM Freezing with Slick Spots, Patchy Dense Fog"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-15T12:37:56+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOENFcGlXLVJLNmhoQVdySXRLV1N2SFRJa0V6UXlRNENSWTZFZnZDWElxYU1VSUJUZUp2VWpsQ2h4VFVTYnF0Z0g0bWR0ZUhHZE1nX2pCLWFoX21FeUdIYnF2UHdxbDlLYnIxbkx3SVZNUUNBVXE2ZE9KbXlmTktGc213WTNLMnZfRHJiUkJYZGp1VkRxVFZFMDVlMjhJVERVNEN2Vkh1V3RJa3c?oc=5",
-   "published": "2026-12-15T10:55:00+00:00",
-   "title": "AM Freezing with Slick Spots, Patchy Dense Fog"
-  },
-  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNzJHYm84MGVkWVBHMXNqUnhNOFJOd1ZqLVJaWVhtX2pwczVhSFllM1BrWmRvSXB2M2VKVDVvT2N1UU5Majk1eVJTR2dYRUU3NjQtV3dRN3JoN012eGN1Y1JzUmpWeGhCb3NqTFcxRGFaUzRvZl9kcEViYW1wRHM2T1NjaHpiSDROdHM1SWhGMEFGUzgwZ2c?oc=5",
-  "names": [],
-  "one_line": "A weather advisory details the temperatures at which household pipes freeze.",
-  "recent": [
-   {
-    "published": "2026-12-15T10:55:00+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 0,
-  "sources": [
-   "The Weather Channel",
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "What temperature do pipes freeze? The number to watch for",
-  "topic": "Pipe freezing temperatures",
   "us": true
  },
  "pipe-masters-live-chat": {
@@ -33925,47 +33845,6 @@
   "topic": "San Joaquin County crash",
   "us": true
  },
- "sandbanks-chain-ferry-delay": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -38,
-  "first_seen": "2026-12-15T12:18:22+00:00",
-  "headlines": [
-   "Sandbanks Chain Ferry return delayed again after critical repairs found",
-   "Chain ferry return delayed again after critical repairs found"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-15T12:37:56+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMWgtSVlGczFMMWRYdGp0WHdFNmZrRFdtREw0NDFJbzBCYWRQWW84dlplVzFCc1hNQ2dCVkRGSjdGQ3VURXc3YzR2SHJIbFdiT3VpMWRwdEpjZXlUblZEeGlJMWc3eGZkdTdaaU1Xa0JTVHFYZUQ1bXBSMG1tWlhkUF9jcXlPZ3VXalBXLURFQUQyZFZKVlZDSg?oc=5",
-   "published": "2026-12-15T12:04:14+00:00",
-   "title": "Chain ferry return delayed again after critical repairs found"
-  },
-  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZGg5VDhObUdpaUg3RGFPVjBieEtxeV90LUM4dURROFBwQnlvU3NuX0dmeHVCSmdxMzBIQzJ6dkZwYmY2TFZJZFdtUXFxN3REM19QV0hNb3NKdWdBZi1uaTE5b2lzVnRzb0IyMEpzOEU5WGVYOGd1VjBJRW1HOVB0RTZIZUtCSmt6c2VhZV9EWFF6S2FxU0xqT19XY3NmVWs?oc=5",
-  "names": [],
-  "one_line": "The return of the Sandbanks Chain Ferry has been delayed again due to the discovery of critical repairs needed.",
-  "recent": [
-   {
-    "published": "2026-12-15T11:39:59+00:00",
-    "source": "Bournemouth Echo",
-    "trade": false
-   },
-   {
-    "published": "2026-12-15T12:04:14+00:00",
-    "source": "Dorset Echo",
-    "trade": false
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "Bournemouth Echo",
-   "Dorset Echo"
-  ],
-  "title": "Sandbanks Chain Ferry return delayed again after critical repairs found",
-  "topic": "Sandbanks Chain Ferry delay",
-  "us": false
- },
  "sanford-clinic-suv-crash": {
   "alerted": null,
   "big_sent": false,
@@ -34514,12 +34393,12 @@
   "yt": [
    {
     "channel": "Historic Travels",
-    "hours": 90,
+    "hours": 91,
     "id": "eAcQJQ-IhaM",
     "published": "2026-12-18T16:54:45+00:00",
     "ratio": 2.3,
     "title": "THEY GOT INSIDE BRITANNIC WRECK (complete series)",
-    "views": 78701
+    "views": 78791
    }
   ]
  },
@@ -41369,7 +41248,7 @@
     "published": "2026-12-14T22:45:28+00:00",
     "ratio": 2.6,
     "title": "How Did USS Batfish End Up This Far Inland?",
-    "views": 49277
+    "views": 49300
    }
   ]
  },
@@ -43953,12 +43832,12 @@
   "yt": [
    {
     "channel": "Embrace Today",
-    "hours": 118,
+    "hours": 119,
     "id": "5QwCRAbR-Oc",
     "published": "2026-12-17T13:00:22+00:00",
     "ratio": 1.9,
     "title": "Cruise Casual Goes to Far! Cruise News",
-    "views": 64817
+    "views": 64891
    }
   ]
  },
@@ -44006,7 +43885,7 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 45,
+    "hours": 46,
     "id": "47a6wDfNC_M",
     "published": "2026-12-20T14:00:06+00:00",
     "ratio": 1.4,
@@ -44076,7 +43955,7 @@
     "published": "2026-12-12T21:45:21+00:00",
     "ratio": 2.7,
     "title": "Where Are All 12 Hamilton-Class Cutters Now?",
-    "views": 49597
+    "views": 49713
    }
   ]
  },
@@ -44120,12 +43999,12 @@
    },
    {
     "channel": "Unreal Zone",
-    "hours": 141,
+    "hours": 142,
     "id": "en050LEYOZw",
     "published": "2026-12-16T14:00:03+00:00",
     "ratio": 1.6,
     "title": "Idiots in Boats Caught on Camera | Ep. 33 (Best of 2026)",
-    "views": 78955
+    "views": 79260
    },
    {
     "channel": "Unreal Zone",
@@ -44169,21 +44048,21 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 213,
+    "hours": 214,
     "id": "X9JkkYPwxrc",
     "published": "2026-12-13T13:59:33+00:00",
     "ratio": 4.1,
     "title": "Idiots in Boats Caught on Camera | Ep. 31 (Best of 2026)",
-    "views": 199511
+    "views": 199682
    },
    {
     "channel": "Unreal Zone",
-    "hours": 93,
+    "hours": 94,
     "id": "iccmuTyekGc",
     "published": "2026-12-18T14:00:14+00:00",
     "ratio": 2.1,
     "title": "Idiots in Boats Caught on Camera | Ep. 34 (Best of 2026)",
-    "views": 103708
+    "views": 103886
    },
    {
     "channel": "Unreal Zone",
@@ -44221,12 +44100,12 @@
   "yt": [
    {
     "channel": "Shaft Alley",
-    "hours": 61,
+    "hours": 62,
     "id": "reGApIzZ6fg",
     "published": "2026-12-19T22:00:10+00:00",
     "ratio": 2.8,
     "title": "John Wayne's Yacht Was a World War II Minesweeper — Is She Still Sailing?",
-    "views": 114166
+    "views": 114997
    }
   ]
  },
@@ -44252,12 +44131,12 @@
   "yt": [
    {
     "channel": "Maritime Ledger",
-    "hours": 127,
+    "hours": 128,
     "id": "Xpl3qJgNr1s",
     "published": "2026-12-17T04:00:34+00:00",
     "ratio": 11.6,
     "title": "How Philippines Built a Fishing Powerhouse (without anyone noticing)",
-    "views": 42780
+    "views": 42862
    }
   ]
  },
@@ -44283,12 +44162,12 @@
   "yt": [
    {
     "channel": "Cruise News Today",
-    "hours": 119,
+    "hours": 120,
     "id": "62UmQnIcGLE",
     "published": "2026-12-17T12:29:20+00:00",
     "ratio": 1.7,
     "title": "Royal Caribbean Cracks Down on Cruise Passengers",
-    "views": 76026
+    "views": 76069
    }
   ]
  },
@@ -44352,6 +44231,33 @@
   ],
   "title": "World: Zimbabwe arrests official after boat sinking that kil",
   "topic": "Zimbabwe boat sinking arrest",
+  "us": false
+ },
+ "zimbabwe-ferry-capsizing": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "first_seen": "2026-12-22T12:40:17+00:00",
+  "headlines": [
+   "World: Death toll in Zimbabwe ferry capsizing rises to 68"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-22T12:40:17+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMmJZQmFZTDVKVDluVXpkYVA5aTRTRmZ1NnhZTHZMNTBJdGItLTBiaktNLXVSRFNmZmFRcmtreXVVSW5malI4OWR5T0E5dUFrYjJocGhkdnV6ZUlFb1dTbkVLNnBXM25lWjJYYU5NNHJhaGFIdE1rbTdGRXdMTzcyTUpNUl9zSVdzU2ZteC1OdmRTeUNDQmNzRHhkOXgyZnkybi1IcW9ZMA?oc=5",
+   "published": "2026-12-21T13:00:05+00:00",
+   "title": "World: Death toll in Zimbabwe ferry capsizing rises to 68"
+  },
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMmJZQmFZTDVKVDluVXpkYVA5aTRTRmZ1NnhZTHZMNTBJdGItLTBiaktNLXVSRFNmZmFRcmtreXVVSW5malI4OWR5T0E5dUFrYjJocGhkdnV6ZUlFb1dTbkVLNnBXM25lWjJYYU5NNHJhaGFIdE1rbTdGRXdMTzcyTUpNUl9zSVdzU2ZteC1OdmRTeUNDQmNzRHhkOXgyZnkybi1IcW9ZMA?oc=5",
+  "names": [],
+  "one_line": "The death toll from a ferry capsizing in Zimbabwe has risen to 68, marking a major maritime tragedy.",
+  "recent": [],
+  "score": 75,
+  "sources": [
+   "NewVision.co.ug"
+  ],
+  "title": "World: Death toll in Zimbabwe ferry capsizing rises to 68",
+  "topic": "Zimbabwe ferry disaster",
   "us": false
  }
 }
