@@ -1,5 +1,5 @@
 {
- "ai_calls": 277,
+ "ai_calls": 283,
  "alerts": [],
  "blocked": [
   {
@@ -171,6 +171,11 @@
    "conf": 60,
    "reason": "Acquisition involves Ukrainian port infrastructure in a conflict zone.",
    "title": "Boluda Towage acquires Ukrainian tug operator LBSH"
+  },
+  {
+   "conf": 95,
+   "reason": "Refers to ongoing maritime security threats and attacks in the Middle East.",
+   "title": "Fatal strikes heighten Middle East maritime security concerns"
   }
  ],
  "items": [
@@ -859,6 +864,13 @@
    "story": "jeju-fishing-boat-fire",
    "title": "Fishing Boat Catches Fire off Jeju; All Four Aboard Rescued",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "california-shipwreck-oil-spill-storm",
+   "title": "Hundreds of oil-covered birds recovered along California’s coastline following oil spill",
+   "us": true
   }
  ],
  "morning_sent": true,
