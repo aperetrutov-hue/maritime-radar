@@ -1,5 +1,5 @@
 {
- "ai_calls": 254,
+ "ai_calls": 224,
  "alerts": [],
  "blocked": [
   {
@@ -91,6 +91,31 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Report: Suez Route Has Regained Half of East-West Boxship Traffic"
+  },
+  {
+   "conf": 80,
+   "reason": "Military vessel construction and naval procurement.",
+   "title": "US Navy amphibious ship Harrisburg completes acceptance trials"
+  },
+  {
+   "conf": 90,
+   "reason": "Military frigate production and defense contracting.",
+   "title": "Partnership proposes building two US Navy frigates in Turkey"
+  },
+  {
+   "conf": 100,
+   "reason": "Military strike on infrastructure and shipping in a conflict zone.",
+   "title": "Russia hits bridge in Ukraine's Zaporizhzhia, cargo ships"
+  },
+  {
+   "conf": 100,
+   "reason": "Military strike on infrastructure and shipping in a conflict zone.",
+   "title": "Russia hits bridge in Ukraine’s Zaporizhzhia, cargo ships, defence ministry says By Reuters"
+  },
+  {
+   "conf": 100,
+   "reason": "Military strike on infrastructure in a conflict zone.",
+   "title": "Russia hits bridge in Ukraine's Zaporizhzhia, cargo ships, defence ministry says"
   }
  ],
  "items": [
@@ -408,6 +433,237 @@
    "story": "california-migrant-boat-landing",
    "title": "Boat Lands at Pipes Beach in Encinitas: What We Know",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "china-deep-submersible-tests",
+   "title": "China’s Jiaolong Submersible Passes Deep-Sea Trials Beyond 7,000 Meters",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "residential-fire-38th-street",
+   "title": "Fire leaves West 38th Street home damaged Monday morning",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "columbia-county-townhouse-fire",
+   "title": "Four homes engulfed in Columbia County townhome fire",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "history-trivia-list",
+   "title": "67 Weird And Wonderful Facts From World History That Might Leave Your Jaw Firmly On The Floor",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "titanique-live-capture-movie",
+   "title": "Titaníque Broadway Cast To Reunite In London For 2027 Cinema Release",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 35,
+   "story": "australia-illegal-fishing-apprehension",
+   "title": "Aerial surveillance leads to illegal foreign fishing vessel apprehension off Western Australia",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "costa-serena-puerto-madryn",
+   "title": "Costa Serena cruise ship makes first call at Puerto Madryn, Chubut",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "unnao-road-collision",
+   "title": "Three, including two from Delhi, killed as SUV rams stranded tanker, then hit by bus in UP's Unnao | India News",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "agra-lucknow-expressway-collision",
+   "title": "3 killed as SUV hits stationary tanker, bus rams into it on fog-hit Agra-Lucknow Expressway",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 40,
+   "story": "coast-guard-missing-person-search",
+   "title": "U.S. Coast Guard searching for man believed to have been last seen on Tuesday",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "industry-obituary",
+   "title": "‘One of a kind’: Tributes flow for Lars Christian Skarsgard",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "burning-tanker-indian-ocean-rescue",
+   "title": "All 23 Crew Members Rescued from Tanker Raon Teresa After Engine Room Fire in the Indian Ocean",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "faroese-newbuild-engine-fire",
+   "title": "Engine Room Fire Aboard Ro-Ro Vessel Akranes in Tórshavn, Faroe Islands",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "new-cruise-ship-launches",
+   "title": "Huge new Southampton cruise ship among nine launches worldwide in 2027",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "golf-course-fire",
+   "title": "Massive fire damages Ocean View Golf Course",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "coast-guard-medevac-cruise-ship",
+   "title": "Cruise Ship Passenger Evacuated After Medical Emergency",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "streaming-releases-roundup",
+   "title": "South Indian OTT Releases This Week (Dec 21-27, 2026): 12 New Movies And Shows On ZEE5, Netflix, And More",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "up-expressway-collision",
+   "title": "Three killed, one injured as SUV crashes into parked tanker, hit by bus amid fog on UP expressway",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "noida-fog-collision",
+   "title": "Greater Noida fog chaos: Multiple vehicles collide on Dadri Bypass, several injured | Watch",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 5,
+   "story": "rome-ga-fall",
+   "title": "female fallen but not injured in rome ga, Rome GA",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "athens-storm-damage",
+   "title": "Heavy rain and lightning hit Athens, as gale-force winds bring down trees and cause damage",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "up-expressway-collision",
+   "title": "3 killed as car rams into stationary tanker, hit by bus on UP expressway amid fog",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "newfoundland-storm-travel",
+   "title": "Newfoundland winter storm road closures: where travel is halted and when snow eases",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "titanic-movie-anniversary-parade",
+   "title": "New Titanic exhibition set to launch on Liverpool’s waterfront",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "ancient-greek-wreck-survey",
+   "title": "Underwater archaeologists surveyed a Greek wreck; the 2,400-year-old cargo holds up to 650 amphorae from 2,400 years ago | World News",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "social-media-post",
+   "title": "Latest Headlines from NEWS CENTER Maine at 6 p.m.",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "burning-tanker-indian-ocean-rescue",
+   "title": "Tanker catches fire in Bay of Bengal; all 23 crew rescued",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "unnao-road-collision",
+   "title": "Unnao Horror: 3 Killed, Including 2 From Delhi, As SUV Crashes Into Stranded Tanker, Then Gets Hit By Bus",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "agra-lucknow-expressway-collision",
+   "title": "3 Killed, One Injured as SUV Hits Parked Tanker Amid Dense Fog, Bus Rams Vehicle From Behind on Agra-Lucknow Expressway",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "camden-abandoned-building-fire",
+   "title": "Abandoned building in Camden collapses as crews extinguish overnight fire",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 35,
+   "story": "lone-tree-truck-crash",
+   "title": "Semi-truck goes over retaining wall in Lone Tree, causes fuel spill and hazmat response",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "dominican-republic-drug-seizures",
+   "title": "Dominican Republic reports record drug seizures in street raids",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "port-otago-dredger-delivery",
+   "title": "Port Otago's new dredger departs for New Zealand on delivery voyage",
+   "us": false
   }
  ],
  "morning_sent": true,
