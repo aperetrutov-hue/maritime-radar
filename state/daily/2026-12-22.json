@@ -1,5 +1,5 @@
 {
- "ai_calls": 377,
+ "ai_calls": 378,
  "alerts": [],
  "blocked": [
   {
@@ -346,6 +346,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Yemen's Houthis say they carried out multiple attacks across Saudi Arabia"
+  },
+  {
+   "conf": 100,
+   "reason": "Attacks on commercial shipping in a conflict zone",
+   "title": "LNG Tanker Set Ablaze as Fresh Attacks Rock Middle East Shipping"
   }
  ],
  "items": [
@@ -1608,6 +1613,90 @@
    "story": "indonesia-speedboat-collision",
    "title": "Female Tourist Dies After Speedboat Crashes Into Banana Boat Carrying Her Family at Indonesian Beach",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "cruise-passenger-death-investigation",
+   "title": "Police reveal shocking new details after cruise passenger vanishes with only empty suitcase left behind",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 70,
+   "story": "coast-guard-cocaine-seizure-19000",
+   "title": "Coast Guard Seizes Nearly 12,500 Pounds of Cocaine, Detains 3 Suspects in Pacific Bust",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "cruise-fraud-arrest",
+   "title": "Woman arrested for allegedly falsifying Medicaid work hours on a Carnival cruise",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 40,
+   "story": "nagaur-tourist-bus-tanker-collision",
+   "title": "3 killed as car rams into stationary tanker",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "easthampton-sinkhole-repair",
+   "title": "Easthampton Reopens Ferry Street After 78 Days of Repairs Following 30-Foot-Deep Sinkhole",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "belize-city-crime",
+   "title": "Belize City's Violent Weekend: Three Charged in Weapons Bust, While Grenade Blast and Killings Remain Unsolved",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 85,
+   "story": "new-york-harbor-boat-capsizing",
+   "title": "Illegal immigrant ship captain sobs as he pleads guilty in boat crash that killed mom, 5-month-old baby in NY Harbor",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "harrison-police-shooting",
+   "title": "Harrison, NY police open fire on \"intended subject\"",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "industry-obituary",
+   "title": "Merle Burger Obituary (2026) - Olean, NY",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "local-police-arrest",
+   "title": "Wanted Hazleton man turns himself in",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "titanique-live-capture-movie",
+   "title": "TITANIQUE coming to cinemas with original Broadway cast returning to film in London",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "titanique-live-capture-movie",
+   "title": "TITANIQUE – PRO-SHOT FILM – CINEMA RELEASE ANNOUNCED FOR 2027",
+   "us": true
   }
  ],
  "morning_sent": true,
