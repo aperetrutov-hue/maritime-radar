@@ -1606,7 +1606,7 @@
  "aviation-safety-bill-congress": {
   "added": "2026-12-17T05:38:34+00:00",
   "first": "2026-12-15T21:45:00+00:00",
-  "last_check": "2026-12-20T16:20:32+00:00",
+  "last_check": "2026-12-22T13:39:05+00:00",
   "link": "https://bit.ly/49muR33",
   "next": "Presidential signature",
   "next_date": "2026-12-20",
@@ -1973,7 +1973,7 @@
  "brooklyn-sunset-park-massive-sinkhole-water-main": {
   "added": "2026-12-20T16:20:32+00:00",
   "first": "2026-12-19T16:31:17+00:00",
-  "last_check": "2026-12-20T16:20:32+00:00",
+  "last_check": "2026-12-22T13:39:05+00:00",
   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOVTZwN2l2OHFlb1pvaGE5R1F1ZW1CR19odTRPYVcyOERWMnNjOHJKckFGejJqMUhscmtoN3pNSWJHOHZhVEtmTmRoYm9mQnJzZkZqb3lTTlJyLXNoTkcwQ3E3QnBUbjJNWGM3RHJKMzBPdjdSVTJNNjBJUE5HUDNRSVhKd21oU0I4cVMxR0pROERuXzc2dThEazV5c0NtLS1DXzQ2bDZvd3FKTjNCNTYydnFVSUEwUmdwbXhjQlJkM2JIVXRHb0lMRXRFN19qMzNZd0w0UVJhNmtfZ2JyTkpVbmxLSEo2QQ?oc=5",
   "next": "City engineering report on water main replacement and building safety clearance",
   "next_date": "2026-12-28",
@@ -2015,7 +2015,7 @@
    "sunset-park-brooklyn-sinkhole-evacuations"
   ],
   "first": "2026-12-18T13:43:42+00:00",
-  "last_check": "2026-12-20T16:20:32+00:00",
+  "last_check": "2026-12-22T13:39:05+00:00",
   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQaHJsRHExLTZidUVySU9XUkQtaXJyMi1JU1dqaXZyZWxwQ292dEtXajR5U2pyU3VtYVJsRHR3YkdSenNwWFpaZ1hOajNaQ0lqMmlHeHB6VlFqdGZhOWM2RjNRNHEwZHduUzVkdkE3M19zaVgwMDZKdVdIaGpHczNFb0tmWUg3aHlHcFcyT0o2RXprUXYwXzZkRzduanVRZnNXQTJYTzZtM1pEWnBxMEZCbUhvM0VRNFozMnJBNERyc21OcHBJblRhbF9yN3RYWHBzc2c?oc=5",
   "next": "Street repair completion report",
   "next_date": "2026-12-24",
@@ -2425,7 +2425,7 @@
  "california-police-helicopter-laser-strike": {
   "added": "2026-12-17T05:38:34+00:00",
   "first": "2026-12-16T09:20:25+00:00",
-  "last_check": "2026-12-20T16:20:32+00:00",
+  "last_check": "2026-12-22T13:39:05+00:00",
   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRlZSdzN6b040MVMzLUZxa1c5bXRUeVZjVzFsZWZ1MXNTTk9iOVdIMWdYZmVEMThVcDgwSjlSb25qeEVuVmJNcWNicW82OUNLVlJXOWZZYnpHR2hZWnI3aXF1T0txbGJvdUlUZU1ZRTF4X3dPeThzVVNNcExtVGZDUmlOQdIBiAFBVV95cUxORnpNODFFaExlOWdiRzNGNTNjRE04ZF96dGFPQm40Q3BkTGpMbmppSHozUWFzRW5CX0ZjRi1HblVEWFF4cUhTUzlFSzIydGM5WVUxUWlyTHd1Ti0xbXVhUFVVRXB6WmFJVkxFRkRJQzBPeVJNNk1sbFl0MnlpcktzeGJQVHVxMmRk?oc=5",
   "next": "Court arraignment",
   "next_date": "2026-12-19",
@@ -4645,9 +4645,9 @@
  "florida-learjet-crash-final-minutes": {
   "added": "2026-12-17T22:57:09+00:00",
   "first": "2026-12-16T23:21:00+00:00",
-  "last_check": "2026-12-20T16:20:32+00:00",
+  "last_check": "2026-12-22T13:39:05+00:00",
   "link": "https://bit.ly/4AAsUed",
-  "next": "NTSB preliminary report",
+  "next": "Release of the preliminary NTSB factual report detailing mechanical or pilot error findings",
   "next_date": "2027-01-15",
   "niche": "FLIGHT",
   "one_line": "A Learjet carrying a Southwest Florida family plunged over 50,000 feet per minute before a fatal crash that killed 9 people.",
@@ -4671,6 +4671,16 @@
     "outlets": 3,
     "size": 5,
     "what": "An attorney representing the family killed in the Florida Learjet crash announced plans to file a lawsuit and criticized FAA flight data recorder rules."
+   },
+   {
+    "at": "2026-12-22T13:39:05+00:00",
+    "dup": "R2 same event under another name",
+    "headline": "Florida Learjet crash: NTSB says jet breaking up in midair",
+    "kind": "report",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNDVkamNFY2xuV01HOGczaGdJSExfT0kzQktGNDR2RTJjVjNzdUlCVVdkRHplOXUyaHozTWthTm5PZ1FYQ2lyS2UyUnMxaWk1Z3JkRkxyXy1nX085YWFCeHQtemx4V3FrMnBNc0RQNElhNmk1TmxFaGJyMEk2b0xpZF8yU3Q?oc=5",
+    "outlets": 1,
+    "size": 8,
+    "what": "The NTSB has officially confirmed that the Learjet experienced a midair breakup prior to the fatal crash."
    }
   ]
  },
@@ -5150,7 +5160,7 @@
  "florida-learjet-crash-ntsb-report": {
   "added": "2026-12-16T20:44:43+00:00",
   "first": "2026-12-16T19:53:52+00:00",
-  "last_check": "2026-12-20T16:20:32+00:00",
+  "last_check": "2026-12-22T13:39:05+00:00",
   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNQmxWWDMyMjY0REhVLU9WUUVhOUkxQnhVZnI0TVZNMHZGcmdlclNYdUFuZ3FtR05ObXlST05QRTNaNzNEMlFtZ3hvcUE4QlVDR05GWFJ1ODhhbGpKTEdWblVlZERPbW5yOGQzWDFkM1JBSnNhUUtUZHdGN0NsdmJiU21xbDktellPZ0RDVGxzRDF6WG5SeDJESWdDMl9qTFhzbVhEMkktSXRLeWFoaHNpemZhR0V1T2lqZHZ2LW90Y3JJNVM2RVdROGR4VVdQTEY2VHE4eGY2N0d6TjQ?oc=5",
   "next": "NTSB factual report",
   "next_date": "2027-03-18",
@@ -13394,10 +13404,10 @@
   "first": "2026-12-16T23:42:13+00:00",
   "last_check": "2026-12-20T18:24:34+00:00",
   "link": "https://youtu.be/DWlRPs8MSBM",
-  "next": "Next flight test",
-  "next_date": "2027-03-01",
+  "next": "Next Starship launch",
+  "next_date": "2027-02-01",
   "niche": "SPACE",
-  "one_line": "SpaceX successfully launched Starship Flight 16 and attempted a historic double catch of the ship and Super Heavy booster.",
+  "one_line": "SpaceX successfully launched Starship Flight 16 and achieved a historic double catch of the Super Heavy booster.",
   "topic": "SpaceX Starship Flight 16",
   "waves": []
  },
@@ -13675,8 +13685,8 @@
   "first": "2026-12-19T16:31:17+00:00",
   "last_check": "2026-12-22T13:09:34+00:00",
   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOVTZwN2l2OHFlb1pvaGE5R1F1ZW1CR19odTRPYVcyOERWMnNjOHJKckFGejJqMUhscmtoN3pNSWJHOHZhVEtmTmRoYm9mQnJzZkZqb3lTTlJyLXNoTkcwQ3E3QnBUbjJNWGM3RHJKMzBPdjdSVTJNNjBJUE5HUDNRSVhKd21oU0I4cVMxR0pROERuXzc2dThEazV5c0NtLS1DXzQ2bDZvd3FKTjNCNTYydnFVSUEwUmdwbXhjQlJkM2JIVXRHb0lMRXRFN19qMzNZd0w0UVJhNmtfZ2JyTkpVbmxLSEo2QQ?oc=5",
-  "next": "Repair of the sinkhole and reopening of the street",
-  "next_date": "",
+  "next": "repair and structural assessment update",
+  "next_date": "2026-12-22",
   "niche": "ENG",
   "one_line": "A massive sinkhole opens in Sunset Park, Brooklyn, forcing the evacuation of 30 people and threatening nearby buildings.",
   "topic": "Sunset Park Brooklyn massive sinkhole",
@@ -14267,12 +14277,12 @@
   "added": "2026-12-22T07:43:01+00:00",
   "first": "2026-12-22T00:55:01+00:00",
   "last_check": "2026-12-22T09:13:50+00:00",
-  "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBETzRMLUVSdXJfempMV0JOZVlQYTlZcVlHdGVmS1FGc1FyeVAtUlI2cGFVa1JPYlFWM1ozSVBhZF9mcWp2Z3pLb3pMNWVzNlRMUG4wVDZ6M2pEbms?oc=5",
-  "next": "power restoration updates",
+  "link": "https://www.cnn.com/2026/12/22/weather/live-news/snow-storm-holiday-travel-climate",
+  "next": "Storm landfall and power restoration updates",
   "next_date": "2026-12-23",
   "niche": "WEATHER",
-  "one_line": "A massive winter storm has left hundreds of thousands without power and caused widespread travel disruptions across the US.",
-  "topic": "US winter storm",
+  "one_line": "A massive winter storm is impacting 40 states, causing widespread power outages and major holiday travel disruptions.",
+  "topic": "US Christmas winter storm",
   "waves": [
    {
     "at": "2026-12-22T09:13:50+00:00",
@@ -14738,12 +14748,12 @@
   ],
   "first": "2026-12-21T04:10:14+00:00",
   "last_check": "2026-12-21T12:22:56+00:00",
-  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBGZlpNcHVNUWVZOEgxQk1rX05aaTJiSTgyTWlma0Y4RVZCQ2pHQlVRWWdZMy03Rk1pNW5fSVh1U21CNUlMMW5DS25YdHZIUjQxaXkwV0hPQXpQcHM1eVkxRTBxVGhsTjRKVmfSAW9BVV95cUxNRkktVkFyY2x5V0ctMzRmbG5NNjBSZjJrS2pvY21Od0t5TDZ5OG1zNzZOOU9Uajg4OHlJdURuQXN4SjY4Vm10MjlHN0NkR0RyOTJIbFg0aU01VVFfWlA5QkxYUFJ4WjkxQlNWYlNwZ1U?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQaWM5b0g5bGFBQ29LaENsbEVSMFFZOVMxdmtJU0d0c0l2Q0xaUVR2QVE4RDdFNFBmMmszYl8wajhyZ0FqdFl4UzBWSjJPQmM0Nkw4MGRZd3BHWUJEdEpVMDdTT1BMWm5tUUJUYlFOb2hnT0NTeDN3Yk9xa1JQVHZFNU9KVFk4VEZhZ0czNWZPNlJHa2pYWDUydlBfQlZFUQ?oc=5",
   "next": "utility repair updates",
   "next_date": "2026-12-24",
   "niche": "WEATHER",
-  "one_line": "Hundreds of thousands remained without power across Washington state following a severe winter storm.",
-  "topic": "Washington power outages winter storm",
+  "one_line": "Winter storm causes widespread power outages and flight cancellations across Washington state.",
+  "topic": "Washington winter storm power outages",
   "waves": []
  },
  "weasel-chases-man-michigan": {
