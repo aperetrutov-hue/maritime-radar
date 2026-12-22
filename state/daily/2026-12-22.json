@@ -1,5 +1,5 @@
 {
- "ai_calls": 382,
+ "ai_calls": 383,
  "alerts": [],
  "blocked": [
   {
@@ -1696,6 +1696,41 @@
    "score": 30,
    "story": "titanique-live-capture-movie",
    "title": "TITANIQUE – PRO-SHOT FILM – CINEMA RELEASE ANNOUNCED FOR 2027",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "berlin-route-9-crash",
+   "title": "Crash on Route 9 in Berlin leaves one dead, police seek witnesses",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "halima-sinking",
+   "title": "Egyptian survivors recount how the Halima sank after calling for assistance at the port of Mariel",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "titanique-live-capture-movie",
+   "title": "Titaníque Broadway Cast Reunite in London to Film for Cinemas",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 65,
+   "story": "statue-of-liberty-boat-capsizing",
+   "title": "Speedboat pilot pleads guilty after capsizing killed mother, infant near Statue of Liberty",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 60,
+   "story": "statue-of-liberty-boat-capsizing",
+   "title": "Boat Captain Pleads Guilty In Fatal Boat Capsizing Near Statue Of Liberty",
    "us": true
   }
  ],

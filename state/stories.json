@@ -3486,10 +3486,11 @@
    "One dead after crash on Route 9 in Berlin",
    "‘Serious injuries’ reported in tanker crash on Route 9 in Berlin",
    "East Hartford Man Killed In Berlin Crash Involving Tractor-Trailer: State Police",
-   "1 dead after tanker crash on Route 9 in Berlin"
+   "1 dead after tanker crash on Route 9 in Berlin",
+   "Crash on Route 9 in Berlin leaves one dead, police seek witnesses"
   ],
   "hot": null,
-  "last_seen": "2026-12-22T14:28:02+00:00",
+  "last_seen": "2026-12-22T17:43:26+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQME1KT2djRGR6SEh5dTZHTUNzYlFGU0JQWUg0Y3hPMUlSb1RxMkp4Z0daQXVFVW1xME9UMHpuREctNUkzVEducHFoQjRUeFNLc09tQ0FESE50VjM0bFIwdW8wUGJsTUxBZHpsS05aX2JGZ3doa3E5U3ZZaGFYY2hhUjlLaVZaa0ZvQVBUdUE2Qy11azBiOG91cUpDbzhfYmhtM2JIcncxTVJINkhsZm5NNERkd9IByAFBVV95cUxPT1plbFVnd0ZYTzFwa0tDazJ6QmtCMnkxYjJxWS1FTzBtNGVHV19JSGZqakFTdzc4QVhkd1Z0dmVjWlM2c1ZMWlNFUG9aY0w5ZkFJNTBvN0xLclUtUTNzX3ZZZnA2bm1VamlWQTFyZTZPMVZ4dlZ5dFhURDUwMmY0NzV4TlBva3JoZFBVVTZmb2x6Tk9sYTFpOGFNYVB2QTRzdHBMZ01rQWZ6bnpGbFFINXlDOXVQdlRTRVZHS0QxNVo4b0J0dW0yQw?oc=5",
    "published": "2026-12-22T13:59:16+00:00",
@@ -3508,13 +3509,19 @@
     "published": "2026-12-22T13:59:16+00:00",
     "source": "Patch",
     "trade": false
+   },
+   {
+    "published": "2026-12-22T13:40:00+00:00",
+    "source": "fox61.com",
+    "trade": false
    }
   ],
   "score": 55,
   "sources": [
    "WTNH.com",
    "NBC Connecticut",
-   "Patch"
+   "Patch",
+   "fox61.com"
   ],
   "title": "‘Serious injuries’ reported in tanker crash on Route 9 in Berlin",
   "topic": "Route 9 serious crash",
@@ -10027,42 +10034,6 @@
   "topic": "New cruise ship launches",
   "us": false
  },
- "cruise-ship-passenger-missing-grounding": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-15T17:28:16+00:00",
-  "brk_score": 65,
-  "eff": 4,
-  "first_seen": "2026-12-15T17:28:16+00:00",
-  "headlines": [
-   "Cruise Ship That Just Lost Passenger Runs Aground"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-15T17:28:16+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxNNTBST2JCekxMQVJuY2NPWHJiczhmNE9xQUFBdURaTlpONVRKRFJXSTFocXFaUDB4ZlNwaXBBbUMxZG8xQy1lM2FoclRraE9QWGRVbTZGZEdKcHNjTGJRYUFNMFl0WmNCWkpqcDlGbEE2bi1JWFNqYVJ0YXZVOG4xdjVDQ0FZWXU5OVlvc2xtajJOaUlQX2U2Zjl6UEhqazlzQWk1emlsVXpRYWhrNjlncno4cDdvbE1vejlFVUVHek5hamdJTi10R01RaDlfTUV5VF82aUxhUFBvTG9pMWFubEd0RGxoZFZrLXYxTGhsbHAzYXhsam1lTC1XaVJJQjBCZDZaSmRxNGJpMG5vbEdBNm5LSTl0b1pqZXd0czc3QVhLN3ptLTA2TnRvbUNmOVE?oc=5",
-   "published": "2026-12-15T10:46:31+00:00",
-   "title": "Cruise Ship That Just Lost Passenger Runs Aground"
-  },
-  "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxNNTBST2JCekxMQVJuY2NPWHJiczhmNE9xQUFBdURaTlpONVRKRFJXSTFocXFaUDB4ZlNwaXBBbUMxZG8xQy1lM2FoclRraE9QWGRVbTZGZEdKcHNjTGJRYUFNMFl0WmNCWkpqcDlGbEE2bi1JWFNqYVJ0YXZVOG4xdjVDQ0FZWXU5OVlvc2xtajJOaUlQX2U2Zjl6UEhqazlzQWk1emlsVXpRYWhrNjlncno4cDdvbE1vejlFVUVHek5hamdJTi10R01RaDlfTUV5VF82aUxhUFBvTG9pMWFubEd0RGxoZFZrLXYxTGhsbHAzYXhsam1lTC1XaVJJQjBCZDZaSmRxNGJpMG5vbEdBNm5LSTl0b1pqZXd0czc3QVhLN3ptLTA2TnRvbUNmOVE?oc=5",
-  "names": [],
-  "one_line": "A cruise ship runs aground shortly after losing a passenger.",
-  "recent": [
-   {
-    "published": "2026-12-15T10:46:31+00:00",
-    "source": "Newser",
-    "trade": false
-   }
-  ],
-  "score": 65,
-  "sources": [
-   "Newser"
-  ],
-  "title": "Cruise Ship That Just Lost Passenger Runs Aground",
-  "topic": "Cruise ship passenger missing and grounding",
-  "us": false
- },
  "cruise-ship-stranded-cambodia-fuel": {
   "alerted": null,
   "big_sent": false,
@@ -15554,6 +15525,41 @@
   ],
   "title": "The sinking of the Halima causes damage to reefs and debris along the coast of Artemisa",
   "topic": "Halima shipwreck reef damage",
+  "us": false
+ },
+ "halima-sinking": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-22T17:43:26+00:00",
+  "headlines": [
+   "Egyptian survivors recount how the Halima sank after calling for assistance at the port of Mariel"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-22T17:43:26+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZ1huc3JYUHpmcEpTbWgtdHZsa2dLeVdkWmcxZUJTTDNFTnVaSmZhdVFuc0dYUWctR1RvU2E2OGIwRExkZ0VKckR0Ym01UGl4MjJhMHhSVGIyTWJxQ1UyaWlOWVllZktfWWl1bGJYSzlVamNBMUtWQ096QUZ1WlV1d2N5MUJWU2ExcVNlQVpWNml6ZVNzOWJpME1YUUNrVEpJMkUyNlpTNFd1SDZDaVdET2ZXc1ZTZ0U1blBoMTdQaFkzZlU?oc=5",
+   "published": "2026-12-22T17:26:17+00:00",
+   "title": "Egyptian survivors recount how the Halima sank after calling for assistance at the port of Mariel"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZ1huc3JYUHpmcEpTbWgtdHZsa2dLeVdkWmcxZUJTTDNFTnVaSmZhdVFuc0dYUWctR1RvU2E2OGIwRExkZ0VKckR0Ym01UGl4MjJhMHhSVGIyTWJxQ1UyaWlOWVllZktfWWl1bGJYSzlVamNBMUtWQ096QUZ1WlV1d2N5MUJWU2ExcVNlQVpWNml6ZVNzOWJpME1YUUNrVEpJMkUyNlpTNFd1SDZDaVdET2ZXc1ZTZ0U1blBoMTdQaFkzZlU?oc=5",
+  "names": [
+   "Halima"
+  ],
+  "one_line": "Survivors recount the sinking of the vessel Halima near the port of Mariel.",
+  "recent": [
+   {
+    "published": "2026-12-22T17:26:17+00:00",
+    "source": "CiberCuba",
+    "trade": false
+   }
+  ],
+  "score": 45,
+  "sources": [
+   "CiberCuba"
+  ],
+  "title": "Egyptian survivors recount how the Halima sank after calling for assistance at the port of Mariel",
+  "topic": "Halima ship sinking",
   "us": false
  },
  "hantavirus-outbreak-cdc-level-3": {
@@ -23100,40 +23106,6 @@
   "topic": "Magellan Discoverer hybrid cruise ship",
   "us": false
  },
- "maine-coast-wwii-freighter-remains": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -16,
-  "first_seen": "2026-12-15T17:28:16+00:00",
-  "headlines": [
-   "Eight Decades Later Divers Find Remains Off Maine Coast Of Freighter Sunk By Germans"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-15T17:28:16+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNTFoRHFoTnoyT3ZKVzc2dlVsNUs3VG1fNWhZVkQ1Uy1RUXBWb21Dc0NqbkY1WGJzdHVUQ3FKeUlUMVpfckk2cFFjVXdVMEpoX2FYdlM3aEJjSHUxWFF3bXd2S00wOXYxWUJfUkwyVHRvZ0gyOG5aZmVZVWVtZldYVktuV2dLLWxpWTM4ZWJjbUl4MUNIZWtub0FIS3dlMlhvZGpuaGtOT3IwNm02VFJNZU1WS1BQazZ4Z2MydGVJRQ?oc=5",
-   "published": "2026-12-15T17:18:31+00:00",
-   "title": "Eight Decades Later Divers Find Remains Off Maine Coast Of Freighter Sunk By Germans"
-  },
-  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNTFoRHFoTnoyT3ZKVzc2dlVsNUs3VG1fNWhZVkQ1Uy1RUXBWb21Dc0NqbkY1WGJzdHVUQ3FKeUlUMVpfckk2cFFjVXdVMEpoX2FYdlM3aEJjSHUxWFF3bXd2S00wOXYxWUJfUkwyVHRvZ0gyOG5aZmVZVWVtZldYVktuV2dLLWxpWTM4ZWJjbUl4MUNIZWtub0FIS3dlMlhvZGpuaGtOT3IwNm02VFJNZU1WS1BQazZ4Z2MydGVJRQ?oc=5",
-  "names": [],
-  "one_line": "Divers find human remains off the Maine coast from a freighter sunk by Germans eight decades ago.",
-  "recent": [
-   {
-    "published": "2026-12-15T17:18:31+00:00",
-    "source": "The Maine Wire",
-    "trade": false
-   }
-  ],
-  "score": 45,
-  "sources": [
-   "The Maine Wire"
-  ],
-  "title": "Eight Decades Later Divers Find Remains Off Maine Coast Of Freighter Sunk By Germans",
-  "topic": "WWII freighter divers discovery",
-  "us": true
- },
  "malaysian-ro-ro-terminal-allision": {
   "alerted": null,
   "big_sent": false,
@@ -24326,40 +24298,6 @@
   ],
   "title": "2 Michigan deputies shot, critically wounded while making welfare check at home",
   "topic": "Michigan deputies shot",
-  "us": true
- },
- "midwest-snowstorm-chicago-minneapolis": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -56,
-  "first_seen": "2026-12-15T17:28:16+00:00",
-  "headlines": [
-   "More snow for Chicago, Minneapolis, Green Bay Thursday"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-15T17:28:16+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWV9qcmNUdXF5TDZHUlV4OUpKanJGcE0xOFJwcmRtanp1ZmY5YjVBZy01NUt4bzJ2blk1SVJWQk5ELVlLTjVWbTBWbFU5ZG11NHQtdUlGUUNDUjNILTBaQXhndHhZU25fUXByYjhEZzkzTDExeVdUM0tNWFNvVDVYdmRwMTBIVU5PWV8wVllnVnotRkc4X3JnelM2X0RtUQ?oc=5",
-   "published": "2026-12-15T11:34:49+00:00",
-   "title": "More snow for Chicago, Minneapolis, Green Bay Thursday"
-  },
-  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWV9qcmNUdXF5TDZHUlV4OUpKanJGcE0xOFJwcmRtanp1ZmY5YjVBZy01NUt4bzJ2blk1SVJWQk5ELVlLTjVWbTBWbFU5ZG11NHQtdUlGUUNDUjNILTBaQXhndHhZU25fUXByYjhEZzkzTDExeVdUM0tNWFNvVDVYdmRwMTBIVU5PWV8wVllnVnotRkc4X3JnelM2X0RtUQ?oc=5",
-  "names": [],
-  "one_line": "More snow is forecasted for Chicago, Minneapolis, and Green Bay.",
-  "recent": [
-   {
-    "published": "2026-12-15T11:34:49+00:00",
-    "source": "The Weather Channel",
-    "trade": false
-   }
-  ],
-  "score": 5,
-  "sources": [
-   "The Weather Channel"
-  ],
-  "title": "More snow for Chicago, Minneapolis, Green Bay Thursday",
-  "topic": "Midwest snow forecast",
   "us": true
  },
  "minab-smuggled-gasoline-discovery": {
@@ -27309,40 +27247,6 @@
   "topic": "Norwegian Cruise Line anniversary",
   "us": true
  },
- "norwegian-cruise-line-port-canaveral-2028": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -36,
-  "first_seen": "2026-12-15T17:28:16+00:00",
-  "headlines": [
-   "Norwegian Cruise Line brings newest ship to Port Canaveral in 2028"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-15T17:28:16+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORWcwRkdsaGw4bHk5MTg3YTdSZVlDV1U1X1JQMXVMRDF5WDY3N0Z6cGRMdndESVVwcTh5MzBnTUV1TC1PZmtkZzZoeTZEdmxTLXJFZ1Z3Y05jUU1CbkZBZXhnbUZRNkhYSGlsYmp0WVh1cFRhTHZEM3d2MDdUTmpIWFJNOExNUkNoVDJ0ZGRfZUZPbWgxNzdOaEVGRVRGV29fWXY2b1BR?oc=5",
-   "published": "2026-12-15T16:00:00+00:00",
-   "title": "Norwegian Cruise Line brings newest ship to Port Canaveral in 2028"
-  },
-  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORWcwRkdsaGw4bHk5MTg3YTdSZVlDV1U1X1JQMXVMRDF5WDY3N0Z6cGRMdndESVVwcTh5MzBnTUV1TC1PZmtkZzZoeTZEdmxTLXJFZ1Z3Y05jUU1CbkZBZXhnbUZRNkhYSGlsYmp0WVh1cFRhTHZEM3d2MDdUTmpIWFJNOExNUkNoVDJ0ZGRfZUZPbWgxNzdOaEVGRVRGV29fWXY2b1BR?oc=5",
-  "names": [],
-  "one_line": "Norwegian Cruise Line announces its newest ship will homeport in Port Canaveral in 2028.",
-  "recent": [
-   {
-    "published": "2026-12-15T16:00:00+00:00",
-    "source": "The Business Journals",
-    "trade": false
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "The Business Journals"
-  ],
-  "title": "Norwegian Cruise Line brings newest ship to Port Canaveral in 2028",
-  "topic": "Norwegian Cruise Line Port Canaveral",
-  "us": true
- },
  "norwegian-cruise-ship-rescues-boater": {
   "alerted": null,
   "big_sent": false,
@@ -27378,40 +27282,6 @@
   "title": "Norwegian cruise ship rescues person from boat adrift at sea",
   "topic": "Norwegian cruise ship rescues boater",
   "us": true
- },
- "norwegian-fjords-cruise-itinerary-change": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -31,
-  "first_seen": "2026-12-15T17:28:16+00:00",
-  "headlines": [
-   "They Booked a Norwegian Fjords Cruise but Ended Up in Copenhagen and Oslo"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-15T17:28:16+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUGVCZTZQYmVKX09mb3pnVm9nalkyWEozZk82VkZpN05vc1FtbzE4RXJiSUJNWkF2eHlsZEZDRUpuYTN3RWJQdWlKeUU1aXh5OHFGUzZudUNYM0xOZmRUeWpmQkh2MmhHd1d5NnR6MDEydkJZckw3QjdyTmFoSFhCU1hKQ05DbTRUYlVrYmVUN016dTY5NFhEWmFZZlhCOERxbHZPTzlGYlNDTWJqTU92anAtcFlZdnBaQUlJdA?oc=5",
-   "published": "2026-12-15T15:09:19+00:00",
-   "title": "They Booked a Norwegian Fjords Cruise but Ended Up in Copenhagen and Oslo"
-  },
-  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUGVCZTZQYmVKX09mb3pnVm9nalkyWEozZk82VkZpN05vc1FtbzE4RXJiSUJNWkF2eHlsZEZDRUpuYTN3RWJQdWlKeUU1aXh5OHFGUzZudUNYM0xOZmRUeWpmQkh2MmhHd1d5NnR6MDEydkJZckw3QjdyTmFoSFhCU1hKQ05DbTRUYlVrYmVUN016dTY5NFhEWmFZZlhCOERxbHZPTzlGYlNDTWJqTU92anAtcFlZdnBaQUlJdA?oc=5",
-  "names": [],
-  "one_line": "Cruise passengers booked for the Norwegian Fjords end up visiting Copenhagen and Oslo instead.",
-  "recent": [
-   {
-    "published": "2026-12-15T15:09:19+00:00",
-    "source": "FTN news",
-    "trade": false
-   }
-  ],
-  "score": 30,
-  "sources": [
-   "FTN news"
-  ],
-  "title": "They Booked a Norwegian Fjords Cruise but Ended Up in Copenhagen and Oslo",
-  "topic": "Norwegian Fjords cruise rerouting",
-  "us": false
  },
  "norwegian-salmon-dark-spots-decline": {
   "alerted": null,
@@ -35435,42 +35305,6 @@
   "topic": "Multi-vehicle collision South Carolina",
   "us": true
  },
- "south-daytona-tornado": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-15T17:28:16+00:00",
-  "brk_score": 10,
-  "eff": -51,
-  "first_seen": "2026-12-15T17:28:16+00:00",
-  "headlines": [
-   "EF0 tornado rips through South Daytona yard"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-15T17:28:16+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcTh0VUg4QXV6bEFuS0lrNjVYM050X2szV3VweVpWVFRpUzBCYmpMWlVONDU2bUlGVVZGZ3pDOU9lRTVsR1hXNExtbjhKdG45S29mUGo3M2hqdExGdE05RXZuekFvNkxRSWJxQ3ZuYmJRdzZ2Q2dSNTAxZnFhNDhhSk5yMWNSTXk1UlUzUVBIdw?oc=5",
-   "published": "2026-12-15T13:45:57+00:00",
-   "title": "EF0 tornado rips through South Daytona yard"
-  },
-  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcTh0VUg4QXV6bEFuS0lrNjVYM050X2szV3VweVpWVFRpUzBCYmpMWlVONDU2bUlGVVZGZ3pDOU9lRTVsR1hXNExtbjhKdG45S29mUGo3M2hqdExGdE05RXZuekFvNkxRSWJxQ3ZuYmJRdzZ2Q2dSNTAxZnFhNDhhSk5yMWNSTXk1UlUzUVBIdw?oc=5",
-  "names": [],
-  "one_line": "An EF0 tornado rips through a South Daytona yard.",
-  "recent": [
-   {
-    "published": "2026-12-15T13:45:57+00:00",
-    "source": "The Weather Channel",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "The Weather Channel"
-  ],
-  "title": "EF0 tornado rips through South Daytona yard",
-  "topic": "South Daytona tornado damage",
-  "us": true
- },
  "south-toledo-shooting-guilty-plea": {
   "alerted": null,
   "big_sent": false,
@@ -36226,19 +36060,19 @@
   "checked_old": null,
   "first_seen": "2026-12-22T13:09:34+00:00",
   "headlines": [
-   "Manuel Hernandez expected to plead guilty in deadly Statue of Liberty boat capsizing",
-   "Captain in tour boat capsizing that killed mother and baby due in court",
    "Boat operator expected to plead guilty in deadly New York Harbor capsizing that killed mother, baby",
    "Boat operator pleads guilty in deadly New York Harbor capsizing",
    "Boat Captain Pleads Guilty to Misconduct ADeadly Capsizing",
-   "Operator of boat that capsized near Statue of Liberty, killing mother and infant, pleads guilty"
+   "Operator of boat that capsized near Statue of Liberty, killing mother and infant, pleads guilty",
+   "Speedboat pilot pleads guilty after capsizing killed mother, infant near Statue of Liberty",
+   "Boat Captain Pleads Guilty In Fatal Boat Capsizing Near Statue Of Liberty"
   ],
   "hot": null,
-  "last_seen": "2026-12-22T16:44:31+00:00",
+  "last_seen": "2026-12-22T17:43:26+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOandJWTJEbTdTWUVRYUJRcEppUjhtUEdPbG11RTV1eEh1di13M0s0SW9nbjZQQ0lQeXdEUnMxMWVGdE5zU1E1MzhJZjk4LVlnS3pQQVMzblRKNGMwVTdzV1NFOHdERTFNWWdwMWRrWjN4TWlUUENzdjByZTBHZHB1LUIzZGNYMUkxLUgw?oc=5",
-   "published": "2026-12-22T16:27:46+00:00",
-   "title": "Operator of boat that capsized near Statue of Liberty, killing mother and infant, pleads guilty"
+   "link": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxNOEhBZzBRN1c3Uk9hM3dLM1RPVTFNVzJ4aVl4aUFxaWNyWjFSX0hudkk5MDA5dmpBNnpzWVc3VmdteWFFUllEYi1Zd2MwU2poM2IwdmExcmlTTlkwZldjNkdBdXpudGZvb3gtNkVyd2pLVTFPdFVfLWdWX1R2SmgzOWhrTXcwcFY1RGY4RzAyOTZybnA1bHoybjNtZGswWjN4eERLdlRQRHNKd01POHR2X3JRVTRkWm9HYU9wbVhVWHVBaXdrZkRlUzg1MEJfbUUyNjhzOFpVTDVfdDN6MkV6M0VNRl9pRnRTcHl2OFhlY0FSbDRERXJYY3dpMGF4WURvclUzWnNPNnhYSWhwaXc3SXotSlJWRi1SdHdkSlp5WG9HX1B2R0xYT2lEZzJ0OWdWRV92bVktMllUSGtCMTBzcWhNbDF0VkdFcFFGcTlwbG9pdXlTVTJSSEVCY1g?oc=5",
+   "published": "2026-12-22T17:42:24+00:00",
+   "title": "Speedboat pilot pleads guilty after capsizing killed mother, infant near Statue of Liberty"
   },
   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOb29nSm5hU1U2cE10SW5kTXpNUlJkUlRLaVByRGItUHF2NGFPemJiWXZFQldfMXJTdU83OUhoLXBTaDhKakl6LURtYVZSZlFPdXkzNW8xLTNUWnBNVWVMX3BxSTB6WTRyNGdkN2dXQ1hmMkV3Zk1McXc0Z19WYl9GRGJIZ1RlS2dGUFBPVWwyaFdXbWVaQ3NfdtIBngFBVV95cUxPTk9YWElsaDNiMExET2RCYVhWSnJRb2RoZ2h6TmZYR2NDbWlXc1JjOGVxT3lrV1l6R09uQVFzdDNVRExxMzFTRGFKaTZMVG5IV2NCcHcxRDRVQ2g0ei1GVk9MRHZpQkU4UzJSZkk2SExsdEk5SWNoUUhvUGZvNzRub052TkVMeHpUNTdFWUpYcGRiLUlLUlM0c1Z0Tkdydw?oc=5",
   "names": [
@@ -36275,6 +36109,16 @@
     "published": "2026-12-22T16:27:46+00:00",
     "source": "Newsday",
     "trade": false
+   },
+   {
+    "published": "2026-12-22T17:42:24+00:00",
+    "source": "KEYE",
+    "trade": false
+   },
+   {
+    "published": "2026-12-22T17:34:34+00:00",
+    "source": "News12 | New Jersey",
+    "trade": false
    }
   ],
   "score": 70,
@@ -36284,7 +36128,9 @@
    "ABC11 News",
    "ABC News - Breaking News, Latest News and Videos",
    "The New York Times",
-   "Newsday"
+   "Newsday",
+   "KEYE",
+   "News12 | New Jersey"
   ],
   "title": "Boat operator pleads guilty in deadly New York Harbor capsizing",
   "topic": "Statue of Liberty capsizing",
@@ -38423,15 +38269,15 @@
   "eff": 25,
   "first_seen": "2026-12-21T19:22:44+00:00",
   "headlines": [
-   "‘Titanique’ to Release Live Capture Movie, Broadway Cast to Reunite in London in January",
    "Titanique’s Original Broadway Cast to Reunite for Big-Screen Adaptation of Céline Dion Musical",
    "Titaníque Broadway Cast To Reunite In London For 2027 Cinema Release",
    "\"Titanique\" Live Capture Movie in Works",
    "TITANIQUE coming to cinemas with original Broadway cast returning to film in London",
-   "TITANIQUE – PRO-SHOT FILM – CINEMA RELEASE ANNOUNCED FOR 2027"
+   "TITANIQUE – PRO-SHOT FILM – CINEMA RELEASE ANNOUNCED FOR 2027",
+   "Titaníque Broadway Cast Reunite in London to Film for Cinemas"
   ],
   "hot": null,
-  "last_seen": "2026-12-22T17:23:53+00:00",
+  "last_seen": "2026-12-22T17:43:26+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1GVmFqVHdPdjg4TU0tNlhCM01XZkkxTVVaVXlKenBRa05DX2tsMXgtX2JCUTFTTUhoQmNOdUtwSUNuYk85UWlEUi1lZWtmRjNiUWMzVXd6UzZOclVreHhvU3Rldkk?oc=5",
    "published": "2026-12-22T12:53:32+00:00",
@@ -38452,6 +38298,11 @@
     "published": "2026-12-22T09:18:18+00:00",
     "source": "West End Best Friend",
     "trade": false
+   },
+   {
+    "published": "2026-12-22T09:31:48+00:00",
+    "source": "West End Theatre",
+    "trade": false
    }
   ],
   "score": 30,
@@ -38462,7 +38313,8 @@
    "Stageberry",
    "Sada Elbalad English",
    "West End Best Friend",
-   "Theatre Fan"
+   "Theatre Fan",
+   "West End Theatre"
   ],
   "title": "\"Titanique\" Live Capture Movie in Works",
   "topic": "Titanique live capture movie",
