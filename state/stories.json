@@ -2154,14 +2154,14 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-22T07:43:01+00:00",
+  "brk_at": "2026-12-22T07:46:35+00:00",
   "brk_score": 25,
-  "first_seen": "2026-12-22T07:43:01+00:00",
+  "first_seen": "2026-12-22T07:46:35+00:00",
   "headlines": [
    "Heavy rain and lightning hit Athens, as gale-force winds bring down trees and cause damage"
   ],
   "hot": null,
-  "last_seen": "2026-12-22T07:43:01+00:00",
+  "last_seen": "2026-12-22T07:46:35+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQTAxS0dUSmFEM3M2dktKMTFRanJTMDE2Y0lEVXRqb0dJUnhzUFZwSnlmQzJqQmxweHE1dUZ5bUdXNUZSNG8xdEh6ZWJOV1R1VkMzVW9oem1nMUI5UF9xbXdGeHJqcXRvRWVmTTNiVHpxMExweVQ1MGtkejZENFFkNExqQTZQUmpBZ0UxVVI3VEVvZUxGZ1o4RU85TlZDVGludUQ3c0VGSU41dFBhU01CLUVYa051ZFlhQ1NLRWUwX01iRVlKQUpPTzU1R1lFeWxB?oc=5",
    "published": "2026-12-22T05:49:47+00:00",
@@ -2169,7 +2169,7 @@
   },
   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQTAxS0dUSmFEM3M2dktKMTFRanJTMDE2Y0lEVXRqb0dJUnhzUFZwSnlmQzJqQmxweHE1dUZ5bUdXNUZSNG8xdEh6ZWJOV1R1VkMzVW9oem1nMUI5UF9xbXdGeHJqcXRvRWVmTTNiVHpxMExweVQ1MGtkejZENFFkNExqQTZQUmpBZ0UxVVI3VEVvZUxGZ1o4RU85TlZDVGludUQ3c0VGSU41dFBhU01CLUVYa051ZFlhQ1NLRWUwX01iRVlKQUpPTzU1R1lFeWxB?oc=5",
   "names": [],
-  "one_line": "Gale-force winds and heavy rain caused damage and downed trees in Athens.",
+  "one_line": "Heavy storms and gale-force winds caused damage and downed trees across Athens.",
   "recent": [
    {
     "published": "2026-12-22T05:49:47+00:00",
@@ -2511,14 +2511,14 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-22T07:43:01+00:00",
+  "brk_at": "2026-12-22T07:46:35+00:00",
   "brk_score": 35,
-  "first_seen": "2026-12-22T07:43:01+00:00",
+  "first_seen": "2026-12-22T07:46:35+00:00",
   "headlines": [
    "Aerial surveillance leads to illegal foreign fishing vessel apprehension off Western Australia"
   ],
   "hot": null,
-  "last_seen": "2026-12-22T07:43:01+00:00",
+  "last_seen": "2026-12-22T07:46:35+00:00",
   "latest": {
    "link": "https://www.bairdmaritime.com/fishing/regulation-enforcement/aerial-surveillance-leads-to-illegal-foreign-fishing-vessel-apprehension-off-western-australia",
    "published": "2026-12-22T03:38:53+00:00",
@@ -2526,7 +2526,7 @@
   },
   "link": "https://www.bairdmaritime.com/fishing/regulation-enforcement/aerial-surveillance-leads-to-illegal-foreign-fishing-vessel-apprehension-off-western-australia",
   "names": [],
-  "one_line": "Authorities apprehended an illegal foreign fishing vessel off the coast of Western Australia.",
+  "one_line": "Authorities apprehended an illegal foreign fishing vessel off the coast of Western Australia following aerial surveillance.",
   "recent": [
    {
     "published": "2026-12-22T03:38:53+00:00",
@@ -2539,7 +2539,7 @@
    "Baird Maritime"
   ],
   "title": "Aerial surveillance leads to illegal foreign fishing vessel apprehension off Western Australia",
-  "topic": "Illegal fishing apprehension",
+  "topic": "Illegal fishing vessel apprehension",
   "us": false
  },
  "australian-police-ship-cocaine-seizure": {
@@ -4856,17 +4856,16 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-22T07:43:01+00:00",
+  "brk_at": "2026-12-22T07:46:35+00:00",
   "brk_score": 85,
   "eff": 74,
   "first_seen": "2026-12-21T16:29:17+00:00",
   "headlines": [
    "All 23 Crew Rescued From Burning Tanker in Indian Ocean",
-   "All 23 Crew Members Rescued from Tanker Raon Teresa After Engine Room Fire in the Indian Ocean",
    "Tanker catches fire in Bay of Bengal; all 23 crew rescued"
   ],
   "hot": "burning-tanker-indian-ocean-rescue",
-  "last_seen": "2026-12-22T07:43:01+00:00",
+  "last_seen": "2026-12-22T07:46:35+00:00",
   "latest": {
    "link": "https://www.bairdmaritime.com/security/incidents/accidents/raon-teresa-tanker-fire-rescue",
    "published": "2026-12-22T06:57:33+00:00",
@@ -4876,7 +4875,7 @@
   "names": [
    "Raon Teresa"
   ],
-  "one_line": "All 23 crew members were rescued from the burning tanker Raon Teresa in the Bay of Bengal.",
+  "one_line": "All 23 crew members were rescued from the tanker Raon Teresa after it caught fire in the Bay of Bengal.",
   "recent": [
    {
     "published": "2026-12-22T06:57:33+00:00",
@@ -4887,7 +4886,6 @@
   "score": 85,
   "sources": [
    "gCaptain",
-   "Data Portuaria",
    "Baird Maritime"
   ],
   "title": "Tanker catches fire in Bay of Bengal; all 23 crew rescued",
@@ -5356,7 +5354,7 @@
    "Abandoned building in Camden collapses as crews extinguish overnight fire"
   ],
   "hot": null,
-  "last_seen": "2026-12-22T07:43:01+00:00",
+  "last_seen": "2026-12-22T07:46:35+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPMUZhMVhlZDJ0d1g2ejJNdjB1b3NoV2dkbFcwakJ0Z28xWENiMVd3eHFmVFhIME00dk95RXI1ZGhCT1IzMmJWeDNBeVZ2LWVwUG5ITlNvWE54VE1pLWxjWXh4WDN3TnVvZVdobDRuR1h1VmI5V3ZzZG5BWWpNR0lyZnZLMWJXWXZNUXZvY2lnQ1BlR1NuYUJucEpZemxKSDdIa0ZzaVhwaEtFTW5pUEFhbVFDLXM4WEJqWXRfOEpSdHpkN0M0a0RIMVVNZmhKUEcxalBtUnI2RU9OSV9t?oc=5",
    "published": "2026-12-21T15:11:00+00:00",
@@ -5366,7 +5364,7 @@
   "names": [],
   "one_line": "An abandoned building in Camden collapsed following an overnight fire.",
   "recent": [],
-  "score": 20,
+  "score": 25,
   "sources": [
    "NBC10 Philadelphia",
    "6abc Philadelphia",
@@ -7211,7 +7209,7 @@
    "China’s Jiaolong Submersible Passes Deep-Sea Trials Beyond 7,000 Meters"
   ],
   "hot": null,
-  "last_seen": "2026-12-22T07:43:01+00:00",
+  "last_seen": "2026-12-22T07:46:35+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBoNEZTMXZlUGtDNDhQaFV6Njk2cDhrNDBzbkVSbXlTVWh5WHRmRkZLalEtVkRWdTk0SU56TUZnYkFrMDZ0ck5xeUM1QVNJNUJTcVIxYVFGMnZmWXQtRWlHc2V0Yzg3aDM5RWtFX0g3RQ?oc=5",
    "published": "2026-12-22T02:57:37+00:00",
@@ -8503,7 +8501,7 @@
    "Cruise Ship Passenger Evacuated After Medical Emergency"
   ],
   "hot": "coast-guard-medevac-cruise-ship",
-  "last_seen": "2026-12-22T07:43:01+00:00",
+  "last_seen": "2026-12-22T07:46:35+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdXZCLU5HNU01MUQ3R1RNcUItQzlmeTVpZngza1VOT25ZXzFkQ1RNdlRVX3FzNml0QmQ4empDYmJNdU5zU19kLWctTUlacGZpaUx4bDhXQWpDN2xCbWZWbGd4T0dkTWZIdExMbGhSdVZyYTE2cWJOajZXVTFzbXJaR1REc2c3WWMtTWZLYkctQnpici1YTVM4NVY4RVNCVWtGMURCX3YzLWlvelpsVFJud1FpYlAyZ0E?oc=5",
    "published": "2026-12-21T16:12:18+00:00",
@@ -8616,14 +8614,14 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-22T07:43:01+00:00",
+  "brk_at": "2026-12-22T07:46:35+00:00",
   "brk_score": 40,
-  "first_seen": "2026-12-22T07:43:01+00:00",
+  "first_seen": "2026-12-22T07:46:35+00:00",
   "headlines": [
    "U.S. Coast Guard searching for man believed to have been last seen on Tuesday"
   ],
   "hot": null,
-  "last_seen": "2026-12-22T07:43:01+00:00",
+  "last_seen": "2026-12-22T07:46:35+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMHVreDB1UUdfZHk2cGNHLWZTZ3RpRXFhZG1ocmdSR2I3SVppdzE2VVRhWllKUUlnZ3hnWVVjZ0VzY1QybVcweFVxN1c2d1V5ZGRlZFNsREgzSkFIMDlPWElEYmV1VHg1bGZlNTlvMWFCZ2Q3TVFqU1gxbUx1S245SHVpTjRVbmxlbmJ2VzI1QTVCbzFzNDFFMjBDejdtMUdUc2xTS1VqQmlaNEtfYVRIOU5pQmpJV0JzeTl6Rlln?oc=5",
    "published": "2026-12-21T20:59:52+00:00",
@@ -8631,7 +8629,7 @@
   },
   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMHVreDB1UUdfZHk2cGNHLWZTZ3RpRXFhZG1ocmdSR2I3SVppdzE2VVRhWllKUUlnZ3hnWVVjZ0VzY1QybVcweFVxN1c2d1V5ZGRlZFNsREgzSkFIMDlPWElEYmV1VHg1bGZlNTlvMWFCZ2Q3TVFqU1gxbUx1S245SHVpTjRVbmxlbmJ2VzI1QTVCbzFzNDFFMjBDejdtMUdUc2xTS1VqQmlaNEtfYVRIOU5pQmpJV0JzeTl6Rlln?oc=5",
   "names": [],
-  "one_line": "The US Coast Guard is searching for a man who went missing earlier this week.",
+  "one_line": "The US Coast Guard is conducting a search for a man who went missing earlier this week.",
   "recent": [
    {
     "published": "2026-12-21T20:59:52+00:00",
@@ -8644,7 +8642,7 @@
    "NewsBreak: Local News & Alerts"
   ],
   "title": "U.S. Coast Guard searching for man believed to have been last seen on Tuesday",
-  "topic": "Coast Guard missing person",
+  "topic": "Coast Guard search operation",
   "us": true
  },
  "coast-guard-operation-renew": {
@@ -9050,7 +9048,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-22T07:43:01+00:00",
+  "brk_at": "2026-12-22T07:46:35+00:00",
   "brk_score": 15,
   "eff": 0,
   "first_seen": "2026-12-21T19:12:59+00:00",
@@ -9062,7 +9060,7 @@
    "Four homes engulfed in Columbia County townhome fire"
   ],
   "hot": null,
-  "last_seen": "2026-12-22T07:43:01+00:00",
+  "last_seen": "2026-12-22T07:46:35+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPaXc3UWJXcWVrN1NSR3A3TkNtQndkNVB5SGw5OTduVy11cGlaS2lMcTdiSVl0ZG1KUXhjWXZGV053QU92bFEtazVHbHh0NnpvaUNkTGlET3dQcEtCcDFvMjNsdTg1Tk9xZEN4WlhRM2VuVS1HSDJXQndycU1HY3Z0QnFmckVSSnNWQnkyRUpNM2NtaTE2RHdTRzJjYmt1dUU3UHk2Q3ZGcDFQUDdQN3BDVWJva1Ftd1MwcFdMcm1kdHhRZzYzNTJn?oc=5",
    "published": "2026-12-22T03:47:00+00:00",
@@ -9070,7 +9068,7 @@
   },
   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPaXc3UWJXcWVrN1NSR3A3TkNtQndkNVB5SGw5OTduVy11cGlaS2lMcTdiSVl0ZG1KUXhjWXZGV053QU92bFEtazVHbHh0NnpvaUNkTGlET3dQcEtCcDFvMjNsdTg1Tk9xZEN4WlhRM2VuVS1HSDJXQndycU1HY3Z0QnFmckVSSnNWQnkyRUpNM2NtaTE2RHdTRzJjYmt1dUU3UHk2Q3ZGcDFQUDdQN3BDVWJva1Ftd1MwcFdMcm1kdHhRZzYzNTJn?oc=5",
   "names": [],
-  "one_line": "Four homes were engulfed in a townhouse fire in Columbia County.",
+  "one_line": "Firefighters battled a blaze that engulfed four townhomes in Columbia County.",
   "recent": [
    {
     "published": "2026-12-22T03:47:00+00:00",
@@ -9574,12 +9572,12 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "first_seen": "2026-12-22T07:43:01+00:00",
+  "first_seen": "2026-12-22T07:46:35+00:00",
   "headlines": [
    "Costa Serena cruise ship makes first call at Puerto Madryn, Chubut"
   ],
   "hot": null,
-  "last_seen": "2026-12-22T07:43:01+00:00",
+  "last_seen": "2026-12-22T07:46:35+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQlFvcDZCLTRiOWs3dTNYOXhreVJ5QjIxSnhJUFRPUVZXRmRfWTcyd3A2cVdaR1VQcTdGYXg2eVBRdTNKc2paTjFiVGNzdHRyc05nV1JUN0drR1N2WUExSkQzWDlMamtqeVJLS0VjZXBIY3BTRVRHSVcwVFVCcUU1dnJqZTNob3lHa3hiZEVva1Bucl8yQTI0S0RSTVhQcndVTUFoOEhOVy05cW45aHlud2tR?oc=5",
    "published": "2026-12-21T22:05:19+00:00",
@@ -9589,7 +9587,7 @@
   "names": [
    "Costa Serena"
   ],
-  "one_line": "The cruise ship Costa Serena made its first call at Puerto Madryn.",
+  "one_line": "The cruise ship Costa Serena has made its inaugural call at Puerto Madryn, Argentina.",
   "recent": [
    {
     "published": "2026-12-21T22:05:19+00:00",
@@ -9597,12 +9595,12 @@
     "trade": false
    }
   ],
-  "score": 20,
+  "score": 25,
   "sources": [
    "Data Portuaria"
   ],
   "title": "Costa Serena cruise ship makes first call at Puerto Madryn, Chubut",
-  "topic": "Costa Serena maiden call",
+  "topic": "Costa Serena cruise call",
   "us": false
  },
  "country-knolls-dui-crash": {
@@ -10206,6 +10204,39 @@
   "topic": "Cruise ship generator fire",
   "us": true
  },
+ "cruise-ship-launches-2027": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-22T07:46:35+00:00",
+  "headlines": [
+   "Huge new Southampton cruise ship among nine launches worldwide in 2027"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-22T07:46:35+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPX1RnbjhrSkh5TFNmcjdPbzhZNW5ZUlNuSzB1a2RvTHhkZk1MbGpNdUpPYXlqWHF1SmJPVXNiUEZ5RVVscS04RUdxeVFGazBHdmM0X3REOVYzc2lqUEd1OE5fSGlQVDJfQkdyQlJZSXNwZ3ZjeWwzSXc4blkwd2ljeTVfTFRWMTVHeW82cjZ4NkxaZlNRSnVoRVZkUQ?oc=5",
+   "published": "2026-12-22T03:30:00+00:00",
+   "title": "Huge new Southampton cruise ship among nine launches worldwide in 2027"
+  },
+  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPX1RnbjhrSkh5TFNmcjdPbzhZNW5ZUlNuSzB1a2RvTHhkZk1MbGpNdUpPYXlqWHF1SmJPVXNiUEZ5RVVscS04RUdxeVFGazBHdmM0X3REOVYzc2lqUEd1OE5fSGlQVDJfQkdyQlJZSXNwZ3ZjeWwzSXc4blkwd2ljeTVfTFRWMTVHeW82cjZ4NkxaZlNRSnVoRVZkUQ?oc=5",
+  "names": [],
+  "one_line": "Southampton is set to host one of nine major cruise ship launches scheduled for 2027.",
+  "recent": [
+   {
+    "published": "2026-12-22T03:30:00+00:00",
+    "source": "Daily Echo",
+    "trade": false
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "Daily Echo"
+  ],
+  "title": "Huge new Southampton cruise ship among nine launches worldwide in 2027",
+  "topic": "New cruise ship launches",
+  "us": false
+ },
  "cruise-ship-passenger-missing-grounding": {
   "alerted": null,
   "big_sent": false,
@@ -10577,6 +10608,33 @@
   "title": "A cargo ship turning in the lower Danube struck a tanker riding at anchor with nearly 5,000 tons of sunflower oil aboard, and the moving vessel came away with the hull breach",
   "topic": "Cargo ship tanker collision Danube",
   "us": false
+ },
+ "dark-web-guilty-plea": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-22T07:46:35+00:00",
+  "headlines": [
+   "Dark web investigation leads to guilty plea from Minneapolis man"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-22T07:46:35+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNbU41YVdNSmsyZlZBWXBOb2g5X19lUlBzVTRjaGx4UUlCVjVfMXJmMVBDN3lUVkQ3ek9DUU93bkVWa1ZMaW4zR0czMkpPa04tUmJpVDFVczBXU3dmbjlzQlNhNVNSeGFaTm1OZ01lZ05KaTVpSmpzR2hXZ093eEJYaVlmUTBSOEhmajQ4SUlzRVFKT01PMi1WUVhPN19MX2M4YXBhdGhORWFVb3Y3UHJ5a2dTQXdPQlZ1V3dGTlRURGlLa01SQUE2R2tKaWk1aHFmSTV6NGExcw?oc=5",
+   "published": "2026-12-21T13:10:00+00:00",
+   "title": "Dark web investigation leads to guilty plea from Minneapolis man"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNbU41YVdNSmsyZlZBWXBOb2g5X19lUlBzVTRjaGx4UUlCVjVfMXJmMVBDN3lUVkQ3ek9DUU93bkVWa1ZMaW4zR0czMkpPa04tUmJpVDFVczBXU3dmbjlzQlNhNVNSeGFaTm1OZ01lZ05KaTVpSmpzR2hXZ093eEJYaVlmUTBSOEhmajQ4SUlzRVFKT01PMi1WUVhPN19MX2M4YXBhdGhORWFVb3Y3UHJ5a2dTQXdPQlZ1V3dGTlRURGlLa01SQUE2R2tKaWk1aHFmSTV6NGExcw?oc=5",
+  "names": [],
+  "one_line": "A Minneapolis man pleaded guilty following a dark web investigation.",
+  "recent": [],
+  "score": 10,
+  "sources": [
+   "KIMT"
+  ],
+  "title": "Dark web investigation leads to guilty plea from Minneapolis man",
+  "topic": "Dark web investigation",
+  "us": true
  },
  "dart-accident-ntsb-report": {
   "alerted": null,
@@ -11661,12 +11719,12 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "first_seen": "2026-12-22T07:43:01+00:00",
+  "first_seen": "2026-12-22T07:46:35+00:00",
   "headlines": [
    "Dominican Republic reports record drug seizures in street raids"
   ],
   "hot": null,
-  "last_seen": "2026-12-22T07:43:01+00:00",
+  "last_seen": "2026-12-22T07:46:35+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRHlDWGxkTkZIbWJfY3FzcE9fYUpQbENKODNZcmdab3k0dXNZY1RiSXJJWkNCZENmOWNRa3RQVkxtZ2xKc1pXRnNQNDQzRElTaWt3MUp1RFk5VjhpYm0xOC1mM2YxcF9uQTRDU3ZVUEcwRGEtYWNwbGVEMEpYWnpKWDJNaTdtdll1RjB0TGlSSXIyMnlyVWNLNUJ3?oc=5",
    "published": "2026-12-22T07:15:05+00:00",
@@ -11674,7 +11732,7 @@
   },
   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRHlDWGxkTkZIbWJfY3FzcE9fYUpQbENKODNZcmdab3k0dXNZY1RiSXJJWkNCZENmOWNRa3RQVkxtZ2xKc1pXRnNQNDQzRElTaWt3MUp1RFk5VjhpYm0xOC1mM2YxcF9uQTRDU3ZVUEcwRGEtYWNwbGVEMEpYWnpKWDJNaTdtdll1RjB0TGlSSXIyMnlyVWNLNUJ3?oc=5",
   "names": [],
-  "one_line": "The Dominican Republic reported record drug seizures following street raids.",
+  "one_line": "The Dominican Republic reported record drug seizures during recent street raids.",
   "recent": [
    {
     "published": "2026-12-22T07:15:05+00:00",
@@ -11682,12 +11740,12 @@
     "trade": false
    }
   ],
-  "score": 25,
+  "score": 20,
   "sources": [
    "Antigua News"
   ],
   "title": "Dominican Republic reports record drug seizures in street raids",
-  "topic": "Drug seizure report",
+  "topic": "Drug seizure operations",
   "us": false
  },
  "dominican-republic-missing-boat-feds": {
@@ -13003,7 +13061,7 @@
    "Engine Room Fire Aboard Ro-Ro Vessel Akranes in Tórshavn, Faroe Islands"
   ],
   "hot": null,
-  "last_seen": "2026-12-22T07:43:01+00:00",
+  "last_seen": "2026-12-22T07:46:35+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNEVybUZnNUU1Zno3emdlbnI4Y010MEtFNHRqUmpJT1FKWmpPYVppd3U5ZlBsUGtrSUs3SlJvX3VfdHg1c0ZNUkdhUVg2b09FQm5GRWpIVVgxZHdNb1hOcU9tVzF4eWNZRnJ4ZWt6aUF6WUZnbFY0QXpuMG5NcnRyUjdhVVd6NzB6c1pmN2Y3cUpCb21heExXcUdza2pOY1FCakVmQTBEaTMyckZjY3hDLXZSZ1pBZnZJ?oc=5",
    "published": "2026-12-21T17:15:27+00:00",
@@ -13013,7 +13071,7 @@
   "names": [
    "Akranes"
   ],
-  "one_line": "An engine room fire occurred aboard the Ro-Ro vessel Akranes while in Tórshavn.",
+  "one_line": "An engine room fire occurred aboard the Ro-Ro vessel Akranes while docked in Tórshavn.",
   "recent": [],
   "score": 55,
   "sources": [
@@ -15521,6 +15579,41 @@
   "topic": "Train carrying tanker cars crashes",
   "us": true
  },
+ "greater-noida-fog-crash": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-22T07:46:35+00:00",
+  "brk_score": 20,
+  "first_seen": "2026-12-22T07:46:35+00:00",
+  "headlines": [
+   "Greater Noida fog chaos: Multiple vehicles collide on Dadri Bypass, several injured | Watch"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-22T07:46:35+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQek9iUE5fc21fVW5NWHBfbXluOTdYamo1TG9Yb3UwU2dzRm9sWkR5ZUJ5cURhc1YzTlJvZ19YeU02SUdSdXh0UzBycmNOQ0p6dERTSmVkd0xBN3lrZFAzenVVd1VnMjFpckRFa1lGeVpILV9rVGM5bkVqUWQ2UTlWV2l0RXZDTFBtT21sbXpGamhsamVhWkY4YnBDZFhMSGg3ZFFJOF9SMl92ejNid056SzBYM29iSmZkWHREamYwT2lXQ0Exc1QybDJSYXAzNzJkcTg0YXNKRzlBU1XSAeABQVVfeXFMT0tKbUpUZEx5QjYyc1REZXlFZG1MVTNFYlJOcTlzYXBySWlXeGlJTklYT01mYkctd2MzdnZKTTB6dy0tcVFoTmU5Y1dfU05hbVBJd1BLdUtWal85S0RKUERlT2JqU0hwSVVSN3VKbHQ3TG5tVlphZFFzVl9rel9td0N3N3hkajBEVXl2NzNfdG1MS3VJeEd1eU80ellBNTJocDJQYXVCRVEzOXBfdkFxNTVhVk1QQUtFSEU5bV9JbS1rTHRsOGVrV1hTdTZMUXBUMm9oaVJvTm9JQkFyNVhRTDU?oc=5",
+   "published": "2026-12-22T05:24:51+00:00",
+   "title": "Greater Noida fog chaos: Multiple vehicles collide on Dadri Bypass, several injured | Watch"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQek9iUE5fc21fVW5NWHBfbXluOTdYamo1TG9Yb3UwU2dzRm9sWkR5ZUJ5cURhc1YzTlJvZ19YeU02SUdSdXh0UzBycmNOQ0p6dERTSmVkd0xBN3lrZFAzenVVd1VnMjFpckRFa1lGeVpILV9rVGM5bkVqUWQ2UTlWV2l0RXZDTFBtT21sbXpGamhsamVhWkY4YnBDZFhMSGg3ZFFJOF9SMl92ejNid056SzBYM29iSmZkWHREamYwT2lXQ0Exc1QybDJSYXAzNzJkcTg0YXNKRzlBU1XSAeABQVVfeXFMT0tKbUpUZEx5QjYyc1REZXlFZG1MVTNFYlJOcTlzYXBySWlXeGlJTklYT01mYkctd2MzdnZKTTB6dy0tcVFoTmU5Y1dfU05hbVBJd1BLdUtWal85S0RKUERlT2JqU0hwSVVSN3VKbHQ3TG5tVlphZFFzVl9rel9td0N3N3hkajBEVXl2NzNfdG1MS3VJeEd1eU80ellBNTJocDJQYXVCRVEzOXBfdkFxNTVhVk1QQUtFSEU5bV9JbS1rTHRsOGVrV1hTdTZMUXBUMm9oaVJvTm9JQkFyNVhRTDU?oc=5",
+  "names": [],
+  "one_line": "Heavy fog led to a multi-vehicle collision on the Dadri Bypass in Greater Noida.",
+  "recent": [
+   {
+    "published": "2026-12-22T05:24:51+00:00",
+    "source": "Moneycontrol.com",
+    "trade": false
+   }
+  ],
+  "score": 20,
+  "sources": [
+   "Moneycontrol.com"
+  ],
+  "title": "Greater Noida fog chaos: Multiple vehicles collide on Dadri Bypass, several injured | Watch",
+  "topic": "Multiple vehicle collision",
+  "us": false
+ },
  "greece-organized-crime-arrests": {
   "alerted": null,
   "big_sent": false,
@@ -15588,6 +15681,39 @@
   "title": "Greek Company Pleads Guilty to US MARPOL Count and Ordered to Pay $2M Fine",
   "topic": "Greek shipping company MARPOL fine",
   "us": true
+ },
+ "greek-wreck-archaeology": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-22T07:46:35+00:00",
+  "headlines": [
+   "Underwater archaeologists surveyed a Greek wreck; the 2,400-year-old cargo holds up to 650 amphorae from 2,400 years ago | World News"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-22T07:46:35+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPQmUxYzZPX0pXS3VvNTRBNV9uOHp3QjlYcWM3S2hZQWZPUHE2Ykd3V1NhemFEYWtnbHhMMFoweHVIN19yLWl5T3p3d1k5RVVzc1R2WmVBeWtndVo3eWdEXzZieldpWU1MMXF4ZUhnQnY4VDVLOXg1V25qUWVDSU9ib3VabFJNbjFtVjJjeTQzQW00bUUwRzVtaDdkSkR3SmUyS1R4dFQ4Um91dVZxQUNPMWFDbGxiQ0h1ZWlfVFVJN3Vud01EVktzZFUzWWhVbmlCV3E5UmJCMUhlQ2dmUE1DYTF3YmNOMWh4MDc5dXJGSjZCWHhyS2g3YnF0dGpuTHNsNDJ2Vk9nLUxFUVZOLUdJ0gGUAkFVX3lxTE5yTjA1UU5KX01WY2dkTktPNWNPR196ejgxTGh6Q3R1aE15OU9fUG1SdUVBVEZBSnJtdjdGbWlmeXI3bTRKbTQ1cXIzeWtBdXhwSXB3SGJuZkZPOHRqU3ZUaWIyTDFUZU1NcnZlbHIzd0U2VXdIZUFsYnJmemJZeTdJWGtydHdiczU2WkJfNmRNcUpIY2tMNTFmYjljUlU3NzZLS1F6MG5WM195TGhXSFNKN28xWFNjeWZocnM4R2FITENiYTNHYlhYRVJKa0V1OXY0ZXVWOTZPall0bkgyV3lFNGpxcDB5OS0yNjhxOC1uQ0NWMW03R0Z2M0xJSDVXM0NPN2JraEdGMlgxaVJ4bHJtRU5pVg?oc=5",
+   "published": "2026-12-22T05:00:53+00:00",
+   "title": "Underwater archaeologists surveyed a Greek wreck; the 2,400-year-old cargo holds up to 650 amphorae from 2,400 years ago | World News"
+  },
+  "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPQmUxYzZPX0pXS3VvNTRBNV9uOHp3QjlYcWM3S2hZQWZPUHE2Ykd3V1NhemFEYWtnbHhMMFoweHVIN19yLWl5T3p3d1k5RVVzc1R2WmVBeWtndVo3eWdEXzZieldpWU1MMXF4ZUhnQnY4VDVLOXg1V25qUWVDSU9ib3VabFJNbjFtVjJjeTQzQW00bUUwRzVtaDdkSkR3SmUyS1R4dFQ4Um91dVZxQUNPMWFDbGxiQ0h1ZWlfVFVJN3Vud01EVktzZFUzWWhVbmlCV3E5UmJCMUhlQ2dmUE1DYTF3YmNOMWh4MDc5dXJGSjZCWHhyS2g3YnF0dGpuTHNsNDJ2Vk9nLUxFUVZOLUdJ0gGUAkFVX3lxTE5yTjA1UU5KX01WY2dkTktPNWNPR196ejgxTGh6Q3R1aE15OU9fUG1SdUVBVEZBSnJtdjdGbWlmeXI3bTRKbTQ1cXIzeWtBdXhwSXB3SGJuZkZPOHRqU3ZUaWIyTDFUZU1NcnZlbHIzd0U2VXdIZUFsYnJmemJZeTdJWGtydHdiczU2WkJfNmRNcUpIY2tMNTFmYjljUlU3NzZLS1F6MG5WM195TGhXSFNKN28xWFNjeWZocnM4R2FITENiYTNHYlhYRVJKa0V1OXY0ZXVWOTZPall0bkgyV3lFNGpxcDB5OS0yNjhxOC1uQ0NWMW03R0Z2M0xJSDVXM0NPN2JraEdGMlgxaVJ4bHJtRU5pVg?oc=5",
+  "names": [],
+  "one_line": "Archaeologists have surveyed a 2,400-year-old Greek shipwreck containing hundreds of amphorae.",
+  "recent": [
+   {
+    "published": "2026-12-22T05:00:53+00:00",
+    "source": "Hindustan Times",
+    "trade": false
+   }
+  ],
+  "score": 35,
+  "sources": [
+   "Hindustan Times"
+  ],
+  "title": "Underwater archaeologists surveyed a Greek wreck; the 2,400-year-old cargo holds up to 650 amphorae from 2,400 years ago | World News",
+  "topic": "Ancient shipwreck discovery",
+  "us": false
  },
  "greenacres-jet-crash-ntsb": {
   "alerted": null,
@@ -17241,28 +17367,28 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "first_seen": "2026-12-22T07:43:01+00:00",
+  "first_seen": "2026-12-22T07:46:35+00:00",
   "headlines": [
    "67 Weird And Wonderful Facts From World History That Might Leave Your Jaw Firmly On The Floor"
   ],
   "hot": null,
-  "last_seen": "2026-12-22T07:43:01+00:00",
+  "last_seen": "2026-12-22T07:46:35+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9ENktpYVAtOXBfU0oxZzRzRHY0Z0hoUEJobXdkMVJqaWJYeUN6bTBJOVBIdER4UmRoVjdjcTQ0N2RNSnM4cUlWZ2IzdVkxeklNbDBSMFBKSDJoV2hZWnpFVmpPM2hiNVpUUUFHM003TjVfaW8?oc=5",
-   "published": "2026-12-22T05:44:41+00:00",
+   "published": "2026-12-22T04:08:59+00:00",
    "title": "67 Weird And Wonderful Facts From World History That Might Leave Your Jaw Firmly On The Floor"
   },
   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9ENktpYVAtOXBfU0oxZzRzRHY0Z0hoUEJobXdkMVJqaWJYeUN6bTBJOVBIdER4UmRoVjdjcTQ0N2RNSnM4cUlWZ2IzdVkxeklNbDBSMFBKSDJoV2hZWnpFVmpPM2hiNVpUUUFHM003TjVfaW8?oc=5",
   "names": [],
-  "one_line": "A list of miscellaneous world history facts.",
+  "one_line": "A list of miscellaneous world history facts has been published.",
   "recent": [
    {
-    "published": "2026-12-22T05:44:41+00:00",
+    "published": "2026-12-22T04:08:59+00:00",
     "source": "Bored Panda",
     "trade": false
    }
   ],
-  "score": 5,
+  "score": 10,
   "sources": [
    "Bored Panda"
   ],
@@ -19332,28 +19458,26 @@
   "eff": 74,
   "first_seen": "2026-12-21T16:18:20+00:00",
   "headlines": [
-   "All 23 Crew Rescued From Burning Tanker in Indian Ocean"
+   "All 23 Crew Rescued From Burning Tanker in Indian Ocean",
+   "All 23 Crew Members Rescued from Tanker Raon Teresa After Engine Room Fire in the Indian Ocean"
   ],
-  "hot": null,
-  "last_seen": "2026-12-21T16:18:20+00:00",
+  "hot": "indian-ocean-tanker-fire-rescue",
+  "last_seen": "2026-12-22T07:46:35+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTEhoVENsOGpWRnRZSG4zWDhmSERHZW91ekNWLXZLMHA4ZDVXYUExSThQQ2U5Y2ZvUGhnRGE3ZXRFano0T1U3OGJPU3RaQkxuMzUwNXMxU3plZkUyQ0U0ZUJhRXJDMjFYQ1paUDEzWF9RS1ExVUtRbUNOdmQtZi1naEgtRQ?oc=5",
    "published": "2026-12-21T16:09:41+00:00",
    "title": "All 23 Crew Rescued From Burning Tanker in Indian Ocean"
   },
   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTEhoVENsOGpWRnRZSG4zWDhmSERHZW91ekNWLXZLMHA4ZDVXYUExSThQQ2U5Y2ZvUGhnRGE3ZXRFano0T1U3OGJPU3RaQkxuMzUwNXMxU3plZkUyQ0U0ZUJhRXJDMjFYQ1paUDEzWF9RS1ExVUtRbUNOdmQtZi1naEgtRQ?oc=5",
-  "names": [],
-  "one_line": "All 23 crew members have been successfully rescued from a burning oil tanker in the Indian Ocean.",
-  "recent": [
-   {
-    "published": "2026-12-21T16:09:41+00:00",
-    "source": "gCaptain",
-    "trade": false
-   }
+  "names": [
+   "Raon Teresa"
   ],
+  "one_line": "All 23 crew members have been successfully rescued from a burning oil tanker in the Indian Ocean.",
+  "recent": [],
   "score": 75,
   "sources": [
-   "gCaptain"
+   "gCaptain",
+   "Data Portuaria"
   ],
   "title": "All 23 Crew Rescued From Burning Tanker in Indian Ocean",
   "topic": "Tanker fire Indian Ocean rescue",
@@ -22402,6 +22526,41 @@
   ],
   "title": "LNP | LancasterOnline Events - LIP At Large: Improv Comedy at St Peter's Church",
   "topic": "Improv comedy at St Peter's Church",
+  "us": false
+ },
+ "lars-christian-skarsgard-tribute": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-22T07:46:35+00:00",
+  "headlines": [
+   "‘One of a kind’: Tributes flow for Lars Christian Skarsgard"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-22T07:46:35+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVGc4ZmVPTjJnVnc4dUp6SmFjSWtNc2xEVW0tZTE5RnhNT05Lc0dEM3hMY0J0YWRuNzVvYWFRX0ZJUlIwWlVuczc4U3hXZlZadHl1bExNVGIxVk5WWlZRVjc4NURfc054bjMzVHlFS0R1NVFnYWR3dlRRVmUzQ09iTzROSFJfaXZGTkUweGowQm9scEtjY2k2SWladVZIZno1SE9va3loVVpjWTVH?oc=5",
+   "published": "2026-12-21T21:12:06+00:00",
+   "title": "‘One of a kind’: Tributes flow for Lars Christian Skarsgard"
+  },
+  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVGc4ZmVPTjJnVnc4dUp6SmFjSWtNc2xEVW0tZTE5RnhNT05Lc0dEM3hMY0J0YWRuNzVvYWFRX0ZJUlIwWlVuczc4U3hXZlZadHl1bExNVGIxVk5WWlZRVjc4NURfc054bjMzVHlFS0R1NVFnYWR3dlRRVmUzQ09iTzROSFJfaXZGTkUweGowQm9scEtjY2k2SWladVZIZno1SE9va3loVVpjWTVH?oc=5",
+  "names": [
+   "Lars Christian Skarsgard"
+  ],
+  "one_line": "The maritime industry is paying tribute to the late Lars Christian Skarsgard.",
+  "recent": [
+   {
+    "published": "2026-12-21T21:12:06+00:00",
+    "source": "TradeWinds News",
+    "trade": false
+   }
+  ],
+  "score": 20,
+  "sources": [
+   "TradeWinds News"
+  ],
+  "title": "‘One of a kind’: Tributes flow for Lars Christian Skarsgard",
+  "topic": "Maritime industry tribute",
   "us": false
  },
  "las-vegas-driver-crashes-bedroom": {
@@ -26791,41 +26950,66 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-21T01:24:07+00:00",
-  "brk_score": 15,
+  "brk_at": "2026-12-22T07:46:35+00:00",
+  "brk_score": 30,
   "eff": 16,
   "first_seen": "2026-12-19T16:08:48+00:00",
   "headlines": [
-   "Six Killed, 32 Injured in Bus-Tanker Collision in Rajasthan",
-   "PM Modi Expresses Grief Over Loss of Lives in Rajasthan’s Nagaur Road Accident",
-   "Nigeria: At least 94 killed, 50 injured in fuel tanker explosion",
-   "Rajasthan: Six persons killed in bus-tanker collision",
-   "Rajasthan: 6 people killed, 25 injured in road accident on NH between Jodhpur and Nagaur",
-   "Dashcam Captures Super Metro Bus Crashing at Fort Ternan After Risky Overtaking Attempt"
+   "Three, including two from Delhi, killed as SUV rams stranded tanker, then hit by bus in UP's Unnao | India News",
+   "3 killed as SUV hits stationary tanker, bus rams into it on fog-hit Agra-Lucknow Expressway",
+   "Three killed, one injured as SUV crashes into parked tanker, hit by bus amid fog on UP expressway",
+   "3 killed as car rams into stationary tanker, hit by bus on UP expressway amid fog",
+   "Unnao Horror: 3 Killed, Including 2 From Delhi, As SUV Crashes Into Stranded Tanker, Then Gets Hit By Bus",
+   "3 Killed, One Injured as SUV Hits Parked Tanker Amid Dense Fog, Bus Rams Vehicle From Behind on Agra-Lucknow Expressway"
   ],
   "hot": null,
-  "last_seen": "2026-12-21T10:55:18+00:00",
+  "last_seen": "2026-12-22T07:46:35+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOLTJGcHZ1V2lfaW4wb3JRMjBpRlVGcEV1UDBCOXdCVHVBT0kycS1fdmhNc1FyLVVqdVdZaTN3cW1wdHRVSnJHOExKclB4Q1hnOFhzeFJWcUYxeXBEMXp5VGFqOFVlcmZjT2llME5LaVpRYWQ5dzI4MzlteEZ6UkdYUE01SEFMTGh6X3VLZlBnR3ZKdTFoSjZkSzhUSGxUNk1zeE5HMjEyekNwN0h5WU8xenA1Vno?oc=5",
-   "published": "2026-12-21T10:49:59+00:00",
-   "title": "Dashcam Captures Super Metro Bus Crashing at Fort Ternan After Risky Overtaking Attempt"
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZ2p4T0NTNlViYkpaejlIS1NlUXRIdU5rbngyWHQ4U3EzQnR1cHRzdUMySmhWNWxuakxBVUotbkNQTUozQ1pmcEJZaGhwZnNwcHY5eWp0V1RPQTczVHJJTTNJdjBlY09uUGhVSHFuTlIzY2hNb0NxMXpvd3dIajZ1MlBSMVdlNGVuTTBFTmJRTGxLSjE2QlMwazEtOXpSdlUzVW5DZE1QWlFqbXNPNUwwRjJRaFRlNGQ5SldIaUlIcC1DakpNTmdEUDdVQlQ1T2JiNVpoMEk3bXpMOXQ2LUt2cURNUEt1REVYTHZDMnN30gHzAUFVX3lxTFBWSU0zRTczbDZnMFVoWVIwLUVCRXdFemhhMDB4Z0t6R1JtWXB0ZjlMM0NiR2VRV3JzT2tKWW5mTUk0aW96blBrTk5NZE1ReEhFcEFtMzg4ZlVsUm5UWXk3UUhrM0U0ZlRjdnV4SWlNQ2tGQzlsWG9XSnJibkNGVnFfVkZwSG91LTJtQU9vaEFnM2wzTUd2VmQ1NGlwRE9ZN1N5NUYzdGJiSG9pY0tfZGVyaHhxMUpmMGEyRlktb1hZcXpIN24xWEtHb29LNzkwWWhtZ1kxbm9tWG14N2ltYVZYWV9rZlpKSW5oQkhlaEJ6aTQ4NA?oc=5",
+   "published": "2026-12-22T07:16:17+00:00",
+   "title": "3 Killed, One Injured as SUV Hits Parked Tanker Amid Dense Fog, Bus Rams Vehicle From Behind on Agra-Lucknow Expressway"
   },
-  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZE8tQXEwa3ZPS2M4QS1Ydmt5a3dmeU5wWkVUTG1iVnplbVQyT09WcHVCeHZmZno3YjkyX3BzLWJ2d2xSMGZGUXVhcTgwNU5kUFdoWk00RzdXTzJydEV0elUzeVIwYklSMXpFNGc3ek9MVXN1OGdjY2NGNXdZM2FyaWNjcXdwb1J0N3BFeg?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQVloczRvZ3ZhZkotR2pKazZRbVdSUVdhRll1cGZPUnY2a3FXdmpQc0JGa1g3cF85UjZlUEdzdURaZHlVYjluWko1azdGWUtrQmV5b3J5VTVDYktJYkpTSWhta2RsNWZEUElRUzRYRndjMVZJVFdoOVRCdTJwRDJlQ1RDN0JfRDhkVWl2aF9hREdDcmZPM1Q5S3BsS09zUmxPNzUyUFduWWJLOWIxLW5KQU5VLWx0X0xxa3hNYllpTDhWSGMwV1ZBV9IBzAFBVV95cUxPMm95bGN1aDJPaVZxQXJBR2c2cUszLW84SDRnNTdHTTkwOUtQbzRtVnZIUTdBbGc0a2VFZXFnakVxZXR4TzNDMVM0anhWVk5HWHZCT3N5X1ZVaXc0eVVVYlhLSTZXNXhPZkw3TXlPTnNfNHdkZUtIWDBwUjlFQVhVQ2VONEdFa3RvTnlMRkpLQ3hsWHA2UHZNRDNiQnZKM0xSTjhQTW0zNUE1VGsxMFpLOUttZFNTLU4wZThnVk9iTlB0eVZKcElQZWdualk?oc=5",
   "names": [],
-  "one_line": "Prime Minister Modi expresses grief over a fatal road collision between a tourist bus and a tanker in Nagaur.",
+  "one_line": "Three people were killed in a multi-vehicle collision involving a stationary tanker, a bus, and a car in dense fog.",
   "recent": [
    {
-    "published": "2026-12-21T01:17:08+00:00",
-    "source": "The Shillong Times",
+    "published": "2026-12-22T04:33:05+00:00",
+    "source": "Hindustan Times",
     "trade": false
    },
    {
-    "published": "2026-12-21T10:49:59+00:00",
-    "source": "Uzalendo News",
+    "published": "2026-12-22T04:37:00+00:00",
+    "source": "The Times of India",
+    "trade": false
+   },
+   {
+    "published": "2026-12-22T05:39:11+00:00",
+    "source": "The New Indian Express",
+    "trade": false
+   },
+   {
+    "published": "2026-12-22T04:34:10+00:00",
+    "source": "The Tribune",
+    "trade": false
+   },
+   {
+    "published": "2026-12-22T06:52:23+00:00",
+    "source": "Business Recorder",
+    "trade": false
+   },
+   {
+    "published": "2026-12-22T06:04:01+00:00",
+    "source": "Republic World",
+    "trade": false
+   },
+   {
+    "published": "2026-12-22T07:16:17+00:00",
+    "source": "NewsX",
     "trade": false
    }
   ],
-  "score": 20,
+  "score": 30,
   "sources": [
    "First India",
    "Bhaskar English",
@@ -26850,9 +27034,14 @@
    "Hindusthan Samachar English",
    "News On AIR",
    "The Shillong Times",
-   "Uzalendo News"
+   "Uzalendo News",
+   "Hindustan Times",
+   "The New Indian Express",
+   "The Tribune",
+   "Business Recorder",
+   "NewsX"
   ],
-  "title": "PM Modi Expresses Grief Over Loss of Lives in Rajasthan’s Nagaur Road Accident",
+  "title": "3 killed as car rams into stationary tanker, hit by bus on UP expressway amid fog",
   "topic": "Tourist bus tanker collision",
   "us": false
  },
@@ -27503,18 +27692,18 @@
   "topic": "New York water main sinkhole",
   "us": true
  },
- "newfoundland-storm-travel": {
+ "newfoundland-winter-storm": {
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-22T07:43:01+00:00",
+  "brk_at": "2026-12-22T07:46:35+00:00",
   "brk_score": 20,
-  "first_seen": "2026-12-22T07:43:01+00:00",
+  "first_seen": "2026-12-22T07:46:35+00:00",
   "headlines": [
    "Newfoundland winter storm road closures: where travel is halted and when snow eases"
   ],
   "hot": null,
-  "last_seen": "2026-12-22T07:43:01+00:00",
+  "last_seen": "2026-12-22T07:46:35+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE90SkRTN1dUaDZudzlORU00M2lZSTZoXzQtV2FUNzVwVlZaMndXUUNucVhmd21qXy1KN1dLTFlVVHQtVkZF?oc=5",
    "published": "2026-12-22T06:32:44+00:00",
@@ -27535,7 +27724,7 @@
    "www.mltzm.com"
   ],
   "title": "Newfoundland winter storm road closures: where travel is halted and when snow eases",
-  "topic": "Newfoundland storm travel",
+  "topic": "Winter storm travel",
   "us": false
  },
  "nextfloat-project-med-wind": {
@@ -27582,14 +27771,15 @@
    "Bryce Young faces Joe Burrow with more than a Panthers title at stake",
    "AFC Leopards out to steady sinking ship against Mathare United",
    "Another TD for Pat Bryant in Week 15 vs. Raiders",
-   "Free Press sports writer Rainer Sabin highlights the best and worst performances from the Detroit Lions' victory Sunday in Minneapolis. See link below ⬇️\n\n📸 Junfu Han, Detroit Free Press"
+   "Free Press sports writer Rainer Sabin highlights the best and worst performances from the Detroit Lions' victory Sunday in Minneapolis. See link below ⬇️\n\n📸 Junfu Han, Detroit Free Press",
+   "Joe Burrow and the Bengals outlast Commanders 31-17"
   ],
   "hot": null,
-  "last_seen": "2026-12-21T10:37:21+00:00",
+  "last_seen": "2026-12-22T07:46:35+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNY2Y5OS1hSGtMUVg2NTJKNl95LWFENkplbGtRWlBNaXRBNzd5MGJNOWVmbWVpZEJsYm9Wa3BpTVljNUVGRWR3QVhiSmNhRUMzWWo4Ujg3VERTWWt3UVVvdlFmX2l0NVJUUVhzbFB6UUdIQ1NpLTFkQWE1bENyM3BKNVYxUXA0U3lmZkdWYkdrQ2hqTUJ5NEE1QUNsejcxcUFudGliNzRocnBfZ21hb2p6X3VXNjdMWTItV3piNEVHcDhFMXdhdlFMN01pS0J2NWc1Ums3QV90QXFKazlyc1RUUA?oc=5",
-   "published": "2026-12-21T10:00:10+00:00",
-   "title": "Free Press sports writer Rainer Sabin highlights the best and worst performances from the Detroit Lions' victory Sunday in Minneapolis. See link below ⬇️\n\n📸 Junfu Han, Detroit Free Press"
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOeGhBazR2RV9BM0hfcGxQcy1kM205RzJldU55QmtLS3dUUHpfQldBem5JZjFuNXNBQi1iRjVHQk16VW5ZRDBBYm53ZnU4YmkxaDdRdk9vV0lPMWFSM3lFSUJ5M3lNOEtxRmNBdjFNU0FuVXNMb0FzQlRuVXRrSGN1Z0w2MVVNSVlQSm9jRjB2MFVhOXBxTmwwTFlTaWkydDZVNjh0aDFtWWJRUQ?oc=5",
+   "published": "2026-12-21T21:50:39+00:00",
+   "title": "Joe Burrow and the Bengals outlast Commanders 31-17"
   },
   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdk1taGZ6UDJqVVU3RGtCSHNVT19SNEl0QVEwR3BqT21heU5WbUYxN1hTcmlkZUZiclF0LXhpclU0SWhjUm9VQmJ1ejZSWGNOTFdleGtpcXZHM0lpYnpJMEFhckNOaDQwUHV2MVh0Z1FoQk13Sko5aVA2T1VUaUpSMlVfNlZwUzkyRTNvVWx5ZXBJVUk?oc=5",
   "names": [
@@ -27600,13 +27790,8 @@
   "one_line": "Bryce Young and Joe Burrow face off in an upcoming NFL game.",
   "recent": [
    {
-    "published": "2026-12-21T03:47:00+00:00",
-    "source": "Yahoo",
-    "trade": false
-   },
-   {
-    "published": "2026-12-21T10:00:10+00:00",
-    "source": "Facebook",
+    "published": "2026-12-21T21:50:39+00:00",
+    "source": "Washington Times",
     "trade": false
    }
   ],
@@ -27615,7 +27800,8 @@
    "Cat Crave",
    "SportPesa Blog",
    "Yahoo",
-   "Facebook"
+   "Facebook",
+   "Washington Times"
   ],
   "title": "Bryce Young faces Joe Burrow with more than a Panthers title at stake",
   "topic": "NFL football match preview",
@@ -29056,6 +29242,41 @@
   "topic": "Obituary notice",
   "us": true
  },
+ "ocean-view-golf-course-fire": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-22T07:46:35+00:00",
+  "brk_score": 10,
+  "first_seen": "2026-12-22T07:46:35+00:00",
+  "headlines": [
+   "Massive fire damages Ocean View Golf Course"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-22T07:46:35+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNVN1ZjF6VFhpSkpKcDVPTEEyOWd0QkpUM3VNa3d2VHJHc2ZXcERYWHdiOFhaSUVoMGxmREtxYTFNb3ptLVA0Rmk5Y2dGa2ZyYTlxbG4tRHdUQUV5RC1BalpPMDZlVkxHNC0xWW1yVUx4RklQSVhmQmJBRUpqeWE3NlJLSmhMb1BqNnU2a2NvcmdTanRaWVgweC1ya0dvMHkweVVr?oc=5",
+   "published": "2026-12-21T22:42:43+00:00",
+   "title": "Massive fire damages Ocean View Golf Course"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNVN1ZjF6VFhpSkpKcDVPTEEyOWd0QkpUM3VNa3d2VHJHc2ZXcERYWHdiOFhaSUVoMGxmREtxYTFNb3ptLVA0Rmk5Y2dGa2ZyYTlxbG4tRHdUQUV5RC1BalpPMDZlVkxHNC0xWW1yVUx4RklQSVhmQmJBRUpqeWE3NlJLSmhMb1BqNnU2a2NvcmdTanRaWVgweC1ya0dvMHkweVVr?oc=5",
+  "names": [],
+  "one_line": "A massive fire has caused significant damage to the Ocean View Golf Course.",
+  "recent": [
+   {
+    "published": "2026-12-21T22:42:43+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Massive fire damages Ocean View Golf Course",
+  "topic": "Golf course fire",
+  "us": true
+ },
  "oceanalpha-v180-autonomous-vessel": {
   "alerted": null,
   "big_sent": false,
@@ -29726,6 +29947,39 @@
   ],
   "title": "Two lives lost in collision on Otjiwarongo-Kalkfeld road",
   "topic": "Road collision fatalities",
+  "us": false
+ },
+ "ott-release-schedule": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-22T07:46:35+00:00",
+  "headlines": [
+   "South Indian OTT Releases This Week (Dec 21-27, 2026): 12 New Movies And Shows On ZEE5, Netflix, And More"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-22T07:46:35+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOVEpZQmdsTkRBak8xWlZJUV9oUlRQYkppNVJYSEVHYW9QWTk4dVljVDNrYjRoVVFfejBadXJfM0VKSmlpR0ZIeGZRZHJXQ3dleUFMUzdHdFJTM2s5VGRoUUMtUHQtZXhhTnE3U2p5bWVyVjM5RWFUMTl2OHdqdHVFYmcxRmJ3bkxfRmVpbDQtd3NmY3BiMGFQTGlPNzMxRmFkTXBncURsbzBldGJaTzFWRHl3aGY3MWdJQ2FyWmtCdnFCeGRxZjMyc3h1c0FrcWZ1TTB5Wjk5SnlpbXBDUU5zN29Xdm1jTW9wenEtb0JoY3XSAf4BQVVfeXFMTUNFeE5hOXpHOFlpb2xEaXI0VG1WeVJLWWR1S0M1YWNqeVZWY0ZyTi1wbTYwS2poNmh5UmJzZm9JVU10V2RJeHI4WjNGdGhFNVBGSTBaNWhNS1BxbWQ5WmhVQzBqRzN0UTU1N1RzX0p1UVNMODFTaGpTVlh0N1NnVnpfVk5oQTczekMzVFhSLUh6dkl3akJlaGNSZmV2cHdmX09ia3REN1ItV0JjbWphVVptRjBkT2ZGbktKQjVhZ3MzemhoMUNiendhNk9IdjFJQWlrZEY5bVRRVVBaOVE4aXhUeVhfcENzaHNId2c2RmJyS0xuVmFVTVk0bVZ6d1E?oc=5",
+   "published": "2026-12-22T05:09:38+00:00",
+   "title": "South Indian OTT Releases This Week (Dec 21-27, 2026): 12 New Movies And Shows On ZEE5, Netflix, And More"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOVEpZQmdsTkRBak8xWlZJUV9oUlRQYkppNVJYSEVHYW9QWTk4dVljVDNrYjRoVVFfejBadXJfM0VKSmlpR0ZIeGZRZHJXQ3dleUFMUzdHdFJTM2s5VGRoUUMtUHQtZXhhTnE3U2p5bWVyVjM5RWFUMTl2OHdqdHVFYmcxRmJ3bkxfRmVpbDQtd3NmY3BiMGFQTGlPNzMxRmFkTXBncURsbzBldGJaTzFWRHl3aGY3MWdJQ2FyWmtCdnFCeGRxZjMyc3h1c0FrcWZ1TTB5Wjk5SnlpbXBDUU5zN29Xdm1jTW9wenEtb0JoY3XSAf4BQVVfeXFMTUNFeE5hOXpHOFlpb2xEaXI0VG1WeVJLWWR1S0M1YWNqeVZWY0ZyTi1wbTYwS2poNmh5UmJzZm9JVU10V2RJeHI4WjNGdGhFNVBGSTBaNWhNS1BxbWQ5WmhVQzBqRzN0UTU1N1RzX0p1UVNMODFTaGpTVlh0N1NnVnpfVk5oQTczekMzVFhSLUh6dkl3akJlaGNSZmV2cHdmX09ia3REN1ItV0JjbWphVVptRjBkT2ZGbktKQjVhZ3MzemhoMUNiendhNk9IdjFJQWlrZEY5bVRRVVBaOVE4aXhUeVhfcENzaHNId2c2RmJyS0xuVmFVTVk0bVZ6d1E?oc=5",
+  "names": [],
+  "one_line": "A list of new movies and shows releasing on streaming platforms this week.",
+  "recent": [
+   {
+    "published": "2026-12-22T05:09:38+00:00",
+    "source": "Esquire India",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "Esquire India"
+  ],
+  "title": "South Indian OTT Releases This Week (Dec 21-27, 2026): 12 New Movies And Shows On ZEE5, Netflix, And More",
+  "topic": "New movie releases",
   "us": false
  },
  "overdue-sailing-vessel-tow": {
@@ -31736,12 +31990,12 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "first_seen": "2026-12-22T07:43:01+00:00",
+  "first_seen": "2026-12-22T07:46:35+00:00",
   "headlines": [
    "Port Otago's new dredger departs for New Zealand on delivery voyage"
   ],
   "hot": null,
-  "last_seen": "2026-12-22T07:43:01+00:00",
+  "last_seen": "2026-12-22T07:46:35+00:00",
   "latest": {
    "link": "https://www.bairdmaritime.com/marine-projects/dredging/kapuka-dredger-departs-vietnam",
    "published": "2026-12-22T07:10:14+00:00",
@@ -31757,12 +32011,12 @@
     "trade": true
    }
   ],
-  "score": 15,
+  "score": 20,
   "sources": [
    "Baird Maritime"
   ],
   "title": "Port Otago's new dredger departs for New Zealand on delivery voyage",
-  "topic": "Dredger delivery voyage",
+  "topic": "New dredger delivery",
   "us": false
  },
  "port-tampa-bay-boat-rescue": {
@@ -36160,15 +36414,15 @@
    "Latest Headlines from NEWS CENTER Maine at 6 p.m."
   ],
   "hot": null,
-  "last_seen": "2026-12-22T07:43:01+00:00",
+  "last_seen": "2026-12-22T07:46:35+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZ3FoSXVXblF5RGJTYkhLbTAyakU0cHB6LXpLUnN6U2Q3OFBtMlUwd0ZEa0daX210YWt0VFQyaGdiZXlGaU1fYVhiUjNIRlNzb1hseDhXUnBuSkdZc0tya1kwNDR0SFNyd0U3Zk81TFdCdkE4NzJSenpZbjRqcHJQTFlnNU1rd1lLdEJQT1Y5bw?oc=5",
    "published": "2026-12-22T01:26:25+00:00",
    "title": "Judge orders release of woman arrested on the jet bridge at Seattle's airport"
   },
-  "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1aZGZLOUE4Rm9ISmw1MDV1NXNfRnVYQlpuQ0xqV2lpRERrRkFhcndlMzNkRlQ2bUZCdUFSeXNIU2NIOExvcTZBSTJLZkJKcHd2WEdzV0pvVjdZeU9vQy1qMlpLMHJnalpGaG9CTA?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQNC1jM2tlZkExaXB0aFROMEd1Zm1pLU9sQjdzM0l0RktWWnZIVHk3cjZCT0hXNV9qUnVnQWZkV1lYZ20ybE02QTJ6TTBodjdoaVlUcjZINnFUNV9hM21jNWZoZ0o2MGtFXzFHdVR0WndOcnJxSURONk04S3pnYnhpRW9JSEEzM2VTTDlKY19RTGVzUXZMbFJxbmFXSXl5RGlwOHNfQ0NvSG9VY2poa1lZU1p6azg4dHRPRlhlVFFwMXIyWl95a0ZfZmEyc2o0NE9VR3BpTUtUYW9ZakNsTEpv?oc=5",
   "names": [],
-  "one_line": "A social media video features a Gen Z individual sharing the story of their grandfather.",
+  "one_line": "A summary of local news headlines from Maine.",
   "recent": [
    {
     "published": "2026-12-21T22:16:35+00:00",
@@ -36186,7 +36440,7 @@
     "trade": false
    }
   ],
-  "score": 5,
+  "score": 10,
   "sources": [
    "Facebook",
    "the indiana citizen",
@@ -36198,7 +36452,7 @@
    "Newsday",
    "newscentermaine.com"
   ],
-  "title": "Gen Z tells the story of their heroic grandfather.",
+  "title": "Latest Headlines from NEWS CENTER Maine at 6 p.m.",
   "topic": "Social media post",
   "us": true
  },
@@ -39313,6 +39567,39 @@
   "topic": "Titanic artifacts and ghosts",
   "us": true
  },
+ "titanic-exhibition-liverpool": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-22T07:46:35+00:00",
+  "headlines": [
+   "New Titanic exhibition set to launch on Liverpool’s waterfront"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-22T07:46:35+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUzh4QXdjazA1cnFsenhqTTk2XzZUallhZE1VZ3BSbGpBajRNd3R2OUFIaGZkbDQ2eXJ3dHd1amxnNFdPalVVX0NONTNKU21meWlkTVhFcnJLTmpvQU9iaTVFWXJqYlJoclpFSTBvTHczQ3V0Ui13N2NibmhrNC1XRkFkblJDaXQ4NW5fcDVpcmRCLWJ4WHY0NzJ0b2E5bDJGREE3RzFoSnpXdw?oc=5",
+   "published": "2026-12-22T06:04:02+00:00",
+   "title": "New Titanic exhibition set to launch on Liverpool’s waterfront"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUzh4QXdjazA1cnFsenhqTTk2XzZUallhZE1VZ3BSbGpBajRNd3R2OUFIaGZkbDQ2eXJ3dHd1amxnNFdPalVVX0NONTNKU21meWlkTVhFcnJLTmpvQU9iaTVFWXJqYlJoclpFSTBvTHczQ3V0Ui13N2NibmhrNC1XRkFkblJDaXQ4NW5fcDVpcmRCLWJ4WHY0NzJ0b2E5bDJGREE3RzFoSnpXdw?oc=5",
+  "names": [],
+  "one_line": "A new Titanic exhibition is opening on the Liverpool waterfront.",
+  "recent": [
+   {
+    "published": "2026-12-22T06:04:02+00:00",
+    "source": "Insider Media Ltd",
+    "trade": false
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "Insider Media Ltd"
+  ],
+  "title": "New Titanic exhibition set to launch on Liverpool’s waterfront",
+  "topic": "Titanic exhibition launch",
+  "us": false
+ },
  "titanic-general-reference": {
   "alerted": null,
   "big_sent": false,
@@ -39694,7 +39981,7 @@
    "Titaníque Broadway Cast To Reunite In London For 2027 Cinema Release"
   ],
   "hot": null,
-  "last_seen": "2026-12-22T07:43:01+00:00",
+  "last_seen": "2026-12-22T07:46:35+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYW41NDJZQjhEZlVwczJVUFdyQ3Nab0xWWTVZZ3diSnN1Ukt0QlFCYUxvS1ZFbEgtVE9wQzFnMHhfNWlGek5BU1IyV01ZR295OGJwMGFMZ3BWQWYtVlp2OTRIYmpHRVUwUk14bnpKVTc1RWlwckFmOUxzdlota3Y0eXFiQWdkUDJSMkVfX3VLWFpHNUtpbWRR?oc=5",
    "published": "2026-12-21T21:25:00+00:00",
@@ -40285,35 +40572,36 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-21T22:09:07+00:00",
-  "brk_score": 5,
+  "brk_at": "2026-12-22T07:46:35+00:00",
+  "brk_score": 10,
   "eff": 5,
   "first_seen": "2026-12-21T22:09:07+00:00",
   "headlines": [
-   "79-year-old woman conscious after fall at Shepherd Lane, Troy NY"
+   "79-year-old woman conscious after fall at Shepherd Lane, Troy NY",
+   "female fallen but not injured in rome ga, Rome GA"
   ],
   "hot": null,
-  "last_seen": "2026-12-21T22:09:07+00:00",
+  "last_seen": "2026-12-22T07:46:35+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWWtzTDR3aS1zQjg3Z0ZBREhZeVd0Wk5tMDV1a0pWR1B3VHFXYldKLVBMY2w2WGsxamxxUUpYZGNTSVhaWjBQc2lqenhKOFFlbmxEMnhMLUM1T0RIXzZHRThjQUF0S19udWZvQklhRFZ1Y2d6SVdKNHZQVVJ4M2F6WU1waHlCaWh4R0NRRHVxcGdGU2dEdkZnX1BENFgxeHVINk5pSGpOWU1DX2VRb1pzS2h2ZlBJU05hV2pHRHRn?oc=5",
-   "published": "2026-12-21T18:06:12+00:00",
-   "title": "79-year-old woman conscious after fall at Shepherd Lane, Troy NY"
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZ1NlMnRNaHp6S0FDQnlrLTNONDZwd0xMajRtQU8taUE1b2F4NlV2X1NKbGFpNmowT1VTMWxOTXFPWkc2dml2ZFpnWXlMdTdacVVNQzQ4bGE0X1lnRENObW44cGdDZTdZd3h0X1ZtOTdxVmdxd1JlN0RMai1WZ3B5X2xPaVVTOU9ibEFMcGMwWjBLUlB1ZHhNV2hULVNjZDNZS3MxZ1Zjb3FRdw?oc=5",
+   "published": "2026-12-22T02:26:49+00:00",
+   "title": "female fallen but not injured in rome ga, Rome GA"
   },
-  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWWtzTDR3aS1zQjg3Z0ZBREhZeVd0Wk5tMDV1a0pWR1B3VHFXYldKLVBMY2w2WGsxamxxUUpYZGNTSVhaWjBQc2lqenhKOFFlbmxEMnhMLUM1T0RIXzZHRThjQUF0S19udWZvQklhRFZ1Y2d6SVdKNHZQVVJ4M2F6WU1waHlCaWh4R0NRRHVxcGdGU2dEdkZnX1BENFgxeHVINk5pSGpOWU1DX2VRb1pzS2h2ZlBJU05hV2pHRHRn?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZ1NlMnRNaHp6S0FDQnlrLTNONDZwd0xMajRtQU8taUE1b2F4NlV2X1NKbGFpNmowT1VTMWxOTXFPWkc2dml2ZFpnWXlMdTdacVVNQzQ4bGE0X1lnRENObW44cGdDZTdZd3h0X1ZtOTdxVmdxd1JlN0RMai1WZ3B5X2xPaVVTOU9ibEFMcGMwWjBLUlB1ZHhNV2hULVNjZDNZS3MxZ1Zjb3FRdw?oc=5",
   "names": [],
-  "one_line": "A 79-year-old woman was found conscious after a fall at Shepherd Lane in Troy, NY.",
+  "one_line": "A woman fell in Rome, Georgia, but sustained no injuries.",
   "recent": [
    {
-    "published": "2026-12-21T18:06:12+00:00",
+    "published": "2026-12-22T02:26:49+00:00",
     "source": "NewsBreak: Local News & Alerts",
     "trade": false
    }
   ],
-  "score": 5,
+  "score": 10,
   "sources": [
    "NewsBreak: Local News & Alerts"
   ],
-  "title": "79-year-old woman conscious after fall at Shepherd Lane, Troy NY",
+  "title": "female fallen but not injured in rome ga, Rome GA",
   "topic": "Elderly woman fall in Troy NY",
   "us": true
  },
@@ -42602,6 +42890,33 @@
   "title": "Mooring technology put to the test in Welsh seagrass conservation trial",
   "topic": "Marine mooring conservation trial",
   "us": false
+ },
+ "west-38th-street-fire": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "first_seen": "2026-12-22T07:46:35+00:00",
+  "headlines": [
+   "Fire leaves West 38th Street home damaged Monday morning"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-22T07:46:35+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSzNvSmRpQ1Jkd3VEZ3Y0dDF6YXFzSzRGMGxrcU5oQ2R6WS1LS0NPODdFX01KdWxpclg1NWp1Y1N0U2R1S0RrLW5jLTV4MXZSRUlVVFZ3WmU3Ml9FaTQtX3ZSZUN4WUdxem1TY193aXRjVzh4OGF3akpqN3BPcHlGRGQxajNnQUdKdWN2VDVEVWVWY0xkRUFjOVJEX3FLUHVseW9KcDI5bGNwMTZDVzRfTE5scw?oc=5",
+   "published": "2026-12-21T17:08:03+00:00",
+   "title": "Fire leaves West 38th Street home damaged Monday morning"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSzNvSmRpQ1Jkd3VEZ3Y0dDF6YXFzSzRGMGxrcU5oQ2R6WS1LS0NPODdFX01KdWxpclg1NWp1Y1N0U2R1S0RrLW5jLTV4MXZSRUlVVFZ3WmU3Ml9FaTQtX3ZSZUN4WUdxem1TY193aXRjVzh4OGF3akpqN3BPcHlGRGQxajNnQUdKdWN2VDVEVWVWY0xkRUFjOVJEX3FLUHVseW9KcDI5bGNwMTZDVzRfTE5scw?oc=5",
+  "names": [],
+  "one_line": "A residential fire caused damage to a home on West 38th Street.",
+  "recent": [],
+  "score": 10,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Fire leaves West 38th Street home damaged Monday morning",
+  "topic": "Residential fire",
+  "us": true
  },
  "west-caln-child-abuse-trial": {
   "alerted": null,
