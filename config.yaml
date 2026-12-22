@@ -181,6 +181,7 @@ world:
     - {key: our-andrew-mahn-n40812, niche: FLIGHT, topic: "Andrew Mahn missing plane N40812 Saint-Hyacinthe", one_line: "New Hampshire pilot Andrew Mahn missing, his Piper N40812 found empty at Saint-Hyacinthe, Quebec", first: "2026-12-13T00:00:00+00:00"}
     - {key: our-alalunga-v, niche: BOAT, topic: "Alalunga V Brazil fishing boat", one_line: "fishing boat Alalunga V sank off Brazil, 15 missing", first: "2026-12-10T00:00:00+00:00"}
     - {key: our-flatbush-collapse, niche: ENG, topic: "Flatbush Avenue Brooklyn building collapse", one_line: "1321 Flatbush Avenue building collapsed into the 2625 Bedford Avenue excavation in Brooklyn, 8 dead, DOB and LERA investigation", first: "2026-11-11T00:00:00+00:00"}
+    - {key: our-starship-flight16, niche: SPACE, topic: "SpaceX Starship Flight 16 double catch Ship 43", one_line: "SpaceX tower caught both the booster and Ship 43 on Starship Flight 16, Starbase Texas", first: "2026-12-21T00:00:00+00:00"}
   junk_outlets: [Nacionale, Demokratis.co.id, Limapagi]   # content farms (2026-12-14: they inflated a minor O'Hare incident)
   drop_niches: [CRIME, SPORTS]   # operator 2026-12-14: «drop crime and sports»
   search_parts: 3        # 123 searches: a third per run, every search every 90 min
