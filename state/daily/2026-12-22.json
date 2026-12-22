@@ -1,5 +1,5 @@
 {
- "ai_calls": 96,
+ "ai_calls": 147,
  "alerts": [],
  "blocked": [
   {
@@ -56,6 +56,11 @@
    "conf": 100,
    "reason": "Directly connected to geopolitical conflict and shipping attacks involving Iran and the US.",
    "title": "Oil Tanker Rates Hit Record Highs Following Iran, US Shipping Attacks"
+  },
+  {
+   "conf": 100,
+   "reason": "Vessel was hit by a drone strike in an armed conflict zone.",
+   "title": "Drone-hit LNG carrier ‘unsold’ after Chinese auction"
   }
  ],
  "items": [
@@ -348,10 +353,24 @@
   },
   {
    "breaking": true,
-   "score": 38,
+   "score": 0,
+   "story": "snowy-roads-gmr",
+   "title": "SNOWY ROADS GMR 6AM A BLOCK",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 52,
    "story": "man-rescued-yacht-sinks-australia",
    "title": "Yacht bound for Inskip sinks, single sailor rescued off Mooloolaba",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "california-migrant-boat-landing",
+   "title": "Boat Lands at Pipes Beach in Encinitas: What We Know",
+   "us": true
   }
  ],
  "morning_sent": false,
