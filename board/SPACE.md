@@ -1,4 +1,4 @@
-# News board — Tue 22 Dec 20:32 Vilnius
+# News board — Tue 22 Dec 21:01 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -8,7 +8,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 34 outlets · first report 41 h ago · YT best: What about it!? 409K in 1.3h · [news](https://news.google.com/rss/articles/CBMirwFBVV95cUxPZjJWemYtY19kbTkyUkdDX1pudE45Zm1OeVF1eVdoX1EwMnJRS0V4OVhFYWtJcTlUcVpobktmYlNSaUNhZzY1V0RBRVFKYlJZX21kWkZhLXBsUjFndHdVR05ZaTE3ekFLVlBES3pSSXk3SUNQTGU1bk5SM0RyZWdYU0xDR19jR0VNcktKZE9KVkl3djByZXBQbUYyZm80bFozVVRkZkNCeTZzdWlLNG1B?oc=5)
 - **94** 🇺🇸 🎥 **Fuel leak halts Starship countdown** — A fuel leak halted the launch countdown for SpaceX's super-sized Starship as stock jumped despite the abort.
   - Angle: Fuel leak halts launch countdown for SpaceX's super-sized Starship · Show: Starship rocket on launchpad · Next: Starship launch retry
-  - 3 outlets · first report 45 h ago · YT best: Spaceflight Now 300K in 21.4h · [news](https://apnews.com/article/musk-rocket-spacex-starship-f585cfb6b1850622b7a9dac5c770d985)
+  - 3 outlets · first report 46 h ago · YT best: Spaceflight Now 300K in 21.4h · [news](https://apnews.com/article/musk-rocket-spacex-starship-f585cfb6b1850622b7a9dac5c770d985)
 - **86** 🇺🇸 🎥 **SpaceX Starship Flight 16 launch attempt** — SpaceX prepared for the Starship Flight 16 launch and booster catch attempt.
   - Angle: SpaceX Starship Flight 16 launch and booster catch attempt · Show: rocket launch broadcast · Next: Launch retry
   - 0 outlets · first report 44 h ago · YT best: Associated Press 151K in 9.7h · [news](https://youtu.be/HP8cnsgYsn8)
@@ -17,10 +17,10 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 0 outlets · first report 44 h ago · YT best: NASASpaceflight 876K in 2.7h · [news](https://youtu.be/HP8cnsgYsn8)
 - **86** 🇺🇸 🎥 **SpaceX Starship Flight 16 launch scrubbed** — SpaceX scrubbed the initial launch attempt for Starship Flight 16 due to technical checks.
   - Angle: SpaceX Starship Flight 16 Launch Scrubbed on First Attempt · Show: launch pad pad scrub footage · Next: Launch retry
-  - 0 outlets · first report 45 h ago · YT best: Spaceflight Now 299K in 18h · [news](https://youtu.be/kzja17_1Lmc)
+  - 0 outlets · first report 46 h ago · YT best: Spaceflight Now 299K in 18h · [news](https://youtu.be/kzja17_1Lmc)
 - **80** 🇺🇸 🎥 **SpaceX Starship Flight 16 fuel leak scrub** — A ground-side fuel leak halts the launch countdown for SpaceX's supersized Starship rocket during its historic 16th test flight.
   - Angle: Fuel Leak Halts Launch Countdown for SpaceX's Super-Sized Starship Rocket · Show: Starship rocket launchpad steam and fuel leak · Next: Starship launch retry
-  - 4 outlets · first report 43 h ago · YT best: Spaceflight Now 288K in 8h · [news](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNb01jOGZkRVZ1VmtmWUtOV1phQ3o4SXVzUlc5cmdUNm9kSnFObDU5R2daYVFNdFpBbDVfczk2dDJuSzRmQ21wLXVya1REYWllZ3lxZkU1VVZnVG03aEhwNERCbG1YTkRiUFVtSGo1UW5YdXlSeDJJT3E1Ujl0ZTlxTUFiSjlnN2xpcnpsWV9mUzZRZDZNRFlfd1RiTE1SSWp6OVJ1U0NMcjdxWTZCc1Nsb2pSSDNCbERWTFE3ay1Oc3VpS3JkZ3lFQi1Uam9GemIzbDRLYjkwMUZQemtZa3AxUDBLb3h6R0JtbV9YZw?oc=5)
+  - 4 outlets · first report 44 h ago · YT best: Spaceflight Now 288K in 8h · [news](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNb01jOGZkRVZ1VmtmWUtOV1phQ3o4SXVzUlc5cmdUNm9kSnFObDU5R2daYVFNdFpBbDVfczk2dDJuSzRmQ21wLXVya1REYWllZ3lxZkU1VVZnVG03aEhwNERCbG1YTkRiUFVtSGo1UW5YdXlSeDJJT3E1Ujl0ZTlxTUFiSjlnN2xpcnpsWV9mUzZRZDZNRFlfd1RiTE1SSWp6OVJ1U0NMcjdxWTZCc1Nsb2pSSDNCbERWTFE3ay1Oc3VpS3JkZ3lFQi1Uam9GemIzbDRLYjkwMUZQemtZa3AxUDBLb3h6R0JtbV9YZw?oc=5)
 - **78** 🇺🇸 🎥 **SpaceX Starship Flight 16 test flight** — SpaceX launched Starship Flight 16 on a test flight aiming for a double catch back at the pad.
   - Angle: SpaceX Starship Blasts Off on Test Flight Aiming for Double Catch · Show: Starship liftoff video · Next: Starship flight completion
   - 3 outlets · first report 22 h ago · [news](https://www.cnn.com/2026/12/21/science/live-news/spacex-starship-flight-16-double-catch-attempt)
@@ -32,4 +32,4 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 20 outlets · first report 37 h ago · [news](https://news.google.com/rss/articles/CBMibEFVX3lxTFByRlZoU2dIcEF2NkV6VHJJaXlRWURBajczT2h3eGpiWUdWNFZQZWN1RFgxZFdVYlR5cFQ5WXlZeUZpU0Z6ZzJ5dHBkeHctWXA1UDc3LXRqclJkX2NtN1RYMHBDb2lMaEI4VnZ1TQ?oc=5)
 - **43** **NASA SOHO satellite UFO near sun** — NASA's SOHO satellite captures a glowing object near the sun, sparking alien speculation and space debris theories.
   - Angle: NASA Satellite Spots Mysterious Glowing Orb Near Sun · Show: NASA SOHO footage
-  - 3 outlets · first report 32 h ago · [news](https://news.google.com/rss/articles/CBMiigFBVV95cUxOa002RTdzakw0NzVRTHdRVzhHazZENk9qcFREWnJqNE5SdTQ1eXF0QUt4V1BjbFNUdzJjWVlxbHczOXBKTmY5RW0zR0ktZmRNYnRaZTVST2lzSlZBQ3JraFdaLWN6cnRFdGhseGFKZ2p4NUpQWUJVYnZWQ0k5bktFa1c1MWNhejVLLWc?oc=5)
+  - 3 outlets · first report 33 h ago · [news](https://news.google.com/rss/articles/CBMiigFBVV95cUxOa002RTdzakw0NzVRTHdRVzhHazZENk9qcFREWnJqNE5SdTQ1eXF0QUt4V1BjbFNUdzJjWVlxbHczOXBKTmY5RW0zR0ktZmRNYnRaZTVST2lzSlZBQ3JraFdaLWN6cnRFdGhseGFKZ2p4NUpQWUJVYnZWQ0k5bktFa1c1MWNhejVLLWc?oc=5)

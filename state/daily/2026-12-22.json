@@ -1,5 +1,5 @@
 {
- "ai_calls": 396,
+ "ai_calls": 401,
  "alerts": [],
  "blocked": [
   {
@@ -1899,6 +1899,34 @@
    "story": "lampedusa-migrant-shipwreck-dec-2026",
    "title": "Death toll climbs to 20 in illegal migrant shipwreck off Italy",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "seattle-airport-snow-disruption",
+   "title": "Vehicles were stuck in the snow at Seattle-Tacoma International Airport as a snowstorm hit the area. Video shows multiple vehicles stopped on a roadway near the airport and a group of people trying to push a car through the sn...",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "local-police-arrest",
+   "title": "14-year-old steals Mercedes for a joyride through New Haven, C.T., police say",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "local-police-arrest",
+   "title": "RCMP arrests woman for impaired driving following collision",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "local-police-arrest",
+   "title": "Man steals package worth $20k on Long Island, police say",
+   "us": true
   }
  ],
  "morning_sent": true,
