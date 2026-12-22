@@ -167,7 +167,7 @@ world:
     - {key: our-laguardia-ac8646, niche: FLIGHT, topic: "LaGuardia Air Canada Express crash controllers", one_line: "Air Canada Express CRJ-900 hit a fire truck on LaGuardia runway 4, 2 pilots dead", first: "2026-03-22T00:00:00+00:00"}
     - {key: our-jeju-air-2216, niche: FLIGHT, topic: "Jeju Air 2216 Muan crash", one_line: "Jeju Air flight 2216 belly landing and mound crash at Muan", first: "2024-12-29T00:00:00+00:00"}
     - {key: our-carlin-tunnel, niche: ENG, topic: "Carlin tunnel fire I-80", one_line: "I-80 Carlin tunnel crash and fire in Nevada, bodycam, closure", first: "2026-12-10T00:00:00+00:00"}
-    - {key: our-maine-silo, niche: ENG, topic: "Maine silo explosion", one_line: "grain silo explosion in Maine", first: "2026-12-01T00:00:00+00:00"}
+    - {key: our-maine-silo, niche: ENG, topic: "Robbins Lumber silo explosion Searsmont Maine", one_line: "sawdust silo explosion at Robbins Lumber, Searsmont, Maine, 3 dead; OSHA settlement terms and the State Fire Marshal final report still to come", first: "2026-05-15T00:00:00+00:00"}
     - {key: our-i64-afton-rockslide, niche: ENG, topic: "Afton Mountain I-64 rockslide", one_line: "rockslide closed I-64 on Afton Mountain, Virginia", first: "2026-12-15T00:00:00+00:00"}
     - {key: our-siloam-springs-tornado, niche: ENG, topic: "Siloam Springs tornado", one_line: "tornado hit Siloam Springs, Arkansas", first: "2026-12-01T00:00:00+00:00"}
     - {key: our-california-levee, niche: ENG, topic: "California levee break El Nino", one_line: "California levee broke during the record 2026 El Nino storms", first: "2026-12-01T00:00:00+00:00"}
