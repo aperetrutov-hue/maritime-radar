@@ -1,5 +1,5 @@
 {
- "ai_calls": 271,
+ "ai_calls": 272,
  "alerts": [],
  "blocked": [
   {
@@ -161,6 +161,16 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "LPG Tanker with 5 Indians Struck by Projectile in Strait of Hormuz"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "US-Iran War Latest Live Updates: LPG Tanker Carrying 5 Indians Hit By Projectile In Strait Of Hormuz! All Crew Safe, But Fresh Attacks Raise Alarm"
+  },
+  {
+   "conf": 60,
+   "reason": "Acquisition involves Ukrainian port infrastructure in a conflict zone.",
+   "title": "Boluda Towage acquires Ukrainian tug operator LBSH"
   }
  ],
  "items": [
@@ -827,6 +837,27 @@
    "score": 30,
    "story": "ad-ports-al-qurm-acquisition",
    "title": "AD Ports Group buys South Korean containership for feeder routes",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "cruise-passenger-death-investigation",
+   "title": "£9,590 cruise from Southampton ends in 77-year-old passenger's death",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "saudi-port-seafarer-death",
+   "title": "DMW confirms death of Filipino seafarer in Saudi Arabia port strike",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "jeju-fishing-boat-fire",
+   "title": "Fishing Boat Catches Fire off Jeju; All Four Aboard Rescued",
    "us": false
   }
  ],

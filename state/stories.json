@@ -10055,6 +10055,39 @@
   "topic": "Cruise operator wastewater fine",
   "us": true
  },
+ "cruise-passenger-death-investigation": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-22T09:33:23+00:00",
+  "headlines": [
+   "£9,590 cruise from Southampton ends in 77-year-old passenger's death"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-22T09:33:23+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNeXAySm1CbDlJSkpXZXVadEhqWjF0R1luRnFPOHRzUFVqeDF1aC1wbHJ4WUdpXzRfRDdPaUJYT3pGYnEyeW1PQXNrNTE1SUMwa0JCNnpNSi1FZGhMc3Y1VzhjUmRfUm5kRjhhWkZlNzBDaVJmaEQ5Y1d0YjFfU0J6ZE0yVV9WQUhVS1JkV1hqNFBiNHd4QnhVSg?oc=5",
+   "published": "2026-12-22T07:52:54+00:00",
+   "title": "£9,590 cruise from Southampton ends in 77-year-old passenger's death"
+  },
+  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNeXAySm1CbDlJSkpXZXVadEhqWjF0R1luRnFPOHRzUFVqeDF1aC1wbHJ4WUdpXzRfRDdPaUJYT3pGYnEyeW1PQXNrNTE1SUMwa0JCNnpNSi1FZGhMc3Y1VzhjUmRfUm5kRjhhWkZlNzBDaVJmaEQ5Y1d0YjFfU0J6ZE0yVV9WQUhVS1JkV1hqNFBiNHd4QnhVSg?oc=5",
+  "names": [],
+  "one_line": "A 77-year-old passenger died during a cruise departing from Southampton.",
+  "recent": [
+   {
+    "published": "2026-12-22T07:52:54+00:00",
+    "source": "Daily Echo",
+    "trade": false
+   }
+  ],
+  "score": 40,
+  "sources": [
+   "Daily Echo"
+  ],
+  "title": "£9,590 cruise from Southampton ends in 77-year-old passenger's death",
+  "topic": "Cruise passenger death",
+  "us": true
+ },
  "cruise-passenger-missing-search-suspended": {
   "alerted": null,
   "big_sent": false,
@@ -13045,34 +13078,6 @@
   ],
   "title": "Fire, flooding force 4 to abandon fishing boat near Woods Hole",
   "topic": "Fishing boat fire and rescue",
-  "us": true
- },
- "family-reports-noise-illness-hawaii-cruise": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -44,
-  "first_seen": "2026-12-15T09:24:18+00:00",
-  "headlines": [
-   "Family Reports Noise and Illness on Hawaii Cruise"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-15T09:24:18+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE13SFBTMzVkU0hmd214WkhxTTBjQjB0cnlOSmg1WUFDdlZqcEh1aDVGYUNBN0FMV0FLM1BKX3IwcEFRd09IZ1BueE9ILWFoWVc0T0F3ZjgzVmpoSXVRSF9ZRjB3ajlDUVgxY2hBRmFLb2s?oc=5",
-   "published": "2026-12-14T11:02:19+00:00",
-   "title": "Family Reports Noise and Illness on Hawaii Cruise"
-  },
-  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE13SFBTMzVkU0hmd214WkhxTTBjQjB0cnlOSmg1WUFDdlZqcEh1aDVGYUNBN0FMV0FLM1BKX3IwcEFRd09IZ1BueE9ILWFoWVc0T0F3ZjgzVmpoSXVRSF9ZRjB3ajlDUVgxY2hBRmFLb2s?oc=5",
-  "names": [],
-  "one_line": "A family reports experiencing noise and illness during a Hawaii cruise.",
-  "recent": [],
-  "score": 20,
-  "sources": [
-   "BeritaJejaring.co.id"
-  ],
-  "title": "Family Reports Noise and Illness on Hawaii Cruise",
-  "topic": "Hawaii cruise noise and illness",
   "us": true
  },
  "faroese-newbuild-engine-fire": {
@@ -20437,6 +20442,41 @@
   ],
   "title": "After stealing the limelight for three consecutive New Year's Eves in St. Barts, Jeff Bezos' $500 million yacht Koru is more than 10,500 miles away in Australia, giving other billionaires' superyachts a chance to shine in the Caribbean",
   "topic": "Superyacht Koru in Australia",
+  "us": false
+ },
+ "jeju-fishing-boat-fire": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-22T09:33:23+00:00",
+  "brk_score": 45,
+  "first_seen": "2026-12-22T09:33:23+00:00",
+  "headlines": [
+   "Fishing Boat Catches Fire off Jeju; All Four Aboard Rescued"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-22T09:33:23+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9TOXFUMWhKZG9lTXlqY1JDcmY5V29HYVhwcFpfY09BX1lsNndJZDZZOE9LcnJBejVYZlR3ZkRjT003Uk1EWXRLekdqOXE2QllQVGM3dnUtblJNR1RF?oc=5",
+   "published": "2026-12-22T00:15:39+00:00",
+   "title": "Fishing Boat Catches Fire off Jeju; All Four Aboard Rescued"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9TOXFUMWhKZG9lTXlqY1JDcmY5V29HYVhwcFpfY09BX1lsNndJZDZZOE9LcnJBejVYZlR3ZkRjT003Uk1EWXRLekdqOXE2QllQVGM3dnUtblJNR1RF?oc=5",
+  "names": [],
+  "one_line": "A fishing boat caught fire off the coast of Jeju, and all four crew members were rescued.",
+  "recent": [
+   {
+    "published": "2026-12-22T00:15:39+00:00",
+    "source": "국민일보",
+    "trade": false
+   }
+  ],
+  "score": 45,
+  "sources": [
+   "국민일보"
+  ],
+  "title": "Fishing Boat Catches Fire off Jeju; All Four Aboard Rescued",
+  "topic": "Fishing boat fire",
   "us": false
  },
  "jema-market-fuel-tanker-explosion": {
@@ -34597,6 +34637,39 @@
   "topic": "Tanker sinks off Djibouti",
   "us": false
  },
+ "saudi-port-seafarer-death": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-22T09:33:23+00:00",
+  "headlines": [
+   "DMW confirms death of Filipino seafarer in Saudi Arabia port strike"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-22T09:33:23+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTHFsREdCZmh5eVhkMHo1ZThSbnBFSElkM2g1c0NWT3NJUFd3V1dZa0tpRHA2YUVGZkRTR0pvajQ3NUlZM1pFb2hIV3RfXzhfSWRuM1FDbHZYTElITmhqLW5QNGxzYkFaS2M5ZFl1aWxjaS00VHBnWTRtTEg1WVhZVlZLOUx4cmNDMVJtVGNHS25qd1g5Z0RmNjJzNlI?oc=5",
+   "published": "2026-12-22T09:08:21+00:00",
+   "title": "DMW confirms death of Filipino seafarer in Saudi Arabia port strike"
+  },
+  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTHFsREdCZmh5eVhkMHo1ZThSbnBFSElkM2g1c0NWT3NJUFd3V1dZa0tpRHA2YUVGZkRTR0pvajQ3NUlZM1pFb2hIV3RfXzhfSWRuM1FDbHZYTElITmhqLW5QNGxzYkFaS2M5ZFl1aWxjaS00VHBnWTRtTEg1WVhZVlZLOUx4cmNDMVJtVGNHS25qd1g5Z0RmNjJzNlI?oc=5",
+  "names": [],
+  "one_line": "A Filipino seafarer died during a port strike in Saudi Arabia.",
+  "recent": [
+   {
+    "published": "2026-12-22T09:08:21+00:00",
+    "source": "thechronicle.com.ph",
+    "trade": false
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "thechronicle.com.ph"
+  ],
+  "title": "DMW confirms death of Filipino seafarer in Saudi Arabia port strike",
+  "topic": "Seafarer death investigation",
+  "us": false
+ },
  "scarborough-truck-crash-ditch": {
   "alerted": null,
   "big_sent": false,
@@ -35823,46 +35896,6 @@
   ],
   "title": "12 Killed, 31 Injured in Truck-Bus Collision in Sharjah",
   "topic": "Sharjah truck bus collision",
-  "us": false
- },
- "shenhai-yongshi-1000th-dive": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -29,
-  "first_seen": "2026-12-14T13:53:20+00:00",
-  "headlines": [
-   "China's deep-sea manned submersible Shenhai Yongshi completes 1,000th dive",
-   "China's Deep-Sea Warrior submersible completes 1,000 dives",
-   "China’s deep-sea submersible completes 1,000th dive"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-15T09:24:18+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZzVpYlF2cG8yMjlWS3ZxN0g3UjZqOTd6OF94RkVvYzZZY0R0MDEyUmJodENBR2RzR081My1Ya2ZHSWFhNHQ5UThSVV9ORXZtTFgzUldtMkE2TUdYM0tLYWs0ZFV2RHlNY19ZSS1nQkdubGhPcGp6S2tFOVczSzh5aFltSGZma1FBMHVENmRQMnZFUTNp?oc=5",
-   "published": "2026-12-15T09:19:05+00:00",
-   "title": "China’s deep-sea submersible completes 1,000th dive"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUGx4eWx5emF1WDFGOFV4WkdPR1Bsb1NDSjZib25JX1R2eXlYUTVOdVBVckRFcm4yUmVBdkFnbWNuaFJ4Q3BYNnVOZDU1SEk1SWpXQVpBNGpfYTY0bUROT3djRXRGT1gzVFRsQnotLU5fdkdiTUo5Vi1FcHBYdlRFUFM3VmFmR3k1RHlDSHpaempfcmRRNzVwRzJiZHNSeTdzUkpJSzVvTUhNVVFjcm9zWTJoaEtxWnVXV0M0R2tEYlM?oc=5",
-  "names": [
-   "Shenhai Yongshi"
-  ],
-  "one_line": "China's Deep-Sea Warrior submersible successfully completes its 1,000th dive.",
-  "recent": [
-   {
-    "published": "2026-12-15T09:19:05+00:00",
-    "source": "Myanmar International TV",
-    "trade": false
-   }
-  ],
-  "score": 35,
-  "sources": [
-   "巴士的報",
-   "CGTN",
-   "Myanmar International TV"
-  ],
-  "title": "China's Deep-Sea Warrior submersible completes 1,000 dives",
-  "topic": "Deep-sea submersible milestone",
   "us": false
  },
  "shetland-times-times-past": {
@@ -42495,40 +42528,6 @@
   "title": "🪨 Massive rockslide strikes vehicles, shuts down Virginia interstate",
   "topic": "Virginia rockslide traffic disruption",
   "us": true
- },
- "visund-platform-fire-restart-delay": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -39,
-  "first_seen": "2026-12-15T09:24:18+00:00",
-  "headlines": [
-   "Equinor Delays Visund Platform Restart Until Late January"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-15T09:24:18+00:00",
-  "latest": {
-   "link": "https://www.marinelink.com/news/equinor-delays-visund-platform-restart-545063",
-   "published": "2026-12-15T08:47:50+00:00",
-   "title": "Equinor Delays Visund Platform Restart Until Late January"
-  },
-  "link": "https://www.marinelink.com/news/equinor-delays-visund-platform-restart-545063",
-  "names": [],
-  "one_line": "Equinor has delayed the restart of its Visund platform in the North Sea to late January following fire damage repairs.",
-  "recent": [
-   {
-    "published": "2026-12-15T08:47:50+00:00",
-    "source": "MarineLink",
-    "trade": true
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "MarineLink"
-  ],
-  "title": "Equinor Delays Visund Platform Restart Until Late January",
-  "topic": "Visund platform restart delay",
-  "us": false
  },
  "volcanic-seamount-skate-eggs": {
   "alerted": null,
