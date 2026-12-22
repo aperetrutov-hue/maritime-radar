@@ -1,5 +1,5 @@
 {
- "ai_calls": 62,
+ "ai_calls": 64,
  "alerts": [],
  "blocked": [
   {
@@ -36,6 +36,21 @@
    "conf": 100,
    "reason": "Connected to Russian attacks on commercial shipping in the Black Sea conflict zone.",
    "title": "Romania Says It Has Proof of Russian Attacks on Black Sea Shipping"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Romania Blames Russia for Black Sea Ship Drone Strikes"
+  },
+  {
+   "conf": 85,
+   "reason": "Opinion piece discussing geopolitics and conflicts including Ukraine and Iran.",
+   "title": "From Ukraine to Iran and Beyond: It Was and Remains All About Colonialism"
+  },
+  {
+   "conf": 90,
+   "reason": "Military strike/attack on a port infrastructure in Saudi Arabia (Jazan port strike).",
+   "title": "Filipino worker killed, 2 injured in Jazan port strike, Saudi Arabia says"
   }
  ],
  "items": [
@@ -255,6 +270,27 @@
    "story": "providence-fire-engine-bus-collision",
    "title": "Fire engine, RIPTA bus collide in front of fire station in Providence",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "united-states-coast-guard-news",
+   "title": "Coast Guard urges caution during king tides in Washington, Oregon",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "berlin-route-9-crash",
+   "title": "‘Serious injuries’ reported in crash on Route 9 in Berlin",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "poland-coast-fog-warning",
+   "title": "Orange fog warning on Poland's western coast: visibility risks, ferry travel advice and maritime safety",
+   "us": false
   }
  ],
  "morning_sent": false,
