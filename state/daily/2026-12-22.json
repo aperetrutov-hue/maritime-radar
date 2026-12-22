@@ -1,5 +1,5 @@
 {
- "ai_calls": 350,
+ "ai_calls": 351,
  "alerts": [],
  "blocked": [
   {
@@ -1326,6 +1326,41 @@
    "score": 15,
    "story": "sunken-meadow-parkway-crash",
    "title": "Sunken Meadow State Parkway closed for crash investigation",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "china-flying-rescue-buoy",
+   "title": "China looked at the lifebuoy — a design unchanged for a century — and said \"what if it flew.\" Takes off vertically from shore, flies 43km/h over reefs and shallows, lands on the water, then turns into a jet-powered rescue boat. Holds two adults, tows 300kg, runs",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "cancun-road-crash",
+   "title": "U.S. murder and robbery suspect wanted by FBI captured living in Cancun",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "schooner-roseway-water-ingress",
+   "title": "Historic schooner Roseway awaits clearance to travel to Portland after taking on water",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "california-welcome-center-closure",
+   "title": "Historic brass bear finds new home after 'California Welcome Center' closes in Anderson",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "groton-vehicle-fire",
+   "title": "Car fire call found to be overheated vehicle, Groton CT",
    "us": true
   }
  ],
