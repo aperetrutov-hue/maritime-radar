@@ -1,5 +1,5 @@
 {
- "ai_calls": 257,
+ "ai_calls": 258,
  "alerts": [],
  "blocked": [
   {
@@ -116,6 +116,26 @@
    "conf": 100,
    "reason": "Military strike on infrastructure and shipping in a conflict zone.",
    "title": "Russia hits bridge in Ukraine's Zaporizhzhia, cargo ships, defence ministry says"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "China traded arms to Houthis for safe passage through Red Sea; sources"
+  },
+  {
+   "conf": 100,
+   "reason": "Ongoing conflict in the Black Sea involving attacks on commercial shipping",
+   "title": "Name of third ship attacked in Black Sea is confirmed"
+  },
+  {
+   "conf": 80,
+   "reason": "Piracy or armed conflict boarding",
+   "title": "Boarded bulk carrier named"
+  },
+  {
+   "conf": 90,
+   "reason": "Sanctions related to Russian energy exports",
+   "title": "UK Club advises members of implications of new Sakhalin-2 licences"
   }
  ],
  "items": [
@@ -670,6 +690,34 @@
    "score": 85,
    "story": "burning-tanker-indian-ocean-rescue",
    "title": "Tanker catches fire in Bay of Bengal; all 23 crew rescued",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "indian-ocean-tanker-fire-rescue",
+   "title": "Crew abandons tanker on fire in Indian Ocean",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "american-heritage-lawsuit",
+   "title": "American Heritage crew member sues American Cruise Lines",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "greek-company-oily-discharge-fine",
+   "title": "Greek company fined $2m after oily discharge offences",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "faroese-newbuild-engine-fire",
+   "title": "Smyril Line seeks replacement Ro-Ro as fire-damaged Akranes faces months out of service",
    "us": false
   }
  ],

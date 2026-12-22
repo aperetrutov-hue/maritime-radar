@@ -1182,6 +1182,41 @@
   "topic": "American Cruise Lines 2027 expansion",
   "us": true
  },
+ "american-heritage-lawsuit": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-22T07:55:30+00:00",
+  "headlines": [
+   "American Heritage crew member sues American Cruise Lines"
+  ],
+  "hot": "american-heritage-new-orleans",
+  "last_seen": "2026-12-22T07:55:30+00:00",
+  "latest": {
+   "link": "https://insurancemarinenews.com/insurance-marine-news/american-heritage-crew-member-sues-american-cruise-lines/",
+   "published": "2026-12-22T07:51:04+00:00",
+   "title": "American Heritage crew member sues American Cruise Lines"
+  },
+  "link": "https://insurancemarinenews.com/insurance-marine-news/american-heritage-crew-member-sues-american-cruise-lines/",
+  "names": [
+   "American Heritage"
+  ],
+  "one_line": "A crew member from the American Heritage has filed a lawsuit against American Cruise Lines.",
+  "recent": [
+   {
+    "published": "2026-12-22T07:51:04+00:00",
+    "source": "Insurance Marine News",
+    "trade": true
+   }
+  ],
+  "score": 50,
+  "sources": [
+   "Insurance Marine News"
+  ],
+  "title": "American Heritage crew member sues American Cruise Lines",
+  "topic": "American Heritage lawsuit",
+  "us": true
+ },
  "american-heritage-new-orleans": {
   "alerted": "2026-12-14T06:08:54+00:00",
   "big_sent": true,
@@ -13058,25 +13093,33 @@
   "first_seen": "2026-12-21T10:37:21+00:00",
   "headlines": [
    "Faroese newbuild suffers engine-room fire in Tórshavn",
-   "Engine Room Fire Aboard Ro-Ro Vessel Akranes in Tórshavn, Faroe Islands"
+   "Engine Room Fire Aboard Ro-Ro Vessel Akranes in Tórshavn, Faroe Islands",
+   "Smyril Line seeks replacement Ro-Ro as fire-damaged Akranes faces months out of service"
   ],
   "hot": null,
-  "last_seen": "2026-12-22T07:46:35+00:00",
+  "last_seen": "2026-12-22T07:55:30+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNEVybUZnNUU1Zno3emdlbnI4Y010MEtFNHRqUmpJT1FKWmpPYVppd3U5ZlBsUGtrSUs3SlJvX3VfdHg1c0ZNUkdhUVg2b09FQm5GRWpIVVgxZHdNb1hOcU9tVzF4eWNZRnJ4ZWt6aUF6WUZnbFY0QXpuMG5NcnRyUjdhVVd6NzB6c1pmN2Y3cUpCb21heExXcUdza2pOY1FCakVmQTBEaTMyckZjY3hDLXZSZ1pBZnZJ?oc=5",
-   "published": "2026-12-21T17:15:27+00:00",
-   "title": "Engine Room Fire Aboard Ro-Ro Vessel Akranes in Tórshavn, Faroe Islands"
+   "link": "https://www.bairdmaritime.com/shipping/dry-cargo/ro-ro/smyril-line-akranes-fire-replacement",
+   "published": "2026-12-22T07:34:52+00:00",
+   "title": "Smyril Line seeks replacement Ro-Ro as fire-damaged Akranes faces months out of service"
   },
   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNEVybUZnNUU1Zno3emdlbnI4Y010MEtFNHRqUmpJT1FKWmpPYVppd3U5ZlBsUGtrSUs3SlJvX3VfdHg1c0ZNUkdhUVg2b09FQm5GRWpIVVgxZHdNb1hOcU9tVzF4eWNZRnJ4ZWt6aUF6WUZnbFY0QXpuMG5NcnRyUjdhVVd6NzB6c1pmN2Y3cUpCb21heExXcUdza2pOY1FCakVmQTBEaTMyckZjY3hDLXZSZ1pBZnZJ?oc=5",
   "names": [
    "Akranes"
   ],
   "one_line": "An engine room fire occurred aboard the Ro-Ro vessel Akranes while docked in Tórshavn.",
-  "recent": [],
+  "recent": [
+   {
+    "published": "2026-12-22T07:34:52+00:00",
+    "source": "Baird Maritime",
+    "trade": true
+   }
+  ],
   "score": 55,
   "sources": [
    "Shippax",
-   "Data Portuaria"
+   "Data Portuaria",
+   "Baird Maritime"
   ],
   "title": "Engine Room Fire Aboard Ro-Ro Vessel Akranes in Tórshavn, Faroe Islands",
   "topic": "Faroese newbuild engine room fire",
@@ -15680,6 +15723,39 @@
   ],
   "title": "Greek Company Pleads Guilty to US MARPOL Count and Ordered to Pay $2M Fine",
   "topic": "Greek shipping company MARPOL fine",
+  "us": true
+ },
+ "greek-company-oily-discharge-fine": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-22T07:55:30+00:00",
+  "headlines": [
+   "Greek company fined $2m after oily discharge offences"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-22T07:55:30+00:00",
+  "latest": {
+   "link": "https://insurancemarinenews.com/insurance-marine-news/greek-company-fined-2m-after-oily-discharge-offences/",
+   "published": "2026-12-22T07:49:29+00:00",
+   "title": "Greek company fined $2m after oily discharge offences"
+  },
+  "link": "https://insurancemarinenews.com/insurance-marine-news/greek-company-fined-2m-after-oily-discharge-offences/",
+  "names": [],
+  "one_line": "A Greek shipping company has been fined $2 million for illegal oily discharge violations.",
+  "recent": [
+   {
+    "published": "2026-12-22T07:49:29+00:00",
+    "source": "Insurance Marine News",
+    "trade": true
+   }
+  ],
+  "score": 35,
+  "sources": [
+   "Insurance Marine News"
+  ],
+  "title": "Greek company fined $2m after oily discharge offences",
+  "topic": "Oily discharge fine",
   "us": true
  },
  "greek-wreck-archaeology": {
@@ -19453,31 +19529,39 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-21T16:18:20+00:00",
+  "brk_at": "2026-12-22T07:55:30+00:00",
   "brk_score": 75,
   "eff": 74,
   "first_seen": "2026-12-21T16:18:20+00:00",
   "headlines": [
    "All 23 Crew Rescued From Burning Tanker in Indian Ocean",
-   "All 23 Crew Members Rescued from Tanker Raon Teresa After Engine Room Fire in the Indian Ocean"
+   "All 23 Crew Members Rescued from Tanker Raon Teresa After Engine Room Fire in the Indian Ocean",
+   "Crew abandons tanker on fire in Indian Ocean"
   ],
   "hot": "indian-ocean-tanker-fire-rescue",
-  "last_seen": "2026-12-22T07:46:35+00:00",
+  "last_seen": "2026-12-22T07:55:30+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTEhoVENsOGpWRnRZSG4zWDhmSERHZW91ekNWLXZLMHA4ZDVXYUExSThQQ2U5Y2ZvUGhnRGE3ZXRFano0T1U3OGJPU3RaQkxuMzUwNXMxU3plZkUyQ0U0ZUJhRXJDMjFYQ1paUDEzWF9RS1ExVUtRbUNOdmQtZi1naEgtRQ?oc=5",
-   "published": "2026-12-21T16:09:41+00:00",
-   "title": "All 23 Crew Rescued From Burning Tanker in Indian Ocean"
+   "link": "https://insurancemarinenews.com/insurance-marine-news/crew-abandons-tanker-on-fire-in-indian-ocean/",
+   "published": "2026-12-22T07:55:13+00:00",
+   "title": "Crew abandons tanker on fire in Indian Ocean"
   },
   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTEhoVENsOGpWRnRZSG4zWDhmSERHZW91ekNWLXZLMHA4ZDVXYUExSThQQ2U5Y2ZvUGhnRGE3ZXRFano0T1U3OGJPU3RaQkxuMzUwNXMxU3plZkUyQ0U0ZUJhRXJDMjFYQ1paUDEzWF9RS1ExVUtRbUNOdmQtZi1naEgtRQ?oc=5",
   "names": [
    "Raon Teresa"
   ],
   "one_line": "All 23 crew members have been successfully rescued from a burning oil tanker in the Indian Ocean.",
-  "recent": [],
+  "recent": [
+   {
+    "published": "2026-12-22T07:55:13+00:00",
+    "source": "Insurance Marine News",
+    "trade": true
+   }
+  ],
   "score": 75,
   "sources": [
    "gCaptain",
-   "Data Portuaria"
+   "Data Portuaria",
+   "Insurance Marine News"
   ],
   "title": "All 23 Crew Rescued From Burning Tanker in Indian Ocean",
   "topic": "Tanker fire Indian Ocean rescue",
