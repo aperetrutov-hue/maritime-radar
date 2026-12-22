@@ -1,8 +1,51 @@
 {
- "ai_calls": 1,
+ "ai_calls": 2,
  "alerts": [],
  "blocked": [],
- "items": [],
+ "items": [
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "titanic-historical-reference",
+   "title": "Titanic will still hit the iceberg",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "newfoundland-winter-storm",
+   "title": "Special weather statement is in effect for Christmas Day",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "cruise-passenger-death-investigation",
+   "title": "Passport Linked to Missing Cruise Passenger Was Reported Lost Over a Year Ago Police Say",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 40,
+   "story": "coast-guard-missing-person-search",
+   "title": "Young San Diego surfer goes missing off Sunset Cliffs Saturday morning",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "coast-guard-cocaine-seizure-19000",
+   "title": "Ecuador's military seizes a fishing boat with nearly 2 tons of cocaine off the Galapagos Islands",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "maritime-safety-lessons",
+   "title": "FastCat operator probed amid violations",
+   "us": false
+  }
+ ],
  "morning_sent": false,
  "world_sent": [],
  "yt_searches": 0

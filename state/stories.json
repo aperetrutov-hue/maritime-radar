@@ -7800,24 +7800,24 @@
   "alerted": "2026-12-11T17:54:13+00:00",
   "big_sent": true,
   "breaking": true,
-  "brk_at": "2026-12-22T17:23:53+00:00",
+  "brk_at": "2026-12-22T22:16:47+00:00",
   "brk_score": 75,
   "eff": 87,
   "first_seen": "2026-12-04T14:19:17+00:00",
   "headlines": [
-   "Coast Guard interdicts 67 aliens near San Diego",
    "U.S. Coast Guard intercepts suspected smuggling boat decorated with holiday lights",
    "US Coast Guard seizes nearly 150 tons of cocaine in Pacific over 16 months",
    "U.S. Coast Guard offloads more than $18.2 million in seized cocaine",
    "Coast Guard Dumps 17,750 Pounds of Cocaine at Port Everglades, Worth $133.5M",
-   "Coast Guard Seizes Nearly 12,500 Pounds of Cocaine, Detains 3 Suspects in Pacific Bust"
+   "Coast Guard Seizes Nearly 12,500 Pounds of Cocaine, Detains 3 Suspects in Pacific Bust",
+   "Ecuador's military seizes a fishing boat with nearly 2 tons of cocaine off the Galapagos Islands"
   ],
   "hot": "coast-guard-cocaine-seizure-19000",
-  "last_seen": "2026-12-22T17:23:53+00:00",
+  "last_seen": "2026-12-22T22:16:47+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSWtmemZYVFZZaE5jMlJHOXZvQVVvdVhMcElCeldfR0ZkQWg4QWd1SnlsX1dBcm9weTl1VzZZbzBUZDAtbWJWREY4aFhpc3FVQnd1YmM1cUNJYi1zemZtTDBtalVQdXA0YUNjOTdLUGkwYmxUTFFBT0ZZTUhrVm1ZZlZNTXp1Sm82QnZiSTdqazVkZDVFYURUYUpJY0lBblRrMVNXNjNUdk5IZGsyRmc?oc=5",
-   "published": "2026-12-22T16:43:29+00:00",
-   "title": "Coast Guard Seizes Nearly 12,500 Pounds of Cocaine, Detains 3 Suspects in Pacific Bust"
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNSVRXSkEwbzE2QndZSW8zZm5PSGpBdDFRQ2k0SHBJa21ZblJRZUxyQXY5WnR1T1ZpOVY5MTg2a3ZucnNHbGJndDUxWG1LZ1l5X3YxWFI0Y0VkVFcyQWtQaEgzQmlEb1ZwY0NqYmgyOFVSdEtPamVHSUdCaTkzakRXRHAtTVFkZnJmRTZUclEzWkFOQV84QS1aaVZzNEE3cFNxdFhrdUNGV3ZGSjZTeU9Rei1RTUsxT042NTd0ekhoRnV6WEd2V2xnTXU4MmpWZDVQWVJCdDRXUi12R1hZdU9pcg?oc=5",
+   "published": "2026-12-22T22:04:24+00:00",
+   "title": "Ecuador's military seizes a fishing boat with nearly 2 tons of cocaine off the Galapagos Islands"
   },
   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOM2Fvd0psNk1YeHRlZUw4d0JROWoyQjd0dU45SW4tMExJQUlvZV9hZ09uSDZJbTRHYXRkNUh4eURmYmdGSFhoRm5zX3NxQ1RYWlBXblNWOVNPV2RTaWV4TFB5UkVKMFY3RGdqZ25CRU5LOWg5dmV0WHJUQVlQeEhpakZTcmxsOE1kQldzMTNTUnliS2gyV21ZWW5GWjAyR09WMTgxeGltdEJGY3RXQTk4ZVZzSFBOZ201TjdhVmJzTDl0WDNta05sSUR3?oc=5",
   "names": [
@@ -7828,6 +7828,11 @@
    {
     "published": "2026-12-22T16:43:29+00:00",
     "source": "Military.com",
+    "trade": false
+   },
+   {
+    "published": "2026-12-22T22:04:24+00:00",
+    "source": "巴士的報",
     "trade": false
    }
   ],
@@ -7853,7 +7858,8 @@
    "Gazeta Express",
    "Florida Today",
    "Hoodline",
-   "Military.com"
+   "Military.com",
+   "巴士的報"
   ],
   "started": "2026-05-14T07:00:00+00:00",
   "title": "VIDEO: U.S. Coast Guard seizes over 19,000 pounds of cocaine in Eastern Pacific",
@@ -8427,14 +8433,15 @@
   "first_seen": "2026-12-22T07:46:35+00:00",
   "headlines": [
    "U.S. Coast Guard searching for man believed to have been last seen on Tuesday",
-   "U.S. Coast Guard locates man reported missing on boat in Dulac"
+   "U.S. Coast Guard locates man reported missing on boat in Dulac",
+   "Young San Diego surfer goes missing off Sunset Cliffs Saturday morning"
   ],
   "hot": null,
-  "last_seen": "2026-12-22T20:49:06+00:00",
+  "last_seen": "2026-12-22T22:16:47+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZkFPM2l3UVBzd1dnMFM2ZDlZSG5EYWNBTDVGdm1BV2wzUlFaWTFjWVFYZ0oycnEzRXV3cjhrWUFjZmRhZTdwNDZfSWcyOFpka0VaWlViaVBYeGpYS1RCOW1rMFpOb3pURktBQzNJX2ExSU1UTjFaRVlXWWZWblBMT2h2Ml84cjFWRGtsYnA1Vkd6QkVSNFVkOVV4clA0dE9XRmtfcHFQSG1OZw?oc=5",
-   "published": "2026-12-21T21:44:53+00:00",
-   "title": "U.S. Coast Guard locates man reported missing on boat in Dulac"
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNGI3WU9NdUotX1pWdnUxUElQWk5FS2ZTWU82b1lib3ktRzZfeC1uVWUxajRtNFRuVWhvdThOc21sc1BvZ0xYb2hLVjM5bWs2UjdSUVg5SWtNZjZ6aElpZ2RxaGhzbXoxRTZRR1pnLUFJU1NmTzZYTTdPbzBjdl9PTkNRQjN1SzVQcjB0TFAzbXNkUFR3bzRfVVZlenN5X09IWkVFRUJ3TzczNUtZaVNfY190MTVHaWlaVkZzMVd6VFY?oc=5",
+   "published": "2026-12-22T00:06:02+00:00",
+   "title": "Young San Diego surfer goes missing off Sunset Cliffs Saturday morning"
   },
   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZkFPM2l3UVBzd1dnMFM2ZDlZSG5EYWNBTDVGdm1BV2wzUlFaWTFjWVFYZ0oycnEzRXV3cjhrWUFjZmRhZTdwNDZfSWcyOFpka0VaWlViaVBYeGpYS1RCOW1rMFpOb3pURktBQzNJX2ExSU1UTjFaRVlXWWZWblBMT2h2Ml84cjFWRGtsYnA1Vkd6QkVSNFVkOVV4clA0dE9XRmtfcHFQSG1OZw?oc=5",
   "names": [],
@@ -9689,49 +9696,6 @@
   "topic": "NTSB worker death investigation",
   "us": true
  },
- "cruise-balcony-fall-incident": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-15T12:18:22+00:00",
-  "brk_score": 40,
-  "eff": -19,
-  "first_seen": "2026-12-15T12:18:22+00:00",
-  "headlines": [
-   "He and a 14-year-old fell from the balcony 💔",
-   "A Traveler Booked a 16 Day Hawaii Cruise From Los Angeles, Then Recorded the Repeated Banging She Said Kept Her Awake at Sea"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-15T22:09:15+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOemhUQ3JiTHFSU1BCNzR3aWR2OXNjXzB4TnM0T19OVDd6VTVsSmE1Sk55a2xxbF96blY2aFZoUlR1RG1OWmFOcmEwZVBIclR6OGR1WUt5QkpLQVp6dzZ1OVZiOFBzNGVoanpHcVg1aVpscG9UWEd3VmdRb2dMNjRKWTFXcmxBWnF2YUFKOC1QZ2pNX0VtU0JiZTBNNFBWZnhOZF9qTnIxWm50MjczZDJYOGdYb29rdDZ1ZUxjdGZPd1pJNks5cldjRk56VjhqaG14Q2I1X2ZQY19UYnJrRGktb1pER296djRUa3ZB?oc=5",
-   "published": "2026-12-15T20:31:14+00:00",
-   "title": "A Traveler Booked a 16 Day Hawaii Cruise From Los Angeles, Then Recorded the Repeated Banging She Said Kept Her Awake at Sea"
-  },
-  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWGdPSnpIS2pzY0tTZjAxOEwydmVGSEdnUXREVkdDLW0zWVB5QW9WWElmaWg4UmVmZlVCQmhqc051ZHZ6RERZSzNoTXNUdGV2SDFkdF9tQ0R6S3RraC10V0FFNE9QaEV1RUtTTE80U3gtdUNabjRJN3lPMG5VZG45OVdVdFFOTXNiTnYxSHh4VXdVV0JQWU94ZXdnN0lpU2loc2xfUEs0T0xSUHBKWXVNdy00b3k?oc=5",
-  "names": [],
-  "one_line": "A man and a 14-year-old fell from a cruise ship balcony in an incident.",
-  "recent": [
-   {
-    "published": "2026-12-15T10:50:43+00:00",
-    "source": "Facebook",
-    "trade": false
-   },
-   {
-    "published": "2026-12-15T20:31:14+00:00",
-    "source": "FODMAP Everyday",
-    "trade": false
-   }
-  ],
-  "score": 40,
-  "sources": [
-   "Facebook",
-   "FODMAP Everyday"
-  ],
-  "title": "He and a 14-year-old fell from the balcony 💔",
-  "topic": "Cruise ship balcony fall",
-  "us": true
- },
  "cruise-deals-expert-picks": {
   "alerted": null,
   "big_sent": false,
@@ -9869,27 +9833,28 @@
   "headlines": [
    "£9,590 cruise from Southampton ends in 77-year-old passenger's death",
    "Stepbrother charged with murder, sex abuse in teen girl's cruise ship death: DOJ",
-   "Police reveal shocking new details after cruise passenger vanishes with only empty suitcase left behind"
+   "Police reveal shocking new details after cruise passenger vanishes with only empty suitcase left behind",
+   "Passport Linked to Missing Cruise Passenger Was Reported Lost Over a Year Ago Police Say"
   ],
   "hot": "cruise-passenger-death-investigation",
-  "last_seen": "2026-12-22T17:23:53+00:00",
+  "last_seen": "2026-12-22T22:16:47+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNenpMYm1VMFlOUXFiek1lUUdrQjV1Nzk4VnRmdU5UWl9vY3BEaEpXRF9RTnZqRk5TN0c0T1c4eE5HVWpvZjAyakt2d3pmSk1OZ3E2cnJTTUVJcEN6b1FveW5Yem5sTGJISy1LQmdyb3hrRVM5aFpZMEtta2t5TFVnTnQtM1ZhakZQZE1xc1psS05wM0k4NzJzcTZ0ZllkeXZnekJvb1JqblU5RVh3WWRXM2UtTjM1d09RanUxeGR6SkFCNVRvUlFGS3lOTzBNQ0RRcGRtZkJRdDhtYjhGY0Q4WVNuMHbSAeoBQVVfeXFMUHZ6RHQtcXZPRVBGNFItNkRvUlpISjF4NFFPWGFkRFFENW5GUmZVa0s4Z3hSQTBFMW0yTDFmQ09hVFotdjF4cjJWdnRBczhHN0JrMDA3U2dlN3pFMGhnOUFXcWhNOVVDXzI3Y052c0N5ZFEwZjVwRlVUdi1DRFRmeHFIbU9qcnhoZ000cFNLNUF0dllQWjZkdVVLQzV4V2xFQ3V2bFN0cEZMaXkxb2lhSGppMU1yb2t5aFotR2RrNk5RXzJ2eUppVDh4S29WQ0xLVlVNUmxYdnMzMVBCOHQ5WktZb2p0alVSU0NB?oc=5",
-   "published": "2026-12-22T16:35:00+00:00",
-   "title": "Police reveal shocking new details after cruise passenger vanishes with only empty suitcase left behind"
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOOURxSkNzZVhncVNfYWRvelpzcWp3UDlEUXNQd0Fxd3hzOUFjME1UaDRuSHQxZEF0SE1kWDlmcGtrQno0Y3FKTDFreE5JeC1QMFVZcWdaN1JLTklrVVNnb2JNVjVTZzlqSm9hdW9kb3R6YWRkYTJsZ0cydThCTnB1endMelFtd2JUY1o5RFJpMEc0UWRxdHNrUWd2UlNVMGVOVnhKNFpjZC02QmlGLThBZmpuanpUM3h3TWRSSUxn?oc=5",
+   "published": "2026-12-22T22:13:15+00:00",
+   "title": "Passport Linked to Missing Cruise Passenger Was Reported Lost Over a Year Ago Police Say"
   },
   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNOGVmSEtHOFYxTXowUVVMNHI0MXdFQzVWRVhBTmx6MWJoTGxJWFhNZDQ2ZUk5bExzZ3NuY3JYSThaYlptcTNJSjItOHM3SktQVzBmNXVUMUtDMXZTemhEQlhBbUE4ZU5qOU9Td1I4bnEySUgxM1hibk5sUm1FbGhEME1aUHN4NnNMNmU4QVYwV08xMjZEZDZabkExeGHSAaIBQVVfeXFMT21yelFLLXhQVE9LRTg5a3pyZUktT2pwbTQtZm8tUDRqaWpndHFiQnRvRk9Mc01HYmdqSlprYVFoaEsxR3Z3LW5MZUFsVGU1LTJVQUxwdF83STJkSmxFXzZOV1B4ZmMxeG01cjJIN1paSWhuZUdSaldrTHQ0V1U0NW9ZLXhVcjFkTXlrN1pSMV9qLWVUOXVNMndhREg2dHM1bjh3?oc=5",
   "names": [],
   "one_line": "A man has been charged with murder and sexual abuse following the death of a teenage girl on a cruise ship.",
   "recent": [
    {
-    "published": "2026-12-22T07:52:54+00:00",
-    "source": "Daily Echo",
+    "published": "2026-12-22T16:35:00+00:00",
+    "source": "TAG24 NEWS USA INC",
     "trade": false
    },
    {
-    "published": "2026-12-22T16:35:00+00:00",
-    "source": "TAG24 NEWS USA INC",
+    "published": "2026-12-22T22:13:15+00:00",
+    "source": "Wide Open Country",
     "trade": false
    }
   ],
@@ -9897,7 +9862,8 @@
   "sources": [
    "Daily Echo",
    "ABC News - Breaking News, Latest News and Videos",
-   "TAG24 NEWS USA INC"
+   "TAG24 NEWS USA INC",
+   "Wide Open Country"
   ],
   "title": "Stepbrother charged with murder, sex abuse in teen girl's cruise ship death: DOJ",
   "topic": "Cruise passenger death",
@@ -16747,40 +16713,6 @@
   "topic": "Hokkaido magnitude 7.2 earthquake",
   "us": false
  },
- "hokkaido-tour-boat-video": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": 6,
-  "first_seen": "2026-12-15T22:09:15+00:00",
-  "headlines": [
-   "Recovered video shows Hokkaido tour boat battling rough seas before fatal sinking"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-15T22:09:15+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB6MFg5MmIzeDJwckExS1ZXWTN5OE83RmMzOEJjYU5wd2o0UU93MHVHUTVRSnFUZ2ZWdERQN1B3VzhJMjBQQUNZYzRjdHVEMDNoVDZrUEQxdWp1UWxTMEZldk5wbi1adVBjc2wtMnMyeXJxdFE?oc=5",
-   "published": "2026-12-15T22:01:35+00:00",
-   "title": "Recovered video shows Hokkaido tour boat battling rough seas before fatal sinking"
-  },
-  "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB6MFg5MmIzeDJwckExS1ZXWTN5OE83RmMzOEJjYU5wd2o0UU93MHVHUTVRSnFUZ2ZWdERQN1B3VzhJMjBQQUNZYzRjdHVEMDNoVDZrUEQxdWp1UWxTMEZldk5wbi1adVBjc2wtMnMyeXJxdFE?oc=5",
-  "names": [],
-  "one_line": "Recovered video shows a Hokkaido tour boat battling rough seas before a fatal sinking.",
-  "recent": [
-   {
-    "published": "2026-12-15T22:01:35+00:00",
-    "source": "毎日新聞",
-    "trade": false
-   }
-  ],
-  "score": 65,
-  "sources": [
-   "毎日新聞"
-  ],
-  "title": "Recovered video shows Hokkaido tour boat battling rough seas before fatal sinking",
-  "topic": "Hokkaido tour boat recovered video",
-  "us": true
- },
  "holiday-flotilla-boat-sinks": {
   "alerted": null,
   "big_sent": false,
@@ -23045,30 +22977,37 @@
   "breaking": false,
   "first_seen": "2026-12-22T10:52:18+00:00",
   "headlines": [
-   "Lessons learned: Proper crew familiarization is essential for safe mooring operations"
+   "Lessons learned: Proper crew familiarization is essential for safe mooring operations",
+   "FastCat operator probed amid violations"
   ],
   "hot": null,
-  "last_seen": "2026-12-22T10:52:18+00:00",
+  "last_seen": "2026-12-22T22:16:47+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObE5DcG9yVDlXN1VGcFpjUnVUbVpFeUpSbU1IbWJKck90OEhodHJCcGZtNkZrV1I4aTBpdDNuUl9DVzVoTWd5VE8yZkdyNHRHcHdtLTUxMWdXN24wNE1xTXYySHI5YTl0eU9EVEJjUHd4NTNrcWFib2pvaXdjdng0Zllpc0t6ZHdZNHdhSm5KbnI4Qzl4Q0FxMEZyQjQwQ0lEMDN6emtkTFpldk9F?oc=5",
-   "published": "2026-12-22T10:47:44+00:00",
-   "title": "Lessons learned: Proper crew familiarization is essential for safe mooring operations"
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBNQks4NlRWdVpUTmZKWmdlaVlXaV9HU3UyX25reU1keFRVMzhVOU9XblhOcDFLM3RJMDhEMmV6aWYtdjFnNG1CbXBkS0tsa09EWjhLWWRUbFp1eTliOHNPTGItY0lXTDlmVlpfVVUxM1g3ZWotSVgyVWtrR0pZdw?oc=5",
+   "published": "2026-12-22T21:59:38+00:00",
+   "title": "FastCat operator probed amid violations"
   },
-  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObE5DcG9yVDlXN1VGcFpjUnVUbVpFeUpSbU1IbWJKck90OEhodHJCcGZtNkZrV1I4aTBpdDNuUl9DVzVoTWd5VE8yZkdyNHRHcHdtLTUxMWdXN24wNE1xTXYySHI5YTl0eU9EVEJjUHd4NTNrcWFib2pvaXdjdng0Zllpc0t6ZHdZNHdhSm5KbnI4Qzl4Q0FxMEZyQjQwQ0lEMDN6emtkTFpldk9F?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBNQks4NlRWdVpUTmZKWmdlaVlXaV9HU3UyX25reU1keFRVMzhVOU9XblhOcDFLM3RJMDhEMmV6aWYtdjFnNG1CbXBkS0tsa09EWjhLWWRUbFp1eTliOHNPTGItY0lXTDlmVlpfVVUxM1g3ZWotSVgyVWtrR0pZdw?oc=5",
   "names": [],
-  "one_line": "A report highlights the importance of crew familiarization for safe mooring operations.",
+  "one_line": "The operator of the FastCat ferry service is under investigation for safety violations.",
   "recent": [
    {
     "published": "2026-12-22T10:47:44+00:00",
     "source": "safety4sea",
     "trade": false
+   },
+   {
+    "published": "2026-12-22T21:59:38+00:00",
+    "source": "Daily Tribune",
+    "trade": false
    }
   ],
-  "score": 20,
+  "score": 30,
   "sources": [
-   "safety4sea"
+   "safety4sea",
+   "Daily Tribune"
   ],
-  "title": "Lessons learned: Proper crew familiarization is essential for safe mooring operations",
+  "title": "FastCat operator probed amid violations",
   "topic": "Mooring safety lessons",
   "us": false
  },
@@ -24442,44 +24381,6 @@
   ],
   "title": "Driver Airlifted After Collision With Pickup On Montauk Highway, Cops Say",
   "topic": "Montauk Highway vehicle collision",
-  "us": true
- },
- "monterey-boat-capsizes-missing": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-09T11:17:42+00:00",
-  "brk_score": 82,
-  "eff": 23,
-  "first_seen": "2026-12-09T11:17:42+00:00",
-  "headlines": [
-   "3 missing after boat reportedly capsizes off Monterey Co. coast; 1 rescued near San Francisco, Coast Guard says",
-   "'Big Hearts': Brothers In Deadly Bay Area Boat Capsizing Remembered As Heroes"
-  ],
-  "hot": "monterey-boat-capsizes-missing",
-  "last_seen": "2026-12-15T22:09:15+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPR1N1WVJsckw1OEltV2RRRTY0ekZWbzBwamhwU05PcGI1S2xyR1ZLVTJDQ2g2UGs5aFFuV0hUNmRfbFlMV2ZSbVdNMW4wbjFqdkVlY3ZlUWhFQVdTa0tKU3Z5Sy1abHNXdjBONkNzS284dUJweHk2Z1h3YnY3RXNYak1Gc2QwejhWYnBwaTF0MTlaR1FFbFc5S0lzUnI5R1VvbEtTM1N1WdIBygFBVV95cUxNWGRkM1pIc1NQRzh6Zlp2eDdrUllMc2Y2RUVvX3J6UmZRVEw2bHV3Q0J0bUxVS0ZqUS10a3o5TkpBenZ1b0ViTHpXcW9XejMtYVNFbnNQZ2p3dkRDSl9xajFwMG9YcThxUmhhc19wWU5QZ3RnWEZ1d2JQb2VxVnl3WE9sbHRTWHJjb2l1YWhFUmc0Q0dsV1hhVV9aUTJMLV9OTXNaQk9Oc0YzQ0d4Vk1ydWdmeFFIT1h1bXN4ckFqQVFxSXhBTnJJaER3?oc=5",
-   "published": "2026-12-15T15:53:44+00:00",
-   "title": "'Big Hearts': Brothers In Deadly Bay Area Boat Capsizing Remembered As Heroes"
-  },
-  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOM0lRYnNRM3lrU2dJeVo0cGJTS2U1aUtYV0p3WDBMNTJXcllURzNWNWRWcktTV3dtazFwVzE3dU5yeHhrUkJyWDZNR2gtR1FZMS1rMWJ1TjgtWGZOR3FBS3pOTkFURkZuX0RtbFE0d0VNY29oZllWUnhZN1lDSHliWHdKSHRBMVFESFlPdDJCajJVdVA1VFdnc3VVUTNkVzFBNW1kMTd0RmF4aEdTTmJHS1F2dWZfbW9feFpfctIBwgFBVV95cUxPYTR5Z3pTUF9fRERieWZrZEtYU0YzT0IwUDZJMUZsYlpWRUZ5ZW1aMXFONlVnRGJLS3NRcUhNN0tzRTRxd2F3bnhieEhNRjcwaXZPLW9LeGZwdGJtRUpHVHlENzA4aFYta0Z3aWZST1Bpak52TGlCUFZETkpMRm52OTJSQ1V3ZGw3VV9KeFppMGM4X1dLS2owVDh1bk5XV2RpbjEyT2VKVjVpNV9hQTMwb281WjlVRVFiaEdnWXVxQmRkZw?oc=5",
-  "names": [],
-  "one_line": "Three people are missing after a boat capsized off the Monterey County coast, with one person rescued near San Francisco.",
-  "recent": [
-   {
-    "published": "2026-12-15T15:53:44+00:00",
-    "source": "Patch",
-    "trade": false
-   }
-  ],
-  "score": 82,
-  "sources": [
-   "ABC7 Bay Area",
-   "Patch"
-  ],
-  "title": "3 missing after boat reportedly capsizes off Monterey Co. coast; 1 rescued near San Francisco, Coast Guard says",
-  "topic": "Boat capsizes off Monterey coast",
   "us": true
  },
  "monterey-bodega-bay-oil-spill": {
@@ -26319,28 +26220,24 @@
   "brk_score": 20,
   "first_seen": "2026-12-22T07:46:35+00:00",
   "headlines": [
-   "Newfoundland winter storm road closures: where travel is halted and when snow eases"
+   "Newfoundland winter storm road closures: where travel is halted and when snow eases",
+   "Special weather statement is in effect for Christmas Day"
   ],
   "hot": null,
-  "last_seen": "2026-12-22T07:46:35+00:00",
+  "last_seen": "2026-12-22T22:16:47+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE90SkRTN1dUaDZudzlORU00M2lZSTZoXzQtV2FUNzVwVlZaMndXUUNucVhmd21qXy1KN1dLTFlVVHQtVkZF?oc=5",
-   "published": "2026-12-22T06:32:44+00:00",
-   "title": "Newfoundland winter storm road closures: where travel is halted and when snow eases"
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdDlVWjV2ajh6SktpX202aE4zZDdrS01IRUt0blYxMG1FT29hamhBNncta3JHeDZlN0Y4Zmx0ZXZFWU4tOHh3R0RIX2d6OWJyamppS1drTV9VRWtSbHZGcmdtS05QbmpXTWFfSXpOMTlCZlM3Rl9qb1A4Y3ZwbnJPOFpmQk1GTTV6S1lWbENxZE1CM1ByUXc?oc=5",
+   "published": "2026-12-22T10:00:00+00:00",
+   "title": "Special weather statement is in effect for Christmas Day"
   },
   "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE90SkRTN1dUaDZudzlORU00M2lZSTZoXzQtV2FUNzVwVlZaMndXUUNucVhmd21qXy1KN1dLTFlVVHQtVkZF?oc=5",
   "names": [],
   "one_line": "A winter storm in Newfoundland has caused significant travel disruptions and road closures.",
-  "recent": [
-   {
-    "published": "2026-12-22T06:32:44+00:00",
-    "source": "www.mltzm.com",
-    "trade": false
-   }
-  ],
+  "recent": [],
   "score": 20,
   "sources": [
-   "www.mltzm.com"
+   "www.mltzm.com",
+   "Waterfront Media HFX"
   ],
   "title": "Newfoundland winter storm road closures: where travel is halted and when snow eases",
   "topic": "Winter storm travel",
@@ -27103,42 +27000,6 @@
   "title": "Titanic as Rivers host Enyimba, Rangers face Pillars in NPFL",
   "topic": "NPFL football match preview",
   "us": false
- },
- "nsib-accident-reports-tanker-explosion": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -24,
-  "first_seen": "2026-12-15T16:51:29+00:00",
-  "headlines": [
-   "Dikko Tanker Explosion, Boat Mishaps Top NSIB 14 Accident Reports",
-   "M/V Mariana owners shift blame to vessel manager as families seek millions in wrongful-death claims"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-15T22:09:15+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVXduQkpQVi1oMWFvSHgxYzM0aThPeDNMRnB0LU9BQTJfbDMtMlJGaHJOY2pQdVZScVJLMGdmaE01T29heEc0amdSMjFwUDFUTl9Oa3VYVG5yWG10V2FpeU45dFpEQUFrdWJ1V0c1MDY4cVpJaEV1TTRGUTlrWjdTN2twRHl6RTFoaGxzclk5Q1E?oc=5",
-   "published": "2026-12-15T15:53:11+00:00",
-   "title": "Dikko Tanker Explosion, Boat Mishaps Top NSIB 14 Accident Reports"
-  },
-  "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxONUVBX3N2eHRUZW9HVWI0RnNTSmZwelkxWld3UmtNR21qVkp0aDk1WEpBNVZ6enlLSEwtLTh1MDVNSmdSb0RjcFRwMG5VZkFRa2phOE9OcVRkY2N6cVFyMjN1VXZFQW83czZ2ZklNdEJZU2xLNWcwQk5Dc3RSSUs4UExSYkJKZ0Z1SUtoemZMd2hTUXcwemllUG1fWWllQjlUWDlBMHc0Zl9pUml3bnRfdDNtSldZZ1NpaHpuZ1cycGhYYks3WWZxeDRQVklvLWs1ZmhQS0drQWJkUHhFNWJQOENGUWRpZE1INUhzV3lNM1RyMTdyU2V6RQ?oc=5",
-  "names": [],
-  "one_line": "Owners of the vessel M/V Mariana shifted blame to the vessel manager as families pursue millions in wrongful-death claims.",
-  "recent": [
-   {
-    "published": "2026-12-15T15:53:11+00:00",
-    "source": "LEADERSHIP Newspapers",
-    "trade": false
-   }
-  ],
-  "score": 35,
-  "sources": [
-   "LEADERSHIP Newspapers",
-   "guampdn.com"
-  ],
-  "title": "M/V Mariana owners shift blame to vessel manager as families seek millions in wrongful-death claims",
-  "topic": "NSIB accident reports review",
-  "us": true
  },
  "ntsb-accident-data-release": {
   "alerted": null,
@@ -32281,58 +32142,6 @@
   "topic": "Saltchuk mariners labor dispute",
   "us": true
  },
- "samudrayaan-first-crewed-dive": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "eff": -14,
-  "first_seen": "2026-12-15T13:55:08+00:00",
-  "headlines": [
-   "Samudrayaan's first crewed dive likely in April 2027, Sagar Nidhi to get new crane",
-   "Samudrayaan's Crewed Dive Set for April 2027",
-   "Exclusive | First video of India's Samudrayaan during Bay of Bengal ocean trial",
-   "Samudrayaan’s First Crewed Dive Into The Ocean Likely By April 2027",
-   "First Images of India's Samudrayaan Entering Into Ocean Are Here"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-15T22:09:15+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbjJ1ekhESUhrcHhXVDVDWldJd2JubWllckZ1RVduVC1OeDZGTFFDX1FQX2RvbU5wZFZwY0FYdjAtXzRxMzljdWJRVG1ienNXbEFjWU1aUElCeDFMNXVtWmw0TS1aX29ENmxRZmZhRWpuemZvd25TV3V1ZW5xNG5BS1NMOTBJRTU1T2pn?oc=5",
-   "published": "2026-12-15T13:24:09+00:00",
-   "title": "Samudrayaan’s First Crewed Dive Into The Ocean Likely By April 2027"
-  },
-  "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQakVmb011ZGZ1TW9BMjhuNXE5Zjg2TFNCMGFuQnV2dUZVbWhzSWpZRzlROGJ5TngzcVZBZkEtVmt4NF9vVWp4enBoZGFpS2RhOTFoLVh2Z1VGVHpodUdPMGQxOWRabkgtOWxFeXdDMkJvRS13Q09hLUt2VFZnejFtdmNwdUFCWVBubnV3dkFBWU0xSFNKSGJtamFScWFaTjVmTWtoSHgwa2FIdlZUN1J2QlVTMDV3ZTNBLVRsMmd6SUJCUEtKdDA3TFJHNW16cnZnQ0JnWWN2WC15Z21lelg0UtIB4AFBVV95cUxQakVmb011ZGZ1TW9BMjhuNXE5Zjg2TFNCMGFuQnV2dUZVbWhzSWpZRzlROGJ5TngzcVZBZkEtVmt4NF9vVWp4enBoZGFpS2RhOTFoLVh2Z1VGVHpodUdPMGQxOWRabkgtOWxFeXdDMkJvRS13Q09hLUt2VFZnejFtdmNwdUFCWVBubnV3dkFBWU0xSFNKSGJtamFScWFaTjVmTWtoSHgwa2FIdlZUN1J2QlVTMDV3ZTNBLVRsMmd6SUJCUEtKdDA3TFJHNW16cnZnQ0JnWWN2WC15Z21lelg0Ug?oc=5",
-  "names": [
-   "Sagar Nidhi"
-  ],
-  "one_line": "Exclusive footage emerges of India's Samudrayaan submersible during Bay of Bengal ocean trials.",
-  "recent": [
-   {
-    "published": "2026-12-15T10:56:43+00:00",
-    "source": "India Today",
-    "trade": false
-   },
-   {
-    "published": "2026-12-15T13:24:09+00:00",
-    "source": "The CSR Journal",
-    "trade": false
-   },
-   {
-    "published": "2026-12-15T13:24:09+00:00",
-    "source": "The CSR Journal",
-    "trade": false
-   }
-  ],
-  "score": 45,
-  "sources": [
-   "India Today",
-   "The CSR Journal",
-   "Indian Defence News"
-  ],
-  "title": "Exclusive | First video of India's Samudrayaan during Bay of Bengal ocean trial",
-  "topic": "Samudrayaan crewed dive",
-  "us": false
- },
  "san-diego-gang-shooting": {
   "alerted": null,
   "big_sent": false,
@@ -33740,44 +33549,6 @@
   ],
   "title": "Semi-Truck Plunged Off Southbound 605 Freeway Onto Baldwin Park Street After Pickup Truck Collision Trapped Two People Monday",
   "topic": "Semi-truck plunges off 605 freeway",
-  "us": true
- },
- "senegal-migrant-boat-rescue": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-15T12:18:22+00:00",
-  "brk_score": 35,
-  "eff": -24,
-  "first_seen": "2026-12-15T12:18:22+00:00",
-  "headlines": [
-   "Senegal rescues 510 migrants from three boats intercepted off its coast",
-   "CBP Rescues Injured Migrant Abandoned by Smuggler for 2 Days in Arizona Mountains"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-15T22:09:15+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdFEwQmJ4SEE3ZWc4MVRYcGJLb1FBVkdmcFpmRXJDUFZrVWpYa3lyNjJKOUtFOFE4Ry1KbmMzaXRMMG5TY3dtNmxkWjRXX2JTMDNmNGJya1dVdl8xMGJEdkIyeUNIek5feHdOWXVZbWRHRzUtRk4tYjNNdEhLWkIzMkZBN1NpTW04YnFMTGh1eWZrbUZHdlAtRWRNT3dwMzEyUDNvUnhtVFZUanZ1MFBzTlFXVkbSAboBQVVfeXFMT2dROTVOT1FCZkV2SVVEV2ROY0xuNG55dVJINTl1YjcyZEZpeHVYTjUtNVhMSzZDMXZtSERmSklPRm81SF9mc0ExRzM1N280bF9ZeEY3ZWFkcU9LUGlacW5XUC0xUURFNFJub3pVcVc3U215a0NuLWl3aHl6dnZTN0k1OE9qM2prY05td3JpTUVsTTRiMTRDcHZLZFU4b1FVTEVfS2RqdGVRRTdyS3I5NXBiQVg2YU5kS3Rn?oc=5",
-   "published": "2026-12-15T11:54:30+00:00",
-   "title": "Senegal rescues 510 migrants from three boats intercepted off its coast"
-  },
-  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdFEwQmJ4SEE3ZWc4MVRYcGJLb1FBVkdmcFpmRXJDUFZrVWpYa3lyNjJKOUtFOFE4Ry1KbmMzaXRMMG5TY3dtNmxkWjRXX2JTMDNmNGJya1dVdl8xMGJEdkIyeUNIek5feHdOWXVZbWRHRzUtRk4tYjNNdEhLWkIzMkZBN1NpTW04YnFMTGh1eWZrbUZHdlAtRWRNT3dwMzEyUDNvUnhtVFZUanZ1MFBzTlFXVkbSAboBQVVfeXFMT2dROTVOT1FCZkV2SVVEV2ROY0xuNG55dVJINTl1YjcyZEZpeHVYTjUtNVhMSzZDMXZtSERmSklPRm81SF9mc0ExRzM1N280bF9ZeEY3ZWFkcU9LUGlacW5XUC0xUURFNFJub3pVcVc3U215a0NuLWl3aHl6dnZTN0k1OE9qM2prY05td3JpTUVsTTRiMTRDcHZLZFU4b1FVTEVfS2RqdGVRRTdyS3I5NXBiQVg2YU5kS3Rn?oc=5",
-  "names": [],
-  "one_line": "Senegalese authorities rescued 510 migrants from three boats intercepted off the coast.",
-  "recent": [
-   {
-    "published": "2026-12-15T11:54:30+00:00",
-    "source": "Demócrata",
-    "trade": false
-   }
-  ],
-  "score": 35,
-  "sources": [
-   "Demócrata",
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Senegal rescues 510 migrants from three boats intercepted off its coast",
-  "topic": "Senegal migrant boat rescue",
   "us": true
  },
  "senegalese-survivor-migrant-crossing": {
@@ -37528,10 +37299,11 @@
   "breaking": false,
   "first_seen": "2026-12-22T21:28:04+00:00",
   "headlines": [
+   "Titanic will still hit the iceberg",
    "Titanic will still hit the iceberg"
   ],
   "hot": null,
-  "last_seen": "2026-12-22T21:28:04+00:00",
+  "last_seen": "2026-12-22T22:16:47+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5MQ05HVGF5R3ZQMHBGTUlwREZkd3BsaEdSMWtxWUVoZEJ6NENQVDhYazFMUDRZT3NFX3VBU1BwSkkwNjdMT1NIdG5SYTF3MmtCZmtPOU9ySnBEZHB1S1ZVdm41Z0p0N0NTcjI3WEJOYnVVMFlBczk0?oc=5",
    "published": "2026-12-22T20:26:22+00:00",
@@ -37543,6 +37315,11 @@
   ],
   "one_line": "A metaphorical reference to the Titanic disaster.",
   "recent": [
+   {
+    "published": "2026-12-22T20:26:22+00:00",
+    "source": "Murray Pioneer",
+    "trade": false
+   },
    {
     "published": "2026-12-22T20:26:22+00:00",
     "source": "Murray Pioneer",
@@ -39089,34 +38866,6 @@
   "title": "3 killed as car rams into stationary tanker, hit by bus on UP expressway amid fog",
   "topic": "UP expressway collision",
   "us": false
- },
- "upper-providence-first-responders": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -49,
-  "first_seen": "2026-12-15T22:09:15+00:00",
-  "headlines": [
-   "First responders recognized by Upper Providence"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-15T22:09:15+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNam5tbjRKWVo4MWRkNkdXak9ROEZkSlgyN1FFUjRTbWFNNHFZeVlIbGlzYml2aFB6WE5hc0lIbXJsMUtNcF9aamFKVmh2ZERVWHYzejBsem42X1hZVWE4QUNDcGpfVTJOTnNUVko0eEU2TVVJVzZMU2hQbDFpaVYxakcyVGthdHBmUUpXU2dB?oc=5",
-   "published": "2026-12-15T06:27:35+00:00",
-   "title": "First responders recognized by Upper Providence"
-  },
-  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNam5tbjRKWVo4MWRkNkdXak9ROEZkSlgyN1FFUjRTbWFNNHFZeVlIbGlzYml2aFB6WE5hc0lIbXJsMUtNcF9aamFKVmh2ZERVWHYzejBsem42X1hZVWE4QUNDcGpfVTJOTnNUVko0eEU2TVVJVzZMU2hQbDFpaVYxakcyVGthdHBmUUpXU2dB?oc=5",
-  "names": [],
-  "one_line": "First responders were recognized by Upper Providence for their service.",
-  "recent": [],
-  "score": 10,
-  "sources": [
-   "The Mercury"
-  ],
-  "title": "First responders recognized by Upper Providence",
-  "topic": "First responders recognized",
-  "us": true
  },
  "uruguayan-drug-smuggling-explosion-sentencing": {
   "alerted": null,
