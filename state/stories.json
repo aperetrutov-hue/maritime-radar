@@ -4707,6 +4707,41 @@
   "topic": "Burela hang glider accident",
   "us": false
  },
+ "burela-speedboat-capsizing": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-22T18:22:22+00:00",
+  "brk_score": 65,
+  "first_seen": "2026-12-22T18:22:22+00:00",
+  "headlines": [
+   "One dead and one missing after Burela speedboat capsizes"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-22T18:22:22+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUDdyUVRQNVkyaTRNT3BCT25fclU3RTQtQ3JnRE0tR0w4TWR5eVBmdTg4OHpJU0tub0VhQ2U1Z3V6VjVtcWlHVnlFbzFnUjltb3o3Z0JQMnE4ME0xaERJWWdyWk03OTVSUXMwUzh3ZFFzc244SmNhU0EzSDBDNURTcTlCWHJ4bHdFeUh3akRBT1BiQndx?oc=5",
+   "published": "2026-12-22T18:02:01+00:00",
+   "title": "One dead and one missing after Burela speedboat capsizes"
+  },
+  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUDdyUVRQNVkyaTRNT3BCT25fclU3RTQtQ3JnRE0tR0w4TWR5eVBmdTg4OHpJU0tub0VhQ2U1Z3V6VjVtcWlHVnlFbzFnUjltb3o3Z0JQMnE4ME0xaERJWWdyWk03OTVSUXMwUzh3ZFFzc244SmNhU0EzSDBDNURTcTlCWHJ4bHdFeUh3akRBT1BiQndx?oc=5",
+  "names": [],
+  "one_line": "A speedboat capsized off Burela, Spain, resulting in one death and one person missing.",
+  "recent": [
+   {
+    "published": "2026-12-22T18:02:01+00:00",
+    "source": "RUSSPAIN.com",
+    "trade": false
+   }
+  ],
+  "score": 65,
+  "sources": [
+   "RUSSPAIN.com"
+  ],
+  "title": "One dead and one missing after Burela speedboat capsizes",
+  "topic": "Burela speedboat capsizing",
+  "us": false
+ },
  "burnett-ferry-road-medical-incident": {
   "alerted": null,
   "big_sent": false,
@@ -19030,6 +19065,39 @@
   ],
   "title": "Female Tourist Dies After Speedboat Crashes Into Banana Boat Carrying Her Family at Indonesian Beach",
   "topic": "Indonesia speedboat crash",
+  "us": false
+ },
+ "indonesian-seafarer-archaeology": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-22T18:22:22+00:00",
+  "headlines": [
+   "Gulf of Carpentaria Dig Finds Traces of Indonesian Seafarers From 1750s"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-22T18:22:22+00:00",
+  "latest": {
+   "link": "https://maritime-executive.com/article/gulf-of-carpentaria-dig-finds-traces-of-indonesian-seafarers-from-1750s",
+   "published": "2026-12-22T18:12:00+00:00",
+   "title": "Gulf of Carpentaria Dig Finds Traces of Indonesian Seafarers From 1750s"
+  },
+  "link": "https://maritime-executive.com/article/gulf-of-carpentaria-dig-finds-traces-of-indonesian-seafarers-from-1750s",
+  "names": [],
+  "one_line": "Archaeologists have discovered traces of 18th-century Indonesian seafarers in Australia's Gulf of Carpentaria.",
+  "recent": [
+   {
+    "published": "2026-12-22T18:12:00+00:00",
+    "source": "The Maritime Executive",
+    "trade": true
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "The Maritime Executive"
+  ],
+  "title": "Gulf of Carpentaria Dig Finds Traces of Indonesian Seafarers From 1750s",
+  "topic": "Indonesian seafarer archaeology",
   "us": false
  },
  "industrial-scale-ais-fraud": {
@@ -36016,25 +36084,25 @@
   "checked_old": null,
   "first_seen": "2026-12-22T13:09:34+00:00",
   "headlines": [
-   "Boat operator expected to plead guilty in deadly New York Harbor capsizing that killed mother, baby",
-   "Boat operator pleads guilty in deadly New York Harbor capsizing",
-   "Boat Captain Pleads Guilty to Misconduct ADeadly Capsizing",
-   "Operator of boat that capsized near Statue of Liberty, killing mother and infant, pleads guilty",
-   "Speedboat pilot pleads guilty after capsizing killed mother, infant near Statue of Liberty",
-   "Boat Captain Pleads Guilty In Fatal Boat Capsizing Near Statue Of Liberty"
+   "Boat Captain Pleads Guilty In Fatal Boat Capsizing Near Statue Of Liberty",
+   "Manuel Hernandez pleads guilty in boat capsizing that killed woman, baby",
+   "New York boat captain pleads guilty in capsizing near Liberty Island that killed mom, baby",
+   "N.Y. boat captain pleads guilty in capsize that killed woman, baby",
+   "Manuel Hernandez, captain of overloaded boat that capsized in New York Harbor, pleads guilty to causing 2 deaths",
+   "Unlicensed captain pleads guilty after mother and infant died on NYC speedboat trip"
   ],
-  "hot": null,
-  "last_seen": "2026-12-22T17:43:26+00:00",
+  "hot": "statue-of-liberty-boat-capsizing",
+  "last_seen": "2026-12-22T18:22:22+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxNOEhBZzBRN1c3Uk9hM3dLM1RPVTFNVzJ4aVl4aUFxaWNyWjFSX0hudkk5MDA5dmpBNnpzWVc3VmdteWFFUllEYi1Zd2MwU2poM2IwdmExcmlTTlkwZldjNkdBdXpudGZvb3gtNkVyd2pLVTFPdFVfLWdWX1R2SmgzOWhrTXcwcFY1RGY4RzAyOTZybnA1bHoybjNtZGswWjN4eERLdlRQRHNKd01POHR2X3JRVTRkWm9HYU9wbVhVWHVBaXdrZkRlUzg1MEJfbUUyNjhzOFpVTDVfdDN6MkV6M0VNRl9pRnRTcHl2OFhlY0FSbDRERXJYY3dpMGF4WURvclUzWnNPNnhYSWhwaXc3SXotSlJWRi1SdHdkSlp5WG9HX1B2R0xYT2lEZzJ0OWdWRV92bVktMllUSGtCMTBzcWhNbDF0VkdFcFFGcTlwbG9pdXlTVTJSSEVCY1g?oc=5",
-   "published": "2026-12-22T17:42:24+00:00",
-   "title": "Speedboat pilot pleads guilty after capsizing killed mother, infant near Statue of Liberty"
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONG5jU3F0elpNNmZNZENRd0RtUDJQZFEzTWtvQTZGa01TcFphRlJvVDFrYnVLWVNpY0NDLTZWOVpnODFBR05PUnBSamw5T0FMOElSVmcxZ3BILXFISXpEemJHbDE3eFh5ZTQtVERwZ1oyQkhVVENBYXZ0T0hkRlNWMnFZMlFWOHFMMGdRVXVxMTN4TlVlQV84VdIBngFBVV95cUxNaEtMZGUxZFlKRVhxRldUbW9MSU5qM1VKWlZRLU53MHczSy1DVzh2T0k0eVRJVWJ5WHVQWjFoX3AzSUNMWFYySmpzZnZUQ1VZdE9td0F4U29DOUptamdiOXJaemNXcktRNEFYT3hrVW4xcFlHRjRZc0VqbUJySkNHVFNYT19GU2c0cmZIMWNJWkV1ME1lTjJycmplaV9Udw?oc=5",
+   "published": "2026-12-22T18:11:14+00:00",
+   "title": "N.Y. boat captain pleads guilty in capsize that killed woman, baby"
   },
-  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOb29nSm5hU1U2cE10SW5kTXpNUlJkUlRLaVByRGItUHF2NGFPemJiWXZFQldfMXJTdU83OUhoLXBTaDhKakl6LURtYVZSZlFPdXkzNW8xLTNUWnBNVWVMX3BxSTB6WTRyNGdkN2dXQ1hmMkV3Zk1McXc0Z19WYl9GRGJIZ1RlS2dGUFBPVWwyaFdXbWVaQ3NfdtIBngFBVV95cUxPTk9YWElsaDNiMExET2RCYVhWSnJRb2RoZ2h6TmZYR2NDbWlXc1JjOGVxT3lrV1l6R09uQVFzdDNVRExxMzFTRGFKaTZMVG5IV2NCcHcxRDRVQ2g0ei1GVk9MRHZpQkU4UzJSZkk2SExsdEk5SWNoUUhvUGZvNzRub052TkVMeHpUNTdFWUpYcGRiLUlLUlM0c1Z0Tkdydw?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNkM5bS1mb3drbzJoUDFucTR6aDV5bzVRdjZWVnpSWlYxOXpKMTU0WkI1RGxjNFZsSlRxMlRxdG1jazdXNVZQX1lGYnVTMDVGSENFb0ZIc1hNb1JOcDg4Z05tdmZaRGVJUEhaLXhBY1cyajJacDBsOF8xTnBtcVZFRE13TldQOUN5eUY3ejdYeVdoZ1RtdnFock9nY0xlLXJFNmlzYkdWdlZCRUo5bUHSAbMBQVVfeXFMTll2YXhnM1Y1Zkc4dnAzdWJ4Qk1aNXloZlRjenFZcWcyRm5yQnRVVjZSMldYQlVldFJfMzlvb2wwZTFYMzZ5RUEwWlEzdGQtNkwzdzVmeVZZZUgyNmNCTDFIRGEtWlVBTnJrU29XaWtYNXZNT3FxdDRLbUlUSHh6Smc1Yk5JSFhfWFdCcW9pdjc4MTgwUXdFajZkNWNNejBaUGdLRVVlSkkwVDdQU1ZVOWNFT0E?oc=5",
   "names": [
    "Manuel Hernandez"
   ],
-  "one_line": "The boat operator has officially pleaded guilty in the New York Harbor capsizing that resulted in two deaths.",
+  "one_line": "Captain Manuel Hernandez pleaded guilty to charges related to the 2026 New York Harbor boat capsizing that killed a woman and an infant.",
   "recent": [
    {
     "published": "2026-12-22T10:00:35+00:00",
@@ -36075,9 +36143,34 @@
     "published": "2026-12-22T17:34:34+00:00",
     "source": "News12 | New Jersey",
     "trade": false
+   },
+   {
+    "published": "2026-12-22T11:49:01+00:00",
+    "source": "ABC7 New York",
+    "trade": false
+   },
+   {
+    "published": "2026-12-22T17:45:03+00:00",
+    "source": "FOX 5 New York",
+    "trade": false
+   },
+   {
+    "published": "2026-12-22T18:11:14+00:00",
+    "source": "upi",
+    "trade": false
+   },
+   {
+    "published": "2026-12-22T12:23:58+00:00",
+    "source": "Newsday",
+    "trade": false
+   },
+   {
+    "published": "2026-12-22T17:16:00+00:00",
+    "source": "The Independent",
+    "trade": false
    }
   ],
-  "score": 70,
+  "score": 85,
   "sources": [
    "ABC7 New York",
    "CBS News",
@@ -36086,9 +36179,12 @@
    "The New York Times",
    "Newsday",
    "KEYE",
-   "News12 | New Jersey"
+   "News12 | New Jersey",
+   "FOX 5 New York",
+   "upi",
+   "The Independent"
   ],
-  "title": "Boat operator pleads guilty in deadly New York Harbor capsizing",
+  "title": "Manuel Hernandez pleads guilty in boat capsizing that killed woman, baby",
   "topic": "Statue of Liberty capsizing",
   "us": true
  },
@@ -42325,6 +42421,39 @@
   ],
   "title": "Yacht Fire off Alassio: 20-Metre Vessel Sinks",
   "topic": "Yacht fire and sinking off Alassio",
+  "us": false
+ },
+ "yacht-fires-2026-review": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-22T18:22:22+00:00",
+  "headlines": [
+   "The worst yacht fires and incidents of 2026"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-22T18:22:22+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQamp3UTEzVXNWYjBiQllvYjVIeDZLSE1aTWZsT0U4R0I3UVhMY1ZhZHZSS0dNeEJOZ240T2NfOTNGVWlxOUpZZzQ1ckZNNTZWOU9oSUdaWUYtQWN2a1pUVDZjN3ZiZGFxZGU4VXBiYWtnYVEydDRDWGktS0RBZTVvMEt4eXhtZW8tTk0zTFJTX29LbFVrY2hNUWlubC1yOGNMeDBn?oc=5",
+   "published": "2026-12-22T17:41:24+00:00",
+   "title": "The worst yacht fires and incidents of 2026"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQamp3UTEzVXNWYjBiQllvYjVIeDZLSE1aTWZsT0U4R0I3UVhMY1ZhZHZSS0dNeEJOZ240T2NfOTNGVWlxOUpZZzQ1ckZNNTZWOU9oSUdaWUYtQWN2a1pUVDZjN3ZiZGFxZGU4VXBiYWtnYVEydDRDWGktS0RBZTVvMEt4eXhtZW8tTk0zTFJTX29LbFVrY2hNUWlubC1yOGNMeDBn?oc=5",
+  "names": [],
+  "one_line": "A review of the most significant yacht fires and maritime incidents that occurred throughout 2026.",
+  "recent": [
+   {
+    "published": "2026-12-22T17:41:24+00:00",
+    "source": "BOAT International",
+    "trade": false
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "BOAT International"
+  ],
+  "title": "The worst yacht fires and incidents of 2026",
+  "topic": "2026 yacht fires review",
   "us": false
  },
  "yacht-goal-space-light": {

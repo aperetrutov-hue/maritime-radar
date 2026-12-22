@@ -1,5 +1,5 @@
 {
- "ai_calls": 390,
+ "ai_calls": 391,
  "alerts": [],
  "blocked": [
   {
@@ -361,6 +361,11 @@
    "conf": 100,
    "reason": "Attacks on oil tankers in a conflict zone",
    "title": "Wave of attacks hits at least four oil tankers off Iraq and UAE"
+  },
+  {
+   "conf": 90,
+   "reason": "Ship hit in suspected Iranian-linked attack",
+   "title": "GasLog LNG carrier reportedly hit in new wave of Iranian attacks"
   }
  ],
  "items": [
@@ -1819,6 +1824,62 @@
    "story": "california-teacher-dies-on-cruise",
    "title": "California Teacher Dies at Sea After Family Urged Him Not to Cruise",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "burela-speedboat-capsizing",
+   "title": "One dead and one missing after Burela speedboat capsizes",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 85,
+   "story": "statue-of-liberty-boat-capsizing",
+   "title": "Manuel Hernandez pleads guilty in boat capsizing that killed woman, baby",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "statue-of-liberty-boat-capsizing",
+   "title": "New York boat captain pleads guilty in capsizing near Liberty Island that killed mom, baby",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 85,
+   "story": "statue-of-liberty-boat-capsizing",
+   "title": "N.Y. boat captain pleads guilty in capsize that killed woman, baby",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 85,
+   "story": "statue-of-liberty-boat-capsizing",
+   "title": "Manuel Hernandez, captain of overloaded boat that capsized in New York Harbor, pleads guilty to causing 2 deaths",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 85,
+   "story": "statue-of-liberty-boat-capsizing",
+   "title": "Unlicensed captain pleads guilty after mother and infant died on NYC speedboat trip",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "yacht-fires-2026-review",
+   "title": "The worst yacht fires and incidents of 2026",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "indonesian-seafarer-archaeology",
+   "title": "Gulf of Carpentaria Dig Finds Traces of Indonesian Seafarers From 1750s",
+   "us": false
   }
  ],
  "morning_sent": true,
