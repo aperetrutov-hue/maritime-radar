@@ -1,5 +1,5 @@
 {
- "ai_calls": 356,
+ "ai_calls": 357,
  "alerts": [],
  "blocked": [
   {
@@ -296,6 +296,16 @@
    "conf": 85,
    "reason": "Attack on a commercial vessel in a high-tension maritime region often linked to regional conflict.",
    "title": "Gas tanker hit by unknown projectile off UAE, maritime agency says"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Iran claims tankers ablaze at Hormuz, oil spikes: Europe’s workers pay at the pump"
+  },
+  {
+   "conf": 90,
+   "reason": "Relates to naval vessels involved in historical armed conflict",
+   "title": "Yeonpyeong Battle Heroes Risk Becoming Scrap Again"
   }
  ],
  "items": [
@@ -1361,6 +1371,48 @@
    "score": 15,
    "story": "groton-vehicle-fire",
    "title": "Car fire call found to be overheated vehicle, Groton CT",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "costa-favolosa-passenger-missing-st-kitts",
+   "title": "Case of Missing Cruise Passenger in St. Kitts Looks More Like Fraud, Police Say",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "ss-united-states-reef",
+   "title": "Eight Hours With the SS United States",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "costa-favolosa-passenger-missing-st-kitts",
+   "title": "Rscnpf Investigating Possible Identity Fraud In Missing Cruise Passenger Case | ZoltÁn IgnÁcz",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "st-marys-challenger-great-lakes",
+   "title": "A 767-foot freighter that had already reached safe water turned around and went back into the storm to look for the Edmund Fitzgerald, and 51 years later she is sitting in a Toledo dry dock for inspections that could put her back to work hauling ore on the Great",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "wave-energy-device-test",
+   "title": "CorPower's Wave Energy Device Weathers Record Atlantic Ocean Waves",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 60,
+   "story": "costa-favolosa-passenger-missing-st-kitts",
+   "title": "Case of cruise passenger who vanished on tiny Caribbean island now even more mysterious",
    "us": true
   }
  ],
