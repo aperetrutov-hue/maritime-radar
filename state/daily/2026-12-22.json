@@ -1,5 +1,5 @@
 {
- "ai_calls": 147,
+ "ai_calls": 110,
  "alerts": [],
  "blocked": [
   {
@@ -366,8 +366,15 @@
    "us": false
   },
   {
+   "breaking": false,
+   "score": 55,
+   "story": "lake-superior-wreck-discovery-19th-century",
+   "title": "Researchers Looking For A Downed Jet On The Bottom Of Lake Superior Stumbled Upon A 146-Year-Old Shipwreck Instead",
+   "us": true
+  },
+  {
    "breaking": true,
-   "score": 45,
+   "score": 40,
    "story": "california-migrant-boat-landing",
    "title": "Boat Lands at Pipes Beach in Encinitas: What We Know",
    "us": true
