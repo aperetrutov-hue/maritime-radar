@@ -1,5 +1,5 @@
 {
- "ai_calls": 262,
+ "ai_calls": 263,
  "alerts": [],
  "blocked": [
   {
@@ -151,6 +151,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Projectile hits LPG tanker in Hormuz; 5 Indian crew safe"
+  },
+  {
+   "conf": 95,
+   "reason": "Attack on tankers in a conflict-prone region.",
+   "title": "Oil tanker hit off Iraq; debris falls on second tanker"
   }
  ],
  "items": [
@@ -733,6 +738,55 @@
    "score": 45,
    "story": "faroese-newbuild-engine-fire",
    "title": "Smyril Line seeks replacement Ro-Ro as fire-damaged Akranes faces months out of service",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "old-saybrook-building-collapse",
+   "title": "Building under construction collapses, leaves 4 injured in Old Saybrook",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "prysmian-alessandro-volta-review",
+   "title": "VESSEL REVIEW | Prysmian Alessandro Volta – New hybrid cable layer with 19,000-tonne capacity",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "neptune-pireas-nikos-travlos-review",
+   "title": "VESSEL REVIEW | Neptune Pireas & Nikos Travlos – Greek operator's dual-fuel PCTCs for European short-sea trades",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "arizona-rescue-helicopter",
+   "title": "New helicopter brings rescue capabilities to eastern Arizona",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "titanic-exhibition-liverpool",
+   "title": "Titanic Belfast: An Ever-Evolving Visitor Experience",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "titanic-exhibition-liverpool",
+   "title": "Mayo’s Mary Robinson to headline International Salon at Titanic Belfast",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "titanic-exhibition-liverpool",
+   "title": "Titanic: An Immersive Voyage",
    "us": false
   }
  ],

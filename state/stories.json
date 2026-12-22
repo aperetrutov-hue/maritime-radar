@@ -1691,89 +1691,6 @@
   "topic": "Anthrax hippo meat poisoning",
   "us": false
  },
- "anzali-port-ship-sinks": {
-  "alerted": "2026-12-02T17:01:06+00:00",
-  "big_sent": true,
-  "breaking": true,
-  "brk_at": "2026-12-14T13:24:12+00:00",
-  "brk_score": 75,
-  "eff": 10,
-  "first_seen": "2026-12-02T12:20:38+00:00",
-  "headlines": [
-   "Iranian Fishermen Blame Port Authorities for Shipwreck Deaths",
-   "Body of Fourth Morvarid Darya Victim Found as Seven Sailors Remain Missing",
-   "Azerbaijani cargo ship docks in Iran after 52-hour rescue operation",
-   "Cargo ship refloated after water ingress at Iranian port",
-   "Azerbaijani Cargo Ship That Sank In Iranian Port Refloated After 52-Hour Rescue Operation",
-   "Iran reports refloating of Azerbaijani cargo ship Delfin-1 at Bandar Anzali"
-  ],
-  "hot": "anzali-port-ship-sinks",
-  "last_seen": "2026-12-15T08:06:56+00:00",
-  "latest": {
-   "link": "https://www.bairdmaritime.com/security/emergency-services/salvage/delfin-1-refloated-bandar-anzali",
-   "published": "2026-12-15T07:46:25+00:00",
-   "title": "Iran reports refloating of Azerbaijani cargo ship Delfin-1 at Bandar Anzali"
-  },
-  "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPSERQTFBtU28wS3dVVW16dnJQVjJVbHpVNzBNWERDODB0MnJVOUxjbGcwcWZxOTBHbXlZTnlsckg2a3Z5amlaSC15RGRtaGNxVG9QQ2lvSUFkcEFLT1JoanprV01ibzBGMG1jQ1NvbjdoMVJ5a3BJdDBjbm5PdldBbEkzYTN2ZlJYTnQ5cnl3R2hUT3FLMFdkYXNBMzBvMzR1bWtWdllxYWREa2lpbTNDckdRSXNuQl83enhMcWtmdy16ZmVkdkpPVEtSd2g0Wlk?oc=5",
-  "names": [
-   "Tufan",
-   "Darya-ye Morvarid",
-   "Morvarid Darya",
-   "Delfin-1"
-  ],
-  "one_line": "The cargo ship Darya-ye Morvarid sank off Iran’s Anzali Port after capsizing in a storm.",
-  "recent": [
-   {
-    "published": "2026-12-15T07:46:25+00:00",
-    "source": "Baird Maritime",
-    "trade": true
-   }
-  ],
-  "score": 75,
-  "sources": [
-   "GünAz TV",
-   "صوت الإمارات",
-   "Daily Beirut",
-   "Al Arabiya English",
-   "ASHARQ AL-AWSAT English",
-   "شبكة تواصل الإخبارية",
-   "The Express Tribune",
-   "Arab News",
-   "ARYnews.tv",
-   "safety4sea",
-   "Nacionale",
-   "Mehr News Agency",
-   "Report.az",
-   "Saudi Gazette",
-   "Arab News PK",
-   "Demócrata",
-   "Roya News",
-   "Türkiye Today",
-   "Al-Bawaba",
-   "Baku.ws",
-   "Iran International",
-   "TodayPress.tv",
-   "The Manila Times",
-   "Aaj English TV",
-   "Daily Sun",
-   "JFeed",
-   "Kursiv Media Узбекистан",
-   "Apa.az",
-   "SuaraGarut.ID",
-   "Data Portuaria",
-   "Mid-Day",
-   "NewsCord",
-   "Bol News",
-   "IranWire",
-   "Operativ Məlumat Mərkəzi",
-   "The Maritime Executive",
-   "Marine Insight",
-   "Baird Maritime"
-  ],
-  "title": "Darya-ye Morvarid Sinks Off Iran’s Anzali Port After Capsizing in Storm: who 7 outlets blamed",
-  "topic": "Corn ship sinks at Iranian port",
-  "us": false
- },
  "aponte-fast-ferry-sinks-rocks-italy": {
   "alerted": null,
   "big_sent": false,
@@ -1882,6 +1799,39 @@
   ],
   "title": "Traffic accident on Arden Nollville Road, Martinsburg WV",
   "topic": "Traffic accident Martinsburg WV",
+  "us": true
+ },
+ "arizona-rescue-helicopter": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-22T08:34:50+00:00",
+  "headlines": [
+   "New helicopter brings rescue capabilities to eastern Arizona"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-22T08:34:50+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMVU3M2VHZ0dyNEhxSFFneFgzWXVuMlJvYzFBYzlzSlNUY2t5aHU0RDExU2o2NmtLSmdkZk00aU5Ib1NId2p5aXo4ODNwUEVlLVRTWURieHRad1ZoYzc2Y2E0YUhPTTU0ajN0U3VsTVkwZUN2bkJ0eFNoMmlROTRVNEhNZXY5UEhaeHpIV1BRcUxzRmtzajBXQWFNcFdkMzlsQ3JpYkh5X0RhZ2hSdmJmVGFJNnFwSUlrRm9fdU5TdDlCdw?oc=5",
+   "published": "2026-12-21T23:27:43+00:00",
+   "title": "New helicopter brings rescue capabilities to eastern Arizona"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMVU3M2VHZ0dyNEhxSFFneFgzWXVuMlJvYzFBYzlzSlNUY2t5aHU0RDExU2o2NmtLSmdkZk00aU5Ib1NId2p5aXo4ODNwUEVlLVRTWURieHRad1ZoYzc2Y2E0YUhPTTU0ajN0U3VsTVkwZUN2bkJ0eFNoMmlROTRVNEhNZXY5UEhaeHpIV1BRcUxzRmtzajBXQWFNcFdkMzlsQ3JpYkh5X0RhZ2hSdmJmVGFJNnFwSUlrRm9fdU5TdDlCdw?oc=5",
+  "names": [],
+  "one_line": "A new helicopter has been deployed to enhance rescue capabilities in eastern Arizona.",
+  "recent": [
+   {
+    "published": "2026-12-21T23:27:43+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 20,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "New helicopter brings rescue capabilities to eastern Arizona",
+  "topic": "New rescue helicopter",
   "us": true
  },
  "arkansas-court-official-bar-exam-tampering": {
@@ -14215,44 +14165,6 @@
   "topic": "Plane crash preliminary report",
   "us": true
  },
- "florida-southeast-flood-watch": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-15T08:06:56+00:00",
-  "brk_score": 10,
-  "eff": -55,
-  "first_seen": "2026-12-14T21:57:34+00:00",
-  "headlines": [
-   "Flood watch for over 15 million people in Florida, Southeast",
-   "Heavy rain, flooding stalls cars on Florida's Gulf Coast"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-15T08:06:56+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdGNfLXo2YnJNQ0xsTjdVSlgwRlFZMHJlQzFYXzg1Qm9JZEtENjQ5bGd4cEladUlNTWM1d3I0eE1YeTRVMzVrU25QZlAyYjNUaWxadmlYZVlUNVAtamFOeXAzZklQclk5N09Jem95ZVQyQ3Y2MnhETkhQTTRycUVDdkltWEh2S0hhMERoZzJCR3pDbnNUWnRQcThoNUk4THJvQUwwNzUzd1JfcG1NMGlLSU0wMzZVX01Sb1E?oc=5",
-   "published": "2026-12-14T20:12:30+00:00",
-   "title": "Heavy rain, flooding stalls cars on Florida's Gulf Coast"
-  },
-  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUUlCZVpXR1NmR3ZDZWs2MmEwX1NJXzZQTmhYOVZoTjJQZ19LWW5rWC15bzlybmxBVHJsd05LX0hBRWZVdkVhU0FoZEF5UTBialhHWVpYdWo2Ni1wMUliU2g5V3FTV2tsR0RyVXRJcWpwX3dSZi1mTm02TkJ6RjVYdEZaRFl2VWduMHpDNFFRTzNuNDIyYWlWYkVxQ2k?oc=5",
-  "names": [],
-  "one_line": "A flood watch has been issued for over 15 million people across Florida and the Southeast.",
-  "recent": [
-   {
-    "published": "2026-12-14T20:12:30+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "The Weather Channel",
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Flood watch for over 15 million people in Florida, Southeast",
-  "topic": "Florida flood watch",
-  "us": true
- },
  "florida-storm-system-weather": {
   "alerted": null,
   "big_sent": false,
@@ -14430,42 +14342,6 @@
   "topic": "Fort Wayne first snow traffic accidents",
   "us": true
  },
- "fountain-city-tug-delivery": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -40,
-  "first_seen": "2026-12-15T08:06:56+00:00",
-  "headlines": [
-   "VESSEL REVIEW | Fountain City – Mississippi River maintenance tug for US Army Corps of Engineers"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-15T08:06:56+00:00",
-  "latest": {
-   "link": "https://www.bairdmaritime.com/tugs/inland-tug-operations/fountain-city-usace-towboat-review",
-   "published": "2026-12-15T07:54:00+00:00",
-   "title": "VESSEL REVIEW | Fountain City – Mississippi River maintenance tug for US Army Corps of Engineers"
-  },
-  "link": "https://www.bairdmaritime.com/tugs/inland-tug-operations/fountain-city-usace-towboat-review",
-  "names": [
-   "Fountain City"
-  ],
-  "one_line": "The US Army Corps of Engineers took delivery of the new Mississippi River maintenance tug Fountain City.",
-  "recent": [
-   {
-    "published": "2026-12-15T07:54:00+00:00",
-    "source": "Baird Maritime",
-    "trade": true
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "Baird Maritime"
-  ],
-  "title": "VESSEL REVIEW | Fountain City – Mississippi River maintenance tug for US Army Corps of Engineers",
-  "topic": "Mississippi River maintenance tug",
-  "us": true
- },
  "foxconn-nvidia-chip-theft-probe": {
   "alerted": null,
   "big_sent": false,
@@ -14498,42 +14374,6 @@
   ],
   "title": "Foxconn cooperating with probe after report of Nvidia chip theft",
   "topic": "Foxconn probe into Nvidia chip theft",
-  "us": false
- },
- "fpso-raia-vessel-review": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -45,
-  "first_seen": "2026-12-15T08:06:56+00:00",
-  "headlines": [
-   "VESSEL REVIEW | FPSO Raia – Equinor's new gas production and export unit for deployment off Brazil"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-15T08:06:56+00:00",
-  "latest": {
-   "link": "https://www.bairdmaritime.com/offshore/vessels-rigs/fposfpsos/fpso-raia-vessel-review",
-   "published": "2026-12-15T07:55:00+00:00",
-   "title": "VESSEL REVIEW | FPSO Raia – Equinor's new gas production and export unit for deployment off Brazil"
-  },
-  "link": "https://www.bairdmaritime.com/offshore/vessels-rigs/fposfpsos/fpso-raia-vessel-review",
-  "names": [
-   "FPSO Raia"
-  ],
-  "one_line": "A review of Equinor's new gas production and export unit FPSO Raia deployed off Brazil.",
-  "recent": [
-   {
-    "published": "2026-12-15T07:55:00+00:00",
-    "source": "Baird Maritime",
-    "trade": true
-   }
-  ],
-  "score": 20,
-  "sources": [
-   "Baird Maritime"
-  ],
-  "title": "VESSEL REVIEW | FPSO Raia – Equinor's new gas production and export unit for deployment off Brazil",
-  "topic": "FPSO Raia vessel review",
   "us": false
  },
  "fredericksburg-medical-emergency": {
@@ -27545,6 +27385,42 @@
   "topic": "Norwegian Cruise Line anniversary",
   "us": true
  },
+ "neptune-pireas-nikos-travlos-review": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-22T08:34:50+00:00",
+  "headlines": [
+   "VESSEL REVIEW | Neptune Pireas & Nikos Travlos – Greek operator's dual-fuel PCTCs for European short-sea trades"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-22T08:34:50+00:00",
+  "latest": {
+   "link": "https://www.bairdmaritime.com/shipping/dry-cargo/pcc-pctc/neptune-pireas-nikos-travlos-review",
+   "published": "2026-12-22T07:55:00+00:00",
+   "title": "VESSEL REVIEW | Neptune Pireas & Nikos Travlos – Greek operator's dual-fuel PCTCs for European short-sea trades"
+  },
+  "link": "https://www.bairdmaritime.com/shipping/dry-cargo/pcc-pctc/neptune-pireas-nikos-travlos-review",
+  "names": [
+   "Neptune Pireas",
+   "Nikos Travlos"
+  ],
+  "one_line": "A review of the new dual-fuel PCTCs Neptune Pireas and Nikos Travlos designed for short-sea trades.",
+  "recent": [
+   {
+    "published": "2026-12-22T07:55:00+00:00",
+    "source": "Baird Maritime",
+    "trade": true
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "Baird Maritime"
+  ],
+  "title": "VESSEL REVIEW | Neptune Pireas & Nikos Travlos – Greek operator's dual-fuel PCTCs for European short-sea trades",
+  "topic": "PCTC vessel review",
+  "us": false
+ },
  "new-bedford-vessel-fire-flooding-woods-hole": {
   "alerted": null,
   "big_sent": false,
@@ -29783,6 +29659,41 @@
   "topic": "Commercial building fire in Old Bethpage",
   "us": true
  },
+ "old-saybrook-building-collapse": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-22T08:34:50+00:00",
+  "brk_score": 30,
+  "first_seen": "2026-12-22T08:34:50+00:00",
+  "headlines": [
+   "Building under construction collapses, leaves 4 injured in Old Saybrook"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-22T08:34:50+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOc3BuX1hLR0JNWDNseFZFREJBaktFYmkyV2dPMmlLRlNxal9tQUZncFZvemlsZ3NUdUxYdHFJei1USjQweUlzczlPc2JsSzFLQUVUNGZ6ZEVaM0kxaEdvMEVLLTdMbjh4LUhkenZ4VTJ5UVZ3ZEp5ZS00dE8tMEstN1JnaW1qWVBmMDhSX0JLd1NlUnN1V05mb3FLdFNGVEtXcW9uTGE3SXlWZFo4RkMwTzRUYTQweHNZX1lBOXRjZU8?oc=5",
+   "published": "2026-12-21T20:56:11+00:00",
+   "title": "Building under construction collapses, leaves 4 injured in Old Saybrook"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOc3BuX1hLR0JNWDNseFZFREJBaktFYmkyV2dPMmlLRlNxal9tQUZncFZvemlsZ3NUdUxYdHFJei1USjQweUlzczlPc2JsSzFLQUVUNGZ6ZEVaM0kxaEdvMEVLLTdMbjh4LUhkenZ4VTJ5UVZ3ZEp5ZS00dE8tMEstN1JnaW1qWVBmMDhSX0JLd1NlUnN1V05mb3FLdFNGVEtXcW9uTGE3SXlWZFo4RkMwTzRUYTQweHNZX1lBOXRjZU8?oc=5",
+  "names": [],
+  "one_line": "A building under construction collapsed in Old Saybrook, Connecticut, resulting in four injuries.",
+  "recent": [
+   {
+    "published": "2026-12-21T20:56:11+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Building under construction collapses, leaves 4 injured in Old Saybrook",
+  "topic": "Building collapse incident",
+  "us": true
+ },
  "old-saybrook-fatal-boat-crash-sentencing": {
   "alerted": null,
   "big_sent": false,
@@ -30423,47 +30334,6 @@
   "title": "Panama Canal Adds Ten Hybrid Tugboats and a Floating Dock",
   "topic": "Panama Canal tugboats and dock",
   "us": false
- },
- "panama-canal-hybrid-tugs-floating-pier": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -45,
-  "first_seen": "2026-12-15T02:57:31+00:00",
-  "headlines": [
-   "Panama Canal Adds Three Hybrid Tugboats and a Floating Pier in Paraíso",
-   "Panama Canal Authority christens three new hybrid tugs"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-15T08:06:56+00:00",
-  "latest": {
-   "link": "https://www.bairdmaritime.com/tugs/harbour-tugs-and-operation/panama-canal-hybrid-tugs-dock",
-   "published": "2026-12-15T07:32:15+00:00",
-   "title": "Panama Canal Authority christens three new hybrid tugs"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdGJ5ZjBndnFyOWVmSm5nWnNzeGdETUJwREUxNnZCWmZYMi0tNmFaMnNVTXJaOE5sc1lYcTB5X0xBeUZFdmRtcjRkUmlzV2tPWkVCRER6cDlONTFQUER6Rl91YlhJTGZYUmRrYVVBWVRYM1VpMzVBR1YzY0ZpVFdxYmlXNjd4TTQ4SVdhX0RYSnM0YWZGbGZNbHRMNlFva1NmazI2c0RQQWo1YlN5djBobmE0aDhNVlBCTjln?oc=5",
-  "names": [],
-  "one_line": "The Panama Canal has added three hybrid tugboats and a floating pier in Paraíso.",
-  "recent": [
-   {
-    "published": "2026-12-14T23:40:09+00:00",
-    "source": "Data Portuaria",
-    "trade": false
-   },
-   {
-    "published": "2026-12-15T07:32:15+00:00",
-    "source": "Baird Maritime",
-    "trade": true
-   }
-  ],
-  "score": 20,
-  "sources": [
-   "Data Portuaria",
-   "Baird Maritime"
-  ],
-  "title": "Panama Canal Adds Three Hybrid Tugboats and a Floating Pier in Paraíso",
-  "topic": "Panama Canal adds tugboats and pier",
-  "us": true
  },
  "panama-canal-record-treasury-transfer": {
   "alerted": null,
@@ -32515,6 +32385,41 @@
   "title": "Fire engine, RIPTA bus collide in front of fire station in Providence",
   "topic": "Providence fire engine collision",
   "us": true
+ },
+ "prysmian-alessandro-volta-review": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-22T08:34:50+00:00",
+  "headlines": [
+   "VESSEL REVIEW | Prysmian Alessandro Volta – New hybrid cable layer with 19,000-tonne capacity"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-22T08:34:50+00:00",
+  "latest": {
+   "link": "https://www.bairdmaritime.com/offshore/exploration-development/offshore-construction/prysmian-alessandro-volta-vessel-review",
+   "published": "2026-12-22T07:56:00+00:00",
+   "title": "VESSEL REVIEW | Prysmian Alessandro Volta – New hybrid cable layer with 19,000-tonne capacity"
+  },
+  "link": "https://www.bairdmaritime.com/offshore/exploration-development/offshore-construction/prysmian-alessandro-volta-vessel-review",
+  "names": [
+   "Prysmian Alessandro Volta"
+  ],
+  "one_line": "A review of the new hybrid cable-laying vessel Prysmian Alessandro Volta highlights its increased capacity and capabilities.",
+  "recent": [
+   {
+    "published": "2026-12-22T07:56:00+00:00",
+    "source": "Baird Maritime",
+    "trade": true
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "Baird Maritime"
+  ],
+  "title": "VESSEL REVIEW | Prysmian Alessandro Volta – New hybrid cable layer with 19,000-tonne capacity",
+  "topic": "Cable layer review",
+  "us": false
  },
  "prysmian-cable-laying-vessel-alessandro-volta": {
   "alerted": null,
@@ -36540,42 +36445,6 @@
   "topic": "Social media post",
   "us": true
  },
- "soholmen-battery-ferry-review": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -50,
-  "first_seen": "2026-12-15T08:06:56+00:00",
-  "headlines": [
-   "VESSEL REVIEW | Soholmen – Battery-hybrid double-ended ferry for Norled's Nordland County routes"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-15T08:06:56+00:00",
-  "latest": {
-   "link": "https://www.bairdmaritime.com/passenger/ro-pax/soholmen-battery-hybrid-ferry-review",
-   "published": "2026-12-15T07:56:00+00:00",
-   "title": "VESSEL REVIEW | Soholmen – Battery-hybrid double-ended ferry for Norled's Nordland County routes"
-  },
-  "link": "https://www.bairdmaritime.com/passenger/ro-pax/soholmen-battery-hybrid-ferry-review",
-  "names": [
-   "Soholmen"
-  ],
-  "one_line": "A review of the new battery-hybrid double-ended ferry Soholmen designed for Norled routes.",
-  "recent": [
-   {
-    "published": "2026-12-15T07:56:00+00:00",
-    "source": "Baird Maritime",
-    "trade": true
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "Baird Maritime"
-  ],
-  "title": "VESSEL REVIEW | Soholmen – Battery-hybrid double-ended ferry for Norled's Nordland County routes",
-  "topic": "Battery-hybrid ferry review",
-  "us": false
- },
  "somali-migrant-sues-uk-rescue": {
   "alerted": null,
   "big_sent": false,
@@ -37725,49 +37594,6 @@
   "title": "Stena Immaculate Crew Recognised by IMO for Allision Response",
   "topic": "Stena Immaculate IMO recognition",
   "us": true
- },
- "stena-immaculate-imo-bravery-honor": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -25,
-  "first_seen": "2026-12-14T23:24:35+00:00",
-  "headlines": [
-   "Stena Immaculate Crew Receives IMO Bravery Honor for Response to Tanker Inferno",
-   "Stena Immaculate crew honoured for bravery at sea"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-15T08:06:56+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBHY2FJZ1pHanlnX2owTDlNa0JOOEZpdDBvSTVjX0pKZG5LX2wtdkNzTjZ0SWdyY1F2THFwZm1wVVRUWEluOWFka2xEb1VXYUdwYXROaEJyUHN0dXNxb2Z6MnpYLUNWSHY3SzhYOUVLUFRjVmc4d3hsUDZTVVQ?oc=5",
-   "published": "2026-12-15T07:42:33+00:00",
-   "title": "Stena Immaculate crew honoured for bravery at sea"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTUZIT29mVlRmWm9vb1lCcGlVRWVMZ1V2TlBJTXNlNGJTdTBJRzBDcFkwYWtpMFhGZnY2YU83UWZNUHNMZW5zaGNKeWJ4bUd3NFFpNmdlRnhKOGswckduTDVtaVVHMUZ6WVhMd1IweXZUR2NiMldCTVpuZmJ4UFcyX0xXYVZRYWJDQ2JoYzJKZWVzZWdnOFY4SDk4YldsUEtkcllr?oc=5",
-  "names": [
-   "Stena Immaculate"
-  ],
-  "one_line": "The crew of the Stena Immaculate receives an IMO Bravery Honor for their response to a tanker inferno.",
-  "recent": [
-   {
-    "published": "2026-12-14T21:27:25+00:00",
-    "source": "gCaptain",
-    "trade": false
-   },
-   {
-    "published": "2026-12-15T07:42:33+00:00",
-    "source": "Splash247",
-    "trade": false
-   }
-  ],
-  "score": 40,
-  "sources": [
-   "gCaptain",
-   "Splash247"
-  ],
-  "title": "Stena Immaculate Crew Receives IMO Bravery Honor for Response to Tanker Inferno",
-  "topic": "Stena Immaculate crew IMO honor",
-  "us": false
  },
  "stephen-schneider-vessel-homicide-indictment": {
   "alerted": null,
@@ -39657,28 +39483,45 @@
   "breaking": false,
   "first_seen": "2026-12-22T07:46:35+00:00",
   "headlines": [
-   "New Titanic exhibition set to launch on Liverpool’s waterfront"
+   "New Titanic exhibition set to launch on Liverpool’s waterfront",
+   "Titanic Belfast: An Ever-Evolving Visitor Experience",
+   "Mayo’s Mary Robinson to headline International Salon at Titanic Belfast",
+   "Titanic: An Immersive Voyage"
   ],
   "hot": null,
-  "last_seen": "2026-12-22T07:46:35+00:00",
+  "last_seen": "2026-12-22T08:34:50+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUzh4QXdjazA1cnFsenhqTTk2XzZUallhZE1VZ3BSbGpBajRNd3R2OUFIaGZkbDQ2eXJ3dHd1amxnNFdPalVVX0NONTNKU21meWlkTVhFcnJLTmpvQU9iaTVFWXJqYlJoclpFSTBvTHczQ3V0Ui13N2NibmhrNC1XRkFkblJDaXQ4NW5fcDVpcmRCLWJ4WHY0NzJ0b2E5bDJGREE3RzFoSnpXdw?oc=5",
-   "published": "2026-12-22T06:04:02+00:00",
-   "title": "New Titanic exhibition set to launch on Liverpool’s waterfront"
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPS0l3NHZMeUhVRzJSNG02VV9zRVNSVVN2Vm9wdFRNM1JzM3lZN1FzQUpUWlBzd2RoMjU3bjVnRy0wV3JQdl9yMW5mN2pwS3NxXzNoVnctNE15NFV0X0J3QlRvTnlDWXF1Njl1a2c3dkplbWtkLUdqdlpHTF9qaHVTeXp1R2htRk5KMW1uMXBOUEJUVGdja252c2dkSW9HbUVRdnNmd0lKcTlqd2s?oc=5",
+   "published": "2026-12-22T08:30:00+00:00",
+   "title": "Mayo’s Mary Robinson to headline International Salon at Titanic Belfast"
   },
   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUzh4QXdjazA1cnFsenhqTTk2XzZUallhZE1VZ3BSbGpBajRNd3R2OUFIaGZkbDQ2eXJ3dHd1amxnNFdPalVVX0NONTNKU21meWlkTVhFcnJLTmpvQU9iaTVFWXJqYlJoclpFSTBvTHczQ3V0Ui13N2NibmhrNC1XRkFkblJDaXQ4NW5fcDVpcmRCLWJ4WHY0NzJ0b2E5bDJGREE3RzFoSnpXdw?oc=5",
-  "names": [],
+  "names": [
+   "Mary Robinson"
+  ],
   "one_line": "A new Titanic exhibition is opening on the Liverpool waterfront.",
   "recent": [
    {
     "published": "2026-12-22T06:04:02+00:00",
     "source": "Insider Media Ltd",
     "trade": false
+   },
+   {
+    "published": "2026-12-21T20:40:11+00:00",
+    "source": "blooloop",
+    "trade": false
+   },
+   {
+    "published": "2026-12-22T08:30:00+00:00",
+    "source": "The Mayo News",
+    "trade": false
    }
   ],
   "score": 30,
   "sources": [
-   "Insider Media Ltd"
+   "Insider Media Ltd",
+   "blooloop",
+   "The Mayo News"
   ],
   "title": "New Titanic exhibition set to launch on Liverpool’s waterfront",
   "topic": "Titanic exhibition launch",
