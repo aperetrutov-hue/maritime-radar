@@ -1,5 +1,5 @@
 {
- "ai_calls": 384,
+ "ai_calls": 389,
  "alerts": [],
  "blocked": [
   {
@@ -351,6 +351,16 @@
    "conf": 100,
    "reason": "Attacks on commercial shipping in a conflict zone",
    "title": "LNG Tanker Set Ablaze as Fresh Attacks Rock Middle East Shipping"
+  },
+  {
+   "conf": 95,
+   "reason": "Russian Federation hostile actions in Romania",
+   "title": "The number of hostile actions by the Russian Federation in Romania has increased by 364%: what are the risks of a new escalation?"
+  },
+  {
+   "conf": 100,
+   "reason": "Attacks on oil tankers in a conflict zone",
+   "title": "Wave of attacks hits at least four oil tankers off Iraq and UAE"
   }
  ],
  "items": [
@@ -1746,6 +1756,41 @@
    "story": "orcas-hunting-whales",
    "title": "How Orcas Hunt Whales Off California",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "new-york-harbor-boat-capsizing",
+   "title": "Captain of boat that capsized in New York Harbor, killing mother and baby, pleads guilty to federal charges",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "new-york-harbor-boat-capsizing",
+   "title": "Captain of boat that capsized in N.Y. Habor pleads guilty to federal charges",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "titanic-exhibition-liverpool",
+   "title": "Local 10 goes inside Titanic: The Exhibition, bringing history to life in Miami",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "titanic-exhibition-liverpool",
+   "title": "Take a look inside Miami's immersive Titanic exhibition",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "msc-baltic-iii-salvage",
+   "title": "Salvage of MSC Baltic III Suspended Due to Winter Conditions",
+   "us": false
   }
  ],
  "morning_sent": true,

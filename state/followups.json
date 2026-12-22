@@ -455,7 +455,7 @@
  "air-traffic-controllers-suspended-laguardia": {
   "added": "2026-12-18T01:52:36+00:00",
   "first": "2026-12-16T20:55:32+00:00",
-  "last_check": "2026-12-20T19:23:29+00:00",
+  "last_check": "2026-12-22T18:03:13+00:00",
   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQT0lKSUZxd2RuX0JmUUJNYVYzY2pCTTI3N1J4aS01ZU5Db2VpQWRQb015bUdUUlFtRi03SlRZM0prU0c0RllkNHB2SzNDZlRWR2xVdzk1V3RPTTJ5aWk4WDVCdmxUeGwxS1FadmFWMEZKSUM4NnFfWEhQZVUzRFBvOEFhN2FXMWhhTkFpa0xBYW1FX3hsNjFhS0pn0gGfAUFVX3lxTE9QY2dqNnNHMnpjWF96YkUyNFhTX2lvTWRET0NVWDR3X3BEZnl4d1dyYVlueG01Q25Yb2VoS1pUeDhNZ3VxTFFLQXJPa21PRlhpRzBsbFFGYmMtXzljVksxMUpfd2FTblRjcUR6SDhVVnBGOFZRZFB6MHNQYWZvcnJNd2g3UTkyUFJ5R2hPMDkzSUJaUFZnamU3Ml9iQTFzbw?oc=5",
   "next": "FAA safety review",
   "next_date": "2027-01-20",
@@ -768,7 +768,7 @@
   "first": "2026-12-21T02:20:20+00:00",
   "last_check": "2026-12-22T17:33:54+00:00",
   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVzNFVjdRZzU3UWtxcnljN3k1d3FBMXk3YnItMkl0U0VaaHVNY0JJWGhRd1liZkxIMmtKcnI5cGJEUEtmSGFrSGlIZjVBbWhxSjdWdEZxWEZJZ2djeFRDZVNDTktLNnRNSVJvd2xJUGVVampEa1hTb2xGRXdPRkhPUzBCVHE3OXpPck5wdTNJVFBUWk83ODJCLVpob2RVd0k4UnZpc1hsVmNQcmRzY1RIZFRlTUI3Zw?oc=5",
-  "next": "Final recovery of remaining trapped miners",
+  "next": "final recovery update",
   "next_date": "2026-12-25",
   "niche": "ENG",
   "one_line": "Families clash with police as rescue efforts continue at the Asansol coal mine disaster.",
@@ -1267,10 +1267,10 @@
  "asansol-coal-mine-explosion-death-toll-50": {
   "added": "2026-12-19T16:18:41+00:00",
   "first": "2026-12-18T17:32:21+00:00",
-  "last_check": "2026-12-20T19:23:29+00:00",
+  "last_check": "2026-12-22T18:03:13+00:00",
   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOV1EwSXVSSHBLcV9EZDJPV3FRdlRCSEVRVDdMREJfWnp3dzc3Yi1MaUsxeGNWQy05aDk3a2FIVmdzR2I2Zmh3eVRRcFpSLWhhUFVJNkZiTzdjWEFBS2F2VjZUY3hMNjlnaWN2eVdyOERhR3NMTzVZN1hnV3RaSnJuU2ln?oc=5",
-  "next": "Final recovery operations update",
-  "next_date": "2026-12-24",
+  "next": "Final recovery of remaining trapped miners",
+  "next_date": "",
   "niche": "ENG",
   "one_line": "The death toll from the West Bengal coal mine explosion rose to 50 as rescue teams continued searching.",
   "topic": "Asansol coal mine explosion death toll 50",
@@ -1293,6 +1293,15 @@
     "outlets": 6,
     "size": 7,
     "what": "The death toll in the Asansol coal mine blast has risen to 50 with police arresting a suspect for destroying CCTV evidence."
+   },
+   {
+    "at": "2026-12-22T18:03:13+00:00",
+    "headline": "Bengal mine blast: Operator seeks anticipatory bail, High Court denies urgent hearing",
+    "kind": "verdict",
+    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQSWhjdkY3dHUxTU9jM1dhOFYzUVUwSFhlNHptTUlKd1NiR3JidmlseWlheUZ6WnpyQ3NVYjFYWWdIN1RaT19UZ1UwYzdGWHFhQktWamk4UXhSQ3F0bE51SmpqVkk4V0dYNldwYWVyMzhqdXZnWC01d0lpTXNBeDJoMUV1XzkwYTdVU1FtVXlWTmlEUERoZHRiMWtkWjF0d05OZ3FNcm5rbndEODFYSHRzbjVISG12ZUJGaDZERlFOeHBDcnplTXphZnY2NVpzaUlhdUh5S0RKcUV2NXZvdjB1SXp30gHoAUFVX3lxTE50NUlXQ1lxQ3lPa3AxTWRSLWhoclJnZDhrZW4wcm9YcVYwWnhySHhoZzJwWHpXME0yelEyRnhaY0pjUmU0NTFjZm1FMktuRW1JSHNpOFBzMC1nQkh0eGFkQlRDSEJlUjN4cTlBLW1nZk54UUlXNW50WkdreTJOclAxOHIzVmwyRzBFYXRZMWZKeHBWWXNrSThIc3ZzNmVRbkVsZEVkNnM2ZGNUTDNCYndLWlJFY1M3RWdaUms1d0FJV3k5eXIxLUdCeHYyWkRRLXJjbHJ5bGhTTEtxcUxXQ251c1Yxbkg4b1I?oc=5",
+    "outlets": 5,
+    "size": 5,
+    "what": "The High Court has denied an urgent bail hearing for the mine operator as families clash with police over the ongoing rescue and compensation disputes."
    }
   ]
  },
@@ -4920,8 +4929,8 @@
   "first": "2026-12-17T16:29:39+00:00",
   "last_check": "2026-12-22T17:33:54+00:00",
   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNX3BfNEN3UTZkM0pyMTlXbG9YS1FpTmROTXdTQ0w4MlZEbGIxQy0zUUttenJvT2Z1aDJmdTBZNF9jXzRSdzZfMmVvaktkTWhQVnFudlhJSmhsYVZpWUlrUU9tcXhIaWZhRnMzQmJDSXM4U2R2aG1GNms3dU03M2FaWC14WkdBS1BUYlMwdEFCaG80dC1CTGdxM0Z4MGh5S1VQRzRtN0pIOUJnRlFnVFdPejNEdHZnRUMzVEd1czlFVQ?oc=5",
-  "next": "Preliminary NTSB accident report",
-  "next_date": "2027-01-15",
+  "next": "Lawsuit developments and court filings",
+  "next_date": "2027-01-05",
   "niche": "FLIGHT",
   "one_line": "The attorney representing a victim's family in the Florida Learjet crash criticized the absence of a flight data recorder.",
   "topic": "Florida Learjet crash flight recorder",
@@ -6688,7 +6697,7 @@
    "vance-booed-conservative-conference-americafest"
   ],
   "first": "2026-12-19T22:29:38+00:00",
-  "last_check": "2026-12-20T18:53:58+00:00",
+  "last_check": "2026-12-22T18:03:13+00:00",
   "link": "https://youtu.be/8SG8wttZY3Y",
   "next": "Official statements or further reactions from the White House",
   "next_date": "2026-12-21",
@@ -6704,13 +6713,22 @@
     "outlets": 8,
     "size": 7,
     "what": "Vice President JD Vance was booed and heckled by young conservatives during his speech at Turning Point USA's AmericaFest in Phoenix."
+   },
+   {
+    "at": "2026-12-22T18:03:13+00:00",
+    "headline": "Turning Point USA responds after Vance heckled at AmericaFest, strips 19 adults of hotel rooms",
+    "kind": "other",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWVhIdmxnMkFjbkV6OEt1eTVkQXJxeTI4Zi1OUU1wUEx0UjNVN182dU52UEhzLTM5SFp6ZFViMTQtLUxXdURzQ1lEN1owM0FhWWZ1SlhrWGVFYXBiZVRRQlk0RUhzN0lKaEthLUp6Tk1CMXl3M2x3WmJRNml1eTF4YlZySVk4blJUemZWUmNCalNCbTZMUTNzUm1GU2dVOGtpOHlzSkRBVlZsa2pCRkF1UEZfRmxlUGMzSF91RNIBwgFBVV95cUxNNDZMNElabTlvaWUzWl9QeWJZcUFJU1dCVUtGel92UVZ6Y2Vhclo1VnRLckJmeUxoNlozQkdMUmR4VnFQZDkzT1liaHBWMWNDandRc3kyUE1uR3ktR1NLU0F3OE0xdEJuSVVoS3h3bDBEVWZvMkpaZVNFazZXcTZTOEREMzVXdWdGRFRhWWRTSGljS0loakpyNWFrMlNNSWVKVVk2a2J4bFpDQ2J5YkdhRFM0SVM5dHlpMGJDa0syTk5fZw?oc=5",
+    "outlets": 8,
+    "size": 4,
+    "what": "Turning Point USA has officially responded to the heckling incident by banning the individuals involved and stripping them of their hotel accommodations."
    }
   ]
  },
  "jensen-huang-affairs-scandal": {
   "added": "2026-12-16T21:24:43+00:00",
   "first": "2026-12-16T03:01:26+00:00",
-  "last_check": "2026-12-20T19:23:29+00:00",
+  "last_check": "2026-12-22T18:03:13+00:00",
   "link": "https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html",
   "next": "NVIDIA stock market response",
   "next_date": "2026-12-18",
@@ -7140,7 +7158,7 @@
  "lake-superior-150-year-old-shipwreck": {
   "added": "2026-12-18T01:23:45+00:00",
   "first": "2026-12-17T09:29:00+00:00",
-  "last_check": "2026-12-20T19:23:29+00:00",
+  "last_check": "2026-12-22T18:03:13+00:00",
   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVWx3dlpTRmw4QkVzZE53UXRya1QtRFJWQmpmZHZmaDVIUFpjNTV1Z2FzTWVlMUJyN1VtZGdfTkFjYTVmX3h6SUVFUE9aNHpGSFhhNnlLQWRIcVZtdHZpSDBBUlF2Z1psYi1JUUJKMEtUdVFqWmcwaU02Y1cyY216OTc5Q2xHZw?oc=5",
   "next": "Archaeological survey report",
   "next_date": "2027-01-18",
@@ -10181,7 +10199,7 @@
  "oklahoma-apartment-fire-rescue-dog": {
   "added": "2026-12-19T15:49:10+00:00",
   "first": "2026-12-18T21:39:56+00:00",
-  "last_check": "2026-12-20T18:53:58+00:00",
+  "last_check": "2026-12-22T18:03:13+00:00",
   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWmU1MVNJalNZNEtnRXpmZkRJMEtnd0NvTGNtWU4wVVhJZW5BdlhYNkZiaDhyQnluZnUxeTBxdkxjcTU1M3pPb0I3WXhXbnhEN0RfNy01a3RVTjhoMGZfNTFhVXY1ZWxNbHF0b3E2eXFnU3pjNmM2RTUyUkdYMWowQlg0RkpaOENKNjYwa0lkRQ?oc=5",
   "niche": "VIRAL",
   "one_line": "Dramatic drone video captures firefighters rescuing a woman and her dog from fast-moving flames at an Oklahoma apartment.",
@@ -10382,7 +10400,7 @@
  "oregon-atmospheric-river-flood-risk": {
   "added": "2026-12-19T15:49:10+00:00",
   "first": "2026-12-18T18:38:00+00:00",
-  "last_check": "2026-12-20T18:53:58+00:00",
+  "last_check": "2026-12-22T18:03:13+00:00",
   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQeHF5S0JZSjFMczlub29IcFJtN0haWjZHS29SWkd4Tl9XN2tRZnpIMmwyTkxna01HV3ZVakhQM0Q1NmJXcUI1WnFZMGQ2cDlaRUF1dXgxVjZQdy1RS2M2a19pRWhtVFlRRXZIVlMyZkpsY1k1X0NVdFNnRjVNLWRhaHJVS0V2dUk3Qnc?oc=5",
   "next": "Weather service storm updates",
   "next_date": "2026-12-21",
@@ -12649,6 +12667,7 @@
  "seattle-snowstorm-power-outages": {
   "added": "2026-12-21T21:59:07+00:00",
   "aka": [
+   "seattle-snow-storm-shutdown",
    "seattle-snowstorm-december-2026",
    "seattle-snowstorm-power-outage",
    "seattle-winter-storm-airport-chaos",
@@ -12717,6 +12736,18 @@
   "link": "https://youtu.be/obW2beE7gDQ",
   "niche": "WEATHER",
   "one_line": "A surprise snowstorm in Seattle dumped 5 inches of snow, causing massive flight cancellations and power outages.",
+  "topic": "Seattle winter storm",
+  "waves": []
+ },
+ "seattle-winter-storm-outages": {
+  "added": "2026-12-22T18:03:13+00:00",
+  "first": "2026-12-21T16:23:56+00:00",
+  "last_check": "2026-12-22T18:03:13+00:00",
+  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcUhfdm1STXV3LU5aNjNURmZQRWVLalkwYjVVYjFBQjVMZmE2WktscmtuSGRZVHRyNEIwUTc5WE42SGg3T0h3RXlFbC1OcXF0d29sWUxSbkJ4XzRzMWNNZ09ReW1oNkUwTEs5TGh3TF9odnNCVHRjSm1PNExtX3lrVVdVVk9jV2xEMWdaQml4XzlhUUlpRnVMLVBNYUJNMGhTS1d4M1dOU0s0TGI4ZThPbTN2V1R2YzFyR0tZLWFaRFdsVzM5VTJr0gHMAUFVX3lxTE9jcEhOby1tRVVkeHZwcEJSaU85WUNRcURZRDhrSGxybk1UUHZlbk8wMDU4SnpTNmhGdUhZTTVmYmZmZ3FIZHhBMmpMQVVKcnhxaGUydUhzZGN2QVdZcGE5NHRreERNZmpCaThHdUpjNU00dzB4NnJiYTVGOHdjcExNYlFBcUU3UW40TllLT0liOGpTdFRnQy1kUXVoZERKRlRYOWpYOVJqMGtWclF4aEtzRnlsc0VYOG0wcTBpdFQ2LWhfMlcyUG9zNDFoRQ?oc=5",
+  "next": "power restoration updates",
+  "next_date": "2026-12-23",
+  "niche": "WEATHER",
+  "one_line": "A major winter storm in Seattle has left over 330,000 customers without power and caused hundreds of flight cancellations.",
   "topic": "Seattle winter storm",
   "waves": []
  },
@@ -13593,11 +13624,11 @@
   "first": "2026-12-16T23:42:13+00:00",
   "last_check": "2026-12-22T17:33:54+00:00",
   "link": "https://youtu.be/DWlRPs8MSBM",
-  "next": "Next flight test",
-  "next_date": "2027-03-01",
+  "next": "NTSB or FAA post-flight report",
+  "next_date": "2027-01-22",
   "niche": "SPACE",
   "one_line": "SpaceX successfully launched Starship Flight 16 and performed a historic booster catch.",
-  "topic": "SpaceX Starship Flight 16",
+  "topic": "SpaceX Starship Flight 16 launch",
   "waves": []
  },
  "spacex-starship-flight-16-double-catch": {
@@ -13806,14 +13837,24 @@
  "starship-flight-16-countdown": {
   "added": "2026-12-17T03:42:09+00:00",
   "first": "2026-12-16T21:42:09+00:00",
-  "last_check": "2026-12-20T18:53:58+00:00",
+  "last_check": "2026-12-22T18:03:13+00:00",
   "link": "https://youtu.be/zGUsj1yECnQ",
-  "next": "Starship Flight 16 launch",
-  "next_date": "2026-12-18",
+  "next": "Rescheduled launch attempt",
+  "next_date": "2026-12-23",
   "niche": "SPACE",
   "one_line": "SpaceX began the countdown for Starship Flight 16 following regulatory approval.",
   "topic": "Starship Flight 16 countdown to launch",
-  "waves": []
+  "waves": [
+   {
+    "at": "2026-12-22T18:03:13+00:00",
+    "headline": "SpaceX postpones Starship flight 16 after pad leak halts countdown",
+    "kind": "other",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcGVzNXRaSndrcDJsZVN0NEtERlk3YW5ScEFwcG1Ocnk5U1JNQmRkekRic2xrZHBDdzZ1THFhaW92UFRCXzA2d1UtWEFZREJiWWtPbmNLSmJkQWczcndlaU1ESU1Tejc2TTc1c280SUhPZlc0V3dfeUZ1MkY5eVZNQnBtQWhHa2kxV0VyTmFFdnl2NC14dExSNDNwV0R2Wk1jTDNPR2RkeWhQcER30gGoAUFVX3lxTE1Qdi1FcWVSeF9VYnpUbEMzR3huQk1adW5BMTVtcjJ0UzhaSlkwYU9aWXhNSmVwVWx3eE1nanJpNFRlNm5JMG1aZVlxam91bXJmRXcyb3IxUTJLajNOQmJuOUk0MHExWWpTamwzdDdlaUxmSmtudC10Z1ZFV2ZNS2NYN2RNS1VBbFFOdDliOUJBVkpXdW1TQ0RGQWNmMTRvNnp6WjE3NVpnQg?oc=5",
+    "outlets": 4,
+    "size": 6,
+    "what": "SpaceX has officially scrubbed and delayed the Starship Flight 16 launch due to a detected pad leak during the countdown."
+   }
+  ]
  },
  "state-of-emergency-cyberattacks": {
   "added": "2026-12-16T12:49:54+00:00",
@@ -14466,12 +14507,12 @@
   "added": "2026-12-22T07:43:01+00:00",
   "first": "2026-12-22T00:55:01+00:00",
   "last_check": "2026-12-22T09:13:50+00:00",
-  "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBETzRMLUVSdXJfempMV0JOZVlQYTlZcVlHdGVmS1FGc1FyeVAtUlI2cGFVa1JPYlFWM1ozSVBhZF9mcWp2Z3pLb3pMNWVzNlRMUG4wVDZ6M2pEbms?oc=5",
-  "next": "Storm dissipation",
-  "next_date": "2026-12-24",
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPb1p5TFJMdnk5SFhBdVVzdGxTWnNxaE41RS1vWEc1SW01SmYzSWFOV2xqUktFMzF3UzhMTW9taFdibTBMeUQ5RGkyWXgzcDBjUHFVaGJTR1dwbzVGZVI4MllmQjl4dDRFSGthaWNINVVsbzd5a1ZGV1RtMWtjZEpUMTI1Qm1CTUxlSnczOWhSblVlWFE4dGlUMFhySG1mSGpoUXp1ekRQN0RzcDdDenc?oc=5",
+  "next": "power restoration updates",
+  "next_date": "2026-12-23",
   "niche": "WEATHER",
-  "one_line": "A massive winter storm has caused widespread power outages and flight cancellations across the US during the holiday travel rush.",
-  "topic": "US Winter Storm",
+  "one_line": "A massive winter storm has left hundreds of thousands without power across the US, causing widespread holiday travel disruptions.",
+  "topic": "US winter storm power outages",
   "waves": [
    {
     "at": "2026-12-22T09:13:50+00:00",
@@ -14785,7 +14826,7 @@
  "virginia-rockslide-i64": {
   "added": "2026-12-16T19:46:51+00:00",
   "first": "2026-12-16T15:04:55+00:00",
-  "last_check": "2026-12-20T18:53:58+00:00",
+  "last_check": "2026-12-22T18:03:13+00:00",
   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdjc0cFVEQldWM3daTGM3cEp2aUY2bWZmQi13ZzV4TkU1SjRtV3VMSFVJdUUtSkVlZk96Ry1pWGd3M2RiUjREN2dSSUhSMXFtOVF6ZzFXVmpHTjhzQVhYb0M0RXI3cVNhVl9zeTZpNlo4TEhkdFFJTHVOWEwtVThSYXBzbWNOSk4zQlEtUlBtdFBOLTN1NXpVOGVJYXJvY2E5aHNOTHlpTEpaRElQa0lXQnhsNlg4cTBuVmhoUi1pempjM0VWZDhyMnlNTTRacjBCakE?oc=5",
   "next": "debris clearance update",
   "next_date": "2026-12-18",
@@ -14802,6 +14843,15 @@
     "size": 8,
     "tg": "2026-12-18T00:54:13+00:00",
     "what": "Geologists and state officials announced that extended I-64 closures are expected on Afton Mountain following a massive rockslide."
+   },
+   {
+    "at": "2026-12-22T18:03:13+00:00",
+    "headline": "Spanberger announces early reopening of I-64 after Afton Mountain rockslide",
+    "kind": "other",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOODNJOUoxaUcyaERuUEJCRFE3eE9DTjl4MzZmcXE2UlM4a3JkNDRFa2xldXJVNnU1QW92Uy1KY2pQREFsN1FfRGV2dnNCU05GclJXUHV2VGNKUFdLQjhVbDE1bG55Z3plYWd4TTdKNktwZDdFa0FILWNvbHpLWjJXY1M2Tm9jMm96WDVqNEdBVlNyN0pxcnVrWTFDTmo4Uzlib2tqY1g0LUZOZHcwZWMw?oc=5",
+    "outlets": 2,
+    "size": 3,
+    "what": "Authorities have officially reopened I-64 following the cleanup of the major rockslide on Afton Mountain."
    }
   ]
  },

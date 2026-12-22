@@ -2812,40 +2812,6 @@
   "topic": "Baltic 128 catamaran yacht",
   "us": false
  },
- "baltic-dry-bulk-index-low": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -51,
-  "first_seen": "2026-12-15T17:57:22+00:00",
-  "headlines": [
-   "Baltic dry bulk index hits near two-week low on weaker rates across the board"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-15T17:57:22+00:00",
-  "latest": {
-   "link": "https://www.bairdmaritime.com/shipping/dry-cargo/bulkers/baltic-dry-bulk-index-hits-near-two-week-low-on-weaker-rates-across-the-board",
-   "published": "2026-12-15T17:21:34+00:00",
-   "title": "Baltic dry bulk index hits near two-week low on weaker rates across the board"
-  },
-  "link": "https://www.bairdmaritime.com/shipping/dry-cargo/bulkers/baltic-dry-bulk-index-hits-near-two-week-low-on-weaker-rates-across-the-board",
-  "names": [],
-  "one_line": "The Baltic dry bulk index dropped to a near two-week low due to weaker rates across all vessel segments.",
-  "recent": [
-   {
-    "published": "2026-12-15T17:21:34+00:00",
-    "source": "Baird Maritime",
-    "trade": true
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "Baird Maritime"
-  ],
-  "title": "Baltic dry bulk index hits near two-week low on weaker rates across the board",
-  "topic": "Baltic dry bulk index",
-  "us": false
- },
  "banderas-bay-rock-removal": {
   "alerted": null,
   "big_sent": false,
@@ -20712,42 +20678,6 @@
   "topic": "Sailboat cuts power in Lower Keys",
   "us": true
  },
- "khulna-pharmacy-owner-stabbing": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-15T17:57:22+00:00",
-  "brk_score": 10,
-  "eff": -51,
-  "first_seen": "2026-12-15T17:57:22+00:00",
-  "headlines": [
-   "Pharmacy owner stabbed to death inside shop in Khulna"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-15T17:57:22+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBUVlFnMmpnSVF0NkZYdXNIeFdVRlhRMkpEMVQ1aDhaVWxVQmNMNk1Qdkp4T1d0ZnpuWjBUVGFZdXZueVZhNnlGT2ZDcWF5OUdJejRseUtlWkNLelRuLUE?oc=5",
-   "published": "2026-12-15T15:43:24+00:00",
-   "title": "Pharmacy owner stabbed to death inside shop in Khulna"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBUVlFnMmpnSVF0NkZYdXNIeFdVRlhRMkpEMVQ1aDhaVWxVQmNMNk1Qdkp4T1d0ZnpuWjBUVGFZdXZueVZhNnlGT2ZDcWF5OUdJejRseUtlWkNLelRuLUE?oc=5",
-  "names": [],
-  "one_line": "A pharmacy owner was stabbed to death inside a shop in Khulna.",
-  "recent": [
-   {
-    "published": "2026-12-15T15:43:24+00:00",
-    "source": "Jagonews24",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "Jagonews24"
-  ],
-  "title": "Pharmacy owner stabbed to death inside shop in Khulna",
-  "topic": "Khulna pharmacy stabbing",
-  "us": false
- },
  "kien-hai-rescued-crew-visit": {
   "alerted": null,
   "big_sent": false,
@@ -22722,42 +22652,6 @@
   "title": "Long Island Fire Guts Government Building Housing Range Office and 12 Rooms",
   "topic": "Government building fire Andaman",
   "us": false
- },
- "louisiana-bridge-truck-crash": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-15T17:57:22+00:00",
-  "brk_score": 25,
-  "eff": -36,
-  "first_seen": "2026-12-15T17:57:22+00:00",
-  "headlines": [
-   "Two Pearland residents killed after truck plunges off Louisiana bridge"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-15T17:57:22+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQcUdRY2Q0UW5jZzZhZ0o0TXpYanJDcE8tTVBGNjU1LVh4NFhmSGsxNWMzOGtLRzcyTUlwSTJUTWY2SXRUaGVvYm5KNm1WN1U1LWtjQzV1djgyV1k2WkxVNVRjckYwbW1nVTRaY3BfUkE0djFLUWNxbl93SUhWaVh0YjJnZDFqUzRlNzlkczJuOWlNdkdQTm5aX00ydjNrVWdxdWE5NEpVM0lDbjB1RV9xM2hOdFJaalVhWTB0S2tpVQ?oc=5",
-   "published": "2026-12-15T12:25:23+00:00",
-   "title": "Two Pearland residents killed after truck plunges off Louisiana bridge"
-  },
-  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQcUdRY2Q0UW5jZzZhZ0o0TXpYanJDcE8tTVBGNjU1LVh4NFhmSGsxNWMzOGtLRzcyTUlwSTJUTWY2SXRUaGVvYm5KNm1WN1U1LWtjQzV1djgyV1k2WkxVNVRjckYwbW1nVTRaY3BfUkE0djFLUWNxbl93SUhWaVh0YjJnZDFqUzRlNzlkczJuOWlNdkdQTm5aX00ydjNrVWdxdWE5NEpVM0lDbjB1RV9xM2hOdFJaalVhWTB0S2tpVQ?oc=5",
-  "names": [],
-  "one_line": "Two Pearland residents were killed when their truck plunged off a Louisiana bridge.",
-  "recent": [
-   {
-    "published": "2026-12-15T12:25:23+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Two Pearland residents killed after truck plunges off Louisiana bridge",
-  "topic": "Louisiana bridge truck crash",
-  "us": true
  },
  "lower-keys-dog-rescue-us1": {
   "alerted": null,
@@ -25110,32 +25004,39 @@
   "breaking": false,
   "first_seen": "2026-12-22T13:58:48+00:00",
   "headlines": [
-   "Contractors halt MSC Baltic III wreck removal work in Canada as project nears completion"
+   "Contractors halt MSC Baltic III wreck removal work in Canada as project nears completion",
+   "Salvage of MSC Baltic III Suspended Due to Winter Conditions"
   ],
   "hot": null,
-  "last_seen": "2026-12-22T13:58:48+00:00",
+  "last_seen": "2026-12-22T18:03:13+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQMWhab0ZGT1FTOFVPRFE0dUV1aElaVG02X0NQdnEtck9RSEhRWm9EQmlBS2UyMVBiU3dkdzVkZTVLckhIYU9qaWo5LWRJTFdZejFuRWpZWFcyRHNHVTc3NU9RcFl3bVlDcTBfaFh5VU1QcVkwcUVqTXlrem0wc2x6SVFfVVB3QTNDQ01uTHBKVXNjdThOa3B3b1FhRGI4SHFTRGxFWlpXVUIwMzNWeXVhbmJZd0FsRE9ZV0dMaklkVS1DdXJwZE4xeVZCaG9EU000M1ZxRDR2X25HblpWQlN3SjhlQklGRGxDeUE?oc=5",
-   "published": "2026-12-22T13:57:57+00:00",
-   "title": "Contractors halt MSC Baltic III wreck removal work in Canada as project nears completion"
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTE5ydkJRNzEwQU1iMkpFSFZqaklrT3pkVk9jSmgwS1dvYjBPOHV5THRybXJITHpzN3RJekdWSmVNdG1wRC1qUzFfaHE1Nm5WSkRvelZ5cjZBVW5yN05GdzROX01TdXRCYTctVkJvOElsc0RQM2Z6el9hMkw1UEdZUUxRQ3lkSDljVkNxV2RjYTdhRXRNVkQzWHdtTVNaMXc5?oc=5",
+   "published": "2026-12-22T17:55:36+00:00",
+   "title": "Salvage of MSC Baltic III Suspended Due to Winter Conditions"
   },
-  "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQMWhab0ZGT1FTOFVPRFE0dUV1aElaVG02X0NQdnEtck9RSEhRWm9EQmlBS2UyMVBiU3dkdzVkZTVLckhIYU9qaWo5LWRJTFdZejFuRWpZWFcyRHNHVTc3NU9RcFl3bVlDcTBfaFh5VU1QcVkwcUVqTXlrem0wc2x6SVFfVVB3QTNDQ01uTHBKVXNjdThOa3B3b1FhRGI4SHFTRGxFWlpXVUIwMzNWeXVhbmJZd0FsRE9ZV0dMaklkVS1DdXJwZE4xeVZCaG9EU000M1ZxRDR2X25HblpWQlN3SjhlQklGRGxDeUE?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTE5ydkJRNzEwQU1iMkpFSFZqaklrT3pkVk9jSmgwS1dvYjBPOHV5THRybXJITHpzN3RJekdWSmVNdG1wRC1qUzFfaHE1Nm5WSkRvelZ5cjZBVW5yN05GdzROX01TdXRCYTctVkJvOElsc0RQM2Z6el9hMkw1UEdZUUxRQ3lkSDljVkNxV2RjYTdhRXRNVkQzWHdtTVNaMXc5?oc=5",
   "names": [
    "MSC Baltic III"
   ],
-  "one_line": "Contractors have paused the wreck removal of the MSC Baltic III in Canada as the project nears completion.",
+  "one_line": "Salvage operations for the MSC Baltic III have been suspended due to harsh winter weather conditions.",
   "recent": [
    {
     "published": "2026-12-22T13:57:57+00:00",
     "source": "www.rivieramm.com",
     "trade": false
+   },
+   {
+    "published": "2026-12-22T17:55:36+00:00",
+    "source": "The Maritime Executive",
+    "trade": false
    }
   ],
-  "score": 25,
+  "score": 45,
   "sources": [
-   "www.rivieramm.com"
+   "www.rivieramm.com",
+   "The Maritime Executive"
   ],
-  "title": "Contractors halt MSC Baltic III wreck removal work in Canada as project nears completion",
+  "title": "Salvage of MSC Baltic III Suspended Due to Winter Conditions",
   "topic": "MSC Baltic III salvage",
   "us": false
  },
@@ -26558,17 +26459,21 @@
    "Operator arrested after boat capsizes in New York Harbor, killing 2, including a baby, and injuring 12",
    "Boat operator expected to plead guilty in deadly New York Harbor capsizing",
    "New York Harbor Capsized Boat",
-   "Illegal immigrant ship captain sobs as he pleads guilty in boat crash that killed mom, 5-month-old baby in NY Harbor"
+   "Illegal immigrant ship captain sobs as he pleads guilty in boat crash that killed mom, 5-month-old baby in NY Harbor",
+   "Captain of boat that capsized in New York Harbor, killing mother and baby, pleads guilty to federal charges",
+   "Captain of boat that capsized in N.Y. Habor pleads guilty to federal charges"
   ],
   "hot": "new-york-harbor-boat-capsizing",
-  "last_seen": "2026-12-22T17:23:53+00:00",
+  "last_seen": "2026-12-22T18:03:13+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPekVRT09CdXFJcXRNTHJvbDVrWnZ4V1BvV20xSFowcERkdjVpRUdFSXVLV2tmUXFCRXN5NzNITHg4RHJDQWJBMEQ0ajk5RGRpX0F6LUdEckxfTVkxNkxJbzJob042cWpvellpYTVHTUlYd2lXdHRBdF9BTW40RFYzZXlHbmZ3LUtvdVdibHZ1WEhWbWthZlRLTzVZb0dPbVBJTzZIaTZpZ3lCRkdkdE5Nb1VqU3FqSjlBelc0Vi0xUDJsRjRWM0didElzVzFDUXZrVmF4U04wR0pjdFdFdS14Rnl6N3o1X09Wbnc?oc=5",
-   "published": "2026-12-22T17:07:00+00:00",
-   "title": "Illegal immigrant ship captain sobs as he pleads guilty in boat crash that killed mom, 5-month-old baby in NY Harbor"
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZlpHaDN6UjNxYU9sNlg5NXprckFQREJXWmpGaUFaXzQtTkdUUGIyU212c1haaVBaQnluWXdGMTJ3RGJaOVUtZ0tCdDh6VjhKaW5lUmlfX2duMEdPNElrZ0NuNk1FU1h1bHhPdlg1clpyV0JzUlREUHlicWRrQnlNbGMxNkdLLTRULXFCUk5PT1g1Si1zNmNTY3hR?oc=5",
+   "published": "2026-12-22T17:55:54+00:00",
+   "title": "Captain of boat that capsized in New York Harbor, killing mother and baby, pleads guilty to federal charges"
   },
   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPeXlGNEdIVVFjb2w0YW1DSWZpMFFxWjNUM3lDeHVqQ0NGZzNRc1NJdlZRRkRfRmhBWW10YXBjM0JmSFRJWGZsZFRKNWdEQklEUkNwNXRYeHVWc3VqWnBZQ2dneF9fLUJfckRpdFBtYmpoSkhNbmd0YUNaeGFub3JUVzhULXZrWWdLb0Q40gGQAUFVX3lxTE5jcmFLMEM2TjAyZWVOcDFBc01WV2tFZmx0TEhDak04S3hybEl3TkNiTU5JOGZudUxPQjM0ZkZFRGFlUlVjUy12a013RkhqbDh5d3JreFpYUjBybGNrOTNYQ1IzQnJmeFNDaDVNMWZkTXVVVHo3LU10dVZXZUxlckhITlFab3gzaGpnNkFveXI1eg?oc=5",
-  "names": [],
+  "names": [
+   "Manuel Hernandez"
+  ],
   "one_line": "Operator arrested after a boat capsizes in New York Harbor, killing two including an infant and injuring twelve.",
   "recent": [
    {
@@ -26585,13 +26490,24 @@
     "published": "2026-12-22T17:07:00+00:00",
     "source": "New York Post",
     "trade": false
+   },
+   {
+    "published": "2026-12-22T17:55:54+00:00",
+    "source": "CBS News",
+    "trade": false
+   },
+   {
+    "published": "2026-12-22T17:47:00+00:00",
+    "source": "CBS News",
+    "trade": false
    }
   ],
   "score": 85,
   "sources": [
    "ABC News - Breaking News, Latest News and Videos",
    "The Herald Journal",
-   "New York Post"
+   "New York Post",
+   "CBS News"
   ],
   "title": "Operator arrested after boat capsizes in New York Harbor, killing 2, including a baby, and injuring 12",
   "topic": "New York Harbor boat capsizing",
@@ -26964,42 +26880,6 @@
   "title": "WATCH VIDEO: Dense Fog Turns Uttar Pradesh Highways Into Accident Zones! Multiple Vehicles Collide In Greater Noida, 3 Killed In Unnao",
   "topic": "Noida fog collision",
   "us": false
- },
- "noordam-penguin-conservation-kangaroo-island": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -41,
-  "first_seen": "2026-12-15T17:57:22+00:00",
-  "headlines": [
-   "Noordam Crew Supports Penguin Conservation in South Australia"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-15T17:57:22+00:00",
-  "latest": {
-   "link": "https://cruiseindustrynews.com/cruise-news/2026/12/noordam-crew-supports-penguin-conservation-in-south-australia/",
-   "published": "2026-12-15T17:39:03+00:00",
-   "title": "Noordam Crew Supports Penguin Conservation in South Australia"
-  },
-  "link": "https://cruiseindustrynews.com/cruise-news/2026/12/noordam-crew-supports-penguin-conservation-in-south-australia/",
-  "names": [
-   "Noordam"
-  ],
-  "one_line": "Crew members from the cruise ship Noordam participated in penguin conservation work during a stop in South Australia.",
-  "recent": [
-   {
-    "published": "2026-12-15T17:39:03+00:00",
-    "source": "Cruise Industry News",
-    "trade": true
-   }
-  ],
-  "score": 20,
-  "sources": [
-   "Cruise Industry News"
-  ],
-  "title": "Noordam Crew Supports Penguin Conservation in South Australia",
-  "topic": "Noordam penguin conservation",
-  "us": true
  },
  "north-east-port-harbour-feature": {
   "alerted": null,
@@ -28508,40 +28388,6 @@
   "title": "Citation thrown out against Oklahoma woman shocked 3 times by Taser in traffic stop",
   "topic": "Traffic stop Taser citation dismissed",
   "us": true
- },
- "okotoks-impaired-driving-bail": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -51,
-  "first_seen": "2026-12-15T17:57:22+00:00",
-  "headlines": [
-   "Man charged in Okotoks impaired driving crash that killed 2 women granted $50K bail"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-15T17:57:22+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUHc4Q1UzSzgydjRabENBMEljMmFLdkVwSXo2ZmFZdEZScnBpYXZ3SDhhT1FXY3pHOUlSUTJRNFE0Ylh3Y093ZzJGYlNKZ1VTUGhzOV9rd0Z1dTV6Y0tHZnRmUGNvVTRpYUMxS20wLWN1bHJXQkVzdEhDWEc4M1BDeUpFRW92QmhkQl9JazAyZ3lGZ1lPem5KVkRLLXRkcTNRYnJ1dmY4SmZ6NkVLWnc?oc=5",
-   "published": "2026-12-15T16:07:37+00:00",
-   "title": "Man charged in Okotoks impaired driving crash that killed 2 women granted $50K bail"
-  },
-  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUHc4Q1UzSzgydjRabENBMEljMmFLdkVwSXo2ZmFZdEZScnBpYXZ3SDhhT1FXY3pHOUlSUTJRNFE0Ylh3Y093ZzJGYlNKZ1VTUGhzOV9rd0Z1dTV6Y0tHZnRmUGNvVTRpYUMxS20wLWN1bHJXQkVzdEhDWEc4M1BDeUpFRW92QmhkQl9JazAyZ3lGZ1lPem5KVkRLLXRkcTNRYnJ1dmY4SmZ6NkVLWnc?oc=5",
-  "names": [],
-  "one_line": "A man charged in an Okotoks impaired driving crash that killed two women was granted $50,000 bail.",
-  "recent": [
-   {
-    "published": "2026-12-15T16:07:37+00:00",
-    "source": "CTV News",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "CTV News"
-  ],
-  "title": "Man charged in Okotoks impaired driving crash that killed 2 women granted $50K bail",
-  "topic": "Okotoks impaired driving crash",
-  "us": false
  },
  "old-bethpage-commercial-building-fire": {
   "alerted": null,
@@ -37921,20 +37767,22 @@
    "New Titanic exhibition set to launch on Liverpool’s waterfront",
    "Titanic Belfast: An Ever-Evolving Visitor Experience",
    "Mayo’s Mary Robinson to headline International Salon at Titanic Belfast",
-   "Titanic: An Immersive Voyage"
+   "Titanic: An Immersive Voyage",
+   "Local 10 goes inside Titanic: The Exhibition, bringing history to life in Miami",
+   "Take a look inside Miami's immersive Titanic exhibition"
   ],
   "hot": null,
-  "last_seen": "2026-12-22T08:34:50+00:00",
+  "last_seen": "2026-12-22T18:03:13+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPS0l3NHZMeUhVRzJSNG02VV9zRVNSVVN2Vm9wdFRNM1JzM3lZN1FzQUpUWlBzd2RoMjU3bjVnRy0wV3JQdl9yMW5mN2pwS3NxXzNoVnctNE15NFV0X0J3QlRvTnlDWXF1Njl1a2c3dkplbWtkLUdqdlpHTF9qaHVTeXp1R2htRk5KMW1uMXBOUEJUVGdja252c2dkSW9HbUVRdnNmd0lKcTlqd2s?oc=5",
-   "published": "2026-12-22T08:30:00+00:00",
-   "title": "Mayo’s Mary Robinson to headline International Salon at Titanic Belfast"
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPc19FWXNPalBnb1BRR19NdEYtaUl2SmI2YTZqOW9xWjgyOTRORExvUVBaVVJ4RU44ODNJd0h6S0lOemxtN2Jxa2xTbzBabG02Sm9ueTV3eVJqYU1qY2NSSUJvZHB1SC1nOWZGWTIxNWh0M3dMOC0yU040OXpJRFFLU2dZR29wX0FhQ0stSFRNbV9VQ3I3WThOMjBXU29mN0RPUXFycHozOWFEc0Q3cGh5YWhmWkVMdElGOWg0LUNnWDFHdw?oc=5",
+   "published": "2026-12-22T17:55:05+00:00",
+   "title": "Local 10 goes inside Titanic: The Exhibition, bringing history to life in Miami"
   },
-  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUzh4QXdjazA1cnFsenhqTTk2XzZUallhZE1VZ3BSbGpBajRNd3R2OUFIaGZkbDQ2eXJ3dHd1amxnNFdPalVVX0NONTNKU21meWlkTVhFcnJLTmpvQU9iaTVFWXJqYlJoclpFSTBvTHczQ3V0Ui13N2NibmhrNC1XRkFkblJDaXQ4NW5fcDVpcmRCLWJ4WHY0NzJ0b2E5bDJGREE3RzFoSnpXdw?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPc19FWXNPalBnb1BRR19NdEYtaUl2SmI2YTZqOW9xWjgyOTRORExvUVBaVVJ4RU44ODNJd0h6S0lOemxtN2Jxa2xTbzBabG02Sm9ueTV3eVJqYU1qY2NSSUJvZHB1SC1nOWZGWTIxNWh0M3dMOC0yU040OXpJRFFLU2dZR29wX0FhQ0stSFRNbV9VQ3I3WThOMjBXU29mN0RPUXFycHozOWFEc0Q3cGh5YWhmWkVMdElGOWg0LUNnWDFHdw?oc=5",
   "names": [
    "Mary Robinson"
   ],
-  "one_line": "A new Titanic exhibition is opening on the Liverpool waterfront.",
+  "one_line": "An immersive Titanic exhibition has opened in Miami, showcasing historical artifacts and stories.",
   "recent": [
    {
     "published": "2026-12-22T06:04:02+00:00",
@@ -37942,25 +37790,31 @@
     "trade": false
    },
    {
-    "published": "2026-12-21T20:40:11+00:00",
-    "source": "blooloop",
-    "trade": false
-   },
-   {
     "published": "2026-12-22T08:30:00+00:00",
     "source": "The Mayo News",
     "trade": false
+   },
+   {
+    "published": "2026-12-22T17:55:05+00:00",
+    "source": "WPLG Local 10",
+    "trade": false
+   },
+   {
+    "published": "2026-12-22T17:53:45+00:00",
+    "source": "WPLG Local 10",
+    "trade": false
    }
   ],
-  "score": 30,
+  "score": 40,
   "sources": [
    "Insider Media Ltd",
    "blooloop",
-   "The Mayo News"
+   "The Mayo News",
+   "WPLG Local 10"
   ],
-  "title": "New Titanic exhibition set to launch on Liverpool’s waterfront",
+  "title": "Local 10 goes inside Titanic: The Exhibition, bringing history to life in Miami",
   "topic": "Titanic exhibition launch",
-  "us": false
+  "us": true
  },
  "titanic-historian-myth-busting": {
   "alerted": null,
