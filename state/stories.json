@@ -4458,40 +4458,6 @@
   "topic": "Submarine and tanker collision",
   "us": true
  },
- "britoil-acquires-seacor-marine": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -42,
-  "first_seen": "2026-12-15T13:55:08+00:00",
-  "headlines": [
-   "Britoil to Acquire SEACOR Marine in $500M Deal"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-15T13:55:08+00:00",
-  "latest": {
-   "link": "https://www.marinelink.com/news/britoil-acquire-seacor-marine-m-deal-545077",
-   "published": "2026-12-15T13:20:19+00:00",
-   "title": "Britoil to Acquire SEACOR Marine in $500M Deal"
-  },
-  "link": "https://www.marinelink.com/news/britoil-acquire-seacor-marine-m-deal-545077",
-  "names": [],
-  "one_line": "Britoil has agreed to acquire SEACOR Marine in an all-cash transaction valued at approximately $502 million.",
-  "recent": [
-   {
-    "published": "2026-12-15T13:20:19+00:00",
-    "source": "MarineLink",
-    "trade": true
-   }
-  ],
-  "score": 20,
-  "sources": [
-   "MarineLink"
-  ],
-  "title": "Britoil to Acquire SEACOR Marine in $500M Deal",
-  "topic": "Seacor Marine acquisition",
-  "us": true
- },
  "broadwater-county-search-rescue-boat": {
   "alerted": null,
   "big_sent": false,
@@ -5597,6 +5563,39 @@
   ],
   "title": "Part of Cancun left without power after heavy rain collapses set of high-voltage poles",
   "topic": "Cancun power pole collapse",
+  "us": false
+ },
+ "cancun-road-crash": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-22T13:58:48+00:00",
+  "headlines": [
+   "Two die at scene in fatal rear end crash in Cancun"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-22T13:58:48+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdjFfWXJBbnpQemYtd2FzZDlWVFM4SUFZRzg2S2g4cS15VlJ5UFNUMTNqLUFjVnVsUmFfTTA1dWlIUUVjNTVvaXRUdnFiQy1TcmxiUENXUmxYNV8tRXVaeEI0dGZfakJtTG1pMHotVXRmd3FFOUhXd0ZxUG16aEdoSEtYb24tWW9oZXR1NGpPZnM3WTdF?oc=5",
+   "published": "2026-12-22T13:53:20+00:00",
+   "title": "Two die at scene in fatal rear end crash in Cancun"
+  },
+  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdjFfWXJBbnpQemYtd2FzZDlWVFM4SUFZRzg2S2g4cS15VlJ5UFNUMTNqLUFjVnVsUmFfTTA1dWlIUUVjNTVvaXRUdnFiQy1TcmxiUENXUmxYNV8tRXVaeEI0dGZfakJtTG1pMHotVXRmd3FFOUhXd0ZxUG16aEdoSEtYb24tWW9oZXR1NGpPZnM3WTdF?oc=5",
+  "names": [],
+  "one_line": "Two people died in a fatal rear-end road collision in Cancun.",
+  "recent": [
+   {
+    "published": "2026-12-22T13:53:20+00:00",
+    "source": "Riviera Maya News",
+    "trade": false
+   }
+  ],
+  "score": 0,
+  "sources": [
+   "Riviera Maya News"
+  ],
+  "title": "Two die at scene in fatal rear end crash in Cancun",
+  "topic": "Cancun road crash",
   "us": false
  },
  "cannigione-boat-crashes-rocks": {
@@ -10940,43 +10939,6 @@
   "topic": "Deep sea robots abyss discovery",
   "us": false
  },
- "deepocean-charters-subsea-vessel": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -47,
-  "first_seen": "2026-12-15T13:55:08+00:00",
-  "headlines": [
-   "DeepOcean Charters Subsea Vessel for Asia-Pacific Operations"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-15T13:55:08+00:00",
-  "latest": {
-   "link": "https://www.marinelink.com/news/deepocean-charters-subsea-vessel-545078",
-   "published": "2026-12-15T13:26:21+00:00",
-   "title": "DeepOcean Charters Subsea Vessel for Asia-Pacific Operations"
-  },
-  "link": "https://www.marinelink.com/news/deepocean-charters-subsea-vessel-545078",
-  "names": [
-   "Deep Orca",
-   "Challenger"
-  ],
-  "one_line": "DeepOcean has chartered a subsea construction and diving support vessel to expand Asia-Pacific operations.",
-  "recent": [
-   {
-    "published": "2026-12-15T13:26:21+00:00",
-    "source": "MarineLink",
-    "trade": true
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "MarineLink"
-  ],
-  "title": "DeepOcean Charters Subsea Vessel for Asia-Pacific Operations",
-  "topic": "Subsea vessel charter",
-  "us": false
- },
  "deepwater-horizon-health-risks": {
   "alerted": null,
   "big_sent": false,
@@ -12475,40 +12437,6 @@
   ],
   "title": "Ellipal’s Titan PQC Upgrade Uses Quantum-safe Keys Offline In 2027",
   "topic": "Ellipal Titan Pqc crypto upgrade",
-  "us": false
- },
- "emerald-nuclear-appoints-vard-veteran": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -52,
-  "first_seen": "2026-12-15T13:55:08+00:00",
-  "headlines": [
-   "Emerald Nuclear Appoints VARD Veteran as Norway Chief"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-15T13:55:08+00:00",
-  "latest": {
-   "link": "https://www.marinelink.com/news/emerald-nuclear-appoints-vard-veteran-545079",
-   "published": "2026-12-15T13:34:15+00:00",
-   "title": "Emerald Nuclear Appoints VARD Veteran as Norway Chief"
-  },
-  "link": "https://www.marinelink.com/news/emerald-nuclear-appoints-vard-veteran-545079",
-  "names": [],
-  "one_line": "Emerald Nuclear appoints a new managing director for its Norwegian operations to develop nuclear ship propulsion.",
-  "recent": [
-   {
-    "published": "2026-12-15T13:34:15+00:00",
-    "source": "MarineLink",
-    "trade": true
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "MarineLink"
-  ],
-  "title": "Emerald Nuclear Appoints VARD Veteran as Norway Chief",
-  "topic": "Nuclear propulsion for ships",
   "us": false
  },
  "emerald-yacht-cruises-expansion": {
@@ -14326,34 +14254,6 @@
   "topic": "Gabriel House deadly fire charges",
   "us": true
  },
- "galena-area-residence-fire": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "eff": -62,
-  "first_seen": "2026-12-15T13:55:08+00:00",
-  "headlines": [
-   "Authorities: Galena-area fire damages residence, kills dog"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-15T13:55:08+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcEhMQXhrVXVjckp5WXV3Z0VKT3hhZVl0a2NzckVUR3prRUNfUThNT19rcElObjhMTklDVGZpU0JETGJ1NmRVQU5YUEcta2NLODlaenJFczZPUkhGbXZBQWxHMVcwVUtGd2pYNTBiQ0hXbWM4eVZpQXJRWXVxdWlqNWxUaVhIUkpwWkFUV0JEMkhrMzFTRjJ5Q18yYUo?oc=5",
-   "published": "2026-12-14T22:15:00+00:00",
-   "title": "Authorities: Galena-area fire damages residence, kills dog"
-  },
-  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcEhMQXhrVXVjckp5WXV3Z0VKT3hhZVl0a2NzckVUR3prRUNfUThNT19rcElObjhMTklDVGZpU0JETGJ1NmRVQU5YUEcta2NLODlaenJFczZPUkhGbXZBQWxHMVcwVUtGd2pYNTBiQ0hXbWM4eVZpQXJRWXVxdWlqNWxUaVhIUkpwWkFUV0JEMkhrMzFTRjJ5Q18yYUo?oc=5",
-  "names": [],
-  "one_line": "A residential fire near Galena caused severe damage and killed a dog.",
-  "recent": [],
-  "score": 0,
-  "sources": [
-   "TelegraphHerald.com"
-  ],
-  "title": "Authorities: Galena-area fire damages residence, kills dog",
-  "topic": "Galena area house fire",
-  "us": true
- },
  "gambia-migrants-day-memorial": {
   "alerted": null,
   "big_sent": false,
@@ -15887,42 +15787,6 @@
   "topic": "Harbor pilots in busy ports",
   "us": true
  },
- "harmony-of-the-seas-family-vacation": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -47,
-  "first_seen": "2026-12-15T13:55:08+00:00",
-  "headlines": [
-   "Royal Caribbean Harmony of the Seas #family #vacation #fyp"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-15T13:55:08+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdkVtSXJBLUx2RDM3T0IxQ2liZDFoemF1Vmw4NWpVNXlGYTlSaTBLcGxDNUhwUEZXam5ZZFJSV1FnYkhWSGtfZjNwMl8zMzgwOXRHS0E5TWViRkxhaFhMNHpNcExSTTEzNnNfcndjSWhBa25FNEFJM1NDZk1UTHN0YUI3X25BZUtDX0ZZelc1UjVpakd1ejN6a2Y4dEJ4cTRBYklELUUxTDIxd3p6dXBYRkRCY0lZbGoxQk40eXI2em1yZw?oc=5",
-   "published": "2026-12-15T04:46:55+00:00",
-   "title": "Royal Caribbean Harmony of the Seas #family #vacation #fyp"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdkVtSXJBLUx2RDM3T0IxQ2liZDFoemF1Vmw4NWpVNXlGYTlSaTBLcGxDNUhwUEZXam5ZZFJSV1FnYkhWSGtfZjNwMl8zMzgwOXRHS0E5TWViRkxhaFhMNHpNcExSTTEzNnNfcndjSWhBa25FNEFJM1NDZk1UTHN0YUI3X25BZUtDX0ZZelc1UjVpakd1ejN6a2Y4dEJ4cTRBYklELUUxTDIxd3p6dXBYRkRCY0lZbGoxQk40eXI2em1yZw?oc=5",
-  "names": [
-   "Harmony of the Seas"
-  ],
-  "one_line": "A short video showcases a family vacation aboard the cruise ship Harmony of the Seas.",
-  "recent": [
-   {
-    "published": "2026-12-15T04:46:55+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Royal Caribbean Harmony of the Seas #family #vacation #fyp",
-  "topic": "Harmony of the Seas vacation",
-  "us": true
- },
  "harpers-ferry-snow-tubing-expansion": {
   "alerted": null,
   "big_sent": false,
@@ -16168,42 +16032,6 @@
   "title": "Hazleton Camera Club names November competition winners",
   "topic": "Hazleton Camera Club winners",
   "us": true
- },
- "hc-directs-igp-coast-guard-missing-person": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -52,
-  "first_seen": "2026-12-15T13:55:08+00:00",
-  "headlines": [
-   "HC directs IGP, Coast Guard to produce missing Miraj Sheikh by Jan 14"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-15T13:55:08+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9QZ3psWVdIT05nR0d1U2duOEZwVnpZUC01bUNVNWVOOTMyTkVWVFdKMEREbXVZeWJscXlzaVpCYk1pUUwweWhtQm54YjAwNUJaZE1JejRDQ0pLdVRLdlE?oc=5",
-   "published": "2026-12-15T06:51:30+00:00",
-   "title": "HC directs IGP, Coast Guard to produce missing Miraj Sheikh by Jan 14"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9QZ3psWVdIT05nR0d1U2duOEZwVnpZUC01bUNVNWVOOTMyTkVWVFdKMEREbXVZeWJscXlzaVpCYk1pUUwweWhtQm54YjAwNUJaZE1JejRDQ0pLdVRLdlE?oc=5",
-  "names": [
-   "Miraj Sheikh"
-  ],
-  "one_line": "The High Court directed authorities including the Coast Guard to produce a missing individual by January 14.",
-  "recent": [
-   {
-    "published": "2026-12-15T06:51:30+00:00",
-    "source": "Jagonews24",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "Jagonews24"
-  ],
-  "title": "HC directs IGP, Coast Guard to produce missing Miraj Sheikh by Jan 14",
-  "topic": "High Court missing person directive",
-  "us": false
  },
  "hd-hyundai-philippine-shipyard": {
   "alerted": null,
@@ -25558,6 +25386,41 @@
   "title": "MSC Armonia Passengers Stranded on Island Describe Panic, Injuries",
   "topic": "MSC Armonia passengers stranded",
   "us": true
+ },
+ "msc-baltic-iii-salvage": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-22T13:58:48+00:00",
+  "headlines": [
+   "Contractors halt MSC Baltic III wreck removal work in Canada as project nears completion"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-22T13:58:48+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQMWhab0ZGT1FTOFVPRFE0dUV1aElaVG02X0NQdnEtck9RSEhRWm9EQmlBS2UyMVBiU3dkdzVkZTVLckhIYU9qaWo5LWRJTFdZejFuRWpZWFcyRHNHVTc3NU9RcFl3bVlDcTBfaFh5VU1QcVkwcUVqTXlrem0wc2x6SVFfVVB3QTNDQ01uTHBKVXNjdThOa3B3b1FhRGI4SHFTRGxFWlpXVUIwMzNWeXVhbmJZd0FsRE9ZV0dMaklkVS1DdXJwZE4xeVZCaG9EU000M1ZxRDR2X25HblpWQlN3SjhlQklGRGxDeUE?oc=5",
+   "published": "2026-12-22T13:57:57+00:00",
+   "title": "Contractors halt MSC Baltic III wreck removal work in Canada as project nears completion"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQMWhab0ZGT1FTOFVPRFE0dUV1aElaVG02X0NQdnEtck9RSEhRWm9EQmlBS2UyMVBiU3dkdzVkZTVLckhIYU9qaWo5LWRJTFdZejFuRWpZWFcyRHNHVTc3NU9RcFl3bVlDcTBfaFh5VU1QcVkwcUVqTXlrem0wc2x6SVFfVVB3QTNDQ01uTHBKVXNjdThOa3B3b1FhRGI4SHFTRGxFWlpXVUIwMzNWeXVhbmJZd0FsRE9ZV0dMaklkVS1DdXJwZE4xeVZCaG9EU000M1ZxRDR2X25HblpWQlN3SjhlQklGRGxDeUE?oc=5",
+  "names": [
+   "MSC Baltic III"
+  ],
+  "one_line": "Contractors have paused the wreck removal of the MSC Baltic III in Canada as the project nears completion.",
+  "recent": [
+   {
+    "published": "2026-12-22T13:57:57+00:00",
+    "source": "www.rivieramm.com",
+    "trade": false
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "www.rivieramm.com"
+  ],
+  "title": "Contractors halt MSC Baltic III wreck removal work in Canada as project nears completion",
+  "topic": "MSC Baltic III salvage",
+  "us": false
  },
  "msc-frontier-class-newbuilds": {
   "alerted": null,
@@ -39725,42 +39588,6 @@
   ],
   "title": "female fallen but not injured in rome ga, Rome GA",
   "topic": "Elderly woman fall in Troy NY",
-  "us": true
- },
- "truman-parkway-wrong-way-crash": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-15T13:55:08+00:00",
-  "brk_score": 0,
-  "eff": -62,
-  "first_seen": "2026-12-15T13:55:08+00:00",
-  "headlines": [
-   "Wrong-way driver reported in 3-car Truman Parkway crash, EMS says"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-15T13:55:08+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTXlITEE2NUc0QkVxSGdKM1JIOVdaelA0bWFFc3AyRDl0TUkxQXhKTU9lbUxBRHBfUmVnQ0ZJM0h4NUNSWlhPak1zV1dMRkZmS2FacVR2ZW9RSkxsT05UZUE3SzlNMEdRMGNoM2g4V0VPSGFTUGtkaGFGMm5WLXpEQzAwMFJhMTU1ZlRHVlJGeHBxa0JDVUZublV4UGhEM3c3RFFSTjlldDVHOWtud2c?oc=5",
-   "published": "2026-12-15T05:41:43+00:00",
-   "title": "Wrong-way driver reported in 3-car Truman Parkway crash, EMS says"
-  },
-  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTXlITEE2NUc0QkVxSGdKM1JIOVdaelA0bWFFc3AyRDl0TUkxQXhKTU9lbUxBRHBfUmVnQ0ZJM0h4NUNSWlhPak1zV1dMRkZmS2FacVR2ZW9RSkxsT05UZUE3SzlNMEdRMGNoM2g4V0VPSGFTUGtkaGFGMm5WLXpEQzAwMFJhMTU1ZlRHVlJGeHBxa0JDVUZublV4UGhEM3c3RFFSTjlldDVHOWtud2c?oc=5",
-  "names": [],
-  "one_line": "A wrong-way driver caused a three-car crash on Truman Parkway.",
-  "recent": [
-   {
-    "published": "2026-12-15T05:41:43+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 0,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Wrong-way driver reported in 3-car Truman Parkway crash, EMS says",
-  "topic": "Truman Parkway crash",
   "us": true
  },
  "tulum-market-drive-by-shooting": {

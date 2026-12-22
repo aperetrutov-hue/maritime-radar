@@ -1,5 +1,5 @@
 {
- "ai_calls": 327,
+ "ai_calls": 328,
  "alerts": [],
  "blocked": [
   {
@@ -1266,6 +1266,20 @@
    "story": "berlin-route-9-crash",
    "title": "‘Serious injuries’ reported in tanker crash on Route 9 in Berlin",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "cancun-road-crash",
+   "title": "Two die at scene in fatal rear end crash in Cancun",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "msc-baltic-iii-salvage",
+   "title": "Contractors halt MSC Baltic III wreck removal work in Canada as project nears completion",
+   "us": false
   }
  ],
  "morning_sent": true,
