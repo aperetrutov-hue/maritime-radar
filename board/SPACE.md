@@ -1,17 +1,17 @@
-# News board — Tue 22 Dec 22:58 Vilnius
+# News board — Tue 22 Dec 23:28 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## SPACE
 - **98** 🇺🇸 🎥 **SpaceX Starship Flight 16 launch and booster catch** — SpaceX successfully launched Starship Flight 16 and achieved a booster catch during the test mission.
   - Angle: SpaceX Launches Starship Flight 16 And Successfully Catches Booster · Show: rocket launch booster catch · Next: Starship Flight 17 test window
-  - 34 outlets · first report 43 h ago · YT best: What about it!? 409K in 1.3h · [news](https://news.google.com/rss/articles/CBMirwFBVV95cUxPZjJWemYtY19kbTkyUkdDX1pudE45Zm1OeVF1eVdoX1EwMnJRS0V4OVhFYWtJcTlUcVpobktmYlNSaUNhZzY1V0RBRVFKYlJZX21kWkZhLXBsUjFndHdVR05ZaTE3ekFLVlBES3pSSXk3SUNQTGU1bk5SM0RyZWdYU0xDR19jR0VNcktKZE9KVkl3djByZXBQbUYyZm80bFozVVRkZkNCeTZzdWlLNG1B?oc=5)
+  - 34 outlets · first report 44 h ago · YT best: What about it!? 409K in 1.3h · [news](https://news.google.com/rss/articles/CBMirwFBVV95cUxPZjJWemYtY19kbTkyUkdDX1pudE45Zm1OeVF1eVdoX1EwMnJRS0V4OVhFYWtJcTlUcVpobktmYlNSaUNhZzY1V0RBRVFKYlJZX21kWkZhLXBsUjFndHdVR05ZaTE3ekFLVlBES3pSSXk3SUNQTGU1bk5SM0RyZWdYU0xDR19jR0VNcktKZE9KVkl3djByZXBQbUYyZm80bFozVVRkZkNCeTZzdWlLNG1B?oc=5)
 - **86** 🇺🇸 🎥 **SpaceX Starship Flight 16 launch attempt** — SpaceX prepared for the Starship Flight 16 launch and booster catch attempt.
   - Angle: SpaceX Starship Flight 16 launch and booster catch attempt · Show: rocket launch broadcast · Next: Launch retry
-  - 0 outlets · first report 46 h ago · YT best: Associated Press 151K in 9.7h · [news](https://youtu.be/HP8cnsgYsn8)
+  - 0 outlets · first report 47 h ago · YT best: Associated Press 151K in 9.7h · [news](https://youtu.be/HP8cnsgYsn8)
 - **86** 🇺🇸 🎥 **SpaceX Starship Flight 16 launch attempt** — SpaceX prepares for historic Starship Flight 16 launch and booster catch attempt.
   - Angle: SPACEX LAUNCHES STARSHIP FLIGHT 16 - Launch & Booster Catch Attempt · Show: Starship launch live · Next: Starship Flight 16 launch
-  - 0 outlets · first report 46 h ago · YT best: NASASpaceflight 876K in 2.7h · [news](https://youtu.be/HP8cnsgYsn8)
+  - 0 outlets · first report 47 h ago · YT best: NASASpaceflight 876K in 2.7h · [news](https://youtu.be/HP8cnsgYsn8)
 - **80** 🇺🇸 🎥 **SpaceX Starship Flight 16 fuel leak scrub** — A ground-side fuel leak halts the launch countdown for SpaceX's supersized Starship rocket during its historic 16th test flight.
   - Angle: Fuel Leak Halts Launch Countdown for SpaceX's Super-Sized Starship Rocket · Show: Starship rocket launchpad steam and fuel leak · Next: Starship launch retry
   - 4 outlets · first report 46 h ago · YT best: Spaceflight Now 288K in 8h · [news](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNb01jOGZkRVZ1VmtmWUtOV1phQ3o4SXVzUlc5cmdUNm9kSnFObDU5R2daYVFNdFpBbDVfczk2dDJuSzRmQ21wLXVya1REYWllZ3lxZkU1VVZnVG03aEhwNERCbG1YTkRiUFVtSGo1UW5YdXlSeDJJT3E1Ujl0ZTlxTUFiSjlnN2xpcnpsWV9mUzZRZDZNRFlfd1RiTE1SSWp6OVJ1U0NMcjdxWTZCc1Nsb2pSSDNCbERWTFE3ay1Oc3VpS3JkZ3lFQi1Uam9GemIzbDRLYjkwMUZQemtZa3AxUDBLb3h6R0JtbV9YZw?oc=5)
@@ -20,7 +20,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 3 outlets · first report 24 h ago · [news](https://www.cnn.com/2026/12/21/science/live-news/spacex-starship-flight-16-double-catch-attempt)
 - **51** 🇺🇸 **Ursid meteor shower and supermoon** — The Ursid meteor shower peaked alongside a Christmas supermoon in December 2026.
   - Angle: Ursid Meteor Shower Peaks With Christmas Supermoon · Show: night sky photos
-  - 20 outlets · first report 39 h ago · [news](https://news.google.com/rss/articles/CBMibEFVX3lxTFByRlZoU2dIcEF2NkV6VHJJaXlRWURBajczT2h3eGpiWUdWNFZQZWN1RFgxZFdVYlR5cFQ5WXlZeUZpU0Z6ZzJ5dHBkeHctWXA1UDc3LXRqclJkX2NtN1RYMHBDb2lMaEI4VnZ1TQ?oc=5)
+  - 20 outlets · first report 40 h ago · [news](https://news.google.com/rss/articles/CBMibEFVX3lxTFByRlZoU2dIcEF2NkV6VHJJaXlRWURBajczT2h3eGpiWUdWNFZQZWN1RFgxZFdVYlR5cFQ5WXlZeUZpU0Z6ZzJ5dHBkeHctWXA1UDc3LXRqclJkX2NtN1RYMHBDb2lMaEI4VnZ1TQ?oc=5)
 - **43** **NASA SOHO satellite UFO near sun** — NASA's SOHO satellite captures a glowing object near the sun, sparking alien speculation and space debris theories.
   - Angle: NASA Satellite Spots Mysterious Glowing Orb Near Sun · Show: NASA SOHO footage
   - 3 outlets · first report 35 h ago · [news](https://news.google.com/rss/articles/CBMiigFBVV95cUxOa002RTdzakw0NzVRTHdRVzhHazZENk9qcFREWnJqNE5SdTQ1eXF0QUt4V1BjbFNUdzJjWVlxbHczOXBKTmY5RW0zR0ktZmRNYnRaZTVST2lzSlZBQ3JraFdaLWN6cnRFdGhseGFKZ2p4NUpQWUJVYnZWQ0k5bktFa1c1MWNhejVLLWc?oc=5)
