@@ -1,5 +1,5 @@
 {
- "ai_calls": 200,
+ "ai_calls": 219,
  "alerts": [],
  "blocked": [
   {
@@ -76,6 +76,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "One killed in Houthi strike on Saudi Arabia's Jazan industrial port"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Marshall Islands flagged tanker struck in Strait of Hormuz; all five Indian seafarers aboard safe: Shipping Minister Sonowal"
   }
  ],
  "items": [
@@ -395,7 +400,7 @@
    "us": true
   }
  ],
- "morning_sent": false,
+ "morning_sent": true,
  "world_sent": [
   "sudan-gold-mine-collapse-43-dead",
   "asansol-chinakuri-coal-mine-explosion",
