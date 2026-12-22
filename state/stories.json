@@ -4829,18 +4829,20 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-22T18:12:40+00:00",
+  "brk_at": "2026-12-22T20:00:29+00:00",
   "brk_score": 65,
+  "checked_old": null,
   "first_seen": "2026-12-22T18:12:40+00:00",
   "headlines": [
-   "South Korean fishing vessel sinks after collision off Busan coast"
+   "South Korean fishing vessel sinks after collision off Busan coast",
+   "South Korean fishing boat sinks after collision near Busan, eight crew rescued [VIDEO]"
   ],
   "hot": null,
-  "last_seen": "2026-12-22T18:12:40+00:00",
+  "last_seen": "2026-12-22T20:00:29+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQN2ttYlZmVFlfX25QVk5uQXJDTzR4LXJIUDFfOFJobndZXzJZT2lOcUt6QmRsRl9OQ1hUOXgyYVhvZDg1WGRZY21iVzdpZzJ0UU1SY1FXblQyS3poUWJYQXl2SzhCYjFxa1pBejBZYnNDNGlYRGZBbkNUNC01aWI0WEx3Z3E1cGxaM1FCTUJ2LWIyTFVNVTJURmk3dzBLc3RKRDlOSA?oc=5",
-   "published": "2026-12-22T17:36:32+00:00",
-   "title": "South Korean fishing vessel sinks after collision off Busan coast"
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9TWlBJR19TYmV5VFJqOHNQdU1sSzJXUzR1UmpjdFhPaVk5ekphVW1yU3J0OGRCSHkzZ242azducTFTczN1MFlheHVhVEl6amRNVDhTaQ?oc=5",
+   "published": "2026-12-22T19:56:19+00:00",
+   "title": "South Korean fishing boat sinks after collision near Busan, eight crew rescued [VIDEO]"
   },
   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQN2ttYlZmVFlfX25QVk5uQXJDTzR4LXJIUDFfOFJobndZXzJZT2lOcUt6QmRsRl9OQ1hUOXgyYVhvZDg1WGRZY21iVzdpZzJ0UU1SY1FXblQyS3poUWJYQXl2SzhCYjFxa1pBejBZYnNDNGlYRGZBbkNUNC01aWI0WEx3Z3E1cGxaM1FCTUJ2LWIyTFVNVTJURmk3dzBLc3RKRDlOSA?oc=5",
   "names": [],
@@ -4850,11 +4852,17 @@
     "published": "2026-12-22T17:36:32+00:00",
     "source": "De Último Minuto",
     "trade": false
+   },
+   {
+    "published": "2026-12-22T19:56:19+00:00",
+    "source": "AzerNews",
+    "trade": false
    }
   ],
   "score": 65,
   "sources": [
-   "De Último Minuto"
+   "De Último Minuto",
+   "AzerNews"
   ],
   "title": "South Korean fishing vessel sinks after collision off Busan coast",
   "topic": "Fishing boat sinks Busan",
@@ -22979,6 +22987,39 @@
   "topic": "Marina suspends grounded vessel master",
   "us": false
  },
+ "marine-biology-snails": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-22T20:00:29+00:00",
+  "headlines": [
+   "These Snails Deliberately Choose How to Decorate Their Shells"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-22T20:00:29+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQlJkTDhNZUpBWWduclVrcFE4Z1F3MHpybTg2U2tMZ2YwcjUtUjdKRnY4YmFFQVNpcjlKeWk2Tlh6TlowMW11V2FzdzFRQ1JPLTNxR1BsS0lRaWlfY18yOW9ObWR0VkVGSURQdUoxaVpsQ1hwa3BGYTdjZU16anRZLWZydWg2UU5Ha0xXQ1Y5R0k2RERpbzdZUWJTWi1wOEJ3Z3FJRFZUN2RoZDRVckc5QlZ1UGw4LUl2b1I0eg?oc=5",
+   "published": "2026-12-22T15:35:29+00:00",
+   "title": "These Snails Deliberately Choose How to Decorate Their Shells"
+  },
+  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQlJkTDhNZUpBWWduclVrcFE4Z1F3MHpybTg2U2tMZ2YwcjUtUjdKRnY4YmFFQVNpcjlKeWk2Tlh6TlowMW11V2FzdzFRQ1JPLTNxR1BsS0lRaWlfY18yOW9ObWR0VkVGSURQdUoxaVpsQ1hwa3BGYTdjZU16anRZLWZydWg2UU5Ha0xXQ1Y5R0k2RERpbzdZUWJTWi1wOEJ3Z3FJRFZUN2RoZDRVckc5QlZ1UGw4LUl2b1I0eg?oc=5",
+  "names": [],
+  "one_line": "Researchers have observed snails deliberately selecting materials to decorate their shells.",
+  "recent": [
+   {
+    "published": "2026-12-22T15:35:29+00:00",
+    "source": "Gizmodo",
+    "trade": false
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "Gizmodo"
+  ],
+  "title": "These Snails Deliberately Choose How to Decorate Their Shells",
+  "topic": "Snail shell decoration",
+  "us": false
+ },
  "maritime-ferry-weather-cancellations": {
   "alerted": null,
   "big_sent": false,
@@ -28314,14 +28355,15 @@
   "breaking": false,
   "first_seen": "2026-12-22T11:31:24+00:00",
   "headlines": [
-   "ONE's First Methanol Dual-Fuel Containership Gets Its Name"
+   "ONE's First Methanol Dual-Fuel Containership Gets Its Name",
+   "ONE names first owned methanol dual-fuel containership"
   ],
   "hot": null,
-  "last_seen": "2026-12-22T11:31:24+00:00",
+  "last_seen": "2026-12-22T20:00:29+00:00",
   "latest": {
-   "link": "https://www.marinelink.com/news/ones-first-methanol-dualfuel-545268",
-   "published": "2026-12-22T11:00:41+00:00",
-   "title": "ONE's First Methanol Dual-Fuel Containership Gets Its Name"
+   "link": "https://www.bairdmaritime.com/shipping/boxships/one-methanol-dual-fuel-containership",
+   "published": "2026-12-22T19:37:53+00:00",
+   "title": "ONE names first owned methanol dual-fuel containership"
   },
   "link": "https://www.marinelink.com/news/ones-first-methanol-dualfuel-545268",
   "names": [
@@ -28333,11 +28375,17 @@
     "published": "2026-12-22T11:00:41+00:00",
     "source": "MarineLink",
     "trade": true
+   },
+   {
+    "published": "2026-12-22T19:37:53+00:00",
+    "source": "Baird Maritime",
+    "trade": true
    }
   ],
   "score": 30,
   "sources": [
-   "MarineLink"
+   "MarineLink",
+   "Baird Maritime"
   ],
   "title": "ONE's First Methanol Dual-Fuel Containership Gets Its Name",
   "topic": "Methanol ship naming",
@@ -37770,19 +37818,19 @@
   "eff": 25,
   "first_seen": "2026-12-21T19:22:44+00:00",
   "headlines": [
-   "Titanique’s Original Broadway Cast to Reunite for Big-Screen Adaptation of Céline Dion Musical",
    "Titaníque Broadway Cast To Reunite In London For 2027 Cinema Release",
    "\"Titanique\" Live Capture Movie in Works",
    "TITANIQUE coming to cinemas with original Broadway cast returning to film in London",
    "TITANIQUE – PRO-SHOT FILM – CINEMA RELEASE ANNOUNCED FOR 2027",
-   "Titaníque Broadway Cast Reunite in London to Film for Cinemas"
+   "Titaníque Broadway Cast Reunite in London to Film for Cinemas",
+   "\"Titanique\" Musical Coming To Cinema Screens"
   ],
   "hot": null,
-  "last_seen": "2026-12-22T17:43:26+00:00",
+  "last_seen": "2026-12-22T20:00:29+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1GVmFqVHdPdjg4TU0tNlhCM01XZkkxTVVaVXlKenBRa05DX2tsMXgtX2JCUTFTTUhoQmNOdUtwSUNuYk85UWlEUi1lZWtmRjNiUWMzVXd6UzZOclVreHhvU3Rldkk?oc=5",
-   "published": "2026-12-22T12:53:32+00:00",
-   "title": "\"Titanique\" Live Capture Movie in Works"
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE83U0dhX2M3M2ZLaTR4ZllTUWxUYXRiVDF4UXVfNDJKWDJYVjNOY0g2ckxaNk9xc1hqd2p2by1YaENmLXFuM0lZZDk5Z3JUM2ZPRExrR3h0ZUppNW9yVDBIVmFuTUtiSk9SUHhLLVN0ekUxUjdZQU5zVTFERnk?oc=5",
+   "published": "2026-12-22T16:30:38+00:00",
+   "title": "\"Titanique\" Musical Coming To Cinema Screens"
   },
   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1GVmFqVHdPdjg4TU0tNlhCM01XZkkxTVVaVXlKenBRa05DX2tsMXgtX2JCUTFTTUhoQmNOdUtwSUNuYk85UWlEUi1lZWtmRjNiUWMzVXd6UzZOclVreHhvU3Rldkk?oc=5",
   "names": [
@@ -37804,6 +37852,11 @@
     "published": "2026-12-22T09:31:48+00:00",
     "source": "West End Theatre",
     "trade": false
+   },
+   {
+    "published": "2026-12-22T16:30:38+00:00",
+    "source": "Dark Horizons",
+    "trade": false
    }
   ],
   "score": 30,
@@ -37815,7 +37868,8 @@
    "Sada Elbalad English",
    "West End Best Friend",
    "Theatre Fan",
-   "West End Theatre"
+   "West End Theatre",
+   "Dark Horizons"
   ],
   "title": "\"Titanique\" Live Capture Movie in Works",
   "topic": "Titanique live capture movie",

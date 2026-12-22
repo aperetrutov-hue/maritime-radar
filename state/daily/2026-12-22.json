@@ -1,5 +1,5 @@
 {
- "ai_calls": 405,
+ "ai_calls": 410,
  "alerts": [],
  "blocked": [
   {
@@ -2024,6 +2024,34 @@
    "score": 10,
    "story": "local-police-arrest",
    "title": "'Hands on' masseuse led police to his door because of what he did after birthday walk",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "busan-fishing-boat-sinking",
+   "title": "South Korean fishing boat sinks after collision near Busan, eight crew rescued [VIDEO]",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "marine-biology-snails",
+   "title": "These Snails Deliberately Choose How to Decorate Their Shells",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "titanique-live-capture-movie",
+   "title": "\"Titanique\" Musical Coming To Cinema Screens",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "one-green-naming",
+   "title": "ONE names first owned methanol dual-fuel containership",
    "us": false
   }
  ],

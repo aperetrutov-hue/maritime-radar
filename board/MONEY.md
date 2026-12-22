@@ -1,4 +1,4 @@
-# News board — Tue 22 Dec 21:30 Vilnius
+# News board — Tue 22 Dec 22:00 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -20,7 +20,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 30 outlets · first report 37 h ago · [news](https://news.google.com/rss/articles/CBMimAFBVV95cUxNQkhNSkZZbkpJV3l1MHI5VFY4c21oWjh3NzBaSDhSd3VkMzd0MGl6WUZPd0ozTmxKVHAzR0hYME5XWWZvZWFGTDd5VU5KNnFpUVBZRXY3dzZTVVVTanQ4djdTNlR4N3ZkNDBsVjNKMXJaS0RndjM4MlNUbl9QSXFwVDYxQUs1cVE4UDRtbzk4YXNrSTNncXFTN9IBngFBVV95cUxNX0ltY05DbnRDNldKNmlVUmZIalktVmwxNHZSbXRLdm1RWnEzTVdMZWtoaVpZNTNsNVpnUldnVVBsRXhFOVhuQ19wdWRhZWRvWEF5bTI4NkhVOXExdUNVb25RdEhfN2ZJQ0lwR0pfWk8tSEFKZUdBaHVMN29sNlpPaDR3ZHo3VGN6YnVkTmIwZnRyOGhhRU9RSVc4Sk4tZw?oc=5)
 - **47** 🇺🇸 **Bank of America BBB holiday scams warning** — Bank of America and the Better Business Bureau have issued warnings regarding holiday scams and double dip traps targeting consumers.
   - Angle: Bank of America and BBB Issue Urgent Warnings Against Holiday Toll Scams and 'Double Dip' Trap · Show: ATM and warning signs · Next: Consumer protection alerts
-  - 2 outlets · first report 45 h ago · [news](https://news.google.com/rss/articles/CBMikwFBVV95cUxOMnNCWFI3Uk1qbkpMNWRFYmp1TnFhdzYtWjBiZkNuWE8wOG1WV0pEQ1hYYk9YX0NTRExfWWV3c050SFNoRmN1RE9WQTRqdmdVOElpRVBJVGdOSnJJR0ZqenBfTE1NRlpyREctQTlWMFJJRDJLWGV2NnRxWWJUdWNjX3dTekI4dHdCaVdLbU13Ri1mVjQ?oc=5)
+  - 2 outlets · first report 46 h ago · [news](https://news.google.com/rss/articles/CBMikwFBVV95cUxOMnNCWFI3Uk1qbkpMNWRFYmp1TnFhdzYtWjBiZkNuWE8wOG1WV0pEQ1hYYk9YX0NTRExfWWV3c050SFNoRmN1RE9WQTRqdmdVOElpRVBJVGdOSnJJR0ZqenBfTE1NRlpyREctQTlWMFJJRDJLWGV2NnRxWWJUdWNjX3dTekI4dHdCaVdLbU13Ri1mVjQ?oc=5)
 - **43** 🇺🇸 **Bottle of bourbon sells at auction** — A rare bottle of bourbon sold for more than $115,000 at auction.
   - Angle: Bottle of Bourbon Sells for Over $115,000 at Auction · Show: rare bourbon bottle
   - 6 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMixgFBVV95cUxNMVhMVUpTNlpKWFFtM1VtN2ZuMFlXb2ktZG9oM3I4VGk0TGdMWW82R3NJXzh2VGpzZTM5X2owVGxydmo1cGVsWU5ydmxXQUI1Sk1QVEN5VlpnRXNsV3FpazB5azdtajEtOEpHbVNOQzRqUlRlYTVUTC1nbzkxUVlhd25SQllPYXZSQllPSFF1U3Vqc21qZ1EzUVVRM2kyTlRlV0tTSWJnSEx4dVFnVHJHQUI1VDdCRjB2SzFRVkZuTFFhaEkxMkE?oc=5)
