@@ -182,6 +182,7 @@ def quota_429(r):
         if any("PerDay" in str(v.get("quotaId", "")) for v in d.get("violations") or [] if isinstance(v, dict)): per_day = True
         m = re.fullmatch(r"([\d.]+)s", str(d.get("retryDelay") or ""))
         if m: wait = float(m.group(1))
+    if per_day and wait is not None: wait = max(wait, 600.0)  # a short delay next to a per-day limit would retry every run
     return per_day, wait
 
 def gemini(prompt, day):
