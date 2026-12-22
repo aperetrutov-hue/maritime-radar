@@ -1,5 +1,5 @@
 {
- "ai_calls": 64,
+ "ai_calls": 76,
  "alerts": [],
  "blocked": [
   {
@@ -291,13 +291,28 @@
    "story": "poland-coast-fog-warning",
    "title": "Orange fog warning on Poland's western coast: visibility risks, ferry travel advice and maritime safety",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 52,
+   "story": "quang-ngai-grounded-cargo-ship",
+   "title": "After more than 40 days of cargo ship being stranded, Quang Ngai province urgently requests rescue efforts.",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "social-media-post",
+   "title": "Judge orders release of woman arrested on the jet bridge at Seattle's airport",
+   "us": true
   }
  ],
  "morning_sent": false,
  "world_sent": [
   "sudan-gold-mine-collapse-43-dead",
   "asansol-chinakuri-coal-mine-explosion",
-  "air-ambulance-crash-nantucket-coast"
+  "air-ambulance-crash-nantucket-coast",
+  "washington-state-snowstorm-power-outages"
  ],
  "yt_searches": 0
 }
