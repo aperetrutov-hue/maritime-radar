@@ -1,5 +1,5 @@
 {
- "ai_calls": 89,
+ "ai_calls": 96,
  "alerts": [],
  "blocked": [
   {
@@ -344,6 +344,13 @@
    "score": 50,
    "story": "man-rescued-yacht-sinks-australia",
    "title": "Man rescued 9km off coast after yacht sinks in late-night emergency",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 38,
+   "story": "man-rescued-yacht-sinks-australia",
+   "title": "Yacht bound for Inskip sinks, single sailor rescued off Mooloolaba",
    "us": false
   }
  ],
