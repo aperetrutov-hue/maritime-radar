@@ -1,5 +1,5 @@
 {
- "ai_calls": 320,
+ "ai_calls": 321,
  "alerts": [],
  "blocked": [
   {
@@ -281,6 +281,11 @@
    "conf": 80,
    "reason": "Military buildup in Greenland by US and Denmark.",
    "title": "Greenland Wants Prosperity Payoff from US and Danish Military Buildup"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Russia Ferries Train Passengers to Occupied Crimea as Kerch Bridge Rail Section Undergoes Repairs"
   }
  ],
  "items": [
@@ -1206,6 +1211,27 @@
    "score": 40,
    "story": "statue-of-liberty-boat-capsizing",
    "title": "Manuel Hernandez expected to plead guilty in deadly Statue of Liberty boat capsizing",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "paintsville-kentucky-road-collision",
+   "title": "Kentucky man killed in crash with tanker",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "berlin-route-9-crash",
+   "title": "One dead after crash on Route 9 in Berlin",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 65,
+   "story": "new-york-harbor-boat-capsizing",
+   "title": "Boat operator expected to plead guilty in deadly New York Harbor capsizing",
    "us": true
   }
  ],
