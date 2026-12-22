@@ -1,4 +1,4 @@
-# News board — Tue 22 Dec 23:32 Vilnius
+# News board — Wed 23 Dec 00:07 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -14,7 +14,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 0 outlets · first report 47 h ago · YT best: NASASpaceflight 876K in 2.7h · [news](https://youtu.be/HP8cnsgYsn8)
 - **80** 🇺🇸 🎥 **SpaceX Starship Flight 16 fuel leak scrub** — A ground-side fuel leak halts the launch countdown for SpaceX's supersized Starship rocket during its historic 16th test flight.
   - Angle: Fuel Leak Halts Launch Countdown for SpaceX's Super-Sized Starship Rocket · Show: Starship rocket launchpad steam and fuel leak · Next: Starship launch retry
-  - 4 outlets · first report 46 h ago · YT best: Spaceflight Now 288K in 8h · [news](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNb01jOGZkRVZ1VmtmWUtOV1phQ3o4SXVzUlc5cmdUNm9kSnFObDU5R2daYVFNdFpBbDVfczk2dDJuSzRmQ21wLXVya1REYWllZ3lxZkU1VVZnVG03aEhwNERCbG1YTkRiUFVtSGo1UW5YdXlSeDJJT3E1Ujl0ZTlxTUFiSjlnN2xpcnpsWV9mUzZRZDZNRFlfd1RiTE1SSWp6OVJ1U0NMcjdxWTZCc1Nsb2pSSDNCbERWTFE3ay1Oc3VpS3JkZ3lFQi1Uam9GemIzbDRLYjkwMUZQemtZa3AxUDBLb3h6R0JtbV9YZw?oc=5)
+  - 4 outlets · first report 47 h ago · YT best: Spaceflight Now 288K in 8h · [news](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNb01jOGZkRVZ1VmtmWUtOV1phQ3o4SXVzUlc5cmdUNm9kSnFObDU5R2daYVFNdFpBbDVfczk2dDJuSzRmQ21wLXVya1REYWllZ3lxZkU1VVZnVG03aEhwNERCbG1YTkRiUFVtSGo1UW5YdXlSeDJJT3E1Ujl0ZTlxTUFiSjlnN2xpcnpsWV9mUzZRZDZNRFlfd1RiTE1SSWp6OVJ1U0NMcjdxWTZCc1Nsb2pSSDNCbERWTFE3ay1Oc3VpS3JkZ3lFQi1Uam9GemIzbDRLYjkwMUZQemtZa3AxUDBLb3h6R0JtbV9YZw?oc=5)
 - **78** 🇺🇸 🎥 **SpaceX Starship Flight 16 test flight** — SpaceX launched Starship Flight 16 on a test flight aiming for a double catch back at the pad.
   - Angle: SpaceX Starship Blasts Off on Test Flight Aiming for Double Catch · Show: Starship liftoff video · Next: Starship flight completion
   - 3 outlets · first report 25 h ago · [news](https://www.cnn.com/2026/12/21/science/live-news/spacex-starship-flight-16-double-catch-attempt)
@@ -23,4 +23,4 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 20 outlets · first report 40 h ago · [news](https://news.google.com/rss/articles/CBMibEFVX3lxTFByRlZoU2dIcEF2NkV6VHJJaXlRWURBajczT2h3eGpiWUdWNFZQZWN1RFgxZFdVYlR5cFQ5WXlZeUZpU0Z6ZzJ5dHBkeHctWXA1UDc3LXRqclJkX2NtN1RYMHBDb2lMaEI4VnZ1TQ?oc=5)
 - **43** **NASA SOHO satellite UFO near sun** — NASA's SOHO satellite captures a glowing object near the sun, sparking alien speculation and space debris theories.
   - Angle: NASA Satellite Spots Mysterious Glowing Orb Near Sun · Show: NASA SOHO footage
-  - 3 outlets · first report 35 h ago · [news](https://news.google.com/rss/articles/CBMiigFBVV95cUxOa002RTdzakw0NzVRTHdRVzhHazZENk9qcFREWnJqNE5SdTQ1eXF0QUt4V1BjbFNUdzJjWVlxbHczOXBKTmY5RW0zR0ktZmRNYnRaZTVST2lzSlZBQ3JraFdaLWN6cnRFdGhseGFKZ2p4NUpQWUJVYnZWQ0k5bktFa1c1MWNhejVLLWc?oc=5)
+  - 3 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMiigFBVV95cUxOa002RTdzakw0NzVRTHdRVzhHazZENk9qcFREWnJqNE5SdTQ1eXF0QUt4V1BjbFNUdzJjWVlxbHczOXBKTmY5RW0zR0ktZmRNYnRaZTVST2lzSlZBQ3JraFdaLWN6cnRFdGhseGFKZ2p4NUpQWUJVYnZWQ0k5bktFa1c1MWNhejVLLWc?oc=5)
