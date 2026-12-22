@@ -1,5 +1,5 @@
 {
- "ai_calls": 17,
+ "ai_calls": 18,
  "alerts": [],
  "blocked": [
   {
@@ -16,6 +16,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "IRGC Strikes Basra Shipping in Bid to Protect its Position in Iraq"
+  },
+  {
+   "conf": 70,
+   "reason": "Potential regional maritime security threat or debris incident in a sensitive area",
+   "title": "Maersk says container ship hit by debris off UAE"
   }
  ],
  "items": [
@@ -109,6 +114,13 @@
    "story": "flagstaff-lake-ice-rescue",
    "title": "Ice skater rescued from Flagstaff Lake after falling into water",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "antarctic-icebreaker-rescue",
+   "title": "Russian Icebreaker Helps Two Chinese Icebreakers Escape From Fast Ice",
+   "us": false
   }
  ],
  "morning_sent": false,
