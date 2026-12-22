@@ -1,4 +1,4 @@
-# News board — Tue 22 Dec 23:28 Vilnius
+# News board — Tue 22 Dec 23:32 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -120,9 +120,12 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **62** 🇺🇸 📹 **Private plane crash Austin family weather warning** — Investigators revealed pilots received severe weather warnings prior to the private plane crash that carried an Austin family.
   - Angle: Pilots were warned of 'nasty' weather before private plane crash with Austin family on board · Show: plane crash wreckage aftermath · Next: NTSB preliminary crash report
   - 2 outlets · first report 31 h ago · [news](https://news.google.com/rss/articles/CBMi7wFBVV95cUxQS2hlTXBnREJFYkUtVWFVYjRjckcyOEJFS0dHMGhmaFNfblB6TWNITjdkbDFXc0o2QlJCOUxINHBLZU1ybndsTzlYVVYyendJdV9XbmJrVmV6OEN4ZVRWelVQVHZaWVlSc1VLaVo2ZkhaWTgwTXlxTllEbVE2U0FmNFZRZ0hFZl8zMUZMcTRURFZ4dkczRUJMcC1KN1FreklZY0hualpRdnpHRXNGQzVkajN5VXM4Z3RGd041cWNTa3I4MzZIdXh1MlZvRjRYeWxMWFRYQjRieERaVlp4SkN4eG1ydS1RNTl0TkNWdWRPVdIB9wFBVV95cUxQYVJ3T3laSVdPSUpBRkpBbjdaZGRGT0gzcm1EZUg5WjFPQkxzTEJCS09xWmRMYTdVUm9PSDEycnJMNTV6ODY0M1VyUmJIVFBqd1NSMWpFa0ZzOUduTVp4c0xvVTltLXROSlNpdGppWS1CZURIdnhvNGREaUxxY1FUSVYzbW5iUmoyRF8tTXZJQVAtbUtRcjE4cDBUTjlrLXlWMXZxWnk2NE43Ym83NGlzUmM1TGZCc0RxRE5Ub05zcS1ZalZOb09HQkhyd2pka1BIX1BCUThGZHVPc3NiNlBrVEM0WWdiSmMwX3pnaDY5am5DaVA0YXcw?oc=5)
-- **60** 🇺🇸 📹 **Fond du Lac plane crash** — A pilot was injured after a small plane crashed on Highway 49 in Fond du Lac County.
-  - Angle: Pilot Injured in Fond du Lac County Plane Crash · Show: crash photos · Next: NTSB preliminary report
+- **60** 🇺🇸 📹 **Fond du Lac plane crash** — A pilot survived a small plane crash on Highway 49 in Fond du Lac County, Wisconsin.
+  - Angle: Pilot Survives Small Plane Crash on Wisconsin Highway · Show: plane wreckage · Next: NTSB preliminary report
   - 26 outlets · first report 18 h ago · [news](https://news.google.com/rss/articles/CBMiigFBVV95cUxNZUpDMmNlYlRna0d3OThaZUdCU0dVcmtkbGNxLWlrZ3B4Zjk1ajVFSUFWVE5xVml2WDNyc2pTU2NxY0ZxQWlaV3dIMTdSMjBMWG00cGR6Um9EVFZPUmhnNWs3WmhZMzJhd1h6WjhZcFM1ZjFFVkVzVFFCWmFDOXI2M2RrR0dlWlJMX2c?oc=5)
+- **60** 🇺🇸 🎥 **bucks-county-emergency-landing** — 
+  - Angle: Dramatic Video: Small Plane Parachutes to Safety in Bucks County Emergency Landing · Show: parachute landing
+  - 2 outlets · first report 20 h ago · [news](https://news.google.com/rss/articles/CBMimgFBVV95cUxPZHA3SDFWQVdUWmoyeDIwX29acmJnVzNxMnpRaWEyQUctVnJ1ODRzRFNDbTJxNXRWMmYyRkdVb29oYzNLWmJtTGc3VU5yRTdkd3hiZmxseWs4VUNyamk2MnZjSGpOZXNEaDZjWVJNd0lBZndMWGt0cnFZb1NwNHVhVTNuNnpiWkJJd3hXYkVDNTRnZ3kwRjZjVlhB0gGfAUFVX3lxTFBnUUZfNFpXTTZiOWxRSl9KTDlUOGpQM1p3WE5MempwODRhYUk0dTIxSjRXZFRhRWxzNGhsQ0JJYWpSSTBDZzlfNTJFcFJVcFFLVS1FWkxGVkxZVzU3Q0N4S2VLeVFnN1JUS01UZTdvZlZsQmZjMUNuUHlCaTlTSVZhQnZEQ0dYYTVsMEJtcnZhNVZzT3lOWlVIbUlKU3NROA?oc=5)
 - **59** 🇺🇸 **FAA fires air traffic controllers LaGuardia crash** — The FAA moved to fire air traffic controllers who reportedly left their shifts early prior to the deadly LaGuardia runway collision.
   - Angle: FAA Seeks to Fire Air Traffic Controllers Who Left Shift Early Ahead of Deadly LaGuardia Crash · Show: FAA building images · Next: Controller appeal hearings
   - 2 outlets · first report 43 h ago · [news](https://news.google.com/rss/articles/CBMi4AJBVV95cUxQWV9qMWdNR3JQTjdhR01CeEV3ZnJmWElyT1EySzNRR2U1OHl2X1ZhejY3LUpEV1NScFNiVFVxYkEzLWM1TVBwM0VFZlJFX2hlRGZpOWhoOXAwYXpMazllYkwzTmRrRTZWQm5MR2p6cEtLR3lUZVhKN0otVURZN3lWdktBaHNUVjU3TkhMMGcwXzhBWTBLQ2hveUtiaTNrNjJZQ3c4Sm95ZnY2bEVFUEZyVkFTVnpfMzhSLXFfWGhMdHFJMlo3d0VyRkVURC1CR3hBbUhvOUVWeHl5T0p5STAtZHM2c3dOQlZtck51R21Gdk1xUExCVDVHVHR3N3FPbFlCQmVyVlpJSkNhZXpMYVZTTzNBT0owcmpIS29Za3RaX2otQUo1bTBzdlRrTlNZMGVMNWZIM0VuTVplTjR6allkaEQyR0RRVGtFSExWMG5pMThELUFlbEJtVDRqU1hiZnct?oc=5)
@@ -182,7 +185,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 2 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMieEFVX3lxTE8xZ0tUMkdWeXozSVFKXzZaVHdQbS0wamo2MjV3bEx2SHZJNkhUN202bjd2WXVqV1BJYUQwa3JtY3NhSF9fd3JtYUljVkZpU0FWY1Y2MS16NHlHUWtEX1VHTFMwUUxDcUpZMWlUQkc5dEEwR0VOYU9zMw?oc=5)
 - **54** 🇺🇸 📹 **Fond du Lac plane crash** — A pilot successfully executed an emergency crash landing on a highway in Fond du Lac County, Wisconsin.
   - Angle: Pilot Makes Emergency Highway Landing in Wisconsin · Show: crash site video · Next: NTSB preliminary report
-  - 2 outlets · first report 7 h ago · [news](https://studenthelp9641.blogspot.com/2026/12/pilot-makes-emergency-crash-landing-on.html)
+  - 2 outlets · first report 8 h ago · [news](https://studenthelp9641.blogspot.com/2026/12/pilot-makes-emergency-crash-landing-on.html)
 - **53** 🇺🇸 **Air traffic controllers discipline LaGuardia crash** — The FAA initiated procedures to fire air traffic controllers who left their shifts early before a deadly runway collision at LaGuardia Airport.
   - Angle: FAA seeks to fire controllers who left early ahead of deadly LaGuardia crash · Show: FAA building and press conference · Next: Disciplinary hearing
   - 2 outlets · first report 43 h ago · [news](https://news.google.com/rss/articles/CBMi4AJBVV95cUxQWV9qMWdNR3JQTjdhR01CeEV3ZnJmWElyT1EySzNRR2U1OHl2X1ZhejY3LUpEV1NScFNiVFVxYkEzLWM1TVBwM0VFZlJFX2hlRGZpOWhoOXAwYXpMazllYkwzTmRrRTZWQm5MR2p6cEtLR3lUZVhKN0otVURZN3lWdktBaHNUVjU3TkhMMGcwXzhBWTBLQ2hveUtiaTNrNjJZQ3c4Sm95ZnY2bEVFUEZyVkFTVnpfMzhSLXFfWGhMdHFJMlo3d0VyRkVURC1CR3hBbUhvOUVWeHl5T0p5STAtZHM2c3dOQlZtck51R21Gdk1xUExCVDVHVHR3N3FPbFlCQmVyVlpJSkNhZXpMYVZTTzNBT0owcmpIS29Za3RaX2otQUo1bTBzdlRrTlNZMGVMNWZIM0VuTVplTjR6allkaEQyR0RRVGtFSExWMG5pMThELUFlbEJtVDRqU1hiZnct?oc=5)
@@ -192,9 +195,6 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **53** 🇺🇸 **FAA air traffic controllers LaGuardia crash discipline** — The FAA is seeking to fire air traffic controllers who left their shift early ahead of the deadly LaGuardia crash.
   - Angle: FAA Seeks to Fire Controllers Who Left Early Before Deadly LaGuardia Crash · Show: FAA building photos · Next: Disciplinary hearing
   - 2 outlets · first report 43 h ago · [news](https://news.google.com/rss/articles/CBMi4AJBVV95cUxQWV9qMWdNR3JQTjdhR01CeEV3ZnJmWElyT1EySzNRR2U1OHl2X1ZhejY3LUpEV1NScFNiVFVxYkEzLWM1TVBwM0VFZlJFX2hlRGZpOWhoOXAwYXpMazllYkwzTmRrRTZWQm5MR2p6cEtLR3lUZVhKN0otVURZN3lWdktBaHNUVjU3TkhMMGcwXzhBWTBLQ2hveUtiaTNrNjJZQ3c4Sm95ZnY2bEVFUEZyVkFTVnpfMzhSLXFfWGhMdHFJMlo3d0VyRkVURC1CR3hBbUhvOUVWeHl5T0p5STAtZHM2c3dOQlZtck51R21Gdk1xUExCVDVHVHR3N3FPbFlCQmVyVlpJSkNhZXpMYVZTTzNBT0owcmpIS29Za3RaX2otQUo1bTBzdlRrTlNZMGVMNWZIM0VuTVplTjR6allkaEQyR0RRVGtFSExWMG5pMThELUFlbEJtVDRqU1hiZnct?oc=5)
-- **52** 🇺🇸 📹 **Delta A321neo turbulence diversion Raleigh** — A Delta A321neo diverts to Raleigh after experiencing an overspeed event during severe turbulence over the Atlantic.
-  - Angle: Delta A321neo Diverts to Raleigh After Overspeed in Severe Turbulence · Show: Delta plane on tarmac
-  - 3 outlets · first report 47 h ago · [news](https://news.google.com/rss/articles/CBMilgFBVV95cUxQQnRNWFZxLWM1cGlXQ1VDYms1SHZoUk5mczZmelVQaWlobVdCN2lHQmlKdmk0SUFqc3VmRXJMSE9iRllSdDlCdm1aak5NU3BqdVdaaDlacDgzOXYzS3JoWGRLbGlUSjNZY2Q3cm9PTDdQT0tSM2VwSXotZVVJVk9ESzJqa3BtanY4OVMyeGY2cXFzZ0hKYUE?oc=5)
 - **52** 🇺🇸 📹 **FedEx Miami runway overrun brakes NOTAM** — FedEx pilots reported that brakes failed to slow their aircraft during a runway overrun in Miami, compounded by a lack of NOTAMs for the ungrooved runway.
   - Angle: FedEx Pilots Claim Brakes Failed to Slow Plane During Miami Runway Overrun · Show: runway inspection footage · Next: NTSB investigative update
   - 2 outlets · first report 42 h ago · [news](https://news.google.com/rss/articles/CBMilwFBVV95cUxPT2FCNkg1WWNNM3FQNk9CS3d3QWpZcEs0dU5qSk9DX0FRbmVWZUp5b3lWbTg3U2ctRkZleFhJc21LREIybVljS05xVFFDbEhISXdvSE5hNkVKeERfblN4WFhlX0MzRjFiUXd5TjV3ODRsc01mNnhsY1J5elpfZkpyNGdSTmNaX255dlJwUV9FUU5OeTdBVXNv?oc=5)
@@ -231,15 +231,9 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **49** 🎥 **RFDS pilot emergency landing on Eyre Highway** — An RFDS pilot executed an incredible emergency landing on the Eyre Highway, safely bringing the aircraft down on the open road.
   - Angle: Incredible Emergency Landing: Pilot Touches Down Safely on Eyre Highway · Show: plane on rural highway
   - 2 outlets · first report 44 h ago · [news](https://news.google.com/rss/articles/CBMi-gFBVV95cUxPMElDMUcyd0FzMHZuMlQteTdIZ3oxcy1LbTItcEozZjZYbEEtQndEcVdIZ1B4NkVSOGk4TW9neGp0dldac1BuVHppYkk1a3BsamdSM1ZEdGkzRURQVXZDYV9xdG5xVDVXNUJUeFA4VW5Oanp3cjF1QUxLRWw0dmRCZHVSUERjTjVjSXJvbmU5WkVfa0g1Vk1Ea1hpUG1fbDl6c0xfUUU1YnRTSzd3U1F6U0liaFpESnVfLWhteVRkVVlaR2R0Uk84SHJnenNldk15eTB6b0RGTk9nMnQ4SGJwbXFVemFHdm5taVRvcmsxSDRmdEF5QUk3LXFn?oc=5)
-- **47** 🇺🇸 **Delta A321neo severe turbulence diversion** — A Delta A321neo diverted after experiencing severe turbulence and overspeed over the Atlantic.
-  - Angle: Delta A321neo diverts after severe turbulence and overspeed · Show: flight radar cabin photos
-  - 3 outlets · first report 47 h ago · [news](https://news.google.com/rss/articles/CBMilgFBVV95cUxQQnRNWFZxLWM1cGlXQ1VDYms1SHZoUk5mczZmelVQaWlobVdCN2lHQmlKdmk0SUFqc3VmRXJMSE9iRllSdDlCdm1aak5NU3BqdVdaaDlacDgzOXYzS3JoWGRLbGlUSjNZY2Q3cm9PTDdQT0tSM2VwSXotZVVJVk9ESzJqa3BtanY4OVMyeGY2cXFzZ0hKYUE?oc=5)
-- **47** 🇺🇸 **Delta A321neo Atlantic turbulence diversion** — A Delta A321neo flight diverted to Raleigh-Durham after experiencing an overspeed event during severe turbulence over the Atlantic Ocean.
-  - Angle: Delta A321neo diverts to Raleigh after overspeed in severe turbulence over Atlantic · Show: Delta aircraft on tarmac · Next: FAA maintenance inspection report
-  - 3 outlets · first report 47 h ago · [news](https://news.google.com/rss/articles/CBMilgFBVV95cUxQQnRNWFZxLWM1cGlXQ1VDYms1SHZoUk5mczZmelVQaWlobVdCN2lHQmlKdmk0SUFqc3VmRXJMSE9iRllSdDlCdm1aak5NU3BqdVdaaDlacDgzOXYzS3JoWGRLbGlUSjNZY2Q3cm9PTDdQT0tSM2VwSXotZVVJVk9ESzJqa3BtanY4OVMyeGY2cXFzZ0hKYUE?oc=5)
 - **46** 📹 **Halifax plane emergency** — A flight landed safely in Halifax following reports of a mechanical problem.
   - Angle: Plane Makes Emergency Landing in Halifax After Mechanical Issue · Show: plane on tarmac · Next: investigation report
-  - 2 outlets · first report 21 h ago · [news](https://www.ctvnews.ca/atlantic/nova-scotia/article/plane-lands-safely-in-halifax-after-reporting-mechanical-problem/)
+  - 2 outlets · first report 22 h ago · [news](https://www.ctvnews.ca/atlantic/nova-scotia/article/plane-lands-safely-in-halifax-after-reporting-mechanical-problem/)
 - **46** 📹 **Vancouver military helicopter incident** — A Canadian military helicopter sustained serious damage during an emergency landing at a Vancouver naval facility.
   - Angle: Canadian Military Helicopter Sustains Serious Damage in Vancouver · Show: damaged helicopter · Next: Safety investigation report
   - 6 outlets · first report 5 h ago · [news](https://bit.ly/3WflIGv)
@@ -258,9 +252,6 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **45** 🇺🇸 **NYC laser strike** — A passenger plane was illuminated by a green laser while landing in New York, prompting an FAA investigation.
   - Angle: FAA investigates laser strike on passenger plane · Show: none
   - 2 outlets · first report 20 h ago · [news](https://news.google.com/rss/articles/CBMingFBVV95cUxQYjl1THR1Yk9tZWF1dnJQSEZLakRzWHM0OUR5dURkYVlnUVRWYVR3aFZFV2UzNGJqOFEzMHNaU2xVTVFlOWJ2OUptNmQwTVIyUFJWY3dabHAtMl9aNklsVUp6ZzkzNmRrN3lqTHJOanRSeXVUUldyYjRadE5xQXFUTEtZazhvOWN1RE1odE9SUzR5VEtBbWxhVUJ2Yl9udw?oc=5)
-- **45** 🇺🇸 **Laser strike on passenger plane** — The FAA is investigating an incident where a passenger plane was illuminated by a green laser while landing in New York.
-  - Angle: FAA investigates after passenger plane hit by green laser near NYC · Show: flight path map · Next: FAA investigation report
-  - 2 outlets · first report 20 h ago · [news](https://news.google.com/rss/articles/CBMingFBVV95cUxQYjl1THR1Yk9tZWF1dnJQSEZLakRzWHM0OUR5dURkYVlnUVRWYVR3aFZFV2UzNGJqOFEzMHNaU2xVTVFlOWJ2OUptNmQwTVIyUFJWY3dabHAtMl9aNklsVUp6ZzkzNmRrN3lqTHJOanRSeXVUUldyYjRadE5xQXFUTEtZazhvOWN1RE1odE9SUzR5VEtBbWxhVUJ2Yl9udw?oc=5)
 - **41** **Halifax plane mechanical emergency landing** — A passenger plane lands safely in Halifax after reporting an in-flight mechanical problem.
   - Angle: Plane Lands Safely in Halifax After Reporting Mechanical Problem · Show: runway photos · Next: Aviation authority incident report
   - 3 outlets · first report 22 h ago · [news](https://news.google.com/rss/articles/CBMivAFBVV95cUxPSmxQVFVUVzhvMGJEbHdDWEQ1amRUd215ZnhOMU9RbFFGci1TUW51RjJiMWVnX3pFR2pfWm9IRVVSdzhlMEJGUmE2WHU4YmxMMnNER2tyR21HbHRHRDd1bFNXMnduX29UU3I4Qk51ZVRWb2NNRUdSNVZUOWpORFIxY3AzaEVQYXBieVFKNWJnT1FiUk5Pb2VGdm1GNmJwLWF4dEFINUpGM0tuUWVwbndwbmQxbUhOdFp6c3pzXw?oc=5)
@@ -269,4 +260,4 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 3 outlets · first report 22 h ago · [news](https://news.google.com/rss/articles/CBMivAFBVV95cUxPSmxQVFVUVzhvMGJEbHdDWEQ1amRUd215ZnhOMU9RbFFGci1TUW51RjJiMWVnX3pFR2pfWm9IRVVSdzhlMEJGUmE2WHU4YmxMMnNER2tyR21HbHRHRDd1bFNXMnduX29UU3I4Qk51ZVRWb2NNRUdSNVZUOWpORFIxY3AzaEVQYXBieVFKNWJnT1FiUk5Pb2VGdm1GNmJwLWF4dEFINUpGM0tuUWVwbndwbmQxbUhOdFp6c3pzXw?oc=5)
 - **41** **Plane safe landing Halifax mechanical** — An aircraft landed safely in Halifax after reporting an unspecified mechanical problem.
   - Angle: Plane Lands Safely in Halifax After Reporting Mechanical Problem · Show: aircraft on tarmac
-  - 2 outlets · first report 21 h ago · [news](https://www.ctvnews.ca/atlantic/nova-scotia/article/plane-lands-safely-in-halifax-after-reporting-mechanical-problem/)
+  - 2 outlets · first report 22 h ago · [news](https://www.ctvnews.ca/atlantic/nova-scotia/article/plane-lands-safely-in-halifax-after-reporting-mechanical-problem/)

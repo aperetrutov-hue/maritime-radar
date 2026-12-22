@@ -768,10 +768,10 @@
   "first": "2026-12-21T02:20:20+00:00",
   "last_check": "2026-12-22T17:33:54+00:00",
   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQzJ0eHU3R1FBb0dBcGcxcWlnVFRreFpsbXF1b0p1R1hhOTJ4SnJoX2RNV3FMN3NUR2VzR250M05vMXliOUlldmFuMmI5M1hRSGRmOWNQYy0ydDJrZmItX3IwSGdqVlhwdXQzaW1kME5ELW9GMXphNW9oSkM2akVoZ29Fb2ttb2FGX3BoWWtTbmFHOE13UTRBcHNwV0ZsMGJoeHZkdUI3aEZZcl9YWFN3?oc=5",
-  "next": "Safety review findings",
+  "next": "safety audit report",
   "next_date": "2027-02-22",
   "niche": "ENG",
-  "one_line": "The deadly coal mine explosion in Chinakuri, India, has prompted the government to order a nationwide review of mine safety.",
+  "one_line": "The deadly coal mine explosion in Asansol has prompted a nationwide safety review of mines in India.",
   "topic": "Asansol coal mine disaster",
   "waves": [
    {
@@ -2343,6 +2343,9 @@
  },
  "building-collapse-old-saybrook": {
   "added": "2026-12-21T23:27:07+00:00",
+  "aka": [
+   "old-saybrook-building-collapse"
+  ],
   "first": "2026-12-21T00:32:28+00:00",
   "last_check": "2026-12-22T00:06:36+00:00",
   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQUlxb0RYRWdBVEFaVzk0aEZjc2Nna3U0Z01sWjVpdG1hM0x3YjItVTlxRGlOYUpmMUpUa2VxQTRCZU5vTENVLXJsSzgtdzBoT2hoaE0zM3IycE9wWUdrUWdrYzhNNU1icnZ4QnJnbWFENzFtclhaQnBJZnBDY0RuczVZVEZZako5NmdpS0otNGI0ZmU3WFMwdjhPbUZ5SzFWc25uN1hwdUJIa0xNRlE?oc=5",
@@ -10595,7 +10598,7 @@
  "our-bayesian": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2024-08-19T00:00:00+00:00",
-  "last_check": "2026-12-22T21:28:04+00:00",
+  "last_check": "2026-12-22T21:32:23+00:00",
   "niche": "BOAT",
   "one_line": "superyacht Bayesian sank off Porticello Sicily, 7 dead, MAIB and Italian probe",
   "ours": true,
@@ -10615,7 +10618,7 @@
  "our-carlin-tunnel": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-12-10T00:00:00+00:00",
-  "last_check": "2026-12-22T21:28:04+00:00",
+  "last_check": "2026-12-22T21:32:23+00:00",
   "next": "Official cause determination and final investigation report",
   "next_date": "2027-01-15",
   "niche": "ENG",
@@ -10676,7 +10679,7 @@
  "our-flatbush-collapse": {
   "added": "2026-12-22T14:37:41+00:00",
   "first": "2026-11-11T00:00:00+00:00",
-  "last_check": "2026-12-22T21:28:04+00:00",
+  "last_check": "2026-12-22T21:32:23+00:00",
   "next": "Response from the defendants or updates from the Department of Buildings investigation",
   "next_date": "2027-01-15",
   "niche": "ENG",
@@ -10699,9 +10702,9 @@
  "our-hudson-helicopter": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2025-04-10T00:00:00+00:00",
-  "last_check": "2026-12-22T21:28:04+00:00",
-  "next": "Final NTSB safety recommendations regarding helicopter routes over the Hudson River",
-  "next_date": "2027-02-15",
+  "last_check": "2026-12-22T21:32:23+00:00",
+  "next": "Final safety recommendations for tour operators",
+  "next_date": "2027-02-01",
   "niche": "FLIGHT",
   "one_line": "Hudson River tour helicopter broke apart in mid-air, NTSB",
   "ours": true,
@@ -10718,20 +10721,20 @@
     "what": "The NTSB found that a bird strike caused the mid-air break-up of the Hudson River tour helicopter."
    },
    {
-    "at": "2026-12-22T21:28:04+00:00",
+    "at": "2026-12-22T21:32:23+00:00",
     "headline": "NTSB says goose strike caused 2025 Hudson River tour helicopter crash that killed six",
-    "kind": "cause",
+    "kind": "report",
     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYUhIVGdMQUxBTE5NazBReGpBQ1BzOWtOMHhRWW1TOVdTTnpoa09xQnhUY00wZGtIY0ViTUtzUFNsZU94emFSbXF0NFgya3lsd3h1em5RUXpvYnRpVUF3d01FUkNmRjlscXg0blNDNUhyS0FzUUV4VEVjYm02QjNkVFhLcDdYd3VRcDNLeURCa2ZodmxtSFZ1NElDVnlMSG9vZnZpeDFTYk1CSFVidnJGU3NoRU11MDNh?oc=5",
     "outlets": 1,
     "size": 4,
-    "what": "The NTSB officially determined that a goose strike was the cause of the 2025 Hudson River helicopter crash."
+    "what": "The NTSB has officially determined that a goose strike caused the mid-air breakup of the helicopter in 2025."
    }
   ]
  },
  "our-i64-afton-rockslide": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-12-15T00:00:00+00:00",
-  "last_check": "2026-12-22T21:28:04+00:00",
+  "last_check": "2026-12-22T21:32:23+00:00",
   "next": "Cleanup progress and reopening schedule of the highway",
   "next_date": "2026-12-25",
   "niche": "ENG",
@@ -10821,7 +10824,7 @@
  "our-jeju-air-2216": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2024-12-29T00:00:00+00:00",
-  "last_check": "2026-12-22T21:28:04+00:00",
+  "last_check": "2026-12-22T21:32:23+00:00",
   "niche": "FLIGHT",
   "one_line": "Jeju Air flight 2216 belly landing and mound crash at Muan",
   "ours": true,
@@ -10831,7 +10834,7 @@
  "our-jfk-el-al-crj": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-12-15T00:00:00+00:00",
-  "last_check": "2026-12-22T21:28:04+00:00",
+  "last_check": "2026-12-22T21:32:23+00:00",
   "niche": "FLIGHT",
   "one_line": "towed El Al 787 struck a Delta Connection CRJ-900 at JFK",
   "ours": true,
@@ -10864,7 +10867,7 @@
  "our-laguardia-ac8646": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-03-22T00:00:00+00:00",
-  "last_check": "2026-12-22T21:28:04+00:00",
+  "last_check": "2026-12-22T21:32:23+00:00",
   "next": "Federal disciplinary hearings or further NTSB findings",
   "next_date": "2027-01-15",
   "niche": "FLIGHT",
@@ -10992,7 +10995,7 @@
  "our-learjet60-greenacres": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-11-01T00:00:00+00:00",
-  "last_check": "2026-12-22T21:28:04+00:00",
+  "last_check": "2026-12-22T21:32:23+00:00",
   "next": "NTSB preliminary investigation report",
   "next_date": "2027-01-10",
   "niche": "FLIGHT",
@@ -11170,9 +11173,9 @@
   "waves": []
  },
  "our-starship-flight16": {
-  "added": "2026-12-22T21:28:04+00:00",
+  "added": "2026-12-22T21:32:23+00:00",
   "first": "2026-12-21T00:00:00+00:00",
-  "last_check": "2026-12-22T21:28:04+00:00",
+  "last_check": "2026-12-22T21:32:23+00:00",
   "niche": "SPACE",
   "one_line": "SpaceX tower caught both the booster and Ship 43 on Starship Flight 16, Starbase Texas",
   "ours": true,
@@ -13788,9 +13791,9 @@
   "added": "2026-12-18T00:54:13+00:00",
   "first": "2026-12-16T23:42:13+00:00",
   "last_check": "2026-12-22T17:33:54+00:00",
-  "link": "https://youtu.be/DWlRPs8MSBM",
-  "next": "Next Starship launch",
-  "next_date": "2027-02-01",
+  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdW9ETGNfWDhKeWN3bFhKcGFvc3lrejJaYmhidEhYbWJYMWd3ZFpicHdGTUQxT1NkcjRITGFOWURQZWJwU3hrc2REY05QS0d2Yy11TGh1T01nVmUtamxKdDV0NzZ5a2dQN1hUMVZHcEt1eUQxamV1bUVpYzN6OHFqRkhqRXlFdlU1aWg4UmVpZEZfbS1MREZGQ3N6VnB5RW5HZ1A2UVJoVzNWVVVJRWswbUVpUUhoQXZBN2g4S1VZc3ZLdnllZnRV?oc=5",
+  "next": "NTSB/FAA post-flight review",
+  "next_date": "2027-01-22",
   "niche": "SPACE",
   "one_line": "SpaceX successfully completed a historic double catch of the Starship upper stage and Super Heavy booster during Flight 16.",
   "topic": "SpaceX Starship Flight 16",
@@ -14673,11 +14676,11 @@
   "first": "2026-12-22T00:55:01+00:00",
   "last_check": "2026-12-22T09:13:50+00:00",
   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPb1p5TFJMdnk5SFhBdVVzdGxTWnNxaE41RS1vWEc1SW01SmYzSWFOV2xqUktFMzF3UzhMTW9taFdibTBMeUQ5RGkyWXgzcDBjUHFVaGJTR1dwbzVGZVI4MllmQjl4dDRFSGthaWNINVVsbzd5a1ZGV1RtMWtjZEpUMTI1Qm1CTUxlSnczOWhSblVlWFE4dGlUMFhySG1mSGpoUXp1ekRQN0RzcDdDenc?oc=5",
-  "next": "storm landfall and power restoration updates",
+  "next": "Storm system moves east",
   "next_date": "2026-12-23",
   "niche": "WEATHER",
-  "one_line": "A powerful winter storm is disrupting holiday travel across 35+ states, leaving hundreds of thousands without power and causing major airport shutdowns.",
-  "topic": "US winter storm holiday travel",
+  "one_line": "A powerful winter storm has caused hundreds of thousands of power outages and widespread travel disruptions across the US.",
+  "topic": "US winter storm travel chaos",
   "waves": [
    {
     "at": "2026-12-22T09:13:50+00:00",

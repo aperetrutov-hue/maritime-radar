@@ -1,4 +1,4 @@
-# News board — Tue 22 Dec 23:28 Vilnius
+# News board — Tue 22 Dec 23:32 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -8,10 +8,10 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 28 outlets · first report 11 h ago · [news](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZjN0UURqQXpHeHVjR2ZLRlBjRDBwNkdQQjZYdkRpdlpmVlJZZ3hhT0NSSHR3cExEZnNqLTZpdGFKY0tvWl9YbDVoaklEQU82OXp2SEVnQ1BWbmRtSXRnUUVHR0lnZl9pVnEta1pLcE1HQVgwcUxKWDBuN1VVYXZxcFBtWFhITlQwSkNJ?oc=5)
 - **66** 🇺🇸 📹 **Christmas boat disguise Coast Guard migrant smuggling** — A Christmas boat parade disguise fails to fool the Coast Guard, which intercepts 19 suspected illegal immigrants in a smuggling plot.
   - Angle: Christmas Boat Parade Disguise Fails as Coast Guard Intercepts Suspected Smugglers · Show: Coast Guard interception footage · Next: Federal court arraignment
-  - 2 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMizgFBVV95cUxPcm5FX1I5c1h6VG9hRkZMU3N4S0hfSjA4TGN3bS1iNGlSM1lPcHhYZjFvRUE3eV9Dd05Fdm1YUmNKeHpiNTJlQWlDSGxIczRNZlpNQUxuVkQzS1hBeGNOdDhlZ2JJWEZBYk9HNlhPdndkTFMxZGh2UExhMjVXYTJMR1FrTlBxQXBPYzU5QXloOUhIM0oxVW41cDJ5eG0tb1U1QnhnVFF3ak82UHF2TXJIa2YwckxlTFJ4ODFmS3Y1U1VVWi1JVlB4T0FlSXNJUQ?oc=5)
-- **66** 🇺🇸 📹 **New York Harbor boat capsizing** — The operator of a boat that capsized in New York Harbor, killing a mother and her infant, has pleaded guilty.
-  - Angle: New York Harbor Boat Captain Pleads Guilty in Deadly Capsizing · Show: courtroom footage · Next: Sentencing hearing
-  - 32 outlets · first report 11 h ago · [news](https://news.google.com/rss/articles/CBMijwFBVV95cUxQc3EtQ2NVVkZKTElwSTI3NTNRZ0tobndiRWNMaVVLdldwYlVObFpJWkpsMG95Ykh2a0RzcHhiOV8xb3dFMnRPNFhwcUZBeEdwTkNoaG9takM3OUgyRlE0Q2R3bkdzQ2M4ckotQkxEZ2VJVzRNUFRrSTVYTllpR0dmYnVURF9ZLUJueVlqYzRGWQ?oc=5)
+  - 2 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMizgFBVV95cUxPcm5FX1I5c1h6VG9hRkZMU3N4S0hfSjA4TGN3bS1iNGlSM1lPcHhYZjFvRUE3eV9Dd05Fdm1YUmNKeHpiNTJlQWlDSGxIczRNZlpNQUxuVkQzS1hBeGNOdDhlZ2JJWEZBYk9HNlhPdndkTFMxZGh2UExhMjVXYTJMR1FrTlBxQXBPYzU5QXloOUhIM0oxVW41cDJ5eG0tb1U1QnhnVFF3ak82UHF2TXJIa2YwckxlTFJ4ODFmS3Y1U1VVWi1JVlB4T0FlSXNJUQ?oc=5)
+- **66** 🇺🇸 📹 **New York boat capsizing plea** — The operator of a boat that capsized near the Statue of Liberty, killing a mother and infant, has pleaded guilty.
+  - Angle: Boat operator pleads guilty in deadly New York Harbor capsizing · Show: court appearance · Next: Sentencing
+  - 47 outlets · first report 11 h ago · [news](https://news.google.com/rss/articles/CBMimgJBVV95cUxPOFl6a2FwaTFmTnJVX1R0S0RuUW00NVI4RnIyaHdseHMwclVERXZkR2F0MDZGWWRMQUl4V3JibGhkdEtLajhRa0xHMVp3R0trWWo5YU9FUDFSZkZnS29pRXhPUW9vRkx4UzFoR09TRE5BZ0NCaUtNeks4UXpoR2x0Mi1Jamwta3hxYjMtQXRaTmY3NHl2aG9Zd2pCeHB2Q1BLMU5UOFgtZ3pjTVBnSzRoc212YUJwMXBycDQ0TjNSLXJsZC15SjVJNlA5OEJ6UzY2QWRzdWZDT0ZSZWZDeVpZR2NiUjQ0LWJLeE80MVFvSkZRN1RrQUtLTWxfdlM5RmN0NWhkMnp1UUZMVXJYcTNoUnRrdmowWjdqVkE?oc=5)
 - **66** 🇺🇸 📹 **Statue of Liberty boat capsizing** — The operator of a boat that capsized near the Statue of Liberty, killing a mother and infant, has pleaded guilty.
   - Angle: Boat Captain Pleads Guilty in Deadly NY Harbor Capsizing · Show: courtroom footage · Next: Sentencing hearing
   - 45 outlets · first report 11 h ago · [news](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZjN0UURqQXpHeHVjR2ZLRlBjRDBwNkdQQjZYdkRpdlpmVlJZZ3hhT0NSSHR3cExEZnNqLTZpdGFKY0tvWl9YbDVoaklEQU82OXp2SEVnQ1BWbmRtSXRnUUVHR0lnZl9pVnEta1pLcE1HQVgwcUxKWDBuN1VVYXZxcFBtWFhITlQwSkNJ?oc=5)
@@ -65,28 +65,28 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 3 outlets · first report 35 h ago · [news](https://news.google.com/rss/articles/CBMid0FVX3lxTE9ST3RCcDZjNTR1RmNnZkJ0RkxCMDZROGNkcGZWUUwySUFrVXJlMUFyTUR2UFhlY256dHVSdWZkamJoMWZPY29INVEwX2lVbmwzTzF0aDE5Xy1XWHhXZE9tVGdFSk11R0R2eXZmazJQVkVXQmVrSDRz?oc=5)
 - **60** 🇺🇸 📹 **Coast Guard Christmas boat disguise smuggling interception** — A Christmas boat parade disguise failed to fool the Coast Guard, which intercepted 19 suspected illegal immigrants in a smuggling plot.
   - Angle: Christmas Boat Parade Disguise Fails as Coast Guard Intercepts Suspected Smugglers · Show: Coast Guard intercepting smuggler boat · Next: Arraignment of suspects in federal court
-  - 2 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMizgFBVV95cUxPcm5FX1I5c1h6VG9hRkZMU3N4S0hfSjA4TGN3bS1iNGlSM1lPcHhYZjFvRUE3eV9Dd05Fdm1YUmNKeHpiNTJlQWlDSGxIczRNZlpNQUxuVkQzS1hBeGNOdDhlZ2JJWEZBYk9HNlhPdndkTFMxZGh2UExhMjVXYTJMR1FrTlBxQXBPYzU5QXloOUhIM0oxVW41cDJ5eG0tb1U1QnhnVFF3ak82UHF2TXJIa2YwckxlTFJ4ODFmS3Y1U1VVWi1JVlB4T0FlSXNJUQ?oc=5)
+  - 2 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMizgFBVV95cUxPcm5FX1I5c1h6VG9hRkZMU3N4S0hfSjA4TGN3bS1iNGlSM1lPcHhYZjFvRUE3eV9Dd05Fdm1YUmNKeHpiNTJlQWlDSGxIczRNZlpNQUxuVkQzS1hBeGNOdDhlZ2JJWEZBYk9HNlhPdndkTFMxZGh2UExhMjVXYTJMR1FrTlBxQXBPYzU5QXloOUhIM0oxVW41cDJ5eG0tb1U1QnhnVFF3ak82UHF2TXJIa2YwckxlTFJ4ODFmS3Y1U1VVWi1JVlB4T0FlSXNJUQ?oc=5)
 - **60** 🇺🇸 📹 **Boat smuggling plot** — The Coast Guard intercepted 19 suspected illegal immigrants attempting to enter the US using a Christmas boat parade disguise.
   - Angle: Coast Guard intercepts Christmas boat disguise smuggling plot · Show: intercepted boat
   - 2 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMiugFBVV95cUxQa0twQm1EWTMta280WGV6MlZ5RlZ6cGFTamZSbWlobTVEWHB6NG8xU0pucm8wd2RJRDF2WHBkTEw5dE9iMGlXRDV0OEFuUHVaQmUxOVRLZ0xXYjlCbFdwMEhfTUJaSXJkR213dXJKQVhDUHY1dlBhRWV1TlExMjJKTF9vWDJmWjNDQ0JiWmQxb3Znei1zYkgwYkVFSW5iR3dBRm9oY0MyYVZWRzFxNktzbW1SeVFsY3pOVEHSAb8BQVVfeXFMTzBhMGR1R1JuYnlrdUlBdzB1RnlDaTROaVFWcFdZNl9HYW53ZG85eUpJM2kwRUNTWUNOWW8tSjRGVmpGaUVPWjFXYUs2eFFISVVvUGR6X1BRX2FCalNNaXVvS05xVzVfX2hQX2lXeDlfbDdhZkxPMExKNmNzUURZel9GMUw1bllHU1N4dlJ6eno0d0kza2dEWXE4SkRfY3ZGZlVCbTNNanpHWlRFaDB1N3BPa2tRaWIwbHBHUnBTR28?oc=5)
 - **60** 🇺🇸 📹 **Coast Guard Christmas boat parade smuggling bust** — The Coast Guard intercepted 19 suspected illegal immigrants attempting to use a Christmas boat parade disguise for smuggling.
   - Angle: Christmas Boat Parade Disguise Fails as Coast Guard Intercepts Migrants · Show: Coast Guard intercept footage · Next: Federal court appearance
-  - 2 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMizgFBVV95cUxPcm5FX1I5c1h6VG9hRkZMU3N4S0hfSjA4TGN3bS1iNGlSM1lPcHhYZjFvRUE3eV9Dd05Fdm1YUmNKeHpiNTJlQWlDSGxIczRNZlpNQUxuVkQzS1hBeGNOdDhlZ2JJWEZBYk9HNlhPdndkTFMxZGh2UExhMjVXYTJMR1FrTlBxQXBPYzU5QXloOUhIM0oxVW41cDJ5eG0tb1U1QnhnVFF3ak82UHF2TXJIa2YwckxlTFJ4ODFmS3Y1U1VVWi1JVlB4T0FlSXNJUQ?oc=5)
+  - 2 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMizgFBVV95cUxPcm5FX1I5c1h6VG9hRkZMU3N4S0hfSjA4TGN3bS1iNGlSM1lPcHhYZjFvRUE3eV9Dd05Fdm1YUmNKeHpiNTJlQWlDSGxIczRNZlpNQUxuVkQzS1hBeGNOdDhlZ2JJWEZBYk9HNlhPdndkTFMxZGh2UExhMjVXYTJMR1FrTlBxQXBPYzU5QXloOUhIM0oxVW41cDJ5eG0tb1U1QnhnVFF3ak82UHF2TXJIa2YwckxlTFJ4ODFmS3Y1U1VVWi1JVlB4T0FlSXNJUQ?oc=5)
 - **60** 🇺🇸 📹 **New York Harbor boat operator guilty plea** — The boat operator is expected to plead guilty in the New York Harbor capsizing that killed a mother and baby.
   - Angle: Boat operator expected to plead guilty in deadly New York Harbor capsizing · Show: court and harbor footage · Next: sentencing hearing
-  - 2 outlets · first report 7 h ago · [news](https://abc7chicago.com/story/boat-operator-expected-plead-guilty-deadly-new-york-harbor-capsizing-statue-liberty-killed-mother-baby/20187616/)
-- **60** 🇺🇸 📹 **NYC boat capsizing guilty plea** — The operator of a boat that capsized near the Statue of Liberty, killing a mother and infant, has pleaded guilty.
-  - Angle: Boat Operator Pleads Guilty in Deadly Statue of Liberty Capsizing · Show: courtroom photos · Next: sentencing hearing
-  - 47 outlets · first report 11 h ago · [news](https://news.google.com/rss/articles/CBMiogFBVV95cUxOaG9zdVI3aTg5NEVTWnhIZmFvQ01IeFRKckVhSEJDeFlFTktOLW9UYXFZNURfZWhfbUR4STU5Y3N3Y0I3US1oaERtdGRsaFFPZTFIUWdfQTdvUVA2TEVzcDlfTzR2UGNNejlCSGVHM1o2NmlPVDNUU2Q3UnVUTDRNTm5DeGNQLTJwVXRlZ1VuVFJ2cTZYanBPWi1lWkVyS2NlUVE?oc=5)
+  - 2 outlets · first report 8 h ago · [news](https://abc7chicago.com/story/boat-operator-expected-plead-guilty-deadly-new-york-harbor-capsizing-statue-liberty-killed-mother-baby/20187616/)
+- **60** 🇺🇸 📹 **NYC boat capsizing** — The operator of a boat that capsized near the Statue of Liberty, killing a mother and infant, has pleaded guilty.
+  - Angle: Boat Operator Pleads Guilty in Deadly Statue of Liberty Capsizing · Show: court appearance · Next: Sentencing
+  - 20 outlets · first report 11 h ago · [news](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZjN0UURqQXpHeHVjR2ZLRlBjRDBwNkdQQjZYdkRpdlpmVlJZZ3hhT0NSSHR3cExEZnNqLTZpdGFKY0tvWl9YbDVoaklEQU82OXp2SEVnQ1BWbmRtSXRnUUVHR0lnZl9pVnEta1pLcE1HQVgwcUxKWDBuN1VVYXZxcFBtWFhITlQwSkNJ?oc=5)
 - **60** 🎥 **Tanker Raon Teresa fire Indian Ocean 23 rescued** — All 23 crew members are safely rescued from the burning tanker Raon Teresa following an engine room fire in the Indian Ocean.
   - Angle: All 23 crew members rescued from tanker Raon Teresa after engine room fire in Indian Ocean · Show: burning tanker ship at sea · Next: salvage operations
   - 2 outlets · first report 33 h ago · [news](https://news.google.com/rss/articles/CBMigwFBVV95cUxNTEhoVENsOGpWRnRZSG4zWDhmSERHZW91ekNWLXZLMHA4ZDVXYUExSThQQ2U5Y2ZvUGhnRGE3ZXRFano0T1U3OGJPU3RaQkxuMzUwNXMxU3plZkUyQ0U0ZUJhRXJDMjFYQ1paUDEzWF9RS1ExVUtRbUNOdmQtZi1naEgtRQ?oc=5)
 - **60** 🇺🇸 📹 **Statue of Liberty boat capsizing** — The operator of a boat that capsized near the Statue of Liberty, killing a mother and her infant, has pleaded guilty.
   - Angle: Boat Captain Pleads Guilty in Deadly Statue of Liberty Capsizing · Show: courtroom footage · Next: Sentencing hearing
-  - 14 outlets · first report 7 h ago · [news](https://www.wktv.com/news/state/operator-of-boat-that-capsized-near-statue-of-liberty-killing-mother-and-infant-pleads-guilty/article_84f5d1ad-faee-5ff1-a3ab-6eac21ece19f.html)
+  - 14 outlets · first report 8 h ago · [news](https://www.wktv.com/news/state/operator-of-boat-that-capsized-near-statue-of-liberty-killing-mother-and-infant-pleads-guilty/article_84f5d1ad-faee-5ff1-a3ab-6eac21ece19f.html)
 - **58** 🎥 **Christmas boat disguise smuggling plot** — A festive Christmas boat disguise failed to fool the Coast Guard during a suspected maritime smuggling interdiction.
   - Angle: Christmas boat disguise fails to fool Coast Guard in suspected smuggling plot · Show: Coast Guard intercepting disguised boat · Next: suspect court appearance
-  - 2 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNaW1CNGxWeC1EWXY0X25kRkZDbllqNDVyM0RDZUZYWThXbVFpakR3SDNXMnRZSXc3NXNyYS1KeHVoTjN5MzN5aVdmWUo0UWhYcVluWVpmYTN3WTRGWVVmSnRjTzk3TGZZR01LWm9oSG1zV3h2VTZrcFVfM2hvR2JWd1ZrSlZmQ1RjcWFB?oc=5)
+  - 2 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNaW1CNGxWeC1EWXY0X25kRkZDbllqNDVyM0RDZUZYWThXbVFpakR3SDNXMnRZSXc3NXNyYS1KeHVoTjN5MzN5aVdmWUo0UWhYcVluWVpmYTN3WTRGWVVmSnRjTzk3TGZZR01LWm9oSG1zV3h2VTZrcFVfM2hvR2JWd1ZrSlZmQ1RjcWFB?oc=5)
 - **56** 🇺🇸 📹 **Carnival Sunrise medical airlift Coast Guard** — The Coast Guard airlifted a woman from the Carnival Sunrise cruise ship near Miami the night before its return.
   - Angle: Coast Guard Airlifts Woman From Carnival Sunrise Cruise Ship Near Miami · Show: Coast Guard helicopter hoisting patient from cruise ship · Next: Hospital condition update
   - 2 outlets · first report 39 h ago · [news](https://news.google.com/rss/articles/CBMivAFBVV95cUxNSDBubkQwT21hZUhDWHEzTHhDX0YwUWt0NFhKLUt0SDlhMVVfaE1td0tYbmo0SFNMam1qZ0dMa0swZFJKRFlLSkRkTHZUODcyMklwMDl3OElnWDJVTTlsbk56OHM2R3VGZUwxenczdDg1cnM4RVFLV053cXRQakhNaHdVTnlSMkQ4Undjb2FTLUJ1SlJjbVhja1VPYkJ0WlpGVUs1azBtbHMzU2tNaTJ6X2tJRzFrOGNCTTNsZA?oc=5)
@@ -107,7 +107,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 2 outlets · first report 23 h ago · [news](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQYzZXQnVXX3M5bGh0azBsVHZMVExpMlVQTGlROEdKdGJiUTktWV9pNFgtOGlzc2pILVBpdEJnTVFiVTh3TTl1VGxFUENHTlpZcXhtOWg4OS1XSkM5T0ZtdGNOY0hEb2dxNVg0eWdWN1pHQ19zUXpLakNIZ3ZPLVlldTZIQVJhMi1qVXJlMzY0c0VURE11cXducGNZR0VFY2lOTkh1RTN4bWpzR1NGcjVBZEtKV29BQjhlTkRhbGpWa1JvNGZ1ckNHdWxCSmR3MU12YVRYTmNKUExFbTJldlVqc0pzaGFYc0dmZTRmS21nWVBzVFNrVkE?oc=5)
 - **54** 🇺🇸 📹 **New York Harbor boat capsizing** — The operator of a boat that capsized in New York Harbor, killing a mother and baby, is expected to plead guilty.
   - Angle: Boat operator pleads guilty in deadly New York Harbor capsizing · Show: courtroom video · Next: sentencing
-  - 2 outlets · first report 7 h ago · [news](https://abc7chicago.com/story/boat-operator-expected-plead-guilty-deadly-new-york-harbor-capsizing-statue-liberty-killed-mother-baby/20187616/)
+  - 2 outlets · first report 8 h ago · [news](https://abc7chicago.com/story/boat-operator-expected-plead-guilty-deadly-new-york-harbor-capsizing-statue-liberty-killed-mother-baby/20187616/)
 - **54** 📹 **Tanker Raon Teresa engine room fire rescue Indian Ocean** — All 23 crew members are safely rescued after an engine room fire broke out aboard the oil tanker Raon Teresa in the Indian Ocean.
   - Angle: All 23 Crew Rescued From Burning Tanker Raon Teresa In Indian Ocean · Show: burning tanker rescue operation · Next: Tow and salvage update
   - 2 outlets · first report 33 h ago · [news](https://news.google.com/rss/articles/CBMigwFBVV95cUxNTEhoVENsOGpWRnRZSG4zWDhmSERHZW91ekNWLXZLMHA4ZDVXYUExSThQQ2U5Y2ZvUGhnRGE3ZXRFano0T1U3OGJPU3RaQkxuMzUwNXMxU3plZkUyQ0U0ZUJhRXJDMjFYQ1paUDEzWF9RS1ExVUtRbUNOdmQtZi1naEgtRQ?oc=5)
@@ -129,8 +129,8 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **54** 📹 **Tanker Raon Teresa fire Indian Ocean crew rescued** — All 23 crew members were safely rescued from the tanker Raon Teresa following an engine room fire in the Indian Ocean.
   - Angle: All 23 Crew Members Rescued From Tanker Raon Teresa After Engine Room Fire · Show: burning tanker rescue · Next: Tow and salvage updates
   - 2 outlets · first report 33 h ago · [news](https://news.google.com/rss/articles/CBMigwFBVV95cUxNTEhoVENsOGpWRnRZSG4zWDhmSERHZW91ekNWLXZLMHA4ZDVXYUExSThQQ2U5Y2ZvUGhnRGE3ZXRFano0T1U3OGJPU3RaQkxuMzUwNXMxU3plZkUyQ0U0ZUJhRXJDMjFYQ1paUDEzWF9RS1ExVUtRbUNOdmQtZi1naEgtRQ?oc=5)
-- **54** 🇺🇸 📹 **Maine historic ship rescue** — The Coast Guard rescued a historic ship that was flooding off the coast of Maine.
-  - Angle: Coast Guard rescues historic ship flooding off Maine coast · Show: ship in distress
+- **54** 🇺🇸 📹 **Maine ship flooding rescue** — The Coast Guard rescued a historic ship that was flooding off the Maine coast.
+  - Angle: Coast Guard rescues historic ship from flooding off Maine coast · Show: Coast Guard footage
   - 2 outlets · first report 23 h ago · [news](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQYzZXQnVXX3M5bGh0azBsVHZMVExpMlVQTGlROEdKdGJiUTktWV9pNFgtOGlzc2pILVBpdEJnTVFiVTh3TTl1VGxFUENHTlpZcXhtOWg4OS1XSkM5T0ZtdGNOY0hEb2dxNVg0eWdWN1pHQ19zUXpLakNIZ3ZPLVlldTZIQVJhMi1qVXJlMzY0c0VURE11cXducGNZR0VFY2lOTkh1RTN4bWpzR1NGcjVBZEtKV29BQjhlTkRhbGpWa1JvNGZ1ckNHdWxCSmR3MU12YVRYTmNKUExFbTJldlVqc0pzaGFYc0dmZTRmS21nWVBzVFNrVkE?oc=5)
 - **51** 📹 **Nasarawa wedding guests boat tragedy** — Seven wedding guests drowned following a boat mishap in Nasarawa.
   - Angle: Seven Wedding Guests Drown in Nasarawa Boat Accident · Show: river rescue operation · Next: Search operation updates
@@ -210,6 +210,12 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **43** 📹 **Police suspend search missing cruise passenger** — Authorities made the difficult decision to suspend the search for a woman who went missing from a cruise ship off the coast of Māhia.
   - Angle: Police suspend search for missing cruise ship passenger off coast of Māhia · Show: Coast Guard search helicopter and ocean views · Next: Coroner inquest proceedings
   - 2 outlets · first report 43 h ago · [news](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNYlpibWdTNXltaUJ2V1l4bWRMcHJPT05NekpVSENsYU80aXFmM2hNMzFkUlVNbkY4VDFOWTFNeV9ua3AxTW1YRVc3SFQzRGR4VDBScTc0WnBqSEJzWVhUeVdQbG0xaEpZeWY3Q0JsM2hobjJwb0RFWjFCZFlvZ3RKQ1cyTERCWUxPeXdseG5HWVhBeFlWV2lJcUVMRTVOa3hVQ3VrQmtNaXpXR1BUdVRGZGJ5NGl5UHZSaGhLZ29kakxuczlkT2cxU3hIUHEydWxGbko4THM1TTROTUpIeENKdlNvUQ?oc=5)
+- **43** 🇺🇸 **Lake Pontchartrain boat rescue** — A fisherman was rescued after his boat capsized on Lake Pontchartrain.
+  - Angle: Fisherman rescued after boat capsizes on Lake Pontchartrain · Show: rescue photos
+  - 2 outlets · first report 8 h ago · [news](https://news.google.com/rss/articles/CBMilwFBVV95cUxQOENyRG5tbzlIRTNKUEdXQUFwbm9NeUlUaDNRek53OVdXRkRnZm14Sm85Z05HSWpSTmtqUmtmckd4SFMzaEdjWDJDdXhXTm84d1h4V09ZUk91OW1wN1hjTkgxT0l4TmNjZ1NUanpSMERpTnI0Ymc1OGo1VXJYdzFfT2laRUY0V3lLUGRWLUVEODdIMXlEakVr?oc=5)
+- **43** 🇺🇸 **Dulac missing boater** — The U.S. Coast Guard successfully located a man reported missing on a boat in Dulac.
+  - Angle: Coast Guard locates missing boater in Dulac · Show: Coast Guard photos
+  - 2 outlets · first report 23 h ago · [news](https://news.google.com/rss/articles/CBMiggFBVV95cUxNd2FXUHJDVUFCZWxJa01DRmdmdDhyVXplaG9aaU5hTENjOUhoM0hxODh2aWhGZ2pXNzl6WWQ2cElRWmtyeEtWaWxSNUpsTGQ3NC1hZmZsRU1CWW83THBxUjZxZ3hkQXc5VEkwb29oRXd2VGJzMkZieWhMWVhKYkVIZU1n?oc=5)
 - **42** **Nasarawa wedding boat capsizes River Benue** — An overloaded boat capsized on the River Benue in Nigeria, killing seven wedding guests.
   - Angle: Overloaded Wedding Boat Capsizes on River Benue, Killing 7 · Show: river rescue photos · Next: Search and rescue recovery updates
   - 5 outlets · first report 40 h ago · [news](https://news.google.com/rss/articles/CBMimwFBVV95cUxPVFJSY1M3b01YM2ExMWlNek1DLU5NX0tyUlFKekFUbVdzTFhOaVloV0xwQm53LTFvaVVBZTBVci1CRndGVGdEOU5KUWo3VGFOM055WnZGY2k4aXQ3b29HbkxWSktQT0JncEtsUnZVZ0xEdF9CUlhabUgxZDdOMzBsMExIMUNiTVkyTmZhWVFMTmVWTHZoRkpkcmkycw?oc=5)
@@ -282,9 +288,12 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **41** 📹 **Thailand migrants island trafficking** — Thai authorities discovered over 240 migrants on uninhabited islands as part of a major human trafficking investigation.
   - Angle: Over 240 Migrants Found On Uninhabited Thai Islands In Human Trafficking Probe · Show: migrants found on island · Next: Police trafficking investigation updates
   - 2 outlets · first report 33 h ago · [news](https://news.google.com/rss/articles/CBMitgFBVV95cUxPeEZSTXJWUjl2djRhcklwV0ozeVVsNURIQWN3Q2w4aHNtek1DN3dBeGFsMnVTVHRhU2Y1SkpWaHJvQWpLaE5ZX1R0aXpEMnBrbW92MGljWl8wRGtDdVBwd1BMYUxQLTJRVGdLdGlkaEdfYldfa0MteDNXLUdsakpmVlRMbXgzRnRQX3JsVFRzeks0MFN4UmQzTjBFQ2VrNll6MS1Vb281VWZOc3VadVNOWjJ5Q19rdw?oc=5)
-- **40** **Benue boat tragedy** — Seven wedding guests drowned while returning home from a ceremony in Benue.
-  - Angle: Seven wedding guests drown in boat mishap in Benue · Show: scene photos
+- **40** **Benue boat drowning** — Seven wedding guests drowned when their boat capsized while returning from a ceremony in Benue.
+  - Angle: Seven wedding guests drown in boat mishap in Benue · Show: photos
   - 2 outlets · first report 11 h ago · [news](https://news.google.com/rss/articles/CBMinwFBVV95cUxPNzZVM2g3MkF0MUstU2V6OWNSVU0yWlBNWGZCWDhZZlhtb3hpX1hzNVZyN0xrQmpqbDFVQTZQOTFtSTk0VXFCb25ORzEtVG5WWHZ5U2hrYU13RXdvdWpSem9EMEpGQ2JhX0Jha0k4cWtjRkQ1ejU0T1Z2SUtHYWdObVlENEE3ckFockU2UkZSa2NmUUNidWlkb3RGWjRfdE0?oc=5)
 - **40** **Benue boat accident** — Seven wedding guests drowned when their boat capsized while returning from a ceremony in Benue.
   - Angle: Seven wedding guests drown in boat mishap in Benue · Show: river scene
+  - 2 outlets · first report 11 h ago · [news](https://news.google.com/rss/articles/CBMinwFBVV95cUxPNzZVM2g3MkF0MUstU2V6OWNSVU0yWlBNWGZCWDhZZlhtb3hpX1hzNVZyN0xrQmpqbDFVQTZQOTFtSTk0VXFCb25ORzEtVG5WWHZ5U2hrYU13RXdvdWpSem9EMEpGQ2JhX0Jha0k4cWtjRkQ1ejU0T1Z2SUtHYWdObVlENEE3ckFockU2UkZSa2NmUUNidWlkb3RGWjRfdE0?oc=5)
+- **40** **Benue boat disaster** — Seven wedding guests drowned in a boat mishap while returning home in Benue.
+  - Angle: Seven wedding guests drown in boat mishap in Benue · Show: aftermath photos
   - 2 outlets · first report 11 h ago · [news](https://news.google.com/rss/articles/CBMinwFBVV95cUxPNzZVM2g3MkF0MUstU2V6OWNSVU0yWlBNWGZCWDhZZlhtb3hpX1hzNVZyN0xrQmpqbDFVQTZQOTFtSTk0VXFCb25ORzEtVG5WWHZ5U2hrYU13RXdvdWpSem9EMEpGQ2JhX0Jha0k4cWtjRkQ1ejU0T1Z2SUtHYWdObVlENEE3ckFockU2UkZSa2NmUUNidWlkb3RGWjRfdE0?oc=5)

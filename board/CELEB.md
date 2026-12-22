@@ -1,4 +1,4 @@
-# News board — Tue 22 Dec 23:28 Vilnius
+# News board — Tue 22 Dec 23:32 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -14,7 +14,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 35 outlets · first report 41 h ago · YT best: Entertainment Tonight 599K in 15.1h · [news](https://news.google.com/rss/articles/CBMilgFBVV95cUxNZ2pCLS1hSVZac0k1T3BkNVlDNnZGdFg1UXRSbnlQV2Q2dWtlOXY3eW1zMjhhVk00WEJYWVViV19sc1k1eE9tZWRFTk9QcnBEUHVoWV9ya3J1M0lSYXZwWVRZTDNHeGVibWlWb0VtVHRXV252TW9jcWY0MWpEUjJMWThrN01URUhHb2hucUE2SGJuVUNoZ2c?oc=5)
 - **85** 🇺🇸 **Frankie Valli death at 92** — Frankie Valli, legendary frontman of the Four Seasons, has passed away at the age of 92.
   - Angle: Frankie Valli, the Four Seasons Frontman, Dead at 92 · Show: archival photos of singer · Next: Public memorial service announcements
-  - 3 outlets · first report 36 h ago · YT best: Entertainment Tonight 644K in 18.2h · [news](https://news.google.com/rss/articles/CBMitwFBVV95cUxQb0hMSE5FeExkdGlteGVST2RfaHpPR2RmWFJ0bE51aW00OG5qcENXYUlUVmtrb1ZSck5pNDlGbW1PZmNkdkt6dmpEQTljcDVVU1pzQ0p0N0JOWUtST1g4bVVnZ3A2cmRjSERySS1SRk5HSVhUalN6UExhWUJLa1JjZkxYWG1JZ01OdkFvbFk3MERMNFh5ck9MY3lJa1FJTUp4NXVIaHo2SWllRUl2eGM3cm5vNUFYWjg?oc=5)
+  - 3 outlets · first report 37 h ago · YT best: Entertainment Tonight 644K in 18.2h · [news](https://news.google.com/rss/articles/CBMitwFBVV95cUxQb0hMSE5FeExkdGlteGVST2RfaHpPR2RmWFJ0bE51aW00OG5qcENXYUlUVmtrb1ZSck5pNDlGbW1PZmNkdkt6dmpEQTljcDVVU1pzQ0p0N0JOWUtST1g4bVVnZ3A2cmRjSERySS1SRk5HSVhUalN6UExhWUJLa1JjZkxYWG1JZ01OdkFvbFk3MERMNFh5ck9MY3lJa1FJTUp4NXVIaHo2SWllRUl2eGM3cm5vNUFYWjg?oc=5)
 - **77** 🇺🇸 **Richard Portnow death** — Veteran character actor Richard Portnow, known for his role in 'The Sopranos', has died at 79.
   - Angle: Sopranos Actor Richard Portnow Dies at 79 · Show: actor photos
   - 61 outlets · first report 23 h ago · YT best: ABC News 51K in 8h · [news](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZ0hPT2VZcGZwX2VoNjh2Q2pGQlBpZFN3a2p3aWRiOVVFYURaazNWOU1aeUI3RGhvM25sb1dJWmthTXRia3BOMXExaEdxMDdnR0M2NURXMGM1TFRPeWtIMU5hZlo3bk5pTmxEYjdsQkpXQzdjV1dyY0F3MGEyZDkyT0plRm1kck9GdHdmR0UxcG1tbmQ1bml6c3JWSGdCc1BJazQyTW9HemJ5MVRKdU16YVo5dVcxWEpSdkh4Q0lUbEo1SjjSAcsBQVVfeXFMTVV6c2ZPNEtEYmk1Wm5MSVdrRXFFQ0FxT0pZQkJQOTVhTi0ycVNRTkhseU80RjZ4OTBrTmRObmdXdk1td1BEMEg1Z1REMjNBWnpPWTBuTDVvNDUzUzZELWtmeUhtODRrRzlWbUZJRDJieTdUUzc1VVZnb2pTUmlkbGVsYnFJZ0ExOGZjdEZKS2JlSEZ1a3JYeC1YMjh0Qk1wYWY1TkFpWlpkMWtaZHpHb1ZTOGduS0ttNlJRWm80Mm1TZkdMRWxOWkpTOTQ?oc=5)
@@ -41,7 +41,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 50 outlets · first report 42 h ago · [news](https://news.google.com/rss/articles/CBMipgFBVV95cUxNcGVLcFJoaGtCNEdPbkpnX2JsdE1sRWZtMl9wZktZZ25aektmSWJtdDVzZS1saTlWTGo5eV9CY3A4a3ZfUzV0QU5OTkVtaWNxclRGbnNkTTEzTlFpSTNTcFZVMU1lQTQxd2RraWx2VlF4MXp0bV9MX3B4cHpnMkVqb05jR1pNU0pCY2NPUWZTWllrVEFVRmFVRkY4TVhWaTBRMHdmc0Zn?oc=5)
 - **57** 🇺🇸 **Frankie Valli death and cause** — The cause of death for Four Seasons lead singer Frankie Valli, who died at age 92, was revealed.
   - Angle: Four Seasons Frontman Frankie Valli's Cause of Death Revealed at Age 92 · Show: archival photos of Frankie Valli
-  - 2 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMingFBVV95cUxNQl9jd3dtRmZZd0Ztem5PaWRIa1Z1VlhSNTRTeEI0RnNHQUxiYkF0cVZVWmV0THNvTlRMejJsZ0NacGM5bnpiSFJsVXQtYUktZlVfQXpLbXYwUlJwZlJ5VV92Q2p3dUVRZnFTQURONEl0YVRRMlZxZ3k2YUd6aHgwdElzRUoxT2xzeVVlSGZYWncycUZMb2NyLVpOdUlTdw?oc=5)
+  - 2 outlets · first report 37 h ago · [news](https://news.google.com/rss/articles/CBMingFBVV95cUxNQl9jd3dtRmZZd0Ztem5PaWRIa1Z1VlhSNTRTeEI0RnNHQUxiYkF0cVZVWmV0THNvTlRMejJsZ0NacGM5bnpiSFJsVXQtYUktZlVfQXpLbXYwUlJwZlJ5VV92Q2p3dUVRZnFTQURONEl0YVRRMlZxZ3k2YUd6aHgwdElzRUoxT2xzeVVlSGZYWncycUZMb2NyLVpOdUlTdw?oc=5)
 - **55** 🇺🇸 **Amber Siyavus cause of death** — The cause of death has been revealed for Big Brother alumnus Amber Siyavus, who passed away at age 46.
   - Angle: Big Brother Alum Amber Siyavus' Cause of Death Revealed at Age 46 · Show: archive photos
   - 5 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMihAFBVV95cUxNZXlQNnJDV0pIa3NoUWU3SmJTc0NyU1lBdEJwbEdQekJRbWRWbm1jWHpkRHkwa2R2TlBWeW9UOFhpRmVtVHN0MDhQMm1OS1puZzYycE11UHJMejEtT1RRTndLdzJ2dFM1V082M2hHY1ZBRkN1TWJwMzFkdFVYTzhCbVpRWUvSAZgBQVVfeXFMTlB1clNZcW5YbEEwU1M0Y0RoOHBXWXNCNWFMU3Z5eVB1OHhHZERfWXhOWlJMY1NEWjJzMWtVNkNhdHlwU3lKX0pHeGY5X1BnUWR6M3hoeHN1ZzF2TXc0M0R1dWNhWXE2YVdmRG1ESFNKZWdMRkFxSXdOaGlwOEppb0ZYcndybUMyWWZROTJBX2tMNXkxaERBMFI?oc=5)

@@ -1,4 +1,4 @@
-# News board — Tue 22 Dec 23:28 Vilnius
+# News board — Tue 22 Dec 23:32 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -11,7 +11,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 11 outlets · first report 45 h ago · [news](https://news.google.com/rss/articles/CBMimAFBVV95cUxQemVlaWNjZFF5SnFlZFpkeXpUUDlHNHV3bTdhbldCeFR1S05UY1JueEwtTnBWSnZrWDJncGRGWEdHSW5xZ3lMRk5qdnFlSWVCRlpweFl3RThQMTk1cktKc0lKcjE3bTdHcGdoY0JURlJSbkJqQ1RBeW1qcmhRUjZTRk5SbExTUkViaDVab2pCSGdnWFRaakVGbw?oc=5)
 - **56** 🇺🇸 📹 **Deadly train crash Biloxi crossings** — A deadly train crash in Biloxi forced the emergency closure of three major rail crossings.
   - Angle: Deadly Train Crash Closes Multiple Crossings in Biloxi · Show: train crash site and closed crossings · Next: Police and NTSB update
-  - 6 outlets · first report 32 h ago · [news](https://news.google.com/rss/articles/CBMimAFBVV95cUxQemVlaWNjZFF5SnFlZFpkeXpUUDlHNHV3bTdhbldCeFR1S05UY1JueEwtTnBWSnZrWDJncGRGWEdHSW5xZ3lMRk5qdnFlSWVCRlpweFl3RThQMTk1cktKc0lKcjE3bTdHcGdoY0JURlJSbkJqQ1RBeW1qcmhRUjZTRk5SbExTUkViaDVab2pCSGdnWFRaakVGbw?oc=5)
+  - 6 outlets · first report 33 h ago · [news](https://news.google.com/rss/articles/CBMimAFBVV95cUxQemVlaWNjZFF5SnFlZFpkeXpUUDlHNHV3bTdhbldCeFR1S05UY1JueEwtTnBWSnZrWDJncGRGWEdHSW5xZ3lMRk5qdnFlSWVCRlpweFl3RThQMTk1cktKc0lKcjE3bTdHcGdoY0JURlJSbkJqQ1RBeW1qcmhRUjZTRk5SbExTUkViaDVab2pCSGdnWFRaakVGbw?oc=5)
 - **56** 🇺🇸 📹 **DTLA train motorcycle collision** — A motorcyclist is killed after colliding with a Metro train in downtown Los Angeles.
   - Angle: Motorcyclist Killed in Collision With Metro Train in Downtown LA · Show: CCTV and scene aftermath
   - 7 outlets · first report 40 h ago · [news](https://news.google.com/rss/articles/CBMipAFBVV95cUxQS19RTExWMjBibU42Ymt4b3FjTFJsUk12bFpaYWdjdEtYcnNEaWYyY1h4dEdBYlczRkl4RUFjaGxJZldsNWx3Ynd2aFFMN0tpLTE2aG5OY1Q0OWg1ZEVzUGVWaVpGVElKWlJnVzg5anV3ck11d3ZkQ0J3NGxRWkNhdXlSVjRrSTh2U0Z6TjVXeW1COHBSb0xUT1A0QUQwdDJqWnJNYQ?oc=5)

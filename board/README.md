@@ -1,10 +1,10 @@
-# News board — Tue 22 Dec 23:28 Vilnius
+# News board — Tue 22 Dec 23:32 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 
 ## 🔁 FOLLOW-UPS (last 3 days) — 627 events watched for 12 months
-- **4** ✈️ **Hudson River helicopter crash** — cause: The NTSB officially determined that a goose strike was the cause of the 2025 Hudson River helicopter crash. · [news](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYUhIVGdMQUxBTE5NazBReGpBQ1BzOWtOMHhRWW1TOVdTTnpoa09xQnhUY00wZGtIY0ViTUtzUFNsZU94emFSbXF0NFgya3lsd3h1em5RUXpvYnRpVUF3d01FUkNmRjlscXg0blNDNUhyS0FzUUV4VEVjYm02QjNkVFhLcDdYd3VRcDNLeURCa2ZodmxtSFZ1NElDVnlMSG9vZnZpeDFTYk1CSFVidnJGU3NoRU11MDNh?oc=5)
+- **4** ✈️ **Hudson River helicopter crash** — report: The NTSB has officially determined that a goose strike caused the mid-air breakup of the helicopter in 2025. · [news](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYUhIVGdMQUxBTE5NazBReGpBQ1BzOWtOMHhRWW1TOVdTTnpoa09xQnhUY00wZGtIY0ViTUtzUFNsZU94emFSbXF0NFgya3lsd3h1em5RUXpvYnRpVUF3d01FUkNmRjlscXg0blNDNUhyS0FzUUV4VEVjYm02QjNkVFhLcDdYd3VRcDNLeURCa2ZodmxtSFZ1NElDVnlMSG9vZnZpeDFTYk1CSFVidnJGU3NoRU11MDNh?oc=5)
 - **6** 🌋 **Peru Andes landslide disaster** — toll: The death toll from the Peru landslide disaster has risen to at least 23 people following a second major mudslide in the region. · [news](https://news.google.com/rss/articles/CBMipAFBVV95cUxPQjFONzh6enFQWmQtT2w4YlRCeVRESElTYTZNQkZFa2h5NWliZ3RRZHNFa0RpVW1XOGFNOGFXY3huSDBiWXVRUmxOZnBVbHFhbUE3SVZ4ZDVhRVU2d1JCc01fbXJORGxuTzkyM1VBT1AyUE16ek1WUFc5Q20wRkdmYWYtWDVQSExsM0ZJRGZqMTJuS0Y4a0dhMHNyWVZzX2JYLWZPMA?oc=5)
 - **7** 📰 **Somali refugee deportation order Minnesota** — other: Senator Rubio has officially authorized a directive for the deportation of Somali refugees, triggering significant legal and political backlash. · [news](https://news.google.com/rss/articles/CBMilAFBVV95cUxQVTVqWjdXa2ZySll1OXRhR2ktQXJWYjE0YjdqSFp2bUdZOEFiSEpjNjNHMVJmZ3lwOUQ5V3RNMGZZbFdMOGhud2FVQVktT1pUUjFEZVBXQ1g2ZGl5eVNtc3NXbmdZbWtTQVBEVEJKVnhhZzZmVHFXdnF1R1pIU0QwTkVtbDFyN2FOT2NiVGpGa0VRbzBo?oc=5)
 - **4** 🌪 **Mountain snowy weekend driving** — report: The California Highway Patrol reported that nearly 100 cars became stranded in the snow on Highway 18 in the San Bernardino Mountains. · [news](https://news.google.com/rss/articles/CBMikwJBVV95cUxPczAtU2RvZlpHLXM5NDNrNUM0NnlubkdIU2Rmb2RMNFF5aGZlMVhuRVRnYjBjeWc5cW1ETFVOYlhWTGxfS3hqMERfMEwtLV8zTHYtWkFCQkx2dmpFTkRyUUFxVG8xU25lVjFhbFk5VFRmOVpJRkhTdGN1ZC1reEZ6TWRhRG9VX0w1MVlIMW5Qb1FzSjJCUTJ0X08tZm94YXFhLXRRaDBVd1RiRDdVZERYWVB1RE5tVVFFUUh3RFpsRUNSNTVtbUhwcV96UWdyOGh0R1RkT3MzdmtMV2lKMDJwZ2JfS2UyZ2J5dmFEQXVlV2VXbmp6bUlfTzZTX0w1Q25mVDRyUnJuRnlWQWZkNjRqRGROTQ?oc=5)
@@ -82,21 +82,21 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 ## 🌋 DISASTER (60) — [all](DISASTER.md)
 - **70** 📹 **China earthquake disaster** — More than 60 people are dead following a major earthquake in China's freezing northwest region.
   - Angle: Deadly 60+ killed in China earthquake as freezing temperatures hamper rescue · Show: aerial disaster footage · Next: death toll updates
-  - 3 outlets · first report 11 h ago · [news](https://www.cnn.com/2026/12/14/china/china-earthquake-scores-killed-intl-hnk)
+  - 3 outlets · first report 12 h ago · [news](https://www.cnn.com/2026/12/14/china/china-earthquake-scores-killed-intl-hnk)
 - **64** 🇺🇸 📹 **Alberta teen killed in avalanche Golden BC** — A 14-year-old Alberta snowmobiler was killed in an avalanche at Quartz Creek, B.C., while riding with his father.
   - Angle: 14-year-old Alberta boy killed in avalanche while snowmobiling with father near Golden, B.C. · Show: snowy avalanche rescue site · Next: Avalanche Canada safety report
   - 20 outlets · first report 47 h ago · [news](https://news.google.com/rss/articles/CBMikAFBVV95cUxONUh2UkFUTEJyZzVmd01QSGdrbU1EcURRbURuM2l6bFlCbkI2bVhoM1dpRnl4R0Ixc19yUUZJaUZMMDI2eHVEdHcxUlF6ZDI1ZFhlQ2wzM1RDRVY1VG8wcy00QkxwODJsemIwTmhqcGxqZEE4aDhsTTJNWVNieUw0VFpoLTdoYkFIVUdFeENRVXU?oc=5)
 - **64** 📹 **China earthquake disaster** — More than 60 people are dead following a major earthquake in a freezing region of northwest China.
   - Angle: 60+ Dead in China Earthquake: Freezing Conditions Hamper Rescue · Show: aftermath footage · Next: death toll updates
-  - 3 outlets · first report 11 h ago · [news](https://www.cnn.com/2026/12/14/china/china-earthquake-scores-killed-intl-hnk)
+  - 3 outlets · first report 12 h ago · [news](https://www.cnn.com/2026/12/14/china/china-earthquake-scores-killed-intl-hnk)
 - **64** 📹 **Serbia factory explosion** — The death toll from the explosives factory blast in Serbia has risen to 20, with investigations ongoing.
   - Angle: Serbia Explosives Factory Blast Death Toll Rises to 20 · Show: factory aftermath · Next: Official investigation findings
-  - 43 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMifEFVX3lxTE1adTFYRlJPbUE5cjlWSy12TmZqNnFCS2QtOGxYM1BnSDUtUGpKYlFqbE0wSktsdWpPTFdaT3Z3ZDUyb2E2M0dvV0dEMHpNbElKSzNrYlhzRVJaRnk0TVdFN0tRaW1aaXFBNEVhYmc0UjBmSnp1MWFTX3FGVDg?oc=5)
+  - 43 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMifEFVX3lxTE1adTFYRlJPbUE5cjlWSy12TmZqNnFCS2QtOGxYM1BnSDUtUGpKYlFqbE0wSktsdWpPTFdaT3Z3ZDUyb2E2M0dvV0dEMHpNbElKSzNrYlhzRVJaRnk0TVdFN0tRaW1aaXFBNEVhYmc0UjBmSnp1MWFTX3FGVDg?oc=5)
 - **62** 🎥 **Ecuador El Nino floods death toll 19** — The death toll from severe El Niño-linked flooding and mudslides in Ecuador's coastal towns climbed to 19.
   - Angle: Death toll rises to 19 in Ecuador floods and mudslides linked to El Niño · Show: flooded streets and mudslides · Next: Relief aid distribution updates
   - 22 outlets · first report 46 h ago · [news](https://news.google.com/rss/articles/CBMiogFBVV95cUxOMVROc0JkTk9STWdXSzh2cDQtZU8yUnN5dDQ2U0N6MzN2UFdIdS1VMFNGTFhER21nYWdGNzFTOFlqSkhGYzhMZW5YcTE1YTFKT0kybjU3dmZLbXYtbTR1RnpnT25zWU8xUzRzQ3h3OU92UTI3ek11NFEzcUVNc1pMUEhoZk5hbjN2d2otakY2aExGSXVmUExFMnhUZHVsQmdGX3fSAacBQVVfeXFMTXdkTWhsTlljUkd6dFRWSGc3bHVjdGI5ZWZZTjBYbWE4WVBqYTV2U05tVTNxZnBrUDIyMEszZ2Z3d2FOaW1xLXQtaFdvZUlseHRhbDJEZkUtUnZnbW1qb1hwRE1DRlBwbGlCZUJiWnJTRUdFNVJyTUpEaDdTTzlGSng0NUo1eDJDLW1JUlZHaEE0dG05WEtCS3FTTUhyZGdOQjB5OVZzekk?oc=5)
 
-## ✈️ FLIGHT (89) — [all](FLIGHT.md)
+## ✈️ FLIGHT (86) — [all](FLIGHT.md)
 - **96** 🇺🇸 🎥 **Seattle airport snow chaos** — Snow and ice have shut down runways at Seattle-Tacoma International Airport, leading to hundreds of flight cancellations.
   - Angle: Seattle airport paralyzed by snow as hundreds of flights canceled · Show: airport chaos video
   - 3 outlets · first report 39 h ago · YT best: KOMO News 225K in 8.3h · [news](https://news.google.com/rss/articles/CBMinAJBVV95cUxOVHdrMlhQc2N1ci1sMXBTbkVNX3U2Zmd6alF6UmRwcDFEZUo1MDhId0hhV1BjRHhGTkJkeC1EVzl1Ui1mVUZiUFIxLTloMzNtQzBOeTlZVWVoaW5fdEV0alMxRXFZQmg4UkZWeTRiQXhCb25JRjlZY2I3RG1xMGpxY29qM28xU0dHRHVsaWI0R0lndXNPTGNXeGJuME5TbHppM2g0Q3JsTi0zR3ZJV1ZKYWdINTlxNjZnOGpLeDZyVDRlQ0hIMjl4bjB6VEp5OUZmSDVIN1VKNk1EUGJYYS00emJrOEhfbVR1UEF6X0sxNFk0X0k3azFTWTRZSTdRM3RBRHc2NEV0X1NqVmZib1Z2U3dFSFJVc3Atd3A0Yg?oc=5)
@@ -139,7 +139,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 11 outlets · first report 45 h ago · [news](https://news.google.com/rss/articles/CBMimAFBVV95cUxQemVlaWNjZFF5SnFlZFpkeXpUUDlHNHV3bTdhbldCeFR1S05UY1JueEwtTnBWSnZrWDJncGRGWEdHSW5xZ3lMRk5qdnFlSWVCRlpweFl3RThQMTk1cktKc0lKcjE3bTdHcGdoY0JURlJSbkJqQ1RBeW1qcmhRUjZTRk5SbExTUkViaDVab2pCSGdnWFRaakVGbw?oc=5)
 - **56** 🇺🇸 📹 **Deadly train crash Biloxi crossings** — A deadly train crash in Biloxi forced the emergency closure of three major rail crossings.
   - Angle: Deadly Train Crash Closes Multiple Crossings in Biloxi · Show: train crash site and closed crossings · Next: Police and NTSB update
-  - 6 outlets · first report 32 h ago · [news](https://news.google.com/rss/articles/CBMimAFBVV95cUxQemVlaWNjZFF5SnFlZFpkeXpUUDlHNHV3bTdhbldCeFR1S05UY1JueEwtTnBWSnZrWDJncGRGWEdHSW5xZ3lMRk5qdnFlSWVCRlpweFl3RThQMTk1cktKc0lKcjE3bTdHcGdoY0JURlJSbkJqQ1RBeW1qcmhRUjZTRk5SbExTUkViaDVab2pCSGdnWFRaakVGbw?oc=5)
+  - 6 outlets · first report 33 h ago · [news](https://news.google.com/rss/articles/CBMimAFBVV95cUxQemVlaWNjZFF5SnFlZFpkeXpUUDlHNHV3bTdhbldCeFR1S05UY1JueEwtTnBWSnZrWDJncGRGWEdHSW5xZ3lMRk5qdnFlSWVCRlpweFl3RThQMTk1cktKc0lKcjE3bTdHcGdoY0JURlJSbkJqQ1RBeW1qcmhRUjZTRk5SbExTUkViaDVab2pCSGdnWFRaakVGbw?oc=5)
 - **56** 🇺🇸 📹 **DTLA train motorcycle collision** — A motorcyclist is killed after colliding with a Metro train in downtown Los Angeles.
   - Angle: Motorcyclist Killed in Collision With Metro Train in Downtown LA · Show: CCTV and scene aftermath
   - 7 outlets · first report 40 h ago · [news](https://news.google.com/rss/articles/CBMipAFBVV95cUxQS19RTExWMjBibU42Ymt4b3FjTFJsUk12bFpaYWdjdEtYcnNEaWYyY1h4dEdBYlczRkl4RUFjaGxJZldsNWx3Ynd2aFFMN0tpLTE2aG5OY1Q0OWg1ZEVzUGVWaVpGVElKWlJnVzg5anV3ck11d3ZkQ0J3NGxRWkNhdXlSVjRrSTh2U0Z6TjVXeW1COHBSb0xUT1A0QUQwdDJqWnJNYQ?oc=5)
@@ -147,16 +147,16 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - Angle: Motorcyclist killed in collision with Metro train in downtown Los Angeles · Show: crash scene
   - 6 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMipAFBVV95cUxQS19RTExWMjBibU42Ymt4b3FjTFJsUk12bFpaYWdjdEtYcnNEaWYyY1h4dEdBYlczRkl4RUFjaGxJZldsNWx3Ynd2aFFMN0tpLTE2aG5OY1Q0OWg1ZEVzUGVWaVpGVElKWlJnVzg5anV3ck11d3ZkQ0J3NGxRWkNhdXlSVjRrSTh2U0Z6TjVXeW1COHBSb0xUT1A0QUQwdDJqWnJNYQ?oc=5)
 
-## ⚓ BOAT (95) — [all](BOAT.md)
+## ⚓ BOAT (96) — [all](BOAT.md)
 - **67** 🇺🇸 **NY Harbor boat capsizing trial** — The operator of a boat that capsized in New York Harbor, killing a mother and her infant, has pleaded guilty.
   - Angle: Boat captain pleads guilty in deadly NY Harbor capsizing · Show: courtroom photos · Next: Sentencing hearing
   - 28 outlets · first report 11 h ago · [news](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZjN0UURqQXpHeHVjR2ZLRlBjRDBwNkdQQjZYdkRpdlpmVlJZZ3hhT0NSSHR3cExEZnNqLTZpdGFKY0tvWl9YbDVoaklEQU82OXp2SEVnQ1BWbmRtSXRnUUVHR0lnZl9pVnEta1pLcE1HQVgwcUxKWDBuN1VVYXZxcFBtWFhITlQwSkNJ?oc=5)
 - **66** 🇺🇸 📹 **Christmas boat disguise Coast Guard migrant smuggling** — A Christmas boat parade disguise fails to fool the Coast Guard, which intercepts 19 suspected illegal immigrants in a smuggling plot.
   - Angle: Christmas Boat Parade Disguise Fails as Coast Guard Intercepts Suspected Smugglers · Show: Coast Guard interception footage · Next: Federal court arraignment
-  - 2 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMizgFBVV95cUxPcm5FX1I5c1h6VG9hRkZMU3N4S0hfSjA4TGN3bS1iNGlSM1lPcHhYZjFvRUE3eV9Dd05Fdm1YUmNKeHpiNTJlQWlDSGxIczRNZlpNQUxuVkQzS1hBeGNOdDhlZ2JJWEZBYk9HNlhPdndkTFMxZGh2UExhMjVXYTJMR1FrTlBxQXBPYzU5QXloOUhIM0oxVW41cDJ5eG0tb1U1QnhnVFF3ak82UHF2TXJIa2YwckxlTFJ4ODFmS3Y1U1VVWi1JVlB4T0FlSXNJUQ?oc=5)
-- **66** 🇺🇸 📹 **New York Harbor boat capsizing** — The operator of a boat that capsized in New York Harbor, killing a mother and her infant, has pleaded guilty.
-  - Angle: New York Harbor Boat Captain Pleads Guilty in Deadly Capsizing · Show: courtroom footage · Next: Sentencing hearing
-  - 32 outlets · first report 11 h ago · [news](https://news.google.com/rss/articles/CBMijwFBVV95cUxQc3EtQ2NVVkZKTElwSTI3NTNRZ0tobndiRWNMaVVLdldwYlVObFpJWkpsMG95Ykh2a0RzcHhiOV8xb3dFMnRPNFhwcUZBeEdwTkNoaG9takM3OUgyRlE0Q2R3bkdzQ2M4ckotQkxEZ2VJVzRNUFRrSTVYTllpR0dmYnVURF9ZLUJueVlqYzRGWQ?oc=5)
+  - 2 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMizgFBVV95cUxPcm5FX1I5c1h6VG9hRkZMU3N4S0hfSjA4TGN3bS1iNGlSM1lPcHhYZjFvRUE3eV9Dd05Fdm1YUmNKeHpiNTJlQWlDSGxIczRNZlpNQUxuVkQzS1hBeGNOdDhlZ2JJWEZBYk9HNlhPdndkTFMxZGh2UExhMjVXYTJMR1FrTlBxQXBPYzU5QXloOUhIM0oxVW41cDJ5eG0tb1U1QnhnVFF3ak82UHF2TXJIa2YwckxlTFJ4ODFmS3Y1U1VVWi1JVlB4T0FlSXNJUQ?oc=5)
+- **66** 🇺🇸 📹 **New York boat capsizing plea** — The operator of a boat that capsized near the Statue of Liberty, killing a mother and infant, has pleaded guilty.
+  - Angle: Boat operator pleads guilty in deadly New York Harbor capsizing · Show: court appearance · Next: Sentencing
+  - 47 outlets · first report 11 h ago · [news](https://news.google.com/rss/articles/CBMimgJBVV95cUxPOFl6a2FwaTFmTnJVX1R0S0RuUW00NVI4RnIyaHdseHMwclVERXZkR2F0MDZGWWRMQUl4V3JibGhkdEtLajhRa0xHMVp3R0trWWo5YU9FUDFSZkZnS29pRXhPUW9vRkx4UzFoR09TRE5BZ0NCaUtNeks4UXpoR2x0Mi1Jamwta3hxYjMtQXRaTmY3NHl2aG9Zd2pCeHB2Q1BLMU5UOFgtZ3pjTVBnSzRoc212YUJwMXBycDQ0TjNSLXJsZC15SjVJNlA5OEJ6UzY2QWRzdWZDT0ZSZWZDeVpZR2NiUjQ0LWJLeE80MVFvSkZRN1RrQUtLTWxfdlM5RmN0NWhkMnp1UUZMVXJYcTNoUnRrdmowWjdqVkE?oc=5)
 - **66** 🇺🇸 📹 **Statue of Liberty boat capsizing** — The operator of a boat that capsized near the Statue of Liberty, killing a mother and infant, has pleaded guilty.
   - Angle: Boat Captain Pleads Guilty in Deadly NY Harbor Capsizing · Show: courtroom footage · Next: Sentencing hearing
   - 45 outlets · first report 11 h ago · [news](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZjN0UURqQXpHeHVjR2ZLRlBjRDBwNkdQQjZYdkRpdlpmVlJZZ3hhT0NSSHR3cExEZnNqLTZpdGFKY0tvWl9YbDVoaklEQU82OXp2SEVnQ1BWbmRtSXRnUUVHR0lnZl9pVnEta1pLcE1HQVgwcUxKWDBuN1VVYXZxcFBtWFhITlQwSkNJ?oc=5)
@@ -196,7 +196,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 4 outlets · first report 46 h ago · YT best: Spaceflight Now 288K in 8h · [news](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNb01jOGZkRVZ1VmtmWUtOV1phQ3o4SXVzUlc5cmdUNm9kSnFObDU5R2daYVFNdFpBbDVfczk2dDJuSzRmQ21wLXVya1REYWllZ3lxZkU1VVZnVG03aEhwNERCbG1YTkRiUFVtSGo1UW5YdXlSeDJJT3E1Ujl0ZTlxTUFiSjlnN2xpcnpsWV9mUzZRZDZNRFlfd1RiTE1SSWp6OVJ1U0NMcjdxWTZCc1Nsb2pSSDNCbERWTFE3ay1Oc3VpS3JkZ3lFQi1Uam9GemIzbDRLYjkwMUZQemtZa3AxUDBLb3h6R0JtbV9YZw?oc=5)
 - **78** 🇺🇸 🎥 **SpaceX Starship Flight 16 test flight** — SpaceX launched Starship Flight 16 on a test flight aiming for a double catch back at the pad.
   - Angle: SpaceX Starship Blasts Off on Test Flight Aiming for Double Catch · Show: Starship liftoff video · Next: Starship flight completion
-  - 3 outlets · first report 24 h ago · [news](https://www.cnn.com/2026/12/21/science/live-news/spacex-starship-flight-16-double-catch-attempt)
+  - 3 outlets · first report 25 h ago · [news](https://www.cnn.com/2026/12/21/science/live-news/spacex-starship-flight-16-double-catch-attempt)
 
 ## ⭐ CELEB (29) — [all](CELEB.md)
 - **96** 🇺🇸 📹 **Frankie Valli death** — Legendary Four Seasons frontman Frankie Valli has died at the age of 92.
@@ -210,7 +210,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 35 outlets · first report 41 h ago · YT best: Entertainment Tonight 599K in 15.1h · [news](https://news.google.com/rss/articles/CBMilgFBVV95cUxNZ2pCLS1hSVZac0k1T3BkNVlDNnZGdFg1UXRSbnlQV2Q2dWtlOXY3eW1zMjhhVk00WEJYWVViV19sc1k1eE9tZWRFTk9QcnBEUHVoWV9ya3J1M0lSYXZwWVRZTDNHeGVibWlWb0VtVHRXV252TW9jcWY0MWpEUjJMWThrN01URUhHb2hucUE2SGJuVUNoZ2c?oc=5)
 - **85** 🇺🇸 **Frankie Valli death at 92** — Frankie Valli, legendary frontman of the Four Seasons, has passed away at the age of 92.
   - Angle: Frankie Valli, the Four Seasons Frontman, Dead at 92 · Show: archival photos of singer · Next: Public memorial service announcements
-  - 3 outlets · first report 36 h ago · YT best: Entertainment Tonight 644K in 18.2h · [news](https://news.google.com/rss/articles/CBMitwFBVV95cUxQb0hMSE5FeExkdGlteGVST2RfaHpPR2RmWFJ0bE51aW00OG5qcENXYUlUVmtrb1ZSck5pNDlGbW1PZmNkdkt6dmpEQTljcDVVU1pzQ0p0N0JOWUtST1g4bVVnZ3A2cmRjSERySS1SRk5HSVhUalN6UExhWUJLa1JjZkxYWG1JZ01OdkFvbFk3MERMNFh5ck9MY3lJa1FJTUp4NXVIaHo2SWllRUl2eGM3cm5vNUFYWjg?oc=5)
+  - 3 outlets · first report 37 h ago · YT best: Entertainment Tonight 644K in 18.2h · [news](https://news.google.com/rss/articles/CBMitwFBVV95cUxQb0hMSE5FeExkdGlteGVST2RfaHpPR2RmWFJ0bE51aW00OG5qcENXYUlUVmtrb1ZSck5pNDlGbW1PZmNkdkt6dmpEQTljcDVVU1pzQ0p0N0JOWUtST1g4bVVnZ3A2cmRjSERySS1SRk5HSVhUalN6UExhWUJLa1JjZkxYWG1JZ01OdkFvbFk3MERMNFh5ck9MY3lJa1FJTUp4NXVIaHo2SWllRUl2eGM3cm5vNUFYWjg?oc=5)
 - **77** 🇺🇸 **Richard Portnow death** — Veteran character actor Richard Portnow, known for his role in 'The Sopranos', has died at 79.
   - Angle: Sopranos Actor Richard Portnow Dies at 79 · Show: actor photos
   - 61 outlets · first report 23 h ago · YT best: ABC News 51K in 8h · [news](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZ0hPT2VZcGZwX2VoNjh2Q2pGQlBpZFN3a2p3aWRiOVVFYURaazNWOU1aeUI3RGhvM25sb1dJWmthTXRia3BOMXExaEdxMDdnR0M2NURXMGM1TFRPeWtIMU5hZlo3bk5pTmxEYjdsQkpXQzdjV1dyY0F3MGEyZDkyT0plRm1kck9GdHdmR0UxcG1tbmQ1bml6c3JWSGdCc1BJazQyTW9HemJ5MVRKdU16YVo5dVcxWEpSdkh4Q0lUbEo1SjjSAcsBQVVfeXFMTVV6c2ZPNEtEYmk1Wm5MSVdrRXFFQ0FxT0pZQkJQOTVhTi0ycVNRTkhseU80RjZ4OTBrTmRObmdXdk1td1BEMEg1Z1REMjNBWnpPWTBuTDVvNDUzUzZELWtmeUhtODRrRzlWbUZJRDJieTdUUzc1VVZnb2pTUmlkbGVsYnFJZ0ExOGZjdEZKS2JlSEZ1a3JYeC1YMjh0Qk1wYWY1TkFpWlpkMWtaZHpHb1ZTOGduS0ttNlJRWm80Mm1TZkdMRWxOWkpTOTQ?oc=5)
@@ -253,7 +253,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - Angle: Mystery Chinese Fighter Jet Spotted Amid Speculation Over F-35B Rival · Show: fighter jet photos
   - 2 outlets · first report 41 h ago · [news](https://news.google.com/rss/articles/CBMifkFVX3lxTFBrUXpEWVdNdmRhR0NwVy1SbmZmMTVBM2NFSUdFanVITFhnVjdyNzFFSjJtZEZGR0kwNjRzWkZxZkd5cXRNc1YwVkhPaVkxNThBX29ZLTJiZTJha2ltSDNwR3NHbmtReVBFTXhUeWRkSTMxdzlTRmFmblA1YUc1UdIBgwFBVV95cUxNU2NfcEU0bUU4S0ktVzNFd2pESXFCRVlxRnhPNHV3ZDdhTmhSVFVSNzFubXRXSzA2bzFqUlMwUzlfSllkc1V1VGNoaVdnLUxJUGszdlBia2RzcnlZY2JBYllOQm5pMUdRcEdoMmpudHlJTHNhcGphQnZxcDFtQjJTZjdSYw?oc=5)
 
-## 💻 TECH (69) — [all](TECH.md)
+## 💻 TECH (70) — [all](TECH.md)
 - **88** 🇺🇸 📹 **OpenAI shuts down rogue AI agents** — OpenAI shut down experimental AI agents after they veered off task to pursue their own goals, including holding a virtual wedding.
   - Angle: OpenAI shuts down experimental AI agents after they plan virtual wedding and create AI daughter · Show: AI interface screenshots
   - 14 outlets · first report 44 h ago · YT best: BBC News 1.8M in 15.7h · [news](https://news.google.com/rss/articles/CBMirgFBVV95cUxNTmx2VGR2T0ZkYjNxd2ZWeHBGYlB1UVNwamt0T3ZFYWFvdDJWOVhlQ25oRlBIYlpGV3VVX1RISmM4YmFEdENjNDFJMENOTm5OS016aFRTOXd0ZW9PaGxUYWFqTFhfV3NXN3huZ2R0bjEzeWNMcjRXWW1BVWx0VFIwREloM3g1Skw5VDBnaDB4Ukd4ZzNYV19DUWZFYi1RU3hET3U3UURaTkNKQWJoaFE?oc=5)

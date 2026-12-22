@@ -1,4 +1,4 @@
-# News board — Tue 22 Dec 23:28 Vilnius
+# News board — Tue 22 Dec 23:32 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -90,12 +90,15 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **55** 🇺🇸 **Tesla Autopilot lawsuit** — A new lawsuit alleges a fatal crash involving a Tesla on Autopilot resulted in the decapitation of the driver.
   - Angle: New Lawsuit Claims Tesla Autopilot Led to Fatal Decapitation Crash · Show: photos of vehicle · Next: court hearing
   - 2 outlets · first report 26 h ago · YT best: NBC New York 76K in 39.7h · [news](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSzlkWnVINTlFWTJMVTVlVHk5Y1Vtb0V4eHVKVTBwN1RsaGVUNUt0YUVHLWxOSEZkSEh4U05zRWswNzd3ZXNWQ0VtLVI0VmZaeHNQall0a2NZTjBkdUVNREhYZ1Zvd1B2OUNDX2Rkby1KSEJnUkRBUkJkT2NsbVlyWTVvUHJPYTJDVnVHOFNMZTZfRDlxdXY4anN3VWVmd0ZELTNOSmJ4YVFkUFJyUTV3NGlJRzhETzhrZUFz?oc=5)
-- **55** 🇺🇸 **Tesla Autopilot lawsuit** — A lawsuit has been filed against Tesla by the widow of a doctor killed in a 2025 crash involving Autopilot technology.
-  - Angle: Tesla Sued by Widow of Doctor Killed in Autopilot Crash · Show: crash scene photos · Next: court hearing
+- **55** 🇺🇸 **Tesla Autopilot lawsuit** — A widow is suing Tesla over a 2025 crash where a doctor was killed after the vehicle's Autopilot system allegedly failed to avoid a semi-truck.
+  - Angle: Tesla Sued Over Deadly Autopilot Crash · Show: photos of crash · Next: Court hearing
   - 16 outlets · first report 26 h ago · YT best: NBC New York 76K in 39.2h · [news](https://news.google.com/rss/articles/CBMilwFBVV95cUxQOU1fZF9nOFJaQ0FmTWhwbXEwekxRTXNFMWNFSk1wSHphNUlMVDNVZVNXUDloVmdldFZHVThWWlFzOHRldkFzaWpPWWI5Mmt2MzFWQUVRLXpRM2oyNVVtYmN6OFlzczkwOUFKQ0kwZWNsWGFHVlR0TVlLRkxrd1dQRzFnWC0xRFgxSzAzeWd3V01iZ1hXVXI4?oc=5)
 - **55** 🇺🇸 **Tesla Autopilot lawsuit** — A widow has filed a lawsuit against Tesla alleging Autopilot failure in a 2025 crash that killed her husband.
   - Angle: Widow Sues Tesla After Fatal Autopilot Crash · Show: photos of crash · Next: Court proceedings
   - 9 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMi6gFBVV95cUxOVWRiclRBVjMtODdlcFdBeGdwaDBkRlgtLWxYQm1MMUEtSDBYT0hTZGtxZzFKMnF5MVdkQWZ1UklVMVh1T0ZJMXpOMUhFMjNBRHZjd0FOMHo3YTItbHFJZ25RS2RxaEZfMXk2d1dDdHl6ZEJxelJHUkp3Z2hlWjVMbmxOdFVrSlBBaEtUZktCNnN5UWVQUWZFbkJIdFhyeWJYektMOS00STdRZ2I1MUVzOWtMWVhJaDczRWdaZU93b1RmT05FUzY1SlY5MWVqMnV1eER0blRtRmdRUUJyaHFmanRWdlRpd3hXc2c?oc=5)
+- **55** 🇺🇸 **Tesla Autopilot lawsuit** — A lawsuit has been filed against Tesla following a fatal 2025 crash involving the Autopilot system.
+  - Angle: Widow sues Tesla over deadly Autopilot crash · Show: Tesla crash photos · Next: Court proceedings
+  - 15 outlets · first report 22 h ago · [news](https://news.google.com/rss/articles/CBMilwFBVV95cUxQOU1fZF9nOFJaQ0FmTWhwbXEwekxRTXNFMWNFSk1wSHphNUlMVDNVZVNXUDloVmdldFZHVThWWlFzOHRldkFzaWpPWWI5Mmt2MzFWQUVRLXpRM2oyNVVtYmN6OFlzczkwOUFKQ0kwZWNsWGFHVlR0TVlLRkxrd1dQRzFnWC0xRFgxSzAzeWd3V01iZ1hXVXI4?oc=5)
 - **53** 🇺🇸 **Guitar Center OhioHealth data breaches** — Multiple major brands, including Guitar Center affecting 4.4 million and OhioHealth impacting 3 million, reported massive data breaches.
   - Angle: Guitar Center and OhioHealth data breaches expose millions of customer records · Show: cybersecurity warning graphics
   - 6 outlets · first report 35 h ago · [news](https://news.google.com/rss/articles/CBMihwFBVV95cUxNNlBDTzlPOVVSb1NqeHZ2TlNMQkhMV1R0TXJuY2RCZUlUbmlUZDJsYTFqNmNzeVdFTHpvSGg0SWZGUjRVU3Y4bkVDRklWWU9zT3VsWWJScnhESEdsR29PekxSNWN6Vkc1cTYyby1qU0hwb2RmekZ5WFpuWXEtNWNWWmstQ0M5WmPSAYwBQVVfeXFMUDRNazJBYVZiNFdpZkdBWGRFV25hQ3BGRXVwSmZHWnllVkZac3A0RnM5S2ZJWDZzRFBMalJwcGI2ZnhMczBBQW5rUE9EWU0yQ1hneHVqclJXXzhiU05PMlZBOHRGUURUS3FNTExRcDRkTl9UWUNOTmtyZFFuMGZHR1lDNUVBZHQtVHE3SmQ?oc=5)

@@ -1,4 +1,4 @@
-# News board — Tue 22 Dec 23:28 Vilnius
+# News board — Tue 22 Dec 23:32 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -50,10 +50,10 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 3 outlets · first report 30 h ago · [news](https://www.cbsnews.com/news/polar-bears-killed-iceland-likely-mother-cub/)
 - **47** 🇺🇸 **New US land mammal discovery** — Scientists discover a tiny shrew, marking the first new US land mammal found in 80 years.
   - Angle: Scientists Discover First New US Land Mammal in 80 Years · Show: tiny shrew photos
-  - 4 outlets · first report 44 h ago · [news](https://news.google.com/rss/articles/CBMipgFBVV95cUxQcWpaajlpaTBJSjhBVDB6UXJFTS03V1o2RnBsNG9CVjcyY19FV2ZZODVqZXM2d2EtclhFR1J2RWh6cXVRWjlOMXNkV19OYTgzYjRHWUduMEVRejVGTzhFSkZhUVkzeENTU3NKOEpXR0hJZlJvWTN5clowaGcyUzJmYlFpUkhXOU9qTXJRajYxcjZzcTQyNjB4SU1YOFMtYnloRzh3TXlB?oc=5)
+  - 4 outlets · first report 45 h ago · [news](https://news.google.com/rss/articles/CBMipgFBVV95cUxQcWpaajlpaTBJSjhBVDB6UXJFTS03V1o2RnBsNG9CVjcyY19FV2ZZODVqZXM2d2EtclhFR1J2RWh6cXVRWjlOMXNkV19OYTgzYjRHWUduMEVRejVGTzhFSkZhUVkzeENTU3NKOEpXR0hJZlJvWTN5clowaGcyUzJmYlFpUkhXOU9qTXJRajYxcjZzcTQyNjB4SU1YOFMtYnloRzh3TXlB?oc=5)
 - **47** 🇺🇸 **New US land mammal discovered** — Scientists announced the discovery of a tiny shrew, marking the first new US land mammal discovered in decades.
   - Angle: Scientists Discover First New U.S. Land Mammal in Decades · Show: tiny shrew photo
-  - 4 outlets · first report 44 h ago · [news](https://news.google.com/rss/articles/CBMipgFBVV95cUxQcWpaajlpaTBJSjhBVDB6UXJFTS03V1o2RnBsNG9CVjcyY19FV2ZZODVqZXM2d2EtclhFR1J2RWh6cXVRWjlOMXNkV19OYTgzYjRHWUduMEVRejVGTzhFSkZhUVkzeENTU3NKOEpXR0hJZlJvWTN5clowaGcyUzJmYlFpUkhXOU9qTXJRajYxcjZzcTQyNjB4SU1YOFMtYnloRzh3TXlB?oc=5)
+  - 4 outlets · first report 45 h ago · [news](https://news.google.com/rss/articles/CBMipgFBVV95cUxQcWpaajlpaTBJSjhBVDB6UXJFTS03V1o2RnBsNG9CVjcyY19FV2ZZODVqZXM2d2EtclhFR1J2RWh6cXVRWjlOMXNkV19OYTgzYjRHWUduMEVRejVGTzhFSkZhUVkzeENTU3NKOEpXR0hJZlJvWTN5clowaGcyUzJmYlFpUkhXOU9qTXJRajYxcjZzcTQyNjB4SU1YOFMtYnloRzh3TXlB?oc=5)
 - **47** 🇺🇸 **Orphaned right whale Calvin gives birth** — Calvin, a North Atlantic right whale orphaned by a ship strike years ago, has given birth to her fifth calf, marking one of five newborns recorded in NOAA's 2027 season.
   - Angle: Orphaned right whale Calvin gives birth to fifth calf in NOAA season · Show: whale and calf aerial photos · Next: NOAA calving season updates
   - 4 outlets · first report 46 h ago · [news](https://news.google.com/rss/articles/CBMiY0FVX3lxTE56bWNSd01qV3FiREh2S0N4M19DT2poTEM1RkROdWNNU2pZOC1PeEl3VFB1TDVkRndtX1Q5cUhPSUtWUko4ME9XbnNzZ3RsTkZQcEVzWXlpVXlNa3VVc3V2X0E5dw?oc=5)

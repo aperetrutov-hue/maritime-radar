@@ -1,4 +1,4 @@
-# News board — Tue 22 Dec 23:28 Vilnius
+# News board — Tue 22 Dec 23:32 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -59,7 +59,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 20 outlets · first report 43 h ago · [news](https://news.google.com/rss/articles/CBMia0FVX3lxTFA3VndJLXg4QnJBeDFlQWdSd0JOTDdpTnRha1BIbjdrcGhyNFh4aW9wTTdVTXc1bzdObExSQlFRS0FDMDc1ZWhrZEdVWHRibW9iWWhlS1lQREpQRnFrei1acHNzTld3WTNlSFRJ?oc=5)
 - **45** 🇺🇸 **King County measles cases** — Two unvaccinated children have been diagnosed with measles in King County, Washington.
   - Angle: Two new measles cases confirmed in King County children · Show: health alert graphics
-  - 4 outlets · first report 2 h ago · [news](https://news.google.com/rss/articles/CBMiygFBVV95cUxQRXBuMVlkUkZKeU1QNkE3UFZKQ3pZcnhwWTJrbllyZUhiamQwNUhfUGVuLWZVdVdzSUdsRUxMcTl0SU83OHlJQ1k4SjZTZk1CTnd6MG56bWpHQjFZZkR1N2o5UFVncXNCbmFVV0I1MFJhQW1PTmZGbFl0WEkyYW9TT0FYWG5HdmVPZWo3Q0pBSm9QdVVtR25zM3lkQ0hMTzE2QVRhRElzVWRwRXdRLU1kMDdLcG5HMFJnLUxrYUlfTDBmblVVZDI5WjVn?oc=5)
+  - 4 outlets · first report 3 h ago · [news](https://news.google.com/rss/articles/CBMiygFBVV95cUxQRXBuMVlkUkZKeU1QNkE3UFZKQ3pZcnhwWTJrbllyZUhiamQwNUhfUGVuLWZVdVdzSUdsRUxMcTl0SU83OHlJQ1k4SjZTZk1CTnd6MG56bWpHQjFZZkR1N2o5UFVncXNCbmFVV0I1MFJhQW1PTmZGbFl0WEkyYW9TT0FYWG5HdmVPZWo3Q0pBSm9QdVVtR25zM3lkQ0hMTzE2QVRhRElzVWRwRXdRLU1kMDdLcG5HMFJnLUxrYUlfTDBmblVVZDI5WjVn?oc=5)
 - **45** 🇺🇸 **CDC measles plan** — The CDC has announced a five-part plan to eliminate measles in the United States, projecting a three-year timeline.
   - Angle: CDC unveils plan to eliminate measles in the US · Show: none
   - 3 outlets · first report 5 h ago · [news](https://news.google.com/rss/articles/CBMigAFBVV95cUxQTi03eS0wYklBdXJMNy1MRlh2NTFzZ0staDNZdnpvQXdqZ3h0d2x6b1VlN0VrZzRXY2ZQT245d0I3NjdqbU1TU2N6STQwNzJ2amdpSzZiRFYxQjE4dVRQSDRSOEl6dWFzRTQ2Xy1acktyUzBoUGpEWHR5cWJnQlRUYtIBhgFBVV95cUxQVHVJb082UkotX0xqZjdrRkFHNy1rWi1iajBiRGlDYlJoMHNGQk9KTkkta3dHMUZ5LUkydVlOWTAyVlZRbWxjU0ZQSDBmZFlrczIxRHBGcWhyNWpDUXA0UmZ5cm52azBzSVlkUTNSaG9xSFZiRG9peFFVSllnOFRLbm9lM0NoQQ?oc=5)
@@ -68,7 +68,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 4 outlets · first report 23 h ago · [news](https://news.google.com/rss/articles/CBMiugFBVV95cUxNWkl2VXhRcHdNakdLZk15Sk9odW5QRlBDUG1XNHZtZ3hWcERCbEhGWmp3YVQ5Z2tXSXVfSkVWWkNHSTZrSG84NnB2cEduSjQ1d3M0bWpaYkU2UGQ0anBMc190dExybGZjakc4S3p1S00zcWkwUXpUWFVvZnNOT2NTWGhsN203THEzR080Vjc4VU5SVFljcFo5dnNUV3d0TlBqcVJtWV9feUZfZFJMaVUxRVcyRUI3WWN1aHc?oc=5)
 - **45** 🇺🇸 **King County measles outbreak** — Two unvaccinated children have been diagnosed with measles in King County, Washington.
   - Angle: Two measles cases confirmed in King County children · Show: none
-  - 4 outlets · first report 2 h ago · [news](https://news.google.com/rss/articles/CBMiygFBVV95cUxQRXBuMVlkUkZKeU1QNkE3UFZKQ3pZcnhwWTJrbllyZUhiamQwNUhfUGVuLWZVdVdzSUdsRUxMcTl0SU83OHlJQ1k4SjZTZk1CTnd6MG56bWpHQjFZZkR1N2o5UFVncXNCbmFVV0I1MFJhQW1PTmZGbFl0WEkyYW9TT0FYWG5HdmVPZWo3Q0pBSm9QdVVtR25zM3lkQ0hMTzE2QVRhRElzVWRwRXdRLU1kMDdLcG5HMFJnLUxrYUlfTDBmblVVZDI5WjVn?oc=5)
+  - 4 outlets · first report 3 h ago · [news](https://news.google.com/rss/articles/CBMiygFBVV95cUxQRXBuMVlkUkZKeU1QNkE3UFZKQ3pZcnhwWTJrbllyZUhiamQwNUhfUGVuLWZVdVdzSUdsRUxMcTl0SU83OHlJQ1k4SjZTZk1CTnd6MG56bWpHQjFZZkR1N2o5UFVncXNCbmFVV0I1MFJhQW1PTmZGbFl0WEkyYW9TT0FYWG5HdmVPZWo3Q0pBSm9QdVVtR25zM3lkQ0hMTzE2QVRhRElzVWRwRXdRLU1kMDdLcG5HMFJnLUxrYUlfTDBmblVVZDI5WjVn?oc=5)
 - **45** **MERS outbreak China** — China has reported its first MERS virus cases in over a decade, prompting a WHO investigation.
   - Angle: WHO investigates mystery MERS virus cases in China · Show: medical graphics · Next: WHO update
   - 33 outlets · first report 43 h ago · [news](https://news.google.com/rss/articles/CBMiigFBVV95cUxPV3ExUGxycVB2NjdTTnZkd1JzUFowUnIycFc5ZUtSVG9rR2dWX1FSeHhlUm9YTmFYWDBGOFNnQmN5Vi16dXhsM3I3ME9PM3ZZb1JPdERtbnBHaHVMbFd4aUVLRGsyQ0MtWmpBbkhxNDlWTHozMVJVNUxtcDRUTWQxejJFTnF6amxsNXc?oc=5)

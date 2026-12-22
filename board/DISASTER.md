@@ -1,20 +1,20 @@
-# News board — Tue 22 Dec 23:28 Vilnius
+# News board — Tue 22 Dec 23:32 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## DISASTER
 - **70** 📹 **China earthquake disaster** — More than 60 people are dead following a major earthquake in China's freezing northwest region.
   - Angle: Deadly 60+ killed in China earthquake as freezing temperatures hamper rescue · Show: aerial disaster footage · Next: death toll updates
-  - 3 outlets · first report 11 h ago · [news](https://www.cnn.com/2026/12/14/china/china-earthquake-scores-killed-intl-hnk)
+  - 3 outlets · first report 12 h ago · [news](https://www.cnn.com/2026/12/14/china/china-earthquake-scores-killed-intl-hnk)
 - **64** 🇺🇸 📹 **Alberta teen killed in avalanche Golden BC** — A 14-year-old Alberta snowmobiler was killed in an avalanche at Quartz Creek, B.C., while riding with his father.
   - Angle: 14-year-old Alberta boy killed in avalanche while snowmobiling with father near Golden, B.C. · Show: snowy avalanche rescue site · Next: Avalanche Canada safety report
   - 20 outlets · first report 47 h ago · [news](https://news.google.com/rss/articles/CBMikAFBVV95cUxONUh2UkFUTEJyZzVmd01QSGdrbU1EcURRbURuM2l6bFlCbkI2bVhoM1dpRnl4R0Ixc19yUUZJaUZMMDI2eHVEdHcxUlF6ZDI1ZFhlQ2wzM1RDRVY1VG8wcy00QkxwODJsemIwTmhqcGxqZEE4aDhsTTJNWVNieUw0VFpoLTdoYkFIVUdFeENRVXU?oc=5)
 - **64** 📹 **China earthquake disaster** — More than 60 people are dead following a major earthquake in a freezing region of northwest China.
   - Angle: 60+ Dead in China Earthquake: Freezing Conditions Hamper Rescue · Show: aftermath footage · Next: death toll updates
-  - 3 outlets · first report 11 h ago · [news](https://www.cnn.com/2026/12/14/china/china-earthquake-scores-killed-intl-hnk)
+  - 3 outlets · first report 12 h ago · [news](https://www.cnn.com/2026/12/14/china/china-earthquake-scores-killed-intl-hnk)
 - **64** 📹 **Serbia factory explosion** — The death toll from the explosives factory blast in Serbia has risen to 20, with investigations ongoing.
   - Angle: Serbia Explosives Factory Blast Death Toll Rises to 20 · Show: factory aftermath · Next: Official investigation findings
-  - 43 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMifEFVX3lxTE1adTFYRlJPbUE5cjlWSy12TmZqNnFCS2QtOGxYM1BnSDUtUGpKYlFqbE0wSktsdWpPTFdaT3Z3ZDUyb2E2M0dvV0dEMHpNbElKSzNrYlhzRVJaRnk0TVdFN0tRaW1aaXFBNEVhYmc0UjBmSnp1MWFTX3FGVDg?oc=5)
+  - 43 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMifEFVX3lxTE1adTFYRlJPbUE5cjlWSy12TmZqNnFCS2QtOGxYM1BnSDUtUGpKYlFqbE0wSktsdWpPTFdaT3Z3ZDUyb2E2M0dvV0dEMHpNbElKSzNrYlhzRVJaRnk0TVdFN0tRaW1aaXFBNEVhYmc0UjBmSnp1MWFTX3FGVDg?oc=5)
 - **62** 🎥 **Ecuador El Nino floods death toll 19** — The death toll from severe El Niño-linked flooding and mudslides in Ecuador's coastal towns climbed to 19.
   - Angle: Death toll rises to 19 in Ecuador floods and mudslides linked to El Niño · Show: flooded streets and mudslides · Next: Relief aid distribution updates
   - 22 outlets · first report 46 h ago · [news](https://news.google.com/rss/articles/CBMiogFBVV95cUxOMVROc0JkTk9STWdXSzh2cDQtZU8yUnN5dDQ2U0N6MzN2UFdIdS1VMFNGTFhER21nYWdGNzFTOFlqSkhGYzhMZW5YcTE1YTFKT0kybjU3dmZLbXYtbTR1RnpnT25zWU8xUzRzQ3h3OU92UTI3ek11NFEzcUVNc1pMUEhoZk5hbjN2d2otakY2aExGSXVmUExFMnhUZHVsQmdGX3fSAacBQVVfeXFMTXdkTWhsTlljUkd6dFRWSGc3bHVjdGI5ZWZZTjBYbWE4WVBqYTV2U05tVTNxZnBrUDIyMEszZ2Z3d2FOaW1xLXQtaFdvZUlseHRhbDJEZkUtUnZnbW1qb1hwRE1DRlBwbGlCZUJiWnJTRUdFNVJyTUpEaDdTTzlGSng0NUo1eDJDLW1JUlZHaEE0dG05WEtCS3FTTUhyZGdOQjB5OVZzekk?oc=5)
@@ -30,8 +30,8 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **60** 🎥 **Ripon North Yorkshire 65ft sinkhole** — Homes and a museum were evacuated in North Yorkshire after a massive 65-foot-deep sinkhole opened up in a street just days before Christmas.
   - Angle: Families Evacuated After Massive 65ft Sinkhole Opens Up in Road · Show: drone video of sinkhole · Next: Geological survey stability report
   - 6 outlets · first report 37 h ago · [news](https://news.google.com/rss/articles/CBMiW0FVX3lxTE43anJTY3JIVE9fUlhGLXVGNDFBT1BTNWthVnhQamJyS0N6ZGdpTlBhOEwyUXRONU9ZN3JEbVhSLVFQc19PRFFSM2lsekY4enktaTJ6V2tKYlRXZk0?oc=5)
-- **60** 📹 **Sudan gold mine collapse** — At least 43 people were killed and 47 injured in a gold mine collapse in eastern Sudan.
-  - Angle: 43 Dead in Sudan Gold Mine Collapse · Show: rescue site footage · Next: Rescue operation conclusion
+- **60** 📹 **Sudan gold mine collapse** — A gold mine collapse in eastern Sudan has killed 43 people and injured 47.
+  - Angle: 43 killed in Sudan gold mine collapse · Show: mine collapse site · Next: Rescue operation conclusion
   - 107 outlets · first report 31 h ago · [news](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5BVEhnM3lYdWRTWEdvakJzcTltamFtWVc0M0E5NGFZamF6ZkZGOFVwTHJFRURlVDV4VmdVZl9vN0FaSWhpdHlqa2JsTlZSMTA?oc=5)
 - **57** 📹 **Asansol coal mine disaster** — Families are claiming the bodies of victims following the deadly coal mine blast in Asansol, India.
   - Angle: Grieving families claim bodies of India coal mine blast victims · Show: grieving families
@@ -39,6 +39,9 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **57** 🎥 **Asansol mine protests** — Families of victims in the Asansol coal mine disaster clashed with police over delays in recovery efforts.
   - Angle: Families clash with police over Indian coal mine recovery efforts · Show: protest footage
   - 4 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMitgFBVV95cUxQVzNFVjdRZzU3UWtxcnljN3k1d3FBMXk3YnItMkl0U0VaaHVNY0JJWGhRd1liZkxIMmtKcnI5cGJEUEtmSGFrSGlIZjVBbWhxSjdWdEZxWEZJZ2djeFRDZVNDTktLNnRNSVJvd2xJUGVVampEa1hTb2xGRXdPRkhPUzBCVHE3OXpPck5wdTNJVFBUWk83ODJCLVpob2RVd0k4UnZpc1hsVmNQcmRzY1RIZFRlTUI3Zw?oc=5)
+- **57** 📹 **Peru landslide disaster** — A deadly landslide in southern Peru has killed at least 23 people.
+  - Angle: At least 23 dead in Peru landslide · Show: landslide aftermath
+  - 40 outlets · first report 21 h ago · [news](https://news.google.com/rss/articles/CBMihgFBVV95cUxQRk9mWHRrNVFhOGN3SjVlWXFRNDhraW1QYlhhZG5NRGlsNW9yanVvTTdfVUh3MzM2X24xemtwR2Fjd1VsN0ExRmZtcmVWaTZJTjhwYUl4VjZmaEJIeE9xUndER1dqU1dPMnhteWN4clhyaUdPNG16VGU1akVHaGp5cGE5TV9EZw?oc=5)
 - **57** 📹 **Sudan gold mine collapse** — At least 43 people were killed and 47 injured in a gold mine collapse in eastern Sudan.
   - Angle: 43 Dead in Sudan Gold Mine Collapse · Show: rescue scene · Next: Final casualty count
   - 33 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5BVEhnM3lYdWRTWEdvakJzcTltamFtWVc0M0E5NGFZamF6ZkZGOFVwTHJFRURlVDV4VmdVZl9vN0FaSWhpdHlqa2JsTlZSMTA?oc=5)
@@ -152,10 +155,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 5 outlets · first report 14 h ago · [news](https://news.google.com/rss/articles/CBMi4AFBVV95cUxORTBBX2VfbWJXeXFPTGlVQ1BRY2NLUll5N3dIZ0c4bjZKTTViX29TRjlWWEVWWmFndFgwblBKb09wQzRhR0RBbHNLZXJzM3dWNkVPYzdka0NiWUVQUWp0WVVLYjBCQUlPdHZXM2RvajZSTW1DS3NFb1BiVGppSFg3bkdkNjhfVmxmbTJ2RjhXLUhfUnVfeERQM3JkVG1QSnZrTFZqekFKS1JOQy15WnBpQWlLZ0s5VGRrckFVVzBZeUZlWmJ3OU1LSE5Za1NtSUg1YTJEazNpcHdSbGh6R1YwRNIB5gFBVV95cUxPUW9UMHZRVkxOYlBUOEt6Ti1zbVNrQTlBUWlydFRnUmtkY1NGaGtIRExtWGRIYk0tTzhhRnpaczl3RG9sMUZRdXJXTURkQV9XaUswcE5KX290d2x3QXJ5V0xfVzZBSE5rVzNVNEh0NHFoTGxsQ08wTERucldSM0kydlVGcjVBalYwbUFZZnlZOXU4RnV1ZmU4dVJuVl9mTTdFX0FwcDFCSjU0eDAxR0xtOHp4RUZBS1ItQWwzTFUtS2JraXczVzBfTlRDZzV0bm00dmVMNDFUdkIxSG40OUo4VGtxUW9BQQ?oc=5)
 - **45** 📹 **Peru landslide** — A landslide triggered by heavy rains in southern Peru has killed at least 23 people.
   - Angle: At Least 23 Dead After Massive Landslide Hits Southern Peru · Show: landslide aftermath · Next: search and rescue update
-  - 4 outlets · first report 3 h ago · [news](https://news.google.com/rss/articles/CBMingFBVV95cUxOWG5odkYxZGpXTGJDRy1XcWxucUp6SmxaNzNUN0ROOHJ3QTFRazZIQkw0ZGRjOFlDQWUtZS0zenN5eGhhRGl0SHNOU2gtUGdTMnUtVGRJRkkydHZlYTcwQm5SRTFCbkR5RkZvM00yTnc2UUctejJCQXB3WFJEbl9YZ3VKMXpIVm9vcEtlSGtkOGY0dkNpQjI3dWtudHNTUdIBowFBVV95cUxQREdOWk9hNndxV2xVN1NkYXFrcU5Ec0dwaW05ZmVUdUZ2V2M2QVgwWWxzREtES0lHamxYZDY0WFBLWWc1cFZ2czE4bXIxeEhTMDJzTlFxaTZka2p1aG9QckNKNjhJWnVQeVNPbnVfRzJ2OU0zdEpjckdZQmw2cUdKTVFrNmNNY2JHNGNYZDJ0OXBUd0MzSjA1cndyZnQwSk1Lblpn?oc=5)
-- **45** 📹 **Peru landslide disaster** — At least 23 people have died in a new landslide in southern Peru linked to El Nino-related rains.
-  - Angle: 23 Dead in New Peru Mudslide Triggered by El Nino · Show: mudslide aftermath
-  - 31 outlets · first report 21 h ago · [news](https://news.google.com/rss/articles/CBMinAFBVV95cUxNVWZ3UDRNc1JKeDYtbU50WnFzS3hzRkpwdHRPa19NZzdzbUQzRXV3WTkxX1lQUzRKQnpjUVBRZUM3Q0hvTjl6TDM0RllGM3BPMndBVE1hcjNOaE0zNGhQNmtsRTA2OWdIZDVGTEJDV0lCRFFTMUg5dXl4U2pkdFA5SVdWRjBpVG1WQXlJRlozZ3E3ay1CR2hLdG11SWc?oc=5)
+  - 4 outlets · first report 4 h ago · [news](https://news.google.com/rss/articles/CBMingFBVV95cUxOWG5odkYxZGpXTGJDRy1XcWxucUp6SmxaNzNUN0ROOHJ3QTFRazZIQkw0ZGRjOFlDQWUtZS0zenN5eGhhRGl0SHNOU2gtUGdTMnUtVGRJRkkydHZlYTcwQm5SRTFCbkR5RkZvM00yTnc2UUctejJCQXB3WFJEbl9YZ3VKMXpIVm9vcEtlSGtkOGY0dkNpQjI3dWtudHNTUdIBowFBVV95cUxQREdOWk9hNndxV2xVN1NkYXFrcU5Ec0dwaW05ZmVUdUZ2V2M2QVgwWWxzREtES0lHamxYZDY0WFBLWWc1cFZ2czE4bXIxeEhTMDJzTlFxaTZka2p1aG9QckNKNjhJWnVQeVNPbnVfRzJ2OU0zdEpjckdZQmw2cUdKTVFrNmNNY2JHNGNYZDJ0OXBUd0MzSjA1cndyZnQwSk1Lblpn?oc=5)
 - **45** 🇺🇸 **Southern California earthquake** — A 3.1 magnitude earthquake struck near Ontario, California, following a 2.2 magnitude quake near Parkfield.
   - Angle: 3.1 magnitude earthquake hits Southern California · Show: seismic map
   - 3 outlets · first report 11 h ago · [news](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZHJpUjVRdXZReld2NDZWV1Bpd3czQzNLVHFyaDhpV1QwVTlvMjJBZjlPTnVWMXptOVpWdjNmR3preEFwOVh4ZUJlM2VKZ0pGQjlYT2t6OThxTUdiNXFoQXlBVmhwZEVhRG5UQk1ubmJVaFYtaVQzbXZMN1RiSzJoQk5ndjFPTUdXbXhGbXJLYTNzSXRSQjhWYXZCeGViTUFyS1BOclRCS3Q?oc=5)
