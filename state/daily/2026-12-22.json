@@ -1,5 +1,5 @@
 {
- "ai_calls": 314,
+ "ai_calls": 315,
  "alerts": [],
  "blocked": [
   {
@@ -266,6 +266,11 @@
    "conf": 90,
    "reason": "Procurement of military submarines for naval defense.",
    "title": "India Nears ₹33,000 Crore Deal For 3 More Scorpene Submarines With 60% Local Content"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Record 13 Ships Attacked In A Single Week Around Strait Of Hormuz And Gulf"
   }
  ],
  "items": [
@@ -1121,6 +1126,20 @@
    "score": 30,
    "story": "india-lng-ammonia-transfer",
    "title": "India completes its first LNG and ammonia ship-to-ship transfers",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "australia-illegal-fishing-apprehension",
+   "title": "413 Kg Of Cocaine Found Hidden Inside Ship’s Walls Off Australia, Third Officer Charged",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 40,
+   "story": "lam-dong-cargo-ship-sinking",
+   "title": "Lam Dong province promptly provided assistance to two fishing boats that sank after being hit by large waves.",
    "us": false
   }
  ],
