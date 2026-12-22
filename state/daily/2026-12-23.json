@@ -1,5 +1,5 @@
 {
- "ai_calls": 12,
+ "ai_calls": 13,
  "alerts": [],
  "blocked": [
   {
@@ -11,6 +11,11 @@
    "conf": 100,
    "reason": "Military strike on a commercial vessel as part of an active blockade enforcement",
    "title": "U.S. Forces Disable Panama-Flagged Ship in Eighth Blockade Enforcement Strike Since July"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "IRGC Strikes Basra Shipping in Bid to Protect its Position in Iraq"
   }
  ],
  "items": [
@@ -90,6 +95,20 @@
    "story": "lake-issyk-kul-archaeology",
    "title": "Sunken settlement reveals evidence of Silk Road trade beneath Lake Issyk-Kul",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "mississippi-river-tanker-allision",
+   "title": "22 Dec 2026 Acadian Ambulance personnel recognized for response to “Miracle on the Mississippi”",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "flagstaff-lake-ice-rescue",
+   "title": "Ice skater rescued from Flagstaff Lake after falling into water",
+   "us": true
   }
  ],
  "morning_sent": false,
