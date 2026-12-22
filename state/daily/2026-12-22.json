@@ -1,5 +1,5 @@
 {
- "ai_calls": 404,
+ "ai_calls": 405,
  "alerts": [],
  "blocked": [
   {
@@ -396,6 +396,16 @@
    "conf": 95,
    "reason": "targeted attacks on oil tankers in a conflict zone",
    "title": "Four Tankers Struck Offshore Iraq, UAE"
+  },
+  {
+   "conf": 100,
+   "reason": "connected to Iranian attacks on shipping and regional conflict",
+   "title": "US-listed tanker shares surge as Iran steps up attacks"
+  },
+  {
+   "conf": 100,
+   "reason": "connected to ongoing maritime blockade and naval conflict",
+   "title": "Iran Reports US Attacks on Vessels to IMO as It Seeks to Pressure Blockade"
   }
  ],
  "items": [
@@ -1980,6 +1990,41 @@
    "story": "halima-sinking",
    "title": "Egyptian sailor survived 36 hours swimming off the coast of Cuba after the sinking of the Halima",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "osino-tricycle-tanker-collision",
+   "title": "Reckless tricycle rider collides with fuel tanker at Osino, two injured",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "atlanta-apartment-fire",
+   "title": "Fire alarm at Paces Ferry Road apartment complex, Atlanta GA",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "tesla-autopilot-crash",
+   "title": "Another Fatal Tesla Crash Points to Autopilot Danger Around Semi Trucks",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "prince-andrew-threat-case",
+   "title": "A man is found guilty of threatening former Prince Andrew near his home",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "local-police-arrest",
+   "title": "'Hands on' masseuse led police to his door because of what he did after birthday walk",
+   "us": false
   }
  ],
  "morning_sent": true,

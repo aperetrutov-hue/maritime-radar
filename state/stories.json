@@ -2089,6 +2089,41 @@
   "topic": "Athens storm damage",
   "us": false
  },
+ "atlanta-apartment-fire": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-22T19:50:38+00:00",
+  "brk_score": 10,
+  "first_seen": "2026-12-22T19:50:38+00:00",
+  "headlines": [
+   "Fire alarm at Paces Ferry Road apartment complex, Atlanta GA"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-22T19:50:38+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdGhONXd0amxGVnpTbzF6Nl94Z2ZVT1lsS3FWWlFVT0xycXdiTXNlMU9ETEFtakxnZ1dKR2ZXVWdxTXBmVDJ1QkJXc3hzVFdGM05EZlRpM2FBZFpWcW9pWTdacnd1Yi1ncmxpSlh0LXQ1SF8yeXlidU5ueU44NmdSSjgzdEVyaFR5OC1MQjBlSXdzVEpkZ0pWY0xBeU16VlV6V0lXWGM1MWszUWJwUjNHS2Y2dVA4emd2LTd6SzRIQQ?oc=5",
+   "published": "2026-12-22T15:45:47+00:00",
+   "title": "Fire alarm at Paces Ferry Road apartment complex, Atlanta GA"
+  },
+  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdGhONXd0amxGVnpTbzF6Nl94Z2ZVT1lsS3FWWlFVT0xycXdiTXNlMU9ETEFtakxnZ1dKR2ZXVWdxTXBmVDJ1QkJXc3hzVFdGM05EZlRpM2FBZFpWcW9pWTdacnd1Yi1ncmxpSlh0LXQ1SF8yeXlidU5ueU44NmdSSjgzdEVyaFR5OC1MQjBlSXdzVEpkZ0pWY0xBeU16VlV6V0lXWGM1MWszUWJwUjNHS2Y2dVA4emd2LTd6SzRIQQ?oc=5",
+  "names": [],
+  "one_line": "A fire alarm was triggered at an apartment complex on Paces Ferry Road in Atlanta.",
+  "recent": [
+   {
+    "published": "2026-12-22T15:45:47+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Fire alarm at Paces Ferry Road apartment complex, Atlanta GA",
+  "topic": "Apartment fire alarm",
+  "us": true
+ },
  "atlanta-lift-assistance-incident": {
   "alerted": null,
   "big_sent": false,
@@ -3840,40 +3875,6 @@
   ],
   "title": "Cruise Ship Blue Dream Melody Heads To Auction After Chinese Operator Collapses",
   "topic": "Blue Dream Melody auction",
-  "us": false
- },
- "bondi-lifeguard-rescue-viral": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -40,
-  "first_seen": "2026-12-15T19:44:12+00:00",
-  "headlines": [
-   "When the Bondi lifeguard rescues the couple from a rip.....but watch what happens after the lifeguard drops them back to shore"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-15T19:44:12+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPallmZzhwMmZNanUtNGY2bEtZMjloLU10X0ZPQU1JRWVQcmh0SlBpY2JfU0lKcmZFTHBKN25WOFBzOUltXy1BbGtjTmpnSkkwSVhOdzdDVzJlSm9zZ195TGJ5eW9lV2FORGdJZklnd2hObXZZNEkzVHFJYjJhUndpQUpVcDVYYm1QQjc3eDR3VlVXdWdBR3Axa2tVQm9UZkl4S1hRb3RKN2pKd3hTcy1jaWMwWU5CdTR0RGUxeklXRXRSalRCdlZyaWNldTVYSmhuSWFHM1VybnI1ekYxeVUwOUZlR0dFVDlRQjdEbXFyWEtzZXM0a1RjSHRWNDdLSFdSQjFWMTdFaE9SZXo4elNYVjJRMUw?oc=5",
-   "published": "2026-12-15T15:42:19+00:00",
-   "title": "When the Bondi lifeguard rescues the couple from a rip.....but watch what happens after the lifeguard drops them back to shore"
-  },
-  "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPallmZzhwMmZNanUtNGY2bEtZMjloLU10X0ZPQU1JRWVQcmh0SlBpY2JfU0lKcmZFTHBKN25WOFBzOUltXy1BbGtjTmpnSkkwSVhOdzdDVzJlSm9zZ195TGJ5eW9lV2FORGdJZklnd2hObXZZNEkzVHFJYjJhUndpQUpVcDVYYm1QQjc3eDR3VlVXdWdBR3Axa2tVQm9UZkl4S1hRb3RKN2pKd3hTcy1jaWMwWU5CdTR0RGUxeklXRXRSalRCdlZyaWNldTVYSmhuSWFHM1VybnI1ekYxeVUwOUZlR0dFVDlRQjdEbXFyWEtzZXM0a1RjSHRWNDdLSFdSQjFWMTdFaE9SZXo4elNYVjJRMUw?oc=5",
-  "names": [],
-  "one_line": "Footage shows a Bondi lifeguard rescuing a couple from a rip current.",
-  "recent": [
-   {
-    "published": "2026-12-15T15:42:19+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 20,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "When the Bondi lifeguard rescues the couple from a rip.....but watch what happens after the lifeguard drops them back to shore",
-  "topic": "Bondi lifeguard rescue footage",
   "us": false
  },
  "bonners-ferry-timberlake-basketball": {
@@ -11083,46 +11084,6 @@
   ],
   "title": "ChatGPT 6.3 Astra is so powerful that a Redditor built a walkable 3D tour of the $800M superyacht Dilbar in just 7.5 hours for a mere $18, a job human designers would easily charge $10M+ for and take months to do",
   "topic": "AI generated 3D superyacht tour",
-  "us": true
- },
- "dingmans-bridge-viral-video": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -35,
-  "first_seen": "2026-12-15T13:26:17+00:00",
-  "headlines": [
-   "New Jersey's Private Toll Bridge Over Hot Water: Dingman's Bridge Highlighted in Viral Video",
-   "Toll Bridge Owned by Private Company Over Delaware River Speaks Out After Viral Video"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-15T19:44:12+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNVGx0V19lT2dXUzluaHVzUGlnWDlRbDdEcGJ3U0xqN3VNbXlLUWMtYXpFS3lMN1hpck1rbjZ4bWtLWXVaXzVDcmViUnYtUUhPeDhFUFViSW55alRNaTc4NWUyUEhycms1WEZ2MmN4cW95WWJHYnhPZnZKdTlIUzMxWlcwNEY2REo4UnRta3o5TzRoR0FCSUVVUnVDWVJSUTFlengxdXZ1V19NREZKVlBVdnF1aDZpdEdBM1dOUV90RDA?oc=5",
-   "published": "2026-12-15T13:16:54+00:00",
-   "title": "Toll Bridge Owned by Private Company Over Delaware River Speaks Out After Viral Video"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNVGx0V19lT2dXUzluaHVzUGlnWDlRbDdEcGJ3U0xqN3VNbXlLUWMtYXpFS3lMN1hpck1rbjZ4bWtLWXVaXzVDcmViUnYtUUhPeDhFUFViSW55alRNaTc4NWUyUEhycms1WEZ2MmN4cW95WWJHYnhPZnZKdTlIUzMxWlcwNEY2REo4UnRta3o5TzRoR0FCSUVVUnVDWVJSUTFlengxdXZ1V19NREZKVlBVdnF1aDZpdEdBM1dOUV90RDA?oc=5",
-  "names": [],
-  "one_line": "New Jersey's private Dingman's Bridge was highlighted in a viral video.",
-  "recent": [
-   {
-    "published": "2026-12-15T13:16:54+00:00",
-    "source": "Shore News Network",
-    "trade": false
-   },
-   {
-    "published": "2026-12-15T13:16:54+00:00",
-    "source": "Shore News Network",
-    "trade": false
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "Shore News Network"
-  ],
-  "title": "New Jersey's Private Toll Bridge Over Hot Water: Dingman's Bridge Highlighted in Viral Video",
-  "topic": "Dingman's Bridge viral video",
   "us": true
  },
  "disney-castaway-cay-coast-guard-medevac": {
@@ -22107,42 +22068,6 @@
   "topic": "Leonardo DiCaprio filmography roundup",
   "us": false
  },
- "lexington-park-three-notch-road-crash": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-15T19:44:12+00:00",
-  "brk_score": 15,
-  "eff": -45,
-  "first_seen": "2026-12-15T19:44:12+00:00",
-  "headlines": [
-   "One Injured Following Three-Vehicle Crash On Three Notch Road In Lexington Park"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-15T19:44:12+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZUduRVl6b2IycXNoVEJEM1otWWI4RWhPUFpOaG0xUjBqWEZJU25Hclp4NUlDanVMSE9kX1pBNFo0M2JRelpFYXF3Yk9ERzh2SzM5Y2M4YzJoZlM0UFJHUThWNUFUd042UkFaUHRTOFBsR0JuZE9IVnpmazdoUmVCNFJncHNSTXNYT1U4cW9UYU14S1J3UERTMnp2eDdzMnFpUGFwak16R1ZrWkRFVWppQ3ZiSzc3NmFLWmpNMnhnNDV4UQ?oc=5",
-   "published": "2026-12-15T16:19:16+00:00",
-   "title": "One Injured Following Three-Vehicle Crash On Three Notch Road In Lexington Park"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZUduRVl6b2IycXNoVEJEM1otWWI4RWhPUFpOaG0xUjBqWEZJU25Hclp4NUlDanVMSE9kX1pBNFo0M2JRelpFYXF3Yk9ERzh2SzM5Y2M4YzJoZlM0UFJHUThWNUFUd042UkFaUHRTOFBsR0JuZE9IVnpmazdoUmVCNFJncHNSTXNYT1U4cW9UYU14S1J3UERTMnp2eDdzMnFpUGFwak16R1ZrWkRFVWppQ3ZiSzc3NmFLWmpNMnhnNDV4UQ?oc=5",
-  "names": [],
-  "one_line": "One person was injured following a three-vehicle crash on Three Notch Road in Lexington Park.",
-  "recent": [
-   {
-    "published": "2026-12-15T16:19:16+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "One Injured Following Three-Vehicle Crash On Three Notch Road In Lexington Park",
-  "topic": "Lexington Park vehicle crash",
-  "us": true
- },
  "libyan-coast-guard-migrants": {
   "alerted": null,
   "big_sent": false,
@@ -22344,10 +22269,11 @@
    "Wanted Hazleton man turns himself in",
    "14-year-old steals Mercedes for a joyride through New Haven, C.T., police say",
    "RCMP arrests woman for impaired driving following collision",
-   "Man steals package worth $20k on Long Island, police say"
+   "Man steals package worth $20k on Long Island, police say",
+   "'Hands on' masseuse led police to his door because of what he did after birthday walk"
   ],
   "hot": null,
-  "last_seen": "2026-12-22T19:01:40+00:00",
+  "last_seen": "2026-12-22T19:50:38+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZmJoM1ZDOThCYWxYak1KamRhd1A5d3Z1R1RhWWgxNzFlMVZJVWppVkhfVEJieWh4b19DQ0d5VVp5T2VPLURtV3JnZjJ2WEhhYkNKV2NIRElUcmV2WFZSeHdZWkNHRDZmdmxqM2NueWk0N0laRXluMW5QOE55QXRWaHUzVS11X0xSQXprSlBPV0tOdlM2VVNWMUdR?oc=5",
    "published": "2026-12-22T18:43:00+00:00",
@@ -22376,13 +22302,19 @@
     "published": "2026-12-22T18:25:00+00:00",
     "source": "CBS News",
     "trade": false
+   },
+   {
+    "published": "2026-12-22T16:00:00+00:00",
+    "source": "Liverpool Echo",
+    "trade": false
    }
   ],
   "score": 10,
   "sources": [
    "The Standard-Speaker",
    "CBS News",
-   "Waterfront Media HFX"
+   "Waterfront Media HFX",
+   "Liverpool Echo"
   ],
   "title": "Wanted Hazleton man turns himself in",
   "topic": "Wanted man surrenders",
@@ -23640,40 +23572,6 @@
   "title": "NTSB report offers new details on deadly helicopter collision near McMinnville",
   "topic": "Helicopter collision NTSB report",
   "us": true
- },
- "measles-outbreak-deaths": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -60,
-  "first_seen": "2026-12-15T19:44:12+00:00",
-  "headlines": [
-   "Five more die with measles symptoms in 24 hours"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-15T19:44:12+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1aYkY2aXZRcTBxUzNpQ2MweWVjTXJRTExfZldxWlp2Qk5CYTBiZTltNGVVdnFhU2x3aFdQWWVWNHZEOU80dkN2WDZ6blJZbTlRQ2FpYVd4X2RrTGVwMmc?oc=5",
-   "published": "2026-12-15T11:46:50+00:00",
-   "title": "Five more die with measles symptoms in 24 hours"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1aYkY2aXZRcTBxUzNpQ2MweWVjTXJRTExfZldxWlp2Qk5CYTBiZTltNGVVdnFhU2x3aFdQWWVWNHZEOU80dkN2WDZ6blJZbTlRQ2FpYVd4X2RrTGVwMmc?oc=5",
-  "names": [],
-  "one_line": "Five more people have died with measles symptoms in a 24-hour period.",
-  "recent": [
-   {
-    "published": "2026-12-15T11:46:50+00:00",
-    "source": "Jagonews24",
-    "trade": false
-   }
-  ],
-  "score": 0,
-  "sources": [
-   "Jagonews24"
-  ],
-  "title": "Five more die with measles symptoms in 24 hours",
-  "topic": "Measles outbreak deaths",
-  "us": false
  },
  "mediterranean-migrant-boat-rescue-dec-2026": {
   "alerted": null,
@@ -28602,6 +28500,41 @@
   "topic": "Oregon midair helicopter collision",
   "us": true
  },
+ "osino-tricycle-tanker-collision": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-22T19:50:38+00:00",
+  "brk_score": 25,
+  "first_seen": "2026-12-22T19:50:38+00:00",
+  "headlines": [
+   "Reckless tricycle rider collides with fuel tanker at Osino, two injured"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-22T19:50:38+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNd0htTEZZSF9QeUdhbGwzc0VEd21uZWJkMGRTUU82OHZGSnJvRWdGYjgzT2NCdk9OVFllRnNmNFRuQVJjdjc3LVFUMjJ2WUktT1UyTjEtbWY5aGgtSkxmNHdRZE1vdThfWFZ3VElFbENvR1JUbXJtaVI0Y3ExRUpOcHhsZlg5MVBRUTFLelo3bFpoU25tdmtVeGNB0gGYAUFVX3lxTE90OVM4UTV0QzhhSzdtVGdPVE5WWWRWZkVEYkxyVmZmMXJUWkhteDQ4RFhaVGh1SlBBTVlHaUVSdmttTjE5V1laaHNSWVF3MjE4ZHFZbENiNEtXNWZLSkVaTnN2WDgwd3dla21MSkFwZk5KTE0zc3loV3VBV2pBSUE5V04tMTl2QXJWSGFjVjk5OGZJWWEzT3VQ?oc=5",
+   "published": "2026-12-22T19:23:00+00:00",
+   "title": "Reckless tricycle rider collides with fuel tanker at Osino, two injured"
+  },
+  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNd0htTEZZSF9QeUdhbGwzc0VEd21uZWJkMGRTUU82OHZGSnJvRWdGYjgzT2NCdk9OVFllRnNmNFRuQVJjdjc3LVFUMjJ2WUktT1UyTjEtbWY5aGgtSkxmNHdRZE1vdThfWFZ3VElFbENvR1JUbXJtaVI0Y3ExRUpOcHhsZlg5MVBRUTFLelo3bFpoU25tdmtVeGNB0gGYAUFVX3lxTE90OVM4UTV0QzhhSzdtVGdPVE5WWWRWZkVEYkxyVmZmMXJUWkhteDQ4RFhaVGh1SlBBTVlHaUVSdmttTjE5V1laaHNSWVF3MjE4ZHFZbENiNEtXNWZLSkVaTnN2WDgwd3dla21MSkFwZk5KTE0zc3loV3VBV2pBSUE5V04tMTl2QXJWSGFjVjk5OGZJWWEzT3VQ?oc=5",
+  "names": [],
+  "one_line": "A tricycle rider collided with a fuel tanker in Osino, resulting in two injuries.",
+  "recent": [
+   {
+    "published": "2026-12-22T19:23:00+00:00",
+    "source": "Modern Ghana",
+    "trade": false
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "Modern Ghana"
+  ],
+  "title": "Reckless tricycle rider collides with fuel tanker at Osino, two injured",
+  "topic": "Tricycle tanker collision",
+  "us": false
+ },
  "otjiwarongo-kalkfeld-road-collision": {
   "alerted": null,
   "big_sent": false,
@@ -28753,42 +28686,6 @@
   ],
   "title": "'The Love Boat' Star Gavin MacLeod Sailed The Real Pacific Princess For Years, And Its Last Voyage Ended In A Turkish Scrapyard",
   "topic": "Pacific Princess final voyage",
-  "us": true
- },
- "paddlewheeler-auction-broker": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -35,
-  "first_seen": "2026-12-15T19:44:12+00:00",
-  "headlines": [
-   "Paddlewheeler Auction: Brit Boat Brokerage Boss Books To Bid"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-15T19:44:12+00:00",
-  "latest": {
-   "link": "https://loosecannon.substack.com/p/paddlewheeler-auction-brit-boat-brokerage",
-   "published": "2026-12-15T19:09:45+00:00",
-   "title": "Paddlewheeler Auction: Brit Boat Brokerage Boss Books To Bid"
-  },
-  "link": "https://loosecannon.substack.com/p/paddlewheeler-auction-brit-boat-brokerage",
-  "names": [
-   "Samuel Floyd"
-  ],
-  "one_line": "A British boat brokerage boss prepares to bid in an auction for an unusual paddlewheeler engineering project.",
-  "recent": [
-   {
-    "published": "2026-12-15T19:09:45+00:00",
-    "source": "Loose Cannon",
-    "trade": true
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "Loose Cannon"
-  ],
-  "title": "Paddlewheeler Auction: Brit Boat Brokerage Boss Books To Bid",
-  "topic": "Paddlewheeler auction bidding",
   "us": true
  },
  "padma-river-bus-ferry-terminal": {
@@ -29780,40 +29677,6 @@
   ],
   "title": "Woman dies from injuries almost two months after Pierce County crash",
   "topic": "Pierce County crash fatality",
-  "us": true
- },
- "pipe-masters-live-chat": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -50,
-  "first_seen": "2026-12-15T19:44:12+00:00",
-  "headlines": [
-   "Live Chat Day 2 Of The Pipe Masters: “We Need Never Be Ashamed Of Our Tears”"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-15T19:44:12+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcHJOUzVjRzZZYTVyZ3o5TlBwTWJuODJWZ0FKQm83anRhT2ZUMVZNclNJVG5OMnM0Z2VxMGhjZkRRekloWjI4eGtRZmVYejNJWGhYdXNBcGdmZHlyYjFzRHFTRl82dzhtSG8zSGFMZG9sSnMxNk5NYzBFQjByYWtMenJFS3NSYWNrMTNpMUZIWWxvS2FrNTFubGpObXFVMDM2T0JSNWxocw?oc=5",
-   "published": "2026-12-15T16:56:19+00:00",
-   "title": "Live Chat Day 2 Of The Pipe Masters: “We Need Never Be Ashamed Of Our Tears”"
-  },
-  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcHJOUzVjRzZZYTVyZ3o5TlBwTWJuODJWZ0FKQm83anRhT2ZUMVZNclNJVG5OMnM0Z2VxMGhjZkRRekloWjI4eGtRZmVYejNJWGhYdXNBcGdmZHlyYjFzRHFTRl82dzhtSG8zSGFMZG9sSnMxNk5NYzBFQjByYWtMenJFS3NSYWNrMTNpMUZIWWxvS2FrNTFubGpObXFVMDM2T0JSNWxocw?oc=5",
-  "names": [],
-  "one_line": "Live coverage and commentary continue for Day 2 of the Pipe Masters surfing competition.",
-  "recent": [
-   {
-    "published": "2026-12-15T16:56:19+00:00",
-    "source": "BeachGrit.com",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "BeachGrit.com"
-  ],
-  "title": "Live Chat Day 2 Of The Pipe Masters: “We Need Never Be Ashamed Of Our Tears”",
-  "topic": "Pipe Masters surfing chat",
   "us": true
  },
  "pistons-wizards-basketball": {
@@ -30840,6 +30703,39 @@
   ],
   "title": "Poseidon Expeditions vs Quark Expeditions",
   "topic": "Expedition cruise lines comparison",
+  "us": false
+ },
+ "prince-andrew-threat-case": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-22T19:50:38+00:00",
+  "headlines": [
+   "A man is found guilty of threatening former Prince Andrew near his home"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-22T19:50:38+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcVVmSW93dC0zT0Jfancyd3BrVWFvMzBmcUNqeEM3bjQ1ZGRGQW1iMmtvNFFXelFWcWNFVG41VUZGMXJnanVneUMxTXJ0cGtFLW9xS0tDVjFtckJCN0V4dVkyQS15ZHR6dzByajJQWU9mWGNfT29teUZrdjlWRExrS0pTNDVaMDJ4VjhFMWdGRnY?oc=5",
+   "published": "2026-12-22T17:46:53+00:00",
+   "title": "A man is found guilty of threatening former Prince Andrew near his home"
+  },
+  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcVVmSW93dC0zT0Jfancyd3BrVWFvMzBmcUNqeEM3bjQ1ZGRGQW1iMmtvNFFXelFWcWNFVG41VUZGMXJnanVneUMxTXJ0cGtFLW9xS0tDVjFtckJCN0V4dVkyQS15ZHR6dzByajJQWU9mWGNfT29teUZrdjlWRExrS0pTNDVaMDJ4VjhFMWdGRnY?oc=5",
+  "names": [],
+  "one_line": "A man was found guilty of making threats against Prince Andrew.",
+  "recent": [
+   {
+    "published": "2026-12-22T17:46:53+00:00",
+    "source": "The Mercury",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "The Mercury"
+  ],
+  "title": "A man is found guilty of threatening former Prince Andrew near his home",
+  "topic": "Threat against royal",
   "us": false
  },
  "princes-highway-collision-cctv": {
@@ -33441,49 +33337,6 @@
   "topic": "Seabourn Encore completes dry dock",
   "us": true
  },
- "seabourn-encore-drydock-enhancements": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -35,
-  "first_seen": "2026-12-15T13:06:47+00:00",
-  "headlines": [
-   "Seabourn Encore Features Enhancements Following Drydock",
-   "Seabourn Encore: How to Book Its New Head Spa"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-15T19:44:12+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZm55cms2N05LUVZCUXlJMkxpSDlycWRLc2FaWEtmcDFkZmk4bnNXUnBhcWJfcDhabGFqRlo2M1FaVnNRRzQzRXdGZlY4NFQ3ZDl6RklTdHBESF9NbUpyZWo4T2ZDZERnQ2t6U3R5SThMYVAwWVVQRGRSRWVOM3huTVE1am90OEluV0lyc09YNFZWSmF1?oc=5",
-   "published": "2026-12-15T19:12:43+00:00",
-   "title": "Seabourn Encore: How to Book Its New Head Spa"
-  },
-  "link": "https://cruiseindustrynews.com/cruise-news/2026/12/seabourn-encore-features-enhancements-following-drydock/",
-  "names": [
-   "Seabourn Encore"
-  ],
-  "one_line": "The Seabourn Encore has emerged from a two-week drydock with upgraded public spaces and amenities.",
-  "recent": [
-   {
-    "published": "2026-12-15T12:50:02+00:00",
-    "source": "Cruise Industry News",
-    "trade": true
-   },
-   {
-    "published": "2026-12-15T19:12:43+00:00",
-    "source": "deeparrival.com",
-    "trade": false
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "Cruise Industry News",
-   "deeparrival.com"
-  ],
-  "title": "Seabourn Encore Features Enhancements Following Drydock",
-  "topic": "Seabourn Encore drydock enhancements",
-  "us": true
- },
  "seafarers-christmas-campaign": {
   "alerted": null,
   "big_sent": false,
@@ -34435,40 +34288,6 @@
   "title": "Video: Onboard the first Sirena 42 yacht with a secret owner’s terrace",
   "topic": "Sirena 42 yacht tour",
   "us": false
- },
- "sister-bay-liberty-grove-fire": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -55,
-  "first_seen": "2026-12-15T19:44:12+00:00",
-  "headlines": [
-   "\"Firehouse\" Features Sister Bay-Liberty Grove Fire Department"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-15T19:44:12+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNWFycGJRc2RJRmFyWUFvdnZHSEJ2X2ZJcTNQWVl1aWxvN09Md3F2S3NKVlZCLWZTTEZrQXhrNmRXeTFfd2dMUkRwTDhUdjJtQnN4RmptMU1STnVnN2VfQkJ0X2pyWjNoQm81Ui0tUlVWNDdQWU9DUGgyWVpBbm1xN2pab09wMjE1cVFQcjdienhndw?oc=5",
-   "published": "2026-12-15T19:39:44+00:00",
-   "title": "\"Firehouse\" Features Sister Bay-Liberty Grove Fire Department"
-  },
-  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNWFycGJRc2RJRmFyWUFvdnZHSEJ2X2ZJcTNQWVl1aWxvN09Md3F2S3NKVlZCLWZTTEZrQXhrNmRXeTFfd2dMUkRwTDhUdjJtQnN4RmptMU1STnVnN2VfQkJ0X2pyWjNoQm81Ui0tUlVWNDdQWU9DUGgyWVpBbm1xN2pab09wMjE1cVFQcjdienhndw?oc=5",
-  "names": [],
-  "one_line": "The Sister Bay-Liberty Grove Fire Department is featured on a local television program.",
-  "recent": [
-   {
-    "published": "2026-12-15T19:39:44+00:00",
-    "source": "Door County Pulse",
-    "trade": false
-   }
-  ],
-  "score": 5,
-  "sources": [
-   "Door County Pulse"
-  ],
-  "title": "\"Firehouse\" Features Sister Bay-Liberty Grove Fire Department",
-  "topic": "Sister Bay-Liberty Grove Fire Department feature",
-  "us": true
  },
  "situationship-husband-murder-charge": {
   "alerted": null,
@@ -37106,6 +36925,39 @@
   ],
   "title": "Search Continues for Missing Terre Haute 17-Year-Old",
   "topic": "Missing Terre Haute teenager",
+  "us": true
+ },
+ "tesla-autopilot-crash": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-22T19:50:38+00:00",
+  "headlines": [
+   "Another Fatal Tesla Crash Points to Autopilot Danger Around Semi Trucks"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-22T19:50:38+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE16NzdrMER6OUxOSE03b3YyaEl5UGdxbUtkeDNpVndmM3cydUFUamd5TjhrMDRydUpZSXN4eHdxTXdvcmwtRnU0NzZHaTloZy1NUEpHcXBROHpBbFIxcnhzZGVxOVRMazQ1RW9qYzRuS1g?oc=5",
+   "published": "2026-12-22T19:00:00+00:00",
+   "title": "Another Fatal Tesla Crash Points to Autopilot Danger Around Semi Trucks"
+  },
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE16NzdrMER6OUxOSE03b3YyaEl5UGdxbUtkeDNpVndmM3cydUFUamd5TjhrMDRydUpZSXN4eHdxTXdvcmwtRnU0NzZHaTloZy1NUEpHcXBROHpBbFIxcnhzZGVxOVRMazQ1RW9qYzRuS1g?oc=5",
+  "names": [],
+  "one_line": "A fatal Tesla crash involving a semi-truck has raised concerns about autopilot safety.",
+  "recent": [
+   {
+    "published": "2026-12-22T19:00:00+00:00",
+    "source": "Bloomberg.com",
+    "trade": false
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "Bloomberg.com"
+  ],
+  "title": "Another Fatal Tesla Crash Points to Autopilot Danger Around Semi Trucks",
+  "topic": "Tesla autopilot crash",
   "us": true
  },
  "texas-driver-sentenced-cycling-crash": {
