@@ -1,5 +1,5 @@
 {
- "ai_calls": 415,
+ "ai_calls": 416,
  "alerts": [],
  "blocked": [
   {
@@ -411,6 +411,16 @@
    "conf": 100,
    "reason": "Ongoing conflict and maritime attacks",
    "title": "Iran targets ship-to-ship as attack tempo increases"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "West Asia Conflict: LPG tanker struck in Strait of Hormuz; Minister Sonowal confirms all 5 Indian seafarers safe"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Second Jeongjo the Great-class destroyer delivered to Republic of Korea Navy"
   }
  ],
  "items": [
@@ -2114,6 +2124,27 @@
    "story": "china-deep-submersible-tests",
    "title": "China’s deep-sea submersible reaches 23,153 feet after major domestic upgrade",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "coast-guard-missing-person-search",
+   "title": "U.S. Coast Guard locates man reported missing on boat in Dulac",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 60,
+   "story": "busan-fishing-boat-sinking",
+   "title": "South Korea Fishing Boat Sinks After Collision Near Busan",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "wilson-sons-ws-canopus-tugboat-delivery",
+   "title": "Master Boat Builders Successfully Launches C Haden Towboat",
+   "us": true
   }
  ],
  "morning_sent": true,

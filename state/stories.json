@@ -4862,16 +4862,17 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-22T20:00:29+00:00",
+  "brk_at": "2026-12-22T20:49:06+00:00",
   "brk_score": 65,
   "checked_old": null,
   "first_seen": "2026-12-22T18:12:40+00:00",
   "headlines": [
    "South Korean fishing vessel sinks after collision off Busan coast",
-   "South Korean fishing boat sinks after collision near Busan, eight crew rescued [VIDEO]"
+   "South Korean fishing boat sinks after collision near Busan, eight crew rescued [VIDEO]",
+   "South Korea Fishing Boat Sinks After Collision Near Busan"
   ],
   "hot": null,
-  "last_seen": "2026-12-22T20:00:29+00:00",
+  "last_seen": "2026-12-22T20:49:06+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9TWlBJR19TYmV5VFJqOHNQdU1sSzJXUzR1UmpjdFhPaVk5ekphVW1yU3J0OGRCSHkzZ242azducTFTczN1MFlheHVhVEl6amRNVDhTaQ?oc=5",
    "published": "2026-12-22T19:56:19+00:00",
@@ -4890,12 +4891,18 @@
     "published": "2026-12-22T19:56:19+00:00",
     "source": "AzerNews",
     "trade": false
+   },
+   {
+    "published": "2026-12-22T18:51:54+00:00",
+    "source": "International Business Times",
+    "trade": false
    }
   ],
   "score": 65,
   "sources": [
    "De Último Minuto",
-   "AzerNews"
+   "AzerNews",
+   "International Business Times"
   ],
   "title": "South Korean fishing vessel sinks after collision off Busan coast",
   "topic": "Fishing boat sinks Busan",
@@ -8393,30 +8400,25 @@
   "brk_score": 40,
   "first_seen": "2026-12-22T07:46:35+00:00",
   "headlines": [
-   "U.S. Coast Guard searching for man believed to have been last seen on Tuesday"
+   "U.S. Coast Guard searching for man believed to have been last seen on Tuesday",
+   "U.S. Coast Guard locates man reported missing on boat in Dulac"
   ],
   "hot": null,
-  "last_seen": "2026-12-22T07:46:35+00:00",
+  "last_seen": "2026-12-22T20:49:06+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMHVreDB1UUdfZHk2cGNHLWZTZ3RpRXFhZG1ocmdSR2I3SVppdzE2VVRhWllKUUlnZ3hnWVVjZ0VzY1QybVcweFVxN1c2d1V5ZGRlZFNsREgzSkFIMDlPWElEYmV1VHg1bGZlNTlvMWFCZ2Q3TVFqU1gxbUx1S245SHVpTjRVbmxlbmJ2VzI1QTVCbzFzNDFFMjBDejdtMUdUc2xTS1VqQmlaNEtfYVRIOU5pQmpJV0JzeTl6Rlln?oc=5",
-   "published": "2026-12-21T20:59:52+00:00",
-   "title": "U.S. Coast Guard searching for man believed to have been last seen on Tuesday"
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZkFPM2l3UVBzd1dnMFM2ZDlZSG5EYWNBTDVGdm1BV2wzUlFaWTFjWVFYZ0oycnEzRXV3cjhrWUFjZmRhZTdwNDZfSWcyOFpka0VaWlViaVBYeGpYS1RCOW1rMFpOb3pURktBQzNJX2ExSU1UTjFaRVlXWWZWblBMT2h2Ml84cjFWRGtsYnA1Vkd6QkVSNFVkOVV4clA0dE9XRmtfcHFQSG1OZw?oc=5",
+   "published": "2026-12-21T21:44:53+00:00",
+   "title": "U.S. Coast Guard locates man reported missing on boat in Dulac"
   },
-  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMHVreDB1UUdfZHk2cGNHLWZTZ3RpRXFhZG1ocmdSR2I3SVppdzE2VVRhWllKUUlnZ3hnWVVjZ0VzY1QybVcweFVxN1c2d1V5ZGRlZFNsREgzSkFIMDlPWElEYmV1VHg1bGZlNTlvMWFCZ2Q3TVFqU1gxbUx1S245SHVpTjRVbmxlbmJ2VzI1QTVCbzFzNDFFMjBDejdtMUdUc2xTS1VqQmlaNEtfYVRIOU5pQmpJV0JzeTl6Rlln?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZkFPM2l3UVBzd1dnMFM2ZDlZSG5EYWNBTDVGdm1BV2wzUlFaWTFjWVFYZ0oycnEzRXV3cjhrWUFjZmRhZTdwNDZfSWcyOFpka0VaWlViaVBYeGpYS1RCOW1rMFpOb3pURktBQzNJX2ExSU1UTjFaRVlXWWZWblBMT2h2Ml84cjFWRGtsYnA1Vkd6QkVSNFVkOVV4clA0dE9XRmtfcHFQSG1OZw?oc=5",
   "names": [],
-  "one_line": "The US Coast Guard is conducting a search for a man who went missing earlier this week.",
-  "recent": [
-   {
-    "published": "2026-12-21T20:59:52+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 40,
+  "one_line": "The U.S. Coast Guard successfully located a man reported missing on a boat in Dulac.",
+  "recent": [],
+  "score": 65,
   "sources": [
    "NewsBreak: Local News & Alerts"
   ],
-  "title": "U.S. Coast Guard searching for man believed to have been last seen on Tuesday",
+  "title": "U.S. Coast Guard locates man reported missing on boat in Dulac",
   "topic": "Coast Guard search operation",
   "us": true
  },
@@ -15377,40 +15379,6 @@
    "CubaHeadlines"
   ],
   "title": "Underwater Footage Exposes Extensive Damage to Artemisa Reefs Following Halima Shipwreck",
-  "topic": "Halima shipwreck reef damage",
-  "us": false
- },
- "halima-shipwreck-artemisa-reefs": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -29,
-  "first_seen": "2026-12-15T20:42:20+00:00",
-  "headlines": [
-   "The sinking of the Halima causes damage to reefs and debris along the coast of Artemisa"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-15T20:42:20+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbW0tc0IteU1SX1RCbC1HaGhtT3d3ZVk3aVdtdXBoUTdUblk0SDZzd0JTWTFDbndHbnhLS09jMTk1VE43dGcyZmRUc0tNY2dVNjYzN1Q3dXFOUkx5MzJsNVh4RGpEb21yYVY0V3ZBQTRCNkxKbVF1VlpteC1aM0pYM21tX0ZVc2pVcno3cXA4aVJsWGRWR01RbTFuSVZvaUkxM29JWGNOQXJGZzBqcGJ6Ykp1NHB2bDNkVmxENXBR?oc=5",
-   "published": "2026-12-15T20:21:04+00:00",
-   "title": "The sinking of the Halima causes damage to reefs and debris along the coast of Artemisa"
-  },
-  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbW0tc0IteU1SX1RCbC1HaGhtT3d3ZVk3aVdtdXBoUTdUblk0SDZzd0JTWTFDbndHbnhLS09jMTk1VE43dGcyZmRUc0tNY2dVNjYzN1Q3dXFOUkx5MzJsNVh4RGpEb21yYVY0V3ZBQTRCNkxKbVF1VlpteC1aM0pYM21tX0ZVc2pVcno3cXA4aVJsWGRWR01RbTFuSVZvaUkxM29JWGNOQXJGZzBqcGJ6Ykp1NHB2bDNkVmxENXBR?oc=5",
-  "names": [],
-  "one_line": "The sinking of the vessel Halima caused environmental damage and debris along the coast of Artemisa.",
-  "recent": [
-   {
-    "published": "2026-12-15T20:21:04+00:00",
-    "source": "CiberCuba",
-    "trade": false
-   }
-  ],
-  "score": 30,
-  "sources": [
-   "CiberCuba"
-  ],
-  "title": "The sinking of the Halima causes damage to reefs and debris along the coast of Artemisa",
   "topic": "Halima shipwreck reef damage",
   "us": false
  },
@@ -27389,53 +27357,6 @@
   "topic": "Nurse killed in crash",
   "us": true
  },
- "nyc-ferry-staten-island-collision": {
-  "alerted": "2026-12-10T00:13:15+00:00",
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-10T21:03:13+00:00",
-  "brk_score": 95,
-  "checked_old": "2026-01-02T08:00:00+00:00",
-  "eff": 36,
-  "first_seen": "2026-12-09T14:31:33+00:00",
-  "headlines": [
-   "NYC Ferry Damaged in Tug Collision off Staten Island",
-   "NYC Ferry Reaches Staten Island With a Gash in Its Side After Hitting a Tugboat’s Towline",
-   "Ferry damaged in collision with tug and barge off Staten Island, New York",
-   "Commuters ‘shocked’ after NYC Ferry carrying Staten Islanders crashes; investigation underway",
-   "‘Shock’ on Staten Island as authorities probe NYC fast ferry crash that injured 2",
-   "‘How It Didn’t Sink Is Beyond Me’: Tourist Recalls NYC Ferry Collision Near Staten Island"
-  ],
-  "hot": "nyc-ferry-staten-island-collision",
-  "last_seen": "2026-12-15T20:42:20+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNaTE2c3pKMjV0b0tIOEV0QXpyTFJNejdTZlV3dVNtWW1GVnZJY0xLUTJhbm9IYTZrUkphb0g3QU80OGpGdzhrZlR5NXlWUU5pWHRnb3pNcWNJcVZsbTR4QkpyLUZYOXlmOWhLNjhZODlUbGdVcGZvYkNqcXhJdHNrZA?oc=5",
-   "published": "2026-12-15T20:10:44+00:00",
-   "title": "‘How It Didn’t Sink Is Beyond Me’: Tourist Recalls NYC Ferry Collision Near Staten Island"
-  },
-  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYnFtdG9mOWJYNXNvSm1BMU5TWE1YZHdwWU1CemZXS3d0bk1TWnRwX296aGNCVkd5S2sxUU9KNThXUDdVWG8zbm1KQllSUi1Mb2hCR1p0b2tJWFZnMDZLaXhic0p4RW4xM0xnQ3lfUkFuM1lLU1pvZjdoWHQwM0RrdHF6dmRpODNjQmNGWFUyUE9zSnUxVlEwWW1udGNYZktTa3lGTUFRZmg3RGlKLXRNcWwydmF2OGJnMy1LVHB3?oc=5",
-  "names": [],
-  "one_line": "An NYC Ferry sustained a gash in its side after striking a tugboat's towline near Staten Island.",
-  "recent": [
-   {
-    "published": "2026-12-15T20:10:44+00:00",
-    "source": "Yahoo",
-    "trade": false
-   }
-  ],
-  "score": 95,
-  "sources": [
-   "SILive.com",
-   "The Maritime Executive",
-   "Wide Open Country",
-   "Baird Maritime",
-   "Yahoo"
-  ],
-  "started": "2026-01-02T08:00:00+00:00",
-  "title": "NYC Ferry Reaches Staten Island With a Gash in Its Side After Hitting a Tugboat’s Towline",
-  "topic": "NYC Ferry collision off Staten Island",
-  "us": true
- },
  "nyc-subway-chef-murder-release": {
   "alerted": null,
   "big_sent": false,
@@ -35750,34 +35671,6 @@
   "topic": "STO Pimlico Bilbao Knutsen collision Huelva",
   "us": false
  },
- "stolen-sailing-boat-turkish-court": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -44,
-  "first_seen": "2026-12-15T20:42:20+00:00",
-  "headlines": [
-   "Turkish man given 3-year suspended prison sentence for stealing seized sailing boat from port"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-15T20:42:20+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPZWRINDhGUkdsQVBfX0phenpJcmdDeG1wMFdBUm1lVEk3a2JzYWI3RElKS0JDcHk5MWYtQ1E3SlFvSUlLMXNjVEd6WTV1bW5LY1kxYzNkaDdjSHAyd1E2Mk9vSE1KUzlyaC1yb2NBUF93czhwdUEtRmZHTEFmU3Z1Z3l1VFdTWm9qMVB2bkhTdHhnSzZCVlZpOTg5c1BHeUI0RktGUDJDR2lNeTRDUDY2ZGVSbUV5WDc4Yl9QRk5NQkdIVURWSVRaam5pVEl4WWktaEJXc1Jybnk0UmlyRTVGWGNKdXY0ZVRO?oc=5",
-   "published": "2026-12-15T06:10:14+00:00",
-   "title": "Turkish man given 3-year suspended prison sentence for stealing seized sailing boat from port"
-  },
-  "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPZWRINDhGUkdsQVBfX0phenpJcmdDeG1wMFdBUm1lVEk3a2JzYWI3RElKS0JDcHk5MWYtQ1E3SlFvSUlLMXNjVEd6WTV1bW5LY1kxYzNkaDdjSHAyd1E2Mk9vSE1KUzlyaC1yb2NBUF93czhwdUEtRmZHTEFmU3Z1Z3l1VFdTWm9qMVB2bkhTdHhnSzZCVlZpOTg5c1BHeUI0RktGUDJDR2lNeTRDUDY2ZGVSbUV5WDc4Yl9QRk5NQkdIVURWSVRaam5pVEl4WWktaEJXc1Jybnk0UmlyRTVGWGNKdXY0ZVRO?oc=5",
-  "names": [],
-  "one_line": "A Turkish man received a suspended prison sentence for stealing a seized sailing boat.",
-  "recent": [],
-  "score": 15,
-  "sources": [
-   "Δημοκρατική της Ρόδου"
-  ],
-  "title": "Turkish man given 3-year suspended prison sentence for stealing seized sailing boat from port",
-  "topic": "Stolen sailing boat sentence",
-  "us": false
- },
  "strait-shooter-ii-catamaran-delivery": {
   "alerted": null,
   "big_sent": false,
@@ -41063,34 +40956,36 @@
   "eff": 15,
   "first_seen": "2026-12-21T22:38:22+00:00",
   "headlines": [
-   "Wilson Sons Delivers WS Canopus Tugboat"
+   "Wilson Sons Delivers WS Canopus Tugboat",
+   "Master Boat Builders Successfully Launches C Haden Towboat"
   ],
   "hot": null,
-  "last_seen": "2026-12-21T22:38:22+00:00",
+  "last_seen": "2026-12-22T20:49:06+00:00",
   "latest": {
-   "link": "https://www.marinelink.com/news/wilson-sons-delivers-ws-canopus-tugboat-545256",
-   "published": "2026-12-21T21:31:30+00:00",
-   "title": "Wilson Sons Delivers WS Canopus Tugboat"
+   "link": "https://www.marinelink.com/news/master-boat-builders-successfully-545290",
+   "published": "2026-12-22T20:38:28+00:00",
+   "title": "Master Boat Builders Successfully Launches C Haden Towboat"
   },
-  "link": "https://www.marinelink.com/news/wilson-sons-delivers-ws-canopus-tugboat-545256",
+  "link": "https://www.marinelink.com/news/master-boat-builders-successfully-545290",
   "names": [
-   "WS Canopus"
+   "WS Canopus",
+   "C Haden"
   ],
-  "one_line": "Wilson Sons delivered and christened the new tugboat WS Canopus at its shipyard in Guarujá, Brazil.",
+  "one_line": "Master Boat Builders has launched the new RApport 3000-class escort tug C Haden.",
   "recent": [
    {
-    "published": "2026-12-21T21:31:30+00:00",
+    "published": "2026-12-22T20:38:28+00:00",
     "source": "MarineLink",
     "trade": true
    }
   ],
-  "score": 15,
+  "score": 30,
   "sources": [
    "MarineLink"
   ],
-  "title": "Wilson Sons Delivers WS Canopus Tugboat",
+  "title": "Master Boat Builders Successfully Launches C Haden Towboat",
   "topic": "Wilson Sons tugboat delivery",
-  "us": false
+  "us": true
  },
  "wimbledon-school-crash-trial": {
   "alerted": null,
