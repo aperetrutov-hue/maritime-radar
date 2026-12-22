@@ -1,5 +1,5 @@
 {
- "ai_calls": 219,
+ "ai_calls": 254,
  "alerts": [],
  "blocked": [
   {
@@ -81,6 +81,16 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Marshall Islands flagged tanker struck in Strait of Hormuz; all five Indian seafarers aboard safe: Shipping Minister Sonowal"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Strait Of Hormuz: LPG Tanker With Five Indian Seafarers Aboard, Hit By Projectile"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Report: Suez Route Has Regained Half of East-West Boxship Traffic"
   }
  ],
  "items": [
