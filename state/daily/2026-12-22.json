@@ -1,5 +1,5 @@
 {
- "ai_calls": 383,
+ "ai_calls": 384,
  "alerts": [],
  "blocked": [
   {
@@ -1731,6 +1731,20 @@
    "score": 60,
    "story": "statue-of-liberty-boat-capsizing",
    "title": "Boat Captain Pleads Guilty In Fatal Boat Capsizing Near Statue Of Liberty",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "columbia-county-townhouse-fire",
+   "title": "Fire impacts multiple homes in Columbia County",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "orcas-hunting-whales",
+   "title": "How Orcas Hunt Whales Off California",
    "us": true
   }
  ],
