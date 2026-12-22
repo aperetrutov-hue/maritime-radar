@@ -5281,12 +5281,40 @@
     "missing",
     "problem",
     "vanishing"
+   ],
+   [
+    "ambulance",
+    "coast",
+    "crashing",
+    "disaster",
+    "electrical",
+    "fated",
+    "moment",
+    "problem"
+   ],
+   [
+    "crashing",
+    "electrical",
+    "issue",
+    "moment",
+    "ocean"
+   ],
+   [
+    "crashing",
+    "electrical",
+    "killing",
+    "latitude",
+    "moment",
+    "ocean",
+    "problem"
    ]
   ],
   "at": "2026-12-21T11:53:42+00:00",
   "id": [
+   "ambulance",
    "g100",
    "gulfstream",
+   "latitude",
    "nantucket",
    "ontario"
   ],
@@ -5590,5 +5618,28 @@
    "west"
   ],
   "what": "Another private firm director is arrested in connection with the deadly Chinakuri coal mine blast in West Bengal, bringing total arrests to seven."
+ },
+ {
+  "alts": [],
+  "at": "2026-12-22T00:06:36+00:00",
+  "id": [
+   "nantucket"
+  ],
+  "key": "air-ambulance-crash-nantucket-coast",
+  "kind": "event",
+  "niche": "FLIGHT",
+  "src": "first",
+  "tid": [
+   "nantucket"
+  ],
+  "tk": [
+   "ambulance",
+   "crashing",
+   "electrical",
+   "moment",
+   "ocean",
+   "problem"
+  ],
+  "what": "An air ambulance reported electrical problems moments before crashing into the ocean near Nantucket."
  }
 ]

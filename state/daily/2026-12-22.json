@@ -1,5 +1,5 @@
 {
- "ai_calls": 24,
+ "ai_calls": 34,
  "alerts": [],
  "blocked": [
   {
@@ -21,6 +21,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "US military says 4 killed in strike on alleged drug boat in Caribbean"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Putin humiliated as Russia turns to ferries after Ukraine unleashes hell on key target"
   }
  ],
  "items": [
@@ -205,12 +210,34 @@
    "story": "malaysian-ro-ro-terminal-allision",
    "title": "Malaysian Ro/Ro Allides With New Ferry Terminal Just Before Inauguration",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 68,
+   "story": "california-shipwreck-oil-spill-storm",
+   "title": "A race is on to save oil-covered seabirds as shipwreck leaks fuel in stormy seas",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "belfast-titanic-quarter-whiskey-bottling",
+   "title": "First Belfast whiskey produced after almost 90 years",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "napoles-collision-investigation",
+   "title": "There Was a Lot of Luck in the Collision of the Ship \"Nápoles\"",
+   "us": false
   }
  ],
  "morning_sent": false,
  "world_sent": [
   "sudan-gold-mine-collapse-43-dead",
-  "asansol-chinakuri-coal-mine-explosion"
+  "asansol-chinakuri-coal-mine-explosion",
+  "air-ambulance-crash-nantucket-coast"
  ],
  "yt_searches": 0
 }

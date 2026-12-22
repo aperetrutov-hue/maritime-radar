@@ -383,14 +383,25 @@
  "air-ambulance-crash-nantucket-coast": {
   "added": "2026-12-21T22:57:54+00:00",
   "first": "2026-12-21T17:03:44+00:00",
-  "last_check": null,
+  "last_check": "2026-12-22T00:06:36+00:00",
   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1zcTY3VWJLOVFoUlFzT21jRzJwNWtlNXNpYVVCYmN5ampZZ3FqTmdTcVpOdVZBZjZ4UFRiS3VRakRLOGtyc0l0ZXRxaDVVQ0NkMDY2cTlnSmpKcndlWUxFa29GenBZOEpuZDB5Qkk4RGY?oc=5",
-  "next": "NTSB preliminary report",
+  "next": "Preliminary NTSB/TSB investigation report",
   "next_date": "2027-01-22",
   "niche": "FLIGHT",
-  "one_line": "An air ambulance carrying 6 people reported electrical problems moments before crashing into the ocean off the Nantucket coast.",
-  "topic": "Air ambulance crash off Nantucket",
-  "waves": []
+  "one_line": "An air ambulance reported electrical problems moments before crashing into the ocean near Nantucket.",
+  "topic": "Nantucket air ambulance crash electrical issue",
+  "waves": [
+   {
+    "at": "2026-12-22T00:06:36+00:00",
+    "dup": "R2 same event under another name",
+    "headline": "Air ambulance reported electrical problems moments before crashing into ocean near Nantucket",
+    "kind": "report",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1zcTY3VWJLOVFoUlFzT21jRzJwNWtlNXNpYVVCYmN5ampZZ3FqTmdTcVpOdVZBZjZ4UFRiS3VRakRLOGtyc0l0ZXRxaDVVQ0NkMDY2cTlnSmpKcndlWUxFa29GenBZOEpuZDB5Qkk4RGY?oc=5",
+    "outlets": 8,
+    "size": 7,
+    "what": "Investigators confirmed that the ill-fated air ambulance crew reported electrical problems moments before crashing off the coast of Nantucket in a disaster that killed six."
+   }
+  ]
  },
  "air-traffic-controllers-fired-crash": {
   "added": "2026-12-17T23:26:48+00:00",
@@ -713,12 +724,12 @@
   ],
   "first": "2026-12-18T18:12:00+00:00",
   "last_check": "2026-12-20T15:04:51+00:00",
-  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZ2VUb0ptOWVVUThRU2F6a2hfeHdETE1ZaE9JU1RWcEgwNHBWSkdaMExQM0NxM29WMG5CcnpZMGo2UFlpSmlPMVlJX0RqSkNkS0k5ZnJfOG04OE4wMGFDdDlEWHFmWi1FVEE1akU2cGVoUE1uVncwX2V2WndFQU93RzRJRHhZT1FhYTdEcmxnQ0hhQW1hQi0tOVdscEhwZjNZd3owM1ZQYTdzSTh4NlNha0JidUhhNm9yQk5F0gG-AUFVX3lxTE40TDlaaDZCcE90ZUNaR0o0VWdWejk4SkhvaE8xTUQtdDZiX0l0S3VuaG9yUmtkbUE5ckpZejRMNUJBNy1ENUh4eGJlZkRZRkIwcUVrd1Exd09IV2JRa3JLazlvUjdMMzhBOG1ZbjFLeEhjSUNpQVlaWUlYVld2eFczZWhRSGc0M0dRQ1BNTEtZNkxIVDRIRDdWZVg2bGtrWmJHRFVfT2JiWGtiUGd1RjA2ckt0NFJCMzU2elRxcGc?oc=5",
-  "next": "Court hearing for mine executives",
+  "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBYSjNxak41RHVDMV85UGxOREhsVkVtb3ZxSmFva2Rsb2hHZVdRVDdzOWpCb1VyS1FGMk56TGZwakh5MXJaNFJjX241a3FRQ3E2b25DNzk1WndlWXpSa3VWZmdUWWd3MS1ZeTU0RVFjOUpvNmQ2bzRiOFRwRQ?oc=5",
+  "next": "Rescue and recovery update",
   "next_date": "2026-12-24",
   "niche": "ENG",
-  "one_line": "Another private firm director is arrested in connection with the deadly Chinakuri coal mine blast in West Bengal, bringing total arrests to seven.",
-  "topic": "Another director arrested in Chinakuri mine blast",
+  "one_line": "Flooding continues to stall the recovery of missing miners following a coal mine explosion in West Bengal.",
+  "topic": "Asansol coal mine disaster flooding",
   "waves": [
    {
     "at": "2026-12-20T15:04:51+00:00",
@@ -2173,7 +2184,8 @@
   "added": "2026-12-21T13:41:30+00:00",
   "aka": [
    "bucks-county-small-plane-emergency-landing-2026",
-   "bucks-county-small-plane-parachute-landing"
+   "bucks-county-small-plane-parachute-landing",
+   "small-plane-emergency-parachute-landing-bucks-county"
   ],
   "first": "2026-12-20T19:54:41+00:00",
   "last_check": "2026-12-21T13:41:30+00:00",
@@ -2220,14 +2232,24 @@
  "building-collapse-old-saybrook": {
   "added": "2026-12-21T23:27:07+00:00",
   "first": "2026-12-21T00:32:28+00:00",
-  "last_check": null,
+  "last_check": "2026-12-22T00:06:36+00:00",
   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQUlxb0RYRWdBVEFaVzk0aEZjc2Nna3U0Z01sWjVpdG1hM0x3YjItVTlxRGlOYUpmMUpUa2VxQTRCZU5vTENVLXJsSzgtdzBoT2hoaE0zM3IycE9wWUdrUWdrYzhNNU1icnZ4QnJnbWFENzFtclhaQnBJZnBDY0RuczVZVEZZako5NmdpS0otNGI0ZmU3WFMwdjhPbUZ5SzFWc25uN1hwdUJIa0xNRlE?oc=5",
-  "next": "OSHA investigation update",
-  "next_date": "2027-01-22",
+  "next": "OSHA investigation findings",
+  "next_date": "2027-01-15",
   "niche": "ENG",
   "one_line": "Four people are taken to the hospital following a partial building collapse at a construction site in Old Saybrook.",
   "topic": "Building collapse under construction in Old Saybrook",
-  "waves": []
+  "waves": [
+   {
+    "at": "2026-12-22T00:06:36+00:00",
+    "headline": "4 rescued after Old Saybrook building collapse at construction site: Officials",
+    "kind": "report",
+    "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPQWd3ajg5WnlnVlhOZy1CcnBScnNUUk5CakhCVDZYa3N1UXZWcllpcjRfX0NrcnVmcXA3V0dDNV82MDF0b19nQm5hLXZZUXJlRUdVNTFsQWNFTkZIOHhhVnpaZVNmR3UtVjBxT0MyQzFFN29aWklOQ3hldWR6QWtGYUhHSUNNX2p5T01pV3AwTkZOeG0zajVaZEJyeFJTZ205UVpFTjNRcVRZQlN4TC1PaHV2czhYaWlQMHJyZFlnc1JBQU5xWExIOWNjSlVpa05RdF9LdXF3d3J3aFVyT1RrQkRJZk4wUEFENnB1OWswWGJPMHNDSE1TS0xidjZZMXBJcXVPOEVkLWJKdlN1bm9iNVpzOA?oc=5",
+    "outlets": 8,
+    "size": 5,
+    "what": "Emergency officials confirmed that four people were successfully rescued and hospitalized following a partial building collapse at an Old Saybrook construction site."
+   }
+  ]
  },
  "calgary-boy-killed-avalanche-bc": {
   "added": "2026-12-21T01:53:17+00:00",
@@ -5409,12 +5431,12 @@
   ],
   "first": "2026-12-21T04:00:00+00:00",
   "last_check": "2026-12-21T05:03:18+00:00",
-  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZ2pCLS1hSVZac0k1T3BkNVlDNnZGdFg1UXRSbnlQV2Q2dWtlOXY3eW1zMjhhVk00WEJYWVViV19sc1k1eE9tZWRFTk9QcnBEUHVoWV9ya3J1M0lSYXZwWVRZTDNHeGVibWlWb0VtVHRXV252TW9jcWY0MWpEUjJMWThrN01URUhHb2hucUE2SGJuVUNoZ2c?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRjhONGxTVUFtZEN6dlV4T3VTNmc3YjNVMTNabGY4ZFhWcmtqVlNOVVlUU19vQ2Q4VjZOWlRnUk1LTWZxM09ZNnhpc1pfRkR3azhaTnFTZktoT2dIUTdPbHpRcDIwY1dEVDVQbkxqN0Rjd25jZzJzMVVNOHVYczdxY3JCUmQ4YXEwbUJYMjI1UjY2a3NsZ3VVcWdjNm5sY0ZwQTB2Qk04TWtCZTZFUnfSAbMBQVVfeXFMUEU0Ti1JV25aYlBDMHllcGRXNC1RT0lMNjBXMkJvUEJ0QXRUXzh6U2lFbTEybFFXMVo3R29WUkxpa05GaEFwTlVjYlBKOUxWTGtuV0lQNGhUMkx4Q2hFa1pMZEVWZFcwSTdNTWVkNG1VYm1XejQ5c2tud3JUUXJDQklKaEl6Q3YxQ1pBTkU0aXFKZDVFem1Rc0ZwZUNoMjVSNlZ2UkJpVkxmbWIzWDNpVDBZNjA?oc=5",
   "next": "Memorial service announcements",
   "next_date": "2026-12-28",
   "niche": "CELEB",
-  "one_line": "Frankie Valli, frontman of the Four Seasons and inspiration for Jersey Boys, dies at the age of 92.",
-  "topic": "Frankie Valli death at 92",
+  "one_line": "Legendary Four Seasons frontman Frankie Valli passed away at the age of 92, his family announced.",
+  "topic": "Frankie Valli Four Seasons singer dies at 92",
   "waves": []
  },
  "g20-summit-florida-2026": {
@@ -9446,6 +9468,16 @@
    }
   ]
  },
+ "nasa-moon-base-press-conference": {
+  "added": "2026-12-22T00:06:36+00:00",
+  "first": "2026-12-21T18:44:19+00:00",
+  "last_check": null,
+  "link": "https://youtu.be/_TMsMVbmyYM",
+  "niche": "SPACE",
+  "one_line": "NASA held a press conference detailing plans and updates regarding the moon base.",
+  "topic": "NASA moon base press conference",
+  "waves": []
+ },
  "nc12-state-of-emergency": {
   "added": "2026-12-15T18:45:54+00:00",
   "first": "2026-12-14T18:48:08+00:00",
@@ -10154,7 +10186,7 @@
  "our-california-levee": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-12-01T00:00:00+00:00",
-  "last_check": "2026-12-21T17:25:51+00:00",
+  "last_check": "2026-12-22T00:06:36+00:00",
   "niche": "ENG",
   "one_line": "California levee broke during the record 2026 El Nino storms",
   "ours": true,
@@ -10215,7 +10247,7 @@
  "our-flagler-biplane": {
   "added": "2026-12-18T16:25:32+00:00",
   "first": "2026-12-01T00:00:00+00:00",
-  "last_check": "2026-12-21T17:55:04+00:00",
+  "last_check": "2026-12-22T00:06:36+00:00",
   "niche": "FLIGHT",
   "one_line": "biplane crashed upside down in the surf at Flagler Beach, Florida",
   "ours": true,
@@ -10358,7 +10390,7 @@
  "our-key-bridge-dali": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2024-03-26T00:00:00+00:00",
-  "last_check": "2026-12-21T17:25:51+00:00",
+  "last_check": "2026-12-22T00:06:36+00:00",
   "next": "Court proceedings and settlement disbursement updates",
   "next_date": "2027-01-15",
   "niche": "BOAT",
@@ -10636,7 +10668,7 @@
  "our-mh370": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2014-03-08T00:00:00+00:00",
-  "last_check": "2026-12-21T17:25:51+00:00",
+  "last_check": "2026-12-22T00:06:36+00:00",
   "niche": "FLIGHT",
   "one_line": "Malaysia Airlines MH370 new seabed search by Ocean Infinity",
   "ours": true,
@@ -10646,7 +10678,7 @@
  "our-new-orleans-riverboat": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-11-20T00:00:00+00:00",
-  "last_check": "2026-12-21T17:25:51+00:00",
+  "last_check": "2026-12-22T00:06:36+00:00",
   "niche": "BOAT",
   "one_line": "riverboat capsized in New Orleans, cofferdam and airbag salvage",
   "ours": true,
@@ -10656,7 +10688,7 @@
  "our-new-orleans-tanker": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-11-16T00:00:00+00:00",
-  "last_check": "2026-12-21T17:25:51+00:00",
+  "last_check": "2026-12-22T00:06:36+00:00",
   "next": "Release of preliminary NTSB accident report",
   "next_date": "2027-01-15",
   "niche": "BOAT",
@@ -10679,7 +10711,7 @@
  "our-siloam-springs-tornado": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-12-01T00:00:00+00:00",
-  "last_check": "2026-12-21T17:25:51+00:00",
+  "last_check": "2026-12-22T00:06:36+00:00",
   "niche": "ENG",
   "one_line": "tornado hit Siloam Springs, Arkansas",
   "ours": true,
@@ -10689,7 +10721,7 @@
  "our-titan-sub": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2023-06-18T00:00:00+00:00",
-  "last_check": "2026-12-21T17:25:51+00:00",
+  "last_check": "2026-12-22T00:06:36+00:00",
   "niche": "BOAT",
   "one_line": "OceanGate Titan submersible implosion, Coast Guard final report",
   "ours": true,
@@ -10782,12 +10814,12 @@
   ],
   "first": "2026-12-21T03:21:27+00:00",
   "last_check": "2026-12-21T16:06:26+00:00",
-  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZUpxUE5TUjViXzNOSlFheEVMbkU4RDA4VnZFTXNpZTVYMVhtM0pCdmZBbWJCcmFzbjhiR2xWWkxocHB3bmJydE5QeWR6MXdfRGtmamlhZHZlZFNYTXI0Rl9YVHBVVk9JcElWcG5PZFJtZmhET1Z1TzJOckxNNU9zRm9pSHFyTDFaeEF5bmllQUtHdENfUjA40gGcAUFVX3lxTFBkdFdicFVheDZNdzAwcjlPYmtkRzVjcWhwNldzeE9oRGtvaUxwWlFhUkhFUEdwa1NwYTdIRDQzS3NISFVRVF96bmdIY0FsMHNiSWQ2cUJENFJhZmdhR3BRb2tCd2d6TVdHSHA4V0F3My1NclNxeHVKU2toSUlpUlJGM1pzVnhxMk1jYXhkSGRfOTFsdk1hYl81UTRRMQ?oc=5",
-  "next": "Storm recovery and road clearance",
-  "next_date": "2026-12-22",
+  "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBETzRMLUVSdXJfempMV0JOZVlQYTlZcVlHdGVmS1FGc1FyeVAtUlI2cGFVa1JPYlFWM1ozSVBhZF9mcWp2Z3pLb3pMNWVzNlRMUG4wVDZ6M2pEbms?oc=5",
+  "next": "Storm system moves across the US",
+  "next_date": "2026-12-24",
   "niche": "ENG",
-  "one_line": "Over 28,000 customers remain without power after a severe winter storm hits Oregon and Washington.",
-  "topic": "Pacific Northwest winter storm outages",
+  "one_line": "A powerful winter storm struck the U.S. Northwest, leaving hundreds of thousands without power ahead of Christmas travel.",
+  "topic": "Thousands without power US Northwest winter storm",
   "waves": [
    {
     "at": "2026-12-21T16:06:26+00:00",
@@ -11779,6 +11811,18 @@
    }
   ]
  },
+ "seatac-airport-ground-stop-snow-storm": {
+  "added": "2026-12-22T00:06:36+00:00",
+  "first": "2026-12-21T02:06:36+00:00",
+  "last_check": null,
+  "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOVHdrMlhQc2N1ci1sMXBTbkVNX3U2Zmd6alF6UmRwcDFEZUo1MDhId0hhV1BjRHhGTkJkeC1EVzl1Ui1mVUZiUFIxLTloMzNtQzBOeTlZVWVoaW5fdEV0alMxRXFZQmg4UkZWeTRiQXhCb25JRjlZY2I3RG1xMGpxY29qM28xU0dHRHVsaWI0R0lndXNPTGNXeGJuME5TbHppM2g0Q3JsTi0zR3ZJV1ZKYWdINTlxNjZnOGpLeDZyVDRlQ0hIMjl4bjB6VEp5OUZmSDVIN1VKNk1EUGJYYS00emJrOEhfbVR1UEF6X0sxNFk0X0k3azFTWTRZSTdRM3RBRHc2NEV0X1NqVmZib1Z2U3dFSFJVc3Atd3A0Yg?oc=5",
+  "next": "Airport reopening update",
+  "next_date": "2026-12-23",
+  "niche": "WEATHER",
+  "one_line": "Severe snow and ice triggered over 500 flight cancellations and ground stops at Seattle-Tacoma International Airport.",
+  "topic": "Sea-Tac airport snow storm disruptions",
+  "waves": []
+ },
  "seatac-airport-snow-ground-stop": {
   "added": "2026-12-21T05:32:38+00:00",
   "aka": [
@@ -12030,8 +12074,8 @@
   "next": "Power restoration updates and transit recovery reports",
   "next_date": "2026-12-22",
   "niche": "WEATHER",
-  "one_line": "A winter storm swept across the Seattle metro area, dumping snow and severely disrupting traffic and airport travel.",
-  "topic": "Seattle metro winter storm snow",
+  "one_line": "A severe winter storm swept across the Seattle metro area, severely disrupting local traffic and airport travel.",
+  "topic": "Snow sweeps Seattle metro winter storm",
   "waves": [
    {
     "at": "2026-12-21T08:28:39+00:00",
@@ -12158,6 +12202,7 @@
  "seattle-snowstorm-power-outages": {
   "added": "2026-12-21T21:59:07+00:00",
   "aka": [
+   "seattle-winter-storm-airport-ground-stop",
    "seattle-winter-storm-seatac-ground-stop"
   ],
   "first": "2026-12-21T16:00:19+00:00",
@@ -12426,6 +12471,18 @@
     "what": "US intelligence reports concluded that Russia's military spy agency (GRU) was behind the deadly explosions at an arms and TNT factory in Serbia that killed at least 16 people."
    }
   ]
+ },
+ "serbia-explosives-factory-blasts": {
+  "added": "2026-12-22T00:06:36+00:00",
+  "first": "2026-12-21T01:42:34+00:00",
+  "last_check": null,
+  "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQaWdwd2E0cW5FazJGUUNESjFtU2stZy1YTGhFSVZkRnhQc0hDY3VDVldkSjJhTzZTcjNZSTZpR2Y5MTl6WWR1Q0NuNmdLTmthMkw1RTNFekI3a0RTWUJ3N1IyOEU2YlVvVU1objFWNTZ1ejJwLXJ4eXNJY3dPUktKOUNIQi1CdnNlZ3oxcEx1OU1KcUJNb0txMXdON2RfVm9aQThVWVZBM1VCVzZIUkhrYkJVNDBhTE9kTWJUb0tGTkktZ3JMUmVsdnpSRWdRM1FoaFNfQVlIT2VOUDJjTGRMZnpjV2VtQ09jU3lYVU1YUnNPZEF0UTlJVA?oc=5",
+  "next": "Investigation findings release",
+  "next_date": "2027-01-15",
+  "niche": "ENG",
+  "one_line": "European investigators arrived in Serbia following munitions factory blasts that killed 16 people.",
+  "topic": "Serbia explosives factory blasts 16 dead",
+  "waves": []
  },
  "serbia-munitions-factory-blast": {
   "added": "2026-12-21T13:41:30+00:00",
@@ -12850,6 +12907,7 @@
   "added": "2026-12-18T07:53:19+00:00",
   "aka": [
    "spacex-starship-booster-kennedy-space-center",
+   "spacex-starship-flight-16-attempt-2",
    "spacex-starship-flight-16-double-catch-attempt",
    "spacex-starship-flight-16-fuel-leak",
    "spacex-starship-flight-16-launch",
@@ -12859,7 +12917,8 @@
    "spacex-starship-flight-16-launch-scrubbed",
    "spacex-starship-flight-16-scrub",
    "spacex-starship-flight-16-scrubbed",
-   "spacex-starship-flight-16-test"
+   "spacex-starship-flight-16-test",
+   "spacex-starship-launch-double-catch"
   ],
   "first": "2026-12-17T11:00:00+00:00",
   "last_check": "2026-12-21T07:29:52+00:00",
@@ -14070,6 +14129,9 @@
  },
  "washington-snowstorm-seatac-runways-shut": {
   "added": "2026-12-21T22:28:36+00:00",
+  "aka": [
+   "washington-snow-storm-seatac-shutdown"
+  ],
   "first": "2026-12-21T14:58:36+00:00",
   "last_check": "2026-12-21T22:28:36+00:00",
   "link": "https://youtu.be/SCVpkY819Pk",
