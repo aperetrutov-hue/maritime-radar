@@ -1,5 +1,5 @@
 {
- "ai_calls": 289,
+ "ai_calls": 290,
  "alerts": [],
  "blocked": [
   {
@@ -181,6 +181,11 @@
    "conf": 90,
    "reason": "Military exercises in a region of heightened geopolitical tension",
    "title": "Amid rising Cuba tension, US military runs maritime exercises in the Caribbean"
+  },
+  {
+   "conf": 60,
+   "reason": "Migrant crisis often linked to regional instability and conflict zones.",
+   "title": "Afghans top list of irregular migrants intercepted in Türkiye | Daily Sabah"
   }
  ],
  "items": [
@@ -896,6 +901,34 @@
    "score": 30,
    "story": "northlink-christmas-disruption",
    "title": "Ferry cancellations likely between Christmas and New Year, NorthLink warns",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "unnao-road-collision",
+   "title": "Three Killed After SUV Rams Into Stationary Tanker On Lucknow-Agra Expressway In Unnao",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "lake-superior-wreck-discovery-19th-century",
+   "title": "Historic Shipwreck Perfectly Preserved After 150 Years Under Lake Superior",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 40,
+   "story": "spanish-terminal-storm-fire",
+   "title": "Storm and fire cause significant damage at Spanish vehicle terminal",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "maritime-safety-lessons",
+   "title": "Lessons learned: Proper crew familiarization is essential for safe mooring operations",
    "us": false
   }
  ],
