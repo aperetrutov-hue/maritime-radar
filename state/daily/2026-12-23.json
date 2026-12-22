@@ -1,5 +1,5 @@
 {
- "ai_calls": 13,
+ "ai_calls": 17,
  "alerts": [],
  "blocked": [
   {
@@ -112,6 +112,8 @@
   }
  ],
  "morning_sent": false,
- "world_sent": [],
+ "world_sent": [
+  "serbia-tnt-plant-explosion-external-interference"
+ ],
  "yt_searches": 0
 }
