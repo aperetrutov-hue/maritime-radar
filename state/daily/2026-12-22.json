@@ -1,5 +1,5 @@
 {
- "ai_calls": 283,
+ "ai_calls": 284,
  "alerts": [],
  "blocked": [
   {
@@ -871,6 +871,20 @@
    "story": "california-shipwreck-oil-spill-storm",
    "title": "Hundreds of oil-covered birds recovered along California’s coastline following oil spill",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "us-navy-deployment-return",
+   "title": "Sailors return after 352 day deployment",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "alicante-boat-fire",
+   "title": "WATCH: Plumes of black smoke over port of Alicante after boat catches fire at docks due to 'faulty heater'",
+   "us": false
   }
  ],
  "morning_sent": true,
