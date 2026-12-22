@@ -1,5 +1,5 @@
 {
- "ai_calls": 308,
+ "ai_calls": 309,
  "alerts": [],
  "blocked": [
   {
@@ -241,6 +241,16 @@
    "conf": 100,
    "reason": "Attacks on commercial shipping in a conflict zone.",
    "title": "All 40 Indian Seafarers Safe After 2 Tankers Attacked Near Iraq And In Red Sea"
+  },
+  {
+   "conf": 100,
+   "reason": "Projectile strike on a tanker in the Middle East is a direct act of armed conflict.",
+   "title": "LNG tanker catches fire after projectile strike off UAE coast, UKMTO says"
+  },
+  {
+   "conf": 90,
+   "reason": "Attack on a tanker in a conflict-prone region.",
+   "title": "Adnoc tanker linked to new attack off Oman"
   }
  ],
  "items": [
@@ -1062,6 +1072,20 @@
    "story": "indian-coast-guard-pollution-control-vessel",
    "title": "Indian Coast Guard Commissions New-Generation Fast Patrol Vessel Aparajit Built By Goa Shipyard",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "lampedusa-migrant-shipwreck-dec-2026",
+   "title": "Death toll of Lampedusa wreck up to 20 after child's body recovered",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 65,
+   "story": "costa-favolosa-passenger-missing-st-kitts",
+   "title": "Cruise Passenger Who Went Missing After Leaving Ship Allegedly Using Stolen Passport",
+   "us": true
   }
  ],
  "morning_sent": true,
