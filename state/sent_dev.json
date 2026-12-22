@@ -4538,17 +4538,29 @@
     "government",
     "located",
     "missing"
+   ],
+   [
+    "abandoned",
+    "authoritie",
+    "discovered",
+    "located",
+    "missing"
    ]
   ],
   "at": "2026-12-19T18:25:00+00:00",
   "id": [
    "american",
+   "andrew",
    "canada",
    "hackers",
    "hampshire",
+   "mahn",
    "massport",
+   "n40812",
+   "piper",
    "quebec",
-   "russia"
+   "russia",
+   "sainthyacinthe"
   ],
   "key": "missing-hacker-plane-found-canada",
   "kind": "other",
@@ -4556,9 +4568,13 @@
   "src": "followup",
   "tid": [
    "american",
+   "andrew",
    "canada",
    "hackers",
-   "russia"
+   "mahn",
+   "n40812",
+   "russia",
+   "sainthyacinthe"
   ],
   "tk": [
    "escape",
@@ -5826,5 +5842,40 @@
    "mine"
   ],
   "what": "The director of Innovative Mining Projects has been arrested in connection with the deadly coal mine explosion in Asansol."
+ },
+ {
+  "alts": [],
+  "at": "2026-12-22T14:37:41+00:00",
+  "id": [
+   "avenue",
+   "bedford",
+   "brooklyn",
+   "dob",
+   "flatbush",
+   "lera"
+  ],
+  "key": "our-flatbush-collapse",
+  "kind": "lawsuit",
+  "niche": "ENG",
+  "src": "followup",
+  "tid": [
+   "avenue",
+   "brooklyn",
+   "flatbush"
+  ],
+  "tk": [
+   "13",
+   "building",
+   "collapse",
+   "construction",
+   "defendant",
+   "excavation",
+   "filed",
+   "lawsuit",
+   "naming",
+   "project",
+   "survived"
+  ],
+  "what": "A family that survived the Flatbush building collapse has filed a lawsuit naming 13 defendants involved in the construction and excavation project."
  }
 ]

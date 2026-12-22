@@ -680,12 +680,12 @@
   ],
   "first": "2026-12-19T00:50:17+00:00",
   "last_check": "2026-12-21T18:24:15+00:00",
-  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVzNFVjdRZzU3UWtxcnljN3k1d3FBMXk3YnItMkl0U0VaaHVNY0JJWGhRd1liZkxIMmtKcnI5cGJEUEtmSGFrSGlIZjVBbWhxSjdWdEZxWEZJZ2djeFRDZVNDTktLNnRNSVJvd2xJUGVVampEa1hTb2xGRXdPRkhPUzBCVHE3OXpPck5wdTNJVFBUWk83ODJCLVpob2RVd0k4UnZpc1hsVmNQcmRzY1RIZFRlTUI3Zw?oc=5",
-  "next": "Final recovery report",
-  "next_date": "2027-01-05",
+  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ZNWFJVTNlYmdFX25pU1h1T2RwUWpEV3dqYzc1RVItVE0xLWZOU2hmZXRyNS1ZRk5Ga09mX0NMLU1TSzFOb040VEVGUmFQa0lHRzlIaXhNczNLc084ZzJkZmwyRmF5Yms?oc=5",
+  "next": "final report",
+  "next_date": "2027-06-22",
   "niche": "ENG",
-  "one_line": "Families of victims in the Asansol coal mine disaster clashed with police as recovery efforts entered their 10th day.",
-  "topic": "Asansol coal mine disaster",
+  "one_line": "Families are claiming the bodies of victims from the Asansol coal mine blast as the death toll continues to rise.",
+  "topic": "Asansol Chinakuri coal mine disaster",
   "waves": [
    {
     "at": "2026-12-20T05:08:48+00:00",
@@ -10396,10 +10396,33 @@
   "topic": "Amazon Air 767 Miami crash",
   "waves": []
  },
+ "our-andrew-mahn-n40812": {
+  "added": "2026-12-22T14:37:41+00:00",
+  "first": "2026-12-13T00:00:00+00:00",
+  "last_check": "2026-12-22T14:37:41+00:00",
+  "next": "Official statement from the NTSB or international authorities regarding the pilot's travel",
+  "next_date": "2026-12-29",
+  "niche": "FLIGHT",
+  "one_line": "New Hampshire pilot Andrew Mahn missing, his Piper N40812 found empty at Saint-Hyacinthe, Quebec",
+  "ours": true,
+  "topic": "Andrew Mahn missing plane N40812 Saint-Hyacinthe",
+  "waves": [
+   {
+    "at": "2026-12-22T14:37:41+00:00",
+    "dup": "R2 same event under another name",
+    "headline": "Missing plane found in Canada, pilot reported to be in Russia - ABC News",
+    "kind": "other",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMk5OM3plV1ZtcWVLV1lBaFBKQVdZZmJXVjNQbmJwQ3hGV1JQdGJhZ2NUekQ0bFFHZ0JaX2dqY0dlRThDY2JrWWJGbk81U3ZXdm5ELTQ2dHZ1V0NKRUdfRGYwRHhuc1UxalhHU1Z4Wm90aS1MbEtvM1ZiVko5QmVnenhMY3pXRXN2Nl9vYlZkckYxY1pI0gGaAUFVX3lxTE43Ml9ETlRwZmZ1d0ZWM3JybTRnQk9GUDZmZ3NZdTlNck9oLUFnOW85eEZXRUptS2F6bkQyLThoQlRlYkc0allwR0JJWkR3a1R2S2dfZnI4ZllyaV9tLUp4aUFaTTYxTHJTb2pUWVZoa01wVzBVcmF5bzZHcGRuV1p1aTQxUzZBc2xSUEpzeDFfa0xsVFhQX25HYlE?oc=5",
+    "outlets": 2,
+    "size": 8,
+    "what": "Authorities have confirmed that missing pilot Andrew Mahn has been located in Russia after his plane was discovered abandoned in Quebec."
+   }
+  ]
+ },
  "our-bayesian": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2024-08-19T00:00:00+00:00",
-  "last_check": "2026-12-22T08:15:04+00:00",
+  "last_check": "2026-12-22T14:37:41+00:00",
   "niche": "BOAT",
   "one_line": "superyacht Bayesian sank off Porticello Sicily, 7 dead, MAIB and Italian probe",
   "ours": true,
@@ -10419,7 +10442,7 @@
  "our-carlin-tunnel": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-12-10T00:00:00+00:00",
-  "last_check": "2026-12-22T08:15:04+00:00",
+  "last_check": "2026-12-22T14:37:41+00:00",
   "next": "Official cause determination and final investigation report",
   "next_date": "2027-01-15",
   "niche": "ENG",
@@ -10477,10 +10500,33 @@
   "topic": "Flagler Beach biplane crash",
   "waves": []
  },
+ "our-flatbush-collapse": {
+  "added": "2026-12-22T14:37:41+00:00",
+  "first": "2026-11-11T00:00:00+00:00",
+  "last_check": "2026-12-22T14:37:41+00:00",
+  "next": "Response from the defendants or updates from the Department of Buildings investigation",
+  "next_date": "2027-01-15",
+  "niche": "ENG",
+  "one_line": "1321 Flatbush Avenue building collapsed into the 2625 Bedford Avenue excavation in Brooklyn, 8 dead, DOB and LERA investigation",
+  "ours": true,
+  "topic": "Flatbush Avenue Brooklyn building collapse",
+  "waves": [
+   {
+    "at": "2026-12-22T14:37:41+00:00",
+    "headline": "Flatbush Family That Survived Deadly Collapse Sues Over 13 Defendants",
+    "kind": "lawsuit",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSTFhU1ZubTZ6S3VTSWpzUkxIQm1aNURXX3ZZS3JtM0tjeTRTM2tjaTgtWEFTWlVmaE9LREoxTWZfRDBiRnlhNXZrNW4wX200Rl9DMVlVS3lsXy02VFQ1UnN5Zkc0S3ZMS1B4eENQOEpPVjVTZ3Niak8zMWpoOWszclVEX3pWRUN5X3BFV1MwQXFNa04tMks2NlcyV01jUlJI?oc=5",
+    "outlets": 1,
+    "size": 6,
+    "tg": "2026-12-22T14:37:41+00:00",
+    "what": "A family that survived the Flatbush building collapse has filed a lawsuit naming 13 defendants involved in the construction and excavation project."
+   }
+  ]
+ },
  "our-hudson-helicopter": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2025-04-10T00:00:00+00:00",
-  "last_check": "2026-12-22T08:15:04+00:00",
+  "last_check": "2026-12-22T14:37:41+00:00",
   "next": "Final NTSB safety recommendations regarding helicopter routes over the Hudson River",
   "next_date": "2027-02-15",
   "niche": "FLIGHT",
@@ -10503,7 +10549,7 @@
  "our-i64-afton-rockslide": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-12-15T00:00:00+00:00",
-  "last_check": "2026-12-22T08:15:04+00:00",
+  "last_check": "2026-12-22T14:37:41+00:00",
   "next": "Cleanup progress and reopening schedule of the highway",
   "next_date": "2026-12-25",
   "niche": "ENG",
@@ -10593,7 +10639,7 @@
  "our-jeju-air-2216": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2024-12-29T00:00:00+00:00",
-  "last_check": "2026-12-22T08:15:04+00:00",
+  "last_check": "2026-12-22T14:37:41+00:00",
   "niche": "FLIGHT",
   "one_line": "Jeju Air flight 2216 belly landing and mound crash at Muan",
   "ours": true,
@@ -10603,7 +10649,7 @@
  "our-jfk-el-al-crj": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-12-15T00:00:00+00:00",
-  "last_check": "2026-12-22T08:15:04+00:00",
+  "last_check": "2026-12-22T14:37:41+00:00",
   "niche": "FLIGHT",
   "one_line": "towed El Al 787 struck a Delta Connection CRJ-900 at JFK",
   "ours": true,
@@ -10636,7 +10682,7 @@
  "our-laguardia-ac8646": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-03-22T00:00:00+00:00",
-  "last_check": "2026-12-22T08:15:04+00:00",
+  "last_check": "2026-12-22T14:37:41+00:00",
   "next": "Federal disciplinary hearings or further NTSB findings",
   "next_date": "2027-01-15",
   "niche": "FLIGHT",
@@ -10764,7 +10810,7 @@
  "our-learjet60-greenacres": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-11-01T00:00:00+00:00",
-  "last_check": "2026-12-22T08:15:04+00:00",
+  "last_check": "2026-12-22T14:37:41+00:00",
   "next": "NTSB preliminary investigation report",
   "next_date": "2027-01-10",
   "niche": "FLIGHT",
@@ -11816,7 +11862,7 @@
   "next": "Coroner's final toxicology report",
   "next_date": "2027-01-15",
   "niche": "CELEB",
-  "one_line": "Actor Richard Portnow, known for his role in The Sopranos, has passed away at age 79.",
+  "one_line": "Actor Richard Portnow, known for his roles in 'The Sopranos' and 'Boston Legal', has died at 79.",
   "topic": "Richard Portnow death",
   "waves": [
    {
@@ -12569,6 +12615,18 @@
   "niche": "ENG",
   "one_line": "A massive winter storm struck Seattle, leaving 500,000 customers without power ahead of the Christmas holiday.",
   "topic": "Seattle winter storm 500k power outages",
+  "waves": []
+ },
+ "seattle-winter-storm-power-outage": {
+  "added": "2026-12-22T14:37:41+00:00",
+  "first": "2026-12-21T13:20:00+00:00",
+  "last_check": null,
+  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPeU9YR0FSeVU4NHhLMVowTGxYUjFTcm12Vk1kMmdEWjRBbzVjYy05R1gwT3N3YWM3S2F3SHRoRzFIcklDaE52SDIzY1puak15SHVvWVVlbm51UjVwNzl6Zk04NmFOVDJTcEtBX3NaQ1JobTRsbzE0NGVuRDRqbjg5UzJTZjROQWc?oc=5",
+  "next": "power restoration updates",
+  "next_date": "2026-12-23",
+  "niche": "WEATHER",
+  "one_line": "A massive winter storm in Seattle has left 500,000 people without power and caused widespread travel chaos.",
+  "topic": "Seattle winter storm",
   "waves": []
  },
  "seattle-winter-storm-power-outages": {
@@ -13422,11 +13480,11 @@
   "first": "2026-12-16T23:42:13+00:00",
   "last_check": "2026-12-20T18:24:34+00:00",
   "link": "https://youtu.be/DWlRPs8MSBM",
-  "next": "Flight 17 launch",
-  "next_date": "2027-02-01",
+  "next": "Next flight test",
+  "next_date": "2027-03-01",
   "niche": "SPACE",
-  "one_line": "SpaceX successfully launched Starship Flight 16 and achieved a historic booster catch.",
-  "topic": "SpaceX Starship Flight 16",
+  "one_line": "SpaceX successfully launched Starship Flight 16 and achieved the first full catch of the V3 Super Heavy booster.",
+  "topic": "SpaceX Starship Flight 16 launch",
   "waves": []
  },
  "spacex-starship-flight-16-double-catch": {
@@ -14296,10 +14354,10 @@
   "first": "2026-12-22T00:55:01+00:00",
   "last_check": "2026-12-22T09:13:50+00:00",
   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBETzRMLUVSdXJfempMV0JOZVlQYTlZcVlHdGVmS1FGc1FyeVAtUlI2cGFVa1JPYlFWM1ozSVBhZF9mcWp2Z3pLb3pMNWVzNlRMUG4wVDZ6M2pEbms?oc=5",
-  "next": "Storm landfall and power restoration updates",
-  "next_date": "2026-12-23",
+  "next": "Storm system exit",
+  "next_date": "2026-12-24",
   "niche": "WEATHER",
-  "one_line": "A major winter storm is causing widespread power outages and travel disruptions across the US during the holiday season.",
+  "one_line": "A massive winter storm has left hundreds of thousands without power and caused widespread flight cancellations across the US during the holiday season.",
   "topic": "US winter storm holiday travel",
   "waves": [
    {
