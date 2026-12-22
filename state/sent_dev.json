@@ -5656,9 +5656,21 @@
   "what": "An air ambulance reported electrical problems moments before crashing into the ocean near Nantucket."
  },
  {
-  "alts": [],
+  "alts": [
+   [
+    "arrived",
+    "assist",
+    "blast",
+    "intelligence",
+    "international",
+    "linking",
+    "probe",
+    "sabotage"
+   ]
+  ],
   "at": "2026-12-22T01:05:17+00:00",
   "id": [
+   "russian",
    "serbia"
   ],
   "key": "serbia-explosives-factory-blasts",
@@ -5712,5 +5724,36 @@
    "thousand"
   ],
   "what": "Hundreds of thousands of Washington state residents lost power and Sea-Tac airport faced severe disruptions following a major snowstorm."
+ },
+ {
+  "alts": [],
+  "at": "2026-12-22T10:42:29+00:00",
+  "id": [
+   "heavy",
+   "spacex",
+   "starship",
+   "super",
+   "texas"
+  ],
+  "key": "spacex-starship-flight-16-double-catch",
+  "kind": "other",
+  "niche": "SPACE",
+  "src": "followup",
+  "tid": [
+   "spacex",
+   "starship"
+  ],
+  "tk": [
+   "16",
+   "achieved",
+   "booster",
+   "catching",
+   "completed",
+   "historic",
+   "launch",
+   "milestone",
+   "successfully"
+  ],
+  "what": "SpaceX successfully completed the launch of Starship Flight 16 and achieved the historic milestone of catching the Super Heavy booster."
  }
 ]

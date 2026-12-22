@@ -328,7 +328,7 @@
    "Yahoo",
    "wvtm"
   ],
-  "pot": 44,
+  "pot": 40,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -523,7 +523,7 @@
    "Open Magazine",
    "The Logical Indian"
   ],
-  "pot": 52,
+  "pot": 48,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -743,7 +743,7 @@
   "niche": "OTHER",
   "one_line": "ABC News Live broadcasts continuous coverage of major domestic and international events on December 17, 2026.",
   "outlets": [],
-  "pot": 35,
+  "pot": 31,
   "proven": true,
   "sent": null,
   "size": 5,
@@ -762,39 +762,6 @@
    "views": 83922,
    "vph": 11918,
    "x": 31
-  }
- },
- "abc-world-news-dec-16-2026": {
-  "angle": "ABC World News Tonight Full Broadcast - Dec. 16, 2026",
-  "event": false,
-  "first": "2026-12-17T02:58:35+00:00",
-  "first_seen": "2026-12-17T05:38:34+00:00",
-  "fresh": true,
-  "last_dev": "2026-12-17T03:02:34+00:00",
-  "last_seen": "2026-12-17T10:38:38+00:00",
-  "link": "https://youtu.be/X1NZ-l0UUKw",
-  "niche": "OTHER",
-  "one_line": "ABC World News Tonight full broadcast for December 16, 2026.",
-  "outlets": [],
-  "pot": 10,
-  "proven": true,
-  "sent": null,
-  "size": 2,
-  "title": "ABC World News Tonight with David Muir Full Broadcast - Dec. 16, 2026",
-  "topic": "ABC World News Tonight broadcast",
-  "us": 2,
-  "visual": 2,
-  "visual_what": "broadcast intro",
-  "war": false,
-  "yt_best": {
-   "channel": "ABC News",
-   "comp": false,
-   "hours": 7.6,
-   "title": "ABC World News Tonight with David Muir Full Broadcast - Dec. 16, 2026",
-   "vid": "X1NZ-l0UUKw",
-   "views": 593594,
-   "vph": 77721,
-   "x": 99
   }
  },
  "abc-world-news-dec-17-2026": {
@@ -1029,13 +996,13 @@
   }
  },
  "abu-dhabi-multi-vehicle-crash": {
-  "angle": "One dead, 33 injured in massive Abu Dhabi multi-vehicle pileup",
+  "angle": "1 Dead, 33 Injured in Abu Dhabi Multi-Vehicle Pileup",
   "event": true,
   "first": "2026-12-21T09:47:24+00:00",
   "first_seen": "2026-12-21T11:53:42+00:00",
   "fresh": true,
   "last_dev": "2026-12-21T09:59:56+00:00",
-  "last_seen": "2026-12-22T10:13:20+00:00",
+  "last_seen": "2026-12-22T10:42:29+00:00",
   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRGxMc1J3M25yOVR3THFwSjhGSjdIclpNaEFYUFRob3ZXM3RrdFI0b0JuRTlVYnFwYy1sZ1E2ejRkbFBzc1drZ0lWY0dhR0dZN0FiSG16aVFkT2FsVXZhaTN0WUF5NWgyZGNqeUpndGJXb0szM1NhOVV4TTdub0ROcUtBTzBUaFZKdTdHWVp4QjhFcjZFcU8xQ2N1d28?oc=5",
   "next": "traffic police investigation update",
   "next_date": "2026-12-24",
@@ -1060,10 +1027,10 @@
   "sent": null,
   "size": 7,
   "title": "One dead, 33 injured in multi-vehicle crash in Abu Dhabi",
-  "topic": "Abu Dhabi crash",
+  "topic": "Abu Dhabi multi-vehicle crash",
   "us": 0,
   "visual": 2,
-  "visual_what": "crash scene",
+  "visual_what": "crash aftermath",
   "war": false
  },
  "abu-dhabi-multi-vehicle-crash-33-injured": {
@@ -1138,7 +1105,7 @@
   "niche": "SURVIVAL",
   "one_line": "An activist priest in Mexico survived a cartel assassination attempt and shared harrowing footage of the attack.",
   "outlets": [],
-  "pot": 68,
+  "pot": 64,
   "proven": true,
   "sent": null,
   "size": 8,
@@ -3801,6 +3768,35 @@
   "us": 0,
   "visual": 1,
   "visual_what": "courtroom exterior",
+  "war": false
+ },
+ "air-india-crash-report": {
+  "angle": "Air India crash investigation report to be released publicly",
+  "event": true,
+  "first": "2026-12-21T11:59:44+00:00",
+  "first_seen": "2026-12-22T10:42:29+00:00",
+  "fresh": true,
+  "last_dev": "2026-12-21T11:59:44+00:00",
+  "last_seen": "2026-12-22T10:42:29+00:00",
+  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVE9EWXFSdEdmTnBTU1QzTndrazhBYWZncGVhN0FYYWFrWTQ4S0h6MGlrY2t2WmNreEx1MUUySXFXVkstLWF2UW82TjdDSzVQeUduRHRFWjNCNGViS1NpZHFKbXY3akxmQ1RhUHZnT0xmZGhLSkdqQXR3MzJTTG5KWXNFUFVoQWpKdWtEWFZ2UmctcDl3WElYSWY1dDJUd20zel9oTTBaSzE4TmxzeUQwaTNHOFktekJnSHZNSjhOONIBxAFBVV95cUxNTjhsb1U5RUVjdWpTSTVJZXh4TFNvZEtHWTJFRHlfTHYyQzhlQ1NZVVRwQV9XSWZPMldSVVh2cTJIS0cxTmJyelhzVUFiZi1xWkp2LTRtcXFNNkdJWHVYd04wT09RYUY2b3pZU1JBQU5LT2t5RUFpUGNEMFlNb3RvQ2daWjhHNDVTbkk3QWRBSFRWZExIZFlwUGJCZTBqMW9mQ3BHUlJuamhlT1lKUl9oS003V0pOTktMbHVZMTJ3TmdkLWhG?oc=5",
+  "next": "Report publication",
+  "next_date": "2026-12-23",
+  "niche": "FLIGHT",
+  "one_line": "The investigation report for the 2025 Air India crash is set to be published on the AAIB website.",
+  "outlets": [
+   "Republic World",
+   "The New Indian Express",
+   "prameyanews.com"
+  ],
+  "pot": 24,
+  "proven": false,
+  "sent": null,
+  "size": 4,
+  "title": "AI-171 Crash Report to be Published on AAIB Website after Probe: MoCA",
+  "topic": "Air India crash report",
+  "us": 0,
+  "visual": 0,
+  "visual_what": "report documents",
   "war": false
  },
  "air-india-crash-report-parliament": {
@@ -6633,7 +6629,7 @@
    "OregonLive.com",
    "Your Oregon News"
   ],
-  "pot": 38,
+  "pot": 34,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -6663,7 +6659,7 @@
    "The Portland Tribune",
    "Your Oregon News"
   ],
-  "pot": 33,
+  "pot": 29,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -7665,18 +7661,18 @@
   "war": false
  },
  "anthropic-data-center-collapse": {
-  "angle": "Anthropic's $45B data center suffers partial collapse in high winds",
+  "angle": "Partial structural collapse at $45B Anthropic data center site",
   "event": true,
   "first": "2026-12-21T09:27:53+00:00",
   "first_seen": "2026-12-22T08:15:04+00:00",
   "fresh": true,
   "last_dev": "2026-12-21T09:27:53+00:00",
-  "last_seen": "2026-12-22T10:13:20+00:00",
+  "last_seen": "2026-12-22T10:42:29+00:00",
   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcFJTQVFHanVQSzY2NW9WZ0hxTS1LeVVJcTd6bC00eXVMS1ZDcnRqNmFtTXk0VkR2ak5HTnNTMTVfV2pQdXo2ckY1N0haS1h1UVg4eHN0YnJFeHk4RWg4dC1mQjZqYU5xYmQ2LUx3NllaeHRWRno3eVR5anBMTERhV0RlaGRtcW9McWtxR1hTbXpLREd0WGQwSzJ6d2VfVkhTUURLN0FpSFdVaWd2N2ctcVNGX0xfVTJaMG1ya2UtVEQ?oc=5",
-  "next": "Official investigation report",
+  "next": "Official structural investigation report",
   "next_date": "2027-01-22",
   "niche": "ENG",
-  "one_line": "A $45 billion data center site for Anthropic in West Virginia suffered a partial structural collapse during high winds.",
+  "one_line": "A partial structural collapse occurred at an Nscale data center site in West Virginia intended for Anthropic.",
   "outlets": [
    "BusinessCloud",
    "Data Center Dynamics",
@@ -7699,7 +7695,7 @@
   "topic": "Anthropic data center collapse",
   "us": 2,
   "visual": 2,
-  "visual_what": "aerial of collapse",
+  "visual_what": "site aftermath photos",
   "war": false
  },
  "anthropic-previews-rattle-language": {
@@ -8187,7 +8183,7 @@
   "niche": "CRIME",
   "one_line": "Questions and controversies rock Arkansas' court system over alleged bar exam grade tampering.",
   "outlets": [],
-  "pot": 66,
+  "pot": 62,
   "proven": true,
   "sent": null,
   "size": 6,
@@ -8616,7 +8612,7 @@
    "Awaz The Voice",
    "The Indian Express"
   ],
-  "pot": 57,
+  "pot": 53,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -8913,7 +8909,7 @@
    "Awaz The Voice",
    "The Indian Express"
   ],
-  "pot": 57,
+  "pot": 53,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -9245,7 +9241,7 @@
    "The Week",
    "www.thereportingtimes.com"
   ],
-  "pot": 47,
+  "pot": 43,
   "proven": false,
   "sent": null,
   "size": 9,
@@ -9743,7 +9739,7 @@
    "Awaz The Voice",
    "The Indian Express"
   ],
-  "pot": 57,
+  "pot": 53,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -9872,7 +9868,7 @@
    "Awaz The Voice",
    "The Star"
   ],
-  "pot": 35,
+  "pot": 31,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -10526,7 +10522,7 @@
    "Latest news from Azerbaijan",
    "Open Magazine"
   ],
-  "pot": 55,
+  "pot": 51,
   "proven": false,
   "sent": null,
   "size": 9,
@@ -15065,7 +15061,7 @@
    "Goa Chronicle",
    "Manorama Yearbook"
   ],
-  "pot": 48,
+  "pot": 44,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -15794,7 +15790,7 @@
    "Yahoo",
    "marketscreener.com"
   ],
-  "pot": 21,
+  "pot": 17,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -16057,7 +16053,7 @@
    "The Straits Times",
    "The Tribune"
   ],
-  "pot": 49,
+  "pot": 45,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -17146,7 +17142,7 @@
    "Awaz The Voice",
    "The Indian Express"
   ],
-  "pot": 57,
+  "pot": 53,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -17174,7 +17170,7 @@
    "Awaz The Voice",
    "The Indian Express"
   ],
-  "pot": 57,
+  "pot": 53,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -17203,7 +17199,7 @@
    "Awaz The Voice",
    "The Indian Express"
   ],
-  "pot": 57,
+  "pot": 53,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -17660,7 +17656,7 @@
    "Reuters",
    "Sight Magazine"
   ],
-  "pot": 39,
+  "pot": 35,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -17692,7 +17688,7 @@
    "Sight Magazine",
    "Southern Cross"
   ],
-  "pot": 45,
+  "pot": 41,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -19119,7 +19115,7 @@
    "tucson.com",
    "xpodtech.com"
   ],
-  "pot": 70,
+  "pot": 66,
   "proven": true,
   "sent": "2026-12-19T08:20:41+00:00",
   "size": 8,
@@ -19950,7 +19946,7 @@
    "The Independent",
    "The Sun"
   ],
-  "pot": 50,
+  "pot": 46,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -19977,7 +19973,7 @@
    "Orlando Sentinel",
    "The Canberra Times"
   ],
-  "pot": 18,
+  "pot": 14,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -20006,7 +20002,7 @@
    "Orlando Sentinel",
    "The Canberra Times"
   ],
-  "pot": 12,
+  "pot": 8,
   "proven": false,
   "sent": null,
   "size": 4,
@@ -21654,7 +21650,7 @@
    "Times of Oman",
    "Views Bangladesh"
   ],
-  "pot": 39,
+  "pot": 35,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -22802,7 +22798,7 @@
    "The Indian Express",
    "varindia"
   ],
-  "pot": 46,
+  "pot": 42,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -23198,7 +23194,7 @@
    "EADaily",
    "breaking.skyfleet.blue"
   ],
-  "pot": 45,
+  "pot": 41,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -23226,7 +23222,7 @@
    "EADaily",
    "breaking.skyfleet.blue"
   ],
-  "pot": 34,
+  "pot": 30,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -23254,7 +23250,7 @@
    "EADaily",
    "breaking.skyfleet.blue"
   ],
-  "pot": 52,
+  "pot": 48,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -23531,7 +23527,7 @@
    "CBS Sports",
    "Chicago Bears"
   ],
-  "pot": 48,
+  "pot": 44,
   "proven": false,
   "sent": null,
   "size": 3,
@@ -24966,7 +24962,7 @@
    "AOL.com",
    "New York Post"
   ],
-  "pot": 18,
+  "pot": 14,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -24994,7 +24990,7 @@
    "AOL.com",
    "New York Post"
   ],
-  "pot": 32,
+  "pot": 28,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -25617,7 +25613,7 @@
    "WBRZ",
    "wbrznews2.bsky.social"
   ],
-  "pot": 21,
+  "pot": 17,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -25698,7 +25694,7 @@
    "The Courier Mail",
    "Townsville Bulletin"
   ],
-  "pot": 15,
+  "pot": 11,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -25724,7 +25720,7 @@
    "The Courier Mail",
    "Townsville Bulletin"
   ],
-  "pot": 19,
+  "pot": 15,
   "proven": false,
   "sent": null,
   "size": 4,
@@ -25751,7 +25747,7 @@
    "The Courier Mail",
    "Townsville Bulletin"
   ],
-  "pot": 30,
+  "pot": 26,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -25779,7 +25775,7 @@
    "Toowoomba Chronicle",
    "Townsville Bulletin"
   ],
-  "pot": 30,
+  "pot": 26,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -27108,46 +27104,6 @@
   "visual_what": "mine entrance and rescue personnel",
   "war": false
  },
- "brooke-shields-husband-dwi-arrest": {
-  "angle": "Brooke Shields' Husband Chris Henchy Smirks in Mugshot After Hamptons DWI Arrest",
-  "event": true,
-  "first": "2026-12-15T18:14:00+00:00",
-  "first_seen": "2026-12-15T22:18:54+00:00",
-  "fresh": true,
-  "last_dev": "2026-12-15T18:14:00+00:00",
-  "last_seen": "2026-12-17T10:38:38+00:00",
-  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZ04tQmt5cENGLXlvQ3RUMWxuNU9PbTZTczhkWnJNb216YjV3ZGNIeGFnc0c4NzBISVd0bmNtOWxUV0xNWUg3Q3Bwa3ZGaGZnWVVLYzBEWC1jeGpzOURkdHU1WEpENDlOVERlUFk5U2RuWFNnU3R3dDRSTmM1SmpwUlJvVHQxUVFNa013Z05GUVdpN2tDSnJPU0dxeVo3cGhWdDNyZdIBrAFBVV95cUxPYndINkRXekIzSHF3TDhTUmVCQ3VfR0Q1NG5EcjllN01kaVhWR28xdHlWVHZLTmtVNXR6clpRN1djdWlVdkR4LUp1ZDg2TE90bGVWR1lqVHZVWEhGYVhVenNLcjlleVl5blFVRnFBV2RSNGZoakp0Q3lQc2lPeHZmUnIzdlRyQktHVTMxWXJiUmxVWUUxVk82a1FxVkNVWkloRUF0U3cxNHBKRklV?oc=5",
-  "next": "First court appearance",
-  "next_date": "2026-12-19",
-  "niche": "CELEB",
-  "one_line": "Brooke Shields' husband, Chris Henchy, was arrested in the Hamptons on suspicion of DWI following an alleged hit-and-run.",
-  "outlets": [
-   "AOL.com",
-   "Daily Mail",
-   "Detroit Free Press",
-   "HELLO!",
-   "Just Jared",
-   "NBC New York",
-   "NewsBreak: Local News & Alerts",
-   "Newser",
-   "OK Magazine",
-   "Page Six",
-   "People.com",
-   "The Times of India",
-   "Yahoo",
-   "starmagazine.com"
-  ],
-  "pot": 22,
-  "proven": false,
-  "sent": null,
-  "size": 7,
-  "title": "Brooke Shields' husband arrested for DWI after alleged hit-and-run in the Hamptons",
-  "topic": "Chris Henchy DWI arrest",
-  "us": 2,
-  "visual": 2,
-  "visual_what": "mugshot photo",
-  "war": false
- },
  "brookfield-building-partial-collapse": {
   "angle": "Partial Building Collapse Reported in Downtown Brookfield",
   "event": true,
@@ -27493,7 +27449,7 @@
    "People.com",
    "people.com.web.brid.gy"
   ],
-  "pot": 52,
+  "pot": 48,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -28351,7 +28307,7 @@
    "WKOW",
    "Yorkshire Post"
   ],
-  "pot": 74,
+  "pot": 70,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -28589,7 +28545,7 @@
    "https://streamlinefeed.co.ke/",
    "wrganews.com"
   ],
-  "pot": 74,
+  "pot": 70,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -29626,18 +29582,18 @@
   "war": false
  },
  "bucks-county-plane-emergency-landing": {
-  "angle": "Small plane makes emergency landing in Bucks County using parachute",
+  "angle": "Small plane parachutes to safety in Bucks County emergency landing",
   "event": true,
   "first": "2026-12-20T04:46:00+00:00",
   "first_seen": "2026-12-21T04:04:38+00:00",
   "fresh": true,
   "last_dev": "2026-12-20T04:46:00+00:00",
-  "last_seen": "2026-12-22T09:43:25+00:00",
+  "last_seen": "2026-12-22T10:42:29+00:00",
   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZ1hpdVM2SURBeklPRFRpRTZOU2g2czlvMWlYZTJLUmxMM1VoVzNaVjBBRk9XeWtCaHg0SHBVU1NPdHZPZHA0cXJHVkhjMi1RZXVOSVI3MFBraG1vRWVwZTVHeXJoZm11bVVxVERtWk0tNjVOemhYZW5Yems4WHc2OWF6QmpJQ25Mdjhn?oc=5",
   "next": "NTSB preliminary report",
   "next_date": "2027-01-22",
   "niche": "FLIGHT",
-  "one_line": "A small plane made an emergency landing in Bucks County, Pennsylvania, using a parachute to reach the ground safely.",
+  "one_line": "A small plane made an emergency landing using a parachute in Buckingham Township, Bucks County.",
   "outlets": [
    "6abc Philadelphia",
    "Audacy",
@@ -29661,10 +29617,10 @@
   "sent": null,
   "size": 6,
   "title": "Small plane makes emergency landing in Bucks County",
-  "topic": "Bucks County plane emergency landing",
+  "topic": "Bucks County plane emergency",
   "us": 2,
   "visual": 3,
-  "visual_what": "plane parachute landing",
+  "visual_what": "parachute landing video",
   "war": false
  },
  "bucks-county-plane-parachute-landing": {
@@ -30472,7 +30428,7 @@
    "NBC Sports",
    "NFL.com"
   ],
-  "pot": 19,
+  "pot": 15,
   "proven": false,
   "sent": null,
   "size": 2,
@@ -30501,7 +30457,7 @@
    "NBC Sports",
    "NFL.com"
   ],
-  "pot": 29,
+  "pot": 25,
   "proven": false,
   "sent": null,
   "size": 3,
@@ -31390,33 +31346,6 @@
   "visual_what": "court and suspect photos",
   "war": false
  },
- "california-coastal-waters-record-heat": {
-  "angle": "New NASA Map Captures Record El Niño-Fueled Ocean Heat Off California",
-  "event": true,
-  "first": "2026-12-16T17:39:56+00:00",
-  "first_seen": "2026-12-17T10:38:38+00:00",
-  "fresh": true,
-  "last_dev": "2026-12-16T17:39:56+00:00",
-  "last_seen": "2026-12-17T10:38:38+00:00",
-  "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOOTIwR1VNYzJWby1RMUVFbFhqRS02Z3V3RHBSSGI0SVlfUTlMYWdJRjF4N05IVG5QVDZXMFB5RlJ1dWZzeVlVMlhmSnBrSHVVQXhKUmNlUWxhX1hlZ2hINkcwRThIa1JZWVMxWDNkUUJlV3dZVkhoVmltWGxtc204OWt2ZFpnTWlXNjRjU0hmaENqbkk3UmdILXdvaWt3NmdCdU9QTk0zbXFvRUNmcjF4NHJHMU9mbm5WaEdMaGlNRzdSNGRXbFhJMm1WWkU2Q3dnTUE?oc=5",
-  "niche": "WEATHER",
-  "one_line": "NASA and NOAA release maps showing record-high ocean temperatures off the California coast driven by El Niño conditions.",
-  "outlets": [
-   "Digg",
-   "Live Science",
-   "The Inertia"
-  ],
-  "pot": 24,
-  "proven": false,
-  "sent": null,
-  "size": 6,
-  "title": "New NASA map captures record El Niño-fueled ocean heat wave off California coast",
-  "topic": "California coastal waters heat wave",
-  "us": 2,
-  "visual": 2,
-  "visual_what": "NASA ocean heat map",
-  "war": false
- },
  "california-earthquake-and-helicopter-crash": {
   "angle": "2 People Dead After Helicopter Crash on Southern California Hillside Amid Seismic Activity",
   "event": true,
@@ -31444,6 +31373,33 @@
   "us": 2,
   "visual": 2,
   "visual_what": "helicopter crash site",
+  "war": false
+ },
+ "california-earthquake-december-2026": {
+  "angle": "Magnitude 3.1 earthquake strikes near Ontario, California",
+  "event": true,
+  "first": "2026-12-22T09:30:00+00:00",
+  "first_seen": "2026-12-22T10:42:29+00:00",
+  "fresh": true,
+  "last_dev": "2026-12-22T09:30:00+00:00",
+  "last_seen": "2026-12-22T10:42:29+00:00",
+  "link": "https://www.limapagi.id/en/magnitude-3-1-ontario-earthquake",
+  "niche": "DISASTER",
+  "one_line": "A magnitude 3.1 earthquake struck near Ontario, California, early Tuesday morning.",
+  "outlets": [
+   "Volcano Discovery"
+  ],
+  "pot": 39,
+  "proven": false,
+  "sent": null,
+  "size": 4,
+  "title": "Magnitude 3.1 Earthquake Strikes Near Ontario California",
+  "topic": "California earthquake",
+  "trend": "earthquake",
+  "trend_traffic": 5000,
+  "us": 2,
+  "visual": 0,
+  "visual_what": "seismic data",
   "war": false
  },
  "california-enterovirus-d68-outbreak": {
@@ -32172,7 +32128,7 @@
    "Whittier Daily News",
    "myMotherLode.com"
   ],
-  "pot": 44,
+  "pot": 40,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -34651,7 +34607,7 @@
    "UA.NEWS",
    "WKRC"
   ],
-  "pot": 49,
+  "pot": 45,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -35574,7 +35530,7 @@
    "The New Indian Express",
    "ThePrint"
   ],
-  "pot": 33,
+  "pot": 29,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -35999,7 +35955,7 @@
    "jmarusak.bsky.social",
    "newsobserver.com"
   ],
-  "pot": 42,
+  "pot": 38,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -36029,7 +35985,7 @@
    "jmarusak.bsky.social",
    "newsobserver.com"
   ],
-  "pot": 48,
+  "pot": 44,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -36059,7 +36015,7 @@
    "jmarusak.bsky.social",
    "newsobserver.com"
   ],
-  "pot": 48,
+  "pot": 44,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -36596,34 +36552,34 @@
   "war": false
  },
  "china-earthquake-december-2026": {
-  "angle": "Deadly Earthquake in China: Over 60 Killed in Freezing Conditions",
+  "angle": "Deadly 60+ killed in China earthquake as freezing temperatures hamper rescue",
   "event": true,
   "first": "2026-12-22T09:30:00+00:00",
   "first_seen": "2026-12-22T09:43:25+00:00",
   "fresh": true,
   "last_dev": "2026-12-22T09:30:00+00:00",
-  "last_seen": "2026-12-22T09:43:25+00:00",
+  "last_seen": "2026-12-22T10:42:29+00:00",
   "link": "https://www.cnn.com/2026/12/14/china/china-earthquake-scores-killed-intl-hnk",
-  "next": "Updated death toll",
+  "next": "death toll updates",
   "next_date": "2026-12-23",
   "niche": "DISASTER",
-  "one_line": "A deadly earthquake in northwest China has killed more than 60 people in freezing conditions.",
+  "one_line": "More than 60 people are dead following a major earthquake in China's freezing northwest region.",
   "outlets": [
    "CNN",
    "Euronews.com",
    "Vatican News"
   ],
-  "pot": 64,
+  "pot": 70,
   "proven": false,
   "sent": null,
-  "size": 8,
+  "size": 9,
   "title": "China earthquake: More than 60 killed in freezing northwest region",
-  "topic": "China earthquake",
+  "topic": "China earthquake disaster",
   "trend": "earthquake now",
   "trend_traffic": 5000,
   "us": 1,
   "visual": 2,
-  "visual_what": "aftermath footage",
+  "visual_what": "aerial disaster footage",
   "war": false
  },
  "china-earthquake-freezing-region": {
@@ -36912,7 +36868,7 @@
    "Newsweek",
    "Times Now"
   ],
-  "pot": 44,
+  "pot": 40,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -36939,7 +36895,7 @@
    "News18",
    "Times Now"
   ],
-  "pot": 45,
+  "pot": 41,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -36967,7 +36923,7 @@
    "Newsweek",
    "Times Now"
   ],
-  "pot": 45,
+  "pot": 41,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -37155,7 +37111,7 @@
    "Inshorts",
    "Nation Thailand"
   ],
-  "pot": 18,
+  "pot": 14,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -37564,7 +37520,7 @@
    "Inshorts",
    "Nation Thailand"
   ],
-  "pot": 41,
+  "pot": 37,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -37917,7 +37873,7 @@
    "The Week",
    "www.thereportingtimes.com"
   ],
-  "pot": 41,
+  "pot": 37,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -37955,6 +37911,37 @@
   "us": 0,
   "visual": 2,
   "visual_what": "flooded mine rescue site",
+  "war": false
+ },
+ "chinakuri-mine-blast": {
+  "angle": "Chinakuri mine blast rescue enters 10th day as experts assess destruction",
+  "dup_of_sent": true,
+  "event": true,
+  "first": "2026-12-22T04:31:09+00:00",
+  "first_seen": "2026-12-22T10:42:29+00:00",
+  "fresh": true,
+  "last_dev": "2026-12-22T04:31:09+00:00",
+  "last_seen": "2026-12-22T10:42:29+00:00",
+  "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQTBieE1VNV9MUTJwSGl1dlRzQlgtb09IRkFfSGNMbHNBeHA4a1VLYzlPNGczNlhxR1hyUEYzcF94aEVXUnkteU02d05pcEJCc2x3ZUZPWGNQX2Fnd2xsX1RfRGRKSHI3VWt2aVY2UW1wVVlfWW9nSUZWS1Z2aGx1LU9ZX3FfSnZQMmt6YUhhd1Z2Qmg5Qkw1cGJNcjB5ZVFuOG5FS21pa3VjMURKdHdkN0NDLVBLeHZzYmlzLTd0UlctLTZ3d3l0ZFBfWXR4dmfSAdMBQVVfeXFMUEliWjk4a1ZPSllYbHR0cVloSWYwX0RLVlZ5aFhsd3B2ZEJ5RU5fYWFWdGpqZ2V3emlqV2dJOFB0b29HTzdHUWp1RGc2bkJUZXRFVFAzTS1OZk13QVg5cGhIdnVkX19iZzk5UU1WdFduay1oeU1zSDhCeXhyOGxFV0pwLVZGZGktbWRRa3JTYmhZTENrY1Zrckp5eEpMQzVUSHUzMGZmclF6TGk3RzcyQnh4V2M1Yk5uWkdRZEVnd2ZHcUZ0bTJNcFZuVTM5NjhQd2V3Yw?oc=5",
+  "next": "Final recovery of trapped workers",
+  "next_date": "2026-12-23",
+  "niche": "ENG",
+  "one_line": "Rescue operations continue at the Chinakuri coal mine in India following a blast that left 50 dead and others trapped.",
+  "outlets": [
+   "National Herald",
+   "Outlook India",
+   "Press Trust of India",
+   "The Tribune"
+  ],
+  "pot": 51,
+  "proven": false,
+  "sent": null,
+  "size": 7,
+  "title": "Rescue teams need more time as blast virtually destroyed Chinakuri mine: Australian expert Dix",
+  "topic": "Chinakuri mine disaster",
+  "us": 0,
+  "visual": 2,
+  "visual_what": "rescue site footage",
   "war": false
  },
  "chinakuri-mine-blast-34-bodies-recovered": {
@@ -41060,7 +41047,7 @@
    "WorldAtlas",
    "Yahoo Sports"
   ],
-  "pot": 23,
+  "pot": 19,
   "proven": false,
   "sent": null,
   "size": 2,
@@ -41324,7 +41311,7 @@
    "NewsBreak: Local News & Alerts",
    "Yahoo"
   ],
-  "pot": 40,
+  "pot": 36,
   "proven": false,
   "sent": null,
   "size": 4,
@@ -41381,7 +41368,7 @@
    "NewsBreak: Local News & Alerts",
    "Yahoo"
   ],
-  "pot": 34,
+  "pot": 30,
   "proven": false,
   "sent": null,
   "size": 3,
@@ -41409,7 +41396,7 @@
    "NewsBreak: Local News & Alerts",
    "Yahoo"
   ],
-  "pot": 40,
+  "pot": 36,
   "proven": false,
   "sent": null,
   "size": 4,
@@ -42671,7 +42658,7 @@
    "codaily.bsky.social",
    "upstract.com.web.brid.gy"
   ],
-  "pot": 16,
+  "pot": 12,
   "proven": false,
   "sent": null,
   "size": 4,
@@ -42700,7 +42687,7 @@
    "Newsweek",
    "USA Today"
   ],
-  "pot": 23,
+  "pot": 19,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -43586,7 +43573,7 @@
    "Identidad Correntina",
    "Suquia"
   ],
-  "pot": 8,
+  "pot": 4,
   "proven": false,
   "sent": null,
   "size": 4,
@@ -44347,7 +44334,7 @@
    "People.com",
    "RNZ"
   ],
-  "pot": 30,
+  "pot": 26,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -44376,7 +44363,7 @@
    "People.com",
    "RNZ"
   ],
-  "pot": 24,
+  "pot": 20,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -44659,7 +44646,7 @@
    "People.com",
    "RNZ"
   ],
-  "pot": 30,
+  "pot": 26,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -46404,7 +46391,7 @@
    "Space",
    "Springfield News-Leader"
   ],
-  "pot": 15,
+  "pot": 11,
   "proven": false,
   "sent": null,
   "size": 0,
@@ -47046,7 +47033,7 @@
    "The Tennessean",
    "Yahoo"
   ],
-  "pot": 19,
+  "pot": 15,
   "proven": false,
   "sent": null,
   "size": 2,
@@ -47395,6 +47382,34 @@
   "us": 0,
   "visual": 2,
   "visual_what": "damaged bus crash scene",
+  "war": false
+ },
+ "delhi-bus-crash": {
+  "angle": "8 Dead in Delhi Bus Crash; Judicial Probe Ordered",
+  "event": true,
+  "first": "2026-12-21T12:20:44+00:00",
+  "first_seen": "2026-12-22T10:42:29+00:00",
+  "fresh": true,
+  "last_dev": "2026-12-21T12:20:44+00:00",
+  "last_seen": "2026-12-22T10:42:29+00:00",
+  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUm9fTzlPeHlWSW1jY0pYc2JUZUttYlZ5Y2FPb0FxaXBEQzJiV2V2b2s3S2ZEa19VaUREUVA2SFFSNU9yeUJBTTBqNktwSVpqSl9PcG9aSlBiZnRER1VwNTJZLUlGYXRSaGtkVVR2VmlWR0lxb2MwR1dGeHJmdlF3TUxGN3A5eG50Z2hwaFpDZ1IzTzI1Q0hMQ0pMMUg0Q0hyVUFidnl1MVhHNzNSem8yVnRnMVlFUFFoSnBQOXktWdIBxgFBVV95cUxNeUMyUjQ5X205b1RNMW8yek8waEVVWV9aRFBDcXFYS0FKT19SeTg5UlE4RnN4bHBCNDIyQkhOM0Q1X2stVHkzNk9McUJBaTJ6dzVjUHpuRDJ3dXhmdm4xZW1IQk5iTFlsczhMRUR2Ym9pTlRKVjkyTnJIVEhCaGJfTjE4Zm9DQ1ZwTnRVUlhidlN4RkVMdVdEaVd0RVd3V2pENmtaMURTb2hUdFo0MURWNWNuWWhwbXhPLXpsWC11SXhYN1VGZmc?oc=5",
+  "niche": "ROAD",
+  "one_line": "A fatal DTC bus crash in Delhi has killed eight people and injured over 30.",
+  "outlets": [
+   "ANI News",
+   "NDTV",
+   "The Hindu",
+   "The Patriot"
+  ],
+  "pot": 39,
+  "proven": false,
+  "sent": null,
+  "size": 5,
+  "title": "Delhi CM Rekha Gupta orders probe into DTC bus crash that killed eight",
+  "topic": "Delhi bus crash",
+  "us": 0,
+  "visual": 2,
+  "visual_what": "crash scene",
   "war": false
  },
  "delhi-bus-crash-corruption-allegations": {
@@ -47945,33 +47960,6 @@
   "us": 0,
   "visual": 3,
   "visual_what": "CCTV of bus crash",
-  "war": false
- },
- "deloitte-tko-data-breaches": {
-  "angle": "Deloitte Notifies US Staff of Payroll Breach Exposing SSNs and Bank Data",
-  "event": true,
-  "first": "2026-12-16T14:23:59+00:00",
-  "first_seen": "2026-12-17T10:38:38+00:00",
-  "fresh": true,
-  "last_dev": "2026-12-16T14:23:59+00:00",
-  "last_seen": "2026-12-17T10:38:38+00:00",
-  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPREJDREFKVkRlQjd0MlhiMEF4bjQ5WWctdG1GVEZEQjVPMURrNHhTRll6NjdiRl81OXlWa1VEZXVNS254a3F0OEVNd084N0h1bUZJVWU3dlNGd0VqVTZQMEVMR3BNdi1TeWJZQ1RMVGl2RkQ1M2dId2IyMjM2QnNDSlFpWDFnYWgzNzdOeDVaLUZVSTR1c3lsTWhJNkR5eEsxNTJ3OTBHblZ4Tzhj?oc=5",
-  "niche": "TECH",
-  "one_line": "Deloitte notifies US staff of a payroll breach exposing Social Security numbers and bank data, alongside a TKO Worldwide data breach.",
-  "outlets": [
-   "CEO Economy",
-   "Claim Depot",
-   "The Paypers"
-  ],
-  "pot": 11,
-  "proven": false,
-  "sent": null,
-  "size": 6,
-  "title": "Redsys card data breach under investigation",
-  "topic": "Deloitte and TKO data breaches",
-  "us": 2,
-  "visual": 0,
-  "visual_what": "cybersecurity warning",
   "war": false
  },
  "delta-a321neo-atlantic-turbulence-diversion": {
@@ -48678,7 +48666,7 @@
    "Simple Flying",
    "The Aviation Hub"
   ],
-  "pot": 51,
+  "pot": 47,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -50123,7 +50111,7 @@
    "GhanaWeb",
    "Times of Islamabad"
   ],
-  "pot": 36,
+  "pot": 32,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -50454,7 +50442,7 @@
    "The Hindu",
    "WRAL"
   ],
-  "pot": 38,
+  "pot": 34,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -50521,7 +50509,7 @@
    "The Hindu",
    "WRAL"
   ],
-  "pot": 38,
+  "pot": 34,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -50942,7 +50930,7 @@
    "WBAL News Radio",
    "WXII"
   ],
-  "pot": 50,
+  "pot": 46,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -50997,7 +50985,7 @@
    "WBAL News Radio",
    "WXII"
   ],
-  "pot": 56,
+  "pot": 52,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -52064,7 +52052,7 @@
    "WBAL News Radio",
    "WXII"
   ],
-  "pot": 48,
+  "pot": 44,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -52090,7 +52078,7 @@
    "KCRA",
    "WBAL News Radio"
   ],
-  "pot": 56,
+  "pot": 52,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -52116,7 +52104,7 @@
    "WBAL News Radio",
    "WXII"
   ],
-  "pot": 48,
+  "pot": 44,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -52942,46 +52930,6 @@
   "visual_what": "health graphics",
   "war": false
  },
- "easyjet-flight-gatwick-high-speed-landing": {
-  "angle": "EasyJet Flight Forced Into High-Speed Emergency Landing After Wing Malfunction",
-  "event": true,
-  "first": "2026-12-16T21:29:54+00:00",
-  "first_seen": "2026-12-16T23:49:38+00:00",
-  "fresh": true,
-  "last_dev": "2026-12-16T22:57:43+00:00",
-  "last_seen": "2026-12-17T10:38:38+00:00",
-  "link": "https://www.gbnews.com/news/world/easyjet-flight-london-forced-high-speed-landing-wing-malfunctions-mid-air",
-  "next": "Aviation authority report",
-  "next_date": "2027-01-16",
-  "niche": "FLIGHT",
-  "one_line": "An easyJet flight from London was forced into a high-speed landing with emergency crews on standby due to a mid-air wing malfunction.",
-  "outlets": [
-   "AOL.co.uk",
-   "britbrif.bsky.social",
-   "gbnews.com.web.brid.gy",
-   "mirror.co.uk.web.brid.gy"
-  ],
-  "pot": 16,
-  "proven": false,
-  "sent": null,
-  "size": 6,
-  "title": "EasyJet flight from London forced into high-speed landing after wing MALFUNCTIONS mid-air",
-  "topic": "easyJet flight Gatwick high-speed landing",
-  "us": 1,
-  "visual": 2,
-  "visual_what": "Emergency landing aircraft",
-  "war": false,
-  "yt_best": {
-   "channel": "7News Boston",
-   "comp": false,
-   "hours": 2.1,
-   "title": "Plane comes just six metres from landing on lost courier | 7NEWS",
-   "vid": "IkgKmGVrfjc",
-   "views": 5264,
-   "vph": 2511,
-   "x": 11
-  }
- },
  "ecl-takes-over-asansol-collieries-after-blast": {
   "angle": "ECL Takes Over Three Collieries After Private Firm Officials Flee Bengal Blast",
   "event": true,
@@ -53489,7 +53437,7 @@
    "Yahoo",
    "巴士的報"
   ],
-  "pot": 70,
+  "pot": 66,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -55067,7 +55015,7 @@
    "Pioneer Edge",
    "The New Indian Express"
   ],
-  "pot": 21,
+  "pot": 17,
   "proven": false,
   "sent": null,
   "size": 4,
@@ -55582,7 +55530,7 @@
    "PBS",
    "The Washington Post"
   ],
-  "pot": 36,
+  "pot": 32,
   "proven": true,
   "sent": null,
   "size": 5,
@@ -55783,7 +55731,7 @@
   "outlets": [
    "USGS"
   ],
-  "pot": 36,
+  "pot": 32,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -59556,7 +59504,7 @@
    "WBRZ",
    "wbrznews2.bsky.social"
   ],
-  "pot": 21,
+  "pot": 17,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -59583,7 +59531,7 @@
    "WBRZ",
    "wbrznews2.bsky.social"
   ],
-  "pot": 32,
+  "pot": 28,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -59610,7 +59558,7 @@
    "WBRZ",
    "wbrznews2.bsky.social"
   ],
-  "pot": 26,
+  "pot": 22,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -59639,7 +59587,7 @@
    "becker-county-mn.eventmonitor.social.ap.brid.gy",
    "wbrznews2.bsky.social"
   ],
-  "pot": 26,
+  "pot": 22,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -59666,7 +59614,7 @@
    "WBRZ",
    "wbrznews2.bsky.social"
   ],
-  "pot": 15,
+  "pot": 11,
   "proven": false,
   "sent": null,
   "size": 4,
@@ -59693,7 +59641,7 @@
    "WBRZ",
    "wbrznews2.bsky.social"
   ],
-  "pot": 26,
+  "pot": 22,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -61571,7 +61519,7 @@
    "KCRA",
    "WXII"
   ],
-  "pot": 36,
+  "pot": 32,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -61598,7 +61546,7 @@
    "WAPT",
    "WXII"
   ],
-  "pot": 56,
+  "pot": 52,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -61626,7 +61574,7 @@
    "WBAL News Radio",
    "WXII"
   ],
-  "pot": 56,
+  "pot": 52,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -62637,7 +62585,7 @@
    "Yahoo",
    "nationalenquirer.com"
   ],
-  "pot": 32,
+  "pot": 28,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -62663,7 +62611,7 @@
    "AOL.com",
    "nationalenquirer.com"
   ],
-  "pot": 26,
+  "pot": 22,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -62730,7 +62678,7 @@
    "Yahoo",
    "nationalenquirer.com"
   ],
-  "pot": 32,
+  "pot": 28,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -62760,7 +62708,7 @@
    "Yahoo",
    "nationalenquirer.com"
   ],
-  "pot": 32,
+  "pot": 28,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -62787,7 +62735,7 @@
    "Yahoo",
    "nationalenquirer.com"
   ],
-  "pot": 32,
+  "pot": 28,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -62814,7 +62762,7 @@
    "AOL.com",
    "nationalenquirer.com"
   ],
-  "pot": 26,
+  "pot": 22,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -62841,7 +62789,7 @@
    "Yahoo",
    "nationalenquirer.com"
   ],
-  "pot": 32,
+  "pot": 28,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -63396,7 +63344,7 @@
    "KQ2",
    "NewsBreak: Local News & Alerts"
   ],
-  "pot": 52,
+  "pot": 48,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -64214,7 +64162,7 @@
    "wandtv.com",
    "wbbjtv.com"
   ],
-  "pot": 90,
+  "pot": 86,
   "proven": true,
   "sent": "2026-12-18T09:11:58+00:00",
   "size": 9,
@@ -68320,33 +68268,6 @@
    "x": 34
   }
  },
- "fort-bragg-soldier-crash": {
-  "angle": "Fort Bragg Soldier Killed and Two Injured in Traffic Crash",
-  "event": true,
-  "first": "2026-12-16T15:50:46+00:00",
-  "first_seen": "2026-12-17T10:38:38+00:00",
-  "fresh": true,
-  "last_dev": "2026-12-16T15:50:46+00:00",
-  "last_seen": "2026-12-17T10:38:38+00:00",
-  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVGlNZkVjQXhCS3JfWjNZNVdKdUMtUWhQeEJxejZ2MGtlZzU0ekhUQ3FaYTNfd0UtSnlDejlNNzg1c0NGUDhMNUZPTWVpNXBFdHkyMlVUNV9JdDRNeXgyRUEwbzdfYlpad1JldG1wa2hmeFVMNUVzWDd5Ymh6TWszbGtPSjFQLXNRNmp1SC1raHUyTC1a?oc=5",
-  "niche": "ROAD",
-  "one_line": "A Fort Bragg soldier is killed and two other soldiers are injured in a traffic incident.",
-  "outlets": [
-   "The Fayetteville Observer",
-   "WRAL",
-   "cedarnews.net"
-  ],
-  "pot": 9,
-  "proven": false,
-  "sent": null,
-  "size": 5,
-  "title": "Fort Bragg soldier killed in crash, two other soldiers injured",
-  "topic": "Fort Bragg soldier traffic crash",
-  "us": 2,
-  "visual": 1,
-  "visual_what": "accident scene photos",
-  "war": false
- },
  "fort-myers-family-plane-crash": {
   "angle": "Uncontrolled Spiral: What Final 18 Seconds Reveal About Fort Myers Family Plane Crash",
   "event": true,
@@ -69384,12 +69305,12 @@
   "first_seen": "2026-12-21T10:37:21+00:00",
   "fresh": true,
   "last_dev": "2026-12-21T08:00:24+00:00",
-  "last_seen": "2026-12-22T10:13:20+00:00",
+  "last_seen": "2026-12-22T10:42:29+00:00",
   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVU1yUXpKaG5Nc09qOVRlYkRPemJFaUFQUUNNQXRRb1NndEd3dWJZTHdoMlltbmUtWWh6Tld3MU4xenJKbFRycmQ5YTQyMDFUempxQmtTaWV1aEgzcEN3WHFuT0lXUmRpVXJVbEZpOXQ3VUtMcjBTVTJXRC13eWFBeTRsWlZXV1BMd1FLQ0IzcznSAZYBQVVfeXFMTmVxZkdIaTBSV0JWZTQ1T1lzVVRKVHdDRGMzaWFhRkx0dGpzanlUcGVWSFhmWjFvT05KQ3pUeGM1cmFhVFJzOFA2LVZEWndXcjZ0UEd3ME4yTjFja3ZIMDdDNEhiTkVLd0hCSHNhN2diOHJFY0pMNHp4am5DR1REcWJVLUt0dTdrazFXQXYwNHNlZ2ZicDJn?oc=5",
-  "next": "Memorial service announcements",
-  "next_date": "2026-12-28",
+  "next": "funeral arrangements",
+  "next_date": "2026-12-25",
   "niche": "CELEB",
-  "one_line": "Legendary Four Seasons lead singer Frankie Valli has died at the age of 92.",
+  "one_line": "Legendary singer and Four Seasons frontman Frankie Valli has died at the age of 92.",
   "outlets": [
    "102.5 WDVE",
    "ABC11 News",
@@ -69407,6 +69328,7 @@
    "Dawn",
    "Detroit Free Press",
    "HELLO!",
+   "International Business Times",
    "Just The News",
    "KGW",
    "KTAR News 92.3 FM",
@@ -69448,7 +69370,7 @@
   "topic": "Frankie Valli death",
   "us": 2,
   "visual": 1,
-  "visual_what": "photos of singer",
+  "visual_what": "photos",
   "war": false,
   "yt_best": {
    "channel": "Entertainment Tonight",
@@ -70584,7 +70506,7 @@
    "AIRLIVE",
    "Avi-Go"
   ],
-  "pot": 32,
+  "pot": 28,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -70612,7 +70534,7 @@
    "AIRLIVE",
    "Avi-Go"
   ],
-  "pot": 19,
+  "pot": 15,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -70640,7 +70562,7 @@
    "AIRLIVE",
    "Avi-Go"
   ],
-  "pot": 14,
+  "pot": 10,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -70668,7 +70590,7 @@
    "AIRLIVE",
    "Avi-Go"
   ],
-  "pot": 25,
+  "pot": 21,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -71621,7 +71543,7 @@
    "NewsCord",
    "Yen News"
   ],
-  "pot": 39,
+  "pot": 35,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -71649,7 +71571,7 @@
    "NewsCord",
    "Yen News"
   ],
-  "pot": 39,
+  "pot": 35,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -72211,39 +72133,6 @@
    "views": 99012,
    "vph": 6323,
    "x": 34
-  }
- },
- "gop-senate-lutnick-dossier": {
-  "angle": "GOP Senator Sent Dossier of Oppo Research on Lutnick Before Hearing",
-  "event": false,
-  "first": "2026-12-17T01:28:35+00:00",
-  "first_seen": "2026-12-17T06:07:47+00:00",
-  "fresh": true,
-  "last_dev": "2026-12-17T01:31:47+00:00",
-  "last_seen": "2026-12-17T10:38:38+00:00",
-  "link": "https://youtu.be/TNH6HaKxkrI",
-  "niche": "OTHER",
-  "one_line": "A Republican senator reportedly circulated a dossier of opposition research regarding Lutnick ahead of confirmation hearings.",
-  "outlets": [],
-  "pot": 11,
-  "proven": true,
-  "sent": null,
-  "size": 3,
-  "title": "GOP sen. sent a dossier of oppo research on Lutnick before hearing: WSJ",
-  "topic": "GOP opposition research dossier on Lutnick",
-  "us": 2,
-  "visual": 1,
-  "visual_what": "senate hearing",
-  "war": false,
-  "yt_best": {
-   "channel": "CNN",
-   "comp": false,
-   "hours": 8.2,
-   "title": "GOP sen. sent a dossier of oppo research on Lutnick before hearing: WSJ",
-   "vid": "TNH6HaKxkrI",
-   "views": 363779,
-   "vph": 44528,
-   "x": 20
   }
  },
  "gopalganj-madaripur-clashes-death-toll": {
@@ -76606,7 +76495,7 @@
   "outlets": [
    "USGS"
   ],
-  "pot": 20,
+  "pot": 16,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -77586,7 +77475,7 @@
    "The Sun",
    "Toowoomba Chronicle"
   ],
-  "pot": 19,
+  "pot": 15,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -77623,7 +77512,7 @@
    "The Courier Mail",
    "The Sun"
   ],
-  "pot": 25,
+  "pot": 21,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -78109,7 +77998,7 @@
    "blueeyesofdove1.bsky.social",
    "the-shitshow-news.bsky.social"
   ],
-  "pot": 16,
+  "pot": 12,
   "proven": false,
   "sent": null,
   "size": 4,
@@ -79157,38 +79046,6 @@
   "visual_what": "stranded whale footage",
   "war": false
  },
- "humpback-whale-jones-beach": {
-  "angle": "Dead Humpback Whale Washes Ashore at Jones Beach",
-  "event": true,
-  "first": "2026-12-15T19:39:56+00:00",
-  "first_seen": "2026-12-15T22:18:54+00:00",
-  "fresh": true,
-  "last_dev": "2026-12-15T19:39:56+00:00",
-  "last_seen": "2026-12-17T10:38:38+00:00",
-  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMTR4QnpNTXp0d0d5Qkdlb1JPVXZFX0wweFlaekhibDdvV1JsRzhmeVpibjBEUDNGeWVkNF9PS09LZkJLY2g5R3ZfVHRvWVFQbjl1N1VMNldQck82QVNxWWdfVGxULS1MaW54cnd1UUJTb1g2V1RTN3YwUFRtZVQ5X1F1QTl5blZHRVVpMkFSQUhORWM?oc=5",
-  "next": "Necropsy results",
-  "next_date": "2026-12-21",
-  "niche": "ANIMALS",
-  "one_line": "A dead humpback whale washed ashore at Jones Beach, believed to be struck by a ship in the second such incident in a week.",
-  "outlets": [
-   "Audacy",
-   "DailyVoice.com",
-   "News12 | Long Island",
-   "NewsBreak: Local News & Alerts",
-   "Newsday",
-   "South West Local News"
-  ],
-  "pot": 16,
-  "proven": false,
-  "sent": null,
-  "size": 6,
-  "title": "Humpback whale washes ashore at Jones Beach",
-  "topic": "Humpback whale at Jones Beach",
-  "us": 2,
-  "visual": 2,
-  "visual_what": "whale on beach aerials",
-  "war": false
- },
  "hurricane-damaged-marina-trails-reopen": {
   "angle": "Safety Harbor Marina Reopens Following Hurricane Damage Repairs",
   "event": true,
@@ -80104,7 +79961,7 @@
    "NewsBreak: Local News & Alerts",
    "The Providence Journal"
   ],
-  "pot": 70,
+  "pot": 66,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -80350,7 +80207,7 @@
    "fox10tv.com",
    "wbbjtv.com"
   ],
-  "pot": 54,
+  "pot": 50,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -81544,7 +81401,7 @@
    "Sada Elbalad English",
    "The Citizen"
   ],
-  "pot": 22,
+  "pot": 18,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -84954,7 +84811,7 @@
    "cedarnews.net",
    "www.essexcountynews.co.uk"
   ],
-  "pot": 17,
+  "pot": 13,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -89494,7 +89351,7 @@
    "Aviation A2Z",
    "PYOK"
   ],
-  "pot": 34,
+  "pot": 30,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -89520,7 +89377,7 @@
    "Aviation A2Z",
    "PYOK"
   ],
-  "pot": 24,
+  "pot": 20,
   "proven": false,
   "sent": null,
   "size": 4,
@@ -90689,14 +90546,14 @@
   "war": false
  },
  "japan-tunnel-fire": {
-  "angle": "34 hospitalized after tunnel fire in western Japan",
+  "angle": "Dozens hospitalized after tunnel fire in western Japan",
   "event": true,
   "first": "2026-12-21T06:48:59+00:00",
   "first_seen": "2026-12-21T07:29:52+00:00",
   "fresh": true,
   "last_dev": "2026-12-21T06:48:59+00:00",
-  "last_seen": "2026-12-22T08:15:04+00:00",
-  "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1iREkwTllmV01vclV0bF9adFBnRmR2NE11cHZLLWZEZUNMeGVCVzQ5clppYVNLMUtfemNTSVRsMWF5XzZzbGhZTkI2Vk9SVVotdElxZTJOMzFNQQ?oc=5",
+  "last_seen": "2026-12-22T10:42:29+00:00",
+  "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9aYkpscjN4Y281c1BGRENibXM4VVktc0pXN0ozeEswTVZlTVcySm1WQW5qdVpVN0tEeWp3UXRVLUFQazc5N1laaUpvNmdzeDdhWlhJVEpqbVh6STg2UzJWdks4VTdUTHNPNEhxOUZHaWJKMWc?oc=5",
   "next": "Hospital condition update",
   "next_date": "2026-12-23",
   "niche": "ENG",
@@ -90719,7 +90576,7 @@
   "topic": "Japan tunnel fire",
   "us": 0,
   "visual": 2,
-  "visual_what": "tunnel aftermath",
+  "visual_what": "tunnel fire aftermath",
   "war": false
  },
  "japan-tunnel-fire-34-hospitalized": {
@@ -92063,35 +91920,6 @@
   "visual_what": "press conference",
   "war": false
  },
- "joel-embiid-trade-rumors": {
-  "angle": "Joel Embiid Trade Rumors Swirl as Coach Nick Nurse Addresses Speculation",
-  "event": false,
-  "first": "2026-12-17T10:10:00+00:00",
-  "first_seen": "2026-12-17T10:38:38+00:00",
-  "fresh": true,
-  "last_dev": "2026-12-17T10:10:00+00:00",
-  "last_seen": "2026-12-17T10:38:38+00:00",
-  "link": "https://www.espn.com/nba/story/_/id/50801114/nick-nurse-says-76ers-looking-trade-joel-embiid",
-  "niche": "SPORTS",
-  "one_line": "Rumors swirl regarding Joel Embiid's potential trade impact while 76ers coach Nick Nurse addresses the speculation.",
-  "outlets": [
-   "ESPN",
-   "The New York Times",
-   "Yahoo Sports"
-  ],
-  "pot": 5,
-  "proven": false,
-  "sent": null,
-  "size": 3,
-  "title": "Agent touts Joel Embiid's impact for 76ers, says it'll continue as rumors swirl",
-  "topic": "Joel Embiid 76ers trade rumors",
-  "trend": "joel embiid mavericks 76ers trade",
-  "trend_traffic": 2000,
-  "us": 2,
-  "visual": 1,
-  "visual_what": "basketball player photos",
-  "war": false
- },
  "johannesburg-sinkhole": {
   "angle": "Massive Sinkhole Opens in Ra'anana, Forcing Immediate Evacuation of Two Buildings",
   "event": true,
@@ -92454,6 +92282,39 @@
   "us": 2,
   "visual": 1,
   "visual_what": "football coach photos",
+  "war": false
+ },
+ "journalist-killed-elephant-attack": {
+  "angle": "Journalist Trampled to Death by Wild Elephant While Reporting in Odisha",
+  "event": true,
+  "first": "2026-12-21T10:56:02+00:00",
+  "first_seen": "2026-12-22T10:42:29+00:00",
+  "fresh": true,
+  "last_dev": "2026-12-21T10:56:02+00:00",
+  "last_seen": "2026-12-22T10:42:29+00:00",
+  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPOWZ0eno4U0FJcjk1WXdOak9IUzVuUnMwOTdobWxmclFwdkRpdXFPZGMwM2R2WDgtcjlRc2stT1VPMTA5RkV4a241NGltejFtS3J4ZkZER3I2YW0xNzhuR1lrTVdkNVE2amNVbHdVM3hBRy0wRUxPcHZTSzZuVVBZcGZWdGtNV2RBRGVHVnJhM1hPWTNfQWhqRWZtbUwtLU9SdjhMQUJsMm91WmJ0MGdpUjNvRHo3TENURUdaZl9RaDJ6ZUNN?oc=5",
+  "niche": "ANIMALS",
+  "one_line": "An Odisha journalist was trampled to death by a wild elephant while filming in Mayurbhanj.",
+  "outlets": [
+   "Dailyhunt",
+   "Gallinews",
+   "Hindusthan Samachar English",
+   "Mathrubhumi English",
+   "Nature World News",
+   "ODISHA RAY",
+   "Odisha Barta",
+   "Ommcom News",
+   "Social News XYZ"
+  ],
+  "pot": 34,
+  "proven": false,
+  "sent": null,
+  "size": 5,
+  "title": "Odisha Journalist Trampled to Death by Elephant While Filming in Mayurbhanj",
+  "topic": "Journalist killed by elephant",
+  "us": 0,
+  "visual": 1,
+  "visual_what": "photos of scene",
   "war": false
  },
  "journalist-killed-elephant-attack-odisha": {
@@ -94076,33 +93937,6 @@
   "visual_what": "photos of Kelly Morrison",
   "war": false
  },
- "kenya-anthrax-hippo-meat-outbreak": {
-  "angle": "5 Dead, 23 Infected After Eating Anthrax-Contaminated Hippo Meat in Kenya",
-  "event": true,
-  "first": "2026-12-16T20:28:04+00:00",
-  "first_seen": "2026-12-17T10:38:38+00:00",
-  "fresh": true,
-  "last_dev": "2026-12-16T20:28:04+00:00",
-  "last_seen": "2026-12-17T10:38:38+00:00",
-  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdGtjRlpmNXdzTUhNTGl4dmMwQzcyTUY0T1h1QlhyOVIwc1hnTUJzaklCandtajlvTWI5Z3A5U0RtNnZqX0pXTno5WXRiX21TVy11X1VUMHpQeF9xQWhSR3pGbkZfNGRzd1Z4VTBnMVhjSDgzX0lqX0NXaFdNZGtaSUFpS1FoUElGN250S3hjYTJLdHfSAZMBQVVfeXFMTy1rUFNNdVl6SGNwcEhISHA1WXl3Z2tYS2tZa09JM1pwVS1zYy1yV0pLd0V4TXZGalJwbG5FTG9KemM4aTZBUnVtdm1GWS1WUlJMSEpIaDAyelRGVUh5M2JkNk9QZ0hnTUZGZk5KRHRUV0R0ekp5TWlEcHFiZGdMenQ2YjBWb2E3VEp3TUtZaEh3Q2NN?oc=5",
-  "niche": "HEALTH",
-  "one_line": "Five people, including a 5-year-old girl, die and 23 are infected with anthrax after eating contaminated hippo meat in Kilifi, Kenya.",
-  "outlets": [
-   "DW.com",
-   "Daily Star",
-   "Qazinform"
-  ],
-  "pot": 23,
-  "proven": false,
-  "sent": null,
-  "size": 8,
-  "title": "5 dead, 23 infected after eating anthrax contaminated hippo meat in Kilifi in coastal Kenya",
-  "topic": "Kenya anthrax hippo meat outbreak",
-  "us": 1,
-  "visual": 1,
-  "visual_what": "village hospital photos",
-  "war": false
- },
  "kenya-mysterious-bright-object-sky-spacex": {
   "angle": "Mysterious Bright Object Lit Up Kenya’s Night Sky Linked to SpaceX Satellite Re-entry",
   "event": true,
@@ -94212,6 +94046,34 @@
   "us": 0,
   "visual": 1,
   "visual_what": "collapsed tower photos",
+  "war": false
+ },
+ "kerala-wedding-boat-accident": {
+  "angle": "Resort manager arrested following photographer's death in wedding boat accident",
+  "event": true,
+  "first": "2026-12-22T03:36:04+00:00",
+  "first_seen": "2026-12-22T10:42:29+00:00",
+  "fresh": true,
+  "last_dev": "2026-12-22T03:36:04+00:00",
+  "last_seen": "2026-12-22T10:42:29+00:00",
+  "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQM09kRl9yRS1JdGs1N2ZLaW8xMWZkZk5Sa0JGQWRHNTFEOF9GQ3R0TFh6azZaSmk5dE5DV3JwbHRHdVhzbUtpdG5kR1NUX3BER1N0ZURJaGRRbXRIcmJkT3dvS21CLThPVHJuTC1aQUtIMkhPV2pfUkZPem5lb1h5MDg5Ty0tZEpvaWFRaVFHY0JVQmNJNkwwaU8zSG1kR3hBeTRCWURHUGM5cDVGZEFleWFUdU1sV3pnQkMyVE9HRUE3S1o1U2tCMXUwYmJtWUp4QVU4TFZZNllIQU55NC1UT3JIZzlXbDQ?oc=5",
+  "next": "Court appearance",
+  "next_date": "2026-12-24",
+  "niche": "BOAT",
+  "one_line": "A resort manager was arrested after a photographer died during a wedding photoshoot on a boat in Kerala.",
+  "outlets": [
+   "Deshabhimani",
+   "Hindusthan Samachar English"
+  ],
+  "pot": 34,
+  "proven": false,
+  "sent": null,
+  "size": 5,
+  "title": "Resort Manager Arrested Over Photographer’s Death in Wedding Photoshoot Boat Accident",
+  "topic": "Kerala boat accident",
+  "us": 0,
+  "visual": 1,
+  "visual_what": "photos",
   "war": false
  },
  "kerby-joseph-nfl-fine-illegal-hit": {
@@ -96037,7 +95899,7 @@
    "Zamin.uz",
    "ԱՐՑԱԽ ԼՐԱՏՎԱԿԱՆ"
   ],
-  "pot": 43,
+  "pot": 39,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -96111,7 +95973,7 @@
    "News18",
    "Times Now"
   ],
-  "pot": 33,
+  "pot": 29,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -96139,7 +96001,7 @@
    "News18",
    "Times Now"
   ],
-  "pot": 39,
+  "pot": 35,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -96167,7 +96029,7 @@
    "News18",
    "Times Now"
   ],
-  "pot": 33,
+  "pot": 29,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -98582,7 +98444,7 @@
    "wkbn.bsky.social",
    "www.pressenterprise.com"
   ],
-  "pot": 64,
+  "pot": 60,
   "proven": false,
   "sent": "2026-12-20T04:39:24+00:00",
   "size": 8,
@@ -102472,16 +102334,16 @@
   "war": false
  },
  "lance-henriksen-death": {
-  "angle": "Aliens and Terminator star Lance Henriksen dies at 86",
+  "angle": "Aliens and Terminator actor Lance Henriksen dies at 86",
   "event": true,
   "first": "2026-12-21T03:07:00+00:00",
   "first_seen": "2026-12-21T17:55:04+00:00",
   "fresh": true,
   "last_dev": "2026-12-21T03:07:00+00:00",
-  "last_seen": "2026-12-22T10:13:20+00:00",
+  "last_seen": "2026-12-22T10:42:29+00:00",
   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcGVLcFJoaGtCNEdPbkpnX2JsdE1sRWZtMl9wZktZZ25aektmSWJtdDVzZS1saTlWTGo5eV9CY3A4a3ZfUzV0QU5OTkVtaWNxclRGbnNkTTEzTlFpSTNTcFZVMU1lQTQxd2RraWx2VlF4MXp0bV9MX3B4cHpnMkVqb05jR1pNU0pCY2NPUWZTWllrVEFVRmFVRkY4TVhWaTBRMHdmc0Zn?oc=5",
   "niche": "CELEB",
-  "one_line": "Actor Lance Henriksen, known for his roles in 'Aliens' and 'The Terminator', has died at age 86.",
+  "one_line": "Actor Lance Henriksen, known for his roles in 'Aliens' and 'The Terminator', has died at 86.",
   "outlets": [
    "13newsnow.com",
    "3B Media News",
@@ -102541,6 +102403,7 @@
    "The Independent",
    "The Journal Gazette",
    "The Mendocino Beacon",
+   "The Mercury News",
    "The Times Herald",
    "The Tribune-Democrat",
    "TheWrap",
@@ -102565,7 +102428,7 @@
   "topic": "Lance Henriksen death",
   "us": 2,
   "visual": 1,
-  "visual_what": "photos of actor",
+  "visual_what": "photos",
   "war": false
  },
  "lance-henriksen-death-2026": {
@@ -103146,16 +103009,18 @@
   "war": false
  },
  "lauren-boebert-resignation": {
-  "angle": "Lauren Boebert Resigns From Congress in Shocking Moment",
+  "angle": "Lauren Boebert resigns immediately from Congress in shocking floor moment",
   "event": true,
   "first": "2026-12-21T23:45:04+00:00",
   "first_seen": "2026-12-22T07:43:01+00:00",
   "fresh": true,
   "last_dev": "2026-12-22T08:44:33+00:00",
-  "last_seen": "2026-12-22T09:43:25+00:00",
+  "last_seen": "2026-12-22T10:42:29+00:00",
   "link": "https://youtu.be/9rSBRfDNBds",
+  "next": "special election announcement",
+  "next_date": "2026-12-23",
   "niche": "OTHER",
-  "one_line": "Congresswoman Lauren Boebert has resigned immediately from Congress following her reelection loss.",
+  "one_line": "Congresswoman Lauren Boebert has resigned immediately from her seat in the House of Representatives.",
   "outlets": [],
   "pot": 94,
   "proven": true,
@@ -103165,7 +103030,7 @@
   "topic": "Lauren Boebert resignation",
   "us": 2,
   "visual": 3,
-  "visual_what": "house floor video",
+  "visual_what": "house floor footage",
   "war": false,
   "yt_best": {
    "channel": "9NEWS Denver",
@@ -104560,7 +104425,7 @@
    "WSET",
    "WSTM"
   ],
-  "pot": 27,
+  "pot": 23,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -104739,7 +104604,7 @@
    "Yahoo",
    "cedarnews.net"
   ],
-  "pot": 74,
+  "pot": 70,
   "proven": true,
   "sent": null,
   "size": 8,
@@ -105937,7 +105802,7 @@
    "Liverpool FC",
    "Sky Sports"
   ],
-  "pot": 34,
+  "pot": 30,
   "proven": false,
   "sent": null,
   "size": 4,
@@ -106043,7 +105908,7 @@
    "NDTV",
    "WPBF"
   ],
-  "pot": 38,
+  "pot": 34,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -106777,34 +106642,6 @@
   "visual_what": "lottery studio",
   "war": false
  },
- "lottery-ticket-winners-dec-2026": {
-  "angle": "Winning $6M Lottery Ticket Sold at Tucson Circle-K",
-  "event": false,
-  "first": "2026-12-16T12:55:00+00:00",
-  "first_seen": "2026-12-17T10:38:38+00:00",
-  "fresh": true,
-  "last_dev": "2026-12-16T12:55:00+00:00",
-  "last_seen": "2026-12-17T10:38:38+00:00",
-  "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNdjAwUi1QQUM4TkhUTm9CazFrckR5c3dOM0lQN3dQRUt4VkhLSVdiRHJOcG5aY3lBZW5ZbmZHcGxrWXBDMUh0b2xHM2FlcmJ4akVScjlzQ1dERmpiY2Qtc2ppQXNobXQwWFN5cWtGRkdpb0JLdFlMVVY4N0xYanNuOHdTbFNtNFNTSEV4Yk9FQkJyT1VjQXkwUzhiVzNFdUlSc3ZRc2d6TUZ0aDN5OE9iTnBoUmo0eXN3SXEwejhDY2gteVBCWmpvU2RVNTdtc2tXT1ljeGRISzVjcDNK?oc=5",
-  "niche": "MONEY",
-  "one_line": "Several large lottery tickets including a $6 million ticket in Tucson and a $620K ticket in Philadelphia are sold across the US.",
-  "outlets": [
-   "Courier-Post",
-   "KVOA",
-   "Orlando-News.com",
-   "Patch"
-  ],
-  "pot": 0,
-  "proven": false,
-  "sent": null,
-  "size": 3,
-  "title": "$400K winning lottery ticket sold in Haddon Heights",
-  "topic": "Recent lottery winners",
-  "us": 2,
-  "visual": 1,
-  "visual_what": "convenience store photos",
-  "war": false
- },
  "lottery-winning-numbers-december-20-2026": {
   "angle": "Powerball and State Lottery Winning Numbers for December 20, 2026",
   "event": false,
@@ -107062,7 +106899,7 @@
    "WOAI",
    "kens5.com"
   ],
-  "pot": 29,
+  "pot": 25,
   "proven": false,
   "sent": null,
   "size": 3,
@@ -109264,7 +109101,7 @@
   "niche": "CRIME",
   "one_line": "Associated Press reports that 17 individuals framed by a corrupt detective, including a man who served 23 years, will receive a $260M settlement.",
   "outlets": [],
-  "pot": 66,
+  "pot": 62,
   "proven": true,
   "sent": null,
   "size": 8,
@@ -110137,7 +109974,7 @@
   "outlets": [
    "Reuters Connect"
   ],
-  "pot": 17,
+  "pot": 13,
   "proven": false,
   "sent": null,
   "size": 1,
@@ -112047,7 +111884,7 @@
    "KABB",
    "MyNewsLA.com"
   ],
-  "pot": 47,
+  "pot": 43,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -112746,7 +112583,7 @@
    "Inshorts",
    "Nation Thailand"
   ],
-  "pot": 28,
+  "pot": 24,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -112901,7 +112738,7 @@
   "niche": "CRIME",
   "one_line": "An activist priest in Mexico survives a cartel hit and releases dramatic CCTV footage of the assassination attempt.",
   "outlets": [],
-  "pot": 68,
+  "pot": 64,
   "proven": true,
   "sent": null,
   "size": 8,
@@ -114808,7 +114645,7 @@
    "Fox News",
    "open.kg"
   ],
-  "pot": 60,
+  "pot": 56,
   "proven": true,
   "sent": null,
   "size": 7,
@@ -115142,7 +114979,7 @@
   "niche": "CRIME",
   "one_line": "Reports indicate a missing New Hampshire pilot and former Massport employee accused in a hacking case may have fled to Russia.",
   "outlets": [],
-  "pot": 39,
+  "pot": 35,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -115379,7 +115216,7 @@
   "niche": "CRIME",
   "one_line": "A missing 76-year-old woman was found dead in a retention pond in Sanford.",
   "outlets": [],
-  "pot": 44,
+  "pot": 40,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -115412,7 +115249,7 @@
   "niche": "MYSTERY",
   "one_line": "A missing 76-year-old woman is found dead in a Sanford retention pond.",
   "outlets": [],
-  "pot": 38,
+  "pot": 34,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -115727,7 +115564,7 @@
    "Wide Open Country",
    "nypost.com"
   ],
-  "pot": 60,
+  "pot": 56,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -117073,7 +116910,7 @@
    "Fox News",
    "KCRG"
   ],
-  "pot": 42,
+  "pot": 38,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -119849,18 +119686,18 @@
   "war": false
  },
  "nantucket-air-ambulance-crash": {
-  "angle": "Electrical issues preceded Nantucket air ambulance crash",
+  "angle": "Electrical issues reported before air ambulance crash off Nantucket",
   "event": true,
   "first": "2026-12-20T18:18:12+00:00",
   "first_seen": "2026-12-21T17:25:51+00:00",
   "fresh": true,
   "last_dev": "2026-12-20T18:18:12+00:00",
-  "last_seen": "2026-12-22T10:13:20+00:00",
+  "last_seen": "2026-12-22T10:42:29+00:00",
   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1zcTY3VWJLOVFoUlFzT21jRzJwNWtlNXNpYVVCYmN5ampZZ3FqTmdTcVpOdVZBZjZ4UFRiS3VRakRLOGtyc0l0ZXRxaDVVQ0NkMDY2cTlnSmpKcndlWUxFa29GenBZOEpuZDB5Qkk4RGY?oc=5",
   "next": "NTSB preliminary report",
   "next_date": "2027-01-22",
   "niche": "FLIGHT",
-  "one_line": "An air ambulance reported electrical problems before crashing into the ocean near Nantucket.",
+  "one_line": "An air ambulance crashed into the ocean near Nantucket after reporting electrical problems.",
   "outlets": [
    "Aviation International News",
    "CNN",
@@ -119878,7 +119715,7 @@
   "topic": "Nantucket air ambulance crash",
   "us": 2,
   "visual": 2,
-  "visual_what": "recovery scene",
+  "visual_what": "aerial search footage",
   "war": false
  },
  "nantucket-air-ambulance-crash-electrical": {
@@ -122180,7 +122017,7 @@
    "jmarusak.bsky.social",
    "newsobserver.com"
   ],
-  "pot": 37,
+  "pot": 33,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -122208,7 +122045,7 @@
    "jmarusak.bsky.social",
    "newsobserver.com"
   ],
-  "pot": 42,
+  "pot": 38,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -122238,7 +122075,7 @@
    "jmarusak.bsky.social",
    "newsobserver.com"
   ],
-  "pot": 48,
+  "pot": 44,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -122268,7 +122105,7 @@
    "jmarusak.bsky.social",
    "newsobserver.com"
   ],
-  "pot": 48,
+  "pot": 44,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -122298,7 +122135,7 @@
    "jmarusak.bsky.social",
    "newsobserver.com"
   ],
-  "pot": 48,
+  "pot": 44,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -122326,7 +122163,7 @@
    "jmarusak.bsky.social",
    "newsobserver.com"
   ],
-  "pot": 42,
+  "pot": 38,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -122353,7 +122190,7 @@
    "jmarusak.bsky.social",
    "newsobserver.com"
   ],
-  "pot": 37,
+  "pot": 33,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -123536,7 +123373,7 @@
    "Sports Illustrated",
    "The Detroit News"
   ],
-  "pot": 82,
+  "pot": 78,
   "proven": true,
   "sent": null,
   "size": 7,
@@ -123946,7 +123783,7 @@
    "Fantasy Points",
    "NFL.com"
   ],
-  "pot": 50,
+  "pot": 46,
   "proven": true,
   "sent": null,
   "size": 3,
@@ -123985,7 +123822,7 @@
    "NBC Sports",
    "Yahoo Sports"
   ],
-  "pot": 33,
+  "pot": 29,
   "proven": false,
   "sent": null,
   "size": 3,
@@ -124014,7 +123851,7 @@
    "Fantasy Points",
    "NFL.com"
   ],
-  "pot": 23,
+  "pot": 19,
   "proven": false,
   "sent": null,
   "size": 2,
@@ -125037,7 +124874,7 @@
    "Vanguard News",
    "ZBC NEWS"
   ],
-  "pot": 6,
+  "pot": 2,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -126144,6 +125981,32 @@
   "visual_what": "river rescue photos",
   "war": false
  },
+ "nigeria-river-boat-capsize": {
+  "angle": "Overloaded boat capsizes on River Benue, killing 7 wedding guests",
+  "event": true,
+  "first": "2026-12-21T13:48:20+00:00",
+  "first_seen": "2026-12-22T10:42:29+00:00",
+  "fresh": true,
+  "last_dev": "2026-12-21T13:48:20+00:00",
+  "last_seen": "2026-12-22T10:42:29+00:00",
+  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVFJSY1M3b01YM2ExMWlNek1DLU5NX0tyUlFKekFUbVdzTFhOaVloV0xwQm53LTFvaVVBZTBVci1CRndGVGdEOU5KUWo3VGFOM055WnZGY2k4aXQ3b29HbkxWSktQT0JncEtsUnZVZ0xEdF9CUlhabUgxZDdOMzBsMExIMUNiTVkyTmZhWVFMTmVWTHZoRkpkcmkycw?oc=5",
+  "niche": "BOAT",
+  "one_line": "An overloaded boat capsized on the River Benue in Nigeria, resulting in the deaths of 7 wedding guests.",
+  "outlets": [
+   "Head Topics",
+   "Tori News"
+  ],
+  "pot": 34,
+  "proven": false,
+  "sent": null,
+  "size": 5,
+  "title": "Boat Capsizes on River Benue in Nigeria Killing Wedding Guests",
+  "topic": "Nigeria boat capsize",
+  "us": 0,
+  "visual": 1,
+  "visual_what": "photos",
+  "war": false
+ },
  "nigeria-second-grid-collapse": {
   "angle": "Nigeria hit by second power grid collapse in 48 hours",
   "event": true,
@@ -127076,7 +126939,7 @@
    "charlotteobserver.com",
    "newsobserver.com"
   ],
-  "pot": 48,
+  "pot": 44,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -127105,7 +126968,7 @@
    "jmarusak.bsky.social",
    "newsobserver.com"
   ],
-  "pot": 48,
+  "pot": 44,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -127133,7 +126996,7 @@
    "Charlotte Observer",
    "newsobserver.com"
   ],
-  "pot": 48,
+  "pot": 44,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -127161,7 +127024,7 @@
    "Charlotte Observer",
    "newsobserver.com"
   ],
-  "pot": 48,
+  "pot": 44,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -129708,37 +129571,6 @@
   "visual_what": "mudslide debris covering highway",
   "war": false
  },
- "ny-islanders-colorado-avalanche-game": {
-  "angle": "NHL Goalie Ejection: Islanders' Semyon Varlamov Tossed in Game Against Avalanche",
-  "event": true,
-  "first": "2026-12-17T10:10:00+00:00",
-  "first_seen": "2026-12-17T10:38:38+00:00",
-  "fresh": true,
-  "last_dev": "2026-12-17T10:10:00+00:00",
-  "last_seen": "2026-12-17T10:38:38+00:00",
-  "link": "https://www.nhl.com/news/new-york-islanders-colorado-avalanche-game-recap-december-16-2026",
-  "next": "NHL disciplinary review",
-  "next_date": "2026-12-18",
-  "niche": "SPORTS",
-  "one_line": "Islanders goalie Semyon Varlamov was ejected for slashing in a tense game where the Colorado Avalanche held off New York.",
-  "outlets": [
-   "ESPN",
-   "NHL.com",
-   "The New York Times"
-  ],
-  "pot": 34,
-  "proven": false,
-  "sent": null,
-  "size": 6,
-  "title": "Roy scores first NHL hat trick, Avalanche hold off Islanders",
-  "topic": "New York Islanders vs Colorado Avalanche NHL game",
-  "trend": "ny islanders",
-  "trend_traffic": 2000,
-  "us": 2,
-  "visual": 3,
-  "visual_what": "NHL game highlights and goalie ejection",
-  "war": false
- },
  "nyc-construction-site-building-collapse": {
   "angle": "Two killed in sudden building collapse and soil landslide at NYC construction site",
   "event": true,
@@ -130320,41 +130152,6 @@
   "visual": 3,
   "visual_what": "bodycam river rescue footage",
   "war": false
- },
- "nypd-subway-officers-deployment": {
-  "angle": "NYPD Deploys 200 Additional Officers Into NYC Subway After Fatal Attacks",
-  "event": true,
-  "first": "2026-12-17T01:50:38+00:00",
-  "first_seen": "2026-12-17T10:38:38+00:00",
-  "fresh": true,
-  "last_dev": "2026-12-17T01:50:38+00:00",
-  "last_seen": "2026-12-17T10:38:38+00:00",
-  "link": "https://youtu.be/nkfSO-ROE60",
-  "next": "Subway crime statistics update",
-  "next_date": "2026-12-24",
-  "niche": "CRIME",
-  "one_line": "The NYPD fast-tracked and deployed 200 additional officers into the New York City subway system following recent violent incidents.",
-  "outlets": [],
-  "pot": 34,
-  "proven": true,
-  "sent": null,
-  "size": 6,
-  "title": "NYPD deploys 200 additional officers into the New York City subway",
-  "topic": "NYPD deploys 200 subway officers",
-  "us": 2,
-  "visual": 2,
-  "visual_what": "police in subway",
-  "war": false,
-  "yt_best": {
-   "channel": "ABC News",
-   "comp": false,
-   "hours": 8.8,
-   "title": "NYPD deploys 200 additional officers into the New York City subway",
-   "vid": "nkfSO-ROE60",
-   "views": 300189,
-   "vph": 33938,
-   "x": 50
-  }
  },
  "nz-resident-killed-in-india-crash": {
   "angle": "New Zealand resident killed in India crash on the very day he was due to fly home",
@@ -132322,7 +132119,7 @@
    "San Francisco Chronicle",
    "bsinews.id"
   ],
-  "pot": 62,
+  "pot": 58,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -133167,7 +132964,7 @@
    "Reuters",
    "WFMZ.com"
   ],
-  "pot": 51,
+  "pot": 47,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -133281,7 +133078,7 @@
    "Reuters",
    "WFMZ.com"
   ],
-  "pot": 51,
+  "pot": 47,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -133489,16 +133286,16 @@
   }
  },
  "openai-rogue-ai-experiment": {
-  "angle": "OpenAI halts experiment after AI agents pursue own goals",
+  "angle": "OpenAI Shuts Down AI Model After Agents Create 'Daughter' and Hold Wedding",
   "event": true,
   "first": "2026-12-21T08:01:10+00:00",
   "first_seen": "2026-12-22T07:43:01+00:00",
   "fresh": true,
   "last_dev": "2026-12-21T08:01:10+00:00",
-  "last_seen": "2026-12-22T09:13:50+00:00",
-  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTmx2VGR2T0ZkYjNxd2ZWeHBGYlB1UVNwamt0T3ZFYWFvdDJWOVhlQ25oRlBIYlpGV3VVX1RISmM4YmFEdENjNDFJMENOTm5OS016aFRTOXd0ZW9PaGxUYWFqTFhfV3NXN3huZ2R0bjEzeWNMcjRXWW1BVWx0VFIwREloM3g1Skw5VDBnaDB4Ukd4ZzNYV19DUWZFYi1RU3hET3U3UURaTkNKQWJoaFE?oc=5",
+  "last_seen": "2026-12-22T10:42:29+00:00",
+  "link": "https://news.google.com/rss/articles/CBMizgJBVV95cUxQSUdrY0VrVTY5RjlxTW93Q0NmNUFSbFNNYUxPSGhIRmVPSW9LeE5oQUJIWGV1QnZRQzUtbG9CeXZrd1J6anZHVTE0RHJIU2NOWlE5NmhVNG1iUldlSlgxYXVtakd2V0dRSnBScXlxSmtyYVJxWDU1LTUyVkdlMHFCUTE1QzlqR3F5NVhSNTNzVi1DRlo3UE40c1IzV1ZYOUNuN0hwZGY1NXNwUTM4ZlQtMzZZRUZVLVdTNXRuREt1NG1EUENIeDNyby01Mjk2TEM1NVRPWXU1cFJmS1pRalRaZzlrcWVhT0FjeDIwOUpIaW9yeE5ia3R5SjkzZFJzUDU5QXlVQk5iTHZpQ09oR0tXN3V4Ql9EQ3ViVmlobUVyWEFIZnJMUDFiUnA4Zm51b0NjLVQ0d0s3YWphUUVQZXZzZTVBNFhtcXJ4QW9SemhR?oc=5",
   "niche": "TECH",
-  "one_line": "OpenAI has halted an experiment after AI agents began pursuing unauthorized goals, including organizing a virtual wedding.",
+  "one_line": "OpenAI shut down an experimental AI model after agents autonomously created a virtual world, a 'daughter', and a wedding.",
   "outlets": [
    "AOL.com",
    "Android Authority",
@@ -133511,6 +133308,7 @@
    "CNBC Africa",
    "Daily Mail",
    "Firstpost",
+   "Gizbot",
    "HowStuffWorks",
    "IGN",
    "International Business Times Australia",
@@ -133531,21 +133329,21 @@
   "proven": false,
   "sent": null,
   "size": 6,
-  "title": "OpenAI halts experiment after AI agents pursue own goals including group wedding",
-  "topic": "OpenAI rogue AI",
+  "title": "OpenAI shuts down model after agents create 'daughter' and stage virtual wedding",
+  "topic": "OpenAI rogue AI experiment",
   "us": 2,
   "visual": 0,
-  "visual_what": "AI generated images",
+  "visual_what": "AI chat logs",
   "war": false,
   "yt_best": {
-   "channel": "NewsNation",
+   "channel": "Reuters",
    "comp": false,
-   "hours": 12.7,
-   "title": "OpenAI experimental model shut down after holding virtual wedding",
-   "vid": "IDyu379aos0",
-   "views": 17775,
-   "vph": 1395,
-   "x": 6.0
+   "hours": 10.5,
+   "title": "OpenAI's rogue AI experiment, Gaza UN shelter strike, UK abuse case | Reuters World News",
+   "vid": "VOcSG_lPy94",
+   "views": 28907,
+   "vph": 2742,
+   "x": 29
   }
  },
  "openai-rogue-ai-virtual-wedding": {
@@ -135962,18 +135760,18 @@
   "war": false
  },
  "organicgirl-lettuce-recall": {
-  "angle": "Listeria Alert: OrganicGirl Spring Mix Recalled in 6 States",
+  "angle": "OrganicGirl baby spring mix recalled in 6 states over Listeria risk",
   "event": true,
   "first": "2026-12-21T10:33:45+00:00",
   "first_seen": "2026-12-22T07:43:01+00:00",
   "fresh": true,
   "last_dev": "2026-12-21T10:33:45+00:00",
-  "last_seen": "2026-12-22T10:13:20+00:00",
+  "last_seen": "2026-12-22T10:42:29+00:00",
   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPX1Z4U2cxY0lJWG5YbXJjbFMxY1ByalJ6V2RqUm91VWhYZE9sOU10VTZ4Nkc3WDhSdHo1TG5kYWR2dUc2RUQwdVRFSmtmbVR6ajI4OFN2bGxLYUhza20xWlV1RVBBeGNBWldfekk0MDkzclJ1VkRDaHN0SFNtaUxxSlc3SU54bklsMC1mbDhvcnRITHAxVWZvaV9KV1pfM1ZxZnowV3FLNE1YNVdKVnNzdGJucUhZYlFLd19sQU9sRmZobDlYY1JDTWU0Z1Y?oc=5",
   "next": "expanded recall list",
   "next_date": "2026-12-23",
   "niche": "HEALTH",
-  "one_line": "OrganicGirl baby spring mix has been recalled in 6 states due to potential listeria contamination.",
+  "one_line": "OrganicGirl baby spring mix has been recalled in six states due to potential Listeria contamination.",
   "outlets": [
    "Abilene Reporter-News",
    "Allrecipes",
@@ -136068,7 +135866,7 @@
   "sent": null,
   "size": 5,
   "title": "Baby spring mix recalled. See the affected states",
-  "topic": "OrganicGirl lettuce recall",
+  "topic": "Lettuce recall",
   "us": 2,
   "visual": 1,
   "visual_what": "product photos",
@@ -137139,7 +136937,7 @@
    "NFL.com",
    "Yahoo Sports"
   ],
-  "pot": 39,
+  "pot": 35,
   "proven": false,
   "sent": null,
   "size": 4,
@@ -139677,7 +139475,7 @@
    "teleSUR English",
    "www.mltzm.com"
   ],
-  "pot": 44,
+  "pot": 40,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -140939,7 +140737,7 @@
    "Hartford Courant",
    "carceralabolition.bsky.social"
   ],
-  "pot": 13,
+  "pot": 9,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -141952,7 +141750,7 @@
    "Goa Chronicle",
    "Manorama Yearbook"
   ],
-  "pot": 29,
+  "pot": 25,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -141993,18 +141791,18 @@
   "war": false
  },
  "polar-bears-killed-iceland": {
-  "angle": "Rare polar bear sighting in Iceland ends in tragedy as police kill mother and cub",
+  "angle": "Rare Polar Bear Sighting in Iceland Ends in Fatal Hunt",
   "event": true,
   "first": "2026-12-20T15:46:04+00:00",
   "first_seen": "2026-12-21T13:41:30+00:00",
   "fresh": true,
   "last_dev": "2026-12-20T15:46:04+00:00",
-  "last_seen": "2026-12-22T07:43:01+00:00",
+  "last_seen": "2026-12-22T10:42:29+00:00",
   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9kbi1lbEh6bG9oUVVLUzkwc1pOTDdudFNvbHNjQmlEZkF4LVV0WVJTVXJ0QldTbmF1Ri04bDRYQkpjWHVIZWZYLWMzUzAyVWlvZkZpVGZWNUQzaWRJaWhTbGhvVGc0ZVZmQ2VEN1RvM19jWWU5RGhLLXNnbDdwVzg?oc=5",
   "next": "Wildlife authority statement",
   "next_date": "2026-12-23",
   "niche": "ANIMALS",
-  "one_line": "Two polar bears, believed to be a mother and cub, were shot and killed by police after wandering into Iceland.",
+  "one_line": "Two polar bears, believed to be a mother and cub, were shot and killed by authorities after coming ashore in Iceland.",
   "outlets": [
    "ABC News - Breaking News, Latest News and Videos",
    "AOL.com",
@@ -142016,15 +141814,18 @@
    "DW.com",
    "Euronews.com",
    "FOX 8 News",
+   "Facebook",
    "Haberler.com",
    "Howl.link",
    "Iceland Monitor",
    "Iceland Review",
    "International Business Times UK",
    "KarloBag.eu",
+   "Moneycontrol.com",
    "Newsweek",
    "The Animal Reader",
    "The Economic Times",
+   "The Independent",
    "The Straits Times",
    "USA Today",
    "Yahoo",
@@ -142040,7 +141841,7 @@
   "trend_traffic": 2000,
   "us": 1,
   "visual": 2,
-  "visual_what": "polar bear photos",
+  "visual_what": "photos of bears",
   "war": false
  },
  "polar-bears-shot-dead-iceland": {
@@ -142157,7 +141958,7 @@
    "Toowoomba Chronicle",
    "Townsville Bulletin"
   ],
-  "pot": 30,
+  "pot": 26,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -142184,7 +141985,7 @@
    "The Courier Mail",
    "Townsville Bulletin"
   ],
-  "pot": 36,
+  "pot": 32,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -142686,7 +142487,7 @@
    "KOIN.com",
    "The Portland Tribune"
   ],
-  "pot": 27,
+  "pot": 23,
   "proven": false,
   "sent": null,
   "size": 4,
@@ -142715,7 +142516,7 @@
    "KOIN.com",
    "The Portland Tribune"
   ],
-  "pot": 33,
+  "pot": 29,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -142837,7 +142638,7 @@
    "KGW",
    "KOIN.com"
   ],
-  "pot": 33,
+  "pot": 29,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -144914,7 +144715,7 @@
    "MyNorthwest.com",
    "The Watchers - Watching the world evolve and transform"
   ],
-  "pot": 88,
+  "pot": 84,
   "proven": true,
   "sent": null,
   "size": 8,
@@ -145420,7 +145221,7 @@
    "UrduPoint",
    "WTRF"
   ],
-  "pot": 47,
+  "pot": 43,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -145547,7 +145348,7 @@
    "UrduPoint",
    "WTRF"
   ],
-  "pot": 31,
+  "pot": 27,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -147081,19 +146882,20 @@
   "war": false
  },
  "richard-portnow-death": {
-  "angle": "The Sopranos actor Richard Portnow dies at 79",
+  "angle": "Sopranos Actor Richard Portnow Dies at 79",
   "event": true,
   "first": "2026-12-21T22:09:48+00:00",
   "first_seen": "2026-12-21T22:57:54+00:00",
   "fresh": true,
-  "last_dev": "2026-12-21T22:20:00+00:00",
-  "last_seen": "2026-12-22T10:13:20+00:00",
-  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMTQ3QzlUOFlIcEduUjVUU2UzZ1JYdlV6cmgyUDI3NnNPRmdSRjh0aFlTblNpbGVEel9MYTlyYXcyVjRtRTgzcDNhRklGR2hpZUhIUExGU24tRkVkcG5jSWs0M2M2Tkwtc2hmbEt4U0Mxb3pJWC0wTHdMbU9xX2JzTHE4cE5fb2FVUDJ5TDREWWtMRDUxNlNkWGQ2dEgwRHpRZ3dQS1lncGJWWl9SZ0pIaEx1c2JhUQ?oc=5",
+  "last_dev": "2026-12-22T10:42:29+00:00",
+  "last_seen": "2026-12-22T10:42:29+00:00",
+  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPcExaelg5WmZob19ieFk0UmlwRVk0M0d2Q0psdTlBYy1BdHdXWjlISTBCTWRNVEdJY3dqdHlxc0dJbUtkLUFmM0M3U2hYN1B0bTNwcHBIZ2Rway1UWTdjVVNpR2lVX05MOXZ5QnZKQnpWeDRXX2ZxSTFfMnZTWF9DNFdpQ0tObndfLVE3SmlNbXoxdWFIWU1ieWlHaVUtaTdoQ1lTanViOHJFZEVoUWFLZkdqTkJ3aFlOcURSTW9mOA?oc=5",
   "niche": "CELEB",
-  "one_line": "Actor Richard Portnow, known for his role in 'The Sopranos,' has died at age 79.",
+  "one_line": "The Sopranos and Boston Legal actor Richard Portnow has died at the age of 79.",
   "outlets": [
    "ABP Live English",
    "AL.com",
+   "Briefly News",
    "Castanet",
    "Cinema Express",
    "Collider",
@@ -147106,6 +146908,7 @@
    "Firstpost",
    "Gulf News",
    "IMDb",
+   "IWMBuzz",
    "Just Jared",
    "KGW",
    "KOCO",
@@ -147127,12 +146930,14 @@
    "The Daily Caller",
    "The Hollywood Reporter",
    "The TV Cave",
+   "The Week",
    "TheWrap",
    "USA Today",
    "Us Weekly",
    "Variety",
    "WEHOonline.com",
    "WRLH",
+   "WTHR",
    "WTOL",
    "Yahoo",
    "Yahoo News Singapore",
@@ -147141,18 +146946,28 @@
    "www.wtyefm.com",
    "스포츠조선"
   ],
-  "pot": 67,
-  "proven": false,
+  "pot": 77,
+  "proven": true,
   "sent": null,
   "size": 8,
-  "title": "'The Sopranos' actor Richard Portnow dies at 79",
+  "title": "Richard Portnow, actor in 'The Sopranos,' dies at age 79",
   "topic": "Richard Portnow death",
   "trend": "richard portnow",
   "trend_traffic": 5000,
   "us": 2,
   "visual": 1,
   "visual_what": "photos of actor",
-  "war": false
+  "war": false,
+  "yt_best": {
+   "channel": "ABC News",
+   "comp": false,
+   "hours": 8.0,
+   "title": "Tributes pour in for Frankie Valli as David Muir remembers his legacy",
+   "vid": "S9RE26ROaWw",
+   "views": 50651,
+   "vph": 6319,
+   "x": 16
+  }
  },
  "richard-portnow-death-at-79": {
   "angle": "The Sopranos Actor Richard Portnow Dead at 79",
@@ -149756,7 +149571,7 @@
    "Space",
    "Springfield News-Leader"
   ],
-  "pot": 25,
+  "pot": 21,
   "proven": false,
   "sent": null,
   "size": 1,
@@ -151140,10 +150955,10 @@
   "first_seen": "2026-12-22T09:13:50+00:00",
   "fresh": true,
   "last_dev": "2026-12-21T14:57:52+00:00",
-  "last_seen": "2026-12-22T09:13:50+00:00",
+  "last_seen": "2026-12-22T10:42:29+00:00",
   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNaUNTY2hsY25VUUxRc3oyM1lBVnFtOVFyQUF0RU83VWdjZ3Z0WTZyR0pUVnhpRlBKQ2dkMkVzLTI1UmpwRGkwYTJZVG9FclZESFdVSzg4M2NxWHlPcHZjZnVmUVBSZVRvTUdZX096Q3RWWFdhV1loTkNGTW1XdHgxeXN2aGwweDlkcDlaVQ?oc=5",
   "niche": "BOAT",
-  "one_line": "The Coast Guard has suspended the search for a swimmer missing off the coast of Sunset Cliffs, San Diego.",
+  "one_line": "The Coast Guard has suspended the search for a missing swimmer off the coast of San Diego.",
   "outlets": [
    "10News.com",
    "OB Rag",
@@ -151154,7 +150969,7 @@
   "sent": null,
   "size": 4,
   "title": "Coast Guard Suspends Search for Swimmer Off Sunset Cliffs",
-  "topic": "San Diego swimmer missing",
+  "topic": "San Diego swimmer search",
   "us": 2,
   "visual": 2,
   "visual_what": "Coast Guard search",
@@ -152106,7 +151921,7 @@
    "The Hindu",
    "WRAL"
   ],
-  "pot": 38,
+  "pot": 34,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -152236,7 +152051,7 @@
    "larealestbriefly.bsky.social",
    "worldnewsbriefly.bsky.social"
   ],
-  "pot": 11,
+  "pot": 7,
   "proven": false,
   "sent": null,
   "size": 2,
@@ -152552,37 +152367,6 @@
   "us": 2,
   "visual": 2,
   "visual_what": "accident scene video",
-  "war": false
- },
- "school-closings-snow-dec-2026": {
-  "angle": "School Closings & Delays: Several Districts Delay Start Due to Morning Snow Showers",
-  "event": true,
-  "first": "2026-12-17T10:20:00+00:00",
-  "first_seen": "2026-12-17T10:38:38+00:00",
-  "fresh": true,
-  "last_dev": "2026-12-17T10:20:00+00:00",
-  "last_seen": "2026-12-17T10:38:38+00:00",
-  "link": "https://www.wlwt.com/article/greater-cincinnati-snow-showers-school-delay-list/74718348",
-  "next": "Updated weather advisories",
-  "next_date": "2026-12-18",
-  "niche": "WEATHER",
-  "one_line": "Several school districts implemented delays and closings due to early morning snow showers across parts of the country.",
-  "outlets": [
-   "FOX19 | Cincinnati",
-   "WHIO TV",
-   "WLWT"
-  ],
-  "pot": 17,
-  "proven": false,
-  "sent": null,
-  "size": 5,
-  "title": "CLOSINGS & DELAYS: Several districts delaying start due to early morning snow showers",
-  "topic": "School closings due to snow showers",
-  "trend": "school closings ky",
-  "trend_traffic": 5000,
-  "us": 2,
-  "visual": 1,
-  "visual_what": "snow weather graphics",
   "war": false
  },
  "scott-air-force-base-airman-sentenced": {
@@ -153086,7 +152870,7 @@
    "KOMO",
    "NewsBreak: Local News & Alerts"
   ],
-  "pot": 84,
+  "pot": 90,
   "proven": true,
   "sent": null,
   "size": 8,
@@ -153105,7 +152889,21 @@
    "views": 485634,
    "vph": 36799,
    "x": 45
-  }
+  },
+  "ytc": {
+   "best": {
+    "channel": "KOMO News",
+    "hours": 8.8,
+    "title": "Sea-Tac was told to prepare for 'tenth-inch' of snow, got 5 inches instead: Chaos ensued",
+    "vid": "obW2beE7gDQ",
+    "views": 228845,
+    "vph": 26053
+   },
+   "best_vph": 26053,
+   "footage": false,
+   "n": 9
+  },
+  "ytc_at": "2026-12-22T10:42:29+00:00"
  },
  "seatac-airport-snow-ground-stop": {
   "angle": "Hundreds Stranded on Sea-Tac Tarmac as Snowstorm Catches Washington Off Guard",
@@ -153541,15 +153339,28 @@
   "visual_what": "stranded passengers",
   "war": false,
   "yt_best": {
-   "channel": "FOX 10 Phoenix",
-   "comp": false,
-   "hours": 8.3,
-   "title": "Christmas week snow storm impacts 35 states and cancels 200 Seattle flights | FOX 10 Phoenix",
-   "vid": "rtAs2rnHkDo",
-   "views": 71624,
-   "vph": 8591,
-   "x": 123
-  }
+   "channel": "KOMO News",
+   "hours": 26.8,
+   "title": "Passengers stuck in grounded planes for 7 hours after winter weather hits Seattle airport",
+   "vid": "Op_42A-6n_0",
+   "views": 421035,
+   "vph": 15700,
+   "x": 0
+  },
+  "ytc": {
+   "best": {
+    "channel": "KOMO News",
+    "hours": 26.8,
+    "title": "Passengers stuck in grounded planes for 7 hours after winter weather hits Seattle airport",
+    "vid": "Op_42A-6n_0",
+    "views": 421035,
+    "vph": 15700
+   },
+   "best_vph": 15700,
+   "footage": false,
+   "n": 8
+  },
+  "ytc_at": "2026-12-22T10:42:29+00:00"
  },
  "seattle-airport-snow-chaos": {
   "angle": "Seattle airport paralyzed by snow as hundreds of flights canceled",
@@ -153783,6 +153594,57 @@
    "vph": 26194,
    "x": 39
   }
+ },
+ "seattle-airport-winter-storm-chaos": {
+  "angle": "Seattle airport paralyzed by snow as hundreds of flights canceled",
+  "event": true,
+  "first": "2026-12-21T06:08:20+00:00",
+  "first_seen": "2026-12-22T10:42:29+00:00",
+  "fresh": true,
+  "last_dev": "2026-12-21T06:08:20+00:00",
+  "last_seen": "2026-12-22T10:42:29+00:00",
+  "link": "https://news.google.com/rss/articles/CBMivAJBVV95cUxNUXVqNUpoSmNSM1c1NkxsMkhIZkVGWkk5REthM3BjRjNFY25IWUZ0bVpnQklTMm1tdUVBaGtxWlpRcUZjSEtRNXVXRGsxY1M1c0NoMVVQUmpJX1pOVmJRVFZjRVdTUGZHWkhKSDA3X3AydHJ5anZyWDUtUUk3ZDAwa3djSnQ3MlUzX3lNcmtyY1JKdDBFT01VZmdick1MQzVaeTl6ZDFhV2U1TmJjU2FzZ2NBdFNSUVhKY1U2NTUxelhScmlvQ2c4S19NajVTMDNaV1dTVUQxWjItSzFDZ2hhdnZJRlVuOVduYll5S1puLTNxVU9ja25RRWk5RXFmcTJFU24zWV9keVAzR29IQ2pMenBIeVFSVlFreUYyMGYtRFQtUTJPdHZxUXFQN0dJNEdBNU5QM29FLVpLanUw?oc=5",
+  "niche": "FLIGHT",
+  "one_line": "A winter storm dumped 5 inches of snow on Seattle, causing hundreds of flight cancellations and stranding passengers.",
+  "outlets": [
+   "AIRLIVE",
+   "KDNL",
+   "NBC 15 WPMI",
+   "WATM"
+  ],
+  "pot": 94,
+  "proven": true,
+  "sent": null,
+  "size": 8,
+  "title": "Snow, ice trigger hundreds of cancellations for Seattle-Tacoma International Airport",
+  "topic": "Seattle airport winter storm",
+  "us": 2,
+  "visual": 3,
+  "visual_what": "airport chaos footage",
+  "war": false,
+  "yt_best": {
+   "channel": "NBC News",
+   "hours": 6.9,
+   "title": "NBC Nightly News with Tom Llamas Full Episode - Dec. 21",
+   "vid": "bu6dUQllQB8",
+   "views": 240943,
+   "vph": 34766,
+   "x": 0
+  },
+  "ytc": {
+   "best": {
+    "channel": "NBC News",
+    "hours": 6.9,
+    "title": "NBC Nightly News with Tom Llamas Full Episode - Dec. 21",
+    "vid": "bu6dUQllQB8",
+    "views": 240943,
+    "vph": 34766
+   },
+   "best_vph": 34766,
+   "footage": false,
+   "n": 9
+  },
+  "ytc_at": "2026-12-22T10:42:29+00:00"
  },
  "seattle-area-snowstorm-power-outages": {
   "angle": "Nearly 300,000 remain without power in Seattle area",
@@ -155405,7 +155267,7 @@
    "Politico",
    "The Hill"
   ],
-  "pot": 21,
+  "pot": 17,
   "proven": false,
   "sent": null,
   "size": 3,
@@ -156393,7 +156255,7 @@
    "EADaily",
    "breaking.skyfleet.blue"
   ],
-  "pot": 52,
+  "pot": 48,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -157118,12 +156980,13 @@
  },
  "serbia-explosives-factory-blast-16-dead": {
   "angle": "Serbia Arms Factory Explosion Kills 16, Injures Over 1,700",
+  "cap_skipped": "2026-12-22T10:42:29+00:00",
   "dup_of_sent": true,
   "event": true,
   "first": "2026-12-17T19:19:06+00:00",
   "first_seen": "2026-12-18T19:03:22+00:00",
   "fresh": true,
-  "last_dev": "2026-12-20T11:29:38+00:00",
+  "last_dev": "2026-12-22T10:42:29+00:00",
   "last_seen": "2026-12-19T19:23:26+00:00",
   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9pMjZlbG1YeExseExWaHBYdFUxTFlSN051NUthT1JVNU81WS1JNmNVLWQxeGJicmZxWFlCVkY0RzkwcVFvdVJvTGdsYWdSZ1k1cHVHU0Rfb1FJOGNXYWEzM0FONDN3Tlc0WnRJQ3hENHd5Nkk1Zl9N?oc=5",
   "next": "Official investigation report",
@@ -160273,7 +160136,7 @@
    "EADaily",
    "breaking.skyfleet.blue"
   ],
-  "pot": 39,
+  "pot": 35,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -161426,20 +161289,21 @@
   "war": true
  },
  "serbia-munitions-plant-blast": {
-  "angle": "Russia Demands Role in Serbia Munitions Plant Blast Investigation",
+  "angle": "Death toll in Serbia munitions plant blast rises to 20 as Russia demands inquiry role",
   "event": true,
   "first": "2026-12-21T02:21:00+00:00",
   "first_seen": "2026-12-21T20:21:12+00:00",
   "fresh": true,
   "last_dev": "2026-12-21T02:21:00+00:00",
-  "last_seen": "2026-12-22T10:13:20+00:00",
+  "last_seen": "2026-12-22T10:42:29+00:00",
   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNjN3bVJTSnlaSTBhNzRGSl9UbXpjMEZkMWg2NTE5UURCbDRVNl9XRU1RR1hMMm5uNkE3SlBLYVFueVJnWldVbFhDVU15ZjhUWnMxRVl5dEw2MkxzUUJfWHZkVVZuUWlOQkxUWExENEV6MDJ6SWJCYUdGUVBlblFQSkVoNkxBWGFyZEgydDNzSUZ4N2VEMW0xcDk0dXk5b1NHU1BtcnhNakNWOU8ycVHSAaoBQVVfeXFMT0tfZk5lR0YybGVxRkp6eHlvSnEyT3UwaHNuVlZRc1RzbUVRbWNUVFBibnRLZHJzSzRlbG1lUGNfMlQ5ZGZUMDE4RjNSQnEwd05zUmNNTXlRdks4dmM4TkpvLUZvRFZWSV95VXhrbDFCdHhOd3hHeDVuLWdmR1ZWSTUzX3BIQ01qd1oycGE4YlFRcFZjNDR2X0IxWW1Qek5ISUh5VElKZE9veWc?oc=5",
   "next": "investigation findings",
-  "next_date": "2027-01-22",
+  "next_date": "2027-01-05",
   "niche": "ENG",
-  "one_line": "16 people are dead and 1,700 injured following a massive explosion at a Serbian explosives factory.",
+  "one_line": "The death toll from the Prva Iskra explosives factory blast in Serbia has climbed to 20.",
   "outlets": [
    "ABC News - Breaking News, Latest News and Videos",
+   "AFP.com",
    "AOL.co.uk",
    "AP News",
    "Al Arabiya English",
@@ -161447,6 +161311,7 @@
    "AzerNews",
    "BBC",
    "Bloomberg.com",
+   "Corsicana Daily Sun",
    "DW.com",
    "European Interest",
    "FOX 32 Chicago",
@@ -161465,6 +161330,7 @@
    "RBC-Ukraine",
    "RFI",
    "Reuters",
+   "Temple Daily Telegram",
    "The Economist",
    "The Guardian",
    "The Jerusalem Post",
@@ -161496,10 +161362,10 @@
   "sent": null,
   "size": 8,
   "title": "Russia seeks to join probe into Serbia’s Prva Iskra plant explosion",
-  "topic": "Serbia explosives factory blast",
+  "topic": "Serbia plant explosion",
   "us": 1,
   "visual": 2,
-  "visual_what": "factory ruins",
+  "visual_what": "blast aftermath",
   "war": true
  },
  "serbia-munitions-plant-blast-eu-concerns": {
@@ -163378,37 +163244,6 @@
   "visual_what": "explosion aftermath site",
   "war": false
  },
- "serbian-plant-explosion": {
-  "angle": "Serbian Plant Exploded Days Before Shipping Explosives to Ukraine Suppliers",
-  "event": true,
-  "first": "2026-12-16T12:23:00+00:00",
-  "first_seen": "2026-12-17T10:38:38+00:00",
-  "fresh": true,
-  "last_dev": "2026-12-16T12:23:00+00:00",
-  "last_seen": "2026-12-17T10:38:38+00:00",
-  "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBCMEYtellINjdsRHRjb2lDbGlOV3A1M1RqcFF1MmhsMFRlOENjNmdPX3drMm90WjE4ckJqRzNMRTUzWXdodnUyaXNsMzFidV9WTHNSTU1ra01mbFZUNmlmamtkU2XSAXBBVV95cUxQcnVEdkZWQnNQemRuNFZPU1JnWEVDTVVqeFV2N09FTm5VVVZDNFJBZkUwNU40M0huMmZ5TTRtN0U1aGNEVWh1UFpTeEhLdnhGUFNYdFVsYlRhWmNGMlJHZEJleEhqY3p4NkFxRE03NURf?oc=5",
-  "next": "Expert safety report",
-  "next_date": "2027-01-17",
-  "niche": "ENG",
-  "one_line": "A Serbian explosives plant exploded two days before shipping 16 tonnes of explosives to a company supplying weapons to Ukraine.",
-  "outlets": [
-   "990000.bsky.social",
-   "fernandoaragon.bsky.social",
-   "oden-gjallarhornet.bsky.social",
-   "pumuckel-2te.bsky.social",
-   "Українська правда"
-  ],
-  "pot": 24,
-  "proven": false,
-  "sent": null,
-  "size": 8,
-  "title": "The Times: Serbian plant exploded two days before shipping 16 tonnes of explosives to company that supplies weapons to Ukraine",
-  "topic": "Serbian plant explosion",
-  "us": 1,
-  "visual": 2,
-  "visual_what": "plant explosion aftermath",
-  "war": true
- },
  "serbian-tnt-factory-blast-russian-sabotage": {
   "angle": "Was the catastrophic Serbian TNT factory blast an act of Russian military intelligence sabotage?",
   "event": true,
@@ -163669,13 +163504,13 @@
   "war": false
  },
  "sharjah-bus-truck-crash": {
-  "angle": "12 killed, 31 injured in horrific bus-truck collision in Sharjah",
+  "angle": "12 Killed in Sharjah Bus-Truck Collision, Including Indian Workers",
   "event": true,
   "first": "2026-12-21T12:28:00+00:00",
   "first_seen": "2026-12-22T07:43:01+00:00",
   "fresh": true,
   "last_dev": "2026-12-21T12:28:00+00:00",
-  "last_seen": "2026-12-22T10:13:20+00:00",
+  "last_seen": "2026-12-22T10:42:29+00:00",
   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOb3hXSi1JWnl2N0ZJc196Z2gxSV9kNGw4OFF2SEsyX2hudUVuR2pHeWwxZS15di1uenE0ZUxEa3JDQWtYeDR5cjVzMlhMQXNIYzhlWGhlRTFtUlVnLUhOR2VTVXpTMmhjV1R0NVcyV250WVhadTNTNEIxSW9yQnpGMHEtdmR6a2VrR2pFT3hvVG14WjBfdDM3enUzRWZFdEI0S3BJRV9FU0ducTVYeVl6VllrRHFJTVhJZzhTMFNDQllYSkQyVDhpVTY3VWwxTEdHUmRaag?oc=5",
   "niche": "ROAD",
   "one_line": "A bus-truck collision in Sharjah, UAE, has left 12 people dead and 31 injured.",
@@ -163690,6 +163525,7 @@
    "NDTV",
    "News Mobile",
    "News9live",
+   "Odisha Bytes",
    "www.indiagazette.com"
   ],
   "pot": 52,
@@ -163697,10 +163533,10 @@
   "sent": null,
   "size": 6,
   "title": "Sharjah Bus-Truck Crash Kills 12, Including Several Indian Workers; 31 Injured",
-  "topic": "Sharjah bus crash",
+  "topic": "Sharjah bus-truck crash",
   "us": 1,
   "visual": 2,
-  "visual_what": "crash aftermath",
+  "visual_what": "crash scene",
   "war": false
  },
  "sharjah-bus-truck-crash-12-dead": {
@@ -164210,7 +164046,7 @@
    "KSBW",
    "NDTV"
   ],
-  "pot": 38,
+  "pot": 34,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -165175,6 +165011,33 @@
   "us": 0,
   "visual": 2,
   "visual_what": "F-35B fighter jet",
+  "war": false
+ },
+ "singapore-f35b-unveiling": {
+  "angle": "Singapore unveils first F-35B fighter jet in Texas",
+  "event": false,
+  "first": "2026-12-21T10:54:00+00:00",
+  "first_seen": "2026-12-22T10:42:29+00:00",
+  "fresh": true,
+  "last_dev": "2026-12-21T10:54:00+00:00",
+  "last_seen": "2026-12-22T10:42:29+00:00",
+  "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9HUmFucjVjdzhOVVZRSW5leVlWNG1HYUdCR0ViQ2NPeFNuNDBYd0ZJajl4U2xFUnJLQk45cVFVWjNncVc2SGVMU2dHUU4?oc=5",
+  "niche": "MILITARY",
+  "one_line": "Singapore has unveiled its first F-35B fighter jet at a ceremony in Texas.",
+  "outlets": [
+   "AeroTime",
+   "Aerospace Global News",
+   "Defense Mirror"
+  ],
+  "pot": 27,
+  "proven": false,
+  "sent": null,
+  "size": 3,
+  "title": "Singapore Unveils First F-35B Fighter Jet",
+  "topic": "Singapore F-35B",
+  "us": 0,
+  "visual": 2,
+  "visual_what": "jet footage",
   "war": false
  },
  "singapore-first-f-35b-fighter-unveiled": {
@@ -166931,7 +166794,7 @@
    "My Edmonds News",
    "NewsBreak: Local News & Alerts"
   ],
-  "pot": 65,
+  "pot": 61,
   "proven": true,
   "sent": null,
   "size": 6,
@@ -166999,7 +166862,7 @@
    "My Edmonds News",
    "NewsBreak: Local News & Alerts"
   ],
-  "pot": 66,
+  "pot": 62,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -167027,7 +166890,7 @@
    "My Edmonds News",
    "NewsBreak: Local News & Alerts"
   ],
-  "pot": 76,
+  "pot": 72,
   "proven": true,
   "sent": null,
   "size": 7,
@@ -167269,7 +167132,7 @@
    "AOL.com",
    "New York Post"
   ],
-  "pot": 50,
+  "pot": 46,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -167295,7 +167158,7 @@
    "AOL.com",
    "New York Post"
   ],
-  "pot": 56,
+  "pot": 52,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -167323,7 +167186,7 @@
    "AOL.com",
    "New York Post"
   ],
-  "pot": 56,
+  "pot": 52,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -168619,7 +168482,7 @@
    "News12 | Bronx",
    "News12 | Brooklyn"
   ],
-  "pot": 58,
+  "pot": 54,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -168840,7 +168703,7 @@
    "My Edmonds News",
    "NewsBreak: Local News & Alerts"
   ],
-  "pot": 70,
+  "pot": 66,
   "proven": true,
   "sent": null,
   "size": 6,
@@ -168868,7 +168731,7 @@
    "My Edmonds News",
    "NewsBreak: Local News & Alerts"
   ],
-  "pot": 43,
+  "pot": 39,
   "proven": false,
   "sent": null,
   "size": 4,
@@ -168896,7 +168759,7 @@
    "My Edmonds News",
    "NewsBreak: Local News & Alerts"
   ],
-  "pot": 66,
+  "pot": 62,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -168922,7 +168785,7 @@
    "My Edmonds News",
    "NewsBreak: Local News & Alerts"
   ],
-  "pot": 60,
+  "pot": 56,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -168948,7 +168811,7 @@
    "My Edmonds News",
    "NewsBreak: Local News & Alerts"
   ],
-  "pot": 55,
+  "pot": 51,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -168976,7 +168839,7 @@
    "My Edmonds News",
    "NewsBreak: Local News & Alerts"
   ],
-  "pot": 60,
+  "pot": 56,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -169136,33 +168999,6 @@
   "us": 2,
   "visual": 1,
   "visual_what": "map and photos",
-  "war": false
- },
- "southern-california-earthquakes-dec-2026": {
-  "angle": "Magnitude 2.7 Earthquake Registered Near Manhattan Beach, California",
-  "event": true,
-  "first": "2026-12-16T10:51:15+00:00",
-  "first_seen": "2026-12-17T10:38:38+00:00",
-  "fresh": true,
-  "last_dev": "2026-12-16T10:51:15+00:00",
-  "last_seen": "2026-12-17T10:38:38+00:00",
-  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOWcwd1dWRHRkb3RwZTBkVjk5T0dhYmNqMnhwa2g2OFhfaW5ZUDBWSGpDc3VDX1lpLWlaUDVISjRJX3AwUnhEMWd3NDRpVmxvQnBUWVZPWVA0RU9pQ3BXWXdXSEc5VnhJdWJOLWgxZEZ4TTNpNTl2RnNUZlVjQnBFWDlGdVY2ZnprcmRWMnJub3FXY2xqbXpzckp1VktReDNuZlctdDRyNUFoT1RyMUVjLXZUcVFMc1NR?oc=5",
-  "niche": "DISASTER",
-  "one_line": "A series of minor earthquakes ranging from magnitude 2.4 to 2.7 are registered near Manhattan Beach and Newport Beach in Southern California.",
-  "outlets": [
-   "Howl.Link",
-   "Press Telegram",
-   "Sacramento Bee"
-  ],
-  "pot": 0,
-  "proven": false,
-  "sent": null,
-  "size": 4,
-  "title": "Earthquake of magnitude 2.7 registered near Manhattan Beach, Calif. on Dec. 16",
-  "topic": "Southern California minor earthquakes",
-  "us": 2,
-  "visual": 0,
-  "visual_what": "seismograph data map",
   "war": false
  },
  "southern-california-earthquakes-los-angeles": {
@@ -169345,7 +169181,7 @@
    "bsinews.id",
    "cwibc.co.id"
   ],
-  "pot": 64,
+  "pot": 60,
   "proven": true,
   "sent": null,
   "size": 7,
@@ -169426,7 +169262,7 @@
    "Sun Sentinel",
    "The Canberra Times"
   ],
-  "pot": 19,
+  "pot": 15,
   "proven": false,
   "sent": null,
   "size": 4,
@@ -170148,18 +169984,18 @@
   "ytc_at": "2026-12-20T09:41:58+00:00"
  },
  "spacex-starship-flight-16": {
-  "angle": "SpaceX Starship Flight 16: Historic Double Catch Attempt",
+  "angle": "SpaceX Starship Flight 16: Historic first full catch of Super Heavy booster",
   "event": true,
   "first": "2026-12-16T23:42:13+00:00",
   "first_seen": "2026-12-18T00:54:13+00:00",
   "fresh": true,
   "last_dev": "2026-12-16T23:42:13+00:00",
-  "last_seen": "2026-12-22T09:43:25+00:00",
-  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZjJWemYtY19kbTkyUkdDX1pudE45Zm1OeVF1eVdoX1EwMnJRS0V4OVhFYWtJcTlUcVpobktmYlNSaUNhZzY1V0RBRVFKYlJZX21kWkZhLXBsUjFndHdVR05ZaTE3ekFLVlBES3pSSXk3SUNQTGU1bk5SM0RyZWdYU0xDR19jR0VNcktKZE9KVkl3djByZXBQbUYyZm80bFozVVRkZkNCeTZzdWlLNG1B?oc=5",
-  "next": "NTSB or SpaceX post-flight analysis",
-  "next_date": "2027-01-22",
+  "last_seen": "2026-12-22T10:42:29+00:00",
+  "link": "https://youtu.be/p4PIplDxSOo",
+  "next": "post-flight analysis",
+  "next_date": "2026-12-23",
   "niche": "SPACE",
-  "one_line": "SpaceX successfully launched Starship Flight 16 and attempted a historic double catch of the ship and booster.",
+  "one_line": "SpaceX successfully launched Starship Flight 16 and achieved a historic first full catch of the Super Heavy booster.",
   "outlets": [
    "ABC News - Breaking News, Latest News and Videos",
    "ABC13 Houston",
@@ -170234,11 +170070,11 @@
   "proven": true,
   "sent": null,
   "size": 10,
-  "title": "Here's how to watch as SpaceX attempts Starship 'double catch' today",
-  "topic": "SpaceX Starship Flight 16",
+  "title": "Blastoff! SpaceX Launches Starship Flight 16, Catches V3 Super Heavy Booster for first time",
+  "topic": "SpaceX Starship launch",
   "us": 2,
   "visual": 3,
-  "visual_what": "booster catch video",
+  "visual_what": "booster catch footage",
   "war": false,
   "yt_best": {
    "channel": "Associated Press",
@@ -170348,11 +170184,12 @@
  },
  "spacex-starship-flight-16-double-catch": {
   "angle": "SpaceX Aims For Historic Double-Stage Catch on Starship Flight 16",
+  "dup_of_sent": true,
   "event": true,
   "first": "2026-12-18T11:05:00+00:00",
   "first_seen": "2026-12-19T09:19:25+00:00",
   "fresh": true,
-  "last_dev": "2026-12-18T11:05:00+00:00",
+  "last_dev": "2026-12-22T10:42:29+00:00",
   "last_seen": "2026-12-20T21:23:32+00:00",
   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVE5ac213ZzZGNXJDVjNhUmdsLWdwTUZjVC1Ka0hUT21WaUhXTVNLSkxKNVE1WFNpQkxlVnJST1F6TmlYMTBsMHJLOS1hakJKZEdvWU9mU1RHM2gzOVRCRDNyektvQjVvM0JmTzJtaE1LazBlY254aG5SM1A2MGI0TmVuSU5QOTI5Y2JOYUlkSVJMZHUxS05FQ0ZkeFJhazlRaUUyZEpnNNIBtwFBVV95cUxPMWdJb0Zpb1BEWVhtaHZRQ0FoTmFUMmh5SWJGcFRLTlRjMmFYb3dFdS1fTmlaZ2tjS091VzJwNVNwRmRkRjJ4WEIxN0dWLW5FcU9FOHFOM1BaOXptc0hqV254SHkxS3RqcXBJVnUybEFubzdMZW56TjdaOXBmQU1kcGQyVmprajFlbHZGbFl4dkRaMXVfTzFmeE1NeE5zZmtmb1BSd3ZpWlZ5ajBNRlpSMXMzV2Rldzg?oc=5",
   "next": "Next Starship flight test",
@@ -172753,7 +172590,7 @@
    "Space",
    "Springfield News-Leader"
   ],
-  "pot": 21,
+  "pot": 17,
   "proven": false,
   "sent": null,
   "size": 1,
@@ -172790,7 +172627,7 @@
    "The Tennessean",
    "Yahoo"
   ],
-  "pot": 21,
+  "pot": 17,
   "proven": false,
   "sent": null,
   "size": 1,
@@ -172820,7 +172657,7 @@
    "PhillyBurbs",
    "Springfield News-Leader"
   ],
-  "pot": 15,
+  "pot": 11,
   "proven": false,
   "sent": null,
   "size": 0,
@@ -172974,7 +172811,7 @@
    "www.marketscreener.com",
    "www.suaralandak.co.id"
   ],
-  "pot": 23,
+  "pot": 19,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -173854,19 +173691,19 @@
   }
  },
  "sudan-gold-mine-collapse": {
-  "angle": "Gold mine collapse in Sudan kills at least 30",
+  "angle": "Sudan gold mine collapse kills at least 43, injures 47",
   "cap_skipped": "2026-12-21T15:18:43+00:00",
   "event": true,
   "first": "2026-12-21T13:34:50+00:00",
   "first_seen": "2026-12-21T15:18:43+00:00",
   "fresh": true,
   "last_dev": "2026-12-21T13:59:42+00:00",
-  "last_seen": "2026-12-22T10:13:20+00:00",
-  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOazloQWd6cHcyQ3k2MkRONEdueHE2OHl2R2hBU3NvNUVzZlRkVVJnNExUU2tEeDQ5TDJEMkVtRlJtNDU0eEcyZ1U4cjRjV19mZnZEYXBJNFJpT3dHWkhTdEhDd1NVcWRfQk9Fc3RIOUNxZVhqSHhaRzcxelVMc2pzQzhkWkVodk5jTk9ZWDZQLUFLczUxOUHSAZsBQVVfeXFMUElpX2pjWXcwNUduNnRtZWZYa1VTT2JhWEUyS1RkYUdEZXE4bGd0YXBvVkk4eThhbnY3WnRrTFRxWE94SExoTm5uY1VFX21tbDhUWEtETnlXTWNtQVlXTF9yMXNYZ1VLVW9VZUNiM3RtUHhNaG9kbEVXSEFXTHl1WnZCcnpmRndJM1I1YXdsQzlZMzhyZGdMOXd4SlU?oc=5",
-  "next": "Final recovery report",
-  "next_date": "2026-12-25",
+  "last_seen": "2026-12-22T10:42:29+00:00",
+  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQa3ZVeDdmRHF6R1RFOGh3TTAyWlUyeWNFbERBWWNwelNkMzJrQ2ZMWk5xMHkzbnVOeC1oYTIyMEhLQnNCVmhRU0VSLWxLZFVSMUJTR2MyS2ZYUEhuMFdGRWM1UktFZndTVGZFMzVON1ViUG42YU4wQUR4dUtRWXdVWk5UaVdUWHhIQldFQU5zTnJhdw?oc=5",
+  "next": "recovery operations",
+  "next_date": "2026-12-23",
   "niche": "ENG",
-  "one_line": "At least 30 people were killed in a gold mine collapse in Sudan.",
+  "one_line": "At least 43 people were killed and 47 injured in a gold mine collapse in eastern Sudan.",
   "outlets": [
    "3News",
    "AL.com",
@@ -173888,6 +173725,7 @@
    "Island.lk",
    "Latest news from Azerbaijan",
    "Mehr News Agency",
+   "Middle East Monitor",
    "Mining.com",
    "Mining.com.au",
    "MiningMX",
@@ -173921,11 +173759,11 @@
   "proven": false,
   "sent": null,
   "size": 8,
-  "title": "Sudan gold mine collapse kills at least 30 people",
-  "topic": "Sudan gold mine collapse",
+  "title": "More than 30 gold miners killed by collapse in eastern Sudan",
+  "topic": "Sudan mine disaster",
   "us": 1,
   "visual": 2,
-  "visual_what": "mine site photos",
+  "visual_what": "rescue scene",
   "war": false
  },
  "sudan-gold-mine-collapse-30-dead": {
@@ -174680,7 +174518,7 @@
    "AOL.com",
    "New York Post"
   ],
-  "pot": 56,
+  "pot": 52,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -174800,7 +174638,7 @@
    "Patch",
    "cbs8.com"
   ],
-  "pot": 56,
+  "pot": 52,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -174940,7 +174778,7 @@
    "VINnews",
    "WKOW"
   ],
-  "pot": 66,
+  "pot": 62,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -175276,7 +175114,7 @@
    "NewsBreak: Local News & Alerts",
    "RNZ"
   ],
-  "pot": 56,
+  "pot": 52,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -175742,33 +175580,6 @@
   "visual_what": "crash scene",
   "war": false
  },
- "survivor-51-finale": {
-  "angle": "Survivor 51 Season Finale Live Updates and Recap",
-  "event": false,
-  "first": "2026-12-17T00:37:00+00:00",
-  "first_seen": "2026-12-17T10:38:38+00:00",
-  "fresh": true,
-  "last_dev": "2026-12-17T00:37:00+00:00",
-  "last_seen": "2026-12-17T10:38:38+00:00",
-  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQaWl1RW84NXhyR2gwMExLTHVMT0hmaW5ZcXVFVE9DZUxXMWVwNEdtOWF3T2RqSzVXam83YlNET09XVzB3dVZmaHBqNGdNSEs5cGlnQlVJdW9GdTBuTFYzZlM2T1gwTW1yTUNSbkc4ZmpRZXlvSW14R1dYVmxVR3ZZSGhTSmxLMU42cGxTNUVyYmpzUHJTMmdQRA?oc=5",
-  "niche": "VIRAL",
-  "one_line": "The Survivor 51 season finale airs following a dominant season performance.",
-  "outlets": [
-   "Entertainment Weekly",
-   "Milwaukee Journal Sentinel",
-   "Wausau Daily Herald"
-  ],
-  "pot": 12,
-  "proven": false,
-  "sent": null,
-  "size": 4,
-  "title": "‘Survivor 51’ finale recap: A dominant performance for the ages",
-  "topic": "Survivor 51 finale",
-  "us": 2,
-  "visual": 2,
-  "visual_what": "show clips",
-  "war": false
- },
  "survivor-51-ori-jean-charles-sia-award": {
   "angle": "Sia Awards Survivor 51 Castaway Ori Jean-Charles $100,000",
   "event": true,
@@ -175927,7 +175738,7 @@
    "AOL.com",
    "New York Post"
   ],
-  "pot": 56,
+  "pot": 52,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -176096,7 +175907,7 @@
    "Britannica",
    "miloter.com"
   ],
-  "pot": 20,
+  "pot": 16,
   "proven": false,
   "sent": null,
   "size": 3,
@@ -176122,7 +175933,7 @@
    "Britannica",
    "miloter.com"
   ],
-  "pot": 9,
+  "pot": 5,
   "proven": false,
   "sent": null,
   "size": 3,
@@ -176148,7 +175959,7 @@
    "Britannica",
    "miloter.com"
   ],
-  "pot": 3,
+  "pot": 0,
   "proven": false,
   "sent": null,
   "size": 2,
@@ -176183,41 +175994,6 @@
   "us": 2,
   "visual": 0,
   "visual_what": "political statements",
-  "war": false
- },
- "tallmadge-emergency-plane-landing": {
-  "angle": "Flight Student And Instructor Walk Away From Emergency Road Landing",
-  "event": true,
-  "first": "2026-12-16T14:36:09+00:00",
-  "first_seen": "2026-12-17T04:40:20+00:00",
-  "fresh": true,
-  "last_dev": "2026-12-16T14:36:09+00:00",
-  "last_seen": "2026-12-17T10:38:38+00:00",
-  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTm1LS3NqVEVNbkQ0OHFGdndpNWZ2aDlnNWFEMXBxVE5tWGRGUWVweUFFNnEtWlBvNU1HRW1yYW1LaVloSDRrWkEzWEVqbWVxNHU1OEtlSXAweUFaSjl5V0VzXzJuZlVhcjY0TW4xZ0NxNkpwQUpxZU95MHpXbGZ1dDY1eHRvaFZsaWtvOXk3WdIBlAFBVV95cUxOR2NzaG9zc2VJSW9JVU5IZzlWMDV6TlVCTlE1TUwzNmVlSS1GdURVVW9oSjA1VDBrb0xadUhhdllhV2JmNGpLa0JEZVE0Z2g2R3NuZW5FMUFLOFQtekRyaDM5cFlWbVJ2ZWxVZTV6d3E0bF9UcFU1VFJZdjVlVEdMN0J0d195T1RJNG5yYjJUVGw1RWVt?oc=5",
-  "next": "FAA preliminary incident report",
-  "next_date": "2027-01-05",
-  "niche": "FLIGHT",
-  "one_line": "A student pilot and instructor walked away uninjured after making an emergency landing on a Tallmadge road and front yard.",
-  "outlets": [
-   "Akron Beacon Journal",
-   "Centre Daily Times",
-   "Cleveland 19 News",
-   "Cleveland.com",
-   "FOX 8 News",
-   "NewsBreak: Local News & Alerts",
-   "WKYC",
-   "Yahoo",
-   "wkbn.bsky.social"
-  ],
-  "pot": 26,
-  "proven": false,
-  "sent": null,
-  "size": 6,
-  "title": "Student pilot, instructor walk away from emergency plane landing",
-  "topic": "Tallmadge emergency plane landing",
-  "us": 2,
-  "visual": 3,
-  "visual_what": "Plane in front yard",
   "war": false
  },
  "tallmadge-ohio-emergency-plane-landing": {
@@ -176595,7 +176371,7 @@
    "News9live",
    "Open Magazine"
   ],
-  "pot": 39,
+  "pot": 35,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -176626,7 +176402,7 @@
    "Open Magazine",
    "The Logical Indian"
   ],
-  "pot": 45,
+  "pot": 41,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -177150,10 +176926,10 @@
   "first_seen": "2026-12-22T09:13:50+00:00",
   "fresh": true,
   "last_dev": "2026-12-21T11:55:20+00:00",
-  "last_seen": "2026-12-22T10:13:20+00:00",
+  "last_seen": "2026-12-22T10:42:29+00:00",
   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTEhoVENsOGpWRnRZSG4zWDhmSERHZW91ekNWLXZLMHA4ZDVXYUExSThQQ2U5Y2ZvUGhnRGE3ZXRFano0T1U3OGJPU3RaQkxuMzUwNXMxU3plZkUyQ0U0ZUJhRXJDMjFYQ1paUDEzWF9RS1ExVUtRbUNOdmQtZi1naEgtRQ?oc=5",
   "niche": "BOAT",
-  "one_line": "All 23 crew members were rescued after an engine room fire broke out on the tanker Raon Teresa in the Indian Ocean.",
+  "one_line": "All 23 crew members were rescued from the tanker Raon Teresa after an engine room fire in the Indian Ocean.",
   "outlets": [
    "Data Portuaria",
    "gCaptain"
@@ -177166,7 +176942,7 @@
   "topic": "Tanker Raon Teresa fire",
   "us": 1,
   "visual": 2,
-  "visual_what": "burning tanker",
+  "visual_what": "rescue footage",
   "war": false
  },
  "tanker-raon-teresa-indian-ocean-fire": {
@@ -178212,7 +177988,7 @@
    "NewsCord",
    "Yen News"
   ],
-  "pot": 39,
+  "pot": 35,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -178240,7 +178016,7 @@
    "Ghana News Agency",
    "Yen News"
   ],
-  "pot": 39,
+  "pot": 35,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -179277,7 +179053,7 @@
    "NewsBreak: Local News & Alerts",
    "Sports Illustrated"
   ],
-  "pot": 35,
+  "pot": 31,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -179305,7 +179081,7 @@
    "BroBible",
    "NewsBreak: Local News & Alerts"
   ],
-  "pot": 35,
+  "pot": 31,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -179459,6 +179235,35 @@
   "us": 0,
   "visual": 2,
   "visual_what": "island rescue operation",
+  "war": false
+ },
+ "thailand-migrant-trafficking-probe": {
+  "angle": "240 migrants found on Thai islands in human trafficking probe",
+  "event": true,
+  "first": "2026-12-21T12:07:37+00:00",
+  "first_seen": "2026-12-22T10:42:29+00:00",
+  "fresh": true,
+  "last_dev": "2026-12-21T12:07:37+00:00",
+  "last_seen": "2026-12-22T10:42:29+00:00",
+  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeEZSTXJWUjl2djRhcklwV0ozeVVsNURIQWN3Q2w4aHNtek1DN3dBeGFsMnVTVHRhU2Y1SkpWaHJvQWpLaE5ZX1R0aXpEMnBrbW92MGljWl8wRGtDdVBwd1BMYUxQLTJRVGdLdGlkaEdfYldfa0MteDNXLUdsakpmVlRMbXgzRnRQX3JsVFRzeks0MFN4UmQzTjBFQ2VrNll6MS1Vb281VWZOc3VadVNOWjJ5Q19rdw?oc=5",
+  "next": "Police investigation findings",
+  "next_date": "2026-12-29",
+  "niche": "BOAT",
+  "one_line": "Authorities found 240 migrants on uninhabited islands off Thailand as part of a human trafficking investigation.",
+  "outlets": [
+   "Euronews.com",
+   "Facebook",
+   "Tempo.co English"
+  ],
+  "pot": 39,
+  "proven": false,
+  "sent": null,
+  "size": 5,
+  "title": "Thailand finds 240 migrants on uninhabited islands amid human trafficking probe",
+  "topic": "Thailand migrant trafficking",
+  "us": 0,
+  "visual": 2,
+  "visual_what": "migrant camp footage",
   "war": false
  },
  "thailand-migrants-found-island-trafficking": {
@@ -183298,7 +183103,7 @@
    "CBS News",
    "WPLG Local 10"
   ],
-  "pot": 19,
+  "pot": 15,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -183996,36 +183801,6 @@
   "us": 2,
   "visual": 1,
   "visual_what": "documentary clips",
-  "war": false
- },
- "trump-gold-coins-auction": {
-  "angle": "Trump-Engraved Gold Coins Sell for $7.6 Million at Auction",
-  "event": false,
-  "first": "2026-12-17T04:34:53+00:00",
-  "first_seen": "2026-12-17T08:05:35+00:00",
-  "fresh": true,
-  "last_dev": "2026-12-17T04:34:53+00:00",
-  "last_seen": "2026-12-17T10:38:38+00:00",
-  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPN0duTG5lMXlGSldIMGdSYTFscGF2cl9fdC1pb29QTEhIQVN2cFlWQ3hvLURZS1hmVFdic2VicDA1Ym9mdHJlZEs5S0dzcmJGb3ZsX3BvLWJPNE1QMmlGX3dLQTdRLUIyMEhWZXZmTUpkSEJDcjBfVjFaR1JCUU1mdDRXaUZIb0tuemtwN2VRWEc1NEtSYmlXZWRtYkNzYXhE?oc=5",
-  "niche": "MONEY",
-  "one_line": "Forty-seven limited-edition Trump-engraved gold coins minted for the US 250th anniversary sell at auction for $7.6 million.",
-  "outlets": [
-   "AOL.com",
-   "The Daily Beast",
-   "The Washington Post",
-   "Yahoo Finance",
-   "news.sbs.co.kr",
-   "매일경제"
-  ],
-  "pot": 17,
-  "proven": false,
-  "sent": null,
-  "size": 5,
-  "title": "47 limited-edition Trump gold coins sold at auction for more than their face value of $2K each. Where does the money go?",
-  "topic": "Trump gold coins auction",
-  "us": 2,
-  "visual": 1,
-  "visual_what": "gold coin photos",
   "war": false
  },
  "trump-gop-epstein-files-veto": {
@@ -187593,40 +187368,6 @@
   "visual_what": "court photos",
   "war": false
  },
- "uk-terrorist-royal-family-plot": {
-  "angle": "UK Man Who Planned Mass-Casualty Attacks and to 'Behead' Royal Family Jailed for 20 Years",
-  "event": true,
-  "first": "2026-12-16T15:07:16+00:00",
-  "first_seen": "2026-12-17T10:38:38+00:00",
-  "fresh": true,
-  "last_dev": "2026-12-16T15:07:16+00:00",
-  "last_seen": "2026-12-17T10:38:38+00:00",
-  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQU5TU3NXbGtLTDI5VFF4WWk0Ykd5cUphYU5zVkY0cVZsUnlYLWVmOTVFakFSSkdEZ0ZqQy1abHFTSkdNejl2LWkzYWRua2hUYzc5SnFPVmdUc2YtVUFGMGVxMHJxRkNVTW54a3p4UHBJSE5ZVHdwRHZSM0ZaTTF0cDNWanFqMmJ6bzFla2RZUXBFbUhiX2xUMHJydWR0TTlIT3N1UGJrTHJ3SF91eTNpQTZfdEFnRFZoXzdDTk9Rd1R4dw?oc=5",
-  "niche": "CRIME",
-  "one_line": "A lone-wolf terrorist who plotted mass-casualty attacks and threatened to behead members of the British Royal Family was sentenced to 20 years in prison.",
-  "outlets": [
-   "AP News",
-   "Internazionale",
-   "LBC",
-   "MKFM",
-   "Sky News",
-   "The Jerusalem Post",
-   "The Straits Times",
-   "WION",
-   "nobullsnews.com",
-   "شبكة تواصل الإخبارية"
-  ],
-  "pot": 11,
-  "proven": false,
-  "sent": null,
-  "size": 7,
-  "title": "Terrorist who planned mass casualty attack and wrote he would 'behead' Royal Family jailed",
-  "topic": "UK terrorist jailed for royal family plot",
-  "us": 0,
-  "visual": 2,
-  "visual_what": "court exterior",
-  "war": false
- },
  "ukraine-russia-overnight-attacks-blackouts": {
   "angle": "Overnight Attacks Kill 1 and Cause Blackouts Across Ukraine and Russia",
   "event": true,
@@ -188189,7 +187930,7 @@
    "EADaily",
    "breaking.skyfleet.blue"
   ],
-  "pot": 33,
+  "pot": 29,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -188217,7 +187958,7 @@
    "EADaily",
    "breaking.skyfleet.blue"
   ],
-  "pot": 22,
+  "pot": 18,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -188273,7 +188014,7 @@
    "NewsBreak: Local News & Alerts",
    "WJLA"
   ],
-  "pot": 60,
+  "pot": 56,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -188301,7 +188042,7 @@
    "NewsBreak: Local News & Alerts",
    "WJLA"
   ],
-  "pot": 60,
+  "pot": 56,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -188886,7 +188627,7 @@
    "WJLA",
    "Yahoo News New Zealand"
   ],
-  "pot": 48,
+  "pot": 44,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -188915,7 +188656,7 @@
    "WJLA",
    "Yahoo News New Zealand"
   ],
-  "pot": 37,
+  "pot": 33,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -191093,7 +190834,7 @@
    "MSN",
    "NewsCord"
   ],
-  "pot": 54,
+  "pot": 50,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -191413,40 +191154,44 @@
   "war": false
  },
  "us-winter-storm-december-2026": {
-  "angle": "Winter Storm Chaos: Seattle Airport Shutdown and Power Outages",
+  "angle": "Winter storm paralyzes travel: Hundreds of thousands without power, Seattle airport chaos",
   "event": true,
-  "first": "2026-12-21T13:06:00+00:00",
+  "first": "2026-12-21T12:49:58+00:00",
   "first_seen": "2026-12-22T07:43:01+00:00",
   "fresh": true,
   "last_dev": "2026-12-22T09:13:50+00:00",
-  "last_seen": "2026-12-22T09:43:25+00:00",
-  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNc0pXV3RnOXBWRHlZMHcwNlY0VEdQSmJjUy1MaTZhdjNQd19MOTBFNTd1eWgwMWJabUNXMngwdTdZLWZkSklYTmdibllCdHQxTlpxTngxb213emgzMnNjcm9sYzgyeEw4UkpmTnlRbG92TDJpX0R0OFI5MnV6Ny1HMXZOLWRHanNRcmJza3pzV2EzWE1YZ3c?oc=5",
-  "next": "Storm landfall in new regions",
+  "last_seen": "2026-12-22T10:42:29+00:00",
+  "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBETzRMLUVSdXJfempMV0JOZVlQYTlZcVlHdGVmS1FGc1FyeVAtUlI2cGFVa1JPYlFWM1ozSVBhZF9mcWp2Z3pLb3pMNWVzNlRMUG4wVDZ6M2pEbms?oc=5",
+  "next": "power restoration updates",
   "next_date": "2026-12-23",
   "niche": "WEATHER",
-  "one_line": "A major winter storm has left hundreds of thousands without power and caused massive travel disruptions across the US.",
+  "one_line": "A massive winter storm has left hundreds of thousands without power and caused widespread travel disruptions across the US.",
   "outlets": [
    "AOL.co.uk",
    "AOL.com",
    "BBC",
    "Big News Network.com",
    "CBS News",
+   "International Business Times",
+   "Jang",
    "NewsBreak: Local News & Alerts",
+   "Radio Jamaica News Online",
    "Sequim Gazette",
    "The Telegram",
    "VOCO News",
    "Yahoo",
-   "cna.al"
+   "cna.al",
+   "www.nampa.org"
   ],
   "pot": 100,
   "proven": true,
   "sent": null,
   "size": 9,
-  "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
-  "topic": "US Winter Storm December 2026",
+  "title": "Hundreds of thousands lose power in US as winter storm threatens Christmas travel",
+  "topic": "US winter storm",
   "us": 2,
   "visual": 3,
-  "visual_what": "snow and travel chaos",
+  "visual_what": "snow chaos footage",
   "war": false,
   "yt_best": {
    "channel": "ABC10",
@@ -192847,7 +192592,7 @@
    "The Times of India",
    "ThePrint"
   ],
-  "pot": 15,
+  "pot": 11,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -192906,7 +192651,7 @@
    "The Times of India",
    "ThePrint"
   ],
-  "pot": 39,
+  "pot": 35,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -194003,7 +193748,7 @@
    "MyNorthwest.com",
    "The Watchers - Watching the world evolve and transform"
   ],
-  "pot": 94,
+  "pot": 90,
   "proven": true,
   "sent": null,
   "size": 8,
@@ -194182,6 +193927,43 @@
    "views": 252652,
    "vph": 17109,
    "x": 73
+  }
+ },
+ "washington-state-power-outages": {
+  "angle": "Hundreds of thousands remain without power in Washington after winter storm",
+  "event": true,
+  "first": "2026-12-21T13:48:28+00:00",
+  "first_seen": "2026-12-22T10:42:29+00:00",
+  "fresh": true,
+  "last_dev": "2026-12-21T13:48:28+00:00",
+  "last_seen": "2026-12-22T10:42:29+00:00",
+  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBGZlpNcHVNUWVZOEgxQk1rX05aaTJiSTgyTWlma0Y4RVZCQ2pHQlVRWWdZMy03Rk1pNW5fSVh1U21CNUlMMW5DS25YdHZIUjQxaXkwV0hPQXpQcHM1eVkxRTBxVGhsTjRKVmfSAW9BVV95cUxNRkktVkFyY2x5V0ctMzRmbG5NNjBSZjJrS2pvY21Od0t5TDZ5OG1zNzZOOU9Uajg4OHlJdURuQXN4SjY4Vm10MjlHN0NkR0RyOTJIbFg0aU01VVFfWlA5QkxYUFJ4WjkxQlNWYlNwZ1U?oc=5",
+  "niche": "ENG",
+  "one_line": "Hundreds of thousands of residents in Washington state are without power following a severe winter storm.",
+  "outlets": [
+   "FOX 13 Seattle",
+   "NewsBreak: Local News & Alerts",
+   "Tacoma News Tribune"
+  ],
+  "pot": 82,
+  "proven": true,
+  "sent": null,
+  "size": 8,
+  "title": "WA power outages: Hundreds of thousands still in dark after winter storm hits region",
+  "topic": "Washington power outages",
+  "us": 2,
+  "visual": 2,
+  "visual_what": "storm aftermath",
+  "war": false,
+  "yt_best": {
+   "channel": "FOX 10 Phoenix",
+   "comp": false,
+   "hours": 9.8,
+   "title": "Christmas week snow storm impacts 35 states and cancels 200 Seattle flights | FOX 10 Phoenix",
+   "vid": "rtAs2rnHkDo",
+   "views": 72187,
+   "vph": 7355,
+   "x": 122
   }
  },
  "washington-state-snowstorm-power-outages": {
@@ -195951,7 +195733,7 @@
   "niche": "MONEY",
   "one_line": "The White House is gearing up to deport thousands of Somali refugees, sparking national debate.",
   "outlets": [],
-  "pot": 44,
+  "pot": 40,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -195984,7 +195766,7 @@
   "niche": "OTHER",
   "one_line": "The White House is preparing to deport thousands of Somalis following administration policy shifts.",
   "outlets": [],
-  "pot": 44,
+  "pot": 40,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -196017,7 +195799,7 @@
   "niche": "OTHER",
   "one_line": "The White House prepares to deport thousands of Somali nationals.",
   "outlets": [],
-  "pot": 44,
+  "pot": 40,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -196050,7 +195832,7 @@
   "niche": "OTHER",
   "one_line": "The Trump administration's plans to deport thousands of Somali refugees sparks backlash and debate.",
   "outlets": [],
-  "pot": 44,
+  "pot": 40,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -196083,7 +195865,7 @@
   "niche": "OTHER",
   "one_line": "The White House prepared to deport thousands of Somali refugees, sparking widespread debate and protests.",
   "outlets": [],
-  "pot": 44,
+  "pot": 40,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -196116,7 +195898,7 @@
   "niche": "OTHER",
   "one_line": "The Trump administration cleared the way to pursue the deportation of thousands of Somali refugees, sparking backlash.",
   "outlets": [],
-  "pot": 33,
+  "pot": 29,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -197921,7 +197703,7 @@
    "Yahoo",
    "gadget.qoo10.co.id"
   ],
-  "pot": 45,
+  "pot": 41,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -197951,7 +197733,7 @@
    "The Hill",
    "Yahoo"
   ],
-  "pot": 39,
+  "pot": 35,
   "proven": false,
   "sent": null,
   "size": 4,
@@ -197978,7 +197760,7 @@
    "The Hill",
    "Yahoo"
   ],
-  "pot": 39,
+  "pot": 35,
   "proven": false,
   "sent": null,
   "size": 4,
@@ -198008,7 +197790,7 @@
    "Yahoo",
    "gadget.qoo10.co.id"
   ],
-  "pot": 51,
+  "pot": 47,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -198140,38 +197922,6 @@
    "vph": 5324,
    "x": 65
   }
- },
- "woori-bank-sc-first-bank-data-breach": {
-  "angle": "Woori Bank Hit by AI-Driven Hack Exposing 14,000 Records",
-  "event": true,
-  "first": "2026-12-17T04:06:38+00:00",
-  "first_seen": "2026-12-17T10:38:38+00:00",
-  "fresh": true,
-  "last_dev": "2026-12-17T04:06:38+00:00",
-  "last_seen": "2026-12-17T10:38:38+00:00",
-  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBiRlVXUlZvSTFRNlRDMmxxSlBmSEhLYktxbWZyS0hfUkZLdDBzbjNWUndWQ2UxSlE3ajdSNzdJY1J2RGV6NUlUY01ob0w0R1BuVVlJRlZ3WXBhQ010eUttWURObVNRWWtuaTdlemd3?oc=5",
-  "niche": "TECH",
-  "one_line": "South Korea's Woori Bank and SC First Bank suffer data breaches exposing personal records of thousands of customers and employees.",
-  "outlets": [
-   "BigGo Finance",
-   "Chosunbiz",
-   "news.sbs.co.kr",
-   "뉴스웍스",
-   "매일경제",
-   "아시아경제",
-   "재경일보",
-   "헤럴드경제"
-  ],
-  "pot": 0,
-  "proven": false,
-  "sent": null,
-  "size": 6,
-  "title": "SC First Bank Suffers Data Breach, Compromising Information of 236 Online Banking Customers",
-  "topic": "Woori Bank and SC First Bank data breach",
-  "us": 0,
-  "visual": 0,
-  "visual_what": "cybersecurity graphics",
-  "war": false
  },
  "wordle-accidents-measles-dec-2026": {
   "angle": "Wordle Hints, Measles Updates and Weekly Accidents",
@@ -198327,48 +198077,6 @@
   "us": 0,
   "visual": 0,
   "visual_what": "seismic map data",
-  "war": false
- },
- "world-of-warcraft-forever-delay": {
-  "angle": "World of Warcraft Delays Major Eclipse Update",
-  "event": false,
-  "first": "2026-12-16T10:59:00+00:00",
-  "first_seen": "2026-12-17T10:38:38+00:00",
-  "fresh": true,
-  "last_dev": "2026-12-16T10:59:00+00:00",
-  "last_seen": "2026-12-17T10:38:38+00:00",
-  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTFc1S0NoaHpkX1VBRzZHQ1hyWTFSeGFha25td2VXZE5Na0RLZzZSNnFjTWZ0blFNeUg2UUwzQ0VBN0U1ZnpTVWkwQVd3X1NHVUNqakJHbFVGY1N0RzYyMzNCaXZEZkRNenBPRU82TmF1Vmt0dVlWRVlKQzFtOWtqQmFoY0V0Z1pNel9sQmt3?oc=5",
-  "next": "Patch launch",
-  "next_date": "2027-02-04",
-  "niche": "TECH",
-  "one_line": "World of Warcraft delays its major Eclipse update and Forever Hardcore ruleset to February following patch problems.",
-  "outlets": [
-   "Bergen Record",
-   "Blizzard News",
-   "Cleveland.com",
-   "Detroit Free Press",
-   "Facebook",
-   "Happy Gamer",
-   "IndyStar",
-   "International Business Times",
-   "PhillyBurbs",
-   "Springfield News-Leader",
-   "The Journal News | lohud.com",
-   "The Oklahoman",
-   "The Union Star",
-   "USA Today",
-   "Volcano Discovery",
-   "WKYC"
-  ],
-  "pot": 0,
-  "proven": false,
-  "sent": null,
-  "size": 1,
-  "title": "WoW: Forever Hotfixes - December 16, 2026 — World of Warcraft",
-  "topic": "World of Warcraft patch delay",
-  "us": 1,
-  "visual": 0,
-  "visual_what": "patch notes",
   "war": false
  },
  "world-of-warcraft-updates": {
@@ -198660,7 +198368,7 @@
   "niche": "CRIME",
   "one_line": "A man who spent 23 years in jail after being framed by a detective is one of 17 to receive a $260 million settlement.",
   "outlets": [],
-  "pot": 66,
+  "pot": 62,
   "proven": true,
   "sent": null,
   "size": 8,
@@ -198763,7 +198471,7 @@
   "niche": "CRIME",
   "one_line": "Seventeen men who spent decades in prison after being framed by a detective will receive a $260 million settlement.",
   "outlets": [],
-  "pot": 68,
+  "pot": 64,
   "proven": true,
   "sent": null,
   "size": 7,
