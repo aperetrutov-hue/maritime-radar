@@ -3506,21 +3506,23 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-22T01:24:46+00:00",
-  "brk_score": 10,
+  "brk_at": "2026-12-22T14:28:02+00:00",
+  "brk_score": 20,
   "eff": 10,
   "first_seen": "2026-12-22T01:24:46+00:00",
   "headlines": [
    "‘Serious injuries’ reported in crash on Route 9 in Berlin",
    "One dead after crash on Route 9 in Berlin",
-   "‘Serious injuries’ reported in tanker crash on Route 9 in Berlin"
+   "‘Serious injuries’ reported in tanker crash on Route 9 in Berlin",
+   "East Hartford Man Killed In Berlin Crash Involving Tractor-Trailer: State Police",
+   "1 dead after tanker crash on Route 9 in Berlin"
   ],
   "hot": null,
-  "last_seen": "2026-12-22T13:49:26+00:00",
+  "last_seen": "2026-12-22T14:28:02+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTS1JYm9tcGd2TkNqZnNsRGV3M3o1RHVvTGtUOGF6SGo2RE4zU2hYRGx5NnZITHJTMGt6UXh3NGhzMW01c2h1RFdmVmVoNHFGdWJubmdhTVpPcE5YS21RSmtsQ0Z2NHdlNFVvaFJNRVJpRWVDbktqSVlrbnJ4R0pBcmpGRV9GQ1ByQjkzampscXhRZkYzM3pV0gGfAUFVX3lxTE1FR1V0ekR4OXBxV0t5U1Fxdm91aEtieFpoRVN1LS1vcmo4UW5iQVVFZ2NaTmZHWlNiV2xnNXdaWXFqSEpwY3F3cDNsVEprN2xqdU5IUUVlV2R2SkJkb2dtcWlVVUdvZ0hkdk9Wb2w3WFIwQU9ERzhybF94RkMxSjJndFE3Q2xldUtmY1dOd0RjU19DaGdxTnlHVzNvZWczNA?oc=5",
-   "published": "2026-12-22T12:57:24+00:00",
-   "title": "One dead after crash on Route 9 in Berlin"
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQME1KT2djRGR6SEh5dTZHTUNzYlFGU0JQWUg0Y3hPMUlSb1RxMkp4Z0daQXVFVW1xME9UMHpuREctNUkzVEducHFoQjRUeFNLc09tQ0FESE50VjM0bFIwdW8wUGJsTUxBZHpsS05aX2JGZ3doa3E5U3ZZaGFYY2hhUjlLaVZaa0ZvQVBUdUE2Qy11azBiOG91cUpDbzhfYmhtM2JIcncxTVJINkhsZm5NNERkd9IByAFBVV95cUxPT1plbFVnd0ZYTzFwa0tDazJ6QmtCMnkxYjJxWS1FTzBtNGVHV19JSGZqakFTdzc4QVhkd1Z0dmVjWlM2c1ZMWlNFUG9aY0w5ZkFJNTBvN0xLclUtUTNzX3ZZZnA2bm1VamlWQTFyZTZPMVZ4dlZ5dFhURDUwMmY0NzV4TlBva3JoZFBVVTZmb2x6Tk9sYTFpOGFNYVB2QTRzdHBMZ01rQWZ6bnpGbFFINXlDOXVQdlRTRVZHS0QxNVo4b0J0dW0yQw?oc=5",
+   "published": "2026-12-22T13:59:16+00:00",
+   "title": "East Hartford Man Killed In Berlin Crash Involving Tractor-Trailer: State Police"
   },
   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUVdOczFSbDJNWml0NGJkSVA0ZUs5MVpYU3poNEM5UUtHSjBUTEU3T016RlIzTVM0OF9Fc3dOQi1Oc3RTTnpUY0NSaHZQNUxvbDZ4Qmx0UTZwalE2Q3hmbXFSWGhxaWtWaTZIOHpUWHZMb0JBcjg2Z1luQ0hUX1dwQkVNb0dqUTlma05laTFZdUU0OW1CbTJnNHNCU0hBZ3BGRkpKX1hSTTnSAa4BQVVfeXFMT2dLWFZxTmNvdlZKcXZITWM2Q0s1MDY4a19JcTFyLUdWeFl4eTY0cjlsUU1EdDktaWprN2lFM2JSeS1WeXhtaXpoaGpuYm1VNW5GRVYyWm02LWJkeGtTWHBpYmZVaHFVVnp1MHB1dFFBZzhIdUNjNmNYTDY2V3N5ZmppcXJ5TXk2dGFzZG1qOU5taU83aEFUWkFzYnF6UE1nZlNVQnlzVVdEbFlVckNn?oc=5",
   "names": [],
@@ -3530,12 +3532,18 @@
     "published": "2026-12-22T12:57:24+00:00",
     "source": "NBC Connecticut",
     "trade": false
+   },
+   {
+    "published": "2026-12-22T13:59:16+00:00",
+    "source": "Patch",
+    "trade": false
    }
   ],
   "score": 55,
   "sources": [
    "WTNH.com",
-   "NBC Connecticut"
+   "NBC Connecticut",
+   "Patch"
   ],
   "title": "‘Serious injuries’ reported in tanker crash on Route 9 in Berlin",
   "topic": "Route 9 serious crash",
@@ -5056,55 +5064,46 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-22T02:45:27+00:00",
-  "brk_score": 60,
+  "brk_at": "2026-12-22T14:28:02+00:00",
+  "brk_score": 75,
   "eff": 60,
   "first_seen": "2026-12-21T00:01:02+00:00",
   "headlines": [
-   "Boat carrying more than a dozen illegal immigrants lands at popular California surf spot",
    "Boat carrying suspected illegal migrants pulls onto California beach as occupants scramble to shore",
    "Migrant Boat Lands at Pipes Beach in Cardiff-by-the-Sea",
    "19 suspected undocumented immigrants arrested on vessel trying to blend into holiday boat parade near Point Loma",
    "Video shows CBP intercept 31 illegal aliens aboard smuggling boat off California",
-   "Boat Lands at Pipes Beach in Encinitas: What We Know"
+   "Boat Lands at Pipes Beach in Encinitas: What We Know",
+   "California Beach Horror: 'Smuggling Boat' Speeds Through Surfers Before Crashing Ashore | Watch"
   ],
   "hot": null,
-  "last_seen": "2026-12-22T02:45:27+00:00",
+  "last_seen": "2026-12-22T14:28:02+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1mNm42WFpVeE9EX1NMSDg0MVZrYUpITFJXU2NUeFJBRU1WdmlXWXNpTVk3M2JGaU5WZnRhODRzdENQOTdMOUtiaHZ1bEY2RTA5ZGNPbF9B?oc=5",
-   "published": "2026-12-21T21:13:35+00:00",
-   "title": "Video shows CBP intercept 31 illegal aliens aboard smuggling boat off California"
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOLThGeWhEQ3g4VTZCcUlyWmd4M29sUDR5OTNjLXU1TEotUDk5bUd5Z1ZPSndHYk5CWm91d1FHUmoxdTRMcS1OTTEzR1dRMHNENllkTkhqdXRLM3Jla1RzTjhybFJ1bHVUVkdVQlVfb1FNdHA5VFNDNlFwVFRQWEZiQ0NJa3FDNXFBY240azBGZHhRTzdfblpYN3pWVVY2LXZIMTdHMHV1SWpkUHRzakt3Nk9OcElzQ2pKNTd6YnV6ajRpUm1SdHM2eVZleU1HOGlOb0hEZ2paTlNzcXVXak5EOF9DbTBrbGZxbGfSAe8BQVVfeXFMTmhfSXgyem9SX2VrSHlDenN4VUZybkJycFQzNkU0QUJrbmZ6WjBDa0RZQkpRRExhdnZ0a0NJb1M1MThfODRYdFllbXNMSzhzWXE2bDR1REVXQkc3WTFacGdpaXBUNXBvUmRNUERaM21QVzFkNjNraTQ0REZNN3ZYWnJ2V0lhd3hqZU5ZNlFYU3d2VU5LQ0F6UEpEZHJic3o5Si1iTk44NTVXQS1yRkMzNGlWc3k2SmdwSV9zNFViNzAta05oRmdqOXB2MDc3Z085OGI4LVRTNmJ2Z3plYW54ekNFMlVHVUpYQXphc0J0NmM?oc=5",
+   "published": "2026-12-22T14:08:35+00:00",
+   "title": "California Beach Horror: 'Smuggling Boat' Speeds Through Surfers Before Crashing Ashore | Watch"
   },
-  "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQSHBqRFVGc3pWbkpGR2RldkF6Vl9VQ3lrdXd6eGxPSzJRUXE0amx6ZF9kX2dkRTFRdVFtMWp5dkVRdnV6TkZtcmR3Z29IdGM5UE4yR3J6SFlhRi1IZmlLbG1jMnYzRWx5ejdSZ3I1LTUxblpHa0pBZzRmcHpZRkVYVURVQjRvZUJmNkQ0MUJUaW14SGozMUUwMmtOR2ZnY3Y4THl5WV82bHFGRTRCQ1hIZklpakxBWVFSMUUxR1A2Y0tNT2gyR1JIbV9nMzBjb2Vf?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOLThGeWhEQ3g4VTZCcUlyWmd4M29sUDR5OTNjLXU1TEotUDk5bUd5Z1ZPSndHYk5CWm91d1FHUmoxdTRMcS1OTTEzR1dRMHNENllkTkhqdXRLM3Jla1RzTjhybFJ1bHVUVkdVQlVfb1FNdHA5VFNDNlFwVFRQWEZiQ0NJa3FDNXFBY240azBGZHhRTzdfblpYN3pWVVY2LXZIMTdHMHV1SWpkUHRzakt3Nk9OcElzQ2pKNTd6YnV6ajRpUm1SdHM2eVZleU1HOGlOb0hEZ2paTlNzcXVXak5EOF9DbTBrbGZxbGfSAe8BQVVfeXFMTmhfSXgyem9SX2VrSHlDenN4VUZybkJycFQzNkU0QUJrbmZ6WjBDa0RZQkpRRExhdnZ0a0NJb1M1MThfODRYdFllbXNMSzhzWXE2bDR1REVXQkc3WTFacGdpaXBUNXBvUmRNUERaM21QVzFkNjNraTQ0REZNN3ZYWnJ2V0lhd3hqZU5ZNlFYU3d2VU5LQ0F6UEpEZHJic3o5Si1iTk44NTVXQS1yRkMzNGlWc3k2SmdwSV9zNFViNzAta05oRmdqOXB2MDc3Z085OGI4LVRTNmJ2Z3plYW54ekNFMlVHVUpYQXphc0J0NmM?oc=5",
   "names": [],
-  "one_line": "Nineteen suspected undocumented immigrants are arrested on a vessel trying to blend into a holiday boat parade near Point Loma.",
+  "one_line": "A suspected smuggling boat crashed onto a California beach after speeding through a surfing area.",
   "recent": [
    {
-    "published": "2026-12-21T17:41:56+00:00",
-    "source": "Hoodline",
-    "trade": false
-   },
-   {
-    "published": "2026-12-21T21:13:35+00:00",
-    "source": "Fox News",
-    "trade": false
-   },
-   {
-    "published": "2026-12-21T19:59:23+00:00",
-    "source": "Rolling Out",
+    "published": "2026-12-22T14:08:35+00:00",
+    "source": "Times Now",
     "trade": false
    }
   ],
-  "score": 60,
+  "score": 75,
   "sources": [
    "New York Post",
    "Daily Mail",
    "Hoodline",
    "cbs8.com",
    "Fox News",
-   "Rolling Out"
+   "Rolling Out",
+   "Times Now"
   ],
-  "title": "19 suspected undocumented immigrants arrested on vessel trying to blend into holiday boat parade near Point Loma",
+  "title": "California Beach Horror: 'Smuggling Boat' Speeds Through Surfers Before Crashing Ashore | Watch",
   "topic": "Migrant boat lands California",
   "us": true
  },
@@ -5571,32 +5570,38 @@
   "breaking": false,
   "first_seen": "2026-12-22T13:58:48+00:00",
   "headlines": [
-   "Two die at scene in fatal rear end crash in Cancun"
+   "Two die at scene in fatal rear end crash in Cancun",
+   "Viva passengers left behind at Cancun International finally boarding flights for Cuba"
   ],
   "hot": null,
-  "last_seen": "2026-12-22T13:58:48+00:00",
+  "last_seen": "2026-12-22T14:28:02+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdjFfWXJBbnpQemYtd2FzZDlWVFM4SUFZRzg2S2g4cS15VlJ5UFNUMTNqLUFjVnVsUmFfTTA1dWlIUUVjNTVvaXRUdnFiQy1TcmxiUENXUmxYNV8tRXVaeEI0dGZfakJtTG1pMHotVXRmd3FFOUhXd0ZxUG16aEdoSEtYb24tWW9oZXR1NGpPZnM3WTdF?oc=5",
-   "published": "2026-12-22T13:53:20+00:00",
-   "title": "Two die at scene in fatal rear end crash in Cancun"
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNc3pqaU9qWlNCZS1sTUNYZGxiVVFXaXVCanpubzVUcWg3b3psUjJnTUlnc2J6bTU1cEc0MzRXbS1zdHQzdFRsUnY5OXYwWHhjZ2tPVTd4S1ByQ2QyZlJRRVlmSnUxWDNHZ0VSNE9SSFFuaXhQdjl6TEhBbGhBbUhsaDVDNjhEMUg0Y3N6RVltbW9rbGt0VHQzR2JrWk4tWmVBWmdpcV9rTlpfZ3k0VEtsdVpZanJlUU55b0FzekRIamtfclk?oc=5",
+   "published": "2026-12-22T14:22:26+00:00",
+   "title": "Viva passengers left behind at Cancun International finally boarding flights for Cuba"
   },
-  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdjFfWXJBbnpQemYtd2FzZDlWVFM4SUFZRzg2S2g4cS15VlJ5UFNUMTNqLUFjVnVsUmFfTTA1dWlIUUVjNTVvaXRUdnFiQy1TcmxiUENXUmxYNV8tRXVaeEI0dGZfakJtTG1pMHotVXRmd3FFOUhXd0ZxUG16aEdoSEtYb24tWW9oZXR1NGpPZnM3WTdF?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNc3pqaU9qWlNCZS1sTUNYZGxiVVFXaXVCanpubzVUcWg3b3psUjJnTUlnc2J6bTU1cEc0MzRXbS1zdHQzdFRsUnY5OXYwWHhjZ2tPVTd4S1ByQ2QyZlJRRVlmSnUxWDNHZ0VSNE9SSFFuaXhQdjl6TEhBbGhBbUhsaDVDNjhEMUg0Y3N6RVltbW9rbGt0VHQzR2JrWk4tWmVBWmdpcV9rTlpfZ3k0VEtsdVpZanJlUU55b0FzekRIamtfclk?oc=5",
   "names": [],
-  "one_line": "Two people died in a fatal rear-end road collision in Cancun.",
+  "one_line": "Passengers stranded in Cancun are finally boarding flights to Cuba.",
   "recent": [
    {
     "published": "2026-12-22T13:53:20+00:00",
     "source": "Riviera Maya News",
     "trade": false
+   },
+   {
+    "published": "2026-12-22T14:22:26+00:00",
+    "source": "Riviera Maya News",
+    "trade": false
    }
   ],
-  "score": 0,
+  "score": 20,
   "sources": [
    "Riviera Maya News"
   ],
-  "title": "Two die at scene in fatal rear end crash in Cancun",
+  "title": "Viva passengers left behind at Cancun International finally boarding flights for Cuba",
   "topic": "Cancun road crash",
-  "us": false
+  "us": true
  },
  "cannigione-boat-crashes-rocks": {
   "alerted": null,
@@ -36725,32 +36730,39 @@
   "breaking": false,
   "first_seen": "2026-12-22T13:09:34+00:00",
   "headlines": [
-   "Manuel Hernandez expected to plead guilty in deadly Statue of Liberty boat capsizing"
+   "Manuel Hernandez expected to plead guilty in deadly Statue of Liberty boat capsizing",
+   "Captain in tour boat capsizing that killed mother and baby due in court"
   ],
   "hot": null,
-  "last_seen": "2026-12-22T13:09:34+00:00",
+  "last_seen": "2026-12-22T14:28:02+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNkM5bS1mb3drbzJoUDFucTR6aDV5bzVRdjZWVnpSWlYxOXpKMTU0WkI1RGxjNFZsSlRxMlRxdG1jazdXNVZQX1lGYnVTMDVGSENFb0ZIc1hNb1JOcDg4Z05tdmZaRGVJUEhaLXhBY1cyajJacDBsOF8xTnBtcVZFRE13TldQOUN5eUY3ejdYeVdoZ1RtdnFock9nY0xlLXJFNmlzYkdWdlZCRUo5bUHSAbMBQVVfeXFMTll2YXhnM1Y1Zkc4dnAzdWJ4Qk1aNXloZlRjenFZcWcyRm5yQnRVVjZSMldYQlVldFJfMzlvb2wwZTFYMzZ5RUEwWlEzdGQtNkwzdzVmeVZZZUgyNmNCTDFIRGEtWlVBTnJrU29XaWtYNXZNT3FxdDRLbUlUSHh6Smc1Yk5JSFhfWFdCcW9pdjc4MTgwUXdFajZkNWNNejBaUGdLRVVlSkkwVDdQU1ZVOWNFT0E?oc=5",
-   "published": "2026-12-22T10:00:35+00:00",
-   "title": "Manuel Hernandez expected to plead guilty in deadly Statue of Liberty boat capsizing"
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZWliUWM2UUtEc0ZSYjFnVUQ3THFHWTV6ZmlBcm1jVjdRMjlfOGs2T2hzazAwSWpQa2Z6Yy1GSTlnaUFWYVJKUWR5Szk1eFVKdTRDWmFGRFNNdkdVaTgzNVhGVkdSRnppTW1fLWlNcDdIQXVjSllzUjd2NkdvUFlCN3BJbFBBTmJmV0RSb2pDNTZJenZvNU5PT2o1djM0TEtDdEdaazEwV051Z0RsV1hN?oc=5",
+   "published": "2026-12-22T14:15:00+00:00",
+   "title": "Captain in tour boat capsizing that killed mother and baby due in court"
   },
-  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNkM5bS1mb3drbzJoUDFucTR6aDV5bzVRdjZWVnpSWlYxOXpKMTU0WkI1RGxjNFZsSlRxMlRxdG1jazdXNVZQX1lGYnVTMDVGSENFb0ZIc1hNb1JOcDg4Z05tdmZaRGVJUEhaLXhBY1cyajJacDBsOF8xTnBtcVZFRE13TldQOUN5eUY3ejdYeVdoZ1RtdnFock9nY0xlLXJFNmlzYkdWdlZCRUo5bUHSAbMBQVVfeXFMTll2YXhnM1Y1Zkc4dnAzdWJ4Qk1aNXloZlRjenFZcWcyRm5yQnRVVjZSMldYQlVldFJfMzlvb2wwZTFYMzZ5RUEwWlEzdGQtNkwzdzVmeVZZZUgyNmNCTDFIRGEtWlVBTnJrU29XaWtYNXZNT3FxdDRLbUlUSHh6Smc1Yk5JSFhfWFdCcW9pdjc4MTgwUXdFajZkNWNNejBaUGdLRVVlSkkwVDdQU1ZVOWNFT0E?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZWliUWM2UUtEc0ZSYjFnVUQ3THFHWTV6ZmlBcm1jVjdRMjlfOGs2T2hzazAwSWpQa2Z6Yy1GSTlnaUFWYVJKUWR5Szk1eFVKdTRDWmFGRFNNdkdVaTgzNVhGVkdSRnppTW1fLWlNcDdIQXVjSllzUjd2NkdvUFlCN3BJbFBBTmJmV0RSb2pDNTZJenZvNU5PT2o1djM0TEtDdEdaazEwV051Z0RsV1hN?oc=5",
   "names": [
    "Manuel Hernandez"
   ],
-  "one_line": "Manuel Hernandez is expected to plead guilty in connection to the deadly boat capsizing near the Statue of Liberty.",
+  "one_line": "The captain involved in the fatal tour boat capsizing near the Statue of Liberty is appearing in court.",
   "recent": [
    {
     "published": "2026-12-22T10:00:35+00:00",
     "source": "ABC7 New York",
     "trade": false
+   },
+   {
+    "published": "2026-12-22T14:15:00+00:00",
+    "source": "CBS News",
+    "trade": false
    }
   ],
-  "score": 40,
+  "score": 60,
   "sources": [
-   "ABC7 New York"
+   "ABC7 New York",
+   "CBS News"
   ],
-  "title": "Manuel Hernandez expected to plead guilty in deadly Statue of Liberty boat capsizing",
+  "title": "Captain in tour boat capsizing that killed mother and baby due in court",
   "topic": "Statue of Liberty capsizing",
   "us": true
  },
@@ -37171,6 +37183,41 @@
   ],
   "title": "Unmanned 10-foot green kayak found adrift off Suffolk, New York NY",
   "topic": "Unmanned kayak found Suffolk",
+  "us": true
+ },
+ "sunken-meadow-parkway-crash": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-22T14:28:02+00:00",
+  "brk_score": 15,
+  "first_seen": "2026-12-22T14:28:02+00:00",
+  "headlines": [
+   "Sunken Meadow State Parkway closed for crash investigation"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-22T14:28:02+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE96OUpCU29iYjB1cEEtSEVtOUl2cnNRTHJKREJpUk1RbkNXQTZBaHhxUmtuc19EMkk5RElfQ3V4Z2tQMFd2cmNKZXlMYnA3bDVwVlpPSHpXcmJwclVHam1jOWJkLW92SFcySU9paU45QXlqUnhaTUpjRGdR?oc=5",
+   "published": "2026-12-22T13:55:07+00:00",
+   "title": "Sunken Meadow State Parkway closed for crash investigation"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE96OUpCU29iYjB1cEEtSEVtOUl2cnNRTHJKREJpUk1RbkNXQTZBaHhxUmtuc19EMkk5RElfQ3V4Z2tQMFd2cmNKZXlMYnA3bDVwVlpPSHpXcmJwclVHam1jOWJkLW92SFcySU9paU45QXlqUnhaTUpjRGdR?oc=5",
+  "names": [],
+  "one_line": "The Sunken Meadow State Parkway is closed for an investigation into a vehicle collision.",
+  "recent": [
+   {
+    "published": "2026-12-22T13:55:07+00:00",
+    "source": "Newsday",
+    "trade": false
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "Newsday"
+  ],
+  "title": "Sunken Meadow State Parkway closed for crash investigation",
+  "topic": "Parkway crash investigation",
   "us": true
  },
  "sunset-cliffs-missing-swimmer-search": {

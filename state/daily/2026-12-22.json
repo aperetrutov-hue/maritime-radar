@@ -1,5 +1,5 @@
 {
- "ai_calls": 345,
+ "ai_calls": 346,
  "alerts": [],
  "blocked": [
   {
@@ -291,6 +291,11 @@
    "conf": 100,
    "reason": "Military strike on infrastructure and shipping in a conflict zone.",
    "title": "Russia Hits Bridge in Ukraine’s Zaporizhzhia, Cargo Ships, Defense Ministry Says"
+  },
+  {
+   "conf": 85,
+   "reason": "Attack on a commercial vessel in a high-tension maritime region often linked to regional conflict.",
+   "title": "Gas tanker hit by unknown projectile off UAE, maritime agency says"
   }
  ],
  "items": [
@@ -1280,6 +1285,48 @@
    "story": "msc-baltic-iii-salvage",
    "title": "Contractors halt MSC Baltic III wreck removal work in Canada as project nears completion",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "berlin-route-9-crash",
+   "title": "East Hartford Man Killed In Berlin Crash Involving Tractor-Trailer: State Police",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "california-migrant-boat-landing",
+   "title": "California Beach Horror: 'Smuggling Boat' Speeds Through Surfers Before Crashing Ashore | Watch",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "berlin-route-9-crash",
+   "title": "1 dead after tanker crash on Route 9 in Berlin",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 60,
+   "story": "statue-of-liberty-boat-capsizing",
+   "title": "Captain in tour boat capsizing that killed mother and baby due in court",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "cancun-road-crash",
+   "title": "Viva passengers left behind at Cancun International finally boarding flights for Cuba",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "sunken-meadow-parkway-crash",
+   "title": "Sunken Meadow State Parkway closed for crash investigation",
+   "us": true
   }
  ],
  "morning_sent": true,
