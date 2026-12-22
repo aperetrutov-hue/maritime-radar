@@ -1,5 +1,5 @@
 {
- "ai_calls": 307,
+ "ai_calls": 308,
  "alerts": [],
  "blocked": [
   {
@@ -221,6 +221,26 @@
    "conf": 90,
    "reason": "US military/law enforcement strike on suspected drug-running vessel",
    "title": "US and Colombia Offer Conflicting Accounts of Three Survivors From Suspected Drug-Running Boat"
+  },
+  {
+   "conf": 100,
+   "reason": "Military vessel trials.",
+   "title": "US Navy’s First Flight II Amphibious Ship USS Harrisburg Completes Acceptance Trials"
+  },
+  {
+   "conf": 100,
+   "reason": "Military naval deployment.",
+   "title": "Chinese Aircraft Carrier Liaoning Completes Record 2-Month Deployment Without A Single Port Call"
+  },
+  {
+   "conf": 100,
+   "reason": "Military deployment extension in a conflict zone.",
+   "title": "US Navy Extends USS George H.W. Bush’s Middle East Deployment For Third Time After 265 Days"
+  },
+  {
+   "conf": 100,
+   "reason": "Attacks on commercial shipping in a conflict zone.",
+   "title": "All 40 Indian Seafarers Safe After 2 Tankers Attacked Near Iraq And In Red Sea"
   }
  ],
  "items": [
@@ -1013,6 +1033,34 @@
    "score": 30,
    "story": "msc-world-europa-antigua",
    "title": "Antigua Welcomes MSC World Europa as Its Largest Ship Ever",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "saudi-port-seafarer-death",
+   "title": "Filipino seafarer killed in Saudi Arabia port strike – DMW",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 35,
+   "story": "agra-lucknow-expressway-collision",
+   "title": "Man killed, wife and baby injured in car-tanker lorry collision",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "faroese-newbuild-engine-fire",
+   "title": "New Ro-Ro Ship Akranes Catches Fire Just 4 Days After Christening In Faroe Islands",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "indian-coast-guard-pollution-control-vessel",
+   "title": "Indian Coast Guard Commissions New-Generation Fast Patrol Vessel Aparajit Built By Goa Shipyard",
    "us": false
   }
  ],
