@@ -1,5 +1,5 @@
 {
- "ai_calls": 295,
+ "ai_calls": 296,
  "alerts": [],
  "blocked": [
   {
@@ -186,6 +186,21 @@
    "conf": 60,
    "reason": "Migrant crisis often linked to regional instability and conflict zones.",
    "title": "Afghans top list of irregular migrants intercepted in Türkiye | Daily Sabah"
+  },
+  {
+   "conf": 90,
+   "reason": "Attack on oil infrastructure in a conflict-prone region",
+   "title": "Tanker hit by unknown projectile at Saudi's Jazan oil terminal, full impact still unknown"
+  },
+  {
+   "conf": 80,
+   "reason": "Military buildup in Arctic region",
+   "title": "FEATURE | Greenland aims to turn military buildup into new economic pillar"
+  },
+  {
+   "conf": 100,
+   "reason": "Tanker attacks in conflict zone",
+   "title": "All Indian Seafarers Safe After Multiple Tanker Attacks, Says Sonowal"
   }
  ],
  "items": [
@@ -929,6 +944,13 @@
    "score": 20,
    "story": "maritime-safety-lessons",
    "title": "Lessons learned: Proper crew familiarization is essential for safe mooring operations",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "one-green-naming",
+   "title": "ONE's First Methanol Dual-Fuel Containership Gets Its Name",
    "us": false
   }
  ],
