@@ -1,5 +1,5 @@
 {
- "ai_calls": 424,
+ "ai_calls": 425,
  "alerts": [],
  "blocked": [
   {
@@ -2207,6 +2207,20 @@
    "story": "consumer-product-review",
    "title": "5 Best Indoor Grills of 2026: Top Picks for Every Kitchen",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "statue-of-liberty-boat-capsizing",
+   "title": "Illegal immigrant who capsized Statue of Liberty tour boat, killing mother and baby, pleads guilty",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 70,
+   "story": "statue-of-liberty-boat-capsizing",
+   "title": "Boat Captain Pleads Guilty to Misconduct After Deadly Capsizing",
+   "us": true
   }
  ],
  "morning_sent": true,
