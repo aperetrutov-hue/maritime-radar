@@ -1,5 +1,5 @@
 {
- "ai_calls": 414,
+ "ai_calls": 415,
  "alerts": [],
  "blocked": [
   {
@@ -406,6 +406,11 @@
    "conf": 100,
    "reason": "connected to ongoing maritime blockade and naval conflict",
    "title": "Iran Reports US Attacks on Vessels to IMO as It Seeks to Pressure Blockade"
+  },
+  {
+   "conf": 100,
+   "reason": "Ongoing conflict and maritime attacks",
+   "title": "Iran targets ship-to-ship as attack tempo increases"
   }
  ],
  "items": [
@@ -2052,6 +2057,62 @@
    "score": 25,
    "story": "one-green-naming",
    "title": "ONE names first owned methanol dual-fuel containership",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "titanic-movie-anniversary-parade",
+   "title": "Down Like the Titanic (2018)",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "greek-wreck-archaeology",
+   "title": "Sunken Remains of an Ancient Settlement Discovered Beneath the Mediterranean Sea Reveal Clues to the Bronze Age",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "houston-i-610-crash",
+   "title": "Overturned Tanker Accident on IH-45",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "aviation-ground-collision",
+   "title": "Taxiing Cessna 172 Hits Piper PA-28 That Was Holding Short",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "california-migrant-boat-landing",
+   "title": "Suspected illegal immigrants descend on affluent beach town amid string of coastal smuggling busts",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 65,
+   "story": "statue-of-liberty-boat-capsizing",
+   "title": "Unlicensed captain pleads guilty after mother and infant died on Statue of Liberty boat trip",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "china-deep-submersible-tests",
+   "title": "China’s upgraded submersible reaches 23,153 feet in sea trials",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "china-deep-submersible-tests",
+   "title": "China’s deep-sea submersible reaches 23,153 feet after major domestic upgrade",
    "us": false
   }
  ],

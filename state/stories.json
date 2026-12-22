@@ -2563,6 +2563,39 @@
   "topic": "Avenir LNG bunker vessel order",
   "us": true
  },
+ "aviation-ground-collision": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-22T20:39:25+00:00",
+  "headlines": [
+   "Taxiing Cessna 172 Hits Piper PA-28 That Was Holding Short"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-22T20:39:25+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMEhLTWwwczRwdGJDTHhSdmlrclhmdUhpMzlXR3FNTVFpQmtKMlVXMDI5Y3RsRzVaYWhQcS0xQlRXTUpnb2RYZHZlcXl2OUpTZmhNUE5QaWhWVWhFazNsRTZucmhEbEFpVXo0eHFZRmlxZE5DYy1CYjRMbkt4MnVsdHAwVUVTS1AzVndTQ1QzQ1kxMFVoWkZHT1ZMb3AteGd6UWlnTg?oc=5",
+   "published": "2026-12-22T14:09:00+00:00",
+   "title": "Taxiing Cessna 172 Hits Piper PA-28 That Was Holding Short"
+  },
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMEhLTWwwczRwdGJDTHhSdmlrclhmdUhpMzlXR3FNTVFpQmtKMlVXMDI5Y3RsRzVaYWhQcS0xQlRXTUpnb2RYZHZlcXl2OUpTZmhNUE5QaWhWVWhFazNsRTZucmhEbEFpVXo0eHFZRmlxZE5DYy1CYjRMbkt4MnVsdHAwVUVTS1AzVndTQ1QzQ1kxMFVoWkZHT1ZMb3AteGd6UWlnTg?oc=5",
+  "names": [],
+  "one_line": "Two small aircraft collided while taxiing at an airport.",
+  "recent": [
+   {
+    "published": "2026-12-22T14:09:00+00:00",
+    "source": "General Aviation News",
+    "trade": false
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "General Aviation News"
+  ],
+  "title": "Taxiing Cessna 172 Hits Piper PA-28 That Was Holding Short",
+  "topic": "Airport ground collision",
+  "us": true
+ },
  "azamara-pursuit-overboard-new-zealand": {
   "alerted": null,
   "big_sent": false,
@@ -5020,19 +5053,19 @@
   "eff": 60,
   "first_seen": "2026-12-21T00:01:02+00:00",
   "headlines": [
-   "Boat carrying suspected illegal migrants pulls onto California beach as occupants scramble to shore",
    "Migrant Boat Lands at Pipes Beach in Cardiff-by-the-Sea",
    "19 suspected undocumented immigrants arrested on vessel trying to blend into holiday boat parade near Point Loma",
    "Video shows CBP intercept 31 illegal aliens aboard smuggling boat off California",
    "Boat Lands at Pipes Beach in Encinitas: What We Know",
-   "California Beach Horror: 'Smuggling Boat' Speeds Through Surfers Before Crashing Ashore | Watch"
+   "California Beach Horror: 'Smuggling Boat' Speeds Through Surfers Before Crashing Ashore | Watch",
+   "Suspected illegal immigrants descend on affluent beach town amid string of coastal smuggling busts"
   ],
-  "hot": null,
-  "last_seen": "2026-12-22T14:28:02+00:00",
+  "hot": "california-migrant-boat-landing",
+  "last_seen": "2026-12-22T20:39:25+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOLThGeWhEQ3g4VTZCcUlyWmd4M29sUDR5OTNjLXU1TEotUDk5bUd5Z1ZPSndHYk5CWm91d1FHUmoxdTRMcS1OTTEzR1dRMHNENllkTkhqdXRLM3Jla1RzTjhybFJ1bHVUVkdVQlVfb1FNdHA5VFNDNlFwVFRQWEZiQ0NJa3FDNXFBY240azBGZHhRTzdfblpYN3pWVVY2LXZIMTdHMHV1SWpkUHRzakt3Nk9OcElzQ2pKNTd6YnV6ajRpUm1SdHM2eVZleU1HOGlOb0hEZ2paTlNzcXVXak5EOF9DbTBrbGZxbGfSAe8BQVVfeXFMTmhfSXgyem9SX2VrSHlDenN4VUZybkJycFQzNkU0QUJrbmZ6WjBDa0RZQkpRRExhdnZ0a0NJb1M1MThfODRYdFllbXNMSzhzWXE2bDR1REVXQkc3WTFacGdpaXBUNXBvUmRNUERaM21QVzFkNjNraTQ0REZNN3ZYWnJ2V0lhd3hqZU5ZNlFYU3d2VU5LQ0F6UEpEZHJic3o5Si1iTk44NTVXQS1yRkMzNGlWc3k2SmdwSV9zNFViNzAta05oRmdqOXB2MDc3Z085OGI4LVRTNmJ2Z3plYW54ekNFMlVHVUpYQXphc0J0NmM?oc=5",
-   "published": "2026-12-22T14:08:35+00:00",
-   "title": "California Beach Horror: 'Smuggling Boat' Speeds Through Surfers Before Crashing Ashore | Watch"
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPend1LVAxb3VqZmJaTzdkTGdwUzNXOTJmOHpQSGp3VDZlM0w1S0VjV0ZPZlZIVnYyWDIyMk9fX2xzOHRPWC1KQm5ncld0dEwzdHhUdDVTTHhZQTJPV2JDbjg3M21PT2dPaHVDMWVlUjRQSUVQUUJKcDNWa0V0NVR4T2NNOFpsbHViV29EYUdQZGc1bG1ZYV83LWl6ZkhZYnh3elItTkhtZHBab3VEQnhRc3l1QkFVbG80QVdnT3hXcnNRaGJkN1Z6UWRLaVZveFppWVQxWFFHazl4NDVkUHZSWA?oc=5",
+   "published": "2026-12-22T20:02:23+00:00",
+   "title": "Suspected illegal immigrants descend on affluent beach town amid string of coastal smuggling busts"
   },
   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOLThGeWhEQ3g4VTZCcUlyWmd4M29sUDR5OTNjLXU1TEotUDk5bUd5Z1ZPSndHYk5CWm91d1FHUmoxdTRMcS1OTTEzR1dRMHNENllkTkhqdXRLM3Jla1RzTjhybFJ1bHVUVkdVQlVfb1FNdHA5VFNDNlFwVFRQWEZiQ0NJa3FDNXFBY240azBGZHhRTzdfblpYN3pWVVY2LXZIMTdHMHV1SWpkUHRzakt3Nk9OcElzQ2pKNTd6YnV6ajRpUm1SdHM2eVZleU1HOGlOb0hEZ2paTlNzcXVXak5EOF9DbTBrbGZxbGfSAe8BQVVfeXFMTmhfSXgyem9SX2VrSHlDenN4VUZybkJycFQzNkU0QUJrbmZ6WjBDa0RZQkpRRExhdnZ0a0NJb1M1MThfODRYdFllbXNMSzhzWXE2bDR1REVXQkc3WTFacGdpaXBUNXBvUmRNUERaM21QVzFkNjNraTQ0REZNN3ZYWnJ2V0lhd3hqZU5ZNlFYU3d2VU5LQ0F6UEpEZHJic3o5Si1iTk44NTVXQS1yRkMzNGlWc3k2SmdwSV9zNFViNzAta05oRmdqOXB2MDc3Z085OGI4LVRTNmJ2Z3plYW54ekNFMlVHVUpYQXphc0J0NmM?oc=5",
   "names": [],
@@ -5041,6 +5074,11 @@
    {
     "published": "2026-12-22T14:08:35+00:00",
     "source": "Times Now",
+    "trade": false
+   },
+   {
+    "published": "2026-12-22T20:02:23+00:00",
+    "source": "BizPac Review",
     "trade": false
    }
   ],
@@ -5052,7 +5090,8 @@
    "cbs8.com",
    "Fox News",
    "Rolling Out",
-   "Times Now"
+   "Times Now",
+   "BizPac Review"
   ],
   "title": "California Beach Horror: 'Smuggling Boat' Speeds Through Surfers Before Crashing Ashore | Watch",
   "topic": "Migrant boat lands California",
@@ -7082,19 +7121,19 @@
   "eff": 39,
   "first_seen": "2026-12-21T10:37:21+00:00",
   "headlines": [
-   "Xinhua News | China's manned deep-sea submersible completes 7,000-meter sea trials",
-   "Research vessel returns after Jiaolong’s two dives below 7,000 meters",
    "China's upgraded Jiaolong submersible completes 7,000-meter-class sea trials",
    "China's upgraded Jiaolong submersible completes 7,000-meter-class sea trials #CoolChina",
    "Chinese aircraft carrier wraps up record two-month combat training",
-   "China’s Jiaolong Submersible Passes Deep-Sea Trials Beyond 7,000 Meters"
+   "China’s Jiaolong Submersible Passes Deep-Sea Trials Beyond 7,000 Meters",
+   "China’s upgraded submersible reaches 23,153 feet in sea trials",
+   "China’s deep-sea submersible reaches 23,153 feet after major domestic upgrade"
   ],
   "hot": null,
-  "last_seen": "2026-12-22T07:46:35+00:00",
+  "last_seen": "2026-12-22T20:39:25+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBoNEZTMXZlUGtDNDhQaFV6Njk2cDhrNDBzbkVSbXlTVWh5WHRmRkZLalEtVkRWdTk0SU56TUZnYkFrMDZ0ck5xeUM1QVNJNUJTcVIxYVFGMnZmWXQtRWlHc2V0Yzg3aDM5RWtFX0g3RQ?oc=5",
-   "published": "2026-12-22T02:57:37+00:00",
-   "title": "China’s Jiaolong Submersible Passes Deep-Sea Trials Beyond 7,000 Meters"
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVWJwSEo0QzJVZmg3VFd4d1F4Wjl2WkZwMzIzMlRNV0c4Ri1qVWxGbHZpSEcxbkkxeU5PdzhscnNPQV9vRFpjMV9PM0YxS3FrcG5rZks0Q1VoamJVOWlxLVEyQnhxalFLTW5UVVFHOXBLR2Z3NUdoOUt4b0NlekdiVURtbmIyVzBZNjNkS29QYnlUZw?oc=5",
+   "published": "2026-12-22T20:20:00+00:00",
+   "title": "China’s deep-sea submersible reaches 23,153 feet after major domestic upgrade"
   },
   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9FeDZiWGJSUXotcFFLWEtscGlqNXM3TmZoMXdxa1Y4UElUeWFRVmx0N2NWQnBZU2dQb0VvbUxvUzhwb1VhdjhvOWxNRUJCU0QtMFcyTGhYbUQyQnJqRWR4SDd6OFNxaWh0c05SY2dza3luY3lWRHNkWUxKNk1zUQ?oc=5",
   "names": [
@@ -7103,8 +7142,13 @@
   "one_line": "China's manned deep-sea submersible has completed 7,000-meter sea trials.",
   "recent": [
    {
-    "published": "2026-12-22T02:57:37+00:00",
-    "source": "Aktualita.co",
+    "published": "2026-12-22T20:20:00+00:00",
+    "source": "Interesting Engineering",
+    "trade": false
+   },
+   {
+    "published": "2026-12-22T20:20:00+00:00",
+    "source": "Interesting Engineering",
     "trade": false
    }
   ],
@@ -7117,7 +7161,8 @@
    "Global Times",
    "Modern Ghana",
    "Baird Maritime",
-   "Aktualita.co"
+   "Aktualita.co",
+   "Interesting Engineering"
   ],
   "title": "China's manned deep-sea submersible completes 7,000-meter sea trials",
   "topic": "China deep submersible dive tests",
@@ -14873,28 +14918,30 @@
   "breaking": false,
   "first_seen": "2026-12-22T07:46:35+00:00",
   "headlines": [
-   "Underwater archaeologists surveyed a Greek wreck; the 2,400-year-old cargo holds up to 650 amphorae from 2,400 years ago | World News"
+   "Underwater archaeologists surveyed a Greek wreck; the 2,400-year-old cargo holds up to 650 amphorae from 2,400 years ago | World News",
+   "Sunken Remains of an Ancient Settlement Discovered Beneath the Mediterranean Sea Reveal Clues to the Bronze Age"
   ],
   "hot": null,
-  "last_seen": "2026-12-22T07:46:35+00:00",
+  "last_seen": "2026-12-22T20:39:25+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPQmUxYzZPX0pXS3VvNTRBNV9uOHp3QjlYcWM3S2hZQWZPUHE2Ykd3V1NhemFEYWtnbHhMMFoweHVIN19yLWl5T3p3d1k5RVVzc1R2WmVBeWtndVo3eWdEXzZieldpWU1MMXF4ZUhnQnY4VDVLOXg1V25qUWVDSU9ib3VabFJNbjFtVjJjeTQzQW00bUUwRzVtaDdkSkR3SmUyS1R4dFQ4Um91dVZxQUNPMWFDbGxiQ0h1ZWlfVFVJN3Vud01EVktzZFUzWWhVbmlCV3E5UmJCMUhlQ2dmUE1DYTF3YmNOMWh4MDc5dXJGSjZCWHhyS2g3YnF0dGpuTHNsNDJ2Vk9nLUxFUVZOLUdJ0gGUAkFVX3lxTE5yTjA1UU5KX01WY2dkTktPNWNPR196ejgxTGh6Q3R1aE15OU9fUG1SdUVBVEZBSnJtdjdGbWlmeXI3bTRKbTQ1cXIzeWtBdXhwSXB3SGJuZkZPOHRqU3ZUaWIyTDFUZU1NcnZlbHIzd0U2VXdIZUFsYnJmemJZeTdJWGtydHdiczU2WkJfNmRNcUpIY2tMNTFmYjljUlU3NzZLS1F6MG5WM195TGhXSFNKN28xWFNjeWZocnM4R2FITENiYTNHYlhYRVJKa0V1OXY0ZXVWOTZPall0bkgyV3lFNGpxcDB5OS0yNjhxOC1uQ0NWMW03R0Z2M0xJSDVXM0NPN2JraEdGMlgxaVJ4bHJtRU5pVg?oc=5",
-   "published": "2026-12-22T05:00:53+00:00",
-   "title": "Underwater archaeologists surveyed a Greek wreck; the 2,400-year-old cargo holds up to 650 amphorae from 2,400 years ago | World News"
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPUE9JRk1WZk54bjdGWF9TSWFodGp4d0s0Z3BnbHg2SDh6a0U2ZUN4Z2E0cWlJcmkyR2hOcEpsYlF2Z3dybXl3MlN6eDNMUDVTVDcySnkxRDNhMHdUWTNDNHFSeWdVTmU1bjhOQXB2Q00tLVRaTEMtNlhOa0toTXNnX091SlRtVVFwOUZMelNSbmVXRktuVmVienZObmdsWUNaUVpKUmQ2bHhmT1U3QWFIRFBheGdQN1doUnN6SDdBaU42d2FHZmllMVBxM2FuLW1yTzRMZ3Y0bkFSdWY3UHZPSnB2Wjk?oc=5",
+   "published": "2026-12-22T20:02:09+00:00",
+   "title": "Sunken Remains of an Ancient Settlement Discovered Beneath the Mediterranean Sea Reveal Clues to the Bronze Age"
   },
   "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPQmUxYzZPX0pXS3VvNTRBNV9uOHp3QjlYcWM3S2hZQWZPUHE2Ykd3V1NhemFEYWtnbHhMMFoweHVIN19yLWl5T3p3d1k5RVVzc1R2WmVBeWtndVo3eWdEXzZieldpWU1MMXF4ZUhnQnY4VDVLOXg1V25qUWVDSU9ib3VabFJNbjFtVjJjeTQzQW00bUUwRzVtaDdkSkR3SmUyS1R4dFQ4Um91dVZxQUNPMWFDbGxiQ0h1ZWlfVFVJN3Vud01EVktzZFUzWWhVbmlCV3E5UmJCMUhlQ2dmUE1DYTF3YmNOMWh4MDc5dXJGSjZCWHhyS2g3YnF0dGpuTHNsNDJ2Vk9nLUxFUVZOLUdJ0gGUAkFVX3lxTE5yTjA1UU5KX01WY2dkTktPNWNPR196ejgxTGh6Q3R1aE15OU9fUG1SdUVBVEZBSnJtdjdGbWlmeXI3bTRKbTQ1cXIzeWtBdXhwSXB3SGJuZkZPOHRqU3ZUaWIyTDFUZU1NcnZlbHIzd0U2VXdIZUFsYnJmemJZeTdJWGtydHdiczU2WkJfNmRNcUpIY2tMNTFmYjljUlU3NzZLS1F6MG5WM195TGhXSFNKN28xWFNjeWZocnM4R2FITENiYTNHYlhYRVJKa0V1OXY0ZXVWOTZPall0bkgyV3lFNGpxcDB5OS0yNjhxOC1uQ0NWMW03R0Z2M0xJSDVXM0NPN2JraEdGMlgxaVJ4bHJtRU5pVg?oc=5",
   "names": [],
   "one_line": "Archaeologists have surveyed a 2,400-year-old Greek shipwreck containing hundreds of amphorae.",
   "recent": [
    {
-    "published": "2026-12-22T05:00:53+00:00",
-    "source": "Hindustan Times",
+    "published": "2026-12-22T20:02:09+00:00",
+    "source": "Discover Magazine",
     "trade": false
    }
   ],
   "score": 35,
   "sources": [
-   "Hindustan Times"
+   "Hindustan Times",
+   "Discover Magazine"
   ],
   "title": "Underwater archaeologists surveyed a Greek wreck; the 2,400-year-old cargo holds up to 650 amphorae from 2,400 years ago | World News",
   "topic": "Ancient shipwreck discovery",
@@ -16830,14 +16877,15 @@
   "first_seen": "2026-12-22T16:44:31+00:00",
   "headlines": [
    "Deadly crash shuts down I-610 East Loop northbound lanes past Highway 225, HCSO says",
-   "Overturned tanker on IH-45 blocking exit ramp, frontage road lanes at Longstreet, Houston TranStar cameras show"
+   "Overturned tanker on IH-45 blocking exit ramp, frontage road lanes at Longstreet, Houston TranStar cameras show",
+   "Overturned Tanker Accident on IH-45"
   ],
   "hot": null,
-  "last_seen": "2026-12-22T18:32:13+00:00",
+  "last_seen": "2026-12-22T20:39:25+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPQ3dWUVE0VXVhcVFQS0hLam4zejVKYlMwM08zcTJZd2xkV01sS25Ob3hUWl82WHNhVElmTDhremtZeG85djVPMjViLVlHdGtVd2RhZFhoaE1zVWZ6Y0p6VUQwUkNycEk4VTZGd2IyQ3JSRXdqa1BIZFM5VE8zUXg1Ymw1VUNrWDlxV3lJcG9IT05xYUM0NUlRd3g5eURZZ3poQjVHYnBRWnBlTE9oYzd5cUJuZF9JRlRtNU13Zzd3TkJ6QUFrSHFuQVQyY3gyUzFNQm9lZzdqSlBydkpDTjV0TWxJXzk5aUMzV2tz?oc=5",
-   "published": "2026-12-22T17:38:49+00:00",
-   "title": "Overturned tanker on IH-45 blocking exit ramp, frontage road lanes at Longstreet, Houston TranStar cameras show"
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPaFhTVzc3c25aZ0xUWm0xOUNlam5aTlN1UE9iTThEakNzeENXSzVmUlUyeWNsTjNzOHRKdG5VMHhSQXVYUy01U1ZzUkhULVVwTGFEaEFnT09yOWNFWXhrTE0wRVB2Xy1mbFFuLUhOWnFnR21PWFdqUFVYSmlGbTkyandicU5TZEJHSjZNZGRJTjdrQQ?oc=5",
+   "published": "2026-12-22T19:34:08+00:00",
+   "title": "Overturned Tanker Accident on IH-45"
   },
   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPQ3dWUVE0VXVhcVFQS0hLam4zejVKYlMwM08zcTJZd2xkV01sS25Ob3hUWl82WHNhVElmTDhremtZeG85djVPMjViLVlHdGtVd2RhZFhoaE1zVWZ6Y0p6VUQwUkNycEk4VTZGd2IyQ3JSRXdqa1BIZFM5VE8zUXg1Ymw1VUNrWDlxV3lJcG9IT05xYUM0NUlRd3g5eURZZ3poQjVHYnBRWnBlTE9oYzd5cUJuZF9JRlRtNU13Zzd3TkJ6QUFrSHFuQVQyY3gyUzFNQm9lZzdqSlBydkpDTjV0TWxJXzk5aUMzV2tz?oc=5",
   "names": [],
@@ -16852,11 +16900,17 @@
     "published": "2026-12-22T17:38:49+00:00",
     "source": "ABC13 Houston",
     "trade": false
+   },
+   {
+    "published": "2026-12-22T19:34:08+00:00",
+    "source": "The Wooley Law Firm",
+    "trade": false
    }
   ],
   "score": 30,
   "sources": [
-   "ABC13 Houston"
+   "ABC13 Houston",
+   "The Wooley Law Firm"
   ],
   "title": "Overturned tanker on IH-45 blocking exit ramp, frontage road lanes at Longstreet, Houston TranStar cameras show",
   "topic": "Houston highway crash",
@@ -17867,52 +17921,6 @@
   ],
   "title": "The world's largest cruise ship, Icon of the Seas, makes its grand entrance into the Port of Miami.[📹 cruiseshipsailings]",
   "topic": "Icon of the Seas arrives in Miami",
-  "us": true
- },
- "iconsiam-pier-ferry-collision": {
-  "alerted": "2026-12-14T05:20:24+00:00",
-  "big_sent": true,
-  "breaking": true,
-  "brk_at": "2026-12-14T12:35:47+00:00",
-  "brk_score": 85,
-  "checked_old": null,
-  "eff": 25,
-  "first_seen": "2026-12-13T13:43:26+00:00",
-  "headlines": [
-   "5 Singaporeans among 24 people injured after ferry hits IconSiam Pier in Bangkok",
-   "5 Singaporeans Among 24 Injured After Ferry Hits Pier at Bangkok’s Iconsiam",
-   "4 Singaporeans among 24 people injured after ferry hits IconSiam Pier in Bangkok",
-   "4 Singaporeans among 24 injured after ferry hits IconSiam Pier in Bangkok",
-   "Five Singaporeans among 24 injured as ferry hits pier in Bangkok",
-   "Two Malaysians Among 24 Injured After Ferry Crashes Into Bangkok’s Iconsiam Pier"
-  ],
-  "hot": "iconsiam-pier-ferry-collision",
-  "last_seen": "2026-12-15T20:31:27+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNjVyb1ZwaUVNbE9zR2hRMlVsdHVGV1lEVl9pQWZHYlBuMDlOenlWZ284aGwweEdXdDVabkcyS2lnT09XcFd3ZHRrVDNGYmVmVzFSRUl2a0lrOEpVeXFRWC1nVGhndWg1UFB0bW8waEl2LXhMdEFqLURUaU83bHR2dEJFWWtIX1Z3bE5hZE5DRldQN1lJS3l2UkcySGhGd3ItczJMT0hfWWQ0dFNxZ0JsYTE4QVM?oc=5",
-   "published": "2026-12-15T05:34:22+00:00",
-   "title": "Two Malaysians Among 24 Injured After Ferry Crashes Into Bangkok’s Iconsiam Pier"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQcVhyTXhrWFV2MW9sMS01Yk51eEJxVnp6VjB2VWY5b1dXeDFXaWhDblpjUkFPd1ZrLWh6eDRtakg1RkRnMEcyMGxuY1JRTDlpMW1lY2lvMWZUd3phNWRUWTJFZUN4RUZob3U5UjVudkZvUE9tdUR0SlhpdG8zdDN2NlVNU25BMmNMd1JKMm9oNkRiRnp1cUtJa2Q3QTNsV2VXSVhJbkxsa0VyRVQxY0NEZG93ZEk1d1F1d2ZhZnVjZjhUNWtKTUY1ZHdwc9IB0AFBVV95cUxNUzFZMzV0QVJZRS1vVkl1aHRqekQxRzZDR1Qwc0QtTHVBSUwyRXhWT3RWTEhsQTFMTG5GdHFKOWVGTDJKVzAtcnFhYVdCSmVad0p2aEV1ZUVkbjZlNE13eFdMNG50Nml4emp6enNfWUVmY3RsVmhxeHViU0dJZ284TFRKWGVOdkw3WGxmdjYxTTU5TmpSNGN1WmpNbV9UWGZJOGxRU2stRHlqb19PcGFzeW9tU0NjbHQ4dDF4MFhxa1ZBRmo3WTlFakp1OS1icU55?oc=5",
-  "names": [],
-  "one_line": "A tourist ferry crashed into Bangkok's Iconsiam pier, resulting in 24 injuries.",
-  "recent": [],
-  "score": 85,
-  "sources": [
-   "Khaosod English",
-   "The Straits Times",
-   "Stomp Singapore",
-   "AsiaOne",
-   "Inquirer.net",
-   "Must Share News",
-   "Hindustan Times",
-   "NewsBytes",
-   "Goody Feed",
-   "联合早报",
-   "PenangToday"
-  ],
-  "title": "Ferry carrying tourists crashes into Bangkok's Iconsiam pier, 24 injured | Trending",
-  "topic": "Ferry hits Iconsiam pier",
   "us": true
  },
  "idaho-casino-fireworks-blastoff": {
@@ -20009,45 +20017,6 @@
   "topic": "Jonesboro fatal collision",
   "us": true
  },
- "jordan-porter-trial": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -45,
-  "first_seen": "2026-12-15T20:22:19+00:00",
-  "headlines": [
-   "Jordan Porter Trial: Officer testifies about how fast Porter was driving before he hit, killed Tyler, Susan and Miles Campbell"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-15T20:22:19+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOT3pYVzJrclQ5R0tjYTRWdVNLbnNrU0lLeVlrREU2QkRfR1dJVHJZVjRYcmVTcDVqQkExVnVaUFZTdU1VUnEwUFNJV3UyUlZBMHEtQjdmTFhlU1dQSnpXdUNnOWdqVTlPSXo5SkxCcVZ1ZzZ5UmNKOHVqRTV1ZXRHNldwdXlvd05FZzZFMDRBODhCTXN6YnplUlFSQ21mQm5UVzFlZVhYS3I4eWNBSnpscXJ1bUVUYlZTemVwZGJjRjlSTlNYTjVTNUFJYXhzVkdpVUxoUFln0gHbAUFVX3lxTE1BbDN3RFV1eXpHQ0xrajlGTVlqaXhPeFFGVmNsc282T2p3Z0loaDlZcDB5dFRSeTk2T20zekhaaFF4NF9SYUhFVHd3RzdDRUtUVWZCTWV0WFM5anpON3R3YWI1ZGVyaWtWOVhpRVB3MmpXWVNYVWY4bjJieUtwbmZtRlNuWjhBai1OV0t6ZlcyLVBsN3FDbmJEZWdMVmhuRFlvb24zWDBwMjd5Zld2ZWNOZVVaWFRjekVaYXltd1JFNU5nVUNETnpYSXc3VG5QWWlEbC0wdU5IWlV4RQ?oc=5",
-   "published": "2026-12-15T20:12:05+00:00",
-   "title": "Jordan Porter Trial: Officer testifies about how fast Porter was driving before he hit, killed Tyler, Susan and Miles Campbell"
-  },
-  "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOT3pYVzJrclQ5R0tjYTRWdVNLbnNrU0lLeVlrREU2QkRfR1dJVHJZVjRYcmVTcDVqQkExVnVaUFZTdU1VUnEwUFNJV3UyUlZBMHEtQjdmTFhlU1dQSnpXdUNnOWdqVTlPSXo5SkxCcVZ1ZzZ5UmNKOHVqRTV1ZXRHNldwdXlvd05FZzZFMDRBODhCTXN6YnplUlFSQ21mQm5UVzFlZVhYS3I4eWNBSnpscXJ1bUVUYlZTemVwZGJjRjlSTlNYTjVTNUFJYXhzVkdpVUxoUFln0gHbAUFVX3lxTE1BbDN3RFV1eXpHQ0xrajlGTVlqaXhPeFFGVmNsc282T2p3Z0loaDlZcDB5dFRSeTk2T20zekhaaFF4NF9SYUhFVHd3RzdDRUtUVWZCTWV0WFM5anpON3R3YWI1ZGVyaWtWOVhpRVB3MmpXWVNYVWY4bjJieUtwbmZtRlNuWjhBai1OV0t6ZlcyLVBsN3FDbmJEZWdMVmhuRFlvb24zWDBwMjd5Zld2ZWNOZVVaWFRjekVaYXltd1JFNU5nVUNETnpYSXc3VG5QWWlEbC0wdU5IWlV4RQ?oc=5",
-  "names": [
-   "Jordan Porter",
-   "Tyler Campbell",
-   "Susan Campbell",
-   "Miles Campbell"
-  ],
-  "one_line": "An officer testified in the Jordan Porter trial regarding the speed of the vehicle before a fatal crash.",
-  "recent": [
-   {
-    "published": "2026-12-15T20:12:05+00:00",
-    "source": "ABC11 News",
-    "trade": false
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "ABC11 News"
-  ],
-  "title": "Jordan Porter Trial: Officer testifies about how fast Porter was driving before he hit, killed Tyler, Susan and Miles Campbell",
-  "topic": "Jordan Porter trial testimony",
-  "us": true
- },
  "joseph-b-arruda-jr-obituary": {
   "alerted": null,
   "big_sent": false,
@@ -21240,47 +21209,6 @@
   "title": "Deadly LaGuardia Airport crash: Runway safety system 'did not alert,' NTSB says",
   "topic": "LaGuardia Airport crash runway safety",
   "us": true
- },
- "lake-diefenbaker-aircraft-collision-report": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -40,
-  "first_seen": "2026-12-15T17:57:22+00:00",
-  "headlines": [
-   "Report finds aerodynamic stall caused aircraft collision near Lake Diefenbaker",
-   "Fatal Saskatchewan crop-spraying crash prompts safety changes"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-15T20:22:19+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPemIwOFBnblpPQTV2OTBKUjZ2RndTYnpVVVdCMzQ2b29JM2l2ZTVuOUx0M2F6elZqbWhoLV9lQndnQ2NleGRJb1g0T2ZnaTR1cjZodV9QY2l3ZGxlRzA2d0xVSS0wQU9VVURkc1Z3SEJOd052ellHRFFmeTJtOUR2d3NJbWc1QnotTmxNdFEwNHFDeVAzcmkzYjVJLWY3dw?oc=5",
-   "published": "2026-12-15T20:00:00+00:00",
-   "title": "Fatal Saskatchewan crop-spraying crash prompts safety changes"
-  },
-  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPemIwOFBnblpPQTV2OTBKUjZ2RndTYnpVVVdCMzQ2b29JM2l2ZTVuOUx0M2F6elZqbWhoLV9lQndnQ2NleGRJb1g0T2ZnaTR1cjZodV9QY2l3ZGxlRzA2d0xVSS0wQU9VVURkc1Z3SEJOd052ellHRFFmeTJtOUR2d3NJbWc1QnotTmxNdFEwNHFDeVAzcmkzYjVJLWY3dw?oc=5",
-  "names": [],
-  "one_line": "A fatal Saskatchewan crop-spraying crash prompts safety changes.",
-  "recent": [
-   {
-    "published": "2026-12-15T17:49:44+00:00",
-    "source": "SwiftCurrentOnline",
-    "trade": false
-   },
-   {
-    "published": "2026-12-15T20:00:00+00:00",
-    "source": "620 CKRM",
-    "trade": false
-   }
-  ],
-  "score": 20,
-  "sources": [
-   "SwiftCurrentOnline",
-   "620 CKRM"
-  ],
-  "title": "Fatal Saskatchewan crop-spraying crash prompts safety changes",
-  "topic": "Aircraft collision report",
-  "us": false
  },
  "lake-koshkonong-boat-crash": {
   "alerted": null,
@@ -35540,15 +35468,15 @@
   "checked_old": null,
   "first_seen": "2026-12-22T13:09:34+00:00",
   "headlines": [
-   "Boat Captain Pleads Guilty In Fatal Boat Capsizing Near Statue Of Liberty",
    "Manuel Hernandez pleads guilty in boat capsizing that killed woman, baby",
    "New York boat captain pleads guilty in capsizing near Liberty Island that killed mom, baby",
    "N.Y. boat captain pleads guilty in capsize that killed woman, baby",
    "Manuel Hernandez, captain of overloaded boat that capsized in New York Harbor, pleads guilty to causing 2 deaths",
-   "Unlicensed captain pleads guilty after mother and infant died on NYC speedboat trip"
+   "Unlicensed captain pleads guilty after mother and infant died on NYC speedboat trip",
+   "Unlicensed captain pleads guilty after mother and infant died on Statue of Liberty boat trip"
   ],
   "hot": "statue-of-liberty-boat-capsizing",
-  "last_seen": "2026-12-22T18:22:22+00:00",
+  "last_seen": "2026-12-22T20:39:25+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONG5jU3F0elpNNmZNZENRd0RtUDJQZFEzTWtvQTZGa01TcFphRlJvVDFrYnVLWVNpY0NDLTZWOVpnODFBR05PUnBSamw5T0FMOElSVmcxZ3BILXFISXpEemJHbDE3eFh5ZTQtVERwZ1oyQkhVVENBYXZ0T0hkRlNWMnFZMlFWOHFMMGdRVXVxMTN4TlVlQV84VdIBngFBVV95cUxNaEtMZGUxZFlKRVhxRldUbW9MSU5qM1VKWlZRLU53MHczSy1DVzh2T0k0eVRJVWJ5WHVQWjFoX3AzSUNMWFYySmpzZnZUQ1VZdE9td0F4U29DOUptamdiOXJaemNXcktRNEFYT3hrVW4xcFlHRjRZc0VqbUJySkNHVFNYT19GU2c0cmZIMWNJWkV1ME1lTjJycmplaV9Udw?oc=5",
    "published": "2026-12-22T18:11:14+00:00",
@@ -35618,6 +35546,11 @@
    {
     "published": "2026-12-22T12:23:58+00:00",
     "source": "Newsday",
+    "trade": false
+   },
+   {
+    "published": "2026-12-22T17:16:00+00:00",
+    "source": "The Independent",
     "trade": false
    },
    {
@@ -37611,19 +37544,19 @@
   "eff": 34,
   "first_seen": "2026-12-19T11:55:32+00:00",
   "headlines": [
-   "A year of records for Titanic Belfast as tourist attraction surpasses pre-pandemic numbers",
    "Permanent Titanic exhibition to open on Liverpool waterfront",
    "Titanic 666 (2022)",
    "‘Titanique’ Live Capture Film in the Works",
    "‘Titanique’ Live-Capture Coming to Movie Theaters in 2027 After Broadway Success",
-   "New Titanic exhibition set to launch on Liverpool’s waterfront"
+   "New Titanic exhibition set to launch on Liverpool’s waterfront",
+   "Down Like the Titanic (2018)"
   ],
   "hot": null,
-  "last_seen": "2026-12-22T07:43:01+00:00",
+  "last_seen": "2026-12-22T20:39:25+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUzh4QXdjazA1cnFsenhqTTk2XzZUallhZE1VZ3BSbGpBajRNd3R2OUFIaGZkbDQ2eXJ3dHd1amxnNFdPalVVX0NONTNKU21meWlkTVhFcnJLTmpvQU9iaTVFWXJqYlJoclpFSTBvTHczQ3V0Ui13N2NibmhrNC1XRkFkblJDaXQ4NW5fcDVpcmRCLWJ4WHY0NzJ0b2E5bDJGREE3RzFoSnpXdw?oc=5",
-   "published": "2026-12-22T06:04:02+00:00",
-   "title": "New Titanic exhibition set to launch on Liverpool’s waterfront"
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOb0NrbWU0bnB1SnBFajVLNjUyWVJ6SENXUjV4WU5aN2ZBOS1zTkxmT1dlZk5sM3VWOS1DRlhGbHFIU0FtUDdwc3BRSUlIdGhHb1FhV0g3NWxvMUJ6dURLNDBoWkYwQlVZSnpEUkY5QU9fSTdwSE9HRm1ya3RwMnNmcEFqMA?oc=5",
+   "published": "2026-12-22T11:45:05+00:00",
+   "title": "Down Like the Titanic (2018)"
   },
   "link": "https://marineindustrynews.co.uk/titanic-exhibition-liverpool-opening/",
   "names": [
@@ -37634,8 +37567,8 @@
   "one_line": "A permanent Titanic exhibition featuring over 250 artifacts is set to open on the Liverpool waterfront.",
   "recent": [
    {
-    "published": "2026-12-22T06:04:02+00:00",
-    "source": "Insider Media Ltd",
+    "published": "2026-12-22T11:45:05+00:00",
+    "source": "IMDb",
     "trade": false
    }
   ],
