@@ -1,4 +1,4 @@
-# News board — Tue 22 Dec 02:06 Vilnius
+# News board — Tue 22 Dec 02:36 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -8,13 +8,13 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 9 outlets · first report 42 h ago · YT best: Everyday Astronaut 1.2M in 11h · [news](https://news.google.com/rss/articles/CBMixgFBVV95cUxQQUc2bWlmT3A1cldpMWJkdlFDMlBla3MxZ0tyc3dMY1lZUngxVWZ0SkNxclpvS2ZyRUxmM0JMaXFMTjh3Sm9kNU44ejVqYW11VGI4WUhCS25uTkJIZGR0M3VvUnprM0ZPTVYzTUNpdFFzV3JlUDdxV1F0ckMta3VoNm9yUEZJbEh4a2M0ZmFSdmxaWVI2UkVtQzEzclc2eEVkTzBtc0F1dVZaQmpWUEdidTY4R0ZlUVd6NE4yRzZlYk05OGw4dWc?oc=5)
 - **94** 🇺🇸 🎥 **SpaceX Starship Flight 16 launch attempt** — SpaceX prepared for the Starship Flight 16 launch and booster catch attempt.
   - Angle: SpaceX Starship Flight 16 launch and booster catch attempt · Show: rocket launch broadcast · Next: Launch retry
-  - 0 outlets · first report 25 h ago · YT best: Associated Press 151K in 9.7h · [news](https://youtu.be/HP8cnsgYsn8)
+  - 0 outlets · first report 26 h ago · YT best: Associated Press 151K in 9.7h · [news](https://youtu.be/HP8cnsgYsn8)
 - **94** 🇺🇸 🎥 **SpaceX Starship Flight 16 launch attempt** — SpaceX prepares for historic Starship Flight 16 launch and booster catch attempt.
   - Angle: SPACEX LAUNCHES STARSHIP FLIGHT 16 - Launch & Booster Catch Attempt · Show: Starship launch live · Next: Starship Flight 16 launch
-  - 0 outlets · first report 25 h ago · YT best: NASASpaceflight 876K in 2.7h · [news](https://youtu.be/HP8cnsgYsn8)
+  - 0 outlets · first report 26 h ago · YT best: NASASpaceflight 876K in 2.7h · [news](https://youtu.be/HP8cnsgYsn8)
 - **94** 🇺🇸 🎥 **SpaceX Starship Flight 16 scrubbed** — SpaceX aborted the 16th Starship test flight in Texas due to a pad fuel leak, targeting a Monday retry.
   - Angle: SpaceX Scrubs Starship Flight 16 Launch After Pad Fuel Leak Forces Delay · Show: Starship launch pad video · Next: Starship Flight 16 rescheduled launch attempt
-  - 55 outlets · first report 45 h ago · YT best: Spaceflight Now 298K in 19.3h · [news](https://news.google.com/rss/articles/CBMihAFBVV95cUxOSnE5UzZicVhoWXFKbmRXRkI4b1dDYTNXc19xQjYxN0o1VWdZODE1LVBqYWxmVFdfNmwzY0I2aWZFMHFnS19zaDJFOUhhREhydzdZU0VaNE1tMm5IYU1oSlNQcmFtRXZjZW5JMkRHVUkyQnVuc184anRPX3VIYXFTTUYwcFU?oc=5)
+  - 55 outlets · first report 46 h ago · YT best: Spaceflight Now 298K in 19.3h · [news](https://news.google.com/rss/articles/CBMihAFBVV95cUxOSnE5UzZicVhoWXFKbmRXRkI4b1dDYTNXc19xQjYxN0o1VWdZODE1LVBqYWxmVFdfNmwzY0I2aWZFMHFnS19zaDJFOUhhREhydzdZU0VaNE1tMm5IYU1oSlNQcmFtRXZjZW5JMkRHVUkyQnVuc184anRPX3VIYXFTTUYwcFU?oc=5)
 - **94** 🇺🇸 🎥 **Fuel leak halts Starship countdown** — A fuel leak halted the launch countdown for SpaceX's super-sized Starship as stock jumped despite the abort.
   - Angle: Fuel leak halts launch countdown for SpaceX's super-sized Starship · Show: Starship rocket on launchpad · Next: Starship launch retry
   - 3 outlets · first report 27 h ago · YT best: Spaceflight Now 300K in 21.4h · [news](https://apnews.com/article/musk-rocket-spacex-starship-f585cfb6b1850622b7a9dac5c770d985)
@@ -26,22 +26,22 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 0 outlets · first report 27 h ago · YT best: Spaceflight Now 299K in 18h · [news](https://youtu.be/kzja17_1Lmc)
 - **88** 🇺🇸 🎥 **SpaceX Starship Flight 16 fuel leak scrub** — A ground-side fuel leak halts the launch countdown for SpaceX's supersized Starship rocket during its historic 16th test flight.
   - Angle: Fuel Leak Halts Launch Countdown for SpaceX's Super-Sized Starship Rocket · Show: Starship rocket launchpad steam and fuel leak · Next: Starship launch retry
-  - 4 outlets · first report 25 h ago · YT best: Spaceflight Now 288K in 8h · [news](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNb01jOGZkRVZ1VmtmWUtOV1phQ3o4SXVzUlc5cmdUNm9kSnFObDU5R2daYVFNdFpBbDVfczk2dDJuSzRmQ21wLXVya1REYWllZ3lxZkU1VVZnVG03aEhwNERCbG1YTkRiUFVtSGo1UW5YdXlSeDJJT3E1Ujl0ZTlxTUFiSjlnN2xpcnpsWV9mUzZRZDZNRFlfd1RiTE1SSWp6OVJ1U0NMcjdxWTZCc1Nsb2pSSDNCbERWTFE3ay1Oc3VpS3JkZ3lFQi1Uam9GemIzbDRLYjkwMUZQemtZa3AxUDBLb3h6R0JtbV9YZw?oc=5)
+  - 4 outlets · first report 26 h ago · YT best: Spaceflight Now 288K in 8h · [news](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNb01jOGZkRVZ1VmtmWUtOV1phQ3o4SXVzUlc5cmdUNm9kSnFObDU5R2daYVFNdFpBbDVfczk2dDJuSzRmQ21wLXVya1REYWllZ3lxZkU1VVZnVG03aEhwNERCbG1YTkRiUFVtSGo1UW5YdXlSeDJJT3E1Ujl0ZTlxTUFiSjlnN2xpcnpsWV9mUzZRZDZNRFlfd1RiTE1SSWp6OVJ1U0NMcjdxWTZCc1Nsb2pSSDNCbERWTFE3ay1Oc3VpS3JkZ3lFQi1Uam9GemIzbDRLYjkwMUZQemtZa3AxUDBLb3h6R0JtbV9YZw?oc=5)
 - **80** 🇺🇸 🎥 **SpaceX launching Starship megarocket's Flight 16** — SpaceX launches Starship Flight 16 from the Space Coast, attempting an unprecedented double rocket catch.
   - Angle: SpaceX Launches Starship Flight 16 And Attempts First Double Rocket Catch · Show: live rocket launch and tower catch footage · Next: next launch window
-  - 3 outlets · first report 38 h ago · YT best: Tech Updates Guru 78 in 11.5h · [news](https://www.space.com/space-exploration/launches-spacecraft/spacex-launching-starship-megarockets-flight-16-on-dec-20-watch-it-live)
+  - 3 outlets · first report 39 h ago · YT best: Tech Updates Guru 78 in 11.5h · [news](https://www.space.com/space-exploration/launches-spacecraft/spacex-launching-starship-megarockets-flight-16-on-dec-20-watch-it-live)
 - **78** 🇺🇸 🎥 **SpaceX Starship Flight 16 test flight** — SpaceX launched Starship Flight 16 on a test flight aiming for a double catch back at the pad.
   - Angle: SpaceX Starship Blasts Off on Test Flight Aiming for Double Catch · Show: Starship liftoff video · Next: Starship flight completion
-  - 3 outlets · first report 3 h ago · [news](https://www.cnn.com/2026/12/21/science/live-news/spacex-starship-flight-16-double-catch-attempt)
+  - 3 outlets · first report 4 h ago · [news](https://www.cnn.com/2026/12/21/science/live-news/spacex-starship-flight-16-double-catch-attempt)
 - **72** 🇺🇸 🎥 **Northern lights aurora forecast US** — Strong solar storms made the northern lights visible across up to 20 US states.
   - Angle: Solar storms drive record northern lights visible across multiple US states · Show: aurora borealis time-lapse
-  - 4 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMivAFBVV95cUxQVTRlZUJnbzN5RC04SmRPTW1tbWxPbkxBVGdpRGNleC1qWUNQRjlHSjgxWnBiUjRwNUJqa0xUZU94UFhlSVB2NmlEa2d4TXFVRjlFR0RWa2d5VUNNZWJPeVVOUFI5U2M0NnlPSldsS1lybHNFenRmT3djMjhiZEdDSE1qN0d2bDhCUDZJZ09Kd2hRQUtKb2VjSmpYR0h4TzdDWEdoVWduRzRHSE9aTkdibmpBZlpqcE5PLW8ycA?oc=5)
+  - 4 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMivAFBVV95cUxQVTRlZUJnbzN5RC04SmRPTW1tbWxPbkxBVGdpRGNleC1qWUNQRjlHSjgxWnBiUjRwNUJqa0xUZU94UFhlSVB2NmlEa2d4TXFVRjlFR0RWa2d5VUNNZWJPeVVOUFI5U2M0NnlPSldsS1lybHNFenRmT3djMjhiZEdDSE1qN0d2bDhCUDZJZ09Kd2hRQUtKb2VjSmpYR0h4TzdDWEdoVWduRzRHSE9aTkdibmpBZlpqcE5PLW8ycA?oc=5)
 - **70** 🇺🇸 🎥 **Starship booster arrives Kennedy Space Center** — SpaceX massive Super Heavy booster arrives at Kennedy Space Center ahead of historic first Starship launch from Florida.
   - Angle: First Starship Super Heavy Booster Arrives at Kennedy Space Center · Show: Super Heavy booster at Pad 39A · Next: First Florida Starship launch attempt
   - 5 outlets · first report 45 h ago · YT best: NASASpaceflight 133K in 12h · [news](https://news.google.com/rss/articles/CBMi9gFBVV95cUxPSzNEZDJ6ZXFWWWFSZWdnZ09IbG1Xc0YxNl9xemg2cGwyWXVjVk5kMXhrNUpZajdJUTZjbmZNejJ3VkFXS0hEZjF3TWdYWlN2U3MtZ0M5eUkyeE5lWlBKVGhlUHo3bEtyV3BHb3k1MXl1RmQ4VF9GeEtSb3ZMWGFYeU9VdXl2VUw3dm5md2lzbEV1RTdoVjdYTE4zWW9kS3JvaHZUWGlRajloN05NM0J1b1BLdjRzMm1ONXFGalM2RmtpMl9NUkxyM2RDQXJrbzNYVUR3aWtJNnNGZzllRmZzT2ppSGw4R0Q3eFQ5U1piQk9BQlNkOFE?oc=5)
 - **70** 🇺🇸 🎥 **SpaceX Starship Flight 16 double catch** — SpaceX aims for a historic double catch test during the 16th Starship rocket flight test.
   - Angle: SpaceX aims again for double catch on Starship rocket launch · Show: Starship rocket stack · Next: Starship Flight 16 launch attempt
-  - 26 outlets · first report 45 h ago · [news](https://news.google.com/rss/articles/CBMixgFBVV95cUxQQUc2bWlmT3A1cldpMWJkdlFDMlBla3MxZ0tyc3dMY1lZUngxVWZ0SkNxclpvS2ZyRUxmM0JMaXFMTjh3Sm9kNU44ejVqYW11VGI4WUhCS25uTkJIZGR0M3VvUnprM0ZPTVYzTUNpdFFzV3JlUDdxV1F0ckMta3VoNm9yUEZJbEh4a2M0ZmFSdmxaWVI2UkVtQzEzclc2eEVkTzBtc0F1dVZaQmpWUEdidTY4R0ZlUVd6NE4yRzZlYk05OGw4dWc?oc=5)
+  - 26 outlets · first report 46 h ago · [news](https://news.google.com/rss/articles/CBMixgFBVV95cUxQQUc2bWlmT3A1cldpMWJkdlFDMlBla3MxZ0tyc3dMY1lZUngxVWZ0SkNxclpvS2ZyRUxmM0JMaXFMTjh3Sm9kNU44ejVqYW11VGI4WUhCS25uTkJIZGR0M3VvUnprM0ZPTVYzTUNpdFFzV3JlUDdxV1F0ckMta3VoNm9yUEZJbEh4a2M0ZmFSdmxaWVI2UkVtQzEzclc2eEVkTzBtc0F1dVZaQmpWUEdidTY4R0ZlUVd6NE4yRzZlYk05OGw4dWc?oc=5)
 - **70** 🇺🇸 🎥 **SpaceX Starship Kennedy Space Center** — SpaceX moves the massive Super Heavy booster to Kennedy Space Center for the first-ever Florida Starship launch.
   - Angle: SpaceX Fuels Up Starship Super Heavy Booster Ahead of Historic Florida Launch · Show: rocket booster photos · Next: First Starship launch attempt from Florida
   - 3 outlets · first report 45 h ago · YT best: NASASpaceflight 141K in 14.2h · [news](https://news.google.com/rss/articles/CBMi9gFBVV95cUxPSzNEZDJ6ZXFWWWFSZWdnZ09IbG1Xc0YxNl9xemg2cGwyWXVjVk5kMXhrNUpZajdJUTZjbmZNejJ3VkFXS0hEZjF3TWdYWlN2U3MtZ0M5eUkyeE5lWlBKVGhlUHo3bEtyV3BHb3k1MXl1RmQ4VF9GeEtSb3ZMWGFYeU9VdXl2VUw3dm5md2lzbEV1RTdoVjdYTE4zWW9kS3JvaHZUWGlRajloN05NM0J1b1BLdjRzMm1ONXFGalM2RmtpMl9NUkxyM2RDQXJrbzNYVUR3aWtJNnNGZzllRmZzT2ppSGw4R0Q3eFQ5U1piQk9BQlNkOFE?oc=5)
@@ -59,25 +59,22 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 4 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMivAFBVV95cUxQVTRlZUJnbzN5RC04SmRPTW1tbWxPbkxBVGdpRGNleC1qWUNQRjlHSjgxWnBiUjRwNUJqa0xUZU94UFhlSVB2NmlEa2d4TXFVRjlFR0RWa2d5VUNNZWJPeVVOUFI5U2M0NnlPSldsS1lybHNFenRmT3djMjhiZEdDSE1qN0d2bDhCUDZJZ09Kd2hRQUtKb2VjSmpYR0h4TzdDWEdoVWduRzRHSE9aTkdibmpBZlpqcE5PLW8ycA?oc=5)
 - **56** 🇺🇸 📹 **Ursid meteor shower and full moon 2026** — The Ursid meteor shower and the brightest full moon of the year converged for a final celestial display of 2026.
   - Angle: The Ursid meteor shower and cold moon offer one final celestial show of 2026 · Show: meteor shower night sky footage · Next: Meteor shower peak tonight
-  - 24 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMimgFBVV95cUxOS3RaOF9uZnNNWk1jTnBlaWYxTjN0d2o2ZUNrT1l6Mi1CbGcydUx3YWFSYUEzcEVFQWNfVmw4V2g0Z0lkd3NZRXBhS3dSLWhscXlfQ0ptNkxXdWRNQzZ6dDkyQXJWcUlDTnlORjhFUWQ5bElLVHgzUmxjS1VUY0ZVMkFxclhhQjFfTjhtdHFkczd1Q29qQmVlTUZB?oc=5)
+  - 24 outlets · first report 37 h ago · [news](https://news.google.com/rss/articles/CBMimgFBVV95cUxOS3RaOF9uZnNNWk1jTnBlaWYxTjN0d2o2ZUNrT1l6Mi1CbGcydUx3YWFSYUEzcEVFQWNfVmw4V2g0Z0lkd3NZRXBhS3dSLWhscXlfQ0ptNkxXdWRNQzZ6dDkyQXJWcUlDTnlORjhFUWQ5bElLVHgzUmxjS1VUY0ZVMkFxclhhQjFfTjhtdHFkczd1Q29qQmVlTUZB?oc=5)
 - **56** 🇺🇸 📹 **Ursid meteor shower and full moon** — The Ursid meteor shower peak and the brightest full moon of the year offer a major celestial show to welcome winter.
   - Angle: Ursid meteor shower peak and brightest full moon mark the arrival of winter · Show: meteor shower night sky footage
-  - 18 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRWJ2WVNydC1aU2I1RWtoTWxFTlJLR1VRSVl4UXJycGlfUDItZXVpdDdUTE1KV1FWd29aRExOVFZpSXlfdkxudzV4dVd1QTdJZEwtcTF2ODBCWlpjbnhFQ0hnaWZueUxVRmtBXzNGbGdfeWVBRGFjQ0xPdlJfbHV5TzBCSzVmaWlKVFJsd0pFMVBFcGljLWZqclYxekkweU9hUUZGcnlJZ2dkMk5tT3ZmeTFLd2lwblpp?oc=5)
+  - 18 outlets · first report 37 h ago · [news](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRWJ2WVNydC1aU2I1RWtoTWxFTlJLR1VRSVl4UXJycGlfUDItZXVpdDdUTE1KV1FWd29aRExOVFZpSXlfdkxudzV4dVd1QTdJZEwtcTF2ODBCWlpjbnhFQ0hnaWZueUxVRmtBXzNGbGdfeWVBRGFjQ0xPdlJfbHV5TzBCSzVmaWlKVFJsd0pFMVBFcGljLWZqclYxekkweU9hUUZGcnlJZ2dkMk5tT3ZmeTFLd2lwblpp?oc=5)
 - **56** 🇺🇸 📹 **Ursid meteor shower peak December 2026** — The Ursid meteor shower peaks overnight on December 21-22 during a narrow viewing window.
   - Angle: Ursid Meteor Shower Peaks Dec. 21-22: How and When to Watch · Show: meteor shower night sky · Next: Peak viewing window
-  - 8 outlets · first report 38 h ago · [news](https://news.google.com/rss/articles/CBMifkFVX3lxTFBUbEFpbkJVNWtWMkFzQVVGdWFScFFtWl9nbGtjTVAzU3JvQWRndThiS05EUU5IMHRLRGJIajFjVjRLUnVQMGVuZEdBUXM4X0d3YzdrOVc0VTdBM2kwRE5jcVllMVQ0X1FNUUhUSDctajJDckJ3cmlPWFd2MDVVUQ?oc=5)
+  - 8 outlets · first report 39 h ago · [news](https://news.google.com/rss/articles/CBMifkFVX3lxTFBUbEFpbkJVNWtWMkFzQVVGdWFScFFtWl9nbGtjTVAzU3JvQWRndThiS05EUU5IMHRLRGJIajFjVjRLUnVQMGVuZEdBUXM4X0d3YzdrOVc0VTdBM2kwRE5jcVllMVQ0X1FNUUhUSDctajJDckJ3cmlPWFd2MDVVUQ?oc=5)
 - **55** 🇺🇸 **Ursid meteor shower and Christmas supermoon** — The Ursid meteor shower peaks alongside a Christmas supermoon as the final celestial show of 2026.
   - Angle: Ursid Meteor Shower And Christmas Supermoon Light Up The Sky · Show: meteor shower photos
-  - 20 outlets · first report 18 h ago · [news](https://news.google.com/rss/articles/CBMibEFVX3lxTFByRlZoU2dIcEF2NkV6VHJJaXlRWURBajczT2h3eGpiWUdWNFZQZWN1RFgxZFdVYlR5cFQ5WXlZeUZpU0Z6ZzJ5dHBkeHctWXA1UDc3LXRqclJkX2NtN1RYMHBDb2lMaEI4VnZ1TQ?oc=5)
+  - 20 outlets · first report 19 h ago · [news](https://news.google.com/rss/articles/CBMibEFVX3lxTFByRlZoU2dIcEF2NkV6VHJJaXlRWURBajczT2h3eGpiWUdWNFZQZWN1RFgxZFdVYlR5cFQ5WXlZeUZpU0Z6ZzJ5dHBkeHctWXA1UDc3LXRqclJkX2NtN1RYMHBDb2lMaEI4VnZ1TQ?oc=5)
 - **51** 🇺🇸 **Ursid meteor shower and winter full moon** — Winter arrives alongside the peak of the Ursid meteor shower and the brightest full moon of the year.
   - Angle: Ursid meteor shower peak and brightest full moon arrive to kick off winter · Show: meteor shower and full moon stock footage
-  - 22 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMibEFVX3lxTE9zNTVlNC1MQlNZM2J0QjVyNG9BX1pVT09STHNDR2xUOVpVZHRsdG0yRnJVR0ZNU2FrQ3UyY2dfRk81OWg3Y3lMOW0yQTh5SjBOQXhtVXhiYnI2T0hKelZHTkowTklCVTVYVVp4aA?oc=5)
+  - 22 outlets · first report 37 h ago · [news](https://news.google.com/rss/articles/CBMibEFVX3lxTE9zNTVlNC1MQlNZM2J0QjVyNG9BX1pVT09STHNDR2xUOVpVZHRsdG0yRnJVR0ZNU2FrQ3UyY2dfRk81OWg3Y3lMOW0yQTh5SjBOQXhtVXhiYnI2T0hKelZHTkowTklCVTVYVVp4aA?oc=5)
 - **50** 🇺🇸 📹 **Ursid meteor shower and cold moon** — The Ursid meteor shower peaks overnight alongside the closest and brightest full moon of 2026.
   - Angle: Ursid Meteor Shower and Brightest Full Moon Peak Ahead of Christmas · Show: meteor shower night sky · Next: Peak viewing night conclusion
-  - 28 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMibEFVX3lxTFByRlZoU2dIcEF2NkV6VHJJaXlRWURBajczT2h3eGpiWUdWNFZQZWN1RFgxZFdVYlR5cFQ5WXlZeUZpU0Z6ZzJ5dHBkeHctWXA1UDc3LXRqclJkX2NtN1RYMHBDb2lMaEI4VnZ1TQ?oc=5)
+  - 28 outlets · first report 37 h ago · [news](https://news.google.com/rss/articles/CBMibEFVX3lxTFByRlZoU2dIcEF2NkV6VHJJaXlRWURBajczT2h3eGpiWUdWNFZQZWN1RFgxZFdVYlR5cFQ5WXlZeUZpU0Z6ZzJ5dHBkeHctWXA1UDc3LXRqclJkX2NtN1RYMHBDb2lMaEI4VnZ1TQ?oc=5)
 - **47** **NASA SOHO satellite UFO near sun** — NASA's SOHO satellite captures a glowing object near the sun, sparking alien speculation and space debris theories.
   - Angle: NASA Satellite Spots Mysterious Glowing Orb Near Sun · Show: NASA SOHO footage
   - 3 outlets · first report 14 h ago · [news](https://news.google.com/rss/articles/CBMiigFBVV95cUxOa002RTdzakw0NzVRTHdRVzhHazZENk9qcFREWnJqNE5SdTQ1eXF0QUt4V1BjbFNUdzJjWVlxbHczOXBKTmY5RW0zR0ktZmRNYnRaZTVST2lzSlZBQ3JraFdaLWN6cnRFdGhseGFKZ2p4NUpQWUJVYnZWQ0k5bktFa1c1MWNhejVLLWc?oc=5)
-- **41** 🇺🇸 **Record US aurora photos** — A record number of U.S. aurora photos are featured in the Northern Lights contest.
-  - Angle: Record number of U.S. aurora photos featured in Northern Lights contest · Show: aurora photos
-  - 3 outlets · first report 47 h ago · [news](https://news.google.com/rss/articles/CBMirAFBVV95cUxNdlptZDNWVlNsYTRwT2RnZXFXdWtObVd5ZnE3RjEzVHlnVmRqZHdHQ2Nxd0VjZFJWUVFwaXJnYkRuSktQcWc5VXNxUkhPbENIeDhIMXYzMmEzeGJvQUVTS1lGQ0FHMHo2YXF5b3pVbXpTX3BpVENkakF1NGRGRXpXS3NzRHMxZE41LW5WUURsQklWUm54bnJudFJWdHQyaVpTVEF6Y0Vsc3ZjX0Qw?oc=5)
