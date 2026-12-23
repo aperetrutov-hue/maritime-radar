@@ -1,5 +1,5 @@
 {
- "ai_calls": 59,
+ "ai_calls": 64,
  "alerts": [],
  "blocked": [
   {
@@ -413,6 +413,34 @@
    "story": "local-medical-emergency",
    "title": "Dog Found Dead in Cave Spring House Fire",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "aviation-accident-report",
+   "title": "NTSB: Pilot's Failure to Maintain Directional Control Cited in Zenith CH750 Takeoff Accident",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "local-crime-tacoma",
+   "title": "Ax-wielding, masked crew arrested after robbing North Tacoma jewelry store at gunpoint",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "turkish-us-shipbuilding-proposal",
+   "title": "Turkish Shipyard Proposes Building Two U.S. Navy Frigates in Istanbul",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "liverpool-police-appeal",
+   "title": "Police appeal after report of sexual touching at Liverpool hotel event",
+   "us": false
   }
  ],
  "morning_sent": false,

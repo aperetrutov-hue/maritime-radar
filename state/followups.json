@@ -10813,7 +10813,7 @@
  "our-bayesian": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2024-08-19T00:00:00+00:00",
-  "last_check": "2026-12-22T21:32:23+00:00",
+  "last_check": "2026-12-23T03:58:36+00:00",
   "niche": "BOAT",
   "one_line": "superyacht Bayesian sank off Porticello Sicily, 7 dead, MAIB and Italian probe",
   "ours": true,
@@ -10833,7 +10833,7 @@
  "our-carlin-tunnel": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-12-10T00:00:00+00:00",
-  "last_check": "2026-12-22T21:32:23+00:00",
+  "last_check": "2026-12-23T03:58:36+00:00",
   "next": "Official cause determination and final investigation report",
   "next_date": "2027-01-15",
   "niche": "ENG",
@@ -10894,7 +10894,7 @@
  "our-flatbush-collapse": {
   "added": "2026-12-22T14:37:41+00:00",
   "first": "2026-11-11T00:00:00+00:00",
-  "last_check": "2026-12-22T21:32:23+00:00",
+  "last_check": "2026-12-23T03:58:36+00:00",
   "next": "Response from the defendants or updates from the Department of Buildings investigation",
   "next_date": "2027-01-15",
   "niche": "ENG",
@@ -10917,7 +10917,7 @@
  "our-hudson-helicopter": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2025-04-10T00:00:00+00:00",
-  "last_check": "2026-12-22T21:32:23+00:00",
+  "last_check": "2026-12-23T03:58:36+00:00",
   "next": "Final safety recommendations for tour operators",
   "next_date": "2027-02-01",
   "niche": "FLIGHT",
@@ -10949,7 +10949,7 @@
  "our-i64-afton-rockslide": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-12-15T00:00:00+00:00",
-  "last_check": "2026-12-22T21:32:23+00:00",
+  "last_check": "2026-12-23T03:58:36+00:00",
   "next": "Cleanup progress and reopening schedule of the highway",
   "next_date": "2026-12-25",
   "niche": "ENG",
@@ -11039,7 +11039,7 @@
  "our-jeju-air-2216": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2024-12-29T00:00:00+00:00",
-  "last_check": "2026-12-22T21:32:23+00:00",
+  "last_check": "2026-12-23T03:58:36+00:00",
   "niche": "FLIGHT",
   "one_line": "Jeju Air flight 2216 belly landing and mound crash at Muan",
   "ours": true,
@@ -11944,12 +11944,12 @@
   "added": "2026-12-23T02:30:53+00:00",
   "first": "2026-12-22T03:11:30+00:00",
   "last_check": "2026-12-23T02:30:53+00:00",
-  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYXFmeHd3eUgwbk5FLVBXeUJMSHhBaTBmZm11Q2lyendvR050bFFXaFRoUHpfQ1FxeHlXOTM2SHk5R1E0MXdWTWJIWnlkYlc1YjVNaEJpM241TFp6QXhHNHRBblJzZnZwdW51d1NWU2hyT0xONlljb1pJLV9CMHpCNVFNSUFyZ3ZLN1BOY1BvMGVZdVBfSnfSAZsBQVVfeXFMTUVKLVlXM2duT2ZMWnZUZy16Y0NyTHljVFI4MFZaWWZoTW5vTlZPd2cwVk1YWXVlX3AxOEpuQTc4WVdOc05uMVNfeTIwc1ZhWk5QS2thd2FZUVVpMllxRzNTd0pxckZVd19HSVFaRnZFcURkal9qRHgzOExsTENiZUFKRU9IT3YzZUZaT19vR2thSkZHLUMxTVBsRUE?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPOFRaVUk5V0dtZ0xmdmNaMnVRNUNJa1pIM3hKOE1SdExXLUpyYXR3X00xMUV1Ti1QRlk4ejljUmNxQ1l5VXZ1M05wb0RqTXplUGR2THhRMGExa0hGNVZqOVdrVEZVNWN5aEdHNHhJQnE2WkNxcjV0REJhT2J6RUt2V1FTNThhdzA?oc=5",
   "next": "recovery efforts",
   "next_date": "2026-12-24",
   "niche": "DISASTER",
-  "one_line": "A landslide in southern Peru killed at least 23 people and injured dozens more.",
-  "topic": "Peru landslide disaster",
+  "one_line": "At least 23 people have been killed in a landslide in southern Peru triggered by heavy rains.",
+  "topic": "Peru landslide",
   "waves": []
  },
  "pet-raccoon-attacks-baby-florida": {
@@ -13213,6 +13213,16 @@
   "topic": "Seattle winter storm power outages",
   "waves": []
  },
+ "seattle-winter-storm-travel": {
+  "added": "2026-12-23T03:58:36+00:00",
+  "first": "2026-12-21T15:46:36+00:00",
+  "last_check": null,
+  "link": "https://youtu.be/TohIXPLeIvA",
+  "niche": "WEATHER",
+  "one_line": "A massive snowstorm in Seattle has caused widespread power outages and holiday travel chaos.",
+  "topic": "Seattle winter storm",
+  "waves": []
+ },
  "serbia-ammunition-factory-explosion-16-dead": {
   "added": "2026-12-19T08:50:14+00:00",
   "first": "2026-12-18T14:42:33+00:00",
@@ -14107,11 +14117,11 @@
   "added": "2026-12-18T00:54:13+00:00",
   "first": "2026-12-16T23:42:13+00:00",
   "last_check": "2026-12-22T17:33:54+00:00",
-  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPU3R2aDFzNE1veDNRczRUYXBWTDN1TjJYUnBJd2JsbjZIM2s3aFQ3RGd1Ql8taGFIc0JLYV9rQ2JEMnplam1GU0x1eUY5WWZia3RXbE1CbmFpX01UbXpVdkZ5QXkxN0hRVlQxTzJUdEdQSHpSdkx5YnNMVXotODdDaFN4M3NSaS0tNEV4aDFnNG5tWGFBa1VVMmZxLWJBWW9HZElDeVlTb0s4VnJ2UDZLSmNR0gG3AUFVX3lxTE1JUUYtVENoV3FxcXg0RDgzTExYc2xnMlhqSHd3dGZrQTNTRk91Z3lzRUs5RzBmcHIzV3lMdUMtU0ZUMVBhYzV0TktvNU94aGltZ3NHQ2JqbXllMm9IZDMtVkRjR0k1NHE1ZDBzZklwWXpmT1JkdUR6dVNVVHo0SDd6Z0k2TkVzdjl3OWxPNjZVOHJhcmJoQVVFZTcyUTZrcVRrWndZQmR1WWNxRDJVWXlKdTZhTzY4UQ?oc=5",
-  "next": "Flight 17 launch",
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORlZ1RE5EclF4ZWpabV9GS1lHQUF2Z1FJRnJab3hPRWdrOW56VzJXQ0hhZEhqQkxWa3hRcTR2YlBQRkJKdDNDYVhKbjREdmpQYnV6VjZlb0txSjNXbkNUZjMtaTJleXhiT1RjZnZ3bjR0bFF4elJsaF9rRzlqUk5VNXlNTHI2ZnlsN1JSTzRFZjRnalpoRkxBclRROEtKcEdRTk82el9kNldzaE42UktRMTlOaEg?oc=5",
+  "next": "next launch",
   "next_date": "2027-03-01",
   "niche": "SPACE",
-  "one_line": "SpaceX successfully completed the first-ever double catch of both the Starship spacecraft and the Super Heavy booster.",
+  "one_line": "SpaceX successfully completed the first full recovery of an orbital rocket with the Starship Flight 16 mission in Texas.",
   "topic": "SpaceX Starship Flight 16",
   "waves": []
  },
@@ -14770,6 +14780,16 @@
   "topic": "Texas petrochemical plant explosion fire",
   "waves": []
  },
+ "texas-tornado-outbreak": {
+  "added": "2026-12-23T03:58:36+00:00",
+  "first": "2026-12-23T01:01:44+00:00",
+  "last_check": null,
+  "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOTnp3SjJ4M0FuZzdaQlJBNldSR1IybzdTTDNBbHFUQU5rWmhLb3c4bW4tX2ctWTN2UmhqSV9iZklfWXZ4MzJwZzNPVXVIOUNrcjZXUU1FelA5X05OMUh5b1VDMXR4WG4xS05mWkFUUmJJUzJPUjh0bFc0M294ZG5iNFA2TUpzSnAwYjhZdkVOQl9TRk1BQXVJekMyeTcybmFMWjJ6QmVkaTI2SUtlVWY5VVdBckR1cUMtQkZSMHY2YjdiZkQtT1QtTVRCMkNoaDBGcTQ1SkVWcXJ1QUlpM1RDc2tjZ0ZDWHFkQTY0bGE4LXRtY0hSekJ0TUd6SklJMWc?oc=5",
+  "niche": "WEATHER",
+  "one_line": "A tornado in Jasper County, Texas, has caused major damage and multiple injuries in the Buna and Evadale areas.",
+  "topic": "Jasper County tornado",
+  "waves": []
+ },
  "the-plaza-hotel-closing-renovations": {
   "added": "2026-12-20T17:26:03+00:00",
   "aka": [
@@ -14827,12 +14847,12 @@
   ],
   "first": "2026-12-21T21:37:00+00:00",
   "last_check": "2026-12-23T02:01:38+00:00",
-  "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE15c0E5STZaVWJQYmtSb1FVLXk5bE8ySkpxZWc1a2ZJZzJRTmJRZlZoMlhFb0twZGsxVGZJa3YxSDZWdGwtTHpycVFteDZYMXJpUDFnX25xOUFWOFg2TUxrNmRENnRFRDNBVjBoOU5jOGpQdHhpZ25kaUppQ2I?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9pV055RGQ4MlhpUjRjdDRoSjRQdVNhLU9fa3dVOE5ueldGcC1nZGlxeE5JM3FXZFNLTFFJWkp6VjVSM2xoYjVZWFV5NE9taGE1ZGgtenJiV0tCZEZpd1JxZFBERmFqSDIxRHktVFNGM2N0dGVkLU5rNEo5VmY?oc=5",
   "next": "Rescue operation completion",
   "next_date": "2026-12-24",
   "niche": "ENG",
-  "one_line": "Two people are dead following the collapse of an apartment building in Konya, Turkey.",
-  "topic": "Konya building collapse",
+  "one_line": "Two people are dead after a building collapsed in central Turkey.",
+  "topic": "Turkey building collapse",
   "waves": [
    {
     "at": "2026-12-23T02:01:38+00:00",
@@ -15058,6 +15078,16 @@
   "topic": "US winter storm",
   "waves": []
  },
+ "us-winter-storm-outbreak": {
+  "added": "2026-12-23T03:58:36+00:00",
+  "first": "2026-12-23T03:20:00+00:00",
+  "last_check": null,
+  "link": "https://www.cnn.com/2026/12/22/weather/live-news/snow-storm-holiday-travel-climate",
+  "niche": "WEATHER",
+  "one_line": "A major cross-country storm is bringing blizzard warnings to the Midwest and tornado watches to the South.",
+  "topic": "US winter storm outbreak",
+  "waves": []
+ },
  "us-winter-storm-power-outages": {
   "added": "2026-12-21T08:57:46+00:00",
   "aka": [
@@ -15069,7 +15099,7 @@
   "next": "storm dissipation",
   "next_date": "2026-12-24",
   "niche": "WEATHER",
-  "one_line": "A massive winter storm has left hundreds of thousands of Americans without power, causing significant travel disruptions ahead of Christmas.",
+  "one_line": "Winter storms have left thousands without power across the US during the busiest travel week of the year.",
   "topic": "US winter storm power outages",
   "waves": []
  },
