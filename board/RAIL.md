@@ -1,4 +1,4 @@
-# News board — Wed 23 Dec 22:47 Vilnius
+# News board — Wed 23 Dec 23:22 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -14,16 +14,19 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 77 outlets · first report 23 h ago · YT best: WISN 12 News 12K in 14.5h · [news](https://news.google.com/rss/articles/CBMingFBVV95cUxPMFVPcmxLUGJOMUJVa0FZVmVoekEyVmx3V1V4eUZ2SktjOHVfcFRNOGI1R1lSM2ZzOWVSaTE4X0dwLXE0T1htQk54QmJLR3NZWDR4Q25lcEdNcEctUVdpbmp4UEdVS0JQQzB1bG9UYUtlR3ByRV9xclVERnEwMnZieFd4bHRPLWcwVVExdE1Hck1WNlJBVGRHT0ZHbk5QQQ?oc=5)
 - **57** 🎥 **Tokyo commuter train derailment injuries** — A commuter train derailed during Tokyo's morning rush hour, injuring at least five passengers.
   - Angle: Commuter Train Derails During Tokyo Morning Rush Hour, Injuring at Least 5 Passengers · Show: derailed train car footage · Next: transport safety board report
-  - 24 outlets · first report 19 h ago · [news](https://news.google.com/rss/articles/CBMirgFBVV95cUxOSGZvNnZqeDlkRENLX0RwM29FRTJvdEJEWFEzZTB6U18wcGdCMFNybi1LZWUzemNxZFZFTjI0ZWhyYnZxT3BjbFVhQ0YtaUtzUHY1dFNNeXNYLVpTV2VhcFBxemMxemU2SW9YUjUyQVdIMmJIbUZ4bmM2MXNDc2k3U01Mc2lMN1RIUEJBb3g1OXRvdzdMN3lGQUxEYWpwQmptOFA5VXFsR2g0akJxWXfSAbMBQVVfeXFMTmQ1UDZIR0h6VkoyNG9oODY3dkp1OHFmWDhVVkpzQWJJcnRwMnBCRk92U3FCTUYyRFZjaEVZOEFHX1BMME5fLUxzbE81WlpPcWgwaVBoU1UtdktVd00ya1lOWGpyV0VlNkU0V0xoYmY1X0owMm1TUEVVVjZvUlV3QVhhbTVqbGRyYUw3MDV3R3JnNTFJVFBTMnZuRkdFSGxmMThYQ0EwOHdwLW5rSXN4clBkenc?oc=5)
+  - 24 outlets · first report 20 h ago · [news](https://news.google.com/rss/articles/CBMirgFBVV95cUxOSGZvNnZqeDlkRENLX0RwM29FRTJvdEJEWFEzZTB6U18wcGdCMFNybi1LZWUzemNxZFZFTjI0ZWhyYnZxT3BjbFVhQ0YtaUtzUHY1dFNNeXNYLVpTV2VhcFBxemMxemU2SW9YUjUyQVdIMmJIbUZ4bmM2MXNDc2k3U01Mc2lMN1RIUEJBb3g1OXRvdzdMN3lGQUxEYWpwQmptOFA5VXFsR2g0akJxWXfSAbMBQVVfeXFMTmQ1UDZIR0h6VkoyNG9oODY3dkp1OHFmWDhVVkpzQWJJcnRwMnBCRk92U3FCTUYyRFZjaEVZOEFHX1BMME5fLUxzbE81WlpPcWgwaVBoU1UtdktVd00ya1lOWGpyV0VlNkU0V0xoYmY1X0owMm1TUEVVVjZvUlV3QVhhbTVqbGRyYUw3MDV3R3JnNTFJVFBTMnZuRkdFSGxmMThYQ0EwOHdwLW5rSXN4clBkenc?oc=5)
 - **54** 🇺🇸 📹 **Monroe train crash** — A collision between a train and a vehicle in Monroe has forced the closure of a local roadway.
   - Angle: Train and vehicle crash shuts down Monroe road · Show: crash scene
-  - 3 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMipgFBVV95cUxQLW4wUnladkVuQ3hDa01kbGF3TUlWei1UOWVhMHozOUZzT1g3ZGRJUHJvam5HaFZ2TkZfRGZ2TmxTMzZ2NGo1V1ZkSDl0dDNmUWNHUGhVaExrUWt1Q196SmRWN1JvR0FSdUJHdDkzUDM3Q0RMR29lYkFtaENHZUNSdklmdXJCZGRuUk50T2c2TDhKYWtiM09ya0xzaTVNb1FmVlJONG1B?oc=5)
+  - 3 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMipgFBVV95cUxQLW4wUnladkVuQ3hDa01kbGF3TUlWei1UOWVhMHozOUZzT1g3ZGRJUHJvam5HaFZ2TkZfRGZ2TmxTMzZ2NGo1V1ZkSDl0dDNmUWNHUGhVaExrUWt1Q196SmRWN1JvR0FSdUJHdDkzUDM3Q0RMR29lYkFtaENHZUNSdklmdXJCZGRuUk50T2c2TDhKYWtiM09ya0xzaTVNb1FmVlJONG1B?oc=5)
 - **49** 🇺🇸 **Jackson County train derailment** — A train derailed in Jackson County, Alabama, with no injuries reported.
   - Angle: Train derailment reported in Jackson County · Show: derailment site photos
   - 11 outlets · first report 23 h ago · [news](https://news.google.com/rss/articles/CBMiWkFVX3lxTE95NGFtMUxGVVNyV0hNZllMN3RsNDN4QkNrVE1hRTJINW51clFQcl9FTm9zNC1sa1NVQVJpYlNyS0M1U3FSMzBTQ2FEYzI5d2I5VDh0Q0hXVzlLZw?oc=5)
+- **48** 🇺🇸 📹 **jackson-county-train-derailment** — 
+  - Angle: Train Derails in Jackson County: No Injuries Reported · Show: derailment scene
+  - 7 outlets · first report 23 h ago · [news](https://news.google.com/rss/articles/CBMinAFBVV95cUxNRkMtUGlpZERLYWZheVVvQnhud01TX0tGTkJCb1RjNEh1Q2VzbnRkOWZBTDVFMjBNa1YtYlJaR0tRNy1TY1FxeFlCZENGbGhobHZhRE0xdjRKZnREUVg2NzBxTjZCWGdtbE5RSkJ4dFZMdnVrV0Z5UklnR2lWZW5rOVRvdzBwMURJWTY2UFUzVi1Nd1NHaXZEX1NHd2U?oc=5)
 - **45** 📹 **Keisei train derailment** — A train derailment on the Keisei line in Tokyo left five people injured and disrupted rail services.
   - Angle: Five injured in Keisei train derailment in Tokyo · Show: derailment footage
-  - 20 outlets · first report 19 h ago · [news](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBkT1dvbk1nSWtxZ2t0RjFoaTdPSGUxcDh4RllyR0k3RUowaTFjLVZsWVFZdHJrLU8xZlJyUkRJZ1ZMdlQzZE5PeE50MFI0VTFyRXlsTVA4Ulk3UQ?oc=5)
+  - 20 outlets · first report 20 h ago · [news](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBkT1dvbk1nSWtxZ2t0RjFoaTdPSGUxcDh4RllyR0k3RUowaTFjLVZsWVFZdHJrLU8xZlJyUkRJZ1ZMdlQzZE5PeE50MFI0VTFyRXlsTVA4Ulk3UQ?oc=5)
 - **43** 🇺🇸 **Monroe train crash** — A roadway in Monroe has reopened following a collision between a train and a vehicle.
   - Angle: Road reopens after train hits car in Monroe · Show: crash scene
-  - 4 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMioAFBVV95cUxNWGZSa1BDMUdTUEN3cE9WbEo0cDNKNHpRTVVZdXRDTktscVNUa3o3MUpMVFMtM1lvS1dXNUJPdEQ2TmlVM2ZPSzlEQ2NiaGIta25UaElDRmhqcXRJTDJscHF2SmR4eFVScmhwYXN6b0NNMzA3Z25MS19TT3lzWmhvSVEwc2ZBVDlqNGoxVnowUmxLOHZyU3pwcjJiYlVGVlJv0gG0AUFVX3lxTE9EcUVVS3VramFWMnNJcnlKZjAzdERaNDk3ajFrLThyMXhVcFZ3b2JUSUpCZVowbG5neXhPaGI1S3dMc1EwRTVqc1dBdjBvUkdXaTJfVE9nWWhqSUhvVFdkYklwUVh5NnRRQTlST2lET2g0cHZ4OEhuWHpRcVJVQ2ptUFdRVThzLXJYOVJWUXNDWkFTd1k5Rzg5aEdrXzZ1OWRxcDJYYTdjX1dGeUdtY01yeG9HMA?oc=5)
+  - 4 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMioAFBVV95cUxNWGZSa1BDMUdTUEN3cE9WbEo0cDNKNHpRTVVZdXRDTktscVNUa3o3MUpMVFMtM1lvS1dXNUJPdEQ2TmlVM2ZPSzlEQ2NiaGIta25UaElDRmhqcXRJTDJscHF2SmR4eFVScmhwYXN6b0NNMzA3Z25MS19TT3lzWmhvSVEwc2ZBVDlqNGoxVnowUmxLOHZyU3pwcjJiYlVGVlJv0gG0AUFVX3lxTE9EcUVVS3VramFWMnNJcnlKZjAzdERaNDk3ajFrLThyMXhVcFZ3b2JUSUpCZVowbG5neXhPaGI1S3dMc1EwRTVqc1dBdjBvUkdXaTJfVE9nWWhqSUhvVFdkYklwUVh5NnRRQTlST2lET2g0cHZ4OEhuWHpRcVJVQ2ptUFdRVThzLXJYOVJWUXNDWkFTd1k5Rzg5aEdrXzZ1OWRxcDJYYTdjX1dGeUdtY01yeG9HMA?oc=5)

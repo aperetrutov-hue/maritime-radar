@@ -1,5 +1,5 @@
 {
- "ai_calls": 249,
+ "ai_calls": 254,
  "alerts": [],
  "blocked": [
   {
@@ -2127,6 +2127,20 @@
    "story": "mexican-navy-smuggling-seizure",
    "title": "Mexican Navy Seizes 8 Million Fake Cigarettes in Michoacán",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "clark-county-fire-truck-crash",
+   "title": "Moment truck SMASHES through wall into employee",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "winter-storm-rescue",
+   "title": "Washington Woman and Two Dogs Rescued After Two Days Trapped in Snowbound Car",
+   "us": true
   }
  ],
  "morning_sent": true,

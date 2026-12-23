@@ -6747,21 +6747,30 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
+  "brk_at": "2026-12-23T21:22:57+00:00",
+  "brk_score": 10,
   "first_seen": "2026-12-23T20:14:50+00:00",
   "headlines": [
-   "Clark County fire engine rolls over on snowy road"
+   "Clark County fire engine rolls over on snowy road",
+   "Moment truck SMASHES through wall into employee"
   ],
   "hot": null,
-  "last_seen": "2026-12-23T20:14:50+00:00",
+  "last_seen": "2026-12-23T21:22:57+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVGJDRzN1Qk8wTFVWcnVrUjFMWG1wNVVzZ2g1cEJ2Uko5SVZ2dUJpajNBaURNcE5ySDlCSHdwOS02QVBHOXhRbFBXWlNSY3FqdlAxSWVFZURCM1ZWQ0xvUnJSWE1QZFRHWFIyajVMa3FsVVpMaUs5eGhRLWJsM1U4VHRXN3VyZTI2RDVjaFZCN0VBc2luZTAyMmozREdmV29ydGc?oc=5",
-   "published": "2026-12-23T00:35:16+00:00",
-   "title": "Clark County fire engine rolls over on snowy road"
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNa3NVNFVOYzNCc3BmVDhmN3UxWGgyLWxHNHk3OHNfUEVSZnplaHM1a2g5TlFjM1V4SXhQaF9KV3gyRWdja21SWTRWQ1NKUUFPVlBDeGRVcUlNQzNxNFBKX2Jsdy1UdlB4MC11ZTNmNDNyaHFGbjZnamRJZkJ1M2JvNHQ0OXowRG1jeE0wZWplZ19Td2g2U3ZUdU92YS1NUkFXTXcwUjV1Wmc?oc=5",
+   "published": "2026-12-23T10:07:20+00:00",
+   "title": "Moment truck SMASHES through wall into employee"
   },
   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVGJDRzN1Qk8wTFVWcnVrUjFMWG1wNVVzZ2g1cEJ2Uko5SVZ2dUJpajNBaURNcE5ySDlCSHdwOS02QVBHOXhRbFBXWlNSY3FqdlAxSWVFZURCM1ZWQ0xvUnJSWE1QZFRHWFIyajVMa3FsVVpMaUs5eGhRLWJsM1U4VHRXN3VyZTI2RDVjaFZCN0VBc2luZTAyMmozREdmV29ydGc?oc=5",
   "names": [],
   "one_line": "A Clark County fire engine rolled over on a snowy road.",
-  "recent": [],
+  "recent": [
+   {
+    "published": "2026-12-23T10:07:20+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
   "score": 10,
   "sources": [
    "NewsBreak: Local News & Alerts"
@@ -10843,40 +10852,6 @@
   "topic": "New landing craft procurement",
   "us": false
  },
- "eagles-notebook-injuries": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -59,
-  "first_seen": "2026-12-16T20:54:42+00:00",
-  "headlines": [
-   "Eagles notebook: Vic Fangio forging ahead as Jonathan Greenard, Jalyx Hunt go down for season"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-16T20:54:42+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPX3B1TFNjcnk4dHBZTThXN0NkWUxLNHJJXzdhdks1VFZ6XzNYUVdEN1hPM080amRWRk9ZMHgyTzZwN3hIdGE1VFQzRi1vRDVfdDdqZnlhamgzRldOLWhZdHZGR3M2VE43Y0dCVTVKemVQR2tVdTVtMjloRnpCQU5VSkF5S09kT1NFRFBCN0RPdmhtRk9OOEJkRVFYSm4wTE5PemZkNUtncXRDUnpVTG16RDhlS3VQbmJVU3J0T1BlZl93a1AxS2VHRg?oc=5",
-   "published": "2026-12-16T10:16:13+00:00",
-   "title": "Eagles notebook: Vic Fangio forging ahead as Jonathan Greenard, Jalyx Hunt go down for season"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPX3B1TFNjcnk4dHBZTThXN0NkWUxLNHJJXzdhdks1VFZ6XzNYUVdEN1hPM080amRWRk9ZMHgyTzZwN3hIdGE1VFQzRi1vRDVfdDdqZnlhamgzRldOLWhZdHZGR3M2VE43Y0dCVTVKemVQR2tVdTVtMjloRnpCQU5VSkF5S09kT1NFRFBCN0RPdmhtRk9OOEJkRVFYSm4wTE5PemZkNUtncXRDUnpVTG16RDhlS3VQbmJVU3J0T1BlZl93a1AxS2VHRg?oc=5",
-  "names": [],
-  "one_line": "Philadelphia Eagles notebook highlights defensive adjustments following season-ending player injuries.",
-  "recent": [
-   {
-    "published": "2026-12-16T10:16:13+00:00",
-    "source": "The Mercury",
-    "trade": false
-   }
-  ],
-  "score": 0,
-  "sources": [
-   "The Mercury"
-  ],
-  "title": "Eagles notebook: Vic Fangio forging ahead as Jonathan Greenard, Jalyx Hunt go down for season",
-  "topic": "Philadelphia Eagles player injuries",
-  "us": true
- },
  "east-coast-cruise-passenger-overboard": {
   "alerted": null,
   "big_sent": false,
@@ -11612,40 +11587,6 @@
   "title": "Driver fled fatal, high-speed crash after taking over from mate he thought was too slow",
   "topic": "Fatal high-speed car crash",
   "us": false
- },
- "fda-cancer-blood-test": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -59,
-  "first_seen": "2026-12-16T20:54:42+00:00",
-  "headlines": [
-   "International News: FDA approves 1st blood test designed to detect multiple types of cancer"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-16T20:54:42+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNejl4Znowd3dTSl9BTk9yaFpMWFlLQS1WTFFPWGtDUlVuRUtMb1B6UmNnMmNPczc3NHBlaEQ1dlc0WnY4U2YxNFl0S1BTUWMzTjliY1N3N3JtRGFDSWlIVThWNzBVRnN5UWhzOGt6VUJIcUp1UjJ3RzVSZTlqQ1YxOWtoSk9TUFlEQmV2NHNrMVJTOHR5NlR6NHRhd2g1cnFlTWVVVzlTb3FtUXltV09sblczWmhFQkN2Z1d0YU5yclpZVHc1eXd3VHZNMWpibnZUSURJ?oc=5",
-   "published": "2026-12-16T19:26:35+00:00",
-   "title": "International News: FDA approves 1st blood test designed to detect multiple types of cancer"
-  },
-  "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNejl4Znowd3dTSl9BTk9yaFpMWFlLQS1WTFFPWGtDUlVuRUtMb1B6UmNnMmNPczc3NHBlaEQ1dlc0WnY4U2YxNFl0S1BTUWMzTjliY1N3N3JtRGFDSWlIVThWNzBVRnN5UWhzOGt6VUJIcUp1UjJ3RzVSZTlqQ1YxOWtoSk9TUFlEQmV2NHNrMVJTOHR5NlR6NHRhd2g1cnFlTWVVVzlTb3FtUXltV09sblczWmhFQkN2Z1d0YU5yclpZVHc1eXd3VHZNMWpibnZUSURJ?oc=5",
-  "names": [],
-  "one_line": "The FDA approves the first blood test designed to detect multiple types of cancer.",
-  "recent": [
-   {
-    "published": "2026-12-16T19:26:35+00:00",
-    "source": "Belize News and Opinion on www.breakingbelizenews.com",
-    "trade": false
-   }
-  ],
-  "score": 0,
-  "sources": [
-   "Belize News and Opinion on www.breakingbelizenews.com"
-  ],
-  "title": "International News: FDA approves 1st blood test designed to detect multiple types of cancer",
-  "topic": "FDA approves multi-cancer blood test",
-  "us": true
  },
  "fedex-jet-miami-runway-overrun": {
   "alerted": null,
@@ -15969,42 +15910,6 @@
   "topic": "I-65 crane crash",
   "us": true
  },
- "i-70-semi-crash": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-16T20:54:42+00:00",
-  "brk_score": 0,
-  "eff": -59,
-  "first_seen": "2026-12-16T20:54:42+00:00",
-  "headlines": [
-   "I-70 WB closed after semi crash"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-16T20:54:42+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVjVOSXFEcEZiTnp1NlBfZnBRdEg4cjRxRnFwQUJnY21ma3Q4V0had1kwcktoZk1CSERqT1lHTVVmbDRZU2Z1Z0ZtOUJBUGVnNllkTm1Ybzh6d0VzOVVEUkgwelRzb19RTVlsOGFHSU1abVBSOXpycnRlUkh4bFVaYWtLNzIzQ3ppdmswV01PaDFNTVVMeDJvQQ?oc=5",
-   "published": "2026-12-16T16:04:38+00:00",
-   "title": "I-70 WB closed after semi crash"
-  },
-  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVjVOSXFEcEZiTnp1NlBfZnBRdEg4cjRxRnFwQUJnY21ma3Q4V0had1kwcktoZk1CSERqT1lHTVVmbDRZU2Z1Z0ZtOUJBUGVnNllkTm1Ybzh6d0VzOVVEUkgwelRzb19RTVlsOGFHSU1abVBSOXpycnRlUkh4bFVaYWtLNzIzQ3ppdmswV01PaDFNTVVMeDJvQQ?oc=5",
-  "names": [],
-  "one_line": "Interstate 70 westbound is closed following a semi-truck crash.",
-  "recent": [
-   {
-    "published": "2026-12-16T16:04:38+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 0,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "I-70 WB closed after semi crash",
-  "topic": "I-70 semi truck crash",
-  "us": true
- },
  "i-81-suv-bridge-pier-crash": {
   "alerted": null,
   "big_sent": false,
@@ -19508,40 +19413,6 @@
   "title": "LASWA advances ferry safety training with watchkeeping module",
   "topic": "LASWA ferry safety watch training",
   "us": false
- },
- "laurel-oaks-christmas-party": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -59,
-  "first_seen": "2026-12-16T20:54:42+00:00",
-  "headlines": [
-   "Laurel Oaks neighborhood hosts Christmas party"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-16T20:54:42+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPcG1pdXZyX0h1VUtDZktkLURyNTZMOXAzYWotVXJRbDA5TDdROWppYkdjMzFNUDNwUWhTLUNNZVJxYnpmcG5RZXp4TnFfdzAwYUpMbUtjOWJsaDNFSmJCNlppVnJYaGE4WFpiZ2J4V1BxZF95MGVwS1A5aXB1VXJsUy1XZ3RsWDlYenVTUmNjMmxxQ0NDWVZoMXhVX3JoTy1IVlQ1U0kzSmJNYjhNTUticEk4cnZUbllKeXNzM0w2Vmt4LW5KVUE5MThSUS16Q3g5T2F3U0RoWTRIV2VvZWJJSXVjYzRvOG8?oc=5",
-   "published": "2026-12-16T19:33:09+00:00",
-   "title": "Laurel Oaks neighborhood hosts Christmas party"
-  },
-  "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPcG1pdXZyX0h1VUtDZktkLURyNTZMOXAzYWotVXJRbDA5TDdROWppYkdjMzFNUDNwUWhTLUNNZVJxYnpmcG5RZXp4TnFfdzAwYUpMbUtjOWJsaDNFSmJCNlppVnJYaGE4WFpiZ2J4V1BxZF95MGVwS1A5aXB1VXJsUy1XZ3RsWDlYenVTUmNjMmxxQ0NDWVZoMXhVX3JoTy1IVlQ1U0kzSmJNYjhNTUticEk4cnZUbllKeXNzM0w2Vmt4LW5KVUE5MThSUS16Q3g5T2F3U0RoWTRIV2VvZWJJSXVjYzRvOG8?oc=5",
-  "names": [],
-  "one_line": "The Laurel Oaks neighborhood hosts a local Christmas party.",
-  "recent": [
-   {
-    "published": "2026-12-16T19:33:09+00:00",
-    "source": "chronicleonline.com",
-    "trade": false
-   }
-  ],
-  "score": 0,
-  "sources": [
-   "chronicleonline.com"
-  ],
-  "title": "Laurel Oaks neighborhood hosts Christmas party",
-  "topic": "Laurel Oaks neighborhood Christmas party",
-  "us": true
  },
  "lawrence-county-rollover-crash": {
   "alerted": null,
@@ -26392,12 +26263,12 @@
   "yt": [
    {
     "channel": "Vibe with Mike ⚓️",
-    "hours": 188,
+    "hours": 189,
     "id": "M9Kb24iwgYM",
     "published": "2026-12-15T23:29:31+00:00",
     "ratio": 2.3,
     "title": "⚓ Captain Retires: Largest Great Lakes Ship in Duluth Snow",
-    "views": 148737
+    "views": 149020
    }
   ]
  },
@@ -27304,40 +27175,6 @@
   "title": "Aponte-managed fast ferry sinks after hitting rocks in Italy",
   "topic": "Hydrofoil crashes into rocks",
   "us": false
- },
- "port-canaveral-passenger-growth": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -44,
-  "first_seen": "2026-12-16T20:54:42+00:00",
-  "headlines": [
-   "Port Canaveral Sees 9.2 Million Passenger Movements With More Growth Ahead"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-16T20:54:42+00:00",
-  "latest": {
-   "link": "https://www.cruisehive.com/port-canaveral-sees-9-2-million-passenger-movements-with-more-growth-ahead/228338",
-   "published": "2026-12-16T20:39:25+00:00",
-   "title": "Port Canaveral Sees 9.2 Million Passenger Movements With More Growth Ahead"
-  },
-  "link": "https://www.cruisehive.com/port-canaveral-sees-9-2-million-passenger-movements-with-more-growth-ahead/228338",
-  "names": [],
-  "one_line": "Port Canaveral reports 9.2 million passenger movements with further growth projected.",
-  "recent": [
-   {
-    "published": "2026-12-16T20:39:25+00:00",
-    "source": "Cruise Hive",
-    "trade": true
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "Cruise Hive"
-  ],
-  "title": "Port Canaveral Sees 9.2 Million Passenger Movements With More Growth Ahead",
-  "topic": "Port Canaveral passenger growth",
-  "us": true
  },
  "port-hedland-bypass-channel": {
   "alerted": null,
@@ -30108,12 +29945,12 @@
   "yt": [
    {
     "channel": "Historic Travels",
-    "hours": 123,
+    "hours": 124,
     "id": "eAcQJQ-IhaM",
     "published": "2026-12-18T16:54:45+00:00",
     "ratio": 2.3,
     "title": "THEY GOT INSIDE BRITANNIC WRECK (complete series)",
-    "views": 82239
+    "views": 82331
    }
   ]
  },
@@ -30285,40 +30122,6 @@
   ],
   "title": "Bucket-List Wildlife Trips: Swimming With Orcas and Mobulas in the Sea of Cortez",
   "topic": "Wildlife trips Sea of Cortez",
-  "us": false
- },
- "sea-sponges-ocean-currents": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -49,
-  "first_seen": "2026-12-16T20:54:42+00:00",
-  "headlines": [
-   "Far from passive, sea sponges actively sense ocean currents"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-16T20:54:42+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTTYzSmtfaXduT0FvZkdQSzVPX2lkbFlGU0kwcy1NN3F6TlRRQ1FSLWYxcVNsc090ZDYtTkE5SUktRTZsaVR0UkxQME9qTXN1dFZDZGZNemxzb2FYeVctWi02b1YxSlU5RGpWcmtSV1J3LXB4QXFuMjdmOThBS1NEX000U08yN2NKOEl6ZkMtUWFZUkNUSjROWUpGNjRrOFRHYWdBZmVtenZMYm5Nc2lXc1Y3RG5Mdw?oc=5",
-   "published": "2026-12-16T20:39:29+00:00",
-   "title": "Far from passive, sea sponges actively sense ocean currents"
-  },
-  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTTYzSmtfaXduT0FvZkdQSzVPX2lkbFlGU0kwcy1NN3F6TlRRQ1FSLWYxcVNsc090ZDYtTkE5SUktRTZsaVR0UkxQME9qTXN1dFZDZGZNemxzb2FYeVctWi02b1YxSlU5RGpWcmtSV1J3LXB4QXFuMjdmOThBS1NEX000U08yN2NKOEl6ZkMtUWFZUkNUSjROWUpGNjRrOFRHYWdBZmVtenZMYm5Nc2lXc1Y3RG5Mdw?oc=5",
-  "names": [],
-  "one_line": "Researchers discover that sea sponges actively sense ocean currents rather than being passive.",
-  "recent": [
-   {
-    "published": "2026-12-16T20:39:29+00:00",
-    "source": "University of Alberta",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "University of Alberta"
-  ],
-  "title": "Far from passive, sea sponges actively sense ocean currents",
-  "topic": "Sea sponges sense ocean currents",
   "us": false
  },
  "seaborg-maritime-services-workboat-acquisition": {
@@ -36142,12 +35945,12 @@
   "yt": [
    {
     "channel": "Final Berth",
-    "hours": 213,
+    "hours": 214,
     "id": "0FEbpcfV0d4",
     "published": "2026-12-14T22:45:28+00:00",
     "ratio": 3.2,
     "title": "How Did USS Batfish End Up This Far Inland?",
-    "views": 51831
+    "views": 51967
    }
   ]
  },
@@ -37691,21 +37494,22 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-23T19:45:24+00:00",
+  "brk_at": "2026-12-23T21:22:57+00:00",
   "brk_score": 40,
   "first_seen": "2026-12-23T18:46:57+00:00",
   "headlines": [
    "Washington woman and her dogs rescued from car stuck in snow for 2 days",
    "Dedicated Donegal RNLI crew leaves Christmas meal celebrations to attend emergency",
    "Washington Woman and Two Dogs Rescued After Snowbound Ordeal",
-   "Washington Woman and Two Dogs Rescued After Two Days in Snow"
+   "Washington Woman and Two Dogs Rescued After Two Days in Snow",
+   "Washington Woman and Two Dogs Rescued After Two Days Trapped in Snowbound Car"
   ],
   "hot": null,
-  "last_seen": "2026-12-23T19:45:24+00:00",
+  "last_seen": "2026-12-23T21:22:57+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB1WUZLZXZoVjZ4OElINHlsajl6eWhfd2dsMlg1dXhjeVZVSks3UnFJZmJBNXp4RnpfSUJEcmJ6ZjRHTXFIa3ZsRGhKcGFrUzBDcEZueHBxMzNzVF84YTlFNE14ckNKZw?oc=5",
-   "published": "2026-12-23T19:37:00+00:00",
-   "title": "Washington Woman and Two Dogs Rescued After Two Days in Snow"
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcWJRT3VuTVpXSmYwUWtQYUpBSmdGLXI3eVFsNlFWMmlobjNHbzFKUHpfcENJcTZMaU5ZS3J2bEtRNDUtS0wzckYwdVB2dXJsRzRVeTM5dlIwaGdVcVg2ZUJiYk9DZUpQNHhmeVhtbUd4UWNuY3AydGFoWDlOZE5Jb0ZFaXV1WkhvelJReWpWaTJMTEVDNl9qZEpPRmR4YnBnY3FWWXI3OA?oc=5",
+   "published": "2026-12-23T21:15:11+00:00",
+   "title": "Washington Woman and Two Dogs Rescued After Two Days Trapped in Snowbound Car"
   },
   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPbWYydS0yQ2tFczdVSk9QRFluUW1CTUlSZGRCS0M4emc4ZGJVcEllZTBOTDZ1cFhXZEVGUW02Y1JoMjBST1BUTjZ5Z0xkWFA1eTRzVWFTT1BaSDkxN0lmZTdSRnVickFObWtoWkpWdFhqRWtfNjVTbGwwQ0Jka3BJYThGSVRRcmd4aTR1OTVrQk1naTZFQkhMT2VmYWg4SW43c014LVlvRU05ZnJLbFhrYm1iQUp3TDN4bTY4WDlFYWpNX3dmcmhuejczaHQ3eW8tWWdILXYwWUI?oc=5",
   "names": [],
@@ -37740,6 +37544,11 @@
     "published": "2026-12-23T19:38:00+00:00",
     "source": "Demokratis.co.id",
     "trade": false
+   },
+   {
+    "published": "2026-12-23T21:15:11+00:00",
+    "source": "SSBCrack",
+    "trade": false
    }
   ],
   "score": 40,
@@ -37749,7 +37558,8 @@
    "cwibc.co.id",
    "BeritaJejaring.co.id",
    "Limapagi",
-   "Demokratis.co.id"
+   "Demokratis.co.id",
+   "SSBCrack"
   ],
   "title": "Dedicated Donegal RNLI crew leaves Christmas meal celebrations to attend emergency",
   "topic": "Winter storm rescue",
@@ -38392,12 +38202,12 @@
   "yt": [
    {
     "channel": "Embrace Today",
-    "hours": 151,
+    "hours": 152,
     "id": "5QwCRAbR-Oc",
     "published": "2026-12-17T13:00:22+00:00",
     "ratio": 2.5,
     "title": "Cruise Casual Goes to Far! Cruise News",
-    "views": 69139
+    "views": 69304
    }
   ]
  },
@@ -38445,12 +38255,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 78,
+    "hours": 79,
     "id": "47a6wDfNC_M",
     "published": "2026-12-20T14:00:06+00:00",
     "ratio": 1.1,
     "title": "Most Incredible Cruise Ship Videos Ever Captured in 2026, Ep 14",
-    "views": 70317
+    "views": 70479
    }
   ]
  },
@@ -38559,12 +38369,12 @@
    },
    {
     "channel": "Unreal Zone",
-    "hours": 174,
+    "hours": 175,
     "id": "en050LEYOZw",
     "published": "2026-12-16T14:00:03+00:00",
     "ratio": 1.4,
     "title": "Idiots in Boats Caught on Camera | Ep. 33 (Best of 2026)",
-    "views": 87150
+    "views": 87303
    },
    {
     "channel": "Unreal Zone",
@@ -38617,12 +38427,12 @@
    },
    {
     "channel": "Unreal Zone",
-    "hours": 126,
+    "hours": 127,
     "id": "iccmuTyekGc",
     "published": "2026-12-18T14:00:14+00:00",
     "ratio": 1.8,
     "title": "Idiots in Boats Caught on Camera | Ep. 34 (Best of 2026)",
-    "views": 112955
+    "views": 113391
    },
    {
     "channel": "Unreal Zone",
@@ -38660,12 +38470,12 @@
   "yt": [
    {
     "channel": "Shaft Alley",
-    "hours": 94,
+    "hours": 95,
     "id": "reGApIzZ6fg",
     "published": "2026-12-19T22:00:10+00:00",
     "ratio": 3.0,
     "title": "John Wayne's Yacht Was a World War II Minesweeper — Is She Still Sailing?",
-    "views": 140177
+    "views": 140717
    }
   ]
  },
@@ -38691,12 +38501,12 @@
   "yt": [
    {
     "channel": "Maritime Ledger",
-    "hours": 160,
+    "hours": 161,
     "id": "Xpl3qJgNr1s",
     "published": "2026-12-17T04:00:34+00:00",
-    "ratio": 10.3,
+    "ratio": 10.4,
     "title": "How Philippines Built a Fishing Powerhouse (without anyone noticing)",
-    "views": 44544
+    "views": 44639
    }
   ]
  },
@@ -38722,12 +38532,12 @@
   "yt": [
    {
     "channel": "Cruise News Today",
-    "hours": 151,
+    "hours": 152,
     "id": "62UmQnIcGLE",
     "published": "2026-12-17T12:29:20+00:00",
     "ratio": 1.8,
     "title": "Royal Caribbean Cracks Down on Cruise Passengers",
-    "views": 76546
+    "views": 76597
    }
   ]
  },
