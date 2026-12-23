@@ -1,5 +1,5 @@
 {
- "ai_calls": 68,
+ "ai_calls": 69,
  "alerts": [],
  "blocked": [
   {
@@ -441,6 +441,13 @@
    "story": "liverpool-police-appeal",
    "title": "Police appeal after report of sexual touching at Liverpool hotel event",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "berlin-route-9-crash",
+   "title": "East Hartford Man, 64, Dies After Box Truck Slams Into Tanker on Route 9 in Berlin",
+   "us": true
   }
  ],
  "morning_sent": false,
