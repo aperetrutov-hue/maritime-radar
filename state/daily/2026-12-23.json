@@ -1,5 +1,5 @@
 {
- "ai_calls": 109,
+ "ai_calls": 114,
  "alerts": [],
  "blocked": [
   {
@@ -86,6 +86,11 @@
    "conf": 80,
    "reason": "Conflict in DRC",
    "title": "WHO chief warns violence in DRC, ‘We need peace to stop Ebola spread’"
+  },
+  {
+   "conf": 100,
+   "reason": "Directly discusses smuggling coves as a front line in Iran's war on shipping.",
+   "title": "How an Omani smugglers’ cove became front line in Iran’s war on shipping"
   }
  ],
  "items": [
@@ -711,6 +716,62 @@
    "story": "ship-launches-2026",
    "title": "VESSEL REVIEW | BAP Chimbote & BAP Talara – Peruvian Navy landing craft with secondary emergency response functions",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 0,
+   "story": "local-medical-emergency",
+   "title": "Medical response near Northside Drive in Atlanta, Atlanta GA",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "aviation-accident-report",
+   "title": "Taxiing Cessna 172 Veers Into Stationary Piper PA-28 at Englishtown, New Jersey; NTSB Cites Loss of Directional Control",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 60,
+   "story": "california-teacher-dies-on-cruise",
+   "title": "Young Teacher Dies At Sea Just One Day Into Cruise Holiday",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "daily-news-roundup",
+   "title": "Oakland",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "history-trivia-list",
+   "title": "Who was Christina Sandera? Clint Eastwood's partner for about a decade, who died in 2024",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "history-trivia-list",
+   "title": "How many children did Clint Eastwood have? Eight, from Laurie Murray to Morgan Eastwood",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "history-trivia-list",
+   "title": "What was Clint Eastwood's last movie? Juror #2, which he directed at 94",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "history-trivia-list",
+   "title": "Clint Eastwood movies in order: every film he starred in or directed, 1955 to 2024",
+   "us": true
   }
  ],
  "morning_sent": true,

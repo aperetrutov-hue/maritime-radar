@@ -6033,5 +6033,61 @@
    "southern"
   ],
   "what": "A massive landslide in southern Peru has killed at least 31 people."
+ },
+ {
+  "alts": [],
+  "at": "2026-12-23T08:51:22+00:00",
+  "id": [
+   "airlines",
+   "las",
+   "vegas"
+  ],
+  "key": "united-airlines-las-vegas-landing",
+  "kind": "video",
+  "niche": "FLIGHT",
+  "src": "followup",
+  "tid": [],
+  "tk": [
+   "abort",
+   "caused",
+   "close",
+   "crosswind",
+   "dangerously",
+   "forced",
+   "landing",
+   "runway",
+   "united",
+   "wing"
+  ],
+  "what": "United Airlines pilots were forced to abort a landing in Las Vegas after crosswinds caused the aircraft's wing to tip dangerously close to the runway."
+ },
+ {
+  "alts": [],
+  "at": "2026-12-23T08:51:22+00:00",
+  "id": [
+   "asansol",
+   "bengal",
+   "india"
+  ],
+  "key": "asansol-coal-mine-explosion-toxic-gases",
+  "kind": "toll",
+  "niche": "ENG",
+  "src": "followup",
+  "tid": [
+   "india"
+  ],
+  "tk": [
+   "19",
+   "42",
+   "coal",
+   "death",
+   "explosion",
+   "mine",
+   "miner",
+   "missing",
+   "risen",
+   "toll"
+  ],
+  "what": "The death toll from the Asansol coal mine explosion has risen to 42, with 19 miners still missing."
  }
 ]
