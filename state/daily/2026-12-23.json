@@ -1,5 +1,5 @@
 {
- "ai_calls": 131,
+ "ai_calls": 132,
  "alerts": [],
  "blocked": [
   {
@@ -121,6 +121,21 @@
    "conf": 80,
    "reason": "Defense procurement for air defense monitoring.",
    "title": "South Korea Begins $191M Radar Production to Watch Air Defense Zone"
+  },
+  {
+   "conf": 100,
+   "reason": "Direct military intervention against a ship attempting to bypass a naval blockade in a conflict-prone region.",
+   "title": "US Disables Merchant Ship Trying to Run Iran Blockade in Gulf of Oman"
+  },
+  {
+   "conf": 95,
+   "reason": "Financial aid specifically for defense purposes during an ongoing war.",
+   "title": "Ukraine Receives Final $8.9B EU Defense Loan for 2026"
+  },
+  {
+   "conf": 80,
+   "reason": "Border fortification program linked to regional security tensions and conflict proximity.",
+   "title": "Inside East Shield, Poland’s Border Fortification Program"
   }
  ],
  "items": [
@@ -892,6 +907,27 @@
    "score": 10,
    "story": "mangaluru-scooter-tanker-collision",
    "title": "Mangaluru: 21-year-old woman killed in tanker-scooter collision; rider dies by suicide",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "uk-sub-recycling",
+   "title": "UK Becomes First to Fully Dismantle a Submarine Reactor Compartment",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "mangaluru-scooter-tanker-collision",
+   "title": "21-year-old college student dies in scooter-tanker collision in Mangaluru; rider dies by suicide on...",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "wolfe-island-ferry-failure",
+   "title": "The Wolfe Island ferry failed last Christmas. Reports show even minor vibrations caused shutdowns",
    "us": false
   }
  ],
