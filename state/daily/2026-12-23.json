@@ -1,5 +1,5 @@
 {
- "ai_calls": 192,
+ "ai_calls": 196,
  "alerts": [],
  "blocked": [
   {
@@ -261,6 +261,16 @@
    "conf": 80,
    "reason": "Defense procurement against drone threats",
    "title": "Switzerland Buys 32 Skyranger Guns to Shield Power Plants, Airfields From Drones"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Trump Says He Would Back Israel Resuming Gaza War if Hamas Does Not Disarm"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Sweden Joins Germany to Develop and Buy Taurus Neo Cruise Missile"
   }
  ],
  "items": [
