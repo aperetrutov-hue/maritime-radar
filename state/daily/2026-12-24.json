@@ -1,5 +1,5 @@
 {
- "ai_calls": 21,
+ "ai_calls": 22,
  "alerts": [],
  "blocked": [
   {
@@ -31,6 +31,16 @@
    "conf": 90,
    "reason": "Military strike in conflict zone",
    "title": "Filipino killed in Saudi strike; 2 others injured"
+  },
+  {
+   "conf": 95,
+   "reason": "Maritime territorial dispute and naval confrontation between China and the Philippines",
+   "title": "China says protecting ‘rights’ after Philippine ship collision"
+  },
+  {
+   "conf": 100,
+   "reason": "Ongoing attacks on commercial shipping in the Middle East by armed groups and US military response",
+   "title": "Middle East: Maersk box ship reportedly hit; US strikes bulker; one seafarer killed, others injured in separate attacks"
   }
  ],
  "items": [
