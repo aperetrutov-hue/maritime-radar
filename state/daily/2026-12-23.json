@@ -1,5 +1,5 @@
 {
- "ai_calls": 53,
+ "ai_calls": 54,
  "alerts": [],
  "blocked": [
   {
@@ -398,6 +398,13 @@
    "score": 85,
    "story": "costa-favolosa-passenger-missing-st-kitts",
    "title": "Cruise passenger who vanished in Caribbean allegedly traveled under identity linked to stolen Hungarian passport",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "statue-of-liberty-boat-capsizing",
+   "title": "Boat operator pleads guilty to capsizing that killed mother and baby",
    "us": true
   }
  ],
