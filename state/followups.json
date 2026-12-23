@@ -583,7 +583,7 @@
  "andrew-mahn-hill-nh-missing-plane": {
   "added": "2026-12-18T03:39:51+00:00",
   "first": "2026-12-16T23:50:00+00:00",
-  "last_check": "2026-12-21T01:17:22+00:00",
+  "last_check": "2026-12-23T00:33:49+00:00",
   "link": "https://youtu.be/f_hU0BAtxWY",
   "next": "Official extradition or FBI update",
   "next_date": "2026-12-21",
@@ -628,7 +628,7 @@
  "arizona-missing-man-text-rescue": {
   "added": "2026-12-16T11:51:41+00:00",
   "first": "2026-12-16T03:36:00+00:00",
-  "last_check": "2026-12-21T01:17:22+00:00",
+  "last_check": "2026-12-23T00:33:49+00:00",
   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNSUNrX3UyMTNzOGtaZGhXckdpczQwYzhZWFFuOTJzMElDN3VtWFd3SGFIcEZUYU11U3hVTFZ4VjhxSTJzRWZoNUNNS3BZcXlWdVgxaERoNG9mc0ZmRFNBNldqRDY5bjVoQ193MFJ3dW5DdFc4TUs2eEFSdmdxNkhlX25HWWZTR055WHZQc2c5aENzUkJrUHM0UnE2UHFMRlJKa05VbVdPSEJreEstb3pDNzJsc0ZZLVdmbkRwLXRWSmgtMzNBNm00Zk5xdkdxMzTSAc8BQVVfeXFMTUlDa191MjEzczhrWmRoV3JHaXM0MGM4WVhRbjkyczBJQzd1bVhXd0hhSHBGVGFNdVN4VUxWeFY4cUkyc0VmaDVDTUtwWXF5VnVYMWhEaDRvZnNGZkRTQTZXakQ2OW41aENfdzBSd3VuQ3RXOE1LNnhBUnZncTZIZV9uR1lmU0dOeVh2UHNnOWhDc1JCa1BzNFJxNlBxTEZSSmtOVW1XT0hCa3hLLW96QzcybHNGWS1XZm5EcC10VkpoLTMzQTZtNGZOcXZHcTM0?oc=5",
   "next": "Sheriff office press conference",
   "next_date": "2026-12-21",
@@ -920,8 +920,8 @@
   "first": "2026-12-15T14:32:29+00:00",
   "last_check": "2026-12-23T00:04:16+00:00",
   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB6eDJxR0c5Q2hfbmFQZHQydkZWd3lEV0lkc1lUSUV4VFVSREZmcE5NcFQ3VkhsVGppbEw1V1RkUXZ6aU9NRzg1MkhsN3dueXRlYkVZSndZUThXRzNxcFpIZzFTODNLVGdFaHVJbTdyMWxFWU0?oc=5",
-  "next": "Conclusion of rescue and recovery operations",
-  "next_date": "2026-12-26",
+  "next": "Official death toll report",
+  "next_date": "2026-12-25",
   "niche": "ENG",
   "one_line": "Severe flooding hampered rescue operations at the Asansol coal mine in India following a deadly explosion.",
   "topic": "Asansol coal mine flooding rescue",
@@ -3023,7 +3023,7 @@
  "christmas-holiday-travel-winter-storm": {
   "added": "2026-12-21T01:17:22+00:00",
   "first": "2026-12-20T18:17:22+00:00",
-  "last_check": "2026-12-21T01:17:22+00:00",
+  "last_check": "2026-12-23T00:33:49+00:00",
   "link": "https://youtu.be/FCPz3JNrt5g",
   "niche": "WEATHER",
   "one_line": "A massive winter storm threatens holiday travel across the US ahead of Christmas.",
@@ -3055,7 +3055,7 @@
  "christmas-week-massive-storm-travel": {
   "added": "2026-12-21T00:50:18+00:00",
   "first": "2026-12-20T18:14:18+00:00",
-  "last_check": "2026-12-21T00:50:18+00:00",
+  "last_check": "2026-12-23T00:33:49+00:00",
   "link": "https://youtu.be/FCPz3JNrt5g",
   "niche": "WEATHER",
   "one_line": "Massive storm threatens travel across the US ahead of Christmas, bringing heavy rain and mountain snow.",
@@ -3113,14 +3113,24 @@
  "christmas-week-us-winter-storm": {
   "added": "2026-12-19T19:23:26+00:00",
   "first": "2026-12-19T14:10:23+00:00",
-  "last_check": "2026-12-21T01:17:22+00:00",
+  "last_check": "2026-12-23T00:33:49+00:00",
   "link": "https://youtu.be/FCPz3JNrt5g",
-  "next": "Storm landfall and travel chaos",
-  "next_date": "2026-12-22",
+  "next": "Updated power restoration and travel delay statistics",
+  "next_date": "2026-12-24",
   "niche": "WEATHER",
   "one_line": "A massive winter storm threatens travel across the US ahead of Christmas, bringing heavy rain, mountain snow, and high winds.",
   "topic": "Christmas week winter storm",
-  "waves": []
+  "waves": [
+   {
+    "at": "2026-12-23T00:33:49+00:00",
+    "headline": "Christmas storm to unleash snow, severe weather or rain in nearly 40 states",
+    "kind": "other",
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZkZaWXNqNWFzZTh4U1YwMk82ZkZ0em9EZkJuSUlzb3pIU0x3RVJ4LXpEWmNDNm0zTkJvb1ZaWGJJdUJ2LXpTOFdESGZndFJ4N1RQWlRwWlBubEVfSGxLa0xzUTZ1eTUxUHRJSzZqRFlNajNRX005dUxJdG5QMDVEdmxxTUR1V3JBTkE0TEhMUG5Kcy1TRkFUUmxBTGdsbVZ3eVhrZGNvLXJ2ME5TRWx1alhVY0hKT1c5MlRSX25iRXVBS1gtcTRCY0dtVQ?oc=5",
+    "outlets": 8,
+    "size": 7,
+    "what": "The winter storm has caused power outages for hundreds of thousands of people across the US."
+   }
+  ]
  },
  "christmas-week-us-winter-storm-travel-nightmare": {
   "added": "2026-12-20T10:30:55+00:00",
@@ -4560,10 +4570,10 @@
  "florida-daycare-raccoon-attack-baby": {
   "added": "2026-12-18T03:03:12+00:00",
   "first": "2026-12-17T10:45:29+00:00",
-  "last_check": "2026-12-21T01:17:22+00:00",
+  "last_check": "2026-12-23T00:33:49+00:00",
   "link": "https://youtu.be/iDpnv8JRy4E",
-  "next": "Daycare investigation report",
-  "next_date": "2027-01-10",
+  "next": "Trial proceedings",
+  "next_date": "",
   "niche": "ANIMALS",
   "one_line": "A tragic daycare incident involving a pet raccoon attacking a baby sparks national debate on exotic pets and childcare safety.",
   "topic": "Daycare raccoon attack and pet safety",
@@ -4585,6 +4595,15 @@
     "outlets": 5,
     "size": 9,
     "what": "Florida daycare owners have been charged with manslaughter following a fatal attack on a 4-month-old baby by a pet raccoon."
+   },
+   {
+    "at": "2026-12-23T00:33:49+00:00",
+    "headline": "Florida daycare owners charged in death of baby mauled by pet raccoon are granted bail",
+    "kind": "verdict",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVUc2dlVjMEZPSDZRRWNtQlB4NWMwNmNmVktHMGhEaEtEXzlwV200UFJPSm1jVjJ2dFFlTFFORmlZb0xiTGhld0VSUnBrX0M1SUN3ZXBLODhLSEozWERJbU9oTlA2c0FKMjJPbEpOQ0Z3R0RESkV0RG1HTW9aSTJsbndnQWcxYXNqVkpCenVWdkMtMkNqUUQ3OWpTb2ZzcHV3NndTeWMwZXNUNXFhSWJhRGRzWVJDREtNWUE?oc=5",
+    "outlets": 1,
+    "size": 5,
+    "what": "The owners of the Florida daycare where a baby was mauled by a pet raccoon have been granted bail."
    }
   ]
  },
@@ -5708,7 +5727,7 @@
  "geminid-meteor-shower-2026": {
   "added": "2026-12-14T10:00:56+00:00",
   "first": "2026-12-13T09:56:00+00:00",
-  "last_check": "2026-12-21T01:17:22+00:00",
+  "last_check": "2026-12-23T00:33:49+00:00",
   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE10azVFVGRLT1RRcHpYYmh2cTdCNE1DQ0xfMVFOMDg0RjRxSkJSN01rbU1rdEo3bVFGbXRzM3ZXdmozbzBjM3RMdnFFNjV0amNvcGJ6ZVNLQk9aRlBuMWxzemRWWGdBX2dMZXVRdGs1WWxXa3Bf?oc=5",
   "next": "Ursid meteor shower peak",
   "next_date": "2026-12-22",
@@ -9058,8 +9077,8 @@
   "first": "2026-12-19T12:00:48+00:00",
   "last_check": "2026-12-23T00:04:16+00:00",
   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOOVRHSDRHVzhEbXJEeFNfa1dlSDQxMUdaYmhJemR2RmVBS0V5c1VwbUxIVnJHVmh0SEh6a0JaLUNQdDV6cDM2emNVUW1iUW5TNDNmR0VGcXItRlcwR1Yyczl2dlNRWnZqOGtGd3hMcnAwQmdxV1VidjMwc0dTenI5TEYtNG5WSVBlQktGZnVIX1RUSFBYaFHSAZsBQVVfeXFMUHpINzhGUFN2ZXRXRVF6QkZZbXNxVzYzT0hoTVRFMmFKMGZuNHpiRThNODUwV0RIUGdLUGZUdVF1REF0QlNMYVJyTFRxZkZURzRndXRoV1JfS3c1VUw1QUpVdk16bkxlWmcxV3dLcmotcFNTYnNRaFZibGhVRG5mdi02R1NpcnRkOGZWNjNHbzRXMTBoODVhLTgyX1U?oc=5",
-  "next": "International extradition proceedings",
-  "next_date": "",
+  "next": "Official extradition or flight tracking confirmation",
+  "next_date": "2026-12-25",
   "niche": "FLIGHT",
   "one_line": "The plane of a missing American pilot linked to a hacking case was found in Canada as he reportedly escaped to Russia.",
   "topic": "Missing hacker plane found Canada",
@@ -10257,12 +10276,12 @@
   "added": "2026-12-22T22:36:19+00:00",
   "first": "2026-12-22T10:00:35+00:00",
   "last_check": "2026-12-22T23:05:26+00:00",
-  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOaG9zdVI3aTg5NEVTWnhIZmFvQ01IeFRKckVhSEJDeFlFTktOLW9UYXFZNURfZWhfbUR4STU5Y3N3Y0I3US1oaERtdGRsaFFPZTFIUWdfQTdvUVA2TEVzcDlfTzR2UGNNejlCSGVHM1o2NmlPVDNUU2Q3UnVUTDRNTm5DeGNQLTJwVXRlZ1VuVFJ2cTZYanBPWi1lWkVyS2NlUVE?oc=5",
+  "link": "https://bit.ly/4B06LXM",
   "next": "sentencing",
   "next_date": "2027-03-01",
   "niche": "BOAT",
-  "one_line": "The operator of a boat that capsized near the Statue of Liberty, killing a mother and infant, has pleaded guilty.",
-  "topic": "NY Harbor boat capsizing guilty plea",
+  "one_line": "The captain of a boat that capsized near the Statue of Liberty, killing a mother and her infant, has pleaded guilty.",
+  "topic": "NY Harbor boat capsizing",
   "waves": [
    {
     "at": "2026-12-22T23:05:26+00:00",
@@ -11952,10 +11971,10 @@
  "postal-worker-returns-to-work-after-viral-video": {
   "added": "2026-12-16T21:53:21+00:00",
   "first": "2026-12-16T00:17:21+00:00",
-  "last_check": "2026-12-21T00:01:02+00:00",
+  "last_check": "2026-12-23T00:33:49+00:00",
   "link": "https://youtu.be/4L2JdUDXh-4",
-  "next": "Court arraignment appearance",
-  "next_date": "2026-12-23",
+  "next": "Court appearance or formal charges",
+  "next_date": "2026-12-28",
   "niche": "VIRAL",
   "one_line": "A postal worker has returned to work following a viral video incident.",
   "topic": "Postal worker returns after viral video",
@@ -11986,6 +12005,15 @@
     "outlets": 2,
     "size": 6,
     "what": "The postal worker involved in the viral video incident was arrested and officially charged."
+   },
+   {
+    "at": "2026-12-23T00:33:49+00:00",
+    "headline": "Florida postal worker arrested after viral video",
+    "kind": "arrest",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbk5QRW9SZHVZNS1iYU5KZnVBOTc1MktBRGFoMlpNUWVzM3NYTE10MjEyZTJLc016S2ZQMmlqeFRsYm5mWnBqczFRWUxJRjB6czFoQ1Z5aDZyZk0ydWJmMm9mWjhYVllXamlzUnhuZ2hhdkt1QmxvS1dWcjlvVkhzbWRXbVl2NFEyNnk4eUYzYUpySDNERk03UENHOFNlcVVPUnc?oc=5",
+    "outlets": 1,
+    "size": 6,
+    "what": "The Florida postal worker involved in the viral video has been arrested."
    }
   ]
  },
@@ -12085,7 +12113,7 @@
  "prison-inmates-rescue-family-fire": {
   "added": "2026-12-21T00:01:02+00:00",
   "first": "2026-12-19T22:57:09+00:00",
-  "last_check": "2026-12-21T00:01:02+00:00",
+  "last_check": "2026-12-23T00:33:49+00:00",
   "link": "https://youtu.be/wmCIvKZN-Ck",
   "niche": "SURVIVAL",
   "one_line": "Prison inmates bravely run through heavy smoke to rescue a family trapped in a house fire.",
@@ -12115,7 +12143,7 @@
  "prison-inmates-smoke-rescue-family-fire": {
   "added": "2026-12-21T00:50:18+00:00",
   "first": "2026-12-19T22:56:18+00:00",
-  "last_check": "2026-12-21T00:50:18+00:00",
+  "last_check": "2026-12-23T00:33:49+00:00",
   "link": "https://youtu.be/wmCIvKZN-Ck",
   "niche": "SURVIVAL",
   "one_line": "Prison inmates ran through heavy smoke to rescue a family from a dangerous house fire where 'you couldn't even see.'",
@@ -12896,6 +12924,7 @@
   "aka": [
    "seattle-snow-shutdown",
    "seattle-snow-storm-shutdown",
+   "seattle-snowstorm-chaos",
    "seattle-snowstorm-december-2026",
    "seattle-snowstorm-power-outage",
    "seattle-snowstorm-shutdown",
