@@ -1,5 +1,5 @@
 {
- "ai_calls": 37,
+ "ai_calls": 38,
  "alerts": [],
  "blocked": [
   {
@@ -329,6 +329,13 @@
    "story": "road-collision-gyeongbu-expressway",
    "title": "Truck Collision and Fire Paralyze Both Directions of Gyeongbu Expressway in Chilgok",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "residential-fire-goodlettsville",
+   "title": "Suffolk fire tears through home, displaces two adults",
+   "us": true
   }
  ],
  "morning_sent": false,
