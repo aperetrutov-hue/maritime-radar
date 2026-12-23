@@ -1,4 +1,4 @@
-# News board — Wed 23 Dec 06:28 Vilnius
+# News board — Wed 23 Dec 06:57 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -29,10 +29,10 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 19 outlets · first report 35 h ago · [news](https://news.google.com/rss/articles/CBMingFBVV95cUxNNFFrSi1fVV9rMmNrdXZsVXRzdERyejlRcWlJT0Zzcm5WZmtmNmJjMURrUFNVNWhlUHFFRkZaelVOZ18zMURvMHRvcUNIcGdMVW9sbEN0dlRyMlBHM3ZGc1Z5cGFEb3VzMXhKaGd5MVJCSURST1M2OGNKbURFTTY4endteWNQQ0FOSmJHREJSVFhJZWVpQmpXMEZzRlVEQQ?oc=5)
 - **45** 🇺🇸 **Navajo Nation doctor death sparks dog concerns** — The death of a beloved doctor on the Navajo Nation renews community concerns regarding dangerous stray dogs.
   - Angle: Death of Beloved Doctor on the Navajo Nation Spurs Fresh Concerns About Stray Dogs · Show: Photos of community and memorial
-  - 2 outlets · first report 32 h ago · [news](https://news.google.com/rss/articles/CBMioAFBVV95cUxOdXRxZDFDYUFwUkJjQTJHcHJBVVJ0Qm9NLVI0VmRHYVBTaWFFaE8weG1DbldyeGlLRWlvTlhSdWtfT0hTZ1NKVC1RRkhSTWFxdkhqc1RESm5neGtHUFNTdFMxUUF1dG1yUFNNalYxVldJWXZfbUNIdFhhWmMzSUotUTgyMFp3WElEMVBVcjJQS2xUREtoMjZXdFZCY3Y0LUxq?oc=5)
+  - 2 outlets · first report 33 h ago · [news](https://news.google.com/rss/articles/CBMioAFBVV95cUxOdXRxZDFDYUFwUkJjQTJHcHJBVVJ0Qm9NLVI0VmRHYVBTaWFFaE8weG1DbldyeGlLRWlvTlhSdWtfT0hTZ1NKVC1RRkhSTWFxdkhqc1RESm5neGtHUFNTdFMxUUF1dG1yUFNNalYxVldJWXZfbUNIdFhhWmMzSUotUTgyMFp3WElEMVBVcjJQS2xUREtoMjZXdFZCY3Y0LUxq?oc=5)
 - **41** 🎥 **Humpback whale behavior** — First-of-its-kind underwater footage shows a humpback whale displaying behavior consistent with grief after the loss of her calf.
   - Angle: Heartbreaking footage captures humpback whale mourning stillborn calf · Show: underwater whale footage
   - 3 outlets · first report 37 h ago · [news](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRUVVVWtEMU91Q2ZWYXh4RHJiOTlfRWJ0UXVVeFA1TUp0UDBxUkpoSXg3NmtrNTJsSUNJRl9XNlpIR1pqZFFDckxGR3VyRTAwZUQydmRkMjJsb3dBR3pDM2RQRHZCeDZBN01JbnRLTVY3a0puMkR3OWNLUV9SVVdyXy1iTkpRSEloOWNuZjVsWnZUcndwRWdNZmRYQzA1UVE1U2U2LUJ3QmhkcUY0UzQtRWZWUncwSm9IeHFxR0M1TVM?oc=5)
 - **41** 📹 **Iceland polar bear culling** — Icelandic authorities killed a mother polar bear and her cub after they came ashore, citing public safety concerns.
   - Angle: Two polar bears killed in Iceland after rare sighting · Show: polar bear photos
-  - 28 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMiogFBVV95cUxPWkVPYUxpMWExd3h3ZlZXeFFpYnVidTBLZWFBZjZOU0xVLXVodmxtUkp1VnFlWWxYWWVFV2VmUWcybWVkeHlzbkFWLXQySlU2a0c0MnFUM016WGFXbWM5Z01xVmpPdlJXdG5NcVlTUy1iS2YyNjJqMDNkcW55RlZDcmpNZlgwSXdnMUdVeVZEYTJIdnFHemphX3hneEFUWElwOEE?oc=5)
+  - 28 outlets · first report 37 h ago · [news](https://news.google.com/rss/articles/CBMiogFBVV95cUxPWkVPYUxpMWExd3h3ZlZXeFFpYnVidTBLZWFBZjZOU0xVLXVodmxtUkp1VnFlWWxYWWVFV2VmUWcybWVkeHlzbkFWLXQySlU2a0c0MnFUM016WGFXbWM5Z01xVmpPdlJXdG5NcVlTUy1iS2YyNjJqMDNkcW55RlZDcmpNZlgwSXdnMUdVeVZEYTJIdnFHemphX3hneEFUWElwOEE?oc=5)

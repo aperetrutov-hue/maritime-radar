@@ -133,11 +133,11 @@
   ],
   "first": "2026-12-15T23:44:29+00:00",
   "last_check": "2026-12-21T02:52:05+00:00",
-  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNY0JROUlvNnpfNnZ6YUUxQncxNlpLWWhqbUFXQnZJMmdtSV9Zd1QzcE1kOE1kTEVvNjl4cHRpNWVFT1NWbGw1RENxTVRGbWczanl2VlFYT1djU0IwZjB2UENPM0ttemNzVFZKRUs1SV9tSGFrbkdGNG5jQV90Z2hjaGRHX0FhWU9RNDZ0amZkeUZoV2otcGZCX1pWSFc0X0JQQjk5Mk1DUkQ0UHAxdDBWMjUteVJmT0xsbXhVeg?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdEdWT185THRmM2NUeWwwdGNDSnoxZGs0SlNVSHdOS2pEX2NDcWJ1czdhVnpQVmNQR2dEMllqTFBaNDJPM3ZDOUFENWk0TW9nTWNPUGRvRWlwaUNONzkyZGxPa1RmMWUwS2NtZWJ2VExMSGs0MC1JNXlGUGN3a0t5NGZYLU1HMWpWQklud0EtSFA4UlR3N1FsQ2lDYW5HbnRvWVE?oc=5",
   "next": "reopening of westbound lanes",
   "next_date": "2027-01-20",
   "niche": "ROAD",
-  "one_line": "Eastbound I-64 has reopened, but westbound lanes remain closed following the Afton Mountain rockslide.",
+  "one_line": "Eastbound lanes of I-64 at Afton Mountain have reopened following a rockslide, while westbound lanes remain closed for cleanup.",
   "topic": "I-64 Afton Mountain rockslide",
   "waves": [
    {
@@ -712,7 +712,7 @@
   "next_date": "2026-12-25",
   "niche": "ENG",
   "one_line": "Rescue teams have recovered 35 bodies from the Chinakuri coal mine in Asansol following a deadly explosion.",
-  "topic": "Asansol Chinakuri coal mine disaster",
+  "topic": "Asansol coal mine disaster",
   "waves": [
    {
     "at": "2026-12-20T05:08:48+00:00",
@@ -10504,9 +10504,9 @@
   "added": "2026-12-23T03:00:02+00:00",
   "first": "2026-12-22T23:39:48+00:00",
   "last_check": "2026-12-23T03:00:02+00:00",
-  "link": "https://youtu.be/sYlhzbIRZyY",
+  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOYmZjZmxZY3RORl9qbEhXaDY5X2pveS1aQ0JySTYwSXpkSHRWTXhZWWoxUUtvMTd1b0ZCWnZLWFk5Y3ZvQ3B0bFp4Z05rd2pjRnVnM0FpT1JKTFM0SGZDQXpDSUo3ZmUxcXVxdDVKdGc3N0NndjZYa29tYmoxXy1xTnQ4WQ?oc=5",
   "niche": "WEATHER",
-  "one_line": "Tornado-warned storms move through Oklahoma causing severe weather alerts.",
+  "one_line": "Multiple tornado warnings have been issued across Oklahoma, including the Oklahoma City area, as severe weather strikes.",
   "topic": "Oklahoma tornado warnings",
   "waves": []
  },
@@ -10518,6 +10518,16 @@
   "niche": "WEATHER",
   "one_line": "Tornado warnings were issued as severe storms moved across the Oklahoma City metro area.",
   "topic": "Oklahoma tornado threat",
+  "waves": []
+ },
+ "oklahoma-tornado-watch": {
+  "added": "2026-12-23T04:57:15+00:00",
+  "first": "2026-12-23T04:20:00+00:00",
+  "last_check": null,
+  "link": "https://okcfox.com/news/local/tornado-watch-issued-for-much-of-oklahoma-until-9-pm-tongiht",
+  "niche": "WEATHER",
+  "one_line": "A tornado watch has been issued for much of Oklahoma as severe storms develop across the region.",
+  "topic": "Oklahoma tornado watch",
   "waves": []
  },
  "olivia-kim-quinn-dashcam-footage": {
@@ -10896,7 +10906,7 @@
  "our-flagler-biplane": {
   "added": "2026-12-18T16:25:32+00:00",
   "first": "2026-12-01T00:00:00+00:00",
-  "last_check": "2026-12-22T22:36:19+00:00",
+  "last_check": "2026-12-23T04:57:15+00:00",
   "niche": "FLIGHT",
   "one_line": "biplane crashed upside down in the surf at Flagler Beach, Florida",
   "ours": true,
@@ -11071,7 +11081,7 @@
  "our-key-bridge-dali": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2024-03-26T00:00:00+00:00",
-  "last_check": "2026-12-22T22:36:19+00:00",
+  "last_check": "2026-12-23T04:57:15+00:00",
   "next": "Court proceedings and settlement disbursement updates",
   "next_date": "2027-01-15",
   "niche": "BOAT",
@@ -11339,7 +11349,7 @@
  "our-maine-silo": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-12-01T00:00:00+00:00",
-  "last_check": "2026-12-22T22:36:19+00:00",
+  "last_check": "2026-12-23T04:57:15+00:00",
   "niche": "ENG",
   "one_line": "sawdust silo explosion at Robbins Lumber, Searsmont, Maine, 3 dead; OSHA settlement terms and the State Fire Marshal final report still to come",
   "ours": true,
@@ -11349,7 +11359,7 @@
  "our-mh370": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2014-03-08T00:00:00+00:00",
-  "last_check": "2026-12-22T22:36:19+00:00",
+  "last_check": "2026-12-23T04:57:15+00:00",
   "niche": "FLIGHT",
   "one_line": "Malaysia Airlines MH370 new seabed search by Ocean Infinity",
   "ours": true,
@@ -11359,7 +11369,7 @@
  "our-new-orleans-riverboat": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-11-20T00:00:00+00:00",
-  "last_check": "2026-12-22T22:36:19+00:00",
+  "last_check": "2026-12-23T04:57:15+00:00",
   "niche": "BOAT",
   "one_line": "riverboat capsized in New Orleans, cofferdam and airbag salvage",
   "ours": true,
@@ -11369,7 +11379,7 @@
  "our-new-orleans-tanker": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-11-16T00:00:00+00:00",
-  "last_check": "2026-12-22T22:36:19+00:00",
+  "last_check": "2026-12-23T04:57:15+00:00",
   "next": "Release of preliminary NTSB accident report",
   "next_date": "2027-01-15",
   "niche": "BOAT",
@@ -11392,7 +11402,7 @@
  "our-siloam-springs-tornado": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-12-01T00:00:00+00:00",
-  "last_check": "2026-12-22T22:36:19+00:00",
+  "last_check": "2026-12-23T04:57:15+00:00",
   "niche": "ENG",
   "one_line": "tornado hit Siloam Springs, Arkansas",
   "ours": true,
@@ -11956,11 +11966,11 @@
   "added": "2026-12-23T02:30:53+00:00",
   "first": "2026-12-22T03:11:30+00:00",
   "last_check": "2026-12-23T02:30:53+00:00",
-  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPOFRaVUk5V0dtZ0xmdmNaMnVRNUNJa1pIM3hKOE1SdExXLUpyYXR3X00xMUV1Ti1QRlk4ejljUmNxQ1l5VXZ1M05wb0RqTXplUGR2THhRMGExa0hGNVZqOVdrVEZVNWN5aEdHNHhJQnE2WkNxcjV0REJhT2J6RUt2V1FTNThhdzA?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWXlfUnQ2Wmt0em5EbmNEVWJHTHNaOHZfUTA4ZVJ3bmp6WlZxUkp4RmtGaGtPb0pvemFKei0yZVhRcUdfbFBRMHpzbGVWUFhCc2lxbDJrSzVwNjdXbFhLQmZja0RjWjFqMmI3TFdlS3ZaR1dtRGNXUm9aNnR5OGhFdm04X2Uyd2hJcEROaHhackloeGlfMVRZNE5hdDA3b1MycXZpN9IBqgFBVV95cUxPTUdFNnFwM0ppMFo3em9SYnhabXloUUtwSFF2NHZ4RExmTldKWFZ1Rno1UXRuV3pxblVleEx3N3dWdnV5LTJLaWNGaGJKYk5KXzMyeWtTWkVuNnNiRWdXdWhsU0tocTV3NDYySDV6MnIyZURqTGZIVVVXNFVaYk5yNFlCbF9MSFYzOW1TVFc0YXVOZVdtZkY3RTAzTnRseURJZ2FoSWNYdnhDdw?oc=5",
   "next": "recovery efforts",
   "next_date": "2026-12-24",
   "niche": "DISASTER",
-  "one_line": "At least 23 people have been killed in a landslide in southern Peru triggered by heavy rains.",
+  "one_line": "A massive landslide in southern Peru has killed at least 25 people following heavy rains linked to El Niño.",
   "topic": "Peru landslide",
   "waves": []
  },
@@ -14134,7 +14144,7 @@
   "next": "Next flight test",
   "next_date": "2027-03-01",
   "niche": "SPACE",
-  "one_line": "SpaceX successfully performed a historic double catch of the Starship spacecraft and Super Heavy booster during Flight 16.",
+  "one_line": "SpaceX successfully completed the first double catch of the Starship and Super Heavy booster.",
   "topic": "SpaceX Starship Flight 16",
   "waves": []
  },
@@ -14876,8 +14886,8 @@
   "next": "Rescue operation completion",
   "next_date": "2026-12-24",
   "niche": "ENG",
-  "one_line": "Two people were killed and 11 rescued after a six-story building collapsed in Konya, Turkey.",
-  "topic": "Konya building collapse",
+  "one_line": "Two people are dead and 11 have been rescued after a six-storey building collapsed in Konya, Turkey.",
+  "topic": "Turkey building collapse",
   "waves": [
    {
     "at": "2026-12-23T02:01:38+00:00",
@@ -15061,12 +15071,12 @@
   "added": "2026-12-22T07:43:01+00:00",
   "first": "2026-12-22T00:55:01+00:00",
   "last_check": "2026-12-22T09:13:50+00:00",
-  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPb1p5TFJMdnk5SFhBdVVzdGxTWnNxaE41RS1vWEc1SW01SmYzSWFOV2xqUktFMzF3UzhMTW9taFdibTBMeUQ5RGkyWXgzcDBjUHFVaGJTR1dwbzVGZVI4MllmQjl4dDRFSGthaWNINVVsbzd5a1ZGV1RtMWtjZEpUMTI1Qm1CTUxlSnczOWhSblVlWFE4dGlUMFhySG1mSGpoUXp1ekRQN0RzcDdDenc?oc=5",
-  "next": "Storm landfall and power restoration updates",
+  "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBETzRMLUVSdXJfempMV0JOZVlQYTlZcVlHdGVmS1FGc1FyeVAtUlI2cGFVa1JPYlFWM1ozSVBhZF9mcWp2Z3pLb3pMNWVzNlRMUG4wVDZ6M2pEbms?oc=5",
+  "next": "storm landfall",
   "next_date": "2026-12-24",
   "niche": "WEATHER",
-  "one_line": "A powerful winter storm is causing widespread power outages and travel disruptions across the US ahead of Christmas.",
-  "topic": "US winter storm",
+  "one_line": "A major winter storm has left hundreds of thousands of Americans without power and is disrupting holiday travel.",
+  "topic": "US winter storm power outages",
   "waves": [
    {
     "at": "2026-12-22T09:13:50+00:00",
