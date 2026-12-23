@@ -1,5 +1,5 @@
 {
- "ai_calls": 31,
+ "ai_calls": 32,
  "alerts": [],
  "blocked": [
   {
@@ -21,6 +21,46 @@
    "conf": 70,
    "reason": "Potential regional maritime security threat or debris incident in a sensitive area",
    "title": "Maersk says container ship hit by debris off UAE"
+  },
+  {
+   "conf": 95,
+   "reason": "North Korean nuclear weapons development",
+   "title": "North Korea’s New Nuclear Submarine Is More Than a Weapon"
+  },
+  {
+   "conf": 90,
+   "reason": "AUKUS military alliance and nuclear submarine maintenance",
+   "title": "US Navy Readies Australian Workforce to Maintain Nuclear Submarines From 2027"
+  },
+  {
+   "conf": 85,
+   "reason": "AUKUS military alliance",
+   "title": "No ‘detailed plan’ on how Australia’s $3b investment helps AUKUS goals"
+  },
+  {
+   "conf": 85,
+   "reason": "AUKUS military alliance",
+   "title": "Korea could contribute to Australia's AUKUS submarine effort, envoy says"
+  },
+  {
+   "conf": 90,
+   "reason": "AUKUS military alliance",
+   "title": "First RAN graduates from US sub course"
+  },
+  {
+   "conf": 80,
+   "reason": "UK nuclear deterrent",
+   "title": "Scrapping Trident would end UK sub building, ministers heard"
+  },
+  {
+   "conf": 90,
+   "reason": "Military arms procurement",
+   "title": "Egypt Puts Four French Barracuda Submarines on Hold as China Challenges France"
+  },
+  {
+   "conf": 100,
+   "reason": "Saudi port strike",
+   "title": "METRO HEADLINES (Wednesday, December 23, 2026)\nSubscribe to the paper: https://philstarsubscribe.com/\n\nForensics confirm Basti’s death by hazing\nhttp://tiny.cc/b1hf101\n\nGroomer in Caloocan school stabbing arrested in London\nhttp://tiny.cc/c1hf101\n\nEDSA repairs resume December 24, 2026\nhttp://tiny.cc/d1hf101\n\nDOE exec faces graft complaint\nhttp://tiny.cc/e1hf101\n\nPinoy seafarer killed in Saudi port strike\nhttp://tiny.cc/g1hf101\n\n95,824 beneficiaries in Malabon get Christmas aid\nhttp://tiny.cc/h1hf101"
   }
  ],
  "items": [
@@ -176,6 +216,111 @@
    "score": 15,
    "story": "titanic-historical-reference",
    "title": "Someone Added ‘Titanic’ Music To Patrick Mahomes Getting Absolutely DESTROYED & It's Pure Comedy [VIDEO]",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "santa-firefighter-rappel",
+   "title": "Dressed as Santa, 80-year-old firefighter rappels from bridge",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "subversion-movie-trailer",
+   "title": "Chris Hemsworth dives deep in first look at submarine thriller ‘Subversion’ (exclusive)",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "chile-oil-slick",
+   "title": "Chinese vessel leaves 115-kilometer oil slick off Chilean coast, providing evidence of increased IUU presence",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "cromwell-tower-redesign",
+   "title": "John Pawson’s Bold Redesign of a Sub-Penthouse in England’s Historic Cromwell Tower",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "drone-build-project",
+   "title": "Making A Sub-250 Gram Long-Range Flying Wing Drone",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "attack-on-titan-game",
+   "title": "Where To Find Lost Items In Attack On Titan 3",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "uk-sub-recycling",
+   "title": "UK Recycles Nuclear Submarine for First Time",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "india-submarine-fleet",
+   "title": "India’s aging submarine fleet",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "local-corruption-arrest",
+   "title": "Sadasivapet Sub-Registrar in ACB Net",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "police-exam-admit-card",
+   "title": "Odisha Police SI Admit Card 2026 OUT: CPSE Sub Inspector Hall Ticket PDF Download Link Active",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 70,
+   "story": "new-york-harbor-boat-capsizing",
+   "title": "New York boat captain pleads guilty after deadly capsizing",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "uss-batfish-muskogee-oklahoma",
+   "title": "USS Batfish hoping to relocate in 2027",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "master-boat-tug-delivery",
+   "title": "Master Boat launches new Bay-Houston RApport 3000 escort tug",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "pacific-coast-towns",
+   "title": "10 Most Peaceful Small Towns on the Pacific Coast",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "allure-of-the-seas-itinerary-change",
+   "title": "Allure of the Seas Cuts Jan 10 Sailing to 4 Nights",
    "us": true
   }
  ],
