@@ -1,5 +1,5 @@
 {
- "ai_calls": 104,
+ "ai_calls": 105,
  "alerts": [],
  "blocked": [
   {
@@ -81,6 +81,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Houthis hit tanker off key Saudi Arabian oil terminal in Red Sea"
+  },
+  {
+   "conf": 80,
+   "reason": "Conflict in DRC",
+   "title": "WHO chief warns violence in DRC, ‘We need peace to stop Ebola spread’"
   }
  ],
  "items": [
@@ -664,6 +669,48 @@
    "story": "local-traffic-stop",
    "title": "Crash involving electric car sparks fire, leaves Scottsdale intersection closed for hours",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "road-collision-gyeongbu-expressway",
+   "title": "One killed, another injured in two car collision on Mississippi highway",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "lake-issyk-kul-archaeology",
+   "title": "Two 3,000-Year-Old Skeletons Discovered in Tamil Nadu’s Tenkasi",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "titanic-historical-reference",
+   "title": "Who is Frances Fisher? The Titanic actress, Clint Eastwood's ex-partner and Francesca's mother",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "daily-news-roundup",
+   "title": "COLUMN | Happy Christmas to our tug crews and salvors at sea (or remaining vigilant through the holidays) [Tug Times]",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "ship-launches-2026",
+   "title": "VESSEL REVIEW | San Kiwa – New Zealand's Sanford acquires fish and feed transport workboat",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "ship-launches-2026",
+   "title": "VESSEL REVIEW | BAP Chimbote & BAP Talara – Peruvian Navy landing craft with secondary emergency response functions",
+   "us": false
   }
  ],
  "morning_sent": true,
