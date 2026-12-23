@@ -20372,6 +20372,41 @@
   "topic": "Truck hits King Street Bridge",
   "us": true
  },
+ "klang-road-collision": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-23T02:21:02+00:00",
+  "brk_score": 15,
+  "first_seen": "2026-12-23T02:21:02+00:00",
+  "headlines": [
+   "Woman, child thrown from car in fatal Klang collision"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-23T02:21:02+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcElZYWVLX2RyT1NDaUxXVGpsQ2FXVWViM21fRHB3c3VCd3hGQzBMOEJpaXh1dVpwdHVQZnZ6LThyRGJNbW1nZUduWDJqRlVFNU5DYXdZZXFvVnhBU1Y4QU5Fb1NjTlgwblRQYUtmZE9UZkNKbnFRSmVzaFZlaWRPU3lqQXEzcjNYLUFfSmEtMUhxQ3BpcW94dg?oc=5",
+   "published": "2026-12-23T01:45:58+00:00",
+   "title": "Woman, child thrown from car in fatal Klang collision"
+  },
+  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcElZYWVLX2RyT1NDaUxXVGpsQ2FXVWViM21fRHB3c3VCd3hGQzBMOEJpaXh1dVpwdHVQZnZ6LThyRGJNbW1nZUduWDJqRlVFNU5DYXdZZXFvVnhBU1Y4QU5Fb1NjTlgwblRQYUtmZE9UZkNKbnFRSmVzaFZlaWRPU3lqQXEzcjNYLUFfSmEtMUhxQ3BpcW94dg?oc=5",
+  "names": [],
+  "one_line": "A woman and child were ejected from a vehicle in a fatal collision in Klang.",
+  "recent": [
+   {
+    "published": "2026-12-23T01:45:58+00:00",
+    "source": "Newswav",
+    "trade": false
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "Newswav"
+  ],
+  "title": "Woman, child thrown from car in fatal Klang collision",
+  "topic": "Fatal road collision",
+  "us": false
+ },
  "kleinmond-lagoon-boat-capsizes-teen-drowns": {
   "alerted": null,
   "big_sent": false,
@@ -22099,6 +22134,33 @@
   "title": "Retirement – Best present of all",
   "topic": "Local retirement story",
   "us": false
+ },
+ "local-medical-emergency": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-23T02:21:02+00:00",
+  "headlines": [
+   "Diabetic emergency for 55-year-old man in Albany, Albany NY"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-23T02:21:02+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNb2Y5MnFxaWthSVFNUVljVUJoanJSZ3FKNlBxWDduT3lQbUJFX3c1TGg4MmtxQkRNcEFPMHI3M01mZV8wWUhxQ2sxLThDcVBzTXVzdkNaV1FwcV9iazg0bVE2alFtNWZnd1ltT0dTLVZGM052V3dVYWZhMXhtenNJWFZ2RktxZUxxNy1KSF83bS1JblBTOE1KS0EwU0hyV2tvcW5RcjVWbldFR1JicVJhU2kyS2Z2ck9KZEdFRE9B?oc=5",
+   "published": "2026-12-22T03:16:01+00:00",
+   "title": "Diabetic emergency for 55-year-old man in Albany, Albany NY"
+  },
+  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNb2Y5MnFxaWthSVFNUVljVUJoanJSZ3FKNlBxWDduT3lQbUJFX3c1TGg4MmtxQkRNcEFPMHI3M01mZV8wWUhxQ2sxLThDcVBzTXVzdkNaV1FwcV9iazg0bVE2alFtNWZnd1ltT0dTLVZGM052V3dVYWZhMXhtenNJWFZ2RktxZUxxNy1KSF83bS1JblBTOE1KS0EwU0hyV2tvcW5RcjVWbldFR1JicVJhU2kyS2Z2ck9KZEdFRE9B?oc=5",
+  "names": [],
+  "one_line": "A 55-year-old man suffered a diabetic emergency in Albany, New York.",
+  "recent": [],
+  "score": 10,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Diabetic emergency for 55-year-old man in Albany, Albany NY",
+  "topic": "Local medical emergency",
+  "us": true
  },
  "local-police-arrest": {
   "alerted": null,
@@ -33746,14 +33808,15 @@
   "breaking": false,
   "first_seen": "2026-12-23T02:01:38+00:00",
   "headlines": [
-   "Chinese yard launches chemical tanker ordered by M.H. Simonsen"
+   "Chinese yard launches chemical tanker ordered by M.H. Simonsen",
+   "Russian yard to build two Ro-Ro barges under $8m contract"
   ],
   "hot": null,
-  "last_seen": "2026-12-23T02:01:38+00:00",
+  "last_seen": "2026-12-23T02:21:02+00:00",
   "latest": {
-   "link": "https://www.bairdmaritime.com/shipping/tankers/oraflex-chemical-tanker-launch",
-   "published": "2026-12-23T01:41:56+00:00",
-   "title": "Chinese yard launches chemical tanker ordered by M.H. Simonsen"
+   "link": "https://www.bairdmaritime.com/shipping/dry-cargo/ro-ro/kerch-ro-ro-barge-contract",
+   "published": "2026-12-23T01:59:16+00:00",
+   "title": "Russian yard to build two Ro-Ro barges under $8m contract"
   },
   "link": "https://www.bairdmaritime.com/shipping/tankers/oraflex-chemical-tanker-launch",
   "names": [
@@ -33763,6 +33826,11 @@
   "recent": [
    {
     "published": "2026-12-23T01:41:56+00:00",
+    "source": "Baird Maritime",
+    "trade": true
+   },
+   {
+    "published": "2026-12-23T01:59:16+00:00",
     "source": "Baird Maritime",
     "trade": true
    }
