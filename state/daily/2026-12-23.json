@@ -1,5 +1,5 @@
 {
- "ai_calls": 142,
+ "ai_calls": 147,
  "alerts": [],
  "blocked": [
   {
@@ -166,6 +166,11 @@
    "conf": 100,
    "reason": "Military strike on infrastructure in a conflict zone.",
    "title": "Ukraine Says It Hit Rail and Road Bridges Linking Crimea to Mainland"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "US Navy’s Trident II D5 Missile Passes 200 Successful Test Launches"
   }
  ],
  "items": [
