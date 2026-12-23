@@ -1,4 +1,4 @@
-# News board — Wed 23 Dec 16:42 Vilnius
+# News board — Wed 23 Dec 17:12 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -8,7 +8,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 10 outlets · first report 18 h ago · YT best: Associated Press 1.1M in 10.9h · [news](https://news.google.com/rss/articles/CBMiowFBVV95cUxQZURub0w2a1hyQ0xwSGVYZHFxbUlaMENRd3J5c3JUZTdRLUJmNnlFdEdoQVY4akNQRFY4SkVXSDBla0I2VkpUVV95NHFfckh2Wk45Q3FpQTB1NWhWSHduWUU5SkJJV1U0aURpYjdsUHFZempVWHRUTllDSTg1Q0pvU3ZBaTZIVXhHeFpMRzFKcXN5Y2pyZV9lYndWMFRDZ0pad0gw0gGjAUFVX3lxTE5ydWltSHEtWmYwaGdqM3gxcnduREVhWUdDVFlEQ3pZWmpEcVhsZGtiTVJueFR6ZWxXQ2V4MF80aUx2Z0tBODBJLUxMcDFJdG9pN2dzT1dMTkRQeUxoUkduR3RMX0FkYWpmb09zMFJkeFVFazBKT25femFNbnBmZnRUZEhoUFNYMUkyNlhFMGhCNU1GdEg4QzZVUEJ4UjQ0ZmFfYW8?oc=5)
 - **100** 🇺🇸 🎥 **SpaceX Starship double catch** — SpaceX has successfully completed a historic double catch of its Starship rocket stages.
   - Angle: SpaceX completes historic double catch · Show: rocket catch
-  - 5 outlets · first report 18 h ago · YT best: Associated Press 1.1M in 11.8h · [news](https://news.google.com/rss/articles/CBMihwFBVV95cUxQZ3RLdTA2aXRPOWMtTlB2MXhaRnZMME1RblRIMmNhN1kwbVpvZTN0dlBka21CZURvY0VkX0JCMlp1UTJpZUg5NThyTUlJcExhZDJ0Q0pwUV9OMEs4Tl9VeUpYR2djZ0gzYWRHUlB0Z29aX20zV2k2T1dxeVZJLTl3RVB4TnYxS2_SAYwBQVVfeXFMT1FhNVBUandoMVhtYWtaMWdHcGwzdFZYbXRFbTVBd1dELXNkR2Z6OXVUMEgySTRGSkNnU3RjWU9Mb1hfOVhnc1BjTHFDMU1oaHZJV0s2bGptTWI5cHFyX052dDdiSDJYclJCaFZ5TWhBOVhUdUNJdjRUbTRlbk5UOVRwNjdidFV1OF9XOHA?oc=5)
+  - 5 outlets · first report 19 h ago · YT best: Associated Press 1.1M in 11.8h · [news](https://news.google.com/rss/articles/CBMihwFBVV95cUxQZ3RLdTA2aXRPOWMtTlB2MXhaRnZMME1RblRIMmNhN1kwbVpvZTN0dlBka21CZURvY0VkX0JCMlp1UTJpZUg5NThyTUlJcExhZDJ0Q0pwUV9OMEs4Tl9VeUpYR2djZ0gzYWRHUlB0Z29aX20zV2k2T1dxeVZJLTl3RVB4TnYxS2_SAYwBQVVfeXFMT1FhNVBUandoMVhtYWtaMWdHcGwzdFZYbXRFbTVBd1dELXNkR2Z6OXVUMEgySTRGSkNnU3RjWU9Mb1hfOVhnc1BjTHFDMU1oaHZJV0s2bGptTWI5cHFyX052dDdiSDJYclJCaFZ5TWhBOVhUdUNJdjRUbTRlbk5UOVRwNjdidFV1OF9XOHA?oc=5)
 - **94** 🇺🇸 🎥 **SpaceX Starship return** — Loud sonic booms were reported across South Texas as the SpaceX Starship successfully returned to Earth.
   - Angle: Sonic booms reported in Texas as SpaceX Starship returns to Earth · Show: rocket landing
   - 2 outlets · first report 18 h ago · YT best: NASASpaceflight 1.3M in 16.7h · [news](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMDliSmhXa3B2T2NZSUJFRXNiNmVXM0tkRS1CVTRNZzA4dTFlZW1rRmNycmpjbFJ2a0wzb2xGR3RhbTFvcUQtWnkwZEcyUS1fM2FhVVhJWTNBYUFXZW44QWI1Y3dmcVdjQTRUMFh4RG5qLXl4ZHBQWmZsMlppQTVLQnJfVTJ0M1lVRGdVeGdNOE52NkNSVjZudFpDU1dLdTJ5d09qWC1Kbml2MlFYNTdZRk5ZSmxVQUZQb1Yw?oc=5)
