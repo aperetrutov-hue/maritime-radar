@@ -1,4 +1,4 @@
-# News board — Wed 23 Dec 22:44 Vilnius
+# News board — Wed 23 Dec 22:47 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -8,7 +8,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 2 outlets · first report 13 h ago · [news](https://news.google.com/rss/articles/CBMijgFBVV95cUxNN0JPc2pEZUVJMlJXaDRUbzJWRTgtZE9hM2M3eUQ0cWVOSmVkc2ljSEExS1pFajZ6X3ZYck1lRi1OMjYzSnZ1Q3p3b05qSjMyQ3ZLcG1CaWVHNUdOYnM3REZBdTBESEVfZmQwRG1UT0YwT1lmR0hHcGpKZ0NDak1CU3dya2oxaTNfYmsyaXhB?oc=5)
 - **66** 🇺🇸 🎥 **LA bus-train collision** — Three bus passengers were injured following a collision between a Metro bus and a light rail train in Exposition Park.
   - Angle: Three injured after Metro bus and train collide in Exposition Park · Show: crash aftermath · Next: NTSB report
-  - 6 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMic0FVX3lxTFBmOFdRaTlmUjAxLXFMTzEzeEpteWx5WWJ4MGhHa1lNbHFLd0ZBaDAwbS1XOU9MOHpTU3g4VmNqV2dPTlRYSF9IbFRMYk5HdTlPYkpLRzU5R3JMYlFJRFRoZE0wZ3RoUm5xVUUyZDU3VE1CN2_SAXhBVV95cUxNWU9XWXhCWVpmQmQxT3JkZHBheVNZeGVqLTJyaDc5cnZQVUdpYTlRUUkyUFdockY5cW1WNzRLSldnYUJPcXcwLUdKZ3VIY1pQV3AwYXlVYi03YjFLUlg0RThiUlB0c3dRT3V2LUdDbWVOZExQNE56NHo?oc=5)
+  - 6 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMic0FVX3lxTFBmOFdRaTlmUjAxLXFMTzEzeEpteWx5WWJ4MGhHa1lNbHFLd0ZBaDAwbS1XOU9MOHpTU3g4VmNqV2dPTlRYSF9IbFRMYk5HdTlPYkpLRzU5R3JMYlFJRFRoZE0wZ3RoUm5xVUUyZDU3VE1CN2_SAXhBVV95cUxNWU9XWXhCWVpmQmQxT3JkZHBheVNZeGVqLTJyaDc5cnZQVUdpYTlRUUkyUFdockY5cW1WNzRLSldnYUJPcXcwLUdKZ3VIY1pQV3AwYXlVYi03YjFLUlg0RThiUlB0c3dRT3V2LUdDbWVOZExQNE56NHo?oc=5)
 - **60** 🇺🇸 📹 **Arlington truck crash** — Three people were killed and two injured in a fiery truck crash in Arlington.
   - Angle: 3 killed, 2 injured in fiery truck crash in Arlington · Show: fiery crash scene
   - 2 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZW1Xd3VLTUFOTzFURC1FVFhVaVpVN1ExTUxIaTlHTzhidHcwT0dySWhJcDR5U09PZS03Q1RIRDc4X0V3YjJKX0k0ZUtvTUEyV3NkMFRpQjVNdGVnS3FpQlZNT1BDaHBBZE5QemJZRmtWRmRWSXlfQ2U4U3JNY1pudkRsd3RmdjJuNFloTkw5SEoyV1VMVmV3STlralFYWTlGSS11eHFOSjI?oc=5)
@@ -20,7 +20,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 13 outlets · first report 12 h ago · [news](https://news.google.com/rss/articles/CBMiywFBVV95cUxNc2V1Y0FVRXcyYnpWTk83MXJINmVnc3NCcE9nYVN1ZHhxSXgwSE1IaGs2U2x1eEs4eU5qVHg3TTRmSFNaSVhtUUdFaVAzVEREbmtadjdrLXVuMUlwUGlWVnBER01rbElRRkYyeG5wOV95LTJVOFk2WjNpM09lbzdiTzJiY1ZYOXU3UW1BNDJxemJBUXhjQW5EYUQ4SDlYRjFuaUxFVUw2a0ZmN1JqYXZSSTVhdkhBY3p3QnotSzFWV2JwR1Y4Nkhxcm00bw?oc=5)
 - **54** 🇺🇸 📹 **Exposition Park transit crash** — Three passengers were injured when a Metro bus and a light rail train collided in Exposition Park.
   - Angle: 3 injured after Metro bus and train collide in Exposition Park · Show: crash scene video · Next: Transit safety report
-  - 5 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMiywFBVV95cUxNSG43Sm9JNWVpeG8tTmhUeWhfT1JoNWVxUzRZUWtOQURtYkJwUzhxdzJBb0I5OHR0dHVHanA3eHhoWGE3OW5IcE1uWVpoVG5QWm11Z2NmdFQyR3VWWDJqX041RlpGb1FieWJ1NmstalB5QWZPeEJIb0xHQUVlbEI3MlQ5bTU5MmVKbW5QenAyV2lmcnpmNkFlM0RPNEQ1RHRFQUF6NmFHS0hVMktwTmpxTmpMb09HNFgyMGNLRWY4ak84cl9PQW5IYUJ4RQ?oc=5)
+  - 5 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMiywFBVV95cUxNSG43Sm9JNWVpeG8tTmhUeWhfT1JoNWVxUzRZUWtOQURtYkJwUzhxdzJBb0I5OHR0dHVHanA3eHhoWGE3OW5IcE1uWVpoVG5QWm11Z2NmdFQyR3VWWDJqX041RlpGb1FieWJ1NmstalB5QWZPeEJIb0xHQUVlbEI3MlQ5bTU5MmVKbW5QenAyV2lmcnpmNkFlM0RPNEQ1RHRFQUF6NmFHS0hVMktwTmpxTmpMb09HNFgyMGNLRWY4ak84cl9PQW5IYUJ4RQ?oc=5)
 - **53** 🇺🇸 **Takata airbag degradation recall** — Over 30 million vehicles face renewed scrutiny over exploding Takata airbag risks, prompting major recalls from Honda, Toyota, and Mazda.
   - Angle: Takata Airbags in 30 Million Vehicles Face Scrutiny as Honda, Toyota and Mazda Issue Recalls · Show: car dashboard airbag photos · Next: NHTSA safety test results
   - 4 outlets · first report 47 h ago · [news](https://news.google.com/rss/articles/CBMilAFBVV95cUxPbW9qRHBSR1lBRFhDblcxbDdOYldUMEdxR2hYM0Y0NnRFOEtmVDFNdTNyMWZ5ZVFaTDN6MG95WUNZelRSZnV1Rnc0S1FmQWNreXprZkkzTEJ3MFNIMGtFVFVvNU81bWNsYzQ1SE5MQURzUVlLSk9JZ3VUTUEyRDZKMmNqYXFRMXczbFpROVJiM0hBc0NJ?oc=5)
@@ -39,18 +39,12 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **49** 🇺🇸 **Toyota Tundra and Sequoia hybrid recall** — Toyota recalled over 146,000 hybrid vehicles in the US over an engine-stalling defect without an immediate fix for 122,407 trucks.
   - Angle: Toyota Recalls Over 146,000 Tundra and Sequoia Hybrids for Engine Stall Risk · Show: recall truck photos
   - 8 outlets · first report 12 h ago · [news](https://news.google.com/rss/articles/CBMiywFBVV95cUxNc2V1Y0FVRXcyYnpWTk83MXJINmVnc3NCcE9nYVN1ZHhxSXgwSE1IaGs2U2x1eEs4eU5qVHg3TTRmSFNaSVhtUUdFaVAzVEREbmtadjdrLXVuMUlwUGlWVnBER01rbElRRkYyeG5wOV95LTJVOFk2WjNpM09lbzdiTzJiY1ZYOXU3UW1BNDJxemJBUXhjQW5EYUQ4SDlYRjFuaUxFVUw2a0ZmN1JqYXZSSTVhdkhBY3p3QnotSzFWV2JwR1Y4Nkhxcm00bw?oc=5)
-- **49** 🇺🇸 **Elk Grove fatal crash** — Three people, including a 10-year-old, were killed in a violent crash in Elk Grove.
-  - Angle: Three killed, including 10-year-old, in violent Elk Grove crash · Show: crash scene · Next: suspect arraignment
-  - 2 outlets · first report 13 h ago · [news](https://news.google.com/rss/articles/CBMiZkFVX3lxTE8tc1J1bkVBM2wtQWYyaGpzUjQ2ZEF0ZnJzZlJHcElMYVJmSVNYdGp6T1htbVpoNUhMdVVBUVM0TjJGYmpjOEREUFQweXdkdGVvTVhBYWtEWDBLWWE4SFcyblF6MU54d9IBZkFVX3lxTE1taWxpVzY2MXpXX01TaXA2eHFEQUdqODNTcGNSX3dLU25kdkxOQUJmRmx5bkE1cmw0TWhKRjdnQjFUSmVpbDRLeGJfa01hR3B4dWwzWG9LMjNkTjRYN2s3MkUtemV5Zw?oc=5)
 - **48** 🇺🇸 📹 **Multiple highway crashes** — Multiple major US highways, including the Howard Frankland Bridge and I-285, experienced significant lane closures due to vehicle crashes.
   - Angle: Major traffic delays as Howard Frankland Bridge and I-285 lanes close after crashes · Show: traffic jam aerials
   - 5 outlets · first report 23 h ago · [news](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQNkNNYXpkbnpWeFVxaXFOWFV4SHFuTjhOQURpT3lUYmxpOXNDY1V0S0RQNHF4c2ZScEY2SDZjOVZIb3ZzTmlCWTBneTRXb2JGcWxjbm0weDJBa2VtNEpDeVJMVEtBU3ZETEtxUEVEZE9xTVpONVNLNXltRWVrTVY5Tm9zZUtrZTh5eEdPQzZiNjhRczJTc1A4N09LZV9BNTloSjA2V1NYbVM2dTk3S3lOS1VtVmJ0RVlLdnE4UWZsR010SG0xMUdxOFJNUXo3UVlhSDNPdnc0a2J5dw?oc=5)
 - **48** 🇺🇸 📹 **LA bus-train collision** — Three passengers were injured when a Metro bus and a light rail train collided in Exposition Park.
   - Angle: 3 Injured in Collision Between Metro Bus and Train in Exposition Park · Show: crash scene
-  - 6 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMic0FVX3lxTFBmOFdRaTlmUjAxLXFMTzEzeEpteWx5WWJ4MGhHa1lNbHFLd0ZBaDAwbS1XOU9MOHpTU3g4VmNqV2dPTlRYSF9IbFRMYk5HdTlPYkpLRzU5R3JMYlFJRFRoZE0wZ3RoUm5xVUUyZDU3VE1CN2_SAXhBVV95cUxNWU9XWXhCWVpmQmQxT3JkZHBheVNZeGVqLTJyaDc5cnZQVUdpYTlRUUkyUFdockY5cW1WNzRLSldnYUJPcXcwLUdKZ3VIY1pQV3AwYXlVYi03YjFLUlg0RThiUlB0c3dRT3V2LUdDbWVOZExQNE56NHo?oc=5)
-- **48** 🇺🇸 📹 **canton-ambulance-crash** — 
-  - Angle: 3 Injured After Ambulance Overturns in Canton Crash · Show: crash scene footage
-  - 3 outlets · first report 4 h ago · [news](https://news.google.com/rss/articles/CBMiigJBVV95cUxPeEs2YlkxU19tM0ZEeXJsYnR3aExkeGNCMVhiYVlSbzF4Ynp1bkdnV0lUVVBfQlQ1VGZlUy1JOHRubS1OMG5KWTkxUUZqR0ZtdnFpR3VCd2lxNlVUNzY0b2xKQXc1eVNnZkxPQXJKSlEzNHpDQk5GYkgzOXp1RE04MFNDOGlMQUhhQ1hwUTJmOWIwZ19NSy1Id2hTOEFKZnBMRGd6Z3g5aERrS0lJNHhaZXJ6RUNTYTVRekpNVWVTc3dKOXJyM0w0VFUwZC1YM3RfNHRqbnBia2NGYW84azI1eng2OGRvZWpHY1JOQnM0TXZ0SktKVS15bllvaDZkeFJCSUhaLUxQSVJBQQ?oc=5)
+  - 6 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMic0FVX3lxTFBmOFdRaTlmUjAxLXFMTzEzeEpteWx5WWJ4MGhHa1lNbHFLd0ZBaDAwbS1XOU9MOHpTU3g4VmNqV2dPTlRYSF9IbFRMYk5HdTlPYkpLRzU5R3JMYlFJRFRoZE0wZ3RoUm5xVUUyZDU3VE1CN2_SAXhBVV95cUxNWU9XWXhCWVpmQmQxT3JkZHBheVNZeGVqLTJyaDc5cnZQVUdpYTlRUUkyUFdockY5cW1WNzRLSldnYUJPcXcwLUdKZ3VIY1pQV3AwYXlVYi03YjFLUlg0RThiUlB0c3dRT3V2LUdDbWVOZExQNE56NHo?oc=5)
 - **47** 🇺🇸 **BMW vehicle recall** — BMW is recalling over 106,400 vehicles in the US due to faulty instrument panel displays.
   - Angle: BMW recalls over 106,400 US vehicles due to instrument panel failure · Show: BMW logo
   - 14 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMiywFBVV95cUxPX0pmTVpfSVZhdzNxSEQ5bm9leXVVSE9GN2Q2cFRRUzdxcXp5QTV2ZWRXSHowNTlyMjFiUXNSRGxvTGlWWFRtU1FFVGpiLWluLUtkQUVwaHdNOXkwR24zaHFQQkdnWFhHeEhRWktzcG9qTE05ZkxqS2xBeXh2OHNNaE9mWWlHaktEOUYxMHdCQnR0Q25ZSDVfNG1rQjl1cmltVmp0WEpfbmx6aW0tMTBodl9HRGVMR0p2YzZxQVl1bDFBOE1fVHBLQ0x6dw?oc=5)

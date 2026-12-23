@@ -1,4 +1,4 @@
-# News board — Wed 23 Dec 22:44 Vilnius
+# News board — Wed 23 Dec 22:47 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -42,9 +42,9 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **54** 🇺🇸 📹 **St Tammany boat capsizes rescue** — A fisherman was rescued by St. Tammany deputies after his boat capsized.
   - Angle: Fisherman Rescued by St. Tammany Deputies After Boat Capsizes · Show: deputy rescue boat footage
   - 2 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMi-gFBVV95cUxNdTBOZktHSGJ1SjlGd1JtTkF1MXZaQVcteUFvZmRfcFViMkthVXQzR2x1UFI5cFFWRDZtUjdpd21qdTZzejltZjVaSVVFbGxJNEtqRnF3MEVUMmtSUmhfYnZTWC1qWFpscExmcFhLamNzaHdhRUd5S2h4anh0MTNhdlJicWVnOFFlQjJMdTFoOXRoMmc3ajR6U2pWdnpxbTRPSFktZXhYMkdlUFl1RHZ4V3N1NHRQMm5SMGlaOWZBNFZhemVGS1lQR0RDNDd2RG15WXdDcVJ2MnJYZ20zbWpmWWJzVjUyR2VRdXlha0hVVy1xaEZjSTBBbE9n?oc=5)
-- **52** 📹 **Lampedusa shipwreck** — The death toll from the Lampedusa shipwreck has reached 21 after additional bodies were recovered.
-  - Angle: Death toll hits 21 after more bodies found following Lampedusa shipwreck · Show: rescue boat
-  - 3 outlets · first report 8 h ago · [news](https://news.google.com/rss/articles/CBMisgFBVV95cUxPaDBOLU45aEp1MHFwNUUzR0k3N0ZtT2ZrTFQ1YmZwSnBUS3VzZ1lXODBnbk9OXzhrMU0xeUlzdjFVZHZyTk8zZ0lTOGw5SEp2b1RjOEJXbTFkNDJpWFRfMl9jVndxdjZNcWVLWXhNLTgzNGFVeVJvN3UyNFUzZmlXWTlaN0RwRlBUTU8zY0x0MWNRMWlHOFBhMW5oeGRwbkE4X3NrNlUtMXFMUVRUMGhvc0R3?oc=5)
+- **52** 📹 **Lampedusa shipwreck** — The death toll from the migrant shipwreck near Lampedusa has risen to 21.
+  - Angle: Lampedusa Migrant Shipwreck Death Toll Rises to 21 · Show: rescue operation
+  - 2 outlets · first report 6 h ago · [news](https://news.google.com/rss/articles/CBMisgFBVV95cUxPaDBOLU45aEp1MHFwNUUzR0k3N0ZtT2ZrTFQ1YmZwSnBUS3VzZ1lXODBnbk9OXzhrMU0xeUlzdjFVZHZyTk8zZ0lTOGw5SEp2b1RjOEJXbTFkNDJpWFRfMl9jVndxdjZNcWVLWXhNLTgzNGFVeVJvN3UyNFUzZmlXWTlaN0RwRlBUTU8zY0x0MWNRMWlHOFBhMW5oeGRwbkE4X3NrNlUtMXFMUVRUMGhvc0R3?oc=5)
 - **51** 🎥 **Busan boat sinking** — Eight crew members were rescued after their fishing boat sank following a collision near Busan.
   - Angle: Eight rescued after fishing boat sinks near Busan · Show: sinking boat video
   - 4 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1xb3d3Ykd3TTFERWZpVlRkT1NJY2FucXVOdkgtU2dvX3ZDYXFrMU1vZ3NZaDRIeEpjMkxHQUVkb3F3Sk84MlJTQWRUOGxGbUltb05MYnc5SnVrT0pkTk5JZklRSzBxVTA?oc=5)

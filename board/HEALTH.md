@@ -1,4 +1,4 @@
-# News board — Wed 23 Dec 22:44 Vilnius
+# News board — Wed 23 Dec 22:47 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -36,12 +36,6 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **45** 🇺🇸 **Measles elimination plan** — The CDC has launched a new plan to regain measles elimination status following a loss of that designation.
   - Angle: CDC unveils plan to regain US measles elimination status · Show: press conference
   - 20 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMimgFBVV95cUxQUWFsVHBtMlFIZEhGNTdrMTZ1R0N3dUdSXzVNWTZWSlFuSFRQVHB4Tk5QNnBJRmI5Q3U0SHBMcU9seGZ3UHVYdnNvYVM5NzZ5UTJnaDZ5eld3MlR4MzR3bEdpTVRTYWlsUDRxNmJvNldUQmVGVGltcHBIQUhqZXoxT2VVY0hFXzF0RkR0eF9jaDBXRVJHMzYxbTZn?oc=5)
-- **45** 🇺🇸 **us-measles-elimination-status-lost** — 
-  - Angle: US Officially Loses Measles Elimination Status: CDC Unveils 5-Pillar Plan · Show: CDC press conference · Next: new case count updates
-  - 19 outlets · first report 23 h ago · [news](https://news.google.com/rss/articles/CBMimgFBVV95cUxQUWFsVHBtMlFIZEhGNTdrMTZ1R0N3dUdSXzVNWTZWSlFuSFRQVHB4Tk5QNnBJRmI5Q3U0SHBMcU9seGZ3UHVYdnNvYVM5NzZ5UTJnaDZ5eld3MlR4MzR3bEdpTVRTYWlsUDRxNmJvNldUQmVGVGltcHBIQUhqZXoxT2VVY0hFXzF0RkR0eF9jaDBXRVJHMzYxbTZn?oc=5)
-- **45** 🇺🇸 **pennsylvania-measles-outbreak** — 
-  - Angle: Pennsylvania Measles Outbreak Surpasses 2,000 Confirmed Cases · Show: health official briefing · Next: state health department update
-  - 4 outlets · first report 5 h ago · [news](https://news.google.com/rss/articles/CBMipgFBVV95cUxQRzlvdkY1WS12MEJoZUx3MVA2ZXlVbmRGWVd3MUp6dVNUV0l6MTAyTmNDRVhIR0FfUzFLa0ZFS0RFRTZEWjVXTGV6LUFzVnJDeGxaNmlUUklLS1V4Ym5lNFR5MXlQSEc4d2M4amxZRkJBREdINDdxR3h2aHRyS3k4dkZHUDVyWlNUVWJGaWxRRUpiMmhLMlVyUjQ3QnFRdDI3WkR1U3FR0gGrAUFVX3lxTE9rZEtzTTdpOVkwMjRMYzI0V1VydHFJWHg3Z3dXT1BCSWVBYnpUaVJCa2FieEZ0SDNfR3lFYXp2eTgtRFNLY1U5WllNQVlfdkQ5S1pGUUlFUWl4RXg5MzFXeFRDOWdnOHdDSkVyYnBnQzA5NGZnZEY1NlhSVTVTNjdCa2JFMDBJOTNRZUxMRjNFYTkyWDNDUU04TzN4UE4xdmdKV3Y0LU5sTHR0cw?oc=5)
 - **41** 🇺🇸 **Spring mix recall** — 400 cases of OrganicGirl baby spring mix have been recalled across six states due to potential listeria contamination.
   - Angle: Listeria risk: 400 cases of OrganicGirl spring mix recalled · Show: lettuce packaging
   - 10 outlets · first report 45 h ago · [news](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOYnRBWFhWakFRZmgxMWQ1RXZjRE9wNGFKWTdvZ3BXUGpFaHBzYmpuTE5GU3VMWEU1SElyZVl6Sm9wTkVBNDJFMzRPVFlOUXFzMGxROWc5UHVhNEs5ODlva1FfOXZoTlR4dDdhWXBKa2JvYm40QW9xQ19SQUk0MThOT0ZodUp0TDE4SEhNQjNjcVZpZG5nWllEdjJ5d3lmZ200US1xOEVuaWhBRC04Zy1aTDBpbHplNkgtN3E4TmJPcGJ2UGd1SjNwS3RSbE01NC1IYVFuclplTXFaZzQ?oc=5)

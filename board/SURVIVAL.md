@@ -1,10 +1,10 @@
-# News board — Wed 23 Dec 22:44 Vilnius
+# News board — Wed 23 Dec 22:47 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## SURVIVAL
-- **60** 🇺🇸 📹 **Arizona wilderness rescue** — A man who had been missing since Thanksgiving was found by a couple exploring the Arizona wilderness.
-  - Angle: Man missing since Thanksgiving found in Arizona wilderness · Show: rescue photos
+- **60** 🇺🇸 📹 **Arizona wilderness rescue** — A man missing since Thanksgiving has been found alive by a couple exploring the Arizona wilderness.
+  - Angle: Man Missing Since Thanksgiving Found Alive in Arizona Wilderness · Show: rescue scene
   - 4 outlets · first report 16 h ago · [news](https://news.google.com/rss/articles/CBMihgFBVV95cUxNQ2xuSlZwT3JUZmRkTlRJR0hVWFZyQkpic1dVZnBFNHlUOHctQXhmeFRGMkxwMFB2aVpBU0RiQlNHSDVobnREd3JwTmtNQUNQS0FadGlOTTBOMjdLRUs5MXpzV2I3bHE4S2VMZ2hxZjl5TmhER2lCeGFkNzRFbGpmdjJabkFhZw?oc=5)
 - **55** 🇺🇸 **Arizona wilderness rescue** — A man who had been missing since Thanksgiving was found alive by a couple exploring the Arizona wilderness.
   - Angle: Man missing since Thanksgiving found alive in Arizona wilderness · Show: rescue photos

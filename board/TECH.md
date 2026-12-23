@@ -1,4 +1,4 @@
-# News board — Wed 23 Dec 22:44 Vilnius
+# News board — Wed 23 Dec 22:47 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -52,7 +52,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - Angle: Arc Browser shuts down after five years · Show: logo
   - 16 outlets · first report 35 h ago · [news](https://news.google.com/rss/articles/CBMiekFVX3lxTFA4MDFXSnQ1eFBKNHEzcmpuZUpYcTdHcDhEcW1penh2dWFsVk5zN3BkRHFRRnVkNTJRbUFfMEVfWmFyNUt1bzN1X0Mwdzh0a1hRMHhiRlkwb0hUazNibWVoTUFXX1g1UHpXSTMxTzI0YkhaQ3RUYzR1N29R?oc=5)
 - **45** 🇺🇸 **AI hacking surge** — Cloudflare reports a 3,000% increase in incident response calls as AI-driven hacking surges.
-  - Angle: Cloudflare Reports 3,000% Surge in Cyberattack Calls as AI Hacking Explodes · Show: data charts
+  - Angle: Cloudflare reports 3,000% surge in cyberattack calls as AI hacking spreads · Show: data charts
   - 3 outlets · first report 4 h ago · [news](https://news.google.com/rss/articles/CBMiswFBVV95cUxOeEFURHpueWNFd213QlY4aGZBOWhUX0ZVSTVpTWJYeFJacFVTcDktV19Wbjh1bTkyWGZIektzbC1tdnpWcTBraHRsUVh0VXNodWtwWGpGSElaazN3d2ZiT1JoYkZGaXpxN0Q2ZFJteDFFVE53cUtwNEVFc1lZOG9sbEJmSDFpVlVNRXpRNThJZUV0cTV3c0lMNm56N0tXQTNpel9kcjg4T0ZiV3F3OXNGSy1oNA?oc=5)
 - **41** 🇺🇸 **AI cyber attacks** — Cybersecurity firms are struggling to keep up with the surge in AI-enabled attacks, forcing them to turn away clients.
   - Angle: Cybersecurity firms turning away clients due to surge in AI-enabled attacks · Show: cybersecurity graphics

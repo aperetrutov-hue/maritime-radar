@@ -1,4 +1,4 @@
-# News board — Wed 23 Dec 22:44 Vilnius
+# News board — Wed 23 Dec 22:47 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -12,9 +12,6 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **94** 🇺🇸 🎥 **Starship sonic booms** — Residents in South Texas reported loud sonic booms as the SpaceX Starship returned to Earth.
   - Angle: Loud sonic booms reported across South Texas as Starship returns · Show: sonic boom footage
   - 2 outlets · first report 24 h ago · YT best: VideoFromSpace 2.7M in 43.5h · [news](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMDliSmhXa3B2T2NZSUJFRXNiNmVXM0tkRS1CVTRNZzA4dTFlZW1rRmNycmpjbFJ2a0wzb2xGR3RhbTFvcUQtWnkwZEcyUS1fM2FhVVhJWTNBYUFXZW44QWI1Y3dmcVdjQTRUMFh4RG5qLXl4ZHBQWmZsMlppQTVLQnJfVTJ0M1lVRGdVeGdNOE52NkNSVjZudFpDU1dLdTJ5d09qWC1Kbml2MlFYNTdZRk5ZSmxVQUZQb1Yw?oc=5)
-- **66** 🇺🇸 📹 **iss-emergency-spacewalk** — 
-  - Angle: NASA Schedules Emergency Christmas Eve Spacewalk for Critical ISS Repairs · Show: NASA footage · Next: spacewalk live stream
-  - 10 outlets · first report 23 h ago · [news](https://news.google.com/rss/articles/CBMiigFBVV95cUxNYmo4SzZ3UVNBVFFLeTc4WUxyNld0TVN6TDhFU2ZOSUNJdUZmY09JNTBQQ19YdmNDeHpQZ3ZMUVNYdGw0NTBmY3oxM1AyMXlDSUFULVhiZklhWU14ZXdKQjh3TmdPa1JWWmJnR2dtOENsY3d2Z2JZMkJQYnNzRjRyaHFYYW81ZTlEYVE?oc=5)
 - **57** 🇺🇸 **ISS cooling system failure** — NASA has scheduled emergency spacewalks for Christmas Eve to repair a critical cooling system failure on the ISS.
   - Angle: NASA plans emergency Christmas Eve spacewalk for ISS cooling system · Show: ISS photos · Next: Spacewalk execution
   - 10 outlets · first report 34 h ago · [news](https://news.google.com/rss/articles/CBMikwFBVV95cUxNLWdaLUpNaGFEbXQwdUwwbE9ZNFkzajdKMTl0Z29UdGpSbmcyWVlKRWFvd1IwMGpXOUFOb0UzWHNXZXRSaXlGelpPZTR4OTc3MDZzYloxV2JwV2dwbndCUF9wR05oSzE4d1cwSHB2X21HVG1JQ1dOdWFHWHYtLTZMcmNHT2Nfc042QTZsUUVUSEt2Nkk?oc=5)

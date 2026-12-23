@@ -1,4 +1,4 @@
-# News board — Wed 23 Dec 22:44 Vilnius
+# News board — Wed 23 Dec 22:47 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -8,19 +8,19 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 3 outlets · first report 18 h ago · YT best: ABC News 56K in 8.7h · [news](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTTNhUWx0Q1pKOWtrdnRKOXJ3WHduYUxHMFl1T0hkM1lGSHNoaWpFcE4ycE9GYkZxTmRsSF91enRZS0pBZE1lN0FIbjFFNTBUNHZzdE9weHR5Z1RFRWhtdGIxS0ttSXlnUEFaLUFxV3VHb0FFWGNFNERuNC1EaGdEeXlEdmEzT3ZkYm1DRlhKQ1I4OUxNNmZqaG1xcXlfeDI2TEtjdWU4djdDZXN3anRVemxHSUI4aEY2MXRmOW1XLUNCc0E?oc=5)
 - **74** 🇺🇸 🎥 **Bucks County plane emergency** — A small plane successfully deployed its parachute during an emergency landing in Buckingham Township, Bucks County.
   - Angle: Small plane parachutes to safety during emergency landing in Bucks County · Show: plane parachuting · Next: NTSB report
-  - 2 outlets · first report 40 h ago · YT best: Taking Off 558 in 1.1h · [news](https://news.google.com/rss/articles/CBMimgFBVV95cUxPZHA3SDFWQVdUWmoyeDIwX29acmJnVzNxMnpRaWEyQUctVnJ1ODRzRFNDbTJxNXRWMmYyRkdVb29oYzNLWmJtTGc3VU5yRTdkd3hiZmxseWs4VUNyamk2MnZjSGpOZXNEaDZjWVJNd0lBZndMWGt0cnFZb1NwNHVhVTNuNnpiWkJJd3hXYkVDNTRnZ3kwRjZjVlhB0gGfAUFVX3lxTFBnUUZfNFpXTTZiOWxRSl9KTDlUOGpQM1p3WE5MempwODRhYUk0dTIxSjRXZFRhRWxzNGhsQ0JJYWpSSTBDZzlfNTJFcFJVcFFLVS1FWkxGVkxZVzU3Q0N4S2VLeVFnN1JUS01UZTdvZlZsQmZjMUNuUHlCaTlTSVZhQnZEQ0dYYTVsMEJtcnZhNVZzT3lOWlVIbUlKU3NROA?oc=5)
+  - 2 outlets · first report 41 h ago · YT best: Taking Off 558 in 1.1h · [news](https://news.google.com/rss/articles/CBMimgFBVV95cUxPZHA3SDFWQVdUWmoyeDIwX29acmJnVzNxMnpRaWEyQUctVnJ1ODRzRFNDbTJxNXRWMmYyRkdVb29oYzNLWmJtTGc3VU5yRTdkd3hiZmxseWs4VUNyamk2MnZjSGpOZXNEaDZjWVJNd0lBZndMWGt0cnFZb1NwNHVhVTNuNnpiWkJJd3hXYkVDNTRnZ3kwRjZjVlhB0gGfAUFVX3lxTFBnUUZfNFpXTTZiOWxRSl9KTDlUOGpQM1p3WE5MempwODRhYUk0dTIxSjRXZFRhRWxzNGhsQ0JJYWpSSTBDZzlfNTJFcFJVcFFLVS1FWkxGVkxZVzU3Q0N4S2VLeVFnN1JUS01UZTdvZlZsQmZjMUNuUHlCaTlTSVZhQnZEQ0dYYTVsMEJtcnZhNVZzT3lOWlVIbUlKU3NROA?oc=5)
 - **72** 🇺🇸 🎥 **united-airlines-las-vegas-landing** — 
   - Angle: United Airlines jet narrowly avoids runway disaster in Las Vegas · Show: landing video · Next: NTSB investigation
   - 3 outlets · first report 18 h ago · [news](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTTNhUWx0Q1pKOWtrdnRKOXJ3WHduYUxHMFl1T0hkM1lGSHNoaWpFcE4ycE9GYkZxTmRsSF91enRZS0pBZE1lN0FIbjFFNTBUNHZzdE9weHR5Z1RFRWhtdGIxS0ttSXlnUEFaLUFxV3VHb0FFWGNFNERuNC1EaGdEeXlEdmEzT3ZkYm1DRlhKQ1I4OUxNNmZqaG1xcXlfeDI2TEtjdWU4djdDZXN3anRVemxHSUI4aEY2MXRmOW1XLUNCc0E?oc=5)
-- **72** 🇺🇸 🎥 **United Airlines Las Vegas near miss** — A United Airlines jet narrowly avoided a runway disaster in Las Vegas after aborting a landing when its wing dipped toward the ground.
-  - Angle: United Airlines jet aborts Las Vegas landing as wing dips towards runway · Show: runway landing video · Next: FAA investigation update
-  - 4 outlets · first report 18 h ago · [news](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTTNhUWx0Q1pKOWtrdnRKOXJ3WHduYUxHMFl1T0hkM1lGSHNoaWpFcE4ycE9GYkZxTmRsSF91enRZS0pBZE1lN0FIbjFFNTBUNHZzdE9weHR5Z1RFRWhtdGIxS0ttSXlnUEFaLUFxV3VHb0FFWGNFNERuNC1EaGdEeXlEdmEzT3ZkYm1DRlhKQ1I4OUxNNmZqaG1xcXlfeDI2TEtjdWU4djdDZXN3anRVemxHSUI4aEY2MXRmOW1XLUNCc0E?oc=5)
 - **72** 🇺🇸 🎥 **United Airlines Las Vegas incident** — A United Airlines jet narrowly avoided a runway disaster in Las Vegas after its wing nearly scraped the ground during landing.
   - Angle: United Airlines Jet Narrowly Avoids Runway Disaster in Las Vegas · Show: runway footage · Next: NTSB report
   - 2 outlets · first report 18 h ago · [news](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTTNhUWx0Q1pKOWtrdnRKOXJ3WHduYUxHMFl1T0hkM1lGSHNoaWpFcE4ycE9GYkZxTmRsSF91enRZS0pBZE1lN0FIbjFFNTBUNHZzdE9weHR5Z1RFRWhtdGIxS0ttSXlnUEFaLUFxV3VHb0FFWGNFNERuNC1EaGdEeXlEdmEzT3ZkYm1DRlhKQ1I4OUxNNmZqaG1xcXlfeDI2TEtjdWU4djdDZXN3anRVemxHSUI4aEY2MXRmOW1XLUNCc0E?oc=5)
 - **66** 🇺🇸 📹 **NTSB Ohio plane crash engine failure** — The NTSB reported that both engines lost power before a fatal Ohio plane crash involving a Pennsylvania couple.
   - Angle: NTSB Finds Both Engines Lost Power Before NEPA Pair's Ohio Plane Crash · Show: plane crash wreckage aftermath · Next: NTSB preliminary accident report
   - 3 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMiogFBVV95cUxQX21aVHVkTjBkVkRVVE0xTGJHeUJ1VmZ5RTZqZUxPSHRjUGJ0TVdHcXY2NDdGcTJKd1BTcFhSX2xKQXgwN0hMaHdSNjNLdzE3T0JfSTh4WHgzclFrNUF2UVFVZVpKNHM3RFJVUC1qSmFhWng3OGg5Y0dlRF9idFJOb3IwMXVXdy1rWHVKRmtVQThhZ09xblpxRDZkNDdYdkRMMWc?oc=5)
+- **66** 🇺🇸 🎥 **united-airlines-las-vegas-near-miss** — 
+  - Angle: Caught on Camera: United Airlines Jet Nearly Scrapes Runway · Show: landing footage · Next: NTSB investigation report
+  - 3 outlets · first report 19 h ago · [news](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTTNhUWx0Q1pKOWtrdnRKOXJ3WHduYUxHMFl1T0hkM1lGSHNoaWpFcE4ycE9GYkZxTmRsSF91enRZS0pBZE1lN0FIbjFFNTBUNHZzdE9weHR5Z1RFRWhtdGIxS0ttSXlnUEFaLUFxV3VHb0FFWGNFNERuNC1EaGdEeXlEdmEzT3ZkYm1DRlhKQ1I4OUxNNmZqaG1xcXlfeDI2TEtjdWU4djdDZXN3anRVemxHSUI4aEY2MXRmOW1XLUNCc0E?oc=5)
 - **62** 🇺🇸 🎥 **ad-plane-sea-crash** — 
   - Angle: Pilot swims ashore after ad plane plunges into sea · Show: plane in water
   - 2 outlets · first report 33 h ago · [news](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQmJ1ak80SWV6ZmhZOThqemtqT2t6OVZKa3h6dFdPZFh1ZzNhX3J0Wm9sLUIwVlh3V3VsMXBOcHF4eWFUNk5DOHkydTNhbTZzQkFkMDhqNV9WSk5IVm5NcHNUX3N4dV81QWI0c0Y1ZU9kVi13VHJXSWczMk41YktrMzFkNXBYMzc2?oc=5)
@@ -35,19 +35,19 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 3 outlets · first report 43 h ago · [news](https://news.google.com/rss/articles/CBMimgFBVV95cUxPZHA3SDFWQVdUWmoyeDIwX29acmJnVzNxMnpRaWEyQUctVnJ1ODRzRFNDbTJxNXRWMmYyRkdVb29oYzNLWmJtTGc3VU5yRTdkd3hiZmxseWs4VUNyamk2MnZjSGpOZXNEaDZjWVJNd0lBZndMWGt0cnFZb1NwNHVhVTNuNnpiWkJJd3hXYkVDNTRnZ3kwRjZjVlhB0gGfAUFVX3lxTFBnUUZfNFpXTTZiOWxRSl9KTDlUOGpQM1p3WE5MempwODRhYUk0dTIxSjRXZFRhRWxzNGhsQ0JJYWpSSTBDZzlfNTJFcFJVcFFLVS1FWkxGVkxZVzU3Q0N4S2VLeVFnN1JUS01UZTdvZlZsQmZjMUNuUHlCaTlTSVZhQnZEQ0dYYTVsMEJtcnZhNVZzT3lOWlVIbUlKU3NROA?oc=5)
 - **58** 📹 **Pyrenees helicopter crash** — Three people were killed when a helicopter crashed during an avalanche control mission in the Spanish Pyrenees.
   - Angle: Three killed in helicopter crash in Spanish Pyrenees · Show: crash site · Next: investigation report
-  - 9 outlets · first report 9 h ago · [news](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQ3JKMXVhZzNEV2dUV19kZGpZdHllWXNmOGV5RWxhVVJBOUpNQWw0SWtiLUNfWHNHeDdyQ2JEQjg3T0VZX1FaV2VMS25UVlg3ZXBINU9EM1lTVVhxcE9UaDc5RFhMODVNWHVDb1JoTjhyLXp4RXdZMVVZN05yUzNOVk8xX1BuYlZG?oc=5)
+  - 9 outlets · first report 10 h ago · [news](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQ3JKMXVhZzNEV2dUV19kZGpZdHllWXNmOGV5RWxhVVJBOUpNQWw0SWtiLUNfWHNHeDdyQ2JEQjg3T0VZX1FaV2VMS25UVlg3ZXBINU9EM1lTVVhxcE9UaDc5RFhMODVNWHVDb1JoTjhyLXp4RXdZMVVZN05yUzNOVk8xX1BuYlZG?oc=5)
 - **58** 📹 **Pyrenees helicopter crash** — A helicopter involved in landslide control crashed in the Port de la Bonaigua region.
   - Angle: Helicopter crashes in Port de la Bonaigua · Show: crash site · Next: investigation report
   - 2 outlets · first report 10 h ago · [news](https://news.google.com/rss/articles/CBMipgFBVV95cUxQUmF5eGlHM2YyVG5VcmZuV2xrZU1XNWNlelBVYkVneUhYS1d3dEk0TXlyQnNRMzd5ZW5UbzdHRE81YjVFbllEbDg3akptYm5LNnFiRkVUZUhyOU9kNVRNNjFUa18tTHV0c0dfR05aUkV1cDFiT2ZiN1pTdXFKeFVLd1FsQkxGX29xRVQ5clNNclRsTGNQeTZnOFNJVVdjeV9hUXdQQWFn?oc=5)
-- **58** 📹 **Spain helicopter crash** — Three people were killed when an avalanche control helicopter crashed in the Spanish Pyrenees.
-  - Angle: Helicopter crash kills 3 in Spanish Pyrenees · Show: crash site footage · Next: investigation report
-  - 17 outlets · first report 10 h ago · [news](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQ3JKMXVhZzNEV2dUV19kZGpZdHllWXNmOGV5RWxhVVJBOUpNQWw0SWtiLUNfWHNHeDdyQ2JEQjg3T0VZX1FaV2VMS25UVlg3ZXBINU9EM1lTVVhxcE9UaDc5RFhMODVNWHVDb1JoTjhyLXp4RXdZMVVZN05yUzNOVk8xX1BuYlZG?oc=5)
+- **58** 📹 **Pyrenees helicopter crash** — Three people were killed when a helicopter crashed during avalanche-control work in the Spanish Pyrenees.
+  - Angle: 3 killed in helicopter crash in Spanish Pyrenees · Show: crash site · Next: NTSB-style report
+  - 18 outlets · first report 10 h ago · [news](https://news.google.com/rss/articles/CBMiywFBVV95cUxQeWE1a2FfNjItNkhnYk5vbzFlWHFZbXgzZXRKeHY2bTJKVm9zbEdrS0JmSFVBNTRael94cGhwZ3JHTmRNYW4zUEROOTR1dGxoYzhtb3B1N1FnVjk5dkRlRl9Nc0UtUEFHOHlKT2w5MU5RaUNLMzZ0N2oyNTFVUmpuWFk0OG1vb3ZmTnVxVjZWek1GdnMtXzRnUk43Q2w2dGxFbVg2dC00eU5UR3VUV3V3ckJIQXNaOERtaTlQdzdnRmpRV0RuOXdFaGZ4OA?oc=5)
 - **58** 📹 **Spanish Pyrenees helicopter crash** — Three people were killed when a helicopter crashed during an avalanche control mission in the Spanish Pyrenees.
   - Angle: 3 Killed in Helicopter Crash During Avalanche Control in Spain · Show: crash site aerials · Next: official investigation report
-  - 9 outlets · first report 9 h ago · [news](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQ3JKMXVhZzNEV2dUV19kZGpZdHllWXNmOGV5RWxhVVJBOUpNQWw0SWtiLUNfWHNHeDdyQ2JEQjg3T0VZX1FaV2VMS25UVlg3ZXBINU9EM1lTVVhxcE9UaDc5RFhMODVNWHVDb1JoTjhyLXp4RXdZMVVZN05yUzNOVk8xX1BuYlZG?oc=5)
+  - 9 outlets · first report 10 h ago · [news](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQ3JKMXVhZzNEV2dUV19kZGpZdHllWXNmOGV5RWxhVVJBOUpNQWw0SWtiLUNfWHNHeDdyQ2JEQjg3T0VZX1FaV2VMS25UVlg3ZXBINU9EM1lTVVhxcE9UaDc5RFhMODVNWHVDb1JoTjhyLXp4RXdZMVVZN05yUzNOVk8xX1BuYlZG?oc=5)
 - **56** 🇺🇸 📹 **Fond du Lac plane crash** — A pilot suffered minor injuries after a plane crash in Fond du Lac County.
   - Angle: Pilot Injured in Fond du Lac County Plane Crash · Show: crash site photos · Next: NTSB preliminary report
-  - 30 outlets · first report 41 h ago · [news](https://news.google.com/rss/articles/CBMiigFBVV95cUxNZUpDMmNlYlRna0d3OThaZUdCU0dVcmtkbGNxLWlrZ3B4Zjk1ajVFSUFWVE5xVml2WDNyc2pTU2NxY0ZxQWlaV3dIMTdSMjBMWG00cGR6Um9EVFZPUmhnNWs3WmhZMzJhd1h6WjhZcFM1ZjFFVkVzVFFCWmFDOXI2M2RrR0dlWlJMX2c?oc=5)
+  - 30 outlets · first report 42 h ago · [news](https://news.google.com/rss/articles/CBMiigFBVV95cUxNZUpDMmNlYlRna0d3OThaZUdCU0dVcmtkbGNxLWlrZ3B4Zjk1ajVFSUFWVE5xVml2WDNyc2pTU2NxY0ZxQWlaV3dIMTdSMjBMWG00cGR6Um9EVFZPUmhnNWs3WmhZMzJhd1h6WjhZcFM1ZjFFVkVzVFFCWmFDOXI2M2RrR0dlWlJMX2c?oc=5)
 - **55** 🇺🇸 **Alaska Airlines emergency** — An Alaska Airlines flight experienced a loss of key systems while at 35,000 feet.
   - Angle: Alaska Airlines flight loses key systems at 35,000 feet · Show: none · Next: NTSB report
   - 3 outlets · first report 8 h ago · [news](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQN0ZkenlmbFl4dDEwQVc5RlEtNWIzYjFTRTB4dDVvdTlKY2RYQktlMER2Wm5wYzB0YXVjZi1GWEpvTTMyZVVJWkNfZkFXMzdxQWNoNE90X2NKV29tZkFIVU1CdHl1aFFHTzNmTE41N2JlblJWMWdiQ0ZIWC1TUXN4ZFVhQXV1dXlNOFBtNVZrRmNnMXFpTmI1cEJZRWJ0ZnI3QU5mdXUxX3YzeWxRekFCMHhNZ2RBT2p3YWU5MU9Rby0?oc=5)
@@ -87,6 +87,9 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **51** 🇺🇸 **FAA holiday maintenance pause** — The FAA announced a pause on scheduled maintenance and construction projects from December 23-28 to avoid travel disruptions.
   - Angle: FAA to Pause Maintenance and Construction Projects During Holiday Travel Period · Show: FAA press briefing · Next: holiday travel congestion report
   - 2 outlets · first report 21 h ago · [news](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNckxoLTh1akhnMTdId0NHdlVZSi1qTk1aQnBueXQ5SHNQYWUyM05wZzFKT2EzOGtTcHBrYnYtR0hkVjY4ZURzeFh1SkgtZGV2NDl1ZkdoOFlDQy1qZl9Rd2JFVnZRT0RfaUsyaVMweU1xS05YU2lnYm9xRzVrQUs5UnRScG85ZjdsNFpB?oc=5)
+- **51** 🇺🇸 **Alaska Airlines emergency landing** — An Alaska Airlines flight made an emergency landing in San Jose after losing autopilot and braking systems at 35,000 feet.
+  - Angle: Alaska Airlines Flight Makes Emergency Landing After Losing Key Systems · Show: aircraft on tarmac · Next: NTSB preliminary report
+  - 3 outlets · first report 8 h ago · [news](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQN0ZkenlmbFl4dDEwQVc5RlEtNWIzYjFTRTB4dDVvdTlKY2RYQktlMER2Wm5wYzB0YXVjZi1GWEpvTTMyZVVJWkNfZkFXMzdxQWNoNE90X2NKV29tZkFIVU1CdHl1aFFHTzNmTE41N2JlblJWMWdiQ0ZIWC1TUXN4ZFVhQXV1dXlNOFBtNVZrRmNnMXFpTmI1cEJZRWJ0ZnI3QU5mdXUxX3YzeWxRekFCMHhNZ2RBT2p3YWU5MU9Rby0?oc=5)
 - **50** 🇺🇸 📹 **Fond du Lac plane crash** — A pilot successfully executed an emergency crash landing on a highway in Fond du Lac County, Wisconsin.
   - Angle: Pilot Makes Emergency Highway Landing in Wisconsin · Show: crash site video · Next: NTSB preliminary report
   - 2 outlets · first report 31 h ago · [news](https://studenthelp9641.blogspot.com/2026/12/pilot-makes-emergency-crash-landing-on.html)
@@ -95,7 +98,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 2 outlets · first report 23 h ago · [news](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPVlVhdlpIR1R5SWxIaUoyMGR3Y2dEcGtNYWk0X2JHY2xZaG5vblNfdnh3RW1tc0VhVUhxcW9pLThYQktvTzA5XzV0VXNBSGxpbk1BcHVYM2FGaWgyRkhUcF9QdHNGak1GamZ0cTctXy1mQmw4bDdsREFwWkxZcVZTYlgyX25kRmg4UmRwdHhJMGxRcTk5b1ZXT2dWOWFTcHhlbmdpeDdnME5pVVdMRHI2Ny1ObWxWcFctZUxXMVUtV3BxNE1POTFibUVTcmVuZWpEckdZalpyUlBfek4xT29MV3AySzAyZw?oc=5)
 - **49** 🇺🇸 **Clint Eastwood military plane crash** — Clint Eastwood survived a military plane crash in the Pacific Ocean long before his acting career began.
   - Angle: How Clint Eastwood survived a military plane crash at 21 · Show: archival photos
-  - 9 outlets · first report 15 h ago · [news](https://news.google.com/rss/articles/CBMihgFBVV95cUxOQ01KR0RzOFpwQ19TYy1uN2lidnBKQlVXcXdlU0NBQ2hQckh4bXNlQ2ROUVgtY2tPdnl5QjdkbFk1WE1sUkxxRTNfNHRQeUhsNlIybGRJZUhmM0h2b0d2bjJBVmdzeGhqdU13bUJyQk9iOEJJZU9BYTk0TG51ZVllNXZOWWhFZw?oc=5)
+  - 9 outlets · first report 16 h ago · [news](https://news.google.com/rss/articles/CBMihgFBVV95cUxOQ01KR0RzOFpwQ19TYy1uN2lidnBKQlVXcXdlU0NBQ2hQckh4bXNlQ2ROUVgtY2tPdnl5QjdkbFk1WE1sUkxxRTNfNHRQeUhsNlIybGRJZUhmM0h2b0d2bjJBVmdzeGhqdU13bUJyQk9iOEJJZU9BYTk0TG51ZVllNXZOWWhFZw?oc=5)
 - **49** 🇺🇸 **Clint Eastwood plane crash history** — Clint Eastwood's life included surviving a plane crash long before he directed the film 'Sully'.
   - Angle: Clint Eastwood's history of surviving plane crashes · Show: archival photos
   - 2 outlets · first report 7 h ago · [news](https://news.google.com/rss/articles/CBMiakFVX3lxTE9uQU55eEJ5d0Zld01sdTdXdGExdC03dVBWWjZvN3Y5eG5QV1RVam02eElEWC1oR1BycThfSHpnVXRlajVmVlRtWnNtZndwQUs2ei0tUUlSNXNKUF9hUVNZa0xtVnVHenlwSFE?oc=5)
