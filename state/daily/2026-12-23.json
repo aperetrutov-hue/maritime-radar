@@ -1,5 +1,5 @@
 {
- "ai_calls": 233,
+ "ai_calls": 238,
  "alerts": [],
  "blocked": [
   {
@@ -396,6 +396,26 @@
    "conf": 100,
    "reason": "Geopolitical tensions and military action threats involving Iran",
    "title": "Oil Prices Drop 3% After Trump Confirms No Military Action"
+  },
+  {
+   "conf": 80,
+   "reason": "Autonomous military vessel development for counter-narcotics and potential naval operations.",
+   "title": "Marines Getting Autonomous ‘Narco-Sub’ Capable Of Hauling Nine-Tons"
+  },
+  {
+   "conf": 100,
+   "reason": "Active military conflict and strikes.",
+   "title": "An hourslong Russian barrage on the eve of a Christmas ceasefire kills 17 in Ukraine"
+  },
+  {
+   "conf": 100,
+   "reason": "Active military conflict and strikes.",
+   "title": "Russian strikes kill 17 and wound dozens in Ukraine ahead of Christmas ceasefire"
+  },
+  {
+   "conf": 90,
+   "reason": "Historical account of the Tanker War.",
+   "title": "John Fredriksen, the Tanker War and a well-earned gin and tonic: A Lloyd’s underwriter tells the inside story"
   }
  ],
  "items": [
@@ -1937,6 +1957,76 @@
    "score": 75,
    "story": "schooner-roseway-water-ingress",
    "title": "Roseway in Rockport: The Next 24 Hours Are Critical",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 40,
+   "story": "winter-storm-rescue",
+   "title": "Dedicated Donegal RNLI crew leaves Christmas meal celebrations to attend emergency",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "china-deep-submersible-tests",
+   "title": "India to launch its first crewed trial dive of indigenous submersible Matsya-6000 by April 2027",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "winter-storm-rescue",
+   "title": "Washington Woman and Two Dogs Rescued After Snowbound Ordeal",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "winter-storm-rescue",
+   "title": "Washington Woman and Two Dogs Rescued After Two Days in Snow",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "klang-road-collision",
+   "title": "Meaford driver facing charges after landing truck in a ditch",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "schooner-roseway-water-ingress",
+   "title": "Maine Schooner Roseway Now Under Coast Guard Restriction, May Be Beyond Repair",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "schooner-roseway-water-ingress",
+   "title": "Historic ship built in Mass. safely anchored in Maine after tumultuous voyage from Canada",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "schooner-roseway-water-ingress",
+   "title": "High winds raise concerns for Schooner Roseway in Rockport as officials weigh options",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "daily-news-roundup",
+   "title": "This Florida Port Just Broke A Cruise Record No Port Ever Had, And No. 2 Is Right Next Door",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "cruise-ship-launches-2027",
+   "title": "Icy Strait Point 2027: Tuesdays Can Bring 10,000 Passengers",
    "us": true
   }
  ],
