@@ -2753,6 +2753,39 @@
   "topic": "Baltic 128 catamaran yacht",
   "us": false
  },
+ "baltica-2-wind-farm": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-23T14:03:42+00:00",
+  "headlines": [
+   "Van Oord Completes 111-Monopile Installation Campaign at Baltica 2"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-23T14:03:42+00:00",
+  "latest": {
+   "link": "https://www.marinelink.com/news/van-oord-completes-monopile-installation-545316",
+   "published": "2026-12-23T13:37:31+00:00",
+   "title": "Van Oord Completes 111-Monopile Installation Campaign at Baltica 2"
+  },
+  "link": "https://www.marinelink.com/news/van-oord-completes-monopile-installation-545316",
+  "names": [],
+  "one_line": "Van Oord has completed the installation of 111 monopile foundations for the Baltica 2 offshore wind farm in Poland.",
+  "recent": [
+   {
+    "published": "2026-12-23T13:37:31+00:00",
+    "source": "MarineLink",
+    "trade": true
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "MarineLink"
+  ],
+  "title": "Van Oord Completes 111-Monopile Installation Campaign at Baltica 2",
+  "topic": "Offshore wind installation",
+  "us": false
+ },
  "banderas-bay-rock-removal": {
   "alerted": null,
   "big_sent": false,
@@ -7113,35 +7146,31 @@
   "first_seen": "2026-12-23T05:16:40+00:00",
   "headlines": [
    "Power companies preparing for major Christmas Eve storm",
-   "Texas tornado: 1 killed as storms cause major damage in Buna and Evadale"
+   "Texas tornado: 1 killed as storms cause major damage in Buna and Evadale",
+   "Major storm threatens Christmas travel"
   ],
   "hot": null,
-  "last_seen": "2026-12-23T05:55:34+00:00",
+  "last_seen": "2026-12-23T14:03:42+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeXVXZW1RRl9FaF9JNUxoWk9OR01NZ3FHbklSNnE5QzZBNWFCNEp3cFhGVGx4ZnU4MEhoOEV1RG80bllZampyY0Yzckk5aVNHSlR6REN3UWdQSFBEQmt1Q1RxRTZ2YjdQaGdJSWVSczA4Ukp1d05wRGJBMFlGQkljclp6SWMzV2J1OGw2WFdJLUdiemdsQzM2bjk0bzg3Vm1pZTk2YW1pSDJCYkVrNzg5ZndoSDJMUHpKTnluanlGN00?oc=5",
    "published": "2026-12-23T04:49:48+00:00",
    "title": "Texas tornado: 1 killed as storms cause major damage in Buna and Evadale"
   },
-  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbVZMM2Y0TmM5M0RmYXd3M25QMC1WMVFWYVVKZllvczEyZlh5OGV4M014M0haZUpmbVpaMjVfWHYzWHN1ajhQNUpoYkZ5U3VySjgtd3RmSlZkdUNyTzZOLUotSUJBMTctLXpTckFTa1VITi1TXzNZWGdvSUdfc3F5LTNmZ0UwTkVyaUNGdG9aNXZ2VndyUVZ0TVdQWmtMWFNjR3BmeDhfMFdvTlQ3?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNOVdCSzlQazJsOHJJelJZNWgyT193SGFJS1J6X3FqU0Q0ak8xbVRNYnlTcWh3dUN3bzdyNS1TMjdOUXFxVnV0TUtBOHFIWnN5bThXM0ZEN2t2cnh3SC1NTWRlb29FV0pUTHdFT2V3VWlyY2RjeGpDT1owNjZyMVRBNEhCOUMwLUVlQlNzS2hvNEQxMVNMcXRWZWg1WVZ5U0Jq?oc=5",
   "names": [],
-  "one_line": "Power companies are bracing for a major storm expected to hit on Christmas Eve.",
+  "one_line": "A major winter storm is threatening travel across the United States during the Christmas holiday.",
   "recent": [
-   {
-    "published": "2026-12-22T22:55:00+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   },
    {
     "published": "2026-12-23T04:49:48+00:00",
     "source": "NewsBreak: Local News & Alerts",
     "trade": false
    }
   ],
-  "score": 25,
+  "score": 40,
   "sources": [
    "NewsBreak: Local News & Alerts"
   ],
-  "title": "Power companies preparing for major Christmas Eve storm",
+  "title": "Major storm threatens Christmas travel",
   "topic": "Christmas storm preparations",
   "us": true
  },
@@ -21115,6 +21144,39 @@
   "topic": "Libyan coast guard migrant interception",
   "us": false
  },
+ "limpopo-smuggling-raft-fire": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-23T14:03:42+00:00",
+  "headlines": [
+   "Police set fire to makeshift raft used for illegal smuggling at Limpopo border"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-23T14:03:42+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWXc1ZjdUXzZpeGJxcVU0bEZXYlZodG1UM1AtQ2pfakVWdU53QVNxWWJham1SOUVlQUFCNjZ3eUJBSHQxY1NHZ3lfX2tZdmxZQy1kbWdIeXRlRk1EREdIWGZqQXpjUHRRenNlUmdmMS1lQWs2WTZLVjV6dUdlbWRFMU9oWGRRbHMwcmVlYTdGY1dLV1pPWlgwcl9B?oc=5",
+   "published": "2026-12-23T13:57:27+00:00",
+   "title": "Police set fire to makeshift raft used for illegal smuggling at Limpopo border"
+  },
+  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWXc1ZjdUXzZpeGJxcVU0bEZXYlZodG1UM1AtQ2pfakVWdU53QVNxWWJham1SOUVlQUFCNjZ3eUJBSHQxY1NHZ3lfX2tZdmxZQy1kbWdIeXRlRk1EREdIWGZqQXpjUHRRenNlUmdmMS1lQWs2WTZLVjV6dUdlbWRFMU9oWGRRbHMwcmVlYTdGY1dLV1pPWlgwcl9B?oc=5",
+  "names": [],
+  "one_line": "Police destroyed a makeshift raft used for illegal smuggling at the Limpopo border.",
+  "recent": [
+   {
+    "published": "2026-12-23T13:57:27+00:00",
+    "source": "eNCA",
+    "trade": false
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "eNCA"
+  ],
+  "title": "Police set fire to makeshift raft used for illegal smuggling at Limpopo border",
+  "topic": "Border smuggling enforcement",
+  "us": false
+ },
  "liquor-store-knifepoint-robbery": {
   "alerted": null,
   "big_sent": false,
@@ -22059,6 +22121,39 @@
   "title": "Yacht bound for Inskip sinks, single sailor rescued off Mooloolaba",
   "topic": "Man rescued after yacht sinks",
   "us": false
+ },
+ "manasquan-river-submerged-boat": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-23T14:03:42+00:00",
+  "headlines": [
+   "Submerged boat remains in Manasquan River"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-23T14:03:42+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdDRmSk5nbDB5b2hPODVtQnFSNGpYejZvMkF6YWxCS1lMOHlGRDJPWEdpZWhsSkNiZERIeTB1UXlaR28zR25SWGd1ZG1HTmpzcmFUY0FsX3lfSFE1cWc0cThSc3dpTmluaVZ3eS1sRHFJR2VwVkZuVWxxWm5nX1V4d19RMzFma2tyQzlxak9CdVphZDY1bmRBT0xmemNDT2xsYnB6cWZYMA?oc=5",
+   "published": "2026-12-23T10:52:16+00:00",
+   "title": "Submerged boat remains in Manasquan River"
+  },
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdDRmSk5nbDB5b2hPODVtQnFSNGpYejZvMkF6YWxCS1lMOHlGRDJPWEdpZWhsSkNiZERIeTB1UXlaR28zR25SWGd1ZG1HTmpzcmFUY0FsX3lfSFE1cWc0cThSc3dpTmluaVZ3eS1sRHFJR2VwVkZuVWxxWm5nX1V4d19RMzFma2tyQzlxak9CdVphZDY1bmRBT0xmemNDT2xsYnB6cWZYMA?oc=5",
+  "names": [],
+  "one_line": "A submerged boat remains a hazard in the Manasquan River.",
+  "recent": [
+   {
+    "published": "2026-12-23T10:52:16+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Submerged boat remains in Manasquan River",
+  "topic": "Submerged boat hazard",
+  "us": true
  },
  "mangaluru-scooter-tanker-collision": {
   "alerted": null,
@@ -28579,6 +28674,41 @@
   "title": "Philippines Suspends Ferry Master And Crew For 30 Days After Grounding With 345 Passengers",
   "topic": "Philippines ferry grounding suspension",
   "us": false
+ },
+ "phoenix-tanker-bicycle-collision": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-23T14:03:42+00:00",
+  "brk_score": 30,
+  "first_seen": "2026-12-23T14:03:42+00:00",
+  "headlines": [
+   "Bicyclist dies in crash involving tanker truck in west Phoenix"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-23T14:03:42+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQ1FCWUdMUHNJSS1MNFFZTGY3TlZEekF1dVVNdzNpWHUwSy15LXlrQWtDcDRFVjVXbDNvbzhOc0tadm04aVpBVkVWSzYxNWI3aWwwY1g0cXM2c2p5Vk5QMWlmTkN0Wnl2eTRfUkV4anFmLVZUNVBjVTNKNWlNWHBjTEtRRWdJU1hvT0t3X1ZEUWo4VUhrQWxLLTJHWFRqTDBZbHlDX2dqMS0wLWs?oc=5",
+   "published": "2026-12-23T11:59:25+00:00",
+   "title": "Bicyclist dies in crash involving tanker truck in west Phoenix"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQ1FCWUdMUHNJSS1MNFFZTGY3TlZEekF1dVVNdzNpWHUwSy15LXlrQWtDcDRFVjVXbDNvbzhOc0tadm04aVpBVkVWSzYxNWI3aWwwY1g0cXM2c2p5Vk5QMWlmTkN0Wnl2eTRfUkV4anFmLVZUNVBjVTNKNWlNWHBjTEtRRWdJU1hvT0t3X1ZEUWo4VUhrQWxLLTJHWFRqTDBZbHlDX2dqMS0wLWs?oc=5",
+  "names": [],
+  "one_line": "A bicyclist died after a collision involving a tanker truck in west Phoenix.",
+  "recent": [
+   {
+    "published": "2026-12-23T11:59:25+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Bicyclist dies in crash involving tanker truck in west Phoenix",
+  "topic": "Tanker bicycle collision",
+  "us": true
  },
  "phuket-tour-boat-drug-arrest": {
   "alerted": null,

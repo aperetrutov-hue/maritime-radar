@@ -1,5 +1,5 @@
 {
- "ai_calls": 165,
+ "ai_calls": 166,
  "alerts": [],
  "blocked": [
   {
@@ -226,6 +226,11 @@
    "conf": 100,
    "reason": "Military procurement of weapon systems for warships.",
    "title": "UK Wins US Approval to Buy 10 Vertical Launch Systems for Its Warships"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Iraq to Send Delegation to Iran Over Drone Attacks on Its Oil Tankers"
   }
  ],
  "items": [
@@ -1208,6 +1213,41 @@
    "story": "local-traffic-stop",
    "title": "NYPD Lt. Matthew Barber charged with DWI in Roslyn crash",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 40,
+   "story": "christmas-eve-storm-prep",
+   "title": "Major storm threatens Christmas travel",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "manasquan-river-submerged-boat",
+   "title": "Submerged boat remains in Manasquan River",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "baltica-2-wind-farm",
+   "title": "Van Oord Completes 111-Monopile Installation Campaign at Baltica 2",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "phoenix-tanker-bicycle-collision",
+   "title": "Bicyclist dies in crash involving tanker truck in west Phoenix",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "limpopo-smuggling-raft-fire",
+   "title": "Police set fire to makeshift raft used for illegal smuggling at Limpopo border",
+   "us": false
   }
  ],
  "morning_sent": true,
