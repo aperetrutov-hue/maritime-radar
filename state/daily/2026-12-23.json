@@ -1,5 +1,5 @@
 {
- "ai_calls": 98,
+ "ai_calls": 99,
  "alerts": [],
  "blocked": [
   {
@@ -649,6 +649,20 @@
    "score": 35,
    "story": "houston-i-610-crash",
    "title": "Fatal crash on I-610 near Houston Ship Channel",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "local-gas-leak",
+   "title": "Assam: Gas tanker driver killed after vehicle rams into house on Silchar-Kalain road",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "local-traffic-stop",
+   "title": "Crash involving electric car sparks fire, leaves Scottsdale intersection closed for hours",
    "us": true
   }
  ],
