@@ -1,5 +1,5 @@
 {
- "ai_calls": 114,
+ "ai_calls": 115,
  "alerts": [],
  "blocked": [
   {
@@ -776,6 +776,20 @@
    "score": 0,
    "story": "history-trivia-list",
    "title": "Clint Eastwood movies in order: every film he starred in or directed, 1955 to 2024",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "mangaluru-scooter-tanker-collision",
+   "title": "Mangaluru: College student dies in scooter-tanker collision at Adyar",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "east-hartford-restaurant-fire",
+   "title": "Nonprofit supports East Hartford restaurant recover after fire",
    "us": true
   }
  ],

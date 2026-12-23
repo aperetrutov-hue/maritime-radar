@@ -11619,6 +11619,39 @@
   "topic": "Cruise passenger overboard East Coast",
   "us": true
  },
+ "east-hartford-restaurant-fire": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-23T09:10:51+00:00",
+  "headlines": [
+   "Nonprofit supports East Hartford restaurant recover after fire"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-23T09:10:51+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQ1FpTnZxOXN0SVVjMU14dGl3NUQ2UTllYktjWU9JZnFzRnU4bm1Nd3JPX2hBdzJnRl9YanljVzhqUk0yNXNqZUo4ZEVVbURDUV85ejFycUdKdU54QkJ1dTdRQk5oZjY2OGpTSXdtS25XYXlQbzJUSzlUY3BsbVh0dmFUMElydEpFWkV1QkZvSmhjYzYzZENOY0JpUnBuQWNLQ3VPUkRxYmhncXFjbVl5SlBOTGlGM0k?oc=5",
+   "published": "2026-12-23T03:36:54+00:00",
+   "title": "Nonprofit supports East Hartford restaurant recover after fire"
+  },
+  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQ1FpTnZxOXN0SVVjMU14dGl3NUQ2UTllYktjWU9JZnFzRnU4bm1Nd3JPX2hBdzJnRl9YanljVzhqUk0yNXNqZUo4ZEVVbURDUV85ejFycUdKdU54QkJ1dTdRQk5oZjY2OGpTSXdtS25XYXlQbzJUSzlUY3BsbVh0dmFUMElydEpFWkV1QkZvSmhjYzYzZENOY0JpUnBuQWNLQ3VPUkRxYmhncXFjbVl5SlBOTGlGM0k?oc=5",
+  "names": [],
+  "one_line": "A nonprofit organization is assisting an East Hartford restaurant in its recovery efforts following a fire.",
+  "recent": [
+   {
+    "published": "2026-12-23T03:36:54+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Nonprofit supports East Hartford restaurant recover after fire",
+  "topic": "Restaurant fire recovery",
+  "us": true
+ },
  "east-la-taco-truck-crash": {
   "alerted": null,
   "big_sent": false,
@@ -22376,6 +22409,41 @@
   ],
   "title": "Yacht bound for Inskip sinks, single sailor rescued off Mooloolaba",
   "topic": "Man rescued after yacht sinks",
+  "us": false
+ },
+ "mangaluru-scooter-tanker-collision": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-23T09:10:51+00:00",
+  "brk_score": 25,
+  "first_seen": "2026-12-23T09:10:51+00:00",
+  "headlines": [
+   "Mangaluru: College student dies in scooter-tanker collision at Adyar"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-23T09:10:51+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5fcVprUTgyYzBSNmN6dzFwenJWd29TZU5GMUt5YWhtQ3YwTjFFM2R4UVI1Mzg5VXhQZ0xZZlUwcHR3bWNweWtWczhNWm1CNHMwejloLTJpNFg1d01wbi1HM2xMLVc1WE94WGc?oc=5",
+   "published": "2026-12-23T07:19:07+00:00",
+   "title": "Mangaluru: College student dies in scooter-tanker collision at Adyar"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5fcVprUTgyYzBSNmN6dzFwenJWd29TZU5GMUt5YWhtQ3YwTjFFM2R4UVI1Mzg5VXhQZ0xZZlUwcHR3bWNweWtWczhNWm1CNHMwejloLTJpNFg1d01wbi1HM2xMLVc1WE94WGc?oc=5",
+  "names": [],
+  "one_line": "A college student has died following a collision between a scooter and a tanker truck in Adyar, Mangaluru.",
+  "recent": [
+   {
+    "published": "2026-12-23T07:19:07+00:00",
+    "source": "Daijiworld",
+    "trade": false
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "Daijiworld"
+  ],
+  "title": "Mangaluru: College student dies in scooter-tanker collision at Adyar",
+  "topic": "Mangaluru road collision",
   "us": false
  },
  "mansehra-gas-leak-deaths": {
