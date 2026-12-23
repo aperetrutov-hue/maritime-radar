@@ -1,5 +1,5 @@
 {
- "ai_calls": 81,
+ "ai_calls": 83,
  "alerts": [],
  "blocked": [
   {
@@ -66,6 +66,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Body of missing tanker captain found after drone strike off Romania"
+  },
+  {
+   "conf": 80,
+   "reason": "Historical naval conflict context.",
+   "title": "Yeonpyeong Battle Heroes Face Scrap Metal Fate Again"
   }
  ],
  "items": [
@@ -515,6 +520,34 @@
    "score": 0,
    "story": "christmas-eve-storm-prep",
    "title": "Texas tornado: 1 killed as storms cause major damage in Buna and Evadale",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "statue-of-liberty-boat-capsizing",
+   "title": "Boat Operator Pleads Not Guilty In NYC Harbor Capsizing That Killed Mother And Baby",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 70,
+   "story": "indonesia-speedboat-collision",
+   "title": "Indonesia Banana Boat Horror Caught on Video as Speedboat Crash Kills Tourist and Leaves Her Husband Injured",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "statue-of-liberty-boat-capsizing",
+   "title": "NYC boat operator pleads guilty in capsizing that killed mom and baby",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "statue-of-liberty-boat-capsizing",
+   "title": "N.J. boat captain pleads guilty in deaths of mother, infant in boat capsizing",
    "us": true
   }
  ],
