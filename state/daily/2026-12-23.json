@@ -1,5 +1,5 @@
 {
- "ai_calls": 212,
+ "ai_calls": 213,
  "alerts": [],
  "blocked": [
   {
@@ -306,6 +306,11 @@
    "conf": 100,
    "reason": "Direct attacks on commercial shipping in a conflict zone.",
    "title": "Tanker Attacks Mount Off Iraq as Gulf Shipping Faces Sustained Onslaught"
+  },
+  {
+   "conf": 100,
+   "reason": "Directly linked to US naval blockade and sanctions on Iranian shipping.",
+   "title": "19 Iranian Tankers Still Lying Empty off Sri Lanka"
   }
  ],
  "items": [
@@ -1624,6 +1629,27 @@
    "story": "scarborough-lng-project",
    "title": "Woodside Ships First LNG Cargo From $12.5 Billion Scarborough Project to Japan",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "christmas-eve-storm-prep",
+   "title": "Long queues at Dover after French IT system ‘outage’ amid Christmas getaway rush",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "titanic-historical-reference",
+   "title": "Titanic Distillers Unveils Belfast’s First Whiskey in 90 Years",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "coast-guard-missing-person-search",
+   "title": "Fisherman rescued by St. Tammany deputies after boat capsizes",
+   "us": true
   }
  ],
  "morning_sent": true,
