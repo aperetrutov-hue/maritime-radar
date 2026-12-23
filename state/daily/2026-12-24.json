@@ -1,5 +1,5 @@
 {
- "ai_calls": 12,
+ "ai_calls": 17,
  "alerts": [],
  "blocked": [
   {
@@ -95,6 +95,55 @@
    "score": 10,
    "story": "daily-news-roundup",
    "title": "Tampa Bay 28 Evening News, Dec 22",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "local-medical-emergency",
+   "title": "Man with breathing issue near Albany, Albany NY",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "viral-animal-video",
+   "title": "WATCH: Thirsty Elephant Opens Water Tanker Lid At Traffic Signal, Video Goes Viral",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "jasper-county-tornado",
+   "title": "Tornado damage in Jasper County",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "i-15-fiery-wreck",
+   "title": "Fundraiser Started for Family of Mom Killed in Fiery Wreck on I-15",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "cruise-passenger-health-monitoring",
+   "title": "3 dead in suspected hantavirus outbreak aboard a cruise ship: What to know",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "aviation-accident-report",
+   "title": "Pilot safety lands the plane then tells us we had an engine failure... wait till the end",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 40,
+   "story": "king-tide-ferry-impact",
+   "title": "Ferry routes impact by King Tides",
    "us": true
   }
  ],
