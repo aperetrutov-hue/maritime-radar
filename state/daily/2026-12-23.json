@@ -1,5 +1,5 @@
 {
- "ai_calls": 124,
+ "ai_calls": 125,
  "alerts": [],
  "blocked": [
   {
@@ -101,6 +101,16 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Oil Climbs as Fresh Tanker Strike Highlights Risks Around Hormuz"
+  },
+  {
+   "conf": 90,
+   "reason": "Geopolitical tension involving Iran and potential military action",
+   "title": "Oil Prices Slide as Trump Signals No Immediate Action Against Iran"
+  },
+  {
+   "conf": 80,
+   "reason": "Defense cooperation and military co-production",
+   "title": "India-Egypt Strengthen Defence Ties, Discuss Co-Production"
   }
  ],
  "items": [
@@ -809,6 +819,48 @@
    "score": 55,
    "story": "cruise-passenger-death-investigation",
    "title": "Missing Cruise Passenger Investigation Takes Unexpected Turn",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "agra-lucknow-expressway-collision",
+   "title": "Three Family Members Killed In Multi-Vehicle Crash On Amritsar-Delhi National Highway In Haryana",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "liverpool-police-appeal",
+   "title": "Police raid Burscough warehouse after 'suspicious cabling' spotted",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "philippines-boat-rescue",
+   "title": "Panamanian vessel rescues 5 drifting fishermen in Basilan",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "bangladesh-cigarette-smuggling-arrest",
+   "title": "Packages containing suspected cannabis found on Terengganu beaches",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "india-mine-blast",
+   "title": "PM Modi Announces ₹2 Lakh Aid for Nine Workers Killed in Odisha",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "local-medical-emergency",
+   "title": "Woman age 60 experiences chest pain near Albany, Albany NY",
    "us": true
   }
  ],
