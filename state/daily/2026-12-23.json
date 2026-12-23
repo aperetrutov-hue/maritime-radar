@@ -1,5 +1,5 @@
 {
- "ai_calls": 48,
+ "ai_calls": 53,
  "alerts": [],
  "blocked": [
   {
@@ -378,6 +378,27 @@
    "story": "ship-launches-2026",
    "title": "Russian yard to build two Ro-Ro barges under $8m contract",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "klang-road-collision",
+   "title": "Ambala highway accident: Three killed as car returning from Shimla gets crushed between trucks",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "master-boat-tug-delivery",
+   "title": "Bay-Houston Towing's new escort tug hits the water",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 85,
+   "story": "costa-favolosa-passenger-missing-st-kitts",
+   "title": "Cruise passenger who vanished in Caribbean allegedly traveled under identity linked to stolen Hungarian passport",
+   "us": true
   }
  ],
  "morning_sent": false,
