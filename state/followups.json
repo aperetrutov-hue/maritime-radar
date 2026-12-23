@@ -3301,12 +3301,12 @@
   "added": "2026-12-23T03:29:11+00:00",
   "first": "2026-12-23T02:05:11+00:00",
   "last_check": "2026-12-23T03:29:11+00:00",
-  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdTRwdVpGNVpwNnZVamg1YW01S2RGSkNMenJqckk2WURheWhOTjYxVXB4Tmc5SkR4TnZBTmpXS2JMRjE0bG1XVC1Qc0c0bm1YVWlCQTQ1emlBd04wT1BIbVg5X1JQY2UzOEQtakhjMFhQTGFiRWdNVjVGcWdvWVJINXNmWmlySkVwUWlYdGpBcnFjdw?oc=5",
+  "link": "https://youtu.be/hcoF3Z9uXNo",
   "next": "Official funeral arrangements and memorial tributes",
   "next_date": "2026-12-26",
   "niche": "CELEB",
-  "one_line": "Legendary actor and director Clint Eastwood has passed away at the age of 96.",
-  "topic": "Clint Eastwood death",
+  "one_line": "Iconic actor and director Clint Eastwood has passed away at the age of 96.",
+  "topic": "Death of Clint Eastwood",
   "waves": [
    {
     "at": "2026-12-23T03:29:11+00:00",
@@ -10368,12 +10368,12 @@
   "added": "2026-12-22T22:36:19+00:00",
   "first": "2026-12-22T10:00:35+00:00",
   "last_check": "2026-12-22T23:05:26+00:00",
-  "link": "https://bit.ly/4B06LXM",
+  "link": "https://bit.ly/4ABaMRt",
   "next": "sentencing",
   "next_date": "2027-03-01",
   "niche": "BOAT",
-  "one_line": "The captain of a boat that capsized near the Statue of Liberty, killing a mother and her infant, has pleaded guilty.",
-  "topic": "NY Harbor boat capsizing",
+  "one_line": "The boat captain involved in the New York Harbor capsizing that killed a woman and her baby has pleaded guilty.",
+  "topic": "New York boat capsizing",
   "waves": [
    {
     "at": "2026-12-22T23:05:26+00:00",
@@ -10508,6 +10508,16 @@
   "niche": "WEATHER",
   "one_line": "Multiple tornado warnings have been issued across Oklahoma, including the Oklahoma City area, as severe weather strikes.",
   "topic": "Oklahoma tornado warnings",
+  "waves": []
+ },
+ "oklahoma-tornado-outbreak-dec-2026": {
+  "added": "2026-12-23T05:26:47+00:00",
+  "first": "2026-12-23T01:38:47+00:00",
+  "last_check": null,
+  "link": "https://youtu.be/sYlhzbIRZyY",
+  "niche": "WEATHER",
+  "one_line": "Multiple tornado warnings issued across Oklahoma as severe storms move through the state.",
+  "topic": "Oklahoma tornado outbreak",
   "waves": []
  },
  "oklahoma-tornado-threat": {
@@ -11437,7 +11447,7 @@
  "our-titan-sub": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2023-06-18T00:00:00+00:00",
-  "last_check": "2026-12-22T22:36:19+00:00",
+  "last_check": "2026-12-23T05:26:47+00:00",
   "niche": "BOAT",
   "one_line": "OceanGate Titan submersible implosion, Coast Guard final report",
   "ours": true,
@@ -13092,6 +13102,7 @@
    "seattle-snow-shutdown",
    "seattle-snow-storm-shutdown",
    "seattle-snowstorm-chaos",
+   "seattle-snowstorm-dec-2026",
    "seattle-snowstorm-december-2026",
    "seattle-snowstorm-power-outage",
    "seattle-snowstorm-shutdown",
@@ -14152,11 +14163,11 @@
   "added": "2026-12-19T09:19:25+00:00",
   "first": "2026-12-18T11:05:00+00:00",
   "last_check": "2026-12-22T10:42:29+00:00",
-  "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNa1BFVXA4VkoxNUJXcWswdXhwcTNFZ2Y1bUVTbS13djBXd2hZcWZfQjlFZTEyTjBHbjBhVWQ0MVNkVXZqZzA1dUVySVY3RG8tNEtZdk1JSW9WdFJndlRPbHJyT2hlVzVub2NwQU1QM1JoTVAxaGFqcWpqcmhSb2dJQ0hndGdhMXJZZDRhSldldjVkTXBOYTdlU1hKeDFnWjNtV0hLZC1FaDlzaTdHVGJqREUwbGJ3Nk9IVzB3QmppZWpBMHlCVElJSg?oc=5",
+  "link": "https://youtu.be/9M3JJT3Dv68",
   "next": "Next Starship flight test",
   "next_date": "2027-01-20",
   "niche": "SPACE",
-  "one_line": "SpaceX successfully performed the first-ever double catch of both the Starship spacecraft and Super Heavy booster.",
+  "one_line": "SpaceX successfully recovered both the Super Heavy booster and Starship spacecraft in a historic double catch at Starbase.",
   "topic": "SpaceX Starship Flight 16",
   "waves": [
    {
