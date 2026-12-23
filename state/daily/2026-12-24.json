@@ -1,5 +1,5 @@
 {
- "ai_calls": 5,
+ "ai_calls": 6,
  "alerts": [],
  "blocked": [
   {
@@ -82,6 +82,20 @@
    "story": "scarborough-lng-project",
    "title": "Woodside Ships First Scarborough LNG Nearly 50 Years After First Discovery",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "dallas-freeway-crash",
+   "title": "Two-vehicle crash on LBJ Freeway at Dowdy Ferry, Dallas TX",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "daily-news-roundup",
+   "title": "Tampa Bay 28 Evening News, Dec 22",
+   "us": true
   }
  ],
  "morning_sent": false,
