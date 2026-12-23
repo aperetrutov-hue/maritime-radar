@@ -1,5 +1,5 @@
 {
- "ai_calls": 141,
+ "ai_calls": 142,
  "alerts": [],
  "blocked": [
   {
@@ -156,6 +156,16 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Houthi Strike on Saudi Jazan Port Raises the Stakes for Carriers Still Calling at Jeddah"
+  },
+  {
+   "conf": 100,
+   "reason": "Military strike on a ship for blockade breach in a conflict zone.",
+   "title": "VIDEO | US aircraft disables bulk carrier in Gulf of Oman over Iran blockade breach"
+  },
+  {
+   "conf": 100,
+   "reason": "Military strike on infrastructure in a conflict zone.",
+   "title": "Ukraine Says It Hit Rail and Road Bridges Linking Crimea to Mainland"
   }
  ],
  "items": [
@@ -969,6 +979,34 @@
    "score": 75,
    "story": "khor-fakkan-ship-collision",
    "title": "LNG tanker and cargo ship struck near Khor Fakkan",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "local-crime-tacoma",
+   "title": "Postal carrier accused of throwing away hundreds of pieces of mail at a Texaco Station",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "local-traffic-stop",
+   "title": "Actor Sreenath Bhasi tests positive for cocaine after accident; summoned for enquiry",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "belize-city-crime",
+   "title": "Guyana: Three arrested, others identified in armed robbery of Chinese businessman",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 35,
+   "story": "bangladesh-cigarette-smuggling-arrest",
+   "title": "BCG seizes 150,000 yaba tablets, foreign liquor in Teknaf",
    "us": false
   }
  ],
