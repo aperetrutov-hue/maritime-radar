@@ -600,29 +600,26 @@ world:
     # US local TV stations (research: one story in a few hundred breaks out at 100-3,000x their normal)
     - {id: UCP2Lwaz0cG8ugZvOuuw7ZeA, name: "WFLAnews"}
     - {id: UC0IyiKpx7Oirfbqelu3WFJA, name: "WSVN"}
-    - {id: UCQiqIX1gs-9yYDW1DkhUI9Q, name: "KUSA"}
     - {id: UCNZyLULUQBp5e9Q1cKtvk6Q, name: "CBS New York"}
     - {id: UCPsSnSR7ymSE8on3wafNbqg, name: "WSB-TV"}
     - {id: UCDmNmxF3ZVMeGyvWE9tOqPQ, name: "ABC13 Houston"}
     - {id: UCSWoppsVL0TLxFQ2qP_DLqQ, name: "NBC LA"}
-    - {id: UC-rOgnTonRr4MQkrjq3nLnw, name: "6abc"}
-    - {id: UCQ5U2ljKP0eQ37LKIGTMDtQ, name: "KTVU"}
+    - {id: UCw77677G3EAODp61b0izs7w, name: "6abc"}
+    - {id: UCVhtkN7-c8mA8GXEoxS4YQw, name: "KTVU"}
     - {id: UCEnzlfXR2LgI9nnuBCQT1Ig, name: "NBC10"}
     - {id: UCf_hCzyHlz095itMT36NHvg, name: "WXYZ"}
     - {id: UCL9C44BZd_8hRa9OPMjIpMg, name: "NBC Chicago"}
     - {id: UCxCfoSInadl-4i3F70zDt1A, name: "NBC New York"}
-    - {id: UCR9cWslRXxTjlXFLgQUVAXA, name: "KOCO 5"}
-    - {id: UC0vghXki_PTFsMSGPQSpf8A, name: "KMOV"}
-    - {id: UCduAY0n6OTwtctnj7EawbWQ, name: "KFOR"}
+    - {id: UCoIhMkbeDRBImkGiA5mZp5A, name: "KOCO 5"}
+    - {id: UCwHKLYLfz6M14SbBahFH5VA, name: "KMOV"}
     - {id: UCJCreS7pODbA6XYRsI5fdLg, name: "WWL-TV"}
     - {id: UC5T7D-Dh1eDGtsAFCuwv_Sw, name: "7News Boston"}
     - {id: UCry2gCVdntv6r661sKUiKXw, name: "WCCO"}
     - {id: UCie7RmdcnvXA1FXHRJa7WtA, name: "KCTV5"}
-    - {id: UCLS9LRKp6MYUJm0LEDsOUxQ, name: "NBC4 Washington"}
+    - {id: UC1VKVKhJLc7PjdPPVxTDk0Q, name: "NBC4 Washington"}
     - {id: UCvSEVyJ1O5ieTliBNsjeCPw, name: "WRAL"}
-    - {id: UClNiQJqUDBGqe7LygW-fGyA, name: "WISN 12"}
     - {id: UC5EPoig8pf6Z8hDw6j8AXFg, name: "WKYC"}
-    - {id: UC68hPiyzPDK0RU4pvpd0OgA, name: "KJRH"}
+    - {id: UChrpaYlmaVsVyEF0bTqmuHw, name: "KJRH"}
     - {id: UCGyj2JYiJL7w9AOcy5UKrmg, name: "KWTV News 9"}
     - {id: UClwddNv0Cr6SIEGkzVK886w, name: "FOX 9"}
     - {id: UCojNA7ZvnmGuIvYnm44wl3Q, name: "WLKY"}
