@@ -1,5 +1,5 @@
 {
- "ai_calls": 183,
+ "ai_calls": 186,
  "alerts": [],
  "blocked": [
   {
@@ -231,6 +231,16 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Iraq to Send Delegation to Iran Over Drone Attacks on Its Oil Tankers"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "US forces disable Turkish controlled bulker near Strait of Hormuz"
+  },
+  {
+   "conf": 100,
+   "reason": "Russian military barrage and airstrikes in Ukraine killing civilians on the eve of a ceasefire.",
+   "title": "An hourslong Russian barrage on the eve of a Christmas ceasefire kills 16 in Ukraine"
   }
  ],
  "items": [
@@ -1268,6 +1278,34 @@
    "score": 20,
    "story": "history-trivia-list",
    "title": "Great Ships That Stand the Test of Time",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "bc-ferries-weather-cancellations",
+   "title": "Some B.C. Ferries sailings cancelled amid ‘severe weather’ forecast",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "cruise-fraud-arrest",
+   "title": "Non-Profit Founder Admits Fraud That Included $4,060 Alaskan Cruise",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "adyar-tanker-scooter-collision",
+   "title": "Woman killed in Adyar tanker-scooter collision; rider dies by suicide",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "indonesia-ferry-capsizes",
+   "title": "Indonesia ferry death toll hits 66 as search enters 16th day",
    "us": false
   }
  ],

@@ -349,6 +349,41 @@
   "topic": "Pet products roundup",
   "us": false
  },
+ "adyar-tanker-scooter-collision": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-23T14:52:38+00:00",
+  "brk_score": 10,
+  "first_seen": "2026-12-23T14:52:38+00:00",
+  "headlines": [
+   "Woman killed in Adyar tanker-scooter collision; rider dies by suicide"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-23T14:52:38+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPLUFqNnJDRmlQNlhZTmlESmpxVTBVdTlsX3o0b0xmUXZocHBVM1E4ZzU2NWNpaVp5cGI2TGxRUlVleE9UZWx0WWJWUGltSVpQQ2U4ekh6NlBDMUstQV92TVM5dXJKWHUyUmRyaGRyczRZa05LMGJhUEVITmtPRmRWdEZyREZZcENWdERQZ0hCa1hjeGJaYi1RVWlQT2I3YTRBVHdWZElTMlBtMlJtSzdyZ2NzVXQ?oc=5",
+   "published": "2026-12-23T14:46:20+00:00",
+   "title": "Woman killed in Adyar tanker-scooter collision; rider dies by suicide"
+  },
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPLUFqNnJDRmlQNlhZTmlESmpxVTBVdTlsX3o0b0xmUXZocHBVM1E4ZzU2NWNpaVp5cGI2TGxRUlVleE9UZWx0WWJWUGltSVpQQ2U4ekh6NlBDMUstQV92TVM5dXJKWHUyUmRyaGRyczRZa05LMGJhUEVITmtPRmRWdEZyREZZcENWdERQZ0hCa1hjeGJaYi1RVWlQT2I3YTRBVHdWZElTMlBtMlJtSzdyZ2NzVXQ?oc=5",
+  "names": [],
+  "one_line": "A road collision between a tanker and a scooter resulted in fatalities in Adyar.",
+  "recent": [
+   {
+    "published": "2026-12-23T14:46:20+00:00",
+    "source": "News Karnataka",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "News Karnataka"
+  ],
+  "title": "Woman killed in Adyar tanker-scooter collision; rider dies by suicide",
+  "topic": "Adyar tanker scooter collision",
+  "us": false
+ },
  "african-boating-conference-2027": {
   "alerted": null,
   "big_sent": false,
@@ -2995,6 +3030,33 @@
   ],
   "title": "Collision near downtown Barrie sends two to hospital",
   "topic": "Barrie downtown vehicle collision",
+  "us": false
+ },
+ "bc-ferries-weather-cancellations": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "first_seen": "2026-12-23T14:52:38+00:00",
+  "headlines": [
+   "Some B.C. Ferries sailings cancelled amid ‘severe weather’ forecast"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-23T14:52:38+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWWFmWlVyZE13blJDZTBSUERPQURnNVFtQXhKTTNIeElMbk9UdFBYMXpfYUN4RWpma1JxVVN2RmpreTh5Y1NXUllZWmo5WVdhVDBlNmRLTXdJdDR1QkRxc3RNTk80al9IWFgwV19WU0lRWEcyRW12YTF0Nk9XMXJ6OXNMajlKWjB6clJLSGJMZmRXOEJVSmtlWHppQjdyeDlWaUhsa2lWbWp0bDc4Vl95aTFTTDZLNWVaQ2c?oc=5",
+   "published": "2026-12-22T16:23:47+00:00",
+   "title": "Some B.C. Ferries sailings cancelled amid ‘severe weather’ forecast"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWWFmWlVyZE13blJDZTBSUERPQURnNVFtQXhKTTNIeElMbk9UdFBYMXpfYUN4RWpma1JxVVN2RmpreTh5Y1NXUllZWmo5WVdhVDBlNmRLTXdJdDR1QkRxc3RNTk80al9IWFgwV19WU0lRWEcyRW12YTF0Nk9XMXJ6OXNMajlKWjB6clJLSGJMZmRXOEJVSmtlWHppQjdyeDlWaUhsa2lWbWp0bDc4Vl95aTFTTDZLNWVaQ2c?oc=5",
+  "names": [],
+  "one_line": "B.C. Ferries sailings were cancelled due to severe weather forecasts.",
+  "recent": [],
+  "score": 15,
+  "sources": [
+   "CTV News"
+  ],
+  "title": "Some B.C. Ferries sailings cancelled amid ‘severe weather’ forecast",
+  "topic": "BC Ferries weather cancellations",
   "us": false
  },
  "beached-vessel-officers-suspended": {
@@ -9429,28 +9491,30 @@
   "eff": 29,
   "first_seen": "2026-12-22T17:23:53+00:00",
   "headlines": [
-   "Woman arrested for allegedly falsifying Medicaid work hours on a Carnival cruise"
+   "Woman arrested for allegedly falsifying Medicaid work hours on a Carnival cruise",
+   "Non-Profit Founder Admits Fraud That Included $4,060 Alaskan Cruise"
   ],
   "hot": null,
-  "last_seen": "2026-12-22T17:23:53+00:00",
+  "last_seen": "2026-12-23T14:52:38+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQ3pfbWNxb1Vkb3kwYkJZUThGTmo5Q3BENmVueE5uTmRKSEtuUGNIbUxjS0dfVWh0NFlxT3pTYTczZ0NGNDliSnJzVUVvNkVRNHBzWF9oT1MyYmtwYnR4Z2txeVBsQzh6U3VETkJ2cGNfQWw5SXd1R0ZFckRCNlFFZFJRSGU0dE5VYTJPVnRERW9nMnNnOTYtNTJxOXo2dnIz?oc=5",
-   "published": "2026-12-22T16:55:00+00:00",
-   "title": "Woman arrested for allegedly falsifying Medicaid work hours on a Carnival cruise"
+   "link": "https://www.cruisehive.com/non-profit-founder-admits-fraud-that-included-4060-alaskan-cruise/228775",
+   "published": "2026-12-23T14:24:41+00:00",
+   "title": "Non-Profit Founder Admits Fraud That Included $4,060 Alaskan Cruise"
   },
   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQ3pfbWNxb1Vkb3kwYkJZUThGTmo5Q3BENmVueE5uTmRKSEtuUGNIbUxjS0dfVWh0NFlxT3pTYTczZ0NGNDliSnJzVUVvNkVRNHBzWF9oT1MyYmtwYnR4Z2txeVBsQzh6U3VETkJ2cGNfQWw5SXd1R0ZFckRCNlFFZFJRSGU0dE5VYTJPVnRERW9nMnNnOTYtNTJxOXo2dnIz?oc=5",
   "names": [],
   "one_line": "A woman was arrested for allegedly falsifying Medicaid work hours while on a Carnival cruise.",
   "recent": [
    {
-    "published": "2026-12-22T16:55:00+00:00",
-    "source": "Cruise.Blog",
-    "trade": false
+    "published": "2026-12-23T14:24:41+00:00",
+    "source": "Cruise Hive",
+    "trade": true
    }
   ],
   "score": 30,
   "sources": [
-   "Cruise.Blog"
+   "Cruise.Blog",
+   "Cruise Hive"
   ],
   "title": "Woman arrested for allegedly falsifying Medicaid work hours on a Carnival cruise",
   "topic": "Cruise fraud arrest",
@@ -18021,27 +18085,27 @@
   "eff": 71,
   "first_seen": "2026-12-16T12:40:19+00:00",
   "headlines": [
-   "Philippine rescuers pull more victims from charred ferry",
    "PCG sea marshals cited by IMO for rescuing 316 passengers from sinking vessel off Basilan",
    "One dead, 172 rescued as second ferry in days catches fire in Indonesia",
    "Indonesia resumes search for 53 shipwreck victims missing since Sept",
    "Dozens missing after ferry sinks in Indonesia's Lake Toba",
-   "Indonesia lists 180 missing on doomed ferry, launches underwater search"
+   "Indonesia lists 180 missing on doomed ferry, launches underwater search",
+   "Indonesia ferry death toll hits 66 as search enters 16th day"
   ],
   "hot": "indonesia-ferry-capsizes",
-  "last_seen": "2026-12-21T09:07:30+00:00",
+  "last_seen": "2026-12-23T14:52:38+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMDFNV1hKMURSMklJSGJYN01BWGo1VGx0a0Y3MXMxWGpIRUxQdjFrNnNicHg1Uk5sTFM2LTFMUFFSXzVnRUtOdnZQNWF3WTNuQzl4UHFwRTl2M2RTemhjeFhlMWhUUWdOYkgyTmdoOFlESTBUWThKM1JCTE9EY21jVUpKb21QbF9WRFFpZ3pFTWhzTVB2RFBkYjJYMkJ3T0RwcHJKYVhmb0cxbmFrSXc?oc=5",
-   "published": "2026-12-21T00:37:31+00:00",
-   "title": "Indonesia lists 180 missing on doomed ferry, launches underwater search"
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbmFVcXRFRmFyTHh5RGFqQ3dyYmJIdVFyYXp4RlVhcnFuSDAxRFZnNVEydlV2QjdVZGktZ1k5ZDJ3YkRxWmFxSi1leFhMOTVXXzBVZk5aTXhGZUhlcTdVRmtQMkFWbmYyM21HTGo1YnhzTFNJZEt6dldwVnkyRHdTaXBfLWV3U3FKYk9fODlwOA?oc=5",
+   "published": "2026-12-23T12:26:53+00:00",
+   "title": "Indonesia ferry death toll hits 66 as search enters 16th day"
   },
   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUnFxRjBnTVJvTHZpeE5Rci1STWpWVXFGNXoyOXFOZ3dWajhkYXhJdXlhQnpjeGxOZzRpOWJaQkNOVHhWeU9kVklHM3JQWnNmeTVmTzNyanp2ZWZGakFUUWxEWTE2VUFHX1RZZjFZM2VrTkQzQWVYanpfZ0ttMXlSd0t2d1dPNEYxX2dzczEwbVE5WVo2RWNyOUxlSnotb3lZTFpxUXY1U01SU3M?oc=5",
   "names": [],
   "one_line": "Dozens of people are missing after a ferry sinks in Indonesia's Lake Toba.",
   "recent": [
    {
-    "published": "2026-12-21T00:37:31+00:00",
-    "source": "Yeni Safak English",
+    "published": "2026-12-23T12:26:53+00:00",
+    "source": "DD News",
     "trade": false
    }
   ],
@@ -18051,7 +18115,8 @@
    "New Age BD",
    "BusinessMirror",
    "ANTARA News",
-   "Yeni Safak English"
+   "Yeni Safak English",
+   "DD News"
   ],
   "title": "Dozens missing after ferry sinks in Indonesia's Lake Toba",
   "topic": "Sea marshals receive IMO award",
