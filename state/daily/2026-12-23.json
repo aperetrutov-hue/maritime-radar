@@ -1,5 +1,5 @@
 {
- "ai_calls": 22,
+ "ai_calls": 23,
  "alerts": [],
  "blocked": [
   {
@@ -121,6 +121,27 @@
    "story": "antarctic-icebreaker-rescue",
    "title": "Russian Icebreaker Helps Two Chinese Icebreakers Escape From Fast Ice",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "road-collision-gyeongbu-expressway",
+   "title": "Three-Truck Crash, Tanker Fire Close Two Lanes on Gyeongbu Expressway in Chilgok",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "titanic-historical-reference",
+   "title": "He Played the Titanic's Captain, Then Dove to the Wreck",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "port-ny-nj-berth-upgrade",
+   "title": "Port of NY/NJ Replaces Deteriorated Berth in Newark to Expand Capacity",
+   "us": true
   }
  ],
  "morning_sent": false,

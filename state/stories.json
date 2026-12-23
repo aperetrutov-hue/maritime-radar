@@ -29875,6 +29875,39 @@
   "topic": "PortMiami reaches 10 million passengers",
   "us": true
  },
+ "port-ny-nj-berth-upgrade": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-23T00:23:45+00:00",
+  "headlines": [
+   "Port of NY/NJ Replaces Deteriorated Berth in Newark to Expand Capacity"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-23T00:23:45+00:00",
+  "latest": {
+   "link": "https://maritime-executive.com/article/port-of-ny-nj-replaces-deteriorated-berth-in-newark-to-expand-capacity",
+   "published": "2026-12-23T00:01:24+00:00",
+   "title": "Port of NY/NJ Replaces Deteriorated Berth in Newark to Expand Capacity"
+  },
+  "link": "https://maritime-executive.com/article/port-of-ny-nj-replaces-deteriorated-berth-in-newark-to-expand-capacity",
+  "names": [],
+  "one_line": "The Port Authority of New York and New Jersey is replacing a deteriorated berth to increase operational capacity.",
+  "recent": [
+   {
+    "published": "2026-12-23T00:01:24+00:00",
+    "source": "The Maritime Executive",
+    "trade": true
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "The Maritime Executive"
+  ],
+  "title": "Port of NY/NJ Replaces Deteriorated Berth in Newark to Expand Capacity",
+  "topic": "Port berth replacement",
+  "us": true
+ },
  "port-of-la-hazardous-fumigant-container": {
   "alerted": null,
   "big_sent": false,
@@ -31259,6 +31292,41 @@
   ],
   "title": "Speed and leftover rain puddle factored into single vehicle crash that killed driver",
   "topic": "Single vehicle crash in Riviera Maya",
+  "us": false
+ },
+ "road-collision-gyeongbu-expressway": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-23T00:23:45+00:00",
+  "brk_score": 20,
+  "first_seen": "2026-12-23T00:23:45+00:00",
+  "headlines": [
+   "Three-Truck Crash, Tanker Fire Close Two Lanes on Gyeongbu Expressway in Chilgok"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-23T00:23:45+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1pNTc3WHRiSU0zOE5iSHJqdEFlSlIwS2FFaFlOQUhLeUtwNGVkZEZiMUlXRkhtcy0zVm1IbnBtUG9pYlczNWN0Sy1td3otVWlFV0pIZ2Vn?oc=5",
+   "published": "2026-12-22T23:49:31+00:00",
+   "title": "Three-Truck Crash, Tanker Fire Close Two Lanes on Gyeongbu Expressway in Chilgok"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1pNTc3WHRiSU0zOE5iSHJqdEFlSlIwS2FFaFlOQUhLeUtwNGVkZEZiMUlXRkhtcy0zVm1IbnBtUG9pYlczNWN0Sy1td3otVWlFV0pIZ2Vn?oc=5",
+  "names": [],
+  "one_line": "A multi-vehicle collision involving a tanker caused a fire and lane closures on the Gyeongbu Expressway in South Korea.",
+  "recent": [
+   {
+    "published": "2026-12-22T23:49:31+00:00",
+    "source": "뉴스1",
+    "trade": false
+   }
+  ],
+  "score": 20,
+  "sources": [
+   "뉴스1"
+  ],
+  "title": "Three-Truck Crash, Tanker Fire Close Two Lanes on Gyeongbu Expressway in Chilgok",
+  "topic": "Gyeongbu expressway collision",
   "us": false
  },
  "road-collision-shapadu": {
@@ -37117,20 +37185,21 @@
   "first_seen": "2026-12-22T21:28:04+00:00",
   "headlines": [
    "Titanic will still hit the iceberg",
-   "Titanic will still hit the iceberg"
+   "Titanic will still hit the iceberg",
+   "He Played the Titanic's Captain, Then Dove to the Wreck"
   ],
   "hot": null,
-  "last_seen": "2026-12-22T22:16:47+00:00",
+  "last_seen": "2026-12-23T00:23:45+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5MQ05HVGF5R3ZQMHBGTUlwREZkd3BsaEdSMWtxWUVoZEJ6NENQVDhYazFMUDRZT3NFX3VBU1BwSkkwNjdMT1NIdG5SYTF3MmtCZmtPOU9ySnBEZHB1S1ZVdm41Z0p0N0NTcjI3WEJOYnVVMFlBczk0?oc=5",
-   "published": "2026-12-22T20:26:22+00:00",
-   "title": "Titanic will still hit the iceberg"
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTTFUTDNMZV9mWGhmMU9qelFsai12ajVvRDhKOG9mUHNNUUlJMUhQaXBCSFNkcXRwMFUzXzk0N2JQZ0YzTEVOYUFQM3F1NHltMHFGU09aVUpuSHVuTThvVDVZVTVwWmpJeWFZaV9SZVZ6VHVsQU12UElZX1l0TFdBV3B1VHA5VEt5NnpIaWVHRnBWVTdvUWdablpYT2d2b2VUeDVfdjk5WVBlQlhYTnc?oc=5",
+   "published": "2026-12-22T21:11:48+00:00",
+   "title": "He Played the Titanic's Captain, Then Dove to the Wreck"
   },
-  "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5MQ05HVGF5R3ZQMHBGTUlwREZkd3BsaEdSMWtxWUVoZEJ6NENQVDhYazFMUDRZT3NFX3VBU1BwSkkwNjdMT1NIdG5SYTF3MmtCZmtPOU9ySnBEZHB1S1ZVdm41Z0p0N0NTcjI3WEJOYnVVMFlBczk0?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTTFUTDNMZV9mWGhmMU9qelFsai12ajVvRDhKOG9mUHNNUUlJMUhQaXBCSFNkcXRwMFUzXzk0N2JQZ0YzTEVOYUFQM3F1NHltMHFGU09aVUpuSHVuTThvVDVZVTVwWmpJeWFZaV9SZVZ6VHVsQU12UElZX1l0TFdBV3B1VHA5VEt5NnpIaWVHRnBWVTdvUWdablpYT2d2b2VUeDVfdjk5WVBlQlhYTnc?oc=5",
   "names": [
    "Titanic"
   ],
-  "one_line": "A metaphorical reference to the Titanic disaster.",
+  "one_line": "An actor who portrayed the Titanic's captain discusses his experience diving to the famous shipwreck.",
   "recent": [
    {
     "published": "2026-12-22T20:26:22+00:00",
@@ -37141,15 +37210,21 @@
     "published": "2026-12-22T20:26:22+00:00",
     "source": "Murray Pioneer",
     "trade": false
+   },
+   {
+    "published": "2026-12-22T21:11:48+00:00",
+    "source": "iHeart",
+    "trade": false
    }
   ],
-  "score": 10,
+  "score": 30,
   "sources": [
-   "Murray Pioneer"
+   "Murray Pioneer",
+   "iHeart"
   ],
-  "title": "Titanic will still hit the iceberg",
+  "title": "He Played the Titanic's Captain, Then Dove to the Wreck",
   "topic": "Titanic historical reference",
-  "us": false
+  "us": true
  },
  "titanic-iceberg-hull-damage": {
   "alerted": null,
