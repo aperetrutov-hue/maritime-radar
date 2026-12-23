@@ -1,4 +1,4 @@
-# News board — Wed 23 Dec 15:15 Vilnius
+# News board — Wed 23 Dec 15:44 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -17,4 +17,4 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 15 outlets · first report 40 h ago · [news](https://news.google.com/rss/articles/CBMiTEFVX3lxTFA2QmdmcWlNNnVvSjFmNFFPdThlTzY2REctZGNUeHNkeHo2RkZEUjhtNllNTnR0TWV4aWFHVW43emFTOHVIc0t1a1RSeEY?oc=5)
 - **40** 🇺🇸 📹 **Crater of Diamonds find** — A Minnesota family discovered a 3.82-carat diamond at the Crater of Diamonds State Park in Arkansas.
   - Angle: Family finds 3.82-carat diamond in Arkansas park · Show: diamond photos
-  - 5 outlets · first report 45 h ago · [news](https://news.google.com/rss/articles/CBMimAFBVV95cUxOSFFYbTVKLTc1dTZrRGRuYkhSUkxULU9VZ21CNVZOZ1FMV3R3S3dweHZ1cV84REZfblQyNmhoOWM3M0J2eTlRUU1TZkhvOXBHLVlNTVpEczNmbTJ1OEhFdnZuYUlQREhSMFpJVHVjMHhTSi1ROV9SVUJ0dFN2NHpqUmtQUXpXVzdTZ2MySHlfZFRzYjhrZFJwSg?oc=5)
+  - 5 outlets · first report 46 h ago · [news](https://news.google.com/rss/articles/CBMimAFBVV95cUxOSFFYbTVKLTc1dTZrRGRuYkhSUkxULU9VZ21CNVZOZ1FMV3R3S3dweHZ1cV84REZfblQyNmhoOWM3M0J2eTlRUU1TZkhvOXBHLVlNTVpEczNmbTJ1OEhFdnZuYUlQREhSMFpJVHVjMHhTSi1ROV9SVUJ0dFN2NHpqUmtQUXpXVzdTZ2MySHlfZFRzYjhrZFJwSg?oc=5)

@@ -1,4 +1,4 @@
-# News board — Wed 23 Dec 15:15 Vilnius
+# News board — Wed 23 Dec 15:44 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -11,13 +11,16 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 5 outlets · first report 17 h ago · YT best: Associated Press 1.1M in 11.8h · [news](https://news.google.com/rss/articles/CBMihwFBVV95cUxQZ3RLdTA2aXRPOWMtTlB2MXhaRnZMME1RblRIMmNhN1kwbVpvZTN0dlBka21CZURvY0VkX0JCMlp1UTJpZUg5NThyTUlJcExhZDJ0Q0pwUV9OMEs4Tl9VeUpYR2djZ0gzYWRHUlB0Z29aX20zV2k2T1dxeVZJLTl3RVB4TnYxS2_SAYwBQVVfeXFMT1FhNVBUandoMVhtYWtaMWdHcGwzdFZYbXRFbTVBd1dELXNkR2Z6OXVUMEgySTRGSkNnU3RjWU9Mb1hfOVhnc1BjTHFDMU1oaHZJV0s2bGptTWI5cHFyX052dDdiSDJYclJCaFZ5TWhBOVhUdUNJdjRUbTRlbk5UOVRwNjdidFV1OF9XOHA?oc=5)
 - **74** 🇺🇸 🎥 **SpaceX Starship Flight 16 test flight** — SpaceX launched Starship Flight 16 on a test flight aiming for a double catch back at the pad.
   - Angle: SpaceX Starship Blasts Off on Test Flight Aiming for Double Catch · Show: Starship liftoff video · Next: Starship flight completion
-  - 3 outlets · first report 40 h ago · [news](https://www.cnn.com/2026/12/21/science/live-news/spacex-starship-flight-16-double-catch-attempt)
+  - 3 outlets · first report 41 h ago · [news](https://www.cnn.com/2026/12/21/science/live-news/spacex-starship-flight-16-double-catch-attempt)
 - **55** 🇺🇸 **ISS cooling system failure** — NASA has scheduled emergency spacewalks to repair a cooling loop failure on the International Space Station.
   - Angle: NASA schedules emergency spacewalks to repair ISS cooling loop · Show: ISS animation · Next: Emergency spacewalk
-  - 7 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMiswFBVV95cUxQaXBwMUx0d2F3MjJCaWRGRHpwYUJjNl9lR1VOVmsyb0ducFFObThuckNmSHpnNEpTWEFMSHJPb08yS2cyWVl2WVYzUUxQaTlrbXpSQ0ZWNkp3OTdIRTQ4aDJzOFdrN0swWnJJZnN5bGozaXZEeE4zZUdWMjNWSFNHbXE5b3JyME1qcUhjRjBBQ3IyZ2p0VGtPOF9QR2YtVVh5REpLdWNVQzVObjQySEduWXRSUQ?oc=5)
+  - 7 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMiswFBVV95cUxQaXBwMUx0d2F3MjJCaWRGRHpwYUJjNl9lR1VOVmsyb0ducFFObThuckNmSHpnNEpTWEFMSHJPb08yS2cyWVl2WVYzUUxQaTlrbXpSQ0ZWNkp3OTdIRTQ4aDJzOFdrN0swWnJJZnN5bGozaXZEeE4zZUdWMjNWSFNHbXE5b3JyME1qcUhjRjBBQ3IyZ2p0VGtPOF9QR2YtVVh5REpLdWNVQzVObjQySEduWXRSUQ?oc=5)
 - **55** 🇺🇸 **ISS cooling system failure** — NASA has scheduled emergency spacewalks for Christmas Eve to repair a cooling system failure on the International Space Station.
   - Angle: NASA Plans Emergency Spacewalks to Repair ISS Cooling System Failure · Show: ISS footage · Next: spacewalk execution
-  - 7 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMiswFBVV95cUxQaXBwMUx0d2F3MjJCaWRGRHpwYUJjNl9lR1VOVmsyb0ducFFObThuckNmSHpnNEpTWEFMSHJPb08yS2cyWVl2WVYzUUxQaTlrbXpSQ0ZWNkp3OTdIRTQ4aDJzOFdrN0swWnJJZnN5bGozaXZEeE4zZUdWMjNWSFNHbXE5b3JyME1qcUhjRjBBQ3IyZ2p0VGtPOF9QR2YtVVh5REpLdWNVQzVObjQySEduWXRSUQ?oc=5)
+  - 7 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMiswFBVV95cUxQaXBwMUx0d2F3MjJCaWRGRHpwYUJjNl9lR1VOVmsyb0ducFFObThuckNmSHpnNEpTWEFMSHJPb08yS2cyWVl2WVYzUUxQaTlrbXpSQ0ZWNkp3OTdIRTQ4aDJzOFdrN0swWnJJZnN5bGozaXZEeE4zZUdWMjNWSFNHbXE5b3JyME1qcUhjRjBBQ3IyZ2p0VGtPOF9QR2YtVVh5REpLdWNVQzVObjQySEduWXRSUQ?oc=5)
 - **55** 🇺🇸 **ISS emergency spacewalks** — NASA has scheduled emergency spacewalks for Christmas Eve to repair a cooling system failure on the ISS.
   - Angle: NASA schedules emergency spacewalks for ISS cooling issue · Show: ISS footage · Next: Spacewalks
-  - 8 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMiswFBVV95cUxQaXBwMUx0d2F3MjJCaWRGRHpwYUJjNl9lR1VOVmsyb0ducFFObThuckNmSHpnNEpTWEFMSHJPb08yS2cyWVl2WVYzUUxQaTlrbXpSQ0ZWNkp3OTdIRTQ4aDJzOFdrN0swWnJJZnN5bGozaXZEeE4zZUdWMjNWSFNHbXE5b3JyME1qcUhjRjBBQ3IyZ2p0VGtPOF9QR2YtVVh5REpLdWNVQzVObjQySEduWXRSUQ?oc=5)
+  - 8 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMiswFBVV95cUxQaXBwMUx0d2F3MjJCaWRGRHpwYUJjNl9lR1VOVmsyb0ducFFObThuckNmSHpnNEpTWEFMSHJPb08yS2cyWVl2WVYzUUxQaTlrbXpSQ0ZWNkp3OTdIRTQ4aDJzOFdrN0swWnJJZnN5bGozaXZEeE4zZUdWMjNWSFNHbXE5b3JyME1qcUhjRjBBQ3IyZ2p0VGtPOF9QR2YtVVh5REpLdWNVQzVObjQySEduWXRSUQ?oc=5)
+- **55** 🇺🇸 **Starship sonic booms** — Residents across South Texas reported loud sonic booms as the SpaceX Starship returned to Earth.
+  - Angle: Loud sonic booms reported across South Texas as SpaceX Starship returns · Show: audio/video
+  - 2 outlets · first report 17 h ago · [news](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMDliSmhXa3B2T2NZSUJFRXNiNmVXM0tkRS1CVTRNZzA4dTFlZW1rRmNycmpjbFJ2a0wzb2xGR3RhbTFvcUQtWnkwZEcyUS1fM2FhVVhJWTNBYUFXZW44QWI1Y3dmcVdjQTRUMFh4RG5qLXl4ZHBQWmZsMlppQTVLQnJfVTJ0M1lVRGdVeGdNOE52NkNSVjZudFpDU1dLdTJ5d09qWC1Kbml2MlFYNTdZRk5ZSmxVQUZQb1Yw?oc=5)

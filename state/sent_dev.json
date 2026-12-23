@@ -6201,5 +6201,34 @@
    "successfully"
   ],
   "what": "SpaceX successfully caught the V3 Super Heavy booster during the Starship Flight 16 mission."
+ },
+ {
+  "alts": [],
+  "at": "2026-12-23T13:44:00+00:00",
+  "id": [
+   "seatac"
+  ],
+  "key": "seatac-snow-ice-airport-shutdown",
+  "kind": "update",
+  "niche": "FLIGHT",
+  "src": "update",
+  "tid": [
+   "seatac"
+  ],
+  "tk": [
+   "airport",
+   "down",
+   "ground",
+   "holiday",
+   "runway",
+   "shut",
+   "snow",
+   "stop",
+   "stranding",
+   "thousand",
+   "traveler",
+   "triggering"
+  ],
+  "what": "Snow and ice shut down Sea-Tac Airport runways, triggering FAA ground stops and stranding thousands of holiday travelers."
  }
 ]

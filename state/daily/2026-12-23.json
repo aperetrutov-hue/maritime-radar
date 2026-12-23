@@ -1,5 +1,5 @@
 {
- "ai_calls": 160,
+ "ai_calls": 165,
  "alerts": [],
  "blocked": [
   {
@@ -216,6 +216,16 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Indian Navy Warships To Get 2 More Shakti Electronic Warfare Systems In Rs 440 Crore BEL Deal"
+  },
+  {
+   "conf": 100,
+   "reason": "Military strikes on cargo ships in the Black Sea conflict zone.",
+   "title": "Russia claims further cargo ship strikes in the Black Sea ahead of Christmas truce"
+  },
+  {
+   "conf": 100,
+   "reason": "Military procurement of weapon systems for warships.",
+   "title": "UK Wins US Approval to Buy 10 Vertical Launch Systems for Its Warships"
   }
  ],
  "items": [
@@ -1184,6 +1194,20 @@
    "story": "buenavista-arrest-order",
    "title": "600 Crew Including About 100 Indians Stuck On Cruise Ship Buenavista As Brazil Orders Second Arrest",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "maritime-safety-lessons",
+   "title": "Crew Change Cannot Be Called Safe Just Because Every Familiarisation Box Is Ticked",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "local-traffic-stop",
+   "title": "NYPD Lt. Matthew Barber charged with DWI in Roslyn crash",
+   "us": true
   }
  ],
  "morning_sent": true,
@@ -1192,7 +1216,8 @@
   "seatac-airport-snow-ground-stop",
   "peru-landslide-disaster",
   "asansol-chinakuri-mine-disaster",
-  "spacex-starship-flight-16"
+  "spacex-starship-flight-16",
+  "seatac-snow-ice-airport-shutdown"
  ],
  "yt_searches": 0
 }
