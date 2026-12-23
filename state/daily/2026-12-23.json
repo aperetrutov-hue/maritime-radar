@@ -1,5 +1,5 @@
 {
- "ai_calls": 54,
+ "ai_calls": 55,
  "alerts": [],
  "blocked": [
   {
@@ -405,6 +405,13 @@
    "score": 75,
    "story": "statue-of-liberty-boat-capsizing",
    "title": "Boat operator pleads guilty to capsizing that killed mother and baby",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "local-medical-emergency",
+   "title": "Dog Found Dead in Cave Spring House Fire",
    "us": true
   }
  ],

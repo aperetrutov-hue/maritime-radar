@@ -22095,17 +22095,18 @@
  "local-medical-emergency": {
   "alerted": null,
   "big_sent": false,
-  "breaking": false,
+  "breaking": true,
   "first_seen": "2026-12-23T02:21:02+00:00",
   "headlines": [
-   "Diabetic emergency for 55-year-old man in Albany, Albany NY"
+   "Diabetic emergency for 55-year-old man in Albany, Albany NY",
+   "Dog Found Dead in Cave Spring House Fire"
   ],
   "hot": null,
-  "last_seen": "2026-12-23T02:21:02+00:00",
+  "last_seen": "2026-12-23T03:19:28+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNb2Y5MnFxaWthSVFNUVljVUJoanJSZ3FKNlBxWDduT3lQbUJFX3c1TGg4MmtxQkRNcEFPMHI3M01mZV8wWUhxQ2sxLThDcVBzTXVzdkNaV1FwcV9iazg0bVE2alFtNWZnd1ltT0dTLVZGM052V3dVYWZhMXhtenNJWFZ2RktxZUxxNy1KSF83bS1JblBTOE1KS0EwU0hyV2tvcW5RcjVWbldFR1JicVJhU2kyS2Z2ck9KZEdFRE9B?oc=5",
-   "published": "2026-12-22T03:16:01+00:00",
-   "title": "Diabetic emergency for 55-year-old man in Albany, Albany NY"
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTE1VRVByc080eFA4N3JMYW1WV1JXczNWVWlWaHJLMmdNdFNZeWNLYkVvbklhSFpPWmNvaTFSVkdhNkxTakNrbE9jZ0VIcnMyNllCUm0tYnJlTFFZREU3bTBfdTNfNVROMFVMZUZENzBTOFo4WUVVZXZZQ3hSU1k4dDBOZ21KRXhDZnVfZUMxcFdTcGk5YUJVMGJlbw?oc=5",
+   "published": "2026-12-22T04:05:29+00:00",
+   "title": "Dog Found Dead in Cave Spring House Fire"
   },
   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNb2Y5MnFxaWthSVFNUVljVUJoanJSZ3FKNlBxWDduT3lQbUJFX3c1TGg4MmtxQkRNcEFPMHI3M01mZV8wWUhxQ2sxLThDcVBzTXVzdkNaV1FwcV9iazg0bVE2alFtNWZnd1ltT0dTLVZGM052V3dVYWZhMXhtenNJWFZ2RktxZUxxNy1KSF83bS1JblBTOE1KS0EwU0hyV2tvcW5RcjVWbldFR1JicVJhU2kyS2Z2ck9KZEdFRE9B?oc=5",
   "names": [],
