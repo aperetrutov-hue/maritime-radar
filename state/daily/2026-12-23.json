@@ -1,5 +1,5 @@
 {
- "ai_calls": 197,
+ "ai_calls": 200,
  "alerts": [],
  "blocked": [
   {
@@ -276,6 +276,16 @@
    "conf": 90,
    "reason": "Attack on a mining project site in a conflict-prone region.",
    "title": "Pakistan Vows Reko Diq Attackers Will Be ‘Fully Accounted For’"
+  },
+  {
+   "conf": 90,
+   "reason": "Military infrastructure and air surveillance",
+   "title": "Norway Installs First of 11 New Air Surveillance Radars"
+  },
+  {
+   "conf": 100,
+   "reason": "Red Sea conflict and tanker security",
+   "title": "Liberia reiterates Red Sea security measures following fatal tanker attack"
   }
  ],
  "items": [
@@ -1461,6 +1471,27 @@
    "story": "pacific-coast-towns",
    "title": "Monterey Beach Access: 17 Shores Closed Through Dec. 26",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "mangaluru-scooter-tanker-collision",
+   "title": "Malayali female student meets tragic end in scooter accident in Mangaluru; classmate later found dead on railway track",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "christmas-eve-storm-prep",
+   "title": "Drivers face 90-minute waits at Port of Dover amid Christmas getaway",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "philippines-boat-rescue",
+   "title": "5 fishermen rescued by foreign vessel",
+   "us": false
   }
  ],
  "morning_sent": true,
