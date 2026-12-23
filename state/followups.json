@@ -716,12 +716,12 @@
   ],
   "first": "2026-12-19T00:50:17+00:00",
   "last_check": "2026-12-21T18:24:15+00:00",
-  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbzNKZ2xmQ1RJTkFEWFVoZ2ZrRGUtVTlXWFVSVmEzUy15SVBVMnNZbzMwdm9qaUU1dm1ZY3JoaC11VzFleEJ5MkxtdUk4Q1FnY0NZaWZ4djBJMWkxMjA1cW54T25qTURGNzU4ZzRzbHhCSTJkZGlERlJIMHV2UU5jY3NiSEZSbWRMTndObVRhTUdQMkR1WGVNV2VqX1NMNWpHTFFFMHJSelhpbGdoYnppb1I2TjVXd9IBvgFBVV95cUxPVXpXRGlxdFAyRDF2TFIwWHI3bGNzY1hTYVJKS0FCa21TQkprdTJENV96cS16SnZzUFIyVF82R3RvWlhETmNvSHc3Mmh0MEFyMkhIM2hhWmpuX0xGa2Y4T1F1YUw2Q1JhcUc1MDhFdXUxRVp6YjdOSGd1Q2NBaXdkWkoyRXl6THQ0R2JQRldkaUh5QVlrLV9NcU50T0kya3ZtZHNudXdqTVpGa1BwUmMtRmdrVGs1d1BSTzBvZ3JR?oc=5",
-  "next": "Supreme Court hearing",
-  "next_date": "2027-01-28",
+  "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPRC1ZNXZONzZ2X2VTb3ZVUUVBUEwxU1p1d015Tnc4bG5TZFhrcFlyMFJFbDgyNjN2ajNqaTNoODJhMTN6aW55MXJHakJMall4Mjdjd3IyX2ZpYTlZaFNkblQ5aGFrOS11eHphRzZ0UXI3a3AxWjEzMjZzMEIzWXB0RGt6NlJSRUlDOGIyZEZpMTZlLUREUm4wSDgyVENYVm4zQVUxSDZBTUt0LThfRFZpcUhzUjRFd1NBZlNFX0FIWDIzVDl2X05seWQwSnVhTHp0YzFGQWJDT3pkb2Y0Zk5mUUdWZGFnbjNqN0sxX3BMRkfSAfYBQVVfeXFMUGp2clFDUEpnXzlZTkQ4dGdtYWZxT09PaUJoa3FVMmpEY1Z2NlI3elpRaUxiYXZnWnJtVmZ0VVMzY1RLc3EtOVV2czVpOTBSd1loMnFQS3pVN1pPNFNmVzl1VDVaTm9MNjlLbmI1eVhfMXVGRGxLcmhMQUR3bkhBcEZIc0c2cjBiT3lXNVFUS1pULTUzbm43MFM2bG1zbDNKdkUxb0FvVjRHRE1TLTJ4N1BSR2RuSWl2VzVkZ0xrWUk2MS01anBJV2RlaTBmelZZRk43V0FtekMtSkhEZ01KbnNVUURxU0c0NFhmQWUxdk5oV2VoYnVB?oc=5",
+  "next": "final rescue report",
+  "next_date": "2027-01-05",
   "niche": "ENG",
-  "one_line": "Supreme Court petition seeks probe into the Asansol coal mine blast that killed 42 people.",
-  "topic": "Asansol coal mine disaster",
+  "one_line": "Rescue operations at the Asansol coal mine continue under hazardous conditions, with 36 bodies recovered so far.",
+  "topic": "Asansol Chinakuri coal mine disaster",
   "waves": [
    {
     "at": "2026-12-20T05:08:48+00:00",
@@ -3137,14 +3137,17 @@
  },
  "christmas-eve-storm": {
   "added": "2026-12-23T14:42:54+00:00",
+  "aka": [
+   "nj-state-of-emergency-storm"
+  ],
   "first": "2026-12-23T04:48:54+00:00",
   "last_check": "2026-12-23T14:42:54+00:00",
   "link": "https://youtu.be/nVAbpwwLDCo",
-  "next": "storm impact",
+  "next": "storm landfall",
   "next_date": "2026-12-24",
   "niche": "WEATHER",
-  "one_line": "A powerful Christmas Eve storm is expected to bring heavy rain, damaging winds, and flooding to the Northeast.",
-  "topic": "Christmas Eve storm",
+  "one_line": "A major Christmas Eve storm is expected to bring heavy rain, damaging winds, and flooding across parts of the US.",
+  "topic": "Christmas Eve winter storm",
   "waves": []
  },
  "christmas-holiday-travel-winter-storm": {
@@ -3432,11 +3435,11 @@
   "first": "2026-12-23T02:05:11+00:00",
   "last_check": "2026-12-23T03:29:11+00:00",
   "link": "https://youtu.be/OTJ_ZosxADk",
-  "next": "funeral arrangements",
+  "next": "memorial service details",
   "next_date": "2026-12-30",
   "niche": "CELEB",
-  "one_line": "Legendary actor and director Clint Eastwood has died at the age of 96.",
-  "topic": "Clint Eastwood death",
+  "one_line": "Hollywood icon Clint Eastwood has died at the age of 96.",
+  "topic": "Death of Clint Eastwood",
   "waves": [
    {
     "at": "2026-12-23T03:29:11+00:00",
@@ -3827,15 +3830,49 @@
    }
   ]
  },
+ "daycare-attack-raccoon": {
+  "added": "2026-12-23T16:49:36+00:00",
+  "first": "2026-12-22T20:01:36+00:00",
+  "last_check": "2026-12-23T16:49:36+00:00",
+  "link": "https://youtu.be/if_YR5unjsQ",
+  "next": "Pre-trial hearings for the daycare owners",
+  "next_date": "2027-02-10",
+  "niche": "ANIMALS",
+  "one_line": "A detective has confirmed that a raccoon attacked and caused fatal injuries to a baby at a daycare center.",
+  "topic": "Daycare raccoon attack",
+  "waves": [
+   {
+    "at": "2026-12-23T16:49:36+00:00",
+    "headline": "Photos of baby mauled to death by raccoon at Florida daycare shown in court — cops reveal it bit another child",
+    "kind": "verdict",
+    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQT01lMlVqZVRuSFlzZ1R5QmZjM3J4UkxLVW5pYVdmY1plT01fQ0lrWEVzOGl6NUJsRURrZk1SNndGWUQ2bFp0WXRUaGZ2UmRfbG1VRnA4dW9Ja0dOb2ZiYmx0NzFvdW1HTXBXZkNKSVpuaE1aVWpfWVRZcjRjRWRCMmRvRE1FaVp0UmVrOUNTUV83dTBUYzctcjZjVng1RGtxV0tvRWdvdXJnMENjMC1qRTZkWGJXdFlPTWY0RWo1UTZDUXR2VGZVbGQ5SFdRUUxVaXR3TXpJUkJ5U0NDUmdwWA?oc=5",
+    "outlets": 8,
+    "size": 7,
+    "what": "A judge has granted bond to the Florida daycare owners charged in connection with the death of an infant mauled by a raccoon."
+   }
+  ]
+ },
  "daycare-raccoon-attack": {
   "added": "2026-12-23T16:20:26+00:00",
   "first": "2026-12-22T20:02:26+00:00",
-  "last_check": null,
+  "last_check": "2026-12-23T16:49:36+00:00",
   "link": "https://youtu.be/if_YR5unjsQ",
+  "next": "Pre-trial hearings for the daycare owners",
+  "next_date": "2027-02-10",
   "niche": "ANIMALS",
   "one_line": "A detective has provided disturbing details regarding a raccoon attack at a daycare.",
   "topic": "Daycare raccoon attack",
-  "waves": []
+  "waves": [
+   {
+    "at": "2026-12-23T16:49:36+00:00",
+    "headline": "Photos of baby mauled to death by raccoon at Florida daycare shown in court — cops reveal it bit another child",
+    "kind": "verdict",
+    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQT01lMlVqZVRuSFlzZ1R5QmZjM3J4UkxLVW5pYVdmY1plT01fQ0lrWEVzOGl6NUJsRURrZk1SNndGWUQ2bFp0WXRUaGZ2UmRfbG1VRnA4dW9Ja0dOb2ZiYmx0NzFvdW1HTXBXZkNKSVpuaE1aVWpfWVRZcjRjRWRCMmRvRE1FaVp0UmVrOUNTUV83dTBUYzctcjZjVng1RGtxV0tvRWdvdXJnMENjMC1qRTZkWGJXdFlPTWY0RWo1UTZDUXR2VGZVbGQ5SFdRUUxVaXR3TXpJUkJ5U0NDUmdwWA?oc=5",
+    "outlets": 7,
+    "size": 7,
+    "what": "A judge has granted bond to the Florida daycare owners charged in connection with the death of an infant mauled by a raccoon."
+   }
+  ]
  },
  "deen-castronovo-death": {
   "added": "2026-12-14T10:00:56+00:00",
@@ -11094,7 +11131,7 @@
  "our-california-levee": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-12-01T00:00:00+00:00",
-  "last_check": "2026-12-23T10:48:51+00:00",
+  "last_check": "2026-12-23T16:49:36+00:00",
   "niche": "ENG",
   "one_line": "California levee broke during the record 2026 El Nino storms",
   "ours": true,
@@ -11310,7 +11347,7 @@
  "our-jeju-air-2216": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2024-12-29T00:00:00+00:00",
-  "last_check": "2026-12-23T10:19:24+00:00",
+  "last_check": "2026-12-23T16:49:36+00:00",
   "niche": "FLIGHT",
   "one_line": "Jeju Air flight 2216 belly landing and mound crash at Muan",
   "ours": true,
@@ -11320,7 +11357,7 @@
  "our-jfk-el-al-crj": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-12-15T00:00:00+00:00",
-  "last_check": "2026-12-23T10:48:51+00:00",
+  "last_check": "2026-12-23T16:49:36+00:00",
   "niche": "FLIGHT",
   "one_line": "towed El Al 787 struck a Delta Connection CRJ-900 at JFK",
   "ours": true,
@@ -11353,7 +11390,7 @@
  "our-laguardia-ac8646": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-03-22T00:00:00+00:00",
-  "last_check": "2026-12-23T10:48:51+00:00",
+  "last_check": "2026-12-23T16:49:36+00:00",
   "next": "Federal disciplinary hearings or further NTSB findings",
   "next_date": "2027-01-15",
   "niche": "FLIGHT",
@@ -11481,7 +11518,7 @@
  "our-learjet60-greenacres": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-11-01T00:00:00+00:00",
-  "last_check": "2026-12-23T10:48:51+00:00",
+  "last_check": "2026-12-23T16:49:36+00:00",
   "next": "NTSB preliminary investigation report",
   "next_date": "2027-01-10",
   "niche": "FLIGHT",
@@ -11691,9 +11728,9 @@
    "spacex-starship-sonic-booms"
   ],
   "first": "2026-12-21T00:00:00+00:00",
-  "last_check": "2026-12-23T10:48:51+00:00",
-  "next": "Official post-flight analysis and data release from SpaceX",
-  "next_date": "2026-12-30",
+  "last_check": "2026-12-23T16:49:36+00:00",
+  "next": "FAA review of flight data and launch license updates for Flight 17",
+  "next_date": "2027-01-15",
   "niche": "SPACE",
   "one_line": "SpaceX tower caught both the booster and Ship 43 on Starship Flight 16, Starbase Texas",
   "ours": true,
@@ -11708,6 +11745,16 @@
     "outlets": 8,
     "size": 9,
     "what": "SpaceX successfully completed the first-ever double catch of both the Super Heavy booster and the Starship upper stage during Flight 16."
+   },
+   {
+    "at": "2026-12-23T16:49:36+00:00",
+    "dup": "R2 same event under another name",
+    "headline": "Watch: Starship Flight 16's Ship 43 meets Flight 18's Booster 25 after historic double catch",
+    "kind": "other",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTVhhTVpRT0ZKWUwtcTcyTWh4VFh6WTJWbEZYRFE2cFAyaDJoUWs3SldhUDZOeXJiamhuQlV2MXdoc0pIVExvSFplSndQczNkc3ZNckx4Rl80YlByaHo1Q0JTUXBpcmhaWDIySzZTdGpyT0xqSHl0ZmhFU2xoVzdBTXdZczl2X25KcFFpY1doeHVrWGZQTFhvcndUOXA5MDlDWG1FN1otNkN5NDVxYXNzVQ?oc=5",
+    "outlets": 8,
+    "size": 9,
+    "what": "SpaceX successfully completed the first-ever double catch of both the Starship upper stage and the Super Heavy booster during Flight 16."
    }
   ]
  },
@@ -13436,8 +13483,8 @@
   "last_check": "2026-12-23T15:51:13+00:00",
   "link": "https://youtu.be/LWIMkziBfJo",
   "niche": "WEATHER",
-  "one_line": "A major snowstorm has caused a total shutdown in Seattle, forcing drivers to abandon their cars.",
-  "topic": "Seattle snow shutdown",
+  "one_line": "A massive snowstorm has caused a total shutdown in Seattle, with drivers abandoning cars to walk to the airport.",
+  "topic": "Seattle snowstorm",
   "waves": []
  },
  "seattle-snow-storm": {
@@ -13944,6 +13991,18 @@
     "what": "European investigators arrived in Serbia to assist local authorities in investigating the deadly munitions factory blasts that killed 16 people."
    }
   ]
+ },
+ "serbia-military-factory-explosion": {
+  "added": "2026-12-23T16:49:36+00:00",
+  "first": "2026-12-23T00:30:00+00:00",
+  "last_check": null,
+  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOR1l4S1JvSDR5bU5Vc0ZybEduS3Z6aUhwTzNEV0stOGJRRWtOSnJVTzE0SlpBZmJ6eWVEYmRrWVBlLWlRaEdFRHFCTHZYVmlLNWFQZmlSXzZWLXQ0aW5Tc2xwYUVNeDFYSk1keUNIWlp2N01yclVDdVljeXdzVmVqRHVVYUlRSW9oaFF2S2xvZDJkZW5YbndKYzcwSkZmVmlVcjJLT2hXVjEzYnlQbVV5cnBaY2Y5WjlxNnfSAb8BQVVfeXFMUHR1Q3NGRkdmS0dRZEhmUzBLNXliWUdPWU1ObXlITE9Wb2pnaE1sR1QyOUlwVEhyXzRwVV85SGFSaE16cmN5dDBubkxhNDRFenlGc2JwM0prTlRPU0RBd2xqak9EcEVCVWotN0p4R1VYLTJnT3VnUDVmMkI0TmpsTlJWUWc1b3ZISDB3aFVUM21fMkRwSlZ6cEFmQXVjdVhXcVowRXdnMXVWRWRlVnBQWlZ1UFRvckwzYUM3NmZ6Znc?oc=5",
+  "next": "official investigation findings",
+  "next_date": "2027-01-23",
+  "niche": "ENG",
+  "one_line": "The death toll from the explosion at a Serbian military munitions factory has climbed to 20.",
+  "topic": "Serbian military factory explosion",
+  "waves": []
  },
  "serbia-munitions-factory-blast": {
   "added": "2026-12-21T13:41:30+00:00",
@@ -14636,10 +14695,10 @@
   "first": "2026-12-16T23:42:13+00:00",
   "last_check": "2026-12-22T17:33:54+00:00",
   "link": "https://youtu.be/p4PIplDxSOo",
-  "next": "next Starship test flight",
+  "next": "next flight announcement",
   "next_date": "2026-12-26",
   "niche": "SPACE",
-  "one_line": "SpaceX successfully launched Starship Flight 16 and performed a historic first catch of the V3 Super Heavy booster.",
+  "one_line": "SpaceX successfully launched Starship Flight 16 and achieved a historic full catch of the V3 Super Heavy booster.",
   "topic": "SpaceX Starship Flight 16",
   "waves": []
  },
@@ -15430,6 +15489,16 @@
    }
   ]
  },
+ "tree-collapse": {
+  "added": "2026-12-23T16:49:36+00:00",
+  "first": "2026-12-22T18:13:36+00:00",
+  "last_check": "2026-12-23T16:49:36+00:00",
+  "link": "https://youtu.be/Z8WLrJQOQ9I",
+  "niche": "DISASTER",
+  "one_line": "A giant tree collapse was captured on camera, causing significant damage.",
+  "topic": "Tree collapse",
+  "waves": []
+ },
  "tree-collapse-caught-on-camera": {
   "added": "2026-12-23T14:13:25+00:00",
   "first": "2026-12-22T18:13:25+00:00",
@@ -15567,6 +15636,9 @@
  },
  "us-christmas-storm-tornado-outbreak": {
   "added": "2026-12-23T14:42:54+00:00",
+  "aka": [
+   "texas-tornado-blizzard"
+  ],
   "first": "2026-12-23T12:09:14+00:00",
   "last_check": "2026-12-23T14:42:54+00:00",
   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdUN0OEpseFg1YTBBTUJ0N1pDMHppVUNqblUzRWZRNmNtY29yN2gxWmVNcnR2S2JKTlpMcUU3dXNoRl93d1JwQ3ZRbEx2cnV2TmxKRTlCWlg0UFBpNVg3QUNsR0k2X3hTemFCNlQxQ29ZbEc3R2p3c0FPdnNDbi0xbUpabWlVSkpWLXROSzZGU1hZMnZOZk1YcG5EYWxvLXluN0Y3MGtGck8wOHhL?oc=5",
@@ -15603,10 +15675,20 @@
   "added": "2026-12-23T07:53:02+00:00",
   "first": "2026-12-22T08:12:04+00:00",
   "last_check": "2026-12-23T07:53:02+00:00",
-  "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBETzRMLUVSdXJfempMV0JOZVlQYTlZcVlHdGVmS1FGc1FyeVAtUlI2cGFVa1JPYlFWM1ozSVBhZF9mcWp2Z3pLb3pMNWVzNlRMUG4wVDZ6M2pEbms?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPS0o0dDhTV1NyVGdQYnoybmtPckoxNWxocGN2UTUtNG4xZ1Z0R21weDZVYjdMVlFFR0tPb2RiRjNRanRIMTlnZnBvYXNXU3ByYncyVzJ5bmFfejU1aDd1ZXNWbHVwZGRQcVJSS2ZsRnVxdWppN0FlMDRsSWN4ZEZOU0gxNkpxTXZ5MGwtMVhPMkJVMTVRZ0xZeEV0S3VBZ0ZIempJQ1gwS0xHVHJoLWtIdkpwNU5tYndS?oc=5",
   "niche": "WEATHER",
-  "one_line": "A major winter storm has left hundreds of thousands without power and is disrupting holiday travel across the US.",
-  "topic": "US winter storm travel disruption",
+  "one_line": "A major winter storm is threatening holiday travel across the U.S. with heavy rain, wind, and potential flooding.",
+  "topic": "US holiday travel storm",
+  "waves": []
+ },
+ "us-holiday-travel-storm-disruption": {
+  "added": "2026-12-23T16:49:36+00:00",
+  "first": "2026-12-22T18:22:53+00:00",
+  "last_check": "2026-12-23T16:49:36+00:00",
+  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNckxoLTh1akhnMTdId0NHdlVZSi1qTk1aQnBueXQ5SHNQYWUyM05wZzFKT2EzOGtTcHBrYnYtR0hkVjY4ZURzeFh1SkgtZGV2NDl1ZkdoOFlDQy1qZl9Rd2JFVnZRT0RfaUsyaVMweU1xS05YU2lnYm9xRzVrQUs5UnRScG85ZjdsNFpB?oc=5",
+  "niche": "WEATHER",
+  "one_line": "A powerful winter storm is threatening holiday travel for millions of Americans, prompting the FAA to pause maintenance projects.",
+  "topic": "US holiday travel winter storm",
   "waves": []
  },
  "us-holiday-winter-storm": {
@@ -15802,11 +15884,11 @@
   "added": "2026-12-23T15:51:13+00:00",
   "first": "2026-12-22T16:06:26+00:00",
   "last_check": "2026-12-23T15:51:13+00:00",
-  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNN19JN0tkSmxIZFREMzVTXzlVUnZnU2JJWEEyallEa09QeDZsY0d3Q3RTa3M3eGV3aGQxUEJTRGlEMTJTeUt0dXZpZmF0M19uNWNpVURsNEh0Y2lWZWFPYTI1b3FuWUpfS0RfaFJYcV9rYmttTkNTYzNXLUhtR2oxV3RtaUFJdw?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNOEVqRGpQeXdmWVp3MHh1VzNiWDVyWXltYzhNZW12MWowcnVUMzZXU1E4TlBJcEMzcFoxMC1ma3daWFByNnBCeHBxM1FXVjVpNDYxa2RTVENyNlByaHZOMzYyc3p3ZnJYRHFCNDVvaGtsS2g5QjlXaXZrUjhfYXF6SDdLTdIBiAFBVV95cUxNLU0zNVZ5b0E1N2NndHhTR2s3b0tET0tpT1pOUmg1VGR2LXZhQllITXpKNnpvdmI4RkRGNFZSeW13dXh4SE5NYkNyc1ByTTZnVE5IUnNRcnpVRU1SenBUbWFScWR0dWdXaGVQQnBtdEdWWUtkR3lrTzFYQ0hTM1hyLU9UOVFmbC1z?oc=5",
   "next": "power restoration update",
   "next_date": "2026-12-24",
   "niche": "WEATHER",
-  "one_line": "A massive winter storm has left hundreds of thousands without power and disrupted travel across the US.",
+  "one_line": "Surprise winter storms have left nearly 200,000 Americans without power and caused widespread travel delays.",
   "topic": "US winter storm outages",
   "waves": []
  },

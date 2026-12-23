@@ -1,5 +1,5 @@
 {
- "ai_calls": 201,
+ "ai_calls": 207,
  "alerts": [],
  "blocked": [
   {
@@ -296,6 +296,11 @@
    "conf": 100,
    "reason": "Geopolitical conflict in Iran",
    "title": "Israel’s Eisenkot Says Regime Change Is the Wrong War Aim in Iran"
+  },
+  {
+   "conf": 100,
+   "reason": "Directly concerns ships hit in military-linked maritime conflicts.",
+   "title": "Iran demands ships hit by US be added to official attack tally"
   }
  ],
  "items": [
@@ -1529,6 +1534,55 @@
    "score": 65,
    "story": "coast-guard-missing-person-search",
    "title": "Chopper6 is on the scene of an overturned boat in the Florida Everglades.\n\nTwo people were seen stranded on top of the boat as it floated in the murky waters of the Everglades.\n\n#florida #boat #everglades #chopper",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "mangaluru-scooter-tanker-collision",
+   "title": "BTech student dies in scooter crash in Mangaluru; classmate travelling with her later dies by suicide",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "daily-news-roundup",
+   "title": "Feds raid and seize Playa del Carmen stores selling marijuana vapes",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "attack-on-titan-game",
+   "title": "Where to find the upside-down yacht in GTA 6 and claim the $2M B&G Ark Royal Ashore watch",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "history-trivia-list",
+   "title": "Jersey Proud New Headstone Unveiled For Two Unidentified Victims Of Tragic 1934 Ship Fire",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "new-york-harbor-boat-capsizing",
+   "title": "New York Harbor boat operator pleads guilty in deaths of mother and 5-month-old daughter",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "pacific-coast-towns",
+   "title": "Which 2027 Valdez Cruise Calls Leave Time for a Glacier Trip?",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 60,
+   "story": "christmas-eve-storm-prep",
+   "title": "Cold Front Forces Royal Caribbean to Cancel Christmas Day at CocoCay",
    "us": true
   }
  ],
