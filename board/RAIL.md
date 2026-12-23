@@ -1,4 +1,4 @@
-# News board — Wed 23 Dec 23:52 Vilnius
+# News board — Thu 24 Dec 00:21 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -9,12 +9,12 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **60** 🇺🇸 📹 **Metro bus train collision** — Several people were injured in a collision between a Metro bus and a train in Exposition Park.
   - Angle: Multiple Injured in Metro Bus and Train Collision · Show: crash scene footage
   - 5 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMic0FVX3lxTFBmOFdRaTlmUjAxLXFMTzEzeEpteWx5WWJ4MGhHa1lNbHFLd0ZBaDAwbS1XOU9MOHpTU3g4VmNqV2dPTlRYSF9IbFRMYk5HdTlPYkpLRzU5R3JMYlFJRFRoZE0wZ3RoUm5xVUUyZDU3VE1CN2_SAXhBVV95cUxNWU9XWXhCWVpmQmQxT3JkZHBheVNZeGVqLTJyaDc5cnZQVUdpYTlRUUkyUFdockY5cW1WNzRLSldnYUJPcXcwLUdKZ3VIY1pQV3AwYXlVYi03YjFLUlg0RThiUlB0c3dRT3V2LUdDbWVOZExQNE56NHo?oc=5)
-- **58** 📹 **Tokyo train derailment** — A commuter train derailed during the morning rush hour in Tokyo, leaving at least five people injured.
-  - Angle: Commuter train derails in Tokyo during rush hour, 5 injured · Show: derailment aftermath · Next: investigation report
+- **58** 📹 **Tokyo train derailment** — A commuter train derailed during Tokyo's morning rush hour, leaving at least 5 passengers injured.
+  - Angle: Commuter train derails in Tokyo rush hour, 5 injured · Show: derailment aftermath · Next: investigation report
   - 77 outlets · first report 24 h ago · YT best: WISN 12 News 12K in 14.5h · [news](https://news.google.com/rss/articles/CBMingFBVV95cUxPMFVPcmxLUGJOMUJVa0FZVmVoekEyVmx3V1V4eUZ2SktjOHVfcFRNOGI1R1lSM2ZzOWVSaTE4X0dwLXE0T1htQk54QmJLR3NZWDR4Q25lcEdNcEctUVdpbmp4UEdVS0JQQzB1bG9UYUtlR3ByRV9xclVERnEwMnZieFd4bHRPLWcwVVExdE1Hck1WNlJBVGRHT0ZHbk5QQQ?oc=5)
 - **57** 🎥 **Tokyo commuter train derailment injuries** — A commuter train derailed during Tokyo's morning rush hour, injuring at least five passengers.
   - Angle: Commuter Train Derails During Tokyo Morning Rush Hour, Injuring at Least 5 Passengers · Show: derailed train car footage · Next: transport safety board report
-  - 24 outlets · first report 20 h ago · [news](https://news.google.com/rss/articles/CBMirgFBVV95cUxOSGZvNnZqeDlkRENLX0RwM29FRTJvdEJEWFEzZTB6U18wcGdCMFNybi1LZWUzemNxZFZFTjI0ZWhyYnZxT3BjbFVhQ0YtaUtzUHY1dFNNeXNYLVpTV2VhcFBxemMxemU2SW9YUjUyQVdIMmJIbUZ4bmM2MXNDc2k3U01Mc2lMN1RIUEJBb3g1OXRvdzdMN3lGQUxEYWpwQmptOFA5VXFsR2g0akJxWXfSAbMBQVVfeXFMTmQ1UDZIR0h6VkoyNG9oODY3dkp1OHFmWDhVVkpzQWJJcnRwMnBCRk92U3FCTUYyRFZjaEVZOEFHX1BMME5fLUxzbE81WlpPcWgwaVBoU1UtdktVd00ya1lOWGpyV0VlNkU0V0xoYmY1X0owMm1TUEVVVjZvUlV3QVhhbTVqbGRyYUw3MDV3R3JnNTFJVFBTMnZuRkdFSGxmMThYQ0EwOHdwLW5rSXN4clBkenc?oc=5)
+  - 24 outlets · first report 21 h ago · [news](https://news.google.com/rss/articles/CBMirgFBVV95cUxOSGZvNnZqeDlkRENLX0RwM29FRTJvdEJEWFEzZTB6U18wcGdCMFNybi1LZWUzemNxZFZFTjI0ZWhyYnZxT3BjbFVhQ0YtaUtzUHY1dFNNeXNYLVpTV2VhcFBxemMxemU2SW9YUjUyQVdIMmJIbUZ4bmM2MXNDc2k3U01Mc2lMN1RIUEJBb3g1OXRvdzdMN3lGQUxEYWpwQmptOFA5VXFsR2g0akJxWXfSAbMBQVVfeXFMTmQ1UDZIR0h6VkoyNG9oODY3dkp1OHFmWDhVVkpzQWJJcnRwMnBCRk92U3FCTUYyRFZjaEVZOEFHX1BMME5fLUxzbE81WlpPcWgwaVBoU1UtdktVd00ya1lOWGpyV0VlNkU0V0xoYmY1X0owMm1TUEVVVjZvUlV3QVhhbTVqbGRyYUw3MDV3R3JnNTFJVFBTMnZuRkdFSGxmMThYQ0EwOHdwLW5rSXN4clBkenc?oc=5)
 - **54** 🇺🇸 📹 **Monroe train crash** — A collision between a train and a vehicle in Monroe has forced the closure of a local roadway.
   - Angle: Train and vehicle crash shuts down Monroe road · Show: crash scene
   - 3 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMipgFBVV95cUxQLW4wUnladkVuQ3hDa01kbGF3TUlWei1UOWVhMHozOUZzT1g3ZGRJUHJvam5HaFZ2TkZfRGZ2TmxTMzZ2NGo1V1ZkSDl0dDNmUWNHUGhVaExrUWt1Q196SmRWN1JvR0FSdUJHdDkzUDM3Q0RMR29lYkFtaENHZUNSdklmdXJCZGRuUk50T2c2TDhKYWtiM09ya0xzaTVNb1FmVlJONG1B?oc=5)

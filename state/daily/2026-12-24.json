@@ -1,5 +1,5 @@
 {
- "ai_calls": 1,
+ "ai_calls": 5,
  "alerts": [],
  "blocked": [
   {
@@ -85,5 +85,6 @@
   }
  ],
  "morning_sent": false,
+ "world_sent": [],
  "yt_searches": 0
 }
