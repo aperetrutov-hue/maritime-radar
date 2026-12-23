@@ -1794,34 +1794,6 @@
   "topic": "Arsenal vs Manchester United preview",
   "us": false
  },
- "ashley-phosphate-crash": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -47,
-  "first_seen": "2026-12-16T12:59:37+00:00",
-  "headlines": [
-   "Ashley Phosphate reopened after crash with reported serious injuries"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-16T12:59:37+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTFA3V2EwZ05kd1I0N291UEl1LUs1bHg0SDA0cVVyV193b29feldkbTh6Q2c0aU5VckRIREVZS3lDX1lrSUI2RTVqYVBDSFZMREN5c2JPLTNCbkZBeENrczhIWm93ME9lS3pSUTRoNXNhR0FlWjNiekFnNWdQZ3gtNEJ6LUQ0aTNob29OQXBoVjJxVlFCdXl5eXkwZi1nM3lPMmU2V0VJU1pNaVlGczdwNGVtMA?oc=5",
-   "published": "2026-12-15T18:44:30+00:00",
-   "title": "Ashley Phosphate reopened after crash with reported serious injuries"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTFA3V2EwZ05kd1I0N291UEl1LUs1bHg0SDA0cVVyV193b29feldkbTh6Q2c0aU5VckRIREVZS3lDX1lrSUI2RTVqYVBDSFZMREN5c2JPLTNCbkZBeENrczhIWm93ME9lS3pSUTRoNXNhR0FlWjNiekFnNWdQZ3gtNEJ6LUQ0aTNob29OQXBoVjJxVlFCdXl5eXkwZi1nM3lPMmU2V0VJU1pNaVlGczdwNGVtMA?oc=5",
-  "names": [],
-  "one_line": "Ashley Phosphate reopened following a crash with reported serious injuries.",
-  "recent": [],
-  "score": 15,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Ashley Phosphate reopened after crash with reported serious injuries",
-  "topic": "Ashley Phosphate road crash",
-  "us": true
- },
  "astraea-marine-stoic-usv": {
   "alerted": null,
   "big_sent": false,
@@ -4478,36 +4450,40 @@
  "buenavista-arrest-order": {
   "alerted": null,
   "big_sent": false,
-  "breaking": false,
+  "breaking": true,
+  "brk_at": "2026-12-23T13:05:05+00:00",
+  "brk_score": 60,
   "eff": 37,
   "first_seen": "2026-12-22T12:00:31+00:00",
   "headlines": [
-   "Corazul’s Buenavista Faces Second Arrest Order"
+   "Corazul’s Buenavista Faces Second Arrest Order",
+   "600 Crew Including About 100 Indians Stuck On Cruise Ship Buenavista As Brazil Orders Second Arrest"
   ],
   "hot": null,
-  "last_seen": "2026-12-22T12:00:31+00:00",
+  "last_seen": "2026-12-23T13:05:05+00:00",
   "latest": {
-   "link": "https://cruiseindustrynews.com/cruise-news/2026/12/corazuls-buenavista-faces-second-arrest-order/",
-   "published": "2026-12-22T11:43:34+00:00",
-   "title": "Corazul’s Buenavista Faces Second Arrest Order"
+   "link": "https://www.marineinsight.com/cruise-ship-buenavista-crew-second-arrest-brazil/?utm_source=rss&utm_medium=rss&utm_campaign=cruise-ship-buenavista-crew-second-arrest-brazil",
+   "published": "2026-12-23T12:15:06+00:00",
+   "title": "600 Crew Including About 100 Indians Stuck On Cruise Ship Buenavista As Brazil Orders Second Arrest"
   },
-  "link": "https://cruiseindustrynews.com/cruise-news/2026/12/corazuls-buenavista-faces-second-arrest-order/",
+  "link": "https://www.marineinsight.com/cruise-ship-buenavista-crew-second-arrest-brazil/?utm_source=rss&utm_medium=rss&utm_campaign=cruise-ship-buenavista-crew-second-arrest-brazil",
   "names": [
    "Buenavista"
   ],
-  "one_line": "A Brazilian court has issued a second arrest order for the cruise ship Buenavista amid ongoing crew repatriation issues.",
+  "one_line": "A Brazilian labor court has ordered the second arrest of the cruise ship Buenavista, mandating the payment and repatriation of 600 stranded crew members.",
   "recent": [
    {
-    "published": "2026-12-22T11:43:34+00:00",
-    "source": "Cruise Industry News",
+    "published": "2026-12-23T12:15:06+00:00",
+    "source": "Marine Insight",
     "trade": true
    }
   ],
-  "score": 40,
+  "score": 60,
   "sources": [
-   "Cruise Industry News"
+   "Cruise Industry News",
+   "Marine Insight"
   ],
-  "title": "Corazul’s Buenavista Faces Second Arrest Order",
+  "title": "600 Crew Including About 100 Indians Stuck On Cruise Ship Buenavista As Brazil Orders Second Arrest",
   "topic": "Buenavista arrest order",
   "us": false
  },
@@ -16250,6 +16226,39 @@
   "topic": "Holland America Half Moon Cay",
   "us": true
  },
+ "hornsea-3-wind-farm": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-23T13:05:05+00:00",
+  "headlines": [
+   "World’s Largest Offshore Wind Farm Hornsea 3 Sends First Power To UK Grid"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-23T13:05:05+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMGRVb2lpRWVOVGE2RzcwV1FkVm1TTkJzTDVNRHg4SW9qM09GTi1meXI3bDg3WVpTdGVPS0xfN2xpUHV4bUdQbWZ5Yk0zeFQ2ek9TeEhmdHI5UFdsX2c3NVRZQWZ4ZmEwVUZXaHk5dUNGM1VxbC1vLWF1NFJOWU95Wjh0eWx0STcweXJWWnZJdw?oc=5",
+   "published": "2026-12-23T12:00:04+00:00",
+   "title": "World’s Largest Offshore Wind Farm Hornsea 3 Sends First Power To UK Grid"
+  },
+  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMGRVb2lpRWVOVGE2RzcwV1FkVm1TTkJzTDVNRHg4SW9qM09GTi1meXI3bDg3WVpTdGVPS0xfN2xpUHV4bUdQbWZ5Yk0zeFQ2ek9TeEhmdHI5UFdsX2c3NVRZQWZ4ZmEwVUZXaHk5dUNGM1VxbC1vLWF1NFJOWU95Wjh0eWx0STcweXJWWnZJdw?oc=5",
+  "names": [],
+  "one_line": "The Hornsea 3 offshore wind farm has begun transmitting its first power to the UK national grid.",
+  "recent": [
+   {
+    "published": "2026-12-23T12:00:04+00:00",
+    "source": "Marine Insight",
+    "trade": false
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "Marine Insight"
+  ],
+  "title": "World’s Largest Offshore Wind Farm Hornsea 3 Sends First Power To UK Grid",
+  "topic": "Offshore wind power milestone",
+  "us": false
+ },
  "houston-chemical-plant-fire": {
   "alerted": null,
   "big_sent": false,
@@ -22394,6 +22403,39 @@
   "topic": "Snail shell decoration",
   "us": false
  },
+ "marine-hull-coating-research": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-23T13:05:05+00:00",
+  "headlines": [
+   "US Navy Scientists Find Copper-Resistant Bacteria That Could Shape Future Ship Hull Coatings"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-23T13:05:05+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQ0k4Z2NkYUczRVRsTkRZUkdhQkd6ay0tSHdyQUlxbEEtUU1JSmNHYUVDaTY0SkU2ZXJEVVdSd3dzSk90VTdOb19qMG1zT3hmY1pHbUxJcGVTUWdaSzZRb3ZfdHlfazFnc3JRc21UNFd6OVh6QkhSdWtCemxEVWoxSC1HZ3Q?oc=5",
+   "published": "2026-12-23T11:40:03+00:00",
+   "title": "US Navy Scientists Find Copper-Resistant Bacteria That Could Shape Future Ship Hull Coatings"
+  },
+  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQ0k4Z2NkYUczRVRsTkRZUkdhQkd6ay0tSHdyQUlxbEEtUU1JSmNHYUVDaTY0SkU2ZXJEVVdSd3dzSk90VTdOb19qMG1zT3hmY1pHbUxJcGVTUWdaSzZRb3ZfdHlfazFnc3JRc21UNFd6OVh6QkhSdWtCemxEVWoxSC1HZ3Q?oc=5",
+  "names": [],
+  "one_line": "US Navy scientists have discovered copper-resistant bacteria that could lead to more effective and environmentally friendly ship hull coatings.",
+  "recent": [
+   {
+    "published": "2026-12-23T11:40:03+00:00",
+    "source": "Marine Insight",
+    "trade": false
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "Marine Insight"
+  ],
+  "title": "US Navy Scientists Find Copper-Resistant Bacteria That Could Shape Future Ship Hull Coatings",
+  "topic": "Ship hull coating research",
+  "us": true
+ },
  "maritime-ferry-weather-cancellations": {
   "alerted": null,
   "big_sent": false,
@@ -22441,14 +22483,15 @@
    "Lessons learned: Proper crew familiarization is essential for safe mooring operations",
    "FastCat operator probed amid violations",
    "Lessons learned: Hands-free does not mean distraction-free",
-   "Britannia Club: Safe use of portable ladders requires careful risk assessment"
+   "Britannia Club: Safe use of portable ladders requires careful risk assessment",
+   "Meaningful Familiarisation During A Crew Change Matters More Than A Signed Checklist"
   ],
   "hot": null,
-  "last_seen": "2026-12-23T12:45:38+00:00",
+  "last_seen": "2026-12-23T13:05:05+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONWZSMXZLS3VscTExYWhFMUd5STRjQnJQYTFDU21FM2tfVEE5Z09fb3h4azY3anptMld4VUZyZGFZbDdxcGJqTXNJMmdjWDFnYkFGdm0wSV95ZWF6U0pRdGVkODExWlNMUVhac2NjQmhSemRFazNjLVZCZW4wRWstZTFhejc2TlBO?oc=5",
-   "published": "2026-12-23T11:52:20+00:00",
-   "title": "Lessons learned: Hands-free does not mean distraction-free"
+   "link": "https://www.marineinsight.com/a-signed-familiarisation-checklist-does-not-prove-operational-readiness-after-a-crew-change/?utm_source=rss&utm_medium=rss&utm_campaign=a-signed-familiarisation-checklist-does-not-prove-operational-readiness-after-a-crew-change",
+   "published": "2026-12-23T12:35:42+00:00",
+   "title": "Meaningful Familiarisation During A Crew Change Matters More Than A Signed Checklist"
   },
   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBNQks4NlRWdVpUTmZKWmdlaVlXaV9HU3UyX25reU1keFRVMzhVOU9XblhOcDFLM3RJMDhEMmV6aWYtdjFnNG1CbXBkS0tsa09EWjhLWWRUbFp1eTliOHNPTGItY0lXTDlmVlpfVVUxM1g3ZWotSVgyVWtrR0pZdw?oc=5",
   "names": [],
@@ -22463,12 +22506,18 @@
     "published": "2026-12-23T11:51:27+00:00",
     "source": "safety4sea",
     "trade": false
+   },
+   {
+    "published": "2026-12-23T12:35:42+00:00",
+    "source": "Marine Insight",
+    "trade": true
    }
   ],
   "score": 30,
   "sources": [
    "safety4sea",
-   "Daily Tribune"
+   "Daily Tribune",
+   "Marine Insight"
   ],
   "title": "FastCat operator probed amid violations",
   "topic": "Mooring safety lessons",
@@ -34499,19 +34548,19 @@
   "eff": 85,
   "first_seen": "2026-12-22T13:09:34+00:00",
   "headlines": [
-   "Boat Captain Pleads Guilty to Misconduct After Deadly Capsizing",
    "Boat operator pleads guilty to capsizing that killed mother and baby",
    "Boat Operator Pleads Not Guilty In NYC Harbor Capsizing That Killed Mother And Baby",
    "NYC boat operator pleads guilty in capsizing that killed mom and baby",
    "N.J. boat captain pleads guilty in deaths of mother, infant in boat capsizing",
-   "New York Boat Captain Pleads Guilty After Fatal Statue of Liberty Capsizing"
+   "New York Boat Captain Pleads Guilty After Fatal Statue of Liberty Capsizing",
+   "US Boat Operator Pleads Guilty After New York Harbor Capsizing Killed Mother And 5-Month-Old Baby"
   ],
   "hot": "statue-of-liberty-boat-capsizing",
-  "last_seen": "2026-12-23T07:04:39+00:00",
+  "last_seen": "2026-12-23T13:05:05+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOc1BPVUhjRjBRZmtZTUgwR2szUkpLR2pCMWNEVmlZSkFKTDlzWFUxbkdTa3hxSkZMMGZ0eVlrXzJNdndTb3VhUEt4X2lJb21jdlZsc1NHUTBNUjh5aW9aRmphSFQxSjNKVmhiemhQWXhLU0kwcDlGbzlXRHJGdkRQNGRVeW1YZHZ4bjlzRUZBMVJkc0c2U2lBeENB?oc=5",
-   "published": "2026-12-22T23:54:41+00:00",
-   "title": "New York Boat Captain Pleads Guilty After Fatal Statue of Liberty Capsizing"
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOajRteUZjaThYbXcxU2s3T2hmRzBqaHpUWWI0a0RHWnBfLWtkcFU2NlpiTTJQVmw1cDVrRnRDSjRPT2lzX2dEbzRteEZhajVIU3FZdElLbmg4UGpvTWJZREdFdHVjb0YyQUZIcUxMakdmc1g4SHdaMGptRHJJR2lKMEQ3UVhtV3VKRWM3SQ?oc=5",
+   "published": "2026-12-23T11:50:03+00:00",
+   "title": "US Boat Operator Pleads Guilty After New York Harbor Capsizing Killed Mother And 5-Month-Old Baby"
   },
   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNkM5bS1mb3drbzJoUDFucTR6aDV5bzVRdjZWVnpSWlYxOXpKMTU0WkI1RGxjNFZsSlRxMlRxdG1jazdXNVZQX1lGYnVTMDVGSENFb0ZIc1hNb1JOcDg4Z05tdmZaRGVJUEhaLXhBY1cyajJacDBsOF8xTnBtcVZFRE13TldQOUN5eUY3ejdYeVdoZ1RtdnFock9nY0xlLXJFNmlzYkdWdlZCRUo5bUHSAbMBQVVfeXFMTll2YXhnM1Y1Zkc4dnAzdWJ4Qk1aNXloZlRjenFZcWcyRm5yQnRVVjZSMldYQlVldFJfMzlvb2wwZTFYMzZ5RUEwWlEzdGQtNkwzdzVmeVZZZUgyNmNCTDFIRGEtWlVBTnJrU29XaWtYNXZNT3FxdDRLbUlUSHh6Smc1Yk5JSFhfWFdCcW9pdjc4MTgwUXdFajZkNWNNejBaUGdLRVVlSkkwVDdQU1ZVOWNFT0E?oc=5",
   "names": [
@@ -34520,23 +34569,8 @@
   "one_line": "Captain Manuel Hernandez pleaded guilty to charges related to the 2026 New York Harbor boat capsizing that killed a woman and an infant.",
   "recent": [
    {
-    "published": "2026-12-22T21:33:00+00:00",
-    "source": "Washington Times",
-    "trade": false
-   },
-   {
-    "published": "2026-12-22T20:20:00+00:00",
-    "source": "Spectrum News NY1",
-    "trade": false
-   },
-   {
-    "published": "2026-12-22T21:14:00+00:00",
-    "source": "NJ.com",
-    "trade": false
-   },
-   {
-    "published": "2026-12-22T23:54:41+00:00",
-    "source": "gadget.qoo10.co.id",
+    "published": "2026-12-23T11:50:03+00:00",
+    "source": "Marine Insight",
     "trade": false
    }
   ],
@@ -34558,7 +34592,8 @@
    "Patch",
    "Gothamist",
    "NJ.com",
-   "gadget.qoo10.co.id"
+   "gadget.qoo10.co.id",
+   "Marine Insight"
   ],
   "title": "Manuel Hernandez pleads guilty in boat capsizing that killed woman, baby",
   "topic": "Statue of Liberty capsizing",
@@ -37066,46 +37101,6 @@
   "topic": "Topsham collision victim identified",
   "us": true
  },
- "torrington-route-272-crash": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -52,
-  "first_seen": "2026-12-16T12:59:37+00:00",
-  "headlines": [
-   "Route 272 in Torrington closed in both directions after overnight crash",
-   "Route 272 in Torrington closed in both directions after crash"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-16T12:59:37+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOX1dsSGREdUh6cXU1TFRQUng3ZFUwMkdpZWVQTW9VQnJDWmVUVVNraDNfME9ISk4wa21uV3RzZW55NTliZXFHR196VkxQNFg4cnU3WUlINWtMa0NZYW91cmVJSEl1UVM4enQ1bDNfYkhzdUZwdjdGNm9PY1lNTG5jUlpici1XMng2aE5KX3VBV0RkVEhpSFRrdm03TjNRVXNuQVF3TUgyNjNNYm1ldXlycmRXc1Nra283R3h0TVpZWGlKQQ?oc=5",
-   "published": "2026-12-16T10:11:00+00:00",
-   "title": "Route 272 in Torrington closed in both directions after overnight crash"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOX1dsSGREdUh6cXU1TFRQUng3ZFUwMkdpZWVQTW9VQnJDWmVUVVNraDNfME9ISk4wa21uV3RzZW55NTliZXFHR196VkxQNFg4cnU3WUlINWtMa0NZYW91cmVJSEl1UVM4enQ1bDNfYkhzdUZwdjdGNm9PY1lNTG5jUlpici1XMng2aE5KX3VBV0RkVEhpSFRrdm03TjNRVXNuQVF3TUgyNjNNYm1ldXlycmRXc1Nra283R3h0TVpZWGlKQQ?oc=5",
-  "names": [],
-  "one_line": "Route 272 in Torrington closed after an overnight crash.",
-  "recent": [
-   {
-    "published": "2026-12-16T10:11:00+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   },
-   {
-    "published": "2026-12-16T09:32:00+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Route 272 in Torrington closed in both directions after overnight crash",
-  "topic": "Route 272 crash",
-  "us": true
- },
  "totalenergies-sembcorp-lng-bunkering": {
   "alerted": null,
   "big_sent": false,
@@ -38681,54 +38676,6 @@
     "views": 110705
    }
   ]
- },
- "vanceboro-head-injury-incident": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-16T12:59:37+00:00",
-  "brk_score": 10,
-  "eff": -52,
-  "first_seen": "2026-12-16T05:35:57+00:00",
-  "headlines": [
-   "33-year-old man with head injury at Piney Neck Road, Vanceboro NC",
-   "Grill and awning fire at Piney Neck Road building, Vanceboro NC",
-   "Small grill fire on Piney Neck Road, Vanceboro NC"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-16T12:59:37+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORWRoWmpOcFY4STE4WElYd29JUFRKYjl0YWpfMzVMUkJoOHdYZUZYRTNRTGU4cVJ4VTRScWVYTGNjblF5ZXZpRzhER0xueF8xY2ZUYzZvRmZ4ZFJUSU1sYkY3UUxyTWJTYzQ2UVdnOFhRSW40YmJPcVdRVUN4ZWwwWndlY25GMnEtUnRCaEZuLXdCNFE2WGszYmtxb3o1Ui1QUVJxUXI0ZDMyUS1FcDZnNw?oc=5",
-   "published": "2026-12-16T09:24:21+00:00",
-   "title": "Small grill fire on Piney Neck Road, Vanceboro NC"
-  },
-  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcTVBS1VSbWowT3VlS0Y5QTVDTEp3djF2Z0Y5Ri1pS0hpUG5IR3oyZmtOUkZhcmlQM09adERzalUzX1c4UGZFZzBQb3lxby0ydkJPU1dtTjlSMUhBVlpWSk1pdHk3N19jVUpYSjhzOW1wZWtiYjJKaGRJNG5OSXktZG5EM2RlN1ZyQ1d5SlRXdkpjNGVNTVpBbVNtX0YyaGx4Z0FSb3lFTDdDQ2NHbUE4QndOZ1UxS1dhTGYzTQ?oc=5",
-  "names": [],
-  "one_line": "A grill and awning fire occurred at a building on Piney Neck Road in Vanceboro, North Carolina.",
-  "recent": [
-   {
-    "published": "2026-12-16T02:12:32+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   },
-   {
-    "published": "2026-12-16T09:18:31+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   },
-   {
-    "published": "2026-12-16T09:24:21+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Grill and awning fire at Piney Neck Road building, Vanceboro NC",
-  "topic": "Medical emergency on Piney Neck Road",
-  "us": true
  },
  "vanceboro-main-street-traffic-stop": {
   "alerted": null,

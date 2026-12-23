@@ -1,5 +1,5 @@
 {
- "ai_calls": 156,
+ "ai_calls": 157,
  "alerts": [],
  "blocked": [
   {
@@ -211,6 +211,11 @@
    "conf": 90,
    "reason": "US military interdiction of drug smuggling vessels",
    "title": "US Coast Guard Seizes Nearly 12,500 Pounds of Cocaine and Detains Three Suspects in Eastern Pacific Interdiction"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Indian Navy Warships To Get 2 More Shakti Electronic Warfare Systems In Rs 440 Crore BEL Deal"
   }
  ],
  "items": [
@@ -1143,6 +1148,41 @@
    "score": 25,
    "story": "cruise-charity-gifts",
    "title": "Carnival Crew Help Bring 400 Christmas Gifts to Children in Vanuatu and New Caledonia",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "statue-of-liberty-boat-capsizing",
+   "title": "US Boat Operator Pleads Guilty After New York Harbor Capsizing Killed Mother And 5-Month-Old Baby",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "marine-hull-coating-research",
+   "title": "US Navy Scientists Find Copper-Resistant Bacteria That Could Shape Future Ship Hull Coatings",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "hornsea-3-wind-farm",
+   "title": "World’s Largest Offshore Wind Farm Hornsea 3 Sends First Power To UK Grid",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "maritime-safety-lessons",
+   "title": "Meaningful Familiarisation During A Crew Change Matters More Than A Signed Checklist",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 60,
+   "story": "buenavista-arrest-order",
+   "title": "600 Crew Including About 100 Indians Stuck On Cruise Ship Buenavista As Brazil Orders Second Arrest",
    "us": false
   }
  ],
