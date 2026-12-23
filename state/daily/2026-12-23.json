@@ -1,5 +1,5 @@
 {
- "ai_calls": 74,
+ "ai_calls": 75,
  "alerts": [],
  "blocked": [
   {
@@ -453,6 +453,48 @@
    "story": "berlin-route-9-crash",
    "title": "East Hartford Man, 64, Dies After Box Truck Slams Into Tanker on Route 9 in Berlin",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "local-medical-emergency",
+   "title": "70-year-old man with chest pain and breathing trouble, Rome GA",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "us-solomon-islands-maritime-cooperation",
+   "title": "U.S. Coast Guard, Solomon Islands authorities conduct inaugural bilateral maritime law enforcement operations",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "tugboat-delivery-wenzhou",
+   "title": "Chinese builder launches firefighting tug for use at LNG terminals",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "christmas-eve-storm-prep",
+   "title": "Power companies preparing for major Christmas Eve storm",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "border-security-overview",
+   "title": "Behind the Scenes of Border Security From the Sky to the Sea – The Epoch Times",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "amazon-subsea-installation",
+   "title": "McDermott completes subsea installation campaign for Prio in Brazil's Campos Basin",
+   "us": false
   }
  ],
  "morning_sent": false,
