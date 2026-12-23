@@ -1,5 +1,5 @@
 {
- "ai_calls": 26,
+ "ai_calls": 31,
  "alerts": [],
  "blocked": [
   {
@@ -141,6 +141,41 @@
    "score": 25,
    "story": "port-ny-nj-berth-upgrade",
    "title": "Port of NY/NJ Replaces Deteriorated Berth in Newark to Expand Capacity",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 65,
+   "story": "california-teacher-dies-on-cruise",
+   "title": "Beloved teacher, 24, dies on cruise vacation that his family begged him not to go on",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "yacht-deliveries-2027",
+   "title": "$15 million floating lounge arrives at The Mantaray",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "houston-i-610-crash",
+   "title": "Boy Recovering After Four Surgeries, Losing Dad And Dog In Wyoming I-80 Wreck",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "california-migrant-boat-landing",
+   "title": "29 migrants, 2 alleged smugglers pulled from boat off California coast",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "titanic-historical-reference",
+   "title": "Someone Added ‘Titanic’ Music To Patrick Mahomes Getting Absolutely DESTROYED & It's Pure Comedy [VIDEO]",
    "us": true
   }
  ],

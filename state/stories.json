@@ -550,40 +550,6 @@
   "topic": "Air Canada Montreal Seville flights",
   "us": false
  },
- "airbus-zephyr-boree-wind-roro": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -38,
-  "first_seen": "2026-12-16T00:44:15+00:00",
-  "headlines": [
-   "Airbus Selects Zéphyr & Borée to Build Next Wind-Powered RoRo"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-16T00:44:15+00:00",
-  "latest": {
-   "link": "https://maritime-executive.com/article/airbus-selects-zephyr-boree-to-build-next-wind-powered-roro",
-   "published": "2026-12-16T00:12:47+00:00",
-   "title": "Airbus Selects Zéphyr & Borée to Build Next Wind-Powered RoRo"
-  },
-  "link": "https://maritime-executive.com/article/airbus-selects-zephyr-boree-to-build-next-wind-powered-roro",
-  "names": [],
-  "one_line": "Airbus selected Zéphyr & Borée to construct a new wind-assisted RoRo cargo vessel.",
-  "recent": [
-   {
-    "published": "2026-12-16T00:12:47+00:00",
-    "source": "The Maritime Executive",
-    "trade": true
-   }
-  ],
-  "score": 20,
-  "sources": [
-   "The Maritime Executive"
-  ],
-  "title": "Airbus Selects Zéphyr & Borée to Build Next Wind-Powered RoRo",
-  "topic": "Airbus wind-powered RoRo contract",
-  "us": false
- },
  "ala-wai-harbor-diesel-spill": {
   "alerted": null,
   "big_sent": false,
@@ -5047,24 +5013,24 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-22T14:28:02+00:00",
+  "brk_at": "2026-12-23T01:02:34+00:00",
   "brk_score": 75,
   "eff": 60,
   "first_seen": "2026-12-21T00:01:02+00:00",
   "headlines": [
-   "19 suspected undocumented immigrants arrested on vessel trying to blend into holiday boat parade near Point Loma",
    "Video shows CBP intercept 31 illegal aliens aboard smuggling boat off California",
    "Boat Lands at Pipes Beach in Encinitas: What We Know",
    "California Beach Horror: 'Smuggling Boat' Speeds Through Surfers Before Crashing Ashore | Watch",
    "Suspected illegal immigrants descend on affluent beach town amid string of coastal smuggling busts",
-   "Half of migrants detained after California surf-beach landing have criminal past: feds"
+   "Half of migrants detained after California surf-beach landing have criminal past: feds",
+   "29 migrants, 2 alleged smugglers pulled from boat off California coast"
   ],
   "hot": "california-migrant-boat-landing",
-  "last_seen": "2026-12-22T22:55:45+00:00",
+  "last_seen": "2026-12-23T01:02:34+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQcHVwaXdMYUliZ2l2WW5lV2R0WHRycGFGMl85WTYzbDV0ampaZmNkV19nMGZUY0wxWkFBNUM5czRieUNmbnJDNmJyeEQxSXhKUmVNeFZZWFd5RURERTBmNVBQeVhxaVRzc0hSVGVVZE1FX2JBWmJ1Nm1ia096cU52aXdYemxsb1dhR2l3WmJFWWFlcjFsWTFjX25mQmhqOXExa3o5YTFDSVZXT1NjTkMzaEYyVU9XdEhWd1hmeHp3Qk5vbXR3ZEN6eC1YMlBybzFSQTVHMU5B?oc=5",
-   "published": "2026-12-22T22:21:00+00:00",
-   "title": "Half of migrants detained after California surf-beach landing have criminal past: feds"
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRXlCWThDMW9vZU9yalVQbldwZzF0djlfN2FGZlI5MXdVUW9tdU5lUkZVR20yTDMydW4wd1I2UUxpWjVsOEx4bVFJVlExLXViY3ctTGVzU205dkRGMFYwWk8xT3h1eHMzWkNPUTlXSmF4N1RwZmFlWGdERW13UmJ0cUpnYXI1YW9KbzcxUjhSN0ZaNkkxTElQTFlpMVk3NDFEUnF6LWNHa2I0Z0diSmp5OWtuSDFNODhJOVQwZUNiRlcwNHJfb3N0VVc0TdIB0AFBVV95cUxOb3VrazdhX3owVzJZbUtPUmlrSDhia0tNMk9WX01xcGpySFhvUGdwWjdZRU9XMi1IeDhOTW53LUlrV2F4Q2sxallhTVpzTTdIaFYzRjdwbXJ5dkEyVWpfWkxjWXJWQTBaT0FMeFBreHJsYS1sVDZSWnZZM3VGUUhhc3hmLUd2N1N6V2VpSm9qVmlTOFQ1N200VjB2VWtvd3RDTzRJaVJfNFVIOENGa2ttQ0tBanhaYTRDYnhFbWE0SnRBMTJVT24zRkhpeXFtSnFZ?oc=5",
+   "published": "2026-12-22T23:57:24+00:00",
+   "title": "29 migrants, 2 alleged smugglers pulled from boat off California coast"
   },
   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOLThGeWhEQ3g4VTZCcUlyWmd4M29sUDR5OTNjLXU1TEotUDk5bUd5Z1ZPSndHYk5CWm91d1FHUmoxdTRMcS1OTTEzR1dRMHNENllkTkhqdXRLM3Jla1RzTjhybFJ1bHVUVkdVQlVfb1FNdHA5VFNDNlFwVFRQWEZiQ0NJa3FDNXFBY240azBGZHhRTzdfblpYN3pWVVY2LXZIMTdHMHV1SWpkUHRzakt3Nk9OcElzQ2pKNTd6YnV6ajRpUm1SdHM2eVZleU1HOGlOb0hEZ2paTlNzcXVXak5EOF9DbTBrbGZxbGfSAe8BQVVfeXFMTmhfSXgyem9SX2VrSHlDenN4VUZybkJycFQzNkU0QUJrbmZ6WjBDa0RZQkpRRExhdnZ0a0NJb1M1MThfODRYdFllbXNMSzhzWXE2bDR1REVXQkc3WTFacGdpaXBUNXBvUmRNUERaM21QVzFkNjNraTQ0REZNN3ZYWnJ2V0lhd3hqZU5ZNlFYU3d2VU5LQ0F6UEpEZHJic3o5Si1iTk44NTVXQS1yRkMzNGlWc3k2SmdwSV9zNFViNzAta05oRmdqOXB2MDc3Z085OGI4LVRTNmJ2Z3plYW54ekNFMlVHVUpYQXphc0J0NmM?oc=5",
   "names": [],
@@ -5084,6 +5050,11 @@
     "published": "2026-12-22T22:21:00+00:00",
     "source": "New York Post",
     "trade": false
+   },
+   {
+    "published": "2026-12-22T23:57:24+00:00",
+    "source": "BorderReport",
+    "trade": false
    }
   ],
   "score": 75,
@@ -5095,7 +5066,8 @@
    "Fox News",
    "Rolling Out",
    "Times Now",
-   "BizPac Review"
+   "BizPac Review",
+   "BorderReport"
   ],
   "title": "California Beach Horror: 'Smuggling Boat' Speeds Through Surfers Before Crashing Ashore | Watch",
   "topic": "Migrant boat lands California",
@@ -5164,14 +5136,15 @@
   "first_seen": "2026-12-21T21:29:59+00:00",
   "headlines": [
    "Adored California elementary school teacher dies on cruise ship after warning from family",
-   "California Teacher Dies at Sea After Family Urged Him Not to Cruise"
+   "California Teacher Dies at Sea After Family Urged Him Not to Cruise",
+   "Beloved teacher, 24, dies on cruise vacation that his family begged him not to go on"
   ],
   "hot": null,
-  "last_seen": "2026-12-22T18:12:40+00:00",
+  "last_seen": "2026-12-23T01:02:34+00:00",
   "latest": {
-   "link": "https://www.cruisehive.com/california-teacher-dies-at-sea-after-family-urged-him-not-to-cruise/228715",
-   "published": "2026-12-22T18:10:11+00:00",
-   "title": "California Teacher Dies at Sea After Family Urged Him Not to Cruise"
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxORUdSNTY1d3pRci15VUNxNjd1bHNFYVZ0b092T1RGSTVGNE5MOVdYbWdxTko0eURfQThveVJqLXIwR2ZLa2YwcE1OMUFsMVUzUmVBUWxCTHFqX20tMTBTTWlWU3F5TXBKSmszYzVKSllKRXg2eTZtT0pnRlJmMDFocllwWTNYZU5lMlV2TnNtclM2Tlg4NXNzMFpmS2RJRTBWTDVGMkFyeUctSUpleVdCRzBQRGdXUi1ZaEtBU19DNVR3ZXdNN0hOTnZLM1FvT0V2ZnEyTjNWdw?oc=5",
+   "published": "2026-12-22T19:40:23+00:00",
+   "title": "Beloved teacher, 24, dies on cruise vacation that his family begged him not to go on"
   },
   "link": "https://nypost.com/2026/12/21/us-news/young-los-angeles-teacher-dies-while-on-cruise-ship/",
   "names": [
@@ -5183,12 +5156,18 @@
     "published": "2026-12-22T18:10:11+00:00",
     "source": "Cruise Hive",
     "trade": true
+   },
+   {
+    "published": "2026-12-22T19:40:23+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
    }
   ],
   "score": 65,
   "sources": [
    "NY Post tag cruises",
-   "Cruise Hive"
+   "Cruise Hive",
+   "NewsBreak: Local News & Alerts"
   ],
   "title": "Adored California elementary school teacher dies on cruise ship after warning from family",
   "topic": "Cruise passenger death investigation",
@@ -16756,14 +16735,15 @@
   "headlines": [
    "Deadly crash shuts down I-610 East Loop northbound lanes past Highway 225, HCSO says",
    "Overturned tanker on IH-45 blocking exit ramp, frontage road lanes at Longstreet, Houston TranStar cameras show",
-   "Overturned Tanker Accident on IH-45"
+   "Overturned Tanker Accident on IH-45",
+   "Boy Recovering After Four Surgeries, Losing Dad And Dog In Wyoming I-80 Wreck"
   ],
   "hot": null,
-  "last_seen": "2026-12-22T20:39:25+00:00",
+  "last_seen": "2026-12-23T01:02:34+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPaFhTVzc3c25aZ0xUWm0xOUNlam5aTlN1UE9iTThEakNzeENXSzVmUlUyeWNsTjNzOHRKdG5VMHhSQXVYUy01U1ZzUkhULVVwTGFEaEFnT09yOWNFWXhrTE0wRVB2Xy1mbFFuLUhOWnFnR21PWFdqUFVYSmlGbTkyandicU5TZEJHSjZNZGRJTjdrQQ?oc=5",
-   "published": "2026-12-22T19:34:08+00:00",
-   "title": "Overturned Tanker Accident on IH-45"
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdlJjdzZvS1YxUkRpWmtPYW5uaE5YZjBqbnVrZURxN1BnbUc0M0ZwZlFISmJ0MS0tX0hiV3o5WUdxQnJicnc0RmFvb2d4YlNsclFHaElHMDZtSDVWMVRkRVBpc2ZZZVZJR0h3R1RHV2RBbnY3b3BVQTBtbGZPdWZqWGk0Z2RyUGFYZ1kydGZJWWhaS1JVUkpNSnY5bThMUDl1Y0xlYjJVT05BWWpJcHI0UDViQnlGRThT?oc=5",
+   "published": "2026-12-23T00:37:00+00:00",
+   "title": "Boy Recovering After Four Surgeries, Losing Dad And Dog In Wyoming I-80 Wreck"
   },
   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPQ3dWUVE0VXVhcVFQS0hLam4zejVKYlMwM08zcTJZd2xkV01sS25Ob3hUWl82WHNhVElmTDhremtZeG85djVPMjViLVlHdGtVd2RhZFhoaE1zVWZ6Y0p6VUQwUkNycEk4VTZGd2IyQ3JSRXdqa1BIZFM5VE8zUXg1Ymw1VUNrWDlxV3lJcG9IT05xYUM0NUlRd3g5eURZZ3poQjVHYnBRWnBlTE9oYzd5cUJuZF9JRlRtNU13Zzd3TkJ6QUFrSHFuQVQyY3gyUzFNQm9lZzdqSlBydkpDTjV0TWxJXzk5aUMzV2tz?oc=5",
   "names": [],
@@ -16783,12 +16763,18 @@
     "published": "2026-12-22T19:34:08+00:00",
     "source": "The Wooley Law Firm",
     "trade": false
+   },
+   {
+    "published": "2026-12-23T00:37:00+00:00",
+    "source": "Cowboy State Daily",
+    "trade": false
    }
   ],
   "score": 30,
   "sources": [
    "ABC13 Houston",
-   "The Wooley Law Firm"
+   "The Wooley Law Firm",
+   "Cowboy State Daily"
   ],
   "title": "Overturned tanker on IH-45 blocking exit ramp, frontage road lanes at Longstreet, Houston TranStar cameras show",
   "topic": "Houston highway crash",
@@ -17413,34 +17399,6 @@
   ],
   "title": "First Alert Traffic: Crash blocks all lanes on I-575 in Cobb County",
   "topic": "Highway crash traffic blockage",
-  "us": true
- },
- "i-64-bridge-crash-indiana-illinois": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -58,
-  "first_seen": "2026-12-16T00:44:15+00:00",
-  "headlines": [
-   "Crash closes I-64 bridge for hours at near Ind./Ill. state line"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-16T00:44:15+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUkVwVUxUdm11QTdnMXFORXRRNVdiTkxubmdpLVhsTjZhVko4dzJyc05WMlRKM0p6aEl1TG4xN0ktanFUbzRXTkpTX0JBQ2VoTUpfS2xQdGtvalZsN25RODdtUHBRVFhZcy13U3dtNFVjakZyVHVIYktnbl9GaGJFcWlTb0xLT1FaZ3BmRTJkTGZJRUlQaWtuMlBGRFJscTZ6a09CUWpoeWlNUTRvcTk5ZVRENEM2aE9r?oc=5",
-   "published": "2026-12-15T11:05:00+00:00",
-   "title": "Crash closes I-64 bridge for hours at near Ind./Ill. state line"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUkVwVUxUdm11QTdnMXFORXRRNVdiTkxubmdpLVhsTjZhVko4dzJyc05WMlRKM0p6aEl1TG4xN0ktanFUbzRXTkpTX0JBQ2VoTUpfS2xQdGtvalZsN25RODdtUHBRVFhZcy13U3dtNFVjakZyVHVIYktnbl9GaGJFcWlTb0xLT1FaZ3BmRTJkTGZJRUlQaWtuMlBGRFJscTZ6a09CUWpoeWlNUTRvcTk5ZVRENEM2aE9r?oc=5",
-  "names": [],
-  "one_line": "A vehicle crash closed an I-64 bridge for hours near the Indiana-Illinois state line.",
-  "recent": [],
-  "score": 0,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Crash closes I-64 bridge for hours at near Ind./Ill. state line",
-  "topic": "I-64 bridge crash near state line",
   "us": true
  },
  "i-64-multi-vehicle-crash": {
@@ -29044,40 +29002,6 @@
   "topic": "Peru Andes mudslide",
   "us": false
  },
- "peter-iredale-wreck-warrenton": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -43,
-  "first_seen": "2026-12-16T00:44:15+00:00",
-  "headlines": [
-   "The Wreck of the Peter Iredale in Warrenton"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-16T00:44:15+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOX3N2MF9wWnd1RWFVaXJVZDM0N2ZORnN6SGFPZExEb1FIQmdjNkQ3U1RLZnV3enlMRnV0RWJVaENsekdDMlJQamhsbldjSXN6dThIWnJxRmJlVHYyeTcyS19hNmlpdjNXUGpGZXQtdm5VZUJVZzUwNGhDUE5zeDhaLU1QT0M5TzhUS19N?oc=5",
-   "published": "2026-12-15T20:22:00+00:00",
-   "title": "The Wreck of the Peter Iredale in Warrenton"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOX3N2MF9wWnd1RWFVaXJVZDM0N2ZORnN6SGFPZExEb1FIQmdjNkQ3U1RLZnV3enlMRnV0RWJVaENsekdDMlJQamhsbldjSXN6dThIWnJxRmJlVHYyeTcyS19hNmlpdjNXUGpGZXQtdm5VZUJVZzUwNGhDUE5zeDhaLU1QT0M5TzhUS19N?oc=5",
-  "names": [],
-  "one_line": "A look at the historical remains of the shipwreck Peter Iredale located in Warrenton, Oregon.",
-  "recent": [
-   {
-    "published": "2026-12-15T20:22:00+00:00",
-    "source": "Atlas Obscura",
-    "trade": false
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "Atlas Obscura"
-  ],
-  "title": "The Wreck of the Peter Iredale in Warrenton",
-  "topic": "Historical wreck of the Peter Iredale",
-  "us": true
- },
  "philadelphia-firefighter-wrong-home-shooting": {
   "alerted": null,
   "big_sent": false,
@@ -37186,18 +37110,20 @@
   "headlines": [
    "Titanic will still hit the iceberg",
    "Titanic will still hit the iceberg",
-   "He Played the Titanic's Captain, Then Dove to the Wreck"
+   "He Played the Titanic's Captain, Then Dove to the Wreck",
+   "Someone Added ‘Titanic’ Music To Patrick Mahomes Getting Absolutely DESTROYED & It's Pure Comedy [VIDEO]"
   ],
   "hot": null,
-  "last_seen": "2026-12-23T00:23:45+00:00",
+  "last_seen": "2026-12-23T01:02:34+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTTFUTDNMZV9mWGhmMU9qelFsai12ajVvRDhKOG9mUHNNUUlJMUhQaXBCSFNkcXRwMFUzXzk0N2JQZ0YzTEVOYUFQM3F1NHltMHFGU09aVUpuSHVuTThvVDVZVTVwWmpJeWFZaV9SZVZ6VHVsQU12UElZX1l0TFdBV3B1VHA5VEt5NnpIaWVHRnBWVTdvUWdablpYT2d2b2VUeDVfdjk5WVBlQlhYTnc?oc=5",
-   "published": "2026-12-22T21:11:48+00:00",
-   "title": "He Played the Titanic's Captain, Then Dove to the Wreck"
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRFZIcE9XNEFNUE9DSTVMV1hHV25pZTljZDdvWk1kS3l0UTFXdENRUU9GSlVYMG1oTjlEYk5WYnNWMFdDTy1sQjNpSUtuZnBCTmlVbWprWUV0UWVUWFp4clZ0OVJLUEhGeWNzemx2WmtxQkd0cXNsMmpPeVpldGprekJjZm5UcnB2dFhtVnVjS3o2WVZOSEZReXFhTQ?oc=5",
+   "published": "2026-12-23T00:50:00+00:00",
+   "title": "Someone Added ‘Titanic’ Music To Patrick Mahomes Getting Absolutely DESTROYED & It's Pure Comedy [VIDEO]"
   },
   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTTFUTDNMZV9mWGhmMU9qelFsai12ajVvRDhKOG9mUHNNUUlJMUhQaXBCSFNkcXRwMFUzXzk0N2JQZ0YzTEVOYUFQM3F1NHltMHFGU09aVUpuSHVuTThvVDVZVTVwWmpJeWFZaV9SZVZ6VHVsQU12UElZX1l0TFdBV3B1VHA5VEt5NnpIaWVHRnBWVTdvUWdablpYT2d2b2VUeDVfdjk5WVBlQlhYTnc?oc=5",
   "names": [
-   "Titanic"
+   "Titanic",
+   "Patrick Mahomes"
   ],
   "one_line": "An actor who portrayed the Titanic's captain discusses his experience diving to the famous shipwreck.",
   "recent": [
@@ -37215,12 +37141,18 @@
     "published": "2026-12-22T21:11:48+00:00",
     "source": "iHeart",
     "trade": false
+   },
+   {
+    "published": "2026-12-23T00:50:00+00:00",
+    "source": "TotalProSports",
+    "trade": false
    }
   ],
   "score": 30,
   "sources": [
    "Murray Pioneer",
-   "iHeart"
+   "iHeart",
+   "TotalProSports"
   ],
   "title": "He Played the Titanic's Captain, Then Dove to the Wreck",
   "topic": "Titanic historical reference",
@@ -40758,40 +40690,6 @@
   "topic": "Water rescue near Williamsburg Bridge",
   "us": true
  },
- "wilson-county-highway-109-crash": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -58,
-  "first_seen": "2026-12-16T00:44:15+00:00",
-  "headlines": [
-   "Highway 109 reopens in Wilson County after crash"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-16T00:44:15+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPanNLX2E2bjVvNW8zSkVXdnRWbktqdDdJSC0zUUJzcHRFSmhqZGVQekVpY01zS080RENFbldheWltQVFzSUVDaWdoNWFGaGJDTXNvckxZbWxCblZtNGdFYk5EbHZfaHhXQllQTDlfa2FTSnE4S25kb3F4WUlKOV9YNXozcWdGM25tOWNpLXljOE44UVVPeXc0UGMxeDJTX1dLZVN2alNVV0thdEhk?oc=5",
-   "published": "2026-12-15T21:50:57+00:00",
-   "title": "Highway 109 reopens in Wilson County after crash"
-  },
-  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPanNLX2E2bjVvNW8zSkVXdnRWbktqdDdJSC0zUUJzcHRFSmhqZGVQekVpY01zS080RENFbldheWltQVFzSUVDaWdoNWFGaGJDTXNvckxZbWxCblZtNGdFYk5EbHZfaHhXQllQTDlfa2FTSnE4S25kb3F4WUlKOV9YNXozcWdGM25tOWNpLXljOE44UVVPeXc0UGMxeDJTX1dLZVN2alNVV0thdEhk?oc=5",
-  "names": [],
-  "one_line": "Highway 109 in Wilson County reopened following a vehicle crash.",
-  "recent": [
-   {
-    "published": "2026-12-15T21:50:57+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 0,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Highway 109 reopens in Wilson County after crash",
-  "topic": "Highway 109 crash in Wilson County",
-  "us": true
- },
  "wilson-sons-ws-canopus-tugboat-delivery": {
   "alerted": null,
   "big_sent": false,
@@ -41496,32 +41394,39 @@
   "first_seen": "2026-12-22T13:09:34+00:00",
   "headlines": [
    "The biggest yacht deliveries to look out for in 2027",
-   "Sanlorenzo's 74Steel superyacht Virtuosity delivered and joins charter fleet"
+   "Sanlorenzo's 74Steel superyacht Virtuosity delivered and joins charter fleet",
+   "$15 million floating lounge arrives at The Mantaray"
   ],
   "hot": null,
-  "last_seen": "2026-12-22T16:34:49+00:00",
+  "last_seen": "2026-12-23T01:02:34+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQOE5kc3VPVkw5WVB3WTFRT2t3a2VUbWhIQmF5SFZBRkx3bHg2TWtHdHVNdU5DS002dGQtZUZoZnV1bEZGUnd2ZVk1VGp5QjBtN1lnOVVQaGlTaUV0VG5DLU1xX0xqbl9lZE1oSlBmZEo2a3pZaDZkcklUcmhIcmdkRU1OVnlTbWpyUHpCYk11WnkzWWg0NXdlc2Y2cDBNdm5rSVZBNnJvbw?oc=5",
-   "published": "2026-12-22T16:26:15+00:00",
-   "title": "Sanlorenzo's 74Steel superyacht Virtuosity delivered and joins charter fleet"
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcTl0VFg3WnJmMWgzUEZvVThyT0wtNm5uSDMtWVdYN3UwZWRNMWpJUFdnV01JY2JkYk02UDZVS0lPTkl3ZzlqY2pHMWxNQWs2OHlLZ21faG1pLVVsYXZGS2ZmYWhZQmszbFp3M2FSbGlxVlNVemtIVlNfd3VrM3NnTnExbmZ3RXhVLWxvdUszWjNDTGRIQ0R1T0hSV0lpZw?oc=5",
+   "published": "2026-12-22T20:03:19+00:00",
+   "title": "$15 million floating lounge arrives at The Mantaray"
   },
-  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQX3EzTmFVOFVDWEZWT2tucDZwb1lfck01bGY1M1hQZzRCMkk4VlMyVDdBaVF1cXFoSmNPbG83bDJUQ1c2cEdnaDZRM3BoWUdiSU5vTzgtR0FnM3IxNWZvUkVqSEZ4WmYyNGM4bG9aM1ZmS1ZjbzlZQlotTFY1SEFWMFpZbWliODl0RWhjOFRGUkVzWWs?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcTl0VFg3WnJmMWgzUEZvVThyT0wtNm5uSDMtWVdYN3UwZWRNMWpJUFdnV01JY2JkYk02UDZVS0lPTkl3ZzlqY2pHMWxNQWs2OHlLZ21faG1pLVVsYXZGS2ZmYWhZQmszbFp3M2FSbGlxVlNVemtIVlNfd3VrM3NnTnExbmZ3RXhVLWxvdUszWjNDTGRIQ0R1T0hSV0lpZw?oc=5",
   "names": [
    "Virtuosity"
   ],
-  "one_line": "A preview of the major superyacht deliveries expected in 2027.",
+  "one_line": "A new floating lounge structure has arrived at The Mantaray.",
   "recent": [
    {
     "published": "2026-12-22T16:26:15+00:00",
     "source": "BOAT International",
     "trade": false
+   },
+   {
+    "published": "2026-12-22T20:03:19+00:00",
+    "source": "Marine Business News",
+    "trade": false
    }
   ],
-  "score": 20,
+  "score": 30,
   "sources": [
-   "BOAT International"
+   "BOAT International",
+   "Marine Business News"
   ],
-  "title": "The biggest yacht deliveries to look out for in 2027",
+  "title": "$15 million floating lounge arrives at The Mantaray",
   "topic": "2027 yacht deliveries",
   "us": false
  },
