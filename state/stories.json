@@ -7381,35 +7381,30 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-23T16:30:14+00:00",
+  "brk_at": "2026-12-23T23:49:36+00:00",
   "brk_score": 65,
   "checked_old": null,
   "eff": 65,
   "first_seen": "2026-12-22T07:46:35+00:00",
   "headlines": [
-   "U.S. Coast Guard locates man reported missing on boat in Dulac",
-   "Young San Diego surfer goes missing off Sunset Cliffs Saturday morning",
    "How The Coast Guard Rescues Fishermen In The Bering Sea",
    "State officials rescue victims of human trafficking from Felipe Carrillo Puerto",
    "Chopper6 is on the scene of an overturned boat in the Florida Everglades.\n\nTwo people were seen stranded on top of the boat as it floated in the murky waters of the Everglades.\n\n#florida #boat #everglades #chopper",
-   "Fisherman rescued by St. Tammany deputies after boat capsizes"
+   "Fisherman rescued by St. Tammany deputies after boat capsizes",
+   "Border Patrol agent injured while apprehending alleged maritime smugglers in La Jolla",
+   "Missing visitor found after police, CICG search"
   ],
   "hot": null,
-  "last_seen": "2026-12-23T17:28:39+00:00",
+  "last_seen": "2026-12-23T23:49:36+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTmJ3Nm9MSUsyWEl5Y0NmdzVDbTJpNEJUZkZ6TUp3VXNQdThDZE5pZ3pvLWoyUmxCeG96R0ROcmt2c1BvUnlGTWpGcndkQlBoMkp6ODd4RUdxMnFuV25SRmtfT0xjMUI2SXpUQkhYcVJfYzVhM2hiMUtCRTNwcVcxMG5DUldDOEF1Z1FNNEtEUTVUSWdkSzZmNWRHVEVnVUpYTHdXSG1FNFBQRVk3TU9NVi1ZOTlqVG15amxz?oc=5",
-   "published": "2026-12-23T16:26:16+00:00",
-   "title": "State officials rescue victims of human trafficking from Felipe Carrillo Puerto"
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNMHo1Zkh3eXVNMVctQzRjQi1ZU05ZZEUzRVBpWW5pN0xhQTRpSm9XUGVxSS12UWJMcnFob2J2X1F0WFFUaUNwd3NQTzNRUy1IcEJRZHphWFpyeGc0Tl9uQVU2ZjhmQVlaMWdTWG1EVThkdVB1YzRIVllvalpoTmU1S0lKOTlYMGRpbWdMLU9DN3NvWHZOY0x5ZkwyYzBIb2VRN0ZtZTgzLUFKNXkxemt4eTZDRzlVdUZReHN3LVIzNmxzSEU5ZUHSAcsBQVVfeXFMTlV0TTVLMDNMWnZJMlFudGxEbUhKLXpQSE9ad1lKOGhsY2tGNEJ4eVhSd3RzZVdGZ2k5d2tFbl9FcFdzV1d2aVZ6S1ZzUWFfaXFqQlhjOGpRdDdjU093NGlwMEFxcHYtREhGQlA1MURjM0xSYmVuZm0wSDhnT2lDdHVzNzEyeWNuZlNOOUVaTFNwWURfZmcwR1dYbjgteVZfU0hzM2xEQlpCUGFUcDlobmRWMF9UbnVsZGE3RDRkR2FfbFp1U3pJYVhaOUk?oc=5",
+   "published": "2026-12-23T22:29:08+00:00",
+   "title": "Border Patrol agent injured while apprehending alleged maritime smugglers in La Jolla"
   },
   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZkFPM2l3UVBzd1dnMFM2ZDlZSG5EYWNBTDVGdm1BV2wzUlFaWTFjWVFYZ0oycnEzRXV3cjhrWUFjZmRhZTdwNDZfSWcyOFpka0VaWlViaVBYeGpYS1RCOW1rMFpOb3pURktBQzNJX2ExSU1UTjFaRVlXWWZWblBMT2h2Ml84cjFWRGtsYnA1Vkd6QkVSNFVkOVV4clA0dE9XRmtfcHFQSG1OZw?oc=5",
   "names": [],
   "one_line": "The U.S. Coast Guard successfully located a man reported missing on a boat in Dulac.",
   "recent": [
-   {
-    "published": "2026-12-23T10:30:00+00:00",
-    "source": "WorldAtlas",
-    "trade": false
-   },
    {
     "published": "2026-12-23T16:26:16+00:00",
     "source": "Riviera Maya News",
@@ -7419,6 +7414,16 @@
     "published": "2026-12-23T16:14:52+00:00",
     "source": "Facebook",
     "trade": false
+   },
+   {
+    "published": "2026-12-23T22:29:08+00:00",
+    "source": "FOX 5 San Diego & KUSI News",
+    "trade": false
+   },
+   {
+    "published": "2026-12-23T14:36:08+00:00",
+    "source": "Cayman News Service",
+    "trade": false
    }
   ],
   "score": 65,
@@ -7426,7 +7431,9 @@
    "NewsBreak: Local News & Alerts",
    "WorldAtlas",
    "Riviera Maya News",
-   "Facebook"
+   "Facebook",
+   "FOX 5 San Diego & KUSI News",
+   "Cayman News Service"
   ],
   "title": "U.S. Coast Guard locates man reported missing on boat in Dulac",
   "topic": "Coast Guard search operation",
@@ -9211,22 +9218,24 @@
   "eff": 20,
   "first_seen": "2026-12-22T21:32:23+00:00",
   "headlines": [
-   "Oakland",
-   "Feds raid and seize Playa del Carmen stores selling marijuana vapes",
    "This Florida Port Just Broke A Cruise Record No Port Ever Had, And No. 2 Is Right Next Door",
    "Morning Headlines: December 23",
    "Japan’s Antarctic research vessel berths off Showa Station",
-   "Tampa Bay 28 Evening News, Dec 22"
+   "Tampa Bay 28 Evening News, Dec 22",
+   "PM Modi Meets Captain Smit Machchhar, Praises His Courage",
+   "France faces drug ‘crisis’ amid record cocaine seizures"
   ],
   "hot": null,
-  "last_seen": "2026-12-23T22:41:18+00:00",
+  "last_seen": "2026-12-23T23:49:36+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZHJVRGI4bURxR0xhNzEyTWtHcUE4VzhTWnBuRVFPb3MtMHdodFRfQ2s3TFJJSk9uN2g5QWdYc0dnVXN1UXBGUHNnQUEzRXEwcWZGTmdiMlowa0x0cWFGeURkOFVpVkVqTW9yUGxMQXI5V2szbUlBUEdUTkdveFhrU3dGeTcydnhraHFjaHpvZ2w0cjZ3eE1yMXFSREcwb1k3aVc0VnBqb0w5cE16?oc=5",
-   "published": "2026-12-23T19:09:22+00:00",
-   "title": "This Florida Port Just Broke A Cruise Record No Port Ever Had, And No. 2 Is Right Next Door"
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUUVvTFNGMU5hamZDdXh1NUxrQlk0OVF2aU9ZRmJ2azRCYkV4NmNkSVpzaHQxSFVTT3A0SUNXaFFScWdmcEdUNXVDYTROZ01PdzV5dVAtM0JSazdPWEdnVXk0cFpVaGJvcXN3WGExNzZqMG9DWHNZX0N4VEdLSUc0d25Zb3lESnRtV0V4OQ?oc=5",
+   "published": "2026-12-23T22:03:16+00:00",
+   "title": "France faces drug ‘crisis’ amid record cocaine seizures"
   },
   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVmVCNFNZWVRPdmtXWXlOZ0pXUVNZTUhva3dDZk9QQ0tzY09KNkhFdjlzbHhZMVJNa3g2TWQ3ZnhHRDIwWFhLRXYtaWhXM3pncENvSDNxWnpZX3F0NTl4M1VPanhSSmI2V0dxUjVrblZxcGNRMHVlTWtWV01yMTQ0cHYzeFdBVEhEbmc?oc=5",
-  "names": [],
+  "names": [
+   "Smit Machchhar"
+  ],
   "one_line": "A daily summary of news headlines for December 23.",
   "recent": [
    {
@@ -9243,6 +9252,16 @@
     "published": "2026-12-23T13:17:38+00:00",
     "source": "NewsBreak: Local News & Alerts",
     "trade": false
+   },
+   {
+    "published": "2026-12-23T21:57:17+00:00",
+    "source": "Global Governance News",
+    "trade": false
+   },
+   {
+    "published": "2026-12-23T22:03:16+00:00",
+    "source": "Borneo Bulletin",
+    "trade": false
    }
   ],
   "score": 30,
@@ -9253,7 +9272,9 @@
    "ABC7 Bay Area",
    "Riviera Maya News",
    "TheTravel",
-   "The Japan Times"
+   "The Japan Times",
+   "Global Governance News",
+   "Borneo Bulletin"
   ],
   "title": "Morning Headlines: December 23",
   "topic": "Daily news summary",
@@ -13178,36 +13199,40 @@
  "greek-wreck-archaeology": {
   "alerted": null,
   "big_sent": false,
-  "breaking": false,
+  "breaking": true,
+  "brk_at": "2026-12-23T23:49:36+00:00",
+  "brk_score": 45,
   "eff": 35,
   "first_seen": "2026-12-22T07:46:35+00:00",
   "headlines": [
    "Underwater archaeologists surveyed a Greek wreck; the 2,400-year-old cargo holds up to 650 amphorae from 2,400 years ago | World News",
-   "Sunken Remains of an Ancient Settlement Discovered Beneath the Mediterranean Sea Reveal Clues to the Bronze Age"
+   "Sunken Remains of an Ancient Settlement Discovered Beneath the Mediterranean Sea Reveal Clues to the Bronze Age",
+   "Shipwreck believed to be the world's oldest discovered off the coast of Turkey"
   ],
   "hot": null,
-  "last_seen": "2026-12-22T20:39:25+00:00",
+  "last_seen": "2026-12-23T23:49:36+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPUE9JRk1WZk54bjdGWF9TSWFodGp4d0s0Z3BnbHg2SDh6a0U2ZUN4Z2E0cWlJcmkyR2hOcEpsYlF2Z3dybXl3MlN6eDNMUDVTVDcySnkxRDNhMHdUWTNDNHFSeWdVTmU1bjhOQXB2Q00tLVRaTEMtNlhOa0toTXNnX091SlRtVVFwOUZMelNSbmVXRktuVmVienZObmdsWUNaUVpKUmQ2bHhmT1U3QWFIRFBheGdQN1doUnN6SDdBaU42d2FHZmllMVBxM2FuLW1yTzRMZ3Y0bkFSdWY3UHZPSnB2Wjk?oc=5",
-   "published": "2026-12-22T20:02:09+00:00",
-   "title": "Sunken Remains of an Ancient Settlement Discovered Beneath the Mediterranean Sea Reveal Clues to the Bronze Age"
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZTZLdkNZbHM3UUNndHNFbUJRM3Z1WnZuaVJId1NfVzkzaU9XSVl3ZWd1QWt5ZE96UGdXd29zYWh5RGlnVHZfSjRmYnRzOTJwZVFSVGNNaDRhTmt6M056RjZHTm5SX0FHX0ZpVlBST01oVHBwNXBfVndCUVNRZmRoamFYY3VSblBwOW1NUzVKRDJxUjlrOEJTV0EwdU1JYzZTV2VxaXR0T2J5eUNRVlZMS1B4NNIBuAFBVV95cUxPQzRuSkE2cGx1NDVOUkQyeUh4QzVTOVdPT0hWNVhVOWNpRVJ6bmZZbEl5UHZOYmNqbzhwVE1GOE96SzZJSjNTM1R1dGVpNFlXOVZFaGFKM29zbFp1eVdYRHRsRnQ4NlpsTy15U3hUTUpBQmpYdkp5d3J5UXBVaFN3NmFUdjEteEJWOGNaX1BuTGk3bTN1ZnVQa3p3V1hoN1FfdzFDMlUyQWtqci1GbTRMaEtlR3VFOENo?oc=5",
+   "published": "2026-12-23T18:20:00+00:00",
+   "title": "Shipwreck believed to be the world's oldest discovered off the coast of Turkey"
   },
-  "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPQmUxYzZPX0pXS3VvNTRBNV9uOHp3QjlYcWM3S2hZQWZPUHE2Ykd3V1NhemFEYWtnbHhMMFoweHVIN19yLWl5T3p3d1k5RVVzc1R2WmVBeWtndVo3eWdEXzZieldpWU1MMXF4ZUhnQnY4VDVLOXg1V25qUWVDSU9ib3VabFJNbjFtVjJjeTQzQW00bUUwRzVtaDdkSkR3SmUyS1R4dFQ4Um91dVZxQUNPMWFDbGxiQ0h1ZWlfVFVJN3Vud01EVktzZFUzWWhVbmlCV3E5UmJCMUhlQ2dmUE1DYTF3YmNOMWh4MDc5dXJGSjZCWHhyS2g3YnF0dGpuTHNsNDJ2Vk9nLUxFUVZOLUdJ0gGUAkFVX3lxTE5yTjA1UU5KX01WY2dkTktPNWNPR196ejgxTGh6Q3R1aE15OU9fUG1SdUVBVEZBSnJtdjdGbWlmeXI3bTRKbTQ1cXIzeWtBdXhwSXB3SGJuZkZPOHRqU3ZUaWIyTDFUZU1NcnZlbHIzd0U2VXdIZUFsYnJmemJZeTdJWGtydHdiczU2WkJfNmRNcUpIY2tMNTFmYjljUlU3NzZLS1F6MG5WM195TGhXSFNKN28xWFNjeWZocnM4R2FITENiYTNHYlhYRVJKa0V1OXY0ZXVWOTZPall0bkgyV3lFNGpxcDB5OS0yNjhxOC1uQ0NWMW03R0Z2M0xJSDVXM0NPN2JraEdGMlgxaVJ4bHJtRU5pVg?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZTZLdkNZbHM3UUNndHNFbUJRM3Z1WnZuaVJId1NfVzkzaU9XSVl3ZWd1QWt5ZE96UGdXd29zYWh5RGlnVHZfSjRmYnRzOTJwZVFSVGNNaDRhTmt6M056RjZHTm5SX0FHX0ZpVlBST01oVHBwNXBfVndCUVNRZmRoamFYY3VSblBwOW1NUzVKRDJxUjlrOEJTV0EwdU1JYzZTV2VxaXR0T2J5eUNRVlZMS1B4NNIBuAFBVV95cUxPQzRuSkE2cGx1NDVOUkQyeUh4QzVTOVdPT0hWNVhVOWNpRVJ6bmZZbEl5UHZOYmNqbzhwVE1GOE96SzZJSjNTM1R1dGVpNFlXOVZFaGFKM29zbFp1eVdYRHRsRnQ4NlpsTy15U3hUTUpBQmpYdkp5d3J5UXBVaFN3NmFUdjEteEJWOGNaX1BuTGk3bTN1ZnVQa3p3V1hoN1FfdzFDMlUyQWtqci1GbTRMaEtlR3VFOENo?oc=5",
   "names": [],
-  "one_line": "Archaeologists have surveyed a 2,400-year-old Greek shipwreck containing hundreds of amphorae.",
+  "one_line": "The world's oldest shipwreck has been discovered off the coast of Turkey.",
   "recent": [
    {
-    "published": "2026-12-22T20:02:09+00:00",
-    "source": "Discover Magazine",
+    "published": "2026-12-23T18:20:00+00:00",
+    "source": "ABC News - Breaking News, Latest News and Videos",
     "trade": false
    }
   ],
-  "score": 35,
+  "score": 45,
   "sources": [
    "Hindustan Times",
-   "Discover Magazine"
+   "Discover Magazine",
+   "ABC News - Breaking News, Latest News and Videos"
   ],
-  "title": "Underwater archaeologists surveyed a Greek wreck; the 2,400-year-old cargo holds up to 650 amphorae from 2,400 years ago | World News",
+  "title": "Shipwreck believed to be the world's oldest discovered off the coast of Turkey",
   "topic": "Ancient shipwreck discovery",
   "us": false
  },
@@ -14744,42 +14769,6 @@
   "title": "A quake recording magnitude 7.2 shakes eastern Hokkaido, Japan's weather agency says",
   "topic": "Hokkaido magnitude 7.2 earthquake",
   "us": false
- },
- "holiday-flotilla-boat-sinks": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-16T23:39:55+00:00",
-  "brk_score": 45,
-  "eff": -13,
-  "first_seen": "2026-12-16T23:39:55+00:00",
-  "headlines": [
-   "Couple faces thousands in repairs after holiday flotilla boat sinks"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-16T23:39:55+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZ0I1NW8xcVJGSHhYVjdXRENfVnhPNXEzM1dZTTVIWk9vUk9WaDVJLUdQMmV5NXdYY3ZSZG1xM184WU1CaXRNZUk1MVlvZVlZd0l3S2hBSV83Q05iY0tuWEZLUkNIM1dFYkd1TllBUGIwLWwyMVpmWno3b3plR1cwU1c1enJTVE1BUmxQdTJnTm9fcWRldkdj?oc=5",
-   "published": "2026-12-16T23:14:02+00:00",
-   "title": "Couple faces thousands in repairs after holiday flotilla boat sinks"
-  },
-  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZ0I1NW8xcVJGSHhYVjdXRENfVnhPNXEzM1dZTTVIWk9vUk9WaDVJLUdQMmV5NXdYY3ZSZG1xM184WU1CaXRNZUk1MVlvZVlZd0l3S2hBSV83Q05iY0tuWEZLUkNIM1dFYkd1TllBUGIwLWwyMVpmWno3b3plR1cwU1c1enJTVE1BUmxQdTJnTm9fcWRldkdj?oc=5",
-  "names": [],
-  "one_line": "A couple faces thousands of dollars in repairs after their boat sank during a holiday flotilla.",
-  "recent": [
-   {
-    "published": "2026-12-16T23:14:02+00:00",
-    "source": "WWAYTV3",
-    "trade": false
-   }
-  ],
-  "score": 45,
-  "sources": [
-   "WWAYTV3"
-  ],
-  "title": "Couple faces thousands in repairs after holiday flotilla boat sinks",
-  "topic": "Holiday flotilla boat sinks",
-  "us": true
  },
  "holland-america-european-cruises-2028": {
   "alerted": null,
@@ -28238,55 +28227,6 @@
   "topic": "Royal Caribbean and Celebrity shared design",
   "us": true
  },
- "royal-caribbean-passenger-overboard-footage": {
-  "alerted": "2026-12-06T23:13:14+00:00",
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-16T23:39:55+00:00",
-  "brk_score": 90,
-  "eff": 32,
-  "first_seen": "2026-12-03T14:12:16+00:00",
-  "headlines": [
-   "Royal Caribbean Refuses to Show Wife Footage of Husband Going Overboard",
-   "Wife of Man Presumed Dead After Falling Overboard on Royal Caribbean Cruise Seeks Answers",
-   "CCTV mystery as cruise passenger vanishes",
-   "Man goes to cruise room, never seen again",
-   "Video shows dad of two plunging off ship but Royal Caribbean 'won't show widow'",
-   "Search begins for passenger reported overboard from cruise ship"
-  ],
-  "hot": "royal-caribbean-passenger-overboard-footage",
-  "last_seen": "2026-12-16T23:39:55+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNRFQ1RHFZM0RSR21XeW9CdlNqUktXT0U1bzBlTC1sRkxBbnVwS25ISWtfdWM0WkM3RXcyN1BYaXlUaG5ySVdGZGQ1VjBVUXV2a3I1MEZ4ZUNWem5TNXhrWWpvYkNvSUVCaG9KajQ2M1MxRE5aYW9kdlItX3BkcEZMajF6QjBhVmI3VW1IbmhZdEpYQnVTWjM2TVJidlV5S0lnSmMxcVdHQnB0WXhXbE1JY1h0N2VwdkJfUXRQNFpBUERqUENzMmxOSW5tbjJHU1Q2cU8wVUpiS3l5TFFQWE9mZ01HUm1jVmFXU0cw?oc=5",
-   "published": "2026-12-16T23:21:24+00:00",
-   "title": "Search begins for passenger reported overboard from cruise ship"
-  },
-  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUXlNR1AzcEQtX1NLcG5SdW1kbFBJSDVsZVdWUkItdGFhVkQ3RVJxcVhfbW9kY1JIVFB3SXBUbVhKY2VPUVNaNEdGSlRUbFAtdWRfVGk4V1dKSFdtMG5ocTJtX0U2a2Flbk5ZX0pCNkNqS2s5Z2I4RERtRENlRThuMDAwajVnNkpYckJNM0ktX0dESFJLTk5rMFZLZkFyVDhSYnE1bXJ1YTg4T1ZRdlF3a0FLVzBaTVZiQWpzaTNB?oc=5",
-  "names": [],
-  "one_line": "A cruise passenger plunged overboard from an eighth-floor balcony.",
-  "recent": [
-   {
-    "published": "2026-12-16T23:21:24+00:00",
-    "source": "NZ Herald",
-    "trade": false
-   }
-  ],
-  "score": 90,
-  "sources": [
-   "Royal Caribbean Blog",
-   "NewsBreak: Local News & Alerts",
-   "Cruise Law News",
-   "SSBCrack",
-   "The Daily Telegraph",
-   "News.com.au",
-   "The Sun",
-   "NZ Herald"
-  ],
-  "started": "2026-09-20T07:00:00+00:00",
-  "title": "Cruise Passenger Plunges Overboard From Eighth-Floor Balcony",
-  "topic": "Cruise passenger overboard footage",
-  "us": true
- },
  "royal-caribbean-stowaway-owl": {
   "alerted": null,
   "big_sent": false,
@@ -30928,40 +30868,6 @@
   "topic": "Multi-vehicle collision South Carolina",
   "us": true
  },
- "south-toledo-shooting-guilty-plea": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -48,
-  "first_seen": "2026-12-16T23:39:55+00:00",
-  "headlines": [
-   "Man pleads guilty to murder in shooting that killed car passenger in South Toledo"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-16T23:39:55+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNRjNKTlcxOWR5d2wwNzBHSEJfaUN5Ri1DMzRuU050alBzVVJ2emVMOVF1MXJBOEV0cGtFSURxYTlPc0tZVktjdW5TSnREazZKUlpMYkNpYXlsbjExWi0zQW96djJnTi1OTTdBakxhd0VFMDk2aVNsc1Z4SzlzRHZkbEhNSjZmX3ZwSU9NOGtQM1RjdjFtbW1SVWRfQkdTRUZlVDM0c3VaR21CcVhpVVlZR2ZaejhnMmQwWjBPREkySjVVMklmSVpRemtDVUZfdXpuMTljd1lB?oc=5",
-   "published": "2026-12-16T22:32:14+00:00",
-   "title": "Man pleads guilty to murder in shooting that killed car passenger in South Toledo"
-  },
-  "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNRjNKTlcxOWR5d2wwNzBHSEJfaUN5Ri1DMzRuU050alBzVVJ2emVMOVF1MXJBOEV0cGtFSURxYTlPc0tZVktjdW5TSnREazZKUlpMYkNpYXlsbjExWi0zQW96djJnTi1OTTdBakxhd0VFMDk2aVNsc1Z4SzlzRHZkbEhNSjZmX3ZwSU9NOGtQM1RjdjFtbW1SVWRfQkdTRUZlVDM0c3VaR21CcVhpVVlZR2ZaejhnMmQwWjBPREkySjVVMklmSVpRemtDVUZfdXpuMTljd1lB?oc=5",
-  "names": [],
-  "one_line": "A man pleaded guilty to murder in a shooting that killed a car passenger in South Toledo.",
-  "recent": [
-   {
-    "published": "2026-12-16T22:32:14+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Man pleads guilty to murder in shooting that killed car passenger in South Toledo",
-  "topic": "South Toledo shooting murder plea",
-  "us": true
- },
  "south-windsor-rollover-crash": {
   "alerted": null,
   "big_sent": false,
@@ -31649,40 +31555,6 @@
   ],
   "title": "Manuel Hernandez pleads guilty in boat capsizing that killed woman, baby",
   "topic": "Statue of Liberty capsizing",
-  "us": true
- },
- "steamship-authority-ferry-grounding": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -8,
-  "first_seen": "2026-12-16T23:39:55+00:00",
-  "headlines": [
-   "Repairs to Steamship Authority ferry will cost more than $300,000 after running aground"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-16T23:39:55+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObDM0UE1WUm04Tk80WDlZMTdHTWVacG1DdEJCbUJXYkVGM3B5bTYwb0R2S0RGdGNvTnlORTBfR2VMQnJEQ3BGbEp1dktnRGN4OUttVURiZFQ3RjBfMWtyazRWdWhQWWVZRG4yTXdpN2RQUkdxTlFfSTJPb0RwTkJqZ3BaSUlyeDNETWd1cldpM0MyZnZzbkRNdk9MaU95OXZqVkUxRi1rSUw2cUtHZWctYll2TFdHczk4ZVJSa2dvOVQ?oc=5",
-   "published": "2026-12-16T23:25:00+00:00",
-   "title": "Repairs to Steamship Authority ferry will cost more than $300,000 after running aground"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObDM0UE1WUm04Tk80WDlZMTdHTWVacG1DdEJCbUJXYkVGM3B5bTYwb0R2S0RGdGNvTnlORTBfR2VMQnJEQ3BGbEp1dktnRGN4OUttVURiZFQ3RjBfMWtyazRWdWhQWWVZRG4yTXdpN2RQUkdxTlFfSTJPb0RwTkJqZ3BaSUlyeDNETWd1cldpM0MyZnZzbkRNdk9MaU95OXZqVkUxRi1rSUw2cUtHZWctYll2TFdHczk4ZVJSa2dvOVQ?oc=5",
-  "names": [],
-  "one_line": "Repairs to a Steamship Authority ferry will cost over $300,000 after running aground.",
-  "recent": [
-   {
-    "published": "2026-12-16T23:25:00+00:00",
-    "source": "CBS News",
-    "trade": false
-   }
-  ],
-  "score": 50,
-  "sources": [
-   "CBS News"
-  ],
-  "title": "Repairs to Steamship Authority ferry will cost more than $300,000 after running aground",
-  "topic": "Steamship Authority ferry grounding repairs",
   "us": true
  },
  "steilacoom-speeding-boat-crashes-rocks": {

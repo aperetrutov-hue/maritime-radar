@@ -1,5 +1,5 @@
 {
- "ai_calls": 17,
+ "ai_calls": 21,
  "alerts": [],
  "blocked": [
   {
@@ -144,6 +144,41 @@
    "score": 40,
    "story": "king-tide-ferry-impact",
    "title": "Ferry routes impact by King Tides",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "daily-news-roundup",
+   "title": "PM Modi Meets Captain Smit Machchhar, Praises His Courage",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "greek-wreck-archaeology",
+   "title": "Shipwreck believed to be the world's oldest discovered off the coast of Turkey",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "daily-news-roundup",
+   "title": "France faces drug ‘crisis’ amid record cocaine seizures",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "coast-guard-missing-person-search",
+   "title": "Border Patrol agent injured while apprehending alleged maritime smugglers in La Jolla",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 40,
+   "story": "coast-guard-missing-person-search",
+   "title": "Missing visitor found after police, CICG search",
    "us": true
   }
  ],
