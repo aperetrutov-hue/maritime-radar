@@ -1,5 +1,5 @@
 {
- "ai_calls": 155,
+ "ai_calls": 156,
  "alerts": [],
  "blocked": [
   {
@@ -201,6 +201,16 @@
    "conf": 80,
    "reason": "Strategic analysis of war infrastructure",
    "title": "The Damn Dams That Could End Russia"
+  },
+  {
+   "conf": 80,
+   "reason": "Arms deal investigation",
+   "title": "UK, France Close Thales Bribery Probe Over Indonesia Arms Deal"
+  },
+  {
+   "conf": 90,
+   "reason": "US military interdiction of drug smuggling vessels",
+   "title": "US Coast Guard Seizes Nearly 12,500 Pounds of Cocaine and Detains Three Suspects in Eastern Pacific Interdiction"
   }
  ],
  "items": [
@@ -1112,6 +1122,27 @@
    "score": 30,
    "story": "maritime-safety-lessons",
    "title": "Britannia Club: Safe use of portable ladders requires careful risk assessment",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "road-collision-pillion-rider",
+   "title": "Woman pillion rider dies in collision with a truck, male rider found dead on railway track",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "carmel-storm-scams",
+   "title": "Del Mar-Carmel Valley Homeowners Warned About Storm Repair Scams",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "cruise-charity-gifts",
+   "title": "Carnival Crew Help Bring 400 Christmas Gifts to Children in Vanuatu and New Caledonia",
    "us": false
   }
  ],
