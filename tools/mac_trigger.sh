@@ -5,6 +5,9 @@
 #  - GitHub's timer works for 24 h in a row  -> one Telegram note, then this trigger removes itself.
 #  - A run cannot be started 3 times in a row, or 3 runs in a row fail -> one Telegram note (once per problem).
 REPO=aperetrutov-hue/maritime-radar
+# 2026-12-23: is the radar still judging news? A silent radar can save to GitHub and end green, so the runs do not show it.
+# Writes tools/guard/out/silence.json (and silence_log.txt); the night shift reads it. Never sends anything to Telegram.
+/usr/bin/python3 -I "$(dirname "$0")/guard/radar_guard.py" silence 2>&1 | head -1
 D="$HOME/Library/Application Support/maritime-radar-trigger"; mkdir -p "$D"
 say() { /usr/bin/python3 "$HOME/Claude/3 Проекты/03 Telegram/tgsend.py" text "⚓ BOAT NEWS · system: $1" >/dev/null 2>&1; }
 num() { cat "$D/$1" 2>/dev/null || echo 0; }
