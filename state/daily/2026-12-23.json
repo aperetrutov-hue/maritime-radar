@@ -1,5 +1,5 @@
 {
- "ai_calls": 166,
+ "ai_calls": 177,
  "alerts": [],
  "blocked": [
   {
@@ -1248,6 +1248,13 @@
    "story": "limpopo-smuggling-raft-fire",
    "title": "Police set fire to makeshift raft used for illegal smuggling at Limpopo border",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "local-crime-tacoma",
+   "title": "Woman stabbed in South Philadelphia as fire breaks out nearby",
+   "us": true
   }
  ],
  "morning_sent": true,
