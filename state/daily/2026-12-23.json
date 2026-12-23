@@ -1,5 +1,5 @@
 {
- "ai_calls": 238,
+ "ai_calls": 243,
  "alerts": [],
  "blocked": [
   {
@@ -2032,6 +2032,34 @@
    "score": 20,
    "story": "cruise-ship-launches-2027",
    "title": "Icy Strait Point 2027: Tuesdays Can Bring 10,000 Passengers",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "halima-sinking",
+   "title": "Shipwreck of the Halima: what is known a month later, the deficiencies of the vessel and the questions that Cuba has not answered",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 95,
+   "story": "indonesia-ferry-capsizes",
+   "title": "Indonesia rescuers battle turbulent seas in search for 129 people after passenger ship capsizes",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 60,
+   "story": "disney-wish-turn-around",
+   "title": "Disney Wish Turns Around Shortly After Leaving Port Canaveral",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "clark-county-fire-truck-crash",
+   "title": "Clark County fire engine rolls over on snowy road",
    "us": true
   }
  ],

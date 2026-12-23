@@ -6743,6 +6743,33 @@
   "topic": "Chuuk Lagoon wrecks",
   "us": false
  },
+ "clark-county-fire-truck-crash": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "first_seen": "2026-12-23T20:14:50+00:00",
+  "headlines": [
+   "Clark County fire engine rolls over on snowy road"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-23T20:14:50+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVGJDRzN1Qk8wTFVWcnVrUjFMWG1wNVVzZ2g1cEJ2Uko5SVZ2dUJpajNBaURNcE5ySDlCSHdwOS02QVBHOXhRbFBXWlNSY3FqdlAxSWVFZURCM1ZWQ0xvUnJSWE1QZFRHWFIyajVMa3FsVVpMaUs5eGhRLWJsM1U4VHRXN3VyZTI2RDVjaFZCN0VBc2luZTAyMmozREdmV29ydGc?oc=5",
+   "published": "2026-12-23T00:35:16+00:00",
+   "title": "Clark County fire engine rolls over on snowy road"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVGJDRzN1Qk8wTFVWcnVrUjFMWG1wNVVzZ2g1cEJ2Uko5SVZ2dUJpajNBaURNcE5ySDlCSHdwOS02QVBHOXhRbFBXWlNSY3FqdlAxSWVFZURCM1ZWQ0xvUnJSWE1QZFRHWFIyajVMa3FsVVpMaUs5eGhRLWJsM1U4VHRXN3VyZTI2RDVjaFZCN0VBc2luZTAyMmozREdmV29ydGc?oc=5",
+  "names": [],
+  "one_line": "A Clark County fire engine rolled over on a snowy road.",
+  "recent": [],
+  "score": 10,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Clark County fire engine rolls over on snowy road",
+  "topic": "Fire engine crash",
+  "us": true
+ },
  "classnk-cydome-maritime-cyber-risks": {
   "alerted": null,
   "big_sent": false,
@@ -10319,6 +10346,35 @@
   "topic": "Disney Magic Panama Canal cruise log",
   "us": true
  },
+ "disney-wish-turn-around": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "first_seen": "2026-12-23T20:14:50+00:00",
+  "headlines": [
+   "Disney Wish Turns Around Shortly After Leaving Port Canaveral"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-23T20:14:50+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNHBBRjRJQW5pQmxacDZUdnJQOFBxME90V29QYTlObm5KbWYtUWV0OXF3Sl9ybXAtdFhqeUhDaGZ3RTdiclFvZG5mYS12WE83VTBOVEs0RUFaZzlPWEJFeGNicGxrUlhVMExSTXRJdjh2azZqMzhWVmFqUmF3bTNNd3BsMGFleXFkOW1scEhhUHNaQ1praE5QSTg3aVRIbG9BTjI1T21CRWM0dktjWW5hd0dwMzNXRW5lQ01oQS1vOGJZZw?oc=5",
+   "published": "2026-12-22T23:25:13+00:00",
+   "title": "Disney Wish Turns Around Shortly After Leaving Port Canaveral"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNHBBRjRJQW5pQmxacDZUdnJQOFBxME90V29QYTlObm5KbWYtUWV0OXF3Sl9ybXAtdFhqeUhDaGZ3RTdiclFvZG5mYS12WE83VTBOVEs0RUFaZzlPWEJFeGNicGxrUlhVMExSTXRJdjh2azZqMzhWVmFqUmF3bTNNd3BsMGFleXFkOW1scEhhUHNaQ1praE5QSTg3aVRIbG9BTjI1T21CRWM0dktjWW5hd0dwMzNXRW5lQ01oQS1vOGJZZw?oc=5",
+  "names": [
+   "Disney Wish"
+  ],
+  "one_line": "The cruise ship Disney Wish returned to Port Canaveral shortly after departing.",
+  "recent": [],
+  "score": 60,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Disney Wish Turns Around Shortly After Leaving Port Canaveral",
+  "topic": "Disney Wish return",
+  "us": true
+ },
  "doechii-gotye-lawsuit": {
   "alerted": null,
   "big_sent": false,
@@ -13833,42 +13889,6 @@
   "topic": "Yacht fire Dubai Harbour",
   "us": false
  },
- "halifax-incident-sailor-phone-call": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -25,
-  "first_seen": "2026-12-16T19:07:30+00:00",
-  "headlines": [
-   "Court hears sailor was on phone call as deadly Halifax incident unfolded",
-   "Royal Canadian Navy sailor pleaded guilty to charge related to fatal Halifax harbour capsizing"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-16T19:46:51+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQR29vX09pYXFOSkhHU01CQkhtWEdYMy13YmJEUFRmRzQwbUVMTXBXSmplTTNmN0ZLbHF2R0JDMTRPbk9iamY4ZkltaXloMXVsaXYtbUoxejVIRHQ4dXRmVTAxUE9mRUp2R1VZdThyTGMtWm9QZk5wVTcwYld0U1pPTTdBT0s0bnJkaE1DQ1NBdU9fcFl1cldjSlU0RS13YmZWenZjb0xB?oc=5",
-   "published": "2026-12-16T19:18:45+00:00",
-   "title": "Royal Canadian Navy sailor pleaded guilty to charge related to fatal Halifax harbour capsizing"
-  },
-  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQR29vX09pYXFOSkhHU01CQkhtWEdYMy13YmJEUFRmRzQwbUVMTXBXSmplTTNmN0ZLbHF2R0JDMTRPbk9iamY4ZkltaXloMXVsaXYtbUoxejVIRHQ4dXRmVTAxUE9mRUp2R1VZdThyTGMtWm9QZk5wVTcwYld0U1pPTTdBT0s0bnJkaE1DQ1NBdU9fcFl1cldjSlU0RS13YmZWenZjb0xB?oc=5",
-  "names": [],
-  "one_line": "A Royal Canadian Navy sailor pleaded guilty to a charge related to a fatal harbour capsizing in Halifax.",
-  "recent": [
-   {
-    "published": "2026-12-16T19:18:45+00:00",
-    "source": "CBC",
-    "trade": false
-   }
-  ],
-  "score": 35,
-  "sources": [
-   "CTV News",
-   "CBC"
-  ],
-  "title": "Royal Canadian Navy sailor pleaded guilty to charge related to fatal Halifax harbour capsizing",
-  "topic": "Halifax incident court testimony",
-  "us": false
- },
  "halima-shipwreck-artemisa-reef-damage": {
   "alerted": null,
   "big_sent": false,
@@ -13921,14 +13941,15 @@
   "headlines": [
    "Egyptian survivors recount how the Halima sank after calling for assistance at the port of Mariel",
    "Egyptian survivors recount how the Halima sank after requesting assistance at the port of Mariel",
-   "Egyptian sailor survived 36 hours swimming off the coast of Cuba after the sinking of the Halima"
+   "Egyptian sailor survived 36 hours swimming off the coast of Cuba after the sinking of the Halima",
+   "Shipwreck of the Halima: what is known a month later, the deficiencies of the vessel and the questions that Cuba has not answered"
   ],
   "hot": null,
-  "last_seen": "2026-12-22T19:30:56+00:00",
+  "last_seen": "2026-12-23T20:14:50+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaUZOd0JabGJIZ3lEZEdnODQ3RUhzZTBpc3FyZGNqb0xLRXVJU1o1OUJTeE1taU5La3c3a3BKVkR1ajYwSXo1VzRwR05JZDQ4OUxoQUVxOVljTkFYVHdYVnlUMzExcVdHc1dTakJtTWttOWlYc202Q01IWklneWVOeDA1VkJFQmJJQUNUa2t5VkFHUnJBY25SQ3JHQVNWeEE1Y2JmTWVFb0VDaFZaeENfbm5tTUhBSVg0ZzBlRDg1ckRlZw?oc=5",
-   "published": "2026-12-22T19:10:35+00:00",
-   "title": "Egyptian sailor survived 36 hours swimming off the coast of Cuba after the sinking of the Halima"
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZFpmOGRjd2pYZjFnZ3laR0wta19XZTdEYUkwZTRWdXVUNjFGTW4wYlotWFc5emdwZ0hnWmptb3M0OW1QempsMWZLdW1HUngxNVdUczJJeExnMFhEaWhmTnpmdW1JQ0I0R0lxYkZkejVfR3R5dVFfRFhsekI0TEJ0eUZHVDhBRkpTUnpBNUE3QjlscEZ5OVhLT2x6YnItMW1lVklybnJxTG9FZjNMZlZJbkF3ZExGLW5sX0pzYkRGa3J4UQ?oc=5",
+   "published": "2026-12-23T20:03:56+00:00",
+   "title": "Shipwreck of the Halima: what is known a month later, the deficiencies of the vessel and the questions that Cuba has not answered"
   },
   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaUZOd0JabGJIZ3lEZEdnODQ3RUhzZTBpc3FyZGNqb0xLRXVJU1o1OUJTeE1taU5La3c3a3BKVkR1ajYwSXo1VzRwR05JZDQ4OUxoQUVxOVljTkFYVHdYVnlUMzExcVdHc1dTakJtTWttOWlYc202Q01IWklneWVOeDA1VkJFQmJJQUNUa2t5VkFHUnJBY25SQ3JHQVNWeEE1Y2JmTWVFb0VDaFZaeENfbm5tTUhBSVg0ZzBlRDg1ckRlZw?oc=5",
   "names": [
@@ -13937,17 +13958,7 @@
   "one_line": "An Egyptian sailor survived 36 hours at sea after the sinking of the vessel Halima off the coast of Cuba.",
   "recent": [
    {
-    "published": "2026-12-22T17:26:17+00:00",
-    "source": "CiberCuba",
-    "trade": false
-   },
-   {
-    "published": "2026-12-22T17:26:17+00:00",
-    "source": "CiberCuba",
-    "trade": false
-   },
-   {
-    "published": "2026-12-22T19:10:35+00:00",
+    "published": "2026-12-23T20:03:56+00:00",
     "source": "CiberCuba",
     "trade": false
    }
@@ -16948,36 +16959,41 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-21T09:07:30+00:00",
-  "brk_score": 85,
+  "brk_at": "2026-12-23T20:14:50+00:00",
+  "brk_score": 95,
   "eff": 71,
   "first_seen": "2026-12-16T12:40:19+00:00",
   "headlines": [
-   "PCG sea marshals cited by IMO for rescuing 316 passengers from sinking vessel off Basilan",
    "One dead, 172 rescued as second ferry in days catches fire in Indonesia",
    "Indonesia resumes search for 53 shipwreck victims missing since Sept",
    "Dozens missing after ferry sinks in Indonesia's Lake Toba",
    "Indonesia lists 180 missing on doomed ferry, launches underwater search",
-   "Indonesia ferry death toll hits 66 as search enters 16th day"
+   "Indonesia ferry death toll hits 66 as search enters 16th day",
+   "Indonesia rescuers battle turbulent seas in search for 129 people after passenger ship capsizes"
   ],
   "hot": "indonesia-ferry-capsizes",
-  "last_seen": "2026-12-23T14:52:38+00:00",
+  "last_seen": "2026-12-23T20:14:50+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbmFVcXRFRmFyTHh5RGFqQ3dyYmJIdVFyYXp4RlVhcnFuSDAxRFZnNVEydlV2QjdVZGktZ1k5ZDJ3YkRxWmFxSi1leFhMOTVXXzBVZk5aTXhGZUhlcTdVRmtQMkFWbmYyM21HTGo1YnhzTFNJZEt6dldwVnkyRHdTaXBfLWV3U3FKYk9fODlwOA?oc=5",
-   "published": "2026-12-23T12:26:53+00:00",
-   "title": "Indonesia ferry death toll hits 66 as search enters 16th day"
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbGZZT05PNDJobXFoRzhWTkNkSlhDbUxpeTBVb29GdzlZS0ZYSk9tdlNxM2UwX3FJWm9JX1JjM3Q3RER6RTU3cEhRejR5MGl2a0hlNEtFdkFxYVJFLVkxUlEybmw3M2U0Sml3VWhiT2RqQ25hc29zX3RxdGtkY1kzaHVHS0hIdmVDNDYzUEpiTnNIY25SYnZLUXREOFFiaGEwTV85OHVJMjBYVE9tTmRSLVM5MWwzS1RBTGVRTFlB?oc=5",
+   "published": "2026-12-23T12:28:07+00:00",
+   "title": "Indonesia rescuers battle turbulent seas in search for 129 people after passenger ship capsizes"
   },
-  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUnFxRjBnTVJvTHZpeE5Rci1STWpWVXFGNXoyOXFOZ3dWajhkYXhJdXlhQnpjeGxOZzRpOWJaQkNOVHhWeU9kVklHM3JQWnNmeTVmTzNyanp2ZWZGakFUUWxEWTE2VUFHX1RZZjFZM2VrTkQzQWVYanpfZ0ttMXlSd0t2d1dPNEYxX2dzczEwbVE5WVo2RWNyOUxlSnotb3lZTFpxUXY1U01SU3M?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbGZZT05PNDJobXFoRzhWTkNkSlhDbUxpeTBVb29GdzlZS0ZYSk9tdlNxM2UwX3FJWm9JX1JjM3Q3RER6RTU3cEhRejR5MGl2a0hlNEtFdkFxYVJFLVkxUlEybmw3M2U0Sml3VWhiT2RqQ25hc29zX3RxdGtkY1kzaHVHS0hIdmVDNDYzUEpiTnNIY25SYnZLUXREOFFiaGEwTV85OHVJMjBYVE9tTmRSLVM5MWwzS1RBTGVRTFlB?oc=5",
   "names": [],
-  "one_line": "Dozens of people are missing after a ferry sinks in Indonesia's Lake Toba.",
+  "one_line": "Rescuers are searching for 129 people after a passenger ship capsized in turbulent Indonesian waters.",
   "recent": [
    {
     "published": "2026-12-23T12:26:53+00:00",
     "source": "DD News",
     "trade": false
+   },
+   {
+    "published": "2026-12-23T12:28:07+00:00",
+    "source": "DD News",
+    "trade": false
    }
   ],
-  "score": 85,
+  "score": 95,
   "sources": [
    "Philippine News Agency",
    "New Age BD",
@@ -16986,7 +17002,7 @@
    "Yeni Safak English",
    "DD News"
   ],
-  "title": "Dozens missing after ferry sinks in Indonesia's Lake Toba",
+  "title": "Indonesia rescuers battle turbulent seas in search for 129 people after passenger ship capsizes",
   "topic": "Sea marshals receive IMO award",
   "us": false
  },
@@ -18349,48 +18365,6 @@
   ],
   "title": "NTSB releases preliminary report of Kaufman County plane crash that killed 2 flight instructors",
   "topic": "Kaufman County plane crash report",
-  "us": true
- },
- "kent-co-first-snowfall-crashes": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-16T20:06:03+00:00",
-  "brk_score": 10,
-  "eff": -50,
-  "first_seen": "2026-12-16T19:07:30+00:00",
-  "headlines": [
-   "Kent Co. deputies responded to over 100 crashes during first snowfall of the season",
-   "NOW: Multiple central Ohio interchanges blocked off due to overnight crashes"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-16T20:06:03+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNWWxxMWl4SmtuWGZuLThCb0c1ei1JS2hLa280ZUh4c0p3cmFVZEVjTVNaalBQNy1UeUhlcGlZbEl4Mnhicm1yYzVmcjMtcDAwS2U5WG03M3VmeXo1d2dNZGtUZ3h0WGdPQUV4UFlUcnRDOE1aUVNsd2tzeVIzeXlpWkZ4WlVnSVdKb1VTSHFJaWJ0aG52ZVlzS1MzQ1J2V0xlUnNJZDZUTUFNUElSRDVXZGRXVUVGSHJsYUhkZHJpWGo3Tlp0b0FKWWxuSDIxaGtuR3o2UzZrTXNCTWRZcUE?oc=5",
-   "published": "2026-12-16T12:23:03+00:00",
-   "title": "Kent Co. deputies responded to over 100 crashes during first snowfall of the season"
-  },
-  "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNWWxxMWl4SmtuWGZuLThCb0c1ei1JS2hLa280ZUh4c0p3cmFVZEVjTVNaalBQNy1UeUhlcGlZbEl4Mnhicm1yYzVmcjMtcDAwS2U5WG03M3VmeXo1d2dNZGtUZ3h0WGdPQUV4UFlUcnRDOE1aUVNsd2tzeVIzeXlpWkZ4WlVnSVdKb1VTSHFJaWJ0aG52ZVlzS1MzQ1J2V0xlUnNJZDZUTUFNUElSRDVXZGRXVUVGSHJsYUhkZHJpWGo3Tlp0b0FKWWxuSDIxaGtuR3o2UzZrTXNCTWRZcUE?oc=5",
-  "names": [],
-  "one_line": "Kent County deputies responded to over 100 vehicle crashes during the season's first snowfall.",
-  "recent": [
-   {
-    "published": "2026-12-16T12:23:03+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   },
-   {
-    "published": "2026-12-16T11:23:36+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Kent Co. deputies responded to over 100 crashes during first snowfall of the season",
-  "topic": "Kent County first snowfall crashes",
   "us": true
  },
  "kenya-meth-trafficking-conviction": {
@@ -21091,40 +21065,6 @@
   "title": "Margaritaville at Sea's Beachcomber Sails Transatlantic to Miami for Debut",
   "topic": "Beachcomber transatlantic delivery",
   "us": true
- },
- "marina-suspends-ship-master-grounding": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -35,
-  "first_seen": "2026-12-16T19:46:51+00:00",
-  "headlines": [
-   "Marina suspends ship master, duty personnel of grounded vessel"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-16T19:46:51+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcnljOWl2c2cxU0JiME0zX0hXVUhqRGxhQXplUmdDcmRxd0k0NUxEMnEyczdtYzB1Tkd6b2Rsa2pCc1F5NlEzQ01idURQOUcxcUxQNU13TWFGTkNET3BuMXY4Z1ZRSmhkdHIyUklvVm1mNlpSUFIxbmZBSGI3Z1JuWWZhSDdnT1QxTHZxVWo3Q2ZTNjV5QzB0Y294WQ?oc=5",
-   "published": "2026-12-16T19:20:16+00:00",
-   "title": "Marina suspends ship master, duty personnel of grounded vessel"
-  },
-  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcnljOWl2c2cxU0JiME0zX0hXVUhqRGxhQXplUmdDcmRxd0k0NUxEMnEyczdtYzB1Tkd6b2Rsa2pCc1F5NlEzQ01idURQOUcxcUxQNU13TWFGTkNET3BuMXY4Z1ZRSmhkdHIyUklvVm1mNlpSUFIxbmZBSGI3Z1JuWWZhSDdnT1QxTHZxVWo3Q2ZTNjV5QzB0Y294WQ?oc=5",
-  "names": [],
-  "one_line": "Maritime authorities suspended the ship master and duty personnel of a grounded vessel.",
-  "recent": [
-   {
-    "published": "2026-12-16T19:20:16+00:00",
-    "source": "Daily Tribune",
-    "trade": false
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "Daily Tribune"
-  ],
-  "title": "Marina suspends ship master, duty personnel of grounded vessel",
-  "topic": "Marina suspends grounded vessel master",
-  "us": false
  },
  "marine-biology-snails": {
   "alerted": null,
@@ -26566,12 +26506,12 @@
   "yt": [
    {
     "channel": "Vibe with Mike ⚓️",
-    "hours": 187,
+    "hours": 188,
     "id": "M9Kb24iwgYM",
     "published": "2026-12-15T23:29:31+00:00",
     "ratio": 2.3,
     "title": "⚓ Captain Retires: Largest Great Lakes Ship in Duluth Snow",
-    "views": 148548
+    "views": 148737
    }
   ]
  },
@@ -30282,12 +30222,12 @@
   "yt": [
    {
     "channel": "Historic Travels",
-    "hours": 122,
+    "hours": 123,
     "id": "eAcQJQ-IhaM",
     "published": "2026-12-18T16:54:45+00:00",
     "ratio": 2.3,
     "title": "THEY GOT INSIDE BRITANNIC WRECK (complete series)",
-    "views": 82129
+    "views": 82239
    }
   ]
  },
@@ -36213,12 +36153,12 @@
   "yt": [
    {
     "channel": "Final Berth",
-    "hours": 212,
+    "hours": 213,
     "id": "0FEbpcfV0d4",
     "published": "2026-12-14T22:45:28+00:00",
     "ratio": 3.2,
     "title": "How Did USS Batfish End Up This Far Inland?",
-    "views": 51708
+    "views": 51831
    }
   ]
  },
@@ -38463,12 +38403,12 @@
   "yt": [
    {
     "channel": "Embrace Today",
-    "hours": 150,
+    "hours": 151,
     "id": "5QwCRAbR-Oc",
     "published": "2026-12-17T13:00:22+00:00",
     "ratio": 2.5,
     "title": "Cruise Casual Goes to Far! Cruise News",
-    "views": 68972
+    "views": 69139
    }
   ]
  },
@@ -38516,12 +38456,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 77,
+    "hours": 78,
     "id": "47a6wDfNC_M",
     "published": "2026-12-20T14:00:06+00:00",
     "ratio": 1.1,
     "title": "Most Incredible Cruise Ship Videos Ever Captured in 2026, Ep 14",
-    "views": 70328
+    "views": 70317
    }
   ]
  },
@@ -38630,12 +38570,12 @@
    },
    {
     "channel": "Unreal Zone",
-    "hours": 173,
+    "hours": 174,
     "id": "en050LEYOZw",
     "published": "2026-12-16T14:00:03+00:00",
     "ratio": 1.4,
     "title": "Idiots in Boats Caught on Camera | Ep. 33 (Best of 2026)",
-    "views": 87029
+    "views": 87150
    },
    {
     "channel": "Unreal Zone",
@@ -38688,12 +38628,12 @@
    },
    {
     "channel": "Unreal Zone",
-    "hours": 125,
+    "hours": 126,
     "id": "iccmuTyekGc",
     "published": "2026-12-18T14:00:14+00:00",
     "ratio": 1.8,
     "title": "Idiots in Boats Caught on Camera | Ep. 34 (Best of 2026)",
-    "views": 112542
+    "views": 112955
    },
    {
     "channel": "Unreal Zone",
@@ -38731,12 +38671,12 @@
   "yt": [
    {
     "channel": "Shaft Alley",
-    "hours": 93,
+    "hours": 94,
     "id": "reGApIzZ6fg",
     "published": "2026-12-19T22:00:10+00:00",
     "ratio": 3.0,
     "title": "John Wayne's Yacht Was a World War II Minesweeper — Is She Still Sailing?",
-    "views": 139684
+    "views": 140177
    }
   ]
  },
@@ -38762,7 +38702,7 @@
   "yt": [
    {
     "channel": "Maritime Ledger",
-    "hours": 159,
+    "hours": 160,
     "id": "Xpl3qJgNr1s",
     "published": "2026-12-17T04:00:34+00:00",
     "ratio": 10.3,
@@ -38793,7 +38733,7 @@
   "yt": [
    {
     "channel": "Cruise News Today",
-    "hours": 150,
+    "hours": 151,
     "id": "62UmQnIcGLE",
     "published": "2026-12-17T12:29:20+00:00",
     "ratio": 1.8,

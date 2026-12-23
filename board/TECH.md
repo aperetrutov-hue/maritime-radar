@@ -1,11 +1,11 @@
-# News board — Wed 23 Dec 21:45 Vilnius
+# News board — Wed 23 Dec 22:14 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## TECH
 - **61** 🇺🇸 **Tesla Autopilot wrongful death lawsuit** — Tesla is facing a wrongful death lawsuit filed by the widow of an Illinois doctor decapitated in an Autopilot crash.
   - Angle: Tesla Sued in Wrongful Death Lawsuit After Illinois Doctor Decapitated in Autopilot Crash · Show: crash vehicle photos · Next: court hearing
-  - 28 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRlVRZkR0RnAwU0FheHZZRVM5ZVJtdE1OQkthbW14LXNnOG9RVXhuYlBFdkFHa1JIblBvSkFySjJjMGotUDZDVVR1TEJfbDZ4WjBhTGp6WDBrSFZnZkU4ZFhTS3Y3b1loWmNVRXVvLUFrdzUzc2EzTXpDZ2FWaVdFWWViTnBQa0RPQThGSEN2eEdUdXI1RWllU0Q5Q1NOZmY3WkZ6cmNRUERTd2wwUmZQMlVKX1F0NXhETkRV?oc=5)
+  - 28 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRlVRZkR0RnAwU0FheHZZRVM5ZVJtdE1OQkthbW14LXNnOG9RVXhuYlBFdkFHa1JIblBvSkFySjJjMGotUDZDVVR1TEJfbDZ4WjBhTGp6WDBrSFZnZkU4ZFhTS3Y3b1loWmNVRXVvLUFrdzUzc2EzTXpDZ2FWaVdFWWViTnBQa0RPQThGSEN2eEdUdXI1RWllU0Q5Q1NOZmY3WkZ6cmNRUERTd2wwUmZQMlVKX1F0NXhETkRV?oc=5)
 - **59** 🇺🇸 **Global data breaches** — Data breaches have exposed the personal information of millions of people across HMRC, Yazio, and Nestle.
   - Angle: Massive data breaches hit HMRC, Yazio, and Nestle · Show: -
   - 18 outlets · first report 39 h ago · [news](https://news.google.com/rss/articles/CBMiXEFVX3lxTE40dHdSSXBEVkVUWVBYb19qOTVQWFpzUExId3ZKUnFiUDQzU1FOdTl2a19qYzVIUGdEcDlmRXlubjdUcHdzMmo4R3lwaGo2RnVlWVFiM1dBdS1hc3Nk?oc=5)
@@ -26,13 +26,13 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 7 outlets · first report 31 h ago · [news](https://news.google.com/rss/articles/CBMilwFBVV95cUxQQUxGV3dqcEgyUFZaWFF4dE9hSHBfU0dOcjVYWVBSMEI2akFYUGwyQnpkUTduRTdzQ044T0pwWDBwZWFxcVgtNEVRTEl5NXNoYTBfOFMwV0REeWdDOGdFTXkyN3VnaGZqdmpPa2JhOW1zUGZKSFhEc1lLOGZoMlIwel9abUJIblROcFRodmFlWDBpdEpYUHBN?oc=5)
 - **53** 🇺🇸 **Xbox and PlayStation network outage** — A widespread outage has hit Xbox and PlayStation Network, preventing users globally from signing in or accessing online gaming services.
   - Angle: Major Gaming Outage: Xbox and PlayStation Network Down Worldwide · Show: error screens · Next: service restoration
-  - 3 outlets · first report 32 h ago · [news](https://news.google.com/rss/articles/CBMigAFBVV95cUxNM2hBWkZxRVE4YnZRanJhWl94LTYtVVNxd2JmaTFSMGtRVllPalByTUxZbU1IRzVpS2pTNlRPLU9Wci1ZY0psbEVXN2tkVHJsYWMxWTBOZ1pGZlZfLXE5NzRoN3Q5NW5RMjRWc3ZPQU9GODNFSl8yODdwQ01iZ1JWTg?oc=5)
+  - 3 outlets · first report 33 h ago · [news](https://news.google.com/rss/articles/CBMigAFBVV95cUxNM2hBWkZxRVE4YnZRanJhWl94LTYtVVNxd2JmaTFSMGtRVllPalByTUxZbU1IRzVpS2pTNlRPLU9Wci1ZY0psbEVXN2tkVHJsYWMxWTBOZ1pGZlZfLXE5NzRoN3Q5NW5RMjRWc3ZPQU9GODNFSl8yODdwQ01iZ1JWTg?oc=5)
 - **53** 🇺🇸 **Gaming network outage** — Worldwide outages are preventing users from signing into Xbox and PlayStation Network platforms.
   - Angle: Major gaming outage: Xbox and PlayStation Network down worldwide · Show: error screens
-  - 3 outlets · first report 30 h ago · [news](https://news.google.com/rss/articles/CBMigAFBVV95cUxNM2hBWkZxRVE4YnZRanJhWl94LTYtVVNxd2JmaTFSMGtRVllPalByTUxZbU1IRzVpS2pTNlRPLU9Wci1ZY0psbEVXN2tkVHJsYWMxWTBOZ1pGZlZfLXE5NzRoN3Q5NW5RMjRWc3ZPQU9GODNFSl8yODdwQ01iZ1JWTg?oc=5)
+  - 3 outlets · first report 31 h ago · [news](https://news.google.com/rss/articles/CBMigAFBVV95cUxNM2hBWkZxRVE4YnZRanJhWl94LTYtVVNxd2JmaTFSMGtRVllPalByTUxZbU1IRzVpS2pTNlRPLU9Wci1ZY0psbEVXN2tkVHJsYWMxWTBOZ1pGZlZfLXE5NzRoN3Q5NW5RMjRWc3ZPQU9GODNFSl8yODdwQ01iZ1JWTg?oc=5)
 - **51** 🇺🇸 **USPS cyberattack** — The US Postal Service has confirmed a cyberattack, though the extent of data theft remains unclear.
   - Angle: USPS confirms cyberattack during holiday season · Show: USPS logo
-  - 3 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMib0FVX3lxTE5lbDVWR19CcENWUWsxakViZ0llUzFmX3ZKMkVzVGJpVEhnQ0lNc1I3VzhEcUVZVXV1SEl6bTNhRDAxazdySGhickZTT1MyYVZLVnRSNFdXcklXeVYzQktKYklrSF9ZR3ItYlRVRld2UQ?oc=5)
+  - 3 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMib0FVX3lxTE5lbDVWR19CcENWUWsxakViZ0llUzFmX3ZKMkVzVGJpVEhnQ0lNc1I3VzhEcUVZVXV1SEl6bTNhRDAxazdySGhickZTT1MyYVZLVnRSNFdXcklXeVYzQktKYklrSF9ZR3ItYlRVRld2UQ?oc=5)
 - **49** 🇺🇸 **Kansas cyberattack** — Kansas Governor Kelly has declared a state of disaster emergency following a sophisticated AI-driven cyberattack on the Department of Labor.
   - Angle: Kansas declares state of emergency following AI-driven cyberattack · Show: press conference · Next: investigation report
   - 10 outlets · first report 43 h ago · [news](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQnV3VVpYRVlBLU9LSUs5WDh5X0VjT3JSWU10VHJNelBzano5bUY0WTJKYzRWWjkxRWdUSXI5anNQamt2cGhOOHFRVXlFaU1xRVFBalp4TDVQQ3pQNEZPYkkydTJHN21lc3c4cjEwb3dZZ2pUaGR5eThWMUZ6SzJaY2R3NjVRVmp0YTNDaXJ2MTk0Q25ZLWNnNDVUQ1dPLTVVaDJYX3F1YjBhR1dUMi1JLWRYWWpneGhKaTZV?oc=5)
@@ -50,10 +50,10 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 5 outlets · first report 38 h ago · [news](https://news.google.com/rss/articles/CBMipAFBVV95cUxQdlpHZU1DWlBnZVlVb2NrZ0k4RElMMVBNWWNhMDA2WHhfUmI4OElsYUQzd1dUNEVTUEt3V0lSQlF0Q0ZKRUZTVGl4V3ZBMGszdEg2Q01PRFdKekxad1lBM0FEUDNWX0s4dDQzUXlVMTJTV0Nmbk95SGc0V1padUdySGJFSEJMRkVYdGRkVFh5UWxhaXZjOXUxTE40VktkYndwdk9xRg?oc=5)
 - **47** 🇺🇸 **Tesla Autopilot lawsuit** — A lawsuit has been filed against Tesla following a fatal 2025 crash involving the Autopilot system.
   - Angle: Widow sues Tesla over deadly Autopilot crash · Show: Tesla crash photos · Next: Court proceedings
-  - 15 outlets · first report 44 h ago · [news](https://news.google.com/rss/articles/CBMilwFBVV95cUxQOU1fZF9nOFJaQ0FmTWhwbXEwekxRTXNFMWNFSk1wSHphNUlMVDNVZVNXUDloVmdldFZHVThWWlFzOHRldkFzaWpPWWI5Mmt2MzFWQUVRLXpRM2oyNVVtYmN6OFlzczkwOUFKQ0kwZWNsWGFHVlR0TVlLRkxrd1dQRzFnWC0xRFgxSzAzeWd3V01iZ1hXVXI4?oc=5)
+  - 15 outlets · first report 45 h ago · [news](https://news.google.com/rss/articles/CBMilwFBVV95cUxQOU1fZF9nOFJaQ0FmTWhwbXEwekxRTXNFMWNFSk1wSHphNUlMVDNVZVNXUDloVmdldFZHVThWWlFzOHRldkFzaWpPWWI5Mmt2MzFWQUVRLXpRM2oyNVVtYmN6OFlzczkwOUFKQ0kwZWNsWGFHVlR0TVlLRkxrd1dQRzFnWC0xRFgxSzAzeWd3V01iZ1hXVXI4?oc=5)
 - **45** 🇺🇸 **Arc Browser shutdown** — The Browser Company has officially shut down the Arc desktop browser.
   - Angle: Arc Browser shuts down after five years · Show: logo
-  - 16 outlets · first report 34 h ago · [news](https://news.google.com/rss/articles/CBMiekFVX3lxTFA4MDFXSnQ1eFBKNHEzcmpuZUpYcTdHcDhEcW1penh2dWFsVk5zN3BkRHFRRnVkNTJRbUFfMEVfWmFyNUt1bzN1X0Mwdzh0a1hRMHhiRlkwb0hUazNibWVoTUFXX1g1UHpXSTMxTzI0YkhaQ3RUYzR1N29R?oc=5)
+  - 16 outlets · first report 35 h ago · [news](https://news.google.com/rss/articles/CBMiekFVX3lxTFA4MDFXSnQ1eFBKNHEzcmpuZUpYcTdHcDhEcW1penh2dWFsVk5zN3BkRHFRRnVkNTJRbUFfMEVfWmFyNUt1bzN1X0Mwdzh0a1hRMHhiRlkwb0hUazNibWVoTUFXX1g1UHpXSTMxTzI0YkhaQ3RUYzR1N29R?oc=5)
 - **45** 🇺🇸 **AI hacking surge** — Cloudflare reports a 3,000% increase in incident response calls as AI-driven hacking surges.
   - Angle: Cloudflare reports 3,000% surge in cyberattack calls as AI hacking spreads · Show: data charts
   - 3 outlets · first report 3 h ago · [news](https://news.google.com/rss/articles/CBMiswFBVV95cUxOeEFURHpueWNFd213QlY4aGZBOWhUX0ZVSTVpTWJYeFJacFVTcDktV19Wbjh1bTkyWGZIektzbC1tdnpWcTBraHRsUVh0VXNodWtwWGpGSElaazN3d2ZiT1JoYkZGaXpxN0Q2ZFJteDFFVE53cUtwNEVFc1lZOG9sbEJmSDFpVlVNRXpRNThJZUV0cTV3c0lMNm56N0tXQTNpel9kcjg4T0ZiV3F3OXNGSy1oNA?oc=5)
