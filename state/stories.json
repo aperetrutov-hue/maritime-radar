@@ -642,40 +642,6 @@
   "topic": "Ala Wai harbor fuel cleanup",
   "us": true
  },
- "alabama-builder-coast-guard-boat": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -23,
-  "first_seen": "2026-12-16T00:05:23+00:00",
-  "headlines": [
-   "Alabama builder delivers law enforcement boat to US Coast Guard"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-16T00:05:23+00:00",
-  "latest": {
-   "link": "https://www.bairdmaritime.com/security/non-naval-security/coast-guard/silver-ships-20th-spc-le2",
-   "published": "2026-12-15T23:48:10+00:00",
-   "title": "Alabama builder delivers law enforcement boat to US Coast Guard"
-  },
-  "link": "https://www.bairdmaritime.com/security/non-naval-security/coast-guard/silver-ships-20th-spc-le2",
-  "names": [],
-  "one_line": "An Alabama shipbuilder has delivered a new law enforcement interdiction boat to the US Coast Guard.",
-  "recent": [
-   {
-    "published": "2026-12-15T23:48:10+00:00",
-    "source": "Baird Maritime",
-    "trade": true
-   }
-  ],
-  "score": 35,
-  "sources": [
-   "Baird Maritime"
-  ],
-  "title": "Alabama builder delivers law enforcement boat to US Coast Guard",
-  "topic": "Coast Guard interdiction boat delivery",
-  "us": true
- },
  "alaska-100th-anniversary-cruise": {
   "alerted": null,
   "big_sent": false,
@@ -10518,42 +10484,6 @@
   ],
   "title": "Woman killed, 2 others injured in 3-vehicle crash in Davie shutting down I-595 lanes for hours",
   "topic": "Davie traffic crash I-595",
-  "us": true
- },
- "davis-island-boat-rescue": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-16T00:05:23+00:00",
-  "brk_score": 65,
-  "eff": 7,
-  "first_seen": "2026-12-16T00:05:23+00:00",
-  "headlines": [
-   "Four rescued near Davis Island after boat takes on water amid dangerous waves"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-16T00:05:23+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNS1llNE10TDQtQzZkdl9JdEpzZkVPS3N4ODZERGpGR00wOEc1OU1oYVhJSjluM2hYbGFaR291SGNtdTAwLTJYaUJQSW5MZE0xRWpyc3pqZTg0eFZLNHBVWDdScHFVVkNnNUdqNjJ1VVBOVXJ2UHliUXhMNHRKT1F0ZVREWG1XOWZCZmIwVWpDNkljbERRQ2tMNWpPbTBjYnJQN2EtSnlTZzJmZW9XYzh0VnN3VTVzbnBwTmtxdXg2SUcwajFmV1JoN3dVOE1oQ1NuaEY4c2dlQy1fV0ZNa044bVZ4SzBBT2dp?oc=5",
-   "published": "2026-12-16T00:02:19+00:00",
-   "title": "Four rescued near Davis Island after boat takes on water amid dangerous waves"
-  },
-  "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNS1llNE10TDQtQzZkdl9JdEpzZkVPS3N4ODZERGpGR00wOEc1OU1oYVhJSjluM2hYbGFaR291SGNtdTAwLTJYaUJQSW5MZE0xRWpyc3pqZTg0eFZLNHBVWDdScHFVVkNnNUdqNjJ1VVBOVXJ2UHliUXhMNHRKT1F0ZVREWG1XOWZCZmIwVWpDNkljbERRQ2tMNWpPbTBjYnJQN2EtSnlTZzJmZW9XYzh0VnN3VTVzbnBwTmtxdXg2SUcwajFmV1JoN3dVOE1oQ1NuaEY4c2dlQy1fV0ZNa044bVZ4SzBBT2dp?oc=5",
-  "names": [],
-  "one_line": "Four people were rescued near Davis Island after their boat began taking on water in dangerous waves.",
-  "recent": [
-   {
-    "published": "2026-12-16T00:02:19+00:00",
-    "source": "WPEC",
-    "trade": false
-   }
-  ],
-  "score": 65,
-  "sources": [
-   "WPEC"
-  ],
-  "title": "Four rescued near Davis Island after boat takes on water amid dangerous waves",
-  "topic": "Four rescued near Davis Island",
   "us": true
  },
  "daytime-talk-show-theme-grammy-nomination": {
@@ -24944,44 +24874,6 @@
   "title": "Antigua Welcomes MSC World Europa as Its Largest Ship Ever",
   "topic": "MSC World Europa arrival",
   "us": false
- },
- "msc-world-europa-saint-lucia": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-16T00:05:23+00:00",
-  "brk_score": 55,
-  "eff": -3,
-  "first_seen": "2026-12-16T00:05:23+00:00",
-  "headlines": [
-   "Historic Arrival: MSC World Europa Becomes Largest Cruise Ship to Visit Saint Lucia"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-16T00:05:23+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdVQwcVJwN1JYSXIwemdveVVGTUZhYXoxZWlkbUx0VXNXUWFlSFJVMHNqdjgyNTA3MU1QQ3FyUkQwMmhaNWtoQTRWMTNLZUltOTNSNVBxb3c0Rm5WSlJ2TjZzcWxEX2hpV2FYRFJJZE93MnY4QVg5VkJQTTJORHRHM2ZNRGFpUklQVzZxMElGRm43YVp3YklFOG9ES0U2dVd6ZVhmN2JSclk5czVQU2Zv?oc=5",
-   "published": "2026-12-15T22:11:31+00:00",
-   "title": "Historic Arrival: MSC World Europa Becomes Largest Cruise Ship to Visit Saint Lucia"
-  },
-  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdVQwcVJwN1JYSXIwemdveVVGTUZhYXoxZWlkbUx0VXNXUWFlSFJVMHNqdjgyNTA3MU1QQ3FyUkQwMmhaNWtoQTRWMTNLZUltOTNSNVBxb3c0Rm5WSlJ2TjZzcWxEX2hpV2FYRFJJZE93MnY4QVg5VkJQTTJORHRHM2ZNRGFpUklQVzZxMElGRm43YVp3YklFOG9ES0U2dVd6ZVhmN2JSclk5czVQU2Zv?oc=5",
-  "names": [
-   "MSC World Europa"
-  ],
-  "one_line": "The cruise ship MSC World Europa has made a historic arrival as the largest cruise vessel to visit Saint Lucia.",
-  "recent": [
-   {
-    "published": "2026-12-15T22:11:31+00:00",
-    "source": "St. Lucia News Now",
-    "trade": false
-   }
-  ],
-  "score": 55,
-  "sources": [
-   "St. Lucia News Now"
-  ],
-  "title": "Historic Arrival: MSC World Europa Becomes Largest Cruise Ship to Visit Saint Lucia",
-  "topic": "MSC World Europa Saint Lucia",
-  "us": true
  },
  "msp-passenger-assault": {
   "alerted": null,
