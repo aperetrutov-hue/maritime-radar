@@ -1,4 +1,4 @@
-# News board — Wed 23 Dec 01:34 Vilnius
+# News board — Wed 23 Dec 02:04 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -18,3 +18,6 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **51** 🇺🇸 **FBI Nigerian woman bank fraud arrest** — The FBI arrested a woman in Texas over an alleged $2.56 million bank fraud scheme targeting top US banks.
   - Angle: FBI Arrests Woman Over Alleged $2.56 Million US Bank Fraud · Show: court and mugshot photos · Next: Federal court arraignment
   - 30 outlets · first report 41 h ago · [news](https://news.google.com/rss/articles/CBMimAFBVV95cUxNQkhNSkZZbkpJV3l1MHI5VFY4c21oWjh3NzBaSDhSd3VkMzd0MGl6WUZPd0ozTmxKVHAzR0hYME5XWWZvZWFGTDd5VU5KNnFpUVBZRXY3dzZTVVVTanQ4djdTNlR4N3ZkNDBsVjNKMXJaS0RndjM4MlNUbl9QSXFwVDYxQUs1cVE4UDRtbzk4YXNrSTNncXFTN9IBngFBVV95cUxNX0ltY05DbnRDNldKNmlVUmZIalktVmwxNHZSbXRLdm1RWnEzTVdMZWtoaVpZNTNsNVpnUldnVVBsRXhFOVhuQ19wdWRhZWRvWEF5bTI4NkhVOXExdUNVb25RdEhfN2ZJQ0lwR0pfWk8tSEFKZUdBaHVMN29sNlpPaDR3ZHo3VGN6YnVkTmIwZnRyOGhhRU9RSVc4Sk4tZw?oc=5)
+- **49** 🇺🇸 **Arc browser shutdown** — The Browser Company has officially shut down the Arc browser for Mac and Windows.
+  - Angle: Arc Browser Shuts Down Today · Show: logo
+  - 11 outlets · first report 15 h ago · [news](https://news.google.com/rss/articles/CBMiigFBVV95cUxNTDNSdy1kVnByaXcyN3hLQ1MtWFVWNVpWbUxUa2V6VWoxVGZUTUQwT1JGOVQxWW5qZGhiTlI4VDNpamFmbFFDU0hYWUx4Q21xLUd2UHhlc2p6NlI4X0xFcWxmT3FHSnp2eTVWNDVyem5GSlFYVjJ3V014Y0tram50bUVaa1VPejZCUkE?oc=5)

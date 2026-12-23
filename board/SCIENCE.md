@@ -1,4 +1,4 @@
-# News board — Wed 23 Dec 01:34 Vilnius
+# News board — Wed 23 Dec 02:04 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -23,7 +23,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 8 outlets · first report 47 h ago · [news](https://news.google.com/rss/articles/CBMifkFVX3lxTE0zZ0lJX2xQSUNTYnE5SktoT3c3cXZITXBVNEQ2eW91WkNhNzZZY0pOUGJFM0Z2SFJxcTNXQ0dyaG83d2N5TG00ZVZTS3BITW5MTTRPTGM4WThzR1NBRVZIbUpCU19XUS1OWnNqeXhnMktndXRwaGlEcldjWGN0dw?oc=5)
 - **56** 🇺🇸 📹 **3.82-carat diamond found Arkansas** — A Minnesota family unearths a 3.82-carat diamond during a road trip stop at the Crater of Diamonds State Park in Arkansas.
   - Angle: Minnesota Family Finds 3.82-Carat Sunshine Diamond at Arkansas State Park · Show: family with diamond · Next: State park gemstone certification update
-  - 5 outlets · first report 31 h ago · [news](https://news.google.com/rss/articles/CBMimAFBVV95cUxOSFFYbTVKLTc1dTZrRGRuYkhSUkxULU9VZ21CNVZOZ1FMV3R3S3dweHZ1cV84REZfblQyNmhoOWM3M0J2eTlRUU1TZkhvOXBHLVlNTVpEczNmbTJ1OEhFdnZuYUlQREhSMFpJVHVjMHhTSi1ROV9SVUJ0dFN2NHpqUmtQUXpXVzdTZ2MySHlfZFRzYjhrZFJwSg?oc=5)
+  - 5 outlets · first report 32 h ago · [news](https://news.google.com/rss/articles/CBMimAFBVV95cUxOSFFYbTVKLTc1dTZrRGRuYkhSUkxULU9VZ21CNVZOZ1FMV3R3S3dweHZ1cV84REZfblQyNmhoOWM3M0J2eTlRUU1TZkhvOXBHLVlNTVpEczNmbTJ1OEhFdnZuYUlQREhSMFpJVHVjMHhTSi1ROV9SVUJ0dFN2NHpqUmtQUXpXVzdTZ2MySHlfZFRzYjhrZFJwSg?oc=5)
 - **56** 🇺🇸 🎥 **Sunset Park sinkhole** — A massive sinkhole caused by a water main break has destroyed a street in Brooklyn's Sunset Park.
   - Angle: Massive sinkhole destroys Brooklyn street after water main break · Show: sinkhole
   - 6 outlets · first report 32 h ago · [news](https://news.google.com/rss/articles/CBMifkFVX3lxTE0zZ0lJX2xQSUNTYnE5SktoT3c3cXZITXBVNEQ2eW91WkNhNzZZY0pOUGJFM0Z2SFJxcTNXQ0dyaG83d2N5TG00ZVZTS3BITW5MTTRPTGM4WThzR1NBRVZIbUpCU19XUS1OWnNqeXhnMktndXRwaGlEcldjWGN0dw?oc=5)
@@ -47,7 +47,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 5 outlets · first report 47 h ago · [news](https://news.google.com/rss/articles/CBMipgFBVV95cUxQcWpaajlpaTBJSjhBVDB6UXJFTS03V1o2RnBsNG9CVjcyY19FV2ZZODVqZXM2d2EtclhFR1J2RWh6cXVRWjlOMXNkV19OYTgzYjRHWUduMEVRejVGTzhFSkZhUVkzeENTU3NKOEpXR0hJZlJvWTN5clowaGcyUzJmYlFpUkhXOU9qTXJRajYxcjZzcTQyNjB4SU1YOFMtYnloRzh3TXlB?oc=5)
 - **46** 📹 **Aristotle school mosaic discovery** — Archaeologists in Greece have uncovered a major ancient mosaic at the site where Aristotle taught Alexander the Great.
   - Angle: Ancient Mosaic Found at Aristotle's School in Greece · Show: archaeological site footage · Next: Further excavation results
-  - 21 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMivAFBVV95cUxPOVhVamp0SE4zN3ZrNFMxZ0xuTXFCTEZpUm1acXItWGJCVFFyb1VHWm5QRHNIeXlVYmktTWpsbi1ZekRNQXVJaG51Yi16RGFfTTctWUpYNkR1dy1qMWVnTWVsTFVvX0FYb0tYT1B2MnlIb2M2VGRCd1FFbFllZlJ0NnpoLXdhVlIySjBvUUpfTDh1alhjQ1FJNENHNDEtS2JsVGRKQng1STNHZzZVT2EtRldNS2pmTXFaMlJOUtIBwgFBVV95cUxNNzlSYUphUEVBcTdVaHFkZWphcFlQeWJJeW5UYm5YeUZoSXA1amxLTkMtZ0x3Q0w5dndxOHBiZXFudTlvakNuSFR3VW1Vb094QXd4Q1F5VWpyX05HYWxEN1gzOVZRdllORFZtWjBuc1RBVmxPSkhDVlJIUmg3QmVySVdJX1NtZ1RWVlFvQmhoWE1EV1ptZDBzdy1CVVFCM25mNmZNWndKcENjU3RMQWpfV3lxMDRodWZzU2g3WEVqd1lidw?oc=5)
+  - 21 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMivAFBVV95cUxPOVhVamp0SE4zN3ZrNFMxZ0xuTXFCTEZpUm1acXItWGJCVFFyb1VHWm5QRHNIeXlVYmktTWpsbi1ZekRNQXVJaG51Yi16RGFfTTctWUpYNkR1dy1qMWVnTWVsTFVvX0FYb0tYT1B2MnlIb2M2VGRCd1FFbFllZlJ0NnpoLXdhVlIySjBvUUpfTDh1alhjQ1FJNENHNDEtS2JsVGRKQng1STNHZzZVT2EtRldNS2pmTXFaMlJOUtIBwgFBVV95cUxNNzlSYUphUEVBcTdVaHFkZWphcFlQeWJJeW5UYm5YeUZoSXA1amxLTkMtZ0x3Q0w5dndxOHBiZXFudTlvakNuSFR3VW1Vb094QXd4Q1F5VWpyX05HYWxEN1gzOVZRdllORFZtWjBuc1RBVmxPSkhDVlJIUmg3QmVySVdJX1NtZ1RWVlFvQmhoWE1EV1ptZDBzdy1CVVFCM25mNmZNWndKcENjU3RMQWpfV3lxMDRodWZzU2g3WEVqd1lidw?oc=5)
 - **44** 📹 **3,000-year-old skeletons unearthed in Tamil Nadu** — Archaeologists in Tenkasi, Tamil Nadu, unearthed two 3,000-year-old human skeletons over 6 feet tall.
   - Angle: 3,000-Year-Old Skeletons Unearthed in Tamil Nadu · Show: archaeological excavation footage · Next: Laboratory analysis results
   - 5 outlets · first report 43 h ago · [news](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOMW1UUG9fZXhxSHllU2Vsa2JiZ1ZndXZMNG5pZDQ4eERRT05nbFpuYkJvRF9ibjRuLTNPZGh4WXZRV0Z4QzBuZ3VXaTMyMUJOYjMzUjFBRUt4SFI0N3ZMZmg3dFBFMVBFS1NTNUUxaXptdnYyenJvUl9qTkdfWUE4V2JRRlRaODNyTUhTYXlGSlNQbzlPbWZRNG90eVRzMkVfU29XRXp0YmlHWUZ6Zi1SbFpBY2Vhd2xveUwwTVdsckM0VnRIZGJRQjQ2ZXMyZ0pwMUMwTThFQm03cUhKWkkxc2ln?oc=5)
