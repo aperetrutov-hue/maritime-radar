@@ -3058,28 +3058,37 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
+  "brk_at": "2026-12-23T18:27:31+00:00",
+  "brk_score": 40,
   "first_seen": "2026-12-23T14:52:38+00:00",
   "headlines": [
-   "Some B.C. Ferries sailings cancelled amid ‘severe weather’ forecast"
+   "Some B.C. Ferries sailings cancelled amid ‘severe weather’ forecast",
+   "Ferry cancellations and highway warnings days before Christmas as snow and wind hits B.C."
   ],
   "hot": null,
-  "last_seen": "2026-12-23T14:52:38+00:00",
+  "last_seen": "2026-12-23T18:27:31+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWWFmWlVyZE13blJDZTBSUERPQURnNVFtQXhKTTNIeElMbk9UdFBYMXpfYUN4RWpma1JxVVN2RmpreTh5Y1NXUllZWmo5WVdhVDBlNmRLTXdJdDR1QkRxc3RNTk80al9IWFgwV19WU0lRWEcyRW12YTF0Nk9XMXJ6OXNMajlKWjB6clJLSGJMZmRXOEJVSmtlWHppQjdyeDlWaUhsa2lWbWp0bDc4Vl95aTFTTDZLNWVaQ2c?oc=5",
-   "published": "2026-12-22T16:23:47+00:00",
-   "title": "Some B.C. Ferries sailings cancelled amid ‘severe weather’ forecast"
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNN2tYWGIxWUhRT2lueVVwanp1dm9tRzBUQ3RLaHJLR0JrZ0VXei00amxiQ29La2o0NWMwR0VpNW4xM3NaenNCRnQ5VF9qemU2enI2cWVFWF93c21ZS2tGV2ppVHdNTExtS1hHOFB6M0xzZGdQa1RxbDRWTlljNnd4UXktRzhjX3B5NjZFZUdVSDhqbkdBdkc4Q0FDeW1FMTN2V1Z4YlNWYnhZQmlGM2RRUkczWkc1cXVMY2NIUzVB?oc=5",
+   "published": "2026-12-23T16:50:08+00:00",
+   "title": "Ferry cancellations and highway warnings days before Christmas as snow and wind hits B.C."
   },
-  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWWFmWlVyZE13blJDZTBSUERPQURnNVFtQXhKTTNIeElMbk9UdFBYMXpfYUN4RWpma1JxVVN2RmpreTh5Y1NXUllZWmo5WVdhVDBlNmRLTXdJdDR1QkRxc3RNTk80al9IWFgwV19WU0lRWEcyRW12YTF0Nk9XMXJ6OXNMajlKWjB6clJLSGJMZmRXOEJVSmtlWHppQjdyeDlWaUhsa2lWbWp0bDc4Vl95aTFTTDZLNWVaQ2c?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNN2tYWGIxWUhRT2lueVVwanp1dm9tRzBUQ3RLaHJLR0JrZ0VXei00amxiQ29La2o0NWMwR0VpNW4xM3NaenNCRnQ5VF9qemU2enI2cWVFWF93c21ZS2tGV2ppVHdNTExtS1hHOFB6M0xzZGdQa1RxbDRWTlljNnd4UXktRzhjX3B5NjZFZUdVSDhqbkdBdkc4Q0FDeW1FMTN2V1Z4YlNWYnhZQmlGM2RRUkczWkc1cXVMY2NIUzVB?oc=5",
   "names": [],
-  "one_line": "B.C. Ferries sailings were cancelled due to severe weather forecasts.",
-  "recent": [],
-  "score": 15,
+  "one_line": "Winter storms have caused ferry cancellations and travel warnings in British Columbia.",
+  "recent": [
+   {
+    "published": "2026-12-23T16:50:08+00:00",
+    "source": "CTV News",
+    "trade": false
+   }
+  ],
+  "score": 40,
   "sources": [
    "CTV News"
   ],
-  "title": "Some B.C. Ferries sailings cancelled amid ‘severe weather’ forecast",
+  "title": "Ferry cancellations and highway warnings days before Christmas as snow and wind hits B.C.",
   "topic": "BC Ferries weather cancellations",
-  "us": false
+  "us": true
  },
  "beached-vessel-officers-suspended": {
   "alerted": null,
@@ -7211,20 +7220,20 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-23T17:28:39+00:00",
+  "brk_at": "2026-12-23T18:27:31+00:00",
   "brk_score": 60,
   "eff": 25,
   "first_seen": "2026-12-23T05:16:40+00:00",
   "headlines": [
-   "Power companies preparing for major Christmas Eve storm",
    "Texas tornado: 1 killed as storms cause major damage in Buna and Evadale",
    "Major storm threatens Christmas travel",
    "Drivers face 90-minute waits at Port of Dover amid Christmas getaway",
    "Cold Front Forces Royal Caribbean to Cancel Christmas Day at CocoCay",
-   "Long queues at Dover after French IT system ‘outage’ amid Christmas getaway rush"
+   "Long queues at Dover after French IT system ‘outage’ amid Christmas getaway rush",
+   "Storms threaten holiday travel"
   ],
   "hot": null,
-  "last_seen": "2026-12-23T17:28:39+00:00",
+  "last_seen": "2026-12-23T18:27:31+00:00",
   "latest": {
    "link": "https://www.cruisehive.com/cold-front-forces-royal-caribbean-to-cancel-christmas-day-at-cococay/228793",
    "published": "2026-12-23T16:48:50+00:00",
@@ -7247,6 +7256,11 @@
    {
     "published": "2026-12-23T13:51:55+00:00",
     "source": "The Wiltshire Gazette and Herald",
+    "trade": false
+   },
+   {
+    "published": "2026-12-23T10:00:00+00:00",
+    "source": "NewsBreak: Local News & Alerts",
     "trade": false
    }
   ],
@@ -19404,26 +19418,32 @@
   "eff": 63,
   "first_seen": "2026-12-06T18:52:30+00:00",
   "headlines": [
-   "Tanker Kairos Breaks Anchor and Runs Aground Near Sozopol Amid Strong Winds and Rough Seas",
    "Vazrazhdane Party Calls for Resignation of Burgas Maritime Administration Chief over Kairos Incident",
    "BTA :: Bulgarian Navy Secures Access to Grounded Tanker Kairos Ahead of Hull Inspection",
    "BTA :: Greenpeace Activists Paint \"No Gas + Oil\" on Kairos Tanker in Burgas Bay",
    "Helicopter Evacuates Two Chinese Crew Members from Tanker Kairos off Sozopol",
-   "“Maritime Administration” launches procedure to move the Kairos ᐉ News from Fakti.bg"
+   "“Maritime Administration” launches procedure to move the Kairos ᐉ News from Fakti.bg",
+   "Bulgaria is preparing to move the Kairos vessel back to the Gulf of Burgas"
   ],
   "hot": "kairos-tanker-grounding-sozopol",
-  "last_seen": "2026-12-23T16:00:58+00:00",
+  "last_seen": "2026-12-23T18:27:31+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNHlIRzREaTJuQ3JaSnVEQktfN216NExCSFdOTk9PSlhYOUxhdkoxUy1QaUtGcjZ1MXF5aEZlZG9NOGl3NEtMSFVGTmNTRWhWUXJkN2pESzdIU0wwQ2hMWUFKemRWNkprOXNwOVM1c053QmZmbkdDamc3MjhMMnpURHRtQkFPbDZWSUE3VFB1QVdpVFN2eGRPVDRESFh4YWs?oc=5",
-   "published": "2026-12-22T20:48:00+00:00",
-   "title": "“Maritime Administration” launches procedure to move the Kairos ᐉ News from Fakti.bg"
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeTlvcW10Nk11bzJtLTdGNEdBT1hUX3RJY3Q1WWdpaGFPek9kc2F5RGdZQmxFTnYwMlh5akZ3Tnlvd0hxZE90WHMyVGR1TGRCSGhWdUdEalE2VnVpRF9Ib3h1M0FkVlJsWEhwS1BzeUxHbFY1bGhpZXFhSWN3dzJUWFFpaFFodlBkLTBLUm16cjM5c0dXczJmc01IX193d2FxaTdDNF9JYnVNOTg?oc=5",
+   "published": "2026-12-23T12:50:00+00:00",
+   "title": "Bulgaria is preparing to move the Kairos vessel back to the Gulf of Burgas"
   },
   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcTVaM2FVczgxdUJXVHNYSmQxOTJCRlRnR3dhcHFLYU51NXBnNmVwQUpEVlZ3OERER3NqWm1YZTFOd2RaME9yVXdrWFFidGtnSjRxQ0RzazdZLVlpNjlXeHFvNUl6enNGdk5ZT01NNnEzWlhvNHlsZkFoRG9PNUk5eUxLb2FtcGhWU1ZJNF9JcXBZZmtyN2RqS0YtVF95TWo5M2lpclJwQ1cxdXMweGVZQktZbDNHUQ?oc=5",
   "names": [
    "Kairos"
   ],
   "one_line": "The tanker Kairos broke its anchor and ran aground near Sozopol amid strong winds and rough seas.",
-  "recent": [],
+  "recent": [
+   {
+    "published": "2026-12-23T12:50:00+00:00",
+    "source": "Капитал",
+    "trade": false
+   }
+  ],
   "score": 85,
   "sources": [
    "BurgasMedia",
@@ -19432,7 +19452,8 @@
    "БТА",
    "The Maritime Executive",
    "The Sofia Globe",
-   "Perspectify"
+   "Perspectify",
+   "Капитал"
   ],
   "title": "Tanker Kairos Breaks Anchor and Runs Aground Near Sozopol Amid Strong Winds and Rough Seas",
   "topic": "Kairos tanker grounding Sozopol",
@@ -22304,19 +22325,19 @@
   "brk_score": 40,
   "first_seen": "2026-12-23T09:10:51+00:00",
   "headlines": [
-   "21-year-old college student dies in scooter-tanker collision in Mangaluru; rider dies by suicide on...",
-   "Woman dies in scooter-tanker collision; rider run over by train later",
    "Malayali female student meets tragic end in scooter accident in Mangaluru; classmate later found dead on railway track",
    "BTech student dies in scooter crash in Mangaluru; classmate travelling with her later dies by suicide",
    "Kasaragod BTech student dies in Mangaluru scooter crash; classmate travelling with her dies by suicide",
-   "Body found from Netravati Bridge hours after accident; tragic end for two Malayali students"
+   "Body found from Netravati Bridge hours after accident; tragic end for two Malayali students",
+   "Mangaluru: 21-Year-Old Woman Killed In Road Accident, Scooter Rider Dies By Suicide",
+   "Student Dies After Scooter-Tanker Collision; Grief-Stricken Rider Dies by Suicide"
   ],
   "hot": null,
-  "last_seen": "2026-12-23T18:07:40+00:00",
+  "last_seen": "2026-12-23T18:27:31+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOcTVaN1hSWnZ3T3g2YWtsQkE3YU1CLTAwTklXeTdlY3h3cTV3THRrV0NTbEdtVm14N09ZdkZVVkx2VDBOTENoajJ5SkUyNG01SXN4M1JBdDNPbFJWZmM1NGVuY3YzalN0S0YySF9aLWxQWm1LWElTVzA3cHBUUEVJV2xVVmUwRlJOTFBub2RkRFBpVkduWURhWmdBN2FFdkpVZmJTY2N2V2xjX0lFSzBhNmdJS3doNmVFdkdjbmhSbGt3b2U5Ykx3N3lrT0dkTEdoTEtmT2x0QnZNdk1OdXRMVm1memtzUHB3M0lXcURjNmo3VDRSM1VHbVVJSTh3U1dKMElHbEVYR0xJdnNh?oc=5",
-   "published": "2026-12-23T17:43:41+00:00",
-   "title": "Body found from Netravati Bridge hours after accident; tragic end for two Malayali students"
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQMXJOQkxMcmk4dUl2alJ4NUx3QTk4T2tjSVpBV21QMEFPbXVobGJBSWZtS3VETTVEeXZockJDaDRyMVUzMEFhQVNUdERQSlE5U3cwTFJVMGFwU3pqYm1nbEhCM1ByZWswYmVSeC1MU3doQU5ib2R5RFZYZkhQLTc4QmxPcUFMWkJxbmNxZTZ1TGhHQjB4N2ZVQ0c3OTZubGoyS1NOaHZyR09LNlBLVjJ2RUNNUklqRWxxSnJ6bTNnOG81N2pDczNzZHg5YTMyY0tSUml5VlhQTjRUTlJCX3FOTtIB5gFBVV95cUxOeUlGZHlJdEd5MXc1N1NHenBIWGhVMGtiZm0welpJN2tpOWo1SUZablBLdlZFNEN1VDh6MGQ4V0F6SkdTaUpSNElrSjlpQkp4ODFfRlc1T0JMNlVtdTFXRjlWNXk1RkU0dzdqZ1IwdWlsQks5UVRYZkFjUmswN0FSRy1zeEM1WnBaTS1jVVdHMEZOZ0lNLVFjbldEMklRX1BnbzlfUkNSaGlsMUZ0OXBsbTktOGNfVnFIVHluLUx5d21ja21iR0c2NGkzODEzak9WQ3dhUTVpY0JNOHZYQzY5bkRITnJvZw?oc=5",
+   "published": "2026-12-23T18:17:43+00:00",
+   "title": "Mangaluru: 21-Year-Old Woman Killed In Road Accident, Scooter Rider Dies By Suicide"
   },
   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOcTVaN1hSWnZ3T3g2YWtsQkE3YU1CLTAwTklXeTdlY3h3cTV3THRrV0NTbEdtVm14N09ZdkZVVkx2VDBOTENoajJ5SkUyNG01SXN4M1JBdDNPbFJWZmM1NGVuY3YzalN0S0YySF9aLWxQWm1LWElTVzA3cHBUUEVJV2xVVmUwRlJOTFBub2RkRFBpVkduWURhWmdBN2FFdkpVZmJTY2N2V2xjX0lFSzBhNmdJS3doNmVFdkdjbmhSbGt3b2U5Ykx3N3lrT0dkTEdoTEtmT2x0QnZNdk1OdXRMVm1memtzUHB3M0lXcURjNmo3VDRSM1VHbVVJSTh3U1dKMElHbEVYR0xJdnNh?oc=5",
   "names": [],
@@ -22366,6 +22387,16 @@
     "published": "2026-12-23T17:43:41+00:00",
     "source": "Dailyhunt",
     "trade": false
+   },
+   {
+    "published": "2026-12-23T18:17:43+00:00",
+    "source": "Deccan Chronicle",
+    "trade": false
+   },
+   {
+    "published": "2026-12-23T12:20:20+00:00",
+    "source": "Mangalorean.com",
+    "trade": false
    }
   ],
   "score": 40,
@@ -22376,7 +22407,9 @@
    "The Times of India",
    "Kerala Kaumudi",
    "Onmanorama",
-   "Dailyhunt"
+   "Dailyhunt",
+   "Deccan Chronicle",
+   "Mangalorean.com"
   ],
   "title": "Body found from Netravati Bridge hours after accident; tragic end for two Malayali students",
   "topic": "Mangaluru road collision",

@@ -1,5 +1,5 @@
 {
- "ai_calls": 222,
+ "ai_calls": 223,
  "alerts": [],
  "blocked": [
   {
@@ -341,6 +341,21 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Zelensky Thanks Trump for Air Defense Decision, Expects New US Missiles Shortly"
+  },
+  {
+   "conf": 90,
+   "reason": "Concerns regarding Russia-linked sabotage of European infrastructure.",
+   "title": "European Defense Firms Tighten Security as Russia-Linked Sabotage Threats Mount"
+  },
+  {
+   "conf": 100,
+   "reason": "Military arms production deal.",
+   "title": "Australia, US Sign 15-Year Deal to Develop and Produce MK-54 Torpedoes"
+  },
+  {
+   "conf": 100,
+   "reason": "Drone attacks on oil tankers in a conflict zone.",
+   "title": "Iraqi waters turn volatile as drones hit three oil tankers near Basra port"
   }
  ],
  "items": [
@@ -1707,6 +1722,41 @@
    "score": 30,
    "story": "local-traffic-stop",
    "title": "Hit-and-run crash at Circle K on Chapin Road, Chapin SC",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "kairos-tanker-grounding-sozopol",
+   "title": "Bulgaria is preparing to move the Kairos vessel back to the Gulf of Burgas",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "christmas-eve-storm-prep",
+   "title": "Storms threaten holiday travel",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "mangaluru-scooter-tanker-collision",
+   "title": "Mangaluru: 21-Year-Old Woman Killed In Road Accident, Scooter Rider Dies By Suicide",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "mangaluru-scooter-tanker-collision",
+   "title": "Student Dies After Scooter-Tanker Collision; Grief-Stricken Rider Dies by Suicide",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 40,
+   "story": "bc-ferries-weather-cancellations",
+   "title": "Ferry cancellations and highway warnings days before Christmas as snow and wind hits B.C.",
    "us": true
   }
  ],
