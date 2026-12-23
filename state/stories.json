@@ -3145,6 +3145,39 @@
   "topic": "Beirut port blast indictment",
   "us": true
  },
+ "beirut-port-disaster": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-23T12:45:38+00:00",
+  "headlines": [
+   "Beirut port disaster: Six years later the case moves closer to trial"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-23T12:45:38+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbEM1eFhqcks4NjROOW8xVzVhM1BsX0lpSTY1SXFFVUkwS3huUW1HRkpFaG9zc2ExREtIUzNvaHhIRnNPNXg4cVZ5X21UMW5JNHRiSmhCdEFFNHBIZFpjd0M4YjhnVHVFN0ZCY08zZU15TWhCci11VDZxRkVqN3UwNWhqQ1RXUkFtMWktMmFSSGd3ZERRUmc?oc=5",
+   "published": "2026-12-23T11:52:19+00:00",
+   "title": "Beirut port disaster: Six years later the case moves closer to trial"
+  },
+  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbEM1eFhqcks4NjROOW8xVzVhM1BsX0lpSTY1SXFFVUkwS3huUW1HRkpFaG9zc2ExREtIUzNvaHhIRnNPNXg4cVZ5X21UMW5JNHRiSmhCdEFFNHBIZFpjd0M4YjhnVHVFN0ZCY08zZU15TWhCci11VDZxRkVqN3UwNWhqQ1RXUkFtMWktMmFSSGd3ZERRUmc?oc=5",
+  "names": [],
+  "one_line": "The legal case regarding the 2020 Beirut port explosion moves closer to trial.",
+  "recent": [
+   {
+    "published": "2026-12-23T11:52:19+00:00",
+    "source": "safety4sea",
+    "trade": false
+   }
+  ],
+  "score": 35,
+  "sources": [
+   "safety4sea"
+  ],
+  "title": "Beirut port disaster: Six years later the case moves closer to trial",
+  "topic": "Beirut port trial",
+  "us": false
+ },
  "belfast-titanic-quarter-whiskey-bottling": {
   "alerted": null,
   "big_sent": false,
@@ -9045,42 +9078,6 @@
   "topic": "Country Knolls DUI crash",
   "us": true
  },
- "coweta-county-student-detained": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-16T12:40:19+00:00",
-  "brk_score": 5,
-  "eff": -58,
-  "first_seen": "2026-12-16T12:40:19+00:00",
-  "headlines": [
-   "Coweta County high school student detained after alleged threats, district says"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-16T12:40:19+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPckdnMkxKUzlXajl3S2JwaFVGX2NEamlCM3NhcUoxTjQtUm9fMm5QN1llOWpUTDVCMm1fakhPb2ZjcjFTY2lVdzd5Ql9yWnNpenB5Q1hsMXMyTXdENGNONGwtZUhvWmFHUUNLbnFtYTcwTzBzM2JSaHJXSXFNRi1LNXdORDdmV2FOZVprclRTY1p0UWNIOHZtamxyc0EtenpOMkRJc2ZNOWdhM3BHZkdWMG5TVTRIR2ZGZ1NQLU5xNmE?oc=5",
-   "published": "2026-12-16T04:03:52+00:00",
-   "title": "Coweta County high school student detained after alleged threats, district says"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPckdnMkxKUzlXajl3S2JwaFVGX2NEamlCM3NhcUoxTjQtUm9fMm5QN1llOWpUTDVCMm1fakhPb2ZjcjFTY2lVdzd5Ql9yWnNpenB5Q1hsMXMyTXdENGNONGwtZUhvWmFHUUNLbnFtYTcwTzBzM2JSaHJXSXFNRi1LNXdORDdmV2FOZVprclRTY1p0UWNIOHZtamxyc0EtenpOMkRJc2ZNOWdhM3BHZkdWMG5TVTRIR2ZGZ1NQLU5xNmE?oc=5",
-  "names": [],
-  "one_line": "A high school student in Coweta County was detained after allegedly making threats.",
-  "recent": [
-   {
-    "published": "2026-12-16T04:03:52+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 5,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Coweta County high school student detained after alleged threats, district says",
-  "topic": "Student detained for threats",
-  "us": true
- },
  "cowichan-marine-sar-sailboat-rescue": {
   "alerted": null,
   "big_sent": false,
@@ -12029,34 +12026,6 @@
   "topic": "Producer Eric Weinberg convicted",
   "us": true
  },
- "erie-penn-winter-weather-prep": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -58,
-  "first_seen": "2026-12-16T12:40:19+00:00",
-  "headlines": [
-   "City of Erie, PennDOT prepare for incoming winter weather"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-16T12:40:19+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNM0swREEtMWVqZFVKWm5JSVJRd19CYXZweTNkMkNBUDllUXc4Mlc3dWkxNXRrbDllZTZ3TmR6THhnNXJTbnlMbFllN1ctanpSWEpBbWpCYWhMRy10bzN2b3IyWnF2TVJQa1dyd3pVV1o1UnVERzV1RkhaelhlbnI1WW1COGFCTHBmRWdQZUJKTndLazZTUUZudE12SGduRlllV0Y0WUFFQ19mR1cxdGtPRDFIUQ?oc=5",
-   "published": "2026-12-15T23:25:02+00:00",
-   "title": "City of Erie, PennDOT prepare for incoming winter weather"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNM0swREEtMWVqZFVKWm5JSVJRd19CYXZweTNkMkNBUDllUXc4Mlc3dWkxNXRrbDllZTZ3TmR6THhnNXJTbnlMbFllN1ctanpSWEpBbWpCYWhMRy10bzN2b3IyWnF2TVJQa1dyd3pVV1o1UnVERzV1RkhaelhlbnI1WW1COGFCTHBmRWdQZUJKTndLazZTUUZudE12SGduRlllV0Y0WUFFQ19mR1cxdGtPRDFIUQ?oc=5",
-  "names": [],
-  "one_line": "Local authorities in Erie and PennDOT prepare equipment and crews for incoming winter weather.",
-  "recent": [],
-  "score": 5,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "City of Erie, PennDOT prepare for incoming winter weather",
-  "topic": "Winter weather preparation",
-  "us": true
- },
  "europa-2-kenya-maiden-arrival": {
   "alerted": null,
   "big_sent": false,
@@ -12912,42 +12881,6 @@
   ],
   "title": "Male overdose found unresponsive at Streets Ferry Road, Vanceboro NC",
   "topic": "Medical emergency response",
-  "us": true
- },
- "fleet-nuclear-hanwha-ocean-nuclear-barge": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -23,
-  "first_seen": "2026-12-15T18:36:19+00:00",
-  "headlines": [
-   "Fleet Nuclear and Hanwha Ocean Partner on Nuclear Barge Demonstration Plant",
-   "South Korean Shipbuilder To Develop 100 MW Floating Nuclear Power Plant In US"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-16T12:40:19+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMGJDenVFM1hQNGhSNnlHeGktVDJ2bzB5UGtRQW92UTZUY05zdE5MdFJPZkJ1STlxX0pvSnVxdUx3bVZycnE0YXFjYXVFZnIyaTdpSGp0THJ3bThvY2taaTZYLU1CcjZzcGlRS2NNRGFhYV9pVFRtLVlhRml5OVlXLTNNZ21vWlU?oc=5",
-   "published": "2026-12-16T11:44:07+00:00",
-   "title": "South Korean Shipbuilder To Develop 100 MW Floating Nuclear Power Plant In US"
-  },
-  "link": "https://maritime-executive.com/article/fleet-nuclear-and-hanwha-ocean-partner-on-nuclear-barge-demonstration-plant",
-  "names": [],
-  "one_line": "Fleet Nuclear and Hanwha Ocean partnered to build a nuclear barge demonstration plant.",
-  "recent": [
-   {
-    "published": "2026-12-16T11:44:07+00:00",
-    "source": "Marine Insight",
-    "trade": false
-   }
-  ],
-  "score": 40,
-  "sources": [
-   "The Maritime Executive",
-   "Marine Insight"
-  ],
-  "title": "Fleet Nuclear and Hanwha Ocean Partner on Nuclear Barge Demonstration Plant",
-  "topic": "Nuclear barge demonstration",
   "us": true
  },
  "flipped-truck-highway-95": {
@@ -18321,43 +18254,6 @@
   "topic": "Caretaker inheritance fraud",
   "us": true
  },
- "interstate-multi-vehicle-crash": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-16T12:11:09+00:00",
-  "brk_score": 15,
-  "eff": -48,
-  "first_seen": "2026-12-15T19:44:12+00:00",
-  "headlines": [
-   "Multi-vehicle crash causes morning delays on interstate",
-   "Report: Multiple crashes close I-275 ramps to I-71/75 in Northern Kentucky"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-16T12:11:09+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPX2ZlLUpscnRfTVhtQkx1OHA3c2dueGc4eF9kN1dYdlBQYndGLWgwQTZEclRVQ0pwcDlXZ3JNSHZOMTJ2cnFxTE8zc3FLWVhjUjdtM1RUMk43WnRJbEtTdG9KZzRia25ScTRQZEszMWpWVkhIRldNWkVaWlhiYU5IUFNzZXFwU2ZDanNyTkNuSFlERGFYWGFzZHJsWGRRaGJpSEpxS2ZDMnlrRWRTVnE4YV9iOUpURkJKcGpwelRoR05Uc3pOVVRGQjlWNE1UYXplcmRUOA?oc=5",
-   "published": "2026-12-16T11:14:26+00:00",
-   "title": "Report: Multiple crashes close I-275 ramps to I-71/75 in Northern Kentucky"
-  },
-  "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPX2ZlLUpscnRfTVhtQkx1OHA3c2dueGc4eF9kN1dYdlBQYndGLWgwQTZEclRVQ0pwcDlXZ3JNSHZOMTJ2cnFxTE8zc3FLWVhjUjdtM1RUMk43WnRJbEtTdG9KZzRia25ScTRQZEszMWpWVkhIRldNWkVaWlhiYU5IUFNzZXFwU2ZDanNyTkNuSFlERGFYWGFzZHJsWGRRaGJpSEpxS2ZDMnlrRWRTVnE4YV9iOUpURkJKcGpwelRoR05Uc3pOVVRGQjlWNE1UYXplcmRUOA?oc=5",
-  "names": [],
-  "one_line": "Multiple vehicle crashes closed the I-275 ramps to I-71/75 in Northern Kentucky.",
-  "recent": [
-   {
-    "published": "2026-12-16T11:14:26+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Report: Multiple crashes close I-275 ramps to I-71/75 in Northern Kentucky",
-  "topic": "Interstate multi-vehicle crash",
-  "us": true
- },
  "inverlussa-vessel-named-after-deckhand": {
   "alerted": null,
   "big_sent": false,
@@ -18933,56 +18829,6 @@
   ],
   "title": "Jane McDonald announces 2027 fan cruise with Nathan Carter and Mary Mac",
   "topic": "Jane McDonald fan cruise",
-  "us": false
- },
- "jappina-mogaru-tanker-car-crash": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-16T12:11:09+00:00",
-  "brk_score": 25,
-  "eff": -38,
-  "first_seen": "2026-12-16T10:15:04+00:00",
-  "headlines": [
-   "Tanker crushes car after highway accident at Jappina Mogaru",
-   "Mangaluru: Car Crushed in Tanker Collision on National Highway at Jeppinamogaru",
-   "Mangaluru: Petrol tanker rams into car near Netravathi Bridge; four injured"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-16T12:11:09+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1WLTVqczdPRG85YXVzcFFYZ1llVGVLdTFCSzNSQXRkTHR0cHJTVlBFNUdCMUtKVG9MRlVnTjJmQ1ozMmZ6N0NwdDc4S21MMkRLbVU3WXF6VURyS2NiWElNR3JGUUxfX3cwalBaVFF4bUJLUXNxQTUw?oc=5",
-   "published": "2026-12-16T11:59:27+00:00",
-   "title": "Mangaluru: Petrol tanker rams into car near Netravathi Bridge; four injured"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZHNVdTdCeFZ0MDZmelY2ZktTdFBQb0NpZ3U0aEROVGFDak5yZ1EtWEZnRnBGa3Y5RVhOQkM5OHB1bWlGX2FYQURScG1ZOG5tdEM0Wl9sVUlrd1pmODhzYURINGtKUjlqVlg3TnM4WS1PSmROSTJTQlJmb1lPY25GVVhmRU8yVVZBalNvcXJMcFFmSGFib1NSMjQtcVp4bS11TkdtM0d6N1ZnVG_SAbMBQVVfeXFMUEI1M1F2UWRCRGROdjc1UXFVRVhfWHFOWGdWRVRIMjFqRVRId1ZLWHN1VlZGeFdLcDY0QTV0VXE2VDBaY3hXQmJXeVk2RVBONS1RNkEwYW9rUVYwZEFFZFM0bmY4WTFPanJod1lNc2czMG1EVnA2WTJtdVhCZXBLX0Fyejh3UXMza1UwZ1RIMGFVUmU2ZlkyNjJkTWZWNlVsRUZCOGY4YzFXSS1uS1NWenB1dmc?oc=5",
-  "names": [],
-  "one_line": "A car was crushed in a collision with a tanker on the national highway at Jeppinamogaru in Mangaluru.",
-  "recent": [
-   {
-    "published": "2026-12-16T10:09:35+00:00",
-    "source": "newskarnataka.com",
-    "trade": false
-   },
-   {
-    "published": "2026-12-16T10:02:02+00:00",
-    "source": "Mangalorean.com",
-    "trade": false
-   },
-   {
-    "published": "2026-12-16T11:59:27+00:00",
-    "source": "Daijiworld",
-    "trade": false
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "newskarnataka.com",
-   "Mangalorean.com",
-   "Daijiworld"
-  ],
-  "title": "Mangaluru: Car Crushed in Tanker Collision on National Highway at Jeppinamogaru",
-  "topic": "Tanker crushes car on highway",
   "us": false
  },
  "jaw-patient-health-board-concerns": {
@@ -21635,20 +21481,20 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-23T12:06:41+00:00",
+  "brk_at": "2026-12-23T12:45:38+00:00",
   "brk_score": 10,
   "eff": 10,
   "first_seen": "2026-12-23T02:21:02+00:00",
   "headlines": [
-   "Diabetic emergency for 55-year-old man in Albany, Albany NY",
    "Dog Found Dead in Cave Spring House Fire",
    "70-year-old man with chest pain and breathing trouble, Rome GA",
    "Medical response near Northside Drive in Atlanta, Atlanta GA",
    "Woman age 60 experiences chest pain near Albany, Albany NY",
-   "One person killed, multiple injured after tornado tears through Jasper County"
+   "One person killed, multiple injured after tornado tears through Jasper County",
+   "A tornado hit southern Jasper County Tuesday evening, causing multiple injuries and major damage"
   ],
   "hot": null,
-  "last_seen": "2026-12-23T12:06:41+00:00",
+  "last_seen": "2026-12-23T12:45:38+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRGdYWFRzMjFDa2o2Y0JJQ3RiOUxmYlZqeDl3SlY0czloTGMtLUFuVVpQV2dqdktBcWZIdGNVc21CaUVULVdRQ1hkTVNqcVlTY09xbFJiQWpHNS1EQ250V0Y2akJRcUxWRjFLZXRmc2tYRVNUNXpDaWEyN2JZUjd2b3l2S1plMjZRdkx6Q2doN0UxQzFnc3laeERZNklLWTM5SnlKS2V5NXZPLWgzdUJWbU54ZzBOTGw1?oc=5",
    "published": "2026-12-23T07:45:11+00:00",
@@ -21675,6 +21521,11 @@
    },
    {
     "published": "2026-12-23T04:21:57+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   },
+   {
+    "published": "2026-12-23T05:40:52+00:00",
     "source": "NewsBreak: Local News & Alerts",
     "trade": false
    }
@@ -22529,10 +22380,11 @@
   "headlines": [
    "Lessons learned: Proper crew familiarization is essential for safe mooring operations",
    "FastCat operator probed amid violations",
-   "Lessons learned: Hands-free does not mean distraction-free"
+   "Lessons learned: Hands-free does not mean distraction-free",
+   "Britannia Club: Safe use of portable ladders requires careful risk assessment"
   ],
   "hot": null,
-  "last_seen": "2026-12-23T12:06:41+00:00",
+  "last_seen": "2026-12-23T12:45:38+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONWZSMXZLS3VscTExYWhFMUd5STRjQnJQYTFDU21FM2tfVEE5Z09fb3h4azY3anptMld4VUZyZGFZbDdxcGJqTXNJMmdjWDFnYkFGdm0wSV95ZWF6U0pRdGVkODExWlNMUVhac2NjQmhSemRFazNjLVZCZW4wRWstZTFhejc2TlBO?oc=5",
    "published": "2026-12-23T11:52:20+00:00",
@@ -22544,6 +22396,11 @@
   "recent": [
    {
     "published": "2026-12-23T11:52:20+00:00",
+    "source": "safety4sea",
+    "trade": false
+   },
+   {
+    "published": "2026-12-23T11:51:27+00:00",
     "source": "safety4sea",
     "trade": false
    }
@@ -24157,14 +24014,15 @@
   "headlines": [
    "Contractors halt MSC Baltic III wreck removal work in Canada as project nears completion",
    "Salvage of MSC Baltic III Suspended Due to Winter Conditions",
-   "Canada Pauses MSC Baltic III Wreck Removal For Winter With 88% Of Ship Already Removed"
+   "Canada Pauses MSC Baltic III Wreck Removal For Winter With 88% Of Ship Already Removed",
+   "Winter conditions halt final phase of MSC Baltic III wreck removal"
   ],
   "hot": null,
-  "last_seen": "2026-12-23T12:06:41+00:00",
+  "last_seen": "2026-12-23T12:45:38+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5wQTRvMlFsbmFhRDdGbFl5VTRKQ1RZSWVCNzYzV1ppSEc4bkJBSHN5X3FxdTZ3Yi10QW5JSThqMVhiNlJxVmd2UkVnZjMtRlg2SnktVlduUFU4Rnc4dVVQa2MwUFZPZVMtMkdYeVN4X0tCZUI4cW9WSFU3M0xXdw?oc=5",
-   "published": "2026-12-23T11:10:49+00:00",
-   "title": "Canada Pauses MSC Baltic III Wreck Removal For Winter With 88% Of Ship Already Removed"
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMk1YMFowQUctaGtqZkhSVk9ZRXhsN2VhY1hrc2g1bm1sanJzUDFVQmNnYmlvVkJmWTYwZkozMUQzR1I1WnJjeGFqUkV4ZElHUk03bktuR2VDclhNRGRLMUdSZHF0ZlV2N2gydlI4M1BXSFFZRzFWZFRTOEFSWGlBTG5XXzFHei1scjFXd0dDb0JSTnNw?oc=5",
+   "published": "2026-12-23T11:52:22+00:00",
+   "title": "Winter conditions halt final phase of MSC Baltic III wreck removal"
   },
   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTE5ydkJRNzEwQU1iMkpFSFZqaklrT3pkVk9jSmgwS1dvYjBPOHV5THRybXJITHpzN3RJekdWSmVNdG1wRC1qUzFfaHE1Nm5WSkRvelZ5cjZBVW5yN05GdzROX01TdXRCYTctVkJvOElsc0RQM2Z6el9hMkw1UEdZUUxRQ3lkSDljVkNxV2RjYTdhRXRNVkQzWHdtTVNaMXc5?oc=5",
   "names": [
@@ -24176,13 +24034,19 @@
     "published": "2026-12-23T11:10:49+00:00",
     "source": "Marine Insight",
     "trade": false
+   },
+   {
+    "published": "2026-12-23T11:52:22+00:00",
+    "source": "safety4sea",
+    "trade": false
    }
   ],
   "score": 45,
   "sources": [
    "www.rivieramm.com",
    "The Maritime Executive",
-   "Marine Insight"
+   "Marine Insight",
+   "safety4sea"
   ],
   "title": "Salvage of MSC Baltic III Suspended Due to Winter Conditions",
   "topic": "MSC Baltic III salvage",
@@ -29554,53 +29418,6 @@
   ],
   "title": "Coast Guard, LAFD try to contain hazardous material release at Port of LA",
   "topic": "Port of LA hazardous substance response",
-  "us": true
- },
- "port-of-la-methyl-bromide-container-leak": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-16T12:40:19+00:00",
-  "brk_score": 60,
-  "eff": -3,
-  "first_seen": "2026-12-15T23:26:41+00:00",
-  "headlines": [
-   "Coast Guard leads investigation of methyl bromide container leak at L.A. port",
-   "Container removed from ship following onboard gas leak at Port of Los Angeles",
-   "Leaking Methyl Bromide Container Removed From Maersk Yosemite At Port Of Los Angeles"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-16T12:40:19+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTVdXX3dYajJVR01Pc0hLQUJDeWhReHI2eHlzbnFvNTBpcFFlbVhIc0U3OEcxa1JXTTh1V3JGMnBXT2xBQUpCdVQ0WEdMbWZNYk5fOGlLeW5zWXZmVDR1VWwzYkE3OTZFcWV4SzBKd3BzV0d5R3JIbWNkZFM5SWlhcXZPRkt3U3NO?oc=5",
-   "published": "2026-12-16T11:38:58+00:00",
-   "title": "Leaking Methyl Bromide Container Removed From Maersk Yosemite At Port Of Los Angeles"
-  },
-  "link": "https://www.bairdmaritime.com/security/incidents/maersk-yosemite-methyl-bromide-container",
-  "names": [
-   "Maersk Yosemite"
-  ],
-  "one_line": "A container was removed from a ship following an onboard gas leak at the Port of Los Angeles, prompting US Coast Guard air monitoring.",
-  "recent": [
-   {
-    "published": "2026-12-16T06:44:28+00:00",
-    "source": "Baird Maritime",
-    "trade": true
-   },
-   {
-    "published": "2026-12-16T11:38:58+00:00",
-    "source": "Marine Insight",
-    "trade": false
-   }
-  ],
-  "score": 60,
-  "sources": [
-   "Daily Breeze",
-   "Baird Maritime",
-   "Marine Insight"
-  ],
-  "title": "Container removed from ship following onboard gas leak at Port of Los Angeles",
-  "topic": "Methyl bromide container leak LA port",
   "us": true
  },
  "port-otago-dredger-delivery": {
@@ -35348,48 +35165,6 @@
   "topic": "Suriname US drug intercept",
   "us": true
  },
- "svitzer-balder-electric-tug-gothenburg": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -13,
-  "first_seen": "2026-12-15T15:31:57+00:00",
-  "headlines": [
-   "World's Largest Electric Escort Tug Arrives in Gothenburg",
-   "World’s Largest Electric Escort Tug Arrives at the Port of Gothenburg",
-   "World’s largest electric tug set to go to work at the Port of Gothenburg",
-   "World’s Largest Battery-Powered Escort Tug Arrives At Port Of Gothenburg In Sweden"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-16T12:40:19+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5TM3hJYnVWRklQWTJva09maEExV2dmREZYVlkwLVNmQmw2YmhnYWJCeUl6R09wZ0h4YnlfSGNnRl9UNGtScWVEY1BpanVrWXdza0NPMWVjSU5pV2ZfX0o5cnZIMThhS2EybTRsZWtMdk5TOHhDNnc?oc=5",
-   "published": "2026-12-16T11:44:55+00:00",
-   "title": "World’s Largest Battery-Powered Escort Tug Arrives At Port Of Gothenburg In Sweden"
-  },
-  "link": "https://maritime-executive.com/article/worlds-largest-electric-escort-tug-arrives-at-the-port-of-gothenburg",
-  "names": [
-   "Svitzer Balder"
-  ],
-  "one_line": "The world's largest battery-driven escort tug, Svitzer Balder, arrived at the Port of Gothenburg.",
-  "recent": [
-   {
-    "published": "2026-12-16T11:44:55+00:00",
-    "source": "Marine Insight",
-    "trade": false
-   }
-  ],
-  "score": 50,
-  "sources": [
-   "MarineLink",
-   "The Maritime Executive",
-   "Marine Log",
-   "Marine Insight"
-  ],
-  "title": "World’s Largest Electric Escort Tug Arrives at the Port of Gothenburg",
-  "topic": "World's largest electric tug arrives",
-  "us": false
- },
  "svpd-electric-motorcycle-warning": {
   "alerted": null,
   "big_sent": false,
@@ -40232,34 +40007,6 @@
   "title": "Windstar Cruises completes major refurbishment of Wind Surf",
   "topic": "Wind Surf major refurbishment",
   "us": false
- },
- "windcrest-elementary-bus-crash": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "eff": -53,
-  "first_seen": "2026-12-16T12:40:19+00:00",
-  "headlines": [
-   "NEISD: 21 Windcrest Elementary students on bus involved in crash; no injuries"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-16T12:40:19+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRmFoYlFMTS03TTU2dnRFajU1d3BPbHdOVUxOREpkM3psa0llVXJtUVhKZFVLUzVOOWRDS3hWdE5leEgwUmp2S3JuWDg1N21BdkpHMWRHUFJwWlJYM2pxcVdJVmtzVWllVi1abmltWjBCVVp2LVdyVDdVQ0xxVllaVFFyODRtSlpTOHlja2I3SE5uc0tNYktN?oc=5",
-   "published": "2026-12-15T18:01:47+00:00",
-   "title": "NEISD: 21 Windcrest Elementary students on bus involved in crash; no injuries"
-  },
-  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRmFoYlFMTS03TTU2dnRFajU1d3BPbHdOVUxOREpkM3psa0llVXJtUVhKZFVLUzVOOWRDS3hWdE5leEgwUmp2S3JuWDg1N21BdkpHMWRHUFJwWlJYM2pxcVdJVmtzVWllVi1abmltWjBCVVp2LVdyVDdVQ0xxVllaVFFyODRtSlpTOHlja2I3SE5uc0tNYktN?oc=5",
-  "names": [],
-  "one_line": "A school bus carrying elementary students was involved in a crash with no injuries reported.",
-  "recent": [],
-  "score": 10,
-  "sources": [
-   "cedarnews.net"
-  ],
-  "title": "NEISD: 21 Windcrest Elementary students on bus involved in crash; no injuries",
-  "topic": "School bus crash",
-  "us": true
  },
  "windstar-cruises-star-explorer-delivery": {
   "alerted": null,

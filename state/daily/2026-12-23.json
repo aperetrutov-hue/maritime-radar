@@ -1,5 +1,5 @@
 {
- "ai_calls": 150,
+ "ai_calls": 155,
  "alerts": [],
  "blocked": [
   {
@@ -191,6 +191,16 @@
    "conf": 100,
    "reason": "Military strike on cargo ship in conflict zone",
    "title": "US Warplane Disables Panama-Flagged Cargo Ship In Gulf Of Oman Over Iran Blockade"
+  },
+  {
+   "conf": 90,
+   "reason": "Sanctioned asset of a Russian billionaire",
+   "title": "Italians have already spent over $42 million looking after a Russian billionaire's seized Sailing Yacht A. Now locals in Ancona are furious as their beloved dock is fenced off with concrete and steel barriers to keep them away from the very superyacht they paid t"
+  },
+  {
+   "conf": 80,
+   "reason": "Strategic analysis of war infrastructure",
+   "title": "The Damn Dams That Could End Russia"
   }
  ],
  "items": [
@@ -1074,6 +1084,34 @@
    "score": 45,
    "story": "msc-baltic-iii-salvage",
    "title": "Canada Pauses MSC Baltic III Wreck Removal For Winter With 88% Of Ship Already Removed",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 0,
+   "story": "local-medical-emergency",
+   "title": "A tornado hit southern Jasper County Tuesday evening, causing multiple injuries and major damage",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "msc-baltic-iii-salvage",
+   "title": "Winter conditions halt final phase of MSC Baltic III wreck removal",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "beirut-port-disaster",
+   "title": "Beirut port disaster: Six years later the case moves closer to trial",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "maritime-safety-lessons",
+   "title": "Britannia Club: Safe use of portable ladders requires careful risk assessment",
    "us": false
   }
  ],
