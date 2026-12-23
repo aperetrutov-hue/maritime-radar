@@ -1,5 +1,5 @@
 {
- "ai_calls": 196,
+ "ai_calls": 197,
  "alerts": [],
  "blocked": [
   {
@@ -271,6 +271,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Sweden Joins Germany to Develop and Buy Taurus Neo Cruise Missile"
+  },
+  {
+   "conf": 90,
+   "reason": "Attack on a mining project site in a conflict-prone region.",
+   "title": "Pakistan Vows Reko Diq Attackers Will Be ‘Fully Accounted For’"
   }
  ],
  "items": [
@@ -1428,6 +1433,34 @@
    "story": "bangladesh-cigarette-smuggling-arrest",
    "title": "Cocaine hidden in a jacket on arrival: 19-year-old arrested in Lampedusa",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "kairos-tanker-grounding-sozopol",
+   "title": "“Maritime Administration” launches procedure to move the Kairos ᐉ News from Fakti.bg",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "liverpool-police-appeal",
+   "title": "Dangerous man jailed for life after being caught by his own messages",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 70,
+   "story": "ss-united-states-reef",
+   "title": "SS United States Dive 12-20-26",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "pacific-coast-towns",
+   "title": "Monterey Beach Access: 17 Shores Closed Through Dec. 26",
+   "us": true
   }
  ],
  "morning_sent": true,
