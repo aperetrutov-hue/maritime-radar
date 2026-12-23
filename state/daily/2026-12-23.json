@@ -1,5 +1,5 @@
 {
- "ai_calls": 243,
+ "ai_calls": 248,
  "alerts": [],
  "blocked": [
   {
@@ -421,6 +421,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Semi-submersible vessels capable of carrying 18,000 pounds being developed for U.S. Marines — The War Zone"
+  },
+  {
+   "conf": 100,
+   "reason": "Directly references the ongoing Iran war impacting global oil prices and Russian revenue.",
+   "title": "Russian Oil Revenue Set to Drop by 6%, Lowest Since 2020"
   }
  ],
  "items": [
@@ -2061,6 +2066,20 @@
    "story": "clark-county-fire-truck-crash",
    "title": "Clark County fire engine rolls over on snowy road",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "local-traffic-stop",
+   "title": "Large box blocking traffic lane on Burnett Ferry Road, Rome GA",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "new-york-harbor-boat-capsizing",
+   "title": "Skipper Pleads Guilty to Seaman's Manslaughter for NY Harbor Capsizing",
+   "us": true
   }
  ],
  "morning_sent": true,
@@ -2070,7 +2089,8 @@
   "peru-landslide-disaster",
   "asansol-chinakuri-mine-disaster",
   "spacex-starship-flight-16",
-  "seatac-snow-ice-airport-shutdown"
+  "seatac-snow-ice-airport-shutdown",
+  "jasper-county-texas-tornado"
  ],
  "yt_searches": 0
 }

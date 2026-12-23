@@ -6318,5 +6318,31 @@
    "toll"
   ],
   "what": "A new report identifies Russian-ordered drones as the cause of the munitions plant explosion and confirms the death toll has risen to 20."
+ },
+ {
+  "alts": [],
+  "at": "2026-12-23T20:44:02+00:00",
+  "id": [
+   "jasper",
+   "texas"
+  ],
+  "key": "jasper-county-texas-tornado",
+  "kind": "event",
+  "niche": "DISASTER",
+  "src": "first",
+  "tid": [
+   "jasper"
+  ],
+  "tk": [
+   "100",
+   "150",
+   "county",
+   "damaged",
+   "home",
+   "left",
+   "person",
+   "tornado"
+  ],
+  "what": "A tornado in Jasper County, Texas, left one person dead and damaged 100-150 homes."
  }
 ]
