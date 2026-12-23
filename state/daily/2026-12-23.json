@@ -1,5 +1,5 @@
 {
- "ai_calls": 248,
+ "ai_calls": 249,
  "alerts": [],
  "blocked": [
   {
@@ -426,6 +426,11 @@
    "conf": 100,
    "reason": "Directly references the ongoing Iran war impacting global oil prices and Russian revenue.",
    "title": "Russian Oil Revenue Set to Drop by 6%, Lowest Since 2020"
+  },
+  {
+   "conf": 100,
+   "reason": "US military strike on drug boat",
+   "title": "US Southern Command ने कैरेबियन सागर में कथित ड्रग तस्करी से जुड़े एक जहाज को नष्ट करने की कार्रवाई का वीडियो जारी किया है।\n\n#USSouthernCommand #USMilitary #Caribbean #DrugTrafficking #AntiDrugOperation #MaritimeSecurity #WorldNews"
   }
  ],
  "items": [
@@ -2080,6 +2085,48 @@
    "story": "new-york-harbor-boat-capsizing",
    "title": "Skipper Pleads Guilty to Seaman's Manslaughter for NY Harbor Capsizing",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "daily-news-roundup",
+   "title": "Morning Headlines: December 23",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 40,
+   "story": "malaysia-trafficking-rescue",
+   "title": "Coast Guard rescues 51 from Malaysia-bound boats, arrests 19 traffickers",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "spanish-navy-training",
+   "title": "COPEX 26 simulates an armed boarding operation: Spain's FGNE and Navy intercept a suspicious vessel",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 40,
+   "story": "teknaf-trafficking-rescue",
+   "title": "75 rescued from trafficking boats off Teknaf, 21 suspects detained",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "sri-lanka-smuggling-seizure",
+   "title": "Navy seizes consignment of smuggled Kendu leaves in Kandakkuliya, Puttalam",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "mexican-navy-smuggling-seizure",
+   "title": "Mexican Navy Seizes 8 Million Fake Cigarettes in Michoacán",
+   "us": false
   }
  ],
  "morning_sent": true,
