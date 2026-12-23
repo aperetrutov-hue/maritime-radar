@@ -1,5 +1,5 @@
 {
- "ai_calls": 87,
+ "ai_calls": 92,
  "alerts": [],
  "blocked": [
   {
@@ -71,6 +71,11 @@
    "conf": 80,
    "reason": "Historical naval conflict context.",
    "title": "Yeonpyeong Battle Heroes Face Scrap Metal Fate Again"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "More attacks in Strait of Hormuz, in Red Sea, and near Iraq"
   }
  ],
  "items": [
@@ -549,9 +554,51 @@
    "story": "statue-of-liberty-boat-capsizing",
    "title": "N.J. boat captain pleads guilty in deaths of mother, infant in boat capsizing",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "saudi-port-seafarer-death",
+   "title": "OWWA pledges support for family of Filipino seafarer killed in Saudi port strike",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "amazon-santa-boat",
+   "title": "Santa Claus Skips The Sleigh, Travels By Boat Along Amazon River To Reach Remote Brazilian Community",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "uss-arkansas-delivery",
+   "title": "Attack submarine Arkansas delivered to US Navy",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "spanish-terminal-storm-fire",
+   "title": "Saltwater flooding leads to massive electric car fire at Spanish port",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "new-zealand-grounding-oversight",
+   "title": "New Zealand grounding reveals gap in oversight",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "daily-news-roundup",
+   "title": "Marine round-up : 23rd December 2026",
+   "us": false
   }
  ],
- "morning_sent": false,
+ "morning_sent": true,
  "world_sent": [
   "serbia-tnt-plant-explosion-external-interference",
   "seatac-airport-snow-ground-stop"
