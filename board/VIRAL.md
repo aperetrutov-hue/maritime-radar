@@ -1,4 +1,4 @@
-# News board — Wed 23 Dec 07:55 Vilnius
+# News board — Wed 23 Dec 08:24 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -11,4 +11,4 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 5 outlets · first report 38 h ago · [news](https://news.google.com/rss/articles/CBMimAFBVV95cUxOSFFYbTVKLTc1dTZrRGRuYkhSUkxULU9VZ21CNVZOZ1FMV3R3S3dweHZ1cV84REZfblQyNmhoOWM3M0J2eTlRUU1TZkhvOXBHLVlNTVpEczNmbTJ1OEhFdnZuYUlQREhSMFpJVHVjMHhTSi1ROV9SVUJ0dFN2NHpqUmtQUXpXVzdTZ2MySHlfZFRzYjhrZFJwSg?oc=5)
 - **41** 🎥 **Naseebo Lal viral video** — A police officer in Lahore was arrested after a video of singer Naseebo Lal performing inside a police station went viral.
   - Angle: Police Officer Arrested After Viral Singing Video at Station · Show: viral singing video · Next: disciplinary hearing
-  - 13 outlets · first report 32 h ago · [news](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcVVLSlpId0NhQWExdUs5emFkSmtrNEN6SkpsQW1WRHV2V0x3RTVNeU1MckVabkNrbV9HWnA0aHh2MDRXNmk2Z1U1Rm9UNkFYZmhnb1c3YjRyWWJhc3FEU0F6T3g2cjhRNVFGcnRoYk5Uc3ltRGt4aEFPSzh0Zy14MWdtNzEycFIwUHlqcHJFVWQtVlVrdHhMSGRVTElpdlNJU0s0Mk53cGp3YlN6S2xnYUVfZ1BZX2ZhTUlR0gHDAUFVX3lxTFA0ZXBvVUdVSEdhUEtHWDJYM3RZRUowV3FNUkNZN0ZvVmtZTU1TNVphMVdxc2VZV0dBU2d6TlU3N0dWNVF0aTJBdjlXNmpzeDRVVUFSVW5fQnRBU2V0X1BtZW1yY2wzeUtVVlpyVFJwTTJnRzAzajktN09BMkdYeTNESWs2ZHIyd1JQM3ZMLWxndk1NbVBsY0VIYTRYYmVVSHF0R2UtSTlxYXlYRUpza3RDaFFkT0ptdUcwU1dLVDZEUndsWQ?oc=5)
+  - 13 outlets · first report 33 h ago · [news](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcVVLSlpId0NhQWExdUs5emFkSmtrNEN6SkpsQW1WRHV2V0x3RTVNeU1MckVabkNrbV9HWnA0aHh2MDRXNmk2Z1U1Rm9UNkFYZmhnb1c3YjRyWWJhc3FEU0F6T3g2cjhRNVFGcnRoYk5Uc3ltRGt4aEFPSzh0Zy14MWdtNzEycFIwUHlqcHJFVWQtVlVrdHhMSGRVTElpdlNJU0s0Mk53cGp3YlN6S2xnYUVfZ1BZX2ZhTUlR0gHDAUFVX3lxTFA0ZXBvVUdVSEdhUEtHWDJYM3RZRUowV3FNUkNZN0ZvVmtZTU1TNVphMVdxc2VZV0dBU2d6TlU3N0dWNVF0aTJBdjlXNmpzeDRVVUFSVW5fQnRBU2V0X1BtZW1yY2wzeUtVVlpyVFJwTTJnRzAzajktN09BMkdYeTNESWs2ZHIyd1JQM3ZMLWxndk1NbVBsY0VIYTRYYmVVSHF0R2UtSTlxYXlYRUpza3RDaFFkT0ptdUcwU1dLVDZEUndsWQ?oc=5)

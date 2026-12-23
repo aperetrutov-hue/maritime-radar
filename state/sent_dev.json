@@ -2509,6 +2509,20 @@
     "plan",
     "rockslide",
     "westbound"
+   ],
+   [
+    "64",
+    "ahead",
+    "closed",
+    "eastbound",
+    "lane",
+    "major",
+    "mountain",
+    "remain",
+    "reopened",
+    "rockslide",
+    "schedule",
+    "westbound"
    ]
   ],
   "at": "2026-12-16T19:46:51+00:00",
@@ -5972,5 +5986,30 @@
    "toll"
   ],
   "what": "Serbia raises death toll from arms factory explosions to 16 people with over 1,700 injured."
+ },
+ {
+  "alts": [],
+  "at": "2026-12-23T06:24:43+00:00",
+  "id": [
+   "seatac"
+  ],
+  "key": "seatac-airport-snow-ground-stop",
+  "kind": "update",
+  "niche": "FLIGHT",
+  "src": "update",
+  "tid": [
+   "seatac"
+  ],
+  "tk": [
+   "500",
+   "airport",
+   "cancellation",
+   "hundred",
+   "passenger",
+   "snowstorm",
+   "stranded",
+   "sudden"
+  ],
+  "what": "Hundreds of passengers were stranded on planes at Sea-Tac Airport as a sudden snowstorm led to over 500 flight cancellations."
  }
 ]
