@@ -1,4 +1,4 @@
-# News board — Wed 23 Dec 09:53 Vilnius
+# News board — Wed 23 Dec 10:22 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -12,12 +12,12 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **52** 🇺🇸 📹 **Deadly train crash Biloxi crossings** — A deadly train crash in Biloxi forced the emergency closure of three major rail crossings.
   - Angle: Deadly Train Crash Closes Multiple Crossings in Biloxi · Show: train crash site and closed crossings · Next: Police and NTSB update
   - 6 outlets · first report 43 h ago · [news](https://news.google.com/rss/articles/CBMimAFBVV95cUxQemVlaWNjZFF5SnFlZFpkeXpUUDlHNHV3bTdhbldCeFR1S05UY1JueEwtTnBWSnZrWDJncGRGWEdHSW5xZ3lMRk5qdnFlSWVCRlpweFl3RThQMTk1cktKc0lKcjE3bTdHcGdoY0JURlJSbkJqQ1RBeW1qcmhRUjZTRk5SbExTUkViaDVab2pCSGdnWFRaakVGbw?oc=5)
+- **52** 📹 **Tokyo train derailment** — Five people were injured when a commuter train derailed during the morning rush hour in Tokyo.
+  - Angle: Commuter train derails in Tokyo, 5 injured · Show: derailment site · Next: official accident report
+  - 49 outlets · first report 10 h ago · [news](https://news.google.com/rss/articles/CBMingFBVV95cUxPMFVPcmxLUGJOMUJVa0FZVmVoekEyVmx3V1V4eUZ2SktjOHVfcFRNOGI1R1lSM2ZzOWVSaTE4X0dwLXE0T1htQk54QmJLR3NZWDR4Q25lcEdNcEctUVdpbmp4UEdVS0JQQzB1bG9UYUtlR3ByRV9xclVERnEwMnZieFd4bHRPLWcwVVExdE1Hck1WNlJBVGRHT0ZHbk5QQQ?oc=5)
 - **50** 🇺🇸 📹 **LA Metro train crash** — A motorcyclist was killed after colliding with a Metro A Line train in downtown Los Angeles.
   - Angle: Motorcyclist killed in collision with Metro train in downtown Los Angeles · Show: crash scene
-  - 6 outlets · first report 37 h ago · [news](https://news.google.com/rss/articles/CBMipAFBVV95cUxQS19RTExWMjBibU42Ymt4b3FjTFJsUk12bFpaYWdjdEtYcnNEaWYyY1h4dEdBYlczRkl4RUFjaGxJZldsNWx3Ynd2aFFMN0tpLTE2aG5OY1Q0OWg1ZEVzUGVWaVpGVElKWlJnVzg5anV3ck11d3ZkQ0J3NGxRWkNhdXlSVjRrSTh2U0Z6TjVXeW1COHBSb0xUT1A0QUQwdDJqWnJNYQ?oc=5)
+  - 6 outlets · first report 38 h ago · [news](https://news.google.com/rss/articles/CBMipAFBVV95cUxQS19RTExWMjBibU42Ymt4b3FjTFJsUk12bFpaYWdjdEtYcnNEaWYyY1h4dEdBYlczRkl4RUFjaGxJZldsNWx3Ynd2aFFMN0tpLTE2aG5OY1Q0OWg1ZEVzUGVWaVpGVElKWlJnVzg5anV3ck11d3ZkQ0J3NGxRWkNhdXlSVjRrSTh2U0Z6TjVXeW1COHBSb0xUT1A0QUQwdDJqWnJNYQ?oc=5)
 - **49** 🇺🇸 **Jackson County train derailment** — A train derailed in Jackson County, Alabama, with no injuries reported.
   - Angle: Train derailment reported in Jackson County · Show: derailment site photos
   - 11 outlets · first report 10 h ago · [news](https://news.google.com/rss/articles/CBMiWkFVX3lxTE95NGFtMUxGVVNyV0hNZllMN3RsNDN4QkNrVE1hRTJINW51clFQcl9FTm9zNC1sa1NVQVJpYlNyS0M1U3FSMzBTQ2FEYzI5d2I5VDh0Q0hXVzlLZw?oc=5)
-- **45** 📹 **Tokyo train derailment** — Five people were injured when a commuter train derailed during the morning rush hour in Tokyo.
-  - Angle: 5 Injured in Tokyo Commuter Train Derailment · Show: derailment site · Next: official accident report
-  - 34 outlets · first report 10 h ago · [news](https://news.google.com/rss/articles/CBMi6gFBVV95cUxOc0VJTl9wOWNTSEphak42ZjdXSWZmaS03T2dUN0cxbVRuRHVDMHhlek1HaTgtM1NkUXVQRm85aUZXWjRSWlo1elJ4T2FMOURRVU1nSXRXWHItR1BlOERqeXNmS3I1X2xCY0FJVW1tck5nVmEtc3dHWFc3Z0hNaEFTNEVydWhpSlhyNDNVdURFNFVyMnN1TlNtRGRrbkw2MUNWYjc3RDJJWnlVaGF3Q1hBcUVuMjVoQlBGdm52Mm1Ddk9XUE9ybVRuZWlDaDRnVXRNMzlncE9tcEdUMV81Z0VWWHo2ek9VMXlPeFE?oc=5)
