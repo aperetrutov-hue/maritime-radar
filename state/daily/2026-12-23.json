@@ -1,5 +1,5 @@
 {
- "ai_calls": 217,
+ "ai_calls": 218,
  "alerts": [],
  "blocked": [
   {
@@ -316,6 +316,26 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Iran's Mine Controversy in Hormuz: International Reports Reveal Inconsistencies"
+  },
+  {
+   "conf": 85,
+   "reason": "Likely related to regional maritime tensions and attacks on shipping in the Persian Gulf.",
+   "title": "Nakilat says LNG carrier hit in Persian Gulf waters, damage unclear"
+  },
+  {
+   "conf": 90,
+   "reason": "Shadow fleet tanker removal.",
+   "title": "Bulgaria Bids Towing of Derelict Shadow Tanker From Its Shores"
+  },
+  {
+   "conf": 100,
+   "reason": "Direct involvement in active maritime conflict and military strikes.",
+   "title": "Maersk box ship reportedly hit; tanker crew killed and injured; US strikes bulker"
+  },
+  {
+   "conf": 80,
+   "reason": "Economic impact of war-related sanctions on Russian oil.",
+   "title": "Price surge can't save Russia's oil and gas revenue from hitting six-year low"
   }
  ],
  "items": [
@@ -1654,6 +1674,34 @@
    "score": 45,
    "story": "coast-guard-missing-person-search",
    "title": "Fisherman rescued by St. Tammany deputies after boat capsizes",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "ship-launches-2026",
+   "title": "Preliminary design review completed for Spanish Navy’s next two maritime action ships",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 40,
+   "story": "mangaluru-scooter-tanker-collision",
+   "title": "Body found from Netravati Bridge hours after accident; tragic end for two Malayali students",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "aviation-accident-report",
+   "title": "NTSB Releases Final Findings in Fatal West Alton Helicopter Crash",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "local-traffic-stop",
+   "title": "Hit-and-run crash at Circle K on Chapin Road, Chapin SC",
    "us": true
   }
  ],
