@@ -1,5 +1,5 @@
 {
- "ai_calls": 115,
+ "ai_calls": 120,
  "alerts": [],
  "blocked": [
   {
@@ -96,6 +96,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Two LNG Tanker Attacks Near Hormuz Jolt European Gas Market"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Oil Climbs as Fresh Tanker Strike Highlights Risks Around Hormuz"
   }
  ],
  "items": [
@@ -790,6 +795,20 @@
    "score": 10,
    "story": "east-hartford-restaurant-fire",
    "title": "Nonprofit supports East Hartford restaurant recover after fire",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "kairos-tanker-grounding-sozopol",
+   "title": "Helicopter Evacuates Two Chinese Crew Members from Tanker Kairos off Sozopol",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "cruise-passenger-death-investigation",
+   "title": "Missing Cruise Passenger Investigation Takes Unexpected Turn",
    "us": true
   }
  ],
