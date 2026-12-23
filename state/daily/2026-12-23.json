@@ -241,6 +241,26 @@
    "conf": 100,
    "reason": "Russian military barrage and airstrikes in Ukraine killing civilians on the eve of a ceasefire.",
    "title": "An hourslong Russian barrage on the eve of a Christmas ceasefire kills 16 in Ukraine"
+  },
+  {
+   "conf": 90,
+   "reason": "Military intervention against a vessel in a conflict-prone region",
+   "title": "US disables commercial cargo vessel in Gulf of Oman"
+  },
+  {
+   "conf": 100,
+   "reason": "US military strike on a vessel",
+   "title": "US military says it struck vessel in Caribbean, killing two"
+  },
+  {
+   "conf": 80,
+   "reason": "Military aircraft procurement",
+   "title": "US Orders $192.8M in F-35 Retrofit Work for Block 4, Life-Limit Upgrades"
+  },
+  {
+   "conf": 80,
+   "reason": "Defense procurement against drone threats",
+   "title": "Switzerland Buys 32 Skyranger Guns to Shield Power Plants, Airfields From Drones"
   }
  ],
  "items": [
@@ -1306,6 +1326,97 @@
    "score": 55,
    "story": "indonesia-ferry-capsizes",
    "title": "Indonesia ferry death toll hits 66 as search enters 16th day",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "hudson-valley-earthquake",
+   "title": "2.4-magnitude earthquake hits Hudson Valley; did Long Island feel the jolt?",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "uk-sub-recycling",
+   "title": "The Costly Fleets of Retired Nuclear Submarines Clogging Up Docks",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "uk-sub-recycling",
+   "title": "Royal Navy nuclear sub is first to be dismantled at Scottish yard",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "uk-sub-recycling",
+   "title": "One down, 22 to go, first former Royal Navy nuclear submarine fully dismantled",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "uk-sub-recycling",
+   "title": "Royal Navy nuclear submarine dismantled in world first",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "uk-sub-recycling",
+   "title": "Nuclear attack submarine disappears at Rosyth",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 60,
+   "story": "waterfront-collision-trinidad",
+   "title": "Vessel crashes into Hyatt waterfront after engine malfunction",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 60,
+   "story": "lake-superior-wreck-discovery-19th-century",
+   "title": "NY Times: Sunken Schooner Found Intact and Upright at Lake Superior (Video)",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 80,
+   "story": "burning-tanker-indian-ocean-rescue",
+   "title": "UAE Coast Guard Rescues 22 Crew Members From Burning Cargo Ship in Gulf of Oman",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "houston-i-610-crash",
+   "title": "Exit ramp, feeder lanes reopen after overturned tanker on IH-45 at Longstreet Road, Houston TranStar reports",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "road-collision-pillion-rider",
+   "title": "Pillion rider killed in tanker crash in Mangaluru, youth ends life",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "road-collision-pillion-rider",
+   "title": "Assam: 19-year-old killed in collision between oil tanker, motorcycle on NH-306",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "bangladesh-cigarette-smuggling-arrest",
+   "title": "Cocaine hidden in a jacket on arrival: 19-year-old arrested in Lampedusa",
    "us": false
   }
  ],

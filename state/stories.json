@@ -2859,21 +2859,22 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-23T11:27:37+00:00",
+  "brk_at": "2026-12-23T15:24:05+00:00",
   "brk_score": 35,
   "eff": 20,
   "first_seen": "2026-12-22T21:32:23+00:00",
   "headlines": [
    "Coast Guard arrests 2 ‘smugglers’ with illegal cigarettes in Ctg",
    "Packages containing suspected cannabis found on Terengganu beaches",
-   "BCG seizes 150,000 yaba tablets, foreign liquor in Teknaf"
+   "BCG seizes 150,000 yaba tablets, foreign liquor in Teknaf",
+   "Cocaine hidden in a jacket on arrival: 19-year-old arrested in Lampedusa"
   ],
   "hot": null,
-  "last_seen": "2026-12-23T11:27:37+00:00",
+  "last_seen": "2026-12-23T15:24:05+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBoTkI3QXJOMi1RYlJTTlJXQzB1ald4Qi1iVVdOLWRLbmV6MGhudHo5TGxPSmQ1djgwWGNqbVVwck00NkNwYWtsa2QxRHdxNEVM?oc=5",
-   "published": "2026-12-23T11:18:01+00:00",
-   "title": "BCG seizes 150,000 yaba tablets, foreign liquor in Teknaf"
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZERSTkUzLXUzdUtVMHFiY0NoVVVxQWZQRWlTZU5tVlJJMnA2STJiY1BHSXptbGZqVVJaaUZRMTR5TUtaY1pocGtsak5BOUI5bGYxc01ub2JaRXRiQ3ctc1puTzlzOGhqLVphQ1JOOW50Skd1N3ExR1JBODljNWRaS0dBSXZzRE1VcE5POGpaMFc1elYySVV0S0Qzcw?oc=5",
+   "published": "2026-12-23T13:19:48+00:00",
+   "title": "Cocaine hidden in a jacket on arrival: 19-year-old arrested in Lampedusa"
   },
   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBoTkI3QXJOMi1RYlJTTlJXQzB1ald4Qi1iVVdOLWRLbmV6MGhudHo5TGxPSmQ1djgwWGNqbVVwck00NkNwYWtsa2QxRHdxNEVM?oc=5",
   "names": [],
@@ -2888,13 +2889,19 @@
     "published": "2026-12-23T11:18:01+00:00",
     "source": "Bangladesh Sangbad Sangstha (BSS)",
     "trade": false
+   },
+   {
+    "published": "2026-12-23T13:19:48+00:00",
+    "source": "www.wltv.it",
+    "trade": false
    }
   ],
   "score": 35,
   "sources": [
    "New Age BD",
    "Free Malaysia Today",
-   "Bangladesh Sangbad Sangstha (BSS)"
+   "Bangladesh Sangbad Sangstha (BSS)",
+   "www.wltv.it"
   ],
   "title": "BCG seizes 150,000 yaba tablets, foreign liquor in Teknaf",
   "topic": "Cigarette smuggling arrest",
@@ -4724,31 +4731,27 @@
   "first_seen": "2026-12-21T16:29:17+00:00",
   "headlines": [
    "All 23 Crew Rescued From Burning Tanker in Indian Ocean",
-   "Tanker catches fire in Bay of Bengal; all 23 crew rescued"
+   "Tanker catches fire in Bay of Bengal; all 23 crew rescued",
+   "UAE Coast Guard Rescues 22 Crew Members From Burning Cargo Ship in Gulf of Oman"
   ],
   "hot": "burning-tanker-indian-ocean-rescue",
-  "last_seen": "2026-12-22T07:46:35+00:00",
+  "last_seen": "2026-12-23T15:24:05+00:00",
   "latest": {
-   "link": "https://www.bairdmaritime.com/security/incidents/accidents/raon-teresa-tanker-fire-rescue",
-   "published": "2026-12-22T06:57:33+00:00",
-   "title": "Tanker catches fire in Bay of Bengal; all 23 crew rescued"
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMVFkbkxWUjF3UjJfZXBOeDB0dURZNmtOS2c2ejJJMGhQcHZBSU1VX1p2QjJyRGtiakRqZnBEU1VxS3N0SXQ4ZEdxRDRtV0VBQ0txUTNteDVKekJUYWNLdHdzT3NEM1Rzd2JaRUpTM0VqVnVmYWNZdUtUWTRydzNXLVgyaElkU2kxMktQS0xDdUxaSG9GcG1Kc3lfUnlscFdBdlJzTWFHeWpfSFNsOTBiZHhPbEhZT2J4?oc=5",
+   "published": "2026-12-22T19:18:22+00:00",
+   "title": "UAE Coast Guard Rescues 22 Crew Members From Burning Cargo Ship in Gulf of Oman"
   },
   "link": "https://www.bairdmaritime.com/security/incidents/accidents/raon-teresa-tanker-fire-rescue",
   "names": [
    "Raon Teresa"
   ],
   "one_line": "All 23 crew members were rescued from the tanker Raon Teresa after it caught fire in the Bay of Bengal.",
-  "recent": [
-   {
-    "published": "2026-12-22T06:57:33+00:00",
-    "source": "Baird Maritime",
-    "trade": true
-   }
-  ],
+  "recent": [],
   "score": 85,
   "sources": [
    "gCaptain",
-   "Baird Maritime"
+   "Baird Maritime",
+   "The Media Line"
   ],
   "title": "Tanker catches fire in Bay of Bengal; all 23 crew rescued",
   "topic": "Burning tanker crew rescue",
@@ -16313,15 +16316,15 @@
   "eff": 30,
   "first_seen": "2026-12-22T16:44:31+00:00",
   "headlines": [
-   "Deadly crash shuts down I-610 East Loop northbound lanes past Highway 225, HCSO says",
    "Overturned tanker on IH-45 blocking exit ramp, frontage road lanes at Longstreet, Houston TranStar cameras show",
    "Overturned Tanker Accident on IH-45",
    "Boy Recovering After Four Surgeries, Losing Dad And Dog In Wyoming I-80 Wreck",
    "Debris blocking westbound I-20 near Dowdy Ferry, Dallas TX",
-   "Fatal crash on I-610 near Houston Ship Channel"
+   "Fatal crash on I-610 near Houston Ship Channel",
+   "Exit ramp, feeder lanes reopen after overturned tanker on IH-45 at Longstreet Road, Houston TranStar reports"
   ],
   "hot": null,
-  "last_seen": "2026-12-23T07:23:46+00:00",
+  "last_seen": "2026-12-23T15:24:05+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdlJjdzZvS1YxUkRpWmtPYW5uaE5YZjBqbnVrZURxN1BnbUc0M0ZwZlFISmJ0MS0tX0hiV3o5WUdxQnJicnc0RmFvb2d4YlNsclFHaElHMDZtSDVWMVRkRVBpc2ZZZVZJR0h3R1RHV2RBbnY3b3BVQTBtbGZPdWZqWGk0Z2RyUGFYZ1kydGZJWWhaS1JVUkpNSnY5bThMUDl1Y0xlYjJVT05BWWpJcHI0UDViQnlGRThT?oc=5",
    "published": "2026-12-23T00:37:00+00:00",
@@ -16330,23 +16333,7 @@
   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNUREUy14Q2lWU0EzVS1iVWhsOEJaVFNhS3dNeDdVZEYxM05vWU05OGxIZ0ZyenlZdVl4X0lBLURzUlZIOHROQXd3eHg5NFF6V19rdUQteFlNWld3VWpVaDdWdTVxQjB4eEtIZkJMb0NwTkVTVlZRT3Jjb09GWG5WTFVad1VpQXZUTjNKWG9iSkRjLTExVVdGS2VOMlBocm9Z?oc=5",
   "names": [],
   "one_line": "A fatal crash occurred on I-610 near the Houston Ship Channel.",
-  "recent": [
-   {
-    "published": "2026-12-22T19:34:08+00:00",
-    "source": "The Wooley Law Firm",
-    "trade": false
-   },
-   {
-    "published": "2026-12-23T00:37:00+00:00",
-    "source": "Cowboy State Daily",
-    "trade": false
-   },
-   {
-    "published": "2026-12-22T22:10:44+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
+  "recent": [],
   "score": 35,
   "sources": [
    "ABC13 Houston",
@@ -16391,6 +16378,41 @@
   ],
   "title": "Howard University student reported missing has been found",
   "topic": "Howard University student found safe",
+  "us": true
+ },
+ "hudson-valley-earthquake": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-23T15:24:05+00:00",
+  "brk_score": 20,
+  "first_seen": "2026-12-23T15:24:05+00:00",
+  "headlines": [
+   "2.4-magnitude earthquake hits Hudson Valley; did Long Island feel the jolt?"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-23T15:24:05+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVEtacG5lZU9hTVBQcGZfUUtDMTd3eDhlVWtOZURPVXJHZTBkd2VlS1Q5S1h5MERxbVk2WjJ2RXFIWFBiYVJjSHV1WV9fVDU4REpFYkJwUFU4NnlJTmZKbFZGaUU0TWlMa09BVVUzdVlMbFZfMFBNSGdKVjZ3YjY4Ug?oc=5",
+   "published": "2026-12-23T14:54:26+00:00",
+   "title": "2.4-magnitude earthquake hits Hudson Valley; did Long Island feel the jolt?"
+  },
+  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVEtacG5lZU9hTVBQcGZfUUtDMTd3eDhlVWtOZURPVXJHZTBkd2VlS1Q5S1h5MERxbVk2WjJ2RXFIWFBiYVJjSHV1WV9fVDU4REpFYkJwUFU4NnlJTmZKbFZGaUU0TWlMa09BVVUzdVlMbFZfMFBNSGdKVjZ3YjY4Ug?oc=5",
+  "names": [],
+  "one_line": "A 2.4-magnitude earthquake occurred in the Hudson Valley.",
+  "recent": [
+   {
+    "published": "2026-12-23T14:54:26+00:00",
+    "source": "Newsday",
+    "trade": false
+   }
+  ],
+  "score": 20,
+  "sources": [
+   "Newsday"
+  ],
+  "title": "2.4-magnitude earthquake hits Hudson Valley; did Long Island feel the jolt?",
+  "topic": "Hudson Valley earthquake",
   "us": true
  },
  "hudson-valley-storm-travel-disruption": {
@@ -20443,34 +20465,34 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-20T21:20:14+00:00",
+  "brk_at": "2026-12-23T15:24:05+00:00",
   "brk_score": 65,
   "checked_old": null,
   "eff": 72,
   "first_seen": "2026-12-17T18:43:43+00:00",
   "headlines": [
-   "Underwater explorers accidentally find pristine 19th Century shipwreck while searching for downed jet in Lake Superior",
    "Great Lakes Shipwreck Historical Society discovers wooden schooner sunk in 1880",
    "Explorers find ship off Michigan that sank with more than 2,000 kegs of black powder",
    "Shipwreck From 1880 Found By Accident In Lake Superior",
    "Researchers Looking For A Downed Jet On The Bottom Of Lake Superior Stumbled Upon A 146-Year-Old Shipwreck Instead",
-   "Historic Shipwreck Perfectly Preserved After 150 Years Under Lake Superior"
+   "Historic Shipwreck Perfectly Preserved After 150 Years Under Lake Superior",
+   "NY Times: Sunken Schooner Found Intact and Upright at Lake Superior (Video)"
   ],
   "hot": "lake-superior-wreck-discovery-19th-century",
-  "last_seen": "2026-12-22T10:52:18+00:00",
+  "last_seen": "2026-12-23T15:24:05+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5PSS1zZ2tvZUttd3NPREtSOE4xdEotejRFRzR5dlFBY0V1RFZsaHNvRXEzbDdNSXV1el90M1Q2bHdoOHZleFNCaWtVeXZFRVljQURVQmVFdmpzUnFVbE9uVHZkY0N2V0FWZ0NoVTJCQ1paTG4tYXVjWHExOHE?oc=5",
-   "published": "2026-12-22T10:45:00+00:00",
-   "title": "Historic Shipwreck Perfectly Preserved After 150 Years Under Lake Superior"
+   "link": "https://loosecannon.substack.com/p/ny-times-sunken-schooner-found-intact",
+   "published": "2026-12-23T13:41:31+00:00",
+   "title": "NY Times: Sunken Schooner Found Intact and Upright at Lake Superior (Video)"
   },
   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcTRiZmpuUVBSbWJ1TmNUc2pZRUFsMno2WVRudDB5RmVoLVNPeDN4WU43YV9EdTFJd2hOR1pfVnE4SHFjeEFuUGlkS3o4OVZlQmR1S2M4RDJUSVA1dkFwWmp4eXY1QkZuNE5WX21tQkxYWE1CS0cxOS1YbDFucmM4NG9PdFlSSEhkaGNN?oc=5",
   "names": [],
   "one_line": "A ship that sank in Lake Superior in 1880 has been found intact and upright.",
   "recent": [
    {
-    "published": "2026-12-22T10:45:00+00:00",
-    "source": "SlashGear",
-    "trade": false
+    "published": "2026-12-23T13:41:31+00:00",
+    "source": "Loose Cannon",
+    "trade": true
    }
   ],
   "score": 75,
@@ -20494,7 +20516,8 @@
    "dailypress.net",
    "Yahoo",
    "All That's Interesting",
-   "SlashGear"
+   "SlashGear",
+   "Loose Cannon"
   ],
   "title": "Video: Ship That Sank in Lake Superior in 1880 Is Found Intact and Upright",
   "topic": "Lake Superior historic schooner found",
@@ -30709,30 +30732,44 @@
   "brk_score": 10,
   "first_seen": "2026-12-23T12:55:22+00:00",
   "headlines": [
-   "Woman pillion rider dies in collision with a truck, male rider found dead on railway track"
+   "Woman pillion rider dies in collision with a truck, male rider found dead on railway track",
+   "Pillion rider killed in tanker crash in Mangaluru, youth ends life",
+   "Assam: 19-year-old killed in collision between oil tanker, motorcycle on NH-306"
   ],
   "hot": null,
-  "last_seen": "2026-12-23T12:55:22+00:00",
+  "last_seen": "2026-12-23T15:24:05+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPVHJIOTRPbkQtOGg3VDZxNXE2SXpJRzdDRjljaG5PNTV4RTA4Z0o0UGVtODhoYVRuMWFlWFNhMFNYSnkxSHZTZE5nMEMtYXNsNUw0RTRhVktBUzE1R3VNbTk1RXhBaGxyMWJFeEMzVFREMDlhWlNHQXlVcGYxcU80eWVhTlVrZXRLSWhZWm9yc2RvMDVpd3lSd00tRG5kOEowNGVCOWZkUTZoa05qdzF0T0NwdXhoNVAxbHlidE9ianN3a2xjcDlFR2VqN0xRcU1LRTYwZ1FOeThHcWJDdkN3N25zREZrQ1hFMWVEZNIB8wFBVV95cUxPMVE1VFdoT1RobjNsY0w5TFVMdVN1QkdkRHpIUFVEUEdkaElTaGJxT2xyNVRBMU5hVG5ySlRsNnp4UVZrRFg3eTZTaG9oMDFTbmxfVFlQS0QzTk9RQ3lsM2FMV0syR0FzT19XWnRNY3lINnhXbHhzcmJlYVVJVm9td3pjSVRRR0E1UTR1cVlhbFpaamdfeDdQVm1KTFNOZHFjcE1TME9VdlBhNHQ1ek9xZFRVRlVYTXpTaFJmMERtbTcwd2ZuZ05SbXdLUi1DeDE2OHBMLThTN0ZrWUlpRHJUaV8xLWlCNmxKdnpKREhUYnFpSk0?oc=5",
-   "published": "2026-12-23T12:36:16+00:00",
-   "title": "Woman pillion rider dies in collision with a truck, male rider found dead on railway track"
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOeUNSZnZJTjZSTV9lNHJTMl91R0wxdE0zWHVEY3NZUk45Umk5b25JOWlyWkI1R0NZeW9QT3k4SDVrMV9EYm1vajlGWkRkWjhCUVVCUEhrcTU1RFlmaWE5RjREeDYzdGswLXZaZnFLMFVyb0JESWR0MHgtTnZGOEduUXJidU5JMjIwYXVjdHRrbTRDMTQxdzBNakg4MDJMbzMzSVlkay1Cb3BTeGxTOGFmOUo2M2o2N3BwZTFwWjFoeVFmVXY4eWpEOVgtUU92emM?oc=5",
+   "published": "2026-12-23T15:10:13+00:00",
+   "title": "Pillion rider killed in tanker crash in Mangaluru, youth ends life"
   },
-  "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPVHJIOTRPbkQtOGg3VDZxNXE2SXpJRzdDRjljaG5PNTV4RTA4Z0o0UGVtODhoYVRuMWFlWFNhMFNYSnkxSHZTZE5nMEMtYXNsNUw0RTRhVktBUzE1R3VNbTk1RXhBaGxyMWJFeEMzVFREMDlhWlNHQXlVcGYxcU80eWVhTlVrZXRLSWhZWm9yc2RvMDVpd3lSd00tRG5kOEowNGVCOWZkUTZoa05qdzF0T0NwdXhoNVAxbHlidE9ianN3a2xjcDlFR2VqN0xRcU1LRTYwZ1FOeThHcWJDdkN3N25zREZrQ1hFMWVEZNIB8wFBVV95cUxPMVE1VFdoT1RobjNsY0w5TFVMdVN1QkdkRHpIUFVEUEdkaElTaGJxT2xyNVRBMU5hVG5ySlRsNnp4UVZrRFg3eTZTaG9oMDFTbmxfVFlQS0QzTk9RQ3lsM2FMV0syR0FzT19XWnRNY3lINnhXbHhzcmJlYVVJVm9td3pjSVRRR0E1UTR1cVlhbFpaamdfeDdQVm1KTFNOZHFjcE1TME9VdlBhNHQ1ek9xZFRVRlVYTXpTaFJmMERtbTcwd2ZuZ05SbXdLUi1DeDE2OHBMLThTN0ZrWUlpRHJUaV8xLWlCNmxKdnpKREhUYnFpSk0?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOeUNSZnZJTjZSTV9lNHJTMl91R0wxdE0zWHVEY3NZUk45Umk5b25JOWlyWkI1R0NZeW9QT3k4SDVrMV9EYm1vajlGWkRkWjhCUVVCUEhrcTU1RFlmaWE5RjREeDYzdGswLXZaZnFLMFVyb0JESWR0MHgtTnZGOEduUXJidU5JMjIwYXVjdHRrbTRDMTQxdzBNakg4MDJMbzMzSVlkay1Cb3BTeGxTOGFmOUo2M2o2N3BwZTFwWjFoeVFmVXY4eWpEOVgtUU92emM?oc=5",
   "names": [],
-  "one_line": "A woman died in a collision with a truck while a male rider was found dead on a nearby railway track.",
+  "one_line": "A pillion rider died in a collision involving a tanker in Mangaluru.",
   "recent": [
    {
     "published": "2026-12-23T12:36:16+00:00",
     "source": "The Hindu",
     "trade": false
+   },
+   {
+    "published": "2026-12-23T15:10:13+00:00",
+    "source": "Deccan Herald",
+    "trade": false
+   },
+   {
+    "published": "2026-12-23T13:22:33+00:00",
+    "source": "India Today NE",
+    "trade": false
    }
   ],
-  "score": 10,
+  "score": 20,
   "sources": [
-   "The Hindu"
+   "The Hindu",
+   "Deccan Herald",
+   "India Today NE"
   ],
-  "title": "Woman pillion rider dies in collision with a truck, male rider found dead on railway track",
+  "title": "Pillion rider killed in tanker crash in Mangaluru, youth ends life",
   "topic": "Road collision death",
   "us": false
  },
@@ -37623,15 +37660,19 @@
  "uk-sub-recycling": {
   "alerted": null,
   "big_sent": false,
-  "breaking": false,
+  "breaking": true,
   "eff": 30,
   "first_seen": "2026-12-23T01:12:33+00:00",
   "headlines": [
-   "UK Recycles Nuclear Submarine for First Time",
-   "UK Becomes First to Fully Dismantle a Submarine Reactor Compartment"
+   "UK Becomes First to Fully Dismantle a Submarine Reactor Compartment",
+   "The Costly Fleets of Retired Nuclear Submarines Clogging Up Docks",
+   "Royal Navy nuclear sub is first to be dismantled at Scottish yard",
+   "One down, 22 to go, first former Royal Navy nuclear submarine fully dismantled",
+   "Royal Navy nuclear submarine dismantled in world first",
+   "Nuclear attack submarine disappears at Rosyth"
   ],
   "hot": null,
-  "last_seen": "2026-12-23T10:38:51+00:00",
+  "last_seen": "2026-12-23T15:24:05+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBqRWt4QlQ3TU1JZlZlNjc3d29FQlVyZS1KczYyNFF0bjJvblRSRGpIaGZBNDV3QWpVeGMtdGthM1Q4cVVpQlpPWUdOVGJNa2xxeVlZWndyS3VFN1Z6eERYNDhFelJmQmFkU2JZRVkzczJFeXM3eTgwWQ?oc=5",
    "published": "2026-12-23T10:16:01+00:00",
@@ -37642,20 +37683,30 @@
   "one_line": "The UK has successfully recycled a nuclear submarine for the first time.",
   "recent": [
    {
-    "published": "2026-12-23T00:12:00+00:00",
-    "source": "Mirage News",
+    "published": "2026-12-23T10:16:01+00:00",
+    "source": "The Defense Post",
     "trade": false
    },
    {
-    "published": "2026-12-23T10:16:01+00:00",
-    "source": "The Defense Post",
+    "published": "2026-12-23T06:18:51+00:00",
+    "source": "BBC",
+    "trade": false
+   },
+   {
+    "published": "2026-12-23T08:10:58+00:00",
+    "source": "STV News",
     "trade": false
    }
   ],
   "score": 30,
   "sources": [
    "Mirage News",
-   "The Defense Post"
+   "The Defense Post",
+   "WSJ",
+   "BBC",
+   "Navy Lookout",
+   "STV News",
+   "UK Defence Journal"
   ],
   "title": "UK Recycles Nuclear Submarine for First Time",
   "topic": "Nuclear submarine recycling",
@@ -39314,6 +39365,41 @@
   "title": "Water Rescue Team Air Mobility Exercise",
   "topic": "Water rescue air mobility exercise",
   "us": true
+ },
+ "waterfront-collision-trinidad": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-23T15:24:05+00:00",
+  "brk_score": 60,
+  "first_seen": "2026-12-23T15:24:05+00:00",
+  "headlines": [
+   "Vessel crashes into Hyatt waterfront after engine malfunction"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-23T15:24:05+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNYng2UnZKWWZXdHp5cnRpXzZtaUdMVm5MaEIxajJiRDBMV0N6N1UxWUdCTkc3ODc1ZnNGNzJQM0RUOENZdHlrX21hcnZXMHpQQnhFcTFha0h2M0tTQlZYYlpYNE5oTVpyc01ibXhTeEd3WkZhTm1IRWplTldoRzBLcDc1aklVNDk1cUt6Y0N5Y3Y1Q1RDU1VNSWdaVXgzYm1RTlZiM2R4Z2JHTTYtWkVYWWRMbmdRYlR2OGJ3Qm5qWERIcGc2Q2czRkw4MWFWN0N1dmRyRDYwOTJUeF9WME91bTgwQdIB6AFBVV95cUxQdm9PVk1fcjdCbzRZb21HdTJFSk82N25NdjR1WjREandmOUVKX2NZYWplZHFkcXNrTTBlS2ZTRmhLVTZNNXRRS1hQTXZaczdlYzNKV1dsZ3dTT0IwQTdSZ3Rzak5SYXVNVVNEUUQ5VVIySUppZW1qbXVBTEp4LVlVdmI4OUpoaVM3OEZDenRHZElRdnBhWmpqS3pvNVFYQnVDTHFZRUppa2NJc2s4a1Z2LU4zY1E5aDVqTGNhYXZOWnFoRkhuSE1DdjJ4bXN5bkhkdm1XVEFtUW5YOWlwQk0wRDlweUdlLU5h?oc=5",
+   "published": "2026-12-23T13:10:00+00:00",
+   "title": "Vessel crashes into Hyatt waterfront after engine malfunction"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNYng2UnZKWWZXdHp5cnRpXzZtaUdMVm5MaEIxajJiRDBMV0N6N1UxWUdCTkc3ODc1ZnNGNzJQM0RUOENZdHlrX21hcnZXMHpQQnhFcTFha0h2M0tTQlZYYlpYNE5oTVpyc01ibXhTeEd3WkZhTm1IRWplTldoRzBLcDc1aklVNDk1cUt6Y0N5Y3Y1Q1RDU1VNSWdaVXgzYm1RTlZiM2R4Z2JHTTYtWkVYWWRMbmdRYlR2OGJ3Qm5qWERIcGc2Q2czRkw4MWFWN0N1dmRyRDYwOTJUeF9WME91bTgwQdIB6AFBVV95cUxQdm9PVk1fcjdCbzRZb21HdTJFSk82N25NdjR1WjREandmOUVKX2NZYWplZHFkcXNrTTBlS2ZTRmhLVTZNNXRRS1hQTXZaczdlYzNKV1dsZ3dTT0IwQTdSZ3Rzak5SYXVNVVNEUUQ5VVIySUppZW1qbXVBTEp4LVlVdmI4OUpoaVM3OEZDenRHZElRdnBhWmpqS3pvNVFYQnVDTHFZRUppa2NJc2s4a1Z2LU4zY1E5aDVqTGNhYXZOWnFoRkhuSE1DdjJ4bXN5bkhkdm1XVEFtUW5YOWlwQk0wRDlweUdlLU5h?oc=5",
+  "names": [],
+  "one_line": "A vessel crashed into a waterfront hotel in Trinidad following an engine malfunction.",
+  "recent": [
+   {
+    "published": "2026-12-23T13:10:00+00:00",
+    "source": "Trinidad Express Newspapers",
+    "trade": false
+   }
+  ],
+  "score": 60,
+  "sources": [
+   "Trinidad Express Newspapers"
+  ],
+  "title": "Vessel crashes into Hyatt waterfront after engine malfunction",
+  "topic": "Waterfront vessel collision",
+  "us": false
  },
  "wave-energy-device-test": {
   "alerted": null,
