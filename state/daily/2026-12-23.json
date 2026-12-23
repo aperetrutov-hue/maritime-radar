@@ -1,5 +1,5 @@
 {
- "ai_calls": 125,
+ "ai_calls": 126,
  "alerts": [],
  "blocked": [
   {
@@ -862,6 +862,20 @@
    "story": "local-medical-emergency",
    "title": "Woman age 60 experiences chest pain near Albany, Albany NY",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "mangaluru-scooter-tanker-collision",
+   "title": "Mangaluru: 21-year-old woman killed in tanker-scooter collision; scooter rider dies by suicide",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "lam-dong-cargo-ship-sinking",
+   "title": "Sunken cargo vessel poses oil spill risk off Lam Dong",
+   "us": false
   }
  ],
  "morning_sent": true,
