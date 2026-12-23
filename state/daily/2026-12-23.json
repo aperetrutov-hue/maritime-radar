@@ -1,5 +1,5 @@
 {
- "ai_calls": 132,
+ "ai_calls": 137,
  "alerts": [],
  "blocked": [
   {
@@ -136,6 +136,16 @@
    "conf": 80,
    "reason": "Border fortification program linked to regional security tensions and conflict proximity.",
    "title": "Inside East Shield, Poland’s Border Fortification Program"
+  },
+  {
+   "conf": 90,
+   "reason": "NATO defense programs and drone detection are directly linked to military and conflict readiness.",
+   "title": "NATO Selects Swedish Acoustic Drone Detection Startup Monava for 2027 Program"
+  },
+  {
+   "conf": 80,
+   "reason": "The story concerns military funding and defense policy in the context of regional security.",
+   "title": "Lithuania Targets Oil Windfall Profits to Boost Military Funding"
   }
  ],
  "items": [
@@ -928,6 +938,27 @@
    "score": 30,
    "story": "wolfe-island-ferry-failure",
    "title": "The Wolfe Island ferry failed last Christmas. Reports show even minor vibrations caused shutdowns",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "coast-guard-missing-person-search",
+   "title": "How The Coast Guard Rescues Fishermen In The Bering Sea",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "history-trivia-list",
+   "title": "The Black Virginian who secretly photographed America’s greatest ocean liner",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "khor-fakkan-ship-collision",
+   "title": "LNG tanker and cargo ship struck near Khor Fakkan",
    "us": false
   }
  ],
