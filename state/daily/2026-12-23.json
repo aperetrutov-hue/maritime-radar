@@ -1,5 +1,5 @@
 {
- "ai_calls": 213,
+ "ai_calls": 217,
  "alerts": [],
  "blocked": [
   {
@@ -311,6 +311,11 @@
    "conf": 100,
    "reason": "Directly linked to US naval blockade and sanctions on Iranian shipping.",
    "title": "19 Iranian Tankers Still Lying Empty off Sri Lanka"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Iran's Mine Controversy in Hormuz: International Reports Reveal Inconsistencies"
   }
  ],
  "items": [

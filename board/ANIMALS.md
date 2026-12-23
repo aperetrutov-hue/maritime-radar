@@ -1,4 +1,4 @@
-# News board — Wed 23 Dec 19:18 Vilnius
+# News board — Wed 23 Dec 19:48 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -11,7 +11,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 0 outlets · first report 21 h ago · YT best: Law&Crime Network 286K in 13.8h · [news](https://youtu.be/if_YR5unjsQ)
 - **59** 🇺🇸 **New Mexico dog attack** — A 49-year-old doctor was mauled to death by a pack of feral dogs while on a morning run in New Mexico.
   - Angle: Rural doctor mauled to death by pack of wild dogs in New Mexico · Show: victim photo
-  - 5 outlets · first report 44 h ago · [news](https://news.google.com/rss/articles/CBMirAFBVV95cUxNU2pQTi1XOTdBYnk1TFoyMEJGbDBfNGVTTnNlT1FQQkE1eW1zOWlPRlVPeWhyMFFERkRfYi1WTnBQYjBpb2I2UWFTRFdRQmNkSEswZ05FYlc5RzB3dEQ2bjZ0dlRRbWNjZU9oYi1jdHRmVkxsTHlmVkljYlc5RDJ4dEFGeDg4RkVSZENkbVNYNy1NNno0cDFGLU9USktzdVRSaGhNVWQ2ZkhqbVRq?oc=5)
+  - 5 outlets · first report 45 h ago · [news](https://news.google.com/rss/articles/CBMirAFBVV95cUxNU2pQTi1XOTdBYnk1TFoyMEJGbDBfNGVTTnNlT1FQQkE1eW1zOWlPRlVPeWhyMFFERkRfYi1WTnBQYjBpb2I2UWFTRFdRQmNkSEswZ05FYlc5RzB3dEQ2bjZ0dlRRbWNjZU9oYi1jdHRmVkxsTHlmVkljYlc5RDJ4dEFGeDg4RkVSZENkbVNYNy1NNno0cDFGLU9USktzdVRSaGhNVWQ2ZkhqbVRq?oc=5)
 - **41** 🇺🇸 **Navajo Nation doctor death sparks dog concerns** — The death of a beloved doctor on the Navajo Nation renews community concerns regarding dangerous stray dogs.
   - Angle: Death of Beloved Doctor on the Navajo Nation Spurs Fresh Concerns About Stray Dogs · Show: Photos of community and memorial
-  - 2 outlets · first report 45 h ago · [news](https://news.google.com/rss/articles/CBMioAFBVV95cUxOdXRxZDFDYUFwUkJjQTJHcHJBVVJ0Qm9NLVI0VmRHYVBTaWFFaE8weG1DbldyeGlLRWlvTlhSdWtfT0hTZ1NKVC1RRkhSTWFxdkhqc1RESm5neGtHUFNTdFMxUUF1dG1yUFNNalYxVldJWXZfbUNIdFhhWmMzSUotUTgyMFp3WElEMVBVcjJQS2xUREtoMjZXdFZCY3Y0LUxq?oc=5)
+  - 2 outlets · first report 46 h ago · [news](https://news.google.com/rss/articles/CBMioAFBVV95cUxOdXRxZDFDYUFwUkJjQTJHcHJBVVJ0Qm9NLVI0VmRHYVBTaWFFaE8weG1DbldyeGlLRWlvTlhSdWtfT0hTZ1NKVC1RRkhSTWFxdkhqc1RESm5neGtHUFNTdFMxUUF1dG1yUFNNalYxVldJWXZfbUNIdFhhWmMzSUotUTgyMFp3WElEMVBVcjJQS2xUREtoMjZXdFZCY3Y0LUxq?oc=5)
