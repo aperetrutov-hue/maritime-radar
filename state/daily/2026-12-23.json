@@ -1,5 +1,5 @@
 {
- "ai_calls": 177,
+ "ai_calls": 179,
  "alerts": [],
  "blocked": [
   {
@@ -1255,6 +1255,20 @@
    "story": "local-crime-tacoma",
    "title": "Woman stabbed in South Philadelphia as fire breaks out nearby",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "mangaluru-scooter-tanker-collision",
+   "title": "Woman dies in scooter-tanker collision; rider run over by train later",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "history-trivia-list",
+   "title": "Great Ships That Stand the Test of Time",
+   "us": false
   }
  ],
  "morning_sent": true,
