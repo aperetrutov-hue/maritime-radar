@@ -1,5 +1,5 @@
 {
- "ai_calls": 6,
+ "ai_calls": 12,
  "alerts": [],
  "blocked": [
   {
@@ -99,6 +99,8 @@
   }
  ],
  "morning_sent": false,
- "world_sent": [],
+ "world_sent": [
+  "northern-china-chemical-plant-explosion"
+ ],
  "yt_searches": 0
 }
