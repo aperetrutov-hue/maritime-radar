@@ -1,5 +1,5 @@
 {
- "ai_calls": 92,
+ "ai_calls": 93,
  "alerts": [],
  "blocked": [
   {
@@ -76,6 +76,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "More attacks in Strait of Hormuz, in Red Sea, and near Iraq"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Houthis hit tanker off key Saudi Arabian oil terminal in Red Sea"
   }
  ],
  "items": [
@@ -596,6 +601,13 @@
    "story": "daily-news-roundup",
    "title": "Marine round-up : 23rd December 2026",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "statue-of-liberty-boat-capsizing",
+   "title": "New York Boat Captain Pleads Guilty After Fatal Statue of Liberty Capsizing",
+   "us": true
   }
  ],
  "morning_sent": true,
