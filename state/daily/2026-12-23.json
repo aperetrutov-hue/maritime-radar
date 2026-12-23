@@ -1,5 +1,5 @@
 {
- "ai_calls": 32,
+ "ai_calls": 33,
  "alerts": [],
  "blocked": [
   {
@@ -322,6 +322,13 @@
    "story": "allure-of-the-seas-itinerary-change",
    "title": "Allure of the Seas Cuts Jan 10 Sailing to 4 Nights",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "road-collision-gyeongbu-expressway",
+   "title": "Truck Collision and Fire Paralyze Both Directions of Gyeongbu Expressway in Chilgok",
+   "us": false
   }
  ],
  "morning_sent": false,

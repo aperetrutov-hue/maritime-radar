@@ -31495,14 +31495,15 @@
   "brk_score": 20,
   "first_seen": "2026-12-23T00:23:45+00:00",
   "headlines": [
-   "Three-Truck Crash, Tanker Fire Close Two Lanes on Gyeongbu Expressway in Chilgok"
+   "Three-Truck Crash, Tanker Fire Close Two Lanes on Gyeongbu Expressway in Chilgok",
+   "Truck Collision and Fire Paralyze Both Directions of Gyeongbu Expressway in Chilgok"
   ],
   "hot": null,
-  "last_seen": "2026-12-23T00:23:45+00:00",
+  "last_seen": "2026-12-23T01:22:11+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1pNTc3WHRiSU0zOE5iSHJqdEFlSlIwS2FFaFlOQUhLeUtwNGVkZEZiMUlXRkhtcy0zVm1IbnBtUG9pYlczNWN0Sy1td3otVWlFV0pIZ2Vn?oc=5",
-   "published": "2026-12-22T23:49:31+00:00",
-   "title": "Three-Truck Crash, Tanker Fire Close Two Lanes on Gyeongbu Expressway in Chilgok"
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbjFYUEZEWTRKcEhBUlAteGFXanZsOWpKWGZDY2pBaTBlNGk1NmdwdUlqbFZQWTNOenRGb04wVXVob21FVHZEdFFwY2hmazY3YnZJeFN1SEpJU2I1eU9HdFk3bnk5LW5UeTh5d1p3NGFPaEQwbkY2amVFdGh1bHZfUGJQd1pZUm1H?oc=5",
+   "published": "2026-12-23T00:14:02+00:00",
+   "title": "Truck Collision and Fire Paralyze Both Directions of Gyeongbu Expressway in Chilgok"
   },
   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1pNTc3WHRiSU0zOE5iSHJqdEFlSlIwS2FFaFlOQUhLeUtwNGVkZEZiMUlXRkhtcy0zVm1IbnBtUG9pYlczNWN0Sy1td3otVWlFV0pIZ2Vn?oc=5",
   "names": [],
@@ -31512,11 +31513,17 @@
     "published": "2026-12-22T23:49:31+00:00",
     "source": "뉴스1",
     "trade": false
+   },
+   {
+    "published": "2026-12-23T00:14:02+00:00",
+    "source": "조선일보",
+    "trade": false
    }
   ],
   "score": 20,
   "sources": [
-   "뉴스1"
+   "뉴스1",
+   "조선일보"
   ],
   "title": "Three-Truck Crash, Tanker Fire Close Two Lanes on Gyeongbu Expressway in Chilgok",
   "topic": "Gyeongbu expressway collision",
