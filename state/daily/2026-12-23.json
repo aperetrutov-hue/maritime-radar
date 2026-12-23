@@ -1,5 +1,5 @@
 {
- "ai_calls": 207,
+ "ai_calls": 208,
  "alerts": [],
  "blocked": [
   {
@@ -301,6 +301,11 @@
    "conf": 100,
    "reason": "Directly concerns ships hit in military-linked maritime conflicts.",
    "title": "Iran demands ships hit by US be added to official attack tally"
+  },
+  {
+   "conf": 100,
+   "reason": "Direct attacks on commercial shipping in a conflict zone.",
+   "title": "Tanker Attacks Mount Off Iraq as Gulf Shipping Faces Sustained Onslaught"
   }
  ],
  "items": [
@@ -1584,6 +1589,41 @@
    "story": "christmas-eve-storm-prep",
    "title": "Cold Front Forces Royal Caribbean to Cancel Christmas Day at CocoCay",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "mangaluru-scooter-tanker-collision",
+   "title": "Kasaragod BTech student dies in Mangaluru scooter crash; classmate travelling with her dies by suicide",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "cancun-road-crash",
+   "title": "Cancun's new Kukulcán distributor road built to help ease hotel zone and airport traffic up and running",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "cruise-fraud-arrest",
+   "title": "LA woman accused of billing Medicaid for home care while on a cruise",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "philippines-boat-rescue",
+   "title": "LOOK: The Philippine Coast Guard (PCG) transported five Filipino fishermen to Zamboanga after they were rescued by Panamanian-flagged vessel, MV Mito, in the Sulu Sea while it was en route to Papua New Guinea, on Dec. 22, 2026, according to PCG’s Facebook post yesterday, Dec. 23.\n\n\"Their fishing boat, MB Brothers, had sustained a hull breach and eventually submerged due to huge waves,\" PCG added.\n\nCourtesy: Philippine Coast Guard/Facebook\n\nVisit www.gmanetwork.com/news for more updates.",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "scarborough-lng-project",
+   "title": "Woodside Ships First LNG Cargo From $12.5 Billion Scarborough Project to Japan",
+   "us": false
   }
  ],
  "morning_sent": true,
