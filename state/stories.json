@@ -2239,17 +2239,20 @@
  "aviation-accident-report": {
   "alerted": null,
   "big_sent": false,
-  "breaking": false,
+  "breaking": true,
+  "brk_at": "2026-12-23T22:02:23+00:00",
+  "brk_score": 20,
   "eff": 20,
   "first_seen": "2026-12-23T03:58:36+00:00",
   "headlines": [
    "NTSB: Pilot's Failure to Maintain Directional Control Cited in Zenith CH750 Takeoff Accident",
    "Taxiing Cessna 172 Veers Into Stationary Piper PA-28 at Englishtown, New Jersey; NTSB Cites Loss of Directional Control",
    "NTSB final report: Helicopter hit power line before Alton fatal crash",
-   "NTSB Releases Final Findings in Fatal West Alton Helicopter Crash"
+   "NTSB Releases Final Findings in Fatal West Alton Helicopter Crash",
+   "'Utter devastation': NTSB investigation underway after Amazon cargo plane crash leaves 5 dead, 5 injured"
   ],
   "hot": null,
-  "last_seen": "2026-12-23T18:07:40+00:00",
+  "last_seen": "2026-12-23T22:02:23+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdHRLcmZHYVlaTTVubDl0dWRHNW5pWXdKMHJMS0lpN2llbS1tbVBPUFpOSmc4VlZrZVNCdWpsUWlGaDJGcUVGMU5BQlp5YW5CekRfQWpaQjgtbVBYSkpjYlE4RmlGQVZwWFFCRE1saVV0SDA5WkZTZ1BfMTJxQnlDRk93MmFMbWpoelZ4TWdVN04wQVkxTUMwTlQ3SGVmNTZNUEl2Mmp6a3p2U3NRNXJraU93UHpiZ1k?oc=5",
    "published": "2026-12-23T17:07:00+00:00",
@@ -2268,13 +2271,19 @@
     "published": "2026-12-23T17:07:00+00:00",
     "source": "RiverBender.com",
     "trade": false
+   },
+   {
+    "published": "2026-12-23T16:36:26+00:00",
+    "source": "ABC News - Breaking News, Latest News and Videos",
+    "trade": false
    }
   ],
   "score": 30,
   "sources": [
    "Avi-Go",
    "Alton Telegraph",
-   "RiverBender.com"
+   "RiverBender.com",
+   "ABC News - Breaking News, Latest News and Videos"
   ],
   "title": "NTSB Releases Final Findings in Fatal West Alton Helicopter Crash",
   "topic": "Aviation accident report",
@@ -9391,15 +9400,15 @@
   "eff": 20,
   "first_seen": "2026-12-22T21:32:23+00:00",
   "headlines": [
-   "Marine round-up : 23rd December 2026",
    "COLUMN | Happy Christmas to our tug crews and salvors at sea (or remaining vigilant through the holidays) [Tug Times]",
    "Oakland",
    "Feds raid and seize Playa del Carmen stores selling marijuana vapes",
    "This Florida Port Just Broke A Cruise Record No Port Ever Had, And No. 2 Is Right Next Door",
-   "Morning Headlines: December 23"
+   "Morning Headlines: December 23",
+   "Japan’s Antarctic research vessel berths off Showa Station"
   ],
   "hot": null,
-  "last_seen": "2026-12-23T20:53:45+00:00",
+  "last_seen": "2026-12-23T22:02:23+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZHJVRGI4bURxR0xhNzEyTWtHcUE4VzhTWnBuRVFPb3MtMHdodFRfQ2s3TFJJSk9uN2g5QWdYc0dnVXN1UXBGUHNnQUEzRXEwcWZGTmdiMlowa0x0cWFGeURkOFVpVkVqTW9yUGxMQXI5V2szbUlBUEdUTkdveFhrU3dGeTcydnhraHFjaHpvZ2w0cjZ3eE1yMXFSREcwb1k3aVc0VnBqb0w5cE16?oc=5",
    "published": "2026-12-23T19:09:22+00:00",
@@ -9423,6 +9432,11 @@
     "published": "2026-12-23T13:17:38+00:00",
     "source": "NewsBreak: Local News & Alerts",
     "trade": false
+   },
+   {
+    "published": "2026-12-23T10:29:00+00:00",
+    "source": "The Japan Times",
+    "trade": false
    }
   ],
   "score": 30,
@@ -9432,7 +9446,8 @@
    "Baird Maritime",
    "ABC7 Bay Area",
    "Riviera Maya News",
-   "TheTravel"
+   "TheTravel",
+   "The Japan Times"
   ],
   "title": "Morning Headlines: December 23",
   "topic": "Daily news summary",
@@ -12848,55 +12863,6 @@
   "title": "106 years on the seabed: new dispute over an imperial German U-boat",
   "topic": "Imperial German U-boat dispute",
   "us": false
- },
- "giles-county-house-fire": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-16T21:24:43+00:00",
-  "brk_score": 10,
-  "eff": -49,
-  "first_seen": "2026-12-14T22:45:48+00:00",
-  "headlines": [
-   "1 person found dead after house fire in Giles County",
-   "One person found dead after Giles County house fire",
-   "Smoke fills Weeks Road home as heating fire draws Genoa, mutual-aid crews",
-   "One dead in Giles County house fire",
-   "Smoke detector alarm at East Greenbrier River Road, Fredericksburg VA"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-16T21:24:43+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOV2ZVMU1XWmx2OGF3clRVX0hsOHJVeDJqT1JsejBiNHdjaVl1VFRUdklYVmVzYUZJbW8teFVXVzNROXdKQVFBeUY2dFlmSXltSk9XMHlVQkVsRkR4ak9aS3R2d0VFYVI2UnVxTVNQR3VEQVQyME1mSHNVemlzY2YySUZDQmNBQU5IUnpQblJQSTRjTWp6dU9Wbk92dEpuRnQ0NExLSkxxUExyU2Q1TlgxTDR5ZFZPZjVzNGpZSVlReG1qYW5FYmc?oc=5",
-   "published": "2026-12-16T19:37:00+00:00",
-   "title": "One dead in Giles County house fire"
-  },
-  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPeVhzREdEMXlIWUlJN1pPU0NQNXdKUUMzRThmX1N0MllJeWZoeFhabWpLdm1oUklIRkJkbGFUTVF0V0d4VjgwRGpEWDg2LWxqRE52dDZmVnVWSWZXV21yamZoZDNOaThvQTJUQ09acDFVTmd0emxOdllNaXV6WGhCUDhMd0ZBOTZxRnhPWVNR0gGiAUFVX3lxTFBuOUhfZ0xsNEQwdTJMVkpIZ0RTM2VuS0wwRjNvcHJxZExhRjVxOTVOX0s5TnpNQTNHMTlNUmNuWGtFWGQyVnphY2hQTGd3UXpmY2I1dnZLM2hCbk9XVzU5S0dSRmZlWkpKSnNObkowaFdVTlhzN05XVDA2OW1WMUs4aS13dUhTOW41MkZ4V1JRWGNZak5INkMyTDdmT3kteW5uQQ?oc=5",
-  "names": [],
-  "one_line": "One person was found dead following a residential house fire in Giles County.",
-  "recent": [
-   {
-    "published": "2026-12-16T19:37:00+00:00",
-    "source": "Bluefield Daily Telegraph",
-    "trade": false
-   },
-   {
-    "published": "2026-12-16T16:11:00+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "WSET",
-   "WDBJ7",
-   "Fingerlakes1.com",
-   "Bluefield Daily Telegraph",
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "One person found dead after Giles County house fire",
-  "topic": "Giles County house fire",
-  "us": true
  },
  "gladewater-early-morning-house-fire": {
   "alerted": null,
@@ -18782,102 +18748,6 @@
   ],
   "title": "A timeline of the deadly LaGuardia Airport collision",
   "topic": "LaGuardia Airport collision timeline",
-  "us": true
- },
- "laguardia-airport-crash-investigation": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -19,
-  "first_seen": "2026-12-15T23:17:00+00:00",
-  "headlines": [
-   "2 controllers were fired for leaving early on night jet struck truck, memo shows",
-   "Two LaGuardia air traffic controllers fired for leaving an hour early on night of fatal Air Canada crash",
-   "Scandal in the tower on the night of the accident at LaGuardia in which two pilots died! Two controllers were fired.",
-   "LaGuardia Controllers Fired After Deadly Runway Collision",
-   "Air Traffic Controllers Fired After Leaving Early Before Fatal Crash At LaGuardia",
-   "6 workers fired after fatal LaGuardia Airport crash, feds say"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-16T21:24:43+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSjBmU2pxRUEzTHh6MV9GV2JGS0thNElPMDBSVEZfcjFWSzlqOUdLVjVQdDRnX2VvQ25iM0tUSEt0Z1hhZ3BqR2FnTENuZ3VDU2M1NnVHWHdNRHpGeXNYVWJEc29mODRZS01ZZDVKQk5JNDhTNGplaGFkd2JiX19YZkx5eEFVV3RnU2ZHYTc5Sm1pU2x4eldueGJwRWsybGlpbm9VeVFaREhrdHVKTFhhNlFZNU1aTS11YnJVNlczSTVuemRfTlo0UQ?oc=5",
-   "published": "2026-12-16T21:02:14+00:00",
-   "title": "Air Traffic Controllers Fired After Leaving Early Before Fatal Crash At LaGuardia"
-  },
-  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSEdpQm8xTTBZbVpFREtESG5QZjB0UC1Pcno2ZEhSZVVWVk5RU2VkZUc3Z183OFY3cG03N0hMUzZwU1NLN0pCMEtJM05nb2lETWxPZ29BaWhvT3o5ZTlFZ1dndDRiMGRwX01FUGxRNTViQ1ppMlZxQVlfWEVaOVV2WU54cXlBajdfZXhqTmlobHUtUlE3SzlZdmFR0gGfAUFVX3lxTE1YQXhObjFNcjNybWQwTVotTWFIdEpuQVhScXZRRlc0cGNBODNzQWlHdkxnc0ZRZWZXbjNaeUo2SURQS0ZmTGdrcTJRMnVRSl9VRUlsMW85Unk1cUFndUU3akFvdVRkTGtjM1VBNkF6VXdkdk9VaUc0Ukt5b2Jfd1g1QnB2Nmd2S3FLYWdkTjdGaWw4ZG5SUXUxZEJnbU1vMA?oc=5",
-  "names": [],
-  "one_line": "The NTSB reported that a runway safety system failed to alert during a deadly LaGuardia Airport crash.",
-  "recent": [
-   {
-    "published": "2026-12-16T10:47:59+00:00",
-    "source": "FL360aero",
-    "trade": false
-   },
-   {
-    "published": "2026-12-16T10:14:52+00:00",
-    "source": "Ticker News",
-    "trade": false
-   },
-   {
-    "published": "2026-12-16T11:18:00+00:00",
-    "source": "The Independent",
-    "trade": false
-   },
-   {
-    "published": "2026-12-16T12:48:00+00:00",
-    "source": "Travel Pulse",
-    "trade": false
-   },
-   {
-    "published": "2026-12-16T15:41:56+00:00",
-    "source": "The Union Star",
-    "trade": false
-   },
-   {
-    "published": "2026-12-16T18:28:20+00:00",
-    "source": "Haberler.com",
-    "trade": false
-   },
-   {
-    "published": "2026-12-16T18:38:13+00:00",
-    "source": "Hoodline",
-    "trade": false
-   },
-   {
-    "published": "2026-12-16T21:02:14+00:00",
-    "source": "NewsRadio WHAM 1180",
-    "trade": false
-   },
-   {
-    "published": "2026-12-16T20:28:00+00:00",
-    "source": "Gothamist",
-    "trade": false
-   }
-  ],
-  "score": 40,
-  "sources": [
-   "ABC News - Breaking News, Latest News and Videos",
-   "bsinews.id",
-   "شبكة تواصل الإخبارية",
-   "Newsday",
-   "Howl.Link",
-   "Newsweek",
-   "ИФЗ РАН",
-   "FL360aero",
-   "Ticker News",
-   "The Independent",
-   "NewsCord",
-   "Travel Pulse",
-   "The Union Star",
-   "inkl",
-   "Haberler.com",
-   "Hoodline",
-   "NewsRadio WHAM 1180",
-   "Gothamist"
-  ],
-  "title": "Deadly LaGuardia Airport crash: Runway safety system 'did not alert,' NTSB says",
-  "topic": "LaGuardia Airport crash runway safety",
   "us": true
  },
  "lake-issyk-kul-archaeology": {
@@ -28589,18 +28459,19 @@
    "Woman pillion rider dies in collision with a truck, male rider found dead on railway track",
    "Pillion rider killed in tanker crash in Mangaluru, youth ends life",
    "Assam: 19-year-old killed in collision between oil tanker, motorcycle on NH-306",
-   "Driver who killed father of 3 gets additional sentence for collision involving Premier Doug Ford"
+   "Driver who killed father of 3 gets additional sentence for collision involving Premier Doug Ford",
+   "Delhi Bus Crash Kills 8, Footage Shows Driver's Foot on Seat"
   ],
   "hot": null,
-  "last_seen": "2026-12-23T18:46:57+00:00",
+  "last_seen": "2026-12-23T22:02:23+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOeUNSZnZJTjZSTV9lNHJTMl91R0wxdE0zWHVEY3NZUk45Umk5b25JOWlyWkI1R0NZeW9QT3k4SDVrMV9EYm1vajlGWkRkWjhCUVVCUEhrcTU1RFlmaWE5RjREeDYzdGswLXZaZnFLMFVyb0JESWR0MHgtTnZGOEduUXJidU5JMjIwYXVjdHRrbTRDMTQxdzBNakg4MDJMbzMzSVlkay1Cb3BTeGxTOGFmOUo2M2o2N3BwZTFwWjFoeVFmVXY4eWpEOVgtUU92emM?oc=5",
    "published": "2026-12-23T15:10:13+00:00",
    "title": "Pillion rider killed in tanker crash in Mangaluru, youth ends life"
   },
-  "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOeUNSZnZJTjZSTV9lNHJTMl91R0wxdE0zWHVEY3NZUk45Umk5b25JOWlyWkI1R0NZeW9QT3k4SDVrMV9EYm1vajlGWkRkWjhCUVVCUEhrcTU1RFlmaWE5RjREeDYzdGswLXZaZnFLMFVyb0JESWR0MHgtTnZGOEduUXJidU5JMjIwYXVjdHRrbTRDMTQxdzBNakg4MDJMbzMzSVlkay1Cb3BTeGxTOGFmOUo2M2o2N3BwZTFwWjFoeVFmVXY4eWpEOVgtUU92emM?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9SWUNfVkhCa0VRVWxJZXRRUlZxVUN5SlNoa2dkeDUyWGY2dkhUaDhJNTBBd2xoSm5YQTNYRlV3SHd1RTlubGtXYlNReHQxOVZmTmJkUHNJaHdmeTBjRWpmTTVBLUxpb3JpZUI0WnlPYzMzWHN6UnZpZw?oc=5",
   "names": [],
-  "one_line": "A pillion rider died in a collision involving a tanker in Mangaluru.",
+  "one_line": "A bus crash in Delhi has resulted in eight deaths.",
   "recent": [
    {
     "published": "2026-12-23T12:36:16+00:00",
@@ -28618,14 +28489,15 @@
     "trade": false
    }
   ],
-  "score": 20,
+  "score": 30,
   "sources": [
    "The Hindu",
    "Deccan Herald",
    "India Today NE",
-   "CTV News"
+   "CTV News",
+   "JFeed"
   ],
-  "title": "Pillion rider killed in tanker crash in Mangaluru, youth ends life",
+  "title": "Delhi Bus Crash Kills 8, Footage Shows Driver's Foot on Seat",
   "topic": "Road collision death",
   "us": false
  },
@@ -29733,30 +29605,37 @@
   "breaking": false,
   "first_seen": "2026-12-23T16:59:25+00:00",
   "headlines": [
-   "Woodside Ships First LNG Cargo From $12.5 Billion Scarborough Project to Japan"
+   "Woodside Ships First LNG Cargo From $12.5 Billion Scarborough Project to Japan",
+   "Woodside Ships First Scarborough LNG Nearly 50 Years After First Discovery"
   ],
   "hot": null,
-  "last_seen": "2026-12-23T16:59:25+00:00",
+  "last_seen": "2026-12-23T22:02:23+00:00",
   "latest": {
-   "link": "https://gcaptain.com/woodside-ships-first-lng-cargo-from-12-5-billion-scarborough-project-to-japan/",
-   "published": "2026-12-23T16:38:02+00:00",
-   "title": "Woodside Ships First LNG Cargo From $12.5 Billion Scarborough Project to Japan"
+   "link": "https://maritime-executive.com/article/woodside-ships-first-scarborough-lng-nearly-50-years-after-first-discovery",
+   "published": "2026-12-23T21:53:13+00:00",
+   "title": "Woodside Ships First Scarborough LNG Nearly 50 Years After First Discovery"
   },
-  "link": "https://gcaptain.com/woodside-ships-first-lng-cargo-from-12-5-billion-scarborough-project-to-japan/",
+  "link": "https://maritime-executive.com/article/woodside-ships-first-scarborough-lng-nearly-50-years-after-first-discovery",
   "names": [],
-  "one_line": "Woodside Energy has shipped its first LNG cargo from the Scarborough project to Japan.",
+  "one_line": "Woodside Energy has shipped its first cargo of LNG from the Scarborough project.",
   "recent": [
    {
     "published": "2026-12-23T16:38:02+00:00",
     "source": "gCaptain",
     "trade": true
+   },
+   {
+    "published": "2026-12-23T21:53:13+00:00",
+    "source": "The Maritime Executive",
+    "trade": true
    }
   ],
-  "score": 25,
+  "score": 35,
   "sources": [
-   "gCaptain"
+   "gCaptain",
+   "The Maritime Executive"
   ],
-  "title": "Woodside Ships First LNG Cargo From $12.5 Billion Scarborough Project to Japan",
+  "title": "Woodside Ships First Scarborough LNG Nearly 50 Years After First Discovery",
   "topic": "First LNG cargo shipment",
   "us": false
  },
@@ -32044,62 +31923,6 @@
   "title": "Sri Lankan Navy Seizes Indian Fishing Boat Near Jaffna, Arrests 7 Tamil Nadu Fishermen Over Alleged Maritime",
   "topic": "Sri Lankan Navy seizes Indian fishing boat",
   "us": false
- },
- "ss-bannockburn-disappearance-1902": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-16T21:24:43+00:00",
-  "brk_score": 70,
-  "eff": 11,
-  "first_seen": "2026-12-16T19:07:30+00:00",
-  "headlines": [
-   "Long-lost ship found fully intact nearly 150 years later in Lake Superior",
-   "Ship that sank in Lake Superior in 1880 found in 'remarkably good condition'",
-   "Great Lakes Shipwreck Historical Society discovery solves a nearly 150-year-old mystery"
-  ],
-  "hot": "ss-bannockburn-disappearance-1902",
-  "last_seen": "2026-12-16T21:24:43+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQZnRzMXpiZTRGRjdXMW5rUzFCUGRQXzZQTjNScGJJaks0SUxxc0pPOEE4dXhaM3EzWjdOQTBTU2JVSko2aXltcWN5LUxVRmRIWHZDUnlqc2pOay1jVHRseXlmM2hvOFdBY3ZpZ2hudjJwX2J4cnhZSzhYTndmVml4RldqQkNtcjVqT3dEd1NhZTZzdWg3am43d3hEMVN1Y0pWYXNwUGR3OWh1dzhNOVpJZnQ3YzBLNHBIX1dNOUNVZ21IOThrQzlCbElVTW9yZFk?oc=5",
-   "published": "2026-12-16T21:04:00+00:00",
-   "title": "Great Lakes Shipwreck Historical Society discovery solves a nearly 150-year-old mystery"
-  },
-  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOOEt0TmpLb0xBcXFHdFNBY3pqTW5zQjFqOHB1emlZSWRTdDlnQXVOU3FPVWV6TzlzdDc1Z1ZCcEZfRFNQa0ZCMXE5enpVLXp4SEpMY0N5NWp0WjQ4QVUtVzlqMlNGM29INkFpUXhpWDJMUkJIRF9BQ0hNUlZpYm9tOFliMXdlams?oc=5",
-  "names": [],
-  "one_line": "A long-lost ship was discovered fully intact nearly 150 years later in Lake Superior.",
-  "recent": [
-   {
-    "published": "2026-12-16T16:35:00+00:00",
-    "source": "CBS News",
-    "trade": false
-   },
-   {
-    "published": "2026-12-16T18:59:20+00:00",
-    "source": "Scripps News",
-    "trade": false
-   },
-   {
-    "published": "2026-12-16T16:49:40+00:00",
-    "source": "ktnv.com",
-    "trade": false
-   },
-   {
-    "published": "2026-12-16T21:04:00+00:00",
-    "source": "Upper Michigan's Source",
-    "trade": false
-   }
-  ],
-  "score": 70,
-  "sources": [
-   "CBS News",
-   "Scripps News",
-   "ktnv.com",
-   "Upper Michigan's Source"
-  ],
-  "title": "Long-lost ship found fully intact nearly 150 years later in Lake Superior",
-  "topic": "Long-lost ship found Lake Superior",
-  "us": true
  },
  "ss-united-states-reef": {
   "alerted": "2026-12-03T07:43:01+00:00",
@@ -35289,32 +35112,29 @@
   "eff": 30,
   "first_seen": "2026-12-23T01:12:33+00:00",
   "headlines": [
-   "The Costly Fleets of Retired Nuclear Submarines Clogging Up Docks",
-   "Royal Navy nuclear sub is first to be dismantled at Scottish yard",
-   "One down, 22 to go, first former Royal Navy nuclear submarine fully dismantled",
    "Royal Navy nuclear submarine dismantled in world first",
    "Nuclear attack submarine disappears at Rosyth",
-   "UK Sets Stage for Nuclear Sub Recycling After Completing First Dismantling"
+   "UK Sets Stage for Nuclear Sub Recycling After Completing First Dismantling",
+   "Ready to be recycled: Nuclear sub Swiftsure dismantled with steel to go in new boats",
+   "Britain dismantles nuclear submarine for the first time",
+   "Cold War British sub that once sneaked below Russian fleet is recycled"
   ],
   "hot": null,
-  "last_seen": "2026-12-23T19:26:13+00:00",
+  "last_seen": "2026-12-23T22:02:23+00:00",
   "latest": {
    "link": "https://maritime-executive.com/article/uk-sets-stage-for-nuclear-sub-recycling-after-completing-first-dismantling",
    "published": "2026-12-23T18:54:00+00:00",
    "title": "UK Sets Stage for Nuclear Sub Recycling After Completing First Dismantling"
   },
   "link": "https://maritime-executive.com/article/uk-sets-stage-for-nuclear-sub-recycling-after-completing-first-dismantling",
-  "names": [],
+  "names": [
+   "Swiftsure"
+  ],
   "one_line": "The UK has successfully dismantled its first decommissioned nuclear submarine.",
   "recent": [
    {
     "published": "2026-12-23T10:16:01+00:00",
     "source": "The Defense Post",
-    "trade": false
-   },
-   {
-    "published": "2026-12-23T08:10:58+00:00",
-    "source": "STV News",
     "trade": false
    },
    {
@@ -35332,7 +35152,10 @@
    "Navy Lookout",
    "STV News",
    "UK Defence Journal",
-   "The Maritime Executive"
+   "The Maritime Executive",
+   "Forces News",
+   "The Telegraph",
+   "Daily Mail"
   ],
   "title": "UK Sets Stage for Nuclear Sub Recycling After Completing First Dismantling",
   "topic": "Nuclear submarine recycling",

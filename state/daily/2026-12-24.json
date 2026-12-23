@@ -1,0 +1,89 @@
+{
+ "ai_calls": 1,
+ "alerts": [],
+ "blocked": [
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Iran's Revolutionary Guard Claims 4 Tankers Exploded After Hitting Mines in Strait of Hormuz"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Iran's Revolutionary Guard announces fires on four oil tankers near Hormuz after they collided with mines"
+  },
+  {
+   "conf": 100,
+   "reason": "Ongoing regional conflict and maritime attacks",
+   "title": "UKMTO says another vessel hit near Iraq’s Basra"
+  },
+  {
+   "conf": 100,
+   "reason": "US military strike on vessel",
+   "title": "US Says It Attacked \"Drug Trafficking\" Vessel In Caribbean, Killing 2"
+  },
+  {
+   "conf": 100,
+   "reason": "Naval blockade and military action",
+   "title": "US disables non-compliant vessel in Gulf of Oman amid naval blockade"
+  },
+  {
+   "conf": 90,
+   "reason": "Military strike in conflict zone",
+   "title": "Filipino killed in Saudi strike; 2 others injured"
+  }
+ ],
+ "items": [
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "aviation-accident-report",
+   "title": "'Utter devastation': NTSB investigation underway after Amazon cargo plane crash leaves 5 dead, 5 injured",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "uk-sub-recycling",
+   "title": "Ready to be recycled: Nuclear sub Swiftsure dismantled with steel to go in new boats",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "daily-news-roundup",
+   "title": "Japan’s Antarctic research vessel berths off Showa Station",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "uk-sub-recycling",
+   "title": "Britain dismantles nuclear submarine for the first time",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "uk-sub-recycling",
+   "title": "Cold War British sub that once sneaked below Russian fleet is recycled",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "road-collision-pillion-rider",
+   "title": "Delhi Bus Crash Kills 8, Footage Shows Driver's Foot on Seat",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "scarborough-lng-project",
+   "title": "Woodside Ships First Scarborough LNG Nearly 50 Years After First Discovery",
+   "us": false
+  }
+ ],
+ "morning_sent": false,
+ "yt_searches": 0
+}
