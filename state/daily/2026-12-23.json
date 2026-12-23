@@ -1,5 +1,5 @@
 {
- "ai_calls": 38,
+ "ai_calls": 43,
  "alerts": [],
  "blocked": [
   {
@@ -336,6 +336,27 @@
    "story": "residential-fire-goodlettsville",
    "title": "Suffolk fire tears through home, displaces two adults",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "history-trivia-list",
+   "title": "67 Fascinating Historical Facts That Might Challenge Everything You Thought You Knew About The Past",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "philippines-boat-rescue",
+   "title": "Retired Pierre police lieutenant helps rescue passenger from sinking boat in Philippines",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "ship-launches-2026",
+   "title": "Chinese yard launches chemical tanker ordered by M.H. Simonsen",
+   "us": false
   }
  ],
  "morning_sent": false,
