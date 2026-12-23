@@ -1,5 +1,5 @@
 {
- "ai_calls": 126,
+ "ai_calls": 131,
  "alerts": [],
  "blocked": [
   {
@@ -111,6 +111,16 @@
    "conf": 80,
    "reason": "Defense cooperation and military co-production",
    "title": "India-Egypt Strengthen Defence Ties, Discuss Co-Production"
+  },
+  {
+   "conf": 90,
+   "reason": "Military training involving semi-submersible drones in a strategic region.",
+   "title": "US Marines Train on Semi-Submersible Supply Drone in Okinawa"
+  },
+  {
+   "conf": 80,
+   "reason": "Defense procurement for air defense monitoring.",
+   "title": "South Korea Begins $191M Radar Production to Watch Air Defense Zone"
   }
  ],
  "items": [
@@ -875,6 +885,13 @@
    "score": 45,
    "story": "lam-dong-cargo-ship-sinking",
    "title": "Sunken cargo vessel poses oil spill risk off Lam Dong",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "mangaluru-scooter-tanker-collision",
+   "title": "Mangaluru: 21-year-old woman killed in tanker-scooter collision; rider dies by suicide",
    "us": false
   }
  ],

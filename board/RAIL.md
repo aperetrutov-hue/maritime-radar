@@ -1,4 +1,4 @@
-# News board — Wed 23 Dec 11:50 Vilnius
+# News board — Wed 23 Dec 12:19 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -17,7 +17,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 52 outlets · first report 12 h ago · [news](https://news.google.com/rss/articles/CBMingFBVV95cUxPMFVPcmxLUGJOMUJVa0FZVmVoekEyVmx3V1V4eUZ2SktjOHVfcFRNOGI1R1lSM2ZzOWVSaTE4X0dwLXE0T1htQk54QmJLR3NZWDR4Q25lcEdNcEctUVdpbmp4UEdVS0JQQzB1bG9UYUtlR3ByRV9xclVERnEwMnZieFd4bHRPLWcwVVExdE1Hck1WNlJBVGRHT0ZHbk5QQQ?oc=5)
 - **50** 🇺🇸 📹 **LA Metro train crash** — A motorcyclist was killed after colliding with a Metro A Line train in downtown Los Angeles.
   - Angle: Motorcyclist killed in collision with Metro train in downtown Los Angeles · Show: crash scene
-  - 6 outlets · first report 39 h ago · [news](https://news.google.com/rss/articles/CBMipAFBVV95cUxQS19RTExWMjBibU42Ymt4b3FjTFJsUk12bFpaYWdjdEtYcnNEaWYyY1h4dEdBYlczRkl4RUFjaGxJZldsNWx3Ynd2aFFMN0tpLTE2aG5OY1Q0OWg1ZEVzUGVWaVpGVElKWlJnVzg5anV3ck11d3ZkQ0J3NGxRWkNhdXlSVjRrSTh2U0Z6TjVXeW1COHBSb0xUT1A0QUQwdDJqWnJNYQ?oc=5)
+  - 6 outlets · first report 40 h ago · [news](https://news.google.com/rss/articles/CBMipAFBVV95cUxQS19RTExWMjBibU42Ymt4b3FjTFJsUk12bFpaYWdjdEtYcnNEaWYyY1h4dEdBYlczRkl4RUFjaGxJZldsNWx3Ynd2aFFMN0tpLTE2aG5OY1Q0OWg1ZEVzUGVWaVpGVElKWlJnVzg5anV3ck11d3ZkQ0J3NGxRWkNhdXlSVjRrSTh2U0Z6TjVXeW1COHBSb0xUT1A0QUQwdDJqWnJNYQ?oc=5)
 - **49** 🇺🇸 **Jackson County train derailment** — A train derailed in Jackson County, Alabama, with no injuries reported.
   - Angle: Train derailment reported in Jackson County · Show: derailment site photos
   - 11 outlets · first report 12 h ago · [news](https://news.google.com/rss/articles/CBMiWkFVX3lxTE95NGFtMUxGVVNyV0hNZllMN3RsNDN4QkNrVE1hRTJINW51clFQcl9FTm9zNC1sa1NVQVJpYlNyS0M1U3FSMzBTQ2FEYzI5d2I5VDh0Q0hXVzlLZw?oc=5)

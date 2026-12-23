@@ -717,10 +717,10 @@
   "first": "2026-12-19T00:50:17+00:00",
   "last_check": "2026-12-21T18:24:15+00:00",
   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNeU1pMk5SbVExUGdBeWlFcTJGUDJyV29XSTdpVmE0enlKdG0zZHd3aUlTTnJfeUZqSG9kUjlLZnd4a05Qb1ltWmFzNDFrWXFtdElQRVREa2w5bzFKZV9zRGk5b0hTYWYtT0xDalhacW0wWnc3NGN4NHZWd2FONk1FOHJ1dndpbXltaGxTcUNlWWpJWVNPX1hmUlpncmV0VGc?oc=5",
-  "next": "final report",
-  "next_date": "2026-12-25",
+  "next": "final recovery report",
+  "next_date": "2027-01-05",
   "niche": "ENG",
-  "one_line": "Grieving families clashed with police in India over recovery delays following the Chinakuri coal mine blast.",
+  "one_line": "Families clash with police as rescue operations continue at the Asansol coal mine where 50 are feared dead.",
   "topic": "Asansol coal mine disaster",
   "waves": [
    {
@@ -903,6 +903,28 @@
     "outlets": 7,
     "size": 7,
     "what": "Authorities have recovered 35 bodies with the death toll reaching 42, and two individuals have been arrested for damaging evidence."
+   }
+  ]
+ },
+ "asansol-chinakuri-mine-disaster": {
+  "added": "2026-12-23T10:19:24+00:00",
+  "first": "2026-12-21T20:45:19+00:00",
+  "last_check": "2026-12-23T10:19:24+00:00",
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVTA5bERRTTJ5Sk4zZGk0akxnTmc1MFI4X1RYUjduTWgwakg2c19IX2hRZTRpaDhKVlB2YUUyQUhCeFk5S2hIRzkweERNaVVSZ19jci10Y3BVNDZFbUtLTjExRWV3aUQ2aDd4NUVxbi0tZUxZdWdsZmFMNEVsY2Qtem8yeE4yV2ZxLUUwRWFiT1B2N0FqbUN1Tk9ZT25FQmd6b2FEdDRZRVFJTGVXREMzS0Fn0gG0AUFVX3lxTE9ONUNIYmhfdl9UeEYwUFhUSXh3NE9lNE5KTWZSVkx0Wml0cjlMQ1JndDAyNXFGdUh4b19rbmNhdWJ6eE9GZFdiQjFnU1J1UGw3Vzg4YmhPb0hnSGJ6RVhvdVNnRGlvS3RabXhldmE4TVRUSnBMMGpFa1JwMU4tMlg5bzRNUnlSMkxIOHRndzB0ZEwzYU1ROEdXTE5mLVlCMlRHVHowX1pxQlUzMlVRQ29CN3BSTQ?oc=5",
+  "next": "Official investigation report on safety violations",
+  "next_date": "2027-01-15",
+  "niche": "DISASTER",
+  "one_line": "The death toll at the Asansol Chinakuri coal mine disaster has reached 42 as political tensions rise.",
+  "topic": "Asansol Chinakuri mine disaster",
+  "waves": [
+   {
+    "at": "2026-12-23T10:19:24+00:00",
+    "headline": "India’s coal mine disaster: Families clash with government over delays",
+    "kind": "arrest",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZ092MWxOeExlaE1nOFFXTGtoalgzVjBlclJjNERMSnJaczF6OGJ5dEFsMnBabmdCX29FOWFSdF9DS3FmUEhqVEk1S3d3cGpjNTM4Y0RUdjBuR3hIQWJaTkZ1d1c5SkRINUFUTVJuTEtlbEhvZFJoSy1jOHFqZzFxdzVUVTNaZ1Bud3BRN1d5XzRCNTRmMXhHUUxWQWlucl92NjNtVWhRWHJNOVNqN0syOG9BSdIBuAFBVV95cUxNZlFWRm5iZ0dUajNwWm9VTzJBNThnZFhfRnBKYjRyTlU0RWtpTU5ULXpEZUZCanN6UTlGOFZ2SG81ZDkzMlQxc3c3RVh4QnM5ckRENWxpTVdFd29aYWhpdHJvdjM3YWRhY3FDV3RYcWhENzRtM3NWOEoxSng0TC1ESE5jeTEwMFk1QW1YTm9OSUVpQmphQlpjNUw5SE5OS3hnczNvc0ttYU5sMFFDcWx4OTl1V3phM0w3?oc=5",
+    "outlets": 4,
+    "size": 7,
+    "what": "Three individuals, including a company director, have surrendered to authorities in connection with the Chinakuri mine accident."
    }
   ]
  },
@@ -1815,7 +1837,7 @@
  "bangladesh-gopalganj-madaripur-clashes-7-dead": {
   "added": "2026-12-20T00:45:31+00:00",
   "first": "2026-12-19T12:50:25+00:00",
-  "last_check": "2026-12-21T09:27:12+00:00",
+  "last_check": "2026-12-23T10:19:24+00:00",
   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObWROTnRnUF9XRkU1UVJCcmpIZkRROGRieTBWNFcxRlNkQWdlZTRQRElJV3Jrd3NLMEFaVzRja0hDYVZOOHpxN0VGSEFrZXV4REZrMlJOVHhvZUFTYjFPQWZLbmhNZEMtbUdDUkNncmVnQkxNQXRiUFNTZzVNQnRvV3R1eXZwNy1rMWk5M2RLVzNTY3ZkYlFDd3FoSzk4VXJsVjB0YUxIWlREQQ?oc=5",
   "next": "security situation update",
   "next_date": "2026-12-22",
@@ -1868,7 +1890,7 @@
  "bermuda-triangle-drone-footage": {
   "added": "2026-12-17T00:47:58+00:00",
   "first": "2026-12-16T15:59:58+00:00",
-  "last_check": "2026-12-21T09:27:12+00:00",
+  "last_check": "2026-12-23T10:19:24+00:00",
   "link": "https://youtu.be/K8bCMBQPBY0",
   "niche": "MYSTERY",
   "one_line": "Explorers sent an underwater drone to the bottom of the Bermuda Triangle, capturing disturbing deep-sea footage.",
@@ -2062,7 +2084,7 @@
  "brooklyn-sinkhole-sunset-park-water-main": {
   "added": "2026-12-20T00:45:31+00:00",
   "first": "2026-12-19T01:20:00+00:00",
-  "last_check": "2026-12-21T09:27:12+00:00",
+  "last_check": "2026-12-23T10:19:24+00:00",
   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOOUt4eG5kSkJBVFBKNlYwVk4tM1liUWc5cHNZSEs0MVdEdXdEa3FWX2xjM2J4bnRMX1dMYzhDYWI2Ymp4N3FVRWFvME91T1k4LXZNdjZaak9sdGJTdDdpbmJXcUZGOVY5ck1JLUltUmhHLVZiemtIbG0xUmp0aF9lNjJjU3djbFJMejNsN29rcDc3N0ZfcTh5T3drNGRoSk96bEM3X04zV29XOHE2Z281MGpCM0FSWldiT0lWLTdWUVlTY2c?oc=5",
   "next": "street repair updates",
   "next_date": "2026-12-23",
@@ -3357,11 +3379,11 @@
   "added": "2026-12-23T03:29:11+00:00",
   "first": "2026-12-23T02:05:11+00:00",
   "last_check": "2026-12-23T03:29:11+00:00",
-  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMzBOQWxQY0RGdkdiVnVwZFk4YUFpc1FILTdiQVBTQi1aMXp3SVNxZU5GU2NfckRzSU9scDFUZWdORUF3Ym4zcXR6RjEzdVIySUdlX0F6YVZoMjMxMWo0TWFDYklhV0w1ekdySVBSZWh4MVJLd2FONS1zbk1tQTA1eDBvVVlfUWhkOVdKTVhqTGtQbThqQXpSbER6N3RSSTFscndTb1VJOFFRa0hvRmJqQU00a2NRbG8?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWVF0ajFORkFROHc5VUZCLUUtWWRHeUZNLXkteXpHNVNVYzE3eGhGbTYyeDVudHB6Q05yZjBFdV9CM0xJQVdHS1NndnpmeU1zcFVZTy0yOWhkYTZvaWJKV0dud1NoekVOcHluMHRuOTQ0ZExfaU43eUNaanhLaUtDaEpqZ09TclpsbllUeG9tQ0tZUER0Z3prNGlKUmpZeGItZ251cXQxVV9Fc0dwVXdUNEZuTVl5TkRTdS1WTkFpQTVBUEZp?oc=5",
   "next": "memorial service details",
   "next_date": "",
   "niche": "CELEB",
-  "one_line": "Legendary actor and Oscar-winning director Clint Eastwood has died at the age of 96.",
+  "one_line": "Legendary actor and director Clint Eastwood has died at the age of 96.",
   "topic": "Clint Eastwood death",
   "waves": [
    {
@@ -10624,11 +10646,11 @@
   "added": "2026-12-23T03:00:02+00:00",
   "first": "2026-12-22T23:39:48+00:00",
   "last_check": "2026-12-23T03:00:02+00:00",
-  "link": "https://youtu.be/sYlhzbIRZyY",
+  "link": "https://okcfox.com/news/local/tornado-watch-issued-for-much-of-oklahoma-until-9-pm-tongiht",
   "next": "damage assessment",
   "next_date": "2026-12-24",
   "niche": "WEATHER",
-  "one_line": "A major tornado outbreak in Oklahoma has caused damage and prompted emergency warnings.",
+  "one_line": "Severe storms and tornadoes hit Oklahoma on December 22-23, causing widespread damage and emergency responses.",
   "topic": "Oklahoma tornado outbreak",
   "waves": []
  },
@@ -10967,7 +10989,7 @@
  "our-bayesian": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2024-08-19T00:00:00+00:00",
-  "last_check": "2026-12-23T03:58:36+00:00",
+  "last_check": "2026-12-23T10:19:24+00:00",
   "niche": "BOAT",
   "one_line": "superyacht Bayesian sank off Porticello Sicily, 7 dead, MAIB and Italian probe",
   "ours": true,
@@ -10987,7 +11009,7 @@
  "our-carlin-tunnel": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-12-10T00:00:00+00:00",
-  "last_check": "2026-12-23T03:58:36+00:00",
+  "last_check": "2026-12-23T10:19:24+00:00",
   "next": "Official cause determination and final investigation report",
   "next_date": "2027-01-15",
   "niche": "ENG",
@@ -11048,7 +11070,7 @@
  "our-flatbush-collapse": {
   "added": "2026-12-22T14:37:41+00:00",
   "first": "2026-11-11T00:00:00+00:00",
-  "last_check": "2026-12-23T03:58:36+00:00",
+  "last_check": "2026-12-23T10:19:24+00:00",
   "next": "Response from the defendants or updates from the Department of Buildings investigation",
   "next_date": "2027-01-15",
   "niche": "ENG",
@@ -11071,7 +11093,7 @@
  "our-hudson-helicopter": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2025-04-10T00:00:00+00:00",
-  "last_check": "2026-12-23T03:58:36+00:00",
+  "last_check": "2026-12-23T10:19:24+00:00",
   "next": "Final safety recommendations for tour operators",
   "next_date": "2027-02-01",
   "niche": "FLIGHT",
@@ -11103,7 +11125,7 @@
  "our-i64-afton-rockslide": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-12-15T00:00:00+00:00",
-  "last_check": "2026-12-23T03:58:36+00:00",
+  "last_check": "2026-12-23T10:19:24+00:00",
   "next": "Cleanup progress and reopening schedule of the highway",
   "next_date": "2026-12-25",
   "niche": "ENG",
@@ -11193,7 +11215,7 @@
  "our-jeju-air-2216": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2024-12-29T00:00:00+00:00",
-  "last_check": "2026-12-23T03:58:36+00:00",
+  "last_check": "2026-12-23T10:19:24+00:00",
   "niche": "FLIGHT",
   "one_line": "Jeju Air flight 2216 belly landing and mound crash at Muan",
   "ours": true,
@@ -12125,7 +12147,7 @@
   "next": "final death toll confirmation",
   "next_date": "2026-12-25",
   "niche": "DISASTER",
-  "one_line": "A massive landslide in southern Peru has killed at least 31 people.",
+  "one_line": "A massive landslide in southern Peru has killed at least 31 people following heavy rains.",
   "topic": "Peru landslide disaster",
   "waves": [
    {
@@ -13332,7 +13354,7 @@
   "last_check": "2026-12-23T08:22:08+00:00",
   "link": "https://youtu.be/TohIXPLeIvA",
   "niche": "WEATHER",
-  "one_line": "A massive winter snowstorm has shut down Seattle airports and left thousands without power.",
+  "one_line": "A massive snowstorm in Seattle has left over 500,000 without power and shut down all three Sea-Tac airport runways.",
   "topic": "Seattle winter storm",
   "waves": []
  },
@@ -14367,11 +14389,11 @@
   "added": "2026-12-18T00:54:13+00:00",
   "first": "2026-12-16T23:42:13+00:00",
   "last_check": "2026-12-22T17:33:54+00:00",
-  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPX1VzajJYdFlEa043YVRubHNTaS1wVVptNlM2TzR4Y2ZxVjN4V0lwVEI3VGVSVGhwc0plNmxQM3RhQ19qcUI4cWZFM2o0cDZLZ0JIUHdDV2tQeXJPSnh4dlFnR0xtNERFdzVpR3dUaWRMb2kzUjE3TUZfdFpPNFFDcC1vcC1Ybk0wM3V4ZmdsZEJNdGdKcUZuMUUxX2lwSFdIemtLM094Rks5SFpkOEtUOU9R?oc=5",
+  "link": "https://youtu.be/N9-_GODRAdE",
   "next": "next flight",
   "next_date": "2027-01-23",
   "niche": "SPACE",
-  "one_line": "SpaceX successfully completed the first-ever double catch of the Starship spacecraft and Super Heavy booster.",
+  "one_line": "SpaceX successfully completed the first-ever double catch of the Starship booster and spacecraft during Flight 16.",
   "topic": "SpaceX Starship Flight 16",
   "waves": []
  },
@@ -15367,12 +15389,12 @@
   "added": "2026-12-22T07:43:01+00:00",
   "first": "2026-12-22T00:55:01+00:00",
   "last_check": "2026-12-22T09:13:50+00:00",
-  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPb1p5TFJMdnk5SFhBdVVzdGxTWnNxaE41RS1vWEc1SW01SmYzSWFOV2xqUktFMzF3UzhMTW9taFdibTBMeUQ5RGkyWXgzcDBjUHFVaGJTR1dwbzVGZVI4MllmQjl4dDRFSGthaWNINVVsbzd5a1ZGV1RtMWtjZEpUMTI1Qm1CTUxlSnczOWhSblVlWFE4dGlUMFhySG1mSGpoUXp1ekRQN0RzcDdDenc?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNElUS0JpTHRNSlBLSi1pVmRlOTROSEN5b1c3VmxUb3J6NmptYW9HS252VnozZDNOTlhDcW5FNzZNc2tFZEhfZjJHZTlhMWhyTXJsRjNvc3c0dGRtZ3cwMWdhaDE4b0FVRnFaR04zWE9lM3ZxX3E4Nmd2YXdTOVJOVmZGRVA1WEdLeDZEUEl0X1FZZw?oc=5",
   "next": "Holiday travel impact reports",
   "next_date": "2026-12-26",
   "niche": "WEATHER",
-  "one_line": "A powerful winter storm has left hundreds of thousands without power and disrupted holiday travel across the US.",
-  "topic": "US winter storm",
+  "one_line": "A massive winter storm and tornado outbreak has left 350,000 without power and disrupted over 1,000 flights across the US.",
+  "topic": "US winter storm and tornado outbreak",
   "waves": [
    {
     "at": "2026-12-22T09:13:50+00:00",
