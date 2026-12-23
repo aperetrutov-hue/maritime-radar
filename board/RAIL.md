@@ -1,20 +1,23 @@
-# News board — Wed 23 Dec 14:45 Vilnius
+# News board — Wed 23 Dec 15:15 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## RAIL
 - **60** 🇺🇸 📹 **Metro bus train collision** — Several people were injured in a collision between a Metro bus and a train in Exposition Park.
   - Angle: Multiple Injured in Metro Bus and Train Collision · Show: crash scene footage
-  - 5 outlets · first report 19 h ago · [news](https://news.google.com/rss/articles/CBMic0FVX3lxTFBmOFdRaTlmUjAxLXFMTzEzeEpteWx5WWJ4MGhHa1lNbHFLd0ZBaDAwbS1XOU9MOHpTU3g4VmNqV2dPTlRYSF9IbFRMYk5HdTlPYkpLRzU5R3JMYlFJRFRoZE0wZ3RoUm5xVUUyZDU3VE1CN2_SAXhBVV95cUxNWU9XWXhCWVpmQmQxT3JkZHBheVNZeGVqLTJyaDc5cnZQVUdpYTlRUUkyUFdockY5cW1WNzRLSldnYUJPcXcwLUdKZ3VIY1pQV3AwYXlVYi03YjFLUlg0RThiUlB0c3dRT3V2LUdDbWVOZExQNE56NHo?oc=5)
+  - 5 outlets · first report 20 h ago · [news](https://news.google.com/rss/articles/CBMic0FVX3lxTFBmOFdRaTlmUjAxLXFMTzEzeEpteWx5WWJ4MGhHa1lNbHFLd0ZBaDAwbS1XOU9MOHpTU3g4VmNqV2dPTlRYSF9IbFRMYk5HdTlPYkpLRzU5R3JMYlFJRFRoZE0wZ3RoUm5xVUUyZDU3VE1CN2_SAXhBVV95cUxNWU9XWXhCWVpmQmQxT3JkZHBheVNZeGVqLTJyaDc5cnZQVUdpYTlRUUkyUFdockY5cW1WNzRLSldnYUJPcXcwLUdKZ3VIY1pQV3AwYXlVYi03YjFLUlg0RThiUlB0c3dRT3V2LUdDbWVOZExQNE56NHo?oc=5)
 - **54** 🇺🇸 📹 **Monroe train crash** — A collision between a train and a vehicle in Monroe has forced the closure of a local roadway.
   - Angle: Train and vehicle crash shuts down Monroe road · Show: crash scene
-  - 3 outlets · first report 19 h ago · [news](https://news.google.com/rss/articles/CBMipgFBVV95cUxQLW4wUnladkVuQ3hDa01kbGF3TUlWei1UOWVhMHozOUZzT1g3ZGRJUHJvam5HaFZ2TkZfRGZ2TmxTMzZ2NGo1V1ZkSDl0dDNmUWNHUGhVaExrUWt1Q196SmRWN1JvR0FSdUJHdDkzUDM3Q0RMR29lYkFtaENHZUNSdklmdXJCZGRuUk50T2c2TDhKYWtiM09ya0xzaTVNb1FmVlJONG1B?oc=5)
-- **52** 📹 **Tokyo train derailment** — Five people were injured when a commuter train derailed during the morning rush hour in Tokyo.
-  - Angle: 5 injured as commuter train derails in Tokyo · Show: derailment scene · Next: investigation findings
-  - 52 outlets · first report 15 h ago · [news](https://news.google.com/rss/articles/CBMingFBVV95cUxPMFVPcmxLUGJOMUJVa0FZVmVoekEyVmx3V1V4eUZ2SktjOHVfcFRNOGI1R1lSM2ZzOWVSaTE4X0dwLXE0T1htQk54QmJLR3NZWDR4Q25lcEdNcEctUVdpbmp4UEdVS0JQQzB1bG9UYUtlR3ByRV9xclVERnEwMnZieFd4bHRPLWcwVVExdE1Hck1WNlJBVGRHT0ZHbk5QQQ?oc=5)
+  - 3 outlets · first report 20 h ago · [news](https://news.google.com/rss/articles/CBMipgFBVV95cUxQLW4wUnladkVuQ3hDa01kbGF3TUlWei1UOWVhMHozOUZzT1g3ZGRJUHJvam5HaFZ2TkZfRGZ2TmxTMzZ2NGo1V1ZkSDl0dDNmUWNHUGhVaExrUWt1Q196SmRWN1JvR0FSdUJHdDkzUDM3Q0RMR29lYkFtaENHZUNSdklmdXJCZGRuUk50T2c2TDhKYWtiM09ya0xzaTVNb1FmVlJONG1B?oc=5)
+- **52** 📹 **Tokyo train derailment** — A commuter train derailed during Tokyo's morning rush hour, injuring at least five passengers.
+  - Angle: Commuter train derails in Tokyo, injuring five · Show: derailment scene · Next: investigation findings
+  - 60 outlets · first report 15 h ago · [news](https://news.google.com/rss/articles/CBMirgFBVV95cUxOSGZvNnZqeDlkRENLX0RwM29FRTJvdEJEWFEzZTB6U18wcGdCMFNybi1LZWUzemNxZFZFTjI0ZWhyYnZxT3BjbFVhQ0YtaUtzUHY1dFNNeXNYLVpTV2VhcFBxemMxemU2SW9YUjUyQVdIMmJIbUZ4bmM2MXNDc2k3U01Mc2lMN1RIUEJBb3g1OXRvdzdMN3lGQUxEYWpwQmptOFA5VXFsR2g0akJxWXfSAbMBQVVfeXFMTmQ1UDZIR0h6VkoyNG9oODY3dkp1OHFmWDhVVkpzQWJJcnRwMnBCRk92U3FCTUYyRFZjaEVZOEFHX1BMME5fLUxzbE81WlpPcWgwaVBoU1UtdktVd00ya1lOWGpyV0VlNkU0V0xoYmY1X0owMm1TUEVVVjZvUlV3QVhhbTVqbGRyYUw3MDV3R3JnNTFJVFBTMnZuRkdFSGxmMThYQ0EwOHdwLW5rSXN4clBkenc?oc=5)
 - **49** 🇺🇸 **Jackson County train derailment** — A train derailed in Jackson County, Alabama, with no injuries reported.
   - Angle: Train derailment reported in Jackson County · Show: derailment site photos
   - 11 outlets · first report 15 h ago · [news](https://news.google.com/rss/articles/CBMiWkFVX3lxTE95NGFtMUxGVVNyV0hNZllMN3RsNDN4QkNrVE1hRTJINW51clFQcl9FTm9zNC1sa1NVQVJpYlNyS0M1U3FSMzBTQ2FEYzI5d2I5VDh0Q0hXVzlLZw?oc=5)
 - **46** 🇺🇸 📹 **LA Metro train crash** — A motorcyclist was killed after colliding with a Metro A Line train in downtown Los Angeles.
   - Angle: Motorcyclist killed in collision with Metro train in downtown Los Angeles · Show: crash scene
-  - 6 outlets · first report 42 h ago · [news](https://news.google.com/rss/articles/CBMipAFBVV95cUxQS19RTExWMjBibU42Ymt4b3FjTFJsUk12bFpaYWdjdEtYcnNEaWYyY1h4dEdBYlczRkl4RUFjaGxJZldsNWx3Ynd2aFFMN0tpLTE2aG5OY1Q0OWg1ZEVzUGVWaVpGVElKWlJnVzg5anV3ck11d3ZkQ0J3NGxRWkNhdXlSVjRrSTh2U0Z6TjVXeW1COHBSb0xUT1A0QUQwdDJqWnJNYQ?oc=5)
+  - 6 outlets · first report 43 h ago · [news](https://news.google.com/rss/articles/CBMipAFBVV95cUxQS19RTExWMjBibU42Ymt4b3FjTFJsUk12bFpaYWdjdEtYcnNEaWYyY1h4dEdBYlczRkl4RUFjaGxJZldsNWx3Ynd2aFFMN0tpLTE2aG5OY1Q0OWg1ZEVzUGVWaVpGVElKWlJnVzg5anV3ck11d3ZkQ0J3NGxRWkNhdXlSVjRrSTh2U0Z6TjVXeW1COHBSb0xUT1A0QUQwdDJqWnJNYQ?oc=5)
+- **43** 🇺🇸 **Monroe train crash** — A roadway in Monroe has reopened following a collision between a train and a vehicle.
+  - Angle: Road reopens after train hits car in Monroe · Show: crash scene
+  - 4 outlets · first report 20 h ago · [news](https://news.google.com/rss/articles/CBMioAFBVV95cUxNWGZSa1BDMUdTUEN3cE9WbEo0cDNKNHpRTVVZdXRDTktscVNUa3o3MUpMVFMtM1lvS1dXNUJPdEQ2TmlVM2ZPSzlEQ2NiaGIta25UaElDRmhqcXRJTDJscHF2SmR4eFVScmhwYXN6b0NNMzA3Z25MS19TT3lzWmhvSVEwc2ZBVDlqNGoxVnowUmxLOHZyU3pwcjJiYlVGVlJv0gG0AUFVX3lxTE9EcUVVS3VramFWMnNJcnlKZjAzdERaNDk3ajFrLThyMXhVcFZ3b2JUSUpCZVowbG5neXhPaGI1S3dMc1EwRTVqc1dBdjBvUkdXaTJfVE9nWWhqSUhvVFdkYklwUVh5NnRRQTlST2lET2g0cHZ4OEhuWHpRcVJVQ2ptUFdRVThzLXJYOVJWUXNDWkFTd1k5Rzg5aEdrXzZ1OWRxcDJYYTdjX1dGeUdtY01yeG9HMA?oc=5)

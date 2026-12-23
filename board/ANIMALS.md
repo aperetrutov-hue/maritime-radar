@@ -1,4 +1,4 @@
-# News board — Wed 23 Dec 14:45 Vilnius
+# News board — Wed 23 Dec 15:15 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -14,13 +14,13 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 5 outlets · first report 44 h ago · [news](https://news.google.com/rss/articles/CBMiswFBVV95cUxOUllmMms2RnJWZHlLYzZESHJsd2c5RHdQcjJ1ZGdrMWpDaGM5QXJySEZndFZlTWthUzdTT0NlN0NCS2NIYVRBbDh6dndtY2hHWnU0dlRZM0d1VzhXN3BTbjByT2FNNE1hLTRLNTFocW1IRkJYOWFEbzdkQzczNkxGVkVuUzV4eWdUSTlFYU01VkxlRlp3cFZFYlVXREhqOUpuR2RPWWF6QnRaZUQtNlE5UmkxNA?oc=5)
 - **50** 📹 **Polar bears come ashore in Iceland and killed** — Two polar bears, believed to be a mother and her cub, came ashore in Iceland and were subsequently shot and killed by police.
   - Angle: Two polar bears shot and killed by police after coming ashore in Iceland · Show: polar bears on shore and police operation
-  - 3 outlets · first report 45 h ago · [news](https://www.cbsnews.com/news/polar-bears-killed-iceland-likely-mother-cub/)
+  - 3 outlets · first report 46 h ago · [news](https://www.cbsnews.com/news/polar-bears-killed-iceland-likely-mother-cub/)
 - **45** 🇺🇸 **Navajo Nation doctor death sparks dog concerns** — The death of a beloved doctor on the Navajo Nation renews community concerns regarding dangerous stray dogs.
   - Angle: Death of Beloved Doctor on the Navajo Nation Spurs Fresh Concerns About Stray Dogs · Show: Photos of community and memorial
   - 2 outlets · first report 41 h ago · [news](https://news.google.com/rss/articles/CBMioAFBVV95cUxOdXRxZDFDYUFwUkJjQTJHcHJBVVJ0Qm9NLVI0VmRHYVBTaWFFaE8weG1DbldyeGlLRWlvTlhSdWtfT0hTZ1NKVC1RRkhSTWFxdkhqc1RESm5neGtHUFNTdFMxUUF1dG1yUFNNalYxVldJWXZfbUNIdFhhWmMzSUotUTgyMFp3WElEMVBVcjJQS2xUREtoMjZXdFZCY3Y0LUxq?oc=5)
 - **45** **Polar bears come ashore in Iceland killed** — Two polar bears came ashore in Iceland where one was killed by police while the search for the other continued.
   - Angle: 2 polar bears come ashore in Iceland; cub killed by police as search continues for adult · Show: polar bear photos in Iceland
-  - 3 outlets · first report 45 h ago · [news](https://www.cbsnews.com/news/polar-bears-killed-iceland-likely-mother-cub/)
+  - 3 outlets · first report 46 h ago · [news](https://www.cbsnews.com/news/polar-bears-killed-iceland-likely-mother-cub/)
 - **44** 📹 **Polar bears killed in Iceland** — Icelandic authorities shot and killed two polar bears, believed to be a mother and cub, after they drifted ashore and posed a danger.
   - Angle: Rare Sighting Ends as Authorities Shoot and Kill Two Polar Bears in Iceland · Show: polar bears footage · Next: Wildlife authority report on polar bear origin
   - 19 outlets · first report 43 h ago · [news](https://news.google.com/rss/articles/CBMingFBVV95cUxNNFFrSi1fVV9rMmNrdXZsVXRzdERyejlRcWlJT0Zzcm5WZmtmNmJjMURrUFNVNWhlUHFFRkZaelVOZ18zMURvMHRvcUNIcGdMVW9sbEN0dlRyMlBHM3ZGc1Z5cGFEb3VzMXhKaGd5MVJCSURST1M2OGNKbURFTTY4endteWNQQ0FOSmJHREJSVFhJZWVpQmpXMEZzRlVEQQ?oc=5)
