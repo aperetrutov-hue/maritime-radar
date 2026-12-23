@@ -1,5 +1,5 @@
 {
- "ai_calls": 232,
+ "ai_calls": 233,
  "alerts": [],
  "blocked": [
   {
@@ -376,6 +376,26 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Five Stories That Shook the Maritime World in 2026"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Three Oil Tankers Struck by Drones Near Basra Port"
+  },
+  {
+   "conf": 100,
+   "reason": "Ukraine drone production for ongoing war",
+   "title": "Ukraine Boosts Drone Arsenal in 2026 With Fivefold Jump in Interceptor Orders"
+  },
+  {
+   "conf": 100,
+   "reason": "Attacks on LNG tankers in the Middle East",
+   "title": "Mideast LNG Export Recovery Hinges on Aging and Vulnerable Fleet"
+  },
+  {
+   "conf": 100,
+   "reason": "Geopolitical tensions and military action threats involving Iran",
+   "title": "Oil Prices Drop 3% After Trump Confirms No Military Action"
   }
  ],
  "items": [
@@ -1862,6 +1882,62 @@
    "story": "road-collision-pillion-rider",
    "title": "Driver who killed father of 3 gets additional sentence for collision involving Premier Doug Ford",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "liverpool-police-appeal",
+   "title": "Police want to speak to this man after Southport incident",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "covina-attack-history",
+   "title": "Before the 2008 Covina Attack, the Ortegas Hosted a Family Party Every Christmas Eve",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "orca-tracking-study",
+   "title": "An orca swallowed tuna with a tracker. This is how it spent 11 days",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "tall-ship-niagara-refit",
+   "title": "Tall Ship Niagara Completes $7M Refit, Gets New Captain",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "uk-sub-recycling",
+   "title": "UK Sets Stage for Nuclear Sub Recycling After Completing First Dismantling",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "robot-ship-trials",
+   "title": "KR, Hyundai and Kia Robotics LAB Extend MobED Robot Trials to Car Carrier",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "celebrity-equinox-visits",
+   "title": "Puerto Madryn Marks First of Seven Celebrity Equinox Visits",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "schooner-roseway-water-ingress",
+   "title": "Roseway in Rockport: The Next 24 Hours Are Critical",
+   "us": true
   }
  ],
  "morning_sent": true,
