@@ -1,5 +1,5 @@
 {
- "ai_calls": 76,
+ "ai_calls": 81,
  "alerts": [],
  "blocked": [
   {
@@ -495,6 +495,27 @@
    "story": "amazon-subsea-installation",
    "title": "McDermott completes subsea installation campaign for Prio in Brazil's Campos Basin",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "phuket-tour-boat-drug-arrest",
+   "title": "Entire crew of a tour boat arrested in Phuket after police swooped and found an array of illicit drugs",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 0,
+   "story": "houston-i-610-crash",
+   "title": "Debris blocking westbound I-20 near Dowdy Ferry, Dallas TX",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 0,
+   "story": "christmas-eve-storm-prep",
+   "title": "Texas tornado: 1 killed as storms cause major damage in Buna and Evadale",
+   "us": true
   }
  ],
  "morning_sent": false,

@@ -1,4 +1,4 @@
-# News board — Wed 23 Dec 07:26 Vilnius
+# News board — Wed 23 Dec 07:55 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -20,24 +20,24 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 17 outlets · first report 39 h ago · [news](https://news.google.com/rss/articles/CBMisgFBVV95cUxOd1g4R2NkYlQzR1h5NlVkX28tUnFHSnU5ZV9Zd0dycDE3bG4wdE1aSlRQeGFMTjJfaUQ2dWIwbjFlWG5vUWtHOGFGSlozeEliVWJ0LWdkMzRPSmotZUdZdkJVNUYwTmM2NTRWZHk1Z0p4ZnlCYTV1Q0ZFM3Y0X3oyRmhqeGluVjF2NUlnNG5DQkUtZ1JoNTlvYTVLd05ROEVqWnlYdFdMeEY4WW1IUmRlSmhn0gG3AUFVX3lxTE9DUzk2aGJuOWpKaGJQUXpPQUw0UEJMcXZoWWZXTzFFdmpDNDRlM2g2eUJ6Uk9nTUZhXzk5TWFLZVZNTlFYS29BN0Nwc3JkZXEtUk0xcUVydUtYRmVYazJXY0R3TVo4THlGR2hsS2lFaFFOMXl4aGJBb1p3NVNVMXNRX3RKS3MySVFWaWZGc3FsZHN3WnFMLXI4OVhtZl8xLWl0WW1heWU2UEkzWW9fcGNZVGRYbTRmbw?oc=5)
 - **56** 🇺🇸 📹 **3.82-carat diamond found Arkansas** — A Minnesota family unearths a 3.82-carat diamond during a road trip stop at the Crater of Diamonds State Park in Arkansas.
   - Angle: Minnesota Family Finds 3.82-Carat Sunshine Diamond at Arkansas State Park · Show: family with diamond · Next: State park gemstone certification update
-  - 5 outlets · first report 37 h ago · [news](https://news.google.com/rss/articles/CBMimAFBVV95cUxOSFFYbTVKLTc1dTZrRGRuYkhSUkxULU9VZ21CNVZOZ1FMV3R3S3dweHZ1cV84REZfblQyNmhoOWM3M0J2eTlRUU1TZkhvOXBHLVlNTVpEczNmbTJ1OEhFdnZuYUlQREhSMFpJVHVjMHhTSi1ROV9SVUJ0dFN2NHpqUmtQUXpXVzdTZ2MySHlfZFRzYjhrZFJwSg?oc=5)
+  - 5 outlets · first report 38 h ago · [news](https://news.google.com/rss/articles/CBMimAFBVV95cUxOSFFYbTVKLTc1dTZrRGRuYkhSUkxULU9VZ21CNVZOZ1FMV3R3S3dweHZ1cV84REZfblQyNmhoOWM3M0J2eTlRUU1TZkhvOXBHLVlNTVpEczNmbTJ1OEhFdnZuYUlQREhSMFpJVHVjMHhTSi1ROV9SVUJ0dFN2NHpqUmtQUXpXVzdTZ2MySHlfZFRzYjhrZFJwSg?oc=5)
 - **56** 🇺🇸 🎥 **Sunset Park sinkhole** — A massive sinkhole caused by a water main break has destroyed a street in Brooklyn's Sunset Park.
   - Angle: Massive sinkhole destroys Brooklyn street after water main break · Show: sinkhole
-  - 6 outlets · first report 37 h ago · [news](https://news.google.com/rss/articles/CBMifkFVX3lxTE0zZ0lJX2xQSUNTYnE5SktoT3c3cXZITXBVNEQ2eW91WkNhNzZZY0pOUGJFM0Z2SFJxcTNXQ0dyaG83d2N5TG00ZVZTS3BITW5MTTRPTGM4WThzR1NBRVZIbUpCU19XUS1OWnNqeXhnMktndXRwaGlEcldjWGN0dw?oc=5)
+  - 6 outlets · first report 38 h ago · [news](https://news.google.com/rss/articles/CBMifkFVX3lxTE0zZ0lJX2xQSUNTYnE5SktoT3c3cXZITXBVNEQ2eW91WkNhNzZZY0pOUGJFM0Z2SFJxcTNXQ0dyaG83d2N5TG00ZVZTS3BITW5MTTRPTGM4WThzR1NBRVZIbUpCU19XUS1OWnNqeXhnMktndXRwaGlEcldjWGN0dw?oc=5)
 - **54** 📹 **Egypt Ramses II son burial shaft discovery** — Archaeologists in Egypt unveiled a 3,200-year-old burial shaft and sarcophagi linked to the family of King Ramses II.
   - Angle: Archaeologists in Egypt discover 3,200-year-old burial shaft linked to son of King Ramses II · Show: archaeological site excavation · Next: Artifact exhibition
   - 19 outlets · first report 39 h ago · [news](https://news.google.com/rss/articles/CBMisgFBVV95cUxOd1g4R2NkYlQzR1h5NlVkX28tUnFHSnU5ZV9Zd0dycDE3bG4wdE1aSlRQeGFMTjJfaUQ2dWIwbjFlWG5vUWtHOGFGSlozeEliVWJ0LWdkMzRPSmotZUdZdkJVNUYwTmM2NTRWZHk1Z0p4ZnlCYTV1Q0ZFM3Y0X3oyRmhqeGluVjF2NUlnNG5DQkUtZ1JoNTlvYTVLd05ROEVqWnlYdFdMeEY4WW1IUmRlSmhn0gG3AUFVX3lxTE9DUzk2aGJuOWpKaGJQUXpPQUw0UEJMcXZoWWZXTzFFdmpDNDRlM2g2eUJ6Uk9nTUZhXzk5TWFLZVZNTlFYS29BN0Nwc3JkZXEtUk0xcUVydUtYRmVYazJXY0R3TVo4THlGR2hsS2lFaFFOMXl4aGJBb1p3NVNVMXNRX3RKS3MySVFWaWZGc3FsZHN3WnFMLXI4OVhtZl8xLWl0WW1heWU2UEkzWW9fcGNZVGRYbTRmbw?oc=5)
 - **54** 🎥 **Ramses II tomb discovery** — Archaeologists in Egypt have discovered a 3,200-year-old burial shaft linked to the wife and son of King Ramses II.
   - Angle: Archaeologists uncover 3,200-year-old tomb linked to Ramses II's family · Show: tomb excavation · Next: archaeological report publication
-  - 24 outlets · first report 38 h ago · [news](https://news.google.com/rss/articles/CBMinwFBVV95cUxObGZEZlhQTHdreTVzVHZZVFNFZGh1YlZkQ1Awcy1IX1VBQzgwaWZLcDlPdnNzeFNaX2JHc1NXRG9TN0wyV2Q4LVRWYjl1cll6bEp6dWpaUGdPTUkxbHRHSU5KbDU1QVJkZkVHSVFXUEZsdUQ3bTVMZjlBVnR6TkxJdW1PLXBoUFpxNEJVTm83dzJaOVZGcl83SFZ2RXpkYm8?oc=5)
+  - 24 outlets · first report 39 h ago · [news](https://news.google.com/rss/articles/CBMinwFBVV95cUxObGZEZlhQTHdreTVzVHZZVFNFZGh1YlZkQ1Awcy1IX1VBQzgwaWZLcDlPdnNzeFNaX2JHc1NXRG9TN0wyV2Q4LVRWYjl1cll6bEp6dWpaUGdPTUkxbHRHSU5KbDU1QVJkZkVHSVFXUEZsdUQ3bTVMZjlBVnR6TkxJdW1PLXBoUFpxNEJVTm83dzJaOVZGcl83SFZ2RXpkYm8?oc=5)
 - **52** 📹 **Aristotle school ancient mosaic discovery** — A huge mosaic was unearthed at the ancient school where Aristotle taught Alexander the Great.
   - Angle: Large mosaic found at world's first university where Aristotle taught Alexander the Great · Show: ancient mosaic archaeological discovery · Next: archaeological exhibition
   - 2 outlets · first report 23 h ago · [news](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQOFBSOTdfUHRuZnVpamtLaXlaTFNEQXFBa3B3LXEzcXgwSi1ENFJtMnowUUljUHpIRTRpUDk0aXl0QnB1d0ZWeGlfdldvNG9qZWNZYXRuTnF2dEVrcXk0WDVqS19KRkVlZVZHUTRzR3pGS0VEa0dIUVlaZ3Z6NElqV0FBUHAyR0xYVEY0SktBSXFKOFE2ZHhDdmo5WnlGQTlGUjJKLTJOWWx1UWlrVU54d2FER2NQY3Mxd0hzY3BwZnhyUQ?oc=5)
 - **48** 📹 **Aristotle school mosaic** — Archaeologists have uncovered an ancient mosaic at the site where Aristotle taught Alexander the Great.
   - Angle: Ancient Mosaic Found at Aristotle's School · Show: mosaic photos
   - 29 outlets · first report 38 h ago · [news](https://news.google.com/rss/articles/CBMikgFBVV95cUxNRGMtaWFnYUNtdHdiVEctM3RVcmNhVnJnaWxDOW9oUnVoaTg5amtzZEVNaFFqMzJCamsyLUhhZUNnaksyNEFvR0Y5bjdILXhmNlFRNVo4b0pmY3p6d3kzQXdGZVVfRGEwUVRxYm5NenBnclJsYXpuY08zclRGY3VIS3ZPN0RoeDJKT2U0SWlzSVFQdw?oc=5)
-- **46** 📹 **Aristotle school mosaic discovery** — Archaeologists in Greece have uncovered a major ancient mosaic at the site where Aristotle taught Alexander the Great.
-  - Angle: Archaeologists in Greece uncover ancient mosaic at site where Aristotle taught · Show: mosaic footage · Next: Further excavation results
+- **46** 📹 **Aristotle school mosaic discovery** — Archaeologists in Greece have unearthed an ancient 'paradise garden' mosaic at the site where Aristotle taught Alexander the Great.
+  - Angle: Archaeologists Uncover Ancient Mosaic at Site Where Aristotle Taught · Show: ancient mosaic photos · Next: Further excavation results
   - 24 outlets · first report 32 h ago · [news](https://news.google.com/rss/articles/CBMikgFBVV95cUxNRGMtaWFnYUNtdHdiVEctM3RVcmNhVnJnaWxDOW9oUnVoaTg5amtzZEVNaFFqMzJCamsyLUhhZUNnaksyNEFvR0Y5bjdILXhmNlFRNVo4b0pmY3p6d3kzQXdGZVVfRGEwUVRxYm5NenBnclJsYXpuY08zclRGY3VIS3ZPN0RoeDJKT2U0SWlzSVFQdw?oc=5)
 - **46** 📹 **Ancient Egyptian burial discovery** — Archaeologists in Egypt have discovered a 3,200-year-old burial shaft linked to the family of Pharaoh Ramses II.
   - Angle: 3,200-year-old burial shaft linked to Ramses II's family unearthed in Egypt · Show: archaeological site

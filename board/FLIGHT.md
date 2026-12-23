@@ -1,4 +1,4 @@
-# News board — Wed 23 Dec 07:26 Vilnius
+# News board — Wed 23 Dec 07:55 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -11,22 +11,22 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 4 outlets · first report 47 h ago · YT best: NBC News 241K in 6.9h · [news](https://news.google.com/rss/articles/CBMivAJBVV95cUxNUXVqNUpoSmNSM1c1NkxsMkhIZkVGWkk5REthM3BjRjNFY25IWUZ0bVpnQklTMm1tdUVBaGtxWlpRcUZjSEtRNXVXRGsxY1M1c0NoMVVQUmpJX1pOVmJRVFZjRVdTUGZHWkhKSDA3X3AydHJ5anZyWDUtUUk3ZDAwa3djSnQ3MlUzX3lNcmtyY1JKdDBFT01VZmdick1MQzVaeTl6ZDFhV2U1TmJjU2FzZ2NBdFNSUVhKY1U2NTUxelhScmlvQ2c4S19NajVTMDNaV1dTVUQxWjItSzFDZ2hhdnZJRlVuOVduYll5S1puLTNxVU9ja25RRWk5RXFmcTJFU24zWV9keVAzR29IQ2pMenBIeVFSVlFreUYyMGYtRFQtUTJPdHZxUXFQN0dJNEdBNU5QM29FLVpLanUw?oc=5)
 - **84** 🇺🇸 🎥 **Passengers stuck in grounded planes Seattle** — Passengers endure hours stuck in grounded planes at Seattle-Tacoma International Airport due to winter weather.
   - Angle: Passengers stuck in grounded planes for 7 hours after winter weather hits Seattle · Show: passengers stuck in planes · Next: airline delay updates
-  - 0 outlets · first report 45 h ago · YT best: KOMO News 229K in 9.1h · [news](https://youtu.be/Op_42A-6n_0)
+  - 0 outlets · first report 46 h ago · YT best: KOMO News 229K in 9.1h · [news](https://youtu.be/Op_42A-6n_0)
 - **84** 🇺🇸 🎥 **Passengers stuck in grounded planes in Seattle** — Passengers were stuck inside grounded planes for 7 hours after a severe winter storm hit Sea-Tac airport.
   - Angle: Passengers stuck in grounded planes for 7 hours after winter storm hits Seattle · Show: passengers inside grounded aircraft
-  - 0 outlets · first report 45 h ago · YT best: KOMO News 251K in 10.5h · [news](https://youtu.be/Op_42A-6n_0)
+  - 0 outlets · first report 46 h ago · YT best: KOMO News 251K in 10.5h · [news](https://youtu.be/Op_42A-6n_0)
 - **80** 🇺🇸 🎥 📨 sent **Sea-Tac airport snow ice runway shutdown** — Snow and ice shut down Sea-Tac Airport runways, triggering FAA ground stops and stranding thousands of holiday travelers.
   - Angle: Snow and Ice Shut Sea-Tac Runways as FAA Holds Flights and Hundreds Cancelled · Show: snow-covered runways and stranded passengers · Next: Airport reopening and flight schedule normalization
   - 2 outlets · first report 47 h ago · [news](https://news.google.com/rss/articles/CBMitgFBVV95cUxOT0ozb2RVV1BiaWxLZlItd1VKNXh0NFcxdVhjWXJYcUhwNk5vS2haS1VMMkJvZ0w0Mk9DaVhxZF9fSHdfY0NnVlBEWUhNc3o2TkRkSlpKRXpCeGhKZUNFci1IZndXaFgzNkliUnp5X2FiQUVmZHBTdC1lX25lQ3BGOU5TUnFybDByZ253djBWVFRUUmZsUTN4S3pfV3V3SjFySFBWbHNRaHFIR05JdERSNi1lbG5xZw?oc=5)
 - **80** 🇺🇸 🎥 **Passengers stuck on planes Seattle airport** — Passengers were left stuck inside grounded planes for 7 hours after a winter storm hit Seattle-Tacoma airport.
   - Angle: Passengers stuck in grounded planes for 7 hours after winter storm hits Seattle · Show: passenger phone video
-  - 0 outlets · first report 45 h ago · YT best: KOMO News 219K in 8.4h · [news](https://youtu.be/Op_42A-6n_0)
+  - 0 outlets · first report 46 h ago · YT best: KOMO News 219K in 8.4h · [news](https://youtu.be/Op_42A-6n_0)
 - **78** 🇺🇸 🎥 **Bucks County plane emergency** — A small plane successfully deployed its parachute during an emergency landing in Buckingham Township, Bucks County.
   - Angle: Small plane parachutes to safety during emergency landing in Bucks County · Show: plane parachuting · Next: NTSB report
-  - 2 outlets · first report 25 h ago · YT best: Taking Off 558 in 1.1h · [news](https://news.google.com/rss/articles/CBMimgFBVV95cUxPZHA3SDFWQVdUWmoyeDIwX29acmJnVzNxMnpRaWEyQUctVnJ1ODRzRFNDbTJxNXRWMmYyRkdVb29oYzNLWmJtTGc3VU5yRTdkd3hiZmxseWs4VUNyamk2MnZjSGpOZXNEaDZjWVJNd0lBZndMWGt0cnFZb1NwNHVhVTNuNnpiWkJJd3hXYkVDNTRnZ3kwRjZjVlhB0gGfAUFVX3lxTFBnUUZfNFpXTTZiOWxRSl9KTDlUOGpQM1p3WE5MempwODRhYUk0dTIxSjRXZFRhRWxzNGhsQ0JJYWpSSTBDZzlfNTJFcFJVcFFLVS1FWkxGVkxZVzU3Q0N4S2VLeVFnN1JUS01UZTdvZlZsQmZjMUNuUHlCaTlTSVZhQnZEQ0dYYTVsMEJtcnZhNVZzT3lOWlVIbUlKU3NROA?oc=5)
+  - 2 outlets · first report 26 h ago · YT best: Taking Off 558 in 1.1h · [news](https://news.google.com/rss/articles/CBMimgFBVV95cUxPZHA3SDFWQVdUWmoyeDIwX29acmJnVzNxMnpRaWEyQUctVnJ1ODRzRFNDbTJxNXRWMmYyRkdVb29oYzNLWmJtTGc3VU5yRTdkd3hiZmxseWs4VUNyamk2MnZjSGpOZXNEaDZjWVJNd0lBZndMWGt0cnFZb1NwNHVhVTNuNnpiWkJJd3hXYkVDNTRnZ3kwRjZjVlhB0gGfAUFVX3lxTFBnUUZfNFpXTTZiOWxRSl9KTDlUOGpQM1p3WE5MempwODRhYUk0dTIxSjRXZFRhRWxzNGhsQ0JJYWpSSTBDZzlfNTJFcFJVcFFLVS1FWkxGVkxZVzU3Q0N4S2VLeVFnN1JUS01UZTdvZlZsQmZjMUNuUHlCaTlTSVZhQnZEQ0dYYTVsMEJtcnZhNVZzT3lOWlVIbUlKU3NROA?oc=5)
 - **78** 🇺🇸 🎥 **Passengers stuck planes 7 hours Seattle** — Passengers were stuck in grounded planes for 7 hours after winter weather hit Seattle airport.
   - Angle: Passengers stuck in grounded planes for 7 hours after winter weather hits Seattle airport · Show: passenger phone video
-  - 0 outlets · first report 45 h ago · YT best: KOMO News 316K in 14.6h · [news](https://youtu.be/Op_42A-6n_0)
+  - 0 outlets · first report 46 h ago · YT best: KOMO News 316K in 14.6h · [news](https://youtu.be/Op_42A-6n_0)
 - **74** 🇺🇸 🎥 🟢 open field **Sea-Tac runway closures and FAA flight holds** — Snow and ice triggered hundreds of flight cancellations and ground stops at Seattle-Tacoma International Airport.
   - Angle: Snow and Ice Shut Sea-Tac Runways as FAA Issues Flight Holds · Show: snow-covered airport runways · Next: Airport reopening and flight schedule normalization
   - 4 outlets · first report 47 h ago · YT best: KOMO News 494K in 23h · [news](https://news.google.com/rss/articles/CBMitgFBVV95cUxNdElYUjRFM0czTGtxTUg1OWY5RHpXSzJfMTR6ZEZSbndNeVZCUjlSb0dXVllZc2lXWFlGbVFESm54N2N2ckkwam9ObzQxdmgwRklmUGU4dHBNc3gyeGJmZ1BUNDkxVVNNMFdWMW13NlI5c29sQ25QeENKTmZueVFoanM2QktjNGZuSWRoUGUweFctNkZ5VnYyZ3BUY1hhRktaa2pmVF9WelNIMV9zaE9JUFhtOTZtdw?oc=5)
@@ -71,7 +71,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 2 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMimgFBVV95cUxPZHA3SDFWQVdUWmoyeDIwX29acmJnVzNxMnpRaWEyQUctVnJ1ODRzRFNDbTJxNXRWMmYyRkdVb29oYzNLWmJtTGc3VU5yRTdkd3hiZmxseWs4VUNyamk2MnZjSGpOZXNEaDZjWVJNd0lBZndMWGt0cnFZb1NwNHVhVTNuNnpiWkJJd3hXYkVDNTRnZ3kwRjZjVlhB0gGfAUFVX3lxTFBnUUZfNFpXTTZiOWxRSl9KTDlUOGpQM1p3WE5MempwODRhYUk0dTIxSjRXZFRhRWxzNGhsQ0JJYWpSSTBDZzlfNTJFcFJVcFFLVS1FWkxGVkxZVzU3Q0N4S2VLeVFnN1JUS01UZTdvZlZsQmZjMUNuUHlCaTlTSVZhQnZEQ0dYYTVsMEJtcnZhNVZzT3lOWlVIbUlKU3NROA?oc=5)
 - **60** 🇺🇸 📹 **Fond du Lac plane crash** — A pilot escaped with minor injuries after a single-engine plane made an emergency landing on a Fond du Lac County highway.
   - Angle: Pilot survives after emergency landing on Wisconsin highway · Show: highway crash site · Next: NTSB report
-  - 29 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMilwFBVV95cUxPWmZNTnB2SFFwdTl6RE5sUm1Xc1RNaEVsb2d1OFBzeHBDQUQ0S1ZSNTM0dWhJTFdJck54MVdLU2MyTDNGM0dPQ2NxTDZfbEh2cjhBcVhfOWNNTnlhLWo4cGhPY1RSY2kyUXpSbkxLQThmN1hXNFo2Nzd6Y0RjZWtiVGNMRll6Wkx6WWpGUGFBRWZSLVZYb3Jj?oc=5)
+  - 29 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMilwFBVV95cUxPWmZNTnB2SFFwdTl6RE5sUm1Xc1RNaEVsb2d1OFBzeHBDQUQ0S1ZSNTM0dWhJTFdJck54MVdLU2MyTDNGM0dPQ2NxTDZfbEh2cjhBcVhfOWNNTnlhLWo4cGhPY1RSY2kyUXpSbkxLQThmN1hXNFo2Nzd6Y0RjZWtiVGNMRll6Wkx6WWpGUGFBRWZSLVZYb3Jj?oc=5)
 - **58** 🇺🇸 📹 **Fort Myers family plane crash analysis** — Investigators analyze the final 18 seconds and potential uncontrolled spiral of a private plane crash involving an Austin family.
   - Angle: Uncontrolled Spiral? What Final 18 Seconds Suggest About Fort Myers Family's Plane Crash · Show: crash wreckage aerials · Next: NTSB preliminary report
   - 3 outlets · first report 43 h ago · [news](https://news.google.com/rss/articles/CBMimgFBVV95cUxQMGtXZlNsb09zdVI0WERiZUxJeUZSZDZSaFVZYXUyTUp1WTJtOEdEMlo5MkMwdWR2QXB3am42Vmotc00wbTlyMFowMlZpRWNRRDdlTWFVU0Rjc3NEWjdNV1JjTHlKUUJ1SVNQWVdSZWE3QkI3b1BtbGpYMW1HNU9kU0g5MkQxRjNpcTdzRF9oaWJpVHFHbF81V3ln?oc=5)
@@ -92,13 +92,13 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 3 outlets · first report 43 h ago · [news](https://news.google.com/rss/articles/CBMimgFBVV95cUxQMGtXZlNsb09zdVI0WERiZUxJeUZSZDZSaFVZYXUyTUp1WTJtOEdEMlo5MkMwdWR2QXB3am42Vmotc00wbTlyMFowMlZpRWNRRDdlTWFVU0Rjc3NEWjdNV1JjTHlKUUJ1SVNQWVdSZWE3QkI3b1BtbGpYMW1HNU9kU0g5MkQxRjNpcTdzRF9oaWJpVHFHbF81V3ln?oc=5)
 - **54** 🇺🇸 📹 **Delta de-icing truck crash** — A Delta Airlines aircraft was involved in a collision with a de-icing truck.
   - Angle: Delta aircraft involved in crash with de-icing truck · Show: tarmac footage · Next: NTSB report
-  - 2 outlets · first report 7 h ago · [news](https://news.google.com/rss/articles/CBMimAFBVV95cUxOcnlKSzlKSE5PX05ISzRpaHdoT3BzcWFqMTlDZUpJYnVuN09WYUhFQWZOWHd4N3diamIxSnlCLXpCTGRQRm1QU2pmX2NGMTVyWmtmNy1iRE5xYjdicE14bm1KN0ZjZlh6MTdiNi1QMnJfUGlvemdCY0psaVhSamhhbEc3aDRqcW90QUI2SmF1S0V4VklZY3RDRQ?oc=5)
+  - 2 outlets · first report 8 h ago · [news](https://news.google.com/rss/articles/CBMimAFBVV95cUxOcnlKSzlKSE5PX05ISzRpaHdoT3BzcWFqMTlDZUpJYnVuN09WYUhFQWZOWHd4N3diamIxSnlCLXpCTGRQRm1QU2pmX2NGMTVyWmtmNy1iRE5xYjdicE14bm1KN0ZjZlh6MTdiNi1QMnJfUGlvemdCY0psaVhSamhhbEc3aDRqcW90QUI2SmF1S0V4VklZY3RDRQ?oc=5)
 - **54** 🇺🇸 📹 **Delta aircraft de-icing truck crash** — A Delta Airlines aircraft was involved in a crash with a de-icing truck at an airport.
   - Angle: Delta aircraft involved in collision with de-icing truck · Show: airport tarmac footage · Next: NTSB preliminary report
-  - 2 outlets · first report 7 h ago · [news](https://news.google.com/rss/articles/CBMimAFBVV95cUxOcnlKSzlKSE5PX05ISzRpaHdoT3BzcWFqMTlDZUpJYnVuN09WYUhFQWZOWHd4N3diamIxSnlCLXpCTGRQRm1QU2pmX2NGMTVyWmtmNy1iRE5xYjdicE14bm1KN0ZjZlh6MTdiNi1QMnJfUGlvemdCY0psaVhSamhhbEc3aDRqcW90QUI2SmF1S0V4VklZY3RDRQ?oc=5)
+  - 2 outlets · first report 8 h ago · [news](https://news.google.com/rss/articles/CBMimAFBVV95cUxOcnlKSzlKSE5PX05ISzRpaHdoT3BzcWFqMTlDZUpJYnVuN09WYUhFQWZOWHd4N3diamIxSnlCLXpCTGRQRm1QU2pmX2NGMTVyWmtmNy1iRE5xYjdicE14bm1KN0ZjZlh6MTdiNi1QMnJfUGlvemdCY0psaVhSamhhbEc3aDRqcW90QUI2SmF1S0V4VklZY3RDRQ?oc=5)
 - **54** 🇺🇸 📹 **Fond du Lac plane crash** — A pilot successfully executed an emergency crash landing on a highway in Fond du Lac County, Wisconsin.
   - Angle: Pilot Makes Emergency Highway Landing in Wisconsin · Show: crash site video · Next: NTSB preliminary report
-  - 2 outlets · first report 15 h ago · [news](https://studenthelp9641.blogspot.com/2026/12/pilot-makes-emergency-crash-landing-on.html)
+  - 2 outlets · first report 16 h ago · [news](https://studenthelp9641.blogspot.com/2026/12/pilot-makes-emergency-crash-landing-on.html)
 - **52** 🇺🇸 📹 **Delta A321neo Atlantic turbulence diversion** — A Delta A321neo flight diverted following an overspeed incident caused by severe turbulence over the Atlantic.
   - Angle: Delta A321neo Diverts After Pilots Report Overspeed in Severe Turbulence Over Atlantic · Show: Delta aircraft on tarmac · Next: NTSB preliminary incident report
   - 2 outlets · first report 45 h ago · [news](https://news.google.com/rss/articles/CBMilgFBVV95cUxQQnRNWFZxLWM1cGlXQ1VDYms1SHZoUk5mczZmelVQaWlobVdCN2lHQmlKdmk0SUFqc3VmRXJMSE9iRllSdDlCdm1aak5NU3BqdVdaaDlacDgzOXYzS3JoWGRLbGlUSjNZY2Q3cm9PTDdQT0tSM2VwSXotZVVJVk9ESzJqa3BtanY4OVMyeGY2cXFzZ0hKYUE?oc=5)
@@ -129,8 +129,8 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **51** 🇺🇸 **Pilots warned of nasty weather before crash** — Pilots were reportedly warned of nasty weather conditions prior to a private plane crash carrying an Austin family on board.
   - Angle: Pilots warned of nasty weather before private plane crash carrying Austin family · Show: plane wreckage and weather radar · Next: NTSB preliminary report
   - 2 outlets · first report 39 h ago · [news](https://news.google.com/rss/articles/CBMi7wFBVV95cUxQS2hlTXBnREJFYkUtVWFVYjRjckcyOEJFS0dHMGhmaFNfblB6TWNITjdkbDFXc0o2QlJCOUxINHBLZU1ybndsTzlYVVYyendJdV9XbmJrVmV6OEN4ZVRWelVQVHZaWVlSc1VLaVo2ZkhaWTgwTXlxTllEbVE2U0FmNFZRZ0hFZl8zMUZMcTRURFZ4dkczRUJMcC1KN1FreklZY0hualpRdnpHRXNGQzVkajN5VXM4Z3RGd041cWNTa3I4MzZIdXh1MlZvRjRYeWxMWFRYQjRieERaVlp4SkN4eG1ydS1RNTl0TkNWdWRPVdIB9wFBVV95cUxQYVJ3T3laSVdPSUpBRkpBbjdaZGRGT0gzcm1EZUg5WjFPQkxzTEJCS09xWmRMYTdVUm9PSDEycnJMNTV6ODY0M1VyUmJIVFBqd1NSMWpFa0ZzOUduTVp4c0xvVTltLXROSlNpdGppWS1CZURIdnhvNGREaUxxY1FUSVYzbW5iUmoyRF8tTXZJQVAtbUtRcjE4cDBUTjlrLXlWMXZxWnk2NE43Ym83NGlzUmM1TGZCc0RxRE5Ub05zcS1ZalZOb09HQkhyd2pka1BIX1BCUThGZHVPc3NiNlBrVEM0WWdiSmMwX3pnaDY5am5DaVA0YXcw?oc=5)
-- **50** 📹 **Air India crash report** — The Indian government has confirmed the final investigation report for the Air India AI171 crash will be made public.
-  - Angle: Air India crash investigation report to be made public · Show: official documents · Next: Public release of final AAIB report
+- **50** 📹 **Air India crash report** — The Indian government confirmed the final AAIB report on the Air India AI171 crash will be made public, though no date is set.
+  - Angle: Air India crash investigation report to be made public · Show: official documents · Next: Public release of AAIB report
   - 39 outlets · first report 42 h ago · [news](https://news.google.com/rss/articles/CBMixwFBVV95cUxOSnJ5VWF4TXRyOHhoRmd3SHNSYUloQ3g2ajVPSjdiMUZpUVJDOTd1M1RRQnRmUExyeGJpeWp3VEJvakpXemRMR1d5SVl1RTBvaGZOQ01tYUJEVllBc1FTbnpFYjU5bW1Wc0NNYTdXUGxJLWRlWkFlTXllQkNsV2tvd05OOFJreHdlQVFLTFdXWTZxWnZjZWZWMzNSRmh4aHdHNFVqbXRWSHJ1QUl1eHlESjZDR2JkY2ZmN3ZFeUN0R05LNDhQZGxB?oc=5)
 - **50** 🇺🇸 📹 **Boeing 777-9 flight testing GE engine seal** — Boeing is continuing 777-9 flight testing while GE redesigns the GE9X engine seal following a test failure.
   - Angle: Boeing continues 777-9 flight testing as GE redesigns engine seal after failed test · Show: Boeing 777-9 in flight · Next: FAA certification update
@@ -147,12 +147,9 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **47** **Training flight crash** — An investigation report indicates only one engine was running before a training flight crashed, killing two.
   - Angle: Report: Only one engine running before fatal training flight crash · Show: wreckage photos
   - 5 outlets · first report 2 h ago · [news](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOMkZhOTZmdnJ5TTNGZmVKaHRXd1gwbl9od1lBdzRHc0ZrUkoxcnhMeU9SLUVIYXF6UzNXMU1XSjRKMTBGZ2dzdlVrck52eERTYklrXzIxRXo3TEQ2cGtCb1dMV0ZmVHRPbXQ2azNIdHVHaFJvTWFKUm84WllVc253V2pVdFVhLUZ6MVFpMEVQdWE4R2pBWV90a0VLWHpjckZfalBmSXJXTkxYLV9FZ0pQMEs3Tjk2QUhKb3BSTGozcXUxM2JVWko5aThGUG5KRE1OYkR5UkFES2NOTVd0YlZJSw?oc=5)
-- **46** 📹 **Halifax plane emergency** — A flight landed safely in Halifax following reports of a mechanical problem.
-  - Angle: Plane Makes Emergency Landing in Halifax After Mechanical Issue · Show: plane on tarmac · Next: investigation report
-  - 2 outlets · first report 29 h ago · [news](https://www.ctvnews.ca/atlantic/nova-scotia/article/plane-lands-safely-in-halifax-after-reporting-mechanical-problem/)
 - **46** 📹 **RCAF helicopter emergency landing** — A Canadian military helicopter suffered serious damage during an emergency landing at a Vancouver naval facility.
   - Angle: Canadian military helicopter sustains serious damage in emergency landing · Show: damaged helicopter
-  - 8 outlets · first report 11 h ago · [news](https://nanaimonewsnow.com/2026/12/22/military-helicopter-suffered-serious-damage-in-vancouver-emergency-landing/)
+  - 8 outlets · first report 12 h ago · [news](https://nanaimonewsnow.com/2026/12/22/military-helicopter-suffered-serious-damage-in-vancouver-emergency-landing/)
 - **45** **Air India crash investigation report public** — The Indian government announced in Parliament that the Air India crash investigation report will be made public once the probe is completed.
   - Angle: India Government Confirms Air India Crash Investigation Report Will Be Made Public · Show: parliament session / crash wreckage · Next: Final crash investigation report publication
   - 17 outlets · first report 42 h ago · [news](https://news.google.com/rss/articles/CBMimwFBVV95cUxPRDZkMDBNcWZjcGs3QlhKcWY0YXZoU3UyRWhsM3JLaFFZYXBTYUNpSGhEWVp6WDBUUXJ1NVRkSlFYN3NoR0ZzOF83aHd0ZjA5RnF4SjU1eWYyV1BTeGE4N0lXZG1xNFdFQnhsUDRwNloyY0RlbThkM01LelRNWTFEeXdkcVNqT0F1VklwcEQ3UWhacHN5N1EtNE9MZw?oc=5)
@@ -165,15 +162,15 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **45** 🇺🇸 **Ohio plane crash investigation** — The NTSB confirmed that both engines lost power prior to a plane crash involving a pair from NEPA in Ohio.
   - Angle: NTSB: Both engines lost power in Ohio plane crash · Show: NTSB report · Next: NTSB final report
   - 2 outlets · first report 14 h ago · [news](https://news.google.com/rss/articles/CBMiogFBVV95cUxQX21aVHVkTjBkVkRVVE0xTGJHeUJ1VmZ5RTZqZUxPSHRjUGJ0TVdHcXY2NDdGcTJKd1BTcFhSX2xKQXgwN0hMaHdSNjNLdzE3T0JfSTh4WHgzclFrNUF2UVFVZVpKNHM3RFJVUC1qSmFhWng3OGg5Y0dlRF9idFJOb3IwMXVXdy1rWHVKRmtVQThhZ09xblpxRDZkNDdYdkRMMWc?oc=5)
-- **41** **Plane safe landing Halifax mechanical** — An aircraft landed safely in Halifax after reporting an unspecified mechanical problem.
-  - Angle: Plane Lands Safely in Halifax After Reporting Mechanical Problem · Show: aircraft on tarmac
-  - 2 outlets · first report 29 h ago · [news](https://www.ctvnews.ca/atlantic/nova-scotia/article/plane-lands-safely-in-halifax-after-reporting-mechanical-problem/)
+- **42** 📹 **Halifax plane emergency** — A flight landed safely in Halifax following reports of a mechanical problem.
+  - Angle: Plane Makes Emergency Landing in Halifax After Mechanical Issue · Show: plane on tarmac · Next: investigation report
+  - 2 outlets · first report 30 h ago · [news](https://www.ctvnews.ca/atlantic/nova-scotia/article/plane-lands-safely-in-halifax-after-reporting-mechanical-problem/)
 - **41** **Vancouver helicopter emergency** — A Canadian military helicopter sustained serious damage during an emergency landing in Vancouver.
   - Angle: Military Helicopter Damaged in Vancouver Emergency Landing · Show: helicopter photos
   - 15 outlets · first report 13 h ago · [news](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeWk5WFIyVjNpNExJamZ6eGxHT1E4M2ZsZTI1Ti0yR1hSSHRZQXY1RV9vTVNOQnBibVhkNXhCNGc0aVUxRGNYcGJfaUxseUxTbzN4NDQtcjZBNzBtbHdZci1jZ1lsanp5WFcyaDcwYmUyNV93a3VkX0pyWXRDV1Jldnpydkdzc2lEbExCYkZKVzN0OEptRVNVTkhkcFltMVFGVVVfNVI4MFUyZGs?oc=5)
 - **40** **Plane wreckage spotted** — Emergency services are searching for survivors after plane wreckage was spotted.
   - Angle: Emergency Services Search for Plane Wreckage · Show: wreckage photos
-  - 2 outlets · first report 4 h ago · [news](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcGtud00zSmU0dkNSN3FobV9qSTJBTjVwMS1ua19JN2loWlBwY1cyMVlaNU9tcGRoVjVEeVJmQzNoN2k4YlhIV0J5LUdnZkhTeGs4MXBaLUx3c2JXckJlb0NRWkx0V0dreVBHcjZSWWVRQVd0VklhUVM2WjhkSEV5clI3WHNBeTVS?oc=5)
+  - 2 outlets · first report 5 h ago · [news](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcGtud00zSmU0dkNSN3FobV9qSTJBTjVwMS1ua19JN2loWlBwY1cyMVlaNU9tcGRoVjVEeVJmQzNoN2k4YlhIV0J5LUdnZkhTeGs4MXBaLUx3c2JXckJlb0NRWkx0V0dreVBHcjZSWWVRQVd0VklhUVM2WjhkSEV5clI3WHNBeTVS?oc=5)
 - **40** **training-flight-crash-two-dead** — 
   - Angle: Just one plane engine was running before training flight crashed, killing two · Show: photos · Next: NTSB report
   - 4 outlets · first report 2 h ago · [news](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOMkZhOTZmdnJ5TTNGZmVKaHRXd1gwbl9od1lBdzRHc0ZrUkoxcnhMeU9SLUVIYXF6UzNXMU1XSjRKMTBGZ2dzdlVrck52eERTYklrXzIxRXo3TEQ2cGtCb1dMV0ZmVHRPbXQ2azNIdHVHaFJvTWFKUm84WllVc253V2pVdFVhLUZ6MVFpMEVQdWE4R2pBWV90a0VLWHpjckZfalBmSXJXTkxYLV9FZ0pQMEs3Tjk2QUhKb3BSTGozcXUxM2JVWko5aThGUG5KRE1OYkR5UkFES2NOTVd0YlZJSw?oc=5)

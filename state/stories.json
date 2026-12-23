@@ -2837,40 +2837,6 @@
   "topic": "Azerbaijan Grand Prix key moments",
   "us": false
  },
- "aztec-road-train-vehicle-crash": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -56,
-  "first_seen": "2026-12-16T05:35:57+00:00",
-  "headlines": [
-   "One dead after train crashes into vehicle on Aztec Road"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-16T05:35:57+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWEhqb2RIN2tvUVJrRXM2a0dlb0tFZy1ERm4zSEFuai1ZeDhKcGFDUTB6X2w5dGJoWmZad3NSd3hQajNXVWpnVUZLdUpTSmxxYmxpbVZPSkNzd3ItZ1FhMzNKWWc5U2dBdXAxMXRzbjNVNDdkdG9lSXZ5Y2FTSlg5bmxpRU9WUHFrREJEV3ZjSEQxY0lmb1M5cWluMGlTWEdVYU1WUjlNbjBqQTVLaWV6M1Bad1RGUTg?oc=5",
-   "published": "2026-12-15T18:29:55+00:00",
-   "title": "One dead after train crashes into vehicle on Aztec Road"
-  },
-  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWEhqb2RIN2tvUVJrRXM2a0dlb0tFZy1ERm4zSEFuai1ZeDhKcGFDUTB6X2w5dGJoWmZad3NSd3hQajNXVWpnVUZLdUpTSmxxYmxpbVZPSkNzd3ItZ1FhMzNKWWc5U2dBdXAxMXRzbjNVNDdkdG9lSXZ5Y2FTSlg5bmxpRU9WUHFrREJEV3ZjSEQxY0lmb1M5cWluMGlTWEdVYU1WUjlNbjBqQTVLaWV6M1Bad1RGUTg?oc=5",
-  "names": [],
-  "one_line": "One person died after a train collided with a vehicle on Aztec Road.",
-  "recent": [
-   {
-    "published": "2026-12-15T18:29:55+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 0,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "One dead after train crashes into vehicle on Aztec Road",
-  "topic": "Train vehicle crash",
-  "us": true
- },
  "baifuyang-bulk-carrier-sinks-china": {
   "alerted": null,
   "big_sent": false,
@@ -7368,18 +7334,19 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-23T05:16:40+00:00",
+  "brk_at": "2026-12-23T05:55:34+00:00",
   "brk_score": 25,
   "first_seen": "2026-12-23T05:16:40+00:00",
   "headlines": [
-   "Power companies preparing for major Christmas Eve storm"
+   "Power companies preparing for major Christmas Eve storm",
+   "Texas tornado: 1 killed as storms cause major damage in Buna and Evadale"
   ],
   "hot": null,
-  "last_seen": "2026-12-23T05:16:40+00:00",
+  "last_seen": "2026-12-23T05:55:34+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbVZMM2Y0TmM5M0RmYXd3M25QMC1WMVFWYVVKZllvczEyZlh5OGV4M014M0haZUpmbVpaMjVfWHYzWHN1ajhQNUpoYkZ5U3VySjgtd3RmSlZkdUNyTzZOLUotSUJBMTctLXpTckFTa1VITi1TXzNZWGdvSUdfc3F5LTNmZ0UwTkVyaUNGdG9aNXZ2VndyUVZ0TVdQWmtMWFNjR3BmeDhfMFdvTlQ3?oc=5",
-   "published": "2026-12-22T22:55:00+00:00",
-   "title": "Power companies preparing for major Christmas Eve storm"
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeXVXZW1RRl9FaF9JNUxoWk9OR01NZ3FHbklSNnE5QzZBNWFCNEp3cFhGVGx4ZnU4MEhoOEV1RG80bllZampyY0Yzckk5aVNHSlR6REN3UWdQSFBEQmt1Q1RxRTZ2YjdQaGdJSWVSczA4Ukp1d05wRGJBMFlGQkljclp6SWMzV2J1OGw2WFdJLUdiemdsQzM2bjk0bzg3Vm1pZTk2YW1pSDJCYkVrNzg5ZndoSDJMUHpKTnluanlGN00?oc=5",
+   "published": "2026-12-23T04:49:48+00:00",
+   "title": "Texas tornado: 1 killed as storms cause major damage in Buna and Evadale"
   },
   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbVZMM2Y0TmM5M0RmYXd3M25QMC1WMVFWYVVKZllvczEyZlh5OGV4M014M0haZUpmbVpaMjVfWHYzWHN1ajhQNUpoYkZ5U3VySjgtd3RmSlZkdUNyTzZOLUotSUJBMTctLXpTckFTa1VITi1TXzNZWGdvSUdfc3F5LTNmZ0UwTkVyaUNGdG9aNXZ2VndyUVZ0TVdQWmtMWFNjR3BmeDhfMFdvTlQ3?oc=5",
   "names": [],
@@ -7387,6 +7354,11 @@
   "recent": [
    {
     "published": "2026-12-22T22:55:00+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   },
+   {
+    "published": "2026-12-23T04:49:48+00:00",
     "source": "NewsBreak: Local News & Alerts",
     "trade": false
    }
@@ -13406,42 +13378,6 @@
   "topic": "USVs building contract Florida",
   "us": true
  },
- "florida-highway-violent-pileup-fire": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-16T05:35:57+00:00",
-  "brk_score": 0,
-  "eff": -56,
-  "first_seen": "2026-12-16T05:35:57+00:00",
-  "headlines": [
-   "VIDEO - Violent pile-up in Florida: cars on fire on the highway, six injured including three critical"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-16T05:35:57+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNdFNRMlNVZkdwd2o5bWtjRk40M2h1b1RtTHNMRTRUNkozLUo3VGp5N0gxZTZyRVBiaEdST0dlaTJiYVRVZ3Jyc1o0UTUzcXJ4ZEFiWERsSzZPMExEb2I1cG1DOGVGRE82N2V1a0dLeU1lS25sdlpfQlQ5MjFoLW52MmhrNnMwV1pGLTJMaGtQMzNyTVNnazVVeWxhTHVCZGtmQlVzaWFKak1STEdBZ0FtZ3VmU1YwdmVqcjZCSkR4dm5WcS1Tajh1TWVmcw?oc=5",
-   "published": "2026-12-15T18:30:00+00:00",
-   "title": "VIDEO - Violent pile-up in Florida: cars on fire on the highway, six injured including three critical"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNdFNRMlNVZkdwd2o5bWtjRk40M2h1b1RtTHNMRTRUNkozLUo3VGp5N0gxZTZyRVBiaEdST0dlaTJiYVRVZ3Jyc1o0UTUzcXJ4ZEFiWERsSzZPMExEb2I1cG1DOGVGRE82N2V1a0dLeU1lS25sdlpfQlQ5MjFoLW52MmhrNnMwV1pGLTJMaGtQMzNyTVNnazVVeWxhTHVCZGtmQlVzaWFKak1STEdBZ0FtZ3VmU1YwdmVqcjZCSkR4dm5WcS1Tajh1TWVmcw?oc=5",
-  "names": [],
-  "one_line": "A violent pile-up on a Florida highway resulted in burning vehicles and multiple injuries.",
-  "recent": [
-   {
-    "published": "2026-12-15T18:30:00+00:00",
-    "source": "Entrevue.fr",
-    "trade": false
-   }
-  ],
-  "score": 0,
-  "sources": [
-   "Entrevue.fr"
-  ],
-  "title": "VIDEO - Violent pile-up in Florida: cars on fire on the highway, six injured including three critical",
-  "topic": "Florida highway pileup and fire",
-  "us": true
- },
  "florida-keys-motorcycle-gang-arrest": {
   "alerted": null,
   "big_sent": false,
@@ -15385,47 +15321,6 @@
   "topic": "Halima ship sinking",
   "us": true
  },
- "hantavirus-outbreak-cdc-level-3": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -31,
-  "first_seen": "2026-12-16T01:03:25+00:00",
-  "headlines": [
-   "Atlanta-based CDC classifies hantavirus outbreak as level 3 emergency",
-   "No known US hantavirus cases after cruise ship outbreak, CDC confirms"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-16T05:35:57+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxNMFZISmFJR0lza1pVTkwyUVJHVHcwWTYzcENvRzRDTVhlYVN0QXphZjdUQWRseGlCUkdRMjdFdWRBRHBwelBlZTU3VGJLWTFuclFnNGc3OUhzd214QmQ3Slp2QTF1V0Vpc3NrN21fUXNGYzQ4YjJ6X0ZyQVFnbDZ5ZWR2U3NzMVpDSFRyVFZ0YTZNSGdNTGZEaFZwLWt5MkdrNE9FMTZ5elk5eEcxVExGejhvUU0zd0VUNzZnbjVQWFZjdV9MYnBzZmhZM056NkY3Y3UwSW90X1ZlVG9EbDluTk1TU2tOWkxHOUh0aVBTNGJTNkNaYm0zejlLSFZPaU5xUEZnWF9vdXNnMW9BZHFjRjVST2lfSkpxTllndEc1V0F1X1lfazR1ZTVQajhaWmNRbGRLVU9VYllWNVZ4clNabC1RNGlRTkZ2cW5IMk5zN3Y3R28?oc=5",
-   "published": "2026-12-15T23:45:06+00:00",
-   "title": "No known US hantavirus cases after cruise ship outbreak, CDC confirms"
-  },
-  "link": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxNMFZISmFJR0lza1pVTkwyUVJHVHcwWTYzcENvRzRDTVhlYVN0QXphZjdUQWRseGlCUkdRMjdFdWRBRHBwelBlZTU3VGJLWTFuclFnNGc3OUhzd214QmQ3Slp2QTF1V0Vpc3NrN21fUXNGYzQ4YjJ6X0ZyQVFnbDZ5ZWR2U3NzMVpDSFRyVFZ0YTZNSGdNTGZEaFZwLWt5MkdrNE9FMTZ5elk5eEcxVExGejhvUU0zd0VUNzZnbjVQWFZjdV9MYnBzZmhZM056NkY3Y3UwSW90X1ZlVG9EbDluTk1TU2tOWkxHOUh0aVBTNGJTNkNaYm0zejlLSFZPaU5xUEZnWF9vdXNnMW9BZHFjRjVST2lfSkpxTllndEc1V0F1X1lfazR1ZTVQajhaWmNRbGRLVU9VYllWNVZ4clNabC1RNGlRTkZ2cW5IMk5zN3Y3R28?oc=5",
-  "names": [],
-  "one_line": "The CDC confirms there are no known US hantavirus cases following a cruise ship outbreak.",
-  "recent": [
-   {
-    "published": "2026-12-15T23:00:04+00:00",
-    "source": "95.5 WSB",
-    "trade": false
-   },
-   {
-    "published": "2026-12-15T23:45:06+00:00",
-    "source": "WXLV",
-    "trade": false
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "95.5 WSB",
-   "WXLV"
-  ],
-  "title": "No known US hantavirus cases after cruise ship outbreak, CDC confirms",
-  "topic": "Hantavirus outbreak CDC emergency",
-  "us": true
- },
  "harbor-pilots-busy-port-feature": {
   "alerted": null,
   "big_sent": false,
@@ -16723,17 +16618,18 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-22T18:32:13+00:00",
+  "brk_at": "2026-12-23T05:55:34+00:00",
   "brk_score": 30,
   "first_seen": "2026-12-22T16:44:31+00:00",
   "headlines": [
    "Deadly crash shuts down I-610 East Loop northbound lanes past Highway 225, HCSO says",
    "Overturned tanker on IH-45 blocking exit ramp, frontage road lanes at Longstreet, Houston TranStar cameras show",
    "Overturned Tanker Accident on IH-45",
-   "Boy Recovering After Four Surgeries, Losing Dad And Dog In Wyoming I-80 Wreck"
+   "Boy Recovering After Four Surgeries, Losing Dad And Dog In Wyoming I-80 Wreck",
+   "Debris blocking westbound I-20 near Dowdy Ferry, Dallas TX"
   ],
   "hot": null,
-  "last_seen": "2026-12-23T01:02:34+00:00",
+  "last_seen": "2026-12-23T05:55:34+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdlJjdzZvS1YxUkRpWmtPYW5uaE5YZjBqbnVrZURxN1BnbUc0M0ZwZlFISmJ0MS0tX0hiV3o5WUdxQnJicnc0RmFvb2d4YlNsclFHaElHMDZtSDVWMVRkRVBpc2ZZZVZJR0h3R1RHV2RBbnY3b3BVQTBtbGZPdWZqWGk0Z2RyUGFYZ1kydGZJWWhaS1JVUkpNSnY5bThMUDl1Y0xlYjJVT05BWWpJcHI0UDViQnlGRThT?oc=5",
    "published": "2026-12-23T00:37:00+00:00",
@@ -16744,16 +16640,6 @@
   "one_line": "A tanker truck overturned on an IH-45 exit ramp in Houston, causing significant traffic disruption.",
   "recent": [
    {
-    "published": "2026-12-22T13:41:30+00:00",
-    "source": "ABC13 Houston",
-    "trade": false
-   },
-   {
-    "published": "2026-12-22T17:38:49+00:00",
-    "source": "ABC13 Houston",
-    "trade": false
-   },
-   {
     "published": "2026-12-22T19:34:08+00:00",
     "source": "The Wooley Law Firm",
     "trade": false
@@ -16762,13 +16648,19 @@
     "published": "2026-12-23T00:37:00+00:00",
     "source": "Cowboy State Daily",
     "trade": false
+   },
+   {
+    "published": "2026-12-22T22:10:44+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
    }
   ],
   "score": 30,
   "sources": [
    "ABC13 Houston",
    "The Wooley Law Firm",
-   "Cowboy State Daily"
+   "Cowboy State Daily",
+   "NewsBreak: Local News & Alerts"
   ],
   "title": "Overturned tanker on IH-45 blocking exit ramp, frontage road lanes at Longstreet, Houston TranStar cameras show",
   "topic": "Houston highway crash",
@@ -22580,40 +22472,6 @@
   "topic": "Luigi Mangione sentencing",
   "us": true
  },
- "ly-son-high-speed-boats-issue": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -41,
-  "first_seen": "2026-12-16T05:35:57+00:00",
-  "headlines": [
-   "The problem of dealing with high-speed boats that have been docked for extended periods in Ly Son is a serious one."
-  ],
-  "hot": null,
-  "last_seen": "2026-12-16T05:35:57+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONC1PYkt0TW9zN2ZOTkhNZUNkcUJKcnhzd1A0ckdrcmhPdTRpLW5UdTM3Sm1kcVo2d1dmZmFJRjhjem1aZC1pU01fby01RU1Od0dYZ3Vaa1BTZmtlcXdJb09LSXJReVV0TDkyZGVyVFJyemp1TUtvTnczYjMzZHNaMi1paHV6cGYwRU9ka0cwaE12UkE?oc=5",
-   "published": "2026-12-16T03:59:40+00:00",
-   "title": "The problem of dealing with high-speed boats that have been docked for extended periods in Ly Son is a serious one."
-  },
-  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONC1PYkt0TW9zN2ZOTkhNZUNkcUJKcnhzd1A0ckdrcmhPdTRpLW5UdTM3Sm1kcVo2d1dmZmFJRjhjem1aZC1pU01fby01RU1Od0dYZ3Vaa1BTZmtlcXdJb09LSXJReVV0TDkyZGVyVFJyemp1TUtvTnczYjMzZHNaMi1paHV6cGYwRU9ka0cwaE12UkE?oc=5",
-  "names": [],
-  "one_line": "Local authorities in Ly Son address the growing problem of high-speed boats docked for extended periods.",
-  "recent": [
-   {
-    "published": "2026-12-16T03:59:40+00:00",
-    "source": "Vietnam.vn",
-    "trade": false
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "Vietnam.vn"
-  ],
-  "title": "The problem of dealing with high-speed boats that have been docked for extended periods in Ly Son is a serious one.",
-  "topic": "High-speed boat storage issue in Ly Son",
-  "us": false
- },
  "lyondellbasell-channelview-plant-fire": {
   "alerted": null,
   "big_sent": false,
@@ -25033,49 +24891,6 @@
   "title": "Man assaults passenger deboarding at MSP for moving too slowly: Charges",
   "topic": "Airport passenger assault",
   "us": true
- },
- "museo-del-galeon-trans-pacific-exhibition": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -46,
-  "first_seen": "2026-12-16T05:35:57+00:00",
-  "headlines": [
-   "Explore centuries of trans-Pacific trade at Museo del Galeón’s new exhibition",
-   "Museo del Galeón opens new gallery, hosts sold-out 'After Hours' evening with Ambeth Ocampo"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-16T05:35:57+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0yNU0yU3daRGc5ZldGRDlnX3kxMU14SlBzQ2xKbEZkQmVyMzlmVTN3Y0djSWRhVlFnZU5QM0VHakJJMzlnbWEyMDZIMmhhZjhGQ3k1Z3oyMXNfYXdHNWVhUlVYN0tKM2lJSGpvaDN0QQ?oc=5",
-   "published": "2026-12-16T05:06:13+00:00",
-   "title": "Explore centuries of trans-Pacific trade at Museo del Galeón’s new exhibition"
-  },
-  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0yNU0yU3daRGc5ZldGRDlnX3kxMU14SlBzQ2xKbEZkQmVyMzlmVTN3Y0djSWRhVlFnZU5QM0VHakJJMzlnbWEyMDZIMmhhZjhGQ3k1Z3oyMXNfYXdHNWVhUlVYN0tKM2lJSGpvaDN0QQ?oc=5",
-  "names": [
-   "Ambeth Ocampo"
-  ],
-  "one_line": "Museo del Galeón launches a new exhibition exploring centuries of trans-Pacific trade.",
-  "recent": [
-   {
-    "published": "2026-12-16T05:06:13+00:00",
-    "source": "www.speed.ph",
-    "trade": false
-   },
-   {
-    "published": "2026-12-16T03:51:25+00:00",
-    "source": "Manila Bulletin",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "www.speed.ph",
-   "Manila Bulletin"
-  ],
-  "title": "Explore centuries of trans-Pacific trade at Museo del Galeón’s new exhibition",
-  "topic": "Trans-Pacific trade exhibition at Museo del Galeón",
-  "us": false
  },
  "muskegon-county-overnight-snow": {
   "alerted": null,
@@ -29415,6 +29230,41 @@
   "topic": "Philippines ferry grounding suspension",
   "us": false
  },
+ "phuket-tour-boat-drug-arrest": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-23T05:55:34+00:00",
+  "brk_score": 45,
+  "first_seen": "2026-12-23T05:55:34+00:00",
+  "headlines": [
+   "Entire crew of a tour boat arrested in Phuket after police swooped and found an array of illicit drugs"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-23T05:55:34+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNbWEzNFUwalBmS3lzcWxsZlJaOTlJS005TWRSSEMtYWRhQ21RUHZKalhZR0ZHeEtvcVFna3MtZU4zOFJJLUs2R1l3bVV4cWlwNWJWaVJTZ0M0OVMzMUtRVXFZdDRCMkJSbUFIc1VWVDBsdzhZNGpwMVp2V3ZCb3U2VmQ4UW1tUVQ5UGdXdFlJQ3ZtQ2p4WlpubGRKZTMza2JncENLTmZUbFV5MUlHQkpKSmVvdjFRUjJZQUt1TlExNkFYdzNURHpsODl5blYwRkFFbXN2SlA4RzRGaG1OOGFRYjBsRUMyVktSUzhCVUtBMXAxNi1YVzRJ?oc=5",
+   "published": "2026-12-23T05:35:37+00:00",
+   "title": "Entire crew of a tour boat arrested in Phuket after police swooped and found an array of illicit drugs"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNbWEzNFUwalBmS3lzcWxsZlJaOTlJS005TWRSSEMtYWRhQ21RUHZKalhZR0ZHeEtvcVFna3MtZU4zOFJJLUs2R1l3bVV4cWlwNWJWaVJTZ0M0OVMzMUtRVXFZdDRCMkJSbUFIc1VWVDBsdzhZNGpwMVp2V3ZCb3U2VmQ4UW1tUVQ5UGdXdFlJQ3ZtQ2p4WlpubGRKZTMza2JncENLTmZUbFV5MUlHQkpKSmVvdjFRUjJZQUt1TlExNkFYdzNURHpsODl5blYwRkFFbXN2SlA4RzRGaG1OOGFRYjBsRUMyVktSUzhCVUtBMXAxNi1YVzRJ?oc=5",
+  "names": [],
+  "one_line": "The entire crew of a tour boat in Phuket was arrested after police discovered illicit drugs on board.",
+  "recent": [
+   {
+    "published": "2026-12-23T05:35:37+00:00",
+    "source": "Thai Examiner",
+    "trade": false
+   }
+  ],
+  "score": 45,
+  "sources": [
+   "Thai Examiner"
+  ],
+  "title": "Entire crew of a tour boat arrested in Phuket after police swooped and found an array of illicit drugs",
+  "topic": "Tour boat drug arrest",
+  "us": false
+ },
  "pierce-county-crash-fatality": {
   "alerted": null,
   "big_sent": false,
@@ -30254,42 +30104,6 @@
   ],
   "title": "Four people aboard sinking boat rescued near Port Tampa Bay",
   "topic": "Four rescued from sinking boat",
-  "us": true
- },
- "portland-chest-pain-incident": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-16T05:35:57+00:00",
-  "brk_score": 0,
-  "eff": -56,
-  "first_seen": "2026-12-16T05:35:57+00:00",
-  "headlines": [
-   "Person experiencing chest pain at Southwest Taylor Ferry, Portland OR"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-16T05:35:57+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQThRbk9jY3M5NnliRmVRTm9ZeG9weG1rNFd0YzhhNG9rdE05TUpfWDNLQjN4dUgwREpOQzJDTEdSOENGZWhoaTN5MG1uLXp1YmItZWV0RUVtSVdsSF9iV2ItRmNzYnF1V1RVYk5rU01FLUpuUEEwM0JzX0ZabUQ4M0YxUDZtTWRtTTRELWZGdDRXX3ZQdXlNQXcybkE2cFpQQ1RKTXZBTUJtZEx5cTVqQk9yN1c4dGJ3NHh3aW5RWTJkaGlj?oc=5",
-   "published": "2026-12-16T03:05:36+00:00",
-   "title": "Person experiencing chest pain at Southwest Taylor Ferry, Portland OR"
-  },
-  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQThRbk9jY3M5NnliRmVRTm9ZeG9weG1rNFd0YzhhNG9rdE05TUpfWDNLQjN4dUgwREpOQzJDTEdSOENGZWhoaTN5MG1uLXp1YmItZWV0RUVtSVdsSF9iV2ItRmNzYnF1V1RVYk5rU01FLUpuUEEwM0JzX0ZabUQ4M0YxUDZtTWRtTTRELWZGdDRXX3ZQdXlNQXcybkE2cFpQQ1RKTXZBTUJtZEx5cTVqQk9yN1c4dGJ3NHh3aW5RWTJkaGlj?oc=5",
-  "names": [],
-  "one_line": "A person experienced chest pain near Southwest Taylor Ferry in Portland, Oregon.",
-  "recent": [
-   {
-    "published": "2026-12-16T03:05:36+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 0,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Person experiencing chest pain at Southwest Taylor Ferry, Portland OR",
-  "topic": "Medical emergency at Southwest Taylor Ferry",
   "us": true
  },
  "portland-fall-tree-road-closure": {
@@ -33371,40 +33185,6 @@
   ],
   "title": "VESSEL REVIEW | SeaRoad I – LNG dual-fuel Ro-Ro for Australia's Bass Strait freight routes",
   "topic": "SeaRoad I LNG Ro-Ro delivery",
-  "us": false
- },
- "seaspan-dual-fuel-car-carrier-sea-trials": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -41,
-  "first_seen": "2026-12-16T05:35:57+00:00",
-  "headlines": [
-   "Seaspan's newest dual-fuel car carrier wraps up sea trials"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-16T05:35:57+00:00",
-  "latest": {
-   "link": "https://www.bairdmaritime.com/shipping/dry-cargo/pcc-pctc/seaspan-h1612-carrier-sea-trials",
-   "published": "2026-12-16T05:26:44+00:00",
-   "title": "Seaspan's newest dual-fuel car carrier wraps up sea trials"
-  },
-  "link": "https://www.bairdmaritime.com/shipping/dry-cargo/pcc-pctc/seaspan-h1612-carrier-sea-trials",
-  "names": [],
-  "one_line": "Seaspan's newest dual-fuel car carrier, hull H1612, successfully completes its sea trials.",
-  "recent": [
-   {
-    "published": "2026-12-16T05:26:44+00:00",
-    "source": "Baird Maritime",
-    "trade": true
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "Baird Maritime"
-  ],
-  "title": "Seaspan's newest dual-fuel car carrier wraps up sea trials",
-  "topic": "Seaspan dual-fuel car carrier sea trials",
   "us": false
  },
  "seaspan-longest-canadian-naval-vessel": {

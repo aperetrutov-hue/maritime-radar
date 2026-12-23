@@ -777,11 +777,11 @@
   "first": "2026-12-21T02:20:20+00:00",
   "last_check": "2026-12-22T17:33:54+00:00",
   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ZNWFJVTNlYmdFX25pU1h1T2RwUWpEV3dqYzc1RVItVE0xLWZOU2hmZXRyNS1ZRk5Ga09mX0NMLU1TSzFOb040VEVGUmFQa0lHRzlIaXhNczNLc084ZzJkZmwyRmF5Yms?oc=5",
-  "next": "Final recovery report",
+  "next": "Recovery of remaining bodies",
   "next_date": "2027-01-15",
   "niche": "ENG",
-  "one_line": "Families of victims in the Asansol coal mine disaster clashed with police as the rescue operation entered its tenth day with 50 dead.",
-  "topic": "Asansol Chinakuri coal mine disaster",
+  "one_line": "Grieving families clashed with police at the Asansol coal mine site as recovery efforts enter their 10th day.",
+  "topic": "Asansol coal mine disaster",
   "waves": [
    {
     "at": "2026-12-22T17:33:54+00:00",
@@ -3305,8 +3305,8 @@
   "next": "Official funeral arrangements and memorial tributes",
   "next_date": "2026-12-26",
   "niche": "CELEB",
-  "one_line": "Iconic actor and director Clint Eastwood has passed away at the age of 96.",
-  "topic": "Death of Clint Eastwood",
+  "one_line": "Legendary American actor and director Clint Eastwood has died at the age of 96.",
+  "topic": "Clint Eastwood death",
   "waves": [
    {
     "at": "2026-12-23T03:29:11+00:00",
@@ -5735,14 +5735,24 @@
    "frankie-valli-death-at-92"
   ],
   "first": "2026-12-21T04:00:00+00:00",
-  "last_check": "2026-12-21T05:03:18+00:00",
+  "last_check": "2026-12-23T05:55:34+00:00",
   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVU1yUXpKaG5Nc09qOVRlYkRPemJFaUFQUUNNQXRRb1NndEd3dWJZTHdoMlltbmUtWWh6Tld3MU4xenJKbFRycmQ5YTQyMDFUempxQmtTaWV1aEgzcEN3WHFuT0lXUmRpVXJVbEZpOXQ3VUtMcjBTVTJXRC13eWFBeTRsWlZXV1BMd1FLQ0IzcznSAZYBQVVfeXFMTmVxZkdIaTBSV0JWZTQ1T1lzVVRKVHdDRGMzaWFhRkx0dGpzanlUcGVWSFhmWjFvT05KQ3pUeGM1cmFhVFJzOFA2LVZEWndXcjZ0UEd3ME4yTjFja3ZIMDdDNEhiTkVLd0hCSHNhN2diOHJFY0pMNHp4am5DR1REcWJVLUt0dTdrazFXQXYwNHNlZ2ZicDJn?oc=5",
-  "next": "memorial service details",
-  "next_date": "2026-12-30",
+  "next": "Funeral arrangements",
+  "next_date": "2026-12-28",
   "niche": "CELEB",
   "one_line": "Legendary Four Seasons frontman Frankie Valli has died at the age of 92.",
   "topic": "Frankie Valli death",
-  "waves": []
+  "waves": [
+   {
+    "at": "2026-12-23T05:55:34+00:00",
+    "headline": "Frankie Valli’s Cause of Death Confirmed (Exclusive)",
+    "kind": "report",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVWFOU1dMa0FaRWdzLW15TmJ1ek9aZUl4bzI4QW1zZGh6czdmaUdjZnh4NUtLbng0SG5MczVTQ2xzYVVoc3ZlSjNjempVN3o1ZWh5REhzRFNaQ1BJR0tIMDhRTTdqVWVJR1pFdEtmNzRoZXZTMTlIc09CVlRuRHJ0UGl0SzlDOEw2ZlVoSWNkekQ4dDF4ZzJGWm5xS0w5N0dfOGVhTTFLc0I2Zw?oc=5",
+    "outlets": 8,
+    "size": 8,
+    "what": "The official cause of death for Frankie Valli has been confirmed as pneumonia due to respiratory failure."
+   }
+  ]
  },
  "g20-summit-florida-2026": {
   "added": "2026-12-14T20:11:08+00:00",
@@ -6390,10 +6400,10 @@
  "i64-closed-indefinitely-virginia": {
   "added": "2026-12-17T16:57:16+00:00",
   "first": "2026-12-16T17:04:01+00:00",
-  "last_check": "2026-12-21T05:03:18+00:00",
+  "last_check": "2026-12-23T05:55:34+00:00",
   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1Tc3JoT2hUNnpXNmtvSXFRZ0Y0dnRhSWJ2MkExdG9yRzl3aDZ6dUxKUzJoZFRkTkV6Zy0td3IwX2tQUGpsWVZpN1Q1VklmcGVxRTlUbklJOWZOU2h5QXFHSHpmbERjSk9telZMWHVOM0pxMnVncmtKYWZpWQ?oc=5",
-  "next": "DOT reopening timeline announcement",
-  "next_date": "2026-12-22",
+  "next": "Reopening of westbound lanes",
+  "next_date": "",
   "niche": "ROAD",
   "one_line": "Interstate 64 remains closed indefinitely in Virginia after a massive mountain rockslide hurled boulders onto cars, injuring two.",
   "topic": "Interstate 64 rockslide closure Virginia",
@@ -6406,6 +6416,15 @@
     "outlets": 6,
     "size": 5,
     "what": "A state of emergency was declared in Virginia following the massive rockslide that shut down Interstate 64 on Afton Mountain."
+   },
+   {
+    "at": "2026-12-23T05:55:34+00:00",
+    "headline": "Rockslide keeps westbound I-64 closed as VDOT works to clear debris",
+    "kind": "other",
+    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQQzY0bjNvVy0tR1pWLWJtUW9QUHZscG5mQ01vOHJSaS14ZV9VbXhYemhrVXAwTDlaTzRaeFpUdWFwdGcwM0NPYnZUeVZuZmh6MHpVTXlsMUhkWVVTX0ktNnoyMDRZRW1wMXhBSWExSnNSLTNodkYxMmxWRFZ0MmVPd0xrRFR6YjVjSkxGdHVEZnI0ZFlZVWJjbU9xdnMtVTRYWWNBZFVKSzhOdFRNX1JGczhsZS00dEx4NDZFNVNDMzJRS2l3UHJqZEx5MGJzWnhsX3lWSTc5c3FPYjdWN2pNQ2VR?oc=5",
+    "outlets": 3,
+    "size": 4,
+    "what": "Virginia authorities have successfully reopened the eastbound lanes of Interstate 64 following the major rockslide."
    }
   ]
  },
@@ -6659,10 +6678,10 @@
  "israel-anti-government-protests-eisenkot": {
   "added": "2026-12-21T04:33:49+00:00",
   "first": "2026-12-20T06:20:52+00:00",
-  "last_check": "2026-12-21T05:03:18+00:00",
+  "last_check": "2026-12-23T05:55:34+00:00",
   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUW1hZGNSV1RaNVdiSlk3QmUzUC1peF9aMmNzWGN1MWxMYnpsdmM5MkV1SEJ1RXg0c2NfWXZ6ZnY2Qk9WWDgzUElNZ1E5Z0hSQ0dWNkdYTFR4WV85TVZMVTNtczc0eC1LdHRqLU9wRVhEUFBKMUY3Z3dUREsybHVpVUh1UQ?oc=5",
-  "next": "Government emergency security cabinet meeting",
-  "next_date": "2026-12-22",
+  "next": "Further protest demonstrations",
+  "next_date": "2026-12-26",
   "niche": "ROAD",
   "one_line": "Thousands gathered in Tel Aviv for Israel's biggest anti-government protest under Prime Minister Eisenkot, which turned violent and drew official condemnation.",
   "topic": "Thousands protest in Israel against new government",
@@ -6675,6 +6694,15 @@
     "outlets": 8,
     "size": 7,
     "what": "Prime Minister Gadi Eisenkot condemned violent anti-government protests in Tel Aviv that resulted in dozens of injuries and police clashes."
+   },
+   {
+    "at": "2026-12-23T05:55:34+00:00",
+    "headline": "Israel’s Anti-Government Protest Movement Plans Nationwide Expansion Amid Escalating Political Tensions",
+    "kind": "arrest",
+    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxObG5FVXAzZVFTS1FmTWsyNGNKS1ZlZkN3TF9YVG9sdWZfVnNjQlB4QldRN18zQV9TV0R6SExvdnAtY21RTUdCQ2V5VERzdDZNRnJ3NEluSV9yS3BXVUNySHQ5SVhMa296cW5ubFBLMlpiUndYeXNUamlvQ0pmMkhoRFFIUi15VDdSX1Y1OWxjbEYtbzZDVDBFSFNWUmVSN0pPSmF1MWZMZG5iU0hsTU0zSDIzdnFPQlkyTkpfU0JUU0JTc0IxWVpCd2JDOWgwM0ZRSm9YQ2xYTW4?oc=5",
+    "outlets": 6,
+    "size": 7,
+    "what": "Police have made four arrests and reported two injuries following violent clashes between protesters and law enforcement in Jerusalem."
    }
   ]
  },
@@ -9091,10 +9119,10 @@
  "missing-american-pilot-russia": {
   "added": "2026-12-19T21:50:01+00:00",
   "first": "2026-12-19T04:38:01+00:00",
-  "last_check": "2026-12-21T05:03:18+00:00",
+  "last_check": "2026-12-23T05:55:34+00:00",
   "link": "https://youtu.be/f_hU0BAtxWY",
-  "next": "Federal extradition filings or international response",
-  "next_date": "2026-12-28",
+  "next": "US government extradition request",
+  "next_date": "",
   "niche": "FLIGHT",
   "one_line": "A missing American pilot and former Massport employee accused in a hacking case may have fled to Russia.",
   "topic": "Missing American pilot may have fled to Russia",
@@ -9118,6 +9146,15 @@
     "outlets": 6,
     "size": 8,
     "what": "The missing New Hampshire pilot's abandoned plane was located in Canada while he confirmed he fled to Russia to escape the US government."
+   },
+   {
+    "at": "2026-12-23T05:55:34+00:00",
+    "headline": "NH pilot says he fled to Russia over prosecution fears",
+    "kind": "other",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUkJMRlNENENvZF9Cdjluem9WcGZwdzBhQlJJWXY2NHZrSXI2YzlaN1VFdkNZUGdNd1gxaWtqUVBDaXVhQm1JdTlCbnJqaTRSc2JOY3lONG9aWkhXY2lKQWQ5MkIyWVdPT2Y2TjQxYkRSSHB5SklzSTd0MmREQ0YtOVNoekZSYU5mZWk0YU9EWEw1R19FT3NsODhCMXI0WEZDTWpjdFBMSmtDcW90UldsTzhvRdIBxwFBVV95cUxNeFhPOV80UjQ5VGVGaXNaYzVqem9vejNIRmxWa3MxSHhkNnR4NzNIcDJiLWd0bE5HbkVaanZDelFseDc4cWNFYjlIM3BnOFJpQnh5MVk4Y21HNEpQcnFaXzk0UW9qWkVvWHYwWTNra1daZDRmTDA0QnFrYTYwWmVhTTF4SHhWdGNkZEdQOXZvNTZTVGpLR2pvQ2VoQWRvZ0hYOGltUVlnYWtTRTYtVlpNN1NnOGJOSDNfR1M5ZWZ0SUVJUzZWWXRv?oc=5",
+    "outlets": 3,
+    "size": 6,
+    "what": "The missing pilot, Andrew Mahn, has publicly confirmed he fled to Russia to avoid prosecution in a hacking case."
    }
   ]
  },
@@ -9804,7 +9841,7 @@
  "mountain-winter-driving-snow": {
   "added": "2026-12-21T05:03:18+00:00",
   "first": "2026-12-19T19:45:18+00:00",
-  "last_check": "2026-12-21T05:03:18+00:00",
+  "last_check": "2026-12-23T05:55:34+00:00",
   "link": "https://youtu.be/e4q0C_7u_7A",
   "niche": "WEATHER",
   "one_line": "Heavy winter snow arrives in the mountains, creating hazardous driving conditions.",
@@ -10513,7 +10550,7 @@
  "oklahoma-tornado-outbreak-dec-2026": {
   "added": "2026-12-23T05:26:47+00:00",
   "first": "2026-12-23T01:38:47+00:00",
-  "last_check": null,
+  "last_check": "2026-12-23T05:55:34+00:00",
   "link": "https://youtu.be/sYlhzbIRZyY",
   "niche": "WEATHER",
   "one_line": "Multiple tornado warnings issued across Oklahoma as severe storms move through the state.",
@@ -10533,7 +10570,7 @@
  "oklahoma-tornado-watch": {
   "added": "2026-12-23T04:57:15+00:00",
   "first": "2026-12-23T04:20:00+00:00",
-  "last_check": null,
+  "last_check": "2026-12-23T05:55:34+00:00",
   "link": "https://okcfox.com/news/local/tornado-watch-issued-for-much-of-oklahoma-until-9-pm-tongiht",
   "niche": "WEATHER",
   "one_line": "A tornado watch has been issued for much of Oklahoma as severe storms develop across the region.",
@@ -11460,7 +11497,7 @@
    "1880-lake-superior-shipwreck-found-intact"
   ],
   "first": "2026-12-16T00:00:00+00:00",
-  "last_check": "2026-12-22T22:36:19+00:00",
+  "last_check": "2026-12-23T05:55:34+00:00",
   "next": "Official survey of the wreck site by maritime archaeologists",
   "next_date": "2027-05-01",
   "niche": "BOAT",
@@ -14219,10 +14256,10 @@
  "spacex-starship-florida": {
   "added": "2026-12-15T03:55:27+00:00",
   "first": "2026-12-14T05:41:40+00:00",
-  "last_check": "2026-12-21T05:03:18+00:00",
+  "last_check": "2026-12-23T05:55:34+00:00",
   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPS2kyWno3clBGbUxVLXZOWEJueE5fUmxsSjYxcExieW1mR2FsS3NqLU9iaEE1UDE4SUd3amdQcjRtYlphQmxTVmtxSjM3MVJWR28tNC1ta3ZoNEI5ZUNNdjk3ay1yOEZVOUZsemJkTTZpc0hnMlFaRGFMWE1EZVFGeWxacVJwOGlqUHJGbllmclI5cWsyemdpR1ZpeWFPVk42MUFNZmloMkVFcnFsZFI1ZHRiVnlJdHg1YjVwUzduWmZQbkVDdm1MbnRvWC02UVlWUEdTX2p6T0F1X2d6aEE5d29Nc3Z1Rmw4Z1libnAxTU5XNGNQV0FycTIyMXJDTXlDRGtwNw?oc=5",
-  "next": "Rescheduled launch attempt",
-  "next_date": "2026-12-24",
+  "next": "Post-flight analysis report",
+  "next_date": "2027-01-05",
   "niche": "SPACE",
   "one_line": "SpaceX fires its Super Heavy booster in Florida in preparation for a historic double-catch attempt on Starship Flight 16.",
   "topic": "SpaceX Starship Flight 16 preparation",
@@ -14263,6 +14300,16 @@
     "outlets": 4,
     "size": 6,
     "what": "SpaceX aborted a Starship test flight due to a fuel leak, with Elon Musk citing weather and launchpad issues."
+   },
+   {
+    "at": "2026-12-23T05:55:34+00:00",
+    "dup": "R2 same event under another name",
+    "headline": "SpaceX is preparing for a potential 16th Starship test flight on Monday, December 21.\n\nHere’s what to know:\n• Launch window opens at 3:00 p.m. and runs through 4:15 p.m. CST\n• Sonic Booms may be heard in Brownsville, South Padre Island, and Port Isabel\n\nStay informed by signing up for City of Brownsville Emergency Text Alerts: https://vist.ly/3mwir7s",
+    "kind": "other",
+    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNcEdkckdNSmtUTXgyZlhlamhpQy03WmlkRkk3aTlBOUt1SE9kTzlJMXZpWG5NSEtHZ0VyYmhFSGhOLXlvMFhfMEJvcTNMTUxwU08wdDlTUkxHRTlOU1NxSEpJTGVxNUxZTUQzckEzMzZzMFRiSmtpVTJRa056Vjh4akxEZmFpdkQyZjV4NGRPZXA4eUJrTklMZVZYQWhMekt5NFllMWc0Nkd3a3JESFllQTBzYXdKdkt0Tl93Vk84ak1BRUlVOXlwNm1NTTRNb1lMYlE?oc=5",
+    "outlets": 1,
+    "size": 9,
+    "what": "SpaceX successfully executed a historic double-catch of both the Super Heavy booster and the Starship spacecraft."
    }
   ]
  },
@@ -14816,6 +14863,9 @@
  },
  "texas-tornado-outbreak": {
   "added": "2026-12-23T03:58:36+00:00",
+  "aka": [
+   "texas-jasper-county-tornado"
+  ],
   "first": "2026-12-23T01:01:44+00:00",
   "last_check": "2026-12-23T04:28:14+00:00",
   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOTnp3SjJ4M0FuZzdaQlJBNldSR1IybzdTTDNBbHFUQU5rWmhLb3c4bW4tX2ctWTN2UmhqSV9iZklfWXZ4MzJwZzNPVXVIOUNrcjZXUU1FelA5X05OMUh5b1VDMXR4WG4xS05mWkFUUmJJUzJPUjh0bFc0M294ZG5iNFA2TUpzSnAwYjhZdkVOQl9TRk1BQXVJekMyeTcybmFMWjJ6QmVkaTI2SUtlVWY5VVdBckR1cUMtQkZSMHY2YjdiZkQtT1QtTVRCMkNoaDBGcTQ1SkVWcXJ1QUlpM1RDc2tjZ0ZDWHFkQTY0bGE4LXRtY0hSekJ0TUd6SklJMWc?oc=5",
@@ -15082,12 +15132,12 @@
   "added": "2026-12-22T07:43:01+00:00",
   "first": "2026-12-22T00:55:01+00:00",
   "last_check": "2026-12-22T09:13:50+00:00",
-  "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBETzRMLUVSdXJfempMV0JOZVlQYTlZcVlHdGVmS1FGc1FyeVAtUlI2cGFVa1JPYlFWM1ozSVBhZF9mcWp2Z3pLb3pMNWVzNlRMUG4wVDZ6M2pEbms?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPb1p5TFJMdnk5SFhBdVVzdGxTWnNxaE41RS1vWEc1SW01SmYzSWFOV2xqUktFMzF3UzhMTW9taFdibTBMeUQ5RGkyWXgzcDBjUHFVaGJTR1dwbzVGZVI4MllmQjl4dDRFSGthaWNINVVsbzd5a1ZGV1RtMWtjZEpUMTI1Qm1CTUxlSnczOWhSblVlWFE4dGlUMFhySG1mSGpoUXp1ekRQN0RzcDdDenc?oc=5",
   "next": "storm landfall",
   "next_date": "2026-12-24",
   "niche": "WEATHER",
-  "one_line": "A major winter storm has left hundreds of thousands of Americans without power and is disrupting holiday travel.",
-  "topic": "US winter storm power outages",
+  "one_line": "A powerful winter storm has left thousands without power and disrupted holiday travel across multiple US states.",
+  "topic": "US winter storm",
   "waves": [
    {
     "at": "2026-12-22T09:13:50+00:00",
@@ -15152,7 +15202,7 @@
  "us-winter-storm-power-outages-christmas-travel": {
   "added": "2026-12-21T04:33:49+00:00",
   "first": "2026-12-20T17:11:35+00:00",
-  "last_check": "2026-12-21T05:03:18+00:00",
+  "last_check": "2026-12-23T05:55:34+00:00",
   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNODQ1NGJEc3l3d2RROVhmd3BkZE9WRjF2Zm1mZndLQjQxd3dKR3BnX1JEMHFTcV9yaVJhUlFKR2FVS21GV25zUTZPNnhtOWhfMlNjRUowRVNRUE9wS3p5OHd2MFBtZ3hTSW43ZjFqalZTMTZabjhqcUt2c1NFajc3SE9FaWhIRDRQOWFCTThEZXBsX191WW4wdGowOVEteFU4VGs1dFo5dzlXWWw3NUsweUlCaUQ0Mi0tMEhSdlMwV2tUQdIBzwFBVV95cUxPRHp1QnNRaGFyaDgzaHliRFRvQ1dqT0ZYRlJQZjRheV96Q2JJdmlFOTM0TXgtZUdJbXFSN0RtVzVzZWJlZ1MyeWFYZDFybFhIcHZIS1huQlJhUnVJTF9BdG5TQXFfcVJxb2JhWTVjLW51NlZsNXdwTXNuRXVLUFRvaVFrbWFTbXJucnFreHpaUHEzdXNncWw1NnZXc01aVXdLeExhakdTcl8wdHRPQnZ1b2ZFc2tZeGtsdWRpdjNNOUY1azhocVEwbjNMLTRPUkU?oc=5",
   "next": "Updated power outage and storm track maps",
   "next_date": "2026-12-22",
