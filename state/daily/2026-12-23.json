@@ -1,5 +1,5 @@
 {
- "ai_calls": 93,
+ "ai_calls": 98,
  "alerts": [],
  "blocked": [
   {
@@ -607,6 +607,48 @@
    "score": 75,
    "story": "statue-of-liberty-boat-capsizing",
    "title": "New York Boat Captain Pleads Guilty After Fatal Statue of Liberty Capsizing",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "local-traffic-stop",
+   "title": "Traffic stop at Commercial and Ferry streets, Salem OR",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "local-gas-leak",
+   "title": "Natural gas leak on Bridgeport Road, Tigard OR",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "turkish-port-ban",
+   "title": "Turkey bans foreign-flagged cargo ship from its ports for 12 months after three detentions",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "osino-tricycle-tanker-collision",
+   "title": "Mangaluru: College student dies in scooter-tanker collision in Adyar",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "philippine-ferry-fire",
+   "title": "Philippine ferry fire death toll jumps to 35",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 35,
+   "story": "houston-i-610-crash",
+   "title": "Fatal crash on I-610 near Houston Ship Channel",
    "us": true
   }
  ],

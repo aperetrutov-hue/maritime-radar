@@ -1,4 +1,4 @@
-# News board — Wed 23 Dec 08:54 Vilnius
+# News board — Wed 23 Dec 09:23 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -32,13 +32,13 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 28 outlets · first report 37 h ago · [news](https://news.google.com/rss/articles/CBMinwFBVV95cUxPR0p6bXZGbzlnZC1SY3dXcE1MT091WldoQ2N6TDc0NEF1NkNUay1GSzNabzRSY01aQTNoYmIwWW5EV1psWFpoWHk4dW9aRUI4QWZwSVRsS0RYNXFFa09jM0Vtb256anRMTVFQZEloaTI0QkMyZWxETXh2U3RsUmhRWE9CZ2tfUXFITWQ4Z05FZmF2elh1UWtONHJkVHdkd3c?oc=5)
 - **45** 🇺🇸 **CDC measles plan** — The CDC has announced a five-part plan to eliminate measles in the United States, projecting a three-year timeline.
   - Angle: CDC unveils plan to eliminate measles in the US · Show: none
-  - 3 outlets · first report 14 h ago · [news](https://news.google.com/rss/articles/CBMigAFBVV95cUxQTi03eS0wYklBdXJMNy1MRlh2NTFzZ0staDNZdnpvQXdqZ3h0d2x6b1VlN0VrZzRXY2ZQT245d0I3NjdqbU1TU2N6STQwNzJ2amdpSzZiRFYxQjE4dVRQSDRSOEl6dWFzRTQ2Xy1acktyUzBoUGpEWHR5cWJnQlRUYtIBhgFBVV95cUxQVHVJb082UkotX0xqZjdrRkFHNy1rWi1iajBiRGlDYlJoMHNGQk9KTkkta3dHMUZ5LUkydVlOWTAyVlZRbWxjU0ZQSDBmZFlrczIxRHBGcWhyNWpDUXA0UmZ5cm52azBzSVlkUTNSaG9xSFZiRG9peFFVSllnOFRLbm9lM0NoQQ?oc=5)
+  - 3 outlets · first report 15 h ago · [news](https://news.google.com/rss/articles/CBMigAFBVV95cUxQTi03eS0wYklBdXJMNy1MRlh2NTFzZ0staDNZdnpvQXdqZ3h0d2x6b1VlN0VrZzRXY2ZQT245d0I3NjdqbU1TU2N6STQwNzJ2amdpSzZiRFYxQjE4dVRQSDRSOEl6dWFzRTQ2Xy1acktyUzBoUGpEWHR5cWJnQlRUYtIBhgFBVV95cUxQVHVJb082UkotX0xqZjdrRkFHNy1rWi1iajBiRGlDYlJoMHNGQk9KTkkta3dHMUZ5LUkydVlOWTAyVlZRbWxjU0ZQSDBmZFlrczIxRHBGcWhyNWpDUXA0UmZ5cm52azBzSVlkUTNSaG9xSFZiRG9peFFVSllnOFRLbm9lM0NoQQ?oc=5)
 - **45** 🇺🇸 **King County measles outbreak** — Two unvaccinated children have been diagnosed with measles in King County, Washington.
   - Angle: Two measles cases confirmed in King County children · Show: none
   - 4 outlets · first report 12 h ago · [news](https://news.google.com/rss/articles/CBMiygFBVV95cUxQRXBuMVlkUkZKeU1QNkE3UFZKQ3pZcnhwWTJrbllyZUhiamQwNUhfUGVuLWZVdVdzSUdsRUxMcTl0SU83OHlJQ1k4SjZTZk1CTnd6MG56bWpHQjFZZkR1N2o5UFVncXNCbmFVV0I1MFJhQW1PTmZGbFl0WEkyYW9TT0FYWG5HdmVPZWo3Q0pBSm9QdVVtR25zM3lkQ0hMTzE2QVRhRElzVWRwRXdRLU1kMDdLcG5HMFJnLUxrYUlfTDBmblVVZDI5WjVn?oc=5)
 - **45** 🇺🇸 **Organicgirl lettuce recall** — 400 cases of Organicgirl baby spring mix have been recalled in the U.S. due to potential Listeria contamination.
   - Angle: Check your fridge: 400 cases of Organicgirl spring mix recalled for Listeria · Show: product photos
-  - 27 outlets · first report 35 h ago · [news](https://news.google.com/rss/articles/CBMinwFBVV95cUxPR0p6bXZGbzlnZC1SY3dXcE1MT091WldoQ2N6TDc0NEF1NkNUay1GSzNabzRSY01aQTNoYmIwWW5EV1psWFpoWHk4dW9aRUI4QWZwSVRsS0RYNXFFa09jM0Vtb256anRMTVFQZEloaTI0QkMyZWxETXh2U3RsUmhRWE9CZ2tfUXFITWQ4Z05FZmF2elh1UWtONHJkVHdkd3c?oc=5)
+  - 27 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMinwFBVV95cUxPR0p6bXZGbzlnZC1SY3dXcE1MT091WldoQ2N6TDc0NEF1NkNUay1GSzNabzRSY01aQTNoYmIwWW5EV1psWFpoWHk4dW9aRUI4QWZwSVRsS0RYNXFFa09jM0Vtb256anRMTVFQZEloaTI0QkMyZWxETXh2U3RsUmhRWE9CZ2tfUXFITWQ4Z05FZmF2elh1UWtONHJkVHdkd3c?oc=5)
 - **45** 🇺🇸 **Spring mix recall** — 400 cases of OrganicGirl baby spring mix have been recalled across six states due to potential listeria contamination.
   - Angle: Listeria risk: 400 cases of OrganicGirl spring mix recalled · Show: lettuce packaging
   - 10 outlets · first report 32 h ago · [news](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOYnRBWFhWakFRZmgxMWQ1RXZjRE9wNGFKWTdvZ3BXUGpFaHBzYmpuTE5GU3VMWEU1SElyZVl6Sm9wTkVBNDJFMzRPVFlOUXFzMGxROWc5UHVhNEs5ODlva1FfOXZoTlR4dDdhWXBKa2JvYm40QW9xQ19SQUk0MThOT0ZodUp0TDE4SEhNQjNjcVZpZG5nWllEdjJ5d3lmZ200US1xOEVuaWhBRC04Zy1aTDBpbHplNkgtN3E4TmJPcGJ2UGd1SjNwS3RSbE01NC1IYVFuclplTXFaZzQ?oc=5)
@@ -53,10 +53,10 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 2 outlets · first report 41 h ago · [news](https://news.google.com/rss/articles/CBMioAFBVV95cUxNODcwVnpUZklqZkxPNGR4Um1ycGZFVzlrdHBBak56QlUyVzFoTU9nY19ZX0V2aU5yMjV5Wm03ZWRwS3JzN3hZVzJmZVB3emNwX0ZJVkJzZlNRdmFRc0FzWnJJQVpXa0pSWUlYbUpHckhuZVdiM2JpSmtyeHJLbXZhcmNHVjNmMW5lcWJPclZ4ZWpyQXVIMlNVSHhlMVZrQVVL?oc=5)
 - **43** **Alzheimer's dementia jab trial** — Scientists are reporting promising early results from a new dementia jab trial.
   - Angle: New Dementia Jab Trial Shows Promise: A Major Step Forward? · Show: medical graphics · Next: Clinical trial results
-  - 3 outlets · first report 16 h ago · [news](https://www.bbc.com/news/articles/crjww3pj4pzyo)
+  - 3 outlets · first report 17 h ago · [news](https://www.bbc.com/news/articles/crjww3pj4pzyo)
 - **43** **MERS cases reported in China** — China has reported its first cases of MERS in more than a decade, raising international health concerns over the resurfaced coronavirus.
   - Angle: Deadly Coronavirus Resurfaces in China as First MERS Cases in a Decade Are Reported · Show: medical facility and health workers · Next: WHO health advisory update
-  - 4 outlets · first report 37 h ago · [news](https://news.google.com/rss/articles/CBMimgFBVV95cUxQTUcxdk5rLXBPb05CY1NNVFplYWZpWTJPbWRvTUNfdHpqRTVvTUh2TE9nRFdjQl9tS0RuWkFyVTNReTlfNG9nQmNLejRIcnRCd19qejlsYWxYMVhEbklGYS0xbVJXNDlpSFk5WTQ3cG5BQzI2NFhjdmhXMjRIVnp3RTZOdWlXVDRGaGpRNW1tWXY3VWcyUnpDMkJB0gGfAUFVX3lxTE1iYXNCYkRfT25jVGlaVGFHX2hmYjhIbkJuMGZUQWZYaDRReXowLWtzS2xCYlY0OGRoYkZmRlB3cWRicnlkMnZKNmIyX1p0cVMySzFqUnA5QnRMTzducENwclppa19IN1B3MTQ2b2RHNXlIdjZER0tPZ3ZzOVFXN2VfbjhOREtMRVNRbm1KR1RRVTRfczAxS2xwTXU3NFAydw?oc=5)
+  - 4 outlets · first report 38 h ago · [news](https://news.google.com/rss/articles/CBMimgFBVV95cUxQTUcxdk5rLXBPb05CY1NNVFplYWZpWTJPbWRvTUNfdHpqRTVvTUh2TE9nRFdjQl9tS0RuWkFyVTNReTlfNG9nQmNLejRIcnRCd19qejlsYWxYMVhEbklGYS0xbVJXNDlpSFk5WTQ3cG5BQzI2NFhjdmhXMjRIVnp3RTZOdWlXVDRGaGpRNW1tWXY3VWcyUnpDMkJB0gGfAUFVX3lxTE1iYXNCYkRfT25jVGlaVGFHX2hmYjhIbkJuMGZUQWZYaDRReXowLWtzS2xCYlY0OGRoYkZmRlB3cWRicnlkMnZKNmIyX1p0cVMySzFqUnA5QnRMTzducENwclppa19IN1B3MTQ2b2RHNXlIdjZER0tPZ3ZzOVFXN2VfbjhOREtMRVNRbm1KR1RRVTRfczAxS2xwTXU3NFAydw?oc=5)
 - **43** 🇺🇸 **Organicgirl salad recall** — Organicgirl has recalled 400 cases of baby spring mix in six states due to potential Listeria contamination.
   - Angle: Organicgirl recalls baby spring mix over Listeria risk · Show: salad packaging
   - 7 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOSUtwR2g5V0l4aTVmNTJnbWxNd24xU3ZQMlRVQWRSVzRnOUdJVXU1SzNzcDNObktuM190VE9faC1LNzZaeVBtdmFiSkNSSW1aWGl6d2pWUUZwWHlib0NsMmllWFl1TlFCc1dGXy11OGdFQ2JTNDhqZDBjaHF4ZnN6WENsNmF2WEVoYXlXUE5KclhBVWlrbGVFTHpJSkFaUHhLSUw4bEd3Y252REpEOUpSd29CckpibTJmRVBxQ3N2OGRlMUkyTXdpNzdHbUk2d2ZqVzZBSERJWHlkZ2E2?oc=5)

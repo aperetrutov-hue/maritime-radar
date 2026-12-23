@@ -1,4 +1,4 @@
-# News board — Wed 23 Dec 08:54 Vilnius
+# News board — Wed 23 Dec 09:23 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -8,4 +8,4 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 5 outlets · first report 11 h ago · [news](https://news.google.com/rss/articles/CBMic0FVX3lxTE5FeGNqLXNCNVQyQ21IajhYSDVDN2JWQUoxcktmWmU3WGQwZEg5ZW5oaE4wcWVPc29Ud1V3VEJxa1JDTTJBWk1xeUF2ZjExNnhRbC1LZEpjYzgwbElJNFNyaEFNM2tLZ1ZHR0hYQXRzVG13SWvSAXNBVV95cUxQeW55Ulh2XzhXVFN1MXBZcUl6T0hxWFBIbGxSbDVVZHB6SllZTlNacUtCcktxWmN6SVBzbm1BT1VTNVNZWUJJVmh4S0liTVcyQU0xSHlPaDdrRjFILWFFei11cjRqRFl0elc0Rk53NlR6WkhJ?oc=5)
 - **44** 🇺🇸 📹 **San Diego swimmer search** — The Coast Guard has suspended the search for a missing swimmer off the coast of Sunset Cliffs in San Diego.
   - Angle: Coast Guard suspends search for missing swimmer off Sunset Cliffs · Show: Coast Guard search footage
-  - 3 outlets · first report 39 h ago · [news](https://news.google.com/rss/articles/CBMijAFBVV95cUxNaUNTY2hsY25VUUxRc3oyM1lBVnFtOVFyQUF0RU83VWdjZ3Z0WTZyR0pUVnhpRlBKQ2dkMkVzLTI1UmpwRGkwYTJZVG9FclZESFdVSzg4M2NxWHlPcHZjZnVmUVBSZVRvTUdZX096Q3RWWFdhV1loTkNGTW1XdHgxeXN2aGwweDlkcDlaVQ?oc=5)
+  - 3 outlets · first report 40 h ago · [news](https://news.google.com/rss/articles/CBMijAFBVV95cUxNaUNTY2hsY25VUUxRc3oyM1lBVnFtOVFyQUF0RU83VWdjZ3Z0WTZyR0pUVnhpRlBKQ2dkMkVzLTI1UmpwRGkwYTJZVG9FclZESFdVSzg4M2NxWHlPcHZjZnVmUVBSZVRvTUdZX096Q3RWWFdhV1loTkNGTW1XdHgxeXN2aGwweDlkcDlaVQ?oc=5)
