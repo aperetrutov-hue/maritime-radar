@@ -1,5 +1,5 @@
 {
- "ai_calls": 200,
+ "ai_calls": 201,
  "alerts": [],
  "blocked": [
   {
@@ -286,6 +286,16 @@
    "conf": 100,
    "reason": "Red Sea conflict and tanker security",
    "title": "Liberia reiterates Red Sea security measures following fatal tanker attack"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Iran reports fires aboard 3 oil tankers after striking mines in Hormuz"
+  },
+  {
+   "conf": 100,
+   "reason": "Geopolitical conflict in Iran",
+   "title": "Israel’s Eisenkot Says Regime Change Is the Wrong War Aim in Iran"
   }
  ],
  "items": [
@@ -1492,6 +1502,34 @@
    "story": "philippines-boat-rescue",
    "title": "5 fishermen rescued by foreign vessel",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "coast-guard-missing-person-search",
+   "title": "State officials rescue victims of human trafficking from Felipe Carrillo Puerto",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "cruise-fraud-arrest",
+   "title": "Woman accused of billing Medicaid with fraudulent time sheets while on cruise",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "pacific-coast-towns",
+   "title": "Fresh snow draws families to Flagstaff for a magical holiday season getaway",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "coast-guard-missing-person-search",
+   "title": "Chopper6 is on the scene of an overturned boat in the Florida Everglades.\n\nTwo people were seen stranded on top of the boat as it floated in the murky waters of the Everglades.\n\n#florida #boat #everglades #chopper",
+   "us": true
   }
  ],
  "morning_sent": true,

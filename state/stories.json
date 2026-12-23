@@ -8164,22 +8164,25 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-22T07:46:35+00:00",
-  "brk_score": 40,
+  "brk_at": "2026-12-23T16:30:14+00:00",
+  "brk_score": 65,
+  "checked_old": null,
   "eff": 65,
   "first_seen": "2026-12-22T07:46:35+00:00",
   "headlines": [
    "U.S. Coast Guard searching for man believed to have been last seen on Tuesday",
    "U.S. Coast Guard locates man reported missing on boat in Dulac",
    "Young San Diego surfer goes missing off Sunset Cliffs Saturday morning",
-   "How The Coast Guard Rescues Fishermen In The Bering Sea"
+   "How The Coast Guard Rescues Fishermen In The Bering Sea",
+   "State officials rescue victims of human trafficking from Felipe Carrillo Puerto",
+   "Chopper6 is on the scene of an overturned boat in the Florida Everglades.\n\nTwo people were seen stranded on top of the boat as it floated in the murky waters of the Everglades.\n\n#florida #boat #everglades #chopper"
   ],
   "hot": null,
-  "last_seen": "2026-12-23T10:48:51+00:00",
+  "last_seen": "2026-12-23T16:30:14+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMi1pdDZpUkExM2VoUjl2RTZQUVJjYmI1MFVSV0hfU2N1VWx0RjVxRE8yWW1xWE93ZzlUVndhUi01aGVCUXVKTWhPTlAyNlBxRUZLYWRIXzRQNUY3NmN6WHZCTkdHaEZtRWRBZUVNQjYtaTFkZE0td1FKS2JSbHJaVzUyVjhKSUNFcDJQaWt2V0F3SHNBMkNwZzF3?oc=5",
-   "published": "2026-12-23T10:30:00+00:00",
-   "title": "How The Coast Guard Rescues Fishermen In The Bering Sea"
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTmJ3Nm9MSUsyWEl5Y0NmdzVDbTJpNEJUZkZ6TUp3VXNQdThDZE5pZ3pvLWoyUmxCeG96R0ROcmt2c1BvUnlGTWpGcndkQlBoMkp6ODd4RUdxMnFuV25SRmtfT0xjMUI2SXpUQkhYcVJfYzVhM2hiMUtCRTNwcVcxMG5DUldDOEF1Z1FNNEtEUTVUSWdkSzZmNWRHVEVnVUpYTHdXSG1FNFBQRVk3TU9NVi1ZOTlqVG15amxz?oc=5",
+   "published": "2026-12-23T16:26:16+00:00",
+   "title": "State officials rescue victims of human trafficking from Felipe Carrillo Puerto"
   },
   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZkFPM2l3UVBzd1dnMFM2ZDlZSG5EYWNBTDVGdm1BV2wzUlFaWTFjWVFYZ0oycnEzRXV3cjhrWUFjZmRhZTdwNDZfSWcyOFpka0VaWlViaVBYeGpYS1RCOW1rMFpOb3pURktBQzNJX2ExSU1UTjFaRVlXWWZWblBMT2h2Ml84cjFWRGtsYnA1Vkd6QkVSNFVkOVV4clA0dE9XRmtfcHFQSG1OZw?oc=5",
   "names": [],
@@ -8189,12 +8192,24 @@
     "published": "2026-12-23T10:30:00+00:00",
     "source": "WorldAtlas",
     "trade": false
+   },
+   {
+    "published": "2026-12-23T16:26:16+00:00",
+    "source": "Riviera Maya News",
+    "trade": false
+   },
+   {
+    "published": "2026-12-23T16:14:52+00:00",
+    "source": "Facebook",
+    "trade": false
    }
   ],
   "score": 65,
   "sources": [
    "NewsBreak: Local News & Alerts",
-   "WorldAtlas"
+   "WorldAtlas",
+   "Riviera Maya News",
+   "Facebook"
   ],
   "title": "U.S. Coast Guard locates man reported missing on boat in Dulac",
   "topic": "Coast Guard search operation",
@@ -9502,14 +9517,15 @@
   "first_seen": "2026-12-22T17:23:53+00:00",
   "headlines": [
    "Woman arrested for allegedly falsifying Medicaid work hours on a Carnival cruise",
-   "Non-Profit Founder Admits Fraud That Included $4,060 Alaskan Cruise"
+   "Non-Profit Founder Admits Fraud That Included $4,060 Alaskan Cruise",
+   "Woman accused of billing Medicaid with fraudulent time sheets while on cruise"
   ],
   "hot": null,
-  "last_seen": "2026-12-23T14:52:38+00:00",
+  "last_seen": "2026-12-23T16:30:14+00:00",
   "latest": {
-   "link": "https://www.cruisehive.com/non-profit-founder-admits-fraud-that-included-4060-alaskan-cruise/228775",
-   "published": "2026-12-23T14:24:41+00:00",
-   "title": "Non-Profit Founder Admits Fraud That Included $4,060 Alaskan Cruise"
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRmstVzY3V0ZodGFCU1l2NkZDSEFoUDdtYWRpZDlPc1V6RjNGUnZtbHE0S1cxN3IyTFRxQjZONXdMTDFXNWxsWHlTS3hOakQ3N3dSY0JDdjAwaUxvWjZJVUtibjVsZWRkVklYc3dXYlNPeWR2Z1pVSFpXYmpiRlJPOEtSX2pobmpIeUFzX2pIYWRNaUV4Z2Q0UUpaLWU0WmlwSkx0UnVBUFBxTE9vam5aQTd6U3HSAcgBQVVfeXFMTXNjajhMVGllYkRSMjRJZE5CYm5QX0diZVFKaThacTJXUDNlY1NzZTdFQVREME9ob0hqRnJFYndhYjhFU2p6SkJZZ3piQkoyakdJeEluaGYxZ3FaUWJkTnAzRUJnVjRoTm11TDJaWFdabTYtMmViQkJwWXhJQUVqamlxQzdXMXFQLXhXTW55VWxxYlV3cngwcWxzQTAtNk9Odk5Pc1haaEF5b0lUUkFWcVNfb2VaLWt2VTJ6RVd4azM1dmFmQjBaNGI?oc=5",
+   "published": "2026-12-23T15:23:00+00:00",
+   "title": "Woman accused of billing Medicaid with fraudulent time sheets while on cruise"
   },
   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQ3pfbWNxb1Vkb3kwYkJZUThGTmo5Q3BENmVueE5uTmRKSEtuUGNIbUxjS0dfVWh0NFlxT3pTYTczZ0NGNDliSnJzVUVvNkVRNHBzWF9oT1MyYmtwYnR4Z2txeVBsQzh6U3VETkJ2cGNfQWw5SXd1R0ZFckRCNlFFZFJRSGU0dE5VYTJPVnRERW9nMnNnOTYtNTJxOXo2dnIz?oc=5",
   "names": [],
@@ -9519,12 +9535,18 @@
     "published": "2026-12-23T14:24:41+00:00",
     "source": "Cruise Hive",
     "trade": true
+   },
+   {
+    "published": "2026-12-23T15:23:00+00:00",
+    "source": "NJ.com",
+    "trade": false
    }
   ],
   "score": 30,
   "sources": [
    "Cruise.Blog",
-   "Cruise Hive"
+   "Cruise Hive",
+   "NJ.com"
   ],
   "title": "Woman arrested for allegedly falsifying Medicaid work hours on a Carnival cruise",
   "topic": "Cruise fraud arrest",
@@ -27853,10 +27875,11 @@
   "headlines": [
    "10 Most Peaceful Small Towns on the Pacific Coast",
    "St. Kitts welcomes 12,060 cruise passengers as four ships dock at Port Zante",
-   "Monterey Beach Access: 17 Shores Closed Through Dec. 26"
+   "Monterey Beach Access: 17 Shores Closed Through Dec. 26",
+   "Fresh snow draws families to Flagstaff for a magical holiday season getaway"
   ],
   "hot": null,
-  "last_seen": "2026-12-23T16:00:58+00:00",
+  "last_seen": "2026-12-23T16:30:14+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQazdkWVhvcXhSWUhKOC1EcVhuWExXN0FPSTJaQ2FtVE1qWTgwQzdPSzFJeWJlZmpDRDBTa0RESklZb2xtQ0pwN0tvTmF1c0x5MXhMV0RFcW1WakFjZlE0V2F3WjgxUXhtbjlEU0dmRXVTaHNjU1YxTDBOYzRRU1Npdy1JbWdOMUJNYlJZUA?oc=5",
    "published": "2026-12-23T15:03:51+00:00",
@@ -27881,7 +27904,8 @@
   "sources": [
    "WorldAtlas",
    "WIC News",
-   "https://deeparrival.com/"
+   "https://deeparrival.com/",
+   "NewsBreak: Local News & Alerts"
   ],
   "title": "St. Kitts welcomes 12,060 cruise passengers as four ships dock at Port Zante",
   "topic": "Pacific coast travel",
