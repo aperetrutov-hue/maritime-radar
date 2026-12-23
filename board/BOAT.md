@@ -1,4 +1,4 @@
-# News board — Wed 23 Dec 17:12 Vilnius
+# News board — Wed 23 Dec 17:17 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -31,8 +31,8 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - Angle: Boat operator pleads guilty in fatal Statue of Liberty capsizing · Show: court video · Next: sentencing
   - 39 outlets · first report 23 h ago · [news](https://news.google.com/rss/articles/CBMipwFBVV95cUxNVm9VN293WjVtSXJNdGg5Uzkyd09GY084RWwtWmZ0UktjQjRram5NZXJwTndnR25mVGlPQmRjSHJHVzIydTBrMHp1dEJ4ZmVxVko5bndNN1hKaVRmWlptb1g1WHBTQUI4QkdWaTBPQVZTVjd1M0NNYzZydkF3M09WbDlheVNScGlxMmx1clpBS3Q0U2pneTJLbEp0dUJhOUVHU1R4X0Njdw?oc=5)
 - **60** 🇺🇸 📹 **NYC boat capsizing guilty plea** — The operator of a boat that capsized near the Statue of Liberty, killing a mother and her infant, has pleaded guilty.
-  - Angle: Boat Captain Pleads Guilty in Fatal NYC Harbor Capsizing · Show: court footage · Next: Sentencing
-  - 52 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMiigFBVV95cUxOUXRFSlRWUHBUdGN4LXFMdXMwMlZnelBDeTNPQkFhRXk4ZExBeGlRSGh0Q3JyalhiTEczb18wS2dyUW52M1Z1bkM5OGh4RlNEa2xXVWNXdkdsb2tSTkp5Qm9JSmhacHNqcEtxSThPYmhGelliUnpjX1M4eUVBQnQ3bWxBTTBPbFZVbHc?oc=5)
+  - Angle: Boat captain pleads guilty in fatal Statue of Liberty capsizing · Show: court footage · Next: sentencing
+  - 52 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMipwFBVV95cUxNVm9VN293WjVtSXJNdGg5Uzkyd09GY084RWwtWmZ0UktjQjRram5NZXJwTndnR25mVGlPQmRjSHJHVzIydTBrMHp1dEJ4ZmVxVko5bndNN1hKaVRmWlptb1g1WHBTQUI4QkdWaTBPQVZTVjd1M0NNYzZydkF3M09WbDlheVNScGlxMmx1clpBS3Q0U2pneTJLbEp0dUJhOUVHU1R4X0Njdw?oc=5)
 - **58** 🇺🇸 📹 **Christmas boat disguise Coast Guard migrant smuggling** — A Christmas boat parade disguise fails to fool the Coast Guard, which intercepts 19 suspected illegal immigrants in a smuggling plot.
   - Angle: Christmas Boat Parade Disguise Fails as Coast Guard Intercepts Suspected Smugglers · Show: Coast Guard interception footage · Next: Federal court arraignment
   - 2 outlets · first report 42 h ago · [news](https://news.google.com/rss/articles/CBMizgFBVV95cUxPcm5FX1I5c1h6VG9hRkZMU3N4S0hfSjA4TGN3bS1iNGlSM1lPcHhYZjFvRUE3eV9Dd05Fdm1YUmNKeHpiNTJlQWlDSGxIczRNZlpNQUxuVkQzS1hBeGNOdDhlZ2JJWEZBYk9HNlhPdndkTFMxZGh2UExhMjVXYTJMR1FrTlBxQXBPYzU5QXloOUhIM0oxVW41cDJ5eG0tb1U1QnhnVFF3ak82UHF2TXJIa2YwckxlTFJ4ODFmS3Y1U1VVWi1JVlB4T0FlSXNJUQ?oc=5)
@@ -60,8 +60,8 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **52** 📹 **Tanker fire off Djibouti** — Seven crew members are missing following a fire on an LNG tanker off the coast of Djibouti.
   - Angle: Seven Missing After Fire Breaks Out on Tanker off Djibouti Coast · Show: burning tanker · Next: Search and rescue update
   - 2 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMicEFVX3lxTE5LMGJUVTExb0dYSnZQdHRIajlDaXpkaG1vRzlnZG5XbFBxZzVGNHdsbzJjWGc5aWlESENraDE4WHF6UzR2WHc5aVZ6RGtVRzdTN2dpYlhDUGY3anMzdkxjZmtuTERGc19Ndjh1clhQb3k?oc=5)
-- **51** 🎥 **Busan boat sinking** — Eight crew members were rescued after their fishing boat sank following a collision near Busan.
-  - Angle: Eight rescued after fishing boat sinks near Busan · Show: sinking boat video
+- **51** 🎥 **Busan fishing boat sinking** — A South Korean fishing boat sank after a collision near Busan, with eight crew members rescued.
+  - Angle: South Korean Fishing Boat Sinks After Collision · Show: sinking boat video
   - 4 outlets · first report 31 h ago · [news](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1xb3d3Ykd3TTFERWZpVlRkT1NJY2FucXVOdkgtU2dvX3ZDYXFrMU1vZ3NZaDRIeEpjMkxHQUVkb3F3Sk84MlJTQWRUOGxGbUltb05MYnc5SnVrT0pkTk5JZklRSzBxVTA?oc=5)
 - **50** 🎥 **Christmas boat disguise smuggling plot** — A festive Christmas boat disguise failed to fool the Coast Guard during a suspected maritime smuggling interdiction.
   - Angle: Christmas boat disguise fails to fool Coast Guard in suspected smuggling plot · Show: Coast Guard intercepting disguised boat · Next: suspect court appearance
@@ -81,12 +81,18 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **49** 🇺🇸 **Liberty Island boat capsizing** — The operator of a boat that capsized near the Statue of Liberty, killing a mother and infant, has pleaded guilty.
   - Angle: Boat operator pleads guilty in deadly New York Harbor capsizing · Show: court appearance · Next: Sentencing
   - 5 outlets · first report 12 h ago · [news](https://bit.ly/4Dovg2L)
+- **48** 🇺🇸 📹 **Lake Pontchartrain boat rescue** — A fisherman was rescued after his boat capsized on Lake Pontchartrain.
+  - Angle: Fisherman rescued from capsized boat in Lake Pontchartrain · Show: rescue scene
+  - 4 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMirgFBVV95cUxOMVQyYWdkVWxVTFl2eG51Rk1GSW1xM2publRaU2hxeXlscWV2ZFZrOTBKQUZDdjB0LThiVXpIMWlpTXp3SmdwOFVZMkxEQ2xzLXAtNURYSWR1ejlqYTU1U3MtMTFTY3NPZ3lGcC05aDhNenFkUUFjRmx0R3FZSGVQeE9uUGp3dmdubWo1Rm9UTG8yWE01Z2pqQ1NIa050WW5DRXotMkJtMnZDQng2RVHSAbMBQVVfeXFMTWFkM1JPNnJDb1BfYm90VFlHQ3I1N09adkEtV01ZMm01NjFSbHhyRlI0QkdSellTbFdEZU9OYXFoeWFDUUdVamxtcl9mYnRtRWxmRU15TW1HMzk0UUhmWGZQRGxpU1hqRWxkYUtmdkdHNnB5QXBxQTFKNlJKUjg2Q3VYN3FJVWJhTVRzUm53eUhaeE9QQ21fakUxVkEtUmpsc2hRcWRyemYydTJNams5QTluTm8?oc=5)
 - **48** 🇺🇸 📹 **Philippines boat rescue** — A retired Pierre police lieutenant assisted in the rescue of a passenger from a sinking boat in the Philippines.
   - Angle: Retired US police lieutenant helps rescue passenger from sinking boat · Show: rescue scene
   - 2 outlets · first report 17 h ago · [news](https://news.google.com/rss/articles/CBMivwFBVV95cUxOY1ozT2ktU2swMzhTNlJrMEVsMjBuYV9hWlNnOW1pdjBVbEdoS0lOaFNoMDRfclItaDlGQmpKcmo1bmlfSkpUY0lRdlhiSWo5b1BURExmemQydS12YmFvempLb3JOdGwtQVlObkducWhPM2xNZWF0MzB3OUhhUFhOYzRGVjN5ZnBvS0xtZjRBNnJkUnljRUVObVVQRmt5bXE2UWwwc3dpN3hSNFI1V056aURCRFZSUDRMZFVLVFBnONIB0wFBVV95cUxOQ0VyalNWYWFMYlZYN2xhZy1ZTF9LSG96Z19pN1lJMDFoaW5JYUk3bndUZUxnYlRucG9QSFZ3Vk1vWnFkdUlSMlVYTktGZXpaM3FFMU95MnQzWHhfS05HOEFCdHlDRmRjVkVRQ0hma3FCTlYyVW5oRTM3VGFsZ1RGY3lnR0k4MkhBbjVud3huZXA1c3o2c0FTMnVncVRfc1pWYU91WENTLVA2OFMzMWZITUtVemtZWENiZGZBMHhObFVPQnNWeWpRN2tyNVBqWGFtOFdR?oc=5)
+- **48** 🇺🇸 📹 **St. Tammany boat rescue** — A fisherman was rescued by St. Tammany deputies after his boat capsized.
+  - Angle: Fisherman rescued by deputies after boat capsizes in St. Tammany · Show: rescue scene
+  - 4 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMi-gFBVV95cUxNdTBOZktHSGJ1SjlGd1JtTkF1MXZaQVcteUFvZmRfcFViMkthVXQzR2x1UFI5cFFWRDZtUjdpd21qdTZzejltZjVaSVVFbGxJNEtqRnF3MEVUMmtSUmhfYnZTWC1qWFpscExmcFhLamNzaHdhRUd5S2h4anh0MTNhdlJicWVnOFFlQjJMdTFoOXRoMmc3ajR6U2pWdnpxbTRPSFktZXhYMkdlUFl1RHZ4V3N1NHRQMm5SMGlaOWZBNFZhemVGS1lQR0RDNDd2RG15WXdDcVJ2MnJYZ20zbWpmWWJzVjUyR2VRdXlha0hVVy1xaEZjSTBBbE9n?oc=5)
 - **46** 🇺🇸 📹 **California 1953 shipwreck bird impact** — Hundreds of birds were affected by oil leakage from a ship that sank off the California coast in 1953.
   - Angle: A ship sank off California in 1953 and now hundreds of birds are paying the price · Show: affected seabirds and ocean spill clean-up · Next: environmental impact report
-  - 2 outlets · first report 43 h ago · [news](https://news.google.com/rss/articles/CBMikgFBVV95cUxPNS1ZOWhQTzdtenZxSllJNnN6ejljMWJua3hlRUt4Vzl5UUU1bWFBaURQcy11aGNlREhWX0wyUDl6OFh5cEI2VlFNd1NoNm5aMXBKMG1YbG53WVAya1RGZDZySmdrUXBhaGgzYUpQaXRGVldiOFlzdEZ4Q0Rvak03aUlqVkEtOXRCNVBXYURmNG5fdw?oc=5)
+  - 2 outlets · first report 44 h ago · [news](https://news.google.com/rss/articles/CBMikgFBVV95cUxPNS1ZOWhQTzdtenZxSllJNnN6ejljMWJua3hlRUt4Vzl5UUU1bWFBaURQcy11aGNlREhWX0wyUDl6OFh5cEI2VlFNd1NoNm5aMXBKMG1YbG53WVAya1RGZDZySmdrUXBhaGgzYUpQaXRGVldiOFlzdEZ4Q0Rvak03aUlqVkEtOXRCNVBXYURmNG5fdw?oc=5)
 - **43** 🇺🇸 **Lake Pontchartrain boat rescue** — A fisherman was rescued after his boat capsized on Lake Pontchartrain.
   - Angle: Fisherman rescued after boat capsizes on Lake Pontchartrain · Show: rescue photos
   - 2 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMilwFBVV95cUxQOENyRG5tbzlIRTNKUEdXQUFwbm9NeUlUaDNRek53OVdXRkRnZm14Sm85Z05HSWpSTmtqUmtmckd4SFMzaEdjWDJDdXhXTm84d1h4V09ZUk91OW1wN1hjTkgxT0l4TmNjZ1NUanpSMERpTnI0Ymc1OGo1VXJYdzFfT2laRUY0V3lLUGRWLUVEODdIMXlEakVr?oc=5)

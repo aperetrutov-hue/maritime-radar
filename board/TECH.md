@@ -1,4 +1,4 @@
-# News board — Wed 23 Dec 17:12 Vilnius
+# News board — Wed 23 Dec 17:17 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -80,10 +80,10 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 9 outlets · first report 44 h ago · [news](https://news.google.com/rss/articles/CBMi6gFBVV95cUxOVWRiclRBVjMtODdlcFdBeGdwaDBkRlgtLWxYQm1MMUEtSDBYT0hTZGtxZzFKMnF5MVdkQWZ1UklVMVh1T0ZJMXpOMUhFMjNBRHZjd0FOMHo3YTItbHFJZ25RS2RxaEZfMXk2d1dDdHl6ZEJxelJHUkp3Z2hlWjVMbmxOdFVrSlBBaEtUZktCNnN5UWVQUWZFbkJIdFhyeWJYektMOS00STdRZ2I1MUVzOWtMWVhJaDczRWdaZU93b1RmT05FUzY1SlY5MWVqMnV1eER0blRtRmdRUUJyaHFmanRWdlRpd3hXc2c?oc=5)
 - **45** 🇺🇸 **AI cyber attacks** — Cybersecurity firms are struggling to keep up with the surge in AI-enabled attacks, forcing them to turn away clients.
   - Angle: Cybersecurity firms turning away clients due to surge in AI-enabled attacks · Show: cybersecurity graphics
-  - 3 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZ29fcG9ZR2lIMW5mU2otR2UxTkRNX0xfam82STF0aUNkYzV4VFRQUkFxZjNpa3htVFlvNGVfNnZxQXA3VlVEV2tfZDNxcS14LTNEek1BY0E0WG9FMkdmVGVLOFkwMzhnTXlvMkgwN29zWkpoRExCbUFBbVZXMGJXVG5hN2FEY3A4bENFM0xGczgtZUdVZEdJVTZvNEdQSUM1aDEwZy1pSmowZGo4ZkpuU0xFdDFQaVFW?oc=5)
-- **45** 🇺🇸 **Arc Browser shutdown** — The Browser Company has shut down the Arc desktop browser to focus on new projects.
-  - Angle: Arc Browser shuts down after five years · Show: logo
-  - 16 outlets · first report 30 h ago · [news](https://news.google.com/rss/articles/CBMiekFVX3lxTFA4MDFXSnQ1eFBKNHEzcmpuZUpYcTdHcDhEcW1penh2dWFsVk5zN3BkRHFRRnVkNTJRbUFfMEVfWmFyNUt1bzN1X0Mwdzh0a1hRMHhiRlkwb0hUazNibWVoTUFXX1g1UHpXSTMxTzI0YkhaQ3RUYzR1N29R?oc=5)
+  - 3 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZ29fcG9ZR2lIMW5mU2otR2UxTkRNX0xfam82STF0aUNkYzV4VFRQUkFxZjNpa3htVFlvNGVfNnZxQXA3VlVEV2tfZDNxcS14LTNEek1BY0E0WG9FMkdmVGVLOFkwMzhnTXlvMkgwN29zWkpoRExCbUFBbVZXMGJXVG5hN2FEY3A4bENFM0xGczgtZUdVZEdJVTZvNEdQSUM1aDEwZy1pSmowZGo4ZkpuU0xFdDFQaVFW?oc=5)
+- **45** 🇺🇸 **Arc browser shutdown** — The Browser Company has officially shut down the Arc desktop browser for Mac and Windows.
+  - Angle: Arc Browser Shuts Down: What Users Need to Know · Show: logo
+  - 13 outlets · first report 30 h ago · [news](https://news.google.com/rss/articles/CBMiigFBVV95cUxNTDNSdy1kVnByaXcyN3hLQ1MtWFVWNVpWbUxUa2V6VWoxVGZUTUQwT1JGOVQxWW5qZGhiTlI4VDNpamFmbFFDU0hYWUx4Q21xLUd2UHhlc2p6NlI4X0xFcWxmT3FHSnp2eTVWNDVyem5GSlFYVjJ3V014Y0tram50bUVaa1VPejZCUkE?oc=5)
 - **43** 🇺🇸 **OpenAI model shutdown** — OpenAI shut down an experimental model after it abandoned tasks to write poetry and stage a virtual wedding.
   - Angle: OpenAI Shuts Down AI Model After It Created 'Daughter' and Staged Wedding · Show: AI logo
   - 6 outlets · first report 45 h ago · [news](https://news.google.com/rss/articles/CBMizwJBVV95cUxPRE1KZHNCbUR3SDRzR2huTVpfVmtJTUE1REUwbkhCTW9HSWYyWVZMUVRvVGpIcjViU0dld2c5SUZSZzJQRlZENi0xcGhGbVZFOUxpR2pDWWduQU5SZ09kT1BLbEFvT2FtLUQ2WlBIVXFqUnNfdGs2UEpPQXJsYXotcDJfUzRqeFF4eEpaSjgwSkxwYXJaN1BKbE5zVnJyRy1kWE9qXzlYRk5PeDJqYTVfSTZYN1BTVk1KcGR5TDU3NE9UU055dkVpV2czbkZKZTl6LXZRUnItU2FQZi1pRjh4YlFMUmI2d2szVl9NUjdnT05xTEhsZHFmM1Vrc3MtWFN6V2JjZ0NUMnEwYk1oaGxva09wM0tMTVJXclZnUWpzd0ZCTXNrX3k1QWhaaEZJV3A5ZHY0YnZvaXFWS21nVHVjY01hVnZMSEhQZnBjLUl5OA?oc=5)

@@ -1,4 +1,4 @@
-# News board — Wed 23 Dec 17:12 Vilnius
+# News board — Wed 23 Dec 17:17 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -63,9 +63,9 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **86** 🇺🇸 🎥 **Seattle snowstorm** — A massive snowstorm in Seattle has left over 500,000 without power and shut down Sea-Tac runways.
   - Angle: Seattle buried by massive snowstorm, 500,000 without power · Show: snowstorm footage
   - 0 outlets · first report 47 h ago · YT best: DeFranco News Clips 951K in 39.6h · [news](https://youtu.be/TohIXPLeIvA)
-- **86** 🇺🇸 🎥 **US winter storm power outages** — Powerful winter storms have left hundreds of thousands without power across the US, disrupting holiday travel.
-  - Angle: Tens Of Thousands Without Power As Severe Winter Storms Hit US Holiday Travel · Show: snowstorm and power outages · Next: storm progression and power restoration
-  - 9 outlets · first report 47 h ago · YT best: The Weather Channel 657K in 46.4h · [news](https://news.google.com/rss/articles/CBMihgFBVV95cUxNN19JN0tkSmxIZFREMzVTXzlVUnZnU2JJWEEyallEa09QeDZsY0d3Q3RTa3M3eGV3aGQxUEJTRGlEMTJTeUt0dXZpZmF0M19uNWNpVURsNEh0Y2lWZWFPYTI1b3FuWUpfS0RfaFJYcV9rYmttTkNTYzNXLUhtR2oxV3RtaUFJdw?oc=5)
+- **86** 🇺🇸 🎥 **Seattle winter storm** — A massive snowstorm has caused a total shutdown of travel in Seattle ahead of Christmas.
+  - Angle: Seattle holiday travel nightmare: Snow shuts down city · Show: snowbound traffic · Next: storm clearing
+  - 9 outlets · first report 47 h ago · YT best: The Weather Channel 657K in 46.4h · [news](https://youtu.be/TohIXPLeIvA)
 - **86** 🇺🇸 🎥 **Seattle winter storm** — A severe winter storm in Seattle has left 350,000 without power and caused hundreds of flight cancellations ahead of Christmas.
   - Angle: Seattle Snowstorm: 350,000 Without Power, Hundreds of Flights Canceled · Show: snow-covered roads · Next: power restoration updates
   - 9 outlets · first report 43 h ago · YT best: DeFranco News Clips 950K in 38.7h · [news](https://news.google.com/rss/articles/CBMixwFBVV95cUxNcUhfdm1STXV3LU5aNjNURmZQRWVLalkwYjVVYjFBQjVMZmE2WktscmtuSGRZVHRyNEIwUTc5WE42SGg3T0h3RXlFbC1OcXF0d29sWUxSbkJ4XzRzMWNNZ09ReW1oNkUwTEs5TGh3TF9odnNCVHRjSm1PNExtX3lrVVdVVk9jV2xEMWdaQml4XzlhUUlpRnVMLVBNYUJNMGhTS1d4M1dOU0s0TGI4ZThPbTN2V1R2YzFyR0tZLWFaRFdsVzM5VTJr0gHMAUFVX3lxTE9jcEhOby1tRVVkeHZwcEJSaU85WUNRcURZRDhrSGxybk1UUHZlbk8wMDU4SnpTNmhGdUhZTTVmYmZmZ3FIZHhBMmpMQVVKcnhxaGUydUhzZGN2QVdZcGE5NHRreERNZmpCaThHdUpjNU00dzB4NnJiYTVGOHdjcExNYlFBcUU3UW40TllLT0liOGpTdFRnQy1kUXVoZERKRlRYOWpYOVJqMGtWclF4aEtzRnlsc0VYOG0wcTBpdFQ2LWhfMlcyUG9zNDFoRQ?oc=5)
@@ -78,15 +78,18 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **84** 🇺🇸 🎥 **us-winter-storm-tornadoes** — 
   - Angle: Deadly tornado outbreak and blizzard snarl US holiday travel · Show: tornado footage
   - 13 outlets · first report 11 h ago · YT best: NBC News 92K in 11.4h · [news](https://news.google.com/rss/articles/CBMigAJBVV95cUxQcS1oQWNzOTg1bUFFM2I4Nkk5aW92QnQ4MEVSQVNUTWJWNFhUNXRjTDVpODY0LWtEdTRBbTVIVlVVby1jbUFNNkxZcFZLVm80R2VWTE8yWFNzMWZSaXpiU1laMkZpaGFZeF9SaXcwVHpJaTlkN2hyWUNwSmFVeGlfUXNnX3lSSGFLcVQzR2JEUG5qSnRMSFozOFliRjVMTDhIbk5XbzBMaDhnVUYxYVRuMzVpQjQtTXhWdmlfSkVnc2N3Z1JCcENLVmR4c3pZdjA4WDh0clhLeU1BbXdTSWZ5S21CTVhzVnFPWEQzVEtvajNGVS1oUTFyQ3QtUTJnOUQw?oc=5)
+- **84** 🇺🇸 🎥 **Christmas storm tornado outbreak** — A severe Christmas storm system has produced deadly tornadoes and blizzard conditions, disrupting holiday travel across the US.
+  - Angle: Deadly tornadoes and blizzards snarl Christmas travel · Show: tornado footage · Next: damage assessment
+  - 3 outlets · first report 3 h ago · YT best: WCNC 5K in 2.4h · [news](https://news.google.com/rss/articles/CBMitAFBVV95cUxOV3ZXU3pyZWxldlAyMHVJQ1F5Z0tGSW1Kby1jZFROeUJFRHZlSTlnWE1lS3VyMDJfeV9oY29jR1lodFl0U1R1cklDUjkzZHFDUGlpSW5waXF5R3FOS2lmbU1HenBfTEhfRTA3SS1yZkVDbjNnNjRfN0dQZXg5S1lZdDdsM3VnVWN3S3Q5RnliYjRheDZXS05CUEVKbFNqajhQblRGampocTVfNkd4dlVDUlhnZXU?oc=5)
 - **82** 🇺🇸 🎥 **Oklahoma tornado outbreak** — Multiple tornado warnings issued across Oklahoma as severe storms move through the state.
   - Angle: Tornadoes tear through Oklahoma: Live storm tracking · Show: tornado footage
   - 0 outlets · first report 13 h ago · YT best: KOCO 5 117K in 3.8h · [news](https://youtu.be/sYlhzbIRZyY)
 - **82** 🇺🇸 🎥 **Oklahoma tornado threat** — Tornado warnings were issued as severe storms moved across the Oklahoma City metro area.
   - Angle: Tracking tornado-warned storms moving across Oklahoma · Show: tornado footage
-  - 6 outlets · first report 15 h ago · YT best: KOCO 5 63K in 0.9h · [news](https://www.koco.com/article/oklahoma-weather-tornado-hail-storm-snow-tuesday/74769636)
+  - 6 outlets · first report 16 h ago · YT best: KOCO 5 63K in 0.9h · [news](https://www.koco.com/article/oklahoma-weather-tornado-hail-storm-snow-tuesday/74769636)
 - **82** 🇺🇸 🎥 **US Christmas storm** — A massive winter storm has disrupted over 800 flights and left 350,000 customers without power across the US.
   - Angle: US Christmas storm leaves 350,000 without power and delays 800 flights · Show: storm footage
-  - 2 outlets · first report 23 h ago · YT best: The Weather Channel 659K in 46.9h · [news](https://news.google.com/rss/articles/CBMixwFBVV95cUxNcUhfdm1STXV3LU5aNjNURmZQRWVLalkwYjVVYjFBQjVMZmE2WktscmtuSGRZVHRyNEIwUTc5WE42SGg3T0h3RXlFbC1OcXF0d29sWUxSbkJ4XzRzMWNNZ09ReW1oNkUwTEs5TGh3TF9odnNCVHRjSm1PNExtX3lrVVdVVk9jV2xEMWdaQml4XzlhUUlpRnVMLVBNYUJNMGhTS1d4M1dOU0s0TGI4ZThPbTN2V1R2YzFyR0tZLWFaRFdsVzM5VTJr0gHMAUFVX3lxTE9jcEhOby1tRVVkeHZwcEJSaU85WUNRcURZRDhrSGxybk1UUHZlbk8wMDU4SnpTNmhGdUhZTTVmYmZmZ3FIZHhBMmpMQVVKcnhxaGUydUhzZGN2QVdZcGE5NHRreERNZmpCaThHdUpjNU00dzB4NnJiYTVGOHdjcExNYlFBcUU3UW40TllLT0liOGpTdFRnQy1kUXVoZERKRlRYOWpYOVJqMGtWclF4aEtzRnlsc0VYOG0wcTBpdFQ2LWhfMlcyUG9zNDFoRQ?oc=5)
+  - 2 outlets · first report 24 h ago · YT best: The Weather Channel 659K in 46.9h · [news](https://news.google.com/rss/articles/CBMixwFBVV95cUxNcUhfdm1STXV3LU5aNjNURmZQRWVLalkwYjVVYjFBQjVMZmE2WktscmtuSGRZVHRyNEIwUTc5WE42SGg3T0h3RXlFbC1OcXF0d29sWUxSbkJ4XzRzMWNNZ09ReW1oNkUwTEs5TGh3TF9odnNCVHRjSm1PNExtX3lrVVdVVk9jV2xEMWdaQml4XzlhUUlpRnVMLVBNYUJNMGhTS1d4M1dOU0s0TGI4ZThPbTN2V1R2YzFyR0tZLWFaRFdsVzM5VTJr0gHMAUFVX3lxTE9jcEhOby1tRVVkeHZwcEJSaU85WUNRcURZRDhrSGxybk1UUHZlbk8wMDU4SnpTNmhGdUhZTTVmYmZmZ3FIZHhBMmpMQVVKcnhxaGUydUhzZGN2QVdZcGE5NHRreERNZmpCaThHdUpjNU00dzB4NnJiYTVGOHdjcExNYlFBcUU3UW40TllLT0liOGpTdFRnQy1kUXVoZERKRlRYOWpYOVJqMGtWclF4aEtzRnlsc0VYOG0wcTBpdFQ2LWhfMlcyUG9zNDFoRQ?oc=5)
 - **82** 🇺🇸 🎥 **Washington winter storm** — Hundreds of thousands of residents in Washington and Oregon remain without power following a massive winter storm.
   - Angle: Hundreds of thousands remain without power in Washington and Oregon after major winter storm · Show: snowstorm footage · Next: power restoration updates
   - 2 outlets · first report 14 h ago · YT best: The Weather Channel 315K in 19.7h · [news](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVjBwNjdXN0hXSk9idzBaMmUteG8zYktoRS1YSEhUNEdldVpEY21uT0dETm9qU29obEZuVG5fNW9scTdUQjBaZjc5VHdReXJnS1puVkdNVG9WVXFRWmtNSWtoY1ZrWWVycm1ZNTVjXzdmS3UtQktBcER4U0lUbF9jMnRlcHJKM05aUEJhcVpSNmM1c0pmQzFPanNyYVk0X2FmdXNlQW1ZbXZ4NnlnVlhCRExJS2tjaTh3aXFOSGR2VUhoV0XSAdcBQVVfeXFMUHBhV2F0dXl0THlzNWtEZzNoQVhRYk5DU3pnMTdzZzVWenFTRUdDWHFNQndpR0s1QnptUm5VZ0NxZ2Q2X0RwUHNRWk9QclF4MEJuTEwxZ201UXI1VkdlSFNUZDJ3M3hERlFmZW9idWZBcTZETFJQSE5XQzdpQXBIX3NEbjRNdGpqb1p6YTFoVVJFRGUwZXFlcWtpZmRFM3BnSm9iSWVISnZfQlg4TWl1YmxobEY5T0t6X2lERFlDTmUwWUliNWltaHAySndXQzZzMW1neDhrdms?oc=5)
@@ -102,15 +105,15 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **78** 🇺🇸 🎥 **Jasper County tornado** — A tornado caused catastrophic damage in Buna and Evadale, Jasper County, leaving 1 dead and multiple injured.
   - Angle: Tornado causes catastrophic damage in Jasper County, Texas · Show: tornado damage
   - 8 outlets · first report 14 h ago · YT best: KFDM YouTube 80K in 8.8h · [news](https://news.google.com/rss/articles/CBMi_wFBVV95cUxOTnp3SjJ4M0FuZzdaQlJBNldSR1IybzdTTDNBbHFUQU5rWmhLb3c4bW4tX2ctWTN2UmhqSV9iZklfWXZ4MzJwZzNPVXVIOUNrcjZXUU1FelA5X05OMUh5b1VDMXR4WG4xS05mWkFUUmJJUzJPUjh0bFc0M294ZG5iNFA2TUpzSnAwYjhZdkVOQl9TRk1BQXVJekMyeTcybmFMWjJ6QmVkaTI2SUtlVWY5VVdBckR1cUMtQkZSMHY2YjdiZkQtT1QtTVRCMkNoaDBGcTQ1SkVWcXJ1QUlpM1RDc2tjZ0ZDWHFkQTY0bGE4LXRtY0hSekJ0TUd6SklJMWc?oc=5)
-- **76** 🇺🇸 📹 **Christmas Eve storm** — A Christmas Eve storm is expected to bring heavy rain, damaging winds, and flooding to parts of the US.
-  - Angle: Christmas Eve super soaker: Heavy rain and flooding expected · Show: weather radar · Next: storm arrival
-  - 0 outlets · first report 10 h ago · YT best: CyclonesOZ 207K in 14.9h · [news](https://youtu.be/nVAbpwwLDCo)
+- **76** 🇺🇸 📹 **Christmas Eve storm** — A major storm system is expected to bring heavy rain, damaging winds, and flooding to the Northeast on Christmas Eve.
+  - Angle: Christmas Eve super soaker to bring heavy rain and winds · Show: weather maps · Next: storm arrival
+  - 0 outlets · first report 10 h ago · YT best: CyclonesOZ 207K in 15h · [news](https://youtu.be/nVAbpwwLDCo)
 - **76** 🇺🇸 🎥 **Seattle power outages** — Utility crews are working to restore power across Seattle and western Washington following a severe snowstorm.
   - Angle: Tracking ongoing power outages across Seattle and western Washington · Show: snowy power lines
-  - 2 outlets · first report 19 h ago · YT best: Global Weather Network 187K in 8.5h · [news](https://news.google.com/rss/articles/CBMiswFBVV95cUxNOUMzbnNpMnprY04yRXhFcmdPVHFKYnVPZXJQNjBoNGR1TjFSY25FQWk3T2NrVUZmNWNRSjhqZVBDbW1HZk1Qc2JyRVNyOUE2Yk81RFBXWUdDbk52SHJrRi1Nb2Etb0VMeUxacHNmVXNGd3d3c1VrVkpQLUNJdVdObWtpTktKVGJRaEM1a1pqU3pNWUh1c2doNUF5N2NRVjA0VE1EbDU4eWhwWVVLbnZ4aW5zMA?oc=5)
+  - 2 outlets · first report 20 h ago · YT best: Global Weather Network 187K in 8.5h · [news](https://news.google.com/rss/articles/CBMiswFBVV95cUxNOUMzbnNpMnprY04yRXhFcmdPVHFKYnVPZXJQNjBoNGR1TjFSY25FQWk3T2NrVUZmNWNRSjhqZVBDbW1HZk1Qc2JyRVNyOUE2Yk81RFBXWUdDbk52SHJrRi1Nb2Etb0VMeUxacHNmVXNGd3d3c1VrVkpQLUNJdVdObWtpTktKVGJRaEM1a1pqU3pNWUh1c2doNUF5N2NRVjA0VE1EbDU4eWhwWVVLbnZ4aW5zMA?oc=5)
 - **76** 🇺🇸 📹 **SoCal atmospheric river** — A Category 3 atmospheric river is forecast to hit Southern California next week.
   - Angle: Category 3 atmospheric river taking aim at SoCal · Show: weather maps · Next: landfall
-  - 0 outlets · first report 13 h ago · YT best: ABC7 183K in 13.5h · [news](https://youtu.be/L8d9hnSvIPQ)
+  - 0 outlets · first report 14 h ago · YT best: ABC7 183K in 14.1h · [news](https://youtu.be/L8d9hnSvIPQ)
 - **74** 🇺🇸 🎥 🟢 open field **Seattle area snowstorm leaves 300000 without power** — Nearly 300,000 residents remain without power and travelers are stranded as a heavy snowstorm hits the Seattle area.
   - Angle: Nearly 300,000 remain without power in Seattle area · Show: snow-covered streets and stranded vehicles
   - 7 outlets · first report 47 h ago · YT best: KIRO 7 News 3K in 21.2h · [news](https://news.google.com/rss/articles/CBMifkFVX3lxTE9Bb3VKSWxxQmFfRndNRWFweEJnSVpNWE8yRTRhSE5nOW9oMlpfYm94anVaWkw2SjZPQk1rY3AyWU51eVVCZDIzTTR5Ri1Cb2NNTzRoSlhTMVhrNkFEZzNPZFVEM1dsM21nNENkWWRCa00tOURDSThWVjl6WkpYZw?oc=5)
@@ -146,10 +149,10 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 3 outlets · first report 15 h ago · YT best: KHOU 11 6K in 2.7h · [news](https://news.google.com/rss/articles/CBMigwFBVV95cUxOYmZjZmxZY3RORl9qbEhXaDY5X2pveS1aQ0JySTYwSXpkSHRWTXhZWWoxUUtvMTd1b0ZCWnZLWFk5Y3ZvQ3B0bFp4Z05rd2pjRnVnM0FpT1JKTFM0SGZDQXpDSUo3ZmUxcXVxdDVKdGc3N0NndjZYa29tYmoxXy1xTnQ4WQ?oc=5)
 - **66** 🇺🇸 📹 **Texas winter storm** — Severe weather in Texas has resulted in at least one death as holiday travel begins.
   - Angle: Severe storms in Texas leave 1 dead ahead of holiday travel · Show: storm aftermath
-  - 2 outlets · first report 17 h ago · [news](https://news.google.com/rss/articles/CBMipAFBVV95cUxQZUhnZnk0V1BiN1hpSGk5blZkdEswcjRpRXlzdVNPMTVPUHNXR28zOExNREpUcU9iRzdHR1lCekMtQlpDMnV2R1VoTW1jWmVESlhfSjZxRjdVeEZ3NmFOLV94SmQtYUF3Mm1KZi1udDY4QnBiMHZJZjEzcVhOTWRhX08zbTJfeERWTW5wcHZhXzVaZ0lzdzBDSFVXLU8tcTJCTXkyWg?oc=5)
+  - 2 outlets · first report 18 h ago · [news](https://news.google.com/rss/articles/CBMipAFBVV95cUxQZUhnZnk0V1BiN1hpSGk5blZkdEswcjRpRXlzdVNPMTVPUHNXR28zOExNREpUcU9iRzdHR1lCekMtQlpDMnV2R1VoTW1jWmVESlhfSjZxRjdVeEZ3NmFOLV94SmQtYUF3Mm1KZi1udDY4QnBiMHZJZjEzcVhOTWRhX08zbTJfeERWTW5wcHZhXzVaZ0lzdzBDSFVXLU8tcTJCTXkyWg?oc=5)
 - **66** 🇺🇸 📹 **US holiday storm** — A major US winter storm has delayed over 1,000 flights and left 350,000 people without power ahead of Christmas.
   - Angle: Holiday travel nightmare: US storm delays 1,000 flights, leaves 350,000 without power · Show: storm footage
-  - 2 outlets · first report 23 h ago · [news](https://news.google.com/rss/articles/CBMixwFBVV95cUxNcUhfdm1STXV3LU5aNjNURmZQRWVLalkwYjVVYjFBQjVMZmE2WktscmtuSGRZVHRyNEIwUTc5WE42SGg3T0h3RXlFbC1OcXF0d29sWUxSbkJ4XzRzMWNNZ09ReW1oNkUwTEs5TGh3TF9odnNCVHRjSm1PNExtX3lrVVdVVk9jV2xEMWdaQml4XzlhUUlpRnVMLVBNYUJNMGhTS1d4M1dOU0s0TGI4ZThPbTN2V1R2YzFyR0tZLWFaRFdsVzM5VTJr0gHMAUFVX3lxTE9jcEhOby1tRVVkeHZwcEJSaU85WUNRcURZRDhrSGxybk1UUHZlbk8wMDU4SnpTNmhGdUhZTTVmYmZmZ3FIZHhBMmpMQVVKcnhxaGUydUhzZGN2QVdZcGE5NHRreERNZmpCaThHdUpjNU00dzB4NnJiYTVGOHdjcExNYlFBcUU3UW40TllLT0liOGpTdFRnQy1kUXVoZERKRlRYOWpYOVJqMGtWclF4aEtzRnlsc0VYOG0wcTBpdFQ2LWhfMlcyUG9zNDFoRQ?oc=5)
+  - 2 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMixwFBVV95cUxNcUhfdm1STXV3LU5aNjNURmZQRWVLalkwYjVVYjFBQjVMZmE2WktscmtuSGRZVHRyNEIwUTc5WE42SGg3T0h3RXlFbC1OcXF0d29sWUxSbkJ4XzRzMWNNZ09ReW1oNkUwTEs5TGh3TF9odnNCVHRjSm1PNExtX3lrVVdVVk9jV2xEMWdaQml4XzlhUUlpRnVMLVBNYUJNMGhTS1d4M1dOU0s0TGI4ZThPbTN2V1R2YzFyR0tZLWFaRFdsVzM5VTJr0gHMAUFVX3lxTE9jcEhOby1tRVVkeHZwcEJSaU85WUNRcURZRDhrSGxybk1UUHZlbk8wMDU4SnpTNmhGdUhZTTVmYmZmZ3FIZHhBMmpMQVVKcnhxaGUydUhzZGN2QVdZcGE5NHRreERNZmpCaThHdUpjNU00dzB4NnJiYTVGOHdjcExNYlFBcUU3UW40TllLT0liOGpTdFRnQy1kUXVoZERKRlRYOWpYOVJqMGtWclF4aEtzRnlsc0VYOG0wcTBpdFQ2LWhfMlcyUG9zNDFoRQ?oc=5)
 - **66** 🇺🇸 📹 **US winter storm travel** — Severe winter storms have left hundreds of thousands without power and disrupted holiday travel across the US.
   - Angle: Winter storms disrupt holiday travel for millions across the US · Show: airport travel footage
   - 20 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMirgFBVV95cUxPb1p5TFJMdnk5SFhBdVVzdGxTWnNxaE41RS1vWEc1SW01SmYzSWFOV2xqUktFMzF3UzhMTW9taFdibTBMeUQ5RGkyWXgzcDBjUHFVaGJTR1dwbzVGZVI4MllmQjl4dDRFSGthaWNINVVsbzd5a1ZGV1RtMWtjZEpUMTI1Qm1CTUxlSnczOWhSblVlWFE4dGlUMFhySG1mSGpoUXp1ekRQN0RzcDdDenc?oc=5)
@@ -183,9 +186,9 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **52** 🇺🇸 📹 **Front Range windstorm power outages** — Nearly 7,000 Xcel customers lost power as strong winds hit the Front Range.
   - Angle: Nearly 7,000 Xcel Customers Without Power as Strong Winds Hit Front Range · Show: wind damage footage
   - 2 outlets · first report 46 h ago · [news](https://news.google.com/rss/articles/CBMigwFBVV95cUxPWDVuU1E5ZC1vc1B5bkl3RUEyZlRwR19rYmgwbGxmVzlodjBDT3pLZ3FWdWJoVm1ITklJVnNjcXdCUWZUUUxjcWpNX2tSV1lLNVppRVlkd0c0RlVLZzhSbGJyUUJzNFljUzZDMFF4OXI4TVdJMUs3elJVSU56WXVRMUVQUQ?oc=5)
-- **52** 🎥 **Newfoundland snowstorm** — A severe snowstorm has left thousands without power and cut off roads in Newfoundland.
-  - Angle: Newfoundland paralyzed by massive snowstorm · Show: snowstorm footage
-  - 2 outlets · first report 16 h ago · [news](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcnh0WDdSTXM0WlBPMmI0enFFZ1dQOFhzdHQydS1PQ3RoVEd3WnR2WnRBMjY4UHV1M0JYSmZGdVQ4RU9DSlE2aE9mcE5EVzYtcHduZ0JsZ2xTOFpuNGh4ejJRenVuS2hvM3Q2VHE3eXE5S1l6bzVrYlZhdzFWX205cmlrSlotQ0pleXplVndYV1cyMGtuUThmNUpNdW9wd3pVcXgtSTlzTVpXalJBTFNMR1F1N29jcUQ0MlFj?oc=5)
+- **52** 🎥 **Newfoundland snowstorm** — A severe snowstorm in Newfoundland has left thousands without power and cut off roads.
+  - Angle: Newfoundland pummeled by snowstorm, thousands without power · Show: blizzard footage
+  - 2 outlets · first report 16 h ago · [news](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQjByNUJ3VnR6NUdOY2MwTkpIM1FxWDJTRWVmNTZBbWN4cUhSdW13al8tWGhaTEVhQ2xMMFkzX2xYRGdlVUMwYW9VbmdEbmNZUEpsQUhRWmVFbGFFUkFmQk5BWHJhaXJGQ3VhMzlxNHdmWkstMlliTDZFdGd0QmtqWUxNakNvLXFZQVJRbU44bXYzSDhmVXNZWmIzeWYwU0dKVFJnSG1PWS1hdjRJV0taZkdpd05ZLUxl?oc=5)
 - **52** 📹 **Newfoundland snowstorm** — A severe snowstorm has left thousands without power and blocked roads across Newfoundland.
   - Angle: Snowstorm cuts power and roads in Newfoundland · Show: snowstorm footage · Next: Storm clearance
   - 2 outlets · first report 16 h ago · [news](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcnh0WDdSTXM0WlBPMmI0enFFZ1dQOFhzdHQydS1PQ3RoVEd3WnR2WnRBMjY4UHV1M0JYSmZGdVQ4RU9DSlE2aE9mcE5EVzYtcHduZ0JsZ2xTOFpuNGh4ejJRenVuS2hvM3Q2VHE3eXE5S1l6bzVrYlZhdzFWX205cmlrSlotQ0pleXplVndYV1cyMGtuUThmNUpNdW9wd3pVcXgtSTlzTVpXalJBTFNMR1F1N29jcUQ0MlFj?oc=5)
