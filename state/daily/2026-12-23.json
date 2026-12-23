@@ -1,5 +1,5 @@
 {
- "ai_calls": 223,
+ "ai_calls": 228,
  "alerts": [],
  "blocked": [
   {
@@ -361,6 +361,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Iran reports two oil tankers catch fire in Strait of Hormuz"
+  },
+  {
+   "conf": 80,
+   "reason": "Defense project funding",
+   "title": "EU Unlocks $65M for Joint Defense Projects Worth Over $12B"
   }
  ],
  "items": [
@@ -1763,6 +1768,90 @@
    "story": "bc-ferries-weather-cancellations",
    "title": "Ferry cancellations and highway warnings days before Christmas as snow and wind hits B.C.",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "hamden-crash-investigation",
+   "title": "Hamden crime scene unit joins Whitney Avenue crash investigation",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "klang-road-collision",
+   "title": "Klang crash: Mother and one-year-old son die in hospital",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "medak-tractor-accident",
+   "title": "Medak Tractor Accident: Seven-Year-Old Boy Dies",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "bc-ferries-weather-cancellations",
+   "title": "Scottish ferry firm cancels 18 Christmas Eve and Boxing Day sailings due to staff sickness",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "local-medical-emergency",
+   "title": "25-year-old man taken to hospital from Franklin & Ferry, Albany NY",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "local-medical-emergency",
+   "title": "Medical transport at Lower Boones Ferry Road in Tigard, Tigard OR",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "marshall-fire-anniversary",
+   "title": "Hospital workers reflect on decision to evacuate during Marshall Fire 5 years ago",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "cruise-passenger-health-monitoring",
+   "title": "Officials in Arizona, Georgia monitoring some hantavirus cruise ship passengers who have returned to US",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "yacht-fires-2026-review",
+   "title": "Alicante Marina Fire: Luxury Yacht Burns and Sinks",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "winter-storm-rescue",
+   "title": "Washington woman and her dogs rescued from car stuck in snow for 2 days",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "liverpool-police-appeal",
+   "title": "Call 999 if you see this man and woman",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "road-collision-pillion-rider",
+   "title": "Driver who killed father of 3 gets additional sentence for collision involving Premier Doug Ford",
+   "us": false
   }
  ],
  "morning_sent": true,

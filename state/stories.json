@@ -3058,19 +3058,20 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-23T18:27:31+00:00",
+  "brk_at": "2026-12-23T18:46:57+00:00",
   "brk_score": 40,
   "first_seen": "2026-12-23T14:52:38+00:00",
   "headlines": [
    "Some B.C. Ferries sailings cancelled amid ‘severe weather’ forecast",
-   "Ferry cancellations and highway warnings days before Christmas as snow and wind hits B.C."
+   "Ferry cancellations and highway warnings days before Christmas as snow and wind hits B.C.",
+   "Scottish ferry firm cancels 18 Christmas Eve and Boxing Day sailings due to staff sickness"
   ],
   "hot": null,
-  "last_seen": "2026-12-23T18:27:31+00:00",
+  "last_seen": "2026-12-23T18:46:57+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNN2tYWGIxWUhRT2lueVVwanp1dm9tRzBUQ3RLaHJLR0JrZ0VXei00amxiQ29La2o0NWMwR0VpNW4xM3NaenNCRnQ5VF9qemU2enI2cWVFWF93c21ZS2tGV2ppVHdNTExtS1hHOFB6M0xzZGdQa1RxbDRWTlljNnd4UXktRzhjX3B5NjZFZUdVSDhqbkdBdkc4Q0FDeW1FMTN2V1Z4YlNWYnhZQmlGM2RRUkczWkc1cXVMY2NIUzVB?oc=5",
-   "published": "2026-12-23T16:50:08+00:00",
-   "title": "Ferry cancellations and highway warnings days before Christmas as snow and wind hits B.C."
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQXQ3LXdJNThvemRGcGNpQUFXV0g4ckdHTy1aLTFtUFFBVEpwelhXZXNQeThJeTFSNzRFWC0wVUU0aFE2Zm5WMk1SaXl6YUh6TUNSMTQ2Zmpyd0ZXNUhJaVRhc3JJbGtSRzJxRTZfNmN6SWlEaVZfV205VjNDblhDcGVYMDhHTkVZbDJIaWFCczFTRUVIa2JKYmJBY9IBoAFBVV95cUxPcG1Wa2EtbkRYb0dIQUozbEkybFA0cUJ2OWRvVkowMDF2NW81bnUwRDVoSTRpY3ptRTdIZHN4cG5lX2xOOXJxZUVNWkFaODBrNEFlNzlfWHZhU3RyMGxySWMtZ2VDU2dUVzdUY2VLYm5LNEIyN09zOF9oa2VEcWkyTnpmVWFxVmUxMnFKN0RPc0lFNU10NDcwSVhQYXVsQ3dq?oc=5",
+   "published": "2026-12-23T18:24:00+00:00",
+   "title": "Scottish ferry firm cancels 18 Christmas Eve and Boxing Day sailings due to staff sickness"
   },
   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNN2tYWGIxWUhRT2lueVVwanp1dm9tRzBUQ3RLaHJLR0JrZ0VXei00amxiQ29La2o0NWMwR0VpNW4xM3NaenNCRnQ5VF9qemU2enI2cWVFWF93c21ZS2tGV2ppVHdNTExtS1hHOFB6M0xzZGdQa1RxbDRWTlljNnd4UXktRzhjX3B5NjZFZUdVSDhqbkdBdkc4Q0FDeW1FMTN2V1Z4YlNWYnhZQmlGM2RRUkczWkc1cXVMY2NIUzVB?oc=5",
   "names": [],
@@ -3080,11 +3081,17 @@
     "published": "2026-12-23T16:50:08+00:00",
     "source": "CTV News",
     "trade": false
+   },
+   {
+    "published": "2026-12-23T18:24:00+00:00",
+    "source": "Daily Record",
+    "trade": false
    }
   ],
   "score": 40,
   "sources": [
-   "CTV News"
+   "CTV News",
+   "Daily Record"
   ],
   "title": "Ferry cancellations and highway warnings days before Christmas as snow and wind hits B.C.",
   "topic": "BC Ferries weather cancellations",
@@ -9669,6 +9676,41 @@
   "topic": "Cruise passenger death",
   "us": true
  },
+ "cruise-passenger-health-monitoring": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-23T18:46:57+00:00",
+  "brk_score": 45,
+  "first_seen": "2026-12-23T18:46:57+00:00",
+  "headlines": [
+   "Officials in Arizona, Georgia monitoring some hantavirus cruise ship passengers who have returned to US"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-23T18:46:57+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNeFY0UEluMmNRVzc0a0NhZ25Cd19EMFAwNzI5NjZHZm13SXlla3VnQ0FfdmZ6X3BwcVRvbThMRTdFbjR0MXBEQ2Z5OXA0MkNuaUhvcVhlYWtTenlKUlRydTVWYU53NE1XaV9JejM5dVVzMkk0bUo4RlBQMHQwMlFpdDEzOXBBNzFxWVBqcng1c2pqSF9yU1R3RUhBaVJVdXU3RkxIUtIBqgFBVV95cUxQQnVZbl9jc0NZM3otVGpTclk1TXpJMGIyTm4wVHFOQ2hZSmktdzR4S1duNzc3QnBWLTRlbTFLVTNhaXhtcWptZXA5UWViVUwtc2d6QXNLNmxCZEhtMGdjMllHZUNRclJwb3F3SE03alFDWHlwbUxpTGJvTThqeWRycEdWTUNXMHRYSEpZeE9NQ1dlblhVYVZNQ05oWExuU0hrd1U0ci1oem9Wdw?oc=5",
+   "published": "2026-12-23T13:54:33+00:00",
+   "title": "Officials in Arizona, Georgia monitoring some hantavirus cruise ship passengers who have returned to US"
+  },
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNeFY0UEluMmNRVzc0a0NhZ25Cd19EMFAwNzI5NjZHZm13SXlla3VnQ0FfdmZ6X3BwcVRvbThMRTdFbjR0MXBEQ2Z5OXA0MkNuaUhvcVhlYWtTenlKUlRydTVWYU53NE1XaV9JejM5dVVzMkk0bUo4RlBQMHQwMlFpdDEzOXBBNzFxWVBqcng1c2pqSF9yU1R3RUhBaVJVdXU3RkxIUtIBqgFBVV95cUxQQnVZbl9jc0NZM3otVGpTclk1TXpJMGIyTm4wVHFOQ2hZSmktdzR4S1duNzc3QnBWLTRlbTFLVTNhaXhtcWptZXA5UWViVUwtc2d6QXNLNmxCZEhtMGdjMllHZUNRclJwb3F3SE03alFDWHlwbUxpTGJvTThqeWRycEdWTUNXMHRYSEpZeE9NQ1dlblhVYVZNQ05oWExuU0hrd1U0ci1oem9Wdw?oc=5",
+  "names": [],
+  "one_line": "Health officials are monitoring cruise ship passengers returning to the US for potential hantavirus exposure.",
+  "recent": [
+   {
+    "published": "2026-12-23T13:54:33+00:00",
+    "source": "ABC News - Breaking News, Latest News and Videos",
+    "trade": false
+   }
+  ],
+  "score": 45,
+  "sources": [
+   "ABC News - Breaking News, Latest News and Videos"
+  ],
+  "title": "Officials in Arizona, Georgia monitoring some hantavirus cruise ship passengers who have returned to US",
+  "topic": "Cruise passenger health monitoring",
+  "us": true
+ },
  "cruise-passenger-missing-search-suspended": {
   "alerted": null,
   "big_sent": false,
@@ -15013,6 +15055,33 @@
   "topic": "Halima ship sinking",
   "us": true
  },
+ "hamden-crash-investigation": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-23T18:46:57+00:00",
+  "headlines": [
+   "Hamden crime scene unit joins Whitney Avenue crash investigation"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-23T18:46:57+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVGNVYkVsRjlMODdIWGg0Z2R2WGpjckFfdjFqa0FlOEJKNHFzcTNCT2hPdmhqNjFMMF85RklYSlB0VG1qS3NpQ2J6Q0dhcC1VV0lrVUM0MDg2NVEtT1RBdUVKZFVkaUQteTF5R1pSemlldWR5WVJvdk8yVl9WUjdOMGxnanhYMXA3NVYxUlFXU09URGJfNkF2NEN3Qjh4dFo5eGVj0gGoAUFVX3lxTE9sUWFncmlNOXNsZE9ZRFdKQTNHdWREVDRWNDZaRzZZTVVCSGdJUG9jU19ZVkxLLWdhaUhTRF9OdVZJUXZ3SU12Q2p3aW1UUTRYMXFqUU9sLURoRUtKR1VWUGlqSk5HZ2Z1Wm5EQ2YtZ1hXaE83UGFxbjRaQ3VQd0FnYldxVUt4QWYxaFNwTkZlczlpOXdEZ0dvNW52M2dJOXJCUHR0UVpxZg?oc=5",
+   "published": "2026-12-22T19:52:49+00:00",
+   "title": "Hamden crime scene unit joins Whitney Avenue crash investigation"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVGNVYkVsRjlMODdIWGg0Z2R2WGpjckFfdjFqa0FlOEJKNHFzcTNCT2hPdmhqNjFMMF85RklYSlB0VG1qS3NpQ2J6Q0dhcC1VV0lrVUM0MDg2NVEtT1RBdUVKZFVkaUQteTF5R1pSemlldWR5WVJvdk8yVl9WUjdOMGxnanhYMXA3NVYxUlFXU09URGJfNkF2NEN3Qjh4dFo5eGVj0gGoAUFVX3lxTE9sUWFncmlNOXNsZE9ZRFdKQTNHdWREVDRWNDZaRzZZTVVCSGdJUG9jU19ZVkxLLWdhaUhTRF9OdVZJUXZ3SU12Q2p3aW1UUTRYMXFqUU9sLURoRUtKR1VWUGlqSk5HZ2Z1Wm5EQ2YtZ1hXaE83UGFxbjRaQ3VQd0FnYldxVUt4QWYxaFNwTkZlczlpOXdEZ0dvNW52M2dJOXJCUHR0UVpxZg?oc=5",
+  "names": [],
+  "one_line": "A crime scene unit is investigating a road crash on Whitney Avenue in Hamden.",
+  "recent": [],
+  "score": 10,
+  "sources": [
+   "WTNH.com"
+  ],
+  "title": "Hamden crime scene unit joins Whitney Avenue crash investigation",
+  "topic": "Hamden road crash",
+  "us": true
+ },
  "harbor-pilots-busy-port-feature": {
   "alerted": null,
   "big_sent": false,
@@ -19754,34 +19823,31 @@
   "first_seen": "2026-12-23T02:21:02+00:00",
   "headlines": [
    "Woman, child thrown from car in fatal Klang collision",
-   "Ambala highway accident: Three killed as car returning from Shimla gets crushed between trucks"
+   "Ambala highway accident: Three killed as car returning from Shimla gets crushed between trucks",
+   "Klang crash: Mother and one-year-old son die in hospital"
   ],
   "hot": null,
-  "last_seen": "2026-12-23T03:00:02+00:00",
+  "last_seen": "2026-12-23T18:46:57+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPcnlQMXE2cUh0d0hvNFd3NE54eV8yQVU4UDZTaFI0Y21faWo1ZGpZUXlyNHUxRS16MVV6NkhValFMWDVYOV80Q2JHOERCVkJnOElwdG40WUdCcjZaeGVxUWdQenlZTkNqR0JBXzJsWTZPT3JiQ3Z3QWlxZGZMdjRWQUVIY3d1bTd0TXFfWVJQam45ZmxNV0VaRWtMc1VBdTJmazNmVXAyTmk5cWdHV25yWE9DUjlaNFFpRHB2M1lLMUpTWG5HMi1ITFl6WmVpUW5VakN3LTVWUVlxOG92bWlCWnV30gHnAUFVX3lxTE84RFVHcW5QTXpkeF9OOG1BMGVUcERMU2otWVZUUHl5R0hPRmtHLTd2Y3UycWNaMGcwUG9rLWxsbVFWX2RJeEo0Q1FDRGNLOHFlOGo3RnF3Uk9wMlp5cWdnUWJZMHdiUExDN3YwOTF0cWRQeU00bFc1MTBGMFkwaWlYSmwyeFZrWHlqX1lKeEJGaHZsTWlFMWRFTFpnWGJwN19CV3psLWdFNXh2aUozTDJUWmhsd2Ztem5nTmF3MXlUOWlseXBEMGNPb0lUUjcxSkhxTXZxa0Rzc280Sl9Fa254Rlhzb1FmNA?oc=5",
-   "published": "2026-12-23T02:25:51+00:00",
-   "title": "Ambala highway accident: Three killed as car returning from Shimla gets crushed between trucks"
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOGZtdGpGbGJnQVM1NDNxdGJpdWt4MVlkekF6QUJPTzFXeWpNOVh1c1FTa3hoRFlnLXR2LXpkckZsM0pVXzFBLV9haHNRMlBrVWN1X3BySFVGMnBQeDc1bFl4ZlpKOHJQYUFfWU5YdUd2S0VITm01UXVYSXdZQkQwQ3cyMkVYaDhzckJodHRjUEp6Y09Sems1MXcyRVNDbW16aDFmclFKNmfSAa4BQVVfeXFMTWxfeEVDZ3JnMFU1MTh6R3NrX2dkOVJmOC1QMEhBUmw2M1g2dkZtSlVJVTdxcDdodDBrQm5wRFlPQ0hyU1R5cHF4WU41dWhWc1JTdGc4X1BsWWVOSVozQ0dGRDJIUnhVU3RMRkJwQUNYYmhLSmRzTEFjLU9ic25yQ0Vxek0yMERNYlRONno4V1RkX1REdjVSa2xDU3VBSnZxbkFHaEFTamhHck9mMDhB?oc=5",
+   "published": "2026-12-23T08:46:46+00:00",
+   "title": "Klang crash: Mother and one-year-old son die in hospital"
   },
   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcElZYWVLX2RyT1NDaUxXVGpsQ2FXVWViM21fRHB3c3VCd3hGQzBMOEJpaXh1dVpwdHVQZnZ6LThyRGJNbW1nZUduWDJqRlVFNU5DYXdZZXFvVnhBU1Y4QU5Fb1NjTlgwblRQYUtmZE9UZkNKbnFRSmVzaFZlaWRPU3lqQXEzcjNYLUFfSmEtMUhxQ3BpcW94dg?oc=5",
   "names": [],
   "one_line": "A woman and child were ejected from a vehicle in a fatal collision in Klang.",
   "recent": [
    {
-    "published": "2026-12-23T01:45:58+00:00",
-    "source": "Newswav",
-    "trade": false
-   },
-   {
-    "published": "2026-12-23T02:25:51+00:00",
-    "source": "India TV News",
+    "published": "2026-12-23T08:46:46+00:00",
+    "source": "NST Online",
     "trade": false
    }
   ],
   "score": 15,
   "sources": [
    "Newswav",
-   "India TV News"
+   "India TV News",
+   "NST Online"
   ],
   "title": "Woman, child thrown from car in fatal Klang collision",
   "topic": "Fatal road collision",
@@ -21409,14 +21475,15 @@
   "headlines": [
    "Police appeal after report of sexual touching at Liverpool hotel event",
    "Police raid Burscough warehouse after 'suspicious cabling' spotted",
-   "Dangerous man jailed for life after being caught by his own messages"
+   "Dangerous man jailed for life after being caught by his own messages",
+   "Call 999 if you see this man and woman"
   ],
   "hot": null,
-  "last_seen": "2026-12-23T16:00:58+00:00",
+  "last_seen": "2026-12-23T18:46:57+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRnM4a1doQUZrMVJYXzdKbU5keFctamFiZnZTcjZHakhVV3lNR25uYXlQNnF0UWJWa0lUSDBCSDRidFdhaWFWOVd1QmFxSDU1TklkVkEtMmFuMzgtcjdRaDhDTGVscUJRelZGaGo0Q05ZbFpDRG1DNTd0aVA3THp6dDhnTFp5WndUZzhlUm5MTnZveGJrVDBZ0gGcAUFVX3lxTFBFZElLQzkzbEVsM21WZ0xwamh4cUJ2REtNQ3lBOGhKUEZFMWYyNGZMUV93eXJvSi1nZGNsTWFRSkNaUkY5SW94NVRXaDJGc0pOWGhfQ2hBX2I5RWJtYTV3VWJiSDNadTBVVmFPRHo1SW9uMEhRdnNwa2ZuMHl0RllkY2tmc3RaNVNBQ3JZYWlYVWQ0X3V0WWJUSm56Yg?oc=5",
-   "published": "2026-12-23T15:36:00+00:00",
-   "title": "Dangerous man jailed for life after being caught by his own messages"
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMjBla2cyYjRxY3pXdXZnZ21hbjZFR245czNtU1k1WVo4Xy1iOHgwZDJyY3ltNU9fRlNWRUtxRDgzLVhNang4Rlk5Zl9ZTXNuQ3A5OWl1N0pkdGU2TVhDSjJhQUdyRjIyR3p2bmtGNXB3a0xxaTJ2WWNJd0wxbExObzlDOEMzYlVt0gGOAUFVX3lxTFBqVlF2clVHb1RGc2RrLUhvYmVaVjUtSEhaXzRFZ1VKNGRCS1d5YlBKT2FHNFJTU2JWZlJRVlloMDFYRzNLczFxSTJsYVd2YWY1WmU1RTRrUTJ5LWxMLVEwZkE2bU03RU9mVTl2TnpxeUc2dXNOdjQ3c2YtZnAzbl83TmdvUUFxM19TSWFvcWc?oc=5",
+   "published": "2026-12-23T16:24:00+00:00",
+   "title": "Call 999 if you see this man and woman"
   },
   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdnd6MTRBT0ZkNF9kNlNrd01SNThRUUhMQ0F4aTd2dFpHSFpjbUJPZklwYXRxcWhSOS1fd2daTWtJUjgxRDN4N0dHLXBVRzR2N1lZMXp5N0dkRmczWEVBLW1jSHJidE9zR1ljb2VTVF9lVVNKTHIyMl9HZzJ6NjkwdVlPa1h0bmJmQ1RkcDJqRWJQTmpiTmdZc2I3N1VFUlnSAaQBQVVfeXFMTTdwaWxCeHJnd1ZOR3NUQmVxNzRLR3V1YWpzQWQ0N0dtUGVWMHBiZmkzRzV4aFBSTEo2OFpPWjROVlBWdzd3MTVOekZUYlAxWmhyVFJwVVFhYWUwLWs5cnhXS0h5c0VtcFRqTGNZMDE0eVNvb1ZXcGptc1laMURQdjZFTldEd0Q0bzhlQkRGZDRtSUhHZ3BPdWI5VF9BOTdNM2FyUDE?oc=5",
   "names": [],
@@ -21429,6 +21496,11 @@
    },
    {
     "published": "2026-12-23T15:36:00+00:00",
+    "source": "Liverpool Echo",
+    "trade": false
+   },
+   {
+    "published": "2026-12-23T16:24:00+00:00",
     "source": "Liverpool Echo",
     "trade": false
    }
@@ -21648,34 +21720,29 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-23T12:45:38+00:00",
+  "brk_at": "2026-12-23T18:46:57+00:00",
   "brk_score": 10,
   "eff": 10,
   "first_seen": "2026-12-23T02:21:02+00:00",
   "headlines": [
-   "Dog Found Dead in Cave Spring House Fire",
-   "70-year-old man with chest pain and breathing trouble, Rome GA",
    "Medical response near Northside Drive in Atlanta, Atlanta GA",
    "Woman age 60 experiences chest pain near Albany, Albany NY",
    "One person killed, multiple injured after tornado tears through Jasper County",
-   "A tornado hit southern Jasper County Tuesday evening, causing multiple injuries and major damage"
+   "A tornado hit southern Jasper County Tuesday evening, causing multiple injuries and major damage",
+   "25-year-old man taken to hospital from Franklin & Ferry, Albany NY",
+   "Medical transport at Lower Boones Ferry Road in Tigard, Tigard OR"
   ],
   "hot": null,
-  "last_seen": "2026-12-23T12:45:38+00:00",
+  "last_seen": "2026-12-23T18:46:57+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRGdYWFRzMjFDa2o2Y0JJQ3RiOUxmYlZqeDl3SlY0czloTGMtLUFuVVpQV2dqdktBcWZIdGNVc21CaUVULVdRQ1hkTVNqcVlTY09xbFJiQWpHNS1EQ250V0Y2akJRcUxWRjFLZXRmc2tYRVNUNXpDaWEyN2JZUjd2b3l2S1plMjZRdkx6Q2doN0UxQzFnc3laeERZNklLWTM5SnlKS2V5NXZPLWgzdUJWbU54ZzBOTGw1?oc=5",
-   "published": "2026-12-23T07:45:11+00:00",
-   "title": "Medical response near Northside Drive in Atlanta, Atlanta GA"
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOcktkSHdsMG1lT2xHMTY2cUJJLWRXNzlQazVXY3pfS3k0a09fUWtoeVhsVnRqUHhyWGtNVEdPMEVsZGs3QXRaWlpiTDBGZ0txWkV1OFhSNFM5Ry1yc19uTlBlUlF2MjJuUm9hNVoyLXJ0RTlvTHRsSmMzQjlYaFRzMUJpWm1MSnBLanRab3NaZUFVZmU2TmFvMWJUc3Y1ZERKSFhlV2VCOTJGR2lvYnNXYkRhNTkwXzc0SEFJRVBwVkFXdktYcWM0Qzg0Y1JrS28?oc=5",
+   "published": "2026-12-23T12:37:11+00:00",
+   "title": "25-year-old man taken to hospital from Franklin & Ferry, Albany NY"
   },
   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNb2Y5MnFxaWthSVFNUVljVUJoanJSZ3FKNlBxWDduT3lQbUJFX3c1TGg4MmtxQkRNcEFPMHI3M01mZV8wWUhxQ2sxLThDcVBzTXVzdkNaV1FwcV9iazg0bVE2alFtNWZnd1ltT0dTLVZGM052V3dVYWZhMXhtenNJWFZ2RktxZUxxNy1KSF83bS1JblBTOE1KS0EwU0hyV2tvcW5RcjVWbldFR1JicVJhU2kyS2Z2ck9KZEdFRE9B?oc=5",
   "names": [],
   "one_line": "A 55-year-old man suffered a diabetic emergency in Albany, New York.",
   "recent": [
-   {
-    "published": "2026-12-23T02:57:22+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   },
    {
     "published": "2026-12-23T07:45:11+00:00",
     "source": "NewsBreak: Local News & Alerts",
@@ -21687,12 +21754,7 @@
     "trade": false
    },
    {
-    "published": "2026-12-23T04:21:57+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   },
-   {
-    "published": "2026-12-23T05:40:52+00:00",
+    "published": "2026-12-23T12:37:11+00:00",
     "source": "NewsBreak: Local News & Alerts",
     "trade": false
    }
@@ -22833,6 +22895,33 @@
   "topic": "Marseille Fos shore power drydock",
   "us": false
  },
+ "marshall-fire-anniversary": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-23T18:46:57+00:00",
+  "headlines": [
+   "Hospital workers reflect on decision to evacuate during Marshall Fire 5 years ago"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-23T18:46:57+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOOWF4NkV1QWMyN0VvMGJrd2JUQ3Zud3QzcS1TUlpxQ2dCS0Z3dHpVTUx3SUhESjgtdFBwc09uakExMGh3Z0s5a085clFrSVhVdW1aLVh1eGVRWHcybGU3dmhaZnVDdEVNaFFDaFBGamxRd2ZQY0RsNUR0bTRESmRkR3FxT00yQlk1TzZUckhRWjRZQ1dsZGRiSEJJeUt1cTRZdFlQUVhMZ2xYcS1qSWNrRldrV2hTQ2EyTWxfZ1J4Y2Iwbkh0cTlaV1Qzd1lTcnc?oc=5",
+   "published": "2026-12-23T05:44:47+00:00",
+   "title": "Hospital workers reflect on decision to evacuate during Marshall Fire 5 years ago"
+  },
+  "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOOWF4NkV1QWMyN0VvMGJrd2JUQ3Zud3QzcS1TUlpxQ2dCS0Z3dHpVTUx3SUhESjgtdFBwc09uakExMGh3Z0s5a085clFrSVhVdW1aLVh1eGVRWHcybGU3dmhaZnVDdEVNaFFDaFBGamxRd2ZQY0RsNUR0bTRESmRkR3FxT00yQlk1TzZUckhRWjRZQ1dsZGRiSEJJeUt1cTRZdFlQUVhMZ2xYcS1qSWNrRldrV2hTQ2EyTWxfZ1J4Y2Iwbkh0cTlaV1Qzd1lTcnc?oc=5",
+  "names": [],
+  "one_line": "Hospital workers reflect on the evacuation process during the Marshall Fire five years ago.",
+  "recent": [],
+  "score": 10,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Hospital workers reflect on decision to evacuate during Marshall Fire 5 years ago",
+  "topic": "Marshall Fire anniversary",
+  "us": true
+ },
  "mask-architects-siren-g70": {
   "alerted": null,
   "big_sent": false,
@@ -23265,6 +23354,39 @@
   "title": "NTSB report offers new details on deadly helicopter collision near McMinnville",
   "topic": "Helicopter collision NTSB report",
   "us": true
+ },
+ "medak-tractor-accident": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-23T18:46:57+00:00",
+  "headlines": [
+   "Medak Tractor Accident: Seven-Year-Old Boy Dies"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-23T18:46:57+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9QZ1g0cmlYTk5iUS1uR0ozUUpXakNKdEYyX3FjSmd4ZjhCODVjMUdkUmV2V3NlS1BES2NEYmxGTVVJejljd0JRMFN6WmJteVpHcVQ1MXNGODZ4Y3hLVi1xdWc1N0xQeHAxTDcwTXJ5QWtDVzNZY0p3?oc=5",
+   "published": "2026-12-23T12:45:00+00:00",
+   "title": "Medak Tractor Accident: Seven-Year-Old Boy Dies"
+  },
+  "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9QZ1g0cmlYTk5iUS1uR0ozUUpXakNKdEYyX3FjSmd4ZjhCODVjMUdkUmV2V3NlS1BES2NEYmxGTVVJejljd0JRMFN6WmJteVpHcVQ1MXNGODZ4Y3hLVi1xdWc1N0xQeHAxTDcwTXJ5QWtDVzNZY0p3?oc=5",
+  "names": [],
+  "one_line": "A seven-year-old boy died in a tractor accident in Medak.",
+  "recent": [
+   {
+    "published": "2026-12-23T12:45:00+00:00",
+    "source": "INDToday",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "INDToday"
+  ],
+  "title": "Medak Tractor Accident: Seven-Year-Old Boy Dies",
+  "topic": "Tractor accident death",
+  "us": false
  },
  "mediterranean-migrant-boat-rescue-dec-2026": {
   "alerted": null,
@@ -30848,10 +30970,11 @@
   "headlines": [
    "Woman pillion rider dies in collision with a truck, male rider found dead on railway track",
    "Pillion rider killed in tanker crash in Mangaluru, youth ends life",
-   "Assam: 19-year-old killed in collision between oil tanker, motorcycle on NH-306"
+   "Assam: 19-year-old killed in collision between oil tanker, motorcycle on NH-306",
+   "Driver who killed father of 3 gets additional sentence for collision involving Premier Doug Ford"
   ],
   "hot": null,
-  "last_seen": "2026-12-23T15:24:05+00:00",
+  "last_seen": "2026-12-23T18:46:57+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOeUNSZnZJTjZSTV9lNHJTMl91R0wxdE0zWHVEY3NZUk45Umk5b25JOWlyWkI1R0NZeW9QT3k4SDVrMV9EYm1vajlGWkRkWjhCUVVCUEhrcTU1RFlmaWE5RjREeDYzdGswLXZaZnFLMFVyb0JESWR0MHgtTnZGOEduUXJidU5JMjIwYXVjdHRrbTRDMTQxdzBNakg4MDJMbzMzSVlkay1Cb3BTeGxTOGFmOUo2M2o2N3BwZTFwWjFoeVFmVXY4eWpEOVgtUU92emM?oc=5",
    "published": "2026-12-23T15:10:13+00:00",
@@ -30881,7 +31004,8 @@
   "sources": [
    "The Hindu",
    "Deccan Herald",
-   "India Today NE"
+   "India Today NE",
+   "CTV News"
   ],
   "title": "Pillion rider killed in tanker crash in Mangaluru, youth ends life",
   "topic": "Road collision death",
@@ -40326,6 +40450,41 @@
   "topic": "WinGD and Mitsui engine agreement",
   "us": false
  },
+ "winter-storm-rescue": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-23T18:46:57+00:00",
+  "brk_score": 30,
+  "first_seen": "2026-12-23T18:46:57+00:00",
+  "headlines": [
+   "Washington woman and her dogs rescued from car stuck in snow for 2 days"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-23T18:46:57+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE42Y1V4RWFOdGdySnBRNWVWTk5RR196a3pzUVB3c1hsdGxjZFVISHBjd1Z5aFNxNnFjNzFObDVIcmo3Z0lYYzBET2JzdWxiMmZMVU96a0lPUUJpMGRSa2lFVWg1M2xyR1lhelo4dzI4NUhLWHZ3NU9z?oc=5",
+   "published": "2026-12-23T18:40:35+00:00",
+   "title": "Washington woman and her dogs rescued from car stuck in snow for 2 days"
+  },
+  "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE42Y1V4RWFOdGdySnBRNWVWTk5RR196a3pzUVB3c1hsdGxjZFVISHBjd1Z5aFNxNnFjNzFObDVIcmo3Z0lYYzBET2JzdWxiMmZMVU96a0lPUUJpMGRSa2lFVWg1M2xyR1lhelo4dzI4NUhLWHZ3NU9z?oc=5",
+  "names": [],
+  "one_line": "A woman and her dogs were rescued after being trapped in their car by snow for two days in Washington state.",
+  "recent": [
+   {
+    "published": "2026-12-23T18:40:35+00:00",
+    "source": "CBS News",
+    "trade": false
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "CBS News"
+  ],
+  "title": "Washington woman and her dogs rescued from car stuck in snow for 2 days",
+  "topic": "Winter storm rescue",
+  "us": true
+ },
  "wirral-collision-fraud-sentencing": {
   "alerted": null,
   "big_sent": false,
@@ -40801,34 +40960,38 @@
  "yacht-fires-2026-review": {
   "alerted": null,
   "big_sent": false,
-  "breaking": false,
+  "breaking": true,
+  "brk_at": "2026-12-23T18:46:57+00:00",
+  "brk_score": 55,
   "eff": 30,
   "first_seen": "2026-12-22T18:22:22+00:00",
   "headlines": [
-   "The worst yacht fires and incidents of 2026"
+   "The worst yacht fires and incidents of 2026",
+   "Alicante Marina Fire: Luxury Yacht Burns and Sinks"
   ],
   "hot": null,
-  "last_seen": "2026-12-22T18:22:22+00:00",
+  "last_seen": "2026-12-23T18:46:57+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQamp3UTEzVXNWYjBiQllvYjVIeDZLSE1aTWZsT0U4R0I3UVhMY1ZhZHZSS0dNeEJOZ240T2NfOTNGVWlxOUpZZzQ1ckZNNTZWOU9oSUdaWUYtQWN2a1pUVDZjN3ZiZGFxZGU4VXBiYWtnYVEydDRDWGktS0RBZTVvMEt4eXhtZW8tTk0zTFJTX29LbFVrY2hNUWlubC1yOGNMeDBn?oc=5",
-   "published": "2026-12-22T17:41:24+00:00",
-   "title": "The worst yacht fires and incidents of 2026"
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBzOTN5eDdMVXBGSWQySlVnSXJjdUZjRzNtU2V5TEdjT0pXc1VfYzBFaG85eXNlcTJpNlZuTk9BSERFYWcyeHZSdWxRZWNWOTZkeUhTcjhXazdhUl80dU5aM2JmQWZib0VNblo2WUxlMmNOY1E?oc=5",
+   "published": "2026-12-23T18:00:00+00:00",
+   "title": "Alicante Marina Fire: Luxury Yacht Burns and Sinks"
   },
-  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQamp3UTEzVXNWYjBiQllvYjVIeDZLSE1aTWZsT0U4R0I3UVhMY1ZhZHZSS0dNeEJOZ240T2NfOTNGVWlxOUpZZzQ1ckZNNTZWOU9oSUdaWUYtQWN2a1pUVDZjN3ZiZGFxZGU4VXBiYWtnYVEydDRDWGktS0RBZTVvMEt4eXhtZW8tTk0zTFJTX29LbFVrY2hNUWlubC1yOGNMeDBn?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBzOTN5eDdMVXBGSWQySlVnSXJjdUZjRzNtU2V5TEdjT0pXc1VfYzBFaG85eXNlcTJpNlZuTk9BSERFYWcyeHZSdWxRZWNWOTZkeUhTcjhXazdhUl80dU5aM2JmQWZib0VNblo2WUxlMmNOY1E?oc=5",
   "names": [],
-  "one_line": "A review of the most significant yacht fires and maritime incidents that occurred throughout 2026.",
+  "one_line": "A luxury yacht caught fire and sank at a marina in Alicante.",
   "recent": [
    {
-    "published": "2026-12-22T17:41:24+00:00",
-    "source": "BOAT International",
+    "published": "2026-12-23T18:00:00+00:00",
+    "source": "JFeed",
     "trade": false
    }
   ],
-  "score": 30,
+  "score": 55,
   "sources": [
-   "BOAT International"
+   "BOAT International",
+   "JFeed"
   ],
-  "title": "The worst yacht fires and incidents of 2026",
+  "title": "Alicante Marina Fire: Luxury Yacht Burns and Sinks",
   "topic": "2026 yacht fires review",
   "us": false
  },
