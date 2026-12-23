@@ -1,5 +1,5 @@
 {
- "ai_calls": 147,
+ "ai_calls": 148,
  "alerts": [],
  "blocked": [
   {
@@ -171,6 +171,26 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "US Navy’s Trident II D5 Missile Passes 200 Successful Test Launches"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "LPG Tanker With 5 Indian Seafarers Hit By Projectile In Strait Of Hormuz"
+  },
+  {
+   "conf": 90,
+   "reason": "Military threat and geopolitical tension",
+   "title": "North Korea Says All of Japan Could Become Its Target Over Military Buildup"
+  },
+  {
+   "conf": 80,
+   "reason": "Attack on commercial vessel in conflict-prone region",
+   "title": "Nakilat Assessing Damage After LNG Carrier Gets Hit in Arabian Gulf"
+  },
+  {
+   "conf": 100,
+   "reason": "Military strike on cargo ship in conflict zone",
+   "title": "US Warplane Disables Panama-Flagged Cargo Ship In Gulf Of Oman Over Iran Blockade"
   }
  ],
  "items": [
@@ -1012,6 +1032,48 @@
    "score": 35,
    "story": "bangladesh-cigarette-smuggling-arrest",
    "title": "BCG seizes 150,000 yaba tablets, foreign liquor in Teknaf",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "local-medical-emergency",
+   "title": "One person killed, multiple injured after tornado tears through Jasper County",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "aviation-accident-report",
+   "title": "NTSB final report: Helicopter hit power line before Alton fatal crash",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "history-trivia-list",
+   "title": "Great Ships Through Time: Testaments to Industry Endeavor",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "maritime-safety-lessons",
+   "title": "Lessons learned: Hands-free does not mean distraction-free",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "pacific-coast-towns",
+   "title": "St. Kitts welcomes 12,060 cruise passengers as four ships dock at Port Zante",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "msc-baltic-iii-salvage",
+   "title": "Canada Pauses MSC Baltic III Wreck Removal For Winter With 88% Of Ship Already Removed",
    "us": false
   }
  ],
