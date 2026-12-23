@@ -1,11 +1,11 @@
-# News board — Wed 23 Dec 11:20 Vilnius
+# News board — Wed 23 Dec 11:50 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## ANIMALS
 - **63** 🇺🇸 **New Mexico dog attack** — A 49-year-old doctor was mauled to death by a pack of feral dogs while on a morning run in New Mexico.
   - Angle: Rural doctor mauled to death by pack of wild dogs in New Mexico · Show: victim photo
-  - 5 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMirAFBVV95cUxNU2pQTi1XOTdBYnk1TFoyMEJGbDBfNGVTTnNlT1FQQkE1eW1zOWlPRlVPeWhyMFFERkRfYi1WTnBQYjBpb2I2UWFTRFdRQmNkSEswZ05FYlc5RzB3dEQ2bjZ0dlRRbWNjZU9oYi1jdHRmVkxsTHlmVkljYlc5RDJ4dEFGeDg4RkVSZENkbVNYNy1NNno0cDFGLU9USktzdVRSaGhNVWQ2ZkhqbVRq?oc=5)
+  - 5 outlets · first report 37 h ago · [news](https://news.google.com/rss/articles/CBMirAFBVV95cUxNU2pQTi1XOTdBYnk1TFoyMEJGbDBfNGVTTnNlT1FQQkE1eW1zOWlPRlVPeWhyMFFERkRfYi1WTnBQYjBpb2I2UWFTRFdRQmNkSEswZ05FYlc5RzB3dEQ2bjZ0dlRRbWNjZU9oYi1jdHRmVkxsTHlmVkljYlc5RDJ4dEFGeDg4RkVSZENkbVNYNy1NNno0cDFGLU9USktzdVRSaGhNVWQ2ZkhqbVRq?oc=5)
 - **57** 🇺🇸 **Navajo Nation doctor killed by feral dogs** — The FBI confirmed that the mysterious death of a beloved doctor on the Navajo Nation was caused by an attack by feral dogs.
   - Angle: FBI confirms feral dogs caused mysterious death of beloved doctor on the Navajo Nation · Show: FBI and tribal police scene photos · Next: Tribal stray animal control policy hearing
   - 4 outlets · first report 41 h ago · [news](https://news.google.com/rss/articles/CBMioAFBVV95cUxOdXRxZDFDYUFwUkJjQTJHcHJBVVJ0Qm9NLVI0VmRHYVBTaWFFaE8weG1DbldyeGlLRWlvTlhSdWtfT0hTZ1NKVC1RRkhSTWFxdkhqc1RESm5neGtHUFNTdFMxUUF1dG1yUFNNalYxVldJWXZfbUNIdFhhWmMzSUotUTgyMFp3WElEMVBVcjJQS2xUREtoMjZXdFZCY3Y0LUxq?oc=5)
@@ -20,10 +20,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 19 outlets · first report 40 h ago · [news](https://news.google.com/rss/articles/CBMingFBVV95cUxNNFFrSi1fVV9rMmNrdXZsVXRzdERyejlRcWlJT0Zzcm5WZmtmNmJjMURrUFNVNWhlUHFFRkZaelVOZ18zMURvMHRvcUNIcGdMVW9sbEN0dlRyMlBHM3ZGc1Z5cGFEb3VzMXhKaGd5MVJCSURST1M2OGNKbURFTTY4endteWNQQ0FOSmJHREJSVFhJZWVpQmpXMEZzRlVEQQ?oc=5)
 - **45** 🇺🇸 **Navajo Nation doctor death sparks dog concerns** — The death of a beloved doctor on the Navajo Nation renews community concerns regarding dangerous stray dogs.
   - Angle: Death of Beloved Doctor on the Navajo Nation Spurs Fresh Concerns About Stray Dogs · Show: Photos of community and memorial
-  - 2 outlets · first report 37 h ago · [news](https://news.google.com/rss/articles/CBMioAFBVV95cUxOdXRxZDFDYUFwUkJjQTJHcHJBVVJ0Qm9NLVI0VmRHYVBTaWFFaE8weG1DbldyeGlLRWlvTlhSdWtfT0hTZ1NKVC1RRkhSTWFxdkhqc1RESm5neGtHUFNTdFMxUUF1dG1yUFNNalYxVldJWXZfbUNIdFhhWmMzSUotUTgyMFp3WElEMVBVcjJQS2xUREtoMjZXdFZCY3Y0LUxq?oc=5)
+  - 2 outlets · first report 38 h ago · [news](https://news.google.com/rss/articles/CBMioAFBVV95cUxOdXRxZDFDYUFwUkJjQTJHcHJBVVJ0Qm9NLVI0VmRHYVBTaWFFaE8weG1DbldyeGlLRWlvTlhSdWtfT0hTZ1NKVC1RRkhSTWFxdkhqc1RESm5neGtHUFNTdFMxUUF1dG1yUFNNalYxVldJWXZfbUNIdFhhWmMzSUotUTgyMFp3WElEMVBVcjJQS2xUREtoMjZXdFZCY3Y0LUxq?oc=5)
 - **45** **Polar bears come ashore in Iceland killed** — Two polar bears came ashore in Iceland where one was killed by police while the search for the other continued.
   - Angle: 2 polar bears come ashore in Iceland; cub killed by police as search continues for adult · Show: polar bear photos in Iceland
   - 3 outlets · first report 42 h ago · [news](https://www.cbsnews.com/news/polar-bears-killed-iceland-likely-mother-cub/)
-- **41** 📹 **Iceland polar bear culling** — Icelandic authorities killed a mother polar bear and her cub after they came ashore, citing public safety concerns.
-  - Angle: Two polar bears killed in Iceland after rare sighting · Show: polar bear photos
-  - 28 outlets · first report 41 h ago · [news](https://news.google.com/rss/articles/CBMiogFBVV95cUxPWkVPYUxpMWExd3h3ZlZXeFFpYnVidTBLZWFBZjZOU0xVLXVodmxtUkp1VnFlWWxYWWVFV2VmUWcybWVkeHlzbkFWLXQySlU2a0c0MnFUM016WGFXbWM5Z01xVmpPdlJXdG5NcVlTUy1iS2YyNjJqMDNkcW55RlZDcmpNZlgwSXdnMUdVeVZEYTJIdnFHemphX3hneEFUWElwOEE?oc=5)
