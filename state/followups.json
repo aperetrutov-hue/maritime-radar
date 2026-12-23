@@ -717,11 +717,11 @@
   "first": "2026-12-19T00:50:17+00:00",
   "last_check": "2026-12-21T18:24:15+00:00",
   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPRC1ZNXZONzZ2X2VTb3ZVUUVBUEwxU1p1d015Tnc4bG5TZFhrcFlyMFJFbDgyNjN2ajNqaTNoODJhMTN6aW55MXJHakJMall4Mjdjd3IyX2ZpYTlZaFNkblQ5aGFrOS11eHphRzZ0UXI3a3AxWjEzMjZzMEIzWXB0RGt6NlJSRUlDOGIyZEZpMTZlLUREUm4wSDgyVENYVm4zQVUxSDZBTUt0LThfRFZpcUhzUjRFd1NBZlNFX0FIWDIzVDl2X05seWQwSnVhTHp0YzFGQWJDT3pkb2Y0Zk5mUUdWZGFnbjNqN0sxX3BMRkfSAfYBQVVfeXFMUGp2clFDUEpnXzlZTkQ4dGdtYWZxT09PaUJoa3FVMmpEY1Z2NlI3elpRaUxiYXZnWnJtVmZ0VVMzY1RLc3EtOVV2czVpOTBSd1loMnFQS3pVN1pPNFNmVzl1VDVaTm9MNjlLbmI1eVhfMXVGRGxLcmhMQUR3bkhBcEZIc0c2cjBiT3lXNVFUS1pULTUzbm43MFM2bG1zbDNKdkUxb0FvVjRHRE1TLTJ4N1BSR2RuSWl2VzVkZ0xrWUk2MS01anBJV2RlaTBmelZZRk43V0FtekMtSkhEZ01KbnNVUURxU0c0NFhmQWUxdk5oV2VoYnVB?oc=5",
-  "next": "final rescue report",
-  "next_date": "2027-01-05",
+  "next": "final rescue completion",
+  "next_date": "2026-12-25",
   "niche": "ENG",
-  "one_line": "Rescue operations at the Asansol coal mine continue under hazardous conditions, with 36 bodies recovered so far.",
-  "topic": "Asansol Chinakuri coal mine disaster",
+  "one_line": "Rescue operations continue at the Asansol coal mine in India, where 36 bodies have been identified.",
+  "topic": "Asansol coal mine disaster",
   "waves": [
    {
     "at": "2026-12-20T05:08:48+00:00",
@@ -3138,6 +3138,7 @@
  "christmas-eve-storm": {
   "added": "2026-12-23T14:42:54+00:00",
   "aka": [
+   "christmas-eve-storm-nj",
    "nj-christmas-storm-emergency",
    "nj-state-of-emergency-storm"
   ],
@@ -3220,14 +3221,24 @@
  "christmas-week-storm-holiday-travel-disruption": {
   "added": "2026-12-21T17:25:51+00:00",
   "first": "2026-12-21T04:10:24+00:00",
-  "last_check": "2026-12-21T17:55:04+00:00",
+  "last_check": "2026-12-23T18:17:28+00:00",
   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQ2Z4aEZKYkt0TVE0UXdXTUdSRUM1aDZpSVJ6ZEVPdlNwVWl1M2p1dk9JWXBiRUZWandfWkVlVm1OdmJRbEw1bS0zU1h6UnMwZmhuQ1VLMUh3YXZ1QnhZTFExN1hFVE16ZmRkcklWNHo1dklFSF9JZHdlSUo4MmVxckF2Z3VJc0lvOFhV?oc=5",
-  "next": "Flight delay and cancellation tracker",
-  "next_date": "2026-12-22",
+  "next": "Widespread flight cancellations and power outage reports",
+  "next_date": "2026-12-24",
   "niche": "WEATHER",
   "one_line": "Airports across Detroit, Austin, and the nation prepared for massive holiday travel rushes as a major Christmas week storm threatened disruptions.",
   "topic": "Christmas week storm holiday travel",
-  "waves": []
+  "waves": [
+   {
+    "at": "2026-12-23T18:17:28+00:00",
+    "headline": "Winter storm threatens holiday travel across U.S. ahead of Christmas. Maps show latest forecast.",
+    "kind": "other",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE43bUZieVhwRVJwRmJseGRHLTFDSXlvNW5pVnRoS3RaUndEUFdWcjR0ZEIwRVZSUWp6Rmh6Qjdib3RraFRHNWx1TXpxT3p1NHlucE8yVTJYOWxMLUhtbXo0RHkxNEp5WE5YNUJ4RmozLWNJdUZjSkdTSmxybw?oc=5",
+    "outlets": 8,
+    "size": 6,
+    "what": "New Jersey has officially declared a state of emergency in anticipation of the severe Christmas week storm."
+   }
+  ]
  },
  "christmas-week-storm-northern-us": {
   "added": "2026-12-20T18:53:58+00:00",
@@ -3439,7 +3450,7 @@
   "next": "memorial service details",
   "next_date": "2026-12-30",
   "niche": "CELEB",
-  "one_line": "Hollywood legend Clint Eastwood has passed away at the age of 96.",
+  "one_line": "Hollywood icon Clint Eastwood has passed away at the age of 96.",
   "topic": "Clint Eastwood death",
   "waves": [
    {
@@ -6322,6 +6333,16 @@
   "topic": "Christmas week winter storm holiday travel disruption",
   "waves": []
  },
+ "holiday-travel-storm": {
+  "added": "2026-12-23T18:17:28+00:00",
+  "first": "2026-12-22T18:22:53+00:00",
+  "last_check": "2026-12-23T18:17:28+00:00",
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSGhDYmF0TmtfV2NGOUxQMDdRenp6cVVONUFEUVZLX1kzak53b3R2UG93WWFfdm5sX19TbzAxY3FtMDR6VE9raENTbmlIXzJQM0tFWU5PMnpuTWRXbHctdzBnZ05Wdk1NckpBSWFDTHJieEE2UHRjMjJfRUVEYnQ3SG93blRyUExfMW9YV3lDSTBIdXA0RGhSb2pvUTV5YmUyVlhYdk1JQzNuRUY1VjNXUERqVUE?oc=5",
+  "niche": "WEATHER",
+  "one_line": "",
+  "topic": "holiday-travel-storm",
+  "waves": []
+ },
  "horn-island-family-fishing-plane-crash": {
   "added": "2026-12-19T19:53:04+00:00",
   "first": "2026-12-18T20:40:12+00:00",
@@ -6584,7 +6605,7 @@
  "i64-afton-mountain-rockslide": {
   "added": "2026-12-18T13:35:33+00:00",
   "first": "2026-12-17T15:32:48+00:00",
-  "last_check": "2026-12-21T17:55:04+00:00",
+  "last_check": "2026-12-23T18:17:28+00:00",
   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOOEJvOTgyQ3p3N0RHODlrQV92UXFKRUpfbk9Oay16Vk00OU1sRHk4Q2RzMF9xaDRrOFlibzl1X1JSdGxkZC1ybldSRlVtNzFaaVZDenRzTG96MzhZZjF4ajVuTC0taDQ2MzdDVEROc0lMOWdtcVJJQ0Mta1BucVRLUFoxSk03ODZMVkNIX0lWZHNwalU2R2pSNTRCMXJtTlBRUC1MUVZUb01iSTluQmx5ZXhPOXhjd284eUpZa3Q3VHc5V05BVTZv?oc=5",
   "next": "Interstate reopening schedule",
   "next_date": "2026-12-25",
@@ -7425,7 +7446,7 @@
  "laguardia-controllers-suspended-runway-collision": {
   "added": "2026-12-18T13:06:22+00:00",
   "first": "2026-12-17T23:38:00+00:00",
-  "last_check": "2026-12-21T17:55:04+00:00",
+  "last_check": "2026-12-23T18:17:28+00:00",
   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVHpIV2lDMS1ZeWZVV0hlSGl6eHQ1RlNmVU15OFRiNHpfZW9qTWNwa0hfdDFLYTRzYUlHcGR3RlZGYXJZU2tzNy1oSVlpekF0YWNKZDhlRC1CcmJrd2YzVGNaUFZERG52Z3YzUnZ0OEpiWlk2cVY2T25lUzVQMGVmdWpkcGNMakN0MzVXeDFzV3M3QzRnZi1HbHhlLUprZw?oc=5",
   "next": "NTSB final findings",
   "next_date": "2027-01-18",
@@ -8179,7 +8200,7 @@
  "learjet-crash-ntsb-preliminary-report": {
   "added": "2026-12-18T13:35:33+00:00",
   "first": "2026-12-17T13:45:12+00:00",
-  "last_check": "2026-12-21T17:55:04+00:00",
+  "last_check": "2026-12-23T18:17:28+00:00",
   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNQmxWWDMyMjY0REhVLU9WUUVhOUkxQnhVZnI0TVZNMHZGcmdlclNYdUFuZ3FtR05ObXlST05QRTNaNzNEMlFtZ3hvcUE4QlVDR05GWFJ1ODhhbGpKTEdWblVlZERPbW5yOGQzWDFkM1JBSnNhUUtUZHdGN0NsdmJiU21xbDktellPZ0RDVGxzRDF6WG5SeDJESWdDMl9qTFhzbVhEMkktSXRLeWFoaHNpemZhR0V1T2lqZHZ2LW90Y3JJNVM2RVdROGR4VVdQTEY2VHE4eGY2N0d6TjQ?oc=5",
   "next": "NTSB update",
   "next_date": "2027-01-15",
@@ -10235,7 +10256,7 @@
  "nantucket-ocean-air-ambulance-crash": {
   "added": "2026-12-21T17:55:04+00:00",
   "first": "2026-12-20T18:18:12+00:00",
-  "last_check": "2026-12-21T17:55:04+00:00",
+  "last_check": "2026-12-23T18:17:28+00:00",
   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBIWkItbG4zUk9iZ2J4dmJWZjF5RXM2VlRFS1RWcFZSWHVjRzd6UWVfMzNjdFU5VjBDWFZZdkhMWjF6azlkVkVhYUF5V2FNdDZMbGNRd1A0ZEY4VVdxbHAxZUtGR0xtbGNtcUpqRS0xWQ?oc=5",
   "next": "TSB preliminary report",
   "next_date": "2027-01-21",
@@ -11777,7 +11798,7 @@
    "1880-lake-superior-shipwreck-found-intact"
   ],
   "first": "2026-12-16T00:00:00+00:00",
-  "last_check": "2026-12-23T12:16:23+00:00",
+  "last_check": "2026-12-23T18:17:28+00:00",
   "next": "Official survey of the wreck site by maritime archaeologists",
   "next_date": "2027-05-01",
   "niche": "BOAT",
@@ -13116,10 +13137,10 @@
    "seattle-airport-snow-storm-cancellations"
   ],
   "first": "2026-12-21T07:51:09+00:00",
-  "last_check": "2026-12-21T17:55:04+00:00",
+  "last_check": "2026-12-23T18:17:28+00:00",
   "link": "https://youtu.be/Op_42A-6n_0",
-  "next": "airline delay updates",
-  "next_date": "2026-12-22",
+  "next": "FAA or airline investigation into tarmac delay rules",
+  "next_date": "2026-12-26",
   "niche": "FLIGHT",
   "one_line": "Passengers endure hours stuck in grounded planes at Seattle-Tacoma International Airport due to winter weather.",
   "topic": "Passengers stuck in grounded planes Seattle",
@@ -13133,6 +13154,15 @@
     "outlets": 8,
     "size": 8,
     "what": "Airlines and airport officials faced severe backlash after snowstorms triggered a ground stop at Seattle-Tacoma International Airport, leaving passengers trapped on planes for up to 10 hours."
+   },
+   {
+    "at": "2026-12-23T18:17:28+00:00",
+    "headline": "Passengers stuck up to 9 hours on Sea-Tac tarmac during winter storm",
+    "kind": "report",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8wWHdUd2NVYmw0STlxTHkwalljaTFET0c0bWNiV18xdjNJNjA2SDgwcjBoWGFyaFltbWwtcEJPMFRpaUQtd2hxaVRhY0txWTlRbWx5TG5vNnVPNFBIcXJrdHEzZnpoeFpvZUhIQVJxSm1xUkd60gF6QVVfeXFMTzNTYVpNZk5CYkJBLWltUFlLTHE3NnFfMW1rN2pNc2FVUGx4dllSZDZrMUpkZGMxRG5OS0lCZWRwLWZwLTVFS0h2WWRDNXBWakFaNW8zaE5SYVhsTnFIRGluT1FFck9RQ3BvWEVTMDg5OGd5anhpTnlneXc?oc=5",
+    "outlets": 1,
+    "size": 5,
+    "what": "Reports confirm that passengers were forced to remain on grounded planes at Sea-Tac for up to nine hours during the winter storm."
    }
   ]
  },
@@ -14077,10 +14107,10 @@
  "serbia-munitions-plant-explosion-destroys-houses": {
   "added": "2026-12-21T16:57:09+00:00",
   "first": "2026-12-21T02:45:00+00:00",
-  "last_check": "2026-12-21T17:55:04+00:00",
+  "last_check": "2026-12-23T18:17:28+00:00",
   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE96aEJHQ2JrZEJqOTNQcUY0Rm9uTHl0RUpYc1B1bTdoZ0dkQlIxRG93djA4TGo4SEo0N1FiTVFiMnNWWDhzc3p2dEE2anhLeHdfRk1IV3lIY3hSd3ZZbzd3VXpzUUXSAXBBVV95cUxQYmcweHk3UlBUZ0N1VFhDY09CYVBHQ0hGbE9HdGdHOVNJZE9MakZRUkdqVHZILTJnM3ZCWkZUcFYtekExTlN2QUxnVlVTZTlHNjVlc0M5ZjlIRFBWcGtwX1BEWFAyNWduZVF3Rnd0Vkh2?oc=5",
-  "next": "Damage assessment updates",
-  "next_date": "2026-12-24",
+  "next": "Official Serbian government response to the sabotage allegations",
+  "next_date": "2026-12-25",
   "niche": "ENG",
   "one_line": "An explosion at a Serbian defense plant destroyed nearly 200 houses and damaged over 2,000 others.",
   "topic": "Serbian defense plant explosion destroys houses",
@@ -14094,6 +14124,16 @@
     "outlets": 4,
     "size": 7,
     "what": "U.S. intelligence officials linked Russia's GRU to the deadly explosions at a Serbian defense plant that destroyed nearly 200 houses and damaged over 2,000 others."
+   },
+   {
+    "at": "2026-12-23T18:17:28+00:00",
+    "headline": "Drones Appear to Have Ignited Serbian Arms Plant on Russian Orders",
+    "kind": "other",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSjZkS2lyRkw1NmVzUHU1R29LVFJSMW80VXB4Z2o5c1ZWLVh4RkN4TmhISXFvNTZlX0FKQVN6T2RSSG8xSWM3MExudmZGNGxneGxIR0ZmTDl5TWRUUTZLVFZubUIySEZoMmFqTGNrSmd3eUNkcmxHSERYUlg0QTB6WkFvaGZ4dW9sMU51Yg?oc=5",
+    "outlets": 3,
+    "size": 8,
+    "tg": "2026-12-23T18:17:28+00:00",
+    "what": "The New York Times reports that the explosion at the Serbian defense plant was likely caused by drones directed by Russia."
    }
   ]
  },
@@ -14708,9 +14748,9 @@
   "added": "2026-12-18T00:54:13+00:00",
   "first": "2026-12-16T23:42:13+00:00",
   "last_check": "2026-12-22T17:33:54+00:00",
-  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYzd4WkVvbDZCdUs1a2h0THFIWjhZZ3Bwb0R2bFdlZnFuVmFIZXdLZjN3NnJOb1NFSzNheTlMRmt2bE5NbXprUXBTcUhjQWNjR1NxeHpCOXVQWGh5ZkVzLUw3dEtmWlp2VVFwZ3c3emxVWnpVeEp1WExOWVZmS2s4aUYzdTA0RkxjVVRRQWlydnJoc3dHYnowTVZLV3UwWkU?oc=5",
-  "next": "next flight test",
-  "next_date": "2027-03-01",
+  "link": "https://youtu.be/p4PIplDxSOo",
+  "next": "post-flight analysis",
+  "next_date": "2026-12-24",
   "niche": "SPACE",
   "one_line": "SpaceX successfully caught both the Starship and Super Heavy booster for the first time in history during Flight 16.",
   "topic": "SpaceX Starship Flight 16",
@@ -15682,7 +15722,7 @@
   "next": "Storm landfall and damage reports",
   "next_date": "2026-12-24",
   "niche": "WEATHER",
-  "one_line": "A massive winter storm is causing widespread flight cancellations and leaving over 200,000 Americans without power.",
+  "one_line": "A massive winter storm is causing thousands of flight cancellations and leaving over 200,000 Americans without power.",
   "topic": "US Christmas winter storm",
   "waves": []
  },
@@ -15896,7 +15936,7 @@
  "us-winter-storm-half-million-power-outages": {
   "added": "2026-12-21T16:57:09+00:00",
   "first": "2026-12-21T03:58:00+00:00",
-  "last_check": "2026-12-21T17:55:04+00:00",
+  "last_check": "2026-12-23T18:17:28+00:00",
   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQaWM5b0g5bGFBQ29LaENsbEVSMFFZOVMxdmtJU0d0c0l2Q0xaUVR2QVE4RDdFNFBmMmszYl8wajhyZ0FqdFl4UzBWSjJPQmM0Nkw4MGRZd3BHWUJEdEpVMDdTT1BMWm5tUUJUYlFOb2hnT0NTeDN3Yk9xa1JQVHZFNU9KVFk4VEZhZ0czNWZPNlJHa2pYWDUydlBfQlZFUQ?oc=5",
   "next": "Utility restoration progress report",
   "next_date": "2026-12-22",

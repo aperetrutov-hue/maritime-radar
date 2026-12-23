@@ -1,5 +1,5 @@
 {
- "ai_calls": 218,
+ "ai_calls": 222,
  "alerts": [],
  "blocked": [
   {
@@ -336,6 +336,11 @@
    "conf": 80,
    "reason": "Economic impact of war-related sanctions on Russian oil.",
    "title": "Price surge can't save Russia's oil and gas revenue from hitting six-year low"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Zelensky Thanks Trump for Air Defense Decision, Expects New US Missiles Shortly"
   }
  ],
  "items": [
