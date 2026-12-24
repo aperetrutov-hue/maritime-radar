@@ -12283,15 +12283,15 @@
   "eff": 25,
   "first_seen": "2026-12-24T05:32:48+00:00",
   "headlines": [
-   "Car hits light pole at highway intersection, Anoka MN",
    "Mom of seven, 33, plunges 60ft to her death after miraculously escaping burning SUV just days before Christmas",
    "Playa del Carmen driver treated and released at the scene of a single vehicle rollover",
    "Fatal Tanker Crash Disrupts Christmas Eve Travel in Nayarit",
    "Tanker crash blocks lanes on I-11 northbound, Las Vegas NV",
-   "Injury crash near Chatham Road in Chapin, Chapin SC"
+   "Injury crash near Chatham Road in Chapin, Chapin SC",
+   "Family sues Tesla after autopilot feature results in death of husband"
   ],
   "hot": null,
-  "last_seen": "2026-12-24T19:32:20+00:00",
+  "last_seen": "2026-12-24T22:47:31+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdEVnX29iaFZKcE1PUkJSem9RTU1qNWxXZjI2aEd4WWFMbHB5Wnlrdk1veHJ1amQwNzUzQ0JucVNYanREN25kNDVmS2EtOGFndzM5Q3RRMzZzSWpZUmRiNUQzd1BPcGpCSjlyWGRPenBpTUY2eHZDYmprNHFSQmdBdldaaWp1amF1SWNMYXd0NHlNUDFCMWk3UEZ1QlNMTmVnbWhFR2hBMjJzT2JwQUVSd3FWSFBodlF0M0w0STB2d0p5SFVl?oc=5",
    "published": "2026-12-24T15:44:28+00:00",
@@ -12314,6 +12314,11 @@
    {
     "published": "2026-12-24T13:24:54+00:00",
     "source": "Vallarta Daily",
+    "trade": false
+   },
+   {
+    "published": "2026-12-24T13:09:45+00:00",
+    "source": "NewsBreak: Local News & Alerts",
     "trade": false
    }
   ],
@@ -12900,33 +12905,35 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-23T15:24:05+00:00",
+  "brk_at": "2026-12-24T22:47:31+00:00",
   "brk_score": 20,
   "eff": 19,
   "first_seen": "2026-12-23T15:24:05+00:00",
   "headlines": [
-   "2.4-magnitude earthquake hits Hudson Valley; did Long Island feel the jolt?"
+   "2.4-magnitude earthquake hits Hudson Valley; did Long Island feel the jolt?",
+   "LIVE UPDATES: Downed trees, power lines and power outages across the Hudson Valley. Here's how your plans could change"
   ],
   "hot": null,
-  "last_seen": "2026-12-23T15:24:05+00:00",
+  "last_seen": "2026-12-24T22:47:31+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVEtacG5lZU9hTVBQcGZfUUtDMTd3eDhlVWtOZURPVXJHZTBkd2VlS1Q5S1h5MERxbVk2WjJ2RXFIWFBiYVJjSHV1WV9fVDU4REpFYkJwUFU4NnlJTmZKbFZGaUU0TWlMa09BVVUzdVlMbFZfMFBNSGdKVjZ3YjY4Ug?oc=5",
-   "published": "2026-12-23T14:54:26+00:00",
-   "title": "2.4-magnitude earthquake hits Hudson Valley; did Long Island feel the jolt?"
+   "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxObnphVXZHT0dzdWhxSkVobEo1bjQxWUJLSnYtSzI1bW1HT2F6SUppZG13UFE5X0sza1FWM2RlRTVYc0ZvNXprSWpMZV9ISVYxZDRnSXhkMXJ1bjl4QW16amdmbEc4VWh4bmxqMHpyWEtfYVN0QjJBS1RnUmxXdjhmbVFqd3cydDUtdzVyVVdxR2ljTm9fNDNUQUVJblJ5cEMydkpQMUNKS09ZWjhQeG1ZNjZjQmJJXzNnZzhNNThHRFFLS0RfMWdxVENWMkVtQUQ4dTlzTThoMU9ObDBGczhnOTNVdTc2MEpZQ0pzWjV1eUYyUVJxWUFsWEtBNFpLcGtHOUFqX216SU5WaUl2QzkyVFJmbXhoUQ?oc=5",
+   "published": "2026-12-24T22:30:00+00:00",
+   "title": "LIVE UPDATES: Downed trees, power lines and power outages across the Hudson Valley. Here's how your plans could change"
   },
   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVEtacG5lZU9hTVBQcGZfUUtDMTd3eDhlVWtOZURPVXJHZTBkd2VlS1Q5S1h5MERxbVk2WjJ2RXFIWFBiYVJjSHV1WV9fVDU4REpFYkJwUFU4NnlJTmZKbFZGaUU0TWlMa09BVVUzdVlMbFZfMFBNSGdKVjZ3YjY4Ug?oc=5",
   "names": [],
   "one_line": "A 2.4-magnitude earthquake occurred in the Hudson Valley.",
   "recent": [
    {
-    "published": "2026-12-23T14:54:26+00:00",
-    "source": "Newsday",
+    "published": "2026-12-24T22:30:00+00:00",
+    "source": "News12 | Westchester",
     "trade": false
    }
   ],
   "score": 20,
   "sources": [
-   "Newsday"
+   "Newsday",
+   "News12 | Westchester"
   ],
   "title": "2.4-magnitude earthquake hits Hudson Valley; did Long Island feel the jolt?",
   "topic": "Hudson Valley earthquake",
@@ -22355,18 +22362,20 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-24T21:58:36+00:00",
+  "brk_at": "2026-12-24T22:47:31+00:00",
   "brk_score": 65,
+  "checked_old": null,
   "first_seen": "2026-12-24T21:58:36+00:00",
   "headlines": [
-   "5 fishers saved by foreign ship after boat sinks"
+   "5 fishers saved by foreign ship after boat sinks",
+   "5 fishers rescued after nearly 11 hours adrift in the Sulu Sea"
   ],
   "hot": null,
-  "last_seen": "2026-12-24T21:58:36+00:00",
+  "last_seen": "2026-12-24T22:47:31+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQaHhSbGlVR1YtdFVxZVFyX3JJUFVMWmlXSWVOQ0RIUFpnRHlxTk5HelJPVkNnSTl4VklpdVY1bTJHLVRhNTE5cnNESUs5eVdqN0NqMGJuQk84WVVMekRCUXEyWHB5ck5SNVRoczFMekRMSGI3ZE1lUHNOVURKNEUtaDZXN092WmMtNDBxZDJVVdIBlAFBVV95cUxQOVR6VVdsR1FqUzJJMEVUNHlFUlpqVFppOWYwTjYxMlNPQjdZRkR6MlJSdDVLTDFvSlVIcllweDFYZWhCaE42V3h2RUdzVGdleUNKRGRodHNWMWpTbjZzN0hKZXM4UzNXdTBrVV9SUHkySXppQWdLVzJEUm5uekhackpzMWd0TjJ3c3BvbGxQZ1ZXNUgy?oc=5",
-   "published": "2026-12-24T21:31:00+00:00",
-   "title": "5 fishers saved by foreign ship after boat sinks"
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1waEw3TmU0UGZKaUhLNkk0dEJQVU9kOG1BRjMyZW9leEdQemF6WkE5R2ctMzB6QWk1TlJvcnZadjJEZUw2V3VIYTRLd1I5N29rNGNFYU9GTlhxcjh3bF9OY0drV2l0dw?oc=5",
+   "published": "2026-12-24T22:33:38+00:00",
+   "title": "5 fishers rescued after nearly 11 hours adrift in the Sulu Sea"
   },
   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQaHhSbGlVR1YtdFVxZVFyX3JJUFVMWmlXSWVOQ0RIUFpnRHlxTk5HelJPVkNnSTl4VklpdVY1bTJHLVRhNTE5cnNESUs5eVdqN0NqMGJuQk84WVVMekRCUXEyWHB5ck5SNVRoczFMekRMSGI3ZE1lUHNOVURKNEUtaDZXN092WmMtNDBxZDJVVdIBlAFBVV95cUxQOVR6VVdsR1FqUzJJMEVUNHlFUlpqVFppOWYwTjYxMlNPQjdZRkR6MlJSdDVLTDFvSlVIcllweDFYZWhCaE42V3h2RUdzVGdleUNKRGRodHNWMWpTbjZzN0hKZXM4UzNXdTBrVV9SUHkySXppQWdLVzJEUm5uekhackpzMWd0TjJ3c3BvbGxQZ1ZXNUgy?oc=5",
   "names": [],
@@ -22376,11 +22385,17 @@
     "published": "2026-12-24T21:31:00+00:00",
     "source": "Inquirer.net",
     "trade": false
+   },
+   {
+    "published": "2026-12-24T22:33:38+00:00",
+    "source": "astig.ph",
+    "trade": false
    }
   ],
   "score": 65,
   "sources": [
-   "Inquirer.net"
+   "Inquirer.net",
+   "astig.ph"
   ],
   "title": "5 fishers saved by foreign ship after boat sinks",
   "topic": "Philippines boat rescue",

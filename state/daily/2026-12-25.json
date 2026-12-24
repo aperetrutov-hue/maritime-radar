@@ -1,5 +1,5 @@
 {
- "ai_calls": 5,
+ "ai_calls": 9,
  "alerts": [],
  "blocked": [],
  "items": [
@@ -50,6 +50,27 @@
    "score": 40,
    "story": "msc-elsa-3-crew-release",
    "title": "India Releases Captain and Chief Engineer of MSC Elsa 3",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "highway-accident",
+   "title": "Family sues Tesla after autopilot feature results in death of husband",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "hudson-valley-earthquake",
+   "title": "LIVE UPDATES: Downed trees, power lines and power outages across the Hudson Valley. Here's how your plans could change",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "philippines-boat-rescue-dec-2026",
+   "title": "5 fishers rescued after nearly 11 hours adrift in the Sulu Sea",
    "us": false
   }
  ],
