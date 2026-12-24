@@ -725,12 +725,12 @@
   ],
   "first": "2026-12-19T00:50:17+00:00",
   "last_check": "2026-12-23T18:46:57+00:00",
-  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZ2dXY1EwSXkwQVh1eWdrb3UtOEllaUN0RFlIY2ZRRDF0SHE0OURRZ0VGMUMxYTQ1Sl90VU12c0dVSVRERENibkhudUYwT2pxVVd3RmVmMURCb2xRazVWV0JjWHFjUC16UTZYb0JJcW8wcGxqLWFaMXRLVS0zeFJOdnBGUWo4bW5mYTk0dHZ6MzFzeUFrN0JhRmV4ZF9vbUk?oc=5",
-  "next": "Rescue operation update",
-  "next_date": "2026-12-25",
+  "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNR1dKYUNtVHhlMFdYa0tSdTdISUhwbno3X0FhTDRqMjlaY3BuTlRIb2swSFpxaWhReWxvNFRYWjE0M2ZMUE5OeXNqRzBzdXFRb0EtLVhCdEZOOGlfZkliUE1fUmpNYm9Sc2ZQVnhqTW55ZXpSZHB5dmFhN3U4UFFkZDBGSzNxMjlXTFdUYkc4MndSNWZSZjh3LW1KeXJjSEUyR29kZUMteFd2UnFaUDdid0tQaWMyVnRDU1lPNW1yYl8zQkNLUWE4bGZRNTVBdk1SV1Rzag?oc=5",
+  "next": "dewatering completion",
+  "next_date": "2026-12-26",
   "niche": "ENG",
-  "one_line": "Survivors of the Asansol coal mine blast describe being thrown 15 feet by the force of the explosion.",
-  "topic": "Asansol mine disaster",
+  "one_line": "Twelve people, including company directors, have been arrested following a coal mine explosion in West Bengal that killed 42 people.",
+  "topic": "Asansol coal mine disaster",
   "waves": [
    {
     "at": "2026-12-20T05:08:48+00:00",
@@ -2998,11 +2998,11 @@
   "first": "2026-12-23T01:07:48+00:00",
   "last_check": "2026-12-24T09:36:26+00:00",
   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSGZPZE5sb3V5c2laMUktLVZTTUZjUkZkTFQ5SEtycVJCMXN6Zl8yazNqNXJGU3VRb1NEdXNlZklua1hRUkI1VjVGTTdGNzRNamhPV2FoNGhzTVJSRW1yeW5oc0hNaUFhSVd4TmRNbnp4a01TUWZYd2ZsQnJLRF90OUZiSDk1S0JCRUI1U0tpS2dhb25rOV82QUtnd2V2MUhwZm9GUU9TSktVQmFW0gGyAUFVX3lxTE1jNGpoUFVZNzZZS1d6QzZsOU5Xc05LUUJmY290U2pNb0xsU2NTYzRka0NDbnRpeG5zMEF0dV9BSy1WU0IxamVSS19fREtuU1I5WDR4cHlLZXlpTVhMNFJHV0x2dkVBakhNZW4wS0d2VVJhLU1mRkNyd1JpVDR2cGh4NUt2V0psUkFkTTB0SU9obU4xazVvSDFHSE5WNnBoOFNyeEN5ZFc0dmFtMTJTZ25HTEE?oc=5",
-  "next": "rescue operation update",
+  "next": "official casualty update",
   "next_date": "2026-12-25",
   "niche": "ENG",
-  "one_line": "A chemical plant explosion in northern China has left at least 1 person dead and 5 missing.",
-  "topic": "Shanxi chemical plant explosion",
+  "one_line": "A chemical plant explosion in northern China has left at least one person dead and five others missing.",
+  "topic": "China chemical plant explosion",
   "waves": []
  },
  "china-earthquake-december-2026": {
@@ -9617,6 +9617,18 @@
   "topic": "Midwest winter storm",
   "waves": []
  },
+ "midwest-winter-storm-outage": {
+  "added": "2026-12-24T11:34:04+00:00",
+  "first": "2026-12-23T15:48:21+00:00",
+  "last_check": null,
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcXZlMExoUk1qU2d6UWptWTlOa29tNVh3QVp3Umc1WUpwNXlyR2hjSklXNmFneDNRSmVUTTh6M1BvUEpvbWVFN3Z0TFdQRGEzcjBZbmo1QTNIVDFHT1pLeERSaFQ4SmJ6ZWhLVndtckppNFJ4dmtPYnVkZElPMEJWUnNiUTVJWmgzZ3dXaGxLemxyeWFSY2d5a05UcG5USkJua1E?oc=5",
+  "next": "power restoration updates",
+  "next_date": "2026-12-25",
+  "niche": "WEATHER",
+  "one_line": "Thousands of customers in Kansas and Missouri are without power following a major winter storm that disrupted holiday travel.",
+  "topic": "Midwest winter storm power outages",
+  "waves": []
+ },
  "mikhail-popovich-kick-incident": {
   "added": "2026-12-14T23:34:13+00:00",
   "first": "2026-12-14T23:10:00+00:00",
@@ -11567,7 +11579,7 @@
  "our-california-levee": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-12-01T00:00:00+00:00",
-  "last_check": "2026-12-24T05:13:10+00:00",
+  "last_check": "2026-12-24T11:34:04+00:00",
   "niche": "ENG",
   "one_line": "California levee broke during the record 2026 El Nino storms",
   "ours": true,
@@ -11792,7 +11804,7 @@
  "our-jeju-air-2216": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2024-12-29T00:00:00+00:00",
-  "last_check": "2026-12-24T05:13:10+00:00",
+  "last_check": "2026-12-24T11:34:04+00:00",
   "niche": "FLIGHT",
   "one_line": "Jeju Air flight 2216 belly landing and mound crash at Muan",
   "ours": true,
@@ -16176,12 +16188,12 @@
   ],
   "first": "2026-12-23T17:38:00+00:00",
   "last_check": "2026-12-24T05:42:20+00:00",
-  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQy1WaEIzVU16cGVkZ1ozRG5SMFhZVjE2eWVHdWo1R0hpdllQZ0dJNl9fQk1RV3RyYk1LMEpSel9uV1lnT21kT3VNUUxZZS16c2dRZ3VnNHhtZkJ6SUpqNVdadkdMaHpUMmZ5b2RVUU52OFY0RGRMd0JkT1NEd2RaVkw0MXdOMUlmcUFMT2RfZUVYTE9EWkdGWnhFX1N4eHfSAbMBQVVfeXFMUHp1VUhkeDZHXzd3cXRpYzZGSFhtUlRoZEZlR1FJd25qZ2tBTUd4bVF2dVE2dkxTZ0V3MTZBeXlqLU5jcFFsTHVyYk9WRUI2THdIbDBJWF9IWEhIX0plaFhaOGZ2VG40ckE0T29sS2hRZTQ3WkNaMHhLTVprN1FoN1A3NC1KU1RPSnRBUEpWVTRZWmhVaEhJZXdOWXNZa194a3BjMHVPVUpGQldHWjh6cEYxbWc?oc=5",
-  "next": "OSHA investigation report",
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQajRUVjNkT3hadkpxTTNVa1p3cE5yaE9RM1A1cG1KMVBuUGJKSGxyb2hXdVRVSzJXSnBNZ01aYUVxa1MweFVUYktYV3JoNVFDcnpLdE15VGdVZFVTUm5oMjhpcVd3Sjg4RGRTZ1FsTVVYN1dGcjRhMTF2U3lTdjQyTFl2YUlXUkowRTV0dnFPUG8xMlY4NWhkemRNLUJjaXVNM3fSAbYBQVVfeXFMT0Jfa3h6OTItcFh2a1NYcHN2Mkl3R1l3VXdIaWJqVDE1cm00c0hhNWVkVXdqbVM5MUZ4VWJ1c1NWTDkzMEFENTJEZ1VsWFVwUW1SN095SnZ5enhpM1RTRmpEVm1pMGNmNkpnSlYxeVBYSHZkcnFkYjBWblBEVXFWQldzZDJ1TlhxX2Y1OUNVelh3YmZFTS1HUUhtWlZFVjRNcV9jNVRXaWZfUG8zcm83Q2FNNFI3RGc?oc=5",
+  "next": "investigation findings",
   "next_date": "2027-01-24",
   "niche": "ENG",
-  "one_line": "Three people were killed and two injured when a 40,000-square-foot warehouse under construction collapsed in Webb County, Texas.",
-  "topic": "Texas warehouse collapse",
+  "one_line": "Three people are dead and several injured after a 40,000-square-foot warehouse collapsed in Webb County, Texas.",
+  "topic": "Webb County warehouse collapse",
   "waves": [
    {
     "at": "2026-12-24T05:42:20+00:00",
