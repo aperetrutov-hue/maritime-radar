@@ -1,5 +1,5 @@
 {
- "ai_calls": 76,
+ "ai_calls": 77,
  "alerts": [],
  "blocked": [
   {
@@ -66,6 +66,16 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "US Military Strike On Caribbean Vessel Kills Two People"
+  },
+  {
+   "conf": 80,
+   "reason": "Military defense strategy against underwater threats",
+   "title": "Submarine warfare specialists gather to sharpen UK defences against underwater threats"
+  },
+  {
+   "conf": 90,
+   "reason": "Naval expansion in response to geopolitical tensions",
+   "title": "India looks beyond four nuclear submarines, plans advanced S5-class fleet amid rising China naval challenge"
   }
  ],
  "items": [
@@ -536,6 +546,76 @@
    "score": 30,
    "story": "brazil-submarine-trials",
    "title": "Brazilian Navy's fourth Riachuelo-class submarine completes first submerged navigation trial",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "georgia-queen-emergency",
+   "title": "Emergency crews rush to the Georgia Queen in Savannah",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "sagar-manthan-launch",
+   "title": "India launches advanced ocean research vessel ‘Sagar Manthan’ in Kolkata",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "uk-sub-recycling",
+   "title": "UK completes world-first dismantling of nuclear submarine reactor compartment for recycling",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "uk-sub-recycling",
+   "title": "UK dismantles nuclear submarine in world-first recycling project",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "uk-sub-recycling",
+   "title": "How Britain is turning a Cold War submarine into reusable steel",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 50,
+   "story": "drug-seizure-vessel",
+   "title": "Drug seized from inter-island vessel routes",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "mv-bharat-seema-complaints",
+   "title": "Passengers Struggle Aboard MV Bharat Seema Vessel, Demand Better Ships",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "dallas-freeway-crash",
+   "title": "Major freeway crash at LBJ and Dowdy Ferry, Dallas TX",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "highway-accident",
+   "title": "Jackknifed semi blocks highway",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "adyar-tanker-scooter-collision",
+   "title": "Mangaluru: 21-year-old Kerala woman killed in tanker-scooter collision at Adyar; rider dies by suicide",
    "us": false
   }
  ],
