@@ -7974,69 +7974,6 @@
   "topic": "Cruise ship evacuation costs",
   "us": false
  },
- "cruise-ship-generator-fire-christmas-cancelled": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-17T19:12:33+00:00",
-  "brk_score": 85,
-  "checked_old": null,
-  "eff": 25,
-  "first_seen": "2026-12-16T10:24:43+00:00",
-  "headlines": [
-   "Cruise ship fire breaks out in generator room during Japan sailing",
-   "Cruise Ship Loses Power After Generator Room Fire – Christmas Cruise & Others Cancelled",
-   "Fire Breaks Out On Christmas Cruise, 9 Holiday Voyages Canceled",
-   "Engine room fire forces cruise ship to cancel nine sailings",
-   "Fire breaks out on cruise ship",
-   "Cruise Ship Evacuated After Fire Breaks Out"
-  ],
-  "hot": "cruise-ship-generator-fire-christmas-cancelled",
-  "last_seen": "2026-12-17T19:12:33+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1QbFZyaUd0bWdGX05sNHZNM0hwWjVua3puakEwRUtkRE5JTV9sZ09fUmYtTDRMblZMWVppaFFtZlR1eFhhTmlXSFV4N1VabVNhWDdBRDNDblhZeFVvYlJxVW4wck5Gb280RDcyMlctdTVVRndXYnIyRFdMZ0Rsdw?oc=5",
-   "published": "2026-12-17T18:27:22+00:00",
-   "title": "Cruise Ship Evacuated After Fire Breaks Out"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZEswY1llbDJubWxpNmhGU1hjanp5TS1ZbU40WFdoWVVQYi1fTURZY3AyMGxoS0dXaEw0a2FWYXBYR3ZLbFAyZjBKRF8zQkFtdm1rVXMwbE9lbkdLeno5b3RkbkNXdm1RazFIa1VQV2d2Mk5vbnRJMEF1VU1WRE4tQmFrcEFJcExU?oc=5",
-  "names": [],
-  "one_line": "A luxury cruise ship lost power and drifted at sea after an engine room fire.",
-  "recent": [
-   {
-    "published": "2026-12-17T16:29:34+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   },
-   {
-    "published": "2026-12-17T17:08:40+00:00",
-    "source": "safety4sea",
-    "trade": false
-   },
-   {
-    "published": "2026-12-17T17:12:00+00:00",
-    "source": "NJ.com",
-    "trade": false
-   },
-   {
-    "published": "2026-12-17T18:27:22+00:00",
-    "source": "The Daily Beast",
-    "trade": false
-   }
-  ],
-  "score": 85,
-  "sources": [
-   "Cruise Mummy",
-   "People.com",
-   "Central Oregon Daily",
-   "NewsBreak: Local News & Alerts",
-   "safety4sea",
-   "NJ.com",
-   "The Daily Beast"
-  ],
-  "title": "Luxury Cruise Ship Loses Power and Reportedly Drifts at Sea After Engine Room Fire",
-  "topic": "Cruise ship generator fire",
-  "us": true
- },
  "cruise-ship-launches-2027": {
   "alerted": null,
   "big_sent": false,
@@ -12661,19 +12598,20 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-24T14:58:41+00:00",
+  "brk_at": "2026-12-24T19:12:49+00:00",
   "brk_score": 45,
   "eff": 25,
   "first_seen": "2026-12-24T05:32:48+00:00",
   "headlines": [
-   "Jackknifed semi blocks highway",
    "WATCH VIRAL VIDEO: Gas Tanker Erupts Into Massive Fire After Truck Crashes Into It on Mathura-Gwalior Highway, Two Drivers Injured as Flames Bring Traffic to a Halt!",
    "Car hits light pole at highway intersection, Anoka MN",
    "Mom of seven, 33, plunges 60ft to her death after miraculously escaping burning SUV just days before Christmas",
-   "Playa del Carmen driver treated and released at the scene of a single vehicle rollover"
+   "Playa del Carmen driver treated and released at the scene of a single vehicle rollover",
+   "Fatal Tanker Crash Disrupts Christmas Eve Travel in Nayarit",
+   "Tanker crash blocks lanes on I-11 northbound, Las Vegas NV"
   ],
   "hot": null,
-  "last_seen": "2026-12-24T16:06:54+00:00",
+  "last_seen": "2026-12-24T19:12:49+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdEVnX29iaFZKcE1PUkJSem9RTU1qNWxXZjI2aEd4WWFMbHB5Wnlrdk1veHJ1amQwNzUzQ0JucVNYanREN25kNDVmS2EtOGFndzM5Q3RRMzZzSWpZUmRiNUQzd1BPcGpCSjlyWGRPenBpTUY2eHZDYmprNHFSQmdBdldaaWp1amF1SWNMYXd0NHlNUDFCMWk3UEZ1QlNMTmVnbWhFR2hBMjJzT2JwQUVSd3FWSFBodlF0M0w0STB2d0p5SFVl?oc=5",
    "published": "2026-12-24T15:44:28+00:00",
@@ -12684,11 +12622,6 @@
   "one_line": "A gas tanker truck erupted into flames following a collision on the Mathura-Gwalior highway.",
   "recent": [
    {
-    "published": "2026-12-24T06:20:42+00:00",
-    "source": "The Sunday Guardian",
-    "trade": false
-   },
-   {
     "published": "2026-12-24T14:46:11+00:00",
     "source": "The Sun",
     "trade": false
@@ -12697,6 +12630,11 @@
     "published": "2026-12-24T15:44:28+00:00",
     "source": "Riviera Maya News",
     "trade": false
+   },
+   {
+    "published": "2026-12-24T13:24:54+00:00",
+    "source": "Vallarta Daily",
+    "trade": false
    }
   ],
   "score": 45,
@@ -12704,7 +12642,8 @@
    "NewsBreak: Local News & Alerts",
    "The Sunday Guardian",
    "The Sun",
-   "Riviera Maya News"
+   "Riviera Maya News",
+   "Vallarta Daily"
   ],
   "title": "WATCH VIRAL VIDEO: Gas Tanker Erupts Into Massive Fire After Truck Crashes Into It on Mathura-Gwalior Highway, Two Drivers Injured as Flames Bring Traffic to a Halt!",
   "topic": "Highway accident",
@@ -17159,42 +17098,39 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-23T07:33:29+00:00",
-  "brk_score": 15,
+  "brk_at": "2026-12-24T19:12:49+00:00",
+  "brk_score": 20,
   "eff": 10,
   "first_seen": "2026-12-23T07:23:46+00:00",
   "headlines": [
    "Natural gas leak on Bridgeport Road, Tigard OR",
-   "Assam: Gas tanker driver killed after vehicle rams into house on Silchar-Kalain road"
+   "Assam: Gas tanker driver killed after vehicle rams into house on Silchar-Kalain road",
+   "Video | South Africa News | Cape Town Fire Destroys Hundreds Of Homes, Strong Winds Fuel Massive Blaze"
   ],
   "hot": null,
-  "last_seen": "2026-12-23T07:33:29+00:00",
+  "last_seen": "2026-12-24T19:12:49+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQX2szVGdVTGt6bl84T1ZaVmtoVlpCS25TaXFDRVJLbzVyVkZIVnhZTjlnSjU2M2tGWXFpM3VCYVg4bnhYWERVQ3lTSmR6ZU9aZ3JPc2ZzU0lRYzhDR29zRERtbXlJME5uU2JzejZVUzB0RkJaLVp0NnBtaFZIVVY0RWtJUllOTno3RElpWVkyZzNfLXhKNnBDdG9zTVNRV3VsR2FZNGFNWjF2MlVFSWdKY1BoT1N2MUxtUzNlWmdFZEdtdE1nVWcyLTRGNy1UckR5SHpYcHRLeE9MZ9IB3wFBVV95cUxPelczUlkwNlZJNmhVZFFFYktucTlDeVRBeFp2eW9kY2JvTVk5cEctSjdQVkVxUHYzVGlpUUt4V2RES0lWbWpUMUYxZk82bmJ0OHBpeThkNE1WSlYzLW10ZDZpVzBNQ1JpVzcxSGdWbTlzd1ZVOHBlOUFIUTVQQVNqb3FZRDVlM180Q05fcHlyaGdhY2ZnLUZrbjhPaWYzMGNSbXA3QWxrN08tbGxpN2dmc0tabFliR21ZN3AtemNVZHJUa0tMamszdHVjcmgxc0d0TzcyejhpaGVJTVFUZlBz?oc=5",
-   "published": "2026-12-23T06:25:53+00:00",
-   "title": "Assam: Gas tanker driver killed after vehicle rams into house on Silchar-Kalain road"
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVWk4OFR2UndxdEx3MGlsNV9PbU80OVMzbl9WTEl3c191VF9RQ2NIcHhsMF9PZ3FrV01NQTQzZXB3RDR6clJBLXNnTzRKdjlHTjBXaU1qa2o3OXliUGZ1VUJIcmRGUV9FblRRVUZRYmpBSktzWHlPNnhmN013clI3MjJsdlNKN19qSkE4NU9fXzUwMUl3RnJSdlBYTHpHeWhlNVFVY0d0TGtZczB3MWZZVkFmOTduNDk0UnRPUHFHS281bjlk?oc=5",
+   "published": "2026-12-24T15:11:50+00:00",
+   "title": "Video | South Africa News | Cape Town Fire Destroys Hundreds Of Homes, Strong Winds Fuel Massive Blaze"
   },
-  "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQX2szVGdVTGt6bl84T1ZaVmtoVlpCS25TaXFDRVJLbzVyVkZIVnhZTjlnSjU2M2tGWXFpM3VCYVg4bnhYWERVQ3lTSmR6ZU9aZ3JPc2ZzU0lRYzhDR29zRERtbXlJME5uU2JzejZVUzB0RkJaLVp0NnBtaFZIVVY0RWtJUllOTno3RElpWVkyZzNfLXhKNnBDdG9zTVNRV3VsR2FZNGFNWjF2MlVFSWdKY1BoT1N2MUxtUzNlWmdFZEdtdE1nVWcyLTRGNy1UckR5SHpYcHRLeE9MZ9IB3wFBVV95cUxPelczUlkwNlZJNmhVZFFFYktucTlDeVRBeFp2eW9kY2JvTVk5cEctSjdQVkVxUHYzVGlpUUt4V2RES0lWbWpUMUYxZk82bmJ0OHBpeThkNE1WSlYzLW10ZDZpVzBNQ1JpVzcxSGdWbTlzd1ZVOHBlOUFIUTVQQVNqb3FZRDVlM180Q05fcHlyaGdhY2ZnLUZrbjhPaWYzMGNSbXA3QWxrN08tbGxpN2dmc0tabFliR21ZN3AtemNVZHJUa0tMamszdHVjcmgxc0d0TzcyejhpaGVJTVFUZlBz?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVWk4OFR2UndxdEx3MGlsNV9PbU80OVMzbl9WTEl3c191VF9RQ2NIcHhsMF9PZ3FrV01NQTQzZXB3RDR6clJBLXNnTzRKdjlHTjBXaU1qa2o3OXliUGZ1VUJIcmRGUV9FblRRVUZRYmpBSktzWHlPNnhmN013clI3MjJsdlNKN19qSkE4NU9fXzUwMUl3RnJSdlBYTHpHeWhlNVFVY0d0TGtZczB3MWZZVkFmOTduNDk0UnRPUHFHS281bjlk?oc=5",
   "names": [],
-  "one_line": "A gas tanker driver was killed after the vehicle crashed into a house in Assam.",
+  "one_line": "A massive fire fueled by strong winds has destroyed hundreds of homes in Cape Town, South Africa.",
   "recent": [
    {
-    "published": "2026-12-22T19:34:13+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   },
-   {
-    "published": "2026-12-23T06:25:53+00:00",
-    "source": "India Today NE",
+    "published": "2026-12-24T15:11:50+00:00",
+    "source": "NDTV",
     "trade": false
    }
   ],
-  "score": 15,
+  "score": 20,
   "sources": [
    "NewsBreak: Local News & Alerts",
-   "India Today NE"
+   "India Today NE",
+   "NDTV"
   ],
-  "title": "Assam: Gas tanker driver killed after vehicle rams into house on Silchar-Kalain road",
+  "title": "Video | South Africa News | Cape Town Fire Destroys Hundreds Of Homes, Strong Winds Fuel Massive Blaze",
   "topic": "Local gas leak",
   "us": true
  },
@@ -17437,40 +17373,6 @@
   ],
   "title": "Semi-truck goes over retaining wall in Lone Tree, causes fuel spill and hazmat response",
   "topic": "Truck crash fuel spill",
-  "us": true
- },
- "lower-keys-dog-rescue-us1": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -50,
-  "first_seen": "2026-12-17T19:02:46+00:00",
-  "headlines": [
-   "Lower Keys Sgt. Garrett Bragg saved this rascal wandering in U.S. 1 traffic on Big Coppitt Key! Deputy River Cutino-Lyda assisted with getting the dog to SPCA."
-  ],
-  "hot": null,
-  "last_seen": "2026-12-17T19:02:46+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQMFJKcEF0OFJzZEJnQUQwdHZqVHAxdHltcTVQTU9zQk1PMmlFbC1xQTYwVElXQ3owZnZTNEZmZnUxMTBLYkFGQlhxc1RWcGxVVF9lWk1EdjdkNTR3RXpRcTRRSjZIUjJkWDJqVzlYdWttbEFLTDdwb3VldHgwNkZ3TTJoYU1zZk1mYUJIVzdBdnhZS25lcEdUYm9hTm9BS1EzT2FNcmVLU0lEVVRnQ0llNTQycFRCLTBFMEg5YllqV3M5U1doVGM1UGlMYTBqN3FyOExIRlZsRHpVd1p6dmo1Ng?oc=5",
-   "published": "2026-12-17T18:43:06+00:00",
-   "title": "Lower Keys Sgt. Garrett Bragg saved this rascal wandering in U.S. 1 traffic on Big Coppitt Key! Deputy River Cutino-Lyda assisted with getting the dog to SPCA."
-  },
-  "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQMFJKcEF0OFJzZEJnQUQwdHZqVHAxdHltcTVQTU9zQk1PMmlFbC1xQTYwVElXQ3owZnZTNEZmZnUxMTBLYkFGQlhxc1RWcGxVVF9lWk1EdjdkNTR3RXpRcTRRSjZIUjJkWDJqVzlYdWttbEFLTDdwb3VldHgwNkZ3TTJoYU1zZk1mYUJIVzdBdnhZS25lcEdUYm9hTm9BS1EzT2FNcmVLU0lEVVRnQ0llNTQycFRCLTBFMEg5YllqV3M5U1doVGM1UGlMYTBqN3FyOExIRlZsRHpVd1p6dmo1Ng?oc=5",
-  "names": [],
-  "one_line": "Deputies in the Lower Keys rescued a dog wandering in traffic on US-1.",
-  "recent": [
-   {
-    "published": "2026-12-17T18:43:06+00:00",
-    "source": "Facebook",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "Facebook"
-  ],
-  "title": "Lower Keys Sgt. Garrett Bragg saved this rascal wandering in U.S. 1 traffic on Big Coppitt Key! Deputy River Cutino-Lyda assisted with getting the dog to SPCA.",
-  "topic": "Dog rescued on US-1",
   "us": true
  },
  "lucas-county-measles-case": {
@@ -24811,22 +24713,30 @@
   "breaking": false,
   "first_seen": "2026-12-24T12:52:01+00:00",
   "headlines": [
-   "A&N Rowing Team Bags Medals at 27th Sub-Junior National Rowing Championship"
+   "A&N Rowing Team Bags Medals at 27th Sub-Junior National Rowing Championship",
+   "Runners battle sleep loss, harsh weather in Hong Kong’s ‘weirdest’ endurance race"
   ],
   "hot": null,
-  "last_seen": "2026-12-24T12:52:01+00:00",
+  "last_seen": "2026-12-24T19:12:49+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5tTzdxSnk0MFppM2hKMGJFdk5HRFo1QUlucVlXTmRBNWZvYVU4WEFESGg1NldnMWFjZEtSbnF6OU5YRDBYcFNvaGhn?oc=5",
-   "published": "2026-12-23T18:27:17+00:00",
-   "title": "A&N Rowing Team Bags Medals at 27th Sub-Junior National Rowing Championship"
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUG1TcWg3TDFNMUxRZHgyYmdRMHlZaDBWYmpPRGdRZXpzNHNuaHk4LUtka29iZ25rZjZOZjNiYUVyOV9tTjJLX2JpeDdnQ3NXYVZfTV9Ga01PcnJRdFVzTFoxbXJmc0w3Tk9tdHRSeWhSMktKbEtWR3o1RkNWdzFyLUpSSXlFSXZEN1lCX2wzV0NRUHN4YkZ1ZEpYWm1uOTFrOTFzYnJFN29OTVl6M25hWGJxOWs4S0hDNEE4?oc=5",
+   "published": "2026-12-24T09:49:29+00:00",
+   "title": "Runners battle sleep loss, harsh weather in Hong Kong’s ‘weirdest’ endurance race"
   },
   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5tTzdxSnk0MFppM2hKMGJFdk5HRFo1QUlucVlXTmRBNWZvYVU4WEFESGg1NldnMWFjZEtSbnF6OU5YRDBYcFNvaGhn?oc=5",
   "names": [],
   "one_line": "The A&N Rowing Team won medals at the 27th Sub-Junior National Rowing Championship.",
-  "recent": [],
+  "recent": [
+   {
+    "published": "2026-12-24T09:49:29+00:00",
+    "source": "South China Morning Post",
+    "trade": false
+   }
+  ],
   "score": 10,
   "sources": [
-   "ANDAMAN SHEEKHA"
+   "ANDAMAN SHEEKHA",
+   "South China Morning Post"
   ],
   "title": "A&N Rowing Team Bags Medals at 27th Sub-Junior National Rowing Championship",
   "topic": "Rowing championship results",

@@ -1,5 +1,5 @@
 {
- "ai_calls": 242,
+ "ai_calls": 243,
  "alerts": [],
  "blocked": [
   {
@@ -246,6 +246,11 @@
    "conf": 80,
    "reason": "Naval presence in conflict-prone Indian Ocean region",
    "title": "A New Wave of Naval Soft Power in the Western Indian Ocean"
+  },
+  {
+   "conf": 100,
+   "reason": "Armed attack on commercial vessels in a high-risk maritime zone.",
+   "title": "Two tankers attacked off Oman: UKMTO"
   }
  ],
  "items": [
@@ -1725,6 +1730,34 @@
    "story": "unknown-person-profile",
    "title": "Rachel Vickers-Price",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "highway-accident",
+   "title": "Fatal Tanker Crash Disrupts Christmas Eve Travel in Nayarit",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "rowing-championship",
+   "title": "Runners battle sleep loss, harsh weather in Hong Kong’s ‘weirdest’ endurance race",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "local-gas-leak",
+   "title": "Video | South Africa News | Cape Town Fire Destroys Hundreds Of Homes, Strong Winds Fuel Massive Blaze",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "highway-accident",
+   "title": "Tanker crash blocks lanes on I-11 northbound, Las Vegas NV",
+   "us": true
   }
  ],
  "morning_sent": true,
