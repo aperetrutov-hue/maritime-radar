@@ -1,5 +1,5 @@
 {
- "ai_calls": 247,
+ "ai_calls": 248,
  "alerts": [],
  "blocked": [
   {
@@ -251,6 +251,16 @@
    "conf": 100,
    "reason": "Armed attack on commercial vessels in a high-risk maritime zone.",
    "title": "Two tankers attacked off Oman: UKMTO"
+  },
+  {
+   "conf": 100,
+   "reason": "Targeted military-style attack on commercial vessels in a conflict-prone region",
+   "title": "Two seafarers missing, at least three injured after four tankers targeted in Gulf of Oman"
+  },
+  {
+   "conf": 90,
+   "reason": "Regional maritime security threats and conflict-related shipping risks",
+   "title": "Gulf shipping faces mounting security pressure as year-end approaches"
   }
  ],
  "items": [
@@ -1757,6 +1767,41 @@
    "score": 25,
    "story": "highway-accident",
    "title": "Tanker crash blocks lanes on I-11 northbound, Las Vegas NV",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "historic-chainmail-discovery",
+   "title": "“Something sticking out from the seaweed” leads divers to rare 1495 chainmail",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "california-migrant-boat-landing",
+   "title": "CBP Intercepts Smuggling Boat With 31 Aboard Off Southern California Coast",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "mexican-navy-smuggling-seizure",
+   "title": "Mexican Navy dismantles secret synthetic drug labs in Nayarit",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "china-deep-submersible-tests",
+   "title": "Inside Matsya-6000 | India built it to dive 6 km. When will a crew go down?",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "highway-accident",
+   "title": "Injury crash near Chatham Road in Chapin, Chapin SC",
    "us": true
   }
  ],
