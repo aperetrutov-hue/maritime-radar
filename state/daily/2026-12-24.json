@@ -1,5 +1,5 @@
 {
- "ai_calls": 103,
+ "ai_calls": 111,
  "alerts": [],
  "blocked": [
   {
@@ -744,6 +744,20 @@
    "story": "new-york-harbor-boat-capsizing",
    "title": "Unlicensed tour boat skipper pleads guilty to manslaughter after fatal capsizing in New York Harbor",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 5,
+   "story": "dallas-freeway-crash",
+   "title": "Jackknifed semi blocks EB LBJ Freeway near Dowdy Ferry, Dallas TX",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "cardiff-residential-fire-safety",
+   "title": "Cardiff Council approves fire safety works for well-known residential development",
+   "us": false
   }
  ],
  "morning_sent": true,

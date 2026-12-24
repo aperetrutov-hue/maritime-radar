@@ -5080,6 +5080,33 @@
   "topic": "Car crashes into house",
   "us": true
  },
+ "cardiff-residential-fire-safety": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-24T08:08:39+00:00",
+  "headlines": [
+   "Cardiff Council approves fire safety works for well-known residential development"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-24T08:08:39+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOUTVTSGgzTlBlWm5FaG91ZkFOLTJwMFhZMktQVEpYWmdteXhpYkpjSnhqd01WRXE4V3AtdllIUjZpVGxBcVo2YktEOTlmUzZMX04xTU10TTRKdkRhb3dob3J0dXJ3cUNNX1VDYWR2TEpWd3Y0ZjNKYUZhSzdmUmMtXzFyUFR3QlVBSDlhQ1BMSjdJRjlselo2czlWclZQU0c0cVZ0Y3BxQWhNNmpIVm95OTRWSlMwQ0VkNVdJdzFEWGVFUWFvUWs3Q0NpUlF0Rzl0?oc=5",
+   "published": "2026-12-23T14:29:40+00:00",
+   "title": "Cardiff Council approves fire safety works for well-known residential development"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOUTVTSGgzTlBlWm5FaG91ZkFOLTJwMFhZMktQVEpYWmdteXhpYkpjSnhqd01WRXE4V3AtdllIUjZpVGxBcVo2YktEOTlmUzZMX04xTU10TTRKdkRhb3dob3J0dXJ3cUNNX1VDYWR2TEpWd3Y0ZjNKYUZhSzdmUmMtXzFyUFR3QlVBSDlhQ1BMSjdJRjlselo2czlWclZQU0c0cVZ0Y3BxQWhNNmpIVm95OTRWSlMwQ0VkNVdJdzFEWGVFUWFvUWs3Q0NpUlF0Rzl0?oc=5",
+  "names": [],
+  "one_line": "Cardiff Council approved essential fire safety improvement works for a residential development.",
+  "recent": [],
+  "score": 0,
+  "sources": [
+   "Herald.Wales"
+  ],
+  "title": "Cardiff Council approves fire safety works for well-known residential development",
+  "topic": "Cardiff residential fire safety",
+  "us": false
+ },
  "cardoso-sundowns-psg-final": {
   "alerted": null,
   "big_sent": false,
@@ -9032,21 +9059,22 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-24T07:29:36+00:00",
+  "brk_at": "2026-12-24T08:08:39+00:00",
   "brk_score": 30,
   "eff": 30,
   "first_seen": "2026-12-23T22:41:18+00:00",
   "headlines": [
    "Two-vehicle crash on LBJ Freeway at Dowdy Ferry, Dallas TX",
    "Major freeway crash at LBJ and Dowdy Ferry, Dallas TX",
-   "Four-vehicle crash on North Central Service Road, Dallas TX"
+   "Four-vehicle crash on North Central Service Road, Dallas TX",
+   "Jackknifed semi blocks EB LBJ Freeway near Dowdy Ferry, Dallas TX"
   ],
   "hot": null,
-  "last_seen": "2026-12-24T07:29:36+00:00",
+  "last_seen": "2026-12-24T08:08:39+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWnVfeVpSUUd1Zy1KZi04M1g1ZnI4eXl0RFQyV3ZNMy1rYWgzRnJFMkdiSnhXQTg1dWhHOVNrZjlibDNSd0VNTGtOb0NwYUpJS09Ba2R6TXFQTlA2RXlHYktVMFFqSy1qckF2dWpvTTd0WlBWMGdJc3poTlE2SE5nenJQWHdwVW5FNUJxUFI1MjJuNWlmSGpCcWFYTEJjS3hiN0Y5TEI3aTBocmVqeHRV?oc=5",
-   "published": "2026-12-24T02:58:12+00:00",
-   "title": "Major freeway crash at LBJ and Dowdy Ferry, Dallas TX"
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNRG1NNmZHWFdCYm5rNG8zS0pJWFktVC1sRzVYMkFRVEZXRU5PbmdvamxwZTRvc05iSVh0aGprSVBjLUk3SmJ3WFFhekhBcGphOFlodkVCejlQWkRwLUFHdFJLNHBXQnBkcG5ua1NTZFNQMWRGRXp3SktiVWpNWkdZQ3dNT0xuUHl6bmoyb29tYWhCWktsMFNFYlZabEtWWkFlX0ZlVG91RFpjRGMwS0ZZNmkwdzB6V3pXSXhLMEdZZFRnY1dnNXBV?oc=5",
+   "published": "2026-12-24T03:21:12+00:00",
+   "title": "Jackknifed semi blocks EB LBJ Freeway near Dowdy Ferry, Dallas TX"
   },
   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWnVfeVpSUUd1Zy1KZi04M1g1ZnI4eXl0RFQyV3ZNMy1rYWgzRnJFMkdiSnhXQTg1dWhHOVNrZjlibDNSd0VNTGtOb0NwYUpJS09Ba2R6TXFQTlA2RXlHYktVMFFqSy1qckF2dWpvTTd0WlBWMGdJc3poTlE2SE5nenJQWHdwVW5FNUJxUFI1MjJuNWlmSGpCcWFYTEJjS3hiN0Y5TEI3aTBocmVqeHRV?oc=5",
   "names": [],
@@ -9059,6 +9087,11 @@
    },
    {
     "published": "2026-12-23T21:50:16+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   },
+   {
+    "published": "2026-12-24T03:21:12+00:00",
     "source": "NewsBreak: Local News & Alerts",
     "trade": false
    }
@@ -20331,40 +20364,6 @@
   "topic": "Calf rescued from sinkhole",
   "us": true
  },
- "mcminnville-helicopter-collision-ntsb": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -40,
-  "first_seen": "2026-12-17T07:45:28+00:00",
-  "headlines": [
-   "NTSB report offers new details on deadly helicopter collision near McMinnville"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-17T07:45:28+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOem91Yk1jaG0tRUlKM3ItNEM3NmdMOG5ORlhUWkQxUDNrVXg1YjlCcHJZQWw5dGFQekJxSkVGSFIzRUhEU0pZR3Vpd1lad3dGdlk0OVE3YW5ta2Q4cm1nZGIzRzdWQU82ZUVTSUV5a3pkVVBfZEpfRW1ySnU4ZlFkbllJdzk2UGZ3Y283LW0ya2FuQ0cwbmxwNUQzZWltRFNoeTBzZUZ3dzZ3MUY50gHAAUFVX3lxTE9ITnRBRE5VdmVjV3hIUDJLZFROY2tVVk9rbklISEJlazJqUVhjLWxCX0kxQjlqRGxRUjhZb3BWOUpSeHZxLVQ3TXZCNmpkME1qMDhYTzB6Y3BWQXN2YXQzclRtSWY0Zm9IWHBCZ0dyUmZMY0I4RElZdFZOanZxekdCa21oaWV2czljeFRHZU54b2VRY2ZINmxzd0RqYUxpMG5iYXlIWG41d3JVRGpyV0lwdG5IRXRrYWFFejNNQ2ZKYg?oc=5",
-   "published": "2026-12-17T07:28:00+00:00",
-   "title": "NTSB report offers new details on deadly helicopter collision near McMinnville"
-  },
-  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOem91Yk1jaG0tRUlKM3ItNEM3NmdMOG5ORlhUWkQxUDNrVXg1YjlCcHJZQWw5dGFQekJxSkVGSFIzRUhEU0pZR3Vpd1lad3dGdlk0OVE3YW5ta2Q4cm1nZGIzRzdWQU82ZUVTSUV5a3pkVVBfZEpfRW1ySnU4ZlFkbllJdzk2UGZ3Y283LW0ya2FuQ0cwbmxwNUQzZWltRFNoeTBzZUZ3dzZ3MUY50gHAAUFVX3lxTE9ITnRBRE5VdmVjV3hIUDJLZFROY2tVVk9rbklISEJlazJqUVhjLWxCX0kxQjlqRGxRUjhZb3BWOUpSeHZxLVQ3TXZCNmpkME1qMDhYTzB6Y3BWQXN2YXQzclRtSWY0Zm9IWHBCZ0dyUmZMY0I4RElZdFZOanZxekdCa21oaWV2czljeFRHZU54b2VRY2ZINmxzd0RqYUxpMG5iYXlIWG41d3JVRGpyV0lwdG5IRXRrYWFFejNNQ2ZKYg?oc=5",
-  "names": [],
-  "one_line": "The NTSB releases new details regarding a deadly helicopter collision near McMinnville.",
-  "recent": [
-   {
-    "published": "2026-12-17T07:28:00+00:00",
-    "source": "KPTV",
-    "trade": false
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "KPTV"
-  ],
-  "title": "NTSB report offers new details on deadly helicopter collision near McMinnville",
-  "topic": "Helicopter collision NTSB report",
-  "us": true
- },
  "medak-tractor-accident": {
   "alerted": null,
   "big_sent": false,
@@ -25856,73 +25855,6 @@
   "topic": "Port of LA hazardous fumigant container",
   "us": true
  },
- "port-of-la-hazardous-substance-response": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-16T20:54:42+00:00",
-  "brk_score": 65,
-  "checked_old": null,
-  "eff": 0,
-  "first_seen": "2026-12-15T07:28:13+00:00",
-  "headlines": [
-   "Port of LA chemical scare prompts emergency response",
-   "Port of Los Angeles chemical scare prompts emergency response",
-   "UPDATE 2: Unified Command stands down following hazardous substance release at Port of Los",
-   "UPDATE 2: Unified Command stands down following hazardous substance release at Port of Los Angeles",
-   "Hazardous container removed from Maersk ship in Port of Los Angeles",
-   "Container With Hazardous Fumigant Removed From Ship at Port of Los Angeles"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-17T07:54:07+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRXo4RGl1UmN0RmlaVE9QVVljc0NlbE1EQkVuOEVlcEFvX3NEdW0xazhWVmNMQWpVY1dTOWxiTlA4a3FnNjdrbExzRTUwVnl0MGhLWE16eWVPRXBoQXp3QTNBWUlGaFAzVW94dkV4bWlkbldkTEhONWhJckFwaTVIbjNKZGVVc29WRkp4NVVzcnk5TjVTNHRURk05M3VVeUk2T25faGc3R0hPZUxaWmlhS2R0QWpjY00?oc=5",
-   "published": "2026-12-17T07:42:01+00:00",
-   "title": "Container With Hazardous Fumigant Removed From Ship at Port of Los Angeles"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaEZwQmVOUDIwbS0zOFRUOU1INjdFUW9DUFZta296QVlZejV4RVdhc1VZTWtITDZPY1M1c2JWOWdBSjluSHJLZjdDNFpObEx4b3hKeVNLLWVseGcxMnEwNUM3WjNDVjRCSVppSDhYX214Q3dzM1FRUmhUQUFpaE9TVUlERktEZFBaOVM0NW5Ub0EzaURseFZOMUtjYXI5Y0NKQXFHWGFPQUtjZEg1cVVoVnBFTQ?oc=5",
-  "names": [],
-  "one_line": "The Coast Guard and LAFD are working to contain a hazardous material release at the Port of LA.",
-  "recent": [
-   {
-    "published": "2026-12-16T22:58:14+00:00",
-    "source": "United States Coast Guard News (.mil)",
-    "trade": false
-   },
-   {
-    "published": "2026-12-16T23:48:33+00:00",
-    "source": "United States Coast Guard News (.mil)",
-    "trade": false
-   },
-   {
-    "published": "2026-12-17T06:10:06+00:00",
-    "source": "Insurance Marine News",
-    "trade": true
-   },
-   {
-    "published": "2026-12-17T07:42:01+00:00",
-    "source": "MyNewsLA.com",
-    "trade": false
-   }
-  ],
-  "score": 65,
-  "sources": [
-   "United States Coast Guard News (.mil)",
-   "CBS News",
-   "Seatrade Maritime News",
-   "MyNewsLA.com",
-   "gCaptain",
-   "The Maritime Executive",
-   "Baird Maritime",
-   "safety4sea",
-   "dailydispatch.com",
-   "DailyDispatch.com",
-   "Insurance Marine News"
-  ],
-  "title": "Coast Guard, LAFD try to contain hazardous material release at Port of LA",
-  "topic": "Port of LA hazardous substance response",
-  "us": true
- },
  "port-otago-dredger-delivery": {
   "alerted": null,
   "big_sent": false,
@@ -28456,12 +28388,12 @@
   "yt": [
    {
     "channel": "Historic Travels",
-    "hours": 134,
+    "hours": 135,
     "id": "eAcQJQ-IhaM",
     "published": "2026-12-18T16:54:45+00:00",
     "ratio": 2.3,
     "title": "THEY GOT INSIDE BRITANNIC WRECK (complete series)",
-    "views": 83026
+    "views": 83084
    }
   ]
  },
@@ -32896,34 +32828,6 @@
   "topic": "Titanique musical UK tour",
   "us": true
  },
- "tivat-russian-owned-ship-sinks": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "eff": -25,
-  "first_seen": "2026-12-17T07:54:07+00:00",
-  "headlines": [
-   "Tivat: Russian-owned tourist ship sinks"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-17T07:54:07+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbEg4WWdWOEE4clVvLU14dVpONE9nc0ZxUGV0UElzbzhrd2c1V1gwQm15eEtNX1RXa1ZZZjFZQXRjXzZIc1BxcVI5R3dDWkVoYTdXanJleUVpS29mazY3YnAxUHhsZEZnLUdDdExjd2tzTXc0WFU3bFJoQ21zaDQ1WHlGSEhNYjVxUEloTlRmRjFDQdIBgwFBVV95cUxNdkRQWVRKZk1SZlptTnY5bVRCZWRrYmdtRlFIeTVFcXQ3RGdQeHRxR1F6ZFd0NjJvZXBlTV9HeEFBS2N5alIwb1gwbG55ZnNPQnl2WmkyYVdrZ0loVmJmUWczWWZNVk82bEFMejhPb2pMVTBaNVQwbU9LRnlac2d1REpGSQ?oc=5",
-   "published": "2026-12-16T08:59:02+00:00",
-   "title": "Tivat: Russian-owned tourist ship sinks"
-  },
-  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbEg4WWdWOEE4clVvLU14dVpONE9nc0ZxUGV0UElzbzhrd2c1V1gwQm15eEtNX1RXa1ZZZjFZQXRjXzZIc1BxcVI5R3dDWkVoYTdXanJleUVpS29mazY3YnAxUHhsZEZnLUdDdExjd2tzTXc0WFU3bFJoQ21zaDQ1WHlGSEhNYjVxUEloTlRmRjFDQdIBgwFBVV95cUxNdkRQWVRKZk1SZlptTnY5bVRCZWRrYmdtRlFIeTVFcXQ3RGdQeHRxR1F6ZFd0NjJvZXBlTV9HeEFBS2N5alIwb1gwbG55ZnNPQnl2WmkyYVdrZ0loVmJmUWczWWZNVk82bEFMejhPb2pMVTBaNVQwbU9LRnlac2d1REpGSQ?oc=5",
-  "names": [],
-  "one_line": "A Russian-owned tourist ship has sunk off the coast of Tivat.",
-  "recent": [],
-  "score": 40,
-  "sources": [
-   "vijesti.me"
-  ],
-  "title": "Tivat: Russian-owned tourist ship sinks",
-  "topic": "Russian-owned tourist ship sinks",
-  "us": false
- },
  "toledo-car-crashes-post-office": {
   "alerted": null,
   "big_sent": false,
@@ -34292,12 +34196,12 @@
   "yt": [
    {
     "channel": "Final Berth",
-    "hours": 224,
+    "hours": 225,
     "id": "0FEbpcfV0d4",
     "published": "2026-12-14T22:45:28+00:00",
     "ratio": 3.3,
     "title": "How Did USS Batfish End Up This Far Inland?",
-    "views": 53285
+    "views": 53365
    }
   ]
  },
@@ -36475,12 +36379,12 @@
   "yt": [
    {
     "channel": "Embrace Today",
-    "hours": 162,
+    "hours": 163,
     "id": "5QwCRAbR-Oc",
     "published": "2026-12-17T13:00:22+00:00",
     "ratio": 2.5,
     "title": "Cruise Casual Goes to Far! Cruise News",
-    "views": 70142
+    "views": 70184
    }
   ]
  },
@@ -36528,12 +36432,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 89,
+    "hours": 90,
     "id": "47a6wDfNC_M",
     "published": "2026-12-20T14:00:06+00:00",
     "ratio": 1.1,
     "title": "Most Incredible Cruise Ship Videos Ever Captured in 2026, Ep 14",
-    "views": 70783
+    "views": 70788
    }
   ]
  },
@@ -36608,12 +36512,12 @@
    },
    {
     "channel": "Unreal Zone",
-    "hours": 185,
+    "hours": 186,
     "id": "en050LEYOZw",
     "published": "2026-12-16T14:00:03+00:00",
     "ratio": 1.4,
     "title": "Idiots in Boats Caught on Camera | Ep. 33 (Best of 2026)",
-    "views": 87940
+    "views": 88049
    },
    {
     "channel": "Unreal Zone",
@@ -36666,12 +36570,12 @@
    },
    {
     "channel": "Unreal Zone",
-    "hours": 137,
+    "hours": 138,
     "id": "iccmuTyekGc",
     "published": "2026-12-18T14:00:14+00:00",
     "ratio": 1.8,
     "title": "Idiots in Boats Caught on Camera | Ep. 34 (Best of 2026)",
-    "views": 115564
+    "views": 115737
    },
    {
     "channel": "Unreal Zone",
@@ -36709,12 +36613,12 @@
   "yt": [
    {
     "channel": "Shaft Alley",
-    "hours": 105,
+    "hours": 106,
     "id": "reGApIzZ6fg",
     "published": "2026-12-19T22:00:10+00:00",
     "ratio": 3.1,
     "title": "John Wayne's Yacht Was a World War II Minesweeper — Is She Still Sailing?",
-    "views": 145239
+    "views": 145465
    }
   ]
  },
@@ -36740,12 +36644,12 @@
   "yt": [
    {
     "channel": "Maritime Ledger",
-    "hours": 171,
+    "hours": 172,
     "id": "Xpl3qJgNr1s",
     "published": "2026-12-17T04:00:34+00:00",
     "ratio": 10.5,
     "title": "How Philippines Built a Fishing Powerhouse (without anyone noticing)",
-    "views": 45097
+    "views": 45093
    }
   ]
  },
@@ -36771,12 +36675,12 @@
   "yt": [
    {
     "channel": "Cruise News Today",
-    "hours": 162,
+    "hours": 163,
     "id": "62UmQnIcGLE",
     "published": "2026-12-17T12:29:20+00:00",
     "ratio": 1.8,
     "title": "Royal Caribbean Cracks Down on Cruise Passengers",
-    "views": 76742
+    "views": 76750
    }
   ]
  },
