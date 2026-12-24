@@ -1,5 +1,5 @@
 {
- "ai_calls": 204,
+ "ai_calls": 205,
  "alerts": [],
  "blocked": [
   {
@@ -1477,6 +1477,41 @@
    "story": "ship-launches-2026",
    "title": "SDHI to Build Four Methanol Ready Dry Cargo Vessels for Wilson ASA",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "local-crime-tacoma",
+   "title": "Five handed hefty sentences for the murder and decapitation of Cancun man",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "highway-accident",
+   "title": "Playa del Carmen driver treated and released at the scene of a single vehicle rollover",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "coast-guard-missing-person-search",
+   "title": "Swimmer reported having problems by beachgoers drowns off Cancun beach",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "china-coast-guard-rescue",
+   "title": "China rescues four Malaysian sailors from distressed yacht in South China Sea",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "cruise-passenger-theft",
+   "title": "Canadian senior accused of stealing $23K Rolex aboard Norwegian cruise ship in Miami-Dade",
+   "us": true
   }
  ],
  "morning_sent": true,
