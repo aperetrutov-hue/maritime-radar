@@ -1,4 +1,4 @@
-# News board — Thu 24 Dec 18:26 Vilnius
+# News board — Thu 24 Dec 18:55 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -18,9 +18,9 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **86** 🇺🇸 🎥 **Starship sonic booms** — Residents in South Texas reported loud sonic booms as the SpaceX Starship returned to Earth.
   - Angle: Loud sonic booms reported across South Texas as Starship returns · Show: sonic boom footage
   - 2 outlets · first report 44 h ago · YT best: VideoFromSpace 2.7M in 43.5h · [news](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMDliSmhXa3B2T2NZSUJFRXNiNmVXM0tkRS1CVTRNZzA4dTFlZW1rRmNycmpjbFJ2a0wzb2xGR3RhbTFvcUQtWnkwZEcyUS1fM2FhVVhJWTNBYUFXZW44QWI1Y3dmcVdjQTRUMFh4RG5qLXl4ZHBQWmZsMlppQTVLQnJfVTJ0M1lVRGdVeGdNOE52NkNSVjZudFpDU1dLdTJ5d09qWC1Kbml2MlFYNTdZRk5ZSmxVQUZQb1Yw?oc=5)
-- **64** 🇺🇸 🎥 **ISS emergency spacewalk** — NASA and Canadian astronauts are conducting an emergency spacewalk to repair a failed cooling pump on the International Space Station.
-  - Angle: Astronauts perform urgent Christmas Eve spacewalk to repair ISS cooling system · Show: spacewalk footage · Next: Completion of cooling system repair
-  - 24 outlets · first report 43 h ago · [news](https://news.google.com/rss/articles/CBMifEFVX3lxTE9xOEhWQmNRcHJQRXVfX1BIYm1XOEVFUVlkNUtqbjI1cUw2R1diWXczdU1rc2dwODB2TUJubllNcDUyUlA3cUtoT2ZSVHFKeTVvam4xM19NX0JtNGhycnV0cEtKNzhqVzlHUTlrMVJleDF5Q1N2V3NVSWtYSHM?oc=5)
+- **64** 🇺🇸 🎥 **ISS emergency spacewalk** — NASA astronauts are conducting an emergency Christmas Eve spacewalk to replace a failed coolant pump on the International Space Station.
+  - Angle: Astronauts perform urgent Christmas Eve spacewalk to repair ISS · Show: spacewalk footage · Next: Completion of cooling system repair
+  - 26 outlets · first report 43 h ago · [news](https://news.google.com/rss/articles/CBMif0FVX3lxTE9uOUtKdDdPUG5ySDVIdWZVcGpIMXdnWG54aF9BeVVzYndyZ3d3UDdIYXRjOXRtb0RTT0E1UDlQSTZhc1ZBNlpOV2k5dFpsbHFBRl9iVEZpakppbkJfaVFqVWNDT0xkZkRDQ1dtNThFQ1NPcUlnd0c5dEkwZ2FuUm8?oc=5)
 - **54** 🇺🇸 📹 **Curiosity rover mission record** — NASA's Curiosity rover has become the longest-operating surface mission on Mars after 14 years.
   - Angle: NASA's Curiosity rover sets record for longest-operating Mars mission · Show: Mars selfie
   - 15 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMid0FVX3lxTE1ndVQtaFNnWTVWMUQxRDkzMl83aU5ERWJZNTNXSjBvYlkyaFA1WW5Cd3ZESk14LVJqbXlLNVFVMkd2MkxZbGNDYzFJUldrRnpYWFdxQngyOGZXbDF6ejBPVUp6amdMV2xVSDFXckloOG9fdU9QZ2xv?oc=5)
