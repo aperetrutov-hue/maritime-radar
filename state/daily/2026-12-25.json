@@ -1,5 +1,5 @@
 {
- "ai_calls": 19,
+ "ai_calls": 20,
  "alerts": [],
  "blocked": [
   {
@@ -106,6 +106,27 @@
    "story": "greek-wreck-archaeology",
    "title": "Winter seas off Lizard Point are moving a 1721 shipwreck’s cannon",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "cruise-passenger-health-monitoring",
+   "title": "What to know about Nebraska's National Quarantine Unit as it prepares to bring in hantavirus cruise ship passengers",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "greek-wreck-archaeology",
+   "title": "A sunken stone 'bridge' in a Mallorca cave was said to put people on the island 5,600 years ago, over a m",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "highway-accident",
+   "title": "3-vehcile crash involving tanker truck on Hwy 46 in SLO County, one airlifted to hospital",
+   "us": true
   }
  ],
  "morning_sent": false,
