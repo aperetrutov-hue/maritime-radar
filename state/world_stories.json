@@ -2390,7 +2390,7 @@
    "Inquirer.net",
    "Manila Bulletin"
   ],
-  "pot": 23,
+  "pot": 19,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -3616,7 +3616,7 @@
    "Ahmedabad Mirror",
    "Nagaland Post"
   ],
-  "pot": 15,
+  "pot": 11,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -3717,7 +3717,7 @@
    "Dawn",
    "Nagaland Post"
   ],
-  "pot": 8,
+  "pot": 4,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -3755,7 +3755,7 @@
    "Ahmedabad Mirror",
    "Nagaland Post"
   ],
-  "pot": 2,
+  "pot": 0,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -3940,7 +3940,7 @@
    "WRGB",
    "news2028.bsky.social"
   ],
-  "pot": 42,
+  "pot": 38,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -3971,7 +3971,7 @@
    "WRGB",
    "news2028.bsky.social"
   ],
-  "pot": 42,
+  "pot": 38,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -5003,18 +5003,18 @@
   "war": false
  },
  "alaska-airlines-emergency-landing": {
-  "angle": "Alaska Airlines flight makes emergency landing after losing autopilot and radio at 35,000 feet",
+  "angle": "Alaska Airlines jet makes emergency landing after losing autopilot",
   "event": true,
   "first": "2026-12-23T12:00:00+00:00",
   "first_seen": "2026-12-23T20:47:35+00:00",
   "fresh": true,
   "last_dev": "2026-12-23T12:00:00+00:00",
-  "last_seen": "2026-12-24T11:34:04+00:00",
+  "last_seen": "2026-12-24T12:03:17+00:00",
   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVmQzNEpkdGktSFZuQWFQSUs4cGNicF9uV0thdkEyVDJwQjZSUFRmUDJBMnJEcGlTQkZuc1VPMC1hbHNLTlJLTWpIQlBnbWhKcWlTc2Zpb0s1amY2Vl9IQ3NTaFdYeFhjQmpGbHVITmFDc1h2OXNkN2tiOHJaZHBuNDFlakNjMTRnZlBoZnhMa1MzbkdPRThDaHdvay04ZGE5REdoenF5LXRzRXFHMDVJb2d1Uk1kNWVtQWQ4VWFHWUY?oc=5",
   "next": "NTSB preliminary report",
   "next_date": "2027-01-24",
   "niche": "FLIGHT",
-  "one_line": "An Alaska Airlines E175 made a safe emergency landing in San Jose after losing key flight systems mid-air.",
+  "one_line": "An Alaska Airlines jet made an emergency landing in San Jose after losing autopilot and brakes at 35,000 feet.",
   "outlets": [
    "Air Traveler Club",
    "Hoodline",
@@ -5026,7 +5026,7 @@
   "sent": null,
   "size": 6,
   "title": "Alaska Airlines Jet Loses Autopilot, Brakes at 35,000 Feet, Makes Emergency Landing in San Jose",
-  "topic": "Alaska Airlines emergency landing",
+  "topic": "Alaska Airlines emergency",
   "us": 2,
   "visual": 2,
   "visual_what": "plane on tarmac",
@@ -6812,32 +6812,6 @@
   "visual_what": "historic message photos",
   "war": false
  },
- "andes-plane-crash-survivors-netflix-documentary": {
-  "angle": "Where Are the 1972 Andes Plane Crash Survivors Now? Netflix Special Revisits Lives",
-  "event": false,
-  "first": "2026-12-18T22:34:00+00:00",
-  "first_seen": "2026-12-19T11:55:32+00:00",
-  "fresh": false,
-  "last_dev": "2026-12-18T22:34:00+00:00",
-  "last_seen": "2026-12-19T11:55:32+00:00",
-  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVjFHZTVQUVJfTl9Fb2xDcjQ4QTdnTjQ1Ml9xMEh6SWNHd0M0dWphTFVEel9za2ZOSWpZUWJFaTBoSi04SnBsR282aTdvN3RPSDlDbEVxZDVKTklUTWowVjRWUnVGMVhSSWQzMFhCWHpUaDhjMVoySVI3ZTB2VWZ2SzNCT1E1QQ?oc=5",
-  "niche": "FLIGHT",
-  "one_line": "Netflix documentary 'Beyond Society' revisited the lives of the 1972 Andes plane crash survivors decades after their rescue.",
-  "outlets": [
-   "Biography: Historical and Celebrity Profiles",
-   "People.com"
-  ],
-  "pot": 0,
-  "proven": false,
-  "sent": null,
-  "size": 3,
-  "title": "Where Are the Andes Plane Crash Survivors Now? Netflix’s ‘Beyond Society’ Revisits Their Lives After Rescue",
-  "topic": "Andes plane crash survivors documentary",
-  "us": 1,
-  "visual": 1,
-  "visual_what": "archival documentary photos",
-  "war": false
- },
  "andes-plane-crash-survivors-retrospective": {
   "angle": "Retrospective on the 1972 Andes Plane Crash Survivors",
   "event": false,
@@ -7878,7 +7852,7 @@
    "Times of Suriname",
    "联合早报"
   ],
-  "pot": 45,
+  "pot": 41,
   "proven": false,
   "sent": null,
   "size": 9,
@@ -7923,7 +7897,7 @@
   "war": false
  },
  "asansol-chinakuri-coal-mine-blast": {
-  "angle": "12 arrested in deadly India coal mine blast as death toll hits 42",
+  "angle": "Survivor recounts horror of Bengal coal mine explosion",
   "cap_skipped": "2026-12-22T12:10:33+00:00",
   "dup_of_sent": true,
   "dup_why": "R2 same event, same news, already sent",
@@ -7931,13 +7905,13 @@
   "first": "2026-12-19T00:50:17+00:00",
   "first_seen": "2026-12-19T22:48:31+00:00",
   "fresh": true,
-  "last_dev": "2026-12-23T18:46:57+00:00",
-  "last_seen": "2026-12-24T11:34:04+00:00",
-  "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNR1dKYUNtVHhlMFdYa0tSdTdISUhwbno3X0FhTDRqMjlaY3BuTlRIb2swSFpxaWhReWxvNFRYWjE0M2ZMUE5OeXNqRzBzdXFRb0EtLVhCdEZOOGlfZkliUE1fUmpNYm9Sc2ZQVnhqTW55ZXpSZHB5dmFhN3U4UFFkZDBGSzNxMjlXTFdUYkc4MndSNWZSZjh3LW1KeXJjSEUyR29kZUMteFd2UnFaUDdid0tQaWMyVnRDU1lPNW1yYl8zQkNLUWE4bGZRNTVBdk1SV1Rzag?oc=5",
-  "next": "dewatering completion",
+  "last_dev": "2026-12-24T12:03:17+00:00",
+  "last_seen": "2026-12-24T12:03:17+00:00",
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNeXNGdkM3ZHE2VlFENVVRMzZfczY2NFZkcFBCT0ZkWGVMbWkwM0NWM1pocmk1bTMyRlR6TWpiV2RrSFQxOEQ0dEtFYVFISENXaHNiS0w3VVJFTjUxYlRIOFZPUXR0VVk5QmtraWx6aHBqM1ZfcDlhUnl3Qm5RQ0V5aVY1WWNmblRaYTROMXhWTUlrcDVXRzNlUkI4aDdJY2c?oc=5",
+  "next": "Recovery of remaining bodies",
   "next_date": "2026-12-26",
   "niche": "ENG",
-  "one_line": "Twelve people, including company directors, have been arrested following a coal mine explosion in West Bengal that killed 42 people.",
+  "one_line": "Survivors describe the gas and fire explosion that tore through the Bengal coal mine.",
   "outlets": [
    "740 The FAN",
    "8AM Media",
@@ -8090,11 +8064,11 @@
   "proven": false,
   "sent": null,
   "size": 9,
-  "title": "All 10 accused arrested in Chinakuri mine blast case; mining firm director, GM held",
+  "title": "Survivor describes gas and fire explosion that tore through Bengal mine",
   "topic": "Asansol coal mine disaster",
   "us": 1,
   "visual": 3,
-  "visual_what": "rescue operations",
+  "visual_what": "mine rescue site",
   "war": false,
   "yt_best": {
    "channel": "News18 MP Chhattisgarh",
@@ -9433,7 +9407,7 @@
    "The New Indian Express",
    "The Tribune"
   ],
-  "pot": 30,
+  "pot": 26,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -10681,7 +10655,7 @@
    "The Times of India",
    "The Tribune"
   ],
-  "pot": 41,
+  "pot": 37,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -10711,7 +10685,7 @@
    "The Economic Times",
    "The Times of India"
   ],
-  "pot": 47,
+  "pot": 43,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -11187,7 +11161,7 @@
    "Hindustan Times",
    "Magzter"
   ],
-  "pot": 31,
+  "pot": 27,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -11377,7 +11351,7 @@
    "The Times of India",
    "The Tribune"
   ],
-  "pot": 48,
+  "pot": 44,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -12010,7 +11984,7 @@
    "NDTV",
    "NDTV Profit"
   ],
-  "pot": 26,
+  "pot": 22,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -13449,7 +13423,7 @@
    "اسلام تايمز",
    "امید رادیو"
   ],
-  "pot": 66,
+  "pot": 62,
   "proven": false,
   "sent": null,
   "size": 9,
@@ -14006,7 +13980,7 @@
    "The Economic Times",
    "The Times of India"
   ],
-  "pot": 47,
+  "pot": 43,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -15197,7 +15171,7 @@
    "The Economic Times",
    "The Times of India"
   ],
-  "pot": 41,
+  "pot": 37,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -16129,7 +16103,7 @@
    "The Economic Times",
    "The Times of India"
   ],
-  "pot": 41,
+  "pot": 37,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -16161,7 +16135,7 @@
    "The Times of India",
    "WION"
   ],
-  "pot": 41,
+  "pot": 37,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -16360,7 +16334,7 @@
    "Hindustan Times",
    "Magzter"
   ],
-  "pot": 25,
+  "pot": 21,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -17986,34 +17960,6 @@
   "visual_what": "real estate graphs",
   "war": false
  },
- "automatic-military-draft-registration-2026": {
-  "angle": "Automatic Military Draft Registration Set to Start With No Plan in Place",
-  "event": false,
-  "first": "2026-12-19T11:20:00+00:00",
-  "first_seen": "2026-12-19T11:55:32+00:00",
-  "fresh": true,
-  "last_dev": "2026-12-19T11:20:00+00:00",
-  "last_seen": "2026-12-19T11:55:32+00:00",
-  "link": "https://thehill.com/policy/defense/6289146-government-auto-register-men-draft-no-plan/",
-  "niche": "MILITARY",
-  "one_line": "The U.S. prepares to automatically register young men in the military draft database starting soon.",
-  "outlets": [
-   "Delawareonline.com",
-   "Reader's Digest",
-   "The Hill"
-  ],
-  "pot": 0,
-  "proven": false,
-  "sent": null,
-  "size": 0,
-  "title": "Automatic draft registration to start Friday with no plan in place",
-  "topic": "Automatic military draft registration 2026",
-  "trend": "automatic military draft registration 2026",
-  "trend_traffic": 5000,
-  "us": 2,
-  "visual": 0,
-  "war": false
- },
  "avalanche-5-kraken-4-ot-nhl": {
   "angle": "Avalanche Rally Past Kraken 5-4 in Overtime After MacKinnon's Late Equalizer",
   "event": true,
@@ -18033,7 +17979,7 @@
    "Sportsnet.ca",
    "TSN"
   ],
-  "pot": 40,
+  "pot": 36,
   "proven": true,
   "sent": null,
   "size": 4,
@@ -19374,7 +19320,7 @@
    "OrissaPOST",
    "The Statesman"
   ],
-  "pot": 27,
+  "pot": 23,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -23856,16 +23802,17 @@
   "war": false
  },
  "bolivia-gold-mine-rescue": {
-  "angle": "26 miners rescued alive after flash flood traps them in Bolivia gold mine",
+  "angle": "26 miners rescued alive after 2 days trapped in Bolivia gold mine",
+  "dup_of_sent": true,
   "event": true,
   "first": "2026-12-23T16:00:51+00:00",
   "first_seen": "2026-12-24T11:34:04+00:00",
   "fresh": true,
-  "last_dev": "2026-12-23T16:00:51+00:00",
-  "last_seen": "2026-12-24T11:34:04+00:00",
+  "last_dev": "2026-12-24T12:03:17+00:00",
+  "last_seen": "2026-12-24T12:03:17+00:00",
   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9qYmlIMzJmR05NeUY2eXVETzIwNXFPSGMyMW8xZGxaMFJZa25aVXljQjF6TEd5dXQ5S1FrNi1wQ3dXME1MVHllbU5zWF9YSy1nU1hMUlVKcjhQS21wcnNnQzFnTFNBVEZkWXltZkxiV004d0NSNUllRA?oc=5",
-  "niche": "DISASTER",
-  "one_line": "At least 26 miners were rescued after being trapped for two days by flash floods in a Bolivian gold mine.",
+  "niche": "ENG",
+  "one_line": "26 miners were rescued alive after being trapped for nearly 2 days inside a gold mine in Bolivia.",
   "outlets": [
    "Egyptian Gazette",
    "Kuwait Times",
@@ -28131,7 +28078,7 @@
    "wfmz.com",
    "xpodtech.com"
   ],
-  "pot": 66,
+  "pot": 62,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -30305,7 +30252,7 @@
    "NewsBreak: Local News & Alerts",
    "Us Weekly"
   ],
-  "pot": 19,
+  "pot": 15,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -30613,58 +30560,6 @@
   "visual_what": "snowy highway footage",
   "war": false
  },
- "california-winter-storm-warning-snow-yosemite": {
-  "angle": "Winter Storm Warnings Issued Across California with Up to 3 Feet of Snow and 65 mph Gusts",
-  "event": true,
-  "first": "2026-12-18T19:51:36+00:00",
-  "first_seen": "2026-12-19T11:55:32+00:00",
-  "fresh": true,
-  "last_dev": "2026-12-18T19:51:36+00:00",
-  "last_seen": "2026-12-19T11:55:32+00:00",
-  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9iNUJFeXdJQU1KSE1TblZNUC1PZFpGbTlWbFRFdXc4LUNrRnI1RHJfV0tBQkhramJHdEZ1WjYyZTlPQzU0LWZwOUlfbVlLckRlREpkQ2hzQzZMRmUyZmZnNmJreXg2Y2RndG5sTWRqdw?oc=5",
-  "next": "Storm peak and snowfall totals",
-  "next_date": "2026-12-21",
-  "niche": "WEATHER",
-  "one_line": "Winter storm warnings were issued across California, including Yosemite where gusts are expected to hit 65 mph alongside heavy mountain snow.",
-  "outlets": [
-   "NewsBreak: Local News & Alerts",
-   "Sacramento Bee",
-   "Whittier Daily News"
-  ],
-  "pot": 40,
-  "proven": true,
-  "sent": null,
-  "size": 7,
-  "title": "UPDATE: Winter storm warning issued for California for Sunday and Monday",
-  "topic": "California winter storm warning Yosemite snow",
-  "us": 2,
-  "visual": 2,
-  "visual_what": "snow-covered highway and mountains",
-  "war": false,
-  "yt_best": {
-   "channel": "EarthScope",
-   "hours": 16.0,
-   "title": "California's Big Storm Sunday: Sierra Snow, High Winds & Coastal Flooding",
-   "vid": "_gzkzkLd0Dw",
-   "views": 193495,
-   "vph": 12094,
-   "x": 0
-  },
-  "ytc": {
-   "best": {
-    "channel": "EarthScope",
-    "hours": 16.0,
-    "title": "California's Big Storm Sunday: Sierra Snow, High Winds & Coastal Flooding",
-    "vid": "_gzkzkLd0Dw",
-    "views": 193495,
-    "vph": 12094
-   },
-   "best_vph": 12094,
-   "footage": false,
-   "n": 2
-  },
-  "ytc_at": "2026-12-19T12:25:09+00:00"
- },
  "california-winter-storm-warnings": {
   "angle": "Winter Storm Warnings Issued for California Mountains with Gusts to 65 MPH",
   "event": true,
@@ -30799,7 +30694,7 @@
    "NanaimoNewsNOW",
    "deeparrival.com"
   ],
-  "pot": 7,
+  "pot": 3,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -30851,7 +30746,7 @@
    "Canadian Defence Review",
    "www.vanguarddefence.ca"
   ],
-  "pot": 2,
+  "pot": 0,
   "proven": false,
   "sent": null,
   "size": 1,
@@ -30877,7 +30772,7 @@
    "Canadian Defence Review",
    "www.vanguarddefence.ca"
   ],
-  "pot": 18,
+  "pot": 14,
   "proven": false,
   "sent": null,
   "size": 1,
@@ -30903,7 +30798,7 @@
    "Canadian Defence Review",
    "www.vanguarddefence.ca"
   ],
-  "pot": 2,
+  "pot": 0,
   "proven": false,
   "sent": null,
   "size": 1,
@@ -31485,7 +31380,7 @@
    "Business Standard",
    "thesbhatar.bsky.social"
   ],
-  "pot": 35,
+  "pot": 31,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -33303,7 +33198,7 @@
    "The News International",
    "The Times of India"
   ],
-  "pot": 56,
+  "pot": 52,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -33442,7 +33337,7 @@
    "WSOC TV",
    "cedarnews.net"
   ],
-  "pot": 27,
+  "pot": 23,
   "proven": false,
   "sent": null,
   "size": 4,
@@ -33708,37 +33603,6 @@
   "us": 2,
   "visual": 2,
   "visual_what": "basketball game preview graphics",
-  "war": false
- },
- "chicago-midway-mysterious-object-sighting": {
-  "angle": "Southwest Pilots Report Mysterious Large Object in the Sky Near Chicago Midway",
-  "event": true,
-  "first": "2026-12-18T13:30:00+00:00",
-  "first_seen": "2026-12-19T10:27:44+00:00",
-  "fresh": true,
-  "last_dev": "2026-12-18T13:30:00+00:00",
-  "last_seen": "2026-12-19T11:55:32+00:00",
-  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPMnBDNXBMT3NIMWpYRWprX0xJTTRieFRvT2JIMUhQakpqbUU5UXN6ZU50ai1ua0ZQSFlqeVFiUnNNN1JGejduY0xYMUJ2a2g0RUF4U3RkTzNaakZkeFBTbDgzNUhPeDd5X2hmblJEaWRkMC1XbFhmWmpOYWwwR3IwQ1A2aUNObEl2NFRSNG00RW1hd1ZCclE4UmtEOWtrbzQ1RUlQQ0VYQW5TR0FTTDF0TFFEdkYzb1h0ejhBcjFEWGRQalhPazU00gHbAUFVX3lxTE1uYzdoUTUtWnZBVVdWSnlZN0FOR3E5Y3FIR1hqSk5WTjBGcjJVbzZ5WTdHSG1ERWR3S212aXA0V3FMd0FjY3JlZXZFaldfdTFzTC1jVHByRjcwTUtLWDhtS1VNS1pEcEozcVB0MXFkdW9IME9fUUcwN25DQnpNNE1Sa21obkw0eFZxLV9kdE1JM1MtT3ZEbVBKRmxmOFhLZWg3cGhwcjRheVFINmJ4NTZTMFV2eGp1NlljOUdNbFlHNmNDNXREVm5mWHhNeUZUUGVFNWp2c24zQ0VfYw?oc=5",
-  "next": "FAA investigation findings",
-  "next_date": "2026-12-25",
-  "niche": "MYSTERY",
-  "one_line": "Southwest Airlines pilots reported spotting a mysterious, large object in the sky near Chicago Midway airport.",
-  "outlets": [
-   "Cleveland.com",
-   "Daily Times",
-   "Haberler.com",
-   "Hoodline",
-   "upi"
-  ],
-  "pot": 11,
-  "proven": false,
-  "sent": null,
-  "size": 6,
-  "title": "Southwest pilots spot mysterious object near Chicago airport. What could it have been?",
-  "topic": "Southwest pilots mystery object Chicago Midway",
-  "us": 2,
-  "visual": 0,
-  "visual_what": "flight path map",
   "war": false
  },
  "chicago-midway-mystery-object-sighting": {
@@ -34645,7 +34509,7 @@
    "Головне в Україні",
    "Українські Національні Новини (УНН)"
   ],
-  "pot": 52,
+  "pot": 48,
   "proven": true,
   "sent": null,
   "size": 7,
@@ -36158,7 +36022,7 @@
    "The New Indian Express",
    "The Tribune"
   ],
-  "pot": 35,
+  "pot": 31,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -36553,33 +36417,6 @@
   "us": 0,
   "visual": 2,
   "visual_what": "mine site operations",
-  "war": false
- },
- "chinakuri-mine-surface-drilling-rescue": {
-  "angle": "Rescuers Plan Surface Drilling to Reach Trapped Bengal Miners Amid Flooding",
-  "dup_of_sent": true,
-  "event": true,
-  "first": "2026-12-19T06:42:16+00:00",
-  "first_seen": "2026-12-19T11:55:32+00:00",
-  "fresh": true,
-  "last_dev": "2026-12-19T06:42:16+00:00",
-  "last_seen": "2026-12-19T11:55:32+00:00",
-  "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQa1Q1WUdCd1ZMQkZpR3pHTWVkQmZXUkpGRVFTS0tCV2t1QXp1SEp3YjM5R19TbkR5YW45aEdNZ0xZTGpUZTBrWmEzODNRMkRpXzJJSXBwZkdtR21nY2RnTjhTNm92Sk15NUZZbWh3Z3otdEF4dE5CeXVhRXdvRlE2bnc0NGFWQjRyMS1Ha0hJVjhxVzRYVzluUUE0VkxZMXFYN2VZZVhGTVRBNjFzZ1Q4ZHpRRmJjdUpCejZ2WUJmenh3eXZJVUVmemthTkNGM2ZiUEVoWTkxRTFfMUhaWjBSa2tNOHZBY0l0dE13dFhHek5hOU1OeEZB0gH8AUFVX3lxTE1rREFnaFRHdTRDV053Uk9mR01tRVdIWERyQWVRSVpockpKWG90bXVqRE42T012QjhGR3FtSTZ4akFvajlqa05MQWVVQjVTUTlvaHpvU1RhTXota3praTRCWElyZURmLWFDX2c3bFVhVzJCdjNmUXNUQnpFWmp5X2dpYldSeWxWemVNcnA3VmdjbHhITkc2cmZfYUNXSnduTHlIWURBSlh6dHl3Zlhxc056YW4zMG1RWGQyOHg4bzFTMXdtLTdpdXBsSTc5bkdKWm94aVYyODVjeU12Y3BSYTFtcjdBblBmRUdLTFJXQXVQN0V6bm5xZlBZZENQbQ?oc=5",
-  "niche": "ENG",
-  "one_line": "Rescuers planned surface drilling to reach trapped miners at the Chinakuri mine in Bengal as flooding and toxic gases hampered efforts.",
-  "outlets": [
-   "The Indian Express",
-   "The Week"
-  ],
-  "pot": 19,
-  "proven": false,
-  "sent": null,
-  "size": 7,
-  "title": "Rescuers plan surface drilling to reach trapped Chinakuri miners in Bengal as flooding, toxic gasses hamper efforts",
-  "topic": "Chinakuri mine surface drilling",
-  "us": 0,
-  "visual": 2,
-  "visual_what": "surface drilling equipment",
   "war": false
  },
  "chinese-cargo-ship-captain-evacuated": {
@@ -37025,14 +36862,27 @@
   "war": false,
   "yt_best": {
    "channel": "Eyewitness News ABC7NY",
-   "comp": false,
-   "hours": 13.5,
-   "title": "Christmas Eve super soaker to bring heavy rain, damaging winds",
-   "vid": "nVAbpwwLDCo",
-   "views": 142974,
-   "vph": 10607,
-   "x": 168
-  }
+   "hours": 14.0,
+   "title": "Christmas Eve storm timeline: When rain, wind will hit NYC area",
+   "vid": "ZFXOvayiFms",
+   "views": 258276,
+   "vph": 18473,
+   "x": 0
+  },
+  "ytc": {
+   "best": {
+    "channel": "Eyewitness News ABC7NY",
+    "hours": 14.0,
+    "title": "Christmas Eve storm timeline: When rain, wind will hit NYC area",
+    "vid": "ZFXOvayiFms",
+    "views": 258276,
+    "vph": 18473
+   },
+   "best_vph": 18473,
+   "footage": false,
+   "n": 9
+  },
+  "ytc_at": "2026-12-24T12:03:17+00:00"
  },
  "christmas-eve-winter-storm": {
   "angle": "Christmas Eve Storm: Millions Under Emergency Declarations as Blizzard Hits",
@@ -39375,7 +39225,7 @@
    "Canadian Defence Review",
    "www.vanguarddefence.ca"
   ],
-  "pot": 23,
+  "pot": 19,
   "proven": false,
   "sent": null,
   "size": 2,
@@ -39401,7 +39251,7 @@
    "Canadian Defence Review",
    "www.vanguarddefence.ca"
   ],
-  "pot": 17,
+  "pot": 13,
   "proven": false,
   "sent": null,
   "size": 1,
@@ -40028,7 +39878,7 @@
    "Türkiye Today",
    "UA.NEWS"
   ],
-  "pot": 19,
+  "pot": 15,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -42360,32 +42210,6 @@
   "us": 1,
   "visual": 2,
   "visual_what": "cruise ship at sea",
-  "war": false
- },
- "cruise-ship-alters-course-rescue-small-boat": {
-  "angle": "Cruise Ship Alters Course to Initiate Rescue Operation for Person Drifting on Small Boat",
-  "event": true,
-  "first": "2026-12-18T19:29:26+00:00",
-  "first_seen": "2026-12-19T11:55:32+00:00",
-  "fresh": true,
-  "last_dev": "2026-12-18T19:29:26+00:00",
-  "last_seen": "2026-12-19T11:55:32+00:00",
-  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTUtPb3BOQm4tbnFYSFI0eE1wZnJkQjVQSl9YRXE2eXhkSHhkakQ0SEZhNF9JRDlnMkhYWkc0WFJ3cWUxRl9rcE1MLXJJWDl4T2Z4U1YwTHQ4RU5lWTlGNjkyd1FCUUVKcG5WYXNYQnJOdlB4NFk3OXVRRF9oRFk1amxkWEdOX0hmZGZPU2JsbzNPdUFNdExkQVVqcUxFRXNyUi16aWtR?oc=5",
-  "niche": "BOAT",
-  "one_line": "A cruise ship altered its course to execute a rescue operation for a person drifting at sea on a small boat.",
-  "outlets": [
-   "AOL.co.uk",
-   "People.com"
-  ],
-  "pot": 11,
-  "proven": false,
-  "sent": null,
-  "size": 6,
-  "title": "Cruise Ship Alters Course to ‘Initiate Rescue Operation’ for Person Drifting at Sea on Small Boat: Report",
-  "topic": "Cruise ship rescues person drifting at sea",
-  "us": 1,
-  "visual": 1,
-  "visual_what": "cruise ship deck photos",
   "war": false
  },
  "cruise-ship-drifting-boat-rescue": {
@@ -46196,7 +46020,7 @@
    "AIRLIVE",
    "Avi-Go"
   ],
-  "pot": 32,
+  "pot": 28,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -46222,7 +46046,7 @@
    "AIRLIVE",
    "Avi-Go"
   ],
-  "pot": 21,
+  "pot": 17,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -46250,7 +46074,7 @@
    "AIRLIVE",
    "Avi-Go"
   ],
-  "pot": 27,
+  "pot": 23,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -46278,7 +46102,7 @@
    "AIRLIVE",
    "Avi-Go"
   ],
-  "pot": 15,
+  "pot": 11,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -46306,7 +46130,7 @@
    "AIRLIVE",
    "Avi-Go"
   ],
-  "pot": 27,
+  "pot": 23,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -46332,7 +46156,7 @@
    "AIRLIVE",
    "Avi-Go"
   ],
-  "pot": 21,
+  "pot": 17,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -46360,7 +46184,7 @@
    "AIRLIVE",
    "Avi-Go"
   ],
-  "pot": 27,
+  "pot": 23,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -46386,7 +46210,7 @@
    "AIRLIVE",
    "Avi-Go"
   ],
-  "pot": 27,
+  "pot": 23,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -46414,7 +46238,7 @@
    "AIRLIVE",
    "Avi-Go"
   ],
-  "pot": 21,
+  "pot": 17,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -46440,7 +46264,7 @@
    "AIRLIVE",
    "Avi-Go"
   ],
-  "pot": 21,
+  "pot": 17,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -46466,7 +46290,7 @@
    "AIRLIVE",
    "Avi-Go"
   ],
-  "pot": 27,
+  "pot": 23,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -46492,7 +46316,7 @@
    "AIRLIVE",
    "Avi-Go"
   ],
-  "pot": 21,
+  "pot": 17,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -46518,7 +46342,7 @@
    "AIRLIVE",
    "Avi-Go"
   ],
-  "pot": 27,
+  "pot": 23,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -46546,7 +46370,7 @@
    "AIRLIVE",
    "Avi-Go"
   ],
-  "pot": 21,
+  "pot": 17,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -46572,7 +46396,7 @@
    "AIRLIVE",
    "Avi-Go"
   ],
-  "pot": 13,
+  "pot": 9,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -46600,7 +46424,7 @@
    "AIRLIVE",
    "Avi-Go"
   ],
-  "pot": 32,
+  "pot": 28,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -46628,7 +46452,7 @@
    "AIRLIVE",
    "Avi-Go"
   ],
-  "pot": 32,
+  "pot": 28,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -46654,7 +46478,7 @@
    "AIRLIVE",
    "Avi-Go"
   ],
-  "pot": 27,
+  "pot": 23,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -46682,7 +46506,7 @@
    "AIRLIVE",
    "Avi-Go"
   ],
-  "pot": 27,
+  "pot": 23,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -46708,7 +46532,7 @@
    "AIRLIVE",
    "Avi-Go"
   ],
-  "pot": 27,
+  "pot": 23,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -46736,7 +46560,7 @@
    "AIRLIVE",
    "Avi-Go"
   ],
-  "pot": 27,
+  "pot": 23,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -46762,7 +46586,7 @@
    "AIRLIVE",
    "Avi-Go"
   ],
-  "pot": 26,
+  "pot": 22,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -46790,7 +46614,7 @@
    "AIRLIVE",
    "Avi-Go"
   ],
-  "pot": 27,
+  "pot": 23,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -47157,34 +46981,6 @@
   "us": 0,
   "visual": 1,
   "visual_what": "car photos",
-  "war": false
- },
- "department-of-sanitation-prepares-winter-storm": {
-  "angle": "Department of Sanitation Gears Up for Next Winter Storm With New Fleet",
-  "event": true,
-  "first": "2026-12-18T22:56:56+00:00",
-  "first_seen": "2026-12-19T11:55:32+00:00",
-  "fresh": true,
-  "last_dev": "2026-12-18T22:56:56+00:00",
-  "last_seen": "2026-12-19T11:55:32+00:00",
-  "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPZDBMX0FtRWFCTFN1bnBRVnUzZ1NTS2pkaU9INVFEVWdURlNGRU9iQVBNbThEbjNIOWxWMHFkQnZSc0VHRzBLOV9aRUotdjVOZjNtZkVNYUR1ZURIRldPMnpxUGVmM3JkanBoYm0tMk1zNWJ1dGJwMlFkNjB4MVIxdmVQSE40d3dLeVNXVTRvVjlwNWNycXZScXRzeEZtZV9wVV9SQUdzb3R0bDdQbFJ6UEFSYnVSZTh3Nk1hME5QR0VxSW9QNmVfYmdNcDRxQ2tOazRIRDlVTUZPZUE4Nk44ZVozZGk4S3hBSEYxdA?oc=5",
-  "next": "Storm arrival",
-  "next_date": "2026-12-21",
-  "niche": "WEATHER",
-  "one_line": "New York sanitation officials geared up their fleet of plows and salt spreaders in preparation for an approaching winter storm.",
-  "outlets": [
-   "News12 | Brooklyn",
-   "NewsBreak: Local News & Alerts"
-  ],
-  "pot": 12,
-  "proven": false,
-  "sent": null,
-  "size": 4,
-  "title": "Department of Sanitation gears up for next winter storm with fleet of plows, new salt spreader series",
-  "topic": "Sanitation department winter storm prep",
-  "us": 2,
-  "visual": 2,
-  "visual_what": "plow fleet footage",
   "war": false
  },
  "deportee-plane-crash": {
@@ -47565,37 +47361,6 @@
   "us": 2,
   "visual": 1,
   "visual_what": "park entrance",
-  "war": false
- },
- "disney-blizzard-beach-extended-closure": {
-  "angle": "Disney's Blizzard Beach Water Park Extends Weather Closure Through Weekend",
-  "event": true,
-  "first": "2026-12-18T12:03:38+00:00",
-  "first_seen": "2026-12-19T11:55:32+00:00",
-  "fresh": true,
-  "last_dev": "2026-12-18T12:03:38+00:00",
-  "last_seen": "2026-12-19T11:55:32+00:00",
-  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVV9ybE1KYmp0d1ozXzVaQTdaeDJQdnFmYTJWc3o3UDVtUkVfX0FyU3NnWFpaQ29iQkxoQVNwc2VXUzlCNzVOcWxsYTRTR2c4WW9zUGJqQTMybEdrbEo2VmlPaTd5LUYtcjJ6YW80Vl92eFduU2RoM1Q1UGpKM1E5Yi1EbDZuYzc0VktDVA?oc=5",
-  "next": "Water park reopening announcement",
-  "next_date": "2026-12-21",
-  "niche": "WEATHER",
-  "one_line": "Disney World extended the weather closure of its Blizzard Beach water park through Sunday, December 20.",
-  "outlets": [
-   "BlogMickey.com",
-   "Inside the Magic",
-   "Pirates and Princesses",
-   "The Main Street Mouse",
-   "WDWMagic"
-  ],
-  "pot": 3,
-  "proven": false,
-  "sent": null,
-  "size": 4,
-  "title": "Blizzard Beach Is Closed Through Saturday, December 19: What to Do Instead",
-  "topic": "Disney World Blizzard Beach closure",
-  "us": 2,
-  "visual": 1,
-  "visual_what": "water park photos",
   "war": false
  },
  "disneys-blizzard-beach-closure-extended-cold": {
@@ -48145,7 +47910,7 @@
    "KQEN News Radio",
    "nrtoday.com"
   ],
-  "pot": 48,
+  "pot": 44,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -48171,7 +47936,7 @@
    "KQEN News Radio",
    "nrtoday.com"
   ],
-  "pot": 42,
+  "pot": 38,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -48199,7 +47964,7 @@
    "KQEN News Radio",
    "nrtoday.com"
   ],
-  "pot": 48,
+  "pot": 44,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -50815,7 +50580,7 @@
    "NewsCord",
    "en.bd-pratidin.com"
   ],
-  "pot": 30,
+  "pot": 26,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -53622,53 +53387,6 @@
   "visual_what": "cybersecurity warning graphics",
   "war": false
  },
- "evolve-bank-ny-data-breach-settlement": {
-  "angle": "AG James Wins $1.1M From Evolve Bank Over New York Data Breach",
-  "event": true,
-  "first": "2026-12-18T13:31:29+00:00",
-  "first_seen": "2026-12-19T11:55:32+00:00",
-  "fresh": true,
-  "last_dev": "2026-12-18T13:31:29+00:00",
-  "last_seen": "2026-12-19T11:55:32+00:00",
-  "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQlNWa2RiVmNDMmhkSTcwVkNJYWkyREF2VGpEa1VxTWYyNEhUR3ZmRmpVSllvRXZ6dVdYSjlad0VKOFVFcm1FYTVFVWFuS0o0TWlieTVaUzVtZ0RHVVR1bUlpZnJGYVRhS2ZDTUZZZUl2d19aTUNsZTk5TXVBb1ZybHRaMEN6SzExVmdXZl9mM1pBVWtHX0ZZc0R5VkxKRFoyQmtjRWw2RmhOZU5vc253VmlWLVgyMlRaZUd1bFJSaWtZSHRLb0lRQTF1WGRJYjg?oc=5",
-  "niche": "MONEY",
-  "one_line": "New York Attorney General won $1.1 million from Evolve Bank over a data breach that exposed personal consumer information.",
-  "outlets": [
-   "AD HOC NEWS",
-   "Australian Cyber Security Magazine",
-   "BigGo Finance",
-   "Bushwick Daily",
-   "CEO Economy",
-   "CNA",
-   "Claim Depot",
-   "CyberSecurityNews",
-   "MLQ.ai",
-   "News24",
-   "Nine.com.au",
-   "Oz Arab Media",
-   "Reuters",
-   "SSBCrack",
-   "Startup Fortune",
-   "Techish Kenya",
-   "The Daily Jagran",
-   "The Next Web",
-   "The Standard (HK)",
-   "WOSU Public Media",
-   "gadget.qoo10.co.id",
-   "news.lavx.hu",
-   "www.suaralandak.co.id"
-  ],
-  "pot": 15,
-  "proven": false,
-  "sent": null,
-  "size": 6,
-  "title": "AG James Wins $1.1M From Evolve Bank Over NY Data Breach",
-  "topic": "Evolve Bank NY data breach settlement",
-  "us": 2,
-  "visual": 1,
-  "visual_what": "press conference photos",
-  "war": false
- },
  "evolve-bank-seedly-data-breach": {
   "angle": "AG James wins $1.1M from Evolve Bank over data breach as Seedly leak exposes user bank balances",
   "event": true,
@@ -55315,36 +55033,6 @@
   "visual_what": "router and airport control center photos",
   "war": false
  },
- "faa-oversight-changes-after-aviation-telecom-outage": {
-  "angle": "FAA Announces Significant Oversight Changes Following Nationwide Aviation Telecom Outage",
-  "event": true,
-  "first": "2026-12-18T13:30:22+00:00",
-  "first_seen": "2026-12-19T11:55:32+00:00",
-  "fresh": true,
-  "last_dev": "2026-12-18T13:30:22+00:00",
-  "last_seen": "2026-12-19T11:55:32+00:00",
-  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObThVSGpzUWlpRXJSZ2dyQU1iS3ZWQUdmRTY5SVNJT2xvWGN5aEFmYlBfcWlVZVk3cmQzVElpSWp0RTZnNEdsUktrZ0szR3QxckR1WkZvdG5GR0ZGZFVVenozRXE3YUpjdlpVTjlubjF0elFDcXRBZy1NREVOSFhWNms1MWk0UTZWYTFWZjJuSU5CTU1SeEIxek9PZUZBOW9XVkt5azFmV0FDQdIBrwFBVV95cUxQU3JIRHljQ1Z5MTBLODFiOElGbGxxYnJXOTkwalZoc2JkVnlkUHlaYzEyMllnTDUxT1BCNC1VYjUyZkRIbVpTVWNRN0cxbWdiSG5qbkdxUlhsLW1hZUFlVXhRR1JtUXhTcjNvNkJSZUpHOTYtczFFSVpBUzdheTVkX0ZaWG1DRXlFQk5MY1BBUEZrMkNCUjV4Y2tyOFhLd3MyVzRvUGFUX2pfX3hPcWtR?oc=5",
-  "next": "FAA safety audit report",
-  "next_date": "2027-01-19",
-  "niche": "TECH",
-  "one_line": "The U.S. announced significant oversight changes following a nationwide aviation telecom outage and flight ground stop.",
-  "outlets": [
-   "AOL.com",
-   "CNBC",
-   "Digg",
-   "TradingView"
-  ],
-  "pot": 26,
-  "proven": false,
-  "sent": null,
-  "size": 7,
-  "title": "U.S. making 'significant oversight changes' after aviation telecom outage",
-  "topic": "FAA oversight changes aviation telecom outage",
-  "us": 2,
-  "visual": 2,
-  "visual_what": "airport ground stop press conference",
-  "war": false
- },
  "faa-oversight-changes-aviation-outage": {
   "angle": "U.S. Making Significant Oversight Changes After Nationwide Aviation Telecom Outage",
   "event": true,
@@ -56705,32 +56393,6 @@
   "proven": false,
   "sent": null,
   "size": 4,
-  "title": "Fact check: FBI did not release a Boeing 727 flight log compilation of Epstein Island visitors | Hindustan Times",
-  "topic": "FBI Boeing 727 Epstein flight log fact check",
-  "us": 2,
-  "visual": 0,
-  "visual_what": "document screenshots",
-  "war": false
- },
- "fbi-boeing-727-epstein-island-flight-log-fact-check": {
-  "angle": "Fact Check: Did FBI Release a New Boeing 727 Flight Log of Epstein Island Visitors?",
-  "event": false,
-  "first": "2026-12-18T20:57:36+00:00",
-  "first_seen": "2026-12-19T11:55:32+00:00",
-  "fresh": false,
-  "last_dev": "2026-12-18T20:57:36+00:00",
-  "last_seen": "2026-12-19T11:55:32+00:00",
-  "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNdFJZZFpYa2hvMGlCTmNraXg1TS14ejRWWm5tWHdYWWd6N2pVN2hnbllNdGxJQ3ZneHloOFRlM2ZyR3N3dkt0S2xWaGhabWlMMHo3dENobUpyaFJfaU5BdlBRS19yT0Y0NzVGSGxLM1pNVE50ZDJKZWpxVVUySUtWSWE5aEJMZU9YbkF6ajVrTU5VR2d6QkpDNm8wNldLcXRxMkFhdzF5OHd5bTh4bTRYRy1kUHpMRXVGZU9CbTJsS1pXdVV6enlSVWtjLVZzdm45Ql9JVHlvUnJVY21HMG12S1J1bWM5NEdROEFzQnRDWTg1VnB6UVk40gH8AUFVX3lxTE1iaHhLU3RjZHpkTnhJWHVlVmNZZkYzQU1YNTNYdXNFTk1XYkltN21JZ3lLZ1I1UUxROXFqVjBPRlUxY1RlcWJIcU91aklTWTY1OHEtTy1EQWo4aXRzWlN6WFhUS01DOG9hM1ctbkFuOGp0YlhSNHozYTNnT2N2a2lnT1pDV2JFZkRqeVF3WTZsWlprTEpVaW1icjJ4STU3azZSVnIxMWlkOHRkNUR2SzJEOFZsN1gwcXJQdE5oQlgtSDRROGhKMnVuZmIxVGFtNVZBd2FHd0RrM0hobFRkVi16S2lVTXRnRlFsYS1udnY5MEhGSWdoem1hMGRkMw?oc=5",
-  "niche": "FLIGHT",
-  "one_line": "Fact-checkers clarified that the FBI did not release a new Boeing 727 flight log compilation of Epstein Island visitors.",
-  "outlets": [
-   "Hindustan Times",
-   "MEAWW News"
-  ],
-  "pot": 0,
-  "proven": false,
-  "sent": null,
-  "size": 2,
   "title": "Fact check: FBI did not release a Boeing 727 flight log compilation of Epstein Island visitors | Hindustan Times",
   "topic": "FBI Boeing 727 Epstein flight log fact check",
   "us": 2,
@@ -58484,34 +58146,6 @@
   },
   "ytc_at": "2026-12-19T15:19:53+00:00"
  },
- "fishing-trip-plane-crash-family-killed-maneuver": {
-  "angle": "Pilot Returning With Family From Fishing Trip Tried to Maneuver Around Rain Before Fatal Crash",
-  "event": true,
-  "first": "2026-12-18T20:40:12+00:00",
-  "first_seen": "2026-12-19T11:55:32+00:00",
-  "fresh": true,
-  "last_dev": "2026-12-18T20:40:12+00:00",
-  "last_seen": "2026-12-19T11:55:32+00:00",
-  "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQMzRHVG5kWjR1S2EtWXJ4cktnNHBRZ3p4YlJaQmREa3dPTjRXclR2Tk9fRGRPcDUxTUhPWXNpVW1yclR6MVhhWklCdDMtSGVzMzIyV05FLVdIeVNobjlaWW45dC1WOXRHRzFnVWRrbXdQa3lQbGlJeVlkbkg1ZjN2WnljZ0N6T2tBSFRKUDNjaXN1MG9KRVdwU0VxaWN5R01JOXlmWjVfX0JDRmZyLXR4WDhJRzZMX0hrc2YzSkVmUDhOTWdHeHZTVFUwQzFwV1lGdGlaUWdhblZ0RUtHQzVoSE9R?oc=5",
-  "next": "NTSB final findings",
-  "next_date": "2027-11-18",
-  "niche": "FLIGHT",
-  "one_line": "Investigators revealed a pilot returning with his family from a fishing trip attempted to maneuver around rain moments before a crash killed all 6.",
-  "outlets": [
-   "AOL.com",
-   "People.com"
-  ],
-  "pot": 30,
-  "proven": false,
-  "sent": null,
-  "size": 7,
-  "title": "Pilot Returning with Family from Fishing Trip Tried to Maneuver Around Rain Just Minutes Before Fatal Crash Killed All 6",
-  "topic": "Fishing trip family plane crash",
-  "us": 2,
-  "visual": 2,
-  "visual_what": "search and rescue footage",
-  "war": false
- },
  "five-story-building-collapses-turkiye": {
   "angle": "Five-Story Building Collapses in Central Turkiye With Five People Rescued",
   "event": true,
@@ -58935,23 +58569,23 @@
   "first_seen": "2026-12-24T03:44:51+00:00",
   "fresh": true,
   "last_dev": "2026-12-23T17:31:00+00:00",
-  "last_seen": "2026-12-24T03:44:51+00:00",
-  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRU00ZVRFMlBLLVk3RjBrTUZzUTQ3RUpZeG5laElkVDQ5R0hoeHhyakxFaTVaRDV0bmJWZ1RkbUJOQ29jWU54RW1pejNtYXdvX3gzWDJNSEFrUTB3Q1kzZkJ3V3dveGpjaHdyVlRwTzY5SXhubnlVaXBjOFZja3lleHR0Tkh5dTNVMnZUZlJhakNKZGdWZ0JDa3ZR?oc=5",
+  "last_seen": "2026-12-24T12:03:17+00:00",
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVVRvRUVsbDY2dklVOEVnZHBXanFlUUZFR0JYOE92dkhDY3hEU09kNmpPZU54ME5uMEE2RkRDYkZ2Qm1MdFFoZ0QxSFY5dkF5NS1vVjBCLVQzM3d5dVpfZVFQWXdDZUl2UERyZjZyQUhnTFFwWXY3M2E4NU13VzJNZWQyU25TcV9vMXRoZ1dCY0ZtalN0Wk50YXlnay1Ia3A2ZG9kZWRMYmpSQQ?oc=5",
   "niche": "BOAT",
-  "one_line": "Boaters were rescued after their airboat capsized in the Florida Everglades, leaving them stranded.",
+  "one_line": "Two boaters were rescued after their airboat capsized in the Florida Everglades.",
   "outlets": [
    "CBS News",
    "Hoodline"
   ],
-  "pot": 49,
+  "pot": 54,
   "proven": false,
   "sent": null,
   "size": 5,
-  "title": "Boaters rescued after boat capsizes in Florida Everglades",
-  "topic": "Everglades airboat rescue",
+  "title": "Boat Capsizes In Florida Everglades, First Responders Pull Two Boaters Ashore",
+  "topic": "Florida Everglades airboat capsize",
   "us": 2,
-  "visual": 1,
-  "visual_what": "capsized airboat",
+  "visual": 2,
+  "visual_what": "rescue footage",
   "war": false
  },
  "florida-home-intruder-shooting": {
@@ -60012,34 +59646,6 @@
   "visual_what": "crash aftermath and press conference",
   "war": false
  },
- "florida-learjet-crash-lawyer-criticizes-fdr-absence": {
-  "angle": "Lawyer for Family Killed in Florida Learjet Crash Criticizes Lack of Flight Data Recorder",
-  "event": true,
-  "first": "2026-12-18T12:25:48+00:00",
-  "first_seen": "2026-12-19T11:55:32+00:00",
-  "fresh": true,
-  "last_dev": "2026-12-18T12:25:48+00:00",
-  "last_seen": "2026-12-19T11:55:32+00:00",
-  "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNcXVGYjdJcWhHX0ZQZ2kzRVFSc25YaFdEWURnR0V3TVY2WTBlbUtnMlRKMzA0b3JCQUpFVV9yN0dxZzdsUnFRbl9OUzNrSC0tUjJjMi1qQmJUVGV2VThTcGQ3cnVCR3lHTUxtQ2UtUHRRemVWa25pcHdqZkJDencwRV9TTFdrOVBCM2RVWWxRRjRfV3JsLVg1OXFDckNpcWRnbWlVNXlkdWY3ZXBFX3NxX1hmb2FyNTNsOElNZVJ2X09PUzdDV0NNcThjZklnU0MwaG9fMFROUGdYRnlXa2lFZ05EalVmQQ?oc=5",
-  "next": "Lawsuit developments",
-  "next_date": "2027-01-15",
-  "niche": "FLIGHT",
-  "one_line": "The attorney representing victims' families in the fatal Florida Learjet crash criticized the absence of a flight data recorder.",
-  "outlets": [
-   "Avi-Go",
-   "The National News Desk"
-  ],
-  "pot": 20,
-  "proven": false,
-  "sent": null,
-  "size": 6,
-  "title": "Lawyer for family killed in Florida Learjet crash criticizes lack of flight data recorder",
-  "topic": "Florida Learjet crash attorney statement",
-  "us": 2,
-  "visual": 2,
-  "visual_what": "press conference",
-  "war": false
- },
  "florida-learjet-crash-new-details": {
   "angle": "New details emerge in Florida jet crash that killed U of A grad",
   "dup_of_sent": true,
@@ -60211,53 +59817,6 @@
    "n": 9
   },
   "ytc_at": "2026-12-18T20:14:20+00:00"
- },
- "florida-learjet-crash-ntsb-50000-feet": {
-  "angle": "Learjet That Killed 9 in Florida Fell Over 50,000 Feet a Minute, NTSB Says",
-  "event": true,
-  "first": "2026-12-18T11:40:43+00:00",
-  "first_seen": "2026-12-19T09:59:33+00:00",
-  "fresh": true,
-  "last_dev": "2026-12-18T11:40:43+00:00",
-  "last_seen": "2026-12-19T11:55:32+00:00",
-  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNOWF0b3l3WDl6a1NpanlwVERQRTdUVjhoSUtQbnNpaEZNMlQ2eTRreVd1enhDN1dDektLUTNfNFBFbzY4ejA0Z2ZVbExSb09DZGtqQXM4NnBNVkFZQnVHN0VMZ0tndVNoZnY4bXZVaGllaHhfTTZtSHNGVjMzY1JxSVkyZDhZdGVnZHduMk5xdmRTa0xPdlJTXw?oc=5",
-  "next": "NTSB preliminary report release",
-  "next_date": "2027-01-18",
-  "niche": "FLIGHT",
-  "one_line": "The NTSB recovered the cockpit voice recorder and revealed the fatal Florida Learjet dropped over 50,000 feet per minute before crashing.",
-  "outlets": [
-   "MLQ.ai",
-   "NewsBreak: Local News & Alerts",
-   "WZTV",
-   "miramarnews.bsky.social"
-  ],
-  "pot": 48,
-  "proven": true,
-  "sent": null,
-  "size": 9,
-  "title": "Learjet that killed 9 in Florida fell over 50,000 feet a minute, NTSB says",
-  "topic": "Florida Learjet crash NTSB findings",
-  "us": 2,
-  "visual": 2,
-  "visual_what": "crash site aerials",
-  "war": false,
-  "yt_best": {
-   "channel": "BlackboxAnalyst",
-   "comp": false,
-   "hours": 47.3,
-   "title": "Learjet NTSB Report Reveals a Terrifying Twist",
-   "vid": "yGeA5zpFZEI",
-   "views": 345181,
-   "vph": 7292,
-   "x": 27
-  },
-  "ytc": {
-   "best": null,
-   "best_vph": 0,
-   "footage": false,
-   "n": 0
-  },
-  "ytc_at": "2026-12-19T09:59:33+00:00"
  },
  "florida-learjet-crash-ntsb-break-apart": {
   "angle": "Private jet broke apart midair before deadly Florida crash, investigators reveal",
@@ -63016,7 +62575,7 @@
    "starcitytv.com",
    "upi"
   ],
-  "pot": 100,
+  "pot": 96,
   "proven": true,
   "sent": null,
   "size": 10,
@@ -65117,7 +64676,7 @@
    "Food Poison Journal",
    "openclassactions.com"
   ],
-  "pot": 25,
+  "pot": 21,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -66962,36 +66521,6 @@
   "visual_what": "radar weather maps",
   "war": false
  },
- "guru-randhawa-punjab-residence-shooting": {
-  "angle": "Gunshots Fired at Punjabi Singer Guru Randhawa's Residence in Gurdaspur",
-  "event": true,
-  "first": "2026-12-18T12:15:00+00:00",
-  "first_seen": "2026-12-19T11:55:32+00:00",
-  "fresh": true,
-  "last_dev": "2026-12-18T12:15:00+00:00",
-  "last_seen": "2026-12-19T11:55:32+00:00",
-  "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQZW9EczZkcXRpUk5oaGRGUHg2NVFjM01CX21XVVVpOEdxbTBURGI3ZlY3cncta2pnTHFfZ1pmWDNLeFNFNDNJak13cmdiNFZmTWdlWFhFY04xM3VuR2M5WjZ5ZjdESWUtOHE3T0Z3S0toeGR0QjRKbE5JOHNicWhDcTZjaVFKWjUzZmwwN2NEMnp5aVA2aHpaZExRUjlQZjN6Tk92WFlSSDhFSkZjalJEaDNFZ09jd2tFSEpuNmx1RjZvRk9laC1qWHhObkhkUmoyc2VPUkVxdmwzcjc2UUJrVnNpeE9GSFJEbDE5YnpGTWFXdUdFNnNzaTNzUUxSSzA?oc=5",
-  "next": "Police suspect identification update",
-  "next_date": "2026-12-23",
-  "niche": "MYSTERY",
-  "one_line": "Unidentified men opened fire at the ancestral home of Punjabi singer Guru Randhawa in Gurdaspur, with police recovering four empty cartridges.",
-  "outlets": [
-   "Dailyhunt",
-   "India Today",
-   "Oneindia",
-   "The New Indian Express"
-  ],
-  "pot": 5,
-  "proven": false,
-  "sent": null,
-  "size": 6,
-  "title": "Gunshots at Guru Randhawa's Punjab residence, police recover four empty cartridges",
-  "topic": "Guru Randhawa Punjab residence shooting",
-  "us": 0,
-  "visual": 2,
-  "visual_what": "police forensic investigation at home",
-  "war": false
- },
  "hailee-steinfeld-birthday-apparel": {
   "angle": "Hailee Steinfeld Celebrates 30th Birthday and Shares Rare Glimpse of Daughter",
   "event": false,
@@ -68019,7 +67548,7 @@
    "Philomath News",
    "Yahoo"
   ],
-  "pot": 18,
+  "pot": 14,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -68047,7 +67576,7 @@
    "Philomath News",
    "Yahoo"
   ],
-  "pot": 18,
+  "pot": 14,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -68083,34 +67612,6 @@
   "us": 2,
   "visual": 2,
   "visual_what": "road repair footage",
-  "war": false
- },
- "highway-20-burnt-woods-road-collapse-reopens": {
-  "angle": "Highway 20 Fully Reopens Near Burnt Woods Following Culvert Collapse",
-  "event": true,
-  "first": "2026-12-18T17:54:03+00:00",
-  "first_seen": "2026-12-19T11:55:32+00:00",
-  "fresh": true,
-  "last_dev": "2026-12-18T17:54:03+00:00",
-  "last_seen": "2026-12-19T11:55:32+00:00",
-  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYmRRUnllVTZhUkRndDV5TEpTQlBfMWlzSkZmSFNuWkh2NEw5cUFiVDdLc2lRLUlhNGs5OHNXX3FnRzJIVjVlNk1hOFNDSS14WmJhVGo1c2dPbkRaRTVCM0NXVkJTRGZITTcwOEdaWHI3c2xzMlBjS3BIYlE2QlYzbGc4Y3h3YVVSWDRtVG5iTXZHanZXMndoRU10c2RNYmZE?oc=5",
-  "niche": "ROAD",
-  "one_line": "Oregon Highway 20 fully reopened to traffic after a sudden culvert collapse near Burnt Woods.",
-  "outlets": [
-   "Corvallis Gazette-Times",
-   "KOIN.com",
-   "Philomath News",
-   "Yahoo"
-  ],
-  "pot": 18,
-  "proven": false,
-  "sent": null,
-  "size": 5,
-  "title": "Highway 20 reopens after sudden collapse near Burnt Woods: ODOT",
-  "topic": "Highway 20 Burnt Woods road collapse reopening",
-  "us": 2,
-  "visual": 2,
-  "visual_what": "reopened highway aerials",
   "war": false
  },
  "highway-20-oregon-road-collapse-reopen": {
@@ -68185,7 +67686,7 @@
    "NanaimoNewsNOW",
    "deeparrival.com"
   ],
-  "pot": 7,
+  "pot": 3,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -68982,7 +68483,7 @@
    "The Economic Times",
    "The Killeen Daily Herald"
   ],
-  "pot": 21,
+  "pot": 17,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -69534,7 +69035,7 @@
    "NBC News",
    "NewsBreak: Local News & Alerts"
   ],
-  "pot": 30,
+  "pot": 26,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -69619,35 +69120,6 @@
   "us": 0,
   "visual": 2,
   "visual_what": "waterlogged mine rescue operations",
-  "war": false
- },
- "hopes-fade-missing-indian-miners-asansol-blast": {
-  "angle": "Hopes Fade for Missing Indian Miners After Blast Kills 42",
-  "dup_of_sent": true,
-  "event": true,
-  "first": "2026-12-19T00:36:07+00:00",
-  "first_seen": "2026-12-19T11:55:32+00:00",
-  "fresh": true,
-  "last_dev": "2026-12-19T00:36:07+00:00",
-  "last_seen": "2026-12-19T11:55:32+00:00",
-  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONC14aF94akNvMTkxWFE3ZEFBOFVOdTZpRDhhaGtmNW5nWmNzdG1yaGVlZk5wSVY5a19mTDMydFVpMXNIRDc0dDdkNmF5a01wTWVUNU1JdVJSMkY5NDFTRmlaQzdTczlEdVRiNGpEU1NKUlIxSWI1OW1aNGpHT2k2Y0RjbXFFbDFsTE96NDhaTzN3OXB5R2dsRlZtMXZhTE9BeVZSUTdHeFZCNEZLU2hveNIBsAFBVV95cUxPOEFETWw4YjVWbEROWkhrN0E0dUlDMUtPVUZjNk9qM2pUbVpraG5la0lYc0Z3RThjZU9JNWxBMndYLVBtc1czdWtkZS1UaW4tRkl2SjNKZWFVdUw3b0I3enNhS3pSbWpURlR3UDd0SjkwZzF3T0NCVXFUdXBJVHY4REVDUnYwX0N1UE5jWXNIOWxwcHlwanU5YXRqVTZDd20tdDlnUzFzZnJ3eUgtZWlxOQ?oc=5",
-  "next": "Recovery completion",
-  "next_date": "2026-12-22",
-  "niche": "ENG",
-  "one_line": "Hopes faded for missing miners in eastern India as the death toll from the coal mine explosion reached 42.",
-  "outlets": [
-   "South China Morning Post",
-   "The Star"
-  ],
-  "pot": 21,
-  "proven": false,
-  "sent": null,
-  "size": 8,
-  "title": "Hopes fade for missing Indian miners after blast kills 42",
-  "topic": "Hopes fade for missing Indian miners",
-  "us": 0,
-  "visual": 2,
-  "visual_what": "families waiting at mine site",
   "war": false
  },
  "hopes-fade-missing-indian-miners-blast": {
@@ -69777,7 +69249,7 @@
    "kgw.com.web.brid.gy",
    "sunherald.com"
   ],
-  "pot": 30,
+  "pot": 26,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -71130,7 +70602,7 @@
    "Peninsula News Review",
    "deeparrival.com"
   ],
-  "pot": 7,
+  "pot": 3,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -71159,7 +70631,7 @@
    "NanaimoNewsNOW",
    "deeparrival.com"
   ],
-  "pot": 7,
+  "pot": 3,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -71188,7 +70660,7 @@
    "NanaimoNewsNOW",
    "deeparrival.com"
   ],
-  "pot": 1,
+  "pot": 0,
   "proven": false,
   "sent": null,
   "size": 4,
@@ -71424,68 +70896,6 @@
    "n": 10
   },
   "ytc_at": "2026-12-20T17:26:03+00:00"
- },
- "i-64-afton-mountain-rockslide-virginia": {
-  "angle": "Gov. Spanberger Gives Phased Approach Update on Massive I-64 Afton Mountain Rockslide",
-  "dup_of_sent": true,
-  "dup_why": "R2 same event, same news, already sent",
-  "event": true,
-  "first": "2026-12-18T18:53:00+00:00",
-  "first_seen": "2026-12-19T11:55:32+00:00",
-  "fresh": true,
-  "last_dev": "2026-12-24T08:08:39+00:00",
-  "last_seen": "2026-12-19T11:55:32+00:00",
-  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOekZHZV9ZeWtxSWl4TjFoNEMwNks1TFpwbVRFTXdwY0ZURERjNXZKMjBiRU5HQnllYzZ6REpoSWJ6TW5SWV9KSE9JN3hucTZmZS1pZUlaTUhtb0NDdlhoQVhXclJialdFMHEwazl3SHV1OHZyQlRnWjRkdFZ2LVNkclpMbUpHbDB2eWtXcFJyS1Q3OEpDVDZMMm5GVHdTT3ZabDREaFRZRmVZM1k1Nll5VUp6NWhDX0dqSklz?oc=5",
-  "next": "I-64 reopening timeline update",
-  "next_date": "2026-12-23",
-  "niche": "ROAD",
-  "one_line": "Virginia Governor Abigail Spanberger and state leaders outlined a phased cleanup approach as the massive rockslide kept I-64 at Afton Mountain shut down.",
-  "outlets": [
-   "Augusta Free Press",
-   "Local 3 News",
-   "NewsBreak: Local News & Alerts",
-   "The News Leader | Staunton, VA",
-   "WHSV",
-   "WSFA",
-   "WTKR",
-   "WTVA",
-   "WUSA9",
-   "WXII"
-  ],
-  "pot": 84,
-  "proven": false,
-  "sent": "2026-12-24T10:35:39+00:00",
-  "size": 9,
-  "title": "Gov. Spanberger, state leaders share phased approach to I-64 rockslide response (11 p.m.)",
-  "topic": "I-64 Afton Mountain rockslide Virginia",
-  "us": 2,
-  "visual": 3,
-  "visual_what": "drone aerials of rockslide",
-  "war": false,
-  "yt_best": {
-   "channel": "Global Storm Desk",
-   "comp": false,
-   "hours": 39.0,
-   "title": "VIRGINIA I-64 COLLAPSE WAS NO SURPRISE — 1,000 More Cubic Yards Are Unstable",
-   "vid": "Uac1Fj1tdCI",
-   "views": 47522,
-   "vph": 1220,
-   "x": 24
-  },
-  "ytc": {
-   "best": {
-    "channel": "12 On Your Side",
-    "hours": 11.9,
-    "title": "Efforts to reopen I-64 after rockslide underway",
-    "vid": "J2TH94Ghhtk",
-    "views": 9604,
-    "vph": 804
-   },
-   "best_vph": 804,
-   "footage": false,
-   "n": 10
-  },
-  "ytc_at": "2026-12-19T11:55:32+00:00"
  },
  "i-80-lambs-canyon-semis-fire": {
   "angle": "Semis Catch Fire and Spill Oil on I-80 Near Lambs Canyon",
@@ -72167,7 +71577,7 @@
    "ClashReport",
    "Defence.in"
   ],
-  "pot": 2,
+  "pot": 0,
   "proven": false,
   "sent": null,
   "size": 3,
@@ -72232,7 +71642,7 @@
    "MiGFlug",
    "The Week"
   ],
-  "pot": 2,
+  "pot": 0,
   "proven": false,
   "sent": null,
   "size": 3,
@@ -72474,7 +71884,7 @@
    "WNEP",
    "Yahoo"
   ],
-  "pot": 41,
+  "pot": 37,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -72840,36 +72250,6 @@
   "visual_what": "indigenous fast patrol vessel sailing",
   "war": false
  },
- "idaho-campsite-hunting-dogs-killed-arrest": {
-  "angle": "Idaho Man Arrested and Admits to Shooting and Killing Four Hunting Dogs in Kennels",
-  "event": true,
-  "first": "2026-12-18T16:43:04+00:00",
-  "first_seen": "2026-12-19T11:55:32+00:00",
-  "fresh": true,
-  "last_dev": "2026-12-18T16:43:04+00:00",
-  "last_seen": "2026-12-19T11:55:32+00:00",
-  "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxORUtZMFlhYllsLWNUNDQ5V1hpRkV1Q1BPd2U1NUt3d2Ztdms4X3ZrSFZfVVNSeG9jTzlzajlWZzFFbVhxdGduaGlBZHMwdndKUTQyekdicW0yeHBrOGNHeWJLQ3lieDg1OFprNXk2Vld6bThGcmY1Ym5zNHlmR2pVRzlISHM2c1VKOUR6YzBLNWRqc2dBMGV4TFdKOEs2R0k5ZUdhWDNDNFZ3emNGc1NFYXY0cXFybk1oSU5sMDRiN3JUNS1FUlZJdWNlMEVfSURIN0YyTjdacUV2WUR4eHZ2bXdmWkM2UnpYNkRZVVhkellmeHM?oc=5",
-  "next": "Court arraignment",
-  "next_date": "2026-12-22",
-  "niche": "ANIMALS",
-  "one_line": "Deputies arrested an Idaho man who admitted to shooting and killing four hunting dogs inside their kennels at a campsite.",
-  "outlets": [
-   "KTVB",
-   "Scripps News",
-   "WZZM13.com",
-   "Yahoo"
-  ],
-  "pot": 21,
-  "proven": false,
-  "sent": null,
-  "size": 7,
-  "title": "Elmore County deputies: Man accused of killing 4 hunting dogs admitted to shooting them",
-  "topic": "Elmore County Idaho hunting dogs shot arrest",
-  "us": 2,
-  "visual": 1,
-  "visual_what": "suspect booking photo",
-  "war": false
- },
  "idaho-chilliwack-power-outages": {
   "angle": "Thousands Without Power in Idaho and Chilliwack Following Severe Weather",
   "event": true,
@@ -72889,7 +72269,7 @@
    "NBC Montana",
    "NewsBreak: Local News & Alerts"
   ],
-  "pot": 39,
+  "pot": 35,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -72917,7 +72297,7 @@
    "NBC Montana",
    "NewsBreak: Local News & Alerts"
   ],
-  "pot": 44,
+  "pot": 40,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -72946,7 +72326,7 @@
    "NBC Montana",
    "NewsBreak: Local News & Alerts"
   ],
-  "pot": 33,
+  "pot": 29,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -72975,7 +72355,7 @@
    "NBC Montana",
    "NewsBreak: Local News & Alerts"
   ],
-  "pot": 39,
+  "pot": 35,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -73001,7 +72381,7 @@
    "KTVB",
    "NBC Montana"
   ],
-  "pot": 27,
+  "pot": 23,
   "proven": false,
   "sent": null,
   "size": 4,
@@ -73030,7 +72410,7 @@
    "NBC Montana",
    "NewsBreak: Local News & Alerts"
   ],
-  "pot": 38,
+  "pot": 34,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -73059,7 +72439,7 @@
    "NBC Montana",
    "NewsBreak: Local News & Alerts"
   ],
-  "pot": 44,
+  "pot": 40,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -73087,7 +72467,7 @@
    "KTVB",
    "NBC Montana"
   ],
-  "pot": 39,
+  "pot": 35,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -73113,7 +72493,7 @@
    "KTVB",
    "NBC Montana"
   ],
-  "pot": 33,
+  "pot": 29,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -73142,7 +72522,7 @@
    "NBC Montana",
    "NewsBreak: Local News & Alerts"
   ],
-  "pot": 44,
+  "pot": 40,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -74423,42 +73803,6 @@
   "visual_what": "signing ceremony photos",
   "war": false
  },
- "india-us-submarines-rescue-pact": {
-  "angle": "India and U.S. Navies Sign Mutual Submarine Rescue Support Agreement",
-  "event": true,
-  "first": "2026-12-18T12:23:32+00:00",
-  "first_seen": "2026-12-19T11:55:32+00:00",
-  "fresh": true,
-  "last_dev": "2026-12-18T12:23:32+00:00",
-  "last_seen": "2026-12-19T11:55:32+00:00",
-  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZlk3X0JIejlNQ19naTFpV251Nm4zYXV0OWFtSFo2NHF0VjVBV2wzSTVLM0V2Z1paLVZob2w3MktsUm9vR1FpWkJqZ2d0c2U5Umx3UFBiU3UteXNtTEdxRUIxLUp3X0RuUlRNVExndWk1UWthZ3A3MDg0NFlXZGRvSDFOaWkxVTBDdEgybk9nOHl4LXNrbE1HRk1iUEd1bTNVTXBkXzdZcWpkTUHSAbIBQVVfeXFMUGVkSWx5SWhBYW1PajNCbTE5S0RmZ0VadVdqSzhKNHlOMVpBNHducmJZMzl4bkNNNzExakQ1WFZOUS1Ua0x4cDJ2M2xQVzF4aFVqbEpQTUFyVk4tMGRLZG9rT2xodE1ILXJDRzNkejdpVWk1d0I0TkpGNy00dmxRV2YyQ3Q2b0MwaUlXdklEcWhxZnJheHgtWENTbzhrUXFNWGlaOEVOWDFjNUVRQ3hxbGtJZw?oc=5",
-  "next": "Joint naval exercises",
-  "next_date": "2027-03-01",
-  "niche": "MILITARY",
-  "one_line": "The Indian and U.S. navies signed a bilateral agreement to extend mutual aid and rescue assistance for submarine crews in distress.",
-  "outlets": [
-   "Cityairnews",
-   "Indiablooms",
-   "Moneycontrol.com",
-   "MyIndMakers",
-   "NDTV",
-   "Prokerala",
-   "The Economic Times",
-   "The Hindu",
-   "The Indian Express",
-   "The Times of India"
-  ],
-  "pot": 0,
-  "proven": false,
-  "sent": null,
-  "size": 4,
-  "title": "India, US navies sign pact for submarine rescue assistance",
-  "topic": "India US navies submarine rescue pact",
-  "us": 1,
-  "visual": 1,
-  "visual_what": "naval submarine exercise photos",
-  "war": false
- },
  "indian-bank-internet-outage": {
   "angle": "Indian Bank internet banking outage enters fourth day, impacting 12 million customers",
   "event": true,
@@ -75639,6 +74983,40 @@
   "visual_what": "tanker smoke",
   "war": true
  },
+ "indian-tourist-missing-thailand": {
+  "angle": "Search Continues for Indian Tourist Missing After Scuba Dive in Thailand",
+  "event": true,
+  "first": "2026-12-23T12:29:00+00:00",
+  "first_seen": "2026-12-24T12:03:17+00:00",
+  "fresh": true,
+  "last_dev": "2026-12-23T12:29:00+00:00",
+  "last_seen": "2026-12-24T12:03:17+00:00",
+  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPallvdzVnMlRCZ1ZSei12SHR4dS1YYzc1a2hQdGlDWUFwZXVHNEZ2QmFtU2VMQjlqOVNuN0ZBUDg3Y1E3QzJVVDF5akstUUpNWWxfVmdrRnJOaVRuYko3X29aWGJvZ3IxdTI2dTZoSnM0MUctM3BFN3JWMndQRldxM1E1V29OUGNucXllNXgzaTVZWE9DbUVhNm5QZ1ZZSU81bXlMei1WZHNtcEFSOElwSGZFRi1Wd9IBvAFBVV95cUxQV1d4blEtQ21wWE8yYWFZU2Z0ZFhCVGJMN1g4VUdmU1NrZG5ob0p2alNtMDVORjV6WUU2bmpDZzQ5YWJ6bnh2SC1kT2dxOU5FX21YZUpmS2FlckJrRDFHLWN2WWNTbjh2MWhUalVDWnVZRTJrdk5VRG5rbGFYcDNvM3NZZnJWOUZ4ZklNTTJyRlc4cHJkSnd1ZHJRVHVORmhEZmhQcDREc0hILTRqOXNYZUFLZ1NzZE5xX3I3Mg?oc=5",
+  "niche": "SURVIVAL",
+  "one_line": "An Indian woman remains missing three days after disappearing during a scuba dive near Pattaya, Thailand.",
+  "outlets": [
+   "Firstpost",
+   "Free Press Kashmir",
+   "Hindustan Times",
+   "NDTV",
+   "News18",
+   "The Hans India",
+   "The Indian Express",
+   "The Pioneer",
+   "The Star",
+   "The Times of India"
+  ],
+  "pot": 41,
+  "proven": false,
+  "sent": null,
+  "size": 5,
+  "title": "3 days on, Indian tourist who went scuba diving in Thailand remains missing",
+  "topic": "Indian tourist missing Thailand",
+  "us": 1,
+  "visual": 1,
+  "visual_what": "search photos",
+  "war": false
+ },
  "indiana-measles-deaths-surge": {
   "angle": "US Measles Toll Hits 22 As Indiana Reports Two More Deaths Including Infant",
   "event": true,
@@ -76483,18 +75861,57 @@
   "visual_what": "basketball court preview",
   "war": false
  },
+ "iowa-winter-storm-dec-2026": {
+  "angle": "Travel Nightmare: Blizzard Conditions Shut Down I-35 in Iowa",
+  "event": true,
+  "first": "2026-12-24T11:30:00+00:00",
+  "first_seen": "2026-12-24T12:03:17+00:00",
+  "fresh": true,
+  "last_dev": "2026-12-24T11:30:00+00:00",
+  "last_seen": "2026-12-24T12:03:17+00:00",
+  "link": "https://www.kcci.com/article/iowa-weather-snow-totals-wednesday-dec-23-2026-winter-storm-blizzard/74774990",
+  "niche": "WEATHER",
+  "one_line": "Winter storm causes blizzard conditions and road closures across Iowa on Christmas Eve.",
+  "outlets": [
+   "KCCI",
+   "KCRG",
+   "MPR News"
+  ],
+  "pot": 72,
+  "proven": false,
+  "sent": null,
+  "size": 7,
+  "title": "Iowa weather: Snow totals from Wednesday's winter storm",
+  "topic": "Iowa winter storm travel",
+  "trend": "iowa road conditions",
+  "trend_traffic": 2000,
+  "us": 2,
+  "visual": 3,
+  "visual_what": "blizzard road footage",
+  "war": false,
+  "yt_best": {
+   "channel": "KCTV5",
+   "comp": false,
+   "hours": 15.9,
+   "title": "🔴 WATCH LIVE: Tracking incoming snow, hazardous travel",
+   "vid": "wv_bTY9Vzy0",
+   "views": 28114,
+   "vph": 1763,
+   "x": 90
+  }
+ },
  "iowa-winter-storm-outage": {
-  "angle": "Thousands without power as central Iowa buried under foot of snow",
+  "angle": "Central Iowa buried in over a foot of snow, thousands without power",
   "dup_of_sent": true,
   "event": true,
   "first": "2026-12-23T23:00:00+00:00",
   "first_seen": "2026-12-24T08:08:39+00:00",
   "fresh": true,
   "last_dev": "2026-12-23T23:00:00+00:00",
-  "last_seen": "2026-12-24T10:05:53+00:00",
+  "last_seen": "2026-12-24T12:03:17+00:00",
   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSnZzdW5Wa2UyWXYzRDl1UXRaWGd4dzJ3aFhJS1lZbjJNREpQRUd3cTh0bDUyS2ZhbFFUZ0JkQWNKYVpXZmwwa3hGREczclhsREd0YngtcFA3TWt0OGJBMFNoWnR3SzFvV0F2cFc3amlhcWhkME1rSDNDczlRUEZYMzZ0RXlaVHYxcmVCZ21EWERPYjdkN25hOEFwVmYtOEtmbTFPbkxPTXozUdIBvgFBVV95cUxQVzlUSVNmRUdsODFQcXhnVDNUajBvUWdpaDVsWDhoSTNZYVFwSWdwMkcyX0ZDQkE2TVF6dnhqTGxGWnAyNEc0MnVTd0JOM3A5QnRFT0VXQnRRUjJrdXRVa3FGRW1SQ0pGUWlEOFA0YUZMNWlRRWhST0ZReU0wUk5mcGJjMHR2dEVzMDVUektmNEQxRWF5Sjh3eGhMZDR0Nzk5WHpRd1lyMDBjVVY1M0VmZnpuYmZRVmhCWVRGTDFn?oc=5",
-  "niche": "ENG",
-  "one_line": "Central Iowa is facing treacherous conditions with over a foot of snow and thousands of residents left without power.",
+  "niche": "WEATHER",
+  "one_line": "Central Iowa is dealing with over a foot of snow and widespread power outages due to a winter storm.",
   "outlets": [
    "KCRG",
    "NewsBreak: Local News & Alerts"
@@ -76505,9 +75922,11 @@
   "size": 7,
   "title": "‘Treacherous’: Central Iowa sees more than a foot of snow, thousands without power",
   "topic": "Iowa winter storm",
+  "trend": "iowa road conditions",
+  "trend_traffic": 2000,
   "us": 2,
   "visual": 2,
-  "visual_what": "snow storm footage",
+  "visual_what": "snowy roads",
   "war": false
  },
  "iowa-winter-storm-outages": {
@@ -77692,7 +77111,7 @@
    "NPR",
    "Orange County Register"
   ],
-  "pot": 74,
+  "pot": 70,
   "proven": true,
   "sent": null,
   "size": 7,
@@ -78545,7 +77964,7 @@
    "Techzine Global",
    "The Defiant"
   ],
-  "pot": 53,
+  "pot": 49,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -78574,7 +77993,7 @@
    "Techzine Global",
    "The Defiant"
   ],
-  "pot": 43,
+  "pot": 39,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -78603,7 +78022,7 @@
    "Techzine Global",
    "The Defiant"
   ],
-  "pot": 43,
+  "pot": 39,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -79267,7 +78686,7 @@
   "niche": "OTHER",
   "one_line": "Outgoing anchor Jake Tapper conducts his final exit interview on CNN with House Speaker Mike Johnson.",
   "outlets": [],
-  "pot": 15,
+  "pot": 11,
   "proven": true,
   "sent": null,
   "size": 3,
@@ -80109,7 +79528,7 @@
    "qz.com",
    "www.mltzm.com"
   ],
-  "pot": 28,
+  "pot": 24,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -80978,7 +80397,7 @@
    "The Business Standard",
    "www.suaralandak.co.id"
   ],
-  "pot": 28,
+  "pot": 24,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -81594,7 +81013,7 @@
   "niche": "OTHER",
   "one_line": "Vice President JD Vance was heckled by attendees during his speech at Turning Point USA's AmericaFest in Phoenix.",
   "outlets": [],
-  "pot": 78,
+  "pot": 74,
   "proven": true,
   "sent": null,
   "size": 6,
@@ -82141,7 +81560,7 @@
    "AeroTime",
    "PYOK"
   ],
-  "pot": 39,
+  "pot": 35,
   "proven": false,
   "sent": null,
   "size": 4,
@@ -85472,7 +84891,7 @@
    "Smile 90.4FM",
    "https://novanews.co.za/"
   ],
-  "pot": 15,
+  "pot": 11,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -85508,7 +84927,7 @@
    "https://novanews.co.za/",
    "umlegacypress.com"
   ],
-  "pot": 21,
+  "pot": 17,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -85578,7 +84997,7 @@
    "omnigaza.bsky.social",
    "umlegacypress.com"
   ],
-  "pot": 21,
+  "pot": 17,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -85662,7 +85081,7 @@
    "https://novanews.co.za/",
    "umlegacypress.com"
   ],
-  "pot": 21,
+  "pot": 17,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -85723,7 +85142,7 @@
    "omnigaza.bsky.social",
    "umlegacypress.com"
   ],
-  "pot": 15,
+  "pot": 11,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -85755,7 +85174,7 @@
    "https://novanews.co.za/",
    "omnigaza.bsky.social"
   ],
-  "pot": 21,
+  "pot": 17,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -85791,7 +85210,7 @@
    "omnigaza.bsky.social",
    "umlegacypress.com"
   ],
-  "pot": 21,
+  "pot": 17,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -85824,7 +85243,7 @@
    "omnigaza.bsky.social",
    "umlegacypress.com"
   ],
-  "pot": 21,
+  "pot": 17,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -85860,7 +85279,7 @@
    "omnigaza.bsky.social",
    "umlegacypress.com"
   ],
-  "pot": 21,
+  "pot": 17,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -85889,7 +85308,7 @@
    "https://novanews.co.za/",
    "omnigaza.bsky.social"
   ],
-  "pot": 4,
+  "pot": 0,
   "proven": false,
   "sent": null,
   "size": 4,
@@ -85920,7 +85339,7 @@
    "omnigaza.bsky.social",
    "umlegacypress.com"
   ],
-  "pot": 21,
+  "pot": 17,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -85953,7 +85372,7 @@
    "omnigaza.bsky.social",
    "umlegacypress.com"
   ],
-  "pot": 21,
+  "pot": 17,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -85982,7 +85401,7 @@
    "Smile 90.4FM",
    "https://novanews.co.za/"
   ],
-  "pot": 15,
+  "pot": 11,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -86039,7 +85458,7 @@
    "Smile 90.4FM",
    "https://novanews.co.za/"
   ],
-  "pot": 10,
+  "pot": 6,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -87481,36 +86900,6 @@
   "visual_what": "seismic maps and coastal alerts",
   "war": false
  },
- "kuril-islands-magnitude-7-1-earthquake-tsunami-alert": {
-  "angle": "Magnitude 7.1 Earthquake Strikes Near Russia's Kuril Islands, Triggering Tsunami Threat",
-  "event": true,
-  "first": "2026-12-18T13:56:00+00:00",
-  "first_seen": "2026-12-19T11:55:32+00:00",
-  "fresh": true,
-  "last_dev": "2026-12-18T13:56:00+00:00",
-  "last_seen": "2026-12-19T11:55:32+00:00",
-  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRWpBUkZsYW1JbVlKRGxBaVZtNTJ6UWJpWWhhd0VPMTV2aTdYbmpRZW0yM1JDRWtlMHNqbE1KTUhhNkQ2cVg0T2QzZlc5Z2VhVWZxdkc2VGxIMDNsY0pyUk5DTktkRHowTm5jOGNvZ1M5OThwcERHdVpqdmp4c3VXdlk4anVLMUtYZDZnN3BrUVR6YnBoSm9kbFJUS3J0WmRRM2d1LUg3a2NvcG1TcjBYOXpXbW51aDA?oc=5",
-  "next": "Tsunami advisory cancellation",
-  "next_date": "2026-12-20",
-  "niche": "DISASTER",
-  "one_line": "A magnitude 7.1 earthquake struck near Russia's Kuril Islands, prompting tsunami alerts felt in parts of Russia and Japan.",
-  "outlets": [
-   "AccuWeather",
-   "Anadolu Ajansı",
-   "Raleigh News & Observer",
-   "USA Today"
-  ],
-  "pot": 13,
-  "proven": false,
-  "sent": null,
-  "size": 7,
-  "title": "Magnitude 7.1 earthquake felt in Russia, Japan",
-  "topic": "Kuril Islands magnitude 7.1 earthquake",
-  "us": 1,
-  "visual": 1,
-  "visual_what": "seismic map",
-  "war": false
- },
  "kursk-sub-disaster-documentary": {
   "angle": "23 Men Survived the Kursk Explosion: A Submariner Explains",
   "event": false,
@@ -88063,7 +87452,7 @@
    "Yahoo",
    "cedarnews.net"
   ],
-  "pot": 36,
+  "pot": 32,
   "proven": false,
   "sent": null,
   "size": 4,
@@ -88093,7 +87482,7 @@
    "Yahoo",
    "cedarnews.net"
   ],
-  "pot": 42,
+  "pot": 38,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -88358,7 +87747,7 @@
    "Channels Television",
    "NewsBreak: Local News & Alerts"
   ],
-  "pot": 29,
+  "pot": 25,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -88384,7 +87773,7 @@
    "Channels Television",
    "NewsBreak: Local News & Alerts"
   ],
-  "pot": 23,
+  "pot": 19,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -88412,7 +87801,7 @@
    "Channels Television",
    "NewsBreak: Local News & Alerts"
   ],
-  "pot": 29,
+  "pot": 25,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -88450,7 +87839,7 @@
    "qncnews.bsky.social",
    "rovingnews.bsky.social"
   ],
-  "pot": 54,
+  "pot": 50,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -88577,7 +87966,7 @@
    "ABC News - Breaking News, Latest News and Videos",
    "news2028.bsky.social"
   ],
-  "pot": 36,
+  "pot": 32,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -88606,7 +87995,7 @@
    "ABC News - Breaking News, Latest News and Videos",
    "news2028.bsky.social"
   ],
-  "pot": 36,
+  "pot": 32,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -88928,7 +88317,7 @@
    "ABC News - Breaking News, Latest News and Videos",
    "news2028.bsky.social"
   ],
-  "pot": 36,
+  "pot": 32,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -89220,7 +88609,7 @@
    "WRGB",
    "news2028.bsky.social"
   ],
-  "pot": 36,
+  "pot": 32,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -89250,7 +88639,7 @@
    "WRGB",
    "news2028.bsky.social"
   ],
-  "pot": 42,
+  "pot": 38,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -89432,7 +88821,7 @@
    "NewsBreak: Local News & Alerts",
    "WTVG"
   ],
-  "pot": 34,
+  "pot": 30,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -89460,7 +88849,7 @@
    "NewsBreak: Local News & Alerts",
    "WTVG"
   ],
-  "pot": 23,
+  "pot": 19,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -89488,7 +88877,7 @@
    "NewsBreak: Local News & Alerts",
    "WTVG"
   ],
-  "pot": 23,
+  "pot": 19,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -89516,7 +88905,7 @@
    "NewsBreak: Local News & Alerts",
    "WTVG"
   ],
-  "pot": 28,
+  "pot": 24,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -89544,7 +88933,7 @@
    "NewsBreak: Local News & Alerts",
    "WTVG"
   ],
-  "pot": 17,
+  "pot": 13,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -89572,7 +88961,7 @@
    "NewsBreak: Local News & Alerts",
    "WTVG"
   ],
-  "pot": 28,
+  "pot": 24,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -89947,34 +89336,6 @@
    "n": 9
   },
   "ytc_at": "2026-12-20T18:24:34+00:00"
- },
- "lake-superior-air-force-jet-search-shipwreck": {
-  "angle": "Search for Missing Air Force Jet in Lake Superior Reveals 145-Year-Old Shipwreck",
-  "event": true,
-  "first": "2026-12-18T13:25:00+00:00",
-  "first_seen": "2026-12-19T11:55:32+00:00",
-  "fresh": true,
-  "last_dev": "2026-12-18T13:25:00+00:00",
-  "last_seen": "2026-12-19T11:55:32+00:00",
-  "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPLTdHWE5MbTZHd25kUEhsVFBmcF85UTVHVWpndGQ3SFN1WnFzUGlwUG94VmdiczFsTjRFV2ZrMHRKUEJfaFRubkZZZ2VjWGZWcG0yZENfM3pIVDJXcVRVVlhESFEtRUlxUjZZWjdDOTNWWkFoalJWcXFNUkNHTzRGSnZfZjlDdTdqWk5sNGZjRjRvTHRwNmQ2amJMbnp3VUR1TnJUZ3ZzSFVreWpzVGV2aFdzdE5XOGFDcWlQaDZXZUJONGpuSmRQRDJsUjFJZTBudkRtM1RIOEp5UlluRzgxd09XSE9IUXlBd2F5Tk9mN3dSZnptcWRwVVlmazdSeDBiS3NjODlzWUZhZmYzU3F3Qg?oc=5",
-  "next": "Further archaeological survey",
-  "next_date": "2027-06-01",
-  "niche": "FLIGHT",
-  "one_line": "Researchers searching Lake Superior for a lost Air Force jet stumbled upon an intact 145-year-old shipwreck.",
-  "outlets": [
-   "GreekReporter.com",
-   "Smithsonian Magazine"
-  ],
-  "pot": 26,
-  "proven": false,
-  "sent": null,
-  "size": 7,
-  "title": "Researchers Went Looking for a Lost Air Force Jet at the Bottom of Lake Superior. They Found a 145-Year-Old Shipwreck Instead",
-  "topic": "Lake Superior shipwreck found during jet search",
-  "us": 2,
-  "visual": 2,
-  "visual_what": "deep-sea drone sonar footage",
-  "war": false
  },
  "lake-superior-shipwreck-air-force-jet-search": {
   "angle": "Search for Missing Air Force Jet Reveals 145-Year-Old Shipwreck in Lake Superior",
@@ -91140,34 +90501,6 @@
   "visual_what": "rescue boat and survivors",
   "war": false
  },
- "lampedusa-migrant-boat-sinking-49-people": {
-  "angle": "14 Migrants Killed After Boat Carrying 49 Sinks Off Lampedusa Rocks",
-  "event": true,
-  "first": "2026-12-18T13:16:47+00:00",
-  "first_seen": "2026-12-19T11:55:32+00:00",
-  "fresh": true,
-  "last_dev": "2026-12-18T13:16:47+00:00",
-  "last_seen": "2026-12-19T11:55:32+00:00",
-  "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPRHV2TEFtLXZqdkhfS2NkQzFSVDhnWGlac3VOZEVLcTNoVlhGM0VqazlDLVZyOU5nN0ktRHZjdnZ6UmZ4OEFjYkVnNWdFTnFaaDNENkZOV1Z1Y1JBaVRsRVViUnl5aTFOMUdUSXdPakl5TXV0am1YZnhZM0NpNUxjUjI3b1EwUXd2NFVfb2o4YXI4eE1BLXVudHU3RjFUXzd5VWIyWmpmRUU2ek9rVHhqSVRlVGR2MnVKR1l1NGRrLWdjbUpsLWFGZlNXVUktWUcyR1I3SjRUNkMwdC1QeWhj?oc=5",
-  "next": "Coast guard recovery updates",
-  "next_date": "2026-12-21",
-  "niche": "BOAT",
-  "one_line": "A boat carrying 49 people struck rocks and sank off Lampedusa, leaving 14 dead including six children, with three missing.",
-  "outlets": [
-   "Addis Standard",
-   "Facebook"
-  ],
-  "pot": 0,
-  "proven": false,
-  "sent": null,
-  "size": 6,
-  "title": "Daily_Brief: #Ethiopians among 49 migrants on boat that sank off #Lampedusa, leaving 14 dead, including six children\n\nAddis Abeba – Fourteen migrants, including six children, have died after a boat carrying 49 people, among them Ethiopian nationals, from #Libya struck rocks and sank off the #Italian island of Lampedusa, while three others remain missing, the Italian coast guard said on Friday.\n\nhttps://addisstandard.com/brief/n-62214/",
-  "topic": "Lampedusa migrant boat sinking 14 dead",
-  "us": 0,
-  "visual": 1,
-  "visual_what": "coast guard photos",
-  "war": false
- },
  "lampedusa-migrant-boat-sinking-dec-2026": {
   "angle": "15 dead, two missing after migrant boat strikes rocks off Italy's Lampedusa",
   "event": true,
@@ -91228,33 +90561,6 @@
   "us": 1,
   "visual": 2,
   "visual_what": "coast guard rescue footage",
-  "war": false
- },
- "lampedusa-migrant-boat-sinking-december": {
-  "angle": "At Least 14 Migrants Killed After Boat Sinks Off Lampedusa, Italy",
-  "event": true,
-  "first": "2026-12-18T12:13:44+00:00",
-  "first_seen": "2026-12-19T11:55:32+00:00",
-  "fresh": true,
-  "last_dev": "2026-12-18T12:13:44+00:00",
-  "last_seen": "2026-12-19T11:55:32+00:00",
-  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOem40ckFZNFBabjNNdFhBUy1IR1o1dzNiYVh0VzMtZDVHSHpIUjRqY2pMR0h6MUlkN2JqbHRLcE92MlJjdUNsaG93dkVSTHV4cmp4VVl5NWRQMEVQOWZsLTYxY1Iya2pYTlAxR2h3NkxqbEduMnpJN0g5RHd3TXhrby1xeXhwVGlGYXpGWk5hOTgyOXUtUVFwVllwX3BwSVlL0gGmAUFVX3lxTE9paTVZOExIeFNsVi1xbG9PTi1MUGRJVjBVV0t5ZVEtVlFSQ2ZCZnJYZWhhTDVyQThXbmd0bEpKcms4U1VEc0dtdE1FYzhVN3dSSDJuZDI2ZlRMLXY3LU0wTFl4NXY4S1ljRkhrc1ZqLWx2NXBRZHkxOXpMd01aUS1WRUgxcVNUQWZ4VkYzVTY2RmVnZlNTWGR5Q2RBY2V1MF9jWWdtNFE?oc=5",
-  "niche": "BOAT",
-  "one_line": "At least 14 migrants, including six children, died after a boat carrying 49 people sank off the Italian island of Lampedusa.",
-  "outlets": [
-   "Al Jazeera",
-   "Operativ Məlumat Mərkəzi",
-   "سانا"
-  ],
-  "pot": 0,
-  "proven": false,
-  "sent": null,
-  "size": 6,
-  "title": "Boat sinks off Italy’s Lampedusa killing at least 15 migrants",
-  "topic": "Lampedusa boat sinking",
-  "us": 0,
-  "visual": 1,
-  "visual_what": "search photos",
   "war": false
  },
  "lampedusa-migrant-boat-sinks": {
@@ -92594,19 +91900,19 @@
   "war": false
  },
  "laredo-warehouse-collapse": {
-  "angle": "3 dead, 3 injured after warehouse under construction collapses in Laredo",
+  "angle": "3 Killed in Massive Warehouse Collapse Near Laredo, Texas",
   "dup_of_sent": true,
   "event": true,
   "first": "2026-12-23T15:02:42+00:00",
   "first_seen": "2026-12-23T23:20:48+00:00",
   "fresh": true,
   "last_dev": "2026-12-23T17:38:00+00:00",
-  "last_seen": "2026-12-24T11:34:04+00:00",
-  "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPN19xaUYyZXJSRUYyM29FZHBwa3RfNlphNVlhcm1GZkxpMDZMRXZwZFI5NUFYMjJuZXgxU3J0TU5NOGI3X0VBWTdZdDN1VWFudmVHRmdHanJZVkJLQ1c0bmUtU0szZWZHaUFCb05pNnVmTTZZTFlKbUdqOFdrWWtBVHpzMHJkWC1KSlM5Tnc3SWxfaUdzcmhxZWp3N0wydEJiYlZNQU91a1kxcW9GZDFCRHNPaHNid3BxM3ktQVhhb3hoY3FFaEladTYzS2N3MnZFX1YtYXpBamJGTHdkWmhmYW0tb3AxVVg1ZFlJOUhR?oc=5",
-  "next": "OSHA investigation findings",
-  "next_date": "2027-06-24",
+  "last_seen": "2026-12-24T12:03:17+00:00",
+  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5PZ1ljT0w3X0dJVHdvTmpCbTZIdGVUSzdja1pta3hBZ3pHQzJhY3E5cFY1Vk42MHVQcTlRa1pTTVQzRVRpd2FsVFdGdGk4X0d6ejkxa0l5SXphREJrRGRUS2QwbWlQOE51U3FYTkRzU0JOa2h4VllIem4wcXRLRXM?oc=5",
+  "next": "OSHA investigation report",
+  "next_date": "2027-01-24",
   "niche": "ENG",
-  "one_line": "Three workers were killed and three others injured when a warehouse under construction collapsed north of Laredo, Texas.",
+  "one_line": "Three workers were killed and two injured when a warehouse under construction collapsed near Laredo, Texas.",
   "outlets": [
    "ABC11 News",
    "ABC7 Bay Area",
@@ -92626,11 +91932,14 @@
    "KWTX",
    "Laredo Morning Times",
    "NBC News",
+   "NeedToKnow.co.uk",
    "NewsBreak: Local News & Alerts",
+   "NewsCord",
    "Orange County Register",
    "People.com",
    "The Guardian",
    "The New York Times",
+   "The Sun",
    "USA Today",
    "ValleyCentral.com",
    "WAND",
@@ -92644,17 +91953,18 @@
    "WWNY",
    "WXLV",
    "fish4news.co.uk",
-   "fox34.com"
+   "fox34.com",
+   "kens5.com"
   ],
   "pot": 78,
   "proven": false,
   "sent": null,
   "size": 8,
-  "title": "CAUGHT ON VIDEO: 3 killed, 2 injured in Laredo warehouse collapse",
-  "topic": "Laredo warehouse collapse",
+  "title": "3 Workers Are Killed, as Warehouse Under Construction Collapses in Texas",
+  "topic": "Laredo warehouse construction collapse",
   "us": 2,
   "visual": 3,
-  "visual_what": "collapse aftermath footage",
+  "visual_what": "collapse site footage",
   "war": false,
   "yt_best": {
    "channel": "KWTX News10",
@@ -93144,7 +92454,7 @@
    "KATU",
    "WION"
   ],
-  "pot": 34,
+  "pot": 30,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -93359,51 +92669,6 @@
   "visual": 2,
   "visual_what": "airport terminal crowds",
   "war": false
- },
- "learjet-60-crash-preliminary-ntsb-report": {
-  "angle": "Preliminary NTSB Report Details Final Moments of Fatal Learjet 60 Crash as Pilots Ignored Storm",
-  "event": true,
-  "first": "2026-12-18T15:09:50+00:00",
-  "first_seen": "2026-12-19T11:55:32+00:00",
-  "fresh": true,
-  "last_dev": "2026-12-18T15:09:50+00:00",
-  "last_seen": "2026-12-19T11:55:32+00:00",
-  "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQk9WZnYtRENpTEFXQ3N3SkZoT3JYYllSeHhjWU9lZ1dCTGp4SVk2MVl3Y1JDeDlIOTR6RzJRMlZOeS1LUS1Oa2hZVUVFWGJMOVF0VnRqbFBrMktxZUx3cFBPU3Zabk9ObWQwZGlITkZXUXhFd29vcVhYeW54RC13d0tOQThOdDVJWlJ0enFmdTVxSFAyT2U3MFVHWTFwZXdLemFKMDNNREl2Q3h2aFVWZkZaVk94RE5CVm5tbXk4b2FXOUI4RkE?oc=5",
-  "next": "Final NTSB accident report",
-  "next_date": "2027-11-18",
-  "niche": "FLIGHT",
-  "one_line": "A preliminary NTSB report detailed the final moments of a fatal Learjet 60 crash indicating pilots flew into severe weather.",
-  "outlets": [
-   "AOL.com",
-   "The Boca Raton Tribune"
-  ],
-  "pot": 42,
-  "proven": true,
-  "sent": null,
-  "size": 8,
-  "title": "Preliminary NTSB Report Details Final Moments of Fatal Learjet 60 Crash",
-  "topic": "Learjet 60 crash preliminary NTSB report",
-  "us": 2,
-  "visual": 2,
-  "visual_what": "NTSB wreckage documentation",
-  "war": false,
-  "yt_best": {
-   "channel": "Captain Steeeve",
-   "comp": false,
-   "hours": 37.8,
-   "title": "NTSB Releases Preliminary Findings on Fatal Learjet Crash",
-   "vid": "IZCpRfNoWvM",
-   "views": 2705534,
-   "vph": 71635,
-   "x": 6.2
-  },
-  "ytc": {
-   "best": null,
-   "best_vph": 0,
-   "footage": false,
-   "n": 0
-  },
-  "ytc_at": "2026-12-19T11:55:32+00:00"
  },
  "learjet-crash-50000-feet-minute-ntsb": {
   "angle": "Learjet That Killed 9 in Florida Fell Over 50,000 Feet a Minute, NTSB Says",
@@ -93685,7 +92950,7 @@
    "AOL.com",
    "The Boca Raton Tribune"
   ],
-  "pot": 52,
+  "pot": 48,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -93816,7 +93081,7 @@
    "MLQ.ai",
    "miramarnews.bsky.social"
   ],
-  "pot": 52,
+  "pot": 48,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -93972,7 +93237,7 @@
    "qz.com",
    "thenational.co.za"
   ],
-  "pot": 37,
+  "pot": 33,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -96901,32 +96166,6 @@
   "visual_what": "line crews working",
   "war": false
  },
- "maine-power-restored-after-snowstorm": {
-  "angle": "Power Slowly Restored to Western Maine After Midweek Snowstorm",
-  "event": true,
-  "first": "2026-12-18T22:40:01+00:00",
-  "first_seen": "2026-12-19T11:55:32+00:00",
-  "fresh": true,
-  "last_dev": "2026-12-18T22:40:01+00:00",
-  "last_seen": "2026-12-19T11:55:32+00:00",
-  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdFN0cTRmbHh0bHJNUTkzeGI3WEU0S0xPOFRqY0pxY3FFdVhnMElFa25Pc1lzdmZ4TkkzcFR6NUFGYWl4bVNUc1h2Mjl6QWdCQi1tWFBmbDVsNkdfOVhSNzFqZVhTd2d1OE80QVNnYjVjblFYbFgzODZ4VklNbjFkQ3hSTjkwX05rUFZUT2M4SG50QmUwLTdpbUU0N09KQTdWTjFPbWNR?oc=5",
-  "niche": "WEATHER",
-  "one_line": "Utility crews slowly restored electrical power to western Maine following a heavy midweek snowstorm.",
-  "outlets": [
-   "WMTW",
-   "Yahoo"
-  ],
-  "pot": 13,
-  "proven": false,
-  "sent": null,
-  "size": 5,
-  "title": "Power slowly restored to western Maine after Wednesday's snowstorm",
-  "topic": "Maine power restoration after snowstorm",
-  "us": 2,
-  "visual": 1,
-  "visual_what": "utility crew photos",
-  "war": false
- },
  "maine-power-restored-snowstorm": {
   "angle": "Power Slowly Restored to Western Maine After Mid-Week Snowstorm",
   "event": false,
@@ -97062,35 +96301,6 @@
   "us": 2,
   "visual": 2,
   "visual_what": "downed power lines and storm damage",
-  "war": false
- },
- "maine-storm-power-outage-december": {
-  "angle": "Maine Storm Leaves Thousands Without Power as Recovery Efforts Continue",
-  "event": true,
-  "first": "2026-12-18T17:14:35+00:00",
-  "first_seen": "2026-12-19T11:55:32+00:00",
-  "fresh": true,
-  "last_dev": "2026-12-18T17:14:35+00:00",
-  "last_seen": "2026-12-19T11:55:32+00:00",
-  "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQaFJQNUxRTld6NE8wWjRnbEpwNEZQMVJuUURTbHU4blZ4cS1xVHNISWdTeHN4WVFJT19yc3Z3eDROUkc3b1lEVm85cEh4RWFkRFIya3ZXNnpNR2xDSS1tWDY1Rk1IWnowX1lfRnVib2JiQkkyRWxudnFXZlkxUlNlZElZY2hGbVp6RTFUaF92WG44bHpIb0tVYTRYQ0xIQUhZbGJBRDRWMUFUYXdQOENHbzJQS0lqbDZmcFhIVHhJcXo0cmdaY3FnbC1ra2lmcFIwakxJZEFyMzVGQ2s4bi0zRmRYY0tmX1hnQ1JEZ1hwNEtYWGVXUmtxNm05ONIB-wFBVV95cUxQaFJQNUxRTld6NE8wWjRnbEpwNEZQMVJuUURTbHU4blZ4cS1xVHNISWdTeHN4WVFJT19yc3Z3eDROUkc3b1lEVm85cEh4RWFkRFIya3ZXNnpNR2xDSS1tWDY1Rk1IWnowX1lfRnVib2JiQkkyRWxudnFXZlkxUlNlZElZY2hGbVp6RTFUaF92WG44bHpIb0tVYTRYQ0xIQUhZbGJBRDRWMUFUYXdQOENHbzJQS0lqbDZmcFhIVHhJcXo0cmdaY3FnbC1ra2lmcFIwakxJZEFyMzVGQ2s4bi0zRmRYY0tmX1hnQ1JEZ1hwNEtYWGVXUmtxNm05OA?oc=5",
-  "next": "Power restoration update",
-  "next_date": "2026-12-20",
-  "niche": "WEATHER",
-  "one_line": "A severe winter storm in Maine knocked out power to thousands of residents as utility crews worked on recovery efforts.",
-  "outlets": [
-   "Lokmat Times",
-   "Social News XYZ",
-   "The Hawk"
-  ],
-  "pot": 20,
-  "proven": false,
-  "sent": null,
-  "size": 6,
-  "title": "Maine storm leaves thousands without power",
-  "topic": "Maine storm power outage",
-  "us": 2,
-  "visual": 2,
-  "visual_what": "snowstorm aftermath aerials",
   "war": false
  },
  "maine-storm-power-outages": {
@@ -98082,7 +97292,7 @@
    "Press Telegram",
    "Sacramento Bee"
   ],
-  "pot": 15,
+  "pot": 11,
   "proven": false,
   "sent": null,
   "size": 4,
@@ -98109,7 +97319,7 @@
    "Press Telegram",
    "Sacramento Bee"
   ],
-  "pot": 15,
+  "pot": 11,
   "proven": false,
   "sent": null,
   "size": 4,
@@ -99408,7 +98618,7 @@
    "KOIN.com",
    "New York Post"
   ],
-  "pot": 52,
+  "pot": 48,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -100083,53 +99293,6 @@
   "us": 2,
   "visual": 1,
   "visual_what": "winning numbers graphic",
-  "war": false
- },
- "mega-millions-70-million-jackpot-december-18": {
-  "angle": "Mega Millions $70 Million Jackpot Winning Numbers for December 18",
-  "event": true,
-  "first": "2026-12-18T19:59:30+00:00",
-  "first_seen": "2026-12-19T11:55:32+00:00",
-  "fresh": true,
-  "last_dev": "2026-12-18T19:59:30+00:00",
-  "last_seen": "2026-12-19T11:55:32+00:00",
-  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcGs4TGxZVjR4TFVuWWNWMEJqT2lqbnhPQ0t1V2ZwWVQ1YlRzb3ZodVdPRk5sS1BKNC10YUhFUFctOHZUeHBFODN3dWZnZE5HU2J4TElWRUZmN1UxeTRxMmRHaTA1MjNyZ1Bvb3FERWM1Yk1SRzFXQUlPalFSQnhIN0N1MmMtX3AydzFNcDdHSFcxR2lsLWNxYjl0c1kyS2h5MDEtYnBMdDV3VXJPdk1lUVFMalZlQXZ5bVlzRDlFbWlmNmZFSUdZ?oc=5",
-  "niche": "MONEY",
-  "one_line": "The Mega Millions $70 million jackpot drawing took place on December 18 with winning numbers announced across multiple states.",
-  "outlets": [
-   "AOL.co.uk",
-   "AOL.com",
-   "Asbury Park Press",
-   "Bergen Record",
-   "Detroit Free Press",
-   "Facebook",
-   "Greenville Online",
-   "IndyStar",
-   "Magnolia Reporter",
-   "NOWinSA",
-   "PennLive.com",
-   "PhillyBurbs",
-   "Springfield News-Leader",
-   "The Asheville Citizen Times",
-   "The Independent",
-   "The Irish Sun",
-   "The Journal News | lohud.com",
-   "The Oklahoman",
-   "The Tennessean",
-   "Treasure Coast News",
-   "USA Today",
-   "Yahoo",
-   "www.mcgoo.com.au"
-  ],
-  "pot": 9,
-  "proven": false,
-  "sent": null,
-  "size": 5,
-  "title": "Mega Millions winning numbers for December 18 $70 million jackpot",
-  "topic": "Mega Millions December 18 jackpot",
-  "us": 2,
-  "visual": 0,
-  "visual_what": "numbers",
   "war": false
  },
  "mega-millions-dec-18-2026": {
@@ -102089,7 +101252,7 @@
    "CTV News",
    "The New York Times"
   ],
-  "pot": 17,
+  "pot": 13,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -103460,7 +102623,7 @@
    "Fox News",
    "open.kg"
   ],
-  "pot": 71,
+  "pot": 67,
   "proven": true,
   "sent": null,
   "size": 7,
@@ -106355,7 +105518,7 @@
    "gadget.qoo10.co.id",
    "https://www.misslobang.com/"
   ],
-  "pot": 21,
+  "pot": 17,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -106982,33 +106145,6 @@
   "visual_what": "seismic map",
   "war": false
  },
- "myanmar-earthquake-magnitude-4-7": {
-  "angle": "4.7-Magnitude Earthquake Jolts Southern Myanmar",
-  "event": true,
-  "first": "2026-12-19T07:24:18+00:00",
-  "first_seen": "2026-12-19T11:55:32+00:00",
-  "fresh": true,
-  "last_dev": "2026-12-19T07:24:18+00:00",
-  "last_seen": "2026-12-19T11:55:32+00:00",
-  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVmlpZ3BUTE5pWEZ6ZlNhZG1JMWxzWExaeTNoUkpKOWlaU1pTczMxRjVIY3pWTFZRZklXbGdURS1sQXFQUXJpaHQyeUpRY1pGMjBXWGtQTk9IOHh3cm03eVFGMW5SdkdyNTFsa29tbjd2eG1EQ0JZQmZhUW9BLW5TNlA4T2hPV1U?oc=5",
-  "niche": "DISASTER",
-  "one_line": "A 4.7-magnitude earthquake jolted southern Myanmar without immediate reports of major structural damage.",
-  "outlets": [
-   "Daily Sun",
-   "Jagonews24",
-   "The Business Standard"
-  ],
-  "pot": 2,
-  "proven": false,
-  "sent": null,
-  "size": 5,
-  "title": "4.7-magnitude quake hits southern Myanmar",
-  "topic": "Myanmar earthquake magnitude 4.7",
-  "us": 0,
-  "visual": 1,
-  "visual_what": "seismic map data",
-  "war": false
- },
  "mysterious-bright-object-sky-spacex-reentry": {
   "angle": "Mysterious Bright Object Lights Up Sky and Sparks UFO Speculation",
   "event": true,
@@ -107594,35 +106730,6 @@
   "visual_what": "star system data graphics",
   "war": false
  },
- "mystery-radio-signal-nearby-star-hidden-planet": {
-  "angle": "Mysterious Radio Signal From Nearby Star Could Point to an Undiscovered Planet",
-  "event": true,
-  "first": "2026-12-18T13:00:00+00:00",
-  "first_seen": "2026-12-19T11:55:32+00:00",
-  "fresh": true,
-  "last_dev": "2026-12-18T13:00:00+00:00",
-  "last_seen": "2026-12-19T11:55:32+00:00",
-  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNVA0M1RsV1ZJX3VxeVo5a0w0aGhueDc1aFJMUHJPS1RXMy1KRmZXTTdpSjR3aUpwWXNlRzJHUGFEN2lqTVBiNWNvTnFkVkNmQkVDdEtMN3dENEhma0RRRWZnM2F2eDdRLW00TExiTEloZVpWY0d3RmFHZnl2TzJJSXRNREFRckh3VjlDT28xcHlxTXd3aFZ6Wm1KUnpubVVfUUNTWGRESGFfQTF4Y1NPRmlNZHFzV2pL?oc=5",
-  "next": "Peer-reviewed scientific study publication",
-  "next_date": "2027-02-15",
-  "niche": "SCIENCE",
-  "one_line": "Astronomers discovered a mysterious radio signal emanating from a nearby star that may indicate the presence of a hidden planet.",
-  "outlets": [
-   "Periskopi",
-   "SSBCrack",
-   "Space"
-  ],
-  "pot": 7,
-  "proven": false,
-  "sent": null,
-  "size": 6,
-  "title": "Mystery radio signal from nearby star could be coming from a hidden planet",
-  "topic": "Mystery radio signal nearby star hidden planet",
-  "us": 1,
-  "visual": 1,
-  "visual_what": "astronomical data graphs",
-  "war": false
- },
  "mystery-respiratory-illness": {
   "angle": "Doctors link mystery illness reports to common respiratory viruses",
   "event": true,
@@ -108160,7 +107267,7 @@
    "CNN",
    "Global News"
   ],
-  "pot": 60,
+  "pot": 56,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -108273,7 +107380,7 @@
    "gadget.qoo10.co.id",
    "www.suaralandak.co.id"
   ],
-  "pot": 15,
+  "pot": 11,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -108301,7 +107408,7 @@
    "cwibc.co.id",
    "www.suaralandak.co.id"
   ],
-  "pot": 9,
+  "pot": 5,
   "proven": false,
   "sent": null,
   "size": 4,
@@ -109381,7 +108488,7 @@
    "The Japan Times",
    "U.S. News & World Report"
   ],
-  "pot": 40,
+  "pot": 36,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -109415,7 +108522,7 @@
    "Washington Times",
    "Українські Національні Новини (УНН)"
   ],
-  "pot": 40,
+  "pot": 36,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -109445,7 +108552,7 @@
    "Washington Times",
    "Українські Національні Новини (УНН)"
   ],
-  "pot": 40,
+  "pot": 36,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -110780,34 +109887,6 @@
   "size": 7,
   "title": "Plane that left New Orleans went into steep spiral before crash killed 6: NTSB",
   "topic": "New Orleans plane crash steep spiral NTSB",
-  "us": 2,
-  "visual": 2,
-  "visual_what": "crash wreckage aerials",
-  "war": false
- },
- "new-orleans-plane-crash-steep-spiral-ntsb": {
-  "angle": "Plane That Left New Orleans Went Into Steep Spiral Before Crash Killed 6: NTSB",
-  "event": true,
-  "first": "2026-12-18T18:40:06+00:00",
-  "first_seen": "2026-12-19T08:50:14+00:00",
-  "fresh": true,
-  "last_dev": "2026-12-19T09:19:25+00:00",
-  "last_seen": "2026-12-19T11:55:32+00:00",
-  "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOc2cwQlZYSGRpR1g1NzlRd2lESHdOeXA1dXk3Zkd5TTYtMFhvUm9FX2R4THVrVGRzUk9Bc25iLWRxc1JmYW1VUGxpQ0RveHhTWXM1clpLZGFIalJPLXRWbXhHS241UGZ3cHNWbVNxTlNBOGtPbGF2b3ZOc2djU3EyRDhJdGRRQmVuRV9qR052TW5vTTN3OFpCQlVzT1RteVhVbFNzbDNvS1ROblI3aXlMNWppYU9FYlpWX2puVWVnTXM2ZjNDOVFMSUp0U3oyLWN0MzJEX28xSVE0WDdrbzlLNGZnQnhjNE1wY1Jzc1kwWnFERXA0R2gtMllDNGJ2ajlXUG12ZEc0dVZWUQ?oc=5",
-  "next": "NTSB update",
-  "next_date": "2027-01-18",
-  "niche": "FLIGHT",
-  "one_line": "The NTSB reported that a private plane departing from New Orleans went into a steep spiral before a crash that killed 6 people.",
-  "outlets": [
-   "NewsBreak: Local News & Alerts",
-   "WWLTV.com"
-  ],
-  "pot": 40,
-  "proven": false,
-  "sent": null,
-  "size": 8,
-  "title": "Plane that left New Orleans went into steep spiral before crash killed 6: NTSB",
-  "topic": "New Orleans plane crash NTSB spiral report",
   "us": 2,
   "visual": 2,
   "visual_what": "crash wreckage aerials",
@@ -112573,32 +111652,6 @@
   "visual_what": "news anchor desk",
   "war": false
  },
- "nigeria-grid-collapse-disrupts-cinema-screenings": {
-  "angle": "National Grid Collapse Disrupts Movie Screenings and Events Across Nigeria",
-  "event": true,
-  "first": "2026-12-18T15:18:39+00:00",
-  "first_seen": "2026-12-19T11:55:32+00:00",
-  "fresh": true,
-  "last_dev": "2026-12-18T15:18:39+00:00",
-  "last_seen": "2026-12-19T11:55:32+00:00",
-  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVVFVLXA1UU5YZUt3NFlXcGdqS0RPb0k2U01PWVVhNmlrcEJZdXVkNFdDRWZKZUp1eXpVU0JDbk0tRjlUcmxKT29uUmpFOGpwQ3hqYnFjR0VRRElHZHNVQk1sUVJwSkxmYUNYeGpXbl9CeWZGWjRIeFlaencxeUNGUjRpUkp2ai1tNnE0R3d0WGlEaEtjbjZOMGZPc2NkWHZTZ1V3MExKbGlXTmRkYXpxMU1ZUFc4ajFZS0tIMktn?oc=5",
-  "niche": "ENG",
-  "one_line": "The nationwide grid collapse in Nigeria disrupted movie screenings and public events, prompting formal apologies from film venues.",
-  "outlets": [
-   "QED.NG",
-   "The Eagle Online"
-  ],
-  "pot": 0,
-  "proven": false,
-  "sent": null,
-  "size": 5,
-  "title": "Grid collapse: Reactions as power outage disrupts ‘The Four’ screening at Ibadan Cinema + Video",
-  "topic": "Nigeria grid collapse cinema disruption",
-  "us": 0,
-  "visual": 1,
-  "visual_what": "cinema interior photos",
-  "war": false
- },
  "nigeria-grid-collapse-sabotage": {
   "angle": "Nigeria Hit by Second Nationwide Power Grid Collapse in 48 Hours Amid Sabotage Fears",
   "event": true,
@@ -112804,46 +111857,6 @@
   "us": 0,
   "visual": 2,
   "visual_what": "darkened city skyline",
-  "war": false
- },
- "nigeria-national-grid-collapses-twice": {
-  "angle": "Nigeria Power Grid Collapses for Second Time in 24 Hours",
-  "event": true,
-  "first": "2026-12-18T08:59:07+00:00",
-  "first_seen": "2026-12-19T08:50:14+00:00",
-  "fresh": true,
-  "last_dev": "2026-12-18T08:59:07+00:00",
-  "last_seen": "2026-12-19T11:55:32+00:00",
-  "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQUlY0OUVpNHNLWFM4UVZZX0NweC1IcnRGYzVOOW5mSXFQU3gya2lqc0lMdUVxeTBzS21SdlBKTDdYaC1GdHoxcVh5VXdTT2NMVGQwTndMV0RBc003M1hJNkYxT1B1a3RjSkhBa05NU2hBeUpvRzlpSVZKMmg5T0l6bnc5cXNtakdSa1MwcDdJQjl3cnZ3RXV5YlpiNFZTNkZ6MkF1YzVYclpucnRmdElqLUF4OXBsdFZRdDdfZXJobnFkaEZ3RHdfS3dEM1k?oc=5",
-  "next": "Grid restoration report",
-  "next_date": "2026-12-20",
-  "niche": "ENG",
-  "one_line": "Nigeria experienced a nationwide power outage for the second time in 48 hours following the collapse of its national grid.",
-  "outlets": [
-   "AP News",
-   "Ahram Online",
-   "Arise News",
-   "Black Hills Pioneer",
-   "Eagle-Tribune",
-   "GistReel",
-   "LiveNow Africa",
-   "MSME Africa",
-   "Peoples Gazette Nigeria",
-   "QED.NG",
-   "The Eagle Online",
-   "The Sun Nigeria",
-   "Vanguard News",
-   "arabcanadanews.ca"
-  ],
-  "pot": 6,
-  "proven": false,
-  "sent": null,
-  "size": 7,
-  "title": "Power outage in Nigeria for the second time in two days after the collapse of the national grid",
-  "topic": "Nigeria power grid collapse second time",
-  "us": 0,
-  "visual": 1,
-  "visual_what": "darkened city street photos",
   "war": false
  },
  "nigeria-national-power-grid-collapse-sabotage": {
@@ -114614,6 +113627,34 @@
   "visual_what": "crash scene photos",
   "war": false
  },
+ "north-carolina-plane-crash-dispatch-call": {
+  "angle": "911 call released in deadly North Carolina plane crash",
+  "event": true,
+  "first": "2026-12-23T12:47:00+00:00",
+  "first_seen": "2026-12-24T12:03:17+00:00",
+  "fresh": true,
+  "last_dev": "2026-12-23T12:47:00+00:00",
+  "last_seen": "2026-12-24T12:03:17+00:00",
+  "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOSUpuWE9Ic3FiLUF6ZWZ3R1dpd1Jod3k0N29fVnVQY1pMRkpYenBfY2ZtTkxmVEp3SzRKRmxSSVZjTE5MbE5vSHkyVzZOVmZXZTdXemNtelRWeDJlRHlHeVYwNmpHbG1yMXpiQ2lFSzN2WVdjVWpQN2F4YW56T053TXpDclJIcm5SQXVhWkRaMndyNkNJSmtmTFBFeUo1YXZmOFdpTUdoRE03WEZwd1dWbEpFUnJ5SzFPUEVWcnB2blNHeDN6U0loVEJTNnBabG9jTVRDUHVOQW5CMGtwYXA1WWpGS212NU9YREtQa0hmRmZSVUZQd2p0Yl82aklfdjZQZ05fZUlaMC1LRURBNm05VmgtOHRJTk5YN1ZHYjY2OTZETzNB?oc=5",
+  "next": "NTSB preliminary report",
+  "next_date": "2027-01-23",
+  "niche": "FLIGHT",
+  "one_line": "A 911 dispatch call sheds light on the search for two people found dead in a North Carolina plane crash.",
+  "outlets": [
+   "11Alive.com",
+   "NewsBreak: Local News & Alerts"
+  ],
+  "pot": 45,
+  "proven": false,
+  "sent": null,
+  "size": 5,
+  "title": "Phone call Henry Co. dispatch received sheds light on search for 2 later found dead in plane crash in North Carolina",
+  "topic": "North Carolina plane crash",
+  "us": 2,
+  "visual": 0,
+  "visual_what": "audio recording",
+  "war": false
+ },
  "north-harris-county-mother-shot": {
   "angle": "Mother of 3 Shot and Killed in North Harris County",
   "event": true,
@@ -115126,7 +114167,7 @@
    "Fort Worth Star-Telegram",
    "USA Today"
   ],
-  "pot": 47,
+  "pot": 43,
   "proven": true,
   "sent": null,
   "size": 5,
@@ -115528,7 +114569,7 @@
    "socialnews.xyz",
    "tq1bluedog.bsky.social"
   ],
-  "pot": 50,
+  "pot": 46,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -118524,7 +117565,7 @@
    "Hiru News",
    "Sri Lanka Mirror"
   ],
-  "pot": 13,
+  "pot": 9,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -119433,7 +118474,7 @@
    "bsinews.id",
    "cedarnews.net"
   ],
-  "pot": 42,
+  "pot": 38,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -121403,7 +120444,7 @@
    "Stuff",
    "WZTV"
   ],
-  "pot": 39,
+  "pot": 35,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -122770,7 +121811,7 @@
    "Statesman Journal",
    "Yahoo"
   ],
-  "pot": 24,
+  "pot": 20,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -123124,7 +122165,7 @@
    "Hoodline",
    "KGW"
   ],
-  "pot": 50,
+  "pot": 46,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -124791,7 +123832,7 @@
    "NFL Rumors - ProFootballRumors.com",
    "NFL.com"
   ],
-  "pot": 28,
+  "pot": 24,
   "proven": false,
   "sent": null,
   "size": 4,
@@ -125153,7 +124194,7 @@
    "https://novanews.co.za/",
    "omnigaza.bsky.social"
   ],
-  "pot": 15,
+  "pot": 11,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -125185,7 +124226,7 @@
    "https://novanews.co.za/",
    "omnigaza.bsky.social"
   ],
-  "pot": 21,
+  "pot": 17,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -128263,7 +127304,7 @@
    "cwibc.co.id",
    "www.suaralandak.co.id"
   ],
-  "pot": 15,
+  "pot": 11,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -132792,19 +131833,21 @@
   "war": false
  },
  "queensland-plane-crash": {
-  "angle": "Pilot killed in light plane crash in Queensland",
+  "angle": "Pilot Found Dead at Remote Queensland Plane Crash Site",
   "event": true,
   "first": "2026-12-23T04:23:03+00:00",
   "first_seen": "2026-12-23T15:12:09+00:00",
   "fresh": true,
-  "last_dev": "2026-12-23T04:23:03+00:00",
-  "last_seen": "2026-12-23T23:49:36+00:00",
-  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVTl4RG5wVFB0TzlwQnNOdlpXZFJsZDlwOTBrY2g3MGdFbU5PVFBwcmNQT1BiQzZLMDFvOEJCc3RMWW9hNVdPQm1aa0daSVRBTVBGZFJvVmppaGlzUnlwOVNNbU9zYUJnYzRCaFQwY0o0Q0NFSmJrVEhUbThFOHlKTWg5RWpHM3RCWkJEdzlwMWhTRHRSQ0dDeXNUSnE4X2ROdk1vT3dSQkRVMmM?oc=5",
-  "next": "Investigation report",
-  "next_date": "2027-01-23",
+  "last_dev": "2026-12-24T12:03:17+00:00",
+  "last_seen": "2026-12-24T12:03:17+00:00",
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZmFHSzVlcG4xMnlvdWtSaWRFU3A5cmt5SGs3eWtWVmRYVjZDZWYwQTY0Mml1ajBkVS1fWG5JQmRNU0k0MGtzUkpBTG9Cb05qMzhUblRseWlYMXRFTFFDTXhFeXNUQ2JiYlVzYk9BUHlYdGhwTHVFRHk4NEd2Smt4YXBVQm5UWE4yMEQzcWZvWlVIZ2FNeFFrSHZYa2dmTjQ?oc=5",
+  "next": "ATSB investigation report",
+  "next_date": "2027-06-24",
   "niche": "FLIGHT",
-  "one_line": "A pilot was killed in a light plane crash in Queensland, Australia.",
+  "one_line": "A pilot was found dead at the site of a plane crash in the remote Queensland bush.",
   "outlets": [
+   "1News",
+   "1newsnz.nzcow.com",
    "ABC News & Headlines – Australian Broadcasting Corporation",
    "Brisbane Times",
    "News24",
@@ -132817,15 +131860,15 @@
    "theage.nzcow.com",
    "xpodtech.com"
   ],
-  "pot": 30,
+  "pot": 34,
   "proven": false,
   "sent": null,
   "size": 5,
-  "title": "Pilot killed in light plane crash in Australia's Queensland",
+  "title": "Pilot found dead at plane crash site in remote Queensland bush",
   "topic": "Queensland plane crash",
   "us": 0,
   "visual": 1,
-  "visual_what": "crash site",
+  "visual_what": "crash site photos",
   "war": false
  },
  "quest-diagnostics-data-breach": {
@@ -134005,7 +133048,7 @@
    "winnipegsun.bsky.social",
    "xpodtech.com"
   ],
-  "pot": 42,
+  "pot": 38,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -136464,7 +135507,7 @@
    "Merced Sun-Star",
    "Reuters"
   ],
-  "pot": 40,
+  "pot": 36,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -143018,7 +142061,7 @@
    "Politico",
    "The Hill"
   ],
-  "pot": 22,
+  "pot": 18,
   "proven": false,
   "sent": null,
   "size": 3,
@@ -143523,7 +142566,7 @@
    "TVP World",
    "cwibc.co.id"
   ],
-  "pot": 40,
+  "pot": 36,
   "proven": false,
   "sent": null,
   "size": 9,
@@ -143613,7 +142656,7 @@
    "Latest news from Azerbaijan",
    "byteseu.bsky.social"
   ],
-  "pot": 40,
+  "pot": 36,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -143667,7 +142710,7 @@
    "Latest news from Azerbaijan",
    "byteseu.bsky.social"
   ],
-  "pot": 28,
+  "pot": 24,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -144008,7 +143051,7 @@
    "cwibc.co.id",
    "gadget.qoo10.co.id"
   ],
-  "pot": 25,
+  "pot": 21,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -144097,32 +143140,6 @@
   "us": 1,
   "visual": 1,
   "visual_what": "defense infrastructure photos",
-  "war": true
- },
- "serbia-blast-europe-defenses-analysis": {
-  "angle": "How Catastrophic Serbia Blast Proves Europe Sits Duck With Fragile Defences",
-  "event": false,
-  "first": "2026-12-19T08:45:00+00:00",
-  "first_seen": "2026-12-19T11:55:32+00:00",
-  "fresh": true,
-  "last_dev": "2026-12-19T08:45:00+00:00",
-  "last_seen": "2026-12-19T11:55:32+00:00",
-  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQOG9IZ19hTEwtWDFlQjVhOU5qQzZxNWZTNkZWdXF6aVJXVGdmVENFMHhUOWkzYWZfZm9oRE1yck55TElHMTFGdTUxdjFPNTJZVnFPLXhwY3FPUW0zeGx2Q09VMjhlTHZQMlI0dmYzc0JkeExsQndDM0xKTnM1Qzl6ZDFPbEhsdGlGRndBd2MzZmlzQQ?oc=5",
-  "niche": "ENG",
-  "one_line": "Analysis examined whether the catastrophic Serbia ammunition factory blast highlights fragile European defenses.",
-  "outlets": [
-   "The Sun",
-   "upstract.com.web.brid.gy"
-  ],
-  "pot": 0,
-  "proven": false,
-  "sent": null,
-  "size": 3,
-  "title": "How catastrophic Serbia blast proves Europe is sitting duck with fragile defences… is Britain next on Moscow's hit list?",
-  "topic": "Serbia blast Europe defense analysis",
-  "us": 0,
-  "visual": 1,
-  "visual_what": "factory smoke photos",
   "war": true
  },
  "serbia-blast-exposes-europe-defences": {
@@ -145370,7 +144387,7 @@
    "صوت الإمارات",
    "국민일보"
   ],
-  "pot": 38,
+  "pot": 34,
   "proven": false,
   "sent": null,
   "size": 9,
@@ -146660,7 +145677,7 @@
    "News9live",
    "Qatar Tribune"
   ],
-  "pot": 70,
+  "pot": 66,
   "proven": false,
   "sent": null,
   "size": 9,
@@ -147264,7 +146281,7 @@
    "صوت الإمارات",
    "국민일보"
   ],
-  "pot": 42,
+  "pot": 38,
   "proven": false,
   "sent": null,
   "size": 9,
@@ -150070,7 +149087,7 @@
    "cwibc.co.id",
    "gadget.qoo10.co.id"
   ],
-  "pot": 25,
+  "pot": 21,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -150711,7 +149728,7 @@
    "TVP World",
    "cwibc.co.id"
   ],
-  "pot": 40,
+  "pot": 36,
   "proven": false,
   "sent": null,
   "size": 9,
@@ -150908,7 +149925,7 @@
    "gadget.qoo10.co.id",
    "vijesti.me"
   ],
-  "pot": 28,
+  "pot": 24,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -151688,35 +150705,40 @@
   "war": false
  },
  "shanxi-chemical-plant-explosion": {
-  "angle": "5 missing after chemical plant explosion in China",
+  "angle": "Chemical Plant Explosion in Shanxi Leaves 5 Workers Missing",
   "dup_of_sent": true,
   "event": true,
   "first": "2026-12-23T23:54:00+00:00",
   "first_seen": "2026-12-24T08:08:39+00:00",
   "fresh": true,
-  "last_dev": "2026-12-24T01:11:37+00:00",
-  "last_seen": "2026-12-24T09:06:59+00:00",
-  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ranYtQ3ZPaEJweXloUEMtNGdscmxKUy05THRyUUxuMWpCUlVESWtsNWNmNHRHWjRMbHcyUVJycDREZWVJd1dTamhzdmpQd0lnTUhqNjU1cl8?oc=5",
+  "last_dev": "2026-12-24T12:03:17+00:00",
+  "last_seen": "2026-12-24T12:03:17+00:00",
+  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNanh1andDaXVnV2NUYWg4dFdVQUdFdFl4UEQ2bHZwX2MwdFpvMU95SFNFWHFUbjVCWnk5ZWVVdDQ1Zy0xcFZXN2NlTkpVRGxMNkJ6akRDWUJrYVVrcXpMUFlXM1g1WHdnWlo4NmZqcFlDNlNtYThCRExOMm8wVlhsZHQwNEx0SElmV3ZFajhHYThqMHA2TnlDR1ZIamJLMmdwOGdHclE4SlpWdFE4eXJ1ZEJKZHV0VFlkU2JZ?oc=5",
   "niche": "ENG",
-  "one_line": "Five people are missing and one is injured following a chemical plant explosion in Shanxi, China.",
+  "one_line": "An explosion at a chemical plant in Shanxi, China, has killed at least two people and left five missing.",
   "outlets": [
+   "CGTN",
    "China Daily",
    "China Daily Global Edition",
+   "News of Bahrain",
+   "South China Morning Post",
    "Xinhua",
    "arthurgcarter1.bsky.social",
+   "blukryptonian.bsky.social",
    "breaking.skyfleet.blue",
    "chinadailyhk",
+   "ungated.fyi",
    "www.nampa.org"
   ],
-  "pot": 45,
+  "pot": 52,
   "proven": false,
   "sent": null,
   "size": 6,
-  "title": "5 missing, 1 injured after chemical plant explosion in North China's Shanxi",
+  "title": "Chemical plant explosion in Shanxi leaves five workers missing",
   "topic": "Shanxi chemical plant explosion",
-  "us": 0,
+  "us": 1,
   "visual": 2,
-  "visual_what": "factory wreckage",
+  "visual_what": "explosion aftermath",
   "war": false
  },
  "sharjah-bus-truck-collision": {
@@ -155083,7 +154105,7 @@
    "FOX 13 Seattle",
    "Yahoo"
   ],
-  "pot": 60,
+  "pot": 56,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -156409,7 +155431,7 @@
    "Udayavani",
    "tennews.in"
   ],
-  "pot": 21,
+  "pot": 17,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -157338,7 +156360,7 @@
    "Sacramento Bee",
    "San Luis Obispo Tribune"
   ],
-  "pot": 15,
+  "pot": 11,
   "proven": false,
   "sent": null,
   "size": 4,
@@ -158119,19 +157141,19 @@
   "ytc_at": "2026-12-24T09:06:59+00:00"
  },
  "spacex-starship-double-catch": {
-  "angle": "SpaceX makes history with successful Starship double catch",
+  "angle": "SpaceX Makes History: Watch the Incredible Double-Catch of Starship",
   "dup_of_sent": true,
   "event": true,
   "first": "2026-12-22T20:13:34+00:00",
   "first_seen": "2026-12-23T06:54:27+00:00",
   "fresh": true,
   "last_dev": "2026-12-22T20:13:34+00:00",
-  "last_seen": "2026-12-24T10:05:53+00:00",
+  "last_seen": "2026-12-24T12:03:17+00:00",
   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNHNONThPT2hQSDJHYi1oUTdwWF8tdXZWR0NZbndnSXpocEtQWnVza2t0WGlFQ2Z3QVR4bTlYYTBfQjFlSWtERWpmSlJjYTBidktWUFN1bVEwdWludFo3Y1VmQnJIWDhnSmlEU0ZuTUlxYkRDWkpmU2NPNUo1UEMzV1Fwenc2WDluSGVIQWc1UnVLdw?oc=5",
   "next": "Next Starship flight test",
   "next_date": "2027-03-01",
   "niche": "SPACE",
-  "one_line": "SpaceX successfully completed a historic double catch of the Starship rocket during its 16th flight.",
+  "one_line": "SpaceX successfully performed a historic double-catch of the Starship rocket and Super Heavy booster.",
   "outlets": [
    "10 News First",
    "13WMAZ",
@@ -158144,6 +157166,7 @@
    "AeroTime",
    "Aviation News.eu",
    "BBC",
+   "Bandwidth Blog",
    "Billionaires.Africa",
    "CBS News",
    "CNBC",
@@ -158157,6 +157180,8 @@
    "Fox News",
    "Gadget Review",
    "Houston Press",
+   "Houston Public Media",
+   "India Today",
    "Indiatimes",
    "Interesting Engineering",
    "International Business Times UK",
@@ -158196,6 +157221,7 @@
    "Yahoo",
    "Yahoo News UK",
    "YouTube",
+   "cbs19.tv",
    "gadget.qoo10.co.id",
    "myRepublica",
    "qz.com",
@@ -159962,18 +158988,18 @@
   "war": false
  },
  "spain-pyrenees-helicopter-crash": {
-  "angle": "3 killed in helicopter crash monitoring avalanche risk in Spain",
+  "angle": "3 killed in helicopter crash during avalanche control in Spain",
   "event": true,
   "first": "2026-12-23T10:03:01+00:00",
   "first_seen": "2026-12-23T21:22:57+00:00",
   "fresh": true,
   "last_dev": "2026-12-23T10:45:00+00:00",
-  "last_seen": "2026-12-24T09:36:26+00:00",
-  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYlkwSEN6VWluZldNNFBWX2l1ODltaDdxUGV1N0VUdTRwVTFleFpPQk02Ym9ubzVDTmFkTHp3MVJkakJsUHMtOV92OExEWnNHTmlMTVhRbnRBcFI4MmNJMG5PN09XTDQxOTZVb1FLSnZWVGFDd1YtX1BIbUtONVRQZ29mY1E5OU9lSnV1TjNaREdYWEdaNk8tV1ZZUTNtVGhFTVE?oc=5",
-  "next": "investigation report",
-  "next_date": "2027-12-24",
+  "last_seen": "2026-12-24T12:03:17+00:00",
+  "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB1TTIzcHVRcjFramE1MXVnQmxGNFhWODMxdkFramd2ZHlwdHdTTUdvcHhXS004WDZncWxLRjFkOUlpYWJIM29RYlBfYUQzLWRoOHRBb01QNTIzOXBvTW55anZIU0g0WHdDdHpscUR6Y1JyUQ?oc=5",
+  "next": "Official accident investigation report",
+  "next_date": "2027-01-24",
   "niche": "FLIGHT",
-  "one_line": "A helicopter monitoring avalanche risk crashed in the Spanish Pyrenees, killing three people.",
+  "one_line": "Three people were killed when a helicopter crashed during avalanche-control work in the Spanish Pyrenees.",
   "outlets": [
    "1News.az",
    "AeroTime",
@@ -159993,6 +159019,7 @@
    "aviationtoday.in",
    "catalannews.com",
    "https://trailrunningspain.com/",
+   "snowbrains.bsky.social",
    "thelocalspain.bsky.social",
    "xpodtech.com",
    "İlke Haber Ajansı"
@@ -160001,8 +159028,8 @@
   "proven": false,
   "sent": null,
   "size": 8,
-  "title": "Helicopter used for avalanche monitoring crashes in Spain",
-  "topic": "Spain Pyrenees helicopter crash",
+  "title": "Helicopter Crash Kills 3 on Avalanche Control Work Near Baqueira Beret, Spain",
+  "topic": "Spain helicopter crash",
   "us": 1,
   "visual": 2,
   "visual_what": "crash site aerials",
@@ -160823,7 +159850,7 @@
    "Hiru News",
    "Sri Lanka Mirror"
   ],
-  "pot": 13,
+  "pot": 9,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -160851,7 +159878,7 @@
    "Hiru News",
    "Sri Lanka Mirror"
   ],
-  "pot": 13,
+  "pot": 9,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -160879,7 +159906,7 @@
    "Hiru News",
    "Sri Lanka Mirror"
   ],
-  "pot": 19,
+  "pot": 15,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -160907,7 +159934,7 @@
    "Hiru News",
    "Sri Lanka Mirror"
   ],
-  "pot": 26,
+  "pot": 22,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -160935,7 +159962,7 @@
    "Hiru News",
    "Sri Lanka Mirror"
   ],
-  "pot": 13,
+  "pot": 9,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -160963,7 +159990,7 @@
    "Hiru News",
    "Sri Lanka Mirror"
   ],
-  "pot": 20,
+  "pot": 16,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -160991,7 +160018,7 @@
    "Hiru News",
    "Sri Lanka Mirror"
   ],
-  "pot": 13,
+  "pot": 9,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -161152,7 +160179,7 @@
    "NewsBreak: Local News & Alerts",
    "WWLTV.com"
   ],
-  "pot": 50,
+  "pot": 46,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -161179,7 +160206,7 @@
    "India Today",
    "The New Indian Express"
   ],
-  "pot": 2,
+  "pot": 0,
   "proven": false,
   "sent": null,
   "size": 3,
@@ -161624,7 +160651,7 @@
    "NBC Sports",
    "Steelers.com"
   ],
-  "pot": 23,
+  "pot": 19,
   "proven": false,
   "sent": null,
   "size": 4,
@@ -162220,7 +161247,7 @@
    "Al Jazeera",
    "Island.lk"
   ],
-  "pot": 40,
+  "pot": 36,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -164198,6 +163225,35 @@
   "visual_what": "search helicopter footage",
   "war": false
  },
+ "swiss-flight-baku-emergency": {
+  "angle": "Swiss Flight Makes Emergency Landing in Baku After Pilot Falls Ill",
+  "event": true,
+  "first": "2026-12-24T08:51:03+00:00",
+  "first_seen": "2026-12-24T12:03:17+00:00",
+  "fresh": true,
+  "last_dev": "2026-12-24T08:51:03+00:00",
+  "last_seen": "2026-12-24T12:03:17+00:00",
+  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaDNJT3Q4cDAyYnBYWDdfbk1nc3ZxbEdUc3lScm1xWDdFdFF1YjR5QzNIUHVDdk83S3VYaVpuSGFyTHBlMHZwZHVPNGs0NHhlNTQ3dDZlSjNra2FTdFg5R21Cb2lEY0FsZ0xoYUptWl9xQUlCNHBmSFpTVEViWENSODRlMFhUX1lWeDhTdW56ajJNU2hScXZoSDZUd2Y4ZXJ1T2FV?oc=5",
+  "niche": "FLIGHT",
+  "one_line": "A Swiss aircraft carrying 220 passengers made an emergency landing in Baku after the pilot fell ill.",
+  "outlets": [
+   "1News.az",
+   "Aqreqator.az",
+   "Modern.az",
+   "TodayPress.tv",
+   "Trend News Agency"
+  ],
+  "pot": 41,
+  "proven": false,
+  "sent": null,
+  "size": 5,
+  "title": "Pilot falls ill, forcing aircraft to make emergency landing in Baku",
+  "topic": "Swiss flight emergency landing Baku",
+  "us": 1,
+  "visual": 1,
+  "visual_what": "plane on tarmac",
+  "war": false
+ },
  "sydney-storm-outages": {
   "angle": "Thousands without power in Sydney after Christmas Eve storm",
   "event": true,
@@ -164538,32 +163594,6 @@
   "us": 2,
   "visual": 2,
   "visual_what": "interview with student pilot",
-  "war": false
- },
- "tallmadge-student-pilot-plane-crash-interview": {
-  "angle": "‘We Really Could Have Just Died’: Student Pilot Reflects on Tallmadge Plane Crash",
-  "event": true,
-  "first": "2026-12-18T17:00:00+00:00",
-  "first_seen": "2026-12-19T11:55:32+00:00",
-  "fresh": true,
-  "last_dev": "2026-12-18T17:00:00+00:00",
-  "last_seen": "2026-12-19T11:55:32+00:00",
-  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMU1uMEo3MW0zSTlJNTZwaXZJcDVfNXBKcUUwenVIWm0wYzZqWXZzOExZWnZIWlJrWFhYUVdPRnhsYW1WWmpsVEZaZHp1Y1l1LTRCMVY2UUdCN3Z1Mno2Sk9LSG1nMVU0WnZzU0hBVlpLelJWOEgweVNXYnBBRktPcm9pSWhheWl6WTNkLW1relRmd1NVZjZzZ3VPUXFvblNFZVpib21nZW13Y2tETUc4eWJScG1yd9IBygFBVV95cUxPTVgzbmF6NjM4MEpIY1B5WGRZNzRUSU5oTVZZSzNwcS0yWWhkQnBfVDdmdlZOQ3BXNnNEaWxVeU9zZVdKcHlIRDRSUjRoWmtNNnctOFN6SUJINkdTTkVabExtdU84bmtnSDA1ZXI5R0RTeHZGSGtSUnNEUjgwTnVQV1lvZHFJZzc1bk93VEF5czUtTXI1Yng0RUVvVXZmenktVWd3N3JkMFpkQzQ1NWFVS2xPSk9paGVJSTdUdGExSjFwMGFWc09Ud3Fn?oc=5",
-  "niche": "FLIGHT",
-  "one_line": "A student pilot involved in the Tallmadge plane crash reflected on the harrowing near-death experience in an interview.",
-  "outlets": [
-   "Cleveland 19 News",
-   "NewsBreak: Local News & Alerts"
-  ],
-  "pot": 14,
-  "proven": false,
-  "sent": null,
-  "size": 5,
-  "title": "‘We really could have just died’: Student pilot reflects on Tallmadge plane crash",
-  "topic": "Tallmadge plane crash student interview",
-  "us": 2,
-  "visual": 2,
-  "visual_what": "interview footage",
   "war": false
  },
  "tallmadge-student-pilot-plane-crash-reflection": {
@@ -164953,7 +163983,7 @@
    "Hiru News",
    "Sri Lanka Mirror"
   ],
-  "pot": 13,
+  "pot": 9,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -165474,20 +164504,21 @@
   "war": false
  },
  "tasmania-boat-capsize": {
-  "angle": "Tragic discovery: Bodies of three children found after boat capsizes off Tasmania",
+  "angle": "Tragedy in Tasmania: Three Children Found Dead After Boat Capsizes",
   "event": true,
   "first": "2026-12-23T14:36:08+00:00",
   "first_seen": "2026-12-24T08:37:50+00:00",
   "fresh": true,
   "last_dev": "2026-12-23T22:32:00+00:00",
-  "last_seen": "2026-12-24T11:34:04+00:00",
+  "last_seen": "2026-12-24T12:03:17+00:00",
   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOeG51ZHZCNFZDcks3QVg5TkpTTmVWaGoyNGFVNGM0MzM3S3gtcnd4eEVWMWxfREc2UVZMa2VkeEtOT3VDQ2dFYVY4NnhSTVVYS21DT1RFM1lCcERrWXNkSkZFVDFIR2h2aThCWU1wNDZqb0Z4Qm9YQUJwREo2SUdaZzVnVHI4V1dHYlhEMXp3dUdZMGVpR05FZ2JJbkUtMVpzSkV2aHI5S0pjLTFIcVk1d2thZklFUU5mQkt4ZTBTWQ?oc=5",
   "next": "coroner report",
   "next_date": "2027-03-24",
   "niche": "BOAT",
-  "one_line": "The bodies of three children were recovered after a boat capsized off the coast of Tasmania, with two men still missing.",
+  "one_line": "Three children were found dead after a boat capsized in treacherous waters off the coast of Tasmania.",
   "outlets": [
    "7NEWS",
+   "ABC News & Headlines – Australian Broadcasting Corporation",
    "AOL.co.uk",
    "Around Prague",
    "Cayman News Service",
@@ -165502,6 +164533,7 @@
    "SMH.com.au",
    "The Examiner",
    "The Guardian",
+   "The Independent",
    "The Mercury",
    "Wellington Times",
    "aussienews.bsky.social",
@@ -165517,7 +164549,7 @@
   "topic": "Tasmania boat capsizing",
   "us": 1,
   "visual": 2,
-  "visual_what": "aerial search footage",
+  "visual_what": "search operation footage",
   "war": false
  },
  "tasmania-boat-capsizes": {
@@ -166270,7 +165302,7 @@
    "omnigaza.bsky.social",
    "umlegacypress.com"
   ],
-  "pot": 15,
+  "pot": 11,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -167395,34 +166427,62 @@
   }
  },
  "texas-jasper-county-tornado": {
-  "angle": "One Dead, Up to 200 Homes Damaged After Tornado Devastates Jasper County",
+  "angle": "Deadly Tornado Tears Through Jasper County, Texas, Destroying 150 Homes",
   "event": true,
   "first": "2026-12-23T04:28:26+00:00",
   "first_seen": "2026-12-23T05:55:34+00:00",
   "fresh": true,
-  "last_dev": "2026-12-23T04:28:26+00:00",
-  "last_seen": "2026-12-23T05:55:34+00:00",
-  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNS0Z2MmhhQzJfVUNnNUZQcm1JNzJsQkZFV01iZVRMWkU5MHR0V0hXT2xLRzlEZWxTemZxTG0zbUZyX1ZOTWxPeE9XQ1ZZTlR3Vmcyc3FFcFZIaFZZQWFpTi02aWU4SHlRUG40ZVB6UGZjSHVsaXQxcjRhTFVGaVlYSWQ2V0JYUE1PVnFzTGlseHp6MlpNWFhOMEVTd9IBoAFBVV95cUxPZFVyb0o2VUcyVG5hWm8yZmtMQ3BXTHE0eG9sMHpQRDhCM2NkcVJDMy1lYzcxTDVvcUloeEpMbEFadlJ6NGdqenU1MFRqT05qdE1TRGpqMHFMeWRLaDJGMExSZG1hZnJGdk8xeXVpX3Uxb3E5elBXLVNYNF9tRkRnS2pxZjZweDQtUFNycHB4aVFuRlRCaGlHNkgxQWkyblRT?oc=5",
+  "last_dev": "2026-12-24T12:03:17+00:00",
+  "last_seen": "2026-12-24T12:03:17+00:00",
+  "link": "https://www.12newsnow.com/article/weather/severe-weather/26k-left-without-power-jasper-county-after-severe-weather/502-8fe8e7c8-5b0f-4dd9-a404-1c8cfb7efa46",
   "next": "damage assessment report",
   "next_date": "2026-12-24",
   "niche": "WEATHER",
-  "one_line": "A tornado in Jasper County, Texas, has left one person dead and damaged between 100 and 200 homes.",
+  "one_line": "A deadly tornado in Jasper County, Texas, has killed one person and damaged over 150 homes.",
   "outlets": [
+   "12newsnow.com",
    "ABC13 Houston",
    "KEYE",
    "KFDM",
-   "easttexasbanner.com"
+   "WKRC",
+   "easttexasbanner.com",
+   "teleSUR English"
   ],
-  "pot": 68,
+  "pot": 78,
   "proven": false,
   "sent": null,
-  "size": 7,
-  "title": "One dead, more than 100 homes damaged in Jasper County tornado, sheriff says",
-  "topic": "Jasper County tornado",
+  "size": 8,
+  "title": "More than 2,300 without power in Southeast Texas after Tuesday night storms, deadly Jasper County tornado",
+  "topic": "Jasper County Texas tornado",
+  "trend": "الطقس",
+  "trend_traffic": 5000,
   "us": 2,
   "visual": 3,
-  "visual_what": "tornado damage footage",
-  "war": false
+  "visual_what": "tornado damage aerials",
+  "war": false,
+  "yt_best": {
+   "channel": "KFDM YouTube",
+   "hours": 31.6,
+   "title": "BREAKING: DEADLY Tornado hits Jasper County, TEXAS",
+   "vid": "50giTkrG58Y",
+   "views": 227080,
+   "vph": 7184,
+   "x": 0
+  },
+  "ytc": {
+   "best": {
+    "channel": "KFDM YouTube",
+    "hours": 31.6,
+    "title": "BREAKING: DEADLY Tornado hits Jasper County, TEXAS",
+    "vid": "50giTkrG58Y",
+    "views": 227080,
+    "vph": 7184
+   },
+   "best_vph": 7184,
+   "footage": false,
+   "n": 10
+  },
+  "ytc_at": "2026-12-24T12:03:17+00:00"
  },
  "texas-severe-weather": {
   "angle": "Severe storms in Texas leave at least 1 dead",
@@ -167727,7 +166787,7 @@
    "WCIV",
    "couriernews.com"
   ],
-  "pot": 88,
+  "pot": 84,
   "proven": true,
   "sent": null,
   "size": 8,
@@ -167894,6 +166954,34 @@
   },
   "ytc_at": "2026-12-23T09:20:35+00:00"
  },
+ "texas-tornado-power-outage": {
+  "angle": "Thousands remain without power after EF3 tornado hits Texas",
+  "event": true,
+  "first": "2026-12-24T03:04:27+00:00",
+  "first_seen": "2026-12-24T12:03:17+00:00",
+  "fresh": true,
+  "last_dev": "2026-12-24T03:04:27+00:00",
+  "last_seen": "2026-12-24T12:03:17+00:00",
+  "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNE53MG1PT2dmb1VTaldjczlpcUtKSHA1WmFUeDZTSkxtZzdJcDNrUG9tcEYxdTVxRFRKZkpnN2RYR2lweldfUFBUbTVCbHBVSUtkTGk0dFgxeVBLTFNXTDRyelVVVHl4cW0xSVdrT1NHcE42Z3ZUaXQ2Z2ZzMDVuNUxB?oc=5",
+  "niche": "WEATHER",
+  "one_line": "Thousands are without power in Southeast Texas following a deadly EF3 tornado in Jasper County.",
+  "outlets": [
+   "KBTV Fox 4 Beaumont",
+   "KFDM"
+  ],
+  "pot": 66,
+  "proven": false,
+  "sent": null,
+  "size": 7,
+  "title": "Thousands remain without power after EF3 tornado",
+  "topic": "Jasper County tornado",
+  "trend": "الطقس",
+  "trend_traffic": 5000,
+  "us": 2,
+  "visual": 2,
+  "visual_what": "tornado damage",
+  "war": false
+ },
  "texas-vs-boise-state-cfp-game": {
   "angle": "Can Arch Manning and Longhorns Deliver? Texas vs Boise State CFP Game Preview",
   "event": true,
@@ -167926,18 +167014,18 @@
   "war": false
  },
  "texas-warehouse-collapse": {
-  "angle": "3 dead, several injured in massive Texas warehouse collapse",
+  "angle": "3 dead, 3 injured in Texas warehouse collapse",
   "event": true,
   "first": "2026-12-23T15:02:42+00:00",
   "first_seen": "2026-12-23T23:49:36+00:00",
   "fresh": true,
   "last_dev": "2026-12-24T05:42:20+00:00",
-  "last_seen": "2026-12-24T11:34:04+00:00",
-  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQajRUVjNkT3hadkpxTTNVa1p3cE5yaE9RM1A1cG1KMVBuUGJKSGxyb2hXdVRVSzJXSnBNZ01aYUVxa1MweFVUYktYV3JoNVFDcnpLdE15VGdVZFVTUm5oMjhpcVd3Sjg4RGRTZ1FsTVVYN1dGcjRhMTF2U3lTdjQyTFl2YUlXUkowRTV0dnFPUG8xMlY4NWhkemRNLUJjaXVNM3fSAbYBQVVfeXFMT0Jfa3h6OTItcFh2a1NYcHN2Mkl3R1l3VXdIaWJqVDE1cm00c0hhNWVkVXdqbVM5MUZ4VWJ1c1NWTDkzMEFENTJEZ1VsWFVwUW1SN095SnZ5enhpM1RTRmpEVm1pMGNmNkpnSlYxeVBYSHZkcnFkYjBWblBEVXFWQldzZDJ1TlhxX2Y1OUNVelh3YmZFTS1HUUhtWlZFVjRNcV9jNVRXaWZfUG8zcm83Q2FNNFI3RGc?oc=5",
-  "next": "investigation findings",
+  "last_seen": "2026-12-24T12:03:17+00:00",
+  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORk4tMVZKMGExWTI2SDV2bVhDd0ZPQWgwZ1p1N0JXOS13M3V1WmRYc09wVVRnNzFvc1NkS0ZtampjbEpnQzhzeVVBTTkySDhIa0duYmtfT2lGajNtX25aOGh1Z3NvRFZ4SGhvYVVDcjFQMEJwOG1zaWRPMXlLOEFleEpPUjA?oc=5",
+  "next": "Cause of collapse investigation",
   "next_date": "2027-01-24",
   "niche": "ENG",
-  "one_line": "Three people are dead and several injured after a 40,000-square-foot warehouse collapsed in Webb County, Texas.",
+  "one_line": "Three people were killed and 3 injured in a Texas warehouse collapse.",
   "outlets": [
    "ABC11 News",
    "ABC7 Bay Area",
@@ -167985,11 +167073,11 @@
   "proven": false,
   "sent": "2026-12-24T02:16:45+00:00",
   "size": 8,
-  "title": "3 dead, several injured in collapse of 40,000-square-foot Texas warehouse",
-  "topic": "Webb County warehouse collapse",
+  "title": "3 killed and at least 3 injured in Texas warehouse collapse, sheriff’s office says",
+  "topic": "Texas warehouse collapse",
   "us": 2,
   "visual": 3,
-  "visual_what": "collapse site aerials",
+  "visual_what": "collapsed warehouse",
   "war": false,
   "yt_best": {
    "channel": "ABC7 Chicago",
@@ -169316,28 +168404,30 @@
   "war": false
  },
  "tokyo-train-derailment": {
-  "angle": "5 injured in Tokyo commuter train derailment",
+  "angle": "Commuter train derails in Tokyo during morning rush hour",
   "event": true,
   "first": "2026-12-22T21:40:30+00:00",
   "first_seen": "2026-12-23T03:29:11+00:00",
   "fresh": true,
   "last_dev": "2026-12-22T21:45:00+00:00",
-  "last_seen": "2026-12-24T10:05:53+00:00",
+  "last_seen": "2026-12-24T12:03:17+00:00",
   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMFVPcmxLUGJOMUJVa0FZVmVoekEyVmx3V1V4eUZ2SktjOHVfcFRNOGI1R1lSM2ZzOWVSaTE4X0dwLXE0T1htQk54QmJLR3NZWDR4Q25lcEdNcEctUVdpbmp4UEdVS0JQQzB1bG9UYUtlR3ByRV9xclVERnEwMnZieFd4bHRPLWcwVVExdE1Hck1WNlJBVGRHT0ZHbk5QQQ?oc=5",
   "next": "Investigation findings",
   "next_date": "2027-01-24",
   "niche": "RAIL",
-  "one_line": "At least five passengers were injured when a commuter train derailed during the morning rush hour in Tokyo.",
+  "one_line": "A commuter train derailed during Tokyo’s morning rush hour, injuring at least 5 passengers.",
   "outlets": [
    "ABC News - Breaking News, Latest News and Videos",
    "ABS-CBN",
    "ANI News",
    "AP News",
    "Ada Derana",
+   "Arise News",
    "Breakingthenews.net",
    "CNA",
    "CTV News",
    "Chennaionline",
+   "Cityairnews",
    "Corsicana Daily Sun",
    "Daijiworld",
    "Daily Tribune",
@@ -169348,6 +168438,7 @@
    "Free Press Journal",
    "Greenwich Time",
    "Herald Bulletin",
+   "Hindusthan Samachar English",
    "Howl.link",
    "Idaho State Journal",
    "International Business Times",
@@ -169437,7 +168528,7 @@
   "topic": "Tokyo train derailment",
   "us": 1,
   "visual": 2,
-  "visual_what": "derailment aftermath",
+  "visual_what": "derailed train",
   "war": false,
   "yt_best": {
    "channel": "WISN 12 News",
@@ -172522,7 +171613,7 @@
    "Axios",
    "The Express Tribune"
   ],
-  "pot": 33,
+  "pot": 29,
   "proven": false,
   "sent": null,
   "size": 3,
@@ -173549,32 +172640,6 @@
   "us": 2,
   "visual": 3,
   "visual_what": "river rescue by tugboat",
-  "war": false
- },
- "tugboat-crew-rescues-man-mississippi-river": {
-  "angle": "Tugboat Crew Rescues Man After Boat Sinks in Mississippi River in St. Gabriel",
-  "event": true,
-  "first": "2026-12-18T21:22:00+00:00",
-  "first_seen": "2026-12-19T11:55:32+00:00",
-  "fresh": true,
-  "last_dev": "2026-12-18T21:22:00+00:00",
-  "last_seen": "2026-12-19T11:55:32+00:00",
-  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNemFXVDNaT0hRMlc2REZKQUhxaWpTWUEybE1FaFBxMzI0R3Q1ZVFxT0x5TkpVMTJka0ZYVHNZQlFHRVYxdUM3ODhuVG9HdUczVmljRjZrVlo4UmZqMmV2Q0EwdE9WTXlrRnJ4NWZMWm14Y1BnZWxzT2VqWHcyM01MelQ0dVljakZSMERXSnByYW81ZjQ20gGoAUFVX3lxTFA5NnBEMFJ4QzlfNDBPLV95Y05RMW9vVkpXN3l5YXFTWkY0MEJhX2lEMjdnZzVSaHZZMURPdHlwSVlhSFpjMlhNVjZub2VsVnNSRDVtZ2tzVkw3U19Nc2xGWVkwRUhScEJlRlNxc1BKZFpnTHdsSnlNMkROMEtOV2Z6N3k4LTBTdEpzQW9xNm5kYUh4clRKaEpjNWFvY2xMdGcwd2tfOFg1OA?oc=5",
-  "niche": "BOAT",
-  "one_line": "A tugboat crew successfully rescued a man from the Mississippi River in St. Gabriel after his boat sank.",
-  "outlets": [
-   "WAFB",
-   "WBRZ"
-  ],
-  "pot": 24,
-  "proven": false,
-  "sent": null,
-  "size": 6,
-  "title": "Man rescued after boat sinks in Mississippi River in St. Gabriel",
-  "topic": "Mississippi River boat sinking rescue St. Gabriel",
-  "us": 2,
-  "visual": 2,
-  "visual_what": "river rescue footage",
   "war": false
  },
  "tulsi-gabbard-rebukes-trump-epstein": {
@@ -175347,7 +174412,7 @@
    "CT Insider",
    "University of Connecticut Athletics"
   ],
-  "pot": 40,
+  "pot": 36,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -176410,35 +175475,6 @@
   "us": 2,
   "visual": 2,
   "visual_what": "NTSB press conference",
-  "war": false
- },
- "ups-plane-crash-ntsb-vote-date": {
-  "angle": "NTSB Sets Date to Vote on Probable Cause of Deadly UPS Crash That Killed 15",
-  "event": true,
-  "first": "2026-12-19T00:21:00+00:00",
-  "first_seen": "2026-12-19T11:55:32+00:00",
-  "fresh": true,
-  "last_dev": "2026-12-19T00:21:00+00:00",
-  "last_seen": "2026-12-19T11:55:32+00:00",
-  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNeF9qREU2aU1qdVk3T0dyVnQyMTl2REFZVVluVzEzMEZ5eHZsWmRVZ1Z6UTZFV0FhaU9jS3BCLXp2Zk1NVzVyaUV0eF9kYVIwOVBheng2X2tCdVJnMHFNUFV2VXB4eXByZVpXajFWbG5DQVhOQzhBQkhxcTA2a2xJYVBseUhrTXVMVlE?oc=5",
-  "next": "NTSB probable cause vote",
-  "next_date": "2027-05-15",
-  "niche": "FLIGHT",
-  "one_line": "The NTSB scheduled a vote in May to determine the probable cause of the fatal UPS crash that killed 15 people.",
-  "outlets": [
-   "WLKY",
-   "lousvillefocal.bsky.social",
-   "wlky.bsky.social"
-  ],
-  "pot": 15,
-  "proven": false,
-  "sent": null,
-  "size": 6,
-  "title": "NTSB sets date to vote on probable cause of UPS plane crash",
-  "topic": "UPS plane crash NTSB vote",
-  "us": 2,
-  "visual": 0,
-  "visual_what": "documents",
   "war": false
  },
  "ursid-meteor-shower": {
@@ -178576,7 +177612,7 @@
    "Latest news from Azerbaijan",
    "byteseu.bsky.social"
   ],
-  "pot": 35,
+  "pot": 31,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -178603,7 +177639,7 @@
    "Axios",
    "The Express Tribune"
   ],
-  "pot": 33,
+  "pot": 29,
   "proven": false,
   "sent": null,
   "size": 3,
@@ -178765,7 +177801,7 @@
    "WTHR",
    "WUSA9"
   ],
-  "pot": 53,
+  "pot": 49,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -181906,7 +180942,7 @@
    "CityNews Vancouver",
    "Times Colonist"
   ],
-  "pot": 42,
+  "pot": 38,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -184941,7 +183977,7 @@
    "Hindustan Times",
    "Magzter"
   ],
-  "pot": 31,
+  "pot": 27,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -186177,35 +185213,6 @@
   "visual_what": "courtroom photos",
   "war": false
  },
- "william-kate-leaving-christmas-lunch": {
-  "angle": "Why Prince William and Princess Kate Left King Charles's Christmas Lunch Separately",
-  "event": false,
-  "first": "2026-12-19T11:10:00+00:00",
-  "first_seen": "2026-12-19T11:26:09+00:00",
-  "fresh": true,
-  "last_dev": "2026-12-19T11:10:00+00:00",
-  "last_seen": "2026-12-19T11:55:32+00:00",
-  "link": "https://www.townandcountrymag.com/society/tradition/a74603037/king-charles-annual-christmas-lunch-buckingham-palace-2026/",
-  "niche": "CELEB",
-  "one_line": "Royals gathered at King Charles's Christmas lunch amid questions over arrivals and departures.",
-  "outlets": [
-   "HELLO!",
-   "People.com",
-   "Town & Country Magazine"
-  ],
-  "pot": 0,
-  "proven": false,
-  "sent": null,
-  "size": 3,
-  "title": "See Photos of All of the Royals at King Charles’s 2026 Christmas Lunch",
-  "topic": "William and Kate leaving Christmas lunch",
-  "trend": "william kate leaving christmas lunch",
-  "trend_traffic": 2000,
-  "us": 0,
-  "visual": 1,
-  "visual_what": "royal family photos",
-  "war": false
- },
  "william-tyrrell-coroner-findings": {
   "angle": "Missing Toddler William Tyrrell Dead, Coroner Finds After 12-Year Mystery",
   "event": true,
@@ -186231,7 +185238,7 @@
    "Toowoomba Chronicle",
    "WAtoday"
   ],
-  "pot": 31,
+  "pot": 27,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -186264,7 +185271,7 @@
    "Toowoomba Chronicle",
    "inkl"
   ],
-  "pot": 26,
+  "pot": 22,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -186297,7 +185304,7 @@
    "Toowoomba Chronicle",
    "inkl"
   ],
-  "pot": 31,
+  "pot": 27,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -186385,7 +185392,7 @@
    "The Daily Telegraph",
    "Toowoomba Chronicle"
   ],
-  "pot": 20,
+  "pot": 16,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -186453,34 +185460,6 @@
   "size": 5,
   "title": "LOOK: Windsor Police warn of gift card scam that drains funds after purchase",
   "topic": "Windsor police gift card scam warning",
-  "us": 2,
-  "visual": 1,
-  "visual_what": "tampered gift card photos",
-  "war": false
- },
- "windsor-police-gift-card-tampering-scam-warning": {
-  "angle": "Police Issue Urgent Holiday Warning Over Gift Card Scam Draining Funds After Purchase",
-  "event": true,
-  "first": "2026-12-18T16:58:27+00:00",
-  "first_seen": "2026-12-19T11:55:32+00:00",
-  "fresh": true,
-  "last_dev": "2026-12-18T16:58:27+00:00",
-  "last_seen": "2026-12-19T11:55:32+00:00",
-  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQN285VTVTSlJyVXVhRUNQZmlkanQ1U2VENmVDUVRFZ2tya0Y1T204UGszOFd2VE5PQzJvVXcxYWRmeFMwbjdKQXdYTjQ3aUo1MlE3V3pLcFdJTUM2XzhlTkZodDRYMmxZd05BYmljTEpiYzhENkdqSkJEOG9IbjUzb1h5ZFZkVFcyRGhyX3BfTVR2VlE5UU1iTVNpNThMaVF2eFk3NkFMQjl5SGM?oc=5",
-  "niche": "MONEY",
-  "one_line": "Police issued warnings for holiday shoppers to check gift cards for tampering after a scam drained funds post-purchase.",
-  "outlets": [
-   "AM 800 CKLW",
-   "CTV News",
-   "Windsor News Today",
-   "windsor news"
-  ],
-  "pot": 9,
-  "proven": false,
-  "sent": null,
-  "size": 5,
-  "title": "LOOK: Windsor Police warn of gift card scam that drains funds after purchase",
-  "topic": "Windsor police gift card tampering scam warning",
   "us": 2,
   "visual": 1,
   "visual_what": "tampered gift card photos",
@@ -186992,7 +185971,21 @@
    "views": 27460,
    "vph": 44153,
    "x": 343
-  }
+  },
+  "ytc": {
+   "best": {
+    "channel": "Global Weather Network",
+    "hours": 42.5,
+    "title": "SEATTLE HIT by MASSIVE SNOWSTORM — 500,000+ LOST POWER, Second Storm Coming (Latest Updates)",
+    "vid": "KnCPau9LP50",
+    "views": 377036,
+    "vph": 8871
+   },
+   "best_vph": 8871,
+   "footage": true,
+   "n": 7
+  },
+  "ytc_at": "2026-12-24T12:03:17+00:00"
  },
  "winter-storm-power-outages-idaho-bc": {
   "angle": "Thousands without power across Idaho and British Columbia following winter storm",
@@ -187012,7 +186005,7 @@
    "KTVB",
    "NBC Montana"
   ],
-  "pot": 44,
+  "pot": 40,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -187041,7 +186034,7 @@
    "KTVB",
    "NBC Montana"
   ],
-  "pot": 44,
+  "pot": 40,
   "proven": false,
   "sent": null,
   "size": 6,

@@ -1,4 +1,4 @@
-# News board — Thu 24 Dec 13:34 Vilnius
+# News board — Thu 24 Dec 14:03 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -11,16 +11,16 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 9 outlets · first report 41 h ago · [news](https://news.google.com/rss/articles/CBMipwFBVV95cUxQNDUzT3FOOXNteUNpaVp1N2ZjM014ZHFCcE5EZUM1X0Uxdnp2VUtmLXZnNFZmRHY1bTRURnVXeUdvNGJMdVFMdm0xWU4yTUJGcFBmUDFhQTQ0alg5Y3ltMnFlMzFDQmM4TDlfenp1UUF3b0dLNTNfSlY3N3dyV3NYTllhUFR5Y0REV0FqVDdoUlQ2bFczWF9nLW9VQUFyTHZNSm01UXhNOA?oc=5)
 - **53** 🇺🇸 **Tesla Autopilot wrongful death lawsuit** — Tesla is facing a wrongful death lawsuit filed by the widow of an Illinois doctor decapitated in an Autopilot crash.
   - Angle: Tesla Sued in Wrongful Death Lawsuit After Illinois Doctor Decapitated in Autopilot Crash · Show: crash vehicle photos · Next: court hearing
-  - 28 outlets · first report 43 h ago · [news](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRlVRZkR0RnAwU0FheHZZRVM5ZVJtdE1OQkthbW14LXNnOG9RVXhuYlBFdkFHa1JIblBvSkFySjJjMGotUDZDVVR1TEJfbDZ4WjBhTGp6WDBrSFZnZkU4ZFhTS3Y3b1loWmNVRXVvLUFrdzUzc2EzTXpDZ2FWaVdFWWViTnBQa0RPQThGSEN2eEdUdXI1RWllU0Q5Q1NOZmY3WkZ6cmNRUERTd2wwUmZQMlVKX1F0NXhETkRV?oc=5)
+  - 28 outlets · first report 44 h ago · [news](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRlVRZkR0RnAwU0FheHZZRVM5ZVJtdE1OQkthbW14LXNnOG9RVXhuYlBFdkFHa1JIblBvSkFySjJjMGotUDZDVVR1TEJfbDZ4WjBhTGp6WDBrSFZnZkU4ZFhTS3Y3b1loWmNVRXVvLUFrdzUzc2EzTXpDZ2FWaVdFWWViTnBQa0RPQThGSEN2eEdUdXI1RWllU0Q5Q1NOZmY3WkZ6cmNRUERTd2wwUmZQMlVKX1F0NXhETkRV?oc=5)
 - **49** 🇺🇸 **Xbox Live outage** — Microsoft has resolved a major Xbox Live outage that prevented thousands of gamers from signing in.
   - Angle: Xbox Live major outage resolved · Show: none
   - 7 outlets · first report 47 h ago · [news](https://news.google.com/rss/articles/CBMilwFBVV95cUxQQUxGV3dqcEgyUFZaWFF4dE9hSHBfU0dOcjVYWVBSMEI2akFYUGwyQnpkUTduRTdzQ044T0pwWDBwZWFxcVgtNEVRTEl5NXNoYTBfOFMwV0REeWdDOGdFTXkyN3VnaGZqdmpPa2JhOW1zUGZKSFhEc1lLOGZoMlIwel9abUJIblROcFRodmFlWDBpdEpYUHBN?oc=5)
 - **49** 🇺🇸 **Gaming network outage** — Worldwide outages are preventing users from signing into Xbox and PlayStation Network platforms.
   - Angle: Major gaming outage: Xbox and PlayStation Network down worldwide · Show: error screens
-  - 3 outlets · first report 46 h ago · [news](https://news.google.com/rss/articles/CBMigAFBVV95cUxNM2hBWkZxRVE4YnZRanJhWl94LTYtVVNxd2JmaTFSMGtRVllPalByTUxZbU1IRzVpS2pTNlRPLU9Wci1ZY0psbEVXN2tkVHJsYWMxWTBOZ1pGZlZfLXE5NzRoN3Q5NW5RMjRWc3ZPQU9GODNFSl8yODdwQ01iZ1JWTg?oc=5)
+  - 3 outlets · first report 47 h ago · [news](https://news.google.com/rss/articles/CBMigAFBVV95cUxNM2hBWkZxRVE4YnZRanJhWl94LTYtVVNxd2JmaTFSMGtRVllPalByTUxZbU1IRzVpS2pTNlRPLU9Wci1ZY0psbEVXN2tkVHJsYWMxWTBOZ1pGZlZfLXE5NzRoN3Q5NW5RMjRWc3ZPQU9GODNFSl8yODdwQ01iZ1JWTg?oc=5)
 - **45** 🇺🇸 **AI hacking surge** — Cloudflare reports a 3,000% increase in incident response calls as AI-driven hacking surges.
   - Angle: Cloudflare Reports 3,000% Surge in Cyberattack Calls as AI Hacking Explodes · Show: data charts
-  - 3 outlets · first report 18 h ago · [news](https://news.google.com/rss/articles/CBMiswFBVV95cUxOeEFURHpueWNFd213QlY4aGZBOWhUX0ZVSTVpTWJYeFJacFVTcDktV19Wbjh1bTkyWGZIektzbC1tdnpWcTBraHRsUVh0VXNodWtwWGpGSElaazN3d2ZiT1JoYkZGaXpxN0Q2ZFJteDFFVE53cUtwNEVFc1lZOG9sbEJmSDFpVlVNRXpRNThJZUV0cTV3c0lMNm56N0tXQTNpel9kcjg4T0ZiV3F3OXNGSy1oNA?oc=5)
+  - 3 outlets · first report 19 h ago · [news](https://news.google.com/rss/articles/CBMiswFBVV95cUxOeEFURHpueWNFd213QlY4aGZBOWhUX0ZVSTVpTWJYeFJacFVTcDktV19Wbjh1bTkyWGZIektzbC1tdnpWcTBraHRsUVh0VXNodWtwWGpGSElaazN3d2ZiT1JoYkZGaXpxN0Q2ZFJteDFFVE53cUtwNEVFc1lZOG9sbEJmSDFpVlVNRXpRNThJZUV0cTV3c0lMNm56N0tXQTNpel9kcjg4T0ZiV3F3OXNGSy1oNA?oc=5)
 - **43** 🇺🇸 **USPS cyberattack** — The US Postal Service has confirmed a cyberattack, though the extent of data theft remains unclear.
   - Angle: USPS confirms cyberattack during holiday season · Show: USPS logo
-  - 3 outlets · first report 42 h ago · [news](https://news.google.com/rss/articles/CBMib0FVX3lxTE5lbDVWR19CcENWUWsxakViZ0llUzFmX3ZKMkVzVGJpVEhnQ0lNc1I3VzhEcUVZVXV1SEl6bTNhRDAxazdySGhickZTT1MyYVZLVnRSNFdXcklXeVYzQktKYklrSF9ZR3ItYlRVRld2UQ?oc=5)
+  - 3 outlets · first report 43 h ago · [news](https://news.google.com/rss/articles/CBMib0FVX3lxTE5lbDVWR19CcENWUWsxakViZ0llUzFmX3ZKMkVzVGJpVEhnQ0lNc1I3VzhEcUVZVXV1SEl6bTNhRDAxazdySGhickZTT1MyYVZLVnRSNFdXcklXeVYzQktKYklrSF9ZR3ItYlRVRld2UQ?oc=5)

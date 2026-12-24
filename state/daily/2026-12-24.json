@@ -1,5 +1,5 @@
 {
- "ai_calls": 152,
+ "ai_calls": 158,
  "alerts": [],
  "blocked": [
   {
@@ -937,6 +937,34 @@
    "story": "cruise-passenger-health-monitoring",
    "title": "100 Selfies, Zero Sleep: A Day in the Life of Carnival’s Star Cruise Director",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "warehouse-collapse-laredo",
+   "title": "Surveillance video captures deadly warehouse collapse near Laredo",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "cattle-smuggling-arrest",
+   "title": "Two Cattle Smugglers Arrested With Two Smuggled Cattle in Kokrajhar",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "schooner-maine-rescue",
+   "title": "A 26-year-old bought a 101-year-old schooner for $1 and set out to bring it home to Maine; when it lost p",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "autorickshaw-success-story",
+   "title": "Karnataka's Sathya Shankar borrowed money under government scheme to buy autorickshaw at 18, drove it to",
+   "us": false
   }
  ],
  "morning_sent": true,
