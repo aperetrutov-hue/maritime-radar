@@ -1,11 +1,11 @@
-# News board — Thu 24 Dec 22:21 Vilnius
+# News board — Thu 24 Dec 22:50 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## OTHER
 - **51** 🇺🇸 **Somali refugee deportation halt** — A federal judge has halted the Trump administration's plan to deport thousands of Somali refugees.
   - Angle: Federal judge blocks Trump administration's Somali refugee deportation plan · Show: none
-  - 3 outlets · first report 23 h ago · YT best: ABC10 7K in 4.4h · [news](https://apnews.com/article/somali-refugee-deportation-trump-lawsuit-b6982120b90b63ef9fd8cea44a8d3706)
+  - 3 outlets · first report 24 h ago · YT best: ABC10 7K in 4.4h · [news](https://apnews.com/article/somali-refugee-deportation-trump-lawsuit-b6982120b90b63ef9fd8cea44a8d3706)
 - **41** 📹 **Asansol mine blast political protest** — Political protests have erupted in Asansol following a visit to the site of the recent coal mine disaster.
   - Angle: Political tensions rise following Asansol mine disaster visit · Show: protest footage · Next: investigation findings
-  - 18 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOR1JsRC14bDJKd256Z3A4UllSNm5SYzQ3ejVmb2pHYnF3QlZncVVsdXlMS3ppZEFZMjh5YkRzR2Z5RDREV3lCTjUyd0JRdEk0cXk0WHJJaE04QUtFOUZuRDU0dzVfdmJtaGU5QTZ6UlJNYVlRRnNsRU5wRnNEMktkZ2lDWTdQVFZtcXRCelVUZVhrdDF1dmw1VGluOFh2QzBuTWxrVDhOQ0lsSk5VbXZRUkgtRndYU3RuNldnSlNIRFJ4cW1JSUVma3A2TXVNTnRHamNNUkVrQnVnVHBaMEtNN3Z3?oc=5)
+  - 18 outlets · first report 37 h ago · [news](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOR1JsRC14bDJKd256Z3A4UllSNm5SYzQ3ejVmb2pHYnF3QlZncVVsdXlMS3ppZEFZMjh5YkRzR2Z5RDREV3lCTjUyd0JRdEk0cXk0WHJJaE04QUtFOUZuRDU0dzVfdmJtaGU5QTZ6UlJNYVlRRnNsRU5wRnNEMktkZ2lDWTdQVFZtcXRCelVUZVhrdDF1dmw1VGluOFh2QzBuTWxrVDhOQ0lsSk5VbXZRUkgtRndYU3RuNldnSlNIRFJ4cW1JSUVma3A2TXVNTnRHamNNUkVrQnVnVHBaMEtNN3Z3?oc=5)

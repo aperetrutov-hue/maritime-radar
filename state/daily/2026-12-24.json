@@ -1,5 +1,5 @@
 {
- "ai_calls": 257,
+ "ai_calls": 262,
  "alerts": [],
  "blocked": [
   {
@@ -1833,6 +1833,20 @@
    "score": 30,
    "story": "shipping-logistics-explainer",
    "title": "A cargo ship lost thousands of Nike trainers in the Pacific in May 1990, and within months, around 1,600",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "cruise-passenger-theft",
+   "title": "Canadian Cruise Passenger Accused of Stealing $23,000 Rolex on Norwegian Jewel",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "cruise-passenger-theft",
+   "title": "Norwegian Cruise Line passenger arrested in Miami, accused of stealing $23,000 Rolex",
    "us": true
   }
  ],
