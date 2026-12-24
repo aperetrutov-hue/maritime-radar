@@ -5236,6 +5236,41 @@
   "topic": "Cargo ship scrapping weather delay",
   "us": false
  },
+ "celebrity-ascent-award": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-24T17:34:53+00:00",
+  "headlines": [
+   "Celebrity Ascent Is the Caribbean Cruise Ship of the Year for 2026"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-24T17:34:53+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE00dEd4NnpRdlk4bkdYamcxUzhHM1JWOXpkcHJGTmpwY3Y3NExfRExBSGE4TnpaUEcwbW9pUlBEU1Mtb0lmWjdUeXJIYzM5N05JdnVsWlVZSXN4a2RPbGd2M1A1bDMta0JIQjhva3hhNlp4MkdaSVdaUDFiTkY?oc=5",
+   "published": "2026-12-24T17:29:05+00:00",
+   "title": "Celebrity Ascent Is the Caribbean Cruise Ship of the Year for 2026"
+  },
+  "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE00dEd4NnpRdlk4bkdYamcxUzhHM1JWOXpkcHJGTmpwY3Y3NExfRExBSGE4TnpaUEcwbW9pUlBEU1Mtb0lmWjdUeXJIYzM5N05JdnVsWlVZSXN4a2RPbGd2M1A1bDMta0JIQjhva3hhNlp4MkdaSVdaUDFiTkY?oc=5",
+  "names": [
+   "Celebrity Ascent"
+  ],
+  "one_line": "Celebrity Ascent has been named the Caribbean Cruise Ship of the Year for 2026.",
+  "recent": [
+   {
+    "published": "2026-12-24T17:29:05+00:00",
+    "source": "Caribbean Journal",
+    "trade": false
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "Caribbean Journal"
+  ],
+  "title": "Celebrity Ascent Is the Caribbean Cruise Ship of the Year for 2026",
+  "topic": "Cruise ship award",
+  "us": true
+ },
  "celebrity-cruises-nirvana-class": {
   "alerted": null,
   "big_sent": false,
@@ -9724,42 +9759,6 @@
   "topic": "Restaurant fire recovery",
   "us": true
  },
- "east-la-taco-truck-crash": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-17T17:25:53+00:00",
-  "brk_score": 10,
-  "eff": -51,
-  "first_seen": "2026-12-17T17:25:53+00:00",
-  "headlines": [
-   "Pursuit ends after possible robbery suspect crashes into taco truck in East LA"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-17T17:25:53+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUkVwWmtuZ1NXdDNsV3lqNVdHalFNUjNCbmRzc09KU1U2RzMyZGlwS2NNVUp6ek5icHVjbWJWdEJqTF9XTkhJbDlOSHM0RjBsOEI0OVBFeEJyZ1ZPT2tIUV9kTzFaaUZOdmctb1hDZWFOUzEyd19wMVpfT3NPeXdoV0hYTXBCMC1rMTNKOTBwWmFYLU5TZV84dTBrQ0dLQUlsc2o5SEdnS3Btbkh5SGJTSGx6amt5U2xiSnBaVnQ2OHQ?oc=5",
-   "published": "2026-12-17T06:20:40+00:00",
-   "title": "Pursuit ends after possible robbery suspect crashes into taco truck in East LA"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUkVwWmtuZ1NXdDNsV3lqNVdHalFNUjNCbmRzc09KU1U2RzMyZGlwS2NNVUp6ek5icHVjbWJWdEJqTF9XTkhJbDlOSHM0RjBsOEI0OVBFeEJyZ1ZPT2tIUV9kTzFaaUZOdmctb1hDZWFOUzEyd19wMVpfT3NPeXdoV0hYTXBCMC1rMTNKOTBwWmFYLU5TZV84dTBrQ0dLQUlsc2o5SEdnS3Btbkh5SGJTSGx6amt5U2xiSnBaVnQ2OHQ?oc=5",
-  "names": [],
-  "one_line": "A police pursuit in East LA ended when a suspect crashed into a taco truck.",
-  "recent": [
-   {
-    "published": "2026-12-17T06:20:40+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Pursuit ends after possible robbery suspect crashes into taco truck in East LA",
-  "topic": "Pursuit ends in taco truck crash",
-  "us": true
- },
  "eastern-shipbuilding-coast-guard-probe": {
   "alerted": null,
   "big_sent": false,
@@ -11160,42 +11159,6 @@
   "title": "Priority 1 medical emergency near shackelford well road, Fredericksburg VA",
   "topic": "Medical emergency response",
   "us": true
- },
- "french-creek-marina-boat-fire": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-17T17:25:53+00:00",
-  "brk_score": 30,
-  "eff": -31,
-  "first_seen": "2026-12-17T17:25:53+00:00",
-  "headlines": [
-   "Boat fire at French Creek Marina causes extensive damage"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-17T17:25:53+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOV3VpNFpNWjB0dUhVMk53MnpGYl9XRW5YR3JfQkpoa2ZZZ2k1VmwwS2NOSkVLdjBLTURGUjAyVXJSTVo3eG1VZnQzQmxUSFVRdjJrQkk2TG9Ca1ozU2R2MHFmNG9XOFc4b0VVYVBmTWktckliSG1kbm5peEw2SzI1YkpoaTdoQVNZMm5ER3d5d3JVdw?oc=5",
-   "published": "2026-12-17T17:23:16+00:00",
-   "title": "Boat fire at French Creek Marina causes extensive damage"
-  },
-  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOV3VpNFpNWjB0dUhVMk53MnpGYl9XRW5YR3JfQkpoa2ZZZ2k1VmwwS2NOSkVLdjBLTURGUjAyVXJSTVo3eG1VZnQzQmxUSFVRdjJrQkk2TG9Ca1ozU2R2MHFmNG9XOFc4b0VVYVBmTWktckliSG1kbm5peEw2SzI1YkpoaTdoQVNZMm5ER3d5d3JVdw?oc=5",
-  "names": [],
-  "one_line": "A fire at French Creek Marina caused extensive damage to a boat.",
-  "recent": [
-   {
-    "published": "2026-12-17T17:23:16+00:00",
-    "source": "Parksville Qualicum News",
-    "trade": false
-   }
-  ],
-  "score": 30,
-  "sources": [
-   "Parksville Qualicum News"
-  ],
-  "title": "Boat fire at French Creek Marina causes extensive damage",
-  "topic": "French Creek Marina boat fire",
-  "us": false
  },
  "french-navy-narco-sub": {
   "alerted": "2026-12-11T14:40:37+00:00",

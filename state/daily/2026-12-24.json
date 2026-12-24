@@ -1,5 +1,5 @@
 {
- "ai_calls": 222,
+ "ai_calls": 223,
  "alerts": [],
  "blocked": [
   {
@@ -226,6 +226,11 @@
    "conf": 85,
    "reason": "Military development of narco-sub technology for contested waters.",
    "title": "Marines Turn to Nine-Ton Robot 'Narco-Subs' Built to Sneak Supplies Through Contested Waters"
+  },
+  {
+   "conf": 100,
+   "reason": "Directly linked to ongoing maritime attacks in the Middle East conflict zone.",
+   "title": "Seafarers Missing and Injured as Iranian Attacks Continue Unabated"
   }
  ],
  "items": [
@@ -1620,6 +1625,13 @@
    "score": 35,
    "story": "teknaf-trafficking-rescue",
    "title": "Smugglers who extorted, threatened migrants get lengthy prison terms",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "celebrity-ascent-award",
+   "title": "Celebrity Ascent Is the Caribbean Cruise Ship of the Year for 2026",
    "us": true
   }
  ],
