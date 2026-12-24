@@ -1,11 +1,11 @@
-# News board — Thu 24 Dec 06:43 Vilnius
+# News board — Thu 24 Dec 07:13 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## CELEB
-- **100** 🇺🇸 📹 **Death of Clint Eastwood** — Legendary actor and director Clint Eastwood has died at the age of 96.
-  - Angle: Legendary actor and director Clint Eastwood dies at 96 · Show: photos · Next: funeral arrangements
-  - 151 outlets · first report 26 h ago · YT best: Entertainment Tonight 2.4M in 21h · [news](https://news.google.com/rss/articles/CBMingFBVV95cUxPUUEzMldibmFzNGh2TEhUTmlCVjZsQk5hN1Q2bEpYcW5lbGhQRkE3eldxRzFGUVpsOTM4Q3h0YUIxdjJCaDBpZVFDZHNjY0t2d2dPQkdTOVprWkFLTklxUVB5VGF4RUl3VnZZTlc0QzhOb0tmdHhHN2ZSMWNQNnhWSW1PbG1kdF8wTjQzU0x4TzN6V2VGZGdRTDRrRXBSZw?oc=5)
+- **100** 🇺🇸 📹 **Clint Eastwood death** — Hollywood icon Clint Eastwood has died at the age of 96.
+  - Angle: Hollywood legend Clint Eastwood dies at 96 · Show: photos · Next: funeral arrangements
+  - 152 outlets · first report 27 h ago · YT best: Entertainment Tonight 2.4M in 21h · [news](https://www.economist.com/culture/2026/12/23/the-six-best-clint-eastwood-films)
 - **95** 🇺🇸 **Clint Eastwood death** — Legendary actor and director Clint Eastwood has died at the age of 96.
   - Angle: Clint Eastwood, legendary actor and director, dies at 96 · Show: photos
   - 25 outlets · first report 27 h ago · YT best: Fox News 2.7M in 10.1h · [news](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZWVod3BOODZXaFZ4djVZZTlHTXQ1dktmczhURXBxTVJoZlBaN3NtNmlZV0hhUElWd3o3dnZra3JCYlZPLThKem1HbV9TcndwTnprLVY3T3hjaTNobEh3X01NWkR0SE1xanVkQ1JBLWNTSFFPSGEzdFM1dXYtY0p3TlJiclJSb0V1b3d1T2ZwTFhKeTZnVGhQRnFvdXZkTEJlQ0YwdjlCM2U?oc=5)

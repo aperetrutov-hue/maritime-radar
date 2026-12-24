@@ -1,5 +1,5 @@
 {
- "ai_calls": 72,
+ "ai_calls": 76,
  "alerts": [],
  "blocked": [
   {
@@ -61,6 +61,11 @@
    "conf": 100,
    "reason": "Involves a US naval blockade and sanctions against Iran.",
    "title": "Iran crude exports fall near zero amid US naval blockade"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "US Military Strike On Caribbean Vessel Kills Two People"
   }
  ],
  "items": [
