@@ -1,5 +1,5 @@
 {
- "ai_calls": 118,
+ "ai_calls": 123,
  "alerts": [],
  "blocked": [
   {
@@ -783,6 +783,13 @@
    "score": 65,
    "story": "indonesia-speedboat-collision",
    "title": "Female tourist dies after tugboat collides with banana boat in Indonesia.",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "bengal-ferry-rescue",
+   "title": "Indian Coast Guard Rescues 105 Pilgrims from Stranded Ferry off West Bengal's Sagar Island",
    "us": false
   }
  ],

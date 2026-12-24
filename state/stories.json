@@ -358,37 +358,6 @@
   "topic": "Agra-Lucknow expressway collision",
   "us": false
  },
- "aidan-kearney-bail-violation": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "eff": -54,
-  "first_seen": "2026-12-17T05:28:46+00:00",
-  "headlines": [
-   "Aidan \"Turtleboy\" Kearney taken away in handcuffs, jailed after bail violation",
-   "Blogger known as 'Turtleboy' sent back to jail"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-17T09:01:54+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdzVzYjF6MUdWQkJ2QVNrbmJaQkNodUV2Z3hYRVRubWZXeERoTGluZ0tXd2JCLVJuSXhvNzd5VkJNZzZ6Zk0xTWlJSjV1ZVdiR3RiRFExdjNtcnlxQVJKV0cxVnZtb0ZBd016Uld0ZlRIMUVqRjVLQ3VsTjZtVDVIVHktb0YybWczMWlFSzdiVUlueVlPYmFGR1AtaHUxaFZOTFJzem5WUzFoZGpHM25sTGlaWQ?oc=5",
-   "published": "2026-12-16T17:10:00+00:00",
-   "title": "Aidan \"Turtleboy\" Kearney taken away in handcuffs, jailed after bail violation"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSDlCVERrVFlhb3BEXzN0SXZkT2RiMXFoTGRSNVdoYWE5UDU4SFlSbng4TE91alFldU04VTF4UVIxMjluSE5ldlA2d3JuTUdyYlNMUkM2MlZaRjE3WmEyVW1zaGxiUlRGM1VWTzVQTXk5ZWF4QzBWcDBEQzBpM2hxQTB6NVhHTWw1dkE?oc=5",
-  "names": [
-   "Aidan Kearney"
-  ],
-  "one_line": "Blogger known as Turtleboy is sent back to jail for a bail violation.",
-  "recent": [],
-  "score": 10,
-  "sources": [
-   "CBS News"
-  ],
-  "title": "Blogger known as 'Turtleboy' sent back to jail",
-  "topic": "Aidan Kearney jailed bail violation",
-  "us": true
- },
  "air-canada-montreal-seville-flights": {
   "alerted": null,
   "big_sent": false,
@@ -2824,21 +2793,22 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-24T03:44:51+00:00",
+  "brk_at": "2026-12-24T09:06:59+00:00",
   "brk_score": 65,
   "checked_old": null,
   "eff": 65,
   "first_seen": "2026-12-24T03:05:51+00:00",
   "headlines": [
    "Coast Guard rescues 105 pilgrims after ferry gets stranded off Bengal coast",
-   "Coast Guard rescues 105 pilgrims from ferry near Sagar Island"
+   "Coast Guard rescues 105 pilgrims from ferry near Sagar Island",
+   "Indian Coast Guard Rescues 105 Pilgrims from Stranded Ferry off West Bengal's Sagar Island"
   ],
   "hot": null,
-  "last_seen": "2026-12-24T03:44:51+00:00",
+  "last_seen": "2026-12-24T09:06:59+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbkVqUS1mQnVkY1MybGhuT01GRFlDcXdFSWd2VnAzTHFhQ3FDWTM5aG9EZGxhWmk2VGQ3eHFoZGYwUjZKTml6YVNSUWp3cWcwWXBzNWtJX09rVlk4SGV2OTRaNVZRRnFXWVBLS3hoMnJ1RlFxWndqeXhNeUpzRUk3TFJCSXBCa1NNa1hhOEJUWXJLV1RkOGQyWWFqbzJmdUlQMEpSNHJKN0xkdw?oc=5",
-   "published": "2026-12-24T03:13:57+00:00",
-   "title": "Coast Guard rescues 105 pilgrims from ferry near Sagar Island"
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRWRqUHpFQUNTQWlDSGVneklvaEEwem1sc0EzOWxhMHYwb1MyVk1pQ1B3WXZkTGlmb0lUMnhlS2huZ1Z6STNtMTVkZVdvdGllY0o3U29Wb0FRLThLY1VXNTRUWmRyTXlWMmhCMXo4TUZuRkkxdmZHY0JuclYwX1VvTER0TXRocG5JLThYdnNBXzQzSldBamxpSHF4RzFMaUVTWnh2eXl4cmI4Mm9pVEJkMFdzX0hSX2VBNWR6LUdR?oc=5",
+   "published": "2026-12-24T08:53:29+00:00",
+   "title": "Indian Coast Guard Rescues 105 Pilgrims from Stranded Ferry off West Bengal's Sagar Island"
   },
   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNY1JkOWJ6bGpzU3dDQ3FJY3E3ZEpXTVNxamZfS3dweXRVQjVLdEVybWFFbDh6RDZ0VW5USzVCYlFUSzQ4bUNKUVF6R2ttMjZsQWNvLWlTWlk3Q2Rud2w1UlUwUnByQ2NkVXViV0czUWk4emt1QTZwRnlUeHZDY3Q0aTU0NjlnbWZHdTFWckc5U3pPWVBwbFc4ZzVMa0V0TjVHckJSTW9VU3psbl9uQkNXUWxTMk0?oc=5",
   "names": [],
@@ -2853,12 +2823,18 @@
     "published": "2026-12-24T03:13:57+00:00",
     "source": "NewsBytes",
     "trade": false
+   },
+   {
+    "published": "2026-12-24T08:53:29+00:00",
+    "source": "IBG News",
+    "trade": false
    }
   ],
   "score": 65,
   "sources": [
    "India Today",
-   "NewsBytes"
+   "NewsBytes",
+   "IBG News"
   ],
   "title": "Coast Guard rescues 105 pilgrims after ferry gets stranded off Bengal coast",
   "topic": "Ferry rescue Bengal coast",
@@ -4853,34 +4829,6 @@
   "title": "Viva passengers left behind at Cancun International finally boarding flights for Cuba",
   "topic": "Cancun road crash",
   "us": true
- },
- "cannigione-boat-crashes-rocks": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "eff": -19,
-  "first_seen": "2026-12-17T09:01:54+00:00",
-  "headlines": [
-   "Boat crashes into rocks at Cannigione: one injured"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-17T09:01:54+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxORUJQdnAtbERFVmFzNjRxcmVvZ2JHS1JuQWh6dVVTZ01wZ211WHNfUG8wSTVwOUFjT2w5VmQxc212UFlrUWVvR0J1dWNlbUlRLUxmVU5wdHkxNmtkd1dFUEdTdEg3U0VQZFRFRDAxeGVwTllyTHN2aVRJOFpVN1dYSGJBTHJ0d0JsemY3d005b1F4MU1jcVdqR0ZCZ1Y3d9IBpgFBVV95cUxQZWxfeW9EakdselJuakExaWd5RERNSWpZM0NRX253elFFLS1LcXJ1cFRjSTc5Zjl5NWRnWXgwZUF2ZnRaNlFHd0wtTWdyU3E1NE1rNHJBYzZfV2pBdGVtOUNGT0ttVFZONlVFcXptbjJBVnJ2Y0FRMUFHcG5kMEpnRXA3QWx3TURhZVNPb0REVU9FdkJEMVNRQm5HTmxUWFE2TDlaWW9n?oc=5",
-   "published": "2026-12-16T18:17:57+00:00",
-   "title": "Boat crashes into rocks at Cannigione: one injured"
-  },
-  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxORUJQdnAtbERFVmFzNjRxcmVvZ2JHS1JuQWh6dVVTZ01wZ211WHNfUG8wSTVwOUFjT2w5VmQxc212UFlrUWVvR0J1dWNlbUlRLUxmVU5wdHkxNmtkd1dFUEdTdEg3U0VQZFRFRDAxeGVwTllyTHN2aVRJOFpVN1dYSGJBTHJ0d0JsemY3d005b1F4MU1jcVdqR0ZCZ1Y3d9IBpgFBVV95cUxQZWxfeW9EakdselJuakExaWd5RERNSWpZM0NRX253elFFLS1LcXJ1cFRjSTc5Zjl5NWRnWXgwZUF2ZnRaNlFHd0wtTWdyU3E1NE1rNHJBYzZfV2pBdGVtOUNGT0ttVFZONlVFcXptbjJBVnJ2Y0FRMUFHcG5kMEpnRXA3QWx3TURhZVNPb0REVU9FdkJEMVNRQm5HTmxUWFE2TDlaWW9n?oc=5",
-  "names": [],
-  "one_line": "A boat crashes into rocks at Cannigione, leaving one person injured.",
-  "recent": [],
-  "score": 45,
-  "sources": [
-   "L'Unione Sarda"
-  ],
-  "title": "Boat crashes into rocks at Cannigione: one injured",
-  "topic": "Boat crashes into rocks Cannigione",
-  "us": false
  },
  "canterbury-jetboat-flip": {
   "alerted": null,
@@ -23464,42 +23412,6 @@
   "topic": "Road traffic accident in India",
   "us": false
  },
- "oakville-u-haul-jewelry-store-crash": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-17T09:01:54+00:00",
-  "brk_score": 10,
-  "eff": -54,
-  "first_seen": "2026-12-17T09:01:54+00:00",
-  "headlines": [
-   "Video shows stolen U-Haul crashing into Oakville jewelry store in daylight smash-and-grab"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-17T09:01:54+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNeVNzYm8zRzRpNUtkOU5uVm5hZU5Wd1BZRWFHOWJYeGhZdlVRdVNiT3h4Rk5pTDR6SmZiUUdWVkx0b1JqMHFlbmd6U3d4VHV3ZlZlSlVNU216NHdvZkx3UzBYQ21tWmlPZ2xlckRselVsaWt2THE3NFNUTzFJNDl6WThPT25ocXRYOXBJTS1od1JmMVVXWUkxd1VqcVhMU3FKXy1wZmxMYWNJNEZFNHVNNmxjYzRDXzg3a3BSWnZHMkpoSDdTNnc2enZZTUd1bGZhbjRZX05sODdnYzVfbURWdVF2a295LUpkWHlTckRTUkxZd0JiOHBQZ1V2a0c?oc=5",
-   "published": "2026-12-16T22:15:00+00:00",
-   "title": "Video shows stolen U-Haul crashing into Oakville jewelry store in daylight smash-and-grab"
-  },
-  "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNeVNzYm8zRzRpNUtkOU5uVm5hZU5Wd1BZRWFHOWJYeGhZdlVRdVNiT3h4Rk5pTDR6SmZiUUdWVkx0b1JqMHFlbmd6U3d4VHV3ZlZlSlVNU216NHdvZkx3UzBYQ21tWmlPZ2xlckRselVsaWt2THE3NFNUTzFJNDl6WThPT25ocXRYOXBJTS1od1JmMVVXWUkxd1VqcVhMU3FKXy1wZmxMYWNJNEZFNHVNNmxjYzRDXzg3a3BSWnZHMkpoSDdTNnc2enZZTUd1bGZhbjRZX05sODdnYzVfbURWdVF2a295LUpkWHlTckRTUkxZd0JiOHBQZ1V2a0c?oc=5",
-  "names": [],
-  "one_line": "Video captures a stolen U-Haul crashing into an Oakville jewelry store in a daylight smash-and-grab.",
-  "recent": [
-   {
-    "published": "2026-12-16T22:15:00+00:00",
-    "source": "Toronto Star",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "Toronto Star"
-  ],
-  "title": "Video shows stolen U-Haul crashing into Oakville jewelry store in daylight smash-and-grab",
-  "topic": "Stolen U-Haul crashes into jewelry store",
-  "us": false
- },
  "obituary-arnold-shane-fisher": {
   "alerted": null,
   "big_sent": false,
@@ -25322,40 +25234,6 @@
   ],
   "title": "Wrong grease led to plane crash at Points North Landing airport",
   "topic": "Plane crash investigation",
-  "us": false
- },
- "poisoned-breath-report": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -54,
-  "first_seen": "2026-12-17T09:01:54+00:00",
-  "headlines": [
-   "The poisoned breath"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-17T09:01:54+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1GdDY4WXRsS0NXUHR4Y01MTXlyUnlIaHBvaDE4bnp6TVBKLXhqMl9WUUN3MEozTnUzS2UwZlJWSFZxOHlYV1hMMDB4RVFpNUNGTmdiWVJRZkpibVBwTUYzS2FsalZaRl9W0gF2QVVfeXFMUElfOEduQTRzdnFuOFdJMmtCMlR1WDNlUlpBR3NYcHFrdDlaMFFGeUc1WDEyc2tmckZJZDc2NkJsXzBKNm9fLWdyczl2dUFLcWJka0dNaE1Hc2VNeWh3ZndnNUlRdWx0cURTdWZPb3k2WUY5YTRSUQ?oc=5",
-   "published": "2026-12-17T07:18:33+00:00",
-   "title": "The poisoned breath"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1GdDY4WXRsS0NXUHR4Y01MTXlyUnlIaHBvaDE4bnp6TVBKLXhqMl9WUUN3MEozTnUzS2UwZlJWSFZxOHlYV1hMMDB4RVFpNUNGTmdiWVJRZkpibVBwTUYzS2FsalZaRl9W0gF2QVVfeXFMUElfOEduQTRzdnFuOFdJMmtCMlR1WDNlUlpBR3NYcHFrdDlaMFFGeUc1WDEyc2tmckZJZDc2NkJsXzBKNm9fLWdyczl2dUFLcWJka0dNaE1Hc2VNeWh3ZndnNUlRdWx0cURTdWZPb3k2WUY5YTRSUQ?oc=5",
-  "names": [],
-  "one_line": "An environmental report discusses the impact of polluted air.",
-  "recent": [
-   {
-    "published": "2026-12-17T07:18:33+00:00",
-    "source": "Down To Earth",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "Down To Earth"
-  ],
-  "title": "The poisoned breath",
-  "topic": "Poisoned breath environmental report",
   "us": false
  },
  "poland-coast-fog-warning": {
