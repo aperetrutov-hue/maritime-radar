@@ -1,5 +1,5 @@
 {
- "ai_calls": 133,
+ "ai_calls": 134,
  "alerts": [],
  "blocked": [
   {
@@ -837,6 +837,27 @@
    "score": 25,
    "story": "cachar-tanker-motorcycle-collision",
    "title": "Motorcyclist Killed in Collision With Oil Tanker in Cachar",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "pentagon-narco-sub-prototype",
+   "title": "Pentagon’s narco sub prototype targets 18,000-pound payload capacity",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "titanic-historical-reference",
+   "title": "'Christmas Tree ship' sank in Lake Michigan in 1912, and its legacy lives on",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "spanish-terminal-storm-fire",
+   "title": "Storm Diane damages 325 BYD cars at El Musel",
    "us": false
   }
  ],
