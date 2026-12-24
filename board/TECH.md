@@ -1,11 +1,11 @@
-# News board — Thu 24 Dec 19:54 Vilnius
+# News board — Thu 24 Dec 20:24 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## TECH
 - **57** 🇺🇸 **Fidelity data breach** — 1.2 million Fidelity customers' personal details are at risk following a major cyberattack.
   - Angle: 1.2 Million Fidelity Customers Exposed in Massive Cyberattack · Show: company logo · Next: official statement on data impact
-  - 3 outlets · first report 5 h ago · [news](https://www.theguardian.com/technology/2026/dec/23/pension-provider-fidelity-customer-data-stolen-cyber-attack)
+  - 3 outlets · first report 6 h ago · [news](https://www.theguardian.com/technology/2026/dec/23/pension-provider-fidelity-customer-data-stolen-cyber-attack)
 - **53** 🇺🇸 **Apple security flaw** — Apple has issued a security warning regarding an extremely sophisticated attack targeting iPhone users.
   - Angle: Apple warns of sophisticated security exploit · Show: Apple logo · Next: Security patch release details
   - 9 outlets · first report 47 h ago · [news](https://news.google.com/rss/articles/CBMipwFBVV95cUxQNDUzT3FOOXNteUNpaVp1N2ZjM014ZHFCcE5EZUM1X0Uxdnp2VUtmLXZnNFZmRHY1bTRURnVXeUdvNGJMdVFMdm0xWU4yTUJGcFBmUDFhQTQ0alg5Y3ltMnFlMzFDQmM4TDlfenp1UUF3b0dLNTNfSlY3N3dyV3NYTllhUFR5Y0REV0FqVDdoUlQ2bFczWF9nLW9VQUFyTHZNSm01UXhNOA?oc=5)

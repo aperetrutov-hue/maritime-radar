@@ -1,4 +1,4 @@
-# News board — Thu 24 Dec 19:54 Vilnius
+# News board — Thu 24 Dec 20:24 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -11,7 +11,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 3 outlets · first report 14 h ago · [news](https://news.google.com/rss/articles/CBMiugFBVV95cUxPWFdsQjZDaGFOeXJ6Y2g3aEtNTFZyQVpmeEk3VkZwMGJQLURhXzNHVnJmZThldjhFNDA2ZmJKcXJoSWtWRFZsOUt5WXdLek4yMEg1QmoxalRXVEN1aVJsTXZSQ3hrQTgwTzJLWTkxRElFRndUclVZRjcyZVdoQlJ1QnJZYlA3LVhuWHctUFJFdEFHcDRfUWdkTk5teGd4WXJ5eXRJT0hpbU9qaWJTWFllSWtER2xIbTBTVkE?oc=5)
 - **53** 🎥 **Tokyo train derailment** — A commuter train derailed during Tokyo's morning rush hour, injuring at least 5 passengers.
   - Angle: Commuter train derails during Tokyo rush hour, 5 injured · Show: derailed train cars · Next: NTSB-style investigation report
-  - 64 outlets · first report 40 h ago · [news](https://news.google.com/rss/articles/CBMingFBVV95cUxPMFVPcmxLUGJOMUJVa0FZVmVoekEyVmx3V1V4eUZ2SktjOHVfcFRNOGI1R1lSM2ZzOWVSaTE4X0dwLXE0T1htQk54QmJLR3NZWDR4Q25lcEdNcEctUVdpbmp4UEdVS0JQQzB1bG9UYUtlR3ByRV9xclVERnEwMnZieFd4bHRPLWcwVVExdE1Hck1WNlJBVGRHT0ZHbk5QQQ?oc=5)
+  - 64 outlets · first report 41 h ago · [news](https://news.google.com/rss/articles/CBMingFBVV95cUxPMFVPcmxLUGJOMUJVa0FZVmVoekEyVmx3V1V4eUZ2SktjOHVfcFRNOGI1R1lSM2ZzOWVSaTE4X0dwLXE0T1htQk54QmJLR3NZWDR4Q25lcEdNcEctUVdpbmp4UEdVS0JQQzB1bG9UYUtlR3ByRV9xclVERnEwMnZieFd4bHRPLWcwVVExdE1Hck1WNlJBVGRHT0ZHbk5QQQ?oc=5)
 - **41** 📹 **Keisei train derailment** — A train derailment on the Keisei line in Tokyo left five people injured and disrupted rail services.
   - Angle: Five injured in Keisei train derailment in Tokyo · Show: derailment footage
   - 20 outlets · first report 41 h ago · [news](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBkT1dvbk1nSWtxZ2t0RjFoaTdPSGUxcDh4RllyR0k3RUowaTFjLVZsWVFZdHJrLU8xZlJyUkRJZ1ZMdlQzZE5PeE50MFI0VTFyRXlsTVA4Ulk3UQ?oc=5)
