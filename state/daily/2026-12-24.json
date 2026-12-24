@@ -1,5 +1,5 @@
 {
- "ai_calls": 31,
+ "ai_calls": 32,
  "alerts": [],
  "blocked": [
   {
@@ -252,6 +252,13 @@
    "score": 50,
    "story": "schooner-roseway-water-ingress",
    "title": "Update: Roseway Allowed To Reach Rockland and Relative Safety",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "schooner-roseway-water-ingress",
+   "title": "Coast Guard clears Roseway schooner to sail after temporary repairs",
    "us": true
   }
  ],
