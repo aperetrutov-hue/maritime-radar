@@ -5632,42 +5632,6 @@
   "topic": "Heavy lifting maritime history",
   "us": false
  },
- "cessna-172-strikes-deer": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-17T14:41:08+00:00",
-  "brk_score": 20,
-  "eff": -42,
-  "first_seen": "2026-12-17T14:41:08+00:00",
-  "headlines": [
-   "Cessna 172 Strikes Deer During Night Landing"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-17T14:41:08+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVUJnRDdycG8zYlVpZGZnX3I5ZGtFQWFDakZkWWViWDdRM0xnaVFmQTBaUkp5ZV9xY0tZNUt1OHBOVFJIdkgzNW1YV280dV8zMzhnNlU4OU9tMUhFMUNFcUFldXJHZ2M0S2JLdlFIbDdlMVp3d2NMTlQ2Y1Y4MHhPNmxSVHp5TXJiOGw4TG5VZXl5dw?oc=5",
-   "published": "2026-12-17T14:09:00+00:00",
-   "title": "Cessna 172 Strikes Deer During Night Landing"
-  },
-  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVUJnRDdycG8zYlVpZGZnX3I5ZGtFQWFDakZkWWViWDdRM0xnaVFmQTBaUkp5ZV9xY0tZNUt1OHBOVFJIdkgzNW1YV280dV8zMzhnNlU4OU9tMUhFMUNFcUFldXJHZ2M0S2JLdlFIbDdlMVp3d2NMTlQ2Y1Y4MHhPNmxSVHp5TXJiOGw4TG5VZXl5dw?oc=5",
-  "names": [],
-  "one_line": "A Cessna 172 struck a deer during a night landing.",
-  "recent": [
-   {
-    "published": "2026-12-17T14:09:00+00:00",
-    "source": "General Aviation News",
-    "trade": false
-   }
-  ],
-  "score": 20,
-  "sources": [
-   "General Aviation News"
-  ],
-  "title": "Cessna 172 Strikes Deer During Night Landing",
-  "topic": "Cessna strikes deer",
-  "us": true
- },
  "channelview-fire-update": {
   "alerted": null,
   "big_sent": false,
@@ -9836,25 +9800,35 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
+  "brk_at": "2026-12-24T14:58:41+00:00",
+  "brk_score": 40,
   "eff": 50,
   "first_seen": "2026-12-24T05:32:48+00:00",
   "headlines": [
-   "Drug seized from inter-island vessel routes"
+   "Drug seized from inter-island vessel routes",
+   "Suspected Sri Lanka-bound cocaine seized in Thoothukudi"
   ],
   "hot": null,
-  "last_seen": "2026-12-24T05:32:48+00:00",
+  "last_seen": "2026-12-24T14:58:41+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMWJRZFVlWERuU1RxNnpnczJMQ2tzQlkyaUhJTzVGVDN2aTl5anlhVjRUOEZIS0lDaXEzY01Pb2wtekpEZlBDaHRDSV9BeHpaeUNsZWF5T0NnYURsa1Atc1RnaGdTT3RwZnFVZEJGNmdqQlctdHVQcHJVMUM2LUlkUEF1bVQ?oc=5",
-   "published": "2026-12-23T07:26:34+00:00",
-   "title": "Drug seized from inter-island vessel routes"
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPV1dIRElTLWZzMUt2MU9WVkRGNllia29ZM1h5UnVMSU5abWlPLXNVcXZ1VzhfYzhncTI1dVhzeU92a0dCRjBCT3JYS05sNllHd1NIMTduc2k0ZVlpeTl3bHQteGJRYkRGU1VGVGhrMVh4XzJHa0dwSW1kS1dFeUY5aHlfT0tBakZJbzRIdkkxMkp3cXlD?oc=5",
+   "published": "2026-12-24T12:31:31+00:00",
+   "title": "Suspected Sri Lanka-bound cocaine seized in Thoothukudi"
   },
   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMWJRZFVlWERuU1RxNnpnczJMQ2tzQlkyaUhJTzVGVDN2aTl5anlhVjRUOEZIS0lDaXEzY01Pb2wtekpEZlBDaHRDSV9BeHpaeUNsZWF5T0NnYURsa1Atc1RnaGdTT3RwZnFVZEJGNmdqQlctdHVQcHJVMUM2LUlkUEF1bVQ?oc=5",
   "names": [],
   "one_line": "Authorities seized drugs from an inter-island vessel.",
-  "recent": [],
+  "recent": [
+   {
+    "published": "2026-12-24T12:31:31+00:00",
+    "source": "Tamil Guardian",
+    "trade": false
+   }
+  ],
   "score": 50,
   "sources": [
-   "FBC News"
+   "FBC News",
+   "Tamil Guardian"
   ],
   "title": "Drug seized from inter-island vessel routes",
   "topic": "Maritime drug seizure",
@@ -12844,44 +12818,6 @@
   "topic": "Bicyclist fatal collision",
   "us": true
  },
- "harwal-yacht-haigan-fire-dubai": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-17T14:41:08+00:00",
-  "brk_score": 45,
-  "eff": -17,
-  "first_seen": "2026-12-17T14:41:08+00:00",
-  "headlines": [
-   "Fire onboard 27m Harwal yacht Haigan in Dubai"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-17T14:41:08+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNY1ZfLUpJQmpKS3lKYTF6dXJJSDlnc2Y2T2hRU3FYZ3pPbGRaUk8yWXlnLWdMc2x2VHEwYkpkWjZsTkNySWRhTXpfWFVZRS1FMktlckpqVTRHVnRSSTRMUV9TLWpaMkFHNk1MS3pIUjNBaml5blJJMkZwd0tSd3FPRg?oc=5",
-   "published": "2026-12-17T14:15:00+00:00",
-   "title": "Fire onboard 27m Harwal yacht Haigan in Dubai"
-  },
-  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNY1ZfLUpJQmpKS3lKYTF6dXJJSDlnc2Y2T2hRU3FYZ3pPbGRaUk8yWXlnLWdMc2x2VHEwYkpkWjZsTkNySWRhTXpfWFVZRS1FMktlckpqVTRHVnRSSTRMUV9TLWpaMkFHNk1MS3pIUjNBaml5blJJMkZwd0tSd3FPRg?oc=5",
-  "names": [
-   "Haigan"
-  ],
-  "one_line": "A fire broke out onboard the 27-meter Harwal yacht Haigan in Dubai.",
-  "recent": [
-   {
-    "published": "2026-12-17T14:15:00+00:00",
-    "source": "SuperYacht Times",
-    "trade": false
-   }
-  ],
-  "score": 45,
-  "sources": [
-   "SuperYacht Times"
-  ],
-  "title": "Fire onboard 27m Harwal yacht Haigan in Dubai",
-  "topic": "Haigan yacht fire Dubai",
-  "us": false
- },
  "hawkes-bay-cruise-passenger-overboard": {
   "alerted": null,
   "big_sent": false,
@@ -13278,41 +13214,43 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-24T07:10:11+00:00",
+  "brk_at": "2026-12-24T14:58:41+00:00",
   "brk_score": 45,
   "eff": 25,
   "first_seen": "2026-12-24T05:32:48+00:00",
   "headlines": [
    "Jackknifed semi blocks highway",
    "WATCH VIRAL VIDEO: Gas Tanker Erupts Into Massive Fire After Truck Crashes Into It on Mathura-Gwalior Highway, Two Drivers Injured as Flames Bring Traffic to a Halt!",
-   "Car hits light pole at highway intersection, Anoka MN"
+   "Car hits light pole at highway intersection, Anoka MN",
+   "Mom of seven, 33, plunges 60ft to her death after miraculously escaping burning SUV just days before Christmas"
   ],
   "hot": null,
-  "last_seen": "2026-12-24T11:24:25+00:00",
+  "last_seen": "2026-12-24T14:58:41+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNdER0YWV4ZUJlZjVReTdVRW11a2dkV0c0RGNhaWI3dzdxYWdSU2s4bEVtUllVd0l4UFJLOEJMTXlPM1Y4Y1ZRMmVCUjlZZW51QVhjRzlEV1g3UUJWVVNLRkZBWk1Bdkl0QzJpemxyb19tbjAtaE9VU1VUd3JUU241dmhrb21BVVVjYWVETGcxbTFWNUMzNUtNUFNIbF8tVjNBejVIQVBaVkQ0STJERzFhNExLcWpvbnVWU0daY1c5NVZzZE1CWDdrNE5rX2NIMVZHa0VTNFd1MnltU1J5ZXd3eEpwTGVpQlhSaFUtNkxPamUzOW9tdC05WEV2M2c5VmVPU0xydTk5Tlk0S1lEUjc3RmFRMGFFRlRfekZZUzhBNXlXdGlfVGRjNjU2dUl0Y2hNc2J4dg?oc=5",
-   "published": "2026-12-24T06:20:42+00:00",
-   "title": "WATCH VIRAL VIDEO: Gas Tanker Erupts Into Massive Fire After Truck Crashes Into It on Mathura-Gwalior Highway, Two Drivers Injured as Flames Bring Traffic to a Halt!"
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSmdzQkpfZmFhQlNuR1FtTkt4Y2V0bk5PbWRVbjZoaEd4aWN6Sm9PcjdFRm1yZ1FOUnI2ajhnWjJfbkVhWXJoS0NHa0t1R3RxeFpjVllFWDY0LW5ja3d5M095NmxlSDlNVWR3eDNXZ1JLaUhfOUNiMFNpQmludXp4dTNQMlYxQUFBbExwQ2Z1eHE5dWM?oc=5",
+   "published": "2026-12-24T14:46:11+00:00",
+   "title": "Mom of seven, 33, plunges 60ft to her death after miraculously escaping burning SUV just days before Christmas"
   },
   "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNdER0YWV4ZUJlZjVReTdVRW11a2dkV0c0RGNhaWI3dzdxYWdSU2s4bEVtUllVd0l4UFJLOEJMTXlPM1Y4Y1ZRMmVCUjlZZW51QVhjRzlEV1g3UUJWVVNLRkZBWk1Bdkl0QzJpemxyb19tbjAtaE9VU1VUd3JUU241dmhrb21BVVVjYWVETGcxbTFWNUMzNUtNUFNIbF8tVjNBejVIQVBaVkQ0STJERzFhNExLcWpvbnVWU0daY1c5NVZzZE1CWDdrNE5rX2NIMVZHa0VTNFd1MnltU1J5ZXd3eEpwTGVpQlhSaFUtNkxPamUzOW9tdC05WEV2M2c5VmVPU0xydTk5Tlk0S1lEUjc3RmFRMGFFRlRfekZZUzhBNXlXdGlfVGRjNjU2dUl0Y2hNc2J4dg?oc=5",
   "names": [],
   "one_line": "A gas tanker truck erupted into flames following a collision on the Mathura-Gwalior highway.",
   "recent": [
    {
-    "published": "2026-12-24T00:08:52+00:00",
-    "source": "NewsBreak: Local News & Alerts",
+    "published": "2026-12-24T06:20:42+00:00",
+    "source": "The Sunday Guardian",
     "trade": false
    },
    {
-    "published": "2026-12-24T06:20:42+00:00",
-    "source": "The Sunday Guardian",
+    "published": "2026-12-24T14:46:11+00:00",
+    "source": "The Sun",
     "trade": false
    }
   ],
   "score": 45,
   "sources": [
    "NewsBreak: Local News & Alerts",
-   "The Sunday Guardian"
+   "The Sunday Guardian",
+   "The Sun"
   ],
   "title": "WATCH VIRAL VIDEO: Gas Tanker Erupts Into Massive Fire After Truck Crashes Into It on Mathura-Gwalior Highway, Two Drivers Injured as Flames Bring Traffic to a Halt!",
   "topic": "Highway accident",
@@ -30432,30 +30370,26 @@
   "eff": 40,
   "first_seen": "2026-12-23T20:53:45+00:00",
   "headlines": [
-   "75 rescued from trafficking boats off Teknaf, 21 suspects detained"
+   "75 rescued from trafficking boats off Teknaf, 21 suspects detained",
+   "Navy rescues 24 people, detains two suspected human traffickers"
   ],
   "hot": null,
-  "last_seen": "2026-12-23T20:53:45+00:00",
+  "last_seen": "2026-12-24T14:58:41+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQ182SWlsMkpLNjZaVW5UaUpVdFNMWnNrc0VTWE5nZHRnZ1BIeUpiMWpxRm01a09oX2ZsWUx4ekk2dWlfU0pzZ2NwRGJ2LTMyRHlTVW43Vnp2UHpOSnJYSC04OTdiVDVraW83amMza19CUXlrMHZ3elNvN2d4Y1ZCTlFveHRib3hmT1pLTDIzd3hPTmZEZ3RRcW8tVQ?oc=5",
-   "published": "2026-12-23T12:12:46+00:00",
-   "title": "75 rescued from trafficking boats off Teknaf, 21 suspects detained"
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNallzUTNtMjBXWWp5aHZCUDFMV0NrMjZQYkJIR0Z5eVJCVmpIOXhPaVFUanFQNllPTGRmcHo2ZFoteGljeVlINEsySy13b1RmQnRWeVh0U1FtR3l4OWRHYTdlLTlwNWZKTnR6Zk5Yd09vUnNoUk9NZzA4RWpmd09tUlNnTWJaXy1YVHd0M1FLMEJwZmRNd1dPQmRtVmd2QWJBNWhEc2JTdDFkUDF6QUFQcVdOT0gwcmc?oc=5",
+   "published": "2026-12-23T14:59:47+00:00",
+   "title": "Navy rescues 24 people, detains two suspected human traffickers"
   },
-  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQ182SWlsMkpLNjZaVW5UaUpVdFNMWnNrc0VTWE5nZHRnZ1BIeUpiMWpxRm01a09oX2ZsWUx4ekk2dWlfU0pzZ2NwRGJ2LTMyRHlTVW43Vnp2UHpOSnJYSC04OTdiVDVraW83amMza19CUXlrMHZ3elNvN2d4Y1ZCTlFveHRib3hmT1pLTDIzd3hPTmZEZ3RRcW8tVQ?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNallzUTNtMjBXWWp5aHZCUDFMV0NrMjZQYkJIR0Z5eVJCVmpIOXhPaVFUanFQNllPTGRmcHo2ZFoteGljeVlINEsySy13b1RmQnRWeVh0U1FtR3l4OWRHYTdlLTlwNWZKTnR6Zk5Yd09vUnNoUk9NZzA4RWpmd09tUlNnTWJaXy1YVHd0M1FLMEJwZmRNd1dPQmRtVmd2QWJBNWhEc2JTdDFkUDF6QUFQcVdOT0gwcmc?oc=5",
   "names": [],
-  "one_line": "Authorities rescue 75 people from trafficking boats off the coast of Teknaf.",
-  "recent": [
-   {
-    "published": "2026-12-23T12:12:46+00:00",
-    "source": "bdglobaltimes.com",
-    "trade": false
-   }
-  ],
-  "score": 40,
+  "one_line": "The Navy rescued 24 people and detained two suspected traffickers at sea.",
+  "recent": [],
+  "score": 45,
   "sources": [
-   "bdglobaltimes.com"
+   "bdglobaltimes.com",
+   "www.daily-sun.com"
   ],
-  "title": "75 rescued from trafficking boats off Teknaf, 21 suspects detained",
+  "title": "Navy rescues 24 people, detains two suspected human traffickers",
   "topic": "Trafficking boat rescue",
   "us": false
  },
@@ -31130,19 +31064,19 @@
   "eff": 29,
   "first_seen": "2026-12-22T21:28:04+00:00",
   "headlines": [
-   "Titanic will still hit the iceberg",
    "He Played the Titanic's Captain, Then Dove to the Wreck",
    "Someone Added ‘Titanic’ Music To Patrick Mahomes Getting Absolutely DESTROYED & It's Pure Comedy [VIDEO]",
    "Who is Frances Fisher? The Titanic actress, Clint Eastwood's ex-partner and Francesca's mother",
    "Titanic Distillers Unveils Belfast’s First Whiskey in 90 Years",
-   "'Christmas Tree ship' sank in Lake Michigan in 1912, and its legacy lives on"
+   "'Christmas Tree ship' sank in Lake Michigan in 1912, and its legacy lives on",
+   "Decks Of Destiny: Inside The 'Unsinkable' Titanic"
   ],
   "hot": null,
-  "last_seen": "2026-12-24T10:15:30+00:00",
+  "last_seen": "2026-12-24T14:58:41+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMFAtWFB2TkkyLXNaRDFFLUZMSDByanVQT1I4VFBpbjlHWV9LY0U2TjFmNG9WZnAtQ1FwaTZQc3NQR2JROXkyWjgzcGw1bENtVUR6Y1hXS1RKd1FKdF96bkhaVjIweDY5LUdrY01hdXc4N25EQkxNM3FjU2hNSnBncllGcmsyTzl1eW9pVXJhZzhVWFNjNHNsTm9Cd1JTaUc4LTc4SUhxY1o2dw?oc=5",
-   "published": "2026-12-24T10:00:00+00:00",
-   "title": "'Christmas Tree ship' sank in Lake Michigan in 1912, and its legacy lives on"
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPazFtb09RbDlGbHI3b25CNHVPY0duN1lrS2cxd284WjlrVWtTY1lUMktvdE43YTF5Tl9NNEowcC1Pcm5ROWRSekw1SFlBczJJdGlQRUFCTm1kSmE5c2g0S3RvcTJSbHdldlAzb3h6LUlBdGRsQWlRMnQwZ1ZsVzg4dmZqaWF5ZTJH?oc=5",
+   "published": "2026-12-24T14:40:21+00:00",
+   "title": "Decks Of Destiny: Inside The 'Unsinkable' Titanic"
   },
   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTTFUTDNMZV9mWGhmMU9qelFsai12ajVvRDhKOG9mUHNNUUlJMUhQaXBCSFNkcXRwMFUzXzk0N2JQZ0YzTEVOYUFQM3F1NHltMHFGU09aVUpuSHVuTThvVDVZVTVwWmpJeWFZaV9SZVZ6VHVsQU12UElZX1l0TFdBV3B1VHA5VEt5NnpIaWVHRnBWVTdvUWdablpYT2d2b2VUeDVfdjk5WVBlQlhYTnc?oc=5",
   "names": [
@@ -31156,6 +31090,11 @@
     "published": "2026-12-24T10:00:00+00:00",
     "source": "MPR News",
     "trade": false
+   },
+   {
+    "published": "2026-12-24T14:40:21+00:00",
+    "source": "News18",
+    "trade": false
    }
   ],
   "score": 30,
@@ -31165,7 +31104,8 @@
    "TotalProSports",
    "Nacionale",
    "The Whiskey Wash",
-   "MPR News"
+   "MPR News",
+   "News18"
   ],
   "title": "He Played the Titanic's Captain, Then Dove to the Wreck",
   "topic": "Titanic historical reference",

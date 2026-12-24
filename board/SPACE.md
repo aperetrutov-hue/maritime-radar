@@ -1,4 +1,4 @@
-# News board — Thu 24 Dec 16:29 Vilnius
+# News board — Thu 24 Dec 16:58 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -9,9 +9,9 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **98** 🇺🇸 🎥 **SpaceX Starship double catch** — SpaceX has successfully completed a historic double catch of its Starship rocket stages.
   - Angle: SpaceX completes historic double catch · Show: rocket catch
   - 5 outlets · first report 42 h ago · YT best: Associated Press 1.1M in 11.8h · [news](https://news.google.com/rss/articles/CBMihwFBVV95cUxQZ3RLdTA2aXRPOWMtTlB2MXhaRnZMME1RblRIMmNhN1kwbVpvZTN0dlBka21CZURvY0VkX0JCMlp1UTJpZUg5NThyTUlJcExhZDJ0Q0pwUV9OMEs4Tl9VeUpYR2djZ0gzYWRHUlB0Z29aX20zV2k2T1dxeVZJLTl3RVB4TnYxS2_SAYwBQVVfeXFMT1FhNVBUandoMVhtYWtaMWdHcGwzdFZYbXRFbTVBd1dELXNkR2Z6OXVUMEgySTRGSkNnU3RjWU9Mb1hfOVhnc1BjTHFDMU1oaHZJV0s2bGptTWI5cHFyX052dDdiSDJYclJCaFZ5TWhBOVhUdUNJdjRUbTRlbk5UOVRwNjdidFV1OF9XOHA?oc=5)
-- **92** 🇺🇸 🎥 **SpaceX Starship Flight 16** — SpaceX successfully caught the Starship Super Heavy booster using the 'Mechazilla' launch tower arms during Flight 16.
-  - Angle: SpaceX successfully catches Starship booster with Mechazilla · Show: rocket catch footage
-  - 0 outlets · first report 42 h ago · YT best: VideoFromSpace 1.5M in 38.5h · [news](https://youtu.be/baGihisshrI)
+- **92** 🇺🇸 🎥 **SpaceX Starship historic catch** — SpaceX successfully completed a historic double catch of the Starship and Super Heavy rocket during Flight 16.
+  - Angle: SpaceX makes history with successful Starship double catch · Show: rocket catch footage
+  - 30 outlets · first report 42 h ago · YT best: VideoFromSpace 1.5M in 38.5h · [news](https://news.google.com/rss/articles/CBMikAJBVV95cUxQT3hYMURnTFRrX2NXdUR1b0h6cEMzakx4OG1qekVBUjRhSkMwMUZvVExadVlmNUExbjVEN1U2YjVNd2dkMjh3WkNGMHI1aGJ3MG9vRHR0VDJ4cDE5ZnlBSFJZaDZFVGl0YkpoWDdlQlM1VEpjNlp4eTFxUnk0a1dYOE5OYzZ1RFhDZUtMU0MxX1dRczl0X3M0UDl1RWRtYnRnMld3aWtNWGVqYmxzc2IxNFM1SzFMVzZISXZ5LTJrZ0MzNU9ndGJ2al95TFFzX2tzbzhSVUZMT1l2aDdIWG45UTBhMGNqMEtJX0o0T1lnN3pfR3ZSd2ZXUW5FYkxjZTVYWm1ISWxHdkZweXl6ek9JRA?oc=5)
 - **92** 🇺🇸 🎥 **Starship flight 16** — SpaceX successfully caught the Starship booster using the 'Mechazilla' chopsticks during Flight 16.
   - Angle: Historic! SpaceX Starship Catch Delivers ‘Holy Grail of Rocketry’ · Show: rocket catch · Next: post-flight analysis
   - 0 outlets · first report 42 h ago · YT best: CNN 1.8M in 34.6h · [news](https://youtu.be/baGihisshrI)

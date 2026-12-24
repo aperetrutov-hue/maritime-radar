@@ -1,5 +1,5 @@
 {
- "ai_calls": 189,
+ "ai_calls": 193,
  "alerts": [],
  "blocked": [
   {
@@ -181,6 +181,16 @@
    "conf": 85,
    "reason": "Tanker hit by a projectile in a region currently experiencing maritime attacks linked to regional conflict.",
    "title": "Two Indian seafarers missing after tanker hit by projectile off Oman: Minister"
+  },
+  {
+   "conf": 100,
+   "reason": "Attacks on commercial shipping in a conflict zone.",
+   "title": "Two Tankers Attacked Off Oman, UKMTO Says"
+  },
+  {
+   "conf": 90,
+   "reason": "Energy market shifts driven by war-linked sanctions on Russia.",
+   "title": "US Plans $45 Billion LNG Sales to Europe Over 13 Years, Report Says"
   }
  ],
  "items": [
@@ -1358,6 +1368,34 @@
    "score": 55,
    "story": "china-fishing-boat-capsizing-dec-2026",
    "title": "Fishing Boat Capsizes off China's Liaoning Province; 7 Missing, 3 Rescued",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "highway-accident",
+   "title": "Mom of seven, 33, plunges 60ft to her death after miraculously escaping burning SUV just days before Christmas",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "titanic-historical-reference",
+   "title": "Decks Of Destiny: Inside The 'Unsinkable' Titanic",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 40,
+   "story": "drug-seizure-vessel",
+   "title": "Suspected Sri Lanka-bound cocaine seized in Thoothukudi",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "teknaf-trafficking-rescue",
+   "title": "Navy rescues 24 people, detains two suspected human traffickers",
    "us": false
   }
  ],
