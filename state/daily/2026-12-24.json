@@ -1,5 +1,5 @@
 {
- "ai_calls": 81,
+ "ai_calls": 86,
  "alerts": [],
  "blocked": [
   {
@@ -76,6 +76,11 @@
    "conf": 90,
    "reason": "Naval expansion in response to geopolitical tensions",
    "title": "India looks beyond four nuclear submarines, plans advanced S5-class fleet amid rising China naval challenge"
+  },
+  {
+   "conf": 100,
+   "reason": "Construction of naval minesweepers for the Russian Navy.",
+   "title": "Keel laid for Russian Navy's 17th Project 12700 minesweeper"
   }
  ],
  "items": [
@@ -616,6 +621,13 @@
    "score": 55,
    "story": "adyar-tanker-scooter-collision",
    "title": "Mangaluru: 21-year-old Kerala woman killed in tanker-scooter collision at Adyar; rider dies by suicide",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "cavorite-x7-aircraft",
+   "title": "Cavorite X7 hides its lift fans to fly like a plane",
    "us": false
   }
  ],

@@ -3222,42 +3222,6 @@
   "topic": "Ocean search for missing hiker in Big Sur",
   "us": true
  },
- "biker-killed-tractor-collision": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-17T05:57:54+00:00",
-  "brk_score": 10,
-  "eff": -45,
-  "first_seen": "2026-12-17T05:57:54+00:00",
-  "headlines": [
-   "Biker Killed in Tractor Collision Near Kalavara"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-17T05:57:54+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcVhqQTRtcWw5NDNlYkVyVHBVTlNTd3BGWWt6alVkT295NEhqU3VLVDZIeTIwWHhTZERaOHJ4OGZzd2txcmkyUzRBXzFUV2tLWml3cnA0c0RIWTNmMG42M3VYb0NJcWhWUnpXTjEwYkN3ZlZjNlpKZER0T2NsNU9FVWpMYXJOY2FmdWIyeDJSR0FXems?oc=5",
-   "published": "2026-12-17T05:48:54+00:00",
-   "title": "Biker Killed in Tractor Collision Near Kalavara"
-  },
-  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcVhqQTRtcWw5NDNlYkVyVHBVTlNTd3BGWWt6alVkT295NEhqU3VLVDZIeTIwWHhTZERaOHJ4OGZzd2txcmkyUzRBXzFUV2tLWml3cnA0c0RIWTNmMG42M3VYb0NJcWhWUnpXTjEwYkN3ZlZjNlpKZER0T2NsNU9FVWpMYXJOY2FmdWIyeDJSR0FXems?oc=5",
-  "names": [],
-  "one_line": "A biker was killed in a tractor collision near Kalavara.",
-  "recent": [
-   {
-    "published": "2026-12-17T05:48:54+00:00",
-    "source": "News Karnataka",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "News Karnataka"
-  ],
-  "title": "Biker Killed in Tractor Collision Near Kalavara",
-  "topic": "Biker tractor collision",
-  "us": false
- },
  "bilgin-170-tamasha-superyacht": {
   "alerted": null,
   "big_sent": false,
@@ -5663,6 +5627,39 @@
   "title": "Cavaliers solution to Evan Mobley trade is targeting Stephon Castle on the Spurs",
   "topic": "Cavaliers and Spurs trade speculation",
   "us": true
+ },
+ "cavorite-x7-aircraft": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-24T06:11:41+00:00",
+  "headlines": [
+   "Cavorite X7 hides its lift fans to fly like a plane"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-24T06:11:41+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQM3ZyU09VM29FbG13a0N0ZDI5bkwxOUJtNVF1djNRaDBVYjctNExUMEhOYjJFdHlxX3hHcldQQTFBOGZBV18ycnBjVDBwSWhsXzZ5azNabG44MF9YcElsVEZYaENDaUt5OE9YWTFzZnkzWlJZaF9HQWpjZ2cxOWZ6MWprUEoyQm5vWlIxa2c3bTQ0OUVtQ3lsenlCVjJRbkdzaFozVzl4a1M0bmkxTjNR?oc=5",
+   "published": "2026-12-24T05:58:33+00:00",
+   "title": "Cavorite X7 hides its lift fans to fly like a plane"
+  },
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQM3ZyU09VM29FbG13a0N0ZDI5bkwxOUJtNVF1djNRaDBVYjctNExUMEhOYjJFdHlxX3hHcldQQTFBOGZBV18ycnBjVDBwSWhsXzZ5azNabG44MF9YcElsVEZYaENDaUt5OE9YWTFzZnkzWlJZaF9HQWpjZ2cxOWZ6MWprUEoyQm5vWlIxa2c3bTQ0OUVtQ3lsenlCVjJRbkdzaFozVzl4a1M0bmkxTjNR?oc=5",
+  "names": [],
+  "one_line": "The Cavorite X7 aircraft features a unique design that hides its lift fans to enable efficient flight.",
+  "recent": [
+   {
+    "published": "2026-12-24T05:58:33+00:00",
+    "source": "Interesting Engineering",
+    "trade": false
+   }
+  ],
+  "score": 0,
+  "sources": [
+   "Interesting Engineering"
+  ],
+  "title": "Cavorite X7 hides its lift fans to fly like a plane",
+  "topic": "Cavorite X7 aircraft",
+  "us": false
  },
  "cdc-oyster-outbreak-over": {
   "alerted": null,
@@ -16205,40 +16202,6 @@
   ],
   "title": "Gulf of Carpentaria Dig Finds Traces of Indonesian Seafarers From 1750s",
   "topic": "Indonesian seafarer archaeology",
-  "us": false
- },
- "industrial-scale-ais-fraud": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -25,
-  "first_seen": "2026-12-17T06:07:47+00:00",
-  "headlines": [
-   "Industrial-scale AIS fraud, says SkyTruth"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-17T06:07:47+00:00",
-  "latest": {
-   "link": "https://insurancemarinenews.com/insurance-marine-news/industrial-scale-ais-fraud-says-skytruth/",
-   "published": "2026-12-17T06:06:42+00:00",
-   "title": "Industrial-scale AIS fraud, says SkyTruth"
-  },
-  "link": "https://insurancemarinenews.com/insurance-marine-news/industrial-scale-ais-fraud-says-skytruth/",
-  "names": [],
-  "one_line": "SkyTruth reports on industrial-scale AIS fraud within the maritime sector.",
-  "recent": [
-   {
-    "published": "2026-12-17T06:06:42+00:00",
-    "source": "Insurance Marine News",
-    "trade": true
-   }
-  ],
-  "score": 30,
-  "sources": [
-   "Insurance Marine News"
-  ],
-  "title": "Industrial-scale AIS fraud, says SkyTruth",
-  "topic": "Industrial scale AIS fraud",
   "us": false
  },
  "industry-obituary": {
@@ -28630,12 +28593,12 @@
   "yt": [
    {
     "channel": "Historic Travels",
-    "hours": 132,
+    "hours": 133,
     "id": "eAcQJQ-IhaM",
     "published": "2026-12-18T16:54:45+00:00",
     "ratio": 2.3,
     "title": "THEY GOT INSIDE BRITANNIC WRECK (complete series)",
-    "views": 82735
+    "views": 82987
    }
   ]
  },
@@ -34395,12 +34358,12 @@
   "yt": [
    {
     "channel": "Final Berth",
-    "hours": 222,
+    "hours": 223,
     "id": "0FEbpcfV0d4",
     "published": "2026-12-14T22:45:28+00:00",
     "ratio": 3.3,
     "title": "How Did USS Batfish End Up This Far Inland?",
-    "views": 53016
+    "views": 53182
    }
   ]
  },
@@ -36611,12 +36574,12 @@
   "yt": [
    {
     "channel": "Embrace Today",
-    "hours": 160,
+    "hours": 161,
     "id": "5QwCRAbR-Oc",
     "published": "2026-12-17T13:00:22+00:00",
     "ratio": 2.5,
     "title": "Cruise Casual Goes to Far! Cruise News",
-    "views": 69991
+    "views": 70075
    }
   ]
  },
@@ -36664,7 +36627,7 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 87,
+    "hours": 88,
     "id": "47a6wDfNC_M",
     "published": "2026-12-20T14:00:06+00:00",
     "ratio": 1.1,
@@ -36744,7 +36707,7 @@
    },
    {
     "channel": "Unreal Zone",
-    "hours": 183,
+    "hours": 184,
     "id": "en050LEYOZw",
     "published": "2026-12-16T14:00:03+00:00",
     "ratio": 1.4,
@@ -36802,12 +36765,12 @@
    },
    {
     "channel": "Unreal Zone",
-    "hours": 135,
+    "hours": 136,
     "id": "iccmuTyekGc",
     "published": "2026-12-18T14:00:14+00:00",
     "ratio": 1.8,
     "title": "Idiots in Boats Caught on Camera | Ep. 34 (Best of 2026)",
-    "views": 115196
+    "views": 115390
    },
    {
     "channel": "Unreal Zone",
@@ -36845,12 +36808,12 @@
   "yt": [
    {
     "channel": "Shaft Alley",
-    "hours": 103,
+    "hours": 104,
     "id": "reGApIzZ6fg",
     "published": "2026-12-19T22:00:10+00:00",
     "ratio": 3.1,
     "title": "John Wayne's Yacht Was a World War II Minesweeper — Is She Still Sailing?",
-    "views": 144623
+    "views": 144998
    }
   ]
  },
@@ -36876,12 +36839,12 @@
   "yt": [
    {
     "channel": "Maritime Ledger",
-    "hours": 169,
+    "hours": 170,
     "id": "Xpl3qJgNr1s",
     "published": "2026-12-17T04:00:34+00:00",
-    "ratio": 10.4,
+    "ratio": 10.5,
     "title": "How Philippines Built a Fishing Powerhouse (without anyone noticing)",
-    "views": 45007
+    "views": 45055
    }
   ]
  },
@@ -36907,7 +36870,7 @@
   "yt": [
    {
     "channel": "Cruise News Today",
-    "hours": 160,
+    "hours": 161,
     "id": "62UmQnIcGLE",
     "published": "2026-12-17T12:29:20+00:00",
     "ratio": 1.8,
