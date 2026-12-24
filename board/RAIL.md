@@ -1,4 +1,4 @@
-# News board — Thu 24 Dec 21:51 Vilnius
+# News board — Thu 24 Dec 22:21 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -11,10 +11,10 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 3 outlets · first report 16 h ago · [news](https://news.google.com/rss/articles/CBMiugFBVV95cUxPWFdsQjZDaGFOeXJ6Y2g3aEtNTFZyQVpmeEk3VkZwMGJQLURhXzNHVnJmZThldjhFNDA2ZmJKcXJoSWtWRFZsOUt5WXdLek4yMEg1QmoxalRXVEN1aVJsTXZSQ3hrQTgwTzJLWTkxRElFRndUclVZRjcyZVdoQlJ1QnJZYlA3LVhuWHctUFJFdEFHcDRfUWdkTk5teGd4WXJ5eXRJT0hpbU9qaWJTWFllSWtER2xIbTBTVkE?oc=5)
 - **49** 🎥 **Tokyo train derailment** — A commuter train derailed during Tokyo's morning rush hour, injuring at least 5 passengers.
   - Angle: Commuter train derails during Tokyo rush hour, 5 injured · Show: derailed train cars · Next: NTSB-style investigation report
-  - 64 outlets · first report 42 h ago · [news](https://news.google.com/rss/articles/CBMingFBVV95cUxPMFVPcmxLUGJOMUJVa0FZVmVoekEyVmx3V1V4eUZ2SktjOHVfcFRNOGI1R1lSM2ZzOWVSaTE4X0dwLXE0T1htQk54QmJLR3NZWDR4Q25lcEdNcEctUVdpbmp4UEdVS0JQQzB1bG9UYUtlR3ByRV9xclVERnEwMnZieFd4bHRPLWcwVVExdE1Hck1WNlJBVGRHT0ZHbk5QQQ?oc=5)
+  - 64 outlets · first report 43 h ago · [news](https://news.google.com/rss/articles/CBMingFBVV95cUxPMFVPcmxLUGJOMUJVa0FZVmVoekEyVmx3V1V4eUZ2SktjOHVfcFRNOGI1R1lSM2ZzOWVSaTE4X0dwLXE0T1htQk54QmJLR3NZWDR4Q25lcEdNcEctUVdpbmp4UEdVS0JQQzB1bG9UYUtlR3ByRV9xclVERnEwMnZieFd4bHRPLWcwVVExdE1Hck1WNlJBVGRHT0ZHbk5QQQ?oc=5)
 - **46** 📹 **Moose Jaw train derailment** — A train derailment in Moose Jaw has resulted in one injury and a local power outage.
   - Angle: Railway employee injured in Moose Jaw train derailment · Show: derailment site · Next: TSB investigation report
-  - 4 outlets · first report 4 h ago · [news](https://news.google.com/rss/articles/CBMiugFBVV95cUxOTklzY3E5Sl82dlhYYnlDMDF6QVpBT1VuV1EtaS0xems1MEszend2Y2I4R3lGNllJcmVXaF9MdzM3aG5JM1hFRl9EQzBpQzh6RGZnSHlJUG1RQlNQTXFaVEVtOFBVb3ZjMC0xVFFCbmozSjNUT2J5bnk1LU8tX0Zwek5NVGZva1hPQURsWDBTYVI5QTVLZm02cno2cVBRX3c1MFg5bUhUUlpvSm93bW12RHZnbl9PbWZzSXc?oc=5)
+  - 4 outlets · first report 5 h ago · [news](https://news.google.com/rss/articles/CBMiugFBVV95cUxOTklzY3E5Sl82dlhYYnlDMDF6QVpBT1VuV1EtaS0xems1MEszend2Y2I4R3lGNllJcmVXaF9MdzM3aG5JM1hFRl9EQzBpQzh6RGZnSHlJUG1RQlNQTXFaVEVtOFBVb3ZjMC0xVFFCbmozSjNUT2J5bnk1LU8tX0Zwek5NVGZva1hPQURsWDBTYVI5QTVLZm02cno2cVBRX3c1MFg5bUhUUlpvSm93bW12RHZnbl9PbWZzSXc?oc=5)
 - **41** 🇺🇸 **Jackson County train derailment** — A train derailed in Jackson County, Alabama, with no injuries reported.
   - Angle: Train derailment reported in Jackson County · Show: derailment site photos
   - 11 outlets · first report 46 h ago · [news](https://news.google.com/rss/articles/CBMiWkFVX3lxTE95NGFtMUxGVVNyV0hNZllMN3RsNDN4QkNrVE1hRTJINW51clFQcl9FTm9zNC1sa1NVQVJpYlNyS0M1U3FSMzBTQ2FEYzI5d2I5VDh0Q0hXVzlLZw?oc=5)
