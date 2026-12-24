@@ -1,5 +1,5 @@
 {
- "ai_calls": 162,
+ "ai_calls": 163,
  "alerts": [],
  "blocked": [
   {
@@ -121,6 +121,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "‘Little in common except missiles’: Martin Stopford contrasts two tanker wars"
+  },
+  {
+   "conf": 95,
+   "reason": "Military threat to critical undersea infrastructure by Russian naval units",
+   "title": "Who lives under the sea? How Russia’s GUGI threatens NATO’s undersea infrastructure"
   }
  ],
  "items": [
@@ -970,6 +975,55 @@
    "story": "autorickshaw-success-story",
    "title": "Karnataka's Sathya Shankar borrowed money under government scheme to buy autorickshaw at 18, drove it to",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "lake-superior-wreck-discovery-19th-century",
+   "title": "This 19th century schooner was one of Lake Superior’s oldest unsolved shipwrecks",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "india-mine-blast",
+   "title": "Chinakuri Mine Blast: All 10 Accused Arrested in West Bengal",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "ss-united-states-reef",
+   "title": "Woods Hole biologist Kirstin Meyer-Kaiser doubts the barnacles on the hull of the sunken SS United States can survive off Florida",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "maritime-safety-lessons",
+   "title": "Hull Of A Ship Explained With Main Parts, Structure, Types & Design",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "buenavista-arrest-order",
+   "title": "Buenavista faces second arrest order in Brazil amid crew wage and repatriation dispute",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "local-crime-tacoma",
+   "title": "Florida Man to His Girlfriend: Turn it Down or Get Lit on Fire",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "local-medical-emergency",
+   "title": "70-year-old woman shaking with breathing difficulty in Rome, Rome GA",
+   "us": true
   }
  ],
  "morning_sent": true,
