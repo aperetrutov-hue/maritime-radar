@@ -1,5 +1,5 @@
 {
- "ai_calls": 168,
+ "ai_calls": 169,
  "alerts": [],
  "blocked": [
   {
@@ -136,6 +136,26 @@
    "conf": 95,
    "reason": "Deployment of a Russian nuclear submarine near NATO territory.",
    "title": "Russia’s New Yasen-M Submarine Arrives Near NATO’s Northern Flank"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Bulgaria Launches €1.67 Million Tender To Pull Grounded Shadow Fleet Tanker Kairos Off Rocks"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "3 Oil Tankers Hit By Drones Off Iraq’s Basra Port In A Single Day"
+  },
+  {
+   "conf": 90,
+   "reason": "Naval maneuvers in a potential conflict zone.",
+   "title": "China Launches Second Maritime Law Enforcement Operation East Of Taiwan With Sea Rescue Drill"
+  },
+  {
+   "conf": 100,
+   "reason": "Military strike on a commercial vessel.",
+   "title": "Indian Ship Desh Mahima Rescues 13 Seafarers From Cargo Ship Disabled By US Forces"
   }
  ],
  "items": [
@@ -1089,6 +1109,132 @@
    "score": 10,
    "story": "rowing-championship",
    "title": "A&N Rowing Team Bags Medals at 27th Sub-Junior National Rowing Championship",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "road-collision-pillion-rider",
+   "title": "11 perish in road crashes",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "christmas-eve-storm-prep",
+   "title": "Riverhead supervisor declares state of emergency ahead of Christmas Eve storm; on-street parking banned",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "christmas-eve-storm-prep",
+   "title": "Christmas Eve Storm Forces Cancellation of Johnson’s Ferry Skirmish as Other Holiday Events Remain Scheduled",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "bc-ferries-weather-cancellations",
+   "title": "B.C. storm disrupts holiday travel, cancels BC Ferries sailings",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "bc-ferries-weather-cancellations",
+   "title": "BC Ferries cancels sailings as strong winds approach",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "sealink-strike",
+   "title": "SeaLink crews set to strike during peak holiday period",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "i-15-fiery-wreck",
+   "title": "Deadly crash on I‑285 southbound lanes kills one, injures two",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "local-medical-emergency",
+   "title": "Unconscious person reported at grocery store, Mechanicsburg PA",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "dallas-freeway-crash",
+   "title": "Pedestrian crossing highway poses traffic hazard, Dallas TX",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "dallas-freeway-crash",
+   "title": "Two-vehicle crash on northbound Mockingbird Lane, Dallas TX",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "phoenix-tanker-bicycle-collision",
+   "title": "Vehicle and bicycle crash on Southeast Powell Blvd, Portland OR",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 35,
+   "story": "coast-guard-missing-person-search",
+   "title": "Crews on scene of water rescue in Henderson",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "orca-tracking-study",
+   "title": "How Many Orcas Are Left In Puget Sound",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "turkish-port-ban",
+   "title": "Türkiye Bans Foreign Cargo Ship From Its Ports For 12 Months After 3 Detentions",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "tall-ship-niagara-refit",
+   "title": "War Of 1812 Replica Tall Ship US Brig Niagara Gets New Captain After $6.9 Million Refit",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "ss-jacob-luckenbach-oil-leak",
+   "title": "1953 Shipwreck SS Jacob Luckenbach Leaks Oil Again As 535 Oiled Seabirds Rescued In California",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "scarborough-lng-project",
+   "title": "Australia Ships First LNG From Scarborough Gas Field Discovered Nearly 50 Years Ago",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "uk-sub-recycling",
+   "title": "UK Becomes First To Fully Dismantle Reactor Compartment Of An Operational Nuclear Submarine",
    "us": false
   }
  ],
