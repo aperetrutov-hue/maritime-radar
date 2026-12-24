@@ -1,5 +1,5 @@
 {
- "ai_calls": 128,
+ "ai_calls": 129,
  "alerts": [],
  "blocked": [
   {
@@ -96,6 +96,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Two Seafarers Injured in Houthi Strike on Jizan"
+  },
+  {
+   "conf": 100,
+   "reason": "Military bombardment in the ongoing Ukraine conflict.",
+   "title": "Barrage leaves 17 dead in Ukraine"
   }
  ],
  "items": [
@@ -791,6 +796,41 @@
    "story": "bengal-ferry-rescue",
    "title": "Indian Coast Guard Rescues 105 Pilgrims from Stranded Ferry off West Bengal's Sagar Island",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "mv-filipinas-jagna-grounding-leyte",
+   "title": "Double trouble at sea: Chester Cokaliong’s ferry firm fined just P130,000 over electrocution risk, faces fresh MARINA case",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "mv-filipinas-jagna-grounding-leyte",
+   "title": "Another ship, another headache: Cokaliong Shipping faces fresh MARINA case",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "mv-filipinas-jagna-grounding-leyte",
+   "title": "Marina fines shipping firm over flooding on Cebu-bound passenger vessel",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "mangaluru-scooter-tanker-collision",
+   "title": "Keralam student killed in accident in Mangaluru | Tap to know more | Inshorts",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "laurens-county-crash",
+   "title": "Victim identified by coroner week after deadly crash in Laurens County",
+   "us": true
   }
  ],
  "morning_sent": true,

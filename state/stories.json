@@ -5182,42 +5182,6 @@
   "topic": "Cargo ship aground Black Sea",
   "us": false
  },
- "carmel-man-in-water-search": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-17T09:21:43+00:00",
-  "brk_score": 40,
-  "eff": -24,
-  "first_seen": "2026-12-17T09:21:43+00:00",
-  "headlines": [
-   "Coast Guard, partners search for man in water off Carmel"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-17T09:21:43+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcjVteHFxbDk2QUE4RHZmX3BGSmFmZV96OVhIUE5PZC0zVnYtY1I1U2l1V2dKV2ZVaENtNjZDS0pJYTNmYmhJRkdtaFM4SUNNRTI5anV6aVFESzN3U2VXbnlFVEFVc0NkcnhuYkZGSHV2ZDA3bkIzVjVoN0hvMkhhWTBxMnRFVjhLNVNIZV80WmdxZThlcHhzQnJ3WXNYcldaMTlmMnhPZnVIYTJfRUZuSFAtZw?oc=5",
-   "published": "2026-12-17T09:17:10+00:00",
-   "title": "Coast Guard, partners search for man in water off Carmel"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcjVteHFxbDk2QUE4RHZmX3BGSmFmZV96OVhIUE5PZC0zVnYtY1I1U2l1V2dKV2ZVaENtNjZDS0pJYTNmYmhJRkdtaFM4SUNNRTI5anV6aVFESzN3U2VXbnlFVEFVc0NkcnhuYkZGSHV2ZDA3bkIzVjVoN0hvMkhhWTBxMnRFVjhLNVNIZV80WmdxZThlcHhzQnJ3WXNYcldaMTlmMnhPZnVIYTJfRUZuSFAtZw?oc=5",
-  "names": [],
-  "one_line": "The Coast Guard and local partners are searching for a man in the water off Carmel.",
-  "recent": [
-   {
-    "published": "2026-12-17T09:17:10+00:00",
-    "source": "United States Coast Guard News (.mil)",
-    "trade": false
-   }
-  ],
-  "score": 40,
-  "sources": [
-   "United States Coast Guard News (.mil)"
-  ],
-  "title": "Coast Guard, partners search for man in water off Carmel",
-  "topic": "Man in water search off Carmel",
-  "us": true
- },
  "carmel-storm-scams": {
   "alerted": null,
   "big_sent": false,
@@ -18243,6 +18207,39 @@
   "topic": "LASWA ferry safety watch training",
   "us": false
  },
+ "laurens-county-crash": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-24T09:46:29+00:00",
+  "headlines": [
+   "Victim identified by coroner week after deadly crash in Laurens County"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-24T09:46:29+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONXNOdVF0dlI2d0FCRjFGMDM2LVZSLVRpeW80bUJLa3J0MENDMXhqYzk0MUNzM0xYSUoyN2J2ZndpZlhBMHNXaC15QzJEQTVZMzBOSnBuaEpTNmJGZEpEMUY3Q29sTU8yU202VzhaTXh3ckppRnRCRmlMMGFEdVBaZkdPZ3NrQmpVa0l4eUZ2WF9Pdl93SFkySlBqX28wWmVaN1BvWjlrV2JrUQ?oc=5",
+   "published": "2026-12-24T04:22:00+00:00",
+   "title": "Victim identified by coroner week after deadly crash in Laurens County"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONXNOdVF0dlI2d0FCRjFGMDM2LVZSLVRpeW80bUJLa3J0MENDMXhqYzk0MUNzM0xYSUoyN2J2ZndpZlhBMHNXaC15QzJEQTVZMzBOSnBuaEpTNmJGZEpEMUY3Q29sTU8yU202VzhaTXh3ckppRnRCRmlMMGFEdVBaZkdPZ3NrQmpVa0l4eUZ2WF9Pdl93SFkySlBqX28wWmVaN1BvWjlrV2JrUQ?oc=5",
+  "names": [],
+  "one_line": "Authorities have identified the victim of a fatal crash in Laurens County.",
+  "recent": [
+   {
+    "published": "2026-12-24T04:22:00+00:00",
+    "source": "FOX Carolina News",
+    "trade": false
+   }
+  ],
+  "score": 20,
+  "sources": [
+   "FOX Carolina News"
+  ],
+  "title": "Victim identified by coroner week after deadly crash in Laurens County",
+  "topic": "Road crash victim identified",
+  "us": true
+ },
  "lawrence-county-rollover-crash": {
   "alerted": null,
   "big_sent": false,
@@ -19068,42 +19065,6 @@
   "topic": "Measles case Lucas County",
   "us": true
  },
- "lucknow-dense-fog-multi-vehicle-collision": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-17T09:11:35+00:00",
-  "brk_score": 25,
-  "eff": -39,
-  "first_seen": "2026-12-17T09:11:35+00:00",
-  "headlines": [
-   "Seven vehicles collide amid dense fog in Lucknow, two injured"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-17T09:11:35+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOSmk2YUVDLVFJNzdETVJGZ0RGQWJtVkhyel9lUV80ckxvbVBHZTVlU1g2QkFCUERTYzJCUnFtR2stNzh4MjZhQU96eGtEaTQ0YmNEUXFfZGwwN0RKck9RSHRCQ1BwWllPdDZjSW9Famlja3RpMl9rZ2hqbjBRYnBJeEF6ZzNxdFZ6Rmd1MmxjbjZ4dTFfSHZPVXRyOGFqU19ZR1NoLUZvaE5OaDFiU1JVVjF5bG1GeFhUWTVtUE5pck9feVZYbG9ZQjZFc0E?oc=5",
-   "published": "2026-12-17T08:48:55+00:00",
-   "title": "Seven vehicles collide amid dense fog in Lucknow, two injured"
-  },
-  "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOSmk2YUVDLVFJNzdETVJGZ0RGQWJtVkhyel9lUV80ckxvbVBHZTVlU1g2QkFCUERTYzJCUnFtR2stNzh4MjZhQU96eGtEaTQ0YmNEUXFfZGwwN0RKck9RSHRCQ1BwWllPdDZjSW9Famlja3RpMl9rZ2hqbjBRYnBJeEF6ZzNxdFZ6Rmd1MmxjbjZ4dTFfSHZPVXRyOGFqU19ZR1NoLUZvaE5OaDFiU1JVVjF5bG1GeFhUWTVtUE5pck9feVZYbG9ZQjZFc0E?oc=5",
-  "names": [],
-  "one_line": "Seven vehicles collided amid dense fog in Lucknow, resulting in two injuries.",
-  "recent": [
-   {
-    "published": "2026-12-17T08:48:55+00:00",
-    "source": "Hindustan Times",
-    "trade": false
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "Hindustan Times"
-  ],
-  "title": "Seven vehicles collide amid dense fog in Lucknow, two injured",
-  "topic": "Lucknow multi vehicle collision",
-  "us": false
- },
  "lucknow-fog-vehicle-collision": {
   "alerted": null,
   "big_sent": false,
@@ -19434,19 +19395,19 @@
   "eff": 40,
   "first_seen": "2026-12-23T09:10:51+00:00",
   "headlines": [
-   "Mangaluru: 21-Year-Old Woman Killed In Road Accident, Scooter Rider Dies By Suicide",
    "Student Dies After Scooter-Tanker Collision; Grief-Stricken Rider Dies by Suicide",
    "21-year-old Kerala student killed in Mangaluru accident; scooter rider dies by suicide hours later",
    "Mangaluru accident claims two college students’ lives",
    "19-Year-Old Biker Killed in Collision with Oil Tanker on Silchar–Aizawl National Highway",
-   "Kerala Student Killed in Mangaluru Accident"
+   "Kerala Student Killed in Mangaluru Accident",
+   "Keralam student killed in accident in Mangaluru | Tap to know more | Inshorts"
   ],
   "hot": null,
-  "last_seen": "2026-12-24T06:50:29+00:00",
+  "last_seen": "2026-12-24T09:46:29+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUTVGeTRfeDN6VDhpdU5uVnFTd3VMMlhYa25DaExqWFFMVFZza3N3R2ZYblVLN3NULXdZSlBRV1kzbnF3emJtdmpMZDR1RGMzVGdFaDZCMU11WnNydkxYUkpjaFotSjlfN1BhUzJwX3ItQ1hLLVdDVnJlMFJGaEpTWUlfVkNWYUU2eDRvX3JvaFYtcTVqZmQwdDhhQ2U5amp5NjNsZzQ0aEV2VnZacmtoZ2xJRzZ5UQ?oc=5",
-   "published": "2026-12-24T06:45:31+00:00",
-   "title": "19-Year-Old Biker Killed in Collision with Oil Tanker on Silchar–Aizawl National Highway"
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcTM5VHZjYWZCXzFvM2tmRy1QbHUxZWtYOWtkbVhYdW9mdnZsdk1Rb0hRRHcxaVNXTVJoQXZpQmktcHRaQm9oLWljSE9YQVVqWGNPc0ZIM0JuMUtXdEJUZWUydTMySGQwOU1kZzZGRy1hV1NpaDhIMG5jUXR1eVN3VGp5R3UwSWEtZFZJVmpQcHZRQUlm0gGaAUFVX3lxTE5EaHE4U1FTTTBoeWZxMW4tUWZZaXVRZ01nVklTRUpTbE9PYU9Pa2lfYUFmZHB3NjEtZDZwLVB0YlY3ckxjR01HV1dTZ1hNWFlRY2ZldHpYQ2tKZmtxamNfSk5tWnlleGNrNnRvb0oxMTJwQ0xUbGl2NVVPRzZmUzlJM2Uxb3dxcWNwOWdrNFlqLWVlVVM1bzZnSHc?oc=5",
+   "published": "2026-12-24T06:47:44+00:00",
+   "title": "Keralam student killed in accident in Mangaluru | Tap to know more | Inshorts"
   },
   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOcTVaN1hSWnZ3T3g2YWtsQkE3YU1CLTAwTklXeTdlY3h3cTV3THRrV0NTbEdtVm14N09ZdkZVVkx2VDBOTENoajJ5SkUyNG01SXN4M1JBdDNPbFJWZmM1NGVuY3YzalN0S0YySF9aLWxQWm1LWElTVzA3cHBUUEVJV2xVVmUwRlJOTFBub2RkRFBpVkduWURhWmdBN2FFdkpVZmJTY2N2V2xjX0lFSzBhNmdJS3doNmVFdkdjbmhSbGt3b2U5Ykx3N3lrT0dkTEdoTEtmT2x0QnZNdk1OdXRMVm1memtzUHB3M0lXcURjNmo3VDRSM1VHbVVJSTh3U1dKMElHbEVYR0xJdnNh?oc=5",
   "names": [],
@@ -19471,6 +19432,11 @@
     "published": "2026-12-24T06:40:27+00:00",
     "source": "News Karnataka",
     "trade": false
+   },
+   {
+    "published": "2026-12-24T06:47:44+00:00",
+    "source": "Inshorts",
+    "trade": false
    }
   ],
   "score": 40,
@@ -19486,7 +19452,8 @@
    "Mangalorean.com",
    "The New Indian Express",
    "News Karnataka",
-   "Barak Bulletin"
+   "Barak Bulletin",
+   "Inshorts"
   ],
   "title": "Body found from Netravati Bridge hours after accident; tragic end for two Malayali students",
   "topic": "Mangaluru road collision",
@@ -21490,14 +21457,17 @@
   "headlines": [
    "Marina fines CSL P130,000 over MV Filipinas Butuan flooding",
    "Marina fines shipping line P130,000 over Cebu vessel flooding",
-   "Marina: Poor maintenance caused vessel flooding; ship line fined P130K"
+   "Marina: Poor maintenance caused vessel flooding; ship line fined P130K",
+   "Double trouble at sea: Chester Cokaliong’s ferry firm fined just P130,000 over electrocution risk, faces fresh MARINA case",
+   "Another ship, another headache: Cokaliong Shipping faces fresh MARINA case",
+   "Marina fines shipping firm over flooding on Cebu-bound passenger vessel"
   ],
   "hot": "mv-filipinas-jagna-grounding-leyte",
-  "last_seen": "2026-12-24T02:46:18+00:00",
+  "last_seen": "2026-12-24T09:46:29+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQa2RpdkZ6Q3UtdnNONV92RW9OODR5N2lWQXYtR1RydUV1OFI4OWc2YXlXTUxMS1ZNQ2VSYmV5RUtOYnZkVGlwQ0ZLalE2R3ZnZ1pXN21PNjYtcVVHZktJNlg1aENNdjE4dzRwS3U4RWJOaFlDTjBGTW8wa1M2UTU2ak9vN016OWJJdG02M1g3a20tNHpfX1REQ2hySXdrSDAtM2FmMG41bDVVOEZ6UUVr0gG0AUFVX3lxTE5SRlpBdFRIanVZbmdmbk8yd05QS05pTXVVUE5VQ2h1TXdxRjJyNW5nWFZpaWFGU29ZbjdNNmlyZ0ptVG1pcHFjdGt0NEQ2ZW9OV291bllDNHRwNHVGRFpFTFo1MTd3Q3p2UFhqV05kRGR4ejN6NjZKOFhoaUczRnZ1T0huWFJaaEdjbFZlbHVXY2VpTHB4MlgybWRfdVEzVXdxNnd0OVZfS01VV01ORFhUUHlZZQ?oc=5",
-   "published": "2026-12-24T02:30:00+00:00",
-   "title": "Marina: Poor maintenance caused vessel flooding; ship line fined P130K"
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNV0V2VVh0N1VnTnRBMFk4UXVZUHdfZG5OMkc4NzkzY0lsZDhYMFFzbGJsc0hpR1VTUTNNbWlBdTBfVGNlSHlocm9rbEdHel83OU9uSFg5WTNNd0NKUUN1S3dHNW1WTjhPMXpzTnpHYkZTQzJQMHNUc0tuaHNITTk1RWtnbVZlb1ZQVjJycE1iZ0lCQy0zRkF4Si1SNGlzUQ?oc=5",
+   "published": "2026-12-24T09:21:43+00:00",
+   "title": "Another ship, another headache: Cokaliong Shipping faces fresh MARINA case"
   },
   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxORC1XeGVmR2lYenZlVW0zRHhHMXRHc09BU0Qwc0x5ZE02REhXNE5qdkF4cjRIX1ExUGlFUjd5TFpZOVNMUmVEV0h4TWNCcjkxanBIa2ZzWWFWNjZqX2NPbl9GaEYweEpNd01ueXlWMmZ1VXVGZFVWaXhtT1JNRmhrQ0tFRnBKWXRZUHJIZE1mWGp6Rnh3ZEpV?oc=5",
   "names": [
@@ -21519,13 +21489,31 @@
     "published": "2026-12-24T02:30:00+00:00",
     "source": "Cebu Daily News",
     "trade": false
+   },
+   {
+    "published": "2026-12-24T06:53:10+00:00",
+    "source": "Bilyonaryo Business",
+    "trade": false
+   },
+   {
+    "published": "2026-12-24T09:21:43+00:00",
+    "source": "Politiko.com.ph",
+    "trade": false
+   },
+   {
+    "published": "2026-12-24T08:36:56+00:00",
+    "source": "Manila Bulletin",
+    "trade": false
    }
   ],
   "score": 40,
   "sources": [
    "Daily Tribune",
    "Inquirer.net",
-   "Cebu Daily News"
+   "Cebu Daily News",
+   "Bilyonaryo Business",
+   "Politiko.com.ph",
+   "Manila Bulletin"
   ],
   "title": "Marina fines CSL P130,000 over MV Filipinas Butuan flooding",
   "topic": "Ferry flooding fine",
@@ -22190,42 +22178,6 @@
   ],
   "title": "New Bedford Firefighters Battle Engine Room Fire Aboard Docked Fishing Vessel “Osprey”",
   "topic": "Fishing vessel fire",
-  "us": true
- },
- "new-bedford-vessel-fire-flooding-woods-hole": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-17T09:21:43+00:00",
-  "brk_score": 45,
-  "eff": -19,
-  "first_seen": "2026-12-17T09:21:43+00:00",
-  "headlines": [
-   "Coast Guard Mobilizes After New Bedford Vessel Reports Fire and Flooding At Woods Hole"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-17T09:21:43+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOd0xpOTdkRGlfVFRUcEc0T01MR0dPYXJmVlVnZjhOUjVTQUMzSk1zT3JzcU5tUFRrb050bWdldUJlMnlZTnU4emFFbGs5OVh6dmFlLVVpaElub3pScnZsQjhlQjdtdnNTZ1JZbE5KSE1DNmZlY0ZNQU5QOW1VVGhvVy1oblBoNldVOEMtSC1lN2Y1SURJc1NURVZkTmw1R2tyQjlwcDNtRjBhR0pVb2ZmWmNfTEVLREJ1ZmtSTWRjSFB1RjlabC15Yw?oc=5",
-   "published": "2026-12-16T22:12:11+00:00",
-   "title": "Coast Guard Mobilizes After New Bedford Vessel Reports Fire and Flooding At Woods Hole"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOd0xpOTdkRGlfVFRUcEc0T01MR0dPYXJmVlVnZjhOUjVTQUMzSk1zT3JzcU5tUFRrb050bWdldUJlMnlZTnU4emFFbGs5OVh6dmFlLVVpaElub3pScnZsQjhlQjdtdnNTZ1JZbE5KSE1DNmZlY0ZNQU5QOW1VVGhvVy1oblBoNldVOEMtSC1lN2Y1SURJc1NURVZkTmw1R2tyQjlwcDNtRjBhR0pVb2ZmWmNfTEVLREJ1ZmtSTWRjSFB1RjlabC15Yw?oc=5",
-  "names": [],
-  "one_line": "The Coast Guard mobilized after a New Bedford vessel reported a fire and flooding near Woods Hole.",
-  "recent": [
-   {
-    "published": "2026-12-16T22:12:11+00:00",
-    "source": "New Bedford Guide",
-    "trade": false
-   }
-  ],
-  "score": 45,
-  "sources": [
-   "New Bedford Guide"
-  ],
-  "title": "Coast Guard Mobilizes After New Bedford Vessel Reports Fire and Flooding At Woods Hole",
-  "topic": "Vessel fire and flooding Woods Hole",
   "us": true
  },
  "new-cruise-ship-launches": {
@@ -28746,40 +28698,6 @@
   "topic": "Semi-truck metal poles accident",
   "us": true
  },
- "senegalese-survivor-migrant-crossing": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -44,
-  "first_seen": "2026-12-17T09:11:35+00:00",
-  "headlines": [
-   "Senegalese survivor recounts cursed migrant crossing"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-17T09:11:35+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1jY3hCMVJnMDd5d0UwSGJXTGJZQUNFNTNTTUdGVU04Z1FuckZQOHN3OU5XOUxDdXp0TGVoOVJHVUxvNjli?oc=5",
-   "published": "2026-12-17T08:48:45+00:00",
-   "title": "Senegalese survivor recounts cursed migrant crossing"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1jY3hCMVJnMDd5d0UwSGJXTGJZQUNFNTNTTUdGVU04Z1FuckZQOHN3OU5XOUxDdXp0TGVoOVJHVUxvNjli?oc=5",
-  "names": [],
-  "one_line": "A Senegalese survivor recounts the harrowing details of a cursed migrant crossing.",
-  "recent": [
-   {
-    "published": "2026-12-17T08:48:45+00:00",
-    "source": "Edition.mv",
-    "trade": false
-   }
-  ],
-  "score": 20,
-  "sources": [
-   "Edition.mv"
-  ],
-  "title": "Senegalese survivor recounts cursed migrant crossing",
-  "topic": "Migrant crossing survivor account",
-  "us": false
- },
  "shandong-zhihai-methanol-ore-carrier": {
   "alerted": null,
   "big_sent": false,
@@ -33090,34 +33008,6 @@
   ],
   "title": "Dispatch: Crews called to water rescue near northbound Twin Bridge in Henderson",
   "topic": "Water rescue near bridge",
-  "us": true
- },
- "twin-span-bridge-water-rescue-slidell": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "eff": -24,
-  "first_seen": "2026-12-17T09:21:43+00:00",
-  "headlines": [
-   "Coast Guard Pulls Man From Water After Twin Span Bridge Jump Near Slidell"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-17T09:21:43+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQazk4aWVwSVczc1NUUjNJSjhBTWNxRlNMUlV4RFFkcEJrdElVcGZ3d0k0LXptdzNnSGhDQm03aE5RcGhfZ1BueHdSREs1ckM5ZGFNenZNZTR2SGJGVV81d2IzclNYdEt2SnhkZ2ZWdXB4RC03bmFCSU1MSjQtRDd6TnZsZG41TEhWS2JlbGRtQUtoN2YxUVZqM1d3UGNTaTgzd21XWnV3?oc=5",
-   "published": "2026-12-16T14:45:01+00:00",
-   "title": "Coast Guard Pulls Man From Water After Twin Span Bridge Jump Near Slidell"
-  },
-  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQazk4aWVwSVczc1NUUjNJSjhBTWNxRlNMUlV4RFFkcEJrdElVcGZ3d0k0LXptdzNnSGhDQm03aE5RcGhfZ1BueHdSREs1ckM5ZGFNenZNZTR2SGJGVV81d2IzclNYdEt2SnhkZ2ZWdXB4RC03bmFCSU1MSjQtRDd6TnZsZG41TEhWS2JlbGRtQUtoN2YxUVZqM1d3UGNTaTgzd21XWnV3?oc=5",
-  "names": [],
-  "one_line": "The Coast Guard pulled a man from the water after a jump near the Twin Span Bridge close to Slidell.",
-  "recent": [],
-  "score": 40,
-  "sources": [
-   "Hoodline"
-  ],
-  "title": "Coast Guard Pulls Man From Water After Twin Span Bridge Jump Near Slidell",
-  "topic": "Twin Span Bridge water rescue",
   "us": true
  },
  "u-s-90-tanker-crash": {
