@@ -5699,15 +5699,16 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-24T16:06:54+00:00",
+  "brk_at": "2026-12-24T17:24:59+00:00",
   "brk_score": 55,
   "first_seen": "2026-12-24T15:27:59+00:00",
   "headlines": [
    "China Coast Guard rescues 4 Malaysian sailors in waters near Huangyan Dao",
-   "China rescues four Malaysian sailors from distressed yacht in South China Sea"
+   "China rescues four Malaysian sailors from distressed yacht in South China Sea",
+   "1st LD-Writethru: China rescues 4 Malaysian sailors in South China Sea"
   ],
   "hot": null,
-  "last_seen": "2026-12-24T16:06:54+00:00",
+  "last_seen": "2026-12-24T17:24:59+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQaG92RmJQSFNnbDBpWjFPU0dMMGZzLWE5ZWxIT0s5aFlEMUhCTmk3LWU4MXdGVjhXdUhOeHZsQ1Awc2NqZmQwMWQ3aEsxYl9QSHY5Nk90VUNSNmltUVh1dmZXQnBNaGlERTl3bnlHSnNnNFNENk4zRE45bFZZSWQ3VjhWdnVaSXdSczExbHRpMzdWcGF1TXhYVUJ0Ni1TQ2lfVks0cTJrRWlsR2J0cWVCcHVheUs2OG9FR0VVVdIBwgFBVV95cUxQTkZmekxVdS02X01zMWhhd2JjQ2FMQUhRVi1rRXZSX24tOWRLUFNSbmRZUkxkQUQ2d0hzUFcxd2JqUGU4cDhQQUdOSnRLcUZfRURJc0IyY1l1Tm4zUG9uYzZuNEV6eE5UM2V3UDhLcHpRZU1NLWJFSW5wUHY2S2FKWExVSXpWZ0V5ZHRkTHV2NXh0U3B1cFU5WFdlZmh4UElJeGRhM1N3SDllaEdjVi1saXBaTktVRmp6Q2s2RWoxdE5SQQ?oc=5",
    "published": "2026-12-24T15:47:56+00:00",
@@ -5726,12 +5727,18 @@
     "published": "2026-12-24T15:47:56+00:00",
     "source": "NST Online",
     "trade": false
+   },
+   {
+    "published": "2026-12-24T11:15:00+00:00",
+    "source": "Malaysia Sun",
+    "trade": false
    }
   ],
   "score": 55,
   "sources": [
    "CGTN",
-   "NST Online"
+   "NST Online",
+   "Malaysia Sun"
   ],
   "title": "China Coast Guard rescues 4 Malaysian sailors in waters near Huangyan Dao",
   "topic": "Coast Guard rescue",
@@ -5901,32 +5908,32 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-24T13:21:14+00:00",
+  "brk_at": "2026-12-24T17:24:59+00:00",
   "brk_score": 60,
   "eff": 60,
   "first_seen": "2026-12-23T05:16:40+00:00",
   "headlines": [
-   "Storms threaten holiday travel",
    "Multiple rounds of rain + potential severe storms are expected now through Wednesday evening!",
    "Heavy Rain in Dothan",
    "Riverhead supervisor declares state of emergency ahead of Christmas Eve storm; on-street parking banned",
    "Christmas Eve Storm Forces Cancellation of Johnson’s Ferry Skirmish as Other Holiday Events Remain Scheduled",
-   "Columbia Public Works prepares for light snow with rented snowplows"
+   "Columbia Public Works prepares for light snow with rented snowplows",
+   "Christmas Eve storm disrupts ferry service"
   ],
   "hot": null,
-  "last_seen": "2026-12-24T15:27:59+00:00",
+  "last_seen": "2026-12-24T17:24:59+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPd2tWcjJwRG1SSlJlcGhtT3QtTEVRTWd0VmZtOGRkMTg4UW8xTDZ1OFMzTXZrWVU5RXVWYnZnbXdlVHRFQ0dCZkg3VGJEaG82NzNTQWpFVXdOQTdLUDZLaF9KSUVxdjNLRlVVaS1MN0xyTWk3UXpwc193SnNqWV9BMlFSX3dEczBnVHRsU3kwUXF5LVM0X0E5QnVleVl6R1Z6aWFCWFZ0WGRkU1hxaVAta2tRVlVheXk1dlJydUtkNndfUkNPYmd4d0hkN3p1WkFndXNPQUE3eE0?oc=5",
-   "published": "2026-12-24T04:10:50+00:00",
-   "title": "Riverhead supervisor declares state of emergency ahead of Christmas Eve storm; on-street parking banned"
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBRMzBNc05fbWpQQWtvRndiTFdYcTBaZGxPVTl2aDNuQXZiWnNVMTU5SUs4dEw4elNueUVfcjVyNm96OEotTFc3NGVTei01ZjNJN255Tl9hT0d5OHVJX2p6dVNCVXJkNUp1cWdRdFR2RHFVRk1SdzdZQlJoRzA1QmPSAZMBQVVfeXFMT29iNUVhblpjSFVUdWxmbE9BcjVwczVyMHRZZDVSd3dUbTJCVFNCanZuWGhueEVyR2xKS2JSR1lzZUhkRGV1Rl8xWEtTeW8wSGdna09zZUlnR0w2aFlCbUJuM1JlQVhtMnNnZzdHTVdWTGtMY3Q3U3NmaEpvSGhnT1V2VmNUUFhFYU0tVGNRcjJDSGJF?oc=5",
+   "published": "2026-12-24T16:53:00+00:00",
+   "title": "Christmas Eve storm disrupts ferry service"
   },
   "link": "https://www.cruisehive.com/cold-front-forces-royal-caribbean-to-cancel-christmas-day-at-cococay/228793",
   "names": [],
   "one_line": "Royal Caribbean has cancelled Christmas Day stops at Perfect Day at CocoCay due to an incoming cold front and high winds.",
   "recent": [
    {
-    "published": "2026-12-24T04:10:50+00:00",
-    "source": "RiverheadLOCAL",
+    "published": "2026-12-24T16:53:00+00:00",
+    "source": "WABI",
     "trade": false
    }
   ],
@@ -5937,7 +5944,8 @@
    "Cruise Hive",
    "The Wiltshire Gazette and Herald",
    "RiverheadLOCAL",
-   "MercerMe"
+   "MercerMe",
+   "WABI"
   ],
   "title": "Cold Front Forces Royal Caribbean to Cancel Christmas Day at CocoCay",
   "topic": "Christmas storm preparations",
@@ -6613,40 +6621,6 @@
   "started": "2026-06-23T07:00:00+00:00",
   "title": "Video shows air rescue of cruise ship passenger near Miami",
   "topic": "Coast Guard cruise ship medevac",
-  "us": true
- },
- "coast-guard-mh-60-helicopter-simulators": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -36,
-  "first_seen": "2026-12-17T16:47:06+00:00",
-  "headlines": [
-   "Coast Guard's $26M Contract Buys First New MH-60 Helicopter Simulators in Decades to Train Rescue Crews"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-17T16:47:06+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdV9qQWxOUU5Wa0M3WmU2REF3UUdVNjV4WVI0dGF5V1FjVHRSOHp4RnFxelBVVE5YSExFQ2pubG5sR2owd0x1T2xhMGdpdkNadGpvMEVNR3VhdEpNb0lyNnN6RmVoTTVWWkVZaWNCeWNUUmtXQmhmeVpldi1JMklMYkJwUGhfSklndkEwUXVKX3FqdUhHUmpibXpMbG9XbTVEN0dmZURQVUJ2UEVj?oc=5",
-   "published": "2026-12-17T16:33:19+00:00",
-   "title": "Coast Guard's $26M Contract Buys First New MH-60 Helicopter Simulators in Decades to Train Rescue Crews"
-  },
-  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdV9qQWxOUU5Wa0M3WmU2REF3UUdVNjV4WVI0dGF5V1FjVHRSOHp4RnFxelBVVE5YSExFQ2pubG5sR2owd0x1T2xhMGdpdkNadGpvMEVNR3VhdEpNb0lyNnN6RmVoTTVWWkVZaWNCeWNUUmtXQmhmeVpldi1JMklMYkJwUGhfSklndkEwUXVKX3FqdUhHUmpibXpMbG9XbTVEN0dmZURQVUJ2UEVj?oc=5",
-  "names": [],
-  "one_line": "The Coast Guard has awarded a 26 million dollar contract to buy new MH-60 helicopter training simulators.",
-  "recent": [
-   {
-    "published": "2026-12-17T16:33:19+00:00",
-    "source": "Military.com",
-    "trade": false
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "Military.com"
-  ],
-  "title": "Coast Guard's $26M Contract Buys First New MH-60 Helicopter Simulators in Decades to Train Rescue Crews",
-  "topic": "Coast Guard purchases helicopter simulators",
   "us": true
  },
  "coast-guard-missing-person-search": {
@@ -7525,42 +7499,6 @@
   "topic": "Historical crime review",
   "us": true
  },
- "cowichan-marine-sar-sailboat-rescue": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-17T16:47:06+00:00",
-  "brk_score": 30,
-  "eff": -31,
-  "first_seen": "2026-12-17T16:47:06+00:00",
-  "headlines": [
-   "Cowichan marine SAR team rescues sailboat that was drifting towards shore"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-17T16:47:06+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOaU9MRVRuem5CaVZyZzNiRFhla2dHbFIwT0VnTXdoNVhSX0dtUGRqQ2hQOUhEU0hXMktLVkxaNUVsVm5uS21fTnhvWm8zUU1PWXZoUWhnMlNVLVl0X1ZaUnBBUFM0bWFfWGxLM04tTzFUZTZReFV6MDFaRFhKc29WVXNLQU1uc0lmWnk5SUl1VkpRNUpSLUZuZFBCblJlRWlQVVNvTQ?oc=5",
-   "published": "2026-12-17T16:30:00+00:00",
-   "title": "Cowichan marine SAR team rescues sailboat that was drifting towards shore"
-  },
-  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOaU9MRVRuem5CaVZyZzNiRFhla2dHbFIwT0VnTXdoNVhSX0dtUGRqQ2hQOUhEU0hXMktLVkxaNUVsVm5uS21fTnhvWm8zUU1PWXZoUWhnMlNVLVl0X1ZaUnBBUFM0bWFfWGxLM04tTzFUZTZReFV6MDFaRFhKc29WVXNLQU1uc0lmWnk5SUl1VkpRNUpSLUZuZFBCblJlRWlQVVNvTQ?oc=5",
-  "names": [],
-  "one_line": "A Cowichan marine search and rescue team successfully rescued a sailboat that was drifting toward the shore.",
-  "recent": [
-   {
-    "published": "2026-12-17T16:30:00+00:00",
-    "source": "CHEK News",
-    "trade": false
-   }
-  ],
-  "score": 30,
-  "sources": [
-   "CHEK News"
-  ],
-  "title": "Cowichan marine SAR team rescues sailboat that was drifting towards shore",
-  "topic": "Marine SAR rescues drifting sailboat",
-  "us": false
- },
  "cozumel-playa-del-carmen-robbery-sentencing": {
   "alerted": null,
   "big_sent": false,
@@ -7986,10 +7924,11 @@
   "first_seen": "2026-12-24T14:19:36+00:00",
   "headlines": [
    "Canadian Cruise Passenger Accused of Stealing $23,000 Rolex from Norwegian Jewel",
-   "Canadian senior accused of stealing $23K Rolex aboard Norwegian cruise ship in Miami-Dade"
+   "Canadian senior accused of stealing $23K Rolex aboard Norwegian cruise ship in Miami-Dade",
+   "Canadian senior accused of stealing $23K Rolex aboard cruise ship bound for Miami"
   ],
   "hot": null,
-  "last_seen": "2026-12-24T16:06:54+00:00",
+  "last_seen": "2026-12-24T17:24:59+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTW13OWMzNWZ3NGRfTVpONDBrYW5GYzBMUWRNZkVtNTBaa2FnZ0tSWDhqUWttTHlsaElBUUtOWjU4eTBSbXg2a2h6TXNRTUFGM01LR0NRTTFvQ1lIeFNYOUhrVWV5SWZ1cEt4TERoYWhhcV9YMG9DamR2TjFMNndjYlhCczZzYm93T0h4UkR3S2IxVHFLRXlRbXlYSUNlMXR1SGJ6OWZR?oc=5",
    "published": "2026-12-24T14:03:56+00:00",
@@ -7997,7 +7936,7 @@
   },
   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOaUV6a2lxRkFUbmsxcWdUUzRITTFCandfd1EwZmZyUF8zUDlsNUxybVdCOVNSdVhOV0Y4MWRyeFZOUHM3QnY3czdadnRfV1BicERCWUdoWTJXVWFMOHZMcFl6RDdKdmN3MlFxSXB0N0NkM0lEeUlqbDZUbl9wdTdUWU8zWndFeUhJc0R0MVFrT05SUmpzN1VOYUZlTjRWWnU5YXVXYlMtbXY3Zm5WVTBDel8tcEx6R0tYZmRSY1QzS0RIRDRlcnpCRWlTdmVrc2Rm?oc=5",
   "names": [],
-  "one_line": "A Canadian senior was arrested for stealing a Rolex watch on a cruise ship in Miami.",
+  "one_line": "A Canadian senior has been accused of stealing a $23,000 Rolex watch aboard a cruise ship bound for Miami.",
   "recent": [
    {
     "published": "2026-12-24T14:03:56+00:00",
@@ -8008,14 +7947,19 @@
     "published": "2026-12-24T13:18:39+00:00",
     "source": "WPLG Local 10",
     "trade": false
+   },
+   {
+    "published": "2026-12-24T13:18:39+00:00",
+    "source": "WPLG Local 10",
+    "trade": false
    }
   ],
-  "score": 50,
+  "score": 55,
   "sources": [
    "Cruise Fever",
    "WPLG Local 10"
   ],
-  "title": "Canadian senior accused of stealing $23K Rolex aboard Norwegian cruise ship in Miami-Dade",
+  "title": "Canadian senior accused of stealing $23K Rolex aboard cruise ship bound for Miami",
   "topic": "Cruise ship theft",
   "us": true
  },
@@ -8259,40 +8203,6 @@
   ],
   "title": "The 'Crystal Palace' treasure: How China raised an 800-year-old shipwreck intact #CoolChina",
   "topic": "China raises ancient shipwreck",
-  "us": false
- },
- "cuba-lost-wreck-vikings": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -21,
-  "first_seen": "2026-12-17T17:06:36+00:00",
-  "headlines": [
-   "Did the Vikings reach Cuba hundreds of years before Columbus? A lost wreck in Cuba could offer clues."
-  ],
-  "hot": null,
-  "last_seen": "2026-12-17T17:06:36+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOd0FwV2k0UTRaZnNWYnVKU1o5OGxLbmFrNjRQV3dZNWdpaTBqZVk3eHVLRndJQ3c3TVUyR084dHVibkJub3VwY1hmR0tJaVlIbWpINnpjOXlaVEtUZ21ndGNiZVNQSzRiSG1DdFBnYmtRMzZLSWJzemdxM2lPOGhMM0VKTXhIelFyempOMHVOMWJBZXZJNzloUHNrTHBMWEU4SEJLRkxHTGo2MWdiYUh4OXdYVTluU21rZzRV?oc=5",
-   "published": "2026-12-17T11:00:00+00:00",
-   "title": "Did the Vikings reach Cuba hundreds of years before Columbus? A lost wreck in Cuba could offer clues."
-  },
-  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOd0FwV2k0UTRaZnNWYnVKU1o5OGxLbmFrNjRQV3dZNWdpaTBqZVk3eHVLRndJQ3c3TVUyR084dHVibkJub3VwY1hmR0tJaVlIbWpINnpjOXlaVEtUZ21ndGNiZVNQSzRiSG1DdFBnYmtRMzZLSWJzemdxM2lPOGhMM0VKTXhIelFyempOMHVOMWJBZXZJNzloUHNrTHBMWEU4SEJLRkxHTGo2MWdiYUh4OXdYVTluU21rZzRV?oc=5",
-  "names": [],
-  "one_line": "A lost shipwreck in Cuba could offer clues about whether Vikings reached the region before Columbus.",
-  "recent": [
-   {
-    "published": "2026-12-17T11:00:00+00:00",
-    "source": "Live Science",
-    "trade": false
-   }
-  ],
-  "score": 40,
-  "sources": [
-   "Live Science"
-  ],
-  "title": "Did the Vikings reach Cuba hundreds of years before Columbus? A lost wreck in Cuba could offer clues.",
-  "topic": "Lost wreck in Cuba",
   "us": false
  },
  "cumberland-fire-trail-santas-mailbox": {
@@ -11455,34 +11365,43 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
+  "brk_at": "2026-12-24T17:24:59+00:00",
+  "brk_score": 30,
   "first_seen": "2026-12-24T14:19:36+00:00",
   "headlines": [
    "Man Tased at Gas Pump Lights on Fire but End Up Alright",
-   "Park recycling bin catches fire; Batteries believed cause"
+   "Park recycling bin catches fire; Batteries believed cause",
+   "Fire destroys hundreds of Cape Town homes"
   ],
   "hot": null,
-  "last_seen": "2026-12-24T15:27:59+00:00",
+  "last_seen": "2026-12-24T17:24:59+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYUM5Tl9yM1hPQTZNbnpGaFZPd1F1MzRFTFhvdmljMFh2X3UwZS05UVVrWVBuRHhxOTgzU3JfSDltNldlZE53WGwxTGN6QkI0Q1cwRy1TN0Z4ak9LQ2tPdmh6VE5SMEt4dHFlb0VnNFRBSUNPaG5scDZiVFJWenFXUzVTNDByNFYzYmJ4V0lqWWpVZ1IwbnJV?oc=5",
-   "published": "2026-12-24T12:59:12+00:00",
-   "title": "Man Tased at Gas Pump Lights on Fire but End Up Alright"
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOS1yd2FkZVhnWTBWeEpXTXhKY05KYXAybHVaNTJhaFhra2xkVDJhSmFXOV80ZHctQXFYT084ejNQOGgtOFBUcUNlOGJIa2FDNmN0UTE4SGlmTGdWWkcyU2RodF8taWVVRDlsSG1yNVFWNmRSekJfMUJSd19RdzhhRmtkbWdseWdMWkRod0hqNHJGUzdmbU8tUndMNFVIOVHSAVpBVV95cUxPWm9WN2ZmcGk3cVQwaXRrckpEVTlyNFVUVkVuckFDNVVyYWFJMjk4d3hNUldnRFE2YlVGTWtWNXJ6SDZpbExnSW8wdmptQk1HN2pXbnpmV3QtRmc?oc=5",
+   "published": "2026-12-24T15:42:52+00:00",
+   "title": "Fire destroys hundreds of Cape Town homes"
   },
-  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYUM5Tl9yM1hPQTZNbnpGaFZPd1F1MzRFTFhvdmljMFh2X3UwZS05UVVrWVBuRHhxOTgzU3JfSDltNldlZE53WGwxTGN6QkI0Q1cwRy1TN0Z4ak9LQ2tPdmh6VE5SMEt4dHFlb0VnNFRBSUNPaG5scDZiVFJWenFXUzVTNDByNFYzYmJ4V0lqWWpVZ1IwbnJV?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOS1yd2FkZVhnWTBWeEpXTXhKY05KYXAybHVaNTJhaFhra2xkVDJhSmFXOV80ZHctQXFYT084ejNQOGgtOFBUcUNlOGJIa2FDNmN0UTE4SGlmTGdWWkcyU2RodF8taWVVRDlsSG1yNVFWNmRSekJfMUJSd19RdzhhRmtkbWdseWdMWkRod0hqNHJGUzdmbU8tUndMNFVIOVHSAVpBVV95cUxPWm9WN2ZmcGk3cVQwaXRrckpEVTlyNFVUVkVuckFDNVVyYWFJMjk4d3hNUldnRFE2YlVGTWtWNXJ6SDZpbExnSW8wdmptQk1HN2pXbnpmV3QtRmc?oc=5",
   "names": [],
-  "one_line": "A man was tased at a gas station, resulting in a fire, but he survived.",
+  "one_line": "A fire has destroyed hundreds of homes in Cape Town.",
   "recent": [
    {
     "published": "2026-12-24T12:59:12+00:00",
     "source": "Boston's ROCK 92.9",
     "trade": false
+   },
+   {
+    "published": "2026-12-24T15:42:52+00:00",
+    "source": "Oman Observer",
+    "trade": false
    }
   ],
-  "score": 20,
+  "score": 30,
   "sources": [
    "Boston's ROCK 92.9",
-   "NewsBreak: Local News & Alerts"
+   "NewsBreak: Local News & Alerts",
+   "Oman Observer"
   ],
-  "title": "Man Tased at Gas Pump Lights on Fire but End Up Alright",
+  "title": "Fire destroys hundreds of Cape Town homes",
   "topic": "Local fire accident",
   "us": true
  },
@@ -13005,42 +12924,6 @@
   "topic": "Highway 69 multi-vehicle crash",
   "us": true
  },
- "highway-72-arvada-bridge-hit": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-17T17:06:36+00:00",
-  "brk_score": 10,
-  "eff": -51,
-  "first_seen": "2026-12-17T17:06:36+00:00",
-  "headlines": [
-   "Highway 72 in Arvada to stay closed for days after semi hits bridge"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-17T17:06:36+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSm5yOHBzLUgycGNqSS1QaUFfWXp6TWRtNzBqTkVHUmJMMGxTTHEtSXgxZ1QwSEtHaWluUFJtUG1xRnZJMkY1ejZGbk0yNHA1ZGF1MkNKMGVfSkxOX2ZfdG11RjVzVjVaMlkwQU1qQTNvVllzR3dHbzliZGVlTnVSM3dYY19tN0ttYWd3RURaajFzajlieTRiUmdlLTIzSzFHSl9kY3ZMZkZlTk4zVW9kZVlGbEhXcnkxOFYwaQ?oc=5",
-   "published": "2026-12-17T14:56:07+00:00",
-   "title": "Highway 72 in Arvada to stay closed for days after semi hits bridge"
-  },
-  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSm5yOHBzLUgycGNqSS1QaUFfWXp6TWRtNzBqTkVHUmJMMGxTTHEtSXgxZ1QwSEtHaWluUFJtUG1xRnZJMkY1ejZGbk0yNHA1ZGF1MkNKMGVfSkxOX2ZfdG11RjVzVjVaMlkwQU1qQTNvVllzR3dHbzliZGVlTnVSM3dYY19tN0ttYWd3RURaajFzajlieTRiUmdlLTIzSzFHSl9kY3ZMZkZlTk4zVW9kZVlGbEhXcnkxOFYwaQ?oc=5",
-  "names": [],
-  "one_line": "Highway 72 in Arvada stays closed after a semi-truck hits a bridge.",
-  "recent": [
-   {
-    "published": "2026-12-17T14:56:07+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Highway 72 in Arvada to stay closed for days after semi hits bridge",
-  "topic": "Highway 72 bridge crash",
-  "us": true
- },
  "highway-accident": {
   "alerted": null,
   "big_sent": false,
@@ -13587,40 +13470,6 @@
   "topic": "Hokkaido magnitude 7.2 earthquake",
   "us": false
  },
- "holland-america-european-cruises-2028": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -46,
-  "first_seen": "2026-12-17T17:06:36+00:00",
-  "headlines": [
-   "HAL-Holland America Line announces year-round European cruises for 2028-2029"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-17T17:06:36+00:00",
-  "latest": {
-   "link": "https://www.cruisemapper.com/news/17067-holland-america-line-announces-year-round-european-cruises",
-   "published": "2026-12-17T17:06:36+00:00",
-   "title": "HAL-Holland America Line announces year-round European cruises for 2028-2029"
-  },
-  "link": "https://www.cruisemapper.com/news/17067-holland-america-line-announces-year-round-european-cruises",
-  "names": [],
-  "one_line": "Holland America Line announces year-round European cruises for the 2028-2029 season.",
-  "recent": [
-   {
-    "published": "2026-12-17T17:06:36+00:00",
-    "source": "CruiseMapper cruise news",
-    "trade": true
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "CruiseMapper cruise news"
-  ],
-  "title": "HAL-Holland America Line announces year-round European cruises for 2028-2029",
-  "topic": "Holland America European cruises",
-  "us": true
- },
  "hornsea-3-wind-farm": {
   "alerted": null,
   "big_sent": false,
@@ -13933,42 +13782,6 @@
   ],
   "title": "SIG Alert issued on I-10 in Whitewater after crash involving big rig, one person injured",
   "topic": "I-10 big rig crash",
-  "us": true
- },
- "i-15-crash-oil-spill-las-vegas": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-17T16:47:06+00:00",
-  "brk_score": 10,
-  "eff": -51,
-  "first_seen": "2026-12-17T16:47:06+00:00",
-  "headlines": [
-   "Thursday morning crash and oil spill backs up NB I-15 traffic near Allegiant Stadium"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-17T16:47:06+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQakRQS2tSbkxQdUdBUm9pcGF2ZWhvVmtyY3QwOWRkdnhPZ1UzcVctODhlaERyaU5LTkVNZC1IdkpBSWdNaW1aWGxmcTFvSFEyeF9udW92N0EzQ05helU3Qk5xSk9ld2ZSWFJ2bGg4UjF0MldMRzR2dU5jd2hFNDEwd19FSUNRbTlvMzg4MC1pQS11bVBFSlo2bDNYWFFGeHdoU1V6ZnJsckRxalNOZ2xfYzF0Y2NvODNWbkxCbmRUTC1OWnZzTUxlUkZ5Rl8yTWx3U0dRa3RtbmQxb081RDZnSk45dnU1dw?oc=5",
-   "published": "2026-12-17T13:36:36+00:00",
-   "title": "Thursday morning crash and oil spill backs up NB I-15 traffic near Allegiant Stadium"
-  },
-  "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQakRQS2tSbkxQdUdBUm9pcGF2ZWhvVmtyY3QwOWRkdnhPZ1UzcVctODhlaERyaU5LTkVNZC1IdkpBSWdNaW1aWGxmcTFvSFEyeF9udW92N0EzQ05helU3Qk5xSk9ld2ZSWFJ2bGg4UjF0MldMRzR2dU5jd2hFNDEwd19FSUNRbTlvMzg4MC1pQS11bVBFSlo2bDNYWFFGeHdoU1V6ZnJsckRxalNOZ2xfYzF0Y2NvODNWbkxCbmRUTC1OWnZzTUxlUkZ5Rl8yTWx3U0dRa3RtbmQxb081RDZnSk45dnU1dw?oc=5",
-  "names": [],
-  "one_line": "A morning crash and oil spill backed up traffic on Interstate 15 near Allegiant Stadium.",
-  "recent": [
-   {
-    "published": "2026-12-17T13:36:36+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Thursday morning crash and oil spill backs up NB I-15 traffic near Allegiant Stadium",
-  "topic": "Highway traffic crash and oil spill",
   "us": true
  },
  "i-15-fiery-wreck": {
@@ -14947,42 +14760,6 @@
   ],
   "title": "Indiana reports 2 more measles deaths, including an infant",
   "topic": "Indiana reports measles deaths",
-  "us": true
- },
- "indiana-road-rage-arrest": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-17T17:06:36+00:00",
-  "brk_score": 10,
-  "eff": -51,
-  "first_seen": "2026-12-17T17:06:36+00:00",
-  "headlines": [
-   "Trucker arrested after road rage incident in Indiana"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-17T17:06:36+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaURMYS0wLVRyV1NnSEx0di0ydFcxZmQ5MzRseE9mNWgycDZFRVdzNDZQQTg3d1lnaHNkZW43TFFhZ2kyRmxhbnh0XzlJTEI0eG1PeW5fNGRwLXJBYm5RbkNuV3Y5a2pSWDRiSzBUTllraG1SVEYtYk5EdEFxU0lLcnRLOHc5VUtMMkgwb1ZWeFNIelBaMDFqdHhTc1dUelB5ZjhBTFg2dVNtQ0pybS10djNsQi16QU1O?oc=5",
-   "published": "2026-12-17T14:04:39+00:00",
-   "title": "Trucker arrested after road rage incident in Indiana"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaURMYS0wLVRyV1NnSEx0di0ydFcxZmQ5MzRseE9mNWgycDZFRVdzNDZQQTg3d1lnaHNkZW43TFFhZ2kyRmxhbnh0XzlJTEI0eG1PeW5fNGRwLXJBYm5RbkNuV3Y5a2pSWDRiSzBUTllraG1SVEYtYk5EdEFxU0lLcnRLOHc5VUtMMkgwb1ZWeFNIelBaMDFqdHhTc1dUelB5ZjhBTFg2dVNtQ0pybS10djNsQi16QU1O?oc=5",
-  "names": [],
-  "one_line": "A trucker is arrested after a road rage incident in Indiana.",
-  "recent": [
-   {
-    "published": "2026-12-17T14:04:39+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Trucker arrested after road rage incident in Indiana",
-  "topic": "Road rage trucker arrested",
   "us": true
  },
  "indonesia-bullying-case": {
@@ -24100,40 +23877,6 @@
   "topic": "Hydrofoil crashes into rocks",
   "us": false
  },
- "port-hedland-bypass-channel": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -36,
-  "first_seen": "2026-12-17T17:06:36+00:00",
-  "headlines": [
-   "Port Hedland Completes Bypass to Guard Against Channel Blockages"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-17T17:06:36+00:00",
-  "latest": {
-   "link": "https://gcaptain.com/port-hedland-completes-bypass-to-guard-against-channel-blockages/",
-   "published": "2026-12-17T16:23:42+00:00",
-   "title": "Port Hedland Completes Bypass to Guard Against Channel Blockages"
-  },
-  "link": "https://gcaptain.com/port-hedland-completes-bypass-to-guard-against-channel-blockages/",
-  "names": [],
-  "one_line": "Port Hedland completes dredging of a bypass channel to prevent main shipping route blockages.",
-  "recent": [
-   {
-    "published": "2026-12-17T16:23:42+00:00",
-    "source": "gCaptain",
-    "trade": true
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "gCaptain"
-  ],
-  "title": "Port Hedland Completes Bypass to Guard Against Channel Blockages",
-  "topic": "Port Hedland bypass channel",
-  "us": false
- },
  "port-los-angeles-10-million-teu": {
   "alerted": null,
   "big_sent": false,
@@ -27601,42 +27344,6 @@
   "topic": "Shipyard platform launch",
   "us": false
  },
- "silver-muse-mumbai-cruise-season": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -31,
-  "first_seen": "2026-12-17T17:06:36+00:00",
-  "headlines": [
-   "Silver Muse opens Mumbai’s international cruise season"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-17T17:06:36+00:00",
-  "latest": {
-   "link": "https://www.cruisemapper.com/news/17066-silver-muse-opens-mumbai-international-cruise-season",
-   "published": "2026-12-17T17:06:36+00:00",
-   "title": "Silver Muse opens Mumbai’s international cruise season"
-  },
-  "link": "https://www.cruisemapper.com/news/17066-silver-muse-opens-mumbai-international-cruise-season",
-  "names": [
-   "Silver Muse"
-  ],
-  "one_line": "The cruise ship Silver Muse opens Mumbai's international cruise season.",
-  "recent": [
-   {
-    "published": "2026-12-17T17:06:36+00:00",
-    "source": "CruiseMapper cruise news",
-    "trade": true
-   }
-  ],
-  "score": 30,
-  "sources": [
-   "CruiseMapper cruise news"
-  ],
-  "title": "Silver Muse opens Mumbai’s international cruise season",
-  "topic": "Silver Muse opens cruise season",
-  "us": false
- },
  "silversea-silver-nova-yacht-rescue": {
   "alerted": null,
   "big_sent": false,
@@ -29766,27 +29473,35 @@
   "first_seen": "2026-12-23T20:53:45+00:00",
   "headlines": [
    "75 rescued from trafficking boats off Teknaf, 21 suspects detained",
-   "Navy rescues 24 people, detains two suspected human traffickers"
+   "Navy rescues 24 people, detains two suspected human traffickers",
+   "Smugglers who extorted, threatened migrants get lengthy prison terms"
   ],
   "hot": null,
-  "last_seen": "2026-12-24T14:58:41+00:00",
+  "last_seen": "2026-12-24T17:24:59+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNallzUTNtMjBXWWp5aHZCUDFMV0NrMjZQYkJIR0Z5eVJCVmpIOXhPaVFUanFQNllPTGRmcHo2ZFoteGljeVlINEsySy13b1RmQnRWeVh0U1FtR3l4OWRHYTdlLTlwNWZKTnR6Zk5Yd09vUnNoUk9NZzA4RWpmd09tUlNnTWJaXy1YVHd0M1FLMEJwZmRNd1dPQmRtVmd2QWJBNWhEc2JTdDFkUDF6QUFQcVdOT0gwcmc?oc=5",
-   "published": "2026-12-23T14:59:47+00:00",
-   "title": "Navy rescues 24 people, detains two suspected human traffickers"
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQYUw5WjkxbWphSXhSZ0djcnhocFBOall2b2ROOWc1RVVuLVU1UmVUbGpIckJSQ0xqV0owUFg4OVNRZzZ3RnNFclhORmpLNGRGUkd2V0tDRHM2R1FPVVRKdm40SXhJZ0lxSU02N1JPTnh6bWZaTktHLUNkMVU0YmxKWFdNSE10LTBmQXN0V1NmWVdzU2JqbjFPNDAxTXA1M2xGWEdhdFVRYVEyZVJ5dDh4WV8yaGVWVXFaSDVBb0h4UXBTbWtYb1otTVY0OHRTbll0N3c?oc=5",
+   "published": "2026-12-24T14:47:58+00:00",
+   "title": "Smugglers who extorted, threatened migrants get lengthy prison terms"
   },
   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNallzUTNtMjBXWWp5aHZCUDFMV0NrMjZQYkJIR0Z5eVJCVmpIOXhPaVFUanFQNllPTGRmcHo2ZFoteGljeVlINEsySy13b1RmQnRWeVh0U1FtR3l4OWRHYTdlLTlwNWZKTnR6Zk5Yd09vUnNoUk9NZzA4RWpmd09tUlNnTWJaXy1YVHd0M1FLMEJwZmRNd1dPQmRtVmd2QWJBNWhEc2JTdDFkUDF6QUFQcVdOT0gwcmc?oc=5",
   "names": [],
   "one_line": "The Navy rescued 24 people and detained two suspected traffickers at sea.",
-  "recent": [],
+  "recent": [
+   {
+    "published": "2026-12-24T14:47:58+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
   "score": 45,
   "sources": [
    "bdglobaltimes.com",
-   "www.daily-sun.com"
+   "www.daily-sun.com",
+   "NewsBreak: Local News & Alerts"
   ],
   "title": "Navy rescues 24 people, detains two suspected human traffickers",
   "topic": "Trafficking boat rescue",
-  "us": false
+  "us": true
  },
  "temerloh-crash-family-killed": {
   "alerted": null,
@@ -30459,27 +30174,27 @@
   "eff": 29,
   "first_seen": "2026-12-22T21:28:04+00:00",
   "headlines": [
-   "He Played the Titanic's Captain, Then Dove to the Wreck",
    "Someone Added ‘Titanic’ Music To Patrick Mahomes Getting Absolutely DESTROYED & It's Pure Comedy [VIDEO]",
    "Who is Frances Fisher? The Titanic actress, Clint Eastwood's ex-partner and Francesca's mother",
    "Titanic Distillers Unveils Belfast’s First Whiskey in 90 Years",
    "'Christmas Tree ship' sank in Lake Michigan in 1912, and its legacy lives on",
-   "Decks Of Destiny: Inside The 'Unsinkable' Titanic"
+   "Decks Of Destiny: Inside The 'Unsinkable' Titanic",
+   "Remember when James Cameron bought 40 acres of the Mexican coastline, built a 17-million-gallon ocean tank, constructed a nearly full-size 775-foot steel replica of the Titanic, and literally sank it on camera instead of using CGI.Nobody will ever build a mov"
   ],
   "hot": null,
-  "last_seen": "2026-12-24T14:58:41+00:00",
+  "last_seen": "2026-12-24T17:24:59+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPazFtb09RbDlGbHI3b25CNHVPY0duN1lrS2cxd284WjlrVWtTY1lUMktvdE43YTF5Tl9NNEowcC1Pcm5ROWRSekw1SFlBczJJdGlQRUFCTm1kSmE5c2g0S3RvcTJSbHdldlAzb3h6LUlBdGRsQWlRMnQwZ1ZsVzg4dmZqaWF5ZTJH?oc=5",
    "published": "2026-12-24T14:40:21+00:00",
    "title": "Decks Of Destiny: Inside The 'Unsinkable' Titanic"
   },
-  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTTFUTDNMZV9mWGhmMU9qelFsai12ajVvRDhKOG9mUHNNUUlJMUhQaXBCSFNkcXRwMFUzXzk0N2JQZ0YzTEVOYUFQM3F1NHltMHFGU09aVUpuSHVuTThvVDVZVTVwWmpJeWFZaV9SZVZ6VHVsQU12UElZX1l0TFdBV3B1VHA5VEt5NnpIaWVHRnBWVTdvUWdablpYT2d2b2VUeDVfdjk5WVBlQlhYTnc?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMitwNBVV95cUxQSGZmWS1Kdnk3ejN6RHRBVlRhRkhuTEZ2eGxUNjdJeWZKWlVSTkNjYVhobV9fcldoMUlhNldfaDZvczQ1U1N5b19yenhWRXNsRkRaVElfcVNxeWJIakxYZnQyTFFnZmxvenV0Q0lBdU1IUkdVUUV1VU1mMEx1OFNyc29EdGtJZXFmWVp1ZXFUWHY3eFNGNVV2TXIxT0pKQi1WV3lJaHBSR1RsbHQ5U0pGQkxxb3F3bWRIams0TXB1XzZ2WDVmT216NWkzV2NhMjFFLUIxMHhueDVpUHc4MmhwaE5fYjNxXzB3YkxrRGVKb3ZoMTdBV2FmT082VG9qc21ycGVjcWVXSXFfVWloSnBRT3B2MW9yUzhwNGVaRzRqbkwzbUFnRDZXRmhIZmZZckt2am5yTkVxeG5sRXVjeFFfeGY2WkNNWWJjbko2UzBqbUFBeTREeEc3cXhycngydWxZZmN5RnlSaHpOTExMSm1JS08yS3o3VTNyU3lxQVF0UGVYTFRGbmR6Vk9RMTZkX3dVY2R1dVh6V1QtNTZpWG8xVlNhWnNLV2NES3Bpcl9sRHFrUmwxVDEw?oc=5",
   "names": [
    "Titanic",
    "Patrick Mahomes",
    "Frances Fisher"
   ],
-  "one_line": "An actor who portrayed the Titanic's captain discusses his experience diving to the famous shipwreck.",
+  "one_line": "A look back at James Cameron's massive production efforts for the 1997 Titanic film.",
   "recent": [
    {
     "published": "2026-12-24T10:00:00+00:00",
@@ -30492,7 +30207,7 @@
     "trade": false
    }
   ],
-  "score": 30,
+  "score": 40,
   "sources": [
    "Murray Pioneer",
    "iHeart",
@@ -30500,9 +30215,10 @@
    "Nacionale",
    "The Whiskey Wash",
    "MPR News",
-   "News18"
+   "News18",
+   "NewsBreak: Local News & Alerts"
   ],
-  "title": "He Played the Titanic's Captain, Then Dove to the Wreck",
+  "title": "Remember when James Cameron bought 40 acres of the Mexican coastline, built a 17-million-gallon ocean tank, constructed a nearly full-size 775-foot steel replica of the Titanic, and literally sank it on camera instead of using CGI.Nobody will ever build a mov",
   "topic": "Titanic historical reference",
   "us": true
  },
@@ -33462,40 +33178,6 @@
   "topic": "Windstar Cruises Tahiti programme",
   "us": true
  },
- "windstar-french-polynesia-anniversary": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -46,
-  "first_seen": "2026-12-17T16:57:16+00:00",
-  "headlines": [
-   "Windstar marks 40 years in French Polynesia with expanded sailings"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-17T16:57:16+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOc1dyUkJsUU5sNWpkendKWm1wZHdncmNVa3dOUkxoTXNFNFFObHRHcHFoV05oSDV5aUk1blhWRy04T19WdVZxd0JWOEt4ekFGTVp4MThoZXJmYWI1UDBQbmdzTVUwWV9vYXdvN0ZTXzRPSWpXUFdCY3F1V0NEVTEzLUZKWWgwbUNOaElfejlCN2VabFVkVGh3NFFlU0l1a1VOWGFjVk9idDhLUmJwbXBtOTl1LVJBWUVa?oc=5",
-   "published": "2026-12-17T15:49:30+00:00",
-   "title": "Windstar marks 40 years in French Polynesia with expanded sailings"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOc1dyUkJsUU5sNWpkendKWm1wZHdncmNVa3dOUkxoTXNFNFFObHRHcHFoV05oSDV5aUk1blhWRy04T19WdVZxd0JWOEt4ekFGTVp4MThoZXJmYWI1UDBQbmdzTVUwWV9vYXdvN0ZTXzRPSWpXUFdCY3F1V0NEVTEzLUZKWWgwbUNOaElfejlCN2VabFVkVGh3NFFlU0l1a1VOWGFjVk9idDhLUmJwbXBtOTl1LVJBWUVa?oc=5",
-  "names": [],
-  "one_line": "Windstar Cruises marks 40 years of operations in French Polynesia with expanded sailings.",
-  "recent": [
-   {
-    "published": "2026-12-17T15:49:30+00:00",
-    "source": "Seatrade Cruise News",
-    "trade": false
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "Seatrade Cruise News"
-  ],
-  "title": "Windstar marks 40 years in French Polynesia with expanded sailings",
-  "topic": "Windstar French Polynesia anniversary",
-  "us": true
- },
  "windstar-tahiti-2029-cruise": {
   "alerted": null,
   "big_sent": false,
@@ -33739,42 +33421,6 @@
   ],
   "title": "Woman Accused of Claiming Work Hours While on a Carnival Cruise",
   "topic": "Working remotely from cruise ship fraud",
-  "us": true
- },
- "woods-hole-vessel-flooding-rescue": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-17T17:06:36+00:00",
-  "brk_score": 60,
-  "eff": -1,
-  "first_seen": "2026-12-17T17:06:36+00:00",
-  "headlines": [
-   "Coast Guard rescues four fishermen off Woods Hole after vessel was ‘taking on water’"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-17T17:06:36+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUEZDeDdyUEZSMTA2OUh0R185d3VTU2xxOVBUVXVhZ19Rc0xJOWJDLXpOb1FRRHF1b0tXaUJnSVFSM0RDcEV6ZU1ESmE0bGE4NGxtNVBwcEtkVTdrcjY2QTBIUHRfNGhvWXVrdFZUc2VwVnpMY2Rlc0xKNEhSMUcwTER4cGlET29GbEdmSk9idVRzRXZoTlRZbg?oc=5",
-   "published": "2026-12-17T16:52:30+00:00",
-   "title": "Coast Guard rescues four fishermen off Woods Hole after vessel was ‘taking on water’"
-  },
-  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUEZDeDdyUEZSMTA2OUh0R185d3VTU2xxOVBUVXVhZ19Rc0xJOWJDLXpOb1FRRHF1b0tXaUJnSVFSM0RDcEV6ZU1ESmE0bGE4NGxtNVBwcEtkVTdrcjY2QTBIUHRfNGhvWXVrdFZUc2VwVnpMY2Rlc0xKNEhSMUcwTER4cGlET29GbEdmSk9idVRzRXZoTlRZbg?oc=5",
-  "names": [],
-  "one_line": "The Coast Guard rescues four fishermen off Woods Hole after their vessel began taking on water.",
-  "recent": [
-   {
-    "published": "2026-12-17T16:52:30+00:00",
-    "source": "The Boston Globe",
-    "trade": false
-   }
-  ],
-  "score": 60,
-  "sources": [
-   "The Boston Globe"
-  ],
-  "title": "Coast Guard rescues four fishermen off Woods Hole after vessel was ‘taking on water’",
-  "topic": "Vessel flooding rescue Woods Hole",
   "us": true
  },
  "world-best-cruise-ships-2027": {

@@ -1,5 +1,5 @@
 {
- "ai_calls": 217,
+ "ai_calls": 222,
  "alerts": [],
  "blocked": [
   {
@@ -206,6 +206,26 @@
    "conf": 100,
    "reason": "Projectile attack on a commercial vessel in a conflict-prone region.",
    "title": "Two Indian seafarers missing after projectile attack on oil tanker in Gulf of Oman: Sonowal"
+  },
+  {
+   "conf": 95,
+   "reason": "Attack on oil tanker in a conflict-prone region involving Iran tensions.",
+   "title": "‘Deadly Attack’ Off Oman Coast? Oil Tanker Hit, Multiple Casualties Amid Iran Tensions"
+  },
+  {
+   "conf": 80,
+   "reason": "Market reaction to potential military action against Iran.",
+   "title": "Oil Prices Slip Further as Trump Turns Down Military Action Against Iran"
+  },
+  {
+   "conf": 90,
+   "reason": "Military weapons testing on a naval vessel.",
+   "title": "USS Mustin tests new 30mm gun during 252-day Pacific deployment"
+  },
+  {
+   "conf": 85,
+   "reason": "Military development of narco-sub technology for contested waters.",
+   "title": "Marines Turn to Nine-Ton Robot 'Narco-Subs' Built to Sneak Supplies Through Contested Waters"
   }
  ],
  "items": [
@@ -1559,6 +1579,48 @@
    "story": "bengal-ferry-rescue",
    "title": "Sagar ferry passenger cap fixed at 100 after 345 rescued from stranded launch",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "christmas-eve-storm-prep",
+   "title": "Christmas Eve storm disrupts ferry service",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "cruise-passenger-theft",
+   "title": "Canadian senior accused of stealing $23K Rolex aboard cruise ship bound for Miami",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 40,
+   "story": "china-coast-guard-rescue",
+   "title": "1st LD-Writethru: China rescues 4 Malaysian sailors in South China Sea",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "gas-pump-fire",
+   "title": "Fire destroys hundreds of Cape Town homes",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "titanic-historical-reference",
+   "title": "Remember when James Cameron bought 40 acres of the Mexican coastline, built a 17-million-gallon ocean tank, constructed a nearly full-size 775-foot steel replica of the Titanic, and literally sank it on camera instead of using CGI.Nobody will ever build a mov",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "teknaf-trafficking-rescue",
+   "title": "Smugglers who extorted, threatened migrants get lengthy prison terms",
+   "us": true
   }
  ],
  "morning_sent": true,
