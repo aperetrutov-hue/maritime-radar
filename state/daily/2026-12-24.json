@@ -1,5 +1,5 @@
 {
- "ai_calls": 116,
+ "ai_calls": 117,
  "alerts": [],
  "blocked": [
   {
@@ -762,6 +762,20 @@
    "score": 0,
    "story": "cardiff-residential-fire-safety",
    "title": "Cardiff Council approves fire safety works for well-known residential development",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "zimbabwe-ferry-capsizing",
+   "title": "Police seek public assistance to identify Kariba ferry accident victim",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "coast-guard-missing-person-search",
+   "title": "What We Know About the Search for Five People Missing Off Tasmania's East Coast",
    "us": false
   }
  ],
