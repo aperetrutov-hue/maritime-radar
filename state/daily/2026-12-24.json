@@ -1,5 +1,5 @@
 {
- "ai_calls": 182,
+ "ai_calls": 188,
  "alerts": [],
  "blocked": [
   {
@@ -176,6 +176,11 @@
    "conf": 100,
    "reason": "Active military conflict.",
    "title": "Russian Attacks Kill 16 in Ukraine Hours Before Christmas Truce"
+  },
+  {
+   "conf": 85,
+   "reason": "Tanker hit by a projectile in a region currently experiencing maritime attacks linked to regional conflict.",
+   "title": "Two Indian seafarers missing after tanker hit by projectile off Oman: Minister"
   }
  ],
  "items": [
@@ -1326,6 +1331,13 @@
    "story": "cruise-ship-comparison",
    "title": "I sailed on Royal Caribbean's oldest megaship. I was surprised by how it compares to its newest ships",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "underwater-2026-review",
+   "title": "One less Skeleton on Namibia’s coast: Remarkable shipwreck removal revisited",
+   "us": false
   }
  ],
  "morning_sent": true,
