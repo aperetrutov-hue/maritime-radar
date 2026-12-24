@@ -1,4 +1,4 @@
-# News board — Thu 24 Dec 06:14 Vilnius
+# News board — Thu 24 Dec 06:43 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -8,13 +8,13 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 6 outlets · first report 35 h ago · [news](https://news.google.com/rss/articles/CBMic0FVX3lxTFBmOFdRaTlmUjAxLXFMTzEzeEpteWx5WWJ4MGhHa1lNbHFLd0ZBaDAwbS1XOU9MOHpTU3g4VmNqV2dPTlRYSF9IbFRMYk5HdTlPYkpLRzU5R3JMYlFJRFRoZE0wZ3RoUm5xVUUyZDU3VE1CN2_SAXhBVV95cUxNWU9XWXhCWVpmQmQxT3JkZHBheVNZeGVqLTJyaDc5cnZQVUdpYTlRUUkyUFdockY5cW1WNzRLSldnYUJPcXcwLUdKZ3VIY1pQV3AwYXlVYi03YjFLUlg0RThiUlB0c3dRT3V2LUdDbWVOZExQNE56NHo?oc=5)
 - **57** 🎥 **Tokyo train derailment** — A commuter train derailed during Tokyo's morning rush hour, injuring at least 5 passengers.
   - Angle: Commuter train derails during Tokyo rush hour, 5 injured · Show: derailed train cars · Next: NTSB-style investigation report
-  - 64 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMingFBVV95cUxPMFVPcmxLUGJOMUJVa0FZVmVoekEyVmx3V1V4eUZ2SktjOHVfcFRNOGI1R1lSM2ZzOWVSaTE4X0dwLXE0T1htQk54QmJLR3NZWDR4Q25lcEdNcEctUVdpbmp4UEdVS0JQQzB1bG9UYUtlR3ByRV9xclVERnEwMnZieFd4bHRPLWcwVVExdE1Hck1WNlJBVGRHT0ZHbk5QQQ?oc=5)
+  - 64 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMingFBVV95cUxPMFVPcmxLUGJOMUJVa0FZVmVoekEyVmx3V1V4eUZ2SktjOHVfcFRNOGI1R1lSM2ZzOWVSaTE4X0dwLXE0T1htQk54QmJLR3NZWDR4Q25lcEdNcEctUVdpbmp4UEdVS0JQQzB1bG9UYUtlR3ByRV9xclVERnEwMnZieFd4bHRPLWcwVVExdE1Hck1WNlJBVGRHT0ZHbk5QQQ?oc=5)
 - **56** 🇺🇸 📹 **Metro bus train collision** — Several people were injured in a collision between a Metro bus and a train in Exposition Park.
   - Angle: Multiple Injured in Metro Bus and Train Collision · Show: crash scene footage
   - 5 outlets · first report 35 h ago · [news](https://news.google.com/rss/articles/CBMic0FVX3lxTFBmOFdRaTlmUjAxLXFMTzEzeEpteWx5WWJ4MGhHa1lNbHFLd0ZBaDAwbS1XOU9MOHpTU3g4VmNqV2dPTlRYSF9IbFRMYk5HdTlPYkpLRzU5R3JMYlFJRFRoZE0wZ3RoUm5xVUUyZDU3VE1CN2_SAXhBVV95cUxNWU9XWXhCWVpmQmQxT3JkZHBheVNZeGVqLTJyaDc5cnZQVUdpYTlRUUkyUFdockY5cW1WNzRLSldnYUJPcXcwLUdKZ3VIY1pQV3AwYXlVYi03YjFLUlg0RThiUlB0c3dRT3V2LUdDbWVOZExQNE56NHo?oc=5)
 - **54** 📹 **Tokyo train derailment** — At least five passengers were injured when a commuter train derailed during the morning rush hour in Tokyo.
   - Angle: Commuter Train Derails in Tokyo Rush Hour · Show: derailed train · Next: investigation report
-  - 85 outlets · first report 30 h ago · YT best: WISN 12 News 12K in 14.5h · [news](https://news.google.com/rss/articles/CBMingFBVV95cUxPMFVPcmxLUGJOMUJVa0FZVmVoekEyVmx3V1V4eUZ2SktjOHVfcFRNOGI1R1lSM2ZzOWVSaTE4X0dwLXE0T1htQk54QmJLR3NZWDR4Q25lcEdNcEctUVdpbmp4UEdVS0JQQzB1bG9UYUtlR3ByRV9xclVERnEwMnZieFd4bHRPLWcwVVExdE1Hck1WNlJBVGRHT0ZHbk5QQQ?oc=5)
+  - 85 outlets · first report 31 h ago · YT best: WISN 12 News 12K in 14.5h · [news](https://news.google.com/rss/articles/CBMingFBVV95cUxPMFVPcmxLUGJOMUJVa0FZVmVoekEyVmx3V1V4eUZ2SktjOHVfcFRNOGI1R1lSM2ZzOWVSaTE4X0dwLXE0T1htQk54QmJLR3NZWDR4Q25lcEdNcEctUVdpbmp4UEdVS0JQQzB1bG9UYUtlR3ByRV9xclVERnEwMnZieFd4bHRPLWcwVVExdE1Hck1WNlJBVGRHT0ZHbk5QQQ?oc=5)
 - **50** 🇺🇸 📹 **Monroe train crash** — A collision between a train and a vehicle in Monroe has forced the closure of a local roadway.
   - Angle: Train and vehicle crash shuts down Monroe road · Show: crash scene
   - 3 outlets · first report 35 h ago · [news](https://news.google.com/rss/articles/CBMipgFBVV95cUxQLW4wUnladkVuQ3hDa01kbGF3TUlWei1UOWVhMHozOUZzT1g3ZGRJUHJvam5HaFZ2TkZfRGZ2TmxTMzZ2NGo1V1ZkSDl0dDNmUWNHUGhVaExrUWt1Q196SmRWN1JvR0FSdUJHdDkzUDM3Q0RMR29lYkFtaENHZUNSdklmdXJCZGRuUk50T2c2TDhKYWtiM09ya0xzaTVNb1FmVlJONG1B?oc=5)
@@ -26,4 +26,4 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 11 outlets · first report 30 h ago · [news](https://news.google.com/rss/articles/CBMiWkFVX3lxTE95NGFtMUxGVVNyV0hNZllMN3RsNDN4QkNrVE1hRTJINW51clFQcl9FTm9zNC1sa1NVQVJpYlNyS0M1U3FSMzBTQ2FEYzI5d2I5VDh0Q0hXVzlLZw?oc=5)
 - **44** 🇺🇸 📹 **jackson-county-train-derailment** — 
   - Angle: Train Derails in Jackson County: No Injuries Reported · Show: derailment scene
-  - 7 outlets · first report 30 h ago · [news](https://news.google.com/rss/articles/CBMinAFBVV95cUxNRkMtUGlpZERLYWZheVVvQnhud01TX0tGTkJCb1RjNEh1Q2VzbnRkOWZBTDVFMjBNa1YtYlJaR0tRNy1TY1FxeFlCZENGbGhobHZhRE0xdjRKZnREUVg2NzBxTjZCWGdtbE5RSkJ4dFZMdnVrV0Z5UklnR2lWZW5rOVRvdzBwMURJWTY2UFUzVi1Nd1NHaXZEX1NHd2U?oc=5)
+  - 7 outlets · first report 31 h ago · [news](https://news.google.com/rss/articles/CBMinAFBVV95cUxNRkMtUGlpZERLYWZheVVvQnhud01TX0tGTkJCb1RjNEh1Q2VzbnRkOWZBTDVFMjBNa1YtYlJaR0tRNy1TY1FxeFlCZENGbGhobHZhRE0xdjRKZnREUVg2NzBxTjZCWGdtbE5RSkJ4dFZMdnVrV0Z5UklnR2lWZW5rOVRvdzBwMURJWTY2UFUzVi1Nd1NHaXZEX1NHd2U?oc=5)

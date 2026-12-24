@@ -1,4 +1,4 @@
-# News board — Thu 24 Dec 06:14 Vilnius
+# News board — Thu 24 Dec 06:43 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -11,22 +11,22 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 5 outlets · first report 32 h ago · YT best: Associated Press 1.1M in 11.8h · [news](https://news.google.com/rss/articles/CBMihwFBVV95cUxQZ3RLdTA2aXRPOWMtTlB2MXhaRnZMME1RblRIMmNhN1kwbVpvZTN0dlBka21CZURvY0VkX0JCMlp1UTJpZUg5NThyTUlJcExhZDJ0Q0pwUV9OMEs4Tl9VeUpYR2djZ0gzYWRHUlB0Z29aX20zV2k2T1dxeVZJLTl3RVB4TnYxS2_SAYwBQVVfeXFMT1FhNVBUandoMVhtYWtaMWdHcGwzdFZYbXRFbTVBd1dELXNkR2Z6OXVUMEgySTRGSkNnU3RjWU9Mb1hfOVhnc1BjTHFDMU1oaHZJV0s2bGptTWI5cHFyX052dDdiSDJYclJCaFZ5TWhBOVhUdUNJdjRUbTRlbk5UOVRwNjdidFV1OF9XOHA?oc=5)
 - **90** 🇺🇸 🎥 **Starship sonic booms** — Residents in South Texas reported loud sonic booms as the SpaceX Starship returned to Earth.
   - Angle: Loud sonic booms reported across South Texas as Starship returns · Show: sonic boom footage
-  - 2 outlets · first report 31 h ago · YT best: VideoFromSpace 2.7M in 43.5h · [news](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMDliSmhXa3B2T2NZSUJFRXNiNmVXM0tkRS1CVTRNZzA4dTFlZW1rRmNycmpjbFJ2a0wzb2xGR3RhbTFvcUQtWnkwZEcyUS1fM2FhVVhJWTNBYUFXZW44QWI1Y3dmcVdjQTRUMFh4RG5qLXl4ZHBQWmZsMlppQTVLQnJfVTJ0M1lVRGdVeGdNOE52NkNSVjZudFpDU1dLdTJ5d09qWC1Kbml2MlFYNTdZRk5ZSmxVQUZQb1Yw?oc=5)
+  - 2 outlets · first report 32 h ago · YT best: VideoFromSpace 2.7M in 43.5h · [news](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMDliSmhXa3B2T2NZSUJFRXNiNmVXM0tkRS1CVTRNZzA4dTFlZW1rRmNycmpjbFJ2a0wzb2xGR3RhbTFvcUQtWnkwZEcyUS1fM2FhVVhJWTNBYUFXZW44QWI1Y3dmcVdjQTRUMFh4RG5qLXl4ZHBQWmZsMlppQTVLQnJfVTJ0M1lVRGdVeGdNOE52NkNSVjZudFpDU1dLdTJ5d09qWC1Kbml2MlFYNTdZRk5ZSmxVQUZQb1Yw?oc=5)
 - **90** 🇺🇸 🎥 **Starship flight 16** — SpaceX successfully caught the Starship booster using the 'Mechazilla' chopsticks during Flight 16.
   - Angle: Historic! SpaceX Starship Catch Delivers ‘Holy Grail of Rocketry’ · Show: rocket catch · Next: post-flight analysis
   - 0 outlets · first report 32 h ago · YT best: VideoFromSpace 1.4M in 29.2h · [news](https://youtu.be/baGihisshrI)
 - **62** 🇺🇸 📹 **iss-emergency-spacewalk** — 
   - Angle: NASA Schedules Emergency Christmas Eve Spacewalk for Critical ISS Repairs · Show: NASA footage · Next: spacewalk live stream
-  - 10 outlets · first report 30 h ago · [news](https://news.google.com/rss/articles/CBMiigFBVV95cUxNYmo4SzZ3UVNBVFFLeTc4WUxyNld0TVN6TDhFU2ZOSUNJdUZmY09JNTBQQ19YdmNDeHpQZ3ZMUVNYdGw0NTBmY3oxM1AyMXlDSUFULVhiZklhWU14ZXdKQjh3TmdPa1JWWmJnR2dtOENsY3d2Z2JZMkJQYnNzRjRyaHFYYW81ZTlEYVE?oc=5)
-- **57** 🇺🇸 **ISS cooling system failure** — NASA has scheduled emergency spacewalks for Christmas Eve to repair a critical cooling system failure on the ISS.
-  - Angle: NASA plans emergency Christmas Eve spacewalk for ISS cooling system · Show: ISS photos · Next: Spacewalk execution
-  - 10 outlets · first report 41 h ago · [news](https://news.google.com/rss/articles/CBMikwFBVV95cUxNLWdaLUpNaGFEbXQwdUwwbE9ZNFkzajdKMTl0Z29UdGpSbmcyWVlKRWFvd1IwMGpXOUFOb0UzWHNXZXRSaXlGelpPZTR4OTc3MDZzYloxV2JwV2dwbndCUF9wR05oSzE4d1cwSHB2X21HVG1JQ1dOdWFHWHYtLTZMcmNHT2Nfc042QTZsUUVUSEt2Nkk?oc=5)
+  - 10 outlets · first report 31 h ago · [news](https://news.google.com/rss/articles/CBMiigFBVV95cUxNYmo4SzZ3UVNBVFFLeTc4WUxyNld0TVN6TDhFU2ZOSUNJdUZmY09JNTBQQ19YdmNDeHpQZ3ZMUVNYdGw0NTBmY3oxM1AyMXlDSUFULVhiZklhWU14ZXdKQjh3TmdPa1JWWmJnR2dtOENsY3d2Z2JZMkJQYnNzRjRyaHFYYW81ZTlEYVE?oc=5)
 - **54** 🇺🇸 📹 **Curiosity rover record** — NASA's Curiosity rover has officially become the longest-serving mission on Mars after 5,253 days.
   - Angle: NASA's Curiosity rover sets new record for longest Mars mission · Show: rover on mars
   - 6 outlets · first report 12 h ago · [news](https://news.google.com/rss/articles/CBMiywFBVV95cUxNWUZyMHpUZHBMUm9VSGlGTGZwd0VlVE5sd2RCa2g0QlRYQndmNXNkcWJMNnBlSzVPeERxdmNYcnFCa2FLUnBLVGdQUFFSVjNUeS1pc1lydGY2dHRzYmQ1VjgySnphU2F5dU1Md3RmSTFlM2cwRVR3a0dsR052Z09ERUVRdG12eGc5eURvX1h0bGhnaHpXWk9hNk93VjZndzRVeDJDX3Q4SXlXZFVTOHFaVHZFNWVlak1LNzcxd3hoa2ZSOThxMzhWclpXWQ?oc=5)
-- **51** 🇺🇸 **ISS cooling system failure** — NASA has scheduled emergency spacewalks to repair a cooling loop failure on the International Space Station.
+- **53** 🇺🇸 **ISS cooling system failure** — NASA has scheduled emergency spacewalks for Christmas Eve to repair a critical cooling system failure on the ISS.
+  - Angle: NASA plans emergency Christmas Eve spacewalk for ISS cooling system · Show: ISS photos · Next: Spacewalk execution
+  - 10 outlets · first report 42 h ago · [news](https://news.google.com/rss/articles/CBMikwFBVV95cUxNLWdaLUpNaGFEbXQwdUwwbE9ZNFkzajdKMTl0Z29UdGpSbmcyWVlKRWFvd1IwMGpXOUFOb0UzWHNXZXRSaXlGelpPZTR4OTc3MDZzYloxV2JwV2dwbndCUF9wR05oSzE4d1cwSHB2X21HVG1JQ1dOdWFHWHYtLTZMcmNHT2Nfc042QTZsUUVUSEt2Nkk?oc=5)
+- **47** 🇺🇸 **ISS cooling system failure** — NASA has scheduled emergency spacewalks to repair a cooling loop failure on the International Space Station.
   - Angle: NASA schedules emergency spacewalks to repair ISS cooling loop · Show: ISS animation · Next: Emergency spacewalk
-  - 7 outlets · first report 41 h ago · [news](https://news.google.com/rss/articles/CBMiswFBVV95cUxQaXBwMUx0d2F3MjJCaWRGRHpwYUJjNl9lR1VOVmsyb0ducFFObThuckNmSHpnNEpTWEFMSHJPb08yS2cyWVl2WVYzUUxQaTlrbXpSQ0ZWNkp3OTdIRTQ4aDJzOFdrN0swWnJJZnN5bGozaXZEeE4zZUdWMjNWSFNHbXE5b3JyME1qcUhjRjBBQ3IyZ2p0VGtPOF9QR2YtVVh5REpLdWNVQzVObjQySEduWXRSUQ?oc=5)
-- **51** 🇺🇸 **ISS emergency spacewalks** — NASA has scheduled emergency spacewalks for Christmas Eve to repair a cooling system failure on the ISS.
+  - 7 outlets · first report 42 h ago · [news](https://news.google.com/rss/articles/CBMiswFBVV95cUxQaXBwMUx0d2F3MjJCaWRGRHpwYUJjNl9lR1VOVmsyb0ducFFObThuckNmSHpnNEpTWEFMSHJPb08yS2cyWVl2WVYzUUxQaTlrbXpSQ0ZWNkp3OTdIRTQ4aDJzOFdrN0swWnJJZnN5bGozaXZEeE4zZUdWMjNWSFNHbXE5b3JyME1qcUhjRjBBQ3IyZ2p0VGtPOF9QR2YtVVh5REpLdWNVQzVObjQySEduWXRSUQ?oc=5)
+- **47** 🇺🇸 **ISS emergency spacewalks** — NASA has scheduled emergency spacewalks for Christmas Eve to repair a cooling system failure on the ISS.
   - Angle: NASA schedules emergency spacewalks for ISS cooling issue · Show: ISS footage · Next: Spacewalks
-  - 8 outlets · first report 41 h ago · [news](https://news.google.com/rss/articles/CBMiswFBVV95cUxQaXBwMUx0d2F3MjJCaWRGRHpwYUJjNl9lR1VOVmsyb0ducFFObThuckNmSHpnNEpTWEFMSHJPb08yS2cyWVl2WVYzUUxQaTlrbXpSQ0ZWNkp3OTdIRTQ4aDJzOFdrN0swWnJJZnN5bGozaXZEeE4zZUdWMjNWSFNHbXE5b3JyME1qcUhjRjBBQ3IyZ2p0VGtPOF9QR2YtVVh5REpLdWNVQzVObjQySEduWXRSUQ?oc=5)
+  - 8 outlets · first report 42 h ago · [news](https://news.google.com/rss/articles/CBMiswFBVV95cUxQaXBwMUx0d2F3MjJCaWRGRHpwYUJjNl9lR1VOVmsyb0ducFFObThuckNmSHpnNEpTWEFMSHJPb08yS2cyWVl2WVYzUUxQaTlrbXpSQ0ZWNkp3OTdIRTQ4aDJzOFdrN0swWnJJZnN5bGozaXZEeE4zZUdWMjNWSFNHbXE5b3JyME1qcUhjRjBBQ3IyZ2p0VGtPOF9QR2YtVVh5REpLdWNVQzVObjQySEduWXRSUQ?oc=5)
