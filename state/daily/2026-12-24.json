@@ -1,5 +1,5 @@
 {
- "ai_calls": 266,
+ "ai_calls": 267,
  "alerts": [],
  "blocked": [
   {
@@ -271,6 +271,11 @@
    "conf": 70,
    "reason": "Diplomatic relations involving Iran, a party to regional conflicts.",
    "title": "Iran ready to resolve differences with Europe, Pezeshkian says"
+  },
+  {
+   "conf": 60,
+   "reason": "Involves Israeli shipping logistics and investment funds during regional instability.",
+   "title": "Hapag-Lloyd and FIMI Express “Frustration” Over Review of Zim Bid"
   }
  ],
  "items": [
@@ -1848,6 +1853,76 @@
    "story": "cruise-passenger-theft",
    "title": "Norwegian Cruise Line passenger arrested in Miami, accused of stealing $23,000 Rolex",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "local-traffic-stop",
+   "title": "Loose dog running in roadway toward highway, Vanceboro NC",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "christmas-eve-storm-prep",
+   "title": "'Absolutely dumping': Australians revel in rare Christmas snowfall",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "pedestrian-collision-trial",
+   "title": "Delhi Court indicates 14-day judicial custody for DTC driver in Sangam Vihar crash",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "unknown-person-profile",
+   "title": "Dartmoor volunteer who gave over 2,800 hours to restoring woodlands honoured",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "history-trivia-list",
+   "title": "Vincent Van Gogh Painted His Bandaged Ear Just Weeks After His December 1888 Argument with Paul Gauguin",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "local-gas-leak",
+   "title": "A Sylvania dog park faces an uncertain future",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 40,
+   "story": "warehouse-collapse-laredo",
+   "title": "3 killed, 3 injured in Texas after warehouse under construction collapses",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "titanic-historical-reference",
+   "title": "Titanic Srch",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "greek-wreck-archaeology",
+   "title": "Archaeological discovery: Bronze Age shipwreck off the Mediterranean coast reveals vessels up to 4,700 years old",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "greek-wreck-archaeology",
+   "title": "World’s Oldest Shipwreck Discovered",
+   "us": false
   }
  ],
  "morning_sent": true,
