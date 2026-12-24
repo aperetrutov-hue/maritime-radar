@@ -2995,6 +2995,41 @@
   "topic": "Ben Harlow panto stage accident",
   "us": false
  },
+ "bengal-ferry-rescue": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-24T03:05:51+00:00",
+  "brk_score": 65,
+  "first_seen": "2026-12-24T03:05:51+00:00",
+  "headlines": [
+   "Coast Guard rescues 105 pilgrims after ferry gets stranded off Bengal coast"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-24T03:05:51+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNY1JkOWJ6bGpzU3dDQ3FJY3E3ZEpXTVNxamZfS3dweXRVQjVLdEVybWFFbDh6RDZ0VW5USzVCYlFUSzQ4bUNKUVF6R2ttMjZsQWNvLWlTWlk3Q2Rud2w1UlUwUnByQ2NkVXViV0czUWk4emt1QTZwRnlUeHZDY3Q0aTU0NjlnbWZHdTFWckc5U3pPWVBwbFc4ZzVMa0V0TjVHckJSTW9VU3psbl9uQkNXUWxTMk0?oc=5",
+   "published": "2026-12-24T02:58:53+00:00",
+   "title": "Coast Guard rescues 105 pilgrims after ferry gets stranded off Bengal coast"
+  },
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNY1JkOWJ6bGpzU3dDQ3FJY3E3ZEpXTVNxamZfS3dweXRVQjVLdEVybWFFbDh6RDZ0VW5USzVCYlFUSzQ4bUNKUVF6R2ttMjZsQWNvLWlTWlk3Q2Rud2w1UlUwUnByQ2NkVXViV0czUWk4emt1QTZwRnlUeHZDY3Q0aTU0NjlnbWZHdTFWckc5U3pPWVBwbFc4ZzVMa0V0TjVHckJSTW9VU3psbl9uQkNXUWxTMk0?oc=5",
+  "names": [],
+  "one_line": "The Coast Guard rescued 105 pilgrims after their ferry became stranded off the coast of Bengal.",
+  "recent": [
+   {
+    "published": "2026-12-24T02:58:53+00:00",
+    "source": "India Today",
+    "trade": false
+   }
+  ],
+  "score": 65,
+  "sources": [
+   "India Today"
+  ],
+  "title": "Coast Guard rescues 105 pilgrims after ferry gets stranded off Bengal coast",
+  "topic": "Ferry rescue Bengal coast",
+  "us": false
+ },
  "bengal-mine-disaster-body-retrieved": {
   "alerted": null,
   "big_sent": false,
@@ -17589,6 +17624,39 @@
   ],
   "title": "NTSB releases preliminary report of Kaufman County plane crash that killed 2 flight instructors",
   "topic": "Kaufman County plane crash report",
+  "us": true
+ },
+ "keller-ferry-engine-upgrade": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-24T03:05:51+00:00",
+  "headlines": [
+   "Keller Ferry gets a new engine"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-24T03:05:51+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcEFhV2E3M1VQU2VRTTRfS01zbzI1WGJSSUFjYndMRE80LUFvUUQtSWRpZk9ocHZVV29Zc0J3MUJFUGtpbmp4aHhHOENVaGpNbzJyV0FHUUtjVDFKWDZMWVFrNU51dlYxMDVXdHh2c1BJLUtqakZ6M2NDb2F0QTUyS3Uxd3R5cmJzYTJhbjlEcEFLT3UwaGR6TTUxSDBXQ2FtX29OYWdlRGo?oc=5",
+   "published": "2026-12-24T02:39:00+00:00",
+   "title": "Keller Ferry gets a new engine"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcEFhV2E3M1VQU2VRTTRfS01zbzI1WGJSSUFjYndMRE80LUFvUUQtSWRpZk9ocHZVV29Zc0J3MUJFUGtpbmp4aHhHOENVaGpNbzJyV0FHUUtjVDFKWDZMWVFrNU51dlYxMDVXdHh2c1BJLUtqakZ6M2NDb2F0QTUyS3Uxd3R5cmJzYTJhbjlEcEFLT3UwaGR6TTUxSDBXQ2FtX29OYWdlRGo?oc=5",
+  "names": [],
+  "one_line": "The Keller Ferry has received a new engine as part of its ongoing maintenance.",
+  "recent": [
+   {
+    "published": "2026-12-24T02:39:00+00:00",
+    "source": "KXLY.com",
+    "trade": false
+   }
+  ],
+  "score": 20,
+  "sources": [
+   "KXLY.com"
+  ],
+  "title": "Keller Ferry gets a new engine",
+  "topic": "Keller Ferry engine replacement",
   "us": true
  },
  "kenya-meth-trafficking-conviction": {

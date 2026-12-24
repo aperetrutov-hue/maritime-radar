@@ -1,5 +1,5 @@
 {
- "ai_calls": 52,
+ "ai_calls": 53,
  "alerts": [],
  "blocked": [
   {
@@ -475,6 +475,20 @@
    "score": 55,
    "story": "lampedusa-migrant-shipwreck-dec-2026",
    "title": "Lampedusa shipwreck: toll hits 21 as another body is found",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "keller-ferry-engine-upgrade",
+   "title": "Keller Ferry gets a new engine",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "bengal-ferry-rescue",
+   "title": "Coast Guard rescues 105 pilgrims after ferry gets stranded off Bengal coast",
    "us": false
   }
  ],
