@@ -5808,6 +5808,14 @@
     "linking",
     "probe",
     "sabotage"
+   ],
+   [
+    "16",
+    "arrived",
+    "blast",
+    "european",
+    "factory",
+    "munition"
    ]
   ],
   "at": "2026-12-22T01:05:17+00:00",
@@ -6379,5 +6387,29 @@
    "plant"
   ],
   "what": "An explosion at a chemical plant in northern China killed at least two people."
+ },
+ {
+  "alts": [],
+  "at": "2026-12-24T02:16:45+00:00",
+  "id": [
+   "laredo",
+   "texas"
+  ],
+  "key": "texas-warehouse-collapse",
+  "kind": "event",
+  "niche": "ENG",
+  "src": "first",
+  "tid": [
+   "texas"
+  ],
+  "tk": [
+   "collapsed",
+   "construction",
+   "injured",
+   "three",
+   "under",
+   "warehouse"
+  ],
+  "what": "Three people were killed and two injured when a warehouse under construction collapsed near Laredo, Texas."
  }
 ]

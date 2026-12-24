@@ -1,4 +1,4 @@
-# News board — Thu 24 Dec 03:47 Vilnius
+# News board — Thu 24 Dec 04:16 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -17,7 +17,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 5 outlets · first report 33 h ago · [news](https://news.google.com/rss/articles/CBMic0FVX3lxTFBmOFdRaTlmUjAxLXFMTzEzeEpteWx5WWJ4MGhHa1lNbHFLd0ZBaDAwbS1XOU9MOHpTU3g4VmNqV2dPTlRYSF9IbFRMYk5HdTlPYkpLRzU5R3JMYlFJRFRoZE0wZ3RoUm5xVUUyZDU3VE1CN2_SAXhBVV95cUxNWU9XWXhCWVpmQmQxT3JkZHBheVNZeGVqLTJyaDc5cnZQVUdpYTlRUUkyUFdockY5cW1WNzRLSldnYUJPcXcwLUdKZ3VIY1pQV3AwYXlVYi03YjFLUlg0RThiUlB0c3dRT3V2LUdDbWVOZExQNE56NHo?oc=5)
 - **50** 🇺🇸 📹 **Monroe train crash** — A collision between a train and a vehicle in Monroe has forced the closure of a local roadway.
   - Angle: Train and vehicle crash shuts down Monroe road · Show: crash scene
-  - 3 outlets · first report 32 h ago · [news](https://news.google.com/rss/articles/CBMipgFBVV95cUxQLW4wUnladkVuQ3hDa01kbGF3TUlWei1UOWVhMHozOUZzT1g3ZGRJUHJvam5HaFZ2TkZfRGZ2TmxTMzZ2NGo1V1ZkSDl0dDNmUWNHUGhVaExrUWt1Q196SmRWN1JvR0FSdUJHdDkzUDM3Q0RMR29lYkFtaENHZUNSdklmdXJCZGRuUk50T2c2TDhKYWtiM09ya0xzaTVNb1FmVlJONG1B?oc=5)
+  - 3 outlets · first report 33 h ago · [news](https://news.google.com/rss/articles/CBMipgFBVV95cUxQLW4wUnladkVuQ3hDa01kbGF3TUlWei1UOWVhMHozOUZzT1g3ZGRJUHJvam5HaFZ2TkZfRGZ2TmxTMzZ2NGo1V1ZkSDl0dDNmUWNHUGhVaExrUWt1Q196SmRWN1JvR0FSdUJHdDkzUDM3Q0RMR29lYkFtaENHZUNSdklmdXJCZGRuUk50T2c2TDhKYWtiM09ya0xzaTVNb1FmVlJONG1B?oc=5)
 - **49** 🇺🇸 **Jackson County train derailment** — A train derailed in Jackson County, Alabama, with no injuries reported.
   - Angle: Train derailment reported in Jackson County · Show: derailment site photos
   - 11 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMiWkFVX3lxTE95NGFtMUxGVVNyV0hNZllMN3RsNDN4QkNrVE1hRTJINW51clFQcl9FTm9zNC1sa1NVQVJpYlNyS0M1U3FSMzBTQ2FEYzI5d2I5VDh0Q0hXVzlLZw?oc=5)
@@ -26,4 +26,4 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 7 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMinAFBVV95cUxNRkMtUGlpZERLYWZheVVvQnhud01TX0tGTkJCb1RjNEh1Q2VzbnRkOWZBTDVFMjBNa1YtYlJaR0tRNy1TY1FxeFlCZENGbGhobHZhRE0xdjRKZnREUVg2NzBxTjZCWGdtbE5RSkJ4dFZMdnVrV0Z5UklnR2lWZW5rOVRvdzBwMURJWTY2UFUzVi1Nd1NHaXZEX1NHd2U?oc=5)
 - **45** 📹 **Keisei train derailment** — A train derailment on the Keisei line in Tokyo left five people injured and disrupted rail services.
   - Angle: Five injured in Keisei train derailment in Tokyo · Show: derailment footage
-  - 20 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBkT1dvbk1nSWtxZ2t0RjFoaTdPSGUxcDh4RllyR0k3RUowaTFjLVZsWVFZdHJrLU8xZlJyUkRJZ1ZMdlQzZE5PeE50MFI0VTFyRXlsTVA4Ulk3UQ?oc=5)
+  - 20 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBkT1dvbk1nSWtxZ2t0RjFoaTdPSGUxcDh4RllyR0k3RUowaTFjLVZsWVFZdHJrLU8xZlJyUkRJZ1ZMdlQzZE5PeE50MFI0VTFyRXlsTVA4Ulk3UQ?oc=5)
