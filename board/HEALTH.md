@@ -1,4 +1,4 @@
-# News board — Thu 24 Dec 21:22 Vilnius
+# News board — Thu 24 Dec 21:51 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -14,4 +14,4 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 6 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPbUJIZHJFVkNVcUtnWmF4S3B6VndXNUpySGNIRlR1dTAyaHJkbzVvZWlKSTQyU3dkWkpUYXZMc0FuZlo5Q05sMVpnU3MySzVPODVOUm1lSlA1QVVYYzBOT2FNRUxTbUtwbXMyZDhuS2NqbkE4YmY5ZFBVS1RabVZ1WGc5R2Q4LWlMQ2hBVlVReHNwRkRXV0NIeHdWeDNhQlBCSHdrWGtsVEdpdTh5ajVRT0E5Y0dNRDllSzN3N2lIVm5BZWJON3p2N3VQMXhUV2o4bFg3VjdrZlhLVXg1WW1LbVNZZ01YV3VxTjRlOGE4bEl4SU1KcC1TY2diVQ?oc=5)
 - **41** 🇺🇸 **Product recalls** — Organicgirl baby spring mix and Owlet baby monitor cables have been recalled due to health and safety risks.
   - Angle: Salad and baby monitor recalls issued · Show: salad packaging
-  - 6 outlets · first report 42 h ago · [news](https://news.google.com/rss/articles/CBMitAFBVV95cUxPdkNickhxUDUxbzlYMTBqWFZ3ZWtBdnBnTE5SaVVyTWdBWVEyMkpyak9EUHcwRElSeGR6RV9MSUo4MnN6YV9WNFVOM1V0NHJyNEJ6LVk2cUlTZUVBRE9EX1B5V0M3eFc3R2drRmlTU3VOeTl2OVVRRUVNZ2VUOEdPM1ZvUHRvY3B5czQ4cENjWVMwU1NTNHU2cUx4SFljWmVleVRwcDFYWlRlN2ZkdF9Dc3FCY1A?oc=5)
+  - 6 outlets · first report 43 h ago · [news](https://news.google.com/rss/articles/CBMitAFBVV95cUxPdkNickhxUDUxbzlYMTBqWFZ3ZWtBdnBnTE5SaVVyTWdBWVEyMkpyak9EUHcwRElSeGR6RV9MSUo4MnN6YV9WNFVOM1V0NHJyNEJ6LVk2cUlTZUVBRE9EX1B5V0M3eFc3R2drRmlTU3VOeTl2OVVRRUVNZ2VUOEdPM1ZvUHRvY3B5czQ4cENjWVMwU1NTNHU2cUx4SFljWmVleVRwcDFYWlRlN2ZkdF9Dc3FCY1A?oc=5)

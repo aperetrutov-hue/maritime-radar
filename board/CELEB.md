@@ -1,14 +1,14 @@
-# News board — Thu 24 Dec 21:22 Vilnius
+# News board — Thu 24 Dec 21:51 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## CELEB
 - **100** 🇺🇸 📹 **Clint Eastwood death** — Legendary actor and director Clint Eastwood has died at the age of 96.
   - Angle: Hollywood legend Clint Eastwood dies at 96 · Show: photos of actor · Next: funeral arrangements
-  - 180 outlets · first report 41 h ago · YT best: Entertainment Tonight 2.4M in 21h · [news](https://news.google.com/rss/articles/CBMingFBVV95cUxNZmx1TFBCTzFsWktFeG4wQlZWa3NHZUZDLXlRVnRGdjZMYzIySGg5SU13RUNyZDc4aEJBdGxRYXQyTTB1cElhcDFnRFhtbmFnU2s3MGg2MmJwRzZfd2VVVEtJMmZINjdxdE9vVzNBbXhZSU9YbzB4bjNpLWNyTEp3M1NabmhqVE1scF9ZSzFyemNleGtTcnNlMkVXWXV6QQ?oc=5)
-- **91** 🇺🇸 **Clint Eastwood death** — Legendary actor and director Clint Eastwood has died at the age of 96.
+  - 184 outlets · first report 42 h ago · YT best: Entertainment Tonight 2.4M in 21h · [news](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSVRHTnRWRlVOajZSOEhjMk1BTDJzcUduVFprejFCOEx0b3BFbUk5cUlLakNjckpJYnNYaTBDZzZrZnpESVpva3E3VWsySzhCdlowWlFRcUhJNTdBdGktRVpmZXVDaXg4VkhsaW45bjVTRDBvajR6YnR3UExHSS1jbTJ6SmJqR05Na0xqVVNjd2NzQ1pEemVnYTBHbEFjMmRfVXczY21qMm4?oc=5)
+- **87** 🇺🇸 **Clint Eastwood death** — Legendary actor and director Clint Eastwood has died at the age of 96.
   - Angle: Clint Eastwood, legendary actor and director, dies at 96 · Show: photos
-  - 25 outlets · first report 41 h ago · YT best: Fox News 2.7M in 10.1h · [news](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZWVod3BOODZXaFZ4djVZZTlHTXQ1dktmczhURXBxTVJoZlBaN3NtNmlZV0hhUElWd3o3dnZra3JCYlZPLThKem1HbV9TcndwTnprLVY3T3hjaTNobEh3X01NWkR0SE1xanVkQ1JBLWNTSFFPSGEzdFM1dXYtY0p3TlJiclJSb0V1b3d1T2ZwTFhKeTZnVGhQRnFvdXZkTEJlQ0YwdjlCM2U?oc=5)
+  - 25 outlets · first report 42 h ago · YT best: Fox News 2.7M in 10.1h · [news](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZWVod3BOODZXaFZ4djVZZTlHTXQ1dktmczhURXBxTVJoZlBaN3NtNmlZV0hhUElWd3o3dnZra3JCYlZPLThKem1HbV9TcndwTnprLVY3T3hjaTNobEh3X01NWkR0SE1xanVkQ1JBLWNTSFFPSGEzdFM1dXYtY0p3TlJiclJSb0V1b3d1T2ZwTFhKeTZnVGhQRnFvdXZkTEJlQ0YwdjlCM2U?oc=5)
 - **57** 🇺🇸 **Bam Margera arrested Florida DUI** — Former reality TV star and 'Jackass' cast member Bam Margera was arrested on a felony DUI charge in Ocala, Florida.
   - Angle: 'Jackass' star Bam Margera arrested on felony DUI charge in Florida · Show: police mugshot · Next: First court appearance
   - 24 outlets · first report 39 h ago · [news](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNS1BhM1pUbnhhUktha01GYy1FUlp0MFBxSHFnYVBFM1F5TmtWSll2WE8xTThTVDRfY0lvNE84SWtBTmJfNnhpTER6RG1zRXFjSWVERHJhekRFRUZ6eVhNR1Bua2FYQlY1Tk01VXVnUllhTmotaXlfOW1TcldtWHhRZHBRQjNQWkw2UTJsZDVIdGY2MmtjTS1NZDFRWG9OR2xvVG5zdHVWdXI5ZkNJWDNZNWg2VG4weHA1dDJoRHlZR29EU1RfRWRyUQ?oc=5)

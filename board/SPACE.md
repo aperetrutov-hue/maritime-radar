@@ -1,4 +1,4 @@
-# News board — Thu 24 Dec 21:22 Vilnius
+# News board — Thu 24 Dec 21:51 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -15,12 +15,12 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **92** 🇺🇸 🎥 **Starship flight 16** — SpaceX successfully caught the Starship booster using the 'Mechazilla' chopsticks during Flight 16.
   - Angle: Historic! SpaceX Starship Catch Delivers ‘Holy Grail of Rocketry’ · Show: rocket catch · Next: post-flight analysis
   - 0 outlets · first report 47 h ago · YT best: CNN 1.8M in 34.6h · [news](https://youtu.be/baGihisshrI)
+- **88** 🇺🇸 🎥 **ISS emergency spacewalk** — Astronauts conducted an emergency Christmas Eve spacewalk to repair a jammed connector in the ISS cooling system.
+  - Angle: Astronauts struggle with jammed connector during emergency Christmas Eve spacewalk · Show: spacewalk footage · Next: NASA mission update
+  - 38 outlets · first report 46 h ago · YT best: NASA 195K in 0.5h · [news](https://news.google.com/rss/articles/CBMif0FVX3lxTE9uOUtKdDdPUG5ySDVIdWZVcGpIMXdnWG54aF9BeVVzYndyZ3d3UDdIYXRjOXRtb0RTT0E1UDlQSTZhc1ZBNlpOV2k5dFpsbHFBRl9iVEZpakppbkJfaVFqVWNDT0xkZkRDQ1dtNThFQ1NPcUlnd0c5dEkwZ2FuUm8?oc=5)
 - **86** 🇺🇸 🎥 **Starship sonic booms** — Residents in South Texas reported loud sonic booms as the SpaceX Starship returned to Earth.
   - Angle: Loud sonic booms reported across South Texas as Starship returns · Show: sonic boom footage
   - 2 outlets · first report 47 h ago · YT best: VideoFromSpace 2.7M in 43.5h · [news](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMDliSmhXa3B2T2NZSUJFRXNiNmVXM0tkRS1CVTRNZzA4dTFlZW1rRmNycmpjbFJ2a0wzb2xGR3RhbTFvcUQtWnkwZEcyUS1fM2FhVVhJWTNBYUFXZW44QWI1Y3dmcVdjQTRUMFh4RG5qLXl4ZHBQWmZsMlppQTVLQnJfVTJ0M1lVRGdVeGdNOE52NkNSVjZudFpDU1dLdTJ5d09qWC1Kbml2MlFYNTdZRk5ZSmxVQUZQb1Yw?oc=5)
-- **70** 🇺🇸 🎥 **ISS emergency spacewalk** — Astronauts are conducting an emergency Christmas Eve spacewalk to repair a failed cooling system on the International Space Station.
-  - Angle: Astronauts perform emergency Christmas Eve spacewalk to fix ISS cooling system · Show: live spacewalk feed · Next: ISS cooling system repair completion
-  - 37 outlets · first report 46 h ago · [news](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNlBzcTIzSDJrT2ZySVhpb3dhWTRORGNTODU4VjhOZkhqSHdtX2duOFhMY09aQjhUaEE3RlpydHQ1WmdLLXk4RG1YczFKY0lVLV9URUZiMGQ0V1VEY01KcDlIRTFoQWRXNVBVdzhzRlFlRjAyT2hzSGtaNFp2aFhEMUtyNVU1V0VrRFNNT1RET3pGNWwtalBqQ0ZNR2doa2E2SDl4Z1lYdlhGVW9uUUJyUjlmT3NEQWFD?oc=5)
 - **54** 🇺🇸 📹 **Curiosity rover record** — NASA's Curiosity rover has become the longest-operating surface mission on Mars, surpassing 5,112 sols.
   - Angle: NASA's Curiosity rover sets new Mars longevity record · Show: rover selfie
   - 18 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMid0FVX3lxTE1ndVQtaFNnWTVWMUQxRDkzMl83aU5ERWJZNTNXSjBvYlkyaFA1WW5Cd3ZESk14LVJqbXlLNVFVMkd2MkxZbGNDYzFJUldrRnpYWFdxQngyOGZXbDF6ejBPVUp6amdMV2xVSDFXckloOG9fdU9QZ2xv?oc=5)
