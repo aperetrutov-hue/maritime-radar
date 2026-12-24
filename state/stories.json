@@ -10141,42 +10141,6 @@
   "topic": "Missing boat Dominican Republic",
   "us": true
  },
- "dong-fang-offshore-sov-sea-trials": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -45,
-  "first_seen": "2026-12-15T11:10:40+00:00",
-  "headlines": [
-   "Dong Fang Offshore's New SOV Starts Sea Trials Ahead of January Delivery",
-   "Dong Fang Offshore's new SOV begins sea trials"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-17T07:05:44+00:00",
-  "latest": {
-   "link": "https://www.bairdmaritime.com/offshore/offshore-support-maintenance/orient-innovator-begins-sea-trials",
-   "published": "2026-12-17T06:42:46+00:00",
-   "title": "Dong Fang Offshore's new SOV begins sea trials"
-  },
-  "link": "https://www.bairdmaritime.com/offshore/offshore-support-maintenance/orient-innovator-begins-sea-trials",
-  "names": [],
-  "one_line": "Dong Fang Offshore's new service operation vessel has begun sea trials for Taiwanese wind farm operations.",
-  "recent": [
-   {
-    "published": "2026-12-17T06:42:46+00:00",
-    "source": "Baird Maritime",
-    "trade": true
-   }
-  ],
-  "score": 20,
-  "sources": [
-   "MarineLink",
-   "Baird Maritime"
-  ],
-  "title": "Dong Fang Offshore's new SOV begins sea trials",
-  "topic": "Dong Fang Offshore SOV sea trials",
-  "us": false
- },
  "dooley-family-anniversary": {
   "alerted": null,
   "big_sent": false,
@@ -13946,35 +13910,42 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-24T05:32:48+00:00",
-  "brk_score": 25,
+  "brk_at": "2026-12-24T07:10:11+00:00",
+  "brk_score": 45,
   "eff": 25,
   "first_seen": "2026-12-24T05:32:48+00:00",
   "headlines": [
-   "Jackknifed semi blocks highway"
+   "Jackknifed semi blocks highway",
+   "WATCH VIRAL VIDEO: Gas Tanker Erupts Into Massive Fire After Truck Crashes Into It on Mathura-Gwalior Highway, Two Drivers Injured as Flames Bring Traffic to a Halt!"
   ],
   "hot": null,
-  "last_seen": "2026-12-24T05:32:48+00:00",
+  "last_seen": "2026-12-24T07:10:11+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZVprLTNTM1AtMF9qWXNwekJSN1pGNldFMDBLaUVzdDFxd2lRa0xKSTlKTXdYaTFYYnFIS0l5TTFaY3BPYU96RnAtUHAwbXllbjI2QzZLclM5UXE4U0djbVZxSUdXTVVGaFhHeVkyNTJFbmpDbzh3OEZRQTRYcmgwX3R0M3N3RXlNcVFRd0RoSGtsMEh2clNpVDBRc3hMbDhhY3ZQQ3dKYw?oc=5",
-   "published": "2026-12-24T00:08:52+00:00",
-   "title": "Jackknifed semi blocks highway"
+   "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNdER0YWV4ZUJlZjVReTdVRW11a2dkV0c0RGNhaWI3dzdxYWdSU2s4bEVtUllVd0l4UFJLOEJMTXlPM1Y4Y1ZRMmVCUjlZZW51QVhjRzlEV1g3UUJWVVNLRkZBWk1Bdkl0QzJpemxyb19tbjAtaE9VU1VUd3JUU241dmhrb21BVVVjYWVETGcxbTFWNUMzNUtNUFNIbF8tVjNBejVIQVBaVkQ0STJERzFhNExLcWpvbnVWU0daY1c5NVZzZE1CWDdrNE5rX2NIMVZHa0VTNFd1MnltU1J5ZXd3eEpwTGVpQlhSaFUtNkxPamUzOW9tdC05WEV2M2c5VmVPU0xydTk5Tlk0S1lEUjc3RmFRMGFFRlRfekZZUzhBNXlXdGlfVGRjNjU2dUl0Y2hNc2J4dg?oc=5",
+   "published": "2026-12-24T06:20:42+00:00",
+   "title": "WATCH VIRAL VIDEO: Gas Tanker Erupts Into Massive Fire After Truck Crashes Into It on Mathura-Gwalior Highway, Two Drivers Injured as Flames Bring Traffic to a Halt!"
   },
-  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZVprLTNTM1AtMF9qWXNwekJSN1pGNldFMDBLaUVzdDFxd2lRa0xKSTlKTXdYaTFYYnFIS0l5TTFaY3BPYU96RnAtUHAwbXllbjI2QzZLclM5UXE4U0djbVZxSUdXTVVGaFhHeVkyNTJFbmpDbzh3OEZRQTRYcmgwX3R0M3N3RXlNcVFRd0RoSGtsMEh2clNpVDBRc3hMbDhhY3ZQQ3dKYw?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNdER0YWV4ZUJlZjVReTdVRW11a2dkV0c0RGNhaWI3dzdxYWdSU2s4bEVtUllVd0l4UFJLOEJMTXlPM1Y4Y1ZRMmVCUjlZZW51QVhjRzlEV1g3UUJWVVNLRkZBWk1Bdkl0QzJpemxyb19tbjAtaE9VU1VUd3JUU241dmhrb21BVVVjYWVETGcxbTFWNUMzNUtNUFNIbF8tVjNBejVIQVBaVkQ0STJERzFhNExLcWpvbnVWU0daY1c5NVZzZE1CWDdrNE5rX2NIMVZHa0VTNFd1MnltU1J5ZXd3eEpwTGVpQlhSaFUtNkxPamUzOW9tdC05WEV2M2c5VmVPU0xydTk5Tlk0S1lEUjc3RmFRMGFFRlRfekZZUzhBNXlXdGlfVGRjNjU2dUl0Y2hNc2J4dg?oc=5",
   "names": [],
-  "one_line": "A jackknifed semi-truck is blocking a highway.",
+  "one_line": "A gas tanker truck erupted into flames following a collision on the Mathura-Gwalior highway.",
   "recent": [
    {
     "published": "2026-12-24T00:08:52+00:00",
     "source": "NewsBreak: Local News & Alerts",
     "trade": false
+   },
+   {
+    "published": "2026-12-24T06:20:42+00:00",
+    "source": "The Sunday Guardian",
+    "trade": false
    }
   ],
-  "score": 25,
+  "score": 45,
   "sources": [
-   "NewsBreak: Local News & Alerts"
+   "NewsBreak: Local News & Alerts",
+   "The Sunday Guardian"
   ],
-  "title": "Jackknifed semi blocks highway",
+  "title": "WATCH VIRAL VIDEO: Gas Tanker Erupts Into Massive Fire After Truck Crashes Into It on Mathura-Gwalior Highway, Two Drivers Injured as Flames Bring Traffic to a Halt!",
   "topic": "Highway accident",
   "us": true
  },
@@ -28569,12 +28540,12 @@
   "yt": [
    {
     "channel": "Historic Travels",
-    "hours": 133,
+    "hours": 134,
     "id": "eAcQJQ-IhaM",
     "published": "2026-12-18T16:54:45+00:00",
     "ratio": 2.3,
     "title": "THEY GOT INSIDE BRITANNIC WRECK (complete series)",
-    "views": 82987
+    "views": 83026
    }
   ]
  },
@@ -34405,12 +34376,12 @@
   "yt": [
    {
     "channel": "Final Berth",
-    "hours": 223,
+    "hours": 224,
     "id": "0FEbpcfV0d4",
     "published": "2026-12-14T22:45:28+00:00",
     "ratio": 3.3,
     "title": "How Did USS Batfish End Up This Far Inland?",
-    "views": 53182
+    "views": 53285
    }
   ]
  },
@@ -36591,12 +36562,12 @@
   "yt": [
    {
     "channel": "Embrace Today",
-    "hours": 161,
+    "hours": 162,
     "id": "5QwCRAbR-Oc",
     "published": "2026-12-17T13:00:22+00:00",
     "ratio": 2.5,
     "title": "Cruise Casual Goes to Far! Cruise News",
-    "views": 70075
+    "views": 70142
    }
   ]
  },
@@ -36644,12 +36615,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 88,
+    "hours": 89,
     "id": "47a6wDfNC_M",
     "published": "2026-12-20T14:00:06+00:00",
     "ratio": 1.1,
     "title": "Most Incredible Cruise Ship Videos Ever Captured in 2026, Ep 14",
-    "views": 70704
+    "views": 70783
    }
   ]
  },
@@ -36724,7 +36695,7 @@
    },
    {
     "channel": "Unreal Zone",
-    "hours": 184,
+    "hours": 185,
     "id": "en050LEYOZw",
     "published": "2026-12-16T14:00:03+00:00",
     "ratio": 1.4,
@@ -36782,12 +36753,12 @@
    },
    {
     "channel": "Unreal Zone",
-    "hours": 136,
+    "hours": 137,
     "id": "iccmuTyekGc",
     "published": "2026-12-18T14:00:14+00:00",
     "ratio": 1.8,
     "title": "Idiots in Boats Caught on Camera | Ep. 34 (Best of 2026)",
-    "views": 115390
+    "views": 115564
    },
    {
     "channel": "Unreal Zone",
@@ -36825,12 +36796,12 @@
   "yt": [
    {
     "channel": "Shaft Alley",
-    "hours": 104,
+    "hours": 105,
     "id": "reGApIzZ6fg",
     "published": "2026-12-19T22:00:10+00:00",
     "ratio": 3.1,
     "title": "John Wayne's Yacht Was a World War II Minesweeper — Is She Still Sailing?",
-    "views": 144998
+    "views": 145239
    }
   ]
  },
@@ -36856,12 +36827,12 @@
   "yt": [
    {
     "channel": "Maritime Ledger",
-    "hours": 170,
+    "hours": 171,
     "id": "Xpl3qJgNr1s",
     "published": "2026-12-17T04:00:34+00:00",
     "ratio": 10.5,
     "title": "How Philippines Built a Fishing Powerhouse (without anyone noticing)",
-    "views": 45055
+    "views": 45097
    }
   ]
  },
@@ -36887,12 +36858,12 @@
   "yt": [
    {
     "channel": "Cruise News Today",
-    "hours": 161,
+    "hours": 162,
     "id": "62UmQnIcGLE",
     "published": "2026-12-17T12:29:20+00:00",
     "ratio": 1.8,
     "title": "Royal Caribbean Cracks Down on Cruise Passengers",
-    "views": 76713
+    "views": 76742
    }
   ]
  },
@@ -36967,14 +36938,15 @@
   "headlines": [
    "World: Death toll in Zimbabwe ferry capsizing rises to 68",
    "Police seek help to identify Kariba ferry victim",
-   "Teenage Kariba ferry victim with \"Kiss Me\" tattoo on thigh still unidentified four months on"
+   "Teenage Kariba ferry victim with \"Kiss Me\" tattoo on thigh still unidentified four months on",
+   "ZRP seeks help in identifying 17-year-old Kariba ferry disaster victim"
   ],
   "hot": "zimbabwe-ferry-capsizing",
-  "last_seen": "2026-12-24T06:50:29+00:00",
+  "last_seen": "2026-12-24T07:10:11+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdFNjWmlEMWt6aWF4Sk9Yejl2UjhkMHdWcDJwX2s5X1RLM01UZTlqaWdaQ3QtdDg5d1VEVXBZbHJxY2lpQlphUVVzZEFUZHlKY1h1bjB4MkRiaEt3bG1fX2xKTzdoWU5jRW44Z056S0NfWnZrYU5wMjg4TVUySFFoTmNnZlNYRzlhZ01Bb2ZscTNZTG54RXpYVUlidWd5anJVb2YxN2sxem1jSnhvWEw0a1FxZS1SU0tFOVpsRGtic0FYZGZjRGhxWA?oc=5",
-   "published": "2026-12-24T06:37:29+00:00",
-   "title": "Teenage Kariba ferry victim with \"Kiss Me\" tattoo on thigh still unidentified four months on"
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWkhIRzVXTkhPLXZFWUQ4RDh2RXFWWVFXOXBNOXpqVUdNZlZqcUo4NEh6NFdQQlh2VVZlUU9UMWI1NTlsWlltQ2Nhdzg2cUZSMHpvaDZfNHhjanRkeTloLXp3dzVpMWU0U0Ftc203MHQ4Z0UxZnhhOU8tUUc2WC1UM0wzR2tiVl9qaVA0aGJYWXRXeVVYQ2FTWnRzT0RUWG5h?oc=5",
+   "published": "2026-12-24T07:03:15+00:00",
+   "title": "ZRP seeks help in identifying 17-year-old Kariba ferry disaster victim"
   },
   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMmJZQmFZTDVKVDluVXpkYVA5aTRTRmZ1NnhZTHZMNTBJdGItLTBiaktNLXVSRFNmZmFRcmtreXVVSW5malI4OWR5T0E5dUFrYjJocGhkdnV6ZUlFb1dTbkVLNnBXM25lWjJYYU5NNHJhaGFIdE1rbTdGRXdMTzcyTUpNUl9zSVdzU2ZteC1OdmRTeUNDQmNzRHhkOXgyZnkybi1IcW9ZMA?oc=5",
   "names": [],
@@ -36989,13 +36961,19 @@
     "published": "2026-12-24T06:37:29+00:00",
     "source": "Pindula News",
     "trade": false
+   },
+   {
+    "published": "2026-12-24T07:03:15+00:00",
+    "source": "3-mob.com",
+    "trade": false
    }
   ],
   "score": 75,
   "sources": [
    "NewVision.co.ug",
    "Herald.co.zw",
-   "Pindula News"
+   "Pindula News",
+   "3-mob.com"
   ],
   "title": "World: Death toll in Zimbabwe ferry capsizing rises to 68",
   "topic": "Zimbabwe ferry disaster",

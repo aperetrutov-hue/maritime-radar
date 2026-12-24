@@ -1,5 +1,5 @@
 {
- "ai_calls": 94,
+ "ai_calls": 98,
  "alerts": [],
  "blocked": [
   {
@@ -708,6 +708,20 @@
    "score": 25,
    "story": "uk-sub-recycling",
    "title": "Babcock Completes First UK Nuclear Submarine Dismantling at Rosyth",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "zimbabwe-ferry-capsizing",
+   "title": "ZRP seeks help in identifying 17-year-old Kariba ferry disaster victim",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "highway-accident",
+   "title": "WATCH VIRAL VIDEO: Gas Tanker Erupts Into Massive Fire After Truck Crashes Into It on Mathura-Gwalior Highway, Two Drivers Injured as Flames Bring Traffic to a Halt!",
    "us": false
   }
  ],
