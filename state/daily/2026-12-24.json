@@ -1,5 +1,5 @@
 {
- "ai_calls": 86,
+ "ai_calls": 92,
  "alerts": [],
  "blocked": [
   {
@@ -628,6 +628,27 @@
    "score": 0,
    "story": "cavorite-x7-aircraft",
    "title": "Cavorite X7 hides its lift fans to fly like a plane",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "shasta-county-dui-crash-trial",
+   "title": "Trial set Dec. 29 for Shasta County man charged in fatal DUI crash on Balls Ferry Road",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "everglades-boat-capsizing",
+   "title": "Boat Capsizes In Florida Everglades, First Responders Pull Two Boaters Ashore",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "screen-space-best-films-2026",
+   "title": "The SCREEN-SPACE Best Films of 2026",
    "us": false
   }
  ],
