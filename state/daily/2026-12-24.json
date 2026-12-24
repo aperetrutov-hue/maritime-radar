@@ -1,5 +1,5 @@
 {
- "ai_calls": 237,
+ "ai_calls": 238,
  "alerts": [],
  "blocked": [
   {
@@ -241,6 +241,11 @@
    "conf": 95,
    "reason": "Attack on a commercial vessel in a high-risk maritime zone.",
    "title": "Sonowal Says Projectile Hit Tanker Off Oman, Leaving Two Indian Seafarers Missing: how 15 outlets framed it"
+  },
+  {
+   "conf": 80,
+   "reason": "Naval presence in conflict-prone Indian Ocean region",
+   "title": "A New Wave of Naval Soft Power in the Western Indian Ocean"
   }
  ],
  "items": [
@@ -1691,6 +1696,34 @@
    "score": 50,
    "story": "mv-filipinas-jagna-grounding-leyte",
    "title": "Marina fines Cokaliong Shipping Lines P130,000",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "schooner-roseway-water-ingress",
+   "title": "Historic schooner Roseway relocates to Rockland ahead of storm",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "revolutionary-war-maritime-history",
+   "title": "How a Regiment of Massachusetts Sailors Saved the American Revolution Twice: A Christmas Story",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "capsized-diesel-tanker-cartagena",
+   "title": "Removal of Diesel Cargo From Capsized Tanker Med Emre Completed",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "unknown-person-profile",
+   "title": "Rachel Vickers-Price",
    "us": false
   }
  ],
