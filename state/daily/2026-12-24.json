@@ -1,5 +1,5 @@
 {
- "ai_calls": 146,
+ "ai_calls": 147,
  "alerts": [],
  "blocked": [
   {
@@ -901,6 +901,41 @@
    "score": 30,
    "story": "maritime-safety-lessons",
    "title": "Lessons learned: Time off watch does not guarantee adequate rest",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "india-mine-blast",
+   "title": "NHRC Issues Notices Over Chinakuri Mine Tragedy, Seeks Reports",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "christmas-eve-storm-prep",
+   "title": "Heavy Rain in Dothan",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "highway-accident",
+   "title": "Car hits light pole at highway intersection, Anoka MN",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "local-crime-tacoma",
+   "title": "Two Stolen Motorcycles Recovered, Two Arrested In Kokrajhar",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "cruise-passenger-health-monitoring",
+   "title": "100 Selfies, Zero Sleep: A Day in the Life of Carnival’s Star Cruise Director",
    "us": true
   }
  ],
