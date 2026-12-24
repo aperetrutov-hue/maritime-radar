@@ -1,5 +1,5 @@
 {
- "ai_calls": 271,
+ "ai_calls": 272,
  "alerts": [],
  "blocked": [
   {
@@ -1922,6 +1922,55 @@
    "score": 45,
    "story": "greek-wreck-archaeology",
    "title": "World’s Oldest Shipwreck Discovered",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "victoria-wildlife-2026",
+   "title": "VIDEO: Orcas, humpbacks, pelicans headline Greater Victoria’s wild 2026",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "dire-wolf-revival",
+   "title": "Video: Did This Company Really Revive the Dire Wolf?",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "galeb-museum-opening",
+   "title": "Galeb opens as a museum: restoration cost exceeded 17 million euros",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "black-rhino-wreck-removal",
+   "title": "Black Rhino Wreck Reaches Final Phase as Transport Minister Inspects Douala Port Clearance",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "msc-elsa-3-crew-release",
+   "title": "MSC Releases Captain and Chief Engineer of MSC Elsa 3",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "mn-weather-storm",
+   "title": "MN weather: Blowing and drifting snow Thursday",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "philippines-boat-rescue-dec-2026",
+   "title": "5 fishers saved by foreign ship after boat sinks",
    "us": false
   }
  ],
