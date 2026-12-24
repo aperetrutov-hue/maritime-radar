@@ -1,4 +1,4 @@
-# News board — Thu 24 Dec 15:01 Vilnius
+# News board — Thu 24 Dec 15:30 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -11,10 +11,10 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 22 outlets · first report 43 h ago · [news](https://news.google.com/rss/articles/CBMimgFBVV95cUxQUWFsVHBtMlFIZEhGNTdrMTZ1R0N3dUdSXzVNWTZWSlFuSFRQVHB4Tk5QNnBJRmI5Q3U0SHBMcU9seGZ3UHVYdnNvYVM5NzZ5UTJnaDZ5eld3MlR4MzR3bEdpTVRTYWlsUDRxNmJvNldUQmVGVGltcHBIQUhqZXoxT2VVY0hFXzF0RkR0eF9jaDBXRVJHMzYxbTZn?oc=5)
 - **45** 🇺🇸 **Product recalls** — Organicgirl baby spring mix and Owlet baby monitor cables have been recalled due to health and safety risks.
   - Angle: Salad and baby monitor recalls issued · Show: salad packaging
-  - 6 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMitAFBVV95cUxPdkNickhxUDUxbzlYMTBqWFZ3ZWtBdnBnTE5SaVVyTWdBWVEyMkpyak9EUHcwRElSeGR6RV9MSUo4MnN6YV9WNFVOM1V0NHJyNEJ6LVk2cUlTZUVBRE9EX1B5V0M3eFc3R2drRmlTU3VOeTl2OVVRRUVNZ2VUOEdPM1ZvUHRvY3B5czQ4cENjWVMwU1NTNHU2cUx4SFljWmVleVRwcDFYWlRlN2ZkdF9Dc3FCY1A?oc=5)
+  - 6 outlets · first report 37 h ago · [news](https://news.google.com/rss/articles/CBMitAFBVV95cUxPdkNickhxUDUxbzlYMTBqWFZ3ZWtBdnBnTE5SaVVyTWdBWVEyMkpyak9EUHcwRElSeGR6RV9MSUo4MnN6YV9WNFVOM1V0NHJyNEJ6LVk2cUlTZUVBRE9EX1B5V0M3eFc3R2drRmlTU3VOeTl2OVVRRUVNZ2VUOEdPM1ZvUHRvY3B5czQ4cENjWVMwU1NTNHU2cUx4SFljWmVleVRwcDFYWlRlN2ZkdF9Dc3FCY1A?oc=5)
 - **45** 🇺🇸 **pennsylvania-measles-outbreak** — 
   - Angle: Pennsylvania Measles Outbreak Surpasses 2,000 Confirmed Cases · Show: health official briefing · Next: state health department update
-  - 4 outlets · first report 21 h ago · [news](https://news.google.com/rss/articles/CBMipgFBVV95cUxQRzlvdkY1WS12MEJoZUx3MVA2ZXlVbmRGWVd3MUp6dVNUV0l6MTAyTmNDRVhIR0FfUzFLa0ZFS0RFRTZEWjVXTGV6LUFzVnJDeGxaNmlUUklLS1V4Ym5lNFR5MXlQSEc4d2M4amxZRkJBREdINDdxR3h2aHRyS3k4dkZHUDVyWlNUVWJGaWxRRUpiMmhLMlVyUjQ3QnFRdDI3WkR1U3FR0gGrAUFVX3lxTE9rZEtzTTdpOVkwMjRMYzI0V1VydHFJWHg3Z3dXT1BCSWVBYnpUaVJCa2FieEZ0SDNfR3lFYXp2eTgtRFNLY1U5WllNQVlfdkQ5S1pGUUlFUWl4RXg5MzFXeFRDOWdnOHdDSkVyYnBnQzA5NGZnZEY1NlhSVTVTNjdCa2JFMDBJOTNRZUxMRjNFYTkyWDNDUU04TzN4UE4xdmdKV3Y0LU5sTHR0cw?oc=5)
+  - 4 outlets · first report 22 h ago · [news](https://news.google.com/rss/articles/CBMipgFBVV95cUxQRzlvdkY1WS12MEJoZUx3MVA2ZXlVbmRGWVd3MUp6dVNUV0l6MTAyTmNDRVhIR0FfUzFLa0ZFS0RFRTZEWjVXTGV6LUFzVnJDeGxaNmlUUklLS1V4Ym5lNFR5MXlQSEc4d2M4amxZRkJBREdINDdxR3h2aHRyS3k4dkZHUDVyWlNUVWJGaWxRRUpiMmhLMlVyUjQ3QnFRdDI3WkR1U3FR0gGrAUFVX3lxTE9rZEtzTTdpOVkwMjRMYzI0V1VydHFJWHg3Z3dXT1BCSWVBYnpUaVJCa2FieEZ0SDNfR3lFYXp2eTgtRFNLY1U5WllNQVlfdkQ5S1pGUUlFUWl4RXg5MzFXeFRDOWdnOHdDSkVyYnBnQzA5NGZnZEY1NlhSVTVTNjdCa2JFMDBJOTNRZUxMRjNFYTkyWDNDUU04TzN4UE4xdmdKV3Y0LU5sTHR0cw?oc=5)
 - **43** 🇺🇸 **New York measles outbreak** — The measles outbreak in New York has now surpassed 500 confirmed cases.
   - Angle: New York measles cases surpass 500 · Show: none
   - 3 outlets · first report 43 h ago · [news](https://news.google.com/rss/articles/CBMirgFBVV95cUxPejhqM1lnT3d4VEdKV1dQNnUtR3Jkdk9lZEhlYzdSTTRKTmNnc1ppU2U3MXNpb0FkTmdFMEdqRkRnV2RXa2JnUGFNR1BSQjRYblM4d3NmM19ubF9PWmxEWHpfTmxGYUcxYXBqZTY5QkF2OHFUVVlsZFp4UWgtYWZDVlBOYm4zR3RQa0ZtUUlQaHctajBkdWZSaWtNOWR3YnVyeElTZ2QyZWJ2MTNzSHc?oc=5)

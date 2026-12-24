@@ -1,5 +1,5 @@
 {
- "ai_calls": 169,
+ "ai_calls": 175,
  "alerts": [],
  "blocked": [
   {
@@ -156,6 +156,11 @@
    "conf": 100,
    "reason": "Military strike on a commercial vessel.",
    "title": "Indian Ship Desh Mahima Rescues 13 Seafarers From Cargo Ship Disabled By US Forces"
+  },
+  {
+   "conf": 95,
+   "reason": "Drone attack on a ship in the Black Sea region linked to ongoing Russia-Ukraine conflict tensions.",
+   "title": "Drone sinks ship off Bulgaria, as fears grow about hybrid attacks by Russia"
   }
  ],
  "items": [
@@ -1236,6 +1241,13 @@
    "story": "uk-sub-recycling",
    "title": "UK Becomes First To Fully Dismantle Reactor Compartment Of An Operational Nuclear Submarine",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "mq-25a-flight-test",
+   "title": "World's First Carrier-Based Unmanned Aircraft MQ-25A Flies 875 Miles Nonstop To US Navy Test Base",
+   "us": true
   }
  ],
  "morning_sent": true,
