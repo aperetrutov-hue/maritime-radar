@@ -4920,35 +4920,36 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-19T23:46:53+00:00",
-  "brk_score": 70,
+  "brk_at": "2026-12-24T15:27:59+00:00",
+  "brk_score": 75,
   "eff": 32,
   "first_seen": "2026-12-19T23:46:53+00:00",
   "headlines": [
-   "10 sailors rescued after a ship ran aground in Istanbul"
+   "10 sailors rescued after a ship ran aground in Istanbul",
+   "Snowfall in Istanbul: ship runs aground amid bad weather"
   ],
   "hot": "cargo-ship-aground-istanbul",
-  "last_seen": "2026-12-19T23:46:53+00:00",
+  "last_seen": "2026-12-24T15:27:59+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSEQzZWtrZG1pVTM0VHMzbUFWbE16bkd3ZWU4M0t2Ym45dXd4VlN5SlY3aDkyaklNNHpFcGJXT1JTa1NMSnNSbUZhUk1GUHV1UzJDemM2YlJjVUJBdko5WXZ5ODVTRUFkSTFIcWFyb2lxM2ZObW13NWdmUHJtOGM3VjJYVGFTS3o0MVdMbVc2SkNqSXVMZ0l3b0NXWHZLQ1l5elJoS05SMmk?oc=5",
-   "published": "2026-12-19T14:23:15+00:00",
-   "title": "10 sailors rescued after a ship ran aground in Istanbul"
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNXJhV3Mtd1VMTl9rMnJjZENyUUZ3bzRkMmZ2ZmZwZ2p2YUlLYUE4by15eWVIeVNtMlY5QXh6QkZTWDFWY3VPTjQ4NFNDam9VRnVialVzZXJyZDhuVEllVnlsc21NT3d6cEhiQ2RmSEdPTXBBLXpHQnpscWlRcE5pS1lmTW5OOTRhazdwZXM5UQ?oc=5",
+   "published": "2026-12-24T13:55:01+00:00",
+   "title": "Snowfall in Istanbul: ship runs aground amid bad weather"
   },
-  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSEQzZWtrZG1pVTM0VHMzbUFWbE16bkd3ZWU4M0t2Ym45dXd4VlN5SlY3aDkyaklNNHpFcGJXT1JTa1NMSnNSbUZhUk1GUHV1UzJDemM2YlJjVUJBdko5WXZ5ODVTRUFkSTFIcWFyb2lxM2ZObW13NWdmUHJtOGM3VjJYVGFTS3o0MVdMbVc2SkNqSXVMZ0l3b0NXWHZLQ1l5elJoS05SMmk?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNXJhV3Mtd1VMTl9rMnJjZENyUUZ3bzRkMmZ2ZmZwZ2p2YUlLYUE4by15eWVIeVNtMlY5QXh6QkZTWDFWY3VPTjQ4NFNDam9VRnVialVzZXJyZDhuVEllVnlsc21NT3d6cEhiQ2RmSEdPTXBBLXpHQnpscWlRcE5pS1lmTW5OOTRhazdwZXM5UQ?oc=5",
   "names": [],
-  "one_line": "Ten sailors were rescued after a merchant ship ran aground off Istanbul.",
+  "one_line": "A cargo ship has run aground in Istanbul due to heavy snowfall and bad weather.",
   "recent": [
    {
-    "published": "2026-12-19T14:23:15+00:00",
+    "published": "2026-12-24T13:55:01+00:00",
     "source": "Hispanatolia",
     "trade": false
    }
   ],
-  "score": 70,
+  "score": 75,
   "sources": [
    "Hispanatolia"
   ],
-  "title": "10 sailors rescued after a ship ran aground in Istanbul",
+  "title": "Snowfall in Istanbul: ship runs aground amid bad weather",
   "topic": "Cargo ship aground off Istanbul",
   "us": false
  },
@@ -5893,6 +5894,41 @@
   "topic": "Chilly Saturday weather forecast",
   "us": true
  },
+ "china-coast-guard-rescue": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-24T15:27:59+00:00",
+  "brk_score": 55,
+  "first_seen": "2026-12-24T15:27:59+00:00",
+  "headlines": [
+   "China Coast Guard rescues 4 Malaysian sailors in waters near Huangyan Dao"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-24T15:27:59+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNlpNOC1fbFBMMFZ2b0dPa1F5WjZyNDBYRVRvZkFVZ3IySFpIMUtsODJMMmFUSGM0b3huSFJ6WHFCVmpXZmZSZWdtcjVQUGl3Qy1IOGdUVU9PNERUM1F4Y25qYkZhUzVkX3FDSnFnRVdMSk1mRlBtZ0VTbW5Rc2FXWEtqS0JPbVY5WVpmem4yaVdXblh4eHM3RWZlY2VoUUVncFo1bmF3bXl6ODRVLVlUMlVQTWJ0d1NwRl8wTW1nRDZpRlNYR045Z0dB?oc=5",
+   "published": "2026-12-24T14:23:03+00:00",
+   "title": "China Coast Guard rescues 4 Malaysian sailors in waters near Huangyan Dao"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNlpNOC1fbFBMMFZ2b0dPa1F5WjZyNDBYRVRvZkFVZ3IySFpIMUtsODJMMmFUSGM0b3huSFJ6WHFCVmpXZmZSZWdtcjVQUGl3Qy1IOGdUVU9PNERUM1F4Y25qYkZhUzVkX3FDSnFnRVdMSk1mRlBtZ0VTbW5Rc2FXWEtqS0JPbVY5WVpmem4yaVdXblh4eHM3RWZlY2VoUUVncFo1bmF3bXl6ODRVLVlUMlVQTWJ0d1NwRl8wTW1nRDZpRlNYR045Z0dB?oc=5",
+  "names": [],
+  "one_line": "The China Coast Guard rescued four Malaysian sailors near Huangyan Dao.",
+  "recent": [
+   {
+    "published": "2026-12-24T14:23:03+00:00",
+    "source": "CGTN",
+    "trade": false
+   }
+  ],
+  "score": 55,
+  "sources": [
+   "CGTN"
+  ],
+  "title": "China Coast Guard rescues 4 Malaysian sailors in waters near Huangyan Dao",
+  "topic": "Coast Guard rescue",
+  "us": false
+ },
  "china-deep-submersible-tests": {
   "alerted": null,
   "big_sent": false,
@@ -6062,15 +6098,15 @@
   "eff": 60,
   "first_seen": "2026-12-23T05:16:40+00:00",
   "headlines": [
-   "Long queues at Dover after French IT system ‘outage’ amid Christmas getaway rush",
    "Storms threaten holiday travel",
    "Multiple rounds of rain + potential severe storms are expected now through Wednesday evening!",
    "Heavy Rain in Dothan",
    "Riverhead supervisor declares state of emergency ahead of Christmas Eve storm; on-street parking banned",
-   "Christmas Eve Storm Forces Cancellation of Johnson’s Ferry Skirmish as Other Holiday Events Remain Scheduled"
+   "Christmas Eve Storm Forces Cancellation of Johnson’s Ferry Skirmish as Other Holiday Events Remain Scheduled",
+   "Columbia Public Works prepares for light snow with rented snowplows"
   ],
   "hot": null,
-  "last_seen": "2026-12-24T13:21:14+00:00",
+  "last_seen": "2026-12-24T15:27:59+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPd2tWcjJwRG1SSlJlcGhtT3QtTEVRTWd0VmZtOGRkMTg4UW8xTDZ1OFMzTXZrWVU5RXVWYnZnbXdlVHRFQ0dCZkg3VGJEaG82NzNTQWpFVXdOQTdLUDZLaF9KSUVxdjNLRlVVaS1MN0xyTWk3UXpwc193SnNqWV9BMlFSX3dEczBnVHRsU3kwUXF5LVM0X0E5QnVleVl6R1Z6aWFCWFZ0WGRkU1hxaVAta2tRVlVheXk1dlJydUtkNndfUkNPYmd4d0hkN3p1WkFndXNPQUE3eE0?oc=5",
    "published": "2026-12-24T04:10:50+00:00",
@@ -8404,6 +8440,41 @@
   "title": "Huge new Southampton cruise ship among nine launches worldwide in 2027",
   "topic": "New cruise ship launches",
   "us": true
+ },
+ "cruise-ship-wave-strike": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-24T15:27:59+00:00",
+  "brk_score": 85,
+  "first_seen": "2026-12-24T15:27:59+00:00",
+  "headlines": [
+   "Moment giant wave smashes into cruise ship off Taiwan"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-24T15:27:59+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRVFjZVBmLXQwYmNSUjlITWxiX2ZUY3hOTmxyckM2cjVENFVwTVpCcWhMeDBibXM4TlU5bmR1WE9ZWVZ6WWc4MFVrUlZ2V0FqTnc2OUZsYlNaWHAxQTk4YmVmbjlCUlJfa1ZGWTVDeWJKMTNSVkZWa3RQeVZVamF1cXJ3QWhWUUZXQzlqVU9WdWFtRVVBRHk3NzBVR0RGZk5iSXc?oc=5",
+   "published": "2026-12-24T15:21:44+00:00",
+   "title": "Moment giant wave smashes into cruise ship off Taiwan"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRVFjZVBmLXQwYmNSUjlITWxiX2ZUY3hOTmxyckM2cjVENFVwTVpCcWhMeDBibXM4TlU5bmR1WE9ZWVZ6WWc4MFVrUlZ2V0FqTnc2OUZsYlNaWHAxQTk4YmVmbjlCUlJfa1ZGWTVDeWJKMTNSVkZWa3RQeVZVamF1cXJ3QWhWUUZXQzlqVU9WdWFtRVVBRHk3NzBVR0RGZk5iSXc?oc=5",
+  "names": [],
+  "one_line": "Footage shows a massive wave striking a cruise ship off the coast of Taiwan.",
+  "recent": [
+   {
+    "published": "2026-12-24T15:21:44+00:00",
+    "source": "Daily Mail",
+    "trade": false
+   }
+  ],
+  "score": 85,
+  "sources": [
+   "Daily Mail"
+  ],
+  "title": "Moment giant wave smashes into cruise ship off Taiwan",
+  "topic": "Cruise ship wave strike",
+  "us": false
  },
  "crystal-palace-treasure-shipwreck": {
   "alerted": null,
@@ -11549,6 +11620,41 @@
   "topic": "French Navy cocaine seizure",
   "us": false
  },
+ "gabe-newell-leviathan-superyacht": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-24T15:27:59+00:00",
+  "headlines": [
+   "While Mark Zuckerberg is likely on diaper duty with baby Leo, his 75-strong superyacht crew is 8,500 miles away near Thailand's full moon party waters enjoying all the comforts of his $400M Launchpad superyacht and its support ship Wingman"
+  ],
+  "hot": "gabe-newell-leviathan-superyacht",
+  "last_seen": "2026-12-24T15:27:59+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZkhTRlczakNWSk5zNDE0b3ktNGhFMTVRTmVQT3VCdHBwTDhPRkZZMEkzYjYzUHU1RG44Sl9ra25RX1ZxN25KS2QwTGZYUXZCUEtqSFpOVXViSDVnajdOcngyR21sa0RpYUd6ZjFySXRmbnVXSHBoNnF5aWx6ZjIwV21lWXlCS1paQjVmZlRXSQ?oc=5",
+   "published": "2026-12-24T15:19:11+00:00",
+   "title": "While Mark Zuckerberg is likely on diaper duty with baby Leo, his 75-strong superyacht crew is 8,500 miles away near Thailand's full moon party waters enjoying all the comforts of his $400M Launchpad superyacht and its support ship Wingman"
+  },
+  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZkhTRlczakNWSk5zNDE0b3ktNGhFMTVRTmVQT3VCdHBwTDhPRkZZMEkzYjYzUHU1RG44Sl9ra25RX1ZxN25KS2QwTGZYUXZCUEtqSFpOVXViSDVnajdOcngyR21sa0RpYUd6ZjFySXRmbnVXSHBoNnF5aWx6ZjIwV21lWXlCS1paQjVmZlRXSQ?oc=5",
+  "names": [
+   "Mark Zuckerberg"
+  ],
+  "one_line": "Mark Zuckerberg's superyacht crew is spotted near Thailand.",
+  "recent": [
+   {
+    "published": "2026-12-24T15:19:11+00:00",
+    "source": "Luxurylaunches",
+    "trade": false
+   }
+  ],
+  "score": 40,
+  "sources": [
+   "Luxurylaunches"
+  ],
+  "title": "While Mark Zuckerberg is likely on diaper duty with baby Leo, his 75-strong superyacht crew is 8,500 miles away near Thailand's full moon party waters enjoying all the comforts of his $400M Launchpad superyacht and its support ship Wingman",
+  "topic": "Superyacht lifestyle",
+  "us": true
+ },
  "gabriel-house-fire-charges": {
   "alerted": null,
   "big_sent": false,
@@ -11625,13 +11731,14 @@
  "gas-pump-fire": {
   "alerted": null,
   "big_sent": false,
-  "breaking": false,
+  "breaking": true,
   "first_seen": "2026-12-24T14:19:36+00:00",
   "headlines": [
-   "Man Tased at Gas Pump Lights on Fire but End Up Alright"
+   "Man Tased at Gas Pump Lights on Fire but End Up Alright",
+   "Park recycling bin catches fire; Batteries believed cause"
   ],
   "hot": null,
-  "last_seen": "2026-12-24T14:19:36+00:00",
+  "last_seen": "2026-12-24T15:27:59+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYUM5Tl9yM1hPQTZNbnpGaFZPd1F1MzRFTFhvdmljMFh2X3UwZS05UVVrWVBuRHhxOTgzU3JfSDltNldlZE53WGwxTGN6QkI0Q1cwRy1TN0Z4ak9LQ2tPdmh6VE5SMEt4dHFlb0VnNFRBSUNPaG5scDZiVFJWenFXUzVTNDByNFYzYmJ4V0lqWWpVZ1IwbnJV?oc=5",
    "published": "2026-12-24T12:59:12+00:00",
@@ -11649,7 +11756,8 @@
   ],
   "score": 20,
   "sources": [
-   "Boston's ROCK 92.9"
+   "Boston's ROCK 92.9",
+   "NewsBreak: Local News & Alerts"
   ],
   "title": "Man Tased at Gas Pump Lights on Fire but End Up Alright",
   "topic": "Local fire accident",
@@ -14520,6 +14628,41 @@
   ],
   "title": "Connecticut State Police: Wallingford Man Arrested After Bizarre I-91 Crash",
   "topic": "Wallingford man arrested I-91 crash",
+  "us": true
+ },
+ "i-95-crash": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-24T15:27:59+00:00",
+  "brk_score": 30,
+  "first_seen": "2026-12-24T15:27:59+00:00",
+  "headlines": [
+   "2 suspects dead, trooper critically hurt after cargo theft investigation leads to crash on I-95 near Pennsylvania-Delaware border"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-24T15:27:59+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZGgycG9aWF9IbmNBRlc3V3dkMmRYbzZudXZZbjhHQzUtTEw0d20xRGdkVEdZMTF0R283SUZWX2ZIWlpVQVhmWXM3dW54TUNpWDJ5VEJCdHlJZ2g4Skd2N1lmTkRNTFBzTWlpVTQzeG41U1poVHBSbFM0T2pSU28zLTBvZmdvRkZZM01KSlR1MHQ3VFZzcTlCSXFuRmZGUElfbm5zOUNySdIBrAFBVV95cUxQMVlHZDFGdHVfUlVaM19FUFhNWUxEMXh1b3NkUDc4aDNCRzAzQ0txUEdRZWFvbTZMdVp3aXdnWmZVUndVYXp4UTNmeTMzMGtETEtvcFVnaVhfNmdmYkFSYlNCYVhLeVNzYlk2OHR0U1BhSzJBY2VkZjdwR0JDc0VIa3RMeURYY01YeXE1czRvZGw4NjBoVnpoVWoxV1NJNVVlcXVWb1BCQ1BxUEpF?oc=5",
+   "published": "2026-12-24T03:45:30+00:00",
+   "title": "2 suspects dead, trooper critically hurt after cargo theft investigation leads to crash on I-95 near Pennsylvania-Delaware border"
+  },
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZGgycG9aWF9IbmNBRlc3V3dkMmRYbzZudXZZbjhHQzUtTEw0d20xRGdkVEdZMTF0R283SUZWX2ZIWlpVQVhmWXM3dW54TUNpWDJ5VEJCdHlJZ2g4Skd2N1lmTkRNTFBzTWlpVTQzeG41U1poVHBSbFM0T2pSU28zLTBvZmdvRkZZM01KSlR1MHQ3VFZzcTlCSXFuRmZGUElfbm5zOUNySdIBrAFBVV95cUxQMVlHZDFGdHVfUlVaM19FUFhNWUxEMXh1b3NkUDc4aDNCRzAzQ0txUEdRZWFvbTZMdVp3aXdnWmZVUndVYXp4UTNmeTMzMGtETEtvcFVnaVhfNmdmYkFSYlNCYVhLeVNzYlk2OHR0U1BhSzJBY2VkZjdwR0JDc0VIa3RMeURYY01YeXE1czRvZGw4NjBoVnpoVWoxV1NJNVVlcXVWb1BCQ1BxUEpF?oc=5",
+  "names": [],
+  "one_line": "A cargo theft investigation led to a fatal crash on I-95.",
+  "recent": [
+   {
+    "published": "2026-12-24T03:45:30+00:00",
+    "source": "6abc Philadelphia",
+    "trade": false
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "6abc Philadelphia"
+  ],
+  "title": "2 suspects dead, trooper critically hurt after cargo theft investigation leads to crash on I-95 near Pennsylvania-Delaware border",
+  "topic": "Highway accident",
   "us": true
  },
  "i-95-route-10-overpass-damage": {
@@ -27931,19 +28074,19 @@
   "eff": 35,
   "first_seen": "2026-12-23T02:01:38+00:00",
   "headlines": [
-   "Russian yard to build two Ro-Ro barges under $8m contract",
    "VESSEL REVIEW | San Kiwa – New Zealand's Sanford acquires fish and feed transport workboat",
    "VESSEL REVIEW | BAP Chimbote & BAP Talara – Peruvian Navy landing craft with secondary emergency response functions",
    "Preliminary design review completed for Spanish Navy’s next two maritime action ships",
    "Indian Navy to commission indigenous diving support vessel ‘Nipun’ on Aug 31",
-   "Next-generation offshore patrol vessel ‘Shreyas’ launched at GRSE in Kolkata"
+   "Next-generation offshore patrol vessel ‘Shreyas’ launched at GRSE in Kolkata",
+   "SDHI to Build Four Methanol Ready Dry Cargo Vessels for Wilson ASA"
   ],
   "hot": null,
-  "last_seen": "2026-12-24T12:52:01+00:00",
+  "last_seen": "2026-12-24T15:27:59+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUUhadG9IZlVCWVNWRGpjOHkteHdEcnB1MVhWeDl0VzVpazBLeDNqekVYc0JpWTRseFdGZG9RdHl3dkxnLVhtcmhHWmRUY2lDMk0tbE5zX092NGRuclRLWUUwdkJIVl9ucWt4WGFXcEhqVjhFM2FaY3ppOHJOM0xuYm1UeDV0bmFaczY1eDZhQ1lway1hYzlzcEMyZ1lEVzBVaFE?oc=5",
-   "published": "2026-12-23T19:44:52+00:00",
-   "title": "Indian Navy to commission indigenous diving support vessel ‘Nipun’ on Aug 31"
+   "link": "https://www.marinelink.com/news/sdhi-build-four-methanol-ready-dry-cargo-545343",
+   "published": "2026-12-24T15:08:56+00:00",
+   "title": "SDHI to Build Four Methanol Ready Dry Cargo Vessels for Wilson ASA"
   },
   "link": "https://www.bairdmaritime.com/security/naval/naval-auxiliary-support/bap-chimbote-talara-vessel-review",
   "names": [
@@ -27955,11 +28098,18 @@
    "Shreyas"
   ],
   "one_line": "The Peruvian Navy has received two new landing craft designed for emergency response.",
-  "recent": [],
+  "recent": [
+   {
+    "published": "2026-12-24T15:08:56+00:00",
+    "source": "MarineLink",
+    "trade": true
+   }
+  ],
   "score": 35,
   "sources": [
    "Baird Maritime",
-   "DD News"
+   "DD News",
+   "MarineLink"
   ],
   "title": "VESSEL REVIEW | BAP Chimbote & BAP Talara – Peruvian Navy landing craft with secondary emergency response functions",
   "topic": "Chemical tanker launch",
@@ -29230,19 +29380,19 @@
   "eff": 99,
   "first_seen": "2026-12-03T03:30:43+00:00",
   "headlines": [
-   "With The Sinking Of The SS United States, Is The Ocean Liner Era Over?",
    "990-foot ocean liner sunk off Florida becomes world's largest artificial reef — and a living lab",
    "Record-holder SS United States goes underwater on Florida's Gulf Coast",
    "Eight Hours With the SS United States",
    "SS United States Dive 12-20-26",
-   "Woods Hole biologist Kirstin Meyer-Kaiser doubts the barnacles on the hull of the sunken SS United States can survive off Florida"
+   "Woods Hole biologist Kirstin Meyer-Kaiser doubts the barnacles on the hull of the sunken SS United States can survive off Florida",
+   "How marine life will colonize the SS United States"
   ],
   "hot": "ss-united-states-reef",
-  "last_seen": "2026-12-24T12:42:16+00:00",
+  "last_seen": "2026-12-24T15:27:59+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNajZSdlJON21zOHd1ckFvelhQMDdscXJVRHJvbmRHM3lrd2t1SGM4U0R2cTlZUnNTR2pkMzZPbzRmaW1yRkkzQzl0TTd0M2xnVHlBWXhGbzRoOGtFTXpnM202a3F4NG8wenVabmRPUEZFTFdSNC1tUEwwRzRuN0pVb2pQNy1HYy1BS20tX3I1WF9ucDFWNU16NHVWbw?oc=5",
-   "published": "2026-12-24T11:55:05+00:00",
-   "title": "Woods Hole biologist Kirstin Meyer-Kaiser doubts the barnacles on the hull of the sunken SS United States can survive off Florida"
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOOGVBVmtkMnIzVTZsaGhWRXhCQkxPcFlFMGdHLUZVWkNVR3R3LTNXZWctRUtfRnJ5WkFWZzdVQkZpWVRieGdsRXBLMDh3U01QUWdfbHhlaWtMWG5fZUtMcVVWek1NQ21WSWxzSVVIZ05fZnVNeDRaOWNfai1qUkE5eg?oc=5",
+   "published": "2026-12-24T15:19:00+00:00",
+   "title": "How marine life will colonize the SS United States"
   },
   "link": "https://news.google.com/rss/articles/CBMirgNBVV95cUxPWm5Qd0hHVFBGZTBCZXk0aWdWSU1ZNjVQOEN2UmlFMVJRY1BtZkJPc2VhVG4ybzNMY1Nja2h4eE12SGhXZXN5aGNGa00xV1NIN1AwRXhNMTR1X1I3NU5wcml0RWtGdU5qY1hnUVVWQWVFWm5rTEpTVmR5YW8yYk9aTlBadVF4QkJWYUIxdGpiN05VZlp5MlE1UDdVTU11S015U3FMU0ZwTVdDd2dXWktqVklFQVRvVklHQ1R1VmxhU2pVbVhCTlR4SFN1aGhyRGtiUFN2UWlURldma3NNYjJ0N0djRTZnTHpiaUlCMnl4cHdmMnJMZVlCSVhGWXdzckVzX3FYWTkyRzZRZ0dBaWh6UWJBa2JGVnFhdjdwU1lhUHdBd19CMmlmcTU1LXdnSU5xM2tiSzZZbm5idDdLb25BMUx6bWhfMDhUNFF5elhnbWRvb3BtUHczZ3lGTWxINXc2UmZCQXNSSlROeTc1dk56Qld2Q29pUGg0aDF1dlJyTXRvQXNtZmdtbnJVazRnd0xkalZ1eWFuRDdiNUdFUjBiTGFPRjVxZHB2RXg2VlJ3?oc=5",
   "names": [
@@ -29253,6 +29403,11 @@
    {
     "published": "2026-12-24T11:55:05+00:00",
     "source": "ECOticias.com",
+    "trade": false
+   },
+   {
+    "published": "2026-12-24T15:19:00+00:00",
+    "source": "WorkBoat",
     "trade": false
    }
   ],
@@ -29289,7 +29444,8 @@
    "The Cool Down",
    "The National News Desk",
    "YouTube",
-   "ECOticias.com"
+   "ECOticias.com",
+   "WorkBoat"
   ],
   "started": "2026-11-06T08:00:00+00:00",
   "title": "Record-holder SS United States goes underwater on Florida's Gulf Coast",
@@ -29338,14 +29494,15 @@
   "first_seen": "2026-12-21T06:31:13+00:00",
   "headlines": [
    "A 767-foot steam freighter that was the last ship in contact with the Edmund Fitzgerald has been towed out of a nearly two-year layup into a Toledo dry dock built for ships up to 806 feet, for the inspections that could put it back on the Great Lakes",
-   "A 767-foot freighter that had already reached safe water turned around and went back into the storm to look for the Edmund Fitzgerald, and 51 years later she is sitting in a Toledo dry dock for inspections that could put her back to work hauling ore on the Great"
+   "A 767-foot freighter that had already reached safe water turned around and went back into the storm to look for the Edmund Fitzgerald, and 51 years later she is sitting in a Toledo dry dock for inspections that could put her back to work hauling ore on the Great",
+   "A 767-foot freighter that was the last ship in contact with the Edmund Fitzgerald has people calling a Toledo shipyard from as far away as Maine, and the yard's owner says she'll be back at work on the Great Lakes next season with regular stops in Toledo"
   ],
   "hot": "st-marys-challenger-great-lakes",
-  "last_seen": "2026-12-22T15:26:41+00:00",
+  "last_seen": "2026-12-24T15:27:59+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcDFPVnBnc3kxTjhYcTJkTFk5cERkcC1qTVlWa1RMVUJ4azYxaTFYNGJZQVNsM0tVdFNZS3EwWUR1TU5KM0ZsbEVmamFzLXRBdU1OV0JSYVR5Y2Vqa2c4TFVILWc0RlRiS3RzMkpjUzNvQUxESEdJNXUyX1VQY0s2U3NqVklZQmN0Q0pR?oc=5",
-   "published": "2026-12-22T13:20:00+00:00",
-   "title": "A 767-foot freighter that had already reached safe water turned around and went back into the storm to look for the Edmund Fitzgerald, and 51 years later she is sitting in a Toledo dry dock for inspections that could put her back to work hauling ore on the Great"
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPOUZfOGZaalZPQ1o3Vk5CbVhNVnhFRkE5WlZPM252cVBUSGJybjlTNDhyX1U3T2ZWM0FrX0piR2VJWTVrS3cwS1B3V1cyMGgzRzhVMjFvWVFWcmk3YnhBdU9mbmI0WEtyVFhxemJRdVNSYXhocUxrMldXZWR4elNlRU1IZjVVUQ?oc=5",
+   "published": "2026-12-24T13:30:00+00:00",
+   "title": "A 767-foot freighter that was the last ship in contact with the Edmund Fitzgerald has people calling a Toledo shipyard from as far away as Maine, and the yard's owner says she'll be back at work on the Great Lakes next season with regular stops in Toledo"
   },
   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNS1dtRm5IY1N1aEh3NGFWeGdyMG5qZU1NQWJycV9qOGdmVmZNX0Q3UUNJbnp4OGhjZ05iWktTWDFtMTlXblRLenNUYUlodWNzRGJQZzlTVC1OSFdQTDhHNjZhWTU3Vmt0all2bnBLdnN0WWZVY19DWjM3N3oybXRKZldtUWI4STBTb0lJ?oc=5",
   "names": [
@@ -29354,7 +29511,7 @@
   "one_line": "A historic steam freighter with ties to the Edmund Fitzgerald has been towed out of layup into a Toledo dry dock for inspections.",
   "recent": [
    {
-    "published": "2026-12-22T13:20:00+00:00",
+    "published": "2026-12-24T13:30:00+00:00",
     "source": "Autonocion.com",
     "trade": false
    }

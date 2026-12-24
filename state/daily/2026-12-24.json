@@ -1,5 +1,5 @@
 {
- "ai_calls": 193,
+ "ai_calls": 200,
  "alerts": [],
  "blocked": [
   {
@@ -191,6 +191,16 @@
    "conf": 90,
    "reason": "Energy market shifts driven by war-linked sanctions on Russia.",
    "title": "US Plans $45 Billion LNG Sales to Europe Over 13 Years, Report Says"
+  },
+  {
+   "conf": 100,
+   "reason": "Diplomatic efforts regarding ongoing conflict",
+   "title": "Pezeshkian Urges Lebanon Ceasefire in Call With Macron: 18 outlets compared"
+  },
+  {
+   "conf": 100,
+   "reason": "Global war-related maritime damage",
+   "title": "Ships worth over $15bn damaged in global wars during 2026"
   }
  ],
  "items": [
@@ -1396,6 +1406,76 @@
    "score": 45,
    "story": "teknaf-trafficking-rescue",
    "title": "Navy rescues 24 people, detains two suspected human traffickers",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "st-marys-challenger-great-lakes",
+   "title": "A 767-foot freighter that was the last ship in contact with the Edmund Fitzgerald has people calling a Toledo shipyard from as far away as Maine, and the yard's owner says she'll be back at work on the Great Lakes next season with regular stops in Toledo",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "cargo-ship-aground-istanbul",
+   "title": "Snowfall in Istanbul: ship runs aground amid bad weather",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "cruise-ship-wave-strike",
+   "title": "Moment giant wave smashes into cruise ship off Taiwan",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "gas-pump-fire",
+   "title": "Park recycling bin catches fire; Batteries believed cause",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "christmas-eve-storm-prep",
+   "title": "Columbia Public Works prepares for light snow with rented snowplows",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "gabe-newell-leviathan-superyacht",
+   "title": "While Mark Zuckerberg is likely on diaper duty with baby Leo, his 75-strong superyacht crew is 8,500 miles away near Thailand's full moon party waters enjoying all the comforts of his $400M Launchpad superyacht and its support ship Wingman",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "china-coast-guard-rescue",
+   "title": "China Coast Guard rescues 4 Malaysian sailors in waters near Huangyan Dao",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "ss-united-states-reef",
+   "title": "How marine life will colonize the SS United States",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "i-95-crash",
+   "title": "2 suspects dead, trooper critically hurt after cargo theft investigation leads to crash on I-95 near Pennsylvania-Delaware border",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "ship-launches-2026",
+   "title": "SDHI to Build Four Methanol Ready Dry Cargo Vessels for Wilson ASA",
    "us": false
   }
  ],
