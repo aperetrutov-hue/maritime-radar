@@ -725,11 +725,11 @@
   ],
   "first": "2026-12-19T00:50:17+00:00",
   "last_check": "2026-12-23T18:46:57+00:00",
-  "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNR1dKYUNtVHhlMFdYa0tSdTdISUhwbno3X0FhTDRqMjlaY3BuTlRIb2swSFpxaWhReWxvNFRYWjE0M2ZMUE5OeXNqRzBzdXFRb0EtLVhCdEZOOGlfZkliUE1fUmpNYm9Sc2ZQVnhqTW55ZXpSZHB5dmFhN3U4UFFkZDBGSzNxMjlXTFdUYkc4MndSNWZSZjh3LW1KeXJjSEUyR29kZUMteFd2UnFaUDdid0tQaWMyVnRDU1lPNW1yYl8zQkNLUWE4bGZRNTVBdk1SV1Rzag?oc=5",
-  "next": "final rescue report",
-  "next_date": "2027-01-24",
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZ2dXY1EwSXkwQVh1eWdrb3UtOEllaUN0RFlIY2ZRRDF0SHE0OURRZ0VGMUMxYTQ1Sl90VU12c0dVSVRERENibkhudUYwT2pxVVd3RmVmMURCb2xRazVWV0JjWHFjUC16UTZYb0JJcW8wcGxqLWFaMXRLVS0zeFJOdnBGUWo4bW5mYTk0dHZ6MzFzeUFrN0JhRmV4ZF9vbUk?oc=5",
+  "next": "final death toll confirmation",
+  "next_date": "2026-12-26",
   "niche": "ENG",
-  "one_line": "Ten people including company directors have been arrested following the deadly coal mine explosion in West Bengal.",
+  "one_line": "Survivors describe the moment of the explosion at the Chinakuri coal mine in West Bengal, India.",
   "topic": "Asansol coal mine disaster",
   "waves": [
    {
@@ -3249,12 +3249,24 @@
  "christmas-holiday-travel-winter-storm": {
   "added": "2026-12-21T01:17:22+00:00",
   "first": "2026-12-20T18:17:22+00:00",
-  "last_check": "2026-12-23T00:33:49+00:00",
+  "last_check": "2026-12-24T18:53:25+00:00",
   "link": "https://youtu.be/FCPz3JNrt5g",
+  "next": "Updated power restoration and casualty reports",
+  "next_date": "2026-12-25",
   "niche": "WEATHER",
   "one_line": "A massive winter storm threatens holiday travel across the US ahead of Christmas.",
   "topic": "Massive storm threatens Christmas travel",
-  "waves": []
+  "waves": [
+   {
+    "at": "2026-12-24T18:53:25+00:00",
+    "headline": "Winter storm threatens holiday travel across U.S. with snow, heavy rain. Maps show latest forecast.",
+    "kind": "toll",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE43bUZieVhwRVJwRmJseGRHLTFDSXlvNW5pVnRoS3RaUndEUFdWcjR0ZEIwRVZSUWp6Rmh6Qjdib3RraFRHNWx1TXpxT3p1NHlucE8yVTJYOWxMLUhtbXo0RHkxNEp5WE5YNUJ4RmozLWNJdUZjSkdTSmxybw?oc=5",
+    "outlets": 6,
+    "size": 7,
+    "what": "The storm has resulted in a confirmed death toll and widespread power outages affecting 250,000 customers across the US."
+   }
+  ]
  },
  "christmas-storm-tornadoes": {
   "added": "2026-12-23T15:17:34+00:00",
@@ -3715,7 +3727,7 @@
  "congress-overrides-epstein-veto": {
   "added": "2026-12-18T03:03:12+00:00",
   "first": "2026-12-17T23:39:12+00:00",
-  "last_check": "2026-12-23T00:04:16+00:00",
+  "last_check": "2026-12-24T18:53:25+00:00",
   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYzdWNW82aHJWWjVPU3RPbG1SNkRHYWVyeDBkenhvOEctRUI3czVCaHlnTjlMaWdFWjctNjk0dVp4SmJtYWp1ckE1QWFwNmVLNzNuTkd3cTlQTzZkc3FmakZwS0RQSzVoSXFQYnRpTHQ0eE9TNWFIbkNrbUVqYllrbjRmZ1VMdFpMU2JFaGJBM0pBZ0hMUHFlTUlWZlloa0ZFMURoQW4ydFBXR3RzZUE?oc=5",
   "next": "Implementation of new records release",
   "next_date": "2027-01-15",
@@ -6726,7 +6738,7 @@
  "howe-police-department-resignation": {
   "added": "2026-12-14T13:24:12+00:00",
   "first": "2026-12-13T12:51:08+00:00",
-  "last_check": "2026-12-23T00:04:16+00:00",
+  "last_check": "2026-12-24T18:53:25+00:00",
   "link": "https://youtu.be/1Nj4Uj7tUYk",
   "next": "FBI findings or federal charges",
   "next_date": "2026-12-25",
@@ -7197,6 +7209,28 @@
   "one_line": "Prison inmates rushed through heavy smoke to rescue a family from a dangerous house fire.",
   "topic": "inmates rescue family from fire",
   "waves": []
+ },
+ "iowa-blizzard-interstate-closure": {
+  "added": "2026-12-24T18:53:25+00:00",
+  "first": "2026-12-24T02:11:51+00:00",
+  "last_check": "2026-12-24T18:53:25+00:00",
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPT2YyM2xuZmxOTE1KdnZrdWw0ZFVrbjhZTTZMZDRCV3dSaTJlQ0JyTFpQbU81ci02NkFzaEVnOVpxZGR3X09NWTNhc3VJSW1makYtV0tGNVpQTWZWRDljbDgxYVZ0M2ZQVEtuZXQtdjREMWFxUGVxRk9MbVVySm4yOHlNTXFKOG41YUlHakhSV1JDTnB5XzJ4aDlqSlV5ZjlvNGc?oc=5",
+  "next": "Reopening of I-35",
+  "next_date": "2026-12-25",
+  "niche": "ROAD",
+  "one_line": "Iowa officials reopened I-80 after a blizzard, while I-35 remains closed due to severe conditions.",
+  "topic": "Iowa blizzard road closures",
+  "waves": [
+   {
+    "at": "2026-12-24T18:53:25+00:00",
+    "headline": "Winter weather travel: I-35 closing south of Albert Lea due to potential blizzard conditions",
+    "kind": "other",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNmNXd3JlSllhQnllUTByUEYtSTQwSmlqajJSdjFNdWhYSG1ROHNpUFBsejhRcUxMRFdTSUZiQU5FR0pmLWJ5R0k5bVdWQUY1bkIzbXYzQnBzUzlxM1c4UVVMTUZ3b2NYYXhfaGgxTkI4WVNKcGFXSGF6M1RrSFhyVGRoZ1JQQUd4Y2o0YzhRTEw1WEVYZWJkV3poMy1wejFEelBQcnpzWXM1QkRSZWk1alVkekhzbWpHc3RNbHF3?oc=5",
+    "outlets": 5,
+    "size": 4,
+    "what": "Iowa Department of Transportation has officially reopened I-80 while maintaining the closure of I-35 due to ongoing blizzard conditions."
+   }
+  ]
  },
  "iowa-blizzard-power-outage": {
   "added": "2026-12-24T05:42:20+00:00",
@@ -9353,7 +9387,7 @@
  "manhattan-construction-site-building-collapse": {
   "added": "2026-12-19T18:25:00+00:00",
   "first": "2026-12-19T11:50:58+00:00",
-  "last_check": "2026-12-23T00:04:16+00:00",
+  "last_check": "2026-12-24T18:53:25+00:00",
   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZ09oZGhJSm9sOWJfSXFJTTBWUWNyeEdhZzktWHpoeHRnX1hGLV82b2NnWkRYRlBrSDhBSHl3MmRJWTdQUmtsb2ZEc0J2RHktM0x1eXp6Vlc3a0t2VXJoWkUxbk5Iay1MNEU4R3otYm1yWmcweEJocVJGajVOaE56VnZnbnpwR3lDNVZkM0wzcVZsdkJoQkJVd3lmeWtNZTVWeTRGbDR30gGrAUFVX3lxTE1XWmltTWg2WlNCNlBTLVlFWFAxZWFNOFJXM1VTd2N6UlJlVU95czJFd29LQVllUV9XbnViN3ZfT2RBYnlQZlBsdktsbmVYSFFmek5pWC0zWFlKbUNqcGRFN29qVGNJVVNjTk9NMWFCd0VXdHBGc1JjT1Ewb1pNdnVmTi11T0kxSjYyLXQ3amJRSDZ4ajF5c0hCcTRwVE5PTlhGbjhfbXJpX2J5bw?oc=5",
   "next": "OSHA investigation findings",
   "next_date": "2027-01-19",
@@ -9887,7 +9921,7 @@
  "missing-hacker-plane-found-canada": {
   "added": "2026-12-19T18:25:00+00:00",
   "first": "2026-12-19T12:00:48+00:00",
-  "last_check": "2026-12-23T00:04:16+00:00",
+  "last_check": "2026-12-24T18:53:25+00:00",
   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOOVRHSDRHVzhEbXJEeFNfa1dlSDQxMUdaYmhJemR2RmVBS0V5c1VwbUxIVnJHVmh0SEh6a0JaLUNQdDV6cDM2emNVUW1iUW5TNDNmR0VGcXItRlcwR1Yyczl2dlNRWnZqOGtGd3hMcnAwQmdxV1VidjMwc0dTenI5TEYtNG5WSVBlQktGZnVIX1RUSFBYaFHSAZsBQVVfeXFMUHpINzhGUFN2ZXRXRVF6QkZZbXNxVzYzT0hoTVRFMmFKMGZuNHpiRThNODUwV0RIUGdLUGZUdVF1REF0QlNMYVJyTFRxZkZURzRndXRoV1JfS3c1VUw1QUpVdk16bkxlWmcxV3dLcmotcFNTYnNRaFZibGhVRG5mdi02R1NpcnRkOGZWNjNHbzRXMTBoODVhLTgyX1U?oc=5",
   "next": "Official extradition or flight tracking confirmation",
   "next_date": "2026-12-25",
@@ -12236,7 +12270,7 @@
  "our-siloam-springs-tornado": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-12-01T00:00:00+00:00",
-  "last_check": "2026-12-24T12:32:33+00:00",
+  "last_check": "2026-12-24T18:53:25+00:00",
   "next": "National Weather Service damage survey report",
   "next_date": "2026-12-30",
   "niche": "ENG",
@@ -12330,7 +12364,7 @@
  "our-titan-sub": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2023-06-18T00:00:00+00:00",
-  "last_check": "2026-12-24T12:32:33+00:00",
+  "last_check": "2026-12-24T18:53:25+00:00",
   "niche": "BOAT",
   "one_line": "OceanGate Titan submersible implosion, Coast Guard final report",
   "ours": true,
@@ -15021,11 +15055,11 @@
   "added": "2026-12-24T13:30:57+00:00",
   "first": "2026-12-23T23:54:00+00:00",
   "last_check": "2026-12-24T13:30:57+00:00",
-  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNanh1andDaXVnV2NUYWg4dFdVQUdFdFl4UEQ2bHZwX2MwdFpvMU95SFNFWHFUbjVCWnk5ZWVVdDQ1Zy0xcFZXN2NlTkpVRGxMNkJ6akRDWUJrYVVrcXpMUFlXM1g1WHdnWlo4NmZqcFlDNlNtYThCRExOMm8wVlhsZHQwNEx0SElmV3ZFajhHYThqMHA2TnlDR1ZIamJLMmdwOGdHclE4SlpWdFE4eXJ1ZEJKZHV0VFlkU2JZ?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdTZsYlNGam5fR3V2ckJTNkYzX2oyQWo4Y0IwcmMxSEdiNnlkc052Y2MyYXVyM3RUaVpJMlllQms5OWVQVkk3VWNuQlFTdGgySWFvY0hQclFlQThIU2FnT0lYTHFsVEI5OUlwREtDZF83eWxSN05mbGxObzVrR2VvdnVfZkVSVmhvUnkySFFhcDZUajUtenFCTS1vOA?oc=5",
   "next": "official casualty report",
-  "next_date": "2026-12-25",
+  "next_date": "2026-12-26",
   "niche": "ENG",
-  "one_line": "A chemical plant explosion in Shanxi, China, has killed at least two people and left five missing.",
+  "one_line": "Five workers are missing following a chemical plant explosion in Shanxi, China.",
   "topic": "Shanxi chemical plant explosion",
   "waves": [
    {
@@ -16365,8 +16399,8 @@
   "next": "OSHA investigation report",
   "next_date": "2027-01-24",
   "niche": "ENG",
-  "one_line": "Three workers were killed and three injured when a 40,000-square-foot warehouse under construction collapsed in Texas.",
-  "topic": "Texas warehouse collapse",
+  "one_line": "A warehouse under construction in Laredo, Texas, collapsed, killing 3 workers and injuring 2 others.",
+  "topic": "Laredo warehouse collapse",
   "waves": [
    {
     "at": "2026-12-24T05:42:20+00:00",
@@ -16612,6 +16646,18 @@
     "what": "The NTSB scheduled a date in May to vote on the probable cause of the fatal UPS plane crash."
    }
   ]
+ },
+ "us-airport-ground-stops": {
+  "added": "2026-12-24T18:53:25+00:00",
+  "first": "2026-12-24T14:42:35+00:00",
+  "last_check": "2026-12-24T18:53:25+00:00",
+  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPek9oaXZBbllWbzhkNW1jV2xfUzlsQ2ZSXzIxaERoODNmLTJTcU1JZVVrejN1dEZRNTh3d2xya0g0TF9HanZ3dUkteEt5TFQySEhZV3VpMkZscTBQYUF2dnNNT1o2OWlpdzRzcWlVRkQ1UGFXc2t4UUgxb2Yya0ZmZmhGaWF2cWhDRmNDcmxYV0p2MjZkZWliRFlR?oc=5",
+  "next": "flight resumption update",
+  "next_date": "2026-12-25",
+  "niche": "FLIGHT",
+  "one_line": "The FAA has issued ground stops at major US airports due to a severe winter storm, causing widespread Christmas Eve travel disruptions.",
+  "topic": "US airport ground stops",
+  "waves": []
  },
  "us-christmas-blizzard-outages": {
   "added": "2026-12-23T08:22:08+00:00",
@@ -16926,7 +16972,7 @@
  "us-winter-storm-flight-halts": {
   "added": "2026-12-24T18:24:12+00:00",
   "first": "2026-12-24T14:42:35+00:00",
-  "last_check": null,
+  "last_check": "2026-12-24T18:53:25+00:00",
   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPek9oaXZBbllWbzhkNW1jV2xfUzlsQ2ZSXzIxaERoODNmLTJTcU1JZVVrejN1dEZRNTh3d2xya0g0TF9HanZ3dUkteEt5TFQySEhZV3VpMkZscTBQYUF2dnNNT1o2OWlpdzRzcWlVRkQ1UGFXc2t4UUgxb2Yya0ZmZmhGaWF2cWhDRmNDcmxYV0p2MjZkZWliRFlR?oc=5",
   "next": "storm landfall update",
   "next_date": "2026-12-25",

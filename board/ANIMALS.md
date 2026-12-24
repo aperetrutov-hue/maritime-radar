@@ -1,4 +1,4 @@
-# News board — Thu 24 Dec 20:24 Vilnius
+# News board — Thu 24 Dec 20:53 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -11,7 +11,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 0 outlets · first report 46 h ago · YT best: Court TV 239K in 25.4h · [news](https://youtu.be/if_YR5unjsQ)
 - **49** 🇺🇸 **Florida bear hunt** — The death toll for the Florida bear hunt has reached 36 as the season nears its end.
   - Angle: Florida bear hunt death toll reaches 36 · Show: bear photos
-  - 3 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMikwFBVV95cUxOcFp5Yi1RdzktNlZ1dnZHcy0xSGZMUkk4MnpTSUpyNDRPVkx0NDI1MERFN3VUUmNuQjBEei01Vjc2VDFBRUw1YzA1YzVSM2laaGQzclA1MDlvaUloSlh0UERMUEFnZ0lNQV9femJ3RndBa0lRTjcyV3VEWkJlLUViVGJKejZRd3RvWFBHY1IxTGs5aUE?oc=5)
+  - 3 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMikwFBVV95cUxOcFp5Yi1RdzktNlZ1dnZHcy0xSGZMUkk4MnpTSUpyNDRPVkx0NDI1MERFN3VUUmNuQjBEei01Vjc2VDFBRUw1YzA1YzVSM2laaGQzclA1MDlvaUloSlh0UERMUEFnZ0lNQV9femJ3RndBa0lRTjcyV3VEWkJlLUViVGJKejZRd3RvWFBHY1IxTGs5aUE?oc=5)
 - **45** 📹 **Karnataka tiger attack** — An 85-year-old man was killed in a tiger attack in Karnataka, sparking protests and demands for action.
   - Angle: Villagers protest after tiger kills 85-year-old man in Karnataka · Show: protest photos
   - 16 outlets · first report 11 h ago · [news](https://news.google.com/rss/articles/CBMisAFBVV95cUxQRzl6V21RcGg1UHVaUUZtQ0FfODZpOVlmQk8xLVRMOHpmSE5zTmN3WF84bnNFOFNxUTBSd3VhemxOLUt1MEVrN2tyU2lBdWh5UEFKRU9sYjlYS1dPVElUX0hUaWw2OWVlZlo4WnBCbGxLbE9Wa2lKbTZzSWdHbjNzNXNjVTBKUGczSmpmbnpnd0c3QkFjbHZFMDN0d3JpOGJKMHlSSHZ1LUNvdVUwcHZVWdIBtgFBVV95cUxQQnFMamFoZ2lZOTJ1OEZvMFFydW5SSkczOHMwRjdmVmktcFZYMTdiUFEyRHpWYWJoN1QxU2ZiRWdoOXczdkdEbkFfRnhwb2pEUjhOd2VhZ211MWQyeDFVUG45am5Jb041Mzg5OEZiQ0VlUEtIRWZnQ0VyNFFjbVhPTVFZS3F5cUlkQTFESHRhVlFIUV9DR2plX2J0S2hWVENDSnpSVnYyNWJnNVBDUjQtVFBiWEc1Zw?oc=5)
