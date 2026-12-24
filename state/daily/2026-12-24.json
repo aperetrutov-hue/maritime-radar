@@ -1,5 +1,5 @@
 {
- "ai_calls": 117,
+ "ai_calls": 118,
  "alerts": [],
  "blocked": [
   {
@@ -776,6 +776,13 @@
    "score": 65,
    "story": "coast-guard-missing-person-search",
    "title": "What We Know About the Search for Five People Missing Off Tasmania's East Coast",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "indonesia-speedboat-collision",
+   "title": "Female tourist dies after tugboat collides with banana boat in Indonesia.",
    "us": false
   }
  ],
