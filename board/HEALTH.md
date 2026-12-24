@@ -1,4 +1,4 @@
-# News board — Thu 24 Dec 17:27 Vilnius
+# News board — Thu 24 Dec 17:57 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -8,22 +8,22 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 6 outlets · first report 19 h ago · [news](https://news.google.com/rss/articles/CBMipwFBVV95cUxNTmN3NExleGVVRnNQZG45TkIzNEhPb0JDY0h6UjdfU3lac3lWVDNEVWxKYmpxTlI1d3pxdjJab0hQTjRfdEVOclU0ZU1oVnVENlBiLTllNHlXZGFTSjQwRHd6YmptNHNiNXFkeVVQbkFGbjNCaGRINkJBUlEyd1RqeUNDUWJYTzFDMkpBdThxVjd0WWNoeTl3YkIwTWVSYmZDR3RaYndwTdIBrAFBVV95cUxPWFFidkNESTk5d19PYjJaS3NXWkhfMUJ0OXpOamdnaDBqNWdlMlo2aVozS2VXNFdrdmJWUXg1VWsyNTJYUTFsQUN1Q2ZIUUtxQlNIZXBVLTN2Y0hVMTNqdmhVMVBsYU5aalNiOHpyam1QUmU1UzFsYXBMeW43bk95ZGlhSXd1eDdZZE5ITnJQU0Z6ZUZ6MVB2ZVZJdjFJd0lNYWYzMHpPMmxhUU9O?oc=5)
 - **49** 🇺🇸 **us-measles-outbreak** — 
   - Angle: US Loses Measles Elimination Status: What You Need to Know · Show: CDC report · Next: CDC updated case numbers
-  - 22 outlets · first report 45 h ago · [news](https://news.google.com/rss/articles/CBMimgFBVV95cUxQUWFsVHBtMlFIZEhGNTdrMTZ1R0N3dUdSXzVNWTZWSlFuSFRQVHB4Tk5QNnBJRmI5Q3U0SHBMcU9seGZ3UHVYdnNvYVM5NzZ5UTJnaDZ5eld3MlR4MzR3bEdpTVRTYWlsUDRxNmJvNldUQmVGVGltcHBIQUhqZXoxT2VVY0hFXzF0RkR0eF9jaDBXRVJHMzYxbTZn?oc=5)
+  - 22 outlets · first report 46 h ago · [news](https://news.google.com/rss/articles/CBMimgFBVV95cUxQUWFsVHBtMlFIZEhGNTdrMTZ1R0N3dUdSXzVNWTZWSlFuSFRQVHB4Tk5QNnBJRmI5Q3U0SHBMcU9seGZ3UHVYdnNvYVM5NzZ5UTJnaDZ5eld3MlR4MzR3bEdpTVRTYWlsUDRxNmJvNldUQmVGVGltcHBIQUhqZXoxT2VVY0hFXzF0RkR0eF9jaDBXRVJHMzYxbTZn?oc=5)
 - **45** 🇺🇸 **Product recalls** — Organicgirl baby spring mix and Owlet baby monitor cables have been recalled due to health and safety risks.
   - Angle: Salad and baby monitor recalls issued · Show: salad packaging
   - 6 outlets · first report 39 h ago · [news](https://news.google.com/rss/articles/CBMitAFBVV95cUxPdkNickhxUDUxbzlYMTBqWFZ3ZWtBdnBnTE5SaVVyTWdBWVEyMkpyak9EUHcwRElSeGR6RV9MSUo4MnN6YV9WNFVOM1V0NHJyNEJ6LVk2cUlTZUVBRE9EX1B5V0M3eFc3R2drRmlTU3VOeTl2OVVRRUVNZ2VUOEdPM1ZvUHRvY3B5czQ4cENjWVMwU1NTNHU2cUx4SFljWmVleVRwcDFYWlRlN2ZkdF9Dc3FCY1A?oc=5)
 - **45** 🇺🇸 **pennsylvania-measles-outbreak** — 
   - Angle: Pennsylvania Measles Outbreak Surpasses 2,000 Confirmed Cases · Show: health official briefing · Next: state health department update
   - 4 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMipgFBVV95cUxQRzlvdkY1WS12MEJoZUx3MVA2ZXlVbmRGWVd3MUp6dVNUV0l6MTAyTmNDRVhIR0FfUzFLa0ZFS0RFRTZEWjVXTGV6LUFzVnJDeGxaNmlUUklLS1V4Ym5lNFR5MXlQSEc4d2M4amxZRkJBREdINDdxR3h2aHRyS3k4dkZHUDVyWlNUVWJGaWxRRUpiMmhLMlVyUjQ3QnFRdDI3WkR1U3FR0gGrAUFVX3lxTE9rZEtzTTdpOVkwMjRMYzI0V1VydHFJWHg3Z3dXT1BCSWVBYnpUaVJCa2FieEZ0SDNfR3lFYXp2eTgtRFNLY1U5WllNQVlfdkQ5S1pGUUlFUWl4RXg5MzFXeFRDOWdnOHdDSkVyYnBnQzA5NGZnZEY1NlhSVTVTNjdCa2JFMDBJOTNRZUxMRjNFYTkyWDNDUU04TzN4UE4xdmdKV3Y0LU5sTHR0cw?oc=5)
-- **43** 🇺🇸 **New York measles outbreak** — The measles outbreak in New York has now surpassed 500 confirmed cases.
-  - Angle: New York measles cases surpass 500 · Show: none
-  - 3 outlets · first report 45 h ago · [news](https://news.google.com/rss/articles/CBMirgFBVV95cUxPejhqM1lnT3d4VEdKV1dQNnUtR3Jkdk9lZEhlYzdSTTRKTmNnc1ppU2U3MXNpb0FkTmdFMEdqRkRnV2RXa2JnUGFNR1BSQjRYblM4d3NmM19ubF9PWmxEWHpfTmxGYUcxYXBqZTY5QkF2OHFUVVlsZFp4UWgtYWZDVlBOYm4zR3RQa0ZtUUlQaHctajBkdWZSaWtNOWR3YnVyeElTZ2QyZWJ2MTNzSHc?oc=5)
-- **43** 🇺🇸 **New York measles outbreak** — Measles cases in New York have surpassed 500 amid a growing outbreak.
-  - Angle: New York measles cases surpass 500 · Show: none
-  - 9 outlets · first report 45 h ago · [news](https://news.google.com/rss/articles/CBMirgFBVV95cUxPejhqM1lnT3d4VEdKV1dQNnUtR3Jkdk9lZEhlYzdSTTRKTmNnc1ppU2U3MXNpb0FkTmdFMEdqRkRnV2RXa2JnUGFNR1BSQjRYblM4d3NmM19ubF9PWmxEWHpfTmxGYUcxYXBqZTY5QkF2OHFUVVlsZFp4UWgtYWZDVlBOYm4zR3RQa0ZtUUlQaHctajBkdWZSaWtNOWR3YnVyeElTZ2QyZWJ2MTNzSHc?oc=5)
 - **43** 🇺🇸 **GoMacro snack bar recall** — GoMacro has issued a nationwide recall for certain MacroBars due to a potential choking hazard from cherry pits.
   - Angle: GoMacro snack bars recalled nationwide over cherry pit choking hazard · Show: product packaging
   - 6 outlets · first report 21 h ago · [news](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPbUJIZHJFVkNVcUtnWmF4S3B6VndXNUpySGNIRlR1dTAyaHJkbzVvZWlKSTQyU3dkWkpUYXZMc0FuZlo5Q05sMVpnU3MySzVPODVOUm1lSlA1QVVYYzBOT2FNRUxTbUtwbXMyZDhuS2NqbkE4YmY5ZFBVS1RabVZ1WGc5R2Q4LWlMQ2hBVlVReHNwRkRXV0NIeHdWeDNhQlBCSHdrWGtsVEdpdTh5ajVRT0E5Y0dNRDllSzN3N2lIVm5BZWJON3p2N3VQMXhUV2o4bFg3VjdrZlhLVXg1WW1LbVNZZ01YV3VxTjRlOGE4bEl4SU1KcC1TY2diVQ?oc=5)
+- **43** 🇺🇸 **New York measles outbreak** — The measles outbreak in New York has now surpassed 500 confirmed cases.
+  - Angle: New York measles cases surpass 500 · Show: none
+  - 3 outlets · first report 46 h ago · [news](https://news.google.com/rss/articles/CBMirgFBVV95cUxPejhqM1lnT3d4VEdKV1dQNnUtR3Jkdk9lZEhlYzdSTTRKTmNnc1ppU2U3MXNpb0FkTmdFMEdqRkRnV2RXa2JnUGFNR1BSQjRYblM4d3NmM19ubF9PWmxEWHpfTmxGYUcxYXBqZTY5QkF2OHFUVVlsZFp4UWgtYWZDVlBOYm4zR3RQa0ZtUUlQaHctajBkdWZSaWtNOWR3YnVyeElTZ2QyZWJ2MTNzSHc?oc=5)
+- **43** 🇺🇸 **New York measles outbreak** — Measles cases in New York have surpassed 500 amid a growing outbreak.
+  - Angle: New York measles cases surpass 500 · Show: none
+  - 9 outlets · first report 46 h ago · [news](https://news.google.com/rss/articles/CBMirgFBVV95cUxPejhqM1lnT3d4VEdKV1dQNnUtR3Jkdk9lZEhlYzdSTTRKTmNnc1ppU2U3MXNpb0FkTmdFMEdqRkRnV2RXa2JnUGFNR1BSQjRYblM4d3NmM19ubF9PWmxEWHpfTmxGYUcxYXBqZTY5QkF2OHFUVVlsZFp4UWgtYWZDVlBOYm4zR3RQa0ZtUUlQaHctajBkdWZSaWtNOWR3YnVyeElTZ2QyZWJ2MTNzSHc?oc=5)
 - **41** 🇺🇸 **Organicgirl baby spring mix listeria recall** — Organicgirl baby spring mix was recalled across six states after a random sample tested positive for Listeria.
   - Angle: Organicgirl Baby Spring Mix Recalled Across Six States Over Listeria Risk · Show: salad package photos
-  - 7 outlets · first report 46 h ago · [news](https://news.google.com/rss/articles/CBMitAFBVV95cUxPdkNickhxUDUxbzlYMTBqWFZ3ZWtBdnBnTE5SaVVyTWdBWVEyMkpyak9EUHcwRElSeGR6RV9MSUo4MnN6YV9WNFVOM1V0NHJyNEJ6LVk2cUlTZUVBRE9EX1B5V0M3eFc3R2drRmlTU3VOeTl2OVVRRUVNZ2VUOEdPM1ZvUHRvY3B5czQ4cENjWVMwU1NTNHU2cUx4SFljWmVleVRwcDFYWlRlN2ZkdF9Dc3FCY1A?oc=5)
+  - 7 outlets · first report 47 h ago · [news](https://news.google.com/rss/articles/CBMitAFBVV95cUxPdkNickhxUDUxbzlYMTBqWFZ3ZWtBdnBnTE5SaVVyTWdBWVEyMkpyak9EUHcwRElSeGR6RV9MSUo4MnN6YV9WNFVOM1V0NHJyNEJ6LVk2cUlTZUVBRE9EX1B5V0M3eFc3R2drRmlTU3VOeTl2OVVRRUVNZ2VUOEdPM1ZvUHRvY3B5czQ4cENjWVMwU1NTNHU2cUx4SFljWmVleVRwcDFYWlRlN2ZkdF9Dc3FCY1A?oc=5)
