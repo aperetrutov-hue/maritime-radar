@@ -1,5 +1,5 @@
 {
- "ai_calls": 163,
+ "ai_calls": 164,
  "alerts": [],
  "blocked": [
   {
@@ -126,6 +126,16 @@
    "conf": 95,
    "reason": "Military threat to critical undersea infrastructure by Russian naval units",
    "title": "Who lives under the sea? How Russia’s GUGI threatens NATO’s undersea infrastructure"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Iran's Revolutionary Guards say they destroyed US unmanned vessel in Strait of Hormuz"
+  },
+  {
+   "conf": 95,
+   "reason": "Deployment of a Russian nuclear submarine near NATO territory.",
+   "title": "Russia’s New Yasen-M Submarine Arrives Near NATO’s Northern Flank"
   }
  ],
  "items": [
@@ -1024,6 +1034,62 @@
    "story": "local-medical-emergency",
    "title": "70-year-old woman shaking with breathing difficulty in Rome, Rome GA",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "oman-vessel-accident",
+   "title": "13 Indians aboard Oman vessel; 8 rescued, 3 injured, 2 missing",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "new-bedford-fishing-vessel-fire",
+   "title": "Fire aboard 110-foot fishing vessel challenges New Bedford firefighters",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "submarine-tech-explainer",
+   "title": "What Is AIP (Air-Independent Propulsion) in Submarines?",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "shipyard-infrastructure-launch",
+   "title": "SDP-1 unveiling: HSL in Visakhapatnam launches platform to dock submarines, vessels",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "uk-sub-recycling",
+   "title": "Famous Barrow-built Cold War submarine dismantled and recycled",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "oman-vessel-accident",
+   "title": "Indian vessel Desh Mahima carries out swift rescue operation in Gulf of Oman",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "ship-launches-2026",
+   "title": "Next-generation offshore patrol vessel ‘Shreyas’ launched at GRSE in Kolkata",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "rowing-championship",
+   "title": "A&N Rowing Team Bags Medals at 27th Sub-Junior National Rowing Championship",
+   "us": false
   }
  ],
  "morning_sent": true,

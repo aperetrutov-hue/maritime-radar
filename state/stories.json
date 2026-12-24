@@ -3253,40 +3253,6 @@
   "topic": "Bossier City fatal road crash",
   "us": true
  },
- "bournemouth-fatal-crash-investigation": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -53,
-  "first_seen": "2026-12-17T12:44:54+00:00",
-  "headlines": [
-   "Arrested man released under investigation after fatal crash"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-17T12:44:54+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQV0ZTN1U1Qm5vblFpdTgxRnVGdDV6MEhndzBreEZTMWpfWVFTakQ3cDBJVHkybm1HcTVhTExTcVd0NWdES1VZT0FpQUR1U0Jya2NQWF9CU0s4R3hrSlVpdTRsTHl0UHJGb2lpTGdUekRxQXFyYVlhYm5Za2FXVHRoS0pCdkNMS2ZWYlplMUdDVUtrU3hadHd4dnRPdWY?oc=5",
-   "published": "2026-12-17T08:54:45+00:00",
-   "title": "Arrested man released under investigation after fatal crash"
-  },
-  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQV0ZTN1U1Qm5vblFpdTgxRnVGdDV6MEhndzBreEZTMWpfWVFTakQ3cDBJVHkybm1HcTVhTExTcVd0NWdES1VZT0FpQUR1U0Jya2NQWF9CU0s4R3hrSlVpdTRsTHl0UHJGb2lpTGdUekRxQXFyYVlhYm5Za2FXVHRoS0pCdkNMS2ZWYlplMUdDVUtrU3hadHd4dnRPdWY?oc=5",
-  "names": [],
-  "one_line": "An arrested man was released under investigation following a fatal crash.",
-  "recent": [
-   {
-    "published": "2026-12-17T08:54:45+00:00",
-    "source": "Bournemouth Echo",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "Bournemouth Echo"
-  ],
-  "title": "Arrested man released under investigation after fatal crash",
-  "topic": "Fatal crash investigation arrest",
-  "us": false
- },
  "box-office-mojo-drama-portugal": {
   "alerted": null,
   "big_sent": false,
@@ -5515,40 +5481,6 @@
   "title": "Weather is having an impact on scrapping the final portion of a grounded cargo ship in Cedar Cove",
   "topic": "Cargo ship scrapping weather delay",
   "us": false
- },
- "celebrity-carnival-ships-close-encounter": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -18,
-  "first_seen": "2026-12-17T12:44:54+00:00",
-  "headlines": [
-   "'Collision Course': Celebrity Cruises And Carnival Cruise Line Ships Have Tense Encounter At Sea"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-17T12:44:54+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVGRJMzRjaEdsZU5SU1hOZTZKUEhXV0xRNlZBX1QtZmJzc2lkU0xJMUd1TGNwZ0N1QUFncnc2ZlFRd0JOZWw4QnFqRTJXaE9LOW84Y3dVeGFSd1Q1eG5MbWl2LVIwRmVIVFNlV2E1YnZSMzZ1MjVEZW5FcWJZejFMMjRDR0ZMZnZQRFdqSnlPcDgzbncteTZnT1NNakF5LVZqYTJHZC1abTdCSnJ3a21BLQ?oc=5",
-   "published": "2026-12-17T12:21:20+00:00",
-   "title": "'Collision Course': Celebrity Cruises And Carnival Cruise Line Ships Have Tense Encounter At Sea"
-  },
-  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVGRJMzRjaEdsZU5SU1hOZTZKUEhXV0xRNlZBX1QtZmJzc2lkU0xJMUd1TGNwZ0N1QUFncnc2ZlFRd0JOZWw4QnFqRTJXaE9LOW84Y3dVeGFSd1Q1eG5MbWl2LVIwRmVIVFNlV2E1YnZSMzZ1MjVEZW5FcWJZejFMMjRDR0ZMZnZQRFdqSnlPcDgzbncteTZnT1NNakF5LVZqYTJHZC1abTdCSnJ3a21BLQ?oc=5",
-  "names": [],
-  "one_line": "Celebrity Cruises and Carnival Cruise Line ships had a tense close encounter at sea.",
-  "recent": [
-   {
-    "published": "2026-12-17T12:21:20+00:00",
-    "source": "TheTravel",
-    "trade": false
-   }
-  ],
-  "score": 45,
-  "sources": [
-   "TheTravel"
-  ],
-  "title": "'Collision Course': Celebrity Cruises And Carnival Cruise Line Ships Have Tense Encounter At Sea",
-  "topic": "Cruise ships close encounter",
-  "us": true
  },
  "celebrity-cruises-nirvana-class": {
   "alerted": null,
@@ -11145,42 +11077,6 @@
   ],
   "title": "4 Rescued After Boat Begins Taking On Water Off Florida Coast",
   "topic": "Florida boat taking on water rescue",
-  "us": true
- },
- "florida-deputies-rescue-sinking-boat": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-17T12:44:54+00:00",
-  "brk_score": 48,
-  "eff": -15,
-  "first_seen": "2026-12-17T12:44:54+00:00",
-  "headlines": [
-   "Florida deputies rescue four from sinking boat"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-17T12:44:54+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNV01hSTBZMjZsMFdZd0dNd2ZVamM0Z3FRM25XTVloSWNOX0dYRXRVTl9tMEZqa0Q2WVdnSnJ5R0hkR09qRkxyNVA0eU9HS3ZWWkNqMEtlV01GcTJ3U0NBSk1aMVhxT0ZZcTlYampqdmNsc2xOdVl5MnlBUURqZW5ud0RHakExTjJHbnVVb0UtNzNiNkVsVVJjM1NjdVNPNVZLTVpmd3pkZ2JDVm5sQ1VDLVVVQzhkb1VTYlJVdlJOYw?oc=5",
-   "published": "2026-12-17T10:42:34+00:00",
-   "title": "Florida deputies rescue four from sinking boat"
-  },
-  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNV01hSTBZMjZsMFdZd0dNd2ZVamM0Z3FRM25XTVloSWNOX0dYRXRVTl9tMEZqa0Q2WVdnSnJ5R0hkR09qRkxyNVA0eU9HS3ZWWkNqMEtlV01GcTJ3U0NBSk1aMVhxT0ZZcTlYampqdmNsc2xOdVl5MnlBUURqZW5ud0RHakExTjJHbnVVb0UtNzNiNkVsVVJjM1NjdVNPNVZLTVpmd3pkZ2JDVm5sQ1VDLVVVQzhkb1VTYlJVdlJOYw?oc=5",
-  "names": [],
-  "one_line": "Florida deputies successfully rescued four people from a sinking boat.",
-  "recent": [
-   {
-    "published": "2026-12-17T10:42:34+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 48,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Florida deputies rescue four from sinking boat",
-  "topic": "Florida deputies rescue sinking boat",
   "us": true
  },
  "florida-firm-usv-contract": {
@@ -21612,32 +21508,28 @@
   "eff": 45,
   "first_seen": "2026-12-24T06:50:29+00:00",
   "headlines": [
-   "New Bedford Firefighters Battle Engine Room Fire Aboard Docked Fishing Vessel “Osprey”"
+   "New Bedford Firefighters Battle Engine Room Fire Aboard Docked Fishing Vessel “Osprey”",
+   "Fire aboard 110-foot fishing vessel challenges New Bedford firefighters"
   ],
   "hot": null,
-  "last_seen": "2026-12-24T06:50:29+00:00",
+  "last_seen": "2026-12-24T12:52:01+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPMjE2dEdCdlI5Y0NRWU9fN2p0SkJqaUdHelFlckd0NGtlSGM3MkctTmpCT3Fuam5XYmI5ZG5pSWNRMS1iMFQwQ1pweVQ5NkgyWGg5RFhBY2ZHS2hZcEQ3VElYQTl0cU1iSDRGblNZbndHZHhCSm1iQjZ6Q3JzSGh5T0dOVXpfY1h0Q2RNakFydDNuR282ODhFN3ZOQUU5M2VNaVpZNW90dmZ5aWhPakRlZnVIb0tnYUNpNjRJSFhhdHhuYXZqWWc?oc=5",
-   "published": "2026-12-23T19:58:22+00:00",
-   "title": "New Bedford Firefighters Battle Engine Room Fire Aboard Docked Fishing Vessel “Osprey”"
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMkg3Q0RQbDRiMjdSOTRQWmMyLVd0VndMWVY0X1lLdG90bU14N2FWVkRGWjM2a1dZclNaMVlMREp0eGtxRVNsTDNUN0pQVHg3cG5IVFdyUWJ2QzhPS3ZuMVkwSnNzR2dpN2NyYm1tS1AwcjdKWVhCa2NrUUthZFY4TjRvMFFWUUJlWW5iZDl1TW5NLTZfY0lhNW1nOEJwYVR4amVYM3VR0gGrAUFVX3lxTE1tYnVBWUIzemc2MEhjUzRYblU4Z1AyRjRFWEpsS0VFcWNZRm9WNUIxZjJSMndoQmVncUllVFFrNnljN1k5RTljYk1SQ3VMcGU2MGdacjdMUnVTUkRqUGsyTkoyNTc4S0dGOFItU25XRlBydWJyMXJwQ0Zvb0UydExkdVgtaUdnZDdKWXYzeUZObUlRS1ZxaGstMmxBM2ZIa2EwTHU1akJOVFJMNA?oc=5",
+   "published": "2026-12-23T23:57:05+00:00",
+   "title": "Fire aboard 110-foot fishing vessel challenges New Bedford firefighters"
   },
-  "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPMjE2dEdCdlI5Y0NRWU9fN2p0SkJqaUdHelFlckd0NGtlSGM3MkctTmpCT3Fuam5XYmI5ZG5pSWNRMS1iMFQwQ1pweVQ5NkgyWGg5RFhBY2ZHS2hZcEQ3VElYQTl0cU1iSDRGblNZbndHZHhCSm1iQjZ6Q3JzSGh5T0dOVXpfY1h0Q2RNakFydDNuR282ODhFN3ZOQUU5M2VNaVpZNW90dmZ5aWhPakRlZnVIb0tnYUNpNjRJSFhhdHhuYXZqWWc?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMkg3Q0RQbDRiMjdSOTRQWmMyLVd0VndMWVY0X1lLdG90bU14N2FWVkRGWjM2a1dZclNaMVlMREp0eGtxRVNsTDNUN0pQVHg3cG5IVFdyUWJ2QzhPS3ZuMVkwSnNzR2dpN2NyYm1tS1AwcjdKWVhCa2NrUUthZFY4TjRvMFFWUUJlWW5iZDl1TW5NLTZfY0lhNW1nOEJwYVR4amVYM3VR0gGrAUFVX3lxTE1tYnVBWUIzemc2MEhjUzRYblU4Z1AyRjRFWEpsS0VFcWNZRm9WNUIxZjJSMndoQmVncUllVFFrNnljN1k5RTljYk1SQ3VMcGU2MGdacjdMUnVTUkRqUGsyTkoyNTc4S0dGOFItU25XRlBydWJyMXJwQ0Zvb0UydExkdVgtaUdnZDdKWXYzeUZObUlRS1ZxaGstMmxBM2ZIa2EwTHU1akJOVFJMNA?oc=5",
   "names": [
    "Osprey"
   ],
-  "one_line": "Firefighters in New Bedford are battling an engine room fire aboard the docked fishing vessel Osprey.",
-  "recent": [
-   {
-    "published": "2026-12-23T19:58:22+00:00",
-    "source": "New Bedford Guide",
-    "trade": false
-   }
-  ],
-  "score": 45,
+  "one_line": "Firefighters in New Bedford are battling a fire aboard a 110-foot fishing vessel.",
+  "recent": [],
+  "score": 75,
   "sources": [
-   "New Bedford Guide"
+   "New Bedford Guide",
+   "WPRI.com"
   ],
-  "title": "New Bedford Firefighters Battle Engine Room Fire Aboard Docked Fishing Vessel “Osprey”",
+  "title": "Fire aboard 110-foot fishing vessel challenges New Bedford firefighters",
   "topic": "Fishing vessel fire",
   "us": true
  },
@@ -23397,6 +23289,51 @@
   ],
   "title": "Oman's two new naval landing craft christened in Thailand",
   "topic": "New naval landing craft",
+  "us": false
+ },
+ "oman-vessel-accident": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-24T12:52:01+00:00",
+  "brk_score": 65,
+  "checked_old": null,
+  "first_seen": "2026-12-24T12:52:01+00:00",
+  "headlines": [
+   "13 Indians aboard Oman vessel; 8 rescued, 3 injured, 2 missing",
+   "Indian vessel Desh Mahima carries out swift rescue operation in Gulf of Oman"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-24T12:52:01+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObnVvQmZWY244d09jaVhrWDIycE94OW1wcGU1Q254ajg5SUxNTjdNel9GSmlQaEwwN0Z4MHR6LVowVzlISkExRnk3ODA4dlpuVnZtcW5HQVRnY3k5QjJJcEhYaXZycnA3UTNnSkZhaG9kbk44VU5YYndidVFMN29meWlCa0U4UnpndEJWUVpBVmV2dGF1OGfSAZsBQVVfeXFMT0t2N2xpdGw0dGNiUjBqMU1naUc2Wm5ETTZHckp4R2hHM01zRVFoTUN2Mll2NGktamxORUxfOEJVQjlVdGhYWWVsMlY1ZFhxcktBR21zbmxBT2J0cjhoS3ZrMnJNTElxREVyWEVjQTNGdGRzcXJHZTBWSG51TnpCQVg0QmZncUZuSU5VXzNpN3ZQWmctS0VTWEwxZ0k?oc=5",
+   "published": "2026-12-24T12:37:36+00:00",
+   "title": "13 Indians aboard Oman vessel; 8 rescued, 3 injured, 2 missing"
+  },
+  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObnVvQmZWY244d09jaVhrWDIycE94OW1wcGU1Q254ajg5SUxNTjdNel9GSmlQaEwwN0Z4MHR6LVowVzlISkExRnk3ODA4dlpuVnZtcW5HQVRnY3k5QjJJcEhYaXZycnA3UTNnSkZhaG9kbk44VU5YYndidVFMN29meWlCa0U4UnpndEJWUVpBVmV2dGF1OGfSAZsBQVVfeXFMT0t2N2xpdGw0dGNiUjBqMU1naUc2Wm5ETTZHckp4R2hHM01zRVFoTUN2Mll2NGktamxORUxfOEJVQjlVdGhYWWVsMlY1ZFhxcktBR21zbmxBT2J0cjhoS3ZrMnJNTElxREVyWEVjQTNGdGRzcXJHZTBWSG51TnpCQVg0QmZncUZuSU5VXzNpN3ZQWmctS0VTWEwxZ0k?oc=5",
+  "names": [
+   "Desh Mahima"
+  ],
+  "one_line": "A vessel carrying 13 Indian nationals suffered an accident in the Gulf of Oman, resulting in 8 rescues, 3 injuries, and 2 missing persons.",
+  "recent": [
+   {
+    "published": "2026-12-24T12:37:36+00:00",
+    "source": "The Siasat Daily",
+    "trade": false
+   },
+   {
+    "published": "2026-12-24T01:17:15+00:00",
+    "source": "News On AIR",
+    "trade": false
+   }
+  ],
+  "score": 65,
+  "sources": [
+   "The Siasat Daily",
+   "News On AIR"
+  ],
+  "title": "13 Indians aboard Oman vessel; 8 rescued, 3 injured, 2 missing",
+  "topic": "Oman vessel accident",
   "us": false
  },
  "one-green-naming": {
@@ -26378,6 +26315,33 @@
   "topic": "Local newspaper casual column",
   "us": true
  },
+ "rowing-championship": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-24T12:52:01+00:00",
+  "headlines": [
+   "A&N Rowing Team Bags Medals at 27th Sub-Junior National Rowing Championship"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-24T12:52:01+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5tTzdxSnk0MFppM2hKMGJFdk5HRFo1QUlucVlXTmRBNWZvYVU4WEFESGg1NldnMWFjZEtSbnF6OU5YRDBYcFNvaGhn?oc=5",
+   "published": "2026-12-23T18:27:17+00:00",
+   "title": "A&N Rowing Team Bags Medals at 27th Sub-Junior National Rowing Championship"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5tTzdxSnk0MFppM2hKMGJFdk5HRFo1QUlucVlXTmRBNWZvYVU4WEFESGg1NldnMWFjZEtSbnF6OU5YRDBYcFNvaGhn?oc=5",
+  "names": [],
+  "one_line": "The A&N Rowing Team won medals at the 27th Sub-Junior National Rowing Championship.",
+  "recent": [],
+  "score": 10,
+  "sources": [
+   "ANDAMAN SHEEKHA"
+  ],
+  "title": "A&N Rowing Team Bags Medals at 27th Sub-Junior National Rowing Championship",
+  "topic": "Rowing championship results",
+  "us": false
+ },
  "royal-caribbean-celebrity-shared-design": {
   "alerted": null,
   "big_sent": false,
@@ -28157,15 +28121,15 @@
   "eff": 35,
   "first_seen": "2026-12-23T02:01:38+00:00",
   "headlines": [
-   "Chinese yard launches chemical tanker ordered by M.H. Simonsen",
    "Russian yard to build two Ro-Ro barges under $8m contract",
    "VESSEL REVIEW | San Kiwa – New Zealand's Sanford acquires fish and feed transport workboat",
    "VESSEL REVIEW | BAP Chimbote & BAP Talara – Peruvian Navy landing craft with secondary emergency response functions",
    "Preliminary design review completed for Spanish Navy’s next two maritime action ships",
-   "Indian Navy to commission indigenous diving support vessel ‘Nipun’ on Aug 31"
+   "Indian Navy to commission indigenous diving support vessel ‘Nipun’ on Aug 31",
+   "Next-generation offshore patrol vessel ‘Shreyas’ launched at GRSE in Kolkata"
   ],
   "hot": null,
-  "last_seen": "2026-12-24T00:19:27+00:00",
+  "last_seen": "2026-12-24T12:52:01+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUUhadG9IZlVCWVNWRGpjOHkteHdEcnB1MVhWeDl0VzVpazBLeDNqekVYc0JpWTRseFdGZG9RdHl3dkxnLVhtcmhHWmRUY2lDMk0tbE5zX092NGRuclRLWUUwdkJIVl9ucWt4WGFXcEhqVjhFM2FaY3ppOHJOM0xuYm1UeDV0bmFaczY1eDZhQ1lway1hYzlzcEMyZ1lEVzBVaFE?oc=5",
    "published": "2026-12-23T19:44:52+00:00",
@@ -28177,21 +28141,11 @@
    "San Kiwa",
    "BAP Chimbote",
    "BAP Talara",
-   "Nipun"
+   "Nipun",
+   "Shreyas"
   ],
   "one_line": "The Peruvian Navy has received two new landing craft designed for emergency response.",
-  "recent": [
-   {
-    "published": "2026-12-23T17:26:29+00:00",
-    "source": "Baird Maritime",
-    "trade": true
-   },
-   {
-    "published": "2026-12-23T19:44:52+00:00",
-    "source": "DD News",
-    "trade": false
-   }
-  ],
+  "recent": [],
   "score": 35,
   "sources": [
    "Baird Maritime",
@@ -28314,6 +28268,33 @@
   ],
   "title": "Shipping company fined $2 million for concealing oily waste discharges",
   "topic": "Shipping company fined for waste",
+  "us": false
+ },
+ "shipyard-infrastructure-launch": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-24T12:52:01+00:00",
+  "headlines": [
+   "SDP-1 unveiling: HSL in Visakhapatnam launches platform to dock submarines, vessels"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-24T12:52:01+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQ0tsdzktd0VDbGZobkxwNU51eG5KdFFVTTdQMGNmdm12bjgwQkY0bTJQcmtmdVJ6SGRobEZrdTFCbVZKQ3FoVXY1V0ZrR2NycFhSbEVIc3hNQXpzbDdmc2c3T0ozVDYtVTBaUlF5YkhNN1FjUGpVZHp6SHVRWmFWTkYtY0I3Y3doMm1qTDlBQS1oMVY2SkV4RXZtZ1cyREZ3bUY0ME5YeG1fUGtsWGNZNjhHNi1lNTRMbUJ30gHCAUFVX3lxTFBmNE1BMmVVUnR3MTJ2bmVIYU43N1A1VmItWU91aldzbEhjSHVXZ0NKZ21IVlJrM2FrNFJWQ0xZN3Ixc1otWlRDWFlzcXpsWnNOLTRtVUI2MU1QY2xyd2dUZ01qaFZUSW1XUWVqbDIxMHFETUZ1QlhKUnF6Umw1R2V1UllILWdOc0FlbDREWHpuZERIbHNqQ2thZW1xMnI4VDQ2Z0ZKMDYtYkNzNXM0Ukc5RWI4Uy1FdTY0UzUwaEtHbWJB?oc=5",
+   "published": "2026-12-23T13:41:50+00:00",
+   "title": "SDP-1 unveiling: HSL in Visakhapatnam launches platform to dock submarines, vessels"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQ0tsdzktd0VDbGZobkxwNU51eG5KdFFVTTdQMGNmdm12bjgwQkY0bTJQcmtmdVJ6SGRobEZrdTFCbVZKQ3FoVXY1V0ZrR2NycFhSbEVIc3hNQXpzbDdmc2c3T0ozVDYtVTBaUlF5YkhNN1FjUGpVZHp6SHVRWmFWTkYtY0I3Y3doMm1qTDlBQS1oMVY2SkV4RXZtZ1cyREZ3bUY0ME5YeG1fUGtsWGNZNjhHNi1lNTRMbUJ30gHCAUFVX3lxTFBmNE1BMmVVUnR3MTJ2bmVIYU43N1A1VmItWU91aldzbEhjSHVXZ0NKZ21IVlJrM2FrNFJWQ0xZN3Ixc1otWlRDWFlzcXpsWnNOLTRtVUI2MU1QY2xyd2dUZ01qaFZUSW1XUWVqbDIxMHFETUZ1QlhKUnF6Umw1R2V1UllILWdOc0FlbDREWHpuZERIbHNqQ2thZW1xMnI4VDQ2Z0ZKMDYtYkNzNXM0Ukc5RWI4Uy1FdTY0UzUwaEtHbWJB?oc=5",
+  "names": [],
+  "one_line": "Hindustan Shipyard Limited launched a new platform for docking submarines and vessels in Visakhapatnam.",
+  "recent": [],
+  "score": 30,
+  "sources": [
+   "The Hindu"
+  ],
+  "title": "SDP-1 unveiling: HSL in Visakhapatnam launches platform to dock submarines, vessels",
+  "topic": "Shipyard platform launch",
   "us": false
  },
  "silver-muse-mumbai-cruise-season": {
@@ -29877,6 +29858,39 @@
   "title": "23-year-old Sturgis man found safe after months-long search",
   "topic": "Sturgis man found safe",
   "us": true
+ },
+ "submarine-tech-explainer": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-24T12:52:01+00:00",
+  "headlines": [
+   "What Is AIP (Air-Independent Propulsion) in Submarines?"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-24T12:52:01+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBTNDIyMEZBSzdER0owRFNCTVJocFc0cE9SWGZBamgyU2JETUNtdjhiekotMGJSYm5GVHNxWVd0VkRLVzdxaVduM3hEODdWTERLTXI4M3AxM1huZXhtaHFXYzBYd2VYVEFHaDhNWUNmRjd5b01qWkpCS2p3?oc=5",
+   "published": "2026-12-24T05:30:00+00:00",
+   "title": "What Is AIP (Air-Independent Propulsion) in Submarines?"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBTNDIyMEZBSzdER0owRFNCTVJocFc0cE9SWGZBamgyU2JETUNtdjhiekotMGJSYm5GVHNxWVd0VkRLVzdxaVduM3hEODdWTERLTXI4M3AxM1huZXhtaHFXYzBYd2VYVEFHaDhNWUNmRjd5b01qWkpCS2p3?oc=5",
+  "names": [],
+  "one_line": "An educational overview of how Air-Independent Propulsion works in submarines.",
+  "recent": [
+   {
+    "published": "2026-12-24T05:30:00+00:00",
+    "source": "Envanter Medya",
+    "trade": false
+   }
+  ],
+  "score": 40,
+  "sources": [
+   "Envanter Medya"
+  ],
+  "title": "What Is AIP (Air-Independent Propulsion) in Submarines?",
+  "topic": "Submarine technology explainer",
+  "us": false
  },
  "subversion-movie-trailer": {
   "alerted": null,
@@ -32307,38 +32321,38 @@
   "eff": 40,
   "first_seen": "2026-12-23T01:12:33+00:00",
   "headlines": [
-   "UK completes world-first dismantling of nuclear submarine reactor compartment for recycling",
    "UK dismantles nuclear submarine in world-first recycling project",
    "How Britain is turning a Cold War submarine into reusable steel",
    "Luke Pollard hails British first as Royal Navy nuclear submarine Swiftsure is prepared for recycling",
    "Babcock says it has completed world-first dismantling of UK nuclear submarine Swiftsure at Rosyth",
-   "Babcock Completes First UK Nuclear Submarine Dismantling at Rosyth"
+   "Babcock Completes First UK Nuclear Submarine Dismantling at Rosyth",
+   "Famous Barrow-built Cold War submarine dismantled and recycled"
   ],
   "hot": null,
-  "last_seen": "2026-12-24T06:50:29+00:00",
+  "last_seen": "2026-12-24T12:52:01+00:00",
   "latest": {
-   "link": "https://www.bairdmaritime.com/security/naval/naval-submersibles/hms-swiftsure-dismantling-completed-rosyth",
-   "published": "2026-12-24T04:02:31+00:00",
-   "title": "Structural dismantling completed on ex-Royal Navy submarine Swiftsure"
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNaFVSUS1QVXNlLUpNaEw0YUZjejA5Y3VVMktON3BKMFNaZWZzVWR0dzI3S1J1Q1EtR2o4SUx0QnN1a19hOEJkY3RPc0haY3o0bWh0V0VfZGluUkdoOUJsdnRmaWZHaGphN1pTZS1hOTNubVU4X3B3Y09jSXAzdkt1ZFk1dDR4UFpZb19tZzBrVGNCdUdvdVE0?oc=5",
+   "published": "2026-12-24T11:25:00+00:00",
+   "title": "Famous Barrow-built Cold War submarine dismantled and recycled"
   },
-  "link": "https://www.bairdmaritime.com/security/naval/naval-submersibles/hms-swiftsure-dismantling-completed-rosyth",
+  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNaFVSUS1QVXNlLUpNaEw0YUZjejA5Y3VVMktON3BKMFNaZWZzVWR0dzI3S1J1Q1EtR2o4SUx0QnN1a19hOEJkY3RPc0haY3o0bWh0V0VfZGluUkdoOUJsdnRmaWZHaGphN1pTZS1hOTNubVU4X3B3Y09jSXAzdkt1ZFk1dDR4UFpZb19tZzBrVGNCdUdvdVE0?oc=5",
   "names": [
    "Swiftsure"
   ],
-  "one_line": "Structural dismantling of the former Royal Navy submarine Swiftsure has been completed for material recycling.",
+  "one_line": "A historic Cold War submarine has been dismantled and recycled in the UK.",
   "recent": [
-   {
-    "published": "2026-12-23T18:54:00+00:00",
-    "source": "The Maritime Executive",
-    "trade": true
-   },
    {
     "published": "2026-12-24T04:02:31+00:00",
     "source": "Baird Maritime",
     "trade": true
+   },
+   {
+    "published": "2026-12-24T11:25:00+00:00",
+    "source": "NW Mail",
+    "trade": false
    }
   ],
-  "score": 40,
+  "score": 45,
   "sources": [
    "Mirage News",
    "The Defense Post",
@@ -32357,9 +32371,10 @@
    "Latest news from Azerbaijan",
    "www.labourhome.co.uk",
    "Defence Industry Europe",
-   "The Defense Watch"
+   "The Defense Watch",
+   "NW Mail"
   ],
-  "title": "Structural dismantling completed on ex-Royal Navy submarine Swiftsure",
+  "title": "Famous Barrow-built Cold War submarine dismantled and recycled",
   "topic": "Nuclear submarine recycling",
   "us": false
  },
