@@ -1,4 +1,4 @@
-# News board — Thu 24 Dec 01:49 Vilnius
+# News board — Thu 24 Dec 02:19 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -14,7 +14,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 3 outlets · first report 47 h ago · [news](https://editorial.rottentomatoes.com/article/weekend-box-office-avengers-doomsday-week-1/)
 - **61** 🇺🇸 **Bam Margera arrested Florida DUI** — Former reality TV star and 'Jackass' cast member Bam Margera was arrested on a felony DUI charge in Ocala, Florida.
   - Angle: 'Jackass' star Bam Margera arrested on felony DUI charge in Florida · Show: police mugshot · Next: First court appearance
-  - 24 outlets · first report 19 h ago · [news](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNS1BhM1pUbnhhUktha01GYy1FUlp0MFBxSHFnYVBFM1F5TmtWSll2WE8xTThTVDRfY0lvNE84SWtBTmJfNnhpTER6RG1zRXFjSWVERHJhekRFRUZ6eVhNR1Bua2FYQlY1Tk01VXVnUllhTmotaXlfOW1TcldtWHhRZHBRQjNQWkw2UTJsZDVIdGY2MmtjTS1NZDFRWG9OR2xvVG5zdHVWdXI5ZkNJWDNZNWg2VG4weHA1dDJoRHlZR29EU1RfRWRyUQ?oc=5)
+  - 24 outlets · first report 20 h ago · [news](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNS1BhM1pUbnhhUktha01GYy1FUlp0MFBxSHFnYVBFM1F5TmtWSll2WE8xTThTVDRfY0lvNE84SWtBTmJfNnhpTER6RG1zRXFjSWVERHJhekRFRUZ6eVhNR1Bua2FYQlY1Tk01VXVnUllhTmotaXlfOW1TcldtWHhRZHBRQjNQWkw2UTJsZDVIdGY2MmtjTS1NZDFRWG9OR2xvVG5zdHVWdXI5ZkNJWDNZNWg2VG4weHA1dDJoRHlZR29EU1RfRWRyUQ?oc=5)
 - **55** 🇺🇸 **Marco Lopez death** — Actor Marco Lopez, known for his roles in 'Emergency!' and 'Dragnet 1967', has passed away at age 91.
   - Angle: Emergency! actor Marco Lopez dies at 91 · Show: actor photos
   - 10 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMivgFBVV95cUxQTFhyV2wxV2hTWDRnNkljNDY3TVAxeDVzV0E4NGpyck1WYXRsdl9HZVVUd0FTVGdNSVRQQVBqcW9ZeWRoTmhlSFhCY0hTNzB4a2ZIZHdIM25falJyM1pCSlIxeGI5WmtmMzlpV1NPQU8xclhxa0hKVXMwM1RHVk1jd0NncWtjV0lJUEZXVXRJdUhZcy1ybVhXeGItQU15QzhDMUoxNEJheWtmNy1CVDRYeUwzRFVUS3N6M2tvS0pB?oc=5)

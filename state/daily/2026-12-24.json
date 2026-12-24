@@ -1,5 +1,5 @@
 {
- "ai_calls": 22,
+ "ai_calls": 27,
  "alerts": [],
  "blocked": [
   {
@@ -189,6 +189,69 @@
    "score": 40,
    "story": "coast-guard-missing-person-search",
    "title": "Missing visitor found after police, CICG search",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "daily-news-roundup",
+   "title": "WATCH: Dashcam captures lightning striking a tree along I-12 near Tangipahoa Parish on Dec. 23",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "coast-guard-missing-person-search",
+   "title": "Boat Capsizes in Florida Everglades, Boaters Rescued",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "attack-on-titan-game",
+   "title": "Attack on Titan Fortnite Skins Return for the First Time in 3 Years",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "history-trivia-list",
+   "title": "Clint Eastwood, Hollywood’s Tough Guy Titan and Oscar-Winning Director, Dies at 96",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "daily-news-roundup",
+   "title": "Review: Callaway GBB Epic and Epic Sub Zero Drivers",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "ship-launches-2026",
+   "title": "Indian Navy to commission indigenous diving support vessel ‘Nipun’ on Aug 31",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "daily-news-roundup",
+   "title": "Submarine Cable Fault May Affect Internet in Pakistan",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "i-15-fiery-wreck",
+   "title": "Mother of 7 identified as driver who escaped fiery California freeway wreck only to plunge to her death",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 50,
+   "story": "schooner-roseway-water-ingress",
+   "title": "Update: Roseway Allowed To Reach Rockland and Relative Safety",
    "us": true
   }
  ],
