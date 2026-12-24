@@ -1,11 +1,11 @@
-# News board — Thu 24 Dec 19:24 Vilnius
+# News board — Thu 24 Dec 19:54 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## SPACE
-- **98** 🇺🇸 🎥 **SpaceX Starship historic catch** — SpaceX successfully completed a historic double catch of both the Starship and Super Heavy booster.
-  - Angle: SpaceX makes history with first successful double Starship catch · Show: rocket catch footage · Next: next Starship test flight
-  - 87 outlets · first report 45 h ago · YT best: Associated Press 1.1M in 10.9h · [news](https://news.google.com/rss/articles/CBMikAJBVV95cUxQT3hYMURnTFRrX2NXdUR1b0h6cEMzakx4OG1qekVBUjRhSkMwMUZvVExadVlmNUExbjVEN1U2YjVNd2dkMjh3WkNGMHI1aGJ3MG9vRHR0VDJ4cDE5ZnlBSFJZaDZFVGl0YkpoWDdlQlM1VEpjNlp4eTFxUnk0a1dYOE5OYzZ1RFhDZUtMU0MxX1dRczl0X3M0UDl1RWRtYnRnMld3aWtNWGVqYmxzc2IxNFM1SzFMVzZISXZ5LTJrZ0MzNU9ndGJ2al95TFFzX2tzbzhSVUZMT1l2aDdIWG45UTBhMGNqMEtJX0o0T1lnN3pfR3ZSd2ZXUW5FYkxjZTVYWm1ISWxHdkZweXl6ek9JRA?oc=5)
+- **98** 🇺🇸 🎥 **SpaceX Starship double catch** — SpaceX achieved a historic double-catch of Starship and Super Heavy boosters using the Mechazilla tower chopsticks on Flight 16.
+  - Angle: Incredible footage of Starship being caught by the Mechazilla chopsticks on Flight 16 · Show: Mechazilla tower rocket catch · Next: Next Starship test flight
+  - 89 outlets · first report 45 h ago · YT best: Associated Press 1.1M in 10.9h · [news](https://news.google.com/rss/articles/CBMikAJBVV95cUxQT3hYMURnTFRrX2NXdUR1b0h6cEMzakx4OG1qekVBUjRhSkMwMUZvVExadVlmNUExbjVEN1U2YjVNd2dkMjh3WkNGMHI1aGJ3MG9vRHR0VDJ4cDE5ZnlBSFJZaDZFVGl0YkpoWDdlQlM1VEpjNlp4eTFxUnk0a1dYOE5OYzZ1RFhDZUtMU0MxX1dRczl0X3M0UDl1RWRtYnRnMld3aWtNWGVqYmxzc2IxNFM1SzFMVzZISXZ5LTJrZ0MzNU9ndGJ2al95TFFzX2tzbzhSVUZMT1l2aDdIWG45UTBhMGNqMEtJX0o0T1lnN3pfR3ZSd2ZXUW5FYkxjZTVYWm1ISWxHdkZweXl6ek9JRA?oc=5)
 - **98** 🇺🇸 🎥 **SpaceX Starship double catch** — SpaceX has successfully completed a historic double catch of its Starship rocket stages.
   - Angle: SpaceX completes historic double catch · Show: rocket catch
   - 5 outlets · first report 45 h ago · YT best: Associated Press 1.1M in 11.8h · [news](https://news.google.com/rss/articles/CBMihwFBVV95cUxQZ3RLdTA2aXRPOWMtTlB2MXhaRnZMME1RblRIMmNhN1kwbVpvZTN0dlBka21CZURvY0VkX0JCMlp1UTJpZUg5NThyTUlJcExhZDJ0Q0pwUV9OMEs4Tl9VeUpYR2djZ0gzYWRHUlB0Z29aX20zV2k2T1dxeVZJLTl3RVB4TnYxS2_SAYwBQVVfeXFMT1FhNVBUandoMVhtYWtaMWdHcGwzdFZYbXRFbTVBd1dELXNkR2Z6OXVUMEgySTRGSkNnU3RjWU9Mb1hfOVhnc1BjTHFDMU1oaHZJV0s2bGptTWI5cHFyX052dDdiSDJYclJCaFZ5TWhBOVhUdUNJdjRUbTRlbk5UOVRwNjdidFV1OF9XOHA?oc=5)
