@@ -1,5 +1,5 @@
 {
- "ai_calls": 57,
+ "ai_calls": 62,
  "alerts": [],
  "blocked": [
   {
@@ -489,6 +489,13 @@
    "score": 65,
    "story": "bengal-ferry-rescue",
    "title": "Coast Guard rescues 105 pilgrims after ferry gets stranded off Bengal coast",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "bengal-ferry-rescue",
+   "title": "Coast Guard rescues 105 pilgrims from ferry near Sagar Island",
    "us": false
   }
  ],

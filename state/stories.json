@@ -1083,53 +1083,6 @@
   "topic": "American Heritage collision, New Orleans",
   "us": true
  },
- "ammonia-fueled-pacific-voyage": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -21,
-  "first_seen": "2026-12-16T19:07:30+00:00",
-  "headlines": [
-   "First ammonia-fueled Pacific voyage with ME-LGIA delivers positive operating experience",
-   "Everllence ME-LGIA Engine Gains Sea-Going Experience on Ammonia",
-   "Everllence B&W ME-LGIA Builds Sea-Going Experience with Ammonia Propulsion"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-17T03:32:30+00:00",
-  "latest": {
-   "link": "https://maritime-executive.com/article/everllence-b-w-me-lgia-builds-sea-going-experience-with-ammonia-propulsion",
-   "published": "2026-12-17T01:59:12+00:00",
-   "title": "Everllence B&W ME-LGIA Builds Sea-Going Experience with Ammonia Propulsion"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNc3RvTGt2cUxRaDBHM2l6bmRDaDBzTDM3dUhyRXVUWnpRYU93VF9LWWNrX1I0NXNJVWRqQnlmTTFFUWpqcTd5d0UyeXdSMkhmcEk2YndQclhqdzdfS1ZJbWNqSzc0Q3BsZjJJQ0Z6M3FaTWNybHgzcnExYjJMdm9jMGRfVXhpUTZEd3JqWmMtVDlNT3FGbjhFblE5dllac195Y0hVSUhBaU43RXdvbUtnYzUzNDR3TnQtaEpj?oc=5",
-  "names": [],
-  "one_line": "The first ammonia-fueled Pacific voyage delivers positive operating experience using the ME-LGIA system.",
-  "recent": [
-   {
-    "published": "2026-12-16T18:20:35+00:00",
-    "source": "Marine Log",
-    "trade": false
-   },
-   {
-    "published": "2026-12-16T19:09:00+00:00",
-    "source": "The Maritime Executive",
-    "trade": true
-   },
-   {
-    "published": "2026-12-17T01:59:12+00:00",
-    "source": "The Maritime Executive",
-    "trade": true
-   }
-  ],
-  "score": 35,
-  "sources": [
-   "Marine Log",
-   "The Maritime Executive"
-  ],
-  "title": "First ammonia-fueled Pacific voyage with ME-LGIA delivers positive operating experience",
-  "topic": "First ammonia-fueled Pacific voyage",
-  "us": true
- },
  "ancient-fish-longevity-discovery": {
   "alerted": null,
   "big_sent": false,
@@ -2999,18 +2952,20 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-24T03:05:51+00:00",
+  "brk_at": "2026-12-24T03:44:51+00:00",
   "brk_score": 65,
+  "checked_old": null,
   "first_seen": "2026-12-24T03:05:51+00:00",
   "headlines": [
-   "Coast Guard rescues 105 pilgrims after ferry gets stranded off Bengal coast"
+   "Coast Guard rescues 105 pilgrims after ferry gets stranded off Bengal coast",
+   "Coast Guard rescues 105 pilgrims from ferry near Sagar Island"
   ],
   "hot": null,
-  "last_seen": "2026-12-24T03:05:51+00:00",
+  "last_seen": "2026-12-24T03:44:51+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNY1JkOWJ6bGpzU3dDQ3FJY3E3ZEpXTVNxamZfS3dweXRVQjVLdEVybWFFbDh6RDZ0VW5USzVCYlFUSzQ4bUNKUVF6R2ttMjZsQWNvLWlTWlk3Q2Rud2w1UlUwUnByQ2NkVXViV0czUWk4emt1QTZwRnlUeHZDY3Q0aTU0NjlnbWZHdTFWckc5U3pPWVBwbFc4ZzVMa0V0TjVHckJSTW9VU3psbl9uQkNXUWxTMk0?oc=5",
-   "published": "2026-12-24T02:58:53+00:00",
-   "title": "Coast Guard rescues 105 pilgrims after ferry gets stranded off Bengal coast"
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbkVqUS1mQnVkY1MybGhuT01GRFlDcXdFSWd2VnAzTHFhQ3FDWTM5aG9EZGxhWmk2VGQ3eHFoZGYwUjZKTml6YVNSUWp3cWcwWXBzNWtJX09rVlk4SGV2OTRaNVZRRnFXWVBLS3hoMnJ1RlFxWndqeXhNeUpzRUk3TFJCSXBCa1NNa1hhOEJUWXJLV1RkOGQyWWFqbzJmdUlQMEpSNHJKN0xkdw?oc=5",
+   "published": "2026-12-24T03:13:57+00:00",
+   "title": "Coast Guard rescues 105 pilgrims from ferry near Sagar Island"
   },
   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNY1JkOWJ6bGpzU3dDQ3FJY3E3ZEpXTVNxamZfS3dweXRVQjVLdEVybWFFbDh6RDZ0VW5USzVCYlFUSzQ4bUNKUVF6R2ttMjZsQWNvLWlTWlk3Q2Rud2w1UlUwUnByQ2NkVXViV0czUWk4emt1QTZwRnlUeHZDY3Q0aTU0NjlnbWZHdTFWckc5U3pPWVBwbFc4ZzVMa0V0TjVHckJSTW9VU3psbl9uQkNXUWxTMk0?oc=5",
   "names": [],
@@ -3020,11 +2975,17 @@
     "published": "2026-12-24T02:58:53+00:00",
     "source": "India Today",
     "trade": false
+   },
+   {
+    "published": "2026-12-24T03:13:57+00:00",
+    "source": "NewsBytes",
+    "trade": false
    }
   ],
   "score": 65,
   "sources": [
-   "India Today"
+   "India Today",
+   "NewsBytes"
   ],
   "title": "Coast Guard rescues 105 pilgrims after ferry gets stranded off Bengal coast",
   "topic": "Ferry rescue Bengal coast",
@@ -15309,51 +15270,6 @@
   ],
   "title": "I-64 repairs ahead of schedule; Eastbound lanes reopening today",
   "topic": "I-64 highway repairs",
-  "us": true
- },
- "i-64-rockslide-tractor-trailer": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-16T23:10:55+00:00",
-  "brk_score": 25,
-  "eff": -31,
-  "first_seen": "2026-12-16T19:07:30+00:00",
-  "headlines": [
-   "WATCH: Rockslide overturns a tractor-trailer, closes part of I-64 in Virginia indefinitely",
-   "Camera captures rockslide hitting semi on I-64 in Virginia",
-   "I-64 remains closed after rockslide",
-   "State of emergency declared to support recovery efforts following I-64 Rockslide"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-17T03:32:30+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNUXdsUExwQzhicU1peXFXeHdnbjBLS0tmanVLS3VzSk1HU0p2ZXY3VEkwM2U1SVp5S3RsMTVVWEoyc09jYTBGS2ZNVnVneExTTXRWSFJFYnJrTkFSbk1RUm90SVFST0VMNlUyMHRPdXY2R0FvbU95TnNTQ2t5YzBvdzR6TVRFUURBbFlWTkdXM0hlUmIxZG1uQXdPUy1lOWU4XzJXTFdMZ3JLUmlmOWhBdXEwWnkyU1J4dXk2ckpEVS1oQjFWdkw2MVY1X1h3Ym1DNjNSTndCVWZvdkFR?oc=5",
-   "published": "2026-12-17T02:00:00+00:00",
-   "title": "State of emergency declared to support recovery efforts following I-64 Rockslide"
-  },
-  "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPSks3a2xESXprdlRZeXNYbWFaSlpJVW9yTVFJZFZKMXotNXdNT1oyWkdyZzhUbmdYSzlwMUtNREtzLXhNTXNhUFJlMHZ6TTR3QzFoLXVZbWlabEQydnFBZEZZT1BBczJCaGx3RzVxcURNSHR4cnc0c1NaMlBkV1JIT1VqTUVMdl9FSGR5RjNnd0xUSmFieV9GaThDUDV1QzdSUUJqU0l4U29MQ0VmZ1FXck0zd1JONmlTbGpiUGtJRkdIWFdQVUZrWkwtYm0tQVc5RmcxRkZjT3J2cmhzUDFF?oc=5",
-  "names": [],
-  "one_line": "A rockslide overturns a tractor-trailer and closes part of I-64 in Virginia indefinitely.",
-  "recent": [
-   {
-    "published": "2026-12-16T20:00:00+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   },
-   {
-    "published": "2026-12-17T02:00:00+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "NewsBreak: Local News & Alerts",
-   "The Weather Channel"
-  ],
-  "title": "WATCH: Rockslide overturns a tractor-trailer, closes part of I-64 in Virginia indefinitely",
-  "topic": "Rockslide closes part of I-64",
   "us": true
  },
  "i-65-sumner-county-crane-crash": {
