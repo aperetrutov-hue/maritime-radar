@@ -1,5 +1,5 @@
 {
- "ai_calls": 252,
+ "ai_calls": 253,
  "alerts": [],
  "blocked": [
   {
@@ -261,6 +261,16 @@
    "conf": 90,
    "reason": "Regional maritime security threats and conflict-related shipping risks",
    "title": "Gulf shipping faces mounting security pressure as year-end approaches"
+  },
+  {
+   "conf": 100,
+   "reason": "The ship was damaged by a drone in the ongoing Russia-Ukraine conflict.",
+   "title": "Ukraine Starts Auction for Seized Cargo Ship Damaged by Drone"
+  },
+  {
+   "conf": 70,
+   "reason": "Diplomatic relations involving Iran, a party to regional conflicts.",
+   "title": "Iran ready to resolve differences with Europe, Pezeshkian says"
   }
  ],
  "items": [
@@ -1802,6 +1812,27 @@
    "score": 10,
    "story": "highway-accident",
    "title": "Injury crash near Chatham Road in Chapin, Chapin SC",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "wind-turbine-ship-allision-england",
+   "title": "A 433-foot ship turning inside a Danish port with nine wind turbine blades hanging 197 feet over its side swept them into the crane of a ship tied up nearby, damaged all nine and then hit the dock about six minutes later, and no alarm had gone off",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 70,
+   "story": "lake-superior-wreck-discovery-19th-century",
+   "title": "146-Year-Old Sunken Ship Found Nearly Intact in Lake Superior",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "shipping-logistics-explainer",
+   "title": "A cargo ship lost thousands of Nike trainers in the Pacific in May 1990, and within months, around 1,600",
    "us": true
   }
  ],
