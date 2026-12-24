@@ -6615,17 +6615,36 @@
   "what": "The operator of the boat involved in the fatal New York Harbor capsizing has entered a guilty plea."
  },
  {
-  "alts": [],
+  "alts": [
+   [
+    "airport",
+    "causing",
+    "chao",
+    "ground",
+    "major",
+    "severe",
+    "stop",
+    "storm",
+    "travel",
+    "triggered",
+    "widespread",
+    "winter"
+   ]
+  ],
   "at": "2026-12-24T18:53:25+00:00",
   "id": [
    "christmas",
-   "eve"
+   "eve",
+   "northeast"
   ],
   "key": "us-airport-ground-stops",
   "kind": "event",
   "niche": "FLIGHT",
   "src": "first",
-  "tid": [],
+  "tid": [
+   "christmas",
+   "eve"
+  ],
   "tk": [
    "airport",
    "causing",
@@ -6641,5 +6660,35 @@
    "winter"
   ],
   "what": "The FAA has issued ground stops at major US airports due to a severe winter storm, causing widespread Christmas Eve travel disruptions."
+ },
+ {
+  "alts": [],
+  "at": "2026-12-24T23:16:45+00:00",
+  "id": [
+   "delta",
+   "minneapolisst",
+   "msp"
+  ],
+  "key": "delta-msp-taxiway-incident",
+  "kind": "event",
+  "niche": "FLIGHT",
+  "src": "first",
+  "tid": [
+   "delta",
+   "msp"
+  ],
+  "tk": [
+   "190",
+   "airport",
+   "evacuation",
+   "forcing",
+   "international",
+   "minneapoli",
+   "passenger",
+   "paul",
+   "slid",
+   "taxiway"
+  ],
+  "what": "A Delta flight slid off a taxiway at Minneapolis-St. Paul International Airport, forcing the evacuation of 190 passengers."
  }
 ]

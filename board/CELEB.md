@@ -1,4 +1,4 @@
-# News board — Fri 25 Dec 00:47 Vilnius
+# News board — Fri 25 Dec 01:16 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -17,7 +17,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 24 outlets · first report 42 h ago · [news](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNS1BhM1pUbnhhUktha01GYy1FUlp0MFBxSHFnYVBFM1F5TmtWSll2WE8xTThTVDRfY0lvNE84SWtBTmJfNnhpTER6RG1zRXFjSWVERHJhekRFRUZ6eVhNR1Bua2FYQlY1Tk01VXVnUllhTmotaXlfOW1TcldtWHhRZHBRQjNQWkw2UTJsZDVIdGY2MmtjTS1NZDFRWG9OR2xvVG5zdHVWdXI5ZkNJWDNZNWg2VG4weHA1dDJoRHlZR29EU1RfRWRyUQ?oc=5)
 - **45** 🇺🇸 **Bobby Shantz death** — Bobby Shantz, the 1952 American League MVP and last living Philadelphia Athletics player, died at 101.
   - Angle: 1952 AL MVP Bobby Shantz dies at 101 · Show: baseball photos
-  - 6 outlets · first report 30 h ago · [news](https://news.google.com/rss/articles/CBMikwFBVV95cUxPcGQ0X1RrTURQcktpLWJSR1l5YktQaTRIQ2xKb0pTTEgzNVRmeXQ1eUk4SzA2VkhYN2hBUW5pdmNCT0ZJX3FKUW8xdTVaMm1OT29ueXlvckxsS3V4UnZaTEs1VFdrUS1VeFhBTndXMm9NeE1XWDZWSC1sdjhieGtIeWd3RDFPMUdpSjBsdXlBb3VGV1U?oc=5)
+  - 6 outlets · first report 31 h ago · [news](https://news.google.com/rss/articles/CBMikwFBVV95cUxPcGQ0X1RrTURQcktpLWJSR1l5YktQaTRIQ2xKb0pTTEgzNVRmeXQ1eUk4SzA2VkhYN2hBUW5pdmNCT0ZJX3FKUW8xdTVaMm1OT29ueXlvckxsS3V4UnZaTEs1VFdrUS1VeFhBTndXMm9NeE1XWDZWSC1sdjhieGtIeWd3RDFPMUdpSjBsdXlBb3VGV1U?oc=5)
 - **43** **Centella death** — Mexican wrestling star Centella has died at age 25 following a car accident.
   - Angle: Lucha Libre star Centella dies at 25 in car accident · Show: wrestling photos
   - 4 outlets · first report 33 h ago · [news](https://news.google.com/rss/articles/CBMib0FVX3lxTE5GR2dIN0lkZFFZMmdWSkRDdDRRZ1U5R2FXakpyamtxUDBQQnBGSnpQM2Z5d2hmTk5PcjY4VGhjcjVUbDljcEF4MjB5ajBTT0RmWldMLUhKSUtiWG55eVlnTEZCYVJ6VjNyckNhZ3NBMA?oc=5)

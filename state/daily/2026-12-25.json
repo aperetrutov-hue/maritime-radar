@@ -1,5 +1,5 @@
 {
- "ai_calls": 10,
+ "ai_calls": 15,
  "alerts": [],
  "blocked": [
   {
@@ -92,9 +92,25 @@
    "story": "seoul-ship-collision-spill",
    "title": "Lee Orders All-Out Effort to Contain Oil Spill After Ship Collision",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "jindo-tanker-collision",
+   "title": "South Korean President Lee Orders All-Out Marine Pollution Effort After Jindo Collision",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "greek-wreck-archaeology",
+   "title": "Winter seas off Lizard Point are moving a 1721 shipwreck’s cannon",
+   "us": false
   }
  ],
  "morning_sent": false,
- "world_sent": [],
+ "world_sent": [
+  "delta-msp-taxiway-incident"
+ ],
  "yt_searches": 0
 }

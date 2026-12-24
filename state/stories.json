@@ -8569,42 +8569,6 @@
   "topic": "Deepwater Horizon health risks study",
   "us": false
  },
- "delhi-yamuna-river-cruise": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-17T23:07:02+00:00",
-  "brk_score": 25,
-  "eff": -33,
-  "first_seen": "2026-12-17T23:07:02+00:00",
-  "headlines": [
-   "IN PHOTOS: Delhi launches first-of-its-kind Yamuna river cruise"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-17T23:07:02+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNN0tIVHo2aTRtclZzNDZ4OHhFUkpuWnhBM1FjVFBhOEd0MlFXNE5hcXlmbDNOR2xQQzJKb0t6bm9nUmVTMlRsbHkxcGZ1QlVsa21YSG1maGtROFU4OFhMNWtDdndhbFNhVTIyTDVkS3A2MDZ3dUdUZkxiTU0xZjlxcFlZbEtLOUVzbzNQLXZVa2pDXzVTbmQtUmY4UVdQSXJFeml4ZXpOUFI2YVhlVndGTTFYVkY2cll2?oc=5",
-   "published": "2026-12-17T20:23:56+00:00",
-   "title": "IN PHOTOS: Delhi launches first-of-its-kind Yamuna river cruise"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNN0tIVHo2aTRtclZzNDZ4OHhFUkpuWnhBM1FjVFBhOEd0MlFXNE5hcXlmbDNOR2xQQzJKb0t6bm9nUmVTMlRsbHkxcGZ1QlVsa21YSG1maGtROFU4OFhMNWtDdndhbFNhVTIyTDVkS3A2MDZ3dUdUZkxiTU0xZjlxcFlZbEtLOUVzbzNQLXZVa2pDXzVTbmQtUmY4UVdQSXJFeml4ZXpOUFI2YVhlVndGTTFYVkY2cll2?oc=5",
-  "names": [],
-  "one_line": "Delhi launches its first-of-its-kind river cruise on the Yamuna.",
-  "recent": [
-   {
-    "published": "2026-12-17T20:23:56+00:00",
-    "source": "Mid-Day",
-    "trade": false
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "Mid-Day"
-  ],
-  "title": "IN PHOTOS: Delhi launches first-of-its-kind Yamuna river cruise",
-  "topic": "Delhi Yamuna river cruise launch",
-  "us": false
- },
  "delta-passenger-indicted-dfw-diversion": {
   "alerted": null,
   "big_sent": false,
@@ -11419,10 +11383,11 @@
    "Sunken Remains of an Ancient Settlement Discovered Beneath the Mediterranean Sea Reveal Clues to the Bronze Age",
    "Shipwreck believed to be the world's oldest discovered off the coast of Turkey",
    "Archaeological discovery: Bronze Age shipwreck off the Mediterranean coast reveals vessels up to 4,700 years old",
-   "World’s Oldest Shipwreck Discovered"
+   "World’s Oldest Shipwreck Discovered",
+   "Winter seas off Lizard Point are moving a 1721 shipwreck’s cannon"
   ],
   "hot": null,
-  "last_seen": "2026-12-24T21:29:07+00:00",
+  "last_seen": "2026-12-24T23:16:45+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOTEJtamdkY2NENTZyTmJwbnpfR2g3c1V0WndpWENZam90ZDlYVHdoWmZLRmJ4RUNieFBBWlN2UTA2TWxOclF3RlQyYlc3a0Uyck1UazNvbFJuRGlpQW80aWhyd0ZoMk5LYnAtajBkbVVKVEJ6ZndnX2Y3V0tmWTVkekYwc3VYeDE5TjY2TVl5TkFsVzhqQ29CVVpFX2xOWnJSU0pLZGFFS3pnWXNLSjVMdjJNZS1WcUlqVTVlRWxqXzVsTW9lUThQaTJHaElfYks2TlZIR0Nhdmg3WVhGOUE?oc=5",
    "published": "2026-12-24T21:08:00+00:00",
@@ -11441,6 +11406,11 @@
     "published": "2026-12-24T19:21:34+00:00",
     "source": "Archaeology Magazine",
     "trade": false
+   },
+   {
+    "published": "2026-12-24T15:31:10+00:00",
+    "source": "CornishStuff",
+    "trade": false
    }
   ],
   "score": 45,
@@ -11449,7 +11419,8 @@
    "Discover Magazine",
    "ABC News - Breaking News, Latest News and Videos",
    "El Cronista",
-   "Archaeology Magazine"
+   "Archaeology Magazine",
+   "CornishStuff"
   ],
   "title": "Shipwreck believed to be the world's oldest discovered off the coast of Turkey",
   "topic": "Ancient shipwreck discovery",
@@ -14913,34 +14884,42 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-24T22:37:30+00:00",
-  "brk_score": 55,
+  "brk_at": "2026-12-24T23:16:45+00:00",
+  "brk_score": 65,
+  "checked_old": null,
   "first_seen": "2026-12-24T22:37:30+00:00",
   "headlines": [
-   "Chemical Tankers Collide Off Jindo Waters, No Casualties Reported"
+   "Chemical Tankers Collide Off Jindo Waters, No Casualties Reported",
+   "South Korean President Lee Orders All-Out Marine Pollution Effort After Jindo Collision"
   ],
   "hot": null,
-  "last_seen": "2026-12-24T22:37:30+00:00",
+  "last_seen": "2026-12-24T23:16:45+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1vazFCd3RMNkRoOUh5X3d2TVJab1FjRkFCQUZJMGhzNGI2RW9nY09DRERxQ0hTZ0Jlb1lMOUhVMkNGVWVMdE1iREdTMmYxUmZfRzFyNUQ1Qm0yWTdfc28wLV9GYl84OWQ5YW1FNTRn?oc=5",
-   "published": "2026-12-24T22:13:02+00:00",
-   "title": "Chemical Tankers Collide Off Jindo Waters, No Casualties Reported"
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAxTDlWYVk5aHpiaGQ3TjNsYkRoc1pzZlk4aE5YcmNIWEtTUWlPaFZ2ZFZSTmNJNGRodkdGaXhNOU8tOHhjalRqNDgwbzYxVEEyRU92b2JkVHI?oc=5",
+   "published": "2026-12-24T22:17:45+00:00",
+   "title": "South Korean President Lee Orders All-Out Marine Pollution Effort After Jindo Collision"
   },
-  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1vazFCd3RMNkRoOUh5X3d2TVJab1FjRkFCQUZJMGhzNGI2RW9nY09DRERxQ0hTZ0Jlb1lMOUhVMkNGVWVMdE1iREdTMmYxUmZfRzFyNUQ1Qm0yWTdfc28wLV9GYl84OWQ5YW1FNTRn?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAxTDlWYVk5aHpiaGQ3TjNsYkRoc1pzZlk4aE5YcmNIWEtTUWlPaFZ2ZFZSTmNJNGRodkdGaXhNOU8tOHhjalRqNDgwbzYxVEEyRU92b2JkVHI?oc=5",
   "names": [],
-  "one_line": "Two chemical tankers collided off the coast of Jindo, South Korea, with no reported casualties.",
+  "one_line": "The South Korean President has ordered an emergency response to manage oil spill risks following a tanker collision near Jindo.",
   "recent": [
    {
     "published": "2026-12-24T22:13:02+00:00",
     "source": "news.sbs.co.kr",
     "trade": false
+   },
+   {
+    "published": "2026-12-24T22:17:45+00:00",
+    "source": "파이낸셜뉴스",
+    "trade": false
    }
   ],
-  "score": 55,
+  "score": 65,
   "sources": [
-   "news.sbs.co.kr"
+   "news.sbs.co.kr",
+   "파이낸셜뉴스"
   ],
-  "title": "Chemical Tankers Collide Off Jindo Waters, No Casualties Reported",
+  "title": "South Korean President Lee Orders All-Out Marine Pollution Effort After Jindo Collision",
   "topic": "Chemical tanker collision",
   "us": false
  },
@@ -18965,42 +18944,6 @@
   "topic": "MSC World Asia passenger evacuation",
   "us": false
  },
- "msc-world-asia-passenger-medevac": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-17T23:07:02+00:00",
-  "brk_score": 40,
-  "eff": -18,
-  "first_seen": "2026-12-17T23:07:02+00:00",
-  "headlines": [
-   "MSC World Asia Passenger Dies After Italian Coast Guard Medevac"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-17T23:07:02+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSjBDZXpzck5wU0swNWlRcTRvTlNKRUVzYkJoVTN4MkEwQTBmSmVscGIwUFU2OWhRV0dfX3BPSU03ZWdVU1pfTWlxZms5RXd0WmhJUW83R1pwblBXWHhUS2cyNnRxbS0wQ0hlS0hBc1dfYXB1anQ2akhTel85VS1JNnNZeVZiRWJiUUVvQ1NTWUhKMnRsUVB0WkZrd2lJZw?oc=5",
-   "published": "2026-12-17T23:01:16+00:00",
-   "title": "MSC World Asia Passenger Dies After Italian Coast Guard Medevac"
-  },
-  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSjBDZXpzck5wU0swNWlRcTRvTlNKRUVzYkJoVTN4MkEwQTBmSmVscGIwUFU2OWhRV0dfX3BPSU03ZWdVU1pfTWlxZms5RXd0WmhJUW83R1pwblBXWHhUS2cyNnRxbS0wQ0hlS0hBc1dfYXB1anQ2akhTel85VS1JNnNZeVZiRWJiUUVvQ1NTWUhKMnRsUVB0WkZrd2lJZw?oc=5",
-  "names": [],
-  "one_line": "An MSC World Asia passenger passes away following an Italian Coast Guard medevac.",
-  "recent": [
-   {
-    "published": "2026-12-17T23:01:16+00:00",
-    "source": "Cruise Hive",
-    "trade": false
-   }
-  ],
-  "score": 40,
-  "sources": [
-   "Cruise Hive"
-  ],
-  "title": "MSC World Asia Passenger Dies After Italian Coast Guard Medevac",
-  "topic": "MSC World Asia passenger medevac death",
-  "us": false
- },
  "msc-world-asia-review": {
   "alerted": null,
   "big_sent": false,
@@ -22922,42 +22865,6 @@
   "topic": "Hydrofoil crashes into rocks",
   "us": false
  },
- "port-los-angeles-10-million-teu": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-17T23:07:02+00:00",
-  "brk_score": 40,
-  "eff": -18,
-  "first_seen": "2026-12-17T23:07:02+00:00",
-  "headlines": [
-   "Port of Los Angeles Tops 10 Million TEUs as Record Cargo Surge Rolls On"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-17T23:07:02+00:00",
-  "latest": {
-   "link": "https://gcaptain.com/port-of-los-angeles-tops-10-million-teus-as-record-cargo-surge-rolls-on/",
-   "published": "2026-12-17T21:32:50+00:00",
-   "title": "Port of Los Angeles Tops 10 Million TEUs as Record Cargo Surge Rolls On"
-  },
-  "link": "https://gcaptain.com/port-of-los-angeles-tops-10-million-teus-as-record-cargo-surge-rolls-on/",
-  "names": [],
-  "one_line": "The Port of Los Angeles surpasses 10 million TEUs in 11 months amid a record cargo surge.",
-  "recent": [
-   {
-    "published": "2026-12-17T21:32:50+00:00",
-    "source": "gCaptain",
-    "trade": true
-   }
-  ],
-  "score": 40,
-  "sources": [
-   "gCaptain"
-  ],
-  "title": "Port of Los Angeles Tops 10 Million TEUs as Record Cargo Surge Rolls On",
-  "topic": "Port of Los Angeles cargo record",
-  "us": true
- },
  "port-ny-nj-berth-upgrade": {
   "alerted": null,
   "big_sent": false,
@@ -26424,40 +26331,6 @@
   ],
   "title": "Silversea Cruise Ship Diverts to Aid Yacht in the Atlantic",
   "topic": "Silversea cruise ship yacht rescue",
-  "us": true
- },
- "sindia-shipwreck-anniversary": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -43,
-  "first_seen": "2026-12-17T23:07:02+00:00",
-  "headlines": [
-   "The wreck of the Sindia remains an Ocean City mystery 125 years later"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-17T23:07:02+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRWRUZ3NFLUtiaHRMWmRnV0FENjBuWFM4THZMaGkzV21GRW5JRjRDSnV3MkxzRVVhRWZhdVh3Z0VnQnNXdTI0TGs0aGhQZGc1UVhRZ0h2Y2FYNVowTTNnRkJQOTdwaXJWaG13TWx2QzBRSVdwWEF1ZlplNHdYSkw3RzRCekd1SlVNS3M1LVU0bmplT21GX1dPUWc2ZUFmZw?oc=5",
-   "published": "2026-12-17T21:40:22+00:00",
-   "title": "The wreck of the Sindia remains an Ocean City mystery 125 years later"
-  },
-  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRWRUZ3NFLUtiaHRMWmRnV0FENjBuWFM4THZMaGkzV21GRW5JRjRDSnV3MkxzRVVhRWZhdVh3Z0VnQnNXdTI0TGs0aGhQZGc1UVhRZ0h2Y2FYNVowTTNnRkJQOTdwaXJWaG13TWx2QzBRSVdwWEF1ZlplNHdYSkw3RzRCekd1SlVNS3M1LVU0bmplT21GX1dPUWc2ZUFmZw?oc=5",
-  "names": [],
-  "one_line": "The historic shipwreck of the Sindia remains an Ocean City mystery 125 years later.",
-  "recent": [
-   {
-    "published": "2026-12-17T21:40:22+00:00",
-    "source": "Shore Local",
-    "trade": false
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "Shore Local"
-  ],
-  "title": "The wreck of the Sindia remains an Ocean City mystery 125 years later",
-  "topic": "Sindia shipwreck Ocean City history",
   "us": true
  },
  "sirena-42-yacht-launch": {
@@ -30959,34 +30832,6 @@
   "title": "Viking takes delivery of newest Rhine River cruise ship Viking Sjofn",
   "topic": "Viking river cruise delivery",
   "us": true
- },
- "viking-sky-status": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -38,
-  "first_seen": "2026-12-17T23:07:02+00:00",
-  "headlines": [
-   "The cruise ship “Viking Sky” is out of danger"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-17T23:07:02+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9YU0d0WHNhWW95QlZzQVlHSXZBekJqZ0ZkeG1ObThMdU93bFBPcGYzcDVFeUhvdEg1R2h4OFZlZTJRczJXdlp0bDI5U0RYcXBldFlNemNuUXBwM25lVUZVZlhXZEV3dms4QXJ3QTJR?oc=5",
-   "published": "2026-12-17T05:57:11+00:00",
-   "title": "The cruise ship “Viking Sky” is out of danger"
-  },
-  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9YU0d0WHNhWW95QlZzQVlHSXZBekJqZ0ZkeG1ObThMdU93bFBPcGYzcDVFeUhvdEg1R2h4OFZlZTJRczJXdlp0bDI5U0RYcXBldFlNemNuUXBwM25lVUZVZlhXZEV3dms4QXJ3QTJR?oc=5",
-  "names": [],
-  "one_line": "The cruise ship Viking Sky is confirmed to be out of danger.",
-  "recent": [],
-  "score": 20,
-  "sources": [
-   "Puente de Mando"
-  ],
-  "title": "The cruise ship “Viking Sky” is out of danger",
-  "topic": "Viking Sky cruise ship safety",
-  "us": false
  },
  "villa-vie-odyssey": {
   "alerted": null,
