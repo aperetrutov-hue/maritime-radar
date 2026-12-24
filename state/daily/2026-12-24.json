@@ -1,5 +1,5 @@
 {
- "ai_calls": 46,
+ "ai_calls": 47,
  "alerts": [],
  "blocked": [
   {
@@ -326,6 +326,27 @@
    "story": "daily-news-roundup",
    "title": "Childersburg Fire hosts Santa Ride 2026 on Christmas Eve",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "saudi-port-seafarer-death",
+   "title": "Filipino seafarer injured in Saudi Arabia blast returns home",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "mangaluru-scooter-tanker-collision",
+   "title": "21-year-old Kerala student killed in Mangaluru accident; scooter rider dies by suicide hours later",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "zimbabwe-ferry-capsizing",
+   "title": "Police seek help to identify Kariba ferry victim",
+   "us": false
   }
  ],
  "morning_sent": false,
