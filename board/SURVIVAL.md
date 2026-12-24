@@ -1,4 +1,4 @@
-# News board — Thu 24 Dec 14:03 Vilnius
+# News board — Thu 24 Dec 14:32 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -20,4 +20,4 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 5 outlets · first report 40 h ago · [news](https://news.google.com/rss/articles/CBMic0FVX3lxTE5FeGNqLXNCNVQyQ21IajhYSDVDN2JWQUoxcktmWmU3WGQwZEg5ZW5oaE4wcWVPc29Ud1V3VEJxa1JDTTJBWk1xeUF2ZjExNnhRbC1LZEpjYzgwbElJNFNyaEFNM2tLZ1ZHR0hYQXRzVG13SWvSAXNBVV95cUxQeW55Ulh2XzhXVFN1MXBZcUl6T0hxWFBIbGxSbDVVZHB6SllZTlNacUtCcktxWmN6SVBzbm1BT1VTNVNZWUJJVmh4S0liTVcyQU0xSHlPaDdrRjFILWFFei11cjRqRFl0elc0Rk53NlR6WkhJ?oc=5)
 - **41** **Indian tourist missing Thailand** — An Indian woman remains missing three days after disappearing during a scuba dive near Pattaya, Thailand.
   - Angle: Search Continues for Indian Tourist Missing After Scuba Dive in Thailand · Show: search photos
-  - 10 outlets · first report 23 h ago · [news](https://news.google.com/rss/articles/CBMitgFBVV95cUxPallvdzVnMlRCZ1ZSei12SHR4dS1YYzc1a2hQdGlDWUFwZXVHNEZ2QmFtU2VMQjlqOVNuN0ZBUDg3Y1E3QzJVVDF5akstUUpNWWxfVmdrRnJOaVRuYko3X29aWGJvZ3IxdTI2dTZoSnM0MUctM3BFN3JWMndQRldxM1E1V29OUGNucXllNXgzaTVZWE9DbUVhNm5QZ1ZZSU81bXlMei1WZHNtcEFSOElwSGZFRi1Wd9IBvAFBVV95cUxQV1d4blEtQ21wWE8yYWFZU2Z0ZFhCVGJMN1g4VUdmU1NrZG5ob0p2alNtMDVORjV6WUU2bmpDZzQ5YWJ6bnh2SC1kT2dxOU5FX21YZUpmS2FlckJrRDFHLWN2WWNTbjh2MWhUalVDWnVZRTJrdk5VRG5rbGFYcDNvM3NZZnJWOUZ4ZklNTTJyRlc4cHJkSnd1ZHJRVHVORmhEZmhQcDREc0hILTRqOXNYZUFLZ1NzZE5xX3I3Mg?oc=5)
+  - 10 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMitgFBVV95cUxPallvdzVnMlRCZ1ZSei12SHR4dS1YYzc1a2hQdGlDWUFwZXVHNEZ2QmFtU2VMQjlqOVNuN0ZBUDg3Y1E3QzJVVDF5akstUUpNWWxfVmdrRnJOaVRuYko3X29aWGJvZ3IxdTI2dTZoSnM0MUctM3BFN3JWMndQRldxM1E1V29OUGNucXllNXgzaTVZWE9DbUVhNm5QZ1ZZSU81bXlMei1WZHNtcEFSOElwSGZFRi1Wd9IBvAFBVV95cUxQV1d4blEtQ21wWE8yYWFZU2Z0ZFhCVGJMN1g4VUdmU1NrZG5ob0p2alNtMDVORjV6WUU2bmpDZzQ5YWJ6bnh2SC1kT2dxOU5FX21YZUpmS2FlckJrRDFHLWN2WWNTbjh2MWhUalVDWnVZRTJrdk5VRG5rbGFYcDNvM3NZZnJWOUZ4ZklNTTJyRlc4cHJkSnd1ZHJRVHVORmhEZmhQcDREc0hILTRqOXNYZUFLZ1NzZE5xX3I3Mg?oc=5)

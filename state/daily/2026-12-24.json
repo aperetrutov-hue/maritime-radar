@@ -1,5 +1,5 @@
 {
- "ai_calls": 158,
+ "ai_calls": 162,
  "alerts": [],
  "blocked": [
   {
@@ -116,6 +116,11 @@
    "conf": 95,
    "reason": "The vessel is identified as part of the 'shadow fleet', which is a direct consequence of sanctions related to the ongoing war in Ukraine.",
    "title": "Bulgaria prepares €1.67 million operation to remove stranded shadow tanker"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "‘Little in common except missiles’: Martin Stopford contrasts two tanker wars"
   }
  ],
  "items": [
