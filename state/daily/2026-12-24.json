@@ -1,5 +1,5 @@
 {
- "ai_calls": 92,
+ "ai_calls": 94,
  "alerts": [],
  "blocked": [
   {
@@ -81,6 +81,16 @@
    "conf": 100,
    "reason": "Construction of naval minesweepers for the Russian Navy.",
    "title": "Keel laid for Russian Navy's 17th Project 12700 minesweeper"
+  },
+  {
+   "conf": 90,
+   "reason": "Construction of nuclear attack submarines is a military naval project.",
+   "title": "India Begins Construction on First Two Indigenous Project 77 Nuclear Attack Submarines"
+  },
+  {
+   "conf": 80,
+   "reason": "Testing of submersible strike capabilities is military-related.",
+   "title": "Strident Autonomous Tests Submersible Strike in Georgia Facility"
   }
  ],
  "items": [
@@ -650,9 +660,58 @@
    "story": "screen-space-best-films-2026",
    "title": "The SCREEN-SPACE Best Films of 2026",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "mangaluru-scooter-tanker-collision",
+   "title": "19-Year-Old Biker Killed in Collision with Oil Tanker on Silchar–Aizawl National Highway",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "mangaluru-scooter-tanker-collision",
+   "title": "Kerala Student Killed in Mangaluru Accident",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "zimbabwe-ferry-capsizing",
+   "title": "Teenage Kariba ferry victim with \"Kiss Me\" tattoo on thigh still unidentified four months on",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "new-bedford-fishing-vessel-fire",
+   "title": "New Bedford Firefighters Battle Engine Room Fire Aboard Docked Fishing Vessel “Osprey”",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "uk-sub-recycling",
+   "title": "Luke Pollard hails British first as Royal Navy nuclear submarine Swiftsure is prepared for recycling",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "uk-sub-recycling",
+   "title": "Babcock says it has completed world-first dismantling of UK nuclear submarine Swiftsure at Rosyth",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "uk-sub-recycling",
+   "title": "Babcock Completes First UK Nuclear Submarine Dismantling at Rosyth",
+   "us": false
   }
  ],
- "morning_sent": false,
+ "morning_sent": true,
  "world_sent": [
   "northern-china-chemical-plant-explosion",
   "texas-warehouse-collapse"
