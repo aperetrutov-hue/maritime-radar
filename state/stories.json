@@ -5979,6 +5979,54 @@
   "topic": "China deep submersible dive tests",
   "us": false
  },
+ "china-fishing-boat-capsizing-dec-2026": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-24T14:38:14+00:00",
+  "brk_score": 55,
+  "first_seen": "2026-12-24T14:38:14+00:00",
+  "headlines": [
+   "7 missing after fishing boat capsizes off northeast China",
+   "Fishing Boat Capsizes off China's Liaoning Province; 7 Missing, 3 Rescued"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-24T14:38:14+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE55ekliU1YzZWNLZTgwNC1yQXg4Z3paUE44NjJRbXg3djFYUWEzUlNsSVB5WHBUblhBN0dxUHpaNmRFcXBscThvaDZvWHdoeUdZVFJWQWJkOC1qVU01V2lXNEIwX0g0UQ?oc=5",
+   "published": "2026-12-24T07:57:00+00:00",
+   "title": "Fishing Boat Capsizes off China's Liaoning Province; 7 Missing, 3 Rescued"
+  },
+  "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE02RTc3UFMtYlhBQUZQbGpWQ2xVa0xoYnloM0RCcDFtZFF0QXhhbGx0YW9sX1I0eDNFWEtUSnVnOHRnZEZfSHpkQ29XdlVtY3hSOHF6dFIyWGQ0cmdXZ0l0RWdEU3hXY2tKM3FIMTZvZUVxOW9DUThKWkctVk0?oc=5",
+  "names": [],
+  "one_line": "Seven people are missing after a fishing boat capsized off the coast of northeast China.",
+  "recent": [
+   {
+    "published": "2026-12-24T06:30:15+00:00",
+    "source": "Xinhua",
+    "trade": false
+   },
+   {
+    "published": "2026-12-24T07:57:00+00:00",
+    "source": "news.sbs.co.kr",
+    "trade": false
+   },
+   {
+    "published": "2026-12-24T07:57:07+00:00",
+    "source": "mnews.sbs.co.kr",
+    "trade": false
+   }
+  ],
+  "score": 55,
+  "sources": [
+   "Xinhua",
+   "news.sbs.co.kr",
+   "mnews.sbs.co.kr"
+  ],
+  "title": "7 missing after fishing boat capsizes off northeast China",
+  "topic": "Fishing boat capsizing",
+  "us": false
+ },
  "china-flying-rescue-buoy": {
   "alerted": null,
   "big_sent": false,
@@ -16548,6 +16596,47 @@
   ],
   "title": "LNG tanker and cargo ship struck near Khor Fakkan",
   "topic": "LNG tanker collision",
+  "us": false
+ },
+ "kilda-sinking-tribute": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-24T14:38:14+00:00",
+  "headlines": [
+   "Tribute created to crew lost in sinking of fishing boat Kilda"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-24T14:38:14+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSTg1T0VPR1AyWVJHd1oyV0FjVjJFOUlTUWtmMS1CY09RUW1FdHZQNmdMeWNaamZVVC1Ia1FFbGZ6SjdmbVNGbGNOeEhudndsZXNNRXZoYzFhSTJGcE9MM2UtVEhQZzNOYU9oT1N1NlV3U1Y1TzhyR1RGZlV0ai1GNm42blVVc0lTTFp4NVBEOFE4WUE1?oc=5",
+   "published": "2026-12-24T10:54:09+00:00",
+   "title": "Tribute created to crew lost in sinking of fishing boat Kilda"
+  },
+  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSTg1T0VPR1AyWVJHd1oyV0FjVjJFOUlTUWtmMS1CY09RUW1FdHZQNmdMeWNaamZVVC1Ia1FFbGZ6SjdmbVNGbGNOeEhudndsZXNNRXZoYzFhSTJGcE9MM2UtVEhQZzNOYU9oT1N1NlV3U1Y1TzhyR1RGZlV0ai1GNm42blVVc0lTTFp4NVBEOFE4WUE1?oc=5",
+  "names": [
+   "Kilda"
+  ],
+  "one_line": "A tribute has been created for the crew lost in the sinking of the fishing boat Kilda.",
+  "recent": [
+   {
+    "published": "2026-12-24T10:54:09+00:00",
+    "source": "Yahoo",
+    "trade": false
+   },
+   {
+    "published": "2026-12-24T10:54:04+00:00",
+    "source": "BBC",
+    "trade": false
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "Yahoo",
+   "BBC"
+  ],
+  "title": "Tribute created to crew lost in sinking of fishing boat Kilda",
+  "topic": "Fishing boat sinking tribute",
   "us": false
  },
  "king-street-bridge-truck-hit": {

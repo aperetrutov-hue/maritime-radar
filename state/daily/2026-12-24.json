@@ -1,5 +1,5 @@
 {
- "ai_calls": 188,
+ "ai_calls": 189,
  "alerts": [],
  "blocked": [
   {
@@ -1337,6 +1337,27 @@
    "score": 25,
    "story": "underwater-2026-review",
    "title": "One less Skeleton on Namibia’s coast: Remarkable shipwreck removal revisited",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "kilda-sinking-tribute",
+   "title": "Tribute created to crew lost in sinking of fishing boat Kilda",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "china-fishing-boat-capsizing-dec-2026",
+   "title": "7 missing after fishing boat capsizes off northeast China",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "china-fishing-boat-capsizing-dec-2026",
+   "title": "Fishing Boat Capsizes off China's Liaoning Province; 7 Missing, 3 Rescued",
    "us": false
   }
  ],
