@@ -1,5 +1,5 @@
 {
- "ai_calls": 36,
+ "ai_calls": 37,
  "alerts": [],
  "blocked": [
   {
@@ -265,6 +265,41 @@
    "story": "schooner-roseway-water-ingress",
    "title": "Coast Guard clears Roseway schooner to sail after temporary repairs",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "road-collision-pillion-rider",
+   "title": "E-bike rider dies following crash involving two vehicles on U.S. 19 in Clearwater",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "local-medical-emergency",
+   "title": "Man Dies After Medical Emergency on Universal Hulk Coaster",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "local-medical-emergency",
+   "title": "Man Dies After Medical Emergency on Hulk Coaster at Universal",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "christmas-eve-storm-prep",
+   "title": "Multiple rounds of rain + potential severe storms are expected now through Wednesday evening!",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "local-crime-tacoma",
+   "title": "Bubbler thief on the loose in Muskoka Lakes",
+   "us": false
   }
  ],
  "morning_sent": false,

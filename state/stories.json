@@ -2023,40 +2023,6 @@
   "topic": "USNS Lansing acceptance trials",
   "us": true
  },
- "austins-ferry-weapon-theft": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -47,
-  "first_seen": "2026-12-17T00:57:36+00:00",
-  "headlines": [
-   "Men in custody after guns, swords stolen in Austins Ferry"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-17T00:57:36+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZ2g3UDN2ODh6cjJ5bHNXYnF4Y0JUeVNaY3lIRVRxRjFCVkxhZ01KMThNbE9OZ1BPZTJGMExMOVE4OHNYYjlmRUllRnVtSTBCdXMzZkg1VkJ1ektOX0NQV011bDNZVVlIVUVSb1QzSU93eFRRUDFacHdwWTFvZ3ZOQ0hfMkVsZVJYRFhQbHpxZkZGeE9ZcHc?oc=5",
-   "published": "2026-12-17T00:47:03+00:00",
-   "title": "Men in custody after guns, swords stolen in Austins Ferry"
-  },
-  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZ2g3UDN2ODh6cjJ5bHNXYnF4Y0JUeVNaY3lIRVRxRjFCVkxhZ01KMThNbE9OZ1BPZTJGMExMOVE4OHNYYjlmRUllRnVtSTBCdXMzZkg1VkJ1ektOX0NQV011bDNZVVlIVUVSb1QzSU93eFRRUDFacHdwWTFvZ3ZOQ0hfMkVsZVJYRFhQbHpxZkZGeE9ZcHc?oc=5",
-  "names": [],
-  "one_line": "Men are taken into custody following a theft of weapons in Austins Ferry.",
-  "recent": [
-   {
-    "published": "2026-12-17T00:47:03+00:00",
-    "source": "Pulse Tasmania",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "Pulse Tasmania"
-  ],
-  "title": "Men in custody after guns, swords stolen in Austins Ferry",
-  "topic": "Weapons theft arrests",
-  "us": false
- },
  "australia-illegal-fishing-apprehension": {
   "alerted": null,
   "big_sent": false,
@@ -6434,15 +6400,15 @@
   "eff": 25,
   "first_seen": "2026-12-23T05:16:40+00:00",
   "headlines": [
-   "Texas tornado: 1 killed as storms cause major damage in Buna and Evadale",
    "Major storm threatens Christmas travel",
    "Drivers face 90-minute waits at Port of Dover amid Christmas getaway",
    "Cold Front Forces Royal Caribbean to Cancel Christmas Day at CocoCay",
    "Long queues at Dover after French IT system ‘outage’ amid Christmas getaway rush",
-   "Storms threaten holiday travel"
+   "Storms threaten holiday travel",
+   "Multiple rounds of rain + potential severe storms are expected now through Wednesday evening!"
   ],
   "hot": null,
-  "last_seen": "2026-12-23T18:27:31+00:00",
+  "last_seen": "2026-12-24T01:28:02+00:00",
   "latest": {
    "link": "https://www.cruisehive.com/cold-front-forces-royal-caribbean-to-cancel-christmas-day-at-cococay/228793",
    "published": "2026-12-23T16:48:50+00:00",
@@ -6453,11 +6419,6 @@
   "one_line": "Royal Caribbean has cancelled Christmas Day stops at Perfect Day at CocoCay due to an incoming cold front and high winds.",
   "recent": [
    {
-    "published": "2026-12-23T12:49:46+00:00",
-    "source": "AOL.co.uk",
-    "trade": false
-   },
-   {
     "published": "2026-12-23T16:48:50+00:00",
     "source": "Cruise Hive",
     "trade": true
@@ -6465,11 +6426,6 @@
    {
     "published": "2026-12-23T13:51:55+00:00",
     "source": "The Wiltshire Gazette and Herald",
-    "trade": false
-   },
-   {
-    "published": "2026-12-23T10:00:00+00:00",
-    "source": "NewsBreak: Local News & Alerts",
     "trade": false
    }
   ],
@@ -15438,42 +15394,6 @@
   "topic": "Highway traffic crash",
   "us": true
  },
- "i-40-trucker-crash": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-17T00:57:36+00:00",
-  "brk_score": 10,
-  "eff": -47,
-  "first_seen": "2026-12-17T00:57:36+00:00",
-  "headlines": [
-   "Wet road conditions causes crash, killing trucker on I-40"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-17T00:57:36+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcTF1Z3NOZnQzRFZvWE56czVXdWVPYzBlcjR2TF9CVkFlSktlRFFVOEVuRUtYdElLVFVNRTFWRkE3dnQ2NnU5WUExaHpFQkhXbzV1WDJnUTJ4R2szM1pQdDRNVlJXWEktZWluclh1YzVYWlo3Vi1aNTZRbWpOdjNtUWVyLTRTdTZoU1BSM09RTWJFejYwWjFTRmNuVHZVLUVCR2p5WUlZQUFPamJTNVE?oc=5",
-   "published": "2026-12-17T00:17:43+00:00",
-   "title": "Wet road conditions causes crash, killing trucker on I-40"
-  },
-  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcTF1Z3NOZnQzRFZvWE56czVXdWVPYzBlcjR2TF9CVkFlSktlRFFVOEVuRUtYdElLVFVNRTFWRkE3dnQ2NnU5WUExaHpFQkhXbzV1WDJnUTJ4R2szM1pQdDRNVlJXWEktZWluclh1YzVYWlo3Vi1aNTZRbWpOdjNtUWVyLTRTdTZoU1BSM09RTWJFejYwWjFTRmNuVHZVLUVCR2p5WUlZQUFPamJTNVE?oc=5",
-  "names": [],
-  "one_line": "Wet road conditions cause a crash on I-40, resulting in the death of a truck driver.",
-  "recent": [
-   {
-    "published": "2026-12-17T00:17:43+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Wet road conditions causes crash, killing trucker on I-40",
-  "topic": "Fatal highway truck crash",
-  "us": true
- },
  "i-44-vehicle-fire": {
   "alerted": null,
   "big_sent": false,
@@ -19452,29 +19372,39 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
+  "brk_at": "2026-12-24T01:28:02+00:00",
+  "brk_score": 10,
   "eff": 15,
   "first_seen": "2026-12-23T03:58:36+00:00",
   "headlines": [
    "Ax-wielding, masked crew arrested after robbing North Tacoma jewelry store at gunpoint",
    "Postal carrier accused of throwing away hundreds of pieces of mail at a Texaco Station",
-   "Woman stabbed in South Philadelphia as fire breaks out nearby"
+   "Woman stabbed in South Philadelphia as fire breaks out nearby",
+   "Bubbler thief on the loose in Muskoka Lakes"
   ],
   "hot": null,
-  "last_seen": "2026-12-23T14:13:25+00:00",
+  "last_seen": "2026-12-24T01:28:02+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOa0N3dTFMM1VqemVaNXF0UENVT21saDVHNGJtaTVQOEhVbkZZY1NZc2wxcTNhT3JjcmI2TlZLYmk0NEVUYk5TY0xsY203WHJxd2VfMGlGNVh0d0syT2VGVnZBS2FtRnRpaW1mTFZTeEtndXRVSmJLazZGVXNoTEZSTTVNalV4YTQ4aF9NTUJzU3pmYWVuZ0hmdk8xazBtSHdPNkhsVVVIWDVnRnFMd19Ebk9lZDU0ek9QZUpJN3JwQ3ZrdmRoMlpzUE1tWDhvTl9IcDBGckpZekJ2LS1fbXBpd3c5VTFJaWtWUEpOYXE4Sl9QMFV0RDlMWUdmVi1tQVlZ?oc=5",
-   "published": "2026-12-22T21:41:52+00:00",
-   "title": "Ax-wielding, masked crew arrested after robbing North Tacoma jewelry store at gunpoint"
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObFNwWUhRaExvWnZiY19RSXQxMVhPV1N1andCY1RDeGV2cHNLN1RpOFdDM3lYWVFaS0VqSUFuRG44RkRrUWUwalBWeTJjRmtFclVJMmtYaFMwbjVta1Y2dHppczF5U3U1bWNNQnNDU3g0RTcxZ09CYmhwc2hvWUVVWVppYWFyYXBCQXc?oc=5",
+   "published": "2026-12-23T22:14:21+00:00",
+   "title": "Bubbler thief on the loose in Muskoka Lakes"
   },
   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOa0N3dTFMM1VqemVaNXF0UENVT21saDVHNGJtaTVQOEhVbkZZY1NZc2wxcTNhT3JjcmI2TlZLYmk0NEVUYk5TY0xsY203WHJxd2VfMGlGNVh0d0syT2VGVnZBS2FtRnRpaW1mTFZTeEtndXRVSmJLazZGVXNoTEZSTTVNalV4YTQ4aF9NTUJzU3pmYWVuZ0hmdk8xazBtSHdPNkhsVVVIWDVnRnFMd19Ebk9lZDU0ek9QZUpJN3JwQ3ZrdmRoMlpzUE1tWDhvTl9IcDBGckpZekJ2LS1fbXBpd3c5VTFJaWtWUEpOYXE4Sl9QMFV0RDlMWUdmVi1tQVlZ?oc=5",
   "names": [],
   "one_line": "Masked suspects were arrested following an armed robbery at a jewelry store in Tacoma.",
-  "recent": [],
+  "recent": [
+   {
+    "published": "2026-12-23T22:14:21+00:00",
+    "source": "CTV News",
+    "trade": false
+   }
+  ],
   "score": 15,
   "sources": [
    "KOMO",
    "NewsBreak: Local News & Alerts",
-   "6abc Philadelphia"
+   "6abc Philadelphia",
+   "CTV News"
   ],
   "title": "Ax-wielding, masked crew arrested after robbing North Tacoma jewelry store at gunpoint",
   "topic": "Jewelry store robbery",
@@ -19574,38 +19504,45 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-23T18:46:57+00:00",
+  "brk_at": "2026-12-24T01:28:02+00:00",
   "brk_score": 10,
   "eff": 10,
   "first_seen": "2026-12-23T02:21:02+00:00",
   "headlines": [
-   "Woman age 60 experiences chest pain near Albany, Albany NY",
-   "One person killed, multiple injured after tornado tears through Jasper County",
    "A tornado hit southern Jasper County Tuesday evening, causing multiple injuries and major damage",
    "25-year-old man taken to hospital from Franklin & Ferry, Albany NY",
    "Medical transport at Lower Boones Ferry Road in Tigard, Tigard OR",
-   "Man with breathing issue near Albany, Albany NY"
+   "Man with breathing issue near Albany, Albany NY",
+   "Man Dies After Medical Emergency on Universal Hulk Coaster",
+   "Man Dies After Medical Emergency on Hulk Coaster at Universal"
   ],
   "hot": null,
-  "last_seen": "2026-12-23T23:20:48+00:00",
+  "last_seen": "2026-12-24T01:28:02+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOcktkSHdsMG1lT2xHMTY2cUJJLWRXNzlQazVXY3pfS3k0a09fUWtoeVhsVnRqUHhyWGtNVEdPMEVsZGs3QXRaWlpiTDBGZ0txWkV1OFhSNFM5Ry1yc19uTlBlUlF2MjJuUm9hNVoyLXJ0RTlvTHRsSmMzQjlYaFRzMUJpWm1MSnBLanRab3NaZUFVZmU2TmFvMWJUc3Y1ZERKSFhlV2VCOTJGR2lvYnNXYkRhNTkwXzc0SEFJRVBwVkFXdktYcWM0Qzg0Y1JrS28?oc=5",
-   "published": "2026-12-23T12:37:11+00:00",
-   "title": "25-year-old man taken to hospital from Franklin & Ferry, Albany NY"
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBHMlRUajdWcDhrd1BtZzE1dVRWT04zSXdxQmlzNTU3NDVhMGk3MmFtV2toejFrbEJoU01VbnVNWEEtUk5lQ3BkbWtmRmVhRVVHTk95bUEtVE9vcVpEeUZJZ3ZfcnM3QjVxdG5yWVpYQUI?oc=5",
+   "published": "2026-12-24T01:04:33+00:00",
+   "title": "Man Dies After Medical Emergency on Universal Hulk Coaster"
   },
   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNb2Y5MnFxaWthSVFNUVljVUJoanJSZ3FKNlBxWDduT3lQbUJFX3c1TGg4MmtxQkRNcEFPMHI3M01mZV8wWUhxQ2sxLThDcVBzTXVzdkNaV1FwcV9iazg0bVE2alFtNWZnd1ltT0dTLVZGM052V3dVYWZhMXhtenNJWFZ2RktxZUxxNy1KSF83bS1JblBTOE1KS0EwU0hyV2tvcW5RcjVWbldFR1JicVJhU2kyS2Z2ck9KZEdFRE9B?oc=5",
   "names": [],
   "one_line": "A 55-year-old man suffered a diabetic emergency in Albany, New York.",
   "recent": [
    {
-    "published": "2026-12-23T12:37:11+00:00",
-    "source": "NewsBreak: Local News & Alerts",
+    "published": "2026-12-24T01:04:33+00:00",
+    "source": "BeritaJejaring.co.id",
+    "trade": false
+   },
+   {
+    "published": "2026-12-24T00:58:43+00:00",
+    "source": "Demokratis.co.id",
     "trade": false
    }
   ],
   "score": 10,
   "sources": [
-   "NewsBreak: Local News & Alerts"
+   "NewsBreak: Local News & Alerts",
+   "BeritaJejaring.co.id",
+   "Demokratis.co.id"
   ],
   "title": "Diabetic emergency for 55-year-old man in Albany, Albany NY",
   "topic": "Local medical emergency",
@@ -22355,62 +22292,6 @@
   ],
   "title": "MV Barima murder case ruling set for January 25",
   "topic": "MV Barima murder case",
-  "us": false
- },
- "mv-filipinas-jagna-grounding-leyte": {
-  "alerted": "2026-12-12T04:13:39+00:00",
-  "big_sent": true,
-  "breaking": true,
-  "brk_at": "2026-12-17T00:57:36+00:00",
-  "brk_score": 80,
-  "eff": 23,
-  "first_seen": "2026-12-12T03:54:28+00:00",
-  "headlines": [
-   "Shipping firm issues statement on vessel grounding",
-   "345 passengers of Cebu-bound MV Filipinas Jagna safely evacuated",
-   "345 passengers evacuated from grounded vessel in Leyte",
-   "Philippine shipping regulator orders ferry operator Cokaliong to explain grounding off Leyte",
-   "345-passengers-safely-evacuated-after-ferry-runs-aground-off-leyte-pcg",
-   "MARINA suspends MV Filipinas Jagna crew for 30 days"
-  ],
-  "hot": "mv-filipinas-jagna-grounding-leyte",
-  "last_seen": "2026-12-17T00:57:36+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaEFodXB3Nk5jaWd0UzZTZ2RNNVhMdW1Qakk3UUR5dzZDV2R0NGN4X19ncVlrRHhvM1hyMThrNlpscmtKYkxOSG9MQ1YwQklGV1NlTExiOUQ5MUJCYmRaaDJHclN2SV9RQnFXRm9KS2tHYkdqV0E4dUxIWUdoZ015TkVQNDJZWVcxbTNFUGV3?oc=5",
-   "published": "2026-12-17T00:20:17+00:00",
-   "title": "MARINA suspends MV Filipinas Jagna crew for 30 days"
-  },
-  "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBSNE5QR01wYUgtT0xwV3hRNl9KSFUzVkRfM2lPemVpMjl6M3ZjUEEtUnRoWjFYYmdJcktlMDNYam1ndmhLakFvejNVc0dJODJxYkxvblZsQUoyVEhCaGYtMmduaml2M0EwamhMT05NemN0YWFMaHZjRjhGYw?oc=5",
-  "names": [
-   "MV Filipinas Jagna",
-   "MV Filipinas Butuan",
-   "Filipinas Jagna",
-   "Filipinas Butuan"
-  ],
-  "one_line": "Over 300 passengers were evacuated after a Philippine ro-ro ship ran aground near a reef in Leyte.",
-  "recent": [
-   {
-    "published": "2026-12-17T00:20:17+00:00",
-    "source": "Daily Tribune",
-    "trade": false
-   }
-  ],
-  "score": 80,
-  "sources": [
-   "Facebook",
-   "DZRH News",
-   "philnews.ph",
-   "astig.ph",
-   "Marine Insight",
-   "thechronicle.com.ph",
-   "Cebu Daily News",
-   "balita.com",
-   "Manila Standard",
-   "Baird Maritime",
-   "Daily Tribune"
-  ],
-  "title": "345 Passengers Evacuated After Philippine Ro-Ro Ship Runs Aground Near Leyte Reef",
-  "topic": "Ferry runs aground in Leyte",
   "us": false
  },
  "mystic-cruises-abb-power": {
@@ -27908,40 +27789,36 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-23T12:55:22+00:00",
-  "brk_score": 10,
+  "brk_at": "2026-12-24T01:28:02+00:00",
+  "brk_score": 15,
   "first_seen": "2026-12-23T12:55:22+00:00",
   "headlines": [
    "Woman pillion rider dies in collision with a truck, male rider found dead on railway track",
    "Pillion rider killed in tanker crash in Mangaluru, youth ends life",
    "Assam: 19-year-old killed in collision between oil tanker, motorcycle on NH-306",
    "Driver who killed father of 3 gets additional sentence for collision involving Premier Doug Ford",
-   "Delhi Bus Crash Kills 8, Footage Shows Driver's Foot on Seat"
+   "Delhi Bus Crash Kills 8, Footage Shows Driver's Foot on Seat",
+   "E-bike rider dies following crash involving two vehicles on U.S. 19 in Clearwater"
   ],
   "hot": null,
-  "last_seen": "2026-12-23T22:02:23+00:00",
+  "last_seen": "2026-12-24T01:28:02+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOeUNSZnZJTjZSTV9lNHJTMl91R0wxdE0zWHVEY3NZUk45Umk5b25JOWlyWkI1R0NZeW9QT3k4SDVrMV9EYm1vajlGWkRkWjhCUVVCUEhrcTU1RFlmaWE5RjREeDYzdGswLXZaZnFLMFVyb0JESWR0MHgtTnZGOEduUXJidU5JMjIwYXVjdHRrbTRDMTQxdzBNakg4MDJMbzMzSVlkay1Cb3BTeGxTOGFmOUo2M2o2N3BwZTFwWjFoeVFmVXY4eWpEOVgtUU92emM?oc=5",
-   "published": "2026-12-23T15:10:13+00:00",
-   "title": "Pillion rider killed in tanker crash in Mangaluru, youth ends life"
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORWVzU1FmOHBQbHBpaFJYNWZsYlVxNFZia0pZZTJUUUpBOXBJdjZTa3hmUHRYUjM0NFgzWUZqLVF3YWtMYjBhZ1lRVVc2LXVvSm1Ub3FsQmRmcDFHNVJ5a2dKMUhxTGtFMlFvdmhyemxWZDIzeW9xMW1IN3MyUEZEcUs1M2hHdkJtS2xkU25ycy10eG1RNVBQTTIwTUF4eDdy?oc=5",
+   "published": "2026-12-24T01:01:39+00:00",
+   "title": "E-bike rider dies following crash involving two vehicles on U.S. 19 in Clearwater"
   },
   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9SWUNfVkhCa0VRVWxJZXRRUlZxVUN5SlNoa2dkeDUyWGY2dkhUaDhJNTBBd2xoSm5YQTNYRlV3SHd1RTlubGtXYlNReHQxOVZmTmJkUHNJaHdmeTBjRWpmTTVBLUxpb3JpZUI0WnlPYzMzWHN6UnZpZw?oc=5",
   "names": [],
   "one_line": "A bus crash in Delhi has resulted in eight deaths.",
   "recent": [
    {
-    "published": "2026-12-23T12:36:16+00:00",
-    "source": "The Hindu",
-    "trade": false
-   },
-   {
     "published": "2026-12-23T15:10:13+00:00",
     "source": "Deccan Herald",
     "trade": false
    },
    {
-    "published": "2026-12-23T13:22:33+00:00",
-    "source": "India Today NE",
+    "published": "2026-12-24T01:01:39+00:00",
+    "source": "IONTB",
     "trade": false
    }
   ],
@@ -27951,11 +27828,12 @@
    "Deccan Herald",
    "India Today NE",
    "CTV News",
-   "JFeed"
+   "JFeed",
+   "IONTB"
   ],
   "title": "Delhi Bus Crash Kills 8, Footage Shows Driver's Foot on Seat",
   "topic": "Road collision death",
-  "us": false
+  "us": true
  },
  "road-collision-shapadu": {
   "alerted": null,
