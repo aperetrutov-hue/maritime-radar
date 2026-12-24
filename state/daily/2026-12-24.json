@@ -1,5 +1,5 @@
 {
- "ai_calls": 66,
+ "ai_calls": 67,
  "alerts": [],
  "blocked": [
   {
@@ -496,6 +496,27 @@
    "score": 65,
    "story": "bengal-ferry-rescue",
    "title": "Coast Guard rescues 105 pilgrims from ferry near Sagar Island",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "mangaluru-scooter-tanker-collision",
+   "title": "Mangaluru accident claims two college students’ lives",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "limpopo-smuggling-raft-fire",
+   "title": "SAPS set fire to makeshift raft used for smuggling at Zimbabwe-South Africa border",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "uk-sub-recycling",
+   "title": "Structural dismantling completed on ex-Royal Navy submarine Swiftsure",
    "us": false
   }
  ],
