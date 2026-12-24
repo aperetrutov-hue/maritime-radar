@@ -1,5 +1,5 @@
 {
- "ai_calls": 98,
+ "ai_calls": 99,
  "alerts": [],
  "blocked": [
   {
@@ -723,6 +723,27 @@
    "story": "highway-accident",
    "title": "WATCH VIRAL VIDEO: Gas Tanker Erupts Into Massive Fire After Truck Crashes Into It on Mathura-Gwalior Highway, Two Drivers Injured as Flames Bring Traffic to a Halt!",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "dallas-freeway-crash",
+   "title": "Four-vehicle crash on North Central Service Road, Dallas TX",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "winter-storm-rescue",
+   "title": "Winter storms batter the U.S",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "new-york-harbor-boat-capsizing",
+   "title": "Unlicensed tour boat skipper pleads guilty to manslaughter after fatal capsizing in New York Harbor",
+   "us": true
   }
  ],
  "morning_sent": true,
