@@ -1,7 +1,13 @@
 {
- "ai_calls": 9,
+ "ai_calls": 10,
  "alerts": [],
- "blocked": [],
+ "blocked": [
+  {
+   "conf": 100,
+   "reason": "Diplomatic dispute involving a naval blockade",
+   "title": "‘No Dialogue Under Threats’: Pezeshkian Tells Macron to Lift the Blockade First"
+  }
+ ],
  "items": [
   {
    "breaking": false,
@@ -71,6 +77,20 @@
    "score": 45,
    "story": "philippines-boat-rescue-dec-2026",
    "title": "5 fishers rescued after nearly 11 hours adrift in the Sulu Sea",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "indonesia-maritime-accidents",
+   "title": "Tragedy at sea: Inside Indonesia’s deadly ‘Bermuda Triangle’",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "seoul-ship-collision-spill",
+   "title": "Lee Orders All-Out Effort to Contain Oil Spill After Ship Collision",
    "us": false
   }
  ],

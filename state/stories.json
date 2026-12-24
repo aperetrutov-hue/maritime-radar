@@ -14073,6 +14073,39 @@
   "topic": "Sea marshals receive IMO award",
   "us": false
  },
+ "indonesia-maritime-accidents": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-24T23:07:01+00:00",
+  "headlines": [
+   "Tragedy at sea: Inside Indonesia’s deadly ‘Bermuda Triangle’"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-24T23:07:01+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOOEtvM3BqNk1La0lSLUN6NTFkYXVQS2pKblRaZktrZ2ZBbEw0ZG9HeEJ2WUlwcmRKMnlhSlJJSzNBclJsYzhaMndrb1JZMVZPb0FJa01rZDEteEVfNVIyVTAwY3lIVkxMenJSZUZETktCcTJHS0pic1RXTnd5cjdqN1h6U2otVDlfbUE?oc=5",
+   "published": "2026-12-24T19:37:30+00:00",
+   "title": "Tragedy at sea: Inside Indonesia’s deadly ‘Bermuda Triangle’"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOOEtvM3BqNk1La0lSLUN6NTFkYXVQS2pKblRaZktrZ2ZBbEw0ZG9HeEJ2WUlwcmRKMnlhSlJJSzNBclJsYzhaMndrb1JZMVZPb0FJa01rZDEteEVfNVIyVTAwY3lIVkxMenJSZUZETktCcTJHS0pic1RXTnd5cjdqN1h6U2otVDlfbUE?oc=5",
+  "names": [],
+  "one_line": "A report examines the high frequency of maritime accidents in a dangerous stretch of Indonesian waters.",
+  "recent": [
+   {
+    "published": "2026-12-24T19:37:30+00:00",
+    "source": "DD News",
+    "trade": false
+   }
+  ],
+  "score": 45,
+  "sources": [
+   "DD News"
+  ],
+  "title": "Tragedy at sea: Inside Indonesia’s deadly ‘Bermuda Triangle’",
+  "topic": "Indonesia maritime accidents",
+  "us": false
+ },
  "indonesia-speedboat-collision": {
   "alerted": null,
   "big_sent": false,
@@ -25978,6 +26011,41 @@
   ],
   "title": "Sefu Construction Progressing in Portugal",
   "topic": "Sefu yacht construction",
+  "us": false
+ },
+ "seoul-ship-collision-spill": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-24T23:07:01+00:00",
+  "brk_score": 65,
+  "first_seen": "2026-12-24T23:07:01+00:00",
+  "headlines": [
+   "Lee Orders All-Out Effort to Contain Oil Spill After Ship Collision"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-24T23:07:01+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQaWEyV0xRX2k0NUpnS3c1VmhqT3dNWlV3dzNHc2p0SEN2MUhLSkh5a21xOF9EdTZHdVl1OFdhNjBzbENHYkZuY1FyUHA0SFF0RlRtMTllcWV3anA4YTB4QTZ4bkpjb2drUTR2Q0VoNnJyUndPR3JURHlXYkFoVHduSWNBU3lka1A2WmhqaVdvRTNsOGJHSEptMzlPNVBndGNnWnc?oc=5",
+   "published": "2026-12-24T22:44:28+00:00",
+   "title": "Lee Orders All-Out Effort to Contain Oil Spill After Ship Collision"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQaWEyV0xRX2k0NUpnS3c1VmhqT3dNWlV3dzNHc2p0SEN2MUhLSkh5a21xOF9EdTZHdVl1OFdhNjBzbENHYkZuY1FyUHA0SFF0RlRtMTllcWV3anA4YTB4QTZ4bkpjb2drUTR2Q0VoNnJyUndPR3JURHlXYkFoVHduSWNBU3lka1A2WmhqaVdvRTNsOGJHSEptMzlPNVBndGNnWnc?oc=5",
+  "names": [],
+  "one_line": "Authorities are working to contain an oil spill following a ship collision off the coast.",
+  "recent": [
+   {
+    "published": "2026-12-24T22:44:28+00:00",
+    "source": "Seoul Economic Daily",
+    "trade": false
+   }
+  ],
+  "score": 65,
+  "sources": [
+   "Seoul Economic Daily"
+  ],
+  "title": "Lee Orders All-Out Effort to Contain Oil Spill After Ship Collision",
+  "topic": "Ship collision oil spill",
   "us": false
  },
  "shanzu-court-methamphetamine-trial": {
