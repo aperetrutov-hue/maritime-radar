@@ -1,4 +1,4 @@
-# News board — Thu 24 Dec 20:53 Vilnius
+# News board — Thu 24 Dec 21:22 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -11,10 +11,10 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 25 outlets · first report 41 h ago · YT best: Fox News 2.7M in 10.1h · [news](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZWVod3BOODZXaFZ4djVZZTlHTXQ1dktmczhURXBxTVJoZlBaN3NtNmlZV0hhUElWd3o3dnZra3JCYlZPLThKem1HbV9TcndwTnprLVY3T3hjaTNobEh3X01NWkR0SE1xanVkQ1JBLWNTSFFPSGEzdFM1dXYtY0p3TlJiclJSb0V1b3d1T2ZwTFhKeTZnVGhQRnFvdXZkTEJlQ0YwdjlCM2U?oc=5)
 - **57** 🇺🇸 **Bam Margera arrested Florida DUI** — Former reality TV star and 'Jackass' cast member Bam Margera was arrested on a felony DUI charge in Ocala, Florida.
   - Angle: 'Jackass' star Bam Margera arrested on felony DUI charge in Florida · Show: police mugshot · Next: First court appearance
-  - 24 outlets · first report 38 h ago · [news](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNS1BhM1pUbnhhUktha01GYy1FUlp0MFBxSHFnYVBFM1F5TmtWSll2WE8xTThTVDRfY0lvNE84SWtBTmJfNnhpTER6RG1zRXFjSWVERHJhekRFRUZ6eVhNR1Bua2FYQlY1Tk01VXVnUllhTmotaXlfOW1TcldtWHhRZHBRQjNQWkw2UTJsZDVIdGY2MmtjTS1NZDFRWG9OR2xvVG5zdHVWdXI5ZkNJWDNZNWg2VG4weHA1dDJoRHlZR29EU1RfRWRyUQ?oc=5)
+  - 24 outlets · first report 39 h ago · [news](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNS1BhM1pUbnhhUktha01GYy1FUlp0MFBxSHFnYVBFM1F5TmtWSll2WE8xTThTVDRfY0lvNE84SWtBTmJfNnhpTER6RG1zRXFjSWVERHJhekRFRUZ6eVhNR1Bua2FYQlY1Tk01VXVnUllhTmotaXlfOW1TcldtWHhRZHBRQjNQWkw2UTJsZDVIdGY2MmtjTS1NZDFRWG9OR2xvVG5zdHVWdXI5ZkNJWDNZNWg2VG4weHA1dDJoRHlZR29EU1RfRWRyUQ?oc=5)
 - **49** 🇺🇸 **Bobby Shantz death** — Bobby Shantz, the 1952 AL MVP and oldest living baseball MVP, has died at the age of 101.
   - Angle: Former AL MVP and oldest living baseball MVP Bobby Shantz dies at 101 · Show: baseball photos
-  - 5 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMikwFBVV95cUxPcGQ0X1RrTURQcktpLWJSR1l5YktQaTRIQ2xKb0pTTEgzNVRmeXQ1eUk4SzA2VkhYN2hBUW5pdmNCT0ZJX3FKUW8xdTVaMm1OT29ueXlvckxsS3V4UnZaTEs1VFdrUS1VeFhBTndXMm9NeE1XWDZWSC1sdjhieGtIeWd3RDFPMUdpSjBsdXlBb3VGV1U?oc=5)
-- **47** **Centella death** — Mexican wrestling star Centella has died at age 25 following a car accident.
+  - 5 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMikwFBVV95cUxPcGQ0X1RrTURQcktpLWJSR1l5YktQaTRIQ2xKb0pTTEgzNVRmeXQ1eUk4SzA2VkhYN2hBUW5pdmNCT0ZJX3FKUW8xdTVaMm1OT29ueXlvckxsS3V4UnZaTEs1VFdrUS1VeFhBTndXMm9NeE1XWDZWSC1sdjhieGtIeWd3RDFPMUdpSjBsdXlBb3VGV1U?oc=5)
+- **43** **Centella death** — Mexican wrestling star Centella has died at age 25 following a car accident.
   - Angle: Lucha Libre star Centella dies at 25 in car accident · Show: wrestling photos
-  - 4 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMib0FVX3lxTE5GR2dIN0lkZFFZMmdWSkRDdDRRZ1U5R2FXakpyamtxUDBQQnBGSnpQM2Z5d2hmTk5PcjY4VGhjcjVUbDljcEF4MjB5ajBTT0RmWldMLUhKSUtiWG55eVlnTEZCYVJ6VjNyckNhZ3NBMA?oc=5)
+  - 4 outlets · first report 30 h ago · [news](https://news.google.com/rss/articles/CBMib0FVX3lxTE5GR2dIN0lkZFFZMmdWSkRDdDRRZ1U5R2FXakpyamtxUDBQQnBGSnpQM2Z5d2hmTk5PcjY4VGhjcjVUbDljcEF4MjB5ajBTT0RmWldMLUhKSUtiWG55eVlnTEZCYVJ6VjNyckNhZ3NBMA?oc=5)
