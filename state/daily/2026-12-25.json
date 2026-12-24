@@ -1,8 +1,58 @@
 {
- "ai_calls": 4,
+ "ai_calls": 5,
  "alerts": [],
  "blocked": [],
- "items": [],
+ "items": [
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "christmas-eve-storm-prep",
+   "title": "Heavy snowfall hampers travel on major B.C. highways on Christmas Eve",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "warehouse-collapse-laredo",
+   "title": "Warehouse collapse kills three in Laredo",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "schooner-maine-rescue",
+   "title": "Historic but leaky schooner shelters from storm in Rockland",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "jindo-tanker-collision",
+   "title": "Chemical Tankers Collide Off Jindo Waters, No Casualties Reported",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "cruise-ship-wave-strike",
+   "title": "Terrifying moment huge waves crash against cruise windows as ship left flooded",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "warehouse-collapse-laredo",
+   "title": "Video shows moment Texas warehouse under construction collapses",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "msc-elsa-3-crew-release",
+   "title": "India Releases Captain and Chief Engineer of MSC Elsa 3",
+   "us": false
+  }
+ ],
  "morning_sent": false,
  "world_sent": [],
  "yt_searches": 0
