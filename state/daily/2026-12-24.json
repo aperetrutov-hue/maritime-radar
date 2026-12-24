@@ -1,5 +1,5 @@
 {
- "ai_calls": 71,
+ "ai_calls": 72,
  "alerts": [],
  "blocked": [
   {
@@ -517,6 +517,20 @@
    "score": 40,
    "story": "uk-sub-recycling",
    "title": "Structural dismantling completed on ex-Royal Navy submarine Swiftsure",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "halima-sinking",
+   "title": "Halima Shipwreck: Unanswered Questions and Deficiencies Revealed One Month Later",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "brazil-submarine-trials",
+   "title": "Brazilian Navy's fourth Riachuelo-class submarine completes first submerged navigation trial",
    "us": false
   }
  ],

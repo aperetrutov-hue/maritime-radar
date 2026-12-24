@@ -3780,6 +3780,41 @@
   "topic": "Brazil coast oil spill",
   "us": false
  },
+ "brazil-submarine-trials": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-24T05:03:01+00:00",
+  "headlines": [
+   "Brazilian Navy's fourth Riachuelo-class submarine completes first submerged navigation trial"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-24T05:03:01+00:00",
+  "latest": {
+   "link": "https://www.bairdmaritime.com/security/naval/naval-submersibles/almirante-karam-first-submerged-trial",
+   "published": "2026-12-24T04:24:29+00:00",
+   "title": "Brazilian Navy's fourth Riachuelo-class submarine completes first submerged navigation trial"
+  },
+  "link": "https://www.bairdmaritime.com/security/naval/naval-submersibles/almirante-karam-first-submerged-trial",
+  "names": [
+   "Almirante Karam"
+  ],
+  "one_line": "The Brazilian submarine Almirante Karam has successfully completed its first submerged navigation trial.",
+  "recent": [
+   {
+    "published": "2026-12-24T04:24:29+00:00",
+    "source": "Baird Maritime",
+    "trade": true
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "Baird Maritime"
+  ],
+  "title": "Brazilian Navy's fourth Riachuelo-class submarine completes first submerged navigation trial",
+  "topic": "Submarine sea trials",
+  "us": false
+ },
  "british-sub-tanker-collision-gibraltar": {
   "alerted": null,
   "big_sent": false,
@@ -13303,14 +13338,15 @@
    "Egyptian survivors recount how the Halima sank after requesting assistance at the port of Mariel",
    "Egyptian sailor survived 36 hours swimming off the coast of Cuba after the sinking of the Halima",
    "Shipwreck of the Halima: what is known a month later, the deficiencies of the vessel and the questions that Cuba has not answered",
-   "Egyptian Sailor Survives 36 Hours at Sea Near Cuba After Halima Shipwreck"
+   "Egyptian Sailor Survives 36 Hours at Sea Near Cuba After Halima Shipwreck",
+   "Halima Shipwreck: Unanswered Questions and Deficiencies Revealed One Month Later"
   ],
   "hot": null,
-  "last_seen": "2026-12-24T02:46:18+00:00",
+  "last_seen": "2026-12-24T05:03:01+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZFpmOGRjd2pYZjFnZ3laR0wta19XZTdEYUkwZTRWdXVUNjFGTW4wYlotWFc5emdwZ0hnWmptb3M0OW1QempsMWZLdW1HUngxNVdUczJJeExnMFhEaWhmTnpmdW1JQ0I0R0lxYkZkejVfR3R5dVFfRFhsekI0TEJ0eUZHVDhBRkpTUnpBNUE3QjlscEZ5OVhLT2x6YnItMW1lVklybnJxTG9FZjNMZlZJbkF3ZExGLW5sX0pzYkRGa3J4UQ?oc=5",
-   "published": "2026-12-23T20:03:56+00:00",
-   "title": "Shipwreck of the Halima: what is known a month later, the deficiencies of the vessel and the questions that Cuba has not answered"
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAyUEZIaFpFSkdvYmV3RVRiTjgzSkp2MzJSNUdVcS1RMFROT1NnZGFVSVV5VVVYS1Bzb2JwWng4YVpHa1JMUUVhVkhnQWVBZEVpaWFIb09QYUk?oc=5",
+   "published": "2026-12-24T04:03:52+00:00",
+   "title": "Halima Shipwreck: Unanswered Questions and Deficiencies Revealed One Month Later"
   },
   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaUZOd0JabGJIZ3lEZEdnODQ3RUhzZTBpc3FyZGNqb0xLRXVJU1o1OUJTeE1taU5La3c3a3BKVkR1ajYwSXo1VzRwR05JZDQ4OUxoQUVxOVljTkFYVHdYVnlUMzExcVdHc1dTakJtTWttOWlYc202Q01IWklneWVOeDA1VkJFQmJJQUNUa2t5VkFHUnJBY25SQ3JHQVNWeEE1Y2JmTWVFb0VDaFZaeENfbm5tTUhBSVg0ZzBlRDg1ckRlZw?oc=5",
   "names": [
@@ -13321,6 +13357,11 @@
    {
     "published": "2026-12-23T20:03:56+00:00",
     "source": "CiberCuba",
+    "trade": false
+   },
+   {
+    "published": "2026-12-24T04:03:52+00:00",
+    "source": "CubaHeadlines",
     "trade": false
    }
   ],
@@ -16743,40 +16784,6 @@
   "topic": "Jasper County tornado",
   "us": true
  },
- "jaw-patient-health-board-concerns": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -56,
-  "first_seen": "2026-12-17T04:40:20+00:00",
-  "headlines": [
-   "Jaw patient who can’t eat 'fears she will die' after being 'abandoned' by under-fire health board"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-17T04:40:20+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWTl6LXM1THlFTlJlT1Y1Tno3M2k3bFk2UWx0cGhqVnZQSVdxeU1zWlk0NFc2V19kZElRdWQzYzd3Qk1RUzVqMm5HZW9PdWpVRmM3eV9MeUFWdEQ2VHNjM2x2bUhaS3lUOGJQVjNIRDF5X1RDekZ5WTVnZlU5b1RqanREYkZuSXdxLWfSAY8BQVVfeXFMTV9qY3Iyd2VpMmVSTXJITFhDTXBiRDhwc1I2V1VfSjlEYWhrZTJUaWt4V1owZmZrcGU3UER3eHlzcUtGX1JvWXIydjVMNmRWVGtUZWpkZ2UxVE9BZ0NFUm9WTW5EeEs5R3Eyc0NITExzSEFXNmxnUkFtTFd5VWFTUVZwNkxpWkdyblZNMXpRRVk?oc=5",
-   "published": "2026-12-17T04:30:00+00:00",
-   "title": "Jaw patient who can’t eat 'fears she will die' after being 'abandoned' by under-fire health board"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWTl6LXM1THlFTlJlT1Y1Tno3M2k3bFk2UWx0cGhqVnZQSVdxeU1zWlk0NFc2V19kZElRdWQzYzd3Qk1RUzVqMm5HZW9PdWpVRmM3eV9MeUFWdEQ2VHNjM2x2bUhaS3lUOGJQVjNIRDF5X1RDekZ5WTVnZlU5b1RqanREYkZuSXdxLWfSAY8BQVVfeXFMTV9qY3Iyd2VpMmVSTXJITFhDTXBiRDhwc1I2V1VfSjlEYWhrZTJUaWt4V1owZmZrcGU3UER3eHlzcUtGX1JvWXIydjVMNmRWVGtUZWpkZ2UxVE9BZ0NFUm9WTW5EeEs5R3Eyc0NITExzSEFXNmxnUkFtTFd5VWFTUVZwNkxpWkdyblZNMXpRRVk?oc=5",
-  "names": [],
-  "one_line": "A jaw patient who cannot eat expresses fear after reportedly being abandoned by a health board.",
-  "recent": [
-   {
-    "published": "2026-12-17T04:30:00+00:00",
-    "source": "Daily Record",
-    "trade": false
-   }
-  ],
-  "score": 0,
-  "sources": [
-   "Daily Record"
-  ],
-  "title": "Jaw patient who can’t eat 'fears she will die' after being 'abandoned' by under-fire health board",
-  "topic": "Jaw patient medical abandonment fears",
-  "us": false
- },
  "jeff-bezos-yacht-koru-australia": {
   "alerted": null,
   "big_sent": false,
@@ -17918,49 +17925,6 @@
   "title": "Big waves sink fishing boat at La Gi port, 6 crew members escape",
   "topic": "Fishing boat sinks",
   "us": false
- },
- "laguardia-air-traffic-controllers-fired": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -26,
-  "first_seen": "2026-12-16T22:03:12+00:00",
-  "headlines": [
-   "Two LaGuardia air traffic controllers fired after leaving early before deadly crash",
-   "Two LaGuardia controllers fired for leaving tower early on night of fatal runway crash",
-   "Two LaGuardia controllers fired after fatal Air Canada crash"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-17T04:49:56+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQY1FhdHBOZkdXak10RGpjbW5jVU5NTVJnTmhMOEpXd21ZU085SThOMEhzVGVrU0ZaRHVZeEp6M1p3OHl0czZVbm1wUUJzTWFXci1YS01Yd2pRTHhEQ3VXXzdnb3pFUV9uT3U4cHllYUpkSUNzenYzcEZyYVdXWjVFSHpsbGlhdUp6LS03SnZuTEtRVW9ONUpBZWZsMlNqWEZpU2ttMGlna2JMTWU5RkFVa25wMDhQdDlGQURmTUNleTFfTTDSAcMBQVVfeXFMUGNRYXRwTmZHV2pNdERqY21uY1VOTU1SZ05oTDhKV3dtWVNPOUk4TjBIc1Rla1NGWkR1WXhKejNadzh5dHM2VW5tcFFCc01hV3ItWEtNWHdqUUx4REN1V183Z296RVFfbk91OHB5ZWFKZElDc3p2M3BGcmFXV1o1RUh6bGxpYXVKei0tN0p2bkxLUVVvTjVKQWVmbDJTalhGaVNrbTBpZ2tiTE1lOUZBVWtucDA4UHQ5RkFEZk1DZXkxX00w?oc=5",
-   "published": "2026-12-16T22:37:11+00:00",
-   "title": "Two LaGuardia controllers fired for leaving tower early on night of fatal runway crash"
-  },
-  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRFVldWlzdGdpSmxicnpTQk1oNV8tT0FvYWw1dlkzS1IxSDZ4cmZnUnI4R2dDbkYzMUxreTloNXhRV1U5S3hKaW5mZ1dvaHBVT3M1QXRudF9LRVBqTlJBRTRLM3hLTTNWeWRBMmp2MDBuRkkzN2Rxb1o1NDBiTDNVUms1TnZ3bkotam5HUXdaZVlRcGI1QW1vRGFzUkswT1pwWTVGb2FR?oc=5",
-  "names": [],
-  "one_line": "Two LaGuardia air traffic controllers are fired following a fatal crash investigation.",
-  "recent": [
-   {
-    "published": "2026-12-16T17:38:41+00:00",
-    "source": "WCTI",
-    "trade": false
-   },
-   {
-    "published": "2026-12-16T22:37:11+00:00",
-    "source": "Social News XYZ",
-    "trade": false
-   }
-  ],
-  "score": 30,
-  "sources": [
-   "WCTI",
-   "Social News XYZ",
-   "Dosya Haber"
-  ],
-  "title": "Two LaGuardia controllers fired after fatal Air Canada crash",
-  "topic": "LaGuardia air traffic controllers fired",
-  "us": true
  },
  "laguardia-air-traffic-controllers-suspended": {
   "alerted": null,
@@ -29256,34 +29220,6 @@
   "topic": "Migrant crossing survivor account",
   "us": false
  },
- "sensory-santa-holiday-wishes": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -56,
-  "first_seen": "2026-12-17T04:40:20+00:00",
-  "headlines": [
-   "\"Sensory Santa\" gives safe space for children to share holiday wishes"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-17T04:40:20+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOVRyNzhublhpbnhNOHA2Zkk3X0wxUnQxVlFNdkhxd1A2SUZxeFRNbEVkLVNPMUxJeWEzWm9QQ0ZJMURUSDB5dmVadFlrVkI3WjlGWW9YeWtzQ0p4WlJMVjNtaWJmbzBnck5manBtb0Vhdk41eEJQSHN6NnlkcGtZLVZ0LW5BRFJ1REJ3bWxQaWE4TTVPdWx5Z191QkUta0RRWlY0U3ZxbE4?oc=5",
-   "published": "2026-12-16T12:03:00+00:00",
-   "title": "\"Sensory Santa\" gives safe space for children to share holiday wishes"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOVRyNzhublhpbnhNOHA2Zkk3X0wxUnQxVlFNdkhxd1A2SUZxeFRNbEVkLVNPMUxJeWEzWm9QQ0ZJMURUSDB5dmVadFlrVkI3WjlGWW9YeWtzQ0p4WlJMVjNtaWJmbzBnck5manBtb0Vhdk41eEJQSHN6NnlkcGtZLVZ0LW5BRFJ1REJ3bWxQaWE4TTVPdWx5Z191QkUta0RRWlY0U3ZxbE4?oc=5",
-  "names": [],
-  "one_line": "A Sensory Santa event provides a safe space for children to share their holiday wishes.",
-  "recent": [],
-  "score": 0,
-  "sources": [
-   "CBS News"
-  ],
-  "title": "\"Sensory Santa\" gives safe space for children to share holiday wishes",
-  "topic": "Sensory Santa holiday event",
-  "us": true
- },
  "shandong-zhihai-methanol-ore-carrier": {
   "alerted": null,
   "big_sent": false,
@@ -32092,34 +32028,6 @@
   ],
   "title": "Court orders lab exams on bone fragments in Tempe crash trial",
   "topic": "Tempe crash trial bone exams",
-  "us": false
- },
- "tempe-railway-safety-trial": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -41,
-  "first_seen": "2026-12-17T04:40:20+00:00",
-  "headlines": [
-   "Tempe trial hears staff shortages prevented compliance with railway safety rules"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-17T04:40:20+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQldoVlRoNVlrV0NlT3pQTklUWkpwUEN3bk92VlYxbGdQT19jVldvY0xJRnZLNVBTTjJkOXJXZHlQZFI4ZGg2YXk2VlBxakVCN24zdlZ4YUFiTUZ0cUdEblJKaVVMNi1IZ3BfSWRfaW5hNDNPcnk4UEZQZ2w3c0ZFNnhPX3NBRVFJVFFGVmw2Q0RsQ3hCRGpRcEFJa0V2Q3A1aTZWZ0l5WjhCWGhtRTdvaXZxTTBWRmxJZzZpUEQ3b2g?oc=5",
-   "published": "2026-12-16T16:20:18+00:00",
-   "title": "Tempe trial hears staff shortages prevented compliance with railway safety rules"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQldoVlRoNVlrV0NlT3pQTklUWkpwUEN3bk92VlYxbGdQT19jVldvY0xJRnZLNVBTTjJkOXJXZHlQZFI4ZGg2YXk2VlBxakVCN24zdlZ4YUFiTUZ0cUdEblJKaVVMNi1IZ3BfSWRfaW5hNDNPcnk4UEZQZ2w3c0ZFNnhPX3NBRVFJVFFGVmw2Q0RsQ3hCRGpRcEFJa0V2Q3A1aTZWZ0l5WjhCWGhtRTdvaXZxTTBWRmxJZzZpUEQ3b2g?oc=5",
-  "names": [],
-  "one_line": "A trial in Tempe hears testimony that staff shortages prevented compliance with railway safety rules.",
-  "recent": [],
-  "score": 15,
-  "sources": [
-   "eKathimerini.com"
-  ],
-  "title": "Tempe trial hears staff shortages prevented compliance with railway safety rules",
-  "topic": "Tempe railway safety staff shortages",
   "us": false
  },
  "terminator-2-critical-praise": {
