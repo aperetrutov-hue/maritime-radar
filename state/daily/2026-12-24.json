@@ -1,5 +1,5 @@
 {
- "ai_calls": 231,
+ "ai_calls": 232,
  "alerts": [],
  "blocked": [
   {
@@ -231,6 +231,16 @@
    "conf": 100,
    "reason": "Directly linked to ongoing maritime attacks in the Middle East conflict zone.",
    "title": "Seafarers Missing and Injured as Iranian Attacks Continue Unabated"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Tanker with 13 Indian crew targeted near Strait of Hormuz, 2 Indian sailors missing; India condemns strike, says 'these attacks must end'"
+  },
+  {
+   "conf": 95,
+   "reason": "Attack on a commercial vessel in a high-risk maritime zone.",
+   "title": "Sonowal Says Projectile Hit Tanker Off Oman, Leaving Two Indian Seafarers Missing: how 15 outlets framed it"
   }
  ],
  "items": [
@@ -1633,6 +1643,55 @@
    "story": "celebrity-ascent-award",
    "title": "Celebrity Ascent Is the Caribbean Cruise Ship of the Year for 2026",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "shipping-logistics-explainer",
+   "title": "How Long It Takes A Shipping Container From China To Reach New York",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "pedestrian-collision-trial",
+   "title": "Verdict expected next month in pedestrian collision case",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 95,
+   "story": "cruise-ship-wave-strike",
+   "title": "Cruise ship floods after giant wave smashes two windows",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "drug-seizure-vessel",
+   "title": "Smugglers Try To Cloak Their Crimes In Christmas Decorations",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "cargo-ship-aground-turkish-black-sea",
+   "title": "An abandoned tanker built to carry about 150,000 tons is stuck on the rocks less than 500 feet from shore on the Black Sea, its owners say they can't move it, and getting it off may mean cutting away the rock before five or more tugboats can pull it free",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "mv-filipinas-jagna-grounding-leyte",
+   "title": "MARINA fines Cokaliong P130,000 over flooding on MV Filipinas Butuan",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "mv-filipinas-jagna-grounding-leyte",
+   "title": "Marina fines Cokaliong Shipping Lines P130,000",
+   "us": false
   }
  ],
  "morning_sent": true,
