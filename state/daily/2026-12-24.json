@@ -1,5 +1,5 @@
 {
- "ai_calls": 205,
+ "ai_calls": 211,
  "alerts": [],
  "blocked": [
   {
@@ -201,6 +201,11 @@
    "conf": 100,
    "reason": "Global war-related maritime damage",
    "title": "Ships worth over $15bn damaged in global wars during 2026"
+  },
+  {
+   "conf": 100,
+   "reason": "Projectile attack on a commercial vessel in a conflict-prone region.",
+   "title": "Two Indian seafarers missing after projectile attack on oil tanker in Gulf of Oman: Sonowal"
   }
  ],
  "items": [
@@ -1512,6 +1517,27 @@
    "story": "cruise-passenger-theft",
    "title": "Canadian senior accused of stealing $23K Rolex aboard Norwegian cruise ship in Miami-Dade",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "philippines-boat-rescue",
+   "title": "China rescues 4 Malaysian sailors in South China Sea",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "cruise-ship-comparison",
+   "title": "Trip Log Day 3: 14-Night Panama Canal Cruise on Disney Magic – Cabo San Lucas – November 8, 2026",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "buenavista-arrest-order",
+   "title": "Corazul's ship Buenavista faces second arrest order in Brazil",
+   "us": false
   }
  ],
  "morning_sent": true,
