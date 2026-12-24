@@ -1,5 +1,5 @@
 {
- "ai_calls": 181,
+ "ai_calls": 182,
  "alerts": [],
  "blocked": [
   {
@@ -166,6 +166,16 @@
    "conf": 95,
    "reason": "Vessel struck by a projectile in a conflict-prone region, indicating an attack.",
    "title": "Oman tanker attack: Two Indians missing, eight rescued after projectile strikes vessel"
+  },
+  {
+   "conf": 90,
+   "reason": "Attack on a commercial tanker in a conflict-prone region.",
+   "title": "10 Indian crew members of tanker attacked off Djibouti leave for India"
+  },
+  {
+   "conf": 100,
+   "reason": "Active military conflict.",
+   "title": "Russian Attacks Kill 16 in Ukraine Hours Before Christmas Truce"
   }
  ],
  "items": [
@@ -1267,6 +1277,55 @@
    "story": "local-crime-tacoma",
    "title": "Two men arrested following suspected drug dealing in Rock Ferry",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "rock-ferry-police-chase",
+   "title": "Two arrested after door torn off police car in Rock Ferry 'drug-deal getaway'",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "cruise-passenger-theft",
+   "title": "Canadian Cruise Passenger Accused of Stealing $23,000 Rolex from Norwegian Jewel",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "gas-pump-fire",
+   "title": "Man Tased at Gas Pump Lights on Fire but End Up Alright",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "lobster-smuggling-fine",
+   "title": "Fisherman loses parents’ boat, fined $208k over lobster plot",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "new-bedford-fishing-vessel-fire",
+   "title": "Hours-Long Battle: New Bedford Firefighters Confront Stubborn Engine Room Fire Aboard Docked Fishing Vessel",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "underwater-2026-review",
+   "title": "The Year Underwater: What Divers Lost, Found And Broke In 2026",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "cruise-ship-comparison",
+   "title": "I sailed on Royal Caribbean's oldest megaship. I was surprised by how it compares to its newest ships",
+   "us": true
   }
  ],
  "morning_sent": true,
