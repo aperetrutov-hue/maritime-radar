@@ -4204,6 +4204,41 @@
   "topic": "Boxing world title fight in Belfast",
   "us": false
  },
+ "cachar-tanker-motorcycle-collision": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-24T09:55:55+00:00",
+  "brk_score": 25,
+  "first_seen": "2026-12-24T09:55:55+00:00",
+  "headlines": [
+   "Motorcyclist Killed in Collision With Oil Tanker in Cachar"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-24T09:55:55+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZzJfdmpXNFdidXk2LWlPZzFwQkVBUXI2WTh0Z0VhN180U0RDSC1OczJDREZUM0I3MFFEV2ZzQS1aZUk5RUF6Rl91T3p2a1dWRUsxMlZWWm1PbTE0RjA0Y0lyaFR6dzh4RDBmRHc2YVNycnVwTEI1RURYS0k1UGtDR0NkQ1lWeXpWenc3UG45UXRmZ1E?oc=5",
+   "published": "2026-12-24T09:54:56+00:00",
+   "title": "Motorcyclist Killed in Collision With Oil Tanker in Cachar"
+  },
+  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZzJfdmpXNFdidXk2LWlPZzFwQkVBUXI2WTh0Z0VhN180U0RDSC1OczJDREZUM0I3MFFEV2ZzQS1aZUk5RUF6Rl91T3p2a1dWRUsxMlZWWm1PbTE0RjA0Y0lyaFR6dzh4RDBmRHc2YVNycnVwTEI1RURYS0k1UGtDR0NkQ1lWeXpWenc3UG45UXRmZ1E?oc=5",
+  "names": [],
+  "one_line": "A motorcyclist was killed in a collision with an oil tanker in Cachar.",
+  "recent": [
+   {
+    "published": "2026-12-24T09:54:56+00:00",
+    "source": "Hindusthan Samachar English",
+    "trade": false
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "Hindusthan Samachar English"
+  ],
+  "title": "Motorcyclist Killed in Collision With Oil Tanker in Cachar",
+  "topic": "Tanker motorcycle collision",
+  "us": false
+ },
  "california-beach-person-search": {
   "alerted": null,
   "big_sent": false,
@@ -12011,40 +12046,6 @@
   ],
   "title": "Hundreds in Gambia mark International Migrants Day, honoring Africans who died at sea",
   "topic": "International Migrants Day memorial",
-  "us": false
- },
- "gaming-news-update": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -64,
-  "first_seen": "2026-12-17T09:50:19+00:00",
-  "headlines": [
-   "[Today's steam] Season 2 start, AION 2 global concurrent players surge"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-17T09:50:19+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9uMkhfZVVBMVY3bDh2OHptOFNDY0MxSmtIdmlBSmtKa3ZvdmliRlp1ZzRIdkVkclBocmI1M2JfU0gwUURVREFtSDdqbWloWXlOalR2ZzFWenpkVXpf?oc=5",
-   "published": "2026-12-17T08:42:56+00:00",
-   "title": "[Today's steam] Season 2 start, AION 2 global concurrent players surge"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9uMkhfZVVBMVY3bDh2OHptOFNDY0MxSmtIdmlBSmtKa3ZvdmliRlp1ZzRIdkVkclBocmI1M2JfU0gwUURVREFtSDdqbWloWXlOalR2ZzFWenpkVXpf?oc=5",
-  "names": [],
-  "one_line": "A gaming news report covered the start of a game season and player concurrent surges.",
-  "recent": [
-   {
-    "published": "2026-12-17T08:42:56+00:00",
-    "source": "게임메카",
-    "trade": false
-   }
-  ],
-  "score": 0,
-  "sources": [
-   "게임메카"
-  ],
-  "title": "[Today's steam] Season 2 start, AION 2 global concurrent players surge",
-  "topic": "Gaming news update",
   "us": false
  },
  "gatchells-illuminate-county-avenue": {
@@ -27076,51 +27077,6 @@
   "topic": "Rugby match commentary",
   "us": false
  },
- "russia-nuclear-icebreaker-rescue": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-16T08:03:04+00:00",
-  "brk_score": 75,
-  "checked_old": null,
-  "eff": 11,
-  "first_seen": "2026-12-14T11:08:35+00:00",
-  "headlines": [
-   "Russia Sends Nuclear Icebreaker to Free Four Cargo Ships Trapped in Arctic Ice for Two Weeks",
-   "Russian Nuclear Icebreaker Sibir Leaves Pevek To Reach 4 Cargo Ships Stuck In Arctic Sea Ice",
-   "Russian nuclear icebreaker arrives to free cargo ships trapped in Arctic for two weeks",
-   "Slow Going for Russia's Last Westbound Convoy of the Year on Arctic Route"
-  ],
-  "hot": "russia-nuclear-icebreaker-rescue",
-  "last_seen": "2026-12-17T09:50:19+00:00",
-  "latest": {
-   "link": "https://maritime-executive.com/article/slow-going-for-russia-s-last-westbound-convoy-of-the-year-on-arctic-route",
-   "published": "2026-12-17T04:22:48+00:00",
-   "title": "Slow Going for Russia's Last Westbound Convoy of the Year on Arctic Route"
-  },
-  "link": "https://gcaptain.com/russia-sends-nuclear-icebreaker-to-free-four-cargo-ships-trapped-in-arctic-ice-for-two-weeks/",
-  "names": [
-   "Sibir"
-  ],
-  "one_line": "Russia's nuclear-powered icebreaker Sibir reaches four cargo ships trapped in East Siberian Sea ice.",
-  "recent": [
-   {
-    "published": "2026-12-17T04:22:48+00:00",
-    "source": "The Maritime Executive",
-    "trade": true
-   }
-  ],
-  "score": 75,
-  "sources": [
-   "gCaptain",
-   "Marine Insight",
-   "Insurance Marine News",
-   "The Maritime Executive"
-  ],
-  "title": "Russia Sends Nuclear Icebreaker to Free Four Cargo Ships Trapped in Arctic Ice for Two Weeks",
-  "topic": "Nuclear icebreaker frees cargo ships",
-  "us": false
- },
  "russian-crab-group-newest-vessel": {
   "alerted": null,
   "big_sent": false,
@@ -28669,34 +28625,6 @@
   "title": "Sefu Construction Progressing in Portugal",
   "topic": "Sefu yacht construction",
   "us": false
- },
- "semi-truck-flatbed-accident": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "eff": -64,
-  "first_seen": "2026-12-17T09:50:19+00:00",
-  "headlines": [
-   "Semi-truck driver dies after flatbed trailer loaded with metal poles comes loose"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-17T09:50:19+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQaUtLeEJnN1kzUEdYbVZyY1pYRHpLd3hXc2F2NXZWaTZ1TGczRlRFeHYzdHBXM1dmUUU3YzJiakphdzJucjMwdS1sUGxiTEF0bmx4dEQxMmxHalFlSW5wMmZzWGlrSWt0YUR2NWlqM3RXT2NGTzktVDZOTXY1eTU2ekUwY29YX2E1M1dFLXFLdHhVOFhJRkU0OVRVRHYzdFF1NGlCZV9PQldrSzBFVmdKR2hiUXdmQy0wQXZVVkY3ZHI5VGExdTdER2NpZGVRUHgybWJ4dlN1SQ?oc=5",
-   "published": "2026-12-16T16:27:44+00:00",
-   "title": "Semi-truck driver dies after flatbed trailer loaded with metal poles comes loose"
-  },
-  "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQaUtLeEJnN1kzUEdYbVZyY1pYRHpLd3hXc2F2NXZWaTZ1TGczRlRFeHYzdHBXM1dmUUU3YzJiakphdzJucjMwdS1sUGxiTEF0bmx4dEQxMmxHalFlSW5wMmZzWGlrSWt0YUR2NWlqM3RXT2NGTzktVDZOTXY1eTU2ekUwY29YX2E1M1dFLXFLdHhVOFhJRkU0OVRVRHYzdFF1NGlCZV9PQldrSzBFVmdKR2hiUXdmQy0wQXZVVkY3ZHI5VGExdTdER2NpZGVRUHgybWJ4dlN1SQ?oc=5",
-  "names": [],
-  "one_line": "A semi-truck driver died after cargo consisting of metal poles came loose from a flatbed trailer.",
-  "recent": [],
-  "score": 0,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Semi-truck driver dies after flatbed trailer loaded with metal poles comes loose",
-  "topic": "Semi-truck metal poles accident",
-  "us": true
  },
  "shandong-zhihai-methanol-ore-carrier": {
   "alerted": null,
@@ -30387,42 +30315,6 @@
   ],
   "title": "Speeding boat with unconscious driver nearly hits ferry, crashes onto rocks in Steilacoom",
   "topic": "Speeding boat crashes onto rocks",
-  "us": true
- },
- "stena-immaculate-imo-award": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -29,
-  "first_seen": "2026-12-17T09:50:19+00:00",
-  "headlines": [
-   "Stena Immaculate Crew Recognised by IMO for Allision Response"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-17T09:50:19+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBYZDdEOFF3NGhlVnpRSUtTVDBKa2N0LWNHNEZhc1k4U1BkcDBIZW5sVDZLRlVhNUpBT0hF?oc=5",
-   "published": "2026-12-17T09:46:54+00:00",
-   "title": "Stena Immaculate Crew Recognised by IMO for Allision Response"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBYZDdEOFF3NGhlVnpRSUtTVDBKa2N0LWNHNEZhc1k4U1BkcDBIZW5sVDZLRlVhNUpBT0hF?oc=5",
-  "names": [
-   "Stena Immaculate"
-  ],
-  "one_line": "The crew of the Stena Immaculate was recognized by the IMO for their actions during an allision response.",
-  "recent": [
-   {
-    "published": "2026-12-17T09:46:54+00:00",
-    "source": "Howl.Link",
-    "trade": false
-   }
-  ],
-  "score": 35,
-  "sources": [
-   "Howl.Link"
-  ],
-  "title": "Stena Immaculate Crew Recognised by IMO for Allision Response",
-  "topic": "Stena Immaculate IMO recognition",
   "us": true
  },
  "stephen-schneider-vessel-homicide-indictment": {

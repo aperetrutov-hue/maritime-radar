@@ -1,5 +1,5 @@
 {
- "ai_calls": 129,
+ "ai_calls": 130,
  "alerts": [],
  "blocked": [
   {
@@ -831,6 +831,13 @@
    "story": "laurens-county-crash",
    "title": "Victim identified by coroner week after deadly crash in Laurens County",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "cachar-tanker-motorcycle-collision",
+   "title": "Motorcyclist Killed in Collision With Oil Tanker in Cachar",
+   "us": false
   }
  ],
  "morning_sent": true,
