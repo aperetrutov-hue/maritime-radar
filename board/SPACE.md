@@ -1,4 +1,4 @@
-# News board — Thu 24 Dec 04:16 Vilnius
+# News board — Thu 24 Dec 04:46 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -17,16 +17,16 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 0 outlets · first report 30 h ago · YT best: VideoFromSpace 1.4M in 29.2h · [news](https://youtu.be/baGihisshrI)
 - **66** 🇺🇸 📹 **iss-emergency-spacewalk** — 
   - Angle: NASA Schedules Emergency Christmas Eve Spacewalk for Critical ISS Repairs · Show: NASA footage · Next: spacewalk live stream
-  - 10 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMiigFBVV95cUxNYmo4SzZ3UVNBVFFLeTc4WUxyNld0TVN6TDhFU2ZOSUNJdUZmY09JNTBQQ19YdmNDeHpQZ3ZMUVNYdGw0NTBmY3oxM1AyMXlDSUFULVhiZklhWU14ZXdKQjh3TmdPa1JWWmJnR2dtOENsY3d2Z2JZMkJQYnNzRjRyaHFYYW81ZTlEYVE?oc=5)
+  - 10 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMiigFBVV95cUxNYmo4SzZ3UVNBVFFLeTc4WUxyNld0TVN6TDhFU2ZOSUNJdUZmY09JNTBQQ19YdmNDeHpQZ3ZMUVNYdGw0NTBmY3oxM1AyMXlDSUFULVhiZklhWU14ZXdKQjh3TmdPa1JWWmJnR2dtOENsY3d2Z2JZMkJQYnNzRjRyaHFYYW81ZTlEYVE?oc=5)
 - **57** 🇺🇸 **ISS cooling system failure** — NASA has scheduled emergency spacewalks for Christmas Eve to repair a critical cooling system failure on the ISS.
   - Angle: NASA plans emergency Christmas Eve spacewalk for ISS cooling system · Show: ISS photos · Next: Spacewalk execution
-  - 10 outlets · first report 39 h ago · [news](https://news.google.com/rss/articles/CBMikwFBVV95cUxNLWdaLUpNaGFEbXQwdUwwbE9ZNFkzajdKMTl0Z29UdGpSbmcyWVlKRWFvd1IwMGpXOUFOb0UzWHNXZXRSaXlGelpPZTR4OTc3MDZzYloxV2JwV2dwbndCUF9wR05oSzE4d1cwSHB2X21HVG1JQ1dOdWFHWHYtLTZMcmNHT2Nfc042QTZsUUVUSEt2Nkk?oc=5)
+  - 10 outlets · first report 40 h ago · [news](https://news.google.com/rss/articles/CBMikwFBVV95cUxNLWdaLUpNaGFEbXQwdUwwbE9ZNFkzajdKMTl0Z29UdGpSbmcyWVlKRWFvd1IwMGpXOUFOb0UzWHNXZXRSaXlGelpPZTR4OTc3MDZzYloxV2JwV2dwbndCUF9wR05oSzE4d1cwSHB2X21HVG1JQ1dOdWFHWHYtLTZMcmNHT2Nfc042QTZsUUVUSEt2Nkk?oc=5)
 - **54** 🇺🇸 📹 **Curiosity rover record** — NASA's Curiosity rover has officially become the longest-serving mission on Mars after 5,253 days.
   - Angle: NASA's Curiosity rover sets new record for longest Mars mission · Show: rover on mars
   - 6 outlets · first report 10 h ago · [news](https://news.google.com/rss/articles/CBMiywFBVV95cUxNWUZyMHpUZHBMUm9VSGlGTGZwd0VlVE5sd2RCa2g0QlRYQndmNXNkcWJMNnBlSzVPeERxdmNYcnFCa2FLUnBLVGdQUFFSVjNUeS1pc1lydGY2dHRzYmQ1VjgySnphU2F5dU1Md3RmSTFlM2cwRVR3a0dsR052Z09ERUVRdG12eGc5eURvX1h0bGhnaHpXWk9hNk93VjZndzRVeDJDX3Q4SXlXZFVTOHFaVHZFNWVlak1LNzcxd3hoa2ZSOThxMzhWclpXWQ?oc=5)
 - **51** 🇺🇸 **ISS cooling system failure** — NASA has scheduled emergency spacewalks to repair a cooling loop failure on the International Space Station.
   - Angle: NASA schedules emergency spacewalks to repair ISS cooling loop · Show: ISS animation · Next: Emergency spacewalk
-  - 7 outlets · first report 39 h ago · [news](https://news.google.com/rss/articles/CBMiswFBVV95cUxQaXBwMUx0d2F3MjJCaWRGRHpwYUJjNl9lR1VOVmsyb0ducFFObThuckNmSHpnNEpTWEFMSHJPb08yS2cyWVl2WVYzUUxQaTlrbXpSQ0ZWNkp3OTdIRTQ4aDJzOFdrN0swWnJJZnN5bGozaXZEeE4zZUdWMjNWSFNHbXE5b3JyME1qcUhjRjBBQ3IyZ2p0VGtPOF9QR2YtVVh5REpLdWNVQzVObjQySEduWXRSUQ?oc=5)
+  - 7 outlets · first report 40 h ago · [news](https://news.google.com/rss/articles/CBMiswFBVV95cUxQaXBwMUx0d2F3MjJCaWRGRHpwYUJjNl9lR1VOVmsyb0ducFFObThuckNmSHpnNEpTWEFMSHJPb08yS2cyWVl2WVYzUUxQaTlrbXpSQ0ZWNkp3OTdIRTQ4aDJzOFdrN0swWnJJZnN5bGozaXZEeE4zZUdWMjNWSFNHbXE5b3JyME1qcUhjRjBBQ3IyZ2p0VGtPOF9QR2YtVVh5REpLdWNVQzVObjQySEduWXRSUQ?oc=5)
 - **51** 🇺🇸 **ISS emergency spacewalks** — NASA has scheduled emergency spacewalks for Christmas Eve to repair a cooling system failure on the ISS.
   - Angle: NASA schedules emergency spacewalks for ISS cooling issue · Show: ISS footage · Next: Spacewalks
-  - 8 outlets · first report 39 h ago · [news](https://news.google.com/rss/articles/CBMiswFBVV95cUxQaXBwMUx0d2F3MjJCaWRGRHpwYUJjNl9lR1VOVmsyb0ducFFObThuckNmSHpnNEpTWEFMSHJPb08yS2cyWVl2WVYzUUxQaTlrbXpSQ0ZWNkp3OTdIRTQ4aDJzOFdrN0swWnJJZnN5bGozaXZEeE4zZUdWMjNWSFNHbXE5b3JyME1qcUhjRjBBQ3IyZ2p0VGtPOF9QR2YtVVh5REpLdWNVQzVObjQySEduWXRSUQ?oc=5)
+  - 8 outlets · first report 40 h ago · [news](https://news.google.com/rss/articles/CBMiswFBVV95cUxQaXBwMUx0d2F3MjJCaWRGRHpwYUJjNl9lR1VOVmsyb0ducFFObThuckNmSHpnNEpTWEFMSHJPb08yS2cyWVl2WVYzUUxQaTlrbXpSQ0ZWNkp3OTdIRTQ4aDJzOFdrN0swWnJJZnN5bGozaXZEeE4zZUdWMjNWSFNHbXE5b3JyME1qcUhjRjBBQ3IyZ2p0VGtPOF9QR2YtVVh5REpLdWNVQzVObjQySEduWXRSUQ?oc=5)

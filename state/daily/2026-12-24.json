@@ -1,5 +1,5 @@
 {
- "ai_calls": 47,
+ "ai_calls": 52,
  "alerts": [],
  "blocked": [
   {
@@ -51,6 +51,16 @@
    "conf": 100,
    "reason": "Russian military barrage in Ukraine",
    "title": "An hourslong Russian barrage ahead of a Christmas ceasefire kills 17 people in Ukraine"
+  },
+  {
+   "conf": 100,
+   "reason": "Directly related to the ongoing Russia-Ukraine conflict.",
+   "title": "Russian strikes kill 16 in Ukraine ahead of 48-hour Christmas ceasefire"
+  },
+  {
+   "conf": 100,
+   "reason": "Involves a US naval blockade and sanctions against Iran.",
+   "title": "Iran crude exports fall near zero amid US naval blockade"
   }
  ],
  "items": [
@@ -346,6 +356,125 @@
    "score": 40,
    "story": "zimbabwe-ferry-capsizing",
    "title": "Police seek help to identify Kariba ferry victim",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "mv-filipinas-jagna-grounding-leyte",
+   "title": "Marina fines shipping line P130,000 over Cebu vessel flooding",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "mv-filipinas-jagna-grounding-leyte",
+   "title": "Marina: Poor maintenance caused vessel flooding; ship line fined P130K",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 40,
+   "story": "bc-ferries-weather-cancellations",
+   "title": "Ferry cancellations, highway warnings days before Christmas as winter weather wallops B.C.",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "everglades-boat-capsizing",
+   "title": "Men await rescue on top of capsized boat in Everglades",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "everglades-boat-capsizing",
+   "title": "Boaters rescued after boat capsizes in Florida Everglades",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 60,
+   "story": "charenton-canal-missing-person",
+   "title": "Baldwin Man Missing After Boat Capsizes in Charenton Canal",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "lampedusa-migrant-shipwreck-dec-2026",
+   "title": "At least 21 dead after new bodies found following Lampedusa shipwreck",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 60,
+   "story": "lake-pontchartrain-capsizing",
+   "title": "Fisherman Rescued From Capsized Boat On Lake Pontchartrain, Home Safe For The Holidays",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 60,
+   "story": "lake-pontchartrain-capsizing",
+   "title": "Lake Pontchartrain Fisherman Rescued After Boat Capsizes in Pre-Dawn Christmas Scare",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 70,
+   "story": "yacht-fire-sinking-holiday",
+   "title": "Terrifying moment luxury boat goes up in flames & sinks in Brit hols hotspot",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 70,
+   "story": "yacht-fire-sinking-holiday",
+   "title": "Huge plume of BLACK SMOKE as plush boat bursts into flames before sinking",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "lampedusa-migrant-shipwreck-dec-2026",
+   "title": "Death toll in Lampedusa migrant shipwreck rises to 21",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "lampedusa-migrant-shipwreck-dec-2026",
+   "title": "Lampedusa migrant shipwreck death toll rises to 21",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "santa-maria-archaeology",
+   "title": "Explorers thought they'd found Christopher Columbus's lost flagship Santa Maria, until archaeologists examined the evidence.",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "viking-shipwreck-cuba",
+   "title": "A Mysterious Shipwreck Buried Under a Cuban Beach Could Prove Vikings Reached the Caribbean 500 Years Before Columbus",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "halima-sinking",
+   "title": "Egyptian Sailor Survives 36 Hours at Sea Near Cuba After Halima Shipwreck",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "lampedusa-migrant-shipwreck-dec-2026",
+   "title": "Lampedusa shipwreck: toll hits 21 as another body is found",
    "us": false
   }
  ],

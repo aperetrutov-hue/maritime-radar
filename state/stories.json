@@ -2630,16 +2630,17 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-23T18:46:57+00:00",
+  "brk_at": "2026-12-24T02:46:18+00:00",
   "brk_score": 40,
   "first_seen": "2026-12-23T14:52:38+00:00",
   "headlines": [
    "Some B.C. Ferries sailings cancelled amid ‘severe weather’ forecast",
    "Ferry cancellations and highway warnings days before Christmas as snow and wind hits B.C.",
-   "Scottish ferry firm cancels 18 Christmas Eve and Boxing Day sailings due to staff sickness"
+   "Scottish ferry firm cancels 18 Christmas Eve and Boxing Day sailings due to staff sickness",
+   "Ferry cancellations, highway warnings days before Christmas as winter weather wallops B.C."
   ],
   "hot": null,
-  "last_seen": "2026-12-23T18:46:57+00:00",
+  "last_seen": "2026-12-24T02:46:18+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQXQ3LXdJNThvemRGcGNpQUFXV0g4ckdHTy1aLTFtUFFBVEpwelhXZXNQeThJeTFSNzRFWC0wVUU0aFE2Zm5WMk1SaXl6YUh6TUNSMTQ2Zmpyd0ZXNUhJaVRhc3JJbGtSRzJxRTZfNmN6SWlEaVZfV205VjNDblhDcGVYMDhHTkVZbDJIaWFCczFTRUVIa2JKYmJBY9IBoAFBVV95cUxPcG1Wa2EtbkRYb0dIQUozbEkybFA0cUJ2OWRvVkowMDF2NW81bnUwRDVoSTRpY3ptRTdIZHN4cG5lX2xOOXJxZUVNWkFaODBrNEFlNzlfWHZhU3RyMGxySWMtZ2VDU2dUVzdUY2VLYm5LNEIyN09zOF9oa2VEcWkyTnpmVWFxVmUxMnFKN0RPc0lFNU10NDcwSVhQYXVsQ3dq?oc=5",
    "published": "2026-12-23T18:24:00+00:00",
@@ -2657,6 +2658,11 @@
    {
     "published": "2026-12-23T18:24:00+00:00",
     "source": "Daily Record",
+    "trade": false
+   },
+   {
+    "published": "2026-12-23T16:50:08+00:00",
+    "source": "CTV News",
     "trade": false
    }
   ],
@@ -6074,6 +6080,41 @@
   "topic": "Chapin traffic crash",
   "us": true
  },
+ "charenton-canal-missing-person": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-24T02:46:18+00:00",
+  "brk_score": 60,
+  "first_seen": "2026-12-24T02:46:18+00:00",
+  "headlines": [
+   "Baldwin Man Missing After Boat Capsizes in Charenton Canal"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-24T02:46:18+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMXBZbWxESVJEWE9hdFZ5bURFMGxCaU5GLTJzajFsdjZEUllpcnc4THJmWVJtbUsxdTFqM09oa1RKXy1lNE9abUtWM09za3FOZXV5RVkySXViVzVUYUJaVC1jN1lPNjJmemdESHIzVEN3c1hKREJXclFFdmt2alpjXzRBZmtyZllKcjlJYjFFenlUbXczLXZZaks0Y3Q2b0I5aFVDX180VTVZMFFtTkd2MA?oc=5",
+   "published": "2026-12-23T19:03:36+00:00",
+   "title": "Baldwin Man Missing After Boat Capsizes in Charenton Canal"
+  },
+  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMXBZbWxESVJEWE9hdFZ5bURFMGxCaU5GLTJzajFsdjZEUllpcnc4THJmWVJtbUsxdTFqM09oa1RKXy1lNE9abUtWM09za3FOZXV5RVkySXViVzVUYUJaVC1jN1lPNjJmemdESHIzVEN3c1hKREJXclFFdmt2alpjXzRBZmtyZllKcjlJYjFFenlUbXczLXZZaks0Y3Q2b0I5aFVDX180VTVZMFFtTkd2MA?oc=5",
+  "names": [],
+  "one_line": "A man is missing after a boat capsized in the Charenton Canal.",
+  "recent": [
+   {
+    "published": "2026-12-23T19:03:36+00:00",
+    "source": "Hoodline",
+    "trade": false
+   }
+  ],
+  "score": 60,
+  "sources": [
+   "Hoodline"
+  ],
+  "title": "Baldwin Man Missing After Boat Capsizes in Charenton Canal",
+  "topic": "Charenton canal search",
+  "us": true
+ },
  "charles-lightoller-dunkirk": {
   "alerted": null,
   "big_sent": false,
@@ -7043,46 +7084,6 @@
   ],
   "title": "Coast Guard offloads $5.5 million in seized cocaine in San Juan, Puerto Rico",
   "topic": "Coast Guard cocaine offload Puerto Rico",
-  "us": true
- },
- "coast-guard-cutter-bertholf-pacific": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -27,
-  "first_seen": "2026-12-16T22:41:45+00:00",
-  "headlines": [
-   "U.S. Coast Guard Cutter Bertholf returns home following historic 158-day Western Pacific d",
-   "U.S. Coast Guard Cutter Bertholf returns home following historic 158-day Western Pacific deployment"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-17T02:34:27+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQeWdLTEJrcDkzcHBLSDMyOTktc25CUnFfcGZwN21YTm1WblBfS18tcUpCeWQwcVlQWEs0YUgzYkltTnB1Sk1jN3RtSC15aEo4YzUzRFFSMF83OVE2TmZPLUotVUNKU0Q2XzZEWVhUcU1kdEJFREFHNEd1SFExQXYxc3hac1dhbG9wdVRZY2hOZW5XVHgtRWZmdzg2QW55OG9hbWs4NnNpUktJd191d01sb0lVWGpNaGpFYXREQXd1M1NFb1UtZGxhM1NTLU1WcllPaWc?oc=5",
-   "published": "2026-12-16T22:24:49+00:00",
-   "title": "U.S. Coast Guard Cutter Bertholf returns home following historic 158-day Western Pacific deployment"
-  },
-  "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQeWdLTEJrcDkzcHBLSDMyOTktc25CUnFfcGZwN21YTm1WblBfS18tcUpCeWQwcVlQWEs0YUgzYkltTnB1Sk1jN3RtSC15aEo4YzUzRFFSMF83OVE2TmZPLUotVUNKU0Q2XzZEWVhUcU1kdEJFREFHNEd1SFExQXYxc3hac1dhbG9wdVRZY2hOZW5XVHgtRWZmdzg2QW55OG9hbWs4NnNpUktJd191d01sb0lVWGpNaGpFYXREQXd1M1NFb1UtZGxhM1NTLU1WcllPaWc?oc=5",
-  "names": [],
-  "one_line": "US Coast Guard Cutter Bertholf returned home following a 158-day Western Pacific deployment.",
-  "recent": [
-   {
-    "published": "2026-12-16T22:24:49+00:00",
-    "source": "United States Coast Guard News (.mil)",
-    "trade": false
-   },
-   {
-    "published": "2026-12-16T22:24:49+00:00",
-    "source": "United States Coast Guard News (.mil)",
-    "trade": false
-   }
-  ],
-  "score": 30,
-  "sources": [
-   "United States Coast Guard News (.mil)"
-  ],
-  "title": "U.S. Coast Guard Cutter Bertholf returns home following historic 158-day Western Pacific d",
-  "topic": "Coast Guard cutter returns from patrol",
   "us": true
  },
  "coast-guard-illegal-charter-hallandale": {
@@ -11151,6 +11152,49 @@
   "topic": "Europe cocaine smuggling increase",
   "us": false
  },
+ "everglades-boat-capsizing": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-24T02:46:18+00:00",
+  "brk_score": 65,
+  "checked_old": null,
+  "first_seen": "2026-12-24T02:46:18+00:00",
+  "headlines": [
+   "Men await rescue on top of capsized boat in Everglades",
+   "Boaters rescued after boat capsizes in Florida Everglades"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-24T02:46:18+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSW9Tc2RKUDNYdFB1aGJqTUo1ZGluTGtubWQzaDB0aGhSVEoyU1YtcUtMVzVtNGhLU1d5dGI1dG95OVRnMmhqMXQ3cVFXUmJ2Nm1Qd3dkemV4VVRvMHNVdmdOcnE2bEJ0anIwcTBrS19LLThiTVNLLXFvSzNVVnJSeGttcmpPSm1fRXZqZFY2YmNPUF93cDFEUF9qcUxGMmRBSjRFYnE0Q1XSAbABQVVfeXFMTl82alZ1aEUzLTQ3QTBJaEdScXdUV2Rvb0hJTGxHdDF4b0pYY09UX0ZfdV9YZE8tTTlyWXo1aDRQYWVzdTl6d2dGQ2xEOG53ak9GcWVUVzFIVG1PLWhkRGkxT0MxdzJqR3FQV25lWmhrU1I4djhCbW83dVduUmFjT2pWYzYxeXByOTFkXzBuMGx4ckllZG5VYkt0VGppNWZLczNtRXA3MTJSU3Rva1ZFUnA?oc=5",
+   "published": "2026-12-23T23:23:15+00:00",
+   "title": "Men await rescue on top of capsized boat in Everglades"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSW9Tc2RKUDNYdFB1aGJqTUo1ZGluTGtubWQzaDB0aGhSVEoyU1YtcUtMVzVtNGhLU1d5dGI1dG95OVRnMmhqMXQ3cVFXUmJ2Nm1Qd3dkemV4VVRvMHNVdmdOcnE2bEJ0anIwcTBrS19LLThiTVNLLXFvSzNVVnJSeGttcmpPSm1fRXZqZFY2YmNPUF93cDFEUF9qcUxGMmRBSjRFYnE0Q1XSAbABQVVfeXFMTl82alZ1aEUzLTQ3QTBJaEdScXdUV2Rvb0hJTGxHdDF4b0pYY09UX0ZfdV9YZE8tTTlyWXo1aDRQYWVzdTl6d2dGQ2xEOG53ak9GcWVUVzFIVG1PLWhkRGkxT0MxdzJqR3FQV25lWmhrU1I4djhCbW83dVduUmFjT2pWYzYxeXByOTFkXzBuMGx4ckllZG5VYkt0VGppNWZLczNtRXA3MTJSU3Rva1ZFUnA?oc=5",
+  "names": [],
+  "one_line": "A rescue operation is underway for men stranded on a capsized boat in the Everglades.",
+  "recent": [
+   {
+    "published": "2026-12-23T23:23:15+00:00",
+    "source": "NBC 6 South Florida",
+    "trade": false
+   },
+   {
+    "published": "2026-12-23T17:31:00+00:00",
+    "source": "CBS News",
+    "trade": false
+   }
+  ],
+  "score": 65,
+  "sources": [
+   "NBC 6 South Florida",
+   "CBS News"
+  ],
+  "title": "Men await rescue on top of capsized boat in Everglades",
+  "topic": "Everglades boat rescue",
+  "us": true
+ },
  "exeter-fatal-fire": {
   "alerted": null,
   "big_sent": false,
@@ -13406,10 +13450,11 @@
    "Egyptian survivors recount how the Halima sank after calling for assistance at the port of Mariel",
    "Egyptian survivors recount how the Halima sank after requesting assistance at the port of Mariel",
    "Egyptian sailor survived 36 hours swimming off the coast of Cuba after the sinking of the Halima",
-   "Shipwreck of the Halima: what is known a month later, the deficiencies of the vessel and the questions that Cuba has not answered"
+   "Shipwreck of the Halima: what is known a month later, the deficiencies of the vessel and the questions that Cuba has not answered",
+   "Egyptian Sailor Survives 36 Hours at Sea Near Cuba After Halima Shipwreck"
   ],
   "hot": null,
-  "last_seen": "2026-12-23T20:14:50+00:00",
+  "last_seen": "2026-12-24T02:46:18+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZFpmOGRjd2pYZjFnZ3laR0wta19XZTdEYUkwZTRWdXVUNjFGTW4wYlotWFc5emdwZ0hnWmptb3M0OW1QempsMWZLdW1HUngxNVdUczJJeExnMFhEaWhmTnpmdW1JQ0I0R0lxYkZkejVfR3R5dVFfRFhsekI0TEJ0eUZHVDhBRkpTUnpBNUE3QjlscEZ5OVhLT2x6YnItMW1lVklybnJxTG9FZjNMZlZJbkF3ZExGLW5sX0pzYkRGa3J4UQ?oc=5",
    "published": "2026-12-23T20:03:56+00:00",
@@ -13429,7 +13474,8 @@
   ],
   "score": 70,
   "sources": [
-   "CiberCuba"
+   "CiberCuba",
+   "CubaHeadlines"
   ],
   "title": "Egyptian sailor survived 36 hours swimming off the coast of Cuba after the sinking of the Halima",
   "topic": "Halima ship sinking",
@@ -14886,40 +14932,6 @@
   "title": "Driver Killed in Crash With Milk Tanker Big Rig on Highway 120 at French Camp Road Near Ripon",
   "topic": "Highway milk tanker fatal crash",
   "us": true
- },
- "hybrid-windfarm-sov-launch": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -42,
-  "first_seen": "2026-12-17T02:34:27+00:00",
-  "headlines": [
-   "Indian yard launches two new hybrid windfarm SOVs"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-17T02:34:27+00:00",
-  "latest": {
-   "link": "https://www.bairdmaritime.com/offshore/offshore-support-maintenance/cochin-shipyard-offshore-wind-launch",
-   "published": "2026-12-17T02:19:03+00:00",
-   "title": "Indian yard launches two new hybrid windfarm SOVs"
-  },
-  "link": "https://www.bairdmaritime.com/offshore/offshore-support-maintenance/cochin-shipyard-offshore-wind-launch",
-  "names": [],
-  "one_line": "An Indian shipyard launched two new hybrid service operation vessels for offshore windfarms.",
-  "recent": [
-   {
-    "published": "2026-12-17T02:19:03+00:00",
-    "source": "Baird Maritime",
-    "trade": true
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "Baird Maritime"
-  ],
-  "title": "Indian yard launches two new hybrid windfarm SOVs",
-  "topic": "Indian yard launches windfarm service vessels",
-  "us": false
  },
  "i-10-construction-phoenix": {
   "alerted": null,
@@ -18319,6 +18331,35 @@
   "topic": "Lake Koshkonong boat crash",
   "us": true
  },
+ "lake-pontchartrain-capsizing": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "first_seen": "2026-12-24T02:46:18+00:00",
+  "headlines": [
+   "Fisherman Rescued From Capsized Boat On Lake Pontchartrain, Home Safe For The Holidays",
+   "Lake Pontchartrain Fisherman Rescued After Boat Capsizes in Pre-Dawn Christmas Scare"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-24T02:46:18+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ySy1wYzlwMkRRRDFVc1pESW9kQkhyUGVKb1p4N2lobm9NOThlLXBEVVVSUjRIc1NjSlNDSlJaakhoVTVGTks1LTJKZmRGWVVpWk1zNjJZd1Rncmo2SXN1Z0RYSTVCNlZWMnlSWjNR?oc=5",
+   "published": "2026-12-23T13:45:16+00:00",
+   "title": "Fisherman Rescued From Capsized Boat On Lake Pontchartrain, Home Safe For The Holidays"
+  },
+  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ySy1wYzlwMkRRRDFVc1pESW9kQkhyUGVKb1p4N2lobm9NOThlLXBEVVVSUjRIc1NjSlNDSlJaakhoVTVGTks1LTJKZmRGWVVpWk1zNjJZd1Rncmo2SXN1Z0RYSTVCNlZWMnlSWjNR?oc=5",
+  "names": [],
+  "one_line": "A fisherman was rescued from a capsized boat on Lake Pontchartrain.",
+  "recent": [],
+  "score": 60,
+  "sources": [
+   "107 JAMZ",
+   "Hoodline"
+  ],
+  "title": "Fisherman Rescued From Capsized Boat On Lake Pontchartrain, Home Safe For The Holidays",
+  "topic": "Lake Pontchartrain rescue",
+  "us": true
+ },
  "lake-superior-wreck-discovery-19th-century": {
   "alerted": null,
   "big_sent": false,
@@ -18566,48 +18607,38 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-22T18:32:13+00:00",
+  "brk_at": "2026-12-24T02:46:18+00:00",
   "brk_score": 68,
   "checked_old": null,
   "eff": 68,
   "first_seen": "2026-12-18T16:40:47+00:00",
   "headlines": [
-   "20 dead after refugee boat sinks off Lampedusa",
-   "A girl wore a shirt saying ‘Hope.’ She was among 19 killed in a boat tragedy",
-   "Pope mourns Lampedusa shipwreck victims as rescuers assess who may be missing",
-   "Italy Receives Mediterranean Shipwreck Survivors As Death Toll Rises To 19 -",
    "Death toll of Lampedusa wreck up to 20 after child's body recovered",
-   "Death toll climbs to 20 in illegal migrant shipwreck off Italy"
+   "Death toll climbs to 20 in illegal migrant shipwreck off Italy",
+   "At least 21 dead after new bodies found following Lampedusa shipwreck",
+   "Death toll in Lampedusa migrant shipwreck rises to 21",
+   "Lampedusa migrant shipwreck death toll rises to 21",
+   "Lampedusa shipwreck: toll hits 21 as another body is found"
   ],
   "hot": null,
-  "last_seen": "2026-12-22T18:32:13+00:00",
+  "last_seen": "2026-12-24T02:46:18+00:00",
   "latest": {
-   "link": "https://www.bairdmaritime.com/security/incidents/piracy/death-toll-climbs-to-20-in-illegal-migrant-shipwreck-off-italy",
-   "published": "2026-12-22T18:23:05+00:00",
-   "title": "Death toll climbs to 20 in illegal migrant shipwreck off Italy"
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdFpzVGV5OTRKSndiYUJSQmUwb1ZDT2RKVmJ6b3ozNVJjX1RneGFhSEZRSE9GTFhEVkJiaVVIVzZwdjNsMFRTTFJLUzdBT0JiNjFZNmZiSl9WS3lRMEhpaEJTcTNMa0djNHNrZkxYT1N2OWpIS1lNZVN0b1FLQ2xsRDhLZDJCQ3p1eGNlaHA1TmVJR0wycGc?oc=5",
+   "published": "2026-12-23T14:49:46+00:00",
+   "title": "Death toll in Lampedusa migrant shipwreck rises to 21"
   },
   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObGs0cDVZR3NxMFIwMTRjNE5rMUNCMkluNFh2bXU4ZFJQSDA3WDl2LUVGQXNzbDFGbUloSGRWajhXRTdnV3ZpR3h4SnRNWkRJS0ZwSzVNN0t6WVhhdVRoZEZkSjVlZDh6czE5ZG5NYy1MSDZObC12YUl0TUEyYjlhTWwyVzJmal9VeUJqTA?oc=5",
   "names": [],
   "one_line": "The death toll has risen to 20 after a refugee boat sank off the coast of Lampedusa.",
   "recent": [
    {
-    "published": "2026-12-22T12:13:00+00:00",
-    "source": "ANSA",
+    "published": "2026-12-23T14:49:46+00:00",
+    "source": "Arab News PK",
     "trade": false
-   },
-   {
-    "published": "2026-12-22T18:23:05+00:00",
-    "source": "Baird Maritime",
-    "trade": true
    }
   ],
   "score": 68,
   "sources": [
-   "Facebook",
-   "The Sun",
-   "Operativ Məlumat Mərkəzi",
-   "Social News XYZ",
-   "ANSA",
    "DW.com",
    "New York Post",
    "News-Press NOW",
@@ -18642,7 +18673,12 @@
    "NewsBreak: Local News & Alerts",
    "Goa Chronicle",
    "TVC News",
-   "Baird Maritime"
+   "Baird Maritime",
+   "InfoMigrants",
+   "Arab News PK",
+   "The Hindu",
+   "https://novanews.co.za/",
+   "Il Politico Web"
   ],
   "title": "Death toll rises to 20 after refugee boat sinks off Lampedusa",
   "topic": "Lampedusa migrant shipwreck deaths",
@@ -22056,14 +22092,16 @@
   "breaking": false,
   "first_seen": "2026-12-24T01:47:39+00:00",
   "headlines": [
-   "Marina fines CSL P130,000 over MV Filipinas Butuan flooding"
+   "Marina fines CSL P130,000 over MV Filipinas Butuan flooding",
+   "Marina fines shipping line P130,000 over Cebu vessel flooding",
+   "Marina: Poor maintenance caused vessel flooding; ship line fined P130K"
   ],
   "hot": "mv-filipinas-jagna-grounding-leyte",
-  "last_seen": "2026-12-24T01:47:39+00:00",
+  "last_seen": "2026-12-24T02:46:18+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxORC1XeGVmR2lYenZlVW0zRHhHMXRHc09BU0Qwc0x5ZE02REhXNE5qdkF4cjRIX1ExUGlFUjd5TFpZOVNMUmVEV0h4TWNCcjkxanBIa2ZzWWFWNjZqX2NPbl9GaEYweEpNd01ueXlWMmZ1VXVGZFVWaXhtT1JNRmhrQ0tFRnBKWXRZUHJIZE1mWGp6Rnh3ZEpV?oc=5",
-   "published": "2026-12-24T00:32:56+00:00",
-   "title": "Marina fines CSL P130,000 over MV Filipinas Butuan flooding"
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQa2RpdkZ6Q3UtdnNONV92RW9OODR5N2lWQXYtR1RydUV1OFI4OWc2YXlXTUxMS1ZNQ2VSYmV5RUtOYnZkVGlwQ0ZLalE2R3ZnZ1pXN21PNjYtcVVHZktJNlg1aENNdjE4dzRwS3U4RWJOaFlDTjBGTW8wa1M2UTU2ak9vN016OWJJdG02M1g3a20tNHpfX1REQ2hySXdrSDAtM2FmMG41bDVVOEZ6UUVr0gG0AUFVX3lxTE5SRlpBdFRIanVZbmdmbk8yd05QS05pTXVVUE5VQ2h1TXdxRjJyNW5nWFZpaWFGU29ZbjdNNmlyZ0ptVG1pcHFjdGt0NEQ2ZW9OV291bllDNHRwNHVGRFpFTFo1MTd3Q3p2UFhqV05kRGR4ejN6NjZKOFhoaUczRnZ1T0huWFJaaEdjbFZlbHVXY2VpTHB4MlgybWRfdVEzVXdxNnd0OVZfS01VV01ORFhUUHlZZQ?oc=5",
+   "published": "2026-12-24T02:30:00+00:00",
+   "title": "Marina: Poor maintenance caused vessel flooding; ship line fined P130K"
   },
   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxORC1XeGVmR2lYenZlVW0zRHhHMXRHc09BU0Qwc0x5ZE02REhXNE5qdkF4cjRIX1ExUGlFUjd5TFpZOVNMUmVEV0h4TWNCcjkxanBIa2ZzWWFWNjZqX2NPbl9GaEYweEpNd01ueXlWMmZ1VXVGZFVWaXhtT1JNRmhrQ0tFRnBKWXRZUHJIZE1mWGp6Rnh3ZEpV?oc=5",
   "names": [
@@ -22075,11 +22113,23 @@
     "published": "2026-12-24T00:32:56+00:00",
     "source": "Daily Tribune",
     "trade": false
+   },
+   {
+    "published": "2026-12-24T02:25:00+00:00",
+    "source": "Inquirer.net",
+    "trade": false
+   },
+   {
+    "published": "2026-12-24T02:30:00+00:00",
+    "source": "Cebu Daily News",
+    "trade": false
    }
   ],
   "score": 40,
   "sources": [
-   "Daily Tribune"
+   "Daily Tribune",
+   "Inquirer.net",
+   "Cebu Daily News"
   ],
   "title": "Marina fines CSL P130,000 over MV Filipinas Butuan flooding",
   "topic": "Ferry flooding fine",
@@ -28530,6 +28580,35 @@
   "title": "Dressed as Santa, 80-year-old firefighter rappels from bridge",
   "topic": "Santa firefighter rappel",
   "us": true
+ },
+ "santa-maria-archaeology": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-24T02:46:18+00:00",
+  "headlines": [
+   "Explorers thought they'd found Christopher Columbus's lost flagship Santa Maria, until archaeologists examined the evidence."
+  ],
+  "hot": null,
+  "last_seen": "2026-12-24T02:46:18+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPRVdCX2h5NWF2WnE2dVhOd0FvVHc3cmx1SHdQdDRiOVBOYkhsOHlEeDVUTTV5ZXJpeE9TY2hsY2JEMjR6bTdBNTBuNDdDcnBfb0QyWDU0ZUQzWklBaUJsSlYtRzhjNVFqTTh6UGo2UHkwV2M5Z096SVRqbTJkdzAtcHNnRUhHNm45bGJKRm1lQnJFcFdlZFZDMlVMVmRJUG8wY0o0b1pRYVNqeUo0QmFvVDU1Rk1MekxWMWlpMmlpUWpzSWFxZ0pBS3ltbE1oMXh0ZVBhU2U1YnZYQ0EwTXFMSW04S1Q2eW56T0VwM0J0MVZPTTRFRUNqeHJtVkJnaUJiQlBEdkFSOFkzVzJqYk5ES0gwZEQ0dw?oc=5",
+   "published": "2026-12-23T04:24:29+00:00",
+   "title": "Explorers thought they'd found Christopher Columbus's lost flagship Santa Maria, until archaeologists examined the evidence."
+  },
+  "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPRVdCX2h5NWF2WnE2dVhOd0FvVHc3cmx1SHdQdDRiOVBOYkhsOHlEeDVUTTV5ZXJpeE9TY2hsY2JEMjR6bTdBNTBuNDdDcnBfb0QyWDU0ZUQzWklBaUJsSlYtRzhjNVFqTTh6UGo2UHkwV2M5Z096SVRqbTJkdzAtcHNnRUhHNm45bGJKRm1lQnJFcFdlZFZDMlVMVmRJUG8wY0o0b1pRYVNqeUo0QmFvVDU1Rk1MekxWMWlpMmlpUWpzSWFxZ0pBS3ltbE1oMXh0ZVBhU2U1YnZYQ0EwTXFMSW04S1Q2eW56T0VwM0J0MVZPTTRFRUNqeHJtVkJnaUJiQlBEdkFSOFkzVzJqYk5ES0gwZEQ0dw?oc=5",
+  "names": [
+   "Christopher Columbus"
+  ],
+  "one_line": "Archaeologists have debunked claims regarding the discovery of the Santa Maria.",
+  "recent": [],
+  "score": 35,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Explorers thought they'd found Christopher Columbus's lost flagship Santa Maria, until archaeologists examined the evidence.",
+  "topic": "Santa Maria discovery",
+  "us": false
  },
  "sarvatra-offshore-patrol-vessel-keel": {
   "alerted": null,
@@ -35153,6 +35232,41 @@
   "topic": "Viking Christmas market cruises",
   "us": true
  },
+ "viking-shipwreck-cuba": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-24T02:46:18+00:00",
+  "headlines": [
+   "A Mysterious Shipwreck Buried Under a Cuban Beach Could Prove Vikings Reached the Caribbean 500 Years Before Columbus"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-24T02:46:18+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5HM216MEkxaGZfMnNXNW13dkMxUVVoMDBQZG9lT2UxZEtWN19jU2t1cVp1djFUb2xUVWRDYzdLYVNhZ3NaWWNGZUFSa1VCVjVxUW9XNHlwQTdGWURERGFXQ2RTT3hmUDJiaEZ3UTc1T0lVY1dUMTNjRFdFcw?oc=5",
+   "published": "2026-12-23T18:15:00+00:00",
+   "title": "A Mysterious Shipwreck Buried Under a Cuban Beach Could Prove Vikings Reached the Caribbean 500 Years Before Columbus"
+  },
+  "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5HM216MEkxaGZfMnNXNW13dkMxUVVoMDBQZG9lT2UxZEtWN19jU2t1cVp1djFUb2xUVWRDYzdLYVNhZ3NaWWNGZUFSa1VCVjVxUW9XNHlwQTdGWURERGFXQ2RTT3hmUDJiaEZ3UTc1T0lVY1dUMTNjRFdFcw?oc=5",
+  "names": [
+   "Christopher Columbus"
+  ],
+  "one_line": "A mysterious shipwreck in Cuba sparks theories about early Viking exploration.",
+  "recent": [
+   {
+    "published": "2026-12-23T18:15:00+00:00",
+    "source": "The Daily Galaxy",
+    "trade": false
+   }
+  ],
+  "score": 35,
+  "sources": [
+   "The Daily Galaxy"
+  ],
+  "title": "A Mysterious Shipwreck Buried Under a Cuban Beach Could Prove Vikings Reached the Caribbean 500 Years Before Columbus",
+  "topic": "Viking shipwreck theory",
+  "us": false
+ },
  "viking-sjofn-delivery": {
   "alerted": null,
   "big_sent": false,
@@ -36710,6 +36824,35 @@
   ],
   "title": "Yacht Fire off Alassio: 20-Metre Vessel Sinks",
   "topic": "Yacht fire and sinking off Alassio",
+  "us": false
+ },
+ "yacht-fire-sinking-holiday": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "first_seen": "2026-12-24T02:46:18+00:00",
+  "headlines": [
+   "Terrifying moment luxury boat goes up in flames & sinks in Brit hols hotspot",
+   "Huge plume of BLACK SMOKE as plush boat bursts into flames before sinking"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-24T02:46:18+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9FbVI4TzJCMjVYRkVRaGhDcXpTU1VWUU9WaGxUTnI5S1FIbGpJZmp3dFdlemZhT3dhZlBrb2JsRVZGc24ySzhHaXU1OUVjRGlNNFVYS2k5UnFnajhzQUpPZ3J2V3l2MUU2ZUxwSUVSd1pxWk5BTF83VFJR?oc=5",
+   "published": "2026-12-23T11:22:47+00:00",
+   "title": "Terrifying moment luxury boat goes up in flames & sinks in Brit hols hotspot"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9FbVI4TzJCMjVYRkVRaGhDcXpTU1VWUU9WaGxUTnI5S1FIbGpJZmp3dFdlemZhT3dhZlBrb2JsRVZGc24ySzhHaXU1OUVjRGlNNFVYS2k5UnFnajhzQUpPZ3J2V3l2MUU2ZUxwSUVSd1pxWk5BTF83VFJR?oc=5",
+  "names": [],
+  "one_line": "A luxury boat caught fire and sank at a popular holiday destination.",
+  "recent": [],
+  "score": 70,
+  "sources": [
+   "The Sun",
+   "NeedToKnow.co.uk"
+  ],
+  "title": "Terrifying moment luxury boat goes up in flames & sinks in Brit hols hotspot",
+  "topic": "Luxury boat fire",
   "us": false
  },
  "yacht-fires-2026-review": {
