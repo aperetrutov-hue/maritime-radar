@@ -1,11 +1,11 @@
-# News board — Thu 24 Dec 23:48 Vilnius
+# News board — Fri 25 Dec 00:17 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## TECH
 - **66** 🇺🇸 📹 **Tesla Cybercab delivery** — Tesla has delivered its first private Cybercab in Austin, Texas, while facing an active NHTSA safety investigation.
-  - Angle: Tesla delivers first private Cybercab amid ongoing NHTSA safety probe · Show: Cybercab delivery footage · Next: NHTSA probe findings
-  - 15 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOY3N0SjZNb09OM3VSQ1FQTDMxQjlBc2dmUF9UU0dqcHlIeUhxNVNVcXdhSFVXUWtkMVhNdW5RdHVOUmo5Qk9FRmFQM1hUSmZweTRWUWQyT24zV09GSExOQjFsbWtucTdmNkxNZFJ3MlVLS3JreVRoM2xORDZ1S2RNbmR0SG9SWmQ3cnA5WmlUR3ZHb3prbTV4WlZJdmJ1N3ZzVlowMk1oYVQ?oc=5)
+  - Angle: First private Tesla Cybercab delivered in Austin · Show: Cybercab footage · Next: NHTSA audit results
+  - 17 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOY3N0SjZNb09OM3VSQ1FQTDMxQjlBc2dmUF9UU0dqcHlIeUhxNVNVcXdhSFVXUWtkMVhNdW5RdHVOUmo5Qk9FRmFQM1hUSmZweTRWUWQyT24zV09GSExOQjFsbWtucTdmNkxNZFJ3MlVLS3JreVRoM2xORDZ1S2RNbmR0SG9SWmQ3cnA5WmlUR3ZHb3prbTV4WlZJdmJ1N3ZzVlowMk1oYVQ?oc=5)
 - **57** 🇺🇸 **Fidelity data breach** — 1.2 million Fidelity customers' personal details are at risk following a major cyberattack.
   - Angle: 1.2 Million Fidelity Customers Exposed in Massive Cyberattack · Show: company logo · Next: official statement on data impact
   - 3 outlets · first report 9 h ago · [news](https://www.theguardian.com/technology/2026/dec/23/pension-provider-fidelity-customer-data-stolen-cyber-attack)
