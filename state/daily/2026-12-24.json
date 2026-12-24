@@ -1,5 +1,5 @@
 {
- "ai_calls": 211,
+ "ai_calls": 212,
  "alerts": [],
  "blocked": [
   {
@@ -1537,6 +1537,27 @@
    "score": 40,
    "story": "buenavista-arrest-order",
    "title": "Corazul's ship Buenavista faces second arrest order in Brazil",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 65,
+   "story": "capsized-diesel-tanker-cartagena",
+   "title": "Environmental Disaster Averted as 7,000 Tonnes of Diesel Removed from Capsized Tanker in Cartagena",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "india-mine-blast",
+   "title": "Five missing after China chemical plant blast",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "bengal-ferry-rescue",
+   "title": "Sagar ferry passenger cap fixed at 100 after 345 rescued from stranded launch",
    "us": false
   }
  ],
