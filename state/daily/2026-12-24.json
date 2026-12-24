@@ -1,5 +1,5 @@
 {
- "ai_calls": 175,
+ "ai_calls": 177,
  "alerts": [],
  "blocked": [
   {
@@ -161,6 +161,11 @@
    "conf": 95,
    "reason": "Drone attack on a ship in the Black Sea region linked to ongoing Russia-Ukraine conflict tensions.",
    "title": "Drone sinks ship off Bulgaria, as fears grow about hybrid attacks by Russia"
+  },
+  {
+   "conf": 95,
+   "reason": "Vessel struck by a projectile in a conflict-prone region, indicating an attack.",
+   "title": "Oman tanker attack: Two Indians missing, eight rescued after projectile strikes vessel"
   }
  ],
  "items": [
@@ -1248,6 +1253,20 @@
    "story": "mq-25a-flight-test",
    "title": "World's First Carrier-Based Unmanned Aircraft MQ-25A Flies 875 Miles Nonstop To US Navy Test Base",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "warehouse-collapse-laredo",
+   "title": "3 killed in warehouse collapse in Laredo",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "local-crime-tacoma",
+   "title": "Two men arrested following suspected drug dealing in Rock Ferry",
+   "us": false
   }
  ],
  "morning_sent": true,
