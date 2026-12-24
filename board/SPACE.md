@@ -1,4 +1,4 @@
-# News board — Thu 24 Dec 12:35 Vilnius
+# News board — Thu 24 Dec 13:04 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -8,7 +8,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 68 outlets · first report 38 h ago · YT best: Associated Press 1.1M in 10.9h · [news](https://news.google.com/rss/articles/CBMikgFBVV95cUxQNHNONThPT2hQSDJHYi1oUTdwWF8tdXZWR0NZbndnSXpocEtQWnVza2t0WGlFQ2Z3QVR4bTlYYTBfQjFlSWtERWpmSlJjYTBidktWUFN1bVEwdWludFo3Y1VmQnJIWDhnSmlEU0ZuTUlxYkRDWkpmU2NPNUo1UEMzV1Fwenc2WDluSGVIQWc1UnVLdw?oc=5)
 - **100** 🇺🇸 🎥 **SpaceX Starship double catch** — SpaceX has successfully completed a historic double catch of its Starship rocket stages.
   - Angle: SpaceX completes historic double catch · Show: rocket catch
-  - 5 outlets · first report 38 h ago · YT best: Associated Press 1.1M in 11.8h · [news](https://news.google.com/rss/articles/CBMihwFBVV95cUxQZ3RLdTA2aXRPOWMtTlB2MXhaRnZMME1RblRIMmNhN1kwbVpvZTN0dlBka21CZURvY0VkX0JCMlp1UTJpZUg5NThyTUlJcExhZDJ0Q0pwUV9OMEs4Tl9VeUpYR2djZ0gzYWRHUlB0Z29aX20zV2k2T1dxeVZJLTl3RVB4TnYxS2_SAYwBQVVfeXFMT1FhNVBUandoMVhtYWtaMWdHcGwzdFZYbXRFbTVBd1dELXNkR2Z6OXVUMEgySTRGSkNnU3RjWU9Mb1hfOVhnc1BjTHFDMU1oaHZJV0s2bGptTWI5cHFyX052dDdiSDJYclJCaFZ5TWhBOVhUdUNJdjRUbTRlbk5UOVRwNjdidFV1OF9XOHA?oc=5)
+  - 5 outlets · first report 39 h ago · YT best: Associated Press 1.1M in 11.8h · [news](https://news.google.com/rss/articles/CBMihwFBVV95cUxQZ3RLdTA2aXRPOWMtTlB2MXhaRnZMME1RblRIMmNhN1kwbVpvZTN0dlBka21CZURvY0VkX0JCMlp1UTJpZUg5NThyTUlJcExhZDJ0Q0pwUV9OMEs4Tl9VeUpYR2djZ0gzYWRHUlB0Z29aX20zV2k2T1dxeVZJLTl3RVB4TnYxS2_SAYwBQVVfeXFMT1FhNVBUandoMVhtYWtaMWdHcGwzdFZYbXRFbTVBd1dELXNkR2Z6OXVUMEgySTRGSkNnU3RjWU9Mb1hfOVhnc1BjTHFDMU1oaHZJV0s2bGptTWI5cHFyX052dDdiSDJYclJCaFZ5TWhBOVhUdUNJdjRUbTRlbk5UOVRwNjdidFV1OF9XOHA?oc=5)
 - **96** 🇺🇸 🎥 **SpaceX Starship Flight 16** — SpaceX successfully caught the Starship Super Heavy booster using the 'Mechazilla' launch tower arms during Flight 16.
   - Angle: SpaceX successfully catches Starship booster with Mechazilla · Show: rocket catch footage
   - 0 outlets · first report 38 h ago · YT best: VideoFromSpace 1.5M in 38.5h · [news](https://youtu.be/baGihisshrI)
@@ -23,4 +23,4 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 10 outlets · first report 37 h ago · [news](https://news.google.com/rss/articles/CBMiigFBVV95cUxNYmo4SzZ3UVNBVFFLeTc4WUxyNld0TVN6TDhFU2ZOSUNJdUZmY09JNTBQQ19YdmNDeHpQZ3ZMUVNYdGw0NTBmY3oxM1AyMXlDSUFULVhiZklhWU14ZXdKQjh3TmdPa1JWWmJnR2dtOENsY3d2Z2JZMkJQYnNzRjRyaHFYYW81ZTlEYVE?oc=5)
 - **54** 🇺🇸 📹 **Curiosity rover record** — NASA's Curiosity rover has officially become the longest-serving mission on Mars after 5,253 days.
   - Angle: NASA's Curiosity rover sets new record for longest Mars mission · Show: rover on mars
-  - 6 outlets · first report 18 h ago · [news](https://news.google.com/rss/articles/CBMiywFBVV95cUxNWUZyMHpUZHBMUm9VSGlGTGZwd0VlVE5sd2RCa2g0QlRYQndmNXNkcWJMNnBlSzVPeERxdmNYcnFCa2FLUnBLVGdQUFFSVjNUeS1pc1lydGY2dHRzYmQ1VjgySnphU2F5dU1Md3RmSTFlM2cwRVR3a0dsR052Z09ERUVRdG12eGc5eURvX1h0bGhnaHpXWk9hNk93VjZndzRVeDJDX3Q4SXlXZFVTOHFaVHZFNWVlak1LNzcxd3hoa2ZSOThxMzhWclpXWQ?oc=5)
+  - 6 outlets · first report 19 h ago · [news](https://news.google.com/rss/articles/CBMiywFBVV95cUxNWUZyMHpUZHBMUm9VSGlGTGZwd0VlVE5sd2RCa2g0QlRYQndmNXNkcWJMNnBlSzVPeERxdmNYcnFCa2FLUnBLVGdQUFFSVjNUeS1pc1lydGY2dHRzYmQ1VjgySnphU2F5dU1Md3RmSTFlM2cwRVR3a0dsR052Z09ERUVRdG12eGc5eURvX1h0bGhnaHpXWk9hNk93VjZndzRVeDJDX3Q4SXlXZFVTOHFaVHZFNWVlak1LNzcxd3hoa2ZSOThxMzhWclpXWQ?oc=5)
