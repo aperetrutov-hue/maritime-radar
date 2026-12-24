@@ -1,5 +1,5 @@
 {
- "ai_calls": 32,
+ "ai_calls": 36,
  "alerts": [],
  "blocked": [
   {
@@ -41,6 +41,11 @@
    "conf": 100,
    "reason": "Ongoing attacks on commercial shipping in the Middle East by armed groups and US military response",
    "title": "Middle East: Maersk box ship reportedly hit; US strikes bulker; one seafarer killed, others injured in separate attacks"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Iran’s Guards Say Two Tankers Hit Mines in Strait of Hormuz"
   }
  ],
  "items": [
