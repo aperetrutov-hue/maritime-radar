@@ -1,5 +1,5 @@
 {
- "ai_calls": 140,
+ "ai_calls": 141,
  "alerts": [],
  "blocked": [
   {
@@ -111,6 +111,11 @@
    "conf": 90,
    "reason": "Russian defense ministry lawsuit against a shipyard",
    "title": "Russian Gov't Pursues $270M Claim Against Scandal-Hit Shipyard"
+  },
+  {
+   "conf": 95,
+   "reason": "The vessel is identified as part of the 'shadow fleet', which is a direct consequence of sanctions related to the ongoing war in Ukraine.",
+   "title": "Bulgaria prepares €1.67 million operation to remove stranded shadow tanker"
   }
  ],
  "items": [
@@ -890,6 +895,13 @@
    "story": "philippines-boat-rescue",
    "title": "5 Filipino Fishermen Rescued After Nearly 11 Hours Drifting In Sulu Sea — How MV MITO, BRP Sarangani Brought Them Home",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "maritime-safety-lessons",
+   "title": "Lessons learned: Time off watch does not guarantee adequate rest",
+   "us": true
   }
  ],
  "morning_sent": true,
