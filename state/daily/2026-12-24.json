@@ -1,5 +1,5 @@
 {
- "ai_calls": 134,
+ "ai_calls": 140,
  "alerts": [],
  "blocked": [
   {
@@ -101,6 +101,16 @@
    "conf": 100,
    "reason": "Military bombardment in the ongoing Ukraine conflict.",
    "title": "Barrage leaves 17 dead in Ukraine"
+  },
+  {
+   "conf": 95,
+   "reason": "Ongoing maritime attacks in a conflict-prone region",
+   "title": "Tanker struck amid reports of sustained attacks on ships off Oman"
+  },
+  {
+   "conf": 90,
+   "reason": "Russian defense ministry lawsuit against a shipyard",
+   "title": "Russian Gov't Pursues $270M Claim Against Scandal-Hit Shipyard"
   }
  ],
  "items": [
@@ -859,12 +869,34 @@
    "story": "spanish-terminal-storm-fire",
    "title": "Storm Diane damages 325 BYD cars at El Musel",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "jasper-county-tornado",
+   "title": "Texas Tornado Overturns Semi-Trucks and Damages Up to 150 Homes",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 60,
+   "story": "bengal-ferry-rescue",
+   "title": "Coast Guard hovercraft rescues 105 pilgrims from stranded ferry off Sagar Island",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "philippines-boat-rescue",
+   "title": "5 Filipino Fishermen Rescued After Nearly 11 Hours Drifting In Sulu Sea — How MV MITO, BRP Sarangani Brought Them Home",
+   "us": false
   }
  ],
  "morning_sent": true,
  "world_sent": [
   "northern-china-chemical-plant-explosion",
-  "texas-warehouse-collapse"
+  "texas-warehouse-collapse",
+  "i-64-afton-mountain-rockslide-virginia"
  ],
  "yt_searches": 0
 }

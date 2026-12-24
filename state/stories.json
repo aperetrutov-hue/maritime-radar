@@ -2793,7 +2793,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-24T09:06:59+00:00",
+  "brk_at": "2026-12-24T10:35:39+00:00",
   "brk_score": 65,
   "checked_old": null,
   "eff": 65,
@@ -2801,14 +2801,15 @@
   "headlines": [
    "Coast Guard rescues 105 pilgrims after ferry gets stranded off Bengal coast",
    "Coast Guard rescues 105 pilgrims from ferry near Sagar Island",
-   "Indian Coast Guard Rescues 105 Pilgrims from Stranded Ferry off West Bengal's Sagar Island"
+   "Indian Coast Guard Rescues 105 Pilgrims from Stranded Ferry off West Bengal's Sagar Island",
+   "Coast Guard hovercraft rescues 105 pilgrims from stranded ferry off Sagar Island"
   ],
   "hot": null,
-  "last_seen": "2026-12-24T09:06:59+00:00",
+  "last_seen": "2026-12-24T10:35:39+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRWRqUHpFQUNTQWlDSGVneklvaEEwem1sc0EzOWxhMHYwb1MyVk1pQ1B3WXZkTGlmb0lUMnhlS2huZ1Z6STNtMTVkZVdvdGllY0o3U29Wb0FRLThLY1VXNTRUWmRyTXlWMmhCMXo4TUZuRkkxdmZHY0JuclYwX1VvTER0TXRocG5JLThYdnNBXzQzSldBamxpSHF4RzFMaUVTWnh2eXl4cmI4Mm9pVEJkMFdzX0hSX2VBNWR6LUdR?oc=5",
-   "published": "2026-12-24T08:53:29+00:00",
-   "title": "Indian Coast Guard Rescues 105 Pilgrims from Stranded Ferry off West Bengal's Sagar Island"
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZXdGSzV1cWNjcThlNzNqRU5nUEM1Z0Fjd2JRSGh0SGw5WmhneVFWcmc4dElweGY3alN2ODhWTDcteHhzSHVhNGZQR0tHQVdxcWtuZk1JVXF4NnBvNkFPZ0tjMGFTMlo2SUR1UW9lSDJQeDhISERDR2RwOWN3TmJDU0otdFYxZmFqU3E2SFRKdmpzaDdYaWJ1WHRtQlZHakFZNnY0eWZhTDhNNG91eGFDdUtFeGZhNXRRR1lLbTJzOWozOHdUWk96WlZnRmhvT09va0N5QzNKMNIB3AFBVV95cUxOa0FqUE5UczFpZlE0NF9QQjJUQW41S3F4cUV6dmUxaFRlTTY0M1d5allHRXFZanlvNkR1NGp0UTNRMFJnSENZdjA4VS16RW9NLVhqMFFOdV9ZcmZoWmhBazJWZUZ5eUhlNHJDSjFLRV9EWGthcVB3RnY3Vm5oWXI4U3dVODFqYXFjV2tmd1hEQ215ZUtnR1VEZDlxMGtyWjg2Q3dkTnR3X2VCQmh0dXlVZllCOEdUbTVKWVBoeTVsbGlUZmxKcW5jZnphSzR0UHNJSTBDX2ZLTFhZTG11?oc=5",
+   "published": "2026-12-24T10:17:00+00:00",
+   "title": "Coast Guard hovercraft rescues 105 pilgrims from stranded ferry off Sagar Island"
   },
   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNY1JkOWJ6bGpzU3dDQ3FJY3E3ZEpXTVNxamZfS3dweXRVQjVLdEVybWFFbDh6RDZ0VW5USzVCYlFUSzQ4bUNKUVF6R2ttMjZsQWNvLWlTWlk3Q2Rud2w1UlUwUnByQ2NkVXViV0czUWk4emt1QTZwRnlUeHZDY3Q0aTU0NjlnbWZHdTFWckc5U3pPWVBwbFc4ZzVMa0V0TjVHckJSTW9VU3psbl9uQkNXUWxTMk0?oc=5",
   "names": [],
@@ -2828,13 +2829,19 @@
     "published": "2026-12-24T08:53:29+00:00",
     "source": "IBG News",
     "trade": false
+   },
+   {
+    "published": "2026-12-24T10:17:00+00:00",
+    "source": "The Statesman",
+    "trade": false
    }
   ],
   "score": 65,
   "sources": [
    "India Today",
    "NewsBytes",
-   "IBG News"
+   "IBG News",
+   "The Statesman"
   ],
   "title": "Coast Guard rescues 105 pilgrims after ferry gets stranded off Bengal coast",
   "topic": "Ferry rescue Bengal coast",
@@ -10779,58 +10786,6 @@
   "topic": "Europa 2 cruise maiden arrival Kenya",
   "us": false
  },
- "europe-cocaine-tsunami-seizures": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-16T03:08:46+00:00",
-  "brk_score": 30,
-  "eff": -18,
-  "first_seen": "2026-12-15T19:15:00+00:00",
-  "headlines": [
-   "Europe faces cocaine ‘tsunami’ even as seizures hit record levels, report says",
-   "Europe is being “flooded” with Cocaine: Record seizures, but hundreds of tonnes are reaching the market",
-   "The Port's cocaine plot (I): Bubito, the docker who ended up \"sunk like the Titanic\"",
-   "Report warns of “cocaine tsunami” hitting Europe",
-   "Europe Hit by 'Cocaine Tsunami' as Hundreds of Tonnes of Drugs Evade Authorities",
-   "Cocaine hidden in fake onions: Spanish police bust international drug ring"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-17T10:28:56+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTXItYjNNMnVjdEdfUFRLd1Z4bFBGMC1pU1ZhZEZPVHNtcnhvaWFQUFVXZktvblczVWotb1RxWU1SNkt5dGRTejRjcmo3NFlFTUtwX0dmMHlOc1NodlBzblo4amZ5Y3JZaHZ6bnNuN1FvVTVDMUd1a2RoeDJESExXQUVURlFGajg?oc=5",
-   "published": "2026-12-17T09:20:32+00:00",
-   "title": "Cocaine hidden in fake onions: Spanish police bust international drug ring"
-  },
-  "link": "https://www.marinelink.com/news/european-cocaine-seizures-hit-record-545104",
-  "names": [
-   "Bubito"
-  ],
-  "one_line": "A European anti-drugs agency reported record cocaine seizures driven by increasingly sophisticated smuggling vessels.",
-  "recent": [
-   {
-    "published": "2026-12-17T09:20:32+00:00",
-    "source": "AOL.co.uk",
-    "trade": false
-   }
-  ],
-  "score": 45,
-  "sources": [
-   "vijesti.me",
-   "MarineLink",
-   "Baird Maritime",
-   "Українські Національні Новини (УНН)",
-   "Diari ARA",
-   "Internazionale",
-   "ProtoThema English",
-   "Taipei Times",
-   "BGNES",
-   "AOL.co.uk"
-  ],
-  "title": "European Cocaine Seizures Hit Record Levels",
-  "topic": "Europe cocaine smuggling increase",
-  "us": false
- },
  "everglades-boat-capsizing": {
   "alerted": null,
   "big_sent": false,
@@ -16430,35 +16385,36 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-23T23:20:48+00:00",
-  "brk_score": 20,
+  "brk_at": "2026-12-24T10:35:39+00:00",
+  "brk_score": 30,
   "eff": 20,
   "first_seen": "2026-12-23T23:20:48+00:00",
   "headlines": [
-   "Tornado damage in Jasper County"
+   "Tornado damage in Jasper County",
+   "Texas Tornado Overturns Semi-Trucks and Damages Up to 150 Homes"
   ],
   "hot": null,
-  "last_seen": "2026-12-23T23:20:48+00:00",
+  "last_seen": "2026-12-24T10:35:39+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTm4wdmY0OHVRQTJhdGdoWWZpbmk3cXdRNE1YMlZ6M3VBREdQLWc5ZWlCVFFWdFlJclV6aU84OFRzQlk5Vm9YTUh5a2VKMXlrYTBzMWRuVnlwQVFLajltVUhIN1g1UXFGUDhJWnJLdzFrWEpLdDRZR1c0M3V1c2lYVFo2ejhTMFNTMWVlRQ?oc=5",
-   "published": "2026-12-23T16:43:44+00:00",
-   "title": "Tornado damage in Jasper County"
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQN2V2TDVPZ1VBWGN3QmJDa3VxR29rMTQyRkNMUDFuTDJmS044Z0Z2R3lpLWtxVkxWVENfLTF0ZnphTnpybmpuQjhGeWt5T2VjbjZSNGk3dDlvcDdkSXkzODc3MzRXeUg2UXp5Q3hFa2J3cHdkUFJqN2lpdGppNHlrSlhWSGVyMEd0aWtqSGo1V29aQ2ZPMERNUmVld2xBcjZVN0pvYmd6amhGN2lLLTFoN0V1c2FmV1dqVWZqQ3VtT0w4QQ?oc=5",
+   "published": "2026-12-24T07:46:29+00:00",
+   "title": "Texas Tornado Overturns Semi-Trucks and Damages Up to 150 Homes"
   },
-  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTm4wdmY0OHVRQTJhdGdoWWZpbmk3cXdRNE1YMlZ6M3VBREdQLWc5ZWlCVFFWdFlJclV6aU84OFRzQlk5Vm9YTUh5a2VKMXlrYTBzMWRuVnlwQVFLajltVUhIN1g1UXFGUDhJWnJLdzFrWEpLdDRZR1c0M3V1c2lYVFo2ejhTMFNTMWVlRQ?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQN2V2TDVPZ1VBWGN3QmJDa3VxR29rMTQyRkNMUDFuTDJmS044Z0Z2R3lpLWtxVkxWVENfLTF0ZnphTnpybmpuQjhGeWt5T2VjbjZSNGk3dDlvcDdkSXkzODc3MzRXeUg2UXp5Q3hFa2J3cHdkUFJqN2lpdGppNHlrSlhWSGVyMEd0aWtqSGo1V29aQ2ZPMERNUmVld2xBcjZVN0pvYmd6amhGN2lLLTFoN0V1c2FmV1dqVWZqQ3VtT0w4QQ?oc=5",
   "names": [],
-  "one_line": "Tornado damage is reported in Jasper County.",
+  "one_line": "A tornado in Texas overturned semi-trucks and caused significant property damage.",
   "recent": [
    {
-    "published": "2026-12-23T16:43:44+00:00",
+    "published": "2026-12-24T07:46:29+00:00",
     "source": "NewsBreak: Local News & Alerts",
     "trade": false
    }
   ],
-  "score": 20,
+  "score": 30,
   "sources": [
    "NewsBreak: Local News & Alerts"
   ],
-  "title": "Tornado damage in Jasper County",
+  "title": "Texas Tornado Overturns Semi-Trucks and Damages Up to 150 Homes",
   "topic": "Jasper County tornado",
   "us": true
  },
@@ -17442,49 +17398,6 @@
   "title": "Cruise Ship Alters Course to ‘Initiate Rescue Operation’ for Person Drifting at Sea on Small Boat: Report",
   "topic": "At-sea mother son rescue",
   "us": true
- },
- "korean-mother-son-snorkeling-rescue": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-17T07:45:28+00:00",
-  "brk_score": 60,
-  "eff": -3,
-  "first_seen": "2026-12-17T07:45:28+00:00",
-  "headlines": [
-   "Swept 5.5 km While Snorkeling... Korean Mother and Son Survive 20 Hours in Open Sea Before Dramatic Rescue",
-   "PCG rescues missing South Korean mother, son in waters off Mabini, Batangas"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-17T10:28:56+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQzU1RzZVSE1jN3dwekMyZGFHaGc2SFlCZWtna3l2dFF5OWFUcUFGczNyazhDQmxlcTc3NzJZZ3hlM2hxMjZxeXVjN2dRVng5XzZUdUs4TDRtSUpBcms1NkJGZzFPYWdnSmtIdkRxTWRLZ0dNSzljcmdSUkpZQW1wcGlRSDR1anhjOE95cDdYcmxVX0ZxVFloMGRWdzRYSDFyZm1zYw?oc=5",
-   "published": "2026-12-17T09:25:51+00:00",
-   "title": "PCG rescues missing South Korean mother, son in waters off Mabini, Batangas"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE42QkR1ZG4zeVZXdFlseWh2MEk5OVdnYnVjWVYzVHlXTmJHTkRzb1BTUVZtUTlMc1JIbHlfcEJqXy1pd1lKWUJrWl9rYUV0WGRMcGNFdWdKVDN1aW9oVVlHbUN0QUg?oc=5",
-  "names": [],
-  "one_line": "A Korean mother and son survived 20 hours in the open sea after being swept away while snorkeling.",
-  "recent": [
-   {
-    "published": "2026-12-17T06:04:17+00:00",
-    "source": "아시아경제",
-    "trade": false
-   },
-   {
-    "published": "2026-12-17T09:25:51+00:00",
-    "source": "DZRH",
-    "trade": false
-   }
-  ],
-  "score": 60,
-  "sources": [
-   "아시아경제",
-   "DZRH"
-  ],
-  "title": "Swept 5.5 km While Snorkeling... Korean Mother and Son Survive 20 Hours in Open Sea Before Dramatic Rescue",
-  "topic": "Open sea snorkeling rescue",
-  "us": false
  },
  "kuala-perlis-ferry-building-crash": {
   "alerted": null,
@@ -24869,34 +24782,26 @@
    "Retired Pierre police lieutenant helps rescue passenger from sinking boat in Philippines",
    "Panamanian vessel rescues 5 drifting fishermen in Basilan",
    "5 fishermen rescued by foreign vessel",
-   "LOOK: The Philippine Coast Guard (PCG) transported five Filipino fishermen to Zamboanga after they were rescued by Panamanian-flagged vessel, MV Mito, in the Sulu Sea while it was en route to Papua New Guinea, on Dec. 22, 2026, according to PCG’s Facebook post yesterday, Dec. 23.\n\n\"Their fishing boat, MB Brothers, had sustained a hull breach and eventually submerged due to huge waves,\" PCG added.\n\nCourtesy: Philippine Coast Guard/Facebook\n\nVisit www.gmanetwork.com/news for more updates."
+   "LOOK: The Philippine Coast Guard (PCG) transported five Filipino fishermen to Zamboanga after they were rescued by Panamanian-flagged vessel, MV Mito, in the Sulu Sea while it was en route to Papua New Guinea, on Dec. 22, 2026, according to PCG’s Facebook post yesterday, Dec. 23.\n\n\"Their fishing boat, MB Brothers, had sustained a hull breach and eventually submerged due to huge waves,\" PCG added.\n\nCourtesy: Philippine Coast Guard/Facebook\n\nVisit www.gmanetwork.com/news for more updates.",
+   "5 Filipino Fishermen Rescued After Nearly 11 Hours Drifting In Sulu Sea — How MV MITO, BRP Sarangani Brought Them Home"
   ],
   "hot": null,
-  "last_seen": "2026-12-23T16:59:25+00:00",
+  "last_seen": "2026-12-24T10:35:39+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPUFBTd3M1QUVoSDNnSGhMZ0pFdVhRSU5qTVlSVjZsMENVY0ZadlRzdHAwdXJOcUl1dVM3cFRZZjdSSkRWRktuYU8wWDhLZ2JYa0ZCS1YwRGRYbk1PR1ZGMVplV0lKN1dRc3dXT0lZYTJSUXlqczh5V1JETGY1TjYtUmJLNjAyUEZRM0ZqaFlKcktGeTJHSmdQbjRPN0RTdTB4ZDNYM3FXd2hmLVhWX0Frb3ZoUHJTYnNaazcwM3lCNXdremoyaWRFVWhwX3RLd2g3QWsw?oc=5",
-   "published": "2026-12-23T16:46:47+00:00",
-   "title": "LOOK: The Philippine Coast Guard (PCG) transported five Filipino fishermen to Zamboanga after they were rescued by Panamanian-flagged vessel, MV Mito, in the Sulu Sea while it was en route to Papua New Guinea, on Dec. 22, 2026, according to PCG’s Facebook post yesterday, Dec. 23.\n\n\"Their fishing boat, MB Brothers, had sustained a hull breach and eventually submerged due to huge waves,\" PCG added.\n\nCourtesy: Philippine Coast Guard/Facebook\n\nVisit www.gmanetwork.com/news for more updates."
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOaDBWdlhUX2JsY2NkcEJJUW91eGxkQzNKUEFrb3ExT0tCcF9lU1pDX1NPYlJLZzJjSUZaYlZYRWxtSTZQZVlBSmRpejc4MVNzT1hFUTJZd1JlcUNMZ3FwOFVwUzFweG5aT0JLTzA0a1BKMEduYzE0TU1kWDRzYXljeHJ0Ynp1OG51eGU2c0hzald0V3BTMEZyZnBITkRIVkJoYkxHWDQ4dEVHdm43R2FvdWQxdm1JaHhCY0R4TzI1bnJhRkVocU11Umo3WlR4R1lGU0x5N3ItRnN1bFJuTWUwZA?oc=5",
+   "published": "2026-12-24T08:49:19+00:00",
+   "title": "5 Filipino Fishermen Rescued After Nearly 11 Hours Drifting In Sulu Sea — How MV MITO, BRP Sarangani Brought Them Home"
   },
   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOY1ozT2ktU2swMzhTNlJrMEVsMjBuYV9hWlNnOW1pdjBVbEdoS0lOaFNoMDRfclItaDlGQmpKcmo1bmlfSkpUY0lRdlhiSWo5b1BURExmemQydS12YmFvempLb3JOdGwtQVlObkducWhPM2xNZWF0MzB3OUhhUFhOYzRGVjN5ZnBvS0xtZjRBNnJkUnljRUVObVVQRmt5bXE2UWwwc3dpN3hSNFI1V056aURCRFZSUDRMZFVLVFBnONIB0wFBVV95cUxOQ0VyalNWYWFMYlZYN2xhZy1ZTF9LSG96Z19pN1lJMDFoaW5JYUk3bndUZUxnYlRucG9QSFZ3Vk1vWnFkdUlSMlVYTktGZXpaM3FFMU95MnQzWHhfS05HOEFCdHlDRmRjVkVRQ0hma3FCTlYyVW5oRTM3VGFsZ1RGY3lnR0k4MkhBbjVud3huZXA1c3o2c0FTMnVncVRfc1pWYU91WENTLVA2OFMzMWZITUtVemtZWENiZGZBMHhObFVPQnNWeWpRN2tyNVBqWGFtOFdR?oc=5",
   "names": [
-   "MV Mito"
+   "MV Mito",
+   "BRP Sarangani"
   ],
   "one_line": "A retired US police officer assisted in the rescue of a passenger from a sinking boat in the Philippines.",
   "recent": [
    {
-    "published": "2026-12-23T09:41:22+00:00",
-    "source": "Manila Bulletin",
-    "trade": false
-   },
-   {
-    "published": "2026-12-23T16:01:00+00:00",
-    "source": "The Manila Times",
-    "trade": false
-   },
-   {
-    "published": "2026-12-23T16:46:47+00:00",
-    "source": "Facebook",
+    "published": "2026-12-24T08:49:19+00:00",
+    "source": "philnews.ph",
     "trade": false
    }
   ],
@@ -24905,7 +24810,8 @@
    "Dakota News Now",
    "Manila Bulletin",
    "The Manila Times",
-   "Facebook"
+   "Facebook",
+   "philnews.ph"
   ],
   "title": "Retired Pierre police lieutenant helps rescue passenger from sinking boat in Philippines",
   "topic": "Boat rescue in Philippines",

@@ -4328,15 +4328,32 @@
     "prosecutor",
     "risen",
     "toll"
+   ],
+   [
+    "16",
+    "48",
+    "death",
+    "emergency",
+    "explosion",
+    "extinguished",
+    "factory",
+    "fire",
+    "massive",
+    "rescued",
+    "rose",
+    "serbia",
+    "toll"
    ]
   ],
   "at": "2026-12-19T08:50:14+00:00",
   "id": [
+   "accident",
    "eurojust",
    "interior",
    "iskra",
    "ministry",
    "prva",
+   "rises",
    "russia",
    "russian",
    "serbia",
@@ -4348,8 +4365,13 @@
   "niche": "ENG",
   "src": "followup",
   "tid": [
+   "accident",
+   "iskra",
+   "prva",
+   "rises",
    "russia",
-   "serbia"
+   "serbia",
+   "serbias"
   ],
   "tk": [
    "16",
@@ -6446,5 +6468,42 @@
    "warehouse"
   ],
   "what": "Three people were killed and two injured when a warehouse under construction collapsed near Laredo, Texas."
+ },
+ {
+  "alts": [],
+  "at": "2026-12-24T10:35:39+00:00",
+  "id": [
+   "abigail",
+   "afton",
+   "i64",
+   "spanberger",
+   "virginia"
+  ],
+  "key": "i-64-afton-mountain-rockslide-virginia",
+  "kind": "event",
+  "niche": "ROAD",
+  "src": "first",
+  "tid": [
+   "afton",
+   "i64",
+   "virginia"
+  ],
+  "tk": [
+   "64",
+   "approach",
+   "cleanup",
+   "down",
+   "governor",
+   "kept",
+   "leader",
+   "massive",
+   "mountain",
+   "outlined",
+   "phased",
+   "rockslide",
+   "shut",
+   "state"
+  ],
+  "what": "Virginia Governor Abigail Spanberger and state leaders outlined a phased cleanup approach as the massive rockslide kept I-64 at Afton Mountain shut down."
  }
 ]
