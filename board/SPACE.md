@@ -1,4 +1,4 @@
-# News board — Thu 24 Dec 15:30 Vilnius
+# News board — Thu 24 Dec 16:00 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -23,4 +23,4 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 10 outlets · first report 40 h ago · [news](https://news.google.com/rss/articles/CBMiigFBVV95cUxNYmo4SzZ3UVNBVFFLeTc4WUxyNld0TVN6TDhFU2ZOSUNJdUZmY09JNTBQQ19YdmNDeHpQZ3ZMUVNYdGw0NTBmY3oxM1AyMXlDSUFULVhiZklhWU14ZXdKQjh3TmdPa1JWWmJnR2dtOENsY3d2Z2JZMkJQYnNzRjRyaHFYYW81ZTlEYVE?oc=5)
 - **54** 🇺🇸 📹 **Curiosity rover record** — NASA's Curiosity rover has officially become the longest-serving mission on Mars after 5,253 days.
   - Angle: NASA's Curiosity rover sets new record for longest Mars mission · Show: rover on mars
-  - 6 outlets · first report 21 h ago · [news](https://news.google.com/rss/articles/CBMiywFBVV95cUxNWUZyMHpUZHBMUm9VSGlGTGZwd0VlVE5sd2RCa2g0QlRYQndmNXNkcWJMNnBlSzVPeERxdmNYcnFCa2FLUnBLVGdQUFFSVjNUeS1pc1lydGY2dHRzYmQ1VjgySnphU2F5dU1Md3RmSTFlM2cwRVR3a0dsR052Z09ERUVRdG12eGc5eURvX1h0bGhnaHpXWk9hNk93VjZndzRVeDJDX3Q4SXlXZFVTOHFaVHZFNWVlak1LNzcxd3hoa2ZSOThxMzhWclpXWQ?oc=5)
+  - 6 outlets · first report 22 h ago · [news](https://news.google.com/rss/articles/CBMiywFBVV95cUxNWUZyMHpUZHBMUm9VSGlGTGZwd0VlVE5sd2RCa2g0QlRYQndmNXNkcWJMNnBlSzVPeERxdmNYcnFCa2FLUnBLVGdQUFFSVjNUeS1pc1lydGY2dHRzYmQ1VjgySnphU2F5dU1Md3RmSTFlM2cwRVR3a0dsR052Z09ERUVRdG12eGc5eURvX1h0bGhnaHpXWk9hNk93VjZndzRVeDJDX3Q4SXlXZFVTOHFaVHZFNWVlak1LNzcxd3hoa2ZSOThxMzhWclpXWQ?oc=5)

@@ -1,11 +1,11 @@
-# News board — Thu 24 Dec 15:30 Vilnius
+# News board — Thu 24 Dec 16:00 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## TECH
 - **65** 🇺🇸 **Kansas cyberattack disaster** — Kansas has declared a state of disaster in response to a major cyberattack affecting state infrastructure.
   - Angle: Kansas declares state of disaster following major cyberattack · Show: official statement · Next: Investigation findings
-  - 6 outlets · first report 45 h ago · YT best: Steve Ram 232K in 33h · [news](https://youtu.be/MY8l7Xl38qQ)
+  - 6 outlets · first report 46 h ago · YT best: Steve Ram 232K in 33h · [news](https://youtu.be/MY8l7Xl38qQ)
 - **57** 🇺🇸 **Fidelity data breach** — 1.2 million Fidelity customers' personal details are at risk following a major cyberattack.
   - Angle: 1.2 Million Fidelity Customers Exposed in Massive Cyberattack · Show: company logo · Next: official statement on data impact
   - 3 outlets · first report 1 h ago · [news](https://www.theguardian.com/technology/2026/dec/23/pension-provider-fidelity-customer-data-stolen-cyber-attack)
@@ -14,10 +14,10 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 9 outlets · first report 43 h ago · [news](https://news.google.com/rss/articles/CBMipwFBVV95cUxQNDUzT3FOOXNteUNpaVp1N2ZjM014ZHFCcE5EZUM1X0Uxdnp2VUtmLXZnNFZmRHY1bTRURnVXeUdvNGJMdVFMdm0xWU4yTUJGcFBmUDFhQTQ0alg5Y3ltMnFlMzFDQmM4TDlfenp1UUF3b0dLNTNfSlY3N3dyV3NYTllhUFR5Y0REV0FqVDdoUlQ2bFczWF9nLW9VQUFyTHZNSm01UXhNOA?oc=5)
 - **53** 🇺🇸 **Tesla Autopilot wrongful death lawsuit** — Tesla is facing a wrongful death lawsuit filed by the widow of an Illinois doctor decapitated in an Autopilot crash.
   - Angle: Tesla Sued in Wrongful Death Lawsuit After Illinois Doctor Decapitated in Autopilot Crash · Show: crash vehicle photos · Next: court hearing
-  - 28 outlets · first report 45 h ago · [news](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRlVRZkR0RnAwU0FheHZZRVM5ZVJtdE1OQkthbW14LXNnOG9RVXhuYlBFdkFHa1JIblBvSkFySjJjMGotUDZDVVR1TEJfbDZ4WjBhTGp6WDBrSFZnZkU4ZFhTS3Y3b1loWmNVRXVvLUFrdzUzc2EzTXpDZ2FWaVdFWWViTnBQa0RPQThGSEN2eEdUdXI1RWllU0Q5Q1NOZmY3WkZ6cmNRUERTd2wwUmZQMlVKX1F0NXhETkRV?oc=5)
+  - 28 outlets · first report 46 h ago · [news](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRlVRZkR0RnAwU0FheHZZRVM5ZVJtdE1OQkthbW14LXNnOG9RVXhuYlBFdkFHa1JIblBvSkFySjJjMGotUDZDVVR1TEJfbDZ4WjBhTGp6WDBrSFZnZkU4ZFhTS3Y3b1loWmNVRXVvLUFrdzUzc2EzTXpDZ2FWaVdFWWViTnBQa0RPQThGSEN2eEdUdXI1RWllU0Q5Q1NOZmY3WkZ6cmNRUERTd2wwUmZQMlVKX1F0NXhETkRV?oc=5)
 - **45** 🇺🇸 **AI hacking surge** — Cloudflare reports a 3,000% increase in incident response calls as AI-driven hacking surges.
   - Angle: Cloudflare Reports 3,000% Surge in Cyberattack Calls as AI Hacking Explodes · Show: data charts
-  - 3 outlets · first report 20 h ago · [news](https://news.google.com/rss/articles/CBMiswFBVV95cUxOeEFURHpueWNFd213QlY4aGZBOWhUX0ZVSTVpTWJYeFJacFVTcDktV19Wbjh1bTkyWGZIektzbC1tdnpWcTBraHRsUVh0VXNodWtwWGpGSElaazN3d2ZiT1JoYkZGaXpxN0Q2ZFJteDFFVE53cUtwNEVFc1lZOG9sbEJmSDFpVlVNRXpRNThJZUV0cTV3c0lMNm56N0tXQTNpel9kcjg4T0ZiV3F3OXNGSy1oNA?oc=5)
+  - 3 outlets · first report 21 h ago · [news](https://news.google.com/rss/articles/CBMiswFBVV95cUxOeEFURHpueWNFd213QlY4aGZBOWhUX0ZVSTVpTWJYeFJacFVTcDktV19Wbjh1bTkyWGZIektzbC1tdnpWcTBraHRsUVh0VXNodWtwWGpGSElaazN3d2ZiT1JoYkZGaXpxN0Q2ZFJteDFFVE53cUtwNEVFc1lZOG9sbEJmSDFpVlVNRXpRNThJZUV0cTV3c0lMNm56N0tXQTNpel9kcjg4T0ZiV3F3OXNGSy1oNA?oc=5)
 - **43** 🇺🇸 **USPS cyberattack** — The US Postal Service has confirmed a cyberattack, though the extent of data theft remains unclear.
   - Angle: USPS confirms cyberattack during holiday season · Show: USPS logo
-  - 3 outlets · first report 44 h ago · [news](https://news.google.com/rss/articles/CBMib0FVX3lxTE5lbDVWR19CcENWUWsxakViZ0llUzFmX3ZKMkVzVGJpVEhnQ0lNc1I3VzhEcUVZVXV1SEl6bTNhRDAxazdySGhickZTT1MyYVZLVnRSNFdXcklXeVYzQktKYklrSF9ZR3ItYlRVRld2UQ?oc=5)
+  - 3 outlets · first report 45 h ago · [news](https://news.google.com/rss/articles/CBMib0FVX3lxTE5lbDVWR19CcENWUWsxakViZ0llUzFmX3ZKMkVzVGJpVEhnQ0lNc1I3VzhEcUVZVXV1SEl6bTNhRDAxazdySGhickZTT1MyYVZLVnRSNFdXcklXeVYzQktKYklrSF9ZR3ItYlRVRld2UQ?oc=5)
