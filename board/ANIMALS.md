@@ -1,4 +1,4 @@
-# News board — Thu 24 Dec 03:18 Vilnius
+# News board — Thu 24 Dec 03:47 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -14,4 +14,4 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 0 outlets · first report 29 h ago · YT best: Court TV 263K in 29.3h · [news](https://youtu.be/if_YR5unjsQ)
 - **49** 🇺🇸 **Florida bear hunt** — The death toll for the Florida bear hunt has reached 36 as the season nears its end.
   - Angle: Florida bear hunt death toll reaches 36 · Show: bear photos
-  - 3 outlets · first report 7 h ago · [news](https://news.google.com/rss/articles/CBMikwFBVV95cUxOcFp5Yi1RdzktNlZ1dnZHcy0xSGZMUkk4MnpTSUpyNDRPVkx0NDI1MERFN3VUUmNuQjBEei01Vjc2VDFBRUw1YzA1YzVSM2laaGQzclA1MDlvaUloSlh0UERMUEFnZ0lNQV9femJ3RndBa0lRTjcyV3VEWkJlLUViVGJKejZRd3RvWFBHY1IxTGs5aUE?oc=5)
+  - 3 outlets · first report 8 h ago · [news](https://news.google.com/rss/articles/CBMikwFBVV95cUxOcFp5Yi1RdzktNlZ1dnZHcy0xSGZMUkk4MnpTSUpyNDRPVkx0NDI1MERFN3VUUmNuQjBEei01Vjc2VDFBRUw1YzA1YzVSM2laaGQzclA1MDlvaUloSlh0UERMUEFnZ0lNQV9femJ3RndBa0lRTjcyV3VEWkJlLUViVGJKejZRd3RvWFBHY1IxTGs5aUE?oc=5)

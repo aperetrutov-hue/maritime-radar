@@ -1,5 +1,5 @@
 {
- "ai_calls": 37,
+ "ai_calls": 42,
  "alerts": [],
  "blocked": [
   {
@@ -46,6 +46,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Iran’s Guards Say Two Tankers Hit Mines in Strait of Hormuz"
+  },
+  {
+   "conf": 100,
+   "reason": "Russian military barrage in Ukraine",
+   "title": "An hourslong Russian barrage ahead of a Christmas ceasefire kills 17 people in Ukraine"
   }
  ],
  "items": [
@@ -300,6 +305,27 @@
    "story": "local-crime-tacoma",
    "title": "Bubbler thief on the loose in Muskoka Lakes",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "history-trivia-list",
+   "title": "Clint Eastwood and Christina Sandera: The quiet romance that began at a Carmel Hotel and lasted a decade",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "mv-filipinas-jagna-grounding-leyte",
+   "title": "Marina fines CSL P130,000 over MV Filipinas Butuan flooding",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "daily-news-roundup",
+   "title": "Childersburg Fire hosts Santa Ride 2026 on Christmas Eve",
+   "us": true
   }
  ],
  "morning_sent": false,
