@@ -1,5 +1,5 @@
 {
- "ai_calls": 219,
+ "ai_calls": 226,
  "alerts": [],
  "blocked": [
   {
@@ -1241,6 +1241,13 @@
    "story": "i-95-crash",
    "title": "Holiday road travel: Drivers share Christmas Eve experiences along I-95",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "seoul-ship-collision-spill",
+   "title": "South Korea battles oil spill after tanker collision",
+   "us": false
   }
  ],
  "morning_sent": true,

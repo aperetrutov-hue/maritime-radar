@@ -21245,45 +21245,30 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-25T16:11:07+00:00",
+  "brk_at": "2026-12-25T18:56:42+00:00",
   "brk_score": 85,
   "checked_old": null,
   "eff": 65,
   "first_seen": "2026-12-24T23:07:01+00:00",
   "headlines": [
-   "Two Tankers Collide off South Korea, Triggering Level 3 Oil Spill Response; All 35 Crew Safe",
    "Bunker Spill Reported After Two Vessels Collide Off South Korea",
    "South Korea battles oil spill after tankers collide",
    "South Korea Battles Oil Spill After Two Tankers Collide",
    "South Korea battles oil spill after two tankers collide off southwestern coast",
-   "Tanker collision causes oil spill in South Korea"
+   "Tanker collision causes oil spill in South Korea",
+   "South Korea battles oil spill after tanker collision"
   ],
   "hot": "seoul-ship-collision-spill",
-  "last_seen": "2026-12-25T16:11:07+00:00",
+  "last_seen": "2026-12-25T18:56:42+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSzdFMVpUczhUTDNCcklYVEw0eURWWVhQUXFqa3FmRDJaR2h6d2lkeUtwTlRJLUhRcG5sbm56bkhNSnB4LWZjelRWNXk2RmhzYlhCVkpRMFl0V010Z0VLbVhyazBJaW1VZTY1clZDZmd5SVpJZ0h5MktSYWIzaEZXNnBGZTJudEo3QXQ1c29DQ3M5WThQanR3ODBvRms0Zw?oc=5",
-   "published": "2026-12-25T15:59:45+00:00",
-   "title": "Tanker collision causes oil spill in South Korea"
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0yRGk1U0ZDVG9oOFp0bUliU2RkbHR2Qmx5VENFVkZFMHhrQjh3NFZxMDRSemdlb2RoM3Q1dWdoQllGSWhlSXZicDRFWUxvSlhLUHpiTS1fUmZsQ2w5?oc=5",
+   "published": "2026-12-25T18:45:00+00:00",
+   "title": "South Korea battles oil spill after tanker collision"
   },
   "link": "https://www.marinelink.com/news/south-korea-battles-oil-spill-two-tankers-545350",
   "names": [],
   "one_line": "Two tankers collided off the coast of South Korea, resulting in an oil spill and containment efforts.",
   "recent": [
-   {
-    "published": "2026-12-25T06:00:00+00:00",
-    "source": "Azərtac",
-    "trade": false
-   },
-   {
-    "published": "2026-12-25T06:16:00+00:00",
-    "source": "AsiaOne.com",
-    "trade": false
-   },
-   {
-    "published": "2026-12-25T06:40:50+00:00",
-    "source": "Borneo Bulletin",
-    "trade": false
-   },
    {
     "published": "2026-12-25T08:25:12+00:00",
     "source": "Xinde Marine News",
@@ -21313,6 +21298,11 @@
     "published": "2026-12-25T15:59:45+00:00",
     "source": "The Peninsula Qatar",
     "trade": false
+   },
+   {
+    "published": "2026-12-25T18:45:00+00:00",
+    "source": "Sharjah24",
+    "trade": false
    }
   ],
   "score": 85,
@@ -21330,7 +21320,8 @@
    "Medya Press",
    "MarineLink",
    "İlke Haber Ajansı",
-   "The Peninsula Qatar"
+   "The Peninsula Qatar",
+   "Sharjah24"
   ],
   "title": "South Korea Battles Oil Spill After Two Tankers Collide",
   "topic": "Ship collision oil spill",
