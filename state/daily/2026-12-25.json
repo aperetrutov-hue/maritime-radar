@@ -1,5 +1,5 @@
 {
- "ai_calls": 25,
+ "ai_calls": 30,
  "alerts": [],
  "blocked": [
   {
@@ -133,6 +133,20 @@
    "score": 75,
    "story": "jindo-tanker-collision",
    "title": "President Lee on Ship Collision off Jindo: \"Mobilize All Available Resources to Prevent Marine Pollution\"",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "jindo-tanker-collision",
+   "title": "Lee orders all-out effort to contain pollution after Jindo ship collision",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "jindo-tanker-collision",
+   "title": "Two Cargo Ships Collide off Jindo, Bunker C Oil Spill Prompts Emergency Coast Guard Cleanup",
    "us": false
   }
  ],

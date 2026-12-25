@@ -1,11 +1,11 @@
-# News board — Fri 25 Dec 02:15 Vilnius
+# News board — Fri 25 Dec 02:44 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## ROAD
 - **82** 🇺🇸 🎥 **Iowa blizzard interstate closures** — Interstate 80 has reopened in Iowa, while Interstate 35 remains closed following a blizzard.
   - Angle: Interstates reopen in Iowa following massive blizzard · Show: dashcam footage · Next: full road reopening
-  - 10 outlets · first report 24 h ago · YT best: Global Weather Network 364K in 7.3h · [news](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQeWRNdDZTTlBXOFQ2bjBzOHB4eGNuWFR1TWE3ZFBYUmQ2M0RzWUgxeUZTSzd0MHJxM0RqWm5rMHZEVjVVVVJMOEFBeUxPVnVheE9FeUhFMGxZMW45emFGS3I0OENuc3lkQThXbFZTaEwzd05kY0ZLdnAzYnZ0OFlzU3ZDYXNkX0twSDRHQTBLU2Y0Y2pZS1p2cV8ySFBDWUh1WW43TUlpWGNjMXptQ2drQUFJczlzV1dUWWVR?oc=5)
+  - 10 outlets · first report 25 h ago · YT best: Global Weather Network 364K in 7.3h · [news](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQeWRNdDZTTlBXOFQ2bjBzOHB4eGNuWFR1TWE3ZFBYUmQ2M0RzWUgxeUZTSzd0MHJxM0RqWm5rMHZEVjVVVVJMOEFBeUxPVnVheE9FeUhFMGxZMW45emFGS3I0OENuc3lkQThXbFZTaEwzd05kY0ZLdnAzYnZ0OFlzU3ZDYXNkX0twSDRHQTBLU2Y0Y2pZS1p2cV8ySFBDWUh1WW43TUlpWGNjMXptQ2drQUFJczlzV1dUWWVR?oc=5)
 - **70** 🇺🇸 📹 **Iowa blizzard road closures** — Iowa officials reopened I-80 after a blizzard, while I-35 remains closed due to severe conditions.
   - Angle: Interstate 80 reopens in Iowa following blizzard · Show: snowy highway · Next: I-35 reopening
   - 9 outlets · first report 22 h ago · YT best: StormChasingVideo 145K in 19.7h · [news](https://news.google.com/rss/articles/CBMiogFBVV95cUxPT2YyM2xuZmxOTE1KdnZrdWw0ZFVrbjhZTTZMZDRCV3dSaTJlQ0JyTFpQbU81ci02NkFzaEVnOVpxZGR3X09NWTNhc3VJSW1makYtV0tGNVpQTWZWRDljbDgxYVZ0M2ZQVEtuZXQtdjREMWFxUGVxRk9MbVVySm4yOHlNTXFKOG41YUlHakhSV1JDTnB5XzJ4aDlqSlV5ZjlvNGc?oc=5)
@@ -18,15 +18,15 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **62** 🇺🇸 📹 **Elk Grove fatal two-vehicle crash** — Three people, including a 10-year-old child, were killed in a two-vehicle crash in Elk Grove.
   - Angle: Three Killed, Including 10-Year-Old Child, in Elk Grove Two-Vehicle Crash · Show: crash scene aftermath · Next: police accident report
   - 2 outlets · first report 41 h ago · [news](https://news.google.com/rss/articles/CBMijgFBVV95cUxNN0JPc2pEZUVJMlJXaDRUbzJWRTgtZE9hM2M3eUQ0cWVOSmVkc2ljSEExS1pFajZ6X3ZYck1lRi1OMjYzSnZ1Q3p3b05qSjMyQ3ZLcG1CaWVHNUdOYnM3REZBdTBESEVfZmQwRG1UT0YwT1lmR0hHcGpKZ0NDak1CU3dya2oxaTNfYmsyaXhB?oc=5)
-- **55** 🇺🇸 **Ford Bronco carbon monoxide lawsuit** — Families are suing Ford, alleging the company knew about carbon monoxide risks in the Bronco Sport before two students died.
-  - Angle: Families sue Ford over carbon monoxide deaths in Bronco Sport · Show: Ford Bronco Sport · Next: court proceedings
-  - 5 outlets · first report 29 h ago · YT best: WSB-TV 56K in 15.1h · [news](https://news.google.com/rss/articles/CBMitgFBVV95cUxQclh5Q2V5b0xYRjVJNXBKSGJpZWJmR3gyQ05YQ2UtdEtNYXlYWDFGdm9uMklKdE95SFdZMzFIRnJGSGFPYjFDakc1TDNHcnJtZUFQY3lROHdlQXF3X2JGUlZHVHdRSHlsbU94RUxhQlBBSWFTbGZQYUMxRnJfSVZ0TnhUZEY1M1ZZMkpWRW4tYzhpSVoyaURhY2VSRWN6TjA2UnFqR1RRRGpURzV5ci1COXVHZ1RkQQ?oc=5)
+- **61** 🇺🇸 **Ford SUV recall** — Ford has expanded a warning regarding carbon monoxide leaks in Bronco Sport and Escape SUVs linked to two deaths.
+  - Angle: Ford warns of carbon monoxide leak in Bronco and Escape SUVs · Show: car photos
+  - 7 outlets · first report 7 h ago · YT best: WSB-TV 85K in 21h · [news](https://news.google.com/rss/articles/CBMifkFVX3lxTE0zTXkyM0VBdk1nb1dFLW1WTWRNNmlpdS0xTkVTZEVKTV9DbmlWU1hkeUhmSVFKZFdJbW9RRk1DZTlnZVVVdUxRSnR2Qmhjejd3V0JCZFBRTmRKeHVHNEpIU2RqTW9JMXVpRlBaRVZ4Q2kwVVZiVy1TUWZld3pNQQ?oc=5)
 - **54** 🇺🇸 📹 **Afton Mountain rockslide recovery** — VDOT announced that a westbound lane of I-64 at Afton Mountain is expected to reopen the week of January 11.
   - Angle: VDOT sets January reopening for I-64 rockslide lane · Show: rockslide site · Next: lane reopening
   - 9 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMilgJBVV95cUxOOXpaYjhVVnZWT0Z4Y1V4WW82dVBWSFExS0xNcndqMW1ha0Z5Qzd5dVdac01SUEtmbUhJcWhBMURHeEhtWnBUVlR2RUtNaDZvSUNYVGlRWFdxYTh4WDZadlc2SnJDMHFFd3V1Z2F6WmZJMFJiRlB1S1VjR2pkQmtsYURuZE1HYlVuNGxMWURNYUd3TkZIVGZXVUtVTEgzcTcwTjd0a09rclhrVjV3ZnRXVVdMbTRqZGlHRzNOc2d0MUUwZ0dpdEx5MXNTM2EwN2NUV192akhHVjJVeXJLMkZqRTBzNUVwb29pWHRFdXlmczVTUi1NakExWXBGRGVPdEFXYUlOY2c3MmYwVEc4RTBlZEpZU01RQQ?oc=5)
-- **54** 🇺🇸 📹 **Clifton bus crash** — A bus crash in Clifton has left 9 people injured, including an NJ Transit driver.
-  - Angle: 9 injured in Clifton bus crash involving NJ Transit driver · Show: crash scene video · Next: accident investigation report
-  - 3 outlets · first report 7 h ago · [news](https://news.google.com/rss/articles/CBMirAFBVV95cUxOZk5uMWRQcDFUbS15VUI0SWdEamFNMGx1RU5EUWpHckF0Vy15N3lmLTRTX3ROUm1wYjhxazEzUUU1Y0p4VEZLSVVzUC04Tk14S1BwNjBtZUlFS2laVG92bmNvQTdQRUpCWjJ0aFVzRHVVdVdtaVF4TVEyV2g2TWFCSGZpUUhqRTRCUFdCeXk3NFBsUXBJR0Y1X1F3QXBPWW9pd2JSMlo1MTN3YmFo?oc=5)
+- **54** 🇺🇸 📹 **Clifton bus crash** — A bus crash in Clifton left 9 people injured, including the NJ Transit driver.
+  - Angle: 9 injured in Clifton bus crash involving NJ Transit driver · Show: crash scene · Next: accident investigation report
+  - 3 outlets · first report 8 h ago · [news](https://news.google.com/rss/articles/CBMirAFBVV95cUxOZk5uMWRQcDFUbS15VUI0SWdEamFNMGx1RU5EUWpHckF0Vy15N3lmLTRTX3ROUm1wYjhxazEzUUU1Y0p4VEZLSVVzUC04Tk14S1BwNjBtZUlFS2laVG92bmNvQTdQRUpCWjJ0aFVzRHVVdVdtaVF4TVEyV2g2TWFCSGZpUUhqRTRCUFdCeXk3NFBsUXBJR0Y1X1F3QXBPWW9pd2JSMlo1MTN3YmFo?oc=5)
 - **54** 🇺🇸 📹 **I-94 crash** — Traffic has resumed on I-94 following a multi-vehicle crash near Monticello.
   - Angle: Traffic resumes on I-94 after multi-vehicle crash near Monticello · Show: traffic scene
   - 2 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTWNwMGxhWG5GTmVBaTZUZElHMmlVRXI0TG1HdnhqaDFJel9SSXdrQ0xwQjl2eG50dVdoZlVsSDVJYmhZZ2xubjRVcUNWblVfYjFrdnNlUVZURlI5LWpONUpPNlJIQU94RER6Q3E1cGdoSzYtSkZkN21fZVltUmxacVJUd21YREJ6dHotb3JXYUd3d0RKMTFBSTZUOVFtRmNTM0xpcUxYa2xNc1A4WXZEdC11aFZWdTNVT1puU2twOGVUQQ?oc=5)
@@ -39,21 +39,27 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **54** 🇺🇸 📹 **Kravis Center parking garage crash** — A vehicle plunged from the fourth floor of the Kravis Center parking garage in West Palm Beach.
   - Angle: Vehicle plunges from fourth floor of West Palm Beach parking garage · Show: parking garage scene
   - 2 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOT2pubzJ3MU1vWG9OclRlQk8wR1RmZUpIWDFSek94RmJYdl81MEhVNk1Ud0J2d3ZRWGR4TER6cmVadXZKM0xzaTNsaWtyeWVtLVB2a2hOeUNzVDE1QU5WWnF0M1hIaVhrbFZPb1k5bUNlSWxoeFZybE1LT1lxdG1BV21Icm9SRWQwNXhWUWJmSzZubjFHYVVwdVluYzdJNk5hV1YxOFBFM1BwdlNkSmhfekdtWVZpNlppd1Y2cC11QlVYcjYtZF9VTDFOUGNYZEhXNHc?oc=5)
-- **52** 📹 **Mexico bus crash** — At least 11 people were killed after a bus crashed in the mountains of southern Mexico.
-  - Angle: 11 killed in bus crash in southern Mexico mountains · Show: crash scene aerials
-  - 4 outlets · first report 21 h ago · [news](https://news.google.com/rss/articles/CBMijwFBVV95cUxOZUFEOGVQaXU4ZHZxMHFiam1FZXp5YWZnTDl4ckxkbVhQb0E3b1RxaHQ4ZExhWnZGaHpjV21aZWl3WVlfaVdHRE02eFlUeHo0Q1VWZFVsNzQycllCUV80NHpCQ3M0UW8xdmliVkxWVmxOTF92N1Y4Yk11bDJhcnppT1RRNEg4RXItVk5WN09XRdIBlwFBVV95cUxOODZESVNWdGhxTUVmYlBlMjUtZ05ZNHdQWjVFUUFiUjh3S3NydlNFcElrU0dnLTcxQnFrN20tQTRidTlnVTVjem93YU1OTWFSeUdld3JPOEl5T3VvTWx4YTU4cW1xdEE0RG5uYnBGMFNMWXBfVFQ2c05NbF9sZ1Y3LVdzclEzdS1Za1BXal9hd1VNWG50cmdB?oc=5)
+- **54** 🇺🇸 📹 **I-15 crash** — Authorities have identified the victim of a multi-vehicle crash that closed I-15 in St. George.
+  - Angle: Victim identified in fatal I-15 multi-vehicle crash in St. George · Show: crash scene
+  - 3 outlets · first report 6 h ago · [news](https://news.google.com/rss/articles/CBMipAFBVV95cUxNZVRVQ01XQVQ4M19NaUowMldCcnIyeWZ2Qk5BNmhnbFh0RWUzRWhBOFdHVlhOVHV3VWw3VHVUNHV2T005VU1CblgtRHc1MzlzTFNXZkRqUnp2MWhPUE9raGVubUJDSGdWcXdNZ196bUxvRVZFb3Qyazd0MG5SYlBUMkdqN2IwRWZyTU1teWd1WE9QYnpZWHBpT0cxNDFDN3o5LWQ3aw?oc=5)
+- **52** 📹 **Mexico bus crash** — At least 11 people were killed in a bus crash in the mountains of southern Mexico.
+  - Angle: 11 killed in bus crash in mountains of southern Mexico · Show: crash scene
+  - 4 outlets · first report 22 h ago · [news](https://news.google.com/rss/articles/CBMijwFBVV95cUxOZUFEOGVQaXU4ZHZxMHFiam1FZXp5YWZnTDl4ckxkbVhQb0E3b1RxaHQ4ZExhWnZGaHpjV21aZWl3WVlfaVdHRE02eFlUeHo0Q1VWZFVsNzQycllCUV80NHpCQ3M0UW8xdmliVkxWVmxOTF92N1Y4Yk11bDJhcnppT1RRNEg4RXItVk5WN09XRdIBlwFBVV95cUxOODZESVNWdGhxTUVmYlBlMjUtZ05ZNHdQWjVFUUFiUjh3S3NydlNFcElrU0dnLTcxQnFrN20tQTRidTlnVTVjem93YU1OTWFSeUdld3JPOEl5T3VvTWx4YTU4cW1xdEE0RG5uYnBGMFNMWXBfVFQ2c05NbF9sZ1Y3LVdzclEzdS1Za1BXal9hd1VNWG50cmdB?oc=5)
+- **51** 🇺🇸 **Ford Bronco carbon monoxide lawsuit** — Families are suing Ford, alleging the company knew about carbon monoxide risks in the Bronco Sport before two students died.
+  - Angle: Families sue Ford over carbon monoxide deaths in Bronco Sport · Show: Ford Bronco Sport · Next: court proceedings
+  - 5 outlets · first report 30 h ago · YT best: WSB-TV 56K in 15.1h · [news](https://news.google.com/rss/articles/CBMitgFBVV95cUxQclh5Q2V5b0xYRjVJNXBKSGJpZWJmR3gyQ05YQ2UtdEtNYXlYWDFGdm9uMklKdE95SFdZMzFIRnJGSGFPYjFDakc1TDNHcnJtZUFQY3lROHdlQXF3X2JGUlZHVHdRSHlsbU94RUxhQlBBSWFTbGZQYUMxRnJfSVZ0TnhUZEY1M1ZZMkpWRW4tYzhpSVoyaURhY2VSRWN6TjA2UnFqR1RRRGpURzV5ci1COXVHZ1RkQQ?oc=5)
+- **51** 🇺🇸 **Ford SUV carbon monoxide recall** — Ford has issued a warning that carbon monoxide can enter the cabins of certain recalled Bronco Sport and Escape SUVs while moving.
+  - Angle: Ford warns of carbon monoxide risk in recalled Bronco Sport and Escape SUVs · Show: car photos
+  - 4 outlets · first report 7 h ago · [news](https://news.google.com/rss/articles/CBMijwFBVV95cUxQMktsRzhyR2U3enpKdllJUDVSWFJ6OHhEWnU1T2QyaDE4VzQ1RXg1akQ1WXZYSGxOTl9zQVJiTkFuWHVVWU1rczJWTkxYdkZKSThyYmpaUW1mZzg3NGJLTlBkSnk5MDlMbW5fTHM1M1MxZERIVVg5SWkzSVJJaV9oSEdLSVpZSmlpLUZ0eEpUMA?oc=5)
 - **51** 🇺🇸 **Tesla Autopilot lawsuit** — A family is suing Tesla, claiming their vehicle's driver-assistance technology failed to brake before a fatal crash in Illinois.
   - Angle: Tesla sued after Autopilot allegedly failed to brake in fatal Illinois crash · Show: Tesla crash photos · Next: Court hearing
   - 16 outlets · first report 31 h ago · [news](https://news.google.com/rss/articles/CBMiiAJBVV95cUxPdGM1eFBDSVh2T0N2ektRNWpBS2ZvazFDNEpIRUpKX0J1cm9lQnVqbEVIM3d2VU1IRTVSZkF3cnUyQzZFSm05NWxSckpSRFdqYjdDWUdQdnJsdjl2NEVoM0g3eHdsSV9yVl9Ra3U1RVkyMFE1bXhMUkh5M3pZY2xrYnJ5RnZOZEo1cGV1eWtuTUk5VnRxWE51aVlNeVlWZU4xS1NuQTJGTFd6WGxPd3F5Qmxidzd0dm5Wa2xRR0pIMmg3bnRQVlluekRZTXVlQ0swNVhuUUd4R0VmM0VCN05UY000aW4wSFFLTlhJWmNOcmw1VFd1NFRKdFBqSmhvM2xUZEtDRGlJMHk?oc=5)
 - **51** 🇺🇸 **Toyota hybrid engine stall recall** — Toyota is recalling over 146,000 hybrid Tundra and Sequoia vehicles in the US due to a defect that may cause engines to stall.
   - Angle: Toyota recalls 146,000 hybrids over engine stall risk · Show: Toyota vehicle photos · Next: NHTSA recall notice update
-  - 8 outlets · first report 39 h ago · [news](https://news.google.com/rss/articles/CBMiywFBVV95cUxNc2V1Y0FVRXcyYnpWTk83MXJINmVnc3NCcE9nYVN1ZHhxSXgwSE1IaGs2U2x1eEs4eU5qVHg3TTRmSFNaSVhtUUdFaVAzVEREbmtadjdrLXVuMUlwUGlWVnBER01rbElRRkYyeG5wOV95LTJVOFk2WjNpM09lbzdiTzJiY1ZYOXU3UW1BNDJxemJBUXhjQW5EYUQ4SDlYRjFuaUxFVUw2a0ZmN1JqYXZSSTVhdkhBY3p3QnotSzFWV2JwR1Y4Nkhxcm00bw?oc=5)
-- **51** 🇺🇸 **Toyota hybrid engine recall** — Toyota has recalled 146,819 Tundra and Sequoia hybrid vehicles in the U.S. due to potential engine-stalling defects.
-  - Angle: Toyota recalls 146,000 Tundra and Sequoia hybrids over engine stall risk · Show: truck photos
-  - 19 outlets · first report 39 h ago · [news](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPMm5xc01XQ1BKQWVEUERuN1FoOGhNWDNuMXA3MEpmUmd6aEs3TmdIZGZTc0ZwVHFCaHlqbTBMbmJZTXFJaDNTVXdNYWlXalhMYUVhVU5EeUw4S0Y4SkllUWtCZTBuWUp2UEs0WmM5YW5tbGYxLW5BTDBWdTVFMi1zcXY3aElTR0xOOWwxSnF4TFd2ZFlEYlhoUGZTVEVtN0JIejY0LWdCd0VlLU84WHR6NndvVEQtRlJUY0dBd3ZZU0Y4czE2MEEwTDlza1MwYm90N21YVjBTRzhLZw?oc=5)
-- **51** 🇺🇸 **Ford SUV carbon monoxide recall** — Ford has issued a warning that carbon monoxide can enter the cabins of certain recalled Bronco Sport and Escape SUVs while moving.
-  - Angle: Ford warns of carbon monoxide risk in recalled Bronco Sport and Escape SUVs · Show: car photos
-  - 4 outlets · first report 6 h ago · [news](https://news.google.com/rss/articles/CBMijwFBVV95cUxQMktsRzhyR2U3enpKdllJUDVSWFJ6OHhEWnU1T2QyaDE4VzQ1RXg1akQ1WXZYSGxOTl9zQVJiTkFuWHVVWU1rczJWTkxYdkZKSThyYmpaUW1mZzg3NGJLTlBkSnk5MDlMbW5fTHM1M1MxZERIVVg5SWkzSVJJaV9oSEdLSVpZSmlpLUZ0eEpUMA?oc=5)
+  - 8 outlets · first report 40 h ago · [news](https://news.google.com/rss/articles/CBMiywFBVV95cUxNc2V1Y0FVRXcyYnpWTk83MXJINmVnc3NCcE9nYVN1ZHhxSXgwSE1IaGs2U2x1eEs4eU5qVHg3TTRmSFNaSVhtUUdFaVAzVEREbmtadjdrLXVuMUlwUGlWVnBER01rbElRRkYyeG5wOV95LTJVOFk2WjNpM09lbzdiTzJiY1ZYOXU3UW1BNDJxemJBUXhjQW5EYUQ4SDlYRjFuaUxFVUw2a0ZmN1JqYXZSSTVhdkhBY3p3QnotSzFWV2JwR1Y4Nkhxcm00bw?oc=5)
+- **51** 🇺🇸 **Toyota hybrid recall** — Toyota is recalling over 146,000 hybrid Tundra and Sequoia vehicles in the U.S. due to potential engine-stalling defects.
+  - Angle: Toyota recalls 146,000 hybrid Tundra and Sequoia vehicles over engine stall risk · Show: Toyota Tundra photo
+  - 19 outlets · first report 40 h ago · [news](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPMm5xc01XQ1BKQWVEUERuN1FoOGhNWDNuMXA3MEpmUmd6aEs3TmdIZGZTc0ZwVHFCaHlqbTBMbmJZTXFJaDNTVXdNYWlXalhMYUVhVU5EeUw4S0Y4SkllUWtCZTBuWUp2UEs0WmM5YW5tbGYxLW5BTDBWdTVFMi1zcXY3aElTR0xOOWwxSnF4TFd2ZFlEYlhoUGZTVEVtN0JIejY0LWdCd0VlLU84WHR6NndvVEQtRlJUY0dBd3ZZU0Y4czE2MEEwTDlza1MwYm90N21YVjBTRzhLZw?oc=5)
 - **50** 🇺🇸 📹 **Fulton County I-285 crash** — A three-vehicle crash on I-285 Southbound in Fulton County has left one person dead.
   - Angle: One dead following 3-vehicle crash on I-285 Southbound in Fulton County · Show: traffic aftermath
   - 2 outlets · first report 33 h ago · [news](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQOXVmNUtiOGpYblJGU0VWeU56RXBxZTJUQVRPb2JOU0h1VFNFTlVHU1EyTEZITzk0ZGZIUGdtNlRObmxlUW1Pdm9sVkt6TjBwbDd0X0VOUmk2SGdJRnJ2NmdCVXl0MFBGeUFOa1k1RFdiOFEweEpsaW41RU1PTkc5TjBhMVRGSXJVVFNlQ3UtaFVDLTYzb3VSQkFRVktKUmVHcXEyVUdJVDlCOHhHeGRHRzBKY2hJY2NITmVn?oc=5)
