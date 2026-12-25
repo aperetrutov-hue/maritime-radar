@@ -1,5 +1,5 @@
 {
- "ai_calls": 177,
+ "ai_calls": 181,
  "alerts": [],
  "blocked": [
   {
@@ -71,6 +71,16 @@
    "conf": 95,
    "reason": "Attacks on commercial shipping in the Middle East are linked to regional conflict and maritime security threats.",
    "title": "Commercial Ships Attacked Ahead of Christmas in Middle East, Two Seafarers Missing"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Iran says 2 oil tankers exploded after hitting naval mines near Hormuz"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Day 301 | Iran claims downing US drone south of Qeshm Island as vessel explodes in Hormuz"
   }
  ],
  "items": [
