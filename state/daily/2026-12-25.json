@@ -1,5 +1,5 @@
 {
- "ai_calls": 166,
+ "ai_calls": 167,
  "alerts": [],
  "blocked": [
   {
@@ -872,6 +872,13 @@
    "score": 70,
    "story": "cruise-passenger-death-investigation",
    "title": "How Anna Kepner’s family is remembering her at Christmas — after she was ‘murdered by step-brother’ on cruise ship",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "highway-accident",
+   "title": "Shaftsbury, VT Crash: Driver Hurt in Route 7A Tanker Collision",
    "us": true
   }
  ],
