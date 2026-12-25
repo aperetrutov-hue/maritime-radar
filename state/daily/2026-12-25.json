@@ -1,5 +1,5 @@
 {
- "ai_calls": 150,
+ "ai_calls": 151,
  "alerts": [],
  "blocked": [
   {
@@ -817,6 +817,34 @@
    "story": "gloucestershire-road-collision",
    "title": "Person fighting for life after Christmas morning collision in Glouchestshire",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "highway-accident",
+   "title": "Fresh CCTV footage shows moments before fatal Sangam Vihar bus crash",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "submarine-tech-explainer",
+   "title": "Flipper ops: Drones are no match for the Navy’s dolphins and sea lions",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "seoul-ship-collision-spill",
+   "title": "South Korea Battles Oil Spill After Two Tankers Collide",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "jasper-county-tornado",
+   "title": "Lightning Flashes as Powerful Nighttime Tornado Hits Southeast Texas",
+   "us": true
   }
  ],
  "morning_sent": true,
