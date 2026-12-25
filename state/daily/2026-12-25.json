@@ -1,5 +1,5 @@
 {
- "ai_calls": 212,
+ "ai_calls": 213,
  "alerts": [],
  "blocked": [
   {
@@ -106,6 +106,26 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Iran Downs 60th U.S. Drone and Destroys Unmanned Vessel in the Strait of Hormuz"
+  },
+  {
+   "conf": 90,
+   "reason": "Defense budget and submarine procurement for potential conflict",
+   "title": "Japan Approves Record Draft Defense Budget with VLS Submarine Plans"
+  },
+  {
+   "conf": 100,
+   "reason": "Attack on a vessel in a conflict zone (Yemen)",
+   "title": "Vessel struck at Yemen’s Ras Isa port"
+  },
+  {
+   "conf": 80,
+   "reason": "Military submarine inventory",
+   "title": "Kilo-Class Submarine: Operators, Numbers, Specs (2026)"
+  },
+  {
+   "conf": 100,
+   "reason": "Attack on a vessel in a conflict zone (Yemen)",
+   "title": "Vessel struck at Yemen's Ras Isa port, military sources say"
   }
  ],
  "items": [
@@ -1101,6 +1121,90 @@
    "score": 70,
    "story": "star-navigator-weather-damage",
    "title": "Rough Weather Cracks Windows, Floods Cabins on Star Navigator",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "titanic-titan",
+   "title": "Mark Ellis Harris with Alan Boyle: ‘Deep End’ and the OceanGate Disaster",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "christmas-eve-storm-prep",
+   "title": "Christmas Eve storm causes flooding in Pequannock, leaving roads underwater",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "none",
+   "title": "Christmas Day Reveal – The Warhound Titan, now in plastic",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "sagar-manthan-launch",
+   "title": "China's research vessel sets sail for Central Indian Ocean expedition",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "robot-ship-trials",
+   "title": "Orpheus Ocean’s robot sub samples seabed at U.S. Navy sea trial",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "none",
+   "title": "The 737 MAX Sub-Variant Boeing Developed Because Airlines' Niche Needs Were So Important",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "us-submarine-maintenance",
+   "title": "How Christmas is celebrated on a Barrow-built nuclear submarine",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "ship-launches-2026",
+   "title": "Indian Navy receives ‘Sanshodhak’, completes four-ship survey vessel project",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "brazil-submarine-trials",
+   "title": "Brazil’s New Almirante Karam Attack Submarine Completes First Submerged Sea Trial",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "none",
+   "title": "THEOPHILUS SUNDAY – Earthen Vessel",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "none",
+   "title": "Kulti mine disaster: Significant progress made in installing pumps to flush out accumulated water",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "none",
+   "title": "Walkers too fat to fit through stiles in Yorkshire Dales",
    "us": false
   }
  ],
