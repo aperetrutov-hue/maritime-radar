@@ -1,5 +1,5 @@
 {
- "ai_calls": 124,
+ "ai_calls": 125,
  "alerts": [],
  "blocked": [
   {
@@ -635,6 +635,41 @@
    "score": 10,
    "story": "highway-accident",
    "title": "Video | New CCTV Footage Of Delhi Bus Horror Surfaces. Driver Sent To Jail For 2 Weeks",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "jindo-tanker-collision",
+   "title": "[Photo] Cargo Ship Collision Off Jindo... Oil Spill",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "jindo-tanker-collision",
+   "title": "Vessel collision off Jindo coast; bunker-C oil slick spreads 500–600m",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "highway-accident",
+   "title": "Two-vehicle crash at Lancaster and Devonshire, Salem OR",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "india-mine-blast",
+   "title": "Technical issues delay water removal at Bengal mine disaster site",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "lobster-smuggling-fine",
+   "title": "Cockfighting birds seized in RM170,000 smuggling bust off Sabah coast",
    "us": false
   }
  ],
