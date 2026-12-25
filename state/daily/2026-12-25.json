@@ -1,5 +1,5 @@
 {
- "ai_calls": 257,
+ "ai_calls": 258,
  "alerts": [],
  "blocked": [
   {
@@ -1351,6 +1351,20 @@
    "score": 40,
    "story": "china-coast-guard-rescue",
    "title": "Indian Coast Guard Rushes Mid-Sea Medical Aid to Injured Fishing Boat Crew",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "local-medical-emergency",
+   "title": "Quick Hits: NM Explosion, Marysville fire, Bellevue elevator rescue",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "orca-tracking-study",
+   "title": "Washington Post. . A group was left stunned after they encountered a pod of orcas swimming in shallow waters northeast of Auckland.\n\n“The orca was so close it seemed like it was looking into my soul,” said Cody who witnessed the three orcas. “It was such a beautiful, once in a lifetime sighting, and I will never forget this amazing experience.”",
    "us": false
   }
  ],
