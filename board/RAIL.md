@@ -1,4 +1,4 @@
-# News board — Sat 26 Dec 00:51 Vilnius
+# News board — Sat 26 Dec 01:20 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -17,7 +17,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 3 outlets · first report 27 h ago · YT best: FOX 13 Tampa Bay 132K in 43.6h · [news](https://news.google.com/rss/articles/CBMihAJBVV95cUxQX0pfNDE4bmw0YlZRYmhyOVBvaHQxRzZQMndiaGk2QjV2aTl6ZkkwYmVCSlNPdnFFQkhBQVlIM2U4WTVldjVfLWVQME1tZUlob2x3ZzNnQ2VlbGpPeWptbE9vWGhiRHdFa0Y2VzBaWXJDWEtrSnJsYnhSM0ZzU281dnAyd1E0YmpITlp4dzhGdkxmWmdUZ3FydXctR1otbVJpMHhKVzQ5Y2xvVS04b2MxLVZlQW1MWjAtbXk0NWpxMGJOcElaNDFZeHNtWFBWV19NR2poOXNsRThybHpZMU9Eb2VfYlhjV2hWY0JRN183QTVUV3g2OUJNQUpnZTl4TkpwQ29VWA?oc=5)
 - **54** 🇺🇸 📹 **Fort Pierce train crash** — An investigation is underway following a fatal collision between a Brightline train and a pedestrian in Fort Pierce.
   - Angle: Investigation underway after fatal Brightline train-pedestrian crash in Fort Pierce · Show: scene footage · Next: investigation report
-  - 3 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPOF84N1ZGREJQYWdub1I0OVdCN2ZlSllGTmgxdkdkdHJaSUVPal9NUGtMdTM5T3ZXV2VlcUo1NjJHNjI3TXBwM1ZQQUJvdThDU2JoeUtUc3Z6Y3lsQnBROEdhUF92ejBReF9oZ0N6cnhFWnhMYURjcnhHRlRHcG91X0s3aHcyamg0UWdZOWc1LVByOVhBel9TNDV3ZVFjUlJQcncxWXFuQlp3MVNraUZ3UUVleTZsWF9ySW5NcGJXRGo5NVAydHNORE91M3ROajhWMnVWZnRuSjJJTHRZZDhiYmJrWF9TSFRa?oc=5)
+  - 3 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPOF84N1ZGREJQYWdub1I0OVdCN2ZlSllGTmgxdkdkdHJaSUVPal9NUGtMdTM5T3ZXV2VlcUo1NjJHNjI3TXBwM1ZQQUJvdThDU2JoeUtUc3Z6Y3lsQnBROEdhUF92ejBReF9oZ0N6cnhFWnhMYURjcnhHRlRHcG91X0s3aHcyamg0UWdZOWc1LVByOVhBel9TNDV3ZVFjUlJQcncxWXFuQlp3MVNraUZ3UUVleTZsWF9ySW5NcGJXRGo5NVAydHNORE91M3ROajhWMnVWZnRuSjJJTHRZZDhiYmJrWF9TSFRa?oc=5)
 - **51** 🎥 **Lagos train-bus collision** — A train collided with an empty BRT bus at the Ilupeju Bypass in Lagos on Christmas morning.
   - Angle: Train Rams Into BRT Bus at Lagos Crossing on Christmas Morning · Show: crash scene photos
   - 8 outlets · first report 15 h ago · [news](https://news.google.com/rss/articles/CBMiqAFBVV95cUxORFZ0ZXBsNzRZMElNSGM1cmQ2d0FjdXhUZDF5TGlkZFdKZU5aMXhMd0ZIZ29vclRyd0ZLZ1p1ZWQtS3F2cjA5enNYa283T2ktSXBmUXVTa0UyNkttLVJSSFZMdkRyQU9Jdkx3Zi0yQWFzRmRNV0tIRy12X1hmc2d4NzZ3b0puYUE3dEpUd0lMUXJaZjdzV3dNRFJmV1l1clJJT0MzanpXSTI?oc=5)
@@ -41,7 +41,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 3 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWUdRM2lrQ1M2SkZ3Xy15Vjd1OGJPYXBIbVNMdzQxaWM3ZmxsUFFBa1N1Vmc0NUY5dXAxb1h3V2Zid2ZYSGItT2JyTHR4dnYtXzZPcjNzYUYtNndNN2lvcHJJaGs1Nm5QN0tkSGk0aTRoWnFZNXNUcFE1OU1pb0xTS25mOEVSYTVOUE1Zc05jdVpnb3dkczA4eDFoVVk4bm5rdDN1Nll5VEpqN1F5Nkl2cTI4LVA3Q3NmNjJDeFhqbEtpX3NaUzFCZdIB1gFBVV95cUxNaGNFcWNiQjhiZ3ZKY0FSc01pcW1LdG5yTmdNNC1BaGtubnlDeXB1QThvME5aMlk0eGR5a3EzNkNMX1VGS3dRSEppeHFDLTBweXNSeWRiMXJrNmtRdXo0M3dSczJsXzZ5bDlScGdRd29pcFltdGZBdTZSZXFHa3ZIdXpzMVE5Z1RUeWVKMkZxQndzMFk1OVZDSmtZVUMxQmVhemV0YWVvVHdFZkpYTEhBSnBMTzRnd3VqSHFvNkUxNjd3RlU3eDZkVmpOR05aV2hqRFRjR2hn?oc=5)
 - **45** 📹 **Natore train derailment** — Two trains derailed at the same spot in Natore, Bangladesh, within 13 hours, halting rail services.
   - Angle: Double Train Derailment in Natore Disrupts Northern Bangladesh Rail Links · Show: derailment site photos · Next: Sabotage investigation results
-  - 16 outlets · first report 43 h ago · [news](https://news.google.com/rss/articles/CBMiVEFVX3lxTE0ybld3TExkZGpBZnpXcXZpUnRMY19YeXlUWENFN1hXSDBzaGVOdk45aF9zTGRqcHo2RWhENy1sNXFpR1JKUFRfbUZtckdpNmkwYkt3SQ?oc=5)
+  - 16 outlets · first report 44 h ago · [news](https://news.google.com/rss/articles/CBMiVEFVX3lxTE0ybld3TExkZGpBZnpXcXZpUnRMY19YeXlUWENFN1hXSDBzaGVOdk45aF9zTGRqcHo2RWhENy1sNXFpR1JKUFRfbUZtckdpNmkwYkt3SQ?oc=5)
 - **43** 🇺🇸 **Brightline train crash** — A pedestrian was killed in a collision with a Brightline train in Fort Pierce.
   - Angle: Fatal Brightline train crash in Fort Pierce under investigation · Show: scene photos · Next: NTSB preliminary report
   - 3 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPOF84N1ZGREJQYWdub1I0OVdCN2ZlSllGTmgxdkdkdHJaSUVPal9NUGtMdTM5T3ZXV2VlcUo1NjJHNjI3TXBwM1ZQQUJvdThDU2JoeUtUc3Z6Y3lsQnBROEdhUF92ejBReF9oZ0N6cnhFWnhMYURjcnhHRlRHcG91X0s3aHcyamg0UWdZOWc1LVByOVhBel9TNDV3ZVFjUlJQcncxWXFuQlp3MVNraUZ3UUVleTZsWF9ySW5NcGJXRGo5NVAydHNORE91M3ROajhWMnVWZnRuSjJJTHRZZDhiYmJrWF9TSFRa?oc=5)

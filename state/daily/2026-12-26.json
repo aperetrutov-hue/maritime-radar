@@ -1,5 +1,5 @@
 {
- "ai_calls": 11,
+ "ai_calls": 16,
  "alerts": [],
  "blocked": [
   {
@@ -11,6 +11,11 @@
    "conf": 95,
    "reason": "Projectile strike on a commercial vessel in a conflict-prone region.",
    "title": "Two Indian Seafarers Missing After Projectile Strikes Oil Tanker Off Oman Coast"
+  },
+  {
+   "conf": 85,
+   "reason": "Attacks on commercial vessels in a high-tension maritime region.",
+   "title": "Multiple casualties feared after two tankers hit in Oman anchorage"
   }
  ],
  "items": [
@@ -34,6 +39,20 @@
    "story": "california-migrant-boat-landing",
    "title": "Exclusive | Chaotic oment illegal migrants seen fleeing boat after washing ashore in wealthy California enclave",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "yt-cruise-ship-christmas-day",
+   "title": "Royal Caribbean Cancels Symphony of the Seas’ Christmas Day Visit to Cozumel",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "china-deep-submersible-tests",
+   "title": "China launches deep-sea expedition in Indian Ocean",
+   "us": false
   }
  ],
  "morning_sent": false,

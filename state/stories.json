@@ -4641,15 +4641,15 @@
   "eff": 45,
   "first_seen": "2026-12-21T10:37:21+00:00",
   "headlines": [
-   "Inside Matsya-6000 | India built it to dive 6 km. When will a crew go down?",
    "Deep Sea Chronicles: Matsya 6000 en route to crewed underwater trial",
    "China launches expedition to study deep-sea habitats in Indian Ocean",
    "China's 101st Ocean Expedition sets sail to explore 'crossroads' of marine migration in Indian Ocean",
    "China launches expedition to study little-explored deep-sea habitats in Indian Ocean",
-   "Shenhai Yihao sails for Indian Ocean deep-sea mission"
+   "Shenhai Yihao sails for Indian Ocean deep-sea mission",
+   "China launches deep-sea expedition in Indian Ocean"
   ],
   "hot": null,
-  "last_seen": "2026-12-25T22:31:37+00:00",
+  "last_seen": "2026-12-25T23:20:15+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxONjZ4WVZ4MXVhYkNCZm9kMXAtSlo0c09JYU4wWENiakduNm1BRTNWV0FCcEhqS1V3UVgzM3VlazVpamxoOUVmMGx0aHZrc0hNaGFmSGY3VFNXYl9hb3AwRGRXendEWWpqYnZzTXVtWEJjeGYwT2J3cnhuUFBQWnE5aQ?oc=5",
    "published": "2026-12-25T20:56:00+00:00",
@@ -4695,7 +4695,8 @@
    "DT Next",
    "China Daily Global Edition",
    "United News of Bangladesh",
-   "Ecns.cn"
+   "Ecns.cn",
+   "香港電台新聞網"
   ],
   "title": "Inside Matsya-6000 | India built it to dive 6 km. When will a crew go down?",
   "topic": "China deep submersible dive tests",
@@ -26348,35 +26349,34 @@
   "first_seen": "2026-12-25T03:50:32+00:00",
   "headlines": [
    "Surfing Santa spreads holiday cheer in SoCal",
-   "St. Kitts welcomes four cruise ships on Christmas Eve amid busy holiday season"
+   "St. Kitts welcomes four cruise ships on Christmas Eve amid busy holiday season",
+   "Royal Caribbean Cancels Symphony of the Seas’ Christmas Day Visit to Cozumel"
   ],
   "hot": null,
   "kind": "evergreen",
-  "last_seen": "2026-12-25T08:42:01+00:00",
+  "last_seen": "2026-12-25T23:20:15+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMl9IVTVUdXlzYlRiaWJuUFNIcVRHNVdXMjVsV0RJTEFzMGoxTUJBTEc3X3lIRmU5bHJpal90TF9VVGQ4QVp2cHJ5SUhOamViV3g5dHFoM1B5bHc5NXhJQmQzeklGUmpobXllYVpicm9SSTJSZWtiVDZRdDZEanVPZ0dWcnRNeGNHRUNPRFc4bFZYSlVWZlo2VkxyOHo4c1pmc0JIeDZaVGxxUUhpZkp6akpma2RVZw?oc=5",
-   "published": "2026-12-25T08:11:45+00:00",
-   "title": "St. Kitts welcomes four cruise ships on Christmas Eve amid busy holiday season"
+   "link": "https://www.cruisehive.com/royal-caribbean-cancels-symphony-of-the-seas-christmas-day-visit-to-cozumel/228895",
+   "published": "2026-12-25T22:58:56+00:00",
+   "title": "Royal Caribbean Cancels Symphony of the Seas’ Christmas Day Visit to Cozumel"
   },
   "link": "https://youtu.be/tvkFqHl82LE",
-  "names": [],
+  "names": [
+   "Symphony of the Seas"
+  ],
   "one_line": "This video explains the typical activities and atmosphere on a cruise ship during Christmas Day.",
   "recent": [
    {
-    "published": "2026-12-24T22:41:24+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   },
-   {
-    "published": "2026-12-25T08:11:45+00:00",
-    "source": "WIC News",
-    "trade": false
+    "published": "2026-12-25T22:58:56+00:00",
+    "source": "Cruise Hive",
+    "trade": true
    }
   ],
   "score": 49,
   "sources": [
    "NewsBreak: Local News & Alerts",
-   "WIC News"
+   "WIC News",
+   "Cruise Hive"
   ],
   "title": "What ACTUALLY Happens on a Cruise Ship on Christmas Day",
   "topic": "Cruise ship Christmas day",
