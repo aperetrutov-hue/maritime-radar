@@ -1,11 +1,16 @@
 {
- "ai_calls": 6,
+ "ai_calls": 7,
  "alerts": [],
  "blocked": [
   {
    "conf": 85,
    "reason": "Naval movements in a sensitive geopolitical zone involving US military officials.",
    "title": "High-Ranking U.S. Military Officials Board Warship Spotted Near Cuba"
+  },
+  {
+   "conf": 95,
+   "reason": "Projectile strike on a commercial vessel in a conflict-prone region.",
+   "title": "Two Indian Seafarers Missing After Projectile Strikes Oil Tanker Off Oman Coast"
   }
  ],
  "items": [
@@ -15,6 +20,20 @@
    "story": "china-deep-submersible-tests",
    "title": "Shenhai Yihao sails for Indian Ocean deep-sea mission",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "local-gas-leak",
+   "title": "Tumwater house fire causes issues for fire crews",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "california-migrant-boat-landing",
+   "title": "Exclusive | Chaotic oment illegal migrants seen fleeing boat after washing ashore in wealthy California enclave",
+   "us": true
   }
  ],
  "morning_sent": false,
