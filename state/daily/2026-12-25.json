@@ -1,5 +1,5 @@
 {
- "ai_calls": 171,
+ "ai_calls": 172,
  "alerts": [],
  "blocked": [
   {
@@ -879,6 +879,41 @@
    "score": 20,
    "story": "highway-accident",
    "title": "Shaftsbury, VT Crash: Driver Hurt in Route 7A Tanker Collision",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "jindo-tanker-collision",
+   "title": "Vessel in Jindo Offshore Oil Spill Arrives at Mokpo Port, Coast Guard Works to Seal Breach",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "bc-ferries-weather-cancellations",
+   "title": "Seven Seas Explorer Changes Itinerary Due to Weather Conditions",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 70,
+   "story": "jindo-tanker-collision",
+   "title": "South Korea Battles Oil Spill After Tanker Collision In Rough Seas",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "cancun-road-crash",
+   "title": "Tourist dies in horrific two vehicle crash shortly after leaving Cancun International Airport",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "new-york-harbor-boat-capsizing",
+   "title": "Boat captain pleads guilty in deadly NY Harbor capsizing",
    "us": true
   }
  ],
