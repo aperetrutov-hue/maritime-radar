@@ -1,5 +1,5 @@
 {
- "ai_calls": 256,
+ "ai_calls": 257,
  "alerts": [],
  "blocked": [
   {
@@ -136,6 +136,16 @@
    "conf": 85,
    "reason": "Attacks on commercial shipping in the Middle East are frequently linked to regional conflict and maritime security threats.",
    "title": "Two Seafarers Missing After Tanker Attack Off Oman"
+  },
+  {
+   "conf": 70,
+   "reason": "Naval movements in a sensitive geopolitical zone often linked to regional tensions.",
+   "title": "U.S. Warship with Military Helicopters Spotted Off Cuba's Northern Coast"
+  },
+  {
+   "conf": 70,
+   "reason": "Follow-up to naval movements in a sensitive geopolitical zone.",
+   "title": "Three high-ranking U.S. military officials visited the warship spotted off the coast of Cuba"
   }
  ],
  "items": [
@@ -1307,6 +1317,41 @@
    "story": "local-traffic-stop",
    "title": "A Virginia Woman Says a Cop Calling Himself ‘FBI’ Stopped Her Over the Left Lane, Then Pulled Up a Map of Where Her Plate Had Been",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "robot-ship-trials",
+   "title": "U.S. Marine Corps says new semi-submersible autonomous vessel built to resupply troops across Pacific",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "titanic-historical-reference",
+   "title": "From the Titanic to ancient tablets, author explores Toledo’s hidden history",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 0,
+   "story": "i-95-crash",
+   "title": "WSP trooper injured after suspected impaired driver crashes into patrol car on I-5",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 0,
+   "story": "i-95-crash",
+   "title": "Semi-truck driver hit by car while removing tire chains on I-90 dies from injuries",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 40,
+   "story": "china-coast-guard-rescue",
+   "title": "Indian Coast Guard Rushes Mid-Sea Medical Aid to Injured Fishing Boat Crew",
+   "us": false
   }
  ],
  "morning_sent": true,
