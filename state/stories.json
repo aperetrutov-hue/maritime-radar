@@ -14897,24 +14897,25 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-24T23:16:45+00:00",
-  "brk_score": 65,
+  "brk_at": "2026-12-25T00:13:20+00:00",
+  "brk_score": 75,
   "checked_old": null,
   "first_seen": "2026-12-24T22:37:30+00:00",
   "headlines": [
    "Chemical Tankers Collide Off Jindo Waters, No Casualties Reported",
-   "South Korean President Lee Orders All-Out Marine Pollution Effort After Jindo Collision"
+   "South Korean President Lee Orders All-Out Marine Pollution Effort After Jindo Collision",
+   "President Lee on Ship Collision off Jindo: \"Mobilize All Available Resources to Prevent Marine Pollution\""
   ],
   "hot": null,
-  "last_seen": "2026-12-24T23:16:45+00:00",
+  "last_seen": "2026-12-25T00:13:20+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAxTDlWYVk5aHpiaGQ3TjNsYkRoc1pzZlk4aE5YcmNIWEtTUWlPaFZ2ZFZSTmNJNGRodkdGaXhNOU8tOHhjalRqNDgwbzYxVEEyRU92b2JkVHI?oc=5",
-   "published": "2026-12-24T22:17:45+00:00",
-   "title": "South Korean President Lee Orders All-Out Marine Pollution Effort After Jindo Collision"
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE93bE1kTVQ1Rkh2a3RFTlVKWFZ3VWlHQTAwTjAtcDQwV3hVRGNub3JrNENkallURnFGeklCZGlYVDFPbDA2Tzg1ejhIUFdfc3FoWEJvcDB3TDhoZW83Ml83bTVmWFk?oc=5",
+   "published": "2026-12-25T00:01:32+00:00",
+   "title": "President Lee on Ship Collision off Jindo: \"Mobilize All Available Resources to Prevent Marine Pollution\""
   },
-  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAxTDlWYVk5aHpiaGQ3TjNsYkRoc1pzZlk4aE5YcmNIWEtTUWlPaFZ2ZFZSTmNJNGRodkdGaXhNOU8tOHhjalRqNDgwbzYxVEEyRU92b2JkVHI?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE93bE1kTVQ1Rkh2a3RFTlVKWFZ3VWlHQTAwTjAtcDQwV3hVRGNub3JrNENkallURnFGeklCZGlYVDFPbDA2Tzg1ejhIUFdfc3FoWEJvcDB3TDhoZW83Ml83bTVmWFk?oc=5",
   "names": [],
-  "one_line": "The South Korean President has ordered an emergency response to manage oil spill risks following a tanker collision near Jindo.",
+  "one_line": "The President of South Korea has ordered a full response to a chemical tanker collision off Jindo to prevent environmental damage.",
   "recent": [
    {
     "published": "2026-12-24T22:13:02+00:00",
@@ -14925,14 +14926,20 @@
     "published": "2026-12-24T22:17:45+00:00",
     "source": "파이낸셜뉴스",
     "trade": false
+   },
+   {
+    "published": "2026-12-25T00:01:32+00:00",
+    "source": "아시아경제",
+    "trade": false
    }
   ],
-  "score": 65,
+  "score": 75,
   "sources": [
    "news.sbs.co.kr",
-   "파이낸셜뉴스"
+   "파이낸셜뉴스",
+   "아시아경제"
   ],
-  "title": "South Korean President Lee Orders All-Out Marine Pollution Effort After Jindo Collision",
+  "title": "President Lee on Ship Collision off Jindo: \"Mobilize All Available Resources to Prevent Marine Pollution\"",
   "topic": "Chemical tanker collision",
   "us": false
  },

@@ -1,5 +1,5 @@
 {
- "ai_calls": 20,
+ "ai_calls": 21,
  "alerts": [],
  "blocked": [
   {
@@ -127,6 +127,13 @@
    "story": "highway-accident",
    "title": "3-vehcile crash involving tanker truck on Hwy 46 in SLO County, one airlifted to hospital",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "jindo-tanker-collision",
+   "title": "President Lee on Ship Collision off Jindo: \"Mobilize All Available Resources to Prevent Marine Pollution\"",
+   "us": false
   }
  ],
  "morning_sent": false,
