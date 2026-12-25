@@ -1,5 +1,5 @@
 {
- "ai_calls": 126,
+ "ai_calls": 127,
  "alerts": [],
  "blocked": [
   {
@@ -46,6 +46,11 @@
    "conf": 80,
    "reason": "Discusses sanctions and strategic cooperation in a geopolitical conflict context.",
    "title": "Qalibaf calls for expanded Iran-China strategic cooperation; Pezeshkian: Diplomacy cannot succeed without ending threats and sanctions"
+  },
+  {
+   "conf": 100,
+   "reason": "The story discusses the impact of Red Sea attacks on shipping logistics.",
+   "title": "Red Sea attack lifts container futures, but oversupply still clouds 2027 outlook"
   }
  ],
  "items": [
@@ -670,6 +675,34 @@
    "score": 30,
    "story": "lobster-smuggling-fine",
    "title": "Cockfighting birds seized in RM170,000 smuggling bust off Sabah coast",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "seoul-ship-collision-spill",
+   "title": "Bunker Spill Reported After Two Vessels Collide Off South Korea",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 40,
+   "story": "bc-ferries-weather-cancellations",
+   "title": "Strong winds hit Jeju... 67 flights cancelled and ferry operations disrupted",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "china-deep-submersible-tests",
+   "title": "China launches expedition to study deep-sea habitats in Indian Ocean",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "seoul-ship-collision-spill",
+   "title": "South Korea battles oil spill after tankers collide",
    "us": false
   }
  ],
