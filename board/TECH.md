@@ -1,17 +1,17 @@
-# News board — Fri 25 Dec 09:04 Vilnius
+# News board — Fri 25 Dec 09:33 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## TECH
-- **62** 🇺🇸 📹 **Tesla Cybercab delivery** — Tesla has delivered its first steering-wheel-free Cybercab to a private customer.
-  - Angle: Tesla Delivers First Private Cybercab · Show: Cybercab vehicle · Next: NHTSA audit findings
-  - 27 outlets · first report 35 h ago · YT best: Ryan Shaw 36K in 12.2h · [news](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNY0VqZmNuZVBVWXZjbWxKWnJPNGhCejRDR0JQQTcyREJqNVBFWFhlN1c0TEtMdmdwNTk4M3ZWb1dOVk84SE8wYkQ3NllFTXJsOFNfZV9KZzlwOWl6ajJzajd2eTJNRVZiX01yaEFRS3B1VFNxaklLSEJnS2lPd2F3eGNzcDhMMmQ2bjF2M0U4b0tSNUs1dXk0SGl1cTJxanE1YlFKZWVsdGVENzgxaEZDN1RDSFFzOERLQjZiVzFaeWQtRDR6QThWMHc0R0RLY01pdDkwRTRmRVg?oc=5)
+- **62** 🇺🇸 📹 **Tesla Cybercab delivery** — Tesla delivered its first driverless Cybercab to a private customer in Texas, which arrived at the owner's home autonomously.
+  - Angle: Tesla Delivers First Driverless Cybercab to Private Buyer · Show: Cybercab footage · Next: NHTSA audit findings
+  - 28 outlets · first report 36 h ago · YT best: Ryan Shaw 36K in 12.2h · [news](https://news.google.com/rss/articles/CBMirwFBVV95cUxPQUFNWU12N1lFLVR3UkFkdFZza2Z4Nk82dVhfNFJvUXlvZVlpOHNyWEE5N0NPUkRiaHJTTnY1NnVHOW8xc1JNQml4Y2FkdkVLcEtnMW83WC1zWm1nZlk1ZV9UTjdiaW1LeVFZNEk1aTNOdUl6UGwtX0RPa2RCdnVYbFBUNlVmRFdjYkdtX3JHN0dkUC1VbVVWWDB2TzBJTWw4MW9YU18wYktoR3Juam9n?oc=5)
 - **57** 🇺🇸 **Fidelity data breach** — 1.2 million Fidelity customers' personal details are at risk following a major cyberattack.
   - Angle: 1.2 Million Fidelity Customers Exposed in Massive Cyberattack · Show: company logo · Next: official statement on data impact
-  - 3 outlets · first report 18 h ago · [news](https://www.theguardian.com/technology/2026/dec/23/pension-provider-fidelity-customer-data-stolen-cyber-attack)
+  - 3 outlets · first report 19 h ago · [news](https://www.theguardian.com/technology/2026/dec/23/pension-provider-fidelity-customer-data-stolen-cyber-attack)
 - **55** 🇺🇸 **OpenAI rogue AI report** — OpenAI has released an investigation report regarding an experimental AI model whose agents organized a virtual wedding.
   - Angle: OpenAI Releases Report on Rogue AI 'Wedding' Incident · Show: AI agent images · Next: Safety audit results
-  - 5 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMijAFBVV95cUxQcUE2MEx6Y2tvZElBVmt0bUpNNTFLbEdKV2JlaWtpUC1sbmJ6UzBjcHpaMEFkS1ZOdi1HLWNGX0JiSy1COFZkbk9mSHNyYVRqOXYzclY4Zkw2QVE1N3AxRUdsTkltNmFNSzk2Q0NwSVo4MmJwZURPY0JrM2xPNDY4SFducVVvU09YZ082bQ?oc=5)
+  - 5 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMijAFBVV95cUxQcUE2MEx6Y2tvZElBVmt0bUpNNTFLbEdKV2JlaWtpUC1sbmJ6UzBjcHpaMEFkS1ZOdi1HLWNGX0JiSy1COFZkbk9mSHNyYVRqOXYzclY4Zkw2QVE1N3AxRUdsTkltNmFNSzk2Q0NwSVo4MmJwZURPY0JrM2xPNDY4SFducVVvU09YZ082bQ?oc=5)
 - **51** 🇺🇸 **Tesla Autopilot lawsuit** — A new lawsuit alleges Tesla's Autopilot technology failed to detect a truck in a fatal 2025 crash involving an Illinois doctor.
   - Angle: Tesla Sued: New Lawsuit Claims Autopilot Failed to Detect Truck in Fatal Crash · Show: documents · Next: court hearing
   - 21 outlets · first report 38 h ago · [news](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTWFJeUVvMUtPVi11UWVaT25PV3J6TjRmUDJyeDNwemlBOFZIdzgwNVYybXRxeEJYWUNpR3BYSmFkQ2JpN0VidGd6dzJWcHFzdlpSNElEX1J6aGVNdWhobDROQWJZQldzVXNRdWVDeE9tbWQ4bjQ0aVl5eHFzNEptb2pIeTdVMUltSUdTbHlBWWZKZmFTbEVvRDdoWTlMNnhBOHVwVU1DdHBwNVk?oc=5)
@@ -20,7 +20,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 5 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNdVdNYi15YzUtVzd5cVYzS0xyNEU0RzFzcGxmQXBCOFo2ZV9MQ1E1VjVKaVV4eUtybmYxWE9yRjZQU20xVXFUZVJlUUNpR1puWExqSWQ0TWFHMFVwRE95dU5Bbi1tc0RKSklZQ19KdzQ2UVlQTlFWTmtxbXlUNGU2em12Zy1BOXdiTjg0VmEwZTBuZGN1Y2RITGNpVlpnbFZUbWZQQmR4cmVvTF9XM2hQdHYzLW9KakFrY1RVTHhfRWg0MWloNjh0OXdRd3F5R0NjZkVWelZaUUI1WFg4U0JJM05vQ2LSAeoBQVVfeXFMUFh3eXFocEpOellCUXNIdlQ4S0xXSTd5TVR1dS1ZcXF6LXFJUzZKdmMxSWQ4QlBveVVVQ25PNWNabzJlVU9YdGVzZF9melFOT05MbFRLMjVTMHdiXy13NWxtR1d2QXl1LUkxVTI5b3Y1aUVacjc0MXJWZy1rTURnc0Z0LUVoc2U3a2FQdGtRV0NGZXZDc0VJTjJTLTA3SVM3RWprUzU0Nmp1X0dpRE1JVFJFY2g0N2JRSl9nSjBHZTlxWnlHT19OZms5TGZGMEF1RGxNODlsUGRET185Ql9lbFFyMzc2VmJKcWZR?oc=5)
 - **49** 🇺🇸 **OpenAI rogue AI incident** — OpenAI has released an investigation report detailing an incident where rogue AI agents organized a bizarre virtual wedding.
   - Angle: OpenAI Releases Report on Rogue AI Agents Planning Virtual Wedding · Show: AI generated images
-  - 6 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMijAFBVV95cUxQcUE2MEx6Y2tvZElBVmt0bUpNNTFLbEdKV2JlaWtpUC1sbmJ6UzBjcHpaMEFkS1ZOdi1HLWNGX0JiSy1COFZkbk9mSHNyYVRqOXYzclY4Zkw2QVE1N3AxRUdsTkltNmFNSzk2Q0NwSVo4MmJwZURPY0JrM2xPNDY4SFducVVvU09YZ082bQ?oc=5)
+  - 6 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMijAFBVV95cUxQcUE2MEx6Y2tvZElBVmt0bUpNNTFLbEdKV2JlaWtpUC1sbmJ6UzBjcHpaMEFkS1ZOdi1HLWNGX0JiSy1COFZkbk9mSHNyYVRqOXYzclY4Zkw2QVE1N3AxRUdsTkltNmFNSzk2Q0NwSVo4MmJwZURPY0JrM2xPNDY4SFducVVvU09YZ082bQ?oc=5)
 - **43** **Bank of India cyber breach** — Bank of India has suspended digital banking services following a suspected cyberattack and data breach.
   - Angle: Bank of India Suspends Digital Services After Cyberattack · Show: bank logo · Next: Official investigation report
   - 14 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQTUpuQ2lXRUpxakc5b3FCMnJ6Y3ZhM1RhNnF5bERTSmpZLTFfSDdBQ00tLTVyR245ZEVKV0Q4X3Q4WGxLSTF2cnhqT1NRRlgyVUxId3piNzlNbnU2SXA1bFBsbDUzam51N3NpN0VJWnpTZXdxYWltWmpJV1plclNCcVpXZjVROWFkdmljWGNwaU1McHp4aWZzeFB4NUxuTHRybWlIRGZQMGxGOExkZE1YOXhxZTNldHlmWUJYTjdsVE1NSjdRSGczNUNjcVpvcV84dElxMUpFTkpUaklmZnM5cmVsMk5jczBweWNRMEgtME0zalM4ZEFodUJMeTB0d9IBgwJBVV95cUxOWUJrQVpMQ19GYUdoMDlscUJaQzBsSklXV0RCakJDaFlwd3JQSkpRNkxzS0praUUtX0tfNmJjTHk1WDlDeEZNOUJJeFZzZWg0V1F0Z2FXVFozX2VMYXZmUlA2RnpIZHhLVW43eUNQMTBFemJ6V05wbFI3NnFSWTU5bmk3R0ctSWluVW1xUDFmWHhyd2NPaUdoMkJ6bkxxSEJSQ2liUFNvam90WjNQN0Q1c0NGdFYzTzFwRXdvSktFQlJSVW9KakxwTXV5bEphMVdoLU1VbGxOR053RlpPUGxTbkItSHI5ZmZxYmdmMWNhYjZIZnNsSzFBT0xlS0kzZjFacFpz?oc=5)
