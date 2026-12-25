@@ -1,5 +1,5 @@
 {
- "ai_calls": 88,
+ "ai_calls": 89,
  "alerts": [],
  "blocked": [
   {
@@ -476,6 +476,20 @@
    "score": 75,
    "story": "jindo-tanker-collision",
    "title": "Cargo Ship Collision off Jindo Causes Oil Spill... Christmas Marred by Accidents",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "jindo-tanker-collision",
+   "title": "Two tankers collide off South Korea, causing oil spill",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 60,
+   "story": "jindo-tanker-collision",
+   "title": "Jindo Ship Collision Unlikely to Cause Large-Scale Oil Spill",
    "us": false
   }
  ],

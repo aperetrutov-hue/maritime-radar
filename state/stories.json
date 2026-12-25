@@ -14135,39 +14135,29 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-25T05:46:49+00:00",
+  "brk_at": "2026-12-25T05:56:31+00:00",
   "brk_score": 85,
   "checked_old": null,
   "first_seen": "2026-12-24T22:37:30+00:00",
   "headlines": [
-   "Two tankers collide off South Korea; coast guard battles rough seas to contain oil spill",
-   "No Large-Scale Marine Pollution Expected in Jindo Vessel Collision; Oil Spreading in Sheen Form",
    "Cargo ships collide in waters off Jindo",
    "Bunker C Oil Spills Off Jindo, Cleanup Hampered by 3-Meter Waves: 'Even Boarding Is Difficult'",
    "South Korea races to contain oil spill after tanker collision",
-   "Cargo Ship Collision off Jindo Causes Oil Spill... Christmas Marred by Accidents"
+   "Cargo Ship Collision off Jindo Causes Oil Spill... Christmas Marred by Accidents",
+   "Two tankers collide off South Korea, causing oil spill",
+   "Jindo Ship Collision Unlikely to Cause Large-Scale Oil Spill"
   ],
   "hot": "jindo-tanker-collision",
-  "last_seen": "2026-12-25T05:46:49+00:00",
+  "last_seen": "2026-12-25T05:56:31+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUE9vMjR6b3ZmQjRuSGNxQmJtNnNTN2V4QU9LWHpzczdtdWpWS1E1ei02VFJkMFRHRzJhS2VQdFRlWkFCUEh1WU1qRUt5NWJnZkNUOWl3dWpURVRRRzUyNXg1QVdiY3ZoNGRJdlNITGQ2Z1hYYldGeHlHQmU5RV9IQ0FQUlhNTXozcmc?oc=5",
-   "published": "2026-12-25T05:40:05+00:00",
-   "title": "South Korea races to contain oil spill after tanker collision"
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZ1N1WEpQWUFUbkZDUXBiaG41N0kwVnZMMkY4dGt1YTVHYVRxNGVmN1pnS1hleGdmQlpJc3BUNmJsQzJJRWlEaTVsam5yazJiRWNVck1sbXlGQUQxVU5QUUZGM3BCczF5ekc5cWFaelZIbTN5LTZ5dDdVZWJBcW9tbmdUcnRBa0tCQVFQQUxJNkZxVnBP?oc=5",
+   "published": "2026-12-25T05:53:26+00:00",
+   "title": "Two tankers collide off South Korea, causing oil spill"
   },
   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4zb0ZvMHJIUy1NY2xIUTg3aFV0M0t2RjJHaC1CWndhb0k4c29LZHpfOGl2YkVpTkoyeHNqTGJOa3RycDl2SE92YUctSzl4cVRWN2lZdUozdw?oc=5",
   "names": [],
   "one_line": "Two vessels collided off Jindo on Christmas morning, sparking concerns over a potential oil spill.",
   "recent": [
-   {
-    "published": "2026-12-24T23:24:26+00:00",
-    "source": "헤럴드경제",
-    "trade": false
-   },
-   {
-    "published": "2026-12-25T02:05:26+00:00",
-    "source": "news.sbs.co.kr",
-    "trade": false
-   },
    {
     "published": "2026-12-25T03:25:51+00:00",
     "source": "Reuters",
@@ -14257,6 +14247,16 @@
     "published": "2026-12-25T05:35:29+00:00",
     "source": "매일경제",
     "trade": false
+   },
+   {
+    "published": "2026-12-25T05:53:26+00:00",
+    "source": "Report.az",
+    "trade": false
+   },
+   {
+    "published": "2026-12-25T05:19:37+00:00",
+    "source": "Seoul Economic Daily",
+    "trade": false
    }
   ],
   "score": 85,
@@ -14278,7 +14278,9 @@
    "Yonhap News Agency",
    "뉴스1",
    "Latest news from Azerbaijan",
-   "매일경제"
+   "매일경제",
+   "Report.az",
+   "Seoul Economic Daily"
   ],
   "title": "Two vessels collide off Jindo on Christmas morning, raising oil spill fears",
   "topic": "Chemical tanker collision",
