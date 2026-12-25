@@ -6317,7 +6317,35 @@
   "what": "United Airlines pilots were forced to abort a landing in Las Vegas after crosswinds caused the aircraft's wing to tip dangerously close to the runway."
  },
  {
-  "alts": [],
+  "alts": [
+   [
+    "50",
+    "coal",
+    "continue",
+    "death",
+    "explosion",
+    "mine",
+    "operation",
+    "rescue",
+    "risen",
+    "toll",
+    "west"
+   ],
+   [
+    "50",
+    "coal",
+    "continue",
+    "death",
+    "explosion",
+    "mine",
+    "rescuer",
+    "rise",
+    "searching",
+    "survivor",
+    "toll",
+    "west"
+   ]
+  ],
   "at": "2026-12-23T08:51:22+00:00",
   "id": [
    "asansol",
@@ -6329,6 +6357,7 @@
   "niche": "ENG",
   "src": "followup",
   "tid": [
+   "asansol",
    "india"
   ],
   "tk": [
@@ -6732,6 +6761,40 @@
     "taxiway",
     "terminal",
     "went"
+   ],
+   [
+    "196",
+    "airport",
+    "international",
+    "minneapoli",
+    "paul",
+    "slid",
+    "snowstorm",
+    "taxiway"
+   ],
+   [
+    "200",
+    "airport",
+    "evacuation",
+    "forcing",
+    "international",
+    "minneapoli",
+    "nearly",
+    "passenger",
+    "paul",
+    "slipped",
+    "taxiway"
+   ],
+   [
+    "200",
+    "airport",
+    "international",
+    "minneapoli",
+    "nearly",
+    "passenger",
+    "paul",
+    "slid",
+    "taxiway"
    ]
   ],
   "at": "2026-12-24T23:16:45+00:00",
@@ -6790,5 +6853,35 @@
    "massive"
   ],
   "what": "US intelligence reports indicate Russia was behind the massive and deadly explosives factory blast in Serbia that damaged over 2,200 houses."
+ },
+ {
+  "alts": [],
+  "at": "2026-12-25T03:11:05+00:00",
+  "id": [
+   "china",
+   "chinas",
+   "province",
+   "shanxi"
+  ],
+  "key": "china-chemical-plant-explosion",
+  "kind": "event",
+  "niche": "DISASTER",
+  "src": "first",
+  "tid": [
+   "china"
+  ],
+  "tk": [
+   "1000",
+   "chemical",
+   "evacuation",
+   "explosion",
+   "five",
+   "left",
+   "missing",
+   "plant",
+   "resident",
+   "triggered"
+  ],
+  "what": "A chemical plant explosion in China's Shanxi Province has left five people missing and triggered the evacuation of over 1,000 residents."
  }
 ]
