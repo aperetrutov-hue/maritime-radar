@@ -1,5 +1,5 @@
 {
- "ai_calls": 61,
+ "ai_calls": 63,
  "alerts": [],
  "blocked": [
   {
@@ -297,6 +297,41 @@
    "score": 65,
    "story": "seoul-ship-collision-spill",
    "title": "Two tankers collide off S. Korean coast, spill fuel",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "jindo-tanker-collision",
+   "title": "South Korea battles oil spill in rough seas after tankers collide",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 80,
+   "story": "jindo-tanker-collision",
+   "title": "2 tankers collide off South Korea's southwestern coast",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "highway-accident",
+   "title": "Driver seriously injured in two-vehicle crash in Shaftsbury",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 40,
+   "story": "china-coast-guard-rescue",
+   "title": "ICGS Kamladevi rushes mid-sea medical aid to injured fishing boat crew",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "jindo-tanker-collision",
+   "title": "President Lee Orders All-Out Effort to Contain Pollution After Ship Collision Off Jindo",
    "us": false
   }
  ],

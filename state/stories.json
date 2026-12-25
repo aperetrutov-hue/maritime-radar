@@ -5332,7 +5332,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-25T02:12:20+00:00",
+  "brk_at": "2026-12-25T03:50:09+00:00",
   "brk_score": 55,
   "first_seen": "2026-12-24T15:27:59+00:00",
   "headlines": [
@@ -5340,29 +5340,22 @@
    "China rescues four Malaysian sailors from distressed yacht in South China Sea",
    "1st LD-Writethru: China rescues 4 Malaysian sailors in South China Sea",
    "China Coast Guard saves four Malaysian sailors after yacht suffers electrical failure",
-   "China Rescues Four Malaysian Sailors In South China Sea"
+   "China Rescues Four Malaysian Sailors In South China Sea",
+   "ICGS Kamladevi rushes mid-sea medical aid to injured fishing boat crew"
   ],
   "hot": null,
-  "last_seen": "2026-12-25T02:12:20+00:00",
+  "last_seen": "2026-12-25T03:50:09+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcWdUajhRS0IxY0c3cDNweU85Zk12V0RQOVVQQW5PelFhd0JHSDZmRVpNaDV0U1NnTmRLeWRRUkVEWVhlWGU1UUw1UzE0c21GQi1PSmprRlZrc0FzX1NpdXVyMWI5dERzSzVJb2lQeVBmRVZndl9tbGVyUXBjOFlWZ1lCWm14X2ZHeVRKV3BXRlZmWEdnNThtVTFFV0NSYkpmbkE?oc=5",
-   "published": "2026-12-25T02:00:24+00:00",
-   "title": "China Rescues Four Malaysian Sailors In South China Sea"
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQX1FHRm5WMm9obXJBQ0x2cy1JZDM4QVh6bzdFWUdXZTd0RzFCTDJ2Umc4dGI3Y3h1aUtWVkRuTk5iWGRjc1hKM1U0Z2wxZFZ3U3ZIcVJ2VEpkRGxSdVoyVWVVZ3ZDWHhtM3RRb0VzMjBIc3VBRHdJV05tS3BCZlVJU1FYa2dtLXp1aUVxcFo1V3pZd3puZFlGODMtRzF6bV91R1NGZy1FVEpEOTM0TDRMZ3NhM2d0Zlhtc0JnbHRJUTA3LXFHUWJjMDd2Z0cxRkJa?oc=5",
+   "published": "2026-12-25T03:24:00+00:00",
+   "title": "ICGS Kamladevi rushes mid-sea medical aid to injured fishing boat crew"
   },
   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNlpNOC1fbFBMMFZ2b0dPa1F5WjZyNDBYRVRvZkFVZ3IySFpIMUtsODJMMmFUSGM0b3huSFJ6WHFCVmpXZmZSZWdtcjVQUGl3Qy1IOGdUVU9PNERUM1F4Y25qYkZhUzVkX3FDSnFnRVdMSk1mRlBtZ0VTbW5Rc2FXWEtqS0JPbVY5WVpmem4yaVdXblh4eHM3RWZlY2VoUUVncFo1bmF3bXl6ODRVLVlUMlVQTWJ0d1NwRl8wTW1nRDZpRlNYR045Z0dB?oc=5",
-  "names": [],
+  "names": [
+   "ICGS Kamladevi"
+  ],
   "one_line": "The China Coast Guard rescued four Malaysian sailors near Huangyan Dao.",
   "recent": [
-   {
-    "published": "2026-12-24T14:23:03+00:00",
-    "source": "CGTN",
-    "trade": false
-   },
-   {
-    "published": "2026-12-24T15:47:56+00:00",
-    "source": "NST Online",
-    "trade": false
-   },
    {
     "published": "2026-12-25T00:56:52+00:00",
     "source": "Malay Mail",
@@ -5372,6 +5365,11 @@
     "published": "2026-12-25T02:00:24+00:00",
     "source": "BusinessToday Malaysia",
     "trade": false
+   },
+   {
+    "published": "2026-12-25T03:24:00+00:00",
+    "source": "ANI News",
+    "trade": false
    }
   ],
   "score": 55,
@@ -5380,7 +5378,8 @@
    "NST Online",
    "Malaysia Sun",
    "Malay Mail",
-   "BusinessToday Malaysia"
+   "BusinessToday Malaysia",
+   "ANI News"
   ],
   "title": "China Coast Guard rescues 4 Malaysian sailors in waters near Huangyan Dao",
   "topic": "Coast Guard rescue",
@@ -8418,40 +8417,6 @@
   ],
   "title": "Coast Guard Helicopter Lands on Castaway Cay to Evacuate Disney Guest",
   "topic": "Coast Guard medevac at Castaway Cay",
-  "us": true
- },
- "disney-cruise-line-fireworks-party": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -31,
-  "first_seen": "2026-12-18T03:39:51+00:00",
-  "headlines": [
-   "Disney Cruise Line Tests Elite New Option for Fireworks Viewing"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-18T03:39:51+00:00",
-  "latest": {
-   "link": "https://www.cruisehive.com/disney-cruise-line-tests-elite-new-option-for-fireworks-viewing/228442",
-   "published": "2026-12-18T03:15:27+00:00",
-   "title": "Disney Cruise Line Tests Elite New Option for Fireworks Viewing"
-  },
-  "link": "https://www.cruisehive.com/disney-cruise-line-tests-elite-new-option-for-fireworks-viewing/228442",
-  "names": [],
-  "one_line": "Disney Cruise Line tests a new premium dessert party option for fireworks viewing on its ships.",
-  "recent": [
-   {
-    "published": "2026-12-18T03:15:27+00:00",
-    "source": "Cruise Hive",
-    "trade": true
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "Cruise Hive"
-  ],
-  "title": "Disney Cruise Line Tests Elite New Option for Fireworks Viewing",
-  "topic": "Disney Cruise Line dessert party",
   "us": true
  },
  "disney-cruise-line-simulator-training": {
@@ -11804,24 +11769,24 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-24T23:55:46+00:00",
+  "brk_at": "2026-12-25T03:50:09+00:00",
   "brk_score": 45,
   "eff": 25,
   "first_seen": "2026-12-24T05:32:48+00:00",
   "headlines": [
-   "Delhi DTC bus crash CCTV footage: Police custody for Sanjay",
    "Driver dies when car goes off road, hits tree, troopers say",
    "Tow truck directed to semi on Dowdy Ferry service road, Dallas TX",
    "Traffic accident on eastbound I-20 near Engine 51, Dallas TX",
    "Vehicle rollover on I-5 near milepost 259, Salem OR",
-   "Car slams semi-truck head-on in major crash, closing SLO County highway overnight"
+   "Car slams semi-truck head-on in major crash, closing SLO County highway overnight",
+   "Driver seriously injured in two-vehicle crash in Shaftsbury"
   ],
   "hot": null,
-  "last_seen": "2026-12-25T02:51:55+00:00",
+  "last_seen": "2026-12-25T03:50:09+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdDRQYUE5OHkxODQtMUdzWDRqLVhLV3MwY3lKWW1PaFNkNUxKYVNCTTJJNHhZbjJ6aC1ieHZ0M3JZVkdTVlhXaDNwNERLMnBUZ09hMWdJcUtxZUl5cmpSalFqZVpNTkQ1Wng4S1FlTjRFQnlRbi13cEVyNTVGOUVIV0YzMjNFQW15UFdrc3NiTmJzdndnWmlHQ0xzYUFlR1ZvR2NvQmlHdkRSWURrZlNMVE9aZ0lheWc?oc=5",
-   "published": "2026-12-24T23:48:51+00:00",
-   "title": "3-vehcile crash involving tanker truck on Hwy 46 in SLO County, one airlifted to hospital"
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPblgzOUk0cktROVpzdmllRFIyZTcyc1lIcEpsbjBncWlveFlMZE1TUjNBQ2UydFVrb0dCck1VVkNxd3lJWDU3Q25QUlIzSGZDRzIyWG85UHE1ck44R3liOE5fOHVXbk05cGRfWTctOGdCYlNoZEdEZjh1OTNoblVjVl9lakZkZzBMUnpfOFo4T296Qm1vZ3ZzX0hxa3VrTTV3QVZvWG5B?oc=5",
+   "published": "2026-12-25T03:30:30+00:00",
+   "title": "Driver seriously injured in two-vehicle crash in Shaftsbury"
   },
   "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNdER0YWV4ZUJlZjVReTdVRW11a2dkV0c0RGNhaWI3dzdxYWdSU2s4bEVtUllVd0l4UFJLOEJMTXlPM1Y4Y1ZRMmVCUjlZZW51QVhjRzlEV1g3UUJWVVNLRkZBWk1Bdkl0QzJpemxyb19tbjAtaE9VU1VUd3JUU241dmhrb21BVVVjYWVETGcxbTFWNUMzNUtNUFNIbF8tVjNBejVIQVBaVkQ0STJERzFhNExLcWpvbnVWU0daY1c5NVZzZE1CWDdrNE5rX2NIMVZHa0VTNFd1MnltU1J5ZXd3eEpwTGVpQlhSaFUtNkxPamUzOW9tdC05WEV2M2c5VmVPU0xydTk5Tlk0S1lEUjc3RmFRMGFFRlRfekZZUzhBNXlXdGlfVGRjNjU2dUl0Y2hNc2J4dg?oc=5",
   "names": [
@@ -11830,13 +11795,13 @@
   "one_line": "A gas tanker truck erupted into flames following a collision on the Mathura-Gwalior highway.",
   "recent": [
    {
-    "published": "2026-12-24T15:44:28+00:00",
-    "source": "Riviera Maya News",
+    "published": "2026-12-24T23:48:51+00:00",
+    "source": "KMPH Fox 26",
     "trade": false
    },
    {
-    "published": "2026-12-24T23:48:51+00:00",
-    "source": "KMPH Fox 26",
+    "published": "2026-12-25T03:30:30+00:00",
+    "source": "Newport Dispatch",
     "trade": false
    }
   ],
@@ -11850,7 +11815,8 @@
    "KMPH Fox 26",
    "News24Online",
    "WYFF",
-   "San Luis Obispo Tribune"
+   "San Luis Obispo Tribune",
+   "Newport Dispatch"
   ],
   "title": "WATCH VIRAL VIDEO: Gas Tanker Erupts Into Massive Fire After Truck Crashes Into It on Mathura-Gwalior Highway, Two Drivers Injured as Flames Bring Traffic to a Halt!",
   "topic": "Highway accident",
@@ -12089,54 +12055,6 @@
   ],
   "title": "Ship that sank 146 years ago found intact",
   "topic": "Historic shipwreck found intact",
-  "us": true
- },
- "historic-shipwreck-discovery-jet-search": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": 9,
-  "first_seen": "2026-12-17T20:49:39+00:00",
-  "headlines": [
-   "150-year-old shipwreck discovered during search for downed Air Force jet",
-   "Long-lost shipwreck found during search for crashed Air Force jet",
-   "150-Year-Old Shipwreck Discovered in Lake Superior During Search for Jet"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-18T03:39:51+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQb19Cem1HUi1vLW51TTlfNHh5dTB6eEhseld4UGoyZjFZeVdJUXViRlRGc25tR2hwQ2lOaEFvQXR4bThPNlVyUXprLVFhWlBjem5XSWlqRWF1SU9vb0VpNzUzaXhCWUpfem81UHRNUE5zcTVyM0VxejU1bml0WXphLUNwM1Y2NllIVFZ1LU9kSzliNHpw?oc=5",
-   "published": "2026-12-18T03:01:43+00:00",
-   "title": "150-Year-Old Shipwreck Discovered in Lake Superior During Search for Jet"
-  },
-  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQb19Cem1HUi1vLW51TTlfNHh5dTB6eEhseld4UGoyZjFZeVdJUXViRlRGc25tR2hwQ2lOaEFvQXR4bThPNlVyUXprLVFhWlBjem5XSWlqRWF1SU9vb0VpNzUzaXhCWUpfem81UHRNUE5zcTVyM0VxejU1bml0WXphLUNwM1Y2NllIVFZ1LU9kSzliNHpw?oc=5",
-  "names": [],
-  "one_line": "A 150-year-old shipwreck is discovered in Lake Superior during a search for a missing jet.",
-  "recent": [
-   {
-    "published": "2026-12-17T20:44:00+00:00",
-    "source": "AL.com",
-    "trade": false
-   },
-   {
-    "published": "2026-12-17T21:02:00+00:00",
-    "source": "WPBF",
-    "trade": false
-   },
-   {
-    "published": "2026-12-18T03:01:43+00:00",
-    "source": "People.com",
-    "trade": false
-   }
-  ],
-  "score": 65,
-  "sources": [
-   "AL.com",
-   "WPBF",
-   "People.com"
-  ],
-  "title": "150-Year-Old Shipwreck Discovered in Lake Superior During Search for Jet",
-  "topic": "Historic shipwreck discovery",
   "us": true
  },
  "historic-shipwreck-oil-pollution": {
@@ -14401,24 +14319,24 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-25T02:12:20+00:00",
+  "brk_at": "2026-12-25T03:50:09+00:00",
   "brk_score": 85,
   "checked_old": null,
   "first_seen": "2026-12-24T22:37:30+00:00",
   "headlines": [
-   "President Lee on Ship Collision off Jindo: \"Mobilize All Available Resources to Prevent Marine Pollution\"",
-   "Lee orders all-out effort to contain pollution after Jindo ship collision",
-   "Two Cargo Ships Collide off Jindo, Bunker C Oil Spill Prompts Emergency Coast Guard Cleanup",
    "Tanker collision off Jindo spills oil, prompts level 3 response",
    "Two vessels collide off Jindo on Christmas morning, raising oil spill fears",
-   "President Lee on Ship Collision off Jindo: \"Prevent Spread of Pollution... Ensure Safety\""
+   "President Lee on Ship Collision off Jindo: \"Prevent Spread of Pollution... Ensure Safety\"",
+   "South Korea battles oil spill in rough seas after tankers collide",
+   "2 tankers collide off South Korea's southwestern coast",
+   "President Lee Orders All-Out Effort to Contain Pollution After Ship Collision Off Jindo"
   ],
   "hot": "jindo-tanker-collision",
-  "last_seen": "2026-12-25T02:12:20+00:00",
+  "last_seen": "2026-12-25T03:50:09+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9UYWdxNWMzSUZrS1pnOF9NOUU2T3VueDR3T0lvYXRRVkQ4cnRTekVBbWVxWDg1ZW1pc1RrdzB4bDB3eUo4QUZUMDdHTmExOFh0dU13bldaeE9mX1NUQi1nSl9ENk1ReVJFRDFRT1Vn?oc=5",
-   "published": "2026-12-25T02:05:26+00:00",
-   "title": "President Lee on Ship Collision off Jindo: \"Prevent Spread of Pollution... Ensure Safety\""
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUmRDeUJRSUV1RExyRm1Ya2lrTzItT29TQnlHM212T1F1YjlCQThHR1l0TDA4MHd2OWVmWkNaN196VTZaMVgwMUlSUktuOUc5ZUF6UUxFaXM3ZEZmRkItN3NNUHZDcnB0c2QybWN4VnpDOTJON0tUeHRkNXl4TjNDTzZWRW5oT014SHNmX2FZSVhWUVRLbGVYOVNnVQ?oc=5",
+   "published": "2026-12-25T03:36:29+00:00",
+   "title": "2 tankers collide off South Korea's southwestern coast"
   },
   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4zb0ZvMHJIUy1NY2xIUTg3aFV0M0t2RjJHaC1CWndhb0k4c29LZHpfOGl2YkVpTkoyeHNqTGJOa3RycDl2SE92YUctSzl4cVRWN2lZdUozdw?oc=5",
   "names": [],
@@ -14463,6 +14381,26 @@
     "published": "2026-12-25T02:05:26+00:00",
     "source": "news.sbs.co.kr",
     "trade": false
+   },
+   {
+    "published": "2026-12-25T03:25:51+00:00",
+    "source": "Reuters",
+    "trade": false
+   },
+   {
+    "published": "2026-12-25T03:25:38+00:00",
+    "source": "Internazionale",
+    "trade": false
+   },
+   {
+    "published": "2026-12-25T03:36:29+00:00",
+    "source": "Anadolu Ajansı",
+    "trade": false
+   },
+   {
+    "published": "2026-12-25T00:49:26+00:00",
+    "source": "국민일보",
+    "trade": false
    }
   ],
   "score": 85,
@@ -14471,7 +14409,11 @@
    "파이낸셜뉴스",
    "아시아경제",
    "Chosunbiz",
-   "헤럴드경제"
+   "헤럴드경제",
+   "Reuters",
+   "Internazionale",
+   "Anadolu Ajansı",
+   "국민일보"
   ],
   "title": "Two vessels collide off Jindo on Christmas morning, raising oil spill fears",
   "topic": "Chemical tanker collision",
@@ -21348,40 +21290,6 @@
   "topic": "Pedestrian collision trial",
   "us": false
  },
- "penang-ferry-ridership": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -41,
-  "first_seen": "2026-12-18T03:39:51+00:00",
-  "headlines": [
-   "Penang ferry ridership hits 3.01 million, up 5.65pct in 11 months"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-18T03:39:51+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRzZmZm84eGlKYTBIeW42b3dfWE8wS2lMd3lrM3lGR0pHM1RJTndHc0ZfenlfQUhlcjJLMTBvQ1MxTDZtcnNlTEFGWXRUQUQ3TmN1MFJrQnE1TGVBMmUtcl9NV2FtTTJmb3VROU5zMXdIaDFjeW1ZNWZ3MzJoczRBb3Z6aWR4UGJJVlU1d3QtRzJDcDhvS0UxcWRvbFZsOGpxTHFOWEt5bEFyRjZRQmfSAbMBQVVfeXFMTXBKOFRjQXNjbzJTYWdsN1d6bzg5RTcyYTlzbXFlMlN4NDVzLUxGVXlldjFCUlR2ZElPLXpOWmxTQ1NIekFFWExjMWh1bUU4VUE2djZ4N2h1R0prZTFVM1dsUllWRWdqX1M2UVBZNEs1NGpaS0E2cExhbzVXOUZiakhpaWFqTXVDVWJxNFRmU1dTeTFycU1hQkNKLXNMeGJNN1FWUFk3V183Rk9Jb0dMZHgzbDg?oc=5",
-   "published": "2026-12-18T03:15:27+00:00",
-   "title": "Penang ferry ridership hits 3.01 million, up 5.65pct in 11 months"
-  },
-  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRzZmZm84eGlKYTBIeW42b3dfWE8wS2lMd3lrM3lGR0pHM1RJTndHc0ZfenlfQUhlcjJLMTBvQ1MxTDZtcnNlTEFGWXRUQUQ3TmN1MFJrQnE1TGVBMmUtcl9NV2FtTTJmb3VROU5zMXdIaDFjeW1ZNWZ3MzJoczRBb3Z6aWR4UGJJVlU1d3QtRzJDcDhvS0UxcWRvbFZsOGpxTHFOWEt5bEFyRjZRQmfSAbMBQVVfeXFMTXBKOFRjQXNjbzJTYWdsN1d6bzg5RTcyYTlzbXFlMlN4NDVzLUxGVXlldjFCUlR2ZElPLXpOWmxTQ1NIekFFWExjMWh1bUU4VUE2djZ4N2h1R0prZTFVM1dsUllWRWdqX1M2UVBZNEs1NGpaS0E2cExhbzVXOUZiakhpaWFqTXVDVWJxNFRmU1dTeTFycU1hQkNKLXNMeGJNN1FWUFk3V183Rk9Jb0dMZHgzbDg?oc=5",
-  "names": [],
-  "one_line": "Penang ferry ridership reaches 3.01 million over an 11-month period.",
-  "recent": [
-   {
-    "published": "2026-12-18T03:15:27+00:00",
-    "source": "NST Online",
-    "trade": false
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "NST Online"
-  ],
-  "title": "Penang ferry ridership hits 3.01 million, up 5.65pct in 11 months",
-  "topic": "Penang ferry ridership stats",
-  "us": false
- },
  "penang-ferry-ridership-2026": {
   "alerted": null,
   "big_sent": false,
@@ -24648,12 +24556,12 @@
   "yt": [
    {
     "channel": "Historic Travels",
-    "hours": 153,
+    "hours": 154,
     "id": "eAcQJQ-IhaM",
     "published": "2026-12-18T16:54:45+00:00",
     "ratio": 2.3,
     "title": "THEY GOT INSIDE BRITANNIC WRECK (complete series)",
-    "views": 83808
+    "views": 83881
    }
   ]
  },
@@ -28729,40 +28637,6 @@
   "topic": "Top Gun cast nostalgia",
   "us": true
  },
- "town-quay-tragedy-tributes": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -46,
-  "first_seen": "2026-12-18T03:39:51+00:00",
-  "headlines": [
-   "Tributes to man named by friends after Town Quay tragedy"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-18T03:39:51+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRWxVaHhOSkJmWUpkeTQzSWl6UkY2X19pc1hyT3NoS0N6U0t3cnRHZFpCbkM4LWlmSnh4aWpEZGJIS0JCZ3dXOUh2VWlYUTE5bVdoRjlpUGFHU1FBQXlUd1pDNnA0UVprZGRvOXNac1loa2phemZCZkxZcjk1UFBMQkkyR3B4dXJzRWRaaWtKRnQ?oc=5",
-   "published": "2026-12-18T03:30:00+00:00",
-   "title": "Tributes to man named by friends after Town Quay tragedy"
-  },
-  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRWxVaHhOSkJmWUpkeTQzSWl6UkY2X19pc1hyT3NoS0N6U0t3cnRHZFpCbkM4LWlmSnh4aWpEZGJIS0JCZ3dXOUh2VWlYUTE5bVdoRjlpUGFHU1FBQXlUd1pDNnA0UVprZGRvOXNac1loa2phemZCZkxZcjk1UFBMQkkyR3B4dXJzRWRaaWtKRnQ?oc=5",
-  "names": [],
-  "one_line": "Tributes are paid to a man following a tragic incident at Town Quay.",
-  "recent": [
-   {
-    "published": "2026-12-18T03:30:00+00:00",
-    "source": "Daily Echo",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "Daily Echo"
-  ],
-  "title": "Tributes to man named by friends after Town Quay tragedy",
-  "topic": "Town Quay tragedy tributes",
-  "us": false
- },
  "traffic-stop-drug-arrest": {
   "alerted": null,
   "big_sent": false,
@@ -31540,12 +31414,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 12,
+    "hours": 13,
     "id": "hBquxlk9nYY",
     "published": "2026-12-24T13:59:57+00:00",
     "ratio": 2.1,
     "title": "Idiots in Boats Caught on Camera | Ep. 38 (Best of 2026)",
-    "views": 129524
+    "views": 130150
    }
   ]
  },
@@ -31571,12 +31445,42 @@
   "yt": [
    {
     "channel": "Embrace Today",
-    "hours": 181,
+    "hours": 182,
     "id": "5QwCRAbR-Oc",
     "published": "2026-12-17T13:00:22+00:00",
     "ratio": 2.5,
     "title": "Cruise Casual Goes to Far! Cruise News",
-    "views": 71052
+    "views": 71111
+   }
+  ]
+ },
+ "yt-cruise-ship-christmas-day": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-25T03:50:32+00:00",
+  "headlines": [],
+  "hot": null,
+  "kind": "evergreen",
+  "last_seen": "2026-12-25T03:50:32+00:00",
+  "link": "https://youtu.be/tvkFqHl82LE",
+  "names": [],
+  "one_line": "This video explains the typical activities and atmosphere on a cruise ship during Christmas Day.",
+  "recent": [],
+  "score": 49,
+  "sources": [],
+  "title": "What ACTUALLY Happens on a Cruise Ship on Christmas Day",
+  "topic": "Cruise ship Christmas day",
+  "us": false,
+  "yt": [
+   {
+    "channel": "Embrace Today",
+    "hours": 28,
+    "id": "tvkFqHl82LE",
+    "published": "2026-12-23T23:33:34+00:00",
+    "ratio": 1.3,
+    "title": "What ACTUALLY Happens on a Cruise Ship on Christmas Day",
+    "views": 35151
    }
   ]
  },
@@ -31624,7 +31528,7 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 108,
+    "hours": 109,
     "id": "47a6wDfNC_M",
     "published": "2026-12-20T14:00:06+00:00",
     "ratio": 1.1,
@@ -31704,12 +31608,12 @@
    },
    {
     "channel": "Unreal Zone",
-    "hours": 156,
+    "hours": 157,
     "id": "iccmuTyekGc",
     "published": "2026-12-18T14:00:14+00:00",
     "ratio": 1.9,
     "title": "Idiots in Boats Caught on Camera | Ep. 34 (Best of 2026)",
-    "views": 121193
+    "views": 121429
    },
    {
     "channel": "Unreal Zone",
@@ -31747,12 +31651,12 @@
   "yt": [
    {
     "channel": "Shaft Alley",
-    "hours": 124,
+    "hours": 125,
     "id": "reGApIzZ6fg",
     "published": "2026-12-19T22:00:10+00:00",
     "ratio": 3.2,
     "title": "John Wayne's Yacht Was a World War II Minesweeper — Is She Still Sailing?",
-    "views": 148923
+    "views": 148978
    }
   ]
  },
@@ -31778,12 +31682,12 @@
   "yt": [
    {
     "channel": "Maritime Ledger",
-    "hours": 190,
+    "hours": 191,
     "id": "Xpl3qJgNr1s",
     "published": "2026-12-17T04:00:34+00:00",
     "ratio": 10.6,
     "title": "How Philippines Built a Fishing Powerhouse (without anyone noticing)",
-    "views": 45625
+    "views": 45664
    }
   ]
  },
@@ -31809,12 +31713,12 @@
   "yt": [
    {
     "channel": "Cruise News Today",
-    "hours": 182,
+    "hours": 183,
     "id": "62UmQnIcGLE",
     "published": "2026-12-17T12:29:20+00:00",
     "ratio": 1.8,
     "title": "Royal Caribbean Cracks Down on Cruise Passengers",
-    "views": 76898
+    "views": 76916
    }
   ]
  },
