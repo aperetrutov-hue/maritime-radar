@@ -1,5 +1,5 @@
 {
- "ai_calls": 39,
+ "ai_calls": 40,
  "alerts": [],
  "blocked": [
   {
@@ -168,6 +168,34 @@
    "score": 75,
    "story": "jindo-tanker-collision",
    "title": "Tanker collision off Jindo spills oil, prompts level 3 response",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "viral-animal-video",
+   "title": "Elephant opens water tanker lid and drinks water at traffic signal; video goes viral",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "cruise-passenger-theft",
+   "title": "Cruise Ship Passenger Arrested After Dispute on Caribbean Cruise",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "jindo-tanker-collision",
+   "title": "Two vessels collide off Jindo on Christmas morning, raising oil spill fears",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "seoul-ship-collision-spill",
+   "title": "Two cargo ships carrying 35 crew members collide; no casualties reported",
    "us": false
   }
  ],
