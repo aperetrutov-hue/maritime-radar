@@ -1,5 +1,5 @@
 {
- "ai_calls": 87,
+ "ai_calls": 88,
  "alerts": [],
  "blocked": [
   {
@@ -448,6 +448,34 @@
    "score": 50,
    "story": "jindo-tanker-collision",
    "title": "No Large-Scale Marine Pollution Expected in Jindo Vessel Collision; Oil Spreading in Sheen Form",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "jindo-tanker-collision",
+   "title": "Cargo ships collide in waters off Jindo",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "jindo-tanker-collision",
+   "title": "Bunker C Oil Spills Off Jindo, Cleanup Hampered by 3-Meter Waves: 'Even Boarding Is Difficult'",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 80,
+   "story": "jindo-tanker-collision",
+   "title": "South Korea races to contain oil spill after tanker collision",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "jindo-tanker-collision",
+   "title": "Cargo Ship Collision off Jindo Causes Oil Spill... Christmas Marred by Accidents",
    "us": false
   }
  ],
