@@ -1,5 +1,5 @@
 {
- "ai_calls": 244,
+ "ai_calls": 252,
  "alerts": [],
  "blocked": [
   {
@@ -131,6 +131,11 @@
    "conf": 85,
    "reason": "Naval maneuvers and military presence off the coast of Cuba are linked to regional geopolitical tensions and military posturing.",
    "title": "U.S. warship photographed with military helicopters off the northern coast of Cuba"
+  },
+  {
+   "conf": 85,
+   "reason": "Attacks on commercial shipping in the Middle East are frequently linked to regional conflict and maritime security threats.",
+   "title": "Two Seafarers Missing After Tanker Attack Off Oman"
   }
  ],
  "items": [
