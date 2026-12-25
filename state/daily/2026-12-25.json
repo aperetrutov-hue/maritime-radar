@@ -1,5 +1,5 @@
 {
- "ai_calls": 208,
+ "ai_calls": 212,
  "alerts": [],
  "blocked": [
   {
@@ -101,6 +101,11 @@
    "conf": 75,
    "reason": "Geopolitical cyberattack accusations involving state actors.",
    "title": "Iran Rejects French Cyberattack Accusations"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Iran Downs 60th U.S. Drone and Destroys Unmanned Vessel in the Strait of Hormuz"
   }
  ],
  "items": [
@@ -1104,7 +1109,8 @@
   "delta-msp-taxiway-incident",
   "serbia-explosives-factory-blast-russian-involvement",
   "china-chemical-plant-explosion",
-  "laredo-warehouse-collapse"
+  "laredo-warehouse-collapse",
+  "delta-msp-taxiway-incident"
  ],
  "yt_searches": 0
 }

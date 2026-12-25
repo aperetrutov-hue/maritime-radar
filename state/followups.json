@@ -3875,7 +3875,7 @@
  "cnbc-anchor-warren-buffett-will": {
   "added": "2026-12-16T08:57:31+00:00",
   "first": "2026-12-15T22:08:55+00:00",
-  "last_check": "2026-12-22T17:33:54+00:00",
+  "last_check": "2026-12-25T17:58:12+00:00",
   "link": "https://youtu.be/vlT9QC6IDTQ",
   "niche": "CELEB",
   "one_line": "A CNBC anchor declines money after being named in Warren Buffett's will.",
@@ -4306,10 +4306,15 @@
  "december-2026-winter-storm-tornadoes": {
   "added": "2026-12-24T02:46:18+00:00",
   "aka": [
+   "christmas-winter-storm-travel",
    "midwest-blizzard-texas-tornado",
    "midwest-christmas-blizzard",
+   "midwest-christmas-storm",
    "texas-tornado-blizzard",
-   "texas-tornado-midwest-blizzard"
+   "texas-tornado-midwest-blizzard",
+   "texas-tornado-midwest-storm",
+   "us-winter-storm-dec-2026",
+   "us-winter-storm-travel-disruption"
   ],
   "first": "2026-12-23T12:16:14+00:00",
   "last_check": "2026-12-25T16:01:24+00:00",
@@ -4475,6 +4480,28 @@
   "topic": "Delta flight taxiway excursion",
   "waves": []
  },
+ "delta-msp-taxiway-incident": {
+  "added": "2026-12-25T17:58:12+00:00",
+  "first": "2026-12-24T10:00:00+00:00",
+  "last_check": "2026-12-25T17:58:12+00:00",
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWUZ3dkw1ZDJxUTNsNWZIZnRNYjNwSTZ6MnJUaXBxYXVqOXIta3lVUGk5NVlmblpVZVV3OEpxYWY0c1pjR0dqWGY4VWpkYlUzdDRhMl8xQ1JZbnpya3hEOWNPSDZDUmdUaUdVekJ1UG5HU2pZdTZ6XzNfNmJKVmwtbncteU1tQUM4RkJLcEx0dUNIVHNUM3Z4bE9QN2ZucURqdGd2bjhB?oc=5",
+  "next": "NTSB preliminary incident report",
+  "next_date": "2027-01-15",
+  "niche": "FLIGHT",
+  "one_line": "A Delta flight with nearly 200 passengers on board skidded off a taxiway at Minneapolis-Saint Paul International Airport.",
+  "topic": "Delta flight taxiway incident",
+  "waves": [
+   {
+    "at": "2026-12-25T17:58:12+00:00",
+    "headline": "FAA to investigate after Delta flight goes off taxiway at MSP Airport; no one hurt in incident",
+    "kind": "report",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPOTlCUHk4alMyNWRKMEhfeGJGVnIyUWRxRl8wRWpkR2dYNDk0SDJJeHNHekFUQkIteWJURGcwWHdDVXFtWkI0clFvTUdVajNVY01DSUxhbGV1aTRkdldVbDRDZ1ktMDVpbW04aEtaLTZTbTVGcHdZakxkR2FSMFZkdmQtWUJlalNKbDJvVUp0QkFZRzFP?oc=5",
+    "outlets": 7,
+    "size": 4,
+    "what": "The FAA has officially launched an investigation into the Delta flight that skidded off the taxiway at MSP Airport."
+   }
+  ]
+ },
  "delta-pilots-ufos-oklahoma": {
   "added": "2026-12-17T22:27:48+00:00",
   "first": "2026-12-17T07:47:14+00:00",
@@ -4586,7 +4613,7 @@
  "dulles-severe-turbulence-emergencies": {
   "added": "2026-12-16T21:13:58+00:00",
   "first": "2026-12-16T04:49:00+00:00",
-  "last_check": "2026-12-22T17:33:54+00:00",
+  "last_check": "2026-12-25T17:58:12+00:00",
   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUUFZYVRuQURWdUZUa0J5QUswcVRiX3QtZ3E4c1ZCMGRpVkZjcDR1OW1tVWRvLWs0aGw3RzZVUHNTWnlSdUVkQ2JpSUJlcjI2bHlLZ0RrUktQYTRDUE1zOEZGRC13WkFnaDhvU2liSlYxcUhGTDA1ZnI1XzFfdV8zd2I4ODJrbUlITi02dEZiYUZuM0dIQUl4LVFtV1VyZ1dKelFPZVRIRmhDTUpwRlZlWUMwdmdoWnQ4?oc=5",
   "next": "FAA inquiry into wind shear",
   "next_date": "2027-01-05",
@@ -6293,7 +6320,7 @@
  "florida-learjet-crash-weather-warnings": {
   "added": "2026-12-18T01:23:45+00:00",
   "first": "2026-12-17T13:52:29+00:00",
-  "last_check": "2026-12-22T17:33:54+00:00",
+  "last_check": "2026-12-25T17:58:12+00:00",
   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUWlWTW1aQTVYVDRxTWRfQlFjY1JxYTkyUHl0T0VRQ1lTVlp2ZXU1cnlNYnRRU1FacndfQTduSnlDWDUtTzkyOU8wSmsyVi1WZk9OdlJMQldqWEs0WDdXRDROUE5abGhrd0poVm92a3NSODByNXl5Y1B5ZGpZcmtGdVY4S3VNcFJiMVNZcFJ3?oc=5",
   "next": "NTSB preliminary report",
   "next_date": "2027-01-18",
@@ -7626,7 +7653,7 @@
  "iowa-blizzard-power-outage": {
   "added": "2026-12-24T05:42:20+00:00",
   "first": "2026-12-23T23:00:00+00:00",
-  "last_check": "2026-12-24T05:42:20+00:00",
+  "last_check": "2026-12-25T17:58:12+00:00",
   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSnZzdW5Wa2UyWXYzRDl1UXRaWGd4dzJ3aFhJS1lZbjJNREpQRUd3cTh0bDUyS2ZhbFFUZ0JkQWNKYVpXZmwwa3hGREczclhsREd0YngtcFA3TWt0OGJBMFNoWnR3SzFvV0F2cFc3amlhcWhkME1rSDNDczlRUEZYMzZ0RXlaVHYxcmVCZ21EWERPYjdkN25hOEFwVmYtOEtmbTFPbkxPTXozUdIBvgFBVV95cUxQVzlUSVNmRUdsODFQcXhnVDNUajBvUWdpaDVsWDhoSTNZYVFwSWdwMkcyX0ZDQkE2TVF6dnhqTGxGWnAyNEc0MnVTd0JOM3A5QnRFT0VXQnRRUjJrdXRVa3FGRW1SQ0pGUWlEOFA0YUZMNWlRRWhST0ZReU0wUk5mcGJjMHR2dEVzMDVUektmNEQxRWF5Sjh3eGhMZDR0Nzk5WHpRd1lyMDBjVVY1M0VmZnpuYmZRVmhCWVRGTDFn?oc=5",
   "next": "Power restoration updates",
   "next_date": "2026-12-25",
@@ -7768,10 +7795,10 @@
   "first": "2026-12-22T21:20:07+00:00",
   "last_check": "2026-12-24T19:22:57+00:00",
   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQ0hxd1R6TzRhME1NUWt6YUdpWlYxUnJFbUpGLWVtLUFwRUY1WnlLVFA4U3BxWDBYVWZZakl6dElQVmd2QkJ4bzFVX3ZXVXdwZmM0WS0tZERKamd3TUNMZWxzLWhZRFpyTlpsRDgweDNScDJYeE10MGhMWWdQcTBKTmc4NGx3SUZubWYwMUxIT0M2RDdkaXpQd014TWVVMGFOeGszbjZsU2swMFg0WTAzc3JUTEt0RTNxSlpaM2Jocw?oc=5",
-  "next": "NASA mission update",
-  "next_date": "2026-12-26",
+  "next": "NASA mission report",
+  "next_date": "2027-01-25",
   "niche": "SPACE",
-  "one_line": "Astronauts performed a 6-hour emergency spacewalk on Christmas Eve to repair a critical cooling system failure on the International Space Station.",
+  "one_line": "Astronauts performed an emergency 6-hour spacewalk on Christmas Eve to repair a critical ISS cooling system failure.",
   "topic": "ISS emergency spacewalk",
   "waves": [
    {
@@ -8788,11 +8815,11 @@
   ],
   "first": "2026-12-23T15:02:42+00:00",
   "last_check": "2026-12-24T21:48:34+00:00",
-  "link": "https://youtu.be/ndCQjT4IM34",
-  "next": "investigation report",
-  "next_date": "2027-01-25",
+  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbm9UYVl0dmdLa2dybG9XSldDNHc2eU15Rnp0SVlnVEd5Z0FWSjM4eVE3c1lTM2FvT1pHMmVBeURocGF4djZybnRRTG9VMDFMVFpMV0NJQXJDMXhhWm9iMjNEQ0h6WmNJc0puakRyWVdtUWlSLVN2M2hJajQwN2I0UTB6UHp1di1LWVFNc0FuOWYxWklvY1ZWRzAyc9IBrwFBVV95cUxQeEZTTWRMVzZWYmlhVUFSUFFFRE1USUdlZm9vTEk0eXpoNDVHZkxURTF1SHhYVTdmVmFTak1KTkRhOEs2RmNTSlc4a0RuVXRiTUNEa0EyMkptcFZUUzhaeFp2V1A2R1VsMnVOOVd1VmVKMXpnWDBtTTNnN0R5Y0k4Smd2WDJBUU1qV25aRDcwdWxvcXBONlpXaE1fVDc1ZXZsaXdQTDFQNDY2a19KcUg4?oc=5",
+  "next": "OSHA investigation findings",
+  "next_date": "2027-02-25",
   "niche": "ENG",
-  "one_line": "Three people were killed and three injured in a warehouse collapse in Laredo, Texas.",
+  "one_line": "Three workers were killed and several others injured when a warehouse under construction collapsed near Laredo, Texas.",
   "topic": "Laredo warehouse collapse",
   "waves": [
    {
@@ -12343,7 +12370,7 @@
  "our-andrew-mahn-n40812": {
   "added": "2026-12-22T14:37:41+00:00",
   "first": "2026-12-13T00:00:00+00:00",
-  "last_check": "2026-12-25T11:57:14+00:00",
+  "last_check": "2026-12-25T17:58:12+00:00",
   "next": "Official statement from the NTSB or State Department regarding the pilot's status",
   "next_date": "2026-12-27",
   "niche": "FLIGHT",
@@ -13449,10 +13476,10 @@
   "first": "2026-12-24T11:38:39+00:00",
   "last_check": "2026-12-25T14:33:17+00:00",
   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQM2F5YnhTUy1KQ3YyLTlJVmM5UzJBeVhtemxjU3RsdjBGOUd2NVphaml2OURPbkMzd3pVNzlwcmxUTHRVYUpkSU9hSjV0dzFDTnhEaW40NDU2amduMlJFdGVOV1M1Q083TzktS0YxRTVTT1RCUmV0ZzFPUUpROEhNbkxobzhfVk5BZlpGQm1ZR2JOaUU0NFBDcXNtODJvUThyZHY0cHlOaE1RZjVTMzRhZENUSUlORmNj?oc=5",
-  "next": "investigation results",
+  "next": "investigation findings",
   "next_date": "2027-01-25",
   "niche": "FLIGHT",
-  "one_line": "A Pelita Air flight in Indonesia made an emergency landing 18 minutes after takeoff due to smoke and flames in the cabin.",
+  "one_line": "A Pelita Air flight made an emergency landing 18 minutes after takeoff due to smoke and flames in the cabin.",
   "topic": "Pelita Air emergency landing",
   "waves": [
    {
@@ -16450,7 +16477,7 @@
  "spacex-starship-flight-16": {
   "added": "2026-12-18T00:54:13+00:00",
   "first": "2026-12-16T23:42:13+00:00",
-  "last_check": "2026-12-22T17:33:54+00:00",
+  "last_check": "2026-12-25T17:58:12+00:00",
   "link": "https://youtu.be/baGihisshrI",
   "next": "next starship launch",
   "next_date": "2027-03-15",
@@ -16620,7 +16647,7 @@
  "spacex-starship-florida-pad-39a": {
   "added": "2026-12-17T23:55:57+00:00",
   "first": "2026-12-17T05:58:13+00:00",
-  "last_check": "2026-12-22T17:33:54+00:00",
+  "last_check": "2026-12-25T17:58:12+00:00",
   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNV0l5TUQ1TzIzNFg1YWRWSzRrUW04ZHVjUjhSM1ZjdXk5eExyQTdyMHMtRDVwOXN4NVJ2RVVKVjR0N3BmZjFjUm1hSThLemRWdnpXdFhiNElfSVU0Tk4xbHhBc2c2OGV5M2N0RVZ3MDNEeXhwTklnZWZ6MF84OEg3Nlh2Z3dtdjFN?oc=5",
   "next": "First Florida Starship launch test",
   "next_date": "2027-01-15",
@@ -17375,10 +17402,10 @@
    "laredo-warehouse-collapse"
   ],
   "first": "2026-12-23T17:38:00+00:00",
-  "last_check": "2026-12-24T05:42:20+00:00",
+  "last_check": "2026-12-25T17:58:12+00:00",
   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYU50SURJMkNsVk1FSnp1bGlhRjd6dlVIOVVEeHo4SC1lVFBYeUlYTlA4N0hBd0NHZ09JeVJkTS1tTEk0STFHQVg4eDZlZjJUZ0xFSXhmci1EcUdycFdaSlFadnN2WF9LUVNVeHZRT2V4TnpReUEwVWdfY3lSWWgyd2RCWFZ4S2EwclFTSEVtNVNKNDNpRVRjZlFROA?oc=5",
-  "next": "OSHA investigation report",
-  "next_date": "2027-01-25",
+  "next": "OSHA preliminary findings report",
+  "next_date": "2027-02-01",
   "niche": "ENG",
   "one_line": "A warehouse collapse in Texas left three people dead and three injured.",
   "topic": "Texas warehouse collapse",
@@ -17392,6 +17419,15 @@
     "outlets": 8,
     "size": 8,
     "what": "Authorities confirmed that three workers were killed and three others injured when a warehouse under construction collapsed due to high winds."
+   },
+   {
+    "at": "2026-12-25T17:58:12+00:00",
+    "headline": "OSHA Visits Site of Fatal Texas Warehouse Collapse",
+    "kind": "report",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNjJtSUwzSzRsMzNzcjNNV29RUWJ3YW54OXF5bnZ6U0JSQjhaRFptM2NZV1JRSHhjOFVreFlMQXZiOFViOG5sQVUyZVJEeFlCbjdhX01SVGJCaXV0WEZaZmVNZlJtb1pfZU1nZ0k3ZjFIdFFiQkJjWTJsRmx2eG1JY0ZGb2w0WTMyVmdDWW9R?oc=5",
+    "outlets": 8,
+    "size": 6,
+    "what": "OSHA officials have arrived at the site of the fatal warehouse collapse to begin their investigation into the cause of the incident."
    }
   ]
  },
@@ -17700,12 +17736,12 @@
   "added": "2026-12-25T15:03:07+00:00",
   "first": "2026-12-24T21:17:00+00:00",
   "last_check": "2026-12-25T15:03:07+00:00",
-  "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1La09hVGRjV1FwdmcydmFKYldXaV9ZS3F1MGV5NVEzaDRNaXJrR254a3JWbm03TjNNRzMyZlFyOUlVVkctcDlXRmkyejVjS3JTUzV1Ty1tOFNITGc?oc=5",
-  "next": "damage assessment report",
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPblhOSzVQT2N5SlRhM3dIOGg1TzNfblRnRGp6aGtSUTFsbDhuQlZHV2lpcURRbGNGTEhCeUtQV2lxNFpsV2w1T0FCbWRTOUt0aTZvUU5GdFB0UnNZTUZSa2ZCR3NvYlJoZGtXa1FnTmNuZ0hPS1BfV0NWMnotTG1YMXh5ZERseTVQLVR2SVhsWUlPX0ljRGxVWnhRZGFfelBBdUFpSnlYUVBRSFdkLUJn?oc=5",
+  "next": "damage assessment reports",
   "next_date": "2026-12-27",
   "niche": "WEATHER",
-  "one_line": "Winter storms across the US have killed five people, caused widespread power outages, and disrupted holiday travel.",
-  "topic": "US Christmas storm 2026",
+  "one_line": "A powerful Christmas storm has caused widespread travel chaos and left hundreds of thousands without power across the United States.",
+  "topic": "US Christmas winter storm",
   "waves": []
  },
  "us-christmas-storm-outages": {
@@ -17974,7 +18010,7 @@
  "us-winter-storm-blizzard": {
   "added": "2026-12-24T05:13:10+00:00",
   "first": "2026-12-23T12:55:04+00:00",
-  "last_check": "2026-12-24T05:42:20+00:00",
+  "last_check": "2026-12-25T17:58:12+00:00",
   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNdlU0YnRqLXRFTm82NEF0aHlTaURMM3Z1YXotV1hqMFpuY1dNdmZGVDdsbU54dFEtRHdicGVVN3gydGZyZGVjRjVjTlpkTDhrYzBZcUxpVjRHcXR3Y2pzVGhnRXpNTW9Zc2RkaGx2RlhMaGhXQjNXVnZVSVR3T3VFV1hZYUEwb1RycHNpUWZIdjYyWE9KdURYUVVJcE0wbGNHWjM5QWZnRV90WUh5ZXIyN0FtTHZHMjFZenpjUVVOc014MG93ZHZlSnl5VjB2Wl96UjJoMzQwR3hhZE5XVmRFNmo5Y2NWbFVRYWR1X0FjWEdEa1RJeUU3b2VwM2NXdFpLMnhyLWl1QQ?oc=5",
   "next": "storm damage assessment",
   "next_date": "2026-12-26",

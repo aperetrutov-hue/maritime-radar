@@ -5832,12 +5832,28 @@
   "what": "A gold mine collapse in eastern Sudan killed at least 43 workers and injured 9 others."
  },
  {
-  "alts": [],
+  "alts": [
+   [
+    "36",
+    "blast",
+    "bodie",
+    "coal",
+    "familie",
+    "handed",
+    "identified",
+    "mine",
+    "recovered",
+    "remain",
+    "test",
+    "west"
+   ]
+  ],
   "at": "2026-12-21T23:27:07+00:00",
   "id": [
    "another",
    "bengal",
-   "chinakuri"
+   "chinakuri",
+   "dna"
   ],
   "key": "asansol-chinakuri-coal-mine-explosion",
   "kind": "event",
@@ -5845,7 +5861,8 @@
   "src": "first",
   "tid": [
    "another",
-   "chinakuri"
+   "chinakuri",
+   "dna"
   ],
   "tk": [
    "arrest",
@@ -7022,5 +7039,33 @@
    "worker"
   ],
   "what": "A warehouse collapse in Laredo buried 3 workers in 4 seconds."
+ },
+ {
+  "alts": [],
+  "at": "2026-12-25T17:58:12+00:00",
+  "id": [
+   "delta",
+   "minneapolissaint",
+   "paul"
+  ],
+  "key": "delta-msp-taxiway-incident",
+  "kind": "update",
+  "niche": "FLIGHT",
+  "src": "update",
+  "tid": [
+   "delta"
+  ],
+  "tk": [
+   "200",
+   "airport",
+   "international",
+   "minneapoli",
+   "nearly",
+   "passenger",
+   "saint",
+   "skidded",
+   "taxiway"
+  ],
+  "what": "A Delta flight with nearly 200 passengers on board skidded off a taxiway at Minneapolis-Saint Paul International Airport."
  }
 ]
