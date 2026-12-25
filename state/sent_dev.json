@@ -6795,13 +6795,103 @@
     "paul",
     "slid",
     "taxiway"
+   ],
+   [
+    "196",
+    "868",
+    "airport",
+    "international",
+    "minneapoli",
+    "paul",
+    "slid",
+    "snowstorm",
+    "taxiway"
+   ],
+   [
+    "190",
+    "airport",
+    "international",
+    "minneapoli",
+    "passenger",
+    "paul",
+    "slid",
+    "storm",
+    "taxiway",
+    "winter"
+   ],
+   [
+    "196",
+    "airport",
+    "international",
+    "minneapoli",
+    "passenger",
+    "paul",
+    "slid",
+    "taxiway"
+   ],
+   [
+    "airport",
+    "international",
+    "minneapoli",
+    "paul",
+    "slid",
+    "snowstorm",
+    "taxiway"
+   ],
+   [
+    "196",
+    "airport",
+    "carrying",
+    "international",
+    "minneapoli",
+    "passenger",
+    "paul",
+    "runway",
+    "skidded",
+    "storm"
+   ],
+   [
+    "200",
+    "airport",
+    "evacuated",
+    "international",
+    "minneapoli",
+    "nearly",
+    "passenger",
+    "paul",
+    "slipped",
+    "taxiway"
+   ],
+   [
+    "196",
+    "airport",
+    "carrying",
+    "onto",
+    "passenger",
+    "runway",
+    "skidded",
+    "travel"
+   ],
+   [
+    "196",
+    "airport",
+    "international",
+    "minneapoli",
+    "passenger",
+    "saint",
+    "slid",
+    "taxiway"
    ]
   ],
   "at": "2026-12-24T23:16:45+00:00",
   "id": [
+   "christmas",
    "delta",
+   "eve",
+   "minneapolissaint",
    "minneapolisst",
-   "msp"
+   "msp",
+   "paul"
   ],
   "key": "delta-msp-taxiway-incident",
   "kind": "event",
@@ -6883,5 +6973,27 @@
    "triggered"
   ],
   "what": "A chemical plant explosion in China's Shanxi Province has left five people missing and triggered the evacuation of over 1,000 residents."
+ },
+ {
+  "alts": [],
+  "at": "2026-12-25T07:04:50+00:00",
+  "id": [
+   "laredo"
+  ],
+  "key": "laredo-warehouse-collapse",
+  "kind": "event",
+  "niche": "ENG",
+  "src": "first",
+  "tid": [
+   "laredo"
+  ],
+  "tk": [
+   "buried",
+   "collapse",
+   "second",
+   "warehouse",
+   "worker"
+  ],
+  "what": "A warehouse collapse in Laredo buried 3 workers in 4 seconds."
  }
 ]
