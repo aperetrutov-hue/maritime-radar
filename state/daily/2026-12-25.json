@@ -1,5 +1,5 @@
 {
- "ai_calls": 82,
+ "ai_calls": 83,
  "alerts": [],
  "blocked": [
   {
@@ -427,6 +427,27 @@
    "score": 20,
    "story": "ullswater-vessel-anniversary",
    "title": "Ullswater’s oldest working passenger vessel to celebrate 150 years in 2027",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "jindo-tanker-collision",
+   "title": "Korea Coast Guard says major pollution risk from Jindo oil spill is low",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "jindo-tanker-collision",
+   "title": "Two tankers collide off South Korea; coast guard battles rough seas to contain oil spill",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "jindo-tanker-collision",
+   "title": "No Large-Scale Marine Pollution Expected in Jindo Vessel Collision; Oil Spreading in Sheen Form",
    "us": false
   }
  ],
