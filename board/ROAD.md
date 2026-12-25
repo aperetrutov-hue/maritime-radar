@@ -1,4 +1,4 @@
-# News board — Fri 25 Dec 15:54 Vilnius
+# News board — Fri 25 Dec 15:59 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -32,7 +32,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 3 outlets · first report 20 h ago · [news](https://news.google.com/rss/articles/CBMipAFBVV95cUxQTm9IQjZIc0xJYWxJQUlJMW9oZ0xzeUxXREpTbHh4TUhxaDB2MlRONThZM1ZsNkc4d1ZtTkYwaEZKUndfQ1FhcGxJNDk2ZlJhX0k0dkJlNGI2U2I4YnhCR3ZVci1LM1FMNHd0elYtSjVqQTZYdkJuaFlDRmhjT2dyWGc3V1BXSGh5YjR6dFRKekgxTTRXUkRVNnB2Zk00aDJ3YkV3Yg?oc=5)
 - **54** 🇺🇸 🎥 **I-95 vehicle fire** — A vehicle caught fire on Interstate 95 in Providence, Rhode Island, causing traffic disruptions.
   - Angle: Vehicle fire shuts down lanes on I-95 in Providence · Show: fire on highway
-  - 3 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMivgFBVV95cUxOQ1lVcEFCSkxPQ1hxc2FPZ0tOWFNJQVM1Ukc4aWdQTFUxb0Z6SXJ2LWNINS1JWWtoODI1Y0lfSk4zaGNqVkJIMldTRW1wMDdIOHFhZkQ0QnpxQl85T2daNS02WVJPbVE1ZlpWb0o4bWhLbUJiWG9CQmlwTjV3dnBqUm51eWwteWh0dUFfN3FyMGtCWTJKb1RuOEpUdTlvSlV6QXJnbERfbTE5NFVobzhTSFZhc0RuYUd6WThhMC1B?oc=5)
+  - 3 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMivgFBVV95cUxOQ1lVcEFCSkxPQ1hxc2FPZ0tOWFNJQVM1Ukc4aWdQTFUxb0Z6SXJ2LWNINS1JWWtoODI1Y0lfSk4zaGNqVkJIMldTRW1wMDdIOHFhZkQ0QnpxQl85T2daNS02WVJPbVE1ZlpWb0o4bWhLbUJiWG9CQmlwTjV3dnBqUm51eWwteWh0dUFfN3FyMGtCWTJKb1RuOEpUdTlvSlV6QXJnbERfbTE5NFVobzhTSFZhc0RuYUd6WThhMC1B?oc=5)
 - **54** 🇺🇸 🎥 **I-95 vehicle fire** — A vehicle caught fire on Interstate 95 in Providence, Rhode Island.
   - Angle: Vehicle fire on I-95 in Providence · Show: fire footage
   - 3 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMivgFBVV95cUxOQ1lVcEFCSkxPQ1hxc2FPZ0tOWFNJQVM1Ukc4aWdQTFUxb0Z6SXJ2LWNINS1JWWtoODI1Y0lfSk4zaGNqVkJIMldTRW1wMDdIOHFhZkQ0QnpxQl85T2daNS02WVJPbVE1ZlpWb0o4bWhLbUJiWG9CQmlwTjV3dnBqUm51eWwteWh0dUFfN3FyMGtCWTJKb1RuOEpUdTlvSlV6QXJnbERfbTE5NFVobzhTSFZhc0RuYUd6WThhMC1B?oc=5)

@@ -1,4 +1,4 @@
-# News board — Fri 25 Dec 15:54 Vilnius
+# News board — Fri 25 Dec 15:59 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -8,7 +8,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 5 outlets · first report 14 h ago · [news](https://news.google.com/rss/articles/CBMihwFBVV95cUxNZDFXR2xpSEwydWVJbWpTbmtqZlN2eEhQbGNJUWdWSDFGU05SbVVaSFVIckNCYVMyZUQwcjNZU2ZNS3VGSWUwdV8xbWNsQnRtOWZPdktHOHhhM1p1SzlQbjRtelByVmlCc3U3RWVDWGFpT2RVc2REdzhud19xMF9ENmJfZTJSU28?oc=5)
 - **43** 🇺🇸 **Jerome Barkum death** — Former New York Jets Pro Bowl pass-catcher Jerome Barkum has died at the age of 76.
   - Angle: Former New York Jets star Jerome Barkum dies at 76 · Show: photos
-  - 6 outlets · first report 20 h ago · [news](https://news.google.com/rss/articles/CBMijgFBVV95cUxPZ0xJbXZtMW5GWkFSelhuLWI4cDE3cEhzWVdiM3ZHeW9SYUtxN1lSWlh1TnNmNXdYZVA1VGtQLXZCejRLUnlqRy1vYURwN2pGWVg4bFFXc3ljOG5ScVRZeGxGZjNpMkNpT2FyVlVTNkx4YzRYanMtZWtxX0d6NUxhNjI1eGY2RVg0WXgwc3lB?oc=5)
+  - 6 outlets · first report 21 h ago · [news](https://news.google.com/rss/articles/CBMijgFBVV95cUxPZ0xJbXZtMW5GWkFSelhuLWI4cDE3cEhzWVdiM3ZHeW9SYUtxN1lSWlh1TnNmNXdYZVA1VGtQLXZCejRLUnlqRy1vYURwN2pGWVg4bFFXc3ljOG5ScVRZeGxGZjNpMkNpT2FyVlVTNkx4YzRYanMtZWtxX0d6NUxhNjI1eGY2RVg0WXgwc3lB?oc=5)
 - **41** 🇺🇸 **Bobby Shantz death** — Bobby Shantz, the 1952 American League MVP and last living Philadelphia Athletics player, died at 101.
   - Angle: 1952 AL MVP Bobby Shantz dies at 101 · Show: baseball photos
   - 6 outlets · first report 45 h ago · [news](https://news.google.com/rss/articles/CBMikwFBVV95cUxPcGQ0X1RrTURQcktpLWJSR1l5YktQaTRIQ2xKb0pTTEgzNVRmeXQ1eUk4SzA2VkhYN2hBUW5pdmNCT0ZJX3FKUW8xdTVaMm1OT29ueXlvckxsS3V4UnZaTEs1VFdrUS1VeFhBTndXMm9NeE1XWDZWSC1sdjhieGtIeWd3RDFPMUdpSjBsdXlBb3VGV1U?oc=5)

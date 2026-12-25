@@ -1,11 +1,11 @@
-# News board — Fri 25 Dec 15:54 Vilnius
+# News board — Fri 25 Dec 15:59 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## ENG
-- **84** 🇺🇸 🎥 📨 sent **Laredo warehouse collapse** — Three workers were killed and several injured when a warehouse under construction collapsed near Laredo, Texas.
-  - Angle: Laredo Warehouse Collapse: 3 Workers Killed in Seconds · Show: CCTV of collapse · Next: OSHA investigation report
-  - 77 outlets · first report 46 h ago · YT best: Current Reconstruction 59K in 27.9h · [news](https://news.google.com/rss/articles/CBMilwFBVV95cUxPRDNnNWRwN1NuMzNyTm9ibkNpMGZqanNwUXp4SUFUUmtMczFkUG9VMGxBeEl5UzhZY0F2a0xwbFlEanE4MDFMcE9yWlpLMVg2X2FXZ2lIMXg0OE5WSXBLdU82eGp3NThvQ2JRUlFfcFZjLVVjX2llN19EZWdid0czTzJxc3RQOERWSjVUOHctUzFLMTFuQkJz?oc=5)
+- **84** 🇺🇸 🎥 📨 sent **Laredo warehouse collapse** — Three workers were killed and three injured when a warehouse under construction collapsed near Laredo, Texas.
+  - Angle: Deadly Warehouse Collapse: CCTV Shows Walls Burying Workers in Seconds · Show: CCTV of collapse · Next: OSHA investigation report
+  - 77 outlets · first report 46 h ago · YT best: Current Reconstruction 59K in 28h · [news](https://news.google.com/rss/articles/CBMirAFBVV95cUxOdW1naEdLSzJwRVE3b3BuajJlQlJ4MGkxUy1fS0dJSDc2UUpLWDdrZWtOZVNRb2QteXhvU3V6cFI0OHVvZHViZjBhanFyV2tNMjBEMm5sLVZLUnM4LVZLSjRlMmRwTjJBUF9Ia1VJMjdZaHhoZ3Rua2V2ajBIT1V0eXVWcXdmOVpjMmJSaTE4MDBLR2dKdEhnRExMUC1IdDFGWHZZcENuSVVnRnRz?oc=5)
 - **78** 🇺🇸 🎥 **Laredo warehouse roof collapse** — A warehouse collapse north of Laredo, Texas killed 3 people and injured 2 others.
   - Angle: CAUGHT ON VIDEO: 3 killed, 2 injured in Laredo warehouse collapse · Show: collapsed warehouse drone footage · Next: OSHA preliminary investigation report
   - 5 outlets · first report 44 h ago · YT best: KSAT 12 2K in 12.2h · [news](https://news.google.com/rss/articles/CBMijwFBVV95cUxNQjZHY0VNNFVVWk9jVkw4ZVEwUWZyZzBGSC1aM2xkQjBHX0tubk5DVUp5SW5DV0xsSlQxeDd3ZVV3OTRLU01fdFJRVWdhaThpUkFxbnlXRUhVTWhpRUpSRENYclpWeFQ5TGsxM2hkU1daR3pEc05KQ3VXWVFYLUpnM0R6bXU3RzVuc3BvWmtqdw?oc=5)
@@ -33,6 +33,9 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **72** 🇺🇸 🎥 **queens-con-ed-explosion** — 
   - Angle: Massive Explosion Rocks Queens Con Ed Plant on Christmas Morning · Show: smoke and fire footage · Next: official cause report
   - 11 outlets · first report 6 h ago · [news](https://news.google.com/rss/articles/CBMijwFBVV95cUxPZlBzSk9WQXpVR0VQcjgyaTBaa1p4TkFJZ0hFeHdKZ3gyYXVCNDE2VDMxMlJlclZZLVB4Ql9hcFlzWnZGRmxMekM4RGx2Ym52d0lheWt3TzhYdjMyOXBudGpNQk5QdWs5S19uSVVDUWVyNGVLb1c4QXJNTGVITHhValc2Y1JGblMtNHNwX2QzTQ?oc=5)
+- **72** 🇺🇸 🎥 **Queens power plant explosion** — A Con Ed power plant in Queens, NYC, erupted in flames following an explosion.
+  - Angle: NYC Con Ed power plant erupts in flames after explosion rocks Queens · Show: fire at plant
+  - 2 outlets · first report 6 h ago · [news](https://news.google.com/rss/articles/CBMigwFBVV95cUxOQWRxZVNzXzU0LUVyNkR1ZEllRXYtVVU2Y09KR3lpWDFtNy1jZUVJQUtCQ25sZGJ5dTZ0V2VpYXdRSGtnb3J5RUstUWttdmZXRnVta3lVMXpqdkItVUlrREZxdm42YU9qZTRxZjd4a1FGVHU4OW01WENINjIzd0xqVzNvUQ?oc=5)
 - **70** 🇺🇸 🎥 **Texas warehouse collapse** — Three people are dead and two injured after a 40,000-square-foot warehouse collapsed near Laredo, Texas.
   - Angle: 3 dead in Texas warehouse collapse near Laredo · Show: collapse site footage · Next: OSHA investigation report
   - 18 outlets · first report 44 h ago · YT best: CBS Evening News 125K in 11.1h · [news](https://news.google.com/rss/articles/CBMisgFBVV95cUxQNGpNM2NqcmVOa2ctT3ZnLVk1eG0wVVRSaUk0RFRlWTN5a1oteDdKbUQwRkJ4U3BFSnpXVTlZdU1BT08zazJ4QWZ5N0lkajF0NjZhdDFUcE4wWUM3N1gyU0dFbVBKSXF1RGlUTTEyZGtOQlg3RThMZkRUajM5Z2tTUXlGVjlkbjh2c0RzeklOX2hEOG84S1l4b193d003aGc4aUZnQ1ZVVUpZSGpHcXZrSE9n0gGyAUFVX3lxTFA0ak0zY2pyZU5rZy1PdmctWTV4bTBVVFJpSTREVGVZM3lrWi14N0ptRDBGQnhTcEVKeldVOVl1TUFPTzNrMnhBZnk3SWRqMXQ2NmF0MVRwTjBZQzc3WDJTR0VtUEpJcXVEaVRNMTJka05CWDdFOExmRFRqMzlna1NReUZWOWRuOHZzRHN6SU5faEQ4bzhLWXhvX3d3TTdoZzhpRmdDVlVVSllIakdxdmtIT2c?oc=5)
@@ -48,6 +51,9 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **66** 🇺🇸 📹 **New Jersey Christmas storm** — New Jersey declared a state of emergency as strong winds and rain cause widespread power outages.
   - Angle: New Jersey under state of emergency as storm knocks out power · Show: flooded streets
   - 2 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMijgFBVV95cUxOZG9yTGRVcURNczVYX3pueU1OSUVRWEpqU1hxaEpkQjE3SnRPMlBQOUh0SHVEck1LRzh1Ql9xaE1rbWk1TVJWR2cxajNxY1Z5UVp1Q0VOYUFlNnZQLXdzTTJpVHA4ZDRzSGtSNm5nTGk0ak16cmJDYkk2YWJVUFl5Q0l5cDdtRFJzSFdRaWxB?oc=5)
+- **66** 🇺🇸 📹 **Queens power plant fire** — A massive explosion and fire erupted at a Con Edison power plant in Queens, New York, on Christmas Day.
+  - Angle: Explosion and Fire Erupt at NYC Con Edison Power Plant · Show: smoke and fire
+  - 7 outlets · first report 6 h ago · [news](https://globalincidenttracker.com/incident/nyc-con-ed-power-plant-erupts-in-fire-after-explosion-sends-massive-smoke-billowing-into-s-692172)
 - **63** 🇺🇸 **US power grid warning** — The nation's largest power grid has issued a dire warning regarding potential blackouts.
   - Angle: Blackout Alarm: Why the US Power Grid is Issuing a Dire Warning · Show: grid map · Next: potential rolling blackouts
   - 0 outlets · first report 41 h ago · YT best: Fox Business 238K in 7.2h · [news](https://youtu.be/ofxFov9Tnys)
@@ -62,7 +68,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 2 outlets · first report 39 h ago · [news](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOT2pubzJ3MU1vWG9OclRlQk8wR1RmZUpIWDFSek94RmJYdl81MEhVNk1Ud0J2d3ZRWGR4TER6cmVadXZKM0xzaTNsaWtyeWVtLVB2a2hOeUNzVDE1QU5WWnF0M1hIaVhrbFZPb1k5bUNlSWxoeFZybE1LT1lxdG1BV21Icm9SRWQwNXhWUWJmSzZubjFHYVVwdVluYzdJNk5hV1YxOFBFM1BwdlNkSmhfekdtWVZpNlppd1Y2cC11QlVYcjYtZF9VTDFOUGNYZEhXNHc?oc=5)
 - **62** 🇺🇸 📹 **Webb County warehouse collapse** — Three people are dead and several injured after a 40,000-square-foot warehouse collapsed in Webb County, Texas.
   - Angle: 3 dead in massive Texas warehouse collapse · Show: collapse aftermath · Next: investigation report
-  - 4 outlets · first report 40 h ago · [news](https://news.google.com/rss/articles/CBMiogFBVV95cUxQajRUVjNkT3hadkpxTTNVa1p3cE5yaE9RM1A1cG1KMVBuUGJKSGxyb2hXdVRVSzJXSnBNZ01aYUVxa1MweFVUYktYV3JoNVFDcnpLdE15VGdVZFVTUm5oMjhpcVd3Sjg4RGRTZ1FsTVVYN1dGcjRhMTF2U3lTdjQyTFl2YUlXUkowRTV0dnFPUG8xMlY4NWhkemRNLUJjaXVNM3fSAbYBQVVfeXFMT0Jfa3h6OTItcFh2a1NYcHN2Mkl3R1l3VXdIaWJqVDE1cm00c0hhNWVkVXdqbVM5MUZ4VWJ1c1NWTDkzMEFENTJEZ1VsWFVwUW1SN095SnZ5enhpM1RTRmpEVm1pMGNmNkpnSlYxeVBYSHZkcnFkYjBWblBEVXFWQldzZDJ1TlhxX2Y1OUNVelh3YmZFTS1HUUhtWlZFVjRNcV9jNVRXaWZfUG8zcm83Q2FNNFI3RGc?oc=5)
+  - 4 outlets · first report 41 h ago · [news](https://news.google.com/rss/articles/CBMiogFBVV95cUxQajRUVjNkT3hadkpxTTNVa1p3cE5yaE9RM1A1cG1KMVBuUGJKSGxyb2hXdVRVSzJXSnBNZ01aYUVxa1MweFVUYktYV3JoNVFDcnpLdE15VGdVZFVTUm5oMjhpcVd3Sjg4RGRTZ1FsTVVYN1dGcjRhMTF2U3lTdjQyTFl2YUlXUkowRTV0dnFPUG8xMlY4NWhkemRNLUJjaXVNM3fSAbYBQVVfeXFMT0Jfa3h6OTItcFh2a1NYcHN2Mkl3R1l3VXdIaWJqVDE1cm00c0hhNWVkVXdqbVM5MUZ4VWJ1c1NWTDkzMEFENTJEZ1VsWFVwUW1SN095SnZ5enhpM1RTRmpEVm1pMGNmNkpnSlYxeVBYSHZkcnFkYjBWblBEVXFWQldzZDJ1TlhxX2Y1OUNVelh3YmZFTS1HUUhtWlZFVjRNcV9jNVRXaWZfUG8zcm83Q2FNNFI3RGc?oc=5)
 - **60** 🇺🇸 📹 **maine-christmas-power-outage** — 
   - Angle: 30,000 Without Power in Maine on Christmas Day · Show: storm damage photos · Next: power restoration update
   - 2 outlets · first report 2 h ago · [news](https://news.google.com/rss/articles/CBMiakFVX3lxTFBrWVZTZjlLc0Z1Z3VWRW1zSW1aQXRSemlNTjZwdEdZQXgtMXo5RHFBNlBSbU1OdkVPUlRmaWFrUXFpNjJkWXFlNm0tYWhsQTVpaXdwZmNTNGdlSmRBaVZuMUdjaWkyeFBrSGc?oc=5)
@@ -81,8 +87,8 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **57** 📹 📨 sent **Northern China chemical plant explosion** — An explosion at a chemical plant in northern China killed at least two people.
   - Angle: Deadly Explosion Rocks Chemical Plant in Northern China, At Least 2 Dead · Show: plant explosion aftermath · Next: Official casualty update
   - 13 outlets · first report 45 h ago · [news](https://news.google.com/rss/articles/CBMixAFBVV95cUxOeXJjTzYtVUIxNVRyY0RNbkluWlBpbVRFSjlWV1c4RHJRVmQ2djRhRDJ5c2JycTFzR25NclJjQkVSaHhRb0FMYnk3VmJCV01NWVVjSk1UUXk4NWgzMlBacFJHNTVVUkYxUTFWcktWWnM4eU8yRWZLSXEzNTJFZlJtUFZSbHI1NWZpOFI2N0NrQUplTjROMS1kd0xFVEFOMFRwQmxMV3gwbFVwdXRxS2VFM1U1czVBQXpRWHZkSml5ZHBSaWVn?oc=5)
-- **56** 🎥 **China chemical plant explosion** — Five workers are missing and one is injured following an explosion at a chemical plant in Shanxi, China.
-  - Angle: 5 Missing After Chemical Plant Explosion in China · Show: aftermath footage · Next: official investigation results
+- **56** 🎥 **Shanxi chemical plant explosion** — Five workers are missing and one is injured following an explosion at a chemical plant in Shanxi, China.
+  - Angle: Five Missing After Chemical Plant Explosion in China · Show: plant aftermath · Next: official investigation results
   - 68 outlets · first report 44 h ago · [news](https://news.google.com/rss/articles/CBMiogFBVV95cUxOZ3VWclZrR20wam1HRGVSV2ZCUS0wWFBzck1uRWFiREZrX2c5TXkyWDdKQjdkeVFJU0t0R3U0b3FZUXFMU3l1cW56UV9kOGYzaFhxNFItVWRhb1pzMEVuaTNwRGRqNFViSDVFemUxcnZWRVRBMVh6a2JfMzNWUHhWUnBwWVVreDVzdlZpdzdfTVZSWndIckxqSjNvemNxZURoVUHSAVpBVV95cUxQWTRWV3EyVXE4T3haX3lwUDVQSFh6TlE0RlFaV3BYM3A3a0kxT0IyRy1jSmhKRUVNcnVvcXVHRnExeDVCVWp6NVlpc3RhODFfUmplTzRpejlIMFE?oc=5)
 - **56** 🇺🇸 📹 **Kravis Center parking garage plunge** — A vehicle drove off the fourth floor of the Kravis Center parking garage in West Palm Beach.
   - Angle: Vehicle plunges from fourth floor of West Palm Beach parking garage · Show: garage scene · Next: police report
@@ -138,15 +144,18 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **45** 🇺🇸 **Iowa explosion sensors** — Scientists warn that air sensors may have failed to detect the plume from the recent Iowa lead explosion.
   - Angle: Scientists warn sensors may have missed Iowa explosion plume · Show: none
   - 3 outlets · first report 20 h ago · [news](https://www.the-independent.com/news/world/americas/iowa-lead-detonation-safety-b3107860.html)
-- **45** 📹 **Meghalaya mine explosion** — Several people are feared trapped following an explosion at an illegal rat-hole coal mine in Meghalaya, India.
-  - Angle: Several Trapped After Illegal Coal Mine Blast in Meghalaya · Show: rescue scene · Next: recovery of bodies
-  - 19 outlets · first report 6 h ago · [news](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcVlRQ1FlZWhocklpZk1RcW1DaUxjbEJMaGFIMEJqRXVTMG1tMDdXbFRNUTg0MUU5NmRINFhITy05WWZONThicU5VTWNkb25nSmNrdUI5ZHJTMGxrYnlnaVlqbTA1aHVxMDYyRzdfNi0zRElCS1Z2eGtGYVRLdThJN1dVMWIxNkxJWEZTRHhLZFFSXzB4UU9MV1U2eUFaZWp6Q2pHYUtMNk5BZXppZE9vTlhHd09USndWX0hzeVhaUDHSAccBQVVfeXFMTUlPbGVtdGNGQ0VJYWRBQVlyc1BGTGdQRXFWZHRXcDZKUWthWlVlckFZdDg3VHZFYTA2TU14aU9VcndIeUNZUEs3eldsOTNtYXNWcUpfRHhxMFFQR3AxSHNVUHY1WVUxcWpwUXlnYms5OEdWOFB4bElWYjV5cW1yRW16b2NMNjJyUFhRQUxlMjlxVDdJSDVRNlBKc0pwZkZWMjhLUGtYdjFTdjVCRU0wZlMtem1tQndOcUJOeUFaaDhKNmVfZlZ0QQ?oc=5)
-- **45** 📹 **Meghalaya coal mine explosion** — Five workers were killed and several others are feared trapped following an explosion at an illegal coal mine in Meghalaya, India.
-  - Angle: Five workers killed in Meghalaya coal mine explosion, others trapped · Show: rescue scene · Next: Rescue operation update
-  - 5 outlets · first report 6 h ago · [news](https://news.google.com/rss/articles/CBMiO0FVX3lxTFBTMlhzM1VpdlFIblF3Sy1hc0xOc056SW9sMnItTzFKVVd1NkxwTUZHM0N0SFlVa29uaWZB?oc=5)
+- **45** 📹 **meghalaya-mine-blast** — 
+  - Angle: Several Workers Feared Trapped After Blast at Illegal Coal Mine in Meghalaya · Show: rescue scene · Next: recovery of bodies
+  - 8 outlets · first report 6 h ago · [news](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPc3VONmVyRmxCVkpsVVBHWnV2WjU5TThzV3RBLTVsV3VjeUxHTzRSaGxjdHVlQ3plQlMxWktHVzdJZ2V5Rm5fWkJiemlwdXZFOEE3ZGpsanBNdVVwcF8xcFhXUlZ4WnFHM21Ic3BwWGRZYzdDbHZESnlfbEdTeEhLMDFMSy0tMnE4aHNSVFpSMENlZi1GOHV4eUxIeVI2dDhveFBhbFlPSWl1dDNFSTFvMmlKMmlYZ2M4V09YMzhLcURENG16STYyV2RFcUw1T2pNQ1BpcjU1T0Q?oc=5)
+- **45** 📹 **Meghalaya coal mine explosion** — Multiple workers are feared trapped following an explosion at an illegal coal mine in Meghalaya, India.
+  - Angle: Multiple Workers Feared Trapped After Illegal Mine Blast in India · Show: rescue scene · Next: rescue operation update
+  - 29 outlets · first report 6 h ago · [news](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcVlRQ1FlZWhocklpZk1RcW1DaUxjbEJMaGFIMEJqRXVTMG1tMDdXbFRNUTg0MUU5NmRINFhITy05WWZONThicU5VTWNkb25nSmNrdUI5ZHJTMGxrYnlnaVlqbTA1aHVxMDYyRzdfNi0zRElCS1Z2eGtGYVRLdThJN1dVMWIxNkxJWEZTRHhLZFFSXzB4UU9MV1U2eUFaZWp6Q2pHYUtMNk5BZXppZE9vTlhHd09USndWX0hzeVhaUDHSAccBQVVfeXFMTUlPbGVtdGNGQ0VJYWRBQVlyc1BGTGdQRXFWZHRXcDZKUWthWlVlckFZdDg3VHZFYTA2TU14aU9VcndIeUNZUEs3eldsOTNtYXNWcUpfRHhxMFFQR3AxSHNVUHY1WVUxcWpwUXlnYms5OEdWOFB4bElWYjV5cW1yRW16b2NMNjJyUFhRQUxlMjlxVDdJSDVRNlBKc0pwZkZWMjhLUGtYdjFTdjVCRU0wZlMtem1tQndOcUJOeUFaaDhKNmVfZlZ0QQ?oc=5)
+- **45** 🎥 **Assiut building collapse** — Two people were killed when a building collapsed in Egypt's Assiut governorate.
+  - Angle: Moment building collapses in Egypt’s Assiut governorate · Show: CCTV of collapse
+  - 5 outlets · first report 7 h ago · [news](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOaDR5QW5Kc3pCd05acjZFMDIwMjlTUkZ2THZueGl4RGhETVZVbFdhOGlfY0NkREN6Y0pMUExxd3BjVFR5X0VlNVZjQUlQcWI4ZFNnTFJhaTl2WmJ2Zk1QUUJXQ3o3d1JJMWRLTGhnWFBRTlhxWnFDbHRwemtFa1BBMmRvZmlEb1NpMkhpYVdGMjZnWTF5ZHFsZnJIMy1BRmRIZDFXMXNNQXByUdIBrwFBVV95cUxPUW5hS3JIVjFpREhVSGdaS25mQ1M4MUtoa0kzZ2QzSUM2bjc5VlJDMV9sRXA5LWp1ZkdNRzY2MGRBR3JNbnNsVWNTRzlBbGVfTXJRcjlPVEdqVkJzT0wycTZvck52Y2dpQ0dwSmY4emtoY2J0ZnlkMlNxdXExamdZNHVYZGZUYUdqUUowOHMxS0pVbmp3aXpEWHpFQUJGa04xbHEtdTBGaDI3dVVaeTdr?oc=5)
 - **43** 📹 **Istanbul crane building collapse** — A crane collapsed onto a building in Istanbul's Bayrampaşa district, prompting the evacuation of dozens with no injuries reported.
   - Angle: Crane Collapses Onto Building in Istanbul Evacuating Dozens · Show: crane collapse and rubble video
-  - 2 outlets · first report 45 h ago · [news](https://news.google.com/rss/articles/CBMirgFBVV95cUxNb2tvbVdEd2l0WEhvdy1mUkZyemNUV0xGRlZxeERoQy1PWUNGbEJZNVFBQXFOWVpiSjRGUTdTdmhTZTBvVHliRHhpeTJuOUc0OGZSTUZKNjg3QmZsbU8waE16VFZQTlpsdDNkRlotaUFRM3hCZnJsZTZWc2tnYnMxY0EtdGxobDhCaC05czFuR0N1RkhRZFN6WUpvQ0VVNFNicmJTbHNUc0FHdXJfT3c?oc=5)
+  - 2 outlets · first report 46 h ago · [news](https://news.google.com/rss/articles/CBMirgFBVV95cUxNb2tvbVdEd2l0WEhvdy1mUkZyemNUV0xGRlZxeERoQy1PWUNGbEJZNVFBQXFOWVpiSjRGUTdTdmhTZTBvVHliRHhpeTJuOUc0OGZSTUZKNjg3QmZsbU8waE16VFZQTlpsdDNkRlotaUFRM3hCZnJsZTZWc2tnYnMxY0EtdGxobDhCaC05czFuR0N1RkhRZFN6WUpvQ0VVNFNicmJTbHNUc0FHdXJfT3c?oc=5)
 - **41** **chinakuri-mine-survivor-account** — 
   - Angle: Chinakuri Mine Blast Survivor Recounts Terrifying Escape · Show: survivor interview
   - 3 outlets · first report 2 h ago · [news](https://news.google.com/rss/articles/CBMilgJBVV95cUxPTXFzS3NmWDRmUW1SeERtU1oyMTMtbjZkckl0WGtGTkxpRzYxVXNxRm5sUVVSOWpLRUxqNGQwX1E5bjlZY3NBOGZ4anRtN3M3YVZjbHdnQ3ppOW83eXR3akM3TGNfaHY0NmNQVkZqSWhobDloQ1R5WkNFLWhSSktwSnJOX0tLdmNpRXlacmRDdW90alNXU1R5RVc1Q1MtQkpiR3EyZjZRZmpPM1pNNDZabzM1RlE2dGtxd0JQQjNlb1laV1hvMW95NWRGOHRvNjh2VnlMV056TmxHZklEY0pseFc5a2tadHVUQ3o5aWd4VllJQlM1bEkyOTE1MnZxb25QSkZRVlJKdVNzR0F5ekVNcHZZek1BQQ?oc=5)

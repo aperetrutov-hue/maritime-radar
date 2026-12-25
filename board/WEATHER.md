@@ -1,4 +1,4 @@
-# News board — Fri 25 Dec 15:54 Vilnius
+# News board — Fri 25 Dec 15:59 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -11,22 +11,22 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 3 outlets · first report 24 min ago · YT best: ABC News 882K in 10.9h · [news](https://gothamist.com/news/wettest-christmas-eve-ever-nyc-shatters-rainfall-record)
 - **90** 🇺🇸 🎥 **US Christmas winter storm** — A deadly winter storm has caused travel disruptions and flooding across the United States.
   - Angle: Deadly Winter Storm Disrupts Christmas Travel Across the US · Show: storm damage, flooding
-  - 8 outlets · first report 40 h ago · YT best: Eyewitness News ABC7NY 264K in 11.8h · [news](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBYU1o5WENIRElHUnR4aC1zY19QU3pGcG1QZ0tzNFBYLVVTa2RLekRVTXB4cDE0QTQ1U0k0TmdXYmpnSFpzSWhub0NGeXNUS25Mc2c1Qy1qXzdMWTFQYXRJcWpyaDA?oc=5)
+  - 8 outlets · first report 41 h ago · YT best: Eyewitness News ABC7NY 264K in 11.8h · [news](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBYU1o5WENIRElHUnR4aC1zY19QU3pGcG1QZ0tzNFBYLVVTa2RLekRVTXB4cDE0QTQ1U0k0TmdXYmpnSFpzSWhub0NGeXNUS25Mc2c1Qy1qXzdMWTFQYXRJcWpyaDA?oc=5)
 - **88** 🇺🇸 🎥 **Christmas Eve winter storm** — A massive winter storm is causing nationwide travel chaos, including ground stops at NYC airports and interstate closures.
   - Angle: Christmas Eve Travel Nightmare: Storms, Ground Stops and Snow · Show: blizzard footage
   - 2 outlets · first report 18 h ago · YT best: NBC News 373K in 5.4h · [news](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNeW5UbU45TEdrQ29XVEhLRmpyemJsUkpxTWNkTG1fN0F6ZGJmd0E3SVJFX20wajdnY3BSbm5XNVgyU1NWd3VUaWRJQ3JoVXVaOGxUN240QzJUelVLQTNGOHpBNGsydVB0OUlaenR3QXNVR0lSUnN6R2JHekNTLWpaSGZVeWVuTkJnelBLbGJkcGxFaEs1cXZtQzloMDdwdkU1VGRSSjdMTTY5cVhTSHdlbldPaG5BN1BQdVZz?oc=5)
 - **88** 🇺🇸 🎥 **Evadale-Buna tornado** — An EF3 tornado with 140 mph winds struck the Evadale-Buna area, resulting in one death and seven injuries.
   - Angle: NWS rates Evadale-Buna tornado EF3; one person killed · Show: tornado damage
   - 4 outlets · first report 41 h ago · YT best: Max Velocity 2.0M in 15.7h · [news](https://news.google.com/rss/articles/CBMipAFBVV95cUxNMHpGWFRkamdnckJUdFpkM29VODd3aVVVVElRSm9QdjVFTEpaZ3NlcW50MHNTSl8yc1FyS2JvOGFoZ2lYNFM5MGhjc296WVMyZDYyRUg3YXZ4NDUxclNYR1VvR2dKcUZtWkNWenYtTG0zeGRlZTVPZXR6ekYxckNPMVRHSmVxU3BKQk11VDMybWhoYVhxYjZyQ0c4VFFVSVJ6enc4cw?oc=5)
-- **88** 🇺🇸 🎥 **New Jersey flooding** — New Jersey has declared a state of emergency across all 21 counties as severe flooding threatens Christmas travel.
-  - Angle: New Jersey declares state of emergency due to Christmas Eve flooding · Show: flooded roads
-  - 3 outlets · first report 29 h ago · YT best: Disaster Watch Channel 735K in 15.9h · [news](https://news.google.com/rss/articles/CBMihgFBVV95cUxOb0ZlNnRUV3lKTVNfOFdaWkliUFF5YUlLcWROS09JYkU2Vk11U2lXbFl0MmZPRFpXWlB4ZFc3eHBtTHROM2cxbldwVU9pSVAtbU1RR3JLM283WnNUNWkxajAxY0hhX3VETGhoUzV6bVBFbjdnX0huRGxDWWE0MlJvNkNtSkFXQQ?oc=5)
 - **88** 🇺🇸 🎥 **NYC Christmas Eve storm** — A severe storm hit New York City on Christmas Eve, causing flooding in subways, power outages for 21,000, and hundreds of downed trees.
   - Angle: Christmas Eve Storm Slams NYC: Flooding, Power Outages, and Downed Trees · Show: flooded subway, downed trees · Next: Damage assessment report
   - 0 outlets · first report 13 h ago · YT best: Eyewitness News ABC7NY 207K in 8.8h · [news](https://youtu.be/B8h-rcCN4L8)
 - **88** 🇺🇸 🎥 **Christmas Eve storm travel chaos** — FAA ground stops and severe Christmas Eve storms have caused widespread travel chaos across the Northeast US.
   - Angle: Christmas Eve Travel Nightmare: FAA Ground Stops and Storms · Show: airport chaos, storm footage · Next: post-storm travel recovery update
   - 2 outlets · first report 20 h ago · YT best: NewsNation 175K in 7.9h · [news](https://news.google.com/rss/articles/CBMijwFBVV95cUxOUDdMSXhqc2p6b2pDTnBjMmY5bFFWQ1UybGFZR3BodDRTX0xianFYSnJmemFFWEpnUXlPUFR4azhNQWVfeUl1TF94SnltcFJ6YWs3ZmZibS1qQXc3SlNDZHdaV1FSbjZieGxXeFNHTGtmMDFTYkVEX2NpT3dPWURkaHNMdXZySC1keFZSUWtCQQ?oc=5)
+- **88** 🇺🇸 🎥 **Christmas Eve storm impact** — A massive Christmas Eve storm caused record rainfall in NYC, widespread power outages, and travel disruptions across the US.
+  - Angle: Christmas Eve Storm Shatters Records: Flooding and Power Outages Across the US · Show: flooding and trees
+  - 3 outlets · first report 29 min ago · YT best: Eyewitness News ABC7NY 303K in 13.3h · [news](https://gothamist.com/news/wettest-christmas-eve-ever-nyc-shatters-rainfall-record)
 - **86** 🇺🇸 🎥 **US Christmas Eve winter storm** — A powerful Christmas Eve winter storm has triggered states of emergency and widespread travel chaos across the US.
   - Angle: Christmas Eve Storm: Millions Under Emergency Declarations as Blizzard Hits · Show: storm footage · Next: landfall and power outage reports
   - 23 outlets · first report 46 h ago · YT best: NBC News 112K in 7.6h · [news](https://news.google.com/rss/articles/CBMizgFBVV95cUxQbDNwME91dVY0c3hoZ1ZQS3R6MFpFUm5GOWk1RmE0MkN4QVV1QWNwajdHbk44RmtQMHNuT3RDQlJfejl4ci10SXZoT1Q3YV94YVEtUXVsVXBnTlV4WEpqY01zRFBFTWcxTXlPQ3BLcFVYRVZ0NnlHWDBxa1NabUFyTjNMWUpIamtnaDVCeWJwYThrT05PQVJnYjB2ZXd3UnBjNkRtUVRUMUJ6b3VkNGFxVmhvbkhjS0hLaXFFSWQzalpSQlVZX284a0ExcmkwZw?oc=5)
@@ -36,15 +36,18 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **84** 🇺🇸 🎥 **Midwest Christmas blizzard** — A major winter storm dumped 14.7 inches of snow in the Midwest, causing over 100 crashes and shutting down I-94.
   - Angle: Midwest Blizzard Nightmare: I-94 Shut Down, 100+ Crashes, 14 Inches of Snow · Show: blizzard footage · Next: Storm cleanup and power restoration updates
   - 0 outlets · first report 38 h ago · YT best: Global Weather Network 575K in 17.5h · [news](https://youtu.be/S5sbwh5aht8)
+- **84** 🇺🇸 🎥 **New Jersey flooding** — New Jersey has declared a state of emergency across all 21 counties as severe flooding threatens Christmas travel.
+  - Angle: New Jersey declares state of emergency due to Christmas Eve flooding · Show: flooded roads
+  - 3 outlets · first report 30 h ago · YT best: Disaster Watch Channel 735K in 15.9h · [news](https://news.google.com/rss/articles/CBMihgFBVV95cUxOb0ZlNnRUV3lKTVNfOFdaWkliUFF5YUlLcWROS09JYkU2Vk11U2lXbFl0MmZPRFpXWlB4ZFc3eHBtTHROM2cxbldwVU9pSVAtbU1RR3JLM283WnNUNWkxajAxY0hhX3VETGhoUzV6bVBFbjdnX0huRGxDWWE0MlJvNkNtSkFXQQ?oc=5)
 - **82** 🇺🇸 🎥 **US Christmas Eve storm outages** — A powerful Christmas Eve storm has caused widespread power outages and flooding across the United States.
   - Angle: Christmas Eve Storm Leaves Thousands Without Power Across US · Show: flooded streets, downed trees
   - 2 outlets · first report 15 h ago · YT best: Eyewitness News ABC7NY 264K in 11.8h · [news](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOSHVnb1BtYnhHdk84OXBaUnF0aW9DZ0s1aTNINHVoNmJNWUFzeXBuUVMyNjN4U1pIZ0UzVnBCWl9IbmN1UF9ZVFJJczFLZ1ktS3F2bVhfWnlOQUloSmVVbmw5Q3lOQm94bk41cFI1LXdOeTZ4RHBtSHQ1cTJNc0xSVkV6T1E5c2NaNlgtT1NHTGtEaEpuUzBfTWRwUDRnZFlTRWNOa0RYc3FNSnp5YVBUbEhYaWdxb1l2LXltZzdXbjRiTS1UNHpoenoxYkNCd1cxTVdETFJZX2pndEE5dnQxZA?oc=5)
 - **80** 🇺🇸 🎥 **New Jersey storm emergency** — New Jersey declared a state of emergency as a Christmas Eve storm brought flooding to the region.
   - Angle: New Jersey declares state of emergency ahead of Christmas Eve storm · Show: flooding footage · Next: storm damage assessment
   - 55 outlets · first report 46 h ago · YT best: 6abc 49K in 14.2h · [news](https://news.google.com/rss/articles/CBMizAFBVV95cUxPZlk5QnY5NEFlSzdKMG1HaGluR3JVRFByMXppLXNZOWM1eTdrSmFqYjFjMGM3QkFCNTlzVHJRSVpoeGRUem1NVDd2dTJZV1Z0cTczTzUtQnotRXNYREVPcXdSd2tpRWRGRnRkMHhjQU5XNVMtVWwtbjFlMzg0WjdoQ0t2dHJjbnFjWVRxMnAzREJITGJkTWIxckU4UzRMN3BmUGlzYm9wM2ZwTllQUVhUQmVpUXZRM21kR1hKTFJTeXZCX2lkRjJaRlNKQnU?oc=5)
-- **78** 🇺🇸 🎥 **Texas EF3 tornado survivor** — An 82-year-old survived after an EF3 tornado hurled their mobile home across a yard in Texas.
-  - Angle: 82-year-old survives after EF3 tornado destroys home · Show: destroyed mobile home
-  - 16 outlets · first report 22 h ago · YT best: FOX 26 Houston 33K in 21h · [news](https://news.google.com/rss/articles/CBMimwJBVV95cUxNXzRVdGhlVEVKMGtJT0FOcEpmQXdSMEpPaGhLSnJYUm9JemFOMGFFNlBFUWdnQnEtVXdhZmY2TDRGdlYxY21PM0IybVhnTl85ZmNFelFza1EtWFl3cGEzUGo2WEFrUVk3RXdFY2l2TU5YbUJBMDZNWUJka09LUGRkeDZ5TWt1UlMyQVpvZkJMcXBsZzlMcGdRSzFxcEFWUXR3YUF6T3VSZnhRVldwb2hOX1BnQnI4SmkwajlrZEVyZTJSb1lWeTNIZmhlcUk3bURkVGdtVGV3UnNvSWoyRFF6dzRGVk0zMmpoY25qSThmMDhvS0hmRXNhM3pPcnV5YUg3OWJoM1NidGQtd2Jrdk9XcllBS2Y2NWhzV1U4?oc=5)
+- **78** 🇺🇸 🎥 **Texas EF3 tornado survivor** — An 82-year-old Texas resident survived after an EF3 tornado destroyed their mobile home.
+  - Angle: Miracle Survival: 82-Year-Old Survives EF3 Tornado That Hurled Mobile Home · Show: destroyed home
+  - 16 outlets · first report 22 h ago · YT best: FOX 26 Houston 33K in 21h · [news](https://news.google.com/rss/articles/CBMimwJBVV95cUxPb3VidDh3al9iOGRCZjl5bW1yNEFjUC1DajdXUkN1eC1lYXRKcHY4V2NCM1RHaUFFZkpuMk5mblh0b05TdkxRcVFWd0VGUF9NODMzRk1LVG5lMDcxY0xzVVdCbmllamJUSkFkQ1dReVIxaW16RURfR3ZBQVRQYm5XcXlhOENwMkN2Wno4Zi1JYmRRN01RenAtc3RTakhlSzFzUWx0dEpJcjhNTEJOV0JrTG1ZUmZoYWs1Qmt1MHhBV3Y2LXZURi1LcFRHSHdBNlBGTTZEdFJWSENIdWZNUWlHRnZtVnZZektmWjk3cDZOb0FNalNfOTRnbVQwSmZGVEZIZTd4RXk4Z3I3Z2kwcXJQdVZqRkZBeW9IaGU0?oc=5)
 - **78** 🇺🇸 🎥 **texas-tornado-jasper-county** — 
   - Angle: EF3 Tornado Tears Through Jasper County, Texas: 1 Dead · Show: tornado damage footage
   - 3 outlets · first report 27 h ago · YT best: India News 55K in 9.9h · [news](https://news.google.com/rss/articles/CBMivwFBVV95cUxOa0Q5bFMzSHUzSW1SUS16YXJIWlVHeXRYVG1IVkJVRDRmMTdJOTdYei1KRWsyXzk0TzlYN3o0c3Q2c3dhck90aGhyQ3Rhbnotdy1UZ1VtSnFRU3ZhVUs3cU92Z3QzUmJPX2FuYjFVSEkwSGtjTzdsZVdyUnlGdThkU1VBTGprN2I1YUxNNW9OckZ2QmV5djREai1TX2tlSVpQUUVzTVQyc3hqRWZnMzR0UWsySFpjMHc0Y2FFTnZiOA?oc=5)
@@ -65,13 +68,16 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 2 outlets · first report 38 h ago · YT best: Global Weather Network 333K in 6.3h · [news](https://news.google.com/rss/articles/CBMinAFBVV95cUxPU3NIaFB1aTFuaVZqelpmMjRSNFJWQk5TSm1QdjBvQ3hpdUdKWTVScTUzc3RJcTVkNmk1QzlTQkVpWExmSWpYOXc4bXp3TzhaVjg5M0FsN05xRDNDWDFjZ1JHYkkxc2xacTRLM2d6X2V4aUxQMlNhcGliM2htenVFQWZySDRybkRwQ0pJd0otMzQzUmdTekM0aHdYUFg?oc=5)
 - **72** 🇺🇸 🎥 **NJ Christmas storm** — A Christmas Eve storm has brought flooding to the Jersey Shore and travel delays to the Philadelphia area.
   - Angle: Christmas Eve storm causes flooding and travel delays in New Jersey · Show: storm footage
-  - 3 outlets · first report 24 h ago · YT best: 6abc 52K in 22h · [news](https://news.google.com/rss/articles/CBMipAFBVV95cUxNbEFwX0tLcklIQ0Fma3FhQWVENWlHUWNCM29sRHM2UjM1M3V6OFRfUG5yeHhuNEx5cGhLSFRsQmFsOFl2SjAyVjNVWHotX3kwX1VPYlZaSUdhR0dXU0RFRXBqbVRiTjdiVXVDaVRvWUtDWDUwMUdBcy1ndmYtQUxuU2hCQzJzOFpGRnQ0VGlFTFhydnhSaW1RR1ZqZWZjTWtycEFZRNIBqgFBVV95cUxOTWF1NURtSmpQbjFkaTNKaGZQY0FidUZBbHRyUkdVMzhleERFd24zN1duNzB2UzhzMEQwcm5QbEg5c1g4aGRRRWxxLUFKQU9JOUNfUnNSTE1IbERkWkZQMFpLVlBMajlnR2tiQWtObUVuQzYycHphZDhWVDI2TUlUVU0wSmxBVFMxbkJPNktfTHp0SzZjb2k1WlRaNmlzeFV2cE5KTmR1ek9mUQ?oc=5)
+  - 3 outlets · first report 25 h ago · YT best: 6abc 52K in 22h · [news](https://news.google.com/rss/articles/CBMipAFBVV95cUxNbEFwX0tLcklIQ0Fma3FhQWVENWlHUWNCM29sRHM2UjM1M3V6OFRfUG5yeHhuNEx5cGhLSFRsQmFsOFl2SjAyVjNVWHotX3kwX1VPYlZaSUdhR0dXU0RFRXBqbVRiTjdiVXVDaVRvWUtDWDUwMUdBcy1ndmYtQUxuU2hCQzJzOFpGRnQ0VGlFTFhydnhSaW1RR1ZqZWZjTWtycEFZRNIBqgFBVV95cUxOTWF1NURtSmpQbjFkaTNKaGZQY0FidUZBbHRyUkdVMzhleERFd24zN1duNzB2UzhzMEQwcm5QbEg5c1g4aGRRRWxxLUFKQU9JOUNfUnNSTE1IbERkWkZQMFpLVlBMajlnR2tiQWtObUVuQzYycHphZDhWVDI2TUlUVU0wSmxBVFMxbkJPNktfTHp0SzZjb2k1WlRaNmlzeFV2cE5KTmR1ek9mUQ?oc=5)
 - **72** 🇺🇸 📹 **Texas EF3 tornado survival** — An 82-year-old survived after an EF3 tornado hurled their mobile home across a yard in Texas.
   - Angle: 82-Year-Old Survives After EF3 Tornado Hurls Mobile Home · Show: destroyed home · Next: NWS damage survey report
   - 11 outlets · first report 22 h ago · [news](https://news.google.com/rss/articles/CBMimwJBVV95cUxNXzRVdGhlVEVKMGtJT0FOcEpmQXdSMEpPaGhLSnJYUm9JemFOMGFFNlBFUWdnQnEtVXdhZmY2TDRGdlYxY21PM0IybVhnTl85ZmNFelFza1EtWFl3cGEzUGo2WEFrUVk3RXdFY2l2TU5YbUJBMDZNWUJka09LUGRkeDZ5TWt1UlMyQVpvZkJMcXBsZzlMcGdRSzFxcEFWUXR3YUF6T3VSZnhRVldwb2hOX1BnQnI4SmkwajlrZEVyZTJSb1lWeTNIZmhlcUk3bURkVGdtVGV3UnNvSWoyRFF6dzRGVk0zMmpoY25qSThmMDhvS0hmRXNhM3pPcnV5YUg3OWJoM1NidGQtd2Jrdk9XcllBS2Y2NWhzV1U4?oc=5)
 - **72** 🇺🇸 📹 **Texas tornado survivor** — An 82-year-old survived after an EF3 tornado destroyed their mobile home in Texas.
   - Angle: 82-Year-Old Survives After EF3 Tornado Hurls Mobile Home · Show: destroyed home
   - 13 outlets · first report 22 h ago · YT best: KHOU 11 10K in 7.4h · [news](https://news.google.com/rss/articles/CBMimwJBVV95cUxPb3VidDh3al9iOGRCZjl5bW1yNEFjUC1DajdXUkN1eC1lYXRKcHY4V2NCM1RHaUFFZkpuMk5mblh0b05TdkxRcVFWd0VGUF9NODMzRk1LVG5lMDcxY0xzVVdCbmllamJUSkFkQ1dReVIxaW16RURfR3ZBQVRQYm5XcXlhOENwMkN2Wno4Zi1JYmRRN01RenAtc3RTakhlSzFzUWx0dEpJcjhNTEJOV0JrTG1ZUmZoYWs1Qmt1MHhBV3Y2LXZURi1LcFRHSHdBNlBGTTZEdFJWSENIdWZNUWlHRnZtVnZZektmWjk3cDZOb0FNalNfOTRnbVQwSmZGVEZIZTd4RXk4Z3I3Z2kwcXJQdVZqRkZBeW9IaGU0?oc=5)
+- **72** 🇺🇸 🎥 **Southeast Texas tornado** — A suspected tornado caused significant damage to homes, trucks, and a train car in Southeast Texas.
+  - Angle: Suspected tornado damages homes and overturns trucks in Southeast Texas · Show: tornado damage
+  - 3 outlets · first report 23 h ago · [news](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcTJEb3hyM19Nbm5KRU54UXQwdzZIbEZyT0s5bjhsR1pOVkNDcDF3NFhULXZ1MDYwV2E0Y29xTEV4T1N4SGtJdGZSbU56aDR1LVVPZTVHYlZjSEREUVppYm1STHVZS0o3Y0VGWVFBTjFXbDJiUEo5c3hJT0tHUGVOcDFNUG9aT3V3b1BCd2JjWHlJQ0s4eHlzT0xXRkNJUUtMZ09MakxaN1BoTW11TGcwUXBkU09DaTZrdUNr?oc=5)
 - **68** 🇺🇸 📹 **Christmas Eve storm** — New Jersey has declared a state of emergency as a major storm threatens heavy rain and flooding on Christmas Eve.
   - Angle: New Jersey declares state of emergency ahead of massive Christmas Eve storm · Show: storm preparation · Next: storm landfall
   - 14 outlets · first report 46 h ago · YT best: Eyewitness News ABC7NY 258K in 14h · [news](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdXRLVDl0ek5YZjVRQzNXMVpGZjl3RnBhbGZnRnZTNkdBbk4wZkVYUnMtTkV3bnNNX3dJWDhjVWViX0xvaUhZTkpRc2hoX1ZlZDZfa3RaRUlBWjFyUVY5RzBvWWZIWGZFcVg3RFVxa2VHLUg3TEFldTNSRXZHM1hiOUdYR2l1V1ItWll1TjhHX2VyeHFGdVp1QngzUjV1NW1aYUc5cFdtY24?oc=5)
@@ -144,8 +150,8 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **60** 🇺🇸 📹 **Oklahoma tornado record** — Three EF1 tornadoes in Oklahoma pushed the state's December count to a record 16.
   - Angle: Oklahoma sets record with 16 tornadoes in December after three EF1s confirmed · Show: storm damage
   - 3 outlets · first report 23 h ago · [news](https://news.google.com/rss/articles/CBMipAFBVV95cUxQaHFVRmNmOTJQZ0psT3djY3pLZFdIWjRnN2NQOGVVTWZqMEQ3WU9jcnh3V185LTFxRFpxLXdla25ZTG5iMUQzSWxVN3dUTnlVd3JqNnc3UjJ2RlQzSzN6dTdiUk9MRzFCZUUtSEhlRVFpTWR3UVd0cTcxYkROd2l2Q19uejRjbS1YcFl1cHh5bGVERnJyZGYxMC14cVhXczNyR2hEYQ?oc=5)
-- **60** 🇺🇸 📹 **Oklahoma record tornado count** — The National Weather Service confirmed three EF1 tornadoes in Oklahoma, bringing the state's December total to a record 16.
-  - Angle: Oklahoma Tornado Count Hits Record 16 · Show: storm damage
+- **60** 🇺🇸 📹 **Oklahoma tornado record** — The National Weather Service confirmed three EF1 tornadoes in Eastern Oklahoma, bringing the state's December total to a record 16.
+  - Angle: Three EF1 tornadoes push Oklahoma’s December count to record 16 · Show: storm damage
   - 5 outlets · first report 23 h ago · [news](https://news.google.com/rss/articles/CBMipAFBVV95cUxQaHFVRmNmOTJQZ0psT3djY3pLZFdIWjRnN2NQOGVVTWZqMEQ3WU9jcnh3V185LTFxRFpxLXdla25ZTG5iMUQzSWxVN3dUTnlVd3JqNnc3UjJ2RlQzSzN6dTdiUk9MRzFCZUUtSEhlRVFpTWR3UVd0cTcxYkROd2l2Q19uejRjbS1YcFl1cHh5bGVERnJyZGYxMC14cVhXczNyR2hEYQ?oc=5)
 - **58** 🇺🇸 📹 **Midwest winter storm power outages** — A major winter storm has left thousands of customers without power across Kansas and Missouri.
   - Angle: Thousands without power as winter storm hits Kansas and Missouri · Show: storm damage

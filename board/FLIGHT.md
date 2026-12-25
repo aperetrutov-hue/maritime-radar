@@ -1,4 +1,4 @@
-# News board — Fri 25 Dec 15:54 Vilnius
+# News board — Fri 25 Dec 15:59 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -21,9 +21,9 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **82** 🇺🇸 🎥 **Delta MSP runway slide** — A Delta flight with nearly 200 passengers slid off an icy taxiway at Minneapolis-St. Paul Airport.
   - Angle: Delta plane slides off icy runway at MSP Airport · Show: plane on runway · Next: NTSB preliminary report
   - 21 outlets · first report 27 h ago · YT best: WSB-TV 41K in 11.2h · [news](https://news.google.com/rss/articles/CBMipgFBVV95cUxOWUZ3dkw1ZDJxUTNsNWZIZnRNYjNwSTZ6MnJUaXBxYXVqOXIta3lVUGk5NVlmblpVZVV3OEpxYWY0c1pjR0dqWGY4VWpkYlUzdDRhMl8xQ1JZbnpya3hEOWNPSDZDUmdUaUdVekJ1UG5HU2pZdTZ6XzNfNmJKVmwtbncteU1tQUM4RkJLcEx0dUNIVHNUM3Z4bE9QN2ZucURqdGd2bjhB?oc=5)
-- **82** 🇺🇸 🎥 📨 sent **Delta MSP taxiway incident** — A Delta flight slid off a taxiway at Minneapolis-St. Paul International Airport during a snowstorm; no injuries were reported.
-  - Angle: Delta Flight Slides Off Taxiway at MSP Airport During Snowstorm · Show: plane off runway · Next: NTSB preliminary report
-  - 25 outlets · first report 27 h ago · YT best: WSB-TV 38K in 2h · [news](https://news.google.com/rss/articles/CBMilgFBVV95cUxQR1M5dXYxNXZSYXp3cjBfUjE3NzhTWXVkRUdacjloV1pDa01QWmhqNnF6SERseTdic2ZGdWxqUWYxSEpSMV9LQzJhbFBLdmZWNEJxVW1ta01mWThZcjdCRlFMcVR5MTZIUDJMMHpBdkVhRFFCSXh5VHJYOHFXcjBDd2hXeGF3cXMzX0dHd24yZ21ycWRESkE?oc=5)
+- **82** 🇺🇸 🎥 📨 sent **Delta MSP taxiway incident** — A Delta plane slid off a taxiway at MSP Airport during a Christmas Eve storm, forcing the evacuation of nearly 200 passengers.
+  - Angle: Delta plane slides off snowy runway at MSP Airport · Show: plane on snow · Next: NTSB preliminary report
+  - 25 outlets · first report 27 h ago · YT best: WSB-TV 38K in 2h · [news](https://news.google.com/rss/articles/CBMipgFBVV95cUxOWUZ3dkw1ZDJxUTNsNWZIZnRNYjNwSTZ6MnJUaXBxYXVqOXIta3lVUGk5NVlmblpVZVV3OEpxYWY0c1pjR0dqWGY4VWpkYlUzdDRhMl8xQ1JZbnpya3hEOWNPSDZDUmdUaUdVekJ1UG5HU2pZdTZ6XzNfNmJKVmwtbncteU1tQUM4RkJLcEx0dUNIVHNUM3Z4bE9QN2ZucURqdGd2bjhB?oc=5)
 - **82** 🇺🇸 🎥 **Delta plane taxiway slide** — A Delta flight slid off a taxiway at MSP Airport with 190 passengers on board, causing no injuries.
   - Angle: Delta plane slides off snowy taxiway at MSP Airport · Show: plane on taxiway · Next: NTSB preliminary report
   - 4 outlets · first report 19 h ago · YT best: WSB-TV 36K in 1.5h · [news](https://news.google.com/rss/articles/CBMifkFVX3lxTFB2ZE5ucEVzakdVbFNFV3pBbW8zTlEzZVlkZ1R5SVpEaS1MYzRFeWVTQkhJUXQ4Ym05Rjl1NlpFeGRBZE5sQkxIdUdxN1U5QmR1enhvTFJrTmR5YmUzYmlBZHI0RklISW8wdkY3TEhjVURxYWRyUnRWY2IzQ3pzd9IBgwFBVV95cUxOaDJfUE9iS3IzTV9PcFNlZXpVLWZTejhRLXZzUjNtaGduaENadTJvY0x0VVEzemdDa3NsYVdjSERpMFdfSXJJN3QzeXdEZXUtSXBqbTU1VlY2UU9iQXFGNEM0andfWmZQTHp1SWhFM0thcTVPbndiaWhnWVZ3UGF2ZmlnRQ?oc=5)
@@ -35,7 +35,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 3 outlets · first report 23 h ago · YT best: NewsNation 25K in 3h · [news](https://news.google.com/rss/articles/CBMimgFBVV95cUxPek9oaXZBbllWbzhkNW1jV2xfUzlsQ2ZSXzIxaERoODNmLTJTcU1JZVVrejN1dEZRNTh3d2xya0g0TF9HanZ3dUkteEt5TFQySEhZV3VpMkZscTBQYUF2dnNNT1o2OWlpdzRzcWlVRkQ1UGFXc2t4UUgxb2Yya0ZmZmhGaWF2cWhDRmNDcmxYV0p2MjZkZWliRFlR?oc=5)
 - **72** 🇺🇸 🎥 **Delta flight taxiway incident** — Delta Flight 868 with 196 people aboard slid off an icy taxiway at Minneapolis-St. Paul International Airport on Christmas Eve.
   - Angle: Delta Flight Slides Off Icy Taxiway at MSP Airport · Show: plane on snow · Next: NTSB preliminary report
-  - 4 outlets · first report 18 h ago · YT best: WSB-TV 41K in 10.2h · [news](https://news.google.com/rss/articles/CBMiiAJBVV95cUxORkpINFBXLXI4VFpDdEF2SVZoWF9UVkJnU1ZHSUQzczFRNnpuandnaGJwZFBlRjZFWlc1ZE1uV3Q1Y0tfeHE4SjE1TDhRNzlMOWpyLW1TQ1E1SGlHYzZVSmctWDZGeE93amVmOU5Ed3VST2hSRnVVRUlEZE5fUmxpN29TR3JjdTM1Tk1va0JrNF9qNk14SUo0SnBSZ1hoWmxIWmw0YURLQ0g1VWFKU2pwUGtoMGVFdHg4VHVoRlV0WG5rSktkUUdOUUJSdDNDaHJzZWxneUZvYUVrdDFTclM2c1FKV2FUXzA0bDRTWmFXTGJrU045VnFvNUl2RlVKZFNJazAzQmc5MjQ?oc=5)
+  - 4 outlets · first report 18 h ago · YT best: KSTP 5 Eyewitness News 316K in 19.3h · [news](https://news.google.com/rss/articles/CBMiiAJBVV95cUxORkpINFBXLXI4VFpDdEF2SVZoWF9UVkJnU1ZHSUQzczFRNnpuandnaGJwZFBlRjZFWlc1ZE1uV3Q1Y0tfeHE4SjE1TDhRNzlMOWpyLW1TQ1E1SGlHYzZVSmctWDZGeE93amVmOU5Ed3VST2hSRnVVRUlEZE5fUmxpN29TR3JjdTM1Tk1va0JrNF9qNk14SUo0SnBSZ1hoWmxIWmw0YURLQ0g1VWFKU2pwUGtoMGVFdHg4VHVoRlV0WG5rSktkUUdOUUJSdDNDaHJzZWxneUZvYUVrdDFTclM2c1FKV2FUXzA0bDRTWmFXTGJrU045VnFvNUl2RlVKZFNJazAzQmc5MjQ?oc=5)
 - **72** 🇺🇸 🎥 **Delta flight runway slide** — A Delta flight with nearly 200 passengers slid off an icy taxiway at Minneapolis-St. Paul International Airport.
   - Angle: Delta Flight Slides Off Icy Runway at MSP Airport · Show: plane on runway · Next: NTSB preliminary report
   - 2 outlets · first report 18 h ago · YT best: FOX Weather 33K in 11.4h · [news](https://news.google.com/rss/articles/CBMirgFBVV95cUxNbldRSU5zWjREb25pLV9qR1JnZVE2bUlZUGM3dWtHS0pjaDNWZTlYSzY1TnZMWEFzclB3X3BGVzhDa1J3b1BZSGhfdUJGRjRKS05zOUVTZ1V5R2xIODVXek9pY2tOTUZpNFl1NElRZWtGWDJSQVBKc2FFWjEtOHdRcDg1SVpLLUMxdFE3N2ozdUhtWlliOEtEZ3ZHYmxFQk5aMXdoUy1qVjdDNzlFdGc?oc=5)
@@ -72,8 +72,8 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **64** 🎥 **Pelita Air emergency landing** — A Pelita Air flight made an emergency landing after a power bank caught fire, filling the cabin with smoke.
   - Angle: Mid-Air Horror: Power Bank Fire Forces Emergency Landing on Pelita Air Flight · Show: cabin smoke
   - 7 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMi8AFBVV95cUxQTHp3V2hZSTZoeVJrX0xNTUdRaFB5NjlCSFg2dGw4Ymd2ZDM0ZFNzUDVlV1dtZnprY0NHYTZNeVNMUzF3MlhpaW1OU2lIM1pjdUpnVkZ2NU1La2x6UkI5LVJGOFRqTG1vYmxiLVVuS1pVSEpwTFN6RGR0QmFDTDNsVTBfVEVlSnpNR1BudUJrWW85dWJtNGZiSDdFaDRGb0wxcU5YMnJrVF8yWko3cUNZLTNXdUNIc2FHTjRJd2E5djJwVGtXbXNVTk5WVHVtNXRiYjhIaHpsY2cxVHdmRERTTEc4Sm5xaE5VN2plbVNXTmU?oc=5)
-- **64** 🎥 **Pelita Air emergency landing** — A Pelita Air flight made an emergency landing in Indonesia 18 minutes after takeoff due to smoke and flames in the cabin.
-  - Angle: Pelita Air Flight Makes Emergency Landing After Smoke Fills Cabin · Show: smoke in cabin · Next: NTSB preliminary report
+- **64** 🎥 **Pelita Air emergency landing** — Pelita Air flight makes emergency landing in Indonesia 18 minutes after takeoff due to smoke in the cabin.
+  - Angle: Pelita Air flight makes emergency landing after smoke fills cabin · Show: smoke in cabin · Next: NTSB preliminary report
   - 8 outlets · first report 26 h ago · YT best: iCkEdMeL 106K in 5.8h · [news](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQM2F5YnhTUy1KQ3YyLTlJVmM5UzJBeVhtemxjU3RsdjBGOUd2NVphaml2OURPbkMzd3pVNzlwcmxUTHRVYUpkSU9hSjV0dzFDTnhEaW40NDU2amduMlJFdGVOV1M1Q083TzktS0YxRTVTT1RCUmV0ZzFPUUpROEhNbkxobzhfVk5BZlpGQm1ZR2JOaUU0NFBDcXNtODJvUThyZHY0cHlOaE1RZjVTMzRhZENUSUlORmNj?oc=5)
 - **60** 🇺🇸 📹 **MSP airport incident** — Nearly 200 passengers were evacuated after a plane slipped off a taxiway at Minneapolis-St. Paul International Airport.
   - Angle: Plane slips off taxiway at Minneapolis airport · Show: plane on runway · Next: NTSB preliminary report

@@ -1,4 +1,4 @@
-# News board — Fri 25 Dec 15:54 Vilnius
+# News board — Fri 25 Dec 15:59 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -14,7 +14,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 3 outlets · first report 16 h ago · [news](https://news.google.com/rss/articles/CBMijgFBVV95cUxPSkdGYTZPVUo5bEpscFBXb2dpcEN0c2lzenpERi0zbVZ0aWsyN2pZRkZRWlU5S093ZWhKTW5QQUJaQ193RWtlWjBOUkQ1Umw2ZGtPZmdOd0NyVXgzdE5BaEZSeVNmaUVrSURxQy1KZmhxZld1WExMS3huSE5jckdKZ09sTE9FSy0xS0xKVEJ30gGiAUFVX3lxTE00Sl84eDFwTzVudmZtSGl4UEpfMmo0a3UwWHRSbzZDMkVLZWlsaEdGU28xd0J5dUYyN0V1Q0w4bkd3MFlqZmR0eS1MOFlnS0NzU0VMQnZmY0xEb0xKRzdDRG9GUDhBS2tGbVFKSU15R0ViRTdJM09Bb3AxR2NaS083T0ozR0tnbVlVakZCbjVlaUNiUXFzWlp6RTRpd0NQZ2NOQQ?oc=5)
 - **55** 🇺🇸 **Pittsylvania County dog attack** — A 2-year-old child has died following a fatal dog attack in Pittsylvania County.
   - Angle: 2-year-old child killed in dog attack · Show: photos
-  - 3 outlets · first report 16 h ago · [news](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUG1XUWNxV3VHVjJTM1FkUnk2MDhyQlNHN0M0aHUtSGtmMmlsQkFkd1lJZlVDMEJZVGdOUHlpQzdnNHUxUkItSXJQYmFTbVdiOGtZU3kycGtpUTZmWUxkRUFIUDE0ajlHMTd1ZWI3X2J0R0RlUFYxTVpyWmdjbjRkYXB4YV9Bb1pHZm41TXFaZW4zdG9SVjFRSjN6cWVUSTIyUE0zbWc5RlhoUQ?oc=5)
+  - 3 outlets · first report 17 h ago · [news](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUG1XUWNxV3VHVjJTM1FkUnk2MDhyQlNHN0M0aHUtSGtmMmlsQkFkd1lJZlVDMEJZVGdOUHlpQzdnNHUxUkItSXJQYmFTbVdiOGtZU3kycGtpUTZmWUxkRUFIUDE0ajlHMTd1ZWI3X2J0R0RlUFYxTVpyWmdjbjRkYXB4YV9Bb1pHZm41TXFaZW4zdG9SVjFRSjN6cWVUSTIyUE0zbWc5RlhoUQ?oc=5)
 - **45** 🇺🇸 **UK coyote incident** — A University of Kentucky student was cited after a dead coyote was dragged through campus by a vehicle.
   - Angle: University of Kentucky student cited after dead coyote dragged by car · Show: campus photos
   - 5 outlets · first report 39 h ago · [news](https://news.google.com/rss/articles/CBMikAFBVV95cUxPMlJFcFY5bXlDVEY3bTRHbnd6RzFFdWRRQ3hJQlZTeG92WHJJbEx2bFF5a2M0aWQ3WUNpcmZXRTNrWDRLVEJkZFNtMFhMSUJ1TW5QbUFnaUhOY1dhWDZWU2d3UTdKLVRxMXliOVQ3TlRLY08tTnlSWDFVcUdXbzFMQUo4Y1A0bzBLUFAwTXJNYno?oc=5)

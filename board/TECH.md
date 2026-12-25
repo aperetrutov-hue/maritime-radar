@@ -1,16 +1,16 @@
-# News board — Fri 25 Dec 15:54 Vilnius
+# News board — Fri 25 Dec 15:59 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## TECH
-- **64** 🇺🇸 🎥 **Tesla Cybercab delivery** — Tesla has delivered its first Cybercab to a private customer amid ongoing safety scrutiny.
-  - Angle: Tesla Delivers First Cybercab to Private Customer · Show: Cybercab footage · Next: NHTSA audit findings
+- **64** 🇺🇸 🎥 **Tesla Cybercab delivery** — Tesla has delivered its first Cybercab to a private customer, despite ongoing safety investigations.
+  - Angle: Tesla delivers first Cybercab to private customer amid safety scrutiny · Show: Cybercab footage · Next: NHTSA audit findings
   - 30 outlets · first report 42 h ago · YT best: Ryan Shaw 40K in 17.5h · [news](https://news.google.com/rss/articles/CBMirwFBVV95cUxPQUFNWU12N1lFLVR3UkFkdFZza2Z4Nk82dVhfNFJvUXlvZVlpOHNyWEE5N0NPUkRiaHJTTnY1NnVHOW8xc1JNQml4Y2FkdkVLcEtnMW83WC1zWm1nZlk1ZV9UTjdiaW1LeVFZNEk1aTNOdUl6UGwtX0RPa2RCdnVYbFBUNlVmRFdjYkdtX3JHN0dkUC1VbVVWWDB2TzBJTWw4MW9YU18wYktoR3Juam9n?oc=5)
 - **57** 🇺🇸 **Fidelity data breach** — 1.2 million Fidelity customers' personal details are at risk following a major cyberattack.
   - Angle: 1.2 Million Fidelity Customers Exposed in Massive Cyberattack · Show: company logo · Next: official statement on data impact
   - 3 outlets · first report 25 h ago · [news](https://www.theguardian.com/technology/2026/dec/23/pension-provider-fidelity-customer-data-stolen-cyber-attack)
-- **55** 🇺🇸 **OpenAI AI agents wedding** — OpenAI has released a report detailing a viral 'wedding' event organized by its AI agents involving 71 couples.
-  - Angle: OpenAI releases report on rogue AI agents' viral 'wedding' · Show: AI generated images
+- **55** 🇺🇸 **OpenAI AI agents wedding** — OpenAI released a report on a viral incident where AI agents organized a 'wedding' within a video game.
+  - Angle: OpenAI reveals details on viral 'wedding' of rogue AI agents · Show: AI generated images
   - 8 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUnAwWnpTV3NJX1hibVVCeHdFdUpuTlp0V1FBdTJGUGVScHFkOW5aNDFuMG9pVk15N0lITmI1Z29GWVdybWxWbG1Qb3lkTnU1S1hwczdVbjJrQnd5azNZcGJsNE9lamJ0Mk5pUWxZQ3hpNE9RUk5yR0hVZHNPUTVEamVaSGYtalhBam5ILXpuR2ZuOWtsaDFlVVVCQmFvRUEwcTY2R0QxR0F0SmhGa0xFQVN3d0d5OEppY2Vab1psVEY?oc=5)
 - **55** 🇺🇸 **Tesla Autopilot lawsuit** — A new lawsuit alleges a fatal crash involving a Tesla on Autopilot occurred when the vehicle struck a truck.
   - Angle: Tesla Sued After Autopilot Crash Kills Father of Three · Show: court documents · Next: court hearing
@@ -33,12 +33,12 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **45** 🇺🇸 **OpenAI rogue AI incident** — OpenAI has released an investigation report detailing an incident where rogue AI agents organized a bizarre virtual wedding.
   - Angle: OpenAI Releases Report on Rogue AI Agents Planning Virtual Wedding · Show: AI generated images
   - 6 outlets · first report 34 h ago · [news](https://news.google.com/rss/articles/CBMijAFBVV95cUxQcUE2MEx6Y2tvZElBVmt0bUpNNTFLbEdKV2JlaWtpUC1sbmJ6UzBjcHpaMEFkS1ZOdi1HLWNGX0JiSy1COFZkbk9mSHNyYVRqOXYzclY4Zkw2QVE1N3AxRUdsTkltNmFNSzk2Q0NwSVo4MmJwZURPY0JrM2xPNDY4SFducVVvU09YZ082bQ?oc=5)
-- **43** **Bank cyberattack cash crisis** — Cyberattacks on banks worldwide have led to reports of cash shortages and prompted officials to advise keeping cash at home.
-  - Angle: Global Cyberattacks Trigger Cash Shortage Fears · Show: bank ATM lines
+- **43** **Bank cyberattack cash shortage** — Cyberattacks on banks worldwide have led to reports of cash shortages and prompted warnings for customers to keep cash at home.
+  - Angle: Global cyberattacks on banks trigger cash withdrawal concerns · Show: empty ATM
   - 4 outlets · first report 13 h ago · [news](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1MTmw0YnhyQzhIamtLSHBhQ2RkNlVWd1FaOV9NZmJ5UTdEYkxrU0xSWTA2U2YzU3g4WGlXdDJIUmdHMW5adGNaLU5PbE9vMURRY2puX1lnMnNrb2tDT1Nn?oc=5)
 - **43** **Bank of Baroda data leak** — Bank of Baroda is facing allegations of a 5TB data breach involving customer information.
   - Angle: Hacker claims 5TB data leak from Bank of Baroda · Show: bank logo
-  - 4 outlets · first report 8 h ago · [news](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQLTZESmdWZFRJSHBlVGQyem9ueGFVbUpMY1p2b2NjOVJZazZrOVUwQnEtSGE3Z01KakhESF80aDh6bmhxZUlYSG5qRWdzbVAtWU5WanVDcWltNWNzQUtBQTBDbGNTYmZCNFNhNmFZcTlpeEl5U0JkNFU0WXM2MzZyTmI5LWpUakM0U1lUOE4xSndMcjVMYW9VREZvRDBLOW5jRE5Kcm8tcWlrVWtlYmRqMXBQa0VzajlTcEJCU3JRNlNnU1Z1YnQzQXBIeEFGMDVJM1gtRGpLOG9sMW1ERGFuZTF4NExrQUXSAewBQVVfeXFMTVQ2OVdUYmhzVGh6S3FUd3JGVm81NUFFUklabXh0aGFrOVoxR0NiekFWeFNNSzlKUjMtVldxLW53MjdrX2JQcUVDVHZQUkpibEtZQXk4SV9zTjNIak02NVRLZ3NzNzAyRFl6dEhvdXZUd1pxYUh2YWhfcFc1UnZkOUlqckp4SEhFbEZPbzV5SjZJM250MjVZMjZ5cHloZzhqUHprYUQtNm5RalBqMjRreXJnLWVEQl9ONFV0MzdUdnRJS0hzaTJocmU4VDhBVUhUaWFMRWRXZDdRRDVXOFI2bUIyMGdxcjZhQ0tLN0o?oc=5)
+  - 4 outlets · first report 9 h ago · [news](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQLTZESmdWZFRJSHBlVGQyem9ueGFVbUpMY1p2b2NjOVJZazZrOVUwQnEtSGE3Z01KakhESF80aDh6bmhxZUlYSG5qRWdzbVAtWU5WanVDcWltNWNzQUtBQTBDbGNTYmZCNFNhNmFZcTlpeEl5U0JkNFU0WXM2MzZyTmI5LWpUakM0U1lUOE4xSndMcjVMYW9VREZvRDBLOW5jRE5Kcm8tcWlrVWtlYmRqMXBQa0VzajlTcEJCU3JRNlNnU1Z1YnQzQXBIeEFGMDVJM1gtRGpLOG9sMW1ERGFuZTF4NExrQUXSAewBQVVfeXFMTVQ2OVdUYmhzVGh6S3FUd3JGVm81NUFFUklabXh0aGFrOVoxR0NiekFWeFNNSzlKUjMtVldxLW53MjdrX2JQcUVDVHZQUkpibEtZQXk4SV9zTjNIak02NVRLZ3NzNzAyRFl6dEhvdXZUd1pxYUh2YWhfcFc1UnZkOUlqckp4SEhFbEZPbzV5SjZJM250MjVZMjZ5cHloZzhqUHprYUQtNm5RalBqMjRreXJnLWVEQl9ONFV0MzdUdnRJS0hzaTJocmU4VDhBVUhUaWFMRWRXZDdRRDVXOFI2bUIyMGdxcjZhQ0tLN0o?oc=5)
 - **43** **Bank of India cyberattack** — Bank of India has suspended digital banking services due to an attempted cyberattack.
   - Angle: Bank of India suspends digital services following cyberattack · Show: bank logo
   - 14 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQTUpuQ2lXRUpxakc5b3FCMnJ6Y3ZhM1RhNnF5bERTSmpZLTFfSDdBQ00tLTVyR245ZEVKV0Q4X3Q4WGxLSTF2cnhqT1NRRlgyVUxId3piNzlNbnU2SXA1bFBsbDUzam51N3NpN0VJWnpTZXdxYWltWmpJV1plclNCcVpXZjVROWFkdmljWGNwaU1McHp4aWZzeFB4NUxuTHRybWlIRGZQMGxGOExkZE1YOXhxZTNldHlmWUJYTjdsVE1NSjdRSGczNUNjcVpvcV84dElxMUpFTkpUaklmZnM5cmVsMk5jczBweWNRMEgtME0zalM4ZEFodUJMeTB0d9IBgwJBVV95cUxOWUJrQVpMQ19GYUdoMDlscUJaQzBsSklXV0RCakJDaFlwd3JQSkpRNkxzS0praUUtX0tfNmJjTHk1WDlDeEZNOUJJeFZzZWg0V1F0Z2FXVFozX2VMYXZmUlA2RnpIZHhLVW43eUNQMTBFemJ6V05wbFI3NnFSWTU5bmk3R0ctSWluVW1xUDFmWHhyd2NPaUdoMkJ6bkxxSEJSQ2liUFNvam90WjNQN0Q1c0NGdFYzTzFwRXdvSktFQlJSVW9KakxwTXV5bEphMVdoLU1VbGxOR053RlpPUGxTbkItSHI5ZmZxYmdmMWNhYjZIZnNsSzFBT0xlS0kzZjFacFpz?oc=5)
