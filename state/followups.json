@@ -760,8 +760,8 @@
   "next": "final recovery report",
   "next_date": "2027-01-05",
   "niche": "ENG",
-  "one_line": "All 36 bodies have been recovered and identified following the deadly coal mine explosion in West Bengal.",
-  "topic": "Asansol Chinakuri coal mine blast",
+  "one_line": "All 36 bodies recovered from the Chinakuri coal mine blast have been identified and returned to their families.",
+  "topic": "Asansol coal mine disaster",
   "waves": [
    {
     "at": "2026-12-20T05:08:48+00:00",
@@ -811,10 +811,10 @@
    "asansol-chinakuri-coal-mine-explosion-death-toll-50"
   ],
   "first": "2026-12-19T00:50:17+00:00",
-  "last_check": "2026-12-24T07:39:40+00:00",
+  "last_check": "2026-12-25T20:25:16+00:00",
   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOaEtwS09PY3k2bVVScXh0a0ZvdmJQaHZRUDJ1ZUt5SE0xU2hzeTRlSlo0S1RiRDhLNnZDT1owRHlHRWxBT2JxVEdCVXFtRGJsb01teXowNGtXSkgzYXk2V1NCdHlTSjdmdGRSYklRREY1OTZDTWxzWjlyc2dqd0hNbldSeHpockZDUHJYbXV3S3JjeHVIbS1vMU9aeV9iZ2JnbXBhalQ0QkNDREZQUldabmcxZURzdGVBSzJuN3ZRRk5iNE9WR1J0THUxOTI?oc=5",
-  "next": "Final rescue and body recovery phase",
-  "next_date": "2026-12-25",
+  "next": "Legal proceedings and final recovery count",
+  "next_date": "2027-01-05",
   "niche": "ENG",
   "one_line": "The death toll in the Asansol Chinakuri coal mine disaster in India rose to 50 as army divers and rescue teams recovered 35 bodies amidst ongoing flooding.",
   "topic": "Asansol Chinakuri coal mine blast 50 dead",
@@ -836,6 +836,16 @@
     "outlets": 5,
     "size": 6,
     "what": "The operator of the Chinakuri coal mine has been denied an urgent hearing for anticipatory bail by the High Court following the deadly blast."
+   },
+   {
+    "at": "2026-12-25T20:25:16+00:00",
+    "dup": "R4 same event, same news under another label",
+    "headline": "All 10 accused arrested in Chinakuri mine blast case; mining firm director, GM held",
+    "kind": "arrest",
+    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxObkVKdWxqRldTX1NMX05NRDBFVlE0dXlOMllYbW40UWJXMDBnY3pyRkwwLUcyNFhHWEMxUXp2R0VlUlVqYkRvSkdYeTlJZzMtY09NemlwQW5DRURadE5jOUk1cjVObWJETWg1cHpHZ1NnSUZjZThTclhKdGZWNlJRbV9xZWlWc2U0Z3FsNV9JQWZLMF8wang4c0RaU0FqbnBxTGYxeGlRT0xkSXJjRjU2SU1KWnZsbVBUakF6NEZ6TlVCVThacktWeExJNEFNeENXUWVTNTM3Z3N2YnVTb2fSAeMBQVVfeXFMTXZMdEV0ZFBpdExBOHFGcmxOMV9Ic1ZTcmFuMXk2dEtraGRBaURhMVpTR1FZVWgyOUFVX2piZUt5Y05aRjJCblo3MGt5MXVVQXlLY3VwSFZUTTlQMTQ0bEZjeHluM3p6VUl0cmxOYnV6eWlJLVBLN1dhaEZWX3ZPUGl5b3hSZ3k3Zks0TWRISHYtTGlCWlg2YnZpWUoyTzFRY0VuX0dQdnZPQmUwcG5zWjMtUGFPN05nUjA2cndXa21XeTRQQnZtMndHcVFlSDJHRWdrVEJkWWxmMGo3Z0VaY05KYm8?oc=5",
+    "outlets": 2,
+    "size": 8,
+    "what": "Authorities have arrested all 10 individuals accused in the mine blast case, including the mining firm director and general manager."
    }
   ]
  },
@@ -4502,7 +4512,7 @@
   "added": "2026-12-25T17:58:12+00:00",
   "first": "2026-12-24T10:00:00+00:00",
   "last_check": "2026-12-25T17:58:12+00:00",
-  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUnRJNzZ2dEtMc2t6dmVHVE1jVTN5ZFJWY252QTZqa1pqNFNLblFhZUt6MGdTWGVhOGJVcDdNUE00MVBQTzNZRk9MeHowZnptN0VCOVZNN2djRTEtbmZ1QVVqazh4RERyQ1NJNzZtTjlVUUNBX3VUZW5rb3dWR1pwM0VYdDVVSlVfMG5CRU9vckZhQUdyOWc0UQ?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOTUg3TEpFT1ZKZmNGSHlwbWhMckpFUk9melA1MnQ0MlFVUzdmYkstN29hTDdTazdTQWJhc1FlTVRfNEtMTjlqZ1JRN196NjgycnZ5RV9UaUZQOUJOR29fOWw5ZlYxM3g3Mk9EbXo1TUNYUnhiTUZUZ2VscFlZeWRZV3I3NWZqUG53SF9EcXVZMkg?oc=5",
   "next": "NTSB preliminary report",
   "next_date": "2027-01-25",
   "niche": "FLIGHT",
@@ -6663,12 +6673,12 @@
   "added": "2026-12-25T02:41:53+00:00",
   "first": "2026-12-24T20:15:00+00:00",
   "last_check": "2026-12-25T02:41:53+00:00",
-  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZ1Q0Wld6RERzcnlCVTlScTF4QU91c0NDV3ZVZEUySzMxYUhHdHRyUjBHMWl3TWhFZTRzRVhWQjZLdDBlemJYUU5SdHl1NnkwSFJyZm9qUUVsc19DR3dyaXlRZDJHR2tudkhKZDlucVBsazlzRmdXaHJpZ0dEY0NmN3lTUmlUeHhfTldJUGNKeTFEX2prcTRyRmJieTZPd1BHSmc?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSXAxWF9ReUt6Q0k0LUxSYlhPT29VSFo0dWNwYlNUbXhEZE1LVVo2MEhlUkxmS3pCX2pGUGQ3WUhKVTNrbVhiSFVfQWNDUWV6Vjl6UUNKV1Uwby01NXZpOVpneWltWmx6RG1zQ3FBd3dyQTExMkpfM1h3Q0E3WmFqeTYwT1JENXZYcFVOMGh3ZzRKb1VVdy0ySnc5M0VLREwxMmd4S1BKS2o1YWpPVTAybzBsWTlockNv?oc=5",
   "next": "damage assessment report",
   "next_date": "2026-12-28",
   "niche": "WEATHER",
-  "one_line": "Governor Brian Kemp declared a state of emergency as heavy Christmas Eve rains flooded roads across southern Georgia.",
-  "topic": "Georgia flooding emergency",
+  "one_line": "Governor Brian Kemp declared a state of emergency as severe flooding and 11 inches of rain impacted Georgia counties.",
+  "topic": "Georgia Christmas flooding",
   "waves": []
  },
  "georgia-flooding-evacuations-11-inches": {
@@ -6861,7 +6871,7 @@
  "hialeah-postal-employee-charged-customer-confrontation": {
   "added": "2026-12-19T10:57:01+00:00",
   "first": "2026-12-18T23:39:01+00:00",
-  "last_check": "2026-12-24T07:39:40+00:00",
+  "last_check": "2026-12-25T20:25:16+00:00",
   "link": "https://youtu.be/MoygdzBa318",
   "next": "court arraignment",
   "next_date": "2026-12-22",
@@ -7923,10 +7933,10 @@
    "the-plaza-nyc-hotel-close-renovations"
   ],
   "first": "2026-12-18T12:47:29+00:00",
-  "last_check": "2026-12-24T07:39:40+00:00",
+  "last_check": "2026-12-25T20:25:16+00:00",
   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQcTBsZlh5NUJFRDFEeU9SZWoyRnMwbjJnMzZ5WmZvLWZ1R05FaTdCcDJYMENzRVdubnhIRDk4TGtEZHhPX2UwellyOWhNeFhEdWJRT1VsNE9KYlowcGNPVi02X2M4dTVuc3JFalFrZ1dDai1UaDA2V2t2VElhSmNpNVFKaUVVbzlpSUZoZTVGY1pVRTRyVVI3Wmd5aDZCQXJMbVdCMXVZTm5FVUl5c0cwOGpkdkE2YnNiQ19GSVBHVQ?oc=5",
-  "next": "court sentencing updates",
-  "next_date": "2026-12-25",
+  "next": "Trial proceedings",
+  "next_date": "2027-01-15",
   "niche": "VIRAL",
   "one_line": "Hundreds of mourners and family members gather in New York City for the funeral of chef Jacky Liang.",
   "topic": "Funeral for NYC subway attack victim Jacky Liang",
@@ -7939,6 +7949,15 @@
     "outlets": 8,
     "size": 9,
     "what": "The 15-year-old suspect charged in the fatal NYC subway beating of chef Jacky Liang was ordered released from custody by a judge, sparking outrage at his funeral."
+   },
+   {
+    "at": "2026-12-25T20:25:16+00:00",
+    "headline": "Attorney of teen suspect in Brooklyn chef's death blames victim during contentious hearing - ABC News",
+    "kind": "court",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQem5lMURUaUxycEVndENVZjFiOHFpQ2tfbUROM3VzUWN0YVNzNW9hYmZ3U210TjduRy1Bellhc0ZjR2UyQ1NvNmJTOEpGNzk5eHo3N09NUDdXODJ5Uno0U09zRXFLZ1BqY0xNSVVlX1MtN1JWTnZOd0tscC1PM1JsYXNxWHJYSm5meElqMjlFRnI4YVVJTjZDcGdSUDN4ZFXSAaQBQVVfeXFMTk9KWU9BcUViNFA4WFN6STQzbzJvb1dlOWRFckVPR19vSEdKUmVGMHZLdFN5MFdkZW85UEt6VGlmM2dWQzAzSE11aXdKb2hSVGdGcDIwWHJpZVlseU85MllhcGZhekUyVThlUWZQR0tMdThKaFk3SzFKeENpMzBOcEFQdU82WlhCRHpDaXp0a3IzbzN4TGl4SUFFZVl0ZWlhYTFlVTM?oc=5",
+    "outlets": 2,
+    "size": 7,
+    "what": "The attorney for the teen suspect in the Jacky Liang case blamed the victim during a contentious court hearing."
    }
   ]
  },
@@ -8891,7 +8910,7 @@
   ],
   "first": "2026-12-23T15:02:42+00:00",
   "last_check": "2026-12-24T21:48:34+00:00",
-  "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQSi1rc3pRcW9Yb3kzUEtWU0c2aGJlNHFTR3Rja3pKQVlJbWxWd2tyUk5BdkJJRTRwd29DWWhkejdLcnE5QlF2WWlYbjV1S0szSkhFdVgxWExfN0xqV3VDMTV4VHRCeXNZb0k3c0ctcXQ5UVYwZU1nOS1sa0NwbWNWWWZucmtwT3hKSlRKMWktemRQeEdkeUU3QkFLUUtrLWdKSThxOW1xLTZ5WUt5VGx5Z0NVYWxHT3EzZEFFYWJjbElONWh4ZnFnUDEyV09pQ1l6ODR2aHdWU3dLSGs?oc=5",
+  "link": "https://youtu.be/ndCQjT4IM34",
   "next": "OSHA investigation report",
   "next_date": "2027-01-25",
   "niche": "ENG",
@@ -11718,7 +11737,7 @@
  "nj-state-of-emergency-storm": {
   "added": "2026-12-24T07:39:40+00:00",
   "first": "2026-12-23T14:09:49+00:00",
-  "last_check": "2026-12-24T07:39:40+00:00",
+  "last_check": "2026-12-25T20:25:16+00:00",
   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUFNYR0xnWFBDQzN2MGQ5U3BQek43T3N0M0N3UmlUallWdkl4MlhLQWpLMDZpRnNUdHBtV0ZyX043ZE85QlFzRmJDT2JfY1NYVWh6Y21ScU1OYVJnS2ZBb2dxRkF2ZXhWNXFiM3dkYnpLajMwbi1WWmQ2QjAyVDcwSFdpSzVzUThRZmpJZ0xOaC1FRGdIT1ZUclgtVGrSAaIBQVVfeXFMT09wNkx1cHp5bGQyN24tUFpYVEhvb29OaHNHUHVka2ViYk44TU82eWduT2s3WTNWWHNzdTJ0TUE3STVKeXltVmt1bnpfTVdTeGszOWd1bzA2Vm1YbldkVFc4ckpnV2pmbTdiYnNjN3E1cG5udDFITWNIQU9zNks2TzJXWEpJTkRQRWRFS2h3Zi1YVTVQQl95STV1RWxFRGUyakxn?oc=5",
   "next": "storm landfall and damage reports",
   "next_date": "2026-12-25",
@@ -13105,7 +13124,7 @@
  "our-siloam-springs-tornado": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-12-01T00:00:00+00:00",
-  "last_check": "2026-12-25T13:59:16+00:00",
+  "last_check": "2026-12-25T20:25:16+00:00",
   "next": "National Weather Service damage survey report",
   "next_date": "2026-12-30",
   "niche": "ENG",
@@ -13209,7 +13228,7 @@
  "our-titan-sub": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2023-06-18T00:00:00+00:00",
-  "last_check": "2026-12-25T13:59:16+00:00",
+  "last_check": "2026-12-25T20:25:16+00:00",
   "niche": "BOAT",
   "one_line": "OceanGate Titan submersible implosion, Coast Guard final report",
   "ours": true,
@@ -13604,7 +13623,7 @@
   "added": "2026-12-25T14:33:17+00:00",
   "first": "2026-12-24T11:38:39+00:00",
   "last_check": "2026-12-25T14:33:17+00:00",
-  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQM2F5YnhTUy1KQ3YyLTlJVmM5UzJBeVhtemxjU3RsdjBGOUd2NVphaml2OURPbkMzd3pVNzlwcmxUTHRVYUpkSU9hSjV0dzFDTnhEaW40NDU2amduMlJFdGVOV1M1Q083TzktS0YxRTVTT1RCUmV0ZzFPUUpROEhNbkxobzhfVk5BZlpGQm1ZR2JOaUU0NFBDcXNtODJvUThyZHY0cHlOaE1RZjVTMzRhZENUSUlORmNj?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQVkJLVVluQ3V6T00ybDk4WFVYSTBrZmw4T2poTUZjZmFaRjYzUFFabWtsUTdKdERLbnRUejdjUHZtUkE2T0lSS2plRGNvdGVwYXJlM0g3VHpyeE1SRllxVGxUeExVX0lRekpzNjBwVUJrZmtvYzV2bjI5b3I4OGtpQ2JUMGlvZGxFaVJyWlo4WGVmeWM3ZElNemdLbEYtSDRuTmpvZFZNeDJEOXVZc0JxR1d3SUNMY2tMeUdfUW8zN2tibzA0VDBMeUZ1RllsWFpFWHFHQ0dRZzJhZU9fSkMyYjdSS0owMkJCOVl6RGp1RW0zZw?oc=5",
   "next": "NTSB preliminary report",
   "next_date": "2027-01-25",
   "niche": "FLIGHT",
@@ -13683,7 +13702,7 @@
  "pentagon-ufo-files-december-2026": {
   "added": "2026-12-14T15:49:50+00:00",
   "first": "2026-12-13T12:31:45+00:00",
-  "last_check": "2026-12-22T19:30:56+00:00",
+  "last_check": "2026-12-25T20:25:16+00:00",
   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE41ZGNSUmhxM0JPOW14cFlwMmZKTEFKV0NSZGJEVGpHZmF2WWlDSHBWeWJmT0VTcVYzXzQ4UEE3M284ejNualBGTVFsMXBWb19zb19zeFhRMjRxbTZKd0g5NF9lc2VtWDhKMGZDcjJDNEVyQ2ExUk9WVGJkN3JXUQ?oc=5",
   "next": "Further declassified archive releases",
   "next_date": "2027-01-15",
@@ -14187,14 +14206,24 @@
  "powerful-christmas-week-winter-storm": {
   "added": "2026-12-19T09:59:33+00:00",
   "first": "2026-12-19T08:10:00+00:00",
-  "last_check": "2026-12-24T06:11:41+00:00",
+  "last_check": "2026-12-25T20:25:16+00:00",
   "link": "https://www.foxweather.com/weather-news/powerful-christmas-week-storm-threatens-travel-across-35-states",
-  "next": "Storm landfall and travel disruption reports",
-  "next_date": "2026-12-21",
+  "next": "Damage assessment and recovery efforts",
+  "next_date": "2026-12-27",
   "niche": "WEATHER",
   "one_line": "A powerful Christmas week winter storm threatens holiday travel for millions across the US with snow, severe storms, and flooding.",
   "topic": "Christmas week winter storm holiday travel threat",
-  "waves": []
+  "waves": [
+   {
+    "at": "2026-12-25T20:25:16+00:00",
+    "headline": "Christmas travel disrupted as storms, floods hit US: What’s the latest?",
+    "kind": "other",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaEJfY2dzQzkyX3hkS3lqQy12TE9mcVI2TDJRSmtIMUY2M0pIdmJHZnFOYjNLbTBtNTVxNW1LVERCRjlxN1FEalQyTlVwWjh2bzJWbHI5NmkyMFdtTURzTWh2bUF0MDItUEhpaDItTFBfQUxueUZvUm00dnZDclFpcUZiUEZTMk95YjNlZGtrR19HZmtCS1FhVjBfLXZ6dlU3bTZ5b1lBZkN0SWxZYkHSAbMBQVVfeXFMTUZCa05UTGJ6QURCZnpERmxaMmhxTHAxbjRfcjFBU3ppM3ZRRGk2d3ZqTG1XZVZELW5SVDBhNWw1SDQ0d1lEVVd2ZUtTWURHdWxLVVJid2tyY0plLUd1R3ZYZ3FQVHg3U1FDOVVlMlA4S3VkMkV4N3BQVkhDemp2a1dUVkNfdUF4RlJOcWpveVFMcDF3aV9ha3RBM0tWMU1sQ0toX3JCeV9rZXNpQW1hdEtUeVU?oc=5",
+    "outlets": 8,
+    "size": 6,
+    "what": "A deadly tornado in Texas has caused significant damage to approximately 150 homes during the Christmas week storm."
+   }
+  ]
  },
  "pregnant-woman-rescued-brooklyn-collapse-meets-rescuers": {
   "added": "2026-12-19T11:26:09+00:00",
@@ -14338,7 +14367,7 @@
  "richard-portnow-death": {
   "added": "2026-12-22T10:42:29+00:00",
   "first": "2026-12-21T22:09:48+00:00",
-  "last_check": "2026-12-24T06:11:41+00:00",
+  "last_check": "2026-12-25T20:25:16+00:00",
   "link": "https://news.google.com/rss/articles/CBMinxBBVV95cUxQR0JMNU0tTUVnUVNrZnlLaTVIVWZIZnZBYlVtQkVhM2RBemJEVmppaFNJQXdfSHQyX3l0el9CRmd5dXdVT01KVUVMTG5STUk2SlNTQlFWLW9NV3Bsd2V0aE5BRmtuVHJXMURSMUFWZG9LUFJpSG02LXpBRkR6V1B1ekxMR3BwcEk3bVU0d2hTcUNHa2hiRlM5Sl94QWhLNnBsVjY1RUlLbjlDYTJKN3VzWF85cW90c2NKdU93bE9LeUxCOUJSY0ZHeXc4d0prR0pOOThlWjdjaHBnYlc3Y0lpWkx2aUktRnA2VjRtaFFSOUJ5QUlfbzE0ZUkyRHlKNDdvMDJFeHVkTHVSbFNmeEtqU081RjA4ZHY3aGplTDRQTnBERldtUUxFdkVjYldobE0yV1prTElQWmRleEU4dXBGTDd0OWNZOXd3Z3lmSm9IRkl5RmZDZGNjbTJCQTNDaXI2MTlveXgxdVJKejZOUU8zS2dNYnRRMTlsejJRYXh1aTdxeERwajBUc01OSnhIVEduNmdOaG4tamJUam92bW91S05YbWdPLTZDWWYtcG55Vk1rdW5IVkRUc0NvSE5qS1pIX0pSQ3B2NWpaVDZzNG1TTVBIUGt5VnJScGpfRm0xdmw3aG9ZLXpGZTBKU0JCRjlkNUZJUnRpVVRvd3hGcjhPR3loeDhIZWQtZkFkWWxnOGlHendYUFdtdDdILXBhWnc0c0p0VzJTaDBFUlhqai04U2FXSzgyV2pYdXNhUldkZUZaZlcxaGlfMjRsdDduQmZaYjVLWU1uZmRMeUF5WUEwalJ3eXUwRmEtZ0pld2NJUUVKNnJzbUFBczl6b3BfeHVsbmF0eUZ0djZYTHJ3bnRVb25rbkVwTjZoVlpMLTRrZGtURXM1X2FKU1R4UVJ4c0hWS3RTUU9WYjRDSGZsa1NHWTlaX3NJSG1GQjZtbkdzU1htRjRPaTZad0NtTXVuYzI1WVhtaDJWZ0Y2TFZEbmtibjB0RkdmUTVfZ2VlQ1BBX0M5ME42dmFka2I2TjM0U2hGbjNWR21YVmVlV0QyYlFSTGdZdE94b1lnNWtoRWZqQ2ZQaHNHWEJ1b0tfYjdDaE5CWTAtX3otZjYtTlM0Zi01eFR1TF9qS1RNaHRMZDVPSmp3OEwwVzlCNlYxR3YyM0JPUW1faFlrWmJWaFhsOElvYWY3VFpya2FNVHZjNWI2WVVkUzI5a0hJT1BaMFFqTTMzM2h1U3M1SllpMDZNcFB4Y2k1Z21tc2xJSm5kM1FaQWY3SmlVX0JHSTNCRUVlUlFTdDBzbW0xSmt0X21qdjVOY0lwaVlaVXdwWllVOXFQeVNjVmdXTDlkRGpWYi1UbGJSdnJHcXAxdFVEMVYxUE1EaGRGQjR4V3NoZ1I0WmVsMUo0ZXBsZXBWdUpNS29lQWRNTWw5LTl2SUN4cTBmbGFRSjRwVDdZTWJpMUQtSVlOcFo1d3RFTTUxSm5INlFnMFJsX2hEbUNRZE9oMUVUVG05WVdZRXJRWTZwNlJtZzhzZS0xcndtQmtidndqVmpOTjFGVzJBRDJoenlDSGt3b2p5S0xIdFJqNUZudUlUUWc4UWFaQmk0dHozNXktQmV1Y2hHVTc1alZ3NDF3cGMzTlVhRHNGcTdhdk1RcVM2YW5oMWNtM2JyZExPQTZpMjNhY2lwOHdmcUJxNDFTQUc1dGVGRDBFSklZeDlUYU9rcnVwM2F6YVYyVVB2c1FDU2xUN1hYWUNEMkRlMHZYY0tLeExFWENNZ1MycVRvTVpkMGVHMVJCaldtZEE2dm04LTRlM0pFZGxmY3Q0S3Y2WTBrN1AyOTNsVmZKQTFMbjkwTVQwcTZYRkVWZTBvcUtTeWhTcUVCb0pwYlk1dHFfSEVHSUM3WFBiZ1VSYmtOMGlRWHNWeHVfRW5uTnR1WUg2Q3duT0RoS3B1TENHY2Vid0VGd2YxQjR6ZjR5V0t5UEtUemV6b3ZrQk5IMkhJcFVNaUpXandQRmJraG90X29vR3QtSHVUV05IQUNNcU51R3ltUUVnTS1VOW9SNExickFzMDFxN2NNTnFSTzVKaTNCZlRJcnU5aGdiRVhRelF4dFhWSnJYWTVTZVUyWkJTTmJ2eFI1SlpsR21oOXdRbFZYRzBwR2Fic2dNbWhxMUtGN2IyXzZKLUdIU1lGYTUybVJHVmlzanBxaXVyQzR5LU9DWFQ2R3BwM2h1U3dwUGk0bWdJM3pHNDI0UWtMQWpTMmJ1YUZySnpiaWhKUXB5TzlWckRRdHdDTFJZQVN6b1VZQTlOSmtwNjNkcjMxRGtVY1NwU0ZQTUJjWlREUVVQR2RrTFRwTzd4cXN1eGl6QV9TUTdPc2s4WWc0RFVYUURreG5USjdZUmxHT0dqcGtHczdiZzBDOW9IdWpUU1pwbHVTaUttQzRuMkhvaHJ5eVBwUWFUeFIweV9kQVNtNTBEcU4xMXpncnhsUllENjdCcFdhb1lHSE5yVGc4YmZnMlRaU0RhWG5NdHlrY2M1RVh1bGdpTElGZzZ4dXI4VmRhWC1EWHFKaVZPanRENHRBVndYZVVnNng0WHRZLXhVOVRPU0NrUDBHanJleUsyal9USmNiOHFnS1loSG9ybElLOFZoSXY5Y3kxdHkwcTkwcDlVem0tZTRTeFlkSy1xM1VCWXk4dU1GcHpzbkhGMW8wQkxrbVdKM3ZreTQ4Y1hJRVFNZGRickhkT1Uxd2JZcFdrVTB0emJ0VVlxWDc2anZJV0w1cC10TkF2Z00?oc=5",
   "next": "Coroner's final toxicology report",
   "next_date": "2027-01-15",
@@ -14917,7 +14946,7 @@
  "seattle-airport-winter-storm-chaos": {
   "added": "2026-12-22T10:42:29+00:00",
   "first": "2026-12-21T06:08:20+00:00",
-  "last_check": "2026-12-24T07:10:11+00:00",
+  "last_check": "2026-12-25T20:25:16+00:00",
   "link": "https://news.google.com/rss/articles/CBMivAJBVV95cUxNUXVqNUpoSmNSM1c1NkxsMkhIZkVGWkk5REthM3BjRjNFY25IWUZ0bVpnQklTMm1tdUVBaGtxWlpRcUZjSEtRNXVXRGsxY1M1c0NoMVVQUmpJX1pOVmJRVFZjRVdTUGZHWkhKSDA3X3AydHJ5anZyWDUtUUk3ZDAwa3djSnQ3MlUzX3lNcmtyY1JKdDBFT01VZmdick1MQzVaeTl6ZDFhV2U1TmJjU2FzZ2NBdFNSUVhKY1U2NTUxelhScmlvQ2c4S19NajVTMDNaV1dTVUQxWjItSzFDZ2hhdnZJRlVuOVduYll5S1puLTNxVU9ja25RRWk5RXFmcTJFU24zWV9keVAzR29IQ2pMenBIeVFSVlFreUYyMGYtRFQtUTJPdHZxUXFQN0dJNEdBNU5QM29FLVpLanUw?oc=5",
   "niche": "FLIGHT",
   "one_line": "A winter storm dumped 5 inches of snow on Seattle, causing hundreds of flight cancellations and stranding passengers.",
@@ -17904,7 +17933,7 @@
   "added": "2026-12-23T14:42:54+00:00",
   "first": "2026-12-22T15:13:19+00:00",
   "last_check": "2026-12-25T04:09:23+00:00",
-  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcUhfdm1STXV3LU5aNjNURmZQRWVLalkwYjVVYjFBQjVMZmE2WktscmtuSGRZVHRyNEIwUTc5WE42SGg3T0h3RXlFbC1OcXF0d29sWUxSbkJ4XzRzMWNNZ09ReW1oNkUwTEs5TGh3TF9odnNCVHRjSm1PNExtX3lrVVdVVk9jV2xEMWdaQml4XzlhUUlpRnVMLVBNYUJNMGhTS1d4M1dOU0s0TGI4ZThPbTN2V1R2YzFyR0tZLWFaRFdsVzM5VTJr0gHMAUFVX3lxTE9jcEhOby1tRVVkeHZwcEJSaU85WUNRcURZRDhrSGxybk1UUHZlbk8wMDU4SnpTNmhGdUhZTTVmYmZmZ3FIZHhBMmpMQVVKcnhxaGUydUhzZGN2QVdZcGE5NHRreERNZmpCaThHdUpjNU00dzB4NnJiYTVGOHdjcExNYlFBcUU3UW40TllLT0liOGpTdFRnQy1kUXVoZERKRlRYOWpYOVJqMGtWclF4aEtzRnlsc0VYOG0wcTBpdFQ2LWhfMlcyUG9zNDFoRQ?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQOGZqSDRtZjNINGVmdjVvQmpPRGVheDhSLVR0SFRONVFmbnNnS0wwY3lQUFhUM2xPVHNEeGoyU3lkNWdhWGFVMkN1OF9pRXdCV1FONVphemxMbTRNVjJLSXdoSWxKVzZSYWktWVpoM2lXSFM0Mng1TWRMRUdVdmdLVXdwTjFrVGZKODUwWlJSWlpKeDlCLVNSLWdYczNVWFhWbnZob1dpT3JMWEJ0?oc=5",
   "next": "Official investigation report on building structural integrity",
   "next_date": "2027-01-15",
   "niche": "WEATHER",
