@@ -1,5 +1,5 @@
 {
- "ai_calls": 186,
+ "ai_calls": 189,
  "alerts": [],
  "blocked": [
   {
@@ -96,6 +96,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Destruction of 60th US MQ-9 drone south of Jask; fourth US unmanned vessel destroyed in Strait of Hormuz"
+  },
+  {
+   "conf": 75,
+   "reason": "Geopolitical cyberattack accusations involving state actors.",
+   "title": "Iran Rejects French Cyberattack Accusations"
   }
  ],
  "items": [
@@ -966,6 +971,41 @@
    "story": "coast-guard-missing-person-search",
    "title": "2 fishermen rescued after boat capsizes on Nantatchie Lake in Grant Parish",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "cruise-passenger-theft",
+   "title": "Cruise passenger arrested at Miami port over stolen $23,000 Rolex on ship",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "china-deep-submersible-tests",
+   "title": "China's 101st Ocean Expedition sets sail to explore 'crossroads' of marine migration in Indian Ocean",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "capsized-diesel-tanker-cartagena",
+   "title": "An 8,267-ton tanker lying upside down in a Spanish port has had all 2.1 million gallons of diesel in its tanks pumped out through the bottom of its hull, and once divers empty the engine room, salvors will try to turn the whole ship back over",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "viral-animal-video",
+   "title": "This honey badger punt return is so clean follow 🫥",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "india-mine-blast",
+   "title": "Dewatering operations begin at flooded Chinakuri mine",
+   "us": false
   }
  ],
  "morning_sent": true,

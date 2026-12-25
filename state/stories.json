@@ -3800,40 +3800,6 @@
   "topic": "Cancun airport traffic update",
   "us": false
  },
- "cancun-flights-weather-diversion": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -51,
-  "first_seen": "2026-12-18T15:50:56+00:00",
-  "headlines": [
-   "Inclement weather forces flights bound for Cancun International to land elsewhere"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-18T15:50:56+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdWtpU3BjTFdFM3UzNDVyQm93aDI0LWRIUzNPN0FFZjNrNWZ2MXl4Ym9mVFVXTEtHTzQ5aHpncFk3bUhTUFpLWmpwN0NBaW13WXZFNk95NXpTeEtpeFA0Tm9oaVJ0WlA2WmZIaWQtdHcyOVh3cEUwQ2V6bzNGdzBMZGd1UlhwVWo2MWNaMXc0Z1UwcVh2T1ZGVXB0aXFpYjlQbGtWVlNoNzlibzNXNk55c0tNaDNnYlgwQkpod2xn?oc=5",
-   "published": "2026-12-18T15:30:44+00:00",
-   "title": "Inclement weather forces flights bound for Cancun International to land elsewhere"
-  },
-  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdWtpU3BjTFdFM3UzNDVyQm93aDI0LWRIUzNPN0FFZjNrNWZ2MXl4Ym9mVFVXTEtHTzQ5aHpncFk3bUhTUFpLWmpwN0NBaW13WXZFNk95NXpTeEtpeFA0Tm9oaVJ0WlA2WmZIaWQtdHcyOVh3cEUwQ2V6bzNGdzBMZGd1UlhwVWo2MWNaMXc0Z1UwcVh2T1ZGVXB0aXFpYjlQbGtWVlNoNzlibzNXNk55c0tNaDNnYlgwQkpod2xn?oc=5",
-  "names": [],
-  "one_line": "Bad weather forces flights bound for Cancun International Airport to land elsewhere.",
-  "recent": [
-   {
-    "published": "2026-12-18T15:30:44+00:00",
-    "source": "Riviera Maya News",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "Riviera Maya News"
-  ],
-  "title": "Inclement weather forces flights bound for Cancun International to land elsewhere",
-  "topic": "Inclement weather flight diversions",
-  "us": false
- },
  "cancun-intersection-fatal-crash": {
   "alerted": null,
   "big_sent": false,
@@ -3966,24 +3932,24 @@
   "alerted": "2026-12-09T15:10:24+00:00",
   "big_sent": true,
   "breaking": true,
-  "brk_at": "2026-12-21T14:21:06+00:00",
+  "brk_at": "2026-12-25T15:51:43+00:00",
   "brk_score": 85,
   "eff": 85,
   "first_seen": "2026-12-02T12:20:38+00:00",
   "headlines": [
-   "Extraction of 7,000 Tons of Diesel Begins in Cartagena for the Tanker \"Med Emre\"",
    "Med Emre: Transfer of 7,000 metric tons of diesel begins in Cartagena",
    "Capsized diesel ship to be towed to Spanish port of Cartagena",
    "Capsized ship carrying diesel off Spanish island Ibiza to be towed to port",
    "Environmental Disaster Averted as 7,000 Tonnes of Diesel Removed from Capsized Tanker in Cartagena",
-   "Removal of Diesel Cargo From Capsized Tanker Med Emre Completed"
+   "Removal of Diesel Cargo From Capsized Tanker Med Emre Completed",
+   "An 8,267-ton tanker lying upside down in a Spanish port has had all 2.1 million gallons of diesel in its tanks pumped out through the bottom of its hull, and once divers empty the engine room, salvors will try to turn the whole ship back over"
   ],
   "hot": "capsized-diesel-tanker-cartagena",
-  "last_seen": "2026-12-24T18:33:53+00:00",
+  "last_seen": "2026-12-25T15:51:43+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQzRDVFBSNGZaYWFURWtZejhVLTdoRlQ0NlVpZzZpeHV6SVN2OEdaR3dDaUZ2NGI4SExxdXdOYVZjMFFQakZVcGxFUDJ2cXF4dC1TWUt3a056dFhjTlR2YUo2ZDRTdU4zZzJoNVdIYkI3ZU1pam1semtETG1PdldhbHZ2TVM5OXFBWHJlZXdJSzU4TThtS0tSd0Z3bHJ5SnZLY3N1UQ?oc=5",
-   "published": "2026-12-24T18:25:44+00:00",
-   "title": "Removal of Diesel Cargo From Capsized Tanker Med Emre Completed"
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE92cXlFZC1XZFkxN0h6T29nWDE1WFYyekstdTZlRzFTMU5LVjdHSmFhalM1cGlsTGJXejBUQkJzallENlg5MURCMWd6c2dUSExqdVNvRnlsRmtYU0Vpdlo1MVBoSzc0Z1B3Vmt6Nzh1UHRrbGJt?oc=5",
+   "published": "2026-12-25T14:30:00+00:00",
+   "title": "An 8,267-ton tanker lying upside down in a Spanish port has had all 2.1 million gallons of diesel in its tanks pumped out through the bottom of its hull, and once divers empty the engine room, salvors will try to turn the whole ship back over"
   },
   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9sWTBPeURyQnBYSTZNcjlHNGduOFBrLVlwd294ZDBKYW5SODRuR0RBbXpZZVViVk5xQThOWTVKcUpkWTFoX3pGaEFRbXE5ZXpSMXdfZ2hXM2JuVGJTalpwNG5qTVQ5bzE1RWhlc2xoTjFDdw?oc=5",
   "names": [
@@ -3992,13 +3958,8 @@
   "one_line": "An 8,267-ton tanker is being towed upside down across the Mediterranean with millions of gallons of diesel.",
   "recent": [
    {
-    "published": "2026-12-24T16:38:15+00:00",
-    "source": "The Leader Newspaper Online",
-    "trade": false
-   },
-   {
-    "published": "2026-12-24T18:25:44+00:00",
-    "source": "The Maritime Executive",
+    "published": "2026-12-25T14:30:00+00:00",
+    "source": "Autonocion.com",
     "trade": false
    }
   ],
@@ -5004,19 +4965,19 @@
   "eff": 45,
   "first_seen": "2026-12-21T10:37:21+00:00",
   "headlines": [
-   "China’s upgraded submersible reaches 23,153 feet in sea trials",
    "China’s deep-sea submersible reaches 23,153 feet after major domestic upgrade",
    "India to launch its first crewed trial dive of indigenous submersible Matsya-6000 by April 2027",
    "Inside Matsya-6000 | India built it to dive 6 km. When will a crew go down?",
    "Deep Sea Chronicles: Matsya 6000 en route to crewed underwater trial",
-   "China launches expedition to study deep-sea habitats in Indian Ocean"
+   "China launches expedition to study deep-sea habitats in Indian Ocean",
+   "China's 101st Ocean Expedition sets sail to explore 'crossroads' of marine migration in Indian Ocean"
   ],
   "hot": null,
-  "last_seen": "2026-12-25T09:50:28+00:00",
+  "last_seen": "2026-12-25T15:51:43+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQUUFuQTBnUVdiQlU4R2xsT1Z3SzRwWXJyUnVkX2dlc2F3MVhqZjlydWZick1TQmFlX2tHR0RDNV9TZG1tQnZSamg1a0VBQldkWm9jREhmdHdfajYybUM4YzluUnpWOWR1VHVTZ1ZqdlgzVlpFX203ekU0aXRZVmtWX3lB?oc=5",
-   "published": "2026-12-25T09:15:46+00:00",
-   "title": "China launches expedition to study deep-sea habitats in Indian Ocean"
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE14eDU5Wkl0TFVocThHaF9ScTYyZ1RKU0N1cnJmM0h3Qjl2STd5R21za2xJRXdDc2t4TmZIRUh2VWhxaklYWk9HY05kNVJiZWkyc2trT1ZPcTN2V2NKVDZNQm1R?oc=5",
+   "published": "2026-12-25T15:01:00+00:00",
+   "title": "China's 101st Ocean Expedition sets sail to explore 'crossroads' of marine migration in Indian Ocean"
   },
   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWXVsYWJaUXVhNmc4bDlQR0lhVkJ5eWwxaWdYUHlqT0pNZjJ3cWI2N05KelZuRmlNQkxGUXcwSllVXy11WHhtbkRiemM1aC1sTmRTQlQ5ZUxCNTZCWEZmMjFWemlFa0YxQXd5SnowZi11c3JZNXNWNEIzT0JiS1ZVNHJuZUR4WlBEczlwcDVUcTNZdDlVbF9Xdm9TdHVNcjVjWm11dW1kUjFtZDZQX25ldmJGelF0SmPSAbwBQVVfeXFMT0ZjNkRZdWU4eVFlOC1nNkRRM3VjWFluWWNLZURfMkxwVlhzRzd2WjNDRzhsRG8zNXNkc0QwSUZJTmMzTnV4Tk1YZjc0OEhUUEMwVDBvLVgtTWNmcFV5WW5nQ0VXTERzZzktZVFLWWJjT0ZlM3ltYUk5OWFWRzNUVE9jbzVrM1d4TzJWbzlaQmdHd0lkWEZwbEYxTTBrLTJVQ3J6VWl5bUZBQUhuNlRCNUt3Zm91RGVYd2pPYzY?oc=5",
   "names": [
@@ -5026,13 +4987,13 @@
   "one_line": "India's Matsya-6000 deep-sea submersible is being prepared for future crewed dives to 6,000 meters.",
   "recent": [
    {
-    "published": "2026-12-25T01:57:21+00:00",
-    "source": "DT Next",
+    "published": "2026-12-25T09:15:46+00:00",
+    "source": "China Daily Global Edition",
     "trade": false
    },
    {
-    "published": "2026-12-25T09:15:46+00:00",
-    "source": "China Daily Global Edition",
+    "published": "2026-12-25T15:01:00+00:00",
+    "source": "Global Times",
     "trade": false
    }
   ],
@@ -5485,49 +5446,6 @@
   "started": "2026-05-14T07:00:00+00:00",
   "title": "VIDEO: U.S. Coast Guard seizes over 19,000 pounds of cocaine in Eastern Pacific",
   "topic": "Coast Guard drug seizure",
-  "us": true
- },
- "coast-guard-cocaine-seizure-330000": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-18T15:32:56+00:00",
-  "brk_score": 45,
-  "eff": -16,
-  "first_seen": "2026-12-18T12:46:52+00:00",
-  "headlines": [
-   "US Coast Guard Seizes 330,000 Pounds of Cocaine at Sea | America News",
-   "Coast Guard Detains 67 Suspected Migrants Near San Diego, 19 Aboard Boat Decked Out in Holiday Lights"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-18T15:32:56+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPaTRQbEsxcUNIV0w1aGFPc0lUZ2s5ZnpseTJzRW5YTy1LMWZyanpzTlVzbFFOdGgwWUU0dkpuakYyd0lOWkVKU05fRTY2VkJNSnNfaUxEdEhrT3VmaWF6dXlvaUdCVHRoR1BKbnFHSFVrdUg0TTFHc0Q4OUtBNDRTcUkySFp2ZG1wT1VZQXpBMTV3cHd4YlFZUC1FaWtsQk9kQTBMSV9nTG4wLWFPZTJjcjVJMzdFSDdjT2p5VU1Dd2g0RUZzUGtMZmF3?oc=5",
-   "published": "2026-12-18T15:17:32+00:00",
-   "title": "Coast Guard Detains 67 Suspected Migrants Near San Diego, 19 Aboard Boat Decked Out in Holiday Lights"
-  },
-  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPV3M2R3dBWm9xSXBDVjJLX0NxOThWOTRiUVdzSUFxQ1I3ZkJaYWdHLWRrYjNUVVFqTi1heDF1MkxDWThZMG1TZlh1MXdMejhJWFRNdlIzR2k0S2U2UkVaUXV2TWFkRmVyZHRuV2tiM3RZT3VQZWh4QXh4aVJOZmpXYTNfOWhPbjF1b1BqdE1JSmxod2RvYVgw?oc=5",
-  "names": [],
-  "one_line": "The US Coast Guard conducts a massive seizure of cocaine at sea.",
-  "recent": [
-   {
-    "published": "2026-12-18T06:43:37+00:00",
-    "source": "Yeni Safak English",
-    "trade": false
-   },
-   {
-    "published": "2026-12-18T15:17:32+00:00",
-    "source": "nationalenquirer.com",
-    "trade": false
-   }
-  ],
-  "score": 45,
-  "sources": [
-   "Yeni Safak English",
-   "nationalenquirer.com"
-  ],
-  "title": "US Coast Guard Seizes 330,000 Pounds of Cocaine at Sea | America News",
-  "topic": "Coast Guard cocaine seizure",
   "us": true
  },
  "coast-guard-cocaine-seizure-pacific": {
@@ -6769,19 +6687,19 @@
   "eff": 55,
   "first_seen": "2026-12-24T14:19:36+00:00",
   "headlines": [
-   "Canadian senior accused of stealing $23K Rolex aboard Norwegian cruise ship in Miami-Dade",
    "Canadian senior accused of stealing $23K Rolex aboard cruise ship bound for Miami",
    "Canadian Cruise Passenger Accused of Stealing $23,000 Rolex on Norwegian Jewel",
    "Norwegian Cruise Line passenger arrested in Miami, accused of stealing $23,000 Rolex",
    "Cruise Ship Passenger Arrested After Dispute on Caribbean Cruise",
-   "Norwegian Epic Passenger Kept Under Security Watch Before Port Canaveral Arrest"
+   "Norwegian Epic Passenger Kept Under Security Watch Before Port Canaveral Arrest",
+   "Cruise passenger arrested at Miami port over stolen $23,000 Rolex on ship"
   ],
   "hot": null,
-  "last_seen": "2026-12-25T04:38:48+00:00",
+  "last_seen": "2026-12-25T15:51:43+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUi1WRkNkU1lCc3BjbDAtTm5oQnpfSEllY1lFUU1vUk96T3NpNXdZTmtaM3JXRWx2cUpkRWhsNmowNnZBci15dmNpUW45MmlWcXJaZXVjMlRUbnM0UjVyM0Z4Y1BmYVVCREVpQmpmd0dNUTltTTMwR3p2RzR4bWZNODV2MmJUOHM3cVNjUk1YQ3JsTC1aNHdSNXREejBfMFBGaDBQaHF1aDdqMm5Bc1AxZzFXYw?oc=5",
-   "published": "2026-12-25T04:34:35+00:00",
-   "title": "Norwegian Epic Passenger Kept Under Security Watch Before Port Canaveral Arrest"
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1pT0djRzhnT0YyT3IzTkhKc2tMaWVhOTg5VFZLRnE2dWdjVzBsWmJISk1ZUElFS0RIbDFabFRWWjdYdk9tWGdhQTZfUW1LdEdlUW95UWpQcEVHUDFHU0Voam1NOVU4cVVYN19NcTN5eTFtRWVW0gF0QVVfeXFMTW5zXy1hcWE5RVdPT3JHNGJPS3cyU3VWT0VWT2tya0NET2VlSU0xZWw1b2dVM1daNmtSZGZicWFhTDgtYlFjd0xkNWhZbDFfUXI2RXZpQUFBM0pmUEpweHRzdG80NE1OQ0F3VTZnRURyUG05T3g?oc=5",
+   "published": "2026-12-25T15:02:05+00:00",
+   "title": "Cruise passenger arrested at Miami port over stolen $23,000 Rolex on ship"
   },
   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOaUV6a2lxRkFUbmsxcWdUUzRITTFCandfd1EwZmZyUF8zUDlsNUxybVdCOVNSdVhOV0Y4MWRyeFZOUHM3QnY3czdadnRfV1BicERCWUdoWTJXVWFMOHZMcFl6RDdKdmN3MlFxSXB0N0NkM0lEeUlqbDZUbl9wdTdUWU8zWndFeUhJc0R0MVFrT05SUmpzN1VOYUZlTjRWWnU5YXVXYlMtbXY3Zm5WVTBDel8tcEx6R0tYZmRSY1QzS0RIRDRlcnpCRWlTdmVrc2Rm?oc=5",
   "names": [
@@ -6791,23 +6709,13 @@
   "one_line": "A Canadian senior has been accused of stealing a $23,000 Rolex watch aboard a cruise ship bound for Miami.",
   "recent": [
    {
-    "published": "2026-12-24T20:17:08+00:00",
-    "source": "Cruise Hive",
-    "trade": true
-   },
-   {
-    "published": "2026-12-24T20:32:00+00:00",
-    "source": "CBS News",
-    "trade": false
-   },
-   {
-    "published": "2026-12-25T01:18:00+00:00",
-    "source": "Yahoo",
-    "trade": false
-   },
-   {
     "published": "2026-12-25T04:34:35+00:00",
     "source": "Cruise Hive",
+    "trade": false
+   },
+   {
+    "published": "2026-12-25T15:02:05+00:00",
+    "source": "Miami Herald",
     "trade": false
    }
   ],
@@ -6817,7 +6725,8 @@
    "WPLG Local 10",
    "Cruise Hive",
    "CBS News",
-   "Yahoo"
+   "Yahoo",
+   "Miami Herald"
   ],
   "title": "Canadian senior accused of stealing $23K Rolex aboard cruise ship bound for Miami",
   "topic": "Cruise ship theft",
@@ -9394,40 +9303,6 @@
   "topic": "Local fire accident",
   "us": true
  },
- "gatchells-illuminate-county-avenue": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -56,
-  "first_seen": "2026-12-18T15:50:56+00:00",
-  "headlines": [
-   "Gatchells illuminate County Avenue again"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-18T15:50:56+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNWdENWtyQU45QmRlRGNrakxvb25LbnB3LVU1OXBZVTdTVm9MV2xjemtJS3doQXdPY2Vic0FZbDY4cVU5djFtVU5NNGFnUXJkTHRBTkstTGFQYl9oUkRlel9lTE9RcV9ZclVUOXFhQ3haclgxazE1V2FqQWVxVHF1MGJ3?oc=5",
-   "published": "2026-12-18T14:59:46+00:00",
-   "title": "Gatchells illuminate County Avenue again"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNWdENWtyQU45QmRlRGNrakxvb25LbnB3LVU1OXBZVTdTVm9MV2xjemtJS3doQXdPY2Vic0FZbDY4cVU5djFtVU5NNGFnUXJkTHRBTkstTGFQYl9oUkRlel9lTE9RcV9ZclVUOXFhQ3haclgxazE1V2FqQWVxVHF1MGJ3?oc=5",
-  "names": [],
-  "one_line": "County Avenue is illuminated for the holidays by the Gatchells.",
-  "recent": [
-   {
-    "published": "2026-12-18T14:59:46+00:00",
-    "source": "MV Times",
-    "trade": false
-   }
-  ],
-  "score": 5,
-  "sources": [
-   "MV Times"
-  ],
-  "title": "Gatchells illuminate County Avenue again",
-  "topic": "County Avenue holiday illumination",
-  "us": true
- },
  "georgia-queen-emergency": {
   "alerted": null,
   "big_sent": false,
@@ -11430,42 +11305,6 @@
   "topic": "I-65 crane crash",
   "us": true
  },
- "i-91-wallingford-bizarre-crash": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-18T15:50:56+00:00",
-  "brk_score": 15,
-  "eff": -46,
-  "first_seen": "2026-12-18T15:50:56+00:00",
-  "headlines": [
-   "Connecticut State Police: Wallingford Man Arrested After Bizarre I-91 Crash"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-18T15:50:56+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWjhYWE5MS1NORi1teHVMOUowUlluMG5QXzNGd21tZXRHVzVlZWNNT3JWaE1aZjNBaGpINXhNOVIwcXVIVGRWWDEyQ3RuMEZsbFo5VFIxZ1dVWDlYZW0zTV85UHZSWFlLaDlPUGI2TXU3SGZhdURsaGlLLUVFRnQtSHFJV0FkTmI1NENhbVpuREFEYnA5bmt3ZXJBUmc2RjdrVGNSRHZrZW90Tlg0UV9lWk9tbEZBTEpMQXNhaW4wVmlyVXVzdGg3QjBR?oc=5",
-   "published": "2026-12-18T10:13:04+00:00",
-   "title": "Connecticut State Police: Wallingford Man Arrested After Bizarre I-91 Crash"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWjhYWE5MS1NORi1teHVMOUowUlluMG5QXzNGd21tZXRHVzVlZWNNT3JWaE1aZjNBaGpINXhNOVIwcXVIVGRWWDEyQ3RuMEZsbFo5VFIxZ1dVWDlYZW0zTV85UHZSWFlLaDlPUGI2TXU3SGZhdURsaGlLLUVFRnQtSHFJV0FkTmI1NENhbVpuREFEYnA5bmt3ZXJBUmc2RjdrVGNSRHZrZW90Tlg0UV9lWk9tbEZBTEpMQXNhaW4wVmlyVXVzdGg3QjBR?oc=5",
-  "names": [],
-  "one_line": "A Wallingford man was arrested following a bizarre crash on Interstate 91 in Connecticut.",
-  "recent": [
-   {
-    "published": "2026-12-18T10:13:04+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Connecticut State Police: Wallingford Man Arrested After Bizarre I-91 Crash",
-  "topic": "Wallingford man arrested I-91 crash",
-  "us": true
- },
  "i-95-crash": {
   "alerted": null,
   "big_sent": false,
@@ -11640,19 +11479,19 @@
   "eff": 29,
   "first_seen": "2026-12-22T23:05:26+00:00",
   "headlines": [
-   "Grieving families claim bodies of India coal mine blast victims",
    "PM Modi Announces ₹2 Lakh Aid for Nine Workers Killed in Odisha",
    "NHRC Issues Notices Over Chinakuri Mine Tragedy, Seeks Reports",
    "Chinakuri Mine Blast: All 10 Accused Arrested in West Bengal",
    "Five missing after China chemical plant blast",
-   "Technical issues delay water removal at Bengal mine disaster site"
+   "Technical issues delay water removal at Bengal mine disaster site",
+   "Dewatering operations begin at flooded Chinakuri mine"
   ],
   "hot": null,
-  "last_seen": "2026-12-25T09:11:15+00:00",
+  "last_seen": "2026-12-25T15:51:43+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNa1FMa1hPdk1VMERBU1JxQ1dqWVJuZTM4eWlQSHdyQ1JjTkJUb1lzNzJJcW5HbEdXLVpiWk5reTlLQjJWdDE1RE1YRG1xX2JBQWFUb3BVZ1g0SmVyX3VqTmhXUUl5QlhfclhhQ1pBX2hqSl9aWU1RcUJkeVo5bThBREx1WVRkUUdiaXB0RjNqd2ZNVk5EdGNYSDVuOXlDX0hPdXNRMTZOSE13eVXSAbABQVVfeXFMTmMxdENkOGRlR0ppcUhYNU85cUZWZUxCeGNWZU5Rcnpuc0UxUjFabWRQWG9VWjNhWG83OGl3WHVNSHdod28xZUxJLTYwZkxveFdnWW9EWV90TmZPVHZOakFxYTctZWpsV25UdlMyVE5tXy1xbmZubWNYM19EanNYQW1jRF9lT0E0QWRLVkNHYjI2QkFPSVRDR2dpVXNTQmluRGQwekxDWmQxVXRtYW1weEI?oc=5",
-   "published": "2026-12-25T08:30:06+00:00",
-   "title": "Technical issues delay water removal at Bengal mine disaster site"
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQV93Z2xtRkx1TmxFajlkanhYWEU4U2hEVk95ek90eFlxSm5wdHZNcVFMT0Z0b2E1Sld5OW9Nei1ScGUwZU5kTDhGNEE0MUpUbzZHT1ltSzg3VXJxU0tOWWVuZkRmNUE2R2FFS0tITk1PeldhVUlDdGdwRS11NmxDMS1PaXJFNEp3V3E4UWIzS1U5UWpZWGk2Nml5R2F1bnZTZHI40gGmAUFVX3lxTE95R05fbkF4SU1tczEwdTFFcGhzN1dFNTlfbVlwQnIzazA0d0RDdnB6bExWN1Vkc181MGlIelY2N2phOXd6RWhzaEMxNmlJalozNGlndm4yTjFYUHhrVGw1TmNLZFBuSFBvV0xmdG1Yam00U1N1VlZZU3ZNNGwxQkdvV3pRTWZNTEZmazhLaDZVN1dRb3cwMTlTTTJ3NXZGRVowQjh6Vnc?oc=5",
+   "published": "2026-12-25T15:37:51+00:00",
+   "title": "Dewatering operations begin at flooded Chinakuri mine"
   },
   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPLVEwRHYtNHFmQXhUbURHdDRrQWZHc3VlNU9OclpQLVdyVXRIaHUwOUdpVEl0LUx5MTg2dWxWSmpDYWRoWUlLSVFJRHBSUHJUc21pSGQzakFZel80MVltU2dMbUFvMEhLZklyZ3dyTGhGaGN1UmNxdnJLMDYzaldVd0pCMWN0OGdrZW8tLXp1UlFiNVhPNE5fUQ?oc=5",
   "names": [],
@@ -11662,6 +11501,11 @@
     "published": "2026-12-25T08:30:06+00:00",
     "source": "The Assam Tribune",
     "trade": false
+   },
+   {
+    "published": "2026-12-25T15:37:51+00:00",
+    "source": "Rediff.com",
+    "trade": false
    }
   ],
   "score": 30,
@@ -11670,7 +11514,8 @@
    "globalgovernancenews.com",
    "Global Governance News",
    "Oman Observer",
-   "The Assam Tribune"
+   "The Assam Tribune",
+   "Rediff.com"
   ],
   "title": "Chinakuri Mine Blast: All 10 Accused Arrested in West Bengal",
   "topic": "India mine blast",
@@ -17935,34 +17780,6 @@
   "topic": "Road traffic accident in India",
   "us": false
  },
- "obituary-arnold-shane-fisher": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -61,
-  "first_seen": "2026-12-18T15:32:56+00:00",
-  "headlines": [
-   "Arnold Shane Fisher Obituary (2026) - Winchester, IN"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-18T15:32:56+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTlZxelhTSjVqbUtPTXlpZi16MTNLQzhkcUNUdld1clN2cE9Fcl8yQ2ktTmU2R3lpZjlETGJxb19HRmtFMmZjYzZoQUpXd251LWh6WjZMT0ZOWUVBWEVlMlA2NllKUkdvbG12T3lSQjBTbzNtS2FnWEkyOXVVSFROTzJB?oc=5",
-   "published": "2026-12-17T22:22:50+00:00",
-   "title": "Arnold Shane Fisher Obituary (2026) - Winchester, IN"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTlZxelhTSjVqbUtPTXlpZi16MTNLQzhkcUNUdld1clN2cE9Fcl8yQ2ktTmU2R3lpZjlETGJxb19HRmtFMmZjYzZoQUpXd251LWh6WjZMT0ZOWUVBWEVlMlA2NllKUkdvbG12T3lSQjBTbzNtS2FnWEkyOXVVSFROTzJB?oc=5",
-  "names": [],
-  "one_line": "Obituary notice for Arnold Shane Fisher of Winchester, Indiana.",
-  "recent": [],
-  "score": 0,
-  "sources": [
-   "Legacy | Obituary"
-  ],
-  "title": "Arnold Shane Fisher Obituary (2026) - Winchester, IN",
-  "topic": "Arnold Shane Fisher obituary",
-  "us": true
- },
  "obituary-susans-lynn-williams": {
   "alerted": null,
   "big_sent": false,
@@ -20393,74 +20210,6 @@
   "topic": "Richard Glossip death penalty case",
   "us": true
  },
- "riviera-maya-flight-weather": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -51,
-  "first_seen": "2026-12-18T15:32:56+00:00",
-  "headlines": [
-   "Inclement weather forces flights bound for Cancun International to land elsewhere"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-18T15:32:56+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdWtpU3BjTFdFM3UzNDVyQm93aDI0LWRIUzNPN0FFZjNrNWZ2MXl4Ym9mVFVXTEtHTzQ5aHpncFk3bUhTUFpLWmpwN0NBaW13WXZFNk95NXpTeEtpeFA0Tm9oaVJ0WlA2WmZIaWQtdHcyOVh3cEUwQ2V6bzNGdzBMZGd1UlhwVWo2MWNaMXc0Z1UwcVh2T1ZGVXB0aXFpYjlQbGtWVlNoNzlibzNXNk55c0tNaDNnYlgwQkpod2xn?oc=5",
-   "published": "2026-12-18T15:06:20+00:00",
-   "title": "Inclement weather forces flights bound for Cancun International to land elsewhere"
-  },
-  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdWtpU3BjTFdFM3UzNDVyQm93aDI0LWRIUzNPN0FFZjNrNWZ2MXl4Ym9mVFVXTEtHTzQ5aHpncFk3bUhTUFpLWmpwN0NBaW13WXZFNk95NXpTeEtpeFA0Tm9oaVJ0WlA2WmZIaWQtdHcyOVh3cEUwQ2V6bzNGdzBMZGd1UlhwVWo2MWNaMXc0Z1UwcVh2T1ZGVXB0aXFpYjlQbGtWVlNoNzlibzNXNk55c0tNaDNnYlgwQkpod2xn?oc=5",
-  "names": [],
-  "one_line": "Inclement weather forces flights bound for Cancun International Airport to divert and land elsewhere.",
-  "recent": [
-   {
-    "published": "2026-12-18T15:06:20+00:00",
-    "source": "Riviera Maya News",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "Riviera Maya News"
-  ],
-  "title": "Inclement weather forces flights bound for Cancun International to land elsewhere",
-  "topic": "Cancun flight weather diversion",
-  "us": false
- },
- "riviera-maya-illegal-dumping": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -61,
-  "first_seen": "2026-12-18T15:32:56+00:00",
-  "headlines": [
-   "City inspectors respond to residential PDC complaints of illegal dumping behind their community"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-18T15:32:56+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOc1pTNFY4OUpZdDhOWXVmY3RwTTI1Zmh4Z0ItTklzY2xMVlpzWXJfSjAxVUk3My0xem1peDhqLUFPaVhWc3pFYXBoZ3hCam0xbnBDMHVYUHdsbjBwQmdpdTl5TGY2R3U4eDZ5ZU0zRVFPLUZWd3FRejZERS02aHFpcTJlUHNmYThjaUJrd0N0YTc4bUFjNENzTm5oZ2NkRzBGVHg4OFNuMHdveWJSZW04dElFbXl4QklYeGlBZWVfZUFVTFhUcC1pXzEweUJkM2JR?oc=5",
-   "published": "2026-12-18T15:31:12+00:00",
-   "title": "City inspectors respond to residential PDC complaints of illegal dumping behind their community"
-  },
-  "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOc1pTNFY4OUpZdDhOWXVmY3RwTTI1Zmh4Z0ItTklzY2xMVlpzWXJfSjAxVUk3My0xem1peDhqLUFPaVhWc3pFYXBoZ3hCam0xbnBDMHVYUHdsbjBwQmdpdTl5TGY2R3U4eDZ5ZU0zRVFPLUZWd3FRejZERS02aHFpcTJlUHNmYThjaUJrd0N0YTc4bUFjNENzTm5oZ2NkRzBGVHg4OFNuMHdveWJSZW04dElFbXl4QklYeGlBZWVfZUFVTFhUcC1pXzEweUJkM2JR?oc=5",
-  "names": [],
-  "one_line": "City inspectors respond to residential complaints regarding illegal dumping.",
-  "recent": [
-   {
-    "published": "2026-12-18T15:31:12+00:00",
-    "source": "Riviera Maya News",
-    "trade": false
-   }
-  ],
-  "score": 0,
-  "sources": [
-   "Riviera Maya News"
-  ],
-  "title": "City inspectors respond to residential PDC complaints of illegal dumping behind their community",
-  "topic": "City inspectors residential dumping",
-  "us": false
- },
  "riviera-maya-single-vehicle-crash": {
   "alerted": null,
   "big_sent": false,
@@ -20872,40 +20621,6 @@
   "title": "A&N Rowing Team Bags Medals at 27th Sub-Junior National Rowing Championship",
   "topic": "Rowing championship results",
   "us": false
- },
- "royal-caribbean-celebrity-shared-design": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -36,
-  "first_seen": "2026-12-18T15:50:56+00:00",
-  "headlines": [
-   "Could Royal Caribbean and Celebrity be secretly developing a shared cruise ship design?"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-18T15:50:56+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQdFVjN013aXRBdEZkZ0RQbE1DSldoeHpJWk4ycWxtVjNpOU05azROR2JUN0ZkSUtseUtIcW9mbUdXQ3VPVHJmMVZlR3duMC1Ma0pDTnd4TXBiM2NOcThoNzlGczV4TGpoOWpmMmVwQmVqTDhPZXU2cWFTaWxIRGVUSjVlTHp2ZGlpNUdQWG83dmVmbkEzc2JndXJFMzAwMWN3MXBFdVdBY3N3b2x2X1h6cUVjOTg0WV81b1RNV2s1R1BOSUJXWl9oTlF3?oc=5",
-   "published": "2026-12-18T15:07:23+00:00",
-   "title": "Could Royal Caribbean and Celebrity be secretly developing a shared cruise ship design?"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQdFVjN013aXRBdEZkZ0RQbE1DSldoeHpJWk4ycWxtVjNpOU05azROR2JUN0ZkSUtseUtIcW9mbUdXQ3VPVHJmMVZlR3duMC1Ma0pDTnd4TXBiM2NOcThoNzlGczV4TGpoOWpmMmVwQmVqTDhPZXU2cWFTaWxIRGVUSjVlTHp2ZGlpNUdQWG83dmVmbkEzc2JndXJFMzAwMWN3MXBFdVdBY3N3b2x2X1h6cUVjOTg0WV81b1RNV2s1R1BOSUJXWl9oTlF3?oc=5",
-  "names": [],
-  "one_line": "Speculation arises over whether Royal Caribbean and Celebrity Cruises are developing a shared ship design.",
-  "recent": [
-   {
-    "published": "2026-12-18T15:07:23+00:00",
-    "source": "Royal Caribbean Blog",
-    "trade": false
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "Royal Caribbean Blog"
-  ],
-  "title": "Could Royal Caribbean and Celebrity be secretly developing a shared cruise ship design?",
-  "topic": "Royal Caribbean and Celebrity shared design",
-  "us": true
  },
  "royal-caribbean-stowaway-owl": {
   "alerted": null,
@@ -22025,40 +21740,6 @@
   "topic": "Seabourn Arctic cruise season",
   "us": true
  },
- "seafarers-christmas-campaign": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -51,
-  "first_seen": "2026-12-18T15:32:56+00:00",
-  "headlines": [
-   "Watch: Christmas campaign highlights the unseen sacrifices of seafarers"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-18T15:32:56+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPN2ctM3g1UU9xbzFMZXBPZVZheG13OTRCRnpEMFJFTjJLV1pkT0JFcVRQZFRpRGpadGdGeWlJU0ZNNmdHcWl0SmV1ZERVaW9BQ0NsLUFCX0xBa2NkaHpiaERIeHF4UnNZLU9GOXdfZ0F3a196Qng5V3FGd1R2X05ZRVNjbEdBSVVZcUVncVUycXJSaWllZHpsMTNn?oc=5",
-   "published": "2026-12-18T15:26:34+00:00",
-   "title": "Watch: Christmas campaign highlights the unseen sacrifices of seafarers"
-  },
-  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPN2ctM3g1UU9xbzFMZXBPZVZheG13OTRCRnpEMFJFTjJLV1pkT0JFcVRQZFRpRGpadGdGeWlJU0ZNNmdHcWl0SmV1ZERVaW9BQ0NsLUFCX0xBa2NkaHpiaERIeHF4UnNZLU9GOXdfZ0F3a196Qng5V3FGd1R2X05ZRVNjbEdBSVVZcUVncVUycXJSaWllZHpsMTNn?oc=5",
-  "names": [],
-  "one_line": "A Christmas campaign highlights the unseen sacrifices made by global seafarers.",
-  "recent": [
-   {
-    "published": "2026-12-18T15:26:34+00:00",
-    "source": "safety4sea",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "safety4sea"
-  ],
-  "title": "Watch: Christmas campaign highlights the unseen sacrifices of seafarers",
-  "topic": "Seafarers Christmas sacrifices campaign",
-  "us": false
- },
  "sealink-strike": {
   "alerted": null,
   "big_sent": false,
@@ -22902,42 +22583,6 @@
   ],
   "title": "Somali migrant sues UK for not rescuing him after Channel disaster",
   "topic": "Migrant sues UK over rescue",
-  "us": false
- },
- "somali-pirate-attacks-high": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -16,
-  "first_seen": "2026-12-18T04:28:46+00:00",
-  "headlines": [
-   "Somali pirate attacks hit two-decade high as Danish Shipping sounds alarm",
-   "Danish Shipping: Piracy off Somalia nearly quadruples in 2026"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-18T15:32:56+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQkhPRTdJdEltd3doZ2FlOEFac05ET2Nyd1EtZTRsSXB5cFJMekM3UWIxd3dLZFMtbnU1TVE5ZUJidXlhVDZ0RnoxNklkaV9jc1l1dWt4WVhDVk11aVIzc0hkWUhQODRoMGptMlZqOWFNVjZfcUEyb25HYjNLalFJZkZUXzg5MHVnR2lwMg?oc=5",
-   "published": "2026-12-18T15:26:34+00:00",
-   "title": "Danish Shipping: Piracy off Somalia nearly quadruples in 2026"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSEpvZDUzX3ZpNU9nbE1GR1pUU1VmbE9oMEdvZ3ZvQ3Q1YjFRNXdNSnhXR25vVVFuZ2lLbVdsSUJkbm0zejNKcWxxSHJMa2dZeXN6enJEbFRGMFhONE9zZ2FtQ05jTTdsWjNvMklrdmtDTWdOckZaeWdBVkpwS292U3prN1VhdWc0VjNNMDRGMDNKUGU2QV9WRmIyU1lwRG9Xa2VObFp6bEhQUFJfWW14dG5UYWdRRlRya1VSV2FncmY3Zw?oc=5",
-  "names": [],
-  "one_line": "Danish Shipping sounds the alarm as Somali pirate attacks hit a two-decade high.",
-  "recent": [
-   {
-    "published": "2026-12-18T15:26:34+00:00",
-    "source": "safety4sea",
-    "trade": false
-   }
-  ],
-  "score": 45,
-  "sources": [
-   "TradeWinds News",
-   "safety4sea"
-  ],
-  "title": "Somali pirate attacks hit two-decade high as Danish Shipping sounds alarm",
-  "topic": "Somali pirate attacks high",
   "us": false
  },
  "somaliland-coast-guard-pirates-arrest": {
@@ -26076,42 +25721,6 @@
   "topic": "UP expressway collision",
   "us": false
  },
- "us-195-albion-two-vehicle-collision": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-18T15:50:56+00:00",
-  "brk_score": 10,
-  "eff": -51,
-  "first_seen": "2026-12-18T15:50:56+00:00",
-  "headlines": [
-   "One Injured in Two-Vehicle Collision on US 195 Near Albion"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-18T15:50:56+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSmlia0dqUnJUcjFITDdaa2tNRGJSeHRKVDFsSl9Lbkw3MG9qVWdZWktLRTEyNVY4MEJHNmwzbVljaDBCNmxoSUFhSmhhX1JsSjVZdFhVR3dfdWRETFBBOW9hUUkzTkVmSmxQU1lENUJtX2ljSUZrUnZNOUI1WS1jaEFiVXM1cEpXeF9QLTQtUU9jTXlxMEMycjlsYVozOGpqNV9BSUtPX2MzQ0lqdlFPeW1BU2lMOWhiUzd3MXlYdw?oc=5",
-   "published": "2026-12-18T14:38:55+00:00",
-   "title": "One Injured in Two-Vehicle Collision on US 195 Near Albion"
-  },
-  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSmlia0dqUnJUcjFITDdaa2tNRGJSeHRKVDFsSl9Lbkw3MG9qVWdZWktLRTEyNVY4MEJHNmwzbVljaDBCNmxoSUFhSmhhX1JsSjVZdFhVR3dfdWRETFBBOW9hUUkzTkVmSmxQU1lENUJtX2ljSUZrUnZNOUI1WS1jaEFiVXM1cEpXeF9QLTQtUU9jTXlxMEMycjlsYVozOGpqNV9BSUtPX2MzQ0lqdlFPeW1BU2lMOWhiUzd3MXlYdw?oc=5",
-  "names": [],
-  "one_line": "One person is injured following a two-vehicle collision on US 195 near Albion.",
-  "recent": [
-   {
-    "published": "2026-12-18T14:38:55+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "One Injured in Two-Vehicle Collision on US 195 Near Albion",
-  "topic": "US 195 collision near Albion",
-  "us": true
- },
  "us-navy-deployment-return": {
   "alerted": null,
   "big_sent": false,
@@ -26799,27 +26408,35 @@
   "first_seen": "2026-12-23T23:20:48+00:00",
   "headlines": [
    "WATCH: Thirsty Elephant Opens Water Tanker Lid At Traffic Signal, Video Goes Viral",
-   "Elephant opens water tanker lid and drinks water at traffic signal; video goes viral"
+   "Elephant opens water tanker lid and drinks water at traffic signal; video goes viral",
+   "This honey badger punt return is so clean follow 🫥"
   ],
   "hot": null,
-  "last_seen": "2026-12-25T01:52:54+00:00",
+  "last_seen": "2026-12-25T15:51:43+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRW9rc3gzaHpBM1NSeFB3eXh5eVNrZk41YVB1bHVSTWRmRlJDRVFZQmtJR0gzZFZhcWd6RkNIMTZ4a3RnZDdNbVhNbHBGSmJoN0NMSU1ZalZOWkp5eTJtN25XOTNnTk5lYzBIeDRNV3pqOE9ZaDd1NWY3TzFTVzlQbEdkdzlqeXIxcUlLSldTazQ2QlRFd3BKYjZWeFZkbmJTZzJJbEdZUHhRR2w3QXlXOWpMdEQwSU1wc05HaXZsT2Zfd3BDT3o2Y256bw?oc=5",
-   "published": "2026-12-24T13:25:15+00:00",
-   "title": "Elephant opens water tanker lid and drinks water at traffic signal; video goes viral"
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVnB1WHhiZEp0Qkp6RTZrTFAxSTFQRkdVZWlBUllhbVNQeG1ZSjZMekY3U2tDUTF0eHJ0ZVR5X2tTc3RpcGxGNkhLZFYzSlI2R3gtRlFOS01HVm1uQkNxN09FSXlSTHpDZVNpMFA2ZktpYU5FSTBQWV9ZVWQ4U1piU2hQeXJMY1ZheWxscC04OHhpcXZKeVJsYy1zSmo4SHZiMEJiUjdYazJiZkhLUnc?oc=5",
+   "published": "2026-12-25T08:14:06+00:00",
+   "title": "This honey badger punt return is so clean follow 🫥"
   },
   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRW9rc3gzaHpBM1NSeFB3eXh5eVNrZk41YVB1bHVSTWRmRlJDRVFZQmtJR0gzZFZhcWd6RkNIMTZ4a3RnZDdNbVhNbHBGSmJoN0NMSU1ZalZOWkp5eTJtN25XOTNnTk5lYzBIeDRNV3pqOE9ZaDd1NWY3TzFTVzlQbEdkdzlqeXIxcUlLSldTazQ2QlRFd3BKYjZWeFZkbmJTZzJJbEdZUHhRR2w3QXlXOWpMdEQwSU1wc05HaXZsT2Zfd3BDT3o2Y256bw?oc=5",
   "names": [],
   "one_line": "A viral video shows an elephant opening a water tanker lid to drink at a traffic signal.",
-  "recent": [],
+  "recent": [
+   {
+    "published": "2026-12-25T08:14:06+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
   "score": 40,
   "sources": [
    "Free Press Journal",
-   "Udayavani"
+   "Udayavani",
+   "NewsBreak: Local News & Alerts"
   ],
   "title": "Elephant opens water tanker lid and drinks water at traffic signal; video goes viral",
   "topic": "Elephant opens tanker",
-  "us": false
+  "us": true
  },
  "virginia-rockslide-interstate": {
   "alerted": null,
