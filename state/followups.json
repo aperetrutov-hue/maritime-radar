@@ -622,11 +622,11 @@
   "first": "2026-12-24T18:29:56+00:00",
   "last_check": "2026-12-25T16:59:56+00:00",
   "link": "https://youtu.be/A5al3_MACM0",
-  "next": "Fire department cause report",
-  "next_date": "2027-01-02",
+  "next": "Fire department press conference",
+  "next_date": "2026-12-27",
   "niche": "DISASTER",
-  "one_line": "A house exploded following a car crash in Albuquerque, leaving severe damage.",
-  "topic": "Albuquerque house explosion",
+  "one_line": "A residential house in Albuquerque completely exploded after being struck by a vehicle.",
+  "topic": "Albuquerque house explosion car crash",
   "waves": []
  },
  "andrew-mahn-hill-nh-missing-plane": {
@@ -760,8 +760,8 @@
   "next": "final recovery report",
   "next_date": "2027-01-05",
   "niche": "ENG",
-  "one_line": "All 36 bodies recovered from the Chinakuri coal mine blast have been identified and returned to families as dewatering operations continue.",
-  "topic": "Asansol coal mine disaster",
+  "one_line": "All 36 bodies have been recovered and identified following the deadly coal mine explosion in West Bengal.",
+  "topic": "Asansol Chinakuri coal mine blast",
   "waves": [
    {
     "at": "2026-12-20T05:08:48+00:00",
@@ -4665,6 +4665,18 @@
    }
   ]
  },
+ "east-coast-bomb-cyclone-forecast": {
+  "added": "2026-12-25T19:26:21+00:00",
+  "first": "2026-12-25T11:05:00+00:00",
+  "last_check": null,
+  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQLVpURFY4YktsWDJkV2RXeC12MlY1dVd0X1gwUFJUX1o0ZGFpTllFejdGdW5HbXlYcHRtZTl4LURnN0tpak1QWHd0TzdiXzJ2Z2M1TXNIaXVreEh6QnZUeGozalNqNGtCZ3pFV1dsNVY1YmtLemN3OWlNaEV1aWVFcFk1cWpRM2U1N1JaVjVyU19EVjhiLUtSbnBKeWhVM3c0NkR3?oc=5",
+  "next": "Storm landfall",
+  "next_date": "2026-12-28",
+  "niche": "WEATHER",
+  "one_line": "Meteorologists are tracking a potential bomb cyclone forecast to bring high winds and flooding to the Northeast on Monday.",
+  "topic": "East Coast bomb cyclone",
+  "waves": []
+ },
  "ecuador-el-nino-floods-landslides": {
   "added": "2026-12-21T04:04:38+00:00",
   "aka": [
@@ -6644,6 +6656,16 @@
   "topic": "Georgia flooding state of emergency",
   "waves": []
  },
+ "georgia-flooding-evacuations-11-inches": {
+  "added": "2026-12-25T19:26:21+00:00",
+  "first": "2026-12-24T11:20:21+00:00",
+  "last_check": null,
+  "link": "https://youtu.be/2ZQflW45qt8",
+  "niche": "WEATHER",
+  "one_line": "Torrential storms dropped 11 inches of rain in Georgia, washing away roads and prompting mandatory neighborhood evacuations.",
+  "topic": "Georgia torrential rain flooding evacuations",
+  "waves": []
+ },
  "georgia-neighborhood-flooding-11-inches": {
   "added": "2026-12-25T16:59:56+00:00",
   "first": "2026-12-24T11:17:56+00:00",
@@ -7792,7 +7814,9 @@
   "aka": [
    "iss-christmas-eve-spacewalk",
    "iss-christmas-spacewalk",
+   "iss-spacewalk-anil-menon",
    "iss-spacewalk-cooling-failure",
+   "iss-spacewalk-cooling-repair",
    "iss-spacewalk-repair"
   ],
   "first": "2026-12-22T21:20:07+00:00",
@@ -7937,6 +7961,9 @@
  },
  "japan-7-1-earthquake-hokkaido": {
   "added": "2026-12-19T13:52:24+00:00",
+  "aka": [
+   "hokkaido-7-4-earthquake"
+  ],
   "first": "2026-12-18T14:15:21+00:00",
   "last_check": "2026-12-24T10:35:39+00:00",
   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWFdrRW9vVm1ueWY2cWNnbTlZTHA4bl9kRGtMM3dUR3dlSVdTRjNJT2FLS0VzX3dES3NXb2RtaVF0dFZ4WndEZG82bWN3eDVCZFl5SVlXeG9jU1Rqajg3MGFyejlQdjZXSnhkNTBWRGNwekZaNE1QQ3pCRW5FYUJKNDMwYzdrWURYR2hXY0RJODVqb3RKd2VjeFR6WDBYOXdYQS13cFRrajF4Z0ZTYlItVmJQeFY2VnVyX3FvWGM4NA?oc=5",
@@ -8849,12 +8876,12 @@
   ],
   "first": "2026-12-23T15:02:42+00:00",
   "last_check": "2026-12-24T21:48:34+00:00",
-  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYU50SURJMkNsVk1FSnp1bGlhRjd6dlVIOVVEeHo4SC1lVFBYeUlYTlA4N0hBd0NHZ09JeVJkTS1tTEk0STFHQVg4eDZlZjJUZ0xFSXhmci1EcUdycFdaSlFadnN2WF9LUVNVeHZRT2V4TnpReUEwVWdfY3lSWWgyd2RCWFZ4S2EwclFTSEVtNVNKNDNpRVRjZlFROA?oc=5",
-  "next": "OSHA investigation update",
+  "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxONHNJalVjemRXQUJDckpCMVBtUEpMVzRJb1VVVVNTWUN6U2M2bUptVHhUZzlVOHRNT0owendkRkNPNVNHS2k3elVMMDdsSVJFMU1ORGxzR21IM1lfNkRyUy00QWxsT1BTOFc1NmtvVzZEMkg5UFRWVTkyVXA4c3E0WEgwRmlPY2R6Qm5RVG81a2ZPTjhPdV9JbC1QOWVvTUZOajEzSjlhZm5xOTA5TVJidGY5dEQ5ck5KZlVnczY4bnFnTTU0LWh2TXJ4OXlWTWx2MFpLQUZWWTd2VTBzbS1EaFlvU2Z2dw?oc=5",
+  "next": "OSHA incident report",
   "next_date": "2027-01-25",
   "niche": "ENG",
-  "one_line": "Three workers were killed and three injured in a Laredo warehouse collapse as investigators probe potential criminal activity.",
-  "topic": "Laredo Texas warehouse collapse investigation",
+  "one_line": "The Webb County Sheriff confirmed that three workers were killed and several others injured when a warehouse structure collapsed near Laredo, Texas.",
+  "topic": "Laredo Texas warehouse collapse deaths",
   "waves": [
    {
     "at": "2026-12-24T21:48:34+00:00",
@@ -11942,6 +11969,7 @@
    "nyc-con-ed-fire",
    "nyc-con-ed-plant-explosion",
    "nyc-con-ed-power-plant-explosion",
+   "nyc-con-ed-substation-explosion-fire",
    "nyc-con-ed-substation-fire",
    "queens-con-edison-explosion",
    "queens-con-edison-plant-explosion",
@@ -12532,7 +12560,7 @@
  "our-flagler-biplane": {
   "added": "2026-12-18T16:25:32+00:00",
   "first": "2026-12-01T00:00:00+00:00",
-  "last_check": "2026-12-25T13:24:57+00:00",
+  "last_check": "2026-12-25T19:26:21+00:00",
   "niche": "FLIGHT",
   "one_line": "biplane crashed upside down in the surf at Flagler Beach, Florida",
   "ours": true,
@@ -12706,7 +12734,7 @@
  "our-jfk-el-al-crj": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-12-15T00:00:00+00:00",
-  "last_check": "2026-12-25T13:24:57+00:00",
+  "last_check": "2026-12-25T19:26:21+00:00",
   "niche": "FLIGHT",
   "one_line": "towed El Al 787 struck a Delta Connection CRJ-900 at JFK",
   "ours": true,
@@ -12716,7 +12744,7 @@
  "our-key-bridge-dali": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2024-03-26T00:00:00+00:00",
-  "last_check": "2026-12-25T13:24:57+00:00",
+  "last_check": "2026-12-25T19:26:21+00:00",
   "next": "Court proceedings and settlement disbursement updates",
   "next_date": "2027-01-15",
   "niche": "BOAT",
@@ -12739,7 +12767,7 @@
  "our-laguardia-ac8646": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-03-22T00:00:00+00:00",
-  "last_check": "2026-12-25T13:24:57+00:00",
+  "last_check": "2026-12-25T19:26:21+00:00",
   "next": "Federal disciplinary hearings or further NTSB findings",
   "next_date": "2027-01-15",
   "niche": "FLIGHT",
@@ -12867,7 +12895,7 @@
  "our-learjet60-greenacres": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-11-01T00:00:00+00:00",
-  "last_check": "2026-12-25T13:24:57+00:00",
+  "last_check": "2026-12-25T19:26:21+00:00",
   "next": "NTSB preliminary investigation report",
   "next_date": "2027-01-10",
   "niche": "FLIGHT",
@@ -12984,7 +13012,7 @@
  "our-maine-silo": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-12-01T00:00:00+00:00",
-  "last_check": "2026-12-25T13:24:57+00:00",
+  "last_check": "2026-12-25T19:26:21+00:00",
   "niche": "ENG",
   "one_line": "sawdust silo explosion at Robbins Lumber, Searsmont, Maine, 3 dead; OSHA settlement terms and the State Fire Marshal final report still to come",
   "ours": true,
@@ -12994,7 +13022,7 @@
  "our-mh370": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2014-03-08T00:00:00+00:00",
-  "last_check": "2026-12-25T13:24:57+00:00",
+  "last_check": "2026-12-25T19:26:21+00:00",
   "niche": "FLIGHT",
   "one_line": "Malaysia Airlines MH370 new seabed search by Ocean Infinity",
   "ours": true,
@@ -13004,7 +13032,7 @@
  "our-new-orleans-riverboat": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-11-20T00:00:00+00:00",
-  "last_check": "2026-12-25T13:24:57+00:00",
+  "last_check": "2026-12-25T19:26:21+00:00",
   "niche": "BOAT",
   "one_line": "riverboat capsized in New Orleans, cofferdam and airbag salvage",
   "ours": true,
@@ -13014,7 +13042,7 @@
  "our-new-orleans-tanker": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-11-16T00:00:00+00:00",
-  "last_check": "2026-12-25T13:24:57+00:00",
+  "last_check": "2026-12-25T19:26:21+00:00",
   "next": "Release of preliminary NTSB accident report",
   "next_date": "2027-01-15",
   "niche": "BOAT",
@@ -13078,7 +13106,7 @@
    "spacex-starship-sonic-booms"
   ],
   "first": "2026-12-21T00:00:00+00:00",
-  "last_check": "2026-12-25T13:24:57+00:00",
+  "last_check": "2026-12-25T19:26:21+00:00",
   "next": "FAA flight data review and announcement of the next launch window",
   "next_date": "2027-01-15",
   "niche": "SPACE",
@@ -13528,8 +13556,8 @@
   "last_check": "2026-12-25T16:59:56+00:00",
   "link": "https://youtu.be/yGZL0biqhEU",
   "niche": "SURVIVAL",
-  "one_line": "Good Samaritans successfully rescued two people from Pelican Lake.",
-  "topic": "Pelican Lake rescue",
+  "one_line": "Good Samaritans successfully rescued two people from freezing waters on Pelican Lake.",
+  "topic": "Pelican Lake ice rescue",
   "waves": []
  },
  "pelita-air-emergency-landing": {
@@ -13537,7 +13565,7 @@
   "first": "2026-12-24T11:38:39+00:00",
   "last_check": "2026-12-25T14:33:17+00:00",
   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQM2F5YnhTUy1KQ3YyLTlJVmM5UzJBeVhtemxjU3RsdjBGOUd2NVphaml2OURPbkMzd3pVNzlwcmxUTHRVYUpkSU9hSjV0dzFDTnhEaW40NDU2amduMlJFdGVOV1M1Q083TzktS0YxRTVTT1RCUmV0ZzFPUUpROEhNbkxobzhfVk5BZlpGQm1ZR2JOaUU0NFBDcXNtODJvUThyZHY0cHlOaE1RZjVTMzRhZENUSUlORmNj?oc=5",
-  "next": "investigation report",
+  "next": "NTSB preliminary report",
   "next_date": "2027-01-25",
   "niche": "FLIGHT",
   "one_line": "A Pelita Air flight made an emergency landing 18 minutes after takeoff due to smoke and flames in the cabin.",
@@ -13814,6 +13842,9 @@
  },
  "peru-landslide-malibu-pch": {
   "added": "2026-12-25T18:56:42+00:00",
+  "aka": [
+   "malibu-pch-landslide"
+  ],
   "first": "2026-12-24T19:48:19+00:00",
   "last_check": "2026-12-25T18:56:42+00:00",
   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE53R21SNEVYTU8wbm01UzZ4TkM4eXl4RGQ0U3ZHYkhCV0xPSjA0YllhMXBRbmZaX0xBRmNSMGl2MGNtaVJjaG1TU3Y2akJISmV1dWViV2hnN2t5MWh1TUV2NUExOUpDbDNJRTZrNVFqQTJKZktEaXRMci1EcVRYM0E?oc=5",
@@ -16308,6 +16339,18 @@
    }
   ]
  },
+ "south-korea-tanker-collision-oil-spill": {
+  "added": "2026-12-25T19:26:21+00:00",
+  "first": "2026-12-25T00:32:46+00:00",
+  "last_check": null,
+  "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1RUkVYa05Fcjd4Ym1GUXJsZ24tcGFwbVNoUU9xMXdaMTAydVh0bmVpc2w3TnVNS2Nhc3ItdUdFSkxUVHNEZWRzVHg4MVRJVHp2SE1hTWd4QlpITWs4NGdBR1hsSHVjT1FWdmwwUmtCUWFZMTFOdmJwc1djYUw?oc=5",
+  "next": "Coast guard cleanup progress report",
+  "next_date": "2026-12-27",
+  "niche": "BOAT",
+  "one_line": "South Korean authorities scrambled containment teams to battle an oil spill off the southwestern coast following a rough-seas cargo ship and tanker collision.",
+  "topic": "South Korea tanker collision oil spill",
+  "waves": []
+ },
  "south-snohomish-county-power-outages-snow": {
   "added": "2026-12-21T19:22:44+00:00",
   "first": "2026-12-21T04:30:17+00:00",
@@ -17888,6 +17931,16 @@
   "next_date": "2026-12-24",
   "niche": "WEATHER",
   "one_line": "A severe winter storm across the US caused widespread power outages and major travel disruptions on Christmas.",
+  "topic": "US Christmas winter storm",
+  "waves": []
+ },
+ "us-christmas-winter-storm-2026": {
+  "added": "2026-12-25T19:26:21+00:00",
+  "first": "2026-12-24T21:17:00+00:00",
+  "last_check": null,
+  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE51d24wS1I3MnE4QzdJMlJJMnFheUM0aU44VE9NNzgydFlQWFgyWFFEUlRXMFp0NnprbWlMVmV0UEUyZElFV2JxaEZwQmRGRk9RZHFVUWd3?oc=5",
+  "niche": "WEATHER",
+  "one_line": "A powerful Christmas winter storm has killed five people and left hundreds of thousands without power across the US.",
   "topic": "US Christmas winter storm",
   "waves": []
  },

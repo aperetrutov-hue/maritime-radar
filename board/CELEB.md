@@ -1,4 +1,4 @@
-# News board — Fri 25 Dec 20:56 Vilnius
+# News board — Fri 25 Dec 21:26 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -11,10 +11,10 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 6 outlets · first report 7 h ago · [news](https://news.google.com/rss/articles/CBMijgFBVV95cUxPNnlXUHJjMHdUTFU2RTI5VGNfcC0xaW8zNWhiSU9qTTc3Rml1Zl9ISGQ1b1lYY1dyR05vMFRuTk1aNi1jVDBQYzdqeC1zU0NoeHo4WFV1WC1ibmRhQzFzaEg1RlJrenF5VEgzS2pUN0VrdHBNVnIxNlZMTFJwaHBCRlBVZUNqWjliLUVZSmt3?oc=5)
 - **47** **Sbahle Mpisane death** — South African influencer Sbahle Mpisane, 33, has been found dead in Johannesburg, prompting a murder investigation.
   - Angle: South African Influencer Sbahle Mpisane Found Dead in Johannesburg · Show: photos · Next: police investigation results
-  - 14 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWDkyYjFtM0FHUTRSX3pXYk9zNklIX2lUQXhQeHdFc0NmYkRJcTE2aGN6dnRWWXFOdktuaWppcEU2cFkxbzV3U3pfcm91SDlJM0wwN2ZkdEVuLV9QRVFwSWxJLWFHLUJDa0xEenBaNUZ4eUE5NnFKXzFIX3JWel9pOUt0a25INVFZWkRZ?oc=5)
+  - 14 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWDkyYjFtM0FHUTRSX3pXYk9zNklIX2lUQXhQeHdFc0NmYkRJcTE2aGN6dnRWWXFOdktuaWppcEU2cFkxbzV3U3pfcm91SDlJM0wwN2ZkdEVuLV9QRVFwSWxJLWFHLUJDa0xEenBaNUZ4eUE5NnFKXzFIX3JWel9pOUt0a25INVFZWkRZ?oc=5)
 - **43** 🇺🇸 **Jerome Barkum death** — Former New York Jets Pro Bowl pass-catcher Jerome Barkum has died at the age of 76.
   - Angle: Former New York Jets star Jerome Barkum dies at 76 · Show: photos
-  - 6 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMijgFBVV95cUxPZ0xJbXZtMW5GWkFSelhuLWI4cDE3cEhzWVdiM3ZHeW9SYUtxN1lSWlh1TnNmNXdYZVA1VGtQLXZCejRLUnlqRy1vYURwN2pGWVg4bFFXc3ljOG5ScVRZeGxGZjNpMkNpT2FyVlVTNkx4YzRYanMtZWtxX0d6NUxhNjI1eGY2RVg0WXgwc3lB?oc=5)
+  - 6 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMijgFBVV95cUxPZ0xJbXZtMW5GWkFSelhuLWI4cDE3cEhzWVdiM3ZHeW9SYUtxN1lSWlh1TnNmNXdYZVA1VGtQLXZCejRLUnlqRy1vYURwN2pGWVg4bFFXc3ljOG5ScVRZeGxGZjNpMkNpT2FyVlVTNkx4YzRYanMtZWtxX0d6NUxhNjI1eGY2RVg0WXgwc3lB?oc=5)
 - **43** 🇺🇸 **New York Jets player death** — A former New York Jets Pro Bowl pass-catcher has died at the age of 76.
   - Angle: Former New York Jets Pro Bowler Dies at 76 · Show: photos
   - 3 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMijgFBVV95cUxPZ0xJbXZtMW5GWkFSelhuLWI4cDE3cEhzWVdiM3ZHeW9SYUtxN1lSWlh1TnNmNXdYZVA1VGtQLXZCejRLUnlqRy1vYURwN2pGWVg4bFFXc3ljOG5ScVRZeGxGZjNpMkNpT2FyVlVTNkx4YzRYanMtZWtxX0d6NUxhNjI1eGY2RVg0WXgwc3lB?oc=5)
