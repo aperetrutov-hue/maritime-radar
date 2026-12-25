@@ -14224,20 +14224,20 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-25T04:38:48+00:00",
+  "brk_at": "2026-12-25T04:58:08+00:00",
   "brk_score": 85,
   "checked_old": null,
   "first_seen": "2026-12-24T22:37:30+00:00",
   "headlines": [
-   "President Lee Orders All-Out Effort to Contain Pollution After Ship Collision Off Jindo",
    "Bunker C Oil Spills After Vessels' 'Rear-End Collision' off Jindo; Cleanup Hampered by Bad Weather",
    "Choppy seas foil race to contain South Korea oil spill",
    "Rough seas hamper South Korea’s oil spill response after two tankers collide off Jindo",
    "Two oil tankers collide off South Korean coast, causing oil spill",
-   "Ship Collision and Oil Spill off Jindo: Any Damage to Fish Farms?"
+   "Ship Collision and Oil Spill off Jindo: Any Damage to Fish Farms?",
+   "Bunker C Oil Spills After Vessel Rear-End Collision off Jindo; Cleanup Hampered by Bad Weather (Updated)"
   ],
   "hot": "jindo-tanker-collision",
-  "last_seen": "2026-12-25T04:38:48+00:00",
+  "last_seen": "2026-12-25T04:58:08+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBGeXBleXFuQ0dUTkl2eFBfQ3FzNjEzSFpSa0F1LUgyd1ZEcGdMd2ZKMTFleEJRRmY0bFlkTllvbS1kLUx2V0p6aE14ZVQxU3JtbWluS2hOQzZDVVZTRVlWUUVB?oc=5",
    "published": "2026-12-25T04:35:04+00:00",
@@ -14330,6 +14330,11 @@
    {
     "published": "2026-12-25T04:35:04+00:00",
     "source": "재경일보",
+    "trade": false
+   },
+   {
+    "published": "2026-12-25T04:04:06+00:00",
+    "source": "아시아경제",
     "trade": false
    }
   ],

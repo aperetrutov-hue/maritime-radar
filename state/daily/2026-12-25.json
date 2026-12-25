@@ -1,5 +1,5 @@
 {
- "ai_calls": 76,
+ "ai_calls": 77,
  "alerts": [],
  "blocked": [
   {
@@ -31,6 +31,16 @@
    "conf": 100,
    "reason": "Direct attack on commercial shipping in a conflict zone.",
    "title": "Iranian attack hits third Nakilat LNG carrier in Gulf this month"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Iran Claims More Tankers Ablaze in Strait of Hormuz"
+  },
+  {
+   "conf": 100,
+   "reason": "Historical account of a ship sunk during the Falklands War.",
+   "title": "SS Atlantic Conveyor: 12 Died in Exocet Attack (1982)"
   }
  ],
  "items": [
@@ -397,6 +407,13 @@
    "story": "cruise-passenger-theft",
    "title": "Norwegian Epic Passenger Kept Under Security Watch Before Port Canaveral Arrest",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "jindo-tanker-collision",
+   "title": "Bunker C Oil Spills After Vessel Rear-End Collision off Jindo; Cleanup Hampered by Bad Weather (Updated)",
+   "us": false
   }
  ],
  "morning_sent": false,
