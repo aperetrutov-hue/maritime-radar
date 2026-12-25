@@ -1463,40 +1463,6 @@
   "topic": "Autorickshaw success story",
   "us": false
  },
- "avenir-lng-bunker-vessel-order": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -35,
-  "first_seen": "2026-12-18T18:42:57+00:00",
-  "headlines": [
-   "Avenir LNG orders bunker vessel pair from Chinese shipbuilder"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-18T18:42:57+00:00",
-  "latest": {
-   "link": "https://www.bairdmaritime.com/shipping/tankers/avenir-lng-orders-bunker-vessels",
-   "published": "2026-12-18T18:03:56+00:00",
-   "title": "Avenir LNG orders bunker vessel pair from Chinese shipbuilder"
-  },
-  "link": "https://www.bairdmaritime.com/shipping/tankers/avenir-lng-orders-bunker-vessels",
-  "names": [],
-  "one_line": "Avenir LNG ordered a pair of bunker vessels from a Chinese shipbuilder to supply the Caribbean.",
-  "recent": [
-   {
-    "published": "2026-12-18T18:03:56+00:00",
-    "source": "Baird Maritime",
-    "trade": true
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "Baird Maritime"
-  ],
-  "title": "Avenir LNG orders bunker vessel pair from Chinese shipbuilder",
-  "topic": "Avenir LNG bunker vessel order",
-  "us": true
- },
  "aviation-accident-report": {
   "alerted": null,
   "big_sent": false,
@@ -1664,45 +1630,6 @@
   ],
   "title": "All the key moments from the 2026 Azerbaijan Grand Prix",
   "topic": "Azerbaijan Grand Prix key moments",
-  "us": false
- },
- "baifuyang-bulk-carrier-sinks-china": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-18T18:42:57+00:00",
-  "brk_score": 65,
-  "checked_old": null,
-  "eff": 5,
-  "first_seen": "2026-12-18T18:42:57+00:00",
-  "headlines": [
-   "Eight missing, three rescued after bulk carrier sinks in Chinese waters"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-18T18:42:57+00:00",
-  "latest": {
-   "link": "https://www.bairdmaritime.com/security/incidents/accidents/baifuyang-sinks-off-zhanjiang",
-   "published": "2026-12-18T17:57:32+00:00",
-   "title": "Eight missing, three rescued after bulk carrier sinks in Chinese waters"
-  },
-  "link": "https://www.bairdmaritime.com/security/incidents/accidents/baifuyang-sinks-off-zhanjiang",
-  "names": [
-   "Baifuyang"
-  ],
-  "one_line": "Eight crew members are missing and three have been rescued after a bulk carrier loaded with iron ore sank in Chinese waters.",
-  "recent": [
-   {
-    "published": "2026-12-18T17:57:32+00:00",
-    "source": "Baird Maritime",
-    "trade": true
-   }
-  ],
-  "score": 65,
-  "sources": [
-   "Baird Maritime"
-  ],
-  "title": "Eight missing, three rescued after bulk carrier sinks in Chinese waters",
-  "topic": "Bulk carrier sinks in Chinese waters",
   "us": false
  },
  "ballet-soundtrack-bangkok": {
@@ -1893,30 +1820,30 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-25T09:50:28+00:00",
-  "brk_score": 40,
+  "brk_at": "2026-12-25T18:47:01+00:00",
+  "brk_score": 65,
   "eff": 38,
   "first_seen": "2026-12-23T14:52:38+00:00",
   "headlines": [
-   "Scottish ferry firm cancels 18 Christmas Eve and Boxing Day sailings due to staff sickness",
    "Ferry cancellations, highway warnings days before Christmas as winter weather wallops B.C.",
    "B.C. storm disrupts holiday travel, cancels BC Ferries sailings",
    "BC Ferries cancels sailings as strong winds approach",
    "Strong winds hit Jeju... 67 flights cancelled and ferry operations disrupted",
-   "Seven Seas Explorer Changes Itinerary Due to Weather Conditions"
+   "Seven Seas Explorer Changes Itinerary Due to Weather Conditions",
+   "Christmas morning ferry to Vancouver Island delayed due to smoke rising from the vessel’s vehicle deck"
   ],
   "hot": null,
-  "last_seen": "2026-12-25T14:23:36+00:00",
+  "last_seen": "2026-12-25T18:47:01+00:00",
   "latest": {
-   "link": "https://cruiseindustrynews.com/cruise-news/2026/12/seven-seas-explorer-changes-itinerary-due-to-weather-conditions/",
-   "published": "2026-12-25T14:12:10+00:00",
-   "title": "Seven Seas Explorer Changes Itinerary Due to Weather Conditions"
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOUTIxWHRndUFSYmtMSHY1NV9YMDJsNjJ4OUVEUUlDNUlvX1pHODMwSFo0ZXRWb3V6VXB3NzBDbjVzNDZCUFI4ZXZpSUFBbjg0a1prd3YtVU8tWXZ2Y1RMeFpOc2twaFc4ODNzX3pfeFFBRlJqNUxOeFJNNGRZZXFxRk1nUmVkNWhQbmNpM0plNHRyaUJaclZzbmZ0UlVVWW1HajhVWFFLVVRqa3FSaDgyb0ZoeTlNNjFFck01TEphV3FSNkFLNEtiSU9pOXhrN21QcXkwOFR3Y2luTVk?oc=5",
+   "published": "2026-12-25T18:09:02+00:00",
+   "title": "Christmas morning ferry to Vancouver Island delayed due to smoke rising from the vessel’s vehicle deck"
   },
-  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNN2tYWGIxWUhRT2lueVVwanp1dm9tRzBUQ3RLaHJLR0JrZ0VXei00amxiQ29La2o0NWMwR0VpNW4xM3NaenNCRnQ5VF9qemU2enI2cWVFWF93c21ZS2tGV2ppVHdNTExtS1hHOFB6M0xzZGdQa1RxbDRWTlljNnd4UXktRzhjX3B5NjZFZUdVSDhqbkdBdkc4Q0FDeW1FMTN2V1Z4YlNWYnhZQmlGM2RRUkczWkc1cXVMY2NIUzVB?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOUTIxWHRndUFSYmtMSHY1NV9YMDJsNjJ4OUVEUUlDNUlvX1pHODMwSFo0ZXRWb3V6VXB3NzBDbjVzNDZCUFI4ZXZpSUFBbjg0a1prd3YtVU8tWXZ2Y1RMeFpOc2twaFc4ODNzX3pfeFFBRlJqNUxOeFJNNGRZZXFxRk1nUmVkNWhQbmNpM0plNHRyaUJaclZzbmZ0UlVVWW1HajhVWFFLVVRqa3FSaDgyb0ZoeTlNNjFFck01TEphV3FSNkFLNEtiSU9pOXhrN21QcXkwOFR3Y2luTVk?oc=5",
   "names": [
    "Seven Seas Explorer"
   ],
-  "one_line": "Winter storms have caused ferry cancellations and travel warnings in British Columbia.",
+  "one_line": "A ferry to Vancouver Island was delayed on Christmas morning due to smoke detected on the vehicle deck.",
   "recent": [
    {
     "published": "2026-12-25T09:15:04+00:00",
@@ -1927,9 +1854,14 @@
     "published": "2026-12-25T14:12:10+00:00",
     "source": "Cruise Industry News",
     "trade": true
+   },
+   {
+    "published": "2026-12-25T18:09:02+00:00",
+    "source": "CTV News",
+    "trade": false
    }
   ],
-  "score": 40,
+  "score": 65,
   "sources": [
    "CTV News",
    "Daily Record",
@@ -1938,7 +1870,7 @@
    "재경일보",
    "Cruise Industry News"
   ],
-  "title": "Ferry cancellations and highway warnings days before Christmas as snow and wind hits B.C.",
+  "title": "Christmas morning ferry to Vancouver Island delayed due to smoke rising from the vessel’s vehicle deck",
   "topic": "BC Ferries weather cancellations",
   "us": true
  },
@@ -2827,42 +2759,6 @@
   "title": "The Week in Brooklyn: Community news, December 13–19, 2026",
   "topic": "Brooklyn community news roundup",
   "us": true
- },
- "broughty-ferry-pedestrian-struck": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-18T18:42:57+00:00",
-  "brk_score": 10,
-  "eff": -50,
-  "first_seen": "2026-12-18T18:42:57+00:00",
-  "headlines": [
-   "Woman taken to hospital after being struck by car in Broughty Ferry"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-18T18:42:57+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOb1hOR1J6ZmJMZ0V6cXdqbVFMWFVTZmpTLUZjenk2MU5mdkljZGtEN29wWEFrTlAzakR3QmhSdjV6Mlpod2t6dU5VQWRWcDZKejhZR2hrQlFlUzhGekh1UENtYWlOVnVySzBhakphZGdLM3ZlZkt3UXlGWG9lbEkzNjhCd2p6WjlVVG5rSFljcW01M3dlVUVxQg?oc=5",
-   "published": "2026-12-18T18:40:14+00:00",
-   "title": "Woman taken to hospital after being struck by car in Broughty Ferry"
-  },
-  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOb1hOR1J6ZmJMZ0V6cXdqbVFMWFVTZmpTLUZjenk2MU5mdkljZGtEN29wWEFrTlAzakR3QmhSdjV6Mlpod2t6dU5VQWRWcDZKejhZR2hrQlFlUzhGekh1UENtYWlOVnVySzBhakphZGdLM3ZlZkt3UXlGWG9lbEkzNjhCd2p6WjlVVG5rSFljcW01M3dlVUVxQg?oc=5",
-  "names": [],
-  "one_line": "A woman was taken to the hospital after being struck by a car in Broughty Ferry.",
-  "recent": [
-   {
-    "published": "2026-12-18T18:40:14+00:00",
-    "source": "STV News",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "STV News"
-  ],
-  "title": "Woman taken to hospital after being struck by car in Broughty Ferry",
-  "topic": "Pedestrian struck by car in Broughty Ferry",
-  "us": false
  },
  "buenavista-arrest-order": {
   "alerted": null,
@@ -4865,19 +4761,19 @@
   "eff": 45,
   "first_seen": "2026-12-21T10:37:21+00:00",
   "headlines": [
-   "China’s deep-sea submersible reaches 23,153 feet after major domestic upgrade",
    "India to launch its first crewed trial dive of indigenous submersible Matsya-6000 by April 2027",
    "Inside Matsya-6000 | India built it to dive 6 km. When will a crew go down?",
    "Deep Sea Chronicles: Matsya 6000 en route to crewed underwater trial",
    "China launches expedition to study deep-sea habitats in Indian Ocean",
-   "China's 101st Ocean Expedition sets sail to explore 'crossroads' of marine migration in Indian Ocean"
+   "China's 101st Ocean Expedition sets sail to explore 'crossroads' of marine migration in Indian Ocean",
+   "China launches expedition to study little-explored deep-sea habitats in Indian Ocean"
   ],
   "hot": null,
-  "last_seen": "2026-12-25T15:51:43+00:00",
+  "last_seen": "2026-12-25T18:47:01+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE14eDU5Wkl0TFVocThHaF9ScTYyZ1RKU0N1cnJmM0h3Qjl2STd5R21za2xJRXdDc2t4TmZIRUh2VWhxaklYWk9HY05kNVJiZWkyc2trT1ZPcTN2V2NKVDZNQm1R?oc=5",
-   "published": "2026-12-25T15:01:00+00:00",
-   "title": "China's 101st Ocean Expedition sets sail to explore 'crossroads' of marine migration in Indian Ocean"
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNeDJKbzBwc3hwQXl4dXd6emJISU1Mem1UdUgyUi1SLXVWWWdVSVRJXzBMbmliQVJoMHZBNEphTVE2T0dWeEJiNmFvd1J5OWFnWXJ2b3JBajV1RXB5M2J6UDZMWWFpZVU3VERPRE1yUDg1WWxENUc4RWg1bklrb29SenduVnJYRHJ0VGZQNUJYOXNwb09vUXphNjY1OG1GTmp5d2FGeXVfWHdmSUZyd3pBSlJFQzNIaEVMZExHclEzakJtQ2FndEE?oc=5",
+   "published": "2026-12-25T18:29:49+00:00",
+   "title": "China launches expedition to study little-explored deep-sea habitats in Indian Ocean"
   },
   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWXVsYWJaUXVhNmc4bDlQR0lhVkJ5eWwxaWdYUHlqT0pNZjJ3cWI2N05KelZuRmlNQkxGUXcwSllVXy11WHhtbkRiemM1aC1sTmRTQlQ5ZUxCNTZCWEZmMjFWemlFa0YxQXd5SnowZi11c3JZNXNWNEIzT0JiS1ZVNHJuZUR4WlBEczlwcDVUcTNZdDlVbF9Xdm9TdHVNcjVjWm11dW1kUjFtZDZQX25ldmJGelF0SmPSAbwBQVVfeXFMT0ZjNkRZdWU4eVFlOC1nNkRRM3VjWFluWWNLZURfMkxwVlhzRzd2WjNDRzhsRG8zNXNkc0QwSUZJTmMzTnV4Tk1YZjc0OEhUUEMwVDBvLVgtTWNmcFV5WW5nQ0VXTERzZzktZVFLWWJjT0ZlM3ltYUk5OWFWRzNUVE9jbzVrM1d4TzJWbzlaQmdHd0lkWEZwbEYxTTBrLTJVQ3J6VWl5bUZBQUhuNlRCNUt3Zm91RGVYd2pPYzY?oc=5",
   "names": [
@@ -4895,6 +4791,11 @@
     "published": "2026-12-25T15:01:00+00:00",
     "source": "Global Times",
     "trade": false
+   },
+   {
+    "published": "2026-12-25T18:29:49+00:00",
+    "source": "United News of Bangladesh",
+    "trade": false
    }
   ],
   "score": 45,
@@ -4911,7 +4812,8 @@
    "The Economic Times",
    "WION",
    "DT Next",
-   "China Daily Global Edition"
+   "China Daily Global Edition",
+   "United News of Bangladesh"
   ],
   "title": "Inside Matsya-6000 | India built it to dive 6 km. When will a crew go down?",
   "topic": "China deep submersible dive tests",
@@ -5557,24 +5459,30 @@
   "eff": 64,
   "first_seen": "2026-12-22T07:46:35+00:00",
   "headlines": [
-   "Boat Capsizes in Florida Everglades, Boaters Rescued",
    "What We Know About the Search for Five People Missing Off Tasmania's East Coast",
    "Crews on scene of water rescue in Henderson",
    "Swimmer reported having problems by beachgoers drowns off Cancun beach",
    "Another abandoned boat sinks in Ala Wai Small Boat Harbor",
-   "2 fishermen rescued after boat capsizes on Nantatchie Lake in Grant Parish"
+   "2 fishermen rescued after boat capsizes on Nantatchie Lake in Grant Parish",
+   "Body found on Christmas Eve weeks after man fell into river"
   ],
   "hot": null,
-  "last_seen": "2026-12-25T15:12:26+00:00",
+  "last_seen": "2026-12-25T18:47:01+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNnpkeWhNVEtpaG9FZ2ttZ2ZNaG9tV1Z5NUt6VWtrZlVaMTJRLWt5d0xuUDNIbXJzbC0yWlZFejVKaVJybjZlYjNYTUJvaGV2U0s0OEZWcXlIcFpzeGNKdC1rRl9oWW1vUlNwTk9kdlBLZGNpemYyVExrWTBxaTB3UG9SendpSjV2NFdxSVRkRmRWaEduYWx2V3puVmjSAbABQVVfeXFMTmxLMk9OZ21Sc2pkeGFQMkhpNC15ZUFYRTBRQkQwS0NaVUE5VFlseFBEQXJsNm11VHJZSFU1ejZ0MXFvNWdJblFNNTVNUVdMRklJNG9sOXQ4eHl6YzlfclRIamVBbGdmcFlJcHJlVWJ5TjlOamxSbkZTdGs5bF8wTVlRQ2RhWDNVSmhROHlwNGZMTW5xNWJfSEdKSHI4TDFXcXI3clhsUUU0OHA1aDdSX1I?oc=5",
-   "published": "2026-12-25T02:39:00+00:00",
-   "title": "Another abandoned boat sinks in Ala Wai Small Boat Harbor"
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTEk1TlNPcXFqMXRNRnJNS2dYcnNKa05uZjk2bEx4RHp0MFhVT0RZNkhxTG5BQ1hlRXFLOS1PRE1iUXV1MUwydFVRSlBvaXZPVUI4VFBhbXc0clN3QUo2bkw2SU5iNUZGd2lHYU8zTE1lUnNFVnR4aDdhSHlaUE5Qc1VNSDBycUhFdWkxTE5FWVdrSi01M3lSSHdFNnJhNTh5NHB2OGhLNA?oc=5",
+   "published": "2026-12-25T09:15:00+00:00",
+   "title": "Body found on Christmas Eve weeks after man fell into river"
   },
   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZkFPM2l3UVBzd1dnMFM2ZDlZSG5EYWNBTDVGdm1BV2wzUlFaWTFjWVFYZ0oycnEzRXV3cjhrWUFjZmRhZTdwNDZfSWcyOFpka0VaWlViaVBYeGpYS1RCOW1rMFpOb3pURktBQzNJX2ExSU1UTjFaRVlXWWZWblBMT2h2Ml84cjFWRGtsYnA1Vkd6QkVSNFVkOVV4clA0dE9XRmtfcHFQSG1OZw?oc=5",
   "names": [],
   "one_line": "The U.S. Coast Guard successfully located a man reported missing on a boat in Dulac.",
-  "recent": [],
+  "recent": [
+   {
+    "published": "2026-12-25T09:15:00+00:00",
+    "source": "The Telegraph",
+    "trade": false
+   }
+  ],
   "score": 65,
   "sources": [
    "NewsBreak: Local News & Alerts",
@@ -5585,7 +5493,8 @@
    "Cayman News Service",
    "Hoodline",
    "Around Prague",
-   "Hawaii News Now"
+   "Hawaii News Now",
+   "The Telegraph"
   ],
   "title": "U.S. Coast Guard locates man reported missing on boat in Dulac",
   "topic": "Coast Guard search operation",
@@ -9748,42 +9657,6 @@
   "topic": "Groton vehicle fire",
   "us": true
  },
- "guardia-civil-patrol-boat-rio-alias": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -35,
-  "first_seen": "2026-12-18T18:42:57+00:00",
-  "headlines": [
-   "Spain’s Guardia Civil takes delivery of new patrol boat"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-18T18:42:57+00:00",
-  "latest": {
-   "link": "https://www.bairdmaritime.com/security/non-naval-security/police/rodman-66-patrol-boat-delivery",
-   "published": "2026-12-18T17:43:49+00:00",
-   "title": "Spain’s Guardia Civil takes delivery of new patrol boat"
-  },
-  "link": "https://www.bairdmaritime.com/security/non-naval-security/police/rodman-66-patrol-boat-delivery",
-  "names": [
-   "Río Alías"
-  ],
-  "one_line": "Spain's Guardia Civil took delivery of a new all-weather patrol boat named Río Alías.",
-  "recent": [
-   {
-    "published": "2026-12-18T17:43:49+00:00",
-    "source": "Baird Maritime",
-    "trade": true
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "Baird Maritime"
-  ],
-  "title": "Spain’s Guardia Civil takes delivery of new patrol boat",
-  "topic": "Guardia Civil new patrol boat",
-  "us": false
- },
  "gwadar-liquor-consignment-seizure": {
   "alerted": null,
   "big_sent": false,
@@ -11040,28 +10913,24 @@
   "eff": 29,
   "first_seen": "2026-12-24T15:27:59+00:00",
   "headlines": [
-   "2 suspects dead, trooper critically hurt after cargo theft investigation leads to crash on I-95 near Pennsylvania-Delaware border"
+   "2 suspects dead, trooper critically hurt after cargo theft investigation leads to crash on I-95 near Pennsylvania-Delaware border",
+   "Holiday road travel: Drivers share Christmas Eve experiences along I-95"
   ],
   "hot": null,
-  "last_seen": "2026-12-24T15:27:59+00:00",
+  "last_seen": "2026-12-25T18:47:01+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZGgycG9aWF9IbmNBRlc3V3dkMmRYbzZudXZZbjhHQzUtTEw0d20xRGdkVEdZMTF0R283SUZWX2ZIWlpVQVhmWXM3dW54TUNpWDJ5VEJCdHlJZ2g4Skd2N1lmTkRNTFBzTWlpVTQzeG41U1poVHBSbFM0T2pSU28zLTBvZmdvRkZZM01KSlR1MHQ3VFZzcTlCSXFuRmZGUElfbm5zOUNySdIBrAFBVV95cUxQMVlHZDFGdHVfUlVaM19FUFhNWUxEMXh1b3NkUDc4aDNCRzAzQ0txUEdRZWFvbTZMdVp3aXdnWmZVUndVYXp4UTNmeTMzMGtETEtvcFVnaVhfNmdmYkFSYlNCYVhLeVNzYlk2OHR0U1BhSzJBY2VkZjdwR0JDc0VIa3RMeURYY01YeXE1czRvZGw4NjBoVnpoVWoxV1NJNVVlcXVWb1BCQ1BxUEpF?oc=5",
-   "published": "2026-12-24T03:45:30+00:00",
-   "title": "2 suspects dead, trooper critically hurt after cargo theft investigation leads to crash on I-95 near Pennsylvania-Delaware border"
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQMGxla1JtYmgtTjg3MWV6dnlQd0xKYkx5WW8yc3Z0RVpBdzkzOHJKNm9HaEM0clRNaGd0YWFSN1h3REVWSGN0MWpuaGZJRzRUb1g2ZXhxSHRPRnhVaGFVYzRCUEdXbFFWV1FOSkJfSXJROHlNR3o5amt4YTZCYjNYSDV3czExR0tRdTNocUdqaVl0RlNvSHZUREdKSFJuNDRpVjFmZXBKOXNRQVFiWHRXNHZNa0dtSEo4THJuY3YybWx1NlJZbXVhS2U4QjZISk0?oc=5",
+   "published": "2026-12-25T00:23:35+00:00",
+   "title": "Holiday road travel: Drivers share Christmas Eve experiences along I-95"
   },
   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZGgycG9aWF9IbmNBRlc3V3dkMmRYbzZudXZZbjhHQzUtTEw0d20xRGdkVEdZMTF0R283SUZWX2ZIWlpVQVhmWXM3dW54TUNpWDJ5VEJCdHlJZ2g4Skd2N1lmTkRNTFBzTWlpVTQzeG41U1poVHBSbFM0T2pSU28zLTBvZmdvRkZZM01KSlR1MHQ3VFZzcTlCSXFuRmZGUElfbm5zOUNySdIBrAFBVV95cUxQMVlHZDFGdHVfUlVaM19FUFhNWUxEMXh1b3NkUDc4aDNCRzAzQ0txUEdRZWFvbTZMdVp3aXdnWmZVUndVYXp4UTNmeTMzMGtETEtvcFVnaVhfNmdmYkFSYlNCYVhLeVNzYlk2OHR0U1BhSzJBY2VkZjdwR0JDc0VIa3RMeURYY01YeXE1czRvZGw4NjBoVnpoVWoxV1NJNVVlcXVWb1BCQ1BxUEpF?oc=5",
   "names": [],
   "one_line": "A cargo theft investigation led to a fatal crash on I-95.",
-  "recent": [
-   {
-    "published": "2026-12-24T03:45:30+00:00",
-    "source": "6abc Philadelphia",
-    "trade": false
-   }
-  ],
+  "recent": [],
   "score": 30,
   "sources": [
-   "6abc Philadelphia"
+   "6abc Philadelphia",
+   "NewsBreak: Local News & Alerts"
   ],
   "title": "2 suspects dead, trooper critically hurt after cargo theft investigation leads to crash on I-95 near Pennsylvania-Delaware border",
   "topic": "Highway accident",
@@ -17072,17 +16941,21 @@
    "The 737 MAX Sub-Variant Boeing Developed Because Airlines' Niche Needs Were So Important",
    "THEOPHILUS SUNDAY – Earthen Vessel",
    "Kulti mine disaster: Significant progress made in installing pumps to flush out accumulated water",
-   "Walkers too fat to fit through stiles in Yorkshire Dales"
+   "Walkers too fat to fit through stiles in Yorkshire Dales",
+   "Cedric Doumbe obliterates Jake Paul in massive knockout victory"
   ],
   "hot": null,
-  "last_seen": "2026-12-25T18:08:07+00:00",
+  "last_seen": "2026-12-25T18:47:01+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZExmeGRRRllDSVVlTFNuYWJWeERWdjMyb3lDbndYQzRfVDJ6bk9fUUN0OTR1ZW4wM1NVYnlOUjltZ1NHWi03ak5Fa18xYU9VaE1Db1pMdU5qWm4zQUJudlo5VG14Q1RVcXhqVWYwcUU3Y0xzSUlLdW1MZU9OZ3g0RWRqeFgwaGhUUVFjRFNMbkVtdEkxWm92SzRuSnd0SFVGZ3BnQUZJMDdqNHB3SjVGTk1FQ21KdEZvTmI5V2NqNG5tcVhaSUJRLVlLVzJlRUh60gHQAUFVX3lxTE9kTGZ4ZFFGWUNJVWVMU25hYlZ4RFZ2MzJveUNud1hDNF9UMnpuT19RQ3Q5NHVlbjAzU1VieU5SOW1nU0daLTdqTkVrXzFhT1VoTUNvWkx1TmpabjNBQm52WjlUbXhDVFVxeGpVZjBxRTdjTHNJSUt1bUxlT05neDRFZGp4WDBoaFRRUWNEU0xuRW10STFab3ZLNG5Kd3RIVUZncGdBRkkwN2o0cHdKNUZOTUVDbUp0Rm9OYjlXY2o0bm1xWFpJQlEtWUtXMmVFSHo?oc=5",
    "published": "2026-12-25T14:22:54+00:00",
    "title": "Kulti mine disaster: Significant progress made in installing pumps to flush out accumulated water"
   },
   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZExmeGRRRllDSVVlTFNuYWJWeERWdjMyb3lDbndYQzRfVDJ6bk9fUUN0OTR1ZW4wM1NVYnlOUjltZ1NHWi03ak5Fa18xYU9VaE1Db1pMdU5qWm4zQUJudlo5VG14Q1RVcXhqVWYwcUU3Y0xzSUlLdW1MZU9OZ3g0RWRqeFgwaGhUUVFjRFNMbkVtdEkxWm92SzRuSnd0SFVGZ3BnQUZJMDdqNHB3SjVGTk1FQ21KdEZvTmI5V2NqNG5tcVhaSUJRLVlLVzJlRUh60gHQAUFVX3lxTE9kTGZ4ZFFGWUNJVWVMU25hYlZ4RFZ2MzJveUNud1hDNF9UMnpuT19RQ3Q5NHVlbjAzU1VieU5SOW1nU0daLTdqTkVrXzFhT1VoTUNvWkx1TmpabjNBQm52WjlUbXhDVFVxeGpVZjBxRTdjTHNJSUt1bUxlT05neDRFZGp4WDBoaFRRUWNEU0xuRW10STFab3ZLNG5Kd3RIVUZncGdBRkkwN2o0cHdKNUZOTUVDbUp0Rm9OYjlXY2o0bm1xWFpJQlEtWUtXMmVFSHo?oc=5",
-  "names": [],
+  "names": [
+   "Cedric Doumbe",
+   "Jake Paul"
+  ],
   "one_line": "Progress is being made in pumping water out of a flooded mine in Kulti.",
   "recent": [
    {
@@ -17107,7 +16980,8 @@
    "Simple Flying",
    "TrendyHipHop",
    "Social News XYZ",
-   "The Telegraph"
+   "The Telegraph",
+   "Fight Freaks Unite | Dan Rafael"
   ],
   "title": "Kulti mine disaster: Significant progress made in installing pumps to flush out accumulated water",
   "topic": "Warhammer game news",
@@ -25495,36 +25369,6 @@
     "views": 54261
    }
   ]
- },
- "uss-fitzgerald-collision": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -15,
-  "first_seen": "2026-12-18T18:42:57+00:00",
-  "headlines": [
-   "Seven Missing After USS Fitzgerald Destroyer Collision in Japan"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-18T18:42:57+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQenY1VV9sRkp2RU41MjFCRGViUGVzUUxDTG13UmZGanRQMlJZTS1qdG9JaTM1OXJxbDhkV0ZfalUyTkEzaGFSdnFtY3p1M0d6TVgtOUQwR3c4Y0Zac01ZWG04NE9UMEFmRlJ3ZWVwMXkxOGwzQWxBZF9VMC11aDh1Q0pKbWk?oc=5",
-   "published": "2026-12-18T05:52:01+00:00",
-   "title": "Seven Missing After USS Fitzgerald Destroyer Collision in Japan"
-  },
-  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQenY1VV9sRkp2RU41MjFCRGViUGVzUUxDTG13UmZGanRQMlJZTS1qdG9JaTM1OXJxbDhkV0ZfalUyTkEzaGFSdnFtY3p1M0d6TVgtOUQwR3c4Y0Zac01ZWG04NE9UMEFmRlJ3ZWVwMXkxOGwzQWxBZF9VMC11aDh1Q0pKbWk?oc=5",
-  "names": [
-   "USS Fitzgerald"
-  ],
-  "one_line": "Seven sailors went missing after the destroyer USS Fitzgerald collided with a container ship off Japan.",
-  "recent": [],
-  "score": 45,
-  "sources": [
-   "Puente de Mando"
-  ],
-  "title": "Seven Missing After USS Fitzgerald Destroyer Collision in Japan",
-  "topic": "USS Fitzgerald collision",
-  "us": true
  },
  "uss-higgins-returns-to-japan": {
   "alerted": null,

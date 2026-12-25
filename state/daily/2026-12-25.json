@@ -1,5 +1,5 @@
 {
- "ai_calls": 218,
+ "ai_calls": 219,
  "alerts": [],
  "blocked": [
   {
@@ -1206,6 +1206,41 @@
    "story": "none",
    "title": "Walkers too fat to fit through stiles in Yorkshire Dales",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "bc-ferries-weather-cancellations",
+   "title": "Christmas morning ferry to Vancouver Island delayed due to smoke rising from the vessel’s vehicle deck",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "coast-guard-missing-person-search",
+   "title": "Body found on Christmas Eve weeks after man fell into river",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "china-deep-submersible-tests",
+   "title": "China launches expedition to study little-explored deep-sea habitats in Indian Ocean",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "none",
+   "title": "Cedric Doumbe obliterates Jake Paul in massive knockout victory",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "i-95-crash",
+   "title": "Holiday road travel: Drivers share Christmas Eve experiences along I-95",
+   "us": true
   }
  ],
  "morning_sent": true,
