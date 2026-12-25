@@ -1,5 +1,5 @@
 {
- "ai_calls": 118,
+ "ai_calls": 119,
  "alerts": [],
  "blocked": [
   {
@@ -580,6 +580,48 @@
    "story": "jindo-tanker-collision",
    "title": "Ship collision off Jindo coast; authorities assess bunker C oil spill and damage to fish farms",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "winter-storm-rescue",
+   "title": "Floodwaters Prompt Trailer Rescue in Coffee County",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "local-medical-emergency",
+   "title": "Person with abdominal pain near 14th St SE, Salem OR",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "yt-cruise-ship-christmas-day",
+   "title": "St. Kitts welcomes four cruise ships on Christmas Eve amid busy holiday season",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "seoul-ship-collision-spill",
+   "title": "Two Tankers Collide off South Korea, Triggering Level 3 Oil Spill Response; All 35 Crew Safe",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "winter-storm-rescue",
+   "title": "Sanford flood damage hits downtown businesses hard during peak holiday season",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "local-medical-emergency",
+   "title": "Patient refusing to leave emergency room, Atlanta GA",
+   "us": true
   }
  ],
  "morning_sent": true,
