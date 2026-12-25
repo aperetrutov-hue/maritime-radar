@@ -2798,43 +2798,6 @@
   "topic": "Boynton Beach child death bond",
   "us": true
  },
- "brazil-commissions-hms-bulwark": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -32,
-  "first_seen": "2026-12-18T13:16:01+00:00",
-  "headlines": [
-   "Brazil Commissions Former Royal Navy Ship HMS Bulwark As NDM Oiapoque In Plymouth In UK"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-18T13:16:01+00:00",
-  "latest": {
-   "link": "https://www.marineinsight.com/ndm-oiapoque-former-hms-bulwark/?utm_source=rss&utm_medium=rss&utm_campaign=ndm-oiapoque-former-hms-bulwark",
-   "published": "2026-12-18T12:12:40+00:00",
-   "title": "Brazil Commissions Former Royal Navy Ship HMS Bulwark As NDM Oiapoque In Plymouth In UK"
-  },
-  "link": "https://www.marineinsight.com/ndm-oiapoque-former-hms-bulwark/?utm_source=rss&utm_medium=rss&utm_campaign=ndm-oiapoque-former-hms-bulwark",
-  "names": [
-   "HMS Bulwark",
-   "NDM Oiapoque"
-  ],
-  "one_line": "Brazil commissioned the former Royal Navy ship HMS Bulwark as NDM Oiapoque in Plymouth.",
-  "recent": [
-   {
-    "published": "2026-12-18T12:12:40+00:00",
-    "source": "Marine Insight",
-    "trade": true
-   }
-  ],
-  "score": 30,
-  "sources": [
-   "Marine Insight"
-  ],
-  "title": "Brazil Commissions Former Royal Navy Ship HMS Bulwark As NDM Oiapoque In Plymouth In UK",
-  "topic": "Brazil commissions former HMS Bulwark",
-  "us": false
- },
  "brazil-northeast-coast-oil-spill": {
   "alerted": null,
   "big_sent": false,
@@ -6760,28 +6723,26 @@
    "Stepbrother charged with murder, sex abuse in teen girl's cruise ship death: DOJ",
    "Police reveal shocking new details after cruise passenger vanishes with only empty suitcase left behind",
    "Passport Linked to Missing Cruise Passenger Was Reported Lost Over a Year Ago Police Say",
-   "Missing Cruise Passenger Investigation Takes Unexpected Turn"
+   "Missing Cruise Passenger Investigation Takes Unexpected Turn",
+   "How Anna Kepner’s family is remembering her at Christmas — after she was ‘murdered by step-brother’ on cruise ship"
   ],
   "hot": "cruise-passenger-death-investigation",
-  "last_seen": "2026-12-23T09:20:35+00:00",
+  "last_seen": "2026-12-25T13:24:57+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcGh5SHVfMTFPRDA0b2pQYVY5Zk90VXd3Z1NYdUlhNGp2aGEwenlrRkRPU0VYaUoyXzFOZlJqUmdwTERJZF9JUDJ2X2F2UzZsYUxrOExELTdPTUkxb2ZSQU1XeDctUU9nOFhweW9paHNGck5Hc1lIU2MyTExGT2hsM1dkYWZJbHJGOHF1TEpoZm90S0JaVlE?oc=5",
-   "published": "2026-12-23T09:00:35+00:00",
-   "title": "Missing Cruise Passenger Investigation Takes Unexpected Turn"
+   "link": "https://nypost.com/2026/12/25/us-news/how-anna-kepners-family-is-remembering-her-at-christmas/",
+   "published": "2026-12-25T13:15:00+00:00",
+   "title": "How Anna Kepner’s family is remembering her at Christmas — after she was ‘murdered by step-brother’ on cruise ship"
   },
   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNOGVmSEtHOFYxTXowUVVMNHI0MXdFQzVWRVhBTmx6MWJoTGxJWFhNZDQ2ZUk5bExzZ3NuY3JYSThaYlptcTNJSjItOHM3SktQVzBmNXVUMUtDMXZTemhEQlhBbUE4ZU5qOU9Td1I4bnEySUgxM1hibk5sUm1FbGhEME1aUHN4NnNMNmU4QVYwV08xMjZEZDZabkExeGHSAaIBQVVfeXFMT21yelFLLXhQVE9LRTg5a3pyZUktT2pwbTQtZm8tUDRqaWpndHFiQnRvRk9Mc01HYmdqSlprYVFoaEsxR3Z3LW5MZUFsVGU1LTJVQUxwdF83STJkSmxFXzZOV1B4ZmMxeG01cjJIN1paSWhuZUdSaldrTHQ0V1U0NW9ZLXhVcjFkTXlrN1pSMV9qLWVUOXVNMndhREg2dHM1bjh3?oc=5",
-  "names": [],
+  "names": [
+   "Anna Kepner"
+  ],
   "one_line": "A man has been charged with murder and sexual abuse following the death of a teenage girl on a cruise ship.",
   "recent": [
    {
-    "published": "2026-12-22T22:13:15+00:00",
-    "source": "Wide Open Country",
-    "trade": false
-   },
-   {
-    "published": "2026-12-23T09:00:35+00:00",
-    "source": "Cruise Mummy",
-    "trade": false
+    "published": "2026-12-25T13:15:00+00:00",
+    "source": "NY Post tag cruises",
+    "trade": true
    }
   ],
   "score": 75,
@@ -6790,7 +6751,8 @@
    "ABC News - Breaking News, Latest News and Videos",
    "TAG24 NEWS USA INC",
    "Wide Open Country",
-   "Cruise Mummy"
+   "Cruise Mummy",
+   "NY Post tag cruises"
   ],
   "title": "Stepbrother charged with murder, sex abuse in teen girl's cruise ship death: DOJ",
   "topic": "Cruise passenger death",
@@ -7018,40 +6980,6 @@
   "title": "I sailed on Royal Caribbean's oldest megaship. I was surprised by how it compares to its newest ships",
   "topic": "Cruise ship review",
   "us": true
- },
- "cruise-ship-evacuation-costs-australia": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -47,
-  "first_seen": "2026-12-18T12:46:52+00:00",
-  "headlines": [
-   "Aussies face ‘exorbitant’ $100k cruise ship evacuation warning as January claims spike"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-18T12:46:52+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMnBLMzdpYzZWRjRLOU53dHFCUXpGWlVnS2ZLLUhGR21ROVlPVFFkMDJvSllhb1BYM1JtV1ZuTjdYWG5vWGxxQUhLa3V6ODhoTjVuVW8zNWVwVklORmpDVTRmeUpreUx1WDJTcFJWZzdGZjNRZmluWXMzMGFqOUMzcnIyLVFFXy1QVzAtSVh4YWxpbDJ6SGtIbWlsYk00RWV4NXpGLTA5TWljaGpVRnc4MVdsV21XOHhuY1lGZ0dzbno3dw?oc=5",
-   "published": "2026-12-18T06:08:00+00:00",
-   "title": "Aussies face ‘exorbitant’ $100k cruise ship evacuation warning as January claims spike"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMnBLMzdpYzZWRjRLOU53dHFCUXpGWlVnS2ZLLUhGR21ROVlPVFFkMDJvSllhb1BYM1JtV1ZuTjdYWG5vWGxxQUhLa3V6ODhoTjVuVW8zNWVwVklORmpDVTRmeUpreUx1WDJTcFJWZzdGZjNRZmluWXMzMGFqOUMzcnIyLVFFXy1QVzAtSVh4YWxpbDJ6SGtIbWlsYk00RWV4NXpGLTA5TWljaGpVRnc4MVdsV21XOHhuY1lGZ0dzbno3dw?oc=5",
-  "names": [],
-  "one_line": "Australian travelers face warnings regarding high medical evacuation costs for cruises.",
-  "recent": [
-   {
-    "published": "2026-12-18T06:08:00+00:00",
-    "source": "Yahoo News Australia",
-    "trade": false
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "Yahoo News Australia"
-  ],
-  "title": "Aussies face ‘exorbitant’ $100k cruise ship evacuation warning as January claims spike",
-  "topic": "Cruise ship evacuation costs",
-  "us": false
  },
  "cruise-ship-launches-2027": {
   "alerted": null,
@@ -10425,44 +10353,6 @@
   "topic": "Gwadar liquor consignment seizure",
   "us": false
  },
- "haigan-yacht-fire-dubai": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-18T12:46:52+00:00",
-  "brk_score": 55,
-  "eff": -7,
-  "first_seen": "2026-12-18T12:46:52+00:00",
-  "headlines": [
-   "27.5-Metre Motor Yacht Haigan Catches Fire At Dubai Harbour With No Injuries Reported"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-18T12:46:52+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5WVnBTQTh5cFdOdWppaVNDaWoyWjJodktYQzN3YkVPYm03MkRyaHo4QXc1NlJReW8yX2VsdUtTMU9fak1hR2hCb2RYLXN6ZllLZU9SSm50eVdjRGhUc0prUHVPV1R2eGRGdzdpZjlOaw?oc=5",
-   "published": "2026-12-18T11:46:22+00:00",
-   "title": "27.5-Metre Motor Yacht Haigan Catches Fire At Dubai Harbour With No Injuries Reported"
-  },
-  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5WVnBTQTh5cFdOdWppaVNDaWoyWjJodktYQzN3YkVPYm03MkRyaHo4QXc1NlJReW8yX2VsdUtTMU9fak1hR2hCb2RYLXN6ZllLZU9SSm50eVdjRGhUc0prUHVPV1R2eGRGdzdpZjlOaw?oc=5",
-  "names": [
-   "Haigan"
-  ],
-  "one_line": "The 27.5-meter motor yacht Haigan catches fire at Dubai Harbour with no injuries reported.",
-  "recent": [
-   {
-    "published": "2026-12-18T11:46:22+00:00",
-    "source": "Marine Insight",
-    "trade": false
-   }
-  ],
-  "score": 55,
-  "sources": [
-   "Marine Insight"
-  ],
-  "title": "27.5-Metre Motor Yacht Haigan Catches Fire At Dubai Harbour With No Injuries Reported",
-  "topic": "Yacht fire Dubai Harbour",
-  "us": false
- },
  "halima-shipwreck-artemisa-reef-damage": {
   "alerted": null,
   "big_sent": false,
@@ -11009,24 +10899,24 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-25T03:50:09+00:00",
+  "brk_at": "2026-12-25T13:24:57+00:00",
   "brk_score": 45,
   "eff": 45,
   "first_seen": "2026-12-24T05:32:48+00:00",
   "headlines": [
-   "Vehicle rollover on I-5 near milepost 259, Salem OR",
    "Car slams semi-truck head-on in major crash, closing SLO County highway overnight",
    "Driver seriously injured in two-vehicle crash in Shaftsbury",
    "Video | New CCTV Footage Of Delhi Bus Horror Surfaces. Driver Sent To Jail For 2 Weeks",
    "Two-vehicle crash at Lancaster and Devonshire, Salem OR",
-   "Fresh CCTV footage shows moments before fatal Sangam Vihar bus crash"
+   "Fresh CCTV footage shows moments before fatal Sangam Vihar bus crash",
+   "Two-vehicle crash closes Route 7A on Christmas Eve"
   ],
   "hot": null,
-  "last_seen": "2026-12-25T12:06:57+00:00",
+  "last_seen": "2026-12-25T13:24:57+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPblgzOUk0cktROVpzdmllRFIyZTcyc1lIcEpsbjBncWlveFlMZE1TUjNBQ2UydFVrb0dCck1VVkNxd3lJWDU3Q25QUlIzSGZDRzIyWG85UHE1ck44R3liOE5fOHVXbk05cGRfWTctOGdCYlNoZEdEZjh1OTNoblVjVl9lakZkZzBMUnpfOFo4T296Qm1vZ3ZzX0hxa3VrTTV3QVZvWG5B?oc=5",
-   "published": "2026-12-25T03:30:30+00:00",
-   "title": "Driver seriously injured in two-vehicle crash in Shaftsbury"
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQYThIc2tIb3BTSTQzdmg0VlR6bDhEbHJiLURBWmVBZ3BfLWtQUmZMU2FuSzlMc0xVbFFDTjUtbk8td2lQdUhzQUdjWHpaNWtWbk9INzRxZFpiZERiZEhIMlUyYlk2bEJUVTBVUzNlcERmT1ZsZE16V2I1SHpYNTlnNF9EUTAtQjQtVTBjdkctNG9GOGNNb0l0Vk9DVHJVSjI4cmhvRQ?oc=5",
+   "published": "2026-12-25T12:09:17+00:00",
+   "title": "Two-vehicle crash closes Route 7A on Christmas Eve"
   },
   "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNdER0YWV4ZUJlZjVReTdVRW11a2dkV0c0RGNhaWI3dzdxYWdSU2s4bEVtUllVd0l4UFJLOEJMTXlPM1Y4Y1ZRMmVCUjlZZW51QVhjRzlEV1g3UUJWVVNLRkZBWk1Bdkl0QzJpemxyb19tbjAtaE9VU1VUd3JUU241dmhrb21BVVVjYWVETGcxbTFWNUMzNUtNUFNIbF8tVjNBejVIQVBaVkQ0STJERzFhNExLcWpvbnVWU0daY1c5NVZzZE1CWDdrNE5rX2NIMVZHa0VTNFd1MnltU1J5ZXd3eEpwTGVpQlhSaFUtNkxPamUzOW9tdC05WEV2M2c5VmVPU0xydTk5Tlk0S1lEUjc3RmFRMGFFRlRfekZZUzhBNXlXdGlfVGRjNjU2dUl0Y2hNc2J4dg?oc=5",
   "names": [
@@ -11037,6 +10927,11 @@
    {
     "published": "2026-12-25T03:30:30+00:00",
     "source": "Newport Dispatch",
+    "trade": false
+   },
+   {
+    "published": "2026-12-25T12:09:17+00:00",
+    "source": "Bennington banner",
     "trade": false
    }
   ],
@@ -11053,7 +10948,8 @@
    "San Luis Obispo Tribune",
    "Newport Dispatch",
    "NDTV",
-   "The Times of India"
+   "The Times of India",
+   "Bennington banner"
   ],
   "title": "WATCH VIRAL VIDEO: Gas Tanker Erupts Into Massive Fire After Truck Crashes Into It on Mathura-Gwalior Highway, Two Drivers Injured as Flames Bring Traffic to a Halt!",
   "topic": "Highway accident",
@@ -12091,51 +11987,6 @@
   "topic": "India mine blast",
   "us": false
  },
- "india-samudra-prachet-pollution-vessel": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -32,
-  "first_seen": "2026-12-17T20:10:45+00:00",
-  "headlines": [
-   "India inducts Samudra Prachet, its 2nd indigenous maritime pollution control vessel",
-   "ICG Inducts Second Indigenous Pollution Control Vessel 'Samudra Prachet'",
-   "Indian Coast Guard takes delivery of second pollution control ship in series"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-18T12:46:52+00:00",
-  "latest": {
-   "link": "https://www.bairdmaritime.com/security/emergency-services/pollution-control/indian-coast-guard-takes-delivery-of-second-pollution-control-ship-in-series",
-   "published": "2026-12-18T12:22:06+00:00",
-   "title": "Indian Coast Guard takes delivery of second pollution control ship in series"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNY3VXQURpY2RaNVhsVG5JS2U2aWJUVXc0RDJjTFF2ajhwemJpMDlwM21TaWpKWUN4djdtbkM4NWJUUGdueHNjM0F2Sy1ndE50bnpiTWZBZURFTFEzTXVPRHRkbENjV180Z2liekZYNFRpMEZjWkJsUl96Vjc0aHhTNmxxeHhHU3puTUpmUHFaa09LN1MtQWk0NEVFU19KVHd6UlNQcFR2ZFFETzctSHFWaHhnallsMnZtMl8tTmkySW40Rm5TYVBFZNIBzgFBVV95cUxNWGdjeDZHb2lLbTNvTlNhVjY2Znh2dWRXYzRPT1RjRUlDdk04cDROdXZmZzlLMDl1akdXd2ZVU0lzZUs1T0g4YzQ1c1ZWeXBDdE5kLWVQNlJzdzMzUW9pQVNydXpjUmpUNzVSMm1RLWNCQm5McmZqVE5mMG1XNm5hSVRwUkptOU8tMlNIdmp5TE5pU1FmM2JNUVdBT3NjSDdza0RqanlHV3lQRFZYbVFYWVVUN0NkYXdMQnhxeTZINjZqcWNxa1VoZ3NWU1BNUQ?oc=5",
-  "names": [
-   "Samudra Prachet"
-  ],
-  "one_line": "India inducts its second indigenous maritime pollution control vessel, Samudra Prachet.",
-  "recent": [
-   {
-    "published": "2026-12-18T02:16:03+00:00",
-    "source": "ETV Bharat",
-    "trade": false
-   },
-   {
-    "published": "2026-12-18T12:22:06+00:00",
-    "source": "Baird Maritime",
-    "trade": true
-   }
-  ],
-  "score": 30,
-  "sources": [
-   "India Today",
-   "ETV Bharat",
-   "Baird Maritime"
-  ],
-  "title": "India inducts Samudra Prachet, its 2nd indigenous maritime pollution control vessel",
-  "topic": "India pollution control vessel induction",
-  "us": false
- },
  "india-submarine-fleet": {
   "alerted": null,
   "big_sent": false,
@@ -12305,43 +12156,6 @@
   ],
   "title": "Big boost for India’s maritime strength as Navy inducts sub hunter, diving support vessel",
   "topic": "Indian Navy vessel inductions",
-  "us": false
- },
- "indian-navy-ins-amini-dsc-a22": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -37,
-  "first_seen": "2026-12-18T13:16:01+00:00",
-  "headlines": [
-   "Indian Navy Commissions Anti-Submarine Craft INS Amini & Diving Support Craft DSC A22 In Visakhapatnam"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-18T13:16:01+00:00",
-  "latest": {
-   "link": "https://www.marineinsight.com/ins-amini-dsc-a22-commissioning/?utm_source=rss&utm_medium=rss&utm_campaign=ins-amini-dsc-a22-commissioning",
-   "published": "2026-12-18T12:13:17+00:00",
-   "title": "Indian Navy Commissions Anti-Submarine Craft INS Amini & Diving Support Craft DSC A22 In Visakhapatnam"
-  },
-  "link": "https://www.marineinsight.com/ins-amini-dsc-a22-commissioning/?utm_source=rss&utm_medium=rss&utm_campaign=ins-amini-dsc-a22-commissioning",
-  "names": [
-   "INS Amini",
-   "DSC A22"
-  ],
-  "one_line": "The Indian Navy commissioned anti-submarine craft INS Amini and diving support craft DSC A22 in Visakhapatnam.",
-  "recent": [
-   {
-    "published": "2026-12-18T12:13:17+00:00",
-    "source": "Marine Insight",
-    "trade": true
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "Marine Insight"
-  ],
-  "title": "Indian Navy Commissions Anti-Submarine Craft INS Amini & Diving Support Craft DSC A22 In Visakhapatnam",
-  "topic": "Indian Navy commissions INS Amini",
   "us": false
  },
  "indian-ocean-drug-seizure-charges": {
@@ -12844,40 +12658,6 @@
   ],
   "title": "Young crocodile relocated on island after Isla Mujeres firemen remove large hook",
   "topic": "Crocodile relocation Isla Mujeres",
-  "us": false
- },
- "italian-navy-fincantieri-ags-vessel": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -37,
-  "first_seen": "2026-12-18T12:46:52+00:00",
-  "headlines": [
-   "Italian Navy Taps Fincantieri-Leonardo JV for New AGS Vessel"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-18T12:46:52+00:00",
-  "latest": {
-   "link": "https://www.marinelink.com/news/italian-navy-taps-fincantierileonardo-jv-545211",
-   "published": "2026-12-18T12:23:19+00:00",
-   "title": "Italian Navy Taps Fincantieri-Leonardo JV for New AGS Vessel"
-  },
-  "link": "https://www.marinelink.com/news/italian-navy-taps-fincantierileonardo-jv-545211",
-  "names": [],
-  "one_line": "Orizzonte Sistemi Navali secures a contract with the Italian Navy to build a next-generation AGS vessel.",
-  "recent": [
-   {
-    "published": "2026-12-18T12:23:19+00:00",
-    "source": "MarineLink",
-    "trade": true
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "MarineLink"
-  ],
-  "title": "Italian Navy Taps Fincantieri-Leonardo JV for New AGS Vessel",
-  "topic": "Italian Navy new AGS vessel",
   "us": false
  },
  "italy-migrant-dinghy-rocks-deaths": {
@@ -14396,48 +14176,6 @@
   ],
   "title": "Video: Ship That Sank in Lake Superior in 1880 Is Found Intact and Upright",
   "topic": "Lake Superior historic schooner found",
-  "us": true
- },
- "lake-victoria-lng-bunkering-us": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -27,
-  "first_seen": "2026-12-18T12:46:52+00:00",
-  "headlines": [
-   "Eastern Pacific Shipping Completes First US Truck-To-Ship LNG Bunkering For Vehicle Carrier Lake Victoria",
-   "First US Truck-To-Ship LNG Bunkering For Vehicle Carrier Completed At Port of Davisville"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-18T13:16:01+00:00",
-  "latest": {
-   "link": "https://www.marineinsight.com/lake-victoria-lng-bunkering-davisville/?utm_source=rss&utm_medium=rss&utm_campaign=lake-victoria-lng-bunkering-davisville",
-   "published": "2026-12-18T12:10:21+00:00",
-   "title": "First US Truck-To-Ship LNG Bunkering For Vehicle Carrier Completed At Port of Davisville"
-  },
-  "link": "https://www.marineinsight.com/lake-victoria-lng-bunkering-davisville/?utm_source=rss&utm_medium=rss&utm_campaign=lake-victoria-lng-bunkering-davisville",
-  "names": [
-   "Lake Victoria"
-  ],
-  "one_line": "The Port of Davisville completed the first US truck-to-ship LNG bunkering for the vehicle carrier Lake Victoria.",
-  "recent": [
-   {
-    "published": "2026-12-18T11:40:21+00:00",
-    "source": "Marine Insight",
-    "trade": false
-   },
-   {
-    "published": "2026-12-18T12:10:21+00:00",
-    "source": "Marine Insight",
-    "trade": true
-   }
-  ],
-  "score": 35,
-  "sources": [
-   "Marine Insight"
-  ],
-  "title": "First US Truck-To-Ship LNG Bunkering For Vehicle Carrier Completed At Port of Davisville",
-  "topic": "LNG bunkering for Lake Victoria",
   "us": true
  },
  "lam-dong-cargo-ship-sinking": {
@@ -18885,40 +18623,6 @@
   "topic": "Oceania Marina Europe deployment",
   "us": false
  },
- "oceanwide-expeditions-ross-sea-2028": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -47,
-  "first_seen": "2026-12-18T12:46:52+00:00",
-  "headlines": [
-   "Oceanwide Expeditions Going Back to Ross Sea in 2028-29"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-18T12:46:52+00:00",
-  "latest": {
-   "link": "https://cruiseindustrynews.com/cruise-news/2026/12/oceanwide-expeditions-going-back-to-ross-sea-in-2028-29/",
-   "published": "2026-12-18T12:45:52+00:00",
-   "title": "Oceanwide Expeditions Going Back to Ross Sea in 2028-29"
-  },
-  "link": "https://cruiseindustrynews.com/cruise-news/2026/12/oceanwide-expeditions-going-back-to-ross-sea-in-2028-29/",
-  "names": [],
-  "one_line": "Oceanwide Expeditions launches its 2028-29 Antarctic season featuring Ross Sea itineraries.",
-  "recent": [
-   {
-    "published": "2026-12-18T12:45:52+00:00",
-    "source": "Cruise Industry News",
-    "trade": true
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "Cruise Industry News"
-  ],
-  "title": "Oceanwide Expeditions Going Back to Ross Sea in 2028-29",
-  "topic": "Oceanwide Expeditions Ross Sea season",
-  "us": false
- },
  "oil-dislodged-1953-shipwreck": {
   "alerted": null,
   "big_sent": false,
@@ -23249,21 +22953,21 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-25T12:06:57+00:00",
+  "brk_at": "2026-12-25T13:24:57+00:00",
   "brk_score": 85,
   "checked_old": null,
   "eff": 65,
   "first_seen": "2026-12-24T23:07:01+00:00",
   "headlines": [
-   "South Korea battles oil spill in rough seas after tankers collide, Asia News",
    "Tanker collision causes oil spill off S Korea",
    "Two Tankers Collide off South Korea, Triggering Level 3 Oil Spill Response; All 35 Crew Safe",
    "Bunker Spill Reported After Two Vessels Collide Off South Korea",
    "South Korea battles oil spill after tankers collide",
-   "South Korea Battles Oil Spill After Two Tankers Collide"
+   "South Korea Battles Oil Spill After Two Tankers Collide",
+   "South Korea battles oil spill after two tankers collide off southwestern coast"
   ],
   "hot": "seoul-ship-collision-spill",
-  "last_seen": "2026-12-25T12:06:57+00:00",
+  "last_seen": "2026-12-25T13:24:57+00:00",
   "latest": {
    "link": "https://www.marinelink.com/news/south-korea-battles-oil-spill-two-tankers-545350",
    "published": "2026-12-25T11:34:39+00:00",
@@ -23273,11 +22977,6 @@
   "names": [],
   "one_line": "Two tankers collided off the coast of South Korea, resulting in an oil spill and containment efforts.",
   "recent": [
-   {
-    "published": "2026-12-25T00:25:03+00:00",
-    "source": "재경일보",
-    "trade": false
-   },
    {
     "published": "2026-12-25T02:27:22+00:00",
     "source": "Yonhap News Agency",
@@ -23327,6 +23026,11 @@
     "published": "2026-12-25T11:34:39+00:00",
     "source": "MarineLink",
     "trade": true
+   },
+   {
+    "published": "2026-12-25T10:37:40+00:00",
+    "source": "İlke Haber Ajansı",
+    "trade": false
    }
   ],
   "score": 85,
@@ -23342,7 +23046,8 @@
    "Xinde Marine News",
    "Ship & Bunker",
    "Medya Press",
-   "MarineLink"
+   "MarineLink",
+   "İlke Haber Ajansı"
   ],
   "title": "South Korea Battles Oil Spill After Two Tankers Collide",
   "topic": "Ship collision oil spill",
@@ -25255,49 +24960,6 @@
   "topic": "Surat factory fire fatalities",
   "us": false
  },
- "suriname-us-drug-flights-intercept": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-18T12:46:52+00:00",
-  "brk_score": 45,
-  "eff": -17,
-  "first_seen": "2026-12-18T08:08:34+00:00",
-  "headlines": [
-   "Suriname backs US help to intercept drug flights, keeps command of its skies",
-   "Suriname Seizes 6,268 Kg Of Cocaine From Narco Submarine In Largest Drug Bust In Its History"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-18T12:46:52+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE10R1RFYWhhbGlPTl82dUYtTDhyRUtucEQ0R2JzcVdfLXBkTEt3Z1RzRGhMWXVCaGpXNFFJTTFmMEIzaTdZWG5Kb3pPSXgwWnp0LVp4cURmUmxtdE1JTy1qbDdkTTlwbmoyQy1GdktFM1Q2N3N6Vl8xOGZRMjM?oc=5",
-   "published": "2026-12-18T11:44:52+00:00",
-   "title": "Suriname Seizes 6,268 Kg Of Cocaine From Narco Submarine In Largest Drug Bust In Its History"
-  },
-  "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE10R1RFYWhhbGlPTl82dUYtTDhyRUtucEQ0R2JzcVdfLXBkTEt3Z1RzRGhMWXVCaGpXNFFJTTFmMEIzaTdZWG5Kb3pPSXgwWnp0LVp4cURmUmxtdE1JTy1qbDdkTTlwbmoyQy1GdktFM1Q2N3N6Vl8xOGZRMjM?oc=5",
-  "names": [],
-  "one_line": "Suriname seizes over 6,000 kg of cocaine from a narco submarine in a historic drug bust.",
-  "recent": [
-   {
-    "published": "2026-12-18T07:24:20+00:00",
-    "source": "Antigua News",
-    "trade": false
-   },
-   {
-    "published": "2026-12-18T11:44:52+00:00",
-    "source": "Marine Insight",
-    "trade": false
-   }
-  ],
-  "score": 45,
-  "sources": [
-   "Antigua News",
-   "Marine Insight"
-  ],
-  "title": "Suriname Seizes 6,268 Kg Of Cocaine From Narco Submarine In Largest Drug Bust In Its History",
-  "topic": "Suriname US drug intercept",
-  "us": true
- },
  "svpd-electric-motorcycle-warning": {
   "alerted": null,
   "big_sent": false,
@@ -25984,47 +25646,6 @@
   "title": "A Tiny Octopus Named for Cthulhu Laid 124 Eggs Inside a Discarded Beer Can",
   "topic": "Octopus lays eggs in beer can",
   "us": false
- },
- "titanic-audience-reviews": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -52,
-  "first_seen": "2026-12-18T08:19:35+00:00",
-  "headlines": [
-   "Titanic | Audience Reviews",
-   "Long Before ‘Titanic,’ Gloria Stuart Starred with Boris Karloff in a 1932 Horror Film Once Thought Lost"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-18T13:16:01+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQdUxtMUo3bU1BWkFuMlp0bnRMVDVsMm1ib1NjUW4xRjRhdE5yMWNHN1VfTXpyUzFiQXZBbURGeXhiQWdGUjY5TXJmVGIyekdEc2JkSlRaNUhLWlFVWkt4MkM1NE93dWc5Y2gtaWROc25hWm0xRTNwRW9PdndxanMtakxHMmpKU0dxNU5qNFRYOW9Tazhsc2tjbXFlZ1VMT3NMaDJSeVo2T3hyS002eGVYUEYtTGpIQTE4emdlNHBvSmZ2WjRzaHc?oc=5",
-   "published": "2026-12-18T12:44:31+00:00",
-   "title": "Long Before ‘Titanic,’ Gloria Stuart Starred with Boris Karloff in a 1932 Horror Film Once Thought Lost"
-  },
-  "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQdUxtMUo3bU1BWkFuMlp0bnRMVDVsMm1ib1NjUW4xRjRhdE5yMWNHN1VfTXpyUzFiQXZBbURGeXhiQWdGUjY5TXJmVGIyekdEc2JkSlRaNUhLWlFVWkt4MkM1NE93dWc5Y2gtaWROc25hWm0xRTNwRW9PdndxanMtakxHMmpKU0dxNU5qNFRYOW9Tazhsc2tjbXFlZ1VMT3NMaDJSeVo2T3hyS002eGVYUEYtTGpIQTE4emdlNHBvSmZ2WjRzaHc?oc=5",
-  "names": [],
-  "one_line": "An article discusses a 1932 horror film starring Titanic actress Gloria Stuart.",
-  "recent": [
-   {
-    "published": "2026-12-18T02:48:43+00:00",
-    "source": "Rotten Tomatoes",
-    "trade": false
-   },
-   {
-    "published": "2026-12-18T12:44:31+00:00",
-    "source": "Creepy Catalog",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "Rotten Tomatoes",
-   "Creepy Catalog"
-  ],
-  "title": "Long Before ‘Titanic,’ Gloria Stuart Starred with Boris Karloff in a 1932 Horror Film Once Thought Lost",
-  "topic": "Titanic movie audience reviews",
-  "us": true
  },
  "titanic-behind-the-scenes-retrospective": {
   "alerted": null,
@@ -26998,30 +26619,39 @@
   "eff": 20,
   "first_seen": "2026-12-25T05:08:09+00:00",
   "headlines": [
-   "Ullswater’s oldest working passenger vessel to celebrate 150 years in 2027"
+   "Ullswater’s oldest working passenger vessel to celebrate 150 years in 2027",
+   "Havila Capella Completes Five Years of Service in Norway"
   ],
   "hot": null,
-  "last_seen": "2026-12-25T05:08:09+00:00",
+  "last_seen": "2026-12-25T13:24:57+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUUZaOUxaYWhsYkFVRmdUYUxfZ0Z4X0FxNGJUZ05rTW96c1ZkRmVldFZqLUF6dUYtMUlVRWNuQXZvVzY5Smo2ODB6aVBYMnI2U1ljR0gydzVidU9SVi1lY2lNRzE3SVpndjhjNjNZNDVBaXZkSmIxeGM2akJoZUhJMEFQR19ZUDVycGVTOFZteUEwcWJaMlNNWDV0NA?oc=5",
-   "published": "2026-12-25T05:00:00+00:00",
-   "title": "Ullswater’s oldest working passenger vessel to celebrate 150 years in 2027"
+   "link": "https://cruiseindustrynews.com/cruise-news/2026/12/havila-capella-completes-five-years-of-service-in-norway/",
+   "published": "2026-12-25T13:03:56+00:00",
+   "title": "Havila Capella Completes Five Years of Service in Norway"
   },
-  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUUZaOUxaYWhsYkFVRmdUYUxfZ0Z4X0FxNGJUZ05rTW96c1ZkRmVldFZqLUF6dUYtMUlVRWNuQXZvVzY5Smo2ODB6aVBYMnI2U1ljR0gydzVidU9SVi1lY2lNRzE3SVpndjhjNjNZNDVBaXZkSmIxeGM2akJoZUhJMEFQR19ZUDVycGVTOFZteUEwcWJaMlNNWDV0NA?oc=5",
-  "names": [],
-  "one_line": "The oldest working passenger vessel on Ullswater is preparing to celebrate its 150th anniversary in 2027.",
+  "link": "https://cruiseindustrynews.com/cruise-news/2026/12/havila-capella-completes-five-years-of-service-in-norway/",
+  "names": [
+   "Havila Capella"
+  ],
+  "one_line": "The Havila Capella has completed five years of service along the Norwegian coast.",
   "recent": [
    {
     "published": "2026-12-25T05:00:00+00:00",
     "source": "News & Star",
     "trade": false
+   },
+   {
+    "published": "2026-12-25T13:03:56+00:00",
+    "source": "Cruise Industry News",
+    "trade": true
    }
   ],
-  "score": 20,
+  "score": 25,
   "sources": [
-   "News & Star"
+   "News & Star",
+   "Cruise Industry News"
   ],
-  "title": "Ullswater’s oldest working passenger vessel to celebrate 150 years in 2027",
+  "title": "Havila Capella Completes Five Years of Service in Norway",
   "topic": "Historic vessel anniversary",
   "us": false
  },
@@ -28204,40 +27834,6 @@
   "topic": "Snow disrupts Washington ferry service",
   "us": true
  },
- "water-rescue-team-air-mobility-exercise": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -42,
-  "first_seen": "2026-12-18T13:16:01+00:00",
-  "headlines": [
-   "Water Rescue Team Air Mobility Exercise"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-18T13:16:01+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5nUll4OGNTeldzNW9NTEVXTHhrcGVDT3JMc2x5UnNlUm9RcXJ6dTFwSTM1WlZ5bDQ3d0htZlNGeXJkMGJvS3RvR3pER2xmb2VZTEszbDBBbUlqZkRxeUZGRldMX3ZlYTEtVVFpNlF2QnRVaFE5Snc?oc=5",
-   "published": "2026-12-18T06:24:30+00:00",
-   "title": "Water Rescue Team Air Mobility Exercise"
-  },
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5nUll4OGNTeldzNW9NTEVXTHhrcGVDT3JMc2x5UnNlUm9RcXJ6dTFwSTM1WlZ5bDQ3d0htZlNGeXJkMGJvS3RvR3pER2xmb2VZTEszbDBBbUlqZkRxeUZGRldMX3ZlYTEtVVFpNlF2QnRVaFE5Snc?oc=5",
-  "names": [],
-  "one_line": "The US Coast Guard conducts a water rescue team air mobility exercise.",
-  "recent": [
-   {
-    "published": "2026-12-18T06:24:30+00:00",
-    "source": "United States Coast Guard News (.mil)",
-    "trade": false
-   }
-  ],
-  "score": 20,
-  "sources": [
-   "United States Coast Guard News (.mil)"
-  ],
-  "title": "Water Rescue Team Air Mobility Exercise",
-  "topic": "Water rescue air mobility exercise",
-  "us": true
- },
  "waterfront-collision-trinidad": {
   "alerted": null,
   "big_sent": false,
@@ -28543,40 +28139,6 @@
   "title": "Master Boat Builders Successfully Launches C Haden Towboat",
   "topic": "Wilson Sons tugboat delivery",
   "us": true
- },
- "wimbledon-school-crash-trial": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -57,
-  "first_seen": "2026-12-18T12:46:52+00:00",
-  "headlines": [
-   "Driver in Wimbledon school crash denies charges three years after deaths of two girls"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-18T12:46:52+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQZmhobm5aUXVmT1hFMGVUY3ZPNndTYkRCWjN1WkwyMkVfaGFqcGlBRGNHOWRvWjM4TmJYQksyMExjQjBJR3dZVGwxZTJLU3lPR3JNOERONld0X2RsRXp4dldqUEJKRktFQnFfeF9rVk9qS3gxTlJxNkpzWHhRRkNaRTJVaElvMkFoQndOLVRyblVUY0pIMmhfZmZrMW81cUR4ajBtcUJabmlLM0wzV3NZNERyd2lKYmctaTJoMmQ5ak5jT1B4NGg3RXRTOWk0TFZranM1RlhhQ01wcHgxa1lB?oc=5",
-   "published": "2026-12-18T10:49:49+00:00",
-   "title": "Driver in Wimbledon school crash denies charges three years after deaths of two girls"
-  },
-  "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQZmhobm5aUXVmT1hFMGVUY3ZPNndTYkRCWjN1WkwyMkVfaGFqcGlBRGNHOWRvWjM4TmJYQksyMExjQjBJR3dZVGwxZTJLU3lPR3JNOERONld0X2RsRXp4dldqUEJKRktFQnFfeF9rVk9qS3gxTlJxNkpzWHhRRkNaRTJVaElvMkFoQndOLVRyblVUY0pIMmhfZmZrMW81cUR4ajBtcUJabmlLM0wzV3NZNERyd2lKYmctaTJoMmQ5ak5jT1B4NGg3RXRTOWk0TFZranM1RlhhQ01wcHgxa1lB?oc=5",
-  "names": [],
-  "one_line": "The driver in a fatal Wimbledon school crash denies charges three years after the incident.",
-  "recent": [
-   {
-    "published": "2026-12-18T10:49:49+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 5,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Driver in Wimbledon school crash denies charges three years after deaths of two girls",
-  "topic": "Wimbledon school crash trial",
-  "us": false
  },
  "wind-surf-dry-dock-renovation": {
   "alerted": null,
@@ -29173,40 +28735,6 @@
   "title": "Students Hospitalized Abroad Following Suspected Food Poisoning amid School Cruise Trip",
   "topic": "Young artists ferry trip to France contest",
   "us": true
- },
- "youtuber-rc-titanic-permit": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -37,
-  "first_seen": "2026-12-18T12:46:52+00:00",
-  "headlines": [
-   "YouTuber Built a 27.5-Foot Rideable RC Titanic for 2 Crew—Then Needed a Government Permit to Sail It"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-18T12:46:52+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQeEMyb3h6TTFvUl9td0ZhRWFoTE10MDE1OXBCdG5Mb1BJQjZXWTU3bXRIOENQTHBDWEdBaVh3NGk5NUpVNzFZWUxScndPOXZFZmNzM0JNam91NzhNTHRHOTdFVTN1YmFJdExqSjRtNEF1aGthaFdUc0lDUVFMQkFkWFZ2SDJlenprd1c3d3U1VE04LUU0TkhmNmJUWVpQUDJIa3lNWGpPb0ZCdEt6YjBQVGNQNTlTeFR6S0hlRnA4YnJEbzdnUUdvbXhn?oc=5",
-   "published": "2026-12-18T12:22:18+00:00",
-   "title": "YouTuber Built a 27.5-Foot Rideable RC Titanic for 2 Crew—Then Needed a Government Permit to Sail It"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQeEMyb3h6TTFvUl9td0ZhRWFoTE10MDE1OXBCdG5Mb1BJQjZXWTU3bXRIOENQTHBDWEdBaVh3NGk5NUpVNzFZWUxScndPOXZFZmNzM0JNam91NzhNTHRHOTdFVTN1YmFJdExqSjRtNEF1aGthaFdUc0lDUVFMQkFkWFZ2SDJlenprd1c3d3U1VE04LUU0TkhmNmJUWVpQUDJIa3lNWGpPb0ZCdEt6YjBQVGNQNTlTeFR6S0hlRnA4YnJEbzdnUUdvbXhn?oc=5",
-  "names": [],
-  "one_line": "A YouTuber builds a large rideable RC Titanic model requiring a government permit to sail.",
-  "recent": [
-   {
-    "published": "2026-12-18T12:22:18+00:00",
-    "source": "MotorBiscuit",
-    "trade": false
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "MotorBiscuit"
-  ],
-  "title": "YouTuber Built a 27.5-Foot Rideable RC Titanic for 2 Crew—Then Needed a Government Permit to Sail It",
-  "topic": "YouTuber RC Titanic permit",
-  "us": false
  },
  "yt-best-of-2026-boat-incidents": {
   "alerted": null,

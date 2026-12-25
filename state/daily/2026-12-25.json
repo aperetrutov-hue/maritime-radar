@@ -1,5 +1,5 @@
 {
- "ai_calls": 160,
+ "ai_calls": 165,
  "alerts": [],
  "blocked": [
   {
@@ -844,6 +844,34 @@
    "score": 20,
    "story": "jasper-county-tornado",
    "title": "Lightning Flashes as Powerful Nighttime Tornado Hits Southeast Texas",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "highway-accident",
+   "title": "Two-vehicle crash closes Route 7A on Christmas Eve",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "seoul-ship-collision-spill",
+   "title": "South Korea battles oil spill after two tankers collide off southwestern coast",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "ullswater-vessel-anniversary",
+   "title": "Havila Capella Completes Five Years of Service in Norway",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 70,
+   "story": "cruise-passenger-death-investigation",
+   "title": "How Anna Kepner’s family is remembering her at Christmas — after she was ‘murdered by step-brother’ on cruise ship",
    "us": true
   }
  ],
