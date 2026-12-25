@@ -5545,44 +5545,6 @@
   "topic": "Fire engine crash",
   "us": true
  },
- "cma-cgm-port-los-angeles-expansion": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-17T23:07:02+00:00",
-  "brk_score": 30,
-  "eff": -28,
-  "first_seen": "2026-12-17T23:07:02+00:00",
-  "headlines": [
-   "CMA CGM Unveils $1 Billion Plan to Expand Pier 300 at Port of Los Angeles",
-   "CMA CGM, Port of Los Angeles unveil $1b container terminal expansion"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-18T10:36:31+00:00",
-  "latest": {
-   "link": "https://www.bairdmaritime.com/shipping/ports/cma-cgm-port-of-los-angeles-unveil-1b-container-terminal-expansion",
-   "published": "2026-12-18T10:14:23+00:00",
-   "title": "CMA CGM, Port of Los Angeles unveil $1b container terminal expansion"
-  },
-  "link": "https://www.bairdmaritime.com/shipping/ports/cma-cgm-port-of-los-angeles-unveil-1b-container-terminal-expansion",
-  "names": [],
-  "one_line": "CMA CGM and the Port of Los Angeles have unveiled a $1 billion container terminal expansion.",
-  "recent": [
-   {
-    "published": "2026-12-18T10:14:23+00:00",
-    "source": "Baird Maritime",
-    "trade": true
-   }
-  ],
-  "score": 35,
-  "sources": [
-   "gCaptain",
-   "Baird Maritime"
-  ],
-  "title": "CMA CGM, Port of Los Angeles unveil $1b container terminal expansion",
-  "topic": "CMA CGM Port of Los Angeles expansion",
-  "us": true
- },
  "coal-vessel-sinks-sundarbans": {
   "alerted": null,
   "big_sent": false,
@@ -12918,29 +12880,31 @@
   "first_seen": "2026-12-24T23:07:01+00:00",
   "headlines": [
    "Tragedy at sea: Inside Indonesia’s deadly ‘Bermuda Triangle’",
-   "Man killed in Burela boat capsize was 27-year-old from Santander"
+   "Man killed in Burela boat capsize was 27-year-old from Santander",
+   "Second notice na! Cokaliong Shipping faces possible fines, vessel certificate suspension over safety lapses"
   ],
   "hot": null,
-  "last_seen": "2026-12-25T07:24:17+00:00",
+  "last_seen": "2026-12-25T10:39:23+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOOEtvM3BqNk1La0lSLUN6NTFkYXVQS2pKblRaZktrZ2ZBbEw0ZG9HeEJ2WUlwcmRKMnlhSlJJSzNBclJsYzhaMndrb1JZMVZPb0FJa01rZDEteEVfNVIyVTAwY3lIVkxMenJSZUZETktCcTJHS0pic1RXTnd5cjdqN1h6U2otVDlfbUE?oc=5",
-   "published": "2026-12-24T19:37:30+00:00",
-   "title": "Tragedy at sea: Inside Indonesia’s deadly ‘Bermuda Triangle’"
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNnFNM3NBZ2d2VlZTZW10N2lGMTd4T3hkcEtJTmlNYmpPUTNOekhSbjVQVjJCYldpTVlpTHdCRDVfT3BibF9zOGN3NENqT2tDb01iN3RhSmVHOVhPLUJsX0FTX1hSaHJTTHFnTTN1cUpFc25kZ0NXZGFXa0lDX0lHTmJaUDBJQzBWUmdFT1JXMFh2cTNoVnN4SFdsVlhBU0I5YWdyanNSNW9SZ2hER2VQRXpaSkJ5LVdQbkVhaTRTaFlTWThBTTdORQ?oc=5",
+   "published": "2026-12-25T06:18:26+00:00",
+   "title": "Second notice na! Cokaliong Shipping faces possible fines, vessel certificate suspension over safety lapses"
   },
   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZ3UwRnNDN3hxWXNmTEVYNU1lcHRqYURFQXAwQWlyRXBJRUR0WkJSeWpSSlAwcjI1czdaaFpycjVaTkYxNUlwcVlqckN2NkZkUTdyQ0ZtNFdFNHduMkdsTjZuSkxvZWdlTXVOczJuS0RxYUkwby1FMjQ5YVJoTlFwV1VHcG9OT29SQ0VaYlltaDlscDFBTlNVY2FCc3I0Ync?oc=5",
   "names": [],
   "one_line": "A 27-year-old man died following a boat capsize in Burela.",
   "recent": [
    {
-    "published": "2026-12-24T19:37:30+00:00",
-    "source": "DD News",
+    "published": "2026-12-25T06:18:26+00:00",
+    "source": "Bilyonaryo Business",
     "trade": false
    }
   ],
   "score": 50,
   "sources": [
    "DD News",
-   "RUSSPAIN.com"
+   "RUSSPAIN.com",
+   "Bilyonaryo Business"
   ],
   "title": "Man killed in Burela boat capsize was 27-year-old from Santander",
   "topic": "Indonesia maritime accidents",
@@ -19734,36 +19698,27 @@
   "first_seen": "2026-12-24T12:52:01+00:00",
   "headlines": [
    "13 Indians aboard Oman vessel; 8 rescued, 3 injured, 2 missing",
-   "Indian vessel Desh Mahima carries out swift rescue operation in Gulf of Oman"
+   "Indian vessel Desh Mahima carries out swift rescue operation in Gulf of Oman",
+   "Two Indian crew members missing after vessel incident near Shinas"
   ],
   "hot": null,
-  "last_seen": "2026-12-24T12:52:01+00:00",
+  "last_seen": "2026-12-25T10:39:23+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObnVvQmZWY244d09jaVhrWDIycE94OW1wcGU1Q254ajg5SUxNTjdNel9GSmlQaEwwN0Z4MHR6LVowVzlISkExRnk3ODA4dlpuVnZtcW5HQVRnY3k5QjJJcEhYaXZycnA3UTNnSkZhaG9kbk44VU5YYndidVFMN29meWlCa0U4UnpndEJWUVpBVmV2dGF1OGfSAZsBQVVfeXFMT0t2N2xpdGw0dGNiUjBqMU1naUc2Wm5ETTZHckp4R2hHM01zRVFoTUN2Mll2NGktamxORUxfOEJVQjlVdGhYWWVsMlY1ZFhxcktBR21zbmxBT2J0cjhoS3ZrMnJNTElxREVyWEVjQTNGdGRzcXJHZTBWSG51TnpCQVg0QmZncUZuSU5VXzNpN3ZQWmctS0VTWEwxZ0k?oc=5",
-   "published": "2026-12-24T12:37:36+00:00",
-   "title": "13 Indians aboard Oman vessel; 8 rescued, 3 injured, 2 missing"
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNYVZEdmVxNTVxQXg1TEY3VkstdzRQT3pzVEExSDR4em1WajJYVG1oUmF2d1lzaXpQUW9lU2taNVgxdWthcDdUdFJOTUNkdlpycTBWaTJ3MnFKd0VvcXlBZFRIR1k5VFhjOFZTQmJwZk8zUDRQNlhBQmtibjJjajhfY00wbllBZTMydzc3Rk1xc25GV3JaX3FUckF2SkNlVHY2YmFBRDZ0Yw?oc=5",
+   "published": "2026-12-24T13:14:00+00:00",
+   "title": "Two Indian crew members missing after vessel incident near Shinas"
   },
   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObnVvQmZWY244d09jaVhrWDIycE94OW1wcGU1Q254ajg5SUxNTjdNel9GSmlQaEwwN0Z4MHR6LVowVzlISkExRnk3ODA4dlpuVnZtcW5HQVRnY3k5QjJJcEhYaXZycnA3UTNnSkZhaG9kbk44VU5YYndidVFMN29meWlCa0U4UnpndEJWUVpBVmV2dGF1OGfSAZsBQVVfeXFMT0t2N2xpdGw0dGNiUjBqMU1naUc2Wm5ETTZHckp4R2hHM01zRVFoTUN2Mll2NGktamxORUxfOEJVQjlVdGhYWWVsMlY1ZFhxcktBR21zbmxBT2J0cjhoS3ZrMnJNTElxREVyWEVjQTNGdGRzcXJHZTBWSG51TnpCQVg0QmZncUZuSU5VXzNpN3ZQWmctS0VTWEwxZ0k?oc=5",
   "names": [
    "Desh Mahima"
   ],
   "one_line": "A vessel carrying 13 Indian nationals suffered an accident in the Gulf of Oman, resulting in 8 rescues, 3 injuries, and 2 missing persons.",
-  "recent": [
-   {
-    "published": "2026-12-24T12:37:36+00:00",
-    "source": "The Siasat Daily",
-    "trade": false
-   },
-   {
-    "published": "2026-12-24T01:17:15+00:00",
-    "source": "News On AIR",
-    "trade": false
-   }
-  ],
+  "recent": [],
   "score": 65,
   "sources": [
    "The Siasat Daily",
-   "News On AIR"
+   "News On AIR",
+   "Times of Oman"
   ],
   "title": "13 Indians aboard Oman vessel; 8 rescued, 3 injured, 2 missing",
   "topic": "Oman vessel accident",
@@ -23412,7 +23367,7 @@
   "yt": [
    {
     "channel": "Historic Travels",
-    "hours": 160,
+    "hours": 161,
     "id": "eAcQJQ-IhaM",
     "published": "2026-12-18T16:54:45+00:00",
     "ratio": 2.3,
@@ -24120,21 +24075,21 @@
   "eff": 34,
   "first_seen": "2026-12-23T02:01:38+00:00",
   "headlines": [
-   "VESSEL REVIEW | San Kiwa – New Zealand's Sanford acquires fish and feed transport workboat",
-   "VESSEL REVIEW | BAP Chimbote & BAP Talara – Peruvian Navy landing craft with secondary emergency response functions",
    "Preliminary design review completed for Spanish Navy’s next two maritime action ships",
    "Indian Navy to commission indigenous diving support vessel ‘Nipun’ on Aug 31",
    "Next-generation offshore patrol vessel ‘Shreyas’ launched at GRSE in Kolkata",
-   "SDHI to Build Four Methanol Ready Dry Cargo Vessels for Wilson ASA"
+   "SDHI to Build Four Methanol Ready Dry Cargo Vessels for Wilson ASA",
+   "USS Arkansas officially delivered to U.S. Navy, ready to join submarine fleet",
+   "Local shipbuilder launches wind-powered vessel"
   ],
   "hot": null,
-  "last_seen": "2026-12-24T15:27:59+00:00",
+  "last_seen": "2026-12-25T10:39:23+00:00",
   "latest": {
-   "link": "https://www.marinelink.com/news/sdhi-build-four-methanol-ready-dry-cargo-545343",
-   "published": "2026-12-24T15:08:56+00:00",
-   "title": "SDHI to Build Four Methanol Ready Dry Cargo Vessels for Wilson ASA"
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPM3dzWTNyT2s1OWxIb0k2cFVNMGxyMGVkcmhTTjF0MlRPT05OeWc4MVpqN1MzTWRVNXJKclJ6MFpGM2RRM1dnRHZjYVJSQmFqcHBQR2htRXZqbzFQWmVwdlVlLVNCVFprU203T1g4eDNiVnBVQVYzNXlqdGxzRGgwVkVUSTh0Y3FmUWVtOUdB?oc=5",
+   "published": "2026-12-25T07:17:29+00:00",
+   "title": "Local shipbuilder launches wind-powered vessel"
   },
-  "link": "https://www.bairdmaritime.com/security/naval/naval-auxiliary-support/bap-chimbote-talara-vessel-review",
+  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQT2NaMlZyTzcxa1FOdE5lU3pLR3VlRDBDN0Z4OTZkUDF6dmo1T1hSTXpyNWVVS2x4djQxYTQ3aDNZY19CeGhpRTJRWDNHQ3NZVUxRZnBKb3pZTVJnMVV6dUxYSmNCZXdvS0dDcFN1b1h2Y0JFdDZjM2U2ZDJWVFJmMWk3clFiVlZKeDkyVTVhU0YxY09lM1lPRg?oc=5",
   "names": [
    "ORAFLEX",
    "San Kiwa",
@@ -24143,23 +24098,25 @@
    "Nipun",
    "Shreyas"
   ],
-  "one_line": "The Peruvian Navy has received two new landing craft designed for emergency response.",
+  "one_line": "The USS Arkansas has been officially delivered to the U.S. Navy to join the submarine fleet.",
   "recent": [
    {
-    "published": "2026-12-24T15:08:56+00:00",
-    "source": "MarineLink",
-    "trade": true
+    "published": "2026-12-25T07:17:29+00:00",
+    "source": "SGGP English Edition",
+    "trade": false
    }
   ],
-  "score": 35,
+  "score": 40,
   "sources": [
    "Baird Maritime",
    "DD News",
-   "MarineLink"
+   "MarineLink",
+   "The Arkansas Democrat-Gazette",
+   "SGGP English Edition"
   ],
-  "title": "VESSEL REVIEW | BAP Chimbote & BAP Talara – Peruvian Navy landing craft with secondary emergency response functions",
+  "title": "USS Arkansas officially delivered to U.S. Navy, ready to join submarine fleet",
   "topic": "Chemical tanker launch",
-  "us": false
+  "us": true
  },
  "ship-masts-educational-guide": {
   "alerted": null,
@@ -24250,34 +24207,35 @@
   "first_seen": "2026-12-24T18:13:57+00:00",
   "headlines": [
    "How Long It Takes A Shipping Container From China To Reach New York",
-   "A cargo ship lost thousands of Nike trainers in the Pacific in May 1990, and within months, around 1,600"
+   "A cargo ship lost thousands of Nike trainers in the Pacific in May 1990, and within months, around 1,600",
+   "120,000 barrels per day: Giant floating oil vessel to squeeze more from aging field",
+   "India-flagged vessel Green Asha with 15,400 tonnes of LPG reaches Mumbai’s JNPA"
   ],
   "hot": null,
-  "last_seen": "2026-12-24T20:11:15+00:00",
+  "last_seen": "2026-12-25T10:39:23+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxQZzQ5WjkyZWo4bEtnTjM3ZFRpVXdRUW1TMVY3NUJQcGVtVWNZOEY4QXdpaVl5OGptWFduX2JMOVJsZldfQkl5YS1YN29pMTZPRU5VUXQyTGtpWFhUTXVva1pSZzB4WDZ1T3cxU3dKZWdZbXp4QWF3cHBWZ3JHR2JLdFpHRVEtZ2NPMlJLQmpsb1BFS3dReW03UC1qaGVKQWZxdDlvWk9CSEFQQk9HOVZtMTVjeWlfaGpxNEZvZ3FNN3REbDVJaGhBMGxmVk1vZEp6S2hHejAzSC04elRQSFRPOFVzQ3J4MVRhWnZra0R0NzhoUkY0WHV6TnU3NF9SYkRGOEZMb0E3aW9EZHFBekZHYlJNRmNQOHMxU1Qzd1YwSERtYUk5MXlXb3Q5ZktJdWdSY0wtNmZWdmZvd1IybGY5Tmo3ZS1scW5wWlhPMy1pR0VHbHFCMENHZNIB3gJBVV95cUxQT1hOcmJ5b0RocE05NFluVFZVVmVicnZmcU5HRC11YnQ4Y3JVMnI2cTN6ckl4eVY5WmV3TmRpS0dKZ2lzcEVySzdDUjhhRTJ2bGxFZXJteGxYLUljMmdZeEZEdWxvMWxBN3NCV01WRFlLdHJvX3pBOE9ZREdwSGRTcnJzR0V6UlRvcVUxUi15bGwzM0M0ck1RQWRMZjdLS1IyTGVUOTlMc2NVRW52dy1kX3pyTGc5Ukk5OGVnaC05T3lqRmZDSE14TS0wT2l0LUdlMlFHaEp2SnNrU3ZUUEZqWFB3R0lFdEd2Y2F4VEtaRDJ0VFFWYWNjdnBYWEwwemR1ekxvem5mLTVSdy1jR1NZbFZONmJ0eGlXVV94VFdrVGx1S1dWSFVUUFFxcTVrTWczOFJrUVZCdEtLa0doNUQtM1JXRk1aSEpRNUJUUVVibkd3QWtIVlVkVm1nVG1yUQ?oc=5",
-   "published": "2026-12-24T19:40:00+00:00",
-   "title": "A cargo ship lost thousands of Nike trainers in the Pacific in May 1990, and within months, around 1,600"
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQb04zRWd2UDl1Qi1VZUNZSndiUVFxQ1ZRdG5GUDZPdFZMeWpHUXdQWDYtb2pqMlpvYWVvNGJZaXA0Sm02YVBqdTMxZThGcWp0YXUxYzlqQjZqTEJnbi1xYlpZc3Z2eWRxWHVJeUFwSkNzazIwdVg3a0ctWGxsOHNFUzN0NFJXVmtra2MxYzEwMl92MEZpQ216cG4zOFNXSmozLXNpSzRn?oc=5",
+   "published": "2026-12-25T05:15:33+00:00",
+   "title": "India-flagged vessel Green Asha with 15,400 tonnes of LPG reaches Mumbai’s JNPA"
   },
   "link": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxQZzQ5WjkyZWo4bEtnTjM3ZFRpVXdRUW1TMVY3NUJQcGVtVWNZOEY4QXdpaVl5OGptWFduX2JMOVJsZldfQkl5YS1YN29pMTZPRU5VUXQyTGtpWFhUTXVva1pSZzB4WDZ1T3cxU3dKZWdZbXp4QWF3cHBWZ3JHR2JLdFpHRVEtZ2NPMlJLQmpsb1BFS3dReW03UC1qaGVKQWZxdDlvWk9CSEFQQk9HOVZtMTVjeWlfaGpxNEZvZ3FNN3REbDVJaGhBMGxmVk1vZEp6S2hHejAzSC04elRQSFRPOFVzQ3J4MVRhWnZra0R0NzhoUkY0WHV6TnU3NF9SYkRGOEZMb0E3aW9EZHFBekZHYlJNRmNQOHMxU1Qzd1YwSERtYUk5MXlXb3Q5ZktJdWdSY0wtNmZWdmZvd1IybGY5Tmo3ZS1scW5wWlhPMy1pR0VHbHFCMENHZNIB3gJBVV95cUxQT1hOcmJ5b0RocE05NFluVFZVVmVicnZmcU5HRC11YnQ4Y3JVMnI2cTN6ckl4eVY5WmV3TmRpS0dKZ2lzcEVySzdDUjhhRTJ2bGxFZXJteGxYLUljMmdZeEZEdWxvMWxBN3NCV01WRFlLdHJvX3pBOE9ZREdwSGRTcnJzR0V6UlRvcVUxUi15bGwzM0M0ck1RQWRMZjdLS1IyTGVUOTlMc2NVRW52dy1kX3pyTGc5Ukk5OGVnaC05T3lqRmZDSE14TS0wT2l0LUdlMlFHaEp2SnNrU3ZUUEZqWFB3R0lFdEd2Y2F4VEtaRDJ0VFFWYWNjdnBYWEwwemR1ekxvem5mLTVSdy1jR1NZbFZONmJ0eGlXVV94VFdrVGx1S1dWSFVUUFFxcTVrTWczOFJrUVZCdEtLa0doNUQtM1JXRk1aSEpRNUJUUVVibkd3QWtIVlVkVm1nVG1yUQ?oc=5",
-  "names": [],
+  "names": [
+   "Green Asha"
+  ],
   "one_line": "A look back at the 1990 incident where a cargo ship lost thousands of Nike shoes in the Pacific.",
   "recent": [
    {
-    "published": "2026-12-24T17:45:00+00:00",
-    "source": "WorldAtlas",
-    "trade": false
-   },
-   {
-    "published": "2026-12-24T19:40:00+00:00",
-    "source": "The Times of India",
+    "published": "2026-12-25T05:15:33+00:00",
+    "source": "DD News",
     "trade": false
    }
   ],
   "score": 30,
   "sources": [
    "WorldAtlas",
-   "The Times of India"
+   "The Times of India",
+   "Interesting Engineering",
+   "DD News"
   ],
   "title": "A cargo ship lost thousands of Nike trainers in the Pacific in May 1990, and within months, around 1,600",
   "topic": "Shipping container transit",
@@ -24290,14 +24248,15 @@
   "eff": 28,
   "first_seen": "2026-12-24T12:52:01+00:00",
   "headlines": [
-   "SDP-1 unveiling: HSL in Visakhapatnam launches platform to dock submarines, vessels"
+   "SDP-1 unveiling: HSL in Visakhapatnam launches platform to dock submarines, vessels",
+   "HSL launches 775-tonne dock pontoon to strengthen submarine repair capabilities"
   ],
   "hot": null,
-  "last_seen": "2026-12-24T12:52:01+00:00",
+  "last_seen": "2026-12-25T10:39:23+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQ0tsdzktd0VDbGZobkxwNU51eG5KdFFVTTdQMGNmdm12bjgwQkY0bTJQcmtmdVJ6SGRobEZrdTFCbVZKQ3FoVXY1V0ZrR2NycFhSbEVIc3hNQXpzbDdmc2c3T0ozVDYtVTBaUlF5YkhNN1FjUGpVZHp6SHVRWmFWTkYtY0I3Y3doMm1qTDlBQS1oMVY2SkV4RXZtZ1cyREZ3bUY0ME5YeG1fUGtsWGNZNjhHNi1lNTRMbUJ30gHCAUFVX3lxTFBmNE1BMmVVUnR3MTJ2bmVIYU43N1A1VmItWU91aldzbEhjSHVXZ0NKZ21IVlJrM2FrNFJWQ0xZN3Ixc1otWlRDWFlzcXpsWnNOLTRtVUI2MU1QY2xyd2dUZ01qaFZUSW1XUWVqbDIxMHFETUZ1QlhKUnF6Umw1R2V1UllILWdOc0FlbDREWHpuZERIbHNqQ2thZW1xMnI4VDQ2Z0ZKMDYtYkNzNXM0Ukc5RWI4Uy1FdTY0UzUwaEtHbWJB?oc=5",
-   "published": "2026-12-23T13:41:50+00:00",
-   "title": "SDP-1 unveiling: HSL in Visakhapatnam launches platform to dock submarines, vessels"
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRXFGZU03V1AtLTdOaHZUb1BVOEZoU2FxV1dEWFlCZ2pvM2hMMHJCdHBWMEJ4TEdvMzBzWjlLZUVrWS1POWF6NHlVZVdGdk15SEt4SU1zYkdjTkJSUWFEYjVwcExHaUlCcnRTX1NyZnFJUVJwNGFwNjk0LWtBbEdRMkkxRTBPUURBenBjSHRYLXVoRjhzWEZxVUtYb0lVYldmbFNDNkctZ2Q0d1Z3Tnc2bHFJQdIBwAFBVV95cUxNUlI5T0lBT0g2SGtselNrSGlBZVRXV0hId3BsRXJiUkNheGstT3N1RUpXalh6enp2SzJHLXZPVXNTcDlfSXRYSW9KZFJxZkFKalJaeFdodE9xamRPLVh2UEhkcjZwVzB6aXZ1Y19iVWRTN1BFMEh0SnppTjlQOFRlQ3dseDh1c0V2ZDJUdG1Xa2EwZmxiVERYN2E0YkRCUGJMaVV3R2tXREVrNmkyNDJ6VEI3Z1FTZ2tsT3RCOWV1Tkc?oc=5",
+   "published": "2026-12-24T14:57:24+00:00",
+   "title": "HSL launches 775-tonne dock pontoon to strengthen submarine repair capabilities"
   },
   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQ0tsdzktd0VDbGZobkxwNU51eG5KdFFVTTdQMGNmdm12bjgwQkY0bTJQcmtmdVJ6SGRobEZrdTFCbVZKQ3FoVXY1V0ZrR2NycFhSbEVIc3hNQXpzbDdmc2c3T0ozVDYtVTBaUlF5YkhNN1FjUGpVZHp6SHVRWmFWTkYtY0I3Y3doMm1qTDlBQS1oMVY2SkV4RXZtZ1cyREZ3bUY0ME5YeG1fUGtsWGNZNjhHNi1lNTRMbUJ30gHCAUFVX3lxTFBmNE1BMmVVUnR3MTJ2bmVIYU43N1A1VmItWU91aldzbEhjSHVXZ0NKZ21IVlJrM2FrNFJWQ0xZN3Ixc1otWlRDWFlzcXpsWnNOLTRtVUI2MU1QY2xyd2dUZ01qaFZUSW1XUWVqbDIxMHFETUZ1QlhKUnF6Umw1R2V1UllILWdOc0FlbDREWHpuZERIbHNqQ2thZW1xMnI4VDQ2Z0ZKMDYtYkNzNXM0Ukc5RWI4Uy1FdTY0UzUwaEtHbWJB?oc=5",
   "names": [],
@@ -24305,7 +24264,8 @@
   "recent": [],
   "score": 30,
   "sources": [
-   "The Hindu"
+   "The Hindu",
+   "PSU Watch"
   ],
   "title": "SDP-1 unveiling: HSL in Visakhapatnam launches platform to dock submarines, vessels",
   "topic": "Shipyard platform launch",
@@ -27652,19 +27612,19 @@
   "eff": 43,
   "first_seen": "2026-12-23T01:12:33+00:00",
   "headlines": [
-   "How Britain is turning a Cold War submarine into reusable steel",
    "Luke Pollard hails British first as Royal Navy nuclear submarine Swiftsure is prepared for recycling",
    "Babcock says it has completed world-first dismantling of UK nuclear submarine Swiftsure at Rosyth",
    "Babcock Completes First UK Nuclear Submarine Dismantling at Rosyth",
    "Famous Barrow-built Cold War submarine dismantled and recycled",
-   "UK Becomes First To Fully Dismantle Reactor Compartment Of An Operational Nuclear Submarine"
+   "UK Becomes First To Fully Dismantle Reactor Compartment Of An Operational Nuclear Submarine",
+   "The Royal Navy Just Finished Recycling an Old Nuclear Submarine—After 30 Years!"
   ],
   "hot": null,
-  "last_seen": "2026-12-24T13:21:14+00:00",
+  "last_seen": "2026-12-25T10:39:23+00:00",
   "latest": {
-   "link": "https://www.marineinsight.com/hms-swiftsure-nuclear-submarine-recycled-world-first/?utm_source=rss&utm_medium=rss&utm_campaign=hms-swiftsure-nuclear-submarine-recycled-world-first",
-   "published": "2026-12-24T12:30:11+00:00",
-   "title": "UK Becomes First To Fully Dismantle Reactor Compartment Of An Operational Nuclear Submarine"
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSmkwSV9OU3U4Vm12Mm95Tk1jR0VaRTYzSUFQQ0R6WGhFV0xiNXN0dEhFYVBNQ1UtQ01kdVh3SmJlWHhiZFVhSjdxWGFTcndkRGU4MW82dGtGYVpKSFJFa1BsRUJTVy12SndNd0RJalBpVEpSWFVmNTR5V3FTUGNiRVpLNFBqR0NKQTlfOUVyd2dtN0JkZ05mVktDYlV6dnhkSUw3eWVWNHZpT0pwcWEtdlRNRWFfZw?oc=5",
+   "published": "2026-12-24T17:04:41+00:00",
+   "title": "The Royal Navy Just Finished Recycling an Old Nuclear Submarine—After 30 Years!"
   },
   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNaFVSUS1QVXNlLUpNaEw0YUZjejA5Y3VVMktON3BKMFNaZWZzVWR0dzI3S1J1Q1EtR2o4SUx0QnN1a19hOEJkY3RPc0haY3o0bWh0V0VfZGluUkdoOUJsdnRmaWZHaGphN1pTZS1hOTNubVU4X3B3Y09jSXAzdkt1ZFk1dDR4UFpZb19tZzBrVGNCdUdvdVE0?oc=5",
   "names": [
@@ -27672,23 +27632,7 @@
    "HMS Swiftsure"
   ],
   "one_line": "A historic Cold War submarine has been dismantled and recycled in the UK.",
-  "recent": [
-   {
-    "published": "2026-12-24T04:02:31+00:00",
-    "source": "Baird Maritime",
-    "trade": true
-   },
-   {
-    "published": "2026-12-24T11:25:00+00:00",
-    "source": "NW Mail",
-    "trade": false
-   },
-   {
-    "published": "2026-12-24T12:30:11+00:00",
-    "source": "Marine Insight",
-    "trade": true
-   }
-  ],
+  "recent": [],
   "score": 45,
   "sources": [
    "Mirage News",
@@ -27710,7 +27654,8 @@
    "Defence Industry Europe",
    "The Defense Watch",
    "NW Mail",
-   "Marine Insight"
+   "Marine Insight",
+   "The National Interest"
   ],
   "title": "Famous Barrow-built Cold War submarine dismantled and recycled",
   "topic": "Nuclear submarine recycling",
@@ -28162,6 +28107,60 @@
   ],
   "title": "U.S. Coast Guard, Solomon Islands authorities conduct inaugural bilateral maritime law enforcement operations",
   "topic": "US Coast Guard operations",
+  "us": true
+ },
+ "us-submarine-maintenance": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-25T10:39:23+00:00",
+  "headlines": [
+   "US Navy submarine visits Scotland for scheduled maintenance"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-25T10:39:23+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQnptbmJlSzJPc2ZlMXR1aFZMZ3NMeENFWFN0RE5NdFNRNEIzYnEwOVpUamhEZndCNWlCczRaQzdJeDI1eDRseGM5Q2Z4a1Zsb201OU9IT0lZWFNfd0Qzd2lIcE9aT3otbzRwMXQtelp5NlRwbzlOdmhrb3dGWFpPdDUyWDBWRUZmcng0SXFWTkdCQ1hS?oc=5",
+   "published": "2026-12-24T11:34:37+00:00",
+   "title": "US Navy submarine visits Scotland for scheduled maintenance"
+  },
+  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQnptbmJlSzJPc2ZlMXR1aFZMZ3NMeENFWFN0RE5NdFNRNEIzYnEwOVpUamhEZndCNWlCczRaQzdJeDI1eDRseGM5Q2Z4a1Zsb201OU9IT0lZWFNfd0Qzd2lIcE9aT3otbzRwMXQtelp5NlRwbzlOdmhrb3dGWFpPdDUyWDBWRUZmcng0SXFWTkdCQ1hS?oc=5",
+  "names": [],
+  "one_line": "A U.S. Navy submarine is visiting Scotland for scheduled maintenance.",
+  "recent": [],
+  "score": 35,
+  "sources": [
+   "The Herald"
+  ],
+  "title": "US Navy submarine visits Scotland for scheduled maintenance",
+  "topic": "US submarine maintenance",
+  "us": true
+ },
+ "us-submarine-returns-to-sea": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-25T10:39:23+00:00",
+  "headlines": [
+   "American nuke sub back at sea after Scotland pit stop"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-25T10:39:23+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSEV3NWkxVEF6LUo2NEJFUFJjQUdBTlZBRVRpeUoyRWNuZk0tS2Z6TkQzQjY2amhqNmNIUjBKLXVMaXljbEcxREduTlB5aThFZThvMGhZdjJRZXRmLUNTWXBrOFlyVHdTZlRpWnJxY2lsaHlpTTNjRzFmS0hLa2xTNnc1eEZRd2N0WFJ3OEo5SQ?oc=5",
+   "published": "2026-12-24T16:21:52+00:00",
+   "title": "American nuke sub back at sea after Scotland pit stop"
+  },
+  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSEV3NWkxVEF6LUo2NEJFUFJjQUdBTlZBRVRpeUoyRWNuZk0tS2Z6TkQzQjY2amhqNmNIUjBKLXVMaXljbEcxREduTlB5aThFZThvMGhZdjJRZXRmLUNTWXBrOFlyVHdTZlRpWnJxY2lsaHlpTTNjRzFmS0hLa2xTNnc1eEZRd2N0WFJ3OEo5SQ?oc=5",
+  "names": [],
+  "one_line": "A U.S. nuclear submarine has returned to sea following maintenance in Scotland.",
+  "recent": [],
+  "score": 35,
+  "sources": [
+   "UK Defence Journal"
+  ],
+  "title": "American nuke sub back at sea after Scotland pit stop",
+  "topic": "US submarine returns to sea",
   "us": true
  },
  "uscg-king-tides-warning": {
@@ -29039,40 +29038,6 @@
   ],
   "title": "CorPower's Wave Energy Device Weathers Record Atlantic Ocean Waves",
   "topic": "Wave energy device",
-  "us": false
- },
- "welsh-seagrass-mooring-trial": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -43,
-  "first_seen": "2026-12-18T10:36:31+00:00",
-  "headlines": [
-   "Mooring technology put to the test in Welsh seagrass conservation trial"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-18T10:36:31+00:00",
-  "latest": {
-   "link": "https://marineindustrynews.co.uk/ecocoast-mooring-system-trialled-in-wales/",
-   "published": "2026-12-18T08:30:53+00:00",
-   "title": "Mooring technology put to the test in Welsh seagrass conservation trial"
-  },
-  "link": "https://marineindustrynews.co.uk/ecocoast-mooring-system-trialled-in-wales/",
-  "names": [],
-  "one_line": "A new marine mooring system is being trialed in Wales to protect sensitive seagrass habitats.",
-  "recent": [
-   {
-    "published": "2026-12-18T08:30:53+00:00",
-    "source": "Marine Industry News",
-    "trade": true
-   }
-  ],
-  "score": 20,
-  "sources": [
-   "Marine Industry News"
-  ],
-  "title": "Mooring technology put to the test in Welsh seagrass conservation trial",
-  "topic": "Marine mooring conservation trial",
   "us": false
  },
  "west-38th-street-fire": {
@@ -30059,12 +30024,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 19,
+    "hours": 20,
     "id": "hBquxlk9nYY",
     "published": "2026-12-24T13:59:57+00:00",
     "ratio": 2.1,
     "title": "Idiots in Boats Caught on Camera | Ep. 38 (Best of 2026)",
-    "views": 131356
+    "views": 131549
    }
   ]
  },
@@ -30090,7 +30055,7 @@
   "yt": [
    {
     "channel": "Embrace Today",
-    "hours": 188,
+    "hours": 189,
     "id": "5QwCRAbR-Oc",
     "published": "2026-12-17T13:00:22+00:00",
     "ratio": 2.5,
@@ -30143,12 +30108,12 @@
   "yt": [
    {
     "channel": "Embrace Today",
-    "hours": 34,
+    "hours": 35,
     "id": "tvkFqHl82LE",
     "published": "2026-12-23T23:33:34+00:00",
     "ratio": 1.4,
     "title": "What ACTUALLY Happens on a Cruise Ship on Christmas Day",
-    "views": 38052
+    "views": 38261
    }
   ]
  },
@@ -30196,12 +30161,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 115,
+    "hours": 116,
     "id": "47a6wDfNC_M",
     "published": "2026-12-20T14:00:06+00:00",
     "ratio": 1.1,
     "title": "Most Incredible Cruise Ship Videos Ever Captured in 2026, Ep 14",
-    "views": 71289
+    "views": 71282
    }
   ]
  },
@@ -30276,12 +30241,12 @@
    },
    {
     "channel": "Unreal Zone",
-    "hours": 163,
+    "hours": 164,
     "id": "iccmuTyekGc",
     "published": "2026-12-18T14:00:14+00:00",
     "ratio": 1.9,
     "title": "Idiots in Boats Caught on Camera | Ep. 34 (Best of 2026)",
-    "views": 122921
+    "views": 123149
    },
    {
     "channel": "Unreal Zone",
@@ -30319,7 +30284,7 @@
   "yt": [
    {
     "channel": "Shaft Alley",
-    "hours": 131,
+    "hours": 132,
     "id": "reGApIzZ6fg",
     "published": "2026-12-19T22:00:10+00:00",
     "ratio": 3.2,
@@ -30350,12 +30315,12 @@
   "yt": [
    {
     "channel": "Maritime Ledger",
-    "hours": 197,
+    "hours": 198,
     "id": "Xpl3qJgNr1s",
     "published": "2026-12-17T04:00:34+00:00",
     "ratio": 10.7,
     "title": "How Philippines Built a Fishing Powerhouse (without anyone noticing)",
-    "views": 45886
+    "views": 45892
    }
   ]
  },

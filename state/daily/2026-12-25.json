@@ -1,5 +1,5 @@
 {
- "ai_calls": 135,
+ "ai_calls": 136,
  "alerts": [],
  "blocked": [
   {
@@ -51,6 +51,21 @@
    "conf": 100,
    "reason": "The story discusses the impact of Red Sea attacks on shipping logistics.",
    "title": "Red Sea attack lifts container futures, but oversupply still clouds 2027 outlook"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Inside the elite hybrid Navy unit hunting Putin’s submarines"
+  },
+  {
+   "conf": 80,
+   "reason": "Discusses regional arms race and military submarine buildup.",
+   "title": "Will Japan’s submarine push trigger a Northeast Asian underwater arms race?"
+  },
+  {
+   "conf": 90,
+   "reason": "Attack on a commercial vessel in a volatile region.",
+   "title": "India condemns attack on vessel off Oman; 11 Indian crew members injured"
   }
  ],
  "items": [
@@ -710,6 +725,76 @@
    "score": 75,
    "story": "jindo-tanker-collision",
    "title": "Two Cargo Ships Collide off Jindo, Spilling Bunker C Fuel Oil",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "ship-launches-2026",
+   "title": "USS Arkansas officially delivered to U.S. Navy, ready to join submarine fleet",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "uk-sub-recycling",
+   "title": "The Royal Navy Just Finished Recycling an Old Nuclear Submarine—After 30 Years!",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "shipping-logistics-explainer",
+   "title": "120,000 barrels per day: Giant floating oil vessel to squeeze more from aging field",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "us-submarine-maintenance",
+   "title": "US Navy submarine visits Scotland for scheduled maintenance",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "ship-launches-2026",
+   "title": "Local shipbuilder launches wind-powered vessel",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "shipyard-infrastructure-launch",
+   "title": "HSL launches 775-tonne dock pontoon to strengthen submarine repair capabilities",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "indonesia-maritime-accidents",
+   "title": "Second notice na! Cokaliong Shipping faces possible fines, vessel certificate suspension over safety lapses",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "us-submarine-returns-to-sea",
+   "title": "American nuke sub back at sea after Scotland pit stop",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "shipping-logistics-explainer",
+   "title": "India-flagged vessel Green Asha with 15,400 tonnes of LPG reaches Mumbai’s JNPA",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 60,
+   "story": "oman-vessel-accident",
+   "title": "Two Indian crew members missing after vessel incident near Shinas",
    "us": false
   }
  ],
