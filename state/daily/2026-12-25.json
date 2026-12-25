@@ -1,5 +1,5 @@
 {
- "ai_calls": 202,
+ "ai_calls": 208,
  "alerts": [],
  "blocked": [
   {
@@ -1061,6 +1061,41 @@
    "score": 65,
    "story": "winter-storm-rescue",
    "title": "‘Best Christmas present ever’: How sailor defied 150km/h winds in epic rescue",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "king-tide-ferry-impact",
+   "title": "King Tides Flood Edmonds Ferry Terminal Parking Lot",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "hms-victory-recovery",
+   "title": "Sunken treasure of HMS Victory could be recovered after nearly 300 years",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "jindo-tanker-collision",
+   "title": "South Korea works to contain oil spill after tankers collide off Jindo",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "reston-hospital-shooting",
+   "title": "UPDATED: Man who shot Reston Hospital doctor lay in wait, left ‘manifesto,' police say",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 70,
+   "story": "star-navigator-weather-damage",
+   "title": "Rough Weather Cracks Windows, Floods Cabins on Star Navigator",
    "us": false
   }
  ],
