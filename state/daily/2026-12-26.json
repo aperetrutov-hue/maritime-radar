@@ -1,8 +1,12 @@
 {
- "ai_calls": 0,
+ "ai_calls": 4,
  "alerts": [],
  "blocked": [],
  "items": [],
  "morning_sent": false,
+ "world_sent": [
+  "malibu-pch-landslide",
+  "washington-state-winter-storm-outages"
+ ],
  "yt_searches": 0
 }

@@ -7069,7 +7069,15 @@
   "what": "A Delta flight with nearly 200 passengers on board skidded off a taxiway at Minneapolis-Saint Paul International Airport."
  },
  {
-  "alts": [],
+  "alts": [
+   [
+    "assisted",
+    "attendant",
+    "became",
+    "incapacitated",
+    "landing"
+   ]
+  ],
   "at": "2026-12-25T21:52:43+00:00",
   "id": [
    "airlines",
@@ -7092,5 +7100,63 @@
    "successfully"
   ],
   "what": "A flight attendant successfully assisted in landing a United Airlines flight after the co-pilot became incapacitated mid-air."
+ },
+ {
+  "alts": [],
+  "at": "2026-12-25T22:21:50+00:00",
+  "id": [
+   "angeles",
+   "christmas",
+   "day",
+   "los",
+   "malibu",
+   "pacific",
+   "pch",
+   "ventura"
+  ],
+  "key": "malibu-pch-landslide",
+  "kind": "event",
+  "niche": "DISASTER",
+  "src": "first",
+  "tid": [
+   "malibu",
+   "pch"
+  ],
+  "tk": [
+   "closed",
+   "coast",
+   "county",
+   "highway",
+   "landslide",
+   "line",
+   "massive"
+  ],
+  "what": "A massive landslide has closed the Pacific Coast Highway near the Los Angeles and Ventura county line on Christmas Day."
+ },
+ {
+  "alts": [],
+  "at": "2026-12-25T22:21:50+00:00",
+  "id": [
+   "washington"
+  ],
+  "key": "washington-state-winter-storm-outages",
+  "kind": "event",
+  "niche": "ENG",
+  "src": "first",
+  "tid": [
+   "washington"
+  ],
+  "tk": [
+   "hundred",
+   "power",
+   "remain",
+   "severe",
+   "state",
+   "storm",
+   "thousand",
+   "winter",
+   "without"
+  ],
+  "what": "Hundreds of thousands remain without power in Washington State following a severe winter storm."
  }
 ]
