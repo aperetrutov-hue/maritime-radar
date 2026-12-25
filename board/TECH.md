@@ -1,4 +1,4 @@
-# News board — Fri 25 Dec 01:46 Vilnius
+# News board — Fri 25 Dec 02:15 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -14,7 +14,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 5 outlets · first report 20 h ago · [news](https://news.google.com/rss/articles/CBMijAFBVV95cUxQcUE2MEx6Y2tvZElBVmt0bUpNNTFLbEdKV2JlaWtpUC1sbmJ6UzBjcHpaMEFkS1ZOdi1HLWNGX0JiSy1COFZkbk9mSHNyYVRqOXYzclY4Zkw2QVE1N3AxRUdsTkltNmFNSzk2Q0NwSVo4MmJwZURPY0JrM2xPNDY4SFducVVvU09YZ082bQ?oc=5)
 - **43** **Singapore health data breach** — A data breach at Singapore's NHG Health has exposed the personal information of 1.1 million people.
   - Angle: 1.1 Million Affected in Singapore Health Data Breach · Show: data breach graphic · Next: Investigation report
-  - 12 outlets · first report 23 h ago · [news](https://news.google.com/rss/articles/CBMipwFBVV95cUxQSC14NExNVnVmQXZHV0dnYkZVN2pENkZvZzhKa0VCS2YxX3R0cTFKS2twWDhxcnRfVjFqVUdpUHJUV2VTc1AwODNIN1lhY3JiT1RsNklJQXJoTkJ5ZFA4WVV5QUtBaTRsUENHb1Z2aHpuanQ3QlZ2emtuODFreURqOTB1aDNTNDNnUnU5YV9DT1ZOVFZMLUdZVzk1TjQyR1llYUZTSFROcw?oc=5)
+  - 12 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMipwFBVV95cUxQSC14NExNVnVmQXZHV0dnYkZVN2pENkZvZzhKa0VCS2YxX3R0cTFKS2twWDhxcnRfVjFqVUdpUHJUV2VTc1AwODNIN1lhY3JiT1RsNklJQXJoTkJ5ZFA4WVV5QUtBaTRsUENHb1Z2aHpuanQ3QlZ2emtuODFreURqOTB1aDNTNDNnUnU5YV9DT1ZOVFZMLUdZVzk1TjQyR1llYUZTSFROcw?oc=5)
 - **42** **Bank cyber attack** — The Bank of India has suspended digital banking services following a suspected customer credential breach.
   - Angle: Bank of India suspends digital services after cyber breach · Show: graphics
   - 5 outlets · first report 20 h ago · [news](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNdVdNYi15YzUtVzd5cVYzS0xyNEU0RzFzcGxmQXBCOFo2ZV9MQ1E1VjVKaVV4eUtybmYxWE9yRjZQU20xVXFUZVJlUUNpR1puWExqSWQ0TWFHMFVwRE95dU5Bbi1tc0RKSklZQ19KdzQ2UVlQTlFWTmtxbXlUNGU2em12Zy1BOXdiTjg0VmEwZTBuZGN1Y2RITGNpVlpnbFZUbWZQQmR4cmVvTF9XM2hQdHYzLW9KakFrY1RVTHhfRWg0MWloNjh0OXdRd3F5R0NjZkVWelZaUUI1WFg4U0JJM05vQ2LSAeoBQVVfeXFMUFh3eXFocEpOellCUXNIdlQ4S0xXSTd5TVR1dS1ZcXF6LXFJUzZKdmMxSWQ4QlBveVVVQ25PNWNabzJlVU9YdGVzZF9melFOT05MbFRLMjVTMHdiXy13NWxtR1d2QXl1LUkxVTI5b3Y1aUVacjc0MXJWZy1rTURnc0Z0LUVoc2U3a2FQdGtRV0NGZXZDc0VJTjJTLTA3SVM3RWprUzU0Nmp1X0dpRE1JVFJFY2g0N2JRSl9nSjBHZTlxWnlHT19OZms5TGZGMEF1RGxNODlsUGRET185Ql9lbFFyMzc2VmJKcWZR?oc=5)

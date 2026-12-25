@@ -4387,7 +4387,18 @@
   "what": "The death toll from the explosives factory blast in Serbia has risen to 16 as the EU pledges assistance."
  },
  {
-  "alts": [],
+  "alts": [
+   [
+    "coast",
+    "earthquake",
+    "fear",
+    "magnitude",
+    "megaquake",
+    "powerful",
+    "struck",
+    "triggering"
+   ]
+  ],
   "at": "2026-12-19T08:50:14+00:00",
   "id": [
    "hokkaido",
@@ -4987,6 +4998,16 @@
     "european",
     "explosion",
     "involvement"
+   ],
+   [
+    "cause",
+    "drone",
+    "explosion",
+    "explosive",
+    "intelligence",
+    "plant",
+    "specific",
+    "western"
    ]
   ],
   "at": "2026-12-20T10:30:55+00:00",
@@ -6673,7 +6694,19 @@
   "what": "The FAA has issued ground stops at major US airports due to a severe winter storm, causing widespread Christmas Eve travel disruptions."
  },
  {
-  "alts": [],
+  "alts": [
+   [
+    "190",
+    "airport",
+    "back",
+    "bused",
+    "passenger",
+    "requiring",
+    "taxiway",
+    "terminal",
+    "went"
+   ]
+  ],
   "at": "2026-12-24T23:16:45+00:00",
   "id": [
    "delta",
@@ -6701,5 +6734,34 @@
    "taxiway"
   ],
   "what": "A Delta flight slid off a taxiway at Minneapolis-St. Paul International Airport, forcing the evacuation of 190 passengers."
+ },
+ {
+  "alts": [],
+  "at": "2026-12-25T00:15:18+00:00",
+  "id": [
+   "russia",
+   "serbia"
+  ],
+  "key": "serbia-explosives-factory-blast-russian-involvement",
+  "kind": "event",
+  "niche": "ENG",
+  "src": "first",
+  "tid": [
+   "russia",
+   "serbia"
+  ],
+  "tk": [
+   "2200",
+   "behind",
+   "blast",
+   "damaged",
+   "explosive",
+   "factory",
+   "house",
+   "indicate",
+   "intelligence",
+   "massive"
+  ],
+  "what": "US intelligence reports indicate Russia was behind the massive and deadly explosives factory blast in Serbia that damaged over 2,200 houses."
  }
 ]

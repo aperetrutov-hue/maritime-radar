@@ -3016,11 +3016,11 @@
   "added": "2026-12-24T09:36:26+00:00",
   "first": "2026-12-23T01:07:48+00:00",
   "last_check": "2026-12-24T09:36:26+00:00",
-  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSGZPZE5sb3V5c2laMUktLVZTTUZjUkZkTFQ5SEtycVJCMXN6Zl8yazNqNXJGU3VRb1NEdXNlZklua1hRUkI1VjVGTTdGNzRNamhPV2FoNGhzTVJSRW1yeW5oc0hNaUFhSVd4TmRNbnp4a01TUWZYd2ZsQnJLRF90OUZiSDk1S0JCRUI1U0tpS2dhb25rOV82QUtnd2V2MUhwZm9GUU9TSktVQmFW0gGyAUFVX3lxTE1jNGpoUFVZNzZZS1d6QzZsOU5Xc05LUUJmY290U2pNb0xsU2NTYzRka0NDbnRpeG5zMEF0dV9BSy1WU0IxamVSS19fREtuU1I5WDR4cHlLZXlpTVhMNFJHV0x2dkVBakhNZW4wS0d2VVJhLU1mRkNyd1JpVDR2cGh4NUt2V0psUkFkTTB0SU9obU4xazVvSDFHSE5WNnBoOFNyeEN5ZFc0dmFtMTJTZ25HTEE?oc=5",
-  "next": "official casualty report",
-  "next_date": "2026-12-27",
+  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdTZsYlNGam5fR3V2ckJTNkYzX2oyQWo4Y0IwcmMxSEdiNnlkc052Y2MyYXVyM3RUaVpJMlllQms5OWVQVkk3VWNuQlFTdGgySWFvY0hQclFlQThIU2FnT0lYTHFsVEI5OUlwREtDZF83eWxSN05mbGxObzVrR2VvdnVfZkVSVmhvUnkySFFhcDZUajUtenFCTS1vOA?oc=5",
+  "next": "rescue operation update",
+  "next_date": "2026-12-26",
   "niche": "ENG",
-  "one_line": "A chemical plant explosion in Shanxi Province, China, has left 5 people missing and 1 injured.",
+  "one_line": "Five people are missing following a chemical plant explosion in China's Shanxi Province.",
   "topic": "China chemical plant explosion",
   "waves": []
  },
@@ -3237,6 +3237,7 @@
   "added": "2026-12-23T14:42:54+00:00",
   "aka": [
    "christmas-eve-storm-nj",
+   "christmas-eve-storm-travel-chaos",
    "christmas-eve-travel-chaos",
    "christmas-eve-winter-storm",
    "iowa-winter-storm-dec-2026",
@@ -4179,8 +4180,8 @@
   "next": "court hearing",
   "next_date": "2027-01-07",
   "niche": "ROAD",
-  "one_line": "New CCTV footage shows a deadly DTC bus crash in Delhi, with the driver now in judicial custody.",
-  "topic": "Delhi bus crash",
+  "one_line": "New CCTV footage emerges of a Delhi DTC bus crash as the driver is remanded to 14-day judicial custody.",
+  "topic": "Delhi DTC bus crash",
   "waves": [
    {
     "at": "2026-12-21T16:06:26+00:00",
@@ -4228,7 +4229,8 @@
  "delta-msp-taxiway-excursion": {
   "added": "2026-12-24T21:48:34+00:00",
   "aka": [
-   "delta-msp-taxiway-incident"
+   "delta-msp-taxiway-incident",
+   "delta-msp-taxiway-slide"
   ],
   "first": "2026-12-24T19:21:00+00:00",
   "last_check": "2026-12-24T21:48:34+00:00",
@@ -6669,6 +6671,7 @@
  "hokkaido-earthquake-m71": {
   "added": "2026-12-18T19:03:22+00:00",
   "aka": [
+   "hokkaido-7-4-earthquake",
    "hokkaido-japan-7-4-earthquake-megaquake-advisory",
    "japan-74-earthquake-hokkaido-megaquake-advisory",
    "japan-hokkaido-7-2-earthquake",
@@ -7403,12 +7406,24 @@
  "israel-government-protests-turn-violent": {
   "added": "2026-12-21T08:57:46+00:00",
   "first": "2026-12-20T19:27:46+00:00",
-  "last_check": "2026-12-23T09:50:02+00:00",
+  "last_check": "2026-12-25T00:15:18+00:00",
   "link": "https://youtu.be/MW9b4UJ1ZPI",
+  "next": "Further arrests or government crackdown measures",
+  "next_date": "2026-12-26",
   "niche": "VIRAL",
   "one_line": "Mass protests against Israel's new government turned violent, injuring 43 police officers and leading to dozens of arrests.",
   "topic": "Israel government protests violent",
-  "waves": []
+  "waves": [
+   {
+    "at": "2026-12-25T00:15:18+00:00",
+    "headline": "Shin Bet warns Iran inciting violence at anti-government protests",
+    "kind": "report",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNX1J1c000YXhPMzFsd1RSWVduX19CM3VxbVBvcUdpYzBrTWRyZmtiYTBxcGFBeDFzV1lxTGwxUWZrU2pockpUV3ZVRURhNGhrY2pMMFJOR2dpQXRjYXgza0NWY3U2LWkydUNqUllWRTRUTTZjc3RuRU54ZTFaWGpLVTBlbDdmUl9NUEVWbzU5Q0IzUlJSTXFSQWtoaFhDUm5MQzE5MUN3?oc=5",
+    "outlets": 5,
+    "size": 7,
+    "what": "The Shin Bet has officially warned that Iran is actively inciting and stoking the violence at the ongoing anti-government protests."
+   }
+  ]
  },
  "israel-protests-new-government-violent": {
   "added": "2026-12-21T08:28:39+00:00",
@@ -8437,11 +8452,11 @@
   ],
   "first": "2026-12-23T15:02:42+00:00",
   "last_check": "2026-12-24T21:48:34+00:00",
-  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPOTZGWXhRZ19reHJSTE9yU09hYmdyTVRjdmhFMHdaZHlKXzRMdG1mYzgyVEt6bktRVnFYYm5mMnNfcVVuc19td3kzbi1JSG03UWlsUTlMQlBPbDltX3pIaGt0QkxnRHRMYkhFS2tDUnRMY1VCQm00Z1pycVpSNlBrTV9lNXZMWlRseG93TTc2THJzbkM2cnJwXzZqNEFCS19Oemh0ZXg1OFY4RXB2THozU2tZVjRiUWVWMUtIR0Vidw?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNN1ljaHhDaEp1Zk5HOVhZT3NzTjRwWEJuZjR5dlloM1dsQlM3cUZrdWFCRXF2UnA4TjJkbERvNlBYaVU4RGR4OFN6V29VQTB0dkZfb2hlMFJFU3pvdHo1YkxfTUxHMVZKS0RmeUNDcHg2M1hUbDFRQjlqWHRhRHA2dEQ2b2d5YmN2aHA0cWEwOE1hY0JydE9sQWd3RHNETGhVS3FKZnlES1htSkthY3loT0NsaHhiX0x1Y0tVVEd3?oc=5",
   "next": "OSHA investigation report",
   "next_date": "2027-01-25",
   "niche": "ENG",
-  "one_line": "A warehouse under construction near Laredo, Texas, collapsed, killing 3 workers and injuring 3 others.",
+  "one_line": "Three people were killed in a warehouse collapse in Laredo, Texas.",
   "topic": "Laredo warehouse collapse",
   "waves": [
    {
@@ -11898,7 +11913,7 @@
  "our-california-levee": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-12-01T00:00:00+00:00",
-  "last_check": "2026-12-24T17:54:39+00:00",
+  "last_check": "2026-12-25T00:15:18+00:00",
   "niche": "ENG",
   "one_line": "California levee broke during the record 2026 El Nino storms",
   "ours": true,
@@ -12123,7 +12138,7 @@
  "our-jeju-air-2216": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2024-12-29T00:00:00+00:00",
-  "last_check": "2026-12-24T17:54:39+00:00",
+  "last_check": "2026-12-25T00:15:18+00:00",
   "niche": "FLIGHT",
   "one_line": "Jeju Air flight 2216 belly landing and mound crash at Muan",
   "ours": true,
@@ -14218,7 +14233,7 @@
    "seattle-winter-storm-power-outage"
   ],
   "first": "2026-12-21T00:57:46+00:00",
-  "last_check": "2026-12-23T09:50:02+00:00",
+  "last_check": "2026-12-25T00:15:18+00:00",
   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBSVjV6RXNNMHljUm92bEQzN05MSzNvSGxGYzlqdjJpaHlTM2Qwc0tPeEtRUFNpV294LXJCOVAyU1BNUzduLWVfNG5wdXZCYUVrS3VnS0tUWHpCeHNkZ1dvVk9pWDFEUV9yOVJMbUFrVTFtd25tbTNocw?oc=5",
   "niche": "WEATHER",
   "one_line": "A massive winter storm struck Seattle, leaving thousands without power ahead of Christmas.",
@@ -14248,7 +14263,7 @@
  "seattle-metro-snow-storm-traffic-impact": {
   "added": "2026-12-21T08:28:39+00:00",
   "first": "2026-12-21T00:58:39+00:00",
-  "last_check": "2026-12-23T09:20:35+00:00",
+  "last_check": "2026-12-25T00:15:18+00:00",
   "link": "https://youtu.be/9Q7nTmKsGLU",
   "next": "Power restoration updates and transit recovery reports",
   "next_date": "2026-12-22",
@@ -14317,7 +14332,7 @@
  "seattle-mountains-snowy-weekend": {
   "added": "2026-12-21T07:59:18+00:00",
   "first": "2026-12-19T19:47:18+00:00",
-  "last_check": "2026-12-23T09:20:35+00:00",
+  "last_check": "2026-12-25T00:15:18+00:00",
   "link": "https://youtu.be/e4q0C_7u_7A",
   "niche": "WEATHER",
   "one_line": "A heavy snowy weekend arrived in the mountains, creating hazardous winter driving conditions.",
@@ -14423,7 +14438,7 @@
  "seattle-snow-storm": {
   "added": "2026-12-23T09:50:02+00:00",
   "first": "2026-12-21T15:50:02+00:00",
-  "last_check": "2026-12-23T09:50:02+00:00",
+  "last_check": "2026-12-25T00:15:18+00:00",
   "link": "https://youtu.be/TohIXPLeIvA",
   "niche": "WEATHER",
   "one_line": "A massive snowstorm in Seattle has left over 500,000 without power and shut down airport runways.",
@@ -14923,10 +14938,10 @@
  "serbia-explosives-factory-blast-russian-involvement": {
   "added": "2026-12-21T08:28:39+00:00",
   "first": "2026-12-20T08:42:24+00:00",
-  "last_check": "2026-12-23T09:20:35+00:00",
+  "last_check": "2026-12-25T00:15:18+00:00",
   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdzNfREwyNHF6M1NuZUw5MlBuQXYyY2gwd2VlZ196aWZlMWZlQkZHTG9nOHFLSlZlTm9tNVJ4MWppM2FPNEtoVHExbXpUNEpfNTlWak9DYlZFdjZONUdTTDYzeFU2XzRWS0xTNUxSVERnNjFXSGRNaDJZd2tvTWpPWW51YWhyUGFwMFE?oc=5",
-  "next": "European investigators arrival report",
-  "next_date": "2026-12-23",
+  "next": "Official diplomatic response from the Serbian government",
+  "next_date": "2026-12-27",
   "niche": "ENG",
   "one_line": "US intelligence reports indicate Russia was behind the massive and deadly explosives factory blast in Serbia that damaged over 2,200 houses.",
   "topic": "Serbia explosives factory blast Russia intelligence",
@@ -14950,6 +14965,16 @@
     "outlets": 8,
     "size": 8,
     "what": "The death toll from the Serbian explosives factory blast has risen to 20, with new reports citing drone footage and intelligence linking the incident to Russian sabotage."
+   },
+   {
+    "at": "2026-12-25T00:15:18+00:00",
+    "dup": "R2 same event under another name",
+    "headline": "Deadly factory blast in Serbia puts spotlight on complex relations with Russia",
+    "kind": "report",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPa3RBNURuWHFJekRYSHRzY09jX3pqVHVoSmMxSHg0NWdKeHpWVEhGZ3cxS190eElaTVJmZUdZVE53VExmXzN3Mmd2cWJqOVo3bFdSQXo4QlYxRjNnbmtDOFlyNHluNVhlQ3lfUHJZMHFEdDl1T0toM1hpWl96UEQzMk0zZ2QxcC1LNThZblJoRkxLZEJNcVV0NlN3SE9zdXh0WXowLWJFdWR6cmkzSTFxRC1OckVxcDJsb0NaU19ocw?oc=5",
+    "outlets": 5,
+    "size": 8,
+    "what": "Western intelligence reports confirm that Russian drones were the specific cause of the deadly explosion at the Serbian explosives plant."
    }
   ]
  },
@@ -15472,7 +15497,7 @@
  "snowy-weekend-mountains-winter-driving": {
   "added": "2026-12-21T08:57:46+00:00",
   "first": "2026-12-19T19:44:32+00:00",
-  "last_check": "2026-12-23T09:50:02+00:00",
+  "last_check": "2026-12-25T00:15:18+00:00",
   "link": "https://youtu.be/e4q0C_7u_7A",
   "niche": "WEATHER",
   "one_line": "A heavy snowy weekend hits the mountains, prompting winter driving warnings.",
@@ -16796,8 +16821,8 @@
   "first": "2026-12-23T02:16:08+00:00",
   "last_check": "2026-12-24T23:46:09+00:00",
   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTTNhUWx0Q1pKOWtrdnRKOXJ3WHduYUxHMFl1T0hkM1lGSHNoaWpFcE4ycE9GYkZxTmRsSF91enRZS0pBZE1lN0FIbjFFNTBUNHZzdE9weHR5Z1RFRWhtdGIxS0ttSXlnUEFaLUFxV3VHb0FFWGNFNERuNC1EaGdEeXlEdmEzT3ZkYm1DRlhKQ1I4OUxNNmZqaG1xcXlfeDI2TEtjdWU4djdDZXN3anRVemxHSUI4aEY2MXRmOW1XLUNCc0E?oc=5",
-  "next": "NTSB preliminary investigation report",
-  "next_date": "2027-01-15",
+  "next": "NTSB investigation",
+  "next_date": "",
   "niche": "FLIGHT",
   "one_line": "",
   "topic": "united-airlines-las-vegas-landing",
@@ -17791,7 +17816,7 @@
  "washington-winter-storm-outage": {
   "added": "2026-12-23T09:20:35+00:00",
   "first": "2026-12-23T00:46:10+00:00",
-  "last_check": "2026-12-23T09:20:35+00:00",
+  "last_check": "2026-12-25T00:15:18+00:00",
   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVjBwNjdXN0hXSk9idzBaMmUteG8zYktoRS1YSEhUNEdldVpEY21uT0dETm9qU29obEZuVG5fNW9scTdUQjBaZjc5VHdReXJnS1puVkdNVG9WVXFRWmtNSWtoY1ZrWWVycm1ZNTVjXzdmS3UtQktBcER4U0lUbF9jMnRlcHJKM05aUEJhcVpSNmM1c0pmQzFPanNyYVk0X2FmdXNlQW1ZbXZ4NnlnVlhCRExJS2tjaTh3aXFOSGR2VUhoV0XSAdcBQVVfeXFMUHBhV2F0dXl0THlzNWtEZzNoQVhRYk5DU3pnMTdzZzVWenFTRUdDWHFNQndpR0s1QnptUm5VZ0NxZ2Q2X0RwUHNRWk9QclF4MEJuTEwxZ201UXI1VkdlSFNUZDJ3M3hERlFmZW9idWZBcTZETFJQSE5XQzdpQXBIX3NEbjRNdGpqb1p6YTFoVVJFRGUwZXFlcWtpZmRFM3BnSm9iSWVISnZfQlg4TWl1YmxobEY5T0t6X2lERFlDTmUwWUliNWltaHAySndXQzZzMW1neDhrdms?oc=5",
   "next": "power restoration updates",
   "next_date": "2026-12-24",
