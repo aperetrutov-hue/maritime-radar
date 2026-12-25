@@ -5332,29 +5332,30 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-25T03:50:09+00:00",
-  "brk_score": 55,
+  "brk_at": "2026-12-25T04:19:07+00:00",
+  "brk_score": 65,
+  "checked_old": null,
   "first_seen": "2026-12-24T15:27:59+00:00",
   "headlines": [
-   "China Coast Guard rescues 4 Malaysian sailors in waters near Huangyan Dao",
    "China rescues four Malaysian sailors from distressed yacht in South China Sea",
    "1st LD-Writethru: China rescues 4 Malaysian sailors in South China Sea",
    "China Coast Guard saves four Malaysian sailors after yacht suffers electrical failure",
    "China Rescues Four Malaysian Sailors In South China Sea",
-   "ICGS Kamladevi rushes mid-sea medical aid to injured fishing boat crew"
+   "ICGS Kamladevi rushes mid-sea medical aid to injured fishing boat crew",
+   "Four Malaysians rescued by China Coast Guard after yacht breaks down in South China Sea"
   ],
   "hot": null,
-  "last_seen": "2026-12-25T03:50:09+00:00",
+  "last_seen": "2026-12-25T04:19:07+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQX1FHRm5WMm9obXJBQ0x2cy1JZDM4QVh6bzdFWUdXZTd0RzFCTDJ2Umc4dGI3Y3h1aUtWVkRuTk5iWGRjc1hKM1U0Z2wxZFZ3U3ZIcVJ2VEpkRGxSdVoyVWVVZ3ZDWHhtM3RRb0VzMjBIc3VBRHdJV05tS3BCZlVJU1FYa2dtLXp1aUVxcFo1V3pZd3puZFlGODMtRzF6bV91R1NGZy1FVEpEOTM0TDRMZ3NhM2d0Zlhtc0JnbHRJUTA3LXFHUWJjMDd2Z0cxRkJa?oc=5",
    "published": "2026-12-25T03:24:00+00:00",
    "title": "ICGS Kamladevi rushes mid-sea medical aid to injured fishing boat crew"
   },
-  "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNlpNOC1fbFBMMFZ2b0dPa1F5WjZyNDBYRVRvZkFVZ3IySFpIMUtsODJMMmFUSGM0b3huSFJ6WHFCVmpXZmZSZWdtcjVQUGl3Qy1IOGdUVU9PNERUM1F4Y25qYkZhUzVkX3FDSnFnRVdMSk1mRlBtZ0VTbW5Rc2FXWEtqS0JPbVY5WVpmem4yaVdXblh4eHM3RWZlY2VoUUVncFo1bmF3bXl6ODRVLVlUMlVQTWJ0d1NwRl8wTW1nRDZpRlNYR045Z0dB?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOWTZVYlVvc3M1YmRHZHU2bDFyQmRBdF9keTRqclhWYkg3MzFCMnRjX3loZkhOVk1NWm8yUFEwb1pJZ29ZYVZkeWtxYVk3NTYwZ3VyaDNFR3ZiQUEyTmtxQmt1NkdYbHUwZjh0UE1Ecmw1M0xoZDB6dEw0QTlrRzhRN1pJcGdGeDVXZzhXQ2pYSHBpZkJKbVFTSXZVN2tfanRvTXg5YnQ4dU5Dcmtyamo0VjdEM05EWDJfMlN2QnFod3B4c1VxSXN6VUVxaTl4YTQ?oc=5",
   "names": [
    "ICGS Kamladevi"
   ],
-  "one_line": "The China Coast Guard rescued four Malaysian sailors near Huangyan Dao.",
+  "one_line": "Four Malaysians were rescued by the China Coast Guard after their yacht suffered a breakdown in the South China Sea.",
   "recent": [
    {
     "published": "2026-12-25T00:56:52+00:00",
@@ -5370,18 +5371,24 @@
     "published": "2026-12-25T03:24:00+00:00",
     "source": "ANI News",
     "trade": false
+   },
+   {
+    "published": "2026-12-25T02:18:00+00:00",
+    "source": "The Vibes",
+    "trade": false
    }
   ],
-  "score": 55,
+  "score": 65,
   "sources": [
    "CGTN",
    "NST Online",
    "Malaysia Sun",
    "Malay Mail",
    "BusinessToday Malaysia",
-   "ANI News"
+   "ANI News",
+   "The Vibes"
   ],
-  "title": "China Coast Guard rescues 4 Malaysian sailors in waters near Huangyan Dao",
+  "title": "Four Malaysians rescued by China Coast Guard after yacht breaks down in South China Sea",
   "topic": "Coast Guard rescue",
   "us": false
  },

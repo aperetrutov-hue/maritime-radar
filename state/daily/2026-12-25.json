@@ -1,5 +1,5 @@
 {
- "ai_calls": 68,
+ "ai_calls": 69,
  "alerts": [],
  "blocked": [
   {
@@ -354,6 +354,13 @@
    "score": 80,
    "story": "jindo-tanker-collision",
    "title": "Bunker C Oil Spills After Vessels' 'Rear-End Collision' off Jindo; Cleanup Hampered by Bad Weather",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "china-coast-guard-rescue",
+   "title": "Four Malaysians rescued by China Coast Guard after yacht breaks down in South China Sea",
    "us": false
   }
  ],
