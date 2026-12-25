@@ -1,5 +1,5 @@
 {
- "ai_calls": 191,
+ "ai_calls": 192,
  "alerts": [],
  "blocked": [
   {
@@ -1006,6 +1006,34 @@
    "story": "india-mine-blast",
    "title": "Dewatering operations begin at flooded Chinakuri mine",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "seoul-ship-collision-spill",
+   "title": "Tanker collision causes oil spill in South Korea",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "cruise-passenger-death-investigation",
+   "title": "Dad of cheerleader ‘killed on cruise’ shares gutwrenching Christmas tribute",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "local-medical-emergency",
+   "title": "Deadly fall prompts warning for SoCal mountain hikers",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "titanic-historical-reference",
+   "title": "Titanic: The Final Secret on National Geographic Channel: full details and when it's on",
+   "us": true
   }
  ],
  "morning_sent": true,
