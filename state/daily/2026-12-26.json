@@ -1,8 +1,22 @@
 {
- "ai_calls": 4,
+ "ai_calls": 6,
  "alerts": [],
- "blocked": [],
- "items": [],
+ "blocked": [
+  {
+   "conf": 85,
+   "reason": "Naval movements in a sensitive geopolitical zone involving US military officials.",
+   "title": "High-Ranking U.S. Military Officials Board Warship Spotted Near Cuba"
+  }
+ ],
+ "items": [
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "china-deep-submersible-tests",
+   "title": "Shenhai Yihao sails for Indian Ocean deep-sea mission",
+   "us": false
+  }
+ ],
  "morning_sent": false,
  "world_sent": [
   "malibu-pch-landslide",
