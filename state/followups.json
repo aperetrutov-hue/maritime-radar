@@ -738,7 +738,7 @@
   "next": "final report",
   "next_date": "2027-01-25",
   "niche": "ENG",
-  "one_line": "Survivors recount the moment of the Asansol coal mine explosion that left 50 dead.",
+  "one_line": "Survivors of the Asansol coal mine blast describe the explosion that left 50 dead.",
   "topic": "Asansol coal mine disaster",
   "waves": [
    {
@@ -3057,12 +3057,12 @@
   "added": "2026-12-24T09:36:26+00:00",
   "first": "2026-12-23T01:07:48+00:00",
   "last_check": "2026-12-24T09:36:26+00:00",
-  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdTZsYlNGam5fR3V2ckJTNkYzX2oyQWo4Y0IwcmMxSEdiNnlkc052Y2MyYXVyM3RUaVpJMlllQms5OWVQVkk3VWNuQlFTdGgySWFvY0hQclFlQThIU2FnT0lYTHFsVEI5OUlwREtDZF83eWxSN05mbGxObzVrR2VvdnVfZkVSVmhvUnkySFFhcDZUajUtenFCTS1vOA?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPemZpZGxYSk9fN09zbGMwM01JU0hiR0JhUmd2VDJKcjNCWld5dFAzLU1lZ3lzV2FreHl2ajFFQXZ4SnRoaC14ZTB2SVlyNTRyNDQxTlEwTl9ZcWFwdHl0RTNMUHVOT0hFMmFUQk9PdDZPSjJRUkJiZllSdnNla0lWa2lEZEU0Q3lqbk5McmJzTWpacUdzbFBYQVF1UXVmUU5ibnViOTdOZzQwUnh3cS03M0hmYTBJZTZZczRRaFMwYVE?oc=5",
   "next": "investigation report",
   "next_date": "2027-01-25",
   "niche": "ENG",
-  "one_line": "Five people are missing following a major chemical plant explosion in Shanxi Province, China.",
-  "topic": "China chemical plant blast",
+  "one_line": "An explosion at a chemical plant in Shanxi, China, has left five missing and forced the evacuation of over 1,000 residents.",
+  "topic": "Shanxi chemical plant explosion",
   "waves": []
  },
  "china-earthquake-december-2026": {
@@ -3279,8 +3279,8 @@
   "first": "2026-12-25T01:55:05+00:00",
   "last_check": "2026-12-25T05:37:05+00:00",
   "link": "https://youtu.be/_IWFxN2aLiA",
-  "next": "Court arraignment and formal charges",
-  "next_date": "2026-12-28",
+  "next": "Police press conference",
+  "next_date": "2026-12-26",
   "niche": "ROAD",
   "one_line": "A high-speed semi-truck police chase occurred on Christmas Eve, drawing comparisons to 'Smokey and the Bandit'.",
   "topic": "Christmas Eve semi-truck chase",
@@ -3427,10 +3427,10 @@
  "christmas-week-storm-holiday-travel-disruption": {
   "added": "2026-12-21T17:25:51+00:00",
   "first": "2026-12-21T04:10:24+00:00",
-  "last_check": "2026-12-23T18:17:28+00:00",
+  "last_check": "2026-12-25T06:06:17+00:00",
   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQ2Z4aEZKYkt0TVE0UXdXTUdSRUM1aDZpSVJ6ZEVPdlNwVWl1M2p1dk9JWXBiRUZWandfWkVlVm1OdmJRbEw1bS0zU1h6UnMwZmhuQ1VLMUh3YXZ1QnhZTFExN1hFVE16ZmRkcklWNHo1dklFSF9JZHdlSUo4MmVxckF2Z3VJc0lvOFhV?oc=5",
-  "next": "Flight delay and cancellation tracker",
-  "next_date": "2026-12-22",
+  "next": "Updated flight cancellation and delay statistics for the post-holiday travel period",
+  "next_date": "2026-12-27",
   "niche": "WEATHER",
   "one_line": "Airports across Detroit, Austin, and the nation prepared for massive holiday travel rushes as a major Christmas week storm threatened disruptions.",
   "topic": "Christmas week storm holiday travel",
@@ -3443,6 +3443,15 @@
     "outlets": 8,
     "size": 6,
     "what": "New Jersey has officially declared a state of emergency in anticipation of the severe Christmas week storm."
+   },
+   {
+    "at": "2026-12-25T06:06:17+00:00",
+    "headline": "Winter storm disrupts holiday travel across U.S. with snow, heavy rain. Maps show latest forecast.",
+    "kind": "other",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE43bUZieVhwRVJwRmJseGRHLTFDSXlvNW5pVnRoS3RaUndEUFdWcjR0ZEIwRVZSUWp6Rmh6Qjdib3RraFRHNWx1TXpxT3p1NHlucE8yVTJYOWxMLUhtbXo0RHkxNEp5WE5YNUJ4RmozLWNJdUZjSkdTSmxybw?oc=5",
+    "outlets": 8,
+    "size": 7,
+    "what": "The FAA issued official ground stops across the Northeast due to the severe Christmas Eve storm, significantly escalating travel disruptions."
    }
   ]
  },
@@ -4323,6 +4332,7 @@
  "delta-msp-taxiway-excursion": {
   "added": "2026-12-24T21:48:34+00:00",
   "aka": [
+   "delta-msp-runway-slide",
    "delta-msp-taxiway-incident",
    "delta-msp-taxiway-slide",
    "delta-plane-msp-taxiway-incident",
@@ -6461,7 +6471,7 @@
   "last_check": "2026-12-25T02:41:53+00:00",
   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNYXRma0ZseXJYMVRPSWdzTnc2QzduQXdHT1V0VUwyVmQyODYyRllGVGZ4VHlLSU02SGlOdVN5OHYxTXl6N0J0T2IxTXc1OUVsWDJRdUhraUV6RTZzZFBsQ0F1dldZb21oMGctcm1JTkg5MXYzcTNhcVFIMHdCSEdza3BGVXpCR3Z0d3U2aURXRDhIV0VlSGFyaURNbXZsSmVWMkFGam00NNIBrAFBVV95cUxOdlljSS1IbWZIRzZqNGc5S1VTLTNidFNtT0FLUi04dnBGd1NRU1BEcFhYSUtGTDF1d2V0cEdpUFhlNzd1QmE4YUFtMS1kdWQ3RFhPQzhsTEtzNjV2aTJBa0pydzNDQVNoSlJxZnRnWUs4WWQxSExSRWktUDdXUGNXS3RQNVJ2LWt6UUlOMVdFbTd5eWdsajZIVlB0Z2FTWkdyYWo0aDgwaWdWRTFX?oc=5",
   "niche": "WEATHER",
-  "one_line": "Gov. Kemp declared a state of emergency in Georgia after over 10 inches of rain caused widespread flooding and water rescues.",
+  "one_line": "Governor Kemp declared a state of emergency in Georgia after heavy rainfall caused significant flooding and water rescues.",
   "topic": "Georgia flooding emergency",
   "waves": []
  },
@@ -6834,7 +6844,7 @@
  "holiday-travel-storm": {
   "added": "2026-12-23T18:17:28+00:00",
   "first": "2026-12-22T18:22:53+00:00",
-  "last_check": "2026-12-23T18:17:28+00:00",
+  "last_check": "2026-12-25T06:06:17+00:00",
   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSGhDYmF0TmtfV2NGOUxQMDdRenp6cVVONUFEUVZLX1kzak53b3R2UG93WWFfdm5sX19TbzAxY3FtMDR6VE9raENTbmlIXzJQM0tFWU5PMnpuTWRXbHctdzBnZ05Wdk1NckpBSWFDTHJieEE2UHRjMjJfRUVEYnQ3SG93blRyUExfMW9YV3lDSTBIdXA0RGhSb2pvUTV5YmUyVlhYdk1JQzNuRUY1VjNXUERqVUE?oc=5",
   "niche": "WEATHER",
   "one_line": "",
@@ -7112,7 +7122,7 @@
  "i64-afton-mountain-rockslide": {
   "added": "2026-12-18T13:35:33+00:00",
   "first": "2026-12-17T15:32:48+00:00",
-  "last_check": "2026-12-23T18:17:28+00:00",
+  "last_check": "2026-12-25T06:06:17+00:00",
   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOOEJvOTgyQ3p3N0RHODlrQV92UXFKRUpfbk9Oay16Vk00OU1sRHk4Q2RzMF9xaDRrOFlibzl1X1JSdGxkZC1ybldSRlVtNzFaaVZDenRzTG96MzhZZjF4ajVuTC0taDQ2MzdDVEROc0lMOWdtcVJJQ0Mta1BucVRLUFoxSk03ODZMVkNIX0lWZHNwalU2R2pSNTRCMXJtTlBRUC1MUVZUb01iSTluQmx5ZXhPOXhjd284eUpZa3Q3VHc5V05BVTZv?oc=5",
   "next": "Interstate reopening schedule",
   "next_date": "2026-12-25",
@@ -8583,11 +8593,11 @@
   ],
   "first": "2026-12-23T15:02:42+00:00",
   "last_check": "2026-12-24T21:48:34+00:00",
-  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNN1ljaHhDaEp1Zk5HOVhZT3NzTjRwWEJuZjR5dlloM1dsQlM3cUZrdWFCRXF2UnA4TjJkbERvNlBYaVU4RGR4OFN6V29VQTB0dkZfb2hlMFJFU3pvdHo1YkxfTUxHMVZKS0RmeUNDcHg2M1hUbDFRQjlqWHRhRHA2dEQ2b2d5YmN2aHA0cWEwOE1hY0JydE9sQWd3RHNETGhVS3FKZnlES1htSkthY3loT0NsaHhiX0x1Y0tVVEd3?oc=5",
-  "next": "NTSB preliminary report",
+  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRDNnNWRwN1NuMzNyTm9ibkNpMGZqanNwUXp4SUFUUmtMczFkUG9VMGxBeEl5UzhZY0F2a0xwbFlEanE4MDFMcE9yWlpLMVg2X2FXZ2lIMXg0OE5WSXBLdU82eGp3NThvQ2JRUlFfcFZjLVVjX2llN19EZWdid0czTzJxc3RQOERWSjVUOHctUzFLMTFuQkJz?oc=5",
+  "next": "OSHA investigation report",
   "next_date": "2027-01-25",
   "niche": "ENG",
-  "one_line": "A warehouse collapse in Laredo, Texas, has resulted in the deaths of 3 people.",
+  "one_line": "Three workers were killed and three injured when a warehouse under construction near Laredo, Texas, collapsed.",
   "topic": "Laredo warehouse collapse",
   "waves": [
    {
@@ -11061,7 +11071,7 @@
  "nantucket-ocean-air-ambulance-crash": {
   "added": "2026-12-21T17:55:04+00:00",
   "first": "2026-12-20T18:18:12+00:00",
-  "last_check": "2026-12-23T18:17:28+00:00",
+  "last_check": "2026-12-25T06:06:17+00:00",
   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBIWkItbG4zUk9iZ2J4dmJWZjF5RXM2VlRFS1RWcFZSWHVjRzd6UWVfMzNjdFU5VjBDWFZZdkhMWjF6azlkVkVhYUF5V2FNdDZMbGNRd1A0ZEY4VVdxbHAxZUtGR0xtbGNtcUpqRS0xWQ?oc=5",
   "next": "TSB preliminary report",
   "next_date": "2027-01-21",
@@ -11296,12 +11306,12 @@
   ],
   "first": "2026-12-23T15:25:30+00:00",
   "last_check": "2026-12-24T04:14:07+00:00",
-  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdlFMWFdfTEd6V19vY2t5M004YVhIeEhJUHlTSWZ0VWVhM1B0QWJvdkZUU0FHX1pybE9wVW5USE8ySGpsN0Z4VDJhQTJ0ZE5MZnM2aW1oa240M2JCbFhHbnk2U19uMUVyanNyUy1YcW4wMEt5QnpXQmpkSU8xNTRpaEZwVkhORU5wWkwtZFRsNE9wTGN0dUE2bjk2bktwRlJhakZ5NFVWNWJCZUVRV2RGVXphNA?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZlk5QnY5NEFlSzdKMG1HaGluR3JVRFByMXppLXNZOWM1eTdrSmFqYjFjMGM3QkFCNTlzVHJRSVpoeGRUem1NVDd2dTJZV1Z0cTczTzUtQnotRXNYREVPcXdSd2tpRWRGRnRkMHhjQU5XNVMtVWwtbjFlMzg0WjdoQ0t2dHJjbnFjWVRxMnAzREJITGJkTWIxckU4UzRMN3BmUGlzYm9wM2ZwTllQUVhUQmVpUXZRM21kR1hKTFJTeXZCX2lkRjJaRlNKQnU?oc=5",
   "next": "storm damage assessment",
   "next_date": "2026-12-26",
   "niche": "WEATHER",
-  "one_line": "New Jersey officials declared a state of emergency in anticipation of a severe Christmas Eve storm.",
-  "topic": "New Jersey storm",
+  "one_line": "New Jersey declared a state of emergency as a Christmas Eve storm brought flooding to the region.",
+  "topic": "New Jersey storm emergency",
   "waves": []
  },
  "nj-state-of-emergency-storm": {
@@ -12037,7 +12047,7 @@
  "our-bayesian": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2024-08-19T00:00:00+00:00",
-  "last_check": "2026-12-24T23:46:09+00:00",
+  "last_check": "2026-12-25T06:06:17+00:00",
   "niche": "BOAT",
   "one_line": "superyacht Bayesian sank off Porticello Sicily, 7 dead, MAIB and Italian probe",
   "ours": true,
@@ -12057,7 +12067,7 @@
  "our-carlin-tunnel": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-12-10T00:00:00+00:00",
-  "last_check": "2026-12-24T23:46:09+00:00",
+  "last_check": "2026-12-25T06:06:17+00:00",
   "next": "Official cause determination and final investigation report",
   "next_date": "2027-01-15",
   "niche": "ENG",
@@ -12118,7 +12128,7 @@
  "our-flatbush-collapse": {
   "added": "2026-12-22T14:37:41+00:00",
   "first": "2026-11-11T00:00:00+00:00",
-  "last_check": "2026-12-24T23:46:09+00:00",
+  "last_check": "2026-12-25T06:06:17+00:00",
   "next": "Response from the defendants or updates from the Department of Buildings investigation",
   "next_date": "2027-01-15",
   "niche": "ENG",
@@ -12141,7 +12151,7 @@
  "our-hudson-helicopter": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2025-04-10T00:00:00+00:00",
-  "last_check": "2026-12-24T23:46:09+00:00",
+  "last_check": "2026-12-25T06:06:17+00:00",
   "next": "Final safety recommendations for tour operators",
   "next_date": "2027-02-01",
   "niche": "FLIGHT",
@@ -12173,7 +12183,7 @@
  "our-i64-afton-rockslide": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-12-15T00:00:00+00:00",
-  "last_check": "2026-12-24T23:46:09+00:00",
+  "last_check": "2026-12-25T06:06:17+00:00",
   "next": "Full reopening of I-64",
   "next_date": "2027-01-15",
   "niche": "ENG",
@@ -17124,6 +17134,9 @@
  },
  "us-airport-ground-stops": {
   "added": "2026-12-24T18:53:25+00:00",
+  "aka": [
+   "christmas-eve-storm-travel-chaos"
+  ],
   "first": "2026-12-24T14:42:35+00:00",
   "last_check": "2026-12-24T18:53:25+00:00",
   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPek9oaXZBbllWbzhkNW1jV2xfUzlsQ2ZSXzIxaERoODNmLTJTcU1JZVVrejN1dEZRNTh3d2xya0g0TF9HanZ3dUkteEt5TFQySEhZV3VpMkZscTBQYUF2dnNNT1o2OWlpdzRzcWlVRkQ1UGFXc2t4UUgxb2Yya0ZmZmhGaWF2cWhDRmNDcmxYV0p2MjZkZWliRFlR?oc=5",
@@ -17424,7 +17437,7 @@
  "us-winter-storm-chaos": {
   "added": "2026-12-23T17:48:07+00:00",
   "first": "2026-12-22T22:43:39+00:00",
-  "last_check": "2026-12-23T17:48:07+00:00",
+  "last_check": "2026-12-25T06:06:17+00:00",
   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPMWZwSEl5Z255dWRobnUzaFo2aW5idU9hc1Z5TjVKazVqaWZLRjZ6SFJvMjJrUm1fV0Q3ZUgweERXMWNjMUExaFVRRk1SLWNHbUh1TUY3YmlmdE1wMV9HMHcyYmlpNVAzQndqM3Jsd3lWcUt2bGZ2VlRwZ0dBY2lGdHNna2xjVkQ3aWJTTGRCbkdCQmQ0Zjl6cjNvanFvTlN6Q1FlenVPSEpLVWozTlFXWUszcTB2R0RmVU1nck5MdU1OTGJpQ0E2dUh3MW5SaW0zMFHSAdcBQVVfeXFMTUI3QlNRZkYzNU9iMDB6MlFKOHdQNEZEa2dQMXJ2OFhuRW56cmlRWFZ3NkV3RzJzNjNKeThPM1Z1NWJTZ05BUTdOeVZNbVFkZWlwWGZNdVZ6aGJTZDVodXdUcjMwZDhXSFVmRDR6SGN0S01WUm5oci1JbjIycG03RWlzTHJ2TEJOYkJJSFYyazItVkxFQURucW9IaC1VSVhQbllRZnI4anI5V1I2R2xNUld3ZHo4a2l4ak0tNWJ1UTNYQUQwb3h3UjJrLTlXMVVIUmxRN0szbFE?oc=5",
   "next": "Restoration of power to affected regions",
   "next_date": "2026-12-25",

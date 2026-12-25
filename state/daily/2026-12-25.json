@@ -1,5 +1,5 @@
 {
- "ai_calls": 89,
+ "ai_calls": 94,
  "alerts": [],
  "blocked": [
   {
@@ -490,6 +490,13 @@
    "score": 60,
    "story": "jindo-tanker-collision",
    "title": "Jindo Ship Collision Unlikely to Cause Large-Scale Oil Spill",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "seoul-ship-collision-spill",
+   "title": "Oil spill follows ship collision off S. Korea's southwestern coast",
    "us": false
   }
  ],

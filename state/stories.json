@@ -8911,40 +8911,6 @@
   "topic": "Ecuador fishers face attacks",
   "us": false
  },
- "eddie-aikau-surf-competition": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -35,
-  "first_seen": "2026-12-18T06:00:13+00:00",
-  "headlines": [
-   "The Eddie: Hawaii's Rare Surf Competition Held Only 11 Times Requires 40-Foot Waves"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-18T06:00:13+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMndRdFZqSUxhaXdudy1QQWJiN0ZRbUI1RTQ4cnQ3ZndSYkF4Y2tfN0tMT0Nxa1kwT284NGlsNHpIQ1JrMWpGaFB2U29HbFJMZnRZa2lsMmkxb2dkYXBXZWx1aGV3Q3RBOG13aUZXUVFIY0xCQjFQOTdSTGFXRnlLblI1RVFMamliM2NJcW8zdGszRlhMeVVj?oc=5",
-   "published": "2026-12-18T01:58:00+00:00",
-   "title": "The Eddie: Hawaii's Rare Surf Competition Held Only 11 Times Requires 40-Foot Waves"
-  },
-  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMndRdFZqSUxhaXdudy1QQWJiN0ZRbUI1RTQ4cnQ3ZndSYkF4Y2tfN0tMT0Nxa1kwT284NGlsNHpIQ1JrMWpGaFB2U29HbFJMZnRZa2lsMmkxb2dkYXBXZWx1aGV3Q3RBOG13aUZXUVFIY0xCQjFQOTdSTGFXRnlLblI1RVFMamliM2NJcW8zdGszRlhMeVVj?oc=5",
-  "names": [],
-  "one_line": "Hawaii's rare surf competition requires 40-foot waves and has only been held 11 times.",
-  "recent": [
-   {
-    "published": "2026-12-18T01:58:00+00:00",
-    "source": "Yahoo Sports",
-    "trade": false
-   }
-  ],
-  "score": 20,
-  "sources": [
-   "Yahoo Sports"
-  ],
-  "title": "The Eddie: Hawaii's Rare Surf Competition Held Only 11 Times Requires 40-Foot Waves",
-  "topic": "The Eddie surf competition",
-  "us": false
- },
  "edison-building-smoke-incident": {
   "alerted": null,
   "big_sent": false,
@@ -17369,42 +17335,6 @@
   "topic": "Merrimac Ferry seasonal closure",
   "us": true
  },
- "meth-seizure-cosmetic-boxes": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-18T06:00:13+00:00",
-  "brk_score": 15,
-  "eff": -40,
-  "first_seen": "2026-12-18T06:00:13+00:00",
-  "headlines": [
-   "Record seizure of 781kg of meth found hidden inside cosmetic gift boxes"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-18T06:00:13+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdzQwMkhfRTFuVXFNeEppWWQ0ek0wTzM5Snhvd28wbkh0ckpzdC1DWHlPZ2R2ZFlfSlQyNUJqRWlRMlB3NWpQUzMwR3k4QlIwTW91M2JKZkNWajJhZjFPQ0EzWU91Q3hEWTZVVFBmTnZGYjEtc0JxVWNncjJQbzlQTDkyaEVUQldhTldKbGVadFFsSGZWV0hGTS1uSkJTRmFQdWZtQldNVzRTVVk?oc=5",
-   "published": "2026-12-17T21:16:16+00:00",
-   "title": "Record seizure of 781kg of meth found hidden inside cosmetic gift boxes"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdzQwMkhfRTFuVXFNeEppWWQ0ek0wTzM5Snhvd28wbkh0ckpzdC1DWHlPZ2R2ZFlfSlQyNUJqRWlRMlB3NWpQUzMwR3k4QlIwTW91M2JKZkNWajJhZjFPQ0EzWU91Q3hEWTZVVFBmTnZGYjEtc0JxVWNncjJQbzlQTDkyaEVUQldhTldKbGVadFFsSGZWV0hGTS1uSkJTRmFQdWZtQldNVzRTVVk?oc=5",
-  "names": [],
-  "one_line": "Authorities make a record seizure of 781 kilograms of methamphetamine hidden inside cosmetic gift boxes.",
-  "recent": [
-   {
-    "published": "2026-12-17T21:16:16+00:00",
-    "source": "Stuff",
-    "trade": false
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "Stuff"
-  ],
-  "title": "Record seizure of 781kg of meth found hidden inside cosmetic gift boxes",
-  "topic": "Record methamphetamine seizure",
-  "us": false
- },
  "mexican-navy-smuggling-seizure": {
   "alerted": null,
   "big_sent": false,
@@ -24872,7 +24802,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-25T03:30:29+00:00",
+  "brk_at": "2026-12-25T06:06:17+00:00",
   "brk_score": 65,
   "checked_old": null,
   "first_seen": "2026-12-24T23:07:01+00:00",
@@ -24881,14 +24811,15 @@
    "Two cargo ships carrying 35 crew members collide; no casualties reported",
    "2 tankers collide off S. Korea's southwestern coast, causing oil spill",
    "Two tankers collide off South Korea's southwestern coast, causing oil spill",
-   "Two tankers collide off S. Korean coast, spill fuel"
+   "Two tankers collide off S. Korean coast, spill fuel",
+   "Oil spill follows ship collision off S. Korea's southwestern coast"
   ],
   "hot": null,
-  "last_seen": "2026-12-25T03:30:29+00:00",
+  "last_seen": "2026-12-25T06:06:17+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdUFoUGJreVRrR3dwa2Z6Q1JnbkJDbm4zTHdtNHhiWHZLWWp1WGZ2RTlVWlROMFFaVTZMLVRvWHFtWWZ2WnpUN2tKTWVRams3blZERGg0RWlqQVBUX1dKbVh0RE5EU05keWF6dlBDVHMzNTBEdU16UmdMUGlUVG9XS2tZcXZ2YzJDQlNJMXY2QURkd2IwUE9haUhXVQ?oc=5",
-   "published": "2026-12-25T03:18:00+00:00",
-   "title": "Two tankers collide off S. Korean coast, spill fuel"
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbm5RUVBLeHZZRWhSTzdZelN1azdFYWdsRFRtLUxOYnlXb183LU9BQnNVS0wtczFaMVlsSjVENnBIX08tcjN4clRFNXQ3WUNpeWN2VlkxMWgtRWxLNkF2NGx6a0VqdFItYkJJeXBwSzBBeExfa09KZTdjenhUeXhvMlpzcWZZdjVRNlFfQXBVell1bTBhckowUnpPSGpBQnh6MXFOYmxHMA?oc=5",
+   "published": "2026-12-25T06:00:00+00:00",
+   "title": "Oil spill follows ship collision off S. Korea's southwestern coast"
   },
   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQaWEyV0xRX2k0NUpnS3c1VmhqT3dNWlV3dzNHc2p0SEN2MUhLSkh5a21xOF9EdTZHdVl1OFdhNjBzbENHYkZuY1FyUHA0SFF0RlRtMTllcWV3anA4YTB4QTZ4bkpjb2drUTR2Q0VoNnJyUndPR3JURHlXYkFoVHduSWNBU3lka1A2WmhqaVdvRTNsOGJHSEptMzlPNVBndGNnWnc?oc=5",
   "names": [],
@@ -24918,6 +24849,11 @@
     "published": "2026-12-25T03:18:00+00:00",
     "source": "Breakingthenews.net",
     "trade": false
+   },
+   {
+    "published": "2026-12-25T06:00:00+00:00",
+    "source": "Azərtac",
+    "trade": false
    }
   ],
   "score": 65,
@@ -24926,7 +24862,8 @@
    "재경일보",
    "Yonhap News Agency",
    "The Korea Herald",
-   "Breakingthenews.net"
+   "Breakingthenews.net",
+   "Azərtac"
   ],
   "title": "Lee Orders All-Out Effort to Contain Oil Spill After Ship Collision",
   "topic": "Ship collision oil spill",
