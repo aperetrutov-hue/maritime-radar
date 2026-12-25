@@ -1,5 +1,5 @@
 {
- "ai_calls": 130,
+ "ai_calls": 135,
  "alerts": [],
  "blocked": [
   {
@@ -703,6 +703,13 @@
    "score": 75,
    "story": "seoul-ship-collision-spill",
    "title": "South Korea battles oil spill after tankers collide",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "jindo-tanker-collision",
+   "title": "Two Cargo Ships Collide off Jindo, Spilling Bunker C Fuel Oil",
    "us": false
   }
  ],

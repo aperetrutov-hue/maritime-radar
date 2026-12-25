@@ -13717,21 +13717,21 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-25T09:11:15+00:00",
+  "brk_at": "2026-12-25T10:29:40+00:00",
   "brk_score": 85,
   "checked_old": null,
   "eff": 85,
   "first_seen": "2026-12-24T22:37:30+00:00",
   "headlines": [
-   "Tanker Collision Off Jindo Spills Fuel as Rough Seas Hamper Cleanup: how 15 outlets split",
    "Large Cargo Ships Collide Near Jindo, Causing Oil Spill",
    "Two tankers collide off South Korea, spilling an estimated 24 tonnes of fuel oil",
    "Ship collision off Jindo coast; authorities assess bunker C oil spill and damage to fish farms",
    "[Photo] Cargo Ship Collision Off Jindo... Oil Spill",
-   "Vessel collision off Jindo coast; bunker-C oil slick spreads 500–600m"
+   "Vessel collision off Jindo coast; bunker-C oil slick spreads 500–600m",
+   "Two Cargo Ships Collide off Jindo, Spilling Bunker C Fuel Oil"
   ],
   "hot": "jindo-tanker-collision",
-  "last_seen": "2026-12-25T09:11:15+00:00",
+  "last_seen": "2026-12-25T10:29:40+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Nd1pyTjRlb2F6bWlBTmhpb3ZxN3Z6aGhDa2tjMEJYUm8yQ01rZnB5b1Bua0ZQUXo4dFBldEJnVUNOb1IwajZhWFJuVmxVN0t5SFhUWjg3M2E1ZEVfaWppeDZn?oc=5",
    "published": "2026-12-25T09:00:10+00:00",
@@ -13741,11 +13741,6 @@
   "names": [],
   "one_line": "Two vessels collided off Jindo on Christmas morning, sparking concerns over a potential oil spill.",
   "recent": [
-   {
-    "published": "2026-12-25T04:32:31+00:00",
-    "source": "Goa Chronicle",
-    "trade": false
-   },
    {
     "published": "2026-12-25T04:33:49+00:00",
     "source": "Ratopati",
@@ -13839,6 +13834,11 @@
    {
     "published": "2026-12-25T09:00:10+00:00",
     "source": "재경일보",
+    "trade": false
+   },
+   {
+    "published": "2026-12-25T04:38:13+00:00",
+    "source": "국민일보",
     "trade": false
    }
   ],
@@ -20093,36 +20093,6 @@
   ],
   "title": "St. Kitts welcomes 12,060 cruise passengers as four ships dock at Port Zante",
   "topic": "Pacific coast travel",
-  "us": true
- },
- "pacific-princess-final-voyage": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -19,
-  "first_seen": "2026-12-18T10:10:52+00:00",
-  "headlines": [
-   "'The Love Boat' Star Gavin MacLeod Sailed The Real Pacific Princess For Years, And Its Last Voyage Ended In A Turkish Scrapyard"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-18T10:10:52+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE15clUyd1h3QVpLSEUxc3hQalhvTmtUaEFRQUxPaHR3R2VOWV8xRzFhOG5iQ2Z5TGV3RXJBOU05Ql9sR1NIa1poTENZbzdjV1lmcDdONVZMMkZGQlBONjlCRGhB?oc=5",
-   "published": "2026-12-17T19:02:40+00:00",
-   "title": "'The Love Boat' Star Gavin MacLeod Sailed The Real Pacific Princess For Years, And Its Last Voyage Ended In A Turkish Scrapyard"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE15clUyd1h3QVpLSEUxc3hQalhvTmtUaEFRQUxPaHR3R2VOWV8xRzFhOG5iQ2Z5TGV3RXJBOU05Ql9sR1NIa1poTENZbzdjV1lmcDdONVZMMkZGQlBONjlCRGhB?oc=5",
-  "names": [
-   "Gavin MacLeod"
-  ],
-  "one_line": "A retrospective look at the real Pacific Princess cruise ship featured in 'The Love Boat' and its final voyage to a Turkish scrapyard.",
-  "recent": [],
-  "score": 45,
-  "sources": [
-   "DoYouRemember?"
-  ],
-  "title": "'The Love Boat' Star Gavin MacLeod Sailed The Real Pacific Princess For Years, And Its Last Voyage Ended In A Turkish Scrapyard",
-  "topic": "Pacific Princess final voyage",
   "us": true
  },
  "paintsville-kentucky-road-collision": {
