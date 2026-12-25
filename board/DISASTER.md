@@ -1,29 +1,32 @@
-# News board — Fri 25 Dec 02:44 Vilnius
+# News board — Fri 25 Dec 03:13 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## DISASTER
 - **74** 📹 **Hokkaido 7.4 earthquake** — A powerful 7.4 magnitude earthquake struck off the coast of Hokkaido, Japan, triggering megaquake fears.
   - Angle: Japan Earthquake: Megaquake Fears Intensify After 7.4 Tremor · Show: aftermath footage · Next: tsunami advisory updates
-  - 0 outlets · first report 5 h ago · YT best: WION 98K in 5.5h · [news](https://youtu.be/QjpEzU2p1As)
+  - 0 outlets · first report 6 h ago · YT best: WION 98K in 5.5h · [news](https://youtu.be/QjpEzU2p1As)
+- **68** 📹 **Japan 7.4 earthquake** — A powerful 7.4 magnitude earthquake struck off the coast of Hokkaido, Japan, sparking fears of further seismic activity.
+  - Angle: Megaquake fears after 7.4 tremor hits Japan · Show: shaking footage
+  - 0 outlets · first report 6 h ago · YT best: WION 100K in 6.4h · [news](https://youtu.be/QjpEzU2p1As)
 - **66** 🇺🇸 📹 **Buna tornado recovery** — The community of Buna, Texas is rallying to support families affected by a deadly EF3 tornado just before Christmas.
   - Angle: Buna community rallies after deadly EF3 tornado · Show: tornado damage
   - 3 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMi_AFBVV95cUxOSXB4UXJLUGp1bVRpdmJKajljWXBlN19kcl93dGoyaWhaWjBrTFYzVGtDY0ZFZ0hZeHVCVTdSRzREbTJYenhBMEhRV0MzMG13cFdSWXk2TjNNaEJHREJydFFzVjBCZnBGNXFqcHBoSkFiaDJrM0tnRUhqMkRuU3FaSHR4UFptWVBZMUdyc2Q5M0V5a213Y1hxZmV3Q1VyeXhfNUd2a09tbENEb2lyaG5ZZk9sMmVieHlKZWwyeGpHeVE1ekdmbWUyd25TTFhTWTlFRXN6dV9KSFV0dXNtS2h2Y2FXbTM1V0lQdVJ5RGtxY0dZTW44bXJaZ19yRlE?oc=5)
 - **66** 🇺🇸 📹 **Texas tornado survivor** — An 82-year-old survived after an EF3 tornado hurled their mobile home across a Texas yard.
   - Angle: 82-year-old survives after EF3 tornado destroys home · Show: aftermath footage
-  - 7 outlets · first report 8 h ago · YT best: KHOU 11 10K in 7.4h · [news](https://news.google.com/rss/articles/CBMingJBVV95cUxQVEZmbFBGN3hwNFpiS3NyZkJIQlNYWTlRVlNoa2RWREh0SXAzYWYxd3AzWmpkbzduMTFRVEViTFJ6OVBSYzZweC1kelhQdkRUTlJVbnd4Snc5OV84a1JoUXNRR0tYc2p1REo4b19RTVlJSTd5NFZXUnNlNVRYbkp2d2xubU43MWp0c1V3VmFQWTNRQUh0TzhfYm93Ym10VlQxcFRSRGtjQnVYWGVPMGNucVVDMmZwam9ubVZVSmdPOW44MDF2Ul9tTEo0ZjNFVGVPN2dhVzFoRkpydXNnX25jaDNFSXRnZk42dXJ4MEE4Q18tV2ZrR29TLS1VeVBWNFA1TWdTaU5DTUd2a3NaMUI5RFM1TUNQR1RNYjlYeXdB?oc=5)
-- **64** 🎥 **Bolivian gold mine rescue** — Twenty-six miners were rescued alive after being trapped for two days by flash flooding in a Bolivian gold mine, with one death confirmed.
-  - Angle: 26 miners rescued alive from flooded gold mine in Bolivia · Show: miners emerging
-  - 7 outlets · first report 20 h ago · [news](https://news.google.com/rss/articles/CBMieEFVX3lxTE9qYmlIMzJmR05NeUY2eXVETzIwNXFPSGMyMW8xZGxaMFJZa25aVXljQjF6TEd5dXQ5S1FrNi1wQ3dXME1MVHllbU5zWF9YSy1nU1hMUlVKcjhQS21wcnNnQzFnTFNBVEZkWXltZkxiV004d0NSNUllRA?oc=5)
+  - 7 outlets · first report 9 h ago · YT best: KHOU 11 10K in 7.4h · [news](https://news.google.com/rss/articles/CBMingJBVV95cUxQVEZmbFBGN3hwNFpiS3NyZkJIQlNYWTlRVlNoa2RWREh0SXAzYWYxd3AzWmpkbzduMTFRVEViTFJ6OVBSYzZweC1kelhQdkRUTlJVbnd4Snc5OV84a1JoUXNRR0tYc2p1REo4b19RTVlJSTd5NFZXUnNlNVRYbkp2d2xubU43MWp0c1V3VmFQWTNRQUh0TzhfYm93Ym10VlQxcFRSRGtjQnVYWGVPMGNucVVDMmZwam9ubVZVSmdPOW44MDF2Ul9tTEo0ZjNFVGVPN2dhVzFoRkpydXNnX25jaDNFSXRnZk42dXJ4MEE4Q18tV2ZrR29TLS1VeVBWNFA1TWdTaU5DTUd2a3NaMUI5RFM1TUNQR1RNYjlYeXdB?oc=5)
+- **64** 🎥 **Bolivia gold mine rescue** — 26 miners were rescued alive after being trapped for nearly two days in a Bolivia gold mine.
+  - Angle: 26 miners rescued alive after 2 days trapped in Bolivia gold mine · Show: miners exiting
+  - 7 outlets · first report 21 h ago · [news](https://news.google.com/rss/articles/CBMieEFVX3lxTE9qYmlIMzJmR05NeUY2eXVETzIwNXFPSGMyMW8xZGxaMFJZa25aVXljQjF6TEd5dXQ5S1FrNi1wQ3dXME1MVHllbU5zWF9YSy1nU1hMUlVKcjhQS21wcnNnQzFnTFNBVEZkWXltZkxiV004d0NSNUllRA?oc=5)
 - **64** 📹 **Peru mudslide disaster** — At least 54 people are dead and 60 are missing following a massive mudslide in southern Peru.
   - Angle: Death toll hits 54 in devastating Peru mudslide · Show: aerial mudslide footage · Next: recovery of missing persons
-  - 43 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPb2V3bTk5RDBXOXZXOWR2b1Vxc2dXb25pRUs2SmFqbGRuTXVKbFlaSktxOUdZS1BfLWJwTkJTOWJ2VlFUOEVhelB6Vk1ZZnZHZENDU1FncDlaU2JNcDdINU93d1JrMGw2U283T1hJb1QxV2NRaVd4ZTYwYUNfMWJFZHZaXzlRdDJ5SEc5SVRtNFdmMnZJTnNaUGlCQTVFa0htZEk4Y1NZMFItWmlXbEN5THNySnBPYWV2?oc=5)
+  - 43 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPb2V3bTk5RDBXOXZXOWR2b1Vxc2dXb25pRUs2SmFqbGRuTXVKbFlaSktxOUdZS1BfLWJwTkJTOWJ2VlFUOEVhelB6Vk1ZZnZHZENDU1FncDlaU2JNcDdINU93d1JrMGw2U283T1hJb1QxV2NRaVd4ZTYwYUNfMWJFZHZaXzlRdDJ5SEc5SVRtNFdmMnZJTnNaUGlCQTVFa0htZEk4Y1NZMFItWmlXbEN5THNySnBPYWV2?oc=5)
 - **60** 🇺🇸 📹 **Georgia flooding emergency** — Governor Kemp has declared a state of emergency for Georgia counties impacted by severe flooding.
   - Angle: Governor Kemp declares state of emergency as South Georgia floods · Show: aerial flood footage
-  - 5 outlets · first report 3 h ago · [news](https://news.google.com/rss/articles/CBMinAFBVV95cUxQdVdURzQwTURiM3lHMmR4VTI0TTVBb1Q1S05keW93NGMyTVRvdkN6SGVITk5SMlMyREtvUElKNVhlX1Vzd2pTemVEcmI3a1Z3bmQ5em5jX2RFQ0oxWE1acGlNRGVLYjBtQmkwUm1OdVFfTzdyYnh2Nm5ZWEkyLXZIemFfT3lmQWswOGJWNTl0dHFJMVlIcWZ6c1dGMlI?oc=5)
+  - 5 outlets · first report 4 h ago · [news](https://news.google.com/rss/articles/CBMinAFBVV95cUxQdVdURzQwTURiM3lHMmR4VTI0TTVBb1Q1S05keW93NGMyTVRvdkN6SGVITk5SMlMyREtvUElKNVhlX1Vzd2pTemVEcmI3a1Z3bmQ5em5jX2RFQ0oxWE1acGlNRGVLYjBtQmkwUm1OdVFfTzdyYnh2Nm5ZWEkyLXZIemFfT3lmQWswOGJWNTl0dHFJMVlIcWZ6c1dGMlI?oc=5)
 - **60** 📹 **Peru landslide disaster** — The death toll from a massive landslide in southern Peru has risen to 54, with 60 people still missing.
   - Angle: Peru Landslide Death Toll Hits 54 With Dozens Still Missing · Show: landslide aftermath · Next: recovery operations update
-  - 36 outlets · first report 40 h ago · [news](https://news.google.com/rss/articles/CBMirwFBVV95cUxNZ2ZGUUZNNlM0ZVFfSVJmU1U1UkkzTWQzTi1mVElMb3U1c0p2Mzd1M1ZVcGFnbEJxdm5VMEtFMVpsNnZMR1dQdlNNR0xaMWhyMGZDWFRpTmY5RzdxbHVPczNsdERyUW1sZWZCN1pmV2Z4cEphSFdiVzFaN3VMVTlkSzgwWjFlUDR0SC1YdDFOVzFUYjkxdEFCUmROOGZHaThQQzVxZ29pNmNobl8zMnVj?oc=5)
+  - 36 outlets · first report 41 h ago · [news](https://news.google.com/rss/articles/CBMirwFBVV95cUxNZ2ZGUUZNNlM0ZVFfSVJmU1U1UkkzTWQzTi1mVElMb3U1c0p2Mzd1M1ZVcGFnbEJxdm5VMEtFMVpsNnZMR1dQdlNNR0xaMWhyMGZDWFRpTmY5RzdxbHVPczNsdERyUW1sZWZCN1pmV2Z4cEphSFdiVzFaN3VMVTlkSzgwWjFlUDR0SC1YdDFOVzFUYjkxdEFCUmROOGZHaThQQzVxZ29pNmNobl8zMnVj?oc=5)
 - **58** 📹 **Rocky Mountain avalanche warning** — A special public avalanche warning has been issued for the interior regions of British Columbia and Western Alberta due to dangerous conditions.
   - Angle: Special avalanche warning issued for BC and Alberta mountains · Show: avalanche terrain
   - 17 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMidEFVX3lxTE1qWkotb2lsd01XZnNWaEc1YWJnMVl5UzFNS1RxdHhLT2NFVjYzZlZuaUVUWHFyUnpjeTVheEFadUxQazVmQjdfWG9WS0FwbTdhTUdvM3ZLWVlwaGJvbUhjdlB1bEc5V01zU1lkd0ZFMDlVSjNN?oc=5)
@@ -41,19 +44,19 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 15 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMidEFVX3lxTE1qWkotb2lsd01XZnNWaEc1YWJnMVl5UzFNS1RxdHhLT2NFVjYzZlZuaUVUWHFyUnpjeTVheEFadUxQazVmQjdfWG9WS0FwbTdhTUdvM3ZLWVlwaGJvbUhjdlB1bEc5V01zU1lkd0ZFMDlVSjNN?oc=5)
 - **53** 🎥 **Bolivia gold mine flood** — At least 26 miners were rescued after being trapped by floodwaters in a gold mine in Bolivia, with one confirmed death.
   - Angle: 26 miners rescued after flood traps them in Bolivian gold mine · Show: rescue operation · Next: rescue operation update
-  - 9 outlets · first report 37 h ago · [news](https://news.google.com/rss/articles/CBMieEFVX3lxTE9qYmlIMzJmR05NeUY2eXVETzIwNXFPSGMyMW8xZGxaMFJZa25aVXljQjF6TEd5dXQ5S1FrNi1wQ3dXME1MVHllbU5zWF9YSy1nU1hMUlVKcjhQS21wcnNnQzFnTFNBVEZkWXltZkxiV004d0NSNUllRA?oc=5)
+  - 9 outlets · first report 38 h ago · [news](https://news.google.com/rss/articles/CBMieEFVX3lxTE9qYmlIMzJmR05NeUY2eXVETzIwNXFPSGMyMW8xZGxaMFJZa25aVXljQjF6TEd5dXQ5S1FrNi1wQ3dXME1MVHllbU5zWF9YSy1nU1hMUlVKcjhQS21wcnNnQzFnTFNBVEZkWXltZkxiV004d0NSNUllRA?oc=5)
 - **52** 📹 **BC and Alberta avalanche warning** — A special public avalanche warning has been issued for the BC Interior and Western Alberta backcountry.
   - Angle: Special avalanche warning issued for BC and Alberta · Show: avalanche terrain
   - 11 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQYk1ieGxSRVhjZjJkaGhoeXAtR0RxN1p0STdCbXh6TFI2RGF1Rkd0VEZlcHozY3VBY3ZWaVFkSDZCMVhDWTVCQjlJR2JlaEF6eXlGblZ1Vlg2dUROSmJvX0tHbEs1WTRUZ0daOWN2NlVtVnRNVkY1a3dLUl96WkFmaFdUOW45UFB1?oc=5)
-- **52** 📹 **Kinshasa flooding disaster** — At least 115 people have been killed following days of severe flooding in Kinshasa, Democratic Republic of Congo.
-  - Angle: 115 Dead in Kinshasa Floods: Capital Devastated · Show: flood aftermath
-  - 14 outlets · first report 6 h ago · [news](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPLTUtTW5pNXNrQWdCX0xsSTRJNkxZaGRKQ19tOEl3TnU1alVtZ1Zod3NiOWRNSTRYOWU3am9mMExheXhqV3pZcHJKZlktSjh2dkg4czYyWlA4NjFxbklzczItaExvaUtXQVRtOW40VV9mc1A5SnJjMF9lZ2QwRV9rS01WWnJuWWNITXp6eURfMGItajhOdHZjTXF6RVNUdk44UkdkS0s5ZVU4d2xuWjZrcGxTdmRJb1A4WDV5T3otVjZSVGZEOTBnWmRheDJtalhUb1RmbEJvcw?oc=5)
 - **52** 📹 **Congo flooding disaster** — At least 115 people have been killed by severe flooding in Kinshasa, Democratic Republic of Congo.
   - Angle: At least 115 dead in Kinshasa flooding · Show: flooded streets
-  - 22 outlets · first report 19 h ago · [news](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPLTUtTW5pNXNrQWdCX0xsSTRJNkxZaGRKQ19tOEl3TnU1alVtZ1Zod3NiOWRNSTRYOWU3am9mMExheXhqV3pZcHJKZlktSjh2dkg4czYyWlA4NjFxbklzczItaExvaUtXQVRtOW40VV9mc1A5SnJjMF9lZ2QwRV9rS01WWnJuWWNITXp6eURfMGItajhOdHZjTXF6RVNUdk44UkdkS0s5ZVU4d2xuWjZrcGxTdmRJb1A4WDV5T3otVjZSVGZEOTBnWmRheDJtalhUb1RmbEJvcw?oc=5)
+  - 22 outlets · first report 20 h ago · [news](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPLTUtTW5pNXNrQWdCX0xsSTRJNkxZaGRKQ19tOEl3TnU1alVtZ1Zod3NiOWRNSTRYOWU3am9mMExheXhqV3pZcHJKZlktSjh2dkg4czYyWlA4NjFxbklzczItaExvaUtXQVRtOW40VV9mc1A5SnJjMF9lZ2QwRV9rS01WWnJuWWNITXp6eURfMGItajhOdHZjTXF6RVNUdk44UkdkS0s5ZVU4d2xuWjZrcGxTdmRJb1A4WDV5T3otVjZSVGZEOTBnWmRheDJtalhUb1RmbEJvcw?oc=5)
+- **52** 📹 **Kinshasa flooding disaster** — At least 115 people have been killed following days of severe flooding in Kinshasa, Democratic Republic of Congo.
+  - Angle: 115 Dead in Kinshasa Floods: Capital Devastated · Show: flood aftermath
+  - 14 outlets · first report 7 h ago · [news](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPLTUtTW5pNXNrQWdCX0xsSTRJNkxZaGRKQ19tOEl3TnU1alVtZ1Zod3NiOWRNSTRYOWU3am9mMExheXhqV3pZcHJKZlktSjh2dkg4czYyWlA4NjFxbklzczItaExvaUtXQVRtOW40VV9mc1A5SnJjMF9lZ2QwRV9rS01WWnJuWWNITXp6eURfMGItajhOdHZjTXF6RVNUdk44UkdkS0s5ZVU4d2xuWjZrcGxTdmRJb1A4WDV5T3otVjZSVGZEOTBnWmRheDJtalhUb1RmbEJvcw?oc=5)
 - **48** 📹 **Bolivian gold mine flooding** — At least 25 miners have been rescued from a flooded gold mine in Bolivia, while 34 others remain trapped.
   - Angle: At least 25 miners rescued from flooded Bolivian gold mine, 34 remain trapped · Show: flooded mine site · Next: rescue operation updates
-  - 2 outlets · first report 32 h ago · [news](https://news.google.com/rss/articles/CBMihAFBVV95cUxPazVIa3JtSC1XZ0NUanM3dEtsQmZWdGVuLUZDUXYxLUNpb3k1RkVvTUhtWDVUd0psV0pDM2VnN1pjQ3pOWWdTZVFneWp3ZmpfekRsVmhRRkNYcUM3UjNIaXhkM1FfRXNFVUR1NmdLQ0NadXcxWDl4TS13bkdWaG9MbmVZU3A?oc=5)
+  - 2 outlets · first report 33 h ago · [news](https://news.google.com/rss/articles/CBMihAFBVV95cUxPazVIa3JtSC1XZ0NUanM3dEtsQmZWdGVuLUZDUXYxLUNpb3k1RkVvTUhtWDVUd0psV0pDM2VnN1pjQ3pOWWdTZVFneWp3ZmpfekRsVmhRRkNYcUM3UjNIaXhkM1FfRXNFVUR1NmdLQ0NadXcxWDl4TS13bkdWaG9MbmVZU3A?oc=5)
 - **48** 📹 **Serbia munitions factory blast** — A new Prime Minister has been appointed in Serbia to investigate a deadly munitions factory explosion.
   - Angle: Serbia's student movement picks new PM after deadly munitions blast · Show: factory aftermath · Next: investigation report
   - 2 outlets · first report 39 h ago · [news](https://news.google.com/rss/articles/CBMimwFBVV95cUxOdHVicURzakxFR09SdUlpU1VUVUlNdmtpb19wX1dCMjJaVGRwNk1sUzllQnVjeWZ3ZXpLWUZUb1prSkFHOHE2V1hnOTZkam1EdE4zTGliZG4tSjVwNHdPZUY0VUo2RWVPOTBZSWxFTXpFTDlSd2xickl2bkZkVDAxZjNhM1lTWWZYdzdLSjBqS25HSWlMaGh3SFkyWQ?oc=5)
@@ -62,7 +65,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 3 outlets · first report 30 h ago · [news](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQUVFFN0RJQXhab0h2MjJGX3dWS2IweWRwUV9TOTVYUnBOanMySjVydGFyVVVlbGtKdnJsUDM5VlZmemptMGcwelRvejQ2Q3JNUFBaZDFzVTFJcmFnamM0ZGRPMEZ3dTJrRHFWempJS2dXNDBrendiNy1wQU9QbG1tMFJTMWtqQzhtSHlGWE1JZGxEbkhaZ081ajhqTGNJOXhlUV9sSHZwNzhDUUdVVmJtQ3JfOEVHZkgtekZJRERrT1JxQmo5QVRXTVhRRV9TLU40Vy1MRjBXZ9IB1wFBVV95cUxQUVFFN0RJQXhab0h2MjJGX3dWS2IweWRwUV9TOTVYUnBOanMySjVydGFyVVVlbGtKdnJsUDM5VlZmemptMGcwelRvejQ2Q3JNUFBaZDFzVTFJcmFnamM0ZGRPMEZ3dTJrRHFWempJS2dXNDBrendiNy1wQU9QbG1tMFJTMWtqQzhtSHlGWE1JZGxEbkhaZ081ajhqTGNJOXhlUV9sSHZwNzhDUUdVVmJtQ3JfOEVHZkgtekZJRERrT1JxQmo5QVRXTVhRRV9TLU40Vy1MRjBXZw?oc=5)
 - **47** **Bangladesh 5.1 earthquake** — A 5.1 magnitude earthquake struck Bangladesh, with tremors felt across Assam and Meghalaya.
   - Angle: 5.1 Magnitude Earthquake Hits Bangladesh, Tremors Felt Across Assam · Show: seismic maps
-  - 17 outlets · first report 18 h ago · [news](https://news.google.com/rss/articles/CBMigAFBVV95cUxPVHBDakQ3cnoyNWJyaXhBdmx3OThJY09BNVYxcFQwQ3h2azNzZWRJekZaN2xWcnptdDRYaGJCTktNVUVUR2VrWW5qQjFpeFdOQmplTTdQbGR5SFFURmVQdTJOZ1JKUmdUUDQ0LUpUUk1la2FwZlNKN1lURWc1OG4xaA?oc=5)
+  - 17 outlets · first report 19 h ago · [news](https://news.google.com/rss/articles/CBMigAFBVV95cUxPVHBDakQ3cnoyNWJyaXhBdmx3OThJY09BNVYxcFQwQ3h2azNzZWRJekZaN2xWcnptdDRYaGJCTktNVUVUR2VrWW5qQjFpeFdOQmplTTdQbGR5SFFURmVQdTJOZ1JKUmdUUDQ0LUpUUk1la2FwZlNKN1lURWc1OG4xaA?oc=5)
 - **47** **Bangladesh earthquake** — A 5.1-magnitude earthquake struck Bangladesh, with tremors felt across the border in India.
   - Angle: 5.1 magnitude earthquake jolts Bangladesh and parts of India · Show: seismic map
   - 27 outlets · first report 19 h ago · [news](https://news.google.com/rss/articles/CBMilgFBVV95cUxQVXNuT3Z4cVVub0hESE5ZMXNGM3FiUWZkX0ZDU0g5MVhPejJNVElpNW9Yb3NSU2xaa3hZRkxhOFpjVTJjOFJlR2oxcFJPTHNEYk1wMHNIQXMtTWZCNm9lLVZKbEk3QlhURmUtV1Nvekp3ZnJSeU1WbzkyaFFFcG5EOHhlcUdQT0VwdHlseER6NV9kM0VVYWc?oc=5)
@@ -77,10 +80,10 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 25 outlets · first report 19 h ago · [news](https://news.google.com/rss/articles/CBMilgFBVV95cUxQVXNuT3Z4cVVub0hESE5ZMXNGM3FiUWZkX0ZDU0g5MVhPejJNVElpNW9Yb3NSU2xaa3hZRkxhOFpjVTJjOFJlR2oxcFJPTHNEYk1wMHNIQXMtTWZCNm9lLVZKbEk3QlhURmUtV1Nvekp3ZnJSeU1WbzkyaFFFcG5EOHhlcUdQT0VwdHlseER6NV9kM0VVYWc?oc=5)
 - **45** 🇺🇸 **Hudson Valley earthquake** — A 2.4 magnitude earthquake was detected in New York's Lower Hudson Valley overnight.
   - Angle: 2.4 magnitude earthquake rattles Hudson Valley · Show: seismic map
-  - 5 outlets · first report 37 h ago · [news](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMU05V1VOblNKWUNHcm1TbXBQTlhhZkx1SFBMRUZkVmdoVWc3VXdORE5jMGs2ZUljd0RQZmxmaTVHem9zOVdIMEZkQldUamcxVGhJcThoUDVsempkNFlNTERldFVCUE43eFA5akUtaWs0bHFJSTlWSTRfR3ctSHFZcEJodHRYU2pOazNTRnBhcjR1cVJCeTNhWU1IQWZTR3REZWZPTVJMX1ZJNkMwdTVXMTVTOGw4Vmh3VjBxNzZUWVZ6c1ZWS01PXw?oc=5)
+  - 5 outlets · first report 38 h ago · [news](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMU05V1VOblNKWUNHcm1TbXBQTlhhZkx1SFBMRUZkVmdoVWc3VXdORE5jMGs2ZUljd0RQZmxmaTVHem9zOVdIMEZkQldUamcxVGhJcThoUDVsempkNFlNTERldFVCUE43eFA5akUtaWs0bHFJSTlWSTRfR3ctSHFZcEJodHRYU2pOazNTRnBhcjR1cVJCeTNhWU1IQWZTR3REZWZPTVJMX1ZJNkMwdTVXMTVTOGw4Vmh3VjBxNzZUWVZ6c1ZWS01PXw?oc=5)
 - **45** 📹 **Kinshasa flooding disaster** — At least 115 people have been killed in the Democratic Republic of Congo following days of severe flooding in Kinshasa.
   - Angle: 115 Dead in Kinshasa Floods: Capital Devastated by Days of Rain · Show: flood aftermath
-  - 26 outlets · first report 19 h ago · [news](https://news.google.com/rss/articles/CBMirAFBVV95cUxQbWRGMWZnTlFYc3hxbGxmNzBLNnZxX0dpUVdCZ1dnTjdlcVZBclNDRHAtVEJzT3lSeFNBc0ZJQmNSczJ4RXlKcExkMnhERU11NGZaY2dnVzlHUm45dng1SW1sZ0dGRU9DUHZMM2lPUFVTR283bTFBSTBTMzNUaWROV0hwTEhOLXJVSjdzb2p5cTQ3SEF6cUplOGk5OTBfVC1pQnpIQjRKNHN3SDJM?oc=5)
+  - 26 outlets · first report 20 h ago · [news](https://news.google.com/rss/articles/CBMirAFBVV95cUxQbWRGMWZnTlFYc3hxbGxmNzBLNnZxX0dpUVdCZ1dnTjdlcVZBclNDRHAtVEJzT3lSeFNBc0ZJQmNSczJ4RXlKcExkMnhERU11NGZaY2dnVzlHUm45dng1SW1sZ0dGRU9DUHZMM2lPUFVTR283bTFBSTBTMzNUaWROV0hwTEhOLXJVSjdzb2p5cTQ3SEF6cUplOGk5OTBfVC1pQnpIQjRKNHN3SDJM?oc=5)
 - **43** 📹 **Southern Peru landslide** — A landslide buried buses on a mountain highway in southern Peru, killing at least 23 people including five children.
   - Angle: Landslide buries buses in Peru, 23 dead · Show: landslide aftermath
   - 5 outlets · first report 47 h ago · [news](https://news.google.com/rss/articles/CBMiX0FVX3lxTE16MXItRFR3WlF5aXVIcXYtaUF5ZEtPUExqaWIxNEFnVkRTM2w0MGZSbWhvQ2tuNGMtYkFfb29WSmNZOW8ySHA2SUNrQTBsd2d4a2VNZGx5U3hNdnB1MS1V?oc=5)

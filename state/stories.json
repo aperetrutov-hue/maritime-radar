@@ -4700,40 +4700,6 @@
   "topic": "Storm repair scams",
   "us": true
  },
- "carnegie-library-exhibit": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -52,
-  "first_seen": "2026-12-18T01:04:04+00:00",
-  "headlines": [
-   "‘All Aboard at the Carnegie!’"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-18T01:04:04+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE12N1VoaGZaaERFRnY1S0lNNDRFaVNHb2hDQ0M4bHM0MjFZVE5DOG41X2ItcTJOUHgxZ1hjV3k2bzdKN1hkUy1BbzhQX0ZMMm5xUThCTmZGYWtHOEpnX3NqR0MyakNMZk5CSUY1cXh3bw?oc=5",
-   "published": "2026-12-17T16:29:11+00:00",
-   "title": "‘All Aboard at the Carnegie!’"
-  },
-  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE12N1VoaGZaaERFRnY1S0lNNDRFaVNHb2hDQ0M4bHM0MjFZVE5DOG41X2ItcTJOUHgxZ1hjV3k2bzdKN1hkUy1BbzhQX0ZMMm5xUThCTmZGYWtHOEpnX3NqR0MyakNMZk5CSUY1cXh3bw?oc=5",
-  "names": [],
-  "one_line": "A local community event titled 'All Aboard at the Carnegie!' is being held.",
-  "recent": [
-   {
-    "published": "2026-12-17T16:29:11+00:00",
-    "source": "MV Times",
-    "trade": false
-   }
-  ],
-  "score": 5,
-  "sources": [
-   "MV Times"
-  ],
-  "title": "‘All Aboard at the Carnegie!’",
-  "topic": "Carnegie library event",
-  "us": true
- },
  "carnival-cruise-high-prices-bookings": {
   "alerted": null,
   "big_sent": false,
@@ -4926,34 +4892,6 @@
   "title": "Cavorite X7 hides its lift fans to fly like a plane",
   "topic": "Cavorite X7 aircraft",
   "us": false
- },
- "cdc-oyster-outbreak-over": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -47,
-  "first_seen": "2026-12-18T01:04:04+00:00",
-  "headlines": [
-   "CDC reports oyster outbreak is over"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-18T01:04:04+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZk5hcTl6eVZidXRZY1l3cl9USUk2WnRicHY2WVQyUk0wT1FYa2YyandBTWpQN1NGOGU3dkV2elQzcDhjdU5jVzE1dFN3UHk1Wm5aQWxfZVZuNHUzeXlaSkpRQmYyT3NUUkVLLVRrTzM4dlNXNUxHMjNIdnRTLXZ5UC14X3E3WHNnSzZoeDkxTEw0dzhzZmdTOVdtX0xZU1BLSFpCVw?oc=5",
-   "published": "2026-12-17T05:09:26+00:00",
-   "title": "CDC reports oyster outbreak is over"
-  },
-  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZk5hcTl6eVZidXRZY1l3cl9USUk2WnRicHY2WVQyUk0wT1FYa2YyandBTWpQN1NGOGU3dkV2elQzcDhjdU5jVzE1dFN3UHk1Wm5aQWxfZVZuNHUzeXlaSkpRQmYyT3NUUkVLLVRrTzM4dlNXNUxHMjNIdnRTLXZ5UC14X3E3WHNnSzZoeDkxTEw0dzhzZmdTOVdtX0xZU1BLSFpCVw?oc=5",
-  "names": [],
-  "one_line": "The CDC reports that the recent oyster-related foodborne illness outbreak is officially over.",
-  "recent": [],
-  "score": 10,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "CDC reports oyster outbreak is over",
-  "topic": "CDC oyster outbreak over",
-  "us": true
  },
  "cedar-cove-cargo-ship-scrapping": {
   "alerted": null,
@@ -5487,20 +5425,21 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-24T17:24:59+00:00",
+  "brk_at": "2026-12-25T01:13:53+00:00",
   "brk_score": 55,
   "first_seen": "2026-12-24T15:27:59+00:00",
   "headlines": [
    "China Coast Guard rescues 4 Malaysian sailors in waters near Huangyan Dao",
    "China rescues four Malaysian sailors from distressed yacht in South China Sea",
-   "1st LD-Writethru: China rescues 4 Malaysian sailors in South China Sea"
+   "1st LD-Writethru: China rescues 4 Malaysian sailors in South China Sea",
+   "China Coast Guard saves four Malaysian sailors after yacht suffers electrical failure"
   ],
   "hot": null,
-  "last_seen": "2026-12-24T17:24:59+00:00",
+  "last_seen": "2026-12-25T01:13:53+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQaG92RmJQSFNnbDBpWjFPU0dMMGZzLWE5ZWxIT0s5aFlEMUhCTmk3LWU4MXdGVjhXdUhOeHZsQ1Awc2NqZmQwMWQ3aEsxYl9QSHY5Nk90VUNSNmltUVh1dmZXQnBNaGlERTl3bnlHSnNnNFNENk4zRE45bFZZSWQ3VjhWdnVaSXdSczExbHRpMzdWcGF1TXhYVUJ0Ni1TQ2lfVks0cTJrRWlsR2J0cWVCcHVheUs2OG9FR0VVVdIBwgFBVV95cUxQTkZmekxVdS02X01zMWhhd2JjQ2FMQUhRVi1rRXZSX24tOWRLUFNSbmRZUkxkQUQ2d0hzUFcxd2JqUGU4cDhQQUdOSnRLcUZfRURJc0IyY1l1Tm4zUG9uYzZuNEV6eE5UM2V3UDhLcHpRZU1NLWJFSW5wUHY2S2FKWExVSXpWZ0V5ZHRkTHV2NXh0U3B1cFU5WFdlZmh4UElJeGRhM1N3SDllaEdjVi1saXBaTktVRmp6Q2s2RWoxdE5SQQ?oc=5",
-   "published": "2026-12-24T15:47:56+00:00",
-   "title": "China rescues four Malaysian sailors from distressed yacht in South China Sea"
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNVVBIY3pwZ0Q4YjJsV1BOVTdVSWpLOE1zeFdYZDlYdy01a1lSMGdCeGVuNWFBYTVTSlNvcmplMzJXdVpyQ0FzZGpzS09KTldvUV9uZnZzU3ZoelA2Mm80N01PbEl2eGdGaHh6R2dfT1RvSWx2WXZpTEUzemFwa2FieW56bmw4eG0zS041NTdqV3lncDJZbUZEd2VMalpreE95b1BNQVV0OVhXRVN6azNxb00zeUNIRjJrRkF0VWFpTzJiRWp6WTl6dDBnX1NKcU9sOUt1cWU2cHUwUkHSAeABQVVfeXFMTy1tbS1uQnJZbDlxUUxkX3lGUHFoNV9zeWFaM2VQam5sQmE2YWZMUENIRkU2R1FrNE02NW9WWEowcENCdUVYaHZsUlNoeEhUNXdndHgwaGZBVFgwZk1BcXNQRk53aWVEVmxzN0xuZnlsRUpuaTI1SUNLTFJYWVNtT2tJX3Y5QVBvU09TazhrX29CRGk2UXg1UmJ2Zno2eW5SdmIwLUh0NHk0M05ON3NyOVRYZjNiZ09PTkRiSkhvbkdhbTRQZlFQSTBhV1pzMXZxY1AtaW9IZUFnT25tRHBjTVk?oc=5",
+   "published": "2026-12-25T00:56:52+00:00",
+   "title": "China Coast Guard saves four Malaysian sailors after yacht suffers electrical failure"
   },
   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNlpNOC1fbFBMMFZ2b0dPa1F5WjZyNDBYRVRvZkFVZ3IySFpIMUtsODJMMmFUSGM0b3huSFJ6WHFCVmpXZmZSZWdtcjVQUGl3Qy1IOGdUVU9PNERUM1F4Y25qYkZhUzVkX3FDSnFnRVdMSk1mRlBtZ0VTbW5Rc2FXWEtqS0JPbVY5WVpmem4yaVdXblh4eHM3RWZlY2VoUUVncFo1bmF3bXl6ODRVLVlUMlVQTWJ0d1NwRl8wTW1nRDZpRlNYR045Z0dB?oc=5",
   "names": [],
@@ -5517,8 +5456,8 @@
     "trade": false
    },
    {
-    "published": "2026-12-24T11:15:00+00:00",
-    "source": "Malaysia Sun",
+    "published": "2026-12-25T00:56:52+00:00",
+    "source": "Malay Mail",
     "trade": false
    }
   ],
@@ -5526,7 +5465,8 @@
   "sources": [
    "CGTN",
    "NST Online",
-   "Malaysia Sun"
+   "Malaysia Sun",
+   "Malay Mail"
   ],
   "title": "China Coast Guard rescues 4 Malaysian sailors in waters near Huangyan Dao",
   "topic": "Coast Guard rescue",
@@ -5658,40 +5598,6 @@
   ],
   "title": "China looked at the lifebuoy — a design unchanged for a century — and said \"what if it flew.\" Takes off vertically from shore, flies 43km/h over reefs and shallows, lands on the water, then turns into a jet-powered rescue boat. Holds two adults, tows 300kg, runs",
   "topic": "Flying rescue buoy",
-  "us": false
- },
- "chor-nikal-ke-bhaga-2-netflix": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -42,
-  "first_seen": "2026-12-18T01:04:04+00:00",
-  "headlines": [
-   "Chor Nikal Ke Bhaga 2 Debuts on Netflix With Cruise Ship Heist"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-18T01:04:04+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1MajJTT1IyYzZLM0tGNVpBUVo3Z1JrT0I0Q2hpaFpITHpMN0c3eDNMdWhkeXJmSzY0aTROemNXVGZVOVVxZmM3OWxIZUlCdm5NLTB6TGR6SW1sMGIxc1RVOGxEcEhNT0QzWG9Qa19Sejc?oc=5",
-   "published": "2026-12-17T21:01:00+00:00",
-   "title": "Chor Nikal Ke Bhaga 2 Debuts on Netflix With Cruise Ship Heist"
-  },
-  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1MajJTT1IyYzZLM0tGNVpBUVo3Z1JrT0I0Q2hpaFpITHpMN0c3eDNMdWhkeXJmSzY0aTROemNXVGZVOVVxZmM3OWxIZUlCdm5NLTB6TGR6SW1sMGIxc1RVOGxEcEhNT0QzWG9Qa19Sejc?oc=5",
-  "names": [],
-  "one_line": "Chor Nikal Ke Bhaga 2 debuts on Netflix featuring a cruise ship heist plot.",
-  "recent": [
-   {
-    "published": "2026-12-17T21:01:00+00:00",
-    "source": "BeritaJejaring.co.id",
-    "trade": false
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "BeritaJejaring.co.id"
-  ],
-  "title": "Chor Nikal Ke Bhaga 2 Debuts on Netflix With Cruise Ship Heist",
-  "topic": "Cruise ship heist movie",
   "us": false
  },
  "christmas-eve-storm-prep": {
@@ -6578,40 +6484,6 @@
   ],
   "title": "Coast Guard transfers 19 aliens to The Bahamas",
   "topic": "Coast Guard transfers migrants to Bahamas",
-  "us": true
- },
- "coastal-bend-weekend-holiday-events": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -52,
-  "first_seen": "2026-12-18T01:04:04+00:00",
-  "headlines": [
-   "Coastal Bend Weekend: Holiday fun for the whole family before Christmas"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-18T01:04:04+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZFlhTWFUV2I4dmNjM25wd01TbFJyMWxzWFNUMldlb3FtUGtrYktrNEwtUklBQm9DdUhfdWVaQlFuYkl0Wm85cUc4X0liTzFkcW1KRXg3UE1ORDJWd2dnT2MyYUwtNTUxQm82d2RLNV91ZnlmYXZFdVUyYk9PdThOeVotbE1sSHl6czh2LXAwS3NMMS1RLTJudzdfVkhMal91ckJsQlJESDJFMkdjOElDMDB3?oc=5",
-   "published": "2026-12-17T23:44:19+00:00",
-   "title": "Coastal Bend Weekend: Holiday fun for the whole family before Christmas"
-  },
-  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZFlhTWFUV2I4dmNjM25wd01TbFJyMWxzWFNUMldlb3FtUGtrYktrNEwtUklBQm9DdUhfdWVaQlFuYkl0Wm85cUc4X0liTzFkcW1KRXg3UE1ORDJWd2dnT2MyYUwtNTUxQm82d2RLNV91ZnlmYXZFdVUyYk9PdThOeVotbE1sSHl6czh2LXAwS3NMMS1RLTJudzdfVkhMal91ckJsQlJESDJFMkdjOElDMDB3?oc=5",
-  "names": [],
-  "one_line": "Local guides highlight holiday events and family activities across the Coastal Bend region before Christmas.",
-  "recent": [
-   {
-    "published": "2026-12-17T23:44:19+00:00",
-    "source": "KRIS 6 News Corpus Christi",
-    "trade": false
-   }
-  ],
-  "score": 5,
-  "sources": [
-   "KRIS 6 News Corpus Christi"
-  ],
-  "title": "Coastal Bend Weekend: Holiday fun for the whole family before Christmas",
-  "topic": "Coastal Bend weekend holiday events",
   "us": true
  },
  "coastal-ferry-redondo-debut": {
@@ -11303,40 +11175,6 @@
   "topic": "Greece organized crime arrests",
   "us": false
  },
- "greek-company-marpol-guilty": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -27,
-  "first_seen": "2026-12-18T01:04:04+00:00",
-  "headlines": [
-   "Greek Company Pleads Guilty to US MARPOL Count and Ordered to Pay $2M Fine"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-18T01:04:04+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSWhPempqR0ZxWV9KTXhpSUxXZFBfN1FIUG9tbDFaYkUyMjNZUURFbS14elJqN040UVdoODNuUTZWUzFnTWNZNlV4ZGxBRkd1b3hsUGZhT1pzdkllc1UtOGVvZTRCaXZqX2lEOTEtalhVVTVQdkRxcjBTWW9ldWpoTVRvS3NmS3MyVzJVVm9EbTFfRkRZX3VIZ0IwQ0hWc2E1Zlk4T2FIYTdacFJpZVB1R3Z3?oc=5",
-   "published": "2026-12-18T00:51:17+00:00",
-   "title": "Greek Company Pleads Guilty to US MARPOL Count and Ordered to Pay $2M Fine"
-  },
-  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSWhPempqR0ZxWV9KTXhpSUxXZFBfN1FIUG9tbDFaYkUyMjNZUURFbS14elJqN040UVdoODNuUTZWUzFnTWNZNlV4ZGxBRkd1b3hsUGZhT1pzdkllc1UtOGVvZTRCaXZqX2lEOTEtalhVVTVQdkRxcjBTWW9ldWpoTVRvS3NmS3MyVzJVVm9EbTFfRkRZX3VIZ0IwQ0hWc2E1Zlk4T2FIYTdacFJpZVB1R3Z3?oc=5",
-  "names": [],
-  "one_line": "A Greek shipping company pled guilty to US MARPOL violations and was ordered to pay a $2 million fine.",
-  "recent": [
-   {
-    "published": "2026-12-18T00:51:17+00:00",
-    "source": "The Maritime Executive",
-    "trade": false
-   }
-  ],
-  "score": 30,
-  "sources": [
-   "The Maritime Executive"
-  ],
-  "title": "Greek Company Pleads Guilty to US MARPOL Count and Ordered to Pay $2M Fine",
-  "topic": "Greek shipping company MARPOL fine",
-  "us": true
- },
  "greek-company-oily-discharge-fine": {
   "alerted": null,
   "big_sent": false,
@@ -12261,22 +12099,24 @@
   "eff": 25,
   "first_seen": "2026-12-24T05:32:48+00:00",
   "headlines": [
-   "Playa del Carmen driver treated and released at the scene of a single vehicle rollover",
    "Fatal Tanker Crash Disrupts Christmas Eve Travel in Nayarit",
    "Tanker crash blocks lanes on I-11 northbound, Las Vegas NV",
    "Injury crash near Chatham Road in Chapin, Chapin SC",
    "Family sues Tesla after autopilot feature results in death of husband",
-   "3-vehcile crash involving tanker truck on Hwy 46 in SLO County, one airlifted to hospital"
+   "3-vehcile crash involving tanker truck on Hwy 46 in SLO County, one airlifted to hospital",
+   "Delhi DTC bus crash CCTV footage: Police custody for Sanjay"
   ],
   "hot": null,
-  "last_seen": "2026-12-24T23:55:46+00:00",
+  "last_seen": "2026-12-25T01:13:53+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdDRQYUE5OHkxODQtMUdzWDRqLVhLV3MwY3lKWW1PaFNkNUxKYVNCTTJJNHhZbjJ6aC1ieHZ0M3JZVkdTVlhXaDNwNERLMnBUZ09hMWdJcUtxZUl5cmpSalFqZVpNTkQ1Wng4S1FlTjRFQnlRbi13cEVyNTVGOUVIV0YzMjNFQW15UFdrc3NiTmJzdndnWmlHQ0xzYUFlR1ZvR2NvQmlHdkRSWURrZlNMVE9aZ0lheWc?oc=5",
    "published": "2026-12-24T23:48:51+00:00",
    "title": "3-vehcile crash involving tanker truck on Hwy 46 in SLO County, one airlifted to hospital"
   },
   "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNdER0YWV4ZUJlZjVReTdVRW11a2dkV0c0RGNhaWI3dzdxYWdSU2s4bEVtUllVd0l4UFJLOEJMTXlPM1Y4Y1ZRMmVCUjlZZW51QVhjRzlEV1g3UUJWVVNLRkZBWk1Bdkl0QzJpemxyb19tbjAtaE9VU1VUd3JUU241dmhrb21BVVVjYWVETGcxbTFWNUMzNUtNUFNIbF8tVjNBejVIQVBaVkQ0STJERzFhNExLcWpvbnVWU0daY1c5NVZzZE1CWDdrNE5rX2NIMVZHa0VTNFd1MnltU1J5ZXd3eEpwTGVpQlhSaFUtNkxPamUzOW9tdC05WEV2M2c5VmVPU0xydTk5Tlk0S1lEUjc3RmFRMGFFRlRfekZZUzhBNXlXdGlfVGRjNjU2dUl0Y2hNc2J4dg?oc=5",
-  "names": [],
+  "names": [
+   "Sanjay"
+  ],
   "one_line": "A gas tanker truck erupted into flames following a collision on the Mathura-Gwalior highway.",
   "recent": [
    {
@@ -12295,11 +12135,6 @@
     "trade": false
    },
    {
-    "published": "2026-12-24T13:09:45+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   },
-   {
     "published": "2026-12-24T23:48:51+00:00",
     "source": "KMPH Fox 26",
     "trade": false
@@ -12312,7 +12147,8 @@
    "The Sun",
    "Riviera Maya News",
    "Vallarta Daily",
-   "KMPH Fox 26"
+   "KMPH Fox 26",
+   "News24Online"
   ],
   "title": "WATCH VIRAL VIDEO: Gas Tanker Erupts Into Massive Fire After Truck Crashes Into It on Mathura-Gwalior Highway, Two Drivers Injured as Flames Bring Traffic to a Halt!",
   "topic": "Highway accident",
@@ -14897,7 +14733,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-25T00:44:42+00:00",
+  "brk_at": "2026-12-25T01:13:53+00:00",
   "brk_score": 75,
   "checked_old": null,
   "first_seen": "2026-12-24T22:37:30+00:00",
@@ -14906,14 +14742,15 @@
    "South Korean President Lee Orders All-Out Marine Pollution Effort After Jindo Collision",
    "President Lee on Ship Collision off Jindo: \"Mobilize All Available Resources to Prevent Marine Pollution\"",
    "Lee orders all-out effort to contain pollution after Jindo ship collision",
-   "Two Cargo Ships Collide off Jindo, Bunker C Oil Spill Prompts Emergency Coast Guard Cleanup"
+   "Two Cargo Ships Collide off Jindo, Bunker C Oil Spill Prompts Emergency Coast Guard Cleanup",
+   "Tanker collision off Jindo spills oil, prompts level 3 response"
   ],
   "hot": "jindo-tanker-collision",
-  "last_seen": "2026-12-25T00:44:42+00:00",
+  "last_seen": "2026-12-25T01:13:53+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWkFwaGJkcF9OWkpQejlVRlR4aDc3VFdESWkycDVoT004aFBaNXZMY3R0b0huOTItS2R6OGRFeDVKaGtaXzYtX1dnRE9rNE96TjJVZGQtbnI0TGt2LUJSOEVId2gtRS0tZmNrZFE2SFJSQXpIQU9idm9ubTN5N2kxT9IBlAFBVV95cUxOWWFmZmxSRFhkS0xWT1pEZ09OVHNCeVBuSFBLbTNkQWlpTU9ZWERNU3p3R0hpYXBXbUZfb0JzR3JWYUlMVUh5cmk0cDMxeU56S0JkZVd4UGxCWGhOTFFLOGU5RTVJUHo0bjNkd2pDMUhIMzN1X3BHbUk3R3hOSVZWRHp5NHdGcmE0bWlvVmNaM1hxbGdJ?oc=5",
-   "published": "2026-12-25T00:38:00+00:00",
-   "title": "Lee orders all-out effort to contain pollution after Jindo ship collision"
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcEE4d195YnQ5MmpvNVNBd0ZZaEZOUDBGTGdZNV9tYzUtZE1mMFEwVXFMd2x0aldtVVBwU0RTWnlWbE1lcENjN0FIZEhURHZVQTl1ZGNyOTJCVlBHS041ZnV5NkpHUkFHQlJIXzRBclZpTkdNdy1QSllieExJMzJYQdIBlAFBVV95cUxNQjQ2dE04VXI3bVFVME1xbElkVk5iOERtZjRJN0lFTkpsUnAybTU4Y2E4eElnZ3N6WlBBaVpZSXNNMmF3djBwR2VCcTY2RWhRUm1uVThrNGpoYXd2RFkwejhsUVZIRXhNd0ZnUUJTMGpJeVBJR0hSZFU4RWIzWE1McmRqMXdoUUFOdVhRdGJ2QlJkVU14?oc=5",
+   "published": "2026-12-25T01:00:00+00:00",
+   "title": "Tanker collision off Jindo spills oil, prompts level 3 response"
   },
   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE93bE1kTVQ1Rkh2a3RFTlVKWFZ3VWlHQTAwTjAtcDQwV3hVRGNub3JrNENkallURnFGeklCZGlYVDFPbDA2Tzg1ejhIUFdfc3FoWEJvcDB3TDhoZW83Ml83bTVmWFk?oc=5",
   "names": [],
@@ -14942,6 +14779,11 @@
    {
     "published": "2026-12-25T00:32:46+00:00",
     "source": "아시아경제",
+    "trade": false
+   },
+   {
+    "published": "2026-12-25T01:00:00+00:00",
+    "source": "Chosunbiz",
     "trade": false
    }
   ],
@@ -14988,42 +14830,6 @@
   ],
   "title": "Woman killed in Jonesboro collision",
   "topic": "Jonesboro fatal collision",
-  "us": true
- },
- "joseph-b-arruda-jr-obituary": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -52,
-  "first_seen": "2026-12-18T01:04:04+00:00",
-  "headlines": [
-   "Joseph B. Arruda Jr."
-  ],
-  "hot": null,
-  "last_seen": "2026-12-18T01:04:04+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1RZ2xXdEo1aENTcVZvc2I0RGdKa1Awdm9ycGlFTXRpbE02WmhLZUxVN0FlcHVwajFGVDdETmlYUlBNbk5XNDdITXNQbnFOMU85NGhQVXo1QU5KRi14TkpUeXVGZWk?oc=5",
-   "published": "2026-12-17T18:50:45+00:00",
-   "title": "Joseph B. Arruda Jr."
-  },
-  "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1RZ2xXdEo1aENTcVZvc2I0RGdKa1Awdm9ycGlFTXRpbE02WmhLZUxVN0FlcHVwajFGVDdETmlYUlBNbk5XNDdITXNQbnFOMU85NGhQVXo1QU5KRi14TkpUeXVGZWk?oc=5",
-  "names": [
-   "Joseph B. Arruda Jr."
-  ],
-  "one_line": "An obituary notice is published for Joseph B. Arruda Jr.",
-  "recent": [
-   {
-    "published": "2026-12-17T18:50:45+00:00",
-    "source": "MV Times",
-    "trade": false
-   }
-  ],
-  "score": 5,
-  "sources": [
-   "MV Times"
-  ],
-  "title": "Joseph B. Arruda Jr.",
-  "topic": "Local obituary notice",
   "us": true
  },
  "jsi-alliance-reef-loading-platform": {
@@ -15094,40 +14900,6 @@
   ],
   "title": "Motorcyclist Suffers Major Injuries in Collision on 60 Freeway in Jurupa",
   "topic": "Jurupa freeway motorcycle collision",
-  "us": true
- },
- "kairos-public-schools-award": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -52,
-  "first_seen": "2026-12-18T01:04:04+00:00",
-  "headlines": [
-   "Kairos Public Schools recommended for ‘School To Watch’ honor"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-18T01:04:04+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPak56emNaT3U5Q0VpVkJKSFVnRmpURVhFd050Z09VVjFYeGlJd183VmtpbjdXUUlYUDQtSUo3OGFBUUVYdzJLZFl5YTF2UEhUQTBKcW1ndGUzM0ZlUUFHZXgwd1RJcTNMbVpzV3pDTi12a3R2SThRNURZSmZIQmVoVHlzTGx2SGU1em9vc01pMjZzZ0NUV24wVVViOTZPbWEw?oc=5",
-   "published": "2026-12-18T00:44:35+00:00",
-   "title": "Kairos Public Schools recommended for ‘School To Watch’ honor"
-  },
-  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPak56emNaT3U5Q0VpVkJKSFVnRmpURVhFd050Z09VVjFYeGlJd183VmtpbjdXUUlYUDQtSUo3OGFBUUVYdzJLZFl5YTF2UEhUQTBKcW1ndGUzM0ZlUUFHZXgwd1RJcTNMbVpzV3pDTi12a3R2SThRNURZSmZIQmVoVHlzTGx2SGU1em9vc01pMjZzZ0NUV24wVVViOTZPbWEw?oc=5",
-  "names": [],
-  "one_line": "Kairos Public Schools receive a recommendation for a prestigious 'School To Watch' honor.",
-  "recent": [
-   {
-    "published": "2026-12-18T00:44:35+00:00",
-    "source": "The Vacaville Reporter",
-    "trade": false
-   }
-  ],
-  "score": 5,
-  "sources": [
-   "The Vacaville Reporter"
-  ],
-  "title": "Kairos Public Schools recommended for ‘School To Watch’ honor",
-  "topic": "Kairos Public Schools watch honor",
   "us": true
  },
  "kairos-tanker-grounding-sozopol": {
@@ -17079,34 +16851,6 @@
   "title": "Measles case reported in Lucas County",
   "topic": "Measles case Lucas County",
   "us": true
- },
- "lucknow-fog-vehicle-collision": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "eff": -47,
-  "first_seen": "2026-12-18T01:04:04+00:00",
-  "headlines": [
-   "Seven vehicles collide amid dense fog in Lucknow, two injured | Hindustan Times"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-18T01:04:04+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOSmk2YUVDLVFJNzdETVJGZ0RGQWJtVkhyel9lUV80ckxvbVBHZTVlU1g2QkFCUERTYzJCUnFtR2stNzh4MjZhQU96eGtEaTQ0YmNEUXFfZGwwN0RKck9RSHRCQ1BwWllPdDZjSW9Famlja3RpMl9rZ2hqbjBRYnBJeEF6ZzNxdFZ6Rmd1MmxjbjZ4dTFfSHZPVXRyOGFqU19ZR1NoLUZvaE5OaDFiU1JVVjF5bG1GeFhUWTVtUE5pck9feVZYbG9ZQjZFc0HSAdIBQVVfeXFMTVpycmNiSE1oZ3NPdGVLMzNvZ292cFVBM0lTYnNKMVpwdWkzcWV0ZzFZaGNCdllvNjFpeHR0RDFIVkV4M0ZFX05PVURWRDU4ZTNjc0s3eHVGS1B0SHhqbmN4V2hhZVN6ZmJSYUhyNjRFSURsWXJRMlotRGJicWtBN2h2WEJsSVhlckFlRXJyTDczMWE0emJwNkYyd1JYT25CMVFYNG9pRThBOGR5SE9TVVlmLUlFSzRaeFlYQnVxM3VrMGYtNV9Vdm1mNWpqRzduandn?oc=5",
-   "published": "2026-12-17T08:48:55+00:00",
-   "title": "Seven vehicles collide amid dense fog in Lucknow, two injured | Hindustan Times"
-  },
-  "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOSmk2YUVDLVFJNzdETVJGZ0RGQWJtVkhyel9lUV80ckxvbVBHZTVlU1g2QkFCUERTYzJCUnFtR2stNzh4MjZhQU96eGtEaTQ0YmNEUXFfZGwwN0RKck9RSHRCQ1BwWllPdDZjSW9Famlja3RpMl9rZ2hqbjBRYnBJeEF6ZzNxdFZ6Rmd1MmxjbjZ4dTFfSHZPVXRyOGFqU19ZR1NoLUZvaE5OaDFiU1JVVjF5bG1GeFhUWTVtUE5pck9feVZYbG9ZQjZFc0HSAdIBQVVfeXFMTVpycmNiSE1oZ3NPdGVLMzNvZ292cFVBM0lTYnNKMVpwdWkzcWV0ZzFZaGNCdllvNjFpeHR0RDFIVkV4M0ZFX05PVURWRDU4ZTNjc0s3eHVGS1B0SHhqbmN4V2hhZVN6ZmJSYUhyNjRFSURsWXJRMlotRGJicWtBN2h2WEJsSVhlckFlRXJyTDczMWE0emJwNkYyd1JYT25CMVFYNG9pRThBOGR5SE9TVVlmLUlFSzRaeFlYQnVxM3VrMGYtNV9Vdm1mNWpqRzduandn?oc=5",
-  "names": [],
-  "one_line": "Seven vehicles collided amid dense fog in Lucknow, resulting in two injuries.",
-  "recent": [],
-  "score": 10,
-  "sources": [
-   "Hindustan Times"
-  ],
-  "title": "Seven vehicles collide amid dense fog in Lucknow, two injured | Hindustan Times",
-  "topic": "Lucknow fog vehicle collision",
-  "us": false
  },
  "luigi-mangione-sentencing-brian-thompson": {
   "alerted": null,
@@ -30112,40 +29856,6 @@
   ],
   "title": "Unnao Horror: 3 Killed, Including 2 From Delhi, As SUV Crashes Into Stranded Tanker, Then Gets Hit By Bus",
   "topic": "Unnao road collision",
-  "us": false
- },
- "unsolved-murder-dump-search": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -47,
-  "first_seen": "2026-12-18T01:04:04+00:00",
-  "headlines": [
-   "Her brother’s murder is unsolved. She’s ‘appalled’ police didn’t search the dump"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-18T01:04:04+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRVhiOWVfSEZvOUlac2trZFFieUJUbkN0MFRqdHdwRUxVTXdhQ1ZnajRXUmVod1o2dFN4Vkwzblh0SndrMDNUZlhRenk5Z0Jlc3RRT3lXU0xqVFdGUHpONFRUZGx5OXlJVERQelBMcEU1TklGXzM1MzJ5LUdtREZ2WHRBNTdVRTN1anNmRmx5bkphREFYRGhwWFZ6bHVsUU14cExWV05jUnh2ZGlTR3BsQWFkdWt6TEpsLXFF?oc=5",
-   "published": "2026-12-17T23:00:00+00:00",
-   "title": "Her brother’s murder is unsolved. She’s ‘appalled’ police didn’t search the dump"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRVhiOWVfSEZvOUlac2trZFFieUJUbkN0MFRqdHdwRUxVTXdhQ1ZnajRXUmVod1o2dFN4Vkwzblh0SndrMDNUZlhRenk5Z0Jlc3RRT3lXU0xqVFdGUHpONFRUZGx5OXlJVERQelBMcEU1TklGXzM1MzJ5LUdtREZ2WHRBNTdVRTN1anNmRmx5bkphREFYRGhwWFZ6bHVsUU14cExWV05jUnh2ZGlTR3BsQWFkdWt6TEpsLXFF?oc=5",
-  "names": [],
-  "one_line": "A sister expresses outrage that police did not search a rubbish dump during an unsolved murder investigation.",
-  "recent": [
-   {
-    "published": "2026-12-17T23:00:00+00:00",
-    "source": "Stuff",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "Stuff"
-  ],
-  "title": "Her brother’s murder is unsolved. She’s ‘appalled’ police didn’t search the dump",
-  "topic": "Unsolved murder police search",
   "us": false
  },
  "up-expressway-collision": {

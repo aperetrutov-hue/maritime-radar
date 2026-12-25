@@ -1,5 +1,5 @@
 {
- "ai_calls": 30,
+ "ai_calls": 35,
  "alerts": [],
  "blocked": [
   {
@@ -147,6 +147,27 @@
    "score": 75,
    "story": "jindo-tanker-collision",
    "title": "Two Cargo Ships Collide off Jindo, Bunker C Oil Spill Prompts Emergency Coast Guard Cleanup",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "highway-accident",
+   "title": "Delhi DTC bus crash CCTV footage: Police custody for Sanjay",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "china-coast-guard-rescue",
+   "title": "China Coast Guard saves four Malaysian sailors after yacht suffers electrical failure",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "jindo-tanker-collision",
+   "title": "Tanker collision off Jindo spills oil, prompts level 3 response",
    "us": false
   }
  ],
