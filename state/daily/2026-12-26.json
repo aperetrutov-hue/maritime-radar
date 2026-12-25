@@ -1,5 +1,5 @@
 {
- "ai_calls": 16,
+ "ai_calls": 17,
  "alerts": [],
  "blocked": [
   {
@@ -52,6 +52,20 @@
    "score": 25,
    "story": "china-deep-submersible-tests",
    "title": "China launches deep-sea expedition in Indian Ocean",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "phoenix-tanker-bicycle-collision",
+   "title": "93-year-old woman killed after collision with propane tanker in Vermont",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "history-trivia-list",
+   "title": "Northrop N-3PB — History, Specs & Stories",
    "us": false
   }
  ],
