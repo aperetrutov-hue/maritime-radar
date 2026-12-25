@@ -1,5 +1,5 @@
 {
- "ai_calls": 233,
+ "ai_calls": 234,
  "alerts": [],
  "blocked": [
   {
@@ -1247,6 +1247,13 @@
    "score": 75,
    "story": "seoul-ship-collision-spill",
    "title": "South Korea battles oil spill after tanker collision",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "drug-seizure-vessel",
+   "title": "Coast Guard Arrests Seven Smugglers, Seizes 8,450kg of Fertiliser Bound for Myanmar",
    "us": false
   }
  ],
