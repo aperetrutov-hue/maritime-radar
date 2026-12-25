@@ -1,5 +1,5 @@
 {
- "ai_calls": 181,
+ "ai_calls": 182,
  "alerts": [],
  "blocked": [
   {
@@ -929,6 +929,27 @@
    "score": 50,
    "story": "new-york-harbor-boat-capsizing",
    "title": "Boat captain pleads guilty in deadly NY Harbor capsizing",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "jindo-tanker-collision",
+   "title": "Cargo Ships Collide off Jindo, Spilling Bunker C Oil... Damaged Vessel Enters Mokpo Port as Hull Breach Sealing Begins",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "gloucestershire-road-collision",
+   "title": "Person fighting for life after Christmas morning collision in Gloucestershire",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "coast-guard-missing-person-search",
+   "title": "2 fishermen rescued after boat capsizes on Nantatchie Lake in Grant Parish",
    "us": true
   }
  ],
