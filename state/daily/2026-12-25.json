@@ -1,5 +1,5 @@
 {
- "ai_calls": 136,
+ "ai_calls": 137,
  "alerts": [],
  "blocked": [
   {
@@ -795,6 +795,27 @@
    "score": 60,
    "story": "oman-vessel-accident",
    "title": "Two Indian crew members missing after vessel incident near Shinas",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "malaysian-soldier-search",
+   "title": "Malaysian Army Searches for Missing Soldier in Sungai Sedili: 5 outlets compared",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "coron-ferry-fire",
+   "title": "Eight remain missing in Coron ferry fire—Coast Guard",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "gloucestershire-road-collision",
+   "title": "Person fighting for life after Christmas morning collision in Glouchestshire",
    "us": false
   }
  ],
