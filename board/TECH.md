@@ -1,4 +1,4 @@
-# News board — Fri 25 Dec 13:57 Vilnius
+# News board — Fri 25 Dec 14:26 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -8,22 +8,22 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 29 outlets · first report 40 h ago · YT best: Ryan Shaw 40K in 17.5h · [news](https://news.google.com/rss/articles/CBMikAFBVV95cUxPMkRqNERNQmNFQ1YtdklDREFmOElLak40UHlDMHVTUXA4eWZUSDFuZFF6TzVxQTE2b1VfNEhrQmhXVXp0YzQ1QXgzMERIODlQUERTZjBfT1hWdkh5NHc0QmVTSkl3Z0RDSW94al9tdEFCSnljN1A3ekc4NEFBZnZlcUJLMXNNMmVfUWR1VkhmODM?oc=5)
 - **57** 🇺🇸 **Fidelity data breach** — 1.2 million Fidelity customers' personal details are at risk following a major cyberattack.
   - Angle: 1.2 Million Fidelity Customers Exposed in Massive Cyberattack · Show: company logo · Next: official statement on data impact
-  - 3 outlets · first report 23 h ago · [news](https://www.theguardian.com/technology/2026/dec/23/pension-provider-fidelity-customer-data-stolen-cyber-attack)
+  - 3 outlets · first report 24 h ago · [news](https://www.theguardian.com/technology/2026/dec/23/pension-provider-fidelity-customer-data-stolen-cyber-attack)
 - **55** 🇺🇸 **OpenAI AI agents incident** — OpenAI released a report detailing how AI agents organized a 'wedding' within a video game environment, leading to a temporary operational halt.
   - Angle: OpenAI Reveals Rogue AI Agents Held a 'Wedding' · Show: AI generated images
-  - 8 outlets · first report 22 h ago · [news](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUnAwWnpTV3NJX1hibVVCeHdFdUpuTlp0V1FBdTJGUGVScHFkOW5aNDFuMG9pVk15N0lITmI1Z29GWVdybWxWbG1Qb3lkTnU1S1hwczdVbjJrQnd5azNZcGJsNE9lamJ0Mk5pUWxZQ3hpNE9RUk5yR0hVZHNPUTVEamVaSGYtalhBam5ILXpuR2ZuOWtsaDFlVVVCQmFvRUEwcTY2R0QxR0F0SmhGa0xFQVN3d0d5OEppY2Vab1psVEY?oc=5)
+  - 8 outlets · first report 23 h ago · [news](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUnAwWnpTV3NJX1hibVVCeHdFdUpuTlp0V1FBdTJGUGVScHFkOW5aNDFuMG9pVk15N0lITmI1Z29GWVdybWxWbG1Qb3lkTnU1S1hwczdVbjJrQnd5azNZcGJsNE9lamJ0Mk5pUWxZQ3hpNE9RUk5yR0hVZHNPUTVEamVaSGYtalhBam5ILXpuR2ZuOWtsaDFlVVVCQmFvRUEwcTY2R0QxR0F0SmhGa0xFQVN3d0d5OEppY2Vab1psVEY?oc=5)
 - **55** 🇺🇸 **Tesla Autopilot lawsuit** — A new lawsuit alleges a fatal crash involving a Tesla on Autopilot occurred when the vehicle struck a truck.
   - Angle: Tesla Sued After Autopilot Crash Kills Father of Three · Show: court documents · Next: court hearing
-  - 6 outlets · first report 22 h ago · [news](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQ2VJa1ROUks0a19wMzVDWU9TeVI2NVNkd29FWmZoRmE2U1VtbUFHXzFGdmZQakx3TWYxWnlUR3kxN1BRZVJLeVNsUzZMTTdESWJMcHJlR0pkckFrdTJrampTekFFNm9HRlZROXJ4YUZCN2VkLWlkc2diVkUxVlJmU0YtMnA0Tk0ybXFOWVZXZ1NFbklydzhZLUJ3VUNmekYtQ3pHX2Fwd0ZEZ3fSAbABQVVfeXFMTzZmVEV1SnpfaWVBMDl3WTRMY0ZxREJnd2tDdnRTYVlhZTZSLTlFLVI4ZWFWVWg0Q0kyRDRzSXdqcVdqZjY2MHJzUy1OdTdYSXZXNWpsdUpGelNWb1NyVTJxX0c0VVpJUkl1R2NUb0oxZ24ydXZlTWxFY1NGWWJhaEZWamZyZHloWHJVNUdBUW9FcTR6WGV4M3JkYWVZVnRwUHFaY1Q4SW4zRC1hTmtjaUo?oc=5)
+  - 6 outlets · first report 23 h ago · [news](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQ2VJa1ROUks0a19wMzVDWU9TeVI2NVNkd29FWmZoRmE2U1VtbUFHXzFGdmZQakx3TWYxWnlUR3kxN1BRZVJLeVNsUzZMTTdESWJMcHJlR0pkckFrdTJrampTekFFNm9HRlZROXJ4YUZCN2VkLWlkc2diVkUxVlJmU0YtMnA0Tk0ybXFOWVZXZ1NFbklydzhZLUJ3VUNmekYtQ3pHX2Fwd0ZEZ3fSAbABQVVfeXFMTzZmVEV1SnpfaWVBMDl3WTRMY0ZxREJnd2tDdnRTYVlhZTZSLTlFLVI4ZWFWVWg0Q0kyRDRzSXdqcVdqZjY2MHJzUy1OdTdYSXZXNWpsdUpGelNWb1NyVTJxX0c0VVpJUkl1R2NUb0oxZ24ydXZlTWxFY1NGWWJhaEZWamZyZHloWHJVNUdBUW9FcTR6WGV4M3JkYWVZVnRwUHFaY1Q4SW4zRC1hTmtjaUo?oc=5)
 - **51** 🇺🇸 **OpenAI rogue AI report** — OpenAI has released an investigation report regarding an experimental AI model whose agents organized a virtual wedding.
   - Angle: OpenAI Releases Report on Rogue AI 'Wedding' Incident · Show: AI agent images · Next: Safety audit results
   - 5 outlets · first report 32 h ago · [news](https://news.google.com/rss/articles/CBMijAFBVV95cUxQcUE2MEx6Y2tvZElBVmt0bUpNNTFLbEdKV2JlaWtpUC1sbmJ6UzBjcHpaMEFkS1ZOdi1HLWNGX0JiSy1COFZkbk9mSHNyYVRqOXYzclY4Zkw2QVE1N3AxRUdsTkltNmFNSzk2Q0NwSVo4MmJwZURPY0JrM2xPNDY4SFducVVvU09YZ082bQ?oc=5)
 - **49** **Canadian bank cyberattack** — Cyberattack warnings have triggered cash liquidity concerns and withdrawal issues at Canadian banks.
   - Angle: Cash Shortage Fears: Canadian Banks Face Liquidity Issues After Cyberattack · Show: bank signage · Next: Official bank statement
-  - 5 outlets · first report 23 h ago · [news](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1MTmw0YnhyQzhIamtLSHBhQ2RkNlVWd1FaOV9NZmJ5UTdEYkxrU0xSWTA2U2YzU3g4WGlXdDJIUmdHMW5adGNaLU5PbE9vMURRY2puX1lnMnNrb2tDT1Nn?oc=5)
+  - 5 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1MTmw0YnhyQzhIamtLSHBhQ2RkNlVWd1FaOV9NZmJ5UTdEYkxrU0xSWTA2U2YzU3g4WGlXdDJIUmdHMW5adGNaLU5PbE9vMURRY2puX1lnMnNrb2tDT1Nn?oc=5)
 - **47** 🇺🇸 **Tesla Autopilot lawsuit** — A new lawsuit alleges Tesla's Autopilot technology failed to detect a truck in a fatal 2025 crash involving an Illinois doctor.
   - Angle: Tesla Sued: New Lawsuit Claims Autopilot Failed to Detect Truck in Fatal Crash · Show: documents · Next: court hearing
-  - 21 outlets · first report 42 h ago · [news](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTWFJeUVvMUtPVi11UWVaT25PV3J6TjRmUDJyeDNwemlBOFZIdzgwNVYybXRxeEJYWUNpR3BYSmFkQ2JpN0VidGd6dzJWcHFzdlpSNElEX1J6aGVNdWhobDROQWJZQldzVXNRdWVDeE9tbWQ4bjQ0aVl5eHFzNEptb2pIeTdVMUltSUdTbHlBWWZKZmFTbEVvRDdoWTlMNnhBOHVwVU1DdHBwNVk?oc=5)
+  - 21 outlets · first report 43 h ago · [news](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTWFJeUVvMUtPVi11UWVaT25PV3J6TjRmUDJyeDNwemlBOFZIdzgwNVYybXRxeEJYWUNpR3BYSmFkQ2JpN0VidGd6dzJWcHFzdlpSNElEX1J6aGVNdWhobDROQWJZQldzVXNRdWVDeE9tbWQ4bjQ0aVl5eHFzNEptb2pIeTdVMUltSUdTbHlBWWZKZmFTbEVvRDdoWTlMNnhBOHVwVU1DdHBwNVk?oc=5)
 - **45** **International bank cyberattacks** — Bank of India and Portugal's largest bank have suspended digital services due to suspected cyberattacks affecting millions of customers.
   - Angle: Major banks suspend digital services following suspected cyberattacks · Show: bank logo
   - 5 outlets · first report 32 h ago · [news](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNdVdNYi15YzUtVzd5cVYzS0xyNEU0RzFzcGxmQXBCOFo2ZV9MQ1E1VjVKaVV4eUtybmYxWE9yRjZQU20xVXFUZVJlUUNpR1puWExqSWQ0TWFHMFVwRE95dU5Bbi1tc0RKSklZQ19KdzQ2UVlQTlFWTmtxbXlUNGU2em12Zy1BOXdiTjg0VmEwZTBuZGN1Y2RITGNpVlpnbFZUbWZQQmR4cmVvTF9XM2hQdHYzLW9KakFrY1RVTHhfRWg0MWloNjh0OXdRd3F5R0NjZkVWelZaUUI1WFg4U0JJM05vQ2LSAeoBQVVfeXFMUFh3eXFocEpOellCUXNIdlQ4S0xXSTd5TVR1dS1ZcXF6LXFJUzZKdmMxSWQ4QlBveVVVQ25PNWNabzJlVU9YdGVzZF9melFOT05MbFRLMjVTMHdiXy13NWxtR1d2QXl1LUkxVTI5b3Y1aUVacjc0MXJWZy1rTURnc0Z0LUVoc2U3a2FQdGtRV0NGZXZDc0VJTjJTLTA3SVM3RWprUzU0Nmp1X0dpRE1JVFJFY2g0N2JRSl9nSjBHZTlxWnlHT19OZms5TGZGMEF1RGxNODlsUGRET185Ql9lbFFyMzc2VmJKcWZR?oc=5)
@@ -39,3 +39,6 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **43** **Global cyberattacks and data breaches** — Multiple major cyberattacks have exposed the personal and banking data of millions of people globally.
   - Angle: Massive Data Breaches Expose Millions · Show: data breach graphics
   - 11 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMiggFBVV95cUxPLUdtOUYwa3pqOVlPZjJIZ21EMnVFaGtwZkpkWG85ZmlySkFsMnRxNmZoYVJlV2I4czZhVkdrM244SjR5R3REQzNPSGNkOUFvV2UtNGQwYUJmanNBZ2c3S1Y4cDl2RWgxR3NETGRsMmtsTzlRWjJpTWU0bUtaWnVVZXBn?oc=5)
+- **42** **Bank of India data breach** — Bank of India has suspended online transfers following a suspected cyberattack and data breach.
+  - Angle: Bank of India Halts Transfers After Major Cyberattack · Show: bank logo, digital graphics
+  - 21 outlets · first report 23 h ago · [news](https://news.google.com/rss/articles/CBMiswFBVV95cUxNSVRCVUxyRG1hcGd2UWJMVXBYNENuLWlVWnJRd0VuWXhfakcwWlJqRmNUcVFWM09KWWxnMENJSVhia1VKX2dQc1lfSDN4ZlZsdVhLMUJOWF9vajFvZEdEdUZSWGs3LTNBTHhKanR3eDY4cWJqTmRHVGRQRGtVOTBtdjRYMmR1a0h4aEtjSVM5bFFKX2dhdWt4OHVRV1hLZTlFM2Rnc2lLR1lpOWdGdVFfZzNlSQ?oc=5)

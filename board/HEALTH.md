@@ -1,14 +1,14 @@
-# News board — Fri 25 Dec 13:57 Vilnius
+# News board — Fri 25 Dec 14:26 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## HEALTH
 - **51** 🇺🇸 **King County measles cases** — A fourth child has been diagnosed with measles in King County, Washington, in just one week.
   - Angle: Fourth child diagnosed with measles in King County in one week · Show: health department graphics · Next: Additional case reports
-  - 7 outlets · first report 17 h ago · [news](https://news.google.com/rss/articles/CBMikgJBVV95cUxPMWU5aWpFekRzMFR5cVhwdTFab3dISi1NZFl1ckVCb21fUy1xVjA2aEJvcGtpdi1SZ3VvQzMtMmVkbHM5UmVIR3BlUlZINk9nNXRQUTNFV0M3bUhuemxPR0xyRUZPblRfLW8xYzlsRTJJYVFxRURQa0hFVW1BTEdIbEFRSTE1ekFKXzhpU1hmWnNMRE9SREJtWUEwVHpicksxdEs3WWhjV09WSjZSU09uVVgwRHZpNzVyV1ZWemhORW9BZ01oS3JaNFZhU2liWnozS0hGeExodk5VV1dkOTF6N2p0czFTLU9XRGZ6SjRsdHBROGZoLXk0dnJJbS1KQjNVdDBfOXBHVDlTbXQyc1BDcUlB?oc=5)
+  - 7 outlets · first report 18 h ago · [news](https://news.google.com/rss/articles/CBMikgJBVV95cUxPMWU5aWpFekRzMFR5cVhwdTFab3dISi1NZFl1ckVCb21fUy1xVjA2aEJvcGtpdi1SZ3VvQzMtMmVkbHM5UmVIR3BlUlZINk9nNXRQUTNFV0M3bUhuemxPR0xyRUZPblRfLW8xYzlsRTJJYVFxRURQa0hFVW1BTEdIbEFRSTE1ekFKXzhpU1hmWnNMRE9SREJtWUEwVHpicksxdEs3WWhjV09WSjZSU09uVVgwRHZpNzVyV1ZWemhORW9BZ01oS3JaNFZhU2liWnozS0hGeExodk5VV1dkOTF6N2p0czFTLU9XRGZ6SjRsdHBROGZoLXk0dnJJbS1KQjNVdDBfOXBHVDlTbXQyc1BDcUlB?oc=5)
 - **47** 🇺🇸 **Measles exposure warning** — Health officials have issued warnings regarding potential measles exposure at medical facilities in Virginia and Michigan.
   - Angle: Health officials warn of potential measles exposure in Virginia and Michigan · Show: none
-  - 6 outlets · first report 39 h ago · [news](https://news.google.com/rss/articles/CBMipwFBVV95cUxNTmN3NExleGVVRnNQZG45TkIzNEhPb0JDY0h6UjdfU3lac3lWVDNEVWxKYmpxTlI1d3pxdjJab0hQTjRfdEVOclU0ZU1oVnVENlBiLTllNHlXZGFTSjQwRHd6YmptNHNiNXFkeVVQbkFGbjNCaGRINkJBUlEyd1RqeUNDUWJYTzFDMkpBdThxVjd0WWNoeTl3YkIwTWVSYmZDR3RaYndwTdIBrAFBVV95cUxPWFFidkNESTk5d19PYjJaS3NXWkhfMUJ0OXpOamdnaDBqNWdlMlo2aVozS2VXNFdrdmJWUXg1VWsyNTJYUTFsQUN1Q2ZIUUtxQlNIZXBVLTN2Y0hVMTNqdmhVMVBsYU5aalNiOHpyam1QUmU1UzFsYXBMeW43bk95ZGlhSXd1eDdZZE5ITnJQU0Z6ZUZ6MVB2ZVZJdjFJd0lNYWYzMHpPMmxhUU9O?oc=5)
+  - 6 outlets · first report 40 h ago · [news](https://news.google.com/rss/articles/CBMipwFBVV95cUxNTmN3NExleGVVRnNQZG45TkIzNEhPb0JDY0h6UjdfU3lac3lWVDNEVWxKYmpxTlI1d3pxdjJab0hQTjRfdEVOclU0ZU1oVnVENlBiLTllNHlXZGFTSjQwRHd6YmptNHNiNXFkeVVQbkFGbjNCaGRINkJBUlEyd1RqeUNDUWJYTzFDMkpBdThxVjd0WWNoeTl3YkIwTWVSYmZDR3RaYndwTdIBrAFBVV95cUxPWFFidkNESTk5d19PYjJaS3NXWkhfMUJ0OXpOamdnaDBqNWdlMlo2aVozS2VXNFdrdmJWUXg1VWsyNTJYUTFsQUN1Q2ZIUUtxQlNIZXBVLTN2Y0hVMTNqdmhVMVBsYU5aalNiOHpyam1QUmU1UzFsYXBMeW43bk95ZGlhSXd1eDdZZE5ITnJQU0Z6ZUZ6MVB2ZVZJdjFJd0lNYWYzMHpPMmxhUU9O?oc=5)
 - **45** 🇺🇸 **bird-flu-la-county** — 
   - Angle: LA County Issues Health Order Amid Bird Flu Threat · Show: health order document
   - 3 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNT3FFcGFOVnZ2WnduZ3A5VDdjQ3VKOWltSkREdUJNcnRwdzlNV2lIeEFTU0dNTzBfQ1BPZzhXbHZDWV9pUG1fUTN0QzlYTUFwMW1HOXJkbDNIcXo2dXlVekhyNmljZTZlQmh5WjhXM25weHJKeHNuYjZJeUc1TTVaNEQwRXBHWlhaZzQ2cnc4R1FSa3k4a1R1QmV3bWYtVUZseU9BQ2RVWDkxdFU3djJtVGhsSzhaUHhiRUV4ekdOeVdEVXRwVWprTHVZZUROcWJpbko1OHNDVWlib00?oc=5)
@@ -35,7 +35,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 11 outlets · first report 32 h ago · [news](https://news.google.com/rss/articles/CBMiekFVX3lxTE5icWpMVW9GUThIcU1GdFVtWkFUUndvcW1aamx3Ung1WTl5aHVYTWdkNUVYcllUZkNkSnBBQjdrSzdZbU5MRHlvbnowd0UwWUIzMUNURnByQ0ljdWNZSGc3VHFicWhnb3hJQmRKblRTTHRTMzZNMTl6b1pB?oc=5)
 - **41** 🇺🇸 **Measles exposure warnings** — Health officials in Virginia, South Carolina, and Delaware have issued warnings regarding potential measles exposure at several medical facilities.
   - Angle: Measles Exposure Alerts Issued Across Multiple US States · Show: hospital signage
-  - 10 outlets · first report 39 h ago · [news](https://news.google.com/rss/articles/CBMihgFBVV95cUxNM0hyTjNJanJWMk12MGNheUFhemp4bFdubTlsRHZxVndLeTdjbklQTk5pT0pUME4zWTdHTVRyY09yRkY3V0tQM05VRlhFM01NNDJWWUlrVmZOWE5GVFhoUWFjMFFla2U4WVFjUTBiZGJ1Y3JPcGllU2c4VUtlckpfcnJscVM3Zw?oc=5)
+  - 10 outlets · first report 40 h ago · [news](https://news.google.com/rss/articles/CBMihgFBVV95cUxNM0hyTjNJanJWMk12MGNheUFhemp4bFdubTlsRHZxVndLeTdjbklQTk5pT0pUME4zWTdHTVRyY09yRkY3V0tQM05VRlhFM01NNDJWWUlrVmZOWE5GVFhoUWFjMFFla2U4WVFjUTBiZGJ1Y3JPcGllU2c4VUtlckpfcnJscVM3Zw?oc=5)
 - **41** 🇺🇸 **Measles wastewater detection** — Measles has been detected in South Carolina wastewater, prompting health warnings across multiple states.
   - Angle: Measles Detected in South Carolina Wastewater · Show: health alert graphic · Next: Public health update
-  - 8 outlets · first report 34 h ago · [news](https://news.google.com/rss/articles/CBMihgFBVV95cUxNM0hyTjNJanJWMk12MGNheUFhemp4bFdubTlsRHZxVndLeTdjbklQTk5pT0pUME4zWTdHTVRyY09yRkY3V0tQM05VRlhFM01NNDJWWUlrVmZOWE5GVFhoUWFjMFFla2U4WVFjUTBiZGJ1Y3JPcGllU2c4VUtlckpfcnJscVM3Zw?oc=5)
+  - 8 outlets · first report 35 h ago · [news](https://news.google.com/rss/articles/CBMihgFBVV95cUxNM0hyTjNJanJWMk12MGNheUFhemp4bFdubTlsRHZxVndLeTdjbklQTk5pT0pUME4zWTdHTVRyY09yRkY3V0tQM05VRlhFM01NNDJWWUlrVmZOWE5GVFhoUWFjMFFla2U4WVFjUTBiZGJ1Y3JPcGllU2c4VUtlckpfcnJscVM3Zw?oc=5)
