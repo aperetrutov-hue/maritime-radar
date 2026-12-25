@@ -1,5 +1,5 @@
 {
- "ai_calls": 50,
+ "ai_calls": 51,
  "alerts": [],
  "blocked": [
   {
@@ -245,6 +245,27 @@
    "score": 55,
    "story": "china-coast-guard-rescue",
    "title": "China Rescues Four Malaysian Sailors In South China Sea",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "highway-accident",
+   "title": "Car slams semi-truck head-on in major crash, closing SLO County highway overnight",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "china-deep-submersible-tests",
+   "title": "Deep Sea Chronicles: Matsya 6000 en route to crewed underwater trial",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "seoul-ship-collision-spill",
+   "title": "2 tankers collide off S. Korea's southwestern coast, causing oil spill",
    "us": false
   }
  ],
