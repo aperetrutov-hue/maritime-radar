@@ -14319,24 +14319,24 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-25T03:50:09+00:00",
+  "brk_at": "2026-12-25T04:09:23+00:00",
   "brk_score": 85,
   "checked_old": null,
   "first_seen": "2026-12-24T22:37:30+00:00",
   "headlines": [
-   "Tanker collision off Jindo spills oil, prompts level 3 response",
    "Two vessels collide off Jindo on Christmas morning, raising oil spill fears",
    "President Lee on Ship Collision off Jindo: \"Prevent Spread of Pollution... Ensure Safety\"",
    "South Korea battles oil spill in rough seas after tankers collide",
    "2 tankers collide off South Korea's southwestern coast",
-   "President Lee Orders All-Out Effort to Contain Pollution After Ship Collision Off Jindo"
+   "President Lee Orders All-Out Effort to Contain Pollution After Ship Collision Off Jindo",
+   "Bunker C Oil Spills After Vessels' 'Rear-End Collision' off Jindo; Cleanup Hampered by Bad Weather"
   ],
   "hot": "jindo-tanker-collision",
-  "last_seen": "2026-12-25T03:50:09+00:00",
+  "last_seen": "2026-12-25T04:09:23+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUmRDeUJRSUV1RExyRm1Ya2lrTzItT29TQnlHM212T1F1YjlCQThHR1l0TDA4MHd2OWVmWkNaN196VTZaMVgwMUlSUktuOUc5ZUF6UUxFaXM3ZEZmRkItN3NNUHZDcnB0c2QybWN4VnpDOTJON0tUeHRkNXl4TjNDTzZWRW5oT014SHNmX2FZSVhWUVRLbGVYOVNnVQ?oc=5",
-   "published": "2026-12-25T03:36:29+00:00",
-   "title": "2 tankers collide off South Korea's southwestern coast"
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5wZ3o2akI4ZTcyT2NoTnZnMjE5bk9xT281MjJGNzJqenBuSHRCNW9KdFRhS3hmc0d6Qm9QbEVQSHJvTGRnQ2gtYXloaVB4YTN5eWppNE5fSnlCRldTWmhhWktmWVE?oc=5",
+   "published": "2026-12-25T04:04:06+00:00",
+   "title": "Bunker C Oil Spills After Vessels' 'Rear-End Collision' off Jindo; Cleanup Hampered by Bad Weather"
   },
   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4zb0ZvMHJIUy1NY2xIUTg3aFV0M0t2RjJHaC1CWndhb0k4c29LZHpfOGl2YkVpTkoyeHNqTGJOa3RycDl2SE92YUctSzl4cVRWN2lZdUozdw?oc=5",
   "names": [],
@@ -14400,6 +14400,11 @@
    {
     "published": "2026-12-25T00:49:26+00:00",
     "source": "국민일보",
+    "trade": false
+   },
+   {
+    "published": "2026-12-25T04:04:06+00:00",
+    "source": "아시아경제",
     "trade": false
    }
   ],

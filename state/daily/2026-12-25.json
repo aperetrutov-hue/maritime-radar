@@ -1,5 +1,5 @@
 {
- "ai_calls": 63,
+ "ai_calls": 68,
  "alerts": [],
  "blocked": [
   {
@@ -21,6 +21,16 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Iran’s IRGC Says It Downed 60th US MQ-9 Drone Near Jask: 11 outlets compared"
+  },
+  {
+   "conf": 60,
+   "reason": "Diplomatic tensions involving Iran and France, potentially impacting maritime security.",
+   "title": "Macron Says He Urged Pezeshkian to Stop “Hostile Actions” Against France: 20 outlets compared"
+  },
+  {
+   "conf": 100,
+   "reason": "Direct attack on commercial shipping in a conflict zone.",
+   "title": "Iranian attack hits third Nakilat LNG carrier in Gulf this month"
   }
  ],
  "items": [
@@ -337,6 +347,13 @@
    "score": 75,
    "story": "jindo-tanker-collision",
    "title": "President Lee Orders All-Out Effort to Contain Pollution After Ship Collision Off Jindo",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 80,
+   "story": "jindo-tanker-collision",
+   "title": "Bunker C Oil Spills After Vessels' 'Rear-End Collision' off Jindo; Cleanup Hampered by Bad Weather",
    "us": false
   }
  ],

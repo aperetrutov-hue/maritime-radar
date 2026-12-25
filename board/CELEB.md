@@ -1,20 +1,20 @@
-# News board — Fri 25 Dec 05:40 Vilnius
+# News board — Fri 25 Dec 06:09 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## CELEB
 - **55** 🇺🇸 **Clint Eastwood plane crash** — New details emerge about the plane crash Clint Eastwood survived at age 21 before his Hollywood career.
   - Angle: The terrifying plane crash Clint Eastwood survived at 21 · Show: archival photos
-  - 13 outlets · first report 46 h ago · YT best: E! News 122K in 21.6h · [news](https://news.google.com/rss/articles/CBMiekFVX3lxTE5iMG9RYWVoRDhITGhqbTdYMXM5b050NHJabWNONVpaTHFvY1JDZDh5WkhjR0R3bXM2cmxyVFY5UVpPNEJaQm16TUNtd2tIajBjU2xwWFFiWnNZY1g2bGFIeDJJMm9lQ2Y3Q2JFMmdmbmdiRlYySnpLSEJn?oc=5)
+  - 13 outlets · first report 47 h ago · YT best: E! News 122K in 21.6h · [news](https://news.google.com/rss/articles/CBMiekFVX3lxTE5iMG9RYWVoRDhITGhqbTdYMXM5b050NHJabWNONVpaTHFvY1JDZDh5WkhjR0R3bXM2cmxyVFY5UVpPNEJaQm16TUNtd2tIajBjU2xwWFFiWnNZY1g2bGFIeDJJMm9lQ2Y3Q2JFMmdmbmdiRlYySnpLSEJn?oc=5)
 - **53** 🇺🇸 **Bam Margera arrested Florida DUI** — Former reality TV star and 'Jackass' cast member Bam Margera was arrested on a felony DUI charge in Ocala, Florida.
   - Angle: 'Jackass' star Bam Margera arrested on felony DUI charge in Florida · Show: police mugshot · Next: First court appearance
   - 24 outlets · first report 47 h ago · [news](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNS1BhM1pUbnhhUktha01GYy1FUlp0MFBxSHFnYVBFM1F5TmtWSll2WE8xTThTVDRfY0lvNE84SWtBTmJfNnhpTER6RG1zRXFjSWVERHJhekRFRUZ6eVhNR1Bua2FYQlY1Tk01VXVnUllhTmotaXlfOW1TcldtWHhRZHBRQjNQWkw2UTJsZDVIdGY2MmtjTS1NZDFRWG9OR2xvVG5zdHVWdXI5ZkNJWDNZNWg2VG4weHA1dDJoRHlZR29EU1RfRWRyUQ?oc=5)
 - **45** 🇺🇸 **Bobby Shantz death** — Bobby Shantz, the 1952 American League MVP and last living Philadelphia Athletics player, died at 101.
   - Angle: 1952 AL MVP Bobby Shantz dies at 101 · Show: baseball photos
-  - 6 outlets · first report 35 h ago · [news](https://news.google.com/rss/articles/CBMikwFBVV95cUxPcGQ0X1RrTURQcktpLWJSR1l5YktQaTRIQ2xKb0pTTEgzNVRmeXQ1eUk4SzA2VkhYN2hBUW5pdmNCT0ZJX3FKUW8xdTVaMm1OT29ueXlvckxsS3V4UnZaTEs1VFdrUS1VeFhBTndXMm9NeE1XWDZWSC1sdjhieGtIeWd3RDFPMUdpSjBsdXlBb3VGV1U?oc=5)
+  - 6 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMikwFBVV95cUxPcGQ0X1RrTURQcktpLWJSR1l5YktQaTRIQ2xKb0pTTEgzNVRmeXQ1eUk4SzA2VkhYN2hBUW5pdmNCT0ZJX3FKUW8xdTVaMm1OT29ueXlvckxsS3V4UnZaTEs1VFdrUS1VeFhBTndXMm9NeE1XWDZWSC1sdjhieGtIeWd3RDFPMUdpSjBsdXlBb3VGV1U?oc=5)
 - **43** **Centella death** — Mexican wrestling star Centella has died at age 25 following a car accident.
   - Angle: Lucha Libre star Centella dies at 25 in car accident · Show: wrestling photos
   - 4 outlets · first report 38 h ago · [news](https://news.google.com/rss/articles/CBMib0FVX3lxTE5GR2dIN0lkZFFZMmdWSkRDdDRRZ1U5R2FXakpyamtxUDBQQnBGSnpQM2Z5d2hmTk5PcjY4VGhjcjVUbDljcEF4MjB5ajBTT0RmWldMLUhKSUtiWG55eVlnTEZCYVJ6VjNyckNhZ3NBMA?oc=5)
 - **43** 🇺🇸 **Jerome Barkum death** — Former New York Jets Pro Bowl pass-catcher Jerome Barkum has died at the age of 76.
   - Angle: Former New York Jets star Jerome Barkum dies at 76 · Show: photos
-  - 6 outlets · first report 10 h ago · [news](https://news.google.com/rss/articles/CBMijgFBVV95cUxPZ0xJbXZtMW5GWkFSelhuLWI4cDE3cEhzWVdiM3ZHeW9SYUtxN1lSWlh1TnNmNXdYZVA1VGtQLXZCejRLUnlqRy1vYURwN2pGWVg4bFFXc3ljOG5ScVRZeGxGZjNpMkNpT2FyVlVTNkx4YzRYanMtZWtxX0d6NUxhNjI1eGY2RVg0WXgwc3lB?oc=5)
+  - 6 outlets · first report 11 h ago · [news](https://news.google.com/rss/articles/CBMijgFBVV95cUxPZ0xJbXZtMW5GWkFSelhuLWI4cDE3cEhzWVdiM3ZHeW9SYUtxN1lSWlh1TnNmNXdYZVA1VGtQLXZCejRLUnlqRy1vYURwN2pGWVg4bFFXc3ljOG5ScVRZeGxGZjNpMkNpT2FyVlVTNkx4YzRYanMtZWtxX0d6NUxhNjI1eGY2RVg0WXgwc3lB?oc=5)
