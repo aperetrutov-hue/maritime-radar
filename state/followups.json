@@ -3373,6 +3373,7 @@
    "nj-christmas-storm-impact",
    "nj-state-of-emergency-storm",
    "northeast-christmas-storm-2026",
+   "norwich-yantic-river-flooding",
    "nyc-christmas-eve-rainfall-record",
    "nyc-christmas-eve-storm",
    "nyc-christmas-eve-storm-downed-trees",
@@ -3783,6 +3784,10 @@
  },
  "christmas-winter-storm": {
   "added": "2026-12-25T15:31:54+00:00",
+  "aka": [
+   "northeast-christmas-storm",
+   "northeast-christmas-storm-travel"
+  ],
   "first": "2026-12-24T20:04:07+00:00",
   "last_check": "2026-12-25T15:31:54+00:00",
   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQM09meWhnZnNmN1JPOXlGN21QUUtTMjV5Y0RTQ19QYVE3SEJBVF9ORnllZ1ZrRWR0QnpiUXV1WWozQTh5YVNCT0xmREd4VXN2RFZtRTlDTEJkUU1RVDNMQjkyTEJBWm5lQU5Lb1E3ZkNiUEtYNUh3WmNTMV9IR0RWU20xaHFOSkJRcDV3aWNMMDBUckk3T3djOXduMG1oTWhJVjFLa1N0R3R1OUw1cFZFNzJteGwyNEY5MS1BR19POHFSUWkzZDhWdGpLMVZETm5MLVdTRTZ2czhuUdIB3wFBVV95cUxOS0RpVE5vNVNaaEgxWEhZcUp6WEl1YnhCVkRMc2ZNU0oycUstRnFFb05Kb0dlYnVYeGRBaEU2UXZ3NENTaFhpNk1HR29Zc1FYZlptbGwxcldPdzQweDM1SGtBdU9oLVBtd25jWklkNVc4U1NVOGlpLUxsLWdhRXRhaWZseDJ1R29kcnIzcW45ZnItSDdtNGVnTkpsX0ZLWjBKb1ZEbkZnT1RZa3pSTU1OM3VjYXFyOGZpREFBcXJjM2MzY1ozLVB6dFJrQ2wwLWlBSHpLZFBSbFl2SndHQnNv?oc=5",
@@ -3827,12 +3832,12 @@
   "added": "2026-12-23T03:29:11+00:00",
   "first": "2026-12-23T02:05:11+00:00",
   "last_check": "2026-12-24T20:50:11+00:00",
-  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTXR5R1Mteld0ZUxYSno5aUxfM3E4UURqRWRzMldOeV9jN0pJVmpETjBQZlZLUTJ6UUp0WVpBOVlnV3RVSHYwSFVCSFR6Z19fTjdLUEEzdE1JT28xNzVpSzVlWG1nREtNQlVKcXRUSFowU1M1Rk80TERIYWJRdTNmc3lGMEF5aWwyLS1razgtcEp1Mm9QMUlxdVlnZU90YzBYUlZRSg?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNd1gyQzEwLXVxWHpGT3R1TlgtN01LTlAxdkkxZC1kUGtDbTVHY2pRZVgwMnU3UE1HZDFDV0ZfTHVkRVZ2M1UxUFVTbnVrckZpRU5Ta1FzaU1DZVR5TmVjaVlPSkxFS3pHMUNNTW5rS2VIRjRONEdyRlpMa3VMV1FodWlPRFNSa3BjeWRKNTN1OVJuZ9IBlwFBVV95cUxQTERCMlBRQmdWZDZMQnExR0ROaHZ1bnh4TnowLWlQX3R0d3RmZWw3VzI5ZFE1MDdqWDVBblQ4Qm9yTy04bi1sWW1HOExmRzdsVVBrSzh4MnRvLTRaQ3lFdU5VY1J1dTNzNjZ2U1pPblNoTjBZOG1nSC1McU9iNGV3NWk3aDNIcG5Hekhfckt2ZzFfR0IxRGlr?oc=5",
   "next": "memorial service details",
   "next_date": "2027-01-05",
   "niche": "CELEB",
-  "one_line": "Legendary actor and director Clint Eastwood has died at the age of 96.",
-  "topic": "Clint Eastwood death",
+  "one_line": "Hollywood legend Clint Eastwood has died at the age of 96.",
+  "topic": "Death of Clint Eastwood",
   "waves": [
    {
     "at": "2026-12-23T03:29:11+00:00",
@@ -4037,6 +4042,16 @@
     "what": "Congress successfully overrode the presidential veto of the Epstein Transparency Act, passing the records disclosure bill into law."
    }
   ]
+ },
+ "connecticut-christmas-flooding": {
+  "added": "2026-12-25T19:55:22+00:00",
+  "first": "2026-12-24T20:16:16+00:00",
+  "last_check": "2026-12-25T19:55:22+00:00",
+  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdFRTZ2FMWVV4VjhNUVBuWjlkRzc1Z093cnlGM3Q4bGxHLVpBUGlsbGRLMmU3bWhKNnpPemtLTmVDN1ZKYVlSZkhQWGVfSG9WaXJ0dndHRHFMc01IU0ZBaUo4Z0lJeVpyLXJNTHhWX0xLSFZlSHhHcEllQ0s0MFRFSVBkemNDeE9UWmdYVzZqb052c3lrOEo0S1phSkl4S0psUEM1bTl3RnBTdGczbUNiaVlPVEx4ZzJ1N3hDWXh5cFk?oc=5",
+  "niche": "WEATHER",
+  "one_line": "Flash flood alerts were issued in Connecticut as residents were warned of life-threatening conditions on Christmas morning.",
+  "topic": "Connecticut Christmas flooding",
+  "waves": []
  },
  "connecticut-i84-fiery-crash": {
   "added": "2026-12-14T11:56:59+00:00",
@@ -4491,7 +4506,7 @@
   "next": "NTSB preliminary report",
   "next_date": "2027-01-25",
   "niche": "FLIGHT",
-  "one_line": "A Delta flight with 196 people on board slid off a taxiway at Minneapolis-St. Paul International Airport during snowy conditions.",
+  "one_line": "A Delta flight with 196 people aboard slid off an icy taxiway at Minneapolis-St. Paul International Airport.",
   "topic": "Delta flight taxiway incident",
   "waves": [
    {
@@ -4668,7 +4683,7 @@
  "east-coast-bomb-cyclone-forecast": {
   "added": "2026-12-25T19:26:21+00:00",
   "first": "2026-12-25T11:05:00+00:00",
-  "last_check": null,
+  "last_check": "2026-12-25T19:55:22+00:00",
   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQLVpURFY4YktsWDJkV2RXeC12MlY1dVd0X1gwUFJUX1o0ZGFpTllFejdGdW5HbXlYcHRtZTl4LURnN0tpak1QWHd0TzdiXzJ2Z2M1TXNIaXVreEh6QnZUeGozalNqNGtCZ3pFV1dsNVY1YmtLemN3OWlNaEV1aWVFcFk1cWpRM2U1N1JaVjVyU19EVjhiLUtSbnBKeWhVM3c0NkR3?oc=5",
   "next": "Storm landfall",
   "next_date": "2026-12-28",
@@ -5302,7 +5317,7 @@
  "flatbush-brooklyn-building-collapse": {
   "added": "2026-12-14T17:16:54+00:00",
   "first": "2026-12-13T18:48:48+00:00",
-  "last_check": "2026-12-22T19:30:56+00:00",
+  "last_check": "2026-12-25T19:55:22+00:00",
   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZTZUTWw4TGxHNXByMEU5RG93b1gtN3FqUVlWU3FNaUswU0lIRUZhVHV5alFPdmZ3aGk4Tm9ZN3pNZVlsOG5fYjBna2FLTC03LVBmdm5sdEl6ckJHSkR1Zlg4YnNndTVBa0xDM3liOXgxTlRsX0J1bjRObmNTS0R5cG5qYnVBSUJ3Nl95UW4zbElvVXJwaDRkaXBxY0NGZTFyaEtGa0xSbjV2R1hp?oc=5",
   "next": "rebuilding update",
   "next_date": "2027-01-05",
@@ -6648,18 +6663,18 @@
   "added": "2026-12-25T02:41:53+00:00",
   "first": "2026-12-24T20:15:00+00:00",
   "last_check": "2026-12-25T02:41:53+00:00",
-  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNYXRma0ZseXJYMVRPSWdzTnc2QzduQXdHT1V0VUwyVmQyODYyRllGVGZ4VHlLSU02SGlOdVN5OHYxTXl6N0J0T2IxTXc1OUVsWDJRdUhraUV6RTZzZFBsQ0F1dldZb21oMGctcm1JTkg5MXYzcTNhcVFIMHdCSEdza3BGVXpCR3Z0d3U2aURXRDhIV0VlSGFyaURNbXZsSmVWMkFGam00NNIBrAFBVV95cUxOdlljSS1IbWZIRzZqNGc5S1VTLTNidFNtT0FLUi04dnBGd1NRU1BEcFhYSUtGTDF1d2V0cEdpUFhlNzd1QmE4YUFtMS1kdWQ3RFhPQzhsTEtzNjV2aTJBa0pydzNDQVNoSlJxZnRnWUs4WWQxSExSRWktUDdXUGNXS3RQNVJ2LWt6UUlOMVdFbTd5eWdsajZIVlB0Z2FTWkdyYWo0aDgwaWdWRTFX?oc=5",
-  "next": "Damage assessment report",
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZ1Q0Wld6RERzcnlCVTlScTF4QU91c0NDV3ZVZEUySzMxYUhHdHRyUjBHMWl3TWhFZTRzRVhWQjZLdDBlemJYUU5SdHl1NnkwSFJyZm9qUUVsc19DR3dyaXlRZDJHR2tudkhKZDlucVBsazlzRmdXaHJpZ0dEY0NmN3lTUmlUeHhfTldJUGNKeTFEX2prcTRyRmJieTZPd1BHSmc?oc=5",
+  "next": "damage assessment report",
   "next_date": "2026-12-28",
   "niche": "WEATHER",
-  "one_line": "Governor Kemp declared a state of emergency as severe storms caused widespread flooding across Georgia.",
-  "topic": "Georgia flooding state of emergency",
+  "one_line": "Governor Brian Kemp declared a state of emergency as heavy Christmas Eve rains flooded roads across southern Georgia.",
+  "topic": "Georgia flooding emergency",
   "waves": []
  },
  "georgia-flooding-evacuations-11-inches": {
   "added": "2026-12-25T19:26:21+00:00",
   "first": "2026-12-24T11:20:21+00:00",
-  "last_check": null,
+  "last_check": "2026-12-25T19:55:22+00:00",
   "link": "https://youtu.be/2ZQflW45qt8",
   "niche": "WEATHER",
   "one_line": "Torrential storms dropped 11 inches of rain in Georgia, washing away roads and prompting mandatory neighborhood evacuations.",
@@ -6725,7 +6740,7 @@
  "gulf-coast-severe-weather-threat": {
   "added": "2026-12-14T10:00:56+00:00",
   "first": "2026-12-13T14:54:56+00:00",
-  "last_check": "2026-12-22T19:01:40+00:00",
+  "last_check": "2026-12-25T19:55:22+00:00",
   "link": "https://youtu.be/QMGIoIMdIj8",
   "next": "Damage assessment report",
   "next_date": "2026-12-18",
@@ -8876,12 +8891,12 @@
   ],
   "first": "2026-12-23T15:02:42+00:00",
   "last_check": "2026-12-24T21:48:34+00:00",
-  "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxONHNJalVjemRXQUJDckpCMVBtUEpMVzRJb1VVVVNTWUN6U2M2bUptVHhUZzlVOHRNT0owendkRkNPNVNHS2k3elVMMDdsSVJFMU1ORGxzR21IM1lfNkRyUy00QWxsT1BTOFc1NmtvVzZEMkg5UFRWVTkyVXA4c3E0WEgwRmlPY2R6Qm5RVG81a2ZPTjhPdV9JbC1QOWVvTUZOajEzSjlhZm5xOTA5TVJidGY5dEQ5ck5KZlVnczY4bnFnTTU0LWh2TXJ4OXlWTWx2MFpLQUZWWTd2VTBzbS1EaFlvU2Z2dw?oc=5",
-  "next": "OSHA incident report",
+  "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQSi1rc3pRcW9Yb3kzUEtWU0c2aGJlNHFTR3Rja3pKQVlJbWxWd2tyUk5BdkJJRTRwd29DWWhkejdLcnE5QlF2WWlYbjV1S0szSkhFdVgxWExfN0xqV3VDMTV4VHRCeXNZb0k3c0ctcXQ5UVYwZU1nOS1sa0NwbWNWWWZucmtwT3hKSlRKMWktemRQeEdkeUU3QkFLUUtrLWdKSThxOW1xLTZ5WUt5VGx5Z0NVYWxHT3EzZEFFYWJjbElONWh4ZnFnUDEyV09pQ1l6ODR2aHdWU3dLSGs?oc=5",
+  "next": "OSHA investigation report",
   "next_date": "2027-01-25",
   "niche": "ENG",
-  "one_line": "The Webb County Sheriff confirmed that three workers were killed and several others injured when a warehouse structure collapsed near Laredo, Texas.",
-  "topic": "Laredo Texas warehouse collapse deaths",
+  "one_line": "Three workers were killed when a warehouse under construction collapsed near Laredo, Texas.",
+  "topic": "Laredo warehouse collapse",
   "waves": [
    {
     "at": "2026-12-24T21:48:34+00:00",
@@ -10021,6 +10036,21 @@
     "what": "LyondellBasell has officially reported an operational disruption at the Channelview facility following the recent fire incident."
    }
   ]
+ },
+ "maine-christmas-power-outages": {
+  "added": "2026-12-25T19:55:22+00:00",
+  "aka": [
+   "northeast-christmas-storm-outages"
+  ],
+  "first": "2026-12-24T20:06:00+00:00",
+  "last_check": "2026-12-25T19:55:22+00:00",
+  "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5LMzdHakVRSHZoaUdHOHpBeDlKYnhrb3JJMXNvQmxIZVFYLUZReDFSSDh5eHVQc3pHUXB0M01uSnJ6UGdXY0V6T2F3c1NDSFJfTVotTGlEZlhzMXdwYlk5MXhpcHcwX203MmROUlBNZHA1dTJjTEVr?oc=5",
+  "next": "power restoration updates",
+  "next_date": "",
+  "niche": "ENG",
+  "one_line": "Tens of thousands of residents in Maine are without power following a Christmas Eve storm.",
+  "topic": "Maine Christmas power outages",
+  "waves": []
  },
  "maine-new-hampshire-christmas-storm-flooding-power": {
   "added": "2026-12-25T18:56:42+00:00",
@@ -11894,10 +11924,10 @@
  "nvidia-ceo-jensen-huang": {
   "added": "2026-12-16T08:57:31+00:00",
   "first": "2026-12-16T03:03:31+00:00",
-  "last_check": "2026-12-22T19:01:40+00:00",
+  "last_check": "2026-12-25T19:55:22+00:00",
   "link": "https://youtu.be/d-pA4J3XEoI",
-  "next": "corporate response",
-  "next_date": "2026-12-20",
+  "next": "Official statement from Jensen Huang or legal filings",
+  "next_date": "2026-12-30",
   "niche": "TECH",
   "one_line": "Nvidia CEO Jensen Huang faces public scrutiny following reports regarding personal conduct.",
   "topic": "Jensen Huang affairs scandal",
@@ -11928,6 +11958,15 @@
     "outlets": 8,
     "size": 9,
     "what": "Nvidia CEO Jensen Huang disclosed additional affairs to U.S. lawmakers during closed-door hearings."
+   },
+   {
+    "at": "2026-12-25T19:55:22+00:00",
+    "headline": "Nvidia board 'does not intend to reinstate' Jensen Huang - ABC News",
+    "kind": "other",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcWtjSE1NZ0dlck9UMFF1eUxQUGZLU09CRmY3TGZZcmQ3cFVKbWhlVjNoSFB2eTE1VzFZWDN1bEJwaFNURFgxZVBCMFNzSXJtbDhDRW1OTXp4YWNKRy00b3hlam40OWx3X3RWN2FQM3QteDdGbTNfR2R0TUoxVEdmcXJTRTIzZ25aOFFDSGFHVG40Y1d2dEM5VHBNWnBlZXBHcmNxYWloYUVjNDTSAbABQVVfeXFMTmhESzlMa1ljNzgyd3A5Wmd5QlhYQVBER094Y1RDeDRWZVJJZWxNUUl5NU1Sem1fcnZaNnhsQWlfNXJZT21iQnJfeFppcjJId3J6d1VnVHVJXzBrZE9LSllWc0UzSkUzRjNuSFNQazhNVUJYbndYanZNVUkxQmw0Z25RUlp1SjRNWFhnalVFTXJBVVpSVjVoSDR2TlJ6ZEozYU9LSFBJSl9KVnlIXzlCaV8?oc=5",
+    "outlets": 2,
+    "size": 8,
+    "what": "The Nvidia board has officially announced they do not intend to reinstate Jensen Huang following the ongoing personal conduct scandal."
    }
   ]
  },
@@ -11969,6 +12008,7 @@
    "nyc-con-ed-fire",
    "nyc-con-ed-plant-explosion",
    "nyc-con-ed-power-plant-explosion",
+   "nyc-con-ed-substation-explosion",
    "nyc-con-ed-substation-explosion-fire",
    "nyc-con-ed-substation-fire",
    "queens-con-edison-explosion",
@@ -16342,7 +16382,7 @@
  "south-korea-tanker-collision-oil-spill": {
   "added": "2026-12-25T19:26:21+00:00",
   "first": "2026-12-25T00:32:46+00:00",
-  "last_check": null,
+  "last_check": "2026-12-25T19:55:22+00:00",
   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1RUkVYa05Fcjd4Ym1GUXJsZ24tcGFwbVNoUU9xMXdaMTAydVh0bmVpc2w3TnVNS2Nhc3ItdUdFSkxUVHNEZWRzVHg4MVRJVHp2SE1hTWd4QlpITWs4NGdBR1hsSHVjT1FWdmwwUmtCUWFZMTFOdmJwc1djYUw?oc=5",
   "next": "Coast guard cleanup progress report",
   "next_date": "2026-12-27",
@@ -17190,7 +17230,7 @@
  "tesla-cybercab-crash-round-rock": {
   "added": "2026-12-18T01:23:45+00:00",
   "first": "2026-12-17T09:15:00+00:00",
-  "last_check": "2026-12-22T19:01:40+00:00",
+  "last_check": "2026-12-25T19:55:22+00:00",
   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPN3JJdzIwRmtZZURFZlNDSWlrWFc4bFk0NmRYRldJV0hFMldTdzMtenJtc2JOU2NDeTY3dHhvN2RScm1HVV9JbVFKYTU0Z241QnJLODVQNXktRDFqdkdIYnQ0dmJhaWM5c0tXcU5ZczB4UTdCYTJPdTRXUld1NVRMdUtjeHh5RGFpdDVkT1JvMzE0Y2dCNUxWc1ZXSTFZT2lpcVRyWkpZblZLSlh5TlBKcUxmUTM3bl9VLXhoMFNKRXZHWXM?oc=5",
   "next": "Tesla software safety update",
   "next_date": "2027-01-05",
@@ -17926,18 +17966,18 @@
   "added": "2026-12-22T12:10:33+00:00",
   "first": "2026-12-22T12:00:00+00:00",
   "last_check": "2026-12-24T09:06:59+00:00",
-  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSmRyUjBRZW9GVFVzQUZ2SWp3T0trU0NnTDVvTEk1U0YxMlJmakhyVHVzVm1uUUprZFdkVm5UVjYxUUUtX254SElaMkN6b1l6dDlVVE1mZHRTek1sb201NGp6dGotbDBiLVZsNnM4Vnpvd3Y2R1RjWVN1aVYyaWx4YXZ0ajJ2R1JTZWxLVFNleUNOUjhIcXNiVFRqSQ?oc=5",
-  "next": "Storm landfall and damage reports",
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPblhOSzVQT2N5SlRhM3dIOGg1TzNfblRnRGp6aGtSUTFsbDhuQlZHV2lpcURRbGNGTEhCeUtQV2lxNFpsV2w1T0FCbWRTOUt0aTZvUU5GdFB0UnNZTUZSa2ZCR3NvYlJoZGtXa1FnTmNuZ0hPS1BfV0NWMnotTG1YMXh5ZERseTVQLVR2SVhsWUlPX0ljRGxVWnhRZGFfelBBdUFpSnlYUVBRSFdkLUJn?oc=5",
+  "next": "power restoration updates",
   "next_date": "2026-12-24",
   "niche": "WEATHER",
-  "one_line": "A severe winter storm across the US caused widespread power outages and major travel disruptions on Christmas.",
+  "one_line": "A severe Christmas winter storm has caused widespread travel chaos, flooding, and power outages for hundreds of thousands across the US.",
   "topic": "US Christmas winter storm",
   "waves": []
  },
  "us-christmas-winter-storm-2026": {
   "added": "2026-12-25T19:26:21+00:00",
   "first": "2026-12-24T21:17:00+00:00",
-  "last_check": null,
+  "last_check": "2026-12-25T19:55:22+00:00",
   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE51d24wS1I3MnE4QzdJMlJJMnFheUM0aU44VE9NNzgydFlQWFgyWFFEUlRXMFp0NnprbWlMVmV0UEUyZElFV2JxaEZwQmRGRk9RZHFVUWd3?oc=5",
   "niche": "WEATHER",
   "one_line": "A powerful Christmas winter storm has killed five people and left hundreds of thousands without power across the US.",
