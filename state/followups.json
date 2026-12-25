@@ -75,7 +75,7 @@
  "activist-priest-survives-cartel-hit-mexico": {
   "added": "2026-12-20T04:39:24+00:00",
   "first": "2026-12-19T16:33:24+00:00",
-  "last_check": "2026-12-23T15:51:13+00:00",
+  "last_check": "2026-12-25T04:38:48+00:00",
   "link": "https://youtu.be/tC5OLKlnXxQ",
   "niche": "SURVIVAL",
   "one_line": "An activist priest in Mexico survived an assassination attempt by a cartel, releasing dramatic dashcam footage of the ambush.",
@@ -3045,12 +3045,12 @@
   "added": "2026-12-24T09:36:26+00:00",
   "first": "2026-12-23T01:07:48+00:00",
   "last_check": "2026-12-24T09:36:26+00:00",
-  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdTZsYlNGam5fR3V2ckJTNkYzX2oyQWo4Y0IwcmMxSEdiNnlkc052Y2MyYXVyM3RUaVpJMlllQms5OWVQVkk3VWNuQlFTdGgySWFvY0hQclFlQThIU2FnT0lYTHFsVEI5OUlwREtDZF83eWxSN05mbGxObzVrR2VvdnVfZkVSVmhvUnkySFFhcDZUajUtenFCTS1vOA?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNOGQwQXNETmJyd2pQcHJNbTBJbk1yQnl6bUk3Sjc0N3JMaDdZVVluOUlsdkhXOEJYVFBJc2tEdm5laUc3LWdsa3U0ZTUwNjlFWFZtTGkyNDFwYnJMMHRJdHRUYkpMTTdialNhMkw0QW1Jd0FUenpabFdCSjczbTFFYXF1NkxyU3hVaDN6alFrcVIxMEFab21jeXJVXzBKVkIzX2hUa18zcGVwcm92Vl9wX3F3?oc=5",
   "next": "official investigation report",
-  "next_date": "2027-01-25",
+  "next_date": "2027-01-15",
   "niche": "ENG",
-  "one_line": "A chemical plant explosion in China's Shanxi Province has left five people missing and triggered the evacuation of over 1,000 residents.",
-  "topic": "China chemical plant explosion",
+  "one_line": "An explosion at a chemical plant in China's Shanxi Province has left 2 dead and 5 missing.",
+  "topic": "China chemical plant blast",
   "waves": []
  },
  "china-earthquake-december-2026": {
@@ -3315,14 +3315,24 @@
  "christmas-storm-tornadoes": {
   "added": "2026-12-23T15:17:34+00:00",
   "first": "2026-12-23T11:35:07+00:00",
-  "last_check": "2026-12-23T15:17:34+00:00",
+  "last_check": "2026-12-25T04:38:48+00:00",
   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOV3ZXU3pyZWxldlAyMHVJQ1F5Z0tGSW1Kby1jZFROeUJFRHZlSTlnWE1lS3VyMDJfeV9oY29jR1lodFl0U1R1cklDUjkzZHFDUGlpSW5waXF5R3FOS2lmbU1HenBfTEhfRTA3SS1yZkVDbjNnNjRfN0dQZXg5S1lZdDdsM3VnVWN3S3Q5RnliYjRheDZXS05CUEVKbFNqajhQblRGampocTVfNkd4dlVDUlhnZXU?oc=5",
-  "next": "damage assessment",
-  "next_date": "2026-12-24",
+  "next": "Updated casualty counts and damage assessments from affected states",
+  "next_date": "2026-12-26",
   "niche": "WEATHER",
   "one_line": "A severe Christmas storm system has produced deadly tornadoes and blizzard conditions, disrupting holiday travel across the US.",
   "topic": "Christmas storm tornado outbreak",
-  "waves": []
+  "waves": [
+   {
+    "at": "2026-12-25T04:38:48+00:00",
+    "headline": "Christmas week storm brings 90 mph winds and tornadoes as flood risk grows",
+    "kind": "toll",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1TMnpRb1ZReEl0ek1oR3E2aTJQWXFNWFBQNTVOSDZQUXJpRkIxeEVuUTMxVHdvUnJQSzdiVEo2N3lVQkV1OGNPUkJMZk9Xb3hNWHRWODRINGozbW5vY0RMMkZtT0taQVBVak5QaXlONlhMLXZW?oc=5",
+    "outlets": 2,
+    "size": 6,
+    "what": "The Christmas storm outbreak has resulted in at least one confirmed fatality and multiple injuries in Texas."
+   }
+  ]
  },
  "christmas-travel-weather-storm": {
   "added": "2026-12-19T17:21:26+00:00",
@@ -4207,10 +4217,10 @@
  "delhi-dtc-bus-crash": {
   "added": "2026-12-21T16:06:26+00:00",
   "first": "2026-12-21T08:54:02+00:00",
-  "last_check": "2026-12-23T15:17:34+00:00",
+  "last_check": "2026-12-25T04:38:48+00:00",
   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNWkt2STlQRS1VazBKSFdhbVUzczdHN3l0UWFPVHgzS3B1ZWo5WWlNV25zMklrUWsyYzc1aWV4cU1NendKWWM4Z091LTZWM0tfSklKdU00R3ItVXYxYWZRak4tSm13czR4ZW9MSHZJYlFqbUpmSVJyTThVT3FTWkxMODM4VTMwTTQxNTZKYlE2Sll6aG04MzdGYXZtdGVQdmpibkVFaHhZXzZKZmtkeEttcjhuQW5DdVQtT2FPTWJnanNHRUF2VURrcWtlZ3lKbEFSOFdF?oc=5",
-  "next": "court hearing",
-  "next_date": "2027-01-07",
+  "next": "Final police investigation report and mechanical inspection findings",
+  "next_date": "2027-01-05",
   "niche": "ROAD",
   "one_line": "New CCTV footage has emerged of a Delhi DTC bus crash that left four people injured, leading to the driver's arrest.",
   "topic": "Delhi DTC bus crash",
@@ -4233,6 +4243,15 @@
     "outlets": 2,
     "size": 4,
     "what": "The driver of the bus involved in the fatal crash in Delhi has been officially arrested by authorities."
+   },
+   {
+    "at": "2026-12-25T04:38:48+00:00",
+    "headline": "New CCTV Footage Of Delhi Bus Horror Surfaces. Driver Sent To Jail For 2 Weeks",
+    "kind": "verdict",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPV2N5dlUyLXVHaDV6U2E4TVFmSy1HcjBTZDFHYUFuUUxrRzdUbjJWNm15dFB0Y3A4dXAxZ3plbm1wVmZSZGRaQjB3ZnJLN0ZMQ3VqN2xJZjBfSnlWQ2czU2N1RzAwTG96TVRaYThMcG5VSkhwR0tzeC1oWWowMFN0RVFjdkZHbDlxNmJqeld6bHJkZXZkQ2lzZlpQV2xwazFDdU1Rb1A3MDE1NUtieWtsQmdfY21xQ3gwNlHSAcIBQVVfeXFMTk82YXkwM2NoekFGN011bXY0dkZ3R3Y4d01ma3FIWjFQbGktNmlPSDZWYTQyTmZUN29ZbmRSRmpKNlkzcjIwaDFvRllkQ2lSR01kdUw0dzZXcFFzYnZsOERMbnI5aEhaYjBGczY0TlFQOVFDNE9CV1NrcjJIMmt2MnBPdXBoLXNDR25EZjg0aDJkM1h1Y0FUaGlIOWdXU2J2Tm1HYmo2ejJoMi0zNC1ydTdmV1B6d3lwMHFRQ2hXa0FtR1E?oc=5",
+    "outlets": 6,
+    "size": 4,
+    "what": "A court has remanded the bus driver to 14 days of judicial custody, and an internal DTC probe has confirmed the brakes were functioning properly."
    }
   ]
  },
@@ -6183,7 +6202,7 @@
  "florida-private-jet-broke-apart": {
   "added": "2026-12-18T13:35:33+00:00",
   "first": "2026-12-18T10:00:00+00:00",
-  "last_check": "2026-12-23T15:51:13+00:00",
+  "last_check": "2026-12-25T04:38:48+00:00",
   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPc0F4SFV0YTRvTUFZV1hWcm8yYjJNQjBveGU3R2ktSklYMThMa2NxOXdRaTVGb09qT3hRWWp1WjFSWWFpWUVsQmkzOVhrZXhGSjRHRGNlUTJRRHlOZVcyMWg3LXFCM0lEVEZlekxZQXNFdXl6Vi0xdm8yZm1QMExYN0NDSjdJRzN4V0JTLWdfWVgycWFHc0cwTE1NOWdfVVZ6ajRCbEF2VktlVkRlRUZmdEd3RUczRXBoSVU0R2pGSkUwOURHSVFn?oc=5",
   "next": "NTSB preliminary report",
   "next_date": "2027-01-15",
@@ -6397,10 +6416,10 @@
   "added": "2026-12-25T02:41:53+00:00",
   "first": "2026-12-24T20:15:00+00:00",
   "last_check": "2026-12-25T02:41:53+00:00",
-  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZ1Q0Wld6RERzcnlCVTlScTF4QU91c0NDV3ZVZEUySzMxYUhHdHRyUjBHMWl3TWhFZTRzRVhWQjZLdDBlemJYUU5SdHl1NnkwSFJyZm9qUUVsc19DR3dyaXlRZDJHR2tudkhKZDlucVBsazlzRmdXaHJpZ0dEY0NmN3lTUmlUeHhfTldJUGNKeTFEX2prcTRyRmJieTZPd1BHSmc?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNYXRma0ZseXJYMVRPSWdzTnc2QzduQXdHT1V0VUwyVmQyODYyRllGVGZ4VHlLSU02SGlOdVN5OHYxTXl6N0J0T2IxTXc1OUVsWDJRdUhraUV6RTZzZFBsQ0F1dldZb21oMGctcm1JTkg5MXYzcTNhcVFIMHdCSEdza3BGVXpCR3Z0d3U2aURXRDhIV0VlSGFyaURNbXZsSmVWMkFGam00NNIBrAFBVV95cUxOdlljSS1IbWZIRzZqNGc5S1VTLTNidFNtT0FLUi04dnBGd1NRU1BEcFhYSUtGTDF1d2V0cEdpUFhlNzd1QmE4YUFtMS1kdWQ3RFhPQzhsTEtzNjV2aTJBa0pydzNDQVNoSlJxZnRnWUs4WWQxSExSRWktUDdXUGNXS3RQNVJ2LWt6UUlOMVdFbTd5eWdsajZIVlB0Z2FTWkdyYWo0aDgwaWdWRTFX?oc=5",
   "niche": "WEATHER",
-  "one_line": "Governor Brian Kemp declared a state of emergency in Georgia following severe Christmas Eve flooding that overwhelmed roads.",
-  "topic": "Georgia Christmas Eve flooding",
+  "one_line": "Gov. Kemp declared a state of emergency in Georgia after over 10 inches of rain caused widespread flooding and water rescues.",
+  "topic": "Georgia flooding emergency",
   "waves": []
  },
  "georgia-town-hall-mayor-kicked-out": {
@@ -8521,12 +8540,12 @@
   ],
   "first": "2026-12-23T15:02:42+00:00",
   "last_check": "2026-12-24T21:48:34+00:00",
-  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNaGtndEhpSjdkNnFtWHZlb2J5MVk3a3ZBWmtoemVsUjVFbFdxV0JWY1d3dGtvTWtUeEN2Qm9YU1llTGU5ZmlOMmNULWZMODFWTlBaSW8wT09YU3VLTXBCUWM1LVlXcDVkbHlKRVRtU3J5YUhHZmVLOUVYMkozRW1IVHNib2Utd2Q2V0p2RQ?oc=5",
-  "next": "OSHA preliminary report",
-  "next_date": "2027-01-24",
+  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRDNnNWRwN1NuMzNyTm9ibkNpMGZqanNwUXp4SUFUUmtMczFkUG9VMGxBeEl5UzhZY0F2a0xwbFlEanE4MDFMcE9yWlpLMVg2X2FXZ2lIMXg0OE5WSXBLdU82eGp3NThvQ2JRUlFfcFZjLVVjX2llN19EZWdid0czTzJxc3RQOERWSjVUOHctUzFLMTFuQkJz?oc=5",
+  "next": "OSHA investigation findings",
+  "next_date": "2027-01-25",
   "niche": "ENG",
-  "one_line": "Three workers were killed and three injured when a warehouse under construction collapsed near Laredo, Texas.",
-  "topic": "Texas warehouse collapse",
+  "one_line": "Three workers were killed and three injured when a warehouse under construction near Laredo, Texas, collapsed.",
+  "topic": "Laredo warehouse collapse",
   "waves": [
    {
     "at": "2026-12-24T21:48:34+00:00",
@@ -12756,7 +12775,7 @@
    "oregon-washington-winter-storm-power-outages"
   ],
   "first": "2026-12-21T03:21:27+00:00",
-  "last_check": "2026-12-23T15:17:34+00:00",
+  "last_check": "2026-12-25T04:38:48+00:00",
   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBETzRMLUVSdXJfempMV0JOZVlQYTlZcVlHdGVmS1FGc1FyeVAtUlI2cGFVa1JPYlFWM1ozSVBhZF9mcWp2Z3pLb3pMNWVzNlRMUG4wVDZ6M2pEbms?oc=5",
   "next": "Storm system moves across the US",
   "next_date": "2026-12-24",
@@ -14197,7 +14216,7 @@
    "seattle-airport-passengers-stuck-planes"
   ],
   "first": "2026-12-21T02:04:53+00:00",
-  "last_check": "2026-12-23T15:17:34+00:00",
+  "last_check": "2026-12-25T04:38:48+00:00",
   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdElYUjRFM0czTGtxTUg1OWY5RHpXSzJfMTR6ZEZSbndNeVZCUjlSb0dXVllZc2lXWFlGbVFESm54N2N2ckkwam9ObzQxdmgwRklmUGU4dHBNc3gyeGJmZ1BUNDkxVVNNMFdWMW13NlI5c29sQ25QeENKTmZueVFoanM2QktjNGZuSWRoUGUweFctNkZ5VnYyZ3BUY1hhRktaa2pmVF9WelNIMV9zaE9JUFhtOTZtdw?oc=5",
   "next": "Sea-Tac full flight schedule resumption",
   "next_date": "2026-12-24",
@@ -14510,7 +14529,7 @@
  "seattle-snow-shutdown": {
   "added": "2026-12-23T15:51:13+00:00",
   "first": "2026-12-21T14:59:46+00:00",
-  "last_check": "2026-12-23T15:51:13+00:00",
+  "last_check": "2026-12-25T04:38:48+00:00",
   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVjBwNjdXN0hXSk9idzBaMmUteG8zYktoRS1YSEhUNEdldVpEY21uT0dETm9qU29obEZuVG5fNW9scTdUQjBaZjc5VHdReXJnS1puVkdNVG9WVXFRWmtNSWtoY1ZrWWVycm1ZNTVjXzdmS3UtQktBcER4U0lUbF9jMnRlcHJKM05aUEJhcVpSNmM1c0pmQzFPanNyYVk0X2FmdXNlQW1ZbXZ4NnlnVlhCRExJS2tjaTh3aXFOSGR2VUhoV0XSAdcBQVVfeXFMUHBhV2F0dXl0THlzNWtEZzNoQVhRYk5DU3pnMTdzZzVWenFTRUdDWHFNQndpR0s1QnptUm5VZ0NxZ2Q2X0RwUHNRWk9QclF4MEJuTEwxZ201UXI1VkdlSFNUZDJ3M3hERlFmZW9idWZBcTZETFJQSE5XQzdpQXBIX3NEbjRNdGpqb1p6YTFoVVJFRGUwZXFlcWtpZmRFM3BnSm9iSWVISnZfQlg4TWl1YmxobEY5T0t6X2lERFlDTmUwWUliNWltaHAySndXQzZzMW1neDhrdms?oc=5",
   "niche": "WEATHER",
   "one_line": "Thousands remain without power in Washington and Oregon following a major winter storm that caused widespread travel shutdowns.",
@@ -15461,7 +15480,7 @@
    "ventura-elementary-school-plane-emergency-landing"
   ],
   "first": "2026-12-19T11:15:44+00:00",
-  "last_check": "2026-12-23T15:51:13+00:00",
+  "last_check": "2026-12-25T04:38:48+00:00",
   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZWVocmFRTC1uQzNTM2pYV3V4VjJjOHJQU2lIXzBmUDlTNWM0WFFxVTRZLWhjRlpHTU5xckV6WW5MZEJLZm5LVlJVaHhSV3RxRktiOV9nMWZQSW9KUW1SYU5QREVtTTBPY1F5ZjhrMU1vajBCRkx5UjFVWG1wZGE2ZllGM1pqMjRlZzRGTUNRX0taRGxjaE8wZUt30gGvAUFVX3lxTE5mb3BqckxvdzRZaWpQUFhNVWhDb0dsZElrZGhpdVFxTWhXRUZkcjhYXzBOZEtFNG5XcldXZlNwcml5ZThuNE8yX292VE5hVGloSW40YlBfOXdYTXp4YS05N1BxQWRhN1VYN3dFcUxwV21HVkdhRTUxRmRrbmRFM1pDUlVRWXl0am5BNDdMZkItSnV4Qm5oMnh3VnpxNmJjY2tBOEpZLTJUUExqcGR1WEk?oc=5",
   "next": "FAA emergency landing report",
   "next_date": "2027-01-20",
@@ -15559,7 +15578,7 @@
  "snowy-weekend-mountain-driving-conditions": {
   "added": "2026-12-20T04:10:24+00:00",
   "first": "2026-12-19T19:46:24+00:00",
-  "last_check": "2026-12-23T15:51:13+00:00",
+  "last_check": "2026-12-25T04:38:48+00:00",
   "link": "https://youtu.be/e4q0C_7u_7A",
   "niche": "WEATHER",
   "one_line": "A snowy weekend hits the mountains, bringing hazardous winter driving conditions across western states.",
@@ -16853,7 +16872,7 @@
    "jd-vance-heckled-tpusa-americafest"
   ],
   "first": "2026-12-20T02:10:24+00:00",
-  "last_check": "2026-12-23T15:51:13+00:00",
+  "last_check": "2026-12-25T04:38:48+00:00",
   "link": "https://youtu.be/J1UZ77TMeik",
   "next": "Official confirmation of candidate intentions for the 2028 election cycle",
   "next_date": "",

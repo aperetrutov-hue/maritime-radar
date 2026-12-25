@@ -1,5 +1,5 @@
 {
- "ai_calls": 69,
+ "ai_calls": 75,
  "alerts": [],
  "blocked": [
   {
@@ -362,6 +362,41 @@
    "story": "china-coast-guard-rescue",
    "title": "Four Malaysians rescued by China Coast Guard after yacht breaks down in South China Sea",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "jindo-tanker-collision",
+   "title": "Choppy seas foil race to contain South Korea oil spill",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "jindo-tanker-collision",
+   "title": "Rough seas hamper South Korea’s oil spill response after two tankers collide off Jindo",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "jindo-tanker-collision",
+   "title": "Two oil tankers collide off South Korean coast, causing oil spill",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 70,
+   "story": "jindo-tanker-collision",
+   "title": "Ship Collision and Oil Spill off Jindo: Any Damage to Fish Farms?",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "cruise-passenger-theft",
+   "title": "Norwegian Epic Passenger Kept Under Security Watch Before Port Canaveral Arrest",
+   "us": true
   }
  ],
  "morning_sent": false,

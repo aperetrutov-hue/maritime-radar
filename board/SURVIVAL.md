@@ -1,10 +1,10 @@
-# News board — Fri 25 Dec 06:09 Vilnius
+# News board — Fri 25 Dec 06:38 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## SURVIVAL
-- **64** 🎥 **Bolivia gold mine rescue** — 26 miners were rescued alive after being trapped for nearly two days in a gold mine in Bolivia.
-  - Angle: 26 miners rescued alive after 2 days trapped in Bolivia gold mine · Show: miners exiting mine
+- **64** 🎥 **Bolivia mine rescue** — Twenty-six miners were rescued after being trapped for 44 hours in a flooded gold mine in Bolivia.
+  - Angle: 26 miners rescued from flooded Bolivian gold mine · Show: miners emerging from mine
   - 8 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMieEFVX3lxTE9qYmlIMzJmR05NeUY2eXVETzIwNXFPSGMyMW8xZGxaMFJZa25aVXljQjF6TEd5dXQ5S1FrNi1wQ3dXME1MVHllbU5zWF9YSy1nU1hMUlVKcjhQS21wcnNnQzFnTFNBVEZkWXltZkxiV004d0NSNUllRA?oc=5)
 - **64** 🎥 **Bolivia mine rescue** — 25 miners were successfully rescued after being trapped for 40 hours in a flooded gold mine in Bolivia.
   - Angle: 25 miners rescued after 40 hours trapped in flooded Bolivia mine · Show: rescue footage
