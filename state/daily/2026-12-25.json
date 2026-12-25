@@ -1,5 +1,5 @@
 {
- "ai_calls": 40,
+ "ai_calls": 46,
  "alerts": [],
  "blocked": [
   {
@@ -196,6 +196,55 @@
    "score": 65,
    "story": "seoul-ship-collision-spill",
    "title": "Two cargo ships carrying 35 crew members collide; no casualties reported",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "highway-accident",
+   "title": "Driver dies when car goes off road, hits tree, troopers say",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "highway-accident",
+   "title": "Tow truck directed to semi on Dowdy Ferry service road, Dallas TX",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "highway-accident",
+   "title": "Traffic accident on eastbound I-20 near Engine 51, Dallas TX",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "highway-accident",
+   "title": "Vehicle rollover on I-5 near milepost 259, Salem OR",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "victoria-wildlife-2026",
+   "title": "An osprey named Telyn was ringed at Rutland Water in 2013, and 5 years later, she was raising her first b",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "jindo-tanker-collision",
+   "title": "President Lee on Ship Collision off Jindo: \"Prevent Spread of Pollution... Ensure Safety\"",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "china-coast-guard-rescue",
+   "title": "China Rescues Four Malaysian Sailors In South China Sea",
    "us": false
   }
  ],
