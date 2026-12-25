@@ -1,5 +1,5 @@
 {
- "ai_calls": 258,
+ "ai_calls": 264,
  "alerts": [],
  "blocked": [
   {
@@ -1366,6 +1366,27 @@
    "story": "orca-tracking-study",
    "title": "Washington Post. . A group was left stunned after they encountered a pod of orcas swimming in shallow waters northeast of Auckland.\n\n“The orca was so close it seemed like it was looking into my soul,” said Cody who witnessed the three orcas. “It was such a beautiful, once in a lifetime sighting, and I will never forget this amazing experience.”",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "none",
+   "title": "WATCH REPLAY: Thousands Turnout for Annual Surfing Santas Tradition Today in Cocoa Beach",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "india-mine-blast",
+   "title": "Chinakuri mine dewatering underway as 36 recovered bodies are handed over",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "winter-storm-rescue",
+   "title": "Duck hunters rescued after kayak sinks at Martin Dies Jr. State Park",
+   "us": true
   }
  ],
  "morning_sent": true,

@@ -7067,5 +7067,30 @@
    "taxiway"
   ],
   "what": "A Delta flight with nearly 200 passengers on board skidded off a taxiway at Minneapolis-Saint Paul International Airport."
+ },
+ {
+  "alts": [],
+  "at": "2026-12-25T21:52:43+00:00",
+  "id": [
+   "airlines",
+   "united"
+  ],
+  "key": "united-flight-incapacitated-pilot",
+  "kind": "other",
+  "niche": "FLIGHT",
+  "src": "followup",
+  "tid": [
+   "airlines",
+   "united"
+  ],
+  "tk": [
+   "assisted",
+   "attendant",
+   "became",
+   "incapacitated",
+   "landing",
+   "successfully"
+  ],
+  "what": "A flight attendant successfully assisted in landing a United Airlines flight after the co-pilot became incapacitated mid-air."
  }
 ]
