@@ -8204,42 +8204,6 @@
   "topic": "Ecuador fishers face attacks",
   "us": false
  },
- "edison-building-smoke-incident": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-18T14:33:50+00:00",
-  "brk_score": 0,
-  "eff": -62,
-  "first_seen": "2026-12-18T14:33:50+00:00",
-  "headlines": [
-   "Smoke coming from window at Edison building, Edison NJ"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-18T14:33:50+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSXlfQmN3U1Z1ZHF3ZGg0dDAxcjloX09JM2FkNk9qcS15Q0lRTVNqWTdhcW1XeGN2Qk5SY0txN0NRQ09vdlFGYUZuTTUtV2J4MW9wUzFmeDR2V2NCS18wT0x4aE00bXBfbXp5OFJYWUl6NmxRLXJHLU5kOXlYY3pOZXBwaW5HM3hVbldTZ3NYU0QwMmhCNjRJd2ZtamdIY1QyaTN1ZWJSS1FYZHhfRFF1anhLOGV6Zw?oc=5",
-   "published": "2026-12-18T12:24:22+00:00",
-   "title": "Smoke coming from window at Edison building, Edison NJ"
-  },
-  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSXlfQmN3U1Z1ZHF3ZGg0dDAxcjloX09JM2FkNk9qcS15Q0lRTVNqWTdhcW1XeGN2Qk5SY0txN0NRQ09vdlFGYUZuTTUtV2J4MW9wUzFmeDR2V2NCS18wT0x4aE00bXBfbXp5OFJYWUl6NmxRLXJHLU5kOXlYY3pOZXBwaW5HM3hVbldTZ3NYU0QwMmhCNjRJd2ZtamdIY1QyaTN1ZWJSS1FYZHhfRFF1anhLOGV6Zw?oc=5",
-  "names": [],
-  "one_line": "Smoke was reported coming from a window at an Edison building in New Jersey.",
-  "recent": [
-   {
-    "published": "2026-12-18T12:24:22+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 0,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Smoke coming from window at Edison building, Edison NJ",
-  "topic": "Edison building smoke incident",
-  "us": true
- },
  "electric-cars-ship-fire-greece": {
   "alerted": null,
   "big_sent": false,
@@ -15989,42 +15953,6 @@
   ],
   "title": "Coast Guard, partner agencies respond to downed helicopter off Miami",
   "topic": "Coast Guard responds to downed helicopter",
-  "us": true
- },
- "michigan-avenue-fatal-crash": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-18T14:33:50+00:00",
-  "brk_score": 10,
-  "eff": -52,
-  "first_seen": "2026-12-18T14:33:50+00:00",
-  "headlines": [
-   "2 Dead, Multiple Injured After Crash on Michigan Avenue"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-18T14:33:50+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUEhzTGJsVEtHLWtBTWdfak9aR2lBT3ZFXzJBdTZCYlFwMUszM25YaGNJRHYzMGFGSE9qZkxDQWNOWWtjVmdXZnd2QXFBX3lkNVdBYnBFMDYyRGlqY2c3cldmQnNad0J3eHRnVnlESzZxNFNHWGZmSXJEcDloSnVsNGRzWldVM2hRWU5pNTRUQnF4ZWc3RzFPYzdOQnF6aGNz?oc=5",
-   "published": "2026-12-18T03:25:39+00:00",
-   "title": "2 Dead, Multiple Injured After Crash on Michigan Avenue"
-  },
-  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUEhzTGJsVEtHLWtBTWdfak9aR2lBT3ZFXzJBdTZCYlFwMUszM25YaGNJRHYzMGFGSE9qZkxDQWNOWWtjVmdXZnd2QXFBX3lkNVdBYnBFMDYyRGlqY2c3cldmQnNad0J3eHRnVnlESzZxNFNHWGZmSXJEcDloSnVsNGRzWldVM2hRWU5pNTRUQnF4ZWc3RzFPYzdOQnF6aGNz?oc=5",
-  "names": [],
-  "one_line": "Two people were killed and multiple injured after a crash on Michigan Avenue.",
-  "recent": [
-   {
-    "published": "2026-12-18T03:25:39+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "2 Dead, Multiple Injured After Crash on Michigan Avenue",
-  "topic": "Michigan Avenue fatal crash",
   "us": true
  },
  "michigan-deputies-shot": {
