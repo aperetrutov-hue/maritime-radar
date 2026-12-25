@@ -1,11 +1,21 @@
 {
- "ai_calls": 56,
+ "ai_calls": 57,
  "alerts": [],
  "blocked": [
   {
    "conf": 100,
    "reason": "Diplomatic dispute involving a naval blockade",
    "title": "‘No Dialogue Under Threats’: Pezeshkian Tells Macron to Lift the Blockade First"
+  },
+  {
+   "conf": 70,
+   "reason": "Naval deployment related to migration control in a volatile region often involving security concerns.",
+   "title": "Greece considers boosting naval deployment to curb migrant flows from Libya"
+  },
+  {
+   "conf": 85,
+   "reason": "Seizure of vessels in the Persian Gulf by Iran is frequently linked to regional tensions and shadow fleet operations.",
+   "title": "Iran seizes vessel in Gulf for allegedly smuggling diesel fuel"
   }
  ],
  "items": [
@@ -266,6 +276,27 @@
    "score": 65,
    "story": "seoul-ship-collision-spill",
    "title": "2 tankers collide off S. Korea's southwestern coast, causing oil spill",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "seoul-ship-collision-spill",
+   "title": "Two tankers collide off South Korea's southwestern coast, causing oil spill",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "drug-seizure-vessel",
+   "title": "FBI seizes narcotics, makes arrests in Louisiana",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "seoul-ship-collision-spill",
+   "title": "Two tankers collide off S. Korean coast, spill fuel",
    "us": false
   }
  ],
