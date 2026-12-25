@@ -617,6 +617,18 @@
    }
   ]
  },
+ "albuquerque-house-explosion-car-crash": {
+  "added": "2026-12-25T16:59:56+00:00",
+  "first": "2026-12-24T18:29:56+00:00",
+  "last_check": "2026-12-25T16:59:56+00:00",
+  "link": "https://youtu.be/A5al3_MACM0",
+  "next": "Fire department cause report",
+  "next_date": "2027-01-02",
+  "niche": "DISASTER",
+  "one_line": "A house exploded following a car crash in Albuquerque, leaving severe damage.",
+  "topic": "Albuquerque house explosion",
+  "waves": []
+ },
  "andrew-mahn-hill-nh-missing-plane": {
   "added": "2026-12-18T03:39:51+00:00",
   "first": "2026-12-16T23:50:00+00:00",
@@ -1854,7 +1866,7 @@
    "avengers-doomsday-ending-explained"
   ],
   "first": "2026-12-15T01:20:10+00:00",
-  "last_check": "2026-12-22T16:34:49+00:00",
+  "last_check": "2026-12-25T16:59:56+00:00",
   "link": "https://www.forbes.com/sites/monicamercuri/2026/12/17/where-to-get-your-avengers-doomsday-popcorn-buckets-and-collectibles/",
   "next": "Opening weekend box office totals",
   "next_date": "2026-12-21",
@@ -3318,7 +3330,8 @@
  "christmas-eve-semi-truck-chase": {
   "added": "2026-12-25T05:37:05+00:00",
   "aka": [
-   "semi-truck-chase"
+   "semi-truck-chase",
+   "semi-truck-police-chase-christmas-eve"
   ],
   "first": "2026-12-25T01:55:05+00:00",
   "last_check": "2026-12-25T05:37:05+00:00",
@@ -3345,6 +3358,7 @@
   "aka": [
    "christmas-eve-storm-2026",
    "christmas-eve-storm-nj",
+   "christmas-eve-storm-nyc",
    "christmas-eve-storm-outages",
    "christmas-eve-storm-travel-chaos",
    "christmas-eve-travel-chaos",
@@ -3363,6 +3377,7 @@
    "nyc-christmas-rainfall-record",
    "nyc-christmas-storm",
    "pennsylvania-storm-outages",
+   "times-square-subway-flood",
    "us-christmas-eve-storm-travel-chaos",
    "us-christmas-storm"
   ],
@@ -6599,6 +6614,28 @@
   "topic": "Georgia flooding state of emergency",
   "waves": []
  },
+ "georgia-neighborhood-flooding-11-inches": {
+  "added": "2026-12-25T16:59:56+00:00",
+  "first": "2026-12-24T11:17:56+00:00",
+  "last_check": "2026-12-25T16:59:56+00:00",
+  "link": "https://youtu.be/2ZQflW45qt8",
+  "next": "Damage assessment reports and potential federal aid requests",
+  "next_date": "2026-12-27",
+  "niche": "WEATHER",
+  "one_line": "Severe flooding forced evacuations in Georgia after 11 inches of rain washed away roads.",
+  "topic": "Georgia neighborhood flood evacuation",
+  "waves": [
+   {
+    "at": "2026-12-25T16:59:56+00:00",
+    "headline": "Partial dam failure sparks Christmas Eve evacuations in Georgia as life-threatening flooding looms",
+    "kind": "report",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVjhfSW5nRHJKcDlYSzdSM1RGbWJFN21VQkV5V3FFZFdhLWVEV28tbEZsSnB6cXRoY2FzcjByS0ktdUpFVlVWSWZtUklaMmNYaTZIdl8zUHRvbk5KaVpJaW9XZjlSdzlVN1UtNWtudWVCSjFMUGxpd3dKLVI1Nk1NSnE2d3VsNXlzZWV0cGFibkdpMHpMeDdLZU9JTk1YcHVBVXdJS0FIempGUmhWcVHSAbMBQVVfeXFMUEV4TDhaeWV5UjZQNlBNYXhUTjZkaHpGZllzWGppMVFPaWFLaGtvTnE5YmRad0ZQNEJreUhtY1k5NjVlTzl1RUxRX2d5a3F1ZnpwcEU0aXhMOHdYTm02SlJSOEhaZGtnNlk3YlN3U21sUjg1VGt6VG84RzI1QmVvc0lZYm14cThPaC1UcEpsWmtLYndSdEEwYlB0VER5Q1d3clZNdm8yREdsdjhmV2ZpNEo4Yjg?oc=5",
+    "outlets": 3,
+    "size": 6,
+    "what": "Governor Kemp has officially declared a state of emergency in response to the Christmas Eve flooding and partial dam failure."
+   }
+  ]
+ },
  "georgia-town-hall-mayor-kicked-out": {
   "added": "2026-12-15T01:01:21+00:00",
   "first": "2026-12-14T19:43:21+00:00",
@@ -8671,7 +8708,7 @@
  "lake-superior-shipwreck-discovery": {
   "added": "2026-12-17T23:55:57+00:00",
   "first": "2026-12-17T09:29:00+00:00",
-  "last_check": "2026-12-22T16:34:49+00:00",
+  "last_check": "2026-12-25T16:59:56+00:00",
   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQX2YwOGVfTl9KRlRyeEtjX0ZfcGo3d3hPb3JyRHd0c3FrUlNVQzVxcjhKQ1JhNl9ibjJGQmZmQTljSkFzcnFNTFBOMk4xV2pFamp0OVMybzZQZndjZm4yeHJSLTZEdEVWOHV6N1cxblJiNE1UelFtODlMMEVlQWtNelNDRHAxSnIzdUdFNVZoWGt4a3k4ei1fVtIBngFBVV95cUxNS2NVeG1CcjBPNXJ6U21YZjZDWlBMQmpQc20xdUtFTk5yU1VkWW9tM0tCZlk4SERHT0xqN3FYRHRRVWtIOXJZWUg4Y2lIRWt6eEdjd3hWbE9ZSjBtdFdQRDl4dkdjMWpzekZWLVFyN1JKckVuVjZlRW5yOVU2VTM5RGdnMlpvNVVOTWJhMFNvdEEyME5HdjRIWGJFYzRtZw?oc=5",
   "next": "Maritime historian analysis",
   "next_date": "2027-01-10",
@@ -8752,10 +8789,10 @@
   "first": "2026-12-23T15:02:42+00:00",
   "last_check": "2026-12-24T21:48:34+00:00",
   "link": "https://youtu.be/ndCQjT4IM34",
-  "next": "OSHA investigation report",
+  "next": "OSHA preliminary findings",
   "next_date": "2027-01-25",
   "niche": "ENG",
-  "one_line": "Three workers were killed and three injured in a warehouse collapse in Laredo, Texas.",
+  "one_line": "Three workers were killed and three injured in a warehouse collapse north of Laredo, Texas.",
   "topic": "Laredo warehouse collapse",
   "waves": [
    {
@@ -8766,6 +8803,29 @@
     "outlets": 8,
     "size": 4,
     "what": "The Webb County medical examiner has officially identified the three men who were killed in the warehouse collapse."
+   }
+  ]
+ },
+ "laredo-warehouse-collapse-criminal-probe": {
+  "added": "2026-12-25T16:59:56+00:00",
+  "first": "2026-12-24T18:30:00+00:00",
+  "last_check": "2026-12-25T16:59:56+00:00",
+  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYU50SURJMkNsVk1FSnp1bGlhRjd6dlVIOVVEeHo4SC1lVFBYeUlYTlA4N0hBd0NHZ09JeVJkTS1tTEk0STFHQVg4eDZlZjJUZ0xFSXhmci1EcUdycFdaSlFadnN2WF9LUVNVeHZRT2V4TnpReUEwVWdfY3lSWWgyd2RCWFZ4S2EwclFTSEVtNVNKNDNpRVRjZlFROA?oc=5",
+  "next": "Release of initial findings from the criminal investigation",
+  "next_date": "2027-01-05",
+  "niche": "ENG",
+  "one_line": "Three workers were killed and three injured in a warehouse collapse north of Laredo, prompting a criminal activity probe.",
+  "topic": "Laredo warehouse collapse criminal investigation",
+  "waves": [
+   {
+    "at": "2026-12-25T16:59:56+00:00",
+    "dup": "R4 same event, same news under another label",
+    "headline": "‘Potential criminal activity’ under investigation in deadly warehouse collapse",
+    "kind": "other",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPS3ZEX1BOZTI1XzI5QW5uMjRjd3dqdFVZLVBDYmVid3hMenVZakt0RmVrdUVpVTIzNGU2MXFTMjB6bHRlMmRZdUxRZUVYR1hJbW5jeTRoVGdzS05IX3JaLVZmQmI0ay1CUVBMYVBRbFlORXhVdDBpN0V0YXR4amxSUjNiNWNJNXFkMjVmV0ZoY1ZoTExDd21najBNZ1lIUmVG?oc=5",
+    "outlets": 3,
+    "size": 8,
+    "what": "Authorities have officially launched a criminal investigation into the warehouse collapse that killed three workers."
    }
   ]
  },
@@ -8983,7 +9043,7 @@
  "learjet-60-midair-breakup-2": {
   "added": "2026-12-17T04:40:20+00:00",
   "first": "2026-12-16T23:34:43+00:00",
-  "last_check": "2026-12-22T16:34:49+00:00",
+  "last_check": "2026-12-25T16:59:56+00:00",
   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQOF9TSkdnNDRQOXdFbTFoTEw1VDExVUFWbm9QZmgzZFNrdUx6Y18wZkJnQXBwdTV3QlhuanZTd04yVWw3V3BBTE5zOHFWcTcwc0JpM2VmdjZtcGN3YVJCYUczdGdPd2ZlMWpqYkVRa2s1RnJqU3U4bDFraHlHS09pMzNEXzREQ2xBWUZGVWtfaTY0YTBEazQzSzQyZWwzZXlIUU42bFBOSWFNLWJac0xVOGdIWlJleE81Zy1QWVNVVVo3NXpJQkhTLXZTbmR6Y0lRQ3AxbXAzWVhkb1dhLW9iYVNRQnZYRnFp0gH8AUFVX3lxTE40UExyNE8xTlBwNHpaX2VTb0d6Y2FtclYzcWt2Z3BDZlJpRE1maVF0ZVNjMDVwNGRpTGVPQ0I5cE43ZzZZNTYyeWJEYWFWOHhiS19YQVBtZVU5VlczUUxPM25ZQmthSnQtTzQ2RnByc19wN01oT25tTkE1aG5jYm1LOGljaUFpTXozUTJPUDZZWWt4OVJBSDN6aTRRZ3BQYTRGUDN5STFiSEEyNHVVT2lFcktvVDBNTXZ4Y1lMTUFEN2pFTjRuMkwyeDlMMkloYklYV2V2Zi1TV2U0RmN2Z1pTSEdEMVhjaTVERDB6YWlib1hDM2ZDTjR4M2pyOQ?oc=5",
   "next": "NTSB public hearing",
   "next_date": "2027-04-15",
@@ -9938,6 +9998,18 @@
   "niche": "ENG",
   "one_line": "An explosion at a New York power plant plunged much of Manhattan into darkness.",
   "topic": "Manhattan power plant explosion",
+  "waves": []
+ },
+ "marines-guantanamo-bay-cuba": {
+  "added": "2026-12-25T16:59:56+00:00",
+  "first": "2026-12-24T01:59:56+00:00",
+  "last_check": "2026-12-25T16:59:56+00:00",
+  "link": "https://youtu.be/KKoTFi8BZpY",
+  "next": "Pentagon official briefing",
+  "next_date": "2026-12-28",
+  "niche": "MILITARY",
+  "one_line": "Marines are sent to Guantanamo Bay amid escalating military activity near Cuba.",
+  "topic": "Marines deployed to Guantanamo Bay",
   "waves": []
  },
  "maryland-ai-cyber-emergency": {
@@ -11484,8 +11556,8 @@
   "first": "2026-12-23T15:25:30+00:00",
   "last_check": "2026-12-25T16:30:33+00:00",
   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZlk5QnY5NEFlSzdKMG1HaGluR3JVRFByMXppLXNZOWM1eTdrSmFqYjFjMGM3QkFCNTlzVHJRSVpoeGRUem1NVDd2dTJZV1Z0cTczTzUtQnotRXNYREVPcXdSd2tpRWRGRnRkMHhjQU5XNVMtVWwtbjFlMzg0WjdoQ0t2dHJjbnFjWVRxMnAzREJITGJkTWIxckU4UzRMN3BmUGlzYm9wM2ZwTllQUVhUQmVpUXZRM21kR1hKTFJTeXZCX2lkRjJaRlNKQnU?oc=5",
-  "next": "Restoration of power and damage assessment reports",
-  "next_date": "2026-12-27",
+  "next": "storm damage assessment",
+  "next_date": "2026-12-26",
   "niche": "WEATHER",
   "one_line": "New Jersey declared a state of emergency as a Christmas Eve storm brought flooding to the region.",
   "topic": "New Jersey storm emergency",
@@ -11515,6 +11587,10 @@
  },
  "norad-santa-tracker": {
   "added": "2026-12-25T14:33:17+00:00",
+  "aka": [
+   "norad-santa-tracker-2026",
+   "norad-santa-tracker-live"
+  ],
   "first": "2026-12-25T05:51:17+00:00",
   "last_check": "2026-12-25T14:33:17+00:00",
   "link": "https://youtu.be/ZWhuBKUgwO4",
@@ -13349,6 +13425,16 @@
    }
   ]
  },
+ "pelican-lake-rescue": {
+  "added": "2026-12-25T16:59:56+00:00",
+  "first": "2026-12-25T00:11:56+00:00",
+  "last_check": "2026-12-25T16:59:56+00:00",
+  "link": "https://youtu.be/yGZL0biqhEU",
+  "niche": "SURVIVAL",
+  "one_line": "Good Samaritans successfully rescued two people from Pelican Lake.",
+  "topic": "Pelican Lake rescue",
+  "waves": []
+ },
  "pelita-air-emergency-landing": {
   "added": "2026-12-25T14:33:17+00:00",
   "first": "2026-12-24T11:38:39+00:00",
@@ -13626,6 +13712,28 @@
     "outlets": 8,
     "size": 6,
     "what": "The death toll from the Peru landslide has officially risen to 64 as rescue operations continue."
+   }
+  ]
+ },
+ "peru-puno-landslide-disaster": {
+  "added": "2026-12-25T16:59:56+00:00",
+  "first": "2026-12-24T18:20:48+00:00",
+  "last_check": "2026-12-25T16:59:56+00:00",
+  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE53R21SNEVYTU8wbm01UzZ4TkM4eXl4RGQ0U3ZHYkhCV0xPSjA0YllhMXBRbmZaX0xBRmNSMGl2MGNtaVJjaG1TU3Y2akJISmV1dWViV2hnN2t5MWh1TUV2NUExOUpDbDNJRTZrNVFqQTJKZktEaXRMci1EcVRYM0E?oc=5",
+  "next": "Updated search and rescue status reports",
+  "next_date": "2026-12-26",
+  "niche": "DISASTER",
+  "one_line": "The death toll from a massive landslide in Peru's southern Puno region climbed to 64 as over 10,000 remain isolated.",
+  "topic": "Peru landslide disaster Puno",
+  "waves": [
+   {
+    "at": "2026-12-25T16:59:56+00:00",
+    "headline": "Death Toll from Landslide in Southern Peru Rises to 61",
+    "kind": "toll",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNOGpJOXFvR1dBN0ozLUFnQjc5N0kwcG9qd2I4T0lSZWNDQ0RZc1NTVi1qMExITXJsQ3I0YlB4dFAtMW5XU3ZuWkFYNHBJQnJwazhueWRpWGUtdWVGMUhSeW1LOE9QMk1Ecm1mWDh2SDdfeFVPZzlvckJxYUI3eHA3VEtzMXZfUFFlYVczNko5cFNGdndsWUUzNzhJWmVQY0dfMFE?oc=5",
+    "outlets": 8,
+    "size": 7,
+    "what": "The official death toll from the Puno landslide has been updated to 61, with 60 people still reported missing."
    }
   ]
  },
@@ -17822,6 +17930,16 @@
     "what": "A severe winter storm knocked out power to nearly 400,000 customers in Washington and disrupted holiday travel."
    }
   ]
+ },
+ "us-storms-travel-disruptions-outages": {
+  "added": "2026-12-25T16:59:56+00:00",
+  "first": "2026-12-25T16:01:50+00:00",
+  "last_check": "2026-12-25T16:59:56+00:00",
+  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSTNFMlpqMnRaWTV0MzBkUk1FNzB3c1RjVlRmTUZwV3Y5QkJWUVBMMzJ1b1YyLXFCQjhZS0Jua3BxdWR6SjJ4NU1lZmN0YWd4VldNNkVrU3NFTEM5alJLdTU1MXZ0emU5b2RCNDNDdkltMDFyVnhpdjJKUVZPOUVTOHo3djZSb0s5dno5dmIzUWtRRkk1X09KdVY3cjJHbURGR3NwaWt6Rmg4ZFJNdmNSaG9lZw?oc=5",
+  "niche": "WEATHER",
+  "one_line": "Severe US winter storms disrupted holiday travel and left thousands of residents without power.",
+  "topic": "US Christmas storms power outages",
+  "waves": []
  },
  "us-winter-storm-2026": {
   "added": "2026-12-24T04:14:07+00:00",

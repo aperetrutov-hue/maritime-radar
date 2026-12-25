@@ -1,8 +1,11 @@
-# News board — Fri 25 Dec 18:30 Vilnius
+# News board — Fri 25 Dec 18:59 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## MILITARY
+- **72** 🇺🇸 📹 **Marines deployed to Guantanamo Bay** — Marines are sent to Guantanamo Bay amid escalating military activity near Cuba.
+  - Angle: Marines Sent to Guantanamo Bay: What’s Happening With Cuba? · Show: military deployment footage · Next: Pentagon official briefing
+  - 0 outlets · first report 39 h ago · YT best: KTVU 513K in 39h · [news](https://youtu.be/KKoTFi8BZpY)
 - **52** 🎥 **KAAN fighter jet maiden flight** — Türkiye's fifth-generation KAAN fighter jet prototype successfully completed its first flight.
   - Angle: Turkey's New KAAN Fighter Jet Takes Flight · Show: maiden flight video
   - 13 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNy1YaTBNdXlwV2FhSDFmdXhYMWo4S0dMRGNuN3BOSElyTWdfdnlkY2dueTJvNkpuNHZkM1U5aV9vOWJEQmt3MnhfRk5KSGZEMFRsUkN5U094OHhiczJlTXFBUm1vZ09hb0dfVU1RUzhsTnlvWGZpU2lpcDJzdHBuSFZwRDdGNm9uSTJDblFRdkl4MWFfR29qMlZUdnRGdzJwODZNZDJDdE9PWmM?oc=5)
