@@ -1,11 +1,11 @@
-# News board — Sat 26 Dec 00:21 Vilnius
+# News board — Sat 26 Dec 00:51 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## SURVIVAL
 - **70** 🎥 **Bolivia mine rescue** — 26 miners were successfully rescued after being trapped for nearly 48 hours in a flooded mine in Bolivia.
   - Angle: 26 miners rescued after 48 hours trapped in flooded Bolivia mine · Show: rescue footage
-  - 14 outlets · first report 42 h ago · [news](https://news.google.com/rss/articles/CBMingFBVV95cUxNYzFlbTdoN3pVeW5saTcwdGVYVGV4eVNHSmNqQ1cyQzhRZzIyRDZBc2hmZ0lSRFlLelRUdlBYUUEySUFXMFZfN0ZvSXFja3Zwb2dFM2wxd3N2Vzh6UUJnX3A1U3pfelhDV3hfU0tPdk9lcTJIRVk4c0lDZWhTamhrT2NDS3VaZlRzd040UUNjQnpoLTFlVFN5OEZfOGg4Zw?oc=5)
+  - 14 outlets · first report 43 h ago · [news](https://news.google.com/rss/articles/CBMingFBVV95cUxNYzFlbTdoN3pVeW5saTcwdGVYVGV4eVNHSmNqQ1cyQzhRZzIyRDZBc2hmZ0lSRFlLelRUdlBYUUEySUFXMFZfN0ZvSXFja3Zwb2dFM2wxd3N2Vzh6UUJnX3A1U3pfelhDV3hfU0tPdk9lcTJIRVk4c0lDZWhTamhrT2NDS3VaZlRzd040UUNjQnpoLTFlVFN5OEZfOGg4Zw?oc=5)
 - **57** 🇺🇸 **Texas tornado survival** — An 82-year-old survived after an EF3 tornado destroyed their mobile home in Texas.
   - Angle: 82-year-old survives after EF3 tornado hurls mobile home across yard · Show: destroyed mobile home
   - 3 outlets · first report 30 h ago · [news](https://news.google.com/rss/articles/CBMimwJBVV95cUxNXzRVdGhlVEVKMGtJT0FOcEpmQXdSMEpPaGhLSnJYUm9JemFOMGFFNlBFUWdnQnEtVXdhZmY2TDRGdlYxY21PM0IybVhnTl85ZmNFelFza1EtWFl3cGEzUGo2WEFrUVk3RXdFY2l2TU5YbUJBMDZNWUJka09LUGRkeDZ5TWt1UlMyQVpvZkJMcXBsZzlMcGdRSzFxcEFWUXR3YUF6T3VSZnhRVldwb2hOX1BnQnI4SmkwajlrZEVyZTJSb1lWeTNIZmhlcUk3bURkVGdtVGV3UnNvSWoyRFF6dzRGVk0zMmpoY25qSThmMDhvS0hmRXNhM3pPcnV5YUg3OWJoM1NidGQtd2Jrdk9XcllBS2Y2NWhzV1U4?oc=5)
