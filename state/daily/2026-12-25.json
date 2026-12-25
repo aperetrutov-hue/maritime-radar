@@ -1,5 +1,5 @@
 {
- "ai_calls": 195,
+ "ai_calls": 196,
  "alerts": [],
  "blocked": [
   {
@@ -1034,6 +1034,34 @@
    "story": "titanic-historical-reference",
    "title": "Titanic: The Final Secret on National Geographic Channel: full details and when it's on",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "orca-tracking-study",
+   "title": "A couple of transients orcas cruising down the middle of Tyee Marina in Tacoma, WA, where sea lions can often be found lounging on barges and buoys. #TrueCrimeStories #ThePawfectMoment",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "california-migrant-boat-landing",
+   "title": "100+ migrants apprehended along Southern California Coast",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "titanic-historical-reference",
+   "title": "Titanic: Case Closed on National Geographic Channel: full details and when it's on",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "winter-storm-rescue",
+   "title": "‘Best Christmas present ever’: How sailor defied 150km/h winds in epic rescue",
+   "us": false
   }
  ],
  "morning_sent": true,
