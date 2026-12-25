@@ -1,5 +1,5 @@
 {
- "ai_calls": 17,
+ "ai_calls": 18,
  "alerts": [],
  "blocked": [
   {
@@ -67,6 +67,13 @@
    "story": "history-trivia-list",
    "title": "Northrop N-3PB — History, Specs & Stories",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "local-medical-emergency",
+   "title": "Bremerton teen rescued after climbing 60 feet up tree to save her cat",
+   "us": true
   }
  ],
  "morning_sent": false,
