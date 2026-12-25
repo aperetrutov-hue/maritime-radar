@@ -1,5 +1,5 @@
 {
- "ai_calls": 103,
+ "ai_calls": 104,
  "alerts": [],
  "blocked": [
   {
@@ -41,6 +41,11 @@
    "conf": 100,
    "reason": "Historical account of a ship sunk during the Falklands War.",
    "title": "SS Atlantic Conveyor: 12 Died in Exocet Attack (1982)"
+  },
+  {
+   "conf": 80,
+   "reason": "Discusses sanctions and strategic cooperation in a geopolitical conflict context.",
+   "title": "Qalibaf calls for expanded Iran-China strategic cooperation; Pezeshkian: Diplomacy cannot succeed without ending threats and sanctions"
   }
  ],
  "items": [
@@ -533,6 +538,41 @@
    "story": "yt-cruise-ship-christmas-day",
    "title": "Surfing Santa spreads holiday cheer in SoCal",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "jindo-tanker-collision",
+   "title": "Large Cargo Ships Collide Near Jindo, Causing Oil Spill",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "aviation-accident-report",
+   "title": "NTSB Final Report: Taylorcraft BL-65",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "jindo-tanker-collision",
+   "title": "Two tankers collide off South Korea, spilling an estimated 24 tonnes of fuel oil",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 40,
+   "story": "coast-guard-missing-person-search",
+   "title": "Another abandoned boat sinks in Ala Wai Small Boat Harbor",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 50,
+   "story": "indonesia-maritime-accidents",
+   "title": "Man killed in Burela boat capsize was 27-year-old from Santander",
+   "us": false
   }
  ],
  "morning_sent": true,
