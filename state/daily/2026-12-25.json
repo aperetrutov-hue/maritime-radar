@@ -1,5 +1,5 @@
 {
- "ai_calls": 98,
+ "ai_calls": 100,
  "alerts": [],
  "blocked": [
   {
@@ -498,9 +498,44 @@
    "story": "seoul-ship-collision-spill",
    "title": "Oil spill follows ship collision off S. Korea's southwestern coast",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "local-medical-emergency",
+   "title": "60-year-old man with breathing problems near Albany, Albany NY",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "seoul-ship-collision-spill",
+   "title": "South Korea battles oil spill in rough seas after tankers collide, Asia News",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "jindo-tanker-collision",
+   "title": "Tanker Collision Off Jindo Spills Fuel as Rough Seas Hamper Cleanup: how 15 outlets split",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 60,
+   "story": "seoul-ship-collision-spill",
+   "title": "Tanker collision causes oil spill off S Korea",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "yt-cruise-ship-christmas-day",
+   "title": "Surfing Santa spreads holiday cheer in SoCal",
+   "us": true
   }
  ],
- "morning_sent": false,
+ "morning_sent": true,
  "world_sent": [
   "delta-msp-taxiway-incident",
   "serbia-explosives-factory-blast-russian-involvement",
