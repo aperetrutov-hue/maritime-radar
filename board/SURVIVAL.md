@@ -1,4 +1,4 @@
-# News board — Fri 25 Dec 15:59 Vilnius
+# News board — Fri 25 Dec 16:33 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -8,7 +8,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 14 outlets · first report 34 h ago · [news](https://news.google.com/rss/articles/CBMingFBVV95cUxNYzFlbTdoN3pVeW5saTcwdGVYVGV4eVNHSmNqQ1cyQzhRZzIyRDZBc2hmZ0lSRFlLelRUdlBYUUEySUFXMFZfN0ZvSXFja3Zwb2dFM2wxd3N2Vzh6UUJnX3A1U3pfelhDV3hfU0tPdk9lcTJIRVk4c0lDZWhTamhrT2NDS3VaZlRzd040UUNjQnpoLTFlVFN5OEZfOGg4Zw?oc=5)
 - **64** 🎥 **Bolivia mine rescue** — 26 miners were rescued alive after being trapped for nearly two days in a gold mine in Bolivia.
   - Angle: Miracle Rescue: 26 Miners Pulled Alive After 2 Days Trapped in Bolivia · Show: miners emerging
-  - 8 outlets · first report 45 h ago · [news](https://news.google.com/rss/articles/CBMieEFVX3lxTE9qYmlIMzJmR05NeUY2eXVETzIwNXFPSGMyMW8xZGxaMFJZa25aVXljQjF6TEd5dXQ5S1FrNi1wQ3dXME1MVHllbU5zWF9YSy1nU1hMUlVKcjhQS21wcnNnQzFnTFNBVEZkWXltZkxiV004d0NSNUllRA?oc=5)
+  - 8 outlets · first report 46 h ago · [news](https://news.google.com/rss/articles/CBMieEFVX3lxTE9qYmlIMzJmR05NeUY2eXVETzIwNXFPSGMyMW8xZGxaMFJZa25aVXljQjF6TEd5dXQ5S1FrNi1wQ3dXME1MVHllbU5zWF9YSy1nU1hMUlVKcjhQS21wcnNnQzFnTFNBVEZkWXltZkxiV004d0NSNUllRA?oc=5)
 - **61** 🇺🇸 **Texas tornado survival** — An 82-year-old survived after an EF3 tornado destroyed their mobile home in Texas.
   - Angle: 82-year-old survives after EF3 tornado hurls mobile home across yard · Show: destroyed mobile home
   - 3 outlets · first report 22 h ago · [news](https://news.google.com/rss/articles/CBMimwJBVV95cUxNXzRVdGhlVEVKMGtJT0FOcEpmQXdSMEpPaGhLSnJYUm9JemFOMGFFNlBFUWdnQnEtVXdhZmY2TDRGdlYxY21PM0IybVhnTl85ZmNFelFza1EtWFl3cGEzUGo2WEFrUVk3RXdFY2l2TU5YbUJBMDZNWUJka09LUGRkeDZ5TWt1UlMyQVpvZkJMcXBsZzlMcGdRSzFxcEFWUXR3YUF6T3VSZnhRVldwb2hOX1BnQnI4SmkwajlrZEVyZTJSb1lWeTNIZmhlcUk3bURkVGdtVGV3UnNvSWoyRFF6dzRGVk0zMmpoY25qSThmMDhvS0hmRXNhM3pPcnV5YUg3OWJoM1NidGQtd2Jrdk9XcllBS2Y2NWhzV1U4?oc=5)

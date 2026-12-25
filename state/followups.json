@@ -744,12 +744,12 @@
   ],
   "first": "2026-12-19T00:50:17+00:00",
   "last_check": "2026-12-25T06:35:53+00:00",
-  "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPT01aWGlYSjFNRjQ0Q1ZoN1FOWTM3dDN1MXJpMC1KZVpiV2ZGSEVSanBUanVUaUlVQWphVWpyMDFnYjhBbS1IS09sN1FzMWR5b0hXZTgyY19wcHBSelNsamdxbDNnbE9MVm03SDd5UEN4Z0hIc3JJdGlYUjd5TUsyQVNDcjRlb1RKTnlhSTBpZXlQSE04ZThfR0RNZm45ZzJtWm1LZHBtZkx5djlCdzlmQkVkcHUwa2pXalBMU1l1cF9pV1ZWdFZjM0xVZEZ0ZFZNMHBaQmRWVk5ZQQ?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNQnh0ZDB2cUZudmJtendSQlEyVTY5dWs5Um1XRjh0V1lmTmVjYXdSUmVnTmVleU1pTk8taEFQOWRTUlpfWFFsZDhPS1NsdVFvZ1RlSldDeUhTZUxPT0JQZTkxa1V1WkxhS19CbWd0S1lBaXpRbTJmMW1iOWxKb3h1YkIwc05uc0V1NUhQeVh1NXYwc0pNQXBrM25IQW1KbTVLWXNUeUR6T0JGcjREajZiRHdCaHBuQmdudGNlUC12WlNvRkFjcE01c1VyaXNLbDFkX1dfOV9CY9IB5AFBVV95cUxPUjU5ZmFXYmRtQ1E5VDlxTG5EQmFPdG9vSkEtMWhzeUNoUXVhZHB2VW13QWhFX201bVZVUzBudDZqaVV3NXhzWUNDbkxkcHE5Y2ZCNFdGTGM2MjZpZjNOX29IcDFFb1BCeHdSSWw3ZUJlbHpmTVdLMlptTjVDVzhFeGNiWktiQVV0b1lTQmJZOEt3cjhuVmgtam9jd2hWWnhMWDJ1YXFDVVRLQVVBaVdTaFJMZDFxX1FtZjdwb3BOTndNX2htdC1yc3RwMUU2N0M3QkZjaTkzYzZWajNVMTc4YV8yd04?oc=5",
   "next": "Compensation distribution",
   "next_date": "2027-01-05",
   "niche": "ENG",
-  "one_line": "The Calcutta High Court has ordered the preservation of records and requested details on compensation following the deadly Asansol coal mine blast.",
-  "topic": "Asansol coal mine disaster",
+  "one_line": "All 36 bodies recovered from the Asansol coal mine blast have been identified via DNA testing and handed over to families.",
+  "topic": "Asansol mine blast identification",
   "waves": [
    {
     "at": "2026-12-20T05:08:48+00:00",
@@ -3317,6 +3317,9 @@
  },
  "christmas-eve-semi-truck-chase": {
   "added": "2026-12-25T05:37:05+00:00",
+  "aka": [
+   "semi-truck-chase"
+  ],
   "first": "2026-12-25T01:55:05+00:00",
   "last_check": "2026-12-25T05:37:05+00:00",
   "link": "https://youtu.be/_IWFxN2aLiA",
@@ -3355,6 +3358,8 @@
    "nj-christmas-storm-impact",
    "nj-state-of-emergency-storm",
    "nyc-christmas-eve-storm",
+   "nyc-christmas-rainfall-record",
+   "nyc-christmas-storm",
    "pennsylvania-storm-outages",
    "us-christmas-eve-storm-travel-chaos",
    "us-christmas-storm"
@@ -6065,7 +6070,7 @@
  "florida-learjet-crash-ntsb-report": {
   "added": "2026-12-16T20:44:43+00:00",
   "first": "2026-12-16T19:53:52+00:00",
-  "last_check": "2026-12-22T13:39:05+00:00",
+  "last_check": "2026-12-25T14:33:17+00:00",
   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNQmxWWDMyMjY0REhVLU9WUUVhOUkxQnhVZnI0TVZNMHZGcmdlclNYdUFuZ3FtR05ObXlST05QRTNaNzNEMlFtZ3hvcUE4QlVDR05GWFJ1ODhhbGpKTEdWblVlZERPbW5yOGQzWDFkM1JBSnNhUUtUZHdGN0NsdmJiU21xbDktellPZ0RDVGxzRDF6WG5SeDJESWdDMl9qTFhzbVhEMkktSXRLeWFoaHNpemZhR0V1T2lqZHZ2LW90Y3JJNVM2RVdROGR4VVdQTEY2VHE4eGY2N0d6TjQ?oc=5",
   "next": "NTSB factual report",
   "next_date": "2027-03-18",
@@ -8647,8 +8652,8 @@
   "first": "2026-12-24T20:29:00+00:00",
   "last_check": "2026-12-25T13:59:16+00:00",
   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRkQwekp0UGxINDM1LW96Z3V1bWlvem1CMjhyQVJkZHFPeC1SQTRuWjBkM2g3TS1OQlZfM0Vnd1pYRG5iWmpSQjNuV05Kclc4WHRxLXd1YXhEWDFpenR4YUx3QnROdWNGU20xb21aZDc2MVFBNUFic3B1bGpoc25WNVNnUW1vcTd1RVYzSk50UTF4dDlKX2hXV2Z1YXc?oc=5",
-  "next": "Court hearing or plea deal",
-  "next_date": "2027-01-15",
+  "next": "court appearance",
+  "next_date": "2026-12-27",
   "niche": "VIRAL",
   "one_line": "Bodycam footage from Lamar Odom's Las Vegas DUI arrest has been released, showing him questioning officers.",
   "topic": "Lamar Odom DUI arrest",
@@ -10163,7 +10168,7 @@
  "midwest-winter-storm-december-2026": {
   "added": "2026-12-24T01:18:12+00:00",
   "first": "2026-12-22T15:36:12+00:00",
-  "last_check": "2026-12-24T01:18:12+00:00",
+  "last_check": "2026-12-25T14:33:17+00:00",
   "link": "https://youtu.be/ewOS-rjWLWQ",
   "next": "storm dissipation",
   "next_date": "2026-12-26",
@@ -10260,6 +10265,16 @@
     "what": "Russian man Irakli Pachullia was arrested in Thailand following the viral bottle attack on a woman during streamer Big Boy's Kick livestream."
    }
   ]
+ },
+ "minnesota-blizzard-travel": {
+  "added": "2026-12-25T14:33:17+00:00",
+  "first": "2026-12-23T23:15:17+00:00",
+  "last_check": "2026-12-25T14:33:17+00:00",
+  "link": "https://youtu.be/S5sbwh5aht8",
+  "niche": "WEATHER",
+  "one_line": "A massive blizzard in the Midwest caused over 100 crashes and shut down major interstates including I-35 and I-94.",
+  "topic": "Midwest blizzard",
+  "waves": []
  },
  "minnesota-snowstorm-crashes": {
   "added": "2026-12-14T10:29:55+00:00",
@@ -11444,6 +11459,16 @@
   "topic": "New Jersey Christmas storm",
   "waves": []
  },
+ "norad-santa-tracker": {
+  "added": "2026-12-25T14:33:17+00:00",
+  "first": "2026-12-25T05:51:17+00:00",
+  "last_check": "2026-12-25T14:33:17+00:00",
+  "link": "https://youtu.be/ZWhuBKUgwO4",
+  "niche": "VIRAL",
+  "one_line": "NORAD is tracking Santa Claus as he delivers presents across the world on Christmas Day.",
+  "topic": "NORAD Santa tracker",
+  "waves": []
+ },
  "northern-china-chemical-plant-explosion": {
   "added": "2026-12-23T23:20:48+00:00",
   "first": "2026-12-23T16:09:19+00:00",
@@ -11836,7 +11861,7 @@
   "next": "damage assessment",
   "next_date": "2026-12-24",
   "niche": "WEATHER",
-  "one_line": "Three EF1 tornadoes confirmed in Oklahoma, bringing the state's December record to 16.",
+  "one_line": "The National Weather Service confirmed three EF1 tornadoes in Oklahoma, bringing the December total to a record 16.",
   "topic": "Oklahoma tornado outbreak",
   "waves": []
  },
@@ -12904,7 +12929,7 @@
    "1880-lake-superior-shipwreck-found-intact"
   ],
   "first": "2026-12-16T00:00:00+00:00",
-  "last_check": "2026-12-25T08:03:07+00:00",
+  "last_check": "2026-12-25T14:33:17+00:00",
   "next": "Official survey of the wreck site by maritime archaeologists",
   "next_date": "2027-05-01",
   "niche": "BOAT",
@@ -13269,6 +13294,28 @@
    }
   ]
  },
+ "pelita-air-emergency-landing": {
+  "added": "2026-12-25T14:33:17+00:00",
+  "first": "2026-12-24T11:38:39+00:00",
+  "last_check": "2026-12-25T14:33:17+00:00",
+  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQM2F5YnhTUy1KQ3YyLTlJVmM5UzJBeVhtemxjU3RsdjBGOUd2NVphaml2OURPbkMzd3pVNzlwcmxUTHRVYUpkSU9hSjV0dzFDTnhEaW40NDU2amduMlJFdGVOV1M1Q083TzktS0YxRTVTT1RCUmV0ZzFPUUpROEhNbkxobzhfVk5BZlpGQm1ZR2JOaUU0NFBDcXNtODJvUThyZHY0cHlOaE1RZjVTMzRhZENUSUlORmNj?oc=5",
+  "next": "Official NTSC investigation report",
+  "next_date": "2027-01-15",
+  "niche": "FLIGHT",
+  "one_line": "A Pelita Air flight made an emergency landing after smoke and flames filled the cabin shortly after takeoff.",
+  "topic": "Pelita Air emergency landing",
+  "waves": [
+   {
+    "at": "2026-12-25T14:33:17+00:00",
+    "headline": "Pelita Air flight makes emergency landing after smoke fills cabin",
+    "kind": "cause",
+    "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQVkJLVVluQ3V6T00ybDk4WFVYSTBrZmw4T2poTUZjZmFaRjYzUFFabWtsUTdKdERLbnRUejdjUHZtUkE2T0lSS2plRGNvdGVwYXJlM0g3VHpyeE1SRllxVGxUeExVX0lRekpzNjBwVUJrZmtvYzV2bjI5b3I4OGtpQ2JUMGlvZGxFaVJyWlo4WGVmeWM3ZElNemdLbEYtSDRuTmpvZFZNeDJEOXVZc0JxR1d3SUNMY2tMeUdfUW8zN2tibzA0VDBMeUZ1RllsWFpFWHFHQ0dRZzJhZU9fSkMyYjdSS0owMkJCOVl6RGp1RW0zZw?oc=5",
+    "outlets": 8,
+    "size": 6,
+    "what": "Investigators have identified a lithium battery as the source of the smoke and fire that forced Pelita Air flight IP213 to return to Surabaya."
+   }
+  ]
+ },
  "pennsylvania-measles-outbreak-deaths": {
   "added": "2026-12-17T11:07:49+00:00",
   "first": "2026-12-16T14:00:00+00:00",
@@ -13478,12 +13525,12 @@
   "added": "2026-12-23T02:30:53+00:00",
   "first": "2026-12-22T03:11:30+00:00",
   "last_check": "2026-12-24T20:21:01+00:00",
-  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPODI2WTA1Vzh6MnVjS2psLVp6T2cwWU1vc2ZzQ3ItQkpsMlZSblhNMGxzNjdaSGRxbDZteHluOXpwOVVkeGoxcTgzdXd6cVpFMjZ6eGlZdVotQzEwQXR2dWJUdm5XMUY2QzhzMXhOOU1RejhxQVpsU2ZQQUNCOEtiWg?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOM2lNaEpUa2RjS0FKUVo2WlV5RUJ3TlItVWFEZ1VEeXM4N095Vm1IdzZUUTQtUlRER0h1bjNKN29GQ2s0ekV4d2pUd2U4anlNQ0poVk04OURSUVo3aFJrOG1hRVUzQi1rNjF3RExfeGFNYno3NDRra0RvMk0xS0RyMmRSN1BhZlVGRXQ3T2U2cmZNZ1J6bjlGYw?oc=5",
   "next": "Search and rescue update",
   "next_date": "2026-12-26",
   "niche": "DISASTER",
-  "one_line": "The death toll from a massive mudslide in southern Peru, linked to El Nino, has risen to 64 with many others injured.",
-  "topic": "Peru mudslide disaster",
+  "one_line": "The death toll from a landslide in southern Peru has climbed to 64 as rescue efforts continue.",
+  "topic": "Peru landslide",
   "waves": [
    {
     "at": "2026-12-24T20:21:01+00:00",
@@ -15704,7 +15751,7 @@
    "woman-reunites-shih-tzu-puppies-lancaster"
   ],
   "first": "2026-12-21T06:33:54+00:00",
-  "last_check": "2026-12-24T00:48:26+00:00",
+  "last_check": "2026-12-25T14:33:17+00:00",
   "link": "https://youtu.be/GwSVIu7dNr0",
   "niche": "VIRAL",
   "one_line": "A Lancaster woman is reunited with her shih tzu puppies after they were taken by an Instacart shopper.",
@@ -15739,7 +15786,7 @@
  "small-plane-emergency-landing-bucks-county": {
   "added": "2026-12-21T23:27:07+00:00",
   "first": "2026-12-20T23:33:22+00:00",
-  "last_check": "2026-12-24T01:18:12+00:00",
+  "last_check": "2026-12-25T14:33:17+00:00",
   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZ1hpdVM2SURBeklPRFRpRTZOU2g2czlvMWlYZTJLUmxMM1VoVzNaVjBBRk9XeWtCaHg0SHBVU1NPdHZPZHA0cXJHVkhjMi1RZXVOSVI3MFBraG1vRWVwZTVHeXJoZm11bVVxVERtWk0tNjVOemhYZW5Yems4WHc2OWF6QmpJQ25Mdjhn?oc=5",
   "next": "NTSB preliminary report",
   "next_date": "2027-01-22",
@@ -16466,7 +16513,7 @@
  "starship-flight-16-catch": {
   "added": "2026-12-24T01:18:12+00:00",
   "first": "2026-12-22T20:06:12+00:00",
-  "last_check": "2026-12-24T01:18:12+00:00",
+  "last_check": "2026-12-25T14:33:17+00:00",
   "link": "https://youtu.be/baGihisshrI",
   "next": "post-flight analysis",
   "next_date": "2026-12-30",
@@ -16564,7 +16611,7 @@
  "sudan-gold-mine-collapse-43-dead": {
   "added": "2026-12-21T22:57:54+00:00",
   "first": "2026-12-21T13:34:50+00:00",
-  "last_check": "2026-12-24T01:18:12+00:00",
+  "last_check": "2026-12-25T14:33:17+00:00",
   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMENjUGlQdWo3RVpqLUF4Z0JLRDJMS0FsMFZ3TFlXRndnREF3YkZvVHFsYjBEelI3WEM0SUdoSklZSXJ2eTFPb2ZXdWRSMWtZSGx1ampHcUo1b3BuS0RCMXZ5LTIzOVl1NmJqMXFXLTQyT0M2X0RZbDVZZjRhYnJCTzFtRVhBaWhyNjFyQ0Y5RDFpWl9PMG9CWDRZTjQwTkd0dG1lU295THFpX2MyZFVGT1dqSllTeldCemFWUjA5NA?oc=5",
   "next": "Recovery operations update",
   "next_date": "2026-12-24",

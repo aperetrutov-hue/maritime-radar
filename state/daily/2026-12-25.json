@@ -1,5 +1,5 @@
 {
- "ai_calls": 172,
+ "ai_calls": 177,
  "alerts": [],
  "blocked": [
   {
@@ -66,6 +66,11 @@
    "conf": 90,
    "reason": "Attack on a commercial vessel in a volatile region.",
    "title": "India condemns attack on vessel off Oman; 11 Indian crew members injured"
+  },
+  {
+   "conf": 95,
+   "reason": "Attacks on commercial shipping in the Middle East are linked to regional conflict and maritime security threats.",
+   "title": "Commercial Ships Attacked Ahead of Christmas in Middle East, Two Seafarers Missing"
   }
  ],
  "items": [
