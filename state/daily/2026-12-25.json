@@ -1,5 +1,5 @@
 {
- "ai_calls": 119,
+ "ai_calls": 120,
  "alerts": [],
  "blocked": [
   {
@@ -622,6 +622,20 @@
    "story": "local-medical-emergency",
    "title": "Patient refusing to leave emergency room, Atlanta GA",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "victoria-wildlife-2026",
+   "title": "Dead finless porpoise found stranded at Teluk Bahang beach",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "highway-accident",
+   "title": "Video | New CCTV Footage Of Delhi Bus Horror Surfaces. Driver Sent To Jail For 2 Weeks",
+   "us": false
   }
  ],
  "morning_sent": true,
