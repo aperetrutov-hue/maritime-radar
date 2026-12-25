@@ -1,5 +1,5 @@
 {
- "ai_calls": 243,
+ "ai_calls": 244,
  "alerts": [],
  "blocked": [
   {
@@ -126,6 +126,11 @@
    "conf": 100,
    "reason": "Attack on a vessel in a conflict zone (Yemen)",
    "title": "Vessel struck at Yemen's Ras Isa port, military sources say"
+  },
+  {
+   "conf": 85,
+   "reason": "Naval maneuvers and military presence off the coast of Cuba are linked to regional geopolitical tensions and military posturing.",
+   "title": "U.S. warship photographed with military helicopters off the northern coast of Cuba"
   }
  ],
  "items": [
@@ -1283,6 +1288,20 @@
    "story": "christmas-eve-storm-prep",
    "title": "Christmas on Bondi Beach canceled as wild weather hits Australia",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "india-mine-blast",
+   "title": "Chinakuri mine blast: Pump breakdown prolongs agony for kin",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "local-traffic-stop",
+   "title": "A Virginia Woman Says a Cop Calling Himself ‘FBI’ Stopped Her Over the Left Lane, Then Pulled Up a Map of Where Her Plate Had Been",
+   "us": true
   }
  ],
  "morning_sent": true,
