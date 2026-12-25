@@ -1,5 +1,5 @@
 {
- "ai_calls": 77,
+ "ai_calls": 82,
  "alerts": [],
  "blocked": [
   {
@@ -413,6 +413,20 @@
    "score": 75,
    "story": "jindo-tanker-collision",
    "title": "Bunker C Oil Spills After Vessel Rear-End Collision off Jindo; Cleanup Hampered by Bad Weather (Updated)",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "jindo-tanker-collision",
+   "title": "PM Han on Jindo Ship Collision: \"Will Mobilize All Available Resources to Prevent Spread of Pollution\"",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "ullswater-vessel-anniversary",
+   "title": "Ullswater’s oldest working passenger vessel to celebrate 150 years in 2027",
    "us": false
   }
  ],

@@ -1,4 +1,4 @@
-# News board — Fri 25 Dec 06:38 Vilnius
+# News board — Fri 25 Dec 07:08 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -11,4 +11,4 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 12 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMif0FVX3lxTE9uOUtKdDdPUG5ySDVIdWZVcGpIMXdnWG54aF9BeVVzYndyZ3d3UDdIYXRjOXRtb0RTT0E1UDlQSTZhc1ZBNlpOV2k5dFpsbHFBRl9iVEZpakppbkJfaVFqVWNDT0xkZkRDQ1dtNThFQ1NPcUlnd0c5dEkwZ2FuUm8?oc=5)
 - **56** 🇺🇸 🎥 **Curiosity rover record** — NASA's Curiosity rover has set a new record for the longest-operating surface mission on Mars at 5,112 sols.
   - Angle: NASA's Curiosity rover sets new Mars longevity record · Show: rover selfie · Next: Mission status update
-  - 27 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMid0FVX3lxTE1ndVQtaFNnWTVWMUQxRDkzMl83aU5ERWJZNTNXSjBvYlkyaFA1WW5Cd3ZESk14LVJqbXlLNVFVMkd2MkxZbGNDYzFJUldrRnpYWFdxQngyOGZXbDF6ejBPVUp6amdMV2xVSDFXckloOG9fdU9QZ2xv?oc=5)
+  - 27 outlets · first report 37 h ago · [news](https://news.google.com/rss/articles/CBMid0FVX3lxTE1ndVQtaFNnWTVWMUQxRDkzMl83aU5ERWJZNTNXSjBvYlkyaFA1WW5Cd3ZESk14LVJqbXlLNVFVMkd2MkxZbGNDYzFJUldrRnpYWFdxQngyOGZXbDF6ejBPVUp6amdMV2xVSDFXckloOG9fdU9QZ2xv?oc=5)

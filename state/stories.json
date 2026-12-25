@@ -5844,59 +5844,6 @@
   "topic": "Coast Guard drug seizure",
   "us": true
  },
- "coast-guard-cocaine-seizure-300000": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-18T02:41:23+00:00",
-  "brk_score": 65,
-  "checked_old": null,
-  "eff": 9,
-  "first_seen": "2026-12-17T20:10:45+00:00",
-  "headlines": [
-   "Coast Guard seizes over 300,000 pounds of cocaine in Operation Pacific Viper",
-   "Coast Guard cocaine bust marks historic haul at sea",
-   "US Coast Guard says it has seized over 330,000 pounds of cocaine in Eastern Pacific since August 2025",
-   "Coast Guard surpasses 330,000-pound cocaine interdiction milestone in Operation Pacific Viper"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-18T05:04:05+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNb2hYM2RMTnJZekZuM2wxUUNmbkg0MlV1aHg5T2dlbTUyUW8zb3NTNDRNUVV0OUFxUFA0WC16SDl3dm1aMnFMZnB0ZXJITHNOcGV5MkpQRlJtYnh5dVNZbEJXTFJiSDVGRnhmYzM3LXZxUDl0QXp1Z1JINWJtRUFCZm9sdjRtZF9iT0FlMjNOT09jSjc4S21VRDdVbTc5UHVjTUhRel92OHhSMzhHamRTSXJja252R1N6bGVBSFZzdw?oc=5",
-   "published": "2026-12-17T23:21:26+00:00",
-   "title": "Coast Guard surpasses 330,000-pound cocaine interdiction milestone in Operation Pacific Viper"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNVmhOX0poV2FkTU5oRnRZWm9mZHpPa3BoU21RQURkbUxpMHVxTTdGbjNTZkRqQy1UTkNvN1d3b2xJOWRxZS1fbjFtSjFreDQyZ1hwd2w3LWxBMnF3MFNNZUU0Tm9pT2o0U1NFWkVsWE4wVC1xQWk1bXh6QUxHUHZTSklB?oc=5",
-  "names": [],
-  "one_line": "The Coast Guard seized over 300,000 pounds of cocaine during Operation Pacific Viper.",
-  "recent": [
-   {
-    "published": "2026-12-17T23:20:49+00:00",
-    "source": "Fox News",
-    "trade": false
-   },
-   {
-    "published": "2026-12-17T22:31:15+00:00",
-    "source": "Anadolu Ajansı",
-    "trade": false
-   },
-   {
-    "published": "2026-12-17T23:21:26+00:00",
-    "source": "Seapower Magazine",
-    "trade": false
-   }
-  ],
-  "score": 65,
-  "sources": [
-   "Yahoo",
-   "Fox News",
-   "Anadolu Ajansı",
-   "Seapower Magazine"
-  ],
-  "title": "Coast Guard seizes over 300,000 pounds of cocaine in Operation Pacific Viper",
-  "topic": "Coast Guard drug seizure",
-  "us": true
- },
  "coast-guard-cocaine-seizure-330000": {
   "alerted": null,
   "big_sent": false,
@@ -14184,64 +14131,28 @@
   "topic": "Jessamine County car crash",
   "us": true
  },
- "jetstar-plane-runway-van": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-18T05:04:05+00:00",
-  "brk_score": 25,
-  "eff": -31,
-  "first_seen": "2026-12-18T05:04:05+00:00",
-  "headlines": [
-   "Jetstar plane carrying 185 people passes metres over delivery van on runway"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-18T05:04:05+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNndqMnA0RzlaUkg4dGw4SVYwZVRJWS1ucjRPNWJlM1pGRlN5YkdETUxzbFh6dl9EZ1V4WjFyRHFjTGRpOEV6Z0l4bUdlWWRGcmZ4Wl9LRUlaRk5lSnlmNFZCNFdlQ1ppSV96WWh4ZzV2UVlnYzZFN2RyUmc1NXp0MG5aUHRWcXBkeTRSQTc1LWZhTXBnVjdUMVZIOUNMRE94QVVqd0tUa19nX1JuNW4tMTZzcw?oc=5",
-   "published": "2026-12-17T20:52:48+00:00",
-   "title": "Jetstar plane carrying 185 people passes metres over delivery van on runway"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNndqMnA0RzlaUkg4dGw4SVYwZVRJWS1ucjRPNWJlM1pGRlN5YkdETUxzbFh6dl9EZ1V4WjFyRHFjTGRpOEV6Z0l4bUdlWWRGcmZ4Wl9LRUlaRk5lSnlmNFZCNFdlQ1ppSV96WWh4ZzV2UVlnYzZFN2RyUmc1NXp0MG5aUHRWcXBkeTRSQTc1LWZhTXBnVjdUMVZIOUNMRE94QVVqd0tUa19nX1JuNW4tMTZzcw?oc=5",
-  "names": [],
-  "one_line": "A Jetstar plane carrying 185 passengers passed meters over a delivery van on a runway.",
-  "recent": [
-   {
-    "published": "2026-12-17T20:52:48+00:00",
-    "source": "Stuff",
-    "trade": false
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "Stuff"
-  ],
-  "title": "Jetstar plane carrying 185 people passes metres over delivery van on runway",
-  "topic": "Jetstar plane van runway near miss",
-  "us": false
- },
  "jindo-tanker-collision": {
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-25T04:58:08+00:00",
+  "brk_at": "2026-12-25T05:08:09+00:00",
   "brk_score": 85,
   "checked_old": null,
   "first_seen": "2026-12-24T22:37:30+00:00",
   "headlines": [
-   "Bunker C Oil Spills After Vessels' 'Rear-End Collision' off Jindo; Cleanup Hampered by Bad Weather",
    "Choppy seas foil race to contain South Korea oil spill",
    "Rough seas hamper South Korea’s oil spill response after two tankers collide off Jindo",
    "Two oil tankers collide off South Korean coast, causing oil spill",
    "Ship Collision and Oil Spill off Jindo: Any Damage to Fish Farms?",
-   "Bunker C Oil Spills After Vessel Rear-End Collision off Jindo; Cleanup Hampered by Bad Weather (Updated)"
+   "Bunker C Oil Spills After Vessel Rear-End Collision off Jindo; Cleanup Hampered by Bad Weather (Updated)",
+   "PM Han on Jindo Ship Collision: \"Will Mobilize All Available Resources to Prevent Spread of Pollution\""
   ],
   "hot": "jindo-tanker-collision",
-  "last_seen": "2026-12-25T04:58:08+00:00",
+  "last_seen": "2026-12-25T05:08:09+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBGeXBleXFuQ0dUTkl2eFBfQ3FzNjEzSFpSa0F1LUgyd1ZEcGdMd2ZKMTFleEJRRmY0bFlkTllvbS1kLUx2V0p6aE14ZVQxU3JtbWluS2hOQzZDVVZTRVlWUUVB?oc=5",
-   "published": "2026-12-25T04:35:04+00:00",
-   "title": "Ship Collision and Oil Spill off Jindo: Any Damage to Fish Farms?"
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ENUVlVGFGSkxYTFI1U2hoRkJjM3YtbzdpNlV3Z1lJWWpPOWMzTk9jRFRxZEpBbjdsYnFyQ3ctRnFFOEozcFJ3V3RodWRCc3gwYUZDSXowNEpRNzhDWE85X2tpTHRuOWZjY2xPaHJR?oc=5",
+   "published": "2026-12-25T04:56:42+00:00",
+   "title": "PM Han on Jindo Ship Collision: \"Will Mobilize All Available Resources to Prevent Spread of Pollution\""
   },
   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4zb0ZvMHJIUy1NY2xIUTg3aFV0M0t2RjJHaC1CWndhb0k4c29LZHpfOGl2YkVpTkoyeHNqTGJOa3RycDl2SE92YUctSzl4cVRWN2lZdUozdw?oc=5",
   "names": [],
@@ -14335,6 +14246,11 @@
    {
     "published": "2026-12-25T04:04:06+00:00",
     "source": "아시아경제",
+    "trade": false
+   },
+   {
+    "published": "2026-12-25T04:56:42+00:00",
+    "source": "news.sbs.co.kr",
     "trade": false
    }
   ],
@@ -28835,6 +28751,39 @@
   ],
   "title": "Famous Barrow-built Cold War submarine dismantled and recycled",
   "topic": "Nuclear submarine recycling",
+  "us": false
+ },
+ "ullswater-vessel-anniversary": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-25T05:08:09+00:00",
+  "headlines": [
+   "Ullswater’s oldest working passenger vessel to celebrate 150 years in 2027"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-25T05:08:09+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUUZaOUxaYWhsYkFVRmdUYUxfZ0Z4X0FxNGJUZ05rTW96c1ZkRmVldFZqLUF6dUYtMUlVRWNuQXZvVzY5Smo2ODB6aVBYMnI2U1ljR0gydzVidU9SVi1lY2lNRzE3SVpndjhjNjNZNDVBaXZkSmIxeGM2akJoZUhJMEFQR19ZUDVycGVTOFZteUEwcWJaMlNNWDV0NA?oc=5",
+   "published": "2026-12-25T05:00:00+00:00",
+   "title": "Ullswater’s oldest working passenger vessel to celebrate 150 years in 2027"
+  },
+  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUUZaOUxaYWhsYkFVRmdUYUxfZ0Z4X0FxNGJUZ05rTW96c1ZkRmVldFZqLUF6dUYtMUlVRWNuQXZvVzY5Smo2ODB6aVBYMnI2U1ljR0gydzVidU9SVi1lY2lNRzE3SVpndjhjNjNZNDVBaXZkSmIxeGM2akJoZUhJMEFQR19ZUDVycGVTOFZteUEwcWJaMlNNWDV0NA?oc=5",
+  "names": [],
+  "one_line": "The oldest working passenger vessel on Ullswater is preparing to celebrate its 150th anniversary in 2027.",
+  "recent": [
+   {
+    "published": "2026-12-25T05:00:00+00:00",
+    "source": "News & Star",
+    "trade": false
+   }
+  ],
+  "score": 20,
+  "sources": [
+   "News & Star"
+  ],
+  "title": "Ullswater’s oldest working passenger vessel to celebrate 150 years in 2027",
+  "topic": "Historic vessel anniversary",
   "us": false
  },
  "underwater-2026-review": {
