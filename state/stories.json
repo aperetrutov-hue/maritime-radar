@@ -1784,24 +1784,24 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-25T18:47:01+00:00",
+  "brk_at": "2026-12-25T20:05:10+00:00",
   "brk_score": 65,
   "eff": 38,
   "first_seen": "2026-12-23T14:52:38+00:00",
   "headlines": [
-   "Ferry cancellations, highway warnings days before Christmas as winter weather wallops B.C.",
    "B.C. storm disrupts holiday travel, cancels BC Ferries sailings",
    "BC Ferries cancels sailings as strong winds approach",
    "Strong winds hit Jeju... 67 flights cancelled and ferry operations disrupted",
    "Seven Seas Explorer Changes Itinerary Due to Weather Conditions",
-   "Christmas morning ferry to Vancouver Island delayed due to smoke rising from the vessel’s vehicle deck"
+   "Christmas morning ferry to Vancouver Island delayed due to smoke rising from the vessel’s vehicle deck",
+   "Christmas morning ferry to Vancouver Island delayed due to smoke on the vessel’s vehicle deck"
   ],
   "hot": null,
-  "last_seen": "2026-12-25T18:47:01+00:00",
+  "last_seen": "2026-12-25T20:05:10+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOUTIxWHRndUFSYmtMSHY1NV9YMDJsNjJ4OUVEUUlDNUlvX1pHODMwSFo0ZXRWb3V6VXB3NzBDbjVzNDZCUFI4ZXZpSUFBbjg0a1prd3YtVU8tWXZ2Y1RMeFpOc2twaFc4ODNzX3pfeFFBRlJqNUxOeFJNNGRZZXFxRk1nUmVkNWhQbmNpM0plNHRyaUJaclZzbmZ0UlVVWW1HajhVWFFLVVRqa3FSaDgyb0ZoeTlNNjFFck01TEphV3FSNkFLNEtiSU9pOXhrN21QcXkwOFR3Y2luTVk?oc=5",
    "published": "2026-12-25T18:09:02+00:00",
-   "title": "Christmas morning ferry to Vancouver Island delayed due to smoke rising from the vessel’s vehicle deck"
+   "title": "Christmas morning ferry to Vancouver Island delayed due to smoke on the vessel’s vehicle deck"
   },
   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOUTIxWHRndUFSYmtMSHY1NV9YMDJsNjJ4OUVEUUlDNUlvX1pHODMwSFo0ZXRWb3V6VXB3NzBDbjVzNDZCUFI4ZXZpSUFBbjg0a1prd3YtVU8tWXZ2Y1RMeFpOc2twaFc4ODNzX3pfeFFBRlJqNUxOeFJNNGRZZXFxRk1nUmVkNWhQbmNpM0plNHRyaUJaclZzbmZ0UlVVWW1HajhVWFFLVVRqa3FSaDgyb0ZoeTlNNjFFck01TEphV3FSNkFLNEtiSU9pOXhrN21QcXkwOFR3Y2luTVk?oc=5",
   "names": [
@@ -1818,6 +1818,11 @@
     "published": "2026-12-25T14:12:10+00:00",
     "source": "Cruise Industry News",
     "trade": true
+   },
+   {
+    "published": "2026-12-25T18:09:02+00:00",
+    "source": "CTV News",
+    "trade": false
    },
    {
     "published": "2026-12-25T18:09:02+00:00",
@@ -4864,20 +4869,20 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-25T18:08:07+00:00",
+  "brk_at": "2026-12-25T20:05:10+00:00",
   "brk_score": 60,
   "eff": 60,
   "first_seen": "2026-12-23T05:16:40+00:00",
   "headlines": [
-   "Christmas Eve Storm Forces Cancellation of Johnson’s Ferry Skirmish as Other Holiday Events Remain Scheduled",
-   "Columbia Public Works prepares for light snow with rented snowplows",
    "Christmas Eve storm disrupts ferry service",
    "'Absolutely dumping': Australians revel in rare Christmas snowfall",
    "Heavy snowfall hampers travel on major B.C. highways on Christmas Eve",
-   "Christmas Eve storm causes flooding in Pequannock, leaving roads underwater"
+   "Christmas Eve storm causes flooding in Pequannock, leaving roads underwater",
+   "Strong winds ground 126 flights at Jeju airport, damage buildings and vehicles",
+   "Christmas on Bondi Beach canceled as wild weather hits Australia"
   ],
   "hot": null,
-  "last_seen": "2026-12-25T18:08:07+00:00",
+  "last_seen": "2026-12-25T20:05:10+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQeldpdm9MNy11ei00QnVBQlJqX3dsYlQ3VEg1UmtPUjJJV1VId21ETDFJRVVGRG4yYlhXcG5hUGlUX1ItbHQzblN4My1vN2NKQU9EeFQzX2FPcTlGS094VDV0TnI1eW5TeFhrMzdLekFOZTFLSFRiWW14QTVHaGRUQnJGLWNNR1ViMm9UcDhVU0NRZ1lBdmI0S1l0cVE2VmJrX1JTSWFPX2QxZ3NRUk5LQUo1d3ZzbjVpbHdhUmEySkJrOXZYbkdXOEFB?oc=5",
    "published": "2026-12-25T15:21:43+00:00",
@@ -4891,6 +4896,11 @@
     "published": "2026-12-25T15:21:43+00:00",
     "source": "NewsBreak: Local News & Alerts",
     "trade": false
+   },
+   {
+    "published": "2026-12-25T12:45:49+00:00",
+    "source": "헤럴드경제",
+    "trade": false
    }
   ],
   "score": 60,
@@ -4903,7 +4913,8 @@
    "MercerMe",
    "WABI",
    "BBC",
-   "CTV News"
+   "CTV News",
+   "헤럴드경제"
   ],
   "title": "Cold Front Forces Royal Caribbean to Cancel Christmas Day at CocoCay",
   "topic": "Christmas storm preparations",
@@ -13841,32 +13852,32 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-25T08:42:01+00:00",
+  "brk_at": "2026-12-25T20:05:10+00:00",
   "brk_score": 10,
   "eff": 10,
   "first_seen": "2026-12-23T02:21:02+00:00",
   "headlines": [
-   "70-year-old woman shaking with breathing difficulty in Rome, Rome GA",
    "Unconscious person reported at grocery store, Mechanicsburg PA",
    "60-year-old man with breathing problems near Albany, Albany NY",
    "Person with abdominal pain near 14th St SE, Salem OR",
    "Patient refusing to leave emergency room, Atlanta GA",
-   "Deadly fall prompts warning for SoCal mountain hikers"
+   "Deadly fall prompts warning for SoCal mountain hikers",
+   "Bellevue firefighters rescue 2 people trapped in elevator at Lincoln Square South"
   ],
   "hot": null,
-  "last_seen": "2026-12-25T16:11:07+00:00",
+  "last_seen": "2026-12-25T20:05:10+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVGJSclBXT0d5YWhOYnA1WU5Pc2Y5b0QyQ0lRUzRXRjBhc2lvUjNsdzJfVm50Z1R1WTdtdWRZT3RuWnJPZWlJLUd3QjVCNnNWVUc1OGExNmFzQy1WUC0zaEFjNFhPcVZaa0Q4ZW1VRExPODBOWHAtT2pxSW9pSHR5TmlSWHpCVThjWWxGNmN3QkpJZFRncjFFZy0xSE9nOGpDVi1fUlpYcWFJdlpCRlRUUzY1bW4?oc=5",
-   "published": "2026-12-25T07:42:44+00:00",
-   "title": "Patient refusing to leave emergency room, Atlanta GA"
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMnE0WGxRTEFGYm9hcHQ1aWo2UkF5UG5Qa3FSU01YaHdiS3FteVNpXzlfNTl2SGlGTkNHcUU3dEpYTUU5WHQ4NXdEZnJUMzFjS3lwT1BJMGp6SEl4RDJVc2ZhcEotQTdkY1hQVUJNUl9vVWlqWFduaFdmYVd6RDVJYndlOVE2YzJVc1BZNFpkTnJLMFFmYkdFcTZUN2xVZEkwSzRTZWZwaTlXcUMybzZyTVdHcHQ3dy1NeWxfN3dIMHF6T1liY3F1TkFpYnB5N2psblHSAeYBQVVfeXFMUHpaNkpqdHBIVkZ3ZTBMeklJMEROT0J5ZE5rLV9PNndmNmhuRllYQ0pCVHBMTzZPOHRiUnN3bl9rSnFQdU91d29OY3oyZ0YwSTFDSXpqMkhuMEVUdHRpTXBoY0xDRktrZ1N3WC1OZV9RbU51VVQ5SVNjNFNGalFzMlhNUjQ0RTlkWjF2b1cxVkcwWVZhUE9jS2hvaVJzT3E4R1YzUlZ1ellITGdwQ0hoZHdYYVoyMU1GMlB0UFAtdGJDOV9xMk5FaV9Ub0pkZU1jbmMzOFlNbHcxNWtvMXhvMmFpMThmYnc?oc=5",
+   "published": "2026-12-25T19:35:19+00:00",
+   "title": "Bellevue firefighters rescue 2 people trapped in elevator at Lincoln Square South"
   },
   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNb2Y5MnFxaWthSVFNUVljVUJoanJSZ3FKNlBxWDduT3lQbUJFX3c1TGg4MmtxQkRNcEFPMHI3M01mZV8wWUhxQ2sxLThDcVBzTXVzdkNaV1FwcV9iazg0bVE2alFtNWZnd1ltT0dTLVZGM052V3dVYWZhMXhtenNJWFZ2RktxZUxxNy1KSF83bS1JblBTOE1KS0EwU0hyV2tvcW5RcjVWbldFR1JicVJhU2kyS2Z2ck9KZEdFRE9B?oc=5",
   "names": [],
   "one_line": "A 55-year-old man suffered a diabetic emergency in Albany, New York.",
   "recent": [
    {
-    "published": "2026-12-25T07:42:44+00:00",
-    "source": "NewsBreak: Local News & Alerts",
+    "published": "2026-12-25T19:35:19+00:00",
+    "source": "KIRO 7 News Seattle",
     "trade": false
    }
   ],
@@ -13874,7 +13885,8 @@
   "sources": [
    "NewsBreak: Local News & Alerts",
    "BeritaJejaring.co.id",
-   "Demokratis.co.id"
+   "Demokratis.co.id",
+   "KIRO 7 News Seattle"
   ],
   "title": "Diabetic emergency for 55-year-old man in Albany, Albany NY",
   "topic": "Local medical emergency",

@@ -1,5 +1,5 @@
 {
- "ai_calls": 238,
+ "ai_calls": 239,
  "alerts": [],
  "blocked": [
   {
@@ -1254,6 +1254,34 @@
    "score": 30,
    "story": "drug-seizure-vessel",
    "title": "Coast Guard Arrests Seven Smugglers, Seizes 8,450kg of Fertiliser Bound for Myanmar",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "bc-ferries-weather-cancellations",
+   "title": "Christmas morning ferry to Vancouver Island delayed due to smoke on the vessel’s vehicle deck",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 0,
+   "story": "local-medical-emergency",
+   "title": "Bellevue firefighters rescue 2 people trapped in elevator at Lincoln Square South",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "christmas-eve-storm-prep",
+   "title": "Strong winds ground 126 flights at Jeju airport, damage buildings and vehicles",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "christmas-eve-storm-prep",
+   "title": "Christmas on Bondi Beach canceled as wild weather hits Australia",
    "us": false
   }
  ],
