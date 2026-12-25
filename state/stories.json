@@ -13942,21 +13942,21 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-25T07:24:17+00:00",
+  "brk_at": "2026-12-25T08:03:07+00:00",
   "brk_score": 85,
   "checked_old": null,
   "eff": 85,
   "first_seen": "2026-12-24T22:37:30+00:00",
   "headlines": [
-   "Cargo Ship Collision off Jindo Causes Oil Spill... Christmas Marred by Accidents",
    "Two tankers collide off South Korea, causing oil spill",
    "Jindo Ship Collision Unlikely to Cause Large-Scale Oil Spill",
    "Tanker Collision Off Jindo Spills Fuel as Rough Seas Hamper Cleanup: how 15 outlets split",
    "Large Cargo Ships Collide Near Jindo, Causing Oil Spill",
-   "Two tankers collide off South Korea, spilling an estimated 24 tonnes of fuel oil"
+   "Two tankers collide off South Korea, spilling an estimated 24 tonnes of fuel oil",
+   "Ship collision off Jindo coast; authorities assess bunker C oil spill and damage to fish farms"
   ],
   "hot": "jindo-tanker-collision",
-  "last_seen": "2026-12-25T07:24:17+00:00",
+  "last_seen": "2026-12-25T08:03:07+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9VRTZwTGlZZmJpbm00aUloSkY2NDZfUnZlNF9wUFdPTGstc2xDTVZFSG54WnpienVfOGpWVEZhTFRIMVczQXd0RzBXRDlpWUxkWjFjczFzbTFHZTl4ZTcwRFRKcVVwNlk2QnI5TzBPeUdhMWlwdDd0ZHJpQ0I?oc=5",
    "published": "2026-12-25T07:07:19+00:00",
@@ -13966,11 +13966,6 @@
   "names": [],
   "one_line": "Two vessels collided off Jindo on Christmas morning, sparking concerns over a potential oil spill.",
   "recent": [
-   {
-    "published": "2026-12-25T00:49:26+00:00",
-    "source": "국민일보",
-    "trade": false
-   },
    {
     "published": "2026-12-25T04:04:06+00:00",
     "source": "아시아경제",
@@ -14064,6 +14059,11 @@
    {
     "published": "2026-12-25T07:07:19+00:00",
     "source": "3News",
+    "trade": false
+   },
+   {
+    "published": "2026-12-25T05:30:05+00:00",
+    "source": "재경일보",
     "trade": false
    }
   ],

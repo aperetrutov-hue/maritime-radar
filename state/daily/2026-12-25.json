@@ -1,5 +1,5 @@
 {
- "ai_calls": 108,
+ "ai_calls": 113,
  "alerts": [],
  "blocked": [
   {
@@ -572,6 +572,13 @@
    "score": 50,
    "story": "indonesia-maritime-accidents",
    "title": "Man killed in Burela boat capsize was 27-year-old from Santander",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "jindo-tanker-collision",
+   "title": "Ship collision off Jindo coast; authorities assess bunker C oil spill and damage to fish farms",
    "us": false
   }
  ],
