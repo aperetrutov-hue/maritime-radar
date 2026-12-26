@@ -658,7 +658,7 @@
   "next": "investigation report",
   "next_date": "2027-01-25",
   "niche": "DISASTER",
-  "one_line": "A house exploded in Albuquerque following a car crash, causing significant damage.",
+  "one_line": "A house exploded in Albuquerque following a car crash.",
   "topic": "Albuquerque house explosion",
   "waves": []
  },
@@ -3481,8 +3481,8 @@
   "next": "remediation progress report",
   "next_date": "2027-01-05",
   "niche": "ENG",
-  "one_line": "Governor Newsom declared a state of emergency over a toxic eruption at the Chiquita Canyon Landfill in Los Angeles.",
-  "topic": "Chiquita Canyon Landfill crisis",
+  "one_line": "Governor Newsom has declared a state of emergency at the Chiquita Canyon landfill due to toxic eruptions.",
+  "topic": "Chiquita Canyon landfill crisis",
   "waves": [
    {
     "at": "2026-12-26T03:53:47+00:00",
@@ -4167,11 +4167,11 @@
   ],
   "first": "2026-12-23T02:05:11+00:00",
   "last_check": "2026-12-26T11:41:47+00:00",
-  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUGFOSG1DSVZ5LW9yYXFNek9fTU5nbTNuWk1wN1BnMWZLbXk0ZWJta1phaUJtWnY3OXV0dnRxUmJRd3N2V0QwbnFYVlZ3SERmeHo2eVZOLVdnVm42S3lXcmUxZmdOdmpKekJEUnRMbktiM3FBRE96cVZ5ZEtNaWtsbU5ZNUs2cDNGcDVuUk5vQXRfZ0NQeVF5R0J3SHhubmE5TjZIczJ4ZG9VNDh3aEVlLWV6d1ptZTg2WlE?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZU1kb3ZFbUZEWVR4ZnBRUFIwWDQ5VEpqUlJ4RUFQTVRoaG1Ta2FyYzZ2ckhET1FXRnlvd1dYaUhLc0FxMnNveEJLM3ZLTXYwdFZaWGExeFBHbDZHTzZ6MUp3NUplTkw4NmJOOFlheHhCc1EtZl81M0toa2l3ZDBYZkM3dkJiWnV2SVRGN0w0UDVjakszN1d6MlBIdWpKaW9ZSWx3VzBQZi1QYkJJN1ZsbHFBcy13bjQ?oc=5",
   "next": "memorial service details",
   "next_date": "2027-01-05",
   "niche": "CELEB",
-  "one_line": "Hollywood icon Clint Eastwood has died at the age of 96.",
+  "one_line": "Hollywood legend Clint Eastwood has died at the age of 96.",
   "topic": "Clint Eastwood death",
   "waves": [
    {
@@ -8139,7 +8139,7 @@
  "inmates-rescue-family-from-fire": {
   "added": "2026-12-21T08:57:46+00:00",
   "first": "2026-12-19T22:56:38+00:00",
-  "last_check": "2026-12-24T23:46:09+00:00",
+  "last_check": "2026-12-26T15:06:39+00:00",
   "link": "https://youtu.be/wmCIvKZN-Ck",
   "niche": "DISASTER",
   "one_line": "Prison inmates rushed through heavy smoke to rescue a family from a dangerous house fire.",
@@ -8295,10 +8295,10 @@
  "israel-protests-new-government-violent": {
   "added": "2026-12-21T08:28:39+00:00",
   "first": "2026-12-20T19:28:39+00:00",
-  "last_check": "2026-12-24T23:46:09+00:00",
+  "last_check": "2026-12-26T15:06:39+00:00",
   "link": "https://youtu.be/MW9b4UJ1ZPI",
-  "next": "Police response and security measures for upcoming weekend protests",
-  "next_date": "2026-12-26",
+  "next": "Police arrests or intelligence briefings regarding Iranian-linked agitators",
+  "next_date": "2026-12-28",
   "niche": "OTHER",
   "one_line": "Thousands protested in Tel Aviv against Israel's new government, with demonstrations turning violent.",
   "topic": "Israel government protests violent",
@@ -8329,6 +8329,15 @@
     "outlets": 5,
     "size": 6,
     "what": "The Shin Bet has officially identified Iranian involvement in inciting violence at the ongoing anti-government protests in Israel."
+   },
+   {
+    "at": "2026-12-26T15:06:39+00:00",
+    "headline": "Shin Bet: Iran acting covertly to ‘instigate violent acts’ in Israel amid protests",
+    "kind": "report",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSVNGRjZpdEgtaFY5eklYcE5kU2lxZGlVdWdnWkZmQ09UUWRXc2dKWjY5ZGpieUM3Ym5Sb216VTlGTHpqckF5N09IU2dyckF2Q1pwcmstdWVSUTZ3aFo1X0ZLam96b2V4SjVoc0xmZ19OZURLQWh6NjZrRmlhdDl5N0VibmtUSmNvZ0hDeGlhTXBsOGprUDF4R0N5RV9veHZ1MnIxMXZPbDBnaVBmOU9r0gG0AUFVX3lxTE5RTmV4M0RSUE9xRmNCcVJsWDd6enBVdThYZzY1U3JrZ0ZUeGtwQkNRcU93elk0TG5GYlJvSWdLWXQxekRfVFd2LS0wX2U4enFuXzYyVjNuSTNnZGVlS21hWjRoMTFUdDZFYUtzZjhtaXhZa3pTMWlYZVN0c3FlU0hCZ1pUNGpXdmMtYnktUUJlTnpXS3ZOcl9jMlBGZFdNSmxzMkIzZWV2b0E2aUlXNGd4MWxVeQ?oc=5",
+    "outlets": 1,
+    "size": 6,
+    "what": "The Shin Bet intelligence agency has officially accused Iran of covertly instigating violent acts within the ongoing Israeli anti-government protests."
    }
   ]
  },
@@ -8713,7 +8722,7 @@
  "jfk-airport-plane-collision": {
   "added": "2026-12-15T10:25:05+00:00",
   "first": "2026-12-15T07:04:59+00:00",
-  "last_check": "2026-12-23T14:13:25+00:00",
+  "last_check": "2026-12-26T15:06:39+00:00",
   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNN2hxZEtna2h0dzhtNkRoNXp6S19mWmdBTFlqbUN6Q002VzEyUVdaQ1FidUozd3ctakdSQkRkODRKR3k1UE1JTWlHNVA3U1hXSjlWV05BYU1iRy1YNHBtdmVJVTg3X21UdlJCVjA1T2s0YURMSU90eEgxVk1kdTdXNHExUU1SRElMRnRDemI2Tm1maTN4dnFHd0ZxQU5fSVhwRnVB?oc=5",
   "next": "FAA ground collision report",
   "next_date": "2027-01-16",
@@ -9644,7 +9653,7 @@
  "learjet-60-midair-breakup": {
   "added": "2026-12-17T01:46:07+00:00",
   "first": "2026-12-16T23:32:00+00:00",
-  "last_check": "2026-12-23T14:13:25+00:00",
+  "last_check": "2026-12-26T15:06:39+00:00",
   "link": "https://bit.ly/4lUZEeA",
   "next": "NTSB preliminary flight recorder findings",
   "next_date": "2027-01-16",
@@ -10074,7 +10083,7 @@
  "learjet-midair-breakup-florida": {
   "added": "2026-12-17T01:46:07+00:00",
   "first": "2026-12-16T22:04:00+00:00",
-  "last_check": "2026-12-23T14:13:25+00:00",
+  "last_check": "2026-12-26T15:06:39+00:00",
   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQVWhsQmMtU1ZsOTg0SzZKY1JZTHViWU00UUdFa0NFckxlS2NRY1ZzRFU5XzVJQXlOVlJ4aC1QN1BVNDNXeEY1MWlUU2hWUUNyLWY5R1FfbWRJT0dSQ3hST29IdnFabEhiSThYVmNqTU9fUm5rVF8tUFhqM1U4RlZicldPMnpIWGdkeXBsNzk3V1hvbFFqejAxbmdGZ0kxbUU1dV9oSDJoeEFpQlRTRWJLcXZRaDRST1J2dlczTDhDS2gxUjBYUkNPSndJZmlmRzMtVjBzWTkwZk9Idw?oc=5",
   "next": "NTSB final report",
   "next_date": "2027-12-17",
@@ -10646,11 +10655,11 @@
   ],
   "first": "2026-12-24T20:32:55+00:00",
   "last_check": "2026-12-25T21:52:43+00:00",
-  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQb2p6emxzR0tEd1BDaFZGVl9TNEZKQTlEWU1malhVTDZ6STJocU9YeUt1YzdkWV8wdzVMQkNMaFdLWk5GcjVibkhpUUJudFRrbmZhaUw1b3ZJRVFGTFNpMzhxMU1ZR1J5dEFZSTlrTjJTRnBoZ0N4LUtoTnE5VWpRcl91NUtjU29YUEE?oc=5",
-  "next": "highway reopening",
+  "link": "https://youtu.be/6bg9xEH3t7U",
+  "next": "road reopening",
   "next_date": "2026-12-28",
   "niche": "ROAD",
-  "one_line": "A massive landslide on Christmas Day forced the indefinite closure of the Pacific Coast Highway near the Los Angeles and Ventura county line.",
+  "one_line": "A landslide has closed the Pacific Coast Highway at the Los Angeles and Ventura county line.",
   "topic": "Malibu PCH landslide",
   "waves": []
  },
@@ -11745,7 +11754,7 @@
  "mississippi-sound-plane-crash-no-distress-call": {
   "added": "2026-12-18T12:07:47+00:00",
   "first": "2026-12-18T00:21:00+00:00",
-  "last_check": "2026-12-23T14:42:54+00:00",
+  "last_check": "2026-12-26T15:06:39+00:00",
   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRWdqd3NiSURoSkg1bHdQNGNLQVR0Zk9RVVRPaXRjT0dmc05PcHd4aDBTV0ktQ3JrTUJkMUV5eFJiQS1yQWJudFAzOEpfMlhRdDJ4cXo5MGlLbTJUc256eUltMzJvTXFlSXd2UXJvdmZRaDMweUxYdmZoeEZlalFQNDJpbGlpcFhKbjFuWWJqM0I2YjdmM0E?oc=5",
   "next": "NTSB preliminary report",
   "next_date": "2027-01-18",
@@ -13765,7 +13774,7 @@
  "our-siloam-springs-tornado": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-12-01T00:00:00+00:00",
-  "last_check": "2026-12-26T08:46:19+00:00",
+  "last_check": "2026-12-26T15:06:39+00:00",
   "next": "National Weather Service damage survey report",
   "next_date": "2026-12-30",
   "niche": "ENG",
@@ -13869,7 +13878,7 @@
  "our-titan-sub": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2023-06-18T00:00:00+00:00",
-  "last_check": "2026-12-26T08:46:19+00:00",
+  "last_check": "2026-12-26T15:06:39+00:00",
   "niche": "BOAT",
   "one_line": "OceanGate Titan submersible implosion, Coast Guard final report",
   "ours": true,
@@ -14047,7 +14056,7 @@
  "palm-beach-learjet-crash-ntsb": {
   "added": "2026-12-18T12:07:47+00:00",
   "first": "2026-12-17T14:53:00+00:00",
-  "last_check": "2026-12-23T14:42:54+00:00",
+  "last_check": "2026-12-26T15:06:39+00:00",
   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdGg4aG5YZ2ZOSHpzbU54ekU3Vlc3b0NkN3dqQWhpNl80Y1g4d1BfUTJJZklIQXVRSDhSUEpzWW9rQUQ2TW1QaXNvb21qT3BsTjRrcGFfanp0Ylo4dF9rVFJPOUtTSlBwQjRMc2dVQVhLQ2MzLWI0ZGNOcUVSbzNCT3NXOFhEaWJ2dGlpang5ZWZFTzBIQnVUcmxjUHZqSFhNQlF3NFRn0gGrAUFVX3lxTFB3LVhISDZlZkRKQ2hhc05xbm1KR2NRcHpXTmRFNFdrY1BmZ2Z2WTRMRDhWMS1zNWdvMVJ0MklmV1FlWkY4SzBCXzI4QnJUdWJhOURRZERzX0FKbTlxd1A3V0NkTjBlMG9vbWVvVUJ0Yi1zckdHV2J0M0lxMjRIVXFUQTVhZ05jaGRQMFFKYlNYTmlXUi1lSlZoWThBQlRpTFliOTBQQ01LUm16NA?oc=5",
   "next": "NTSB preliminary accident report",
   "next_date": "2027-01-17",
@@ -18635,12 +18644,12 @@
   "added": "2026-12-25T21:52:43+00:00",
   "first": "2026-12-25T16:03:15+00:00",
   "last_check": "2026-12-25T21:52:43+00:00",
-  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcS1MWkdjOFpHVUJnMWo2UGZaWGdkSDFOZ3hYQWxZWUgyZEJxby04WXozMUhWYlJlMmVLaXYxTWw4Z21COWE2ZGtrUWJCZnptd2o0bGlveFUzTElkRk9VeW5qbmRic28wRUR2MlRMRHE5R3Mzb2phNmNNaEprRTRzaEdQMmlYbHRvNFl3Z1dmTEl1WEVT?oc=5",
-  "next": "NTSB report",
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMWpBSUM1eU9WWlVnRzNhZHp3ZTlxTVVTS3lNR2VERWwxV1ZUbTJLOXR5djloNDQyVnEzOWxpbHRJalF5Z3pLYTRfdkhzYldsZWpUdFgzQlluYXhvT2dvTzItazR5dEVrTnczZXJsN3JTZ1BvdkZFMnZBTWVfZF9fbFJEQUp2QVhTY0dzTGFNZXExbHdNTml3cmdmazNFY2FqVFE?oc=5",
+  "next": "FAA report",
   "next_date": "2027-01-25",
   "niche": "FLIGHT",
-  "one_line": "A United Airlines flight landed safely in Denver after the first officer became incapacitated.",
-  "topic": "United flight incapacitated pilot",
+  "one_line": "A flight attendant helped land a United A321neo in Denver after the co-pilot became incapacitated.",
+  "topic": "United flight incapacitated co-pilot",
   "waves": [
    {
     "at": "2026-12-25T21:52:43+00:00",
@@ -18724,7 +18733,7 @@
   "next": "storm system dissipation",
   "next_date": "2026-12-27",
   "niche": "WEATHER",
-  "one_line": "A severe winter storm disrupted holiday travel across the US, causing hundreds of flight cancellations and leaving thousands without power.",
+  "one_line": "A winter storm disrupted holiday travel and left hundreds of thousands without power across the US.",
   "topic": "US Christmas winter storm",
   "waves": [
    {
@@ -18937,7 +18946,7 @@
  "us-holiday-travel-storm": {
   "added": "2026-12-23T07:53:02+00:00",
   "first": "2026-12-22T08:12:04+00:00",
-  "last_check": "2026-12-24T23:16:45+00:00",
+  "last_check": "2026-12-26T15:06:39+00:00",
   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSGhDYmF0TmtfV2NGOUxQMDdRenp6cVVONUFEUVZLX1kzak53b3R2UG93WWFfdm5sX19TbzAxY3FtMDR6VE9raENTbmlIXzJQM0tFWU5PMnpuTWRXbHctdzBnZ05Wdk1NckpBSWFDTHJieEE2UHRjMjJfRUVEYnQ3SG93blRyUExfMW9YV3lDSTBIdXA0RGhSb2pvUTV5YmUyVlhYdk1JQzNuRUY1VjNXUERqVUE?oc=5",
   "next": "travel recovery update",
   "next_date": "2026-12-26",
