@@ -10075,24 +10075,24 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-26T02:26:02+00:00",
+  "brk_at": "2026-12-26T02:45:33+00:00",
   "brk_score": 45,
   "eff": 45,
   "first_seen": "2026-12-24T05:32:48+00:00",
   "headlines": [
-   "Two-vehicle crash at Lancaster and Devonshire, Salem OR",
    "Fresh CCTV footage shows moments before fatal Sangam Vihar bus crash",
    "Two-vehicle crash closes Route 7A on Christmas Eve",
    "Shaftsbury, VT Crash: Driver Hurt in Route 7A Tanker Collision",
    "No serious injuries after ambulance collides with vehicle on Hwy. 401",
-   "Major road shut after crash with air ambulance called"
+   "Major road shut after crash with air ambulance called",
+   "Fatal Christmas Day crash in Hughson being investigated by CHP"
   ],
   "hot": null,
-  "last_seen": "2026-12-26T02:26:02+00:00",
+  "last_seen": "2026-12-26T02:45:33+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRnhuTFJXTGc5cmx2NlJ6d0hXOE5ENGh4MFhUVnBScDh1NmczRkJldUpiWUJ2bkhoTDRWYUNpeG9icXpGcTd6VzNuNVVrTW5nYjRfYkhyR1IyeE1sN2MzZEVrdDNvNDl1elBWbGVXQm1yaG9sT0xIQzZvZWFvdXZGUWg1RGpCSGpTa3RqYVl6MVFYVU0weXl3akt1ZWdPdmJWN1E?oc=5",
-   "published": "2026-12-25T22:49:10+00:00",
-   "title": "Major road shut after crash with air ambulance called"
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5tTDhVQ3lyQ0cxWVZLcXpOaXF1dm1DSlhvWmhhR1pQanVJUHAySzZkenM2ZGlRX0JDR0tQSW9RY2FZT3hlMWlXcFczN2p0dHM4bUs0RWJscGM5Vl9QNExQSEZXNGZnQdIBZkFVX3lxTFBib2pQeHZzLTdYTkhUZEgwcERWQ2dOU2JwV2NPN3pEUENXTFM3TF95TlVfdHFmcE5rT01yY3dUYnJiaGpXLWpRRTlEZkJ4ZG5EdmR2N3ZBTU84MGNKdmlRa3ZXcEVKZw?oc=5",
+   "published": "2026-12-25T23:16:00+00:00",
+   "title": "Fatal Christmas Day crash in Hughson being investigated by CHP"
   },
   "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNdER0YWV4ZUJlZjVReTdVRW11a2dkV0c0RGNhaWI3dzdxYWdSU2s4bEVtUllVd0l4UFJLOEJMTXlPM1Y4Y1ZRMmVCUjlZZW51QVhjRzlEV1g3UUJWVVNLRkZBWk1Bdkl0QzJpemxyb19tbjAtaE9VU1VUd3JUU241dmhrb21BVVVjYWVETGcxbTFWNUMzNUtNUFNIbF8tVjNBejVIQVBaVkQ0STJERzFhNExLcWpvbnVWU0daY1c5NVZzZE1CWDdrNE5rX2NIMVZHa0VTNFd1MnltU1J5ZXd3eEpwTGVpQlhSaFUtNkxPamUzOW9tdC05WEV2M2c5VmVPU0xydTk5Tlk0S1lEUjc3RmFRMGFFRlRfekZZUzhBNXlXdGlfVGRjNjU2dUl0Y2hNc2J4dg?oc=5",
   "names": [
@@ -10103,6 +10103,11 @@
    {
     "published": "2026-12-25T22:49:10+00:00",
     "source": "News Shopper",
+    "trade": false
+   },
+   {
+    "published": "2026-12-25T23:16:00+00:00",
+    "source": "Modesto Bee",
     "trade": false
    }
   ],
@@ -10123,7 +10128,8 @@
    "Bennington banner",
    "Hoodline",
    "CTV News",
-   "News Shopper"
+   "News Shopper",
+   "Modesto Bee"
   ],
   "title": "WATCH VIRAL VIDEO: Gas Tanker Erupts Into Massive Fire After Truck Crashes Into It on Mathura-Gwalior Highway, Two Drivers Injured as Flames Bring Traffic to a Halt!",
   "topic": "Highway accident",
@@ -12013,34 +12019,24 @@
   "eff": 85,
   "first_seen": "2026-12-24T22:37:30+00:00",
   "headlines": [
-   "Two Cargo Ships Collide off Jindo, Spilling Bunker C Fuel Oil",
-   "Vessel in Jindo Offshore Oil Spill Arrives at Mokpo Port, Coast Guard Works to Seal Breach",
    "South Korea Battles Oil Spill After Tanker Collision In Rough Seas",
    "Cargo Ships Collide off Jindo, Spilling Bunker C Oil... Damaged Vessel Enters Mokpo Port as Hull Breach Sealing Begins",
    "South Korea works to contain oil spill after tankers collide off Jindo",
-   "Freighter Collision off Jindo Spills 422 Kiloliters of Bunker C Oil Near Farms"
+   "Freighter Collision off Jindo Spills 422 Kiloliters of Bunker C Oil Near Farms",
+   "2 tankers collide off Korea's southwestern coast, causing oil spill",
+   "Coast Guard investigating cause of oil tanker collision off southwestern coast"
   ],
   "hot": "jindo-tanker-collision",
-  "last_seen": "2026-12-26T02:06:52+00:00",
+  "last_seen": "2026-12-26T02:45:33+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1nQWJjYXdKZG1GRGpMWHh3dnhZak50RS00VkctSlAzVHNhSURhenpZb1VrU29UM0w5ckx0SW9PMzVGdjNabnEwZ21zYy1iaVhLeldxQkg4VVM?oc=5",
-   "published": "2026-12-26T01:58:15+00:00",
-   "title": "Freighter Collision off Jindo Spills 422 Kiloliters of Bunker C Oil Near Farms"
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9wcXVNajBwYlJjLXdxaEJLYkRfVkNuRjlrdS02WXNlWXZmeWtITlhXakdSWWd1QUJMOXdMWFVRTmMtZEhiaUpxaXJmb1drYXYwNV9yVGZ2QTFkQQ?oc=5",
+   "published": "2026-12-26T02:31:31+00:00",
+   "title": "Coast Guard investigating cause of oil tanker collision off southwestern coast"
   },
   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4zb0ZvMHJIUy1NY2xIUTg3aFV0M0t2RjJHaC1CWndhb0k4c29LZHpfOGl2YkVpTkoyeHNqTGJOa3RycDl2SE92YUctSzl4cVRWN2lZdUozdw?oc=5",
   "names": [],
   "one_line": "Two vessels collided off Jindo on Christmas morning, sparking concerns over a potential oil spill.",
   "recent": [
-   {
-    "published": "2026-12-25T14:17:59+00:00",
-    "source": "Arise News",
-    "trade": false
-   },
-   {
-    "published": "2026-12-25T14:06:57+00:00",
-    "source": "파이낸셜뉴스",
-    "trade": false
-   },
    {
     "published": "2026-12-25T17:13:17+00:00",
     "source": "Antigua News",
@@ -12049,6 +12045,11 @@
    {
     "published": "2026-12-26T01:58:15+00:00",
     "source": "파이낸셜뉴스",
+    "trade": false
+   },
+   {
+    "published": "2026-12-26T02:31:31+00:00",
+    "source": "Yonhap News Agency",
     "trade": false
    }
   ],
@@ -12077,7 +12078,8 @@
    "NewsCord",
    "3News",
    "Arise News",
-   "Antigua News"
+   "Antigua News",
+   "The Korea Times"
   ],
   "started": "2026-12-22T17:36:32+00:00",
   "title": "Two vessels collide off Jindo on Christmas morning, raising oil spill fears",

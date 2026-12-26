@@ -3462,6 +3462,7 @@
    "christmas-eve-storm-travel-chaos",
    "christmas-eve-travel-chaos",
    "christmas-eve-winter-storm",
+   "christmas-noreaster-2026",
    "georgia-christmas-flooding",
    "iowa-winter-storm-dec-2026",
    "nj-christmas-eve-storm",
@@ -3475,6 +3476,7 @@
    "nyc-christmas-eve-rainfall-record",
    "nyc-christmas-eve-storm",
    "nyc-christmas-eve-storm-downed-trees",
+   "nyc-christmas-rain-record",
    "nyc-christmas-rainfall-record",
    "nyc-christmas-storm",
    "nyc-christmas-storm-records",
@@ -3540,10 +3542,10 @@
  "christmas-travel-weather-storm": {
   "added": "2026-12-19T17:21:26+00:00",
   "first": "2026-12-19T12:01:00+00:00",
-  "last_check": "2026-12-24T14:29:43+00:00",
+  "last_check": "2026-12-26T02:45:33+00:00",
   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5nOEQwd1RwMlR5aHN1akRHcVQxdkxpcVVtMGJZWkxramxadnhBOWVheUwxNE9DVUx1SWVGYUpOekVkWC1UdVYxMGtiOXBobnBpV25NQ21HdllHWmhNb3N3S1AwYjAwX3pMS0h4UTFYYk5FcXJfZ2xqRQ?oc=5",
-  "next": "Updated storm track forecasts",
-  "next_date": "2026-12-20",
+  "next": "Recovery efforts and power restoration updates",
+  "next_date": "2026-12-27",
   "niche": "WEATHER",
   "one_line": "A major winter storm threatens holiday travel across multiple states, bringing heavy rain and snow.",
   "topic": "Christmas travel weather storm delays",
@@ -3556,6 +3558,15 @@
     "outlets": 8,
     "size": 8,
     "what": "A major winter storm has caused widespread power outages for hundreds of thousands of people across the United States."
+   },
+   {
+    "at": "2026-12-26T02:45:33+00:00",
+    "headline": "Christmas travel disrupted as storms, floods hit US: What’s the latest?",
+    "kind": "other",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaEJfY2dzQzkyX3hkS3lqQy12TE9mcVI2TDJRSmtIMUY2M0pIdmJHZnFOYjNLbTBtNTVxNW1LVERCRjlxN1FEalQyTlVwWjh2bzJWbHI5NmkyMFdtTURzTWh2bUF0MDItUEhpaDItTFBfQUxueUZvUm00dnZDclFpcUZiUEZTMk95YjNlZGtrR19HZmtCS1FhVjBfLXZ6dlU3bTZ5b1lBZkN0SWxZYkHSAbMBQVVfeXFMTUZCa05UTGJ6QURCZnpERmxaMmhxTHAxbjRfcjFBU3ppM3ZRRGk2d3ZqTG1XZVZELW5SVDBhNWw1SDQ0d1lEVVd2ZUtTWURHdWxLVVJid2tyY0plLUd1R3ZYZ3FQVHg3U1FDOVVlMlA4S3VkMkV4N3BQVkhDemp2a1dUVkNfdUF4RlJOcWpveVFMcDF3aV9ha3RBM0tWMU1sQ0toX3JCeV9rZXNpQW1hdEtUeVU?oc=5",
+    "outlets": 8,
+    "size": 6,
+    "what": "A major winter storm has caused power outages for 200,000 customers and nearly 1,900 flight delays across the United States on Christmas Day."
    }
   ]
  },
@@ -4788,6 +4799,18 @@
    }
   ]
  },
+ "east-coast-bomb-cyclone": {
+  "added": "2026-12-26T02:45:33+00:00",
+  "first": "2026-12-25T11:05:00+00:00",
+  "last_check": "2026-12-26T02:45:33+00:00",
+  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQLVpURFY4YktsWDJkV2RXeC12MlY1dVd0X1gwUFJUX1o0ZGFpTllFejdGdW5HbXlYcHRtZTl4LURnN0tpak1QWHd0TzdiXzJ2Z2M1TXNIaXVreEh6QnZUeGozalNqNGtCZ3pFV1dsNVY1YmtLemN3OWlNaEV1aWVFcFk1cWpRM2U1N1JaVjVyU19EVjhiLUtSbnBKeWhVM3c0NkR3?oc=5",
+  "next": "Storm landfall",
+  "next_date": "2026-12-28",
+  "niche": "WEATHER",
+  "one_line": "Forecasters are tracking a potential bomb cyclone expected to hit the US East Coast on Monday.",
+  "topic": "East Coast bomb cyclone",
+  "waves": []
+ },
  "east-coast-bomb-cyclone-forecast": {
   "added": "2026-12-25T19:26:21+00:00",
   "first": "2026-12-25T11:05:00+00:00",
@@ -5843,7 +5866,7 @@
  "florida-learjet-crash-ice-turbulence": {
   "added": "2026-12-16T23:49:38+00:00",
   "first": "2026-12-16T21:00:40+00:00",
-  "last_check": "2026-12-23T02:30:53+00:00",
+  "last_check": "2026-12-26T02:45:33+00:00",
   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE03SXExREJEQkZfSVd4bnJmc2d1b2ozRUhhNHRVVlZlaUE2NjJsNy1OSG1ZMW5tQjhkX2w4NFlxc05RMmFZRDFIaWVDc040b29janpxSmRmLUhxMlk?oc=5",
   "next": "NTSB update",
   "next_date": "2027-01-17",
@@ -6060,7 +6083,7 @@
  "florida-learjet-crash-nosedive": {
   "added": "2026-12-17T16:57:16+00:00",
   "first": "2026-12-16T20:00:10+00:00",
-  "last_check": "2026-12-23T02:30:53+00:00",
+  "last_check": "2026-12-26T02:45:33+00:00",
   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQ1ZJVmc0WXJzQWlGckZlcEdEcGRiTnpXUVpET3pVMVA4S19BUDZXSUM5a252NHJBbFZ5ZVZGZkNRRlRhUWVVT0g2V0xjS21ydU44bEMtMlI3V2VRaVMxTmhnS3lQVFMtSzRxVFZWWkc3Ym5POWdiTU1CcEhOY21rdHVWUjN5TkdkZkpaYmNUSjZkQkY4UlNPVFVlYWxLekZmdVlmVEVSMm1vN0dfbEFZRmIyRG1SWEg50gHMAUFVX3lxTE80Y0h2WVJjamNpd0hyY2ZzNTJPN2JuSTc5X0hkbzc3SmlCR1VTdTNwQk84dnZCNGVQbjFHdnhyMk1tVG5lS1RjY3RrOFA0Z1JYTVhWVTAxd2FVcUxPYVBfR1AxdFJjM0RkRi1wYjFjQWFkRXRZX1Y4M2JzRTA4TVdmaEY3bDJtNlE4S2FDdmhyOGdPdFpLVHJMaFJ3VEVReWMtcnUwcGNjWmpHbG8xemtJSmNaWXNxZnFuSDdpN0lYSEU2NFdHT3lCdTFtUw?oc=5",
   "next": "NTSB preliminary report release",
   "next_date": "2027-01-17",
@@ -6788,6 +6811,9 @@
  },
  "georgia-dam-failure": {
   "added": "2026-12-26T00:48:14+00:00",
+  "aka": [
+   "nyc-con-ed-substation-fire"
+  ],
   "first": "2026-12-25T02:08:00+00:00",
   "last_check": "2026-12-26T00:48:14+00:00",
   "link": "https://youtu.be/o-PsMIWYO84",
@@ -7983,10 +8009,10 @@
   "first": "2026-12-22T21:20:07+00:00",
   "last_check": "2026-12-24T19:22:57+00:00",
   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQ0hxd1R6TzRhME1NUWt6YUdpWlYxUnJFbUpGLWVtLUFwRUY1WnlLVFA4U3BxWDBYVWZZakl6dElQVmd2QkJ4bzFVX3ZXVXdwZmM0WS0tZERKamd3TUNMZWxzLWhZRFpyTlpsRDgweDNScDJYeE10MGhMWWdQcTBKTmc4NGx3SUZubWYwMUxIT0M2RDdkaXpQd014TWVVMGFOeGszbjZsU2swMFg0WTAzc3JUTEt0RTNxSlpaM2Jocw?oc=5",
-  "next": "NASA mission report",
-  "next_date": "2027-01-25",
+  "next": "NASA mission update",
+  "next_date": "2026-12-27",
   "niche": "SPACE",
-  "one_line": "Astronauts performed an emergency 6-hour spacewalk on Christmas Eve to repair a critical ISS cooling system failure.",
+  "one_line": "Astronauts conducted a 6-hour emergency spacewalk on Christmas Eve to repair a critical cooling system on the ISS.",
   "topic": "ISS emergency spacewalk",
   "waves": [
    {
@@ -9049,11 +9075,11 @@
   ],
   "first": "2026-12-23T15:02:42+00:00",
   "last_check": "2026-12-24T21:48:34+00:00",
-  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUU1YQ00yMHdXcTNlbmFWZkhncFR3VlFtX1hoZk52Z296YUJBMDJRODA0R3B4dXdlc2pObDVfbU42V0tObkV6WWt6a2hDbXdmY05jakNoTDlZMkpqaWRiT3V4OFJPTkRDVjJXNHVhUFpRSGpXVmlTMGVuNFhqdVFNaDBUT09hV0RfV1VPVGVQQ2JrSXM4eXdfeA?oc=5",
-  "next": "investigation report",
+  "link": "https://youtu.be/ndCQjT4IM34",
+  "next": "OSHA investigation report",
   "next_date": "2027-01-26",
   "niche": "ENG",
-  "one_line": "Three people were killed and three injured in a warehouse collapse in Laredo, with officials investigating potential criminal activity.",
+  "one_line": "Three workers were buried in a warehouse collapse in Laredo, Texas.",
   "topic": "Laredo warehouse collapse",
   "waves": [
    {
@@ -10246,10 +10272,10 @@
   "first": "2026-12-24T20:32:55+00:00",
   "last_check": "2026-12-25T21:52:43+00:00",
   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE16aUtKZGFHUDFjR1FKUzhHTGFJdHBlZll0azdpb0I5UVJnY3ptc0owU3l0aW1zNEZKcEZHU2FXR1NtbzgtMV9MNGJLUjVmWHB5eWhQUW0weXBTdWpQNl94LTBBeXJQQdIBa0FVX3lxTE1Rbll1ekRUNU8zSE5PTlNBcFNocXVMd0dBcFhkb01VZFQzY0F6dnNTby1oRktZNVNkam8wc0V2a1BNOERId0ZCbFNGdkhvNUtPNlpiTnpSZ0M3TEh2UVhWRHNDV2lWeklneW9z?oc=5",
-  "next": "highway reopening",
+  "next": "reopening",
   "next_date": "2026-12-29",
   "niche": "ROAD",
-  "one_line": "A massive landslide has forced the indefinite closure of the Pacific Coast Highway near the Los Angeles-Ventura county line.",
+  "one_line": "A massive landslide has closed the Pacific Coast Highway near the Los Angeles and Ventura county line.",
   "topic": "Malibu PCH landslide",
   "waves": []
  },
@@ -13328,7 +13354,7 @@
  "our-siloam-springs-tornado": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-12-01T00:00:00+00:00",
-  "last_check": "2026-12-25T20:25:16+00:00",
+  "last_check": "2026-12-26T02:45:33+00:00",
   "next": "National Weather Service damage survey report",
   "next_date": "2026-12-30",
   "niche": "ENG",
@@ -13432,7 +13458,7 @@
  "our-titan-sub": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2023-06-18T00:00:00+00:00",
-  "last_check": "2026-12-25T20:25:16+00:00",
+  "last_check": "2026-12-26T02:45:33+00:00",
   "niche": "BOAT",
   "one_line": "OceanGate Titan submersible implosion, Coast Guard final report",
   "ours": true,
@@ -14258,7 +14284,7 @@
    "ventura-elementary-school-small-plane-landing"
   ],
   "first": "2026-12-19T11:15:44+00:00",
-  "last_check": "2026-12-24T14:29:43+00:00",
+  "last_check": "2026-12-26T02:45:33+00:00",
   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTldfMFphOTRzY2kxMldlZjdNcFhtbDlHTnQ3b2lGeWZnbk40dUJiWWpzaEJwOGthU09kTTVtRjFMQ09HNEFaUEVQcE9vSS0teUlzSmhXS3ZISmxLR1RLNUxLWXlLZHJvZDRpZlJPbXNRSDlGS0xfUFktYzgtakV5aFZZLU5yWndGUEVyN3U4aDRnamNMWV94eUN5NEZ0TU1TdGhuaNIBqgFBVV95cUxPUjB3OGxfMUZGX0NuTGhRNXB3Nll2S0pCMUR5dlZSbEpmbjM0VUlYS2pldUp6WHRnRnpoSGFaX2J0SWJNU2E0a2dPSmRYUXVnelUwdXJTT0pwcjNNdmlYT3JJem9RWTBuVjdlQkNiYVp1NWtYZWNSdk9UYVhNQlFFU0dHeEN6anJFdklxbWVqXzBmVzhXUE5HRlBtMUVHamFIUXB1VmFlOEdwUQ?oc=5",
   "next": "NTSB preliminary report",
   "next_date": "2027-01-20",
@@ -15600,7 +15626,7 @@
  "seattle-winter-storm-outages": {
   "added": "2026-12-22T18:03:13+00:00",
   "first": "2026-12-21T16:23:56+00:00",
-  "last_check": "2026-12-24T14:29:43+00:00",
+  "last_check": "2026-12-26T02:45:33+00:00",
   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcUhfdm1STXV3LU5aNjNURmZQRWVLalkwYjVVYjFBQjVMZmE2WktscmtuSGRZVHRyNEIwUTc5WE42SGg3T0h3RXlFbC1OcXF0d29sWUxSbkJ4XzRzMWNNZ09ReW1oNkUwTEs5TGh3TF9odnNCVHRjSm1PNExtX3lrVVdVVk9jV2xEMWdaQml4XzlhUUlpRnVMLVBNYUJNMGhTS1d4M1dOU0s0TGI4ZThPbTN2V1R2YzFyR0tZLWFaRFdsVzM5VTJr0gHMAUFVX3lxTE9jcEhOby1tRVVkeHZwcEJSaU85WUNRcURZRDhrSGxybk1UUHZlbk8wMDU4SnpTNmhGdUhZTTVmYmZmZ3FIZHhBMmpMQVVKcnhxaGUydUhzZGN2QVdZcGE5NHRreERNZmpCaThHdUpjNU00dzB4NnJiYTVGOHdjcExNYlFBcUU3UW40TllLT0liOGpTdFRnQy1kUXVoZERKRlRYOWpYOVJqMGtWclF4aEtzRnlsc0VYOG0wcTBpdFQ2LWhfMlcyUG9zNDFoRQ?oc=5",
   "next": "power restoration updates",
   "next_date": "2026-12-23",
@@ -15740,7 +15766,7 @@
  "serbia-arms-factory-explosion-death-toll-16": {
   "added": "2026-12-19T16:18:41+00:00",
   "first": "2026-12-18T17:55:43+00:00",
-  "last_check": "2026-12-24T14:29:43+00:00",
+  "last_check": "2026-12-26T02:45:33+00:00",
   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9pMjZlbG1YeExseExWaHBYdFUxTFlSN051NUthT1JVNU81WS1JNmNVLWQxeGJicmZxWFlCVkY0RzkwcVFvdVJvTGdsYWdSZ1k1cHVHU0Rfb1FJOGNXYWEzM0FONDN3Tlc0WnRJQ3hENHd5Nkk1Zl9N?oc=5",
   "next": "EU aid disbursement and official sabotage investigation results",
   "next_date": "2026-12-24",
@@ -16486,7 +16512,7 @@
  "snowy-weekend-mountain-driving": {
   "added": "2026-12-20T19:23:29+00:00",
   "first": "2026-12-19T19:41:58+00:00",
-  "last_check": "2026-12-24T14:29:43+00:00",
+  "last_check": "2026-12-26T02:45:33+00:00",
   "link": "https://youtu.be/e4q0C_7u_7A",
   "niche": "WEATHER",
   "one_line": "A snowy weekend arrives in the mountains creating hazardous winter driving conditions.",

@@ -1,5 +1,5 @@
 {
- "ai_calls": 50,
+ "ai_calls": 55,
  "alerts": [],
  "blocked": [
   {
@@ -237,6 +237,27 @@
    "story": "lampedusa-migrant-shipwreck-dec-2026",
    "title": "One Migrant Drowns Off Greece, 130 Rescued",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "jindo-tanker-collision",
+   "title": "2 tankers collide off Korea's southwestern coast, causing oil spill",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 70,
+   "story": "jindo-tanker-collision",
+   "title": "Coast Guard investigating cause of oil tanker collision off southwestern coast",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "highway-accident",
+   "title": "Fatal Christmas Day crash in Hughson being investigated by CHP",
+   "us": true
   }
  ],
  "morning_sent": false,
