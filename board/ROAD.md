@@ -1,4 +1,4 @@
-# News board — Sun 27 Dec 00:55 Vilnius
+# News board — Sun 27 Dec 01:24 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -8,7 +8,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 0 outlets · first report 45 h ago · YT best: CBS Evening News 466K in 10.3h · [news](https://youtu.be/_IWFxN2aLiA)
 - **84** 🇺🇸 🎥 📨 sent **PCH Malibu landslide** — A massive landslide has forced the indefinite closure of the Pacific Coast Highway near the Los Angeles-Ventura county line.
   - Angle: Pacific Coast Highway Closed Indefinitely After Massive Malibu Landslide · Show: landslide footage · Next: reopening announcement
-  - 34 outlets · first report 32 h ago · YT best: CBS LA 280K in 19.9h · [news](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPZHZkQ3VyWmhiQk5ZZUFyYWhHZ1ZQZTlxMUNqc2FRd1paZ0VSZFkxTFFxaW9aemx1eXNFX1VTNVNrc3E5bzdiM1FNaGwyYUpVMDdBWm1La3NVMVl6eTVMNWk5MG80TWdWd2dSeVFIQzVfQ1ZyT1d2djhKLTJwOGZxdnFYTTJpUVYyaDA0eGlmRzZIeG92WGlvcDR4LVBVWm8tV2ZlWUtDUUg4aFZCOXNTZnQwSlVCcERJTkpqQ3huOVVldzdTT2R5T3d6RFZreUZZdHdvTzlnNmRmUVJNbVVOWnNrQ056eXlrQkE?oc=5)
+  - 34 outlets · first report 33 h ago · YT best: CBS LA 280K in 19.9h · [news](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPZHZkQ3VyWmhiQk5ZZUFyYWhHZ1ZQZTlxMUNqc2FRd1paZ0VSZFkxTFFxaW9aemx1eXNFX1VTNVNrc3E5bzdiM1FNaGwyYUpVMDdBWm1La3NVMVl6eTVMNWk5MG80TWdWd2dSeVFIQzVfQ1ZyT1d2djhKLTJwOGZxdnFYTTJpUVYyaDA0eGlmRzZIeG92WGlvcDR4LVBVWm8tV2ZlWUtDUUg4aFZCOXNTZnQwSlVCcERJTkpqQ3huOVVldzdTT2R5T3d6RFZreUZZdHdvTzlnNmRmUVJNbVVOWnNrQ056eXlrQkE?oc=5)
 - **80** 🇺🇸 🎥 **Semi-truck police chase** — A high-speed semi-truck chase occurred on Christmas Eve.
   - Angle: High-speed semi-truck chase on Christmas Eve · Show: dashcam chase · Next: arraignment
   - 0 outlets · first report 45 h ago · YT best: Daily Weather Report 1.3M in 35.1h · [news](https://youtu.be/_IWFxN2aLiA)
@@ -20,13 +20,13 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 0 outlets · first report 45 h ago · YT best: Daily Weather Report 368K in 12h · [news](https://youtu.be/_IWFxN2aLiA)
 - **78** 🇺🇸 🎥 **Malibu PCH landslide** — A massive landslide has forced the indefinite closure of the Pacific Coast Highway near the Los Angeles-Ventura county line.
   - Angle: Massive landslide shuts down PCH in Malibu · Show: landslide footage · Next: reopening announcement
-  - 26 outlets · first report 32 h ago · YT best: CBS LA 278K in 17.5h · [news](https://news.google.com/rss/articles/CBMiigFBVV95cUxQb2p6emxzR0tEd1BDaFZGVl9TNEZKQTlEWU1malhVTDZ6STJocU9YeUt1YzdkWV8wdzVMQkNMaFdLWk5GcjVibkhpUUJudFRrbmZhaUw1b3ZJRVFGTFNpMzhxMU1ZR1J5dEFZSTlrTjJTRnBoZ0N4LUtoTnE5VWpRcl91NUtjU29YUEE?oc=5)
-- **70** 🎥 **China highway tunnel fire** — A fire in a road tunnel in China's Fujian Province has left 26 people dead and 10 injured.
-  - Angle: 26 Dead in China Highway Tunnel Fire · Show: tunnel aftermath · Next: official investigation report
+  - 26 outlets · first report 33 h ago · YT best: CBS LA 278K in 17.5h · [news](https://news.google.com/rss/articles/CBMiigFBVV95cUxQb2p6emxzR0tEd1BDaFZGVl9TNEZKQTlEWU1malhVTDZ6STJocU9YeUt1YzdkWV8wdzVMQkNMaFdLWk5GcjVibkhpUUJudFRrbmZhaUw1b3ZJRVFGTFNpMzhxMU1ZR1J5dEFZSTlrTjJTRnBoZ0N4LUtoTnE5VWpRcl91NUtjU29YUEE?oc=5)
+- **70** 🎥 **China tunnel fire** — A fire in a road tunnel in China's Fujian Province has left 26 people dead and 10 injured.
+  - Angle: 26 dead in highway tunnel fire in China's Fujian Province · Show: tunnel fire aftermath · Next: official investigation report
   - 3 outlets · first report 17 h ago · [news](https://news.google.com/rss/articles/CBMikwFBVV95cUxPdF9LU01YTHdPWjJBb2dmNUhuWlk2LVNaNHVqd1FUMDJ4Q3hKYi0wa05waXg2Vk1jWmhQczlBcHZ2OWliM1JnUlhMSTA3SGRFaHVoNVc0clhzckpVUTJ5UktCWklNSGdpWmxzclRfQ0J5V2QyaW90d2lJWE1JNTFib0dRNjczNnNHMTR4Y0k4Vi1kbnc?oc=5)
 - **68** 🇺🇸 🎥 **Malibu PCH landslide** — A massive landslide prompted an emergency closure of the Pacific Coast Highway near Malibu on Christmas Day.
   - Angle: Massive Landslide Shuts Down Pacific Coast Highway Near Malibu · Show: blocked highway aerials · Next: highway reopening assessment
-  - 34 outlets · first report 32 h ago · [news](https://news.google.com/rss/articles/CBMiZkFVX3lxTE16aUtKZGFHUDFjR1FKUzhHTGFJdHBlZll0azdpb0I5UVJnY3ptc0owU3l0aW1zNEZKcEZHU2FXR1NtbzgtMV9MNGJLUjVmWHB5eWhQUW0weXBTdWpQNl94LTBBeXJQQdIBa0FVX3lxTE1Rbll1ekRUNU8zSE5PTlNBcFNocXVMd0dBcFhkb01VZFQzY0F6dnNTby1oRktZNVNkam8wc0V2a1BNOERId0ZCbFNGdkhvNUtPNlpiTnpSZ0M3TEh2UVhWRHNDV2lWeklneW9z?oc=5)
+  - 34 outlets · first report 33 h ago · [news](https://news.google.com/rss/articles/CBMiZkFVX3lxTE16aUtKZGFHUDFjR1FKUzhHTGFJdHBlZll0azdpb0I5UVJnY3ptc0owU3l0aW1zNEZKcEZHU2FXR1NtbzgtMV9MNGJLUjVmWHB5eWhQUW0weXBTdWpQNl94LTBBeXJQQdIBa0FVX3lxTE1Rbll1ekRUNU8zSE5PTlNBcFNocXVMd0dBcFhkb01VZFQzY0F6dnNTby1oRktZNVNkam8wc0V2a1BNOERId0ZCbFNGdkhvNUtPNlpiTnpSZ0M3TEh2UVhWRHNDV2lWeklneW9z?oc=5)
 - **64** 📹 **China tunnel fire** — A highway tunnel fire in China's Fujian Province has left 26 people dead and 10 injured.
   - Angle: 26 Dead in China Highway Tunnel Fire · Show: tunnel aftermath
   - 3 outlets · first report 17 h ago · [news](https://news.google.com/rss/articles/CBMikwFBVV95cUxPdF9LU01YTHdPWjJBb2dmNUhuWlk2LVNaNHVqd1FUMDJ4Q3hKYi0wa05waXg2Vk1jWmhQczlBcHZ2OWliM1JnUlhMSTA3SGRFaHVoNVc0clhzckpVUTJ5UktCWklNSGdpWmxzclRfQ0J5V2QyaW90d2lJWE1JNTFib0dRNjczNnNHMTR4Y0k4Vi1kbnc?oc=5)
@@ -41,13 +41,13 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 14 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMieEFVX3lxTE5WQjZUMFJlbW5BMTJxbUQ0OFFhd2pySVNsYWNhdTBfSXY0R2huN01JRWExSi1fdlR5blJycS03d2o2QVpnSGszWWZRcmRPRVpyVjNPcDVhblA5QzZFVnBOTGEwdllTZTZkUGlZcUdhVngyMjJCcFVDMw?oc=5)
 - **60** 🇺🇸 📹 **Dan Ryan Expressway crash** — One person died and four were injured in a multi-vehicle crash on the Dan Ryan Expressway in Chicago.
   - Angle: 1 dead, 4 injured in multi-vehicle Dan Ryan Expressway crash · Show: crash aftermath
-  - 5 outlets · first report 8 h ago · [news](https://news.google.com/rss/articles/CBMikgFBVV95cUxQVUZjVHVKMmpYVnlTMnZDTThQSW1LSVJodDg4SVUtSXdxNkxSMG5veXBMQzNmQjlqaEtZTnM2RDRKTDJ4UzdPUGhHSmYtX2ZQbnE3aW5kaHpObkpDUk9pcUU2d2xMbDRtWkZub3FyWExSczRCWW1PZE83bVlEa0E2eW9xQ3dCTFdBTHREN2FDdnptQQ?oc=5)
+  - 5 outlets · first report 9 h ago · [news](https://news.google.com/rss/articles/CBMikgFBVV95cUxQVUZjVHVKMmpYVnlTMnZDTThQSW1LSVJodDg4SVUtSXdxNkxSMG5veXBMQzNmQjlqaEtZTnM2RDRKTDJ4UzdPUGhHSmYtX2ZQbnE3aW5kaHpObkpDUk9pcUU2d2xMbDRtWkZub3FyWExSczRCWW1PZE83bVlEa0E2eW9xQ3dCTFdBTHREN2FDdnptQQ?oc=5)
 - **60** 🇺🇸 📹 **DeKalb County serious car crash child airlifted** — A child was airlifted and two adults injured following a serious crash in DeKalb County.
   - Angle: Child Airlifted and Two Adults Hurt After Serious Crash in DeKalb County · Show: accident scene emergency vehicles · Next: Condition update on victims
-  - 3 outlets · first report 21 h ago · [news](https://news.google.com/rss/articles/CBMirgFBVV95cUxNUG56bzNGV0ZIR0VXRk11OW1CbU9OMHctWE9hdkJtYXd1OVgtXzQ3aFVOR1ZMbWJlLXIzOWVjRjFIczcycjVLMWV3Zy1veXRveVpZTkFaOWxCeE1XQndwYVdZZU9MaWNIeVBoZXJleGw4OHkxQW90TzEzVFBLVGFoc2VVaHMwVk9mSlFITzdWOWM5Q0JYOXZ0OVdScnBVaS1zdURmdlBaYnR5SXJxc2c?oc=5)
+  - 3 outlets · first report 22 h ago · [news](https://news.google.com/rss/articles/CBMirgFBVV95cUxNUG56bzNGV0ZIR0VXRk11OW1CbU9OMHctWE9hdkJtYXd1OVgtXzQ3aFVOR1ZMbWJlLXIzOWVjRjFIczcycjVLMWV3Zy1veXRveVpZTkFaOWxCeE1XQndwYVdZZU9MaWNIeVBoZXJleGw4OHkxQW90TzEzVFBLVGFoc2VVaHMwVk9mSlFITzdWOWM5Q0JYOXZ0OVdScnBVaS1zdURmdlBaYnR5SXJxc2c?oc=5)
 - **60** 🇺🇸 📹 **DeKalb County crash child airlifted** — A serious vehicle crash in DeKalb County resulted in a child being airlifted and two adults injured.
   - Angle: Child Airlifted, 2 Adults Hurt After Serious Crash in DeKalb County · Show: Crash scene and emergency response · Next: Condition update on victims
-  - 3 outlets · first report 21 h ago · [news](https://news.google.com/rss/articles/CBMirgFBVV95cUxNUG56bzNGV0ZIR0VXRk11OW1CbU9OMHctWE9hdkJtYXd1OVgtXzQ3aFVOR1ZMbWJlLXIzOWVjRjFIczcycjVLMWV3Zy1veXRveVpZTkFaOWxCeE1XQndwYVdZZU9MaWNIeVBoZXJleGw4OHkxQW90TzEzVFBLVGFoc2VVaHMwVk9mSlFITzdWOWM5Q0JYOXZ0OVdScnBVaS1zdURmdlBaYnR5SXJxc2c?oc=5)
+  - 3 outlets · first report 22 h ago · [news](https://news.google.com/rss/articles/CBMirgFBVV95cUxNUG56bzNGV0ZIR0VXRk11OW1CbU9OMHctWE9hdkJtYXd1OVgtXzQ3aFVOR1ZMbWJlLXIzOWVjRjFIczcycjVLMWV3Zy1veXRveVpZTkFaOWxCeE1XQndwYVdZZU9MaWNIeVBoZXJleGw4OHkxQW90TzEzVFBLVGFoc2VVaHMwVk9mSlFITzdWOWM5Q0JYOXZ0OVdScnBVaS1zdURmdlBaYnR5SXJxc2c?oc=5)
 - **58** 🇺🇸 📹 **Ford Bronco Sport lawsuit** — Families are suing Ford over carbon monoxide deaths linked to a recall of 704,000 Bronco Sport SUVs.
   - Angle: Ford sued over deadly carbon monoxide leaks in Bronco Sport · Show: photos of vehicle · Next: Court hearings
   - 15 outlets · first report 46 h ago · [news](https://news.google.com/rss/articles/CBMickFVX3lxTE96OHFUQkFFV3g5N1FHM0htS3hIeE5kaVFQSUc3RWNOVzFEN0oxVXdFVmRWSndfNWJib2pEdlBIQzhzZ2VsUHRXTEs2eGJWdXAzVXhrZjN3Rl91OE9Wdk9OUzJXZXZYWlBFUVRFMGRabkVoZw?oc=5)
@@ -63,21 +63,21 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **57** 🇺🇸 **Tesla Autopilot fatal truck crash lawsuit** — Tesla faces a new lawsuit over an alleged Autopilot system failure that resulted in a fatal crash involving a truck in Illinois.
   - Angle: Tesla faces federal lawsuit over alleged Autopilot failure in fatal Illinois truck crash · Show: Tesla vehicle on highway · Next: Court hearing date
   - 3 outlets · first report 39 h ago · [news](https://news.google.com/rss/articles/CBMiakFVX3lxTE5NUFlTUXgzRmZIV25xYkg0OHRSYW45ZHdGZVh4WU8zdE1LczNPR09VM0pCUEY5Rml4Tld2UVZvTnBMNXY1dkNXaDJjMlVSY1R3a3NtV3BVVnIwenFVZ2IxNUg4VXVrdVVETXfSAW9BVV95cUxOclU2T0dUMDFsN2dIUW01UUxHWnJNcElGbXVONU5qVWxYM2lOdTB1M3JVSXhXN3daV1hCRnlYR2JKdV81bGY0aVhLdDVqTzltRzVrbXRKdGRMQ3lNanRGLXVIazNNdjRWeUM4dk00ajQ?oc=5)
-- **56** 🇺🇸 📹 **Fred Hartman Bridge rollover crash SH-146** — A Christmas Eve rollover crash on the Fred Hartman Bridge shut down all northbound lanes of SH-146 amid concerns someone might be trapped inside.
-  - Angle: Rollover Crash Shuts Down Northbound SH-146 at Fred Hartman Bridge on Christmas Eve · Show: bridge accident scene · Next: Traffic reopening update
-  - 3 outlets · first report 41 h ago · [news](https://news.google.com/rss/articles/CBMikAFBVV95cUxQOHl1MlZSYU16QzNKUlZoRWdnUWwyaC0yMnU4dTd3RWJXVk9uYkwzQXBMbzRleGxuaHRLV09YUmpmM0ZBNS03Y3FybFRzYmNnaVctNVJtb0NBS21PcDlsZU9icHUyS3ZaR0JjRVRZZEFwTGFFOTZRQmkxOEJQbk5aZjlSNlBicFh3NjlLNU9IX0U?oc=5)
 - **54** 🇺🇸 📹 **DeKalb County crash** — A child was airlifted and two adults injured following a serious car crash in DeKalb County.
   - Angle: Child Airlifted, 2 Adults Hurt After Serious Crash in DeKalb County · Show: crash scene · Next: hospital condition update
-  - 3 outlets · first report 21 h ago · [news](https://news.google.com/rss/articles/CBMirgFBVV95cUxNUG56bzNGV0ZIR0VXRk11OW1CbU9OMHctWE9hdkJtYXd1OVgtXzQ3aFVOR1ZMbWJlLXIzOWVjRjFIczcycjVLMWV3Zy1veXRveVpZTkFaOWxCeE1XQndwYVdZZU9MaWNIeVBoZXJleGw4OHkxQW90TzEzVFBLVGFoc2VVaHMwVk9mSlFITzdWOWM5Q0JYOXZ0OVdScnBVaS1zdURmdlBaYnR5SXJxc2c?oc=5)
+  - 3 outlets · first report 22 h ago · [news](https://news.google.com/rss/articles/CBMirgFBVV95cUxNUG56bzNGV0ZIR0VXRk11OW1CbU9OMHctWE9hdkJtYXd1OVgtXzQ3aFVOR1ZMbWJlLXIzOWVjRjFIczcycjVLMWV3Zy1veXRveVpZTkFaOWxCeE1XQndwYVdZZU9MaWNIeVBoZXJleGw4OHkxQW90TzEzVFBLVGFoc2VVaHMwVk9mSlFITzdWOWM5Q0JYOXZ0OVdScnBVaS1zdURmdlBaYnR5SXJxc2c?oc=5)
 - **54** 🇺🇸 📹 **DeKalb County crash** — A serious crash in DeKalb County left a child airlifted and two adults injured.
   - Angle: Child airlifted, 2 adults hurt in DeKalb County crash · Show: crash scene aftermath · Next: Condition updates
-  - 3 outlets · first report 21 h ago · [news](https://news.google.com/rss/articles/CBMirgFBVV95cUxNUG56bzNGV0ZIR0VXRk11OW1CbU9OMHctWE9hdkJtYXd1OVgtXzQ3aFVOR1ZMbWJlLXIzOWVjRjFIczcycjVLMWV3Zy1veXRveVpZTkFaOWxCeE1XQndwYVdZZU9MaWNIeVBoZXJleGw4OHkxQW90TzEzVFBLVGFoc2VVaHMwVk9mSlFITzdWOWM5Q0JYOXZ0OVdScnBVaS1zdURmdlBaYnR5SXJxc2c?oc=5)
+  - 3 outlets · first report 22 h ago · [news](https://news.google.com/rss/articles/CBMirgFBVV95cUxNUG56bzNGV0ZIR0VXRk11OW1CbU9OMHctWE9hdkJtYXd1OVgtXzQ3aFVOR1ZMbWJlLXIzOWVjRjFIczcycjVLMWV3Zy1veXRveVpZTkFaOWxCeE1XQndwYVdZZU9MaWNIeVBoZXJleGw4OHkxQW90TzEzVFBLVGFoc2VVaHMwVk9mSlFITzdWOWM5Q0JYOXZ0OVdScnBVaS1zdURmdlBaYnR5SXJxc2c?oc=5)
 - **54** 🇺🇸 📹 **Maryland car crash** — A multi-vehicle crash in Prince George's County has left one person dead and three others injured.
   - Angle: One dead, three injured in Prince George's County multi-vehicle crash · Show: crash scene
-  - 5 outlets · first report 9 h ago · [news](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeTd3Nkg2WDh6cFJ6WmlHR3huTG02S3FkY3NRbGVjRjN0WGRIS01KZWxTekgwNG5Ucm0ydjNNbXlhcXNNYmVvSHhsVnZzczdvUloxLTNyTjE3WFEzSVhMdkpoMEgwV3p1M2ZXYXFvcVdMLXkxMkVRS3ZKQmU4NHBBeV9kN0N0NWRQU1ZhQWR3Rlg4Qzg2blQ0ZE84OWJnVkdtZ2l4SnJVUHRVQQ?oc=5)
+  - 5 outlets · first report 10 h ago · [news](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeTd3Nkg2WDh6cFJ6WmlHR3huTG02S3FkY3NRbGVjRjN0WGRIS01KZWxTekgwNG5Ucm0ydjNNbXlhcXNNYmVvSHhsVnZzczdvUloxLTNyTjE3WFEzSVhMdkpoMEgwV3p1M2ZXYXFvcVdMLXkxMkVRS3ZKQmU4NHBBeV9kN0N0NWRQU1ZhQWR3Rlg4Qzg2blQ0ZE84OWJnVkdtZ2l4SnJVUHRVQQ?oc=5)
 - **53** 🇺🇸 **Ford Bronco Sport recall** — Ford faces wrongful death lawsuits as 704,000 Bronco Sport and Escape SUVs are recalled for carbon monoxide leaks.
   - Angle: Families sue Ford over Bronco Sport carbon monoxide deaths · Show: photos of vehicle · Next: NHTSA investigation update
   - 18 outlets · first report 43 h ago · [news](https://news.google.com/rss/articles/CBMieEFVX3lxTE5WQjZUMFJlbW5BMTJxbUQ0OFFhd2pySVNsYWNhdTBfSXY0R2huN01JRWExSi1fdlR5blJycS03d2o2QVpnSGszWWZRcmRPRVpyVjNPcDVhblA5QzZFVnBOTGEwdllTZTZkUGlZcUdhVngyMjJCcFVDMw?oc=5)
+- **52** 🇺🇸 📹 **Fred Hartman Bridge rollover crash SH-146** — A Christmas Eve rollover crash on the Fred Hartman Bridge shut down all northbound lanes of SH-146 amid concerns someone might be trapped inside.
+  - Angle: Rollover Crash Shuts Down Northbound SH-146 at Fred Hartman Bridge on Christmas Eve · Show: bridge accident scene · Next: Traffic reopening update
+  - 3 outlets · first report 42 h ago · [news](https://news.google.com/rss/articles/CBMikAFBVV95cUxQOHl1MlZSYU16QzNKUlZoRWdnUWwyaC0yMnU4dTd3RWJXVk9uYkwzQXBMbzRleGxuaHRLV09YUmpmM0ZBNS03Y3FybFRzYmNnaVctNVJtb0NBS21PcDlsZU9icHUyS3ZaR0JjRVRZZEFwTGFFOTZRQmkxOEJQbk5aZjlSNlBicFh3NjlLNU9IX0U?oc=5)
 - **51** 🎥 **Delhi bus crash** — A private bus went out of control near Delhi's Lotus Temple, injuring several people and hitting a police post.
   - Angle: Bus runs over pedestrians near Delhi's Lotus Temple · Show: CCTV of crash
   - 14 outlets · first report 14 h ago · [news](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQa09pbWtWN19XODgzTW5NaS1zRndMM0xDUlA3QkVtOV9kckZOU3owbVpvU3R4MFExcFJUczJPaVl6b2c4TVFTcjhlTHpkQUdZVTk3a056RTdRcllsSml1eGZLdnR3UGx3UWdObHVrN2tuYWhlNWFGdU9XdWpKbVplUXgtOVV2ZnNlOThTQlhIU2NJU2VKb3RnRDRsaHdWQXYwd3I4ZnlTd1lnY2oyN2hCZzc4TGdLX29YelVRZ0lxRzfSAccBQVVfeXFMT1FpSFZZYS1Da2g3MHBCT0t6X3hPcENQSWRyODlsX2ZoQzZzRzN3WFpkYTFJdVZuQ2FjcktJT2M1MWI2SktZTDdwOHdDd0g1Q1VVbnhBeWJGRk54LUo5YmYxOVc2eTBJQmlqWWxnVnBqc2dmNEpoT0QxUmV6UGZ2YVBQUVlUS3o4V1JCRDIxVHpWMFo2Q2Nia21rNl9fZEJsZy1HdDVza2R0dkw0RGo0NXJWaHpVeGdxd3NBWC1SbDBTZGNkZ3ZJSQ?oc=5)
@@ -98,7 +98,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 3 outlets · first report 9 h ago · [news](https://news.google.com/rss/articles/CBMirwFBVV95cUxOMXYwa0lUczlSVG9EckZfZTQ4amNjZGFkSnY3NWUyM2wwb2NrTFc5bjltNnZsVnhnS1poT2QtNmcyV1RZcHJHTTJTem4wN2cyNUpybU1IMF84WXB3dzExbEZOa1cxMDhHNkUyQ3Y4QjNjMmpqWFN4dTR1QmtvTVdZTWNSVXRFX0RjWkQ1WEhnOVYwOWRMSElfYW55alljclBzdjNpSEM1TEdiOHNVTHl3?oc=5)
 - **41** **Alpine A390 recall** — Renault has issued a warning to Alpine A390 owners to stop driving their vehicles due to a rear inverter fire risk.
   - Angle: Alpine A390 owners warned to stop driving over fire risk · Show: car photos
-  - 3 outlets · first report 12 h ago · [news](https://news.google.com/rss/articles/CBMikwFBVV95cUxNcTk5MUkyOGdfbEF5RThMcW9vVjdldmdBN01RQW9nTjA0ZEtMMzhoVFBZMnV0VnFua05ra2MwcEsxRzc2c2NxcEszQm40Wk5JdFBhckFMdC1CYXgwdlkzZFRDM2hVYzkwZnpqelA2Q1FFQW4xZDhfVUUtYmtIQ3ZfRWlQdjBDVVJCRkVNdWREM2Fzbjg?oc=5)
+  - 3 outlets · first report 13 h ago · [news](https://news.google.com/rss/articles/CBMikwFBVV95cUxNcTk5MUkyOGdfbEF5RThMcW9vVjdldmdBN01RQW9nTjA0ZEtMMzhoVFBZMnV0VnFua05ra2MwcEsxRzc2c2NxcEszQm40Wk5JdFBhckFMdC1CYXgwdlkzZFRDM2hVYzkwZnpqelA2Q1FFQW4xZDhfVUUtYmtIQ3ZfRWlQdjBDVVJCRkVNdWREM2Fzbjg?oc=5)
 - **41** 🎥 **Bihar auto-rickshaw crash** — Viral CCTV footage shows a speeding auto-rickshaw hitting two women and overturning in Munger, Bihar.
   - Angle: Shocking CCTV: Auto-rickshaw flips after hitting women in Bihar · Show: CCTV of crash
   - 3 outlets · first report 35 h ago · [news](https://news.google.com/rss/articles/CBMivAFBVV95cUxPdGFEQzZtc3d0QUpfVy1rVVU2X3NGUnlQRjZjcWVNR2RwWmdmejRFVzR3UkI1b0djOEdaRDlvUzVfQlZoOFBrWEJ0YVg4WWs1LTNpd21GbnNnMlU3Z20wNmtVbzRtYkdXY3pMU2Z3azRyZ2hwTy1aTllSS0ZISXNCaHp6NDFIeUg5UWdQbHFRZjdkcW1HLWk0SHNQdnI5NjRhMjZaQ0FfTjVyaVZYVVFIQkJiVzNpMEY1NVhjTA?oc=5)

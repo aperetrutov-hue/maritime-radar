@@ -7335,5 +7335,31 @@
    "worker"
   ],
   "what": "Three workers were buried when a warehouse wall collapsed in Laredo."
+ },
+ {
+  "alts": [],
+  "at": "2026-12-26T23:24:40+00:00",
+  "id": [
+   "malibu",
+   "pacific",
+   "pch"
+  ],
+  "key": "malibu-pch-landslide",
+  "kind": "update",
+  "niche": "ROAD",
+  "src": "update",
+  "tid": [
+   "malibu",
+   "pch"
+  ],
+  "tk": [
+   "closure",
+   "coast",
+   "forced",
+   "highway",
+   "indefinite",
+   "landslide"
+  ],
+  "what": "A landslide has forced the indefinite closure of the Pacific Coast Highway near Malibu."
  }
 ]
