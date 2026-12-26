@@ -3157,40 +3157,6 @@
   "topic": "Canada port strike ends",
   "us": true
  },
- "canadian-winter-season-feature": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -57,
-  "first_seen": "2026-12-19T13:42:42+00:00",
-  "headlines": [
-   "Bracing for winter: How enduring the season binds Canadians together"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-19T13:42:42+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5DdkdpZzFoQzZzbUd2YmVNaVl0UGdlaEYwUURvdVFoc0lzclF5UG9sd2l2Y3BSSEFmWXhibzRmU0RTekZ3VWNGeS1meEw1T0R4d2N2OXF4dkgyclVTQ3c0MURR?oc=5",
-   "published": "2026-12-19T12:00:00+00:00",
-   "title": "Bracing for winter: How enduring the season binds Canadians together"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5DdkdpZzFoQzZzbUd2YmVNaVl0UGdlaEYwUURvdVFoc0lzclF5UG9sd2l2Y3BSSEFmWXhibzRmU0RTekZ3VWNGeS1meEw1T0R4d2N2OXF4dkgyclVTQ3c0MURR?oc=5",
-  "names": [],
-  "one_line": "An editorial explores how enduring the winter season brings Canadians together.",
-  "recent": [
-   {
-    "published": "2026-12-19T12:00:00+00:00",
-    "source": "National Post",
-    "trade": false
-   }
-  ],
-  "score": 5,
-  "sources": [
-   "National Post"
-  ],
-  "title": "Bracing for winter: How enduring the season binds Canadians together",
-  "topic": "Bracing for winter in Canada",
-  "us": false
- },
  "cancun-airport-busiest-day": {
   "alerted": null,
   "big_sent": false,
@@ -4730,49 +4696,6 @@
   "started": "2026-02-05T08:00:00+00:00",
   "title": "US Coast Guard seizes 5,650 kg of cocaine in Eastern Pacific",
   "topic": "Coast Guard Pacific drug seizure",
-  "us": true
- },
- "coast-guard-cocaine-seizure-san-juan": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -27,
-  "first_seen": "2026-12-19T09:39:07+00:00",
-  "headlines": [
-   "Coast Guard offloads $5.5 million in seized cocaine in San Juan, Puerto Rico",
-   "US Coast Guard ramps up presence in Puerto Rico as Caribbean drug operations face scrutiny",
-   "US Coast Guard ramps up presence in Puerto Rico as drug operations in the Caribbean face scrutiny"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-19T13:42:42+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9rbW80ZWlMa3ctTzlfWHppQmk1akVmSGgtSjY1QXM5NTBlRlFvVVJsSHhTTGQzSUVlZFl2dGxlOEZyN2t2NjR0MC1kN3JZNXNsaUNYaG1jYmhnLUx3SUp4YjhvMEM3dk9YZXEtUHlZZGRsSzZWbmc?oc=5",
-   "published": "2026-12-19T03:32:21+00:00",
-   "title": "Coast Guard offloads $5.5 million in seized cocaine in San Juan, Puerto Rico"
-  },
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9rbW80ZWlMa3ctTzlfWHppQmk1akVmSGgtSjY1QXM5NTBlRlFvVVJsSHhTTGQzSUVlZFl2dGxlOEZyN2t2NjR0MC1kN3JZNXNsaUNYaG1jYmhnLUx3SUp4YjhvMEM3dk9YZXEtUHlZZGRsSzZWbmc?oc=5",
-  "names": [],
-  "one_line": "The US Coast Guard offloaded 5.5 million dollars in seized cocaine in San Juan, Puerto Rico.",
-  "recent": [
-   {
-    "published": "2026-12-19T03:32:21+00:00",
-    "source": "United States Coast Guard News (.mil)",
-    "trade": false
-   },
-   {
-    "published": "2026-12-19T03:08:16+00:00",
-    "source": "Washington Times",
-    "trade": false
-   }
-  ],
-  "score": 35,
-  "sources": [
-   "United States Coast Guard News (.mil)",
-   "Daily American Republic",
-   "Washington Times"
-  ],
-  "title": "Coast Guard offloads $5.5 million in seized cocaine in San Juan, Puerto Rico",
-  "topic": "Coast Guard cocaine offload Puerto Rico",
   "us": true
  },
  "coast-guard-illegal-charter-hallandale": {
@@ -11023,6 +10946,39 @@
   ],
   "title": "Keller Ferry gets a new engine",
   "topic": "Keller Ferry engine replacement",
+  "us": true
+ },
+ "kelleys-island-ferry-winter": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-26T13:58:16+00:00",
+  "headlines": [
+   "What Happens To Kelleys Island When The Ferries Stop For Winter"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-26T13:58:16+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOeTFzWm5IbzM0QzNZRlBVV2pIWUswSko4blFPdG9xemEyS0Jtd2tiOWY5UU5fMV9oYUN6ekswMjJmaTNpdGR3THdDQjZwb2ZoOXlDLTQ3UGlkNGJrTFJSb29uazBsMW8ybkpaSXUtZ2swcjktRm1sX3lEejBkajRkMW5tOXpNcC10V0FENnZtTWl2VHU1SE9SUk93dlFWV0IwdHNMWnJn?oc=5",
+   "published": "2026-12-26T13:30:00+00:00",
+   "title": "What Happens To Kelleys Island When The Ferries Stop For Winter"
+  },
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOeTFzWm5IbzM0QzNZRlBVV2pIWUswSko4blFPdG9xemEyS0Jtd2tiOWY5UU5fMV9oYUN6ekswMjJmaTNpdGR3THdDQjZwb2ZoOXlDLTQ3UGlkNGJrTFJSb29uazBsMW8ybkpaSXUtZ2swcjktRm1sX3lEejBkajRkMW5tOXpNcC10V0FENnZtTWl2VHU1SE9SUk93dlFWV0IwdHNMWnJn?oc=5",
+  "names": [],
+  "one_line": "A look at how Kelleys Island residents manage transportation when ferry services cease for the winter season.",
+  "recent": [
+   {
+    "published": "2026-12-26T13:30:00+00:00",
+    "source": "WorldAtlas",
+    "trade": false
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "WorldAtlas"
+  ],
+  "title": "What Happens To Kelleys Island When The Ferries Stop For Winter",
+  "topic": "Kelleys Island ferry winter",
   "us": true
  },
  "kenya-meth-trafficking-conviction": {
@@ -21074,42 +21030,6 @@
   "topic": "Titanic exhibition launch",
   "us": true
  },
- "titanic-historic-menus-collection": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -37,
-  "first_seen": "2026-12-19T13:42:42+00:00",
-  "headlines": [
-   "Garibaldi’s starter and banquets on the Titanic: a collection of historic menus for ‘real foodies’"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-19T13:42:42+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNUmw3NmhqZE4xZWk3elBNc0VTcGNkd25NUE5wMzVoQjNnNk1VQnBuVVBXbi1QTm9xRzBLeTRhUlN3TGx6S1psZ1VWeGlOTUdmaHQwb1VxSlNSX2NiVkh4RnFQUlBvd2t4NnRiQnVERnNpdUVMNXQ2elY3VVNlM2pPTWpGNklPdWhpZTN5azlZNHpHVzlUUWNsdUdCVl95bzMxWG96eTBTaExDWW5DcnRWN1dzUlU2Q3J1SXprUEs1blp4RktIN1M1VlR3dGExZktTQTBIMVNQRXk3cUY5NllNMW1IbHZRYmpOUUdXeVNROGFpZnls?oc=5",
-   "published": "2026-12-19T09:34:26+00:00",
-   "title": "Garibaldi’s starter and banquets on the Titanic: a collection of historic menus for ‘real foodies’"
-  },
-  "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNUmw3NmhqZE4xZWk3elBNc0VTcGNkd25NUE5wMzVoQjNnNk1VQnBuVVBXbi1QTm9xRzBLeTRhUlN3TGx6S1psZ1VWeGlOTUdmaHQwb1VxSlNSX2NiVkh4RnFQUlBvd2t4NnRiQnVERnNpdUVMNXQ2elY3VVNlM2pPTWpGNklPdWhpZTN5azlZNHpHVzlUUWNsdUdCVl95bzMxWG96eTBTaExDWW5DcnRWN1dzUlU2Q3J1SXprUEs1blp4RktIN1M1VlR3dGExZktTQTBIMVNQRXk3cUY5NllNMW1IbHZRYmpOUUdXeVNROGFpZnls?oc=5",
-  "names": [
-   "Garibaldi"
-  ],
-  "one_line": "A collection of historic menus including food from the Titanic has been featured.",
-  "recent": [
-   {
-    "published": "2026-12-19T09:34:26+00:00",
-    "source": "la Repubblica",
-    "trade": false
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "la Repubblica"
-  ],
-  "title": "Garibaldi’s starter and banquets on the Titanic: a collection of historic menus for ‘real foodies’",
-  "topic": "Titanic historic menus collection",
-  "us": false
- },
  "titanic-historical-reference": {
   "alerted": null,
   "big_sent": false,
@@ -21363,36 +21283,6 @@
   "title": "\"Titanique\" Live Capture Movie in Works",
   "topic": "Titanique live capture movie",
   "us": true
- },
- "tommy-farrow-lilac-release": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -57,
-  "first_seen": "2026-12-19T13:42:42+00:00",
-  "headlines": [
-   "Tommy Farrow Returns to Purified Records With ‘Lilac’"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-19T13:42:42+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5DNk9UMFJpVkFlbm84R0UtSXRqX0NoVnVkV2phUE1QeV9wNXo1THhlR0QtclRxdEp5UnhUWkQ3bXp5RkJMNlYyVHZ4VHNTOTlacHFCUTYzLTZ3M0h4dEd4Vjl2aWpzUQ?oc=5",
-   "published": "2026-12-18T19:54:38+00:00",
-   "title": "Tommy Farrow Returns to Purified Records With ‘Lilac’"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5DNk9UMFJpVkFlbm84R0UtSXRqX0NoVnVkV2phUE1QeV9wNXo1THhlR0QtclRxdEp5UnhUWkQ3bXp5RkJMNlYyVHZ4VHNTOTlacHFCUTYzLTZ3M0h4dEd4Vjl2aWpzUQ?oc=5",
-  "names": [
-   "Tommy Farrow"
-  ],
-  "one_line": "Tommy Farrow returned to Purified Records with a new track titled Lilac.",
-  "recent": [],
-  "score": 5,
-  "sources": [
-   "EDMTunes"
-  ],
-  "title": "Tommy Farrow Returns to Purified Records With ‘Lilac’",
-  "topic": "Tommy Farrow music release",
-  "us": false
  },
  "tonga-cruise-ship-emergency-stop": {
   "alerted": null,
@@ -23331,40 +23221,6 @@
   "title": "‘Best Christmas present ever’: How sailor defied 150km/h winds in epic rescue",
   "topic": "Winter storm rescue",
   "us": true
- },
- "wirral-police-weekly-news-roundup": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -52,
-  "first_seen": "2026-12-19T13:42:42+00:00",
-  "headlines": [
-   "Wirral Police weekly news round-up, 19 December 2026"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-19T13:42:42+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUF9ROHExUEdWU2RDcUJuSG1RajhUQVpBWktHQWdUMFNiQ0YxUE42aUlXMHEtdGF3bDZpNV9EejJXZE1KVlBPTkoyQ21PbUZnZXJibTN1SjcxdzM1TVdSM3pTbnBhT3BGdUc0M3NlRGdqRmtDMWs2V2ZtNUpTakcwOVQ2YWprU1E?oc=5",
-   "published": "2026-12-19T13:01:34+00:00",
-   "title": "Wirral Police weekly news round-up, 19 December 2026"
-  },
-  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUF9ROHExUEdWU2RDcUJuSG1RajhUQVpBWktHQWdUMFNiQ0YxUE42aUlXMHEtdGF3bDZpNV9EejJXZE1KVlBPTkoyQ21PbUZnZXJibTN1SjcxdzM1TVdSM3pTbnBhT3BGdUc0M3NlRGdqRmtDMWs2V2ZtNUpTakcwOVQ2YWprU1E?oc=5",
-  "names": [],
-  "one_line": "Wirral Police published their weekly local news round-up.",
-  "recent": [
-   {
-    "published": "2026-12-19T13:01:34+00:00",
-    "source": "Birkenhead News",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "Birkenhead News"
-  ],
-  "title": "Wirral Police weekly news round-up, 19 December 2026",
-  "topic": "Wirral police news round-up",
-  "us": false
  },
  "wolfe-island-ferry-failure": {
   "alerted": null,

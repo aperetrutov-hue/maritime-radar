@@ -1,5 +1,5 @@
 {
- "ai_calls": 186,
+ "ai_calls": 187,
  "alerts": [],
  "blocked": [
   {
@@ -246,6 +246,31 @@
    "conf": 90,
    "reason": "US naval presence in a sensitive geopolitical zone near Cuba.",
    "title": "US Warship Hershel ‘Woody’ Williams Spotted Near Cuba Amid Fears of Military Action"
+  },
+  {
+   "conf": 60,
+   "reason": "Diplomatic engagement between regional powers",
+   "title": "Azerbaijani top official meets Iranian FM in Tehran"
+  },
+  {
+   "conf": 90,
+   "reason": "Naval presence in a sensitive geopolitical zone",
+   "title": "US warship spotted off the coast of Cuba amid mounting tensions"
+  },
+  {
+   "conf": 90,
+   "reason": "Naval presence in a sensitive geopolitical zone",
+   "title": "US warship seen near Cuba as tensions mount: Report"
+  },
+  {
+   "conf": 90,
+   "reason": "Naval presence in a sensitive geopolitical zone",
+   "title": "Cruise passengers film US Navy warship 7.5 miles off Cuba"
+  },
+  {
+   "conf": 90,
+   "reason": "Naval presence in a sensitive geopolitical zone",
+   "title": "Cruise Passengers Film US Warship With Helicopters Just Miles Off Cuba Coast"
   }
  ],
  "items": [
@@ -1144,6 +1169,13 @@
    "story": "elka-cosmos-seafarer-death",
    "title": "DMW assures assistance to family of deceased M/T Elka Cosmos seafarer",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "kelleys-island-ferry-winter",
+   "title": "What Happens To Kelleys Island When The Ferries Stop For Winter",
+   "us": true
   }
  ],
  "morning_sent": true,
