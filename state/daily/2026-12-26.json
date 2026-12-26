@@ -1,5 +1,5 @@
 {
- "ai_calls": 255,
+ "ai_calls": 256,
  "alerts": [],
  "blocked": [
   {
@@ -1644,6 +1644,20 @@
    "story": "lampedusa-migrant-shipwreck-dec-2026",
    "title": "Colombia says boat in fatal Pacific shipwreck lacked departure clearance",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "mexican-navy-smuggling-seizure",
+   "title": "Mexico Seizes 1,200 kg Of Cocaine Floating In Bundles In Pacific Waters",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "coral-princess-overboard",
+   "title": "Coral Princess overboard: Person reportedly rescued in Florida",
+   "us": true
   }
  ],
  "morning_sent": true,

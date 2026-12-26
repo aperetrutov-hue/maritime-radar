@@ -4921,6 +4921,43 @@
   "topic": "Indoor grill review",
   "us": false
  },
+ "coral-princess-overboard": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-26T20:38:06+00:00",
+  "brk_score": 75,
+  "first_seen": "2026-12-26T20:38:06+00:00",
+  "headlines": [
+   "Coral Princess overboard: Person reportedly rescued in Florida"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-26T20:38:06+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYXlOcVhISFlEbmtGYjlSVndOSTdHV3hQRjB3bWI3bThfSnJobmdIdkF6ZVdUSi16Y1FwNGRrZTdLQWx0TUg3R25UNTNTcjRQTkpINFo2Q3Z4OUdfQ19rSmZKNzh2Y05lTy16cVpNSWx2MUUxdDVpQjFQLWdtNzBBeHA1LVZ3a205bzRPRDdpSThVNlFRUXBhM3U2SExaTlg4VUJtTHJB?oc=5",
+   "published": "2026-12-26T20:26:00+00:00",
+   "title": "Coral Princess overboard: Person reportedly rescued in Florida"
+  },
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYXlOcVhISFlEbmtGYjlSVndOSTdHV3hQRjB3bWI3bThfSnJobmdIdkF6ZVdUSi16Y1FwNGRrZTdLQWx0TUg3R25UNTNTcjRQTkpINFo2Q3Z4OUdfQ19rSmZKNzh2Y05lTy16cVpNSWx2MUUxdDVpQjFQLWdtNzBBeHA1LVZ3a205bzRPRDdpSThVNlFRUXBhM3U2SExaTlg4VUJtTHJB?oc=5",
+  "names": [
+   "Coral Princess"
+  ],
+  "one_line": "A person who went overboard from the cruise ship Coral Princess has been rescued off the coast of Florida.",
+  "recent": [
+   {
+    "published": "2026-12-26T20:26:00+00:00",
+    "source": "UKNIP",
+    "trade": false
+   }
+  ],
+  "score": 75,
+  "sources": [
+   "UKNIP"
+  ],
+  "title": "Coral Princess overboard: Person reportedly rescued in Florida",
+  "topic": "Coral Princess overboard rescue",
+  "us": true
+ },
  "coram-single-car-crash": {
   "alerted": null,
   "big_sent": false,
@@ -12928,7 +12965,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-26T18:51:09+00:00",
+  "brk_at": "2026-12-26T20:38:06+00:00",
   "brk_score": 45,
   "eff": 20,
   "first_seen": "2026-12-23T20:53:45+00:00",
@@ -12936,10 +12973,11 @@
    "Mexican Navy Seizes 8 Million Fake Cigarettes in Michoacán",
    "Mexican Navy dismantles secret synthetic drug labs in Nayarit",
    "Mexico seizes 1.2 tonnes of cocaine in Pacific waters",
-   "Mexico seizes 1.2 tonnes of cocaine in Pacific waters, amid US pressure"
+   "Mexico seizes 1.2 tonnes of cocaine in Pacific waters, amid US pressure",
+   "Mexico Seizes 1,200 kg Of Cocaine Floating In Bundles In Pacific Waters"
   ],
   "hot": null,
-  "last_seen": "2026-12-26T18:51:09+00:00",
+  "last_seen": "2026-12-26T20:38:06+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcTZ2QXYtRjE3S0JhNTRLVU1WYTA1M3dLc1dXNjFfZzNOaXpYMGhWS0RaNmpmLVdxVDBaQnFyN05PVTlfZTlidGZQTUk2VTQzaWtIN05DV2YzWGg0eU9mT2s2SnRnYVlQY0dGRzlwUEhRb3ZQdlhtLVVjSmY2TXZkWkYtTEpJZWF4SXVXa2x2UE5lNEU1bG9yWFZ0em1TNDJ2ZnoyeHBDMEg?oc=5",
    "published": "2026-12-26T18:37:00+00:00",
@@ -12958,13 +12996,19 @@
     "published": "2026-12-26T18:37:00+00:00",
     "source": "The Straits Times",
     "trade": false
+   },
+   {
+    "published": "2026-12-26T18:27:38+00:00",
+    "source": "NDTV",
+    "trade": false
    }
   ],
   "score": 45,
   "sources": [
    "Heraldo USA",
    "CP24",
-   "The Straits Times"
+   "The Straits Times",
+   "NDTV"
   ],
   "title": "Mexico seizes 1.2 tonnes of cocaine in Pacific waters",
   "topic": "Mexican navy smuggling seizure",
