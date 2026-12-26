@@ -1,5 +1,5 @@
 {
- "ai_calls": 142,
+ "ai_calls": 147,
  "alerts": [],
  "blocked": [
   {
@@ -171,6 +171,11 @@
    "conf": 85,
    "reason": "Naval movements in a potential conflict zone near Cuba.",
    "title": "Cruise passengers film US warship off Cuba on Christmas Eve"
+  },
+  {
+   "conf": 75,
+   "reason": "Naval drills and presence in a sensitive geopolitical region often linked to regional tensions.",
+   "title": "U.S. Warship Spotted Off Cuba as Caribbean Drills Continue"
   }
  ],
  "items": [
@@ -823,6 +828,20 @@
    "score": 65,
    "story": "jindo-tanker-collision",
    "title": "422kl of oil spilled off Jindo coast; 12,000kl of bunker-C oil remains",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "titanic-distillers-belfast",
+   "title": "Titanic Distillers Revives Belfast Whiskey Production After Nearly 90 Years",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "wildberries-warehouse-fire",
+   "title": "This Huge Fire in Wildberries Russia Looks Like the Apocalypse",
    "us": false
   }
  ],
