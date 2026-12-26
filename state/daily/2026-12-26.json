@@ -1,5 +1,5 @@
 {
- "ai_calls": 251,
+ "ai_calls": 252,
  "alerts": [],
  "blocked": [
   {
@@ -1623,6 +1623,27 @@
    "story": "highway-accident",
    "title": "Crash on Delavan Avenue involving multiple cars, Buffalo NY",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "past-story",
+   "title": "A 4,266-ton Navy submarine sank at her own dock in California before she was finished, after one crew filled tanks near her tail while another filled tanks at her nose, neither knowing about the other, and the river poured in through an open manhole",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "none",
+   "title": "Tribeca Loyal takes line honours lead",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "lampedusa-migrant-shipwreck-dec-2026",
+   "title": "Colombia says boat in fatal Pacific shipwreck lacked departure clearance",
+   "us": false
   }
  ],
  "morning_sent": true,
