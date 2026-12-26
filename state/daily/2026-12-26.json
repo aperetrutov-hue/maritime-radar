@@ -1,5 +1,5 @@
 {
- "ai_calls": 121,
+ "ai_calls": 122,
  "alerts": [],
  "blocked": [
   {
@@ -126,6 +126,11 @@
    "conf": 70,
    "reason": "US naval presence and warship deployment near Cuba",
    "title": "US warship off the coast of Cuba"
+  },
+  {
+   "conf": 90,
+   "reason": "Military deployment of special operations helicopters at a naval/military sea base",
+   "title": "U.S. Sea Base Off Cuba Reportedly Carries 4 160th SOAR Black Hawks"
   }
  ],
  "items": [
@@ -646,6 +651,27 @@
    "story": "jindo-tanker-collision",
    "title": "422 Kiloliters of Bunker C Oil Estimated Spilled in Ship Collision off Jindo... Coast Guard Books Two People Involved",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "highway-accident",
+   "title": "Video | Woman Killed, 7 Injured In Multi-Vehicle Crash On Mumbai-Pune Expressway",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "dallas-freeway-crash",
+   "title": "Motor vehicle crash on LBJ Freeway eastbound, Dallas TX",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 35,
+   "story": "phoenix-tanker-bicycle-collision",
+   "title": "Modesto, CA – One Killed in Multi-Vehicle Crash on Geer Road Near Fox RoadThe crash was reported at approximately 12:52 p.m. on Geer Road, just north of Fox Road, on December 25, 2026.\n\nStanislaus County, CA – A fatal collision involving a fuel tanker truck and two sedans was reported on Geer Road near Hughson Friday afternoon, according to CHP (https://www.chp.ca.gov/).\n\nThe crash was reported at approximately 12:52 p.m. on Geer Road, just north of Fox Road, on December 25, 2026.\n\nInitial California Highway Patrol dispatch reports described a silver Honda four-door sedan, a red sedan, and a fuel tanker involved in the collision. Multiple injuries were reported.\n\nThe tanker truck remained upright on the right-hand side of the roadway, but its trailer was positioned sideways relative to the cab. The tanker and a Nissan Sentra involved in the crash sustained major damage. A nearby utility pole was also reported completely sheared.\n\nEmergency responders requested a hard road closure while",
+   "us": true
   }
  ],
  "morning_sent": true,
