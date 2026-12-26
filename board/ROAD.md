@@ -1,53 +1,47 @@
-# News board — Sat 26 Dec 20:31 Vilnius
+# News board — Sat 26 Dec 21:00 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## ROAD
 - **90** 🇺🇸 🎥 **Semi truck police chase** — Driver leads police on a dramatic semi-truck chase on Christmas Eve.
   - Angle: CRAZY Semi Truck Chase! A True Life Smokey And The Bandit Christmas Eve Police Chase! · Show: police pursuit footage · Next: Court arraignment
-  - 0 outlets · first report 40 h ago · YT best: CBS Evening News 466K in 10.3h · [news](https://youtu.be/_IWFxN2aLiA)
-- **88** 🇺🇸 🎥 📨 sent **Malibu PCH landslide** — A massive landslide has closed the Pacific Coast Highway in Malibu at the Los Angeles and Ventura county line.
-  - Angle: Massive landslide shuts down Pacific Coast Highway in Malibu · Show: aerial landslide video · Next: reopening date announcement
-  - 64 outlets · first report 45 h ago · YT best: CBS LA 249K in 10h · [news](https://youtu.be/6bg9xEH3t7U)
+  - 0 outlets · first report 41 h ago · YT best: CBS Evening News 466K in 10.3h · [news](https://youtu.be/_IWFxN2aLiA)
 - **88** 🇺🇸 🎥 📨 sent **Malibu PCH landslide** — A major landslide has forced the indefinite closure of the Pacific Coast Highway near the Los Angeles and Ventura county line.
   - Angle: Pacific Coast Highway closed indefinitely after major landslide · Show: landslide footage · Next: reopening timeline
   - 33 outlets · first report 28 h ago · YT best: CBS LA 280K in 19.9h · [news](https://news.google.com/rss/articles/CBMixAFBVV95cUxPQlNBQVVJZnJVNXZCaFdmX3Y4RkhNdzJHWWsxZGMzdW0tUC1BMHhrTkNWUXY0eDVWWVBvR1FOR3VJOFZYbmdibTlYZVoyQjFyaURkeDFaYW9RYlpINmJBLUUtZldHUGgtSWtXUWNZRUVRZ1ByZVJDOFBXbVI1bkV1MWJOeW8zQmphWXNLRGF5Wk10LWtrY1dHWjBaOVVWckEtSk5NUlJLZFplWEYzTGFqekVFQ05QQ0g0WlpsMkhXbjY4Y1lL?oc=5)
 - **84** 🇺🇸 🎥 **Semi-truck police chase** — A high-speed semi-truck chase occurred on Christmas Eve.
   - Angle: High-speed semi-truck chase on Christmas Eve · Show: dashcam chase · Next: arraignment
-  - 0 outlets · first report 40 h ago · YT best: Daily Weather Report 1.3M in 35.1h · [news](https://youtu.be/_IWFxN2aLiA)
+  - 0 outlets · first report 41 h ago · YT best: Daily Weather Report 1.3M in 35.1h · [news](https://youtu.be/_IWFxN2aLiA)
 - **84** 🇺🇸 🎥 **Semi-truck Christmas Eve police chase** — A high-speed Christmas Eve police chase involving a semi-truck unfolded across the highway.
   - Angle: Crazy Semi Truck Chase! A True Life Smokey And The Bandit Christmas Eve Police Chase · Show: police dashcam pursuit · Next: Suspect arraignment
-  - 0 outlets · first report 40 h ago · YT best: Daily Weather Report 368K in 12h · [news](https://youtu.be/_IWFxN2aLiA)
+  - 0 outlets · first report 41 h ago · YT best: Daily Weather Report 368K in 12h · [news](https://youtu.be/_IWFxN2aLiA)
 - **82** 🇺🇸 🎥 **Malibu PCH landslide** — A massive landslide has forced the indefinite closure of the Pacific Coast Highway near the Los Angeles-Ventura county line.
   - Angle: Massive landslide shuts down PCH in Malibu · Show: landslide footage · Next: reopening announcement
   - 26 outlets · first report 28 h ago · YT best: CBS LA 278K in 17.5h · [news](https://news.google.com/rss/articles/CBMiigFBVV95cUxQb2p6emxzR0tEd1BDaFZGVl9TNEZKQTlEWU1malhVTDZ6STJocU9YeUt1YzdkWV8wdzVMQkNMaFdLWk5GcjVibkhpUUJudFRrbmZhaUw1b3ZJRVFGTFNpMzhxMU1ZR1J5dEFZSTlrTjJTRnBoZ0N4LUtoTnE5VWpRcl91NUtjU29YUEE?oc=5)
 - **78** 🇺🇸 🎥 **Semi-truck police chase** — A suspect was arrested following a high-speed semi-truck chase on Christmas Eve.
   - Angle: High-speed semi-truck chase ends in arrest · Show: dashcam police chase · Next: arraignment
-  - 0 outlets · first report 40 h ago · YT best: Maximus Aviation 472K in 40.6h · [news](https://youtu.be/_IWFxN2aLiA)
+  - 0 outlets · first report 41 h ago · YT best: Maximus Aviation 472K in 40.6h · [news](https://youtu.be/_IWFxN2aLiA)
 - **72** 🇺🇸 🎥 **Malibu PCH landslide** — A massive landslide prompted an emergency closure of the Pacific Coast Highway near Malibu on Christmas Day.
   - Angle: Massive Landslide Shuts Down Pacific Coast Highway Near Malibu · Show: blocked highway aerials · Next: highway reopening assessment
   - 34 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMiZkFVX3lxTE16aUtKZGFHUDFjR1FKUzhHTGFJdHBlZll0azdpb0I5UVJnY3ptc0owU3l0aW1zNEZKcEZHU2FXR1NtbzgtMV9MNGJLUjVmWHB5eWhQUW0weXBTdWpQNl94LTBBeXJQQdIBa0FVX3lxTE1Rbll1ekRUNU8zSE5PTlNBcFNocXVMd0dBcFhkb01VZFQzY0F6dnNTby1oRktZNVNkam8wc0V2a1BNOERId0ZCbFNGdkhvNUtPNlpiTnpSZ0M3TEh2UVhWRHNDV2lWeklneW9z?oc=5)
 - **70** 🎥 **Fujian tunnel fire** — A fire in a highway tunnel in China's Fujian Province has killed 26 people and injured 10.
   - Angle: 26 Dead in China Highway Tunnel Fire · Show: tunnel fire footage
-  - 3 outlets · first report 12 h ago · [news](https://news.google.com/rss/articles/CBMikwFBVV95cUxPdF9LU01YTHdPWjJBb2dmNUhuWlk2LVNaNHVqd1FUMDJ4Q3hKYi0wa05waXg2Vk1jWmhQczlBcHZ2OWliM1JnUlhMSTA3SGRFaHVoNVc0clhzckpVUTJ5UktCWklNSGdpWmxzclRfQ0J5V2QyaW90d2lJWE1JNTFib0dRNjczNnNHMTR4Y0k4Vi1kbnc?oc=5)
+  - 3 outlets · first report 13 h ago · [news](https://news.google.com/rss/articles/CBMikwFBVV95cUxPdF9LU01YTHdPWjJBb2dmNUhuWlk2LVNaNHVqd1FUMDJ4Q3hKYi0wa05waXg2Vk1jWmhQczlBcHZ2OWliM1JnUlhMSTA3SGRFaHVoNVc0clhzckpVUTJ5UktCWklNSGdpWmxzclRfQ0J5V2QyaW90d2lJWE1JNTFib0dRNjczNnNHMTR4Y0k4Vi1kbnc?oc=5)
 - **64** 📹 **China tunnel fire** — A highway tunnel fire in China's Fujian Province has left 26 people dead and 10 injured.
   - Angle: 26 Dead in China Highway Tunnel Fire · Show: tunnel aftermath
-  - 3 outlets · first report 12 h ago · [news](https://news.google.com/rss/articles/CBMikwFBVV95cUxPdF9LU01YTHdPWjJBb2dmNUhuWlk2LVNaNHVqd1FUMDJ4Q3hKYi0wa05waXg2Vk1jWmhQczlBcHZ2OWliM1JnUlhMSTA3SGRFaHVoNVc0clhzckpVUTJ5UktCWklNSGdpWmxzclRfQ0J5V2QyaW90d2lJWE1JNTFib0dRNjczNnNHMTR4Y0k4Vi1kbnc?oc=5)
+  - 3 outlets · first report 13 h ago · [news](https://news.google.com/rss/articles/CBMikwFBVV95cUxPdF9LU01YTHdPWjJBb2dmNUhuWlk2LVNaNHVqd1FUMDJ4Q3hKYi0wa05waXg2Vk1jWmhQczlBcHZ2OWliM1JnUlhMSTA3SGRFaHVoNVc0clhzckpVUTJ5UktCWklNSGdpWmxzclRfQ0J5V2QyaW90d2lJWE1JNTFib0dRNjczNnNHMTR4Y0k4Vi1kbnc?oc=5)
 - **63** 📹 **fujian china highway tunnel fire** — A fire in a road tunnel in China's Fujian Province killed 26 people and injured 10 others.
   - Angle: Fire in Road Tunnel in China's Fujian Province Kills 26 · Show: tunnel fire smoke and emergency response
-  - 3 outlets · first report 12 h ago · [news](https://news.google.com/rss/articles/CBMikwFBVV95cUxPdF9LU01YTHdPWjJBb2dmNUhuWlk2LVNaNHVqd1FUMDJ4Q3hKYi0wa05waXg2Vk1jWmhQczlBcHZ2OWliM1JnUlhMSTA3SGRFaHVoNVc0clhzckpVUTJ5UktCWklNSGdpWmxzclRfQ0J5V2QyaW90d2lJWE1JNTFib0dRNjczNnNHMTR4Y0k4Vi1kbnc?oc=5)
-- **62** 🇺🇸 📹 **Ford Bronco Sport lawsuit** — Families are suing Ford over carbon monoxide deaths linked to a recall of 704,000 Bronco Sport SUVs.
-  - Angle: Ford sued over deadly carbon monoxide leaks in Bronco Sport · Show: photos of vehicle · Next: Court hearings
-  - 15 outlets · first report 41 h ago · [news](https://news.google.com/rss/articles/CBMickFVX3lxTE96OHFUQkFFV3g5N1FHM0htS3hIeE5kaVFQSUc3RWNOVzFEN0oxVXdFVmRWSndfNWJib2pEdlBIQzhzZ2VsUHRXTEs2eGJWdXAzVXhrZjN3Rl91OE9Wdk9OUzJXZXZYWlBFUVRFMGRabkVoZw?oc=5)
+  - 3 outlets · first report 13 h ago · [news](https://news.google.com/rss/articles/CBMikwFBVV95cUxPdF9LU01YTHdPWjJBb2dmNUhuWlk2LVNaNHVqd1FUMDJ4Q3hKYi0wa05waXg2Vk1jWmhQczlBcHZ2OWliM1JnUlhMSTA3SGRFaHVoNVc0clhzckpVUTJ5UktCWklNSGdpWmxzclRfQ0J5V2QyaW90d2lJWE1JNTFib0dRNjczNnNHMTR4Y0k4Vi1kbnc?oc=5)
 - **62** 🇺🇸 🎥 **Fred Hartman Bridge rollover crash** — A rollover crash on the Fred Hartman Bridge in Houston closed all northbound lanes on Christmas Eve.
   - Angle: Rollover crash shuts down Fred Hartman Bridge on Christmas Eve · Show: aerial scene video
-  - 5 outlets · first report 40 h ago · [news](https://news.google.com/rss/articles/CBMizgFBVV95cUxQMHg1S1IxbGFfbTliSlFuaHZaak1wbzJsYmVOM1BuYmloY29icGhhc3pNSUt6QzlmT0NnYUVfQnpGUWxXcnktWThaYzc1MDlscG1yNUFzSmc0bTE2ZEtoMGRYVmpDY2ppcnprZDJsRW05MHVsYTUtbk85UWRnVnE4Q2NuLS1oNEFqV25yQVVZXzJLWW14eG12UGxGTW9sWUhIbmM2aXN1S0ptLWp1WTc3dm0tTUx2SWpSZ1VqUnBwOEllTmJITmcxeF9ERlRDZ9IB0wFBVV95cUxNMFI1QjlqX3FzNGdSSnJadlBhcno4bVpaQ3pvb1ZWZ3ZyQ040NkJXQnZQdjFGYmFnajZUS1ZJU290YWppVlJTcE95U2dEVGp5MkVrZVlkcUdYVTZaOElXZzVwNEhKWlNfckdUTzJFN3Y5ak83eFlxMExKcmdjam44Mmhrc0VvM2NxMVVlWW9BaEk0WGpJY3JjMFVYMTAtM3pJdFBrclFNTUxBaTRtclozTjZYVHBOOWlRUUFVbDVHX213bURYdjJTYUV2anJvX3NfczVj?oc=5)
-- **61** 🇺🇸 **Ford Bronco Sport carbon monoxide lawsuits** — Families sued Ford over college students' carbon monoxide deaths in Bronco Sport SUVs after a recall involving 704,000 vehicles.
-  - Angle: Families Sue Ford Over Bronco Sport Carbon Monoxide Deaths Following Recall · Show: Ford Bronco Sport vehicles · Next: Court proceedings
-  - 10 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMinAFBVV95cUxNN0hjU3Z6NWUzZHNndUhmTk9aNjZpWGNkemowekJaRXJnRjZVbDVUQkRUdnVyOENuV0c0OWllekh2YzNCSUhTOWUtQWZod3R3bmxoNWI3VkhvRGhZUjFUNXBFV0lPS19rb0d4RGJmLW5mUTVlOW43WTg0ZDl4blpxQ19ueVlMaE1xVVA5eHlxeWt0eFFna0RrbDJ5eUI?oc=5)
+  - 5 outlets · first report 41 h ago · [news](https://news.google.com/rss/articles/CBMizgFBVV95cUxQMHg1S1IxbGFfbTliSlFuaHZaak1wbzJsYmVOM1BuYmloY29icGhhc3pNSUt6QzlmT0NnYUVfQnpGUWxXcnktWThaYzc1MDlscG1yNUFzSmc0bTE2ZEtoMGRYVmpDY2ppcnprZDJsRW05MHVsYTUtbk85UWRnVnE4Q2NuLS1oNEFqV25yQVVZXzJLWW14eG12UGxGTW9sWUhIbmM2aXN1S0ptLWp1WTc3dm0tTUx2SWpSZ1VqUnBwOEllTmJITmcxeF9ERlRDZ9IB0wFBVV95cUxNMFI1QjlqX3FzNGdSSnJadlBhcno4bVpaQ3pvb1ZWZ3ZyQ040NkJXQnZQdjFGYmFnajZUS1ZJU290YWppVlJTcE95U2dEVGp5MkVrZVlkcUdYVTZaOElXZzVwNEhKWlNfckdUTzJFN3Y5ak83eFlxMExKcmdjam44Mmhrc0VvM2NxMVVlWW9BaEk0WGpJY3JjMFVYMTAtM3pJdFBrclFNTUxBaTRtclozTjZYVHBOOWlRUUFVbDVHX213bURYdjJTYUV2anJvX3NfczVj?oc=5)
 - **61** 🇺🇸 **Ford Bronco carbon monoxide recall** — Ford is facing lawsuits over carbon monoxide deaths linked to a recall of 704,000 Bronco Sport and Escape SUVs.
   - Angle: Ford sued over Bronco Sport carbon monoxide deaths after recall · Show: car photos · Next: court hearing
-  - 14 outlets · first report 22 h ago · [news](https://news.google.com/rss/articles/CBMickFVX3lxTE96OHFUQkFFV3g5N1FHM0htS3hIeE5kaVFQSUc3RWNOVzFEN0oxVXdFVmRWSndfNWJib2pEdlBIQzhzZ2VsUHRXTEs2eGJWdXAzVXhrZjN3Rl91OE9Wdk9OUzJXZXZYWlBFUVRFMGRabkVoZw?oc=5)
+  - 14 outlets · first report 23 h ago · [news](https://news.google.com/rss/articles/CBMickFVX3lxTE96OHFUQkFFV3g5N1FHM0htS3hIeE5kaVFQSUc3RWNOVzFEN0oxVXdFVmRWSndfNWJib2pEdlBIQzhzZ2VsUHRXTEs2eGJWdXAzVXhrZjN3Rl91OE9Wdk9OUzJXZXZYWlBFUVRFMGRabkVoZw?oc=5)
+- **61** 🇺🇸 **Ford Bronco Sport carbon monoxide lawsuits** — Families sued Ford over college students' carbon monoxide deaths in Bronco Sport SUVs after a recall involving 704,000 vehicles.
+  - Angle: Families Sue Ford Over Bronco Sport Carbon Monoxide Deaths Following Recall · Show: Ford Bronco Sport vehicles · Next: Court proceedings
+  - 10 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMinAFBVV95cUxNN0hjU3Z6NWUzZHNndUhmTk9aNjZpWGNkemowekJaRXJnRjZVbDVUQkRUdnVyOENuV0c0OWllekh2YzNCSUhTOWUtQWZod3R3bmxoNWI3VkhvRGhZUjFUNXBFV0lPS19rb0d4RGJmLW5mUTVlOW43WTg0ZDl4blpxQ19ueVlMaE1xVVA5eHlxeWt0eFFna0RrbDJ5eUI?oc=5)
 - **60** 🇺🇸 📹 **Dan Ryan Expressway crash** — One person died and four were injured in a multi-vehicle crash on the Dan Ryan Expressway in Chicago.
   - Angle: 1 Killed in Multi-Vehicle Crash on Dan Ryan Expressway · Show: crash scene
   - 4 outlets · first report 4 h ago · [news](https://news.google.com/rss/articles/CBMikgFBVV95cUxQVUZjVHVKMmpYVnlTMnZDTThQSW1LSVJodDg4SVUtSXdxNkxSMG5veXBMQzNmQjlqaEtZTnM2RDRKTDJ4UzdPUGhHSmYtX2ZQbnE3aW5kaHpObkpDUk9pcUU2d2xMbDRtWkZub3FyWExSczRCWW1PZE83bVlEa0E2eW9xQ3dCTFdBTHREN2FDdnptQQ?oc=5)
@@ -57,12 +51,15 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **60** 🇺🇸 📹 **DeKalb County crash child airlifted** — A serious vehicle crash in DeKalb County resulted in a child being airlifted and two adults injured.
   - Angle: Child Airlifted, 2 Adults Hurt After Serious Crash in DeKalb County · Show: Crash scene and emergency response · Next: Condition update on victims
   - 3 outlets · first report 17 h ago · [news](https://news.google.com/rss/articles/CBMirgFBVV95cUxNUG56bzNGV0ZIR0VXRk11OW1CbU9OMHctWE9hdkJtYXd1OVgtXzQ3aFVOR1ZMbWJlLXIzOWVjRjFIczcycjVLMWV3Zy1veXRveVpZTkFaOWxCeE1XQndwYVdZZU9MaWNIeVBoZXJleGw4OHkxQW90TzEzVFBLVGFoc2VVaHMwVk9mSlFITzdWOWM5Q0JYOXZ0OVdScnBVaS1zdURmdlBaYnR5SXJxc2c?oc=5)
+- **58** 🇺🇸 📹 **Ford Bronco Sport lawsuit** — Families are suing Ford over carbon monoxide deaths linked to a recall of 704,000 Bronco Sport SUVs.
+  - Angle: Ford sued over deadly carbon monoxide leaks in Bronco Sport · Show: photos of vehicle · Next: Court hearings
+  - 15 outlets · first report 42 h ago · [news](https://news.google.com/rss/articles/CBMickFVX3lxTE96OHFUQkFFV3g5N1FHM0htS3hIeE5kaVFQSUc3RWNOVzFEN0oxVXdFVmRWSndfNWJib2pEdlBIQzhzZ2VsUHRXTEs2eGJWdXAzVXhrZjN3Rl91OE9Wdk9OUzJXZXZYWlBFUVRFMGRabkVoZw?oc=5)
 - **57** 📹 **China tunnel fire** — A fire in a road tunnel in China's Fujian Province killed 26 people and injured 10.
   - Angle: 26 dead in China highway tunnel fire · Show: tunnel fire aftermath
-  - 3 outlets · first report 12 h ago · [news](https://news.google.com/rss/articles/CBMikwFBVV95cUxPdF9LU01YTHdPWjJBb2dmNUhuWlk2LVNaNHVqd1FUMDJ4Q3hKYi0wa05waXg2Vk1jWmhQczlBcHZ2OWliM1JnUlhMSTA3SGRFaHVoNVc0clhzckpVUTJ5UktCWklNSGdpWmxzclRfQ0J5V2QyaW90d2lJWE1JNTFib0dRNjczNnNHMTR4Y0k4Vi1kbnc?oc=5)
+  - 3 outlets · first report 13 h ago · [news](https://news.google.com/rss/articles/CBMikwFBVV95cUxPdF9LU01YTHdPWjJBb2dmNUhuWlk2LVNaNHVqd1FUMDJ4Q3hKYi0wa05waXg2Vk1jWmhQczlBcHZ2OWliM1JnUlhMSTA3SGRFaHVoNVc0clhzckpVUTJ5UktCWklNSGdpWmxzclRfQ0J5V2QyaW90d2lJWE1JNTFib0dRNjczNnNHMTR4Y0k4Vi1kbnc?oc=5)
 - **57** 🇺🇸 **Tesla Autopilot fatal truck crash lawsuit** — Tesla faces a new lawsuit over an alleged Autopilot system failure that resulted in a fatal crash involving a truck in Illinois.
   - Angle: Tesla faces federal lawsuit over alleged Autopilot failure in fatal Illinois truck crash · Show: Tesla vehicle on highway · Next: Court hearing date
-  - 3 outlets · first report 34 h ago · [news](https://news.google.com/rss/articles/CBMiakFVX3lxTE5NUFlTUXgzRmZIV25xYkg0OHRSYW45ZHdGZVh4WU8zdE1LczNPR09VM0pCUEY5Rml4Tld2UVZvTnBMNXY1dkNXaDJjMlVSY1R3a3NtV3BVVnIwenFVZ2IxNUg4VXVrdVVETXfSAW9BVV95cUxOclU2T0dUMDFsN2dIUW01UUxHWnJNcElGbXVONU5qVWxYM2lOdTB1M3JVSXhXN3daV1hCRnlYR2JKdV81bGY0aVhLdDVqTzltRzVrbXRKdGRMQ3lNanRGLXVIazNNdjRWeUM4dk00ajQ?oc=5)
+  - 3 outlets · first report 35 h ago · [news](https://news.google.com/rss/articles/CBMiakFVX3lxTE5NUFlTUXgzRmZIV25xYkg0OHRSYW45ZHdGZVh4WU8zdE1LczNPR09VM0pCUEY5Rml4Tld2UVZvTnBMNXY1dkNXaDJjMlVSY1R3a3NtV3BVVnIwenFVZ2IxNUg4VXVrdVVETXfSAW9BVV95cUxOclU2T0dUMDFsN2dIUW01UUxHWnJNcElGbXVONU5qVWxYM2lOdTB1M3JVSXhXN3daV1hCRnlYR2JKdV81bGY0aVhLdDVqTzltRzVrbXRKdGRMQ3lNanRGLXVIazNNdjRWeUM4dk00ajQ?oc=5)
 - **56** 🇺🇸 📹 **Fred Hartman Bridge rollover crash SH-146** — A Christmas Eve rollover crash on the Fred Hartman Bridge shut down all northbound lanes of SH-146 amid concerns someone might be trapped inside.
   - Angle: Rollover Crash Shuts Down Northbound SH-146 at Fred Hartman Bridge on Christmas Eve · Show: bridge accident scene · Next: Traffic reopening update
   - 3 outlets · first report 37 h ago · [news](https://news.google.com/rss/articles/CBMikAFBVV95cUxQOHl1MlZSYU16QzNKUlZoRWdnUWwyaC0yMnU4dTd3RWJXVk9uYkwzQXBMbzRleGxuaHRLV09YUmpmM0ZBNS03Y3FybFRzYmNnaVctNVJtb0NBS21PcDlsZU9icHUyS3ZaR0JjRVRZZEFwTGFFOTZRQmkxOEJQbk5aZjlSNlBicFh3NjlLNU9IX0U?oc=5)
@@ -83,10 +80,10 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 10 outlets · first report 40 h ago · [news](https://news.google.com/rss/articles/CBMinAFBVV95cUxNN0hjU3Z6NWUzZHNndUhmTk9aNjZpWGNkemowekJaRXJnRjZVbDVUQkRUdnVyOENuV0c0OWllekh2YzNCSUhTOWUtQWZod3R3bmxoNWI3VkhvRGhZUjFUNXBFV0lPS19rb0d4RGJmLW5mUTVlOW43WTg0ZDl4blpxQ19ueVlMaE1xVVA5eHlxeWt0eFFna0RrbDJ5eUI?oc=5)
 - **51** 🇺🇸 **Ford Bronco Sport recall** — Families are suing Ford after two students died from carbon monoxide leaks in a recalled Bronco Sport.
   - Angle: Ford sued over Bronco Sport carbon monoxide deaths · Show: SUV photos · Next: court proceedings
-  - 13 outlets · first report 38 h ago · [news](https://news.google.com/rss/articles/CBMickFVX3lxTE96OHFUQkFFV3g5N1FHM0htS3hIeE5kaVFQSUc3RWNOVzFEN0oxVXdFVmRWSndfNWJib2pEdlBIQzhzZ2VsUHRXTEs2eGJWdXAzVXhrZjN3Rl91OE9Wdk9OUzJXZXZYWlBFUVRFMGRabkVoZw?oc=5)
+  - 13 outlets · first report 39 h ago · [news](https://news.google.com/rss/articles/CBMickFVX3lxTE96OHFUQkFFV3g5N1FHM0htS3hIeE5kaVFQSUc3RWNOVzFEN0oxVXdFVmRWSndfNWJib2pEdlBIQzhzZ2VsUHRXTEs2eGJWdXAzVXhrZjN3Rl91OE9Wdk9OUzJXZXZYWlBFUVRFMGRabkVoZw?oc=5)
 - **49** 🇺🇸 **Electric car explosion** — A 58-year-old woman was left homeless after her electric car reportedly exploded on her driveway, causing £30,000 in damage.
   - Angle: Grandmother Left Homeless After Electric Car Explodes on Driveway · Show: photos of damage
-  - 3 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMikgFBVV95cUxORTBFZWFwVi1oQXpWeFRLZTU4QlI2ZFlvcFo5clpyRXFrcFMxTnZHZUVnQWFYZF8xOEpsM2dsT2h3bGstNVdhS0ZwX2J3SEl6bmpTc1k0R2J6M2N2enV1MEx5X2xtLXFwTkFqemdLVUluTlJSTXdHWmlUdU82VDFHSWF3YVhnbFBMLUx0SHZJeVhwUdIBlwFBVV95cUxPTzJfYlkwYTMtNXFJTkhPai00NWllV1FSRE9vQi1MNl9mSjRNV2tEUFVTRFdBSld3ZXJLdEhlRDRod2UyTk1udDVWenBrUXlZMGMzLXFIekVEQW5PbF9PWlRFZzVHMUtVZmJCWE51U1pGSGJMeEdsN0dzZnAydnhXX3NmSl9pNzUtSmVOWktJR2l4NTc5bm5J?oc=5)
+  - 3 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMikgFBVV95cUxORTBFZWFwVi1oQXpWeFRLZTU4QlI2ZFlvcFo5clpyRXFrcFMxTnZHZUVnQWFYZF8xOEpsM2dsT2h3bGstNVdhS0ZwX2J3SEl6bmpTc1k0R2J6M2N2enV1MEx5X2xtLXFwTkFqemdLVUluTlJSTXdHWmlUdU82VDFHSWF3YVhnbFBMLUx0SHZJeVhwUdIBlwFBVV95cUxPTzJfYlkwYTMtNXFJTkhPai00NWllV1FSRE9vQi1MNl9mSjRNV2tEUFVTRFdBSld3ZXJLdEhlRDRod2UyTk1udDVWenBrUXlZMGMzLXFIekVEQW5PbF9PWlRFZzVHMUtVZmJCWE51U1pGSGJMeEdsN0dzZnAydnhXX3NmSl9pNzUtSmVOWktJR2l4NTc5bm5J?oc=5)
 - **49** 🇺🇸 **Ford SUV recall** — Ford is recalling nearly 800,000 Bronco Sport and Escape SUVs due to a risk of carbon monoxide exhaust leaks.
   - Angle: Ford Recalls 800,000 SUVs Over Dangerous Carbon Monoxide Leak Risk · Show: documents
   - 14 outlets · first report 47 h ago · [news](https://news.google.com/rss/articles/CBMiigFBVV95cUxPQTFsaTF4cDNrREhNMnkyTmQ3RzJ2elRCTGwwUEZXU0dpVU1renM5X1VWZjc1X1dZQjBCRUVLWkpaSDVneEdUMWtLb0tPWWh0VXVrZWlUbUI0NzdXbmRMV09Dd0lfZFdUV1ViM1lLNDhyUlVIMVJER3pfdnlhckkxZ1lXa2hxaTBfbWc?oc=5)
@@ -98,7 +95,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 16 outlets · first report 10 h ago · [news](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQa09pbWtWN19XODgzTW5NaS1zRndMM0xDUlA3QkVtOV9kckZOU3owbVpvU3R4MFExcFJUczJPaVl6b2c4TVFTcjhlTHpkQUdZVTk3a056RTdRcllsSml1eGZLdnR3UGx3UWdObHVrN2tuYWhlNWFGdU9XdWpKbVplUXgtOVV2ZnNlOThTQlhIU2NJU2VKb3RnRDRsaHdWQXYwd3I4ZnlTd1lnY2oyN2hCZzc4TGdLX29YelVRZ0lxRzfSAccBQVVfeXFMT1FpSFZZYS1Da2g3MHBCT0t6X3hPcENQSWRyODlsX2ZoQzZzRzN3WFpkYTFJdVZuQ2FjcktJT2M1MWI2SktZTDdwOHdDd0g1Q1VVbnhBeWJGRk54LUo5YmYxOVc2eTBJQmlqWWxnVnBqc2dmNEpoT0QxUmV6UGZ2YVBQUVlUS3o4V1JCRDIxVHpWMFo2Q2Nia21rNl9fZEJsZy1HdDVza2R0dkw0RGo0NXJWaHpVeGdxd3NBWC1SbDBTZGNkZ3ZJSQ?oc=5)
 - **45** 🎥 **Mumbai-Pune Expressway crash** — A multi-vehicle crash in the Mumbai-Pune Expressway tunnel has left one woman dead and 15 others injured.
   - Angle: Deadly Multi-Vehicle Crash in Mumbai-Pune Expressway Tunnel · Show: crash aftermath
-  - 5 outlets · first report 12 h ago · [news](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQaXhfalZkY2RpLVo2MmFqWEI0NkhJZm9OTFVUYTN6ZzJwSS1DbjBfSURZUG1jU0pZSGNacEZHUDBiX0daSEZPTGt1UEZtbUxqelhNU2VGZjM0UWRrdGxMckNRS3lVb1dQN21JaUhEZGZ3dFVkMEU3ZGg2STZ4UDVVdVo5bDFTQ1B1aWZTb1dZR20wZzBOc1BVZnlHUjFnOVVfaWRRYjFoLTFQQQ?oc=5)
+  - 5 outlets · first report 13 h ago · [news](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQaXhfalZkY2RpLVo2MmFqWEI0NkhJZm9OTFVUYTN6ZzJwSS1DbjBfSURZUG1jU0pZSGNacEZHUDBiX0daSEZPTGt1UEZtbUxqelhNU2VGZjM0UWRrdGxMckNRS3lVb1dQN21JaUhEZGZ3dFVkMEU3ZGg2STZ4UDVVdVo5bDFTQ1B1aWZTb1dZR20wZzBOc1BVZnlHUjFnOVVfaWRRYjFoLTFQQQ?oc=5)
 - **43** 🎥 **Sangam Vihar bus crash** — New CCTV footage has emerged showing the moments before a fatal bus crash in Sangam Vihar.
   - Angle: New CCTV footage released in fatal Sangam Vihar bus crash · Show: CCTV of crash · Next: court hearing
   - 3 outlets · first report 46 h ago · [news](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPQzh0dHZIdW0xV0x6VUFlTzgzbk9KV28wRzZBc0VLeUpIdHNMSzlYZldqNE04SHZGX1U0UjlFaUdkR1hzVEJkMHF1TEZqZjRlZ2dLdVZ6N3JmamVlRUZ3RXAxUWVFOGRSWWpJa25xeVFvUXZvQUp1a0V2VndNa1VCZXhZOWlUR0FfWTVrTE13clZBVERsbHVoYjNZaFE4SE5hTEpvZkFic3g0VHM0c0NEVU4takl6Y3RZLWFsd1U2OFFBeU9WN2w1OXJ5ZWZhUGZ1WDBQdXZ1VVTSAd4BQVVfeXFMTVotRlVnOFIwVWhiWGdMNHQ2eUVOTVRPLTUtdWg1MkU5S1VUZFA5blpfMUpJWWR6RlgtbHdqWUlQR1RvdXpQZHphc3M2bUc2TXlBYlFLZlJ2MXhjcFZqdEs4ZkxYbU5WMGE2Zno4QmdxQVdoTFF4MnBCZnlfU0FBV3NUSm04a3NDOHBlQjdULXhZNDIyTUtlQkFsR0xZZEFxaGxHdFV1bmZ1VjFqNklaUC1oeklWWUZ5SER1V2FtWDV3eFhEdWFZX1ZXWjRIaVQ3dWZVc0w2ZEhrWEFzVTd3?oc=5)
@@ -107,4 +104,4 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 3 outlets · first report 31 h ago · [news](https://news.google.com/rss/articles/CBMivAFBVV95cUxPdGFEQzZtc3d0QUpfVy1rVVU2X3NGUnlQRjZjcWVNR2RwWmdmejRFVzR3UkI1b0djOEdaRDlvUzVfQlZoOFBrWEJ0YVg4WWs1LTNpd21GbnNnMlU3Z20wNmtVbzRtYkdXY3pMU2Z3azRyZ2hwTy1aTllSS0ZISXNCaHp6NDFIeUg5UWdQbHFRZjdkcW1HLWk0SHNQdnI5NjRhMjZaQ0FfTjVyaVZYVVFIQkJiVzNpMEY1NVhjTA?oc=5)
 - **41** 📹 **thai school bus fire sentencing** — Five people were jailed over false inspections before a Thai school bus fire killed 23.
   - Angle: Five Jailed Over Thai School Bus Fire That Killed 23 · Show: court and bus footage
-  - 2 outlets · first report 31 h ago · [news](https://news.google.com/rss/articles/CBMilgFBVV95cUxPZVp2anhCZHdDTkE0LTdMX3dqSWpwTTFEZ1JCTU81akt1bE9xajhkWDhfM016eUVBYUxhVGdQSkdEUGV5QkQ0VDg5c2JrQlZKZU5KZG1XYkYyX3RHV1JfRHRRekppX09WampDWlpoZHJqTWloZGtSRFo4M2pOc1EtTDNNbW1vMi1mUWNrWTd4RFFsOVlEX3c?oc=5)
+  - 2 outlets · first report 32 h ago · [news](https://news.google.com/rss/articles/CBMilgFBVV95cUxPZVp2anhCZHdDTkE0LTdMX3dqSWpwTTFEZ1JCTU81akt1bE9xajhkWDhfM016eUVBYUxhVGdQSkdEUGV5QkQ0VDg5c2JrQlZKZU5KZG1XYkYyX3RHV1JfRHRRekppX09WampDWlpoZHJqTWloZGtSRFo4M2pOc1EtTDNNbW1vMi1mUWNrWTd4RFFsOVlEX3c?oc=5)
