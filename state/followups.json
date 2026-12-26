@@ -3428,12 +3428,12 @@
   ],
   "first": "2026-12-24T22:17:58+00:00",
   "last_check": "2026-12-26T03:53:47+00:00",
-  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNYUF1S1hEVWIwZlM3UVhJcTBTdHJEd3N3X1E3RHpPXzFmYjZsLXBPTFBDSDh5X0d3ZjUzZ3NNU0VfQTVJOXNZY1owU1F6TUt2cnY0ZmNaQmN5enNjb0lpejdTQ3huMWFmRmdTUzNJRGgxRlJEWWQzNmVUZ1QtaXoxadIBhgFBVV95cUxPZW42YW5yR1h2SVRONExfdlV3cGo3VS1USTNBSE05LTBPQnFKVU5EUFR6NXdEMmtDcXpRU3dVeVk4SVRUV0tTUnJLeGgtWFl3aDNzSkZYenZoYlRMT1ZYMUQzS05GdGc2TWlTR01PTHgtdkFhZWFVSURoWXhfU1BZUUs4YS1oQQ?oc=5",
+  "link": "https://youtu.be/Zm89-83DDn4",
   "next": "State remediation measures",
   "next_date": "2027-01-10",
   "niche": "ENG",
-  "one_line": "California Governor Gavin Newsom declared a state of emergency over the toxic Los Angeles landfill eruption that displaced nearby families.",
-  "topic": "Chiquita Canyon Landfill emergency",
+  "one_line": "Governor Newsom declared a state of emergency for the Chiquita Canyon landfill crisis.",
+  "topic": "Chiquita Canyon landfill emergency",
   "waves": [
    {
     "at": "2026-12-26T03:53:47+00:00",
@@ -3475,6 +3475,28 @@
     "outlets": 1,
     "size": 3,
     "what": "The Los Angeles County Medical Examiner has officially identified the man fatally shot by CHP officers on the 10 Freeway."
+   }
+  ]
+ },
+ "christmas-2026-storm": {
+  "added": "2026-12-26T08:17:15+00:00",
+  "first": "2026-12-25T16:06:00+00:00",
+  "last_check": "2026-12-26T08:17:15+00:00",
+  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaGRJYUc0dVJFMFJYaWtQV1lGRVU1ckV6a2k4ZThoWVIzQ0hTT3YxMFFrY19CbG44aXpzQjFGbEpYWDRib2tGMzFsYi1FX1NPa25MN1FPVWl3MWR4elJqOUJiUk9pRG55aEkwZDUtQVBOdGE1OEdpaldBUU5ISVpZZUp6R096bkJMNVZ2djhTX2hiLVo4czJ6dEJEUTM0U1UtdGFR?oc=5",
+  "next": "Restoration of power and normalization of air travel",
+  "next_date": "2026-12-28",
+  "niche": "WEATHER",
+  "one_line": "A major Christmas storm has caused hundreds of flight cancellations and widespread power outages across the US.",
+  "topic": "US Christmas storm",
+  "waves": [
+   {
+    "at": "2026-12-26T08:17:15+00:00",
+    "headline": "US storms leave thousands without power and travel disrupted on Christmas Day",
+    "kind": "other",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA4WUxvdkR5YWswc1k1MlFTcjdzdk83eWwxNG9pRmRKRlNBcUE4Q2pvZ3A2NFhOUlJsckFtc0JoT3pxYzg2bjgybmRSX251Mm5NRk11b1I0NnJsNmM?oc=5",
+    "outlets": 8,
+    "size": 7,
+    "what": "The Christmas storm has left hundreds of thousands of Americans without power and caused widespread flight cancellations across the country."
    }
   ]
  },
@@ -3578,6 +3600,7 @@
  "christmas-noreaster-2026": {
   "added": "2026-12-26T04:23:06+00:00",
   "aka": [
+   "christmas-nor-easter-2026",
    "super-el-nino-noreaster"
   ],
   "first": "2026-12-25T19:59:06+00:00",
@@ -3633,6 +3656,16 @@
     "what": "The Christmas storm outbreak has resulted in at least one confirmed fatality and multiple injuries in Texas."
    }
   ]
+ },
+ "christmas-storm-travel-chaos": {
+  "added": "2026-12-26T08:17:15+00:00",
+  "first": "2026-12-25T09:56:00+00:00",
+  "last_check": "2026-12-26T08:17:15+00:00",
+  "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPYkNCT1FIeHY1WTJsazh0VVg4RGxXVnNmbzk0c29LTXZKTlVfVlJwZGZORXQ0YThPOFpuVTdMRkRtcDNWV09HUy1sRTBDRkZ4R0psRk9PWlNwSWEyWXlVeUdSQXRzMUowdklDUXdGTVFaSzV4NGQ2TFpiMDIxcWNJUnR6Q0ItZTUxR2stQlNsQkZsS0lLcW1TY2xqWDlmaFRPYUgwWHBldkMzNnRlX0UtX01OUHppUFd4TkE5YldFSFZWc3ZnNWNpb1dfSFhGNkNqa001c0FHaEVLWi05RjQ4YzlOS19aQQ?oc=5",
+  "niche": "WEATHER",
+  "one_line": "A winter storm has caused widespread flooding, power outages, and flight cancellations across the U.S.",
+  "topic": "Christmas storm travel",
+  "waves": []
  },
  "christmas-storm-us-travel-power": {
   "added": "2026-12-26T04:23:06+00:00",
@@ -4078,12 +4111,12 @@
   ],
   "first": "2026-12-23T02:05:11+00:00",
   "last_check": "2026-12-24T20:50:11+00:00",
-  "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTTFneW1OY00wb25uZVlsSXgyb2pWYm9fQWVqeEt1OEFQSWE0eEtjbnJ3Z0JKaHJ4Zld4VDdjV1FHaERoREtWckhSbm42WnJQN1dNeDNYNDdEZlJIQXFKUFpzRThKa3RkcWptTDNaRHpCTFFlMC1JZ3liZlBOVVExVU5XZksteFc5Sl9JSGlHc2RGTm9Hc09vaXVnQnZfbU5yYW5fT2dEUjNiaFI2WkN5UF9KaWNLTlNzWDZ6ZWthMGZEbDh3LWc?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcFRmZ2FSZ1pfczZENU9RSjVJX3hkX0ZzOVRQSG82Qzg1OXYzcldmUUlUU05SbTdnMUlOc3BrNGtmOFY2LWxKSnVYR0lScnRYVGhlcFFzelhmT1B6UXFCTUtVVVd1OThwRzFkWVRWWWlXYTc2UVBid003ZVhMeXUwMGtMV1F5aEJ4REloS3oyVFpZck10UEVRYm5TOFBYMUlvTl91SG1KaFpoVWNzb2pQQ29uLUh1Y2JPc2U0?oc=5",
   "next": "memorial service details",
   "next_date": "2027-01-05",
   "niche": "CELEB",
-  "one_line": "Hollywood icon Clint Eastwood has died at the age of 96, with officials confirming the cause of death.",
-  "topic": "Death of Clint Eastwood",
+  "one_line": "Hollywood legend Clint Eastwood has died at the age of 96.",
+  "topic": "Clint Eastwood death",
   "waves": [
    {
     "at": "2026-12-23T03:29:11+00:00",
@@ -9249,7 +9282,7 @@
   "next": "OSHA preliminary findings",
   "next_date": "2027-01-25",
   "niche": "ENG",
-  "one_line": "A warehouse collapse in Laredo buried 3 workers in seconds under collapsing walls.",
+  "one_line": "Three workers were buried in seconds after a warehouse collapsed in Laredo.",
   "topic": "Laredo warehouse collapse",
   "waves": [
    {
@@ -10446,12 +10479,12 @@
   ],
   "first": "2026-12-24T20:32:55+00:00",
   "last_check": "2026-12-25T21:52:43+00:00",
-  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQb2p6emxzR0tEd1BDaFZGVl9TNEZKQTlEWU1malhVTDZ6STJocU9YeUt1YzdkWV8wdzVMQkNMaFdLWk5GcjVibkhpUUJudFRrbmZhaUw1b3ZJRVFGTFNpMzhxMU1ZR1J5dEFZSTlrTjJTRnBoZ0N4LUtoTnE5VWpRcl91NUtjU29YUEE?oc=5",
-  "next": "Road clearance and geotechnical assessment",
+  "link": "https://youtu.be/6bg9xEH3t7U",
+  "next": "reopening",
   "next_date": "2026-12-28",
   "niche": "ROAD",
-  "one_line": "A massive landslide on Christmas Day forced an emergency full closure of the Pacific Coast Highway near Malibu.",
-  "topic": "Malibu PCH landslide closure",
+  "one_line": "A major landslide has forced the closure of the Pacific Coast Highway in Malibu.",
+  "topic": "Malibu PCH landslide",
   "waves": []
  },
  "manhattan-building-evacuation-buckling-beams": {
@@ -12141,6 +12174,16 @@
   "topic": "NORAD Santa tracker",
   "waves": []
  },
+ "noreaster-storm-watch": {
+  "added": "2026-12-26T08:17:15+00:00",
+  "first": "2026-12-25T21:23:18+00:00",
+  "last_check": "2026-12-26T08:17:15+00:00",
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQUlQd0hxMlo5cHFZT2laQkRMTmdHTUU5Q3czN09lOVZuOThhX0Uzam5ydERaTloxQmloNjJ4NklwVnhheVJPMzQ1ekJsbm13NnZoazNTVGxNdVZ2Nzd0V3dkeXhFT2VQV19sSVNaMDVNNHdYSzJsNUF3RVJQZVBVQ1JTWTJpS1ZhY2EzcDFaY2RuMUZQZEYzUk1uOERvTjNkamtuVA?oc=5",
+  "niche": "WEATHER",
+  "one_line": "A Nor'easter is expected to bring additional rain, strong winds, and coastal flooding to the Northeast.",
+  "topic": "Northeast Nor'easter",
+  "waves": []
+ },
  "northeast-christmas-storm-outages": {
   "added": "2026-12-25T21:23:32+00:00",
   "aka": [
@@ -13235,7 +13278,7 @@
  "our-laguardia-ac8646": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-03-22T00:00:00+00:00",
-  "last_check": "2026-12-26T01:47:00+00:00",
+  "last_check": "2026-12-26T08:17:15+00:00",
   "next": "Federal disciplinary hearings or further NTSB findings",
   "next_date": "2027-01-15",
   "niche": "FLIGHT",
@@ -13363,7 +13406,7 @@
  "our-learjet60-greenacres": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-11-01T00:00:00+00:00",
-  "last_check": "2026-12-26T01:47:00+00:00",
+  "last_check": "2026-12-26T08:17:15+00:00",
   "next": "NTSB preliminary investigation report",
   "next_date": "2027-01-10",
   "niche": "FLIGHT",
@@ -13480,7 +13523,7 @@
  "our-maine-silo": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-12-01T00:00:00+00:00",
-  "last_check": "2026-12-26T01:47:00+00:00",
+  "last_check": "2026-12-26T08:17:15+00:00",
   "niche": "ENG",
   "one_line": "sawdust silo explosion at Robbins Lumber, Searsmont, Maine, 3 dead; OSHA settlement terms and the State Fire Marshal final report still to come",
   "ours": true,
@@ -13490,7 +13533,7 @@
  "our-mh370": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2014-03-08T00:00:00+00:00",
-  "last_check": "2026-12-26T01:47:00+00:00",
+  "last_check": "2026-12-26T08:17:15+00:00",
   "niche": "FLIGHT",
   "one_line": "Malaysia Airlines MH370 new seabed search by Ocean Infinity",
   "ours": true,
@@ -13500,7 +13543,7 @@
  "our-new-orleans-riverboat": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-11-20T00:00:00+00:00",
-  "last_check": "2026-12-26T01:47:00+00:00",
+  "last_check": "2026-12-26T08:17:15+00:00",
   "niche": "BOAT",
   "one_line": "riverboat capsized in New Orleans, cofferdam and airbag salvage",
   "ours": true,
@@ -13510,7 +13553,7 @@
  "our-new-orleans-tanker": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-11-16T00:00:00+00:00",
-  "last_check": "2026-12-26T01:47:00+00:00",
+  "last_check": "2026-12-26T08:17:15+00:00",
   "next": "Release of preliminary NTSB accident report",
   "next_date": "2027-01-15",
   "niche": "BOAT",
@@ -13574,7 +13617,7 @@
    "spacex-starship-sonic-booms"
   ],
   "first": "2026-12-21T00:00:00+00:00",
-  "last_check": "2026-12-26T01:47:00+00:00",
+  "last_check": "2026-12-26T08:17:15+00:00",
   "next": "FAA flight data review and announcement of the next launch window",
   "next_date": "2027-01-15",
   "niche": "SPACE",
@@ -18604,7 +18647,8 @@
   "aka": [
    "us-defense-department-uap-footage-yellow-sea",
    "us-dod-releases-yellow-sea-uap-footage",
-   "us-military-uap-footage-yellow-sea"
+   "us-military-uap-footage-yellow-sea",
+   "yellow-sea-ufo-footage"
   ],
   "first": "2026-12-25T21:32:12+00:00",
   "last_check": "2026-12-26T03:19:38+00:00",
