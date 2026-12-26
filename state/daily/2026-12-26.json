@@ -326,6 +326,11 @@
    "conf": 85,
    "reason": "The report describes widespread civil unrest, sabotage, and arson targeting transport infrastructure, which is characteristic of internal armed conflict or political violence.",
    "title": "Sabotage in 8 districts: Buses, cars and ferry set on fire, roads blocked"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Fears of US military strike mount in Cuba"
   }
  ],
  "items": [
