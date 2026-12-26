@@ -20958,48 +20958,43 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-26T02:26:02+00:00",
+  "brk_at": "2026-12-26T05:11:58+00:00",
   "brk_score": 85,
   "checked_old": null,
   "eff": 65,
   "first_seen": "2026-12-24T23:07:01+00:00",
   "headlines": [
-   "South Korea Battles Oil Spill After Two Tankers Collide",
    "South Korea battles oil spill after two tankers collide off southwestern coast",
    "Tanker collision causes oil spill in South Korea",
    "South Korea battles oil spill after tanker collision",
    "Two tankers collide off South Korea’s southwest coast, spilling heavy fuel oil into the sea",
-   "Ship collision spills estimated 422 kiloliters of oil off South Korea"
+   "Ship collision spills estimated 422 kiloliters of oil off South Korea",
+   "Ship collision spills 422,000 liters of oil off South Korea"
   ],
   "hot": "seoul-ship-collision-spill",
-  "last_seen": "2026-12-26T02:26:02+00:00",
+  "last_seen": "2026-12-26T05:11:58+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZktIdnVycjY1bzNvSlhjYjBHazdqZ3hCcFhkY2tSVnhTemw5UTZrODdtNjFUd1hIZmJZMU5XYUEwdGVfYnBFOUd0WlRVS2w3dTNVckpER3p6UERpSFdfM1VzTi1aOFM4SUxicmRQcmhsZE56MUw2WFVzYy1DNVYxVtIBlAFBVV95cUxQQWRkNnFEWEU4aDFVZGo2Y1ZSSjNBaEZEblA0OVEwVEVBWm1pbzY3UnVTVmRhQmdBLTFYZnZuZndXRy0tcG9KczZmVUpsZGhHRUlQdV9yQVZ6aXpwUzNPWE5vU1lBTmMyTEV3NUNZX2hTMGJkTmNEcmVEc3BWVXpDWXZHTy03bFBWclJmYnlQdmV3Rlp4?oc=5",
-   "published": "2026-12-26T02:10:00+00:00",
-   "title": "Ship collision spills estimated 422 kiloliters of oil off South Korea"
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSEtIaFN4cGVyT21Qb0k0Y2FhaTFfOTkwZnFHcVR5WHdDVkYzeWszd0VmMkhQeVl3cE5xOHJWY1JQa3ZhR0YtejBMTW1WRGVmRXNUV0MwM2lyQUNJTGlkV0J3V1FOTjBkdmJtR1ZSdE0xZGJYakhFSTQ0czlmNU90QVB1UFFmRUE?oc=5",
+   "published": "2026-12-26T05:08:54+00:00",
+   "title": "Ship collision spills 422,000 liters of oil off South Korea"
   },
   "link": "https://www.marinelink.com/news/south-korea-battles-oil-spill-two-tankers-545350",
   "names": [],
   "one_line": "Two tankers collided off the coast of South Korea, resulting in an oil spill and containment efforts.",
   "recent": [
    {
-    "published": "2026-12-25T15:59:45+00:00",
-    "source": "The Peninsula Qatar",
-    "trade": false
-   },
-   {
     "published": "2026-12-25T18:45:00+00:00",
     "source": "Sharjah24",
     "trade": false
    },
    {
-    "published": "2026-12-25T16:42:34+00:00",
-    "source": "Social News XYZ",
+    "published": "2026-12-26T02:10:00+00:00",
+    "source": "Chosunbiz",
     "trade": false
    },
    {
-    "published": "2026-12-26T02:10:00+00:00",
-    "source": "Chosunbiz",
+    "published": "2026-12-26T05:08:54+00:00",
+    "source": "Latest news from Azerbaijan",
     "trade": false
    }
   ],
@@ -21021,7 +21016,8 @@
    "The Peninsula Qatar",
    "Sharjah24",
    "Social News XYZ",
-   "Chosunbiz"
+   "Chosunbiz",
+   "Latest news from Azerbaijan"
   ],
   "title": "South Korea Battles Oil Spill After Two Tankers Collide",
   "topic": "Ship collision oil spill",

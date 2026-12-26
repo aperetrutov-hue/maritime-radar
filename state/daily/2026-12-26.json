@@ -1,5 +1,5 @@
 {
- "ai_calls": 83,
+ "ai_calls": 84,
  "alerts": [],
  "blocked": [
   {
@@ -66,6 +66,16 @@
    "conf": 85,
    "reason": "Naval movements and potential military actions involving warships near Cuba.",
    "title": "US warship spotted off Cuba as fears mount over military action — report"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "US warship spotted off Cuba over Christmas amid potential military strike"
+  },
+  {
+   "conf": 90,
+   "reason": "Deployment of a US warship near Cuba amid heightened tensions and fears of a military strike.",
+   "title": "US warship spotted off Cuban coast as fears of strike grow"
   }
  ],
  "items": [
@@ -431,6 +441,13 @@
    "score": 60,
    "story": "jindo-tanker-collision",
    "title": "Oil spill off Jindo prompts tanker collision investigation",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "seoul-ship-collision-spill",
+   "title": "Ship collision spills 422,000 liters of oil off South Korea",
    "us": false
   }
  ],
