@@ -1,5 +1,5 @@
 {
- "ai_calls": 89,
+ "ai_calls": 90,
  "alerts": [],
  "blocked": [
   {
@@ -448,6 +448,20 @@
    "score": 75,
    "story": "seoul-ship-collision-spill",
    "title": "Ship collision spills 422,000 liters of oil off South Korea",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "jindo-tanker-collision",
+   "title": "422 Kiloliters of Bunker C Fuel Leaked in Jindo Vessel Collision; Coast Guard Book Captain and Mate",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "highway-accident",
+   "title": "Ganeshguri Road Accident: Rider Critical After Water Tanker Hits Two-Wheeler",
    "us": false
   }
  ],
