@@ -658,7 +658,7 @@
   "next": "investigation report",
   "next_date": "2027-01-25",
   "niche": "DISASTER",
-  "one_line": "A house in Albuquerque exploded following a car crash, drawing emergency responders to the scene.",
+  "one_line": "A house exploded in Albuquerque following a car crash, causing significant damage.",
   "topic": "Albuquerque house explosion",
   "waves": []
  },
@@ -1528,10 +1528,10 @@
  "asansol-coal-mine-explosion-death-toll-42-2": {
   "added": "2026-12-18T11:38:59+00:00",
   "first": "2026-12-17T17:13:01+00:00",
-  "last_check": "2026-12-23T13:44:00+00:00",
+  "last_check": "2026-12-26T14:08:01+00:00",
   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUkZHaVZjY01pUS1Wbi13aHJ4aGRzM3FHR1VEMkY3UnJ6YTc5X0VidkZacENzZ3dDaVZ5ZU9FMUNpdUhwZTFCNzlLMTZDUlRPTW0ySU5ZemRpS0NCV3N4S08tMnF3LUhINEQ3V2V4NmNVV3ZyVW5HMWJmcHB0SXNzQVRvSUlWSWNDdVd3SnN0MmtmcTg1NHEtWWVWd2RwSEtidDRqVGRn?oc=5",
-  "next": "Official investigation report",
-  "next_date": "2027-01-18",
+  "next": "Completion of the official safety investigation report",
+  "next_date": "2027-01-15",
   "niche": "ENG",
   "one_line": "The death toll at the explosion-hit coal mine in eastern India climbed to 42 amid ongoing recovery efforts.",
   "topic": "Asansol coal mine explosion death toll 42",
@@ -1564,6 +1564,15 @@
     "outlets": 6,
     "size": 8,
     "what": "Police arrested additional suspects for destroying CCTV footage and evidence related to the deadly Asansol coal mine explosion."
+   },
+   {
+    "at": "2026-12-26T14:08:01+00:00",
+    "headline": "Amid Chinakuri din, House panel flags shortage in mine safety staff",
+    "kind": "arrest",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWWhWWmpCMHZUbEE5YmxTYk1nd2ZhN2k1YXk5TUd4MFp3VlNFeFQ4WFR2VjBxVVVlalNMMHVqMnFqQV9iMGNOTXl2R1A1eXctbDhpaldGUWJLSDZaOW9EbEpTYk9Va0dvU29GNC1xVnpuSFZhVEFfMTVvQWNjRWhleHFWQV84SWV1Y3lJcE9IWVJYbDhNUFFCOUdxcWE0M3RHZG53NTNjQU9maDd0T09qUFltb0tqbTRhSHBmNFlCSVdHRVJ0anRYSHdR0gHQAUFVX3lxTE9tdkZIb09MYmtOSXlPNjBITWVTT3lTRFF3cHZ0WV9uR1BOeGcySlFibW9oWWhFZ05oNGdRbXZ5X0E0MlF5cDJpTFpKQXg5aXVRSUMtSDAzalFjMk4xdWpZVFo4VnBiNktEcDduRkF0M0JDbG1SdEJyZV83Tl9TeWg2YklveTVUNFlrTlRKVXNjV3FwN214LVplTnpRRDhnYlhlcHZjSmpKX193MTVGVnFxVF9SM3dFT043YTRtclI1amtKLV9NeVRsaGdTMExFZnU?oc=5",
+    "outlets": 2,
+    "size": 6,
+    "what": "Indian police have arrested two additional individuals in connection with the fatal coal mine explosion."
    }
   ]
  },
@@ -3468,11 +3477,11 @@
   ],
   "first": "2026-12-24T22:17:58+00:00",
   "last_check": "2026-12-26T03:53:47+00:00",
-  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNYUF1S1hEVWIwZlM3UVhJcTBTdHJEd3N3X1E3RHpPXzFmYjZsLXBPTFBDSDh5X0d3ZjUzZ3NNU0VfQTVJOXNZY1owU1F6TUt2cnY0ZmNaQmN5enNjb0lpejdTQ3huMWFmRmdTUzNJRGgxRlJEWWQzNmVUZ1QtaXoxadIBhgFBVV95cUxPZW42YW5yR1h2SVRONExfdlV3cGo3VS1USTNBSE05LTBPQnFKVU5EUFR6NXdEMmtDcXpRU3dVeVk4SVRUV0tTUnJLeGgtWFl3aDNzSkZYenZoYlRMT1ZYMUQzS05GdGc2TWlTR01PTHgtdkFhZWFVSURoWXhfU1BZUUs4YS1oQQ?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZHFFNUZMVWlSdkkxbDJqV2VhSUFNM01KN0hPamgtV3ZIdHNRVWF5UnFLOEx1V3RhWWthTnBjdF9DV2ROUkNwQVZMbDUyZmZ5RE14MlJrQm42QkVkSUZobDZMc1AzOU9qUGZUaWE0bjNHbV9KckZxQjc3NkxHTVZIOHIxOGhuaWpIamJyeU5OSWpfQWc?oc=5",
   "next": "containment plan release",
   "next_date": "2027-01-05",
   "niche": "ENG",
-  "one_line": "Governor Newsom declared a state of emergency at the Chiquita Canyon landfill in Los Angeles due to a toxic eruption that forced families from their homes.",
+  "one_line": "California Governor Gavin Newsom declared a state of emergency at the Chiquita Canyon Landfill due to toxic eruptions.",
   "topic": "Chiquita Canyon landfill emergency",
   "waves": [
    {
@@ -4584,7 +4593,7 @@
  "cybertruck-shooting-shield": {
   "added": "2026-12-17T02:15:04+00:00",
   "first": "2026-12-16T20:28:07+00:00",
-  "last_check": "2026-12-23T13:44:00+00:00",
+  "last_check": "2026-12-26T14:08:01+00:00",
   "link": "https://youtu.be/wIyX6p0ySO8",
   "next": "suspect arrest",
   "next_date": "",
@@ -5509,7 +5518,7 @@
  "father-child-train-incident": {
   "added": "2026-12-14T12:26:05+00:00",
   "first": "2026-12-13T15:57:00+00:00",
-  "last_check": "2026-12-23T13:44:00+00:00",
+  "last_check": "2026-12-26T14:08:01+00:00",
   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPa0hyZkpxNjE3WklkQlgxUEVVTDZPZUxkM3dVbHBocEFoLThSaDhIRWlnNURndXp4Tm9MSnB5cFNJaWVTcXBaUjN5LXRpa29nWVF1OVAxOUNWQ24yQlg4dUlZRzhIU0VPb1lmcW41UFQzSFRhbkpDUkVnU185Qnc3azRmWmVXZ3RKUVhnSDRaNGJmYVdBOTRZY2VnLVRvTlpGQVJvaHFLRWZRR2RHNV8yQ20weG8zZk5XN0w3RzRZSGtSeE9vRTdZdG42OA?oc=5",
   "next": "police investigation findings",
   "next_date": "2026-12-21",
@@ -6709,7 +6718,7 @@
  "florida-learjet-crash-weather-turn": {
   "added": "2026-12-18T11:38:59+00:00",
   "first": "2026-12-17T12:59:02+00:00",
-  "last_check": "2026-12-23T13:44:00+00:00",
+  "last_check": "2026-12-26T14:08:01+00:00",
   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPNS04ekF4MF9zU1J4T2lFMFBsb0g2OUtSQ2Mwb21kWTZOaVNscWM0aGdqOVYwWDRWdFNmRXVJb1VfaDhRWmhDR2JCM1pCbXBYSGZuaVpwOW9DNlpiYnZMQ005dThSUUJKZzlYQkt5dVp2M1lCN3I5cm9tZ00tNXRQdXAxZ1FXbUNsRFhsZzctS2IwNFRoUWFyekN4UGIxZklVRW5Sa3NoelV0ZVJ4U2luUmloaWJpU0xkODFCZ25DNUxMSTFMUGxTaGUzWV9BUGdsZWhJWkx5NE5BZXVVaENZQUI3cjc3Z0lISkcwWDg1X3RocHhHOXNz0gH3AUFVX3lxTE81LTh6QXgwX3NTUnhPaUUwUGxvSDY5S1JDYzBvbWRZNk5pU2xxYzRoZ2o5VjBYNFZ0U2ZFdUlvVV9oOFFaaENHYkIzWkJtcFhIZm5pWnA5b0M2WmJidkxDTTl1OFJRQkpnOVhCS3l1WnYzWUI3cjlyb21nTS01dFB1cDFnUVdtQ2xEWGxnNy1LYjA0VGhRYXJ6Q3hQYjFmSVVFblJrc2h6VXRlUnhTaW5SaWhpYmlTTGQ4MUJnbkM1TExJMUxQbFNoZTNZX0FQZ2xlaElaTHk0TkFldVVoQ1lBQjdyNzdnSUhKRzBYODVfdGhweEc5c3M?oc=5",
   "next": "NTSB preliminary report",
   "next_date": "2027-01-18",
@@ -10385,7 +10394,7 @@
  "lyondellbasell-channelview-fire": {
   "added": "2026-12-17T09:40:35+00:00",
   "first": "2026-12-16T19:05:55+00:00",
-  "last_check": "2026-12-23T13:44:00+00:00",
+  "last_check": "2026-12-26T14:08:01+00:00",
   "link": "https://youtu.be/-sd0I9EuBdE",
   "next": "official cause investigation report",
   "next_date": "2027-01-17",
@@ -10637,11 +10646,11 @@
   ],
   "first": "2026-12-24T20:32:55+00:00",
   "last_check": "2026-12-25T21:52:43+00:00",
-  "link": "https://youtu.be/6bg9xEH3t7U",
-  "next": "Road reopening",
+  "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE16aUtKZGFHUDFjR1FKUzhHTGFJdHBlZll0azdpb0I5UVJnY3ptc0owU3l0aW1zNEZKcEZHU2FXR1NtbzgtMV9MNGJLUjVmWHB5eWhQUW0weXBTdWpQNl94LTBBeXJQQdIBa0FVX3lxTE1Rbll1ekRUNU8zSE5PTlNBcFNocXVMd0dBcFhkb01VZFQzY0F6dnNTby1oRktZNVNkam8wc0V2a1BNOERId0ZCbFNGdkhvNUtPNlpiTnpSZ0M3TEh2UVhWRHNDV2lWeklneW9z?oc=5",
+  "next": "reopening of PCH",
   "next_date": "2026-12-28",
   "niche": "ROAD",
-  "one_line": "A significant landslide has forced the closure of the Pacific Coast Highway at the Los Angeles and Ventura county line.",
+  "one_line": "A massive landslide has shut down the Pacific Coast Highway near Malibu in both directions.",
   "topic": "Malibu PCH landslide",
   "waves": []
  },
@@ -12095,7 +12104,7 @@
  "nc12-state-of-emergency": {
   "added": "2026-12-15T18:45:54+00:00",
   "first": "2026-12-14T18:48:08+00:00",
-  "last_check": "2026-12-23T13:44:00+00:00",
+  "last_check": "2026-12-26T14:08:01+00:00",
   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONGZwajZndmJyMzZDSmxiemRCbTMzNV9TNFZDRm84UlJyT05BanotajNNcS1QWjVsN0RnUmp1eFQwejVkMHY4TmR1a09MRXpQOEFoeDFEbUNSdG8tanZ0NU1pMHllc1hlcUxRWGNjekZ5SHVEdG1qSGlBYkg0aW1nZTJKbEx1b0lUQnV3dkxTUGRZY1VrMV9kZXdrUHAwRWdzbkEzdWlQSzNtWkcyV195REJySjlnQ0RtbzBJZW1n?oc=5",
   "next": "FEMA damage assessment and federal disaster declaration decision",
   "next_date": "2026-12-22",
@@ -13239,7 +13248,7 @@
  "our-flagler-biplane": {
   "added": "2026-12-18T16:25:32+00:00",
   "first": "2026-12-01T00:00:00+00:00",
-  "last_check": "2026-12-26T07:48:02+00:00",
+  "last_check": "2026-12-26T14:08:01+00:00",
   "niche": "FLIGHT",
   "one_line": "biplane crashed upside down in the surf at Flagler Beach, Florida",
   "ours": true,
@@ -13413,7 +13422,7 @@
  "our-jfk-el-al-crj": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-12-15T00:00:00+00:00",
-  "last_check": "2026-12-26T07:48:02+00:00",
+  "last_check": "2026-12-26T14:08:01+00:00",
   "niche": "FLIGHT",
   "one_line": "towed El Al 787 struck a Delta Connection CRJ-900 at JFK",
   "ours": true,
@@ -13423,7 +13432,7 @@
  "our-key-bridge-dali": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2024-03-26T00:00:00+00:00",
-  "last_check": "2026-12-26T07:48:02+00:00",
+  "last_check": "2026-12-26T14:08:01+00:00",
   "next": "Court proceedings and settlement disbursement updates",
   "next_date": "2027-01-15",
   "niche": "BOAT",
@@ -14502,8 +14511,8 @@
   "first": "2026-12-22T07:55:55+00:00",
   "last_check": "2026-12-26T13:38:46+00:00",
   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE53R21SNEVYTU8wbm01UzZ4TkM4eXl4RGQ0U3ZHYkhCV0xPSjA0YllhMXBRbmZaX0xBRmNSMGl2MGNtaVJjaG1TU3Y2akJISmV1dWViV2hnN2t5MWh1TUV2NUExOUpDbDNJRTZrNVFqQTJKZktEaXRMci1EcVRYM0E?oc=5",
-  "next": "Completion of search and rescue operations for the remaining missing persons",
-  "next_date": "2026-12-30",
+  "next": "search and rescue update",
+  "next_date": "2026-12-26",
   "niche": "DISASTER",
   "one_line": "The death toll from a massive landslide in southern Peru has risen to 64, with 60 people still missing.",
   "topic": "Peru landslide disaster",
@@ -18319,6 +18328,16 @@
   "topic": "The Plaza NYC close renovations",
   "waves": []
  },
+ "toddler-found-alive-christmas": {
+  "added": "2026-12-26T14:08:01+00:00",
+  "first": "2026-12-25T15:55:28+00:00",
+  "last_check": "2026-12-26T14:08:01+00:00",
+  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZzRUUV9LNDBGVXZrYVA3M204RURRRFlzZXkzTDUwY3VPM096bFVyT3IyOGl6WjI3XzJ4SUVIckhVVWxWZk5FWldweFAxTFd4TGhKMzRzS2FLZ0xCbnBzOWdpYjFjZDJSOXlYaFdmRGVLNGZWSWhKbW90SzdQMGFNdDVHRnhPeXlJSzVrbnJOa1pWbDJINkwyWmhndzNSM2FmU3kxUFRpb2tkOVJUZTB2Z1dSanh1NHJ0ZUVMVVBiS3A?oc=5",
+  "niche": "SURVIVAL",
+  "one_line": "A missing three-year-old girl was found alive on Christmas Eve after surviving two nights in the rain.",
+  "topic": "Missing toddler found alive",
+  "waves": []
+ },
  "tpusa-americafest-2026-live": {
   "added": "2026-12-20T04:10:24+00:00",
   "aka": [
@@ -18807,12 +18826,12 @@
   "added": "2026-12-22T12:10:33+00:00",
   "first": "2026-12-22T12:00:00+00:00",
   "last_check": "2026-12-25T22:21:50+00:00",
-  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTWdSY29ZUzZ1MU1INTBMYkttc2tlUTFIcVJ1c1ZfUS1sa196TEk5bU10SXZqVGIxeHp5RU40djVLeEtnc2o0T3hndGRxeFhXRjd2OHF2UE1JLWR1bFRPUEx6VlQ5d0t5bUNIcjhlVDF2SzJIbU1EdkhGVVREMkJLV0JieTVUUmJDT0pfVG9rZGYza2JyelE?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNXJUWVlJOFVDdWtrcGZrUzBBYlRkTHNYZlRnYWV1TmJzRVl5MXZkazVidURfSFVqT2FpbkFkN3FiLV9zaGk0YzZ0anV0ZXBqR0U5aG5oc3ZMVl9jZ2JrLXhOSloxeloxRncyVG9oR1QwSnJHeG05TWZuejZhbFl0N2RmYjVWM2F4czc3RUc1VjgzbHhacHFsYXhMVzhMU2MtMFpDNld6eE4wZlNxQkhqVk10NHk?oc=5",
   "next": "Flight schedule restoration update",
   "next_date": "2026-12-27",
   "niche": "WEATHER",
-  "one_line": "Severe winter storm disrupts US holiday travel and leaves hundreds of thousands without power.",
-  "topic": "US Christmas winter storm travel disruption",
+  "one_line": "A powerful winter storm caused widespread power outages and travel disruptions across the US on Christmas Day.",
+  "topic": "US Christmas winter storm",
   "waves": []
  },
  "us-christmas-winter-storm-2026": {

@@ -1,4 +1,4 @@
-# News board — Sat 26 Dec 15:38 Vilnius
+# News board — Sat 26 Dec 16:08 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -21,6 +21,6 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **72** 🇺🇸 🎥 **US DoD releases UAP footage Yellow Sea** — The U.S. Defense Department released video footage of a star-shaped UAP anomaly over the Yellow Sea near the Korean Peninsula.
   - Angle: U.S. Defense Department Releases Video of 'Hexagonal Star-Shaped' Anomaly Over Yellow Sea · Show: UAP anomaly video footage · Next: congressional briefing
   - 3 outlets · first report 16 h ago · [news](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBaQ3VGbGI4WmpUQ2FHWk9jQ0s5eU1iMzNaY3lLQlJBLVBLVVFPa3JZWlhxMmFVM2Y1NTdxYWFYdFF2cjBDQV9DdnFTYWxKTHJ4anc?oc=5)
-- **70** 🎥 **Yellow Sea UAP** — The U.S. Department of Defense has released footage of a hexagonal, star-shaped object moving at 772 km/h over the Yellow Sea.
-  - Angle: Pentagon Releases Footage of 'Star-Shaped' UFO Over Yellow Sea · Show: UAP footage
-  - 5 outlets · first report 16 h ago · [news](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSzNfcmVBT2RZTkR6ZmtrcXQ2c213aWh4Q2JWUHl1ek9xZnVRT0p3eGYta0RZM3BVMWxVWEdwOFFCMVJhcUxVSlNmdnFLSU5WNnNIYktwTTJybTFCbndtSTlmMTlPRG1SNXdQUnhEa2ZRcnRrajFjck1lQ21xdjRSUFNaU21uS2hQLVUzb19OYl9ZeWZFZzU1bUxoNjg1S0JMQzNjZDlMblhPQQ?oc=5)
+- **70** 🎥 **Yellow Sea UFO anomaly** — The U.S. Department of Defense released infrared footage of a hexagonal star-shaped object moving at 772 km/h over the Yellow Sea.
+  - Angle: Pentagon releases infrared footage of star-shaped UFO over Yellow Sea · Show: infrared UAP footage
+  - 5 outlets · first report 16 h ago · [news](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5XRVoteFZSZkc2YnJmTWJiNklnUXVqWEQ0MmFDSFNFalJhUUhjb2g0TU90UjI0RzJjcGs2MjNKeVpvQURwOElUcXdSSFI4bjEzQ19CeWdUMG9TX2JfUy1YRk1uTm1Zdw?oc=5)
