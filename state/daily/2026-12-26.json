@@ -1,5 +1,5 @@
 {
- "ai_calls": 191,
+ "ai_calls": 196,
  "alerts": [],
  "blocked": [
   {
@@ -1175,6 +1175,34 @@
    "score": 25,
    "story": "kelleys-island-ferry-winter",
    "title": "What Happens To Kelleys Island When The Ferries Stop For Winter",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "local-medical-emergency",
+   "title": "80-year-old woman shows stroke symptoms in Hanover, Hanover MA",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "hms-victory-recovery",
+   "title": "Did HMS Victory sink with £1.1bn in gold? Britain will take a look",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "aviation-accident-report",
+   "title": "Glaciers release plane wreckage kilometres from the crash site — and no rule covers recovery",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 40,
+   "story": "chicago-yacht-sinking",
+   "title": "A 74-foot yacht that a Chicago man bought for scrap value and spent five years turning into a home now sits half-sunk in a canal off the Chicago River, and after two other wrecks nearby were cut up and hauled out, the city's aquarium wants to talk about his",
    "us": true
   }
  ],

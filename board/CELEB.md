@@ -1,4 +1,4 @@
-# News board — Sat 26 Dec 16:08 Vilnius
+# News board — Sat 26 Dec 16:37 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -14,7 +14,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 4 outlets · first report 31 h ago · [news](https://news.google.com/rss/articles/CBMitwFBVV95cUxQZU1kb3ZFbUZEWVR4ZnBRUFIwWDQ5VEpqUlJ4RUFQTVRoaG1Ta2FyYzZ2ckhET1FXRnlvd1dYaUhLc0FxMnNveEJLM3ZLTXYwdFZaWGExeFBHbDZHTzZ6MUp3NUplTkw4NmJOOFlheHhCc1EtZl81M0toa2l3ZDBYZkM3dkJiWnV2SVRGN0w0UDVjakszN1d6MlBIdWpKaW9ZSWx3VzBQZi1QYkJJN1ZsbHFBcy13bjQ?oc=5)
 - **67** 🇺🇸 **Ted Grossman death** — Ted Grossman, known for his roles in Jaws and as a stuntman in Indiana Jones, has died at age 95.
   - Angle: Jaws actor and Indiana Jones stuntman Ted Grossman dies at 95 · Show: photos · Next: Memorial service announcements
-  - 41 outlets · first report 18 h ago · [news](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1QbzJzSUdaWFFHbzZiRVNWQVYtcW1pRW5NN2Z3N1hDa3hrMXE5dWl1Y19RYkJZVzJCMVZ4ZTQzMHM5MldBeGpMY3dFNUtrUVlfZV9lajdkTnlYdTlCRVE?oc=5)
+  - 41 outlets · first report 19 h ago · [news](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1QbzJzSUdaWFFHbzZiRVNWQVYtcW1pRW5NN2Z3N1hDa3hrMXE5dWl1Y19RYkJZVzJCMVZ4ZTQzMHM5MldBeGpMY3dFNUtrUVlfZV9lajdkTnlYdTlCRVE?oc=5)
 - **61** 🇺🇸 **Jeff Headlee death** — Mountain Monsters researcher Jeff Headlee has died at age 69 following health struggles.
   - Angle: Mountain Monsters star Jeff Headlee dies at 69 · Show: photos · Next: tribute specials
   - 14 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMijwFBVV95cUxOZ0U5T2JJNkZtcE1oU2VpbVN4Qjl3Z0RfU21heDhtcm03cWdTY1R0WnVHay14MC1EU21lWlBKbERQY0luRGNGMXRwUVNwS2ZiSk94cWc3VDY5b0NCVTQyeFROUlhROUdXdXUzLUFqbGJOSlFlRnpMUU1LellHQ01leTdlc1g5RFJGaVBHZk9oRQ?oc=5)
@@ -29,13 +29,10 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 9 outlets · first report 39 h ago · [news](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbVZFMjJrVEUwWkczdUNvbkdoMG5WLTU0eTBqVXA4RkE3WFZ0TmVPendQT3VlWVZBLTJibFpEdERWV09qQUFhRlU2WUUxSzUyVXNfa21WODd5RkF4bHg2ZWZNb2dEMmdINFVJUlQtbTQ3OXB3SHA4azV3WWlBWFVPSXlSTkk2bU9taXZpTWNDUjRrYjI2RWJtZkdLcG05MUhoT05TaXppTklRcldKUVQ4VXY4QlZMdE1s?oc=5)
 - **49** 🇺🇸 **Ted Grossman death** — Actor and stuntman Ted Grossman, known for his work in Jaws and Indiana Jones, has died at age 95.
   - Angle: Jaws and Indiana Jones Actor Ted Grossman Dies at 95 · Show: photos
-  - 11 outlets · first report 17 h ago · [news](https://news.google.com/rss/articles/CBMioAFBVV95cUxOR1hxQWdNRnlfZUJ4TTNRMzdQelVENUt1T0ZBdXM0NWcxVTVrS29Tbzk3enlreW9YSHFuWmZGUGlkaGpLM0NNcHdtdVktWFppMkpDaEJXekZLTnR1ellXWFZ5Y3prNTUyN1ZPNy0xd1k1UVBnUEhPQXEyZ3JISHJ5YkJFTlBQUTkyeVpyVDFzVlFQNmhEV09ZbHlBal9IaDVB?oc=5)
+  - 11 outlets · first report 18 h ago · [news](https://news.google.com/rss/articles/CBMioAFBVV95cUxOR1hxQWdNRnlfZUJ4TTNRMzdQelVENUt1T0ZBdXM0NWcxVTVrS29Tbzk3enlreW9YSHFuWmZGUGlkaGpLM0NNcHdtdVktWFppMkpDaEJXekZLTnR1ellXWFZ5Y3prNTUyN1ZPNy0xd1k1UVBnUEhPQXEyZ3JISHJ5YkJFTlBQUTkyeVpyVDFzVlFQNmhEV09ZbHlBal9IaDVB?oc=5)
 - **47** **Enhanced Games track star death** — An Olympic track star who recently joined the controversial Enhanced Games tragically passed away at age 28.
   - Angle: Olympic Track Star Who Joined Enhanced Games Tragically Dies at 28 · Show: athlete archive photos
   - 4 outlets · first report 16 h ago · [news](https://news.google.com/rss/articles/CBMisAFBVV95cUxQSHNKMDI1M0N3MWJXbUlmekJPTjBZNWtyV05xTGtwRzFIRktfX0JxdGdwYWI5Y0hWQlpMS0hqZlJPb0FubWZ5a2NFdGt6NVBJQlRSSGgtTXg5X1ZLdmlHN0Y0VDNiTjFELVFQSTU1cGVKSWUtc1dMQ0xfTzlCbjdSU2IyYnpBUy15QzV4eWh5RVdiOHZqUE1iN29RQWd1M2x1TnlqTnVzZVVDQk1WMHNZUA?oc=5)
-- **45** 🇺🇸 **Dixie Gerken death** — Influencer Roxanne Lloyd Gerken announced the death of her 11-year-old daughter, Dixie, following a cancer battle.
-  - Angle: Influencer Roxanne Lloyd Gerken mourns 11-year-old daughter Dixie · Show: photos of Dixie Gerken
-  - 3 outlets · first report 41 h ago · [news](https://news.google.com/rss/articles/CBMivAFBVV95cUxQUlVBOGo0UTZLdXJUZ2hzYXpVWTdKR0NPcXA0RDFZeE1WbTZReDlCRGhTejBzZ3EtM2p0eFMtVjluUHMyTjE2UUNBNHo1dnIzVEFKeFowcWtmRXJoUmNkdExwaHN3QzNsVmlwTHUwR09pT29EY0NmeTduVnZCMEZ2TExZMUNJNWt6VHZtVS1wNUNqYVBhQm83VUx3QVhVQlcza2hzekVMbzN2OUM0dXpUbEZrZUM4d3dwcnlIaA?oc=5)
 - **45** 🇺🇸 **Keke Wyatt son death** — R&B star Keke Wyatt announced the death of her 4-year-old son, Ke'Zyah, on Christmas Eve.
   - Angle: Keke Wyatt's 4-year-old son dies on Christmas Eve · Show: photos of family
   - 9 outlets · first report 39 h ago · [news](https://news.google.com/rss/articles/CBMihwFBVV95cUxNZDFXR2xpSEwydWVJbWpTbmtqZlN2eEhQbGNJUWdWSDFGU05SbVVaSFVIckNCYVMyZUQwcjNZU2ZNS3VGSWUwdV8xbWNsQnRtOWZPdktHOHhhM1p1SzlQbjRtelByVmlCc3U3RWVDWGFpT2RVc2REdzhud19xMF9ENmJfZTJSU28?oc=5)
@@ -48,3 +45,6 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **43** 🇺🇸 **Jeff Headlee death** — Mountain Monsters reality star Jeff Headlee has passed away at age 69.
   - Angle: Mountain Monsters Star Jeff Headlee Dies at 69 · Show: photos
   - 9 outlets · first report 22 h ago · [news](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1NalFvbnk4di16TVM2T1BlUTFLYVFRTUgxMGZ5cXRzU0lqUjQ3Q3d6ZXAwUXdCVEd3VFFkaldBMXB3ajNjMEdtR01TWHY4ekpOSXlrcWJqZGN5M3hVb0E?oc=5)
+- **41** 🇺🇸 **Dixie Gerken death** — Influencer Roxanne Lloyd Gerken announced the death of her 11-year-old daughter, Dixie, following a cancer battle.
+  - Angle: Influencer Roxanne Lloyd Gerken mourns 11-year-old daughter Dixie · Show: photos of Dixie Gerken
+  - 3 outlets · first report 42 h ago · [news](https://news.google.com/rss/articles/CBMivAFBVV95cUxQUlVBOGo0UTZLdXJUZ2hzYXpVWTdKR0NPcXA0RDFZeE1WbTZReDlCRGhTejBzZ3EtM2p0eFMtVjluUHMyTjE2UUNBNHo1dnIzVEFKeFowcWtmRXJoUmNkdExwaHN3QzNsVmlwTHUwR09pT29EY0NmeTduVnZCMEZ2TExZMUNJNWt6VHZtVS1wNUNqYVBhQm83VUx3QVhVQlcza2hzekVMbzN2OUM0dXpUbEZrZUM4d3dwcnlIaA?oc=5)

@@ -3477,12 +3477,12 @@
   ],
   "first": "2026-12-24T22:17:58+00:00",
   "last_check": "2026-12-26T03:53:47+00:00",
-  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZHFFNUZMVWlSdkkxbDJqV2VhSUFNM01KN0hPamgtV3ZIdHNRVWF5UnFLOEx1V3RhWWthTnBjdF9DV2ROUkNwQVZMbDUyZmZ5RE14MlJrQm42QkVkSUZobDZMc1AzOU9qUGZUaWE0bjNHbV9KckZxQjc3NkxHTVZIOHIxOGhuaWpIamJyeU5OSWpfQWc?oc=5",
-  "next": "containment plan release",
+  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNYUF1S1hEVWIwZlM3UVhJcTBTdHJEd3N3X1E3RHpPXzFmYjZsLXBPTFBDSDh5X0d3ZjUzZ3NNU0VfQTVJOXNZY1owU1F6TUt2cnY0ZmNaQmN5enNjb0lpejdTQ3huMWFmRmdTUzNJRGgxRlJEWWQzNmVUZ1QtaXoxadIBhgFBVV95cUxPZW42YW5yR1h2SVRONExfdlV3cGo3VS1USTNBSE05LTBPQnFKVU5EUFR6NXdEMmtDcXpRU3dVeVk4SVRUV0tTUnJLeGgtWFl3aDNzSkZYenZoYlRMT1ZYMUQzS05GdGc2TWlTR01PTHgtdkFhZWFVSURoWXhfU1BZUUs4YS1oQQ?oc=5",
+  "next": "remediation progress report",
   "next_date": "2027-01-05",
   "niche": "ENG",
-  "one_line": "California Governor Gavin Newsom declared a state of emergency at the Chiquita Canyon Landfill due to toxic eruptions.",
-  "topic": "Chiquita Canyon landfill emergency",
+  "one_line": "Governor Newsom declared a state of emergency over a toxic eruption at the Chiquita Canyon Landfill in Los Angeles.",
+  "topic": "Chiquita Canyon Landfill crisis",
   "waves": [
    {
     "at": "2026-12-26T03:53:47+00:00",
@@ -10646,11 +10646,11 @@
   ],
   "first": "2026-12-24T20:32:55+00:00",
   "last_check": "2026-12-25T21:52:43+00:00",
-  "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE16aUtKZGFHUDFjR1FKUzhHTGFJdHBlZll0azdpb0I5UVJnY3ptc0owU3l0aW1zNEZKcEZHU2FXR1NtbzgtMV9MNGJLUjVmWHB5eWhQUW0weXBTdWpQNl94LTBBeXJQQdIBa0FVX3lxTE1Rbll1ekRUNU8zSE5PTlNBcFNocXVMd0dBcFhkb01VZFQzY0F6dnNTby1oRktZNVNkam8wc0V2a1BNOERId0ZCbFNGdkhvNUtPNlpiTnpSZ0M3TEh2UVhWRHNDV2lWeklneW9z?oc=5",
-  "next": "reopening of PCH",
+  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQb2p6emxzR0tEd1BDaFZGVl9TNEZKQTlEWU1malhVTDZ6STJocU9YeUt1YzdkWV8wdzVMQkNMaFdLWk5GcjVibkhpUUJudFRrbmZhaUw1b3ZJRVFGTFNpMzhxMU1ZR1J5dEFZSTlrTjJTRnBoZ0N4LUtoTnE5VWpRcl91NUtjU29YUEE?oc=5",
+  "next": "highway reopening",
   "next_date": "2026-12-28",
   "niche": "ROAD",
-  "one_line": "A massive landslide has shut down the Pacific Coast Highway near Malibu in both directions.",
+  "one_line": "A massive landslide on Christmas Day forced the indefinite closure of the Pacific Coast Highway near the Los Angeles and Ventura county line.",
   "topic": "Malibu PCH landslide",
   "waves": []
  },
@@ -12361,6 +12361,18 @@
   "topic": "East Coast Nor'easter",
   "waves": []
  },
+ "northeast-bomb-cyclone": {
+  "added": "2026-12-26T14:37:12+00:00",
+  "first": "2026-12-25T19:42:01+00:00",
+  "last_check": "2026-12-26T14:37:12+00:00",
+  "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQbmx3ZF9DXzRJdThZNjc0NFYyRG92SDI0dE5TeVp0cnFLSVowUTVfSVBXam1QelpZb1FBVXp3VnBuMDE0LXBxbDJDbkNrVUlKalEzRmVZejFZODVsSGlrd3U2UUdSc3VPdGtpVnRoaHEzSFVtVzFoc2tzWEFYaHA4c0F6MjltRkpDR0dkRWRXcW0wLW54QzJBLWVjRWk1eTdvcDZoYjd2TnM5QzN0R1JFZ0hxa0pVUFJIZ3RIRmNLMTNZelRUQUx1UUNPdU1YODRUUjFlS19pRkRSYXhTU0ppUl92UG9JSGl1ZmVn?oc=5",
+  "next": "storm landfall",
+  "next_date": "2026-12-27",
+  "niche": "WEATHER",
+  "one_line": "A potential bomb cyclone is threatening the US Northeast with flooding, heavy snow, and damaging winds.",
+  "topic": "Northeast bomb cyclone",
+  "waves": []
+ },
  "northeast-christmas-storm-outages": {
   "added": "2026-12-25T21:23:32+00:00",
   "aka": [
@@ -13455,7 +13467,7 @@
  "our-laguardia-ac8646": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-03-22T00:00:00+00:00",
-  "last_check": "2026-12-26T08:17:15+00:00",
+  "last_check": "2026-12-26T14:37:12+00:00",
   "next": "Federal disciplinary hearings or further NTSB findings",
   "next_date": "2027-01-15",
   "niche": "FLIGHT",
@@ -13583,7 +13595,7 @@
  "our-learjet60-greenacres": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-11-01T00:00:00+00:00",
-  "last_check": "2026-12-26T08:17:15+00:00",
+  "last_check": "2026-12-26T14:37:12+00:00",
   "next": "NTSB preliminary investigation report",
   "next_date": "2027-01-10",
   "niche": "FLIGHT",
@@ -13700,7 +13712,7 @@
  "our-maine-silo": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-12-01T00:00:00+00:00",
-  "last_check": "2026-12-26T08:17:15+00:00",
+  "last_check": "2026-12-26T14:37:12+00:00",
   "niche": "ENG",
   "one_line": "sawdust silo explosion at Robbins Lumber, Searsmont, Maine, 3 dead; OSHA settlement terms and the State Fire Marshal final report still to come",
   "ours": true,
@@ -13710,7 +13722,7 @@
  "our-mh370": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2014-03-08T00:00:00+00:00",
-  "last_check": "2026-12-26T08:17:15+00:00",
+  "last_check": "2026-12-26T14:37:12+00:00",
   "niche": "FLIGHT",
   "one_line": "Malaysia Airlines MH370 new seabed search by Ocean Infinity",
   "ours": true,
@@ -13720,7 +13732,7 @@
  "our-new-orleans-riverboat": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-11-20T00:00:00+00:00",
-  "last_check": "2026-12-26T08:17:15+00:00",
+  "last_check": "2026-12-26T14:37:12+00:00",
   "niche": "BOAT",
   "one_line": "riverboat capsized in New Orleans, cofferdam and airbag salvage",
   "ours": true,
@@ -13730,7 +13742,7 @@
  "our-new-orleans-tanker": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-11-16T00:00:00+00:00",
-  "last_check": "2026-12-26T08:17:15+00:00",
+  "last_check": "2026-12-26T14:37:12+00:00",
   "next": "Release of preliminary NTSB accident report",
   "next_date": "2027-01-15",
   "niche": "BOAT",
@@ -13794,7 +13806,7 @@
    "spacex-starship-sonic-booms"
   ],
   "first": "2026-12-21T00:00:00+00:00",
-  "last_check": "2026-12-26T08:17:15+00:00",
+  "last_check": "2026-12-26T14:37:12+00:00",
   "next": "FAA flight data review and announcement of the next launch window",
   "next_date": "2027-01-15",
   "niche": "SPACE",
@@ -15788,7 +15800,7 @@
  "seattle-police-chief-parking-lot-crash": {
   "added": "2026-12-18T11:38:59+00:00",
   "first": "2026-12-18T02:41:00+00:00",
-  "last_check": "2026-12-23T13:44:00+00:00",
+  "last_check": "2026-12-26T14:37:12+00:00",
   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPWm9zcEVUY1ZEaklxX3VBN1FaMXNsamFJbHkxbGRhV0NiT18xMmhrZHJoampJU01ieXU5OFpUNm5pc2NpdjVXLVlVbEU5QjJZNW1QRWNVQU92dFBVSUllc3hydkc0bDQzMHFsUFI3S0lIWnJwaUxuVi1fSkx6YmIxN1d4NWxncWNkUnBNb1gyY0ctNTZCZGllckhTYWl2ZXh2bW1JN1JUMFh1TXFMS05yaWlLaC1wSUpXM3JuY3puTGN1RkZ2NDJiaUxUSEtDQQ?oc=5",
   "next": "Court appearance",
   "next_date": "2026-12-21",
@@ -16986,6 +16998,18 @@
   "niche": "WEATHER",
   "one_line": "A Category 3 atmospheric river is forecast to hit Southern California next week.",
   "topic": "SoCal atmospheric river",
+  "waves": []
+ },
+ "socal-atmospheric-river-flooding": {
+  "added": "2026-12-26T14:37:12+00:00",
+  "first": "2026-12-25T18:06:29+00:00",
+  "last_check": "2026-12-26T14:37:12+00:00",
+  "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA1a3UyNVJNNkZRdk5yeXAyai01bUxsSjN4emFmdjVEa0MzSEZKYnk2bTNoeHNFSFF0ekx3Q2xnZjVZbzVDcXlsX21EbzdoUlNpOEg5bFY5eWJIU2M2blAyNDJvQzRGWW82dzNzTkJTbDRuQXNkTDRMN2VCSdIBgAFBVV95cUxNYWUwWDBpUjNpQ3JtajRVaHB3cngydXFudXRDcnl0VFJmQmFEQVhZSGVkR3czQUk5R3d3dV95ZVNzWFdSUHNuT3RCWXdDOVpfdEFiSndtc3o3SGxfS3NMTGVtUnpvZlBsWGJBckd5cHE5cGk2UHNSdlBSOTN1Y2JwQg?oc=5",
+  "next": "landfall of next storm",
+  "next_date": "2026-12-27",
+  "niche": "WEATHER",
+  "one_line": "Atmospheric river causes $16.6 million in damage and closes PCH in Southern California.",
+  "topic": "Southern California atmospheric river",
   "waves": []
  },
  "solar-storm-aurora-northern-lights-us": {
@@ -18601,10 +18625,10 @@
   "last_check": "2026-12-26T11:12:24+00:00",
   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMWpBSUM1eU9WWlVnRzNhZHp3ZTlxTVVTS3lNR2VERWwxV1ZUbTJLOXR5djloNDQyVnEzOWxpbHRJalF5Z3pLYTRfdkhzYldsZWpUdFgzQlluYXhvT2dvTzItazR5dEVrTnczZXJsN3JTZ1BvdkZFMnZBTWVfZF9fbFJEQUp2QVhTY0dzTGFNZXExbHdNTml3cmdmazNFY2FqVFE?oc=5",
   "next": "NTSB preliminary report",
-  "next_date": "2027-01-26",
+  "next_date": "2027-01-25",
   "niche": "FLIGHT",
-  "one_line": "A United Airlines flight attendant helped land a plane in Denver after the co-pilot became incapacitated mid-air.",
-  "topic": "United Airlines emergency landing",
+  "one_line": "A United Airlines flight attendant helped land an A321neo in Denver after the co-pilot became incapacitated.",
+  "topic": "United flight emergency landing",
   "waves": []
  },
  "united-flight-incapacitated-pilot": {
@@ -18696,12 +18720,12 @@
   "added": "2026-12-25T21:23:32+00:00",
   "first": "2026-12-23T20:56:39+00:00",
   "last_check": "2026-12-25T21:23:32+00:00",
-  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUGVvZEo4X3VWSExmVXFGWWZPMDJlNWZybW04OTMwSEQzSW4tUVNhb1plV25USzVvRFpfYmUwZGNMSXEwWndVUEZSWWNtUGcyMWFyR3VpRVhWQWhWRFN3ZkhrYmZYZ1VWTnl3QVVUTlJlVlhPdmZGTzZSNkFpbTNucXRDX25HQURvWUJLN2ZvTXVoV2dUNmVwNnBHbWFwd0lQR3o1QkZQY016VXN4XzNKNzBfYjNhZWNKQkVN0gHAAUFVX3lxTE9qZUI5M2RhSExOWmplaEJ4TDY2LVV2YnJtakNFWWh0ZDNDbHJaNWpCbWhBWWQ2eEF4bnZyRDh6YUc4WHFndVZ6aEVVR3hTTWVhWkVRdmpMc3ptWHJrS193SkR1MEM5UE5uSnJ2U3hEc0JiUEtQT0VTTEtYZzNIbDFaeGNOX3hQekNRbXlyd2xfYUlDZlAwZE9lb2NZSi00M0p3ZHpVSVdlZ0tqZFRhbG1WMTZNd0pYUENKVFFyWDlNbg?oc=5",
-  "next": "Official investigation report on building structural integrity",
-  "next_date": "2027-01-15",
+  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdGxOZ3R1a2pzT2g3MWplZ0dlTXFXTEFUcTc3d3g5T19pczNqM2x4OUpLcmpDdDRseWNQLU9jcy1rMDV0cVVhTFFaa2hQTXpaU3FRcnBvVVg2a1l3NDRhVG12MnFsSmpfbnItbnpEaUtmTHpKd193NlRfSUs0NlBXV0ZQbXFLR2RFcGpUc2RRTkpaeU9YTnVhamR6ajk2VnhTV2lPV0FERk5zZDctMXdleVNXMkhBY01ORzh3?oc=5",
+  "next": "storm system dissipation",
+  "next_date": "2026-12-27",
   "niche": "WEATHER",
-  "one_line": "A severe Christmas storm has left hundreds of thousands without power and disrupted holiday travel across the US.",
-  "topic": "US Christmas storm",
+  "one_line": "A severe winter storm disrupted holiday travel across the US, causing hundreds of flight cancellations and leaving thousands without power.",
+  "topic": "US Christmas winter storm",
   "waves": [
    {
     "at": "2026-12-25T21:23:32+00:00",
