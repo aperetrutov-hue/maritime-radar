@@ -1,5 +1,5 @@
 {
- "ai_calls": 10,
+ "ai_calls": 11,
  "alerts": [],
  "blocked": [
   {
@@ -11,6 +11,21 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Iran Designates Australian Navy As ‘Terrorist Organization’"
+  },
+  {
+   "conf": 90,
+   "reason": "Military naval movement",
+   "title": "US Warship Spotted Near Cuba as FAA Reroutes South Florida Flights"
+  },
+  {
+   "conf": 95,
+   "reason": "Sanctions-linked energy trade",
+   "title": "Russian LNG Rushes To Make It To EU Before Looming Import Ban"
+  },
+  {
+   "conf": 95,
+   "reason": "Sanctions enforcement",
+   "title": "Dominican Republic and U.S. Collaborate to Seize Vessel Transporting Diesel to Cuba"
   }
  ],
  "items": [
@@ -40,6 +55,48 @@
    "score": 20,
    "story": "new-zealand-wildfire",
    "title": "A house burned at both ends on Christmas Day as a wildfire forced hundreds of people from their homes near Christchurch, New Zealand. By Friday, the West Melton fire had burned about 7,200 acres. Fire officials told residents w...",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "titanic-historical-reference",
+   "title": "How Fast Was The Titanic? A Look At Its Top Speed",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "drug-seizure-vessel",
+   "title": "Mexico seizes massive amount of cocaine in Pacific as Sheinbaum steps up crackdown",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "local-medical-emergency",
+   "title": "Person falls with possible electric system involvement, Groton CT",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "fisherman-rescues-sea-turtle",
+   "title": "Fisherman rescues sea turtle in Romblon",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "volcano-eruption-guatemala",
+   "title": "Newly released footage captures the spectacular eruption of Guatemala’s Volcán de Fuego (Volcano of Fire) as hikers watched from neighbouring Volcán Acatenango on December 6. As darkness fell, the volcano blasted a plume of ash...",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 60,
+   "story": "water-taxi-capsizing-st-kitts",
+   "title": "Guyanese woman dies after water taxi capsizes between St. Kitts and Nevis",
    "us": false
   }
  ],
