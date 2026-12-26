@@ -1,4 +1,4 @@
-# News board — Sat 26 Dec 05:53 Vilnius
+# News board — Sat 26 Dec 06:23 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -6,6 +6,9 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **66** 🇺🇸 📹 **Ford Bronco Sport carbon monoxide lawsuits** — Ford faces lawsuits and advisories over Bronco Sport carbon monoxide leaks linked to deaths and a 704,000-vehicle recall.
   - Angle: Families Sue Ford Over Bronco Sport Carbon Monoxide Deaths After Recall · Show: Ford Bronco Sport SUVs · Next: court hearing
   - 12 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMinAFBVV95cUxNN0hjU3Z6NWUzZHNndUhmTk9aNjZpWGNkemowekJaRXJnRjZVbDVUQkRUdnVyOENuV0c0OWllekh2YzNCSUhTOWUtQWZod3R3bmxoNWI3VkhvRGhZUjFUNXBFV0lPS19rb0d4RGJmLW5mUTVlOW43WTg0ZDl4blpxQ19ueVlMaE1xVVA5eHlxeWt0eFFna0RrbDJ5eUI?oc=5)
+- **61** 🇺🇸 **LA County bird flu live poultry restrictions** — L.A. County officials issued emergency health restrictions on local live poultry markets after new H5 bird flu cases were detected.
+  - Angle: LA County issues emergency health order and restrictions after H5 bird flu hits live poultry markets · Show: poultry market inspection · Next: County health inspection report
+  - 3 outlets · first report 23 h ago · [news](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNT3FFcGFOVnZ2WnduZ3A5VDdjQ3VKOWltSkREdUJNcnRwdzlNV2lIeEFTU0dNTzBfQ1BPZzhXbHZDWV9pUG1fUTN0QzlYTUFwMW1HOXJkbDNIcXo2dXlVekhyNmljZTZlQmh5WjhXM25weHJKeHNuYjZJeUc1TTVaNEQwRXBHWlhaZzQ2cnc4R1FSa3k4a1R1QmV3bWYtVUZseU9BQ2RVWDkxdFU3djJtVGhsSzhaUHhiRUV4ekdOeVdEVXRwVWprTHVZZUROcWJpbko1OHNDVWlib00?oc=5)
 - **51** 🇺🇸 **Bird flu LA** — LA County has implemented emergency restrictions at live poultry markets following an H5 bird flu outbreak.
   - Angle: LA County Issues Emergency Rules After Bird Flu Hits Poultry Markets · Show: poultry market footage · Next: Health department update
   - 5 outlets · first report 30 h ago · [news](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNT3FFcGFOVnZ2WnduZ3A5VDdjQ3VKOWltSkREdUJNcnRwdzlNV2lIeEFTU0dNTzBfQ1BPZzhXbHZDWV9pUG1fUTN0QzlYTUFwMW1HOXJkbDNIcXo2dXlVekhyNmljZTZlQmh5WjhXM25weHJKeHNuYjZJeUc1TTVaNEQwRXBHWlhaZzQ2cnc4R1FSa3k4a1R1QmV3bWYtVUZseU9BQ2RVWDkxdFU3djJtVGhsSzhaUHhiRUV4ekdOeVdEVXRwVWprTHVZZUROcWJpbko1OHNDVWlib00?oc=5)
@@ -15,9 +18,12 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **47** 🇺🇸 **King County measles outbreak** — A fourth child has been diagnosed with measles in King County, Washington, within the past week.
   - Angle: Fourth Measles Case Reported in King County Child in One Week · Show: health department sign · Next: Health department update
   - 7 outlets · first report 33 h ago · [news](https://news.google.com/rss/articles/CBMikgJBVV95cUxPMWU5aWpFekRzMFR5cVhwdTFab3dISi1NZFl1ckVCb21fUy1xVjA2aEJvcGtpdi1SZ3VvQzMtMmVkbHM5UmVIR3BlUlZINk9nNXRQUTNFV0M3bUhuemxPR0xyRUZPblRfLW8xYzlsRTJJYVFxRURQa0hFVW1BTEdIbEFRSTE1ekFKXzhpU1hmWnNMRE9SREJtWUEwVHpicksxdEs3WWhjV09WSjZSU09uVVgwRHZpNzVyV1ZWemhORW9BZ01oS3JaNFZhU2liWnozS0hGeExodk5VV1dkOTF6N2p0czFTLU9XRGZ6SjRsdHBROGZoLXk0dnJJbS1KQjNVdDBfOXBHVDlTbXQyc1BDcUlB?oc=5)
+- **47** **China MERS cases WHO lab review** — The WHO reviewed Middle East Respiratory Syndrome (MERS) cases after China shared lab results related to three coronavirus infections.
+  - Angle: WHO reviews MERS-CoV cases and virus evolution after China shares lab findings · Show: WHO laboratory graphics · Next: WHO epidemiological update
+  - 20 outlets · first report 23 h ago · [news](https://news.google.com/rss/articles/CBMickFVX3lxTE9VT3k2SkR1am4tcnY4dk1CSjZHSnJsdVB1WFVRVFdLN1k0emYxTy02aUxxMlBFMGZfWG1nckpRSUIyNk1HSUs5aUg0cGNNZllubUlIVEdfVnhsekN0ZmJhRkxPTnI4cl9kbGVPZ2dOaTVIdw?oc=5)
 - **45** 🇺🇸 **LA bird flu health order** — Los Angeles County has issued a health order following new bird flu detections tied to live poultry markets.
   - Angle: LA County Issues Health Order Over Bird Flu · Show: poultry market photo
-  - 3 outlets · first report 35 h ago · [news](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNT3FFcGFOVnZ2WnduZ3A5VDdjQ3VKOWltSkREdUJNcnRwdzlNV2lIeEFTU0dNTzBfQ1BPZzhXbHZDWV9pUG1fUTN0QzlYTUFwMW1HOXJkbDNIcXo2dXlVekhyNmljZTZlQmh5WjhXM25weHJKeHNuYjZJeUc1TTVaNEQwRXBHWlhaZzQ2cnc4R1FSa3k4a1R1QmV3bWYtVUZseU9BQ2RVWDkxdFU3djJtVGhsSzhaUHhiRUV4ekdOeVdEVXRwVWprTHVZZUROcWJpbko1OHNDVWlib00?oc=5)
+  - 3 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNT3FFcGFOVnZ2WnduZ3A5VDdjQ3VKOWltSkREdUJNcnRwdzlNV2lIeEFTU0dNTzBfQ1BPZzhXbHZDWV9pUG1fUTN0QzlYTUFwMW1HOXJkbDNIcXo2dXlVekhyNmljZTZlQmh5WjhXM25weHJKeHNuYjZJeUc1TTVaNEQwRXBHWlhaZzQ2cnc4R1FSa3k4a1R1QmV3bWYtVUZseU9BQ2RVWDkxdFU3djJtVGhsSzhaUHhiRUV4ekdOeVdEVXRwVWprTHVZZUROcWJpbko1OHNDVWlib00?oc=5)
 - **41** 🇺🇸 **bird-flu-la-county** — 
   - Angle: LA County Issues Health Order Amid Bird Flu Threat · Show: health order document
   - 3 outlets · first report 41 h ago · [news](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNT3FFcGFOVnZ2WnduZ3A5VDdjQ3VKOWltSkREdUJNcnRwdzlNV2lIeEFTU0dNTzBfQ1BPZzhXbHZDWV9pUG1fUTN0QzlYTUFwMW1HOXJkbDNIcXo2dXlVekhyNmljZTZlQmh5WjhXM25weHJKeHNuYjZJeUc1TTVaNEQwRXBHWlhaZzQ2cnc4R1FSa3k4a1R1QmV3bWYtVUZseU9BQ2RVWDkxdFU3djJtVGhsSzhaUHhiRUV4ekdOeVdEVXRwVWprTHVZZUROcWJpbko1OHNDVWlib00?oc=5)
@@ -32,7 +38,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 4 outlets · first report 34 h ago · [news](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNMW9XQkJNbFB5OGhjR1JEOUMteENEdlIwRkVSNnEtN1Y1eGl1eWM3MFpvRmJDcVZOQjNnMUVmRUNlc2kwRHRHbS1nTnc3a01Zcjh1QVk1a3dqNmFhSWtJanFWemtYZVVHYTZsQVY5eWg1VkxLbjhnNVVHYUU3cjZNM3NjUlFkN1pILWdzMEo5Nzg3N3N0MkxOaTJtZS1lTEp3MUFieDJMODJnY2VfMzQtNGV4R0E0OHdpSlZxakFkcTBaRV9rWEROYjk5aS01Rk85ZmdXdVdXajNYRlEweFh3VW1Ec9IB9wFBVV95cUxQVGdSNDltWFpnVlZ0QkVZYm9XSTUxN2RxWG1hNlgzRkN0RWNLb0tSaE1OVU5RNU1CM0tOdzJZdkwwZ1RWT1VHV281dGtYMnd4LV8tbzdBUU5TNmJtZDV2QkpRRWJrNUQzWXpYYktOVF80bXdsMTliQWFmaDYzY0J4OGRwNlFKcEgwa2FJNk92ZkpNVVVkeEhLS3FVU0JWZnpMMi0zN05UVDk0UkZSM1FUcXFyekYyWU1jYVpGejFLQmhkR0NGQUpaMDBGZnZna3NVel9BY2ZaRFlueVRoSzNEdzM3TDRwTTZVVGFCa0cxcTk1aFU5eWkw?oc=5)
 - **41** 🇺🇸 **Measles exposure warnings** — Health officials in South Carolina, Delaware, Virginia, and Missouri have issued warnings regarding potential measles exposure at local hospitals.
   - Angle: Health officials warn of possible measles exposure at multiple US hospitals · Show: hospital signage
-  - 5 outlets · first report 37 h ago · [news](https://news.google.com/rss/articles/CBMihgFBVV95cUxNM0hyTjNJanJWMk12MGNheUFhemp4bFdubTlsRHZxVndLeTdjbklQTk5pT0pUME4zWTdHTVRyY09yRkY3V0tQM05VRlhFM01NNDJWWUlrVmZOWE5GVFhoUWFjMFFla2U4WVFjUTBiZGJ1Y3JPcGllU2c4VUtlckpfcnJscVM3Zw?oc=5)
+  - 5 outlets · first report 38 h ago · [news](https://news.google.com/rss/articles/CBMihgFBVV95cUxNM0hyTjNJanJWMk12MGNheUFhemp4bFdubTlsRHZxVndLeTdjbklQTk5pT0pUME4zWTdHTVRyY09yRkY3V0tQM05VRlhFM01NNDJWWUlrVmZOWE5GVFhoUWFjMFFla2U4WVFjUTBiZGJ1Y3JPcGllU2c4VUtlckpfcnJscVM3Zw?oc=5)
 - **41** 🇺🇸 **Measles exposure warnings** — Health officials in Delaware, Virginia, and Missouri have issued warnings regarding potential measles exposure at local hospitals.
   - Angle: Measles Exposure Alerts Issued Across Multiple States · Show: hospital exterior
   - 6 outlets · first report 38 h ago · [news](https://news.google.com/rss/articles/CBMihgFBVV95cUxNM0hyTjNJanJWMk12MGNheUFhemp4bFdubTlsRHZxVndLeTdjbklQTk5pT0pUME4zWTdHTVRyY09yRkY3V0tQM05VRlhFM01NNDJWWUlrVmZOWE5GVFhoUWFjMFFla2U4WVFjUTBiZGJ1Y3JPcGllU2c4VUtlckpfcnJscVM3Zw?oc=5)
@@ -44,10 +50,10 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 6 outlets · first report 38 h ago · [news](https://news.google.com/rss/articles/CBMihgFBVV95cUxNM0hyTjNJanJWMk12MGNheUFhemp4bFdubTlsRHZxVndLeTdjbklQTk5pT0pUME4zWTdHTVRyY09yRkY3V0tQM05VRlhFM01NNDJWWUlrVmZOWE5GVFhoUWFjMFFla2U4WVFjUTBiZGJ1Y3JPcGllU2c4VUtlckpfcnJscVM3Zw?oc=5)
 - **41** 🇺🇸 **RAWR cat food recall** — Popular RAWR frozen raw cat food has been recalled in 17 states and DC due to salmonella contamination.
   - Angle: Is your cat food safe? 17 states hit by major raw food recall · Show: recall notice
-  - 17 outlets · first report 30 h ago · [news](https://news.google.com/rss/articles/CBMivgFBVV95cUxQN29WLVFyeXVWWnh0Zng5VWs3OWFnN0hkSkFUdEpVUHMxclJLYW5lM3JmUDFPS2tfbXJNZE1YUlZCWWF0WHpyYkZoV256TmZFbmYxX01ZajhXZm0ybk5KdDVoYTh2Y1I4VU9RVFhhWjlZNW5TRnFTYVotWGNBV3NPRDZpcG9yYUJtaGVmOGx6aWcwN0FBY1llZVM1TlMxOEhVeHQ3U0Z1ZkpYeWNhbkhJZW5ZVnBrV1F3ekZRVHFn?oc=5)
+  - 17 outlets · first report 31 h ago · [news](https://news.google.com/rss/articles/CBMivgFBVV95cUxQN29WLVFyeXVWWnh0Zng5VWs3OWFnN0hkSkFUdEpVUHMxclJLYW5lM3JmUDFPS2tfbXJNZE1YUlZCWWF0WHpyYkZoV256TmZFbmYxX01ZajhXZm0ybk5KdDVoYTh2Y1I4VU9RVFhhWjlZNW5TRnFTYVotWGNBV3NPRDZpcG9yYUJtaGVmOGx6aWcwN0FBY1llZVM1TlMxOEhVeHQ3U0Z1ZkpYeWNhbkhJZW5ZVnBrV1F3ekZRVHFn?oc=5)
 - **40** **Bangladesh measles outbreak** — The measles death toll in Bangladesh has reached 1,495 with two new deaths reported in the last 24 hours.
   - Angle: Measles Outbreak in Bangladesh: Death Toll Hits 1,495 · Show: medical charts · Next: Health ministry update
   - 9 outlets · first report 17 h ago · [news](https://news.google.com/rss/articles/CBMijwFBVV95cUxNUjA3enZleHM4d0ZuUXZvaVBTenBkaGF6RHhFbFlYU05lX01nbVV5VEx4Um9USlhSR1V6X2tCSHdleWJ0b0hmNUMyQ0dld1ZvdkZTYzN1QUxkOThva0tJWjA3WWFEdXEzQ2w3UjZPRGNZWXBVd0F3MlNFektJT3ljQXpXRzJKa1FpYWljVTJLdw?oc=5)
 - **40** **Measles outbreak death toll** — The measles death toll has reached 1,495 after two more children died in the last 24 hours.
   - Angle: Measles Death Toll Nears 1,500 as Outbreak Continues · Show: photos
-  - 15 outlets · first report 31 h ago · [news](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5PcGFXR3I3ODFMLThxTzZOY3ltXzFoQVk2dEtFTTFRMnhkbnFuYVJzTmhCcGxhYWJGMzVmTmdhb0l2V28tLXFRallNTQ?oc=5)
+  - 15 outlets · first report 32 h ago · [news](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5PcGFXR3I3ODFMLThxTzZOY3ltXzFoQVk2dEtFTTFRMnhkbnFuYVJzTmhCcGxhYWJGMzVmTmdhb0l2V28tLXFRallNTQ?oc=5)

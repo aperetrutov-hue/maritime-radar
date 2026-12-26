@@ -1,11 +1,11 @@
-# News board — Sat 26 Dec 05:53 Vilnius
+# News board — Sat 26 Dec 06:23 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## VIRAL
 - **94** 🇺🇸 🎥 **NORAD Santa tracker Christmas** — Millions of children and families tuned in to track Santa Claus live across the globe using the annual NORAD tracker.
   - Angle: NORAD Santa tracker for Christmas: Watch Santa Live · Show: live tracker map
-  - 0 outlets · first report 21 h ago · YT best: ABC News 427K in 8.5h · [news](https://youtu.be/Q9vXf6nrk3k)
+  - 0 outlets · first report 22 h ago · YT best: ABC News 427K in 8.5h · [news](https://youtu.be/Q9vXf6nrk3k)
 - **88** 🇺🇸 🎥 **NORAD Santa tracker** — NORAD is tracking Santa Claus as he delivers presents across the world on Christmas Day.
   - Angle: LIVE: NORAD Tracks Santa Claus As He Delivers Presents Across The World · Show: live tracker
   - 0 outlets · first report 22 h ago · YT best: PNPSanta 162K in 0.8h · [news](https://youtu.be/ZWhuBKUgwO4)
@@ -17,4 +17,4 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 6 outlets · first report 18 h ago · [news](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1EQ3VjR194V2NMcEtpbWlyQ1lienQyYmZHOGp0Mlc5N1d1cFk3eWhJd3RncHR2dGdaanQ3eTBmcmhDVW9maWN5X2V5azZ5c2pZYm5Ia2tmbjBGTHRmaEVyRzV3?oc=5)
 - **46** **Sbahle Mpisane found dead Johannesburg** — South African reality TV influencer Sbahle Mpisane, 33, was found stabbed to death at a Johannesburg dumping site.
   - Angle: South African Influencer Sbahle Mpisane Found Dead in Johannesburg · Show: photos of Sbahle Mpisane · Next: police murder investigation
-  - 5 outlets · first report 18 h ago · [news](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9fSC00em1PaEczYmlUd3hDbkdUbVp4bXd0NC1zS1M0ZWVUdVg5dGV0QmZsUi1uY2NtM2xEdUxDTUl1MWlrYUU0QXVQQlJPZVZzMEZ0UGlVVjIyM0U?oc=5)
+  - 5 outlets · first report 19 h ago · [news](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9fSC00em1PaEczYmlUd3hDbkdUbVp4bXd0NC1zS1M0ZWVUdVg5dGV0QmZsUi1uY2NtM2xEdUxDTUl1MWlrYUU0QXVQQlJPZVZzMEZ0UGlVVjIyM0U?oc=5)
