@@ -1,5 +1,5 @@
 {
- "ai_calls": 90,
+ "ai_calls": 91,
  "alerts": [],
  "blocked": [
   {
@@ -463,6 +463,27 @@
    "story": "highway-accident",
    "title": "Ganeshguri Road Accident: Rider Critical After Water Tanker Hits Two-Wheeler",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "lake-superior-wreck-discovery-19th-century",
+   "title": "A ship carrying 268 Nash cars sank in Lake Michigan in 1929, and the cars are still inside its hull on th",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 5,
+   "story": "gloucestershire-road-collision",
+   "title": "Man Dies After Two Motorcycles Collide Head-On in Banswara; Two Others Seriously Injured",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 5,
+   "story": "gloucestershire-road-collision",
+   "title": "Hit-and-run: car vs. scooter at Franklin and S. Ferry, Albany NY",
+   "us": true
   }
  ],
  "morning_sent": false,

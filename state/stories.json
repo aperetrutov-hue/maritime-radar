@@ -9191,33 +9191,43 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-25T15:12:26+00:00",
+  "brk_at": "2026-12-26T05:41:06+00:00",
   "brk_score": 10,
   "first_seen": "2026-12-25T10:49:07+00:00",
   "headlines": [
    "Person fighting for life after Christmas morning collision in Glouchestshire",
    "Person fighting for life after Christmas morning collision in Gloucestershire",
-   "Woman in life-threatening condition after being struck by driver of vehicle in Etobicoke"
+   "Woman in life-threatening condition after being struck by driver of vehicle in Etobicoke",
+   "Man Dies After Two Motorcycles Collide Head-On in Banswara; Two Others Seriously Injured",
+   "Hit-and-run: car vs. scooter at Franklin and S. Ferry, Albany NY"
   ],
   "hot": null,
-  "last_seen": "2026-12-26T00:18:57+00:00",
+  "last_seen": "2026-12-26T05:41:06+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYmxtUnR5M195clpsRXhvX0FLbnNRYS01V2tQVTBkSU5Md3Njb2h6R200aXBWZUNjRDRyQzVhMkxqVnloRHFkdXV3M1l5anJTNUZOa2JRR0lSOWlGNFJIMHI5RFE4aEhnbmlBVTJIWEZ2UmZ1dDVXNC13MllzV0gtRXVlbkVMU2JIWmFDM0JJdWpVR3Z1VlhNcVNHQWvSAaIBQVVfeXFMT0pyUVc0MUgwTU1odjRDM1R6WkFIMTBZRkJBaHZRVjRQNGtLazBtS2hVUWgtSkp4NjB3aDAwdXJWZTZKQnEtVXUxUTJsRV9IMnVEYVlnWGxMYVNSZWtLNGkzamowWTZxb2ozNk00ekVGaXNHZl9fcXA1ckJ3SDE1Mi1QNWkycUpZblUtUHNhTm1GcUdUVTFnM3JlRTN5UVU4SExB?oc=5",
-   "published": "2026-12-25T10:43:28+00:00",
-   "title": "Person fighting for life after Christmas morning collision in Gloucestershire"
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbm51cjR1bE9ZR21keXZUQmgtZ3VhN1VzLXZOQU0xekdrVGVfSncxY1JyZll4alNhTjgtNjR1RVkwSldZSE9WWU5QVTFZMTBmYU5DN0JTVHFxTzdFVk9TQmFXMzBQNmtaMk9BSlhUZGRDVXFwcVN3TXNBN0FjbXJMcXAtc2V2b2RSZkE5Y1RJbk1JaG5QY0dHaEY4Nm9TcGtaYlJNT3NGSDlEbmp0YUc1Yk5jMUxlNl84azdFaHRnT3FBazA?oc=5",
+   "published": "2026-12-25T23:45:13+00:00",
+   "title": "Hit-and-run: car vs. scooter at Franklin and S. Ferry, Albany NY"
   },
   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQSEpNODhOdUpMR3ZoUHZvMGwzbnZqdWNFcXlWWVJhOXk5SkhfTnBnTnpoX0ZRTzBhNzNnT1FxNjdETVVDT2tvaWw5bTZ0bkhSTHhKbWExUWNwaUgzMnloN1ZfajZVNDV0Z2tCQldDeWNHcUJtLTlOOFBPeXY0YXJFd0JQT0dIT3dMWmpqME13LWItMDJzdXp1Y3dTblN0N1Q0N2VZMk1lWkdEWURKOVltOEhPM1JpTmpvMkloMFNuZFo5VEZkVzZJ?oc=5",
   "names": [],
   "one_line": "A woman is in life-threatening condition after being struck by a vehicle in Etobicoke.",
-  "recent": [],
+  "recent": [
+   {
+    "published": "2026-12-25T23:45:13+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
   "score": 15,
   "sources": [
    "Liverpool Echo",
-   "CTV News"
+   "CTV News",
+   "Udaipur Kiran",
+   "NewsBreak: Local News & Alerts"
   ],
   "title": "Woman in life-threatening condition after being struck by driver of vehicle in Etobicoke",
   "topic": "Road collision accident",
-  "us": false
+  "us": true
  },
  "gnv-phoenix-naples-fire": {
   "alerted": null,
@@ -12963,32 +12973,27 @@
   "eff": 75,
   "first_seen": "2026-12-17T18:43:43+00:00",
   "headlines": [
-   "Shipwreck From 1880 Found By Accident In Lake Superior",
    "Researchers Looking For A Downed Jet On The Bottom Of Lake Superior Stumbled Upon A 146-Year-Old Shipwreck Instead",
    "Historic Shipwreck Perfectly Preserved After 150 Years Under Lake Superior",
    "NY Times: Sunken Schooner Found Intact and Upright at Lake Superior (Video)",
    "This 19th century schooner was one of Lake Superior’s oldest unsolved shipwrecks",
-   "146-Year-Old Sunken Ship Found Nearly Intact in Lake Superior"
+   "146-Year-Old Sunken Ship Found Nearly Intact in Lake Superior",
+   "A ship carrying 268 Nash cars sank in Lake Michigan in 1929, and the cars are still inside its hull on th"
   ],
   "hot": "lake-superior-wreck-discovery-19th-century",
-  "last_seen": "2026-12-24T20:11:15+00:00",
+  "last_seen": "2026-12-26T05:41:06+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVjFILTNRdG5FbXNJaEtfX3ZXaDNuaVZzRVFfQjVkTTU5YTdzSWp2eFQ5ek1IRVpzallRZTFuenN0b0tSR3pKc1pMbFljQ20teVl1VXF3TUpWX2xFYVZod0ZFZGh4WnRqMHk1ckJ3N0VEU3N1NWNIdGtfQTlOeHotM0x1eGQ1blRfWEhwOXZlRV8xN2lhOXhpWkx5OGlPMnY3eHc?oc=5",
-   "published": "2026-12-24T20:03:00+00:00",
-   "title": "146-Year-Old Sunken Ship Found Nearly Intact in Lake Superior"
+   "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPMl83VDdOU1c4Tnk1d3VPMXJRU21PSWtnenNDeUFCX3JQbTF6S1dTUk8zSlMzd01vOU02T3dzdkMtQ21ESVBBbVRLdHlLZ2RiSzZ6WVVZdjRHVjNKUUhoV1RBUzJuc1RlaGVEckNjNUpFTGxtVzhvSlBIclVCelhJMVlNMEdHRTJxV0RzTjloOU1SenFRbjN1SFMxT3J1b1Q1djRNYlpMS0Y1RjNPWm1zcWlCT2s1aDMxX2hERWlnQXhfNGd6elhLV0RGRlU2RGZQbzlRUGg0ZXBlNkV5OGF2dzd1NkFMSVcwNktNT2ZfMDV6MlE5d3F5OG5BNXdZdzFSWGRiQ0s3czctcl9PNUxXbTdhUzQ4VzRoYXZCT01BWWjSAaYCQVVfeXFMTVQ4U0h5X0RFWjhBdnZXVEE5S3BUMHhWUGtPZzhZN3A1U0VfZV9wcUpaWHhsRVpPOHhCY3BBZmtsQ2g4VHFfa3ZhWDJVY2laX2x3OW1kdG82SEFGSXpVVHBza3lPY2VIVDhRODhUekF6MlBYbDZnZ0RrU2ZvOS1tVVVieDRVTTRCVW9fcXFydGlWemd0MGtOcFlTS3lrUmV1dGNiNUQxa0xqb21TMzg1aWJfelRyQmhNcXR5czRXT0phdmZ3TVBiRUVwVDZGN3YwWXh1T3Z5bmZtVjJDRDd1TmlZVEkxS01LR0JSMUUtMFNmQ1owRWUwYi1SZ3htTXQ0YnR5TjNHWmlLWWxZTTJBVWREZmpRakJZSzBXUW03UUlGZUo1QkJ3?oc=5",
+   "published": "2026-12-25T18:10:00+00:00",
+   "title": "A ship carrying 268 Nash cars sank in Lake Michigan in 1929, and the cars are still inside its hull on th"
   },
   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcTRiZmpuUVBSbWJ1TmNUc2pZRUFsMno2WVRudDB5RmVoLVNPeDN4WU43YV9EdTFJd2hOR1pfVnE4SHFjeEFuUGlkS3o4OVZlQmR1S2M4RDJUSVA1dkFwWmp4eXY1QkZuNE5WX21tQkxYWE1CS0cxOS1YbDFucmM4NG9PdFlSSEhkaGNN?oc=5",
   "names": [],
   "one_line": "A ship that sank in Lake Superior in 1880 has been found intact and upright.",
   "recent": [
    {
-    "published": "2026-12-24T12:00:00+00:00",
-    "source": "Star Tribune",
-    "trade": false
-   },
-   {
-    "published": "2026-12-24T20:03:00+00:00",
-    "source": "Urban Milwaukee",
+    "published": "2026-12-25T18:10:00+00:00",
+    "source": "The Times of India",
     "trade": false
    }
   ],
@@ -13016,7 +13021,8 @@
    "SlashGear",
    "Loose Cannon",
    "Star Tribune",
-   "Urban Milwaukee"
+   "Urban Milwaukee",
+   "The Times of India"
   ],
   "title": "Video: Ship That Sank in Lake Superior in 1880 Is Found Intact and Upright",
   "topic": "Lake Superior historic schooner found",
