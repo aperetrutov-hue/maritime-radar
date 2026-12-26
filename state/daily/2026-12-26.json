@@ -1,5 +1,5 @@
 {
- "ai_calls": 161,
+ "ai_calls": 162,
  "alerts": [],
  "blocked": [
   {
@@ -211,6 +211,11 @@
    "conf": 90,
    "reason": "Naval movement in a geopolitical tension zone.",
    "title": "US warship spotted near Cuba amid tensions"
+  },
+  {
+   "conf": 90,
+   "reason": "US naval presence near Cuba amid rumors of potential military conflict.",
+   "title": "DW News. . Passengers of a cruise ship recorded a US navy warship off the coast of Cuba over the Christmas holidays. This comes as rumors of a potential US military invasion in the island nation are mounting. #dwnews"
   }
  ],
  "items": [
@@ -975,6 +980,20 @@
    "score": 20,
    "story": "cruise-ship-comparison",
    "title": "Carnival Sunshine Completes 30 Years of Service",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "south-jeolla-ferry-disruption",
+   "title": "Heavy Snow Strands Vehicles, Disrupts Flights and Ferry Services in South Jeolla-Gwangju",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 40,
+   "story": "staten-island-missing-child-recovery",
+   "title": "Body of missing 5-year-old boy recovered in water near Staten Island home, police say",
    "us": true
   }
  ],

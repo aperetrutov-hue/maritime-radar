@@ -19603,6 +19603,41 @@
   "topic": "Multi-vehicle collision South Carolina",
   "us": true
  },
+ "south-jeolla-ferry-disruption": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-26T11:32:01+00:00",
+  "brk_score": 30,
+  "first_seen": "2026-12-26T11:32:01+00:00",
+  "headlines": [
+   "Heavy Snow Strands Vehicles, Disrupts Flights and Ferry Services in South Jeolla-Gwangju"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-26T11:32:01+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1TTjNFdHg4ZkdDMnBhcE95RkRlLTl4Y19lT1FNTGpoTTlzd3d5X3F0S0NsbEdZSGJwTmxHWXZ1V2JHWFNYNVAwZVZwMkgzMkpVaVE?oc=5",
+   "published": "2026-12-26T10:38:08+00:00",
+   "title": "Heavy Snow Strands Vehicles, Disrupts Flights and Ferry Services in South Jeolla-Gwangju"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1TTjNFdHg4ZkdDMnBhcE95RkRlLTl4Y19lT1FNTGpoTTlzd3d5X3F0S0NsbEdZSGJwTmxHWXZ1V2JHWFNYNVAwZVZwMkgzMkpVaVE?oc=5",
+  "names": [],
+  "one_line": "Heavy snow in South Jeolla and Gwangju has caused significant travel disruptions including ferry services.",
+  "recent": [
+   {
+    "published": "2026-12-26T10:38:08+00:00",
+    "source": "매일경제",
+    "trade": false
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "매일경제"
+  ],
+  "title": "Heavy Snow Strands Vehicles, Disrupts Flights and Ferry Services in South Jeolla-Gwangju",
+  "topic": "South Jeolla ferry disruption",
+  "us": false
+ },
  "south-windsor-rollover-crash": {
   "alerted": null,
   "big_sent": false,
@@ -20159,6 +20194,41 @@
   "title": "Rough Weather Cracks Windows, Floods Cabins on Star Navigator",
   "topic": "Star Navigator weather damage",
   "us": false
+ },
+ "staten-island-missing-child-recovery": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-26T11:32:01+00:00",
+  "brk_score": 40,
+  "first_seen": "2026-12-26T11:32:01+00:00",
+  "headlines": [
+   "Body of missing 5-year-old boy recovered in water near Staten Island home, police say"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-26T11:32:01+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1YTlRIMDFrbjJPSVdUZ2JCSm42elloNDNTaDZFRFB2Tk11ZkFpZVBNMGI3VjZFbU5CNHpmeWNkWDF6UVRXV2p6d0xPMGpwMzREUTlhdC1RN0dwMVh4cTlGMW9FR000LUxVZlRMUXluX3NfczRI?oc=5",
+   "published": "2026-12-26T09:09:54+00:00",
+   "title": "Body of missing 5-year-old boy recovered in water near Staten Island home, police say"
+  },
+  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1YTlRIMDFrbjJPSVdUZ2JCSm42elloNDNTaDZFRFB2Tk11ZkFpZVBNMGI3VjZFbU5CNHpmeWNkWDF6UVRXV2p6d0xPMGpwMzREUTlhdC1RN0dwMVh4cTlGMW9FR000LUxVZlRMUXluX3NfczRI?oc=5",
+  "names": [],
+  "one_line": "The body of a missing 5-year-old boy was recovered from the water near his home in Staten Island.",
+  "recent": [
+   {
+    "published": "2026-12-26T09:09:54+00:00",
+    "source": "AOL.com",
+    "trade": false
+   }
+  ],
+  "score": 40,
+  "sources": [
+   "AOL.com"
+  ],
+  "title": "Body of missing 5-year-old boy recovered in water near Staten Island home, police say",
+  "topic": "Staten Island child recovery",
+  "us": true
  },
  "statue-of-liberty-boat-capsizing": {
   "alerted": null,
