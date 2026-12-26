@@ -1,5 +1,5 @@
 {
- "ai_calls": 220,
+ "ai_calls": 221,
  "alerts": [],
  "blocked": [
   {
@@ -321,6 +321,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Iran says oil tanker ablaze after sea mine collision in Hormuz"
+  },
+  {
+   "conf": 85,
+   "reason": "The report describes widespread civil unrest, sabotage, and arson targeting transport infrastructure, which is characteristic of internal armed conflict or political violence.",
+   "title": "Sabotage in 8 districts: Buses, cars and ferry set on fire, roads blocked"
   }
  ],
  "items": [
@@ -1421,6 +1426,27 @@
    "score": 30,
    "story": "lake-michigan-schooner-discovery",
    "title": "A schooner sank in Lake Michigan in 1881, and 142 years later, it was found with dishes still stacked in",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "tallahassee-flood-rescue",
+   "title": "Two rescued after car ignores road barricades and is swept away by Ochlockonee flood",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "christmas-eve-storm-prep",
+   "title": "DC Weather: Flood and winter storm watches issued ahead of powerful coastal storm",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "mexican-navy-smuggling-seizure",
+   "title": "Mexico seizes 1.2 tonnes of cocaine in Pacific waters",
    "us": true
   }
  ],
