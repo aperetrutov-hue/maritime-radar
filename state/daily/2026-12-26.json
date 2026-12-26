@@ -1,5 +1,5 @@
 {
- "ai_calls": 260,
+ "ai_calls": 264,
  "alerts": [],
  "blocked": [
   {
@@ -371,6 +371,11 @@
    "conf": 70,
    "reason": "Naval posturing and military presence in a region of geopolitical tension.",
    "title": "U.S. Navy Warship Spotted off Cuba Amid Rising Tensions"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Japan's Hypersonic Missile Sub Won't Arrive Until 2035, but russia's Pacific Fleet Is Already Conceding Defeat"
   }
  ],
  "items": [
