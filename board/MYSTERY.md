@@ -1,4 +1,4 @@
-# News board — Sat 26 Dec 11:44 Vilnius
+# News board — Sat 26 Dec 12:13 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -9,6 +9,9 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **78** 🇺🇸 🎥 **U.S. Military Releases UAP Footage Over Yellow Sea** — The U.S. Department of Defense released infrared footage of a hexagonal star-shaped anomaly moving at 772 km/h over the Yellow Sea near the Korean Peninsula.
   - Angle: U.S. Military Releases Infrared Footage of 'Star-Shaped' UAP Over Yellow Sea · Show: infrared UAP footage · Next: Pentagon UAP office follow-up briefing
   - 4 outlets · first report 12 h ago · [news](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBvQi1ZblUyWDZRV2F2dXROS3hvSEQ0UXl6WnU3azk0bHNPZkNTY3Fhb2hlUFBJR2t3aFdERU1FZzlPT19MVkY5alp6eU9uWm9FLVE?oc=5)
+- **78** 🇺🇸 🎥 **Yellow Sea UAP mystery** — The U.S. Department of Defense has released infrared footage of a hexagonal star-shaped anomaly moving at 772 km/h over the Yellow Sea.
+  - Angle: Pentagon Releases Infrared Footage of 'Star-Shaped' UFO Over Yellow Sea · Show: infrared UAP footage
+  - 5 outlets · first report 12 h ago · [news](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5XRVoteFZSZkc2YnJmTWJiNklnUXVqWEQ0MmFDSFNFalJhUUhjb2g0TU90UjI0RzJjcGs2MjNKeVpvQURwOElUcXdSSFI4bjEzQ19CeWdUMG9TX2JfUy1YRk1uTm1Zdw?oc=5)
 - **72** 🇺🇸 🎥 **US Defense Department UAP footage Yellow Sea** — The U.S. Department of Defense has released infrared footage showing a six-pointed star-shaped anomaly moving at 772 km/h over the Yellow Sea near the Korean Peninsula.
   - Angle: US Defense Department Releases Infrared Footage of Star-Shaped UAP Over Yellow Sea · Show: infrared UAP footage · Next: Pentagon UAP briefing
   - 4 outlets · first report 12 h ago · [news](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBvQi1ZblUyWDZRV2F2dXROS3hvSEQ0UXl6WnU3azk0bHNPZkNTY3Fhb2hlUFBJR2t3aFdERU1FZzlPT19MVkY5alp6eU9uWm9FLVE?oc=5)
