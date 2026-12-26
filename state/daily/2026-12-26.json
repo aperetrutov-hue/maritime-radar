@@ -1,5 +1,5 @@
 {
- "ai_calls": 104,
+ "ai_calls": 105,
  "alerts": [],
  "blocked": [
   {
@@ -96,6 +96,21 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "US Navy Warship Spotted Off Cuba Over Christmas Amid Fears Of Possible Military Strike"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "US Navy Warship Spotted Off Cuba On Christmas Eve Amid Fears Of Possible Military Strike"
+  },
+  {
+   "conf": 85,
+   "reason": "Naval vessel deployment and military positioning near Cuba amid strike fears.",
+   "title": "US naval vessel seen off Cuba as strike fears grow"
+  },
+  {
+   "conf": 85,
+   "reason": "US warship deployment toward Cuba, indicating military positioning.",
+   "title": "Another US warship spotted sailing toward Cuba Thursday: ABC"
   }
  ],
  "items": [
@@ -517,6 +532,55 @@
    "score": 52,
    "story": "china-coast-guard-rescue",
    "title": "Christmas Eve Rescue As China Coast Guard Saves Four Malaysian Sailors Stranded In South China Sea",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "cachar-tanker-motorcycle-collision",
+   "title": "Car crashes into chemical tanker in fog, killing 4: One injured; vehicle heading to Delhi from Mumbai",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "india-mine-blast",
+   "title": "Bengal mine disaster: Dewatering operations likely to begin today after addressing technical issues",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "history-trivia-list",
+   "title": "Historic Great Lakes ships get second life in Michigan artist's work",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "history-trivia-list",
+   "title": "Maritime artist Robert McGreevy illustrates legendary Great Lakes shipwrecks",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "laurens-county-crash",
+   "title": "4 Killed As Car Slams Into Tanker In Rajasthan’s Dausa",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "hudson-valley-earthquake",
+   "title": "Crews work to recover from Christmas Eve storm aftermath across the Hudson Valley",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "mangaluru-scooter-tanker-collision",
+   "title": "Guwahati Ganeshguri Accident: Water Tanker Rams Two-Wheeler",
    "us": false
   }
  ],
