@@ -33,6 +33,41 @@
   "topic": "Car crashes into cemetery",
   "us": false
  },
+ "abandoned-ship-wages": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-26T08:26:58+00:00",
+  "headlines": [
+   "Fake-Flagged Container Ship Abandoned With $100,000 In Unpaid Crew Wages Leaves Chinese Waters"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-26T08:26:58+00:00",
+  "latest": {
+   "link": "https://www.marineinsight.com/china-closes-probe-abandoned-ship-jin-hai-star/?utm_source=rss&utm_medium=rss&utm_campaign=china-closes-probe-abandoned-ship-jin-hai-star",
+   "published": "2026-12-26T08:19:24+00:00",
+   "title": "Fake-Flagged Container Ship Abandoned With $100,000 In Unpaid Crew Wages Leaves Chinese Waters"
+  },
+  "link": "https://www.marineinsight.com/china-closes-probe-abandoned-ship-jin-hai-star/?utm_source=rss&utm_medium=rss&utm_campaign=china-closes-probe-abandoned-ship-jin-hai-star",
+  "names": [
+   "Jin Hai Star"
+  ],
+  "one_line": "China has closed its investigation into the abandoned container ship Jin Hai Star after it departed Chinese waters.",
+  "recent": [
+   {
+    "published": "2026-12-26T08:19:24+00:00",
+    "source": "Marine Insight",
+    "trade": true
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "Marine Insight"
+  ],
+  "title": "Fake-Flagged Container Ship Abandoned With $100,000 In Unpaid Crew Wages Leaves Chinese Waters",
+  "topic": "Abandoned ship investigation",
+  "us": false
+ },
  "abl-maritime-archaeology-shipwrecks": {
   "alerted": null,
   "big_sent": false,
@@ -3468,19 +3503,19 @@
   "eff": 84,
   "first_seen": "2026-12-02T12:20:38+00:00",
   "headlines": [
-   "Med Emre: Transfer of 7,000 metric tons of diesel begins in Cartagena",
    "Capsized diesel ship to be towed to Spanish port of Cartagena",
    "Capsized ship carrying diesel off Spanish island Ibiza to be towed to port",
    "Environmental Disaster Averted as 7,000 Tonnes of Diesel Removed from Capsized Tanker in Cartagena",
    "Removal of Diesel Cargo From Capsized Tanker Med Emre Completed",
-   "An 8,267-ton tanker lying upside down in a Spanish port has had all 2.1 million gallons of diesel in its tanks pumped out through the bottom of its hull, and once divers empty the engine room, salvors will try to turn the whole ship back over"
+   "An 8,267-ton tanker lying upside down in a Spanish port has had all 2.1 million gallons of diesel in its tanks pumped out through the bottom of its hull, and once divers empty the engine room, salvors will try to turn the whole ship back over",
+   "Spain Removes All 7,000 Tonnes Of Diesel From Capsized Tanker Med Emre"
   ],
   "hot": "capsized-diesel-tanker-cartagena",
-  "last_seen": "2026-12-25T15:51:43+00:00",
+  "last_seen": "2026-12-26T08:26:58+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE92cXlFZC1XZFkxN0h6T29nWDE1WFYyekstdTZlRzFTMU5LVjdHSmFhalM1cGlsTGJXejBUQkJzallENlg5MURCMWd6c2dUSExqdVNvRnlsRmtYU0Vpdlo1MVBoSzc0Z1B3Vmt6Nzh1UHRrbGJt?oc=5",
-   "published": "2026-12-25T14:30:00+00:00",
-   "title": "An 8,267-ton tanker lying upside down in a Spanish port has had all 2.1 million gallons of diesel in its tanks pumped out through the bottom of its hull, and once divers empty the engine room, salvors will try to turn the whole ship back over"
+   "link": "https://www.marineinsight.com/med-emre-diesel-removed-cartagena/?utm_source=rss&utm_medium=rss&utm_campaign=med-emre-diesel-removed-cartagena",
+   "published": "2026-12-26T08:19:50+00:00",
+   "title": "Spain Removes All 7,000 Tonnes Of Diesel From Capsized Tanker Med Emre"
   },
   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9sWTBPeURyQnBYSTZNcjlHNGduOFBrLVlwd294ZDBKYW5SODRuR0RBbXpZZVViVk5xQThOWTVKcUpkWTFoX3pGaEFRbXE5ZXpSMXdfZ2hXM2JuVGJTalpwNG5qTVQ5bzE1RWhlc2xoTjFDdw?oc=5",
   "names": [
@@ -3489,9 +3524,9 @@
   "one_line": "An 8,267-ton tanker is being towed upside down across the Mediterranean with millions of gallons of diesel.",
   "recent": [
    {
-    "published": "2026-12-25T14:30:00+00:00",
-    "source": "Autonocion.com",
-    "trade": false
+    "published": "2026-12-26T08:19:50+00:00",
+    "source": "Marine Insight",
+    "trade": true
    }
   ],
   "score": 85,
@@ -8260,6 +8295,39 @@
   "topic": "Georgia Queen emergency",
   "us": true
  },
+ "german-pier-damage": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-26T08:26:58+00:00",
+  "headlines": [
+   "Marshall Islands-Flagged Ship Barred From Sailing After Damaging 30 Metres Of German Pier"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-26T08:26:58+00:00",
+  "latest": {
+   "link": "https://www.marineinsight.com/ship-sailing-ban-brake-pier-damage/?utm_source=rss&utm_medium=rss&utm_campaign=ship-sailing-ban-brake-pier-damage",
+   "published": "2026-12-26T08:15:54+00:00",
+   "title": "Marshall Islands-Flagged Ship Barred From Sailing After Damaging 30 Metres Of German Pier"
+  },
+  "link": "https://www.marineinsight.com/ship-sailing-ban-brake-pier-damage/?utm_source=rss&utm_medium=rss&utm_campaign=ship-sailing-ban-brake-pier-damage",
+  "names": [],
+  "one_line": "A Marshall Islands-flagged ship is detained in Germany after causing significant damage to a pier.",
+  "recent": [
+   {
+    "published": "2026-12-26T08:15:54+00:00",
+    "source": "Marine Insight",
+    "trade": true
+   }
+  ],
+  "score": 40,
+  "sources": [
+   "Marine Insight"
+  ],
+  "title": "Marshall Islands-Flagged Ship Barred From Sailing After Damaging 30 Metres Of German Pier",
+  "topic": "Ship pier collision",
+  "us": false
+ },
  "german-u-boat-seabed-dispute": {
   "alerted": null,
   "big_sent": false,
@@ -9216,19 +9284,19 @@
   "eff": 45,
   "first_seen": "2026-12-24T05:32:48+00:00",
   "headlines": [
-   "Fatal Christmas Day crash in Hughson being investigated by CHP",
    "Teen dies in single-vehicle crash north of Montreal",
    "Woman, 93, dies after crash in Shaftsbury",
    "Ganeshguri Road Accident: Rider Critical After Water Tanker Hits Two-Wheeler",
    "Video | Woman Killed, 7 Injured In Multi-Vehicle Crash On Mumbai-Pune Expressway",
-   "Adult pedestrian rescued from underneath bus in Montgomery County, another injured"
+   "Adult pedestrian rescued from underneath bus in Montgomery County, another injured",
+   "1 Killed in Modesto Tanker Crash on Geer Road"
   ],
   "hot": null,
-  "last_seen": "2026-12-26T08:07:28+00:00",
+  "last_seen": "2026-12-26T08:26:58+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQaXhfalZkY2RpLVo2MmFqWEI0NkhJZm9OTFVUYTN6ZzJwSS1DbjBfSURZUG1jU0pZSGNacEZHUDBiX0daSEZPTGt1UEZtbUxqelhNU2VGZjM0UWRrdGxMckNRS3lVb1dQN21JaUhEZGZ3dFVkMEU3ZGg2STZ4UDVVdVo5bDFTQ1B1aWZTb1dZR20wZzBOc1BVZnlHUjFnOVVfaWRRYjFoLTFQQQ?oc=5",
-   "published": "2026-12-26T05:44:54+00:00",
-   "title": "Video | Woman Killed, 7 Injured In Multi-Vehicle Crash On Mumbai-Pune Expressway"
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQkRidkZTMVVyeWtyY0taaVVyRmo2QUZ0U095ajhHRlF1ZzVDSkNnVVRLNU5fbThKTk5ISDBuQ0tZSlFyNGdLUFl1dXA4X3dyVldkZ1ZkQlViRGJZbVRKallVNFU0RF9FSWhqQUFwUVFvOWtoUnduMVRlMVBkd09ZSDQwcm9mdmx3STZQTFRnY1p1SXlxRmVycU9BSm1sRnZiWUtNNFJzQzFRalgwaXVIUzRsOTZPM3p5WGpIYklSTUk?oc=5",
+   "published": "2026-12-26T07:33:31+00:00",
+   "title": "1 Killed in Modesto Tanker Crash on Geer Road"
   },
   "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNdER0YWV4ZUJlZjVReTdVRW11a2dkV0c0RGNhaWI3dzdxYWdSU2s4bEVtUllVd0l4UFJLOEJMTXlPM1Y4Y1ZRMmVCUjlZZW51QVhjRzlEV1g3UUJWVVNLRkZBWk1Bdkl0QzJpemxyb19tbjAtaE9VU1VUd3JUU241dmhrb21BVVVjYWVETGcxbTFWNUMzNUtNUFNIbF8tVjNBejVIQVBaVkQ0STJERzFhNExLcWpvbnVWU0daY1c5NVZzZE1CWDdrNE5rX2NIMVZHa0VTNFd1MnltU1J5ZXd3eEpwTGVpQlhSaFUtNkxPamUzOW9tdC05WEV2M2c5VmVPU0xydTk5Tlk0S1lEUjc3RmFRMGFFRlRfekZZUzhBNXlXdGlfVGRjNjU2dUl0Y2hNc2J4dg?oc=5",
   "names": [
@@ -9260,6 +9328,11 @@
     "published": "2026-12-26T05:44:54+00:00",
     "source": "NDTV",
     "trade": false
+   },
+   {
+    "published": "2026-12-26T07:33:31+00:00",
+    "source": "Pacific Attorney Group",
+    "trade": false
    }
   ],
   "score": 45,
@@ -9281,7 +9354,8 @@
    "CTV News",
    "News Shopper",
    "Modesto Bee",
-   "The Sentinel - of this Land, for its People"
+   "The Sentinel - of this Land, for its People",
+   "Pacific Attorney Group"
   ],
   "title": "WATCH VIRAL VIDEO: Gas Tanker Erupts Into Massive Fire After Truck Crashes Into It on Mathura-Gwalior Highway, Two Drivers Injured as Flames Bring Traffic to a Halt!",
   "topic": "Highway accident",
@@ -9980,26 +10054,22 @@
    "Holiday road travel: Drivers share Christmas Eve experiences along I-95",
    "WSP trooper injured after suspected impaired driver crashes into patrol car on I-5",
    "Semi-truck driver hit by car while removing tire chains on I-90 dies from injuries",
-   "Collision on southbound Interstate 45, Hutchins TX"
+   "Collision on southbound Interstate 45, Hutchins TX",
+   "Several people killed in Christmas morning crash on Business I-20 in Midland County"
   ],
   "hot": null,
-  "last_seen": "2026-12-26T01:56:40+00:00",
+  "last_seen": "2026-12-26T08:26:58+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYnhHa1Q4QV9iTzM3dDJlWUFhQi0zNU1PYUFTMTFVQ1ZkenlicnhhMGtpSmRnaERxRGR1TTlOZ210U1ZhWFFwTG9CdWRlSWZCTFdQRTNJVVJaODFLa0E3SGo0YkFLZ1dkdE9pMWdzVW0tNXBsRm04bFhkNE5oVEN4UnZ5QUEzako4b3phOFY4WkRwVVdGc01wNm5OU0g2d01VMGE5RkI3VkZJTmRTWmxJLWpB?oc=5",
-   "published": "2026-12-25T19:12:22+00:00",
-   "title": "Collision on southbound Interstate 45, Hutchins TX"
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPcUZVU2lhTnNxOEtLbFlLVDdzUE9EVmVQVTh1dDVVTFZpc0lQakcwNDVxNnFMRUNpOVRONnJHUm0tUnhoSGwtV0RlVEt2dE00R1JEZE5FZWVmd2FxazJsQzlvQXV6d2JlOWhvamRDV1dUOG93SS1KdHVOUXZjR2xJQ1huUWEzODlLNElOelpzRUpnSXg2LVNwcEt2NEVwODRCdjQtWnJTMkdFVmpueWJRUFdzZTFQV2NCMmpteEg4dnVuV253MU5BUjcwWWtMNHotWVJQNjFoRVA?oc=5",
+   "published": "2026-12-26T04:12:54+00:00",
+   "title": "Several people killed in Christmas morning crash on Business I-20 in Midland County"
   },
   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZGgycG9aWF9IbmNBRlc3V3dkMmRYbzZudXZZbjhHQzUtTEw0d20xRGdkVEdZMTF0R283SUZWX2ZIWlpVQVhmWXM3dW54TUNpWDJ5VEJCdHlJZ2g4Skd2N1lmTkRNTFBzTWlpVTQzeG41U1poVHBSbFM0T2pSU28zLTBvZmdvRkZZM01KSlR1MHQ3VFZzcTlCSXFuRmZGUElfbm5zOUNySdIBrAFBVV95cUxQMVlHZDFGdHVfUlVaM19FUFhNWUxEMXh1b3NkUDc4aDNCRzAzQ0txUEdRZWFvbTZMdVp3aXdnWmZVUndVYXp4UTNmeTMzMGtETEtvcFVnaVhfNmdmYkFSYlNCYVhLeVNzYlk2OHR0U1BhSzJBY2VkZjdwR0JDc0VIa3RMeURYY01YeXE1czRvZGw4NjBoVnpoVWoxV1NJNVVlcXVWb1BCQ1BxUEpF?oc=5",
   "names": [],
   "one_line": "A cargo theft investigation led to a fatal crash on I-95.",
   "recent": [
    {
-    "published": "2026-12-25T19:10:58+00:00",
-    "source": "KIRO 7 News Seattle",
-    "trade": false
-   },
-   {
-    "published": "2026-12-25T19:12:22+00:00",
+    "published": "2026-12-26T04:12:54+00:00",
     "source": "NewsBreak: Local News & Alerts",
     "trade": false
    }
@@ -11121,25 +11191,25 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-26T06:49:27+00:00",
+  "brk_at": "2026-12-26T08:26:58+00:00",
   "brk_score": 85,
   "checked_old": null,
   "eff": 85,
   "first_seen": "2026-12-24T22:37:30+00:00",
   "headlines": [
-   "S. Korea says leaks sealed after tanker crash",
    "Oil spill off Jindo prompts tanker collision investigation",
    "422 Kiloliters of Bunker C Fuel Leaked in Jindo Vessel Collision; Coast Guard Book Captain and Mate",
    "Two tankers collide off South Korea’s Jindo coast, spilling hundreds of kilolitres of heavy fuel oil",
    "Ship Collision Off Jindo Spills 422 kL of Oil; Two People Booked",
-   "422 Kiloliters of Bunker C Oil Estimated Spilled in Ship Collision off Jindo... Coast Guard Books Two People Involved"
+   "422 Kiloliters of Bunker C Oil Estimated Spilled in Ship Collision off Jindo... Coast Guard Books Two People Involved",
+   "2 Tankers Collide Off South Korea On Christmas Day Triggering Oil Spill"
   ],
   "hot": "jindo-tanker-collision",
-  "last_seen": "2026-12-26T07:08:54+00:00",
+  "last_seen": "2026-12-26T08:26:58+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1IeDZhQ3F3MkZ5M1Z5VzZZRy14N2VzUnJsU0lWRmNoeXhyelVzT2ZzcjR1MnZPY2Q1OGNLN3RSVUNxb3F1ODFHclBYb1RadWxXTFdfYzFBaVhoYXBhMURNeEVLZnA?oc=5",
-   "published": "2026-12-26T06:49:49+00:00",
-   "title": "422 Kiloliters of Bunker C Oil Estimated Spilled in Ship Collision off Jindo... Coast Guard Books Two People Involved"
+   "link": "https://www.marineinsight.com/tankers-collide-south-korea-oil-spill/?utm_source=rss&utm_medium=rss&utm_campaign=tankers-collide-south-korea-oil-spill",
+   "published": "2026-12-26T08:17:54+00:00",
+   "title": "2 Tankers Collide Off South Korea On Christmas Day Triggering Oil Spill"
   },
   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4zb0ZvMHJIUy1NY2xIUTg3aFV0M0t2RjJHaC1CWndhb0k4c29LZHpfOGl2YkVpTkoyeHNqTGJOa3RycDl2SE92YUctSzl4cVRWN2lZdUozdw?oc=5",
   "names": [],
@@ -11184,6 +11254,11 @@
     "published": "2026-12-26T06:49:49+00:00",
     "source": "아시아경제",
     "trade": false
+   },
+   {
+    "published": "2026-12-26T08:17:54+00:00",
+    "source": "Marine Insight",
+    "trade": true
    }
   ],
   "score": 85,
@@ -11215,7 +11290,8 @@
    "The Korea Times",
    "Breakingthenews.net",
    "Korea JoongAng Daily",
-   "Social News XYZ"
+   "Social News XYZ",
+   "Marine Insight"
   ],
   "started": "2026-12-22T17:36:32+00:00",
   "title": "Two vessels collide off Jindo on Christmas morning, raising oil spill fears",
@@ -23513,6 +23589,43 @@
   ],
   "title": "VIDEO: Orcas, humpbacks, pelicans headline Greater Victoria’s wild 2026",
   "topic": "Victoria wildlife review",
+  "us": false
+ },
+ "viking-queen-rudder-failure": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-26T08:26:58+00:00",
+  "brk_score": 60,
+  "first_seen": "2026-12-26T08:26:58+00:00",
+  "headlines": [
+   "199-Metre Car Carrier Stops Just Metres From Türkiye’s Coast After Reported Rudder Jam"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-26T08:26:58+00:00",
+  "latest": {
+   "link": "https://www.marineinsight.com/car-carrier-viking-queen-near-miss-turkiye/?utm_source=rss&utm_medium=rss&utm_campaign=car-carrier-viking-queen-near-miss-turkiye",
+   "published": "2026-12-26T08:18:37+00:00",
+   "title": "199-Metre Car Carrier Stops Just Metres From Türkiye’s Coast After Reported Rudder Jam"
+  },
+  "link": "https://www.marineinsight.com/car-carrier-viking-queen-near-miss-turkiye/?utm_source=rss&utm_medium=rss&utm_campaign=car-carrier-viking-queen-near-miss-turkiye",
+  "names": [
+   "Viking Queen"
+  ],
+  "one_line": "A large car carrier narrowly avoided grounding off the Turkish coast after a rudder jam.",
+  "recent": [
+   {
+    "published": "2026-12-26T08:18:37+00:00",
+    "source": "Marine Insight",
+    "trade": true
+   }
+  ],
+  "score": 60,
+  "sources": [
+   "Marine Insight"
+  ],
+  "title": "199-Metre Car Carrier Stops Just Metres From Türkiye’s Coast After Reported Rudder Jam",
+  "topic": "Car carrier rudder failure",
   "us": false
  },
  "viking-shipwreck-cuba": {

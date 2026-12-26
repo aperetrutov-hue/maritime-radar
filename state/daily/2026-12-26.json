@@ -1,5 +1,5 @@
 {
- "ai_calls": 131,
+ "ai_calls": 132,
  "alerts": [],
  "blocked": [
   {
@@ -136,6 +136,31 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "US Navy warship spotted off Cuba’s coast as fears of American military strike grow"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Infant dies of hypothermia in Gaza as storms flood tents, wreck buildings"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Iraq Suffers Over $700 Million In Damage Following Attacks On Oil Tankers"
+  },
+  {
+   "conf": 90,
+   "reason": "Military buildup and naval positioning in a sensitive geopolitical zone",
+   "title": "US Build-Up Near Cuba: Sea Base and Tankers"
+  },
+  {
+   "conf": 95,
+   "reason": "Military submarine development in a high-tension region",
+   "title": "Taiwan’s First Home-Built Submarine Hai Kun Performs Its First Deep-Water Dive"
+  },
+  {
+   "conf": 85,
+   "reason": "Military drone technology testing",
+   "title": "India’s Indigenous Underwater Drone Completes Three-Day Deep Dive Trials In Arabian Sea"
   }
  ],
  "items": [
@@ -704,6 +729,55 @@
    "score": 65,
    "story": "oman-vessel-accident",
    "title": "Two Indians missing off Shinas in OmanAnchored oil tanker hit near port town",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "highway-accident",
+   "title": "1 Killed in Modesto Tanker Crash on Geer Road",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "i-95-crash",
+   "title": "Several people killed in Christmas morning crash on Business I-20 in Midland County",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "capsized-diesel-tanker-cartagena",
+   "title": "Spain Removes All 7,000 Tonnes Of Diesel From Capsized Tanker Med Emre",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "abandoned-ship-wages",
+   "title": "Fake-Flagged Container Ship Abandoned With $100,000 In Unpaid Crew Wages Leaves Chinese Waters",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 60,
+   "story": "viking-queen-rudder-failure",
+   "title": "199-Metre Car Carrier Stops Just Metres From Türkiye’s Coast After Reported Rudder Jam",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 80,
+   "story": "jindo-tanker-collision",
+   "title": "2 Tankers Collide Off South Korea On Christmas Day Triggering Oil Spill",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "german-pier-damage",
+   "title": "Marshall Islands-Flagged Ship Barred From Sailing After Damaging 30 Metres Of German Pier",
    "us": false
   }
  ],
