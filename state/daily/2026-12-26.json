@@ -1,5 +1,5 @@
 {
- "ai_calls": 43,
+ "ai_calls": 44,
  "alerts": [],
  "blocked": [
   {
@@ -36,6 +36,11 @@
    "conf": 85,
    "reason": "Maritime attack in a high-risk region",
    "title": "Two Indian crew missing, three injured after tankers struck off Oman coast"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "BARRA Cargo Ship Completes Bosphorus Transit After Drone Attack"
   }
  ],
  "items": [
@@ -192,6 +197,13 @@
    "story": "reston-hospital-shooting",
    "title": "Former Patient Waited More Than Five Hours in Virginia Hospital Lot, Police Say",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "jindo-tanker-collision",
+   "title": "Freighter Collision off Jindo Spills 422 Kiloliters of Bunker C Oil Near Farms",
+   "us": false
   }
  ],
  "morning_sent": false,
