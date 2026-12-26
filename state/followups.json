@@ -2811,7 +2811,7 @@
   "last_check": "2026-12-26T13:09:35+00:00",
   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA1a3UyNVJNNkZRdk5yeXAyai01bUxsSjN4emFmdjVEa0MzSEZKYnk2bTNoeHNFSFF0ekx3Q2xnZjVZbzVDcXlsX21EbzdoUlNpOEg5bFY5eWJIU2M2blAyNDJvQzRGWW82dzNzTkJTbDRuQXNkTDRMN2VCSdIBgAFBVV95cUxNYWUwWDBpUjNpQ3JtajRVaHB3cngydXFudXRDcnl0VFJmQmFEQVhZSGVkR3czQUk5R3d3dV95ZVNzWFdSUHNuT3RCWXdDOVpfdEFiSndtc3o3SGxfS3NMTGVtUnpvZlBsWGJBckd5cHE5cGk2UHNSdlBSOTN1Y2JwQg?oc=5",
   "niche": "WEATHER",
-  "one_line": "Southern California faces ongoing flood risks and $16.6 million in damage from recent atmospheric river events.",
+  "one_line": "Southern California is bracing for days of flooding rain as an atmospheric river approaches.",
   "topic": "California atmospheric river",
   "waves": []
  },
@@ -9499,11 +9499,11 @@
   ],
   "first": "2026-12-23T15:02:42+00:00",
   "last_check": "2026-12-26T12:40:28+00:00",
-  "link": "https://youtu.be/ndCQjT4IM34",
+  "link": "https://youtu.be/TAZnuBjopNs",
   "next": "OSHA investigation report",
   "next_date": "2027-01-26",
   "niche": "ENG",
-  "one_line": "Three workers were buried when a warehouse wall collapsed in Laredo.",
+  "one_line": "New details and 3D reconstructions have been released regarding the Laredo warehouse collapse.",
   "topic": "Laredo warehouse collapse",
   "waves": [
    {
@@ -10742,7 +10742,7 @@
   "next": "Reopening of PCH",
   "next_date": "2026-12-30",
   "niche": "ROAD",
-  "one_line": "A massive landslide has shut down the Pacific Coast Highway near Malibu indefinitely following Christmas Day storms.",
+  "one_line": "A landslide has shut down the Pacific Coast Highway near Malibu indefinitely.",
   "topic": "Malibu PCH landslide",
   "waves": []
  },
@@ -13581,7 +13581,7 @@
  "our-laguardia-ac8646": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-03-22T00:00:00+00:00",
-  "last_check": "2026-12-26T14:37:12+00:00",
+  "last_check": "2026-12-26T20:57:47+00:00",
   "next": "Federal disciplinary hearings or further NTSB findings",
   "next_date": "2027-01-15",
   "niche": "FLIGHT",
@@ -13709,7 +13709,7 @@
  "our-learjet60-greenacres": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-11-01T00:00:00+00:00",
-  "last_check": "2026-12-26T14:37:12+00:00",
+  "last_check": "2026-12-26T20:57:47+00:00",
   "next": "NTSB preliminary investigation report",
   "next_date": "2027-01-10",
   "niche": "FLIGHT",
@@ -13826,7 +13826,7 @@
  "our-maine-silo": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-12-01T00:00:00+00:00",
-  "last_check": "2026-12-26T14:37:12+00:00",
+  "last_check": "2026-12-26T20:57:47+00:00",
   "niche": "ENG",
   "one_line": "sawdust silo explosion at Robbins Lumber, Searsmont, Maine, 3 dead; OSHA settlement terms and the State Fire Marshal final report still to come",
   "ours": true,
@@ -13836,7 +13836,7 @@
  "our-mh370": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2014-03-08T00:00:00+00:00",
-  "last_check": "2026-12-26T14:37:12+00:00",
+  "last_check": "2026-12-26T20:57:47+00:00",
   "niche": "FLIGHT",
   "one_line": "Malaysia Airlines MH370 new seabed search by Ocean Infinity",
   "ours": true,
@@ -18818,6 +18818,18 @@
   "niche": "FLIGHT",
   "one_line": "The FAA has issued ground stops at major US airports due to a severe winter storm, causing widespread Christmas Eve travel disruptions.",
   "topic": "US airport ground stops",
+  "waves": []
+ },
+ "us-bomb-cyclone-forecast": {
+  "added": "2026-12-26T20:57:47+00:00",
+  "first": "2026-12-26T02:51:21+00:00",
+  "last_check": null,
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQM2k2SVYxV3JjZ3dKZFFUdFNqQTFaZzZ2eUtZdjFDRTY1cnFaWThIQlZlTmxsNUJLcVJZeUVzWHRrOE5DZ2RiM1VDSm9tNnd4d2lQcml6d1NJekNtZldnMnV6QXFlTnpvQ1VxWTJGbnFMYkM0V1VVMUtyNVNyRXkwYkdvVTVFcHZZZC1Ua19vejlmQWk1b2paMVFyWXZhbkc2NGc?oc=5",
+  "next": "landfall",
+  "next_date": "2026-12-27",
+  "niche": "WEATHER",
+  "one_line": "A potential bomb cyclone is forecast to bring heavy rain, snow, and damaging winds to 60 million people across the US East Coast.",
+  "topic": "US East Coast bomb cyclone",
   "waves": []
  },
  "us-christmas-blizzard-outages": {
