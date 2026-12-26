@@ -1,5 +1,5 @@
 {
- "ai_calls": 232,
+ "ai_calls": 233,
  "alerts": [],
  "blocked": [
   {
@@ -1494,6 +1494,20 @@
    "score": 35,
    "story": "coast-guard-missing-person-search",
    "title": "Two anglers rescued after three hours in the sea off Roquetas",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "jindo-tanker-collision",
+   "title": "Korea Coast Guard Responds After Tankers Collide on Southern Coast",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "none",
+   "title": "Fire engulfs commercial stores in the Philippines as fireworks explode",
    "us": false
   }
  ],
