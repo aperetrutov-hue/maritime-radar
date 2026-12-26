@@ -1,5 +1,5 @@
 {
- "ai_calls": 206,
+ "ai_calls": 212,
  "alerts": [],
  "blocked": [
   {
@@ -291,6 +291,16 @@
    "conf": 85,
    "reason": "Involves US Navy deployment and potential military attack concerns in a geopolitical tension zone.",
    "title": "U.S. Navy ship was spotted near Cuba amid fears of possible attack"
+  },
+  {
+   "conf": 90,
+   "reason": "US military naval presence in a potential conflict zone near Cuba.",
+   "title": "US Navy ship spotted near Cuba amid fears of a possible strike — The Japan Times"
+  },
+  {
+   "conf": 90,
+   "reason": "US military naval presence in a potential conflict zone near Cuba.",
+   "title": "USS Hershel ‘Woody’ Williams Seen Off Cuba as Military Tensions Rise"
   }
  ],
  "items": [
@@ -1272,6 +1282,55 @@
    "score": 25,
    "story": "india-mine-blast",
    "title": "Tense Situation outside Blast-Hit Coal Mine over Slow Pace of Dewatering Process",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "aviation-accident-report",
+   "title": "I’ve been in two air crashes and died three times – but somehow lived",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "india-mine-blast",
+   "title": "Chinakuri mine blast: Dewatering ops begin, but recovery of bodies may take another week",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "none",
+   "title": "NORTH EAST BYLINES: The overnight ferry",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "highway-accident",
+   "title": "Vehicle swept away by floodwaters in Leon County",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "schooner-roseway-water-ingress",
+   "title": "Maine Schooner Roseway Captain Accuses Helper Of Stealing Dinghy Amid Derelict Vessel 's Troubled Sail Home",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "none",
+   "title": "Maine Bucks Tide, Keeps A Few Ski Areas Open Amid Widespread New England Mountain Shutdowns",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "hms-victory-recovery",
+   "title": "Britain May Raise 18th-Century Ship That Sank with $1.4 Billion Gold Treasure. The Reason: YouTube Divers",
    "us": false
   }
  ],
