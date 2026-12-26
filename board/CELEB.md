@@ -1,20 +1,20 @@
-# News board — Sat 26 Dec 14:10 Vilnius
+# News board — Sat 26 Dec 14:40 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## CELEB
 - **79** 🇺🇸 **Clint Eastwood cause of death released** — Officials released the official cause of death for Hollywood legend Clint Eastwood after he passed away at age 96.
   - Angle: Coroner Confirms Cause of Death for Hollywood Legend Clint Eastwood at 96 · Show: Clint Eastwood archive photos · Next: Memorial service announcements
-  - 8 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcFRmZ2FSZ1pfczZENU9RSjVJX3hkX0ZzOVRQSG82Qzg1OXYzcldmUUlUU05SbTdnMUlOc3BrNGtmOFY2LWxKSnVYR0lScnRYVGhlcFFzelhmT1B6UXFCTUtVVVd1OThwRzFkWVRWWWlXYTc2UVBid003ZVhMeXUwMGtMV1F5aEJ4REloS3oyVFpZck10UEVRYm5TOFBYMUlvTl91SG1KaFpoVWNzb2pQQ29uLUh1Y2JPc2U0?oc=5)
+  - 8 outlets · first report 29 h ago · YT best: cherylxing8 7K in 18.8h · [news](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcFRmZ2FSZ1pfczZENU9RSjVJX3hkX0ZzOVRQSG82Qzg1OXYzcldmUUlUU05SbTdnMUlOc3BrNGtmOFY2LWxKSnVYR0lScnRYVGhlcFFzelhmT1B6UXFCTUtVVVd1OThwRzFkWVRWWWlXYTc2UVBid003ZVhMeXUwMGtMV1F5aEJ4REloS3oyVFpZck10UEVRYm5TOFBYMUlvTl91SG1KaFpoVWNzb2pQQ29uLUh1Y2JPc2U0?oc=5)
 - **75** 🇺🇸 **Clint Eastwood death** — Hollywood icon Clint Eastwood has died at the age of 96.
   - Angle: Hollywood Legend Clint Eastwood Dies at 96 · Show: photos
-  - 13 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcFRmZ2FSZ1pfczZENU9RSjVJX3hkX0ZzOVRQSG82Qzg1OXYzcldmUUlUU05SbTdnMUlOc3BrNGtmOFY2LWxKSnVYR0lScnRYVGhlcFFzelhmT1B6UXFCTUtVVVd1OThwRzFkWVRWWWlXYTc2UVBid003ZVhMeXUwMGtMV1F5aEJ4REloS3oyVFpZck10UEVRYm5TOFBYMUlvTl91SG1KaFpoVWNzb2pQQ29uLUh1Y2JPc2U0?oc=5)
+  - 13 outlets · first report 37 h ago · [news](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcFRmZ2FSZ1pfczZENU9RSjVJX3hkX0ZzOVRQSG82Qzg1OXYzcldmUUlUU05SbTdnMUlOc3BrNGtmOFY2LWxKSnVYR0lScnRYVGhlcFFzelhmT1B6UXFCTUtVVVd1OThwRzFkWVRWWWlXYTc2UVBid003ZVhMeXUwMGtMV1F5aEJ4REloS3oyVFpZck10UEVRYm5TOFBYMUlvTl91SG1KaFpoVWNzb2pQQ29uLUh1Y2JPc2U0?oc=5)
 - **73** 🇺🇸 **Clint Eastwood cause of death released** — Official coroner reports revealed the cause of death for Hollywood legend Clint Eastwood after he passed away at 96.
   - Angle: Coroner Confirms Cause of Death for Hollywood Legend Clint Eastwood at 96 · Show: photos of Clint Eastwood · Next: tribute memorial
   - 4 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMitwFBVV95cUxQZU1kb3ZFbUZEWVR4ZnBRUFIwWDQ5VEpqUlJ4RUFQTVRoaG1Ta2FyYzZ2ckhET1FXRnlvd1dYaUhLc0FxMnNveEJLM3ZLTXYwdFZaWGExeFBHbDZHTzZ6MUp3NUplTkw4NmJOOFlheHhCc1EtZl81M0toa2l3ZDBYZkM3dkJiWnV2SVRGN0w0UDVjakszN1d6MlBIdWpKaW9ZSWx3VzBQZi1QYkJJN1ZsbHFBcy13bjQ?oc=5)
 - **67** 🇺🇸 **Death of Ted Grossman** — Jaws actor and stuntman Ted Grossman has died at the age of 95.
   - Angle: Jaws Actor Ted Grossman Dies at 95 · Show: photos · Next: Memorial service announcements
-  - 38 outlets · first report 16 h ago · [news](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1QbzJzSUdaWFFHbzZiRVNWQVYtcW1pRW5NN2Z3N1hDa3hrMXE5dWl1Y19RYkJZVzJCMVZ4ZTQzMHM5MldBeGpMY3dFNUtrUVlfZV9lajdkTnlYdTlCRVE?oc=5)
+  - 38 outlets · first report 17 h ago · [news](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1QbzJzSUdaWFFHbzZiRVNWQVYtcW1pRW5NN2Z3N1hDa3hrMXE5dWl1Y19RYkJZVzJCMVZ4ZTQzMHM5MldBeGpMY3dFNUtrUVlfZV9lajdkTnlYdTlCRVE?oc=5)
 - **61** 🇺🇸 **Death of Jeff Headlee** — Mountain Monsters researcher Jeff Headlee has died at age 69 following health struggles.
   - Angle: Mountain Monsters Star Jeff Headlee Dies at 69 · Show: photos · Next: tribute specials
   - 14 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMijwFBVV95cUxOZ0U5T2JJNkZtcE1oU2VpbVN4Qjl3Z0RfU21heDhtcm03cWdTY1R0WnVHay14MC1EU21lWlBKbERQY0luRGNGMXRwUVNwS2ZiSk94cWc3VDY5b0NCVTQyeFROUlhROUdXdXUzLUFqbGJOSlFlRnpMUU1LellHQ01leTdlc1g5RFJGaVBHZk9oRQ?oc=5)
@@ -29,7 +29,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 9 outlets · first report 37 h ago · [news](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbVZFMjJrVEUwWkczdUNvbkdoMG5WLTU0eTBqVXA4RkE3WFZ0TmVPendQT3VlWVZBLTJibFpEdERWV09qQUFhRlU2WUUxSzUyVXNfa21WODd5RkF4bHg2ZWZNb2dEMmdINFVJUlQtbTQ3OXB3SHA4azV3WWlBWFVPSXlSTkk2bU9taXZpTWNDUjRrYjI2RWJtZkdLcG05MUhoT05TaXppTklRcldKUVQ4VXY4QlZMdE1s?oc=5)
 - **49** 🇺🇸 **Ted Grossman death** — Actor and stuntman Ted Grossman, known for his work in Jaws and Indiana Jones, has died at age 95.
   - Angle: Jaws and Indiana Jones Actor Ted Grossman Dies at 95 · Show: photos
-  - 11 outlets · first report 15 h ago · [news](https://news.google.com/rss/articles/CBMioAFBVV95cUxOR1hxQWdNRnlfZUJ4TTNRMzdQelVENUt1T0ZBdXM0NWcxVTVrS29Tbzk3enlreW9YSHFuWmZGUGlkaGpLM0NNcHdtdVktWFppMkpDaEJXekZLTnR1ellXWFZ5Y3prNTUyN1ZPNy0xd1k1UVBnUEhPQXEyZ3JISHJ5YkJFTlBQUTkyeVpyVDFzVlFQNmhEV09ZbHlBal9IaDVB?oc=5)
+  - 11 outlets · first report 16 h ago · [news](https://news.google.com/rss/articles/CBMioAFBVV95cUxOR1hxQWdNRnlfZUJ4TTNRMzdQelVENUt1T0ZBdXM0NWcxVTVrS29Tbzk3enlreW9YSHFuWmZGUGlkaGpLM0NNcHdtdVktWFppMkpDaEJXekZLTnR1ellXWFZ5Y3prNTUyN1ZPNy0xd1k1UVBnUEhPQXEyZ3JISHJ5YkJFTlBQUTkyeVpyVDFzVlFQNmhEV09ZbHlBal9IaDVB?oc=5)
 - **47** **Enhanced Games track star death** — An Olympic track star who recently joined the controversial Enhanced Games tragically passed away at age 28.
   - Angle: Olympic Track Star Who Joined Enhanced Games Tragically Dies at 28 · Show: athlete archive photos
   - 4 outlets · first report 14 h ago · [news](https://news.google.com/rss/articles/CBMisAFBVV95cUxQSHNKMDI1M0N3MWJXbUlmekJPTjBZNWtyV05xTGtwRzFIRktfX0JxdGdwYWI5Y0hWQlpMS0hqZlJPb0FubWZ5a2NFdGt6NVBJQlRSSGgtTXg5X1ZLdmlHN0Y0VDNiTjFELVFQSTU1cGVKSWUtc1dMQ0xfTzlCbjdSU2IyYnpBUy15QzV4eWh5RVdiOHZqUE1iN29RQWd1M2x1TnlqTnVzZVVDQk1WMHNZUA?oc=5)

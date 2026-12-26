@@ -7098,6 +7098,14 @@
     "incapacitated",
     "land",
     "officer"
+   ],
+   [
+    "become",
+    "first",
+    "incapacitated",
+    "land",
+    "officer",
+    "safely"
    ]
   ],
   "at": "2026-12-25T21:52:43+00:00",
@@ -7234,7 +7242,20 @@
   "what": "A massive landslide has forced the emergency closure of the Pacific Coast Highway near Malibu, California."
  },
  {
-  "alts": [],
+  "alts": [
+   [
+    "declared",
+    "emergency",
+    "eruption",
+    "familie",
+    "forced",
+    "governor",
+    "home",
+    "landfill",
+    "state",
+    "toxic"
+   ]
+  ],
   "at": "2026-12-26T03:53:47+00:00",
   "id": [
    "angeles",
@@ -7267,5 +7288,52 @@
    "worsening"
   ],
   "what": "California Governor Gavin Newsom declared a state of emergency for the Chiquita Canyon Landfill in Los Angeles County due to worsening underground temperatures and toxic emissions."
+ },
+ {
+  "alts": [],
+  "at": "2026-12-26T12:40:28+00:00",
+  "id": [
+   "arkansas",
+   "little",
+   "rock"
+  ],
+  "key": "3m-plant-explosion-arkansas",
+  "kind": "event",
+  "niche": "ENG",
+  "src": "first",
+  "tid": [
+   "arkansas"
+  ],
+  "tk": [
+   "explosion",
+   "fire",
+   "massive",
+   "occurred",
+   "plant"
+  ],
+  "what": "A massive explosion and fire occurred at a 3M plant near Little Rock, Arkansas."
+ },
+ {
+  "alts": [],
+  "at": "2026-12-26T12:40:28+00:00",
+  "id": [
+   "laredo"
+  ],
+  "key": "laredo-warehouse-collapse",
+  "kind": "update",
+  "niche": "ENG",
+  "src": "update",
+  "tid": [
+   "laredo"
+  ],
+  "tk": [
+   "buried",
+   "collapsed",
+   "three",
+   "wall",
+   "warehouse",
+   "worker"
+  ],
+  "what": "Three workers were buried when a warehouse wall collapsed in Laredo."
  }
 ]
