@@ -9145,6 +9145,33 @@
   "topic": "I-15 fatal crash",
   "us": true
  },
+ "i-5-vehicle-hazard": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-26T19:30:02+00:00",
+  "headlines": [
+   "Vehicle with hazard lights on along southbound I-5, Tracy CA"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-26T19:30:02+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQzQyQnVnNjdCeURMQ1ZTOURqeDFVSlppNnJtaFJ1SlVGT1JuMC1IV0o2aXRCMnRZYTZKaUFvZ2VSUVc0c0tCVWJZZVRHUVlHVHItNjJiYy1lVGlLQ0gya0tLS1g3M1Y0TmplRHhiRW4wWlFLT1BIcE9aS2RrcUQ3WWhiRnJyclNyQ084cml6YjVnbUZKMjloanZsSUR2dXlCMEVrRkQ4QnNMLXRmdHBXQUpNZ0RCOThp?oc=5",
+   "published": "2026-12-26T05:36:43+00:00",
+   "title": "Vehicle with hazard lights on along southbound I-5, Tracy CA"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQzQyQnVnNjdCeURMQ1ZTOURqeDFVSlppNnJtaFJ1SlVGT1JuMC1IV0o2aXRCMnRZYTZKaUFvZ2VSUVc0c0tCVWJZZVRHUVlHVHItNjJiYy1lVGlLQ0gya0tLS1g3M1Y0TmplRHhiRW4wWlFLT1BIcE9aS2RrcUQ3WWhiRnJyclNyQ084cml6YjVnbUZKMjloanZsSUR2dXlCMEVrRkQ4QnNMLXRmdHBXQUpNZ0RCOThp?oc=5",
+  "names": [],
+  "one_line": "A vehicle with hazard lights was reported on the southbound I-5 in Tracy, California.",
+  "recent": [],
+  "score": 10,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Vehicle with hazard lights on along southbound I-5, Tracy CA",
+  "topic": "I-5 vehicle hazard",
+  "us": true
+ },
  "i-64-repairs-reopening": {
   "alerted": null,
   "big_sent": false,
@@ -22746,47 +22773,6 @@
   ],
   "title": "Yankees Officially Part Ways With Titanic 6-foot-6 Slugger",
   "topic": "Yankees part ways with slugger",
-  "us": true
- },
- "young-artists-ferry-trip-france": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -35,
-  "first_seen": "2026-12-19T16:57:30+00:00",
-  "headlines": [
-   "Young artists invited to win family ferry trip to France",
-   "Students Hospitalized Abroad Following Suspected Food Poisoning amid School Cruise Trip"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-19T19:23:26+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOV0N2SzE2UU9NSVZoQlEtdGlGYlk3bUhOczhobkxZRExIT1pDTko5b2x0UElkUlFPdDdBblpzSWRoelJLMkN5OGlhS1FsTjlPbnF0MFRNNnlGYk00Q3REbGZvSUx6NE1oWFhyYzRJNHZvYjNtWlNwbmRTT29GelNfUWZLNWpQSHhGcEhPVm1kd2l3S0NrLUhMWmdhVFJYWmJvbzJiWmFFWmt4ekRyd2c?oc=5",
-   "published": "2026-12-19T19:17:08+00:00",
-   "title": "Students Hospitalized Abroad Following Suspected Food Poisoning amid School Cruise Trip"
-  },
-  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOV0N2SzE2UU9NSVZoQlEtdGlGYlk3bUhOczhobkxZRExIT1pDTko5b2x0UElkUlFPdDdBblpzSWRoelJLMkN5OGlhS1FsTjlPbnF0MFRNNnlGYk00Q3REbGZvSUx6NE1oWFhyYzRJNHZvYjNtWlNwbmRTT29GelNfUWZLNWpQSHhGcEhPVm1kd2l3S0NrLUhMWmdhVFJYWmJvbzJiWmFFWmt4ekRyd2c?oc=5",
-  "names": [],
-  "one_line": "Students were hospitalized abroad following suspected food poisoning during a school cruise trip.",
-  "recent": [
-   {
-    "published": "2026-12-19T09:15:00+00:00",
-    "source": "NorthernIrelandWorld",
-    "trade": false
-   },
-   {
-    "published": "2026-12-19T19:17:08+00:00",
-    "source": "People.com",
-    "trade": false
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "NorthernIrelandWorld",
-   "People.com"
-  ],
-  "title": "Students Hospitalized Abroad Following Suspected Food Poisoning amid School Cruise Trip",
-  "topic": "Young artists ferry trip to France contest",
   "us": true
  },
  "yt-bank-investment-in-oil-tankers": {

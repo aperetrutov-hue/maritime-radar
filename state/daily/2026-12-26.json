@@ -1,5 +1,5 @@
 {
- "ai_calls": 242,
+ "ai_calls": 246,
  "alerts": [],
  "blocked": [
   {
@@ -1562,6 +1562,13 @@
    "story": "seoul-ship-collision-spill",
    "title": "Korea Coast Guard Responds After Tankers Collide Off Southern Coast",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "i-5-vehicle-hazard",
+   "title": "Vehicle with hazard lights on along southbound I-5, Tracy CA",
+   "us": true
   }
  ],
  "morning_sent": true,
