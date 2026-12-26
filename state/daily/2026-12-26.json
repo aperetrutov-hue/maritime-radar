@@ -1,5 +1,5 @@
 {
- "ai_calls": 63,
+ "ai_calls": 64,
  "alerts": [],
  "blocked": [
   {
@@ -56,6 +56,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "US warship spotted off Cuba coast amid fears of possible military strike: Report"
+  },
+  {
+   "conf": 90,
+   "reason": "Projectile strike on oil tanker in the Gulf of Oman",
+   "title": "Gulf of Oman: Two Indian Seafarers Missing, Three Injured in Projectile Strike Involving Oil Tanker MT Al Tarf"
   }
  ],
  "items": [
@@ -289,6 +294,55 @@
    "story": "local-gas-leak",
    "title": "4 hospitalized with non-life-threatening injuries after Conshohocken house fire",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "jindo-tanker-collision",
+   "title": "S. Korea says leaks sealed after tanker crash",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "none",
+   "title": "US Navy warship seen off Cuba by ​passengers on cruise ship, Reuters says",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "none",
+   "title": "Beyond the Sea: -14% Fuel Use for a Chemical Tanker With a 1/4-Scale Kite",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "local-medical-emergency",
+   "title": "Man falls in front of Franklin and South Ferry Streets, Albany NY",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 40,
+   "story": "lampedusa-migrant-shipwreck-dec-2026",
+   "title": "Migrant crossings to Crete leave 1 dead, over 250 arrivals",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 35,
+   "story": "china-coast-guard-rescue",
+   "title": "Indian Coast Guard Provides Emergency Medical Assistance to Fishermen | Hindustan Times",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "none",
+   "title": "Worker dies in 10-meter fall at Hanwha Ocean's Geoje shipyard on Christmas Day",
+   "us": false
   }
  ],
  "morning_sent": false,
