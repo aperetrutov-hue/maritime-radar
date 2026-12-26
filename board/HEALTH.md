@@ -1,17 +1,23 @@
-# News board — Sat 26 Dec 05:14 Vilnius
+# News board — Sat 26 Dec 05:19 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## HEALTH
+- **66** 🇺🇸 📹 **Ford Bronco Sport carbon monoxide lawsuits** — Ford faces lawsuits and advisories over Bronco Sport carbon monoxide leaks linked to deaths and a 704,000-vehicle recall.
+  - Angle: Families Sue Ford Over Bronco Sport Carbon Monoxide Deaths After Recall · Show: Ford Bronco Sport SUVs · Next: court hearing
+  - 12 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMinAFBVV95cUxNN0hjU3Z6NWUzZHNndUhmTk9aNjZpWGNkemowekJaRXJnRjZVbDVUQkRUdnVyOENuV0c0OWllekh2YzNCSUhTOWUtQWZod3R3bmxoNWI3VkhvRGhZUjFUNXBFV0lPS19rb0d4RGJmLW5mUTVlOW43WTg0ZDl4blpxQ19ueVlMaE1xVVA5eHlxeWt0eFFna0RrbDJ5eUI?oc=5)
 - **55** 🇺🇸 **Bird flu LA** — LA County has implemented emergency restrictions at live poultry markets following an H5 bird flu outbreak.
   - Angle: LA County Issues Emergency Rules After Bird Flu Hits Poultry Markets · Show: poultry market footage · Next: Health department update
   - 5 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNT3FFcGFOVnZ2WnduZ3A5VDdjQ3VKOWltSkREdUJNcnRwdzlNV2lIeEFTU0dNTzBfQ1BPZzhXbHZDWV9pUG1fUTN0QzlYTUFwMW1HOXJkbDNIcXo2dXlVekhyNmljZTZlQmh5WjhXM25weHJKeHNuYjZJeUc1TTVaNEQwRXBHWlhaZzQ2cnc4R1FSa3k4a1R1QmV3bWYtVUZseU9BQ2RVWDkxdFU3djJtVGhsSzhaUHhiRUV4ekdOeVdEVXRwVWprTHVZZUROcWJpbko1OHNDVWlib00?oc=5)
+- **51** 🇺🇸 **RAWR raw cat food salmonella recall** — Popular frozen raw cat food was recalled across 17 states and DC due to potential Salmonella contamination.
+  - Angle: Popular Frozen Raw Cat Food Recalled in 17 States Over Salmonella Risk · Show: recalled cat food packaging photos · Next: FDA safety update
+  - 19 outlets · first report 38 h ago · [news](https://news.google.com/rss/articles/CBMivgFBVV95cUxQN29WLVFyeXVWWnh0Zng5VWs3OWFnN0hkSkFUdEpVUHMxclJLYW5lM3JmUDFPS2tfbXJNZE1YUlZCWWF0WHpyYkZoV256TmZFbmYxX01ZajhXZm0ybk5KdDVoYTh2Y1I4VU9RVFhhWjlZNW5TRnFTYVotWGNBV3NPRDZpcG9yYUJtaGVmOGx6aWcwN0FBY1llZVM1TlMxOEhVeHQ3U0Z1ZkpYeWNhbkhJZW5ZVnBrV1F3ekZRVHFn?oc=5)
 - **47** 🇺🇸 **King County measles outbreak** — A fourth child has been diagnosed with measles in King County, Washington, within the past week.
   - Angle: Fourth Measles Case Reported in King County Child in One Week · Show: health department sign · Next: Health department update
   - 7 outlets · first report 32 h ago · [news](https://news.google.com/rss/articles/CBMikgJBVV95cUxPMWU5aWpFekRzMFR5cVhwdTFab3dISi1NZFl1ckVCb21fUy1xVjA2aEJvcGtpdi1SZ3VvQzMtMmVkbHM5UmVIR3BlUlZINk9nNXRQUTNFV0M3bUhuemxPR0xyRUZPblRfLW8xYzlsRTJJYVFxRURQa0hFVW1BTEdIbEFRSTE1ekFKXzhpU1hmWnNMRE9SREJtWUEwVHpicksxdEs3WWhjV09WSjZSU09uVVgwRHZpNzVyV1ZWemhORW9BZ01oS3JaNFZhU2liWnozS0hGeExodk5VV1dkOTF6N2p0czFTLU9XRGZ6SjRsdHBROGZoLXk0dnJJbS1KQjNVdDBfOXBHVDlTbXQyc1BDcUlB?oc=5)
 - **45** 🇺🇸 **LA bird flu health order** — Los Angeles County has issued a health order following new bird flu detections tied to live poultry markets.
   - Angle: LA County Issues Health Order Over Bird Flu · Show: poultry market photo
-  - 3 outlets · first report 34 h ago · [news](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNT3FFcGFOVnZ2WnduZ3A5VDdjQ3VKOWltSkREdUJNcnRwdzlNV2lIeEFTU0dNTzBfQ1BPZzhXbHZDWV9pUG1fUTN0QzlYTUFwMW1HOXJkbDNIcXo2dXlVekhyNmljZTZlQmh5WjhXM25weHJKeHNuYjZJeUc1TTVaNEQwRXBHWlhaZzQ2cnc4R1FSa3k4a1R1QmV3bWYtVUZseU9BQ2RVWDkxdFU3djJtVGhsSzhaUHhiRUV4ekdOeVdEVXRwVWprTHVZZUROcWJpbko1OHNDVWlib00?oc=5)
+  - 3 outlets · first report 35 h ago · [news](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNT3FFcGFOVnZ2WnduZ3A5VDdjQ3VKOWltSkREdUJNcnRwdzlNV2lIeEFTU0dNTzBfQ1BPZzhXbHZDWV9pUG1fUTN0QzlYTUFwMW1HOXJkbDNIcXo2dXlVekhyNmljZTZlQmh5WjhXM25weHJKeHNuYjZJeUc1TTVaNEQwRXBHWlhaZzQ2cnc4R1FSa3k4a1R1QmV3bWYtVUZseU9BQ2RVWDkxdFU3djJtVGhsSzhaUHhiRUV4ekdOeVdEVXRwVWprTHVZZUROcWJpbko1OHNDVWlib00?oc=5)
 - **41** 🇺🇸 **bird-flu-la-county** — 
   - Angle: LA County Issues Health Order Amid Bird Flu Threat · Show: health order document
   - 3 outlets · first report 40 h ago · [news](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNT3FFcGFOVnZ2WnduZ3A5VDdjQ3VKOWltSkREdUJNcnRwdzlNV2lIeEFTU0dNTzBfQ1BPZzhXbHZDWV9pUG1fUTN0QzlYTUFwMW1HOXJkbDNIcXo2dXlVekhyNmljZTZlQmh5WjhXM25weHJKeHNuYjZJeUc1TTVaNEQwRXBHWlhaZzQ2cnc4R1FSa3k4a1R1QmV3bWYtVUZseU9BQ2RVWDkxdFU3djJtVGhsSzhaUHhiRUV4ekdOeVdEVXRwVWprTHVZZUROcWJpbko1OHNDVWlib00?oc=5)

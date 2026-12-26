@@ -1,14 +1,11 @@
-# News board — Sat 26 Dec 05:14 Vilnius
+# News board — Sat 26 Dec 05:19 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## DISASTER
-- **88** 🇺🇸 🎥 📨 sent **Malibu PCH landslide** — A landslide has closed the Pacific Coast Highway at the Los Angeles and Ventura county line.
-  - Angle: Landslide closes PCH in Malibu at the Los Angeles, Ventura county line · Show: aerial landslide video · Next: road reopening
-  - 53 outlets · first report 30 h ago · YT best: CBS LA 249K in 10h · [news](https://youtu.be/6bg9xEH3t7U)
-- **78** 🇺🇸 🎥 **Albuquerque house explosion** — A house exploded in Albuquerque following a car crash.
-  - Angle: House explodes following car crash in Albuquerque · Show: house aftermath · Next: investigation report
-  - 0 outlets · first report 32 h ago · YT best: KOAT 157K in 31.3h · [news](https://youtu.be/A5al3_MACM0)
+- **88** 🇺🇸 🎥 📨 sent **Malibu PCH landslide closure** — A massive Christmas landslide shut down part of the Pacific Coast Highway in Malibu near the county line.
+  - Angle: Massive Christmas Landslide Shuts Down Pacific Coast Highway in Malibu · Show: drone view of PCH landslide · Next: PCH reopening estimate
+  - 53 outlets · first report 30 h ago · YT best: CBS LA 249K in 10h · [news](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeFYwLXlOcjQxYVZBR2YtZVBOSjc5bHZ4cmoweklkR3FPWFVQZXNXM0ZKdVEwdUo4Tk92WFhPYXp2NERBNGQzOEhiRUdzT0laNUtPNk1MVFJDbkNpbFJLeXN4MmtybXRUdU5oRVdQSXhhbUNpdU10UGVCNGZhTk5OajZZS2FfZmxROXZOM2kzcnNyUGhpRlV4VTN1ZHN0OEhFZkZuVUhBVF85QQ?oc=5)
 - **74** 🇺🇸 🎥 **Peru landslide and Malibu PCH mudslide** — The death toll from a devastating landslide in southern Peru climbed to 64 while a separate Christmas landslide closed the PCH near Malibu.
   - Angle: Death toll from southern Peru landslide climbs to 64 as PCH closes in Malibu · Show: aerial footage of massive landslide over highway · Next: Rescue operation status update
   - 36 outlets · first report 31 h ago · [news](https://news.google.com/rss/articles/CBMif0FVX3lxTE53R21SNEVYTU8wbm01UzZ4TkM4eXl4RGQ0U3ZHYkhCV0xPSjA0YllhMXBRbmZaX0xBRmNSMGl2MGNtaVJjaG1TU3Y2akJISmV1dWViV2hnN2t5MWh1TUV2NUExOUpDbDNJRTZrNVFqQTJKZktEaXRMci1EcVRYM0E?oc=5)
@@ -18,12 +15,9 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **70** 🎥 **Peru landslide disaster Puno** — The death toll from a massive landslide in Peru's southern Puno region climbed to 64 as over 10,000 remain isolated.
   - Angle: Death Toll From Landslide in Southern Peru Climbs to 64 · Show: aerial footage of mudslide devastation · Next: Emergency response update
   - 19 outlets · first report 32 h ago · [news](https://news.google.com/rss/articles/CBMif0FVX3lxTE53R21SNEVYTU8wbm01UzZ4TkM4eXl4RGQ0U3ZHYkhCV0xPSjA0YllhMXBRbmZaX0xBRmNSMGl2MGNtaVJjaG1TU3Y2akJISmV1dWViV2hnN2t5MWh1TUV2NUExOUpDbDNJRTZrNVFqQTJKZktEaXRMci1EcVRYM0E?oc=5)
-- **66** 🇺🇸 📹 **Chiquita Canyon Landfill emergency** — California Governor Gavin Newsom declared a state of emergency at the Chiquita Canyon Landfill.
-  - Angle: Newsom Declares Emergency at Chiquita Canyon Landfill · Show: landfill aerials · Next: containment update
-  - 22 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMiakFVX3lxTFB5RjV5NUxsbFNFX2wwT21rRFJocEYxWENZUzNkRHRDZGhGNktOM1d3Mktib1NwNHdySm5mOEhVZVk0cUNSVkhQcEk2d2JyMWE0T2xicXdUcEd1eFNsWXl2U0JEazY1R2N4TVE?oc=5)
 - **66** 🇺🇸 📹 **Chiquita Canyon Landfill emergency** — California Governor Newsom declared a state of emergency following an explosion at the Chiquita Canyon Landfill.
   - Angle: State of emergency at Chiquita Canyon Landfill · Show: landfill site aerials
-  - 6 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMivgFBVV95cUxNOGY0dU1zU3g5Y0gxUVZCcmhfSklBZTFxcWV5OEcwaTFRZzRYU1dJYkFIaDI4c3NicmVleDNfanRsWkRhcVlDc3JIYkhuRFNPWjNZWV9sY1dPZ29kcHFzX3ZfTmE0VVhnb0M4czlUdndCeWJSaUxtTVR0c1Z5cUJMTUdScm5Wbm9FWGJmTkFKbzVLam1TclM5aVVjZHdTejhPamY0dnc1N285Q1Vnd1IwLTE3bFJfZU8zaC0xSzBB?oc=5)
+  - 6 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMivgFBVV95cUxNOGY0dU1zU3g5Y0gxUVZCcmhfSklBZTFxcWV5OEcwaTFRZzRYU1dJYkFIaDI4c3NicmVleDNfanRsWkRhcVlDc3JIYkhuRFNPWjNZWV9sY1dPZ29kcHFzX3ZfTmE0VVhnb0M4czlUdndCeWJSaUxtTVR0c1Z5cUJMTUdScm5Wbm9FWGJmTkFKbzVLam1TclM5aVVjZHdTejhPamY0dnc1N285Q1Vnd1IwLTE3bFJfZU8zaC0xSzBB?oc=5)
 - **66** 🎥 **Kinshasa flooding** — Flooding in Kinshasa, DR Congo, has killed at least 115 people with 12 still missing.
   - Angle: At least 115 people killed in DR Congo after days of flooding in Kinshasa · Show: flood footage · Next: updated death toll
   - 47 outlets · first report 33 h ago · [news](https://news.google.com/rss/articles/CBMimwFBVV95cUxOeWdvS3hMRERrblF1U29BSlAtN2hnNGF5bmJTWndsc0RSeGgxOTNZYW5lUjdmTGo5ZlJZZUF0YldXUmF2MExFaS1ZRm5xM05UcU1lNWJWbWs0NEZqdWVtdU9janlSMFZtZVNMakc5RHpqVnZMVjBxR0lWQ0Fhc1M5QnhMSGZrcEIwQjlENUxFZnNZTnFnSTRQX2E3Zw?oc=5)
@@ -42,15 +36,9 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **62** 🎥 **Peru southern mudslide disaster** — The death toll from severe El Nino-triggered mudslides in southern Peru climbed to 73 as rescue operations continued.
   - Angle: Death Toll from El Nino Mudslide in Southern Peru Climbs to 73 · Show: mudslide disaster aerials · Next: Emergency rescue update
   - 29 outlets · first report 46 h ago · [news](https://news.google.com/rss/articles/CBMimAFBVV95cUxOM2lNaEpUa2RjS0FKUVo2WlV5RUJ3TlItVWFEZ1VEeXM4N095Vm1IdzZUUTQtUlRER0h1bjNKN29GQ2s0ekV4d2pUd2U4anlNQ0poVk04OURSUVo3aFJrOG1hRVUzQi1rNjF3RExfeGFNYno3NDRra0RvMk0xS0RyMmRSN1BhZlVGRXQ3T2U2cmZNZ1J6bjlGYw?oc=5)
-- **60** 📹 **Kinshasa flooding disaster** — At least 115 people are dead after severe flooding in Kinshasa, DR Congo.
-  - Angle: 115 Dead in Kinshasa: Massive Flooding Devastates DR Congo Capital · Show: aerial flood video
-  - 32 outlets · first report 33 h ago · [news](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeUFHeGh3TE9UdnJtVFJISDU0OVFBNGlyUjVDT3FvMDlVdUQ3STZpb0syYXMwSEdxcU5JWFJYaEg4WUNfOHctQ01UWkh3dklJMW1nWXR1ZTAteHBleHgyTmJPNXBwdG9pRGRFM0FibjIxSDVEc2c4WFRHcjktak40bjYyYVZyMVhwcnE3ZGtkQ2FpWXRXVzU1Y0hMSnF2VXJsYUlYRXhRMTcwUVFzblpFZEc3ZEV3Ukxk?oc=5)
 - **58** 🎥 **Assiut building collapse** — Two people were killed when a three-story residential building collapsed in the Assiut governorate of Egypt.
   - Angle: Moment building collapses in Egypt’s Assiut governorate · Show: collapse footage · Next: search and rescue completion
   - 9 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1CV2pGdFdCQlRTYWJiNkk3N2d3WkYyWFhpUWQtS0dhOHBsbEF3cU9QSXFHNkFaYnZzR01xajN0TmJXWjJ4VkJ2U0dHQlRaLTdY?oc=5)
-- **58** 📹 **Meghalaya coal mine explosion** — At least eight people were killed in an explosion at an illegal rat-hole coal mine in Meghalaya, India, with several others feared trapped.
-  - Angle: 8 Killed in Illegal Meghalaya Coal Mine Explosion · Show: mine site aftermath · Next: recovery of trapped miners
-  - 41 outlets · first report 16 h ago · [news](https://news.google.com/rss/articles/CBMirwFBVV95cUxPR1BMcDdYVlliZWtYV1kzSW5TcGFsQkZnc3JiNUVzZXk4ZWhEYnlPQWlsMjA5VlZiRTk5azlDSDFGb2MyQUlIanRZTUdSRHlpZVJpMFJDSUNJaDF2SUdnMUZ6cTl3VTc4ejlvdEFxMDVEZjl1VHVBV1VqSDRFd1lWV1JGNDZYaXo4aDdLSlVNbFhhVFpWOWFRUlpTemNDLXl3aGtRUDh4NTVKdjZ6bDJ3?oc=5)
 - **56** 📹 **Peru landslide disaster** — A massive landslide in Peru has killed 61 people with dozens still missing.
   - Angle: Peru landslide: 61 dead as rescue efforts continue · Show: aerial landslide footage · Next: final death toll confirmation
   - 34 outlets · first report 45 h ago · [news](https://news.google.com/rss/articles/CBMixAFBVV95cUxPSzR3N21UckhENXIzOXBxcm9ncWxkZ3ZDVUVjSkxtX0d0WGE4WVVpeXJDd3NfMk16OFg4M1NucFBzLXVyM1c1UVZEX2hoOWt1Y3YySlRCazRMR0M2WVNMdzFocVNRQkRZLWYwR0d4SGRBV0QwWmx1aEIxUjluWHlGVjhHeTdoWGNxYnRBQXBZRklFUVg3NGI4WjNMWlhJN1p2R0lhbUx3anp4eXBFUkl1U0VXb2FXdXZVYVJkZmVOaVlnQkNa?oc=5)
@@ -87,6 +75,9 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **48** 🎥 **Christchurch wildfire emergency** — States of emergency have been declared in Christchurch and Selwyn, New Zealand, as wildfires force evacuations.
   - Angle: States of Emergency Declared as Wildfires Threaten Christchurch · Show: wildfire aerial footage
   - 3 outlets · first report 31 h ago · [news](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOakI0Qnc3T0d2aFJ1V3drMnFyTUhVS2dTRTBwTUlSa2RfTHp2eXlOUGloSFkwVE1FdmZZRnVubEZJMEIwSEJoT0lVUnZjUHQwZGd3bDNaWWdYeXhxeURjYWRWXzVNUEtocElkTkZ4YW5SU04wZHhCeWdjcFpxNGxsTHJ1dHN0dUhwMTZDbE1NdXRkQ1lPOThlODZyRmVPclhnU3FnM3B4RGZ6S0dHS2hxcktnVmhjZG1vZzNpR0xjUHpDME1NcnZXVHJxaHc3T1FIUmNZ?oc=5)
+- **48** 📹 **Kinshasa flooding disaster** — At least 115 people have been killed following days of severe flooding in Kinshasa, Democratic Republic of Congo.
+  - Angle: 115 Dead in Kinshasa Floods: Capital Devastated · Show: flood aftermath
+  - 14 outlets · first report 33 h ago · [news](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPLTUtTW5pNXNrQWdCX0xsSTRJNkxZaGRKQ19tOEl3TnU1alVtZ1Zod3NiOWRNSTRYOWU3am9mMExheXhqV3pZcHJKZlktSjh2dkg4czYyWlA4NjFxbklzczItaExvaUtXQVRtOW40VV9mc1A5SnJjMF9lZ2QwRV9rS01WWnJuWWNITXp6eURfMGItajhOdHZjTXF6RVNUdk44UkdkS0s5ZVU4d2xuWjZrcGxTdmRJb1A4WDV5T3otVjZSVGZEOTBnWmRheDJtalhUb1RmbEJvcw?oc=5)
 - **47** 📹 **Peru landslide** — The death toll from a massive mudslide in southern Peru has risen to 64 as rescue efforts continue.
   - Angle: Peru Landslide Death Toll Climbs to 64 · Show: landslide aftermath · Next: rescue operation conclusion
   - 25 outlets · first report 35 h ago · [news](https://news.google.com/rss/articles/CBMimAFBVV95cUxOM2lNaEpUa2RjS0FKUVo2WlV5RUJ3TlItVWFEZ1VEeXM4N095Vm1IdzZUUTQtUlRER0h1bjNKN29GQ2s0ekV4d2pUd2U4anlNQ0poVk04OURSUVo3aFJrOG1hRVUzQi1rNjF3RExfeGFNYno3NDRra0RvMk0xS0RyMmRSN1BhZlVGRXQ3T2U2cmZNZ1J6bjlGYw?oc=5)
@@ -111,9 +102,6 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **44** 📹 **Congo flooding disaster** — At least 115 people have been killed by severe flooding in Kinshasa, Democratic Republic of Congo.
   - Angle: At least 115 dead in Kinshasa flooding · Show: flooded streets
   - 22 outlets · first report 46 h ago · [news](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPLTUtTW5pNXNrQWdCX0xsSTRJNkxZaGRKQ19tOEl3TnU1alVtZ1Zod3NiOWRNSTRYOWU3am9mMExheXhqV3pZcHJKZlktSjh2dkg4czYyWlA4NjFxbklzczItaExvaUtXQVRtOW40VV9mc1A5SnJjMF9lZ2QwRV9rS01WWnJuWWNITXp6eURfMGItajhOdHZjTXF6RVNUdk44UkdkS0s5ZVU4d2xuWjZrcGxTdmRJb1A4WDV5T3otVjZSVGZEOTBnWmRheDJtalhUb1RmbEJvcw?oc=5)
-- **44** 📹 **Kinshasa flooding disaster** — At least 115 people are dead following catastrophic flooding in Kinshasa.
-  - Angle: Kinshasa Flooding Disaster: At Least 115 Dead in Congo · Show: flood aftermath footage
-  - 29 outlets · first report 46 h ago · [news](https://news.google.com/rss/articles/CBMif0FVX3lxTFBMLWt1T1lBdXNKTEc0cWpGUXpNV1hfd1pCcnprZF94LTlBeFZPWXBIVFpVOUlRcXJkTTU3SkRRbnNOQVpNZlI3SUQzQ3JHQU4wQnBWLUFsMjFlRUNCUEpnay1RSW1ndnVtNWEzN3lBQmNwZUxhbEx4RWZnMGFsVkU?oc=5)
 - **43** **Avalanche warning** — Avalanche Canada issued a special public advisory warning for the backcountry of Western Alberta and Interior B.C. over the Christmas break.
   - Angle: Special avalanche warning for Western Alberta and BC · Show: mountain photos
   - 8 outlets · first report 37 h ago · [news](https://news.google.com/rss/articles/CBMixgFBVV95cUxPdXh2cHkwQURGZTkxbUMwUFlmRXRjckdWbVNuZlJzMDN0OEJHdUVUeGt0NjdMY1F6RGpZQ3BTUzh1bHdBbDV1UVpYdTdrX3RmSzZEazlFTjNnandJa3dERGpWZEFZMklOcGNhVHdGWjVrN3JNUFZIUkMyeDNfc3VUYzNBdzFwelg3WjlOWkxLV2F5ZmhXb0lTVkVyWkVkNXNFeDU2R285cWJXMU5GVGN2Q0dNOUFzQWowWHEwOTJDcnYxdUUyTXc?oc=5)

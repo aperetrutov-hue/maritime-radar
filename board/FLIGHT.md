@@ -1,4 +1,4 @@
-# News board — Sat 26 Dec 05:14 Vilnius
+# News board — Sat 26 Dec 05:19 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -8,19 +8,19 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 2 outlets · first report 33 h ago · YT best: Global Weather Network 396K in 8.2h · [news](https://news.google.com/rss/articles/CBMijwFBVV95cUxOUDdMSXhqc2p6b2pDTnBjMmY5bFFWQ1UybGFZR3BodDRTX0xianFYSnJmemFFWEpnUXlPUFR4azhNQWVfeUl1TF94SnltcFJ6YWs3ZmZibS1qQXc3SlNDZHdaV1FSbjZieGxXeFNHTGtmMDFTYkVEX2NpT3dPWURkaHNMdXZySC1keFZSUWtCQQ?oc=5)
 - **90** 🇺🇸 🎥 **Delta plane MSP taxiway incident** — A Delta flight slid off an icy taxiway at Minneapolis-St. Paul International Airport with 196 aboard.
   - Angle: Delta Plane Goes Off Taxiway at MSP Airport Amid Heavy Snow · Show: aircraft in snow · Next: FAA preliminary incident report
-  - 2 outlets · first report 32 h ago · YT best: WCCO 98K in 22.7h · [news](https://youtu.be/83hj1sWgpnk)
+  - 2 outlets · first report 33 h ago · YT best: WCCO 98K in 22.7h · [news](https://youtu.be/83hj1sWgpnk)
 - **88** 🇺🇸 🎥 **US Christmas storm travel** — Severe Christmas storms caused 10,000 flight delays and a Delta jet to skid off a taxiway in Minneapolis.
   - Angle: Christmas Travel Nightmare: 10,000 Flights Delayed as Storm Slams US · Show: airport chaos, storm video
   - 2 outlets · first report 26 h ago · YT best: WHAS11 216K in 6.1h · [news](https://news.google.com/rss/articles/CBMi9AFBVV95cUxNUGk0YTJuZGhGY2ZVLVZkams3Rk5BWm9KSC1ESE1YRVZObmItS2loVlQ0SDNlZnRmVGZjNTNOS2ZtYkRNR1owb2NtdUJ0R0kwbndqeENxeVRTeF8tQ3VKOUFZVVQ5WWpDNndiRmJRM1hqQktfZFJWNlFFNkZaMlE2RjFNTFdUaHdha2lEdklfd2txVEIxLW4ySlNOek1sb3RBcE9hOUhjR2tOTU16RHJtMU9pa1BLNDMwUkRPalc2d0U4b0JsSXVtQUozQjRMTWpJc1ZVX01HNzlWaVRuTjljQ3d2X2NrNFFOMFFNa3ZwNFBsakVn0gH6AUFVX3lxTE4yejNqYXVRRVFHSmt0TmNzVmNNRUsxZXhWa1FDTkJzQjhWUGFRY1kxR0ZEVFNoVDN2SllnZmk5cFF1bXdWaEpyb0lwOWlTVHNMMjhEbkJzQmZFUzV5QUN6ckVsLTBXX1dPU0FCYm1ETlFIc2hUbEZPTlloSWluYzFOREdVNDY3ZnJjc3JTY0xVM0F0THVYQUI3RWp3S2ZEbGloQllRNnEwbWNFQ0VkUnVnNzVER0JDem41WDQ4RzMwWXB5dy1uSjJBYzZvU20xaU9ZQXN4RmlMM213VzE0aUZfa0NlOXRhVXhMbG1ud3ZMSHg1bXNoaWJjbnc?oc=5)
-- **84** 🇺🇸 🎥 **Delta flight MSP taxiway slide** — A Delta A321neo with 196 people on board slid off an icy taxiway at Minneapolis-St. Paul Airport.
-  - Angle: Delta A321neo carrying 196 people slides off icy taxiway at Minneapolis on Christmas Eve · Show: plane in snow · Next: NTSB report
-  - 18 outlets · first report 32 h ago · YT best: WSB-TV 31K in 1h · [news](https://news.google.com/rss/articles/CBMijgFBVV95cUxOb29aUExVMDBGS25RUVIzTF90cFdfaGlaTXNzVFpyU2s3RWllLXNQT3dfQm12aXBDb0Joa0FoYWxfNlhQZFpLa1U2cGlxMDB2eWpUREYteXdpcWo0UkRscC1oeHBVUWdpZ2p1UXRlZWQzMDJMTXNpeTZabGtNZnJfSVNhakVpcWZlZW5kT3p3?oc=5)
+- **84** 🇺🇸 🎥 **Delta MSP taxiway slide** — A Delta A321neo with 196 people on board slid off an icy taxiway at Minneapolis-St. Paul Airport.
+  - Angle: Delta plane slides off taxiway amid snow in Minnesota · Show: plane on taxiway · Next: NTSB report
+  - 18 outlets · first report 32 h ago · YT best: WSB-TV 31K in 1h · [news](https://news.google.com/rss/articles/CBMikAFBVV95cUxOTUg3TEpFT1ZKZmNGSHlwbWhMckpFUk9melA1MnQ0MlFVUzdmYkstN29hTDdTazdTQWJhc1FlTVRfNEtMTjlqZ1JRN196NjgycnZ5RV9UaUZQOUJOR29fOWw5ZlYxM3g3Mk9EbXo1TUNYUnhiTUZUZ2VscFlZeWRZV3I3NWZqUG53SF9EcXVZMkg?oc=5)
 - **84** 🇺🇸 🎥 **Delta plane taxiway slide** — A Delta flight slid off a taxiway at Minneapolis-St. Paul International Airport during a Christmas Eve snowstorm.
   - Angle: Delta plane slides off snowy taxiway at MSP Airport · Show: plane on snow · Next: NTSB preliminary report
   - 9 outlets · first report 31 h ago · YT best: WSB-TV 36K in 1.5h · [news](https://news.google.com/rss/articles/CBMikgFBVV95cUxPcXl3YVU0TURsdlE5RWZXRmExWG9weFJCNXhpbnpYd29ZaEZpV1FUa1dVdWxuU0daVFJwdXY4YTVBRTFlOVhuNlUwVW9jdkZVVDJlLUxGaG1ZSS10NVE3UUJqTUlLcUxfMkdMVHE4VWFsZkotVlEtNHlWNXVjMzFzTld4WUsyQnpBbENNTEpyZHJRQQ?oc=5)
-- **82** 🇺🇸 🎥 📨 sent **Delta MSP taxiway incident** — A Delta A321neo carrying 196 passengers slid off an icy taxiway at Minneapolis-St. Paul Airport on Christmas Eve.
-  - Angle: Delta flight slides off icy taxiway at MSP Airport with 196 aboard · Show: plane on taxiway · Next: NTSB preliminary report
-  - 35 outlets · first report 41 h ago · YT best: WSB-TV 38K in 2h · [news](https://news.google.com/rss/articles/CBMimwFBVV95cUxNd0NmbkJRSXg0bElHNkJzTVFFTUx0YzZnUUpfcUQ1d2F2d3kwVlI1T3ZVRkVHUGJKajlaM2plLU8wV0kxS3VKNEc1QzRES1hETXd5UDNCOXpwUUlpdEhFTjUyQzc3Q29VTU1WOXdYWkxBMmdKQmRoNUMtM3d4QWtfcE9uU19wd0lubGJicTlvQ0JWOTZDYjhta0g1TdIBmwFBVV95cUxNd0NmbkJRSXg0bElHNkJzTVFFTUx0YzZnUUpfcUQ1d2F2d3kwVlI1T3ZVRkVHUGJKajlaM2plLU8wV0kxS3VKNEc1QzRES1hETXd5UDNCOXpwUUlpdEhFTjUyQzc3Q29VTU1WOXdYWkxBMmdKQmRoNUMtM3d4QWtfcE9uU19wd0lubGJicTlvQ0JWOTZDYjhta0g1TQ?oc=5)
+- **82** 🇺🇸 🎥 📨 sent **Delta MSP taxiway incident** — A Delta flight with 196 people aboard slid off an icy taxiway at Minneapolis-St. Paul Airport.
+  - Angle: Delta plane dug out hours after going off taxiway at MSP Airport · Show: plane in snow · Next: NTSB preliminary report
+  - 35 outlets · first report 41 h ago · YT best: WSB-TV 38K in 2h · [news](https://youtu.be/mrTbLSHDdwg)
 - **78** 🇺🇸 🎥 **Delta MSP runway incident** — A Delta flight with nearly 200 people on board slid off an icy runway at Minneapolis-St. Paul International Airport on Christmas Eve.
   - Angle: Delta plane slides off icy runway at MSP Airport · Show: plane on snowy runway · Next: NTSB preliminary report
   - 21 outlets · first report 41 h ago · YT best: WCCO 97K in 18.6h · [news](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNeW5UbU45TEdrQ29XVEhLRmpyemJsUkpxTWNkTG1fN0F6ZGJmd0E3SVJFX20wajdnY3BSbm5XNVgyU1NWd3VUaWRJQ3JoVXVaOGxUN240QzJUelVLQTNGOHpBNGsydVB0OUlaenR3QXNVR0lSUnN6R2JHekNTLWpaSGZVeWVuTkJnelBLbGJkcGxFaEs1cXZtQzloMDdwdkU1VGRSSjdMTTY5cVhTSHdlbldPaG5BN1BQdVZz?oc=5)
@@ -33,8 +33,8 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **78** 🇺🇸 📹 **FAA Christmas ground stop** — The FAA issued ground stops across the Northeast as severe storms caused widespread Christmas Eve travel delays.
   - Angle: FAA grounds flights as Christmas Eve storms cause nationwide travel chaos · Show: airport crowds · Next: FAA operational update
   - 2 outlets · first report 33 h ago · YT best: NewsNation 218K in 17.6h · [news](https://news.google.com/rss/articles/CBMijwFBVV95cUxOUDdMSXhqc2p6b2pDTnBjMmY5bFFWQ1UybGFZR3BodDRTX0xianFYSnJmemFFWEpnUXlPUFR4azhNQWVfeUl1TF94SnltcFJ6YWs3ZmZibS1qQXc3SlNDZHdaV1FSbjZieGxXeFNHTGtmMDFTYkVEX2NpT3dPWURkaHNMdXZySC1keFZSUWtCQQ?oc=5)
-- **78** 🇺🇸 🎥 **United flight emergency** — A United Airlines flight attendant assisted in landing an A321neo in Denver after the first officer became incapacitated mid-flight.
-  - Angle: Flight attendant helps land United plane after co-pilot becomes incapacitated · Show: none · Next: NTSB preliminary report
+- **78** 🇺🇸 🎥 **United flight incapacitated pilot** — A United Airlines flight landed safely in Denver after the first officer became incapacitated.
+  - Angle: United A321neo lands in Denver after first officer incapacitated, captain flies solo · Show: ATC audio · Next: NTSB report
   - 4 outlets · first report 11 h ago · YT best: Flight Follower 67K in 37.1h · [news](https://news.google.com/rss/articles/CBMilAFBVV95cUxOcS1MWkdjOFpHVUJnMWo2UGZaWGdkSDFOZ3hYQWxZWUgyZEJxby04WXozMUhWYlJlMmVLaXYxTWw4Z21COWE2ZGtrUWJCZnptd2o0bGlveFUzTElkRk9VeW5qbmRic28wRUR2MlRMRHE5R3Mzb2phNmNNaEprRTRzaEdQMmlYbHRvNFl3Z1dmTEl1WEVT?oc=5)
 - **78** 🇺🇸 📹 📨 sent **US airport ground stops** — The FAA has issued ground stops at major US airports due to a severe winter storm, causing widespread Christmas Eve travel disruptions.
   - Angle: Christmas Eve Travel Chaos: FAA Halts Flights at Major US Airports · Show: airport crowds · Next: flight resumption update
@@ -114,6 +114,9 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **54** 🎥 **Pelita Air emergency landing** — A Pelita Air flight made an emergency landing in Indonesia after a power bank caught fire in the cabin.
   - Angle: Power bank fire forces emergency landing on Indonesian flight · Show: cabin smoke · Next: Aviation authority report
   - 4 outlets · first report 39 h ago · [news](https://news.google.com/rss/articles/CBMi9gFBVV95cUxON29oTmw5Y3pyVTJVVWh6T2s5OTgyY0l3a1F5VWlxVTJHNEVucFBZMjZuNnVUcVVsbGJ5dmlMVmNSVVBVWkhudWhPNk1uWndDb3d4UTBvSnBON1RLSnE4dzBvQW9lcmNKTnhYMXlGbXNTWFBvSDRMZlNRV1A2WHlmNFh2QVRLQjhJZXFiT2ROWHl3SDJCam9BeFVuZmtsaFczOTBWR3Y5Y0lrdXZwb0tQaENaX2Y1Qm02LWFKMlctWnhtcm55ZjlTb2h4WEtvQTV4S3M2UEg5aktFOV94d2R3bXdGOUd1ZUppbDN4TGlLc25qdjFwSFHSAfsBQVVfeXFMUGV1R1pSNG9rbUNWa0JZRDJCenU0OTkyWmRETHN3anZZM0taYlJMUmU2QnJ4MGNkQVdzN1M2WVN2ZW5zcnIxSnVIRTZ5ZGQyOGRFUk1TU1BaVzhwYXBmemdPcUc3NkVJRXItOGVnU3BlOXNIYVo3U1YxRW8zS0VoQmthSThIYW1pT0REQnotaXBmWVYwR1l4MzFwaHk5dmZzb3FSR2c2UVVVZktHY3o4eUllX1RtRWlkd2NBd2sycVFPNHBUOHp4bXRJdW93VjZDMkVKTzdLalVTOHpicENubHN4c29faUtETnFIRmZTc2kwdGkyaGpmZWdiTWc?oc=5)
+- **52** 📹 **Indonesian flight lithium battery emergency** — An Indonesian flight made an emergency landing after a lithium battery device caught fire in the cabin.
+  - Angle: Lithium Battery Fire Forces Indonesian Plane to Make Emergency Landing · Show: aircraft on tarmac and passenger video · Next: airline safety report
+  - 2 outlets · first report 20 h ago · [news](https://news.google.com/rss/articles/CBMivgFBVV95cUxNVlFaLXo5TEZxa1pHVnVWU0hQbFJ0aU5BU2tOQy01eUxCa2J1akVKbVJ2clF5UTJETFJpUHEzYlVMYzlBY08yT2IwZ3NGRjVzVmgzeGFPaThmaGtrU29Mc1RuQVYwN21xMVlPNmFkOXM5MEI5dHg1eE50YzhpNTNLQWxNQkwyX0U3SWlfNnZ5OF9GYm9Lb3JyNUFFQllDMktDQW1pMFNLMHFpZVNOVm1UTHBKaXNONkVrdnJNYWh3?oc=5)
 - **51** 🎥 **Pelita Air flight emergency** — A Pelita Air flight made an emergency landing in Indonesia after a power bank fire filled the cabin with smoke.
   - Angle: Pelita Air Flight Makes Emergency Landing After Power Bank Fire · Show: cabin smoke video
   - 4 outlets · first report 39 h ago · YT best: NFL 306K in 4.5h · [news](https://news.google.com/rss/articles/CBMi9gFBVV95cUxON29oTmw5Y3pyVTJVVWh6T2s5OTgyY0l3a1F5VWlxVTJHNEVucFBZMjZuNnVUcVVsbGJ5dmlMVmNSVVBVWkhudWhPNk1uWndDb3d4UTBvSnBON1RLSnE4dzBvQW9lcmNKTnhYMXlGbXNTWFBvSDRMZlNRV1A2WHlmNFh2QVRLQjhJZXFiT2ROWHl3SDJCam9BeFVuZmtsaFczOTBWR3Y5Y0lrdXZwb0tQaENaX2Y1Qm02LWFKMlctWnhtcm55ZjlTb2h4WEtvQTV4S3M2UEg5aktFOV94d2R3bXdGOUd1ZUppbDN4TGlLc25qdjFwSFHSAfsBQVVfeXFMUGV1R1pSNG9rbUNWa0JZRDJCenU0OTkyWmRETHN3anZZM0taYlJMUmU2QnJ4MGNkQVdzN1M2WVN2ZW5zcnIxSnVIRTZ5ZGQyOGRFUk1TU1BaVzhwYXBmemdPcUc3NkVJRXItOGVnU3BlOXNIYVo3U1YxRW8zS0VoQmthSThIYW1pT0REQnotaXBmWVYwR1l4MzFwaHk5dmZzb3FSR2c2UVVVZktHY3o4eUllX1RtRWlkd2NBd2sycVFPNHBUOHp4bXRJdW93VjZDMkVKTzdLalVTOHpicENubHN4c29faUtETnFIRmZTc2kwdGkyaGpmZWdiTWc?oc=5)

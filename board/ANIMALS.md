@@ -1,4 +1,4 @@
-# News board — Sat 26 Dec 05:14 Vilnius
+# News board — Sat 26 Dec 05:19 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -27,6 +27,9 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **47** 🎥 **Chhattisgarh elephant attack** — An elephant linked to 17 deaths, including a 4-year-old girl, has been captured in Chhattisgarh, India.
   - Angle: Elephant linked to 17 deaths captured in India · Show: elephant capture video
   - 8 outlets · first report 35 h ago · [news](https://news.google.com/rss/articles/CBMitAFBVV95cUxPcTJUdHE3TDdRZUswWFY3NXlqQUNwRXhMcFE5QWdycW9pVm5tN200amRCTThGakpJZ0tlVkM0XzBFRURrVGhYbEFkS0hTSi1uMGRKc0VyWmNRRGVaeHJhTEExNEpSV1ZwMHlCbUh1QnowVHRTVHVEZmJuUVhnM1A4UHIydU9BT3AzOWxuemtXbGd5UjZIUV8tTnNBVjhjcy1QbGVVbklWS21CT1Ffd0NfcXZaQm3SAcIBQVVfeXFMT01qVHhZWktWRm5ZdGhjeGdTeWRrN1A0REdqeksyZzl0V0dsTkRQZjFtWEhBMFZwNlJlcThkN2JRTU9tYVRTRTJHbGRTSzBsR0F5X0FzMUpNTTNQOVJvMVZJS0l0SlFrQ0N3eC1LSlJMSURmbE1yLTgxVkx2bXp3MS1oTGV0aVE1a3RNY2FuaDRWTkxPNWFUV292WTJ5YUxKVUNrYk00Z0dKZHR5V1cyOXJueFlXYllqS2dCbGV3Y2JLM3c?oc=5)
-- **41** 📹 **Kodagu tiger attack** — A search operation involving 300 people and drones is underway for a tiger that killed an 82-year-old man in Kodagu.
-  - Angle: Tiger Hunt: 300 People and Drones Search for Man-Eater in Kodagu · Show: search operation footage · Next: Capture or killing of tiger
+- **45** 📹 **Kodagu tiger attack search operation** — Forest staff, Kumkis, and drones intensified the search for a tiger that mauled an 82-year-old estate owner to death in Kodagu.
+  - Angle: Kumkis and Drones Intensify Search for Tiger After Fatal Attack in Kodagu · Show: forest staff and drones searching for tiger · Next: tiger capture update
+  - 6 outlets · first report 23 h ago · [news](https://news.google.com/rss/articles/CBMiygFBVV95cUxQQVBQdkZmMlZsb3UxSFJVMFplSWd0MmRPSnZGcnVwYW9hQnE2NjFDU2dsU2tvbVoxMGFYelV0LURtem1LNUxScWRfdW1iX01vVDljMzNOb1FBN3NvVXdSckY5cDlHazZDMzQ3WUdEVGtGMllPSktQcFhWSXdxY1pXaUp6QUNEUmNJZmFGejVJRlBjWVFfT2xjSWN4cWJ0T2JFYjBzRU5ObVM0VW5QZFJsenk3REhaMVFpUk54Y0FqelAzYURmWEZzckJn0gHPAUFVX3lxTE9LZ0xjQTJZUGRFUlhmejRmc0hhWUxLRnhRNmNGZWFRaTNjbXkyaDdEa3JzVGFOVE8tWmVNNDFZZTM0U2FpZ1pnVENmMmR3VHBkU280YkhBbWtTNDFzdG03NGVybDdoWV9veDhacUlRMV84cy1NaTZvT3hWYXAtRXEyMmRKRTFxR2xDVHU1Q1d2d2tNdkxkOFlnWkVPYWtGS3ZLY0JEV0dIa3VPdUl6S2d0NDdQVUpYcHNNQmRxRkRZNzhIMGF0R3FKbl9DUkw0dw?oc=5)
+- **41** 📹 **Kodagu tiger attack** — A massive operation involving drones and elephants is underway to capture a tiger that killed an 82-year-old man in Kodagu.
+  - Angle: Massive search for tiger after fatal attack in Kodagu · Show: search operation footage · Next: tiger capture
   - 25 outlets · first report 38 h ago · [news](https://news.google.com/rss/articles/CBMiygFBVV95cUxQQVBQdkZmMlZsb3UxSFJVMFplSWd0MmRPSnZGcnVwYW9hQnE2NjFDU2dsU2tvbVoxMGFYelV0LURtem1LNUxScWRfdW1iX01vVDljMzNOb1FBN3NvVXdSckY5cDlHazZDMzQ3WUdEVGtGMllPSktQcFhWSXdxY1pXaUp6QUNEUmNJZmFGejVJRlBjWVFfT2xjSWN4cWJ0T2JFYjBzRU5ObVM0VW5QZFJsenk3REhaMVFpUk54Y0FqelAzYURmWEZzckJn0gHPAUFVX3lxTE9LZ0xjQTJZUGRFUlhmejRmc0hhWUxLRnhRNmNGZWFRaTNjbXkyaDdEa3JzVGFOVE8tWmVNNDFZZTM0U2FpZ1pnVENmMmR3VHBkU280YkhBbWtTNDFzdG03NGVybDdoWV9veDhacUlRMV84cy1NaTZvT3hWYXAtRXEyMmRKRTFxR2xDVHU1Q1d2d2tNdkxkOFlnWkVPYWtGS3ZLY0JEV0dIa3VPdUl6S2d0NDdQVUpYcHNNQmRxRkRZNzhIMGF0R3FKbl9DUkw0dw?oc=5)

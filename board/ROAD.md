@@ -1,4 +1,4 @@
-# News board — Sat 26 Dec 05:14 Vilnius
+# News board — Sat 26 Dec 05:19 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -15,12 +15,12 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **66** 🇺🇸 🎥 **Fred Hartman Bridge rollover crash** — A rollover crash on the Fred Hartman Bridge in Houston closed all northbound lanes on Christmas Eve.
   - Angle: Rollover crash shuts down Fred Hartman Bridge on Christmas Eve · Show: aerial scene video
   - 5 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMizgFBVV95cUxQMHg1S1IxbGFfbTliSlFuaHZaak1wbzJsYmVOM1BuYmloY29icGhhc3pNSUt6QzlmT0NnYUVfQnpGUWxXcnktWThaYzc1MDlscG1yNUFzSmc0bTE2ZEtoMGRYVmpDY2ppcnprZDJsRW05MHVsYTUtbk85UWRnVnE4Q2NuLS1oNEFqV25yQVVZXzJLWW14eG12UGxGTW9sWUhIbmM2aXN1S0ptLWp1WTc3dm0tTUx2SWpSZ1VqUnBwOEllTmJITmcxeF9ERlRDZ9IB0wFBVV95cUxNMFI1QjlqX3FzNGdSSnJadlBhcno4bVpaQ3pvb1ZWZ3ZyQ040NkJXQnZQdjFGYmFnajZUS1ZJU290YWppVlJTcE95U2dEVGp5MkVrZVlkcUdYVTZaOElXZzVwNEhKWlNfckdUTzJFN3Y5ak83eFlxMExKcmdjam44Mmhrc0VvM2NxMVVlWW9BaEk0WGpJY3JjMFVYMTAtM3pJdFBrclFNTUxBaTRtclozTjZYVHBOOWlRUUFVbDVHX213bURYdjJTYUV2anJvX3NfczVj?oc=5)
-- **60** 🇺🇸 📹 **Route 400 overpass crash** — Route 400 is closed until further notice after a truck struck the Birchwood overpass.
-  - Angle: Route 400 closed after truck strikes Birchwood overpass · Show: truck at overpass
-  - 3 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNVHY1S3Bqdms4bHdsQkg4SktiektyYy1HNHN6eVptZUJGdDlpNXE1V0pYanBpY3lEOTdhejRObFRlZDJwUHVac0NlRjdiLXJCbk92TXdBU3FsLU1OWVFiX2hoTzFEM01JeHNCTFZKejU4Z2J6Umt1aXoxMENmdmlkOXJQNnc5dEZPdVhLLTcweF93SDNUUHdEcFIzWm1jSGtHVmc5a3I5UHdhZmx4TTFpN3puQkpCWV9WeFFUMnVFVUVNZXRwTjBYZA?oc=5)
 - **57** 🇺🇸 **Ford SUV recall** — Ford issued a warning that carbon monoxide leaks, linked to two deaths, can occur in Bronco Sport and Escape SUVs while moving.
   - Angle: Ford warns of carbon monoxide leak in recalled SUVs · Show: car photos
   - 8 outlets · first report 33 h ago · YT best: WSB-TV 85K in 21h · [news](https://news.google.com/rss/articles/CBMifkFVX3lxTE0zTXkyM0VBdk1nb1dFLW1WTWRNNmlpdS0xTkVTZEVKTV9DbmlWU1hkeUhmSVFKZFdJbW9RRk1DZTlnZVVVdUxRSnR2Qmhjejd3V0JCZFBRTmRKeHVHNEpIU2RqTW9JMXVpRlBaRVZ4Q2kwVVZiVy1TUWZld3pNQQ?oc=5)
+- **56** 🇺🇸 📹 **Route 400 overpass crash** — Route 400 is closed until further notice after a truck struck the Birchwood overpass.
+  - Angle: Route 400 closed after truck strikes Birchwood overpass · Show: truck at overpass
+  - 3 outlets · first report 30 h ago · [news](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNVHY1S3Bqdms4bHdsQkg4SktiektyYy1HNHN6eVptZUJGdDlpNXE1V0pYanBpY3lEOTdhejRObFRlZDJwUHVac0NlRjdiLXJCbk92TXdBU3FsLU1OWVFiX2hoTzFEM01JeHNCTFZKejU4Z2J6Umt1aXoxMENmdmlkOXJQNnc5dEZPdVhLLTcweF93SDNUUHdEcFIzWm1jSGtHVmc5a3I5UHdhZmx4TTFpN3puQkpCWV9WeFFUMnVFVUVNZXRwTjBYZA?oc=5)
 - **56** 🇺🇸 📹 **New York Thruway crash** — Four members of a Brooklyn family were killed in a crash on the New York Thruway on Wednesday night.
   - Angle: Brooklyn family killed in New York Thruway crash · Show: crash scene · Next: Police accident report
   - 3 outlets · first report 31 h ago · [news](https://news.google.com/rss/articles/CBMilwFBVV95cUxQdHFKUTdWWDhiYlpzLXV5Y2pNQnVRNjlDZlhQTllWTmdmZjN5WHNqVldQZVhRZ0VwM041ZHFnU3J4Vlg4clZRTUZOa2RXTDJHM0JpUHJXc0NMbGJLXzF4S1N3MTlYazllaTQ5VGJ2cnhhV29RNHJzeEIzRW9LaE5BXzUwTm84QUY0Z1pxZk5Gb2VxQ181Uk5B?oc=5)
@@ -63,9 +63,6 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **49** 🇺🇸 **Electric car explosion** — A 58-year-old woman was left homeless after her electric car reportedly exploded on her driveway, causing £30,000 in damage.
   - Angle: Grandmother Left Homeless After Electric Car Explodes on Driveway · Show: photos of damage
   - 3 outlets · first report 11 h ago · [news](https://news.google.com/rss/articles/CBMikgFBVV95cUxORTBFZWFwVi1oQXpWeFRLZTU4QlI2ZFlvcFo5clpyRXFrcFMxTnZHZUVnQWFYZF8xOEpsM2dsT2h3bGstNVdhS0ZwX2J3SEl6bmpTc1k0R2J6M2N2enV1MEx5X2xtLXFwTkFqemdLVUluTlJSTXdHWmlUdU82VDFHSWF3YVhnbFBMLUx0SHZJeVhwUdIBlwFBVV95cUxPTzJfYlkwYTMtNXFJTkhPai00NWllV1FSRE9vQi1MNl9mSjRNV2tEUFVTRFdBSld3ZXJLdEhlRDRod2UyTk1udDVWenBrUXlZMGMzLXFIekVEQW5PbF9PWlRFZzVHMUtVZmJCWE51U1pGSGJMeEdsN0dzZnAydnhXX3NmSl9pNzUtSmVOWktJR2l4NTc5bm5J?oc=5)
-- **49** 🇺🇸 **Ford Bronco Sport carbon monoxide lawsuit** — Ford faces wrongful death lawsuits following a recall of 704,000 Bronco Sport and Escape SUVs linked to carbon monoxide leaks.
-  - Angle: Ford sued over deadly carbon monoxide leaks in SUVs · Show: Ford SUV photos
-  - 9 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVEpPcDdpaU04d0JhTEZNQWViRG13SzIxb01jMXZjNEIzSEJsRFR5SWdoblB2U2RkYzBsTWFsblV0Z1ExNzRvb0lFM0VSRnNjX05IZjZMaUd2d3pBS1VpbzFuYWt0aWR6aUhjQzNtU3NZSHRvbVFXRkhFR2VIbDRoM3BERkc2OWk0SG1OcnNfOXpXTDB0M1JhMWpnQ3lXR2NDVk9HWDVFekd5UdIBrwFBVV95cUxQR25tSC1nV2VQZnFKRVR2STNaYkZjY0FuSFpuX29aNW9WcUtOUnlxdXMtdTZZVEV2eWlYU0d3cDZsTUtzWVF4OVlodTBWY1R1WExEdVFzTWpvaFhZT1pDQjhTcXRfYUdlLVJJejVvTXdYbEZxOWtENS14aGszOUgtR3RaWDR5NE1VbGRVSjhqdFlYTWZpM00yejd4S19aRC1Gb1ZsTEV1T1NKRXpaa2s4?oc=5)
 - **47** 🇺🇸 **Ford Escape and Bronco Sport recall** — Ford issued a warning that carbon monoxide leaks linked to two deaths can occur while driving in over 700,000 recalled Escape and Bronco Sport SUVs.
   - Angle: Ford Warns of Deadly Carbon Monoxide Leaks in SUVs · Show: none
   - 7 outlets · first report 33 h ago · [news](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUVc2cFRlc09wV21GYUtmXzJlQzVhOUM1UlBLbGVRT1lnLWs3b3l2OGhRN1lyc3lwQmw1dzRYSU9FV2lJV2xZX0dJS0NlNWdYWFZtOGZld2lFRTNoVmdiVmpuRGc5UGpqMWR1VlplX1ZjX2ZqSkZ1djRQWkE4c0pIemdPaUM4d0RadUJnbXVuM0JkSjcwcmVhSS1UX0dnRzhGZFNVV1pJb3F1UHVLeHNTakY5OV8waGhKc1hyQ2o4S2JZZw?oc=5)

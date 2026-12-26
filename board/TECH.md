@@ -1,29 +1,32 @@
-# News board — Sat 26 Dec 05:14 Vilnius
+# News board — Sat 26 Dec 05:19 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## TECH
 - **63** 🇺🇸 **Coinbase corporate hack** — Approximately $80 million in corporate funds were stolen from Coinbase through a platform bug.
   - Angle: $80 Million Stolen from Coinbase in Major Corporate Hack · Show: graphics · Next: Coinbase security audit
-  - 6 outlets · first report 14 h ago · [news](https://news.google.com/rss/articles/CBMidEFVX3lxTFBMOUJUdWxFRDVweWwtcnVhZTRJcjZCM2dJelpYU3RtcUZZX1hoNEZ2Q1BxQkpSN0UybEdCcS0xUFAzZmVlUkdsTjB2R1ktZnZzdXVMcXRZUTQ4X1Zkb2hwVnJtbWQ1YnZCajkxQkFLRmd2MU13?oc=5)
+  - 6 outlets · first report 15 h ago · [news](https://news.google.com/rss/articles/CBMidEFVX3lxTFBMOUJUdWxFRDVweWwtcnVhZTRJcjZCM2dJelpYU3RtcUZZX1hoNEZ2Q1BxQkpSN0UybEdCcS0xUFAzZmVlUkdsTjB2R1ktZnZzdXVMcXRZUTQ4X1Zkb2hwVnJtbWQ1YnZCajkxQkFLRmd2MU13?oc=5)
 - **63** 🇺🇸 **Coinbase corporate hack** — Coinbase confirmed a theft of $85.6 million in corporate funds due to a platform bug.
   - Angle: $80M stolen from Coinbase in corporate hack · Show: crypto chart graphics · Next: Security audit results
-  - 7 outlets · first report 14 h ago · [news](https://news.google.com/rss/articles/CBMijwFBVV95cUxNU3NCVUZacTNtWWpLU3FMd1RSM0Q4dVB1bTBuQnB2OWpjSFZxX0xuUncxanRGcVIyOE9LSnBDN01uWkhVNS14MGh3eG9iZlAtWFhfenNuZ01nNDRCam9yZHhrazFhMDVsQThOWmZOLU00MkVRTS1MenBheEtYRGRfWVFtZnpsdGlNRWRuaUlOVQ?oc=5)
+  - 7 outlets · first report 15 h ago · [news](https://news.google.com/rss/articles/CBMijwFBVV95cUxNU3NCVUZacTNtWWpLU3FMd1RSM0Q4dVB1bTBuQnB2OWpjSFZxX0xuUncxanRGcVIyOE9LSnBDN01uWkhVNS14MGh3eG9iZlAtWFhfenNuZ01nNDRCam9yZHhrazFhMDVsQThOWmZOLU00MkVRTS1MenBheEtYRGRfWVFtZnpsdGlNRWRuaUlOVQ?oc=5)
 - **58** 📹 **Canadian bank cash shortage** — Cyberattack warnings led to cash shortages at Canadian banks as citizens rushed to withdraw funds.
   - Angle: Canadians rush to withdraw cash after cyberattack warning · Show: empty ATM footage · Next: Bank service restoration
   - 6 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1MTmw0YnhyQzhIamtLSHBhQ2RkNlVWd1FaOV9NZmJ5UTdEYkxrU0xSWTA2U2YzU3g4WGlXdDJIUmdHMW5adGNaLU5PbE9vMURRY2puX1lnMnNrb2tDT1Nn?oc=5)
 - **57** 🇺🇸 **Coinbase corporate funds theft** — Coinbase confirmed a platform bug led to the theft of $85.6 million in corporate funds.
   - Angle: Coinbase Hack: $85.6 Million in Corporate Funds Stolen via Platform Bug · Show: company logo · Next: official security audit report
-  - 7 outlets · first report 14 h ago · [news](https://news.google.com/rss/articles/CBMijwFBVV95cUxNU3NCVUZacTNtWWpLU3FMd1RSM0Q4dVB1bTBuQnB2OWpjSFZxX0xuUncxanRGcVIyOE9LSnBDN01uWkhVNS14MGh3eG9iZlAtWFhfenNuZ01nNDRCam9yZHhrazFhMDVsQThOWmZOLU00MkVRTS1MenBheEtYRGRfWVFtZnpsdGlNRWRuaUlOVQ?oc=5)
+  - 7 outlets · first report 15 h ago · [news](https://news.google.com/rss/articles/CBMijwFBVV95cUxNU3NCVUZacTNtWWpLU3FMd1RSM0Q4dVB1bTBuQnB2OWpjSFZxX0xuUncxanRGcVIyOE9LSnBDN01uWkhVNS14MGh3eG9iZlAtWFhfenNuZ01nNDRCam9yZHhrazFhMDVsQThOWmZOLU00MkVRTS1MenBheEtYRGRfWVFtZnpsdGlNRWRuaUlOVQ?oc=5)
 - **57** 🇺🇸 **Coinbase corporate hack** — Coinbase confirmed a security breach resulting in the theft of approximately $85 million in corporate funds.
   - Angle: Coinbase Hack: $85 Million in Corporate Funds Stolen · Show: data charts · Next: Official security audit report
-  - 6 outlets · first report 14 h ago · [news](https://news.google.com/rss/articles/CBMidEFVX3lxTFBMOUJUdWxFRDVweWwtcnVhZTRJcjZCM2dJelpYU3RtcUZZX1hoNEZ2Q1BxQkpSN0UybEdCcS0xUFAzZmVlUkdsTjB2R1ktZnZzdXVMcXRZUTQ4X1Zkb2hwVnJtbWQ1YnZCajkxQkFLRmd2MU13?oc=5)
+  - 6 outlets · first report 15 h ago · [news](https://news.google.com/rss/articles/CBMidEFVX3lxTFBMOUJUdWxFRDVweWwtcnVhZTRJcjZCM2dJelpYU3RtcUZZX1hoNEZ2Q1BxQkpSN0UybEdCcS0xUFAzZmVlUkdsTjB2R1ktZnZzdXVMcXRZUTQ4X1Zkb2hwVnJtbWQ1YnZCajkxQkFLRmd2MU13?oc=5)
 - **57** 🇺🇸 **Orlando Health cyberattack** — Orlando Health confirmed a cyberattack involving an AI-enabled hacking tool, causing service outages.
   - Angle: Orlando Health hit by AI-powered hacking tool · Show: hospital signage
   - 4 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMitwFBVV95cUxNTlBxcER5NDR1VTRMS3RFa0czSzlocDRSZlNNWk53cXdnLURDTV8xN25aWFkwZ2xRQ3dvcjBCdTNfNWkwVl9oaGxvTGlyZlZsMzJrV0dOZ0hmRXFhbG9vRzZsMmFudVlzVHVBdFdVVGY5Q00zT2V5NWk2U1dYSUdySHNDczhid3ZfREd4Yi02dDlIOEFQdlBRNDdxeEJMcTdNVFBPd1ozS3ZMREtFX3NGVG44X0hJbjQ?oc=5)
 - **53** 🇺🇸 **Fidelity data breach** — 1.2 million Fidelity customers' personal details are at risk following a major cyberattack.
   - Angle: 1.2 Million Fidelity Customers Exposed in Massive Cyberattack · Show: company logo · Next: official statement on data impact
   - 3 outlets · first report 38 h ago · [news](https://www.theguardian.com/technology/2026/dec/23/pension-provider-fidelity-customer-data-stolen-cyber-attack)
+- **53** **South Korea customs AI hack travellers data** — A suspected AI-powered hack of South Korea's customs system exposed the data of 860,000 travellers.
+  - Angle: Suspected AI-Powered Hack Compromises Data of 860,000 Travellers in South Korea · Show: cybersecurity data graphics · Next: investigation findings
+  - 4 outlets · first report 20 h ago · [news](https://news.google.com/rss/articles/CBMisgFBVV95cUxPOEdPV1JheGpERmhRRnBmbzFaUzY1cVpVczRBdGI5dVhvSG1JN1pVQ3FHa2hsLWNpbFRvVFJpX3lmRmZVaDhJOEpkam5OWnI5eGlOYl9LZ0ZNMmhqV1N1bUtKVUhTN3VVVkpaYThhVzlRTDBuamVUdWtKanBPekM2N2ltcWRjeW1nRmNXN1RNN1djbmh3Q2lFWi1TX0FHUFR6ZUNiRngtcDE3Z0pCQTl4eDJR0gG3AUFVX3lxTFA4M2J4UHVMcmR6ZWN0NEkwVUtKWnpVaEt2SVIya0RkNnNweENsQWxjV0FuUU5NMlFKQXM4MWNCUjlpMVBMUkpKeEF4eDBrTTJYN1dnLTBhT1FRV2Y4Y2xGUkJSVUtVWk14ZnJqUnlrT2daa1FTQkdLMldFTVZ6bEt3Uk1ZU25VblV4WjBGSFJFSXpLelo2T2lMRzBvdVRZdkQzd2RqSE9JX0ZjVmpfTTRzcEk1cEYyTQ?oc=5)
 - **51** 🇺🇸 **apple-iphone-security-flaw** — 
   - Angle: Apple Issues Urgent Security Warning: iPhone Flaw Exploited · Show: security warning · Next: iOS security patch release
   - 3 outlets · first report 14 h ago · [news](https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html)
