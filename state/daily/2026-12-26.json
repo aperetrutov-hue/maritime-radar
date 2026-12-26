@@ -1,5 +1,5 @@
 {
- "ai_calls": 22,
+ "ai_calls": 27,
  "alerts": [],
  "blocked": [
   {
@@ -74,6 +74,48 @@
    "story": "local-medical-emergency",
    "title": "Bremerton teen rescued after climbing 60 feet up tree to save her cat",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "local-medical-emergency",
+   "title": "Trauma incident reported near State Street, Salem OR",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "california-migrant-boat-landing",
+   "title": "Exclusive | Chaotic moment illegal migrants seen fleeing boat after washing ashore in wealthy California enclave",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "lobster-smuggling-fine",
+   "title": "Seven arrested with fertiliser while ‘smuggling’ to Myanmar",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "christmas-eve-storm-prep",
+   "title": "LIVE UPDATES: Crews work to recover from Christmas Eve storm aftermath across the Hudson Valley",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "local-gas-leak",
+   "title": "E-bike catches fire on Christmas Eve, TCH building evacuated",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "gloucestershire-road-collision",
+   "title": "Woman in life-threatening condition after being struck by driver of vehicle in Etobicoke",
+   "us": false
   }
  ],
  "morning_sent": false,
