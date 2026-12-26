@@ -1,5 +1,5 @@
 {
- "ai_calls": 259,
+ "ai_calls": 260,
  "alerts": [],
  "blocked": [
   {
@@ -361,6 +361,16 @@
    "conf": 100,
    "reason": "Use of military robotics in the ongoing Ukraine-Russia conflict.",
    "title": "Ukrainian soldiers use ground robot to evacuate civilians"
+  },
+  {
+   "conf": 80,
+   "reason": "Infrastructure repair in a conflict-affected region of Syria.",
+   "title": "Syria reopens key bridge linking Mediterranean coast to Aleppo"
+  },
+  {
+   "conf": 70,
+   "reason": "Naval posturing and military presence in a region of geopolitical tension.",
+   "title": "U.S. Navy Warship Spotted off Cuba Amid Rising Tensions"
   }
  ],
  "items": [
@@ -1658,6 +1668,48 @@
    "story": "coral-princess-overboard",
    "title": "Coral Princess overboard: Person reportedly rescued in Florida",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "titanic-historical-reference",
+   "title": "Titanic Survivor Who Returned as a Hero at Dunkirk Charles Lightoller's .",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "mexican-navy-smuggling-seizure",
+   "title": "Mexico announces seizure of 1.2 tonnes of cocaine off Pacific coast",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "mexican-navy-smuggling-seizure",
+   "title": "1.2 tons of cocaine seized off the coast of Mexico",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "highway-accident",
+   "title": "Single-vehicle crash at Sikes Mill and Old Ferry, Fairview NC",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "titanic-historical-reference",
+   "title": "A Newsroom astir during the night the Titanic sank",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "titanic-distillers-belfast",
+   "title": "950 drones created a silhouette of the «Titanic» in Belfast",
+   "us": false
   }
  ],
  "morning_sent": true,
