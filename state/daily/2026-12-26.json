@@ -1,5 +1,5 @@
 {
- "ai_calls": 48,
+ "ai_calls": 50,
  "alerts": [],
  "blocked": [
   {
@@ -41,6 +41,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "BARRA Cargo Ship Completes Bosphorus Transit After Drone Attack"
+  },
+  {
+   "conf": 95,
+   "reason": "Targeted attack on a commercial tanker",
+   "title": "Oman tanker attack: Two Indian crew missing, three injured"
   }
  ],
  "items": [
@@ -203,6 +208,34 @@
    "score": 75,
    "story": "jindo-tanker-collision",
    "title": "Freighter Collision off Jindo Spills 422 Kiloliters of Bunker C Oil Near Farms",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "seoul-ship-collision-spill",
+   "title": "Ship collision spills estimated 422 kiloliters of oil off South Korea",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "highway-accident",
+   "title": "Major road shut after crash with air ambulance called",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "bering-sea-crab-boats",
+   "title": "How Bering Sea Crab Boats Ride Out A Storm",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "lampedusa-migrant-shipwreck-dec-2026",
+   "title": "One Migrant Drowns Off Greece, 130 Rescued",
    "us": false
   }
  ],
