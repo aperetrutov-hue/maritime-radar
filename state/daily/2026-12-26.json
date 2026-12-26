@@ -1,5 +1,5 @@
 {
- "ai_calls": 200,
+ "ai_calls": 201,
  "alerts": [],
  "blocked": [
   {
@@ -271,6 +271,21 @@
    "conf": 90,
    "reason": "Naval presence in a sensitive geopolitical zone",
    "title": "Cruise Passengers Film US Warship With Helicopters Just Miles Off Cuba Coast"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Iranian Military Claims ‘Four Oil Tankers Hit Mines and Caught Fire Near the Strait of Hormuz’ ... Foreign Media: ‘Unverified’"
+  },
+  {
+   "conf": 90,
+   "reason": "Deployment of an amphibious assault ship for military operations near a geopolitical flashpoint.",
+   "title": "The U.S. Is Expanding Its Military Presence Near Cuba: An Amphibious Assault Ship Carrying Special Operations Helicopters Was Spotted 12 Kilometers off Its Coast"
+  },
+  {
+   "conf": 90,
+   "reason": "Deployment of an amphibious assault ship for military operations near a geopolitical flashpoint.",
+   "title": "US military ship spotted off Cuba on Dec. 24, passengers say"
   }
  ],
  "items": [
@@ -1203,6 +1218,27 @@
    "score": 40,
    "story": "chicago-yacht-sinking",
    "title": "A 74-foot yacht that a Chicago man bought for scrap value and spent five years turning into a home now sits half-sunk in a canal off the Chicago River, and after two other wrecks nearby were cut up and hauled out, the city's aquarium wants to talk about his",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "hms-victory-recovery",
+   "title": "HMS Victory: U.K. Weighs Salvage of 1744 Wreck With £1.1B Gold",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 60,
+   "story": "drug-seizure-vessel",
+   "title": "Navy seizes 1.2 tons of suspected cocaine on Christmas Day",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "none",
+   "title": "A Maryland Man Who Rarely Buys Scratch-Offs Watched Another Customer Play a $20 Bingo Ticket and Tried One. It Hit, Less Than 4 Years After He Won $30,734",
    "us": true
   }
  ],
