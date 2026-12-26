@@ -1780,6 +1780,41 @@
   "topic": "Bangladesh security forces clash",
   "us": false
  },
+ "bayesian-superyacht": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-26T01:47:00+00:00",
+  "headlines": [
+   "Bayesian Sailing Ship Sinking: Body of Hannah Lynch Found, Italy's Last Missing Person"
+  ],
+  "hot": "bayesian-superyacht",
+  "last_seen": "2026-12-26T01:47:00+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdWo5TXl5WXlrSEIyNXB6R29IdlYweG81NjRjcHNieW5ReVplNmprMF9NdVJLYmY1R2ZZRVVEMzVfZzUxbEJ6ZFhuOEhMR1B3Nm1LMjR5X1M1blNTM0RhV1FiOUpqeE9lSzNXSnI5WGd0Y3M0dlcxZW1Ncm5LbnNoZVREY0ZBcnBVejExQTgwdk54MUlmSDNPV2lmT3F3YThOamZZZ216QU5ka1FQdVFSYUdsYXU?oc=5",
+   "published": "2026-12-25T23:53:06+00:00",
+   "title": "Bayesian Sailing Ship Sinking: Body of Hannah Lynch Found, Italy's Last Missing Person"
+  },
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdWo5TXl5WXlrSEIyNXB6R29IdlYweG81NjRjcHNieW5ReVplNmprMF9NdVJLYmY1R2ZZRVVEMzVfZzUxbEJ6ZFhuOEhMR1B3Nm1LMjR5X1M1blNTM0RhV1FiOUpqeE9lSzNXSnI5WGd0Y3M0dlcxZW1Ncm5LbnNoZVREY0ZBcnBVejExQTgwdk54MUlmSDNPV2lmT3F3YThOamZZZ216QU5ka1FQdVFSYUdsYXU?oc=5",
+  "names": [
+   "Hannah Lynch"
+  ],
+  "one_line": "The body of the final missing person from the Bayesian superyacht sinking has been recovered.",
+  "recent": [
+   {
+    "published": "2026-12-25T23:53:06+00:00",
+    "source": "PRP Channel",
+    "trade": false
+   }
+  ],
+  "score": 55,
+  "sources": [
+   "PRP Channel"
+  ],
+  "title": "Bayesian Sailing Ship Sinking: Body of Hannah Lynch Found, Italy's Last Missing Person",
+  "topic": "Bayesian superyacht recovery",
+  "us": false
+ },
  "bc-ferries-weather-cancellations": {
   "alerted": null,
   "big_sent": false,
