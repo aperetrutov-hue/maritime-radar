@@ -1,5 +1,5 @@
 {
- "ai_calls": 126,
+ "ai_calls": 127,
  "alerts": [],
  "blocked": [
   {
@@ -131,6 +131,11 @@
    "conf": 90,
    "reason": "Military deployment of special operations helicopters at a naval/military sea base",
    "title": "U.S. Sea Base Off Cuba Reportedly Carries 4 160th SOAR Black Hawks"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "US Navy warship spotted off Cuba’s coast as fears of American military strike grow"
   }
  ],
  "items": [
@@ -685,6 +690,20 @@
    "score": 25,
    "story": "china-deep-submersible-tests",
    "title": "China Launches Major Deep-Sea Expedition in Indian Ocean",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "highway-accident",
+   "title": "Adult pedestrian rescued from underneath bus in Montgomery County, another injured",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "oman-vessel-accident",
+   "title": "Two Indians missing off Shinas in OmanAnchored oil tanker hit near port town",
    "us": false
   }
  ],
