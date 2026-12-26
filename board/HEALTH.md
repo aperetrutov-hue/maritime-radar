@@ -1,4 +1,4 @@
-# News board — Sun 27 Dec 00:25 Vilnius
+# News board — Sun 27 Dec 00:55 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -23,16 +23,16 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 34 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOd3lodnlEVXNMVDFPSWxuUEIxM3d2RDdHS1ZMWjRpNlozWHRMS2dkQVlrRnZLekZ4T1Jwd0ZQRjdTLXpZb3ZfMmVrZHhaYXhkRklJNWtxVHlwQ3lra2JEcEo4U2paV0h0MlBmU1JjblZ3ZkxnMzhldWxpVzIwMzhZUFhndW9tMEhpZUttM1JkMGY3UjRKcEN1dTJXN2FmX3AwdFlRcV9paG5OOW5pcjIwQjVNYl9vY29mUkVr?oc=5)
 - **45** 🇺🇸 **LA bird flu restrictions** — New bird flu restrictions have been implemented at live bird markets in Los Angeles County.
   - Angle: Bird Flu Outbreak Triggers New Restrictions in LA County · Show: poultry market signage · Next: health department update
-  - 5 outlets · first report 32 h ago · [news](https://news.google.com/rss/articles/CBMihwJBVV95cUxPeXQwNjFhR01oMVdPemd0UFQyRWJES0ZNRWpDN1JTSWNPdzZQQ0lsMk9vWXdoS2M1dkN2NFN5Vmd1ckI1aUpxOUFGc1IzNmtNR0pDckNPbk5YbXBVQzBoeC1EeXZJTlFKQ0dCQ1RWbXBQRFdUajJoSVNjcjlQaXpBZzVhZVR3aklaZmsyejJNazRISmNOWjd2RmJGQWxIRmJuMVhpU1V5SDRKcVl0dnQ5UzZtLUpQRzNPcFZ3cXUxaFFBM19rYTdWTnBpQW5FdmJMLVc4UFUtT1F3aUdMNGx0M29mRnB1WEhsUHNTeHFlUWQ5UEdpQW5iNEh5TU5XVjJibE5DcElqSQ?oc=5)
-- **43** **China MERS cases WHO lab review** — The WHO reviewed Middle East Respiratory Syndrome (MERS) cases after China shared lab results related to three coronavirus infections.
-  - Angle: WHO reviews MERS-CoV cases and virus evolution after China shares lab findings · Show: WHO laboratory graphics · Next: WHO epidemiological update
-  - 20 outlets · first report 41 h ago · [news](https://news.google.com/rss/articles/CBMickFVX3lxTE9VT3k2SkR1am4tcnY4dk1CSjZHSnJsdVB1WFVRVFdLN1k0emYxTy02aUxxMlBFMGZfWG1nckpRSUIyNk1HSUs5aUg0cGNNZllubUlIVEdfVnhsekN0ZmJhRkxPTnI4cl9kbGVPZ2dOaTVIdw?oc=5)
+  - 5 outlets · first report 33 h ago · [news](https://news.google.com/rss/articles/CBMihwJBVV95cUxPeXQwNjFhR01oMVdPemd0UFQyRWJES0ZNRWpDN1JTSWNPdzZQQ0lsMk9vWXdoS2M1dkN2NFN5Vmd1ckI1aUpxOUFGc1IzNmtNR0pDckNPbk5YbXBVQzBoeC1EeXZJTlFKQ0dCQ1RWbXBQRFdUajJoSVNjcjlQaXpBZzVhZVR3aklaZmsyejJNazRISmNOWjd2RmJGQWxIRmJuMVhpU1V5SDRKcVl0dnQ5UzZtLUpQRzNPcFZ3cXUxaFFBM19rYTdWTnBpQW5FdmJMLVc4UFUtT1F3aUdMNGx0M29mRnB1WEhsUHNTeHFlUWQ5UEdpQW5iNEh5TU5XVjJibE5DcElqSQ?oc=5)
+- **45** 🇺🇸 **Frozen pizza recall** — Over 55,000 pounds of frozen pizza sold at major retailers have been recalled due to potential plastic contamination.
+  - Angle: 55,000 pounds of frozen pizza recalled over plastic contamination · Show: product photos
+  - 3 outlets · first report 19 h ago · [news](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWFJPVnhNLTdWYzhiUTBIOHVBald5ZGdDMjNCTWZHcnNNUzVVeGlJRVZSaE5mNnlMMFBfQzlveWtuc2ZnUHF1MkNGaXhhMnEyVktCSmlaWTJ5U2Z6Q0hWTUFZVzZRdWJINUxhOUZqSEFOREg3dXBSWTlaaDVQMkk1Q0YwQWhLU1poZEJDRC1QaWtnYTBkMnNkRDVCZVJHTlFWWGNoX0g5N05Id2xCaEV6QmFzZnBFd25TUElEUUFwVFZCZUJua3R4X1FnZnFkSE1POG9VVk43ZkloQdIB7gFBVV95cUxPQzdrcWx5cGlldm9icC1lSDRCcHJhYTBISDNmYV8wVko3V1ZiR0NIbklOQWhJOEk2U3pEQ2RfeDNkbnNXUFNzTmFHWGtfUnBMUy1HYndkYW1pRl9kVWswU3RQUVBUc3c3MVJfcVBLenhjOVpwb2Y5ZzMtNzBsSnh5UUtVcHhCUDB5QXJZeHNtY0xpbUc2YWZaV0NSUkMweHJyVFhFemdHUm15dUs1SlpEU2FHdkswbURaemtoWWpFYVM1clBKeTU1aTV2NVBvZ0NjbmRMR2xwUmRsM2pPcHhxb1MzMzBQOEQtV0dVSFNB?oc=5)
 - **43** **MERS cases China WHO lab findings** — The WHO reviewed MERS coronavirus cases and virus evolution after China shared lab results related to three infections.
   - Angle: WHO reviews MERS-CoV cases and virus evolution after China shares lab findings · Show: WHO lab graphics
   - 14 outlets · first report 39 h ago · [news](https://news.google.com/rss/articles/CBMickFVX3lxTE9VT3k2SkR1am4tcnY4dk1CSjZHSnJsdVB1WFVRVFdLN1k0emYxTy02aUxxMlBFMGZfWG1nckpRSUIyNk1HSUs5aUg0cGNNZllubUlIVEdfVnhsekN0ZmJhRkxPTnI4cl9kbGVPZ2dOaTVIdw?oc=5)
 - **42** **Measles outbreak death toll 1495** — Two more children die with measles symptoms as the total death toll reaches 1,495 with 881 new cases logged.
   - Angle: Measles Death Toll Nears 1,500 As Two More Children Die · Show: hospital ward photos
-  - 15 outlets · first report 35 h ago · [news](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5PcGFXR3I3ODFMLThxTzZOY3ltXzFoQVk2dEtFTTFRMnhkbnFuYVJzTmhCcGxhYWJGMzVmTmdhb0l2V28tLXFRallNTQ?oc=5)
+  - 15 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5PcGFXR3I3ODFMLThxTzZOY3ltXzFoQVk2dEtFTTFRMnhkbnFuYVJzTmhCcGxhYWJGMzVmTmdhb0l2V28tLXFRallNTQ?oc=5)
 - **41** 🇺🇸 **Raw cat food salmonella recall** — Frozen raw cat food has been recalled across 17 states and DC due to potential salmonella contamination.
   - Angle: Salmonella Risk Prompts Raw Cat Food Recall in 17 States · Show: none
-  - 11 outlets · first report 33 h ago · [news](https://news.google.com/rss/articles/CBMivgFBVV95cUxQN29WLVFyeXVWWnh0Zng5VWs3OWFnN0hkSkFUdEpVUHMxclJLYW5lM3JmUDFPS2tfbXJNZE1YUlZCWWF0WHpyYkZoV256TmZFbmYxX01ZajhXZm0ybk5KdDVoYTh2Y1I4VU9RVFhhWjlZNW5TRnFTYVotWGNBV3NPRDZpcG9yYUJtaGVmOGx6aWcwN0FBY1llZVM1TlMxOEhVeHQ3U0Z1ZkpYeWNhbkhJZW5ZVnBrV1F3ekZRVHFn?oc=5)
+  - 11 outlets · first report 34 h ago · [news](https://news.google.com/rss/articles/CBMivgFBVV95cUxQN29WLVFyeXVWWnh0Zng5VWs3OWFnN0hkSkFUdEpVUHMxclJLYW5lM3JmUDFPS2tfbXJNZE1YUlZCWWF0WHpyYkZoV256TmZFbmYxX01ZajhXZm0ybk5KdDVoYTh2Y1I4VU9RVFhhWjlZNW5TRnFTYVotWGNBV3NPRDZpcG9yYUJtaGVmOGx6aWcwN0FBY1llZVM1TlMxOEhVeHQ3U0Z1ZkpYeWNhbkhJZW5ZVnBrV1F3ekZRVHFn?oc=5)

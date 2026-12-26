@@ -1,4 +1,4 @@
-# News board — Sun 27 Dec 00:25 Vilnius
+# News board — Sun 27 Dec 00:55 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -23,7 +23,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 4 outlets · first report 39 h ago · [news](https://news.google.com/rss/articles/CBMiqAFBVV95cUxORFZ0ZXBsNzRZMElNSGM1cmQ2d0FjdXhUZDF5TGlkZFdKZU5aMXhMd0ZIZ29vclRyd0ZLZ1p1ZWQtS3F2cjA5enNYa283T2ktSXBmUXVTa0UyNkttLVJSSFZMdkRyQU9Jdkx3Zi0yQWFzRmRNV0tIRy12X1hmc2d4NzZ3b0puYUE3dEpUd0lMUXJaZjdzV3dNRFJmV1l1clJJT0MzanpXSTI?oc=5)
 - **47** 📹 **Natore train derailment Bangladesh** — A second locomotive derails at the same Natore spot within 24 hours, severely disrupting rail links to 10 northern districts in Bangladesh.
   - Angle: Second Train Derails at Same Natore Spot Within 24 Hours, Halting Northern Bangladesh Links · Show: derailed train locomotive · Next: Railway clearance report
-  - 8 outlets · first report 39 h ago · [news](https://news.google.com/rss/articles/CBMiVEFVX3lxTE0ybld3TExkZGpBZnpXcXZpUnRMY19YeXlUWENFN1hXSDBzaGVOdk45aF9zTGRqcHo2RWhENy1sNXFpR1JKUFRfbUZtckdpNmkwYkt3SQ?oc=5)
+  - 8 outlets · first report 40 h ago · [news](https://news.google.com/rss/articles/CBMiVEFVX3lxTE0ybld3TExkZGpBZnpXcXZpUnRMY19YeXlUWENFN1hXSDBzaGVOdk45aF9zTGRqcHo2RWhENy1sNXFpR1JKUFRfbUZtckdpNmkwYkt3SQ?oc=5)
 - **47** 📹 **Natore train derailments Bangladesh** — A second train derailed at the same Natore spot within 24 hours, disrupting rail links to 10 northern Bangladesh districts before being restored.
   - Angle: Another train derails at same Natore spot, disrupting northern Bangladesh rail links · Show: derailed train
   - 9 outlets · first report 35 h ago · [news](https://news.google.com/rss/articles/CBMiVEFVX3lxTE0ybld3TExkZGpBZnpXcXZpUnRMY19YeXlUWENFN1hXSDBzaGVOdk45aF9zTGRqcHo2RWhENy1sNXFpR1JKUFRfbUZtckdpNmkwYkt3SQ?oc=5)
@@ -32,10 +32,10 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 9 outlets · first report 40 h ago · [news](https://news.google.com/rss/articles/CBMiVEFVX3lxTE0ybld3TExkZGpBZnpXcXZpUnRMY19YeXlUWENFN1hXSDBzaGVOdk45aF9zTGRqcHo2RWhENy1sNXFpR1JKUFRfbUZtckdpNmkwYkt3SQ?oc=5)
 - **46** 📹 **Keisei Oshiage Line derailment** — Train services on the Keisei Oshiage Line have fully resumed following a derailment.
   - Angle: Train services resume on Keisei Oshiage Line after derailment · Show: derailed train
-  - 6 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1xWmYxQlh4SnFDN3BILU51d1FmcXczVU84dzRwelNLTVlXU3JLdGhMYzdtNHhSY3BLbElEVzU4Y19DX2VzYWIxTVJTU2ZiVmM5QWFsRlotdkIxeDZPbGo1OVVR?oc=5)
+  - 6 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1xWmYxQlh4SnFDN3BILU51d1FmcXczVU84dzRwelNLTVlXU3JLdGhMYzdtNHhSY3BLbElEVzU4Y19DX2VzYWIxTVJTU2ZiVmM5QWFsRlotdkIxeDZPbGo1OVVR?oc=5)
 - **45** 📹 **Keisei Oshiage Line train derailment** — Train services on Tokyo's Keisei Oshiage Line partially resume following a derailment that disrupted local transit.
   - Angle: Train Services on Tokyo's Keisei Oshiage Line Partially Resume After Derailment · Show: derailed train cars · Next: Full service restoration
-  - 4 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5KVVN4Xy1BWnlXMS1SUjNRR1pvcXRseVoxSC1YZWpJN1NmM1dBYmpWMDU2bkp3elV3VXZ2QTBYSXY1OFV3Znh4TjlqcUtCYzFpcGJRUHQwRzc0UQ?oc=5)
+  - 4 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5KVVN4Xy1BWnlXMS1SUjNRR1pvcXRseVoxSC1YZWpJN1NmM1dBYmpWMDU2bkp3elV3VXZ2QTBYSXY1OFV3Znh4TjlqcUtCYzFpcGJRUHQwRzc0UQ?oc=5)
 - **45** 📹 **Keisei Oshiage Line train derailment Tokyo** — Train services on Tokyo's Keisei Oshiage Line partially and then fully resumed after a derailment.
   - Angle: Train services on Tokyo’s Keisei Oshiage Line resume after derailment · Show: derailed train in Tokyo
-  - 4 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5KVVN4Xy1BWnlXMS1SUjNRR1pvcXRseVoxSC1YZWpJN1NmM1dBYmpWMDU2bkp3elV3VXZ2QTBYSXY1OFV3Znh4TjlqcUtCYzFpcGJRUHQwRzc0UQ?oc=5)
+  - 4 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5KVVN4Xy1BWnlXMS1SUjNRR1pvcXRseVoxSC1YZWpJN1NmM1dBYmpWMDU2bkp3elV3VXZ2QTBYSXY1OFV3Znh4TjlqcUtCYzFpcGJRUHQwRzc0UQ?oc=5)
