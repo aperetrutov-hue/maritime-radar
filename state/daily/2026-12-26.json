@@ -1,5 +1,5 @@
 {
- "ai_calls": 201,
+ "ai_calls": 206,
  "alerts": [],
  "blocked": [
   {
@@ -286,6 +286,11 @@
    "conf": 90,
    "reason": "Deployment of an amphibious assault ship for military operations near a geopolitical flashpoint.",
    "title": "US military ship spotted off Cuba on Dec. 24, passengers say"
+  },
+  {
+   "conf": 85,
+   "reason": "Involves US Navy deployment and potential military attack concerns in a geopolitical tension zone.",
+   "title": "U.S. Navy ship was spotted near Cuba amid fears of possible attack"
   }
  ],
  "items": [
@@ -1240,6 +1245,34 @@
    "story": "none",
    "title": "A Maryland Man Who Rarely Buys Scratch-Offs Watched Another Customer Play a $20 Bingo Ticket and Tried One. It Hit, Less Than 4 Years After He Won $30,734",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "winter-storm-rescue",
+   "title": "Two rescued after vehicle swept away by Ochlockonee River floodwaters",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "mv-barima-sinking",
+   "title": "Salvaging of MV Barima faces serious “mud” challenges, vehicle retrieved",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "lake-erie-ice-explainer",
+   "title": "Why Lake Erie Ice Can Break Away In Minutes",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "india-mine-blast",
+   "title": "Tense Situation outside Blast-Hit Coal Mine over Slow Pace of Dewatering Process",
+   "us": false
   }
  ],
  "morning_sent": true,

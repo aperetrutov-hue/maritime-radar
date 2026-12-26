@@ -5596,7 +5596,7 @@
  "fedex-md11-miami-runway-overrun-ntsb": {
   "added": "2026-12-18T13:06:22+00:00",
   "first": "2026-12-17T20:48:00+00:00",
-  "last_check": "2026-12-23T15:17:34+00:00",
+  "last_check": "2026-12-26T15:36:09+00:00",
   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVHYyWFE5THhVcGtTS3BIcUJTSUlOR3lEa1JMQkphWllvNHhQOFZKQThQYWdicDFhY1FIcHEzRHFoREhaQlMtQ2hTWWd5VkFlbFpTdFY1dkwtZmlGanhXUTVTeGVUTWQ5RW55dF9rMnlaMU94WmZFenFHWktPLTVxNk81bkZuUERDeGEwb2xKUC1CN3gxdm1ENk1Va0tDUHQ4?oc=5",
   "next": "NTSB final accident report",
   "next_date": "2027-11-18",
@@ -5763,7 +5763,7 @@
  "fln-learjet-crash-ntsb-report": {
   "added": "2026-12-18T12:37:01+00:00",
   "first": "2026-12-17T16:28:01+00:00",
-  "last_check": "2026-12-23T15:17:34+00:00",
+  "last_check": "2026-12-26T15:36:09+00:00",
   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdGg4aG5YZ2ZOSHpzbU54ekU3Vlc3b0NkN3dqQWhpNl80Y1g4d1BfUTJJZklIQXVRSDhSUEpzWW9rQUQ2TW1QaXNvb21qT3BsTjRrcGFfanp0Ylo4dF9rVFJPOUtTSlBwQjRMc2dVQVhLQ2MzLWI0ZGNOcUVSbzNCT3NXOFhEaWJ2dGlpang5ZWZFTzBIQnVUcmxjUHZqSFhNQlF3NFRn0gGrAUFVX3lxTFB3LVhISDZlZkRKQ2hhc05xbm1KR2NRcHpXTmRFNFdrY1BmZ2Z2WTRMRDhWMS1zNWdvMVJ0MklmV1FlWkY4SzBCXzI4QnJUdWJhOURRZERzX0FKbTlxd1A3V0NkTjBlMG9vbWVvVUJ0Yi1zckdHV2J0M0lxMjRIVXFUQTVhZ05jaGRQMFFKYlNYTmlXUi1lSlZoWThBQlRpTFliOTBQQ01LUm16NA?oc=5",
   "next": "NTSB preliminary report",
   "next_date": "2027-01-18",
@@ -8273,10 +8273,10 @@
  "israel-government-protests-turn-violent": {
   "added": "2026-12-21T08:57:46+00:00",
   "first": "2026-12-20T19:27:46+00:00",
-  "last_check": "2026-12-25T00:15:18+00:00",
+  "last_check": "2026-12-26T15:36:09+00:00",
   "link": "https://youtu.be/MW9b4UJ1ZPI",
-  "next": "Further arrests or government crackdown measures",
-  "next_date": "2026-12-26",
+  "next": "Further arrests or intelligence disclosures regarding foreign interference",
+  "next_date": "2026-12-28",
   "niche": "VIRAL",
   "one_line": "Mass protests against Israel's new government turned violent, injuring 43 police officers and leading to dozens of arrests.",
   "topic": "Israel government protests violent",
@@ -8289,6 +8289,15 @@
     "outlets": 5,
     "size": 7,
     "what": "The Shin Bet has officially warned that Iran is actively inciting and stoking the violence at the ongoing anti-government protests."
+   },
+   {
+    "at": "2026-12-26T15:36:09+00:00",
+    "headline": "Police said set to double presence at Tel Aviv anti-government rally, expecting more violence",
+    "kind": "report",
+    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRmlPSHJJM1IycXVfcWNuVnJUMTU3ZTI0aVFhM2NUaU55U3RyZ3JiU0JvVXFyUnlEVElaMlNJeDVYend0S1lGUUpycU1DXzNmbV81NjJOcW1nSFlhcTR6MnNrX2hDa21pSkxnRm5DRDJCMVlXMnJOT2JXSUlDMndYUkE4OTh1SENvdXc1QXBXVmtobHR4MWFXSVZfY1h2ZGk1bW85QU43WWozLTduSm1Dd2E4UkRMOG45Ylp0YUNTZ1lhdEhpczhsYy1JRGlRM3p50gHWAUFVX3lxTE90ZGZ2amEyOXBxWXFpM0NmbWdSck1HdHlDTGhka1ppMjlRT3c3RjRSak93VW53aHVxYW10S1RoVXNiVGZkdHU4Ul9MdlpBM3pPYUFJRnJZRzNOcU50NEx6cUZzeWRYWkY5WTdnNkpUS0R3VXFLZkhhcDZWTHVyeUctZmZBU21oSXVwMnpIc0JkSFBxc3BRc3J1TE1pNzhrMUg4WjJ3aFh1ZVRHR3lvQjVsM185SHZpQ1Uwd2VaX2FhVDZDb1E4dUhSTnpacVl6SzBSam9HZ3c?oc=5",
+    "outlets": 2,
+    "size": 7,
+    "what": "The Shin Bet has officially accused Iran of covertly instigating violent acts within the ongoing anti-government protests in Israel."
    }
   ]
  },
@@ -10644,6 +10653,18 @@
   "niche": "WEATHER",
   "one_line": "Thousands of residents were left without power as severe wind gusts lashed New Jersey.",
   "topic": "New Jersey wind power outages",
+  "waves": []
+ },
+ "malibu-landslide-chiquita-canyon": {
+  "added": "2026-12-26T15:36:09+00:00",
+  "first": "2026-12-25T16:27:42+00:00",
+  "last_check": "2026-12-26T15:36:09+00:00",
+  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQb2p6emxzR0tEd1BDaFZGVl9TNEZKQTlEWU1malhVTDZ6STJocU9YeUt1YzdkWV8wdzVMQkNMaFdLWk5GcjVibkhpUUJudFRrbmZhaUw1b3ZJRVFGTFNpMzhxMU1ZR1J5dEFZSTlrTjJTRnBoZ0N4LUtoTnE5VWpRcl91NUtjU29YUEE?oc=5",
+  "next": "landfill containment report",
+  "next_date": "",
+  "niche": "DISASTER",
+  "one_line": "A landslide closed the Pacific Coast Highway as Governor Newsom declared a state of emergency for the Chiquita Canyon landfill.",
+  "topic": "Malibu landslide and landfill crisis",
   "waves": []
  },
  "malibu-pch-landslide": {
@@ -15678,7 +15699,7 @@
    "seattle-winter-storm-power-outage"
   ],
   "first": "2026-12-21T00:57:46+00:00",
-  "last_check": "2026-12-25T00:15:18+00:00",
+  "last_check": "2026-12-26T15:36:09+00:00",
   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBSVjV6RXNNMHljUm92bEQzN05MSzNvSGxGYzlqdjJpaHlTM2Qwc0tPeEtRUFNpV294LXJCOVAyU1BNUzduLWVfNG5wdXZCYUVrS3VnS0tUWHpCeHNkZ1dvVk9pWDFEUV9yOVJMbUFrVTFtd25tbTNocw?oc=5",
   "niche": "WEATHER",
   "one_line": "A massive winter storm struck Seattle, leaving thousands without power ahead of Christmas.",
@@ -15708,7 +15729,7 @@
  "seattle-metro-snow-storm-traffic-impact": {
   "added": "2026-12-21T08:28:39+00:00",
   "first": "2026-12-21T00:58:39+00:00",
-  "last_check": "2026-12-25T00:15:18+00:00",
+  "last_check": "2026-12-26T15:36:09+00:00",
   "link": "https://youtu.be/9Q7nTmKsGLU",
   "next": "Power restoration updates and transit recovery reports",
   "next_date": "2026-12-22",
@@ -15777,7 +15798,7 @@
  "seattle-mountains-snowy-weekend": {
   "added": "2026-12-21T07:59:18+00:00",
   "first": "2026-12-19T19:47:18+00:00",
-  "last_check": "2026-12-25T00:15:18+00:00",
+  "last_check": "2026-12-26T15:36:09+00:00",
   "link": "https://youtu.be/e4q0C_7u_7A",
   "niche": "WEATHER",
   "one_line": "A heavy snowy weekend arrived in the mountains, creating hazardous winter driving conditions.",
@@ -15883,7 +15904,7 @@
  "seattle-snow-storm": {
   "added": "2026-12-23T09:50:02+00:00",
   "first": "2026-12-21T15:50:02+00:00",
-  "last_check": "2026-12-25T00:15:18+00:00",
+  "last_check": "2026-12-26T15:36:09+00:00",
   "link": "https://youtu.be/TohIXPLeIvA",
   "niche": "WEATHER",
   "one_line": "A massive snowstorm in Seattle has left over 500,000 without power and shut down airport runways.",
@@ -17222,7 +17243,7 @@
  "spacex-falcon-9-vandenberg-launch": {
   "added": "2026-12-17T09:40:35+00:00",
   "first": "2026-12-16T00:39:49+00:00",
-  "last_check": "2026-12-23T15:17:34+00:00",
+  "last_check": "2026-12-26T15:36:09+00:00",
   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSEtET3FYdWNqTXU1b0lJcl9BYnNJRWpKRjZCaXJvRUY0YVhLak1fNE5CMFpaZGdTdHl6eHVjVUVzSTBJZWdPY3NTaUFtMjdwVTNxWkE2LXd5aFhIaHEwSm4xQUprZE5VZUVnOFVBU08xZGtZMFczQ3lQNExkRkQxN09zVkhQZHlVT3hFbTBsZ3JjdkpTZWN3YzJiNUFLc2pHVEtiTDFqLUFlZVZ5ZmpoUlBGMzBDQ1A0SlZpeXJB?oc=5",
   "next": "Next SpaceX launch",
   "next_date": "2026-12-22",
@@ -18367,8 +18388,8 @@
   "last_check": "2026-12-26T14:08:01+00:00",
   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZzRUUV9LNDBGVXZrYVA3M204RURRRFlzZXkzTDUwY3VPM096bFVyT3IyOGl6WjI3XzJ4SUVIckhVVWxWZk5FWldweFAxTFd4TGhKMzRzS2FLZ0xCbnBzOWdpYjFjZDJSOXlYaFdmRGVLNGZWSWhKbW90SzdQMGFNdDVHRnhPeXlJSzVrbnJOa1pWbDJINkwyWmhndzNSM2FmU3kxUFRpb2tkOVJUZTB2Z1dSanh1NHJ0ZUVMVVBiS3A?oc=5",
   "niche": "SURVIVAL",
-  "one_line": "A missing three-year-old girl was found alive on Christmas Eve after surviving two nights in the rain.",
-  "topic": "Missing toddler found alive",
+  "one_line": "A missing three-year-old girl was found alive in the bush after a two-day search on Christmas Eve.",
+  "topic": "Missing child found alive",
   "waves": []
  },
  "tpusa-americafest-2026-live": {
@@ -18509,7 +18530,7 @@
  "united-airlines-las-vegas-landing": {
   "added": "2026-12-23T08:51:22+00:00",
   "first": "2026-12-23T02:16:08+00:00",
-  "last_check": "2026-12-24T23:46:09+00:00",
+  "last_check": "2026-12-26T15:36:09+00:00",
   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTTNhUWx0Q1pKOWtrdnRKOXJ3WHduYUxHMFl1T0hkM1lGSHNoaWpFcE4ycE9GYkZxTmRsSF91enRZS0pBZE1lN0FIbjFFNTBUNHZzdE9weHR5Z1RFRWhtdGIxS0ttSXlnUEFaLUFxV3VHb0FFWGNFNERuNC1EaGdEeXlEdmEzT3ZkYm1DRlhKQ1I4OUxNNmZqaG1xcXlfeDI2TEtjdWU4djdDZXN3anRVemxHSUI4aEY2MXRmOW1XLUNCc0E?oc=5",
   "next": "NTSB investigation",
   "next_date": "",
@@ -18751,12 +18772,12 @@
   "added": "2026-12-25T15:03:07+00:00",
   "first": "2026-12-24T21:17:00+00:00",
   "last_check": "2026-12-25T15:03:07+00:00",
-  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdGxOZ3R1a2pzT2g3MWplZ0dlTXFXTEFUcTc3d3g5T19pczNqM2x4OUpLcmpDdDRseWNQLU9jcy1rMDV0cVVhTFFaa2hQTXpaU3FRcnBvVVg2a1l3NDRhVG12MnFsSmpfbnItbnpEaUtmTHpKd193NlRfSUs0NlBXV0ZQbXFLR2RFcGpUc2RRTkpaeU9YTnVhamR6ajk2VnhTV2lPV0FERk5zZDctMXdleVNXMkhBY01ORzh3?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNXJUWVlJOFVDdWtrcGZrUzBBYlRkTHNYZlRnYWV1TmJzRVl5MXZkazVidURfSFVqT2FpbkFkN3FiLV9zaGk0YzZ0anV0ZXBqR0U5aG5oc3ZMVl9jZ2JrLXhOSloxeloxRncyVG9oR1QwSnJHeG05TWZuejZhbFl0N2RmYjVWM2F4czc3RUc1VjgzbHhacHFsYXhMVzhMU2MtMFpDNld6eE4wZlNxQkhqVk10NHk?oc=5",
   "next": "power restoration updates",
   "next_date": "2026-12-27",
   "niche": "WEATHER",
-  "one_line": "A massive winter storm across the US has caused hundreds of flight cancellations and left thousands without power on Christmas Day.",
-  "topic": "US Christmas winter storm",
+  "one_line": "A powerful winter storm caused widespread power outages and travel disruptions across the US on Christmas Day.",
+  "topic": "US Christmas storm",
   "waves": []
  },
  "us-christmas-storm-outages": {
@@ -18916,6 +18937,7 @@
  "us-defense-dept-uap-footage-yellow-sea": {
   "added": "2026-12-26T03:19:38+00:00",
   "aka": [
+   "star-shaped-ufo-yellow-sea",
    "us-defense-department-uap-footage-yellow-sea",
    "us-dod-releases-yellow-sea-uap-footage",
    "us-military-uap-footage-yellow-sea",
