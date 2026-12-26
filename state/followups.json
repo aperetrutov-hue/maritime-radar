@@ -3517,6 +3517,28 @@
    }
   ]
  },
+ "christmas-storm-2026": {
+  "added": "2026-12-26T03:14:54+00:00",
+  "first": "2026-12-26T02:30:00+00:00",
+  "last_check": "2026-12-26T03:14:54+00:00",
+  "link": "https://www.cnn.com/2026/12/24/weather/christmas-winter-storm",
+  "next": "Official damage assessment and final flight cancellation and casualty tallies",
+  "next_date": "2026-12-28",
+  "niche": "WEATHER",
+  "one_line": "A winter storm caused widespread flooding, power outages, and flight cancellations across the US during Christmas.",
+  "topic": "Christmas 2026 winter storm",
+  "waves": [
+   {
+    "at": "2026-12-26T03:14:54+00:00",
+    "headline": "Winter storm derails Christmas plans with flooding and power outages in the Northeast and flight cancellations nationwide",
+    "kind": "other",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBkYmdMMEMtaVVESXI4YkllRFktMWhLOEllal9ZcVFMNHRPdVlpUW56MVVzWWV4eThvbUJTb3pxempfalpxUjZlaWxIb2NEalJFTjNjOWlqS1VIN1hEcERmWlJaR1RJMmxHR1ZJUFZ3?oc=5",
+    "outlets": 7,
+    "size": 9,
+    "what": "A deadly Christmas week winter storm brings heavy lake-effect snow, severe flooding, widespread power outages, and massive flight cancellations across the US."
+   }
+  ]
+ },
  "christmas-storm-tornadoes": {
   "added": "2026-12-23T15:17:34+00:00",
   "first": "2026-12-23T11:35:07+00:00",
@@ -5156,7 +5178,7 @@
  "faa-nationwide-ground-stop-router": {
   "added": "2026-12-20T20:22:03+00:00",
   "first": "2026-12-20T02:10:36+00:00",
-  "last_check": "2026-12-24T15:27:59+00:00",
+  "last_check": "2026-12-26T03:14:54+00:00",
   "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPZXRxRDItX1dibVdxQVRjWWtfcm54UHZfZ2hYMkJVRWhibHFyZzAwazlQM1lVanRaamxjRHRPZGxEbk1FZVRZSWFaRUJWYXRYRjJQa19oMTBMUENOZGc5akFqczFzUEt6TkhhZUxLSE5sMWJrQXgwd19CNHVYOGJzeWwyV1ptQXk5ajVaMHpIZ1BPWC03UGlMQlV0bE1WaDJNZEFkX2FwdmphZE50M0JvNkptc3ZDWFhlNll6dXB1WVZtY0szRmFrSDE1NFJiWlludmc4ekgtWGpzTmQxM3p4SGllZklsaWJNS2YwejRkbWdIZmFkNERpblZrOFFKVFZQVUlKSDFBRDBHU0JxdVlXbkk4T2M1OXFZYjVqcmIxOTFlLUVwdGdLRlozQ0l1RzVVYk0wMldSLWY4aktYYlZ0OA?oc=5",
   "next": "FAA technical report on router failure",
   "next_date": "2027-01-21",
@@ -6281,7 +6303,7 @@
  "florida-learjet-crash-ntsb-preliminary-2": {
   "added": "2026-12-17T16:57:16+00:00",
   "first": "2026-12-16T15:50:47+00:00",
-  "last_check": "2026-12-23T03:00:02+00:00",
+  "last_check": "2026-12-26T03:14:54+00:00",
   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNQmxWWDMyMjY0REhVLU9WUUVhOUkxQnhVZnI0TVZNMHZGcmdlclNYdUFuZ3FtR05ObXlST05QRTNaNzNEMlFtZ3hvcUE4QlVDR05GWFJ1ODhhbGpKTEdWblVlZERPbW5yOGQzWDFkM1JBSnNhUUtUZHdGN0NsdmJiU21xbDktellPZ0RDVGxzRDF6WG5SeDJESWdDMl9qTFhzbVhEMkktSXRLeWFoaHNpemZhR0V1T2lqZHZ2LW90Y3JJNVM2RVdROGR4VVdQTEY2VHE4eGY2N0d6TjQ?oc=5",
   "next": "NTSB investigative update",
   "next_date": "2027-01-18",
@@ -6400,7 +6422,7 @@
  "florida-learjet-crash-storm-warning": {
   "added": "2026-12-16T23:49:38+00:00",
   "first": "2026-12-16T20:58:02+00:00",
-  "last_check": "2026-12-23T03:00:02+00:00",
+  "last_check": "2026-12-26T03:14:54+00:00",
   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE03SXExREJEQkZfSVd4bnJmc2d1b2ozRUhhNHRVVlZlaUE2NjJsNy1OSG1ZMW5tQjhkX2w4NFlxc05RMmFZRDFIaWVDc040b29janpxSmRmLUhxMlk?oc=5",
   "next": "NTSB preliminary report",
   "next_date": "2027-01-15",
@@ -6824,6 +6846,9 @@
  },
  "georgia-flooding-emergency": {
   "added": "2026-12-25T02:41:53+00:00",
+  "aka": [
+   "georgia-flooding-state-of-emergency"
+  ],
   "first": "2026-12-24T20:15:00+00:00",
   "last_check": "2026-12-25T02:41:53+00:00",
   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQnk4MzhRZTJMdlZNSTFodTZVYk9KaERLbENxV2FYOFRtekFIMl85TWt2REpTSVJRdWdEbnNjN2ZiSl9abXpWdnEwTVRCQlFMWHBjVEIwa2hQZzQ5Zmw3M1RXQk0yNFJMcTRFSFk2MVJUb2c1VDl5Zmhoci1PT2RwaF9xeFlNNjNWbUtYZGxhY2plU08ySEg3UkIwQWN1VEhoRFVydg?oc=5",
@@ -9079,7 +9104,7 @@
   "next": "OSHA investigation report",
   "next_date": "2027-01-26",
   "niche": "ENG",
-  "one_line": "Three workers were buried in a warehouse collapse in Laredo, Texas.",
+  "one_line": "Three workers were buried after a warehouse wall collapsed in Laredo.",
   "topic": "Laredo warehouse collapse",
   "waves": [
    {
@@ -10271,11 +10296,11 @@
   ],
   "first": "2026-12-24T20:32:55+00:00",
   "last_check": "2026-12-25T21:52:43+00:00",
-  "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE16aUtKZGFHUDFjR1FKUzhHTGFJdHBlZll0azdpb0I5UVJnY3ptc0owU3l0aW1zNEZKcEZHU2FXR1NtbzgtMV9MNGJLUjVmWHB5eWhQUW0weXBTdWpQNl94LTBBeXJQQdIBa0FVX3lxTE1Rbll1ekRUNU8zSE5PTlNBcFNocXVMd0dBcFhkb01VZFQzY0F6dnNTby1oRktZNVNkam8wc0V2a1BNOERId0ZCbFNGdkhvNUtPNlpiTnpSZ0M3TEh2UVhWRHNDV2lWeklneW9z?oc=5",
-  "next": "reopening",
+  "link": "https://youtu.be/6bg9xEH3t7U",
+  "next": "road reopening",
   "next_date": "2026-12-29",
   "niche": "ROAD",
-  "one_line": "A massive landslide has closed the Pacific Coast Highway near the Los Angeles and Ventura county line.",
+  "one_line": "A landslide has closed the Pacific Coast Highway at the Los Angeles and Ventura county line.",
   "topic": "Malibu PCH landslide",
   "waves": []
  },
@@ -10634,7 +10659,7 @@
  "midtown-manhattan-construction-site-collapse": {
   "added": "2026-12-19T16:47:44+00:00",
   "first": "2026-12-19T11:50:58+00:00",
-  "last_check": "2026-12-24T14:58:41+00:00",
+  "last_check": "2026-12-26T03:14:54+00:00",
   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZ09oZGhJSm9sOWJfSXFJTTBWUWNyeEdhZzktWHpoeHRnX1hGLV82b2NnWkRYRlBrSDhBSHl3MmRJWTdQUmtsb2ZEc0J2RHktM0x1eXp6Vlc3a0t2VXJoWkUxbk5Iay1MNEU4R3otYm1yWmcweEJocVJGajVOaE56VnZnbnpwR3lDNVZkM0wzcVZsdkJoQkJVd3lmeWtNZTVWeTRGbDR30gGrAUFVX3lxTE1XWmltTWg2WlNCNlBTLVlFWFAxZWFNOFJXM1VTd2N6UlJlVU95czJFd29LQVllUV9XbnViN3ZfT2RBYnlQZlBsdktsbmVYSFFmek5pWC0zWFlKbUNqcGRFN29qVGNJVVNjTk9NMWFCd0VXdHBGc1JjT1Ewb1pNdnVmTi11T0kxSjYyLXQ3amJRSDZ4ajF5c0hCcTRwVE5PTlhGbjhfbXJpX2J5bw?oc=5",
   "next": "OSHA investigation findings",
   "next_date": "2027-01-20",
@@ -11509,7 +11534,7 @@
  "mountain-snowy-weekend-winter-driving": {
   "added": "2026-12-20T19:52:23+00:00",
   "first": "2026-12-19T19:46:23+00:00",
-  "last_check": "2026-12-24T15:27:59+00:00",
+  "last_check": "2026-12-26T03:14:54+00:00",
   "link": "https://youtu.be/e4q0C_7u_7A",
   "next": "Clearing of the highway and reopening of traffic lanes",
   "next_date": "2026-12-23",
@@ -13471,7 +13496,7 @@
    "1880-lake-superior-shipwreck-found-intact"
   ],
   "first": "2026-12-16T00:00:00+00:00",
-  "last_check": "2026-12-25T20:54:11+00:00",
+  "last_check": "2026-12-26T03:14:54+00:00",
   "next": "Official survey of the wreck site by maritime archaeologists",
   "next_date": "2027-05-01",
   "niche": "BOAT",
@@ -14771,7 +14796,7 @@
    "sanford-missing-woman-found-submerged-car"
   ],
   "first": "2026-12-18T22:05:44+00:00",
-  "last_check": "2026-12-24T15:27:59+00:00",
+  "last_check": "2026-12-26T03:14:54+00:00",
   "link": "https://youtu.be/rVxg0WrGGfQ",
   "next": "Police investigation report",
   "next_date": "2026-12-27",
@@ -17288,7 +17313,7 @@
  "sunset-park-brooklyn-sinkhole-water-main": {
   "added": "2026-12-20T19:52:23+00:00",
   "first": "2026-12-19T21:06:08+00:00",
-  "last_check": "2026-12-24T15:27:59+00:00",
+  "last_check": "2026-12-26T03:14:54+00:00",
   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQaHJsRHExLTZidUVySU9XUkQtaXJyMi1JU1dqaXZyZWxwQ292dEtXajR5U2pyU3VtYVJsRHR3YkdSenNwWFpaZ1hOajNaQ0lqMmlHeHB6VlFqdGZhOWM2RjNRNHEwZHduUzVkdkE3M19zaVgwMDZKdVdIaGpHczNFb0tmWUg3aHlHcFcyT0o2RXprUXYwXzZkRzduanVRZnNXQTJYTzZtM1pEWnBxMEZCbUhvM0VRNFozMnJBNERyc21OcHBJblRhbF9yN3RYWHBzc2c?oc=5",
   "next": "Repairs completion update",
   "next_date": "2026-12-22",
@@ -18894,7 +18919,7 @@
  "virginia-mountain-collapses-i64": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-12-16T14:58:25+00:00",
-  "last_check": "2026-12-23T03:00:02+00:00",
+  "last_check": "2026-12-26T03:14:54+00:00",
   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdjc0cFVEQldWM3daTGM3cEp2aUY2bWZmQi13ZzV4TkU1SjRtV3VMSFVJdUUtSkVlZk96Ry1pWGd3M2RiUjREN2dSSUhSMXFtOVF6ZzFXVmpHTjhzQVhYb0M0RXI3cVNhVl9zeTZpNlo4TEhkdFFJTHVOWEwtVThSYXBzbWNOSk4zQlEtUlBtdFBOLTN1NXpVOGVJYXJvY2E5aHNOTHlpTEpaRElQa0lXQnhsNlg4cTBuVmhoUi1pempjM0VWZDhyMnlNTTRacjBCakE?oc=5",
   "next": "Highway reopening update",
   "next_date": "2026-12-19",

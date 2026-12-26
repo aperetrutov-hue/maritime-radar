@@ -1,4 +1,4 @@
-# News board — Sat 26 Dec 04:45 Vilnius
+# News board — Sat 26 Dec 05:14 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -8,7 +8,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 13 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcFRmZ2FSZ1pfczZENU9RSjVJX3hkX0ZzOVRQSG82Qzg1OXYzcldmUUlUU05SbTdnMUlOc3BrNGtmOFY2LWxKSnVYR0lScnRYVGhlcFFzelhmT1B6UXFCTUtVVVd1OThwRzFkWVRWWWlXYTc2UVBid003ZVhMeXUwMGtMV1F5aEJ4REloS3oyVFpZck10UEVRYm5TOFBYMUlvTl91SG1KaFpoVWNzb2pQQ29uLUh1Y2JPc2U0?oc=5)
 - **55** 🇺🇸 **Death of Keke Wyatt's son** — Singer Keke Wyatt's family confirmed the death of her 4-year-old son, Ke'Zyah, on Christmas Eve.
   - Angle: Singer Keke Wyatt mourns death of 4-year-old son · Show: photos of family
-  - 9 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbVZFMjJrVEUwWkczdUNvbkdoMG5WLTU0eTBqVXA4RkE3WFZ0TmVPendQT3VlWVZBLTJibFpEdERWV09qQUFhRlU2WUUxSzUyVXNfa21WODd5RkF4bHg2ZWZNb2dEMmdINFVJUlQtbTQ3OXB3SHA4azV3WWlBWFVPSXlSTkk2bU9taXZpTWNDUjRrYjI2RWJtZkdLcG05MUhoT05TaXppTklRcldKUVQ4VXY4QlZMdE1s?oc=5)
+  - 9 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbVZFMjJrVEUwWkczdUNvbkdoMG5WLTU0eTBqVXA4RkE3WFZ0TmVPendQT3VlWVZBLTJibFpEdERWV09qQUFhRlU2WUUxSzUyVXNfa21WODd5RkF4bHg2ZWZNb2dEMmdINFVJUlQtbTQ3OXB3SHA4azV3WWlBWFVPSXlSTkk2bU9taXZpTWNDUjRrYjI2RWJtZkdLcG05MUhoT05TaXppTklRcldKUVQ4VXY4QlZMdE1s?oc=5)
 - **55** 🇺🇸 **Death of Ted Grossman** — Legendary stuntman and actor Ted Grossman, known for his work in Jaws and Indiana Jones, has died at 95.
   - Angle: Jaws stuntman Ted Grossman dies at 95 · Show: photos
   - 27 outlets · first report 7 h ago · [news](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9oQlhuZU1USnRCOHNnOUo1ZGoyN2FZTmxnMjBDUmdGaUVIbFhvMmFHMkl2Y0QxNUNCSW9BVUVJOVhjLWNPd3FHcVN3WkdNSjVQSUFRZ1I4R1VfemxxeE5ZTDk1ZGJtQQ?oc=5)
@@ -17,22 +17,22 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 12 outlets · first report 15 h ago · [news](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1NalFvbnk4di16TVM2T1BlUTFLYVFRTUgxMGZ5cXRzU0lqUjQ3Q3d6ZXAwUXdCVEd3VFFkaldBMXB3ajNjMEdtR01TWHY4ekpOSXlrcWJqZGN5M3hVb0E?oc=5)
 - **49** 🇺🇸 **Keke Wyatt son death** — R&B star Keke Wyatt announced the death of her 4-year-old son, Ke'Zyah, on Christmas Eve.
   - Angle: Keke Wyatt's 4-year-old son dies on Christmas Eve · Show: photos of family
-  - 9 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMihwFBVV95cUxNZDFXR2xpSEwydWVJbWpTbmtqZlN2eEhQbGNJUWdWSDFGU05SbVVaSFVIckNCYVMyZUQwcjNZU2ZNS3VGSWUwdV8xbWNsQnRtOWZPdktHOHhhM1p1SzlQbjRtelByVmlCc3U3RWVDWGFpT2RVc2REdzhud19xMF9ENmJfZTJSU28?oc=5)
+  - 9 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMihwFBVV95cUxNZDFXR2xpSEwydWVJbWpTbmtqZlN2eEhQbGNJUWdWSDFGU05SbVVaSFVIckNCYVMyZUQwcjNZU2ZNS3VGSWUwdV8xbWNsQnRtOWZPdktHOHhhM1p1SzlQbjRtelByVmlCc3U3RWVDWGFpT2RVc2REdzhud19xMF9ENmJfZTJSU28?oc=5)
 - **49** 🇺🇸 **Keke Wyatt son death** — Singer Keke Wyatt announced the tragic death of her 4-year-old son, Ke'Zyah, on Christmas Eve.
   - Angle: R&B Singer Keke Wyatt Announces Death of 4-Year-Old Son · Show: photos
-  - 9 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMihwFBVV95cUxNZDFXR2xpSEwydWVJbWpTbmtqZlN2eEhQbGNJUWdWSDFGU05SbVVaSFVIckNCYVMyZUQwcjNZU2ZNS3VGSWUwdV8xbWNsQnRtOWZPdktHOHhhM1p1SzlQbjRtelByVmlCc3U3RWVDWGFpT2RVc2REdzhud19xMF9ENmJfZTJSU28?oc=5)
+  - 9 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMihwFBVV95cUxNZDFXR2xpSEwydWVJbWpTbmtqZlN2eEhQbGNJUWdWSDFGU05SbVVaSFVIckNCYVMyZUQwcjNZU2ZNS3VGSWUwdV8xbWNsQnRtOWZPdktHOHhhM1p1SzlQbjRtelByVmlCc3U3RWVDWGFpT2RVc2REdzhud19xMF9ENmJfZTJSU28?oc=5)
 - **49** 🇺🇸 **Ted Grossman death** — Actor and stuntman Ted Grossman, known for his work in Jaws and Indiana Jones, has died at age 95.
   - Angle: Jaws and Indiana Jones Actor Ted Grossman Dies at 95 · Show: photos
   - 11 outlets · first report 6 h ago · [news](https://news.google.com/rss/articles/CBMioAFBVV95cUxOR1hxQWdNRnlfZUJ4TTNRMzdQelVENUt1T0ZBdXM0NWcxVTVrS29Tbzk3enlreW9YSHFuWmZGUGlkaGpLM0NNcHdtdVktWFppMkpDaEJXekZLTnR1ellXWFZ5Y3prNTUyN1ZPNy0xd1k1UVBnUEhPQXEyZ3JISHJ5YkJFTlBQUTkyeVpyVDFzVlFQNmhEV09ZbHlBal9IaDVB?oc=5)
 - **45** 🇺🇸 **Dixie Gerken death** — Influencer Roxanne Lloyd Gerken announced the death of her 11-year-old daughter, Dixie, following a cancer battle.
   - Angle: Influencer Roxanne Lloyd Gerken mourns 11-year-old daughter Dixie · Show: photos of Dixie Gerken
-  - 3 outlets · first report 30 h ago · [news](https://news.google.com/rss/articles/CBMivAFBVV95cUxQUlVBOGo0UTZLdXJUZ2hzYXpVWTdKR0NPcXA0RDFZeE1WbTZReDlCRGhTejBzZ3EtM2p0eFMtVjluUHMyTjE2UUNBNHo1dnIzVEFKeFowcWtmRXJoUmNkdExwaHN3QzNsVmlwTHUwR09pT29EY0NmeTduVnZCMEZ2TExZMUNJNWt6VHZtVS1wNUNqYVBhQm83VUx3QVhVQlcza2hzekVMbzN2OUM0dXpUbEZrZUM4d3dwcnlIaA?oc=5)
+  - 3 outlets · first report 31 h ago · [news](https://news.google.com/rss/articles/CBMivAFBVV95cUxQUlVBOGo0UTZLdXJUZ2hzYXpVWTdKR0NPcXA0RDFZeE1WbTZReDlCRGhTejBzZ3EtM2p0eFMtVjluUHMyTjE2UUNBNHo1dnIzVEFKeFowcWtmRXJoUmNkdExwaHN3QzNsVmlwTHUwR09pT29EY0NmeTduVnZCMEZ2TExZMUNJNWt6VHZtVS1wNUNqYVBhQm83VUx3QVhVQlcza2hzekVMbzN2OUM0dXpUbEZrZUM4d3dwcnlIaA?oc=5)
 - **45** 🇺🇸 **Scarlett Johansson son injury scare** — Scarlett Johansson revealed her son's obsession with 'Home Alone' nearly caused a serious injury.
   - Angle: Scarlett Johansson Reveals How Her Son’s Home Alone Obsession Almost Led to a Real-Life Injury · Show: photos
-  - 3 outlets · first report 55 min ago · [news](https://people.com/scarlett-johansson-reveals-sons-home-alone-obsession-almost-led-real-life-injury-exclusive-12402731)
+  - 3 outlets · first report 1 h ago · [news](https://people.com/scarlett-johansson-reveals-sons-home-alone-obsession-almost-led-real-life-injury-exclusive-12402731)
 - **43** 🇺🇸 **Jeff Headlee death** — Mountain Monsters reality star Jeff Headlee has passed away at age 69.
   - Angle: Mountain Monsters Star Jeff Headlee Dies at 69 · Show: photos
-  - 9 outlets · first report 10 h ago · [news](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1NalFvbnk4di16TVM2T1BlUTFLYVFRTUgxMGZ5cXRzU0lqUjQ3Q3d6ZXAwUXdCVEd3VFFkaldBMXB3ajNjMEdtR01TWHY4ekpOSXlrcWJqZGN5M3hVb0E?oc=5)
+  - 9 outlets · first report 11 h ago · [news](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1NalFvbnk4di16TVM2T1BlUTFLYVFRTUgxMGZ5cXRzU0lqUjQ3Q3d6ZXAwUXdCVEd3VFFkaldBMXB3ajNjMEdtR01TWHY4ekpOSXlrcWJqZGN5M3hVb0E?oc=5)
 - **43** **Sbahle Mpisane death** — South African influencer Sbahle Mpisane, 33, was found dead at a dumping site in Johannesburg.
   - Angle: South African influencer Sbahle Mpisane found dead · Show: influencer photos · Next: police investigation results
   - 18 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9fSC00em1PaEczYmlUd3hDbkdUbVp4bXd0NC1zS1M0ZWVUdVg5dGV0QmZsUi1uY2NtM2xEdUxDTUl1MWlrYUU0QXVQQlJPZVZzMEZ0UGlVVjIyM0U?oc=5)

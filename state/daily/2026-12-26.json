@@ -1,5 +1,5 @@
 {
- "ai_calls": 57,
+ "ai_calls": 63,
  "alerts": [],
  "blocked": [
   {
@@ -46,6 +46,16 @@
    "conf": 95,
    "reason": "Targeted attack on a commercial tanker",
    "title": "Oman tanker attack: Two Indian crew missing, three injured"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "US warship spotted off Cuba as fears of military strike mount"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "US warship spotted off Cuba coast amid fears of possible military strike: Report"
   }
  ],
  "items": [
