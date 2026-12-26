@@ -2778,17 +2778,18 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-26T07:08:54+00:00",
+  "brk_at": "2026-12-26T11:22:15+00:00",
   "brk_score": 25,
   "eff": 25,
   "first_seen": "2026-12-24T09:55:55+00:00",
   "headlines": [
    "Motorcyclist Killed in Collision With Oil Tanker in Cachar",
    "Car crashes into chemical tanker in fog, killing 4: One injured; vehicle heading to Delhi from Mumbai",
-   "Water Tanker Hits Two-Wheeler in Guwahati’s Ganeshguri, Rider Critical; Locals Vandalise Vehicle"
+   "Water Tanker Hits Two-Wheeler in Guwahati’s Ganeshguri, Rider Critical; Locals Vandalise Vehicle",
+   "Car crashes into chemical tanker on Rajasthan expressway, 4 killed: Vehicle was travelling from Mumbai to D..."
   ],
   "hot": null,
-  "last_seen": "2026-12-26T07:08:54+00:00",
+  "last_seen": "2026-12-26T11:22:15+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNbzI1MFdXMDFzeDJlMk5HcHNEV1lKODZYWnhWS1lUNzZLc2tYNXJYaWtNWloxQlNOYW8xOGxwU0dwc1ZldGRON2JHTkFRSUVhbEFnOUZjQlJpdGx3UUVXakk1OWpMWkNHc2FsQVl5NmszYy11elJsNkY5N2wzSno5Nll6NVVUYUxlV3k1ZFFJMktkU2FoM3REbkF1MDAzYThjVndZdGJsWUtDVFhENVRIczZWMlZSdzRYSWRNZFNrRWNfcVpCdkhVQWFwaw?oc=5",
    "published": "2026-12-26T06:53:56+00:00",
@@ -2806,6 +2807,11 @@
    {
     "published": "2026-12-26T06:53:56+00:00",
     "source": "G Plus News",
+    "trade": false
+   },
+   {
+    "published": "2026-12-26T04:42:29+00:00",
+    "source": "Bhaskar English",
     "trade": false
    }
   ],
@@ -5853,36 +5859,34 @@
   "first_seen": "2026-12-24T14:19:36+00:00",
   "headlines": [
    "I sailed on Royal Caribbean's oldest megaship. I was surprised by how it compares to its newest ships",
-   "Trip Log Day 3: 14-Night Panama Canal Cruise on Disney Magic – Cabo San Lucas – November 8, 2026"
+   "Trip Log Day 3: 14-Night Panama Canal Cruise on Disney Magic – Cabo San Lucas – November 8, 2026",
+   "Carnival Sunshine Completes 30 Years of Service"
   ],
   "hot": null,
-  "last_seen": "2026-12-24T16:26:25+00:00",
+  "last_seen": "2026-12-26T11:22:15+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPOWdqNHNaRkRFV3QySGVFVjh1Y1BmcTBjdC1RU0tlUHdtZjBOWXFJR2NrcDZMWUwtemJNTVJOZ1VOSmlTTWhxb29XTW9RRVpaYUwtQ3RZaGRJMUZwV210V1A4alJ1bHp3V2NEMThWSXYyN2FFNXp0UmRWN1hZY1FuM0JWSkVyWi1lYm9Zdnc0ZERud0JpQkZsbzNSaUpEanNQSE5lUjBkelRicWxXVDQ0SVc4dGdLTGx6VnlZS2JwcjY2SVVyNlc3RWVmSlY?oc=5",
-   "published": "2026-12-24T16:19:40+00:00",
-   "title": "Trip Log Day 3: 14-Night Panama Canal Cruise on Disney Magic – Cabo San Lucas – November 8, 2026"
+   "link": "https://cruiseindustrynews.com/cruise-news/2026/12/carnival-sunshine-completes-30-years-of-service/",
+   "published": "2026-12-26T11:19:01+00:00",
+   "title": "Carnival Sunshine Completes 30 Years of Service"
   },
   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSEpUZkdBbk1wUmxZU1pvcDFWcHNUMTM5QnE5eTJxdUpoTDNNTU5oZFl0Qk51UHRiZjlWclY4bkstZzNyZ0FfMVowMmZQUWE0djBuc0ZtZ2VKVGt3M1JxZzN6RVF4ekpJM3V3OVZjMmNpZ0luSmVsSUZjUElodURaWGNpeUY5XzgxNlduaXZxaXlxYUkzc3hDRXhBdVJERU0?oc=5",
   "names": [
-   "Disney Magic"
+   "Disney Magic",
+   "Carnival Sunshine"
   ],
   "one_line": "A travel blogger compares the experience on Royal Caribbean's oldest megaship to its modern fleet.",
   "recent": [
    {
-    "published": "2026-12-24T13:38:13+00:00",
-    "source": "Royal Caribbean Blog",
-    "trade": false
-   },
-   {
-    "published": "2026-12-24T16:19:40+00:00",
-    "source": "The Disney Cruise Line Blog",
-    "trade": false
+    "published": "2026-12-26T11:19:01+00:00",
+    "source": "Cruise Industry News",
+    "trade": true
    }
   ],
   "score": 30,
   "sources": [
    "Royal Caribbean Blog",
-   "The Disney Cruise Line Blog"
+   "The Disney Cruise Line Blog",
+   "Cruise Industry News"
   ],
   "title": "I sailed on Royal Caribbean's oldest megaship. I was surprised by how it compares to its newest ships",
   "topic": "Cruise ship review",
@@ -6306,34 +6310,6 @@
   ],
   "title": "Dark web investigation leads to guilty plea from Minneapolis man",
   "topic": "Dark web investigation",
-  "us": true
- },
- "davie-three-vehicle-crash-i595": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -53,
-  "first_seen": "2026-12-19T10:57:01+00:00",
-  "headlines": [
-   "Woman killed, 2 others injured in 3-vehicle crash in Davie shutting down I-595 lanes for hours"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-19T10:57:01+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNYnpTQXM1ZDZ4VDdDZjhyYU1PVFZKeGttcHVEMmhIUU83bi12ZHFBb3pjckhlc20yTDRKZGV3bTQzSS1MYUFETENDNzhSLUV3bWJiUTVFQkJpUC1KMTdXaTFvQmtEN2tCTnFQQ3QxRlM2VkZCY3NaRHluUndsNjUwVW5RSTlCajVQWXg4MG1GVnJiTGFRLV9mNHNWby1rc0JFbDBFeGJpbS05TFZGY1FPUFlqUzdvZjRiQXNnU1Fncm9RaVhB?oc=5",
-   "published": "2026-12-18T21:58:00+00:00",
-   "title": "Woman killed, 2 others injured in 3-vehicle crash in Davie shutting down I-595 lanes for hours"
-  },
-  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNYnpTQXM1ZDZ4VDdDZjhyYU1PVFZKeGttcHVEMmhIUU83bi12ZHFBb3pjckhlc20yTDRKZGV3bTQzSS1MYUFETENDNzhSLUV3bWJiUTVFQkJpUC1KMTdXaTFvQmtEN2tCTnFQQ3QxRlM2VkZCY3NaRHluUndsNjUwVW5RSTlCajVQWXg4MG1GVnJiTGFRLV9mNHNWby1rc0JFbDBFeGJpbS05TFZGY1FPUFlqUzdvZjRiQXNnU1Fncm9RaVhB?oc=5",
-  "names": [],
-  "one_line": "A multi-vehicle crash on I-595 in Davie resulted in one fatality and road closures.",
-  "recent": [],
-  "score": 10,
-  "sources": [
-   "CBS News"
-  ],
-  "title": "Woman killed, 2 others injured in 3-vehicle crash in Davie shutting down I-595 lanes for hours",
-  "topic": "Davie traffic crash I-595",
   "us": true
  },
  "dci-dredge-godavari-trials": {
@@ -9651,15 +9627,15 @@
   "eff": 30,
   "first_seen": "2026-12-24T15:27:59+00:00",
   "headlines": [
-   "2 suspects dead, trooper critically hurt after cargo theft investigation leads to crash on I-95 near Pennsylvania-Delaware border",
    "Holiday road travel: Drivers share Christmas Eve experiences along I-95",
    "WSP trooper injured after suspected impaired driver crashes into patrol car on I-5",
    "Semi-truck driver hit by car while removing tire chains on I-90 dies from injuries",
    "Collision on southbound Interstate 45, Hutchins TX",
-   "Several people killed in Christmas morning crash on Business I-20 in Midland County"
+   "Several people killed in Christmas morning crash on Business I-20 in Midland County",
+   "Traffic crash on Route 16 eastbound near Vine Street, Everett MA"
   ],
   "hot": null,
-  "last_seen": "2026-12-26T08:26:58+00:00",
+  "last_seen": "2026-12-26T11:22:15+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPcUZVU2lhTnNxOEtLbFlLVDdzUE9EVmVQVTh1dDVVTFZpc0lQakcwNDVxNnFMRUNpOVRONnJHUm0tUnhoSGwtV0RlVEt2dE00R1JEZE5FZWVmd2FxazJsQzlvQXV6d2JlOWhvamRDV1dUOG93SS1KdHVOUXZjR2xJQ1huUWEzODlLNElOelpzRUpnSXg2LVNwcEt2NEVwODRCdjQtWnJTMkdFVmpueWJRUFdzZTFQV2NCMmpteEg4dnVuV253MU5BUjcwWWtMNHotWVJQNjFoRVA?oc=5",
    "published": "2026-12-26T04:12:54+00:00",
@@ -9787,34 +9763,29 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-26T06:29:59+00:00",
+  "brk_at": "2026-12-26T11:22:15+00:00",
   "brk_score": 15,
   "eff": 30,
   "first_seen": "2026-12-22T23:05:26+00:00",
   "headlines": [
-   "Dewatering operations begin at flooded Chinakuri mine",
-   "Chinakuri mine blast: Pump breakdown prolongs agony for kin",
-   "Chinakuri mine dewatering underway as 36 recovered bodies are handed over",
    "Chinakuri mine rescue enters another phase as families wait, several bodies yet to be recovered",
    "Bengal mine disaster: Dewatering operations likely to begin today after addressing technical issues",
-   "Dewatering begins at flooded Bengal mine, second pump to be operational on Dec 26"
+   "Dewatering begins at flooded Bengal mine, second pump to be operational on Dec 26",
+   "DNA tests identify 34 workers recovered from Bengal’s Chinakuri mine",
+   "Tension outside Chinakuri mine in Bengal as families protest delay in dewatering",
+   "West Bengal’s Chinakuri mine faces delay in water drainage: Workers' families protest, clash with police; 2..."
   ],
   "hot": null,
-  "last_seen": "2026-12-26T09:05:44+00:00",
+  "last_seen": "2026-12-26T11:22:15+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQZ2lIUmQyNE4wVW9mMlRmUXdFY2oyR2xraWFQMUNiNmZkMEhVOUI2dzVkWGtyU0dQTndTTW1jcE9nWGtqdE1WSnpLM1pyOWgxSHc0S0RmSDJIRWJkMGltMS0yYktrTWdsR2hmdmdza2M5UGZnNEVSYVN6eXM5ZWRxY3FBMHpfQzNWYlNoLUhnTy1LVWFTNTc1Zl92NzFucml3NWUwdXVPSnRKRS00ME9pMnY0UkRtOHhoMWtiRTh4S2NYNE9PdVJuQ0hjRXpSR0lueVlR0gHTAUFVX3lxTFBnaUhSZDI0TjBVb2YyVGZRd0VjajJHbGtpYVAxQ2I2ZmQwSFU5QjZ3NWRYa3JTR1BOd1NNbWNwT2dYa2p0TVZKekszWnI5aDFIdzRLRGZIMkhFYmQwaW0xLTJiS2tNZ2xHaGZ2Z3NrYzlQZmc0RVJhU3p5czllZHFjcUEwel9DM1ZiU2gtSGdPLUtVYVM1NzVmX3Y3MW5yaXc1ZTB1dU9KdEpFLTQwT2kydjRSRG04eGgxa2JFOHhLY1g0T091Um5DSGNFelJHSW55WVE?oc=5",
-   "published": "2026-12-26T04:55:07+00:00",
-   "title": "Bengal mine disaster: Dewatering operations likely to begin today after addressing technical issues"
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQU2VseFN3ZzQyZG1ZSmVzQW5XNDg3WDRpNWs5aXJKVVM2c3Z4cGxYdGs0ZHItMTZ0M3NucFNKbUhxZVdNTmZPelhUZzhvSy0tMmxUYmxFMDBMZngtaHI4eGxfVjZKNEZmQUNDQl9nRlZGZHY5ekxTemZfelJjTUR6NXpCdW9TdV9TNlFoWGtVelZyMFU3a25sZ2pXVWNQdUZtNGRhVUFhdWJhcUtIU25XTlJR0gG3AUFVX3lxTE5Bb2Rmdzl5cFFVcWRCc2pXLTI2WTRmQ3FDeTgwMGZYMzZCWnVkd3l4YjY1MF9CelkxeHNwM3hmOW1haS16aFhyYS1yczkybHNiR3ExRXZzOGJrUXJVak9BVjJmSDB3TjZpWnlKa1UwOWhBSVljSTl4aTFMdVNJMXFlNGh2elBMTUVHM21VNjM4WjNlNmxJX0l0dEZHQWtWc281OHNDdVZUODkybHZ2SnhkSmRCRVdpbw?oc=5",
+   "published": "2026-12-26T11:00:19+00:00",
+   "title": "West Bengal’s Chinakuri mine faces delay in water drainage: Workers' families protest, clash with police; 2..."
   },
   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPLVEwRHYtNHFmQXhUbURHdDRrQWZHc3VlNU9OclpQLVdyVXRIaHUwOUdpVEl0LUx5MTg2dWxWSmpDYWRoWUlLSVFJRHBSUHJUc21pSGQzakFZel80MVltU2dMbUFvMEhLZklyZ3dyTGhGaGN1UmNxdnJLMDYzaldVd0pCMWN0OGdrZW8tLXp1UlFiNVhPNE5fUQ?oc=5",
   "names": [],
   "one_line": "Ten suspects have been arrested in connection with the Chinakuri mine blast in West Bengal.",
   "recent": [
-   {
-    "published": "2026-12-25T21:48:53+00:00",
-    "source": "FlipItMoney",
-    "trade": false
-   },
    {
     "published": "2026-12-26T04:36:07+00:00",
     "source": "The New Indian Express",
@@ -9823,6 +9794,21 @@
    {
     "published": "2026-12-26T04:55:07+00:00",
     "source": "Social News XYZ",
+    "trade": false
+   },
+   {
+    "published": "2026-12-26T04:47:42+00:00",
+    "source": "Goa Chronicle",
+    "trade": false
+   },
+   {
+    "published": "2026-12-26T10:55:14+00:00",
+    "source": "The Meghalayan Express",
+    "trade": false
+   },
+   {
+    "published": "2026-12-26T11:00:19+00:00",
+    "source": "Bhaskar English",
     "trade": false
    }
   ],
@@ -9838,7 +9824,10 @@
    "FlipItMoney",
    "The New Indian Express",
    "Social News XYZ",
-   "ThePrint"
+   "ThePrint",
+   "Goa Chronicle",
+   "The Meghalayan Express",
+   "Bhaskar English"
   ],
   "title": "Chinakuri Mine Blast: All 10 Accused Arrested in West Bengal",
   "topic": "India mine blast",
@@ -12915,24 +12904,24 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-26T06:29:59+00:00",
+  "brk_at": "2026-12-26T11:22:15+00:00",
   "brk_score": 40,
   "eff": 40,
   "first_seen": "2026-12-23T09:10:51+00:00",
   "headlines": [
-   "21-year-old Kerala student killed in Mangaluru accident; scooter rider dies by suicide hours later",
    "Mangaluru accident claims two college students’ lives",
    "19-Year-Old Biker Killed in Collision with Oil Tanker on Silchar–Aizawl National Highway",
    "Kerala Student Killed in Mangaluru Accident",
    "Keralam student killed in accident in Mangaluru | Tap to know more | Inshorts",
-   "Guwahati Ganeshguri Accident: Water Tanker Rams Two-Wheeler"
+   "Guwahati Ganeshguri Accident: Water Tanker Rams Two-Wheeler",
+   "Pune: 20-Year-Old Engineering Student Crushed To Death By Indian Oil Tanker In Pimpri-Chinchwad"
   ],
   "hot": null,
-  "last_seen": "2026-12-26T06:29:59+00:00",
+  "last_seen": "2026-12-26T11:22:15+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOeWw5S3IzMDFRWGk4YnhIVzlmWjZsQ2lrQzJCV25NSG9SeF9vSjZMcTVSb0wtMUhSTWxTLVpEZmx2VUZZYW5yUkR6MHowMVpDNUVJTS1QRkJ3ejIyeE9NLU9POGhxTTNaY1VacGZYYjFvZFM0OUx5ajg1RENBWjNvRkNIenU4TzgzSUlLLTZTNWczdjZzWGZzXzNXT0c3M0k?oc=5",
-   "published": "2026-12-26T06:26:36+00:00",
-   "title": "Guwahati Ganeshguri Accident: Water Tanker Rams Two-Wheeler"
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOaHJ5S3dwWnhUTWlEenBGYW1lVDJ5aGtwb2JLaU9HOFBxQ2t2UUZIZlpGN1pMNkdvdjBSeko2TlFPOUpKNEtfamVLWlVabUh0XzRIUFdUM0hsUTlSaGNNclViUXVCbTF1MHIyeEsyeGU1bnpGejBzRmZabkhPYVNON0V3UXpyb2x5Tk0xVVl4UkJ6UTJfZmFiWDJ6LVBWdW5yYzc5dnlNbGsxU2huVmxnOHRtdE1fOXBpQ3hpVVNrR05RYTBGX3NiaUZWSdIB0AFBVV95cUxPbEVxclgtUmxjcWlFeDJDcjB2TjVRNWxkOUtTSHVCalFGMEVqWm54TTI1V0pWUFdxbXNDejJlOEJiYXVOb2J4NHNuLThCSTRtSTVWTjBhWVFEb3RWNDA2enExbEVUSmdCUWRFVFpvbWFicUs2SUhQZGhtXzBwbXNBNUxMNFJqNGthalh4Uk5aZENqd3U0LWxiZkNyMjVBdGw2Y0luMGZBVzBzYVFNVGM4bnlob0ItR1l6eXROaWxZeTB2Tlg2UXRfMGVQTnBvNUVy?oc=5",
+   "published": "2026-12-26T10:09:39+00:00",
+   "title": "Pune: 20-Year-Old Engineering Student Crushed To Death By Indian Oil Tanker In Pimpri-Chinchwad"
   },
   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOcTVaN1hSWnZ3T3g2YWtsQkE3YU1CLTAwTklXeTdlY3h3cTV3THRrV0NTbEdtVm14N09ZdkZVVkx2VDBOTENoajJ5SkUyNG01SXN4M1JBdDNPbFJWZmM1NGVuY3YzalN0S0YySF9aLWxQWm1LWElTVzA3cHBUUEVJV2xVVmUwRlJOTFBub2RkRFBpVkduWURhWmdBN2FFdkpVZmJTY2N2V2xjX0lFSzBhNmdJS3doNmVFdkdjbmhSbGt3b2U5Ykx3N3lrT0dkTEdoTEtmT2x0QnZNdk1OdXRMVm1memtzUHB3M0lXcURjNmo3VDRSM1VHbVVJSTh3U1dKMElHbEVYR0xJdnNh?oc=5",
   "names": [],
@@ -12941,6 +12930,11 @@
    {
     "published": "2026-12-26T06:26:36+00:00",
     "source": "Prag News",
+    "trade": false
+   },
+   {
+    "published": "2026-12-26T10:09:39+00:00",
+    "source": "Free Press Journal",
     "trade": false
    }
   ],
@@ -12959,7 +12953,8 @@
    "News Karnataka",
    "Barak Bulletin",
    "Inshorts",
-   "Prag News"
+   "Prag News",
+   "Free Press Journal"
   ],
   "title": "Body found from Netravati Bridge hours after accident; tragic end for two Malayali students",
   "topic": "Mangaluru road collision",
@@ -16281,34 +16276,6 @@
   "topic": "Pentagon narco sub",
   "us": true
  },
- "peru-andes-mudslide": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -48,
-  "first_seen": "2026-12-19T10:57:01+00:00",
-  "headlines": [
-   "Peru mudslide kills at least 19 in Andes"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-19T10:57:01+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQaUJ2eWlmTzhhRHhtc3dmcE92R3BFUHBKQjFacUM0OWNUMUVsYjhObWFkSzdGZ091ekpram5WcmZpZ194UzJNS2ZOYjFRc0R3ck5MeFBmbnlvMkdPNWs4amVTaGJ2aktrbllFTEhtaVA4RXhlaUhLQ1dCQ20tVkxaeVhzV2MtYmR5b1RVNGlRTjBtTGRI0gFaQVVfeXFMT0tOUXBmWDFtSE5LenNaVXFTZUw1VE5abTNDNl91aEZuVWRwUlJUQm9mMG4yYWxldmhjRkFOSktWLVluTkVaS3NjZWRXZE5NaWlkN1JkalMwdnhn?oc=5",
-   "published": "2026-12-18T22:24:13+00:00",
-   "title": "Peru mudslide kills at least 19 in Andes"
-  },
-  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQaUJ2eWlmTzhhRHhtc3dmcE92R3BFUHBKQjFacUM0OWNUMUVsYjhObWFkSzdGZ091ekpram5WcmZpZ194UzJNS2ZOYjFRc0R3ck5MeFBmbnlvMkdPNWs4amVTaGJ2aktrbllFTEhtaVA4RXhlaUhLQ1dCQ20tVkxaeVhzV2MtYmR5b1RVNGlRTjBtTGRI0gFaQVVfeXFMT0tOUXBmWDFtSE5LenNaVXFTZUw1VE5abTNDNl91aEZuVWRwUlJUQm9mMG4yYWxldmhjRkFOSktWLVluTkVaS3NjZWRXZE5NaWlkN1JkalMwdnhn?oc=5",
-  "names": [],
-  "one_line": "A deadly mudslide in the Peruvian Andes kills at least 19 people.",
-  "recent": [],
-  "score": 15,
-  "sources": [
-   "Oman Observer"
-  ],
-  "title": "Peru mudslide kills at least 19 in Andes",
-  "topic": "Peru Andes mudslide",
-  "us": false
- },
  "philippine-ferry-fire": {
   "alerted": null,
   "big_sent": false,
@@ -18697,40 +18664,6 @@
   ],
   "title": "Woman, 75, dies after being hit by vehicle which failed to stop",
   "topic": "Hit-and-run pedestrian fatality",
-  "us": false
- },
- "scottish-family-musical-christmas-tree": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -53,
-  "first_seen": "2026-12-19T11:16:26+00:00",
-  "headlines": [
-   "From The Titanic Era To 2026: How A Scottish Family Has Preserved Its Musical Christmas Tree For 116 Years"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-19T11:16:26+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNMGRKYzVuR0tDY0RIMlVvcnJVOGw2OFMtQjV2dmhPN185TF90SnBfRUtCX09LeUpkNlQtQks5OG9IT2k1dUFKUFFlelFFUEFkREJpNWU2RWlseFQ3c2NFOThtY1dTd19rQmlNSUlkaWlrMV9tcGw4anhPTUhXRE44ekFidFlDVUFwcXF2UmpuZEs4bGpqTTZIeHNPV19IbHkyNktRUk0tWi10WXBiWjZ4V3BPQjRMUHc5dDMxdTZ4aEZ2SHc0aExGRjd1R1RvUEJYNTZUUWw4UWVhOXFkblVmNdIB5gFBVV95cUxNa2FFOHZIRGl6X05WTVVuSGdESUJuWGNkb1AzQk1TQjRHNGRKc1pjSUpKQWlCZF9NcEM0YU0xc3BYWmZlNDBsQmRpZmdnOEMzS3U1dmdqWmgyTkxaSW5ndF9sLWk5Z1FZaUFLcHFzeFU3RHJMR2NFa2MwbW1TX2VkQ0NvUGJQSzVMNl9Fb0xEZGQ3amVQdWM3Y3R1QzZ4Z1dTZlc1cUtuOE42bHpIX3RoNHNnSWZqcDB6VUlpS05QNlBRZ1lsdTJ1NlZHZVlkRllCWWxoOHJUSFlfTjVQZUpwdlFFdmRzUQ?oc=5",
-   "published": "2026-12-19T05:41:08+00:00",
-   "title": "From The Titanic Era To 2026: How A Scottish Family Has Preserved Its Musical Christmas Tree For 116 Years"
-  },
-  "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNMGRKYzVuR0tDY0RIMlVvcnJVOGw2OFMtQjV2dmhPN185TF90SnBfRUtCX09LeUpkNlQtQks5OG9IT2k1dUFKUFFlelFFUEFkREJpNWU2RWlseFQ3c2NFOThtY1dTd19rQmlNSUlkaWlrMV9tcGw4anhPTUhXRE44ekFidFlDVUFwcXF2UmpuZEs4bGpqTTZIeHNPV19IbHkyNktRUk0tWi10WXBiWjZ4V3BPQjRMUHc5dDMxdTZ4aEZ2SHc0aExGRjd1R1RvUEJYNTZUUWw4UWVhOXFkblVmNdIB5gFBVV95cUxNa2FFOHZIRGl6X05WTVVuSGdESUJuWGNkb1AzQk1TQjRHNGRKc1pjSUpKQWlCZF9NcEM0YU0xc3BYWmZlNDBsQmRpZmdnOEMzS3U1dmdqWmgyTkxaSW5ndF9sLWk5Z1FZaUFLcHFzeFU3RHJMR2NFa2MwbW1TX2VkQ0NvUGJQSzVMNl9Fb0xEZGQ3amVQdWM3Y3R1QzZ4Z1dTZlc1cUtuOE42bHpIX3RoNHNnSWZqcDB6VUlpS05QNlBRZ1lsdTJ1NlZHZVlkRllCWWxoOHJUSFlfTjVQZUpwdlFFdmRzUQ?oc=5",
-  "names": [],
-  "one_line": "A Scottish family has preserved a musical Christmas tree since the Titanic era for 116 years.",
-  "recent": [
-   {
-    "published": "2026-12-19T05:41:08+00:00",
-    "source": "Free Press Journal",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "Free Press Journal"
-  ],
-  "title": "From The Titanic Era To 2026: How A Scottish Family Has Preserved Its Musical Christmas Tree For 116 Years",
-  "topic": "Titanic era musical Christmas tree",
   "us": false
  },
  "screen-space-best-films-2026": {
@@ -21445,15 +21378,15 @@
   "eff": 40,
   "first_seen": "2026-12-22T21:28:04+00:00",
   "headlines": [
-   "Remember when James Cameron bought 40 acres of the Mexican coastline, built a 17-million-gallon ocean tank, constructed a nearly full-size 775-foot steel replica of the Titanic, and literally sank it on camera instead of using CGI.Nobody will ever build a mov",
    "Titanic Srch",
    "Titanic: The Final Secret on National Geographic Channel: full details and when it's on",
    "Titanic: Case Closed on National Geographic Channel: full details and when it's on",
    "From the Titanic to ancient tablets, author explores Toledo’s hidden history",
-   "Documentary about Port Byron Titanic survivor a nice surprise"
+   "Documentary about Port Byron Titanic survivor a nice surprise",
+   "Most Iconic Scene from a James Cameron Movie"
   ],
   "hot": null,
-  "last_seen": "2026-12-26T10:11:29+00:00",
+  "last_seen": "2026-12-26T11:22:15+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZFlNcHJzTkc2ZGtkMm9aZG9EWklXeUluUE01YjZQR3Itd0ItdnlSdHZ1NU1aa0xYMjdQLWY1dzdfVUgyY2cyVE5vMm42dnZ3dkVVMTdtN0tidGZNdXRPYlNuMDFoWl9STElCMlJ6eWZIMFQzN2ZPc3I2eTdUMDc0XzlQdU1uT21Ic2gwQTVtTFZOQkto?oc=5",
    "published": "2026-12-26T10:00:00+00:00",
@@ -21471,6 +21404,11 @@
     "published": "2026-12-26T10:00:00+00:00",
     "source": "auburnpub.com",
     "trade": false
+   },
+   {
+    "published": "2026-12-26T05:28:55+00:00",
+    "source": "IMDb",
+    "trade": false
    }
   ],
   "score": 40,
@@ -21486,7 +21424,8 @@
    "Transfermarkt",
    "TVGuide.co.uk",
    "Toledo Blade",
-   "auburnpub.com"
+   "auburnpub.com",
+   "IMDb"
   ],
   "title": "Remember when James Cameron bought 40 acres of the Mexican coastline, built a 17-million-gallon ocean tank, constructed a nearly full-size 775-foot steel replica of the Titanic, and literally sank it on camera instead of using CGI.Nobody will ever build a mov",
   "topic": "Titanic historical reference",
@@ -24332,34 +24271,6 @@
   ],
   "title": "Inside the Zenobia wreck: 108 lorries beneath the waters of Cyprus",
   "topic": "Zenobia shipwreck Cyprus",
-  "us": false
- },
- "zimbabwe-boat-sinking-arrest": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -23,
-  "first_seen": "2026-12-19T10:57:01+00:00",
-  "headlines": [
-   "World: Zimbabwe arrests official after boat sinking that kil"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-19T10:57:01+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaGpGWlNOc09UNUNuNmJQSEVOZlBCaDFKSzFYYndFR3hHZ1lPNmRDN09zQzhuSDVXZ1pNblVoUEs1aWRsM3lCbFdFVW0xYk5XMmJRZVBjWTFVeDlNTVNsTXNPMjJEUWthWVlackc1R0cybEJYTXNFeTBmQkNJTHhKNjBsdnY4YXBEUlVhSEdBQXlOSFlRb0FyOGo3bFhaTG9seEVYNk5abw?oc=5",
-   "published": "2026-12-18T13:00:05+00:00",
-   "title": "World: Zimbabwe arrests official after boat sinking that kil"
-  },
-  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaGpGWlNOc09UNUNuNmJQSEVOZlBCaDFKSzFYYndFR3hHZ1lPNmRDN09zQzhuSDVXZ1pNblVoUEs1aWRsM3lCbFdFVW0xYk5XMmJRZVBjWTFVeDlNTVNsTXNPMjJEUWthWVlackc1R0cybEJYTXNFeTBmQkNJTHhKNjBsdnY4YXBEUlVhSEdBQXlOSFlRb0FyOGo3bFhaTG9seEVYNk5abw?oc=5",
-  "names": [],
-  "one_line": "Zimbabwe authorities arrest an official following a fatal boat sinking incident.",
-  "recent": [],
-  "score": 40,
-  "sources": [
-   "NewVision.co.ug"
-  ],
-  "title": "World: Zimbabwe arrests official after boat sinking that kil",
-  "topic": "Zimbabwe boat sinking arrest",
   "us": false
  },
  "zimbabwe-ferry-capsizing": {

@@ -1,5 +1,5 @@
 {
- "ai_calls": 160,
+ "ai_calls": 161,
  "alerts": [],
  "blocked": [
   {
@@ -201,6 +201,16 @@
    "conf": 85,
    "reason": "Military sea base deployment and naval tracking in a geopolitical tension zone",
    "title": "US Build-Up Near Cuba: Sea Base Spotted, Tankers Tracked to Florida"
+  },
+  {
+   "conf": 80,
+   "reason": "Nuclear submarine development for military strategic purposes.",
+   "title": "South Korea to begin work on nuclear-powered submarine, seeks US fuel"
+  },
+  {
+   "conf": 90,
+   "reason": "Naval movement in a geopolitical tension zone.",
+   "title": "US warship spotted near Cuba amid tensions"
   }
  ],
  "items": [
@@ -910,6 +920,62 @@
    "story": "new-zealand-wildfire",
    "title": "New Zealand Wildfire Destroys 19 Homes, Forces Hundreds To Evacuate",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "cachar-tanker-motorcycle-collision",
+   "title": "Car crashes into chemical tanker on Rajasthan expressway, 4 killed: Vehicle was travelling from Mumbai to D...",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "india-mine-blast",
+   "title": "DNA tests identify 34 workers recovered from Bengal’s Chinakuri mine",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "india-mine-blast",
+   "title": "Tension outside Chinakuri mine in Bengal as families protest delay in dewatering",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "titanic-historical-reference",
+   "title": "Most Iconic Scene from a James Cameron Movie",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "mangaluru-scooter-tanker-collision",
+   "title": "Pune: 20-Year-Old Engineering Student Crushed To Death By Indian Oil Tanker In Pimpri-Chinchwad",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "i-95-crash",
+   "title": "Traffic crash on Route 16 eastbound near Vine Street, Everett MA",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "india-mine-blast",
+   "title": "West Bengal’s Chinakuri mine faces delay in water drainage: Workers' families protest, clash with police; 2...",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "cruise-ship-comparison",
+   "title": "Carnival Sunshine Completes 30 Years of Service",
+   "us": true
   }
  ],
  "morning_sent": true,
