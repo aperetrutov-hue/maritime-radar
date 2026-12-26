@@ -1,5 +1,5 @@
 {
- "ai_calls": 250,
+ "ai_calls": 251,
  "alerts": [],
  "blocked": [
   {
@@ -356,6 +356,11 @@
    "conf": 80,
    "reason": "Naval presence in a geopolitical tension zone",
    "title": "US warship spotted just 12 kilometers off Cuba amid tensions with Trump"
+  },
+  {
+   "conf": 100,
+   "reason": "Use of military robotics in the ongoing Ukraine-Russia conflict.",
+   "title": "Ukrainian soldiers use ground robot to evacuate civilians"
   }
  ],
  "items": [
@@ -1568,6 +1573,55 @@
    "score": 10,
    "story": "i-5-vehicle-hazard",
    "title": "Vehicle with hazard lights on along southbound I-5, Tracy CA",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "aviation-accident-report",
+   "title": "Fifteen dead as military helicopter crashes in South Sudan",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "kushtia-bus-rickshaw-collision",
+   "title": "Days after DTC Sangam Vihar crash, two more similar incidents in a week in Delhi",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "bc-ferries-weather-cancellations",
+   "title": "Thousands without power, ferries cancelled as wind whips B.C. coast",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "i-5-vehicle-hazard",
+   "title": "Vehicle hazard cleared from Lake Vista shoulder, Dallas TX",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "highway-accident",
+   "title": "Disabled vehicle on highway shoulder near Greenbrier, Atlanta GA",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "highway-accident",
+   "title": "Debris creating traffic hazard near river, Memphis TN",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "highway-accident",
+   "title": "Crash on Delavan Avenue involving multiple cars, Buffalo NY",
    "us": true
   }
  ],

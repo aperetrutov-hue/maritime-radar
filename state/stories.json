@@ -1247,37 +1247,37 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-23T22:02:23+00:00",
+  "brk_at": "2026-12-26T20:08:55+00:00",
   "brk_score": 20,
   "eff": 25,
   "first_seen": "2026-12-23T03:58:36+00:00",
   "headlines": [
-   "NTSB Releases Final Findings in Fatal West Alton Helicopter Crash",
    "'Utter devastation': NTSB investigation underway after Amazon cargo plane crash leaves 5 dead, 5 injured",
    "Pilot safety lands the plane then tells us we had an engine failure... wait till the end",
    "NTSB Final Report: Taylorcraft BL-65",
    "Glaciers release plane wreckage kilometres from the crash site — and no rule covers recovery",
-   "I’ve been in two air crashes and died three times – but somehow lived"
+   "I’ve been in two air crashes and died three times – but somehow lived",
+   "Fifteen dead as military helicopter crashes in South Sudan"
   ],
   "hot": null,
-  "last_seen": "2026-12-26T16:05:34+00:00",
+  "last_seen": "2026-12-26T20:08:55+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPOW43azFRNjZlQjBiV090bXNIYzVyLU9TalBhR3BHTnNiQUxfelZid25xR0UzVjViS1phRUI0dVlhWTY4QlVlVkJKUVJVX3ExMGxsYWhjQlRPZ0w0WldqRXNONTdhSXpxd1F4STdMZ18zMmg0QVIzWFNtOGdEM1d4bUtvT1V4WlluNWRvR2xfSUU0R1pYekFuYVp6dkhTNjVsa0s3VmJsSnR0NUVqMVNXUW1ONHJXVl9GRHVMMVRRcEFud9IBxwFBVV95cUxQbjZBRkRKMEt5Uk5mVVN1X2FJMGVYYkhfQk5RX0VQZGpjTnlHWUM2b1RHSVpVeUo2WmlfQkx6QVZTejJfTVRNOGdWVzJnRmRVSlMxY3dFOV9aNUZwcFdueEhQeURwcjAxcWFPWG1rVjBoX3c3V2Q5M1AydEdsOTc3S0ZyalcyNlNjVU9RVXYzVlFEVWNCREJLbFlZdTJvaGJidW5uTEcxOFRialZGYTNnT2I0VE1PSElZX2t4N3FRZUxLWmJRYnNN?oc=5",
-   "published": "2026-12-26T14:00:00+00:00",
-   "title": "I’ve been in two air crashes and died three times – but somehow lived"
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTVVTTzM4emE2YXZrUlN6ZjNEa1pIdVQ2b3FUbk1yS3VmQnBKTXdmdVd2QjZwOWNJYUlUaVYzYzNEUXFVWDhpdExLQW5NZlRlMndsaHpFYTBEUVdfNzIxMzZnaWxMMkgyRUgtbUxjUXoxczI0TEhRWGtSQkdSaVJ5ajNLcWNuR2ppbHhxNC1jUk5TeXJ0VDBmRDhxd2xfaHlp?oc=5",
+   "published": "2026-12-26T14:34:39+00:00",
+   "title": "Fifteen dead as military helicopter crashes in South Sudan"
   },
   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdHRLcmZHYVlaTTVubDl0dWRHNW5pWXdKMHJMS0lpN2llbS1tbVBPUFpOSmc4VlZrZVNCdWpsUWlGaDJGcUVGMU5BQlp5YW5CekRfQWpaQjgtbVBYSkpjYlE4RmlGQVZwWFFCRE1saVV0SDA5WkZTZ1BfMTJxQnlDRk93MmFMbWpoelZ4TWdVN04wQVkxTUMwTlQ3SGVmNTZNUEl2Mmp6a3p2U3NRNXJraU93UHpiZ1k?oc=5",
   "names": [],
   "one_line": "The NTSB has released its final findings regarding a fatal helicopter crash in West Alton.",
   "recent": [
    {
-    "published": "2026-12-26T05:27:13+00:00",
-    "source": "Air Traveler Club",
+    "published": "2026-12-26T14:00:00+00:00",
+    "source": "Metro.co.uk",
     "trade": false
    },
    {
-    "published": "2026-12-26T14:00:00+00:00",
-    "source": "Metro.co.uk",
+    "published": "2026-12-26T14:34:39+00:00",
+    "source": "Newswav",
     "trade": false
    }
   ],
@@ -1290,7 +1290,8 @@
    "NewsBreak: Local News & Alerts",
    "Aero-News Network",
    "Air Traveler Club",
-   "Metro.co.uk"
+   "Metro.co.uk",
+   "Newswav"
   ],
   "title": "NTSB Releases Final Findings in Fatal West Alton Helicopter Crash",
   "topic": "Aviation accident report",
@@ -1328,61 +1329,6 @@
   ],
   "title": "Taxiing Cessna 172 Hits Piper PA-28 That Was Holding Short",
   "topic": "Airport ground collision",
-  "us": true
- },
- "azamara-quest-suites-penthouse": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -24,
-  "first_seen": "2026-12-18T19:29:30+00:00",
-  "headlines": [
-   "Azamara Quest Set To Debut New Penthouse Deck And 12 Suites",
-   "Quest Sports Fresh Look as First Ship to Get Azamara Forward Treatment",
-   "Which 3 Stops Did Azamara Quest Drop From Its Dec. 18 Cruise?",
-   "Azamara Quest Debuts New Penthouse Deck and 12 Luxury Suites in Miami",
-   "Azamara Quest ship debuts following major fleet refurbishment",
-   "Azamara Quest ship debuts following \"Azamara Forward\" drydock refurbishment"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-19T20:02:35+00:00",
-  "latest": {
-   "link": "https://www.cruisemapper.com/news/17073-azamara-quest-ship-debuts-following-major-fleet-refurbishment",
-   "published": "2026-12-19T20:02:35+00:00",
-   "title": "Azamara Quest ship debuts following \"Azamara Forward\" drydock refurbishment"
-  },
-  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNd1ItTHZyNVNvbXNSZkFVS2VGTFJ6LW5FaTVBTXFMd2o4Q0hXZW5VY0ZVd1JJcGMxV1VOcjkyMUoxN1VlUXk0SW5vQWRxSnd4Y2VtOUo5V1lUWXZKWURDVVR4UEhlX1A2YzZxMVFIV0JTaXNldGtUWjdTMUZuUlhlM3FiR1ZvdXNZalZkWlBvXzExU1VFZ0owTGFCbUhuRzF4TWVubHZTRU5QalVhRmc?oc=5",
-  "names": [
-   "Azamara Quest"
-  ],
-  "one_line": "Azamara Quest drops three scheduled stops from its December 18 cruise itinerary.",
-  "recent": [
-   {
-    "published": "2026-12-19T09:33:53+00:00",
-    "source": "Rus Tourism News",
-    "trade": false
-   },
-   {
-    "published": "2026-12-19T16:57:30+00:00",
-    "source": "CruiseMapper cruise news",
-    "trade": true
-   },
-   {
-    "published": "2026-12-19T20:02:35+00:00",
-    "source": "CruiseMapper cruise news",
-    "trade": true
-   }
-  ],
-  "score": 35,
-  "sources": [
-   "Cruise Addicts",
-   "Cruise Industry News",
-   "deeparrival.com",
-   "Rus Tourism News",
-   "CruiseMapper cruise news"
-  ],
-  "title": "Which 3 Stops Did Azamara Quest Drop From Its Dec. 18 Cruise?",
-  "topic": "Azamara Quest penthouse deck",
   "us": true
  },
  "azerbaijan-grand-prix-2026": {
@@ -1607,24 +1553,24 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-26T02:55:11+00:00",
+  "brk_at": "2026-12-26T20:08:55+00:00",
   "brk_score": 65,
   "eff": 65,
   "first_seen": "2026-12-23T14:52:38+00:00",
   "headlines": [
-   "BC Ferries cancels sailings as strong winds approach",
    "Strong winds hit Jeju... 67 flights cancelled and ferry operations disrupted",
    "Seven Seas Explorer Changes Itinerary Due to Weather Conditions",
    "Christmas morning ferry to Vancouver Island delayed due to smoke rising from the vessel’s vehicle deck",
    "Christmas morning ferry to Vancouver Island delayed due to smoke on the vessel’s vehicle deck",
-   "Two small fires break out on BC ferry Christmas morning"
+   "Two small fires break out on BC ferry Christmas morning",
+   "Thousands without power, ferries cancelled as wind whips B.C. coast"
   ],
   "hot": null,
-  "last_seen": "2026-12-26T02:55:11+00:00",
+  "last_seen": "2026-12-26T20:08:55+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbTRNU3RELU1Hd3RLY3dzcHVUVTJ0Tk1qaWtZSTFVd2hlNXdRNnNxcFhEcHNkWWt5Njg4X1JZTXBHMWpuVlg5WW5jZzVqNDE3Q2wwZFFVelFxaVc4ZlVyY21ScnFhQlNfb1YyME1kSkFyODE3NVJuYVAyMFQ1WFpMUFR4ODNRWXI2RFlBRFhIeVB1VEJLZ1pmNg?oc=5",
-   "published": "2026-12-26T01:29:36+00:00",
-   "title": "Two small fires break out on BC ferry Christmas morning"
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPR0szbS1pYVo5N29RMXh0a01BUmk4YzZwSkRHOFBkUUNaVjQ4aExRYmhJV3RBQWhVcllZVW1zU3RZQzJsUHh6WnQ2QmVBcUdNQ0tMQXY5QjRYLU9oZElETDR2dWNWTHJaV0pCUnJPQWszdnRUUmZTUEtQNEJnSEtDX2lHTXdRM2V6UEFLLXBHOXZpaEUzTHV5ZTFZUGhkeUdPNVlJdFhKM1pYdw?oc=5",
+   "published": "2026-12-26T17:58:14+00:00",
+   "title": "Thousands without power, ferries cancelled as wind whips B.C. coast"
   },
   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOUTIxWHRndUFSYmtMSHY1NV9YMDJsNjJ4OUVEUUlDNUlvX1pHODMwSFo0ZXRWb3V6VXB3NzBDbjVzNDZCUFI4ZXZpSUFBbjg0a1prd3YtVU8tWXZ2Y1RMeFpOc2twaFc4ODNzX3pfeFFBRlJqNUxOeFJNNGRZZXFxRk1nUmVkNWhQbmNpM0plNHRyaUJaclZzbmZ0UlVVWW1HajhVWFFLVVRqa3FSaDgyb0ZoeTlNNjFFck01TEphV3FSNkFLNEtiSU9pOXhrN21QcXkwOFR3Y2luTVk?oc=5",
   "names": [
@@ -1633,18 +1579,8 @@
   "one_line": "A ferry to Vancouver Island was delayed on Christmas morning due to smoke detected on the vehicle deck.",
   "recent": [
    {
-    "published": "2026-12-25T18:09:02+00:00",
+    "published": "2026-12-26T17:58:14+00:00",
     "source": "CTV News",
-    "trade": false
-   },
-   {
-    "published": "2026-12-25T18:09:02+00:00",
-    "source": "CTV News",
-    "trade": false
-   },
-   {
-    "published": "2026-12-26T01:29:36+00:00",
-    "source": "Global News",
     "trade": false
    }
   ],
@@ -3891,12 +3827,12 @@
   "yt": [
    {
     "channel": "Be The Captain",
-    "hours": 50,
+    "hours": 51,
     "id": "j-KZo7zlGlM",
     "published": "2026-12-24T16:49:16+00:00",
     "ratio": 2.0,
     "title": "The Greatest Christmas Rescue in Sailing History | Pete Goss, 1996",
-    "views": 103729
+    "views": 104874
    }
   ]
  },
@@ -8474,15 +8410,15 @@
   "eff": 45,
   "first_seen": "2026-12-24T05:32:48+00:00",
   "headlines": [
-   "WATCH VIDEO: Tanker Truck Gets Stuck On Railway Tracks In Poland Moments Before Passenger Train Arrives At Full Speed; What Happened Next Will Leave You Stunned",
-   "Dausa: 4 killed, 1 injured as car rams into chemical tanker on Delhi-Mumbai expressway amid dense fog",
-   "One killed, another injured after tanker crashes into Sargodha toll plaza",
    "Video footage shows aftermath of deadly Coventry bus crash",
    "Vehicle swept away by floodwaters in Leon County",
-   "Five killed as car plunges beneath chemical tanker on Dlh-Mum expressway in Dausa"
+   "Five killed as car plunges beneath chemical tanker on Dlh-Mum expressway in Dausa",
+   "Disabled vehicle on highway shoulder near Greenbrier, Atlanta GA",
+   "Debris creating traffic hazard near river, Memphis TN",
+   "Crash on Delavan Avenue involving multiple cars, Buffalo NY"
   ],
   "hot": null,
-  "last_seen": "2026-12-26T18:02:30+00:00",
+  "last_seen": "2026-12-26T20:08:55+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPY0dWOTJtVVI5MGx3NzB6QnFXR29KLXdjUmN6ZEttTjNWWS1QS3NJY0p3eF9VWUlEb1l0TElkX1VLODJrM0NRQ0FtQko1eFZBMkRtUG04UWFzT1doejJ0NVo2OWktS01NSURNaFFJZHRUSDlGS0tTeFF0ZmhtTllpWU9hZ3JSWjlpeGFHeTNteXVlMVFva3RHUDF2N21CVS1jWllhYU1uc2E0enNZZThRYnRlZi1Kc1BzYS1IdWIxVzlvb1E3UGZtcm5JUGxBUGVHOGx3QTc3amsxS1BPNWlpdEpydDg5WU5aMjA40gHwAUFVX3lxTE9zMnloYjJNc1MzWHRFS1BHQ3JrS1JmbTZoRHRKcGgyeG1vVWtKcmRraDgwNGpTc2tITXpqdm4xRkQ4LU9GNTlMdmlGU1RReWNSbi1Qczk5MkgxUnFETjhlME9nT2h0bU5WT2R6eFJJVk5HRDRFcHdqbTdqdTJueVptbDI4S0hBcjJVMW9pdmlkZFZTLVd5VjJySXZ2RExTSEFJbXREZkZkTmJfcDltWEVPQzFNczdsbG53b0ZpLTJLdmxQeVlLbkRQZ09NZ2NBTnpLLWxYVlNmOGtSTkFveDNMeThubUlIZjRVMVRnenNpMQ?oc=5",
    "published": "2026-12-26T17:48:00+00:00",
@@ -8494,11 +8430,6 @@
   ],
   "one_line": "A gas tanker truck erupted into flames following a collision on the Mathura-Gwalior highway.",
   "recent": [
-   {
-    "published": "2026-12-26T07:33:31+00:00",
-    "source": "Pacific Attorney Group",
-    "trade": false
-   },
    {
     "published": "2026-12-26T10:11:00+00:00",
     "source": "The Statesman",
@@ -8542,49 +8473,6 @@
   ],
   "title": "WATCH VIRAL VIDEO: Gas Tanker Erupts Into Massive Fire After Truck Crashes Into It on Mathura-Gwalior Highway, Two Drivers Injured as Flames Bring Traffic to a Halt!",
   "topic": "Highway accident",
-  "us": true
- },
- "hilton-head-coast-guard-rescue": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-19T20:02:35+00:00",
-  "brk_score": 45,
-  "eff": -14,
-  "first_seen": "2026-12-19T15:39:21+00:00",
-  "headlines": [
-   "Coast Guard rescues 2 people aboard vessel off Hilton Head Island",
-   "Coast Guard rescues two from vessel taking on water near Hilton Head"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-19T20:02:35+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOeFVzUmtObzc4cDJMRENlRFp5SDUybk16REZtZ3lnUVMyQVJGUVFsV2hzcVdZNjltcm9JdWVfOFA3bExZUElXeW1mMjNtTlJNSkhYNEVES2VxVUhkRUYtSzktUjRxS0FNZktVVlVFcFI0SXl5TDRNRU9xSHVlcmk4QXp6dlJVTklsYmxGWjg4LTg1WTY1elhnWmIzV1I?oc=5",
-   "published": "2026-12-19T19:44:02+00:00",
-   "title": "Coast Guard rescues two from vessel taking on water near Hilton Head"
-  },
-  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYXJXVmJUMkZSdUxwdVhpT2NHd1JSM1VfTmRlMXlzSHhLaEFzZmRtUFpROHNrQVY0ZGlLMHNoOWhtS3NPdElBLWFKZk10R0QtZjh5OFZ0Zk9JRnE2ejlwU2IybEc3M1lNWWlQWkRNTDlweEEzZ2ZReGxTeDJObEtZb053RTdoQWhqRnZSMGRvRXZiTFBRN3dzRi1xVXY3SHc?oc=5",
-  "names": [],
-  "one_line": "The Coast Guard rescued two people aboard a vessel off Hilton Head Island.",
-  "recent": [
-   {
-    "published": "2026-12-19T15:06:00+00:00",
-    "source": "WTOC",
-    "trade": false
-   },
-   {
-    "published": "2026-12-19T19:44:02+00:00",
-    "source": "The Island News BEAUFORT",
-    "trade": false
-   }
-  ],
-  "score": 45,
-  "sources": [
-   "WTOC",
-   "The Island News BEAUFORT"
-  ],
-  "title": "Coast Guard rescues 2 people aboard vessel off Hilton Head Island",
-  "topic": "Coast Guard vessel rescue",
   "us": true
  },
  "historic-arctic-shipwreck-survival": {
@@ -9148,27 +9036,28 @@
  "i-5-vehicle-hazard": {
   "alerted": null,
   "big_sent": false,
-  "breaking": false,
+  "breaking": true,
   "first_seen": "2026-12-26T19:30:02+00:00",
   "headlines": [
-   "Vehicle with hazard lights on along southbound I-5, Tracy CA"
+   "Vehicle with hazard lights on along southbound I-5, Tracy CA",
+   "Vehicle hazard cleared from Lake Vista shoulder, Dallas TX"
   ],
   "hot": null,
-  "last_seen": "2026-12-26T19:30:02+00:00",
+  "last_seen": "2026-12-26T20:08:55+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQzQyQnVnNjdCeURMQ1ZTOURqeDFVSlppNnJtaFJ1SlVGT1JuMC1IV0o2aXRCMnRZYTZKaUFvZ2VSUVc0c0tCVWJZZVRHUVlHVHItNjJiYy1lVGlLQ0gya0tLS1g3M1Y0TmplRHhiRW4wWlFLT1BIcE9aS2RrcUQ3WWhiRnJyclNyQ084cml6YjVnbUZKMjloanZsSUR2dXlCMEVrRkQ4QnNMLXRmdHBXQUpNZ0RCOThp?oc=5",
    "published": "2026-12-26T05:36:43+00:00",
    "title": "Vehicle with hazard lights on along southbound I-5, Tracy CA"
   },
-  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQzQyQnVnNjdCeURMQ1ZTOURqeDFVSlppNnJtaFJ1SlVGT1JuMC1IV0o2aXRCMnRZYTZKaUFvZ2VSUVc0c0tCVWJZZVRHUVlHVHItNjJiYy1lVGlLQ0gya0tLS1g3M1Y0TmplRHhiRW4wWlFLT1BIcE9aS2RrcUQ3WWhiRnJyclNyQ084cml6YjVnbUZKMjloanZsSUR2dXlCMEVrRkQ4QnNMLXRmdHBXQUpNZ0RCOThp?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZTJ5S0ZNc3ZzN0tIOUJfUEZBU281cWdWOTZDWkV6d2JVMlV4bXVhcFY3QTFjY0JyamZpcTJLXy1FMHJqQVNnRjdWZ05sa3BCTHh2X2hQdU83SmNUZGg1RklMc19nd1djbkZCQVltS1FXa1FaRTlCVk81WDRIZENubG92Vm43T3ZNVXE2N2VILVFrV3pxbl9YUE52UE1PeGZwQ2UzbkR6SXVYRmF4Y2JBZVlHN0RTQ1JOUkpORg?oc=5",
   "names": [],
-  "one_line": "A vehicle with hazard lights was reported on the southbound I-5 in Tracy, California.",
+  "one_line": "A vehicle hazard on the shoulder of a road in Dallas has been cleared.",
   "recent": [],
-  "score": 10,
+  "score": 15,
   "sources": [
    "NewsBreak: Local News & Alerts"
   ],
-  "title": "Vehicle with hazard lights on along southbound I-5, Tracy CA",
+  "title": "Vehicle hazard cleared from Lake Vista shoulder, Dallas TX",
   "topic": "I-5 vehicle hazard",
   "us": true
  },
@@ -10973,10 +10862,11 @@
   "brk_score": 10,
   "first_seen": "2026-12-26T18:51:09+00:00",
   "headlines": [
-   "5 die as bus, rickshaw-van collide in Kushtia"
+   "5 die as bus, rickshaw-van collide in Kushtia",
+   "Days after DTC Sangam Vihar crash, two more similar incidents in a week in Delhi"
   ],
   "hot": null,
-  "last_seen": "2026-12-26T18:51:09+00:00",
+  "last_seen": "2026-12-26T20:08:55+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYm1Ia3N6OHZmaGJHM1A5RFBNdkpaVjZxdHprUElkczdNTlEwdFc3ZUxaNXdHVW1MVjJOVHQzcFdhQmZCSWRVcDZPU2tQUXRGbnpKQW1wMTR2bi1RSlcyYVF1d2dFUE1NbmJYSXg5Wl82eklydlFwUnVRekxqd3czeTFpUmtXMEhINzVyTFJMaHJJc3hUUV9oSTIwUXljLXQwMUMzblppbVg?oc=5",
    "published": "2026-12-26T18:27:52+00:00",
@@ -10990,11 +10880,17 @@
     "published": "2026-12-26T18:27:52+00:00",
     "source": "The Daily Star",
     "trade": false
+   },
+   {
+    "published": "2026-12-26T16:48:00+00:00",
+    "source": "The Indian Express",
+    "trade": false
    }
   ],
   "score": 10,
   "sources": [
-   "The Daily Star"
+   "The Daily Star",
+   "The Indian Express"
   ],
   "title": "5 die as bus, rickshaw-van collide in Kushtia",
   "topic": "Bus rickshaw collision",
@@ -15518,12 +15414,12 @@
   "yt": [
    {
     "channel": "Be The Captain",
-    "hours": 172,
+    "hours": 173,
     "id": "NGOn5DhvMVQ",
     "published": "2026-12-19T15:00:30+00:00",
     "ratio": 2.5,
     "title": "A Submariner Explains the Kursk: 23 Men Survived. None Came Home",
-    "views": 132631
+    "views": 132774
    }
   ]
  },
@@ -17633,12 +17529,12 @@
   "yt": [
    {
     "channel": "Historic Travels",
-    "hours": 194,
+    "hours": 195,
     "id": "eAcQJQ-IhaM",
     "published": "2026-12-18T16:54:45+00:00",
     "ratio": 2.4,
     "title": "THEY GOT INSIDE BRITANNIC WRECK (complete series)",
-    "views": 85123
+    "views": 85132
    }
   ]
  },
@@ -20697,46 +20593,6 @@
   "topic": "Top Gun cast nostalgia",
   "us": true
  },
- "tromso-temporary-cruise-terminal": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -44,
-  "first_seen": "2026-12-19T16:57:30+00:00",
-  "headlines": [
-   "Tromsø to open temporary cruise terminal in January 2027",
-   "Tromso Port to open temporary cruise terminal in January 2027"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-19T20:02:35+00:00",
-  "latest": {
-   "link": "https://www.cruisemapper.com/news/17074-tromso-opens-temporary-cruise-terminal",
-   "published": "2026-12-19T20:02:35+00:00",
-   "title": "Tromso Port to open temporary cruise terminal in January 2027"
-  },
-  "link": "https://www.cruisemapper.com/news/17074-tromso-opens-temporary-cruise-terminal",
-  "names": [],
-  "one_line": "Tromso prepares to open a temporary cruise terminal in January 2027.",
-  "recent": [
-   {
-    "published": "2026-12-19T16:57:30+00:00",
-    "source": "CruiseMapper cruise news",
-    "trade": true
-   },
-   {
-    "published": "2026-12-19T20:02:35+00:00",
-    "source": "CruiseMapper cruise news",
-    "trade": true
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "CruiseMapper cruise news"
-  ],
-  "title": "Tromsø to open temporary cruise terminal in January 2027",
-  "topic": "Tromso temporary cruise terminal",
-  "us": true
- },
  "troy-ny-woman-fall": {
   "alerted": null,
   "big_sent": false,
@@ -22797,12 +22653,12 @@
   "yt": [
    {
     "channel": "Neu",
-    "hours": 98,
+    "hours": 99,
     "id": "AxQ_LYImTjA",
     "published": "2026-12-22T16:13:46+00:00",
     "ratio": 3.3,
     "title": "Why A Bank Is Buying Oil Tankers",
-    "views": 256091
+    "views": 257538
    }
   ]
  },
@@ -22828,12 +22684,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 53,
+    "hours": 54,
     "id": "hBquxlk9nYY",
     "published": "2026-12-24T13:59:57+00:00",
     "ratio": 2.3,
     "title": "Idiots in Boats Caught on Camera | Ep. 38 (Best of 2026)",
-    "views": 144829
+    "views": 145039
    }
   ]
  },
@@ -22859,12 +22715,12 @@
   "yt": [
    {
     "channel": "The Shiplife ",
-    "hours": 41,
+    "hours": 42,
     "id": "NWgTQuU64BA",
     "published": "2026-12-25T01:37:43+00:00",
     "ratio": 2.1,
     "title": "Reckless Cruise Passengers Don’t Care About Getting Banned ",
-    "views": 108079
+    "views": 109435
    }
   ]
  },
@@ -22911,12 +22767,12 @@
   "yt": [
    {
     "channel": "Embrace Today",
-    "hours": 67,
+    "hours": 68,
     "id": "tvkFqHl82LE",
     "published": "2026-12-23T23:33:34+00:00",
     "ratio": 1.6,
     "title": "What ACTUALLY Happens on a Cruise Ship on Christmas Day",
-    "views": 45249
+    "views": 45467
    }
   ]
  },
@@ -22964,12 +22820,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 149,
+    "hours": 150,
     "id": "47a6wDfNC_M",
     "published": "2026-12-20T14:00:06+00:00",
     "ratio": 1.2,
     "title": "Most Incredible Cruise Ship Videos Ever Captured in 2026, Ep 14",
-    "views": 72914
+    "views": 73076
    }
   ]
  },
@@ -23029,7 +22885,7 @@
   "yt": [
    {
     "channel": "Shaft Alley",
-    "hours": 165,
+    "hours": 166,
     "id": "reGApIzZ6fg",
     "published": "2026-12-19T22:00:10+00:00",
     "ratio": 3.2,
@@ -23060,12 +22916,12 @@
   "yt": [
    {
     "channel": "Neu",
-    "hours": 48,
+    "hours": 49,
     "id": "DosKZS2oYWA",
     "published": "2026-12-24T18:45:34+00:00",
     "ratio": 1.8,
     "title": "Why the World’s Biggest Shipping Company Is Buying Planes",
-    "views": 138621
+    "views": 141599
    }
   ]
  },
