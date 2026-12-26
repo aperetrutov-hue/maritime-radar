@@ -13654,20 +13654,20 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-26T00:18:57+00:00",
+  "brk_at": "2026-12-26T03:04:55+00:00",
   "brk_score": 20,
   "eff": 20,
   "first_seen": "2026-12-23T07:23:46+00:00",
   "headlines": [
-   "Natural gas leak on Bridgeport Road, Tigard OR",
    "Assam: Gas tanker driver killed after vehicle rams into house on Silchar-Kalain road",
    "Video | South Africa News | Cape Town Fire Destroys Hundreds Of Homes, Strong Winds Fuel Massive Blaze",
    "A Sylvania dog park faces an uncertain future",
    "Tumwater house fire causes issues for fire crews",
-   "E-bike catches fire on Christmas Eve, TCH building evacuated"
+   "E-bike catches fire on Christmas Eve, TCH building evacuated",
+   "4 hospitalized with non-life-threatening injuries after Conshohocken house fire"
   ],
   "hot": null,
-  "last_seen": "2026-12-26T00:18:57+00:00",
+  "last_seen": "2026-12-26T03:04:55+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUTItYTdLNG15YkQ4d2RZQXcwdU15b01RWFphRHBOZ2tJT3ZFYTF2cmRZXy1rQ09NRHdWU1V6YVdzbUV0czQ0MnVpUlFwZENhTGhnTk1mYm1JX1llUXhvTExxWmU5ZXRtd054bWtham4xRTRzWjhSRkgyT2JwMG8wQk9NbGozSmJiRmh0OEZhMng1UG9YZE9iQnJRQlpQQnJMSi14OXZRckxUcUgzNG5XNDUzV3pRZw?oc=5",
    "published": "2026-12-25T22:39:25+00:00",
@@ -13685,6 +13685,11 @@
    {
     "published": "2026-12-25T17:56:33+00:00",
     "source": "CTV News",
+    "trade": false
+   },
+   {
+    "published": "2026-12-25T17:29:02+00:00",
+    "source": "NewsBreak: Local News & Alerts",
     "trade": false
    }
   ],

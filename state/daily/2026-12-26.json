@@ -1,5 +1,5 @@
 {
- "ai_calls": 56,
+ "ai_calls": 57,
  "alerts": [],
  "blocked": [
   {
@@ -271,6 +271,13 @@
    "score": 40,
    "story": "winter-storm-rescue",
    "title": "Duck hunters rescued after kayak sinks in freezing temperatures at East Texas state park",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 5,
+   "story": "local-gas-leak",
+   "title": "4 hospitalized with non-life-threatening injuries after Conshohocken house fire",
    "us": true
   }
  ],
