@@ -1,5 +1,5 @@
 {
- "ai_calls": 217,
+ "ai_calls": 219,
  "alerts": [],
  "blocked": [
   {
@@ -301,6 +301,21 @@
    "conf": 90,
    "reason": "US military naval presence in a potential conflict zone near Cuba.",
    "title": "USS Hershel ‘Woody’ Williams Seen Off Cuba as Military Tensions Rise"
+  },
+  {
+   "conf": 90,
+   "reason": "Naval posturing in a potential conflict zone.",
+   "title": "US warship seen off coast of Cuba as fears of strike mount"
+  },
+  {
+   "conf": 90,
+   "reason": "Naval posturing in a potential conflict zone.",
+   "title": "US Warship Spotted Near Cuba As Trump Renews Military Threats"
+  },
+  {
+   "conf": 90,
+   "reason": "Naval posturing in a potential conflict zone.",
+   "title": "A U.S. ship off the coast of Cuba, President Diaz-Canel: \"If you make one false move, you'll find hell.\""
   }
  ],
  "items": [
@@ -1346,6 +1361,34 @@
    "story": "dallas-freeway-crash",
    "title": "Three-car crash with rollover on LBJ Freeway, Dallas TX",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "cachar-tanker-motorcycle-collision",
+   "title": "Rangia Youth Killed after Speeding Water Tanker Rams Motorcycle in Guwahati",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "winter-storm-rescue",
+   "title": "🇵🇷 Four people owe their lives to a Coast Guard crew who spent Christmas Day pulling them out of rough waters off Fajardo, Puerto Rico. Powerful currents had reportedly swept them away from the beach. All four were hoisted to safety by helicopter. As the C",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 50,
+   "story": "california-migrant-boat-landing",
+   "title": "Suspected Migrant Boat Lands at Aliso Beach, Laguna Beach",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "none",
+   "title": "Heavy snow in Jeju",
+   "us": false
   }
  ],
  "morning_sent": true,
