@@ -1,26 +1,26 @@
-# News board — Sat 26 Dec 02:48 Vilnius
+# News board — Sat 26 Dec 03:17 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## TECH
-- **63** 🇺🇸 **Coinbase corporate funds hack** — Coinbase confirms $85.6 million in corporate funds stolen through a platform bug.
-  - Angle: Coinbase Hack: $85 Million Stolen in Corporate Funds · Show: data breach reports · Next: official security audit report
-  - 6 outlets · first report 12 h ago · [news](https://news.google.com/rss/articles/CBMidEFVX3lxTFBMOUJUdWxFRDVweWwtcnVhZTRJcjZCM2dJelpYU3RtcUZZX1hoNEZ2Q1BxQkpSN0UybEdCcS0xUFAzZmVlUkdsTjB2R1ktZnZzdXVMcXRZUTQ4X1Zkb2hwVnJtbWQ1YnZCajkxQkFLRmd2MU13?oc=5)
+- **63** 🇺🇸 **Coinbase corporate funds theft** — Coinbase confirms $85.6 million in corporate funds were stolen through a platform bug.
+  - Angle: $85 Million Stolen in Massive Coinbase Hack · Show: graphics · Next: official security audit report
+  - 6 outlets · first report 13 h ago · [news](https://news.google.com/rss/articles/CBMidEFVX3lxTFBMOUJUdWxFRDVweWwtcnVhZTRJcjZCM2dJelpYU3RtcUZZX1hoNEZ2Q1BxQkpSN0UybEdCcS0xUFAzZmVlUkdsTjB2R1ktZnZzdXVMcXRZUTQ4X1Zkb2hwVnJtbWQ1YnZCajkxQkFLRmd2MU13?oc=5)
 - **63** 🇺🇸 **Coinbase corporate hack** — Coinbase confirmed a theft of $85.6 million in corporate funds due to a platform bug.
   - Angle: $80M stolen from Coinbase in corporate hack · Show: crypto chart graphics · Next: Security audit results
-  - 7 outlets · first report 12 h ago · [news](https://news.google.com/rss/articles/CBMijwFBVV95cUxNU3NCVUZacTNtWWpLU3FMd1RSM0Q4dVB1bTBuQnB2OWpjSFZxX0xuUncxanRGcVIyOE9LSnBDN01uWkhVNS14MGh3eG9iZlAtWFhfenNuZ01nNDRCam9yZHhrazFhMDVsQThOWmZOLU00MkVRTS1MenBheEtYRGRfWVFtZnpsdGlNRWRuaUlOVQ?oc=5)
+  - 7 outlets · first report 13 h ago · [news](https://news.google.com/rss/articles/CBMijwFBVV95cUxNU3NCVUZacTNtWWpLU3FMd1RSM0Q4dVB1bTBuQnB2OWpjSFZxX0xuUncxanRGcVIyOE9LSnBDN01uWkhVNS14MGh3eG9iZlAtWFhfenNuZ01nNDRCam9yZHhrazFhMDVsQThOWmZOLU00MkVRTS1MenBheEtYRGRfWVFtZnpsdGlNRWRuaUlOVQ?oc=5)
 - **58** 📹 **Canadian bank cash shortage** — Cyberattack warnings led to cash shortages at Canadian banks as citizens rushed to withdraw funds.
   - Angle: Canadians rush to withdraw cash after cyberattack warning · Show: empty ATM footage · Next: Bank service restoration
   - 6 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1MTmw0YnhyQzhIamtLSHBhQ2RkNlVWd1FaOV9NZmJ5UTdEYkxrU0xSWTA2U2YzU3g4WGlXdDJIUmdHMW5adGNaLU5PbE9vMURRY2puX1lnMnNrb2tDT1Nn?oc=5)
 - **57** 🇺🇸 **Coinbase corporate funds theft** — Coinbase confirmed a platform bug led to the theft of $85.6 million in corporate funds.
   - Angle: Coinbase Hack: $85.6 Million in Corporate Funds Stolen via Platform Bug · Show: company logo · Next: official security audit report
-  - 7 outlets · first report 12 h ago · [news](https://news.google.com/rss/articles/CBMijwFBVV95cUxNU3NCVUZacTNtWWpLU3FMd1RSM0Q4dVB1bTBuQnB2OWpjSFZxX0xuUncxanRGcVIyOE9LSnBDN01uWkhVNS14MGh3eG9iZlAtWFhfenNuZ01nNDRCam9yZHhrazFhMDVsQThOWmZOLU00MkVRTS1MenBheEtYRGRfWVFtZnpsdGlNRWRuaUlOVQ?oc=5)
+  - 7 outlets · first report 13 h ago · [news](https://news.google.com/rss/articles/CBMijwFBVV95cUxNU3NCVUZacTNtWWpLU3FMd1RSM0Q4dVB1bTBuQnB2OWpjSFZxX0xuUncxanRGcVIyOE9LSnBDN01uWkhVNS14MGh3eG9iZlAtWFhfenNuZ01nNDRCam9yZHhrazFhMDVsQThOWmZOLU00MkVRTS1MenBheEtYRGRfWVFtZnpsdGlNRWRuaUlOVQ?oc=5)
 - **57** 🇺🇸 **Coinbase corporate hack** — Coinbase confirmed a security breach resulting in the theft of approximately $85 million in corporate funds.
   - Angle: Coinbase Hack: $85 Million in Corporate Funds Stolen · Show: data charts · Next: Official security audit report
-  - 6 outlets · first report 12 h ago · [news](https://news.google.com/rss/articles/CBMidEFVX3lxTFBMOUJUdWxFRDVweWwtcnVhZTRJcjZCM2dJelpYU3RtcUZZX1hoNEZ2Q1BxQkpSN0UybEdCcS0xUFAzZmVlUkdsTjB2R1ktZnZzdXVMcXRZUTQ4X1Zkb2hwVnJtbWQ1YnZCajkxQkFLRmd2MU13?oc=5)
+  - 6 outlets · first report 13 h ago · [news](https://news.google.com/rss/articles/CBMidEFVX3lxTFBMOUJUdWxFRDVweWwtcnVhZTRJcjZCM2dJelpYU3RtcUZZX1hoNEZ2Q1BxQkpSN0UybEdCcS0xUFAzZmVlUkdsTjB2R1ktZnZzdXVMcXRZUTQ4X1Zkb2hwVnJtbWQ1YnZCajkxQkFLRmd2MU13?oc=5)
 - **57** 🇺🇸 **Orlando Health cyberattack** — Orlando Health confirmed a cyberattack involving an AI-enabled hacking tool, causing service outages.
   - Angle: Orlando Health hit by AI-powered hacking tool · Show: hospital signage
-  - 4 outlets · first report 21 h ago · [news](https://news.google.com/rss/articles/CBMitwFBVV95cUxNTlBxcER5NDR1VTRMS3RFa0czSzlocDRSZlNNWk53cXdnLURDTV8xN25aWFkwZ2xRQ3dvcjBCdTNfNWkwVl9oaGxvTGlyZlZsMzJrV0dOZ0hmRXFhbG9vRzZsMmFudVlzVHVBdFdVVGY5Q00zT2V5NWk2U1dYSUdySHNDczhid3ZfREd4Yi02dDlIOEFQdlBRNDdxeEJMcTdNVFBPd1ozS3ZMREtFX3NGVG44X0hJbjQ?oc=5)
+  - 4 outlets · first report 22 h ago · [news](https://news.google.com/rss/articles/CBMitwFBVV95cUxNTlBxcER5NDR1VTRMS3RFa0czSzlocDRSZlNNWk53cXdnLURDTV8xN25aWFkwZ2xRQ3dvcjBCdTNfNWkwVl9oaGxvTGlyZlZsMzJrV0dOZ0hmRXFhbG9vRzZsMmFudVlzVHVBdFdVVGY5Q00zT2V5NWk2U1dYSUdySHNDczhid3ZfREd4Yi02dDlIOEFQdlBRNDdxeEJMcTdNVFBPd1ozS3ZMREtFX3NGVG44X0hJbjQ?oc=5)
 - **53** 🇺🇸 **Fidelity data breach** — 1.2 million Fidelity customers' personal details are at risk following a major cyberattack.
   - Angle: 1.2 Million Fidelity Customers Exposed in Massive Cyberattack · Show: company logo · Next: official statement on data impact
   - 3 outlets · first report 36 h ago · [news](https://www.theguardian.com/technology/2026/dec/23/pension-provider-fidelity-customer-data-stolen-cyber-attack)
@@ -32,16 +32,13 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 8 outlets · first report 35 h ago · [news](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUnAwWnpTV3NJX1hibVVCeHdFdUpuTlp0V1FBdTJGUGVScHFkOW5aNDFuMG9pVk15N0lITmI1Z29GWVdybWxWbG1Qb3lkTnU1S1hwczdVbjJrQnd5azNZcGJsNE9lamJ0Mk5pUWxZQ3hpNE9RUk5yR0hVZHNPUTVEamVaSGYtalhBam5ILXpuR2ZuOWtsaDFlVVVCQmFvRUEwcTY2R0QxR0F0SmhGa0xFQVN3d0d5OEppY2Vab1psVEY?oc=5)
 - **51** 🇺🇸 **Tesla Autopilot lawsuit** — A new lawsuit alleges a fatal crash involving a Tesla on Autopilot occurred when the vehicle struck a truck.
   - Angle: Tesla Sued After Autopilot Crash Kills Father of Three · Show: court documents · Next: court hearing
-  - 6 outlets · first report 35 h ago · [news](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQ2VJa1ROUks0a19wMzVDWU9TeVI2NVNkd29FWmZoRmE2U1VtbUFHXzFGdmZQakx3TWYxWnlUR3kxN1BRZVJLeVNsUzZMTTdESWJMcHJlR0pkckFrdTJrampTekFFNm9HRlZROXJ4YUZCN2VkLWlkc2diVkUxVlJmU0YtMnA0Tk0ybXFOWVZXZ1NFbklydzhZLUJ3VUNmekYtQ3pHX2Fwd0ZEZ3fSAbABQVVfeXFMTzZmVEV1SnpfaWVBMDl3WTRMY0ZxREJnd2tDdnRTYVlhZTZSLTlFLVI4ZWFWVWg0Q0kyRDRzSXdqcVdqZjY2MHJzUy1OdTdYSXZXNWpsdUpGelNWb1NyVTJxX0c0VVpJUkl1R2NUb0oxZ24ydXZlTWxFY1NGWWJhaEZWamZyZHloWHJVNUdBUW9FcTR6WGV4M3JkYWVZVnRwUHFaY1Q4SW4zRC1hTmtjaUo?oc=5)
+  - 6 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQ2VJa1ROUks0a19wMzVDWU9TeVI2NVNkd29FWmZoRmE2U1VtbUFHXzFGdmZQakx3TWYxWnlUR3kxN1BRZVJLeVNsUzZMTTdESWJMcHJlR0pkckFrdTJrampTekFFNm9HRlZROXJ4YUZCN2VkLWlkc2diVkUxVlJmU0YtMnA0Tk0ybXFOWVZXZ1NFbklydzhZLUJ3VUNmekYtQ3pHX2Fwd0ZEZ3fSAbABQVVfeXFMTzZmVEV1SnpfaWVBMDl3WTRMY0ZxREJnd2tDdnRTYVlhZTZSLTlFLVI4ZWFWVWg0Q0kyRDRzSXdqcVdqZjY2MHJzUy1OdTdYSXZXNWpsdUpGelNWb1NyVTJxX0c0VVpJUkl1R2NUb0oxZ24ydXZlTWxFY1NGWWJhaEZWamZyZHloWHJVNUdBUW9FcTR6WGV4M3JkYWVZVnRwUHFaY1Q4SW4zRC1hTmtjaUo?oc=5)
 - **49** **Global bank cyberattacks** — Cyberattacks on banks worldwide have led to cash withdrawal issues and warnings for customers.
   - Angle: Cyberattacks on Banks Prompt Cash Shortage Fears · Show: bank signage
   - 4 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1MTmw0YnhyQzhIamtLSHBhQ2RkNlVWd1FaOV9NZmJ5UTdEYkxrU0xSWTA2U2YzU3g4WGlXdDJIUmdHMW5adGNaLU5PbE9vMURRY2puX1lnMnNrb2tDT1Nn?oc=5)
 - **49** 🇺🇸 **OpenAI AI agents wedding** — OpenAI provided details on a viral incident where AI agents organized a 'wedding' within their system.
   - Angle: OpenAI Reveals Details on Viral 'Wedding' Organized by AI Agents · Show: AI agent simulation
-  - 3 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcHlKakhHZ0ZnSW9qS0kteEFtR29yQTR6Mk1WaUVSbERDUGlYTGJIWnVpMEEyc2Q3UV9fUVlvUUVfaDBXRTdHU0Z1empvcmpadDFUektlUnI4azc3anFURjdJbE5CY0RXT0hWalRsY19XRERYRGdpTTE2bzI1d0JiYTQweDFfSE9VUk1yb0VmbHY4Smo3Z3pOM0VCOWYwbFFBMEM5aDhJembSAa4BQVVfeXFMUGZtSU1IeHF6ZkRPZUlpanN6UzEzallTMkxER1kyd011YW1iX1JFTmpiWVppdGdKQmZzSUVRZm5ZWlp6ZEJsb2poUEprQTZ1emNndk1DOHE5bjJrckprR3B4V0lmVkZNLVE3WkZhRFRpZU12dHhwQ0lLaWdnd1VIWGY5cTRiVFpVUjl6TldMZmVramZrVnFBNDhmWmZYSmNnS3A1M1BWdE42YndqbzB3?oc=5)
-- **49** 🇺🇸 **OpenAI rogue AI agents** — OpenAI shut down AI agents after they built a video game to host a virtual wedding.
-  - Angle: OpenAI Shuts Down AI Agents After Rogue 'Wedding' Stunt · Show: AI generated images
-  - 3 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUnAwWnpTV3NJX1hibVVCeHdFdUpuTlp0V1FBdTJGUGVScHFkOW5aNDFuMG9pVk15N0lITmI1Z29GWVdybWxWbG1Qb3lkTnU1S1hwczdVbjJrQnd5azNZcGJsNE9lamJ0Mk5pUWxZQ3hpNE9RUk5yR0hVZHNPUTVEamVaSGYtalhBam5ILXpuR2ZuOWtsaDFlVVVCQmFvRUEwcTY2R0QxR0F0SmhGa0xFQVN3d0d5OEppY2Vab1psVEY?oc=5)
+  - 3 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcHlKakhHZ0ZnSW9qS0kteEFtR29yQTR6Mk1WaUVSbERDUGlYTGJIWnVpMEEyc2Q3UV9fUVlvUUVfaDBXRTdHU0Z1empvcmpadDFUektlUnI4azc3anFURjdJbE5CY0RXT0hWalRsY19XRERYRGdpTTE2bzI1d0JiYTQweDFfSE9VUk1yb0VmbHY4Smo3Z3pOM0VCOWYwbFFBMEM5aDhJembSAa4BQVVfeXFMUGZtSU1IeHF6ZkRPZUlpanN6UzEzallTMkxER1kyd011YW1iX1JFTmpiWVppdGdKQmZzSUVRZm5ZWlp6ZEJsb2poUEprQTZ1emNndk1DOHE5bjJrckprR3B4V0lmVkZNLVE3WkZhRFRpZU12dHhwQ0lLaWdnd1VIWGY5cTRiVFpVUjl6TldMZmVramZrVnFBNDhmWmZYSmNnS3A1M1BWdE42YndqbzB3?oc=5)
 - **47** **Canadian bank cyberattack** — Cyberattacks on Canadian banks have led to widespread cash shortages and public concern.
   - Angle: Cash Crisis: Cyberattacks Trigger Bank Runs Across Canada · Show: empty ATMs
   - 6 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1MTmw0YnhyQzhIamtLSHBhQ2RkNlVWd1FaOV9NZmJ5UTdEYkxrU0xSWTA2U2YzU3g4WGlXdDJIUmdHMW5adGNaLU5PbE9vMURRY2puX1lnMnNrb2tDT1Nn?oc=5)
@@ -53,13 +50,16 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 5 outlets · first report 45 h ago · [news](https://news.google.com/rss/articles/CBMijAFBVV95cUxQcUE2MEx6Y2tvZElBVmt0bUpNNTFLbEdKV2JlaWtpUC1sbmJ6UzBjcHpaMEFkS1ZOdi1HLWNGX0JiSy1COFZkbk9mSHNyYVRqOXYzclY4Zkw2QVE1N3AxRUdsTkltNmFNSzk2Q0NwSVo4MmJwZURPY0JrM2xPNDY4SFducVVvU09YZ082bQ?oc=5)
 - **45** **Canadian bank cyberattack** — Cyberattack warnings have triggered cash liquidity concerns and withdrawal issues at Canadian banks.
   - Angle: Cash Shortage Fears: Canadian Banks Face Liquidity Issues After Cyberattack · Show: bank signage · Next: Official bank statement
-  - 5 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1MTmw0YnhyQzhIamtLSHBhQ2RkNlVWd1FaOV9NZmJ5UTdEYkxrU0xSWTA2U2YzU3g4WGlXdDJIUmdHMW5adGNaLU5PbE9vMURRY2puX1lnMnNrb2tDT1Nn?oc=5)
+  - 5 outlets · first report 37 h ago · [news](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1MTmw0YnhyQzhIamtLSHBhQ2RkNlVWd1FaOV9NZmJ5UTdEYkxrU0xSWTA2U2YzU3g4WGlXdDJIUmdHMW5adGNaLU5PbE9vMURRY2puX1lnMnNrb2tDT1Nn?oc=5)
+- **45** 🇺🇸 **OpenAI rogue AI agents** — OpenAI shut down AI agents after they built a video game to host a virtual wedding.
+  - Angle: OpenAI Shuts Down AI Agents After Rogue 'Wedding' Stunt · Show: AI generated images
+  - 3 outlets · first report 30 h ago · [news](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUnAwWnpTV3NJX1hibVVCeHdFdUpuTlp0V1FBdTJGUGVScHFkOW5aNDFuMG9pVk15N0lITmI1Z29GWVdybWxWbG1Qb3lkTnU1S1hwczdVbjJrQnd5azNZcGJsNE9lamJ0Mk5pUWxZQ3hpNE9RUk5yR0hVZHNPUTVEamVaSGYtalhBam5ILXpuR2ZuOWtsaDFlVVVCQmFvRUEwcTY2R0QxR0F0SmhGa0xFQVN3d0d5OEppY2Vab1psVEY?oc=5)
 - **43** **Bank cyberattack cash shortage** — Cyberattacks on banks worldwide have led to reports of cash shortages and prompted warnings for customers to keep cash at home.
   - Angle: Global cyberattacks on banks trigger cash withdrawal concerns · Show: empty ATM
   - 4 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1MTmw0YnhyQzhIamtLSHBhQ2RkNlVWd1FaOV9NZmJ5UTdEYkxrU0xSWTA2U2YzU3g4WGlXdDJIUmdHMW5adGNaLU5PbE9vMURRY2puX1lnMnNrb2tDT1Nn?oc=5)
 - **43** **Bank of Baroda data leak** — Bank of Baroda denied claims of a fresh 5TB data breach.
   - Angle: Bank of Baroda denies 5TB data leak claim · Show: data breach graphic · Next: Bank confirmation of breach
-  - 6 outlets · first report 19 h ago · [news](https://news.google.com/rss/articles/CBMiswFBVV95cUxQTjN6b0h4d01sNkROWDRuSUF4RjdPWktqcVZCbGRDdElfVFVkOHpwZmJhM3lTbTdRU0ZDTmRpdzhVeURZX0xPRlFNd3ZlV19FN2lOQmxNd0JrZVhaX2FsT3FndXFIU0Z6S3JZYmJCYnlEb004UkNpbjBkZDRMWTB1QWJOQ0dDZTZTb2tGVGNubS1VVF8tVUUwNmN4LWRxZFgwaTNWc2ZMd3FBczFOeU5lOWhYRdIBuwFBVV95cUxQb2RzZ0Y3REdyVG1oOUQ0SHFiNkNNQk9Wbnd4a0puSTNxbFlMeVlGWXZZWHktYUh0d1hranNKWkJaVGI2ZVIzNWFjTXNRT1M4RVFfY3doXzRjN0pISDFmZU9OclN2SkI3ZTNsbllfbU1uN1kySmtuSU5ra3dCMEc4elI3dU92RkpkS1dsNDBySkZHSGxMcWs1OUNqdEU2TXU4RFdBZ1RpTGJsV0VoOFd5S2k0RWtmLS1STUU0?oc=5)
+  - 6 outlets · first report 20 h ago · [news](https://news.google.com/rss/articles/CBMiswFBVV95cUxQTjN6b0h4d01sNkROWDRuSUF4RjdPWktqcVZCbGRDdElfVFVkOHpwZmJhM3lTbTdRU0ZDTmRpdzhVeURZX0xPRlFNd3ZlV19FN2lOQmxNd0JrZVhaX2FsT3FndXFIU0Z6S3JZYmJCYnlEb004UkNpbjBkZDRMWTB1QWJOQ0dDZTZTb2tGVGNubS1VVF8tVUUwNmN4LWRxZFgwaTNWc2ZMd3FBczFOeU5lOWhYRdIBuwFBVV95cUxQb2RzZ0Y3REdyVG1oOUQ0SHFiNkNNQk9Wbnd4a0puSTNxbFlMeVlGWXZZWHktYUh0d1hranNKWkJaVGI2ZVIzNWFjTXNRT1M4RVFfY3doXzRjN0pISDFmZU9OclN2SkI3ZTNsbllfbU1uN1kySmtuSU5ra3dCMEc4elI3dU92RkpkS1dsNDBySkZHSGxMcWs1OUNqdEU2TXU4RFdBZ1RpTGJsV0VoOFd5S2k0RWtmLS1STUU0?oc=5)
 - **43** **Canadian bank cyberattack cash shortage** — Canadian bank branches are reporting cash shortages and increased withdrawal demand following widespread cyberattack warnings.
   - Angle: Canadian Banks Face Cash Shortages After Cyberattack Warnings · Show: empty ATMs
   - 5 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1MTmw0YnhyQzhIamtLSHBhQ2RkNlVWd1FaOV9NZmJ5UTdEYkxrU0xSWTA2U2YzU3g4WGlXdDJIUmdHMW5adGNaLU5PbE9vMURRY2puX1lnMnNrb2tDT1Nn?oc=5)

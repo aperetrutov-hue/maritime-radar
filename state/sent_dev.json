@@ -7076,11 +7076,22 @@
     "became",
     "incapacitated",
     "landing"
+   ],
+   [
+    "attendant",
+    "became",
+    "first",
+    "helped",
+    "incapacitated",
+    "land",
+    "officer"
    ]
   ],
   "at": "2026-12-25T21:52:43+00:00",
   "id": [
+   "a321neo",
    "airlines",
+   "denver",
    "united"
   ],
   "key": "united-flight-incapacitated-pilot",
@@ -7182,5 +7193,31 @@
    "police"
   ],
   "what": "Police have detained the owner and two others following a fatal explosion at a chemical plant in Shanxi."
+ },
+ {
+  "alts": [],
+  "at": "2026-12-26T01:17:31+00:00",
+  "id": [
+   "california",
+   "malibu",
+   "pacific"
+  ],
+  "key": "pch-malibu-landslide",
+  "kind": "event",
+  "niche": "ROAD",
+  "src": "first",
+  "tid": [
+   "pacific"
+  ],
+  "tk": [
+   "closure",
+   "coast",
+   "emergency",
+   "forced",
+   "highway",
+   "landslide",
+   "massive"
+  ],
+  "what": "A massive landslide has forced the emergency closure of the Pacific Coast Highway near Malibu, California."
  }
 ]

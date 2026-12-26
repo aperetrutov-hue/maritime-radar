@@ -646,7 +646,7 @@
   "next": "investigation report",
   "next_date": "2027-01-25",
   "niche": "DISASTER",
-  "one_line": "A house exploded in Albuquerque following a car crash.",
+  "one_line": "A house exploded following a car crash in Albuquerque.",
   "topic": "Albuquerque house explosion",
   "waves": []
  },
@@ -894,10 +894,10 @@
  "asansol-chinakuri-coal-mine-disaster": {
   "added": "2026-12-22T17:33:54+00:00",
   "first": "2026-12-21T02:20:20+00:00",
-  "last_check": "2026-12-24T14:00:05+00:00",
+  "last_check": "2026-12-26T01:17:31+00:00",
   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZmRKYmhieW8xckJqazJjTk5XTzBHS0VteDVrSzB3aWRmcU5fSkVRSDdFYjdEZW9VWmVxRUJhTVMwaDZCT2pvc1RFMDlEbWszWHhET1FSZEFMRjk5NHI0cU1DVWJGeF9rMkFIcElNWl9tbmpJcmExRDdOQldCcXplOHk3SlN0OWh4YUY2VkRQUG52dXNpQzRTcnY1d2o5aUhyOS1GZVJhQmVreTVkZWZ1ZW9aUHVodEdVOUtxUUQzOC1TZ3FDazRjWjBhd2M?oc=5",
-  "next": "Final report on mine safety",
-  "next_date": "2027-06-25",
+  "next": "Formal charges filed against the arrested executives",
+  "next_date": "2027-01-10",
   "niche": "ENG",
   "one_line": "All 10 accused have been arrested following the coal mine explosion in West Bengal that killed at least 42 workers.",
   "topic": "Asansol coal mine disaster",
@@ -920,6 +920,15 @@
     "outlets": 6,
     "size": 8,
     "what": "Authorities have arrested 10 individuals, including the mining company director, in connection with the deadly coal mine explosion."
+   },
+   {
+    "at": "2026-12-26T01:17:31+00:00",
+    "headline": "At least eight killed in illegal rat-hole mine blast in Meghalaya, several feared trapped",
+    "kind": "arrest",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORXBlUUUyUzRMZF9wdXdIb1pjZG40TjRmZ3Ruek1CQVFWWGIzYzlXeHUyR1ZqRlBnRFFmVWJYTUdQclR6VXNBV0M5OW1jWS1XRjNUTlVfSVgzN05BZDFTUU5fYWNUdm83R0dsNlRnQm1HZlZ6YVRMdmpaUVNIZDBUX2dVTDJnb2NrZFdrNtIBmgFBVV95cUxNdWlDU3hFQjBmY1lnSnNXdlNfajVHTGVqQTZ2WFFkYnNzVF9iY1BPRXJ0U2JHNXREOER5S1hMWDI5UzVxdE1ORDlyWThmVFpUQ2ladzQ2MEN3WHZWMFA5T1paOUVGSVBtajhxR1BRT3dUcVNJOXVqeElmNHJYSDlaVDNIR3lmUFVDR0xIeVFoeC1aYUlmVFpVWDNB?oc=5",
+    "outlets": 4,
+    "size": 5,
+    "what": "Two additional executives have been arrested in connection with the coal mine explosion."
    }
   ]
  },
@@ -1521,7 +1530,7 @@
  "asansol-coal-mine-explosion-death-toll-50": {
   "added": "2026-12-19T16:18:41+00:00",
   "first": "2026-12-18T17:32:21+00:00",
-  "last_check": "2026-12-24T14:00:05+00:00",
+  "last_check": "2026-12-26T01:17:31+00:00",
   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOV1EwSXVSSHBLcV9EZDJPV3FRdlRCSEVRVDdMREJfWnp3dzc3Yi1MaUsxeGNWQy05aDk3a2FIVmdzR2I2Zmh3eVRRcFpSLWhhUFVJNkZiTzdjWEFBS2F2VjZUY3hMNjlnaWN2eVdyOERhR3NMTzVZN1hnV3RaSnJuU2ln?oc=5",
   "next": "Final recovery operations update",
   "next_date": "2026-12-24",
@@ -3618,7 +3627,7 @@
  "christmas-week-storm-northern-us": {
   "added": "2026-12-20T18:53:58+00:00",
   "first": "2026-12-20T11:59:58+00:00",
-  "last_check": "2026-12-24T14:00:05+00:00",
+  "last_check": "2026-12-26T01:17:31+00:00",
   "link": "https://youtu.be/LrXpt-eKsSQ",
   "next": "storm landfall and travel disruptions",
   "next_date": "2026-12-23",
@@ -4585,6 +4594,7 @@
   "added": "2026-12-25T17:58:12+00:00",
   "aka": [
    "christmas-eve-storm-travel-chaos",
+   "delta-flight-868-taxiway-incident",
    "faa-ground-stop-christmas",
    "minnesota-runway-skid"
   ],
@@ -6770,9 +6780,9 @@
   "added": "2026-12-26T00:48:14+00:00",
   "first": "2026-12-25T02:08:00+00:00",
   "last_check": "2026-12-26T00:48:14+00:00",
-  "link": "https://youtu.be/o-PsMIWYO84",
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVjhfSW5nRHJKcDlYSzdSM1RGbWJFN21VQkV5V3FFZFdhLWVEV28tbEZsSnB6cXRoY2FzcjByS0ktdUpFVlVWSWZtUklaMmNYaTZIdl8zUHRvbk5KaVpJaW9XZjlSdzlVN1UtNWtudWVCSjFMUGxpd3dKLVI1Nk1NSnE2d3VsNXlzZWV0cGFibkdpMHpMeDdLZU9JTk1YcHVBVXdJS0FIempGUmhWcVHSAbMBQVVfeXFMUEV4TDhaeWV5UjZQNlBNYXhUTjZkaHpGZllzWGppMVFPaWFLaGtvTnE5YmRad0ZQNEJreUhtY1k5NjVlTzl1RUxRX2d5a3F1ZnpwcEU0aXhMOHdYTm02SlJSOEhaZGtnNlk3YlN3U21sUjg1VGt6VG84RzI1QmVvc0lZYm14cThPaC1UcEpsWmtLYndSdEEwYlB0VER5Q1d3clZNdm8yREdsdjhmV2ZpNEo4Yjg?oc=5",
   "niche": "ENG",
-  "one_line": "A dam failure in Georgia has forced evacuations as 11 inches of rain caused severe flooding.",
+  "one_line": "A partial dam failure in Douglas, Georgia, triggered emergency evacuations and life-threatening flooding on Christmas Eve.",
   "topic": "Georgia dam failure",
   "waves": []
  },
@@ -6898,7 +6908,7 @@
  "hialeah-post-office-confrontation": {
   "added": "2026-12-16T23:20:35+00:00",
   "first": "2026-12-16T17:20:35+00:00",
-  "last_check": "2026-12-23T01:02:34+00:00",
+  "last_check": "2026-12-26T01:17:31+00:00",
   "link": "https://youtu.be/zu0CqfsVpiA",
   "next": "Court appearance or trial date",
   "next_date": "",
@@ -7987,12 +7997,12 @@
   ],
   "first": "2026-12-24T01:36:26+00:00",
   "last_check": "2026-12-25T18:27:34+00:00",
-  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOGJBRGJvVVQ0YXRpX2p1Umo4UFdDMkRMZlI4aTJiMDdpX2tiLW9yNEhPcVBHSm1oMlAwdlM5alR5NUZhZXdHYTJxMzNFZlpDQWg1UTlEWHc3NUg3UHVxLW8zbm1QNURtSkV4bHppTzJFTDZ2RXhHNTRQQ0ZLbDMtWl91Z3NuNVVxMkxZZXdzOHlhMENybWYwUmJrSkxvY3dEVDg4N2tvNEhaNGFDS2M3Y3RDRmdxYmIxZ29uT2Vn?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQdjNkNGlRck96VThFd2YxaXNiMXhUY1d1N2l0clV5M0hJLWZvYThZUEx5OVMwNHNMVUxfNkJXOHJUaTM3WkhOM1c1ZzcwSmxPTVl6b2FrT042Ym4xTGgzd01IaVNKNVNkb2JxNzZGOGt4S05QRlZxcDFpb0tEcTNmQTBmSXJCZ1hMZWhvVXQ2dC1uY3V6SGhYcGJHd3laNWU2Umk4UGtYeHRUMF9jWmJ4YmNONXhlblpzOTRqbGZtZW52Ylh4QVN4d19wX1Y3Qlk?oc=5",
   "next": "NASA mission update",
   "next_date": "2026-12-26",
   "niche": "SPACE",
-  "one_line": "NASA astronauts have completed a 6-hour spacewalk to repair a critical cooling system on the International Space Station.",
-  "topic": "ISS spacewalk repair",
+  "one_line": "Astronauts conducted a 6-hour emergency spacewalk on Christmas Eve to repair a critical cooling system on the ISS.",
+  "topic": "ISS cooling system repair",
   "waves": [
    {
     "at": "2026-12-25T18:27:34+00:00",
@@ -8249,7 +8259,7 @@
    "vance-booed-conservative-conference-americafest"
   ],
   "first": "2026-12-19T22:29:38+00:00",
-  "last_check": "2026-12-24T14:00:05+00:00",
+  "last_check": "2026-12-26T01:17:31+00:00",
   "link": "https://youtu.be/8SG8wttZY3Y",
   "next": "Official statements or further reactions from the White House",
   "next_date": "2026-12-21",
@@ -8425,7 +8435,7 @@
  "kilauea-volcano-eruption": {
   "added": "2026-12-14T10:29:55+00:00",
   "first": "2026-12-14T05:53:55+00:00",
-  "last_check": "2026-12-23T01:02:34+00:00",
+  "last_check": "2026-12-26T01:17:31+00:00",
   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZTE4Qm1fQU9xazFrMWpFRHB4a1l4aTFMZFRsaWRtUm54MWVVanRIYXRnOWlmUWlWNEtiMlNvUWc4eDJ2VlA5bXdpbnJwXzdHaFZWYXloVElBaUI0OVpDMXF1b3dKdDZjM0trMTV4bnBuVE8tZGZxT2tlYk9lblNnSGg4UTVVRWZ2cEpodjNnUGRVS1BMWXV4YnViVWhTd9IBowFBVV95cUxQMkV4ZEpwSWdxcW1IM1MxaEhQOUZTTzZLSEZSbTg1TElGd3o1WHpma1drOXZWRU1PTjNlV2ZsTE1USlFFckpKWGF0SUJHMm5GeUJtVjZmSEZJUXlNVFlRVzMwOVlfMHNUOUxNLXpGYUFwdjg1TTlzdDB4dFNuclg0QkNxWW1jRk9fNjZ1b05JaDl4MkR6ajhoVzBabG1fNTNReWhj?oc=5",
   "next": "USGS volcanic activity update",
   "next_date": "2026-12-18",
@@ -9029,11 +9039,11 @@
   ],
   "first": "2026-12-23T15:02:42+00:00",
   "last_check": "2026-12-24T21:48:34+00:00",
-  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUU1YQ00yMHdXcTNlbmFWZkhncFR3VlFtX1hoZk52Z296YUJBMDJRODA0R3B4dXdlc2pObDVfbU42V0tObkV6WWt6a2hDbXdmY05jakNoTDlZMkpqaWRiT3V4OFJPTkRDVjJXNHVhUFpRSGpXVmlTMGVuNFhqdVFNaDBUT09hV0RfV1VPVGVQQ2JrSXM4eXdfeA?oc=5",
-  "next": "Investigation findings",
+  "link": "https://youtu.be/ndCQjT4IM34",
+  "next": "OSHA investigation report",
   "next_date": "2027-01-26",
   "niche": "ENG",
-  "one_line": "Three people were killed and three others injured when a warehouse collapsed in Laredo, prompting a criminal investigation.",
+  "one_line": "Three workers were buried in a warehouse collapse in Laredo.",
   "topic": "Laredo warehouse collapse",
   "waves": [
    {
@@ -9840,7 +9850,7 @@
  "learjet-weather-avoidance-turbulence-crash": {
   "added": "2026-12-18T03:03:12+00:00",
   "first": "2026-12-17T11:20:00+00:00",
-  "last_check": "2026-12-23T01:02:34+00:00",
+  "last_check": "2026-12-26T01:17:31+00:00",
   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWTVWeFJuQWZhSUViaGUyZ0xUcXBLcXlHTHppbThVLXJjWWZzenlFcThhcy0tSDdxODMxRk5MdmRSd19tbjZaMGRYZnF2OHJya3V6aHVNNEEtd2RpaHVsaENXMVZaYThRS1RpLWd5TVZYU1E0Z0JFUEY2VnlwZ3pVM1lCejVscTZBNmJIWGczbHc3b2JibnBxMDJDTVNZYjhKZGl0dEUzZllYTFpXbnk4Y9IBtgFBVV95cUxQZktFSHFqT0V1VlNQdnlqeFZRUFA1c0lHT0ZXY0M4SWxDSDBrMHlfR0R1cFBJU1lZNXdFZjJobXZNaEdqQm5PendieWtIdVVISnJUbl9adzVtbmhjQVVYbFhibXJjZVZsVkdkVWdSQTF3LVlfZmdkN2lhOUJEYlNwYldMQ0NwdzdhbEdDeXdwRXktVTBhRWlhc2M5bFJGUEMwbXVDelJ6b0NEQlNsYnlUeFB3aFJNZw?oc=5",
   "next": "NTSB preliminary findings",
   "next_date": "2027-01-18",
@@ -10226,10 +10236,10 @@
   "first": "2026-12-24T20:32:55+00:00",
   "last_check": "2026-12-25T21:52:43+00:00",
   "link": "https://youtu.be/6bg9xEH3t7U",
-  "next": "reopening",
+  "next": "highway reopening",
   "next_date": "2026-12-29",
   "niche": "ROAD",
-  "one_line": "A massive landslide has closed the Pacific Coast Highway at the Los Angeles-Ventura county line.",
+  "one_line": "A massive landslide has closed the Pacific Coast Highway near the Los Angeles and Ventura county line.",
   "topic": "Malibu PCH landslide",
   "waves": []
  },
@@ -12742,7 +12752,7 @@
  "our-california-levee": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-12-01T00:00:00+00:00",
-  "last_check": "2026-12-25T18:56:42+00:00",
+  "last_check": "2026-12-26T01:17:31+00:00",
   "niche": "ENG",
   "one_line": "California levee broke during the record 2026 El Nino storms",
   "ours": true,
@@ -12967,7 +12977,7 @@
  "our-jeju-air-2216": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2024-12-29T00:00:00+00:00",
-  "last_check": "2026-12-25T18:56:42+00:00",
+  "last_check": "2026-12-26T01:17:31+00:00",
   "niche": "FLIGHT",
   "one_line": "Jeju Air flight 2216 belly landing and mound crash at Muan",
   "ours": true,
@@ -14034,12 +14044,12 @@
   "added": "2026-12-23T02:30:53+00:00",
   "first": "2026-12-22T03:11:30+00:00",
   "last_check": "2026-12-24T20:21:01+00:00",
-  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPOVRtME82V1EzOFkyOTVUek0wQVBaTmhMSjQ0ZzF6WmJJRllqS2JCLWZxUXFOWEhMNF9ZSVoyR3dacV9fZHk1YmNmYTd3R2hHZVZodXQ2S2dna25pSGFQWUZjT2VBVGpOdlplcmxsaTZIS2NhcDVYSEg2UEl4MldnMGprOURzUUFyZ1FtRFBKeVlUcWVZbE5ndS04c21nQno4aHI3cWRvLVRPd2NqblM00gG0AUFVX3lxTE5VU1RiMVlrYnJBczhJZnV5STdoN2JvakxYSkdLSS0xNnZJbkxuNElLWmxRdGxBUkQyZm9fcDNCRjBjMUFuOTNmNU42LXVWUkJPMUNCOXNFc0JIRDh1Sl94NGhTazliUkxlQUg3Qi1lUERMbl95MUlmaXVUSVFfVV96OVV3a0p5TzFQUTFabEtyaDhuZHNWMkYzcVV2RlZvZjREZzN2UWlNcWdrNGtYMUJMbC03TA?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbkJKZDQ4OWdUWUZONWFCS2JoQTdYTzZBbFkxU3Zvc05XemRJOTVjWTVxUmlVSUpaanN0X0NRVDZPQzBxeWw4Z1E0ZGJNTlE2ZnRKaHhJNk12bGxzRHNGZnZiT24wRDlQX25CdnhKcmg0MjhmaFJlQ1FZZHhZYl9RTlgtcjFORlJFWEJjdElKd9IBjgFBVV95cUxON2xnT2Ixd1RNdDVWSmJSQ3V0R2djQUNDNlhqcW1wUjVzMkNrRURaX2cxT0FsZ0R0THpzbWRhZ3BXeE5BR1E1emd1UEVZQmlTLTFYbG81bzdCOURVTHl4bHdzRUtvckhDWkN0M0JKbmhkRlFBa041aGtzMzUyaXlCX0FXMjZWQnN1N01fa1p3?oc=5",
   "next": "updated death toll",
   "next_date": "2026-12-26",
   "niche": "DISASTER",
-  "one_line": "The death toll from a devastating landslide in Peru has risen to 73, with many still missing.",
-  "topic": "Peru landslide",
+  "one_line": "The death toll from a massive landslide in Peru has risen to 73 with dozens still missing.",
+  "topic": "Peru landslide disaster",
   "waves": [
    {
     "at": "2026-12-24T20:21:01+00:00",
@@ -16294,8 +16304,8 @@
   "first": "2026-12-23T23:54:00+00:00",
   "last_check": "2026-12-26T00:48:14+00:00",
   "link": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxOSlVXVkVtY0NCajFhQmczbUZIWXVzcmpoLWJOYWQ2M3IwTjR5QURYamwtajRscEpicDR1TlhFZ3RsYjVqRW5pSVoxQW41ODd1dlJ0N0V1WEpFYVdKQW4yUGdCX3MtTkpEX3NQNFVXUWZhVGpianBPUGs0dWJnWUVkUEdEc1BiNzJDVms1SVVsMTQ2T0c5WkFfUjVxZkZKOU5pVWZQQ1lCcFcyWUhWVHZESm9QUGdYcUJqNEZYcjQwZlN2eXNHMV9fVjlNcXFWU1pUeU1HT20zTzM4azJNQTVnbnZxWGdDdkFpUndpOTJOTWEyZ3g2SmdLY3dMVlhiVGtOcmhRQ2k5bm5scmF4WVM4bHNBcUI1UkxEcWZ0YVBzMXBaY0ViSUdqWXg5YmF2Q3hnVkV0ZHdRdkR1b3VldzRiNzAwMGtDY2R1cXJMWURtdmY3VkJt?oc=5",
-  "next": "Recovery of missing workers and investigation report",
-  "next_date": "2026-12-30",
+  "next": "official investigation findings",
+  "next_date": "2027-02-25",
   "niche": "ENG",
   "one_line": "Police have detained the owner and two others following a fatal explosion at a chemical plant in Shanxi.",
   "topic": "Shanxi chemical plant explosion",
@@ -17360,14 +17370,24 @@
  "tasmania-boat-capsize-tragedy": {
   "added": "2026-12-24T13:30:57+00:00",
   "first": "2026-12-24T02:25:00+00:00",
-  "last_check": "2026-12-24T13:30:57+00:00",
+  "last_check": "2026-12-26T01:17:31+00:00",
   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTjBCUzJHQTN4ZmJaMHFFQUFkQWhkdGtFUTlJcC1uSnpFRVhFTVVyOENaTzY5N1ZrYnlhVTlBd3JlQ0hlUmFTTlA1aXhsM09keXBuSHdVQnlhd0stNE5rUnVoV2Q2NVZwbU5EZ1VVV3JZYV9mMWV5WXZEbEdVaFdjWUtPYmpNSW5uUnRjVDVSM2xBSkxUNkRSakJvc05NTlgtR2dmUF8zNU0wemYxQWVr?oc=5",
-  "next": "search for missing men",
-  "next_date": "2026-12-25",
+  "next": "Coroner's report on the cause of the capsizing",
+  "next_date": "2027-01-15",
   "niche": "BOAT",
   "one_line": "The bodies of three children have been recovered after a boat capsized off the coast of Tasmania, with two men still missing.",
   "topic": "Tasmania boat capsizing",
-  "waves": []
+  "waves": [
+   {
+    "at": "2026-12-26T01:17:31+00:00",
+    "headline": "Horror as three children dead and two men wash ashore after boat vanishes at sea",
+    "kind": "toll",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPaVpPMzQzVnpXZWtlZThwdk1nSDJURjNmQ2JIMElGM0hIUzNUeHZmUXJyWlpVTEZPT2JienR1T3ZnVU9MbEItRXByd180RjNTSnR5TXJ0R3pDaFVIeVhrVDZLWGtFX3RXNWhBa3RDcnBFREtIVFEyLThyUEt2dlJfSnZFWEdtd3BVZm9IRlRDaUlrdkJ1ZjVtbzFxQW96eTlPX2VoTFl2V0JMUnZS0gGyAUFVX3lxTFBHMXp2WG0yODI1NnliUGI2VUYzdEotUFpBa3NBMVdCVWdXLXFfbE4zN2o3MncxZGhBVFRuWlBqRENEZFN4bVFnX1AzbzY4eGtSSEdoM2RjUG1uSkpEU2lrTWt1bnN0bGVfVjBnSHV3Zlp3TGFWR0xxTkgyZlFRaFhibkJxVkNSckZXSDdZQ3N4Mlp3bEowMlNud3hENC1MUFNiT1YzcVJGZFRPejVBcVg1S1E?oc=5",
+    "outlets": 2,
+    "size": 6,
+    "what": "The two men who were previously missing have been found dead, bringing the total death toll to five."
+   }
+  ]
  },
  "tesla-autopilot-fatal-crash": {
   "added": "2026-12-16T13:19:11+00:00",
@@ -18065,12 +18085,12 @@
   "added": "2026-12-25T21:52:43+00:00",
   "first": "2026-12-25T16:03:15+00:00",
   "last_check": "2026-12-25T21:52:43+00:00",
-  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMzZtS2dhaHdHX2hyUm1USmEwcGszc2duVDlaOVFPY2RFWGVOOEthaFQ0d3o4Tkl3MlpwUzdKSmtnV3FXYjZxdFNjMnhESFVaUzhwNl9CVXR5S1ZsMDladUZ4Q3l0WnRKYzB0UzNTZ1VGQmFFOGJ4a0NpYTJmNWVOUGFYVWxLQ0JNUHNMb0dFS1RJZmZucHA4MXBseGQ3M1ZIRkMtcl81MUFEZ3ZIM3Z6NGJn?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcS1MWkdjOFpHVUJnMWo2UGZaWGdkSDFOZ3hYQWxZWUgyZEJxby04WXozMUhWYlJlMmVLaXYxTWw4Z21COWE2ZGtrUWJCZnptd2o0bGlveFUzTElkRk9VeW5qbmRic28wRUR2MlRMRHE5R3Mzb2phNmNNaEprRTRzaEdQMmlYbHRvNFl3Z1dmTEl1WEVT?oc=5",
   "next": "NTSB preliminary report",
   "next_date": "2027-01-26",
   "niche": "FLIGHT",
-  "one_line": "A United Airlines flight was forced to land after the co-pilot became incapacitated mid-air.",
-  "topic": "United Airlines flight emergency",
+  "one_line": "A United Airlines flight attendant helped land an A321neo in Denver after the first officer became incapacitated mid-flight.",
+  "topic": "United flight emergency landing",
   "waves": [
    {
     "at": "2026-12-25T21:52:43+00:00",
