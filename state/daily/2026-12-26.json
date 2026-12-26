@@ -1,5 +1,5 @@
 {
- "ai_calls": 237,
+ "ai_calls": 238,
  "alerts": [],
  "blocked": [
   {
@@ -336,6 +336,26 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Iranian Media Reports Four Oil Tankers Collide with Mines Near Strait of Hormuz"
+  },
+  {
+   "conf": 80,
+   "reason": "Naval presence in a geopolitical tension zone",
+   "title": "Cruise Ship Passengers Record US Warship Near Cuba"
+  },
+  {
+   "conf": 90,
+   "reason": "Nuclear submarine program development",
+   "title": "South Korean president says nuclear submarine plan is advancing, but US fuel deal unresolved"
+  },
+  {
+   "conf": 80,
+   "reason": "Naval presence in a geopolitical tension zone",
+   "title": "US warship spotted off coast of Cuba"
+  },
+  {
+   "conf": 80,
+   "reason": "Naval presence in a geopolitical tension zone",
+   "title": "US warship spotted just 12 kilometers off Cuba amid tensions with Trump"
   }
  ],
  "items": [
@@ -1513,6 +1533,34 @@
    "score": 10,
    "story": "none",
    "title": "Fire engulfs commercial stores in the Philippines as fireworks explode",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "kushtia-bus-rickshaw-collision",
+   "title": "5 die as bus, rickshaw-van collide in Kushtia",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "local-crime-tacoma",
+   "title": "Woman sentenced after robbing store, searching 'getting away with robbery'",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "mexican-navy-smuggling-seizure",
+   "title": "Mexico seizes 1.2 tonnes of cocaine in Pacific waters, amid US pressure",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "seoul-ship-collision-spill",
+   "title": "Korea Coast Guard Responds After Tankers Collide Off Southern Coast",
    "us": false
   }
  ],
