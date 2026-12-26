@@ -1,5 +1,5 @@
 {
- "ai_calls": 15,
+ "ai_calls": 20,
  "alerts": [],
  "blocked": [
   {
@@ -26,6 +26,11 @@
    "conf": 95,
    "reason": "Sanctions enforcement",
    "title": "Dominican Republic and U.S. Collaborate to Seize Vessel Transporting Diesel to Cuba"
+  },
+  {
+   "conf": 90,
+   "reason": "The seizure is part of US-led sanctions and embargo enforcement against Cuba.",
+   "title": "The Dominican Republic, with the support of the U.S., seized a vessel transporting 70,200 gallons of diesel to Cuba"
   }
  ],
  "items": [
@@ -97,6 +102,27 @@
    "score": 60,
    "story": "water-taxi-capsizing-st-kitts",
    "title": "Guyanese woman dies after water taxi capsizes between St. Kitts and Nevis",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "robot-ship-trials",
+   "title": "A robot, a cruise ship and a shipload of shenanigans",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "tallahassee-flood-rescue",
+   "title": "CHRISTMAS EVE 🎄🌧️ | Severe Flooding Turns Streets Into Rivers! #ChristmasEve #NewJerseyWeather #NJWeather #FlashFlooding #FloodWatch",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "indonesia-maritime-accidents",
+   "title": "Ferry services on Aricha-Kazirhat route halted due to low navigability",
    "us": false
   }
  ],

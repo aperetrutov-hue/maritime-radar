@@ -1,4 +1,4 @@
-# News board — Sun 27 Dec 01:24 Vilnius
+# News board — Sun 27 Dec 01:53 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -11,10 +11,10 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 7 outlets · first report 31 h ago · [news](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZzRUUV9LNDBGVXZrYVA3M204RURRRFlzZXkzTDUwY3VPM096bFVyT3IyOGl6WjI3XzJ4SUVIckhVVWxWZk5FWldweFAxTFd4TGhKMzRzS2FLZ0xCbnBzOWdpYjFjZDJSOXlYaFdmRGVLNGZWSWhKbW90SzdQMGFNdDVHRnhPeXlJSzVrbnJOa1pWbDJINkwyWmhndzNSM2FmU3kxUFRpb2tkOVJUZTB2Z1dSanh1NHJ0ZUVMVVBiS3A?oc=5)
 - **66** 🇺🇸 🎥 **Ochlockonee River flood car rescue** — Two people were rescued after their car ignored road barricades and was swept away by Ochlockonee River floodwaters.
   - Angle: Two rescued after vehicle swept away by Ochlockonee River floodwaters · Show: swift water rescue
-  - 2 outlets · first report 7 h ago · [news](https://news.google.com/rss/articles/CBMidEFVX3lxTFBLbWtYNTlGenE4LXJ3LUhiOVlTN01lUXlRTlh4UFhHQ2pZWk1Xa2ZfZkJfdFAtXzFPVjd2MGFLazRaTzdzdXBrbUtKaWRrNU9RZVNlUEdyU3N6cUlGODZzTWdCNnk4SHowMFZyVzFuYl81NFk1?oc=5)
+  - 2 outlets · first report 8 h ago · [news](https://news.google.com/rss/articles/CBMidEFVX3lxTFBLbWtYNTlGenE4LXJ3LUhiOVlTN01lUXlRTlh4UFhHQ2pZWk1Xa2ZfZkJfdFAtXzFPVjd2MGFLazRaTzdzdXBrbUtKaWRrNU9RZVNlUEdyU3N6cUlGODZzTWdCNnk4SHowMFZyVzFuYl81NFk1?oc=5)
 - **60** 📹 **Missing toddler found** — A missing three-year-old girl was found alive on Christmas Eve after spending two nights in the bush.
   - Angle: Christmas Miracle: Missing 3-Year-Old Found Alive After Two Days in Bush · Show: rescue footage
-  - 6 outlets · first report 30 h ago · [news](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZzRUUV9LNDBGVXZrYVA3M204RURRRFlzZXkzTDUwY3VPM096bFVyT3IyOGl6WjI3XzJ4SUVIckhVVWxWZk5FWldweFAxTFd4TGhKMzRzS2FLZ0xCbnBzOWdpYjFjZDJSOXlYaFdmRGVLNGZWSWhKbW90SzdQMGFNdDVHRnhPeXlJSzVrbnJOa1pWbDJINkwyWmhndzNSM2FmU3kxUFRpb2tkOVJUZTB2Z1dSanh1NHJ0ZUVMVVBiS3A?oc=5)
+  - 6 outlets · first report 31 h ago · [news](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZzRUUV9LNDBGVXZrYVA3M204RURRRFlzZXkzTDUwY3VPM096bFVyT3IyOGl6WjI3XzJ4SUVIckhVVWxWZk5FWldweFAxTFd4TGhKMzRzS2FLZ0xCbnBzOWdpYjFjZDJSOXlYaFdmRGVLNGZWSWhKbW90SzdQMGFNdDVHRnhPeXlJSzVrbnJOa1pWbDJINkwyWmhndzNSM2FmU3kxUFRpb2tkOVJUZTB2Z1dSanh1NHJ0ZUVMVVBiS3A?oc=5)
 - **60** 🇺🇸 📹 **Staten Island missing boy** — A 5-year-old autistic boy who went missing on Christmas was found dead near his Staten Island home.
   - Angle: Missing 5-year-old boy found dead on Staten Island · Show: search footage
   - 3 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMingFBVV95cUxNVkhPSzBMRjBtQnhNQ1gzZUN2dE8zSEt2M0pHVlk3cUt0Q0tTZlJlVHNZdjY2X25zN0ZORDRBTWIxTmctVjgwUUQwM3BqRnR5X281UkUybXVYTkJPY0pFQmpnaFBJdFpIVTBBQzVKNGtfc3JvSldlQ1RIUjVzWXp0ZmZtSk5iSnFteFFEUjhXdXhZOWszMmNac2hGR3lwZw?oc=5)
@@ -26,7 +26,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 2 outlets · first report 42 h ago · [news](https://news.google.com/rss/articles/CBMikgFBVV95cUxNQ0hDYVBEZ1hIcmZyNVdhY2ZOOTJSbWlLOXkwN1NKWl9GWXJJX3BleE1GeW9qSmZkLXdoMWFXaHNfenFqbXpIemc3SnF0TEtwNzVQV1d1Z3RWcnNMOFdIX2lhcGJBRW82M3ptNk01cVF3djNLdUJhWnJQTlh4MTcxdC04ZFpWZ2lUUXFoZ3MzaG14UdIBlwFBVV95cUxQdkFvTkhFYWdkWmIxenl4eW96QjdpZ0VkMHVKVGdkRTA3YXIwckduRGxnNEN3OVBDb0xKRTdKN3VvVnZMRGZibFNCU0MzbURLajJKN0FmTnRvclNXNWR4dkdlc1YzUDJkRk9WWHY4UGduMDVDYWVLUEdDbjBIUFd2WkxBdXFtS19kalhWTzlBdUphdk9kczZN?oc=5)
 - **51** 🇺🇸 **Staten Island child death** — A missing 5-year-old boy with autism was found dead in the water on Staten Island on Christmas.
   - Angle: Tragedy in Staten Island: Missing 5-Year-Old Boy Found Dead · Show: search scene
-  - 3 outlets · first report 8 h ago · [news](https://news.google.com/rss/articles/CBMingFBVV95cUxNVkhPSzBMRjBtQnhNQ1gzZUN2dE8zSEt2M0pHVlk3cUt0Q0tTZlJlVHNZdjY2X25zN0ZORDRBTWIxTmctVjgwUUQwM3BqRnR5X281UkUybXVYTkJPY0pFQmpnaFBJdFpIVTBBQzVKNGtfc3JvSldlQ1RIUjVzWXp0ZmZtSk5iSnFteFFEUjhXdXhZOWszMmNac2hGR3lwZw?oc=5)
+  - 3 outlets · first report 9 h ago · [news](https://news.google.com/rss/articles/CBMingFBVV95cUxNVkhPSzBMRjBtQnhNQ1gzZUN2dE8zSEt2M0pHVlk3cUt0Q0tTZlJlVHNZdjY2X25zN0ZORDRBTWIxTmctVjgwUUQwM3BqRnR5X281UkUybXVYTkJPY0pFQmpnaFBJdFpIVTBBQzVKNGtfc3JvSldlQ1RIUjVzWXp0ZmZtSk5iSnFteFFEUjhXdXhZOWszMmNac2hGR3lwZw?oc=5)
 - **50** 🇺🇸 📹 **Martha's Vineyard missing man search** — Police launched a search around a pond area on Martha's Vineyard for a man who went missing while checking on a boat.
   - Angle: Police search pond area on Martha's Vineyard for missing man who went to check on boat · Show: police search pond area · Next: Search update
   - 2 outlets · first report 31 h ago · [news](https://news.google.com/rss/articles/CBMizAFBVV95cUxPZm9haWRscWJKNW52Z0ZPUjNrblZOWmtlVEl1eDRwbl9lZTBUUkFCaGZLN0FWS3NXTXZzSnVWd0Rfd3BoaE9MdTFMQTV1UFh4eGw2Q3JpLTJ2WnphVXBhVUxuQmZuQTJWb05GcGNrUmViTEo3UGV5Z3hVUGQ3S3dYZWIzMWd4SUxCLXBCeHFjdEtiOXhSQU92UUJpTHZRVng0c2pfNHQxVlBfZ1dEWkFCb3pyUEo4SkgyZXJ1X19IRmJIOVJpT1pPVHhZbzPSAeABQVVfeXFMTzhqQS15OEItYlk4VGUxaXNEVUQ5RWNXRWlmdHk3N194ajhET2c1RVZsQjVPRVFXN3gxVFlPU0ZPd0dWZ1dFQUJXSzhCcThNZ2NaVjUxeFpkbDQzZUxQY1VhSkNOU01GeXZRQW9lazJTazAxZVNBd3JFUDN5c1h6R0VBOGdFRi1PTHlyMzhKQThyWWNFMmxGLW0xaFN5ZXd2c0VZTmFaMENkVkdsUVNfWWhheHlZVXBkblJBck4tRGRjMUZxMS1fbTV5U0ZmR2NIQVF4ZTlZNHMyUndmR2pPSGQ?oc=5)
