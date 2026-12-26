@@ -1,5 +1,5 @@
 {
- "ai_calls": 67,
+ "ai_calls": 68,
  "alerts": [],
  "blocked": [
   {
@@ -343,6 +343,27 @@
    "story": "none",
    "title": "Worker dies in 10-meter fall at Hanwha Ocean's Geoje shipyard on Christmas Day",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "highway-accident",
+   "title": "Teen dies in single-vehicle crash north of Montreal",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "local-crime-tacoma",
+   "title": "Florida woman on felony probation was accused of taking a holiday package. Then her probation officer identified her in surveillance images: ‘Just in time for Christmas’",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "coast-guard-missing-person-search",
+   "title": "Coast Guard Scours Tampa Bay for Missing Manatee County Jet Skier, 37",
+   "us": true
   }
  ],
  "morning_sent": false,
