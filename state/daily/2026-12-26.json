@@ -1,5 +1,5 @@
 {
- "ai_calls": 219,
+ "ai_calls": 220,
  "alerts": [],
  "blocked": [
   {
@@ -316,6 +316,11 @@
    "conf": 90,
    "reason": "Naval posturing in a potential conflict zone.",
    "title": "A U.S. ship off the coast of Cuba, President Diaz-Canel: \"If you make one false move, you'll find hell.\""
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Iran says oil tanker ablaze after sea mine collision in Hormuz"
   }
  ],
  "items": [
@@ -1389,6 +1394,34 @@
    "story": "none",
    "title": "Heavy snow in Jeju",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "tallahassee-flood-rescue",
+   "title": "TFD: Two rescued after car swept away by flooding in Tallahassee",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "tallahassee-flood-rescue",
+   "title": "Vehicle swept away by Ochlockonee River floodwaters prompts rescue response in Leon County",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "manxman-weather-disruption",
+   "title": "Manxman Returns to Liverpool After Rough Seas Close Pilot Boarding Area",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "lake-michigan-schooner-discovery",
+   "title": "A schooner sank in Lake Michigan in 1881, and 142 years later, it was found with dishes still stacked in",
+   "us": true
   }
  ],
  "morning_sent": true,

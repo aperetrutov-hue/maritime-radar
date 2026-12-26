@@ -3916,12 +3916,12 @@
   "yt": [
    {
     "channel": "Be The Captain",
-    "hours": 47,
+    "hours": 48,
     "id": "j-KZo7zlGlM",
     "published": "2026-12-24T16:49:16+00:00",
     "ratio": 1.9,
     "title": "The Greatest Christmas Rescue in Sailing History | Pete Goss, 1996",
-    "views": 100574
+    "views": 101709
    }
   ]
  },
@@ -11321,6 +11321,39 @@
   "topic": "Lake Koshkonong boat crash",
   "us": true
  },
+ "lake-michigan-schooner-discovery": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-26T17:13:21+00:00",
+  "headlines": [
+   "A schooner sank in Lake Michigan in 1881, and 142 years later, it was found with dishes still stacked in"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-26T17:13:21+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNZldEZURpVG5aX2hMelFiVWFET0VzbXV1ZXBJZjUzaGdOeGtIS3BlUm1ZdDVvQVhzYzQ5bHBrLVZ6ZndUWktVMmY4MkhEWGNtTno4bVp1Z2Z4Y091Wk9zQm9KOFU2cXRQVkRwVmVySlpZN0NRMmxFcGJ3dGtIc2dLRXFtaTk3SHNvNzc1MHR4bzNTV1hiY21ORklpd1c5S29kbTQ1X2pXbl8tWjA1UmJPTFNVNmlCQWFad0dJUTQxVmpha3VNUXlCUnFxekpkUmN6T09Td2lvN1NBR3J0QktFR2xWbXVqQ2pmYzVockZ2QWEzNnZvcXVoS2VNV2ZCSDVNV2hfTXkzTzFyZEJSUDBKVlVEc2nSAZoCQVVfeXFMTjUzT3lBWF85NTd5Q2V1MldmMlFmcFdRZGlfck53anJSZzZ5QWdTSGhKcVFiYWNSQVRkX1hnUE85ZFVMaHo3X3hGVXdXdXFJdllBdUxGdnpVSllfaklCRGdJR3g3aENLY1hyZEVZY3puVm5MenlselZTOUY0WmR0UmpEbTE2bGNYaHlKaEd3aGVtSXVnVFVjM0dGd0FGZVBzVkRNeGxteTlwQ1lsYzEwNXFmTFZWZy1nNVcyT29qT09FcjJ0OTU4NjBFS1NRVXl5LWlyV1N1dTg3SHdqSGVjb1p3WVdHZXF6a1UzdWhUQXkwa3hNZl90S1JqdkxBdmdZcFVmWHRlQW41OXRmTllGdktrS2N0dGFvMjVR?oc=5",
+   "published": "2026-12-26T17:00:00+00:00",
+   "title": "A schooner sank in Lake Michigan in 1881, and 142 years later, it was found with dishes still stacked in"
+  },
+  "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNZldEZURpVG5aX2hMelFiVWFET0VzbXV1ZXBJZjUzaGdOeGtIS3BlUm1ZdDVvQVhzYzQ5bHBrLVZ6ZndUWktVMmY4MkhEWGNtTno4bVp1Z2Z4Y091Wk9zQm9KOFU2cXRQVkRwVmVySlpZN0NRMmxFcGJ3dGtIc2dLRXFtaTk3SHNvNzc1MHR4bzNTV1hiY21ORklpd1c5S29kbTQ1X2pXbl8tWjA1UmJPTFNVNmlCQWFad0dJUTQxVmpha3VNUXlCUnFxekpkUmN6T09Td2lvN1NBR3J0QktFR2xWbXVqQ2pmYzVockZ2QWEzNnZvcXVoS2VNV2ZCSDVNV2hfTXkzTzFyZEJSUDBKVlVEc2nSAZoCQVVfeXFMTjUzT3lBWF85NTd5Q2V1MldmMlFmcFdRZGlfck53anJSZzZ5QWdTSGhKcVFiYWNSQVRkX1hnUE85ZFVMaHo3X3hGVXdXdXFJdllBdUxGdnpVSllfaklCRGdJR3g3aENLY1hyZEVZY3puVm5MenlselZTOUY0WmR0UmpEbTE2bGNYaHlKaEd3aGVtSXVnVFVjM0dGd0FGZVBzVkRNeGxteTlwQ1lsYzEwNXFmTFZWZy1nNVcyT29qT09FcjJ0OTU4NjBFS1NRVXl5LWlyV1N1dTg3SHdqSGVjb1p3WVdHZXF6a1UzdWhUQXkwa3hNZl90S1JqdkxBdmdZcFVmWHRlQW41OXRmTllGdktrS2N0dGFvMjVR?oc=5",
+  "names": [],
+  "one_line": "A schooner that sank in Lake Michigan in 1881 has been discovered with its cargo intact.",
+  "recent": [
+   {
+    "published": "2026-12-26T17:00:00+00:00",
+    "source": "The Times of India",
+    "trade": false
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "The Times of India"
+  ],
+  "title": "A schooner sank in Lake Michigan in 1881, and 142 years later, it was found with dishes still stacked in",
+  "topic": "Historic schooner discovery",
+  "us": true
+ },
  "lake-pontchartrain-capsizing": {
   "alerted": null,
   "big_sent": false,
@@ -12626,6 +12659,43 @@
   "topic": "Gas leak deaths in Mansehra",
   "us": false
  },
+ "manxman-weather-disruption": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-26T17:13:21+00:00",
+  "brk_score": 30,
+  "first_seen": "2026-12-26T17:13:21+00:00",
+  "headlines": [
+   "Manxman Returns to Liverpool After Rough Seas Close Pilot Boarding Area"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-26T17:13:21+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9Mb3dlRkprVFBEZVEwYkozMnFpZVFpMk5UZTNZbGpSU1pPZzhOV1h1V0ZZWW84YkFsVk1jZEtuTDUtaWotTXBwTU5DazBfTWxEV2loWU05MXVNbWtYX19rY0dobGt5YXFfTDFweE5Ca3NwZEE?oc=5",
+   "published": "2026-12-26T17:00:00+00:00",
+   "title": "Manxman Returns to Liverpool After Rough Seas Close Pilot Boarding Area"
+  },
+  "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9Mb3dlRkprVFBEZVEwYkozMnFpZVFpMk5UZTNZbGpSU1pPZzhOV1h1V0ZZWW84YkFsVk1jZEtuTDUtaWotTXBwTU5DazBfTWxEV2loWU05MXVNbWtYX19rY0dobGt5YXFfTDFweE5Ca3NwZEE?oc=5",
+  "names": [
+   "Manxman"
+  ],
+  "one_line": "The ferry Manxman was forced to return to Liverpool after rough seas prevented pilot boarding.",
+  "recent": [
+   {
+    "published": "2026-12-26T17:00:00+00:00",
+    "source": "Demokratis.co.id",
+    "trade": false
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "Demokratis.co.id"
+  ],
+  "title": "Manxman Returns to Liverpool After Rough Seas Close Pilot Boarding Area",
+  "topic": "Manxman weather disruption",
+  "us": false
+ },
  "maoc-n-atlantic-cocaine-seizure": {
   "alerted": null,
   "big_sent": false,
@@ -13197,42 +13267,6 @@
   "title": "SOS Mediterranee rescues 113 people across three operations",
   "topic": "Migrant boat rescue Mediterranean",
   "us": false
- },
- "mel-fisher-atocha-galleon-history": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -16,
-  "first_seen": "2026-12-19T17:07:20+00:00",
-  "headlines": [
-   "Mel Fisher spent 16 years hunting the Atocha, a galleon sunk by a 1622 hurricane off the Florida Keys, and his son drowned during the search. In 1985, another son radioed: “Put away the charts; we’ve found the main pile!”"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-19T17:07:20+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMixwJBVV95cUxPQ1pYcWxfcXk3U2RZQkRIbnp0NDJkVjRoZlQzNld0TFNMTFN5dEdOcVh5THZQT1NEbTNjbjY1TXFIQlVPa1ZGdlh3eUxEblF3SnkzT3Vwc0RaR054N3c4a0FtR0syZGduNjVpUmdXc3VqTGd5LUNLSC14ZXhtNjFHYnRndGFqaklHZlI3RzFoMDRmY3U5RU14N0RVZDBfMnB0YUJnR0NUdmdUbkRXdDl3TTRLTGlkM2VKQVBTS2RWZ0Z2dnVQZlRucklSNFVoQngyNjJKaFZ3UWxzMm1uMlpzcFowSXA4eTBUclVHSnptVHFNWmJ2YVF5R0FWS0VjRFB4Sk8yR0phMWo0NEhvMzk1OFg5N2NEZ3ZJNTB5eDlEX3hNY241WnlSdlBMY094d3pid3NlR2g5ME1zbDNUdFdjRTJXUlRtR3M?oc=5",
-   "published": "2026-12-19T13:00:00+00:00",
-   "title": "Mel Fisher spent 16 years hunting the Atocha, a galleon sunk by a 1622 hurricane off the Florida Keys, and his son drowned during the search. In 1985, another son radioed: “Put away the charts; we’ve found the main pile!”"
-  },
-  "link": "https://news.google.com/rss/articles/CBMixwJBVV95cUxPQ1pYcWxfcXk3U2RZQkRIbnp0NDJkVjRoZlQzNld0TFNMTFN5dEdOcVh5THZQT1NEbTNjbjY1TXFIQlVPa1ZGdlh3eUxEblF3SnkzT3Vwc0RaR054N3c4a0FtR0syZGduNjVpUmdXc3VqTGd5LUNLSC14ZXhtNjFHYnRndGFqaklHZlI3RzFoMDRmY3U5RU14N0RVZDBfMnB0YUJnR0NUdmdUbkRXdDl3TTRLTGlkM2VKQVBTS2RWZ0Z2dnVQZlRucklSNFVoQngyNjJKaFZ3UWxzMm1uMlpzcFowSXA4eTBUclVHSnptVHFNWmJ2YVF5R0FWS0VjRFB4Sk8yR0phMWo0NEhvMzk1OFg5N2NEZ3ZJNTB5eDlEX3hNY241WnlSdlBMY094d3pid3NlR2g5ME1zbDNUdFdjRTJXUlRtR3M?oc=5",
-  "names": [
-   "Mel Fisher"
-  ],
-  "one_line": "A retrospective look at Mel Fisher's 16-year search and 1985 discovery of the Spanish galleon Atocha off the Florida Keys.",
-  "recent": [
-   {
-    "published": "2026-12-19T13:00:00+00:00",
-    "source": "The Watchers - Watching the world evolve and transform",
-    "trade": false
-   }
-  ],
-  "score": 45,
-  "sources": [
-   "The Watchers - Watching the world evolve and transform"
-  ],
-  "title": "Mel Fisher spent 16 years hunting the Atocha, a galleon sunk by a 1622 hurricane off the Florida Keys, and his son drowned during the search. In 1985, another son radioed: “Put away the charts; we’ve found the main pile!”",
-  "topic": "Mel Fisher Atocha galleon discovery",
-  "us": true
  },
  "mexican-navy-smuggling-seizure": {
   "alerted": null,
@@ -14449,34 +14483,6 @@
   "title": "Huge new Southampton cruise ship among nine launches worldwide in 2027",
   "topic": "New cruise ship launches",
   "us": false
- },
- "new-jersey-fatal-boating-crash-indictment": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -6,
-  "first_seen": "2026-12-19T17:07:20+00:00",
-  "headlines": [
-   "New Jersey grandfather indicted in boating crash that killed 2 grandchildren"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-19T17:07:20+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSjdLY0tFVUV3Qno0cXhHQm1UOENab1lmQXNqaU10eFFEc0Q0Z3RYLV9yVEdIOHVaSTJaUEpOLWxvZnpjZ3NTcG5TQl81cFRIVVhBRTkwREx6OEgyTWI0Q1BJdlpwaW11NTdQQzFvaHhobkg5MnRIdmt2M0FWbVdjbG1QUlZBRkJEMGFFWEpXbS1mR1VPOVdIRmxkVkdDUWgzTGfSAacBQVVfeXFMUEY3NDgtNVg0YV9yOTJiWFctZ0pBMzg3bVpZeDdQOWFRUGZtSU5YMENfRkRFbTJiamtKOHdKdVZDNW9nWEROVjJDYjlSdDhVZ2dqdlFkQWtaVk1xWG9Yd3p2UnlpazNaMmNZMEJyQjdYZEEwaXRfVWpLeXVOX2p5VlRaVm9VLU1Mc0R4TUN5TDBSS2FiVndNeUpOaDFwLTRWd3R1UzRrbGs?oc=5",
-   "published": "2026-12-19T04:32:51+00:00",
-   "title": "New Jersey grandfather indicted in boating crash that killed 2 grandchildren"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSjdLY0tFVUV3Qno0cXhHQm1UOENab1lmQXNqaU10eFFEc0Q0Z3RYLV9yVEdIOHVaSTJaUEpOLWxvZnpjZ3NTcG5TQl81cFRIVVhBRTkwREx6OEgyTWI0Q1BJdlpwaW11NTdQQzFvaHhobkg5MnRIdmt2M0FWbVdjbG1QUlZBRkJEMGFFWEpXbS1mR1VPOVdIRmxkVkdDUWgzTGfSAacBQVVfeXFMUEY3NDgtNVg0YV9yOTJiWFctZ0pBMzg3bVpZeDdQOWFRUGZtSU5YMENfRkRFbTJiamtKOHdKdVZDNW9nWEROVjJDYjlSdDhVZ2dqdlFkQWtaVk1xWG9Yd3p2UnlpazNaMmNZMEJyQjdYZEEwaXRfVWpLeXVOX2p5VlRaVm9VLU1Mc0R4TUN5TDBSS2FiVndNeUpOaDFwLTRWd3R1UzRrbGs?oc=5",
-  "names": [],
-  "one_line": "A New Jersey grandfather has been indicted following a boating crash that resulted in the deaths of his two grandchildren.",
-  "recent": [],
-  "score": 55,
-  "sources": [
-   "6abc Philadelphia"
-  ],
-  "title": "New Jersey grandfather indicted in boating crash that killed 2 grandchildren",
-  "topic": "Grandfather indicted in fatal boating crash",
-  "us": true
  },
  "new-york-harbor-boat-capsizing": {
   "alerted": null,
@@ -15742,12 +15748,12 @@
   "yt": [
    {
     "channel": "Be The Captain",
-    "hours": 169,
+    "hours": 170,
     "id": "NGOn5DhvMVQ",
     "published": "2026-12-19T15:00:30+00:00",
     "ratio": 2.5,
     "title": "A Submariner Explains the Kursk: 23 Men Survived. None Came Home",
-    "views": 132159
+    "views": 132312
    }
   ]
  },
@@ -16895,42 +16901,6 @@
   "topic": "Revolutionary War maritime history",
   "us": true
  },
- "rhodes-migrant-boat-sinking": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-19T17:07:20+00:00",
-  "brk_score": 40,
-  "eff": -21,
-  "first_seen": "2026-12-19T17:07:20+00:00",
-  "headlines": [
-   "38 migrants found on Ro after boat carrying them sank"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-19T17:07:20+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZGVJanM0MzRFR3lYUnNoTmozTmt4NFY1TUxhS192UjAwN3ZLUlRZUmVZMnQxNVdveFNfc1QxZGtUZ2dkaTA0RGZ1M01jaHpkV0ExMWJiaEZpdjJ0cDJnLU5oM2NKbTY1MzBsSkRfZkJzWkI2T0ZnVGhULTNBZllUQTkwMmQ3dGlUallaZS10VXFHTFlTb3pjVV9KQ0VNbjFWaTlMeGEwUHUwRExLRGYwMnd4OGV2QQ?oc=5",
-   "published": "2026-12-19T07:10:28+00:00",
-   "title": "38 migrants found on Ro after boat carrying them sank"
-  },
-  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZGVJanM0MzRFR3lYUnNoTmozTmt4NFY1TUxhS192UjAwN3ZLUlRZUmVZMnQxNVdveFNfc1QxZGtUZ2dkaTA0RGZ1M01jaHpkV0ExMWJiaEZpdjJ0cDJnLU5oM2NKbTY1MzBsSkRfZkJzWkI2T0ZnVGhULTNBZllUQTkwMmQ3dGlUallaZS10VXFHTFlTb3pjVV9KQ0VNbjFWaTlMeGEwUHUwRExLRGYwMnd4OGV2QQ?oc=5",
-  "names": [],
-  "one_line": "Thirty-eight migrants were rescued after the boat carrying them sank off the coast of Rhodes.",
-  "recent": [
-   {
-    "published": "2026-12-19T07:10:28+00:00",
-    "source": "Δημοκρατική της Ρόδου",
-    "trade": false
-   }
-  ],
-  "score": 40,
-  "sources": [
-   "Δημοκρατική της Ρόδου"
-  ],
-  "title": "38 migrants found on Ro after boat carrying them sank",
-  "topic": "Migrants rescued after boat sinks off Rhodes",
-  "us": false
- },
  "richland-county-shooting": {
   "alerted": null,
   "big_sent": false,
@@ -17955,12 +17925,12 @@
   "yt": [
    {
     "channel": "Historic Travels",
-    "hours": 191,
+    "hours": 192,
     "id": "eAcQJQ-IhaM",
     "published": "2026-12-18T16:54:45+00:00",
     "ratio": 2.4,
     "title": "THEY GOT INSIDE BRITANNIC WRECK (complete series)",
-    "views": 85022
+    "views": 85074
    }
   ]
  },
@@ -20207,6 +20177,43 @@
   ],
   "title": "Tall Ship Niagara Completes $7M Refit, Gets New Captain",
   "topic": "Tall ship refit",
+  "us": true
+ },
+ "tallahassee-flood-rescue": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-26T17:13:21+00:00",
+  "brk_score": 25,
+  "first_seen": "2026-12-26T17:13:21+00:00",
+  "headlines": [
+   "TFD: Two rescued after car swept away by flooding in Tallahassee",
+   "Vehicle swept away by Ochlockonee River floodwaters prompts rescue response in Leon County"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-26T17:13:21+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOX09pSWxSV0QzOVZkUDRUMXd2TmJFR3NJRkVYOHhnTEEyUTBkZWgwMUc2MjA5d2lCU0F3NEd6b2wwX1hTaXlJVlFqUnB3bVZUaUhZUUZpQ204MTVfRTJpekZZRklOVk1oVjhmZ2pyRm13NDVBTDFhdndEbTFJZmJIOHp1dWZlTnh3NG5RNFpGUnc1UVk4bDk00gGrAUFVX3lxTE16aDFQQVR2ekdPTHVMZHBmZ25PdDViYnpiSEVJSjVRekZtenJ6b0t6X2lhSzZhdlVLNzVTWDNHMFB2QWxWQnN2Y1hnaTZNYjJTVko0MmduUmVfVC12VHdFalE2cVprRmFEWF9pQTZqa3ZDRHgzNk1HTW03VVFRZlB3OGRiVzhUSE1mbzFXVllDS0duNndMTWtOX09iMzBuaV9ESjhKd0s1T01JVQ?oc=5",
+   "published": "2026-12-26T15:09:00+00:00",
+   "title": "TFD: Two rescued after car swept away by flooding in Tallahassee"
+  },
+  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOX09pSWxSV0QzOVZkUDRUMXd2TmJFR3NJRkVYOHhnTEEyUTBkZWgwMUc2MjA5d2lCU0F3NEd6b2wwX1hTaXlJVlFqUnB3bVZUaUhZUUZpQ204MTVfRTJpekZZRklOVk1oVjhmZ2pyRm13NDVBTDFhdndEbTFJZmJIOHp1dWZlTnh3NG5RNFpGUnc1UVk4bDk00gGrAUFVX3lxTE16aDFQQVR2ekdPTHVMZHBmZ25PdDViYnpiSEVJSjVRekZtenJ6b0t6X2lhSzZhdlVLNzVTWDNHMFB2QWxWQnN2Y1hnaTZNYjJTVko0MmduUmVfVC12VHdFalE2cVprRmFEWF9pQTZqa3ZDRHgzNk1HTW03VVFRZlB3OGRiVzhUSE1mbzFXVllDS0duNndMTWtOX09iMzBuaV9ESjhKd0s1T01JVQ?oc=5",
+  "names": [],
+  "one_line": "Two people were rescued after their car was swept away by floodwaters in Tallahassee.",
+  "recent": [
+   {
+    "published": "2026-12-26T15:09:00+00:00",
+    "source": "WCTV",
+    "trade": false
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "WCTV",
+   "WTXL ABC 27 Tallahassee News"
+  ],
+  "title": "TFD: Two rescued after car swept away by flooding in Tallahassee",
+  "topic": "Tallahassee flood rescue",
   "us": true
  },
  "tamil-nadu-narcotics-arrests": {
@@ -23133,12 +23140,12 @@
   "yt": [
    {
     "channel": "Neu",
-    "hours": 95,
+    "hours": 97,
     "id": "AxQ_LYImTjA",
     "published": "2026-12-22T16:13:46+00:00",
     "ratio": 3.2,
     "title": "Why A Bank Is Buying Oil Tankers",
-    "views": 250193
+    "views": 252207
    }
   ]
  },
@@ -23164,12 +23171,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 50,
+    "hours": 51,
     "id": "hBquxlk9nYY",
     "published": "2026-12-24T13:59:57+00:00",
     "ratio": 2.3,
     "title": "Idiots in Boats Caught on Camera | Ep. 38 (Best of 2026)",
-    "views": 144108
+    "views": 144300
    }
   ]
  },
@@ -23195,12 +23202,12 @@
   "yt": [
    {
     "channel": "The Shiplife ",
-    "hours": 38,
+    "hours": 39,
     "id": "NWgTQuU64BA",
     "published": "2026-12-25T01:37:43+00:00",
     "ratio": 2.0,
     "title": "Reckless Cruise Passengers Don’t Care About Getting Banned ",
-    "views": 103226
+    "views": 104927
    }
   ]
  },
@@ -23247,12 +23254,12 @@
   "yt": [
    {
     "channel": "Embrace Today",
-    "hours": 64,
+    "hours": 65,
     "id": "tvkFqHl82LE",
     "published": "2026-12-23T23:33:34+00:00",
     "ratio": 1.6,
     "title": "What ACTUALLY Happens on a Cruise Ship on Christmas Day",
-    "views": 44525
+    "views": 44789
    }
   ]
  },
@@ -23300,12 +23307,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 146,
+    "hours": 147,
     "id": "47a6wDfNC_M",
     "published": "2026-12-20T14:00:06+00:00",
     "ratio": 1.2,
     "title": "Most Incredible Cruise Ship Videos Ever Captured in 2026, Ep 14",
-    "views": 72869
+    "views": 72914
    }
   ]
  },
@@ -23365,12 +23372,12 @@
   "yt": [
    {
     "channel": "Shaft Alley",
-    "hours": 162,
+    "hours": 163,
     "id": "reGApIzZ6fg",
     "published": "2026-12-19T22:00:10+00:00",
     "ratio": 3.2,
     "title": "John Wayne's Yacht Was a World War II Minesweeper — Is She Still Sailing?",
-    "views": 149556
+    "views": 149587
    }
   ]
  },
@@ -23396,12 +23403,12 @@
   "yt": [
    {
     "channel": "Neu",
-    "hours": 45,
+    "hours": 46,
     "id": "DosKZS2oYWA",
     "published": "2026-12-24T18:45:34+00:00",
     "ratio": 1.7,
     "title": "Why the World’s Biggest Shipping Company Is Buying Planes",
-    "views": 130235
+    "views": 133056
    }
   ]
  },
