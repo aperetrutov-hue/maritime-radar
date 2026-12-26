@@ -1,5 +1,5 @@
 {
- "ai_calls": 105,
+ "ai_calls": 112,
  "alerts": [],
  "blocked": [
   {
@@ -111,6 +111,11 @@
    "conf": 85,
    "reason": "US warship deployment toward Cuba, indicating military positioning.",
    "title": "Another US warship spotted sailing toward Cuba Thursday: ABC"
+  },
+  {
+   "conf": 90,
+   "reason": "Connected to US military presence and potential strike options near Cuba.",
+   "title": "US Warship With Helicopters Spotted Off Cuban Coast As Trump Keeps Strike Option Open In Latest Warning | Watch"
   }
  ],
  "items": [
@@ -582,9 +587,23 @@
    "story": "mangaluru-scooter-tanker-collision",
    "title": "Guwahati Ganeshguri Accident: Water Tanker Rams Two-Wheeler",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "phoenix-tanker-bicycle-collision",
+   "title": "Four killed as car rams into chemical tanker on Delhi-Mumbai Expressway in Rajasthan’s Dausa",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 60,
+   "story": "jindo-tanker-collision",
+   "title": "Ship Collision Off Jindo Spills 422 kL of Oil; Two People Booked",
+   "us": false
   }
  ],
- "morning_sent": false,
+ "morning_sent": true,
  "world_sent": [
   "malibu-pch-landslide",
   "washington-state-winter-storm-outages",

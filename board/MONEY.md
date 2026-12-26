@@ -1,4 +1,4 @@
-# News board — Sat 26 Dec 08:20 Vilnius
+# News board — Sat 26 Dec 08:49 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -9,3 +9,6 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **55** 🇺🇸 **Home Run Inn frozen pizza recall** — Over 55,000 pounds of frozen pizzas have been recalled after plastic pieces were found.
   - Angle: Over 55,000 Pounds of Home Run Inn Frozen Pizza Recalled Over Plastic Pieces · Show: product packaging photos
   - 3 outlets · first report 10 h ago · [news](https://news.google.com/rss/articles/CBMiowFBVV95cUxObnRhRGc5cmZvVUxIYjJha2RIWV9aR1lJTDFJQld4cVZGM29GVjNSckVQMVJUdVJmZ3p2S0VyMFJhU0hBYkhCQ25CSjh6bU01VTMtSXFKOWhCMFBOYTU5dmIydV9QdTBxZTdXUVppdkhVNlRjQjN6Wk9WNmdQYXRDa2NyTTlUYTV6MFZkdDF0WTVsUjlHZGhWeEczYWJGVnVTYjlj0gGoAUFVX3lxTFBZaWQyUU4xUVRjTUZBUm84VVZVRUQ2Yl90ajJUSmppQWsyV1A4czR3di0xR2VabWs1YWRIN2VNQ1hiQmd0NWVDVC1saFlhUFNuSXlfU2NRakptaFhPS3VRWlZwNGxDTFNsT0VUclQ2SHdHOXU0MnVRRkQzMEhuRk1JQkFiLW5fSS1oS1pBZ2tPdk9ZNTBVNUM0enVKXzd0X2FXRHBUcWF0Vw?oc=5)
+- **49** 🇺🇸 **mega millions winning numbers dec 25** — Mega Millions winning numbers were drawn for the $90 million jackpot on Friday, Dec. 25.
+  - Angle: Mega Millions Winning Numbers for Friday, Dec. 25: $90 Million Jackpot · Show: winning numbers graphic
+  - 17 outlets · first report 20 h ago · [news](https://news.google.com/rss/articles/CBMizgFBVV95cUxQcXFNS3Awb1JQTlRLWXpGa245VXhMTzd1SzY1bTJzVUF6bDgtWUNtT3NuTy1oVWp5TzJfeVVGZVRwTzdCenpYdGltRklBcmhPQnRhaDhoRUVLMGR1V2JmaHFON05LLVBRZ2FhLXRJU0RUMHpnX3RCdnZJU1dnRkVIak9TWUt6UXpZOTUxc2QxZEdXa3F2c1U4bjM1Y2JISElOMmVOQnZrdTAza0czMmoybVZoRFFDWmluOFdoY2V4RTFlVHM4NnVGbjEybTMyQQ?oc=5)

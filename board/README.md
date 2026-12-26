@@ -1,9 +1,10 @@
-# News board — Sat 26 Dec 08:20 Vilnius
+# News board — Sat 26 Dec 08:49 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 
 ## 🔁 FOLLOW-UPS (last 3 days) — 785 events watched for 12 months
+- **7** 🏗 **India coal mine blast kills 42** — arrest: Indian police have arrested ten people, including two more executives, over the deadly coal mine explosion that killed at least 42 workers. · [news](https://news.google.com/rss/articles/CBMinwFBVV95cUxPT01ZeU9LZWdyUEJCTnZldE56YUJnN0RKZzBsajRtUXpSVE1LSE5ZQnBPRlM4LWx0SmlPRWZ0djhBZ3N4Ry0xZDMtN09vSlNfeTlNUzRLLS1Kb3lyR0lLcHNyNlI3dUFpNFVxdlVUUDAzQ0VBSlczajU5QUxoZGtqbUJaU0hQSmhYQ29JT3RqQl9DQlowNXk2YUNDODRJZmM?oc=5)
 - **3** 🚗 **Iowa blizzard road closures** — other: Interstate 35 in Iowa has reopened following the severe winter blizzard. · [news](https://news.google.com/rss/articles/CBMif0FVX3lxTE41Y0dId1oyUXBuQkZnVTlzMVF6cGtCN1BZUFFGUXZhMF82Nk5lWFNtRWNpMlN0VWpSODdkMkF0RGdvOW54endONy1sU1IxVXBkQ0tkZ2MwcWFjZVdGMkowQmY0Q2hvcVlrZ3QzNzBEcjQ4Y3BFSFo0SmNNX3B1Z2M?oc=5)
 - **7** 🌪 **Christmas week winter storm travel disruption** — other: A powerful winter storm left thousands without power and severely disrupted Christmas travel across the United States with heavy rain, snow, and flooding. · [news](https://news.google.com/rss/articles/CBMirgFBVV95cUxPaEJfY2dzQzkyX3hkS3lqQy12TE9mcVI2TDJRSmtIMUY2M0pIdmJHZnFOYjNLbTBtNTVxNW1LVERCRjlxN1FEalQyTlVwWjh2bzJWbHI5NmkyMFdtTURzTWh2bUF0MDItUEhpaDItTFBfQUxueUZvUm00dnZDclFpcUZiUEZTMk95YjNlZGtrR19HZmtCS1FhVjBfLXZ6dlU3bTZ5b1lBZkN0SWxZYkHSAbMBQVVfeXFMTUZCa05UTGJ6QURCZnpERmxaMmhxTHAxbjRfcjFBU3ppM3ZRRGk2d3ZqTG1XZVZELW5SVDBhNWw1SDQ0d1lEVVd2ZUtTWURHdWxLVVJid2tyY0plLUd1R3ZYZ3FQVHg3U1FDOVVlMlA4S3VkMkV4N3BQVkhDemp2a1dUVkNfdUF4RlJOcWpveVFMcDF3aV9ha3RBM0tWMU1sQ0toX3JCeV9rZXNpQW1hdEtUeVU?oc=5)
 - **7** 🏗 **Chiquita Canyon Landfill state of emergency** — other: California Governor Gavin Newsom declared a state of emergency for the Chiquita Canyon Landfill in Los Angeles County due to worsening underground temperatures and toxic emissions. · [news](https://news.google.com/rss/articles/CBMiygFBVV95cUxNSFdVVU8tSDRTMmVpSHBqamRJMDNuN3pBc1lxLTJTTmtpXzdScl8tVWNrbUpaXzJXdnZtcFZJU2dIT2Z5X1VpR2U2aHdJVjUyOGJwcksyMzNQOXc5MXYtYThvdE5GOTBUdUlnUTVMSTZoYl81TzRjelQ3aXNId0dUT19jVzVFLURreF82UUFNSWczZzhrN2pvSDl2UDFnaUlIVFVRMlZTNUZDQ3pWdFZlOFBpSmtXWnFBSHdIY0NDUGt6NElNNVdjczVn?oc=5)
@@ -28,7 +29,6 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **8** ✈️ **United flight incapacitated pilot** — other: A flight attendant successfully assisted in landing a United Airlines flight after the co-pilot became incapacitated mid-air. · [news](https://news.google.com/rss/articles/CBMipwFBVV95cUxNSjdjeEh2eXFGNExUdl9rTHBKUlF0YlF2d011QWE4ajNQQUMtbU9lUGVrR1B3Qjc0X0tRQk5iZ3R0dk9FUjl5SXYyZVhfVkhocV9teldLZUtvdkFzLVQySHBuSlJxSnBpSDZOREN0YzFDcjVlaXNFNXpHRGhsNkVuTnVwQ0dvU1FBNTYtcjFDeWptZUgxVEJkemM5VVltYk42U3QwanJzd9IBrAFBVV95cUxOajFwcl8yQ0ZTdkhYdXloZUpTdlkzYVhFbkppZndjUTZSQVF3UURqV3NZMnF6OTMyUHBzZmxhbExFbkNvZHFKQVZ6a1lWUHhSa0tsMGxscDBpaDBOYU1QQzdPU25scDFRNzRTc0g1VnJuYjBlT1BmRERlVzFmQ3QtVi1FMlYxZ0VlblRnZnc0eVNWMjFHRHlFQWY1ZzdyLXJnVlNkY0FBRjJCa2M5?oc=5)
 - **6** 🏗 **Washington power outages** — other: Governor Ferguson has declared a state of emergency to accelerate power restoration efforts as a new storm approaches. · [news](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOVVVnY0U5UWVKZUwxMnlWUWo4V3g5RVZGV1Ftc1I1ZWpfeWxITDBsRnNxUXY4QVYtOTNLZUJQdDY2TmF1Y3BOME5pNXpGRmtYd2JDTlNBMzYybjRQWFlfWjQwS1dtU2NWRHJ4dDh5T3NOang0NDVFajNIUmxlaFY4N3RkMk50MXJnUmJTNzhhclNrYnZnRldRei0zREtfV0pmWndzU2M4OVYwTmNDclp5dDhWbXU0QXZXN3F4REVGOVlEQlVIOUJ1RHIyV2NwOUZxalpQMDBVNTNmNlVTNnFXd2NOMXBzZ3lOV1BWOdIBgAJBVV95cUxPWGdzMjE4WEpvblFNek5pREtFd1dacUItX2ZMQ0h4UWlscXBRUDhBZ0FhS0haMDJtMFVKb1p5eGN1eDZkaE5BV19HUXdldjBfbnBhMkQzNkdWaVZQNGpBT1Z6bEdiNTJXc1VLWEVJY1kzTzB1bDdnX3NYSVVIc2xLZ3dQRDZTazZOeU5nbk5UN1Nwcl84a1ZRMlQ2eGh3MGxIa0F2Zk5MVlU3eEQtTzBVR0lDZGdPc2RMd1kzbVFkejZGZU1yT0Vqd3A3ZERMUF9vbndYN1F2U1ZpMXFyTUpTNDNBal9zYkhYT29UVFhsWGhRWV9SZFZvMzN4RS1PZWty?oc=5)
 - **7** 🌋 **Peru Andes landslide disaster** — toll: The death toll from the landslide in the Peruvian Andes has been updated to 61 confirmed deaths with 60 people still missing. · [news](https://news.google.com/rss/articles/CBMipgFBVV95cUxQTGNqaEZRUU85ZFNuT3M5dV9oa1M0VG56aFJ3WHZEU3JuTXMtWVp1b3NZb3luRFFGbTBvMTFISTFscmQtYXNjdmJuendYb1gwSGNmeVFaZC1nTnZ3WkJUYm9Id0lCMEY1WWVtZnhBRFhWSnMxNmZpRFcyaE5CbHpOTVFCTzBCQS1sSnFKY2tFa18xWVdZMnBWa2pWYUVybXI5ZzNJNDZB?oc=5)
-- **6** 🌪 **US Christmas storm** — other: A warehouse in Texas collapsed due to gusty winds from the Christmas storm, resulting in multiple casualties. · [news](https://news.google.com/rss/articles/CBMiW0FVX3lxTFA4WUxvdkR5YWswc1k1MlFTcjdzdk83eWwxNG9pRmRKRlNBcUE4Q2pvZ3A2NFhOUlJsckFtc0JoT3pxYzg2bjgybmRSX251Mm5NRk11b1I0NnJsNmM?oc=5)
 
 ## 📅 COMING UP (expected next developments)
 - 2026-12-24 · 🏗 **Asansol coal mine explosion 50 dead** — Final recovery phase update
@@ -62,44 +62,44 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - 2026-12-24 · 🏗 **Sudan gold mine collapse 43 dead** — Recovery operations update
 - 2026-12-24 · 🏗 **Sunset Park Brooklyn sinkhole water main break** — Street reconstruction and utility repair update
 
-## 🌪 WEATHER (76) — [all](WEATHER.md)
+## 🌪 WEATHER (77) — [all](WEATHER.md)
 - **96** 🇺🇸 🎥 **US Christmas winter storm 2026** — Winter storms hit the US Christmas holiday, causing travel chaos, heavy snow, severe flooding, and widespread power outages.
   - Angle: Winter Storm Hits U.S. Christmas Holiday: Travel Chaos, Heavy Snow, Flooding, and Power Outages · Show: floodwaters and snowstorms · Next: Storm clearing and damage assessment
   - 22 outlets · first report 33 h ago · YT best: WHAS11 247K in 14.1h · [news](https://news.google.com/rss/articles/CBMiX0FVX3lxTE14cWFzOXMzblZmcUU5UmpWWm1EYlZfTGZqbDB4d0NLZ2tkMGh0cDlqLXFIV3RlUl80N2tHbm9UZmVXc3MwQ3NQRy1rbW5zS0JlYU1PQkJRMV84UVFTU0Zz?oc=5)
-- **94** 🇺🇸 🎥 **NYC Christmas Eve storm** — New York City shattered rainfall records on Christmas Eve, causing widespread flooding and power outages.
-  - Angle: NYC Shatters Rainfall Record: Christmas Eve Storm Floods Subway Stations · Show: flooded subway stations · Next: Damage assessment report
-  - 3 outlets · first report 29 h ago · YT best: Eyewitness News ABC7NY 494K in 17.8h · [news](https://news.google.com/rss/articles/CBMiigFBVV95cUxPRF9ZV3dTX05vRzZwRGYtVFVlY2hBSENSZ0NPZmgxbDZPRzFuVXBPTzRLVVh0SFRxZHg3Q2ZxV2Q0enRpXzBHRVB3U1drRkd0QjVYNEMtaFZyMDBwclotbTc0NU1TRGE2cldlOWNGUnNrS29CaU5DN2Q3cjdpRElpaktUYjZQWHc4VWc?oc=5)
-- **94** 🇺🇸 🎥 **NYC Christmas storm** — A Christmas Eve storm caused widespread flooding and downed hundreds of trees across New York City.
-  - Angle: Christmas Eve storm downs hundreds of trees across New York City · Show: flooded subway, downed trees
-  - 5 outlets · first report 29 h ago · YT best: Eyewitness News ABC7NY 564K in 20.7h · [news](https://youtu.be/B8h-rcCN4L8)
 - **94** 🇺🇸 🎥 **US Christmas storm 2026** — A powerful Christmas storm caused widespread power outages and flooding across the U.S.
   - Angle: Christmas Storm Chaos: Thousands Without Power and Flooding Across the U.S. · Show: flooding and storm damage · Next: damage assessment report
   - 32 outlets · first report 33 h ago · YT best: WHAS11 243K in 7.1h · [news](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUGVvZEo4X3VWSExmVXFGWWZPMDJlNWZybW04OTMwSEQzSW4tUVNhb1plV25USzVvRFpfYmUwZGNMSXEwWndVUEZSWWNtUGcyMWFyR3VpRVhWQWhWRFN3ZkhrYmZYZ1VWTnl3QVVUTlJlVlhPdmZGTzZSNkFpbTNucXRDX25HQURvWUJLN2ZvTXVoV2dUNmVwNnBHbWFwd0lQR3o1QkZQY016VXN4XzNKNzBfYjNhZWNKQkVN0gHAAUFVX3lxTE9qZUI5M2RhSExOWmplaEJ4TDY2LVV2YnJtakNFWWh0ZDNDbHJaNWpCbWhBWWQ2eEF4bnZyRDh6YUc4WHFndVZ6aEVVR3hTTWVhWkVRdmpMc3ptWHJrS193SkR1MEM5UE5uSnJ2U3hEc0JiUEtQT0VTTEtYZzNIbDFaeGNOX3hQekNRbXlyd2xfYUlDZlAwZE9lb2NZSi00M0p3ZHpVSVdlZ0tqZFRhbG1WMTZNd0pYUENKVFFyWDlNbg?oc=5)
 - **90** 🇺🇸 🎥 **Christmas winter storm** — A winter storm brought flooding, power outages, and travel disruptions across the US Northeast on Christmas.
   - Angle: Christmas Storm Causes Widespread Flooding and Travel Chaos · Show: storm footage
   - 8 outlets · first report 34 h ago · YT best: Eyewitness News ABC7NY 372K in 14.9h · [news](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQM09meWhnZnNmN1JPOXlGN21QUUtTMjV5Y0RTQ19QYVE3SEJBVF9ORnllZ1ZrRWR0QnpiUXV1WWozQTh5YVNCT0xmREd4VXN2RFZtRTlDTEJkUU1RVDNMQjkyTEJBWm5lQU5Lb1E3ZkNiUEtYNUh3WmNTMV9IR0RWU20xaHFOSkJRcDV3aWNMMDBUckk3T3djOXduMG1oTWhJVjFLa1N0R3R1OUw1cFZFNzJteGwyNEY5MS1BR19POHFSUWkzZDhWdGpLMVZETm5MLVdTRTZ2czhuUdIB3wFBVV95cUxOS0RpVE5vNVNaaEgxWEhZcUp6WEl1YnhCVkRMc2ZNU0oycUstRnFFb05Kb0dlYnVYeGRBaEU2UXZ3NENTaFhpNk1HR29Zc1FYZlptbGwxcldPdzQweDM1SGtBdU9oLVBtd25jWklkNVc4U1NVOGlpLUxsLWdhRXRhaWZseDJ1R29kcnIzcW45ZnItSDdtNGVnTkpsX0ZLWjBKb1ZEbkZnT1RZa3pSTU1OM3VjYXFyOGZpREFBcXJjM2MzY1ozLVB6dFJrQ2wwLWlBSHpLZFBSbFl2SndHQnNv?oc=5)
+- **90** 🇺🇸 🎥 **NYC Christmas Eve rainfall record** — New York City shattered rainfall records on Christmas Eve, flooding subway stations and downing hundreds of trees across the city.
+  - Angle: NYC Shatters Rainfall Record as Wettest Christmas Eve Ever Floods Subway Stations · Show: flooded subway and streets · Next: Northeast nor'easter development
+  - 5 outlets · first report 32 h ago · YT best: Eyewitness News ABC7NY 688K in 28.2h · [news](https://news.google.com/rss/articles/CBMieEFVX3lxTFBWbU1WbURVSmdidkR4VEJBTWVfYVpkX3FySVJtNVRkemd2YzM5LUZMWllkc19CRzRkMl9qRmxraVlTRllIdUdveUFnamRYSDg2NGF5N1I0LV9mZ1Fzam1WZXVQVjBfQldOeVVDdjBFZERtVGtBYjZzNQ?oc=5)
+- **90** 🇺🇸 🎥 **NYC Christmas Eve storm** — A powerful Christmas Eve storm downed hundreds of trees and flooded subway stations across New York City.
+  - Angle: Christmas Eve storm downs hundreds of trees across New York City · Show: flooded station and down trees · Next: Weather recovery updates
+  - 3 outlets · first report 30 h ago · YT best: Eyewitness News ABC7NY 494K in 17.8h · [news](https://youtu.be/B8h-rcCN4L8)
 
 ## 🌋 DISASTER (47) — [all](DISASTER.md)
-- **88** 🇺🇸 🎥 📨 sent **Malibu PCH landslide** — A massive Christmas landslide shut down part of the Pacific Coast Highway near Malibu.
-  - Angle: Massive Christmas Landslide Shuts Down PCH in Malibu · Show: drone and road video · Next: PCH reopening assessment
-  - 54 outlets · first report 33 h ago · YT best: CBS LA 249K in 10h · [news](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeFYwLXlOcjQxYVZBR2YtZVBOSjc5bHZ4cmoweklkR3FPWFVQZXNXM0ZKdVEwdUo4Tk92WFhPYXp2NERBNGQzOEhiRUdzT0laNUtPNk1MVFJDbkNpbFJLeXN4MmtybXRUdU5oRVdQSXhhbUNpdU10UGVCNGZhTk5OajZZS2FfZmxROXZOM2kzcnNyUGhpRlV4VTN1ZHN0OEhFZkZuVUhBVF85QQ?oc=5)
+- **82** 🇺🇸 📹 **Chiquita Canyon Landfill state of emergency** — California Gov. Gavin Newsom declared a state of emergency at the Chiquita Canyon Landfill due to elevated underground temperatures.
+  - Angle: Newsom declares state of emergency at Chiquita Canyon Landfill · Show: landfill aerial footage · Next: State mitigation reports
+  - 24 outlets · first report 32 h ago · YT best: KTLA 5 276K in 9.8h · [news](https://news.google.com/rss/articles/CBMigAFBVV95cUxNYUF1S1hEVWIwZlM3UVhJcTBTdHJEd3N3X1E3RHpPXzFmYjZsLXBPTFBDSDh5X0d3ZjUzZ3NNU0VfQTVJOXNZY1owU1F6TUt2cnY0ZmNaQmN5enNjb0lpejdTQ3huMWFmRmdTUzNJRGgxRlJEWWQzNmVUZ1QtaXoxadIBhgFBVV95cUxPZW42YW5yR1h2SVRONExfdlV3cGo3VS1USTNBSE05LTBPQnFKVU5EUFR6NXdEMmtDcXpRU3dVeVk4SVRUV0tTUnJLeGgtWFl3aDNzSkZYenZoYlRMT1ZYMUQzS05GdGc2TWlTR01PTHgtdkFhZWFVSURoWXhfU1BZUUs4YS1oQQ?oc=5)
 - **76** 🇺🇸 📹 **Georgia flooding state of emergency Kemp** — Gov. Kemp declared a state of emergency after heavy storms and flooding hit southern Georgia counties.
   - Angle: Gov. Kemp Declares State of Emergency as Heavy Storms Flood Georgia Counties · Show: flooded Georgia roads · Next: Emergency flood update
   - 15 outlets · first report 34 h ago · YT best: FOX Weather 247K in 7.2h · [news](https://news.google.com/rss/articles/CBMipAFBVV95cUxNQnk4MzhRZTJMdlZNSTFodTZVYk9KaERLbENxV2FYOFRtekFIMl85TWt2REpTSVJRdWdEbnNjN2ZiSl9abXpWdnEwTVRCQlFMWHBjVEIwa2hQZzQ5Zmw3M1RXQk0yNFJMcTRFSFk2MVJUb2c1VDl5Zmhoci1PT2RwaF9xeFlNNjNWbUtYZGxhY2plU08ySEg3UkIwQWN1VEhoRFVydg?oc=5)
 - **74** 🇺🇸 🎥 **Peru landslide and Malibu PCH mudslide** — The death toll from a devastating landslide in southern Peru climbed to 64 while a separate Christmas landslide closed the PCH near Malibu.
   - Angle: Death toll from southern Peru landslide climbs to 64 as PCH closes in Malibu · Show: aerial footage of massive landslide over highway · Next: Rescue operation status update
-  - 36 outlets · first report 34 h ago · [news](https://news.google.com/rss/articles/CBMif0FVX3lxTE53R21SNEVYTU8wbm01UzZ4TkM4eXl4RGQ0U3ZHYkhCV0xPSjA0YllhMXBRbmZaX0xBRmNSMGl2MGNtaVJjaG1TU3Y2akJISmV1dWViV2hnN2t5MWh1TUV2NUExOUpDbDNJRTZrNVFqQTJKZktEaXRMci1EcVRYM0E?oc=5)
+  - 36 outlets · first report 35 h ago · [news](https://news.google.com/rss/articles/CBMif0FVX3lxTE53R21SNEVYTU8wbm01UzZ4TkM4eXl4RGQ0U3ZHYkhCV0xPSjA0YllhMXBRbmZaX0xBRmNSMGl2MGNtaVJjaG1TU3Y2akJISmV1dWViV2hnN2t5MWh1TUV2NUExOUpDbDNJRTZrNVFqQTJKZktEaXRMci1EcVRYM0E?oc=5)
 - **70** 📹 **Hokkaido 7.4 earthquake** — A powerful 7.4 magnitude earthquake struck off the coast of Hokkaido, Japan, triggering megaquake fears.
   - Angle: Japan Earthquake: Megaquake Fears Intensify After 7.4 Tremor · Show: aftermath footage · Next: tsunami advisory updates
-  - 0 outlets · first report 35 h ago · YT best: WION 98K in 5.5h · [news](https://youtu.be/QjpEzU2p1As)
+  - 0 outlets · first report 36 h ago · YT best: WION 98K in 5.5h · [news](https://youtu.be/QjpEzU2p1As)
 - **70** 🎥 **Peru landslide disaster Puno** — The death toll from a massive landslide in Peru's southern Puno region climbed to 64 as over 10,000 remain isolated.
   - Angle: Death Toll From Landslide in Southern Peru Climbs to 64 · Show: aerial footage of mudslide devastation · Next: Emergency response update
-  - 19 outlets · first report 35 h ago · [news](https://news.google.com/rss/articles/CBMif0FVX3lxTE53R21SNEVYTU8wbm01UzZ4TkM4eXl4RGQ0U3ZHYkhCV0xPSjA0YllhMXBRbmZaX0xBRmNSMGl2MGNtaVJjaG1TU3Y2akJISmV1dWViV2hnN2t5MWh1TUV2NUExOUpDbDNJRTZrNVFqQTJKZktEaXRMci1EcVRYM0E?oc=5)
+  - 19 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMif0FVX3lxTE53R21SNEVYTU8wbm01UzZ4TkM4eXl4RGQ0U3ZHYkhCV0xPSjA0YllhMXBRbmZaX0xBRmNSMGl2MGNtaVJjaG1TU3Y2akJISmV1dWViV2hnN2t5MWh1TUV2NUExOUpDbDNJRTZrNVFqQTJKZktEaXRMci1EcVRYM0E?oc=5)
 
-## ✈️ FLIGHT (66) — [all](FLIGHT.md)
+## ✈️ FLIGHT (68) — [all](FLIGHT.md)
 - **96** 🇺🇸 🎥 **Christmas Eve travel chaos** — Winter storms and FAA ground stops caused widespread travel chaos across the US on Christmas Eve.
   - Angle: FAA ground stops and winter storms cause Christmas Eve travel nightmare · Show: airport crowds · Next: storm damage assessment
-  - 2 outlets · first report 36 h ago · YT best: Global Weather Network 396K in 8.2h · [news](https://news.google.com/rss/articles/CBMijwFBVV95cUxOUDdMSXhqc2p6b2pDTnBjMmY5bFFWQ1UybGFZR3BodDRTX0xianFYSnJmemFFWEpnUXlPUFR4azhNQWVfeUl1TF94SnltcFJ6YWs3ZmZibS1qQXc3SlNDZHdaV1FSbjZieGxXeFNHTGtmMDFTYkVEX2NpT3dPWURkaHNMdXZySC1keFZSUWtCQQ?oc=5)
+  - 2 outlets · first report 37 h ago · YT best: Global Weather Network 396K in 8.2h · [news](https://news.google.com/rss/articles/CBMijwFBVV95cUxOUDdMSXhqc2p6b2pDTnBjMmY5bFFWQ1UybGFZR3BodDRTX0xianFYSnJmemFFWEpnUXlPUFR4azhNQWVfeUl1TF94SnltcFJ6YWs3ZmZibS1qQXc3SlNDZHdaV1FSbjZieGxXeFNHTGtmMDFTYkVEX2NpT3dPWURkaHNMdXZySC1keFZSUWtCQQ?oc=5)
 - **90** 🇺🇸 🎥 **Delta plane MSP taxiway incident** — A Delta flight slid off an icy taxiway at Minneapolis-St. Paul International Airport with 196 aboard.
   - Angle: Delta Plane Goes Off Taxiway at MSP Airport Amid Heavy Snow · Show: aircraft in snow · Next: FAA preliminary incident report
   - 2 outlets · first report 36 h ago · YT best: WCCO 98K in 22.7h · [news](https://youtu.be/83hj1sWgpnk)
@@ -108,15 +108,18 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 2 outlets · first report 29 h ago · YT best: WHAS11 216K in 6.1h · [news](https://news.google.com/rss/articles/CBMi9AFBVV95cUxNUGk0YTJuZGhGY2ZVLVZkams3Rk5BWm9KSC1ESE1YRVZObmItS2loVlQ0SDNlZnRmVGZjNTNOS2ZtYkRNR1owb2NtdUJ0R0kwbndqeENxeVRTeF8tQ3VKOUFZVVQ5WWpDNndiRmJRM1hqQktfZFJWNlFFNkZaMlE2RjFNTFdUaHdha2lEdklfd2txVEIxLW4ySlNOek1sb3RBcE9hOUhjR2tOTU16RHJtMU9pa1BLNDMwUkRPalc2d0U4b0JsSXVtQUozQjRMTWpJc1ZVX01HNzlWaVRuTjljQ3d2X2NrNFFOMFFNa3ZwNFBsakVn0gH6AUFVX3lxTE4yejNqYXVRRVFHSmt0TmNzVmNNRUsxZXhWa1FDTkJzQjhWUGFRY1kxR0ZEVFNoVDN2SllnZmk5cFF1bXdWaEpyb0lwOWlTVHNMMjhEbkJzQmZFUzV5QUN6ckVsLTBXX1dPU0FCYm1ETlFIc2hUbEZPTlloSWluYzFOREdVNDY3ZnJjc3JTY0xVM0F0THVYQUI3RWp3S2ZEbGloQllRNnEwbWNFQ0VkUnVnNzVER0JDem41WDQ4RzMwWXB5dy1uSjJBYzZvU20xaU9ZQXN4RmlMM213VzE0aUZfa0NlOXRhVXhMbG1ud3ZMSHg1bXNoaWJjbnc?oc=5)
 - **84** 🇺🇸 🎥 **Delta flight MSP taxiway slide** — A Delta A321neo with 196 people on board slid off an icy taxiway at Minneapolis-St. Paul Airport.
   - Angle: Delta A321neo carrying 196 people slides off icy taxiway at Minneapolis on Christmas Eve · Show: plane in snow · Next: NTSB report
-  - 18 outlets · first report 35 h ago · YT best: WSB-TV 31K in 1h · [news](https://news.google.com/rss/articles/CBMijgFBVV95cUxOb29aUExVMDBGS25RUVIzTF90cFdfaGlaTXNzVFpyU2s3RWllLXNQT3dfQm12aXBDb0Joa0FoYWxfNlhQZFpLa1U2cGlxMDB2eWpUREYteXdpcWo0UkRscC1oeHBVUWdpZ2p1UXRlZWQzMDJMTXNpeTZabGtNZnJfSVNhakVpcWZlZW5kT3p3?oc=5)
+  - 18 outlets · first report 36 h ago · YT best: WSB-TV 31K in 1h · [news](https://news.google.com/rss/articles/CBMijgFBVV95cUxOb29aUExVMDBGS25RUVIzTF90cFdfaGlaTXNzVFpyU2s3RWllLXNQT3dfQm12aXBDb0Joa0FoYWxfNlhQZFpLa1U2cGlxMDB2eWpUREYteXdpcWo0UkRscC1oeHBVUWdpZ2p1UXRlZWQzMDJMTXNpeTZabGtNZnJfSVNhakVpcWZlZW5kT3p3?oc=5)
 - **84** 🇺🇸 🎥 **Delta plane taxiway slide** — A Delta flight slid off a taxiway at Minneapolis-St. Paul International Airport during a Christmas Eve snowstorm.
   - Angle: Delta plane slides off snowy taxiway at MSP Airport · Show: plane on snow · Next: NTSB preliminary report
-  - 9 outlets · first report 34 h ago · YT best: WSB-TV 36K in 1.5h · [news](https://news.google.com/rss/articles/CBMikgFBVV95cUxPcXl3YVU0TURsdlE5RWZXRmExWG9weFJCNXhpbnpYd29ZaEZpV1FUa1dVdWxuU0daVFJwdXY4YTVBRTFlOVhuNlUwVW9jdkZVVDJlLUxGaG1ZSS10NVE3UUJqTUlLcUxfMkdMVHE4VWFsZkotVlEtNHlWNXVjMzFzTld4WUsyQnpBbENNTEpyZHJRQQ?oc=5)
+  - 9 outlets · first report 35 h ago · YT best: WSB-TV 36K in 1.5h · [news](https://news.google.com/rss/articles/CBMikgFBVV95cUxPcXl3YVU0TURsdlE5RWZXRmExWG9weFJCNXhpbnpYd29ZaEZpV1FUa1dVdWxuU0daVFJwdXY4YTVBRTFlOVhuNlUwVW9jdkZVVDJlLUxGaG1ZSS10NVE3UUJqTUlLcUxfMkdMVHE4VWFsZkotVlEtNHlWNXVjMzFzTld4WUsyQnpBbENNTEpyZHJRQQ?oc=5)
 
-## 🚗 ROAD (33) — [all](ROAD.md)
+## 🚗 ROAD (35) — [all](ROAD.md)
 - **88** 🇺🇸 🎥 **Semi truck police chase** — A semi-truck led police on a dramatic Christmas Eve chase.
   - Angle: CRAZY Semi Truck Chase! A True Life Smokey And The Bandit 2026 Christmas Eve Police Chase! · Show: dashcam chase · Next: suspect court hearing
   - 0 outlets · first report 28 h ago · YT best: Maximus Aviation 401K in 27.9h · [news](https://youtu.be/_IWFxN2aLiA)
+- **88** 🇺🇸 🎥 📨 sent **Pacific Coast Highway Malibu landslide closure** — A massive landslide forced an emergency full closure of the Pacific Coast Highway in Malibu near the Ventura County line on Christmas Day.
+  - Angle: Landslide Shuts Down Pacific Coast Highway Near Malibu on Christmas Day · Show: aerial view of landslide · Next: Caltrans clearing update
+  - 54 outlets · first report 34 h ago · YT best: CBS LA 249K in 10h · [news](https://news.google.com/rss/articles/CBMiigFBVV95cUxQb2p6emxzR0tEd1BDaFZGVl9TNEZKQTlEWU1malhVTDZ6STJocU9YeUt1YzdkWV8wdzVMQkNMaFdLWk5GcjVibkhpUUJudFRrbmZhaUw1b3ZJRVFGTFNpMzhxMU1ZR1J5dEFZSTlrTjJTRnBoZ0N4LUtoTnE5VWpRcl91NUtjU29YUEE?oc=5)
 - **88** 🇺🇸 🎥 📨 sent **Pacific Coast Highway landslide** — A massive landslide has forced the emergency closure of the Pacific Coast Highway near Malibu, California.
   - Angle: Massive Landslide Shuts Down PCH in Malibu · Show: aerial landslide footage · Next: highway reopening
   - 29 outlets · first report 16 h ago · YT best: CBS LA 213K in 6.6h · [news](https://news.google.com/rss/articles/CBMiZkFVX3lxTE16aUtKZGFHUDFjR1FKUzhHTGFJdHBlZll0azdpb0I5UVJnY3ptc0owU3l0aW1zNEZKcEZHU2FXR1NtbzgtMV9MNGJLUjVmWHB5eWhQUW0weXBTdWpQNl94LTBBeXJQQdIBa0FVX3lxTE1Rbll1ekRUNU8zSE5PTlNBcFNocXVMd0dBcFhkb01VZFQzY0F6dnNTby1oRktZNVNkam8wc0V2a1BNOERId0ZCbFNGdkhvNUtPNlpiTnpSZ0M3TEh2UVhWRHNDV2lWeklneW9z?oc=5)
@@ -126,14 +129,11 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **88** 🇺🇸 🎥 **Semi truck police chase** — Driver leads police on a dramatic semi-truck chase on Christmas Eve.
   - Angle: CRAZY Semi Truck Chase! A True Life Smokey And The Bandit Christmas Eve Police Chase! · Show: police pursuit footage · Next: Court arraignment
   - 0 outlets · first report 28 h ago · YT best: Maximus Aviation 379K in 26h · [news](https://youtu.be/_IWFxN2aLiA)
-- **72** 🇺🇸 🎥 **Malibu PCH landslide** — A massive landslide prompted an emergency closure of the Pacific Coast Highway near Malibu on Christmas Day.
-  - Angle: Massive Landslide Shuts Down Pacific Coast Highway Near Malibu · Show: blocked highway aerials · Next: highway reopening assessment
-  - 34 outlets · first report 16 h ago · [news](https://news.google.com/rss/articles/CBMiZkFVX3lxTE16aUtKZGFHUDFjR1FKUzhHTGFJdHBlZll0azdpb0I5UVJnY3ptc0owU3l0aW1zNEZKcEZHU2FXR1NtbzgtMV9MNGJLUjVmWHB5eWhQUW0weXBTdWpQNl94LTBBeXJQQdIBa0FVX3lxTE1Rbll1ekRUNU8zSE5PTlNBcFNocXVMd0dBcFhkb01VZFQzY0F6dnNTby1oRktZNVNkam8wc0V2a1BNOERId0ZCbFNGdkhvNUtPNlpiTnpSZ0M3TEh2UVhWRHNDV2lWeklneW9z?oc=5)
 
 ## 🚆 RAIL (17) — [all](RAIL.md)
 - **57** 🎥 **Lagos train and BRT bus collision** — A train rammed into an empty BRT bus at the Ilupeju Bypass railway crossing in Lagos on Christmas morning, with the driver fleeing the scene.
   - Angle: Train rams into empty BRT bus at Lagos Ilupeju Bypass crossing on Christmas morning · Show: train crashed into BRT bus · Next: Police driver arrest report
-  - 6 outlets · first report 22 h ago · [news](https://news.google.com/rss/articles/CBMiqAFBVV95cUxORFZ0ZXBsNzRZMElNSGM1cmQ2d0FjdXhUZDF5TGlkZFdKZU5aMXhMd0ZIZ29vclRyd0ZLZ1p1ZWQtS3F2cjA5enNYa283T2ktSXBmUXVTa0UyNkttLVJSSFZMdkRyQU9Jdkx3Zi0yQWFzRmRNV0tIRy12X1hmc2d4NzZ3b0puYUE3dEpUd0lMUXJaZjdzV3dNRFJmV1l1clJJT0MzanpXSTI?oc=5)
+  - 6 outlets · first report 23 h ago · [news](https://news.google.com/rss/articles/CBMiqAFBVV95cUxORFZ0ZXBsNzRZMElNSGM1cmQ2d0FjdXhUZDF5TGlkZFdKZU5aMXhMd0ZIZ29vclRyd0ZLZ1p1ZWQtS3F2cjA5enNYa283T2ktSXBmUXVTa0UyNkttLVJSSFZMdkRyQU9Jdkx3Zi0yQWFzRmRNV0tIRy12X1hmc2d4NzZ3b0puYUE3dEpUd0lMUXJaZjdzV3dNRFJmV1l1clJJT0MzanpXSTI?oc=5)
 - **56** 🇺🇸 📹 **Brightline train crash** — A fatal collision occurred between a Brightline train and a pedestrian in Fort Pierce on Christmas Eve.
   - Angle: Investigation Underway After Fatal Brightline Crash · Show: scene footage · Next: investigation report
   - 3 outlets · first report 34 h ago · [news](https://news.google.com/rss/articles/CBMihAJBVV95cUxQX0pfNDE4bmw0YlZRYmhyOVBvaHQxRzZQMndiaGk2QjV2aTl6ZkkwYmVCSlNPdnFFQkhBQVlIM2U4WTVldjVfLWVQME1tZUlob2x3ZzNnQ2VlbGpPeWptbE9vWGhiRHdFa0Y2VzBaWXJDWEtrSnJsYnhSM0ZzU281dnAyd1E0YmpITlp4dzhGdkxmWmdUZ3FydXctR1otbVJpMHhKVzQ5Y2xvVS04b2MxLVZlQW1MWjAtbXk0NWpxMGJOcElaNDFZeHNtWFBWV19NR2poOXNsRThybHpZMU9Eb2VfYlhjV2hWY0JRN183QTVUV3g2OUJNQUpnZTl4TkpwQ29VWA?oc=5)
@@ -142,18 +142,18 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 4 outlets · first report 8 h ago · [news](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNVmhNQTRrM21mTVNhTFhfSF85ZmozNE5ILXhRQ1B0UzZ5T3dlNVhwazVzcDdFNTgyZmpydVNpU25xUjRWX0c2bzNsOE1sUFJuSm91VGQ4ZWJKSUFJNk5QX193cWJJNl9kWlB3eDBEVzNudHlGUWRaRXNMckp4VVlmTUhDLUhOenZVNi1iTm9LSDEySmZqdWtYdWtfUFYzZTNTTWZJRVpkVUlTNFg4cHZvbjFtcHhBRzJhSnBGMmIzSnpUR2NRMFZldjk3SVRCSHdlWXZEQzlpWnNPN1ZIZEF3SWZQY0RzWUFM?oc=5)
 - **51** 🎥 **Lagos train-bus collision** — A train collided with an empty BRT bus at the Ilupeju Bypass in Lagos on Christmas morning.
   - Angle: Train Rams Into BRT Bus at Lagos Crossing on Christmas Morning · Show: crash scene photos
-  - 8 outlets · first report 22 h ago · [news](https://news.google.com/rss/articles/CBMiqAFBVV95cUxORFZ0ZXBsNzRZMElNSGM1cmQ2d0FjdXhUZDF5TGlkZFdKZU5aMXhMd0ZIZ29vclRyd0ZLZ1p1ZWQtS3F2cjA5enNYa283T2ktSXBmUXVTa0UyNkttLVJSSFZMdkRyQU9Jdkx3Zi0yQWFzRmRNV0tIRy12X1hmc2d4NzZ3b0puYUE3dEpUd0lMUXJaZjdzV3dNRFJmV1l1clJJT0MzanpXSTI?oc=5)
+  - 8 outlets · first report 23 h ago · [news](https://news.google.com/rss/articles/CBMiqAFBVV95cUxORFZ0ZXBsNzRZMElNSGM1cmQ2d0FjdXhUZDF5TGlkZFdKZU5aMXhMd0ZIZ29vclRyd0ZLZ1p1ZWQtS3F2cjA5enNYa283T2ktSXBmUXVTa0UyNkttLVJSSFZMdkRyQU9Jdkx3Zi0yQWFzRmRNV0tIRy12X1hmc2d4NzZ3b0puYUE3dEpUd0lMUXJaZjdzV3dNRFJmV1l1clJJT0MzanpXSTI?oc=5)
 - **51** 🎥 **Lagos train-bus collision** — A train collided with an empty BRT bus at the Ilupeju Bypass in Lagos on Christmas morning; no casualties have been confirmed.
   - Angle: Train Rams Into BRT Bus at Lagos Crossing on Christmas Morning · Show: wreckage photos · Next: Official accident report
-  - 7 outlets · first report 22 h ago · [news](https://news.google.com/rss/articles/CBMiqAFBVV95cUxORFZ0ZXBsNzRZMElNSGM1cmQ2d0FjdXhUZDF5TGlkZFdKZU5aMXhMd0ZIZ29vclRyd0ZLZ1p1ZWQtS3F2cjA5enNYa283T2ktSXBmUXVTa0UyNkttLVJSSFZMdkRyQU9Jdkx3Zi0yQWFzRmRNV0tIRy12X1hmc2d4NzZ3b0puYUE3dEpUd0lMUXJaZjdzV3dNRFJmV1l1clJJT0MzanpXSTI?oc=5)
+  - 7 outlets · first report 23 h ago · [news](https://news.google.com/rss/articles/CBMiqAFBVV95cUxORFZ0ZXBsNzRZMElNSGM1cmQ2d0FjdXhUZDF5TGlkZFdKZU5aMXhMd0ZIZ29vclRyd0ZLZ1p1ZWQtS3F2cjA5enNYa283T2ktSXBmUXVTa0UyNkttLVJSSFZMdkRyQU9Jdkx3Zi0yQWFzRmRNV0tIRy12X1hmc2d4NzZ3b0puYUE3dEpUd0lMUXJaZjdzV3dNRFJmV1l1clJJT0MzanpXSTI?oc=5)
 
-## ⚓ BOAT (23) — [all](BOAT.md)
-- **70** 🎥 **South Korea tanker collision oil spill** — A ship collision off South Korea's southwestern coast spilled 422,000 liters of oil, sparking a major cleanup response.
-  - Angle: Ship Collision Spills 422,000 Liters of Oil Off South Korea's Coast · Show: oil spill aerial footage · Next: Cleanup and salvage operations
-  - 36 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMifEFVX3lxTE1RUkVYa05Fcjd4Ym1GUXJsZ24tcGFwbVNoUU9xMXdaMTAydVh0bmVpc2w3TnVNS2Nhc3ItdUdFSkxUVHNEZWRzVHg4MVRJVHp2SE1hTWd4QlpITWs4NGdBR1hsSHVjT1FWdmwwUmtCUWFZMTFOdmJwc1djYUw?oc=5)
+## ⚓ BOAT (25) — [all](BOAT.md)
+- **66** 🎥 **South Korea tanker collision oil spill** — A ship collision off South Korea's southwestern coast spilled 422,000 liters of oil in rough seas.
+  - Angle: Ship collision off South Korea spills 422,000 liters of oil · Show: oil spill aerials · Next: Cleanup progress reports
+  - 36 outlets · first report 30 h ago · [news](https://news.google.com/rss/articles/CBMifEFVX3lxTE1RUkVYa05Fcjd4Ym1GUXJsZ24tcGFwbVNoUU9xMXdaMTAydVh0bmVpc2w3TnVNS2Nhc3ItdUdFSkxUVHNEZWRzVHg4MVRJVHp2SE1hTWd4QlpITWs4NGdBR1hsSHVjT1FWdmwwUmtCUWFZMTFOdmJwc1djYUw?oc=5)
 - **66** 🇺🇸 📹 **Tampa Bay missing jet skier search** — The U.S. Coast Guard launched a search operation in Tampa Bay waters for a missing 37-year-old jet skier from Manatee County.
   - Angle: Coast Guard scours Tampa Bay for missing 37-year-old Manatee County jet skier · Show: Coast Guard helicopter search · Next: Coast Guard search update
-  - 2 outlets · first report 18 h ago · [news](https://news.google.com/rss/articles/CBMinwFBVV95cUxPanZ2WFJjVWJJekZ5bV96cmFQNXdNOEZQWnhxcTFnSjl0NzRrY05WODRFUm1DUGx5Rm5nWDFsZFZoWHpZWWNpYkpvejloeEZOaVZ3M2l0RlZZRHROZ1NfQ0wwUFhSYjF2cURva3d4c0pYWk4ycllmWllreG1hSkVDOENHMGI5ZzN0UHdETzJ3MzZiU2Vna3lYSkhtb1hPRW8?oc=5)
+  - 2 outlets · first report 19 h ago · [news](https://news.google.com/rss/articles/CBMinwFBVV95cUxPanZ2WFJjVWJJekZ5bV96cmFQNXdNOEZQWnhxcTFnSjl0NzRrY05WODRFUm1DUGx5Rm5nWDFsZFZoWHpZWWNpYkpvejloeEZOaVZ3M2l0RlZZRHROZ1NfQ0wwUFhSYjF2cURva3d4c0pYWk4ycllmWllreG1hSkVDOENHMGI5ZzN0UHdETzJ3MzZiU2Vna3lYSkhtb1hPRW8?oc=5)
 - **64** 🇺🇸 📹 **Christmas Eve boating accident** — Three young children were found dead and two men are missing following a boating accident on Christmas Eve.
   - Angle: Tragedy on Christmas Eve: 3 Children Found Dead in Boating Accident · Show: rescue scene · Next: official investigation results
   - 3 outlets · first report 44 h ago · YT best: NEO MAG 282 in 27.7h · [news](https://news.google.com/rss/articles/CBMikwFBVV95cUxQcjlobUlpWlVjdHF4X0phZGRKWkZoSkZkZjdseVl5UzdmZ1FvemQwOHlJajZYLUtBNTNrNUJETXFnMkpXamdTWTBMOGx0b0w0aWs1NEdzek5zb0ltVUQ0cmNIcXJyVU5kVF9FWlQ5SkM1R0s4cmVWd1hwdW5oLWxBZ280TzRLcmxlcHNXQlozMF9LZVk?oc=5)
@@ -167,19 +167,19 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 ## 🏗 ENG (85) — [all](ENG.md)
 - **88** 🇺🇸 🎥 **NYC Con Ed power plant explosion** — A Con Edison power plant in Queens, New York, erupted in fire following a massive explosion on Christmas Day.
   - Angle: Explosion and Fire Strike Con Edison Power Plant in Queens · Show: smoke and fire · Next: official cause report
-  - 7 outlets · first report 22 h ago · YT best: Eyewitness News ABC7NY 117K in 15h · [news](https://globalincidenttracker.com/incident/nyc-con-ed-power-plant-erupts-in-fire-after-explosion-sends-massive-smoke-billowing-into-s-692172)
-- **82** 🇺🇸 📹 **Chiquita Canyon Landfill state of emergency** — Gavin Newsom declared a state of emergency over a toxic LA landfill eruption that drove families from their homes.
-  - Angle: Newsom Declares State of Emergency Over Toxic LA Landfill Eruption · Show: aerial landfill footage · Next: State mitigation response
-  - 24 outlets · first report 32 h ago · YT best: KTLA 5 276K in 9.8h · [news](https://news.google.com/rss/articles/CBMigAFBVV95cUxNYUF1S1hEVWIwZlM3UVhJcTBTdHJEd3N3X1E3RHpPXzFmYjZsLXBPTFBDSDh5X0d3ZjUzZ3NNU0VfQTVJOXNZY1owU1F6TUt2cnY0ZmNaQmN5enNjb0lpejdTQ3huMWFmRmdTUzNJRGgxRlJEWWQzNmVUZ1QtaXoxadIBhgFBVV95cUxPZW42YW5yR1h2SVRONExfdlV3cGo3VS1USTNBSE05LTBPQnFKVU5EUFR6NXdEMmtDcXpRU3dVeVk4SVRUV0tTUnJLeGgtWFl3aDNzSkZYenZoYlRMT1ZYMUQzS05GdGc2TWlTR01PTHgtdkFhZWFVSURoWXhfU1BZUUs4YS1oQQ?oc=5)
+  - 7 outlets · first report 23 h ago · YT best: Eyewitness News ABC7NY 117K in 15h · [news](https://globalincidenttracker.com/incident/nyc-con-ed-power-plant-erupts-in-fire-after-explosion-sends-massive-smoke-billowing-into-s-692172)
 - **78** 🇺🇸 🎥 **Albuquerque house explosion** — A house exploded in Albuquerque following a car crash.
   - Angle: House explodes following car crash in Albuquerque · Show: house explosion aftermath · Next: investigation report
-  - 0 outlets · first report 35 h ago · YT best: KOAT 157K in 31.3h · [news](https://youtu.be/A5al3_MACM0)
+  - 0 outlets · first report 36 h ago · YT best: KOAT 157K in 31.3h · [news](https://youtu.be/A5al3_MACM0)
 - **78** 🇺🇸 🎥 **Laredo warehouse collapse criminal investigation** — Three workers were killed and three injured in a warehouse collapse north of Laredo, prompting a criminal activity probe.
   - Angle: Three Dead in Laredo Warehouse Collapse as Investigators Probe Potential Criminal Activity · Show: collapsed warehouse ruins · Next: OSHA investigation report
-  - 15 outlets · first report 35 h ago · YT best: jeffostroff 63K in 13.9h · [news](https://news.google.com/rss/articles/CBMimwFBVV95cUxPYU50SURJMkNsVk1FSnp1bGlhRjd6dlVIOVVEeHo4SC1lVFBYeUlYTlA4N0hBd0NHZ09JeVJkTS1tTEk0STFHQVg4eDZlZjJUZ0xFSXhmci1EcUdycFdaSlFadnN2WF9LUVNVeHZRT2V4TnpReUEwVWdfY3lSWWgyd2RCWFZ4S2EwclFTSEVtNVNKNDNpRVRjZlFROA?oc=5)
+  - 15 outlets · first report 36 h ago · YT best: jeffostroff 63K in 13.9h · [news](https://news.google.com/rss/articles/CBMimwFBVV95cUxPYU50SURJMkNsVk1FSnp1bGlhRjd6dlVIOVVEeHo4SC1lVFBYeUlYTlA4N0hBd0NHZ09JeVJkTS1tTEk0STFHQVg4eDZlZjJUZ0xFSXhmci1EcUdycFdaSlFadnN2WF9LUVNVeHZRT2V4TnpReUEwVWdfY3lSWWgyd2RCWFZ4S2EwclFTSEVtNVNKNDNpRVRjZlFROA?oc=5)
 - **78** 🇺🇸 🎥 **NYC Con Edison plant explosion** — A massive explosion and fire struck a Con Edison power plant in Queens, New York, on Christmas Day.
   - Angle: Massive Explosion Rocks NYC Con Edison Power Plant on Christmas · Show: smoke and fire · Next: Official cause of explosion
-  - 7 outlets · first report 22 h ago · YT best: Empyria News 63 in 2.4h · [news](https://globalincidenttracker.com/incident/nyc-con-ed-power-plant-erupts-in-fire-after-explosion-sends-massive-smoke-billowing-into-s-692172)
+  - 7 outlets · first report 23 h ago · YT best: Empyria News 63 in 2.4h · [news](https://globalincidenttracker.com/incident/nyc-con-ed-power-plant-erupts-in-fire-after-explosion-sends-massive-smoke-billowing-into-s-692172)
+- **78** 🇺🇸 🎥 **Con Ed substation explosion Queens NYC** — An explosion and massive fire erupted at a Con Edison substation in Queens, sending a huge smoke plume into the sky.
+  - Angle: Massive overnight fire at Con Edison substation in Queens · Show: substation fire and smoke plume · Next: Cause investigation report
+  - 14 outlets · first report 23 h ago · YT best: Eyewitness News ABC7NY 60K in 15.6h · [news](https://news.google.com/rss/articles/CBMinwFBVV95cUxPcFl1OHAzTHVUY0RLTkEzQnRqZ0lkb3gybHBQMDlCMl9jM1ZZVmI0aV9QWXlpTExwMEpVSFBLb21pS0pPUGhCWnIyRUl4VW9CYnlMNUNEd3dDVTdpc0l0LWlzOVA0RnExaU5BbjJxc1pld0U3UDYzalJwaFZFZ1ZTX2tBSW8zMGVhOGIwUGNVLWo0YVN0alNTakRTRGl6UWc?oc=5)
 
 ## 🚀 SPACE (12) — [all](SPACE.md)
 - **84** 🇺🇸 🎥 **ISS cooling system repair** — Astronauts conducted a six-hour spacewalk on Christmas Eve to repair a critical cooling system failure on the International Space Station.
@@ -193,7 +193,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 8 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMivgFBVV95cUxQOGJBRGJvVVQ0YXRpX2p1Umo4UFdDMkRMZlI4aTJiMDdpX2tiLW9yNEhPcVBHSm1oMlAwdlM5alR5NUZhZXdHYTJxMzNFZlpDQWg1UTlEWHc3NUg3UHVxLW8zbm1QNURtSkV4bHppTzJFTDZ2RXhHNTRQQ0ZLbDMtWl91Z3NuNVVxMkxZZXdzOHlhMENybWYwUmJrSkxvY3dEVDg4N2tvNEhaNGFDS2M3Y3RDRmdxYmIxZ29uT2Vn?oc=5)
 - **78** 🇺🇸 🎥 **Anil Menon spacewalk** — NASA astronaut Anil Menon participated in a dramatic Christmas Eve spacewalk to repair a cooling system on the International Space Station.
   - Angle: NASA astronaut Anil Menon performs emergency ISS repair · Show: spacewalk footage
-  - 3 outlets · first report 33 h ago · YT best: Fox News Clips 125K in 19.4h · [news](https://news.google.com/rss/articles/CBMilgNBVV95cUxOQi1CeXVBUXN1QVlhcGZwRlJ4Y2NTeXIyUElHbHJ3b0U2V19uaG0wbmhlSklVTmFXMWJuWjc2eHRpRk9OY3Q3QlB5cXhVNDdFeTB4ZzlwaVBvaE5iS0l2V3dRbldmb1N1b2FKODM3a3lrbU04U2s2Y0FHUVZOWTRxX2JGaXdDNjQwbVRySF9aT2Zjak80LW9oeWpQSzZldGNJbjZ2bFBmSlFJQl9ndURHQ2dkcGw5eVdQdkgyUHZKS3BBQjNXTmdHdFNuT1JzS0Rma3pKVk53bjhWcHJuV2dVWjV1dzNZUWpDRFR0NzhzWGRJenZ6cE5ldWEtWnd5bzBPOHZTeDJBYU1OMm1jSGVoSFkyUmFnc19oQmdLZDhPRUhpbWZpWnJxS0M2Vk1nQ1RpUzVOZW1Dem16WUIwcWhxUVpMT1ViZDg2RGRUWVNvdWM5ZUtDWG1pek9YZTczb1FmNk9qeHNxZ25lZ2tuVnZxZU02Wl9hSFdvQ1RkQ2wzSmNqRUxEd3RLcHYwVkZ2VUFVSEpYVVhn0gGbA0FVX3lxTE9FRzNyNnk0cUNFTkRKR0JhaWdobU90UW1MVnF1NDItYUE2XzZwVkJHY0ZZNnpDVEtibmFFQnBCVkIwaWdaWWhxNW94cXJCVjk4NXc4V2FBdUhZT21MWG9fNU1PTjVKVlBKOE9GWHdWOHpRNUYzYmxNVmZrdWtCRTVOWXJJS0ZxVnhqUFZOUjJVSTVsRnN0ajV5dUdrOUJadzVWSjlfcXM2S1RBSUxtWjFwM3NlOTNlbU1OQ0FGejlycjFSQlJOc1NwNDYzWFZianVQblNjc3dsY05UdjJXVnJEbjN2aHk4bUVMdHBSdF9mRWFCOGZBc2lJeUE5ekFKMVh3R3RicHcxY2ZnRlFvSmlFQXRjYk9EcVlET3VmSWR1NzFXVDdlU1hqUVpJQmdGMjBKazNxc2VwTWh6bkpGbWVXcnh4dzlyRnJGYmN6ZUV4UmxrTkw3TTdRaWN6XzEtek5MSUNjVkRuUUtCbWVoaF85ZjJicnpPUUxCX3g0NlloRTVITFRxMEptcGZGb3pBOC04YU1xSXh0ZkR6WQ?oc=5)
+  - 3 outlets · first report 34 h ago · YT best: Fox News Clips 125K in 19.4h · [news](https://news.google.com/rss/articles/CBMilgNBVV95cUxOQi1CeXVBUXN1QVlhcGZwRlJ4Y2NTeXIyUElHbHJ3b0U2V19uaG0wbmhlSklVTmFXMWJuWjc2eHRpRk9OY3Q3QlB5cXhVNDdFeTB4ZzlwaVBvaE5iS0l2V3dRbldmb1N1b2FKODM3a3lrbU04U2s2Y0FHUVZOWTRxX2JGaXdDNjQwbVRySF9aT2Zjak80LW9oeWpQSzZldGNJbjZ2bFBmSlFJQl9ndURHQ2dkcGw5eVdQdkgyUHZKS3BBQjNXTmdHdFNuT1JzS0Rma3pKVk53bjhWcHJuV2dVWjV1dzNZUWpDRFR0NzhzWGRJenZ6cE5ldWEtWnd5bzBPOHZTeDJBYU1OMm1jSGVoSFkyUmFnc19oQmdLZDhPRUhpbWZpWnJxS0M2Vk1nQ1RpUzVOZW1Dem16WUIwcWhxUVpMT1ViZDg2RGRUWVNvdWM5ZUtDWG1pek9YZTczb1FmNk9qeHNxZ25lZ2tuVnZxZU02Wl9hSFdvQ1RkQ2wzSmNqRUxEd3RLcHYwVkZ2VUFVSEpYVVhn0gGbA0FVX3lxTE9FRzNyNnk0cUNFTkRKR0JhaWdobU90UW1MVnF1NDItYUE2XzZwVkJHY0ZZNnpDVEtibmFFQnBCVkIwaWdaWWhxNW94cXJCVjk4NXc4V2FBdUhZT21MWG9fNU1PTjVKVlBKOE9GWHdWOHpRNUYzYmxNVmZrdWtCRTVOWXJJS0ZxVnhqUFZOUjJVSTVsRnN0ajV5dUdrOUJadzVWSjlfcXM2S1RBSUxtWjFwM3NlOTNlbU1OQ0FGejlycjFSQlJOc1NwNDYzWFZianVQblNjc3dsY05UdjJXVnJEbjN2aHk4bUVMdHBSdF9mRWFCOGZBc2lJeUE5ekFKMVh3R3RicHcxY2ZnRlFvSmlFQXRjYk9EcVlET3VmSWR1NzFXVDdlU1hqUVpJQmdGMjBKazNxc2VwTWh6bkpGbWVXcnh4dzlyRnJGYmN6ZUV4UmxrTkw3TTdRaWN6XzEtek5MSUNjVkRuUUtCbWVoaF85ZjJicnpPUUxCX3g0NlloRTVITFRxMEptcGZGb3pBOC04YU1xSXh0ZkR6WQ?oc=5)
 - **72** 🇺🇸 🎥 **ISS Christmas Eve spacewalk cooling repair** — Astronauts complete a critical six-hour Christmas Eve spacewalk outside the International Space Station to fix a stuck clamp on the cooling pump system.
   - Angle: Astronauts Conduct Urgent 6-Hour Christmas Eve Spacewalk to Repair Critical ISS Cooling System · Show: spacewalk footage · Next: NASA mission status briefing
   - 5 outlets · first report 29 h ago · YT best: CBS News 88K in 33.7h · [news](https://news.google.com/rss/articles/CBMivgFBVV95cUxQOGJBRGJvVVQ0YXRpX2p1Umo4UFdDMkRMZlI4aTJiMDdpX2tiLW9yNEhPcVBHSm1oMlAwdlM5alR5NUZhZXdHYTJxMzNFZlpDQWg1UTlEWHc3NUg3UHVxLW8zbm1QNURtSkV4bHppTzJFTDZ2RXhHNTRQQ0ZLbDMtWl91Z3NuNVVxMkxZZXdzOHlhMENybWYwUmJrSkxvY3dEVDg4N2tvNEhaNGFDS2M3Y3RDRmdxYmIxZ29uT2Vn?oc=5)
@@ -201,53 +201,53 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 ## ⭐ CELEB (16) — [all](CELEB.md)
 - **79** 🇺🇸 **Clint Eastwood cause of death released** — Officials released the official cause of death for Hollywood legend Clint Eastwood after he passed away at age 96.
   - Angle: Coroner Confirms Cause of Death for Hollywood Legend Clint Eastwood at 96 · Show: Clint Eastwood archive photos · Next: Memorial service announcements
-  - 8 outlets · first report 23 h ago · [news](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcFRmZ2FSZ1pfczZENU9RSjVJX3hkX0ZzOVRQSG82Qzg1OXYzcldmUUlUU05SbTdnMUlOc3BrNGtmOFY2LWxKSnVYR0lScnRYVGhlcFFzelhmT1B6UXFCTUtVVVd1OThwRzFkWVRWWWlXYTc2UVBid003ZVhMeXUwMGtMV1F5aEJ4REloS3oyVFpZck10UEVRYm5TOFBYMUlvTl91SG1KaFpoVWNzb2pQQ29uLUh1Y2JPc2U0?oc=5)
+  - 8 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcFRmZ2FSZ1pfczZENU9RSjVJX3hkX0ZzOVRQSG82Qzg1OXYzcldmUUlUU05SbTdnMUlOc3BrNGtmOFY2LWxKSnVYR0lScnRYVGhlcFFzelhmT1B6UXFCTUtVVVd1OThwRzFkWVRWWWlXYTc2UVBid003ZVhMeXUwMGtMV1F5aEJ4REloS3oyVFpZck10UEVRYm5TOFBYMUlvTl91SG1KaFpoVWNzb2pQQ29uLUh1Y2JPc2U0?oc=5)
 - **75** 🇺🇸 **Clint Eastwood death** — Hollywood icon Clint Eastwood has died at the age of 96.
   - Angle: Hollywood Legend Clint Eastwood Dies at 96 · Show: photos
-  - 13 outlets · first report 30 h ago · [news](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcFRmZ2FSZ1pfczZENU9RSjVJX3hkX0ZzOVRQSG82Qzg1OXYzcldmUUlUU05SbTdnMUlOc3BrNGtmOFY2LWxKSnVYR0lScnRYVGhlcFFzelhmT1B6UXFCTUtVVVd1OThwRzFkWVRWWWlXYTc2UVBid003ZVhMeXUwMGtMV1F5aEJ4REloS3oyVFpZck10UEVRYm5TOFBYMUlvTl91SG1KaFpoVWNzb2pQQ29uLUh1Y2JPc2U0?oc=5)
+  - 13 outlets · first report 31 h ago · [news](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcFRmZ2FSZ1pfczZENU9RSjVJX3hkX0ZzOVRQSG82Qzg1OXYzcldmUUlUU05SbTdnMUlOc3BrNGtmOFY2LWxKSnVYR0lScnRYVGhlcFFzelhmT1B6UXFCTUtVVVd1OThwRzFkWVRWWWlXYTc2UVBid003ZVhMeXUwMGtMV1F5aEJ4REloS3oyVFpZck10UEVRYm5TOFBYMUlvTl91SG1KaFpoVWNzb2pQQ29uLUh1Y2JPc2U0?oc=5)
 - **73** 🇺🇸 **Clint Eastwood cause of death released** — Official coroner reports revealed the cause of death for Hollywood legend Clint Eastwood after he passed away at 96.
   - Angle: Coroner Confirms Cause of Death for Hollywood Legend Clint Eastwood at 96 · Show: photos of Clint Eastwood · Next: tribute memorial
-  - 4 outlets · first report 23 h ago · [news](https://news.google.com/rss/articles/CBMitwFBVV95cUxQZU1kb3ZFbUZEWVR4ZnBRUFIwWDQ5VEpqUlJ4RUFQTVRoaG1Ta2FyYzZ2ckhET1FXRnlvd1dYaUhLc0FxMnNveEJLM3ZLTXYwdFZaWGExeFBHbDZHTzZ6MUp3NUplTkw4NmJOOFlheHhCc1EtZl81M0toa2l3ZDBYZkM3dkJiWnV2SVRGN0w0UDVjakszN1d6MlBIdWpKaW9ZSWx3VzBQZi1QYkJJN1ZsbHFBcy13bjQ?oc=5)
+  - 4 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMitwFBVV95cUxQZU1kb3ZFbUZEWVR4ZnBRUFIwWDQ5VEpqUlJ4RUFQTVRoaG1Ta2FyYzZ2ckhET1FXRnlvd1dYaUhLc0FxMnNveEJLM3ZLTXYwdFZaWGExeFBHbDZHTzZ6MUp3NUplTkw4NmJOOFlheHhCc1EtZl81M0toa2l3ZDBYZkM3dkJiWnV2SVRGN0w0UDVjakszN1d6MlBIdWpKaW9ZSWx3VzBQZi1QYkJJN1ZsbHFBcy13bjQ?oc=5)
 - **67** 🇺🇸 **Ted Grossman death** — Ted Grossman, memorable as a shark victim in Spielberg's Jaws and a stuntman in Indiana Jones, died at 95.
   - Angle: 'Jaws' Actor and Stuntman Ted Grossman Dies at 95 · Show: film archive photos · Next: Memorial service announcements
-  - 33 outlets · first report 10 h ago · [news](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1QbzJzSUdaWFFHbzZiRVNWQVYtcW1pRW5NN2Z3N1hDa3hrMXE5dWl1Y19RYkJZVzJCMVZ4ZTQzMHM5MldBeGpMY3dFNUtrUVlfZV9lajdkTnlYdTlCRVE?oc=5)
+  - 33 outlets · first report 11 h ago · [news](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1QbzJzSUdaWFFHbzZiRVNWQVYtcW1pRW5NN2Z3N1hDa3hrMXE5dWl1Y19RYkJZVzJCMVZ4ZTQzMHM5MldBeGpMY3dFNUtrUVlfZV9lajdkTnlYdTlCRVE?oc=5)
 - **61** 🇺🇸 **Jeff Headlee death** — Beloved Mountain Monsters star Jeff Headlee died at age 69 following health issues as co-stars paid tribute.
   - Angle: 'Mountain Monsters' Star Jeff Headlee Dead at 69 · Show: Jeff Headlee photos · Next: tribute specials
-  - 14 outlets · first report 18 h ago · [news](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1NalFvbnk4di16TVM2T1BlUTFLYVFRTUgxMGZ5cXRzU0lqUjQ3Q3d6ZXAwUXdCVEd3VFFkaldBMXB3ajNjMEdtR01TWHY4ekpOSXlrcWJqZGN5M3hVb0E?oc=5)
+  - 14 outlets · first report 19 h ago · [news](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1NalFvbnk4di16TVM2T1BlUTFLYVFRTUgxMGZ5cXRzU0lqUjQ3Q3d6ZXAwUXdCVEd3VFFkaldBMXB3ajNjMEdtR01TWHY4ekpOSXlrcWJqZGN5M3hVb0E?oc=5)
 
 ## 📱 VIRAL (6) — [all](VIRAL.md)
-- **94** 🇺🇸 🎥 **NORAD Santa tracker live broadcast** — NORAD tracked Santa's Christmas journey while leaders answered phone calls from children.
-  - Angle: NORAD Santa Tracker 2026: Live Tracking and President Trump Calls Children · Show: NORAD radar tracking map
+- **94** 🇺🇸 🎥 **NORAD Santa tracker** — NORAD tracked Santa's progress around the globe for Christmas 2026.
+  - Angle: NORAD Santa tracker for Christmas 2026: Watch Santa Live · Show: NORAD tracker animation
   - 0 outlets · first report 24 h ago · YT best: NBC4 Washington 19K in 25.8h · [news](https://youtu.be/Q9vXf6nrk3k)
 - **88** 🇺🇸 🎥 **NORAD Santa tracker** — NORAD is tracking Santa Claus as he delivers presents across the world on Christmas Day.
   - Angle: LIVE: NORAD Tracks Santa Claus As He Delivers Presents Across The World · Show: live tracker
   - 0 outlets · first report 24 h ago · YT best: PNPSanta 162K in 0.8h · [news](https://youtu.be/ZWhuBKUgwO4)
 - **88** 🇺🇸 🎥 🟢 open field **stranger-stops-domestic-abuse** — 
   - Angle: Stranger Spots Victim’s Distress Signal and Helps Stop Domestic Abuse · Show: CCTV of intervention
-  - 0 outlets · first report 33 h ago · YT best: New York Post 271K in 6.6h · [news](https://youtu.be/k31QS8AFmso)
+  - 0 outlets · first report 34 h ago · YT best: New York Post 271K in 6.6h · [news](https://youtu.be/k31QS8AFmso)
 - **53** **Clarence Munyai death** — South African sprint star and 200m record holder Clarence Munyai tragically died at age 28 on Christmas Eve.
   - Angle: South African Olympic Track Star Clarence Munyai Dies at 28 · Show: track star photos · Next: Cause of death details
-  - 6 outlets · first report 20 h ago · [news](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1EQ3VjR194V2NMcEtpbWlyQ1lienQyYmZHOGp0Mlc5N1d1cFk3eWhJd3RncHR2dGdaanQ3eTBmcmhDVW9maWN5X2V5azZ5c2pZYm5Ia2tmbjBGTHRmaEVyRzV3?oc=5)
+  - 6 outlets · first report 21 h ago · [news](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1EQ3VjR194V2NMcEtpbWlyQ1lienQyYmZHOGp0Mlc5N1d1cFk3eWhJd3RncHR2dGdaanQ3eTBmcmhDVW9maWN5X2V5azZ5c2pZYm5Ia2tmbjBGTHRmaEVyRzV3?oc=5)
 - **46** **Sbahle Mpisane found dead Johannesburg** — South African reality TV influencer Sbahle Mpisane, 33, was found stabbed to death at a Johannesburg dumping site.
   - Angle: South African Influencer Sbahle Mpisane Found Dead in Johannesburg · Show: photos of Sbahle Mpisane · Next: police murder investigation
   - 5 outlets · first report 21 h ago · [news](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9fSC00em1PaEczYmlUd3hDbkdUbVp4bXd0NC1zS1M0ZWVUdVg5dGV0QmZsUi1uY2NtM2xEdUxDTUl1MWlrYUU0QXVQQlJPZVZzMEZ0UGlVVjIyM0U?oc=5)
 
-## 🦈 ANIMALS (15) — [all](ANIMALS.md)
+## 🦈 ANIMALS (16) — [all](ANIMALS.md)
 - **66** 🇺🇸 📹 **Montana bear attack survivor home** — A grizzly bear attack survivor returned home to Montana for Christmas after a lengthy Utah hospital stay.
   - Angle: 'Miracle': Bear Attack Survivor Released From Hospital, Returns to Montana for Christmas · Show: survivor home interview
   - 4 outlets · first report 4 h ago · [news](https://news.google.com/rss/articles/CBMipwFBVV95cUxNWTdlVDhWaEtfclpYcXY2TDJJc2l0U1EtLXNUTWgtMS1udEdlQmVRb0dFOG1Zbml4T0YxcGVlQnhneWY1d2RYT0c1cWVoelhFaUFJaUpWVDk2R0FUSlYxdF9WM3pMWnR3WUlrcl9DbzVKb2QyWDctUE5LZnBNZVVZaDF4Rm9fY2RWR0ZHY1N4TnRsWWxtTVFEU1pqX3V6X001YVhlVS1waw?oc=5)
+- **66** 🇺🇸 🎥 **white humpback whale kona coast** — A rare white humpback whale was spotted off the Kona Coast of Hawaii Island on Christmas Eve.
+  - Angle: Rare White Humpback Whale Spotted Off Kona Coast on Christmas Eve · Show: rare white whale drone footage
+  - 4 outlets · first report 23 h ago · [news](https://news.google.com/rss/articles/CBMijwFBVV95cUxQdjFyYzZ1bk5KbVJvUmxLT0s5Y1NyR3J3Z3pUNEVvVXRveDlKZldWNk16RnVMRjV3UnFqVG1UTXQ3MVkzN1lkdlhWRGp3YkJHS183M3plSnJPd2VicXowZGVmWXE2Zm9HZlFmODNJUk0yRDg4Z0xoMVZJR0xJVE5XQkkydmhYRUplczVSaV9WQQ?oc=5)
 - **60** 🇺🇸 📹 **White humpback whale spotted Hawaii New York** — A rare white humpback whale was spotted off Hawaii Island on Christmas Eve, alongside humpback sightings in New York Harbor.
   - Angle: Rare White Humpback Whale Spotted Off Kona Coast and New York Harbor · Show: drone whale footage
-  - 4 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMipAFBVV95cUxOS0xKRmx0R0pHQ0dQZkpFb3lMWFRxVHV6SWRnN2RxaW00VlJCcFRUWDlFNjJoR2hrUUFTNEJMWUFQT0tCSkx1QXZkaUUzTVN3WHU3c3dKa2UxSy1GaVRVZmJxanJxOTFXa0xMa0luUG90Z1Z3WnBRMVRTOERDSm04aWx2TkVFM3pYTkhCczRlbDJUclRYUTAwRHZNNHlIOGE4QzRUYtIBuAFBVV95cUxPTzRrQWowZDJaUVNxb1ZYdExMYkhBdVlRblJHX09GalhYRkpSS3hsOVBQeGE1aDNpdUxJTEJpZXlsbHczZ0pzOU1Uc0pVVXRiZU5MTG5jRE9PTDJOdFhQXzdGTWJ6OGFJSjhIOC1keUdiSGZsdXY2UHlGS0lGbzNEY19JaC14WjlTTGtzRmlrZEd4Z09UUkJpb0dCdlV0eC1JV3huRGlqUjhWWE93WlZ5Y3FIb3BWSUF2?oc=5)
+  - 4 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMipAFBVV95cUxOS0xKRmx0R0pHQ0dQZkpFb3lMWFRxVHV6SWRnN2RxaW00VlJCcFRUWDlFNjJoR2hrUUFTNEJMWUFQT0tCSkx1QXZkaUUzTVN3WHU3c3dKa2UxSy1GaVRVZmJxanJxOTFXa0xMa0luUG90Z1Z3WnBRMVRTOERDSm04aWx2TkVFM3pYTkhCczRlbDJUclRYUTAwRHZNNHlIOGE4QzRUYtIBuAFBVV95cUxPTzRrQWowZDJaUVNxb1ZYdExMYkhBdVlRblJHX09GalhYRkpSS3hsOVBQeGE1aDNpdUxJTEJpZXlsbHczZ0pzOU1Uc0pVVXRiZU5MTG5jRE9PTDJOdFhQXzdGTWJ6OGFJSjhIOC1keUdiSGZsdXY2UHlGS0lGbzNEY19JaC14WjlTTGtzRmlrZEd4Z09UUkJpb0dCdlV0eC1JV3huRGlqUjhWWE93WlZ5Y3FIb3BWSUF2?oc=5)
 - **57** 🇺🇸 **Pittsylvania County dog attack** — A 2-year-old child was killed in a family dog attack in Pittsylvania County on Christmas Eve.
   - Angle: 2-Year-Old Killed in Christmas Eve Dog Attack · Show: photos · Next: sheriff press conference
   - 4 outlets · first report 33 h ago · [news](https://news.google.com/rss/articles/CBMihAFBVV95cUxQYUUxVXBJZ3MwNU40UnhfcXVFWUh5NDVHX0Y0UF9UQUZEZ0JMZThqUVM5OTZfdVBoV0o0WklGT1pacG1WVTh4czRsdlp4TFJRUnBPYlo0LVM0ZGRPbThFZDgwbElySlU3QU9KSXRkdTVlWFRGbHczVDNuS05QWk5nU3FXWGY?oc=5)
-- **56** 🇺🇸 📹 **Police dog shooting** — Police shot and killed a dog after it attacked and mauled its owner's face.
-  - Angle: Police shoot dog dead after it mauled owner's face · Show: police scene
-  - 5 outlets · first report 41 h ago · [news](https://news.google.com/rss/articles/CBMikAFBVV95cUxNbUdSbjA0eUVDV3U4LWVIakxxV3RSbktsTHJmUF9jd29hUjc5bFVNYnpWX1htLVljQ0hVbnZmWS1UWXBDbFpfaFJwbjlvMTJEdUJab0pxeUs1U2VCOW91Ym5BakJNMGJlV1lfTEZnTmY4MG5LMk0xRWlYVmVNUjEtd1EtZ1NTcFJQczlLYWthRlk?oc=5)
-- **56** 🇺🇸 📹 **Police dog shooting** — Police shot and killed a dog after it mauled its owner's face and fled into the street.
-  - Angle: Police Shoot Dog Dead After It Mauls Owner's Face · Show: police dashcam
-  - 5 outlets · first report 41 h ago · [news](https://news.google.com/rss/articles/CBMikAFBVV95cUxNbUdSbjA0eUVDV3U4LWVIakxxV3RSbktsTHJmUF9jd29hUjc5bFVNYnpWX1htLVljQ0hVbnZmWS1UWXBDbFpfaFJwbjlvMTJEdUJab0pxeUs1U2VCOW91Ym5BakJNMGJlV1lfTEZnTmY4MG5LMk0xRWlYVmVNUjEtd1EtZ1NTcFJQczlLYWthRlk?oc=5)
+- **54** 🇺🇸 🎥 **White humpback whale sighting** — A rare white humpback whale was spotted off the Kona Coast in Hawaii on Christmas Eve.
+  - Angle: Rare white humpback whale spotted off the coast of Hawaii · Show: whale footage
+  - 4 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMipAFBVV95cUxOS0xKRmx0R0pHQ0dQZkpFb3lMWFRxVHV6SWRnN2RxaW00VlJCcFRUWDlFNjJoR2hrUUFTNEJMWUFQT0tCSkx1QXZkaUUzTVN3WHU3c3dKa2UxSy1GaVRVZmJxanJxOTFXa0xMa0luUG90Z1Z3WnBRMVRTOERDSm04aWx2TkVFM3pYTkhCczRlbDJUclRYUTAwRHZNNHlIOGE4QzRUYtIBuAFBVV95cUxPTzRrQWowZDJaUVNxb1ZYdExMYkhBdVlRblJHX09GalhYRkpSS3hsOVBQeGE1aDNpdUxJTEJpZXlsbHczZ0pzOU1Uc0pVVXRiZU5MTG5jRE9PTDJOdFhQXzdGTWJ6OGFJSjhIOC1keUdiSGZsdXY2UHlGS0lGbzNEY19JaC14WjlTTGtzRmlrZEd4Z09UUkJpb0dCdlV0eC1JV3huRGlqUjhWWE93WlZ5Y3FIb3BWSUF2?oc=5)
 
 ## 🧗 SURVIVAL (7) — [all](SURVIVAL.md)
 - **60** 🇺🇸 📹 **Cedar Mountain couple rescue** — A couple stranded on Cedar Mountain was successfully rescued by emergency search and rescue teams.
@@ -267,23 +267,23 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 2 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMikgFBVV95cUxNQ0hDYVBEZ1hIcmZyNVdhY2ZOOTJSbWlLOXkwN1NKWl9GWXJJX3BleE1GeW9qSmZkLXdoMWFXaHNfenFqbXpIemc3SnF0TEtwNzVQV1d1Z3RWcnNMOFdIX2lhcGJBRW82M3ptNk01cVF3djNLdUJhWnJQTlh4MTcxdC04ZFpWZ2lUUXFoZ3MzaG14UdIBlwFBVV95cUxQdkFvTkhFYWdkWmIxenl4eW96QjdpZ0VkMHVKVGdkRTA3YXIwckduRGxnNEN3OVBDb0xKRTdKN3VvVnZMRGZibFNCU0MzbURLajJKN0FmTnRvclNXNWR4dkdlc1YzUDJkRk9WWHY4UGduMDVDYWVLUEdDbjBIUFd2WkxBdXFtS19kalhWTzlBdUphdk9kczZN?oc=5)
 
 ## 🛸 MYSTERY (5) — [all](MYSTERY.md)
-- **78** 🇺🇸 🎥 **U.S. military UAP footage Yellow Sea** — The U.S. Department of Defense released infrared footage showing a hexagonal star-shaped anomaly moving over the Yellow Sea.
-  - Angle: U.S. Military Releases Infrared Footage of Star-Shaped UAP Over Yellow Sea · Show: infrared UAP footage · Next: Pentagon UAP briefing
-  - 4 outlets · first report 8 h ago · [news](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBvQi1ZblUyWDZRV2F2dXROS3hvSEQ0UXl6WnU3azk0bHNPZkNTY3Fhb2hlUFBJR2t3aFdERU1FZzlPT19MVkY5alp6eU9uWm9FLVE?oc=5)
 - **78** 🇺🇸 🎥 **Yellow Sea star-shaped UAP footage DoD** — The U.S. Department of Defense released surveillance footage of a 'hexagonal star-shaped' anomaly moving across the Yellow Sea.
   - Angle: U.S. Department of Defense Releases Video of 'Hexagonal Star-Shaped' Anomaly Over Yellow Sea · Show: UAP sensor footage · Next: Official UAP report findings
-  - 4 outlets · first report 8 h ago · [news](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBvQi1ZblUyWDZRV2F2dXROS3hvSEQ0UXl6WnU3azk0bHNPZkNTY3Fhb2hlUFBJR2t3aFdERU1FZzlPT19MVkY5alp6eU9uWm9FLVE?oc=5)
+  - 4 outlets · first report 9 h ago · [news](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBvQi1ZblUyWDZRV2F2dXROS3hvSEQ0UXl6WnU3azk0bHNPZkNTY3Fhb2hlUFBJR2t3aFdERU1FZzlPT19MVkY5alp6eU9uWm9FLVE?oc=5)
+- **78** 🇺🇸 🎥 **U.S. Military Releases UAP Footage Over Yellow Sea** — The U.S. Department of Defense released infrared footage of a hexagonal star-shaped anomaly moving at 772 km/h over the Yellow Sea near the Korean Peninsula.
+  - Angle: U.S. Military Releases Infrared Footage of 'Star-Shaped' UAP Over Yellow Sea · Show: infrared UAP footage · Next: Pentagon UAP office follow-up briefing
+  - 4 outlets · first report 9 h ago · [news](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBvQi1ZblUyWDZRV2F2dXROS3hvSEQ0UXl6WnU3azk0bHNPZkNTY3Fhb2hlUFBJR2t3aFdERU1FZzlPT19MVkY5alp6eU9uWm9FLVE?oc=5)
 - **72** 🇺🇸 🎥 **US Defense Department UAP footage Yellow Sea** — The U.S. Department of Defense has released infrared footage showing a six-pointed star-shaped anomaly moving at 772 km/h over the Yellow Sea near the Korean Peninsula.
   - Angle: US Defense Department Releases Infrared Footage of Star-Shaped UAP Over Yellow Sea · Show: infrared UAP footage · Next: Pentagon UAP briefing
-  - 4 outlets · first report 8 h ago · [news](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBvQi1ZblUyWDZRV2F2dXROS3hvSEQ0UXl6WnU3azk0bHNPZkNTY3Fhb2hlUFBJR2t3aFdERU1FZzlPT19MVkY5alp6eU9uWm9FLVE?oc=5)
+  - 4 outlets · first report 9 h ago · [news](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBvQi1ZblUyWDZRV2F2dXROS3hvSEQ0UXl6WnU3azk0bHNPZkNTY3Fhb2hlUFBJR2t3aFdERU1FZzlPT19MVkY5alp6eU9uWm9FLVE?oc=5)
 - **72** 🇺🇸 🎥 **US DoD releases UAP footage Yellow Sea** — The U.S. Defense Department released video footage of a star-shaped UAP anomaly over the Yellow Sea near the Korean Peninsula.
   - Angle: U.S. Defense Department Releases Video of 'Hexagonal Star-Shaped' Anomaly Over Yellow Sea · Show: UAP anomaly video footage · Next: congressional briefing
-  - 3 outlets · first report 8 h ago · [news](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBaQ3VGbGI4WmpUQ2FHWk9jQ0s5eU1iMzNaY3lLQlJBLVBLVVFPa3JZWlhxMmFVM2Y1NTdxYWFYdFF2cjBDQV9DdnFTYWxKTHJ4anc?oc=5)
+  - 3 outlets · first report 9 h ago · [news](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBaQ3VGbGI4WmpUQ2FHWk9jQ0s5eU1iMzNaY3lLQlJBLVBLVVFPa3JZWlhxMmFVM2Y1NTdxYWFYdFF2cjBDQV9DdnFTYWxKTHJ4anc?oc=5)
 - **59** 🇺🇸 **Missing children found dead** — Missing children were discovered dead on Christmas Eve.
   - Angle: Tragedy on Christmas Eve: Missing children found dead · Show: scene photos · Next: police press conference
   - 2 outlets · first report 46 h ago · [news](https://news.google.com/rss/articles/CBMimgJBVV95cUxQdWhFTnNIdVQwZDZhYmwyOGRjR3h4aTJuMHNIc0k0ZmtZbjB2bnVNQURWWTMtY1V1Q1pLTWRrR0Z4cVlmNGNoSTgybDVldHBSa3JFSm8zSU5EeVdodjFSbml0Qng0UUtUNGowbHQ2b3pnUVcyZUlnUmJ1eG93WkZleGx0S3p3MG5RSFJkd1JfdFQ5Mnkyb2pySW5sNlFiXzVQNnFWWDQyRXdHSUJqeG1wS0l1NGhQTlBtalRpSmdsYWgtSUUxZlI4YWE4VDVLMk1kYnotanVRN0ZHaUZpR0dPR1RqU3NkU3RHLXV6Y2Zzd1J2Z1RZbHNUTThLdW53RzRkNFBUWm5iTVZzdC1pUDRaUnZNRGxDejBhZUHSAZ8CQVVfeXFMTjd4TFZ5c3lzVjlPeHA0ZlBtdkt1WnVsSE1ZWUZVQ25iNGpTVmM4UGEzT0wwcy1BNlREMVR5QjNKTUFjT3dYQnRma01oOHQwSHNLNjhBV3V0SDFvREh4cU9JNVdhVTNsMGE1QnUyQmJZZjBtUEt2RU8xSjRwUjZWdVkyY2pXU2tIalI4S1VoX09rS0hWb0Y4eFh2cjlsSnhJc0dyaTZuUVlqRGR2NTBiWUlDZjA2NUxSekZPeHlLcF9jU2FXb2xscl92MVBhOEdOY0pZR01FRWRGbGFVNjJtbDFkTlJsZWtXemxBdktHSFFXLUdpcHpHU1BDM3dYbjc1UW1CV1ZBTVRfSHVUSGhTVDNrbXYtYk9Gazk0bXVUWGc?oc=5)
 
-## 💻 TECH (36) — [all](TECH.md)
+## 💻 TECH (33) — [all](TECH.md)
 - **67** 🇺🇸 **Coinbase platform bug corporate fund theft** — Coinbase confirmed a Christmas Day theft where approximately $80 to $85.6 million in corporate assets and funds were withdrawn due to a platform bug.
   - Angle: Coinbase confirms $85.6 million in corporate funds stolen through platform bug · Show: Coinbase app and dashboard screenshots · Next: ZachXBT blockchain investigation report
   - 7 outlets · first report 18 h ago · [news](https://news.google.com/rss/articles/CBMidEFVX3lxTFBMOUJUdWxFRDVweWwtcnVhZTRJcjZCM2dJelpYU3RtcUZZX1hoNEZ2Q1BxQkpSN0UybEdCcS0xUFAzZmVlUkdsTjB2R1ktZnZzdXVMcXRZUTQ4X1Zkb2hwVnJtbWQ1YnZCajkxQkFLRmd2MU13?oc=5)
@@ -296,17 +296,17 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **63** 🇺🇸 **Coinbase corporate hack** — Coinbase confirmed a theft of $85.6 million in corporate funds due to a platform bug.
   - Angle: $80M stolen from Coinbase in corporate hack · Show: crypto chart graphics · Next: Security audit results
   - 7 outlets · first report 18 h ago · [news](https://news.google.com/rss/articles/CBMijwFBVV95cUxNU3NCVUZacTNtWWpLU3FMd1RSM0Q4dVB1bTBuQnB2OWpjSFZxX0xuUncxanRGcVIyOE9LSnBDN01uWkhVNS14MGh3eG9iZlAtWFhfenNuZ01nNDRCam9yZHhrazFhMDVsQThOWmZOLU00MkVRTS1MenBheEtYRGRfWVFtZnpsdGlNRWRuaUlOVQ?oc=5)
-- **58** 📹 **Canadian bank cash shortage** — Cyberattack warnings led to cash shortages at Canadian banks as citizens rushed to withdraw funds.
-  - Angle: Canadians rush to withdraw cash after cyberattack warning · Show: empty ATM footage · Next: Bank service restoration
-  - 6 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1MTmw0YnhyQzhIamtLSHBhQ2RkNlVWd1FaOV9NZmJ5UTdEYkxrU0xSWTA2U2YzU3g4WGlXdDJIUmdHMW5adGNaLU5PbE9vMURRY2puX1lnMnNrb2tDT1Nn?oc=5)
+- **57** 🇺🇸 **Coinbase corporate funds theft** — Coinbase confirmed a platform bug led to the theft of $85.6 million in corporate funds.
+  - Angle: Coinbase Hack: $85.6 Million in Corporate Funds Stolen via Platform Bug · Show: company logo · Next: official security audit report
+  - 7 outlets · first report 18 h ago · [news](https://news.google.com/rss/articles/CBMijwFBVV95cUxNU3NCVUZacTNtWWpLU3FMd1RSM0Q4dVB1bTBuQnB2OWpjSFZxX0xuUncxanRGcVIyOE9LSnBDN01uWkhVNS14MGh3eG9iZlAtWFhfenNuZ01nNDRCam9yZHhrazFhMDVsQThOWmZOLU00MkVRTS1MenBheEtYRGRfWVFtZnpsdGlNRWRuaUlOVQ?oc=5)
 
 ## 🦠 HEALTH (21) — [all](HEALTH.md)
-- **88** 🇺🇸 🎥 **Miami Heat dancer halftime collapse** — A Miami Heat dancer collapsed suddenly during a halftime performance at an NBA game.
-  - Angle: Miami Heat Dancer Collapses During Halftime Performance Live on Court · Show: Halftime broadcast footage · Next: Medical update
+- **88** 🇺🇸 🎥 **Miami Heat dancer halftime collapse** — A Miami Heat dancer collapsed during a halftime performance at the arena.
+  - Angle: Miami Heat dancer collapses during halftime performance · Show: stadium broadcast video · Next: Condition update
   - 0 outlets · first report 14 h ago · YT best: CBS Miami 198K in 8.5h · [news](https://youtu.be/6k9RitPR86o)
-- **66** 🇺🇸 📹 **Ford Bronco Sport carbon monoxide lawsuits** — Ford faces lawsuits and advisories over Bronco Sport carbon monoxide leaks linked to deaths and a 704,000-vehicle recall.
+- **62** 🇺🇸 📹 **Ford Bronco Sport carbon monoxide lawsuits** — Ford faces lawsuits and advisories over Bronco Sport carbon monoxide leaks linked to deaths and a 704,000-vehicle recall.
   - Angle: Families Sue Ford Over Bronco Sport Carbon Monoxide Deaths After Recall · Show: Ford Bronco Sport SUVs · Next: court hearing
-  - 12 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMinAFBVV95cUxNN0hjU3Z6NWUzZHNndUhmTk9aNjZpWGNkemowekJaRXJnRjZVbDVUQkRUdnVyOENuV0c0OWllekh2YzNCSUhTOWUtQWZod3R3bmxoNWI3VkhvRGhZUjFUNXBFV0lPS19rb0d4RGJmLW5mUTVlOW43WTg0ZDl4blpxQ19ueVlMaE1xVVA5eHlxeWt0eFFna0RrbDJ5eUI?oc=5)
+  - 12 outlets · first report 30 h ago · [news](https://news.google.com/rss/articles/CBMinAFBVV95cUxNN0hjU3Z6NWUzZHNndUhmTk9aNjZpWGNkemowekJaRXJnRjZVbDVUQkRUdnVyOENuV0c0OWllekh2YzNCSUhTOWUtQWZod3R3bmxoNWI3VkhvRGhZUjFUNXBFV0lPS19rb0d4RGJmLW5mUTVlOW43WTg0ZDl4blpxQ19ueVlMaE1xVVA5eHlxeWt0eFFna0RrbDJ5eUI?oc=5)
 - **61** 🇺🇸 **Home Run Inn frozen pizza recall** — The USDA has recalled over 55,000 pounds of frozen pizzas after consumers found pieces of plastic inside the products.
   - Angle: Over 55,000 Pounds of Home Run Inn Frozen Pizza Recalled After Plastic Pieces Found · Show: recalled pizza packaging · Next: USDA updated recall notice
   - 3 outlets · first report 10 h ago · [news](https://news.google.com/rss/articles/CBMiowFBVV95cUxObnRhRGc5cmZvVUxIYjJha2RIWV9aR1lJTDFJQld4cVZGM29GVjNSckVQMVJUdVJmZ3p2S0VyMFJhU0hBYkhCQ25CSjh6bU01VTMtSXFKOWhCMFBOYTU5dmIydV9QdTBxZTdXUVppdkhVNlRjQjN6Wk9WNmdQYXRDa2NyTTlUYTV6MFZkdDF0WTVsUjlHZGhWeEczYWJGVnVTYjlj0gGoAUFVX3lxTFBZaWQyUU4xUVRjTUZBUm84VVZVRUQ2Yl90ajJUSmppQWsyV1A4czR3di0xR2VabWs1YWRIN2VNQ1hiQmd0NWVDVC1saFlhUFNuSXlfU2NRakptaFhPS3VRWlZwNGxDTFNsT0VUclQ2SHdHOXU0MnVRRkQzMEhuRk1JQkFiLW5fSS1oS1pBZ2tPdk9ZNTBVNUM0enVKXzd0X2FXRHBUcWF0Vw?oc=5)
@@ -317,21 +317,24 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - Angle: Popular Frozen Raw Cat Food Recalled in 17 States and DC Over Salmonella Risk · Show: product packaging photos · Next: FDA safety update
   - 12 outlets · first report 23 h ago · [news](https://news.google.com/rss/articles/CBMivgFBVV95cUxQN29WLVFyeXVWWnh0Zng5VWs3OWFnN0hkSkFUdEpVUHMxclJLYW5lM3JmUDFPS2tfbXJNZE1YUlZCWWF0WHpyYkZoV256TmZFbmYxX01ZajhXZm0ybk5KdDVoYTh2Y1I4VU9RVFhhWjlZNW5TRnFTYVotWGNBV3NPRDZpcG9yYUJtaGVmOGx6aWcwN0FBY1llZVM1TlMxOEhVeHQ3U0Z1ZkpYeWNhbkhJZW5ZVnBrV1F3ekZRVHFn?oc=5)
 
-## 💰 MONEY (2) — [all](MONEY.md)
+## 💰 MONEY (3) — [all](MONEY.md)
 - **55** 🇺🇸 **ATM fraud bank warnings** — Banks issue urgent warnings regarding ATM fraud and advise customers on how to protect their cards and PINs.
   - Angle: Banks Issue Urgent ATM Fraud Warning As Scams Surge · Show: ATM security photos
   - 3 outlets · first report 17 h ago · [news](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZGRidDBLNTBHNEhxaU10blpZX19GellkQ3dDcTU2Vi1QT20waEdUY21haVc5Um8zbkNLdkRWMl80VGZIRlQ5ck1ndURIREpnc0JCdWk1OHoxNi1YTWowUWtVU3ZrdzBic0ZuejRmdTZvLXF3SFVxZGE1LUU1RWZHbkhQV2lUeERIc2p5YmtLVFRaNTlnODdLZ1RQd0FCRkpXX2E2Z1hQN05ra001Rm56ak90dGZkU0kwSWhMSFhOakRzR00?oc=5)
 - **55** 🇺🇸 **Home Run Inn frozen pizza recall** — Over 55,000 pounds of frozen pizzas have been recalled after plastic pieces were found.
   - Angle: Over 55,000 Pounds of Home Run Inn Frozen Pizza Recalled Over Plastic Pieces · Show: product packaging photos
   - 3 outlets · first report 10 h ago · [news](https://news.google.com/rss/articles/CBMiowFBVV95cUxObnRhRGc5cmZvVUxIYjJha2RIWV9aR1lJTDFJQld4cVZGM29GVjNSckVQMVJUdVJmZ3p2S0VyMFJhU0hBYkhCQ25CSjh6bU01VTMtSXFKOWhCMFBOYTU5dmIydV9QdTBxZTdXUVppdkhVNlRjQjN6Wk9WNmdQYXRDa2NyTTlUYTV6MFZkdDF0WTVsUjlHZGhWeEczYWJGVnVTYjlj0gGoAUFVX3lxTFBZaWQyUU4xUVRjTUZBUm84VVZVRUQ2Yl90ajJUSmppQWsyV1A4czR3di0xR2VabWs1YWRIN2VNQ1hiQmd0NWVDVC1saFlhUFNuSXlfU2NRakptaFhPS3VRWlZwNGxDTFNsT0VUclQ2SHdHOXU0MnVRRkQzMEhuRk1JQkFiLW5fSS1oS1pBZ2tPdk9ZNTBVNUM0enVKXzd0X2FXRHBUcWF0Vw?oc=5)
+- **49** 🇺🇸 **mega millions winning numbers dec 25** — Mega Millions winning numbers were drawn for the $90 million jackpot on Friday, Dec. 25.
+  - Angle: Mega Millions Winning Numbers for Friday, Dec. 25: $90 Million Jackpot · Show: winning numbers graphic
+  - 17 outlets · first report 20 h ago · [news](https://news.google.com/rss/articles/CBMizgFBVV95cUxQcXFNS3Awb1JQTlRLWXpGa245VXhMTzd1SzY1bTJzVUF6bDgtWUNtT3NuTy1oVWp5TzJfeVVGZVRwTzdCenpYdGltRklBcmhPQnRhaDhoRUVLMGR1V2JmaHFON05LLVBRZ2FhLXRJU0RUMHpnX3RCdnZJU1dnRkVIak9TWUt6UXpZOTUxc2QxZEdXa3F2c1U4bjM1Y2JISElOMmVOQnZrdTAza0czMmoybVZoRFFDWmluOFdoY2V4RTFlVHM4NnVGbjEybTMyQQ?oc=5)
 
 ## 🔬 SCIENCE (6) — [all](SCIENCE.md)
 - **58** 📹 **Aristotle school ancient mosaic discovery Greece** — Archaeologists in Greece uncover a massive ancient mosaic at the historic site where Aristotle taught Alexander the Great.
   - Angle: Huge Ancient Mosaic Uncovered in Greece at School Where Aristotle Taught Alexander the Great · Show: ancient mosaic excavation · Next: Archaeological findings presentation
-  - 3 outlets · first report 13 h ago · [news](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOaEdzWVNhcjNTcXE4T1JaVUNtek5aa3lHaXRCNHlQVVhJMFBPbGJKOFo1R3NteUc0d1NKclpkdE5zWGVVVVliT1JZUzduZHlxUHVVcmZTTll6RmR1TFV0VVRhRVpBS3VjV1ZodV9QWFNXX2VZemREVDg1X1ZLWEJqWVdIdVFaSUwtd3FKZUpKd05zTGZlR196MGRZX0lfVngzcDNTbWx5a0l5alBDbm40TGNiREI2bFNfZEQzd1FSR0g5bGZUZ2NWV05aZ1JJc3JWVG44UUFkY0djUQ?oc=5)
+  - 3 outlets · first report 14 h ago · [news](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOaEdzWVNhcjNTcXE4T1JaVUNtek5aa3lHaXRCNHlQVVhJMFBPbGJKOFo1R3NteUc0d1NKclpkdE5zWGVVVVliT1JZUzduZHlxUHVVcmZTTll6RmR1TFV0VVRhRVpBS3VjV1ZodV9QWFNXX2VZemREVDg1X1ZLWEJqWVdIdVFaSUwtd3FKZUpKd05zTGZlR196MGRZX0lfVngzcDNTbWx5a0l5alBDbm40TGNiREI2bFNfZEQzd1FSR0g5bGZUZ2NWV05aZ1JJc3JWVG44UUFkY0djUQ?oc=5)
 - **52** 📹 **Curiosity rover longest Mars surface mission** — NASA's Curiosity Rover made history after 14 years, becoming the longest operating surface mission on Mars.
   - Angle: NASA's Curiosity Rover Sets Record as Longest Operating Surface Mission on Mars · Show: NASA Curiosity rover on Mars · Next: NASA milestone report
-  - 4 outlets · first report 18 h ago · [news](https://news.google.com/rss/articles/CBMimwFBVV95cUxPWlVQQXE1TXUyLTNhVVViSnRLcG1PaFl2bDNWX2wydGZROEZaR1ZYUDR5RVBLOHYzd3NBQVRBSHJoaVRFSWdrY0txUkcwSThrZ2s3RGRGX0ViYVp2Wk43LXgwSllhRnpNX3hqX1ZrR2xoTkV0RW1PajBGRmVHQmlCOTk0LU8wRXRYY2pZYmIwSjRUY1J0WHFETk9BZw?oc=5)
+  - 4 outlets · first report 19 h ago · [news](https://news.google.com/rss/articles/CBMimwFBVV95cUxPWlVQQXE1TXUyLTNhVVViSnRLcG1PaFl2bDNWX2wydGZROEZaR1ZYUDR5RVBLOHYzd3NBQVRBSHJoaVRFSWdrY0txUkcwSThrZ2s3RGRGX0ViYVp2Wk43LXgwSllhRnpNX3hqX1ZrR2xoTkV0RW1PajBGRmVHQmlCOTk0LU8wRXRYY2pZYmIwSjRUY1J0WHFETk9BZw?oc=5)
 - **45** 📹 **Syria Byzantine mosaic discovery war rubble** — A rare Byzantine mosaic floor was discovered beneath war rubble in Syria, believed to belong to an early Christian church.
   - Angle: Byzantine Mosaic Found Beneath War Rubble in Syria May Belong to Early Christian Church · Show: Ancient mosaic floor uncovering · Next: Archaeological excavation report
   - 2 outlets · first report 6 h ago · [news](https://news.google.com/rss/articles/CBMivAFBVV95cUxOSHRfTGlnRkV2MUdqbEJQckdWVm1EUXVOQXBheGtsRVdzRDJTSGsyZDJrTkE2aEE2bkg5Mi1qZjVmUDJ6VmM1UzR2UlJSYk83dlFMUHdVWFZidlUxbEE4QkVGaXFYX0Z2X1hZRG5LUGVneTAxamlXWENEdUllckFaX08tVTRwWkR1TWg0VlhWMHZBREk5SlRyVjVwS0lPSGhJQWxkUHZKRkYtVUtUUVo4bVo2MXhiSEFFWUVZTg?oc=5)
@@ -340,21 +343,21 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 3 outlets · first report 31 h ago · [news](https://news.google.com/rss/articles/CBMipwFBVV95cUxNblFPSjJLTnliRUZVcWVBekk2NmdwZmo3cUFNSVZ6YkMzaUZ4eUZrUnphb1VkeWdtZ2tsaXNzU0ZmTEo0dGozU01oLXpaQ010UzhvUGlPRlpnTE9HOUktZTRYWm5ZTzUtRzF6R2hnVk50SGFrVEN3OWpBUkcyN1dSTE0zM01KVXdHZ0wyUnhDSFZaODVFbmxyTVM5eVJKdXFVcjZQVGhhSQ?oc=5)
 - **41** **Apollo 8 photo Chinese H-bomb test** — AI tool Claude spots a possible Chinese H-bomb test flash in an Apollo 8 photograph from 1968.
   - Angle: AI Tool Spots Likely 1968 Chinese H-Bomb Flash in Historic Apollo 8 Photo · Show: Apollo 8 photo flash
-  - 3 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMipgFBVV95cUxQckdKSjV5SG5jRGlaNVhWQXJ2dHNCZ1VDNmRpUGYzdC1kRzFPc3FMaGJBdmlSejB5VWpIelRrQkg0UVNQaFcyODhIR1FvU0Utclg2REEyS2gzWFdGNUEwb2I0ODVLa2QwVXJrSFFmUnlxOWxLalphUTRhTjVJalZRdVFHWHR2LVlzc2FkWW9HSkpKOUZIV1JhV0RBaWtocHdrMnhETnln?oc=5)
+  - 3 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMipgFBVV95cUxQckdKSjV5SG5jRGlaNVhWQXJ2dHNCZ1VDNmRpUGYzdC1kRzFPc3FMaGJBdmlSejB5VWpIelRrQkg0UVNQaFcyODhIR1FvU0Utclg2REEyS2gzWFdGNUEwb2I0ODVLa2QwVXJrSFFmUnlxOWxLalphUTRhTjVJalZRdVFHWHR2LVlzc2FkWW9HSkpKOUZIV1JhV0RBaWtocHdrMnhETnln?oc=5)
 
-## 🎖 MILITARY (6) — [all](MILITARY.md)
+## 🎖 MILITARY (7) — [all](MILITARY.md)
 - **64** 🎥 **KAAN-1 production fighter first flight** — Türkiye successfully flight-tested its pre-production prototype of the fifth-generation KAAN-1 stealth fighter near Ankara.
   - Angle: Türkiye’s Production-Standard KAAN-1 Stealth Fighter Completes First Flight · Show: KAAN-1 stealth fighter in flight · Next: next flight test
-  - 8 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMimgFBVV95cUxQbzZhNkp1bHRqaWh3SGpSMzVMM0FISjBFODBBUzZUNVNOckJ0ZlJMUEpMRUN6Zl9jd1dSVHJZSlpYc3hKT3ZmVktOVXAzb3ZxVjdKUXNUTzRJQjdhRmRZV2h3SjJHbWJxRmtLVlVRVHNtTmVQUXJjcnItZmtUUTYzRE9CcXptaHZXQWFqOUVZY2E4S0k0a2V5T2xn?oc=5)
+  - 8 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMimgFBVV95cUxQbzZhNkp1bHRqaWh3SGpSMzVMM0FISjBFODBBUzZUNVNOckJ0ZlJMUEpMRUN6Zl9jd1dSVHJZSlpYc3hKT3ZmVktOVXAzb3ZxVjdKUXNUTzRJQjdhRmRZV2h3SjJHbWJxRmtLVlVRVHNtTmVQUXJjcnItZmtUUTYzRE9CcXptaHZXQWFqOUVZY2E4S0k0a2V5T2xn?oc=5)
 - **64** 🎥 **KAAN-1 stealth fighter first flight** — Turkey flight-tested its pre-production prototype of the fifth-generation KAAN fighter jet near Ankara.
   - Angle: Türkiye’s Production-Standard KAAN-1 Stealth Fighter Makes First Flight · Show: stealth fighter flight footage · Next: Flight test progress reports
   - 8 outlets · first report 22 h ago · [news](https://news.google.com/rss/articles/CBMimgFBVV95cUxQbzZhNkp1bHRqaWh3SGpSMzVMM0FISjBFODBBUzZUNVNOckJ0ZlJMUEpMRUN6Zl9jd1dSVHJZSlpYc3hKT3ZmVktOVXAzb3ZxVjdKUXNUTzRJQjdhRmRZV2h3SjJHbWJxRmtLVlVRVHNtTmVQUXJjcnItZmtUUTYzRE9CcXptaHZXQWFqOUVZY2E4S0k0a2V5T2xn?oc=5)
 - **52** 📹 **Missing soldiers Malaysia Morocco rivers** — A soldier went missing after falling into Sungai Sedili during a Malaysian army exercise, while two US service members went missing in Morocco.
   - Angle: Search Underway for Missing Soldiers in Malaysia and Morocco Military Exercises · Show: river search operations · Next: Search recovery update
   - 10 outlets · first report 22 h ago · [news](https://news.google.com/rss/articles/CBMitAFBVV95cUxPUG9xMmtCV0wwdW1aOVlIMHZybVZidC1nazlSRnhwNE5mRlVhY1dOZFBpWVJJeVN1QURPc0hqVWtGY0E0QkY2V3V5QmJGQ2s2VmR6RmN4ejJzX1VQNVpBbmJCV2hTT0dEZDQzU3hqM19Ob1diUW9YOVl4LUl4ekNnel9GX1hlQ2kzLUZ2aUlzU1Vhc0VqSmFVdnBzdkJqaTZMcnRSWk1UWkxjd3lRRE1MOWZyOGI?oc=5)
+- **45** 📹 **sungai sedili missing soldier** — The body of a 19-year-old soldier who fell into Sungai Sedili during a military exercise was recovered on the second day of searches.
+  - Angle: Body of 19-Year-Old Missing Soldier Found in Sungai Sedili · Show: military search operation
+  - 10 outlets · first report 22 h ago · [news](https://news.google.com/rss/articles/CBMitAFBVV95cUxPUG9xMmtCV0wwdW1aOVlIMHZybVZidC1nazlSRnhwNE5mRlVhY1dOZFBpWVJJeVN1QURPc0hqVWtGY0E0QkY2V3V5QmJGQ2s2VmR6RmN4ejJzX1VQNVpBbmJCV2hTT0dEZDQzU3hqM19Ob1diUW9YOVl4LUl4ekNnel9GX1hlQ2kzLUZ2aUlzU1Vhc0VqSmFVdnBzdkJqaTZMcnRSWk1UWkxjd3lRRE1MOWZyOGI?oc=5)
 - **44** 🎥 **KAAN fighter jet maiden flight** — Türkiye's fifth-generation KAAN fighter jet prototype successfully completed its first flight.
   - Angle: Turkey's New KAAN Fighter Jet Takes Flight · Show: maiden flight video
-  - 13 outlets · first report 42 h ago · [news](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNy1YaTBNdXlwV2FhSDFmdXhYMWo4S0dMRGNuN3BOSElyTWdfdnlkY2dueTJvNkpuNHZkM1U5aV9vOWJEQmt3MnhfRk5KSGZEMFRsUkN5U094OHhiczJlTXFBUm1vZ09hb0dfVU1RUzhsTnlvWGZpU2lpcDJzdHBuSFZwRDdGNm9uSTJDblFRdkl4MWFfR29qMlZUdnRGdzJwODZNZDJDdE9PWmM?oc=5)
-- **43** 🎥 **KAAN fighter jet flight** — The production-standard prototype of Turkey's KAAN fifth-generation fighter jet has completed its first flight.
-  - Angle: Turkey's KAAN stealth fighter completes successful maiden flight · Show: flight footage
   - 13 outlets · first report 42 h ago · [news](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNy1YaTBNdXlwV2FhSDFmdXhYMWo4S0dMRGNuN3BOSElyTWdfdnlkY2dueTJvNkpuNHZkM1U5aV9vOWJEQmt3MnhfRk5KSGZEMFRsUkN5U094OHhiczJlTXFBUm1vZ09hb0dfVU1RUzhsTnlvWGZpU2lpcDJzdHBuSFZwRDdGNm9uSTJDblFRdkl4MWFfR29qMlZUdnRGdzJwODZNZDJDdE9PWmM?oc=5)
