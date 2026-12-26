@@ -1,5 +1,5 @@
 {
- "ai_calls": 170,
+ "ai_calls": 171,
  "alerts": [],
  "blocked": [
   {
@@ -1028,6 +1028,34 @@
    "score": 10,
    "story": "brazil-retirement-home-fire",
    "title": "Brazil Retirement Home Fire Kills 14",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "titanic-historical-reference",
+   "title": "In the midst of World War II, American pilot Charlie Brown was struggling to keep his heavily damaged B 17 Flying Fortress in the air after a devastat [DY jtP0IKs9] #FirstVideoChallenge #ThePawfectMoment",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "seoul-ship-collision-spill",
+   "title": "South Korea Scrambles to Contain Oil Spill After Two Tankers Collide",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "highway-accident",
+   "title": "One killed, another injured after tanker crashes into Sargodha toll plaza",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "local-medical-emergency",
+   "title": "Unidentified Man’s Body Recovered From Drain in Lahore",
    "us": false
   }
  ],
