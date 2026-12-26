@@ -1,5 +1,5 @@
 {
- "ai_calls": 225,
+ "ai_calls": 232,
  "alerts": [],
  "blocked": [
   {
@@ -1459,6 +1459,41 @@
    "score": 45,
    "story": "narsingdi-ferry-fire",
    "title": "Miscreants set fire to ferry in Narsingdi, two engines burnt!",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "schooner-roseway-water-ingress",
+   "title": "Still Alive! Roseway Survives Gale in South End",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "highway-accident",
+   "title": "Five killed as car plunges beneath chemical tanker on Dlh-Mum expressway in Dausa",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "charisma-boat-sinking",
+   "title": "Charisma Boat Sinks at Ala Wai Harbor, Honolulu",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "tasmania-boating-tragedy",
+   "title": "Tributes for victims of Tasmania's worst recreational boating tragedy in decades",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 35,
+   "story": "coast-guard-missing-person-search",
+   "title": "Two anglers rescued after three hours in the sea off Roquetas",
    "us": false
   }
  ],
