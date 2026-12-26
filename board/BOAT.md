@@ -1,4 +1,4 @@
-# News board — Sat 26 Dec 14:40 Vilnius
+# News board — Sat 26 Dec 15:09 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -8,7 +8,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 36 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9wcXVNajBwYlJjLXdxaEJLYkRfVkNuRjlrdS02WXNlWXZmeWtITlhXakdSWWd1QUJMOXdMWFVRTmMtZEhiaUpxaXJmb1drYXYwNV9yVGZ2QTFkQQ?oc=5)
 - **66** 🇺🇸 📹 **Tampa Bay missing jet skier search** — The U.S. Coast Guard launched a search operation in Tampa Bay waters for a missing 37-year-old jet skier from Manatee County.
   - Angle: Coast Guard scours Tampa Bay for missing 37-year-old Manatee County jet skier · Show: Coast Guard helicopter search · Next: Coast Guard search update
-  - 2 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMinwFBVV95cUxPanZ2WFJjVWJJekZ5bV96cmFQNXdNOEZQWnhxcTFnSjl0NzRrY05WODRFUm1DUGx5Rm5nWDFsZFZoWHpZWWNpYkpvejloeEZOaVZ3M2l0RlZZRHROZ1NfQ0wwUFhSYjF2cURva3d4c0pYWk4ycllmWllreG1hSkVDOENHMGI5ZzN0UHdETzJ3MzZiU2Vna3lYSkhtb1hPRW8?oc=5)
+  - 2 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMinwFBVV95cUxPanZ2WFJjVWJJekZ5bV96cmFQNXdNOEZQWnhxcTFnSjl0NzRrY05WODRFUm1DUGx5Rm5nWDFsZFZoWHpZWWNpYkpvejloeEZOaVZ3M2l0RlZZRHROZ1NfQ0wwUFhSYjF2cURva3d4c0pYWk4ycllmWllreG1hSkVDOENHMGI5ZzN0UHdETzJ3MzZiU2Vna3lYSkhtb1hPRW8?oc=5)
 - **60** 📹 **Gulf of Oman oil tanker projectile strike** — A projectile strike on an oil tanker off the coast of Oman left two Indian sailors missing and three injured.
   - Angle: Two Indian Sailors Missing After Projectile Strikes Oil Tanker Off Oman Coast · Show: damaged tanker rescue footage · Next: Maritime rescue search update
   - 19 outlets · first report 40 h ago · [news](https://news.google.com/rss/articles/CBMiekFVX3lxTFBqcVRfcXVoWnhnQUstWENDZENpRjJnRlhDUXdaT2lRNWgyWGtwUXFIc2wwd0FfVGJsTUxFcldyd2NyTkFyWFNUY2ViSmFQMzNmUUFPZnhjeUFkQ0p1ZnBkYUF2VjlFa0kwSHVPX2VpN2lOeHpqSy1fbS1B?oc=5)
@@ -26,10 +26,10 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 4 outlets · first report 20 h ago · [news](https://news.google.com/rss/articles/CBMizgFBVV95cUxNdEl0bi11bUFNYl9ITWl1MFYwM2R6U3l6MnJaNTI5Ql9fb05pVFhrX1k0MFdYOXdaMVVqeXNLR0FjVnhBN05JZkxIcU5zVU1HTFdFQ05kUUpjV0pRQk96M0tJSnZNb3lPN05SYTVQVVo5N2E2MUhrLUpvYUJEYkNFc2ZMdVZXLU42RkktZkYwUm02alVZZzRkWDZ4YnlHdWZPekFWY2xsbUJJZ0hxOUxaT2NqTW5qd0dSbm5aRnBNNWpnN3pDOWpHQjBNckdOUQ?oc=5)
 - **60** 🇺🇸 📹 **Tampa Bay missing jet skier** — U.S. Coast Guard searches Tampa Bay waters for a missing 37-year-old Manatee County jet skier.
   - Angle: Coast Guard Scours Tampa Bay for Missing 37-Year-Old Jet Skier · Show: Coast Guard search boat · Next: Search updates
-  - 2 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMinwFBVV95cUxPanZ2WFJjVWJJekZ5bV96cmFQNXdNOEZQWnhxcTFnSjl0NzRrY05WODRFUm1DUGx5Rm5nWDFsZFZoWHpZWWNpYkpvejloeEZOaVZ3M2l0RlZZRHROZ1NfQ0wwUFhSYjF2cURva3d4c0pYWk4ycllmWllreG1hSkVDOENHMGI5ZzN0UHdETzJ3MzZiU2Vna3lYSkhtb1hPRW8?oc=5)
+  - 2 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMinwFBVV95cUxPanZ2WFJjVWJJekZ5bV96cmFQNXdNOEZQWnhxcTFnSjl0NzRrY05WODRFUm1DUGx5Rm5nWDFsZFZoWHpZWWNpYkpvejloeEZOaVZ3M2l0RlZZRHROZ1NfQ0wwUFhSYjF2cURva3d4c0pYWk4ycllmWllreG1hSkVDOENHMGI5ZzN0UHdETzJ3MzZiU2Vna3lYSkhtb1hPRW8?oc=5)
 - **58** 📹 **south korea cargo ships collision oil spill** — Cargo ships collided off Jindo, South Korea, resulting in an estimated 422 kiloliter Bunker C oil spill.
   - Angle: Cargo Ships Collide Off Jindo Causing Major Oil Spill · Show: oil spill and damaged ships aerials
-  - 2 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMiUkFVX3lxTE15S1BtdjgydkpncTlaWXJXWUJIbTBzOHAySXRINWFrNzZnTWIzTmFMVURCYVBFenZWRndkdUlmMDdoWlBCTVc4SmNxVzI1NS10amc?oc=5)
+  - 2 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMiUkFVX3lxTE15S1BtdjgydkpncTlaWXJXWUJIbTBzOHAySXRINWFrNzZnTWIzTmFMVURCYVBFenZWRndkdUlmMDdoWlBCTVc4SmNxVzI1NS10amc?oc=5)
 - **55** 🇺🇸 **Martha's Vineyard boat check drowning** — A Martha's Vineyard man who went to check on his boat during the Christmas Eve storm was pulled dead from a pond.
   - Angle: Martha's Vineyard Man Found Dead in Pond After Checking on Boat During Storm · Show: Pond search operations · Next: Medical examiner findings
   - 3 outlets · first report 20 h ago · [news](https://news.google.com/rss/articles/CBMizgFBVV95cUxNdEl0bi11bUFNYl9ITWl1MFYwM2R6U3l6MnJaNTI5Ql9fb05pVFhrX1k0MFdYOXdaMVVqeXNLR0FjVnhBN05JZkxIcU5zVU1HTFdFQ05kUUpjV0pRQk96M0tJSnZNb3lPN05SYTVQVVo5N2E2MUhrLUpvYUJEYkNFc2ZMdVZXLU42RkktZkYwUm02alVZZzRkWDZ4YnlHdWZPekFWY2xsbUJJZ0hxOUxaT2NqTW5qd0dSbm5aRnBNNWpnN3pDOWpHQjBNckdOUQ?oc=5)
@@ -57,9 +57,12 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **52** 📹 **Jindo vessel collision oil spill** — Two tankers collided off the coast of Jindo, South Korea, causing a significant oil spill.
   - Angle: Tankers collide off South Korea, massive oil spill underway · Show: oil spill aerials · Next: containment progress report
   - 5 outlets · first report 22 h ago · [news](https://news.google.com/rss/articles/CBMikgFBVV95cUxNZlFiVGdWT0dFN3BHWlY2QzR6dUtNWmpBVzA2N0lvQXlOZ0JzWUpYWnAwU3pWazdfQ1RZU1RJeTN6WmtKY2VBamhMOG5ySzBYSWRYelltOG1VOF9JbXY1REFZazJkSlJMVXRuZHhoVnkyUWRiY3JUY1NhRUx0UktWTnNETm5DLXBMUm5saXFNbVBMdw?oc=5)
+- **52** 📹 **Jindo tanker collision and oil spill** — A ship collision off the coast of Jindo, South Korea, resulted in a 422,000-liter oil spill.
+  - Angle: 422,000 liters of oil spilled in South Korea tanker collision · Show: oil spill aerials · Next: cleanup progress report
+  - 16 outlets · first report 23 h ago · [news](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9wcXVNajBwYlJjLXdxaEJLYkRfVkNuRjlrdS02WXNlWXZmeWtITlhXakdSWWd1QUJMOXdMWFVRTmMtZEhiaUpxaXJmb1drYXYwNV9yVGZ2QTFkQQ?oc=5)
 - **51** 📹 **Tasmania boat accident deaths** — The bodies of two men missing in a Tasmania boat accident are found, bringing the overall death toll to five.
   - Angle: Bodies of Two Missing Men Found in Tasmania Boat Accident as Death Toll Rises to Five · Show: search boat footage · Next: Coroner's report
-  - 2 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQV1p3azhhWVludTIzMkZwYm1TREhzSjlEZ2o2V0MxSjJnN2NYUTZyVWN5eThBaUdwUUpVOTgzTTVwdVo3V1FhZW9vNzVDNXdEWkd4QjVCR0p2bVcwWGZQdVNlLWhvQTFTclQ3NXFhQjNpUkxfQktlSGNVZVl4dl9POGViXy1raTF5cG1RaHBPaEVaVUQ0YjdhSEpGVFRvRnJjQmV0Q2NBN0s4WWtTN1phRUR0eVF3TEFacHlfQzJKdnZjUDZzcDhDWXlxd1RlMGlGRGtoRw?oc=5)
+  - 2 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQV1p3azhhWVludTIzMkZwYm1TREhzSjlEZ2o2V0MxSjJnN2NYUTZyVWN5eThBaUdwUUpVOTgzTTVwdVo3V1FhZW9vNzVDNXdEWkd4QjVCR0p2bVcwWGZQdVNlLWhvQTFTclQ3NXFhQjNpUkxfQktlSGNVZVl4dl9POGViXy1raTF5cG1RaHBPaEVaVUQ0YjdhSEpGVFRvRnJjQmV0Q2NBN0s4WWtTN1phRUR0eVF3TEFacHlfQzJKdnZjUDZzcDhDWXlxd1RlMGlGRGtoRw?oc=5)
 - **49** 🇺🇸 **Martha's Vineyard boat check death** — A Martha's Vineyard man who went to check on his boat during the Christmas Eve storm was found dead in a pond.
   - Angle: Martha's Vineyard man pulled dead from pond after checking on boat during storm · Show: photos
   - 3 outlets · first report 20 h ago · [news](https://news.google.com/rss/articles/CBMizgFBVV95cUxNdEl0bi11bUFNYl9ITWl1MFYwM2R6U3l6MnJaNTI5Ql9fb05pVFhrX1k0MFdYOXdaMVVqeXNLR0FjVnhBN05JZkxIcU5zVU1HTFdFQ05kUUpjV0pRQk96M0tJSnZNb3lPN05SYTVQVVo5N2E2MUhrLUpvYUJEYkNFc2ZMdVZXLU42RkktZkYwUm02alVZZzRkWDZ4YnlHdWZPekFWY2xsbUJJZ0hxOUxaT2NqTW5qd0dSbm5aRnBNNWpnN3pDOWpHQjBNckdOUQ?oc=5)
@@ -68,13 +71,13 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 23 outlets · first report 32 h ago · [news](https://news.google.com/rss/articles/CBMifEFVX3lxTE1RUkVYa05Fcjd4Ym1GUXJsZ24tcGFwbVNoUU9xMXdaMTAydVh0bmVpc2w3TnVNS2Nhc3ItdUdFSkxUVHNEZWRzVHg4MVRJVHp2SE1hTWd4QlpITWs4NGdBR1hsSHVjT1FWdmwwUmtCUWFZMTFOdmJwc1djYUw?oc=5)
 - **47** 📹 **Tasmania boat capsized five dead** — The death toll rose to five after search teams recovered the bodies of two men following a boat capsize off Tasmania that also claimed three children.
   - Angle: Bodies of two more men found as Tasmania boat accident death toll rises to five · Show: search and rescue marine boats · Next: Coroner inquest report
-  - 9 outlets · first report 35 h ago · [news](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQV1p3azhhWVludTIzMkZwYm1TREhzSjlEZ2o2V0MxSjJnN2NYUTZyVWN5eThBaUdwUUpVOTgzTTVwdVo3V1FhZW9vNzVDNXdEWkd4QjVCR0p2bVcwWGZQdVNlLWhvQTFTclQ3NXFhQjNpUkxfQktlSGNVZVl4dl9POGViXy1raTF5cG1RaHBPaEVaVUQ0YjdhSEpGVFRvRnJjQmV0Q2NBN0s4WWtTN1phRUR0eVF3TEFacHlfQzJKdnZjUDZzcDhDWXlxd1RlMGlGRGtoRw?oc=5)
+  - 9 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQV1p3azhhWVludTIzMkZwYm1TREhzSjlEZ2o2V0MxSjJnN2NYUTZyVWN5eThBaUdwUUpVOTgzTTVwdVo3V1FhZW9vNzVDNXdEWkd4QjVCR0p2bVcwWGZQdVNlLWhvQTFTclQ3NXFhQjNpUkxfQktlSGNVZVl4dl9POGViXy1raTF5cG1RaHBPaEVaVUQ0YjdhSEpGVFRvRnJjQmV0Q2NBN0s4WWtTN1phRUR0eVF3TEFacHlfQzJKdnZjUDZzcDhDWXlxd1RlMGlGRGtoRw?oc=5)
 - **46** 📹 **Tampa Bay missing jet skier search** — The U.S. Coast Guard searched Tampa Bay waters for a missing 37-year-old Manatee County jet skier.
   - Angle: Coast Guard Scours Tampa Bay for Missing 37-Year-Old Jet Skier · Show: Coast Guard search video · Next: Coast Guard search update
-  - 2 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMinwFBVV95cUxPanZ2WFJjVWJJekZ5bV96cmFQNXdNOEZQWnhxcTFnSjl0NzRrY05WODRFUm1DUGx5Rm5nWDFsZFZoWHpZWWNpYkpvejloeEZOaVZ3M2l0RlZZRHROZ1NfQ0wwUFhSYjF2cURva3d4c0pYWk4ycllmWllreG1hSkVDOENHMGI5ZzN0UHdETzJ3MzZiU2Vna3lYSkhtb1hPRW8?oc=5)
+  - 2 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMinwFBVV95cUxPanZ2WFJjVWJJekZ5bV96cmFQNXdNOEZQWnhxcTFnSjl0NzRrY05WODRFUm1DUGx5Rm5nWDFsZFZoWHpZWWNpYkpvejloeEZOaVZ3M2l0RlZZRHROZ1NfQ0wwUFhSYjF2cURva3d4c0pYWk4ycllmWllreG1hSkVDOENHMGI5ZzN0UHdETzJ3MzZiU2Vna3lYSkhtb1hPRW8?oc=5)
 - **45** 📹 **Jindo cargo ships collision oil spill** — Cargo ships collide off Jindo spilling Bunker C oil as damaged vessel enters Mokpo port for sealing.
   - Angle: Cargo Ships Collide Off Jindo, Spilling Bunker C Oil · Show: damaged vessel in port
-  - 2 outlets · first report 22 h ago · [news](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBXeU1ua01PUXdxZnQtMi1zY1Z3UTNpNW8tSUpVQmtRZFRJQlJGNURJTG9uSy1ac3F6eVRqMmJvbTVncGI3WTRyVFMxRnBFNmlPM2hSYzN3?oc=5)
+  - 2 outlets · first report 23 h ago · [news](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBXeU1ua01PUXdxZnQtMi1zY1Z3UTNpNW8tSUpVQmtRZFRJQlJGNURJTG9uSy1ac3F6eVRqMmJvbTVncGI3WTRyVFMxRnBFNmlPM2hSYzN3?oc=5)
 - **45** 📹 **Jindo ship collision oil spill** — A ship collision off Jindo resulted in a 422,000-liter bunker fuel oil spill.
   - Angle: 422,000 Liters of Oil Spilled in Jindo Ship Collision · Show: oil spill aerials
-  - 2 outlets · first report 5 h ago · [news](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1IeDZhQ3F3MkZ5M1Z5VzZZRy14N2VzUnJsU0lWRmNoeXhyelVzT2ZzcjR1MnZPY2Q1OGNLN3RSVUNxb3F1ODFHclBYb1RadWxXTFdfYzFBaVhoYXBhMURNeEVLZnA?oc=5)
+  - 2 outlets · first report 6 h ago · [news](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1IeDZhQ3F3MkZ5M1Z5VzZZRy14N2VzUnJsU0lWRmNoeXhyelVzT2ZzcjR1MnZPY2Q1OGNLN3RSVUNxb3F1ODFHclBYb1RadWxXTFdfYzFBaVhoYXBhMURNeEVLZnA?oc=5)

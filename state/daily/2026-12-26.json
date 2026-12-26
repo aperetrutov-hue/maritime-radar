@@ -1,5 +1,5 @@
 {
- "ai_calls": 176,
+ "ai_calls": 181,
  "alerts": [],
  "blocked": [
   {
@@ -1101,6 +1101,27 @@
    "score": 30,
    "story": "hms-victory-recovery",
    "title": "Britain wants to raise a sunken warship carrying gold from the seabed",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "south-jeolla-ferry-disruption",
+   "title": "Vehicles Stranded, Flights and Ferries Disrupted as Heavy Snow Hits Jeonnam-Gwangju",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "victory-ships-maintenance",
+   "title": "Victory Ships Undergo Drydock and Maintenance",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "stena-scandinavica-overboard",
+   "title": "31-yo Dutch woman missing after falling overboard from Stena Scandinavica ferry",
    "us": false
   }
  ],

@@ -526,9 +526,9 @@
   "last_check": "2026-12-26T12:10:51+00:00",
   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1oaWNDRklmcmhEcDlmUkpqd21LTFpRaVNCT1NMNHR5enpaM0hoOUxuRGEzSUpidkpXRTRraTBsb1FMMFFYLVU0ck9KWTgyd1FJaHFyYUY4WWd5ZDhjNkJXMUtzYXFSMnlGOXVhMGJn?oc=5",
   "next": "NTSB preliminary report",
-  "next_date": "2027-01-26",
+  "next_date": "2027-01-25",
   "niche": "FLIGHT",
-  "one_line": "An Airbus A320 made an emergency landing after a fire broke out in an overhead bin.",
+  "one_line": "An Airbus A320 was forced to make an emergency landing after flames erupted from an overhead bin.",
   "topic": "Airbus A320 overhead bin fire",
   "waves": []
  },
@@ -2793,6 +2793,16 @@
   "topic": "Calgary boy killed avalanche Quartz Creek BC",
   "waves": []
  },
+ "california-atmospheric-river": {
+  "added": "2026-12-26T13:09:35+00:00",
+  "first": "2026-12-25T18:06:29+00:00",
+  "last_check": "2026-12-26T13:09:35+00:00",
+  "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA1a3UyNVJNNkZRdk5yeXAyai01bUxsSjN4emFmdjVEa0MzSEZKYnk2bTNoeHNFSFF0ekx3Q2xnZjVZbzVDcXlsX21EbzdoUlNpOEg5bFY5eWJIU2M2blAyNDJvQzRGWW82dzNzTkJTbDRuQXNkTDRMN2VCSdIBgAFBVV95cUxNYWUwWDBpUjNpQ3JtajRVaHB3cngydXFudXRDcnl0VFJmQmFEQVhZSGVkR3czQUk5R3d3dV95ZVNzWFdSUHNuT3RCWXdDOVpfdEFiSndtc3o3SGxfS3NMTGVtUnpvZlBsWGJBckd5cHE5cGk2UHNSdlBSOTN1Y2JwQg?oc=5",
+  "niche": "WEATHER",
+  "one_line": "Southern California faces ongoing flood risks and $16.6 million in damage from recent atmospheric river events.",
+  "topic": "California atmospheric river",
+  "waves": []
+ },
  "california-avalanche-lawsuit": {
   "added": "2026-12-15T06:49:32+00:00",
   "first": "2026-12-13T11:19:30+00:00",
@@ -3480,7 +3490,7 @@
  "chp-shooting-10-freeway-rosemead": {
   "added": "2026-12-15T12:57:09+00:00",
   "first": "2026-12-15T02:00:00+00:00",
-  "last_check": "2026-12-23T12:45:38+00:00",
+  "last_check": "2026-12-26T13:09:35+00:00",
   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWldrZHZvMUthbGprd1RFOEJkUXl1dkZ3OWVhYXl0Ykkwa1BGSkJneHVLc2xYRWtVcVpBTTVvUWVOWDJHMzZaZkZaMEEtSE9scjBweC1nVDMxZHF6R0JCSmN5QV9oTFdudVlfWGE0Vmh6Q1A5UjZSMUpUU3k2eXhOVnB3d1NYc2ZxY0ZmLUZ3Ri02bTl2YmZNSHo0bjhHVXhv0gGmAUFVX3lxTE5BTjJ1WHNHaEVSMlNVZmtBdmVFbHFmcDMwWEdTSUJnNnV2SmhzdGxLbzU4WjZsb1o0TjhoTF9zNzl0aWdFZGpiel9FOG1kX2d4cTY2bUFpSGgzVXpTYUF3Ml9xZ3B1cmJCelp2UkEyNXhhaS1VZC1QcVIwVFMyNm9Oc2Z5bkt0MjQ5d2FhZFl4bkZWQTQycnhSeEZvTF94RWw5WXJZUXc?oc=5",
   "next": "Release of bodycam footage or the official investigation report",
   "next_date": "2027-01-15",
@@ -5044,6 +5054,28 @@
   "topic": "East Coast bomb cyclone",
   "waves": []
  },
+ "east-coast-bomb-cyclone-december-2026": {
+  "added": "2026-12-26T13:09:35+00:00",
+  "first": "2026-12-25T11:05:00+00:00",
+  "last_check": "2026-12-26T13:09:35+00:00",
+  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQLVpURFY4YktsWDJkV2RXeC12MlY1dVd0X1gwUFJUX1o0ZGFpTllFejdGdW5HbXlYcHRtZTl4LURnN0tpak1QWHd0TzdiXzJ2Z2M1TXNIaXVreEh6QnZUeGozalNqNGtCZ3pFV1dsNVY1YmtLemN3OWlNaEV1aWVFcFk1cWpRM2U1N1JaVjVyU19EVjhiLUtSbnBKeWhVM3c0NkR3?oc=5",
+  "next": "Official landfall and damage reports",
+  "next_date": "2026-12-28",
+  "niche": "WEATHER",
+  "one_line": "A potential bomb cyclone is forecast to hit the US Northeast, bringing severe flooding and damaging winds.",
+  "topic": "East Coast bomb cyclone forecast",
+  "waves": [
+   {
+    "at": "2026-12-26T13:09:35+00:00",
+    "headline": "‘Nasty nor’easter’ may become a bomb cyclone, delivering a second jolt to Northeast after Christmas storm",
+    "kind": "other",
+    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQbmx3ZF9DXzRJdThZNjc0NFYyRG92SDI0dE5TeVp0cnFLSVowUTVfSVBXam1QelpZb1FBVXp3VnBuMDE0LXBxbDJDbkNrVUlKalEzRmVZejFZODVsSGlrd3U2UUdSc3VPdGtpVnRoaHEzSFVtVzFoc2tzWEFYaHA4c0F6MjltRkpDR0dkRWRXcW0wLW54QzJBLWVjRWk1eTdvcDZoYjd2TnM5QzN0R1JFZ0hxa0pVUFJIZ3RIRmNLMTNZelRUQUx1UUNPdU1YODRUUjFlS19pRkRSYXhTU0ppUl92UG9JSGl1ZmVn?oc=5",
+    "outlets": 2,
+    "size": 6,
+    "what": "Meteorologists have upgraded the forecast for the upcoming storm to a potential bomb cyclone expected to impact the Northeast on Monday."
+   }
+  ]
+ },
  "east-coast-bomb-cyclone-forecast": {
   "added": "2026-12-25T19:26:21+00:00",
   "first": "2026-12-25T11:05:00+00:00",
@@ -5231,7 +5263,7 @@
  "epstein-files-bill-veto-override": {
   "added": "2026-12-17T20:00:57+00:00",
   "first": "2026-12-17T15:40:00+00:00",
-  "last_check": "2026-12-23T12:45:38+00:00",
+  "last_check": "2026-12-26T13:09:35+00:00",
   "link": "https://youtu.be/iso7jt111EY",
   "next": "Lawsuits and document releases",
   "next_date": "2027-01-15",
@@ -6481,7 +6513,7 @@
  "florida-learjet-crash-ntsb-preliminary": {
   "added": "2026-12-17T01:46:07+00:00",
   "first": "2026-12-16T23:34:43+00:00",
-  "last_check": "2026-12-23T12:45:38+00:00",
+  "last_check": "2026-12-26T13:09:35+00:00",
   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNOWF0b3l3WDl6a1NpanlwVERQRTdUVjhoSUtQbnNpaEZNMlQ2eTRreVd1enhDN1dDektLUTNfNFBFbzY4ejA0Z2ZVbExSb09DZGtqQXM4NnBNVkFZQnVHN0VMZ0tndVNoZnY4bXZVaGllaHhfTTZtSHNGVjMzY1JxSVkyZDhZdGVnZHduMk5xdmRTa0xPdlJTXw?oc=5",
   "next": "NTSB preliminary report follow-up",
   "next_date": "2027-01-17",
@@ -9382,8 +9414,8 @@
   "first": "2026-12-23T15:02:42+00:00",
   "last_check": "2026-12-26T12:40:28+00:00",
   "link": "https://youtu.be/ndCQjT4IM34",
-  "next": "Official findings from the OSHA investigation",
-  "next_date": "2027-01-15",
+  "next": "OSHA investigation report",
+  "next_date": "2027-01-26",
   "niche": "ENG",
   "one_line": "Three workers were buried when a warehouse wall collapsed in Laredo.",
   "topic": "Laredo warehouse collapse",
@@ -10609,7 +10641,7 @@
   "next": "reopening of PCH",
   "next_date": "2026-12-28",
   "niche": "ROAD",
-  "one_line": "A landslide has forced the closure of the Pacific Coast Highway near the Los Angeles and Ventura county line on Christmas Day.",
+  "one_line": "A massive landslide closed the Pacific Coast Highway near Malibu on Christmas Day.",
   "topic": "Malibu PCH landslide",
   "waves": []
  },
@@ -13136,7 +13168,7 @@
  "our-bayesian": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2024-08-19T00:00:00+00:00",
-  "last_check": "2026-12-26T06:49:27+00:00",
+  "last_check": "2026-12-26T13:09:35+00:00",
   "niche": "BOAT",
   "one_line": "superyacht Bayesian sank off Porticello Sicily, 7 dead, MAIB and Italian probe",
   "ours": true,
@@ -13156,7 +13188,7 @@
  "our-carlin-tunnel": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-12-10T00:00:00+00:00",
-  "last_check": "2026-12-26T06:49:27+00:00",
+  "last_check": "2026-12-26T13:09:35+00:00",
   "next": "Official cause determination and final investigation report",
   "next_date": "2027-01-15",
   "niche": "ENG",
@@ -13217,7 +13249,7 @@
  "our-flatbush-collapse": {
   "added": "2026-12-22T14:37:41+00:00",
   "first": "2026-11-11T00:00:00+00:00",
-  "last_check": "2026-12-26T06:49:27+00:00",
+  "last_check": "2026-12-26T13:09:35+00:00",
   "next": "Response from the defendants or updates from the Department of Buildings investigation",
   "next_date": "2027-01-15",
   "niche": "ENG",
@@ -13240,7 +13272,7 @@
  "our-hudson-helicopter": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2025-04-10T00:00:00+00:00",
-  "last_check": "2026-12-26T06:49:27+00:00",
+  "last_check": "2026-12-26T13:09:35+00:00",
   "next": "Final safety recommendations for tour operators",
   "next_date": "2027-02-01",
   "niche": "FLIGHT",
@@ -13272,7 +13304,7 @@
  "our-i64-afton-rockslide": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-12-15T00:00:00+00:00",
-  "last_check": "2026-12-26T06:49:27+00:00",
+  "last_check": "2026-12-26T13:09:35+00:00",
   "next": "Full reopening of I-64",
   "next_date": "2027-01-15",
   "niche": "ENG",
@@ -18658,12 +18690,12 @@
   "added": "2026-12-25T15:03:07+00:00",
   "first": "2026-12-24T21:17:00+00:00",
   "last_check": "2026-12-25T15:03:07+00:00",
-  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaGRJYUc0dVJFMFJYaWtQV1lGRVU1ckV6a2k4ZThoWVIzQ0hTT3YxMFFrY19CbG44aXpzQjFGbEpYWDRib2tGMzFsYi1FX1NPa25MN1FPVWl3MWR4elJqOUJiUk9pRG55aEkwZDUtQVBOdGE1OEdpaldBUU5ISVpZZUp6R096bkJMNVZ2djhTX2hiLVo4czJ6dEJEUTM0U1UtdGFR?oc=5",
-  "next": "damage assessment report",
+  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdGxOZ3R1a2pzT2g3MWplZ0dlTXFXTEFUcTc3d3g5T19pczNqM2x4OUpLcmpDdDRseWNQLU9jcy1rMDV0cVVhTFFaa2hQTXpaU3FRcnBvVVg2a1l3NDRhVG12MnFsSmpfbnItbnpEaUtmTHpKd193NlRfSUs0NlBXV0ZQbXFLR2RFcGpUc2RRTkpaeU9YTnVhamR6ajk2VnhTV2lPV0FERk5zZDctMXdleVNXMkhBY01ORzh3?oc=5",
+  "next": "power restoration updates",
   "next_date": "2026-12-27",
   "niche": "WEATHER",
-  "one_line": "A powerful Christmas storm has caused hundreds of flight cancellations and left thousands without power across the US.",
-  "topic": "US Christmas storm 2026",
+  "one_line": "A severe winter storm caused widespread travel chaos and power outages for hundreds of thousands of Americans over the Christmas holiday.",
+  "topic": "US Christmas winter storm",
   "waves": []
  },
  "us-christmas-storm-outages": {
