@@ -2394,6 +2394,41 @@
   "topic": "Brazil coast oil spill",
   "us": false
  },
+ "brazil-retirement-home-fire": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-26T11:41:47+00:00",
+  "brk_score": 10,
+  "first_seen": "2026-12-26T11:41:47+00:00",
+  "headlines": [
+   "Brazil Retirement Home Fire Kills 14"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-26T11:41:47+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE90SFhZQ19PSnBwcHpBRFBhM2VLeERWZjh4S3gwMmt5UWNlRFBQX2R3bS1Sd19GQTNMclNGWWd6QkxNZ2FOLVdjckU1ZWYyUnFKWEZ2Y29LUFNCOWRoZ255ZXVQa2FxN25rR2pYazRoUGU?oc=5",
+   "published": "2026-12-26T11:32:19+00:00",
+   "title": "Brazil Retirement Home Fire Kills 14"
+  },
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE90SFhZQ19PSnBwcHpBRFBhM2VLeERWZjh4S3gwMmt5UWNlRFBQX2R3bS1Sd19GQTNMclNGWWd6QkxNZ2FOLVdjckU1ZWYyUnFKWEZ2Y29LUFNCOWRoZ255ZXVQa2FxN25rR2pYazRoUGU?oc=5",
+  "names": [],
+  "one_line": "A tragic fire at a retirement home in Brazil has resulted in 14 deaths.",
+  "recent": [
+   {
+    "published": "2026-12-26T11:32:19+00:00",
+    "source": "WE News English",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "WE News English"
+  ],
+  "title": "Brazil Retirement Home Fire Kills 14",
+  "topic": "Brazil retirement home fire",
+  "us": false
+ },
  "brazil-submarine-trials": {
   "alerted": null,
   "big_sent": false,
@@ -14200,6 +14235,41 @@
   ],
   "title": "Antigua Welcomes MSC World Europa as Its Largest Ship Ever",
   "topic": "MSC World Europa arrival",
+  "us": false
+ },
+ "mv-barima-sinking": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-26T11:41:47+00:00",
+  "headlines": [
+   "Guyana’s MV Barima sank in July. A family is still waiting to bury a son."
+  ],
+  "hot": null,
+  "last_seen": "2026-12-26T11:41:47+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQ1JBOVFCVWFRa0RCNnRUQ00tRWdBSGFTc05tdFdfelZiRVZGWnAyNWV3VERfNE9OcW5WMElUWnYtRkdOaDFtVTZ6ZFVKNU11dFR1MTlfcnJ1ejVrbXd5UWZEdEhmV2ViUWUyVkpoRmJBVnREMk1lRmJuVF9RZk5CaV91YWx1Y184Wk1qTnF2eVY3V28?oc=5",
+   "published": "2026-12-26T11:37:27+00:00",
+   "title": "Guyana’s MV Barima sank in July. A family is still waiting to bury a son."
+  },
+  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQ1JBOVFCVWFRa0RCNnRUQ00tRWdBSGFTc05tdFdfelZiRVZGWnAyNWV3VERfNE9OcW5WMElUWnYtRkdOaDFtVTZ6ZFVKNU11dFR1MTlfcnJ1ejVrbXd5UWZEdEhmV2ViUWUyVkpoRmJBVnREMk1lRmJuVF9RZk5CaV91YWx1Y184Wk1qTnF2eVY3V28?oc=5",
+  "names": [
+   "MV Barima"
+  ],
+  "one_line": "A family continues to seek closure months after the sinking of the MV Barima in Guyana.",
+  "recent": [
+   {
+    "published": "2026-12-26T11:37:27+00:00",
+    "source": "Antigua News",
+    "trade": false
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "Antigua News"
+  ],
+  "title": "Guyana’s MV Barima sank in July. A family is still waiting to bury a son.",
+  "topic": "MV Barima sinking",
   "us": false
  },
  "mv-bharat-seema-complaints": {

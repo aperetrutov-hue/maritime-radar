@@ -1,5 +1,5 @@
 {
- "ai_calls": 162,
+ "ai_calls": 167,
  "alerts": [],
  "blocked": [
   {
@@ -216,6 +216,21 @@
    "conf": 90,
    "reason": "US naval presence near Cuba amid rumors of potential military conflict.",
    "title": "DW News. . Passengers of a cruise ship recorded a US navy warship off the coast of Cuba over the Christmas holidays. This comes as rumors of a potential US military invasion in the island nation are mounting. #dwnews"
+  },
+  {
+   "conf": 85,
+   "reason": "Naval movements in a potential conflict zone",
+   "title": "US warship spotted near Cuba: ‘Wow, this is crazy’"
+  },
+  {
+   "conf": 85,
+   "reason": "Naval movements in a potential conflict zone",
+   "title": "US warship spotted off Cuba as military movements fuel fears of confrontation"
+  },
+  {
+   "conf": 85,
+   "reason": "Naval movements in a potential conflict zone",
+   "title": "Cuba on High Alert as US Warship Spotted Near Coast"
   }
  ],
  "items": [
@@ -995,6 +1010,20 @@
    "story": "staten-island-missing-child-recovery",
    "title": "Body of missing 5-year-old boy recovered in water near Staten Island home, police say",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "mv-barima-sinking",
+   "title": "Guyana’s MV Barima sank in July. A family is still waiting to bury a son.",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "brazil-retirement-home-fire",
+   "title": "Brazil Retirement Home Fire Kills 14",
+   "us": false
   }
  ],
  "morning_sent": true,
