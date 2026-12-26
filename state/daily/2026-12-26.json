@@ -1,5 +1,5 @@
 {
- "ai_calls": 181,
+ "ai_calls": 182,
  "alerts": [],
  "blocked": [
   {
@@ -1122,6 +1122,27 @@
    "score": 75,
    "story": "stena-scandinavica-overboard",
    "title": "31-yo Dutch woman missing after falling overboard from Stena Scandinavica ferry",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "coron-ferry-fire",
+   "title": "22 rescued, 4 taken to hospital after tourist boat sinks off Coron",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "india-mine-blast",
+   "title": "Bengal Mine Rescue: Families Protest Slow Dewatering",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "elka-cosmos-seafarer-death",
+   "title": "DMW assures assistance to family of deceased M/T Elka Cosmos seafarer",
    "us": false
   }
  ],
