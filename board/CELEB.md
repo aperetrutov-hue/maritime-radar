@@ -1,4 +1,4 @@
-# News board — Sat 26 Dec 06:52 Vilnius
+# News board — Sat 26 Dec 07:21 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -17,31 +17,31 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 13 outlets · first report 17 h ago · [news](https://news.google.com/rss/articles/CBMijwFBVV95cUxOZ0U5T2JJNkZtcE1oU2VpbVN4Qjl3Z0RfU21heDhtcm03cWdTY1R0WnVHay14MC1EU21lWlBKbERQY0luRGNGMXRwUVNwS2ZiSk94cWc3VDY5b0NCVTQyeFROUlhROUdXdXUzLUFqbGJOSlFlRnpMUU1LellHQ01leTdlc1g5RFJGaVBHZk9oRQ?oc=5)
 - **61** 🇺🇸 **Keke Wyatt son Ke'Zyah death** — Singer Keke Wyatt's 4-year-old son, Ke'Zyah, passes away on Christmas Eve as family asks for privacy.
   - Angle: Singer Keke Wyatt Mourns Tragic Death of 4-Year-Old Son Ke'Zyah on Christmas Eve · Show: family photos
-  - 3 outlets · first report 21 h ago · [news](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbVZFMjJrVEUwWkczdUNvbkdoMG5WLTU0eTBqVXA4RkE3WFZ0TmVPendQT3VlWVZBLTJibFpEdERWV09qQUFhRlU2WUUxSzUyVXNfa21WODd5RkF4bHg2ZWZNb2dEMmdINFVJUlQtbTQ3OXB3SHA4azV3WWlBWFVPSXlSTkk2bU9taXZpTWNDUjRrYjI2RWJtZkdLcG05MUhoT05TaXppTklRcldKUVQ4VXY4QlZMdE1s?oc=5)
+  - 3 outlets · first report 22 h ago · [news](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbVZFMjJrVEUwWkczdUNvbkdoMG5WLTU0eTBqVXA4RkE3WFZ0TmVPendQT3VlWVZBLTJibFpEdERWV09qQUFhRlU2WUUxSzUyVXNfa21WODd5RkF4bHg2ZWZNb2dEMmdINFVJUlQtbTQ3OXB3SHA4azV3WWlBWFVPSXlSTkk2bU9taXZpTWNDUjRrYjI2RWJtZkdLcG05MUhoT05TaXppTklRcldKUVQ4VXY4QlZMdE1s?oc=5)
 - **61** 🇺🇸 **Keke Wyatt son Ke'Zyah dies at 4** — Singer Keke Wyatt's family shared a heartbreaking statement confirming the death of her 4-year-old son, Ke'Zyah, on Christmas Eve.
   - Angle: Singer Keke Wyatt Mourns Death of 4-Year-Old Son Ke'Zyah on Christmas Eve · Show: photos of singer
-  - 3 outlets · first report 21 h ago · [news](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbVZFMjJrVEUwWkczdUNvbkdoMG5WLTU0eTBqVXA4RkE3WFZ0TmVPendQT3VlWVZBLTJibFpEdERWV09qQUFhRlU2WUUxSzUyVXNfa21WODd5RkF4bHg2ZWZNb2dEMmdINFVJUlQtbTQ3OXB3SHA4azV3WWlBWFVPSXlSTkk2bU9taXZpTWNDUjRrYjI2RWJtZkdLcG05MUhoT05TaXppTklRcldKUVQ4VXY4QlZMdE1s?oc=5)
+  - 3 outlets · first report 22 h ago · [news](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbVZFMjJrVEUwWkczdUNvbkdoMG5WLTU0eTBqVXA4RkE3WFZ0TmVPendQT3VlWVZBLTJibFpEdERWV09qQUFhRlU2WUUxSzUyVXNfa21WODd5RkF4bHg2ZWZNb2dEMmdINFVJUlQtbTQ3OXB3SHA4azV3WWlBWFVPSXlSTkk2bU9taXZpTWNDUjRrYjI2RWJtZkdLcG05MUhoT05TaXppTklRcldKUVQ4VXY4QlZMdE1s?oc=5)
 - **55** 🇺🇸 **Death of Keke Wyatt's son** — Singer Keke Wyatt's family confirmed the death of her 4-year-old son, Ke'Zyah, on Christmas Eve.
   - Angle: Singer Keke Wyatt mourns death of 4-year-old son · Show: photos of family
-  - 9 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbVZFMjJrVEUwWkczdUNvbkdoMG5WLTU0eTBqVXA4RkE3WFZ0TmVPendQT3VlWVZBLTJibFpEdERWV09qQUFhRlU2WUUxSzUyVXNfa21WODd5RkF4bHg2ZWZNb2dEMmdINFVJUlQtbTQ3OXB3SHA4azV3WWlBWFVPSXlSTkk2bU9taXZpTWNDUjRrYjI2RWJtZkdLcG05MUhoT05TaXppTklRcldKUVQ4VXY4QlZMdE1s?oc=5)
+  - 9 outlets · first report 30 h ago · [news](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbVZFMjJrVEUwWkczdUNvbkdoMG5WLTU0eTBqVXA4RkE3WFZ0TmVPendQT3VlWVZBLTJibFpEdERWV09qQUFhRlU2WUUxSzUyVXNfa21WODd5RkF4bHg2ZWZNb2dEMmdINFVJUlQtbTQ3OXB3SHA4azV3WWlBWFVPSXlSTkk2bU9taXZpTWNDUjRrYjI2RWJtZkdLcG05MUhoT05TaXppTklRcldKUVQ4VXY4QlZMdE1s?oc=5)
 - **49** 🇺🇸 **Keke Wyatt son death** — R&B star Keke Wyatt announced the death of her 4-year-old son, Ke'Zyah, on Christmas Eve.
   - Angle: Keke Wyatt's 4-year-old son dies on Christmas Eve · Show: photos of family
-  - 9 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMihwFBVV95cUxNZDFXR2xpSEwydWVJbWpTbmtqZlN2eEhQbGNJUWdWSDFGU05SbVVaSFVIckNCYVMyZUQwcjNZU2ZNS3VGSWUwdV8xbWNsQnRtOWZPdktHOHhhM1p1SzlQbjRtelByVmlCc3U3RWVDWGFpT2RVc2REdzhud19xMF9ENmJfZTJSU28?oc=5)
-- **49** 🇺🇸 **Keke Wyatt son death** — Singer Keke Wyatt announced the tragic death of her 4-year-old son, Ke'Zyah, on Christmas Eve.
-  - Angle: R&B Singer Keke Wyatt Announces Death of 4-Year-Old Son · Show: photos
-  - 9 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMihwFBVV95cUxNZDFXR2xpSEwydWVJbWpTbmtqZlN2eEhQbGNJUWdWSDFGU05SbVVaSFVIckNCYVMyZUQwcjNZU2ZNS3VGSWUwdV8xbWNsQnRtOWZPdktHOHhhM1p1SzlQbjRtelByVmlCc3U3RWVDWGFpT2RVc2REdzhud19xMF9ENmJfZTJSU28?oc=5)
+  - 9 outlets · first report 30 h ago · [news](https://news.google.com/rss/articles/CBMihwFBVV95cUxNZDFXR2xpSEwydWVJbWpTbmtqZlN2eEhQbGNJUWdWSDFGU05SbVVaSFVIckNCYVMyZUQwcjNZU2ZNS3VGSWUwdV8xbWNsQnRtOWZPdktHOHhhM1p1SzlQbjRtelByVmlCc3U3RWVDWGFpT2RVc2REdzhud19xMF9ENmJfZTJSU28?oc=5)
 - **49** 🇺🇸 **Ted Grossman death** — Actor and stuntman Ted Grossman, known for his work in Jaws and Indiana Jones, has died at age 95.
   - Angle: Jaws and Indiana Jones Actor Ted Grossman Dies at 95 · Show: photos
   - 11 outlets · first report 8 h ago · [news](https://news.google.com/rss/articles/CBMioAFBVV95cUxOR1hxQWdNRnlfZUJ4TTNRMzdQelVENUt1T0ZBdXM0NWcxVTVrS29Tbzk3enlreW9YSHFuWmZGUGlkaGpLM0NNcHdtdVktWFppMkpDaEJXekZLTnR1ellXWFZ5Y3prNTUyN1ZPNy0xd1k1UVBnUEhPQXEyZ3JISHJ5YkJFTlBQUTkyeVpyVDFzVlFQNmhEV09ZbHlBal9IaDVB?oc=5)
 - **45** 🇺🇸 **Dixie Gerken death** — Influencer Roxanne Lloyd Gerken announced the death of her 11-year-old daughter, Dixie, following a cancer battle.
   - Angle: Influencer Roxanne Lloyd Gerken mourns 11-year-old daughter Dixie · Show: photos of Dixie Gerken
-  - 3 outlets · first report 32 h ago · [news](https://news.google.com/rss/articles/CBMivAFBVV95cUxQUlVBOGo0UTZLdXJUZ2hzYXpVWTdKR0NPcXA0RDFZeE1WbTZReDlCRGhTejBzZ3EtM2p0eFMtVjluUHMyTjE2UUNBNHo1dnIzVEFKeFowcWtmRXJoUmNkdExwaHN3QzNsVmlwTHUwR09pT29EY0NmeTduVnZCMEZ2TExZMUNJNWt6VHZtVS1wNUNqYVBhQm83VUx3QVhVQlcza2hzekVMbzN2OUM0dXpUbEZrZUM4d3dwcnlIaA?oc=5)
+  - 3 outlets · first report 33 h ago · [news](https://news.google.com/rss/articles/CBMivAFBVV95cUxQUlVBOGo0UTZLdXJUZ2hzYXpVWTdKR0NPcXA0RDFZeE1WbTZReDlCRGhTejBzZ3EtM2p0eFMtVjluUHMyTjE2UUNBNHo1dnIzVEFKeFowcWtmRXJoUmNkdExwaHN3QzNsVmlwTHUwR09pT29EY0NmeTduVnZCMEZ2TExZMUNJNWt6VHZtVS1wNUNqYVBhQm83VUx3QVhVQlcza2hzekVMbzN2OUM0dXpUbEZrZUM4d3dwcnlIaA?oc=5)
+- **45** 🇺🇸 **Keke Wyatt son death** — Singer Keke Wyatt announced the tragic death of her 4-year-old son, Ke'Zyah, on Christmas Eve.
+  - Angle: R&B Singer Keke Wyatt Announces Death of 4-Year-Old Son · Show: photos
+  - 9 outlets · first report 30 h ago · [news](https://news.google.com/rss/articles/CBMihwFBVV95cUxNZDFXR2xpSEwydWVJbWpTbmtqZlN2eEhQbGNJUWdWSDFGU05SbVVaSFVIckNCYVMyZUQwcjNZU2ZNS3VGSWUwdV8xbWNsQnRtOWZPdktHOHhhM1p1SzlQbjRtelByVmlCc3U3RWVDWGFpT2RVc2REdzhud19xMF9ENmJfZTJSU28?oc=5)
 - **45** 🇺🇸 **Scarlett Johansson son injury scare** — Scarlett Johansson revealed her son's obsession with 'Home Alone' nearly caused a serious injury.
   - Angle: Scarlett Johansson Reveals How Her Son’s Home Alone Obsession Almost Led to a Real-Life Injury · Show: photos
   - 3 outlets · first report 3 h ago · [news](https://people.com/scarlett-johansson-reveals-sons-home-alone-obsession-almost-led-real-life-injury-exclusive-12402731)
 - **43** 🇺🇸 **Jeff Headlee death** — Mountain Monsters reality star Jeff Headlee has passed away at age 69.
   - Angle: Mountain Monsters Star Jeff Headlee Dies at 69 · Show: photos
-  - 9 outlets · first report 12 h ago · [news](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1NalFvbnk4di16TVM2T1BlUTFLYVFRTUgxMGZ5cXRzU0lqUjQ3Q3d6ZXAwUXdCVEd3VFFkaldBMXB3ajNjMEdtR01TWHY4ekpOSXlrcWJqZGN5M3hVb0E?oc=5)
+  - 9 outlets · first report 13 h ago · [news](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1NalFvbnk4di16TVM2T1BlUTFLYVFRTUgxMGZ5cXRzU0lqUjQ3Q3d6ZXAwUXdCVEd3VFFkaldBMXB3ajNjMEdtR01TWHY4ekpOSXlrcWJqZGN5M3hVb0E?oc=5)
 - **43** **Sbahle Mpisane death** — South African influencer Sbahle Mpisane, 33, was found dead at a dumping site in Johannesburg.
   - Angle: South African influencer Sbahle Mpisane found dead · Show: influencer photos · Next: police investigation results
   - 18 outlets · first report 38 h ago · [news](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9fSC00em1PaEczYmlUd3hDbkdUbVp4bXd0NC1zS1M0ZWVUdVg5dGV0QmZsUi1uY2NtM2xEdUxDTUl1MWlrYUU0QXVQQlJPZVZzMEZ0UGlVVjIyM0U?oc=5)
