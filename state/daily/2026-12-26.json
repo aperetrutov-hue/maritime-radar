@@ -1,5 +1,5 @@
 {
- "ai_calls": 264,
+ "ai_calls": 266,
  "alerts": [],
  "blocked": [
   {
@@ -376,6 +376,91 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Japan's Hypersonic Missile Sub Won't Arrive Until 2035, but russia's Pacific Fleet Is Already Conceding Defeat"
+  },
+  {
+   "conf": 90,
+   "reason": "Military naval monitoring in a conflict zone",
+   "title": "NATO Lacks Warships to Keep Track of Russia’s Nuclear Submarines"
+  },
+  {
+   "conf": 80,
+   "reason": "Military naval expansion",
+   "title": "South Korea to begin work on nuclear-powered submarine, seeking U.S. fuel"
+  },
+  {
+   "conf": 80,
+   "reason": "Military naval expansion",
+   "title": "South Korea starts work on nuclear-powered submarine"
+  },
+  {
+   "conf": 90,
+   "reason": "Military naval trials",
+   "title": "Taiwan’s 230-foot diesel-electric submarine begins deep-water trials"
+  },
+  {
+   "conf": 80,
+   "reason": "Military naval expansion",
+   "title": "Korea's nuclear-powered submarine project already underway, Lee says"
+  },
+  {
+   "conf": 80,
+   "reason": "Military naval expansion",
+   "title": "Lee says S. Korea began process to build nuclear-powered submarines"
+  },
+  {
+   "conf": 80,
+   "reason": "Military naval expansion",
+   "title": "South Korea starts nuclear submarine design work"
+  },
+  {
+   "conf": 80,
+   "reason": "Military naval expansion",
+   "title": "South Korea Begins Nuclear-Powered Submarine Design, Seeks U.S. Fuel"
+  },
+  {
+   "conf": 70,
+   "reason": "Naval presence in a sensitive region",
+   "title": "US Navy vessel seen near Cuba's coast"
+  },
+  {
+   "conf": 80,
+   "reason": "Military naval expansion",
+   "title": "Lee says nuclear-powered submarine project underway, US fuel talks continue"
+  },
+  {
+   "conf": 60,
+   "reason": "Military naval policy",
+   "title": "Review of US Navy submarine-construction programs"
+  },
+  {
+   "conf": 80,
+   "reason": "Military naval expansion",
+   "title": "Seoul begins working on nuclear submarine, seeks US fuel"
+  },
+  {
+   "conf": 100,
+   "reason": "Attack on vessel in conflict zone",
+   "title": "Vessel was struck at Yemen's Ras Isa port"
+  },
+  {
+   "conf": 80,
+   "reason": "Military naval expansion",
+   "title": "South Korea advances nuclear submarine project"
+  },
+  {
+   "conf": 90,
+   "reason": "Sanctions enforcement/blockade",
+   "title": "The Dominican Republic, with the support of the U.S., seizes a vessel carrying 70,200 gallons of diesel to Cuba"
+  },
+  {
+   "conf": 90,
+   "reason": "Sanctions enforcement/blockade",
+   "title": "The Dominican Republic, with the support of the U.S., seizes a vessel transporting 70,200 gallons of diesel to Cuba"
+  },
+  {
+   "conf": 85,
+   "reason": "US Navy vessel deployment in a sensitive geopolitical zone near Cuba.",
+   "title": "US Warship Near Cuba: What the USS Hershel ‘Woody’ Williams Can Do"
   }
  ],
  "items": [
@@ -1714,6 +1799,69 @@
    "score": 30,
    "story": "titanic-distillers-belfast",
    "title": "950 drones created a silhouette of the «Titanic» in Belfast",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "i-5-vehicle-hazard",
+   "title": "Traffic crash with possible injuries on Lower Boones, Portland OR",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "us-submarine-maintenance",
+   "title": "A 6,900-ton submarine that hit an undersea mountain at full speed got a new nose from her own sister ship, after a Navy yard in Washington cut more than a million pounds off the front of the retiring boat and lined it up, in places, to within a sixteenth of an inch",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "none",
+   "title": "The Sky Today on Saturday, December 26: Titan skims north of Saturn",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "none",
+   "title": "Largest-draft vessel in Karachi Port's history berths at South Asia Pakistan Terminal",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "local-medical-emergency",
+   "title": "RSAF helicopter evacuates patient from vessel at sea",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "coast-guard-missing-person-search",
+   "title": "Purple Alert Issued for Missing Inverness Woman, 20, Deputies Seek Public's Help",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 40,
+   "story": "coast-guard-missing-person-search",
+   "title": "Coast Guard rescues 2 teenagers from disabled vessel in Sandusky Bay",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "none",
+   "title": "Nine cargo ships made of concrete, each 366 feet long and built because the country was running short of steel, were sunk nose to tail off a Virginia beach to shelter a ferry pier, and they are still breaking the waves decades after the last ferry left",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "mexican-navy-smuggling-seizure",
+   "title": "Western Mindanao’s December smuggling haul tops P120 million after 4 Navy interdictions and 2 roadside recoveries",
    "us": false
   }
  ],
