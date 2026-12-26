@@ -1,11 +1,11 @@
-# News board — Sat 26 Dec 07:50 Vilnius
+# News board — Sat 26 Dec 08:20 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## MONEY
-- **55** 🇺🇸 **ATM fraud bank security warnings** — Banks have issued urgent warnings regarding ATM fraud and skimming scams, advising customers what to do if strangers offer assistance at the machine.
-  - Angle: Banks Issue Urgent ATM Fraud Warnings as Alerts Spike by 90% During Holidays · Show: ATM security graphics
-  - 3 outlets · first report 16 h ago · [news](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZGRidDBLNTBHNEhxaU10blpZX19GellkQ3dDcTU2Vi1QT20waEdUY21haVc5Um8zbkNLdkRWMl80VGZIRlQ5ck1ndURIREpnc0JCdWk1OHoxNi1YTWowUWtVU3ZrdzBic0ZuejRmdTZvLXF3SFVxZGE1LUU1RWZHbkhQV2lUeERIc2p5YmtLVFRaNTlnODdLZ1RQd0FCRkpXX2E2Z1hQN05ra001Rm56ak90dGZkU0kwSWhMSFhOakRzR00?oc=5)
-- **43** **canadian-bank-cash-shortage** — 
-  - Angle: Cash Shortage Hits Canadian Banks After Cyberattack Warnings · Show: empty ATM photos
-  - 5 outlets · first report 41 h ago · [news](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1MTmw0YnhyQzhIamtLSHBhQ2RkNlVWd1FaOV9NZmJ5UTdEYkxrU0xSWTA2U2YzU3g4WGlXdDJIUmdHMW5adGNaLU5PbE9vMURRY2puX1lnMnNrb2tDT1Nn?oc=5)
+- **55** 🇺🇸 **ATM fraud bank warnings** — Banks issue urgent warnings regarding ATM fraud and advise customers on how to protect their cards and PINs.
+  - Angle: Banks Issue Urgent ATM Fraud Warning As Scams Surge · Show: ATM security photos
+  - 3 outlets · first report 17 h ago · [news](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZGRidDBLNTBHNEhxaU10blpZX19GellkQ3dDcTU2Vi1QT20waEdUY21haVc5Um8zbkNLdkRWMl80VGZIRlQ5ck1ndURIREpnc0JCdWk1OHoxNi1YTWowUWtVU3ZrdzBic0ZuejRmdTZvLXF3SFVxZGE1LUU1RWZHbkhQV2lUeERIc2p5YmtLVFRaNTlnODdLZ1RQd0FCRkpXX2E2Z1hQN05ra001Rm56ak90dGZkU0kwSWhMSFhOakRzR00?oc=5)
+- **55** 🇺🇸 **Home Run Inn frozen pizza recall** — Over 55,000 pounds of frozen pizzas have been recalled after plastic pieces were found.
+  - Angle: Over 55,000 Pounds of Home Run Inn Frozen Pizza Recalled Over Plastic Pieces · Show: product packaging photos
+  - 3 outlets · first report 10 h ago · [news](https://news.google.com/rss/articles/CBMiowFBVV95cUxObnRhRGc5cmZvVUxIYjJha2RIWV9aR1lJTDFJQld4cVZGM29GVjNSckVQMVJUdVJmZ3p2S0VyMFJhU0hBYkhCQ25CSjh6bU01VTMtSXFKOWhCMFBOYTU5dmIydV9QdTBxZTdXUVppdkhVNlRjQjN6Wk9WNmdQYXRDa2NyTTlUYTV6MFZkdDF0WTVsUjlHZGhWeEczYWJGVnVTYjlj0gGoAUFVX3lxTFBZaWQyUU4xUVRjTUZBUm84VVZVRUQ2Yl90ajJUSmppQWsyV1A4czR3di0xR2VabWs1YWRIN2VNQ1hiQmd0NWVDVC1saFlhUFNuSXlfU2NRakptaFhPS3VRWlZwNGxDTFNsT0VUclQ2SHdHOXU0MnVRRkQzMEhuRk1JQkFiLW5fSS1oS1pBZ2tPdk9ZNTBVNUM0enVKXzd0X2FXRHBUcWF0Vw?oc=5)

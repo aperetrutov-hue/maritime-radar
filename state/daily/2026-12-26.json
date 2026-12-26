@@ -1,5 +1,5 @@
 {
- "ai_calls": 97,
+ "ai_calls": 104,
  "alerts": [],
  "blocked": [
   {
@@ -86,6 +86,16 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Tanker catches fire off Saudi Arabia as Houthis say Yemen port strike killed two"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "US warship spotted off Cuba’s coast amid fears of possible American military strike"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "US Navy Warship Spotted Off Cuba Over Christmas Amid Fears Of Possible Military Strike"
   }
  ],
  "items": [

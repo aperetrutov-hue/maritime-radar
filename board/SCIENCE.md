@@ -1,4 +1,4 @@
-# News board — Sat 26 Dec 07:50 Vilnius
+# News board — Sat 26 Dec 08:20 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -11,13 +11,13 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 4 outlets · first report 18 h ago · [news](https://news.google.com/rss/articles/CBMimwFBVV95cUxPWlVQQXE1TXUyLTNhVVViSnRLcG1PaFl2bDNWX2wydGZROEZaR1ZYUDR5RVBLOHYzd3NBQVRBSHJoaVRFSWdrY0txUkcwSThrZ2s3RGRGX0ViYVp2Wk43LXgwSllhRnpNX3hqX1ZrR2xoTkV0RW1PajBGRmVHQmlCOTk0LU8wRXRYY2pZYmIwSjRUY1J0WHFETk9BZw?oc=5)
 - **45** 📹 **Syria Byzantine mosaic discovery war rubble** — A rare Byzantine mosaic floor was discovered beneath war rubble in Syria, believed to belong to an early Christian church.
   - Angle: Byzantine Mosaic Found Beneath War Rubble in Syria May Belong to Early Christian Church · Show: Ancient mosaic floor uncovering · Next: Archaeological excavation report
-  - 2 outlets · first report 5 h ago · [news](https://news.google.com/rss/articles/CBMivAFBVV95cUxOSHRfTGlnRkV2MUdqbEJQckdWVm1EUXVOQXBheGtsRVdzRDJTSGsyZDJrTkE2aEE2bkg5Mi1qZjVmUDJ6VmM1UzR2UlJSYk83dlFMUHdVWFZidlUxbEE4QkVGaXFYX0Z2X1hZRG5LUGVneTAxamlXWENEdUllckFaX08tVTRwWkR1TWg0VlhWMHZBREk5SlRyVjVwS0lPSGhJQWxkUHZKRkYtVUtUUVo4bVo2MXhiSEFFWUVZTg?oc=5)
+  - 2 outlets · first report 6 h ago · [news](https://news.google.com/rss/articles/CBMivAFBVV95cUxOSHRfTGlnRkV2MUdqbEJQckdWVm1EUXVOQXBheGtsRVdzRDJTSGsyZDJrTkE2aEE2bkg5Mi1qZjVmUDJ6VmM1UzR2UlJSYk83dlFMUHdVWFZidlUxbEE4QkVGaXFYX0Z2X1hZRG5LUGVneTAxamlXWENEdUllckFaX08tVTRwWkR1TWg0VlhWMHZBREk5SlRyVjVwS0lPSGhJQWxkUHZKRkYtVUtUUVo4bVo2MXhiSEFFWUVZTg?oc=5)
 - **42** 📹 **Syria mosaic discovery** — An ancient Byzantine mosaic floor was discovered beneath church ruins in Syria's Idlib province.
   - Angle: Ancient Byzantine Mosaic Unearthed in Syria · Show: ancient mosaic
-  - 3 outlets · first report 30 h ago · [news](https://news.google.com/rss/articles/CBMipwFBVV95cUxNblFPSjJLTnliRUZVcWVBekk2NmdwZmo3cUFNSVZ6YkMzaUZ4eUZrUnphb1VkeWdtZ2tsaXNzU0ZmTEo0dGozU01oLXpaQ010UzhvUGlPRlpnTE9HOUktZTRYWm5ZTzUtRzF6R2hnVk50SGFrVEN3OWpBUkcyN1dSTE0zM01KVXdHZ0wyUnhDSFZaODVFbmxyTVM5eVJKdXFVcjZQVGhhSQ?oc=5)
+  - 3 outlets · first report 31 h ago · [news](https://news.google.com/rss/articles/CBMipwFBVV95cUxNblFPSjJLTnliRUZVcWVBekk2NmdwZmo3cUFNSVZ6YkMzaUZ4eUZrUnphb1VkeWdtZ2tsaXNzU0ZmTEo0dGozU01oLXpaQ010UzhvUGlPRlpnTE9HOUktZTRYWm5ZTzUtRzF6R2hnVk50SGFrVEN3OWpBUkcyN1dSTE0zM01KVXdHZ0wyUnhDSFZaODVFbmxyTVM5eVJKdXFVcjZQVGhhSQ?oc=5)
 - **41** **Apollo 8 photo Chinese H-bomb test** — AI tool Claude spots a possible Chinese H-bomb test flash in an Apollo 8 photograph from 1968.
   - Angle: AI Tool Spots Likely 1968 Chinese H-Bomb Flash in Historic Apollo 8 Photo · Show: Apollo 8 photo flash
   - 3 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMipgFBVV95cUxQckdKSjV5SG5jRGlaNVhWQXJ2dHNCZ1VDNmRpUGYzdC1kRzFPc3FMaGJBdmlSejB5VWpIelRrQkg0UVNQaFcyODhIR1FvU0Utclg2REEyS2gzWFdGNUEwb2I0ODVLa2QwVXJrSFFmUnlxOWxLalphUTRhTjVJalZRdVFHWHR2LVlzc2FkWW9HSkpKOUZIV1JhV0RBaWtocHdrMnhETnln?oc=5)
 - **41** 🎥 **Syria church mosaic discovery** — Archaeologists discovered an ancient Byzantine mosaic floor beneath church ruins in Syria's Idlib province.
   - Angle: Ancient Byzantine Mosaic Floor Unearthed Beneath Syria Church Ruins · Show: mosaic footage
-  - 3 outlets · first report 30 h ago · [news](https://news.google.com/rss/articles/CBMipwFBVV95cUxNblFPSjJLTnliRUZVcWVBekk2NmdwZmo3cUFNSVZ6YkMzaUZ4eUZrUnphb1VkeWdtZ2tsaXNzU0ZmTEo0dGozU01oLXpaQ010UzhvUGlPRlpnTE9HOUktZTRYWm5ZTzUtRzF6R2hnVk50SGFrVEN3OWpBUkcyN1dSTE0zM01KVXdHZ0wyUnhDSFZaODVFbmxyTVM5eVJKdXFVcjZQVGhhSQ?oc=5)
+  - 3 outlets · first report 31 h ago · [news](https://news.google.com/rss/articles/CBMipwFBVV95cUxNblFPSjJLTnliRUZVcWVBekk2NmdwZmo3cUFNSVZ6YkMzaUZ4eUZrUnphb1VkeWdtZ2tsaXNzU0ZmTEo0dGozU01oLXpaQ010UzhvUGlPRlpnTE9HOUktZTRYWm5ZTzUtRzF6R2hnVk50SGFrVEN3OWpBUkcyN1dSTE0zM01KVXdHZ0wyUnhDSFZaODVFbmxyTVM5eVJKdXFVcjZQVGhhSQ?oc=5)
