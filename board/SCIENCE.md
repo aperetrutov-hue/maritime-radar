@@ -1,14 +1,14 @@
-# News board — Sat 26 Dec 13:41 Vilnius
+# News board — Sat 26 Dec 14:10 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## SCIENCE
 - **58** 📹 **Aristotle school ancient mosaic discovery** — Archaeologists in Greece uncover a massive ancient mosaic at the site where Aristotle taught Alexander the Great.
   - Angle: Huge Ancient Mosaic Found at School in Greece Where Aristotle Taught · Show: ancient mosaic excavation · Next: Archaeological findings presentation
-  - 4 outlets · first report 18 h ago · [news](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOaEdzWVNhcjNTcXE4T1JaVUNtek5aa3lHaXRCNHlQVVhJMFBPbGJKOFo1R3NteUc0d1NKclpkdE5zWGVVVVliT1JZUzduZHlxUHVVcmZTTll6RmR1TFV0VVRhRVpBS3VjV1ZodV9QWFNXX2VZemREVDg1X1ZLWEJqWVdIdVFaSUwtd3FKZUpKd05zTGZlR196MGRZX0lfVngzcDNTbWx5a0l5alBDbm40TGNiREI2bFNfZEQzd1FSR0g5bGZUZ2NWV05aZ1JJc3JWVG44UUFkY0djUQ?oc=5)
+  - 4 outlets · first report 19 h ago · [news](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOaEdzWVNhcjNTcXE4T1JaVUNtek5aa3lHaXRCNHlQVVhJMFBPbGJKOFo1R3NteUc0d1NKclpkdE5zWGVVVVliT1JZUzduZHlxUHVVcmZTTll6RmR1TFV0VVRhRVpBS3VjV1ZodV9QWFNXX2VZemREVDg1X1ZLWEJqWVdIdVFaSUwtd3FKZUpKd05zTGZlR196MGRZX0lfVngzcDNTbWx5a0l5alBDbm40TGNiREI2bFNfZEQzd1FSR0g5bGZUZ2NWV05aZ1JJc3JWVG44UUFkY0djUQ?oc=5)
 - **58** 📹 **Aristotle school ancient mosaic discovery Greece** — Archaeologists in Greece uncovered a huge ancient mosaic at the school site where Aristotle taught Alexander the Great.
   - Angle: Archaeologists in Greece uncover ancient mosaic at site where Aristotle taught Alexander the Great · Show: ancient mosaic archaeological site
-  - 3 outlets · first report 18 h ago · [news](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOaEdzWVNhcjNTcXE4T1JaVUNtek5aa3lHaXRCNHlQVVhJMFBPbGJKOFo1R3NteUc0d1NKclpkdE5zWGVVVVliT1JZUzduZHlxUHVVcmZTTll6RmR1TFV0VVRhRVpBS3VjV1ZodV9QWFNXX2VZemREVDg1X1ZLWEJqWVdIdVFaSUwtd3FKZUpKd05zTGZlR196MGRZX0lfVngzcDNTbWx5a0l5alBDbm40TGNiREI2bFNfZEQzd1FSR0g5bGZUZ2NWV05aZ1JJc3JWVG44UUFkY0djUQ?oc=5)
+  - 3 outlets · first report 19 h ago · [news](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOaEdzWVNhcjNTcXE4T1JaVUNtek5aa3lHaXRCNHlQVVhJMFBPbGJKOFo1R3NteUc0d1NKclpkdE5zWGVVVVliT1JZUzduZHlxUHVVcmZTTll6RmR1TFV0VVRhRVpBS3VjV1ZodV9QWFNXX2VZemREVDg1X1ZLWEJqWVdIdVFaSUwtd3FKZUpKd05zTGZlR196MGRZX0lfVngzcDNTbWx5a0l5alBDbm40TGNiREI2bFNfZEQzd1FSR0g5bGZUZ2NWV05aZ1JJc3JWVG44UUFkY0djUQ?oc=5)
 - **54** 🇺🇸 📹 **Apollo 8 nuclear flash** — AI analysis of Apollo 8 photos has identified a likely flash from a 1968 Chinese nuclear test.
   - Angle: AI Identifies Likely 1968 Chinese Nuclear Test in Apollo 8 Photo · Show: Apollo 8 photos
   - 3 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMihwFBVV95cUxQT1pUVERIMUV6Nms1VU1UQ2JLcU1haGM2RHVmSnQwcVc2dHljVFhPNjU3MHp5dzMxdjF5T1FqVjNXZ3hmOFFhMWUzQkJkbENCcDRiRmZHTzhtNXRBcFdVaWM2SERkZEJNSmpkSjVqWUoxV2dYd3lDakw3LUhuR2UxeTJaOW9vajg?oc=5)
@@ -23,7 +23,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 3 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMihwFBVV95cUxQT1pUVERIMUV6Nms1VU1UQ2JLcU1haGM2RHVmSnQwcVc2dHljVFhPNjU3MHp5dzMxdjF5T1FqVjNXZ3hmOFFhMWUzQkJkbENCcDRiRmZHTzhtNXRBcFdVaWM2SERkZEJNSmpkSjVqWUoxV2dYd3lDakw3LUhuR2UxeTJaOW9vajg?oc=5)
 - **42** 📹 **Syria mosaic discovery** — An ancient Byzantine mosaic floor was discovered beneath church ruins in Syria's Idlib province.
   - Angle: Ancient Byzantine Mosaic Unearthed in Syria · Show: ancient mosaic
-  - 3 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMipwFBVV95cUxNblFPSjJLTnliRUZVcWVBekk2NmdwZmo3cUFNSVZ6YkMzaUZ4eUZrUnphb1VkeWdtZ2tsaXNzU0ZmTEo0dGozU01oLXpaQ010UzhvUGlPRlpnTE9HOUktZTRYWm5ZTzUtRzF6R2hnVk50SGFrVEN3OWpBUkcyN1dSTE0zM01KVXdHZ0wyUnhDSFZaODVFbmxyTVM5eVJKdXFVcjZQVGhhSQ?oc=5)
+  - 3 outlets · first report 37 h ago · [news](https://news.google.com/rss/articles/CBMipwFBVV95cUxNblFPSjJLTnliRUZVcWVBekk2NmdwZmo3cUFNSVZ6YkMzaUZ4eUZrUnphb1VkeWdtZ2tsaXNzU0ZmTEo0dGozU01oLXpaQ010UzhvUGlPRlpnTE9HOUktZTRYWm5ZTzUtRzF6R2hnVk50SGFrVEN3OWpBUkcyN1dSTE0zM01KVXdHZ0wyUnhDSFZaODVFbmxyTVM5eVJKdXFVcjZQVGhhSQ?oc=5)
 - **41** 🎥 **Syria church mosaic discovery** — Archaeologists discovered an ancient Byzantine mosaic floor beneath church ruins in Syria's Idlib province.
   - Angle: Ancient Byzantine Mosaic Floor Unearthed Beneath Syria Church Ruins · Show: mosaic footage
-  - 3 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMipwFBVV95cUxNblFPSjJLTnliRUZVcWVBekk2NmdwZmo3cUFNSVZ6YkMzaUZ4eUZrUnphb1VkeWdtZ2tsaXNzU0ZmTEo0dGozU01oLXpaQ010UzhvUGlPRlpnTE9HOUktZTRYWm5ZTzUtRzF6R2hnVk50SGFrVEN3OWpBUkcyN1dSTE0zM01KVXdHZ0wyUnhDSFZaODVFbmxyTVM5eVJKdXFVcjZQVGhhSQ?oc=5)
+  - 3 outlets · first report 37 h ago · [news](https://news.google.com/rss/articles/CBMipwFBVV95cUxNblFPSjJLTnliRUZVcWVBekk2NmdwZmo3cUFNSVZ6YkMzaUZ4eUZrUnphb1VkeWdtZ2tsaXNzU0ZmTEo0dGozU01oLXpaQ010UzhvUGlPRlpnTE9HOUktZTRYWm5ZTzUtRzF6R2hnVk50SGFrVEN3OWpBUkcyN1dSTE0zM01KVXdHZ0wyUnhDSFZaODVFbmxyTVM5eVJKdXFVcjZQVGhhSQ?oc=5)
