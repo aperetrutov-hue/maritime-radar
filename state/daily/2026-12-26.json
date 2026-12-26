@@ -1,5 +1,5 @@
 {
- "ai_calls": 42,
+ "ai_calls": 43,
  "alerts": [],
  "blocked": [
   {
@@ -171,6 +171,27 @@
    "story": "bayesian-superyacht",
    "title": "Bayesian Sailing Ship Sinking: Body of Hannah Lynch Found, Italy's Last Missing Person",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "i-95-crash",
+   "title": "Collision on southbound Interstate 45, Hutchins TX",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "local-traffic-stop",
+   "title": "Report of intoxicated driver on Interstate 45, Hutchins TX",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "reston-hospital-shooting",
+   "title": "Former Patient Waited More Than Five Hours in Virginia Hospital Lot, Police Say",
+   "us": true
   }
  ],
  "morning_sent": false,
