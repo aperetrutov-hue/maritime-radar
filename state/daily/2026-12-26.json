@@ -1,5 +1,5 @@
 {
- "ai_calls": 80,
+ "ai_calls": 83,
  "alerts": [],
  "blocked": [
   {
@@ -424,6 +424,13 @@
    "score": 20,
    "story": "india-mine-blast",
    "title": "Chinakuri mine rescue enters another phase as families wait, several bodies yet to be recovered",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 60,
+   "story": "jindo-tanker-collision",
+   "title": "Oil spill off Jindo prompts tanker collision investigation",
    "us": false
   }
  ],

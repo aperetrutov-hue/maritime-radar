@@ -12083,19 +12083,19 @@
   "eff": 85,
   "first_seen": "2026-12-24T22:37:30+00:00",
   "headlines": [
-   "Cargo Ships Collide off Jindo, Spilling Bunker C Oil... Damaged Vessel Enters Mokpo Port as Hull Breach Sealing Begins",
    "South Korea works to contain oil spill after tankers collide off Jindo",
    "Freighter Collision off Jindo Spills 422 Kiloliters of Bunker C Oil Near Farms",
    "2 tankers collide off Korea's southwestern coast, causing oil spill",
    "Coast Guard investigating cause of oil tanker collision off southwestern coast",
-   "S. Korea says leaks sealed after tanker crash"
+   "S. Korea says leaks sealed after tanker crash",
+   "Oil spill off Jindo prompts tanker collision investigation"
   ],
   "hot": "jindo-tanker-collision",
-  "last_seen": "2026-12-26T03:34:34+00:00",
+  "last_seen": "2026-12-26T05:02:18+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQ1VYNGtxWWZKVG9lc2QwVGNRVjUxZFVobWotTUJDdTVJc1JQUGZueVU4aE5WdVhienVyN1R6N0paZkxCWmJpM1lNOU44V1hYbThJeFA3bHRpeHB3R2d3QWVBdjN6bG5sNDJGdWtHeGVpd2NCcUJtVXhJZW54WU9INERRc3h1eGhyaFlKT0Jnc19UOXQy?oc=5",
-   "published": "2026-12-26T03:11:00+00:00",
-   "title": "S. Korea says leaks sealed after tanker crash"
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQ2N6UlIyZEx1dUw5VnVNdjBqekxpQ1c3SFJ3SEpJVU5FRlduVDF4ZVZ3MTBBajFRdU5RbmFVb3pWNFJVOFpsOG9ERHNxZ01MRzdzcXFMUXBVOEd6bzhmTW02RVJybVlzUDRmZzd0XzIxWnNoZ19XaVlDUllPZjdzMmQ3a2F6Q0VtcHZPenpFaGdKUWlwZURuV1VOWElPM2hqRWNEckx5TjUzSmtD?oc=5",
+   "published": "2026-12-26T04:51:43+00:00",
+   "title": "Oil spill off Jindo prompts tanker collision investigation"
   },
   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4zb0ZvMHJIUy1NY2xIUTg3aFV0M0t2RjJHaC1CWndhb0k4c29LZHpfOGl2YkVpTkoyeHNqTGJOa3RycDl2SE92YUctSzl4cVRWN2lZdUozdw?oc=5",
   "names": [],
@@ -12119,6 +12119,11 @@
    {
     "published": "2026-12-26T03:11:00+00:00",
     "source": "Breakingthenews.net",
+    "trade": false
+   },
+   {
+    "published": "2026-12-26T04:51:43+00:00",
+    "source": "Korea JoongAng Daily",
     "trade": false
    }
   ],
@@ -12149,7 +12154,8 @@
    "Arise News",
    "Antigua News",
    "The Korea Times",
-   "Breakingthenews.net"
+   "Breakingthenews.net",
+   "Korea JoongAng Daily"
   ],
   "started": "2026-12-22T17:36:32+00:00",
   "title": "Two vessels collide off Jindo on Christmas morning, raising oil spill fears",
