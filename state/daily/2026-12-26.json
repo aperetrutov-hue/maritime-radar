@@ -1,5 +1,5 @@
 {
- "ai_calls": 31,
+ "ai_calls": 32,
  "alerts": [],
  "blocked": [
   {
@@ -16,6 +16,11 @@
    "conf": 85,
    "reason": "Attacks on commercial vessels in a high-tension maritime region.",
    "title": "Multiple casualties feared after two tankers hit in Oman anchorage"
+  },
+  {
+   "conf": 90,
+   "reason": "Targeted attack on a commercial tanker in a high-risk maritime conflict zone.",
+   "title": "India condemns attack on tanker off Oman coast, three crew members injured"
   }
  ],
  "items": [
