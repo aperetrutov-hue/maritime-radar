@@ -1,5 +1,5 @@
 {
- "ai_calls": 175,
+ "ai_calls": 176,
  "alerts": [],
  "blocked": [
   {
@@ -236,6 +236,16 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Iran says more tankers caught fire after hitting mines in Hormuz Strait"
+  },
+  {
+   "conf": 80,
+   "reason": "Regional conflict affecting cruise line scheduling in Israel.",
+   "title": "International cruise lines expected to return to Haifa (Israel) in late 2027"
+  },
+  {
+   "conf": 90,
+   "reason": "US naval presence in a sensitive geopolitical zone near Cuba.",
+   "title": "US Warship Hershel ‘Woody’ Williams Spotted Near Cuba Amid Fears of Military Action"
   }
  ],
  "items": [
@@ -1056,6 +1066,41 @@
    "score": 10,
    "story": "local-medical-emergency",
    "title": "Unidentified Man’s Body Recovered From Drain in Lahore",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "cachar-tanker-motorcycle-collision",
+   "title": "Guwahati: Water Tanker Rams Two-Wheeler in Ganeshguri, Leaves Rider Critical",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "india-mine-blast",
+   "title": "West Bengal mine tragedy: Families protest as rescue operations delayed",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "cruise-ship-comparison",
+   "title": "MSC Fantasia Kicks Off Season in the Canaries After Drydock",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "highway-accident",
+   "title": "Video footage shows aftermath of deadly Coventry bus crash",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "hms-victory-recovery",
+   "title": "Britain wants to raise a sunken warship carrying gold from the seabed",
    "us": false
   }
  ],

@@ -2324,42 +2324,6 @@
   "topic": "Bossier City fatal road crash",
   "us": true
  },
- "brazil-northeast-coast-oil-spill": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-19T12:34:36+00:00",
-  "brk_score": 40,
-  "eff": -23,
-  "first_seen": "2026-12-19T12:34:36+00:00",
-  "headlines": [
-   "Brazil investigates suspected oil spill on northeast coast"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-19T12:34:36+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPN25NMWxJYjdaTVEyZVpsZ0ZHNkQ3ZnhEV0RCT2tNRFZIdURsZ3JzNWdza1d6TGdiLW5KN0p4YkpEaE5lMmozWXJ3M1pXamVMM2FIeGdyNVFwUVZFMnBsck43d0haZkpMUjNqTG9YSThoWE1ucmZvTl9lVW5wMFE2TGRnVW1oVk5xSlE?oc=5",
-   "published": "2026-12-19T09:15:00+00:00",
-   "title": "Brazil investigates suspected oil spill on northeast coast"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPN25NMWxJYjdaTVEyZVpsZ0ZHNkQ3ZnhEV0RCT2tNRFZIdURsZ3JzNWdza1d6TGdiLW5KN0p4YkpEaE5lMmozWXJ3M1pXamVMM2FIeGdyNVFwUVZFMnBsck43d0haZkpMUjNqTG9YSThoWE1ucmZvTl9lVW5wMFE2TGRnVW1oVk5xSlE?oc=5",
-  "names": [],
-  "one_line": "Authorities in Brazil are investigating a suspected oil spill affecting the country's northeast coast.",
-  "recent": [
-   {
-    "published": "2026-12-19T09:15:00+00:00",
-    "source": "https://novanews.co.za/",
-    "trade": false
-   }
-  ],
-  "score": 40,
-  "sources": [
-   "https://novanews.co.za/"
-  ],
-  "title": "Brazil investigates suspected oil spill on northeast coast",
-  "topic": "Brazil coast oil spill",
-  "us": false
- },
  "brazil-retirement-home-fire": {
   "alerted": null,
   "big_sent": false,
@@ -2779,7 +2743,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-26T11:22:15+00:00",
+  "brk_at": "2026-12-26T12:59:55+00:00",
   "brk_score": 25,
   "eff": 25,
   "first_seen": "2026-12-24T09:55:55+00:00",
@@ -2787,10 +2751,11 @@
    "Motorcyclist Killed in Collision With Oil Tanker in Cachar",
    "Car crashes into chemical tanker in fog, killing 4: One injured; vehicle heading to Delhi from Mumbai",
    "Water Tanker Hits Two-Wheeler in Guwahati’s Ganeshguri, Rider Critical; Locals Vandalise Vehicle",
-   "Car crashes into chemical tanker on Rajasthan expressway, 4 killed: Vehicle was travelling from Mumbai to D..."
+   "Car crashes into chemical tanker on Rajasthan expressway, 4 killed: Vehicle was travelling from Mumbai to D...",
+   "Guwahati: Water Tanker Rams Two-Wheeler in Ganeshguri, Leaves Rider Critical"
   ],
   "hot": null,
-  "last_seen": "2026-12-26T11:22:15+00:00",
+  "last_seen": "2026-12-26T12:59:55+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNbzI1MFdXMDFzeDJlMk5HcHNEV1lKODZYWnhWS1lUNzZLc2tYNXJYaWtNWloxQlNOYW8xOGxwU0dwc1ZldGRON2JHTkFRSUVhbEFnOUZjQlJpdGx3UUVXakk1OWpMWkNHc2FsQVl5NmszYy11elJsNkY5N2wzSno5Nll6NVVUYUxlV3k1ZFFJMktkU2FoM3REbkF1MDAzYThjVndZdGJsWUtDVFhENVRIczZWMlZSdzRYSWRNZFNrRWNfcVpCdkhVQWFwaw?oc=5",
    "published": "2026-12-26T06:53:56+00:00",
@@ -2814,13 +2779,19 @@
     "published": "2026-12-26T04:42:29+00:00",
     "source": "Bhaskar English",
     "trade": false
+   },
+   {
+    "published": "2026-12-26T06:46:07+00:00",
+    "source": "Prag News",
+    "trade": false
    }
   ],
   "score": 25,
   "sources": [
    "Hindusthan Samachar English",
    "Bhaskar English",
-   "G Plus News"
+   "G Plus News",
+   "Prag News"
   ],
   "title": "Motorcyclist Killed in Collision With Oil Tanker in Cachar",
   "topic": "Tanker motorcycle collision",
@@ -5861,24 +5832,31 @@
   "headlines": [
    "I sailed on Royal Caribbean's oldest megaship. I was surprised by how it compares to its newest ships",
    "Trip Log Day 3: 14-Night Panama Canal Cruise on Disney Magic – Cabo San Lucas – November 8, 2026",
-   "Carnival Sunshine Completes 30 Years of Service"
+   "Carnival Sunshine Completes 30 Years of Service",
+   "MSC Fantasia Kicks Off Season in the Canaries After Drydock"
   ],
   "hot": null,
-  "last_seen": "2026-12-26T11:22:15+00:00",
+  "last_seen": "2026-12-26T12:59:55+00:00",
   "latest": {
-   "link": "https://cruiseindustrynews.com/cruise-news/2026/12/carnival-sunshine-completes-30-years-of-service/",
-   "published": "2026-12-26T11:19:01+00:00",
-   "title": "Carnival Sunshine Completes 30 Years of Service"
+   "link": "https://cruiseindustrynews.com/cruise-news/2026/12/msc-fantasia-kicks-off-season-in-the-canaries-after-drydock/",
+   "published": "2026-12-26T12:20:46+00:00",
+   "title": "MSC Fantasia Kicks Off Season in the Canaries After Drydock"
   },
   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSEpUZkdBbk1wUmxZU1pvcDFWcHNUMTM5QnE5eTJxdUpoTDNNTU5oZFl0Qk51UHRiZjlWclY4bkstZzNyZ0FfMVowMmZQUWE0djBuc0ZtZ2VKVGt3M1JxZzN6RVF4ekpJM3V3OVZjMmNpZ0luSmVsSUZjUElodURaWGNpeUY5XzgxNlduaXZxaXlxYUkzc3hDRXhBdVJERU0?oc=5",
   "names": [
    "Disney Magic",
-   "Carnival Sunshine"
+   "Carnival Sunshine",
+   "MSC Fantasia"
   ],
   "one_line": "A travel blogger compares the experience on Royal Caribbean's oldest megaship to its modern fleet.",
   "recent": [
    {
     "published": "2026-12-26T11:19:01+00:00",
+    "source": "Cruise Industry News",
+    "trade": true
+   },
+   {
+    "published": "2026-12-26T12:20:46+00:00",
     "source": "Cruise Industry News",
     "trade": true
    }
@@ -8892,20 +8870,20 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-26T12:21:00+00:00",
+  "brk_at": "2026-12-26T12:59:55+00:00",
   "brk_score": 45,
   "eff": 45,
   "first_seen": "2026-12-24T05:32:48+00:00",
   "headlines": [
-   "Video | Woman Killed, 7 Injured In Multi-Vehicle Crash On Mumbai-Pune Expressway",
    "Adult pedestrian rescued from underneath bus in Montgomery County, another injured",
    "1 Killed in Modesto Tanker Crash on Geer Road",
    "WATCH VIDEO: Tanker Truck Gets Stuck On Railway Tracks In Poland Moments Before Passenger Train Arrives At Full Speed; What Happened Next Will Leave You Stunned",
    "Dausa: 4 killed, 1 injured as car rams into chemical tanker on Delhi-Mumbai expressway amid dense fog",
-   "One killed, another injured after tanker crashes into Sargodha toll plaza"
+   "One killed, another injured after tanker crashes into Sargodha toll plaza",
+   "Video footage shows aftermath of deadly Coventry bus crash"
   ],
   "hot": null,
-  "last_seen": "2026-12-26T12:21:00+00:00",
+  "last_seen": "2026-12-26T12:59:55+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQTUs5YVZyX2xJWl96MFlFZE8yOGlnVUZLazZaUnNIcHN0bERkSWtjR29KUy1JTUVmaUZ5UUEzNWpxWktYWkdXRnltb1ZGTjEzMnZ3QUxxLXRDcUwyaXB5LTdXSkY1NXBlTzNRY1FLY0U0ZmowRUszX2NMS2lvTzZVSXJPaUhQUnljaHdnbTRkaER4WHN5RF80Q3A0Q2txTldwS2lKNkV0bHRsUnB0czJDOEd1U2RlYjA1aFNxWktPTVI4ZzZRVjlaUGYxS1p6OGNsZlVTcEtfY1NZeG5INTNqQnFlSE_SAeoBQVVfeXFMUHpsM1JPVjdPYVFiQlEtRW9nWEd2b2EyUHFtWVhHUF9CWHVlc21TRFdOMC1vSHpZT3RrVjN3MV9pUm1yTUFVV0V6UWZ0Z0JleU8wSzg0VjctaTJMTHg0M3oyaENwQjhOaGZTZ3FjOFJtZGZBNVZQXy1ESF9iZHZpWWJaZ09ydFZuMUJidlRKWnVQVzVBckp5UDM5V2tQbFJZY3pfNnpfTHBDRlYtLWNZN0tGR0U5Sy14VXZBbjZFT0s5ckNlcnpSVFZ2ZUI5OG8zU2x2YmFURmhSRVk0eFYyZlZQYlpDbXNHMzVR?oc=5",
    "published": "2026-12-26T10:11:00+00:00",
@@ -8951,6 +8929,11 @@
     "published": "2026-12-26T10:00:19+00:00",
     "source": "UrduPoint",
     "trade": false
+   },
+   {
+    "published": "2026-12-26T01:15:46+00:00",
+    "source": "Daily Mail",
+    "trade": false
    }
   ],
   "score": 45,
@@ -8975,7 +8958,8 @@
    "The Sentinel - of this Land, for its People",
    "Pacific Attorney Group",
    "The Statesman",
-   "UrduPoint"
+   "UrduPoint",
+   "Daily Mail"
   ],
   "title": "WATCH VIRAL VIDEO: Gas Tanker Erupts Into Massive Fire After Truck Crashes Into It on Mathura-Gwalior Highway, Two Drivers Injured as Flames Bring Traffic to a Halt!",
   "topic": "Highway accident",
@@ -9294,14 +9278,15 @@
   "eff": 39,
   "first_seen": "2026-12-25T17:29:21+00:00",
   "headlines": [
-   "Sunken treasure of HMS Victory could be recovered after nearly 300 years"
+   "Sunken treasure of HMS Victory could be recovered after nearly 300 years",
+   "Britain wants to raise a sunken warship carrying gold from the seabed"
   ],
   "hot": null,
-  "last_seen": "2026-12-25T17:29:21+00:00",
+  "last_seen": "2026-12-26T12:59:55+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9MV25LelFfZkF3U3kwSDROSVFPUUczRHJ1WXBIMmpHai1NNDVRQWNtcWc1YTFWcUxPbktLZ2w0S0RJVWJ0YzFGWmd5d0llTkg0RmRQMi0wS3RiMnNaeEp3SWZ4TE9IYzhfUWJpbGdSa0Z0VlVxUl84aVV4LXQ?oc=5",
-   "published": "2026-12-25T17:00:00+00:00",
-   "title": "Sunken treasure of HMS Victory could be recovered after nearly 300 years"
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQmEyWkN5OXoyRmtNU2c4V0dzMUEwbEk4VUpBZmh5dVFNbDVTWnBJdk1yZFlmMF9hVnRTUFJERVFNMFhxS1FZZlVCSThzUDR6dENoWV9sOWVUY1lPVWY1WGVQc1VYaUNLR3duNzBlTjRNempzZ0FFaWRucWpkNVg2aFBNTUFwWURmZHliUGgxZXFRQVNrd1AtS2VQWVhGU1BoVjFjbHB4YmJ4Zw?oc=5",
+   "published": "2026-12-26T11:40:20+00:00",
+   "title": "Britain wants to raise a sunken warship carrying gold from the seabed"
   },
   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9MV25LelFfZkF3U3kwSDROSVFPUUczRHJ1WXBIMmpHai1NNDVRQWNtcWc1YTFWcUxPbktLZ2w0S0RJVWJ0YzFGWmd5d0llTkg0RmRQMi0wS3RiMnNaeEp3SWZ4TE9IYzhfUWJpbGdSa0Z0VlVxUl84aVV4LXQ?oc=5",
   "names": [
@@ -9310,14 +9295,15 @@
   "one_line": "Plans are being discussed to recover treasure from the 300-year-old shipwreck of HMS Victory.",
   "recent": [
    {
-    "published": "2026-12-25T17:00:00+00:00",
-    "source": "The Telegraph",
+    "published": "2026-12-26T11:40:20+00:00",
+    "source": "Українські Національні Новини (УНН)",
     "trade": false
    }
   ],
   "score": 40,
   "sources": [
-   "The Telegraph"
+   "The Telegraph",
+   "Українські Національні Новини (УНН)"
   ],
   "title": "Sunken treasure of HMS Victory could be recovered after nearly 300 years",
   "topic": "HMS Victory recovery",
@@ -9732,24 +9718,24 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-26T11:22:15+00:00",
+  "brk_at": "2026-12-26T12:59:55+00:00",
   "brk_score": 15,
   "eff": 30,
   "first_seen": "2026-12-22T23:05:26+00:00",
   "headlines": [
-   "Chinakuri mine rescue enters another phase as families wait, several bodies yet to be recovered",
    "Bengal mine disaster: Dewatering operations likely to begin today after addressing technical issues",
    "Dewatering begins at flooded Bengal mine, second pump to be operational on Dec 26",
    "DNA tests identify 34 workers recovered from Bengal’s Chinakuri mine",
    "Tension outside Chinakuri mine in Bengal as families protest delay in dewatering",
-   "West Bengal’s Chinakuri mine faces delay in water drainage: Workers' families protest, clash with police; 2..."
+   "West Bengal’s Chinakuri mine faces delay in water drainage: Workers' families protest, clash with police; 2...",
+   "West Bengal mine tragedy: Families protest as rescue operations delayed"
   ],
   "hot": null,
-  "last_seen": "2026-12-26T11:22:15+00:00",
+  "last_seen": "2026-12-26T12:59:55+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQU2VseFN3ZzQyZG1ZSmVzQW5XNDg3WDRpNWs5aXJKVVM2c3Z4cGxYdGs0ZHItMTZ0M3NucFNKbUhxZVdNTmZPelhUZzhvSy0tMmxUYmxFMDBMZngtaHI4eGxfVjZKNEZmQUNDQl9nRlZGZHY5ekxTemZfelJjTUR6NXpCdW9TdV9TNlFoWGtVelZyMFU3a25sZ2pXVWNQdUZtNGRhVUFhdWJhcUtIU25XTlJR0gG3AUFVX3lxTE5Bb2Rmdzl5cFFVcWRCc2pXLTI2WTRmQ3FDeTgwMGZYMzZCWnVkd3l4YjY1MF9CelkxeHNwM3hmOW1haS16aFhyYS1yczkybHNiR3ExRXZzOGJrUXJVak9BVjJmSDB3TjZpWnlKa1UwOWhBSVljSTl4aTFMdVNJMXFlNGh2elBMTUVHM21VNjM4WjNlNmxJX0l0dEZHQWtWc281OHNDdVZUODkybHZ2SnhkSmRCRVdpbw?oc=5",
-   "published": "2026-12-26T11:00:19+00:00",
-   "title": "West Bengal’s Chinakuri mine faces delay in water drainage: Workers' families protest, clash with police; 2..."
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOb3V4LXlvVmNJNjhGb3I2aTJaT1JoYzd5NnFYNmZ4ZTFMNFVtcVlEWWdqYlY5ckM0TXlKZzNxZmZhem01OHp5a1dGbGd1TjdTSE1HY18wcXN6WGwzNVBYV3U3V0F5bWVpREVsNk9hZW83QkxzOE5laXJtM0lzMjFMRjd3VURHd0YzdTFFSDBSX0NpUQ?oc=5",
+   "published": "2026-12-26T12:23:27+00:00",
+   "title": "West Bengal mine tragedy: Families protest as rescue operations delayed"
   },
   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPLVEwRHYtNHFmQXhUbURHdDRrQWZHc3VlNU9OclpQLVdyVXRIaHUwOUdpVEl0LUx5MTg2dWxWSmpDYWRoWUlLSVFJRHBSUHJUc21pSGQzakFZel80MVltU2dMbUFvMEhLZklyZ3dyTGhGaGN1UmNxdnJLMDYzaldVd0pCMWN0OGdrZW8tLXp1UlFiNVhPNE5fUQ?oc=5",
   "names": [],
@@ -9779,6 +9765,11 @@
     "published": "2026-12-26T11:00:19+00:00",
     "source": "Bhaskar English",
     "trade": false
+   },
+   {
+    "published": "2026-12-26T12:23:27+00:00",
+    "source": "NewsBytes",
+    "trade": false
    }
   ],
   "score": 30,
@@ -9796,7 +9787,8 @@
    "ThePrint",
    "Goa Chronicle",
    "The Meghalayan Express",
-   "Bhaskar English"
+   "Bhaskar English",
+   "NewsBytes"
   ],
   "title": "Chinakuri Mine Blast: All 10 Accused Arrested in West Bengal",
   "topic": "India mine blast",
@@ -15543,36 +15535,6 @@
   "topic": "Building collapse incident",
   "us": true
  },
- "old-saybrook-fatal-boat-crash-sentencing": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -23,
-  "first_seen": "2026-12-19T12:44:20+00:00",
-  "headlines": [
-   "Connecticut Man Accepts 12-Year Sentence in Fatal Boat Crash",
-   "Lyme Man Accepts 12-Year Sentence in Fatal Old Saybrook Boat Crash"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-19T12:44:20+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8ydW1WaEVDM0pDdW1KbWJsUXhHNEVlTmx3UXRRaHoyb2RIZ0dFZm9sVlJrck1mb2Y0TV9HMEQ0azNXQ0stWThiOVNXOVMxNWtXT0wwcEFpaHBvQ2JWUDhnU3lrT2dJSFZnLXJRbQ?oc=5",
-   "published": "2026-12-18T22:12:00+00:00",
-   "title": "Lyme Man Accepts 12-Year Sentence in Fatal Old Saybrook Boat Crash"
-  },
-  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1lbmJ2TjdyZHQ3UXNMUjU0dVQ2UHBqbDg5TDhVUjAyTFRnYmFUUnRoSGliSHZuVnBjLTV3bnJQU3l4a3lSS0tLaE15YzRLWnFGTXVXeU4zNWF3MWhxQ3B0cUFVc2hIM0VpNlNobnpucjJTZUtF?oc=5",
-  "names": [],
-  "one_line": "A Connecticut man accepts a 12-year sentence in a fatal boat crash.",
-  "recent": [],
-  "score": 40,
-  "sources": [
-   "BeritaJejaring.co.id",
-   "Demokratis.co.id"
-  ],
-  "title": "Connecticut Man Accepts 12-Year Sentence in Fatal Boat Crash",
-  "topic": "Old Saybrook boat crash sentencing",
-  "us": true
- },
  "oman-naval-landing-craft-delivery": {
   "alerted": null,
   "big_sent": false,
@@ -16781,37 +16743,6 @@
   "title": "Residential alarm on Southwest 25th Avenue, Portland OR",
   "topic": "Residential alarm Portland OR",
   "us": true
- },
- "portree-kyle-lifeboats-rescue-capsized-vessel": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-18T17:50:43+00:00",
-  "brk_score": 35,
-  "eff": -13,
-  "first_seen": "2026-12-18T17:50:43+00:00",
-  "headlines": [
-   "News - Portree and Kyle lifeboats rescue capsized vessel",
-   "All Content - WCT - Portree and Kyle lifeboats rescue capsized vessel"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-19T12:44:20+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNkRaSUxiS3lfaC1KSkZWd3VRaUp4aGY3SVB2TUpfcGU2YkhxRWtNVEJtbXpuVUxQODFkSVJiVW1rek8wRTl0NXByakJSSzFOWjJocmlwV1A3TVN3MV9rTmlURXRnd2hnOXFBdldmdEt0TnhzRU83NG1uajloOHVCSDhqRVplMVZ2NlA0M0Q2a291Zk0?oc=5",
-   "published": "2026-12-18T20:52:58+00:00",
-   "title": "All Content - WCT - Portree and Kyle lifeboats rescue capsized vessel"
-  },
-  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNkRaSUxiS3lfaC1KSkZWd3VRaUp4aGY3SVB2TUpfcGU2YkhxRWtNVEJtbXpuVUxQODFkSVJiVW1rek8wRTl0NXByakJSSzFOWjJocmlwV1A3TVN3MV9rTmlURXRnd2hnOXFBdldmdEt0TnhzRU83NG1uajloOHVCSDhqRVplMVZ2NlA0M0Q2a291Zk0?oc=5",
-  "names": [],
-  "one_line": "Portree and Kyle lifeboats rescue a capsized vessel off the coast.",
-  "recent": [],
-  "score": 50,
-  "sources": [
-   "West Coast Today"
-  ],
-  "title": "All Content - WCT - Portree and Kyle lifeboats rescue capsized vessel",
-  "topic": "Lifeboats rescue capsized vessel",
-  "us": false
  },
  "poseidon-vs-quark-expeditions": {
   "alerted": null,
@@ -18115,59 +18046,6 @@
   "topic": "San Diego holiday boat parade",
   "us": true
  },
- "san-francisco-boat-capsizes": {
-  "alerted": "2026-12-10T19:16:42+00:00",
-  "big_sent": true,
-  "breaking": true,
-  "brk_at": "2026-12-13T20:48:33+00:00",
-  "brk_score": 88,
-  "eff": 32,
-  "first_seen": "2026-12-09T15:20:01+00:00",
-  "headlines": [
-   "Coast Guard Rescues Fisherman After Boat Capsizes Off San Francisco",
-   "Coast Guard Rescues Man After Fishing Boat Capsizes Near SF",
-   "Survivor Endures Two Hours in Frigid Ocean Off San Francisco",
-   "Man survives after fishing boat capsizes near San Francisco",
-   "Man survives without life jacket after boat capsizes near San Francisco and his friends are killed",
-   "SF Boat Capsize Survivor Speaks at Golden Gate Vigil"
-  ],
-  "hot": "san-francisco-boat-capsizes",
-  "last_seen": "2026-12-19T12:44:20+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVzcwRFpSd3dRUEM5dkRxNEJPY1RLX2o3MTlwQ1dEd2FtT3ZOeHRNTGtGbE9pRmxXMElKcWRLTVNkQ2ZrMXE3OUZVZXdMQWU3dkRGLU0yMHk0QWVCQ3R4S0otM3licXdwM2ZkVWtNd1BSUUV4b2s0MURvMWlmUmZ1c1JjOEczMGVKQWNNak5feEdlMXRLSHB6QXZGN1pqRElkdTBjcUctaW1qdldhY01aNGt6VDlBNmtZ?oc=5",
-   "published": "2026-12-19T01:52:39+00:00",
-   "title": "SF Boat Capsize Survivor Speaks at Golden Gate Vigil"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObFRnVkVZZTR5NTNYRmJwNjNVWHNOSVFLTEd3RjAtLTJXeXh0Z25xTjFCeElsQUNiQUJNVktuN3pkYkpYNUNLQ2dUMDZXYkFaUDQ4ellwaGtROVZjVng3SE8wUi1TZGRiSTZuNnFubnlpeGlvLXJ6b0NDVmlVQTZ0clZKXzRrTlFyamdJeXBFRFNyeVJFSFRoZUtVVElmck9OSVJLdFQ5SGkwYmpnZDFmUTlyN1NFSmpa?oc=5",
-  "names": [],
-  "one_line": "Three boaters are missing and one is rescued after a boat capsizes off San Francisco.",
-  "recent": [
-   {
-    "published": "2026-12-19T01:52:39+00:00",
-    "source": "Hoodline",
-    "trade": false
-   }
-  ],
-  "score": 95,
-  "sources": [
-   "KRON4",
-   "The Mirror",
-   "AccuWeather",
-   "The Inertia",
-   "AOL.com",
-   "KQED",
-   "SFGATE",
-   "SuaraGarut.ID",
-   "BeritaJejaring.co.id",
-   "Demokratis.co.id",
-   "Daily Mail",
-   "Hoodline"
-  ],
-  "started": "2026-07-14T07:00:00+00:00",
-  "title": "3 boaters missing after boat capsizes off San Francisco; 1 rescued",
-  "topic": "San Francisco boat capsizes",
-  "us": true
- },
  "santa-firefighter-rappel": {
   "alerted": null,
   "big_sent": false,
@@ -18561,34 +18439,6 @@
   ],
   "title": "Isles of Scilly Ferry Scillonian IV: When Will It Start in 2027?",
   "topic": "Ferry schedule update",
-  "us": false
- },
- "scotland-hit-and-run-fatal-collision": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "eff": -43,
-  "first_seen": "2026-12-19T12:34:36+00:00",
-  "headlines": [
-   "Woman, 75, dies after being hit by vehicle which failed to stop"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-19T12:34:36+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSzZDLWc1VW9MMWwwdGowYnVaM3hOelBBZmNOd2ZibVR0NDNud2M3TXdici1qRDc2QVBfb0p2UEJyemJsdjVIam01Zy1Ub0RpQ0NiaHFBMEdTSy1GXzhYOFEyTFZiVVM3akNVbXBEVXRvUmc3YUtEOXlIRmtONUtRR3Y3bUprTnNkOUlwR3JBU2dEZm5ETmUzcHZmcFNoM2xfM0dCbHFzaHdTUXo5aV8yUXB3?oc=5",
-   "published": "2026-12-18T21:18:14+00:00",
-   "title": "Woman, 75, dies after being hit by vehicle which failed to stop"
-  },
-  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSzZDLWc1VW9MMWwwdGowYnVaM3hOelBBZmNOd2ZibVR0NDNud2M3TXdici1qRDc2QVBfb0p2UEJyemJsdjVIam01Zy1Ub0RpQ0NiaHFBMEdTSy1GXzhYOFEyTFZiVVM3akNVbXBEVXRvUmc3YUtEOXlIRmtONUtRR3Y3bUprTnNkOUlwR3JBU2dEZm5ETmUzcHZmcFNoM2xfM0dCbHFzaHdTUXo5aV8yUXB3?oc=5",
-  "names": [],
-  "one_line": "A 75-year-old woman has died after being struck by a vehicle that failed to stop.",
-  "recent": [],
-  "score": 20,
-  "sources": [
-   "STV News"
-  ],
-  "title": "Woman, 75, dies after being hit by vehicle which failed to stop",
-  "topic": "Hit-and-run pedestrian fatality",
   "us": false
  },
  "screen-space-best-films-2026": {
@@ -21160,40 +21010,6 @@
   "topic": "The Titan Game codes",
   "us": false
  },
- "thermal-dui-crash-death": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -58,
-  "first_seen": "2026-12-19T12:44:20+00:00",
-  "headlines": [
-   "La Quinta woman dies months after suspected DUI crash in Thermal"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-19T12:44:20+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQcEMtREhvR2hVcFhadzR2Y18zQ3ZnS0gzV0VZX2d6VkpDYXdqVVVwbGVBZTRILXF1eVpJUG5zTl9pei1leWxPd0xhRHFzS1pITVRQRmgtUTQ1ZkJFbDVzSGtYaXFvM1czOC1mclhkcmhSQTNzZ0lkQWs3NmFVakQzUVRFV1dtem1JOU1KaFB6UTlsc3pmRTAzMXBtcE5aRTdUSlllMWNfUmlCRGYtZXJJc1Y5eVZVcjFPZnBVT0JvOFMtSm84OGxWeS1pRzE?oc=5",
-   "published": "2026-12-19T01:36:13+00:00",
-   "title": "La Quinta woman dies months after suspected DUI crash in Thermal"
-  },
-  "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQcEMtREhvR2hVcFhadzR2Y18zQ3ZnS0gzV0VZX2d6VkpDYXdqVVVwbGVBZTRILXF1eVpJUG5zTl9pei1leWxPd0xhRHFzS1pITVRQRmgtUTQ1ZkJFbDVzSGtYaXFvM1czOC1mclhkcmhSQTNzZ0lkQWs3NmFVakQzUVRFV1dtem1JOU1KaFB6UTlsc3pmRTAzMXBtcE5aRTdUSlllMWNfUmlCRGYtZXJJc1Y5eVZVcjFPZnBVT0JvOFMtSm84OGxWeS1pRzE?oc=5",
-  "names": [],
-  "one_line": "A La Quinta woman dies months after a suspected DUI crash in Thermal.",
-  "recent": [
-   {
-    "published": "2026-12-19T01:36:13+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 5,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "La Quinta woman dies months after suspected DUI crash in Thermal",
-  "topic": "Thermal DUI crash fatality",
-  "us": true
- },
  "titanic-behind-the-scenes-retrospective": {
   "alerted": null,
   "big_sent": false,
@@ -21478,40 +21294,6 @@
   "title": "Permanent Titanic exhibition to open on Liverpool waterfront",
   "topic": "Titanic movie anniversary",
   "us": true
- },
- "titanic-musical-glasgow-debut": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -43,
-  "first_seen": "2026-12-19T12:34:36+00:00",
-  "headlines": [
-   "Hit Titanic musical packed with Celine Dion classics announces Glasgow debut"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-19T12:34:36+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPeS15ZURJU0NTZFJ4WFFLMDBldG1DZnZtbFFJYndrbVFPVzhGa3Jld25rVmhpTzFwb3RnclRHREFsVFVOcFJpbV9WR1VQT1NNczdfck1aMm9qWmp6V0ZGX0FJS3cxUDNkYmxmVUE2UnBtRDNDNktCa2lZT0ZBS2U0dkRSOEdUSjhoQnE3OHJJenVmc2dkb215TFpOb1lHRzR0U3Q5U2ExVkFZdw?oc=5",
-   "published": "2026-12-19T12:11:57+00:00",
-   "title": "Hit Titanic musical packed with Celine Dion classics announces Glasgow debut"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPeS15ZURJU0NTZFJ4WFFLMDBldG1DZnZtbFFJYndrbVFPVzhGa3Jld25rVmhpTzFwb3RnclRHREFsVFVOcFJpbV9WR1VQT1NNczdfck1aMm9qWmp6V0ZGX0FJS3cxUDNkYmxmVUE2UnBtRDNDNktCa2lZT0ZBS2U0dkRSOEdUSjhoQnE3OHJJenVmc2dkb215TFpOb1lHRzR0U3Q5U2ExVkFZdw?oc=5",
-  "names": [],
-  "one_line": "A Titanic-themed musical featuring Celine Dion classics has announced its upcoming debut in Glasgow.",
-  "recent": [
-   {
-    "published": "2026-12-19T12:11:57+00:00",
-    "source": "Glasgow Times",
-    "trade": false
-   }
-  ],
-  "score": 20,
-  "sources": [
-   "Glasgow Times"
-  ],
-  "title": "Hit Titanic musical packed with Celine Dion classics announces Glasgow debut",
-  "topic": "Titanic musical Glasgow debut",
-  "us": false
  },
  "titanic-titan": {
   "alerted": null,
