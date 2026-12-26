@@ -14098,6 +14098,41 @@
   "topic": "Napoles ship collision analysis",
   "us": false
  },
+ "narsingdi-ferry-fire": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-26T17:42:52+00:00",
+  "brk_score": 45,
+  "first_seen": "2026-12-26T17:42:52+00:00",
+  "headlines": [
+   "Miscreants set fire to ferry in Narsingdi, two engines burnt!"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-26T17:42:52+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZGpSclpGRXkzYTZjZFZYaW41OWFBTEc5c29yUHlPNTlXcmRhRTg1ZGIwUWVUOEk0RmN6Rkg3MXpoVEhLX2dFY0xZYlRFZ21WODZZQkhjcEVRbm5jX3hSNFBYeFhhWDNJSm5DanVaU3JXb2thUzFMbkZRcUs5bkZfSWk5MHJpMlRBVmUyTV9QX2ktd2Yza1hiYzU1N2VkUENr?oc=5",
+   "published": "2026-12-26T17:38:00+00:00",
+   "title": "Miscreants set fire to ferry in Narsingdi, two engines burnt!"
+  },
+  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZGpSclpGRXkzYTZjZFZYaW41OWFBTEc5c29yUHlPNTlXcmRhRTg1ZGIwUWVUOEk0RmN6Rkg3MXpoVEhLX2dFY0xZYlRFZ21WODZZQkhjcEVRbm5jX3hSNFBYeFhhWDNJSm5DanVaU3JXb2thUzFMbkZRcUs5bkZfSWk5MHJpMlRBVmUyTV9QX2ktd2Yza1hiYzU1N2VkUENr?oc=5",
+  "names": [],
+  "one_line": "A ferry in Narsingdi was set on fire by miscreants, resulting in damage to two engines.",
+  "recent": [
+   {
+    "published": "2026-12-26T17:38:00+00:00",
+    "source": "The Country Today",
+    "trade": false
+   }
+  ],
+  "score": 45,
+  "sources": [
+   "The Country Today"
+  ],
+  "title": "Miscreants set fire to ferry in Narsingdi, two engines burnt!",
+  "topic": "Ferry arson attack",
+  "us": false
+ },
  "nausicaa-superyacht-charter": {
   "alerted": null,
   "big_sent": false,

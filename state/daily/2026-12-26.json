@@ -1,5 +1,5 @@
 {
- "ai_calls": 224,
+ "ai_calls": 225,
  "alerts": [],
  "blocked": [
   {
@@ -1448,6 +1448,13 @@
    "story": "mexican-navy-smuggling-seizure",
    "title": "Mexico seizes 1.2 tonnes of cocaine in Pacific waters",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "narsingdi-ferry-fire",
+   "title": "Miscreants set fire to ferry in Narsingdi, two engines burnt!",
+   "us": false
   }
  ],
  "morning_sent": true,
