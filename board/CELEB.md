@@ -1,4 +1,4 @@
-# News board — Sat 26 Dec 23:56 Vilnius
+# News board — Sun 27 Dec 00:25 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -23,19 +23,19 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 18 outlets · first report 34 h ago · [news](https://news.google.com/rss/articles/CBMingFBVV95cUxOSXFEajBhR3dNSDF6NXpJd3U3ZkVCbFcwZE53aTdBS3FBODNkbGs0dUt5eGxCc1p4aE9Qbm1US3NFU0pjcUlnelJUYlRvRFhJejdtczh1Xy00dnFCbXZMVmNsTF9BcmxsQTMxckxNX00zWG8yUlByRjVDeE1LR3c5a0ViTVBuV290WTNaU0E5T2lteUVKRDc4MmlaQ2F4UdIBsgFBVV95cUxQV3p6cjFPZ0FJR0ZBQTh5M01DQXRRT011SlpjUFpsd1g2R2JFN25ldGlHQnB3cUdDdnpRR19FWF83TFAzdlZMR0E0eF83ZFN3eW5tXzZjNWYxQVE3MlJQd0xzMmhQRUY5QldVTUpvQmxOSEdCQjRMNTh6ZGVtV1ludGI5d05UTExzRWQ5dXd3QlJodENLek5POXppM2UzR1pPYnRXWWtXZThQRW1YSkxkWkpR?oc=5)
 - **57** 🇺🇸 **Keke Wyatt son Ke'Zyah death** — Singer Keke Wyatt's 4-year-old son, Ke'Zyah, passes away on Christmas Eve as family asks for privacy.
   - Angle: Singer Keke Wyatt Mourns Tragic Death of 4-Year-Old Son Ke'Zyah on Christmas Eve · Show: family photos
-  - 3 outlets · first report 38 h ago · [news](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbVZFMjJrVEUwWkczdUNvbkdoMG5WLTU0eTBqVXA4RkE3WFZ0TmVPendQT3VlWVZBLTJibFpEdERWV09qQUFhRlU2WUUxSzUyVXNfa21WODd5RkF4bHg2ZWZNb2dEMmdINFVJUlQtbTQ3OXB3SHA4azV3WWlBWFVPSXlSTkk2bU9taXZpTWNDUjRrYjI2RWJtZkdLcG05MUhoT05TaXppTklRcldKUVQ4VXY4QlZMdE1s?oc=5)
+  - 3 outlets · first report 39 h ago · [news](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbVZFMjJrVEUwWkczdUNvbkdoMG5WLTU0eTBqVXA4RkE3WFZ0TmVPendQT3VlWVZBLTJibFpEdERWV09qQUFhRlU2WUUxSzUyVXNfa21WODd5RkF4bHg2ZWZNb2dEMmdINFVJUlQtbTQ3OXB3SHA4azV3WWlBWFVPSXlSTkk2bU9taXZpTWNDUjRrYjI2RWJtZkdLcG05MUhoT05TaXppTklRcldKUVQ4VXY4QlZMdE1s?oc=5)
 - **57** 🇺🇸 **Keke Wyatt son Ke'Zyah dies at 4** — Singer Keke Wyatt's family shared a heartbreaking statement confirming the death of her 4-year-old son, Ke'Zyah, on Christmas Eve.
   - Angle: Singer Keke Wyatt Mourns Death of 4-Year-Old Son Ke'Zyah on Christmas Eve · Show: photos of singer
-  - 3 outlets · first report 38 h ago · [news](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbVZFMjJrVEUwWkczdUNvbkdoMG5WLTU0eTBqVXA4RkE3WFZ0TmVPendQT3VlWVZBLTJibFpEdERWV09qQUFhRlU2WUUxSzUyVXNfa21WODd5RkF4bHg2ZWZNb2dEMmdINFVJUlQtbTQ3OXB3SHA4azV3WWlBWFVPSXlSTkk2bU9taXZpTWNDUjRrYjI2RWJtZkdLcG05MUhoT05TaXppTklRcldKUVQ4VXY4QlZMdE1s?oc=5)
+  - 3 outlets · first report 39 h ago · [news](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbVZFMjJrVEUwWkczdUNvbkdoMG5WLTU0eTBqVXA4RkE3WFZ0TmVPendQT3VlWVZBLTJibFpEdERWV09qQUFhRlU2WUUxSzUyVXNfa21WODd5RkF4bHg2ZWZNb2dEMmdINFVJUlQtbTQ3OXB3SHA4azV3WWlBWFVPSXlSTkk2bU9taXZpTWNDUjRrYjI2RWJtZkdLcG05MUhoT05TaXppTklRcldKUVQ4VXY4QlZMdE1s?oc=5)
 - **49** 🇺🇸 **Ted Grossman death** — Actor and stuntman Ted Grossman, known for his work in Jaws and Indiana Jones, has died at age 95.
   - Angle: Jaws and Indiana Jones Actor Ted Grossman Dies at 95 · Show: photos
-  - 11 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMioAFBVV95cUxOR1hxQWdNRnlfZUJ4TTNRMzdQelVENUt1T0ZBdXM0NWcxVTVrS29Tbzk3enlreW9YSHFuWmZGUGlkaGpLM0NNcHdtdVktWFppMkpDaEJXekZLTnR1ellXWFZ5Y3prNTUyN1ZPNy0xd1k1UVBnUEhPQXEyZ3JISHJ5YkJFTlBQUTkyeVpyVDFzVlFQNmhEV09ZbHlBal9IaDVB?oc=5)
+  - 11 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMioAFBVV95cUxOR1hxQWdNRnlfZUJ4TTNRMzdQelVENUt1T0ZBdXM0NWcxVTVrS29Tbzk3enlreW9YSHFuWmZGUGlkaGpLM0NNcHdtdVktWFppMkpDaEJXekZLTnR1ellXWFZ5Y3prNTUyN1ZPNy0xd1k1UVBnUEhPQXEyZ3JISHJ5YkJFTlBQUTkyeVpyVDFzVlFQNmhEV09ZbHlBal9IaDVB?oc=5)
 - **47** 🇺🇸 **Death of Keke Wyatt's son** — Singer Keke Wyatt's family confirmed the death of her 4-year-old son, Ke'Zyah, on Christmas Eve.
   - Angle: Singer Keke Wyatt mourns death of 4-year-old son · Show: photos of family
   - 9 outlets · first report 47 h ago · [news](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbVZFMjJrVEUwWkczdUNvbkdoMG5WLTU0eTBqVXA4RkE3WFZ0TmVPendQT3VlWVZBLTJibFpEdERWV09qQUFhRlU2WUUxSzUyVXNfa21WODd5RkF4bHg2ZWZNb2dEMmdINFVJUlQtbTQ3OXB3SHA4azV3WWlBWFVPSXlSTkk2bU9taXZpTWNDUjRrYjI2RWJtZkdLcG05MUhoT05TaXppTklRcldKUVQ4VXY4QlZMdE1s?oc=5)
 - **47** **Enhanced Games track star death** — An Olympic track star who recently joined the controversial Enhanced Games tragically passed away at age 28.
   - Angle: Olympic Track Star Who Joined Enhanced Games Tragically Dies at 28 · Show: athlete archive photos
-  - 4 outlets · first report 23 h ago · [news](https://news.google.com/rss/articles/CBMisAFBVV95cUxQSHNKMDI1M0N3MWJXbUlmekJPTjBZNWtyV05xTGtwRzFIRktfX0JxdGdwYWI5Y0hWQlpMS0hqZlJPb0FubWZ5a2NFdGt6NVBJQlRSSGgtTXg5X1ZLdmlHN0Y0VDNiTjFELVFQSTU1cGVKSWUtc1dMQ0xfTzlCbjdSU2IyYnpBUy15QzV4eWh5RVdiOHZqUE1iN29RQWd1M2x1TnlqTnVzZVVDQk1WMHNZUA?oc=5)
+  - 4 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMisAFBVV95cUxQSHNKMDI1M0N3MWJXbUlmekJPTjBZNWtyV05xTGtwRzFIRktfX0JxdGdwYWI5Y0hWQlpMS0hqZlJPb0FubWZ5a2NFdGt6NVBJQlRSSGgtTXg5X1ZLdmlHN0Y0VDNiTjFELVFQSTU1cGVKSWUtc1dMQ0xfTzlCbjdSU2IyYnpBUy15QzV4eWh5RVdiOHZqUE1iN29RQWd1M2x1TnlqTnVzZVVDQk1WMHNZUA?oc=5)
 - **45** 🇺🇸 **Scarlett Johansson son injury scare** — Scarlett Johansson revealed her son's obsession with 'Home Alone' nearly caused a serious injury.
   - Angle: Scarlett Johansson Reveals How Her Son’s Home Alone Obsession Almost Led to a Real-Life Injury · Show: photos
   - 3 outlets · first report 20 h ago · [news](https://people.com/scarlett-johansson-reveals-sons-home-alone-obsession-almost-led-real-life-injury-exclusive-12402731)
@@ -45,9 +45,6 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **43** 🇺🇸 **Ted Grossman death** — Ted Grossman, a stuntman known for his work in Jaws and Indiana Jones, has died at 95.
   - Angle: Jaws stuntman Ted Grossman dies at 95 · Show: photos
   - 28 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9oQlhuZU1USnRCOHNnOUo1ZGoyN2FZTmxnMjBDUmdGaUVIbFhvMmFHMkl2Y0QxNUNCSW9BVUVJOVhjLWNPd3FHcVN3WkdNSjVQSUFRZ1I4R1VfemxxeE5ZTDk1ZGJtQQ?oc=5)
-- **43** 🇺🇸 **Jeff Headlee death** — Mountain Monsters reality star Jeff Headlee has passed away at age 69.
-  - Angle: Mountain Monsters Star Jeff Headlee Dies at 69 · Show: photos
-  - 9 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1NalFvbnk4di16TVM2T1BlUTFLYVFRTUgxMGZ5cXRzU0lqUjQ3Q3d6ZXAwUXdCVEd3VFFkaldBMXB3ajNjMEdtR01TWHY4ekpOSXlrcWJqZGN5M3hVb0E?oc=5)
 - **41** 🇺🇸 **Keke Wyatt son death** — R&B star Keke Wyatt announced the death of her 4-year-old son, Ke'Zyah, on Christmas Eve.
   - Angle: Keke Wyatt's 4-year-old son dies on Christmas Eve · Show: photos of family
   - 9 outlets · first report 47 h ago · [news](https://news.google.com/rss/articles/CBMihwFBVV95cUxNZDFXR2xpSEwydWVJbWpTbmtqZlN2eEhQbGNJUWdWSDFGU05SbVVaSFVIckNCYVMyZUQwcjNZU2ZNS3VGSWUwdV8xbWNsQnRtOWZPdktHOHhhM1p1SzlQbjRtelByVmlCc3U3RWVDWGFpT2RVc2REdzhud19xMF9ENmJfZTJSU28?oc=5)

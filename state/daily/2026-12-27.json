@@ -1,8 +1,37 @@
 {
- "ai_calls": 0,
+ "ai_calls": 5,
  "alerts": [],
- "blocked": [],
- "items": [],
+ "blocked": [
+  {
+   "conf": 90,
+   "reason": "US Navy warship deployment linked to regional tensions and invasion fears",
+   "title": "US Navy warship spotted off Cuba on Christmas Eve as invasion fears rise"
+  }
+ ],
+ "items": [
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "local-medical-emergency",
+   "title": "Person fell and may need help lifting at home, Groton CT",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "local-crime-tacoma",
+   "title": "Police investigate shots fired on Butler Ford Road, Vanceboro NC",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "mexican-navy-smuggling-seizure",
+   "title": "The Mexican Navy intercepts 1.2 tons of alleged cocaine off Chiapas",
+   "us": false
+  }
+ ],
  "morning_sent": false,
+ "world_sent": [],
  "yt_searches": 0
 }
