@@ -1,5 +1,5 @@
 {
- "ai_calls": 68,
+ "ai_calls": 69,
  "alerts": [],
  "blocked": [
   {
@@ -61,6 +61,11 @@
    "conf": 90,
    "reason": "Projectile strike on oil tanker in the Gulf of Oman",
    "title": "Gulf of Oman: Two Indian Seafarers Missing, Three Injured in Projectile Strike Involving Oil Tanker MT Al Tarf"
+  },
+  {
+   "conf": 85,
+   "reason": "Naval movements and potential military actions involving warships near Cuba.",
+   "title": "US warship spotted off Cuba as fears mount over military action — report"
   }
  ],
  "items": [
@@ -363,6 +368,41 @@
    "score": 55,
    "story": "coast-guard-missing-person-search",
    "title": "Coast Guard Scours Tampa Bay for Missing Manatee County Jet Skier, 37",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "highway-accident",
+   "title": "Woman, 93, dies after crash in Shaftsbury",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 5,
+   "story": "local-gas-leak",
+   "title": "Fire alarm at senior living facility in Atlanta, Atlanta GA",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 5,
+   "story": "local-medical-emergency",
+   "title": "Male with head injury from fall at Dobbs Ferry Rd, White Plains NY",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 5,
+   "story": "local-medical-emergency",
+   "title": "Male suffers head injury from fall at White Plains residence, White Plains NY",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "warehouse-collapse-laredo",
+   "title": "Palmyra building collapses on Christmas Eve",
    "us": true
   }
  ],
