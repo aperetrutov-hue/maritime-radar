@@ -1,5 +1,5 @@
 {
- "ai_calls": 137,
+ "ai_calls": 138,
  "alerts": [],
  "blocked": [
   {
@@ -161,6 +161,16 @@
    "conf": 85,
    "reason": "Military drone technology testing",
    "title": "India’s Indigenous Underwater Drone Completes Three-Day Deep Dive Trials In Arabian Sea"
+  },
+  {
+   "conf": 85,
+   "reason": "Naval movements in a potential conflict zone near Cuba.",
+   "title": "US Warship Spotted Off Cuba Amid Fears of Military Action"
+  },
+  {
+   "conf": 85,
+   "reason": "Naval movements in a potential conflict zone near Cuba.",
+   "title": "Cruise passengers film US warship off Cuba on Christmas Eve"
   }
  ],
  "items": [
@@ -778,6 +788,41 @@
    "score": 40,
    "story": "german-pier-damage",
    "title": "Marshall Islands-Flagged Ship Barred From Sailing After Damaging 30 Metres Of German Pier",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "msc-elsa-3-crew-release",
+   "title": "Captain And Chief Engineer Of Sunken MSC Elsa 3 Allowed To Leave India After 19 Months",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "history-trivia-list",
+   "title": "Portopalo, 30 years on from the “ghost shipwreck”: the Christmas night 283 migrants died",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "india-mine-blast",
+   "title": "Dewatering begins at flooded Bengal mine, second pump to be operational on Dec 26",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 40,
+   "story": "highway-accident",
+   "title": "WATCH VIDEO: Tanker Truck Gets Stuck On Railway Tracks In Poland Moments Before Passenger Train Arrives At Full Speed; What Happened Next Will Leave You Stunned",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "jindo-tanker-collision",
+   "title": "422kl of oil spilled off Jindo coast; 12,000kl of bunker-C oil remains",
    "us": false
   }
  ],
