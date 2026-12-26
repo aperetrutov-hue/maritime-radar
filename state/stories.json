@@ -4713,23 +4713,25 @@
  "china-deep-submersible-tests": {
   "alerted": null,
   "big_sent": false,
-  "breaking": false,
+  "breaking": true,
+  "brk_at": "2026-12-26T07:48:02+00:00",
+  "brk_score": 25,
   "eff": 45,
   "first_seen": "2026-12-21T10:37:21+00:00",
   "headlines": [
-   "Deep Sea Chronicles: Matsya 6000 en route to crewed underwater trial",
    "China launches expedition to study deep-sea habitats in Indian Ocean",
    "China's 101st Ocean Expedition sets sail to explore 'crossroads' of marine migration in Indian Ocean",
    "China launches expedition to study little-explored deep-sea habitats in Indian Ocean",
    "Shenhai Yihao sails for Indian Ocean deep-sea mission",
-   "China launches deep-sea expedition in Indian Ocean"
+   "China launches deep-sea expedition in Indian Ocean",
+   "China Launches Major Deep-Sea Expedition in Indian Ocean"
   ],
   "hot": null,
-  "last_seen": "2026-12-25T23:20:15+00:00",
+  "last_seen": "2026-12-26T07:48:02+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxONjZ4WVZ4MXVhYkNCZm9kMXAtSlo0c09JYU4wWENiakduNm1BRTNWV0FCcEhqS1V3UVgzM3VlazVpamxoOUVmMGx0aHZrc0hNaGFmSGY3VFNXYl9hb3AwRGRXendEWWpqYnZzTXVtWEJjeGYwT2J3cnhuUFBQWnE5aQ?oc=5",
-   "published": "2026-12-25T20:56:00+00:00",
-   "title": "Shenhai Yihao sails for Indian Ocean deep-sea mission"
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5RWFhCd2w4dXI0T0JabEQ4Q2lPaTB5UnctNVhSTlQzMVNyOHQ2Q0VKd0g5RjNOUDJqRm5FQktFZzFVb1BZOXB3X1NWQWFCM2NsRUFuY0dTT0FfN3dMekJKY3Y0Y01JMjR6YUFKUHlsVVNFZw?oc=5",
+   "published": "2026-12-26T07:39:10+00:00",
+   "title": "China Launches Major Deep-Sea Expedition in Indian Ocean"
   },
   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWXVsYWJaUXVhNmc4bDlQR0lhVkJ5eWwxaWdYUHlqT0pNZjJ3cWI2N05KelZuRmlNQkxGUXcwSllVXy11WHhtbkRiemM1aC1sTmRTQlQ5ZUxCNTZCWEZmMjFWemlFa0YxQXd5SnowZi11c3JZNXNWNEIzT0JiS1ZVNHJuZUR4WlBEczlwcDVUcTNZdDlVbF9Xdm9TdHVNcjVjWm11dW1kUjFtZDZQX25ldmJGelF0SmPSAbwBQVVfeXFMT0ZjNkRZdWU4eVFlOC1nNkRRM3VjWFluWWNLZURfMkxwVlhzRzd2WjNDRzhsRG8zNXNkc0QwSUZJTmMzTnV4Tk1YZjc0OEhUUEMwVDBvLVgtTWNmcFV5WW5nQ0VXTERzZzktZVFLWWJjT0ZlM3ltYUk5OWFWRzNUVE9jbzVrM1d4TzJWbzlaQmdHd0lkWEZwbEYxTTBrLTJVQ3J6VWl5bUZBQUhuNlRCNUt3Zm91RGVYd2pPYzY?oc=5",
   "names": [
@@ -4740,18 +4742,13 @@
   "one_line": "India's Matsya-6000 deep-sea submersible is being prepared for future crewed dives to 6,000 meters.",
   "recent": [
    {
-    "published": "2026-12-25T15:01:00+00:00",
-    "source": "Global Times",
-    "trade": false
-   },
-   {
-    "published": "2026-12-25T18:29:49+00:00",
-    "source": "United News of Bangladesh",
-    "trade": false
-   },
-   {
     "published": "2026-12-25T20:56:00+00:00",
     "source": "Ecns.cn",
+    "trade": false
+   },
+   {
+    "published": "2026-12-26T07:39:10+00:00",
+    "source": "The Daily CPEC",
     "trade": false
    }
   ],
@@ -4772,7 +4769,8 @@
    "China Daily Global Edition",
    "United News of Bangladesh",
    "Ecns.cn",
-   "香港電台新聞網"
+   "香港電台新聞網",
+   "The Daily CPEC"
   ],
   "title": "Inside Matsya-6000 | India built it to dive 6 km. When will a crew go down?",
   "topic": "China deep submersible dive tests",
@@ -6825,29 +6823,34 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-26T07:38:20+00:00",
+  "brk_at": "2026-12-26T07:48:02+00:00",
   "brk_score": 30,
   "eff": 18,
   "first_seen": "2026-12-23T22:41:18+00:00",
   "headlines": [
-   "Major freeway crash at LBJ and Dowdy Ferry, Dallas TX",
    "Four-vehicle crash on North Central Service Road, Dallas TX",
    "Jackknifed semi blocks EB LBJ Freeway near Dowdy Ferry, Dallas TX",
    "Pedestrian crossing highway poses traffic hazard, Dallas TX",
    "Two-vehicle crash on northbound Mockingbird Lane, Dallas TX",
-   "Motor vehicle crash on LBJ Freeway eastbound, Dallas TX"
+   "Motor vehicle crash on LBJ Freeway eastbound, Dallas TX",
+   "Vehicle collision on LBJ Freeway at Dowdy Ferry, Dallas TX"
   ],
   "hot": null,
-  "last_seen": "2026-12-26T07:38:20+00:00",
+  "last_seen": "2026-12-26T07:48:02+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdUZoVW9oT1FuVnV0RWFELUJfcU1QdVVWVnZtY21Mb3VZU25HT0gtSEtUVG9BZWRRQ3FqQjFoUDJMejRlYnZwQlNsTDRlQmpyQ2VnaHhrUUZ6SWVsTFVJaDU0OXBPUmpTOGt2VFgwalNyd00zekVWRkUySVdDV1hOUFZTS05BUzFJX2J6RHZTMDhRNzRodzlycnh4TElxZVhtLWxlWGJDTDMzYktidU1BVHNVWEI5LXVy?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNX2tQeGU4aGd0VUhkYzJyM3VNd010c1FoWHNuMGxtVVVwQnRSU3UxenlBV2didmlrSzVsMkZmWlVIaGEyUnBVQWpqZWhIZXpWakU0aFZXWU5sdEtxYklYWURhYzNuM2NLWG0tbHZsblA5MFAxYkpyUThHRlBMamwzeDBucUp2UGF3UElybUwwR1dUTnlTQlFuWmllSW5nZXhQd1YzMFJmMVQ0UEZvNnJIUld5NklaY01idmRUbA?oc=5",
    "published": "2026-12-26T05:29:09+00:00",
-   "title": "Motor vehicle crash on LBJ Freeway eastbound, Dallas TX"
+   "title": "Vehicle collision on LBJ Freeway at Dowdy Ferry, Dallas TX"
   },
   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWnVfeVpSUUd1Zy1KZi04M1g1ZnI4eXl0RFQyV3ZNMy1rYWgzRnJFMkdiSnhXQTg1dWhHOVNrZjlibDNSd0VNTGtOb0NwYUpJS09Ba2R6TXFQTlA2RXlHYktVMFFqSy1qckF2dWpvTTd0WlBWMGdJc3poTlE2SE5nenJQWHdwVW5FNUJxUFI1MjJuNWlmSGpCcWFYTEJjS3hiN0Y5TEI3aTBocmVqeHRV?oc=5",
   "names": [],
   "one_line": "A major freeway crash occurred at LBJ and Dowdy Ferry in Dallas.",
   "recent": [
+   {
+    "published": "2026-12-26T05:29:09+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   },
    {
     "published": "2026-12-26T05:29:09+00:00",
     "source": "NewsBreak: Local News & Alerts",

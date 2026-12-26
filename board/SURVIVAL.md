@@ -1,4 +1,4 @@
-# News board — Sat 26 Dec 09:18 Vilnius
+# News board — Sat 26 Dec 09:48 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -24,3 +24,6 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **41** **Base jumper death in Italy** — A British base jumper died after crashing into rocks while leaping from an Italian mountain.
   - Angle: British base jumper killed in Italian mountain crash · Show: photos of mountain
   - 3 outlets · first report 20 h ago · [news](https://news.google.com/rss/articles/CBMidEFVX3lxTE5TbEF5TTd2V243SVhQR3dXQm5VR2lPRkxuQ29GMWo0T0FBTVliS0xJYzJPN1N0R2tSWno0ckRJMzBubDJiN3puUVFScjl5NHRtdWFlZTFxQkFnUkhfRzVTVkE5TU13V0RFMkJ4UVZ5WjItcjZr?oc=5)
+- **40** **British base jumper killed Italy** — Brit base jumper dies after leaping from Italian mountain and crashing into rocks in front of friends.
+  - Angle: British Base Jumper Killed After Leaping from Italian Mountain · Show: mountain rescue photos
+  - 2 outlets · first report 20 h ago · [news](https://news.google.com/rss/articles/CBMidEFVX3lxTE5TbEF5TTd2V243SVhQR3dXQm5VR2lPRkxuQ29GMWo0T0FBTVliS0xJYzJPN1N0R2tSWno0ckRJMzBubDJiN3puUVFScjl5NHRtdWFlZTFxQkFnUkhfRzVTVkE5TU13V0RFMkJ4UVZ5WjItcjZr?oc=5)

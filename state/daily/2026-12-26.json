@@ -1,5 +1,5 @@
 {
- "ai_calls": 122,
+ "ai_calls": 126,
  "alerts": [],
  "blocked": [
   {
@@ -672,6 +672,20 @@
    "story": "phoenix-tanker-bicycle-collision",
    "title": "Modesto, CA – One Killed in Multi-Vehicle Crash on Geer Road Near Fox RoadThe crash was reported at approximately 12:52 p.m. on Geer Road, just north of Fox Road, on December 25, 2026.\n\nStanislaus County, CA – A fatal collision involving a fuel tanker truck and two sedans was reported on Geer Road near Hughson Friday afternoon, according to CHP (https://www.chp.ca.gov/).\n\nThe crash was reported at approximately 12:52 p.m. on Geer Road, just north of Fox Road, on December 25, 2026.\n\nInitial California Highway Patrol dispatch reports described a silver Honda four-door sedan, a red sedan, and a fuel tanker involved in the collision. Multiple injuries were reported.\n\nThe tanker truck remained upright on the right-hand side of the roadway, but its trailer was positioned sideways relative to the cab. The tanker and a Nissan Sentra involved in the crash sustained major damage. A nearby utility pole was also reported completely sheared.\n\nEmergency responders requested a hard road closure while",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "dallas-freeway-crash",
+   "title": "Vehicle collision on LBJ Freeway at Dowdy Ferry, Dallas TX",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "china-deep-submersible-tests",
+   "title": "China Launches Major Deep-Sea Expedition in Indian Ocean",
+   "us": false
   }
  ],
  "morning_sent": true,
