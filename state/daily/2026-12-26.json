@@ -1,5 +1,5 @@
 {
- "ai_calls": 112,
+ "ai_calls": 115,
  "alerts": [],
  "blocked": [
   {
@@ -116,6 +116,16 @@
    "conf": 90,
    "reason": "Connected to US military presence and potential strike options near Cuba.",
    "title": "US Warship With Helicopters Spotted Off Cuban Coast As Trump Keeps Strike Option Open In Latest Warning | Watch"
+  },
+  {
+   "conf": 70,
+   "reason": "Deployment of US warship near Cuba amid regional tensions",
+   "title": "US Warship Near Cuba: Hershel Woody Williams Spotted Amid Tensions"
+  },
+  {
+   "conf": 70,
+   "reason": "US naval presence and warship deployment near Cuba",
+   "title": "US warship off the coast of Cuba"
   }
  ],
  "items": [
@@ -600,6 +610,41 @@
    "score": 60,
    "story": "jindo-tanker-collision",
    "title": "Ship Collision Off Jindo Spills 422 kL of Oil; Two People Booked",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "cachar-tanker-motorcycle-collision",
+   "title": "Water Tanker Hits Two-Wheeler in Guwahati’s Ganeshguri, Rider Critical; Locals Vandalise Vehicle",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 5,
+   "story": "richland-county-shooting",
+   "title": "Man shot multiple times, found dead on Christmas Day in Richland County",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "woodland-semi-crash",
+   "title": "Jackknifed semi crash causes holiday travel delays in Woodland",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 0,
+   "story": "waldorf-hotel-incident",
+   "title": "Man Found Asleep On Waldorf Holiday Inn Express Lobby Floor Accused Of Cursing At Officers, Returning After Being Told To Leave",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "jindo-tanker-collision",
+   "title": "422 Kiloliters of Bunker C Oil Estimated Spilled in Ship Collision off Jindo... Coast Guard Books Two People Involved",
    "us": false
   }
  ],
