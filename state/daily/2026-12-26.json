@@ -1,5 +1,5 @@
 {
- "ai_calls": 55,
+ "ai_calls": 56,
  "alerts": [],
  "blocked": [
   {
@@ -257,6 +257,20 @@
    "score": 20,
    "story": "highway-accident",
    "title": "Fatal Christmas Day crash in Hughson being investigated by CHP",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "bc-ferries-weather-cancellations",
+   "title": "Two small fires break out on BC ferry Christmas morning",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 40,
+   "story": "winter-storm-rescue",
+   "title": "Duck hunters rescued after kayak sinks in freezing temperatures at East Texas state park",
    "us": true
   }
  ],
