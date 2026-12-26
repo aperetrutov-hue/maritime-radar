@@ -6847,6 +6847,41 @@
   "topic": "Dallas freeway crash",
   "us": true
  },
+ "damaged-oil-tanker": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-26T04:52:34+00:00",
+  "brk_score": 45,
+  "first_seen": "2026-12-26T04:52:34+00:00",
+  "headlines": [
+   "Damaged oil tanker"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-26T04:52:34+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE92QmpQVTFBWXF1ZTZhR2JOR1Qtd2J0N0tDM0haSHFNT3M2ZXY5X1pIX0dUYjhxLVRzV01wVXlmcGlVWXB3Ynpma2h5VF9wcEYzUHNSSllQaGZLWHI1NjhpdEVodlVvWkFSU2JWOWprZllPcEtnVG84?oc=5",
+   "published": "2026-12-26T04:39:01+00:00",
+   "title": "Damaged oil tanker"
+  },
+  "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE92QmpQVTFBWXF1ZTZhR2JOR1Qtd2J0N0tDM0haSHFNT3M2ZXY5X1pIX0dUYjhxLVRzV01wVXlmcGlVWXB3Ynpma2h5VF9wcEYzUHNSSllQaGZLWHI1NjhpdEVodlVvWkFSU2JWOWprZllPcEtnVG84?oc=5",
+  "names": [],
+  "one_line": "An oil tanker has sustained damage, prompting response and monitoring efforts.",
+  "recent": [
+   {
+    "published": "2026-12-26T04:39:01+00:00",
+    "source": "Yonhap News Agency",
+    "trade": false
+   }
+  ],
+  "score": 45,
+  "sources": [
+   "Yonhap News Agency"
+  ],
+  "title": "Damaged oil tanker",
+  "topic": "Damaged oil tanker incident",
+  "us": false
+ },
  "danube-cargo-ship-tanker-collision": {
   "alerted": null,
   "big_sent": false,
@@ -7570,6 +7605,33 @@
   "title": "Drug seized from inter-island vessel routes",
   "topic": "Maritime drug seizure",
   "us": true
+ },
+ "dunedin-orca-visit": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-26T04:52:34+00:00",
+  "headlines": [
+   "Photos: Orca pay a Christmas Day visit to Dunedin waters"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-26T04:52:34+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQazJMOFRhdmw3UWVYSFk0bFNGZ3hrUkpoYWZPaF9odkRnLVd3NGwxYWY5dVZmVkRJQmZFY3FfZWVGb0ZSdnFSMWpTWHJWcmQtQmNTY05fQnhmQVJId0NaWTZXVmNGaHBBX2tKNzYzNFhKN2t1WjRwYWRFaFo3U0RTVGRGd1puV25mSmg4cXpyN1JSanVHd3lsMXQ5ZnRmMmdP?oc=5",
+   "published": "2026-12-25T16:32:04+00:00",
+   "title": "Photos: Orca pay a Christmas Day visit to Dunedin waters"
+  },
+  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQazJMOFRhdmw3UWVYSFk0bFNGZ3hrUkpoYWZPaF9odkRnLVd3NGwxYWY5dVZmVkRJQmZFY3FfZWVGb0ZSdnFSMWpTWHJWcmQtQmNTY05fQnhmQVJId0NaWTZXVmNGaHBBX2tKNzYzNFhKN2t1WjRwYWRFaFo3U0RTVGRGd1puV25mSmg4cXpyN1JSanVHd3lsMXQ5ZnRmMmdP?oc=5",
+  "names": [],
+  "one_line": "Orcas were spotted visiting Dunedin waters on Christmas Day.",
+  "recent": [],
+  "score": 25,
+  "sources": [
+   "ODT"
+  ],
+  "title": "Photos: Orca pay a Christmas Day visit to Dunedin waters",
+  "topic": "Orcas visit Dunedin waters",
+  "us": false
  },
  "east-hartford-restaurant-fire": {
   "alerted": null,
@@ -10993,29 +11055,24 @@
   "eff": 29,
   "first_seen": "2026-12-22T23:05:26+00:00",
   "headlines": [
-   "Chinakuri Mine Blast: All 10 Accused Arrested in West Bengal",
    "Five missing after China chemical plant blast",
    "Technical issues delay water removal at Bengal mine disaster site",
    "Dewatering operations begin at flooded Chinakuri mine",
    "Chinakuri mine blast: Pump breakdown prolongs agony for kin",
-   "Chinakuri mine dewatering underway as 36 recovered bodies are handed over"
+   "Chinakuri mine dewatering underway as 36 recovered bodies are handed over",
+   "Chinakuri mine rescue enters another phase as families wait, several bodies yet to be recovered"
   ],
   "hot": null,
-  "last_seen": "2026-12-25T21:52:43+00:00",
+  "last_seen": "2026-12-26T04:52:34+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcXZGcmhLS2U1TGtQczdOakMzc0NHakE1ZkhaNHI4OFNrZ21aRlJrYkV5djktalE4WTNkbnpWVG9Ja0kzRXFZTmhNcjZEeWY1VUdkNFpHb3JtSm9tZmhIMjNhemhMVDNxSDJkV1dMbi1YcE83eFRudF94VG5Kank1S09weE1BN2xuTWRWU1dJZHRzS2dnX3l3TVRDRjJQOFdfVHc?oc=5",
-   "published": "2026-12-25T21:48:53+00:00",
-   "title": "Chinakuri mine dewatering underway as 36 recovered bodies are handed over"
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQYTNDMkp5MDEwcUtPTHRHbEhBOGNNVzhSNVlHbmo4elZtTWVlckxDU3lWeXZ5UVRNOXhfYnZUd1BYTG9ESmFZRG81YWt0czRNcy1fTkxYd3ZkMkFSM3dSY2pvUFNhT3pRSWVrQTlXbGVhMzRtZUN4MElKb1RnakR5ZzNJZjJOcERINzVPTVlTY0d3dzdGYTQ1QXRrcy1KVE1Ybm9rRnZXSG81d09IZzlnMDZoMTZsc3h5NXRWRFcyeHdLZWVWYmlIbmxpcXNwUnFvQ2FTdmNiTWN1MkRaQmVKSzVwckJfRnVVVUF0b1d3TdIB_AFBVV95cUxPekRrS29kUkNFc2JQYTJGeU41ZzkzQ1J1TjE1ckRXaVp4Q1A4SWkxaGI3WkFuUzh0SFlndEJqV3FnaXZHVUxJMWRtczZkbHA2MGVvVWRKS21TSXZTM0pHUG5hZjhveTJJOWxfRVNzX0dES0FBSkdROTBNQ0pSX0lGZnRtcG1hcUd3LWU3el93M2IzS3pDcGE2WENLdnYyTVE4Zi05dS1NenRyTDlUc1ZQSDJpdGNuTGhzSlNWNkRVNHVCUHN3U1NQU2VfUTgydUpNOGtkeVpNNldnbFN4cGNUX1NyZ3VrRmdraGlzNTZPQlE5Vl9Oal8xV2dEbVU?oc=5",
+   "published": "2026-12-26T04:36:07+00:00",
+   "title": "Chinakuri mine rescue enters another phase as families wait, several bodies yet to be recovered"
   },
   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPLVEwRHYtNHFmQXhUbURHdDRrQWZHc3VlNU9OclpQLVdyVXRIaHUwOUdpVEl0LUx5MTg2dWxWSmpDYWRoWUlLSVFJRHBSUHJUc21pSGQzakFZel80MVltU2dMbUFvMEhLZklyZ3dyTGhGaGN1UmNxdnJLMDYzaldVd0pCMWN0OGdrZW8tLXp1UlFiNVhPNE5fUQ?oc=5",
   "names": [],
   "one_line": "Ten suspects have been arrested in connection with the Chinakuri mine blast in West Bengal.",
   "recent": [
-   {
-    "published": "2026-12-25T15:37:51+00:00",
-    "source": "Rediff.com",
-    "trade": false
-   },
    {
     "published": "2026-12-25T20:08:00+00:00",
     "source": "The Times of India",
@@ -11024,6 +11081,11 @@
    {
     "published": "2026-12-25T21:48:53+00:00",
     "source": "FlipItMoney",
+    "trade": false
+   },
+   {
+    "published": "2026-12-26T04:36:07+00:00",
+    "source": "The New Indian Express",
     "trade": false
    }
   ],
@@ -11036,7 +11098,8 @@
    "The Assam Tribune",
    "Rediff.com",
    "The Times of India",
-   "FlipItMoney"
+   "FlipItMoney",
+   "The New Indian Express"
   ],
   "title": "Chinakuri Mine Blast: All 10 Accused Arrested in West Bengal",
   "topic": "India mine blast",

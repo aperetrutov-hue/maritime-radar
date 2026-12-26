@@ -1,5 +1,5 @@
 {
- "ai_calls": 73,
+ "ai_calls": 80,
  "alerts": [],
  "blocked": [
   {
@@ -404,6 +404,27 @@
    "story": "warehouse-collapse-laredo",
    "title": "Palmyra building collapses on Christmas Eve",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "dunedin-orca-visit",
+   "title": "Photos: Orca pay a Christmas Day visit to Dunedin waters",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "damaged-oil-tanker",
+   "title": "Damaged oil tanker",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "india-mine-blast",
+   "title": "Chinakuri mine rescue enters another phase as families wait, several bodies yet to be recovered",
+   "us": false
   }
  ],
  "morning_sent": false,
