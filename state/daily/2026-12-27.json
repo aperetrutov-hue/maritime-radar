@@ -1,5 +1,5 @@
 {
- "ai_calls": 5,
+ "ai_calls": 6,
  "alerts": [],
  "blocked": [
   {
@@ -28,6 +28,13 @@
    "score": 55,
    "story": "mexican-navy-smuggling-seizure",
    "title": "The Mexican Navy intercepts 1.2 tons of alleged cocaine off Chiapas",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "new-zealand-wildfire",
+   "title": "A house burned at both ends on Christmas Day as a wildfire forced hundreds of people from their homes near Christchurch, New Zealand. By Friday, the West Melton fire had burned about 7,200 acres. Fire officials told residents w...",
    "us": false
   }
  ],
