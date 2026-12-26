@@ -1,4 +1,4 @@
-# News board — Sat 26 Dec 07:21 Vilnius
+# News board — Sat 26 Dec 07:50 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -18,6 +18,9 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **48** 🇺🇸 📹 **Cedar Mountain rescue** — A couple stranded on Cedar Mountain was rescued by search and rescue teams.
   - Angle: Couple rescued after getting stranded on Cedar Mountain · Show: rescue footage
   - 2 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMikgFBVV95cUxNQ0hDYVBEZ1hIcmZyNVdhY2ZOOTJSbWlLOXkwN1NKWl9GWXJJX3BleE1GeW9qSmZkLXdoMWFXaHNfenFqbXpIemc3SnF0TEtwNzVQV1d1Z3RWcnNMOFdIX2lhcGJBRW82M3ptNk01cVF3djNLdUJhWnJQTlh4MTcxdC04ZFpWZ2lUUXFoZ3MzaG14UdIBlwFBVV95cUxQdkFvTkhFYWdkWmIxenl4eW96QjdpZ0VkMHVKVGdkRTA3YXIwckduRGxnNEN3OVBDb0xKRTdKN3VvVnZMRGZibFNCU0MzbURLajJKN0FmTnRvclNXNWR4dkdlc1YzUDJkRk9WWHY4UGduMDVDYWVLUEdDbjBIUFd2WkxBdXFtS19kalhWTzlBdUphdk9kczZN?oc=5)
+- **47** **British base jumper death Italy** — A British base jumper dies after leaping from an Italian mountain and crashing into rocks in front of horrified friends.
+  - Angle: British Base Jumper Dies After Leaping from Italian Mountain and Crashing Into Rocks · Show: mountain rescue photos · Next: Official police inquest
+  - 2 outlets · first report 18 h ago · [news](https://news.google.com/rss/articles/CBMidEFVX3lxTE5TbEF5TTd2V243SVhQR3dXQm5VR2lPRkxuQ29GMWo0T0FBTVliS0xJYzJPN1N0R2tSWno0ckRJMzBubDJiN3puUVFScjl5NHRtdWFlZTFxQkFnUkhfRzVTVkE5TU13V0RFMkJ4UVZ5WjItcjZr?oc=5)
 - **41** **Base jumper death in Italy** — A British base jumper died after crashing into rocks while leaping from an Italian mountain.
   - Angle: British base jumper killed in Italian mountain crash · Show: photos of mountain
   - 3 outlets · first report 18 h ago · [news](https://news.google.com/rss/articles/CBMidEFVX3lxTE5TbEF5TTd2V243SVhQR3dXQm5VR2lPRkxuQ29GMWo0T0FBTVliS0xJYzJPN1N0R2tSWno0ckRJMzBubDJiN3puUVFScjl5NHRtdWFlZTFxQkFnUkhfRzVTVkE5TU13V0RFMkJ4UVZ5WjItcjZr?oc=5)

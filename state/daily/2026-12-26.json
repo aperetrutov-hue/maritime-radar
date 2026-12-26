@@ -1,5 +1,5 @@
 {
- "ai_calls": 91,
+ "ai_calls": 97,
  "alerts": [],
  "blocked": [
   {
@@ -76,6 +76,11 @@
    "conf": 90,
    "reason": "Deployment of a US warship near Cuba amid heightened tensions and fears of a military strike.",
    "title": "US warship spotted off Cuban coast as fears of strike grow"
+  },
+  {
+   "conf": 75,
+   "reason": "US naval warship deployment and operations",
+   "title": "Why is the USS Hershel Woody Williams off Cuba? The military hasn't explained the sighting"
   }
  ],
  "items": [
@@ -484,6 +489,20 @@
    "story": "gloucestershire-road-collision",
    "title": "Hit-and-run: car vs. scooter at Franklin and S. Ferry, Albany NY",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 78,
+   "story": "jindo-tanker-collision",
+   "title": "Two tankers collide off South Korea’s Jindo coast, spilling hundreds of kilolitres of heavy fuel oil",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 52,
+   "story": "china-coast-guard-rescue",
+   "title": "Christmas Eve Rescue As China Coast Guard Saves Four Malaysian Sailors Stranded In South China Sea",
+   "us": false
   }
  ],
  "morning_sent": false,
