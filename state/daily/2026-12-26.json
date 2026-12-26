@@ -1,5 +1,5 @@
 {
- "ai_calls": 147,
+ "ai_calls": 148,
  "alerts": [],
  "blocked": [
   {
@@ -181,6 +181,21 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "US warship sails close to Cuba coast, raises fears of possible military strike"
+  },
+  {
+   "conf": 100,
+   "reason": "Diplomatic talks regarding US-Iran conflict",
+   "title": "No serious US-Iran ceasefire talks currently under way — top diplomat"
+  },
+  {
+   "conf": 100,
+   "reason": "Shadow fleet and naval blockade operations",
+   "title": "How is Iran exporting oil despite the US naval blockade?"
+  },
+  {
+   "conf": 100,
+   "reason": "Naval military maneuvers in a conflict zone",
+   "title": "US warship spotted off Cuban coast as fears of a strike grow"
   }
  ],
  "items": [
@@ -847,6 +862,27 @@
    "score": 20,
    "story": "wildberries-warehouse-fire",
    "title": "This Huge Fire in Wildberries Russia Looks Like the Apocalypse",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "coast-guard-missing-person-search",
+   "title": "When ospreys fly south for the winter, the Coast Guard has to tear nests down",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "titanic-historical-reference",
+   "title": "Documentary about Port Byron Titanic survivor a nice surprise",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "none",
+   "title": "Two dead after car sinks in Geiseltalsee",
    "us": false
   }
  ],
