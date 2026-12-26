@@ -1,5 +1,5 @@
 {
- "ai_calls": 212,
+ "ai_calls": 213,
  "alerts": [],
  "blocked": [
   {
@@ -1332,6 +1332,20 @@
    "story": "hms-victory-recovery",
    "title": "Britain May Raise 18th-Century Ship That Sank with $1.4 Billion Gold Treasure. The Reason: YouTube Divers",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "i-95-crash",
+   "title": "Two Children Hospitalized After Christmas Day Beltway Crash In Maryland (DEVELOPING)",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "dallas-freeway-crash",
+   "title": "Three-car crash with rollover on LBJ Freeway, Dallas TX",
+   "us": true
   }
  ],
  "morning_sent": true,

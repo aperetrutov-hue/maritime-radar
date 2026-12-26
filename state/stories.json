@@ -6082,20 +6082,20 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-26T07:48:02+00:00",
+  "brk_at": "2026-12-26T16:24:45+00:00",
   "brk_score": 30,
   "eff": 18,
   "first_seen": "2026-12-23T22:41:18+00:00",
   "headlines": [
-   "Four-vehicle crash on North Central Service Road, Dallas TX",
    "Jackknifed semi blocks EB LBJ Freeway near Dowdy Ferry, Dallas TX",
    "Pedestrian crossing highway poses traffic hazard, Dallas TX",
    "Two-vehicle crash on northbound Mockingbird Lane, Dallas TX",
    "Motor vehicle crash on LBJ Freeway eastbound, Dallas TX",
-   "Vehicle collision on LBJ Freeway at Dowdy Ferry, Dallas TX"
+   "Vehicle collision on LBJ Freeway at Dowdy Ferry, Dallas TX",
+   "Three-car crash with rollover on LBJ Freeway, Dallas TX"
   ],
   "hot": null,
-  "last_seen": "2026-12-26T07:48:02+00:00",
+  "last_seen": "2026-12-26T16:24:45+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNX2tQeGU4aGd0VUhkYzJyM3VNd010c1FoWHNuMGxtVVVwQnRSU3UxenlBV2didmlrSzVsMkZmWlVIaGEyUnBVQWpqZWhIZXpWakU0aFZXWU5sdEtxYklYWURhYzNuM2NLWG0tbHZsblA5MFAxYkpyUThHRlBMamwzeDBucUp2UGF3UElybUwwR1dUTnlTQlFuWmllSW5nZXhQd1YzMFJmMVQ0UEZvNnJIUld5NklaY01idmRUbA?oc=5",
    "published": "2026-12-26T05:29:09+00:00",
@@ -6112,6 +6112,11 @@
    },
    {
     "published": "2026-12-26T05:29:09+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   },
+   {
+    "published": "2026-12-26T05:14:00+00:00",
     "source": "NewsBreak: Local News & Alerts",
     "trade": false
    }
@@ -9487,15 +9492,15 @@
   "eff": 30,
   "first_seen": "2026-12-24T15:27:59+00:00",
   "headlines": [
-   "Holiday road travel: Drivers share Christmas Eve experiences along I-95",
    "WSP trooper injured after suspected impaired driver crashes into patrol car on I-5",
    "Semi-truck driver hit by car while removing tire chains on I-90 dies from injuries",
    "Collision on southbound Interstate 45, Hutchins TX",
    "Several people killed in Christmas morning crash on Business I-20 in Midland County",
-   "Traffic crash on Route 16 eastbound near Vine Street, Everett MA"
+   "Traffic crash on Route 16 eastbound near Vine Street, Everett MA",
+   "Two Children Hospitalized After Christmas Day Beltway Crash In Maryland (DEVELOPING)"
   ],
   "hot": null,
-  "last_seen": "2026-12-26T11:22:15+00:00",
+  "last_seen": "2026-12-26T16:24:45+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPcUZVU2lhTnNxOEtLbFlLVDdzUE9EVmVQVTh1dDVVTFZpc0lQakcwNDVxNnFMRUNpOVRONnJHUm0tUnhoSGwtV0RlVEt2dE00R1JEZE5FZWVmd2FxazJsQzlvQXV6d2JlOWhvamRDV1dUOG93SS1KdHVOUXZjR2xJQ1huUWEzODlLNElOelpzRUpnSXg2LVNwcEt2NEVwODRCdjQtWnJTMkdFVmpueWJRUFdzZTFQV2NCMmpteEg4dnVuV253MU5BUjcwWWtMNHotWVJQNjFoRVA?oc=5",
    "published": "2026-12-26T04:12:54+00:00",
@@ -9504,13 +9509,7 @@
   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZGgycG9aWF9IbmNBRlc3V3dkMmRYbzZudXZZbjhHQzUtTEw0d20xRGdkVEdZMTF0R283SUZWX2ZIWlpVQVhmWXM3dW54TUNpWDJ5VEJCdHlJZ2g4Skd2N1lmTkRNTFBzTWlpVTQzeG41U1poVHBSbFM0T2pSU28zLTBvZmdvRkZZM01KSlR1MHQ3VFZzcTlCSXFuRmZGUElfbm5zOUNySdIBrAFBVV95cUxQMVlHZDFGdHVfUlVaM19FUFhNWUxEMXh1b3NkUDc4aDNCRzAzQ0txUEdRZWFvbTZMdVp3aXdnWmZVUndVYXp4UTNmeTMzMGtETEtvcFVnaVhfNmdmYkFSYlNCYVhLeVNzYlk2OHR0U1BhSzJBY2VkZjdwR0JDc0VIa3RMeURYY01YeXE1czRvZGw4NjBoVnpoVWoxV1NJNVVlcXVWb1BCQ1BxUEpF?oc=5",
   "names": [],
   "one_line": "A cargo theft investigation led to a fatal crash on I-95.",
-  "recent": [
-   {
-    "published": "2026-12-26T04:12:54+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
+  "recent": [],
   "score": 30,
   "sources": [
    "6abc Philadelphia",
