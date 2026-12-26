@@ -2217,6 +2217,18 @@
    }
   ]
  },
+ "bomb-cyclone-storm": {
+  "added": "2026-12-26T21:56:37+00:00",
+  "first": "2026-12-26T16:14:37+00:00",
+  "last_check": "2026-12-26T21:56:37+00:00",
+  "link": "https://youtu.be/KwhvqtwYiWk",
+  "next": "landfall",
+  "next_date": "2026-12-27",
+  "niche": "WEATHER",
+  "one_line": "A potential bomb cyclone is threatening 60 million people with rain, snow, and damaging winds.",
+  "topic": "Bomb cyclone storm",
+  "waves": []
+ },
  "brooklyn-building-collapse": {
   "added": "2026-12-21T00:01:02+00:00",
   "first": "2026-12-20T19:51:35+00:00",
@@ -2289,7 +2301,7 @@
  "brooklyn-building-collapse-pregnant-survivor-rescue": {
   "added": "2026-12-18T16:25:32+00:00",
   "first": "2026-12-18T01:41:58+00:00",
-  "last_check": "2026-12-23T21:52:52+00:00",
+  "last_check": "2026-12-26T21:56:37+00:00",
   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZ0ZoQmxCUUZGUjBPWUpSVENRTmgwbmdEbS16QWZqMTJ0eFctWWUzblBYMTk4Q3pGQWNkYXpyczJnUVdRb3Y2dnp4ZFdoR1dtVmFST1ZkMElHQ2J5ZzRwWVhGRUJmSmpCcjNhUWp5YVlRaUlGVktfeG1WUGVkYnN3SlhOZXVzUkpZQl9EMkp1QkxTTWVZb0Z1eFR3c1dpVGE5azgwb19PeTXSAa4BQVVfeXFMTUpmbTFZNkdiNWI0bFMtcEVwU0o0R3F6anpuUEEzN3pLdng5QkRxUzY3cThtTkR5QnpHLVhyX0ZqWjJ4eGVjdERNWmhMaVV0TGl1ZTJzYlZrZ0xZd09sdWZmY09xYWw5V1lpSXNWRWRUOV9qRXJERHY4RUQxaUhJQ3ZxTHFHbnlneGZ5Wm5hdHBnbDRwX0Vjb1ZMYVJWV2lGWG02WC1haVZpUjlXOW9n?oc=5",
   "next": "investigation findings",
   "next_date": "2027-01-19",
@@ -2358,7 +2370,7 @@
  "brooklyn-building-collapse-survivor": {
   "added": "2026-12-18T15:32:56+00:00",
   "first": "2026-12-17T20:33:08+00:00",
-  "last_check": "2026-12-23T21:22:57+00:00",
+  "last_check": "2026-12-26T21:56:37+00:00",
   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBzTFBQcVBLTzN5SGNIQ1A5bU4xTTBJeElUbEN6X20xejBGOVJZZGF3UXplZXFVaUZlWWhDSzBubWZrR25rM3ZuN0NsdGpLbHVEakhvaHE5UU1Vdw?oc=5",
   "next": "Subcontractor hearings",
   "next_date": "2027-01-15",
@@ -3481,8 +3493,8 @@
   "next": "official investigation report",
   "next_date": "2027-01-26",
   "niche": "ROAD",
-  "one_line": "A highway tunnel fire in China's Fujian Province has left 26 people dead and 10 injured.",
-  "topic": "Fujian tunnel fire",
+  "one_line": "A fire in a road tunnel in China's Fujian Province has left 26 people dead and 10 injured.",
+  "topic": "China highway tunnel fire",
   "waves": []
  },
  "chiquita-canyon-landfill-emergency": {
@@ -3492,11 +3504,11 @@
   ],
   "first": "2026-12-24T22:17:58+00:00",
   "last_check": "2026-12-26T03:53:47+00:00",
-  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNYUF1S1hEVWIwZlM3UVhJcTBTdHJEd3N3X1E3RHpPXzFmYjZsLXBPTFBDSDh5X0d3ZjUzZ3NNU0VfQTVJOXNZY1owU1F6TUt2cnY0ZmNaQmN5enNjb0lpejdTQ3huMWFmRmdTUzNJRGgxRlJEWWQzNmVUZ1QtaXoxadIBhgFBVV95cUxPZW42YW5yR1h2SVRONExfdlV3cGo3VS1USTNBSE05LTBPQnFKVU5EUFR6NXdEMmtDcXpRU3dVeVk4SVRUV0tTUnJLeGgtWFl3aDNzSkZYenZoYlRMT1ZYMUQzS05GdGc2TWlTR01PTHgtdkFhZWFVSURoWXhfU1BZUUs4YS1oQQ?oc=5",
+  "link": "https://youtu.be/Zm89-83DDn4",
   "next": "remediation progress report",
   "next_date": "2026-12-29",
   "niche": "ENG",
-  "one_line": "California Governor Gavin Newsom has declared a state of emergency over the toxic eruption at the Chiquita Canyon landfill.",
+  "one_line": "Governor Newsom declared a state of emergency due to elevated temperatures at the Chiquita Canyon landfill.",
   "topic": "Chiquita Canyon landfill emergency",
   "waves": [
    {
@@ -9504,7 +9516,7 @@
   "next": "OSHA investigation report",
   "next_date": "2027-01-26",
   "niche": "ENG",
-  "one_line": "New details emerge regarding the Laredo warehouse collapse.",
+  "one_line": "New 3D reconstruction details released regarding the Laredo warehouse collapse.",
   "topic": "Laredo warehouse collapse",
   "waves": [
    {
@@ -10739,11 +10751,11 @@
   ],
   "first": "2026-12-24T20:32:55+00:00",
   "last_check": "2026-12-25T21:52:43+00:00",
-  "link": "https://youtu.be/6bg9xEH3t7U",
-  "next": "reopening",
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeFYwLXlOcjQxYVZBR2YtZVBOSjc5bHZ4cmoweklkR3FPWFVQZXNXM0ZKdVEwdUo4Tk92WFhPYXp2NERBNGQzOEhiRUdzT0laNUtPNk1MVFJDbkNpbFJLeXN4MmtybXRUdU5oRVdQSXhhbUNpdU10UGVCNGZhTk5OajZZS2FfZmxROXZOM2kzcnNyUGhpRlV4VTN1ZHN0OEhFZkZuVUhBVF85QQ?oc=5",
+  "next": "reopening date",
   "next_date": "2026-12-30",
   "niche": "ROAD",
-  "one_line": "A landslide has closed the Pacific Coast Highway at the Los Angeles and Ventura county line.",
+  "one_line": "A major landslide has shut down the Pacific Coast Highway near Malibu indefinitely.",
   "topic": "Malibu PCH landslide",
   "waves": []
  },
@@ -12097,7 +12109,7 @@
  "na-pali-coast-helicopter-wreckage-recovered": {
   "added": "2026-12-18T15:03:28+00:00",
   "first": "2026-12-18T00:52:32+00:00",
-  "last_check": "2026-12-23T20:47:35+00:00",
+  "last_check": "2026-12-26T21:56:37+00:00",
   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQMFFvNGhqRHlXcGc2Mk5tTjBkU2E4RUlKLXI5dU9HS0dWUW94ZktnakVieFl3QjJmSzZWeHllN05xV2w5cFY4VlVYSUpiekFsWGswaW9vWFRjZXJPRGt4cU5iMmhONjlhZ01lTXJKNDRDOUdXeWc2UXZ3amMtemEwTy1LcEdtbG9faEtBRHN4Nkp6ZDBCSXZ1ckNaVWVHQTNUSm11YlNfS3dWSktpVnV1TE5pbW9hbjNpQkt4Z3Juc2NOUlg3M2xDQmE5cjlLaDlKUWIxelRGTTVVZkpSa2pWOUR6UQ?oc=5",
   "next": "Investigation findings",
   "next_date": "2027-01-18",
@@ -12385,9 +12397,9 @@
   "added": "2026-12-26T18:31:38+00:00",
   "first": "2026-12-25T20:05:00+00:00",
   "last_check": "2026-12-26T18:31:38+00:00",
-  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSzlkc0NuNGNjQnRJVlB0eU5sTmtsTzMzRGdJejlsNUxCOW11N2c0bGxoYmVDT0JJV1R6dDNhREJyS01WSWdxeFZ3ZVJSZUR2Z0JUUG1vVEZrX1JXMVlELUVLU1NZWW9FbGpVOVA0TmVORVhSMEl0d2dPRlRmcHVySU1JeFMyU2RDMmpwWFJmelFVSmI3T0pWN2toQzM0SktQZkVvSjg0UF9VdmhI0gGyAUFVX3lxTE9kOTY3clA5aGJqX09BaFFod3BlZ0VtSk9xU00wQUlEWUt3N3c4S0xtcWhnaWxrMUxUU0EycXZoMFZEcTdmN1A2UnN6Q3lDNm1ldGN2eFhjNUo3VHZtbkdKb3dodnpGdkVYS19fLTFGS1hDV2l6cWhrUDdKOUxGRUFOdmREYW55enIyQnM3T0pSM3NsVDFhNGg0WGdLdHVBLVdRQ3dWRklVeC1vc1N0d29Kd1E?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNTkhQd0hZMk5jVVd0dlNkUFF5SVNoa0kxXzJsd0R5ZENaUXpHN2FYY0tGMnpwQ0RFR0NNMVZaeHFqTF93ZEllVzdTYXZMNGREU2dIMFAySE5YWlJUQ2hNNjdJdFltUU1SWUZlb0JabV94QndvRmNTSkI3RGl4bVNEblJSVjRFSnZGclpja3VWdXl0ZklOUHBYb1UzOGZpYXV0ai1xclpUQ3JnUFdGb0Nic0xNU3ZPYW5qbWJ4a0F3MktZMlAwWGRINHJn?oc=5",
   "niche": "DISASTER",
-  "one_line": "A wildfire in New Zealand has destroyed 19 homes and forced hundreds to evacuate.",
+  "one_line": "A wildfire in New Zealand destroyed 19 homes and forced hundreds to evacuate on Christmas Day.",
   "topic": "New Zealand wildfire",
   "waves": []
  },
@@ -12600,7 +12612,7 @@
  "norwegian-cruise-ship-rescues-drifting-boat": {
   "added": "2026-12-18T15:03:28+00:00",
   "first": "2026-12-17T16:43:00+00:00",
-  "last_check": "2026-12-23T20:47:35+00:00",
+  "last_check": "2026-12-26T21:56:37+00:00",
   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFByNEl4SUVJUUlsbnd0dUNPVFdwQWRQZHRwSjZFWFEzRWRLalM1QlZYWFRabFRCNjA2ZTBIZHdURF9jbjhWUkJrREZ5UzZ1QXo0S1VKM1NTQ2h0VTZOVF9xRWFwQkJ5NzlJaDZ3Wlcxdllxdw?oc=5",
   "niche": "BOAT",
   "one_line": "A Norwegian cruise ship successfully rescues a person from a boat drifting at sea.",
@@ -14108,7 +14120,7 @@
  "palm-beach-learjet-50000-fpm-descent": {
   "added": "2026-12-18T15:03:28+00:00",
   "first": "2026-12-17T18:09:12+00:00",
-  "last_check": "2026-12-23T20:47:35+00:00",
+  "last_check": "2026-12-26T21:56:37+00:00",
   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPWTcwNTMxaThpUThrWEZJbVdwLXp2blpGTGppcjI4UzNpRVIzVVJsTzdTaWZmYTR0dlRieHRmNHMwTTl4b3lWNi0weUxwNFJDV1RfV3RxSWN4Zk1uTnIycEdsOEczR3pZdXpmWFAyY0hBN2habEtzUTVHcFNuUWRuU3VvbDAtUdIBiwFBVV95cUxQVkpkRjZSZVJpWUs0dGNkaHNYSEVCR3ZnUUxpbDM2RzA5dVk5N2Q1djRLcTRuNjZyRGY3aUlOWEs3LVAtQUJFQW1wRm11UllLSDBFMi1PdzZya3dKLVBBeE1sdFJNMjdwbktSNzNzVmhuTG50a1Y5NG94bjlSd082bWN1M1dvSDZkMFpB?oc=5",
   "next": "NTSB preliminary report",
   "next_date": "2027-01-18",
@@ -14131,7 +14143,7 @@
  "palm-beach-learjet-crash-lawsuit": {
   "added": "2026-12-18T15:03:28+00:00",
   "first": "2026-12-18T03:20:02+00:00",
-  "last_check": "2026-12-23T20:47:35+00:00",
+  "last_check": "2026-12-26T21:56:37+00:00",
   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPOVBwTERIQl9ZaUNRWXUzNUVVcmwxb1R1NU9maFNqU2M5N3ZZOEFuWW1tSEZkc0tpZUlnUmJNRjhxelhnRUhfVVhfUVQwRDdFZWNZQXlVR084OTI1NmhLNDQ1SUsyQUFTbWdELTV3R2p6SWZ2cXpTeWJVOXBZMkR2TGs5Zzh0SksyY0ZHLWFfNTXSAZYBQVVfeXFMUHlwNXVuZ2JVVFE0eU9sOW9CVWtMVDJ1UmlYTU5SbEZhVGgtelNTczZRNmI1X2RHc3k1Um9QRjlYTzZFZDZBaU9nODhsVmt6NjhiUVJpXy10WmozcjV2T2MzYTJWV0kzZ3NzbmMtbjNzMzRDZHFTY1RLVWgyd3pKZ3U3QnpHWHZGa0RTYUppSk14MkQ4MzRR?oc=5",
   "next": "NTSB preliminary report",
   "next_date": "2027-01-18",
@@ -14208,7 +14220,7 @@
  "palm-beach-learjet-crash-ntsb-weather": {
   "added": "2026-12-18T15:03:28+00:00",
   "first": "2026-12-17T18:05:19+00:00",
-  "last_check": "2026-12-23T21:22:57+00:00",
+  "last_check": "2026-12-26T21:56:37+00:00",
   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNdjl4RmlFOEhqYV9faXljNVdreVFkYW1TaE50a1N0TmVTZHJrTGhQb2M4Sk5MYktBR1FwaGdrOGh5LU5JQnJVRXdqWjd1bWc3RVFTRjVsOHhhbUtzbEV1NndNSlRlbmJZdnZnOWtWdXk3bG8zUnVUX21TV2puenYydksta3dKNkFUbU4zSWZFQm10RFI1TlI2MFdGRl9sSi1mM0lWRl9Kc2FHOV9aQ1lucjRQNGlBTk1aYzZqa2FUZzBqT3YzalE?oc=5",
   "next": "NTSB preliminary report",
   "next_date": "2027-01-18",
@@ -14231,7 +14243,7 @@
  "palm-beach-learjet-midair-breakup-ntsb": {
   "added": "2026-12-18T15:03:28+00:00",
   "first": "2026-12-18T05:46:11+00:00",
-  "last_check": "2026-12-23T21:52:52+00:00",
+  "last_check": "2026-12-26T21:56:37+00:00",
   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPdVFUUGQ0blowUmVESHp4ZHFLTUdzRjFrbEFMMU0wa1ZCTkhLT252NUhMQVhFOWZCeFoxaDB1dXN3dDFQMDFnV216a1BsZGxRQmViMWRxZEx0ZzFKMFpPTzU4dnlzSW1mVEMzM0lnWk1zaFpmODFZRnotOEVqM2FESGZucXh2cm1DbDFKcGY5bFhpdXVsT0tjb1FUNlN4U1QtaG9xQTczWDVMRHotV2ZlbEJhN3JwZklOMURkVm9zOVJKWjZ0QTVXa0dXVW9BMlBlYzRGYnhaN3EzdFpGQVdfanBQZFlMS29VQ3hoVk9SUjI3aUE?oc=5",
   "next": "NTSB preliminary report",
   "next_date": "2027-01-18",
@@ -14286,7 +14298,7 @@
  "palm-beach-learjet-weather-warning": {
   "added": "2026-12-18T15:03:28+00:00",
   "first": "2026-12-17T16:55:00+00:00",
-  "last_check": "2026-12-23T21:52:52+00:00",
+  "last_check": "2026-12-26T21:56:37+00:00",
   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWTVWeFJuQWZhSUViaGUyZ0xUcXBLcXlHTHppbThVLXJjWWZzenlFcThhcy0tSDdxODMxRk5MdmRSd19tbjZaMGRYZnF2OHJya3V6aHVNNEEtd2RpaHVsaENXMVZaYThRS1RpLWd5TVZYU1E0Z0JFUEY2VnlwZ3pVM1lCejVscTZBNmJIWGczbHc3b2JibnBxMDJDTVNZYjhKZGl0dEUzZllYTFpXbnk4Y9IBtgFBVV95cUxQZktFSHFqT0V1VlNQdnlqeFZRUFA1c0lHT0ZXY0M4SWxDSDBrMHlfR0R1cFBJU1lZNXdFZjJobXZNaEdqQm5PendieWtIdVVISnJUbl9adzVtbmhjQVVYbFhibXJjZVZsVkdkVWdSQTF3LVlfZmdkN2lhOUJEYlNwYldMQ0NwdzdhbEdDeXdwRXktVTBhRWlhc2M5bFJGUEMwbXVDelJ6b0NEQlNsYnlUeFB3aFJNZw?oc=5",
   "next": "NTSB preliminary report",
   "next_date": "2027-01-18",

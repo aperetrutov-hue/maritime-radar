@@ -1,4 +1,4 @@
-# News board — Sat 26 Dec 23:27 Vilnius
+# News board — Sat 26 Dec 23:56 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -32,10 +32,10 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 9 outlets · first report 39 h ago · [news](https://news.google.com/rss/articles/CBMiVEFVX3lxTE0ybld3TExkZGpBZnpXcXZpUnRMY19YeXlUWENFN1hXSDBzaGVOdk45aF9zTGRqcHo2RWhENy1sNXFpR1JKUFRfbUZtckdpNmkwYkt3SQ?oc=5)
 - **46** 📹 **Keisei Oshiage Line derailment** — Train services on the Keisei Oshiage Line have fully resumed following a derailment.
   - Angle: Train services resume on Keisei Oshiage Line after derailment · Show: derailed train
-  - 6 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1xWmYxQlh4SnFDN3BILU51d1FmcXczVU84dzRwelNLTVlXU3JLdGhMYzdtNHhSY3BLbElEVzU4Y19DX2VzYWIxTVJTU2ZiVmM5QWFsRlotdkIxeDZPbGo1OVVR?oc=5)
+  - 6 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1xWmYxQlh4SnFDN3BILU51d1FmcXczVU84dzRwelNLTVlXU3JLdGhMYzdtNHhSY3BLbElEVzU4Y19DX2VzYWIxTVJTU2ZiVmM5QWFsRlotdkIxeDZPbGo1OVVR?oc=5)
 - **45** 📹 **Keisei Oshiage Line train derailment** — Train services on Tokyo's Keisei Oshiage Line partially resume following a derailment that disrupted local transit.
   - Angle: Train Services on Tokyo's Keisei Oshiage Line Partially Resume After Derailment · Show: derailed train cars · Next: Full service restoration
-  - 4 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5KVVN4Xy1BWnlXMS1SUjNRR1pvcXRseVoxSC1YZWpJN1NmM1dBYmpWMDU2bkp3elV3VXZ2QTBYSXY1OFV3Znh4TjlqcUtCYzFpcGJRUHQwRzc0UQ?oc=5)
+  - 4 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5KVVN4Xy1BWnlXMS1SUjNRR1pvcXRseVoxSC1YZWpJN1NmM1dBYmpWMDU2bkp3elV3VXZ2QTBYSXY1OFV3Znh4TjlqcUtCYzFpcGJRUHQwRzc0UQ?oc=5)
 - **45** 📹 **Keisei Oshiage Line train derailment Tokyo** — Train services on Tokyo's Keisei Oshiage Line partially and then fully resumed after a derailment.
   - Angle: Train services on Tokyo’s Keisei Oshiage Line resume after derailment · Show: derailed train in Tokyo
-  - 4 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5KVVN4Xy1BWnlXMS1SUjNRR1pvcXRseVoxSC1YZWpJN1NmM1dBYmpWMDU2bkp3elV3VXZ2QTBYSXY1OFV3Znh4TjlqcUtCYzFpcGJRUHQwRzc0UQ?oc=5)
+  - 4 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5KVVN4Xy1BWnlXMS1SUjNRR1pvcXRseVoxSC1YZWpJN1NmM1dBYmpWMDU2bkp3elV3VXZ2QTBYSXY1OFV3Znh4TjlqcUtCYzFpcGJRUHQwRzc0UQ?oc=5)
