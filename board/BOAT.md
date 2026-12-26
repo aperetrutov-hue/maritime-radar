@@ -1,11 +1,11 @@
-# News board — Sat 26 Dec 10:17 Vilnius
+# News board — Sat 26 Dec 10:46 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## BOAT
 - **66** 🎥 **South Korea tanker collision oil spill** — A ship collision off Jindo, South Korea, spilled 422,000 liters of Bunker C oil as the Coast Guard detained two crew members.
   - Angle: South Korea Battles 422,000-Liter Oil Spill After Tanker Collision Off Jindo · Show: oil spill slick aerials · Next: Coast Guard containment report
-  - 36 outlets · first report 31 h ago · [news](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9wcXVNajBwYlJjLXdxaEJLYkRfVkNuRjlrdS02WXNlWXZmeWtITlhXakdSWWd1QUJMOXdMWFVRTmMtZEhiaUpxaXJmb1drYXYwNV9yVGZ2QTFkQQ?oc=5)
+  - 36 outlets · first report 32 h ago · [news](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9wcXVNajBwYlJjLXdxaEJLYkRfVkNuRjlrdS02WXNlWXZmeWtITlhXakdSWWd1QUJMOXdMWFVRTmMtZEhiaUpxaXJmb1drYXYwNV9yVGZ2QTFkQQ?oc=5)
 - **66** 🇺🇸 📹 **Tampa Bay missing jet skier search** — The U.S. Coast Guard launched a search operation in Tampa Bay waters for a missing 37-year-old jet skier from Manatee County.
   - Angle: Coast Guard scours Tampa Bay for missing 37-year-old Manatee County jet skier · Show: Coast Guard helicopter search · Next: Coast Guard search update
   - 2 outlets · first report 20 h ago · [news](https://news.google.com/rss/articles/CBMinwFBVV95cUxPanZ2WFJjVWJJekZ5bV96cmFQNXdNOEZQWnhxcTFnSjl0NzRrY05WODRFUm1DUGx5Rm5nWDFsZFZoWHpZWWNpYkpvejloeEZOaVZ3M2l0RlZZRHROZ1NfQ0wwUFhSYjF2cURva3d4c0pYWk4ycllmWllreG1hSkVDOENHMGI5ZzN0UHdETzJ3MzZiU2Vna3lYSkhtb1hPRW8?oc=5)
@@ -30,15 +30,12 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **60** 🇺🇸 📹 **Tampa Bay missing jet skier** — U.S. Coast Guard searches Tampa Bay waters for a missing 37-year-old Manatee County jet skier.
   - Angle: Coast Guard Scours Tampa Bay for Missing 37-Year-Old Jet Skier · Show: Coast Guard search boat · Next: Search updates
   - 2 outlets · first report 20 h ago · [news](https://news.google.com/rss/articles/CBMinwFBVV95cUxPanZ2WFJjVWJJekZ5bV96cmFQNXdNOEZQWnhxcTFnSjl0NzRrY05WODRFUm1DUGx5Rm5nWDFsZFZoWHpZWWNpYkpvejloeEZOaVZ3M2l0RlZZRHROZ1NfQ0wwUFhSYjF2cURva3d4c0pYWk4ycllmWllreG1hSkVDOENHMGI5ZzN0UHdETzJ3MzZiU2Vna3lYSkhtb1hPRW8?oc=5)
-- **58** 📹 **South Korea tanker collision** — A tanker collision off the coast of South Korea has resulted in an oil spill.
-  - Angle: Oil spill follows tanker collision off South Korea · Show: oil spill aerials · Next: Environmental impact report
-  - 25 outlets · first report 31 h ago · [news](https://news.google.com/rss/articles/CBMifEFVX3lxTE1RUkVYa05Fcjd4Ym1GUXJsZ24tcGFwbVNoUU9xMXdaMTAydVh0bmVpc2w3TnVNS2Nhc3ItdUdFSkxUVHNEZWRzVHg4MVRJVHp2SE1hTWd4QlpITWs4NGdBR1hsSHVjT1FWdmwwUmtCUWFZMTFOdmJwc1djYUw?oc=5)
 - **58** 📹 **south korea cargo ships collision oil spill** — Cargo ships collided off Jindo, South Korea, resulting in an estimated 422 kiloliter Bunker C oil spill.
   - Angle: Cargo Ships Collide Off Jindo Causing Major Oil Spill · Show: oil spill and damaged ships aerials
   - 2 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMiUkFVX3lxTE15S1BtdjgydkpncTlaWXJXWUJIbTBzOHAySXRINWFrNzZnTWIzTmFMVURCYVBFenZWRndkdUlmMDdoWlBCTVc4SmNxVzI1NS10amc?oc=5)
 - **57** 🎥 **South Korea tanker collision oil spill** — A ship collision off South Korea's Jindo coast spilled an estimated 422,000 liters of oil, prompting a major containment response.
   - Angle: South Korea Battles Major Oil Spill After Tanker Collision Off Jindo · Show: Oil spill cleanup vessels · Next: Investigation findings
-  - 28 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9wcXVNajBwYlJjLXdxaEJLYkRfVkNuRjlrdS02WXNlWXZmeWtITlhXakdSWWd1QUJMOXdMWFVRTmMtZEhiaUpxaXJmb1drYXYwNV9yVGZ2QTFkQQ?oc=5)
+  - 28 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9wcXVNajBwYlJjLXdxaEJLYkRfVkNuRjlrdS02WXNlWXZmeWtITlhXakdSWWd1QUJMOXdMWFVRTmMtZEhiaUpxaXJmb1drYXYwNV9yVGZ2QTFkQQ?oc=5)
 - **55** 🇺🇸 **Martha's Vineyard boat check drowning** — A Martha's Vineyard man who went to check on his boat during the Christmas Eve storm was pulled dead from a pond.
   - Angle: Martha's Vineyard Man Found Dead in Pond After Checking on Boat During Storm · Show: Pond search operations · Next: Medical examiner findings
   - 3 outlets · first report 16 h ago · [news](https://news.google.com/rss/articles/CBMizgFBVV95cUxNdEl0bi11bUFNYl9ITWl1MFYwM2R6U3l6MnJaNTI5Ql9fb05pVFhrX1k0MFdYOXdaMVVqeXNLR0FjVnhBN05JZkxIcU5zVU1HTFdFQ05kUUpjV0pRQk96M0tJSnZNb3lPN05SYTVQVVo5N2E2MUhrLUpvYUJEYkNFc2ZMdVZXLU42RkktZkYwUm02alVZZzRkWDZ4YnlHdWZPekFWY2xsbUJJZ0hxOUxaT2NqTW5qd0dSbm5aRnBNNWpnN3pDOWpHQjBNckdOUQ?oc=5)
@@ -47,13 +44,16 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 3 outlets · first report 16 h ago · [news](https://news.google.com/rss/articles/CBMizgFBVV95cUxNdEl0bi11bUFNYl9ITWl1MFYwM2R6U3l6MnJaNTI5Ql9fb05pVFhrX1k0MFdYOXdaMVVqeXNLR0FjVnhBN05JZkxIcU5zVU1HTFdFQ05kUUpjV0pRQk96M0tJSnZNb3lPN05SYTVQVVo5N2E2MUhrLUpvYUJEYkNFc2ZMdVZXLU42RkktZkYwUm02alVZZzRkWDZ4YnlHdWZPekFWY2xsbUJJZ0hxOUxaT2NqTW5qd0dSbm5aRnBNNWpnN3pDOWpHQjBNckdOUQ?oc=5)
 - **54** 🎥 **Jindo tanker collision** — A ship collision off Jindo, South Korea, resulted in a 422,000-liter oil spill.
   - Angle: South Korea Battles Oil Spill After Tanker Collision In Rough Seas · Show: oil spill aerials · Next: containment progress report
-  - 32 outlets · first report 31 h ago · [news](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9wcXVNajBwYlJjLXdxaEJLYkRfVkNuRjlrdS02WXNlWXZmeWtITlhXakdSWWd1QUJMOXdMWFVRTmMtZEhiaUpxaXJmb1drYXYwNV9yVGZ2QTFkQQ?oc=5)
+  - 32 outlets · first report 32 h ago · [news](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9wcXVNajBwYlJjLXdxaEJLYkRfVkNuRjlrdS02WXNlWXZmeWtITlhXakdSWWd1QUJMOXdMWFVRTmMtZEhiaUpxaXJmb1drYXYwNV9yVGZ2QTFkQQ?oc=5)
+- **54** 📹 **South Korea tanker collision** — A tanker collision off the coast of South Korea has resulted in an oil spill.
+  - Angle: Oil spill follows tanker collision off South Korea · Show: oil spill aerials · Next: Environmental impact report
+  - 25 outlets · first report 32 h ago · [news](https://news.google.com/rss/articles/CBMifEFVX3lxTE1RUkVYa05Fcjd4Ym1GUXJsZ24tcGFwbVNoUU9xMXdaMTAydVh0bmVpc2w3TnVNS2Nhc3ItdUdFSkxUVHNEZWRzVHg4MVRJVHp2SE1hTWd4QlpITWs4NGdBR1hsSHVjT1FWdmwwUmtCUWFZMTFOdmJwc1djYUw?oc=5)
 - **54** 🇺🇸 📹 **Martha's Vineyard missing boat owner found dead** — A Martha's Vineyard man who went to check on his boat during the Christmas Eve storm was pulled dead from a pond.
   - Angle: Missing Martha's Vineyard Man Found Dead in Pond After Checking on Boat During Christmas Storm · Show: pond search rescue
   - 4 outlets · first report 16 h ago · [news](https://news.google.com/rss/articles/CBMizgFBVV95cUxNdEl0bi11bUFNYl9ITWl1MFYwM2R6U3l6MnJaNTI5Ql9fb05pVFhrX1k0MFdYOXdaMVVqeXNLR0FjVnhBN05JZkxIcU5zVU1HTFdFQ05kUUpjV0pRQk96M0tJSnZNb3lPN05SYTVQVVo5N2E2MUhrLUpvYUJEYkNFc2ZMdVZXLU42RkktZkYwUm02alVZZzRkWDZ4YnlHdWZPekFWY2xsbUJJZ0hxOUxaT2NqTW5qd0dSbm5aRnBNNWpnN3pDOWpHQjBNckdOUQ?oc=5)
-- **54** 📹 **South Korea tanker collision** — A tanker collision off the coast of South Korea resulted in a 422-kiloliter oil spill.
-  - Angle: Tanker collision spills 422 kiloliters of oil off South Korea · Show: oil spill aerials · Next: cleanup report
-  - 35 outlets · first report 31 h ago · [news](https://news.google.com/rss/articles/CBMifEFVX3lxTE1RUkVYa05Fcjd4Ym1GUXJsZ24tcGFwbVNoUU9xMXdaMTAydVh0bmVpc2w3TnVNS2Nhc3ItdUdFSkxUVHNEZWRzVHg4MVRJVHp2SE1hTWd4QlpITWs4NGdBR1hsSHVjT1FWdmwwUmtCUWFZMTFOdmJwc1djYUw?oc=5)
+- **54** 📹 **South Korea tanker collision** — A ship collision off the coast of South Korea has resulted in a spill of 422,000 liters of oil.
+  - Angle: Ship collision spills 422,000 liters of oil off South Korea · Show: oil spill aerials · Next: cleanup report
+  - 39 outlets · first report 32 h ago · [news](https://news.google.com/rss/articles/CBMihwFBVV95cUxPSEtIaFN4cGVyT21Qb0k0Y2FhaTFfOTkwZnFHcVR5WHdDVkYzeWszd0VmMkhQeVl3cE5xOHJWY1JQa3ZhR0YtejBMTW1WRGVmRXNUV0MwM2lyQUNJTGlkV0J3V1FOTjBkdmJtR1ZSdE0xZGJYakhFSTQ0czlmNU90QVB1UFFmRUE?oc=5)
 - **53** 🇺🇸 **Florida boating tragedy** — Three children were found dead and two men remain missing following a boating accident on Christmas Eve.
   - Angle: 3 children found dead in Christmas Eve boating accident · Show: search scene
   - 2 outlets · first report 46 h ago · [news](https://news.google.com/rss/articles/CBMikwFBVV95cUxQcjlobUlpWlVjdHF4X0phZGRKWkZoSkZkZjdseVl5UzdmZ1FvemQwOHlJajZYLUtBNTNrNUJETXFnMkpXamdTWTBMOGx0b0w0aWs1NEdzek5zb0ltVUQ0cmNIcXJyVU5kVF9FWlQ5SkM1R0s4cmVWd1hwdW5oLWxBZ280TzRLcmxlcHNXQlozMF9LZVk?oc=5)
@@ -62,7 +62,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 2 outlets · first report 46 h ago · [news](https://news.google.com/rss/articles/CBMikwFBVV95cUxQcjlobUlpWlVjdHF4X0phZGRKWkZoSkZkZjdseVl5UzdmZ1FvemQwOHlJajZYLUtBNTNrNUJETXFnMkpXamdTWTBMOGx0b0w0aWs1NEdzek5zb0ltVUQ0cmNIcXJyVU5kVF9FWlQ5SkM1R0s4cmVWd1hwdW5oLWxBZ280TzRLcmxlcHNXQlozMF9LZVk?oc=5)
 - **51** 📹 **South Korea tanker collision oil spill** — Tanker collision off South Korea spills an estimated 422 kiloliters of oil into rough seas.
   - Angle: South Korea Battles Oil Spill After Tanker Collision In Rough Seas · Show: oil slick aerials · Next: Cleanup progress report
-  - 23 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMifEFVX3lxTE1RUkVYa05Fcjd4Ym1GUXJsZ24tcGFwbVNoUU9xMXdaMTAydVh0bmVpc2w3TnVNS2Nhc3ItdUdFSkxUVHNEZWRzVHg4MVRJVHp2SE1hTWd4QlpITWs4NGdBR1hsSHVjT1FWdmwwUmtCUWFZMTFOdmJwc1djYUw?oc=5)
+  - 23 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMifEFVX3lxTE1RUkVYa05Fcjd4Ym1GUXJsZ24tcGFwbVNoUU9xMXdaMTAydVh0bmVpc2w3TnVNS2Nhc3ItdUdFSkxUVHNEZWRzVHg4MVRJVHp2SE1hTWd4QlpITWs4NGdBR1hsSHVjT1FWdmwwUmtCUWFZMTFOdmJwc1djYUw?oc=5)
 - **51** 📹 **Tasmania boat accident deaths** — The bodies of two men missing in a Tasmania boat accident are found, bringing the overall death toll to five.
   - Angle: Bodies of Two Missing Men Found in Tasmania Boat Accident as Death Toll Rises to Five · Show: search boat footage · Next: Coroner's report
   - 2 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQV1p3azhhWVludTIzMkZwYm1TREhzSjlEZ2o2V0MxSjJnN2NYUTZyVWN5eThBaUdwUUpVOTgzTTVwdVo3V1FhZW9vNzVDNXdEWkd4QjVCR0p2bVcwWGZQdVNlLWhvQTFTclQ3NXFhQjNpUkxfQktlSGNVZVl4dl9POGViXy1raTF5cG1RaHBPaEVaVUQ0YjdhSEpGVFRvRnJjQmV0Q2NBN0s4WWtTN1phRUR0eVF3TEFacHlfQzJKdnZjUDZzcDhDWXlxd1RlMGlGRGtoRw?oc=5)
@@ -81,6 +81,3 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **45** 📹 **Jindo cargo ships collision oil spill** — Cargo ships collide off Jindo spilling Bunker C oil as damaged vessel enters Mokpo port for sealing.
   - Angle: Cargo Ships Collide Off Jindo, Spilling Bunker C Oil · Show: damaged vessel in port
   - 2 outlets · first report 18 h ago · [news](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBXeU1ua01PUXdxZnQtMi1zY1Z3UTNpNW8tSUpVQmtRZFRJQlJGNURJTG9uSy1ac3F6eVRqMmJvbTVncGI3WTRyVFMxRnBFNmlPM2hSYzN3?oc=5)
-- **40** **Tasmania boat accident** — The death toll from a boat accident in Tasmania has risen to five after the bodies of two missing men were recovered.
-  - Angle: Death toll rises to five in Tasmania boat tragedy · Show: photos
-  - 5 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQV1p3azhhWVludTIzMkZwYm1TREhzSjlEZ2o2V0MxSjJnN2NYUTZyVWN5eThBaUdwUUpVOTgzTTVwdVo3V1FhZW9vNzVDNXdEWkd4QjVCR0p2bVcwWGZQdVNlLWhvQTFTclQ3NXFhQjNpUkxfQktlSGNVZVl4dl9POGViXy1raTF5cG1RaHBPaEVaVUQ0YjdhSEpGVFRvRnJjQmV0Q2NBN0s4WWtTN1phRUR0eVF3TEFacHlfQzJKdnZjUDZzcDhDWXlxd1RlMGlGRGtoRw?oc=5)
