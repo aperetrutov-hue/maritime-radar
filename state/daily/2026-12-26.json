@@ -1,5 +1,5 @@
 {
- "ai_calls": 152,
+ "ai_calls": 156,
  "alerts": [],
  "blocked": [
   {
@@ -196,6 +196,11 @@
    "conf": 100,
    "reason": "Naval military maneuvers in a conflict zone",
    "title": "US warship spotted off Cuban coast as fears of a strike grow"
+  },
+  {
+   "conf": 85,
+   "reason": "Military sea base deployment and naval tracking in a geopolitical tension zone",
+   "title": "US Build-Up Near Cuba: Sea Base Spotted, Tankers Tracked to Florida"
   }
  ],
  "items": [
@@ -883,6 +888,27 @@
    "score": 30,
    "story": "none",
    "title": "Two dead after car sinks in Geiseltalsee",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "historic-chainmail-discovery",
+   "title": "500-year-old Danish royal warship reveals a medieval military secret; archaeologists discover chain mail",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "highway-accident",
+   "title": "Dausa: 4 killed, 1 injured as car rams into chemical tanker on Delhi-Mumbai expressway amid dense fog",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "new-zealand-wildfire",
+   "title": "New Zealand Wildfire Destroys 19 Homes, Forces Hundreds To Evacuate",
    "us": false
   }
  ],
