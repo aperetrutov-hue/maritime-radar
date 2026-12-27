@@ -1,5 +1,5 @@
 {
- "ai_calls": 68,
+ "ai_calls": 69,
  "alerts": [],
  "blocked": [
   {
@@ -671,6 +671,20 @@
    "score": 10,
    "story": "india-mine-blast",
    "title": "'No sign of water being flushed out': Families protest outside Bengal mine as rescue operation continues",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "padma-bridge-traffic-halt",
+   "title": "Awami League sabotage: BGB vehicles torched; traffic to 21 districts via Padma Bridge halted",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "pakistan-cargo-plane-crash",
+   "title": "Wreckage of missing cargo plane found off Pakistan's coast",
    "us": false
   }
  ],

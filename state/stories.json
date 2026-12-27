@@ -14993,6 +14993,41 @@
   "topic": "Pacific coast travel",
   "us": true
  },
+ "padma-bridge-traffic-halt": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-27T04:46:56+00:00",
+  "brk_score": 20,
+  "first_seen": "2026-12-27T04:46:56+00:00",
+  "headlines": [
+   "Awami League sabotage: BGB vehicles torched; traffic to 21 districts via Padma Bridge halted"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-27T04:46:56+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE90NG5zaEJ4YmpCWGJ0T0lmcVlERjB6cEV6cE1Odk9WR205dHV6R24yVmFURWRtd3cyUzZTRU04MnVGNXBVRDNoNlplbVYtelo1NmZ6OG51V1ZsVmvSAWhBVV95cUxQYWV4aWRfNndVYTlVUFZ3bmxrYnNNal80TWtEQzEzTzVBU3ZOWkZlQnMyemVYWlVWMUFqV3duclRJQUs5TF9VR2ZLNGctdkQwSDg1MmotMXluVVd3Z2Z3RXE3c2pQMUw2QQ?oc=5",
+   "published": "2026-12-27T04:38:34+00:00",
+   "title": "Awami League sabotage: BGB vehicles torched; traffic to 21 districts via Padma Bridge halted"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE90NG5zaEJ4YmpCWGJ0T0lmcVlERjB6cEV6cE1Odk9WR205dHV6R24yVmFURWRtd3cyUzZTRU04MnVGNXBVRDNoNlplbVYtelo1NmZ6OG51V1ZsVmvSAWhBVV95cUxQYWV4aWRfNndVYTlVUFZ3bmxrYnNNal80TWtEQzEzTzVBU3ZOWkZlQnMyemVYWlVWMUFqV3duclRJQUs5TF9VR2ZLNGctdkQwSDg1MmotMXluVVd3Z2Z3RXE3c2pQMUw2QQ?oc=5",
+  "names": [],
+  "one_line": "Traffic to 21 districts via the Padma Bridge has been halted following arson attacks on vehicles.",
+  "recent": [
+   {
+    "published": "2026-12-27T04:38:34+00:00",
+    "source": "Prothom Alo English",
+    "trade": false
+   }
+  ],
+  "score": 20,
+  "sources": [
+   "Prothom Alo English"
+  ],
+  "title": "Awami League sabotage: BGB vehicles torched; traffic to 21 districts via Padma Bridge halted",
+  "topic": "Padma Bridge traffic halt",
+  "us": false
+ },
  "paintsville-kentucky-road-collision": {
   "alerted": null,
   "big_sent": false,
@@ -15028,6 +15063,33 @@
   "title": "Kentucky man killed in crash with tanker",
   "topic": "Paintsville Kentucky road collision",
   "us": true
+ },
+ "pakistan-cargo-plane-crash": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "first_seen": "2026-12-27T04:46:56+00:00",
+  "headlines": [
+   "Wreckage of missing cargo plane found off Pakistan's coast"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-27T04:46:56+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONWRLM0laU3hJVTYyanlQQzFIRnBFUVpzVzBwME40c1JDQmdEenJ6WGRWNUY4SXVCSVBLOWpyVFVTS2FMaUtnWmJNZGMxekYxdjVrN1N3eGpBS21sQ2ZkaDZQZjZxdmtpZlpZclNZcmNLTHBPd2syT0dTOTc1Tk5QaFVKSVZSRnVvT2xyN2I1eDFzdi1lSS10ODhXZm4ySEU?oc=5",
+   "published": "2026-12-26T10:47:56+00:00",
+   "title": "Wreckage of missing cargo plane found off Pakistan's coast"
+  },
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONWRLM0laU3hJVTYyanlQQzFIRnBFUVpzVzBwME40c1JDQmdEenJ6WGRWNUY4SXVCSVBLOWpyVFVTS2FMaUtnWmJNZGMxekYxdjVrN1N3eGpBS21sQ2ZkaDZQZjZxdmtpZlpZclNZcmNLTHBPd2syT0dTOTc1Tk5QaFVKSVZSRnVvT2xyN2I1eDFzdi1lSS10ODhXZm4ySEU?oc=5",
+  "names": [],
+  "one_line": "The wreckage of a missing cargo plane has been discovered off the coast of Pakistan.",
+  "recent": [],
+  "score": 45,
+  "sources": [
+   "The Bangladesh Monitor"
+  ],
+  "title": "Wreckage of missing cargo plane found off Pakistan's coast",
+  "topic": "Cargo plane crash Pakistan",
+  "us": false
  },
  "panama-lagoon-fishing-boat-rescue": {
   "alerted": null,
@@ -21634,40 +21696,6 @@
   ],
   "title": "Person Hospitalized Following Crash Involving Tractor Trailer On I 95 In Westport",
   "topic": "I-95 tractor trailer crash",
-  "us": true
- },
- "westside-seattle-crime-report": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -46,
-  "first_seen": "2026-12-20T04:39:24+00:00",
-  "headlines": [
-   "Westside Seattle Crime Report"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-20T04:39:24+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWVZmS1lNeDlzcXdiUmtuT2cyMFBreEdEdGlsQ0d1YzdiYzg0NUZ5OHdXcE55bGtqQnNrY2hYNjdYakFxSGlETk5EVW92cC1NQ0k4MF9janVtOGI5MlZneDYwdWY0b1FMUHlzZHliUDZyWFJfVzlaSVN4V1hkTHdJZ1d6eE9MQ1ByQXpZeUIzeGhHdw?oc=5",
-   "published": "2026-12-20T04:39:08+00:00",
-   "title": "Westside Seattle Crime Report"
-  },
-  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWVZmS1lNeDlzcXdiUmtuT2cyMFBreEdEdGlsQ0d1YzdiYzg0NUZ5OHdXcE55bGtqQnNrY2hYNjdYakFxSGlETk5EVW92cC1NQ0k4MF9janVtOGI5MlZneDYwdWY0b1FMUHlzZHliUDZyWFJfVzlaSVN4V1hkTHdJZ1d6eE9MQ1ByQXpZeUIzeGhHdw?oc=5",
-  "names": [],
-  "one_line": "A local crime report details incidents in Westside Seattle.",
-  "recent": [
-   {
-    "published": "2026-12-20T04:39:08+00:00",
-    "source": "Westside Seattle",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "Westside Seattle"
-  ],
-  "title": "Westside Seattle Crime Report",
-  "topic": "Westside Seattle crime report",
   "us": true
  },
  "whale-cargo-ship-bow-incident": {
