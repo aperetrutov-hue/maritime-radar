@@ -1,5 +1,5 @@
 {
- "ai_calls": 144,
+ "ai_calls": 145,
  "alerts": [],
  "blocked": [
   {
@@ -1173,6 +1173,20 @@
    "score": 25,
    "story": "indonesia-landslide-dec-2026",
    "title": "Moment landslide crashes down an Indonesian hillside on Christmas Day",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "local-fire-accident",
+   "title": "House Fire Kills Seven Family Members, Including Four Children, In St Augustine: 6 outlets compared",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "indonesia-landslide-dec-2026",
+   "title": "Peru landslide death toll rises to 73, around 60 missing",
    "us": false
   }
  ],
