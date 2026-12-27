@@ -1,23 +1,23 @@
-# News board — Mon 28 Dec 00:01 Vilnius
+# News board — Mon 28 Dec 00:30 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## FLIGHT
-- **80** 🎥 📨 sent **Nepal helicopter crash** — A helicopter crash in Nepal's Dolakha district has resulted in the deaths of all four people on board.
-  - Angle: Helicopter Crash in Nepal Kills All Four Aboard · Show: crash site aerials · Next: investigation report
-  - 133 outlets · first report 29 h ago · YT best: KTVU 218K in 16.7h · [news](https://news.google.com/rss/articles/CBMiigFBVV95cUxQMGxZbW5NVXhzdVdoQjZqdXdMZE53cV8yVGlGcW9QdWhyb1FEY0hpODFsMEtSOWlpbjRJRG5TekFoQm5jVEZDWkxkajFvSm1udjIwRy1XOHg2ZU85N0N5UkwxRmdGLTlNZWxqQmpwTUEwd3M0QmZIV2lnM0k1RHMtYUEtMW9MeThmelE?oc=5)
+- **80** 🎥 📨 sent **Nepal helicopter crash** — A helicopter crash in Nepal's Dolakha district has killed all four people on board.
+  - Angle: Helicopter Crash in Nepal Kills All 4 Aboard · Show: crash site · Next: investigation report
+  - 133 outlets · first report 30 h ago · YT best: KTVU 218K in 16.7h · [news](https://bit.ly/3VPuATb)
 - **68** 🇺🇸 🎥 **Airbus A320 overhead bin fire** — An Airbus A320 was forced to make an emergency landing after a fire broke out in an overhead bin.
   - Angle: Flames erupt from overhead bin on Airbus A320, forcing emergency landing · Show: passenger phone video · Next: NTSB or aviation authority report
   - 2 outlets · first report 34 h ago · YT best: True Stories About Your Life (Seek It) 15 in 1.8h · [news](https://news.google.com/rss/articles/CBMibkFVX3lxTE1oaWNDRklmcmhEcDlmUkpqd21LTFpRaVNCT1NMNHR5enpaM0hoOUxuRGEzSUpidkpXRTRraTBsb1FMMFFYLVU0ck9KWTgyd1FJaHFyYUY4WWd5ZDhjNkJXMUtzYXFSMnlGOXVhMGJn?oc=5)
 - **66** 🎥 **Airbus A320 overhead bin fire** — An Airbus A320 was forced to make an emergency landing after flames erupted from an overhead bin.
   - Angle: Airbus A320 makes emergency landing after overhead bin catches fire · Show: cabin fire video · Next: NTSB or aviation authority report
   - 2 outlets · first report 34 h ago · YT best: True Stories About Your Life (Seek It) 23 in 3.7h · [news](https://news.google.com/rss/articles/CBMibkFVX3lxTE1oaWNDRklmcmhEcDlmUkpqd21LTFpRaVNCT1NMNHR5enpaM0hoOUxuRGEzSUpidkpXRTRraTBsb1FMMFFYLVU0ck9KWTgyd1FJaHFyYUY4WWd5ZDhjNkJXMUtzYXFSMnlGOXVhMGJn?oc=5)
-- **54** 🇺🇸 📹 **Long Beach plane landing** — A small plane made an emergency landing on the sand near a Long Beach pier with no reported injuries.
+- **54** 🇺🇸 📹 **Long Beach plane emergency** — A small plane made an emergency landing on the sand near a Long Beach pier with no injuries reported.
   - Angle: Small Plane Makes Emergency Landing on Long Beach Sand · Show: plane on sand · Next: NTSB report
   - 6 outlets · first report 2 h ago · [news](https://www.latimes.com/california/story/2026-12-27/small-plane-makes-emergency-landing-in-long-beach-near-belmont-pier)
 - **52** 📹 **British Airways Gatwick evacuation** — Passengers were ordered to abandon luggage during an emergency evacuation of a British Airways A321 at Gatwick Airport.
   - Angle: British Airways flight evacuated at Gatwick Airport · Show: airport tarmac footage · Next: airline statement on cause
-  - 4 outlets · first report 6 h ago · [news](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQclhUZnV6azNxTHVmbHI2VlhhTXhPbk1Dd0RsNUg0NnM2V0ZWQXFUQWF1OHlrTnRYcmNwMTR4Z1p4MkR0QlZjR0w0dFlmQmVmNnlDNTFsWk45Q2o3R2RyUXRiTGdPeWZzRU5pdTJmaU9sZUpWY0ZYTTNVdm85UERKZVBtRkU4R3FoYktLSHV4a0x0cnhueEZ6SkEzaGpxbXRWUjNOay1sUGR5WXYyZWFEZ05ibG0tUTNZVDlHRUhxMS1wNXp2QXhDaEUxRUE3S3h0Z3FSZjNJTUd3aVR4?oc=5)
+  - 4 outlets · first report 7 h ago · [news](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQclhUZnV6azNxTHVmbHI2VlhhTXhPbk1Dd0RsNUg0NnM2V0ZWQXFUQWF1OHlrTnRYcmNwMTR4Z1p4MkR0QlZjR0w0dFlmQmVmNnlDNTFsWk45Q2o3R2RyUXRiTGdPeWZzRU5pdTJmaU9sZUpWY0ZYTTNVdm85UERKZVBtRkU4R3FoYktLSHV4a0x0cnhueEZ6SkEzaGpxbXRWUjNOay1sUGR5WXYyZWFEZ05ibG0tUTNZVDlHRUhxMS1wNXp2QXhDaEUxRUE3S3h0Z3FSZjNJTUd3aVR4?oc=5)
 - **52** 📹 **Dolakha helicopter crash** — Four victims have been identified and recovered following a helicopter crash in Dolakha, Nepal.
   - Angle: Four Dead in Nepal Helicopter Crash · Show: crash site · Next: NTSB-style investigation report
   - 10 outlets · first report 16 h ago · [news](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBMWHRlMy0yS29nbk5McUxSM3JLdEsyMkRET29XZ3pSTmw5cnoycF9JcDRlNkt5b1B5Ulc4RFlpT0Fkc3BiWjlhV3VJX0kwZXR2R3NkZzdWeGc?oc=5)
@@ -29,7 +29,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 6 outlets · first report 15 h ago · [news](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPVEtwX0dsTFJwQzBlXzlXRkZkQllNUU1XV0lYTk1xNGZ4ZHBHeFB1M1FxQVVibEdSVkFVeHFObEhPQnFTckVNMERHOV93QzAxZTlGZERJanNTWGpWNWhraFZsazlvNlhpN2hkYVB4NURXZVZkeUZMZHRGU2RDY0dFaVp3dDd5YmpIN01UYjM0SDBWRlJqVmVjYnN1UWd1MjRBOEZ1WVlUMUFfRU9SeXJhUFo1V211SUxBMUlQV0l3RkgtOE1BM3ZFMG1ISUZQai0zNGMwekx2VDNuWEVkc1NTdkFkaENqdTI10gHwAUFVX3lxTE5KeTl2UVJWWXpmMGRBWjJob1VWRG5LN2c3X3lsR1RhOXNGcVQ2VGprM05nZVBYSmItRWl4TVpmTlVfdndZLVN3aE5NZFdBakpuWVdpSVk4RkJFd19vZGpUUzVxOW04MlF1SmxKNlRZcVZobzhvVFowdkpXNnoxQ0ZtX2ZNU1d2ME1yTC0xbDRvUHdBcHg5U2FKbFBnb3h6RnpVaTJHZmFKbGJDcGgya002ZmgzN2VNa3Bvb19LbWY0X2plcDI3V3U3ZjVHY0sxZ3lKM2l4ckUzYVZFS0NsR0Jsck5wM3N2WTNaZkgzTmEzVg?oc=5)
 - **48** 🎥 **Turkish KAAN fighter jet** — Turkey's first indigenous KAAN fighter jet prototype successfully completed its maiden flight.
   - Angle: Turkey's KAAN fighter jet completes first test flight · Show: jet flight footage
-  - 2 outlets · first report 33 h ago · [news](https://news.google.com/rss/articles/CBMiWEFVX3lxTE96NmI3U0tOYUlKRjFURy0tSDJMOHp6UXFQN1ZCTG9hbW44Uno1dWpjQm5mN0M2WTRuMFBNTW5ySHVCNzJaaXdwUmVmNDRGZkhXZXRhNDAwVDk?oc=5)
+  - 2 outlets · first report 34 h ago · [news](https://news.google.com/rss/articles/CBMiWEFVX3lxTE96NmI3U0tOYUlKRjFURy0tSDJMOHp6UXFQN1ZCTG9hbW44Uno1dWpjQm5mN0M2WTRuMFBNTW5ySHVCNzJaaXdwUmVmNDRGZkhXZXRhNDAwVDk?oc=5)
 - **45** 🇺🇸 **Delta flight emergency** — A Delta Boeing 737-900ER returned to Los Angeles after smoke was reported in the cockpit.
   - Angle: Delta Flight Returns to LAX After Smoke Fills Cockpit · Show: none · Next: NTSB report
   - 2 outlets · first report 2 h ago · [news](https://news.google.com/rss/articles/CBMipwFBVV95cUxOT3hWSWU5NU56X1hHY0FZakpfM2JPbzdteWdfMnZUbnVXY242dEdqRC1mWU54UHIwM0NtM1MyUkZvU3hKbS1jT1c4MXFnRUpLZm5sQlZfckFoMFF6NzIzWWJTVGZUZVZScS1WdW5sdVA4SE5qQWpVbzNGZTl0MFB2SVdSX0FyWDlCMDJxR3JTNkpKQU85d3lTNU90NEs2UmlpN1FYRHc1cw?oc=5)
@@ -38,4 +38,4 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 2 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMilwFBVV95cUxON2JhenMzMXJ1a3RHTVREVmtlSVB1bTRXTTlKQTNvOGNRZlByLXpnSFNXS1JzVy1Rc2dOQW9hbDRRbllhY2Y4WU5NR0drTnAtcUpKVFpxN0VqT2p0V3g0S25CdlplRnFjbUdFOGwtSWhyZHdHaVlvemV0OTVUSnlEWmJ0N0xEaGVtRjRBOF8yTjBySFpVX1ZV?oc=5)
 - **42** 📹 **Wizz Air emergency landing** — A Wizz Air flight from Tenerife made an emergency landing following a Mayday alert.
   - Angle: Wizz Air flight makes emergency landing after Mayday alert · Show: plane on tarmac
-  - 2 outlets · first report 35 h ago · [news](https://news.google.com/rss/articles/CBMihgFBVV95cUxObEFsMkxlbWM5YVBhMGJDMEFfNXRpUjBidGxzOHBZUlZRZURxdjF1bW8yOEdOYkliT2dlU0w5LVBiYmRGSG1JcVVmMUxVYmZMUjNTOHMtTGdua3g0SmdGS1F6ZklrbC1mUDZyajkzbkJPRGx1bUtvZnBidklGd21XMk9XNkdKUQ?oc=5)
+  - 2 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMihgFBVV95cUxObEFsMkxlbWM5YVBhMGJDMEFfNXRpUjBidGxzOHBZUlZRZURxdjF1bW8yOEdOYkliT2dlU0w5LVBiYmRGSG1JcVVmMUxVYmZMUjNTOHMtTGdua3g0SmdGS1F6ZklrbC1mUDZyajkzbkJPRGx1bUtvZnBidklGd21XMk9XNkdKUQ?oc=5)
