@@ -699,6 +699,28 @@
   "topic": "Albuquerque house explosion car crash",
   "waves": []
  },
+ "american-dream-mall-evacuation": {
+  "added": "2026-12-27T06:24:19+00:00",
+  "first": "2026-12-27T02:42:19+00:00",
+  "last_check": "2026-12-27T06:24:19+00:00",
+  "link": "https://youtu.be/nngAfEwL_0o",
+  "next": "Release of suspect information or surveillance footage",
+  "next_date": "2026-12-28",
+  "niche": "VIRAL",
+  "one_line": "Thousands were evacuated from the American Dream mall in New Jersey following a major police response.",
+  "topic": "American Dream mall evacuation",
+  "waves": [
+   {
+    "at": "2026-12-27T06:24:19+00:00",
+    "headline": "American Dream Mall shooting in East Rutherford, NJ",
+    "kind": "report",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNT3A4R0xHR2xwb0xZNDNzVDVIbm1RQkk1OFJTVW5RNXREMGMwdHFfenJ2MndnN2JiV3FmRzRMMnN5NjFpQVg5ekdaQldlMmRiTmVSNEFTdW9sOTZPUHFWdHcyeXF1dUtyM0ppZkNFZUEwYV8zeXUyTHdpakxhLUY2UzRURWUzbDZtN1NmRXBYZEVRQlJNZXRyN0tld3V2aVHSAaQBQVVfeXFMTWhyd2tkUng4WEZzMkJTRWhXbmRWLTItNWotY1FEVGgxZml3Ml9lU3ZnME9xc2FCeVIxMUpxRzZRV1dfaHVsNnBRZUNrYzdHMGQtS1FqODMxdndkQ1VWOHRkQU4xSDdqTF9zSFhkSzVIUXdZRWdTaTlROWhYdUpkcVREdEkwaXo0Tkw5RUtrQVFDdU85U3hzaHB4dVpmV1ZNbjhTVUs?oc=5",
+    "outlets": 5,
+    "size": 8,
+    "what": "Local authorities confirmed that shots were fired at the American Dream mall, leading to a mass evacuation with no reported injuries."
+   }
+  ]
+ },
  "andrew-mahn-hill-nh-missing-plane": {
   "added": "2026-12-18T03:39:51+00:00",
   "first": "2026-12-16T23:50:00+00:00",
@@ -835,12 +857,12 @@
   ],
   "first": "2026-12-19T00:50:17+00:00",
   "last_check": "2026-12-27T02:51:41+00:00",
-  "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBpRFY0R2pCS1lERnFQNzFzSnpFSGhaSVlHRUJLZ0d5TG1EaXRnX2xfVHlTWXQ0WmZJekZ2Y1V1a01Wa2hFVFlZcVJrR2MxNkhyWnJKU0VBU2FGbW9CaVJ0aEE5VkZaUQ?oc=5",
-  "next": "DNA identification of bodies",
-  "next_date": "2026-12-30",
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcWg5UTczZzU4TTF5Znd0d01lS0NPdjRma2dLRlpNZmxaOGRaZHpzZllnT1JiQlBFcFlkZUZGNWJoMFJrRXpVVkg1a0VRdEVfQzJHSHZiUFplNkVNV1lSaDM5X3AxWTBsQzlZVkp1bnFvU29xVG9qREw1aTVMVmlhNE1CeGFDRGFfcHNldUJzSzN0bHVHZGZ6SlppLXdwdlk2WXRxT2ZR?oc=5",
+  "next": "final casualty count",
+  "next_date": "2026-12-29",
   "niche": "ENG",
-  "one_line": "An illegal coal mine explosion in India killed at least 8 workers.",
-  "topic": "Asansol coal mine explosion",
+  "one_line": "The death toll from an illegal coal mine explosion in Meghalaya has risen to 10 with more feared trapped.",
+  "topic": "Meghalaya coal mine blast",
   "waves": [
    {
     "at": "2026-12-20T05:08:48+00:00",
@@ -3629,12 +3651,12 @@
   ],
   "first": "2026-12-25T16:06:00+00:00",
   "last_check": "2026-12-26T08:17:15+00:00",
-  "link": "https://youtu.be/wBWlaiqac1U",
-  "next": "Restoration of power and normalization of air travel",
+  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNaERnSVFkcHRPdERXQll0Z3NHSjZpZm1aWFBSWW1scDA0Q2ZSQnl0TUJjbHZ0LVlWQVlRVlNjWGlQWWZLejhnLWJuMXBoeTl5LVMyRjFJQnZVVWNFRWlfUDdMLXVNczBmMmxBTUszSDBQNXZKWnA5S1paQW5JenRUbmttNWZ2dFdRc1E?oc=5",
+  "next": "power restoration updates",
   "next_date": "2026-12-28",
   "niche": "WEATHER",
-  "one_line": "A powerful Christmas storm caused widespread power outages and travel chaos across the US.",
-  "topic": "Christmas 2026 winter storm",
+  "one_line": "A powerful nor'easter is disrupting travel and causing flood concerns for millions of Americans returning home.",
+  "topic": "Christmas 2026 nor'easter",
   "waves": [
    {
     "at": "2026-12-26T08:17:15+00:00",
@@ -4279,11 +4301,11 @@
   "first": "2026-12-23T02:05:11+00:00",
   "last_check": "2026-12-26T11:41:47+00:00",
   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNTBJUlE5dzVXdTBub3NJVzg2Q01QS2dvRmtMOW45S0h0QUdoaC10RFpMZjdRTG1GeDlDSm1NWTNtdUtqNXdHX1dJTkJpRkJkWm1jd19MbF9zdE40TjM0YnlvQjJoQ1ZMWjZiU3dENWdoOFdNWVNZcHZhWVF1S0J2c01jWnFaQQ?oc=5",
-  "next": "memorial service details",
-  "next_date": "2027-01-05",
+  "next": "funeral arrangements",
+  "next_date": "2026-12-30",
   "niche": "CELEB",
-  "one_line": "Legendary Hollywood actor and director Clint Eastwood has died at the age of 96.",
-  "topic": "Clint Eastwood death",
+  "one_line": "Legendary actor and director Clint Eastwood has passed away at the age of 96.",
+  "topic": "Death of Clint Eastwood",
   "waves": [
    {
     "at": "2026-12-23T03:29:11+00:00",
@@ -4779,7 +4801,7 @@
  "december-2026-winter-storm": {
   "added": "2026-12-24T00:48:26+00:00",
   "first": "2026-12-22T15:36:26+00:00",
-  "last_check": "2026-12-25T12:26:35+00:00",
+  "last_check": "2026-12-27T06:24:19+00:00",
   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYkVZNVRTWHRxVFNibzlpVUs1aTFrTHdVZERGMlFjNXdGUmFFRTVRQUNPNEUyejQ0WTdnbUNkQ3RLWHVRYURvTDRsVXhvQ1MzSW40VlduOVdlOFVHVmw5UGZubWZkY3YydzFKOUhmaXpPZURIR1ZhcW0wN0NOOWhYaXk2U2NCTThqRGJYazVTZ0pQREdGZTdYONIBngFBVV95cUxPaUJuYWg1aDl4dTVDTS1zbDR6MTR5d2pBc2dMSlhNMnZQX2FIZW10enAwMFZEdnBWSXBWeGpaYlZiTTkxTkdhWVNmUVo0Z0pkeXZJTGktR3owMzh3cjlZVy1xY1lSOHo1ZmJQcFNuTHVCQm1vcllRYWF2Wl9qV28zb0h3SWNaSXBuQTdiM3g0ZnhaMF9lbXpfR3I2VE14Zw?oc=5",
   "niche": "WEATHER",
   "one_line": "New Jersey has declared a state of emergency as a major winter storm impacts the region.",
@@ -7222,10 +7244,10 @@
   "first": "2026-12-25T02:08:00+00:00",
   "last_check": "2026-12-26T00:48:14+00:00",
   "link": "https://youtu.be/o-PsMIWYO84",
-  "next": "official damage assessment",
-  "next_date": "2026-12-28",
+  "next": "damage assessment report",
+  "next_date": "2026-12-29",
   "niche": "ENG",
-  "one_line": "A dam failure in Georgia on Christmas Eve has forced emergency evacuations in three areas.",
+  "one_line": "A dam failure in Georgia on Christmas Eve forced emergency evacuations for residents in three areas.",
   "topic": "Georgia dam failure",
   "waves": []
  },
@@ -8650,7 +8672,7 @@
  "jacky-liang-subway-push-survivor": {
   "added": "2026-12-17T16:57:16+00:00",
   "first": "2026-12-15T23:57:16+00:00",
-  "last_check": "2026-12-24T06:11:41+00:00",
+  "last_check": "2026-12-27T06:24:19+00:00",
   "link": "https://youtu.be/oRcrHZcisls",
   "niche": "SURVIVAL",
   "one_line": "The survivor who was pushed onto NYC subway tracks spoke out in an exclusive interview detailing the harrowing ordeal.",
@@ -9271,7 +9293,7 @@
  "lake-lure-dam-gates-open": {
   "added": "2026-12-14T23:05:05+00:00",
   "first": "2026-12-14T13:41:00+00:00",
-  "last_check": "2026-12-24T06:11:41+00:00",
+  "last_check": "2026-12-27T06:24:19+00:00",
   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOYlNaeVB2aW5FZmhsQ2t2QUxlUFRPODFhN0F4WmdseGMzUjcwQm5XZ1RSRXN2cXdZR0t6ZEpJVHdkWTJ0blZ6SkViRkJ6d2dsWjFxUEc5VFZPY1JxbTdiclFKdjBSUEE5dllqd1V5UUtZUkNBQkNTVWlTdWVMRURzRXVGX2NPclJIeXVOT3ZtS3N2OXJpQXpFVVliMk5pVjNVdl8wcGNqWjBZSVFzTFFJ?oc=5",
   "next": "Water level update",
   "next_date": "2026-12-17",
@@ -11005,7 +11027,7 @@
  "massachusetts-boat-battery-explosion": {
   "added": "2026-12-16T00:14:59+00:00",
   "first": "2026-12-15T19:25:00+00:00",
-  "last_check": "2026-12-24T06:11:41+00:00",
+  "last_check": "2026-12-27T06:24:19+00:00",
   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPc0R6Nm13Sk82am9NaFA4VHhBVTRQQm9PUUlrZ1BzcXd6R1o0YUVXNmpFbkQxWHlBeThJazdXNl9VTDA1UzU3ZFZDenltMGU1TEZZMUVqVjg0Sm41M2R1a0t6R0tFcDliQUNfRzVZWkhMb2Q4WXFsYXg4RWxXTzFiOU9LcnpCeWxhY0YyUG1FWXBMcGVWVEtGYjNIS1ZISUdaQVh1TkswaUozVXY5X0tFT0xLbWNLN2JhZkhoRFM4cDNlZ0Rpay1HZm5TZEFRaDBqS2hadTBBckZDQXEzLWpZdUtvR3dzX0x2a2JQZkxva2FHZlU?oc=5",
   "niche": "BOAT",
   "one_line": "Footage captures a dramatic boat explosion in Massachusetts triggered by damaged lithium-ion batteries.",
@@ -11643,7 +11665,7 @@
  "mississippi-coast-plane-crash-no-distress-call": {
   "added": "2026-12-19T09:19:25+00:00",
   "first": "2026-12-18T11:30:00+00:00",
-  "last_check": "2026-12-24T06:11:41+00:00",
+  "last_check": "2026-12-27T06:24:19+00:00",
   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVXpNZ3J1R2lMemV2M1B4amhLRUlyS3NmeEpCWUhCSl90ZXI3Mm5iaW9jejcxNGt2ZWpRbGV1LV9FZ0txYTRBVXFfUkxUX19EbzhLV3VBYVNLY2xXTnFWQUgyQ1hjdHplVkltYjhHUkRwdXhDRFRwQTRfQ1Vsa19PR0wyRGo?oc=5",
   "next": "NTSB preliminary report",
   "next_date": "2027-01-15",
@@ -12176,7 +12198,7 @@
  "multi-corporation-data-breach-nestle-quest": {
   "added": "2026-12-22T01:05:17+00:00",
   "first": "2026-12-21T10:07:32+00:00",
-  "last_check": "2026-12-25T12:26:35+00:00",
+  "last_check": "2026-12-27T06:24:19+00:00",
   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNlBDTzlPOVVSb1NqeHZ2TlNMQkhMV1R0TXJuY2RCZUlUbmlUZDJsYTFqNmNzeVdFTHpvSGg0SWZGUjRVU3Y4bkVDRklWWU9zT3VsWWJScnhESEdsR29PekxSNWN6Vkc1cTYyby1qU0hwb2RmekZ5WFpuWXEtNWNWWmstQ0M5WmPSAYwBQVVfeXFMUDRNazJBYVZiNFdpZkdBWGRFV25hQ3BGRXVwSmZHWnllVkZac3A0RnM5S2ZJWDZzRFBMalJwcGI2ZnhMczBBQW5rUE9EWU0yQ1hneHVqclJXXzhiU05PMlZBOHRGUURUS3FNTExRcDRkTl9UWUNOTmtyZFFuMGZHR1lDNUVBZHQtVHE3SmQ?oc=5",
   "next": "Class action lawsuit filings",
   "next_date": "2027-01-15",
@@ -12638,6 +12660,18 @@
   "niche": "ENG",
   "one_line": "Thousands of residents are without power across the Northeast following a severe Christmas Eve storm.",
   "topic": "Northeast Christmas storm outages",
+  "waves": []
+ },
+ "northeast-noreaster-december-2026": {
+  "added": "2026-12-27T06:24:19+00:00",
+  "first": "2026-12-26T10:02:10+00:00",
+  "last_check": "2026-12-27T06:24:19+00:00",
+  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNzlyUEZSWlYtTUZLSk9ZMmtSU2tLZzRiamV5NVZyUE9vSjNzNXdaeGM5RUNJTGszUWpaWHpxUFFLc0VwY2cyem8wWHlTV2ZEUmo0UDVpcnAzLXMzRFMwTTktVmxTektFWl9hdlZjY3RtZXNBZks4TERvN0cwaHRHcVlkaUlXYkNYZTdtcC0xRnZBV2M3?oc=5",
+  "next": "landfall",
+  "next_date": "2026-12-28",
+  "niche": "WEATHER",
+  "one_line": "A powerful nor'easter is forecast to bring heavy rain, strong winds, and coastal flooding to the Northeast.",
+  "topic": "Northeast nor'easter storm",
   "waves": []
  },
  "northern-china-chemical-plant-explosion": {
@@ -15326,10 +15360,10 @@
   "first": "2026-12-26T18:52:46+00:00",
   "last_check": "2026-12-27T03:58:03+00:00",
   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUHE3a21seU5TazdEWEgtM1h6OFdWcFpPbHUxckNJMTdwQVpDV1dhZE42azhTYlotTjJ2ZnZQMDMxZEN6N1BtZzlibVV4TjgtTUVkTVAwZk41YTBkSHNNRkNxdGRXOHY3Z2VLWmdDZUUxR2xxNGxzeHp6VHBNVVdZQ2RheDFxRFdIV2p2UXlaTGxKMFk4QzhfamdhNF9BNUJlS19EedIBqgFBVV95cUxOVG9OUWhXenpmOEdtQ2Q2VWMxX1MwdVVMVHc4S21vdUx1ZmVSMjlxZlFaVFhhZVh4eF9uTXhmWFhfdW0xd1cxWFFpWVZTZV9iTzJLbmlmLXJKbE9lMUIxMEhTZWYzWkpzdlU3cnlpY3hDSmtkQTFIMlFOUkExT2g4c0Z6Q09ZSmg2S0ZCbTk2QlZHUGJ4NXRzRVBJel9ocVEtN1BkWFZMNDVXQQ?oc=5",
-  "next": "bridge inspection report",
-  "next_date": "2027-01-27",
+  "next": "bridge structural assessment",
+  "next_date": "2026-12-30",
   "niche": "ENG",
-  "one_line": "A storm triggered a partial bridge collapse in Rehoboth, Maine, leaving a truck teetering over the edge.",
+  "one_line": "A partial bridge collapse in Rehoboth, Maine, left a truck teetering over the edge following a storm.",
   "topic": "Rehoboth bridge collapse",
   "waves": []
  },
@@ -19794,7 +19828,7 @@
  "virginia-i64-rockslide": {
   "added": "2026-12-16T23:20:35+00:00",
   "first": "2026-12-15T23:43:43+00:00",
-  "last_check": "2026-12-24T06:11:41+00:00",
+  "last_check": "2026-12-27T06:24:19+00:00",
   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1vV252M0txZlVqZGFrbmhjUVpLc1B6UC11aHJwUVBsNmVxOEJZUkhnUjBsbElJSmdlYUdoVHY3NUdnSFJhV18wb0VMZ2M3R2FGT1puNkxlM08zSmlzYXNQV190VnFhcG5RbDFGVURtRlVVTW5zQzJpUjVzWkI?oc=5",
   "next": "Highway reopening updates",
   "next_date": "2026-12-30",
@@ -20399,7 +20433,7 @@
  "winter-storm-travel-chaos": {
   "added": "2026-12-24T00:19:27+00:00",
   "first": "2026-12-22T15:31:27+00:00",
-  "last_check": "2026-12-25T11:57:14+00:00",
+  "last_check": "2026-12-27T06:24:19+00:00",
   "link": "https://youtu.be/ewOS-rjWLWQ",
   "next": "storm landfall",
   "next_date": "2026-12-25",

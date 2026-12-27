@@ -1,5 +1,5 @@
 {
- "ai_calls": 87,
+ "ai_calls": 92,
  "alerts": [],
  "blocked": [
   {
@@ -211,6 +211,51 @@
    "conf": 85,
    "reason": "Naval presence in a sensitive geopolitical zone",
    "title": "Reports indicate the passage of the hospital ship USNS Comfort off the coast of Cuba"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Navy orders eight war corvettes, with missiles and systems to counter air and submarine threats in India"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "US warship spotted off Cuba coast as fears of military strike grow"
+  },
+  {
+   "conf": 85,
+   "reason": "Nuclear submarine development is inherently linked to regional military tensions and defense strategy.",
+   "title": "South Korea begins nuclear submarine push as US fuel talks continue"
+  },
+  {
+   "conf": 85,
+   "reason": "Nuclear submarine development is a military strategic project.",
+   "title": "No more relying on others, says South Korea’s Lee as nuclear submarine project takes shape"
+  },
+  {
+   "conf": 85,
+   "reason": "Nuclear submarine development is a military strategic project.",
+   "title": "South Korea to begin work on nuclear-powered submarine"
+  },
+  {
+   "conf": 90,
+   "reason": "Military technology development for anti-submarine warfare.",
+   "title": "How China’s navy is teaming manned patrol planes with drones to hunt submarines"
+  },
+  {
+   "conf": 80,
+   "reason": "Military arms race and regional defense strategy.",
+   "title": "South Korea’s nuclear-powered submarine push raises questions over military necessity, risks fueling regional arms race: experts"
+  },
+  {
+   "conf": 85,
+   "reason": "Nuclear submarine development is a military strategic project.",
+   "title": "South Korea begins building its first nuclear-powered submarine"
+  },
+  {
+   "conf": 70,
+   "reason": "Deployment of a US Navy floating base near a geopolitical hotspot.",
+   "title": "USS Hershel \"Woody\" Williams: The US Navy's Floating Base Spotted Near Cuba and Its Potential Mission"
   }
  ],
  "items": [
@@ -801,6 +846,20 @@
    "story": "georgia-flooding-douglas",
    "title": "southgeorgiaflooding #coffeecountyga. #Christmas2026 This is a sheriff deputy’s truck that got swept off the road after responding to a 911 call from someone that had got swept off the road. The deputy was rescued but the guy ...",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "philippines-boat-rescue-dec-2026",
+   "title": "22 rescued after tourist boat sinks off Philippines’ Palawan",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "hms-glasgow-fire-flooding",
+   "title": "HMS Glasgow Taking on Water at Scotstoun Shipyard",
+   "us": false
   }
  ],
  "morning_sent": false,
