@@ -1105,24 +1105,24 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-27T11:46:14+00:00",
-  "brk_score": 25,
+  "brk_at": "2026-12-27T12:25:31+00:00",
+  "brk_score": 30,
   "eff": 30,
   "first_seen": "2026-12-23T03:58:36+00:00",
   "headlines": [
-   "I’ve been in two air crashes and died three times – but somehow lived",
    "Fifteen dead as military helicopter crashes in South Sudan",
    "NTSB Final Report: Timothy G Tarris Early Bird Jenny",
    "4 killed in Nepal helicopter crash, Asia News",
    "Four bodies recovered after helicopter carrying construction materials crashes in Nepal's Dolakha",
-   "Nepal Helicopter Crash: Four Killed After Chopper Hits Zipline Near Tamakoshi River"
+   "Nepal Helicopter Crash: Four Killed After Chopper Hits Zipline Near Tamakoshi River",
+   "NTSB releases final helicopter crash report"
   ],
   "hot": null,
-  "last_seen": "2026-12-27T11:46:14+00:00",
+  "last_seen": "2026-12-27T12:25:31+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA1dlIxWmhRWW1WY1ZsbXFZVzZIRjVvYmJWa1hFSDI5RzgwSTJjQS00eVM2emJUUW1MQ0lQOFZwakdIUXlKZmM1d0d3M1JwWXB2UkpJOEY4ODhDR2FUTTFDNg?oc=5",
-   "published": "2026-12-27T07:24:14+00:00",
-   "title": "4 killed in Nepal helicopter crash, Asia News"
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRUJ2OWdGU3hkbVVjd0d2ZDlQa0M3VU1QVkhabDljall6VkFQaXZybjFqLVNoZXJpY3JpR2lVWFNoWmo2a2NMS3ZUVHpFT3ZIQWhTSUZ6RHVLaTN0LXJncUkwb3FreENaejhoZGt2LXpncXVmM3otS3IzdmtfM1BUZHNpendtVDFuVzQ5N2N4a0tSaDY4U2FiVk51QVczTXNBOWZEWWFPb2ZlYmhqT3FCMDFYWFgzRjlLZ01Yd2xBTk8xTWsyRGdPZlFxMWdYUnM?oc=5",
+   "published": "2026-12-27T12:00:00+00:00",
+   "title": "NTSB releases final helicopter crash report"
   },
   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdHRLcmZHYVlaTTVubDl0dWRHNW5pWXdKMHJMS0lpN2llbS1tbVBPUFpOSmc4VlZrZVNCdWpsUWlGaDJGcUVGMU5BQlp5YW5CekRfQWpaQjgtbVBYSkpjYlE4RmlGQVZwWFFCRE1saVV0SDA5WkZTZ1BfMTJxQnlDRk93MmFMbWpoelZ4TWdVN04wQVkxTUMwTlQ3SGVmNTZNUEl2Mmp6a3p2U3NRNXJraU93UHpiZ1k?oc=5",
   "names": [
@@ -1149,6 +1149,11 @@
     "published": "2026-12-27T07:08:00+00:00",
     "source": "The Daily Jagran",
     "trade": false
+   },
+   {
+    "published": "2026-12-27T12:00:00+00:00",
+    "source": "AdVantageNews.com",
+    "trade": false
    }
   ],
   "score": 30,
@@ -1164,7 +1169,8 @@
    "Newswav",
    "AsiaOne.com",
    "Lokmat Times",
-   "The Daily Jagran"
+   "The Daily Jagran",
+   "AdVantageNews.com"
   ],
   "title": "NTSB Releases Final Findings in Fatal West Alton Helicopter Crash",
   "topic": "Aviation accident report",
@@ -1203,40 +1209,6 @@
   "title": "Taxiing Cessna 172 Hits Piper PA-28 That Was Holding Short",
   "topic": "Airport ground collision",
   "us": true
- },
- "azerbaijan-grand-prix-2026": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -63,
-  "first_seen": "2026-12-20T12:08:39+00:00",
-  "headlines": [
-   "All the key moments from the 2026 Azerbaijan Grand Prix"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-20T12:08:39+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOSVdPQVR4TFZhUnVSU2N4RUZuMklKbnBKaXkzWGo0Z3NMcmRVS3hUQ1ZidFlXWjd3UkxxdVQ3Tm5FTU5fNG1NbzhBek42ck54VW96YU96MVVmOHplaWR2UXp3Z2d1Zl9XZVIwMng0SFBHLTFQRDZCVXZfMDEtMFFjNlBHQ1lCYnVERTJoYm52NTl3dmdTNTBZOV9qcG52SzB4ZFdxS3ZNZ0U2b05wWXVibUtOZURDZjBVanc5RVU1OWt1LTBRZ1pUM3pGVVhpT0IzRk5qV01NQVM3TkhsRTEtY3hoMzUwYlg4WGZMbV9nNGZBclVU?oc=5",
-   "published": "2026-12-20T10:37:45+00:00",
-   "title": "All the key moments from the 2026 Azerbaijan Grand Prix"
-  },
-  "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOSVdPQVR4TFZhUnVSU2N4RUZuMklKbnBKaXkzWGo0Z3NMcmRVS3hUQ1ZidFlXWjd3UkxxdVQ3Tm5FTU5fNG1NbzhBek42ck54VW96YU96MVVmOHplaWR2UXp3Z2d1Zl9XZVIwMng0SFBHLTFQRDZCVXZfMDEtMFFjNlBHQ1lCYnVERTJoYm52NTl3dmdTNTBZOV9qcG52SzB4ZFdxS3ZNZ0U2b05wWXVibUtOZURDZjBVanc5RVU1OWt1LTBRZ1pUM3pGVVhpT0IzRk5qV01NQVM3TkhsRTEtY3hoMzUwYlg4WGZMbV9nNGZBclVU?oc=5",
-  "names": [],
-  "one_line": "Key moments from the 2026 Azerbaijan Grand Prix.",
-  "recent": [
-   {
-    "published": "2026-12-20T10:37:45+00:00",
-    "source": "Formula 1",
-    "trade": false
-   }
-  ],
-  "score": 0,
-  "sources": [
-   "Formula 1"
-  ],
-  "title": "All the key moments from the 2026 Azerbaijan Grand Prix",
-  "topic": "Azerbaijan Grand Prix key moments",
-  "us": false
  },
  "bakauheni-ferry-grounding": {
   "alerted": null,
@@ -4739,21 +4711,23 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-27T03:38:29+00:00",
+  "brk_at": "2026-12-27T12:25:31+00:00",
   "brk_score": 65,
   "eff": 65,
   "first_seen": "2026-12-25T10:49:07+00:00",
   "headlines": [
    "Eight remain missing in Coron ferry fire—Coast Guard",
    "22 rescued, 4 taken to hospital after tourist boat sinks off Coron",
-   "22 rescued after tourist boat sinks off Coron"
+   "22 rescued after tourist boat sinks off Coron",
+   "Coron Tour Boat Sinks: All 22 Rescued Off Palawan",
+   "22 tourists rescued as boat sinks in the waters of Coron Reef"
   ],
   "hot": null,
-  "last_seen": "2026-12-27T03:38:29+00:00",
+  "last_seen": "2026-12-27T12:25:31+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVUJLMENXWW5fbnU4X2ZaWXBEWmhYbGl2ZEw5bENNd2tpMFp0SW1iZ2hGWkNjeFJLc3pzOGEwUDh4LVV6dk5CLVRfeThBWW5JaHJMMlNfLXVZZXhGR01wdnVJblZBZEJ0S2xWRjdPRmVnREUtclRWWTc1MlItMGRheXpIRndVekJuSXY00gGQAUFVX3lxTFBISUJBcU5XSjEwQlhVUk5oM25ickRqYVgtanZMNlNNa3g2YTlQQ2dTVlFiTzRiZVR5Ym1HenloQlh2NzNHMFgxa29LSnVxX2FQSElTWE1ibzFYeFRfcHVaZ1dMTDdYQ0haUExzcXdJdU15X3c0QUFZVFNOSlYyTXlzZGdmdlVMN1JsUDlxXzU5Xw?oc=5",
-   "published": "2026-12-27T03:32:00+00:00",
-   "title": "22 rescued after tourist boat sinks off Coron"
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTzNKV0ZGZlAzQ3dSZmEtQWl6SmZjTGEwOGQyTFNDNGxNcDhFb1Z4clN6eFRVRENOWG50Y29IXzlvVFZlQXp1bkNDUkZzYzhaQks4OTA0RGU4NDVfeFVzUFJ4bVpYOVBfTDFtUWhDYUhLZDR0TDFYbnRPb05WMHlXQ0pkNVJieTRtYWRCQ2Z2MEdzM2ctT0xRaGdHVQ?oc=5",
+   "published": "2026-12-27T12:07:44+00:00",
+   "title": "22 tourists rescued as boat sinks in the waters of Coron Reef"
   },
   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTG54UEk2WTdCOEVuQmQ5WGh2X0MxMlhIOHMxWmlYbVVlcnVmR21MNHhfSmUyMlVEVmx5VFhWNXp4UnROSGozWF96VXIzSVVzTmNxaG8wcmdaaEgtTEp5NHdtV1d5OGpNdTlucDdvbnJ2bW1VeG1BaTR2RWM3MWdiMzJDQkM2djg0bGxMRA?oc=5",
   "names": [],
@@ -4763,13 +4737,25 @@
     "published": "2026-12-27T03:32:00+00:00",
     "source": "Inquirer.net",
     "trade": false
+   },
+   {
+    "published": "2026-12-27T04:50:50+00:00",
+    "source": "https://deeparrival.com/",
+    "trade": false
+   },
+   {
+    "published": "2026-12-27T12:07:44+00:00",
+    "source": "Daily Tribune",
+    "trade": false
    }
   ],
   "score": 65,
   "sources": [
    "Manila Standard",
    "Palawan News",
-   "Inquirer.net"
+   "Inquirer.net",
+   "https://deeparrival.com/",
+   "Daily Tribune"
   ],
   "title": "Eight remain missing in Coron ferry fire—Coast Guard",
   "topic": "Coron ferry fire",
@@ -5118,22 +5104,32 @@
   "eff": 30,
   "first_seen": "2026-12-27T03:28:50+00:00",
   "headlines": [
-   "Cruise News Today: Rolex Arrest, Star Navigator Damage, NCL Jacksonville"
+   "Cruise News Today: Rolex Arrest, Star Navigator Damage, NCL Jacksonville",
+   "Costa Pacifica Resumes Service After Drydock Enhancements"
   ],
   "hot": null,
-  "last_seen": "2026-12-27T03:28:50+00:00",
+  "last_seen": "2026-12-27T12:25:31+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOblpWMXNrTjlLdFhKcEh2aVVBaTRucy1kbHR5Sk01NGxGSGNEMEl3MzFpb1FYSnpkUTlCMVBxb1NNM1hJRDRFX0p5ZURfam5mdmtidERTd3MxNXZDb1k1RHlIT2lRbTRRaUd1LUM1UmVpU090bWJkZjZpX0lGSk1tQS1ZVUUtQlNLNFVDLVZZU0NIQQ?oc=5",
-   "published": "2026-12-26T14:31:46+00:00",
-   "title": "Cruise News Today: Rolex Arrest, Star Navigator Damage, NCL Jacksonville"
+   "link": "https://cruiseindustrynews.com/cruise-news/2026/12/costa-pacifica-resumes-service-after-drydock-enhancements/",
+   "published": "2026-12-27T12:15:49+00:00",
+   "title": "Costa Pacifica Resumes Service After Drydock Enhancements"
   },
   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOblpWMXNrTjlLdFhKcEh2aVVBaTRucy1kbHR5Sk01NGxGSGNEMEl3MzFpb1FYSnpkUTlCMVBxb1NNM1hJRDRFX0p5ZURfam5mdmtidERTd3MxNXZDb1k1RHlIT2lRbTRRaUd1LUM1UmVpU090bWJkZjZpX0lGSk1tQS1ZVUUtQlNLNFVDLVZZU0NIQQ?oc=5",
-  "names": [],
+  "names": [
+   "Costa Pacifica"
+  ],
   "one_line": "A summary of recent cruise industry updates including theft, weather damage, and deployment changes.",
-  "recent": [],
+  "recent": [
+   {
+    "published": "2026-12-27T12:15:49+00:00",
+    "source": "Cruise Industry News",
+    "trade": true
+   }
+  ],
   "score": 30,
   "sources": [
-   "Cruise Radio"
+   "Cruise Radio",
+   "Cruise Industry News"
   ],
   "title": "Cruise News Today: Rolex Arrest, Star Navigator Damage, NCL Jacksonville",
   "topic": "Cruise industry news roundup",
@@ -5203,29 +5199,25 @@
    "Officials in Arizona, Georgia monitoring some hantavirus cruise ship passengers who have returned to US",
    "3 dead in suspected hantavirus outbreak aboard a cruise ship: What to know",
    "100 Selfies, Zero Sleep: A Day in the Life of Carnival’s Star Cruise Director",
-   "What to know about Nebraska's National Quarantine Unit as it prepares to bring in hantavirus cruise ship passengers"
+   "What to know about Nebraska's National Quarantine Unit as it prepares to bring in hantavirus cruise ship passengers",
+   "Countries scramble to track passengers of virus-hit cruise ship"
   ],
   "hot": null,
-  "last_seen": "2026-12-24T23:55:46+00:00",
+  "last_seen": "2026-12-27T12:25:31+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQWc3WVBNVzVfc1h2ZlZJSV9USUlPZ2t3MnlOMGRZMGlpR3FETlUtaVVFX3V0bElQSkZ5Tk9oWGx4VTRRSXR0LXN4M1lRbWlZd2tLTW1acnlqMFMzV1FycjJid1RDcEs3VGpQQnZ3VWFVZ2h0anZRdmZ0X296VG11ZEN3TzhxeHR0TktNZVhMX3gyV2d4N2ZtRUZPRUc2aHlrZ0JjT29ieFAwTjJ2dEV2eWhUd9IBuAFBVV95cUxOaGRCd1VoR0pqSkptVUVsNjlUdDRaUkVvN3R3emFHOTNKSURILXg2QVhqMWtFbG5NZ0Rmc3ZRTjVPb3JJXzZ2UEgzV3pnTTFlRWE3Wlh1X3NVQVh1Wk56VDkwTWJlYzZuM3JLak9ibkZ6RHF4eE1xeXpCRE1tQm9zTEt6RFdVRGw5V1I0ZnJzcWtqd19BVERsamlKV1A1RUpIM1BRMmxIalRmNHJpVGUxZkJHeXQzMTJp?oc=5",
-   "published": "2026-12-24T12:01:02+00:00",
-   "title": "What to know about Nebraska's National Quarantine Unit as it prepares to bring in hantavirus cruise ship passengers"
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQUZqeXQ5NXBCOWx5ajRZcTYzSGk5d2NTWVU3azRBckpHbXliTUdvNDBHVVptSWFCakZVejBsdkVRazJwLWtDNTZMNWw5OE1nTHJlaFB2YURUV2hpUi04X0ozcnhVd1RJbTlJTEdON3JzR2xUUEYtLXhsT183Q2E5cEZQT0YzbjV6NEN1alZqSnNRMFk?oc=5",
+   "published": "2026-12-26T18:58:13+00:00",
+   "title": "Countries scramble to track passengers of virus-hit cruise ship"
   },
   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaVFxQTZQbEFJdm9jTU5qVFFlbUh1Z2tCRDhCZHBlY3NneVhwN0VEV1lJOUlZVjVoNUxfMGVsbmVpcGkwVTF6TWVRWTlhb0xSamJaZU5QMFJoZ0lNME1BT0FoRlJCSmNnWW81cXN0QVBqb2RhSWhJTDRmYWE4eW4tcUdMVlFjcTBVVTVCMGFKOF9RMjhUX2ZJTFRnTzVyLW0zbk930gGoAUFVX3lxTE50VnEwRi1SSDJvaTZ0Z2VjVjZaNWlrZGlZa3BneElvZjJzcUZoRWlIZ0hXTzV4QW1TY21oVVRuMVRGZHB5X09fU3NFVWhtVVpNN3Q2aWR3UkpUM3lOamItODI2R2VWdnhjRnhQNC1ub1hqQzhmUUVRVG5idWt1Q0VIcVQ2NzRVWUF4N1NWclk4ZVZqSEF4RHBFYUpzNnl5SHZMbDhYdHlRMw?oc=5",
   "names": [],
   "one_line": "Three people have died following a suspected hantavirus outbreak on a cruise ship.",
-  "recent": [
-   {
-    "published": "2026-12-24T12:01:02+00:00",
-    "source": "ABC News - Breaking News, Latest News and Videos",
-    "trade": false
-   }
-  ],
+  "recent": [],
   "score": 65,
   "sources": [
    "ABC News - Breaking News, Latest News and Videos",
-   "tovima.com"
+   "tovima.com",
+   "DD News"
   ],
   "title": "3 dead in suspected hantavirus outbreak aboard a cruise ship: What to know",
   "topic": "Cruise passenger health monitoring",
@@ -7583,29 +7575,35 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-23T23:49:36+00:00",
+  "brk_at": "2026-12-27T12:25:31+00:00",
   "brk_score": 45,
   "eff": 45,
   "first_seen": "2026-12-22T07:46:35+00:00",
   "headlines": [
-   "Shipwreck believed to be the world's oldest discovered off the coast of Turkey",
    "Archaeological discovery: Bronze Age shipwreck off the Mediterranean coast reveals vessels up to 4,700 years old",
    "World’s Oldest Shipwreck Discovered",
    "Winter seas off Lizard Point are moving a 1721 shipwreck’s cannon",
    "A sunken stone 'bridge' in a Mallorca cave was said to put people on the island 5,600 years ago, over a m",
-   "More deep wreck puzzles on Gando Shoal"
+   "More deep wreck puzzles on Gando Shoal",
+   "Treasure from the Spargi wreck seized: La Maddalena naval museum seized"
   ],
   "hot": null,
-  "last_seen": "2026-12-27T02:51:41+00:00",
+  "last_seen": "2026-12-27T12:25:31+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdndpOXFRVy1lVERzUko5TXRmQzRLaHR1UUUxY2w4MGZRRGtHSkxqcTFValBjVm5VS2F1YnR1bGhFS3ZvNXhzOV82T2NWOVlOT2IxRTdxUGswUndWc0d0NTlYZ2xtd0xvWGEzTWVzSTFIRmVzd19Ha2tEOXdkSV9maEJIY28ya0ZUcFFYTXUtbGR2QQ?oc=5",
-   "published": "2026-12-26T11:40:46+00:00",
-   "title": "More deep wreck puzzles on Gando Shoal"
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONGNqZjlqMld3NHhJVmJuUXNDT2VXUU1NbFJOQTdIVlpLdXAxbUlXRGxYVTRzbWNzdFlJWkFWMTJsVzFKcjdONDd2dmtKRTZzMkNjTWRGcnBEYTAzdHhJOTVkcEsydXJEejNCcGwtaXFUYzRJdU81TDFCS2lwTWlFeWl3Nk95YnpKcC0zd3hVUHl1Wi1oblFvODM4U1pyX2RaRWFjaVcyVjBxeHg4ZlF3dlNhM1F2ejQ4VEHSAcIBQVVfeXFMTkJXS0NtUGE0eS00VDAzQkUwUzZ3RWlpRHh1YWp0LTlseVk3OFRNSFBhZDFxLWE4RXBla1FKSWt6aU9YbzJXT05XdDdxT0JRWDFYVVo0bl9vdHZ6SWhDVU5IUjNMbWNqZ0VmdWhFUVN4dWFzNUhwMGJXNlBoelNoYXBxbGZSQktJdnBaOXprc294RS1WdEVNdjd4TndkMGxYcFUxM3lnVGNsZnZfU2xHcXhFSGplajExUTdpSlNfRmZvcWc?oc=5",
+   "published": "2026-12-27T08:42:50+00:00",
+   "title": "Treasure from the Spargi wreck seized: La Maddalena naval museum seized"
   },
   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZTZLdkNZbHM3UUNndHNFbUJRM3Z1WnZuaVJId1NfVzkzaU9XSVl3ZWd1QWt5ZE96UGdXd29zYWh5RGlnVHZfSjRmYnRzOTJwZVFSVGNNaDRhTmt6M056RjZHTm5SX0FHX0ZpVlBST01oVHBwNXBfVndCUVNRZmRoamFYY3VSblBwOW1NUzVKRDJxUjlrOEJTV0EwdU1JYzZTV2VxaXR0T2J5eUNRVlZMS1B4NNIBuAFBVV95cUxPQzRuSkE2cGx1NDVOUkQyeUh4QzVTOVdPT0hWNVhVOWNpRVJ6bmZZbEl5UHZOYmNqbzhwVE1GOE96SzZJSjNTM1R1dGVpNFlXOVZFaGFKM29zbFp1eVdYRHRsRnQ4NlpsTy15U3hUTUpBQmpYdkp5d3J5UXBVaFN3NmFUdjEteEJWOGNaX1BuTGk3bTN1ZnVQa3p3V1hoN1FfdzFDMlUyQWtqci1GbTRMaEtlR3VFOENo?oc=5",
   "names": [],
   "one_line": "The world's oldest shipwreck has been discovered off the coast of Turkey.",
-  "recent": [],
+  "recent": [
+   {
+    "published": "2026-12-27T08:42:50+00:00",
+    "source": "L'Unione Sarda",
+    "trade": false
+   }
+  ],
   "score": 45,
   "sources": [
    "Hindustan Times",
@@ -7615,7 +7613,8 @@
    "Archaeology Magazine",
    "CornishStuff",
    "The Times of India",
-   "Divernet"
+   "Divernet",
+   "L'Unione Sarda"
   ],
   "title": "Shipwreck believed to be the world's oldest discovered off the coast of Turkey",
   "topic": "Ancient shipwreck discovery",
@@ -11270,10 +11269,12 @@
   "first_seen": "2026-12-27T10:38:15+00:00",
   "headlines": [
    "Small outside fire near North Pierce Ferry Road, Dolan Springs AZ",
-   "House Fire Kills Seven Family Members, Including Four Children, In St Augustine: 6 outlets compared"
+   "House Fire Kills Seven Family Members, Including Four Children, In St Augustine: 6 outlets compared",
+   "Sask. family away for holidays finds out house burned down on Christmas morning",
+   "Male found dead in burning home in Stoney Creek on Christmas Day"
   ],
   "hot": null,
-  "last_seen": "2026-12-27T11:26:49+00:00",
+  "last_seen": "2026-12-27T12:25:31+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOOUdPaTRzLTN1UW43NmpFR1hWNEJteXJyaVdRUE15bktodE1BWm9lVjVrMEtHRmlCTG1ka01OaFNMcHFXeTlaaGx5cEFTcW5lVnJZcnZTS3hzV2RMVGJyWkRqeHVqSlJtREp0ekdpWGxha3BIRGk1N0R2RE1qTzAzWmZUUXJxaDE5aXlSRU8wakVqaEQ3SDJfWm5ROUt3dW1zV09VS1VRa1pPWkRMbVFVbU9Da3dDSl9sR0N0Q0hlUQ?oc=5",
    "published": "2026-12-27T01:31:10+00:00",
@@ -11287,17 +11288,13 @@
     "published": "2026-12-27T01:31:10+00:00",
     "source": "NewsBreak: Local News & Alerts",
     "trade": false
-   },
-   {
-    "published": "2026-12-27T00:25:21+00:00",
-    "source": "NewsCord",
-    "trade": false
    }
   ],
   "score": 20,
   "sources": [
    "NewsBreak: Local News & Alerts",
-   "NewsCord"
+   "NewsCord",
+   "CTV News"
   ],
   "title": "House Fire Kills Seven Family Members, Including Four Children, In St Augustine: 6 outlets compared",
   "topic": "Local fire accident",
@@ -13169,42 +13166,6 @@
   "topic": "Tourist bus tanker collision",
   "us": false
  },
- "namibia-dashcam-truck-crash": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-20T12:08:39+00:00",
-  "brk_score": 10,
-  "eff": -53,
-  "first_seen": "2026-12-20T12:08:39+00:00",
-  "headlines": [
-   "Dashcam Captures Massive Crash During Overtaking Manoeuvre In Namibia | SA Trucker"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-20T12:08:39+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZTdubjVIeTdyM3JxM1A0SUJaQU1aTUlJQ3BLWnJnR2JPY3otNnY4dndfMVBJYXZ5amdEVkczcEZOVFJoR1Y1Y1UzZVZpSVpoN0ktbzRURVlsRFVBbEVHZVU1c1JuWjBZY1FJS2xEU2s3TlQyTlNHb2ZVRGxXRzJlYV9vWTluX0JPZkZIRTdjYzRubXBwS1NSYnVn0gGfAUFVX3lxTE1kcFAtTWw1R1E0MVpmc3Q1T0I2TTlFai1iOS12VjBxdW5sTEVHM2RySUl6TXU0YXR0alNmTG1hQy0xWF8xR3pXY0p6NHFEdFV6QkZPbHVJY29tX0RGR2hpeEdaU1JOck5rSl9zV0JJcVlUdl83UlhaRE5XbE1zeXpGSW5JSkpBMlBpR2R2V3dnQlc1VXpScXdfdVdqTmhVYw?oc=5",
-   "published": "2026-12-20T08:40:04+00:00",
-   "title": "Dashcam Captures Massive Crash During Overtaking Manoeuvre In Namibia | SA Trucker"
-  },
-  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZTdubjVIeTdyM3JxM1A0SUJaQU1aTUlJQ3BLWnJnR2JPY3otNnY4dndfMVBJYXZ5amdEVkczcEZOVFJoR1Y1Y1UzZVZpSVpoN0ktbzRURVlsRFVBbEVHZVU1c1JuWjBZY1FJS2xEU2s3TlQyTlNHb2ZVRGxXRzJlYV9vWTluX0JPZkZIRTdjYzRubXBwS1NSYnVn0gGfAUFVX3lxTE1kcFAtTWw1R1E0MVpmc3Q1T0I2TTlFai1iOS12VjBxdW5sTEVHM2RySUl6TXU0YXR0alNmTG1hQy0xWF8xR3pXY0p6NHFEdFV6QkZPbHVJY29tX0RGR2hpeEdaU1JOck5rSl9zV0JJcVlUdl83UlhaRE5XbE1zeXpGSW5JSkpBMlBpR2R2V3dnQlc1VXpScXdfdVdqTmhVYw?oc=5",
-  "names": [],
-  "one_line": "A dashcam captured a massive crash during an overtaking manoeuvre in Namibia.",
-  "recent": [
-   {
-    "published": "2026-12-20T08:40:04+00:00",
-    "source": "SA Trucker",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "SA Trucker"
-  ],
-  "title": "Dashcam Captures Massive Crash During Overtaking Manoeuvre In Namibia | SA Trucker",
-  "topic": "Dashcam truck crash Namibia",
-  "us": false
- },
  "nantucket-air-ambulance-crash": {
   "alerted": null,
   "big_sent": false,
@@ -14726,24 +14687,25 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-27T08:41:24+00:00",
-  "brk_score": 20,
+  "brk_at": "2026-12-27T12:25:31+00:00",
+  "brk_score": 30,
   "eff": 20,
   "first_seen": "2026-12-27T04:46:56+00:00",
   "headlines": [
    "Awami League sabotage: BGB vehicles torched; traffic to 21 districts via Padma Bridge halted",
-   "Dhaka-Khulna highway blocked with felled tree in Rajbari halting traffic for 2hrs"
+   "Dhaka-Khulna highway blocked with felled tree in Rajbari halting traffic for 2hrs",
+   "Dense fog halts ferry services on two routes for two hours"
   ],
   "hot": null,
-  "last_seen": "2026-12-27T08:41:24+00:00",
+  "last_seen": "2026-12-27T12:25:31+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1RQ2l4QkJNcFFLQXFuakJ0cm5LdFc1dE5vd3JXWDR2c3pJQTMxUkV5MjUzaUNKMjhDYWZlNV83WkNtS09LTFcwZGRlOHU3cktVUmdiQlAtcmRDa2PSAWhBVV95cUxQQm1MbW9FS1A4RDUzNWw1cWxRUUZiYktVZDd2SHdvS2FuUlU4NnR1S1RJbVRUVDVDQldlWml3TS1hSnlzY2VsOEgxNlFhZVlPTGpQNFJKMGR3SkY5WWxXcW5Ecy1zRnh3Yg?oc=5",
-   "published": "2026-12-27T08:02:23+00:00",
-   "title": "Dhaka-Khulna highway blocked with felled tree in Rajbari halting traffic for 2hrs"
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ycWg5TmNBZEQ4WEdsVDBDcEJfOXFuTlkwcExzTkI3THRjUkVKdUNtcjBzOGJBYXQwcnhEWng2ajI2Q2hlaHB4OGQ3M2ZRZHJBcHV0QXZSeFRxODZUSWVSYXh6UHUyRXFqZjlzUV9ZVzc?oc=5",
+   "published": "2026-12-27T09:30:12+00:00",
+   "title": "Dense fog halts ferry services on two routes for two hours"
   },
-  "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE90NG5zaEJ4YmpCWGJ0T0lmcVlERjB6cEV6cE1Odk9WR205dHV6R24yVmFURWRtd3cyUzZTRU04MnVGNXBVRDNoNlplbVYtelo1NmZ6OG51V1ZsVmvSAWhBVV95cUxQYWV4aWRfNndVYTlVUFZ3bmxrYnNNal80TWtEQzEzTzVBU3ZOWkZlQnMyemVYWlVWMUFqV3duclRJQUs5TF9VR2ZLNGctdkQwSDg1MmotMXluVVd3Z2Z3RXE3c2pQMUw2QQ?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ycWg5TmNBZEQ4WEdsVDBDcEJfOXFuTlkwcExzTkI3THRjUkVKdUNtcjBzOGJBYXQwcnhEWng2ajI2Q2hlaHB4OGQ3M2ZRZHJBcHV0QXZSeFRxODZUSWVSYXh6UHUyRXFqZjlzUV9ZVzc?oc=5",
   "names": [],
-  "one_line": "Traffic to 21 districts via the Padma Bridge has been halted following arson attacks on vehicles.",
+  "one_line": "Dense fog caused a two-hour suspension of ferry services on two routes.",
   "recent": [
    {
     "published": "2026-12-27T04:38:34+00:00",
@@ -14754,13 +14716,19 @@
     "published": "2026-12-27T08:02:23+00:00",
     "source": "Prothom Alo English",
     "trade": false
+   },
+   {
+    "published": "2026-12-27T09:30:12+00:00",
+    "source": "New Age BD",
+    "trade": false
    }
   ],
-  "score": 20,
+  "score": 30,
   "sources": [
-   "Prothom Alo English"
+   "Prothom Alo English",
+   "New Age BD"
   ],
-  "title": "Awami League sabotage: BGB vehicles torched; traffic to 21 districts via Padma Bridge halted",
+  "title": "Dense fog halts ferry services on two routes for two hours",
   "topic": "Padma Bridge traffic halt",
   "us": false
  },
@@ -19429,15 +19397,15 @@
   "eff": 40,
   "first_seen": "2026-12-22T21:28:04+00:00",
   "headlines": [
-   "Most Iconic Scene from a James Cameron Movie",
    "In the midst of World War II, American pilot Charlie Brown was struggling to keep his heavily damaged B 17 Flying Fortress in the air after a devastat [DY jtP0IKs9] #FirstVideoChallenge #ThePawfectMoment",
    "Titanic Survivor Who Returned as a Hero at Dunkirk Charles Lightoller's .",
    "A Newsroom astir during the night the Titanic sank",
    "How Fast Was The Titanic? A Look At Its Top Speed",
-   "It's bigger than an American football field, as heavy as the Eiffel Tower and lies at the bottom of the Atlantic Ocean where sharks and giant predators rule"
+   "It's bigger than an American football field, as heavy as the Eiffel Tower and lies at the bottom of the Atlantic Ocean where sharks and giant predators rule",
+   "️🚢 THE GRAND STAIRCASE OF THE TITANIC WAS SO BEAUTIFUL THAT PASSENGERS STOPPED TO ADMIRE IT WHILE THE SHIP WAS SINKING The Grand Staircase spanned se #FirstVideoChallenge #OddlySatisfying"
   ],
   "hot": null,
-  "last_seen": "2026-12-27T11:46:14+00:00",
+  "last_seen": "2026-12-27T12:25:31+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5UR0tsZldmOEtjcFhKaHVjQm13WHV6WGJCZVlWbFNfdHBwR01ZTDJnOGEzU29yU0JWVGhXSnF1ZDNKS3o3NEg4dG5kbkluWDNuQ1g5VkMzTkNQQnJyRHNtSW9xZEpoRmd5Uk9LX3p1NklxQUFVbHByMg?oc=5",
    "published": "2026-12-27T10:47:59+00:00",
@@ -19456,6 +19424,11 @@
    {
     "published": "2026-12-27T10:47:59+00:00",
     "source": "BBC Wildlife Magazine",
+    "trade": false
+   },
+   {
+    "published": "2026-12-27T08:35:57+00:00",
+    "source": "NewsBreak: Local News & Alerts",
     "trade": false
    }
   ],
@@ -19711,25 +19684,25 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-27T06:05:06+00:00",
+  "brk_at": "2026-12-27T12:25:31+00:00",
   "brk_score": 65,
   "checked_old": null,
   "eff": 65,
   "first_seen": "2026-12-27T01:41:41+00:00",
   "headlines": [
-   "Search underway after Toronto Islands ferry incident",
    "Police Move Stranded Toronto Islanders to Mainland",
    "What happened on the Toronto Island ferry? A mayday and harbor search left about 80 people stranded",
    "Search conducted after Toronto Islands ferry incident",
    "Toronto Police Arrange Air Travel for 80 Stranded Island Passengers",
-   "Is the Toronto Island ferry running today? What to check after Saturday's mayday"
+   "Is the Toronto Island ferry running today? What to check after Saturday's mayday",
+   "Toronto Ferry Mayday Chaos Leaves 80 Stranded on Islands as Police Search Freezing Harbour for Passenger Feared Overboard"
   ],
   "hot": null,
-  "last_seen": "2026-12-27T07:03:32+00:00",
+  "last_seen": "2026-12-27T12:25:31+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMEtMajFfUl92XzhFQlFKM0tyT0Y0M0Y4aW9wemJfV0pRSjRHd1R2Rlk0TkVMX1NiVTZQVFFUY2JXWFg1cVRsWkR1QWtKNm1iVUpXUEthWDViT1p1YS1OaW5ISTBtQVE4eVZNeTRHQlM5X0hXU0tiWHNZdW5mUzZuZlNoMm1qUlRhaGV6TEpwbzJfVnV3SjU2S2JfYmhMQTVaWnBCelRpNThTVGZvRmhETWdR?oc=5",
-   "published": "2026-12-27T06:30:41+00:00",
-   "title": "Is the Toronto Island ferry running today? What to check after Saturday's mayday"
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOaDA5a19KWXFfU1hiNk9kcTZocXMtNmY4Sk00SkFpbHZUc3FfOEFWSjFTZkFFWl9BcVEzT04yWlpaMFJkbW04X1dHdzNrN0V0cHJZajJmRXlWTnJUZ2ZzZnZfTFdIN0dGcHYwdkw2LUcyRVB1U1JfZl91empQLUhwV0VlWHF0YXBSN2pnUmNTYV9ONHJXWjJiOXBDdXlUbEZteks2eThNSmpuclNUNHlKY1l3aEhmZGsyMTB6dHZlLTVsVHM0VlhNS2Q2NEk5NDZYSDJHWXZ3cWhweUFXYWhqa1RrOE5adw?oc=5",
+   "published": "2026-12-27T12:21:37+00:00",
+   "title": "Toronto Ferry Mayday Chaos Leaves 80 Stranded on Islands as Police Search Freezing Harbour for Passenger Feared Overboard"
   },
   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxORDdlRE40U0RGUVplOF9Ha2NsYjVFalRIT2s4QmZCV0VNYlRnYWlfRDFjUXNzRlh1RUgzX0dZMWpVejVZaG5tNEhTaWtwRmRDN2hmVk9Hb2ltWmlCczBXY0Jua3RnYmIzb2c3MkFDckx6MEJXNEpCaHg2TFZtSGx4WEJlalJNRE9PZEk0TDVLZldqeHBzdVpHZkkyQXpSNFMyVHhIN2FMTVJGRnUxY0dkNEZGSFFCNEFMVEZhRi1OVm9lQVFTWjlXbU9CLUY1SDAtdWtKeWFBVnR3QQ?oc=5",
   "names": [],
@@ -19779,6 +19752,11 @@
     "published": "2026-12-27T06:30:41+00:00",
     "source": "Nacionale",
     "trade": false
+   },
+   {
+    "published": "2026-12-27T12:21:37+00:00",
+    "source": "The Union Star",
+    "trade": false
    }
   ],
   "score": 65,
@@ -19788,7 +19766,8 @@
    "cwibc.co.id",
    "Nacionale",
    "Yahoo News Canada",
-   "gadget.qoo10.co.id"
+   "gadget.qoo10.co.id",
+   "The Union Star"
   ],
   "title": "Approximately 80 people stranded on Toronto Islands following incident near Jack Layton Ferry Terminal",
   "topic": "Toronto ferry terminal incident",
@@ -21719,34 +21698,6 @@
   ],
   "title": "Hackers Are Taking Control of Luxury Yachts and Using Private Camera Footage to Blackmail Owners",
   "topic": "Luxury yacht hacking",
-  "us": true
- },
- "yankees-parts-ways-with-slugger": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -63,
-  "first_seen": "2026-12-20T12:08:39+00:00",
-  "headlines": [
-   "Yankees Officially Part Ways With Titanic 6-foot-6 Slugger"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-20T12:08:39+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQmRMeUFpQk9NMlBuSDBycElGc0RjcEpkdVJ2d2ItVjdJWG5Vd0g2b0VpVHc1bDVKdF9TMFh1aW5aajhpbkwwdWhSNEptWEpyaFFtcmZtRlVGU2xVdUtPUWNTMnhqN1IyQ1FNeDFHQzVrVlhNcDJJWjRIUFlod2tKOVM1TE5WYlZJbjJBbHBjRm1TSE9JUkxvb3ZVSEZBazVGZzVVcUs3dzRETW5vZ1dNQktxZnpkR0x3?oc=5",
-   "published": "2026-12-19T17:59:44+00:00",
-   "title": "Yankees Officially Part Ways With Titanic 6-foot-6 Slugger"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQmRMeUFpQk9NMlBuSDBycElGc0RjcEpkdVJ2d2ItVjdJWG5Vd0g2b0VpVHc1bDVKdF9TMFh1aW5aajhpbkwwdWhSNEptWEpyaFFtcmZtRlVGU2xVdUtPUWNTMnhqN1IyQ1FNeDFHQzVrVlhNcDJJWjRIUFlod2tKOVM1TE5WYlZJbjJBbHBjRm1TSE9JUkxvb3ZVSEZBazVGZzVVcUs3dzRETW5vZ1dNQktxZnpkR0x3?oc=5",
-  "names": [],
-  "one_line": "The Yankees parted ways with a player nicknamed Titanic.",
-  "recent": [],
-  "score": 0,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Yankees Officially Part Ways With Titanic 6-foot-6 Slugger",
-  "topic": "Yankees part ways with slugger",
   "us": true
  },
  "yt-bank-investment-in-oil-tankers": {

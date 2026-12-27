@@ -1,5 +1,5 @@
 {
- "ai_calls": 154,
+ "ai_calls": 155,
  "alerts": [],
  "blocked": [
   {
@@ -321,6 +321,11 @@
    "conf": 90,
    "reason": "Suspected Chinese military surveillance equipment found near strategic hub",
    "title": "1-Ton-Class Unmanned Submersible Found Off Taiwan's Strategic Military Hub, 'Believed Chinese-Made'"
+  },
+  {
+   "conf": 90,
+   "reason": "US military deployment and potential conflict with Cuba",
+   "title": "Donald Trump Weighs Military Options Against Cuba As US Deploys Warship & Aerial Refuelling Tankers Amid"
   }
  ],
  "items": [
@@ -1232,6 +1237,83 @@
    "score": 25,
    "story": "aviation-accident-report",
    "title": "Nepal Helicopter Crash: Four Killed After Chopper Hits Zipline Near Tamakoshi River",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "padma-bridge-traffic-halt",
+   "title": "Dense fog halts ferry services on two routes for two hours",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "aviation-accident-report",
+   "title": "NTSB releases final helicopter crash report",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 40,
+   "story": "cruise-passenger-health-monitoring",
+   "title": "Countries scramble to track passengers of virus-hit cruise ship",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 60,
+   "story": "coron-ferry-fire",
+   "title": "Coron Tour Boat Sinks: All 22 Rescued Off Palawan",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "local-fire-accident",
+   "title": "Sask. family away for holidays finds out house burned down on Christmas morning",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "local-fire-accident",
+   "title": "Male found dead in burning home in Stoney Creek on Christmas Day",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "toronto-ferry-terminal-incident",
+   "title": "Toronto Ferry Mayday Chaos Leaves 80 Stranded on Islands as Police Search Freezing Harbour for Passenger Feared Overboard",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 60,
+   "story": "coron-ferry-fire",
+   "title": "22 tourists rescued as boat sinks in the waters of Coron Reef",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "titanic-historical-reference",
+   "title": "️🚢 THE GRAND STAIRCASE OF THE TITANIC WAS SO BEAUTIFUL THAT PASSENGERS STOPPED TO ADMIRE IT WHILE THE SHIP WAS SINKING The Grand Staircase spanned se #FirstVideoChallenge #OddlySatisfying",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 40,
+   "story": "greek-wreck-archaeology",
+   "title": "Treasure from the Spargi wreck seized: La Maddalena naval museum seized",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "cruise-news-roundup-dec-2026",
+   "title": "Costa Pacifica Resumes Service After Drydock Enhancements",
    "us": false
   }
  ],
