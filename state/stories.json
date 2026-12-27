@@ -8484,6 +8484,43 @@
   "topic": "World history facts",
   "us": true
  },
+ "hms-glasgow-fire-flooding": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-27T00:42:48+00:00",
+  "brk_score": 75,
+  "first_seen": "2026-12-27T00:42:48+00:00",
+  "headlines": [
+   "HMS Glasgow 'takes in water' as fire crews scramble to warship"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-27T00:42:48+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBsdVR2OVU0RTd6MEpkMUh6QTBnOEY5YU5uZDdveGhkdGlZb1hZUVJ2Mlp2ZElXeEJFS2xUbkpDVExYZ0QtMEJMQ3g3MnRuR3ZZcnBkRkgwemJZT2Y5RFlsUVZLS3Qxcm11bDRYZ2oxNFQzOVV5SWd4LU81bV8?oc=5",
+   "published": "2026-12-26T18:44:05+00:00",
+   "title": "HMS Glasgow 'takes in water' as fire crews scramble to warship"
+  },
+  "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBsdVR2OVU0RTd6MEpkMUh6QTBnOEY5YU5uZDdveGhkdGlZb1hZUVJ2Mlp2ZElXeEJFS2xUbkpDVExYZ0QtMEJMQ3g3MnRuR3ZZcnBkRkgwemJZT2Y5RFlsUVZLS3Qxcm11bDRYZ2oxNFQzOVV5SWd4LU81bV8?oc=5",
+  "names": [
+   "HMS Glasgow"
+  ],
+  "one_line": "Fire crews were called to the Royal Navy warship HMS Glasgow after reports that the vessel was taking on water while in port.",
+  "recent": [
+   {
+    "published": "2026-12-26T18:44:05+00:00",
+    "source": "AOL.com",
+    "trade": false
+   }
+  ],
+  "score": 75,
+  "sources": [
+   "AOL.com"
+  ],
+  "title": "HMS Glasgow 'takes in water' as fire crews scramble to warship",
+  "topic": "HMS Glasgow fire incident",
+  "us": true
+ },
  "hms-victory-recovery": {
   "alerted": null,
   "big_sent": false,

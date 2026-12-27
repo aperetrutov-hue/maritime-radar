@@ -1,5 +1,5 @@
 {
- "ai_calls": 25,
+ "ai_calls": 26,
  "alerts": [],
  "blocked": [
   {
@@ -130,6 +130,13 @@
    "score": 35,
    "story": "cruise-ship-wave-strike",
    "title": "MSC Seascape Guests Get Onboard Credit After High Winds Cancel Two Ports",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "hms-glasgow-fire-flooding",
+   "title": "HMS Glasgow 'takes in water' as fire crews scramble to warship",
    "us": true
   }
  ],
