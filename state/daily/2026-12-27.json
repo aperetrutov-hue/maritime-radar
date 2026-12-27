@@ -1,5 +1,5 @@
 {
- "ai_calls": 162,
+ "ai_calls": 166,
  "alerts": [],
  "blocked": [
   {
@@ -336,6 +336,21 @@
    "conf": 75,
    "reason": "Military buildup and regional tensions involving US forces near a conflict-sensitive zone.",
    "title": "US military aircraft buildup near Cuba raises tensions"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Eight Pakistani Sailors Reportedly Reach Karachi After Missile Attack"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Pezeshkian: Iran to Maintain 24/7 Missile Production"
+  },
+  {
+   "conf": 70,
+   "reason": "Naval movements in a sensitive geopolitical zone near Cuba.",
+   "title": "US warship spotted just 12 kilometres off Cuba"
   }
  ],
  "items": [
@@ -1360,6 +1375,62 @@
    "story": "local-fire-accident",
    "title": "Investigation underway into early morning barbershop fire on 33 Ave.",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "jindo-tanker-collision",
+   "title": "Oil Spilled in Tanker Collision off Jindo Found in Jeju Waters, Coast Guard Responds",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "aviation-accident-report",
+   "title": "Four killed in helicopter crash in eastern Nepal",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 60,
+   "story": "mexican-navy-smuggling-seizure",
+   "title": "Mexican Navy Seizes 1.2 Tons of Suspected Cocaine on Christmas Day Patrol, Worth About $16 Million",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "hms-glasgow-fire-flooding",
+   "title": "Investigation launched after Royal Navy warship HMS Glasgow took on water",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "hms-glasgow-fire-flooding",
+   "title": "Fire crews called to Royal Navy warship in Glasgow after 'flooding' incident",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 60,
+   "story": "hms-glasgow-fire-flooding",
+   "title": "Investigation launched into how warship HMS Glasgow took on water",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 60,
+   "story": "hms-glasgow-fire-flooding",
+   "title": "MoD launches investigation after HMS Glasgow takes on water at shipyard",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 60,
+   "story": "hms-glasgow-fire-flooding",
+   "title": "Investigation launched after HMS Glasgow warship began taking on water on the River Clyde",
+   "us": false
   }
  ],
  "morning_sent": true,

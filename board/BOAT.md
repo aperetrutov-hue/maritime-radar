@@ -1,4 +1,4 @@
-# News board — Sun 27 Dec 14:44 Vilnius
+# News board — Sun 27 Dec 15:14 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -6,9 +6,6 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **52** 📹 **HMS Glasgow flooding** — An investigation has been launched after the Royal Navy warship HMS Glasgow took on water while at a BAE Systems shipyard.
   - Angle: Royal Navy warship HMS Glasgow takes on water at shipyard · Show: shipyard footage · Next: Investigation findings
   - 5 outlets · first report 22 h ago · [news](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5EdEh5UTAya1JXWVdzUExvbTFOcDhjOE45YzRmRG54Ry1hVllhbk5lTFk2NGJtbWRwWWdqWExaOVRoQWl5MWc5dlBFekVjdG1GelFFRUJwMlpHeUE?oc=5)
-- **52** 📹 **Jindo ship collision oil spill** — A cargo ship collision off Jindo, South Korea, resulted in an estimated 422,000-liter oil spill.
-  - Angle: 422,000 Liters of Oil Spilled in South Korea Ship Collision · Show: oil spill aerials · Next: cleanup progress report
-  - 7 outlets · first report 34 h ago · [news](https://news.google.com/rss/articles/CBMihwFBVV95cUxPSEtIaFN4cGVyT21Qb0k0Y2FhaTFfOTkwZnFHcVR5WHdDVkYzeWszd0VmMkhQeVl3cE5xOHJWY1JQa3ZhR0YtejBMTW1WRGVmRXNUV0MwM2lyQUNJTGlkV0J3V1FOTjBkdmJtR1ZSdE0xZGJYakhFSTQ0czlmNU90QVB1UFFmRUE?oc=5)
 - **52** 📹 **Jindo vessel collision oil spill** — Two tankers collided off the coast of Jindo, South Korea, causing a significant oil spill.
   - Angle: Tankers collide off South Korea, massive oil spill underway · Show: oil spill aerials · Next: containment progress report
   - 5 outlets · first report 46 h ago · [news](https://news.google.com/rss/articles/CBMikgFBVV95cUxNZlFiVGdWT0dFN3BHWlY2QzR6dUtNWmpBVzA2N0lvQXlOZ0JzWUpYWnAwU3pWazdfQ1RZU1RJeTN6WmtKY2VBamhMOG5ySzBYSWRYelltOG1VOF9JbXY1REFZazJkSlJMVXRuZHhoVnkyUWRiY3JUY1NhRUx0UktWTnNETm5DLXBMUm5saXFNbVBMdw?oc=5)
@@ -26,16 +23,19 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 4 outlets · first report 44 h ago · [news](https://news.google.com/rss/articles/CBMizgFBVV95cUxNdEl0bi11bUFNYl9ITWl1MFYwM2R6U3l6MnJaNTI5Ql9fb05pVFhrX1k0MFdYOXdaMVVqeXNLR0FjVnhBN05JZkxIcU5zVU1HTFdFQ05kUUpjV0pRQk96M0tJSnZNb3lPN05SYTVQVVo5N2E2MUhrLUpvYUJEYkNFc2ZMdVZXLU42RkktZkYwUm02alVZZzRkWDZ4YnlHdWZPekFWY2xsbUJJZ0hxOUxaT2NqTW5qd0dSbm5aRnBNNWpnN3pDOWpHQjBNckdOUQ?oc=5)
 - **52** 📹 **Coron boat sinking** — All 22 people on board were rescued after a tourist boat sank off the coast of Coron, Philippines.
   - Angle: 22 Rescued After Tourist Boat Sinks Off Philippines · Show: rescue footage
-  - 7 outlets · first report 23 h ago · [news](https://news.google.com/rss/articles/CBMijwFBVV95cUxQaGxIdEw2ZHktUGVIQmJWbENZd2hYVmJ6Ny1wV0xaeldMYzNvRXBzdk16MXFYUy1IRUZvR1VzNUQ1OElUY0lrR29KRFhTV1F1LVQ1OGF1QklUT1J6UTBXcGdsU1NkaFNocGhyRWZBTFp0QnFGamM2NGdwTjB6WmhUbndaWWdQZjFueUppdF90bw?oc=5)
+  - 7 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMijwFBVV95cUxQaGxIdEw2ZHktUGVIQmJWbENZd2hYVmJ6Ny1wV0xaeldMYzNvRXBzdk16MXFYUy1IRUZvR1VzNUQ1OElUY0lrR29KRFhTV1F1LVQ1OGF1QklUT1J6UTBXcGdsU1NkaFNocGhyRWZBTFp0QnFGamM2NGdwTjB6WmhUbndaWWdQZjFueUppdF90bw?oc=5)
 - **49** 🇺🇸 **Winterport boat fire** — A man was found dead following a boat fire in Winterport on Christmas Day.
   - Angle: Man found dead after Christmas Day boat fire · Show: burnt boat photos
-  - 3 outlets · first report 13 h ago · [news](https://news.google.com/rss/articles/CBMiowFBVV95cUxPd25wQnFSNmFGcFNtaTdJbUNyNUZIWXJIXzFZMTZQcXpiZXBOSmRZejNYWnFXTHY4UnJERFFXejZCZmhVRW1xR2xJVXhrUUhvRDJNU2YxVERvZHI2SVB2Sk96anhlMFY5ek5JeTVoWG90TzlhOGw4VS1vM2FDX1lnRHpDZFFxdUxoTG9oemZNSkdscHprSV9KaWZCaW1nS3g5dk5J?oc=5)
+  - 3 outlets · first report 14 h ago · [news](https://news.google.com/rss/articles/CBMiowFBVV95cUxPd25wQnFSNmFGcFNtaTdJbUNyNUZIWXJIXzFZMTZQcXpiZXBOSmRZejNYWnFXTHY4UnJERFFXejZCZmhVRW1xR2xJVXhrUUhvRDJNU2YxVERvZHI2SVB2Sk96anhlMFY5ek5JeTVoWG90TzlhOGw4VS1vM2FDX1lnRHpDZFFxdUxoTG9oemZNSkdscHprSV9KaWZCaW1nS3g5dk5J?oc=5)
 - **49** 🇺🇸 **Winterport sailboat fire** — A man was found dead following a fire on a dry-docked sailboat in Winterport on Christmas night.
   - Angle: Man found dead after sailboat fire in Winterport · Show: fire aftermath
   - 2 outlets · first report 19 h ago · [news](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPeHI0YVNNZFIzTWRlWlJzdldlRGIxMlVuMmFVQmIzb0IwSVY2VUFPcFJ6Skd1emRVb3l2QnFvYU9Gb1ZWUkd2QVF1djA1ZHlmZ1RrVUhrZnNmZ3p4X2hfOUNIZ2M1YmxuV0huSlFIQUEyRjZSYjlTeFVBQU5zZElxNmpBVTRSQmxvMnQ5MjVtcEROMG8xWlJ0SlFDNGN3Um85NW1pV3J1cml5QQ?oc=5)
+- **48** 📹 **Jindo ship collision oil spill** — A cargo ship collision off Jindo, South Korea, resulted in an estimated 422,000-liter oil spill.
+  - Angle: 422,000 Liters of Oil Spilled in South Korea Ship Collision · Show: oil spill aerials · Next: cleanup progress report
+  - 7 outlets · first report 35 h ago · [news](https://news.google.com/rss/articles/CBMihwFBVV95cUxPSEtIaFN4cGVyT21Qb0k0Y2FhaTFfOTkwZnFHcVR5WHdDVkYzeWszd0VmMkhQeVl3cE5xOHJWY1JQa3ZhR0YtejBMTW1WRGVmRXNUV0MwM2lyQUNJTGlkV0J3V1FOTjBkdmJtR1ZSdE0xZGJYakhFSTQ0czlmNU90QVB1UFFmRUE?oc=5)
 - **48** 📹 **South Korea ship collision oil spill** — A ship collision off the coast of Jindo, South Korea, has resulted in an estimated 422,000-liter oil spill.
   - Angle: 422,000 Liters of Oil Spilled in Ship Collision Off South Korea · Show: oil spill aerials · Next: environmental impact report
-  - 7 outlets · first report 34 h ago · [news](https://news.google.com/rss/articles/CBMihwFBVV95cUxPSEtIaFN4cGVyT21Qb0k0Y2FhaTFfOTkwZnFHcVR5WHdDVkYzeWszd0VmMkhQeVl3cE5xOHJWY1JQa3ZhR0YtejBMTW1WRGVmRXNUV0MwM2lyQUNJTGlkV0J3V1FOTjBkdmJtR1ZSdE0xZGJYakhFSTQ0czlmNU90QVB1UFFmRUE?oc=5)
+  - 7 outlets · first report 35 h ago · [news](https://news.google.com/rss/articles/CBMihwFBVV95cUxPSEtIaFN4cGVyT21Qb0k0Y2FhaTFfOTkwZnFHcVR5WHdDVkYzeWszd0VmMkhQeVl3cE5xOHJWY1JQa3ZhR0YtejBMTW1WRGVmRXNUV0MwM2lyQUNJTGlkV0J3V1FOTjBkdmJtR1ZSdE0xZGJYakhFSTQ0czlmNU90QVB1UFFmRUE?oc=5)
 - **47** 🇺🇸 **Martha's Vineyard boat check drowning** — A Martha's Vineyard man who went to check on his boat during the Christmas Eve storm was pulled dead from a pond.
   - Angle: Martha's Vineyard Man Found Dead in Pond After Checking on Boat During Storm · Show: Pond search operations · Next: Medical examiner findings
   - 3 outlets · first report 44 h ago · [news](https://news.google.com/rss/articles/CBMizgFBVV95cUxNdEl0bi11bUFNYl9ITWl1MFYwM2R6U3l6MnJaNTI5Ql9fb05pVFhrX1k0MFdYOXdaMVVqeXNLR0FjVnhBN05JZkxIcU5zVU1HTFdFQ05kUUpjV0pRQk96M0tJSnZNb3lPN05SYTVQVVo5N2E2MUhrLUpvYUJEYkNFc2ZMdVZXLU42RkktZkYwUm02alVZZzRkWDZ4YnlHdWZPekFWY2xsbUJJZ0hxOUxaT2NqTW5qd0dSbm5aRnBNNWpnN3pDOWpHQjBNckdOUQ?oc=5)
@@ -56,7 +56,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 13 outlets · first report 44 h ago · [news](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9wcXVNajBwYlJjLXdxaEJLYkRfVkNuRjlrdS02WXNlWXZmeWtITlhXakdSWWd1QUJMOXdMWFVRTmMtZEhiaUpxaXJmb1drYXYwNV9yVGZ2QTFkQQ?oc=5)
 - **44** 📹 **Jindo tanker collision and oil spill** — A ship collision off the coast of Jindo, South Korea, resulted in a 422,000-liter oil spill.
   - Angle: 422,000 liters of oil spilled in South Korea tanker collision · Show: oil spill aerials · Next: cleanup progress report
-  - 16 outlets · first report 46 h ago · [news](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9wcXVNajBwYlJjLXdxaEJLYkRfVkNuRjlrdS02WXNlWXZmeWtITlhXakdSWWd1QUJMOXdMWFVRTmMtZEhiaUpxaXJmb1drYXYwNV9yVGZ2QTFkQQ?oc=5)
+  - 16 outlets · first report 47 h ago · [news](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9wcXVNajBwYlJjLXdxaEJLYkRfVkNuRjlrdS02WXNlWXZmeWtITlhXakdSWWd1QUJMOXdMWFVRTmMtZEhiaUpxaXJmb1drYXYwNV9yVGZ2QTFkQQ?oc=5)
 - **43** 🇺🇸 **Winterport boat fire** — A man was found dead after a dry-docked sailboat caught fire in Winterport, Maine, on Christmas Day.
   - Angle: Man found dead following Christmas Day boat fire in Maine · Show: photos of boat
   - 5 outlets · first report 19 h ago · [news](https://news.google.com/rss/articles/CBMiowFBVV95cUxPd25wQnFSNmFGcFNtaTdJbUNyNUZIWXJIXzFZMTZQcXpiZXBOSmRZejNYWnFXTHY4UnJERFFXejZCZmhVRW1xR2xJVXhrUUhvRDJNU2YxVERvZHI2SVB2Sk96anhlMFY5ek5JeTVoWG90TzlhOGw4VS1vM2FDX1lnRHpDZFFxdUxoTG9oemZNSkdscHprSV9KaWZCaW1nS3g5dk5J?oc=5)
@@ -71,7 +71,10 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 3 outlets · first report 44 h ago · [news](https://news.google.com/rss/articles/CBMizgFBVV95cUxNdEl0bi11bUFNYl9ITWl1MFYwM2R6U3l6MnJaNTI5Ql9fb05pVFhrX1k0MFdYOXdaMVVqeXNLR0FjVnhBN05JZkxIcU5zVU1HTFdFQ05kUUpjV0pRQk96M0tJSnZNb3lPN05SYTVQVVo5N2E2MUhrLUpvYUJEYkNFc2ZMdVZXLU42RkktZkYwUm02alVZZzRkWDZ4YnlHdWZPekFWY2xsbUJJZ0hxOUxaT2NqTW5qd0dSbm5aRnBNNWpnN3pDOWpHQjBNckdOUQ?oc=5)
 - **41** 📹 **South Korea ship collision** — A ship collision off Jindo, South Korea, resulted in a 422,000-liter oil spill.
   - Angle: Ship collision spills 422,000 liters of oil off South Korea · Show: oil spill aerials · Next: cleanup update
-  - 9 outlets · first report 34 h ago · [news](https://news.google.com/rss/articles/CBMihwFBVV95cUxPSEtIaFN4cGVyT21Qb0k0Y2FhaTFfOTkwZnFHcVR5WHdDVkYzeWszd0VmMkhQeVl3cE5xOHJWY1JQa3ZhR0YtejBMTW1WRGVmRXNUV0MwM2lyQUNJTGlkV0J3V1FOTjBkdmJtR1ZSdE0xZGJYakhFSTQ0czlmNU90QVB1UFFmRUE?oc=5)
+  - 9 outlets · first report 35 h ago · [news](https://news.google.com/rss/articles/CBMihwFBVV95cUxPSEtIaFN4cGVyT21Qb0k0Y2FhaTFfOTkwZnFHcVR5WHdDVkYzeWszd0VmMkhQeVl3cE5xOHJWY1JQa3ZhR0YtejBMTW1WRGVmRXNUV0MwM2lyQUNJTGlkV0J3V1FOTjBkdmJtR1ZSdE0xZGJYakhFSTQ0czlmNU90QVB1UFFmRUE?oc=5)
 - **41** **Water taxi capsizing** — A water taxi capsized between St. Kitts and Nevis, resulting in one confirmed fatality.
   - Angle: Water taxi capsizes between St. Kitts and Nevis, one dead · Show: rescue scene
-  - 2 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMilgFBVV95cUxOYWhSdi04UTE0UnF5WVdwWlF1NmdnUjZreFpuek5zOV82TzU1dzkwVEhTWHdjbGVjbFVQRHJsdnc4ZGEtdF9nNWt3Vk9aNGc4Sk9wQkF0WlBRXzFzdkM2d0g1VVBubnMySDhiUWwyUGs5OUdUaWtFaHY1ZW4zcXkxc2UxQmFyYlRIUFhqYmZZaV9tWHFnZWc?oc=5)
+  - 2 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMilgFBVV95cUxOYWhSdi04UTE0UnF5WVdwWlF1NmdnUjZreFpuek5zOV82TzU1dzkwVEhTWHdjbGVjbFVQRHJsdnc4ZGEtdF9nNWt3Vk9aNGc4Sk9wQkF0WlBRXzFzdkM2d0g1VVBubnMySDhiUWwyUGs5OUdUaWtFaHY1ZW4zcXkxc2UxQmFyYlRIUFhqYmZZaV9tWHFnZWc?oc=5)
+- **41** **Coron tourist boat sinking** — All 22 people on board, including five foreigners, were rescued after a tourist boat sank off the coast of Palawan, Philippines.
+  - Angle: 22 rescued after tourist boat sinks off Coron reef · Show: rescue photos
+  - 7 outlets · first report 9 h ago · [news](https://news.google.com/rss/articles/CBMijwFBVV95cUxQaGxIdEw2ZHktUGVIQmJWbENZd2hYVmJ6Ny1wV0xaeldMYzNvRXBzdk16MXFYUy1IRUZvR1VzNUQ1OElUY0lrR29KRFhTV1F1LVQ1OGF1QklUT1J6UTBXcGdsU1NkaFNocGhyRWZBTFp0QnFGamM2NGdwTjB6WmhUbndaWWdQZjFueUppdF90bw?oc=5)
