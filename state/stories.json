@@ -255,47 +255,6 @@
   "topic": "Agra-Lucknow expressway collision",
   "us": false
  },
- "alaska-cruise-tips-secrets": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -43,
-  "first_seen": "2026-12-19T16:57:30+00:00",
-  "headlines": [
-   "25 Cruise Ship Secrets And Tips I Wish I Knew Before Sailing Through Alaska For 12 Days",
-   "Costa Maya Cruise Port Tour: What to Do Without an Excursion"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-20T00:25:47+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE96Wk83MjJBT2F4b0Q3U1pxSzNZWW1LbWFtVnZwSDZRSlYxVGRqczBDOVBKMnZFWk40dGFiUXVvcmtMdw?oc=5",
-   "published": "2026-12-19T18:00:00+00:00",
-   "title": "Costa Maya Cruise Port Tour: What to Do Without an Excursion"
-  },
-  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVmdvR3pPRjhaVk9lRHJYNFZoSjhNZlUycHFfdGVUMEl1aktQWkJjWVlrTkxYYkFlZEFvWjQzOWpkRklubUF3cXh5NXhOSXZTcmM5S3g5WjYwVUhEYkF1SDFybXR1bEkzOUctNVJud010V080eGpqdndZbTFGZlRMNU4zRWtSWmxkWkZvcXpwRElWTGRWS2VPVVVOSjNfTnc?oc=5",
-  "names": [],
-  "one_line": "An article provides twenty-five cruise ship secrets and tips for sailing through Alaska for twelve days.",
-  "recent": [
-   {
-    "published": "2026-12-19T16:16:02+00:00",
-    "source": "BuzzFeed",
-    "trade": false
-   },
-   {
-    "published": "2026-12-19T18:00:00+00:00",
-    "source": "YouTube",
-    "trade": false
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "BuzzFeed",
-   "YouTube"
-  ],
-  "title": "25 Cruise Ship Secrets And Tips I Wish I Knew Before Sailing Through Alaska For 12 Days",
-  "topic": "Alaska cruise tips and secrets",
-  "us": true
- },
  "alaska-humpback-whale-spotting": {
   "alerted": null,
   "big_sent": false,
@@ -5561,40 +5520,34 @@
   "headlines": [
    "Moment giant wave smashes into cruise ship off Taiwan",
    "Cruise ship floods after giant wave smashes two windows",
-   "Terrifying moment huge waves crash against cruise windows as ship left flooded"
+   "Terrifying moment huge waves crash against cruise windows as ship left flooded",
+   "MSC Seascape Guests Get Onboard Credit After High Winds Cancel Two Ports"
   ],
   "hot": "cruise-ship-wave-strike",
-  "last_seen": "2026-12-24T22:37:30+00:00",
+  "last_seen": "2026-12-27T00:32:56+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ScktFdFgxdjZlcU1HZFJ5OUREQzF6ZEVZc0xtZ3dWU1pPZkhhY2JpT2F2MHBmaUl0MGlTN0puc19vM1dUSGlkVXdVdTM1azZDUmczY3duYnhodWI1XzljaDNxQURVekJBX01QcWRsNnRzV2tHV01GMldkV2lHYlU?oc=5",
-   "published": "2026-12-24T22:20:00+00:00",
-   "title": "Terrifying moment huge waves crash against cruise windows as ship left flooded"
+   "link": "https://www.cruisehive.com/msc-seascape-guests-get-onboard-credit-after-high-winds-cancel-two-ports/228962",
+   "published": "2026-12-27T00:23:46+00:00",
+   "title": "MSC Seascape Guests Get Onboard Credit After High Winds Cancel Two Ports"
   },
   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNeEZiMU9Qa2pjYjMzRWhRejJQb19qb0t2bWdrU3BjejRxN3ZEMEpCX0E1VjdLVWoxUklzUFB2Nl9aYXc1SFdaTDRidVJGT2RvcXZ0TWNZTERjNnVRX3FlM0g2a3BFdU1vVmY2Q0FhdnRqVUotNnNpejdZaXRtR0JrTTktVEVPdndvTGNsYUROWEZZRGJTand0cXNqMnhQdHN6dHVUakxFRmJmYWRianhBWENCUQ?oc=5",
-  "names": [],
+  "names": [
+   "MSC Seascape"
+  ],
   "one_line": "A cruise ship sustained damage and flooding after being struck by a rogue wave.",
   "recent": [
    {
-    "published": "2026-12-24T15:21:44+00:00",
-    "source": "Daily Mail",
-    "trade": false
-   },
-   {
-    "published": "2026-12-24T15:43:55+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   },
-   {
-    "published": "2026-12-24T22:20:00+00:00",
-    "source": "The Sun",
-    "trade": false
+    "published": "2026-12-27T00:23:46+00:00",
+    "source": "Cruise Hive",
+    "trade": true
    }
   ],
   "score": 95,
   "sources": [
    "Daily Mail",
    "NewsBreak: Local News & Alerts",
-   "The Sun"
+   "The Sun",
+   "Cruise Hive"
   ],
   "started": "2026-02-28T08:00:00+00:00",
   "title": "Cruise ship floods after giant wave smashes two windows",
