@@ -1,5 +1,5 @@
 {
- "ai_calls": 171,
+ "ai_calls": 172,
  "alerts": [],
  "blocked": [
   {
@@ -361,6 +361,11 @@
    "conf": 95,
    "reason": "Seizure of fuel linked to potential military blockade or sanctions against Cuba",
    "title": "Thousands of gallons of diesel to Cuba seized - as US builds up forces amid possible military action"
+  },
+  {
+   "conf": 85,
+   "reason": "The seizure involves fuel shipments to Cuba, which is linked to international sanctions and geopolitical blockades.",
+   "title": "Fuel Bound for Cuba Confiscated: Was the Dominican Republic's Seizure Legal?"
   }
  ],
  "items": [
@@ -1461,6 +1466,13 @@
    "score": 55,
    "story": "jindo-tanker-collision",
    "title": "Has Oil From Jindo Ship Collision Reached Jeju? Pollution Patches 30 Km From Jeju Port",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "charter-boat-sinking-vancouver",
+   "title": "Months after fatal charter boat sinking, vessel remains on ocean floor: RCMP",
    "us": false
   }
  ],

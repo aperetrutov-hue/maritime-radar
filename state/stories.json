@@ -3520,6 +3520,39 @@
   "topic": "Titanic survivor Dunkirk story",
   "us": true
  },
+ "charter-boat-sinking-vancouver": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-27T14:03:18+00:00",
+  "headlines": [
+   "Months after fatal charter boat sinking, vessel remains on ocean floor: RCMP"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-27T14:03:18+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOX0FlSmRUY2RJa3FmTThnQnJWdk9XQUpMOWRwbHdGMmFVQjRybWlkNmFqTVY0RzQ5eW1hMkpiaTZiSVJpTnducDdBT3ZXWExycDA4VmpsUXJpcEZpZVlfR1FJcjdzQ2R5THNQb0NiekVJczR6SE1QLW9MOEZlX29DR1hIV3VCaG4tb3Y2TWxzejlBR3JEbTJiNUkzYWpJeFI4R2lFMQ?oc=5",
+   "published": "2026-12-27T13:00:00+00:00",
+   "title": "Months after fatal charter boat sinking, vessel remains on ocean floor: RCMP"
+  },
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOX0FlSmRUY2RJa3FmTThnQnJWdk9XQUpMOWRwbHdGMmFVQjRybWlkNmFqTVY0RzQ5eW1hMkpiaTZiSVJpTnducDdBT3ZXWExycDA4VmpsUXJpcEZpZVlfR1FJcjdzQ2R5THNQb0NiekVJczR6SE1QLW9MOEZlX29DR1hIV3VCaG4tb3Y2TWxzejlBR3JEbTJiNUkzYWpJeFI4R2lFMQ?oc=5",
+  "names": [],
+  "one_line": "A charter boat that sank months ago remains on the ocean floor as authorities continue to address the wreckage.",
+  "recent": [
+   {
+    "published": "2026-12-27T13:00:00+00:00",
+    "source": "Vancouver Sun",
+    "trade": false
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "Vancouver Sun"
+  ],
+  "title": "Months after fatal charter boat sinking, vessel remains on ocean floor: RCMP",
+  "topic": "Charter boat sinking",
+  "us": false
+ },
  "cheeki-rafiki-keel-loss": {
   "alerted": null,
   "big_sent": false,
@@ -7931,34 +7964,6 @@
   "title": "Search underway for cruise passenger overboard off Hawke’s Bay",
   "topic": "Cruise passenger overboard Hawke's Bay",
   "us": false
- },
- "hazleton-camera-club-winners": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -62,
-  "first_seen": "2026-12-20T14:00:33+00:00",
-  "headlines": [
-   "Hazleton Camera Club names November competition winners"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-20T14:00:33+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbF9sUEZMZktRY1JfSTJSMmtGd0x0SnZGbm90ZG4zRjdxLWR5ZnNjc1R3WGtmdTdYQ01CMFZRMGFPYWNLLVFDWW8zOWNJUDVIVGd2LUdKUHZEMDhTMlkwZ2tmRkViYXFBakZEbmpUSXk0QzVYNUNxME1JMkYzNnlweUQ3N1c0SVFpUDFOODhHS3NIclNRVmQtUWtSSUpzTXRv?oc=5",
-   "published": "2026-12-20T01:30:05+00:00",
-   "title": "Hazleton Camera Club names November competition winners"
-  },
-  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbF9sUEZMZktRY1JfSTJSMmtGd0x0SnZGbm90ZG4zRjdxLWR5ZnNjc1R3WGtmdTdYQ01CMFZRMGFPYWNLLVFDWW8zOWNJUDVIVGd2LUdKUHZEMDhTMlkwZ2tmRkViYXFBakZEbmpUSXk0QzVYNUNxME1JMkYzNnlweUQ3N1c0SVFpUDFOODhHS3NIclNRVmQtUWtSSUpzTXRv?oc=5",
-  "names": [],
-  "one_line": "The Hazleton Camera Club announced the winners of its November competition.",
-  "recent": [],
-  "score": 0,
-  "sources": [
-   "The Standard-Speaker"
-  ],
-  "title": "Hazleton Camera Club names November competition winners",
-  "topic": "Hazleton Camera Club winners",
-  "us": true
  },
  "highway-120-milk-tanker-crash": {
   "alerted": null,
