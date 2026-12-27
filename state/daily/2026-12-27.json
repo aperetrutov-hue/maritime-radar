@@ -1,5 +1,5 @@
 {
- "ai_calls": 73,
+ "ai_calls": 74,
  "alerts": [],
  "blocked": [
   {
@@ -685,6 +685,20 @@
    "score": 45,
    "story": "pakistan-cargo-plane-crash",
    "title": "Wreckage of missing cargo plane found off Pakistan's coast",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "aviation-accident-report",
+   "title": "NTSB Final Report: Timothy G Tarris Early Bird Jenny",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "history-trivia-list",
+   "title": "Barrow-built submarine sank twice in 1912 after fatal collision",
    "us": false
   }
  ],
