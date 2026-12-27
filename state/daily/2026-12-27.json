@@ -1,5 +1,5 @@
 {
- "ai_calls": 231,
+ "ai_calls": 236,
  "alerts": [],
  "blocked": [
   {
@@ -1890,6 +1890,20 @@
    "story": "pune-tanker-collision",
    "title": "N2 Tanker Fire Extinguished Near Galleria Mall, Southbound Closed",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "coast-guard-missing-person-search",
+   "title": "Empty boat found near Mare Island prompts Coast Guard search",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "local-fire-accident",
+   "title": "Boat fire in Poulsbo leaves one man in the hospital",
+   "us": true
   }
  ],
  "morning_sent": true,
