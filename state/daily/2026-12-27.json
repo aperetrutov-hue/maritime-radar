@@ -1,5 +1,5 @@
 {
- "ai_calls": 199,
+ "ai_calls": 202,
  "alerts": [],
  "blocked": [
   {
@@ -1697,6 +1697,20 @@
    "story": "local-traffic-stop",
    "title": "Traffic stop and ID check on McKinney Avenue, Dallas TX",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "local-fire-accident",
+   "title": "Tin Shui Wai car yard blaze exposes 3,500L illegal fuel stash",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "pune-tanker-collision",
+   "title": "N2 closed after tanker fire near Galleria Mall",
+   "us": false
   }
  ],
  "morning_sent": true,
