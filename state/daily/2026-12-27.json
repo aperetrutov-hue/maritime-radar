@@ -1,5 +1,5 @@
 {
- "ai_calls": 57,
+ "ai_calls": 58,
  "alerts": [],
  "blocked": [
   {
@@ -514,6 +514,27 @@
    "score": 65,
    "story": "coron-ferry-fire",
    "title": "22 rescued after tourist boat sinks off Coron",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "bakauheni-ferry-grounding",
+   "title": "Bakauheni Ferry Aground for 7 Hours: All 666 Passengers Safe",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 40,
+   "story": "filipino-fisherman-search",
+   "title": "PCG seeks family of Filipino fisherman found near Indonesian waters",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "toronto-pedestrian-collision",
+   "title": "23-year-old Toronto man charged after allegedly striking pedestrian and fleeing scene",
    "us": false
   }
  ],
