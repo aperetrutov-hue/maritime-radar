@@ -1,4 +1,4 @@
-# News board — Sun 27 Dec 10:21 Vilnius
+# News board — Sun 27 Dec 10:51 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -35,10 +35,10 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 7 outlets · first report 44 h ago · [news](https://news.google.com/rss/articles/CBMijwFBVV95cUxNU3NCVUZacTNtWWpLU3FMd1RSM0Q4dVB1bTBuQnB2OWpjSFZxX0xuUncxanRGcVIyOE9LSnBDN01uWkhVNS14MGh3eG9iZlAtWFhfenNuZ01nNDRCam9yZHhrazFhMDVsQThOWmZOLU00MkVRTS1MenBheEtYRGRfWVFtZnpsdGlNRWRuaUlOVQ?oc=5)
 - **51** 🇺🇸 **Blackboard security incident** — Blackboard has taken its learning management system offline worldwide following a security incident.
   - Angle: Blackboard learning platform offline worldwide after security incident · Show: status page screenshot · Next: service restoration
-  - 4 outlets · first report 19 h ago · [news](https://news.google.com/rss/articles/CBMioAFBVV95cUxOTGRLVmlLQTZOeDlBSGVtdlRSVE9WWVBaeVRWSzAwVmdycE9qNXF1U2RSblJrM3JaLUpZWFNSdEQ3WnlzY005MWxnZ1haWktLUUpveWtGS3M4NkNhVHBoQVlIT1RjNXlVZVoybnJEZ0NOa3Uzb3lfS2JmNzl2MWhBVGJQalFhVU5sQ25HQWZCbkdZemVHMVpwWW9mNTBNT1R0?oc=5)
+  - 4 outlets · first report 20 h ago · [news](https://news.google.com/rss/articles/CBMioAFBVV95cUxOTGRLVmlLQTZOeDlBSGVtdlRSVE9WWVBaeVRWSzAwVmdycE9qNXF1U2RSblJrM3JaLUpZWFNSdEQ3WnlzY005MWxnZ1haWktLUUpveWtGS3M4NkNhVHBoQVlIT1RjNXlVZVoybnJEZ0NOa3Uzb3lfS2JmNzl2MWhBVGJQalFhVU5sQ25HQWZCbkdZemVHMVpwWW9mNTBNT1R0?oc=5)
 - **51** 🇺🇸 **coinbase-platform-bug-hack** — 
   - Angle: Coinbase Confirms Hackers Stole Corporate Cash via Platform Bug · Show: logo
-  - 5 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMimwFBVV95cUxQaGxDTEtMMldiSFlrQWxkTnNNelB5U2dxcG9WUTg1Y3RtQ05zTHJDd21mOXNCb2ZiSzYyVXI5bzlWMk9JSDFLWDVVQXNtQnlXV1pwVmp3VWJuSHdoc3hpUV9UcUtKVUZvYm5wWjk0cGNkX1Z2dGdLYzFIdzZMM2ZpQlg1QW50ZDZqcFZkdTlIQjZmajVJR0g3dVNvcw?oc=5)
+  - 5 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMimwFBVV95cUxQaGxDTEtMMldiSFlrQWxkTnNNelB5U2dxcG9WUTg1Y3RtQ05zTHJDd21mOXNCb2ZiSzYyVXI5bzlWMk9JSDFLWDVVQXNtQnlXV1pwVmp3VWJuSHdoc3hpUV9UcUtKVUZvYm5wWjk0cGNkX1Z2dGdLYzFIdzZMM2ZpQlg1QW50ZDZqcFZkdTlIQjZmajVJR0g3dVNvcw?oc=5)
 - **51** 🇺🇸 **Coinbase platform hack** — Coinbase confirmed a platform bug allowed attackers to steal a small amount of corporate cash.
   - Angle: Coinbase Hack: Attackers Exploit Bug to Steal Corporate Cash · Show: Coinbase logo · Next: security audit results
   - 3 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVnZHdWdlNEtmNlRFV1ZqdzRqcFRYS0FfajB5UGk0bjBTQkdOVTRqX0tOaXhleE1iVlJoaHJieDNUdlkxS19NU3YtVDNOYkg2MHFQQVJ5aU9nejhHZzlSQ3NtekdFQW1FLXZHTXdOYk4tZTlnWUdYSmtXV3VVSzUxRGRlZXdybG1OR1RmSTYxSXhRQURmYXVRbUVQSEQ5cEVfQTk1M01YbUF0UVV0NktvMW8tTnJndVNtTS1nQ0d6RXdld9IBxwFBVV95cUxQazRhdXk1MzRzMndlalBRcFpfUjNfR1lVNl9RRFctQV9mc1g3X3h6SjdrclZWekpiN0pOWTdvNlUyQTBIMm8zV052b2lITWRlLVZTeXUxRXplRUh6R2lxQ0R2b0dvRGtiQ2lLdHhaX240czBwWHBCOVdtTUJfazllWi1QaHJPQ1hSQWZldUxJdWZOTmFfZjRRbzZTeXZ5c2lXYXhqalU5NW95NWY0VEZEc2R5akFJUjlLY3BpeThwR3d5MUJ6LVV3?oc=5)
@@ -56,13 +56,16 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 10 outlets · first report 29 h ago · YT best: WESH 2 News 20K in 25.9h · [news](https://news.google.com/rss/articles/CBMiowFBVV95cUxNZFQwc3NNUE15ZWYyTktibkVrSkVzTVM2ak1QcWJRRExmWXZEWlRCR3hDZDlYRWlIV1hxNHpqNjBqa1FWMFlSQzhOVThKNF9IUEh0Y0VUejZHbTVGRWtIRGNNLUFMcElUYVB6ckstU2VuaHpUb1A5X2lnejNFZWJqdGRBS3JoUWhMOFZYR3BHV2J5QjJGM0x0QVhwQjdYbkJfSlRJ?oc=5)
 - **45** 🇺🇸 **Blackboard security incident** — Blackboard took its learning platform offline worldwide following a security incident.
   - Angle: Blackboard learning platform goes offline worldwide · Show: logo/statement · Next: Security breach details
-  - 4 outlets · first report 19 h ago · [news](https://news.google.com/rss/articles/CBMihgFBVV95cUxPUVVZNGEtUWY2dDlmYy1ranJaNVJxaUFZWl82ejlpOElxWEp0YkdvamQ0cVNrWE03cW94UU5PQnU0QlJvNHNhQVg3aklDS2d3TV9IbFhGbE9xdlU1dFpEUWF6alBob2lOZHo2ZW9Qa01lWThaR3dvdjZ2UmhzVjFQX19ZVXNwUQ?oc=5)
+  - 4 outlets · first report 20 h ago · [news](https://news.google.com/rss/articles/CBMihgFBVV95cUxPUVVZNGEtUWY2dDlmYy1ranJaNVJxaUFZWl82ejlpOElxWEp0YkdvamQ0cVNrWE03cW94UU5PQnU0QlJvNHNhQVg3aklDS2d3TV9IbFhGbE9xdlU1dFpEUWF6alBob2lOZHo2ZW9Qa01lWThaR3dvdjZ2UmhzVjFQX19ZVXNwUQ?oc=5)
 - **45** **Canadian bank cyberattack** — Canadian bank branches are reporting cash shortages following a major cyberattack.
   - Angle: Canadian Banks Hit By Massive Cyberattack: Cash Shortages Reported · Show: bank signage · Next: official bank statements on service restoration
-  - 2 outlets · first report 40 h ago · [news](https://news.google.com/rss/articles/CBMimwFBVV95cUxOdl85N2lvNVhnMUgtOWVqRGdkcFhWVWdJbWhfdHRMVS0yVnBIQ1gwd1RLQ085ME96QXFtd2tTMXdSR0NCTTRQQ2pPTEhPZmlqdkpUaDJmdVJPM19LUUhsaXRGTW5sZmlDdi1NMTBndTdmdVB2UXBPUzV3dm5JYVVhb1NseFh3Rnl0NXBJMERRdFlNclNzeFMzTERuQdIBoAFBVV95cUxQUUlzTFdOTUdlRUprWFd3UU5JSWd3WDNmb3dLRnZ3Q1hYYXNlRm5QNzl2WVhaaXZGTmNmakhCVG11LWUwZ044YThINXNCVlR2MTdsWW1GS2V6OUVPVTdENnl3S3VLUXRUTlhaVnJ0dndxcl93MW9pV3hhUzdDTjVJU295dzJoYjdmM2lrbHNHbEVtckJBTEdMbmxtTnFxVmpF?oc=5)
+  - 2 outlets · first report 41 h ago · [news](https://news.google.com/rss/articles/CBMimwFBVV95cUxOdl85N2lvNVhnMUgtOWVqRGdkcFhWVWdJbWhfdHRMVS0yVnBIQ1gwd1RLQ085ME96QXFtd2tTMXdSR0NCTTRQQ2pPTEhPZmlqdkpUaDJmdVJPM19LUUhsaXRGTW5sZmlDdi1NMTBndTdmdVB2UXBPUzV3dm5JYVVhb1NseFh3Rnl0NXBJMERRdFlNclNzeFMzTERuQdIBoAFBVV95cUxQUUlzTFdOTUdlRUprWFd3UU5JSWd3WDNmb3dLRnZ3Q1hYYXNlRm5QNzl2WVhaaXZGTmNmakhCVG11LWUwZ044YThINXNCVlR2MTdsWW1GS2V6OUVPVTdENnl3S3VLUXRUTlhaVnJ0dndxcl93MW9pV3hhUzdDTjVJU295dzJoYjdmM2lrbHNHbEVtckJBTEdMbmxtTnFxVmpF?oc=5)
 - **43** 🇺🇸 **apple-iphone-security-flaw** — 
   - Angle: Apple Issues Urgent Security Warning: iPhone Flaw Exploited · Show: security warning · Next: iOS security patch release
-  - 3 outlets · first report 43 h ago · [news](https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html)
-- **43** **Chinese payment firm hack** — Hackers using AI tools have targeted over 50 Chinese payment institutions, draining millions of yuan from corporate accounts.
-  - Angle: AI hackers target 50+ Chinese payment firms, stealing millions · Show: graphics
-  - 7 outlets · first report 16 h ago · [news](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQWVDdVBQV2FuMHFyVzAxYkpObWhFMWVPdHJfRHpyUGFwUlZzT0w5Q2pLeGxIWGtyQzBzSHdBUENhT0laNHNGU3pUcVhDY2huTG1FMnFpa2E3TWwxUjR6dl9CU0IzbzFuSE4wMEVhUzZDTnc5T0xwSjhnb2hxUUF5ODdWNjhNMUVhcmtzOXRXaTBFdFI3dUo4UlBkYkFWRjhjVHZUNmtHUGV3bjEwVHZ1T01INDNfVzRHRHdvUWdqYmlNWjg?oc=5)
+  - 3 outlets · first report 44 h ago · [news](https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html)
+- **43** **Chinese payment firm hack** — Over 50 Chinese payment firms have been hit by an AI-powered cyberattack, with one firm losing millions of yuan.
+  - Angle: AI-powered hack targets over 50 Chinese payment firms · Show: none · Next: cybersecurity report
+  - 10 outlets · first report 16 h ago · [news](https://news.google.com/rss/articles/CBMiugFBVV95cUxQMHpHQzA2YW5HblB1Ui10N3o1OWZXMlNpc3FzMjVMcFg3eTJ2ajBQWXh0bkx6cS1uVGk0S00wdHVydF9iaDhqODdZend3QW1SUmYxcGlPNy00TWRBRFdjX1dPRkg5WnNvQlYwRlE5cXVoandzdjB3Y1NaaUtFM3laYXdOYnRpeFl4R0FLU1VHc1BObDhrR3VkdVhLSHM1QjlFeVNsWDhUZHN2WjYyeWNpaDZ4bkk1RWt2Smc?oc=5)
+- **43** **Global bank data breaches** — Data breaches at Yonsei University and Japan Post Bank have exposed sensitive bank account information for thousands of individuals.
+  - Angle: Multiple international data breaches expose bank account details for thousands · Show: none · Next: security investigation results
+  - 20 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMidkFVX3lxTE13c0ZOUmpTSDU0NkRPWU5LdEsyc2RfY3g3bnNmdkFzRVhXc1ZCZ2FzNWloWFhfMVZTQktTTU83aTVNSElrbmZuZWlJUU14cGZwakNUU0N3M0xNT1VqQWd6WV93a0hrVjhicVJsRngwbzc4NWNURlE?oc=5)
