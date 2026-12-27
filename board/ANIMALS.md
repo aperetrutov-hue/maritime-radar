@@ -1,4 +1,4 @@
-# News board — Sun 27 Dec 15:14 Vilnius
+# News board — Sun 27 Dec 15:43 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -8,7 +8,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 4 outlets · first report 35 h ago · [news](https://news.google.com/rss/articles/CBMipwFBVV95cUxNWTdlVDhWaEtfclpYcXY2TDJJc2l0U1EtLXNUTWgtMS1udEdlQmVRb0dFOG1Zbml4T0YxcGVlQnhneWY1d2RYT0c1cWVoelhFaUFJaUpWVDk2R0FUSlYxdF9WM3pMWnR3WUlrcl9DbzVKb2QyWDctUE5LZnBNZVVZaDF4Rm9fY2RWR0ZHY1N4TnRsWWxtTVFEU1pqX3V6X001YVhlVS1waw?oc=5)
 - **56** 🇺🇸 🎥 **White humpback whale sighting** — A rare white humpback whale was spotted off the Kona Coast in Hawaii on Christmas Eve.
   - Angle: Rare white humpback whale spotted off Hawaii · Show: whale footage
-  - 4 outlets · first report 32 h ago · [news](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOb0hXRVFiRWZRMG9RbktCZURLLUVUc2ZSTEpaYmx3aVBZdXE1VXlaOExXYlJLOU9KU05YaGVwa0pLVVFneUZlTDNZUU01NGNmM2Robnhzd0xhTXYtYkplUW1JUVVnVnVuVk1saHJPTXUxNlN3Tkc4YzBnaWdUZzFDXzRIVUJQTVlyV3A40gGQAUFVX3lxTFBQYWJoUDY5SnF2OW5Pd2U2czVYY3VpMkg2Y3VqOHhmZUF5TkhDeG1OVVBnM05tVWFFSTFBYTZlZWY3UU0yTy1LNnRnMkxqRkZYS0l2Zm5uUHlBNjNyTWZ0VW5NWExCWm9kc2QzUU9oQUZSUFpfSC1BcC1tSkZ1OG56VkY4ckRPRE0tWFU0VnowYg?oc=5)
+  - 4 outlets · first report 33 h ago · [news](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOb0hXRVFiRWZRMG9RbktCZURLLUVUc2ZSTEpaYmx3aVBZdXE1VXlaOExXYlJLOU9KU05YaGVwa0pLVVFneUZlTDNZUU01NGNmM2Robnhzd0xhTXYtYkplUW1JUVVnVnVuVk1saHJPTXUxNlN3Tkc4YzBnaWdUZzFDXzRIVUJQTVlyV3A40gGQAUFVX3lxTFBQYWJoUDY5SnF2OW5Pd2U2czVYY3VpMkg2Y3VqOHhmZUF5TkhDeG1OVVBnM05tVWFFSTFBYTZlZWY3UU0yTy1LNnRnMkxqRkZYS0l2Zm5uUHlBNjNyTWZ0VW5NWExCWm9kc2QzUU9oQUZSUFpfSC1BcC1tSkZ1OG56VkY4ckRPRE0tWFU0VnowYg?oc=5)
 - **51** 🎥 **Kerala elephant attack** — A 51-year-old man was trampled to death by a wild elephant in Thrissur, Kerala.
   - Angle: Tribal man killed in wild elephant attack in Kerala · Show: photos
   - 7 outlets · first report 46 h ago · [news](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOMmNxWmhKaGJtYjkxeWtkOF9KcU5EV3RNZVc2by1Jc2twdEJvTjZtTVUySnZqNkRzLXVhV0c1ODNsQWFMZndaQU5sbmN3b3o0UzNkbERvVzk4MlFUQUpIMXVrODM3UXoyZ3o4Ty1nOTlJdks1RlhKSDlKdmIzaGlWbXlCMmFEdE52SGZEQXFYMzNvMW5VSmwyWlJVUzctcjV2dXFqbmM5RnBfTFpIaDNsdDhPTkdxdy1NVllDTF9yaDBYWVkybVRibUs1N1JCVzh2d2JwMlduLUVLNXhDa3hWRWwtWVNVUdIB6wFBVV95cUxQZHZpc2pUV1dQY29Fa0o3Qzd5UXNTRFM2bGZKaTNkR2VXanN1TXJFRTlKU2Z3RHdGaF9QQjV1M1hweUtHLXdNOVc2SHpIM0tZMUFtR1pYSXpuQ0dJbV83OVdhTnJTTXRGV3VJSVpzQkwydWltTWMwVHB4NXFfWFdSZkJiQ2Y0SWJteUVyb0g4dlAzSHNnQ19XN1RQSlJQYm9jeHkzZkUxRmNrSU9ESmk2T1NHNHA3VG1iWC1JZ25NSXdfM3k1MncteEtWYWFoN3ZWZjkzTWJrR1VvOFFUZi1uU0s0MHpHeE1ocC1N?oc=5)
@@ -29,7 +29,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 6 outlets · first report 35 h ago · [news](https://news.google.com/rss/articles/CBMipwFBVV95cUxNWTdlVDhWaEtfclpYcXY2TDJJc2l0U1EtLXNUTWgtMS1udEdlQmVRb0dFOG1Zbml4T0YxcGVlQnhneWY1d2RYT0c1cWVoelhFaUFJaUpWVDk2R0FUSlYxdF9WM3pMWnR3WUlrcl9DbzVKb2QyWDctUE5LZnBNZVVZaDF4Rm9fY2RWR0ZHY1N4TnRsWWxtTVFEU1pqX3V6X001YVhlVS1waw?oc=5)
 - **45** 📹 **Train hits elephant herd** — An elephant was killed and a train partially derailed after hitting a herd in Jharkhand, India.
   - Angle: Train hits elephant herd in Jharkhand · Show: derailed train photos
-  - 4 outlets · first report 6 h ago · [news](https://news.google.com/rss/articles/CBMirwFBVV95cUxObjZrQktNMXBxOVZ4Z3IzZjljMk9DdXVOcVZNbF8zTXNlRTZUTUg3ZVl4a19vVU92UE8xSFVpOE1aanlIYUctNG54Wk9TWUFVZ2ZuNGlNVUd2WjU2Z2Y1UGZqTDN0VmRkaU5lUUUtSzJJVkltV2llaFp3Qzh1RG9yYy1pb1ZESURWY1VudG9UN0hlZlEyR1IwQ1Bia0xaVnk3dENUakkzc3FVcEJaR1lN?oc=5)
+  - 4 outlets · first report 7 h ago · [news](https://news.google.com/rss/articles/CBMirwFBVV95cUxObjZrQktNMXBxOVZ4Z3IzZjljMk9DdXVOcVZNbF8zTXNlRTZUTUg3ZVl4a19vVU92UE8xSFVpOE1aanlIYUctNG54Wk9TWUFVZ2ZuNGlNVUd2WjU2Z2Y1UGZqTDN0VmRkaU5lUUUtSzJJVkltV2llaFp3Qzh1RG9yYy1pb1ZESURWY1VudG9UN0hlZlEyR1IwQ1Bia0xaVnk3dENUakkzc3FVcEJaR1lN?oc=5)
 - **40** **Lahad Datu crocodile attack** — The body of a 45-year-old fisherman was recovered three days after he was attacked by a crocodile in Lahad Datu.
   - Angle: Fisherman killed in crocodile attack · Show: recovery site photos
-  - 3 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMinwFBVV95cUxNb2N1eUpwX0U2NTdiTHJkZHZkU0hiX1ZqcDVGb05DbjA5ZGNkSlo5bFd3OE9ELU5PcmVkQi1PUl9XTlkyYU1STzg4T0Nhcml0UG9pZHdUakttMzI5dDhNeWdnZmQxZ2ctR0tFVzUxWnhaemI0U1V4NG5zOGZjd2RZQlZBc2pZd0xBck9tcDlJOFFENHQ3YjRCVlhmV0RoUTQ?oc=5)
+  - 3 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMinwFBVV95cUxNb2N1eUpwX0U2NTdiTHJkZHZkU0hiX1ZqcDVGb05DbjA5ZGNkSlo5bFd3OE9ELU5PcmVkQi1PUl9XTlkyYU1STzg4T0Nhcml0UG9pZHdUakttMzI5dDhNeWdnZmQxZ2ctR0tFVzUxWnhaemI0U1V4NG5zOGZjd2RZQlZBc2pZd0xBck9tcDlJOFFENHQ3YjRCVlhmV0RoUTQ?oc=5)
