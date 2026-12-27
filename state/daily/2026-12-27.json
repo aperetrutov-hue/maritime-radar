@@ -1,5 +1,5 @@
 {
- "ai_calls": 97,
+ "ai_calls": 98,
  "alerts": [],
  "blocked": [
   {
@@ -860,6 +860,41 @@
    "story": "hms-glasgow-fire-flooding",
    "title": "HMS Glasgow Taking on Water at Scotstoun Shipyard",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "nigeria-stampede-aid",
+   "title": "40 dead in two stampedes over gifts and charitable aid in Nigeria",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "toronto-ferry-terminal-incident",
+   "title": "Is the Toronto Island ferry running today? What to check after Saturday's mayday",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "rehoboth-bridge-collapse",
+   "title": "Bridge in Rehoboth partially collapses",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "mexican-navy-smuggling-seizure",
+   "title": "Navy seizes P102.8m worth of smuggled goods in Dec.",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "i-95-crash",
+   "title": "CHP releases information on what led to fatal Christmas Day crash in Hughson",
+   "us": true
   }
  ],
  "morning_sent": true,
