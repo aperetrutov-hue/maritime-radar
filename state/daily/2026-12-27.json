@@ -1,5 +1,5 @@
 {
- "ai_calls": 202,
+ "ai_calls": 203,
  "alerts": [],
  "blocked": [
   {
@@ -1710,6 +1710,27 @@
    "score": 25,
    "story": "pune-tanker-collision",
    "title": "N2 closed after tanker fire near Galleria Mall",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "lampedusa-migrant-shipwreck-dec-2026",
+   "title": "3 dead as migrant boat sinks off Crete: Greek coast guard",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "philippines-boat-rescue-dec-2026",
+   "title": "SDRF Rescues Around 40 Tourists Stranded on Houseboats in Nigeen Lake",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "shipping-logistics-explainer",
+   "title": "Russia Struggles To Restore Heating And Water In Key Arctic Port",
    "us": false
   }
  ],
