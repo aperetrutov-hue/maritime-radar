@@ -1,14 +1,14 @@
-# News board — Sun 27 Dec 14:15 Vilnius
+# News board — Sun 27 Dec 14:44 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## SURVIVAL
 - **66** 🇺🇸 🎥 **Ochlockonee River flood car rescue** — Two people were rescued after their car ignored road barricades and was swept away by Ochlockonee River floodwaters.
   - Angle: Two rescued after vehicle swept away by Ochlockonee River floodwaters · Show: swift water rescue
-  - 2 outlets · first report 20 h ago · [news](https://news.google.com/rss/articles/CBMidEFVX3lxTFBLbWtYNTlGenE4LXJ3LUhiOVlTN01lUXlRTlh4UFhHQ2pZWk1Xa2ZfZkJfdFAtXzFPVjd2MGFLazRaTzdzdXBrbUtKaWRrNU9RZVNlUEdyU3N6cUlGODZzTWdCNnk4SHowMFZyVzFuYl81NFk1?oc=5)
+  - 2 outlets · first report 21 h ago · [news](https://news.google.com/rss/articles/CBMidEFVX3lxTFBLbWtYNTlGenE4LXJ3LUhiOVlTN01lUXlRTlh4UFhHQ2pZWk1Xa2ZfZkJfdFAtXzFPVjd2MGFLazRaTzdzdXBrbUtKaWRrNU9RZVNlUEdyU3N6cUlGODZzTWdCNnk4SHowMFZyVzFuYl81NFk1?oc=5)
 - **64** 🇺🇸 📹 **Missing child found alive** — A 3-year-old child missing for two days was found alive by a police dog in a Christmas rescue.
   - Angle: Christmas miracle: Police dog finds missing 3-year-old alive · Show: police dog rescue
-  - 3 outlets · first report 43 h ago · [news](https://news.google.com/rss/articles/CBMimwFBVV95cUxNTDF5M2pXS1M0RHJsc0NjRlN6c19SSUN5WVVkdVlHZWlmcnJ1UTZVM0QwRzllZjYzbHBOX0tEaHhNa1dBNWtNNTc2Sk8yOXRKT2FWUFZ4SDFKOVdMWERiTlBGOHM3RG9weXczSklqTjZwU0ZGODdxWDZtY2EyMnBOWjFwM3FGSzJXQW9DZVRKNnN1Y09SOEMwYl9TZw?oc=5)
+  - 3 outlets · first report 44 h ago · [news](https://news.google.com/rss/articles/CBMimwFBVV95cUxNTDF5M2pXS1M0RHJsc0NjRlN6c19SSUN5WVVkdVlHZWlmcnJ1UTZVM0QwRzllZjYzbHBOX0tEaHhNa1dBNWtNNTc2Sk8yOXRKT2FWUFZ4SDFKOVdMWERiTlBGOHM3RG9weXczSklqTjZwU0ZGODdxWDZtY2EyMnBOWjFwM3FGSzJXQW9DZVRKNnN1Y09SOEMwYl9TZw?oc=5)
 - **64** 🇺🇸 📹 **Missing toddler found alive** — A missing three-year-old girl was found alive on Christmas Eve after spending two nights in the rain.
   - Angle: Missing 3-Year-Old Found Alive After 2 Nights in the Bush · Show: photos
   - 7 outlets · first report 44 h ago · [news](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZzRUUV9LNDBGVXZrYVA3M204RURRRFlzZXkzTDUwY3VPM096bFVyT3IyOGl6WjI3XzJ4SUVIckhVVWxWZk5FWldweFAxTFd4TGhKMzRzS2FLZ0xCbnBzOWdpYjFjZDJSOXlYaFdmRGVLNGZWSWhKbW90SzdQMGFNdDVHRnhPeXlJSzVrbnJOa1pWbDJINkwyWmhndzNSM2FmU3kxUFRpb2tkOVJUZTB2Z1dSanh1NHJ0ZUVMVVBiS3A?oc=5)

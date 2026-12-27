@@ -1,5 +1,5 @@
 {
- "ai_calls": 155,
+ "ai_calls": 160,
  "alerts": [],
  "blocked": [
   {
@@ -326,6 +326,11 @@
    "conf": 90,
    "reason": "US military deployment and potential conflict with Cuba",
    "title": "Donald Trump Weighs Military Options Against Cuba As US Deploys Warship & Aerial Refuelling Tankers Amid"
+  },
+  {
+   "conf": 85,
+   "reason": "Military mobilization near a geopolitical flashpoint",
+   "title": "US moves 22 tanker planes to Florida close to Cuba"
   }
  ],
  "items": [
@@ -1315,6 +1320,13 @@
    "story": "cruise-news-roundup-dec-2026",
    "title": "Costa Pacifica Resumes Service After Drydock Enhancements",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "china-coast-guard-rescue",
+   "title": "Remember the four Malaysians rescued by China Coast Guard? Their yacht allegedly carried 230kg of cocaine",
+   "us": false
   }
  ],
  "morning_sent": true,
@@ -1322,7 +1334,8 @@
   "malibu-pch-landslide",
   "australia-cyclone-deaths",
   "3m-plant-explosion-arkansas",
-  "peru-puno-landslide-disaster"
+  "peru-puno-landslide-disaster",
+  "nepal-helicopter-crash"
  ],
  "yt_searches": 0
 }
