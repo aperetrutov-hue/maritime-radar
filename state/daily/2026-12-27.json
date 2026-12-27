@@ -1,5 +1,5 @@
 {
- "ai_calls": 208,
+ "ai_calls": 209,
  "alerts": [],
  "blocked": [
   {
@@ -1753,6 +1753,20 @@
    "story": "shipping-logistics-explainer",
    "title": "How Many Trucks One Great Lakes Freighter Replaces",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "pune-tanker-collision",
+   "title": "Pune Engineering Student Dies in Tanker Collision in Pimpri-Chinchwad",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "highway-accident",
+   "title": "Fuel Tanker Catches Fire On N2 Near Galleria Mall, Highway Closed",
+   "us": false
   }
  ],
  "morning_sent": true,
