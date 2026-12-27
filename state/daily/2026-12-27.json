@@ -1,5 +1,5 @@
 {
- "ai_calls": 45,
+ "ai_calls": 46,
  "alerts": [],
  "blocked": [
   {
@@ -91,6 +91,41 @@
    "conf": 95,
    "reason": "US naval presence near Cuba amid potential military conflict threats",
    "title": "US Warship Appears Off Cuba as Trump Threatens Military Action"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "US Navy Warship Spotted Off Cuba As Fears Of Military Strike Mounts"
+  },
+  {
+   "conf": 80,
+   "reason": "Sanctions enforcement/blockade-related seizure",
+   "title": "Dominican Republic seizes 70,000 gallons of diesel from ship headed to Cuba"
+  },
+  {
+   "conf": 90,
+   "reason": "Naval posturing in a potential conflict zone",
+   "title": "U.S. Navy warship spotted off Cuba as fears of a strike grow"
+  },
+  {
+   "conf": 90,
+   "reason": "Naval posturing in a potential conflict zone",
+   "title": "Cubans spot US Navy warship off coast over Christmas"
+  },
+  {
+   "conf": 90,
+   "reason": "Naval posturing in a potential conflict zone",
+   "title": "US warship Hershel “Woody” Williams spotted off Cuba amid fears of military action"
+  },
+  {
+   "conf": 90,
+   "reason": "Naval posturing in a potential conflict zone",
+   "title": "US Warship Near Cuba: 5 Things You Need To Know About Rising Tensions"
+  },
+  {
+   "conf": 90,
+   "reason": "Naval posturing in a potential conflict zone",
+   "title": "US warship spotted off Cuban coast as tensions rise"
   }
  ],
  "items": [
@@ -253,6 +288,111 @@
    "score": 0,
    "story": "none",
    "title": "Pune police arrest man after woman alleges pressure to marry and convert",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "none",
+   "title": "3 children are among 4 killed in a stabbing at an apartment in Florida, World News",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "hms-glasgow-fire-flooding",
+   "title": "Fire crews called after Royal Navy warship HMS Glasgow takes on water",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 70,
+   "story": "hms-glasgow-fire-flooding",
+   "title": "HMS Glasgow flooding puts a delayed Type 26 frigate programme back in the spotlight",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 65,
+   "story": "hms-glasgow-fire-flooding",
+   "title": "When will HMS Glasgow enter service? The flooded frigate is due in 2028, after delays",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "hms-glasgow-fire-flooding",
+   "title": "HMS Glasgow suffers Boxing Day flooding incident",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 60,
+   "story": "hms-glasgow-fire-flooding",
+   "title": "HMS Glasgow: what we know about the water ingress on the new frigate",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "hms-glasgow-fire-flooding",
+   "title": "Fire crews called after HMS Glasgow takes on water at Scotstoun shipyard",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 80,
+   "story": "hms-glasgow-fire-flooding",
+   "title": "Investigation underway after warship floods on Clyde",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "hms-glasgow-fire-flooding",
+   "title": "HMS Glasgow Takes on Water at Scotstoun Shipyard",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 80,
+   "story": "hms-glasgow-fire-flooding",
+   "title": "British frigate takes on ‘some water’ at Glasgow shipyard",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 70,
+   "story": "hms-glasgow-fire-flooding",
+   "title": "What happened to HMS Glasgow? The new frigate took on water overnight at the Scotstoun shipyard",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 80,
+   "story": "hms-glasgow-fire-flooding",
+   "title": "Firefighters attend shipyard after warship takes on water",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "hms-glasgow-fire-flooding",
+   "title": "HMS Glasgow 'taking in water' as fire crews respond to BAE Systems shipyard",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "hms-glasgow-fire-flooding",
+   "title": "HMS Glasgow taking on water at Scotstoun shipyard as firefighters called in",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "hms-glasgow-fire-flooding",
+   "title": "Fire Crews Called After HMS Glasgow Takes On Water at Shipyard",
    "us": false
   }
  ],

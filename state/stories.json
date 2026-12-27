@@ -8347,20 +8347,25 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-27T00:42:48+00:00",
-  "brk_score": 75,
+  "brk_at": "2026-12-27T02:30:27+00:00",
+  "brk_score": 85,
   "first_seen": "2026-12-27T00:42:48+00:00",
   "headlines": [
-   "HMS Glasgow 'takes in water' as fire crews scramble to warship"
+   "British frigate takes on ‘some water’ at Glasgow shipyard",
+   "What happened to HMS Glasgow? The new frigate took on water overnight at the Scotstoun shipyard",
+   "Firefighters attend shipyard after warship takes on water",
+   "HMS Glasgow 'taking in water' as fire crews respond to BAE Systems shipyard",
+   "HMS Glasgow taking on water at Scotstoun shipyard as firefighters called in",
+   "Fire Crews Called After HMS Glasgow Takes On Water at Shipyard"
   ],
-  "hot": null,
-  "last_seen": "2026-12-27T00:42:48+00:00",
+  "hot": "hms-glasgow-fire-flooding",
+  "last_seen": "2026-12-27T02:30:27+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBsdVR2OVU0RTd6MEpkMUh6QTBnOEY5YU5uZDdveGhkdGlZb1hZUVJ2Mlp2ZElXeEJFS2xUbkpDVExYZ0QtMEJMQ3g3MnRuR3ZZcnBkRkgwemJZT2Y5RFlsUVZLS3Qxcm11bDRYZ2oxNFQzOVV5SWd4LU81bV8?oc=5",
-   "published": "2026-12-26T18:44:05+00:00",
-   "title": "HMS Glasgow 'takes in water' as fire crews scramble to warship"
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOR0JXWjdDeXlad0lQZ0E2NGNsVXg2cGY3RXVNbzljWTdLTGtFTGx6RFMxckRYWUphLWdwaHNMTHRSWUd5clNXT2xRQmRkSm8tblRnYmZsNzFuQVJpVDZWajZBamxxYTVLd2czTkJaN2wzaGgyblpJN19sOE5EYndTdXgzZmIzMzNFN3g0N1ctTF9XYlZNWkVMTmpNak5kZzF2NUQ5ZnItdXVwTG9N?oc=5",
+   "published": "2026-12-27T00:19:06+00:00",
+   "title": "HMS Glasgow flooding puts a delayed Type 26 frigate programme back in the spotlight"
   },
-  "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBsdVR2OVU0RTd6MEpkMUh6QTBnOEY5YU5uZDdveGhkdGlZb1hZUVJ2Mlp2ZElXeEJFS2xUbkpDVExYZ0QtMEJMQ3g3MnRuR3ZZcnBkRkgwemJZT2Y5RFlsUVZLS3Qxcm11bDRYZ2oxNFQzOVV5SWd4LU81bV8?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5EdEh5UTAya1JXWVdzUExvbTFOcDhjOE45YzRmRG54Ry1hVllhbk5lTFk2NGJtbWRwWWdqWExaOVRoQWl5MWc5dlBFekVjdG1GelFFRUJwMlpHeUE?oc=5",
   "names": [
    "HMS Glasgow"
   ],
@@ -8370,13 +8375,119 @@
     "published": "2026-12-26T18:44:05+00:00",
     "source": "AOL.com",
     "trade": false
+   },
+   {
+    "published": "2026-12-26T16:57:16+00:00",
+    "source": "BBC",
+    "trade": false
+   },
+   {
+    "published": "2026-12-26T17:20:10+00:00",
+    "source": "AOL.co.uk",
+    "trade": false
+   },
+   {
+    "published": "2026-12-27T00:19:06+00:00",
+    "source": "Around Prague",
+    "trade": false
+   },
+   {
+    "published": "2026-12-26T23:45:35+00:00",
+    "source": "Nacionale",
+    "trade": false
+   },
+   {
+    "published": "2026-12-26T16:45:29+00:00",
+    "source": "Navy Lookout",
+    "trade": false
+   },
+   {
+    "published": "2026-12-26T16:34:57+00:00",
+    "source": "Around Prague",
+    "trade": false
+   },
+   {
+    "published": "2026-12-26T15:45:27+00:00",
+    "source": "The Herald",
+    "trade": false
+   },
+   {
+    "published": "2026-12-26T16:32:00+00:00",
+    "source": "The Scotsman",
+    "trade": false
+   },
+   {
+    "published": "2026-12-26T17:45:00+00:00",
+    "source": "cwibc.co.id",
+    "trade": false
+   },
+   {
+    "published": "2026-12-26T23:02:00+00:00",
+    "source": "www.suaralandak.co.id",
+    "trade": false
+   },
+   {
+    "published": "2026-12-26T17:51:00+00:00",
+    "source": "BeritaJejaring.co.id",
+    "trade": false
+   },
+   {
+    "published": "2026-12-26T17:52:00+00:00",
+    "source": "Demokratis.co.id",
+    "trade": false
+   },
+   {
+    "published": "2026-12-26T18:05:03+00:00",
+    "source": "UK Defence Journal",
+    "trade": false
+   },
+   {
+    "published": "2026-12-26T18:21:16+00:00",
+    "source": "Nacionale",
+    "trade": false
+   },
+   {
+    "published": "2026-12-26T17:51:48+00:00",
+    "source": "Romford Recorder",
+    "trade": false
+   },
+   {
+    "published": "2026-12-26T16:30:00+00:00",
+    "source": "Glasgow Live",
+    "trade": false
+   },
+   {
+    "published": "2026-12-27T00:07:00+00:00",
+    "source": "UKNIP",
+    "trade": false
+   },
+   {
+    "published": "2026-12-26T17:12:41+00:00",
+    "source": "Dosya Haber",
+    "trade": false
    }
   ],
-  "score": 75,
+  "score": 85,
   "sources": [
-   "AOL.com"
+   "AOL.com",
+   "BBC",
+   "AOL.co.uk",
+   "Around Prague",
+   "Nacionale",
+   "Navy Lookout",
+   "The Herald",
+   "The Scotsman",
+   "cwibc.co.id",
+   "www.suaralandak.co.id",
+   "BeritaJejaring.co.id",
+   "Demokratis.co.id",
+   "UK Defence Journal",
+   "Romford Recorder",
+   "Glasgow Live",
+   "UKNIP",
+   "Dosya Haber"
   ],
-  "title": "HMS Glasgow 'takes in water' as fire crews scramble to warship",
+  "title": "Fire crews called after Royal Navy warship HMS Glasgow takes on water",
   "topic": "HMS Glasgow fire incident",
   "us": true
  },
@@ -14016,24 +14127,24 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-26T10:11:29+00:00",
+  "brk_at": "2026-12-27T02:30:27+00:00",
   "brk_score": 30,
   "eff": 35,
   "first_seen": "2026-12-25T18:08:07+00:00",
   "headlines": [
-   "Tribeca Loyal takes line honours lead",
    "The Sky Today on Saturday, December 26: Titan skims north of Saturn",
    "Largest-draft vessel in Karachi Port's history berths at South Asia Pakistan Terminal",
    "Nine cargo ships made of concrete, each 366 feet long and built because the country was running short of steel, were sunk nose to tail off a Virginia beach to shelter a ferry pier, and they are still breaking the waves decades after the last ferry left",
    "IMD expects Pune afternoons to turn partly cloudy as temperatures reach 32°C",
-   "Pune police arrest man after woman alleges pressure to marry and convert"
+   "Pune police arrest man after woman alleges pressure to marry and convert",
+   "3 children are among 4 killed in a stabbing at an apartment in Florida, World News"
   ],
   "hot": null,
-  "last_seen": "2026-12-27T02:20:40+00:00",
+  "last_seen": "2026-12-27T02:30:27+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNUd1MVA4R1VNbFlWdGk0dTRRRUx1dzJQN1ZWdUwxT2wyWmloMTFzNjRLa2VoMm1JSENSOTc3RnlZaVhNVnRhcGZsQlB2amJROVJrbzFzMWpUNlRzcWM1YWR0ZEU3S3p1aElQc3JZOXAwLUVDdWd6SmF1a1d6dnpaYVlpUDB2OHdYVDZKMk5B?oc=5",
-   "published": "2026-12-26T19:10:00+00:00",
-   "title": "Nine cargo ships made of concrete, each 366 feet long and built because the country was running short of steel, were sunk nose to tail off a Virginia beach to shelter a ferry pier, and they are still breaking the waves decades after the last ferry left"
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQS3BxeUExTWxDMjNKeUlPV2ZXRWtUMG5vcnB6NW5qVW5oMmduY3pCWFNybDY1azc0U0dXbUdvc0IzeUd4SVl2ZDY3Z2tHaHNMNGdyR3ZrRXYwQUNxLUZweXR0ek9HMWhHNWtzSmRVVG1hSGhNLVVvT3ozZXhGLS1PbWtpSDRrLWQtV09jRkJGSQ?oc=5",
+   "published": "2026-12-27T01:26:34+00:00",
+   "title": "3 children are among 4 killed in a stabbing at an apartment in Florida, World News"
   },
   "link": "https://maritime-executive.com/article/beyond-the-sea-14-fuel-use-for-a-chemical-tanker-with-a-1-4-scale-kite",
   "names": [
@@ -14051,6 +14162,11 @@
    {
     "published": "2026-12-26T19:10:00+00:00",
     "source": "Autonocion.com",
+    "trade": false
+   },
+   {
+    "published": "2026-12-27T01:26:34+00:00",
+    "source": "AsiaOne.com",
     "trade": false
    }
   ],
@@ -14074,7 +14190,8 @@
    "Astronomy Magazine",
    "Dawn",
    "Autonocion.com",
-   "NYOOOZ"
+   "NYOOOZ",
+   "AsiaOne.com"
   ],
   "title": "Beyond the Sea: -14% Fuel Use for a Chemical Tanker With a 1/4-Scale Kite",
   "topic": "Warhammer game news",
