@@ -1,5 +1,5 @@
 {
- "ai_calls": 172,
+ "ai_calls": 177,
  "alerts": [],
  "blocked": [
   {
@@ -366,6 +366,26 @@
    "conf": 85,
    "reason": "The seizure involves fuel shipments to Cuba, which is linked to international sanctions and geopolitical blockades.",
    "title": "Fuel Bound for Cuba Confiscated: Was the Dominican Republic's Seizure Legal?"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Four ‘violating’ oil tankers explode after hitting mines in Hormuz Strait, Iran says"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Iran says 5 oil tankers ablaze after hitting mines in Hormuz Strait"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Two more tankers hit mines and burned in the Strait of Hormuz — Iran claims they ignored warnings"
+  },
+  {
+   "conf": 75,
+   "reason": "US naval movements near Cuba are often monitored in the context of geopolitical tensions and regional military posturing.",
+   "title": "Tracking the US warship spotted off Cuba"
   }
  ],
  "items": [
@@ -1473,6 +1493,20 @@
    "score": 30,
    "story": "charter-boat-sinking-vancouver",
    "title": "Months after fatal charter boat sinking, vessel remains on ocean floor: RCMP",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "highway-accident",
+   "title": "LOOK: Fuel tanker detaches from truck on Talisay highway, recovered after 6 hours",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "local-fire-accident",
+   "title": "Revelstoke search and rescue responds to 3 incidents in 48 hours, including snowmobile fire",
    "us": false
   }
  ],
