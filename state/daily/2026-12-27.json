@@ -1,5 +1,5 @@
 {
- "ai_calls": 36,
+ "ai_calls": 40,
  "alerts": [],
  "blocked": [
   {
@@ -41,6 +41,11 @@
    "conf": 85,
    "reason": "Seizure of fuel cargo linked to international sanctions/embargo enforcement.",
    "title": "MV Grace: What We Know About the Ship and Cuba-Bound Diesel Seized in Haina"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "US warship filmed off Cuba as fears of military strikes grow"
   }
  ],
  "items": [
