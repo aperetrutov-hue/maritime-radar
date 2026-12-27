@@ -1,5 +1,5 @@
 {
- "ai_calls": 86,
+ "ai_calls": 87,
  "alerts": [],
  "blocked": [
   {
@@ -787,6 +787,20 @@
    "story": "indonesia-landslide-dec-2026",
    "title": "LANDSLIDE CAUGHT ON CAMERA IN INDONESIA A dramatic landslide was captured on surveillance video in West Sumatra, Indonesia, on Christmas Day, December 25. The footage shows a section of land collapsing near a roadway, sending...",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "toronto-pedestrian-collision",
+   "title": "Woman in her 80s seriously injured after being struck by vehicle in Scarborough",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "georgia-flooding-douglas",
+   "title": "southgeorgiaflooding #coffeecountyga. #Christmas2026 This is a sheriff deputy’s truck that got swept off the road after responding to a 911 call from someone that had got swept off the road. The deputy was rescued but the guy ...",
+   "us": true
   }
  ],
  "morning_sent": false,
