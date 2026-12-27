@@ -3378,12 +3378,12 @@
   "yt": [
    {
     "channel": "Be The Captain",
-    "hours": 76,
+    "hours": 77,
     "id": "j-KZo7zlGlM",
     "published": "2026-12-24T16:49:16+00:00",
     "ratio": 2.4,
     "title": "The Greatest Christmas Rescue in Sailing History | Pete Goss, 1996",
-    "views": 126264
+    "views": 127004
    }
   ]
  },
@@ -5960,24 +5960,24 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-26T23:14:58+00:00",
+  "brk_at": "2026-12-27T22:40:29+00:00",
   "brk_score": 65,
   "eff": 65,
   "first_seen": "2026-12-24T05:32:48+00:00",
   "headlines": [
-   "Coast Guard Arrests Seven Smugglers, Seizes 8,450kg of Fertiliser Bound for Myanmar",
    "Navy seizes 1.2 tons of suspected cocaine on Christmas Day",
    "Mexico seizes massive amount of cocaine in Pacific as Sheinbaum steps up crackdown",
    "California Maritime Smuggling: December Cases Outpace Fall Data",
    "The bananas, bullets and bribery behind half the cocaine in Europe",
-   "The Solana Star: The Smuggling Ship That Sent 15,000 Cans of Cannabis Onto Brazil's Beaches"
+   "The Solana Star: The Smuggling Ship That Sent 15,000 Cans of Cannabis Onto Brazil's Beaches",
+   "NACOC tracks suspected mid-sea cocaine transfer off West Africa"
   ],
   "hot": null,
-  "last_seen": "2026-12-27T21:12:38+00:00",
+  "last_seen": "2026-12-27T22:40:29+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORnZUMGV0MUMxMHNmeWhWbmVsTXFqb1Y3eDc1cmNaSGFyQ3l5RHNYTjlRanM3bzFCclBmNnVDV0JzWGlJbmJ1ekQzdHAwTVFwTHVfekFLWVpwaXF0NXlxN1lUX2p3WS1EaFR6czlUY1VucGNGclRDUmJLTjByNzJfV1czOTEyd3dyZGdJak5PbG94ZUc1UXpFX2NTUzdPemVISVVUOVBvYzRjd0kwYzcyTy1HYw?oc=5",
-   "published": "2026-12-27T20:29:44+00:00",
-   "title": "The Solana Star: The Smuggling Ship That Sent 15,000 Cans of Cannabis Onto Brazil's Beaches"
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOT1RSSEhOS3FrVnJqNjZ1aHNJNFlPNDdvMG1ibmQ0N1NBUUVUSzJoeXNnWXZBUURGSjRRWGJVcjhod25pQlJyLVhuQThUX2pzbWtvc050SmltQ0MwVlF4aFVOVjVsZ1NzOGlaUzJsanI3NTBBNm1MSklIZF9yaXVlTE01Y19PNi00RUF4NE9LNlQzbmZUQW93?oc=5",
+   "published": "2026-12-27T22:34:34+00:00",
+   "title": "NACOC tracks suspected mid-sea cocaine transfer off West Africa"
   },
   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOYlNwNWVkZkVJam96Mi1Ld3ZYWnlCWFZBRFc3NERBbVpyOFFaZVhCMmxDTVFzQVdxOS1sbmRMRkd0Ri1KbU5YcjRzbm9ZZ1o2eUlIUm9TQnRUWkltUkVJRV9ZN1dHLWRYbU9ZOHpwYnN0d1pHbm5LRE9WOUliV2pJeEpDTFFpMzVnZ3NBSEFJajk5VzIwbTlJTHh6VFJHSTJnaXMyU2NaR1dHWW84MGNrcE8xa1Q2dFJrM3hOTmdBOWx5elNXZ215dUI0Qk5NVDTSAdQBQVVfeXFMTk1ielBSTk1WSWEySUJ3bE5FUXUwOEhWc3FVbkU2ZHRSTWNESlh5clFDdzBENVFXOGpkX1VTRWhSWGNlT1Rzc1Z6M1BCcWRza2xfZlREQmp4c0NVMDF4OE1TbEVXZk1QYm44RzJLdFpGUTJ0WEZ6Z2lTR0NmUWV0VXpRbjBIUENtUHlmXzYwcFRQdHNnWnJzWkk2d0R2MmVCNTlwU2N3OERySTN4X05Zd0Q3aXplOVVGZEpkNnRyLXRiRldsamtKbVBQLTcxWm1rY2VCYWk?oc=5",
   "names": [
@@ -5988,6 +5988,11 @@
    {
     "published": "2026-12-27T20:29:44+00:00",
     "source": "Around Prague",
+    "trade": false
+   },
+   {
+    "published": "2026-12-27T22:34:34+00:00",
+    "source": "MyJoyOnline",
     "trade": false
    }
   ],
@@ -6002,7 +6007,8 @@
    "TAG24 NEWS USA INC",
    "immigration-analytics.com",
    "The Times",
-   "Around Prague"
+   "Around Prague",
+   "MyJoyOnline"
   ],
   "title": "Mexico seizes massive amount of cocaine in Pacific as Sheinbaum steps up crackdown",
   "topic": "Maritime drug seizure",
@@ -6365,28 +6371,30 @@
   "eff": 40,
   "first_seen": "2026-12-27T03:48:11+00:00",
   "headlines": [
-   "PCG seeks family of Filipino fisherman found near Indonesian waters"
+   "PCG seeks family of Filipino fisherman found near Indonesian waters",
+   "Eight Pakistani sailors return home, two still missing"
   ],
   "hot": null,
-  "last_seen": "2026-12-27T03:48:11+00:00",
+  "last_seen": "2026-12-27T22:40:29+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdUZpRVlnWG9uRUlkaXVuT1d3aGJKUlhyMERXSHNBVENVdHRSSjFMa0U2QlpmUzdidFFxeEJySnljSTVfQVc0WTljSjd0cG1kMGN6blByQXRLc2hPemFNV1BvSjQxTVlqcWFzZFA1Z2JncmV4WmUxelhKUkdZeXY4RFIzMlF5dXdndmVaMkp3SGZMd2JTM0RuaU5xSDdtdnRtLU9ONEJBTFFCWmtkR0FF?oc=5",
-   "published": "2026-12-27T03:20:19+00:00",
-   "title": "PCG seeks family of Filipino fisherman found near Indonesian waters"
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPX01uN3lmY3NxR3RzRDJGRGZ0VHBIa0dZMm1zUXhNVjA1OHFSWEFZZ0Z5RkYzLWpXX1RWODNQNklWdm5xYnI1Q3pnUnQ3TU4zODRmVEVNeXpNRC1JVWpDMGhaU1V6MDVYWmJLNnBBZmdLYXFBQkxlck5NWmp1Yy1sOUdRLUNHSXVtd2g1azhqVmxMWFds0gGcAUFVX3lxTE5kei01RHJ2eGVkbFNWUXJ0RDdCRUlqU25Ja0ViZDRyTXBmYWExUk5oT0w3VTJaaWJHODlBd3FyMUtnWTVSeVlxdkQ3WUF1WHpsazdwOV9Wd3NNNnoxbmNycllqWTB2QXEya3ZKYW1CS1BiVV92WENLUEI2TnIxRHRjS3RQVTMwNkNra3ZpaXFwVlpzVnAtZHFuMXZlZg?oc=5",
+   "published": "2026-12-27T22:18:32+00:00",
+   "title": "Eight Pakistani sailors return home, two still missing"
   },
   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdUZpRVlnWG9uRUlkaXVuT1d3aGJKUlhyMERXSHNBVENVdHRSSjFMa0U2QlpmUzdidFFxeEJySnljSTVfQVc0WTljSjd0cG1kMGN6blByQXRLc2hPemFNV1BvSjQxTVlqcWFzZFA1Z2JncmV4WmUxelhKUkdZeXY4RFIzMlF5dXdndmVaMkp3SGZMd2JTM0RuaU5xSDdtdnRtLU9ONEJBTFFCWmtkR0FF?oc=5",
   "names": [],
   "one_line": "The Philippine Coast Guard is attempting to locate the family of a Filipino fisherman discovered near Indonesian waters.",
   "recent": [
    {
-    "published": "2026-12-27T03:20:19+00:00",
-    "source": "Daily Tribune",
+    "published": "2026-12-27T22:18:32+00:00",
+    "source": "The Express Tribune",
     "trade": false
    }
   ],
   "score": 40,
   "sources": [
-   "Daily Tribune"
+   "Daily Tribune",
+   "The Express Tribune"
   ],
   "title": "PCG seeks family of Filipino fisherman found near Indonesian waters",
   "topic": "Filipino fisherman search",
@@ -7602,20 +7610,20 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-27T19:15:52+00:00",
+  "brk_at": "2026-12-27T22:40:29+00:00",
   "brk_score": 45,
   "eff": 45,
   "first_seen": "2026-12-24T05:32:48+00:00",
   "headlines": [
-   "Driver in critical condition after head-on collision in Laval",
    "Fuel Tanker Catches Fire On N2 Near Galleria Mall, Highway Closed",
    "The Taliban have reported that six people were killed and two others injured after a taxi collided with a Khawar cargo truck on the Herat-Islam Qala highway.\n\nSayed Masoud Hosseini, spokesperson for the Taliban police command in Herat, told Taliban-controlled media on Sunday, December 27, that the accident occurred in the Salehabad area of Kohsan district.\n\nThe victims included one woman, one child and four men. Two other people were injured in the incident.\n\nSee more…\nhttps://f.mtr.cool/ieewu6ist7",
    "10 killed in Ogun road crashes",
    "Two killed in Boxing Day crash",
-   "Ogun: 6 killed, injured in multiple crash"
+   "Ogun: 6 killed, injured in multiple crash",
+   "Seven traders, motorists die in Ogun expressway crash"
   ],
   "hot": null,
-  "last_seen": "2026-12-27T21:12:38+00:00",
+  "last_seen": "2026-12-27T22:40:29+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5GZzZPWkxfV00xRm5JZVRfRnNlWjhFZFpERE1CdmhQeDR2aUwydEh6bjYwMGJGcERsbGxMMFhXaFBGZ0d5TzBYV2Q2bUY1dWlpNkxTQlRaT0NJXzVUbVJiTG1xR0hzVXBaMV9uNWhR?oc=5",
    "published": "2026-12-27T21:00:53+00:00",
@@ -7627,26 +7635,6 @@
   ],
   "one_line": "A gas tanker truck erupted into flames following a collision on the Mathura-Gwalior highway.",
   "recent": [
-   {
-    "published": "2026-12-27T09:15:00+00:00",
-    "source": "UKNIP",
-    "trade": false
-   },
-   {
-    "published": "2026-12-27T09:23:26+00:00",
-    "source": "Romford Recorder",
-    "trade": false
-   },
-   {
-    "published": "2026-12-27T09:54:24+00:00",
-    "source": "Romford Recorder",
-    "trade": false
-   },
-   {
-    "published": "2026-12-27T09:54:24+00:00",
-    "source": "Romford Recorder",
-    "trade": false
-   },
    {
     "published": "2026-12-27T14:35:31+00:00",
     "source": "CTV News",
@@ -7675,6 +7663,11 @@
    {
     "published": "2026-12-27T21:00:53+00:00",
     "source": "Blueprint Newspapers",
+    "trade": false
+   },
+   {
+    "published": "2026-12-27T17:39:23+00:00",
+    "source": "Daily Post Nigeria",
     "trade": false
    }
   ],
@@ -7711,7 +7704,8 @@
    "SA Trucker",
    "Daily Trust",
    "Jamaica Gleaner",
-   "Blueprint Newspapers"
+   "Blueprint Newspapers",
+   "Daily Post Nigeria"
   ],
   "title": "WATCH VIRAL VIDEO: Gas Tanker Erupts Into Massive Fire After Truck Crashes Into It on Mathura-Gwalior Highway, Two Drivers Injured as Flames Bring Traffic to a Halt!",
   "topic": "Highway accident",
@@ -14112,12 +14106,12 @@
   "yt": [
    {
     "channel": "Be The Captain",
-    "hours": 198,
+    "hours": 199,
     "id": "NGOn5DhvMVQ",
     "published": "2026-12-19T15:00:30+00:00",
     "ratio": 2.6,
     "title": "A Submariner Explains the Kursk: 23 Men Survived. None Came Home",
-    "views": 136067
+    "views": 136212
    }
   ]
  },
@@ -20883,12 +20877,12 @@
   "yt": [
    {
     "channel": "Neu",
-    "hours": 125,
+    "hours": 126,
     "id": "AxQ_LYImTjA",
     "published": "2026-12-22T16:13:46+00:00",
     "ratio": 3.7,
     "title": "Why A Bank Is Buying Oil Tankers",
-    "views": 293340
+    "views": 294645
    }
   ]
  },
@@ -20914,12 +20908,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 79,
+    "hours": 80,
     "id": "hBquxlk9nYY",
     "published": "2026-12-24T13:59:57+00:00",
     "ratio": 2.3,
     "title": "Idiots in Boats Caught on Camera | Ep. 38 (Best of 2026)",
-    "views": 147394
+    "views": 147418
    }
   ]
  },
@@ -20954,12 +20948,12 @@
   "yt": [
    {
     "channel": "The Shiplife ",
-    "hours": 68,
+    "hours": 69,
     "id": "NWgTQuU64BA",
     "published": "2026-12-25T01:37:43+00:00",
-    "ratio": 2.4,
+    "ratio": 2.5,
     "title": "Reckless Cruise Passengers Don’t Care About Getting Banned ",
-    "views": 128231
+    "views": 128826
    }
   ]
  },
@@ -21006,12 +21000,12 @@
   "yt": [
    {
     "channel": "Embrace Today",
-    "hours": 94,
+    "hours": 95,
     "id": "tvkFqHl82LE",
     "published": "2026-12-23T23:33:34+00:00",
-    "ratio": 1.8,
+    "ratio": 1.9,
     "title": "What ACTUALLY Happens on a Cruise Ship on Christmas Day",
-    "views": 51561
+    "views": 51856
    }
   ]
  },
@@ -21059,12 +21053,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 175,
+    "hours": 176,
     "id": "47a6wDfNC_M",
     "published": "2026-12-20T14:00:06+00:00",
     "ratio": 1.2,
     "title": "Most Incredible Cruise Ship Videos Ever Captured in 2026, Ep 14",
-    "views": 74520
+    "views": 74576
    }
   ]
  },
@@ -21124,7 +21118,7 @@
   "yt": [
    {
     "channel": "Shaft Alley",
-    "hours": 191,
+    "hours": 192,
     "id": "reGApIzZ6fg",
     "published": "2026-12-19T22:00:10+00:00",
     "ratio": 3.2,
@@ -21155,12 +21149,12 @@
   "yt": [
    {
     "channel": "Neu",
-    "hours": 74,
+    "hours": 75,
     "id": "DosKZS2oYWA",
     "published": "2026-12-24T18:45:34+00:00",
     "ratio": 2.4,
     "title": "Why the World’s Biggest Shipping Company Is Buying Planes",
-    "views": 186282
+    "views": 187647
    }
   ]
  },

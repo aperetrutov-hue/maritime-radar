@@ -1,5 +1,5 @@
 {
- "ai_calls": 4,
+ "ai_calls": 5,
  "alerts": [],
  "blocked": [],
  "items": [
@@ -8,6 +8,27 @@
    "score": 25,
    "story": "local-medical-emergency",
    "title": "Coast Guard evacuates ailing crew member off La Union",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "highway-accident",
+   "title": "Seven traders, motorists die in Ogun expressway crash",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "filipino-fisherman-search",
+   "title": "Eight Pakistani sailors return home, two still missing",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "drug-seizure-vessel",
+   "title": "NACOC tracks suspected mid-sea cocaine transfer off West Africa",
    "us": false
   }
  ],
