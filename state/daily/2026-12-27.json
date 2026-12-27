@@ -1,5 +1,5 @@
 {
- "ai_calls": 67,
+ "ai_calls": 68,
  "alerts": [],
  "blocked": [
   {
@@ -191,6 +191,16 @@
    "conf": 90,
    "reason": "Sanctions enforcement against Cuba",
    "title": "MV Grace Diesel Seizure: Dominican Republic Stops Fuel Shipment Bound for Cuba"
+  },
+  {
+   "conf": 90,
+   "reason": "Tanker attacked by a projectile off the Saudi coast, suggesting military or militant involvement.",
+   "title": "Unknown Projectile Sets Tanker Ablaze Off Saudi Coast; Who Fired It?"
+  },
+  {
+   "conf": 80,
+   "reason": "Naval movements in a potential conflict zone involving US assets.",
+   "title": "Cuba war fears erupt as US warship spotted after 'invasion' threats"
   }
  ],
  "items": [
@@ -648,6 +658,20 @@
    "story": "coast-guard-missing-person-search",
    "title": "[UPDATE 12:08 p.m.: False Alarm] Second Water Rescue in About an Hour Underway in Eureka",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "philippines-boat-rescue-dec-2026",
+   "title": "Coast Guard Rescues Injured Fisherman Off Palawan After Ice Crusher Belt Snaps And Strikes His Neck",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "india-mine-blast",
+   "title": "'No sign of water being flushed out': Families protest outside Bengal mine as rescue operation continues",
+   "us": false
   }
  ],
  "morning_sent": false,
