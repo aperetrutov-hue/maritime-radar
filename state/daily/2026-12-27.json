@@ -1,5 +1,5 @@
 {
- "ai_calls": 187,
+ "ai_calls": 193,
  "alerts": [],
  "blocked": [
   {
@@ -1541,6 +1541,69 @@
    "story": "highway-accident",
    "title": "Driver in critical condition after head-on collision in Laval",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "titanic-historical-reference",
+   "title": "How did Jack Phillips and Harold Bride call for help from the Titanic?",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "hms-glasgow-fire-flooding",
+   "title": "HMS Glasgow Takes on Water at Glasgow Shipyard as Investigation Launched Into Royal Navy Frigate Flooding",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "hms-glasgow-fire-flooding",
+   "title": "Britain investigates HMS Glasgow incident at shipyard — UK Defence Journal",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "hms-glasgow-fire-flooding",
+   "title": "Probe after Royal Navy warship HMS Glasgow 'took on water'",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "hms-glasgow-fire-flooding",
+   "title": "Navy warship flooded on Boxing Day",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "hms-glasgow-fire-flooding",
+   "title": "Probe after new British warship takes on water in shipyard",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "hms-glasgow-fire-flooding",
+   "title": "Why Did Royal Navy Warship HMS Glasgow Take on Water? Investigation Launched at BAE Systems Shipyard",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "cruise-news-roundup-dec-2026",
+   "title": "MSC Seascape Guests Report Onboard Credit After Two Christmas Port Cancellations",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "dallas-freeway-crash",
+   "title": "Major crash at Ross and Routh intersection, Dallas TX",
+   "us": true
   }
  ],
  "morning_sent": true,

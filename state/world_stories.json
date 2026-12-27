@@ -314,12 +314,12 @@
   "first_seen": "2026-12-26T12:10:51+00:00",
   "fresh": true,
   "last_dev": "2026-12-27T05:25:56+00:00",
-  "last_seen": "2026-12-27T14:42:18+00:00",
+  "last_seen": "2026-12-27T15:41:01+00:00",
   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSTFBM0NYalV2MDV6c09hS3hEdWpKVkNkUS1JZF9NNTdrVTRCZkZaRUc2ZmRBWkl5MDR4M0dXOUxIUFg5Q09NRV9OaHJaUW1HS1hQWHhvZjgtN1NJYWx1MmQ5WFRuVlRMV2xzdklNbVFiVWJna25fUmVPWXRqWFZNeXhNZ3RQRnh3X3Rkc2dsal9DQ05GWGVuZ0wtVjRfN3c?oc=5",
   "next": "official investigation report",
   "next_date": "2027-01-27",
   "niche": "ENG",
-  "one_line": "A gas leak was identified as the cause of an explosion that rattled neighbors of the 3M plant in Pulaski County.",
+  "one_line": "A gas leak has been identified as the cause of an explosion that rattled neighbors of the 3M plant in Pulaski County, Arkansas.",
   "outlets": [
    "NewsBreak: Local News & Alerts",
    "THV11",
@@ -332,7 +332,7 @@
   "sent": "2026-12-26T12:40:28+00:00",
   "size": 8,
   "title": "Gas leak blamed for explosion that rattled neighbors of Pulaski County 3M plant",
-  "topic": "3M plant explosion Arkansas",
+  "topic": "3M plant explosion",
   "update_sent": "2026-12-27T05:25:56+00:00",
   "us": 2,
   "visual": 3,
@@ -3449,7 +3449,7 @@
    "The Sun Nigeria",
    "Vanguard News"
   ],
-  "pot": 6,
+  "pot": 2,
   "proven": false,
   "sent": null,
   "size": 3,
@@ -4358,18 +4358,18 @@
   "war": false
  },
  "asansol-chinakuri-mine-disaster": {
-  "angle": "Chinakuri mine disaster: 20 still trapped after 14 days",
+  "angle": "Chinakuri mine disaster rescue enters 14th day with 20 still trapped",
   "event": true,
   "first": "2026-12-21T20:45:19+00:00",
   "first_seen": "2026-12-22T18:03:13+00:00",
   "fresh": true,
   "last_dev": "2026-12-27T07:52:20+00:00",
-  "last_seen": "2026-12-27T15:11:29+00:00",
+  "last_seen": "2026-12-27T15:41:01+00:00",
   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYUduS1dWZGxPdWZFS1dFalhVYUZtRWpVZHFHZVZlUGkzdFR6ckVjOFFHYUpiUmw5VW5PQ3FxSnRaN1kzTDNOWVdNb1NIOXlYNXNUNFlTX29nRVFmNm5hX1VZTUlab2NZaXdPVkVlbVExNGxwZjV0azgycTJyRG1uWm1ld0VLclhnZFN2QktLZVV1ZmNTWDhrUkZjcnRPZUdDR0JhVXMtRHJaSW85MFp1RzdGONIBugFBVV95cUxPLWdsYk1CblhQNGROeE5zMjZRZlBNYU85NFVwZmY0SzZWVS0wd09fNVJiSjMtRFo1NzlURzdfVk9mVmhxS1BsbUlvZ1prcjA5aTBjbmFYUjlaNjdXZmpvRzBmRk9wZ0xtVW5LZExnT3phSzFLZWZtcVhTbHN3OXZpckl1SVBrdW5aZGVUdHhwTl9ENURXdXpIeW9HbGdKTnRrd2JwLXByX2dfdmh3M29YbHVubFEwRy16dEE?oc=5",
-  "next": "dewatering progress report",
+  "next": "rescue operation update",
   "next_date": "2026-12-30",
   "niche": "ENG",
-  "one_line": "Rescue operations enter the 14th day at the Chinakuri coal mine with 20 workers still feared trapped.",
+  "one_line": "Rescue operations at the Chinakuri coal mine have entered their 14th day, with 20 workers still feared trapped.",
   "outlets": [
    "Al Jazeera",
    "Bar and Bench",
@@ -4413,7 +4413,7 @@
   "topic": "Chinakuri mine disaster",
   "us": 1,
   "visual": 2,
-  "visual_what": "mine rescue site",
+  "visual_what": "rescue operation footage",
   "war": false
  },
  "asansol-coal-mine-blast": {
@@ -6262,7 +6262,7 @@
    "mycbs4.com",
    "wtsp.com"
   ],
-  "pot": 38,
+  "pot": 34,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -6306,7 +6306,7 @@
    "TMZ",
    "Us Weekly"
   ],
-  "pot": 27,
+  "pot": 23,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -6361,7 +6361,7 @@
    "cw34.com",
    "wtsp.com"
   ],
-  "pot": 27,
+  "pot": 23,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -7654,16 +7654,16 @@
   "war": false
  },
  "bc-windstorm": {
-  "angle": "Powerful Nor'easter and Windstorm Hammer US Coast",
+  "angle": "Thousands without power and ferries cancelled as windstorm hits B.C. coast",
   "event": true,
   "first": "2026-12-26T17:51:22+00:00",
   "first_seen": "2026-12-26T20:57:47+00:00",
   "fresh": true,
   "last_dev": "2026-12-26T17:58:14+00:00",
-  "last_seen": "2026-12-27T15:11:29+00:00",
+  "last_seen": "2026-12-27T15:41:01+00:00",
   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNdnM3YnhGd1lxNGVZb3NUblp3S0NoRVFmVUtqSi1jS0JfU2JJVTl2YWh1X0l6RTZKMHNKZnFGdnl1TGowQ1BDZi1JVUZnYlVGRXBYYjhVZ2ZUajNrWGwzbWxkUndBR21kcFRyLThJbDhlSnZ6UUoyX2F6UjBvWnByZGV0Yld4WVh2ajM3V01TaFczM01tZ3pRZ1B1N2lNUDkzNUE4dlBGNm1HX19nMG5fYnJTbjFpeldRblN6aTJ3SzlqRTRZWFBlb2cwaUMzOFAwWnlFUmxSeVU2ZklVcUpMTUtXMjFfQkc2MEZ5TGFZdjdkUVdGNmZqanln?oc=5",
   "niche": "WEATHER",
-  "one_line": "Powerful windstorm causes widespread power outages and ferry cancellations across the BC and US coast.",
+  "one_line": "A powerful windstorm has left thousands without power and forced the cancellation of ferry services along the British Columbia coast.",
   "outlets": [
    "CFJC Today Kamloops",
    "CP24",
@@ -7678,10 +7678,10 @@
   "sent": null,
   "size": 7,
   "title": "Thousands without power, ferries cancelled as wind whips B.C. coast",
-  "topic": "BC and US coastal windstorm",
+  "topic": "British Columbia windstorm",
   "us": 2,
   "visual": 2,
-  "visual_what": "storm damage",
+  "visual_what": "storm damage video",
   "war": false,
   "yt_best": {
    "channel": "ABC10",
@@ -8458,7 +8458,7 @@
    "The Australian",
    "The Courier Mail"
   ],
-  "pot": 25,
+  "pot": 21,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -10321,7 +10321,7 @@
    "cedarnews.net",
    "wtsp.com"
   ],
-  "pot": 20,
+  "pot": 16,
   "proven": false,
   "sent": null,
   "size": 4,
@@ -10561,18 +10561,18 @@
   "war": false
  },
  "british-airways-gatwick-evacuation": {
-  "angle": "British Airways flight evacuated at Gatwick Airport",
+  "angle": "British Airways A321 evacuated at Gatwick Airport",
   "event": true,
   "first": "2026-12-27T15:04:24+00:00",
   "first_seen": "2026-12-27T15:11:29+00:00",
   "fresh": true,
   "last_dev": "2026-12-27T15:04:24+00:00",
-  "last_seen": "2026-12-27T15:11:29+00:00",
+  "last_seen": "2026-12-27T15:41:01+00:00",
   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQclhUZnV6azNxTHVmbHI2VlhhTXhPbk1Dd0RsNUg0NnM2V0ZWQXFUQWF1OHlrTnRYcmNwMTR4Z1p4MkR0QlZjR0w0dFlmQmVmNnlDNTFsWk45Q2o3R2RyUXRiTGdPeWZzRU5pdTJmaU9sZUpWY0ZYTTNVdm85UERKZVBtRkU4R3FoYktLSHV4a0x0cnhueEZ6SkEzaGpxbXRWUjNOay1sUGR5WXYyZWFEZ05ibG0tUTNZVDlHRUhxMS1wNXp2QXhDaEUxRUE3S3h0Z3FSZjNJTUd3aVR4?oc=5",
-  "next": "official incident report",
+  "next": "airline statement on cause",
   "next_date": "2027-01-27",
   "niche": "FLIGHT",
-  "one_line": "Passengers were ordered to leave everything behind during an emergency evacuation of a British Airways A321 at Gatwick Airport.",
+  "one_line": "Passengers were ordered to leave their belongings behind during an emergency evacuation of a British Airways A321 at Gatwick Airport.",
   "outlets": [
    "AIRLIVE",
    "airlive"
@@ -10585,7 +10585,7 @@
   "topic": "British Airways Gatwick evacuation",
   "us": 1,
   "visual": 2,
-  "visual_what": "evacuation slide",
+  "visual_what": "evacuation scene",
   "war": false
  },
  "british-airways-mi6-claim": {
@@ -13597,7 +13597,7 @@
    "Forbes",
    "London Evening Standard"
   ],
-  "pot": 41,
+  "pot": 37,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -14628,6 +14628,38 @@
    "vph": 12713,
    "x": 13
   }
+ },
+ "china-payment-firm-ai-hack": {
+  "angle": "AI-powered hackers breach over 50 Chinese payment firms",
+  "event": true,
+  "first": "2026-12-27T04:51:00+00:00",
+  "first_seen": "2026-12-27T15:41:01+00:00",
+  "fresh": true,
+  "last_dev": "2026-12-27T04:51:00+00:00",
+  "last_seen": "2026-12-27T15:41:01+00:00",
+  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMHpHQzA2YW5HblB1Ui10N3o1OWZXMlNpc3FzMjVMcFg3eTJ2ajBQWXh0bkx6cS1uVGk0S00wdHVydF9iaDhqODdZend3QW1SUmYxcGlPNy00TWRBRFdjX1dPRkg5WnNvQlYwRlE5cXVoandzdjB3Y1NaaUtFM3laYXdOYnRpeFl4R0FLU1VHc1BObDhrR3VkdVhLSHM1QjlFeVNsWDhUZHN2WjYyeWNpaDZ4bkk1RWt2Smc?oc=5",
+  "next": "Official security audit results",
+  "niche": "TECH",
+  "one_line": "AI-driven hackers have breached settlement accounts at more than 50 Chinese payment firms, resulting in millions of yuan stolen.",
+  "outlets": [
+   "CEO Economy",
+   "CNBC TV18",
+   "Dealroom",
+   "Hindustan Times",
+   "Moneycontrol.com",
+   "Reuters",
+   "The Business Times"
+  ],
+  "pot": 43,
+  "proven": false,
+  "sent": null,
+  "size": 6,
+  "title": "AI-powered hack hits over 50 Chinese payment firms, Caixin reports",
+  "topic": "Chinese payment firm AI hack",
+  "us": 1,
+  "visual": 0,
+  "visual_what": "none",
+  "war": false
  },
  "china-payment-firm-hack": {
   "angle": "AI-powered hack hits over 50 Chinese payment firms",
@@ -17373,7 +17405,7 @@
    "eNCA",
    "https://novanews.co.za/"
   ],
-  "pot": 45,
+  "pot": 41,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -19229,16 +19261,16 @@
   "war": false
  },
  "coron-tour-boat-sinking": {
-  "angle": "22 rescued after tourist boat sinks off Coron, Philippines",
+  "angle": "22 rescued after tourist boat sinks off Coron Reef",
   "event": true,
   "first": "2026-12-27T03:32:00+00:00",
   "first_seen": "2026-12-27T13:14:41+00:00",
   "fresh": true,
   "last_dev": "2026-12-27T03:32:00+00:00",
-  "last_seen": "2026-12-27T15:11:29+00:00",
+  "last_seen": "2026-12-27T15:41:01+00:00",
   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQaGxIdEw2ZHktUGVIQmJWbENZd2hYVmJ6Ny1wV0xaeldMYzNvRXBzdk16MXFYUy1IRUZvR1VzNUQ1OElUY0lrR29KRFhTV1F1LVQ1OGF1QklUT1J6UTBXcGdsU1NkaFNocGhyRWZBTFp0QnFGamM2NGdwTjB6WmhUbndaWWdQZjFueUppdF90bw?oc=5",
   "niche": "BOAT",
-  "one_line": "All 22 people, including 5 foreigners, were rescued after a tourist boat sank off the coast of Coron, Philippines.",
+  "one_line": "Twenty-two people, including five foreigners, were rescued after their tourist boat sank near Coron Reef in the Philippines.",
   "outlets": [
    "Daily Tribune",
    "Inquirer.net",
@@ -19254,7 +19286,7 @@
   "sent": null,
   "size": 5,
   "title": "22 rescued after tourist boat sinks off Coron",
-  "topic": "Coron tourist boat sinking",
+  "topic": "Coron boat sinking",
   "us": 1,
   "visual": 2,
   "visual_what": "rescue footage",
@@ -20104,55 +20136,6 @@
   "us": 2,
   "visual": 3,
   "visual_what": "rover photos",
-  "war": false
- },
- "dakshina-kannada-earthquake": {
-  "angle": "Magnitude 4.0 earthquake strikes Karnataka's Dakshina Kannada",
-  "event": true,
-  "first": "2026-12-22T02:46:41+00:00",
-  "first_seen": "2026-12-22T15:36:25+00:00",
-  "fresh": true,
-  "last_dev": "2026-12-22T02:46:41+00:00",
-  "last_seen": "2026-12-22T15:36:25+00:00",
-  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWGdnVTMydnhqVVJ4RXhIZ2JKaEkyaHBTaUc5ODhSb3dzMmdsX0VaRTJ2NDU1SElTTW5NTVpXTE1BSDBvYmFsZmp5di1JMG5MaGtkaVhtQkZacGlyZjRJbV9MSXI2Sk5hVTNIc2NkM2pXTFVwQWJWYmRHRG9DVE1uTlppOElGX2xHNGZqQmVrUFUxYVZxRkRKYkNRTXFNa1BZSFNjUXNhRWZCWV9zOUdrd3FyZjh2Z9IBuwFBVV95cUxNWkY1OWNicHZJejI4Rmh6ZzMweGdsdWZyX0pLdFFKdHpJdVFHbkdhTk9ma2ZxTkpPTjZ1RGwwVFJ2VmdUdE9fS2VEdHVrdUF6R3lwNGRqeTBncXlHRHJhTDdQUVg0dnZscWpWenVMN1RsRG4zVE0yWGpCaDlYSUF5SUZEV1BKeU9hazVkakpLRFpKWldPcU1PUHc3ZjVwUXNzTnRUbWhNZUZacTMwejRndG9lNUh4WjhINGg4?oc=5",
-  "niche": "DISASTER",
-  "one_line": "A magnitude 4.0 earthquake struck Dakshina Kannada, Karnataka, with tremors felt in surrounding regions.",
-  "outlets": [
-   "BusinessLine",
-   "Curly Tales",
-   "Deccan Chronicle",
-   "Deccan Herald",
-   "Dynamite News",
-   "ETV Bharat",
-   "Hindustan Times",
-   "IBTimes India",
-   "India Today",
-   "Mangalore Today",
-   "Mathrubhumi English",
-   "NDTV Profit",
-   "Oherald",
-   "Rediff.com",
-   "Telegraph India",
-   "The Kodagu Express",
-   "The Logical Indian",
-   "The New Indian Express",
-   "The News Mill",
-   "The News Minute",
-   "The Times of India",
-   "The Week",
-   "ThePrint",
-   "Vartha Bharati",
-   "dailypioneer.com"
-  ],
-  "pot": 0,
-  "proven": false,
-  "sent": null,
-  "size": 5,
-  "title": "Magnitude 4.0 Earthquake Strikes Karnataka's Dakshina Kannada",
-  "topic": "Dakshina Kannada earthquake",
-  "us": 0,
-  "visual": 0,
-  "visual_what": "seismic data",
   "war": false
  },
  "dali-bridge-collapse-settlement": {
@@ -21013,7 +20996,7 @@
    "KOLO | 8 News Now",
    "cedarnews.net"
   ],
-  "pot": 32,
+  "pot": 28,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -21041,7 +21024,7 @@
    "KOLO | 8 News Now",
    "cedarnews.net"
   ],
-  "pot": 26,
+  "pot": 22,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -21069,7 +21052,7 @@
    "KOLO | 8 News Now",
    "cedarnews.net"
   ],
-  "pot": 26,
+  "pot": 22,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -21097,7 +21080,7 @@
    "KOLO | 8 News Now",
    "cedarnews.net"
   ],
-  "pot": 26,
+  "pot": 22,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -21125,7 +21108,7 @@
    "KOLO | 8 News Now",
    "cedarnews.net"
   ],
-  "pot": 26,
+  "pot": 22,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -22430,7 +22413,7 @@
    "KOLO | 8 News Now",
    "cedarnews.net"
   ],
-  "pot": 21,
+  "pot": 17,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -23131,7 +23114,7 @@
    "The Citizen",
    "TheCable"
   ],
-  "pot": 51,
+  "pot": 47,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -23158,7 +23141,7 @@
    "The Citizen",
    "TheCable"
   ],
-  "pot": 58,
+  "pot": 54,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -23185,7 +23168,7 @@
    "The Citizen",
    "TheCable"
   ],
-  "pot": 52,
+  "pot": 48,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -23832,7 +23815,30 @@
   "us": 1,
   "visual": 3,
   "visual_what": "flooded streets and mudslides",
-  "war": false
+  "war": false,
+  "yt_best": {
+   "channel": "CRUX",
+   "hours": 177.4,
+   "title": "LIVE: Deadly Floods Batter Ecuador | 11 Dead, 12 Missing As Western Towns Face Disaster",
+   "vid": "jMbAF7xLFnY",
+   "views": 105015,
+   "vph": 591,
+   "x": 0
+  },
+  "ytc": {
+   "best": {
+    "channel": "CRUX",
+    "hours": 177.4,
+    "title": "LIVE: Deadly Floods Batter Ecuador | 11 Dead, 12 Missing As Western Towns Face Disaster",
+    "vid": "jMbAF7xLFnY",
+    "views": 105015,
+    "vph": 591
+   },
+   "best_vph": 591,
+   "footage": false,
+   "n": 1
+  },
+  "ytc_at": "2026-12-27T15:41:01+00:00"
  },
  "ecuador-floods": {
   "angle": "El Niño-linked floods and landslides kill 17 in Ecuador",
@@ -23991,7 +23997,7 @@
    "The Daily Star",
    "www.mojkraj.hr"
   ],
-  "pot": 58,
+  "pot": 54,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -27385,7 +27391,7 @@
    "gadget.qoo10.co.id",
    "www.mcgoo.com.au"
   ],
-  "pot": 57,
+  "pot": 53,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -29648,7 +29654,7 @@
    "RTE.ie",
    "WION"
   ],
-  "pot": 35,
+  "pot": 31,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -30674,7 +30680,7 @@
    "www.theuttamhindu.com",
    "İlke Haber Ajansı"
   ],
-  "pot": 58,
+  "pot": 54,
   "proven": true,
   "sent": null,
   "size": 8,
@@ -31908,22 +31914,23 @@
   "war": false
  },
  "hms-glasgow-flooding": {
-  "angle": "Royal Navy Warship HMS Glasgow Takes on Water at Shipyard",
+  "angle": "Royal Navy warship HMS Glasgow takes on water at shipyard, investigation launched",
   "event": true,
   "first": "2026-12-26T14:44:07+00:00",
   "first_seen": "2026-12-27T11:46:14+00:00",
   "fresh": true,
   "last_dev": "2026-12-26T14:44:07+00:00",
-  "last_seen": "2026-12-27T13:43:49+00:00",
+  "last_seen": "2026-12-27T15:41:01+00:00",
   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5EdEh5UTAya1JXWVdzUExvbTFOcDhjOE45YzRmRG54Ry1hVllhbk5lTFk2NGJtbWRwWWdqWExaOVRoQWl5MWc5dlBFekVjdG1GelFFRUJwMlpHeUE?oc=5",
-  "next": "investigation results",
+  "next": "investigation findings",
   "next_date": "2027-02-01",
   "niche": "BOAT",
-  "one_line": "Emergency services were called to a BAE Systems shipyard after the Royal Navy warship HMS Glasgow began taking on water.",
+  "one_line": "Fire crews were called to the BAE Systems shipyard after the Royal Navy warship HMS Glasgow began taking on water.",
   "outlets": [
    "AOL.co.uk",
    "AOL.com",
    "BBC",
+   "International Business Times UK",
    "International Business Times, Singapore Edition",
    "The Herald",
    "The Mirror",
@@ -31937,7 +31944,7 @@
   "topic": "HMS Glasgow flooding",
   "us": 1,
   "visual": 2,
-  "visual_what": "shipyard footage",
+  "visual_what": "shipyard photos",
   "war": false
  },
  "hms-glasgow-water-ingress": {
@@ -34331,15 +34338,28 @@
   "visual_what": "snowy highway",
   "war": false,
   "yt_best": {
-   "channel": "StormChasingVideo",
-   "comp": false,
-   "hours": 19.7,
-   "title": "Winter Storm Holiday Travel Nightmare, Minnesota Interstate 94 Shut Down",
-   "vid": "S5sbwh5aht8",
-   "views": 145116,
-   "vph": 7378,
-   "x": 27
-  }
+   "channel": "Global Weather Network",
+   "hours": 71.7,
+   "title": "IOWA BLIZZARD SHUTS I-35 — I-80 Reopens, 100 Crashes, 14.7 Inches of Snow (Latest Updates)",
+   "vid": "-DuXFNbF1cs",
+   "views": 730568,
+   "vph": 10193,
+   "x": 0
+  },
+  "ytc": {
+   "best": {
+    "channel": "Global Weather Network",
+    "hours": 71.7,
+    "title": "IOWA BLIZZARD SHUTS I-35 — I-80 Reopens, 100 Crashes, 14.7 Inches of Snow (Latest Updates)",
+    "vid": "-DuXFNbF1cs",
+    "views": 730568,
+    "vph": 10193
+   },
+   "best_vph": 10193,
+   "footage": false,
+   "n": 10
+  },
+  "ytc_at": "2026-12-27T15:41:01+00:00"
  },
  "iowa-blizzard-interstate-closures": {
   "angle": "Iowa DOT reopens I-80 after blizzard, I-35 remains closed",
@@ -36428,18 +36448,18 @@
   "ytc_at": "2026-12-25T12:55:41+00:00"
  },
  "istanbul-building-collapse": {
-  "angle": "Building collapse in Istanbul leaves multiple injured",
+  "angle": "Building collapse in Istanbul leaves four injured, dozens evacuated",
   "event": true,
   "first": "2026-12-26T20:39:34+00:00",
   "first_seen": "2026-12-27T07:52:20+00:00",
   "fresh": true,
   "last_dev": "2026-12-26T20:39:34+00:00",
-  "last_seen": "2026-12-27T15:11:29+00:00",
+  "last_seen": "2026-12-27T15:41:01+00:00",
   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWDJUMWFpamRIbHZkTUtRVi1VY1VRMWZjbzBhaVg2cHBNLTFTR3o3RmkxRzVqanlxM2ZQZDhfRTdvM0ZRZ2JucWJ6d25UOXVvTzEtSm92Uk91bEFZOXgtMUVuZlZBUEVYejltRXI2VUUxdFlNUmxkNWpHNmJrTk5DbXJmZVpkVUxVVnZ5UWZ1MFhtdzJtejdiQXM0UHBPa1cwRHQw?oc=5",
   "next": "casualty update",
   "next_date": "2026-12-28",
   "niche": "ENG",
-  "one_line": "A building collapse in Istanbul's Bayrampaşa district results in multiple injuries and evacuations.",
+  "one_line": "A building explosion and subsequent collapse in the Pendik district of Istanbul has left four people injured.",
   "outlets": [
    "Haberler.com",
    "Hispanatolia",
@@ -36455,7 +36475,7 @@
   "topic": "Istanbul building collapse",
   "us": 1,
   "visual": 2,
-  "visual_what": "rubble and rescue",
+  "visual_what": "collapse aftermath video",
   "war": false
  },
  "istanbul-building-explosion": {
@@ -36566,7 +36586,7 @@
    "Yahoo",
    "rocketcitynow.com"
   ],
-  "pot": 20,
+  "pot": 16,
   "proven": false,
   "sent": null,
   "size": 4,
@@ -38942,41 +38962,6 @@
    "vph": 2333,
    "x": 92
   }
- },
- "kansas-unemployment-ai-cyberattack": {
-  "angle": "Kansas Declares State of Emergency After AI Cyberattack Hits Unemployment System",
-  "event": true,
-  "first": "2026-12-21T16:58:00+00:00",
-  "first_seen": "2026-12-22T08:15:04+00:00",
-  "fresh": true,
-  "last_dev": "2026-12-21T16:58:00+00:00",
-  "last_seen": "2026-12-22T15:36:25+00:00",
-  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQThWWV9hMHhBR1V5WDI0bGtVcDlpcTY5RzMyQ3hHY1lQVko2LVJLZ1RBYUhkOTd2dThlU01fNGMzalVDVkEzUE15VVhxODQza3pqV25YdDhlcENJUml5RVNuM29RN0NOR0ktV1B0REkxcEEwQzlaMm80TEhUbU90UU4zb2s1bDY5cFlXR21TOXdDMkZ2bERkLWZYcU1NMHYz?oc=5",
-  "next": "system restoration timeline",
-  "next_date": "2026-12-29",
-  "niche": "TECH",
-  "one_line": "Kansas Governor Kelly has declared a state of disaster emergency following an AI-driven cyberattack that compromised personal data and shut down the state's unemployment insurance system.",
-  "outlets": [
-   "Beinsure",
-   "BigGo Finance",
-   "Breakingthenews.net",
-   "FOX4KC.com",
-   "KSHB 41 Kansas City",
-   "Law Commentary",
-   "Lawrence Journal-World",
-   "NewsBreak: Local News & Alerts",
-   "The Lawrence Times"
-  ],
-  "pot": 17,
-  "proven": false,
-  "sent": null,
-  "size": 7,
-  "title": "Kansas Declares State of Emergency After AI Cyberattack on Unemployment System",
-  "topic": "Kansas unemployment system cyberattack",
-  "us": 2,
-  "visual": 0,
-  "visual_what": "official documents",
-  "war": false
  },
  "kansas-unemployment-cyberattack": {
   "angle": "Kansas Declares State of Emergency Following Massive AI Cyberattack",
@@ -42814,7 +42799,7 @@
    "USA Today",
    "Ventura County Star"
   ],
-  "pot": 43,
+  "pot": 39,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -43449,18 +43434,18 @@
   "war": false
  },
  "lagos-tower-collapse": {
-  "angle": "Truck Crash Collapses Transmission Towers, Cutting Power in Lagos",
+  "angle": "Truck crashes into TCN tower, collapsing two lines and cutting power in Lagos",
   "event": true,
   "first": "2026-12-26T09:46:34+00:00",
   "first_seen": "2026-12-26T16:34:27+00:00",
   "fresh": true,
   "last_dev": "2026-12-26T09:46:34+00:00",
-  "last_seen": "2026-12-27T14:12:59+00:00",
+  "last_seen": "2026-12-27T15:41:01+00:00",
   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRW41eExUanhkZ3g3VzA3RTNPbXpKbXlrYkprQjNsbFdrOWdabzZPUTNsNTJhMVlCbjVwcGpmckNnQTVzZk54eUFPVG5vVjAxaUVnRkJ1YU96WDZkOVVVWE5mMWFLcmZUN05TdHRFMHJ4VUstZ0tBWllwbnZxUmFqS29RQ0h0c05zaGZ1c3oyUQ?oc=5",
   "next": "Power restoration update",
   "next_date": "2026-12-28",
   "niche": "ENG",
-  "one_line": "A truck collision caused two transmission towers to collapse in Lagos, resulting in widespread power outages.",
+  "one_line": "A truck crash caused the collapse of two transmission towers in Lagos, resulting in widespread power outages.",
   "outlets": [
    "Channels Television",
    "Head Topics",
@@ -43482,10 +43467,10 @@
   "sent": null,
   "size": 6,
   "title": "NISO Restores Supply To Lagos Substations After Tower Collapse",
-  "topic": "Lagos transmission tower collapse",
+  "topic": "Lagos power tower collapse",
   "us": 1,
   "visual": 2,
-  "visual_what": "collapsed towers",
+  "visual_what": "collapsed tower footage",
   "war": false
  },
  "lagos-train-brt-bus-crash": {
@@ -44942,7 +44927,7 @@
    "WANA News Agency",
    "thenationalnews.com"
   ],
-  "pot": 26,
+  "pot": 22,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -44972,7 +44957,7 @@
    "Operativ Məlumat Mərkəzi",
    "WANA News Agency"
   ],
-  "pot": 26,
+  "pot": 22,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -46715,17 +46700,18 @@
   "ytc_at": "2026-12-27T08:21:40+00:00"
  },
  "mandi-tunnel-fire": {
-  "angle": "SUV Catches Fire Inside Himachal Tunnel: Occupants Escape",
+  "angle": "SUV catches fire inside Mandi tunnel, occupants escape",
   "event": true,
   "first": "2026-12-27T04:48:39+00:00",
   "first_seen": "2026-12-27T08:51:02+00:00",
   "fresh": true,
   "last_dev": "2026-12-27T04:48:39+00:00",
-  "last_seen": "2026-12-27T13:43:49+00:00",
-  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVUxHVXdtVFRGalY4V2wzRk5PQTVpTlJOTWZhVFZTd3h6UmFObnR3c0VFYkJGdDNSdmxHdUtfOUJVWEtIUXBFdFI3cDg2V1A1QnRNbHlXQy1idmhOSG9jYXBtYzFRME9raXRVaVRYby1FYXBkX05DM3g0cjF0WVZmYkRibmlUaUQtYVVMOUVJWW1yV3l1OXExTUItb3BUdElhWVAzYmNyY1REdUtWUVp0bkd6aDA?oc=5",
+  "last_seen": "2026-12-27T15:41:01+00:00",
+  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUnF4SnhNWjFQR0dlSjFfcUZvYXZ6TUhVRmdDSjdhYVhNakJEZG1UQ3NScURIVmx2RVVTRi1pNU9EclJjaGxRWGdnM09Xd3UyenQzRTVMbDJ3UzNTLXhuVjJRcFVtT2MzUmZhSUtRZHZSWlhuMEZMbkY4MW1mOUE3Tjd2ZGJiMnd0dHZtQjdaci0xeUd5VWFYTVo3Wnd4WldwYXQ0cmtDc19HRGd5bnpWcWgtRTdwRTVybW80?oc=5",
   "niche": "ROAD",
-  "one_line": "Four tourists escaped after their SUV caught fire inside a tunnel on the Kiratpur-Manali highway in Himachal Pradesh.",
+  "one_line": "Occupants of an SUV escaped safely after their vehicle caught fire inside a tunnel on the Kiratpur-Manali highway in Himachal Pradesh.",
   "outlets": [
+   "ANI News",
    "Asianet Newsable",
    "Big News Network.com",
    "Cityairnews",
@@ -46738,21 +46724,24 @@
    "The Hawk",
    "The New Indian Express",
    "The News Himachal",
+   "The Shillong Times",
    "The Statesman",
    "The Tribune",
+   "The Uttam Hindu",
    "The Week",
    "ThePrint",
-   "socialnews.xyz"
+   "socialnews.xyz",
+   "www.indiagazette.com"
   ],
   "pot": 51,
   "proven": false,
   "sent": null,
   "size": 6,
-  "title": "SUV catches fire inside tunnel in Himachal's Mandi, occupants leap out to escape",
+  "title": "SUV catches fire inside tunnel in Himachal’s Mandi, occupants leap out to escape",
   "topic": "Mandi tunnel fire",
   "us": 0,
   "visual": 3,
-  "visual_what": "tunnel fire aftermath",
+  "visual_what": "tunnel fire footage",
   "war": false
  },
  "mandi-tunnel-suv-fire": {
@@ -47163,7 +47152,7 @@
    "PACOM (.mil)",
    "chinadailyhk"
   ],
-  "pot": 26,
+  "pot": 22,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -47215,7 +47204,7 @@
    "PACOM (.mil)",
    "chinadailyhk"
   ],
-  "pot": 14,
+  "pot": 10,
   "proven": false,
   "sent": null,
   "size": 3,
@@ -47241,7 +47230,7 @@
    "PACOM (.mil)",
    "chinadailyhk"
   ],
-  "pot": 21,
+  "pot": 17,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -47267,7 +47256,7 @@
    "PACOM (.mil)",
    "chinadailyhk"
   ],
-  "pot": 5,
+  "pot": 1,
   "proven": false,
   "sent": null,
   "size": 3,
@@ -48077,7 +48066,7 @@
    "WHAS11",
    "WLKY"
   ],
-  "pot": 9,
+  "pot": 5,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -49289,19 +49278,19 @@
   "war": false
  },
  "meghalaya-mine-blast": {
-  "angle": "Meghalaya Mine Blast Death Toll Rises to 10",
+  "angle": "Meghalaya coal mine blast death toll rises to 10",
   "cap_skipped": "2026-12-25T21:23:32+00:00",
   "event": true,
   "first": "2026-12-25T07:43:14+00:00",
   "first_seen": "2026-12-25T12:26:35+00:00",
   "fresh": true,
   "last_dev": "2026-12-27T13:43:49+00:00",
-  "last_seen": "2026-12-27T13:43:49+00:00",
+  "last_seen": "2026-12-27T15:41:01+00:00",
   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcHpGeFNCd1J6SjFMZVo5LUNDRW9WNURnN204ajl2WEt6ckJhN0Z2ZUlUbW1sTVpKRW92R2x3WGVMLXdwOGtBak9uT290YmxEeDZ4dG9tZVUxeGVaMjZpOHF2UjB2Y1EzU1FzS244UVE0XzhacWpLVFlnMlc3clJPTFIyNjFRMUdjdGtXTFYtZ0lNSDNXa0IyWUxiQy1Ma0xkaU1Ic0dZN1dWd9IBrAFBVV95cUxPekdCZl8xbUlOOXJZTnpJbU1wOXJ1NWpsSEZ4SEFwWjB6eFlfOHpGQUc4dnNLempWQ2NqNElQZWkxbkE5NXB0U3B6WlNzQks0aHVrYlF1Tktmd0dmX2VvZmhTUTdvWjRGZkdWTDJ1dzZweVVUNzQ3QTRldlE3U2puR0puQzJnbzFvNG00NEZ6aE5lOXN2b3VVRERXV2kwWEZLYkptRmZyUzdUSFZq?oc=5",
-  "next": "official safety inquiry",
+  "next": "SIT investigation report",
   "next_date": "2027-01-27",
-  "niche": "ENG",
-  "one_line": "The death toll from the East Jaintia Hills coal mine blast has risen to 10, with a special investigation team formed.",
+  "niche": "DISASTER",
+  "one_line": "A coal mine blast in Meghalaya, India, has resulted in 10 deaths, with an SIT investigation now underway.",
   "outlets": [
    "740 The FAN",
    "8AM Media",
@@ -49399,7 +49388,7 @@
   "topic": "Meghalaya coal mine blast",
   "us": 1,
   "visual": 2,
-  "visual_what": "rescue operations",
+  "visual_what": "photos of site",
   "war": false
  },
  "meghalaya-mine-blast-autopsies": {
@@ -52814,7 +52803,7 @@
    "The Daily Star Lebanon",
    "The Peninsula Qatar"
   ],
-  "pot": 50,
+  "pot": 46,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -53645,37 +53634,6 @@
    "x": 32
   }
  },
- "navajo-nation-dog-attack": {
-  "angle": "Navajo Nation Doctor Mauled to Death by Stray Dogs",
-  "event": true,
-  "first": "2026-12-21T16:20:03+00:00",
-  "first_seen": "2026-12-22T11:11:47+00:00",
-  "fresh": true,
-  "last_dev": "2026-12-21T20:27:34+00:00",
-  "last_seen": "2026-12-22T15:36:25+00:00",
-  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUllmMms2RnJWZHlLYzZESHJsd2c5RHdQcjJ1ZGdrMWpDaGM5QXJySEZndFZlTWthUzdTT0NlN0NCS2NIYVRBbDh6dndtY2hHWnU0dlRZM0d1VzhXN3BTbjByT2FNNE1hLTRLNTFocW1IRkJYOWFEbzdkQzczNkxGVkVuUzV4eWdUSTlFYU01VkxlRlp3cFZFYlVXREhqOUpuR2RPWWF6QnRaZUQtNlE5UmkxNA?oc=5",
-  "next": "official investigation report",
-  "next_date": "2027-01-05",
-  "niche": "ANIMALS",
-  "one_line": "A family doctor was mauled to death by stray dogs on the Navajo Nation, renewing concerns about feral dog populations.",
-  "outlets": [
-   "1News",
-   "Daily Mail",
-   "New York Post",
-   "PBS",
-   "Tri City Record"
-  ],
-  "pot": 21,
-  "proven": false,
-  "sent": null,
-  "size": 7,
-  "title": "Death of beloved doctor on the Navajo Nation renews concerns about stray dogs",
-  "topic": "Navajo Nation dog attack",
-  "us": 2,
-  "visual": 1,
-  "visual_what": "photos",
-  "war": false
- },
  "nba-las-vegas-expansion": {
   "angle": "NBA owners approve Las Vegas expansion team",
   "event": false,
@@ -53861,18 +53819,18 @@
   "war": false
  },
  "neelum-valley-bridge-collapse": {
-  "angle": "Bridge collapses into Neelum River, rescue operation underway",
+  "angle": "Newly built iron bridge collapses into Neelum River, 20 rescued",
   "event": true,
   "first": "2026-12-26T18:12:21+00:00",
   "first_seen": "2026-12-26T19:59:13+00:00",
   "fresh": true,
   "last_dev": "2026-12-26T18:12:21+00:00",
-  "last_seen": "2026-12-27T15:11:29+00:00",
+  "last_seen": "2026-12-27T15:41:01+00:00",
   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNDB4TnBqcXIxVXFCRC13RW9xZkFFaUpjV21GR2Mza3hMUTk3cmJvcU9wZW5uY084UW1DREJ1RDFLNUtsMy1pZUZIbll0N3dIUWd2Tmpva2N1cUI1eUdqMGI2aklvRFo1aGZFUlJvSFNNTURyRTVsTUctcDRXRkp3WmF4emwwbTQxOWRWVmNlN1poQ0lYYUp6clJRS29kQdIBpgFBVV95cUxQNF8wazFTdlJKSnZDeFZKZXNlVnhLZnUzbi1ZYTluenNxd0NDWWVUcm9wTWF0cUtCN0VCY1VsOVZoaWJuTFlEbHFqOUJxQm14NnAzTDFadEZtNXAwTnFNY2h0NUxyVDRwd0pCSGpCb2RZcW5mSWdrd2U2MFZ2S2dqTWdFc1BYalNPUEpJUmxIQ3BRbEUzTHRVR1ItSHhWTXJ4c21DcUVR?oc=5",
   "next": "rescue update",
   "next_date": "2026-12-28",
   "niche": "ENG",
-  "one_line": "An iron bridge collapse in Pakistan's Neelum Valley leaves several people swept away in the river.",
+  "one_line": "Twenty people were rescued after a newly built iron bridge collapsed into the Neelum River in Sharda, Azad Kashmir.",
   "outlets": [
    "24 News HD",
    "24NewsHD",
@@ -53889,7 +53847,7 @@
   "topic": "Neelum Valley bridge collapse",
   "us": 1,
   "visual": 2,
-  "visual_what": "bridge collapse",
+  "visual_what": "bridge collapse video",
   "war": false
  },
  "nepa-plane-crash-ohio": {
@@ -53993,18 +53951,18 @@
   "war": false
  },
  "nepal-helicopter-crash": {
-  "angle": "All 4 killed in Nepal helicopter crash while transporting equipment",
+  "angle": "All 4 killed in Nepal helicopter crash while transporting hydropower equipment",
   "event": true,
   "first": "2026-12-26T16:15:02+00:00",
   "first_seen": "2026-12-27T07:23:12+00:00",
   "fresh": true,
   "last_dev": "2026-12-27T14:12:59+00:00",
-  "last_seen": "2026-12-27T15:11:29+00:00",
+  "last_seen": "2026-12-27T15:41:01+00:00",
   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE92djZLWTV1c181M20wMjB2MlMzT1M0WXlac3UzcEgybzdnRjhQVmVBTVI4ZTVnRGVEVWl6ckxQQ0tTWlNkTW1CaC1OYjRuajJXUG5NNUNFR2hfbk5qZS0xVDB1eDJUcW9ueDI1WWlTcEk2TUU?oc=5",
-  "next": "NTSB-style investigation report",
+  "next": "official investigation report",
   "next_date": "2027-01-27",
   "niche": "FLIGHT",
-  "one_line": "A helicopter carrying hydropower equipment crashed in Nepal's Dolakha district, killing all 4 people on board.",
+  "one_line": "A helicopter crash in Nepal's Dolakha district has killed all 4 people on board while transporting hydropower equipment.",
   "outlets": [
    "ANI News",
    "AP News",
@@ -56470,7 +56428,7 @@
    "NewsBreak: Local News & Alerts",
    "SSBCrack"
   ],
-  "pot": 84,
+  "pot": 80,
   "proven": true,
   "sent": null,
   "size": 8,
@@ -57346,7 +57304,7 @@
    "News12 | Long Island",
    "NewsBreak: Local News & Alerts"
   ],
-  "pot": 62,
+  "pot": 58,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -57599,7 +57557,7 @@
   "first": "2026-12-24T21:10:13+00:00",
   "first_seen": "2026-12-25T05:37:05+00:00",
   "fresh": true,
-  "last_dev": "2026-12-25T00:15:04+00:00",
+  "last_dev": "2026-12-27T15:41:01+00:00",
   "last_seen": "2026-12-26T00:18:57+00:00",
   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQLWlLTmZ6cVBxYkxETFktWFk4T2U4ckJlS2g0ZG4yQlc2bFZJLWRRVVRfRG9xUVNjQWx5ZGRscEtCUmhVeEFDTEJIZ2w5cERKc1NfSnVCUXJKbEVMTDdRMXZiMmhOb1F0WGlEdUg1eVhodVFvU2wzaVFBSU1rV0F0d1Vkdk1JRHBiaUtMaXo5aGNjOTFjNlhHVDVPUXE1a2RLMkptWmFMcldlSnlKckpLWnpQc29VNEpSZHdRQXd4eE9LY0NyQWlXSjJnN19hSUI3LWc3RjRmX0RvdFNDUm5CRtIB6AFBVV95cUxOa0JJcEg5Yk5mWDNPeWJaQ2g4ZlpkSlFGZTR6SU9sa3IzX0hNdFpWbGNMbjdvdG40NEJ0aEVJemFxak5URFVEdjh2TU5rc0stUkkwTDJ5cVBwRDg2T2NVNTNiamNzNnhmeTRURHdPQVU5b2lYSnVZX0F3RHFIWlFGY2dwV3VOeVFDWHRzOWh5LU1UUnluLTRmekNrV0RoWEd5UEc4UGV3ODMtOF9pZHYxN3g3dDZnMGV4T0ZseXlKckVSMklEbzZoR3h6Y1JiYkpia3pZc1ZhdDlpZ2lZSUh5WDMxQ2paR0wz?oc=5",
   "niche": "WEATHER",
@@ -61890,7 +61848,7 @@
    "bsinews.id",
    "gadget.qoo10.co.id"
   ],
-  "pot": 70,
+  "pot": 66,
   "proven": true,
   "sent": null,
   "size": 8,
@@ -62273,7 +62231,7 @@
    "Tribune Online",
    "Vanguard News"
   ],
-  "pot": 22,
+  "pot": 18,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -62305,7 +62263,7 @@
    "TVC News",
    "The Sun Nigeria"
   ],
-  "pot": 16,
+  "pot": 12,
   "proven": false,
   "sent": null,
   "size": 4,
@@ -62941,7 +62899,7 @@
    "Meteo24News",
    "巴士的報"
   ],
-  "pot": 52,
+  "pot": 48,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -63396,16 +63354,17 @@
   "ytc_at": "2026-12-27T11:46:14+00:00"
  },
  "pch-landslide-malibu": {
-  "angle": "Pacific Coast Highway shut down indefinitely after massive landslide",
+  "angle": "Pacific Coast Highway closed indefinitely after massive landslide",
   "event": true,
   "first": "2026-12-26T13:47:04+00:00",
   "first_seen": "2026-12-27T10:18:47+00:00",
   "fresh": true,
   "last_dev": "2026-12-26T13:47:04+00:00",
-  "last_seen": "2026-12-27T10:47:59+00:00",
+  "last_seen": "2026-12-27T15:41:01+00:00",
   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaU9MRzRUQW5NNFBvWkh4QVdreHNkb2M5MmYxUVFpTS16TklNSzNVYXh6RXExZWxyVTUxODZqQkpnN3M2WGhKck9ZRHE3NnRndVBleWFkU0FaTEhRa1pwWm4zNGt0bEhWVzRwME80bmVrTFdaM1IwMDBvTWtwMWpGSnZmUG1pOTBCb1pPSXh0Z2c0RWdfMUNaejZYZmlDQkpZZmgxUk9RSQ?oc=5",
-  "niche": "ROAD",
-  "one_line": "A massive landslide has forced the indefinite closure of the Pacific Coast Highway near Malibu.",
+  "next": "Reopening timeline announcement",
+  "niche": "DISASTER",
+  "one_line": "A major landslide has forced the indefinite closure of the Pacific Coast Highway near Malibu, California.",
   "outlets": [
    "FOX Weather",
    "Havasu News",
@@ -63425,7 +63384,7 @@
   "sent": null,
   "size": 8,
   "title": "Pacific Coast Highway shut down indefinitely after landslide",
-  "topic": "PCH landslide Malibu",
+  "topic": "Malibu PCH landslide",
   "us": 2,
   "visual": 3,
   "visual_what": "aerial landslide video",
@@ -63968,7 +63927,7 @@
    "MiGFlug",
    "NDTV Profit"
   ],
-  "pot": 29,
+  "pot": 25,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -64147,18 +64106,18 @@
   "ytc_at": "2026-12-25T12:26:35+00:00"
  },
  "peru-ecuador-landslides": {
-  "angle": "Death toll climbs to 73 in devastating Peru mudslides",
+  "angle": "Death toll rises to 73 in Peru mudslides linked to El Niño",
   "event": true,
   "first": "2026-12-22T17:29:00+00:00",
   "first_seen": "2026-12-23T11:47:11+00:00",
   "fresh": true,
   "last_dev": "2026-12-22T17:29:00+00:00",
-  "last_seen": "2026-12-27T10:47:59+00:00",
-  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWWxkYXNBY24xMHZoR0F3cnY3ZXBybDFuelRFam9qOWNkSlRGTm8tZGtyN29PaW1LNXVHTk5zRTIxTFlZQnp0V1VsRXFobFotc08zcXpqY0FTZ3VnT3NrdGs0emZoWVVoa2NrZklLTmVwZFFpM3B1emVJZ29ZZ3lrelM4ZHJCOE9PT285SUVjYmkyX1lXVG1mX0R0MGt4RmpveEc3bXNsT2g1ZE5SWGgzTTRvMkk?oc=5",
-  "next": "recovery operations update",
+  "last_seen": "2026-12-27T15:41:01+00:00",
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdlB6dElVYXRTa2VRNFB6RFVUd25LZUNja3dXZGdKWHZSVU1oNzNtaXl3bFItUEg1UE01a2drS0NiUERSZm1MQWFBVUh3NXR2NzRQVmt1M0JTc0ExR3JxRGM5Nl9oSFRmeWlkdWdFQW4tbTZWcElPRWlIb1lwa2hoMmhrb3lEM1NLUWp0aDlyTjBoNGc2Y3BvV2tlUDFINDFicWc0aGFzZEtQQQ?oc=5",
+  "next": "updated casualty figures",
   "next_date": "2026-12-28",
   "niche": "DISASTER",
-  "one_line": "At least 73 people are dead in Peru and 17 in Ecuador following massive mudslides triggered by heavy rains.",
+  "one_line": "Landslides triggered by El Niño have killed at least 73 people in Peru and 17 in Ecuador, with dozens still missing.",
   "outlets": [
    "ABC News - Breaking News, Latest News and Videos",
    "AFP.com",
@@ -64167,12 +64126,15 @@
    "Antigua News",
    "Around Prague",
    "BNO News",
+   "Bol News",
    "Business Upturn",
    "Channels Television",
+   "Dailyhunt",
    "Dayton Daily News",
    "Egyptian Gazette",
    "Euronews.com",
    "France 24",
+   "Free Press Journal",
    "Head Topics",
    "Howl.link",
    "International Business Times",
@@ -64184,6 +64146,7 @@
    "News of Bahrain",
    "Oskaloosa Herald",
    "Prokerala",
+   "Qatar Tribune",
    "Radio Rebelde -",
    "Radio Royal",
    "Saudi Gazette",
@@ -64199,11 +64162,13 @@
    "The Korea Times",
    "The New Nation",
    "The Straits Times",
+   "The Times of India",
    "Toronto Star",
    "Traders Union",
    "Uzalendo News",
    "Yahoo",
    "eNCA",
+   "informeia.com",
    "theopenpress.in",
    "www.mojkraj.hr",
    "Українські Національні Новини (УНН)",
@@ -64213,11 +64178,11 @@
   "proven": false,
   "sent": null,
   "size": 8,
-  "title": "APTOPIX Peru Mudslide",
+  "title": "Ecuador floods and landslides linked to El Niño leave at least 17 dead",
   "topic": "Peru and Ecuador landslides",
   "us": 1,
   "visual": 3,
-  "visual_what": "aerial aftermath",
+  "visual_what": "landslide aftermath",
   "war": false
  },
  "peru-ecuador-mudslides": {
@@ -66613,7 +66578,7 @@
    "Dakota News Now",
    "NewsBreak: Local News & Alerts"
   ],
-  "pot": 20,
+  "pot": 16,
   "proven": false,
   "sent": null,
   "size": 4,
@@ -67056,6 +67021,34 @@
   "visual_what": "crash site photos",
   "war": true
  },
+ "poland-drone-incursion": {
+  "angle": "Suspected Russian drone crashes in Poland following missile strikes in Ukraine",
+  "event": true,
+  "first": "2026-12-26T20:09:00+00:00",
+  "first_seen": "2026-12-27T15:41:01+00:00",
+  "fresh": true,
+  "last_dev": "2026-12-26T20:09:00+00:00",
+  "last_seen": "2026-12-27T15:41:01+00:00",
+  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB5enh3eklSazBBc1FtRUxTZ2k4VUpvREU1cXJTdEpUR2RNZ0QyUExUZFRJQ05lOWZCaDhsdzBQWFJRV3l2aXJ1QlZ1WlVIbW52d0lUSGg0WkJOX0RMTG82aWFGOU05RGVCN0h0TXByTmQyZVZxZnp3UjA1ekJPTkXSAYQBQVVfeXFMT3IzZWxUcHRHSnBKVEl0TXpxMDQ5OW90RFJ6c0RTSDVPMl9MSFFTSUM1RFNfcE5ReFYtSG9hQVVwc1BEbXZBSUxBbzB2MmFsejV3aWtVdHFKalJMNDRBeTBWbGFoR1NtT1g3aTZveFhrMmNIdmdRa0E0MkdNNzNYU0E1OVZL?oc=5",
+  "niche": "MILITARY",
+  "one_line": "A suspected Russian drone crashed in southeastern Poland after the country intercepted a Russian reconnaissance aircraft.",
+  "outlets": [
+   "BGNES",
+   "LIGA.net",
+   "The Hill",
+   "Наша Ніва"
+  ],
+  "pot": 53,
+  "proven": false,
+  "sent": null,
+  "size": 7,
+  "title": "Russian strikes kill 10 in Ukraine as Poland, Moldova report drone incursions",
+  "topic": "Poland drone crash",
+  "us": 1,
+  "visual": 1,
+  "visual_what": "drone debris photos",
+  "war": true
+ },
  "poland-russian-drone-crash": {
   "angle": "Russian Drone Crashes in Poland After Airspace Violation",
   "event": true,
@@ -67437,7 +67430,7 @@
    "Kashmir Life",
    "The Daily Jagran"
   ],
-  "pot": 45,
+  "pot": 41,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -68404,7 +68397,7 @@
    "NCPR: North Country Public Radio",
    "Syracuse.com"
   ],
-  "pot": 32,
+  "pot": 28,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -69207,7 +69200,7 @@
    "The Independent",
    "ThePrint"
   ],
-  "pot": 7,
+  "pot": 3,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -69605,18 +69598,18 @@
   "war": false
  },
  "rehoboth-bridge-collapse": {
-  "angle": "Truck left teetering over collapsed bridge in Rehoboth",
+  "angle": "Truck left teetering after partial bridge collapse in Rehoboth",
   "event": true,
   "first": "2026-12-26T18:52:46+00:00",
   "first_seen": "2026-12-26T19:59:13+00:00",
   "fresh": true,
   "last_dev": "2026-12-26T18:52:46+00:00",
-  "last_seen": "2026-12-27T15:11:29+00:00",
+  "last_seen": "2026-12-27T15:41:01+00:00",
   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUHE3a21seU5TazdEWEgtM1h6OFdWcFpPbHUxckNJMTdwQVpDV1dhZE42azhTYlotTjJ2ZnZQMDMxZEN6N1BtZzlibVV4TjgtTUVkTVAwZk41YTBkSHNNRkNxdGRXOHY3Z2VLWmdDZUUxR2xxNGxzeHp6VHBNVVdZQ2RheDFxRFdIV2p2UXlaTGxKMFk4QzhfamdhNF9BNUJlS19EedIBqgFBVV95cUxOVG9OUWhXenpmOEdtQ2Q2VWMxX1MwdVVMVHc4S21vdUx1ZmVSMjlxZlFaVFhhZVh4eF9uTXhmWFhfdW0xd1cxWFFpWVZTZV9iTzJLbmlmLXJKbE9lMUIxMEhTZWYzWkpzdlU3cnlpY3hDSmtkQTFIMlFOUkExT2g4c0Z6Q09ZSmg2S0ZCbTk2QlZHUGJ4NXRzRVBJel9ocVEtN1BkWFZMNDVXQQ?oc=5",
-  "next": "bridge repair update",
+  "next": "bridge repair timeline",
   "next_date": "2026-12-29",
   "niche": "ENG",
-  "one_line": "A bridge in Rehoboth partially collapsed during a storm, leaving a truck teetering over the edge.",
+  "one_line": "A partial bridge collapse in Rehoboth has left a truck teetering over the structure following recent storms.",
   "outlets": [
    "Boston 25 News",
    "Hoodline",
@@ -69637,7 +69630,7 @@
   "topic": "Rehoboth bridge collapse",
   "us": 2,
   "visual": 3,
-  "visual_what": "teetering truck",
+  "visual_what": "truck on bridge",
   "war": false,
   "yt_best": {
    "channel": "Live Storms Media",
@@ -69949,7 +69942,7 @@
    "Dakota News Now",
    "NewsBreak: Local News & Alerts"
   ],
-  "pot": 15,
+  "pot": 11,
   "proven": false,
   "sent": null,
   "size": 4,
@@ -70524,7 +70517,7 @@
    "NewsBreak: Local News & Alerts",
    "WGRZ"
   ],
-  "pot": 48,
+  "pot": 44,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -71689,32 +71682,33 @@
  "saudi-tanker-projectile-strike": {
   "angle": "Tanker catches fire after projectile strike off Saudi Arabia",
   "event": true,
-  "first": "2026-12-27T08:31:41+00:00",
+  "first": "2026-12-27T08:05:21+00:00",
   "first_seen": "2026-12-27T11:17:10+00:00",
   "fresh": true,
   "last_dev": "2026-12-27T08:31:41+00:00",
-  "last_seen": "2026-12-27T14:42:18+00:00",
-  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQV3lvaFZqdXhqOEJfMnVvTlRDREtkb3BXaVUtYTlMbTRFMVg3MVd3OHItZXNOWVp5SzNzYnNTanlBc1VvdnVLYjhNUVBzcUw2ODlyZTRuZmU3LWhSUllxOWpka0EwVVBubVNzalgyMXJuNmtZOG12cjZpMUJ1QjFHTXpNdmVacU9Jc21TYnd0UHlXSmgtMENSOFlkYnpqSFRFVGx5Rm5TOWZhRzhxbWtkdVVjUmtmVjB4VEVJaGpCcWRLUQ?oc=5",
+  "last_seen": "2026-12-27T15:41:01+00:00",
+  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVGlRVWpmNmhoM01xNktFaXZHRHpaZGU0MjE3ZUVTcUllczBVWERTRjFQUm8ydTIxbk9jUVVFMGszMmJOMkMwcjA0eTBOd1RsLWhNUW9RVnAxSWtsS1dzc0pZOV9CcDAtOVlURF82UHVVZVpReGZpLWxTUFlscEE5MWRaekJwTzhhNEJ4NjFjaFlWbDlieW1JSlF2NFZHWFhNN0Z3V3lOSHRPZmNnYlhnWEpnd3NDc25E0gHIAUFVX3lxTE9ldWp5V0dTVU9sU2I5aWE0TEJqLTA2ME9MV0NxWUNWWW9wUmR0WVZvdDhtWExtV0F6YVZBdHh1NHVTMEswcnZ2SEVaNDJBQmpIcXNTVXI5LXI4UUdNLTJ2bGZIRno3MXl4ckFia0pCRndCQTJWaF9kZEVucTlCX1owTF9wQ3NJQUdJbXFNYmE5b2lQcDR4alF2UkZ5eW9yZERnak5PakcyNHVvU0NITUhmLU5kbUpaZzNMUGU4NFNaWHAxcDltRlJK?oc=5",
   "next": "vessel damage assessment",
   "next_date": "2026-12-28",
   "niche": "BOAT",
-  "one_line": "A tanker caught fire near Jubail, Saudi Arabia, following a projectile strike.",
+  "one_line": "A tanker caught fire near Jubail, Saudi Arabia, following a projectile strike, according to maritime authorities.",
   "outlets": [
    "Anadolu Ajansı",
    "AzerNews",
    "Mena FN",
    "Operativ Məlumat Mərkəzi",
-   "UA.NEWS"
+   "UA.NEWS",
+   "US Muslims"
   ],
   "pot": 58,
   "proven": false,
   "sent": null,
   "size": 7,
   "title": "Tanker catches fire after projectile strike off Saudi Arabia: UK maritime agency",
-  "topic": "Saudi tanker fire",
+  "topic": "Saudi Arabia tanker strike",
   "us": 1,
   "visual": 2,
-  "visual_what": "burning tanker",
+  "visual_what": "tanker fire footage",
   "war": true
  },
  "saudi-tanker-strike": {
@@ -72999,52 +72993,6 @@
   },
   "ytc_at": "2026-12-23T10:48:51+00:00"
  },
- "seattle-winter-storm-chaos": {
-  "angle": "Seattle Snow Chaos: 5 Inches of Snow Shuts Down Sea-Tac",
-  "event": true,
-  "first": "2026-12-22T01:54:25+00:00",
-  "first_seen": "2026-12-22T15:36:25+00:00",
-  "fresh": true,
-  "last_dev": "2026-12-24T10:35:39+00:00",
-  "last_seen": "2026-12-22T15:36:25+00:00",
-  "link": "https://youtu.be/obW2beE7gDQ",
-  "niche": "WEATHER",
-  "one_line": "A surprise snowstorm in Seattle dumped 5 inches of snow, causing massive flight cancellations and power outages.",
-  "outlets": [],
-  "pot": 62,
-  "proven": false,
-  "sent": null,
-  "size": 8,
-  "title": "Sea-Tac was told to prepare for 'tenth-inch' of snow, got 5 inches instead: Chaos ensued",
-  "topic": "Seattle winter storm",
-  "us": 2,
-  "visual": 3,
-  "visual_what": "snow-covered airport",
-  "war": false,
-  "yt_best": {
-   "channel": "DeFranco News Clips",
-   "hours": 63.4,
-   "title": "5 Inches of Snow Just Broke Seattle’s Entire Airport & Power Grid",
-   "vid": "APyl2CLMSSg",
-   "views": 1060300,
-   "vph": 16716,
-   "x": 0
-  },
-  "ytc": {
-   "best": {
-    "channel": "DeFranco News Clips",
-    "hours": 63.4,
-    "title": "5 Inches of Snow Just Broke Seattle’s Entire Airport & Power Grid",
-    "vid": "APyl2CLMSSg",
-    "views": 1060300,
-    "vph": 16716
-   },
-   "best_vph": 16716,
-   "footage": false,
-   "n": 8
-  },
-  "ytc_at": "2026-12-24T11:34:04+00:00"
- },
  "seattle-winter-storm-december-2026": {
   "angle": "Seattle Snow Shutdown: 500+ Flights Canceled, 500k Without Power",
   "event": true,
@@ -73941,24 +73889,25 @@
   "war": true
  },
  "serbia-drone-shootdown": {
-  "angle": "Serbian military downs drone near explosives plant",
+  "angle": "Serbian military shoots down unidentified drone near Prva Iskra explosives plant",
   "event": true,
   "first": "2026-12-26T19:37:05+00:00",
   "first_seen": "2026-12-27T09:49:34+00:00",
   "fresh": true,
   "last_dev": "2026-12-27T14:12:59+00:00",
-  "last_seen": "2026-12-27T15:11:29+00:00",
+  "last_seen": "2026-12-27T15:41:01+00:00",
   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdVFOYVdIbjBQVVd0MGF0SUw3SHN2amFKTFZERUdudmM1MlM1V1VzMEdvSi1iYmdEYTBNNllnTzE4a3MxWW41OEFlenFmcDQ0bGs0blNhR3VPczVyT0M2WDV6cXdub21ZQWN4bXc0NTZLMjZXT1J5dkIxV1MxNVJLdHRrdlgxSHhQMHFNRmxSblNqME01bG1uUHpoNXpsYVIweGNnSDBQMGxGckdVYlNxbWp2M2hHa1RJY3VRWNIBuAFBVV95cUxPMVRYQkVJaXZSTjQ4a3A4c2tjRmEzYmVFaWQzMFdWbDhZT3VfVGNkYmtnbUhZSXVZeWdhM001dWN0S1c3ZEMtcEhFX0Y3ckFLeG5ySU80b0dxREJFSmdGNDJSNEhxNVAyZ0NLaHdaUE4tOEEtUi1UZlFuMlJfTjBoc3dPbTNvcEZpMHNFT1pENjFBVTg1UE5rbTFiSmJCV3FPdENsQV9HVWRjSE5XLWZZTFFIYS05SXl1?oc=5",
   "next": "drone origin report",
   "next_date": "2026-12-29",
   "niche": "MILITARY",
-  "one_line": "The Serbian military shot down an unknown drone near the Prva Iskra explosives plant.",
+  "one_line": "The Serbian military shot down an unidentified drone near the Prva Iskra explosives plant, the site of a previous explosion.",
   "outlets": [
    "RBC-Ukraine",
    "The New Voice of Ukraine",
    "UkrMedia News",
    "ukraine-magazine.bsky.social",
-   "ukranews"
+   "ukranews",
+   "Мілітарний"
   ],
   "pot": 47,
   "proven": false,
@@ -73968,7 +73917,7 @@
   "topic": "Serbia drone shootdown",
   "us": 1,
   "visual": 1,
-  "visual_what": "military footage",
+  "visual_what": "drone debris photos",
   "war": true
  },
  "serbia-drone-shot-down": {
@@ -74728,7 +74677,7 @@
    "dukagjini.com",
    "جريدة القدس"
   ],
-  "pot": 34,
+  "pot": 30,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -75246,7 +75195,7 @@
    "The Guardian",
    "The Times"
   ],
-  "pot": 28,
+  "pot": 24,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -75272,7 +75221,7 @@
    "The Guardian",
    "The Times"
   ],
-  "pot": 4,
+  "pot": 0,
   "proven": false,
   "sent": null,
   "size": 4,
@@ -75326,7 +75275,7 @@
    "The Guardian",
    "The Times"
   ],
-  "pot": 23,
+  "pot": 19,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -75613,7 +75562,7 @@
    "zacsprint.bsky.social",
    "Українська правда"
   ],
-  "pot": 6,
+  "pot": 2,
   "proven": true,
   "sent": null,
   "size": 9,
@@ -78016,7 +77965,7 @@
    "조선일보",
    "파이낸셜뉴스"
   ],
-  "pot": 58,
+  "pot": 70,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -78025,7 +77974,30 @@
   "us": 1,
   "visual": 3,
   "visual_what": "oil spill and damaged tankers",
-  "war": false
+  "war": false,
+  "yt_best": {
+   "channel": "News24",
+   "hours": 43.0,
+   "title": "Two tankers collide off South Korea causing large oil spill",
+   "vid": "6a0QNYYpGAc",
+   "views": 11568,
+   "vph": 269,
+   "x": 0
+  },
+  "ytc": {
+   "best": {
+    "channel": "News24",
+    "hours": 43.0,
+    "title": "Two tankers collide off South Korea causing large oil spill",
+    "vid": "6a0QNYYpGAc",
+    "views": 11568,
+    "vph": 269
+   },
+   "best_vph": 269,
+   "footage": false,
+   "n": 5
+  },
+  "ytc_at": "2026-12-27T15:41:01+00:00"
  },
  "south-korea-tanker-oil-spill": {
   "angle": "South Korea Battles Major Oil Spill After Tanker Collision Off Jindo",
@@ -78082,19 +78054,19 @@
   "war": false
  },
  "south-sudan-helicopter-crash": {
-  "angle": "Military helicopter crash in South Sudan kills 15",
+  "angle": "Military helicopter crash in South Sudan kills all 15 aboard",
   "cap_skipped": "2026-12-26T18:31:38+00:00",
   "event": true,
   "first": "2026-12-25T18:30:00+00:00",
   "first_seen": "2026-12-26T13:38:46+00:00",
   "fresh": true,
   "last_dev": "2026-12-27T04:56:40+00:00",
-  "last_seen": "2026-12-27T14:12:59+00:00",
-  "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE92djZLWTV1c181M20wMjB2MlMzT1M0WXlac3UzcEgybzdnRjhQVmVBTVI4ZTVnRGVEVWl6ckxQQ0tTWlNkTW1CaC1OYjRuajJXUG5NNUNFR2hfbk5qZS0xVDB1eDJUcW9ueDI1WWlTcEk2TUU?oc=5",
+  "last_seen": "2026-12-27T15:41:01+00:00",
+  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA5Ym11dFpkTTZtS0FWWFcxRHNDOGctMFhDNTEza2FQWFBwenEzamZHVVU2aFJMRG5faFVUbmhMZkpoRVoyNVFFYXRKTE1qVDJJeUlkRjZZblNQRHF6bnF3X0t6OHctek42YThWaTROOA?oc=5",
   "next": "official investigation report",
   "next_date": "2027-01-27",
   "niche": "FLIGHT",
-  "one_line": "A military helicopter crash in South Sudan has killed 15 people.",
+  "one_line": "A military helicopter crash in South Sudan has resulted in the deaths of all 15 people on board.",
   "outlets": [
    "1News.az",
    "AP News",
@@ -78176,7 +78148,7 @@
   "proven": true,
   "sent": null,
   "size": 8,
-  "title": "A helicopter crash on a Nepal mountain kills all 4 aboard",
+  "title": "South Sudan Helicopter Crash Kills All 15 Aboard",
   "topic": "South Sudan helicopter crash",
   "us": 1,
   "visual": 2,
@@ -80457,18 +80429,18 @@
   }
  },
  "st-petersburg-stabbing": {
-  "angle": "4 dead, including 3 children, in St. Petersburg apartment stabbing",
+  "angle": "4 dead, including 3 children, in St. Petersburg stabbing",
   "event": true,
   "first": "2026-12-26T11:49:48+00:00",
   "first_seen": "2026-12-26T19:59:13+00:00",
   "fresh": true,
   "last_dev": "2026-12-26T12:33:00+00:00",
-  "last_seen": "2026-12-27T13:14:41+00:00",
-  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNLVZhQjF2Nlc5ZWcwT01jN05TT2NlQzNVQXNxZGdVYTlKYkc0WVN3ekZDOHJPWWNZVmJPZ0hsT0YtVndsMjJTRTNzTTRFTUQ2X0pvMTJpYnVNRmEyNHk4aDNWVS0xNzVmM0dZaWdsbGR3UWhQcjA3UTlfaDFvQjJwQnZ1V2dERERPVUV1UXJVTVRCUQ?oc=5",
-  "next": "police press conference",
+  "last_seen": "2026-12-27T15:41:01+00:00",
+  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNlNqQmtLRWw2bDgwYjdQbzZKb3lrTkVlaEhXalpwYUplZHVPNWJqbUs1XzB6by1td2Uxc2RZWkZjSzhIYzhRejd0WEd1QzdvV3pHUlRwaV9CY1UxUnhaY2JHR016OGdFcENtSmhRQjNyVF8yaGlEZEFBZ3NZaFhDalkxdFR2bk1JZVUxLTF6TlJnQQ?oc=5",
+  "next": "Arraignment of suspect",
   "next_date": "2026-12-28",
   "niche": "CRIME",
-  "one_line": "A mother and three children were found dead in a St. Petersburg, Florida, apartment following a stabbing incident.",
+  "one_line": "A stabbing at a St. Petersburg, Florida apartment has left four people dead, including three children.",
   "outlets": [
    "13WHAM-TV",
    "6abc Philadelphia",
@@ -80486,10 +80458,13 @@
    "Reuters",
    "Rolling Out",
    "Tampa Bay 28",
+   "The Guardian",
    "The New York Times",
    "The Times of India",
    "WBIR",
+   "WMUR",
    "WPDE",
+   "WPSD Local 6",
    "WSB-TV",
    "WSET",
    "Yahoo",
@@ -80501,8 +80476,8 @@
   "proven": false,
   "sent": null,
   "size": 9,
-  "title": "Mother and 3 Children Killed in Murder-Suicide Attempt in Florida",
-  "topic": "St. Petersburg murder-suicide",
+  "title": "Three children are among 4 killed in a stabbing at an apartment in Florida",
+  "topic": "St. Petersburg Florida stabbing",
   "us": 2,
   "visual": 2,
   "visual_what": "crime scene photos",
@@ -80648,7 +80623,7 @@
    "아시아경제",
    "파이낸셜뉴스"
   ],
-  "pot": 66,
+  "pot": 62,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -81196,7 +81171,7 @@
    "Facebook",
    "Sada Elbalad English"
   ],
-  "pot": 31,
+  "pot": 27,
   "proven": false,
   "sent": null,
   "size": 4,
@@ -81224,7 +81199,7 @@
    "Facebook",
    "Sada Elbalad English"
   ],
-  "pot": 45,
+  "pot": 41,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -81251,7 +81226,7 @@
    "MLQ.ai",
    "Sada Elbalad English"
   ],
-  "pot": 37,
+  "pot": 33,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -81287,7 +81262,7 @@
    "Al Jazeera",
    "Sada Elbalad English"
   ],
-  "pot": 18,
+  "pot": 14,
   "proven": false,
   "sent": null,
   "size": 3,
@@ -81976,7 +81951,7 @@
    "The Shillong Times",
    "samaa tv"
   ],
-  "pot": 18,
+  "pot": 14,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -82004,7 +81979,7 @@
    "Euro Weekly News",
    "Modern.az"
   ],
-  "pot": 18,
+  "pot": 14,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -82034,7 +82009,7 @@
    "Euro Weekly News",
    "Modern.az"
   ],
-  "pot": 25,
+  "pot": 21,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -82210,7 +82185,7 @@
    "BGNES",
    "Euronews.com"
   ],
-  "pot": 32,
+  "pot": 28,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -82655,7 +82630,7 @@
    "NewsBytes",
    "Quartz"
   ],
-  "pot": 19,
+  "pot": 15,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -82896,7 +82871,7 @@
    "prameyanews.com",
    "İlke Haber Ajansı"
   ],
-  "pot": 48,
+  "pot": 44,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -82965,7 +82940,7 @@
    "WION",
    "prameyanews.com"
   ],
-  "pot": 48,
+  "pot": 44,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -83077,7 +83052,7 @@
    "Operativ Məlumat Mərkəzi",
    "WANA News Agency"
   ],
-  "pot": 26,
+  "pot": 22,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -83110,7 +83085,7 @@
    "Reuters",
    "WANA News Agency"
   ],
-  "pot": 26,
+  "pot": 22,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -83336,7 +83311,7 @@
    "prameyanews.com",
    "www.theuttamhindu.com"
   ],
-  "pot": 48,
+  "pot": 44,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -83601,7 +83576,7 @@
    "The Daily Star Lebanon",
    "The Peninsula Qatar"
   ],
-  "pot": 43,
+  "pot": 39,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -84564,7 +84539,7 @@
    "News24",
    "Nine.com.au"
   ],
-  "pot": 14,
+  "pot": 10,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -84781,7 +84756,7 @@
    "WFLA",
    "https://www.rnews.news/"
   ],
-  "pot": 39,
+  "pot": 35,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -86668,7 +86643,7 @@
    "AP News",
    "BBC"
   ],
-  "pot": 38,
+  "pot": 34,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -88630,7 +88605,7 @@
    "Around Prague",
    "Türkiye Today"
   ],
-  "pot": 39,
+  "pot": 35,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -88982,7 +88957,7 @@
    "www.nampa.org",
    "İlke Haber Ajansı"
   ],
-  "pot": 28,
+  "pot": 24,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -89088,7 +89063,7 @@
    "UA.NEWS",
    "WANA News Agency"
   ],
-  "pot": 26,
+  "pot": 22,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -89460,7 +89435,7 @@
    "The Straits Times",
    "Yahoo"
   ],
-  "pot": 38,
+  "pot": 34,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -91775,7 +91750,7 @@
    "SSBCrack",
    "Tempo.co English"
   ],
-  "pot": 76,
+  "pot": 72,
   "proven": true,
   "sent": null,
   "size": 8,
@@ -91999,7 +91974,7 @@
    "mibolsillo.co",
    "news.sbs.co.kr"
   ],
-  "pot": 88,
+  "pot": 84,
   "proven": true,
   "sent": null,
   "size": 10,
@@ -92495,7 +92470,7 @@
    "아시아경제",
    "파이낸셜뉴스"
   ],
-  "pot": 68,
+  "pot": 64,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -92600,7 +92575,7 @@
    "아시아경제",
    "파이낸셜뉴스"
   ],
-  "pot": 74,
+  "pot": 70,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -93293,7 +93268,7 @@
    "아시아경제",
    "파이낸셜뉴스"
   ],
-  "pot": 74,
+  "pot": 70,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -93346,7 +93321,7 @@
    "News12 | Westchester",
    "NewsBreak: Local News & Alerts"
   ],
-  "pot": 62,
+  "pot": 58,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -93448,7 +93423,7 @@
    "PACOM (.mil)",
    "chinadailyhk"
   ],
-  "pot": 14,
+  "pot": 10,
   "proven": false,
   "sent": null,
   "size": 3,
@@ -96302,13 +96277,13 @@
   "ytc_at": "2026-12-24T09:06:59+00:00"
  },
  "winterport-boat-fire": {
-  "angle": "Man found dead after Christmas boat fire in Maine",
+  "angle": "Man found dead after Christmas Day boat fire in Winterport",
   "event": true,
   "first": "2026-12-26T17:26:26+00:00",
   "first_seen": "2026-12-27T05:25:56+00:00",
   "fresh": true,
   "last_dev": "2026-12-26T17:26:26+00:00",
-  "last_seen": "2026-12-27T15:11:29+00:00",
+  "last_seen": "2026-12-27T15:41:01+00:00",
   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPd25wQnFSNmFGcFNtaTdJbUNyNUZIWXJIXzFZMTZQcXpiZXBOSmRZejNYWnFXTHY4UnJERFFXejZCZmhVRW1xR2xJVXhrUUhvRDJNU2YxVERvZHI2SVB2Sk96anhlMFY5ek5JeTVoWG90TzlhOGw4VS1vM2FDX1lnRHpDZFFxdUxoTG9oemZNSkdscHprSV9KaWZCaW1nS3g5dk5J?oc=5",
   "niche": "BOAT",
   "one_line": "A man was found dead following a boat fire in Winterport, Maine, on Christmas Day.",
@@ -96327,7 +96302,7 @@
   "topic": "Winterport boat fire",
   "us": 2,
   "visual": 2,
-  "visual_what": "burnt boat",
+  "visual_what": "fire aftermath photos",
   "war": false
  },
  "winterport-boat-fire-death": {
@@ -96580,35 +96555,6 @@
   "visual_what": "none",
   "war": false
  },
- "xbox-playstation-network-outage": {
-  "angle": "Major Gaming Outage: Xbox and PlayStation Network Down Worldwide",
-  "event": true,
-  "first": "2026-12-22T11:04:46+00:00",
-  "first_seen": "2026-12-22T15:36:25+00:00",
-  "fresh": true,
-  "last_dev": "2026-12-22T11:04:46+00:00",
-  "last_seen": "2026-12-22T15:36:25+00:00",
-  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNM2hBWkZxRVE4YnZRanJhWl94LTYtVVNxd2JmaTFSMGtRVllPalByTUxZbU1IRzVpS2pTNlRPLU9Wci1ZY0psbEVXN2tkVHJsYWMxWTBOZ1pGZlZfLXE5NzRoN3Q5NW5RMjRWc3ZPQU9GODNFSl8yODdwQ01iZ1JWTg?oc=5",
-  "next": "service restoration",
-  "next_date": "2026-12-22",
-  "niche": "TECH",
-  "one_line": "A widespread outage has hit Xbox and PlayStation Network, preventing users globally from signing in or accessing online gaming services.",
-  "outlets": [
-   "Insider Gaming",
-   "The Sun",
-   "The Verge"
-  ],
-  "pot": 25,
-  "proven": false,
-  "sent": null,
-  "size": 7,
-  "title": "Xbox is down, stopping users from signing in and playing games",
-  "topic": "Xbox and PlayStation network outage",
-  "us": 2,
-  "visual": 0,
-  "visual_what": "error screens",
-  "war": false
- },
  "xbox-playstation-outage": {
   "angle": "Major gaming outage: Xbox and PlayStation Network down worldwide",
   "event": true,
@@ -96687,7 +96633,7 @@
    "아시아경제",
    "파이낸셜뉴스"
   ],
-  "pot": 74,
+  "pot": 70,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -96740,7 +96686,7 @@
    "파이낸셜뉴스",
    "헤럴드경제"
   ],
-  "pot": 68,
+  "pot": 64,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -96792,7 +96738,7 @@
    "아시아경제",
    "파이낸셜뉴스"
   ],
-  "pot": 74,
+  "pot": 70,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -96844,7 +96790,7 @@
    "아시아경제",
    "파이낸셜뉴스"
   ],
-  "pot": 66,
+  "pot": 62,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -96902,7 +96848,7 @@
    "아시아경제",
    "파이낸셜뉴스"
   ],
-  "pot": 60,
+  "pot": 56,
   "proven": false,
   "sent": null,
   "size": 7,

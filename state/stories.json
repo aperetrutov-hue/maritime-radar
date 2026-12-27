@@ -105,40 +105,6 @@
   "topic": "Containership acquisition",
   "us": false
  },
- "adorable-pet-products": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -62,
-  "first_seen": "2026-12-20T15:14:32+00:00",
-  "headlines": [
-   "Just 29 Delightfully Adorable Products For Your Equally Adorable Pet"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-20T15:14:32+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNT1BnbEhsVHh4bWZrSWljb0owYTRiSXNHUG5JUlVGVFNpakNqOFlxSDVlN2Y0UDRHYWVRdEZ5dUFNaEhpQnVJSS1pOWFXeVFoNnhXU2VUZk9BTFd1MW1aQXlYV3N2a0Rsd1hpb1hvbG1FQno5MmJGNkk3MTE3R0laekFGUnNCMGloYndwZndzM1l6N25Oemc?oc=5",
-   "published": "2026-12-20T13:01:02+00:00",
-   "title": "Just 29 Delightfully Adorable Products For Your Equally Adorable Pet"
-  },
-  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNT1BnbEhsVHh4bWZrSWljb0owYTRiSXNHUG5JUlVGVFNpakNqOFlxSDVlN2Y0UDRHYWVRdEZ5dUFNaEhpQnVJSS1pOWFXeVFoNnhXU2VUZk9BTFd1MW1aQXlYV3N2a0Rsd1hpb1hvbG1FQno5MmJGNkk3MTE3R0laekFGUnNCMGloYndwZndzM1l6N25Oemc?oc=5",
-  "names": [],
-  "one_line": "A commercial roundup lists pet products.",
-  "recent": [
-   {
-    "published": "2026-12-20T13:01:02+00:00",
-    "source": "BuzzFeed",
-    "trade": false
-   }
-  ],
-  "score": 0,
-  "sources": [
-   "BuzzFeed"
-  ],
-  "title": "Just 29 Delightfully Adorable Products For Your Equally Adorable Pet",
-  "topic": "Pet products roundup",
-  "us": false
- },
  "adyar-tanker-scooter-collision": {
   "alerted": null,
   "big_sent": false,
@@ -4641,43 +4607,6 @@
   "topic": "Coral Princess overboard rescue",
   "us": true
  },
- "coram-single-car-crash": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -52,
-  "first_seen": "2026-12-20T15:14:32+00:00",
-  "headlines": [
-   "Sfico Paul, of Medford, and Darren Rampersaud, of Greenlawn, killed in single-car crash in Coram"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-20T15:14:32+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSEJlaDdmOUxXTk42TVdFUUF0M0RfVUt1U1oxbnAtaHhEWWJSc0ZDUlpFa2xDS3dLemJUSy1Cempob195SHZTa2RfSFNQWXIwUW4wcnZnckJWcThTWUF6MjY2LXRtSkYtUzQ0Wk8xdm9FUFVSbi1IdjlDV3hubVM4NFBqNzc?oc=5",
-   "published": "2026-12-20T13:58:12+00:00",
-   "title": "Sfico Paul, of Medford, and Darren Rampersaud, of Greenlawn, killed in single-car crash in Coram"
-  },
-  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSEJlaDdmOUxXTk42TVdFUUF0M0RfVUt1U1oxbnAtaHhEWWJSc0ZDUlpFa2xDS3dLemJUSy1Cempob195SHZTa2RfSFNQWXIwUW4wcnZnckJWcThTWUF6MjY2LXRtSkYtUzQ0Wk8xdm9FUFVSbi1IdjlDV3hubVM4NFBqNzc?oc=5",
-  "names": [
-   "Sfico Paul",
-   "Darren Rampersaud"
-  ],
-  "one_line": "Two individuals were killed in a single-car crash in Coram.",
-  "recent": [
-   {
-    "published": "2026-12-20T13:58:12+00:00",
-    "source": "Newsday",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "Newsday"
-  ],
-  "title": "Sfico Paul, of Medford, and Darren Rampersaud, of Greenlawn, killed in single-car crash in Coram",
-  "topic": "Coram single car crash",
-  "us": true
- },
  "coron-ferry-fire": {
   "alerted": null,
   "big_sent": false,
@@ -5076,33 +5005,41 @@
   "first_seen": "2026-12-27T03:28:50+00:00",
   "headlines": [
    "Cruise News Today: Rolex Arrest, Star Navigator Damage, NCL Jacksonville",
-   "Costa Pacifica Resumes Service After Drydock Enhancements"
+   "Costa Pacifica Resumes Service After Drydock Enhancements",
+   "MSC Seascape Guests Report Onboard Credit After Two Christmas Port Cancellations"
   ],
-  "hot": null,
-  "last_seen": "2026-12-27T12:25:31+00:00",
+  "hot": "msc-seascape-homicide-galveston",
+  "last_seen": "2026-12-27T15:41:01+00:00",
   "latest": {
-   "link": "https://cruiseindustrynews.com/cruise-news/2026/12/costa-pacifica-resumes-service-after-drydock-enhancements/",
-   "published": "2026-12-27T12:15:49+00:00",
-   "title": "Costa Pacifica Resumes Service After Drydock Enhancements"
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOXzRUWDdjcG4xQUJRcG45clZaUVNWYU01VkZCOGFIWkZqbUZEVmVKc3dRYnlmb21pN2RVdnl3WFZjNTB4NkdmbFdqbEFFX01jVWJkWDMxcTN6VVF2STN6WDVBbHdWUV9HNzNWZlZqdUJxUlZhWHV4NmMtSTFJM00tcjdyaUJhVXpfbGpF?oc=5",
+   "published": "2026-12-27T13:57:15+00:00",
+   "title": "MSC Seascape Guests Report Onboard Credit After Two Christmas Port Cancellations"
   },
-  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOblpWMXNrTjlLdFhKcEh2aVVBaTRucy1kbHR5Sk01NGxGSGNEMEl3MzFpb1FYSnpkUTlCMVBxb1NNM1hJRDRFX0p5ZURfam5mdmtidERTd3MxNXZDb1k1RHlIT2lRbTRRaUd1LUM1UmVpU090bWJkZjZpX0lGSk1tQS1ZVUUtQlNLNFVDLVZZU0NIQQ?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOXzRUWDdjcG4xQUJRcG45clZaUVNWYU01VkZCOGFIWkZqbUZEVmVKc3dRYnlmb21pN2RVdnl3WFZjNTB4NkdmbFdqbEFFX01jVWJkWDMxcTN6VVF2STN6WDVBbHdWUV9HNzNWZlZqdUJxUlZhWHV4NmMtSTFJM00tcjdyaUJhVXpfbGpF?oc=5",
   "names": [
-   "Costa Pacifica"
+   "Costa Pacifica",
+   "MSC Seascape"
   ],
-  "one_line": "A summary of recent cruise industry updates including theft, weather damage, and deployment changes.",
+  "one_line": "Passengers on the MSC Seascape are receiving onboard credit following the cancellation of two Christmas port calls.",
   "recent": [
    {
     "published": "2026-12-27T12:15:49+00:00",
     "source": "Cruise Industry News",
     "trade": true
+   },
+   {
+    "published": "2026-12-27T13:57:15+00:00",
+    "source": "Cruise Addicts",
+    "trade": false
    }
   ],
-  "score": 30,
+  "score": 40,
   "sources": [
    "Cruise Radio",
-   "Cruise Industry News"
+   "Cruise Industry News",
+   "Cruise Addicts"
   ],
-  "title": "Cruise News Today: Rolex Arrest, Star Navigator Damage, NCL Jacksonville",
+  "title": "MSC Seascape Guests Report Onboard Credit After Two Christmas Port Cancellations",
   "topic": "Cruise industry news roundup",
   "us": true
  },
@@ -5605,29 +5542,35 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-26T16:24:45+00:00",
+  "brk_at": "2026-12-27T15:41:01+00:00",
   "brk_score": 30,
   "eff": 30,
   "first_seen": "2026-12-23T22:41:18+00:00",
   "headlines": [
-   "Pedestrian crossing highway poses traffic hazard, Dallas TX",
    "Two-vehicle crash on northbound Mockingbird Lane, Dallas TX",
    "Motor vehicle crash on LBJ Freeway eastbound, Dallas TX",
    "Vehicle collision on LBJ Freeway at Dowdy Ferry, Dallas TX",
    "Three-car crash with rollover on LBJ Freeway, Dallas TX",
-   "De Leon Springs Man, 62, Dies in Christmas Day Pickup Crash on SR-11"
+   "De Leon Springs Man, 62, Dies in Christmas Day Pickup Crash on SR-11",
+   "Major crash at Ross and Routh intersection, Dallas TX"
   ],
   "hot": null,
-  "last_seen": "2026-12-27T01:41:41+00:00",
+  "last_seen": "2026-12-27T15:41:01+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaGs0NzNyZEZHZHlQSnBYNi0ydk44eWJfUjduS1hDQXpvY0o2U29CTUlRZF9ORzZ1bFNzcy05czk0Ri1MQ1E3cUloQXBmLXNhOTFhR3dHdDZMNERPdjJDNHMzUzEtbk0xNk9ST1NaQWhIRTZmdzNZd3ozc0hLUTZySGY5aFVyMElZdW5CSzVfbWMzc2ExdlpDUGpJVzRmVVdxZkVoZzNWQ0c0dHpqXzBtNw?oc=5",
-   "published": "2026-12-26T13:16:19+00:00",
-   "title": "De Leon Springs Man, 62, Dies in Christmas Day Pickup Crash on SR-11"
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOLWJRNU12T2k1cjFETlVEOGdfQUxGelhmaFFMNmlfMGpSTnhKbHd2YUdjcW9SVEdyMVBRRUhQa3ZVZ3JJdnRrcEFXejZ4T1pTdmdDVjl4c3ZiektsX0NVaXJneHRQU3dRdmRnZnd5WUNWaWZHSGhOWXJiU1pSaGdTRXdxUnFBVmFUUVB4NjJHUzVYaTgxY2FTSGJUVjB3c1BPLVZNclFKSk1wRENjb0lmUWFrdmNvdw?oc=5",
+   "published": "2026-12-27T08:17:16+00:00",
+   "title": "Major crash at Ross and Routh intersection, Dallas TX"
   },
   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWnVfeVpSUUd1Zy1KZi04M1g1ZnI4eXl0RFQyV3ZNMy1rYWgzRnJFMkdiSnhXQTg1dWhHOVNrZjlibDNSd0VNTGtOb0NwYUpJS09Ba2R6TXFQTlA2RXlHYktVMFFqSy1qckF2dWpvTTd0WlBWMGdJc3poTlE2SE5nenJQWHdwVW5FNUJxUFI1MjJuNWlmSGpCcWFYTEJjS3hiN0Y5TEI3aTBocmVqeHRV?oc=5",
   "names": [],
   "one_line": "A major freeway crash occurred at LBJ and Dowdy Ferry in Dallas.",
-  "recent": [],
+  "recent": [
+   {
+    "published": "2026-12-27T08:17:16+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
   "score": 30,
   "sources": [
    "NewsBreak: Local News & Alerts"
@@ -8334,24 +8277,24 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-27T13:14:41+00:00",
+  "brk_at": "2026-12-27T15:41:01+00:00",
   "brk_score": 85,
   "eff": 85,
   "first_seen": "2026-12-27T00:42:48+00:00",
   "headlines": [
-   "New under-construction Royal Navy warship floods at shipyard with firefighters called",
-   "Investigation launched after Royal Navy warship HMS Glasgow took on water",
-   "Fire crews called to Royal Navy warship in Glasgow after 'flooding' incident",
-   "Investigation launched into how warship HMS Glasgow took on water",
-   "MoD launches investigation after HMS Glasgow takes on water at shipyard",
-   "Investigation launched after HMS Glasgow warship began taking on water on the River Clyde"
+   "HMS Glasgow Takes on Water at Glasgow Shipyard as Investigation Launched Into Royal Navy Frigate Flooding",
+   "Britain investigates HMS Glasgow incident at shipyard — UK Defence Journal",
+   "Probe after Royal Navy warship HMS Glasgow 'took on water'",
+   "Navy warship flooded on Boxing Day",
+   "Probe after new British warship takes on water in shipyard",
+   "Why Did Royal Navy Warship HMS Glasgow Take on Water? Investigation Launched at BAE Systems Shipyard"
   ],
   "hot": "hms-glasgow-fire-flooding",
-  "last_seen": "2026-12-27T13:14:41+00:00",
+  "last_seen": "2026-12-27T15:41:01+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVjZ3b3pXc2p2ZGlNZGNSR21KVERjcDBPVGc4UGlMZVB0WE5XeWhCR2FuWjZOclFLLWRDbjFKLWo0NUMxLVNsZzU1ckZnVVJyeE92cWRuazlBWEZuMXR3cmFLWld5OUVpTE1JUTUwRnFvVW9GUzBUTlhzMmcxNWRuX0o3bm8zdnlFNTNfemxIR2VkaTQwZlhldENpaGZ3R3RIY0RZX1ln?oc=5",
-   "published": "2026-12-27T11:09:09+00:00",
-   "title": "MoD launches investigation after HMS Glasgow takes on water at shipyard"
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAyU2NqVHZPZUZySWl1RnFSQ2ZHMEV2dllLeGFzODEyZ1NUMDN0SmwxRzhESXNybWs4c3Zya1VLSk12MWJ2SUkwaUJFMmdmdEY5d0JWaE1Ca1dQbDBwNlZCektfXy1HSkdDQ3J6TVRkZGwwTENJNU5LRHk3NXJmVHM?oc=5",
+   "published": "2026-12-27T15:05:47+00:00",
+   "title": "HMS Glasgow Takes on Water at Glasgow Shipyard as Investigation Launched Into Royal Navy Frigate Flooding"
   },
   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5EdEh5UTAya1JXWVdzUExvbTFOcDhjOE45YzRmRG54Ry1hVllhbk5lTFk2NGJtbWRwWWdqWExaOVRoQWl5MWc5dlBFekVjdG1GelFFRUJwMlpHeUE?oc=5",
   "names": [
@@ -8393,6 +8336,36 @@
     "published": "2026-12-27T10:55:30+00:00",
     "source": "ScottishNews.com",
     "trade": false
+   },
+   {
+    "published": "2026-12-27T15:05:47+00:00",
+    "source": "International Business Times UK",
+    "trade": false
+   },
+   {
+    "published": "2026-12-27T13:58:18+00:00",
+    "source": "UA.NEWS",
+    "trade": false
+   },
+   {
+    "published": "2026-12-27T14:47:00+00:00",
+    "source": "Daily Record",
+    "trade": false
+   },
+   {
+    "published": "2026-12-27T14:26:23+00:00",
+    "source": "AOL.com",
+    "trade": false
+   },
+   {
+    "published": "2026-12-27T13:45:04+00:00",
+    "source": "UK Defence Journal",
+    "trade": false
+   },
+   {
+    "published": "2026-12-27T13:33:33+00:00",
+    "source": "International Business Times, Singapore Edition",
+    "trade": false
    }
   ],
   "score": 85,
@@ -8416,7 +8389,11 @@
    "Dosya Haber",
    "Portsmouth News",
    "The National Scot",
-   "ScottishNews.com"
+   "ScottishNews.com",
+   "International Business Times UK",
+   "UA.NEWS",
+   "Daily Record",
+   "International Business Times, Singapore Edition"
   ],
   "started": "2026-12-22T14:22:17+00:00",
   "title": "Fire crews called after Royal Navy warship HMS Glasgow takes on water",
@@ -10970,34 +10947,6 @@
   ],
   "title": "Leonardo DiCaprio Movies and TV Shows, Newest First",
   "topic": "Leonardo DiCaprio filmography roundup",
-  "us": false
- },
- "libyan-coast-guard-migrants": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "eff": -42,
-  "first_seen": "2026-12-20T15:14:32+00:00",
-  "headlines": [
-   "Libyan coast guard intercepts nearly 300 migrants east of Tripoli"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-20T15:14:32+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNOXZZenJWc0JtVW5ORDJLLURMY1A0WUZVMXZHNXVVNTktaDIxaHNObzVxRDd4SFdJY21fVmhMY2ZrZGpPLXJFX2tFVlRSaWtVWGRUNXd0Ni1qd1NicGgzUF8yQUt4cml2blZZR1RYaUhyYl9pMVVtTWh6SXppSXg4SlhLbDhUTnhTdllRY1RWX2NibW9oTUU3MVRibE40SDhoZkFoLWQtWQ?oc=5",
-   "published": "2026-12-19T20:55:09+00:00",
-   "title": "Libyan coast guard intercepts nearly 300 migrants east of Tripoli"
-  },
-  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNOXZZenJWc0JtVW5ORDJLLURMY1A0WUZVMXZHNXVVNTktaDIxaHNObzVxRDd4SFdJY21fVmhMY2ZrZGpPLXJFX2tFVlRSaWtVWGRUNXd0Ni1qd1NicGgzUF8yQUt4cml2blZZR1RYaUhyYl9pMVVtTWh6SXppSXg4SlhLbDhUTnhTdllRY1RWX2NibW9oTUU3MVRibE40SDhoZkFoLWQtWQ?oc=5",
-  "names": [],
-  "one_line": "The Libyan coast guard intercepted nearly 300 migrants east of Tripoli.",
-  "recent": [],
-  "score": 20,
-  "sources": [
-   "Yeni Safak English"
-  ],
-  "title": "Libyan coast guard intercepts nearly 300 migrants east of Tripoli",
-  "topic": "Libyan coast guard migrant interception",
   "us": false
  },
  "limpopo-smuggling-raft-fire": {
@@ -15083,40 +15032,6 @@
   "topic": "Tour boat drug arrest",
   "us": false
  },
- "pierce-county-crash-fatality": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -52,
-  "first_seen": "2026-12-20T15:14:32+00:00",
-  "headlines": [
-   "Woman dies from injuries almost two months after Pierce County crash"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-20T15:14:32+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQQ1p2UXRlZW95M0ZyemxFcDJSNGlLc3FaU2ZkMU9PcXkxUno1elFNM0FEZV9vLUhqZ2NPaDNDbFl2dkpOR25zdmx0aUU0M2ZzVm1xdFgwLUVFSDhGSGNjc0h3YUZSUzUxMnVqZW5DM0lRVW5rc1o4NlM2M3VNc0IwZVNCXzdHWTJyTW1wRVpTbEtmTmt3Z1JDcFl0THBXRTZSQ2JxMlVFSFV5NVh6UThSRHRtRFNZQ3VOdXBEV0FGakhzS2RhUVNjcFFQaV9taWlCMXc?oc=5",
-   "published": "2026-12-20T13:30:27+00:00",
-   "title": "Woman dies from injuries almost two months after Pierce County crash"
-  },
-  "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQQ1p2UXRlZW95M0ZyemxFcDJSNGlLc3FaU2ZkMU9PcXkxUno1elFNM0FEZV9vLUhqZ2NPaDNDbFl2dkpOR25zdmx0aUU0M2ZzVm1xdFgwLUVFSDhGSGNjc0h3YUZSUzUxMnVqZW5DM0lRVW5rc1o4NlM2M3VNc0IwZVNCXzdHWTJyTW1wRVpTbEtmTmt3Z1JDcFl0THBXRTZSQ2JxMlVFSFV5NVh6UThSRHRtRFNZQ3VOdXBEV0FGakhzS2RhUVNjcFFQaV9taWlCMXc?oc=5",
-  "names": [],
-  "one_line": "A woman died from injuries almost two months after a car crash in Pierce County.",
-  "recent": [
-   {
-    "published": "2026-12-20T13:30:27+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Woman dies from injuries almost two months after Pierce County crash",
-  "topic": "Pierce County crash fatality",
-  "us": true
- },
  "playa-del-carmen-road-collision": {
   "alerted": null,
   "big_sent": false,
@@ -16866,57 +16781,6 @@
   "title": "Bucket-List Wildlife Trips: Swimming With Orcas and Mobulas in the Sea of Cortez",
   "topic": "Wildlife trips Sea of Cortez",
   "us": false
- },
- "seabourn-2029-arctic-season": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -37,
-  "first_seen": "2026-12-20T12:08:39+00:00",
-  "headlines": [
-   "Seabourn announces 2029 Arctic season across 5 regions",
-   "Seabourn Unveils 2029 Arctic Season With 96-Day Pole-to-Pole Voyage",
-   "What Changes If You Join Seabourn Venture 14 Days Later?"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-20T15:14:32+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRkVMRFFLNS1TSzJ3dWpaVUctdWxJbmNRU3IxRjJlcUN6dFQ2MjdfQW8xbXd3bFE2dmE4WlBqMTFfeDZXdFdHdnVhS0JaRWdWcVgycGFPbXVLN2w0dTJieWVxNHBNUVdhbC1GbXVRN1NCcUYtNHI3d1doc2NoVVFsVUJvNm5SMl9hMUVr?oc=5",
-   "published": "2026-12-20T14:47:39+00:00",
-   "title": "What Changes If You Join Seabourn Venture 14 Days Later?"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRkVMRFFLNS1TSzJ3dWpaVUctdWxJbmNRU3IxRjJlcUN6dFQ2MjdfQW8xbXd3bFE2dmE4WlBqMTFfeDZXdFdHdnVhS0JaRWdWcVgycGFPbXVLN2w0dTJieWVxNHBNUVdhbC1GbXVRN1NCcUYtNHI3d1doc2NoVVFsVUJvNm5SMl9hMUVr?oc=5",
-  "names": [
-   "Seabourn Venture",
-   "Seabourn Pursuit"
-  ],
-  "one_line": "An article discusses joining the Seabourn Venture cruise later.",
-  "recent": [
-   {
-    "published": "2026-12-20T12:08:39+00:00",
-    "source": "CruiseMapper cruise news",
-    "trade": true
-   },
-   {
-    "published": "2026-12-20T13:32:13+00:00",
-    "source": "Cruise Industry News",
-    "trade": true
-   },
-   {
-    "published": "2026-12-20T14:47:39+00:00",
-    "source": "deeparrival.com",
-    "trade": false
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "CruiseMapper cruise news",
-   "Cruise Industry News",
-   "deeparrival.com"
-  ],
-  "title": "What Changes If You Join Seabourn Venture 14 Days Later?",
-  "topic": "Seabourn Arctic cruise season",
-  "us": true
  },
  "sealink-strike": {
   "alerted": null,
@@ -19293,19 +19157,19 @@
   "eff": 40,
   "first_seen": "2026-12-22T21:28:04+00:00",
   "headlines": [
-   "Titanic Survivor Who Returned as a Hero at Dunkirk Charles Lightoller's .",
    "A Newsroom astir during the night the Titanic sank",
    "How Fast Was The Titanic? A Look At Its Top Speed",
    "It's bigger than an American football field, as heavy as the Eiffel Tower and lies at the bottom of the Atlantic Ocean where sharks and giant predators rule",
    "️🚢 THE GRAND STAIRCASE OF THE TITANIC WAS SO BEAUTIFUL THAT PASSENGERS STOPPED TO ADMIRE IT WHILE THE SHIP WAS SINKING The Grand Staircase spanned se #FirstVideoChallenge #OddlySatisfying",
-   "It's longer than an American football field, as heavy as the Eiffel Tower and lies at the bottom of the Atlantic Ocean where sharks and giant predators rule"
+   "It's longer than an American football field, as heavy as the Eiffel Tower and lies at the bottom of the Atlantic Ocean where sharks and giant predators rule",
+   "How did Jack Phillips and Harold Bride call for help from the Titanic?"
   ],
   "hot": null,
-  "last_seen": "2026-12-27T13:04:44+00:00",
+  "last_seen": "2026-12-27T15:41:01+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5UR0tsZldmOEtjcFhKaHVjQm13WHV6WGJCZVlWbFNfdHBwR01ZTDJnOGEzU29yU0JWVGhXSnF1ZDNKS3o3NEg4dG5kbkluWDNuQ1g5VkMzTkNQQnJyRHNtSW9xZEpoRmd5Uk9LX3p1NklxQUFVbHByMg?oc=5",
-   "published": "2026-12-27T10:47:59+00:00",
-   "title": "It's longer than an American football field, as heavy as the Eiffel Tower and lies at the bottom of the Atlantic Ocean where sharks and giant predators rule"
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNlFBelphSXFRcDBza1llZU9YeUtVWmMtdEtCb0FpTlFuREJOX2JxU0ZjZWh3WDZJcnlCX1JpYTVYTGN6TVAya2xqNV9VMWdzSkk5akJHRVdPYkRPWHpqS2YwOVhLeVZfTlRtVlN1UkoxbHJVN1VLYXdHWkM0MFk1dWVReFNOVGJfYU5vTzRUdmRsVWF5UmRxX05OUjJTZzJKdE9xYw?oc=5",
+   "published": "2026-12-27T14:01:42+00:00",
+   "title": "How did Jack Phillips and Harold Bride call for help from the Titanic?"
   },
   "link": "https://news.google.com/rss/articles/CBMitwNBVV95cUxQSGZmWS1Kdnk3ejN6RHRBVlRhRkhuTEZ2eGxUNjdJeWZKWlVSTkNjYVhobV9fcldoMUlhNldfaDZvczQ1U1N5b19yenhWRXNsRkRaVElfcVNxeWJIakxYZnQyTFFnZmxvenV0Q0lBdU1IUkdVUUV1VU1mMEx1OFNyc29EdGtJZXFmWVp1ZXFUWHY3eFNGNVV2TXIxT0pKQi1WV3lJaHBSR1RsbHQ5U0pGQkxxb3F3bWRIams0TXB1XzZ2WDVmT216NWkzV2NhMjFFLUIxMHhueDVpUHc4MmhwaE5fYjNxXzB3YkxrRGVKb3ZoMTdBV2FmT082VG9qc21ycGVjcWVXSXFfVWloSnBRT3B2MW9yUzhwNGVaRzRqbkwzbUFnRDZXRmhIZmZZckt2am5yTkVxeG5sRXVjeFFfeGY2WkNNWWJjbko2UzBqbUFBeTREeEc3cXhycngydWxZZmN5RnlSaHpOTExMSm1JS08yS3o3VTNyU3lxQVF0UGVYTFRGbmR6Vk9RMTZkX3dVY2R1dVh6V1QtNTZpWG8xVlNhWnNLV2NES3Bpcl9sRHFrUmwxVDEw?oc=5",
   "names": [
@@ -19313,7 +19177,8 @@
    "Patrick Mahomes",
    "Frances Fisher",
    "Charlie Brown",
-   "Charles Lightoller"
+   "Charles Lightoller",
+   "Jack Phillips"
   ],
   "one_line": "A look back at James Cameron's massive production efforts for the 1997 Titanic film.",
   "recent": [
@@ -19330,6 +19195,11 @@
    {
     "published": "2026-12-27T10:47:59+00:00",
     "source": "BBC Wildlife Magazine",
+    "trade": false
+   },
+   {
+    "published": "2026-12-27T14:01:42+00:00",
+    "source": "Britannica",
     "trade": false
    }
   ],
@@ -19350,7 +19220,8 @@
    "IMDb",
    "San Francisco Examiner",
    "Yahoo Tech",
-   "BBC Wildlife Magazine"
+   "BBC Wildlife Magazine",
+   "Britannica"
   ],
   "title": "Remember when James Cameron bought 40 acres of the Mexican coastline, built a 17-million-gallon ocean tank, constructed a nearly full-size 775-foot steel replica of the Titanic, and literally sank it on camera instead of using CGI.Nobody will ever build a mov",
   "topic": "Titanic historical reference",
