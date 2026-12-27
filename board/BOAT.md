@@ -1,4 +1,4 @@
-# News board — Sun 27 Dec 17:41 Vilnius
+# News board — Sun 27 Dec 18:10 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -6,9 +6,12 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **54** 🇺🇸 📹 **Winterport boat fire** — A man was found dead following a boat fire in Winterport, Maine, on Christmas Day.
   - Angle: Man found dead after Christmas Day boat fire in Winterport · Show: fire aftermath photos
   - 5 outlets · first report 22 h ago · [news](https://news.google.com/rss/articles/CBMiowFBVV95cUxPd25wQnFSNmFGcFNtaTdJbUNyNUZIWXJIXzFZMTZQcXpiZXBOSmRZejNYWnFXTHY4UnJERFFXejZCZmhVRW1xR2xJVXhrUUhvRDJNU2YxVERvZHI2SVB2Sk96anhlMFY5ek5JeTVoWG90TzlhOGw4VS1vM2FDX1lnRHpDZFFxdUxoTG9oemZNSkdscHprSV9KaWZCaW1nS3g5dk5J?oc=5)
+- **52** 📹 **Coron tour boat sinking** — All 22 people, including five foreigners, were rescued after a tourist boat sank near Coron Reef in the Philippines.
+  - Angle: 22 Rescued After Tourist Boat Sinks Off Philippines Coast · Show: rescue footage
+  - 8 outlets · first report 12 h ago · [news](https://news.google.com/rss/articles/CBMijwFBVV95cUxQaGxIdEw2ZHktUGVIQmJWbENZd2hYVmJ6Ny1wV0xaeldMYzNvRXBzdk16MXFYUy1IRUZvR1VzNUQ1OElUY0lrR29KRFhTV1F1LVQ1OGF1QklUT1J6UTBXcGdsU1NkaFNocGhyRWZBTFp0QnFGamM2NGdwTjB6WmhUbndaWWdQZjFueUppdF90bw?oc=5)
 - **52** 📹 **HMS Glasgow flooding** — Fire crews were called to the BAE Systems shipyard after the Royal Navy warship HMS Glasgow began taking on water.
   - Angle: Royal Navy warship HMS Glasgow takes on water at shipyard, investigation launched · Show: shipyard photos · Next: investigation findings
-  - 8 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5EdEh5UTAya1JXWVdzUExvbTFOcDhjOE45YzRmRG54Ry1hVllhbk5lTFk2NGJtbWRwWWdqWExaOVRoQWl5MWc5dlBFekVjdG1GelFFRUJwMlpHeUE?oc=5)
+  - 8 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5EdEh5UTAya1JXWVdzUExvbTFOcDhjOE45YzRmRG54Ry1hVllhbk5lTFk2NGJtbWRwWWdqWExaOVRoQWl5MWc5dlBFekVjdG1GelFFRUJwMlpHeUE?oc=5)
 - **52** 🇺🇸 📹 **Martha's Vineyard storm boat check death** — A Martha's Vineyard man who went to check on his boat during the Christmas Eve storm was found dead in a pond.
   - Angle: Martha's Vineyard Man Checking on Boat During Christmas Eve Storm Found Dead · Show: pond search and emergency boats · Next: coroner cause of death
   - 2 outlets · first report 47 h ago · [news](https://news.google.com/rss/articles/CBMizAFBVV95cUxPZm9haWRscWJKNW52Z0ZPUjNrblZOWmtlVEl1eDRwbl9lZTBUUkFCaGZLN0FWS3NXTXZzSnVWd0Rfd3BoaE9MdTFMQTV1UFh4eGw2Q3JpLTJ2WnphVXBhVUxuQmZuQTJWb05GcGNrUmViTEo3UGV5Z3hVUGQ3S3dYZWIzMWd4SUxCLXBCeHFjdEtiOXhSQU92UUJpTHZRVng0c2pfNHQxVlBfZ1dEWkFCb3pyUEo4SkgyZXJ1X19IRmJIOVJpT1pPVHhZbzPSAeABQVVfeXFMTzhqQS15OEItYlk4VGUxaXNEVUQ5RWNXRWlmdHk3N194ajhET2c1RVZsQjVPRVFXN3gxVFlPU0ZPd0dWZ1dFQUJXSzhCcThNZ2NaVjUxeFpkbDQzZUxQY1VhSkNOU01GeXZRQW9lazJTazAxZVNBd3JFUDN5c1h6R0VBOGdFRi1PTHlyMzhKQThyWWNFMmxGLW0xaFN5ZXd2c0VZTmFaMENkVkdsUVNfWWhheHlZVXBkblJBck4tRGRjMUZxMS1fbTV5U0ZmR2NIQVF4ZTlZNHMyUndmR2pPSGQ?oc=5)
@@ -26,16 +29,16 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 7 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMijwFBVV95cUxQaGxIdEw2ZHktUGVIQmJWbENZd2hYVmJ6Ny1wV0xaeldMYzNvRXBzdk16MXFYUy1IRUZvR1VzNUQ1OElUY0lrR29KRFhTV1F1LVQ1OGF1QklUT1J6UTBXcGdsU1NkaFNocGhyRWZBTFp0QnFGamM2NGdwTjB6WmhUbndaWWdQZjFueUppdF90bw?oc=5)
 - **49** 🇺🇸 **Winterport boat fire** — A man was found dead following a boat fire in Winterport on Christmas Day.
   - Angle: Man found dead after Christmas Day boat fire · Show: burnt boat photos
-  - 3 outlets · first report 16 h ago · [news](https://news.google.com/rss/articles/CBMiowFBVV95cUxPd25wQnFSNmFGcFNtaTdJbUNyNUZIWXJIXzFZMTZQcXpiZXBOSmRZejNYWnFXTHY4UnJERFFXejZCZmhVRW1xR2xJVXhrUUhvRDJNU2YxVERvZHI2SVB2Sk96anhlMFY5ek5JeTVoWG90TzlhOGw4VS1vM2FDX1lnRHpDZFFxdUxoTG9oemZNSkdscHprSV9KaWZCaW1nS3g5dk5J?oc=5)
+  - 3 outlets · first report 17 h ago · [news](https://news.google.com/rss/articles/CBMiowFBVV95cUxPd25wQnFSNmFGcFNtaTdJbUNyNUZIWXJIXzFZMTZQcXpiZXBOSmRZejNYWnFXTHY4UnJERFFXejZCZmhVRW1xR2xJVXhrUUhvRDJNU2YxVERvZHI2SVB2Sk96anhlMFY5ek5JeTVoWG90TzlhOGw4VS1vM2FDX1lnRHpDZFFxdUxoTG9oemZNSkdscHprSV9KaWZCaW1nS3g5dk5J?oc=5)
 - **49** 🇺🇸 **Winterport sailboat fire** — A man was found dead following a fire on a dry-docked sailboat in Winterport on Christmas night.
   - Angle: Man found dead after sailboat fire in Winterport · Show: fire aftermath
   - 2 outlets · first report 22 h ago · [news](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPeHI0YVNNZFIzTWRlWlJzdldlRGIxMlVuMmFVQmIzb0IwSVY2VUFPcFJ6Skd1emRVb3l2QnFvYU9Gb1ZWUkd2QVF1djA1ZHlmZ1RrVUhrZnNmZ3p4X2hfOUNIZ2M1YmxuV0huSlFIQUEyRjZSYjlTeFVBQU5zZElxNmpBVTRSQmxvMnQ5MjVtcEROMG8xWlJ0SlFDNGN3Um85NW1pV3J1cml5QQ?oc=5)
 - **48** 📹 **Jindo ship collision oil spill** — A cargo ship collision off Jindo, South Korea, resulted in an estimated 422,000-liter oil spill.
   - Angle: 422,000 Liters of Oil Spilled in South Korea Ship Collision · Show: oil spill aerials · Next: cleanup progress report
-  - 7 outlets · first report 37 h ago · [news](https://news.google.com/rss/articles/CBMihwFBVV95cUxPSEtIaFN4cGVyT21Qb0k0Y2FhaTFfOTkwZnFHcVR5WHdDVkYzeWszd0VmMkhQeVl3cE5xOHJWY1JQa3ZhR0YtejBMTW1WRGVmRXNUV0MwM2lyQUNJTGlkV0J3V1FOTjBkdmJtR1ZSdE0xZGJYakhFSTQ0czlmNU90QVB1UFFmRUE?oc=5)
+  - 7 outlets · first report 38 h ago · [news](https://news.google.com/rss/articles/CBMihwFBVV95cUxPSEtIaFN4cGVyT21Qb0k0Y2FhaTFfOTkwZnFHcVR5WHdDVkYzeWszd0VmMkhQeVl3cE5xOHJWY1JQa3ZhR0YtejBMTW1WRGVmRXNUV0MwM2lyQUNJTGlkV0J3V1FOTjBkdmJtR1ZSdE0xZGJYakhFSTQ0czlmNU90QVB1UFFmRUE?oc=5)
 - **48** 📹 **South Korea ship collision oil spill** — A ship collision off the coast of Jindo, South Korea, has resulted in an estimated 422,000-liter oil spill.
   - Angle: 422,000 Liters of Oil Spilled in Ship Collision Off South Korea · Show: oil spill aerials · Next: environmental impact report
-  - 7 outlets · first report 37 h ago · [news](https://news.google.com/rss/articles/CBMihwFBVV95cUxPSEtIaFN4cGVyT21Qb0k0Y2FhaTFfOTkwZnFHcVR5WHdDVkYzeWszd0VmMkhQeVl3cE5xOHJWY1JQa3ZhR0YtejBMTW1WRGVmRXNUV0MwM2lyQUNJTGlkV0J3V1FOTjBkdmJtR1ZSdE0xZGJYakhFSTQ0czlmNU90QVB1UFFmRUE?oc=5)
+  - 7 outlets · first report 38 h ago · [news](https://news.google.com/rss/articles/CBMihwFBVV95cUxPSEtIaFN4cGVyT21Qb0k0Y2FhaTFfOTkwZnFHcVR5WHdDVkYzeWszd0VmMkhQeVl3cE5xOHJWY1JQa3ZhR0YtejBMTW1WRGVmRXNUV0MwM2lyQUNJTGlkV0J3V1FOTjBkdmJtR1ZSdE0xZGJYakhFSTQ0czlmNU90QVB1UFFmRUE?oc=5)
 - **47** 🇺🇸 **Martha's Vineyard boat check drowning** — A Martha's Vineyard man who went to check on his boat during the Christmas Eve storm was pulled dead from a pond.
   - Angle: Martha's Vineyard Man Found Dead in Pond After Checking on Boat During Storm · Show: Pond search operations · Next: Medical examiner findings
   - 3 outlets · first report 47 h ago · [news](https://news.google.com/rss/articles/CBMizgFBVV95cUxNdEl0bi11bUFNYl9ITWl1MFYwM2R6U3l6MnJaNTI5Ql9fb05pVFhrX1k0MFdYOXdaMVVqeXNLR0FjVnhBN05JZkxIcU5zVU1HTFdFQ05kUUpjV0pRQk96M0tJSnZNb3lPN05SYTVQVVo5N2E2MUhrLUpvYUJEYkNFc2ZMdVZXLU42RkktZkYwUm02alVZZzRkWDZ4YnlHdWZPekFWY2xsbUJJZ0hxOUxaT2NqTW5qd0dSbm5aRnBNNWpnN3pDOWpHQjBNckdOUQ?oc=5)
@@ -45,12 +48,9 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **47** 🇺🇸 **Martha's Vineyard boating death** — A man who went to check on his boat during a Christmas Eve storm was found dead in a pond on Martha's Vineyard.
   - Angle: Missing man found dead after checking on boat during Christmas Eve storm · Show: photos
   - 3 outlets · first report 47 h ago · [news](https://news.google.com/rss/articles/CBMizgFBVV95cUxNdEl0bi11bUFNYl9ITWl1MFYwM2R6U3l6MnJaNTI5Ql9fb05pVFhrX1k0MFdYOXdaMVVqeXNLR0FjVnhBN05JZkxIcU5zVU1HTFdFQ05kUUpjV0pRQk96M0tJSnZNb3lPN05SYTVQVVo5N2E2MUhrLUpvYUJEYkNFc2ZMdVZXLU42RkktZkYwUm02alVZZzRkWDZ4YnlHdWZPekFWY2xsbUJJZ0hxOUxaT2NqTW5qd0dSbm5aRnBNNWpnN3pDOWpHQjBNckdOUQ?oc=5)
-- **46** 📹 **Coron boat sinking** — Twenty-two people, including five foreigners, were rescued after their tourist boat sank near Coron Reef in the Philippines.
-  - Angle: 22 rescued after tourist boat sinks off Coron Reef · Show: rescue footage
-  - 8 outlets · first report 12 h ago · [news](https://news.google.com/rss/articles/CBMijwFBVV95cUxQaGxIdEw2ZHktUGVIQmJWbENZd2hYVmJ6Ny1wV0xaeldMYzNvRXBzdk16MXFYUy1IRUZvR1VzNUQ1OElUY0lrR29KRFhTV1F1LVQ1OGF1QklUT1J6UTBXcGdsU1NkaFNocGhyRWZBTFp0QnFGamM2NGdwTjB6WmhUbndaWWdQZjFueUppdF90bw?oc=5)
 - **46** 📹 **HMS Glasgow water ingress** — Emergency crews were called to a BAE Systems shipyard after the Royal Navy warship HMS Glasgow began taking on water.
   - Angle: Emergency Services Scramble as Royal Navy Warship HMS Glasgow Takes on Water · Show: shipyard emergency · Next: damage assessment report
-  - 3 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5EdEh5UTAya1JXWVdzUExvbTFOcDhjOE45YzRmRG54Ry1hVllhbk5lTFk2NGJtbWRwWWdqWExaOVRoQWl5MWc5dlBFekVjdG1GelFFRUJwMlpHeUE?oc=5)
+  - 3 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5EdEh5UTAya1JXWVdzUExvbTFOcDhjOE45YzRmRG54Ry1hVllhbk5lTFk2NGJtbWRwWWdqWExaOVRoQWl5MWc5dlBFekVjdG1GelFFRUJwMlpHeUE?oc=5)
 - **46** 🇺🇸 📹 **Martha's Vineyard missing boat owner found dead** — A Martha's Vineyard man who went to check on his boat during the Christmas Eve storm was pulled dead from a pond.
   - Angle: Missing Martha's Vineyard Man Found Dead in Pond After Checking on Boat During Christmas Storm · Show: pond search rescue
   - 4 outlets · first report 47 h ago · [news](https://news.google.com/rss/articles/CBMizgFBVV95cUxNdEl0bi11bUFNYl9ITWl1MFYwM2R6U3l6MnJaNTI5Ql9fb05pVFhrX1k0MFdYOXdaMVVqeXNLR0FjVnhBN05JZkxIcU5zVU1HTFdFQ05kUUpjV0pRQk96M0tJSnZNb3lPN05SYTVQVVo5N2E2MUhrLUpvYUJEYkNFc2ZMdVZXLU42RkktZkYwUm02alVZZzRkWDZ4YnlHdWZPekFWY2xsbUJJZ0hxOUxaT2NqTW5qd0dSbm5aRnBNNWpnN3pDOWpHQjBNckdOUQ?oc=5)
@@ -65,16 +65,16 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 5 outlets · first report 35 h ago · [news](https://news.google.com/rss/articles/CBMihwFBVV95cUxPSEtIaFN4cGVyT21Qb0k0Y2FhaTFfOTkwZnFHcVR5WHdDVkYzeWszd0VmMkhQeVl3cE5xOHJWY1JQa3ZhR0YtejBMTW1WRGVmRXNUV0MwM2lyQUNJTGlkV0J3V1FOTjBkdmJtR1ZSdE0xZGJYakhFSTQ0czlmNU90QVB1UFFmRUE?oc=5)
 - **41** **Boat fire injury** — Two children, aged 2 and 4, have suffered burns in a boat fire.
   - Angle: Children aged 2 and 4 suffer burns in horror boat fire · Show: burnt boat photos
-  - 2 outlets · first report 3 h ago · [news](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPRFpnR2RVYmpLYk1LcHlVckY2T3cxa20wSHZkUHJTbFNJWlEyLVRMNnRGZzQ1anJvVEMzNElQMmg2RzhMUVpxMk04dzllTFg0Q1ZJVlhsWlpYTWt1YktfTVJrVGlvQWRqVUtyZ3dISUNhTWRKcFhzX0xDOXFwblRoQkk0Tlh0a254anQ3cUVaT2EyeUZHaUFKNHhJYWd3ZjlteHJKWmZySGViaWdXMUhwQlhlM3RyZ0JFRmp4cms1NkVDa253Y0EtM0gtMTVSbjVoWVcwZGZsQ1Q2dTNVOXE1NzhBdDNaeEE?oc=5)
+  - 2 outlets · first report 4 h ago · [news](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPRFpnR2RVYmpLYk1LcHlVckY2T3cxa20wSHZkUHJTbFNJWlEyLVRMNnRGZzQ1anJvVEMzNElQMmg2RzhMUVpxMk04dzllTFg0Q1ZJVlhsWlpYTWt1YktfTVJrVGlvQWRqVUtyZ3dISUNhTWRKcFhzX0xDOXFwblRoQkk0Tlh0a254anQ3cUVaT2EyeUZHaUFKNHhJYWd3ZjlteHJKWmZySGViaWdXMUhwQlhlM3RyZ0JFRmp4cms1NkVDa253Y0EtM0gtMTVSbjVoWVcwZGZsQ1Q2dTNVOXE1NzhBdDNaeEE?oc=5)
 - **41** **HMS Glasgow water leak** — Emergency crews were called to a BAE Systems shipyard after the Royal Navy warship HMS Glasgow began taking on water.
   - Angle: Emergency Services Scrambled as Royal Navy Warship HMS Glasgow Takes on Water · Show: shipyard photos · Next: official damage assessment
-  - 3 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5EdEh5UTAya1JXWVdzUExvbTFOcDhjOE45YzRmRG54Ry1hVllhbk5lTFk2NGJtbWRwWWdqWExaOVRoQWl5MWc5dlBFekVjdG1GelFFRUJwMlpHeUE?oc=5)
+  - 3 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5EdEh5UTAya1JXWVdzUExvbTFOcDhjOE45YzRmRG54Ry1hVllhbk5lTFk2NGJtbWRwWWdqWExaOVRoQWl5MWc5dlBFekVjdG1GelFFRUJwMlpHeUE?oc=5)
 - **41** 🇺🇸 **Martha's Vineyard boat check death** — A Martha's Vineyard man who went to check on his boat during the Christmas Eve storm was found dead in a pond.
   - Angle: Martha's Vineyard man pulled dead from pond after checking on boat during storm · Show: photos
   - 3 outlets · first report 47 h ago · [news](https://news.google.com/rss/articles/CBMizgFBVV95cUxNdEl0bi11bUFNYl9ITWl1MFYwM2R6U3l6MnJaNTI5Ql9fb05pVFhrX1k0MFdYOXdaMVVqeXNLR0FjVnhBN05JZkxIcU5zVU1HTFdFQ05kUUpjV0pRQk96M0tJSnZNb3lPN05SYTVQVVo5N2E2MUhrLUpvYUJEYkNFc2ZMdVZXLU42RkktZkYwUm02alVZZzRkWDZ4YnlHdWZPekFWY2xsbUJJZ0hxOUxaT2NqTW5qd0dSbm5aRnBNNWpnN3pDOWpHQjBNckdOUQ?oc=5)
 - **41** 📹 **South Korea ship collision** — A ship collision off Jindo, South Korea, resulted in a 422,000-liter oil spill.
   - Angle: Ship collision spills 422,000 liters of oil off South Korea · Show: oil spill aerials · Next: cleanup update
-  - 9 outlets · first report 37 h ago · [news](https://news.google.com/rss/articles/CBMihwFBVV95cUxPSEtIaFN4cGVyT21Qb0k0Y2FhaTFfOTkwZnFHcVR5WHdDVkYzeWszd0VmMkhQeVl3cE5xOHJWY1JQa3ZhR0YtejBMTW1WRGVmRXNUV0MwM2lyQUNJTGlkV0J3V1FOTjBkdmJtR1ZSdE0xZGJYakhFSTQ0czlmNU90QVB1UFFmRUE?oc=5)
+  - 9 outlets · first report 38 h ago · [news](https://news.google.com/rss/articles/CBMihwFBVV95cUxPSEtIaFN4cGVyT21Qb0k0Y2FhaTFfOTkwZnFHcVR5WHdDVkYzeWszd0VmMkhQeVl3cE5xOHJWY1JQa3ZhR0YtejBMTW1WRGVmRXNUV0MwM2lyQUNJTGlkV0J3V1FOTjBkdmJtR1ZSdE0xZGJYakhFSTQ0czlmNU90QVB1UFFmRUE?oc=5)
 - **41** **Water taxi capsizing** — A water taxi capsized between St. Kitts and Nevis, resulting in one confirmed fatality.
   - Angle: Water taxi capsizes between St. Kitts and Nevis, one dead · Show: rescue scene
-  - 2 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMilgFBVV95cUxOYWhSdi04UTE0UnF5WVdwWlF1NmdnUjZreFpuek5zOV82TzU1dzkwVEhTWHdjbGVjbFVQRHJsdnc4ZGEtdF9nNWt3Vk9aNGc4Sk9wQkF0WlBRXzFzdkM2d0g1VVBubnMySDhiUWwyUGs5OUdUaWtFaHY1ZW4zcXkxc2UxQmFyYlRIUFhqYmZZaV9tWHFnZWc?oc=5)
+  - 2 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMilgFBVV95cUxOYWhSdi04UTE0UnF5WVdwWlF1NmdnUjZreFpuek5zOV82TzU1dzkwVEhTWHdjbGVjbFVQRHJsdnc4ZGEtdF9nNWt3Vk9aNGc4Sk9wQkF0WlBRXzFzdkM2d0g1VVBubnMySDhiUWwyUGs5OUdUaWtFaHY1ZW4zcXkxc2UxQmFyYlRIUFhqYmZZaV9tWHFnZWc?oc=5)

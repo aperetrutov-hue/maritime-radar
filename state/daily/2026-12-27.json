@@ -1,5 +1,5 @@
 {
- "ai_calls": 194,
+ "ai_calls": 198,
  "alerts": [],
  "blocked": [
   {
@@ -401,6 +401,16 @@
    "conf": 90,
    "reason": "Naval deployment and geopolitical tension involving US-Cuba relations",
    "title": "US turns up heat on Cuba: Warship spotted off coast as 19 tankers move to Florida"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Iran’s President Says Armed Forces Plan Round-the-Clock Missile, Drone Production"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Iran Says Four ‘Violating’ Oil Tankers Explode After Hitting Mines In Hormuz Strait"
   }
  ],
  "items": [
