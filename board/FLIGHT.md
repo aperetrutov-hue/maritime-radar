@@ -1,11 +1,11 @@
-# News board — Sun 27 Dec 19:08 Vilnius
+# News board — Sun 27 Dec 19:38 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## FLIGHT
-- **80** 🎥 📨 sent **Nepal helicopter crash** — A helicopter carrying heavy equipment crashed on a mountain in Nepal, killing all 4 people on board.
-  - Angle: Nepal Helicopter Crash: All 4 Killed in Mountain Tragedy · Show: crash site aerials · Next: Preliminary investigation report
-  - 111 outlets · first report 24 h ago · YT best: KTVU 218K in 16.7h · [news](https://news.google.com/rss/articles/CBMiigFBVV95cUxQMGxZbW5NVXhzdVdoQjZqdXdMZE53cV8yVGlGcW9QdWhyb1FEY0hpODFsMEtSOWlpbjRJRG5TekFoQm5jVEZDWkxkajFvSm1udjIwRy1XOHg2ZU85N0N5UkwxRmdGLTlNZWxqQmpwTUEwd3M0QmZIV2lnM0k1RHMtYUEtMW9MeThmelE?oc=5)
+- **80** 🎥 📨 sent **Nepal helicopter crash** — Four people were killed when a Simrik Air helicopter carrying hydropower equipment crashed in Dolakha, Nepal.
+  - Angle: 4 Killed in Nepal Helicopter Crash: Chopper Carrying Hydropower Equipment Goes Down · Show: crash site footage · Next: NTSB-style preliminary investigation report
+  - 121 outlets · first report 25 h ago · YT best: KTVU 218K in 16.7h · [news](https://news.google.com/rss/articles/CBMitAFBVV95cUxPczQzWDNCaVFnNmd5LU5WZklvRWtUSF91UF9GUC1UZ0hGZW04WFFKNVRSUnp1QlFZblhVa0s1VnY0WW9wR3gtaHJaSTR6d2RRZWRUQTJqT0cyV212OHFSS1BnQnBnRjdHTWhZMGFPRklOUTZzc1lJY0RDSTJlcko0S0hqZXJyQXFqeFpNZF9MWkdlZ1hLZ0gtMlptVmJubTRmcnM4aVQxZHdIelhrMlMxNzFyTl8?oc=5)
 - **72** 🇺🇸 🎥 **Airbus A320 overhead bin fire** — An Airbus A320 was forced to make an emergency landing after a fire broke out in an overhead bin.
   - Angle: Flames erupt from overhead bin on Airbus A320, forcing emergency landing · Show: passenger phone video · Next: NTSB or aviation authority report
   - 2 outlets · first report 29 h ago · YT best: True Stories About Your Life (Seek It) 15 in 1.8h · [news](https://news.google.com/rss/articles/CBMibkFVX3lxTE1oaWNDRklmcmhEcDlmUkpqd21LTFpRaVNCT1NMNHR5enpaM0hoOUxuRGEzSUpidkpXRTRraTBsb1FMMFFYLVU0ck9KWTgyd1FJaHFyYUY4WWd5ZDhjNkJXMUtzYXFSMnlGOXVhMGJn?oc=5)
@@ -29,13 +29,13 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 6 outlets · first report 11 h ago · [news](https://news.google.com/rss/articles/CBMimAFBVV95cUxPbXN1cDFzaVExVjNlSXhKMmV6Tld1SnpUV2d3blRtZldQcmt6TGk2Qi1YWjZpZDJ6UXdTam5YLXJHWS1wbGh0NFJRbm5mS0Z6SWpmdnlVUHRLcmNBZXdqWWNNOGsyX2tCVHhHYmVaX1NtYmhtb2NmQ1NjanFQNkliUVZTWTNvMzAxSmdTeHRUWVBsRGxhdVBTbQ?oc=5)
 - **52** 🎥 **Turkish KAAN fighter jet** — Turkey's first indigenous KAAN fighter jet prototype successfully completed its maiden flight.
   - Angle: Turkey's KAAN fighter jet completes first test flight · Show: jet flight footage
-  - 2 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMiWEFVX3lxTE96NmI3U0tOYUlKRjFURy0tSDJMOHp6UXFQN1ZCTG9hbW44Uno1dWpjQm5mN0M2WTRuMFBNTW5ySHVCNzJaaXdwUmVmNDRGZkhXZXRhNDAwVDk?oc=5)
+  - 2 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMiWEFVX3lxTE96NmI3U0tOYUlKRjFURy0tSDJMOHp6UXFQN1ZCTG9hbW44Uno1dWpjQm5mN0M2WTRuMFBNTW5ySHVCNzJaaXdwUmVmNDRGZkhXZXRhNDAwVDk?oc=5)
 - **51** 🎥 **Nepal helicopter crash** — A helicopter carrying construction equipment crashed in Dolakha, Nepal, after hitting a zipline, killing all 4 people on board.
   - Angle: Nepal helicopter crashes into zipline, killing 4 · Show: crash site video · Next: NTSB-style investigation report
-  - 6 outlets · first report 10 h ago · [news](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPVEtwX0dsTFJwQzBlXzlXRkZkQllNUU1XV0lYTk1xNGZ4ZHBHeFB1M1FxQVVibEdSVkFVeHFObEhPQnFTckVNMERHOV93QzAxZTlGZERJanNTWGpWNWhraFZsazlvNlhpN2hkYVB4NURXZVZkeUZMZHRGU2RDY0dFaVp3dDd5YmpIN01UYjM0SDBWRlJqVmVjYnN1UWd1MjRBOEZ1WVlUMUFfRU9SeXJhUFo1V211SUxBMUlQV0l3RkgtOE1BM3ZFMG1ISUZQai0zNGMwekx2VDNuWEVkc1NTdkFkaENqdTI10gHwAUFVX3lxTE5KeTl2UVJWWXpmMGRBWjJob1VWRG5LN2c3X3lsR1RhOXNGcVQ2VGprM05nZVBYSmItRWl4TVpmTlVfdndZLVN3aE5NZFdBakpuWVdpSVk4RkJFd19vZGpUUzVxOW04MlF1SmxKNlRZcVZobzhvVFowdkpXNnoxQ0ZtX2ZNU1d2ME1yTC0xbDRvUHdBcHg5U2FKbFBnb3h6RnpVaTJHZmFKbGJDcGgya002ZmgzN2VNa3Bvb19LbWY0X2plcDI3V3U3ZjVHY0sxZ3lKM2l4ckUzYVZFS0NsR0Jsck5wM3N2WTNaZkgzTmEzVg?oc=5)
+  - 6 outlets · first report 11 h ago · [news](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPVEtwX0dsTFJwQzBlXzlXRkZkQllNUU1XV0lYTk1xNGZ4ZHBHeFB1M1FxQVVibEdSVkFVeHFObEhPQnFTckVNMERHOV93QzAxZTlGZERJanNTWGpWNWhraFZsazlvNlhpN2hkYVB4NURXZVZkeUZMZHRGU2RDY0dFaVp3dDd5YmpIN01UYjM0SDBWRlJqVmVjYnN1UWd1MjRBOEZ1WVlUMUFfRU9SeXJhUFo1V211SUxBMUlQV0l3RkgtOE1BM3ZFMG1ISUZQai0zNGMwekx2VDNuWEVkc1NTdkFkaENqdTI10gHwAUFVX3lxTE5KeTl2UVJWWXpmMGRBWjJob1VWRG5LN2c3X3lsR1RhOXNGcVQ2VGprM05nZVBYSmItRWl4TVpmTlVfdndZLVN3aE5NZFdBakpuWVdpSVk4RkJFd19vZGpUUzVxOW04MlF1SmxKNlRZcVZobzhvVFowdkpXNnoxQ0ZtX2ZNU1d2ME1yTC0xbDRvUHdBcHg5U2FKbFBnb3h6RnpVaTJHZmFKbGJDcGgya002ZmgzN2VNa3Bvb19LbWY0X2plcDI3V3U3ZjVHY0sxZ3lKM2l4ckUzYVZFS0NsR0Jsck5wM3N2WTNaZkgzTmEzVg?oc=5)
 - **49** 📹 **South Sudan military helicopter crash 15 dead** — A South Sudan military helicopter crashed on Christmas Day due to a technical malfunction, killing all 15 people on board.
   - Angle: Military helicopter crash kills all 15 on board in South Sudan · Show: crash site wreckage · Next: Investigation findings on technical malfunction
-  - 28 outlets · first report 46 h ago · [news](https://news.google.com/rss/articles/CBMijgFBVV95cUxQdVlQa2QzeWxDbUlmY0hYSmRvV2ZfbWIyZDh2a3NmRjM3WU55aG4xWEFyOXBKbllvSnJGY3FsRlhwbEM1QUZRRTRhcUg4cktoNUh1VFV2ejc1d3RudkhFZ1UxSlNsSTlyX2YwNnhlR3FxdjVYUXhZVU41UUxfR1BjbV8yT08yTk9xNkVLQjFB?oc=5)
+  - 28 outlets · first report 47 h ago · [news](https://news.google.com/rss/articles/CBMijgFBVV95cUxQdVlQa2QzeWxDbUlmY0hYSmRvV2ZfbWIyZDh2a3NmRjM3WU55aG4xWEFyOXBKbllvSnJGY3FsRlhwbEM1QUZRRTRhcUg4cktoNUh1VFV2ejc1d3RudkhFZ1UxSlNsSTlyX2YwNnhlR3FxdjVYUXhZVU41UUxfR1BjbV8yT08yTk9xNkVLQjFB?oc=5)
 - **47** 🇺🇸 **American Eagle turbulence incident** — An American Eagle ERJ145 flight encountered extreme turbulence on Christmas Eve while descending into Harrisburg, landing safely.
   - Angle: American Eagle Flight Encounters Extreme Turbulence on Descent into Harrisburg · Show: flight path map · Next: NTSB preliminary report
   - 2 outlets · first report 46 h ago · [news](https://news.google.com/rss/articles/CBMic0FVX3lxTE9leTg2Z2JmeGlscEhWM1BEYjhSNEFNNTc5Nkl6bDQtdktSYmZ2dFhIU3NteEpWdF9rcDFhMHZ0THVqVk1ydEk4cVg4NmR5NlZwalRsYXJnbjZ5RjdHZWpXRksyS24zYVBZSGZWOFk1U25jQVU?oc=5)
@@ -44,10 +44,10 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 2 outlets · first report 31 h ago · [news](https://news.google.com/rss/articles/CBMilwFBVV95cUxON2JhenMzMXJ1a3RHTVREVmtlSVB1bTRXTTlKQTNvOGNRZlByLXpnSFNXS1JzVy1Rc2dOQW9hbDRRbllhY2Y4WU5NR0drTnAtcUpKVFpxN0VqT2p0V3g0S25CdlplRnFjbUdFOGwtSWhyZHdHaVlvemV0OTVUSnlEWmJ0N0xEaGVtRjRBOF8yTjBySFpVX1ZV?oc=5)
 - **44** 📹 **South Sudan helicopter crash** — All 15 people on board were killed when a military helicopter crashed in South Sudan on Christmas Day.
   - Angle: 15 killed in South Sudan military helicopter crash on Christmas Day · Show: crash site photos · Next: investigation report
-  - 28 outlets · first report 46 h ago · [news](https://news.google.com/rss/articles/CBMijgFBVV95cUxQdVlQa2QzeWxDbUlmY0hYSmRvV2ZfbWIyZDh2a3NmRjM3WU55aG4xWEFyOXBKbllvSnJGY3FsRlhwbEM1QUZRRTRhcUg4cktoNUh1VFV2ejc1d3RudkhFZ1UxSlNsSTlyX2YwNnhlR3FxdjVYUXhZVU41UUxfR1BjbV8yT08yTk9xNkVLQjFB?oc=5)
+  - 28 outlets · first report 47 h ago · [news](https://news.google.com/rss/articles/CBMijgFBVV95cUxQdVlQa2QzeWxDbUlmY0hYSmRvV2ZfbWIyZDh2a3NmRjM3WU55aG4xWEFyOXBKbllvSnJGY3FsRlhwbEM1QUZRRTRhcUg4cktoNUh1VFV2ejc1d3RudkhFZ1UxSlNsSTlyX2YwNnhlR3FxdjVYUXhZVU41UUxfR1BjbV8yT08yTk9xNkVLQjFB?oc=5)
 - **42** 📹 **Auckland Airport security incident** — A security incident at Auckland Airport caused a two-hour halt to arrivals and diverted multiple flights.
   - Angle: Security incident halts arrivals at Auckland Airport · Show: airport terminal
   - 2 outlets · first report 41 h ago · [news](https://news.google.com/rss/articles/CBMingFBVV95cUxQWGFNaVcxTjVsYnlXdHBmcXB5dVVMbVNuRzVlZG9xaGx3N3lsTnRkSzI4TnVWNVc3X0d0clVJSjctY3dXbndmbFdCR1g5eVA1cG5Fa3ZkUjd5Yjh5akl4UE1ZQ3VkWk5CTk1wSW9SZ25mX3EwX0ctYl9Yd3pCN1NYd3ZaanVNbW5MOGhQZHAtb3Y2YWx5VElzYU8tcXhKQQ?oc=5)
 - **42** 📹 **Wizz Air emergency landing** — A Wizz Air flight from Tenerife made an emergency landing following a Mayday alert.
   - Angle: Wizz Air flight makes emergency landing after Mayday alert · Show: plane on tarmac
-  - 2 outlets · first report 30 h ago · [news](https://news.google.com/rss/articles/CBMihgFBVV95cUxObEFsMkxlbWM5YVBhMGJDMEFfNXRpUjBidGxzOHBZUlZRZURxdjF1bW8yOEdOYkliT2dlU0w5LVBiYmRGSG1JcVVmMUxVYmZMUjNTOHMtTGdua3g0SmdGS1F6ZklrbC1mUDZyajkzbkJPRGx1bUtvZnBidklGd21XMk9XNkdKUQ?oc=5)
+  - 2 outlets · first report 31 h ago · [news](https://news.google.com/rss/articles/CBMihgFBVV95cUxObEFsMkxlbWM5YVBhMGJDMEFfNXRpUjBidGxzOHBZUlZRZURxdjF1bW8yOEdOYkliT2dlU0w5LVBiYmRGSG1JcVVmMUxVYmZMUjNTOHMtTGdua3g0SmdGS1F6ZklrbC1mUDZyajkzbkJPRGx1bUtvZnBidklGd21XMk9XNkdKUQ?oc=5)

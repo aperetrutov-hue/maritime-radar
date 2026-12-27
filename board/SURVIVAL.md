@@ -1,14 +1,14 @@
-# News board — Sun 27 Dec 19:08 Vilnius
+# News board — Sun 27 Dec 19:38 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## SURVIVAL
 - **66** 🇺🇸 🎥 **Ochlockonee River flood car rescue** — Two people were rescued after their car ignored road barricades and was swept away by Ochlockonee River floodwaters.
   - Angle: Two rescued after vehicle swept away by Ochlockonee River floodwaters · Show: swift water rescue
-  - 2 outlets · first report 25 h ago · YT best: USA Pulse Daily 342 in 23.2h · [news](https://news.google.com/rss/articles/CBMidEFVX3lxTFBLbWtYNTlGenE4LXJ3LUhiOVlTN01lUXlRTlh4UFhHQ2pZWk1Xa2ZfZkJfdFAtXzFPVjd2MGFLazRaTzdzdXBrbUtKaWRrNU9RZVNlUEdyU3N6cUlGODZzTWdCNnk4SHowMFZyVzFuYl81NFk1?oc=5)
+  - 2 outlets · first report 26 h ago · YT best: USA Pulse Daily 342 in 23.2h · [news](https://news.google.com/rss/articles/CBMidEFVX3lxTFBLbWtYNTlGenE4LXJ3LUhiOVlTN01lUXlRTlh4UFhHQ2pZWk1Xa2ZfZkJfdFAtXzFPVjd2MGFLazRaTzdzdXBrbUtKaWRrNU9RZVNlUEdyU3N6cUlGODZzTWdCNnk4SHowMFZyVzFuYl81NFk1?oc=5)
 - **55** 🇺🇸 **Staten Island boy death** — A 5-year-old boy with autism was found dead in the water off Staten Island after disappearing from his home on Christmas Day.
   - Angle: Missing 5-year-old boy found dead on Staten Island · Show: search scene photos · Next: Police investigation report
-  - 3 outlets · first report 28 h ago · YT best: NBC New York 19K in 8.6h · [news](https://news.google.com/rss/articles/CBMihAFBVV95cUxQVmR5U2VsbTBUckNnR2dGWEdTakJBbTJGTl9oVTlpRUl5NkF0UExKY2VqS1JMOHUxZzJVSmtrUS1nTnJqcndaZlhDQ05TWC1SNU51UVFZWEs2VEFhSFdVSjMzNlR5T0ZrMTVTeVVYYTFhRkZBWEN3VDhOVENwZzRVc3hGWVo?oc=5)
+  - 3 outlets · first report 29 h ago · YT best: NBC New York 19K in 8.6h · [news](https://news.google.com/rss/articles/CBMihAFBVV95cUxQVmR5U2VsbTBUckNnR2dGWEdTakJBbTJGTl9oVTlpRUl5NkF0UExKY2VqS1JMOHUxZzJVSmtrUS1nTnJqcndaZlhDQ05TWC1SNU51UVFZWEs2VEFhSFdVSjMzNlR5T0ZrMTVTeVVYYTFhRkZBWEN3VDhOVENwZzRVc3hGWVo?oc=5)
 - **54** 📹 **Missing toddler found** — A missing three-year-old girl was found alive on Christmas Eve after surviving two nights in the rain.
   - Angle: Missing 3-Year-Old Found Alive After 2 Nights in the Bush · Show: rescue footage
   - 3 outlets · first report 35 h ago · [news](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZzRUUV9LNDBGVXZrYVA3M204RURRRFlzZXkzTDUwY3VPM096bFVyT3IyOGl6WjI3XzJ4SUVIckhVVWxWZk5FWldweFAxTFd4TGhKMzRzS2FLZ0xCbnBzOWdpYjFjZDJSOXlYaFdmRGVLNGZWSWhKbW90SzdQMGFNdDVHRnhPeXlJSzVrbnJOa1pWbDJINkwyWmhndzNSM2FmU3kxUFRpb2tkOVJUZTB2Z1dSanh1NHJ0ZUVMVVBiS3A?oc=5)
@@ -23,4 +23,4 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 3 outlets · first report 35 h ago · [news](https://news.google.com/rss/articles/CBMingFBVV95cUxQdi02cEM3NEN3M01FWDdiSUVsUG95RUF1aFNSZy11NGFKbk16Mks3LXhkZlUwOWt5LXJGRXF1aTBDNE5Wa2ZfT05aNF9USWxuYXhDaGF1aXVPYUV5OWJYc0VFLXF4U1ktV3RPZUtTQUtSMXRZMkZBVmRWVFFjMm90WTAxMHBRcHVrV1BiQ19yRGpkZ3hhRlVwTFo1VzhwQQ?oc=5)
 - **41** 📹 **Poonch flash flood rescue** — Four army personnel were rescued by helicopter after being trapped in flash floodwaters in Poonch.
   - Angle: Dramatic helicopter rescue of 4 army personnel trapped in Poonch flash floods · Show: helicopter rescue
-  - 2 outlets · first report 31 h ago · [news](https://news.google.com/rss/articles/CBMitwFBVV95cUxQOFRkeFVmSWlBTkdQVnI4VlpMam9JeTlLOEV2aVU3aVBPcnR2Z1pKU3F2cVprWTJfZlBYemNZcFFsM2w0a1FDWHVOUXJLTDFPcllELXNZVGt5THNMb3dUVW1ldWUxVDBKdy1ZZXFhOHZwRFBwYjNhWHJZbUdlZE12bm5IdUo0TlRDNG5iTm1QNzZBbDdlMVpzZlN1Y0Q2UExabERCYk9Nb3dqMEtObG1mbzlHSkdQcGs?oc=5)
+  - 2 outlets · first report 32 h ago · [news](https://news.google.com/rss/articles/CBMitwFBVV95cUxQOFRkeFVmSWlBTkdQVnI4VlpMam9JeTlLOEV2aVU3aVBPcnR2Z1pKU3F2cVprWTJfZlBYemNZcFFsM2w0a1FDWHVOUXJLTDFPcllELXNZVGt5THNMb3dUVW1ldWUxVDBKdy1ZZXFhOHZwRFBwYjNhWHJZbUdlZE12bm5IdUo0TlRDNG5iTm1QNzZBbDdlMVpzZlN1Y0Q2UExabERCYk9Nb3dqMEtObG1mbzlHSkdQcGs?oc=5)
