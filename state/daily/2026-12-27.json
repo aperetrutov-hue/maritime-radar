@@ -1,5 +1,5 @@
 {
- "ai_calls": 183,
+ "ai_calls": 187,
  "alerts": [],
  "blocked": [
   {
@@ -386,6 +386,11 @@
    "conf": 75,
    "reason": "US naval movements near Cuba are often monitored in the context of geopolitical tensions and regional military posturing.",
    "title": "Tracking the US warship spotted off Cuba"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Two violating oil tankers blast in Hormuz after hitting mines"
   }
  ],
  "items": [
