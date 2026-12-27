@@ -1,5 +1,5 @@
 {
- "ai_calls": 230,
+ "ai_calls": 231,
  "alerts": [],
  "blocked": [
   {
@@ -441,6 +441,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Saudi-Led Coalition Targets Four More Ships Accused of Supplying Houthis"
+  },
+  {
+   "conf": 100,
+   "reason": "Attacks on commercial shipping in the Persian Gulf and Oman region linked to ongoing regional conflict.",
+   "title": "Deadly Christmas Attacks on Shipping Push Gulf Maritime Crisis Past 250 Incidents"
   }
  ],
  "items": [
@@ -1863,6 +1868,27 @@
    "score": 40,
    "story": "south-jeolla-ferry-disruption",
    "title": "“Snow Bomb” Hits During Christmas Holiday... Damage Mounts in South Jeolla and Gwangju, With Barn Collapses and Traffic Accidents",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "schooner-roseway-water-ingress",
+   "title": "Shipyard Owner Says He Will Help Save the Roseway, but ‘the Community’ Must Step Up",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "highway-accident",
+   "title": "10 killed in Ogun road crashes",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "pune-tanker-collision",
+   "title": "N2 Tanker Fire Extinguished Near Galleria Mall, Southbound Closed",
    "us": false
   }
  ],
