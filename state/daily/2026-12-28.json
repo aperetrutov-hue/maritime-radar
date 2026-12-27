@@ -1,5 +1,5 @@
 {
- "ai_calls": 13,
+ "ai_calls": 14,
  "alerts": [],
  "blocked": [
   {
@@ -91,6 +91,31 @@
    "conf": 80,
    "reason": "Nuclear submarine development is a strategic military capability in regional tensions.",
    "title": "South Korea Begins Process to Build Its First Nuclear-Powered Submarines Using Domestic Technology"
+  },
+  {
+   "conf": 100,
+   "reason": "Attack on a commercial vessel in a conflict zone.",
+   "title": "Rare Onboard Video Shows Attack on Bulker off Novorossiysk"
+  },
+  {
+   "conf": 100,
+   "reason": "Naval maneuvers and military tension near Cuba.",
+   "title": "Havana vows no surrender as US shifts plane, warship near Cuba | Daily Sabah"
+  },
+  {
+   "conf": 100,
+   "reason": "Naval maneuvers and military tension near Cuba.",
+   "title": "US warship spotted off Cuba as fears of an attack mount | Hindustan Times"
+  },
+  {
+   "conf": 100,
+   "reason": "Naval maneuvers and military tension near Cuba.",
+   "title": "US warship spotted off Cuba as fears of an attack mount | Hindustan Times Delhi"
+  },
+  {
+   "conf": 100,
+   "reason": "Military posturing and potential strike planning against Cuba.",
+   "title": "CNN: US demonstrates military power, Trump is considering the possibility of an attack on Cuba"
   }
  ],
  "items": [
@@ -239,6 +264,20 @@
    "score": 25,
    "story": "ship-launches-2026",
    "title": "Hooghly Cochin Shipyard Launches First Luxury River Cruise Vessel",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "capsized-diesel-tanker-cartagena",
+   "title": "Extraction of the 7,000 tonnes of diesel from the Med Emre in Cartagena concludes",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "none",
+   "title": "Coimbatore techie's murder: Accused confesses, cites misunderstanding in relationship, say police",
    "us": false
   }
  ],
