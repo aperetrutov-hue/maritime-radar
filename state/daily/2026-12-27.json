@@ -1,5 +1,5 @@
 {
- "ai_calls": 135,
+ "ai_calls": 136,
  "alerts": [],
  "blocked": [
   {
@@ -1113,6 +1113,34 @@
    "story": "hms-glasgow-fire-flooding",
    "title": "New under-construction Royal Navy warship floods at shipyard with firefighters called",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "japan-bus-crash",
+   "title": "Japan Bus Crash: Emergency Services Rush To Residential Area In Kobe After Bus Rams Into Apartment Building,",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 5,
+   "story": "local-fire-accident",
+   "title": "Small outside fire near North Pierce Ferry Road, Dolan Springs AZ",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 5,
+   "story": "local-medical-emergency",
+   "title": "Woman, 52, falls near South Ferry Street, Albany NY",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 5,
+   "story": "local-medical-emergency",
+   "title": "52-year-old woman falls at South Ferry Street Albany, Albany NY",
+   "us": true
   }
  ],
  "morning_sent": true,

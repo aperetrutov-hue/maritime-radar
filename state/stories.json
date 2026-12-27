@@ -9578,6 +9578,41 @@
   "topic": "Jammu road accident fatality",
   "us": false
  },
+ "japan-bus-crash": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-27T10:38:15+00:00",
+  "brk_score": 10,
+  "first_seen": "2026-12-27T10:38:15+00:00",
+  "headlines": [
+   "Japan Bus Crash: Emergency Services Rush To Residential Area In Kobe After Bus Rams Into Apartment Building,"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-27T10:38:15+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOMFQxaE9qekIzVVN2aVp2UkQ3VUJ2bllNTmhod29rT3dndEZfTGZwZEZjeDNWdkRGbGlJNFIyS212MWZ0Q2p4cFVuMTRCUmdxVmFZLXJKaFRlZE9hUUtzOXB4VC1adjJvdDNiOGtYLWxORjRiNnRwN3lZUWhOV3lYbnctaEdHSUV0aTFxQ3htY1BTYXRiY3VCUnFCRGNHYnlHS2MxU3pPeTNCTUMwNl8yWHM4X3Nra2N1WkJmNzNlTWxfX2F0aUc3OWMwNVBFTEY4VVJBbHZIbk11Q2NVM0FadDhQVTFYVE9BcXNB0gHwAUFVX3lxTE81bmMxM1Nsb2ZhN0dnUFlLREt0Q0ZRZWRUNHQ4ZlpZTkM3bGRUVXFIcnhGYjBXdWlRR005dTloWW5JeGdoaFdXNXc5RFprc0FBRVRaZHZlMGZha3VnOG9QM1gyampONE43OV9LUUlhNGkyYzFsTExvMi1iUFR6ZWxILXBtVEZoM0E2Z2Zpal9LOUNQYXpVZEF5dHFrZ3BjQkhFN1dGUGpsX0RMbXMyQW1XOFRwbmpLcDkyQ2xlaHc3Z01ibGQxaE9WM2dVWWtRTkVELXlmTHZfM2FxVUU0Ni1wek5GbHVZbGk2a1FVenRIUg?oc=5",
+   "published": "2026-12-27T08:39:30+00:00",
+   "title": "Japan Bus Crash: Emergency Services Rush To Residential Area In Kobe After Bus Rams Into Apartment Building,"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOMFQxaE9qekIzVVN2aVp2UkQ3VUJ2bllNTmhod29rT3dndEZfTGZwZEZjeDNWdkRGbGlJNFIyS212MWZ0Q2p4cFVuMTRCUmdxVmFZLXJKaFRlZE9hUUtzOXB4VC1adjJvdDNiOGtYLWxORjRiNnRwN3lZUWhOV3lYbnctaEdHSUV0aTFxQ3htY1BTYXRiY3VCUnFCRGNHYnlHS2MxU3pPeTNCTUMwNl8yWHM4X3Nra2N1WkJmNzNlTWxfX2F0aUc3OWMwNVBFTEY4VVJBbHZIbk11Q2NVM0FadDhQVTFYVE9BcXNB0gHwAUFVX3lxTE81bmMxM1Nsb2ZhN0dnUFlLREt0Q0ZRZWRUNHQ4ZlpZTkM3bGRUVXFIcnhGYjBXdWlRR005dTloWW5JeGdoaFdXNXc5RFprc0FBRVRaZHZlMGZha3VnOG9QM1gyampONE43OV9LUUlhNGkyYzFsTExvMi1iUFR6ZWxILXBtVEZoM0E2Z2Zpal9LOUNQYXpVZEF5dHFrZ3BjQkhFN1dGUGpsX0RMbXMyQW1XOFRwbmpLcDkyQ2xlaHc3Z01ibGQxaE9WM2dVWWtRTkVELXlmTHZfM2FxVUU0Ni1wek5GbHVZbGk2a1FVenRIUg?oc=5",
+  "names": [],
+  "one_line": "A bus crashed into an apartment building in Kobe, Japan.",
+  "recent": [
+   {
+    "published": "2026-12-27T08:39:30+00:00",
+    "source": "Free Press Journal",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "Free Press Journal"
+  ],
+  "title": "Japan Bus Crash: Emergency Services Rush To Residential Area In Kobe After Bus Rams Into Apartment Building,",
+  "topic": "Japan bus crash",
+  "us": false
+ },
  "jasper-county-tornado": {
   "alerted": null,
   "big_sent": false,
@@ -11215,6 +11250,41 @@
   "topic": "Jewelry store robbery",
   "us": true
  },
+ "local-fire-accident": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-27T10:38:15+00:00",
+  "brk_score": 5,
+  "first_seen": "2026-12-27T10:38:15+00:00",
+  "headlines": [
+   "Small outside fire near North Pierce Ferry Road, Dolan Springs AZ"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-27T10:38:15+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOOUdPaTRzLTN1UW43NmpFR1hWNEJteXJyaVdRUE15bktodE1BWm9lVjVrMEtHRmlCTG1ka01OaFNMcHFXeTlaaGx5cEFTcW5lVnJZcnZTS3hzV2RMVGJyWkRqeHVqSlJtREp0ekdpWGxha3BIRGk1N0R2RE1qTzAzWmZUUXJxaDE5aXlSRU8wakVqaEQ3SDJfWm5ROUt3dW1zV09VS1VRa1pPWkRMbVFVbU9Da3dDSl9sR0N0Q0hlUQ?oc=5",
+   "published": "2026-12-27T01:31:10+00:00",
+   "title": "Small outside fire near North Pierce Ferry Road, Dolan Springs AZ"
+  },
+  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOOUdPaTRzLTN1UW43NmpFR1hWNEJteXJyaVdRUE15bktodE1BWm9lVjVrMEtHRmlCTG1ka01OaFNMcHFXeTlaaGx5cEFTcW5lVnJZcnZTS3hzV2RMVGJyWkRqeHVqSlJtREp0ekdpWGxha3BIRGk1N0R2RE1qTzAzWmZUUXJxaDE5aXlSRU8wakVqaEQ3SDJfWm5ROUt3dW1zV09VS1VRa1pPWkRMbVFVbU9Da3dDSl9sR0N0Q0hlUQ?oc=5",
+  "names": [],
+  "one_line": "A small fire was reported near North Pierce Ferry Road in Dolan Springs, Arizona.",
+  "recent": [
+   {
+    "published": "2026-12-27T01:31:10+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 5,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Small outside fire near North Pierce Ferry Road, Dolan Springs AZ",
+  "topic": "Local fire accident",
+  "us": true
+ },
  "local-gas-leak": {
   "alerted": null,
   "big_sent": false,
@@ -11312,36 +11382,36 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-26T23:14:58+00:00",
+  "brk_at": "2026-12-27T10:38:15+00:00",
   "brk_score": 20,
   "eff": 30,
   "first_seen": "2026-12-23T02:21:02+00:00",
   "headlines": [
-   "Male suffers head injury from fall at White Plains residence, White Plains NY",
-   "Unidentified Man’s Body Recovered From Drain in Lahore",
    "80-year-old woman shows stroke symptoms in Hanover, Hanover MA",
    "RSAF helicopter evacuates patient from vessel at sea",
    "Person fell and may need help lifting at home, Groton CT",
-   "Person falls with possible electric system involvement, Groton CT"
+   "Person falls with possible electric system involvement, Groton CT",
+   "Woman, 52, falls near South Ferry Street, Albany NY",
+   "52-year-old woman falls at South Ferry Street Albany, Albany NY"
   ],
   "hot": null,
-  "last_seen": "2026-12-26T23:14:58+00:00",
+  "last_seen": "2026-12-27T10:38:15+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcU51WjJhNlBCanNXUWpkcmZQWGRkdGk2eFRfd1hoN1dNaDVGcW56aTVqM18ySWpTaTJwaGFWc0k3NzI1MmxLaFFtbE9naE5RQk5oRUVTUkI5bmRpQTZFbFBXTHJ5VERVV1FVeGhWR2lSSUk5bnV4V05lNl8xSmFXUHNfLVpkdnlpQkdFSHRDMUxUQ1RaTk1OaFdIMldmckJsSElhYkFfSko0aHZ5TGNwOHQza1hJbkg3?oc=5",
-   "published": "2026-12-26T19:48:58+00:00",
-   "title": "Person fell and may need help lifting at home, Groton CT"
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMGN2ZDVmX2pZNDkyci1GYkJhdVBIbUlkU0dHSUxUUDVUZ1dNSEpiRGdVX1RXY1Q5Njhycmp3TjdxMEZkNkpyVXIzNHVNQ2ZMcFhMXy1uVkZDMlk4cURmeFBZVk5Cbjd0ZEJBMkZhVkU3d0pmMGFuOGVYZlFSNFNWU2tSRW1oNDJvZzZ2QjVYeUNYNVl6WkJvTW11YzhVSnM0NmVsanFBWU9FQUl4cWtSelI4QlVwcHczXzdfcHBXbFp2bVE?oc=5",
+   "published": "2026-12-27T01:42:56+00:00",
+   "title": "52-year-old woman falls at South Ferry Street Albany, Albany NY"
   },
   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOV3U5LWxUbzhJcFRLQ0hvQ21aS3JmVEQxa3FGaUZ2LWlCbXN2Mml4WE9JTDBpRUNKTVVEd0NTdDBSZ3ZiU0RGelBJUnRBREVvV191T2FPbUNINjNHXzlZNll3NTNtY1hyQzdCcEIyOFZpQjJFeUVUQWJ4aTZVTVktR2liU1dZV1RLdWdRV1FZeXZFUDRm?oc=5",
   "names": [],
   "one_line": "An RSAF helicopter evacuated a patient from a vessel at sea.",
   "recent": [
    {
-    "published": "2026-12-26T19:48:58+00:00",
+    "published": "2026-12-27T01:39:46+00:00",
     "source": "NewsBreak: Local News & Alerts",
     "trade": false
    },
    {
-    "published": "2026-12-26T19:45:45+00:00",
+    "published": "2026-12-27T01:42:56+00:00",
     "source": "NewsBreak: Local News & Alerts",
     "trade": false
    }
