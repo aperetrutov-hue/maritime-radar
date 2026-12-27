@@ -1,5 +1,5 @@
 {
- "ai_calls": 79,
+ "ai_calls": 80,
  "alerts": [],
  "blocked": [
   {
@@ -737,6 +737,27 @@
    "score": 20,
    "story": "king-tide-ferry-impact",
    "title": "Low tides, silt deposits disrupt Langkawi ferry services, operator says",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "toronto-ferry-terminal-incident",
+   "title": "What happened on the Toronto Island ferry? A mayday and harbor search left about 80 people stranded",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "toronto-ferry-terminal-incident",
+   "title": "Search conducted after Toronto Islands ferry incident",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "water-taxi-capsizing-st-kitts",
+   "title": "UPDATE: Police Release Further Details on Fatal Water Taxi Collision",
    "us": false
   }
  ],
