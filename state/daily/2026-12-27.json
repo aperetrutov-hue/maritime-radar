@@ -1,5 +1,5 @@
 {
- "ai_calls": 102,
+ "ai_calls": 103,
  "alerts": [],
  "blocked": [
   {
@@ -899,6 +899,41 @@
    "score": 20,
    "story": "i-95-crash",
    "title": "CHP releases information on what led to fatal Christmas Day crash in Hughson",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "none",
+   "title": "14-year-old student killed in motorcycle-car collision in Kuala Langat",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "none",
+   "title": "Rollover crash blocks lane on westbound I-580 in Fremont, Castro Valley CA",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "none",
+   "title": "How old is the Ongiara ferry? The 1963 Toronto Island boat is due to be replaced in spring 2027",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "none",
+   "title": "10 people, including 3 kids and 2 police officers, taken to the hospital following Hamilton apartment fire",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "none",
+   "title": "from prep to evacuation #wildfire #firefighter #nevada #fire #fyp",
    "us": true
   }
  ],
