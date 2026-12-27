@@ -2923,42 +2923,6 @@
   "topic": "Cancun road crash",
   "us": true
  },
- "canterbury-jetboat-flip": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-20T00:55:15+00:00",
-  "brk_score": 45,
-  "eff": -12,
-  "first_seen": "2026-12-20T00:55:15+00:00",
-  "headlines": [
-   "One person dead after jetboat flipped in Canterbury; four in hospital"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-20T00:55:15+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYThoR3ljbVNoRlJhMFpjM2k2ME1IR2JINW5QU20wU3VmNGJodWh3Y0pRNlAtOEduZVZ2S2MzUmJmWkZXVGlRRDhudzZrNENVSHRTeXA2Q1k5V1FhUzJkYjl5WGVtbEtvXzlXc05oc090T1VUVEVXdUpQekEweFRIN096RWIxcFNmY012WUJqM1YtSWtfaU01cklydHhmQUJaa3hmbzh5OA?oc=5",
-   "published": "2026-12-19T21:04:30+00:00",
-   "title": "One person dead after jetboat flipped in Canterbury; four in hospital"
-  },
-  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYThoR3ljbVNoRlJhMFpjM2k2ME1IR2JINW5QU20wU3VmNGJodWh3Y0pRNlAtOEduZVZ2S2MzUmJmWkZXVGlRRDhudzZrNENVSHRTeXA2Q1k5V1FhUzJkYjl5WGVtbEtvXzlXc05oc090T1VUVEVXdUpQekEweFRIN096RWIxcFNmY012WUJqM1YtSWtfaU01cklydHhmQUJaa3hmbzh5OA?oc=5",
-  "names": [],
-  "one_line": "One person is dead and four others are hospitalized after a jetboat flipped in Canterbury.",
-  "recent": [
-   {
-    "published": "2026-12-19T21:04:30+00:00",
-    "source": "Stuff",
-    "trade": false
-   }
-  ],
-  "score": 45,
-  "sources": [
-   "Stuff"
-  ],
-  "title": "One person dead after jetboat flipped in Canterbury; four in hospital",
-  "topic": "Canterbury jetboat flip",
-  "us": false
- },
  "capsized-diesel-tanker-cartagena": {
   "alerted": "2026-12-09T15:10:24+00:00",
   "big_sent": true,
@@ -7187,6 +7151,33 @@
   "topic": "Local fire accident",
   "us": true
  },
+ "georgia-flooding-douglas": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "first_seen": "2026-12-27T01:22:08+00:00",
+  "headlines": [
+   "Waking up to your entire home underwater is heartbreaking. A state of emergency is now in effect after major flooding hit Douglas, Georgia—keeping everyone affected in our thoughts. Stay safe out there. #GeorgiaFlooding #DouglasGA"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-27T01:22:08+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMimgNBVV95cUxNd0hIUllFbGJzakw3eHA1d3pJSDBIR0NyZ2otQ1B5WXZnd1ZzbHF6bnlmaTVIUTlWemMyRy1oRFJCbDVGOE1aQ3ItT0pPVENTQzdyVFRVYlNiNmY4Zmw0MzhERGJCU0d1OGhESExJeUJRRmc5QTBFQldybi1qckVyZGhLS2YydW81enlTWE42QTJEZDRvRWxrYnZfc1FmaFlLUTM1S0xMUEVGVTRMSUdlLWs5ZXQwNEh4WFU4OFNqNGNMeDBPdFVxdWJPb1RoQXk3cVYzdjI4WW83d2U3VWNBYUVNVHVxa0w1OTBSdjZPbWJSb0RIUncwYloxaHduYW1hVjdnSE9ya1F0YVotN2g2azVjUHBqa0hfNm5qemQtaGNua0l0ZUxiNVpIb2JhcV8yM1ZvY18zblZobEg4aFdqRXJndVVNUk1CSGp3NGlhdUgtQ1ZPRkRTVEZleVE1akV0N0c5U19fR01CNTd2SG9PbEpJTjBtWlQ0MVJEOGRBWWlQc1lDVjMyMl9BcWdFQkZoa3JqYWJYOEVhUQ?oc=5",
+   "published": "2026-12-26T03:58:26+00:00",
+   "title": "Waking up to your entire home underwater is heartbreaking. A state of emergency is now in effect after major flooding hit Douglas, Georgia—keeping everyone affected in our thoughts. Stay safe out there. #GeorgiaFlooding #DouglasGA"
+  },
+  "link": "https://news.google.com/rss/articles/CBMimgNBVV95cUxNd0hIUllFbGJzakw3eHA1d3pJSDBIR0NyZ2otQ1B5WXZnd1ZzbHF6bnlmaTVIUTlWemMyRy1oRFJCbDVGOE1aQ3ItT0pPVENTQzdyVFRVYlNiNmY4Zmw0MzhERGJCU0d1OGhESExJeUJRRmc5QTBFQldybi1qckVyZGhLS2YydW81enlTWE42QTJEZDRvRWxrYnZfc1FmaFlLUTM1S0xMUEVGVTRMSUdlLWs5ZXQwNEh4WFU4OFNqNGNMeDBPdFVxdWJPb1RoQXk3cVYzdjI4WW83d2U3VWNBYUVNVHVxa0w1OTBSdjZPbWJSb0RIUncwYloxaHduYW1hVjdnSE9ya1F0YVotN2g2azVjUHBqa0hfNm5qemQtaGNua0l0ZUxiNVpIb2JhcV8yM1ZvY18zblZobEg4aFdqRXJndVVNUk1CSGp3NGlhdUgtQ1ZPRkRTVEZleVE1akV0N0c5U19fR01CNTd2SG9PbEpJTjBtWlQ0MVJEOGRBWWlQc1lDVjMyMl9BcWdFQkZoa3JqYWJYOEVhUQ?oc=5",
+  "names": [],
+  "one_line": "A state of emergency has been declared in Douglas, Georgia, following severe flooding.",
+  "recent": [],
+  "score": 10,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Waking up to your entire home underwater is heartbreaking. A state of emergency is now in effect after major flooding hit Douglas, Georgia—keeping everyone affected in our thoughts. Stay safe out there. #GeorgiaFlooding #DouglasGA",
+  "topic": "Georgia flooding emergency",
+  "us": true
+ },
  "georgia-queen-emergency": {
   "alerted": null,
   "big_sent": false,
@@ -8050,15 +8041,15 @@
   "eff": 45,
   "first_seen": "2026-12-24T05:32:48+00:00",
   "headlines": [
-   "Vehicle swept away by floodwaters in Leon County",
    "Five killed as car plunges beneath chemical tanker on Dlh-Mum expressway in Dausa",
    "Disabled vehicle on highway shoulder near Greenbrier, Atlanta GA",
    "Debris creating traffic hazard near river, Memphis TN",
    "Crash on Delavan Avenue involving multiple cars, Buffalo NY",
-   "Single-vehicle crash at Sikes Mill and Old Ferry, Fairview NC"
+   "Single-vehicle crash at Sikes Mill and Old Ferry, Fairview NC",
+   "Modesto, CA – One Killed in Multi-Vehicle Crash on Geer Road Near Fox Road"
   ],
   "hot": null,
-  "last_seen": "2026-12-26T21:17:48+00:00",
+  "last_seen": "2026-12-27T01:22:08+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPY0dWOTJtVVI5MGx3NzB6QnFXR29KLXdjUmN6ZEttTjNWWS1QS3NJY0p3eF9VWUlEb1l0TElkX1VLODJrM0NRQ0FtQko1eFZBMkRtUG04UWFzT1doejJ0NVo2OWktS01NSURNaFFJZHRUSDlGS0tTeFF0ZmhtTllpWU9hZ3JSWjlpeGFHeTNteXVlMVFva3RHUDF2N21CVS1jWllhYU1uc2E0enNZZThRYnRlZi1Kc1BzYS1IdWIxVzlvb1E3UGZtcm5JUGxBUGVHOGx3QTc3amsxS1BPNWlpdEpydDg5WU5aMjA40gHwAUFVX3lxTE9zMnloYjJNc1MzWHRFS1BHQ3JrS1JmbTZoRHRKcGgyeG1vVWtKcmRraDgwNGpTc2tITXpqdm4xRkQ4LU9GNTlMdmlGU1RReWNSbi1Qczk5MkgxUnFETjhlME9nT2h0bU5WT2R6eFJJVk5HRDRFcHdqbTdqdTJueVptbDI4S0hBcjJVMW9pdmlkZFZTLVd5VjJySXZ2RExTSEFJbXREZkZkTmJfcDltWEVPQzFNczdsbG53b0ZpLTJLdmxQeVlLbkRQZ09NZ2NBTnpLLWxYVlNmOGtSTkFveDNMeThubUlIZjRVMVRnenNpMQ?oc=5",
    "published": "2026-12-26T17:48:00+00:00",
@@ -8070,16 +8061,6 @@
   ],
   "one_line": "A gas tanker truck erupted into flames following a collision on the Mathura-Gwalior highway.",
   "recent": [
-   {
-    "published": "2026-12-26T10:11:00+00:00",
-    "source": "The Statesman",
-    "trade": false
-   },
-   {
-    "published": "2026-12-26T10:00:19+00:00",
-    "source": "UrduPoint",
-    "trade": false
-   },
    {
     "published": "2026-12-26T17:48:00+00:00",
     "source": "The Times of India",
@@ -9986,42 +9967,6 @@
   "topic": "REEF loading platform installation Canada",
   "us": false
  },
- "jurupa-freeway-motorcycle-collision": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-20T01:04:58+00:00",
-  "brk_score": 0,
-  "eff": -57,
-  "first_seen": "2026-12-20T01:04:58+00:00",
-  "headlines": [
-   "Motorcyclist Suffers Major Injuries in Collision on 60 Freeway in Jurupa"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-20T01:04:58+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONk1TRE1ZTkRXMldkdDRQTnhJN0VSR0N3Sy04eTdhWGZxQW9tUGdkdE90Q3ByZEZxRTFmcjAycUxBcTJxdzE2UjVLb1JXNVlZRS1GajdtX3J2U1NEQ3lOdUtFb0M2bV9sb3dpb3d0QUJ1MmJxd2Nrd0RUMjQ0Ym4wMlppeUEwVUo1T3FFWDc2SFdrUzZfZ29zdnkwR2tKSUUtc3JJUTJhN2wxWXFJdXdLWDdIbUw1RjIz?oc=5",
-   "published": "2026-12-19T20:07:05+00:00",
-   "title": "Motorcyclist Suffers Major Injuries in Collision on 60 Freeway in Jurupa"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONk1TRE1ZTkRXMldkdDRQTnhJN0VSR0N3Sy04eTdhWGZxQW9tUGdkdE90Q3ByZEZxRTFmcjAycUxBcTJxdzE2UjVLb1JXNVlZRS1GajdtX3J2U1NEQ3lOdUtFb0M2bV9sb3dpb3d0QUJ1MmJxd2Nrd0RUMjQ0Ym4wMlppeUEwVUo1T3FFWDc2SFdrUzZfZ29zdnkwR2tKSUUtc3JJUTJhN2wxWXFJdXdLWDdIbUw1RjIz?oc=5",
-  "names": [],
-  "one_line": "A motorcyclist suffered major injuries in a collision on the 60 Freeway in Jurupa.",
-  "recent": [
-   {
-    "published": "2026-12-19T20:07:05+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 0,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Motorcyclist Suffers Major Injuries in Collision on 60 Freeway in Jurupa",
-  "topic": "Jurupa freeway motorcycle collision",
-  "us": true
- },
  "kairos-tanker-grounding-sozopol": {
   "alerted": "2026-12-10T10:13:09+00:00",
   "big_sent": true,
@@ -10071,47 +10016,6 @@
   "started": null,
   "title": "Tanker Kairos Breaks Anchor and Runs Aground Near Sozopol Amid Strong Winds and Rough Seas",
   "topic": "Kairos tanker grounding Sozopol",
-  "us": false
- },
- "karnataka-crusher-unit-tyre-theft": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -47,
-  "first_seen": "2026-12-19T18:34:44+00:00",
-  "headlines": [
-   "Men in nightgowns steal 20 tyres from Karnataka minister, MP’s crusher units",
-   "Karnataka: 12 injured in head-on collision between KSRTC bus and tempo traveller in Hassan"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-20T00:55:15+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPRmdDMFowUlo0Q2ZRYXVZUkYyN1NfUDJSR1dUNFdkMlZqX0tTWDRNZ3N3aGdBeER5YlUwT3dzVzVvVGN2VjRVTW04ZkwzMWFmb2lOWU8wbFotazlkYk5feVVWMHZaZ0prcFZxRU1OaWZKQUFHd19BSk5JeFNnMC1VbGl1OXFsSjBndmZWWEdtaVE1OE1qVW93MEhzUHAtRm9CV3ptaUFrSGVudlVzcXdpem5fM0J3Smxlc1pGX3g3aWF2RFRETHJvM0tCMlNrWVRoYVQxY1Y3cWd4czl2Yk9fQnY4OGNFSDJxNVE?oc=5",
-   "published": "2026-12-20T00:45:00+00:00",
-   "title": "Karnataka: 12 injured in head-on collision between KSRTC bus and tempo traveller in Hassan"
-  },
-  "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPRmdDMFowUlo0Q2ZRYXVZUkYyN1NfUDJSR1dUNFdkMlZqX0tTWDRNZ3N3aGdBeER5YlUwT3dzVzVvVGN2VjRVTW04ZkwzMWFmb2lOWU8wbFotazlkYk5feVVWMHZaZ0prcFZxRU1OaWZKQUFHd19BSk5JeFNnMC1VbGl1OXFsSjBndmZWWEdtaVE1OE1qVW93MEhzUHAtRm9CV3ptaUFrSGVudlVzcXdpem5fM0J3Smxlc1pGX3g3aWF2RFRETHJvM0tCMlNrWVRoYVQxY1Y3cWd4czl2Yk9fQnY4OGNFSDJxNVE?oc=5",
-  "names": [],
-  "one_line": "Twelve people were injured in a head-on collision between a KSRTC bus and a tempo traveller in Hassan.",
-  "recent": [
-   {
-    "published": "2026-12-19T18:04:00+00:00",
-    "source": "The Times of India",
-    "trade": false
-   },
-   {
-    "published": "2026-12-20T00:45:00+00:00",
-    "source": "ANI News",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "The Times of India",
-   "ANI News"
-  ],
-  "title": "Karnataka: 12 injured in head-on collision between KSRTC bus and tempo traveller in Hassan",
-  "topic": "Tyre theft from crusher units",
   "us": false
  },
  "keller-ferry-engine-upgrade": {

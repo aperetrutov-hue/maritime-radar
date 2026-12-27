@@ -1,5 +1,5 @@
 {
- "ai_calls": 30,
+ "ai_calls": 35,
  "alerts": [],
  "blocked": [
   {
@@ -31,6 +31,11 @@
    "conf": 90,
    "reason": "The seizure is part of US-led sanctions and embargo enforcement against Cuba.",
    "title": "The Dominican Republic, with the support of the U.S., seized a vessel transporting 70,200 gallons of diesel to Cuba"
+  },
+  {
+   "conf": 85,
+   "reason": "The deployment of a US Navy warship near a geopolitical hotspot (Cuba) constitutes a naval move in a sensitive zone.",
+   "title": "JUST IN - The US navy warship Hershel \"Woody\" Williams spotted off the coast of Cuba by passengers on a cruise ship"
   }
  ],
  "items": [
@@ -137,6 +142,20 @@
    "score": 75,
    "story": "hms-glasgow-fire-flooding",
    "title": "HMS Glasgow 'takes in water' as fire crews scramble to warship",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "georgia-flooding-douglas",
+   "title": "Waking up to your entire home underwater is heartbreaking. A state of emergency is now in effect after major flooding hit Douglas, Georgia—keeping everyone affected in our thoughts. Stay safe out there. #GeorgiaFlooding #DouglasGA",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 5,
+   "story": "highway-accident",
+   "title": "Modesto, CA – One Killed in Multi-Vehicle Crash on Geer Road Near Fox Road",
    "us": true
   }
  ],
