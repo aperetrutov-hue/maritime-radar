@@ -564,6 +564,39 @@
   "topic": "Ancient shipwreck survey",
   "us": false
  },
+ "ancient-shipwreck-discovery": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-27T21:12:38+00:00",
+  "headlines": [
+   "They found 500 iron bars in the Danube that could have come from a shipwreck from 2,200 years ago"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-27T21:12:38+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxONGlpcUN3QnNjbEp0S08zVUNtS21mMm81NE0zUEVSaE1jQlkwZnlldkFmWHJlcmdMQndsVG5acnZKODg5a3cyYXZrYUpkZDNIUV9ka3ZBVHZSZUZVOVZjUXdHa0RnQzVRSFMybjdFRVhHRDQzN0hUcDVFLXNzQnFEZnlXRndyc2d0UUlHZEVyckxPXzVpYlB4d1ZiTzB1R2ZFRG43NFUxREJfa0JBbTgtY3hJTmhhMzlGWUFfbFdOQlZZVFJnVk9kZWJmdFo4SllPbF9wNUxmWDHSAd4BQVVfeXFMTWZtMUQxZUlYN1VFcGJvZ1k2SEotVWtKOUh4TzEwTGZUcUFWQm02VEJKSnV5NE1qRG43SFFSa280c184YXFuM00tRGQ0bnZsQVlqVHBoeFhyY3QxVFYyLTFwdjFKRTFGc0xtdW9IQkozNzNQWTRMMVgtTm9jeXhIS3FhQWVfWkU3RFp4dXp2cGJwNVlDbmgyUk5nNGp4OERXR3E3UFpLWGs0WEtsNU0zQkFkblI0bkxJZjU5UmxDZlZHUnV6alZKa2l1VTJZRVltc1MwVmN0QlFKOGpfVE1R?oc=5",
+   "published": "2026-12-27T11:23:47+00:00",
+   "title": "They found 500 iron bars in the Danube that could have come from a shipwreck from 2,200 years ago"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxONGlpcUN3QnNjbEp0S08zVUNtS21mMm81NE0zUEVSaE1jQlkwZnlldkFmWHJlcmdMQndsVG5acnZKODg5a3cyYXZrYUpkZDNIUV9ka3ZBVHZSZUZVOVZjUXdHa0RnQzVRSFMybjdFRVhHRDQzN0hUcDVFLXNzQnFEZnlXRndyc2d0UUlHZEVyckxPXzVpYlB4d1ZiTzB1R2ZFRG43NFUxREJfa0JBbTgtY3hJTmhhMzlGWUFfbFdOQlZZVFJnVk9kZWJmdFo4SllPbF9wNUxmWDHSAd4BQVVfeXFMTWZtMUQxZUlYN1VFcGJvZ1k2SEotVWtKOUh4TzEwTGZUcUFWQm02VEJKSnV5NE1qRG43SFFSa280c184YXFuM00tRGQ0bnZsQVlqVHBoeFhyY3QxVFYyLTFwdjFKRTFGc0xtdW9IQkozNzNQWTRMMVgtTm9jeXhIS3FhQWVfWkU3RFp4dXp2cGJwNVlDbmgyUk5nNGp4OERXR3E3UFpLWGs0WEtsNU0zQkFkblI0bkxJZjU5UmxDZlZHUnV6alZKa2l1VTJZRVltc1MwVmN0QlFKOGpfVE1R?oc=5",
+  "names": [],
+  "one_line": "Iron bars dating back 2,200 years have been recovered from the Danube, likely from an ancient shipwreck.",
+  "recent": [
+   {
+    "published": "2026-12-27T11:23:47+00:00",
+    "source": "Demócrata",
+    "trade": false
+   }
+  ],
+  "score": 40,
+  "sources": [
+   "Demócrata"
+  ],
+  "title": "They found 500 iron bars in the Danube that could have come from a shipwreck from 2,200 years ago",
+  "topic": "Ancient shipwreck discovery",
+  "us": false
+ },
  "anderson-county-pedestrian-fatal-crash": {
   "alerted": null,
   "big_sent": false,
@@ -5957,32 +5990,29 @@
   "eff": 65,
   "first_seen": "2026-12-24T05:32:48+00:00",
   "headlines": [
-   "FBI seizes narcotics, makes arrests in Louisiana",
    "Coast Guard Arrests Seven Smugglers, Seizes 8,450kg of Fertiliser Bound for Myanmar",
    "Navy seizes 1.2 tons of suspected cocaine on Christmas Day",
    "Mexico seizes massive amount of cocaine in Pacific as Sheinbaum steps up crackdown",
    "California Maritime Smuggling: December Cases Outpace Fall Data",
-   "The bananas, bullets and bribery behind half the cocaine in Europe"
+   "The bananas, bullets and bribery behind half the cocaine in Europe",
+   "The Solana Star: The Smuggling Ship That Sent 15,000 Cans of Cannabis Onto Brazil's Beaches"
   ],
   "hot": null,
-  "last_seen": "2026-12-27T03:58:03+00:00",
+  "last_seen": "2026-12-27T21:12:38+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOYlNwNWVkZkVJam96Mi1Ld3ZYWnlCWFZBRFc3NERBbVpyOFFaZVhCMmxDTVFzQVdxOS1sbmRMRkd0Ri1KbU5YcjRzbm9ZZ1o2eUlIUm9TQnRUWkltUkVJRV9ZN1dHLWRYbU9ZOHpwYnN0d1pHbm5LRE9WOUliV2pJeEpDTFFpMzVnZ3NBSEFJajk5VzIwbTlJTHh6VFJHSTJnaXMyU2NaR1dHWW84MGNrcE8xa1Q2dFJrM3hOTmdBOWx5elNXZ215dUI0Qk5NVDTSAdQBQVVfeXFMTk1ielBSTk1WSWEySUJ3bE5FUXUwOEhWc3FVbkU2ZHRSTWNESlh5clFDdzBENVFXOGpkX1VTRWhSWGNlT1Rzc1Z6M1BCcWRza2xfZlREQmp4c0NVMDF4OE1TbEVXZk1QYm44RzJLdFpGUTJ0WEZ6Z2lTR0NmUWV0VXpRbjBIUENtUHlmXzYwcFRQdHNnWnJzWkk2d0R2MmVCNTlwU2N3OERySTN4X05Zd0Q3aXplOVVGZEpkNnRyLXRiRldsamtKbVBQLTcxWm1rY2VCYWk?oc=5",
-   "published": "2026-12-26T21:59:00+00:00",
-   "title": "Mexico seizes massive amount of cocaine in Pacific as Sheinbaum steps up crackdown"
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORnZUMGV0MUMxMHNmeWhWbmVsTXFqb1Y3eDc1cmNaSGFyQ3l5RHNYTjlRanM3bzFCclBmNnVDV0JzWGlJbmJ1ekQzdHAwTVFwTHVfekFLWVpwaXF0NXlxN1lUX2p3WS1EaFR6czlUY1VucGNGclRDUmJLTjByNzJfV1czOTEyd3dyZGdJak5PbG94ZUc1UXpFX2NTUzdPemVISVVUOVBvYzRjd0kwYzcyTy1HYw?oc=5",
+   "published": "2026-12-27T20:29:44+00:00",
+   "title": "The Solana Star: The Smuggling Ship That Sent 15,000 Cans of Cannabis Onto Brazil's Beaches"
   },
   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOYlNwNWVkZkVJam96Mi1Ld3ZYWnlCWFZBRFc3NERBbVpyOFFaZVhCMmxDTVFzQVdxOS1sbmRMRkd0Ri1KbU5YcjRzbm9ZZ1o2eUlIUm9TQnRUWkltUkVJRV9ZN1dHLWRYbU9ZOHpwYnN0d1pHbm5LRE9WOUliV2pJeEpDTFFpMzVnZ3NBSEFJajk5VzIwbTlJTHh6VFJHSTJnaXMyU2NaR1dHWW84MGNrcE8xa1Q2dFJrM3hOTmdBOWx5elNXZ215dUI0Qk5NVDTSAdQBQVVfeXFMTk1ielBSTk1WSWEySUJ3bE5FUXUwOEhWc3FVbkU2ZHRSTWNESlh5clFDdzBENVFXOGpkX1VTRWhSWGNlT1Rzc1Z6M1BCcWRza2xfZlREQmp4c0NVMDF4OE1TbEVXZk1QYm44RzJLdFpGUTJ0WEZ6Z2lTR0NmUWV0VXpRbjBIUENtUHlmXzYwcFRQdHNnWnJzWkk2d0R2MmVCNTlwU2N3OERySTN4X05Zd0Q3aXplOVVGZEpkNnRyLXRiRldsamtKbVBQLTcxWm1rY2VCYWk?oc=5",
-  "names": [],
+  "names": [
+   "Solana Star"
+  ],
   "one_line": "The Mexican Navy seized a large quantity of cocaine in the Pacific Ocean.",
   "recent": [
    {
-    "published": "2026-12-26T21:59:00+00:00",
-    "source": "TAG24 NEWS USA INC",
-    "trade": false
-   },
-   {
-    "published": "2026-12-26T16:56:15+00:00",
-    "source": "immigration-analytics.com",
+    "published": "2026-12-27T20:29:44+00:00",
+    "source": "Around Prague",
     "trade": false
    }
   ],
@@ -5996,7 +6026,8 @@
    "SonoraPresente",
    "TAG24 NEWS USA INC",
    "immigration-analytics.com",
-   "The Times"
+   "The Times",
+   "Around Prague"
   ],
   "title": "Mexico seizes massive amount of cocaine in Pacific as Sheinbaum steps up crackdown",
   "topic": "Maritime drug seizure",
@@ -7639,19 +7670,19 @@
   "eff": 45,
   "first_seen": "2026-12-24T05:32:48+00:00",
   "headlines": [
-   "RECAP as vehicle 'on fire' on A13 near Rainham with smoke spotted",
-   "LOOK: Fuel tanker detaches from truck on Talisay highway, recovered after 6 hours",
    "Driver in critical condition after head-on collision in Laval",
    "Fuel Tanker Catches Fire On N2 Near Galleria Mall, Highway Closed",
    "The Taliban have reported that six people were killed and two others injured after a taxi collided with a Khawar cargo truck on the Herat-Islam Qala highway.\n\nSayed Masoud Hosseini, spokesperson for the Taliban police command in Herat, told Taliban-controlled media on Sunday, December 27, that the accident occurred in the Salehabad area of Kohsan district.\n\nThe victims included one woman, one child and four men. Two other people were injured in the incident.\n\nSee more…\nhttps://f.mtr.cool/ieewu6ist7",
-   "10 killed in Ogun road crashes"
+   "10 killed in Ogun road crashes",
+   "Two killed in Boxing Day crash",
+   "Ogun: 6 killed, injured in multiple crash"
   ],
   "hot": null,
-  "last_seen": "2026-12-27T19:15:52+00:00",
+  "last_seen": "2026-12-27T21:12:38+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5mdzZDM1ZVa19kN2dmcHJvbHBhaGxfOGQ5aHZ1TEM1bEVSblRtQk1FXzN3S0ZEbDNhQ0JQSC1kQzBYQWRKeUlfdF96Y1lHeFc1SEFiV1FHdF85S1I3dFYtcVlUOUw?oc=5",
-   "published": "2026-12-27T18:50:31+00:00",
-   "title": "10 killed in Ogun road crashes"
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5GZzZPWkxfV00xRm5JZVRfRnNlWjhFZFpERE1CdmhQeDR2aUwydEh6bjYwMGJGcERsbGxMMFhXaFBGZ0d5TzBYV2Q2bUY1dWlpNkxTQlRaT0NJXzVUbVJiTG1xR0hzVXBaMV9uNWhR?oc=5",
+   "published": "2026-12-27T21:00:53+00:00",
+   "title": "Ogun: 6 killed, injured in multiple crash"
   },
   "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNdER0YWV4ZUJlZjVReTdVRW11a2dkV0c0RGNhaWI3dzdxYWdSU2s4bEVtUllVd0l4UFJLOEJMTXlPM1Y4Y1ZRMmVCUjlZZW51QVhjRzlEV1g3UUJWVVNLRkZBWk1Bdkl0QzJpemxyb19tbjAtaE9VU1VUd3JUU241dmhrb21BVVVjYWVETGcxbTFWNUMzNUtNUFNIbF8tVjNBejVIQVBaVkQ0STJERzFhNExLcWpvbnVWU0daY1c5NVZzZE1CWDdrNE5rX2NIMVZHa0VTNFd1MnltU1J5ZXd3eEpwTGVpQlhSaFUtNkxPamUzOW9tdC05WEV2M2c5VmVPU0xydTk5Tlk0S1lEUjc3RmFRMGFFRlRfekZZUzhBNXlXdGlfVGRjNjU2dUl0Y2hNc2J4dg?oc=5",
   "names": [
@@ -7698,6 +7729,16 @@
     "published": "2026-12-27T18:50:31+00:00",
     "source": "Daily Trust",
     "trade": false
+   },
+   {
+    "published": "2026-12-27T14:45:02+00:00",
+    "source": "Jamaica Gleaner",
+    "trade": false
+   },
+   {
+    "published": "2026-12-27T21:00:53+00:00",
+    "source": "Blueprint Newspapers",
+    "trade": false
    }
   ],
   "score": 45,
@@ -7731,7 +7772,9 @@
    "The Indian Express",
    "Cebu Daily News",
    "SA Trucker",
-   "Daily Trust"
+   "Daily Trust",
+   "Jamaica Gleaner",
+   "Blueprint Newspapers"
   ],
   "title": "WATCH VIRAL VIDEO: Gas Tanker Erupts Into Massive Fire After Truck Crashes Into It on Mathura-Gwalior Highway, Two Drivers Injured as Flames Bring Traffic to a Halt!",
   "topic": "Highway accident",
@@ -13219,15 +13262,15 @@
   "eff": 35,
   "first_seen": "2026-12-25T18:08:07+00:00",
   "headlines": [
-   "Chris Jericho Explains Behind-the-Scenes Struggles of AEW Collision Cruise Broadcast",
-   "At least 21 killed in Cameroon concert crowd crush",
-   "Srinagar, Qazigund and Kokernag Break All-Time December Rainfall Records",
-   "World No. 2 Andreeva defeats 3rd-ranked Sabalenka to win S. Korea exhibition",
    "Highworth hit-and-run: Second man arrested after collision",
-   "Around the World in 2 Minutes"
+   "Around the World in 2 Minutes",
+   "Suspected bones found near M4 junction 38 in Margam",
+   "Possible Nasrid Palace Found on Hill Above the Alhambra, Resembling the Palace of the Lions",
+   "4 bodies recovered after helicopter carrying construction materials crashes in Nepal's Dolakha",
+   "Snow blankets Seoul as cold snap grips capital"
   ],
   "hot": null,
-  "last_seen": "2026-12-27T20:33:41+00:00",
+  "last_seen": "2026-12-27T21:12:38+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcHpxY004UExmRW1RVmNGQWdiay0yNWdhX2R2bzJBTGZUdU5IMFpQdVNwdUkxM2tQaTEzOWtIT3JSZlJ6ZFliQ204YTJVVXlaSkRMVUNNTmprbkt2MHJDeFBsR2N0Vnk0bjk3Z1pkaU5hbDRnRXJKeHlsWHhvZ3AxUWJZZU9keFEweUkzT2xZaw?oc=5",
    "published": "2026-12-27T20:23:00+00:00",
@@ -13274,8 +13317,18 @@
     "trade": false
    },
    {
-    "published": "2026-12-27T09:00:00+00:00",
-    "source": "Post and Courier",
+    "published": "2026-12-27T19:55:00+00:00",
+    "source": "UKNIP",
+    "trade": false
+   },
+   {
+    "published": "2026-12-27T12:42:33+00:00",
+    "source": "La Brújula Verde",
+    "trade": false
+   },
+   {
+    "published": "2026-12-27T10:51:43+00:00",
+    "source": "K-VIBE",
     "trade": false
    }
   ],
@@ -13311,7 +13364,10 @@
    "Sharjah24",
    "Brighter Kashmir",
    "UKNIP",
-   "Post and Courier"
+   "Post and Courier",
+   "La Brújula Verde",
+   "Big News Network.com",
+   "K-VIBE"
   ],
   "title": "Beyond the Sea: -14% Fuel Use for a Chemical Tanker With a 1/4-Scale Kite",
   "topic": "Warhammer game news",
@@ -15726,40 +15782,6 @@
   "topic": "Russian crabber vessel launch",
   "us": false
  },
- "rusty-junkyard-small-block-chevy-blower": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -49,
-  "first_seen": "2026-12-20T20:41:14+00:00",
-  "headlines": [
-   "A Rusty Junkyard Small-Block Chevy Got a 6-71 Blower, and He Calls It ‘Pretty Healthy’"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-20T20:41:14+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSklRNmgtX3V3dTF6eVh3a3JJWktLdWVMS1ZBRTN1bW5fS09sN0RhS3drajJNU19XdG5RTUxFaURHbERleG5vNnpSTHUyRmcydENiR3VCQ2x2SnFxSkVKVnBXdHItQWZrd28zRDZMXzRRMHp3OXFfaDhIVzBOMjBZbDVNS3MwTE9rZ1NubExoMlJyN1pMQzB2ME9UZi1yTE1PWXF2WXNvMldfaWNrQnNkMTdVQQ?oc=5",
-   "published": "2026-12-20T14:38:12+00:00",
-   "title": "A Rusty Junkyard Small-Block Chevy Got a 6-71 Blower, and He Calls It ‘Pretty Healthy’"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSklRNmgtX3V3dTF6eVh3a3JJWktLdWVMS1ZBRTN1bW5fS09sN0RhS3drajJNU19XdG5RTUxFaURHbERleG5vNnpSTHUyRmcydENiR3VCQ2x2SnFxSkVKVnBXdHItQWZrd28zRDZMXzRRMHp3OXFfaDhIVzBOMjBZbDVNS3MwTE9rZ1NubExoMlJyN1pMQzB2ME9UZi1yTE1PWXF2WXNvMldfaWNrQnNkMTdVQQ?oc=5",
-  "names": [],
-  "one_line": "A rusty junkyard small-block Chevy engine receives a 6-71 blower upgrade in a shop test project.",
-  "recent": [
-   {
-    "published": "2026-12-20T14:38:12+00:00",
-    "source": "MotorBiscuit",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "MotorBiscuit"
-  ],
-  "title": "A Rusty Junkyard Small-Block Chevy Got a 6-71 Blower, and He Calls It ‘Pretty Healthy’",
-  "topic": "Small block Chevy blower",
-  "us": true
- },
  "sagar-manthan-launch": {
   "alerted": null,
   "big_sent": false,
@@ -16757,6 +16779,39 @@
   "topic": "Shipping container transit",
   "us": true
  },
+ "shipwreck-oil-pollution": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-27T21:12:38+00:00",
+  "headlines": [
+   "Oil from shipwreck coats seabirds | Los Angeles Times"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-27T21:12:38+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSW4tSTA5YTJKZ1hrQjlyWDB6NnRWMmlJeVNGYUVHZlVmUlNCTXZ4V1AxNjNEa1paMDVCVDdNM2lDZ3dmQjZuVUxvaS1oYnNGbnFkME13Wmd5cEV4Q21tOHNXenZJZmF3d0tHdWZUUmQxN2w0T21Dd3FvalF5U0txaWJNei1VVXVzTDdQSDB4VTZ2T0JwZUhMdw?oc=5",
+   "published": "2026-12-27T12:31:51+00:00",
+   "title": "Oil from shipwreck coats seabirds | Los Angeles Times"
+  },
+  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSW4tSTA5YTJKZ1hrQjlyWDB6NnRWMmlJeVNGYUVHZlVmUlNCTXZ4V1AxNjNEa1paMDVCVDdNM2lDZ3dmQjZuVUxvaS1oYnNGbnFkME13Wmd5cEV4Q21tOHNXenZJZmF3d0tHdWZUUmQxN2w0T21Dd3FvalF5U0txaWJNei1VVXVzTDdQSDB4VTZ2T0JwZUhMdw?oc=5",
+  "names": [],
+  "one_line": "Oil leaking from a shipwreck is impacting local seabird populations.",
+  "recent": [
+   {
+    "published": "2026-12-27T12:31:51+00:00",
+    "source": "Magzter",
+    "trade": false
+   }
+  ],
+  "score": 50,
+  "sources": [
+   "Magzter"
+  ],
+  "title": "Oil from shipwreck coats seabirds | Los Angeles Times",
+  "topic": "Shipwreck oil spill",
+  "us": true
+ },
  "shipyard-infrastructure-launch": {
   "alerted": null,
   "big_sent": false,
@@ -17273,6 +17328,41 @@
   ],
   "title": "1953 Shipwreck SS Jacob Luckenbach Leaks Oil Again As 535 Oiled Seabirds Rescued In California",
   "topic": "Shipwreck oil leak",
+  "us": true
+ },
+ "ss-minnow-restoration": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-27T21:12:38+00:00",
+  "headlines": [
+   "The Real S.S. Minnow From ‘Gilligan’s Island’ Survived An Actual Shipwreck And Was Restored"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-27T21:12:38+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOaEtJeTlFb0NaODRWaHMzSU9JNWRqZ1hQS05iMXJKNGhBcjlrcFZCbkU0NW1oRjcwaXNlNnp1ekZibC1UMGhXb0xhSGgtR3lvc2Mzb3QxLW4wVmVqR1pkc0VKclBuNm51ZTJrTklISDdkTkRPTHRyZURzaW9ScmV5b3dVQUtpWVMtbnFyNldkVW5Za2xONThFOEpuTXdBNUlOVFYwWmR2TWlKZjJQRDRxOTNocUNHNllENkJxVVFBRHRLNkozV0RPdkVmTDQ0LUMyX2JsdUZ1MmZJZ0dWUVpxTnRMSmg?oc=5",
+   "published": "2026-12-27T16:50:19+00:00",
+   "title": "The Real S.S. Minnow From ‘Gilligan’s Island’ Survived An Actual Shipwreck And Was Restored"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOaEtJeTlFb0NaODRWaHMzSU9JNWRqZ1hQS05iMXJKNGhBcjlrcFZCbkU0NW1oRjcwaXNlNnp1ekZibC1UMGhXb0xhSGgtR3lvc2Mzb3QxLW4wVmVqR1pkc0VKclBuNm51ZTJrTklISDdkTkRPTHRyZURzaW9ScmV5b3dVQUtpWVMtbnFyNldkVW5Za2xONThFOEpuTXdBNUlOVFYwWmR2TWlKZjJQRDRxOTNocUNHNllENkJxVVFBRHRLNkozV0RPdkVmTDQ0LUMyX2JsdUZ1MmZJZ0dWUVpxTnRMSmg?oc=5",
+  "names": [
+   "SS Minnow"
+  ],
+  "one_line": "The real boat used in the filming of Gilligan's Island has been restored after surviving a shipwreck.",
+  "recent": [
+   {
+    "published": "2026-12-27T16:50:19+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 40,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "The Real S.S. Minnow From ‘Gilligan’s Island’ Survived An Actual Shipwreck And Was Restored",
+  "topic": "SS Minnow restoration",
   "us": true
  },
  "ss-united-states-reef": {
@@ -19524,6 +19614,70 @@
   ],
   "title": "Sailors return after 352 day deployment",
   "topic": "Sailors return from deployment",
+  "us": true
+ },
+ "us-navy-maintenance": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-27T21:12:38+00:00",
+  "headlines": [
+   "U.S. Marines conduct maintenance on an MV-22B Osprey aboard USS Anchorage [Image 1 of 7]"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-27T21:12:38+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQ1VlQVhHUEFhTGc4RzVLYUhQMEZCNG9rdDBsYms5QWdsYk9pd1FzVWN4ci1lcnZJcXpta1NBdVBwaHJ5ZFhEcnJfanRHa3pKa1dIeDBsa194MUxtTkpzeDFiWm5jbm9IakxBTzFKUmhEOGxKWDhQbE1iUXlBRGNCM1JKYzAtTkdJQjMzUUViTHVHVkdwYnFiaXJyZ1pRbjY2OXVUb29KTEw?oc=5",
+   "published": "2026-12-27T08:29:00+00:00",
+   "title": "U.S. Marines conduct maintenance on an MV-22B Osprey aboard USS Anchorage [Image 1 of 7]"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQ1VlQVhHUEFhTGc4RzVLYUhQMEZCNG9rdDBsYms5QWdsYk9pd1FzVWN4ci1lcnZJcXpta1NBdVBwaHJ5ZFhEcnJfanRHa3pKa1dIeDBsa194MUxtTkpzeDFiWm5jbm9IakxBTzFKUmhEOGxKWDhQbE1iUXlBRGNCM1JKYzAtTkdJQjMzUUViTHVHVkdwYnFiaXJyZ1pRbjY2OXVUb29KTEw?oc=5",
+  "names": [
+   "USS Anchorage"
+  ],
+  "one_line": "US Marines perform routine maintenance on an Osprey aircraft aboard the USS Anchorage.",
+  "recent": [],
+  "score": 30,
+  "sources": [
+   "DVIDS"
+  ],
+  "title": "U.S. Marines conduct maintenance on an MV-22B Osprey aboard USS Anchorage [Image 1 of 7]",
+  "topic": "US Navy maintenance",
+  "us": true
+ },
+ "us-navy-operations": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-27T21:12:38+00:00",
+  "headlines": [
+   "13th MEU | VMM-364 (Rein). Conducts Flight Operations Aboard USS Makin Island [Image 19 of 19]"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-27T21:12:38+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVXNjQnJHZi1iMjA3eHJzWHN1TDM3ak5JTE44UjZYNW1qaEVFUTNNUmJuVHBRVWp4WHNuZ0Y5Y2YtM0cteGhQbV9pbWdIWHFMU0E4SUh1TGRHTEx1M2R1UXVQWUZxNVQ4MjB0ZjlIVXZPNUlNZ1dqcDJmTGZJWlRfSGMtY1ZTMjd6anl6eGkwai1mU0hkd0RxVFNvZFFYNTZ5RVFWeGtEN0hLa1FvX2dpY0Z3?oc=5",
+   "published": "2026-12-27T13:51:00+00:00",
+   "title": "13th MEU | VMM-364 (Rein). Conducts Flight Operations Aboard USS Makin Island [Image 19 of 19]"
+  },
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVXNjQnJHZi1iMjA3eHJzWHN1TDM3ak5JTE44UjZYNW1qaEVFUTNNUmJuVHBRVWp4WHNuZ0Y5Y2YtM0cteGhQbV9pbWdIWHFMU0E4SUh1TGRHTEx1M2R1UXVQWUZxNVQ4MjB0ZjlIVXZPNUlNZ1dqcDJmTGZJWlRfSGMtY1ZTMjd6anl6eGkwai1mU0hkd0RxVFNvZFFYNTZ5RVFWeGtEN0hLa1FvX2dpY0Z3?oc=5",
+  "names": [
+   "USS Makin Island"
+  ],
+  "one_line": "Flight operations are being conducted aboard the USS Makin Island.",
+  "recent": [
+   {
+    "published": "2026-12-27T13:51:00+00:00",
+    "source": "DVIDS",
+    "trade": false
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "DVIDS"
+  ],
+  "title": "13th MEU | VMM-364 (Rein). Conducts Flight Operations Aboard USS Makin Island [Image 19 of 19]",
+  "topic": "US Navy operations",
   "us": true
  },
  "us-solomon-islands-maritime-cooperation": {

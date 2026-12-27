@@ -1,5 +1,5 @@
 {
- "ai_calls": 250,
+ "ai_calls": 251,
  "alerts": [],
  "blocked": [
   {
@@ -486,6 +486,21 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "UK confirms renewed ship attacks in Strait of Hormuz"
+  },
+  {
+   "conf": 100,
+   "reason": "Saudi military forces attacking tankers in a conflict zone",
+   "title": "Saudi Forces Hit Four More Tankers at Ras Isa"
+  },
+  {
+   "conf": 90,
+   "reason": "Drone with warhead crash in Poland linked to regional conflict",
+   "title": "Drone carrying warhead crashes in Poland; probe examines wreckage"
+  },
+  {
+   "conf": 70,
+   "reason": "US military operations against narco-terrorism in maritime zones",
+   "title": "U.S. Southern Command highlights ‘Shield of the Americas’ role against ‘narco-terrorism’"
   }
  ],
  "items": [
@@ -2027,6 +2042,90 @@
    "score": 10,
    "story": "none",
    "title": "Around the World in 2 Minutes",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "none",
+   "title": "Suspected bones found near M4 junction 38 in Margam",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "drug-seizure-vessel",
+   "title": "The Solana Star: The Smuggling Ship That Sent 15,000 Cans of Cannabis Onto Brazil's Beaches",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "highway-accident",
+   "title": "Two killed in Boxing Day crash",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "ss-minnow-restoration",
+   "title": "The Real S.S. Minnow From ‘Gilligan’s Island’ Survived An Actual Shipwreck And Was Restored",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "none",
+   "title": "Possible Nasrid Palace Found on Hill Above the Alhambra, Resembling the Palace of the Lions",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "shipwreck-oil-pollution",
+   "title": "Oil from shipwreck coats seabirds | Los Angeles Times",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "ancient-shipwreck-discovery",
+   "title": "They found 500 iron bars in the Danube that could have come from a shipwreck from 2,200 years ago",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "none",
+   "title": "4 bodies recovered after helicopter carrying construction materials crashes in Nepal's Dolakha",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "us-navy-maintenance",
+   "title": "U.S. Marines conduct maintenance on an MV-22B Osprey aboard USS Anchorage [Image 1 of 7]",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "us-navy-operations",
+   "title": "13th MEU | VMM-364 (Rein). Conducts Flight Operations Aboard USS Makin Island [Image 19 of 19]",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "none",
+   "title": "Snow blankets Seoul as cold snap grips capital",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "highway-accident",
+   "title": "Ogun: 6 killed, injured in multiple crash",
    "us": false
   }
  ],
