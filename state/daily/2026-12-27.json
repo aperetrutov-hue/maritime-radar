@@ -294,7 +294,7 @@
   },
   {
    "conf": 100,
-   "reason": "Naval mines and tanker attacks in a conflict zone",
+   "reason": "Naval mines are weapons of war used in a conflict zone.",
    "title": "Two oil tankers catch fire after colliding with naval mines in the Strait of Ormuz"
   }
  ],
@@ -1050,20 +1050,13 @@
   },
   {
    "breaking": true,
-   "score": 30,
-   "story": "highway-accident",
-   "title": "Bengaluru-Mysuru Expressway Crash: 9 Of 11 Family Members Killed As Innova Crashes Into Divider, 2 Children",
-   "us": false
-  },
-  {
-   "breaking": true,
-   "score": 25,
+   "score": 20,
    "story": "highway-accident",
    "title": "A13 Traffic: Road Closed Near Ferry Lane After Car Fire",
    "us": false
   },
   {
-   "breaking": true,
+   "breaking": false,
    "score": 30,
    "story": "coast-guard-missing-person-search",
    "title": "Deputies: Missing Va. teen may have caught a ride to Maryland on Christmas",
