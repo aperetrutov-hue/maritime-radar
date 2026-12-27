@@ -1,5 +1,5 @@
 {
- "ai_calls": 47,
+ "ai_calls": 51,
  "alerts": [],
  "blocked": [
   {
@@ -126,6 +126,11 @@
    "conf": 90,
    "reason": "Naval posturing in a potential conflict zone",
    "title": "US warship spotted off Cuban coast as tensions rise"
+  },
+  {
+   "conf": 90,
+   "reason": "Enforcement of sanctions against a state actor",
+   "title": "Why did the Dominican Republic seize diesel bound for Cuba? Tampered seals, with US agents helping"
   }
  ],
  "items": [
@@ -393,6 +398,20 @@
    "score": 85,
    "story": "hms-glasgow-fire-flooding",
    "title": "Fire Crews Called After HMS Glasgow Takes On Water at Shipyard",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "highway-accident",
+   "title": "Hughson, CA – 1 Dead, 1 Seriously Injured in Head-On Crash Involving Semi-Truck on Geer Road in HughsonAccording to the California Highway Patrol, the crash was reported shortly before 1 p.m. on Friday, December 25, 2026, on Geer Road near Fox Road.\n\nHughson, CA – A Denair man was killed and a semi-truck driver was seriously injured in a three-vehicle collision on Geer Road in Hughson on Christmas Day.\n\nAccording to the California Highway Patrol, the crash was reported at about 12:55 p.m. on Friday, December 25, 2026, on Geer Road near Fox Road.\n\nCHP said the crash involved a 2014 red Nissan sedan, a 2011 gray Peterbilt tractor-trailer pulling a silver tanker, and a 2012 silver Honda sedan.\n\nA preliminary investigation indicates that the Nissan was traveling southbound on Geer Road at approximately 55 to 60 mph when its driver swerved into the northbound lane for reasons still under investigation. The Nissan then collided head-on with the northbound Peterbilt, which was traveling at ap",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "greek-wreck-archaeology",
+   "title": "More deep wreck puzzles on Gando Shoal",
    "us": false
   }
  ],

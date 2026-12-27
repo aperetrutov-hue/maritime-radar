@@ -1,4 +1,4 @@
-# News board — Sun 27 Dec 04:50 Vilnius
+# News board — Sun 27 Dec 04:51 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -33,12 +33,6 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **59** 🇺🇸 **Coinbase corporate hack** — Coinbase confirmed a theft of $85.6 million in corporate funds due to a platform bug.
   - Angle: $80M stolen from Coinbase in corporate hack · Show: crypto chart graphics · Next: Security audit results
   - 7 outlets · first report 38 h ago · [news](https://news.google.com/rss/articles/CBMijwFBVV95cUxNU3NCVUZacTNtWWpLU3FMd1RSM0Q4dVB1bTBuQnB2OWpjSFZxX0xuUncxanRGcVIyOE9LSnBDN01uWkhVNS14MGh3eG9iZlAtWFhfenNuZ01nNDRCam9yZHhrazFhMDVsQThOWmZOLU00MkVRTS1MenBheEtYRGRfWVFtZnpsdGlNRWRuaUlOVQ?oc=5)
-- **57** 🇺🇸 **Coinbase platform bug theft** — Coinbase confirms hackers stole corporate cash due to a platform bug on Christmas Day.
-  - Angle: Coinbase confirms corporate cash stolen in Christmas Day platform bug · Show: company logo · Next: Official security audit report
-  - 4 outlets · first report 23 h ago · [news](https://news.google.com/rss/articles/CBMinwFBVV95cUxNdVVwN2VubHRXLUdyWmxxY050eUZlWVVRajlpbzZlZDRjNkp4NVhGRXNnelBZZ2Z5aW9kaVJUaEVZaVRuSEQyOE8xanZBT1lGcU1jbG5LeXVBWnQ2ekQ4MmVLSk5FNW5SUjc1bFV1bjg0Rlp1STQxbkoyd05pbGlubEZvTlJ1X2RkbmlXdWFodXRmbEJCSU5ycWIxdHY0aU0?oc=5)
-- **57** 🇺🇸 **North Korea AI crypto hack** — North Korean hackers used AI chatbots and face-stealing technology to steal approximately $400 million in cryptocurrency.
-  - Angle: North Korean Hackers Use AI to Steal $400 Million in Crypto · Show: graphics
-  - 7 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNU3hOdmxSVHF6T053clNvbVRVT3VNTmNaRlBLWkx1ZkIxOWN1WkphVUtzSVF1WGhrMVMydEFwckhmb0NLMlRJTktQZUdvTmhRejBzendRcnRQWGh2amM5RTR1VTd1c2MtYTZ2NlhQLTBSeGdYRjAyRW40TVZPOUpWQmNDVU83aXdqMjlFVGJnZVdxMEJ1ZXpLN0VTVFMteWZIWldkOU9DbktUNWFTWFIyU24xREFoVlZT?oc=5)
 - **53** 🇺🇸 **Coinbase corporate funds theft** — Coinbase has confirmed that $85.6 million in corporate funds were stolen due to a platform bug.
   - Angle: Coinbase confirms $85.6 million stolen in corporate hack · Show: Coinbase logo · Next: investigation update
   - 10 outlets · first report 38 h ago · [news](https://news.google.com/rss/articles/CBMimwFBVV95cUxQaGxDTEtMMldiSFlrQWxkTnNNelB5U2dxcG9WUTg1Y3RtQ05zTHJDd21mOXNCb2ZiSzYyVXI5bzlWMk9JSDFLWDVVQXNtQnlXV1pwVmp3VWJuSHdoc3hpUV9UcUtKVUZvYm5wWjk0cGNkX1Z2dGdLYzFIdzZMM2ZpQlg1QW50ZDZqcFZkdTlIQjZmajVJR0g3dVNvcw?oc=5)
@@ -57,9 +51,9 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **47** 🇺🇸 **apple-iphone-security-flaw** — 
   - Angle: Apple Issues Urgent Security Warning: iPhone Flaw Exploited · Show: security warning · Next: iOS security patch release
   - 3 outlets · first report 38 h ago · [news](https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html)
-- **45** 🇺🇸 **Blackboard security breach** — Blackboard has taken its learning platform offline worldwide due to a security incident.
-  - Angle: Blackboard Takes Learning Platform Offline Worldwide Over Security Incident · Show: logo · Next: service restoration
-  - 4 outlets · first report 14 h ago · [news](https://news.google.com/rss/articles/CBMirAFBVV95cUxOZWxPNE9lc3ZvNk9INEliQ1d4WVUtb3VQd2hieEt6OXNrNFJwZEtkWnpZNXhoRURseDRLVGxhQVRHOEVjQkxlYkVJdnZOZWdlZ2ZnR3hsdGZqN0JRdXg5dG9WUm96alpRVHE5SU11LXBOd1MtS3VQd3pJeUtfblg5QWZEaDdIS2t2SElOd0xwWTU4NWEtaDByZXE0VVlfUlQyY3hWQ2lBQmd5eThV?oc=5)
+- **45** 🇺🇸 **Blackboard security breach** — Blackboard has taken its learning management system offline worldwide following a security incident.
+  - Angle: Blackboard learning platform taken offline worldwide after security incident · Show: logo/statement · Next: service restoration
+  - 4 outlets · first report 14 h ago · [news](https://news.google.com/rss/articles/CBMioAFBVV95cUxOTGRLVmlLQTZOeDlBSGVtdlRSVE9WWVBaeVRWSzAwVmdycE9qNXF1U2RSblJrM3JaLUpZWFNSdEQ3WnlzY005MWxnZ1haWktLUUpveWtGS3M4NkNhVHBoQVlIT1RjNXlVZVoybnJEZ0NOa3Uzb3lfS2JmNzl2MWhBVGJQalFhVU5sQ25HQWZCbkdZemVHMVpwWW9mNTBNT1R0?oc=5)
 - **45** **Canadian bank cyberattack** — Canadian bank branches are reporting cash shortages following a major cyberattack.
   - Angle: Canadian Banks Hit By Massive Cyberattack: Cash Shortages Reported · Show: bank signage · Next: official bank statements on service restoration
   - 2 outlets · first report 35 h ago · [news](https://news.google.com/rss/articles/CBMimwFBVV95cUxOdl85N2lvNVhnMUgtOWVqRGdkcFhWVWdJbWhfdHRMVS0yVnBIQ1gwd1RLQ085ME96QXFtd2tTMXdSR0NCTTRQQ2pPTEhPZmlqdkpUaDJmdVJPM19LUUhsaXRGTW5sZmlDdi1NMTBndTdmdVB2UXBPUzV3dm5JYVVhb1NseFh3Rnl0NXBJMERRdFlNclNzeFMzTERuQdIBoAFBVV95cUxQUUlzTFdOTUdlRUprWFd3UU5JSWd3WDNmb3dLRnZ3Q1hYYXNlRm5QNzl2WVhaaXZGTmNmakhCVG11LWUwZ044YThINXNCVlR2MTdsWW1GS2V6OUVPVTdENnl3S3VLUXRUTlhaVnJ0dndxcl93MW9pV3hhUzdDTjVJU295dzJoYjdmM2lrbHNHbEVtckJBTEdMbmxtTnFxVmpF?oc=5)

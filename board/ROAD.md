@@ -1,4 +1,4 @@
-# News board — Sun 27 Dec 04:50 Vilnius
+# News board — Sun 27 Dec 04:51 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -77,6 +77,9 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 3 outlets · first report 35 h ago · [news](https://news.google.com/rss/articles/CBMikgFBVV95cUxORTBFZWFwVi1oQXpWeFRLZTU4QlI2ZFlvcFo5clpyRXFrcFMxTnZHZUVnQWFYZF8xOEpsM2dsT2h3bGstNVdhS0ZwX2J3SEl6bmpTc1k0R2J6M2N2enV1MEx5X2xtLXFwTkFqemdLVUluTlJSTXdHWmlUdU82VDFHSWF3YVhnbFBMLUx0SHZJeVhwUdIBlwFBVV95cUxPTzJfYlkwYTMtNXFJTkhPai00NWllV1FSRE9vQi1MNl9mSjRNV2tEUFVTRFdBSld3ZXJLdEhlRDRod2UyTk1udDVWenBrUXlZMGMzLXFIekVEQW5PbF9PWlRFZzVHMUtVZmJCWE51U1pGSGJMeEdsN0dzZnAydnhXX3NmSl9pNzUtSmVOWktJR2l4NTc5bm5J?oc=5)
 - **45** 🎥 **Thika Road bus crash** — A Super Metro bus was set ablaze by an angry crowd after a fatal crash involving a boda boda rider on Thika Road.
   - Angle: Super Metro Bus Torched by Crowd After Fatal Crash · Show: bus fire footage
+  - 3 outlets · first report 13 h ago · [news](https://news.google.com/rss/articles/CBMirwFBVV95cUxOMXYwa0lUczlSVG9EckZfZTQ4amNjZGFkSnY3NWUyM2wwb2NrTFc5bjltNnZsVnhnS1poT2QtNmcyV1RZcHJHTTJTem4wN2cyNUpybU1IMF84WXB3dzExbEZOa1cxMDhHNkUyQ3Y4QjNjMmpqWFN4dTR1QmtvTVdZTWNSVXRFX0RjWkQ1WEhnOVYwOWRMSElfYW55alljclBzdjNpSEM1TEdiOHNVTHl3?oc=5)
+- **45** 🎥 **Thika Road bus fire** — A Super Metro bus was set ablaze by a mob on Thika Road after it was involved in a fatal crash with a motorcycle rider.
+  - Angle: Super Metro bus torched after fatal crash on Thika Road · Show: burning bus video
   - 3 outlets · first report 13 h ago · [news](https://news.google.com/rss/articles/CBMirwFBVV95cUxOMXYwa0lUczlSVG9EckZfZTQ4amNjZGFkSnY3NWUyM2wwb2NrTFc5bjltNnZsVnhnS1poT2QtNmcyV1RZcHJHTTJTem4wN2cyNUpybU1IMF84WXB3dzExbEZOa1cxMDhHNkUyQ3Y4QjNjMmpqWFN4dTR1QmtvTVdZTWNSVXRFX0RjWkQ1WEhnOVYwOWRMSElfYW55alljclBzdjNpSEM1TEdiOHNVTHl3?oc=5)
 - **42** 🇺🇸 📹 **Norfolk IHOP fire** — No injuries were reported after a fire damaged an IHOP restaurant in Norfolk.
   - Angle: Fire damages IHOP restaurant in Norfolk · Show: fire aftermath photos

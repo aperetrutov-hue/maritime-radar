@@ -812,13 +812,13 @@
    "asansol-chinakuri-coal-mine-explosion-final-phase"
   ],
   "first": "2026-12-19T00:50:17+00:00",
-  "last_check": "2026-12-25T06:35:53+00:00",
-  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE16ZHZYWkwxMHdFRDVZd1JzRy03aWFQbURuSjY3VXFXWGFrU0hDblcyZW40MzlyU24yRFo2SjVuLXdwSXNwSXBZYTZqQlNpcjE1a0dOUTB1ZmYwQ19MSXpOTmhTMDBmcDFfNElhcFJ3?oc=5",
-  "next": "death toll update",
-  "next_date": "2027-01-26",
+  "last_check": "2026-12-27T02:51:41+00:00",
+  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZ0dlS3NSNmRodU9kalVKa3pLQkc0YWg2U2VIcE5lT0s4MERQZTlYQ2I4OUZoNWQwT01xN1VPZmI5am92X0RKT3BzMzJDc1hYOXVaU21kcDVwWi15NjV0R290SXpISUlyVk1rdjhwam1xMVJYcC1LYm5IdHR5ZzItTU9wMFlPLU1uMFZ1MFF1ajdxc2hwWFBCQzdzREh2TElf?oc=5",
+  "next": "Official report on the origin of the illegal mining operation",
+  "next_date": "2027-01-10",
   "niche": "ENG",
-  "one_line": "An explosion at an illegal coal mine in India has killed at least 8 workers.",
-  "topic": "Asansol coal mine blast",
+  "one_line": "At least 10 workers are dead and several are trapped following an explosion at an illegal coal mine in Meghalaya, India.",
+  "topic": "Meghalaya coal mine explosion",
   "waves": [
    {
     "at": "2026-12-20T05:08:48+00:00",
@@ -857,6 +857,15 @@
     "outlets": 2,
     "size": 6,
     "what": "Two additional executives have been arrested in connection with the deadly coal mine explosion."
+   },
+   {
+    "at": "2026-12-27T02:51:41+00:00",
+    "headline": "Meghalaya coal mine blast: HC panel questions how victims' bodies reached Assam undetected",
+    "kind": "report",
+    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTWJhdkJWWFY4dHRGRl9KMlB5UW5aZGVBcHlRN2VtRDgyVGc5QmhQTWhhOWhsdHVyN3NnQ1ZCNk9GXy1XcFMwZGhlNmVUSXI0ZnpmaklRRnEtcko4eFBqckp3b2JxUDV4T1RLby1qWEtLc25xZUZOTzktMGY4MEc3emZiQzFwOHVyWTItNTlGM2FnRG42M3NRVDNjaURnQjZUSUZuZlZxR2NxbTR2WEo2dmxpckVzeHRILUxza0haSE05ekY5d2pxNlpPclY5Yi10MHJEdnR30gHjAUFVX3lxTFBJczRDQUVDRHlldVBpS19wT0EyWmpwdWwxaEVmSTF5cU5ya3NlNG4wVWptanJpa0VlblR2Q2hyRnRNSnllT2NmaFYwSDNnTm1NVk50MndFM2tCNGd2ZGJZZ0tmeWVYOXZXTXlEYUxQYnpkbzhxWGk0Q0FnV2pQTnVGZHdZQjR5WWNwNS04b3dJQ1lNNkdUX1AxTFcwYVpRM0R1LWl4UHdEcnZYdmJPTnZFZGFLYXJseEctR1hFXzViS1M3UHc5TUd3SlNLa1pMcC00X1BkWERfSmZCcWN4NTc4RXIw?oc=5",
+    "outlets": 8,
+    "size": 4,
+    "what": "A High Court panel has launched an investigation into how the bodies of the victims were transported to Assam undetected following the illegal mine explosion."
    }
   ]
  },
@@ -2221,12 +2230,12 @@
   "added": "2026-12-27T01:51:23+00:00",
   "first": "2026-12-26T16:15:23+00:00",
   "last_check": "2026-12-27T01:51:23+00:00",
-  "link": "https://youtu.be/KwhvqtwYiWk",
-  "next": "landfall",
+  "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQOWNIVnpMZ0xibXBDREJ3Q2ZEcUJLaFZDXzFUWldIVTlGM3h4bkRXd2pKbGxuRjVPeFFJX1NKWm8yWmtjQk9ISURSQjFwX0w0QlM1S0xqSzdWcU5OaUo5Um5DQ1BsT28tTjVqVGRrWEVFeEllM256NURlZUp3cTdDaXB5S0ZOSnVpbjFPZEttcm1iQmhsX2RUbkVhUVZnZkdUVUlfVnlEUG8tWmpFMktqdW1nZW9zTmxHMUtkNzhNb1lOY2RxRTFnWkhKMDFrMGpBNXN6bm1hZ3ZSZDl6dy1Lb2dYTXh0dG1l?oc=5",
+  "next": "landfall and power outage reports",
   "next_date": "2026-12-28",
   "niche": "WEATHER",
-  "one_line": "A super El Niño-fueled nor'easter is threatening 60 million people with heavy rain and snow.",
-  "topic": "Bomb cyclone nor'easter",
+  "one_line": "A powerful bomb cyclone is forecast to bring heavy rain, flooding, and high winds to the Northeast, threatening over 60 million people.",
+  "topic": "Northeast bomb cyclone",
   "waves": []
  },
  "bomb-cyclone-storm": {
@@ -2283,7 +2292,7 @@
  "brooklyn-building-collapse-pregnant-survivor": {
   "added": "2026-12-19T09:19:25+00:00",
   "first": "2026-12-18T00:15:22+00:00",
-  "last_check": "2026-12-24T02:46:18+00:00",
+  "last_check": "2026-12-27T02:51:41+00:00",
   "link": "https://news-usa.cyou/s/share.php?id=a5253c0d",
   "next": "investigation report",
   "next_date": "2027-01-20",
@@ -3214,7 +3223,7 @@
  "central-coast-dog-attack-two-girls": {
   "added": "2026-12-21T22:28:36+00:00",
   "first": "2026-12-20T23:26:00+00:00",
-  "last_check": "2026-12-25T10:29:40+00:00",
+  "last_check": "2026-12-27T02:51:41+00:00",
   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdWVLclA3OFk4d0Y1MWlBdUczY0c5SmdiSTVtbUpURkQxbmhtbG15MjQ1b051THR2ZTIyeHJiVjJ0OW5ORTNlRGpLM0VnaC1wdVh4MDdpSVY1VDlQV2JrelVPZlczeFdwYWNWNTRlR1ZkVnRzZm42bURCT0pvUWlBN3pBQ1FzeTZ3TDFtWmhPSWtXeTAzZFBGMmlvWVM?oc=5",
   "next": "Condition update from hospital",
   "next_date": "2026-12-24",
@@ -10777,11 +10786,11 @@
   ],
   "first": "2026-12-24T20:32:55+00:00",
   "last_check": "2026-12-25T21:52:43+00:00",
-  "link": "https://youtu.be/6bg9xEH3t7U",
-  "next": "reopening",
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeFYwLXlOcjQxYVZBR2YtZVBOSjc5bHZ4cmoweklkR3FPWFVQZXNXM0ZKdVEwdUo4Tk92WFhPYXp2NERBNGQzOEhiRUdzT0laNUtPNk1MVFJDbkNpbFJLeXN4MmtybXRUdU5oRVdQSXhhbUNpdU10UGVCNGZhTk5OajZZS2FfZmxROXZOM2kzcnNyUGhpRlV4VTN1ZHN0OEhFZkZuVUhBVF85QQ?oc=5",
+  "next": "reopening timeline",
   "next_date": "2027-01-05",
   "niche": "ROAD",
-  "one_line": "A major landslide has closed the Pacific Coast Highway at the Los Angeles and Ventura county line.",
+  "one_line": "A massive landslide has shut down the Pacific Coast Highway near Malibu indefinitely following heavy storms.",
   "topic": "Malibu PCH landslide",
   "waves": []
  },
@@ -13432,7 +13441,7 @@
  "our-flagler-biplane": {
   "added": "2026-12-18T16:25:32+00:00",
   "first": "2026-12-01T00:00:00+00:00",
-  "last_check": "2026-12-27T02:50:00+00:00",
+  "last_check": "2026-12-27T02:51:41+00:00",
   "niche": "FLIGHT",
   "one_line": "biplane crashed upside down in the surf at Flagler Beach, Florida",
   "ours": true,
@@ -13606,7 +13615,7 @@
  "our-jfk-el-al-crj": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-12-15T00:00:00+00:00",
-  "last_check": "2026-12-26T20:28:22+00:00",
+  "last_check": "2026-12-27T02:51:41+00:00",
   "niche": "FLIGHT",
   "one_line": "towed El Al 787 struck a Delta Connection CRJ-900 at JFK",
   "ours": true,
@@ -13616,7 +13625,7 @@
  "our-key-bridge-dali": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2024-03-26T00:00:00+00:00",
-  "last_check": "2026-12-26T20:28:22+00:00",
+  "last_check": "2026-12-27T02:51:41+00:00",
   "next": "Court proceedings and settlement disbursement updates",
   "next_date": "2027-01-15",
   "niche": "BOAT",
@@ -16168,14 +16177,24 @@
  "seattle-storm-300000-without-power": {
   "added": "2026-12-21T21:29:59+00:00",
   "first": "2026-12-21T16:00:19+00:00",
-  "last_check": "2026-12-25T10:00:13+00:00",
+  "last_check": "2026-12-27T02:51:41+00:00",
   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9Bb3VKSWxxQmFfRndNRWFweEJnSVpNWE8yRTRhSE5nOW9oMlpfYm94anVaWkw2SjZPQk1rY3AyWU51eVVCZDIzTTR5Ri1Cb2NNTzRoSlhTMVhrNkFEZzNPZFVEM1dsM21nNENkWWRCa00tOURDSThWVjl6WkpYZw?oc=5",
-  "next": "Power restoration update",
-  "next_date": "2026-12-22",
+  "next": "Full restoration of power to all affected customers",
+  "next_date": "2026-12-29",
   "niche": "WEATHER",
   "one_line": "A heavy snowstorm left nearly 300,000 people without power in the Seattle area and stranded travelers.",
   "topic": "Seattle storm 300k without power",
-  "waves": []
+  "waves": [
+   {
+    "at": "2026-12-27T02:51:41+00:00",
+    "headline": "Powerful east winds cause new power outages in King County as PSE crews continue storm recovery",
+    "kind": "other",
+    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQY2VNZUFjdUtibmtzeWdYc1cxZnJoYWxsQm12aDZxY1RDbEc1ZUZVMkZISWlzeDlYRS02U0UxSHJoVk1iLUF1WmNKOVowdGdrRzlvMjNOWmxReGg3eUNSYjMwRGJ6eGpqSjdMUFFIZ2J2WDJtUTNSMF9UcnBRMExlYTJRdVNsYjVqUzF3TGZrMlBMcTQwSUFKVnFMYUhrcFp4Qzh5VTk2QnRKNnNrQm9QZ2hLTXp5VnZvVDZYcjVIcS1iZDZ3T0M0UEl4R2hXQURwTTlLdTRxYlh6SmRWMHZJbEFRY0jSAfgBQVVfeXFMUHIzY2hWQWFkcFRWWXVlb0lqR0FGRW5qc2plbVR1ZlhOMUZaWkczQnRnc01VNkZRekpRRTJuQWJGWGZGMU55U1pHMTctQXR5cHk5UU9jRkMySzU1bVBUSTFkS28teDV4YmtNVWdVR0Fpd01wQlZfd2xFTXljekR0UXpuUTZaU2E4NmVlQkxuOXVGQzhzZm9RTmQ1OHA3Q01fS2dsWUdZUDR3SkRzZG11SmxhSHhOc21CbzF3NHZiQnJ0czl4cFdKQko1VW5ZVnpzc2p4b05FbGhCY3l2Q0o1aEVBN2cweUNqVHM3ZXVuUldpNHI5LWt5RmM?oc=5",
+    "outlets": 1,
+    "size": 3,
+    "what": "New east winds have caused additional power outages in King County, complicating ongoing recovery efforts from the previous storm."
+   }
+  ]
  },
  "seattle-tacoma-airport-snow-ground-stop": {
   "added": "2026-12-21T06:31:13+00:00",
@@ -16211,7 +16230,7 @@
    "seattle-winter-storm-500k-power-out"
   ],
   "first": "2026-12-21T13:20:00+00:00",
-  "last_check": "2026-12-25T10:00:13+00:00",
+  "last_check": "2026-12-27T02:51:41+00:00",
   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPeU9YR0FSeVU4NHhLMVowTGxYUjFTcm12Vk1kMmdEWjRBbzVjYy05R1gwT3N3YWM3S2F3SHRoRzFIcklDaE52SDIzY1puak15SHVvWVVlbm51UjVwNzl6Zk04NmFOVDJTcEtBX3NaQ1JobTRsbzE0NGVuRDRqbjg5UzJTZjROQWc?oc=5",
   "next": "Restoration timeline and storm damage assessment",
   "next_date": "2026-12-24",
@@ -18191,7 +18210,7 @@
  "tesla-cybercab-crash-round-rock-texas": {
   "added": "2026-12-18T15:03:28+00:00",
   "first": "2026-12-17T15:14:19+00:00",
-  "last_check": "2026-12-25T10:00:13+00:00",
+  "last_check": "2026-12-27T02:51:41+00:00",
   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQcXhncl9pc0FoME9YSDUydkRQY3BxRDBIb1ljS3ZrM3hOUTJEZEdScFd3WU1KaDNuQmFxajhlOUhjR3hJV3UwU3d4Q0diYzFoSlJybHFtMG9ESXNUVnRHbkpnWmpNNkVkbzU2UFdTX2RCbkNuYkROelZMQTQtV1J3MzdCemFONDBWOHoybnVDajNUamtnaVpVUlFXWW1sMnJId196RXAwRFNZdUxwOG0tQnY0RGxDVmNmZnRUd1lKVmdxcTR5VDhScFlhTmF1R0xQMS1rWHlnamw2ek5nMnpoUmRBVQ?oc=5",
   "next": "Police investigation report",
   "next_date": "2026-12-25",
@@ -18633,7 +18652,7 @@
  "tree-collapse-video": {
   "added": "2026-12-23T21:52:52+00:00",
   "first": "2026-12-22T18:16:52+00:00",
-  "last_check": "2026-12-25T10:00:13+00:00",
+  "last_check": "2026-12-27T02:51:41+00:00",
   "link": "https://youtu.be/Z8WLrJQOQ9I",
   "niche": "VIRAL",
   "one_line": "A giant tree collapse was captured on camera.",

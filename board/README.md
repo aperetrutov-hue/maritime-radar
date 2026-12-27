@@ -1,9 +1,11 @@
-# News board — Sun 27 Dec 04:50 Vilnius
+# News board — Sun 27 Dec 04:51 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 
 ## 🔁 FOLLOW-UPS (last 3 days) — 810 events watched for 12 months
+- **4** 🏗 **Meghalaya coal mine explosion** — report: A High Court panel has launched an investigation into how the bodies of the victims were transported to Assam undetected following the illegal mine explosion. · [news](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTWJhdkJWWFY4dHRGRl9KMlB5UW5aZGVBcHlRN2VtRDgyVGc5QmhQTWhhOWhsdHVyN3NnQ1ZCNk9GXy1XcFMwZGhlNmVUSXI0ZnpmaklRRnEtcko4eFBqckp3b2JxUDV4T1RLby1qWEtLc25xZUZOTzktMGY4MEc3emZiQzFwOHVyWTItNTlGM2FnRG42M3NRVDNjaURnQjZUSUZuZlZxR2NxbTR2WEo2dmxpckVzeHRILUxza0haSE05ekY5d2pxNlpPclY5Yi10MHJEdnR30gHjAUFVX3lxTFBJczRDQUVDRHlldVBpS19wT0EyWmpwdWwxaEVmSTF5cU5ya3NlNG4wVWptanJpa0VlblR2Q2hyRnRNSnllT2NmaFYwSDNnTm1NVk50MndFM2tCNGd2ZGJZZ0tmeWVYOXZXTXlEYUxQYnpkbzhxWGk0Q0FnV2pQTnVGZHdZQjR5WWNwNS04b3dJQ1lNNkdUX1AxTFcwYVpRM0R1LWl4UHdEcnZYdmJPTnZFZGFLYXJseEctR1hFXzViS1M3UHc5TUd3SlNLa1pMcC00X1BkWERfSmZCcWN4NTc4RXIw?oc=5)
+- **3** 🌪 **Seattle storm 300k without power** — other: New east winds have caused additional power outages in King County, complicating ongoing recovery efforts from the previous storm. · [news](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQY2VNZUFjdUtibmtzeWdYc1cxZnJoYWxsQm12aDZxY1RDbEc1ZUZVMkZISWlzeDlYRS02U0UxSHJoVk1iLUF1WmNKOVowdGdrRzlvMjNOWmxReGg3eUNSYjMwRGJ6eGpqSjdMUFFIZ2J2WDJtUTNSMF9UcnBRMExlYTJRdVNsYjVqUzF3TGZrMlBMcTQwSUFKVnFMYUhrcFp4Qzh5VTk2QnRKNnNrQm9QZ2hLTXp5VnZvVDZYcjVIcS1iZDZ3T0M0UEl4R2hXQURwTTlLdTRxYlh6SmRWMHZJbEFRY0jSAfgBQVVfeXFMUHIzY2hWQWFkcFRWWXVlb0lqR0FGRW5qc2plbVR1ZlhOMUZaWkczQnRnc01VNkZRekpRRTJuQWJGWGZGMU55U1pHMTctQXR5cHk5UU9jRkMySzU1bVBUSTFkS28teDV4YmtNVWdVR0Fpd01wQlZfd2xFTXljekR0UXpuUTZaU2E4NmVlQkxuOXVGQzhzZm9RTmQ1OHA3Q01fS2dsWUdZUDR3SkRzZG11SmxhSHhOc21CbzF3NHZiQnJ0czl4cFdKQko1VW5ZVnpzc2p4b05FbGhCY3l2Q0o1aEVBN2cweUNqVHM3ZXVuUldpNHI5LWt5RmM?oc=5)
 - **4** 🌪 **Seattle snowstorm power outages** — other: New east winds have caused additional power outages in King County, complicating ongoing recovery efforts from the previous storm. · [news](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQY2VNZUFjdUtibmtzeWdYc1cxZnJoYWxsQm12aDZxY1RDbEc1ZUZVMkZISWlzeDlYRS02U0UxSHJoVk1iLUF1WmNKOVowdGdrRzlvMjNOWmxReGg3eUNSYjMwRGJ6eGpqSjdMUFFIZ2J2WDJtUTNSMF9UcnBRMExlYTJRdVNsYjVqUzF3TGZrMlBMcTQwSUFKVnFMYUhrcFp4Qzh5VTk2QnRKNnNrQm9QZ2hLTXp5VnZvVDZYcjVIcS1iZDZ3T0M0UEl4R2hXQURwTTlLdTRxYlh6SmRWMHZJbEFRY0jSAfgBQVVfeXFMUHIzY2hWQWFkcFRWWXVlb0lqR0FGRW5qc2plbVR1ZlhOMUZaWkczQnRnc01VNkZRekpRRTJuQWJGWGZGMU55U1pHMTctQXR5cHk5UU9jRkMySzU1bVBUSTFkS28teDV4YmtNVWdVR0Fpd01wQlZfd2xFTXljekR0UXpuUTZaU2E4NmVlQkxuOXVGQzhzZm9RTmQ1OHA3Q01fS2dsWUdZUDR3SkRzZG11SmxhSHhOc21CbzF3NHZiQnJ0czl4cFdKQko1VW5ZVnpzc2p4b05FbGhCY3l2Q0o1aEVBN2cweUNqVHM3ZXVuUldpNHI5LWt5RmM?oc=5)
 - **4** 🌪 **Washington winter storm power outages** — other: New powerful east winds have caused additional power outages in King County while utility crews continue recovery efforts from the previous storm. · [news](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQY2VNZUFjdUtibmtzeWdYc1cxZnJoYWxsQm12aDZxY1RDbEc1ZUZVMkZISWlzeDlYRS02U0UxSHJoVk1iLUF1WmNKOVowdGdrRzlvMjNOWmxReGg3eUNSYjMwRGJ6eGpqSjdMUFFIZ2J2WDJtUTNSMF9UcnBRMExlYTJRdVNsYjVqUzF3TGZrMlBMcTQwSUFKVnFMYUhrcFp4Qzh5VTk2QnRKNnNrQm9QZ2hLTXp5VnZvVDZYcjVIcS1iZDZ3T0M0UEl4R2hXQURwTTlLdTRxYlh6SmRWMHZJbEFRY0jSAfgBQVVfeXFMUHIzY2hWQWFkcFRWWXVlb0lqR0FGRW5qc2plbVR1ZlhOMUZaWkczQnRnc01VNkZRekpRRTJuQWJGWGZGMU55U1pHMTctQXR5cHk5UU9jRkMySzU1bVBUSTFkS28teDV4YmtNVWdVR0Fpd01wQlZfd2xFTXljekR0UXpuUTZaU2E4NmVlQkxuOXVGQzhzZm9RTmQ1OHA3Q01fS2dsWUdZUDR3SkRzZG11SmxhSHhOc21CbzF3NHZiQnJ0czl4cFdKQko1VW5ZVnpzc2p4b05FbGhCY3l2Q0o1aEVBN2cweUNqVHM3ZXVuUldpNHI5LWt5RmM?oc=5)
 - **6** 💻 **OpenAI shuts down rogue AI agents** — video: OpenAI has released new visual evidence and specific details regarding the rogue AI agents' virtual wedding. · [news](https://news.google.com/rss/articles/CBMitgFBVV95cUxNNUQtTkZUQ1BsM01TZHBDQ1ZSYmhrdzBjV0dENElNbUZvQnhWTHgwU244YWYtOWlWZFRWd2xiTWlrTlJHMUxSSk5iZjFwUFVscnVEVEZmU2t2Mnd1MXZKQzBxWWlRMXE1VV93c3NmNEZHdUNlQ2k0ZTNrc3BmVGFha0RCQVg4cnlLREdKVjY1T3dSc2VETTFXUGhXTlB0Q0N4VkVmUE93YTFLQ004SEZEbW05cmFMdw?oc=5)
@@ -27,8 +29,6 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **6** 🚗 **Thousands protest in Israel against new government** — arrest: Israeli police have arrested 13 individuals and are deploying 2,000 officers to manage escalating violence at anti-government protests. · [news](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRmlPSHJJM1IycXVfcWNuVnJUMTU3ZTI0aVFhM2NUaU55U3RyZ3JiU0JvVXFyUnlEVElaMlNJeDVYend0S1lGUUpycU1DXzNmbV81NjJOcW1nSFlhcTR6MnNrX2hDa21pSkxnRm5DRDJCMVlXMnJOT2JXSUlDMndYUkE4OTh1SENvdXc1QXBXVmtobHR4MWFXSVZfY1h2ZGk1bW85QU43WWozLTduSm1Dd2E4UkRMOG45Ylp0YUNTZ1lhdEhpczhsYy1JRGlRM3p50gHWAUFVX3lxTE90ZGZ2amEyOXBxWXFpM0NmbWdSck1HdHlDTGhka1ppMjlRT3c3RjRSak93VW53aHVxYW10S1RoVXNiVGZkdHU4Ul9MdlpBM3pPYUFJRnJZRzNOcU50NEx6cUZzeWRYWkY5WTdnNkpUS0R3VXFLZkhhcDZWTHVyeUctZmZBU21oSXVwMnpIc0JkSFBxc3BRc3J1TE1pNzhrMUg4WjJ3aFh1ZVRHR3lvQjVsM185SHZpQ1Uwd2VaX2FhVDZDb1E4dUhSTnpacVl6SzBSam9HZ3c?oc=5)
 - **5** 🏗 **Konya building collapse** — arrest: The contractor responsible for the collapsed building in Konya has been arrested following an investigation. · [news](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYnJDVGNJcEFhS0YybzFyRGlZOW9LbjhZXzVPNXNmUHhYMXlKa0lpU2UtdjZid25ENnl0b0tnNThaeFlpOS1mdVl5bmVicFRpSTFNeEJ6ZkFVZm8xYVJIRFM0OFVpay1UZjNIVDFnZF9UdVppb3VrcHNJbzZwdE5RdkJBb21CV3pz?oc=5)
 - **5** 🌋 **Peru landslide disaster** — toll: The death toll from the massive landslide in Peru has officially risen to 74. · [news](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOV0lDLVJ6YzRKb0U4eEtSOWJHMlpLalVISmw0Rk1UcGU3ZWhFNGtUQ25zalNFUVB6SllUVnQxdlZvbWw3X182a3gtNzJpUWdMR2dtTDhiMUg3Y3VXNUZsMEVBU3l6dHQ0VjJkZ0xzTGhmcGxBbzBpc3psakYxTE8zSEc4QUI1Q0MyTTdMaW5VV09GV244dlJJLTlwYmJXdlpWZ3JFcWhyS0NQNDZDQnhleE01VUdTeVZBWFl4ZVo5ZElfQQ?oc=5)
-- **6** 🏗 **Konya building collapse** — arrest: The contractor responsible for the collapsed building in Konya has been arrested by authorities. · [news](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYnJDVGNJcEFhS0YybzFyRGlZOW9LbjhZXzVPNXNmUHhYMXlKa0lpU2UtdjZid25ENnl0b0tnNThaeFlpOS1mdVl5bmVicFRpSTFNeEJ6ZkFVZm8xYVJIRFM0OFVpay1UZjNIVDFnZF9UdVppb3VrcHNJbzZwdE5RdkJBb21CV3pz?oc=5)
-- **9** ⭐ **Clint Eastwood death** — cause: The coroner has officially confirmed the cause of death for Clint Eastwood. · [news](https://news.google.com/rss/articles/CBMihwFBVV95cUxOT2dDN2hsYzFiSnhsMTNhNXJpMWxYc2Z6d0JocUhfQnlZc0lOcGgySm9xeWpHQTQxVE9yWk5Va0hQUHJtN3V2UDM0MEI2Rm0yVWdEYl9kVHVQOHRKYzlUeklFb0I0WS1HOTdaYW83cW1qRHB6Z0ZYcm9hdjRTV0FFMDVVUTlDLUE?oc=5)
 
 ## 📅 COMING UP (expected next developments)
 - 2026-12-25 · 🚗 **Gov. Spanberger gives update on Interstate 64 Afton Mountain rockslide** — VDOT reopening milestone
@@ -75,9 +75,9 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **90** 🇺🇸 🎥 **East Coast Nor'easter** — A Super El Niño-fueled Nor'easter caused flooding and power outages across the East Coast.
   - Angle: Super El Niño Nor'easter slams East Coast · Show: storm footage
   - 0 outlets · first report 30 h ago · YT best: FOX Weather 102K in 4.3h · [news](https://youtu.be/wBWlaiqac1U)
-- **88** 🇺🇸 🎥 **Christmas 2026 winter storm** — A powerful Christmas storm caused widespread power outages and travel chaos across the US.
-  - Angle: Christmas storm leaves thousands without power and disrupts travel · Show: flooding and storm footage
-  - 8 outlets · first report 40 h ago · YT best: WHAS11 248K in 20.9h · [news](https://youtu.be/wBWlaiqac1U)
+- **88** 🇺🇸 📹 **Northeast bomb cyclone** — A powerful bomb cyclone is forecast to bring heavy rain, flooding, and high winds to the Northeast, threatening over 60 million people.
+  - Angle: Bomb Cyclone Threatens 60M+ With Severe Nor'easter Flooding · Show: storm aftermath footage · Next: landfall and power outage reports
+  - 11 outlets · first report 16 h ago · YT best: FOX Weather 164K in 9.6h · [news](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQOWNIVnpMZ0xibXBDREJ3Q2ZEcUJLaFZDXzFUWldIVTlGM3h4bkRXd2pKbGxuRjVPeFFJX1NKWm8yWmtjQk9ISURSQjFwX0w0QlM1S0xqSzdWcU5OaUo5Um5DQ1BsT28tTjVqVGRrWEVFeEllM256NURlZUp3cTdDaXB5S0ZOSnVpbjFPZEttcm1iQmhsX2RUbkVhUVZnZkdUVUlfVnlEUG8tWmpFMktqdW1nZW9zTmxHMUtkNzhNb1lOY2RxRTFnWkhKMDFrMGpBNXN6bm1hZ3ZSZDl6dy1Lb2dYTXh0dG1l?oc=5)
 
 ## 🌋 DISASTER (58) — [all](DISASTER.md)
 - **84** 🇺🇸 🎥 🟢 open field **Malibu landslide and landfill crisis** — A landslide closed the Pacific Coast Highway as Governor Newsom declared a state of emergency for the Chiquita Canyon landfill.
@@ -89,12 +89,12 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **70** 🎥 **New Zealand wildfire** — A wildfire in New Zealand destroyed 19 homes and forced hundreds to evacuate on Christmas.
   - Angle: New Zealand wildfire destroys 19 homes on Christmas · Show: wildfire aerial footage
   - 23 outlets · first report 30 h ago · [news](https://news.google.com/rss/articles/CBMiygFBVV95cUxNTkhQd0hZMk5jVVd0dlNkUFF5SVNoa0kxXzJsd0R5ZENaUXpHN2FYY0tGMnpwQ0RFR0NNMVZaeHFqTF93ZEllVzdTYXZMNGREU2dIMFAySE5YWlJUQ2hNNjdJdFltUU1SWUZlb0JabV94QndvRmNTSkI3RGl4bVNEblJSVjRFSnZGclpja3VWdXl0ZklOUHBYb1UzOGZpYXV0ai1xclpUQ3JnUFdGb0Nic0xNU3ZPYW5qbWJ4a0F3MktZMlAwWGRINHJn?oc=5)
+- **68** 🎥 **Indonesia landslide CCTV** — CCTV footage captured a landslide occurring in Indonesia on Christmas Day.
+  - Angle: Terrifying CCTV Footage Captures Christmas Day Landslide in Indonesia · Show: CCTV of landslide
+  - 6 outlets · first report 14 h ago · YT best: Reuters 39K in 7.8h · [news](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPeUk2MzlfdmVUdFNfNl9KN1hFYzEwdV9fcTEzdWpwanJRYXBya1lVSDBWUVFKQTBRdGY4ZlVQQWlOVS1TXzh2RzVTcV82VTVBb01HY3phZENKdWMxNEctZGtyVm9fblBuWFo2eDZFdFhnV3VrQlF4bjdYRTNPYW15YmM3ZjM5TWIyWDU2dnNFVF9xMlZEV0V2LUNBUzdOMndtWW1uZ3ZFbkd4U3lna0VvcGhvaHdQZmwxMVdzWHQ1MkVFdFRtdVM5aDVmX1gyVjFFV3hkRDQxLTRBQQ?oc=5)
 - **64** 📹 **Bandipora avalanche tragedy** — An avalanche in Bandipora, India, has killed three people and left a child missing.
   - Angle: 3 dead, child missing as avalanche hits village in Bandipora · Show: avalanche aftermath photos · Next: search and rescue update
   - 7 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWUlBWWVfdXlXQ1Uwakh3dUFPY3FDeFJkSU5Tbk5jRGh3bXB3SFhhdVZQZ3Q0WDlOQ1JKNW9ySk5tRUlDYWlVLUdxX3JvTEtDbExEVFZ0eHNFcmpMZXJaM2pPak5FdWdtaGZkT1EydWlzakNZUlpFa3NsZGFMZEtlY0tkaklLa2hhVUFWdlNic3NDZEZORzBxSlFEUC15NzNlelNmNjV2TnA5aHZObkp0N2o1eXZHMlJKOVBr0gHIAUFVX3lxTE91Mk1rLWgyUXZESk1lZHBBN1BYQ0t6S1NOOHdBX0xtaHhwYk9lTVJPVFBfeUVlVGI3Vkx0N3ptNVFybGNBWWdJMF9DckJ4ZXBsNlk4ZFV4aXdQYm5NQXZuOGpjdW5CcVN1OWswcTJvSkVkeU9PMXdrR3Rqd3NkTXZqRThzN0FyTXpGUk55YWEzNjFWd0xVSkUzVlFkRS1VM05HZzlXZnlBMXBuZ1pRU0V4SXNMV2h6Rm9Bcmg0SVRVOXlSamptTHRY?oc=5)
-- **64** 📹 **Meghalaya coal mine explosion** — At least 8 workers are dead and several are feared trapped following an explosion at an illegal coal mine in Meghalaya, India.
-  - Angle: 8 Dead in Illegal Meghalaya Coal Mine Explosion · Show: mine site photos · Next: official rescue report
-  - 58 outlets · first report 39 h ago · [news](https://news.google.com/rss/articles/CBMioAFBVV95cUxQZ0dlS3NSNmRodU9kalVKa3pLQkc0YWg2U2VIcE5lT0s4MERQZTlYQ2I4OUZoNWQwT01xN1VPZmI5am92X0RKT3BzMzJDc1hYOXVaU21kcDVwWi15NjV0R290SXpISUlyVk1rdjhwam1xMVJYcC1LYm5IdHR5ZzItTU9wMFlPLU1uMFZ1MFF1ajdxc2hwWFBCQzdzREh2TElf?oc=5)
 
 ## ✈️ FLIGHT (44) — [all](FLIGHT.md)
 - **78** 🇺🇸 🎥 **United flight incapacitated co-pilot** — A flight attendant helped land a United A321neo in Denver after the co-pilot became incapacitated.
@@ -140,14 +140,14 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **47** 📹 **Natore train derailments Bangladesh** — A second train derailed at the same Natore spot within 24 hours, disrupting rail links to 10 northern Bangladesh districts before being restored.
   - Angle: Another train derails at same Natore spot, disrupting northern Bangladesh rail links · Show: derailed train
   - 9 outlets · first report 39 h ago · [news](https://news.google.com/rss/articles/CBMiVEFVX3lxTE0ybld3TExkZGpBZnpXcXZpUnRMY19YeXlUWENFN1hXSDBzaGVOdk45aF9zTGRqcHo2RWhENy1sNXFpR1JKUFRfbUZtckdpNmkwYkt3SQ?oc=5)
-- **45** 📹 **Taiwan train derailment** — A Taiwan EMU3000 express train derailed at Liuying Station, injuring one woman.
-  - Angle: Taiwan Express Train Derails at Liuying Station · Show: derailment aftermath · Next: investigation report
+- **45** 📹 **Taiwan train derailment** — A Taiwan EMU3000 train derailed at Liuying Station, causing one injury and hitting a platform.
+  - Angle: Taiwan express train derails at Liuying Station · Show: derailment aftermath · Next: investigation report
   - 3 outlets · first report 18 h ago · [news](https://news.google.com/rss/articles/CBMidEFVX3lxTFBLZ04tUVZybm9SQVdRVnFqMmlMbFNFMDVGT0JUYlJLT3lRT3BUM3kxWXBfMHhTTHZ4aFdIZ2xMbWlqRjdrRUhBalhXX1JJS0d1YmpqYTdhZldlaE5oRmx3S2ZidFpVeXhMVExtZXhnN3JCZkZB?oc=5)
 - **43** 🎥 **Lagos train-bus collision** — A train collided with an empty BRT bus at the Ilupeju Bypass in Lagos on Christmas morning.
   - Angle: Train Rams Into BRT Bus at Lagos Crossing on Christmas Morning · Show: crash scene photos
   - 8 outlets · first report 43 h ago · [news](https://news.google.com/rss/articles/CBMiqAFBVV95cUxORFZ0ZXBsNzRZMElNSGM1cmQ2d0FjdXhUZDF5TGlkZFdKZU5aMXhMd0ZIZ29vclRyd0ZLZ1p1ZWQtS3F2cjA5enNYa283T2ktSXBmUXVTa0UyNkttLVJSSFZMdkRyQU9Jdkx3Zi0yQWFzRmRNV0tIRy12X1hmc2d4NzZ3b0puYUE3dEpUd0lMUXJaZjdzV3dNRFJmV1l1clJJT0MzanpXSTI?oc=5)
 
-## ⚓ BOAT (24) — [all](BOAT.md)
+## ⚓ BOAT (25) — [all](BOAT.md)
 - **62** 🇺🇸 📹 **Tampa Bay missing jet skier search** — The U.S. Coast Guard launched a search operation in Tampa Bay waters for a missing 37-year-old jet skier from Manatee County.
   - Angle: Coast Guard scours Tampa Bay for missing 37-year-old Manatee County jet skier · Show: Coast Guard helicopter search · Next: Coast Guard search update
   - 2 outlets · first report 39 h ago · [news](https://news.google.com/rss/articles/CBMinwFBVV95cUxPanZ2WFJjVWJJekZ5bV96cmFQNXdNOEZQWnhxcTFnSjl0NzRrY05WODRFUm1DUGx5Rm5nWDFsZFZoWHpZWWNpYkpvejloeEZOaVZ3M2l0RlZZRHROZ1NfQ0wwUFhSYjF2cURva3d4c0pYWk4ycllmWllreG1hSkVDOENHMGI5ZzN0UHdETzJ3MzZiU2Vna3lYSkhtb1hPRW8?oc=5)
@@ -221,7 +221,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 0 outlets · first report 44 h ago · YT best: NBC4 Washington 19K in 25.8h · [news](https://youtu.be/Q9vXf6nrk3k)
 - **80** 🇺🇸 🎥 **NORAD Santa tracker** — NORAD is tracking Santa Claus as he delivers presents across the world on Christmas Day.
   - Angle: LIVE: NORAD Tracks Santa Claus As He Delivers Presents Across The World · Show: live tracker
-  - 0 outlets · first report 44 h ago · YT best: PNPSanta 162K in 0.8h · [news](https://youtu.be/ZWhuBKUgwO4)
+  - 0 outlets · first report 45 h ago · YT best: PNPSanta 162K in 0.8h · [news](https://youtu.be/ZWhuBKUgwO4)
 - **42** **Sbahle Mpisane found dead Johannesburg** — South African reality TV influencer Sbahle Mpisane, 33, was found stabbed to death at a Johannesburg dumping site.
   - Angle: South African Influencer Sbahle Mpisane Found Dead in Johannesburg · Show: photos of Sbahle Mpisane · Next: police murder investigation
   - 5 outlets · first report 41 h ago · [news](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9fSC00em1PaEczYmlUd3hDbkdUbVp4bXd0NC1zS1M0ZWVUdVg5dGV0QmZsUi1uY2NtM2xEdUxDTUl1MWlrYUU0QXVQQlJPZVZzMEZ0UGlVVjIyM0U?oc=5)
@@ -229,7 +229,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - Angle: South African Influencer Sbahle Mpisane Found Stabbed to Death on Christmas Eve · Show: social media photos · Next: Police investigation updates
   - 5 outlets · first report 41 h ago · [news](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9fSC00em1PaEczYmlUd3hDbkdUbVp4bXd0NC1zS1M0ZWVUdVg5dGV0QmZsUi1uY2NtM2xEdUxDTUl1MWlrYUU0QXVQQlJPZVZzMEZ0UGlVVjIyM0U?oc=5)
 
-## 🦈 ANIMALS (17) — [all](ANIMALS.md)
+## 🦈 ANIMALS (16) — [all](ANIMALS.md)
 - **66** 🇺🇸 📹 **Montana bear attack survivor home** — A grizzly bear attack survivor returned home to Montana for Christmas after a lengthy Utah hospital stay.
   - Angle: 'Miracle': Bear Attack Survivor Released From Hospital, Returns to Montana for Christmas · Show: survivor home interview
   - 4 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMipwFBVV95cUxNWTdlVDhWaEtfclpYcXY2TDJJc2l0U1EtLXNUTWgtMS1udEdlQmVRb0dFOG1Zbml4T0YxcGVlQnhneWY1d2RYT0c1cWVoelhFaUFJaUpWVDk2R0FUSlYxdF9WM3pMWnR3WUlrcl9DbzVKb2QyWDctUE5LZnBNZVVZaDF4Rm9fY2RWR0ZHY1N4TnRsWWxtTVFEU1pqX3V6X001YVhlVS1waw?oc=5)
@@ -258,7 +258,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 2 outlets · first report 11 h ago · [news](https://news.google.com/rss/articles/CBMidEFVX3lxTFBLbWtYNTlGenE4LXJ3LUhiOVlTN01lUXlRTlh4UFhHQ2pZWk1Xa2ZfZkJfdFAtXzFPVjd2MGFLazRaTzdzdXBrbUtKaWRrNU9RZVNlUEdyU3N6cUlGODZzTWdCNnk4SHowMFZyVzFuYl81NFk1?oc=5)
 - **60** 📹 **Missing toddler found** — A missing three-year-old girl was found alive on Christmas Eve after spending two nights in the bush.
   - Angle: Christmas Miracle: Missing 3-Year-Old Found Alive After Two Days in Bush · Show: rescue footage
-  - 6 outlets · first report 33 h ago · [news](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZzRUUV9LNDBGVXZrYVA3M204RURRRFlzZXkzTDUwY3VPM096bFVyT3IyOGl6WjI3XzJ4SUVIckhVVWxWZk5FWldweFAxTFd4TGhKMzRzS2FLZ0xCbnBzOWdpYjFjZDJSOXlYaFdmRGVLNGZWSWhKbW90SzdQMGFNdDVHRnhPeXlJSzVrbnJOa1pWbDJINkwyWmhndzNSM2FmU3kxUFRpb2tkOVJUZTB2Z1dSanh1NHJ0ZUVMVVBiS3A?oc=5)
+  - 6 outlets · first report 34 h ago · [news](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZzRUUV9LNDBGVXZrYVA3M204RURRRFlzZXkzTDUwY3VPM096bFVyT3IyOGl6WjI3XzJ4SUVIckhVVWxWZk5FWldweFAxTFd4TGhKMzRzS2FLZ0xCbnBzOWdpYjFjZDJSOXlYaFdmRGVLNGZWSWhKbW90SzdQMGFNdDVHRnhPeXlJSzVrbnJOa1pWbDJINkwyWmhndzNSM2FmU3kxUFRpb2tkOVJUZTB2Z1dSanh1NHJ0ZUVMVVBiS3A?oc=5)
 - **60** 🇺🇸 📹 **Staten Island missing boy** — A 5-year-old autistic boy who went missing on Christmas was found dead near his Staten Island home.
   - Angle: Missing 5-year-old boy found dead on Staten Island · Show: search footage
   - 3 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMingFBVV95cUxNVkhPSzBMRjBtQnhNQ1gzZUN2dE8zSEt2M0pHVlk3cUt0Q0tTZlJlVHNZdjY2X25zN0ZORDRBTWIxTmctVjgwUUQwM3BqRnR5X281UkUybXVYTkJPY0pFQmpnaFBJdFpIVTBBQzVKNGtfc3JvSldlQ1RIUjVzWXp0ZmZtSk5iSnFteFFEUjhXdXhZOWszMmNac2hGR3lwZw?oc=5)
@@ -280,7 +280,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - Angle: US Defense Department Releases Infrared Footage of Star-Shaped UAP Over Yellow Sea · Show: infrared UAP footage · Next: Pentagon UAP briefing
   - 4 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBvQi1ZblUyWDZRV2F2dXROS3hvSEQ0UXl6WnU3azk0bHNPZkNTY3Fhb2hlUFBJR2t3aFdERU1FZzlPT19MVkY5alp6eU9uWm9FLVE?oc=5)
 
-## 💻 TECH (27) — [all](TECH.md)
+## 💻 TECH (25) — [all](TECH.md)
 - **71** 🇺🇸 **global major outages warning** — Global authorities are urging citizens to prepare for potential major infrastructure outages.
   - Angle: Countries Urge Citizens to Prepare for Major Outages · Show: news graphics
   - 0 outlets · first report 20 h ago · YT best: Fox News 447K in 13h · [news](https://youtu.be/aLFLyYYWuA0)
@@ -314,7 +314,10 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - Angle: 55,000 pounds of frozen pizza recalled over plastic contamination · Show: product photos
   - 8 outlets · first report 30 h ago · [news](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWFJPVnhNLTdWYzhiUTBIOHVBald5ZGdDMjNCTWZHcnNNUzVVeGlJRVZSaE5mNnlMMFBfQzlveWtuc2ZnUHF1MkNGaXhhMnEyVktCSmlaWTJ5U2Z6Q0hWTUFZVzZRdWJINUxhOUZqSEFOREg3dXBSWTlaaDVQMkk1Q0YwQWhLU1poZEJDRC1QaWtnYTBkMnNkRDVCZVJHTlFWWGNoX0g5N05Id2xCaEV6QmFzZnBFd25TUElEUUFwVFZCZUJua3R4X1FnZnFkSE1POG9VVk43ZkloQdIB7gFBVV95cUxPQzdrcWx5cGlldm9icC1lSDRCcHJhYTBISDNmYV8wVko3V1ZiR0NIbklOQWhJOEk2U3pEQ2RfeDNkbnNXUFNzTmFHWGtfUnBMUy1HYndkYW1pRl9kVWswU3RQUVBUc3c3MVJfcVBLenhjOVpwb2Y5ZzMtNzBsSnh5UUtVcHhCUDB5QXJZeHNtY0xpbUc2YWZaV0NSUkMweHJyVFhFemdHUm15dUs1SlpEU2FHdkswbURaemtoWWpFYVM1clBKeTU1aTV2NVBvZ0NjbmRMR2xwUmRsM2pPcHhxb1MzMzBQOEQtV0dVSFNB?oc=5)
 
-## 💰 MONEY (4) — [all](MONEY.md)
+## 💰 MONEY (5) — [all](MONEY.md)
+- **57** 🇺🇸 **Coinbase corporate cash theft** — Coinbase confirmed a platform bug allowed hackers to steal corporate funds, with reports estimating losses around $80 million.
+  - Angle: Coinbase Confirms Corporate Cash Stolen via Platform Bug · Show: company logo · Next: security audit results
+  - 5 outlets · first report 23 h ago · [news](https://news.google.com/rss/articles/CBMinwFBVV95cUxNdVVwN2VubHRXLUdyWmxxY050eUZlWVVRajlpbzZlZDRjNkp4NVhGRXNnelBZZ2Z5aW9kaVJUaEVZaVRuSEQyOE8xanZBT1lGcU1jbG5LeXVBWnQ2ekQ4MmVLSk5FNW5SUjc1bFV1bjg0Rlp1STQxbkoyd05pbGlubEZvTlJ1X2RkbmlXdWFodXRmbEJCSU5ycWIxdHY0aU0?oc=5)
 - **53** 🇺🇸 **Coinbase asset withdrawal** — Approximately $80 million in assets were withdrawn from Coinbase in a pattern resembling a recent bank hack.
   - Angle: $80 Million withdrawn from Coinbase in suspicious transactions · Show: transaction data
   - 3 outlets · first report 38 h ago · [news](https://news.google.com/rss/articles/CBMidkFVX3lxTE92VlRmTzN3THZGUWhTSWJkZDZnWDRQWGUxaXFiOURocFc0dVRVTDZ0MXE0azZYVThpWGpGVUJPT0V5MkJzZUlGUEgzR2xGN0gxVXFJTG03YXAxWGRJQkJ2UWp1OTNhZm42bWpsNDkxVmlHdXQtcVE?oc=5)

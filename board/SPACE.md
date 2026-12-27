@@ -1,4 +1,4 @@
-# News board — Sun 27 Dec 04:50 Vilnius
+# News board — Sun 27 Dec 04:51 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -24,6 +24,6 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **56** 🇺🇸 🎥 **SpaceX Falcon 9 Space Force launch California** — SpaceX schedules a Falcon 9 rocket launch for a weekend Space Force mission in California.
   - Angle: SpaceX Falcon 9 Prepares to Launch Weekend Space Force Mission in California · Show: Falcon 9 rocket launch · Next: Rocket launch event
   - 3 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMisgFBVV95cUxNYTdPZ09LYVJ0Y09ELXRZUTRUWWRBdXQtV29YdG9hWVB1cWxua29nQnVfaVJlc1dCM2k5a0ZIT0liblBSNUN1S1hiZERheEV3VU9kUUVGVUdHLTRRXzdwNXFkNTBTOEpnanFzVzVsRm9xZmp5c096al9uV2ZJbmdTZTM0QnNXeDJ6OVhPT3NlTmJ3eTluOTFTSDBwTFU3bXUzaldtRHpXNW9WTnBmSUY3c1hn?oc=5)
-- **54** 🇺🇸 📹 **ISS cooling pump repair** — Astronauts are conducting an urgent second spacewalk to replace a failed cooling pump on the ISS.
-  - Angle: Astronauts forced into emergency spacewalk to fix ISS cooling system · Show: ISS footage · Next: Spacewalk completion
+- **54** 🇺🇸 📹 **ISS cooling pump repair** — Astronauts are conducting a second urgent spacewalk to replace a failed cooling pump on the ISS.
+  - Angle: Astronauts to conduct urgent second spacewalk to repair ISS cooling system · Show: ISS live feed · Next: spacewalk completion
   - 4 outlets · first report 20 h ago · [news](https://news.google.com/rss/articles/CBMi9AFBVV95cUxOODQ1UFBWWnFvZ3JCR2lKV0N2X1FhSEs0TVJaUGd6eUdka0pNVTVLNWYtcUNNeE9yZUU0TzBqeFFfQ2w3NmNkUkVOR09UVU9VRmJSNURRQmtGcV9KaVZyUmlQYlpPRDJlUzZteWNkY2ZWVWM0bGJiUTFaSGtTamhQM0JOaU9INWdNSDJZT0FIRzl1QlUxTnRPanp0ajN3UlRPY3IyV2JwQ0RGaEN1Vi04ZlhoR2Q3RXRuTTNyQ1BoZHppdWlheUZVSDJKZmJYcEY4OGQwZWFhOEFPN25NUHJWNURJZFR1TlQ3YkZTRWdOQlB3LXhD0gH6AUFVX3lxTE92SEVTQmFubDdKaXlmXy1hRzQ4NUx4THJOUjJmUXoxdUVTaHRDNXo4NDR2TzlqSWRaYUtKc3pHWmFrNkdtRWMweUdSVDRiV3llMkkzVjVzU1VXQXdNZkJDR19tWDhwSFZna1ZaUWdwVnVyYTkyNkZ3TDQwTTZmWGEyQVpqXzluTnhsX29POEJualhiNHFuWi1DbTVzZmoxMGMwS0J3alBmVU9vbG9hZUY3eVhINDdldDU4dGZDaGYycDE0UW5xSjVwNFZJWjlTcEVFSHpJbW95LXJ2MDNmMEQtdEtWZndHSDhVampIb0tSWWxZSUItWUZjeGc?oc=5)

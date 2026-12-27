@@ -1,4 +1,4 @@
-# News board — Sun 27 Dec 04:50 Vilnius
+# News board — Sun 27 Dec 04:51 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -12,12 +12,15 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **70** 🎥 **New Zealand wildfire** — A wildfire in New Zealand destroyed 19 homes and forced hundreds to evacuate on Christmas.
   - Angle: New Zealand wildfire destroys 19 homes on Christmas · Show: wildfire aerial footage
   - 23 outlets · first report 30 h ago · [news](https://news.google.com/rss/articles/CBMiygFBVV95cUxNTkhQd0hZMk5jVVd0dlNkUFF5SVNoa0kxXzJsd0R5ZENaUXpHN2FYY0tGMnpwQ0RFR0NNMVZaeHFqTF93ZEllVzdTYXZMNGREU2dIMFAySE5YWlJUQ2hNNjdJdFltUU1SWUZlb0JabV94QndvRmNTSkI3RGl4bVNEblJSVjRFSnZGclpja3VWdXl0ZklOUHBYb1UzOGZpYXV0ai1xclpUQ3JnUFdGb0Nic0xNU3ZPYW5qbWJ4a0F3MktZMlAwWGRINHJn?oc=5)
+- **68** 🎥 **Indonesia landslide CCTV** — CCTV footage captured a landslide occurring in Indonesia on Christmas Day.
+  - Angle: Terrifying CCTV Footage Captures Christmas Day Landslide in Indonesia · Show: CCTV of landslide
+  - 6 outlets · first report 14 h ago · YT best: Reuters 39K in 7.8h · [news](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPeUk2MzlfdmVUdFNfNl9KN1hFYzEwdV9fcTEzdWpwanJRYXBya1lVSDBWUVFKQTBRdGY4ZlVQQWlOVS1TXzh2RzVTcV82VTVBb01HY3phZENKdWMxNEctZGtyVm9fblBuWFo2eDZFdFhnV3VrQlF4bjdYRTNPYW15YmM3ZjM5TWIyWDU2dnNFVF9xMlZEV0V2LUNBUzdOMndtWW1uZ3ZFbkd4U3lna0VvcGhvaHdQZmwxMVdzWHQ1MkVFdFRtdVM5aDVmX1gyVjFFV3hkRDQxLTRBQQ?oc=5)
 - **64** 📹 **Bandipora avalanche tragedy** — An avalanche in Bandipora, India, has killed three people and left a child missing.
   - Angle: 3 dead, child missing as avalanche hits village in Bandipora · Show: avalanche aftermath photos · Next: search and rescue update
   - 7 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWUlBWWVfdXlXQ1Uwakh3dUFPY3FDeFJkSU5Tbk5jRGh3bXB3SFhhdVZQZ3Q0WDlOQ1JKNW9ySk5tRUlDYWlVLUdxX3JvTEtDbExEVFZ0eHNFcmpMZXJaM2pPak5FdWdtaGZkT1EydWlzakNZUlpFa3NsZGFMZEtlY0tkaklLa2hhVUFWdlNic3NDZEZORzBxSlFEUC15NzNlelNmNjV2TnA5aHZObkp0N2o1eXZHMlJKOVBr0gHIAUFVX3lxTE91Mk1rLWgyUXZESk1lZHBBN1BYQ0t6S1NOOHdBX0xtaHhwYk9lTVJPVFBfeUVlVGI3Vkx0N3ptNVFybGNBWWdJMF9DckJ4ZXBsNlk4ZFV4aXdQYm5NQXZuOGpjdW5CcVN1OWswcTJvSkVkeU9PMXdrR3Rqd3NkTXZqRThzN0FyTXpGUk55YWEzNjFWd0xVSkUzVlFkRS1VM05HZzlXZnlBMXBuZ1pRU0V4SXNMV2h6Rm9Bcmg0SVRVOXlSamptTHRY?oc=5)
 - **64** 📹 **Meghalaya coal mine explosion** — At least 8 workers are dead and several are feared trapped following an explosion at an illegal coal mine in Meghalaya, India.
   - Angle: 8 Dead in Illegal Meghalaya Coal Mine Explosion · Show: mine site photos · Next: official rescue report
-  - 58 outlets · first report 39 h ago · [news](https://news.google.com/rss/articles/CBMioAFBVV95cUxQZ0dlS3NSNmRodU9kalVKa3pLQkc0YWg2U2VIcE5lT0s4MERQZTlYQ2I4OUZoNWQwT01xN1VPZmI5am92X0RKT3BzMzJDc1hYOXVaU21kcDVwWi15NjV0R290SXpISUlyVk1rdjhwam1xMVJYcC1LYm5IdHR5ZzItTU9wMFlPLU1uMFZ1MFF1ajdxc2hwWFBCQzdzREh2TElf?oc=5)
+  - 58 outlets · first report 40 h ago · [news](https://news.google.com/rss/articles/CBMioAFBVV95cUxQZ0dlS3NSNmRodU9kalVKa3pLQkc0YWg2U2VIcE5lT0s4MERQZTlYQ2I4OUZoNWQwT01xN1VPZmI5am92X0RKT3BzMzJDc1hYOXVaU21kcDVwWi15NjV0R290SXpISUlyVk1rdjhwam1xMVJYcC1LYm5IdHR5ZzItTU9wMFlPLU1uMFZ1MFF1ajdxc2hwWFBCQzdzREh2TElf?oc=5)
 - **64** 📹 **Peru and Ecuador mudslides** — The death toll from mudslides in Peru has risen to 73, with scores still missing, while Ecuador reports at least 17 deaths.
   - Angle: Death Toll Climbs to 73 in Devastating Peru Mudslide · Show: mudslide aftermath · Next: search update
   - 8 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMitAFBVV95cUxQWWxkYXNBY24xMHZoR0F3cnY3ZXBybDFuelRFam9qOWNkSlRGTm8tZGtyN29PaW1LNXVHTk5zRTIxTFlZQnp0V1VsRXFobFotc08zcXpqY0FTZ3VnT3NrdGs0emZoWVVoa2NrZklLTmVwZFFpM3B1emVJZ29ZZ3lrelM4ZHJCOE9PT285SUVjYmkyX1lXVG1mX0R0MGt4RmpveEc3bXNsT2g1ZE5SWGgzTTRvMkk?oc=5)
@@ -51,15 +54,12 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **58** 🎥 **Indonesia Christmas landslide** — CCTV footage captures a massive landslide in Indonesia on Christmas Day.
   - Angle: Terrifying CCTV: Christmas Day landslide caught on camera in Indonesia · Show: CCTV of landslide
   - 5 outlets · first report 14 h ago · YT best: NBC News 36K in 9.6h · [news](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPeUk2MzlfdmVUdFNfNl9KN1hFYzEwdV9fcTEzdWpwanJRYXBya1lVSDBWUVFKQTBRdGY4ZlVQQWlOVS1TXzh2RzVTcV82VTVBb01HY3phZENKdWMxNEctZGtyVm9fblBuWFo2eDZFdFhnV3VrQlF4bjdYRTNPYW15YmM3ZjM5TWIyWDU2dnNFVF9xMlZEV0V2LUNBUzdOMndtWW1uZ3ZFbkd4U3lna0VvcGhvaHdQZmwxMVdzWHQ1MkVFdFRtdVM5aDVmX1gyVjFFV3hkRDQxLTRBQQ?oc=5)
-- **58** 🎥 **Indonesia landslide** — CCTV footage has captured a landslide occurring in Indonesia on Christmas Day.
-  - Angle: Terrifying CCTV Captures Christmas Day Landslide in Indonesia · Show: CCTV of landslide
-  - 3 outlets · first report 14 h ago · [news](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5odnVRbEJybUxuOU9aYy1idkVxN21VVUVGZlFQMGs3YnRPM0JmQ000OGQzTXdnR3ZlNFpWdUJlX1lLNWFBWGU3a1R5UWtKMlB2RW5hdVhpUkVhN2s?oc=5)
 - **58** 📹 **Kashmir avalanche** — Seven people were killed by an avalanche and falling boulders in Indian-administered Kashmir.
   - Angle: Avalanche and falling boulder kill seven in Kashmir · Show: rescue footage
   - 38 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMivAFBVV95cUxPN29BQnV5WWZ5UWEtNk1HaWtWZ1d4d2c5Q2ZXcF8xbDlaMDRveDFZcnItYkZVUTVnZVMyaUx0UjVhX2FWX3hfS0dGSXZlUjFTczRZTVJBMG5GbWdIR2gtV3NvUE1mNjlFNFJYRVBsYXpjWEIxV3ZLTnBmQkh6ZjQxVlprdjhpY0J4bWRNdExBQ0dIX1lkUm12QWstTnhxa2hUUjkzV3Vra2tYMEpHamIyYW5SMm43Qm1uQThVaA?oc=5)
-- **58** 📹 **Ladakh avalanche** — An avalanche in Ladakh's Drass region killed two people and left 19 rescued.
-  - Angle: Avalanche in Ladakh kills two · Show: avalanche rescue footage · Next: search update
-  - 12 outlets · first report 18 h ago · [news](https://news.google.com/rss/articles/CBMimwFBVV95cUxNdkNGVkNOY1ZzUnkxT0pzUklsRE9STkNFUjB0MEZ0VFRhOXVVYUl3SHBtdUxKaVRtdFlvUFhvT0dlNG5DWi02OFVGOUVkdk1pSnVVNUZvNllpQ1dvTmUzUC1tamd3SU8yWTRtZFgxUFlsWkNzMWVuVXo0UXhoNVdrWHQ1TFk1RjVnTzlYdWhIQ0lPWGR3T1VySVlmcw?oc=5)
+- **58** 📹 **Ladakh avalanche** — Heavy snowfall triggered a deadly avalanche in Drass, Ladakh, leaving two dead and six missing.
+  - Angle: Avalanche in Ladakh Kills 2, 6 Missing · Show: avalanche aftermath · Next: search operation update
+  - 14 outlets · first report 18 h ago · [news](https://news.google.com/rss/articles/CBMiqAFBVV95cUxObDNCLVByWEVPcldmb1JsUEMzbDZoX1VJZjVFZXFpR0hGdThvdG96WDdnWG5GYXpBN09WdHcySGdiaFVPTE5SS1FoTUNGZW9qVXd6THJEMUVnZ09FSVJNdkNHNG9UZU1XYmRsZ3g0ckdQY3Bwc0QwRzRUT01VS3dDcnNXdFQ3bkxhb2k2VEJKcE1TUDEzdDNkeU5qUkdScDJCaV91cDAtRELSAa4BQVVfeXFMUFg1TmVSMmt3bTBZdldrWFgyR1JRck9uQlJfakIxMVF1UlAtd0o1THdUSldxWV9UM3NmaU5yRFJXWEt4ei1Ra3l4NmdZV0ltUVd0eGdmLWUycmx3Z0F2SWprZmNiUFBhYjdzZW9NSlBpUE1SaEI0QmJscG1STFVuNDZvN25uck5NeTZQdWd4NVJMVjZTUUlrNzBWakpTN3NUX0hhUEp4cG9CTHFiZUh3?oc=5)
 - **57** 📹 **Kashmir avalanche and falling boulders 7 dead** — An avalanche and falling boulder killed seven people in Indian-controlled Kashmir after heavy snowfall.
   - Angle: Avalanche and falling boulder kill seven in Indian Kashmir · Show: snow rescue operations · Next: Search and rescue updates
   - 40 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMivAFBVV95cUxPN29BQnV5WWZ5UWEtNk1HaWtWZ1d4d2c5Q2ZXcF8xbDlaMDRveDFZcnItYkZVUTVnZVMyaUx0UjVhX2FWX3hfS0dGSXZlUjFTczRZTVJBMG5GbWdIR2gtV3NvUE1mNjlFNFJYRVBsYXpjWEIxV3ZLTnBmQkh6ZjQxVlprdjhpY0J4bWRNdExBQ0dIX1lkUm12QWstTnhxa2hUUjkzV3Vra2tYMEpHamIyYW5SMm43Qm1uQThVaA?oc=5)
@@ -111,8 +111,8 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **51** 📹 **DRC flood disaster** — Devastating floods in the Democratic Republic of Congo have killed 115 people and left 12 missing.
   - Angle: 115 dead in devastating Kinshasa floods · Show: flood aftermath
   - 3 outlets · first report 17 h ago · [news](https://news.google.com/rss/articles/CBMipgFBVV95cUxPUC1NVkVnODNTVFNPMU1UU082cklaaGxNNUJCdldmUzFVQnZCNjZOTkt5dUlGMjVCTEc3Qm5raXBPVWFjaUJjX2dxZC1MUlhhbkRJTTh3OHlTSml0MXhlUG1rSmZ2d290cTZUWEVBS051Tkl6QUo2WFlTOHlJck9vRDNpMjlnREdxc2JiekZTTUVaaFNyVjd3MGtKRDhiU1V2QVJDcER3?oc=5)
-- **51** 🎥 **J&K avalanche and boulder strike** — Seven people were killed in separate incidents in Jammu and Kashmir, including three in a Bandipora avalanche and four by a boulder strike in Banihal.
-  - Angle: 7 Killed in Jammu and Kashmir Avalanche and Boulder Strike · Show: avalanche footage
+- **51** 🎥 **J&K avalanche and boulder strike** — Seven people were killed in two separate tragedies in Jammu and Kashmir: a boulder hit a vehicle in Banihal and an avalanche struck a village in Bandipora.
+  - Angle: 7 killed in J&K: Boulder strike and avalanche tragedy · Show: avalanche aftermath video
   - 3 outlets · first report 23 h ago · [news](https://news.google.com/rss/articles/CBMi8gFBVV95cUxNcUpBbEZRdUd3dUdwY3p1c1VwRXJhNTlUT0JfY1hIazhmQWVsbGNaMnY4WlRyTXk3LWZVUjRuODI3VmJobGVEZnp4Q2txTzk5RF9NbFZLNUhXWHB4cFJrSC0tT29DTzZKbnpFM1o0V09YSjk0QWJEd2JFOUNpMkd0N2s4U3pneWVYR0RGZUswTHMwV0hOS0M2ejZRb3ROT1RVMmhsWjFYVEpRMmt0TGpvdVNuMUw0V0lFRFdYX3JrUS1ZanlhZkZ0cjRfMHZYVEhhLWEtRXllaWY4TTJUczRHMUlQZ1pLLUN4TjR2M3hEd2F2Zw?oc=5)
 - **51** 📹 **Bandipora avalanche Tulail Angaikote** — An avalanche struck Angaikote village in Bandipora, Jammu and Kashmir, leaving three dead and a young girl missing.
   - Angle: Three Dead, Young Girl Missing After Avalanche Hits Village in Jammu and Kashmir · Show: Snow avalanche village rescue · Next: Search operation update

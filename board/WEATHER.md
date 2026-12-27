@@ -1,4 +1,4 @@
-# News board — Sun 27 Dec 04:50 Vilnius
+# News board — Sun 27 Dec 04:51 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -15,6 +15,9 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **90** 🇺🇸 🎥 **East Coast Nor'easter** — A Super El Niño-fueled Nor'easter caused flooding and power outages across the East Coast.
   - Angle: Super El Niño Nor'easter slams East Coast · Show: storm footage
   - 0 outlets · first report 30 h ago · YT best: FOX Weather 102K in 4.3h · [news](https://youtu.be/wBWlaiqac1U)
+- **88** 🇺🇸 📹 **Northeast bomb cyclone** — A powerful bomb cyclone is forecast to bring heavy rain, flooding, and high winds to the Northeast, threatening over 60 million people.
+  - Angle: Bomb Cyclone Threatens 60M+ With Severe Nor'easter Flooding · Show: storm aftermath footage · Next: landfall and power outage reports
+  - 11 outlets · first report 16 h ago · YT best: FOX Weather 164K in 9.6h · [news](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQOWNIVnpMZ0xibXBDREJ3Q2ZEcUJLaFZDXzFUWldIVTlGM3h4bkRXd2pKbGxuRjVPeFFJX1NKWm8yWmtjQk9ISURSQjFwX0w0QlM1S0xqSzdWcU5OaUo5Um5DQ1BsT28tTjVqVGRrWEVFeEllM256NURlZUp3cTdDaXB5S0ZOSnVpbjFPZEttcm1iQmhsX2RUbkVhUVZnZkdUVUlfVnlEUG8tWmpFMktqdW1nZW9zTmxHMUtkNzhNb1lOY2RxRTFnWkhKMDFrMGpBNXN6bm1hZ3ZSZDl6dy1Lb2dYTXh0dG1l?oc=5)
 - **88** 🇺🇸 🎥 **Christmas 2026 winter storm** — A powerful Christmas storm caused widespread power outages and travel chaos across the US.
   - Angle: Christmas storm leaves thousands without power and disrupts travel · Show: flooding and storm footage
   - 8 outlets · first report 40 h ago · YT best: WHAS11 248K in 20.9h · [news](https://youtu.be/wBWlaiqac1U)
@@ -54,9 +57,6 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **84** 🇺🇸 🎥 **US Christmas storms travel disruption** — Severe winter storms across the United States disrupted holiday travel with hundreds of cancellations and widespread power outages.
   - Angle: Christmas Storm Disrupts US Travel and Leaves Thousands Without Power · Show: Airports and grounded flights · Next: Power restoration updates
   - 22 outlets · first report 35 h ago · YT best: FOX Weather 276K in 11.8h · [news](https://news.google.com/rss/articles/CBMiW0FVX3lxTFA4WUxvdkR5YWswc1k1MlFTcjdzdk83eWwxNG9pRmRKRlNBcUE4Q2pvZ3A2NFhOUlJsckFtc0JoT3pxYzg2bjgybmRSX251Mm5NRk11b1I0NnJsNmM?oc=5)
-- **82** 🇺🇸 📹 **Bomb cyclone nor'easter** — A super El Niño-fueled nor'easter is threatening 60 million people with heavy rain and snow.
-  - Angle: 60M+ Americans in path of massive bomb cyclone · Show: storm aftermath · Next: landfall
-  - 0 outlets · first report 10 h ago · YT best: FOX Weather 164K in 9.6h · [news](https://youtu.be/KwhvqtwYiWk)
 - **82** 🇺🇸 📹 **Bomb cyclone storm** — A potential bomb cyclone fueled by Super El Niño threatens 60 million Americans with rain and snow.
   - Angle: Super El Niño-fueled Nor'easter threatens 60M with bomb cyclone · Show: storm satellite imagery · Next: landfall
   - 20 outlets · first report 25 h ago · YT best: FOX Weather 155K in 8.1h · [news](https://youtu.be/KwhvqtwYiWk)
@@ -128,7 +128,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 4 outlets · first report 32 h ago · YT best: CBS LA 279K in 21.9h · [news](https://news.google.com/rss/articles/CBMie0FVX3lxTFA1a3UyNVJNNkZRdk5yeXAyai01bUxsSjN4emFmdjVEa0MzSEZKYnk2bTNoeHNFSFF0ekx3Q2xnZjVZbzVDcXlsX21EbzdoUlNpOEg5bFY5eWJIU2M2blAyNDJvQzRGWW82dzNzTkJTbDRuQXNkTDRMN2VCSdIBgAFBVV95cUxNYWUwWDBpUjNpQ3JtajRVaHB3cngydXFudXRDcnl0VFJmQmFEQVhZSGVkR3czQUk5R3d3dV95ZVNzWFdSUHNuT3RCWXdDOVpfdEFiSndtc3o3SGxfS3NMTGVtUnpvZlBsWGJBckd5cHE5cGk2UHNSdlBSOTN1Y2JwQg?oc=5)
 - **72** 🇺🇸 📹 **US East Coast bomb cyclone** — A potential bomb cyclone is forecast to bring heavy rain, snow, and damaging winds to 60 million people across the US East Coast.
   - Angle: Bomb Cyclone Threatens 60M Americans: What to Expect · Show: weather maps · Next: landfall
-  - 18 outlets · first report 23 h ago · YT best: Forbes Breaking News 7K in 2.7h · [news](https://news.google.com/rss/articles/CBMiogFBVV95cUxQM2k2SVYxV3JjZ3dKZFFUdFNqQTFaZzZ2eUtZdjFDRTY1cnFaWThIQlZlTmxsNUJLcVJZeUVzWHRrOE5DZ2RiM1VDSm9tNnd4d2lQcml6d1NJekNtZldnMnV6QXFlTnpvQ1VxWTJGbnFMYkM0V1VVMUtyNVNyRXkwYkdvVTVFcHZZZC1Ua19vejlmQWk1b2paMVFyWXZhbkc2NGc?oc=5)
+  - 18 outlets · first report 24 h ago · YT best: Forbes Breaking News 7K in 2.7h · [news](https://news.google.com/rss/articles/CBMiogFBVV95cUxQM2k2SVYxV3JjZ3dKZFFUdFNqQTFaZzZ2eUtZdjFDRTY1cnFaWThIQlZlTmxsNUJLcVJZeUVzWHRrOE5DZ2RiM1VDSm9tNnd4d2lQcml6d1NJekNtZldnMnV6QXFlTnpvQ1VxWTJGbnFMYkM0V1VVMUtyNVNyRXkwYkdvVTVFcHZZZC1Ua19vejlmQWk1b2paMVFyWXZhbkc2NGc?oc=5)
 - **68** 🇺🇸 🎥 **Maine New Hampshire Christmas storm flooding** — Tens of thousands lost power and rivers neared crests as a Christmas storm battered Maine and New Hampshire with flooding.
   - Angle: Tens of thousands lose power as Christmas storm batters Maine and New Hampshire · Show: flooded rivers and downed power lines · Next: Power restoration updates
   - 3 outlets · first report 32 h ago · [news](https://www.wmtw.com/article/thousands-lose-power-christmas-eve-storm-maine-rain-wind/74790332)
@@ -155,13 +155,13 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 5 outlets · first report 45 h ago · [news](https://news.google.com/rss/articles/CBMizwFBVV95cUxNZk51bmtRbkdyTEg1YmpTLW9wV1l5S3lCMDgyVi1NRTZfWllwclBmNktldUZ4bVZ6M3RPSHROUDlKSDllWVRvQ2ZKRTRjTDFuTzVOWFJyZVBKVmpJUlQ1N1VNLXBSSGNTZlFabFBKX3Fyd3Q1ZGNUcnZkZVpZSloxU1ZMb3JLSERvVDN3ZHcwVE9iclRaZEt5cHZLeDF4aUlDNnpxMmZVSmRlbkZzVWxzQzZyZ1lKUHhyNkFCZ3RqWERaZWpvd1VheVlPOUJVYlU?oc=5)
 - **62** 🇺🇸 📹 **Holiday travel storm disruptions** — Winter storms have disrupted holiday travel and left thousands without power across the US.
   - Angle: Winter storms cause holiday travel chaos and power outages · Show: airport chaos · Next: power restoration
-  - 15 outlets · first report 31 h ago · YT best: WHAS11 22K in 29h · [news](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOdktWd1dwYVdCRVJYbjJnQ3ctVS1oSTgxYWNQbDlwODhtU05KckdydmRVZnlfVExTTGVIT19aSmxldEFUQm02dHlnNHJpbG9RZ3Y1WEM5ZGNHcjE3LTNhQmpqTGkzQkc2TnppM3JOTjFZNTkwOHlQejB2dk9hZmZmZ3FLQnphbWhDY0cwYVRvV29HcGp6YnZzWjF3RXVoUzlwemtrMWlxQVFycVNFV1BMZUxsRDZfY3cxa1BBYldWcWo1Q2NhUWJXbllqUWxiVjY4T2M5LUZBSXhMdUtMOWlZ0gHkAUFVX3lxTFBwNVlPcW9sWUl1cTR4VnpSa0phYk5pcDZrYjlxQXFxamJnMDYwd1lUUHNodHBlcVJYTWpwWmpYQ2JkTUltY2Vxak9sZ1AyVXRPb0dMSllDRko0RWNqakNkMTFUTmNlU1drdUp2bFN0dXhxX0pRR09YZFhqU29jc0JwUUJGNWxkdUJmV1ZOcjVDVGFHa2V3V1dNYVhuMXdDYmdvLTZKRlBPNFhJUW5lTUoweFdRNFpuRF9YSUdHRTFoQUhRS2Nva1hRZ2lvOE5MU0t0V2I0bXROdUhvemw4aWFCbVVERg?oc=5)
+  - 15 outlets · first report 32 h ago · YT best: WHAS11 22K in 29h · [news](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOdktWd1dwYVdCRVJYbjJnQ3ctVS1oSTgxYWNQbDlwODhtU05KckdydmRVZnlfVExTTGVIT19aSmxldEFUQm02dHlnNHJpbG9RZ3Y1WEM5ZGNHcjE3LTNhQmpqTGkzQkc2TnppM3JOTjFZNTkwOHlQejB2dk9hZmZmZ3FLQnphbWhDY0cwYVRvV29HcGp6YnZzWjF3RXVoUzlwemtrMWlxQVFycVNFV1BMZUxsRDZfY3cxa1BBYldWcWo1Q2NhUWJXbllqUWxiVjY4T2M5LUZBSXhMdUtMOWlZ0gHkAUFVX3lxTFBwNVlPcW9sWUl1cTR4VnpSa0phYk5pcDZrYjlxQXFxamJnMDYwd1lUUHNodHBlcVJYTWpwWmpYQ2JkTUltY2Vxak9sZ1AyVXRPb0dMSllDRko0RWNqakNkMTFUTmNlU1drdUp2bFN0dXhxX0pRR09YZFhqU29jc0JwUUJGNWxkdUJmV1ZOcjVDVGFHa2V3V1dNYVhuMXdDYmdvLTZKRlBPNFhJUW5lTUoweFdRNFpuRF9YSUdHRTFoQUhRS2Nva1hRZ2lvOE5MU0t0V2I0bXROdUhvemw4aWFCbVVERg?oc=5)
 - **62** 🇺🇸 🎥 **NYC weather record** — New York City broke its Christmas Eve rainfall record as a storm flooded the region.
   - Angle: NYC shatters Christmas Eve rainfall record · Show: flooded subway station
   - 3 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMieEFVX3lxTFBWbU1WbURVSmdidkR4VEJBTWVfYVpkX3FySVJtNVRkemd2YzM5LUZMWllkc19CRzRkMl9qRmxraVlTRllIdUdveUFnamRYSDg2NGF5N1I0LV9mZ1Fzam1WZXVQVjBfQldOeVVDdjBFZERtVGtBYjZzNQ?oc=5)
 - **62** 🇺🇸 📹 **US holiday storm** — Winter storms have disrupted holiday travel and left thousands without power across the US.
   - Angle: Winter storms disrupt holiday travel for millions · Show: storm aftermath
-  - 14 outlets · first report 31 h ago · YT best: WHAS11 20K in 23.7h · [news](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOdktWd1dwYVdCRVJYbjJnQ3ctVS1oSTgxYWNQbDlwODhtU05KckdydmRVZnlfVExTTGVIT19aSmxldEFUQm02dHlnNHJpbG9RZ3Y1WEM5ZGNHcjE3LTNhQmpqTGkzQkc2TnppM3JOTjFZNTkwOHlQejB2dk9hZmZmZ3FLQnphbWhDY0cwYVRvV29HcGp6YnZzWjF3RXVoUzlwemtrMWlxQVFycVNFV1BMZUxsRDZfY3cxa1BBYldWcWo1Q2NhUWJXbllqUWxiVjY4T2M5LUZBSXhMdUtMOWlZ0gHkAUFVX3lxTFBwNVlPcW9sWUl1cTR4VnpSa0phYk5pcDZrYjlxQXFxamJnMDYwd1lUUHNodHBlcVJYTWpwWmpYQ2JkTUltY2Vxak9sZ1AyVXRPb0dMSllDRko0RWNqakNkMTFUTmNlU1drdUp2bFN0dXhxX0pRR09YZFhqU29jc0JwUUJGNWxkdUJmV1ZOcjVDVGFHa2V3V1dNYVhuMXdDYmdvLTZKRlBPNFhJUW5lTUoweFdRNFpuRF9YSUdHRTFoQUhRS2Nva1hRZ2lvOE5MU0t0V2I0bXROdUhvemw4aWFCbVVERg?oc=5)
+  - 14 outlets · first report 32 h ago · YT best: WHAS11 20K in 23.7h · [news](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOdktWd1dwYVdCRVJYbjJnQ3ctVS1oSTgxYWNQbDlwODhtU05KckdydmRVZnlfVExTTGVIT19aSmxldEFUQm02dHlnNHJpbG9RZ3Y1WEM5ZGNHcjE3LTNhQmpqTGkzQkc2TnppM3JOTjFZNTkwOHlQejB2dk9hZmZmZ3FLQnphbWhDY0cwYVRvV29HcGp6YnZzWjF3RXVoUzlwemtrMWlxQVFycVNFV1BMZUxsRDZfY3cxa1BBYldWcWo1Q2NhUWJXbllqUWxiVjY4T2M5LUZBSXhMdUtMOWlZ0gHkAUFVX3lxTFBwNVlPcW9sWUl1cTR4VnpSa0phYk5pcDZrYjlxQXFxamJnMDYwd1lUUHNodHBlcVJYTWpwWmpYQ2JkTUltY2Vxak9sZ1AyVXRPb0dMSllDRko0RWNqakNkMTFUTmNlU1drdUp2bFN0dXhxX0pRR09YZFhqU29jc0JwUUJGNWxkdUJmV1ZOcjVDVGFHa2V3V1dNYVhuMXdDYmdvLTZKRlBPNFhJUW5lTUoweFdRNFpuRF9YSUdHRTFoQUhRS2Nva1hRZ2lvOE5MU0t0V2I0bXROdUhvemw4aWFCbVVERg?oc=5)
 - **62** 🇺🇸 📹 **US Christmas storms power outages travel** — Severe storms across the United States disrupted holiday travel and left thousands without power.
   - Angle: US storms interrupt travel and leave thousands without power on Christmas · Show: storm weather reporting · Next: Utility restoration report
   - 2 outlets · first report 34 h ago · [news](https://news.google.com/rss/articles/CBMirwFBVV95cUxPblhOSzVQT2N5SlRhM3dIOGg1TzNfblRnRGp6aGtSUTFsbDhuQlZHV2lpcURRbGNGTEhCeUtQV2lxNFpsV2w1T0FCbWRTOUt0aTZvUU5GdFB0UnNZTUZSa2ZCR3NvYlJoZGtXa1FnTmNuZ0hPS1BfV0NWMnotTG1YMXh5ZERseTVQLVR2SVhsWUlPX0ljRGxVWnhRZGFfelBBdUFpSnlYUVBRSFdkLUJn?oc=5)
@@ -173,7 +173,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 3 outlets · first report 22 h ago · [news](https://news.google.com/rss/articles/CBMia0FVX3lxTE9IRjVRbXRhU2RMX3I0WjZDY0djSm9HNkZ3S1BRWTVPWVllVjdpVmwwWkdBd1BXY2prWlZNTjIzRDdXNUZfU2xoXzN3cnVkNHFUSjVjWEtmWGJDNjNVT3JvUlZpaGRTNF9ZNUh3?oc=5)
 - **60** 🇺🇸 📹 **New Jersey power outages** — A Christmas Eve storm has left nearly 47,000 customers in New Jersey without power.
   - Angle: 47,000 Without Power in New Jersey After Christmas Storm · Show: storm aftermath
-  - 3 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ZcHpZN2c1WUlMY2d6RXRnQnBuaHdZVWRSUlpzc19iN1h1SGFrWE9qN2hNZkZwZU55LWpxRDhiZ0xmd09KRlZ6RXUtOUg5NUFmU3I2ZU5xVXpmYXl6QWRCSHc1dTk?oc=5)
+  - 3 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ZcHpZN2c1WUlMY2d6RXRnQnBuaHdZVWRSUlpzc19iN1h1SGFrWE9qN2hNZkZwZU55LWpxRDhiZ0xmd09KRlZ6RXUtOUg5NUFmU3I2ZU5xVXpmYXl6QWRCSHc1dTk?oc=5)
 - **60** 🇺🇸 📹 **US Christmas flooding** — Heavy rain and flooding are impacting various regions following an unusually mild Christmas Day.
   - Angle: Heavy rain and flooding follow mild Christmas Day · Show: flood video
   - 3 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNd2pmbUJJRkRUeUU3bnlWNUZHdElRcDN4SUVPWDN0b0tHU0UzbG9jWVN1N2U1ZzNBODViRTZVSzVJeENTa2otVlV0ak9rRzRwd0ZZaXQtVlo2VklUcFlMTXptRGdyQmdpMnZaYjNucWNlb2ZjUVFURWtFd3g4clJpbko5V3NGc09RMzF6WjM2bUNUQmE0N3JPQlBnMUM0c3lSa1R2TW81bmFNaTA?oc=5)
@@ -224,7 +224,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 2 outlets · first report 38 h ago · [news](https://news.google.com/rss/articles/CBMiakFVX3lxTFBrWVZTZjlLc0Z1Z3VWRW1zSW1aQXRSemlNTjZwdEdZQXgtMXo5RHFBNlBSbU1OdkVPUlRmaWFrUXFpNjJkWXFlNm0tYWhsQTVpaXdwZmNTNGdlSmRBaVZuMUdjaWkyeFBrSGc?oc=5)
 - **49** 🇺🇸 **Connecticut power outages** — Thousands of Connecticut residents remain without power following a Christmas Eve storm.
   - Angle: Thousands Without Power in Connecticut After Storm · Show: downed lines
-  - 2 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMirwFBVV95cUxPZVFLaUxFMWRJQmthNXhSNkdVZS1MbEsxZHNoMzlyYUJKTGdod1B3ZDhva0RHdFV4S2lhWTQyZnhfa0ltcExJa3VaRzlmT05zR0xYaEhISmdiS2QySXpDY2ktckxZT0dqT0wwaFdWekpab2hDeHg2VW5xcmVoMk15MkptRDUyYzFXRlNockVrT3RoOWUtcFl6LVFHcE5TN0hZd0t5UEdpOGxzZjVrY1JZ?oc=5)
+  - 2 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMirwFBVV95cUxPZVFLaUxFMWRJQmthNXhSNkdVZS1MbEsxZHNoMzlyYUJKTGdod1B3ZDhva0RHdFV4S2lhWTQyZnhfa0ltcExJa3VaRzlmT05zR0xYaEhISmdiS2QySXpDY2ktckxZT0dqT0wwaFdWekpab2hDeHg2VW5xcmVoMk15MkptRDUyYzFXRlNockVrT3RoOWUtcFl6LVFHcE5TN0hZd0t5UEdpOGxzZjVrY1JZ?oc=5)
 - **49** 📹 **Kinshasa devastating floods death toll rises** — Catastrophic flooding in Kinshasa, DR Congo, left at least 115 people dead and 12 missing following days of torrential rain.
   - Angle: At Least 115 Dead After Catastrophic Flooding Hits Kinshasa in DR Congo · Show: floodwaters and damage · Next: Death toll and rescue updates from health ministry
   - 26 outlets · first report 45 h ago · [news](https://news.google.com/rss/articles/CBMif0FVX3lxTFBMLWt1T1lBdXNKTEc0cWpGUXpNV1hfd1pCcnprZF94LTlBeFZPWXBIVFpVOUlRcXJkTTU3SkRRbnNOQVpNZlI3SUQzQ3JHQU4wQnBWLUFsMjFlRUNCUEpnay1RSW1ndnVtNWEzN3lBQmNwZUxhbEx4RWZnMGFsVkU?oc=5)
@@ -236,7 +236,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 4 outlets · first report 22 h ago · [news](https://news.google.com/rss/articles/CBMitwFBVV95cUxOMmEwZEdVZXRIQWdWRnZSbm9ocFMtSGk4OENEUUdsNEpXWjlOMnM4aU01VTJCMzhqUDNJMHZDWVd4cE9jZGtSNmJ5QUxOMV9scFJhbkJBbnB4Y29iZlgtU2s2NUJuM3RRWWI1clZDMWV1Yy1pZ3JadWdhSEdBQVZXNlU0c3RKZnkwMlRKLW9CWEl1QXhoRHYtT3d4QjloSUgycU9WX3g2VGRScjI1dVpFampWT0VEUm8?oc=5)
 - **43** 🇺🇸 **Half Moon Bay tornado warning** — A tornado warning was issued for Half Moon Bay and El Granada, California.
   - Angle: Tornado warning issued for Half Moon Bay, California · Show: weather map
-  - 3 outlets · first report 6 h ago · [news](https://news.google.com/rss/articles/CBMimgFBVV95cUxPQ3QxRXJtUkZvSFJHSTFGUXRlbkhPUmpSRGc1a1daVXM3em1hSnFSSDZ4NWZpcndsd1huR0xZXy1samRZeXFDblVGaUJtaHFJejBJMTVfdDctVmcwOHFIWHQxTjRMYjdUdk1sdFdnYkZHUzFiTVpyTzEyd0wxWDJ1amJySlZEZ3F2NDN5Nmwwb2VibF9NcndFUEhR?oc=5)
+  - 3 outlets · first report 7 h ago · [news](https://news.google.com/rss/articles/CBMimgFBVV95cUxPQ3QxRXJtUkZvSFJHSTFGUXRlbkhPUmpSRGc1a1daVXM3em1hSnFSSDZ4NWZpcndsd1huR0xZXy1samRZeXFDblVGaUJtaHFJejBJMTVfdDctVmcwOHFIWHQxTjRMYjdUdk1sdFdnYkZHUzFiTVpyTzEyd0wxWDJ1amJySlZEZ3F2NDN5Nmwwb2VibF9NcndFUEhR?oc=5)
 - **43** 🇺🇸 **Post-Christmas rain** — Following a mild Christmas Day, heavy rain and potential flooding are expected.
   - Angle: Heavy rain follows mild Christmas Day · Show: weather map
   - 3 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNd2pmbUJJRkRUeUU3bnlWNUZHdElRcDN4SUVPWDN0b0tHU0UzbG9jWVN1N2U1ZzNBODViRTZVSzVJeENTa2otVlV0ak9rRzRwd0ZZaXQtVlo2VklUcFlMTXptRGdyQmdpMnZaYjNucWNlb2ZjUVFURWtFd3g4clJpbko5V3NGc09RMzF6WjM2bUNUQmE0N3JPQlBnMUM0c3lSa1R2TW81bmFNaTA?oc=5)
