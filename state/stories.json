@@ -2099,18 +2099,19 @@
   "first_seen": "2026-12-26T11:41:47+00:00",
   "headlines": [
    "Brazil Retirement Home Fire Kills 14",
-   "Fire in a Brazilian retirement home kills 14 people, officials say"
+   "Fire in a Brazilian retirement home kills 14 people, officials say",
+   "Retirement home fire kills 14, injures 8 in Brazil"
   ],
   "hot": null,
-  "last_seen": "2026-12-27T03:09:35+00:00",
+  "last_seen": "2026-12-27T03:28:50+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdTdaRU5BdmhkREg3bEg1TjFmaXplMDVaTzZjUk1DRDdUNXhteWQ3YlhIeUF2c3NCc3RIQ3Fsc3VsZF9sX0lndEttZjRHUllqazVMZi10UzU0ckNYUnFtNTRXT1o4cHYtYUtEdGx6NklHaDhXRGdlQ21PbHlyQ1BKQtIBlAFBVV95cUxPLTh6dEFZekx2WWJXRVZOeXM3NjZ0MkVxQm1tcEFlNDdOUkpSRElZMUhwd1N1QTBTcU43UG40NkUtbzU1NjdOSl84TFZucXZyT2R5NXYwRHFHcElBYkZNNDVzeDlvbEpSR2ZWcmhFODRQM01nWmpzeldRcnZBdGJKSW5lbmw0Q2x5cXJURm85NjZnQmhV?oc=5",
    "published": "2026-12-26T18:00:29+00:00",
    "title": "Fire in a Brazilian retirement home kills 14 people, officials say"
   },
-  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE90SFhZQ19PSnBwcHpBRFBhM2VLeERWZjh4S3gwMmt5UWNlRFBQX2R3bS1Sd19GQTNMclNGWWd6QkxNZ2FOLVdjckU1ZWYyUnFKWEZ2Y29LUFNCOWRoZ255ZXVQa2FxN25rR2pYazRoUGU?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRV9oc2N4SThXR1lhVk4wUlQ2Yk0wNnhjWlRnc1hIWWo4SFpQTHpwYUs1cG5pU3M5T2NFcC1Da0h4aXBBSEItckVtM2lva0lqTEs4NzhSeGozVHN5WC1YRHUtV0lHcGtlb2d1MHNlY3dWTnpYTWVmQWhJYmp2ZHZiZGhha2Z5TUJuTEV5THFpMURCYjZDbVJtbA?oc=5",
   "names": [],
-  "one_line": "A tragic fire at a retirement home in Brazil has resulted in 14 deaths.",
+  "one_line": "A fire at a retirement home in Brazil resulted in 14 deaths and 8 injuries.",
   "recent": [
    {
     "published": "2026-12-26T18:00:29+00:00",
@@ -2118,12 +2119,13 @@
     "trade": false
    }
   ],
-  "score": 10,
+  "score": 20,
   "sources": [
    "WE News English",
-   "KIRO 7 News Seattle"
+   "KIRO 7 News Seattle",
+   "Sharjah24"
   ],
-  "title": "Brazil Retirement Home Fire Kills 14",
+  "title": "Retirement home fire kills 14, injures 8 in Brazil",
   "topic": "Brazil retirement home fire",
   "us": false
  },
@@ -5092,6 +5094,33 @@
   "topic": "Cruise line rhinestone ducks",
   "us": false
  },
+ "cruise-news-roundup-dec-2026": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-27T03:28:50+00:00",
+  "headlines": [
+   "Cruise News Today: Rolex Arrest, Star Navigator Damage, NCL Jacksonville"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-27T03:28:50+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOblpWMXNrTjlLdFhKcEh2aVVBaTRucy1kbHR5Sk01NGxGSGNEMEl3MzFpb1FYSnpkUTlCMVBxb1NNM1hJRDRFX0p5ZURfam5mdmtidERTd3MxNXZDb1k1RHlIT2lRbTRRaUd1LUM1UmVpU090bWJkZjZpX0lGSk1tQS1ZVUUtQlNLNFVDLVZZU0NIQQ?oc=5",
+   "published": "2026-12-26T14:31:46+00:00",
+   "title": "Cruise News Today: Rolex Arrest, Star Navigator Damage, NCL Jacksonville"
+  },
+  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOblpWMXNrTjlLdFhKcEh2aVVBaTRucy1kbHR5Sk01NGxGSGNEMEl3MzFpb1FYSnpkUTlCMVBxb1NNM1hJRDRFX0p5ZURfam5mdmtidERTd3MxNXZDb1k1RHlIT2lRbTRRaUd1LUM1UmVpU090bWJkZjZpX0lGSk1tQS1ZVUUtQlNLNFVDLVZZU0NIQQ?oc=5",
+  "names": [],
+  "one_line": "A summary of recent cruise industry updates including theft, weather damage, and deployment changes.",
+  "recent": [],
+  "score": 30,
+  "sources": [
+   "Cruise Radio"
+  ],
+  "title": "Cruise News Today: Rolex Arrest, Star Navigator Damage, NCL Jacksonville",
+  "topic": "Cruise industry news roundup",
+  "us": true
+ },
  "cruise-passenger-death-investigation": {
   "alerted": null,
   "big_sent": false,
@@ -5270,36 +5299,32 @@
   "eff": 54,
   "first_seen": "2026-12-24T14:19:36+00:00",
   "headlines": [
-   "Canadian senior accused of stealing $23K Rolex aboard cruise ship bound for Miami",
    "Canadian Cruise Passenger Accused of Stealing $23,000 Rolex on Norwegian Jewel",
    "Norwegian Cruise Line passenger arrested in Miami, accused of stealing $23,000 Rolex",
    "Cruise Ship Passenger Arrested After Dispute on Caribbean Cruise",
    "Norwegian Epic Passenger Kept Under Security Watch Before Port Canaveral Arrest",
-   "Cruise passenger arrested at Miami port over stolen $23,000 Rolex on ship"
+   "Cruise passenger arrested at Miami port over stolen $23,000 Rolex on ship",
+   "Cruise News Today: $23,000 Rolex Theft Arrest, Ship Flooding and NCL Deployment Changes"
   ],
   "hot": null,
-  "last_seen": "2026-12-25T15:51:43+00:00",
+  "last_seen": "2026-12-27T03:28:50+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1pT0djRzhnT0YyT3IzTkhKc2tMaWVhOTg5VFZLRnE2dWdjVzBsWmJISk1ZUElFS0RIbDFabFRWWjdYdk9tWGdhQTZfUW1LdEdlUW95UWpQcEVHUDFHU0Voam1NOVU4cVVYN19NcTN5eTFtRWVW0gF0QVVfeXFMTW5zXy1hcWE5RVdPT3JHNGJPS3cyU3VWT0VWT2tya0NET2VlSU0xZWw1b2dVM1daNmtSZGZicWFhTDgtYlFjd0xkNWhZbDFfUXI2RXZpQUFBM0pmUEpweHRzdG80NE1OQ0F3VTZnRURyUG05T3g?oc=5",
-   "published": "2026-12-25T15:02:05+00:00",
-   "title": "Cruise passenger arrested at Miami port over stolen $23,000 Rolex on ship"
+   "link": "https://cruiseradio.net/cruise-news-today-december-26-2026-rolex-theft-ncl-jacksonville/",
+   "published": "2026-12-27T03:11:22+00:00",
+   "title": "Cruise News Today: $23,000 Rolex Theft Arrest, Ship Flooding and NCL Deployment Changes"
   },
   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOaUV6a2lxRkFUbmsxcWdUUzRITTFCandfd1EwZmZyUF8zUDlsNUxybVdCOVNSdVhOV0Y4MWRyeFZOUHM3QnY3czdadnRfV1BicERCWUdoWTJXVWFMOHZMcFl6RDdKdmN3MlFxSXB0N0NkM0lEeUlqbDZUbl9wdTdUWU8zWndFeUhJc0R0MVFrT05SUmpzN1VOYUZlTjRWWnU5YXVXYlMtbXY3Zm5WVTBDel8tcEx6R0tYZmRSY1QzS0RIRDRlcnpCRWlTdmVrc2Rm?oc=5",
   "names": [
    "Norwegian Jewel",
-   "Norwegian Epic"
+   "Norwegian Epic",
+   "Star Navigator"
   ],
   "one_line": "A Canadian senior has been accused of stealing a $23,000 Rolex watch aboard a cruise ship bound for Miami.",
   "recent": [
    {
-    "published": "2026-12-25T04:34:35+00:00",
-    "source": "Cruise Hive",
-    "trade": false
-   },
-   {
-    "published": "2026-12-25T15:02:05+00:00",
-    "source": "Miami Herald",
-    "trade": false
+    "published": "2026-12-27T03:11:22+00:00",
+    "source": "Cruise Radio",
+    "trade": true
    }
   ],
   "score": 55,
@@ -5309,7 +5334,8 @@
    "Cruise Hive",
    "CBS News",
    "Yahoo",
-   "Miami Herald"
+   "Miami Herald",
+   "Cruise Radio"
   ],
   "title": "Canadian senior accused of stealing $23K Rolex aboard cruise ship bound for Miami",
   "topic": "Cruise ship theft",

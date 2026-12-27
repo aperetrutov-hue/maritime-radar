@@ -1,5 +1,5 @@
 {
- "ai_calls": 52,
+ "ai_calls": 56,
  "alerts": [],
  "blocked": [
   {
@@ -136,6 +136,26 @@
    "conf": 90,
    "reason": "Interdiction of fuel shipment linked to US sanctions and geopolitical pressure on Cuba.",
    "title": "Dominican Republic Says It Seized Diesel Fuel Headed For Cuba"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "US warship spotted off Cuba amid military strike fears"
+  },
+  {
+   "conf": 85,
+   "reason": "US warship presence in a sensitive geopolitical zone near Cuba",
+   "title": "‘Wow, this is crazy’: Cruise passengers spot U.S. warship off Cuba"
+  },
+  {
+   "conf": 85,
+   "reason": "US warship presence in a sensitive geopolitical zone near Cuba",
+   "title": "U.S. warship spotted near Cuba: What the USS Hershel \"Woody\" Williams can do"
+  },
+  {
+   "conf": 85,
+   "reason": "US warship presence in a sensitive geopolitical zone near Cuba",
+   "title": "US warship spotted off Cuba as fears of military intervention grow | Daily Sabah"
   }
  ],
  "items": [
@@ -467,6 +487,27 @@
    "story": "local-crime-tacoma",
    "title": "Truck occupant fires shots at yard on Streets Ferry Rd, Vanceboro NC",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "cruise-news-roundup-dec-2026",
+   "title": "Cruise News Today: Rolex Arrest, Star Navigator Damage, NCL Jacksonville",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "cruise-passenger-theft",
+   "title": "Cruise News Today: $23,000 Rolex Theft Arrest, Ship Flooding and NCL Deployment Changes",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "brazil-retirement-home-fire",
+   "title": "Retirement home fire kills 14, injures 8 in Brazil",
+   "us": false
   }
  ],
  "morning_sent": false,
