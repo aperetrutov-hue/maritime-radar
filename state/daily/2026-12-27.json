@@ -1,5 +1,5 @@
 {
- "ai_calls": 122,
+ "ai_calls": 123,
  "alerts": [],
  "blocked": [
   {
@@ -291,6 +291,11 @@
    "conf": 70,
    "reason": "Seizure of fuel linked to international sanctions and embargoes against Cuba",
    "title": "Dominican Republic Seizes 265740 Liters of Diesel Bound for Cuba"
+  },
+  {
+   "conf": 100,
+   "reason": "Naval mines and tanker attacks in a conflict zone",
+   "title": "Two oil tankers catch fire after colliding with naval mines in the Strait of Ormuz"
   }
  ],
  "items": [
@@ -1035,6 +1040,34 @@
    "story": "philippines-boat-rescue-dec-2026",
    "title": "All 22 rescued after tour boat sinks off Palawan in the Philippines",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "history-trivia-list",
+   "title": "The River: Bidding farewell to a tough year for river boats and looking forward to a prosperous 2027",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "highway-accident",
+   "title": "Bengaluru-Mysuru Expressway Crash: 9 Of 11 Family Members Killed As Innova Crashes Into Divider, 2 Children",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "highway-accident",
+   "title": "A13 Traffic: Road Closed Near Ferry Lane After Car Fire",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "coast-guard-missing-person-search",
+   "title": "Deputies: Missing Va. teen may have caught a ride to Maryland on Christmas",
+   "us": true
   }
  ],
  "morning_sent": true,
