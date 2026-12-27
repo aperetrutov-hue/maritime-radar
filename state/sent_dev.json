@@ -7433,5 +7433,36 @@
    "plant"
   ],
   "what": "A gas leak has been identified as the cause of an explosion at the 3M plant in Pulaski County, Arkansas."
+ },
+ {
+  "alts": [],
+  "at": "2026-12-27T12:15:40+00:00",
+  "id": [
+   "peru",
+   "perus",
+   "puno"
+  ],
+  "key": "peru-puno-landslide-disaster",
+  "kind": "event",
+  "niche": "DISASTER",
+  "src": "first",
+  "tid": [
+   "peru",
+   "puno"
+  ],
+  "tk": [
+   "10000",
+   "64",
+   "climbed",
+   "death",
+   "isolated",
+   "landslide",
+   "massive",
+   "region",
+   "remain",
+   "southern",
+   "toll"
+  ],
+  "what": "The death toll from a massive landslide in Peru's southern Puno region climbed to 64 as over 10,000 remain isolated."
  }
 ]

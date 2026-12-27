@@ -1,10 +1,10 @@
-# News board — Sun 27 Dec 13:46 Vilnius
+# News board — Sun 27 Dec 14:15 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## VIRAL
 - **88** 🇺🇸 🎥 **American Dream mall evacuation** — Thousands were evacuated from the American Dream mall in New Jersey following a major police response.
-  - Angle: Mass Evacuation at American Dream Mall: What We Know · Show: police response · Next: Official police statement on cause
+  - Angle: Active Situation at American Dream Mall: Thousands Evacuated · Show: mall evacuation video · Next: police statement
   - 0 outlets · first report 9 h ago · YT best: FOX 5 New York 274K in 5.7h · [news](https://youtu.be/nngAfEwL_0o)
 - **72** 🇺🇸 🎥 **Philadelphia sinkhole** — A large sinkhole in Northeast Philadelphia has swallowed two cars and damaged the driveway of a local home.
   - Angle: Sinkhole swallows two cars in Northeast Philly · Show: sinkhole footage
