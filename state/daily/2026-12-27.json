@@ -1,5 +1,5 @@
 {
- "ai_calls": 170,
+ "ai_calls": 171,
  "alerts": [],
  "blocked": [
   {
@@ -351,6 +351,16 @@
    "conf": 70,
    "reason": "Naval movements in a sensitive geopolitical zone near Cuba.",
    "title": "US warship spotted just 12 kilometres off Cuba"
+  },
+  {
+   "conf": 100,
+   "reason": "US military buildup and potential conflict with Cuba",
+   "title": "US flexes military muscle as Trump weighs potential Cuba attack"
+  },
+  {
+   "conf": 95,
+   "reason": "Seizure of fuel linked to potential military blockade or sanctions against Cuba",
+   "title": "Thousands of gallons of diesel to Cuba seized - as US builds up forces amid possible military action"
   }
  ],
  "items": [
@@ -1430,6 +1440,27 @@
    "score": 60,
    "story": "hms-glasgow-fire-flooding",
    "title": "Investigation launched after HMS Glasgow warship began taking on water on the River Clyde",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "local-crime-tacoma",
+   "title": "Investigation underway after car slams into Thornhill jewelry store",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "deep-sea-biology-report",
+   "title": "At cold seeps in Pacific trenches, tube worms and mussels live crammed together at up to 5,000 per square meter",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "jindo-tanker-collision",
+   "title": "Has Oil From Jindo Ship Collision Reached Jeju? Pollution Patches 30 Km From Jeju Port",
    "us": false
   }
  ],
