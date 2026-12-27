@@ -1,5 +1,5 @@
 {
- "ai_calls": 236,
+ "ai_calls": 237,
  "alerts": [],
  "blocked": [
   {
@@ -1903,6 +1903,27 @@
    "score": 55,
    "story": "local-fire-accident",
    "title": "Boat fire in Poulsbo leaves one man in the hospital",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "baltic-express-vladivostok",
+   "title": "The Baltic Express Makes for Safety in Vladivostok",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "local-fire-accident",
+   "title": "UPDATE: Tanker fire near Galleria Mall extinguished",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "cruise-passenger-billing-glitch",
+   "title": "NCL Guest Goes to Pay Cruise Balance and Sees More Than $2M Due",
    "us": true
   }
  ],
