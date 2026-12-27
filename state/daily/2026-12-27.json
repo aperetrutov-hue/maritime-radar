@@ -1,5 +1,5 @@
 {
- "ai_calls": 177,
+ "ai_calls": 178,
  "alerts": [],
  "blocked": [
   {
@@ -1507,6 +1507,27 @@
    "score": 10,
    "story": "local-fire-accident",
    "title": "Revelstoke search and rescue responds to 3 incidents in 48 hours, including snowmobile fire",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "toronto-ferry-terminal-incident",
+   "title": "Search to resume in Lake Ontario after possible overboard call from Toronto ferry",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "local-fire-accident",
+   "title": "Fire Breaks Out at Shoe Shop in Srinagar’s City Mall, Six Fire Tenders Rushed",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "bayesian-superyacht",
+   "title": "Divers searching sunken yacht for UK tycoon’s daughter find body",
    "us": false
   }
  ],
