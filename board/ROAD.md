@@ -1,17 +1,17 @@
-# News board — Sun 27 Dec 08:53 Vilnius
+# News board — Sun 27 Dec 09:23 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## ROAD
 - **84** 🇺🇸 🎥 📨 sent **PCH Malibu landslide** — A massive landslide has forced the indefinite closure of the Pacific Coast Highway near the Los Angeles-Ventura county line.
   - Angle: Pacific Coast Highway Closed Indefinitely After Massive Malibu Landslide · Show: landslide footage · Next: reopening announcement
-  - 34 outlets · first report 40 h ago · YT best: CBS LA 280K in 19.9h · [news](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPZHZkQ3VyWmhiQk5ZZUFyYWhHZ1ZQZTlxMUNqc2FRd1paZ0VSZFkxTFFxaW9aemx1eXNFX1VTNVNrc3E5bzdiM1FNaGwyYUpVMDdBWm1La3NVMVl6eTVMNWk5MG80TWdWd2dSeVFIQzVfQ1ZyT1d2djhKLTJwOGZxdnFYTTJpUVYyaDA0eGlmRzZIeG92WGlvcDR4LVBVWm8tV2ZlWUtDUUg4aFZCOXNTZnQwSlVCcERJTkpqQ3huOVVldzdTT2R5T3d6RFZreUZZdHdvTzlnNmRmUVJNbVVOWnNrQ056eXlrQkE?oc=5)
+  - 34 outlets · first report 41 h ago · YT best: CBS LA 280K in 19.9h · [news](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPZHZkQ3VyWmhiQk5ZZUFyYWhHZ1ZQZTlxMUNqc2FRd1paZ0VSZFkxTFFxaW9aemx1eXNFX1VTNVNrc3E5bzdiM1FNaGwyYUpVMDdBWm1La3NVMVl6eTVMNWk5MG80TWdWd2dSeVFIQzVfQ1ZyT1d2djhKLTJwOGZxdnFYTTJpUVYyaDA0eGlmRzZIeG92WGlvcDR4LVBVWm8tV2ZlWUtDUUg4aFZCOXNTZnQwSlVCcERJTkpqQ3huOVVldzdTT2R5T3d6RFZreUZZdHdvTzlnNmRmUVJNbVVOWnNrQ056eXlrQkE?oc=5)
 - **70** 🎥 **China tunnel fire** — A road tunnel fire in China's Fujian Province killed 26 people and injured 10 others.
   - Angle: 26 dead in highway tunnel fire in China · Show: tunnel fire aftermath · Next: Official investigation report
   - 3 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMikwFBVV95cUxPdF9LU01YTHdPWjJBb2dmNUhuWlk2LVNaNHVqd1FUMDJ4Q3hKYi0wa05waXg2Vk1jWmhQczlBcHZ2OWliM1JnUlhMSTA3SGRFaHVoNVc0clhzckpVUTJ5UktCWklNSGdpWmxzclRfQ0J5V2QyaW90d2lJWE1JNTFib0dRNjczNnNHMTR4Y0k4Vi1kbnc?oc=5)
 - **68** 🇺🇸 🎥 **Malibu PCH landslide** — A massive landslide prompted an emergency closure of the Pacific Coast Highway near Malibu on Christmas Day.
   - Angle: Massive Landslide Shuts Down Pacific Coast Highway Near Malibu · Show: blocked highway aerials · Next: highway reopening assessment
-  - 34 outlets · first report 40 h ago · [news](https://news.google.com/rss/articles/CBMiZkFVX3lxTE16aUtKZGFHUDFjR1FKUzhHTGFJdHBlZll0azdpb0I5UVJnY3ptc0owU3l0aW1zNEZKcEZHU2FXR1NtbzgtMV9MNGJLUjVmWHB5eWhQUW0weXBTdWpQNl94LTBBeXJQQdIBa0FVX3lxTE1Rbll1ekRUNU8zSE5PTlNBcFNocXVMd0dBcFhkb01VZFQzY0F6dnNTby1oRktZNVNkam8wc0V2a1BNOERId0ZCbFNGdkhvNUtPNlpiTnpSZ0M3TEh2UVhWRHNDV2lWeklneW9z?oc=5)
+  - 34 outlets · first report 41 h ago · [news](https://news.google.com/rss/articles/CBMiZkFVX3lxTE16aUtKZGFHUDFjR1FKUzhHTGFJdHBlZll0azdpb0I5UVJnY3ptc0owU3l0aW1zNEZKcEZHU2FXR1NtbzgtMV9MNGJLUjVmWHB5eWhQUW0weXBTdWpQNl94LTBBeXJQQdIBa0FVX3lxTE1Rbll1ekRUNU8zSE5PTlNBcFNocXVMd0dBcFhkb01VZFQzY0F6dnNTby1oRktZNVNkam8wc0V2a1BNOERId0ZCbFNGdkhvNUtPNlpiTnpSZ0M3TEh2UVhWRHNDV2lWeklneW9z?oc=5)
 - **64** 📹 **China tunnel fire** — A highway tunnel fire in China's Fujian Province has left 26 people dead and 10 injured.
   - Angle: 26 Dead in China Highway Tunnel Fire · Show: tunnel aftermath
   - 3 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMikwFBVV95cUxPdF9LU01YTHdPWjJBb2dmNUhuWlk2LVNaNHVqd1FUMDJ4Q3hKYi0wa05waXg2Vk1jWmhQczlBcHZ2OWliM1JnUlhMSTA3SGRFaHVoNVc0clhzckpVUTJ5UktCWklNSGdpWmxzclRfQ0J5V2QyaW90d2lJWE1JNTFib0dRNjczNnNHMTR4Y0k4Vi1kbnc?oc=5)
@@ -23,13 +23,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 3 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMikwFBVV95cUxPdF9LU01YTHdPWjJBb2dmNUhuWlk2LVNaNHVqd1FUMDJ4Q3hKYi0wa05waXg2Vk1jWmhQczlBcHZ2OWliM1JnUlhMSTA3SGRFaHVoNVc0clhzckpVUTJ5UktCWklNSGdpWmxzclRfQ0J5V2QyaW90d2lJWE1JNTFib0dRNjczNnNHMTR4Y0k4Vi1kbnc?oc=5)
 - **60** 🇺🇸 📹 **Dan Ryan Expressway crash** — One person was killed in a multi-vehicle crash on the Dan Ryan Expressway in Chicago.
   - Angle: Fatal multi-vehicle crash shuts down Dan Ryan Expressway · Show: crash scene footage
-  - 5 outlets · first report 16 h ago · YT best: ABC7 Chicago 21K in 11.1h · [news](https://news.google.com/rss/articles/CBMikgFBVV95cUxQVUZjVHVKMmpYVnlTMnZDTThQSW1LSVJodDg4SVUtSXdxNkxSMG5veXBMQzNmQjlqaEtZTnM2RDRKTDJ4UzdPUGhHSmYtX2ZQbnE3aW5kaHpObkpDUk9pcUU2d2xMbDRtWkZub3FyWExSczRCWW1PZE83bVlEa0E2eW9xQ3dCTFdBTHREN2FDdnptQQ?oc=5)
-- **60** 🇺🇸 📹 **DeKalb County serious car crash child airlifted** — A child was airlifted and two adults injured following a serious crash in DeKalb County.
-  - Angle: Child Airlifted and Two Adults Hurt After Serious Crash in DeKalb County · Show: accident scene emergency vehicles · Next: Condition update on victims
-  - 3 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMirgFBVV95cUxNUG56bzNGV0ZIR0VXRk11OW1CbU9OMHctWE9hdkJtYXd1OVgtXzQ3aFVOR1ZMbWJlLXIzOWVjRjFIczcycjVLMWV3Zy1veXRveVpZTkFaOWxCeE1XQndwYVdZZU9MaWNIeVBoZXJleGw4OHkxQW90TzEzVFBLVGFoc2VVaHMwVk9mSlFITzdWOWM5Q0JYOXZ0OVdScnBVaS1zdURmdlBaYnR5SXJxc2c?oc=5)
-- **60** 🇺🇸 📹 **DeKalb County crash child airlifted** — A serious vehicle crash in DeKalb County resulted in a child being airlifted and two adults injured.
-  - Angle: Child Airlifted, 2 Adults Hurt After Serious Crash in DeKalb County · Show: Crash scene and emergency response · Next: Condition update on victims
-  - 3 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMirgFBVV95cUxNUG56bzNGV0ZIR0VXRk11OW1CbU9OMHctWE9hdkJtYXd1OVgtXzQ3aFVOR1ZMbWJlLXIzOWVjRjFIczcycjVLMWV3Zy1veXRveVpZTkFaOWxCeE1XQndwYVdZZU9MaWNIeVBoZXJleGw4OHkxQW90TzEzVFBLVGFoc2VVaHMwVk9mSlFITzdWOWM5Q0JYOXZ0OVdScnBVaS1zdURmdlBaYnR5SXJxc2c?oc=5)
+  - 5 outlets · first report 17 h ago · YT best: ABC7 Chicago 21K in 11.1h · [news](https://news.google.com/rss/articles/CBMikgFBVV95cUxQVUZjVHVKMmpYVnlTMnZDTThQSW1LSVJodDg4SVUtSXdxNkxSMG5veXBMQzNmQjlqaEtZTnM2RDRKTDJ4UzdPUGhHSmYtX2ZQbnE3aW5kaHpObkpDUk9pcUU2d2xMbDRtWkZub3FyWExSczRCWW1PZE83bVlEa0E2eW9xQ3dCTFdBTHREN2FDdnptQQ?oc=5)
 - **57** 🇺🇸 **Ford Bronco carbon monoxide recall** — Ford is facing lawsuits over carbon monoxide deaths linked to a recall of 704,000 Bronco Sport and Escape SUVs.
   - Angle: Ford sued over Bronco Sport carbon monoxide deaths after recall · Show: car photos · Next: court hearing
   - 14 outlets · first report 35 h ago · [news](https://news.google.com/rss/articles/CBMickFVX3lxTE96OHFUQkFFV3g5N1FHM0htS3hIeE5kaVFQSUc3RWNOVzFEN0oxVXdFVmRWSndfNWJib2pEdlBIQzhzZ2VsUHRXTEs2eGJWdXAzVXhrZjN3Rl91OE9Wdk9OUzJXZXZYWlBFUVRFMGRabkVoZw?oc=5)
@@ -39,15 +33,15 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **57** 🇺🇸 **SUV safety recalls** — Ford is facing lawsuits over carbon monoxide leaks in Bronco Sport SUVs, while Nissan has recalled 50,000 vehicles for blank screens.
   - Angle: Ford and Nissan issue major SUV recalls · Show: photos
   - 14 outlets · first report 33 h ago · [news](https://news.google.com/rss/articles/CBMieEFVX3lxTE5WQjZUMFJlbW5BMTJxbUQ0OFFhd2pySVNsYWNhdTBfSXY0R2huN01JRWExSi1fdlR5blJycS03d2o2QVpnSGszWWZRcmRPRVpyVjNPcDVhblA5QzZFVnBOTGEwdllTZTZkUGlZcUdhVngyMjJCcFVDMw?oc=5)
-- **54** 🇺🇸 📹 **DeKalb County crash** — A child was airlifted and two adults injured following a serious car crash in DeKalb County.
-  - Angle: Child Airlifted, 2 Adults Hurt After Serious Crash in DeKalb County · Show: crash scene · Next: hospital condition update
-  - 3 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMirgFBVV95cUxNUG56bzNGV0ZIR0VXRk11OW1CbU9OMHctWE9hdkJtYXd1OVgtXzQ3aFVOR1ZMbWJlLXIzOWVjRjFIczcycjVLMWV3Zy1veXRveVpZTkFaOWxCeE1XQndwYVdZZU9MaWNIeVBoZXJleGw4OHkxQW90TzEzVFBLVGFoc2VVaHMwVk9mSlFITzdWOWM5Q0JYOXZ0OVdScnBVaS1zdURmdlBaYnR5SXJxc2c?oc=5)
-- **54** 🇺🇸 📹 **DeKalb County crash** — A serious crash in DeKalb County left a child airlifted and two adults injured.
-  - Angle: Child airlifted, 2 adults hurt in DeKalb County crash · Show: crash scene aftermath · Next: Condition updates
-  - 3 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMirgFBVV95cUxNUG56bzNGV0ZIR0VXRk11OW1CbU9OMHctWE9hdkJtYXd1OVgtXzQ3aFVOR1ZMbWJlLXIzOWVjRjFIczcycjVLMWV3Zy1veXRveVpZTkFaOWxCeE1XQndwYVdZZU9MaWNIeVBoZXJleGw4OHkxQW90TzEzVFBLVGFoc2VVaHMwVk9mSlFITzdWOWM5Q0JYOXZ0OVdScnBVaS1zdURmdlBaYnR5SXJxc2c?oc=5)
+- **56** 🇺🇸 📹 **DeKalb County serious car crash child airlifted** — A child was airlifted and two adults injured following a serious crash in DeKalb County.
+  - Angle: Child Airlifted and Two Adults Hurt After Serious Crash in DeKalb County · Show: accident scene emergency vehicles · Next: Condition update on victims
+  - 3 outlets · first report 30 h ago · [news](https://news.google.com/rss/articles/CBMirgFBVV95cUxNUG56bzNGV0ZIR0VXRk11OW1CbU9OMHctWE9hdkJtYXd1OVgtXzQ3aFVOR1ZMbWJlLXIzOWVjRjFIczcycjVLMWV3Zy1veXRveVpZTkFaOWxCeE1XQndwYVdZZU9MaWNIeVBoZXJleGw4OHkxQW90TzEzVFBLVGFoc2VVaHMwVk9mSlFITzdWOWM5Q0JYOXZ0OVdScnBVaS1zdURmdlBaYnR5SXJxc2c?oc=5)
+- **56** 🇺🇸 📹 **DeKalb County crash child airlifted** — A serious vehicle crash in DeKalb County resulted in a child being airlifted and two adults injured.
+  - Angle: Child Airlifted, 2 Adults Hurt After Serious Crash in DeKalb County · Show: Crash scene and emergency response · Next: Condition update on victims
+  - 3 outlets · first report 30 h ago · [news](https://news.google.com/rss/articles/CBMirgFBVV95cUxNUG56bzNGV0ZIR0VXRk11OW1CbU9OMHctWE9hdkJtYXd1OVgtXzQ3aFVOR1ZMbWJlLXIzOWVjRjFIczcycjVLMWV3Zy1veXRveVpZTkFaOWxCeE1XQndwYVdZZU9MaWNIeVBoZXJleGw4OHkxQW90TzEzVFBLVGFoc2VVaHMwVk9mSlFITzdWOWM5Q0JYOXZ0OVdScnBVaS1zdURmdlBaYnR5SXJxc2c?oc=5)
 - **54** 🇺🇸 📹 **Prince George's County crash** — One person is dead and three others are injured following a multi-vehicle crash in Prince George's County.
   - Angle: 1 dead, 3 injured in Prince George's County multi-vehicle crash · Show: crash scene
-  - 5 outlets · first report 17 h ago · [news](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeTd3Nkg2WDh6cFJ6WmlHR3huTG02S3FkY3NRbGVjRjN0WGRIS01KZWxTekgwNG5Ucm0ydjNNbXlhcXNNYmVvSHhsVnZzczdvUloxLTNyTjE3WFEzSVhMdkpoMEgwV3p1M2ZXYXFvcVdMLXkxMkVRS3ZKQmU4NHBBeV9kN0N0NWRQU1ZhQWR3Rlg4Qzg2blQ0ZE84OWJnVkdtZ2l4SnJVUHRVQQ?oc=5)
+  - 5 outlets · first report 18 h ago · [news](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeTd3Nkg2WDh6cFJ6WmlHR3huTG02S3FkY3NRbGVjRjN0WGRIS01KZWxTekgwNG5Ucm0ydjNNbXlhcXNNYmVvSHhsVnZzczdvUloxLTNyTjE3WFEzSVhMdkpoMEgwV3p1M2ZXYXFvcVdMLXkxMkVRS3ZKQmU4NHBBeV9kN0N0NWRQU1ZhQWR3Rlg4Qzg2blQ0ZE84OWJnVkdtZ2l4SnJVUHRVQQ?oc=5)
 - **53** 🇺🇸 **Tesla Autopilot fatal truck crash lawsuit** — Tesla faces a new lawsuit over an alleged Autopilot system failure that resulted in a fatal crash involving a truck in Illinois.
   - Angle: Tesla faces federal lawsuit over alleged Autopilot failure in fatal Illinois truck crash · Show: Tesla vehicle on highway · Next: Court hearing date
   - 3 outlets · first report 47 h ago · [news](https://news.google.com/rss/articles/CBMiakFVX3lxTE5NUFlTUXgzRmZIV25xYkg0OHRSYW45ZHdGZVh4WU8zdE1LczNPR09VM0pCUEY5Rml4Tld2UVZvTnBMNXY1dkNXaDJjMlVSY1R3a3NtV3BVVnIwenFVZ2IxNUg4VXVrdVVETXfSAW9BVV95cUxOclU2T0dUMDFsN2dIUW01UUxHWnJNcElGbXVONU5qVWxYM2lOdTB1M3JVSXhXN3daV1hCRnlYR2JKdV81bGY0aVhLdDVqTzltRzVrbXRKdGRMQ3lNanRGLXVIazNNdjRWeUM4dk00ajQ?oc=5)
@@ -60,6 +54,12 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **51** 🎥 **Mumbai-Pune Expressway crash** — A woman was killed and 14 others injured after two sleeper buses crashed in the Mumbai-Pune Expressway tunnel.
   - Angle: Deadly bus crash in Mumbai-Pune Expressway tunnel · Show: crash scene video
   - 5 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQaXhfalZkY2RpLVo2MmFqWEI0NkhJZm9OTFVUYTN6ZzJwSS1DbjBfSURZUG1jU0pZSGNacEZHUDBiX0daSEZPTGt1UEZtbUxqelhNU2VGZjM0UWRrdGxMckNRS3lVb1dQN21JaUhEZGZ3dFVkMEU3ZGg2STZ4UDVVdVo5bDFTQ1B1aWZTb1dZR20wZzBOc1BVZnlHUjFnOVVfaWRRYjFoLTFQQQ?oc=5)
+- **50** 🇺🇸 📹 **DeKalb County crash** — A child was airlifted and two adults injured following a serious car crash in DeKalb County.
+  - Angle: Child Airlifted, 2 Adults Hurt After Serious Crash in DeKalb County · Show: crash scene · Next: hospital condition update
+  - 3 outlets · first report 30 h ago · [news](https://news.google.com/rss/articles/CBMirgFBVV95cUxNUG56bzNGV0ZIR0VXRk11OW1CbU9OMHctWE9hdkJtYXd1OVgtXzQ3aFVOR1ZMbWJlLXIzOWVjRjFIczcycjVLMWV3Zy1veXRveVpZTkFaOWxCeE1XQndwYVdZZU9MaWNIeVBoZXJleGw4OHkxQW90TzEzVFBLVGFoc2VVaHMwVk9mSlFITzdWOWM5Q0JYOXZ0OVdScnBVaS1zdURmdlBaYnR5SXJxc2c?oc=5)
+- **50** 🇺🇸 📹 **DeKalb County crash** — A serious crash in DeKalb County left a child airlifted and two adults injured.
+  - Angle: Child airlifted, 2 adults hurt in DeKalb County crash · Show: crash scene aftermath · Next: Condition updates
+  - 3 outlets · first report 30 h ago · [news](https://news.google.com/rss/articles/CBMirgFBVV95cUxNUG56bzNGV0ZIR0VXRk11OW1CbU9OMHctWE9hdkJtYXd1OVgtXzQ3aFVOR1ZMbWJlLXIzOWVjRjFIczcycjVLMWV3Zy1veXRveVpZTkFaOWxCeE1XQndwYVdZZU9MaWNIeVBoZXJleGw4OHkxQW90TzEzVFBLVGFoc2VVaHMwVk9mSlFITzdWOWM5Q0JYOXZ0OVdScnBVaS1zdURmdlBaYnR5SXJxc2c?oc=5)
 - **45** 🎥 **Delhi bus crash** — A bus went out of control near Delhi's Lotus Temple, injuring four people.
   - Angle: Bus rams into crowd near Delhi's Lotus Temple · Show: CCTV of crash
   - 16 outlets · first report 22 h ago · [news](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQa09pbWtWN19XODgzTW5NaS1zRndMM0xDUlA3QkVtOV9kckZOU3owbVpvU3R4MFExcFJUczJPaVl6b2c4TVFTcjhlTHpkQUdZVTk3a056RTdRcllsSml1eGZLdnR3UGx3UWdObHVrN2tuYWhlNWFGdU9XdWpKbVplUXgtOVV2ZnNlOThTQlhIU2NJU2VKb3RnRDRsaHdWQXYwd3I4ZnlTd1lnY2oyN2hCZzc4TGdLX29YelVRZ0lxRzfSAccBQVVfeXFMT1FpSFZZYS1Da2g3MHBCT0t6X3hPcENQSWRyODlsX2ZoQzZzRzN3WFpkYTFJdVZuQ2FjcktJT2M1MWI2SktZTDdwOHdDd0g1Q1VVbnhBeWJGRk54LUo5YmYxOVc2eTBJQmlqWWxnVnBqc2dmNEpoT0QxUmV6UGZ2YVBQUVlUS3o4V1JCRDIxVHpWMFo2Q2Nia21rNl9fZEJsZy1HdDVza2R0dkw0RGo0NXJWaHpVeGdxd3NBWC1SbDBTZGNkZ3ZJSQ?oc=5)
@@ -69,12 +69,12 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **45** 🎥 **Thika Road bus crash** — A Super Metro bus was set ablaze by an angry crowd after a fatal crash involving a boda boda rider on Thika Road.
   - Angle: Super Metro Bus Torched by Crowd After Fatal Crash · Show: bus fire footage
   - 3 outlets · first report 17 h ago · [news](https://news.google.com/rss/articles/CBMirwFBVV95cUxOMXYwa0lUczlSVG9EckZfZTQ4amNjZGFkSnY3NWUyM2wwb2NrTFc5bjltNnZsVnhnS1poT2QtNmcyV1RZcHJHTTJTem4wN2cyNUpybU1IMF84WXB3dzExbEZOa1cxMDhHNkUyQ3Y4QjNjMmpqWFN4dTR1QmtvTVdZTWNSVXRFX0RjWkQ1WEhnOVYwOWRMSElfYW55alljclBzdjNpSEM1TEdiOHNVTHl3?oc=5)
-- **45** 🎥 **Thika Road bus fire** — A Super Metro bus was set ablaze by a crowd after it was involved in a fatal crash with a boda boda rider on Thika Road.
-  - Angle: Super Metro bus torched after fatal crash on Thika Road · Show: burning bus
+- **45** 🎥 **Thika Road bus fire** — A Super Metro bus was set ablaze by a crowd along Thika Road after it was involved in a fatal crash with a motorcycle rider.
+  - Angle: Super Metro bus torched after fatal crash in Kenya · Show: burning bus footage
   - 3 outlets · first report 17 h ago · [news](https://news.google.com/rss/articles/CBMirwFBVV95cUxOMXYwa0lUczlSVG9EckZfZTQ4amNjZGFkSnY3NWUyM2wwb2NrTFc5bjltNnZsVnhnS1poT2QtNmcyV1RZcHJHTTJTem4wN2cyNUpybU1IMF84WXB3dzExbEZOa1cxMDhHNkUyQ3Y4QjNjMmpqWFN4dTR1QmtvTVdZTWNSVXRFX0RjWkQ1WEhnOVYwOWRMSElfYW55alljclBzdjNpSEM1TEdiOHNVTHl3?oc=5)
 - **41** **Alpine A390 recall** — Renault has issued a warning to Alpine A390 owners to stop driving their vehicles due to a rear inverter fire risk.
   - Angle: Alpine A390 owners warned to stop driving over fire risk · Show: car photos
-  - 3 outlets · first report 20 h ago · [news](https://news.google.com/rss/articles/CBMikwFBVV95cUxNcTk5MUkyOGdfbEF5RThMcW9vVjdldmdBN01RQW9nTjA0ZEtMMzhoVFBZMnV0VnFua05ra2MwcEsxRzc2c2NxcEszQm40Wk5JdFBhckFMdC1CYXgwdlkzZFRDM2hVYzkwZnpqelA2Q1FFQW4xZDhfVUUtYmtIQ3ZfRWlQdjBDVVJCRkVNdWREM2Fzbjg?oc=5)
+  - 3 outlets · first report 21 h ago · [news](https://news.google.com/rss/articles/CBMikwFBVV95cUxNcTk5MUkyOGdfbEF5RThMcW9vVjdldmdBN01RQW9nTjA0ZEtMMzhoVFBZMnV0VnFua05ra2MwcEsxRzc2c2NxcEszQm40Wk5JdFBhckFMdC1CYXgwdlkzZFRDM2hVYzkwZnpqelA2Q1FFQW4xZDhfVUUtYmtIQ3ZfRWlQdjBDVVJCRkVNdWREM2Fzbjg?oc=5)
 - **41** **Alpine A390 fire recall** — Renault has recalled nearly 1,800 Alpine A390 vehicles due to a rear inverter fire risk.
   - Angle: Alpine A390 recall: Stop driving due to fire risk · Show: car photos
-  - 4 outlets · first report 20 h ago · [news](https://news.google.com/rss/articles/CBMikwFBVV95cUxNcTk5MUkyOGdfbEF5RThMcW9vVjdldmdBN01RQW9nTjA0ZEtMMzhoVFBZMnV0VnFua05ra2MwcEsxRzc2c2NxcEszQm40Wk5JdFBhckFMdC1CYXgwdlkzZFRDM2hVYzkwZnpqelA2Q1FFQW4xZDhfVUUtYmtIQ3ZfRWlQdjBDVVJCRkVNdWREM2Fzbjg?oc=5)
+  - 4 outlets · first report 21 h ago · [news](https://news.google.com/rss/articles/CBMikwFBVV95cUxNcTk5MUkyOGdfbEF5RThMcW9vVjdldmdBN01RQW9nTjA0ZEtMMzhoVFBZMnV0VnFua05ra2MwcEsxRzc2c2NxcEszQm40Wk5JdFBhckFMdC1CYXgwdlkzZFRDM2hVYzkwZnpqelA2Q1FFQW4xZDhfVUUtYmtIQ3ZfRWlQdjBDVVJCRkVNdWREM2Fzbjg?oc=5)

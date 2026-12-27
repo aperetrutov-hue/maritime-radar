@@ -1,5 +1,5 @@
 {
- "ai_calls": 98,
+ "ai_calls": 102,
  "alerts": [],
  "blocked": [
   {
@@ -256,6 +256,11 @@
    "conf": 70,
    "reason": "Deployment of a US Navy floating base near a geopolitical hotspot.",
    "title": "USS Hershel \"Woody\" Williams: The US Navy's Floating Base Spotted Near Cuba and Its Potential Mission"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Iran wants missiles and drones rolling out 24/7 as Pezeshkian presents 2027 budget"
   }
  ],
  "items": [

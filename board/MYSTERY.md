@@ -1,4 +1,4 @@
-# News board — Sun 27 Dec 08:53 Vilnius
+# News board — Sun 27 Dec 09:23 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -30,9 +30,9 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **66** 🎥 **Yellow Sea UFO anomaly** — The U.S. Department of Defense released infrared footage of a hexagonal star-shaped object moving at 772 km/h over the Yellow Sea.
   - Angle: Pentagon releases infrared footage of star-shaped UFO over Yellow Sea · Show: infrared UAP footage
   - 5 outlets · first report 33 h ago · [news](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5XRVoteFZSZkc2YnJmTWJiNklnUXVqWEQ0MmFDSFNFalJhUUhjb2g0TU90UjI0RzJjcGs2MjNKeVpvQURwOElUcXdSSFI4bjEzQ19CeWdUMG9TX2JfUy1YRk1uTm1Zdw?oc=5)
-- **66** 🇺🇸 🎥 **Yellow Sea UAP mystery** — The U.S. Department of Defense has released footage of a hexagonal star-shaped anomaly spotted over the Yellow Sea.
+- **62** 🇺🇸 🎥 **Yellow Sea UAP mystery** — The U.S. Department of Defense has released footage of a hexagonal star-shaped anomaly spotted over the Yellow Sea.
   - Angle: Pentagon releases video of star-shaped UAP over Yellow Sea · Show: UAP footage
-  - 5 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5XRVoteFZSZkc2YnJmTWJiNklnUXVqWEQ0MmFDSFNFalJhUUhjb2g0TU90UjI0RzJjcGs2MjNKeVpvQURwOElUcXdSSFI4bjEzQ19CeWdUMG9TX2JfUy1YRk1uTm1Zdw?oc=5)
+  - 5 outlets · first report 30 h ago · [news](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5XRVoteFZSZkc2YnJmTWJiNklnUXVqWEQ0MmFDSFNFalJhUUhjb2g0TU90UjI0RzJjcGs2MjNKeVpvQURwOElUcXdSSFI4bjEzQ19CeWdUMG9TX2JfUy1YRk1uTm1Zdw?oc=5)
 - **60** 🎥 **Yellow Sea UFO sighting** — The U.S. Department of Defense has released video of a hexagonal star-shaped anomaly spotted over the Yellow Sea.
   - Angle: Pentagon releases footage of 'star-shaped' UFO over Yellow Sea · Show: UFO footage
   - 5 outlets · first report 33 h ago · [news](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5XRVoteFZSZkc2YnJmTWJiNklnUXVqWEQ0MmFDSFNFalJhUUhjb2g0TU90UjI0RzJjcGs2MjNKeVpvQURwOElUcXdSSFI4bjEzQ19CeWdUMG9TX2JfUy1YRk1uTm1Zdw?oc=5)

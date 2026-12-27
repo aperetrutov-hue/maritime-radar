@@ -2297,7 +2297,7 @@
   "next": "landfall",
   "next_date": "2026-12-28",
   "niche": "WEATHER",
-  "one_line": "A powerful bomb cyclone is forecast to impact over 60 million people with heavy rain and snow.",
+  "one_line": "A powerful bomb cyclone is threatening over 60 million people in the US with heavy rain and snow.",
   "topic": "Bomb cyclone nor'easter",
   "waves": []
  },
@@ -2913,7 +2913,7 @@
   "next": "storm dissipation",
   "next_date": "2026-12-29",
   "niche": "WEATHER",
-  "one_line": "Heavy rain and snow from an atmospheric river are causing flooding across Northern California and the Pacific Northwest.",
+  "one_line": "Heavy rain and snow are hitting Northern California and the Pacific Northwest, causing flood risks.",
   "topic": "California atmospheric river",
   "waves": []
  },
@@ -7247,7 +7247,7 @@
   "next": "damage assessment report",
   "next_date": "2026-12-30",
   "niche": "ENG",
-  "one_line": "A dam failure in Georgia on Christmas Eve has forced evacuations in three areas.",
+  "one_line": "A dam failure in Georgia on Christmas Eve has triggered emergency evacuations.",
   "topic": "Georgia dam failure",
   "waves": []
  },
@@ -8558,8 +8558,8 @@
   "next": "spacewalk completion",
   "next_date": "2026-12-27",
   "niche": "SPACE",
-  "one_line": "Astronauts are conducting an urgent second spacewalk to replace a failed cooling pump on the International Space Station.",
-  "topic": "ISS cooling pump repair",
+  "one_line": "Astronauts are performing a second spacewalk to replace a failed cooling pump on the International Space Station.",
+  "topic": "ISS cooling system repair",
   "waves": [
    {
     "at": "2026-12-25T18:27:34+00:00",
@@ -9627,7 +9627,7 @@
   "next": "NTSB preliminary report",
   "next_date": "2027-01-27",
   "niche": "ENG",
-  "one_line": "New 3D reconstruction details emerge following the Laredo warehouse collapse.",
+  "one_line": "A 3D reconstruction provides new details on the Laredo warehouse collapse.",
   "topic": "Laredo warehouse collapse",
   "waves": [
    {
@@ -10874,7 +10874,7 @@
   "first": "2026-12-24T20:32:55+00:00",
   "last_check": "2026-12-25T21:52:43+00:00",
   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeFYwLXlOcjQxYVZBR2YtZVBOSjc5bHZ4cmoweklkR3FPWFVQZXNXM0ZKdVEwdUo4Tk92WFhPYXp2NERBNGQzOEhiRUdzT0laNUtPNk1MVFJDbkNpbFJLeXN4MmtybXRUdU5oRVdQSXhhbUNpdU10UGVCNGZhTk5OajZZS2FfZmxROXZOM2kzcnNyUGhpRlV4VTN1ZHN0OEhFZkZuVUhBVF85QQ?oc=5",
-  "next": "reopening timeline",
+  "next": "reopening date announcement",
   "next_date": "2027-01-03",
   "niche": "ROAD",
   "one_line": "A massive landslide has forced the indefinite closure of the Pacific Coast Highway near Malibu.",
@@ -11250,7 +11250,7 @@
  "midwest-winter-storm-december-2026": {
   "added": "2026-12-24T01:18:12+00:00",
   "first": "2026-12-22T15:36:12+00:00",
-  "last_check": "2026-12-25T14:33:17+00:00",
+  "last_check": "2026-12-27T07:23:12+00:00",
   "link": "https://youtu.be/ewOS-rjWLWQ",
   "next": "storm dissipation",
   "next_date": "2026-12-26",
@@ -11354,7 +11354,7 @@
    "minnesota-i94-blizzard-travel-nightmare"
   ],
   "first": "2026-12-23T23:15:17+00:00",
-  "last_check": "2026-12-25T14:33:17+00:00",
+  "last_check": "2026-12-27T07:23:12+00:00",
   "link": "https://youtu.be/S5sbwh5aht8",
   "niche": "WEATHER",
   "one_line": "A major winter storm dumped 14.7 inches of snow in Iowa and shut down I-94 in Minnesota, causing over 100 crashes.",
@@ -12591,7 +12591,7 @@
    "norad-santa-tracker-live"
   ],
   "first": "2026-12-25T05:51:17+00:00",
-  "last_check": "2026-12-25T14:33:17+00:00",
+  "last_check": "2026-12-27T07:23:12+00:00",
   "link": "https://youtu.be/ZWhuBKUgwO4",
   "niche": "VIRAL",
   "one_line": "NORAD is tracking Santa Claus as he delivers presents across the world on Christmas Day.",
@@ -13470,7 +13470,7 @@
  "our-andrew-mahn-n40812": {
   "added": "2026-12-22T14:37:41+00:00",
   "first": "2026-12-13T00:00:00+00:00",
-  "last_check": "2026-12-27T01:22:08+00:00",
+  "last_check": "2026-12-27T07:23:12+00:00",
   "next": "Official statement from the NTSB or State Department regarding the pilot's status",
   "next_date": "2026-12-27",
   "niche": "FLIGHT",
@@ -14586,10 +14586,10 @@
  "pelita-air-emergency-landing": {
   "added": "2026-12-25T14:33:17+00:00",
   "first": "2026-12-24T11:38:39+00:00",
-  "last_check": "2026-12-25T14:33:17+00:00",
+  "last_check": "2026-12-27T07:23:12+00:00",
   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNQnJUVFJIV3NlZkNXeGZRaldBcGI3M0ozZTFxZklUelZuQktEekRkNWVNWGhERy0wWmtuTENwbXVQVXlsUjEzYl9RQk9XdUx2RTFRVmQ4NzMxdDRhTExxaVdJMmhqUC1xRl9NU1BLaGNTRDNTS25vc25hOEZUN21KTlRNVzliMnl6Wi1fUHU0LS04SUttOGs0anlwMEsyckI4aHJ3ei04ell6bVFZQWhIYzIxVGgyVjB0bHBfY1dld2FSa0FRcDVB?oc=5",
-  "next": "Preliminary investigation report",
-  "next_date": "2027-01-26",
+  "next": "Official safety report from Indonesian aviation authorities",
+  "next_date": "2027-01-15",
   "niche": "FLIGHT",
   "one_line": "A Pelita Air flight made an emergency landing in Surabaya after smoke was reported in the cabin.",
   "topic": "Pelita Air emergency landing",
@@ -14602,6 +14602,15 @@
     "outlets": 8,
     "size": 6,
     "what": "Investigators have identified a lithium battery as the source of the smoke and fire that forced Pelita Air flight IP213 to return to Surabaya."
+   },
+   {
+    "at": "2026-12-27T07:23:12+00:00",
+    "headline": "Watch: Flames Erupt From Overhead Bin On Airbus A320, Forcing Emergency Landing",
+    "kind": "cause",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1oaWNDRklmcmhEcDlmUkpqd21LTFpRaVNCT1NMNHR5enpaM0hoOUxuRGEzSUpidkpXRTRraTBsb1FMMFFYLVU0ck9KWTgyd1FJaHFyYUY4WWd5ZDhjNkJXMUtzYXFSMnlGOXVhMGJn?oc=5",
+    "outlets": 5,
+    "size": 6,
+    "what": "Investigators confirmed that the emergency landing of Pelita Air flight IP213 was caused by a lithium battery device catching fire in the overhead bin."
    }
   ]
  },
@@ -15450,7 +15459,7 @@
    "spacex-starship-florida-launch-prep"
   ],
   "first": "2026-12-14T13:30:00+00:00",
-  "last_check": "2026-12-24T07:10:11+00:00",
+  "last_check": "2026-12-27T07:23:12+00:00",
   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONXUtYlpRWWdLb3ZsVzU5ZDJENkJFdGtIZDdqWjhWWnVEa1lKRXYzVk5iM2xxRG91Rm5yZEtZM01RRlItdTA4NUg5OXI5MXNLWmZBaE4zY2l2Y1lNbGFfRTFpaHRDdXdoNjNDanlIZjZsZjktZXFZck55SXVHaFV0ZDRXYmdvNGJLRWpxYmpxdGU1Zw?oc=5",
   "next": "Starship Florida launch debut",
   "next_date": "2026-12-20",
@@ -17204,7 +17213,7 @@
    "woman-reunites-shih-tzu-puppies-lancaster"
   ],
   "first": "2026-12-21T06:33:54+00:00",
-  "last_check": "2026-12-25T14:33:17+00:00",
+  "last_check": "2026-12-27T07:23:12+00:00",
   "link": "https://youtu.be/GwSVIu7dNr0",
   "niche": "VIRAL",
   "one_line": "A Lancaster woman is reunited with her shih tzu puppies after they were taken by an Instacart shopper.",
@@ -17239,7 +17248,7 @@
  "small-plane-emergency-landing-bucks-county": {
   "added": "2026-12-21T23:27:07+00:00",
   "first": "2026-12-20T23:33:22+00:00",
-  "last_check": "2026-12-25T14:33:17+00:00",
+  "last_check": "2026-12-27T07:23:12+00:00",
   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZ1hpdVM2SURBeklPRFRpRTZOU2g2czlvMWlYZTJLUmxMM1VoVzNaVjBBRk9XeWtCaHg0SHBVU1NPdHZPZHA0cXJHVkhjMi1RZXVOSVI3MFBraG1vRWVwZTVHeXJoZm11bVVxVERtWk0tNjVOemhYZW5Yems4WHc2OWF6QmpJQ25Mdjhn?oc=5",
   "next": "NTSB preliminary report",
   "next_date": "2027-01-22",
@@ -17990,7 +17999,7 @@
  "starship-flight-16-catch": {
   "added": "2026-12-24T01:18:12+00:00",
   "first": "2026-12-22T20:06:12+00:00",
-  "last_check": "2026-12-25T14:33:17+00:00",
+  "last_check": "2026-12-27T07:23:12+00:00",
   "link": "https://youtu.be/baGihisshrI",
   "next": "post-flight analysis",
   "next_date": "2026-12-30",
