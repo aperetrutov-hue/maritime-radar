@@ -1,5 +1,5 @@
 {
- "ai_calls": 130,
+ "ai_calls": 135,
  "alerts": [],
  "blocked": [
   {
@@ -301,6 +301,11 @@
    "conf": 85,
    "reason": "Military mobilization and strategic positioning in a potential conflict zone",
    "title": "Capturing Cuba? Wave of US military aircraft positioned in Florida"
+  },
+  {
+   "conf": 85,
+   "reason": "The seizure is linked to potential military action and geopolitical tensions involving Cuba.",
+   "title": "Thousands of gallons of diesel seized from Cuba amid concern Trump is planning military action"
   }
  ],
  "items": [
@@ -1100,6 +1105,13 @@
    "score": 20,
    "story": "highway-accident",
    "title": "LIVE updates as vehicle 'on fire' on A13 near Rainham with smoke spotted",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "hms-glasgow-fire-flooding",
+   "title": "New under-construction Royal Navy warship floods at shipyard with firefighters called",
    "us": false
   }
  ],

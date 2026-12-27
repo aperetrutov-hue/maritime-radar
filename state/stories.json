@@ -1,38 +1,4 @@
 {
- "7bd6d84b707e": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -64,
-  "first_seen": "2026-12-20T10:11:05+00:00",
-  "headlines": [
-   "Perodua Myvi crashes through Kuantan cemetery fence and ends up on top of grave at 3am, leaving two injured"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-20T10:11:05+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSFJPd2lwc3dmTXpuVGxFOHdaVkpxYk5aNkxvN0hkUklWeUNxTVJQT3RGaFd4cEZJZDBYT2t4MmhfdWdLUExkTDZsbXNOU2xweVpXRXJyY2xhd1hkcmRGYXlIaU1mQXZ3ZmllSkdJOEg1V1AteGNMUVVXTzFKcnBHRGVubldDTnI3dzMwZ0FtUFo4V1FIS0NPYmRWRHduWmtSeTBGZGtGYXEwRk1aSHB3THRFYkE5SDA?oc=5",
-   "published": "2026-12-20T08:47:00+00:00",
-   "title": "Perodua Myvi crashes through Kuantan cemetery fence and ends up on top of grave at 3am, leaving two injured"
-  },
-  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSFJPd2lwc3dmTXpuVGxFOHdaVkpxYk5aNkxvN0hkUklWeUNxTVJQT3RGaFd4cEZJZDBYT2t4MmhfdWdLUExkTDZsbXNOU2xweVpXRXJyY2xhd1hkcmRGYXlIaU1mQXZ3ZmllSkdJOEg1V1AteGNMUVVXTzFKcnBHRGVubldDTnI3dzMwZ0FtUFo4V1FIS0NPYmRWRHduWmtSeTBGZGtGYXEwRk1aSHB3THRFYkE5SDA?oc=5",
-  "names": [],
-  "one_line": "A car crashed through a cemetery fence and landed on top of a grave, leaving two people injured.",
-  "recent": [
-   {
-    "published": "2026-12-20T08:47:00+00:00",
-    "source": "Newswav",
-    "trade": false
-   }
-  ],
-  "score": 0,
-  "sources": [
-   "Newswav"
-  ],
-  "title": "Perodua Myvi crashes through Kuantan cemetery fence and ends up on top of grave at 3am, leaving two injured",
-  "topic": "Car crashes into cemetery",
-  "us": false
- },
  "abandoned-ship-wages": {
   "alerted": null,
   "big_sent": false,
@@ -6671,42 +6637,6 @@
   "topic": "Faroese newbuild engine room fire",
   "us": false
  },
- "ferry-corsten-event": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -64,
-  "first_seen": "2026-12-20T10:11:05+00:00",
-  "headlines": [
-   "Ferry Corsten (21+ Event)"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-20T10:11:05+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbnA2a3JfZWk3amFXZ182YTYtQ0RoTVhUR2xtbWRWczlfU244UGRzc2ZNWmJzbUNFaTVGX24tSG1TX25Ccm1FRmE3U0dKNDNwUWxjYW5oZlEyRUpMUXRLM1NkWUlQeVlLSkdXZDdQLXRCVURyREIxWkx6NUFDS0hsNFd3SWZhTTNYX3Y1NnNfdVM1WEk4NXc?oc=5",
-   "published": "2026-12-20T00:51:56+00:00",
-   "title": "Ferry Corsten (21+ Event)"
-  },
-  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbnA2a3JfZWk3amFXZ182YTYtQ0RoTVhUR2xtbWRWczlfU244UGRzc2ZNWmJzbUNFaTVGX24tSG1TX25Ccm1FRmE3U0dKNDNwUWxjYW5oZlEyRUpMUXRLM1NkWUlQeVlLSkdXZDdQLXRCVURyREIxWkx6NUFDS0hsNFd3SWZhTTNYX3Y1NnNfdVM1WEk4NXc?oc=5",
-  "names": [
-   "Ferry Corsten"
-  ],
-  "one_line": "An event featuring Ferry Corsten is scheduled for adults aged 21 and over.",
-  "recent": [
-   {
-    "published": "2026-12-20T00:51:56+00:00",
-    "source": "The Facts",
-    "trade": false
-   }
-  ],
-  "score": 0,
-  "sources": [
-   "The Facts"
-  ],
-  "title": "Ferry Corsten (21+ Event)",
-  "topic": "Music event announcement",
-  "us": false
- },
  "filipino-fisherman-search": {
   "alerted": null,
   "big_sent": false,
@@ -8414,24 +8344,24 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-27T06:24:19+00:00",
+  "brk_at": "2026-12-27T10:18:47+00:00",
   "brk_score": 85,
   "eff": 85,
   "first_seen": "2026-12-27T00:42:48+00:00",
   "headlines": [
-   "What happened to HMS Glasgow? The new frigate took on water overnight at the Scotstoun shipyard",
    "Firefighters attend shipyard after warship takes on water",
    "HMS Glasgow 'taking in water' as fire crews respond to BAE Systems shipyard",
    "HMS Glasgow taking on water at Scotstoun shipyard as firefighters called in",
    "Fire Crews Called After HMS Glasgow Takes On Water at Shipyard",
-   "HMS Glasgow Taking on Water at Scotstoun Shipyard"
+   "HMS Glasgow Taking on Water at Scotstoun Shipyard",
+   "New under-construction Royal Navy warship floods at shipyard with firefighters called"
   ],
   "hot": "hms-glasgow-fire-flooding",
-  "last_seen": "2026-12-27T06:24:19+00:00",
+  "last_seen": "2026-12-27T10:18:47+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOR0JXWjdDeXlad0lQZ0E2NGNsVXg2cGY3RXVNbzljWTdLTGtFTGx6RFMxckRYWUphLWdwaHNMTHRSWUd5clNXT2xRQmRkSm8tblRnYmZsNzFuQVJpVDZWajZBamxxYTVLd2czTkJaN2wzaGgyblpJN19sOE5EYndTdXgzZmIzMzNFN3g0N1ctTF9XYlZNWkVMTmpNak5kZzF2NUQ5ZnItdXVwTG9N?oc=5",
-   "published": "2026-12-27T00:19:06+00:00",
-   "title": "HMS Glasgow flooding puts a delayed Type 26 frigate programme back in the spotlight"
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQOTRRXzFvNzBQZHdjNHBIb1I1WWlGV05YOE5RMm5tN1lpYnlCU0pKd3NoanlzTFFSNlZpVTZIM29jVzVvVzNNSC1zS3ltQlFMX0U0dHhkcFc4SnFQaTVHeDk5Uzk5RlIwbklpNlJ1eDVzQUhOZEZScnlJRXMtMkpxaE5VcmpQOHY4MHZvXzU4d3ZWbUR5MXdhbFR6aHNPWDFmN1dQa3B6ZVRtRkFIMHJn?oc=5",
+   "published": "2026-12-27T09:49:00+00:00",
+   "title": "New under-construction Royal Navy warship floods at shipyard with firefighters called"
   },
   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5EdEh5UTAya1JXWVdzUExvbTFOcDhjOE45YzRmRG54Ry1hVllhbk5lTFk2NGJtbWRwWWdqWExaOVRoQWl5MWc5dlBFekVjdG1GelFFRUJwMlpHeUE?oc=5",
   "names": [
@@ -8439,11 +8369,6 @@
   ],
   "one_line": "Fire crews were called to the Royal Navy warship HMS Glasgow after reports that the vessel was taking on water while in port.",
   "recent": [
-   {
-    "published": "2026-12-26T18:44:05+00:00",
-    "source": "AOL.com",
-    "trade": false
-   },
    {
     "published": "2026-12-27T00:19:06+00:00",
     "source": "Around Prague",
@@ -8468,6 +8393,11 @@
     "published": "2026-12-27T00:07:00+00:00",
     "source": "UKNIP",
     "trade": false
+   },
+   {
+    "published": "2026-12-27T09:49:00+00:00",
+    "source": "Portsmouth News",
+    "trade": false
    }
   ],
   "score": 85,
@@ -8488,7 +8418,8 @@
    "Romford Recorder",
    "Glasgow Live",
    "UKNIP",
-   "Dosya Haber"
+   "Dosya Haber",
+   "Portsmouth News"
   ],
   "started": "2026-12-22T14:22:17+00:00",
   "title": "Fire crews called after Royal Navy warship HMS Glasgow takes on water",
