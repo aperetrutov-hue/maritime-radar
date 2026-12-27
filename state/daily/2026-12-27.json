@@ -1,5 +1,5 @@
 {
- "ai_calls": 209,
+ "ai_calls": 210,
  "alerts": [],
  "blocked": [
   {
@@ -1767,6 +1767,27 @@
    "story": "highway-accident",
    "title": "Fuel Tanker Catches Fire On N2 Near Galleria Mall, Highway Closed",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "highway-accident",
+   "title": "The Taliban have reported that six people were killed and two others injured after a taxi collided with a Khawar cargo truck on the Herat-Islam Qala highway.\n\nSayed Masoud Hosseini, spokesperson for the Taliban police command in Herat, told Taliban-controlled media on Sunday, December 27, that the accident occurred in the Salehabad area of Kohsan district.\n\nThe victims included one woman, one child and four men. Two other people were injured in the incident.\n\nSee more…\nhttps://f.mtr.cool/ieewu6ist7",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "pune-tanker-collision",
+   "title": "Tanker explodes on the highway near Galleria Mall",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "local-medical-emergency",
+   "title": "Boy rescued from trash chute in DC on Christmas Eve",
+   "us": true
   }
  ],
  "morning_sent": true,
