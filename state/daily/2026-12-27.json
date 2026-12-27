@@ -1,5 +1,5 @@
 {
- "ai_calls": 246,
+ "ai_calls": 250,
  "alerts": [],
  "blocked": [
   {
@@ -471,6 +471,21 @@
    "conf": 70,
    "reason": "FAA special operations near Bahamas",
    "title": "Miami flights rerouted via Bahamas over FAA special operations"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Strait of Hormuz: Why are vessels under attack as commercial traffic remains low?"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Report: Tanker Attacks in Strait of Hormuz Threaten Gulf With ‘Catastrophic’ Oil Spills"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "UK confirms renewed ship attacks in Strait of Hormuz"
   }
  ],
  "items": [
