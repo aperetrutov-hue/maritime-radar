@@ -1,5 +1,5 @@
 {
- "ai_calls": 58,
+ "ai_calls": 63,
  "alerts": [],
  "blocked": [
   {
@@ -156,6 +156,41 @@
    "conf": 85,
    "reason": "US warship presence in a sensitive geopolitical zone near Cuba",
    "title": "US warship spotted off Cuba as fears of military intervention grow | Daily Sabah"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Day 302 | Kataeb Hezbollah claims drone attack on Kuwait, prompting warnings, retaliation fears"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Debris from intercepted missile kills 2 women in Saudi capital as Houthis are blamed"
+  },
+  {
+   "conf": 85,
+   "reason": "Nuclear submarine development in a tense region",
+   "title": "South Korea says it has begun building first nuclear-powered submarine but still needs U.S. uranium"
+  },
+  {
+   "conf": 85,
+   "reason": "Nuclear submarine development in a tense region",
+   "title": "South Korea Advances Nuclear Submarine Plan, Seeks US Fuel Supply"
+  },
+  {
+   "conf": 80,
+   "reason": "Regional naval arms race",
+   "title": "Northeast Asia races to develop nuclear submarines."
+  },
+  {
+   "conf": 90,
+   "reason": "Sanctions enforcement against Cuba",
+   "title": "Dominican Republic Seizes 70,200 Gallons of Diesel Bound for Cuba: 7 outlets compared"
+  },
+  {
+   "conf": 90,
+   "reason": "Sanctions enforcement against Cuba",
+   "title": "MV Grace Diesel Seizure: Dominican Republic Stops Fuel Shipment Bound for Cuba"
   }
  ],
  "items": [
@@ -536,6 +571,83 @@
    "story": "toronto-pedestrian-collision",
    "title": "23-year-old Toronto man charged after allegedly striking pedestrian and fleeing scene",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "highway-accident",
+   "title": "Nissan Driver Ejected and Killed in Hughson Three-Vehicle Crash on Geer Road",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "bakauheni-ferry-grounding",
+   "title": "ASDP Reports Smooth Ferry Traffic from Sumatra to Java During Year-End Holidays",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "shipping-logistics-explainer",
+   "title": "Deepest-draft container vessel berthed at Karachi Port",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "shipping-logistics-explainer",
+   "title": "Karachi port berths its largest-draft vessel in ‘milestone’ for Pakistan maritime sector",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "shipping-logistics-explainer",
+   "title": "Deepest-draft vessel in Karachi Port's history berths at South Asia Pakistan Terminal",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "drug-seizure-vessel",
+   "title": "California Maritime Smuggling: December Cases Outpace Fall Data",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "highway-accident",
+   "title": "Pedestrian Struck On Route 17 In Carlstadt",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "drug-seizure-vessel",
+   "title": "The bananas, bullets and bribery behind half the cocaine in Europe",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "new-bedford-fishing-vessel-fire",
+   "title": "Man found dead after sailboat fire in Winterport",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "local-crime-tacoma",
+   "title": "Three Arrested, Crack Cocaine Seized During Linden Avenue Search",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "coast-guard-missing-person-search",
+   "title": "[UPDATE 12:08 p.m.: False Alarm] Second Water Rescue in About an Hour Underway in Eureka",
+   "us": true
   }
  ],
  "morning_sent": false,

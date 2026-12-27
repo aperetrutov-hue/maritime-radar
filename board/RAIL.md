@@ -1,4 +1,4 @@
-# News board — Sun 27 Dec 05:28 Vilnius
+# News board — Sun 27 Dec 05:58 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -14,7 +14,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 9 outlets · first report 40 h ago · [news](https://news.google.com/rss/articles/CBMiVEFVX3lxTE0ybld3TExkZGpBZnpXcXZpUnRMY19YeXlUWENFN1hXSDBzaGVOdk45aF9zTGRqcHo2RWhENy1sNXFpR1JKUFRfbUZtckdpNmkwYkt3SQ?oc=5)
 - **45** 📹 **Taiwan train derailment** — A Taiwan EMU3000 train derailed at Liuying Station, causing one injury and hitting a platform.
   - Angle: Taiwan express train derails at Liuying Station · Show: derailment aftermath · Next: investigation report
-  - 3 outlets · first report 18 h ago · [news](https://news.google.com/rss/articles/CBMidEFVX3lxTFBLZ04tUVZybm9SQVdRVnFqMmlMbFNFMDVGT0JUYlJLT3lRT3BUM3kxWXBfMHhTTHZ4aFdIZ2xMbWlqRjdrRUhBalhXX1JJS0d1YmpqYTdhZldlaE5oRmx3S2ZidFpVeXhMVExtZXhnN3JCZkZB?oc=5)
+  - 3 outlets · first report 19 h ago · [news](https://news.google.com/rss/articles/CBMidEFVX3lxTFBLZ04tUVZybm9SQVdRVnFqMmlMbFNFMDVGT0JUYlJLT3lRT3BUM3kxWXBfMHhTTHZ4aFdIZ2xMbWlqRjdrRUhBalhXX1JJS0d1YmpqYTdhZldlaE5oRmx3S2ZidFpVeXhMVExtZXhnN3JCZkZB?oc=5)
 - **43** 🎥 **Lagos train-bus collision** — A train collided with an empty BRT bus at the Ilupeju Bypass in Lagos on Christmas morning.
   - Angle: Train Rams Into BRT Bus at Lagos Crossing on Christmas Morning · Show: crash scene photos
   - 8 outlets · first report 44 h ago · [news](https://news.google.com/rss/articles/CBMiqAFBVV95cUxORFZ0ZXBsNzRZMElNSGM1cmQ2d0FjdXhUZDF5TGlkZFdKZU5aMXhMd0ZIZ29vclRyd0ZLZ1p1ZWQtS3F2cjA5enNYa283T2ktSXBmUXVTa0UyNkttLVJSSFZMdkRyQU9Jdkx3Zi0yQWFzRmRNV0tIRy12X1hmc2d4NzZ3b0puYUE3dEpUd0lMUXJaZjdzV3dNRFJmV1l1clJJT0MzanpXSTI?oc=5)
@@ -35,10 +35,10 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 9 outlets · first report 45 h ago · [news](https://news.google.com/rss/articles/CBMiVEFVX3lxTE0ybld3TExkZGpBZnpXcXZpUnRMY19YeXlUWENFN1hXSDBzaGVOdk45aF9zTGRqcHo2RWhENy1sNXFpR1JKUFRfbUZtckdpNmkwYkt3SQ?oc=5)
 - **42** 📹 **Keisei Oshiage Line derailment** — Train services on the Keisei Oshiage Line have fully resumed following a recent derailment.
   - Angle: Keisei Oshiage Line resumes service after derailment · Show: station photos
-  - 7 outlets · first report 33 h ago · [news](https://news.google.com/rss/articles/CBMiVEFVX3lxTE8yb2tXdGxWem1Sc2R6cDVyTU12Zk9vT1NYcHpxN2JZUjVWWHhfdDJNdUZsbVlNZWtKX2tBTlUyUnVXSjRFTzNsNHp3SkwyZG5KaGxObg?oc=5)
+  - 7 outlets · first report 34 h ago · [news](https://news.google.com/rss/articles/CBMiVEFVX3lxTE8yb2tXdGxWem1Sc2R6cDVyTU12Zk9vT1NYcHpxN2JZUjVWWHhfdDJNdUZsbVlNZWtKX2tBTlUyUnVXSjRFTzNsNHp3SkwyZG5KaGxObg?oc=5)
 - **41** 📹 **Keisei Oshiage Line train derailment** — Train services on Tokyo's Keisei Oshiage Line partially resume following a derailment that disrupted local transit.
   - Angle: Train Services on Tokyo's Keisei Oshiage Line Partially Resume After Derailment · Show: derailed train cars · Next: Full service restoration
-  - 4 outlets · first report 33 h ago · [news](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5KVVN4Xy1BWnlXMS1SUjNRR1pvcXRseVoxSC1YZWpJN1NmM1dBYmpWMDU2bkp3elV3VXZ2QTBYSXY1OFV3Znh4TjlqcUtCYzFpcGJRUHQwRzc0UQ?oc=5)
+  - 4 outlets · first report 34 h ago · [news](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5KVVN4Xy1BWnlXMS1SUjNRR1pvcXRseVoxSC1YZWpJN1NmM1dBYmpWMDU2bkp3elV3VXZ2QTBYSXY1OFV3Znh4TjlqcUtCYzFpcGJRUHQwRzc0UQ?oc=5)
 - **41** 📹 **Keisei Oshiage Line train derailment Tokyo** — Train services on Tokyo's Keisei Oshiage Line partially and then fully resumed after a derailment.
   - Angle: Train services on Tokyo’s Keisei Oshiage Line resume after derailment · Show: derailed train in Tokyo
-  - 4 outlets · first report 33 h ago · [news](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5KVVN4Xy1BWnlXMS1SUjNRR1pvcXRseVoxSC1YZWpJN1NmM1dBYmpWMDU2bkp3elV3VXZ2QTBYSXY1OFV3Znh4TjlqcUtCYzFpcGJRUHQwRzc0UQ?oc=5)
+  - 4 outlets · first report 34 h ago · [news](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5KVVN4Xy1BWnlXMS1SUjNRR1pvcXRseVoxSC1YZWpJN1NmM1dBYmpWMDU2bkp3elV3VXZ2QTBYSXY1OFV3Znh4TjlqcUtCYzFpcGJRUHQwRzc0UQ?oc=5)

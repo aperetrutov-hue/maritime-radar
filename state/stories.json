@@ -1262,16 +1262,18 @@
   "breaking": true,
   "brk_at": "2026-12-27T03:48:11+00:00",
   "brk_score": 65,
+  "checked_old": null,
   "first_seen": "2026-12-27T03:48:11+00:00",
   "headlines": [
-   "Bakauheni Ferry Aground for 7 Hours: All 666 Passengers Safe"
+   "Bakauheni Ferry Aground for 7 Hours: All 666 Passengers Safe",
+   "ASDP Reports Smooth Ferry Traffic from Sumatra to Java During Year-End Holidays"
   ],
   "hot": null,
-  "last_seen": "2026-12-27T03:48:11+00:00",
+  "last_seen": "2026-12-27T03:58:03+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWGxVdnloNFVqaFJxc3FpZEY4cFR4VGZ2TW5Dc05jb0xMQzFSVWxYUWk4Yks2VnBSTXo1bWdXSTJSSUhBemVZRUo0bHppRVJCNVo5cE9HTWRYbEJWNS1BRVprMzJaQ1hFUDI4eTNqOGtGN3FiU015cGFDbUtHZlN5N0FDUllvaWE5UEFvNjV3?oc=5",
-   "published": "2026-12-27T03:38:45+00:00",
-   "title": "Bakauheni Ferry Aground for 7 Hours: All 666 Passengers Safe"
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOb3QzSVJZekFMRG54YjZZVVRPU04wemgyRkhtRUcyWE9BZ1hvNW1xblpLSXRONHZfSVpTTFc4MmRubFhRT1BFQ0VGMGRJT1RBdHJMMXRIZEhiakZyWWRiUExSLVBqOVdNTy10RVdrSHRScGVqQ0gxV1p1VFE2R1dHZVFSWGhpZ3lDWG9FWWRRLTk5WmpWeU9hdjBIS2twZVhELUxKQkF5ajM0Mkd1N3pDdWpR?oc=5",
+   "published": "2026-12-27T03:44:22+00:00",
+   "title": "ASDP Reports Smooth Ferry Traffic from Sumatra to Java During Year-End Holidays"
   },
   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWGxVdnloNFVqaFJxc3FpZEY4cFR4VGZ2TW5Dc05jb0xMQzFSVWxYUWk4Yks2VnBSTXo1bWdXSTJSSUhBemVZRUo0bHppRVJCNVo5cE9HTWRYbEJWNS1BRVprMzJaQ1hFUDI4eTNqOGtGN3FiU015cGFDbUtHZlN5N0FDUllvaWE5UEFvNjV3?oc=5",
   "names": [],
@@ -1281,11 +1283,17 @@
     "published": "2026-12-27T03:38:45+00:00",
     "source": "https://deeparrival.com/",
     "trade": false
+   },
+   {
+    "published": "2026-12-27T03:44:22+00:00",
+    "source": "Tempo.co English",
+    "trade": false
    }
   ],
   "score": 65,
   "sources": [
-   "https://deeparrival.com/"
+   "https://deeparrival.com/",
+   "Tempo.co English"
   ],
   "title": "Bakauheni Ferry Aground for 7 Hours: All 666 Passengers Safe",
   "topic": "Bakauheni ferry grounding",
@@ -3652,12 +3660,12 @@
   "yt": [
    {
     "channel": "Be The Captain",
-    "hours": 58,
+    "hours": 59,
     "id": "j-KZo7zlGlM",
     "published": "2026-12-24T16:49:16+00:00",
-    "ratio": 2.1,
+    "ratio": 2.2,
     "title": "The Greatest Christmas Rescue in Sailing History | Pete Goss, 1996",
-    "views": 112603
+    "views": 114081
    }
   ]
  },
@@ -4468,21 +4476,21 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-26T21:47:16+00:00",
+  "brk_at": "2026-12-27T03:58:03+00:00",
   "brk_score": 65,
   "checked_old": null,
   "eff": 65,
   "first_seen": "2026-12-22T07:46:35+00:00",
   "headlines": [
-   "Body found on Christmas Eve weeks after man fell into river",
    "Coast Guard Scours Tampa Bay for Missing Manatee County Jet Skier, 37",
    "When ospreys fly south for the winter, the Coast Guard has to tear nests down",
    "Two anglers rescued after three hours in the sea off Roquetas",
    "Purple Alert Issued for Missing Inverness Woman, 20, Deputies Seek Public's Help",
-   "Coast Guard rescues 2 teenagers from disabled vessel in Sandusky Bay"
+   "Coast Guard rescues 2 teenagers from disabled vessel in Sandusky Bay",
+   "[UPDATE 12:08 p.m.: False Alarm] Second Water Rescue in About an Hour Underway in Eureka"
   ],
   "hot": null,
-  "last_seen": "2026-12-26T21:47:16+00:00",
+  "last_seen": "2026-12-27T03:58:03+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQVngyOWVxRzR6NUpIRXh6eUJjWlZPSUxmZ0FFajF4OWZQcnJlcnpxM1Q3T0RwckVSeHB1eVpMbEtSSUtHQndoX0ZoMExFMlc5NzRrMmdGRHl6N3cyS21yRDVQWWtCMF9qZGNWalI3YjdaQUtaZzRBTjFVSmZwWnJ3N3hGeVJZU1lMeWk2WVdMMG8xODBJTDBPTEN6V3VKSGF1NWRSRndtN1g3SEdHY05tcXBrSUFlREhYMXFMMzBmblJEb0dL?oc=5",
    "published": "2026-12-26T21:34:32+00:00",
@@ -4493,13 +4501,13 @@
   "one_line": "The U.S. Coast Guard successfully located a man reported missing on a boat in Dulac.",
   "recent": [
    {
-    "published": "2026-12-26T10:01:00+00:00",
-    "source": "Inquirer.com",
+    "published": "2026-12-26T21:34:32+00:00",
+    "source": "United States Coast Guard News (.mil)",
     "trade": false
    },
    {
-    "published": "2026-12-26T21:34:32+00:00",
-    "source": "United States Coast Guard News (.mil)",
+    "published": "2026-12-26T20:05:41+00:00",
+    "source": "NewsBreak: Local News & Alerts",
     "trade": false
    }
   ],
@@ -6219,15 +6227,15 @@
   "eff": 50,
   "first_seen": "2026-12-24T05:32:48+00:00",
   "headlines": [
-   "Suspected Sri Lanka-bound cocaine seized in Thoothukudi",
-   "Smugglers Try To Cloak Their Crimes In Christmas Decorations",
    "FBI seizes narcotics, makes arrests in Louisiana",
    "Coast Guard Arrests Seven Smugglers, Seizes 8,450kg of Fertiliser Bound for Myanmar",
    "Navy seizes 1.2 tons of suspected cocaine on Christmas Day",
-   "Mexico seizes massive amount of cocaine in Pacific as Sheinbaum steps up crackdown"
+   "Mexico seizes massive amount of cocaine in Pacific as Sheinbaum steps up crackdown",
+   "California Maritime Smuggling: December Cases Outpace Fall Data",
+   "The bananas, bullets and bribery behind half the cocaine in Europe"
   ],
   "hot": null,
-  "last_seen": "2026-12-26T23:14:58+00:00",
+  "last_seen": "2026-12-27T03:58:03+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOYlNwNWVkZkVJam96Mi1Ld3ZYWnlCWFZBRFc3NERBbVpyOFFaZVhCMmxDTVFzQVdxOS1sbmRMRkd0Ri1KbU5YcjRzbm9ZZ1o2eUlIUm9TQnRUWkltUkVJRV9ZN1dHLWRYbU9ZOHpwYnN0d1pHbm5LRE9WOUliV2pJeEpDTFFpMzVnZ3NBSEFJajk5VzIwbTlJTHh6VFJHSTJnaXMyU2NaR1dHWW84MGNrcE8xa1Q2dFJrM3hOTmdBOWx5elNXZ215dUI0Qk5NVDTSAdQBQVVfeXFMTk1ielBSTk1WSWEySUJ3bE5FUXUwOEhWc3FVbkU2ZHRSTWNESlh5clFDdzBENVFXOGpkX1VTRWhSWGNlT1Rzc1Z6M1BCcWRza2xfZlREQmp4c0NVMDF4OE1TbEVXZk1QYm44RzJLdFpGUTJ0WEZ6Z2lTR0NmUWV0VXpRbjBIUENtUHlmXzYwcFRQdHNnWnJzWkk2d0R2MmVCNTlwU2N3OERySTN4X05Zd0Q3aXplOVVGZEpkNnRyLXRiRldsamtKbVBQLTcxWm1rY2VCYWk?oc=5",
    "published": "2026-12-26T21:59:00+00:00",
@@ -6238,13 +6246,13 @@
   "one_line": "The Mexican Navy seized a large quantity of cocaine in the Pacific Ocean.",
   "recent": [
    {
-    "published": "2026-12-26T13:10:15+00:00",
-    "source": "SonoraPresente",
+    "published": "2026-12-26T21:59:00+00:00",
+    "source": "TAG24 NEWS USA INC",
     "trade": false
    },
    {
-    "published": "2026-12-26T21:59:00+00:00",
-    "source": "TAG24 NEWS USA INC",
+    "published": "2026-12-26T16:56:15+00:00",
+    "source": "immigration-analytics.com",
     "trade": false
    }
   ],
@@ -6256,7 +6264,9 @@
    "NewsBreak: Local News & Alerts",
    "https://dailyasianage.com/",
    "SonoraPresente",
-   "TAG24 NEWS USA INC"
+   "TAG24 NEWS USA INC",
+   "immigration-analytics.com",
+   "The Times"
   ],
   "title": "Mexico seizes massive amount of cocaine in Pacific as Sheinbaum steps up crackdown",
   "topic": "Maritime drug seizure",
@@ -8100,24 +8110,24 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-27T02:51:41+00:00",
+  "brk_at": "2026-12-27T03:58:03+00:00",
   "brk_score": 45,
   "eff": 45,
   "first_seen": "2026-12-24T05:32:48+00:00",
   "headlines": [
-   "Disabled vehicle on highway shoulder near Greenbrier, Atlanta GA",
-   "Debris creating traffic hazard near river, Memphis TN",
    "Crash on Delavan Avenue involving multiple cars, Buffalo NY",
    "Single-vehicle crash at Sikes Mill and Old Ferry, Fairview NC",
    "Modesto, CA – One Killed in Multi-Vehicle Crash on Geer Road Near Fox Road",
-   "Hughson, CA – 1 Dead, 1 Seriously Injured in Head-On Crash Involving Semi-Truck on Geer Road in HughsonAccording to the California Highway Patrol, the crash was reported shortly before 1 p.m. on Friday, December 25, 2026, on Geer Road near Fox Road.\n\nHughson, CA – A Denair man was killed and a semi-truck driver was seriously injured in a three-vehicle collision on Geer Road in Hughson on Christmas Day.\n\nAccording to the California Highway Patrol, the crash was reported at about 12:55 p.m. on Friday, December 25, 2026, on Geer Road near Fox Road.\n\nCHP said the crash involved a 2014 red Nissan sedan, a 2011 gray Peterbilt tractor-trailer pulling a silver tanker, and a 2012 silver Honda sedan.\n\nA preliminary investigation indicates that the Nissan was traveling southbound on Geer Road at approximately 55 to 60 mph when its driver swerved into the northbound lane for reasons still under investigation. The Nissan then collided head-on with the northbound Peterbilt, which was traveling at ap"
+   "Hughson, CA – 1 Dead, 1 Seriously Injured in Head-On Crash Involving Semi-Truck on Geer Road in HughsonAccording to the California Highway Patrol, the crash was reported shortly before 1 p.m. on Friday, December 25, 2026, on Geer Road near Fox Road.\n\nHughson, CA – A Denair man was killed and a semi-truck driver was seriously injured in a three-vehicle collision on Geer Road in Hughson on Christmas Day.\n\nAccording to the California Highway Patrol, the crash was reported at about 12:55 p.m. on Friday, December 25, 2026, on Geer Road near Fox Road.\n\nCHP said the crash involved a 2014 red Nissan sedan, a 2011 gray Peterbilt tractor-trailer pulling a silver tanker, and a 2012 silver Honda sedan.\n\nA preliminary investigation indicates that the Nissan was traveling southbound on Geer Road at approximately 55 to 60 mph when its driver swerved into the northbound lane for reasons still under investigation. The Nissan then collided head-on with the northbound Peterbilt, which was traveling at ap",
+   "Nissan Driver Ejected and Killed in Hughson Three-Vehicle Crash on Geer Road",
+   "Pedestrian Struck On Route 17 In Carlstadt"
   ],
   "hot": null,
-  "last_seen": "2026-12-27T02:51:41+00:00",
+  "last_seen": "2026-12-27T03:58:03+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQWmthR0FpQng1TGhoYWZSVjJRR1BOMloxMVNodmRiSUNtbm9NSTh3V2tsQTNJSHd1dUtDX0lCaU5Ha0VNSk9pUmdBWkgzcTlLSzhYbUVtcWctZ295TVhVZDlvU01uZko5dFVOV3p5YUVBUjk0TzlpbFZDUVlpbE5RdUo0R25MeGFfUEliaEdZNW1mb2VhNnNBeE5Qbk5EMGdhaDdHamhBZjFyVzMyZG5ucS1mQjhtX2d0WmJaazQ3UFZfRGdvUHc5UWdaODBHa3ZGWHUyOW1GR3FaUGhfOHg4?oc=5",
-   "published": "2026-12-27T02:41:20+00:00",
-   "title": "Hughson, CA – 1 Dead, 1 Seriously Injured in Head-On Crash Involving Semi-Truck on Geer Road in HughsonAccording to the California Highway Patrol, the crash was reported shortly before 1 p.m. on Friday, December 25, 2026, on Geer Road near Fox Road.\n\nHughson, CA – A Denair man was killed and a semi-truck driver was seriously injured in a three-vehicle collision on Geer Road in Hughson on Christmas Day.\n\nAccording to the California Highway Patrol, the crash was reported at about 12:55 p.m. on Friday, December 25, 2026, on Geer Road near Fox Road.\n\nCHP said the crash involved a 2014 red Nissan sedan, a 2011 gray Peterbilt tractor-trailer pulling a silver tanker, and a 2012 silver Honda sedan.\n\nA preliminary investigation indicates that the Nissan was traveling southbound on Geer Road at approximately 55 to 60 mph when its driver swerved into the northbound lane for reasons still under investigation. The Nissan then collided head-on with the northbound Peterbilt, which was traveling at ap"
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNekZ1dG1VbVNFdU53MHFScUpBa2M0STh4VWhmRWJibUs4QUduM0d5bXZqWFJrSlJ5ZTBjbFVVUm90WHhLZ0swZDNaRTJRaW1QWVc3NUp5ZER5andxQzh1OF9SMUdJOHRGQllBbG5ScVJaeF9tSkRIZzlMUU9PRVhHeExERlhzLUR4cnVmUlBidjFBZEFXcXIzcGNDOHJmLWRfclM4?oc=5",
+   "published": "2026-12-27T02:50:32+00:00",
+   "title": "Pedestrian Struck On Route 17 In Carlstadt"
   },
   "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNdER0YWV4ZUJlZjVReTdVRW11a2dkV0c0RGNhaWI3dzdxYWdSU2s4bEVtUllVd0l4UFJLOEJMTXlPM1Y4Y1ZRMmVCUjlZZW51QVhjRzlEV1g3UUJWVVNLRkZBWk1Bdkl0QzJpemxyb19tbjAtaE9VU1VUd3JUU241dmhrb21BVVVjYWVETGcxbTFWNUMzNUtNUFNIbF8tVjNBejVIQVBaVkQ0STJERzFhNExLcWpvbnVWU0daY1c5NVZzZE1CWDdrNE5rX2NIMVZHa0VTNFd1MnltU1J5ZXd3eEpwTGVpQlhSaFUtNkxPamUzOW9tdC05WEV2M2c5VmVPU0xydTk5Tlk0S1lEUjc3RmFRMGFFRlRfekZZUzhBNXlXdGlfVGRjNjU2dUl0Y2hNc2J4dg?oc=5",
   "names": [
@@ -8133,6 +8143,16 @@
    {
     "published": "2026-12-27T02:41:20+00:00",
     "source": "Facebook",
+    "trade": false
+   },
+   {
+    "published": "2026-12-27T02:41:15+00:00",
+    "source": "Pacific Attorney Group",
+    "trade": false
+   },
+   {
+    "published": "2026-12-27T02:50:32+00:00",
+    "source": "NewsBreak: Local News & Alerts",
     "trade": false
    }
   ],
@@ -11460,29 +11480,35 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-24T01:28:02+00:00",
+  "brk_at": "2026-12-27T03:58:03+00:00",
   "brk_score": 10,
   "eff": 20,
   "first_seen": "2026-12-23T03:58:36+00:00",
   "headlines": [
-   "Two men arrested following suspected drug dealing in Rock Ferry",
    "Five handed hefty sentences for the murder and decapitation of Cancun man",
    "Florida woman on felony probation was accused of taking a holiday package. Then her probation officer identified her in surveillance images: ‘Just in time for Christmas’",
    "Woman sentenced after robbing store, searching 'getting away with robbery'",
    "Police investigate shots fired on Butler Ford Road, Vanceboro NC",
-   "Truck occupant fires shots at yard on Streets Ferry Rd, Vanceboro NC"
+   "Truck occupant fires shots at yard on Streets Ferry Rd, Vanceboro NC",
+   "Three Arrested, Crack Cocaine Seized During Linden Avenue Search"
   ],
   "hot": null,
-  "last_seen": "2026-12-27T03:09:35+00:00",
+  "last_seen": "2026-12-27T03:58:03+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdVJscEdjYmlZbEJ4Qk1JSXR0ZzFvekV6T1M3X2hPSUN2SkEzU1JqNkxyWWNqRkFMcDJ5X0hVbDZwM29OTEowbUFHUEpHenhRT3JsVkRSenBCSElMYmV2NkpJWU9hTVJhODNZSVpyekN2b0hSNlVHM0ZRaUVlZF9na1l5VmgydllCWXVwVlVXTHVtVEhlQ2tfQlVWaGNPUVg4em04eE0yTk8yWXJ0LVFObnFZOXoyWFk?oc=5",
-   "published": "2026-12-26T12:13:14+00:00",
-   "title": "Woman sentenced after robbing store, searching 'getting away with robbery'"
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNlF5VXNjeV9rTjNqNnRDX1VrTnk4MkROSFhITDdfTVcwSXRPMElyOU1JM1NJY0E4ZV9ZLWRha09Dcy03SU5XU2VIUG9XMFRGTWIyb2RLOTd5aVdnZlk4aU40aG9rZjNWYVpZeko4Tmp0QnpsWGFGSHFyaTJGSThNY1huWGhGbjJFazJoNzcweWhkcUtXR1AxS2JyRDJvV1VRWXBBRklVV1UwbEFL?oc=5",
+   "published": "2026-12-26T20:13:31+00:00",
+   "title": "Three Arrested, Crack Cocaine Seized During Linden Avenue Search"
   },
   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTlhmcGdKcy1EVzZDOG5IVjZNRmdiZUhLdUJXLTZTV3hoTTZPNEtlR0NmX29weGhVRk9hdDRtYkg5ZDByb1RNSGF1dlBqQU5Jb096eFgza2NSY254eTREYVZJeTFLWmpVSDdjUHFZRVBtbUY1am9TMnpjWXM0TFdFdjNEV1JfWjhRVEtOeW42X1VoRkJENHZGbFk2WllrY3d6SndFWnhNelRjM1VmSWIyS1k4QVUwMXVidEJmV09R?oc=5",
   "names": [],
   "one_line": "Police are investigating a report of shots fired in Vanceboro, North Carolina.",
-  "recent": [],
+  "recent": [
+   {
+    "published": "2026-12-26T20:13:31+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
   "score": 25,
   "sources": [
    "KOMO",
@@ -13861,21 +13887,22 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-24T14:19:36+00:00",
+  "brk_at": "2026-12-27T03:58:03+00:00",
   "brk_score": 75,
   "eff": 63,
   "first_seen": "2026-12-24T06:50:29+00:00",
   "headlines": [
    "New Bedford Firefighters Battle Engine Room Fire Aboard Docked Fishing Vessel “Osprey”",
    "Fire aboard 110-foot fishing vessel challenges New Bedford firefighters",
-   "Hours-Long Battle: New Bedford Firefighters Confront Stubborn Engine Room Fire Aboard Docked Fishing Vessel"
+   "Hours-Long Battle: New Bedford Firefighters Confront Stubborn Engine Room Fire Aboard Docked Fishing Vessel",
+   "Man found dead after sailboat fire in Winterport"
   ],
   "hot": "new-bedford-fishing-vessel-fire",
-  "last_seen": "2026-12-24T14:19:36+00:00",
+  "last_seen": "2026-12-27T03:58:03+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOb1I1YTZKa1Z6UDlxemdmOGM2Vl9sOXVWVkJoVV8ycmdQd1BjbjZZSVNySUdvWEVCODFQSVhuY0hqVHlIMmY2VXlUVVlnX0FNNEVXRExaSktvODJQQ3NtbHgxLXpiR25JZU96aDBTUmVVRlJ3a1MwdXRDZGdCR3NqZlVrc1RtWnFpVmVma3N6ZllXTnVFWGxLdnhVLVV1Z1prdzNLMWY1SHotRE9uRlZUR0lMNGo4RV94SV9RXzBEc2FfMDN4T2o4RXRuenJwZkdsejVJUF9VUEFTUXRCMGlkNHgwbw?oc=5",
-   "published": "2026-12-24T14:07:32+00:00",
-   "title": "Hours-Long Battle: New Bedford Firefighters Confront Stubborn Engine Room Fire Aboard Docked Fishing Vessel"
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQOXpmV0VsX3l3Z0F3TDBYeV9QT1hJZ3NEa3d1TDVaMzBGZHp4YzRZYUJVRmY0TWNRWG9abVpDUW9MaUJlNmxwS0VzODBtX0s5U0NieFNCVlFXSzl2SE0xRWNNRm5ZWFZsWjF6N3lxQ3FUcTI5dk5CeHVqSTN5eUFraTRZX3ZHWVZaZklNTlBnVUVOeHRTZmFzU2hwVnFOX1ZjSTUzMmNzS3dBT2FLSFpHcFQ4TW8?oc=5",
+   "published": "2026-12-26T18:21:01+00:00",
+   "title": "Man found dead after sailboat fire in Winterport"
   },
   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMkg3Q0RQbDRiMjdSOTRQWmMyLVd0VndMWVY0X1lLdG90bU14N2FWVkRGWjM2a1dZclNaMVlMREp0eGtxRVNsTDNUN0pQVHg3cG5IVFdyUWJ2QzhPS3ZuMVkwSnNzR2dpN2NyYm1tS1AwcjdKWVhCa2NrUUthZFY4TjRvMFFWUUJlWW5iZDl1TW5NLTZfY0lhNW1nOEJwYVR4amVYM3VR0gGrAUFVX3lxTE1tYnVBWUIzemc2MEhjUzRYblU4Z1AyRjRFWEpsS0VFcWNZRm9WNUIxZjJSMndoQmVncUllVFFrNnljN1k5RTljYk1SQ3VMcGU2MGdacjdMUnVTUkRqUGsyTkoyNTc4S0dGOFItU25XRlBydWJyMXJwQ0Zvb0UydExkdVgtaUdnZDdKWXYzeUZObUlRS1ZxaGstMmxBM2ZIa2EwTHU1akJOVFJMNA?oc=5",
   "names": [
@@ -13884,15 +13911,16 @@
   "one_line": "Firefighters in New Bedford are battling a fire aboard a 110-foot fishing vessel.",
   "recent": [
    {
-    "published": "2026-12-24T14:07:32+00:00",
-    "source": "New Bedford Guide",
+    "published": "2026-12-26T18:21:01+00:00",
+    "source": "NewsBreak: Local News & Alerts",
     "trade": false
    }
   ],
   "score": 75,
   "sources": [
    "New Bedford Guide",
-   "WPRI.com"
+   "WPRI.com",
+   "NewsBreak: Local News & Alerts"
   ],
   "title": "Fire aboard 110-foot fishing vessel challenges New Bedford firefighters",
   "topic": "Fishing vessel fire",
@@ -15150,12 +15178,12 @@
   "yt": [
    {
     "channel": "Be The Captain",
-    "hours": 179,
+    "hours": 181,
     "id": "NGOn5DhvMVQ",
     "published": "2026-12-19T15:00:30+00:00",
-    "ratio": 2.5,
+    "ratio": 2.6,
     "title": "A Submariner Explains the Kursk: 23 Men Survived. None Came Home",
-    "views": 133714
+    "views": 133884
    }
   ]
  },
@@ -17738,17 +17766,19 @@
   "eff": 27,
   "first_seen": "2026-12-24T18:13:57+00:00",
   "headlines": [
-   "How Long It Takes A Shipping Container From China To Reach New York",
    "A cargo ship lost thousands of Nike trainers in the Pacific in May 1990, and within months, around 1,600",
    "120,000 barrels per day: Giant floating oil vessel to squeeze more from aging field",
-   "India-flagged vessel Green Asha with 15,400 tonnes of LPG reaches Mumbai’s JNPA"
+   "India-flagged vessel Green Asha with 15,400 tonnes of LPG reaches Mumbai’s JNPA",
+   "Deepest-draft container vessel berthed at Karachi Port",
+   "Karachi port berths its largest-draft vessel in ‘milestone’ for Pakistan maritime sector",
+   "Deepest-draft vessel in Karachi Port's history berths at South Asia Pakistan Terminal"
   ],
   "hot": null,
-  "last_seen": "2026-12-25T10:39:23+00:00",
+  "last_seen": "2026-12-27T03:58:03+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQb04zRWd2UDl1Qi1VZUNZSndiUVFxQ1ZRdG5GUDZPdFZMeWpHUXdQWDYtb2pqMlpvYWVvNGJZaXA0Sm02YVBqdTMxZThGcWp0YXUxYzlqQjZqTEJnbi1xYlpZc3Z2eWRxWHVJeUFwSkNzazIwdVg3a0ctWGxsOHNFUzN0NFJXVmtra2MxYzEwMl92MEZpQ216cG4zOFNXSmozLXNpSzRn?oc=5",
-   "published": "2026-12-25T05:15:33+00:00",
-   "title": "India-flagged vessel Green Asha with 15,400 tonnes of LPG reaches Mumbai’s JNPA"
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeG1WOVF4QmVDSnZENkNVZTZJZkgzVHkyNlpyeEd5Uk1iVHBWdFRoS2VXdVFKb3pCdzdfMFcwV2FNem9POTc0Z2VpVERaamxfUk04ZDlRNFNpckFzT0ctZ2M0amJpUnhuOGJLUFBiNGcxT0tGZHNaTGtwbFRaTEw4cFNkTUt1c3NCWUEzTTBlSmFCczlyc3fSAZ4BQVVfeXFMTjZ2Y2xQZHpPUE1IaFBzcktRSnpZZmZZd0tQcTcwZm9SUkFLRXNhbFhCS1NXanExTk9fZmRCY0pVeDFpVklnMUJ1VkZJZ3paMkY5cEw1dFdfUVJYSHJQRXI3NnFIOVVqdnhHdlh5WC1CbjF6eUFZTjQteHNSSmtPa0xjU3BYcDNGdUMxQTU2UHVhMWR1SUVobHoxVGpyYUE?oc=5",
+   "published": "2026-12-26T20:56:08+00:00",
+   "title": "Deepest-draft container vessel berthed at Karachi Port"
   },
   "link": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxQZzQ5WjkyZWo4bEtnTjM3ZFRpVXdRUW1TMVY3NUJQcGVtVWNZOEY4QXdpaVl5OGptWFduX2JMOVJsZldfQkl5YS1YN29pMTZPRU5VUXQyTGtpWFhUTXVva1pSZzB4WDZ1T3cxU3dKZWdZbXp4QWF3cHBWZ3JHR2JLdFpHRVEtZ2NPMlJLQmpsb1BFS3dReW03UC1qaGVKQWZxdDlvWk9CSEFQQk9HOVZtMTVjeWlfaGpxNEZvZ3FNN3REbDVJaGhBMGxmVk1vZEp6S2hHejAzSC04elRQSFRPOFVzQ3J4MVRhWnZra0R0NzhoUkY0WHV6TnU3NF9SYkRGOEZMb0E3aW9EZHFBekZHYlJNRmNQOHMxU1Qzd1YwSERtYUk5MXlXb3Q5ZktJdWdSY0wtNmZWdmZvd1IybGY5Tmo3ZS1scW5wWlhPMy1pR0VHbHFCMENHZNIB3gJBVV95cUxQT1hOcmJ5b0RocE05NFluVFZVVmVicnZmcU5HRC11YnQ4Y3JVMnI2cTN6ckl4eVY5WmV3TmRpS0dKZ2lzcEVySzdDUjhhRTJ2bGxFZXJteGxYLUljMmdZeEZEdWxvMWxBN3NCV01WRFlLdHJvX3pBOE9ZREdwSGRTcnJzR0V6UlRvcVUxUi15bGwzM0M0ck1RQWRMZjdLS1IyTGVUOTlMc2NVRW52dy1kX3pyTGc5Ukk5OGVnaC05T3lqRmZDSE14TS0wT2l0LUdlMlFHaEp2SnNrU3ZUUEZqWFB3R0lFdEd2Y2F4VEtaRDJ0VFFWYWNjdnBYWEwwemR1ekxvem5mLTVSdy1jR1NZbFZONmJ0eGlXVV94VFdrVGx1S1dWSFVUUFFxcTVrTWczOFJrUVZCdEtLa0doNUQtM1JXRk1aSEpRNUJUUVVibkd3QWtIVlVkVm1nVG1yUQ?oc=5",
   "names": [
@@ -17757,8 +17787,8 @@
   "one_line": "A look back at the 1990 incident where a cargo ship lost thousands of Nike shoes in the Pacific.",
   "recent": [
    {
-    "published": "2026-12-25T05:15:33+00:00",
-    "source": "DD News",
+    "published": "2026-12-26T20:56:08+00:00",
+    "source": "The Express Tribune",
     "trade": false
    }
   ],
@@ -17767,7 +17797,10 @@
    "WorldAtlas",
    "The Times of India",
    "Interesting Engineering",
-   "DD News"
+   "DD News",
+   "The Express Tribune",
+   "Arab News PK",
+   "Dawn"
   ],
   "title": "A cargo ship lost thousands of Nike trainers in the Pacific in May 1990, and within months, around 1,600",
   "topic": "Shipping container transit",
@@ -22318,12 +22351,12 @@
   "yt": [
    {
     "channel": "Neu",
-    "hours": 106,
+    "hours": 107,
     "id": "AxQ_LYImTjA",
     "published": "2026-12-22T16:13:46+00:00",
     "ratio": 3.4,
     "title": "Why A Bank Is Buying Oil Tankers",
-    "views": 265757
+    "views": 266851
    }
   ]
  },
@@ -22349,12 +22382,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 61,
+    "hours": 62,
     "id": "hBquxlk9nYY",
     "published": "2026-12-24T13:59:57+00:00",
     "ratio": 2.3,
     "title": "Idiots in Boats Caught on Camera | Ep. 38 (Best of 2026)",
-    "views": 146020
+    "views": 146094
    }
   ]
  },
@@ -22389,12 +22422,12 @@
   "yt": [
    {
     "channel": "The Shiplife ",
-    "hours": 49,
+    "hours": 50,
     "id": "NWgTQuU64BA",
     "published": "2026-12-25T01:37:43+00:00",
     "ratio": 2.2,
     "title": "Reckless Cruise Passengers Don’t Care About Getting Banned ",
-    "views": 116380
+    "views": 117651
    }
   ]
  },
@@ -22441,12 +22474,12 @@
   "yt": [
    {
     "channel": "Embrace Today",
-    "hours": 75,
+    "hours": 76,
     "id": "tvkFqHl82LE",
     "published": "2026-12-23T23:33:34+00:00",
     "ratio": 1.7,
     "title": "What ACTUALLY Happens on a Cruise Ship on Christmas Day",
-    "views": 47517
+    "views": 47898
    }
   ]
  },
@@ -22494,12 +22527,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 156,
+    "hours": 158,
     "id": "47a6wDfNC_M",
     "published": "2026-12-20T14:00:06+00:00",
     "ratio": 1.2,
     "title": "Most Incredible Cruise Ship Videos Ever Captured in 2026, Ep 14",
-    "views": 73404
+    "views": 73638
    }
   ]
  },
@@ -22559,12 +22592,12 @@
   "yt": [
    {
     "channel": "Shaft Alley",
-    "hours": 172,
+    "hours": 174,
     "id": "reGApIzZ6fg",
     "published": "2026-12-19T22:00:10+00:00",
     "ratio": 3.2,
     "title": "John Wayne's Yacht Was a World War II Minesweeper — Is She Still Sailing?",
-    "views": 149734
+    "views": 149740
    }
   ]
  },
@@ -22590,12 +22623,12 @@
   "yt": [
    {
     "channel": "Neu",
-    "hours": 56,
+    "hours": 57,
     "id": "DosKZS2oYWA",
     "published": "2026-12-24T18:45:34+00:00",
     "ratio": 2.0,
     "title": "Why the World’s Biggest Shipping Company Is Buying Planes",
-    "views": 156488
+    "views": 158083
    }
   ]
  },
