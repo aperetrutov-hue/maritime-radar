@@ -1,5 +1,5 @@
 {
- "ai_calls": 129,
+ "ai_calls": 130,
  "alerts": [],
  "blocked": [
   {
@@ -1079,6 +1079,27 @@
    "score": 10,
    "story": "highway-accident",
    "title": "A13 shut near Rainham due to car on fire",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "dunedin-orca-visit",
+   "title": "Four unfamiliar orcas surfaced beside a whale-watching boat off Western Australia as 18 local killer whal",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "highway-accident",
+   "title": "Days after DTC crash kills 8, two more bus accidents; 1 fatal",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "highway-accident",
+   "title": "LIVE updates as vehicle 'on fire' on A13 near Rainham with smoke spotted",
    "us": false
   }
  ],
