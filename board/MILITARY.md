@@ -1,4 +1,4 @@
-# News board — Sun 27 Dec 02:23 Vilnius
+# News board — Sun 27 Dec 02:52 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -8,10 +8,10 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 8 outlets · first report 40 h ago · [news](https://news.google.com/rss/articles/CBMimgFBVV95cUxQbzZhNkp1bHRqaWh3SGpSMzVMM0FISjBFODBBUzZUNVNOckJ0ZlJMUEpMRUN6Zl9jd1dSVHJZSlpYc3hKT3ZmVktOVXAzb3ZxVjdKUXNUTzRJQjdhRmRZV2h3SjJHbWJxRmtLVlVRVHNtTmVQUXJjcnItZmtUUTYzRE9CcXptaHZXQWFqOUVZY2E4S0k0a2V5T2xn?oc=5)
 - **56** 🎥 **KAAN-1 production fighter first flight** — Türkiye successfully flight-tested its pre-production prototype of the fifth-generation KAAN-1 stealth fighter near Ankara.
   - Angle: Türkiye’s Production-Standard KAAN-1 Stealth Fighter Completes First Flight · Show: KAAN-1 stealth fighter in flight · Next: next flight test
-  - 8 outlets · first report 42 h ago · [news](https://news.google.com/rss/articles/CBMimgFBVV95cUxQbzZhNkp1bHRqaWh3SGpSMzVMM0FISjBFODBBUzZUNVNOckJ0ZlJMUEpMRUN6Zl9jd1dSVHJZSlpYc3hKT3ZmVktOVXAzb3ZxVjdKUXNUTzRJQjdhRmRZV2h3SjJHbWJxRmtLVlVRVHNtTmVQUXJjcnItZmtUUTYzRE9CcXptaHZXQWFqOUVZY2E4S0k0a2V5T2xn?oc=5)
+  - 8 outlets · first report 43 h ago · [news](https://news.google.com/rss/articles/CBMimgFBVV95cUxQbzZhNkp1bHRqaWh3SGpSMzVMM0FISjBFODBBUzZUNVNOckJ0ZlJMUEpMRUN6Zl9jd1dSVHJZSlpYc3hKT3ZmVktOVXAzb3ZxVjdKUXNUTzRJQjdhRmRZV2h3SjJHbWJxRmtLVlVRVHNtTmVQUXJjcnItZmtUUTYzRE9CcXptaHZXQWFqOUVZY2E4S0k0a2V5T2xn?oc=5)
 - **52** 🎥 **Turkish KAAN fighter flight** — The second prototype of Turkey's KAAN fighter jet has successfully completed its maiden flight.
   - Angle: Turkey's KAAN Fighter Jet Completes First Successful Flight · Show: flight footage
-  - 4 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMif0FVX3lxTE5jRXlqZkRhRkFFZnRQOXotMDMyZ0pTdXhJSVgwNnNFNlhtMm5taTlOcXYtZmloaGcwdE5WOFdrcG9UZnF0cTNGUExESEFnaVUzSGRIa3ctcVlZak8xYXRrOWlYWDdMWHZyNXFpQURRbW9LV1ZrZktOTzFtejBmXzg?oc=5)
+  - 4 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMif0FVX3lxTE5jRXlqZkRhRkFFZnRQOXotMDMyZ0pTdXhJSVgwNnNFNlhtMm5taTlOcXYtZmloaGcwdE5WOFdrcG9UZnF0cTNGUExESEFnaVUzSGRIa3ctcVlZak8xYXRrOWlYWDdMWHZyNXFpQURRbW9LV1ZrZktOTzFtejBmXzg?oc=5)
 - **48** 📹 **Missing soldiers Malaysia Morocco rivers** — A soldier went missing after falling into Sungai Sedili during a Malaysian army exercise, while two US service members went missing in Morocco.
   - Angle: Search Underway for Missing Soldiers in Malaysia and Morocco Military Exercises · Show: river search operations · Next: Search recovery update
   - 10 outlets · first report 40 h ago · [news](https://news.google.com/rss/articles/CBMitAFBVV95cUxPUG9xMmtCV0wwdW1aOVlIMHZybVZidC1nazlSRnhwNE5mRlVhY1dOZFBpWVJJeVN1QURPc0hqVWtGY0E0QkY2V3V5QmJGQ2s2VmR6RmN4ejJzX1VQNVpBbmJCV2hTT0dEZDQzU3hqM19Ob1diUW9YOVl4LUl4ekNnel9GX1hlQ2kzLUZ2aUlzU1Vhc0VqSmFVdnBzdkJqaTZMcnRSWk1UWkxjd3lRRE1MOWZyOGI?oc=5)
@@ -26,4 +26,4 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 10 outlets · first report 40 h ago · [news](https://news.google.com/rss/articles/CBMitAFBVV95cUxPUG9xMmtCV0wwdW1aOVlIMHZybVZidC1nazlSRnhwNE5mRlVhY1dOZFBpWVJJeVN1QURPc0hqVWtGY0E0QkY2V3V5QmJGQ2s2VmR6RmN4ejJzX1VQNVpBbmJCV2hTT0dEZDQzU3hqM19Ob1diUW9YOVl4LUl4ekNnel9GX1hlQ2kzLUZ2aUlzU1Vhc0VqSmFVdnBzdkJqaTZMcnRSWk1UWkxjd3lRRE1MOWZyOGI?oc=5)
 - **41** 🎥 **KAAN fighter jet** — Turkey's second prototype of the KAAN combat fighter jet has successfully completed its first flight.
   - Angle: Turkey's new KAAN fighter jet completes maiden flight · Show: flight footage
-  - 5 outlets · first report 31 h ago · [news](https://news.google.com/rss/articles/CBMiigFBVV95cUxPcjJxN3M0QXFsWm0tQ1pTTnpxb3dnTXo2U2tCUmVGTTFDbXBOVWcwZWU2T3F6Ri0xRmVFdUpwbHlQYjh0b2piNTl5a2VSZ2JRUDRTNFU2TURuQkVjaXBYUERQQUVyNWZaZC1zcWd3WV9CczZ3V2VIQXh5aXZFTW5nV004d1VwbEZjS3c?oc=5)
+  - 5 outlets · first report 32 h ago · [news](https://news.google.com/rss/articles/CBMiigFBVV95cUxPcjJxN3M0QXFsWm0tQ1pTTnpxb3dnTXo2U2tCUmVGTTFDbXBOVWcwZWU2T3F6Ri0xRmVFdUpwbHlQYjh0b2piNTl5a2VSZ2JRUDRTNFU2TURuQkVjaXBYUERQQUVyNWZaZC1zcWd3WV9CczZ3V2VIQXh5aXZFTW5nV004d1VwbEZjS3c?oc=5)

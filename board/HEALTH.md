@@ -1,4 +1,4 @@
-# News board — Sun 27 Dec 02:23 Vilnius
+# News board — Sun 27 Dec 02:52 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -29,10 +29,10 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 5 outlets · first report 34 h ago · [news](https://news.google.com/rss/articles/CBMihwJBVV95cUxPeXQwNjFhR01oMVdPemd0UFQyRWJES0ZNRWpDN1JTSWNPdzZQQ0lsMk9vWXdoS2M1dkN2NFN5Vmd1ckI1aUpxOUFGc1IzNmtNR0pDckNPbk5YbXBVQzBoeC1EeXZJTlFKQ0dCQ1RWbXBQRFdUajJoSVNjcjlQaXpBZzVhZVR3aklaZmsyejJNazRISmNOWjd2RmJGQWxIRmJuMVhpU1V5SDRKcVl0dnQ5UzZtLUpQRzNPcFZ3cXUxaFFBM19rYTdWTnBpQW5FdmJMLVc4UFUtT1F3aUdMNGx0M29mRnB1WEhsUHNTeHFlUWQ5UEdpQW5iNEh5TU5XVjJibE5DcElqSQ?oc=5)
 - **43** **MERS cases China WHO lab findings** — The WHO reviewed MERS coronavirus cases and virus evolution after China shared lab results related to three infections.
   - Angle: WHO reviews MERS-CoV cases and virus evolution after China shares lab findings · Show: WHO lab graphics
-  - 14 outlets · first report 40 h ago · [news](https://news.google.com/rss/articles/CBMickFVX3lxTE9VT3k2SkR1am4tcnY4dk1CSjZHSnJsdVB1WFVRVFdLN1k0emYxTy02aUxxMlBFMGZfWG1nckpRSUIyNk1HSUs5aUg0cGNNZllubUlIVEdfVnhsekN0ZmJhRkxPTnI4cl9kbGVPZ2dOaTVIdw?oc=5)
+  - 14 outlets · first report 41 h ago · [news](https://news.google.com/rss/articles/CBMickFVX3lxTE9VT3k2SkR1am4tcnY4dk1CSjZHSnJsdVB1WFVRVFdLN1k0emYxTy02aUxxMlBFMGZfWG1nckpRSUIyNk1HSUs5aUg0cGNNZllubUlIVEdfVnhsekN0ZmJhRkxPTnI4cl9kbGVPZ2dOaTVIdw?oc=5)
 - **42** **Measles outbreak death toll 1495** — Two more children die with measles symptoms as the total death toll reaches 1,495 with 881 new cases logged.
   - Angle: Measles Death Toll Nears 1,500 As Two More Children Die · Show: hospital ward photos
-  - 15 outlets · first report 37 h ago · [news](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5PcGFXR3I3ODFMLThxTzZOY3ltXzFoQVk2dEtFTTFRMnhkbnFuYVJzTmhCcGxhYWJGMzVmTmdhb0l2V28tLXFRallNTQ?oc=5)
+  - 15 outlets · first report 38 h ago · [news](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5PcGFXR3I3ODFMLThxTzZOY3ltXzFoQVk2dEtFTTFRMnhkbnFuYVJzTmhCcGxhYWJGMzVmTmdhb0l2V28tLXFRallNTQ?oc=5)
 - **41** 🇺🇸 **Raw cat food salmonella recall** — Frozen raw cat food has been recalled across 17 states and DC due to potential salmonella contamination.
   - Angle: Salmonella Risk Prompts Raw Cat Food Recall in 17 States · Show: none
-  - 11 outlets · first report 35 h ago · [news](https://news.google.com/rss/articles/CBMivgFBVV95cUxQN29WLVFyeXVWWnh0Zng5VWs3OWFnN0hkSkFUdEpVUHMxclJLYW5lM3JmUDFPS2tfbXJNZE1YUlZCWWF0WHpyYkZoV256TmZFbmYxX01ZajhXZm0ybk5KdDVoYTh2Y1I4VU9RVFhhWjlZNW5TRnFTYVotWGNBV3NPRDZpcG9yYUJtaGVmOGx6aWcwN0FBY1llZVM1TlMxOEhVeHQ3U0Z1ZkpYeWNhbkhJZW5ZVnBrV1F3ekZRVHFn?oc=5)
+  - 11 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMivgFBVV95cUxQN29WLVFyeXVWWnh0Zng5VWs3OWFnN0hkSkFUdEpVUHMxclJLYW5lM3JmUDFPS2tfbXJNZE1YUlZCWWF0WHpyYkZoV256TmZFbmYxX01ZajhXZm0ybk5KdDVoYTh2Y1I4VU9RVFhhWjlZNW5TRnFTYVotWGNBV3NPRDZpcG9yYUJtaGVmOGx6aWcwN0FBY1llZVM1TlMxOEhVeHQ3U0Z1ZkpYeWNhbkhJZW5ZVnBrV1F3ekZRVHFn?oc=5)
