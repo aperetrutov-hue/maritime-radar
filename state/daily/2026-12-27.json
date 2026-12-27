@@ -1,5 +1,5 @@
 {
- "ai_calls": 198,
+ "ai_calls": 199,
  "alerts": [],
  "blocked": [
   {
@@ -411,6 +411,16 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Iran Says Four ‘Violating’ Oil Tankers Explode After Hitting Mines In Hormuz Strait"
+  },
+  {
+   "conf": 80,
+   "reason": "Geopolitical tensions involving potential military aggression",
+   "title": "‘There will be no surrender’: Cuban president hits back at threat of US ‘aggression’"
+  },
+  {
+   "conf": 85,
+   "reason": "Potential military action",
+   "title": "Pressure builds on Cuba as President Trump weighs military action"
   }
  ],
  "items": [
@@ -1637,6 +1647,55 @@
    "score": 30,
    "story": "history-trivia-list",
    "title": "Williamsburg photographer secretly documented life aboard America’s greatest ocean liner",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "pune-tanker-collision",
+   "title": "Tanker Carrying Flammable Chemical Turns Turtle; Driver Critically Injured; Traffic Diverted",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "none",
+   "title": "NASCAR Driver’s Talladega Wreck Follows Him Into New Team Chapter",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "none",
+   "title": "Minerva restoration still needs $600,000 before tourist attraction can sail",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "hms-glasgow-fire-flooding",
+   "title": "Investigation launched after incident on Royal Navy warship in Glasgow",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "none",
+   "title": "5 Best Star Trek: The Original Series Villains, Ranked",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "none",
+   "title": "Chris Jericho Explains Behind-the-Scenes Struggles of AEW Collision Cruise Broadcast",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "local-traffic-stop",
+   "title": "Traffic stop and ID check on McKinney Avenue, Dallas TX",
    "us": true
   }
  ],
