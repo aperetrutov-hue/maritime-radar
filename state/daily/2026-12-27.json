@@ -1,5 +1,5 @@
 {
- "ai_calls": 112,
+ "ai_calls": 113,
  "alerts": [],
  "blocked": [
   {
@@ -271,6 +271,11 @@
    "conf": 80,
    "reason": "Military buildup and potential conflict zone activity.",
    "title": "U.S. Military Buildup Intensifies Near Cuba as Trump Weighs Possible Military Action"
+  },
+  {
+   "conf": 85,
+   "reason": "Interception of fuel shipments to Cuba is linked to US-led sanctions and geopolitical blockades.",
+   "title": "“Brutal”: Eric Daugherty reacts to Dominican Republic intercepting another diesel shipment headed for Cuba"
   }
  ],
  "items": [
@@ -966,6 +971,41 @@
    "story": "john-glenn-history",
    "title": "John Glenn Orbited Earth at 40. He Flew to Space Again at 77. ⭐",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "padma-bridge-traffic-halt",
+   "title": "Dhaka-Khulna highway blocked with felled tree in Rajbari halting traffic for 2hrs",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "highway-accident",
+   "title": "Windsor man critically injured in single-vehicle collision",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 40,
+   "story": "coast-guard-missing-person-search",
+   "title": "What We Know About the Missing Kayaker at Mystic Park in Northern Victoria",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 35,
+   "story": "philippines-boat-rescue-dec-2026",
+   "title": "Coast Guard rescues 14-year-old swimmer from near-drowning in Cagayan de Oro",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "tasmania-boating-tragedy",
+   "title": "Tasmania’s grim 20-year boating toll: 57 dead",
+   "us": false
   }
  ],
  "morning_sent": true,
