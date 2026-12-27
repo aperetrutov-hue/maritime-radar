@@ -1,5 +1,5 @@
 {
- "ai_calls": 92,
+ "ai_calls": 97,
  "alerts": [],
  "blocked": [
   {
@@ -862,7 +862,7 @@
    "us": false
   }
  ],
- "morning_sent": false,
+ "morning_sent": true,
  "world_sent": [
   "malibu-pch-landslide",
   "australia-cyclone-deaths",

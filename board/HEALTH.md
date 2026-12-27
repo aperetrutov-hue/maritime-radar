@@ -1,4 +1,4 @@
-# News board — Sun 27 Dec 08:24 Vilnius
+# News board — Sun 27 Dec 08:53 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -23,7 +23,4 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 5 outlets · first report 40 h ago · [news](https://news.google.com/rss/articles/CBMihwJBVV95cUxPeXQwNjFhR01oMVdPemd0UFQyRWJES0ZNRWpDN1JTSWNPdzZQQ0lsMk9vWXdoS2M1dkN2NFN5Vmd1ckI1aUpxOUFGc1IzNmtNR0pDckNPbk5YbXBVQzBoeC1EeXZJTlFKQ0dCQ1RWbXBQRFdUajJoSVNjcjlQaXpBZzVhZVR3aklaZmsyejJNazRISmNOWjd2RmJGQWxIRmJuMVhpU1V5SDRKcVl0dnQ5UzZtLUpQRzNPcFZ3cXUxaFFBM19rYTdWTnBpQW5FdmJMLVc4UFUtT1F3aUdMNGx0M29mRnB1WEhsUHNTeHFlUWQ5UEdpQW5iNEh5TU5XVjJibE5DcElqSQ?oc=5)
 - **45** 🇺🇸 **Minnesota measles outbreak** — Measles cases in Minnesota have surpassed 400, marking a 30% increase in two weeks.
   - Angle: Minnesota measles cases surge past 400 in alarming outbreak · Show: health department graphics · Next: CDC updated case count
-  - 3 outlets · first report 17 h ago · [news](https://news.google.com/rss/articles/CBMisgFBVV95cUxQRUEzSlRVSzZycDlmaHJvdHlaQTRUSktnNWxCajJVUzB2eXdkUFlwWE4xUUNtVXoxNFlBOThoOXRzV3BKN0JaMVlURkNLRlNzZGt2Y29uYm9jeWxJM0JxMFRzZWlvbnVpNlVoUnRIRmhBeVVfaXBYOVZaV0Rqd29yUzFiZVBlOFNmRDhQLTJOZWVkVWpnX3NlcG5YeEpmYTl0OHdFNU9qT3ppNWhicndiNk13?oc=5)
-- **41** 🇺🇸 **Raw cat food salmonella recall** — Frozen raw cat food has been recalled across 17 states and DC due to potential salmonella contamination.
-  - Angle: Salmonella Risk Prompts Raw Cat Food Recall in 17 States · Show: none
-  - 11 outlets · first report 41 h ago · [news](https://news.google.com/rss/articles/CBMivgFBVV95cUxQN29WLVFyeXVWWnh0Zng5VWs3OWFnN0hkSkFUdEpVUHMxclJLYW5lM3JmUDFPS2tfbXJNZE1YUlZCWWF0WHpyYkZoV256TmZFbmYxX01ZajhXZm0ybk5KdDVoYTh2Y1I4VU9RVFhhWjlZNW5TRnFTYVotWGNBV3NPRDZpcG9yYUJtaGVmOGx6aWcwN0FBY1llZVM1TlMxOEhVeHQ3U0Z1ZkpYeWNhbkhJZW5ZVnBrV1F3ekZRVHFn?oc=5)
+  - 3 outlets · first report 18 h ago · [news](https://news.google.com/rss/articles/CBMisgFBVV95cUxQRUEzSlRVSzZycDlmaHJvdHlaQTRUSktnNWxCajJVUzB2eXdkUFlwWE4xUUNtVXoxNFlBOThoOXRzV3BKN0JaMVlURkNLRlNzZGt2Y29uYm9jeWxJM0JxMFRzZWlvbnVpNlVoUnRIRmhBeVVfaXBYOVZaV0Rqd29yUzFiZVBlOFNmRDhQLTJOZWVkVWpnX3NlcG5YeEpmYTl0OHdFNU9qT3ppNWhicndiNk13?oc=5)
