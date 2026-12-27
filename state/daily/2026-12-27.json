@@ -1,5 +1,5 @@
 {
- "ai_calls": 203,
+ "ai_calls": 208,
  "alerts": [],
  "blocked": [
   {
@@ -1732,6 +1732,27 @@
    "story": "shipping-logistics-explainer",
    "title": "Russia Struggles To Restore Heating And Water In Key Arctic Port",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "toronto-ferry-terminal-incident",
+   "title": "Toronto Island Ferry Search Resumes After 80 Were Stranded",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "new-zealand-wildfire",
+   "title": "Victoria Fire Danger Is Catastrophic for the Wimmera Dec. 29",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "shipping-logistics-explainer",
+   "title": "How Many Trucks One Great Lakes Freighter Replaces",
+   "us": true
   }
  ],
  "morning_sent": true,
