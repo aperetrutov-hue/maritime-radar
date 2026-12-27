@@ -1,5 +1,5 @@
 {
- "ai_calls": 56,
+ "ai_calls": 57,
  "alerts": [],
  "blocked": [
   {
@@ -507,6 +507,13 @@
    "score": 20,
    "story": "brazil-retirement-home-fire",
    "title": "Retirement home fire kills 14, injures 8 in Brazil",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "coron-ferry-fire",
+   "title": "22 rescued after tourist boat sinks off Coron",
    "us": false
   }
  ],
