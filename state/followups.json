@@ -1165,12 +1165,12 @@
   "added": "2026-12-23T10:19:24+00:00",
   "first": "2026-12-21T20:45:19+00:00",
   "last_check": "2026-12-26T16:05:34+00:00",
-  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYUduS1dWZGxPdWZFS1dFalhVYUZtRWpVZHFHZVZlUGkzdFR6ckVjOFFHYUpiUmw5VW5PQ3FxSnRaN1kzTDNOWVdNb1NIOXlYNXNUNFlTX29nRVFmNm5hX1VZTUlab2NZaXdPVkVlbVExNGxwZjV0azgycTJyRG1uWm1ld0VLclhnZFN2QktLZVV1ZmNTWDhrUkZjcnRPZUdDR0JhVXMtRHJaSW85MFp1RzdGONIBugFBVV95cUxPLWdsYk1CblhQNGROeE5zMjZRZlBNYU85NFVwZmY0SzZWVS0wd09fNVJiSjMtRFo1NzlURzdfVk9mVmhxS1BsbUlvZ1prcjA5aTBjbmFYUjlaNjdXZmpvRzBmRk9wZ0xtVW5LZExnT3phSzFLZWZtcVhTbHN3OXZpckl1SVBrdW5aZGVUdHhwTl9ENURXdXpIeW9HbGdKTnRrd2JwLXByX2dfdmh3M29YbHVubFEwRy16dEE?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZTJ6MmQzSHNYSWhzR0I3cmFGbDczdXhxQ0tUR1pidjJtUVV3a0FHWHhJSU8xSHJtd09qcmZEVkZmT3A3WHViVWYzUWFwMmZLUnJvRjZWQ2dpeFgxNEwtRlhhRTA3cnNYeUtXLVpFeU83TnNMYTR5ZV8ycldWOUgtYmNwMXJaMExCWVh0YzIxd1dCek12VVVv?oc=5",
   "next": "rescue operation update",
   "next_date": "2026-12-30",
   "niche": "DISASTER",
-  "one_line": "Rescue operations at the Chinakuri coal mine have entered their 14th day, with 20 workers still feared trapped.",
-  "topic": "Chinakuri mine disaster",
+  "one_line": "Historical look at India's deadliest mining disasters including the Chinakuri mine tragedy.",
+  "topic": "Chinakuri mine disaster history",
   "waves": [
    {
     "at": "2026-12-23T10:19:24+00:00",
@@ -2582,7 +2582,7 @@
    "sunset-park-brooklyn-sinkhole-evacuations"
   ],
   "first": "2026-12-18T19:36:37+00:00",
-  "last_check": "2026-12-24T17:54:39+00:00",
+  "last_check": "2026-12-27T18:07:14+00:00",
   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQaHJsRHExLTZidUVySU9XUkQtaXJyMi1JU1dqaXZyZWxwQ292dEtXajR5U2pyU3VtYVJsRHR3YkdSenNwWFpaZ1hOajNaQ0lqMmlHeHB6VlFqdGZhOWM2RjNRNHEwZHduUzVkdkE3M19zaVgwMDZKdVdIaGpHczNFb0tmWUg3aHlHcFcyT0o2RXprUXYwXzZkRzduanVRZnNXQTJYTzZtM1pEWnBxMEZCbUhvM0VRNFozMnJBNERyc21OcHBJblRhbF9yN3RYWHBzc2c?oc=5",
   "next": "Water and road repairs update",
   "next_date": "2026-12-23",
@@ -3832,6 +3832,7 @@
  "christmas-noreaster-2026": {
   "added": "2026-12-26T04:23:06+00:00",
   "aka": [
+   "christmas-2026-noreaster",
    "christmas-nor-easter-2026",
    "christmas-nor-easter-bomb-cyclone",
    "noreaster-december-2026",
@@ -5308,12 +5309,24 @@
  "east-coast-noreaster": {
   "added": "2026-12-26T00:18:57+00:00",
   "first": "2026-12-25T20:00:57+00:00",
-  "last_check": "2026-12-26T00:18:57+00:00",
+  "last_check": "2026-12-27T18:07:14+00:00",
   "link": "https://youtu.be/wBWlaiqac1U",
+  "next": "Official reports on power restoration and damage assessments",
+  "next_date": "2026-12-29",
   "niche": "WEATHER",
   "one_line": "A Super El Niño-fueled Nor'easter caused flooding and power outages across the East Coast.",
   "topic": "East Coast Nor'easter",
-  "waves": []
+  "waves": [
+   {
+    "at": "2026-12-27T18:07:14+00:00",
+    "headline": "Potential bomb cyclone nor’easter threatens heavy rain, snow and wind across Northeast",
+    "kind": "other",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbkoxWER4czM0SnBZZy1JX0Yxc2pkbjNGQ29MRGNlX19vN19MTXE0WnpyWDRNbTdWR2tsS2xtdl9TZ1BPVUJoUVcxbWtjMWhrUVlqdk1weld2UXVvS1g0QjhERm1HQm1OdzFLNVQ2b0hnV1pESkhScWlrZ1F0djVOSGU2d1VpRGRwVS1z?oc=5",
+    "outlets": 4,
+    "size": 8,
+    "what": "Meteorologists have identified that the ongoing Nor'easter is intensifying into a potential bomb cyclone, threatening further severe weather across the Northeast."
+   }
+  ]
  },
  "ecuador-el-nino-floods-landslides": {
   "added": "2026-12-21T04:04:38+00:00",
@@ -9723,7 +9736,7 @@
   "next": "NTSB preliminary report",
   "next_date": "2027-01-27",
   "niche": "ENG",
-  "one_line": "New 3D reconstruction details emerge regarding the Laredo warehouse collapse.",
+  "one_line": "New 3D reconstruction details released regarding the Laredo warehouse collapse.",
   "topic": "Laredo warehouse collapse",
   "waves": [
    {
@@ -11380,7 +11393,7 @@
  "midwest-winter-storm-outage": {
   "added": "2026-12-24T11:34:04+00:00",
   "first": "2026-12-23T15:48:21+00:00",
-  "last_check": "2026-12-25T23:49:30+00:00",
+  "last_check": "2026-12-27T18:07:14+00:00",
   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcXZlMExoUk1qU2d6UWptWTlOa29tNVh3QVp3Umc1WUpwNXlyR2hjSklXNmFneDNRSmVUTTh6M1BvUEpvbWVFN3Z0TFdQRGEzcjBZbmo1QTNIVDFHT1pLeERSaFQ4SmJ6ZWhLVndtckppNFJ4dmtPYnVkZElPMEJWUnNiUTVJWmgzZ3dXaGxLemxyeWFSY2d5a05UcG5USkJua1E?oc=5",
   "next": "power restoration updates",
   "next_date": "2026-12-25",
@@ -12472,11 +12485,11 @@
   "added": "2026-12-27T12:44:54+00:00",
   "first": "2026-12-27T05:41:00+00:00",
   "last_check": "2026-12-27T12:44:54+00:00",
-  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPczQzWDNCaVFnNmd5LU5WZklvRWtUSF91UF9GUC1UZ0hGZW04WFFKNVRSUnp1QlFZblhVa0s1VnY0WW9wR3gtaHJaSTR6d2RRZWRUQTJqT0cyV212OHFSS1BnQnBnRjdHTWhZMGFPRklOUTZzc1lJY0RDSTJlcko0S0hqZXJyQXFqeFpNZF9MWkdlZ1hLZ0gtMlptVmJubTRmcnM4aVQxZHdIelhrMlMxNzFyTl8?oc=5",
-  "next": "NTSB-style preliminary investigation report",
+  "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOTW9CdUpsZUZLUzZFNWlBYU4tNWIyREgtd3ZGM1Y0dmlVR1g1c0ZqTXh2NThmWDhDLWQ1VXJ1U0kwT3dGMU5zazdkcnRqa1Z6VzE3ci1TNEFLb2NFS3J6RGFlR2VZaW8wUS1hOV9QRTZNWEpUNDRTemJINi1GRXZpbjV4RTNWWjRGZk5LS3ppcWV1Wk56eG1TZEwtbjZBUEVROVhWWndCZy05OGRKX2tYTklZUWpnVlRoVS13N3A2LXZKUkhjRjZPTmhIb1g5UlkzaHdzTTFPUdIB3AFBVV95cUxNcTVvVWllVHVNSzg0MkNIT1ZFcV9yZE9LR25uVDZpaF9KQndMemM5LUFaaFRxS0xBZWJHS3c2c2h1bzdFVl9lVTdIdHl4OFZZNTF2eU9US2NOQ1dEZjZTcC1WRURtOHFTSU9PbXVvYllMcjEyTXE2eFN3Zms4ZmM1RHZ0eDNrYmpYQUNwa0NFT0llNWt2UWFuaUtWNDBScmg5R3p5dkhLSFFfd0lVZnc3QTkzWXBkMExydTIwSzdyODNqVHZ4a29oSENFQ3lsVHBoeXFBa3pmRmV5NFhW?oc=5",
+  "next": "investigation report",
   "next_date": "2027-01-27",
   "niche": "FLIGHT",
-  "one_line": "Four people were killed when a Simrik Air helicopter carrying hydropower equipment crashed in Dolakha, Nepal.",
+  "one_line": "All four people on board were killed when a helicopter carrying hydropower equipment crashed into a river cable in Nepal.",
   "topic": "Nepal helicopter crash",
   "waves": [
    {
@@ -14432,11 +14445,11 @@
   "first": "2026-12-25T14:01:00+00:00",
   "last_check": "2026-12-27T14:42:18+00:00",
   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaU9MRzRUQW5NNFBvWkh4QVdreHNkb2M5MmYxUVFpTS16TklNSzNVYXh6RXExZWxyVTUxODZqQkpnN3M2WGhKck9ZRHE3NnRndVBleWFkU0FaTEhRa1pwWm4zNGt0bEhWVzRwME80bmVrTFdaM1IwMDBvTWtwMWpGSnZmUG1pOTBCb1pPSXh0Z2c0RWdfMUNaejZYZmlDQkpZZmgxUk9RSQ?oc=5",
-  "next": "reopening timeline announcement",
+  "next": "reopening assessment",
   "next_date": "2027-01-05",
   "niche": "DISASTER",
-  "one_line": "A massive landslide has forced the indefinite closure of the Pacific Coast Highway near Malibu following severe winter storms.",
-  "topic": "Pacific Coast Highway landslide",
+  "one_line": "A massive landslide has shut down six miles of California's Pacific Coast Highway indefinitely.",
+  "topic": "PCH landslide closure",
   "waves": [
    {
     "at": "2026-12-27T14:42:18+00:00",
@@ -14498,6 +14511,16 @@
     "what": "A severe winter storm across the Pacific Northwest knocked out power for hundreds of thousands of customers and severely disrupted Christmas travel."
    }
   ]
+ },
+ "pacifica-king-tide-seawall": {
+  "added": "2026-12-27T18:07:14+00:00",
+  "first": "2026-12-27T00:01:14+00:00",
+  "last_check": "2026-12-27T18:07:14+00:00",
+  "link": "https://youtu.be/FFD6yqZkI0E",
+  "niche": "DISASTER",
+  "one_line": "King tides are causing significant coastal flooding and threatening a seawall in Pacifica, California.",
+  "topic": "Pacifica king tide flooding",
+  "waves": []
  },
  "palm-beach-learjet-50000-fpm-descent": {
   "added": "2026-12-18T15:03:28+00:00",
@@ -15313,7 +15336,7 @@
  "postal-worker-returns-to-work-after-viral-video": {
   "added": "2026-12-16T21:53:21+00:00",
   "first": "2026-12-16T00:17:21+00:00",
-  "last_check": "2026-12-26T00:18:57+00:00",
+  "last_check": "2026-12-27T18:07:14+00:00",
   "link": "https://youtu.be/4L2JdUDXh-4",
   "next": "Court appearance or formal charges",
   "next_date": "2026-12-28",
@@ -15823,7 +15846,7 @@
  "sanford-submerged-car-body-found": {
   "added": "2026-12-19T17:21:26+00:00",
   "first": "2026-12-18T22:09:26+00:00",
-  "last_check": "2026-12-24T17:54:39+00:00",
+  "last_check": "2026-12-27T18:07:14+00:00",
   "link": "https://youtu.be/rVxg0WrGGfQ",
   "next": "police report",
   "next_date": "2026-12-21",
@@ -16709,7 +16732,7 @@
  "seattle-winter-storm-power-outage": {
   "added": "2026-12-22T14:37:41+00:00",
   "first": "2026-12-21T13:20:00+00:00",
-  "last_check": "2026-12-25T23:20:15+00:00",
+  "last_check": "2026-12-27T18:07:14+00:00",
   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPeU9YR0FSeVU4NHhLMVowTGxYUjFTcm12Vk1kMmdEWjRBbzVjYy05R1gwT3N3YWM3S2F3SHRoRzFIcklDaE52SDIzY1puak15SHVvWVVlbm51UjVwNzl6Zk04NmFOVDJTcEtBX3NaQ1JobTRsbzE0NGVuRDRqbjg5UzJTZjROQWc?oc=5",
   "next": "power restoration updates",
   "next_date": "2026-12-23",
@@ -17021,7 +17044,7 @@
    "serbia-tnt-plant-blast-deaths"
   ],
   "first": "2026-12-17T19:19:06+00:00",
-  "last_check": "2026-12-26T00:18:57+00:00",
+  "last_check": "2026-12-27T18:07:14+00:00",
   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQOC13a0NpNjAxcmtyZjFMeXNSNUpnakxCRHVCSHpjS21iaVZUbnpvUS1pQW04SWVDdjBTaUxycDl0ZTd4RG8zTHRGbmZ2SkZ6emtGWjZFMkNvaFpzb3lidl9BbWFiLTJHWG9YOFhqcXZ6eC1DVVh6dEU1QW9XVS1uc2FMcWw4bVFvSUNnMTlXS1M2SUhvRmN6Qk13?oc=5",
   "next": "International diplomatic response to the alleged drone involvement",
   "next_date": "2026-12-28",
@@ -17382,7 +17405,7 @@
  "serbia-tnt-plant-explosion-external-interference": {
   "added": "2026-12-19T17:55:55+00:00",
   "first": "2026-12-18T19:53:14+00:00",
-  "last_check": "2026-12-24T17:54:39+00:00",
+  "last_check": "2026-12-27T18:07:14+00:00",
   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9pMjZlbG1YeExseExWaHBYdFUxTFlSN051NUthT1JVNU81WS1JNmNVLWQxeGJicmZxWFlCVkY0RzkwcVFvdVJvTGdsYWdSZ1k1cHVHU0Rfb1FJOGNXYWEzM0FONDN3Tlc0WnRJQ3hENHd5Nkk1Zl9N?oc=5",
   "next": "Official investigation findings release",
   "next_date": "2027-01-19",
@@ -17425,7 +17448,7 @@
  "severe-storms-tornado-risk-oklahoma-texas": {
   "added": "2026-12-22T14:08:33+00:00",
   "first": "2026-12-21T14:28:43+00:00",
-  "last_check": "2026-12-25T23:20:15+00:00",
+  "last_check": "2026-12-27T18:07:14+00:00",
   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdnlrZTNPNmt5YVJiTzl5VllZSThJbmpiZ19FUnhSUTFKOExDN19vTUxDRElLRE9TTDJHR2s1T0lrblg1aHZxTmpjQmpJZENKTXlCY0xacER2TkRYSURsSXVTX2JqS1BJak1YeTJpOVM2QUtmeDZCTUVibEtYQ2FhREtMWnhpM1lEMzJsaUhBLVBIOF9KM2xFd2V0UGE2eHN6ZDVCb1F3bUU0cnZMbXpsOURzZExjVU1QdDRMSEZ0SWFnNy1ENEx6MWJR?oc=5",
   "next": "Storm damage assessment",
   "next_date": "2026-12-23",

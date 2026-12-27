@@ -1,14 +1,14 @@
-# News board — Sun 27 Dec 19:38 Vilnius
+# News board — Sun 27 Dec 20:07 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## BOAT
 - **60** 🇺🇸 🎥 **Sandusky Bay boat rescue** — The Coast Guard rescued two teenagers from a disabled vessel in Sandusky Bay using a helicopter hoist.
   - Angle: Coast Guard rescues two teenagers from disabled boat in Sandusky Bay · Show: coast guard hoist
-  - 3 outlets · first report 20 h ago · [news](https://news.google.com/rss/articles/CBMingFBVV95cUxQdVFvbVp6VFgzSV9tck4xRE1GaE1OWE5wMEhPZ1hfblE3dDJkSTZYZzkxdzBKekFzdlNqclBjV1MtN0Iwdjk3NUpMSk1RUm1JZ0FBSnI5MDlJTzZxMk9IdWR2akRqZkZlV1lTTEl6cC1FSXU4WU5WVFhaNkUxWWpKVlpzV0EyN25YUXZHMjRpVlgwWmtjaHZtUWg5T2NxQQ?oc=5)
+  - 3 outlets · first report 21 h ago · [news](https://news.google.com/rss/articles/CBMingFBVV95cUxQdVFvbVp6VFgzSV9tck4xRE1GaE1OWE5wMEhPZ1hfblE3dDJkSTZYZzkxdzBKekFzdlNqclBjV1MtN0Iwdjk3NUpMSk1RUm1JZ0FBSnI5MDlJTzZxMk9IdWR2akRqZkZlV1lTTEl6cC1FSXU4WU5WVFhaNkUxWWpKVlpzV0EyN25YUXZHMjRpVlgwWmtjaHZtUWg5T2NxQQ?oc=5)
 - **54** 🇺🇸 🎥 **Sandusky Bay boat rescue** — The Coast Guard successfully hoisted two teenagers from a disabled vessel in Sandusky Bay.
   - Angle: Coast Guard Rescues Two Teenagers from Disabled Boat in Sandusky Bay · Show: Coast Guard hoist video
-  - 2 outlets · first report 20 h ago · [news](https://news.google.com/rss/articles/CBMingFBVV95cUxQdVFvbVp6VFgzSV9tck4xRE1GaE1OWE5wMEhPZ1hfblE3dDJkSTZYZzkxdzBKekFzdlNqclBjV1MtN0Iwdjk3NUpMSk1RUm1JZ0FBSnI5MDlJTzZxMk9IdWR2akRqZkZlV1lTTEl6cC1FSXU4WU5WVFhaNkUxWWpKVlpzV0EyN25YUXZHMjRpVlgwWmtjaHZtUWg5T2NxQQ?oc=5)
+  - 2 outlets · first report 21 h ago · [news](https://news.google.com/rss/articles/CBMingFBVV95cUxQdVFvbVp6VFgzSV9tck4xRE1GaE1OWE5wMEhPZ1hfblE3dDJkSTZYZzkxdzBKekFzdlNqclBjV1MtN0Iwdjk3NUpMSk1RUm1JZ0FBSnI5MDlJTzZxMk9IdWR2akRqZkZlV1lTTEl6cC1FSXU4WU5WVFhaNkUxWWpKVlpzV0EyN25YUXZHMjRpVlgwWmtjaHZtUWg5T2NxQQ?oc=5)
 - **54** 🇺🇸 📹 **Winterport boat fire** — A man was found dead following a boat fire in Winterport on Christmas Day.
   - Angle: Man found dead after Christmas Day boat fire in Winterport · Show: boat fire aftermath · Next: fire marshal report
   - 5 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMiowFBVV95cUxPd25wQnFSNmFGcFNtaTdJbUNyNUZIWXJIXzFZMTZQcXpiZXBOSmRZejNYWnFXTHY4UnJERFFXejZCZmhVRW1xR2xJVXhrUUhvRDJNU2YxVERvZHI2SVB2Sk96anhlMFY5ek5JeTVoWG90TzlhOGw4VS1vM2FDX1lnRHpDZFFxdUxoTG9oemZNSkdscHprSV9KaWZCaW1nS3g5dk5J?oc=5)
@@ -17,28 +17,28 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 9 outlets · first report 14 h ago · [news](https://news.google.com/rss/articles/CBMijwFBVV95cUxQaGxIdEw2ZHktUGVIQmJWbENZd2hYVmJ6Ny1wV0xaeldMYzNvRXBzdk16MXFYUy1IRUZvR1VzNUQ1OElUY0lrR29KRFhTV1F1LVQ1OGF1QklUT1J6UTBXcGdsU1NkaFNocGhyRWZBTFp0QnFGamM2NGdwTjB6WmhUbndaWWdQZjFueUppdF90bw?oc=5)
 - **52** 📹 **HMS Glasgow flooding** — Fire crews were called to the BAE Systems shipyard after the Royal Navy warship HMS Glasgow began taking on water.
   - Angle: Royal Navy warship HMS Glasgow takes on water at shipyard, investigation launched · Show: shipyard photos · Next: investigation findings
-  - 8 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5EdEh5UTAya1JXWVdzUExvbTFOcDhjOE45YzRmRG54Ry1hVllhbk5lTFk2NGJtbWRwWWdqWExaOVRoQWl5MWc5dlBFekVjdG1GelFFRUJwMlpHeUE?oc=5)
+  - 8 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5EdEh5UTAya1JXWVdzUExvbTFOcDhjOE45YzRmRG54Ry1hVllhbk5lTFk2NGJtbWRwWWdqWExaOVRoQWl5MWc5dlBFekVjdG1GelFFRUJwMlpHeUE?oc=5)
 - **52** 📹 **Philippines tourist boat sinking** — All 22 people, including five foreigners, were rescued after a tourist boat sank near Coron Reef in the Philippines.
   - Angle: 22 rescued after tourist boat sinks off Coron Reef · Show: rescue footage
   - 8 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMijwFBVV95cUxQaGxIdEw2ZHktUGVIQmJWbENZd2hYVmJ6Ny1wV0xaeldMYzNvRXBzdk16MXFYUy1IRUZvR1VzNUQ1OElUY0lrR29KRFhTV1F1LVQ1OGF1QklUT1J6UTBXcGdsU1NkaFNocGhyRWZBTFp0QnFGamM2NGdwTjB6WmhUbndaWWdQZjFueUppdF90bw?oc=5)
 - **49** 🇺🇸 **Winterport boat fire death** — A man was found dead following a fire on a dry-docked sailboat in Winterport on Christmas night.
   - Angle: Man Killed in Christmas Night Boat Fire in Winterport · Show: aftermath photos
-  - 4 outlets · first report 22 h ago · [news](https://news.google.com/rss/articles/CBMipgFBVV95cUxNTjg1OE83MUdPaHZXX0pEWnhZcGJ3bWZRSmNsVERCNFc4ZUYySlM5WVRZZXhXNXplRWV5QWtyc1A3SzNOb3B5VDkwb3QwWFY2Y0JlYnJvQ0NlSVJwZXE2d2toMFhHTFJfWmV4ZUJVc0x1RFBMWEtYWFNyc3hBSERSQWxhcDEzMTB2cy01aEpVNU8ydmswQ2xGRW9jRzZFeGdPTnprQUdn?oc=5)
+  - 4 outlets · first report 23 h ago · [news](https://news.google.com/rss/articles/CBMipgFBVV95cUxNTjg1OE83MUdPaHZXX0pEWnhZcGJ3bWZRSmNsVERCNFc4ZUYySlM5WVRZZXhXNXplRWV5QWtyc1A3SzNOb3B5VDkwb3QwWFY2Y0JlYnJvQ0NlSVJwZXE2d2toMFhHTFJfWmV4ZUJVc0x1RFBMWEtYWFNyc3hBSERSQWxhcDEzMTB2cy01aEpVNU8ydmswQ2xGRW9jRzZFeGdPTnprQUdn?oc=5)
 - **49** 🇺🇸 **Winterport sailboat fire** — A man was found dead following a fire on a dry-docked sailboat in Winterport on Christmas night.
   - Angle: Man found dead after sailboat fire in Winterport · Show: fire aftermath
   - 2 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPeHI0YVNNZFIzTWRlWlJzdldlRGIxMlVuMmFVQmIzb0IwSVY2VUFPcFJ6Skd1emRVb3l2QnFvYU9Gb1ZWUkd2QVF1djA1ZHlmZ1RrVUhrZnNmZ3p4X2hfOUNIZ2M1YmxuV0huSlFIQUEyRjZSYjlTeFVBQU5zZElxNmpBVTRSQmxvMnQ5MjVtcEROMG8xWlJ0SlFDNGN3Um85NW1pV3J1cml5QQ?oc=5)
 - **48** 📹 **Jindo ship collision oil spill** — A cargo ship collision off Jindo, South Korea, resulted in an estimated 422,000-liter oil spill.
   - Angle: 422,000 Liters of Oil Spilled in South Korea Ship Collision · Show: oil spill aerials · Next: cleanup progress report
-  - 7 outlets · first report 39 h ago · [news](https://news.google.com/rss/articles/CBMihwFBVV95cUxPSEtIaFN4cGVyT21Qb0k0Y2FhaTFfOTkwZnFHcVR5WHdDVkYzeWszd0VmMkhQeVl3cE5xOHJWY1JQa3ZhR0YtejBMTW1WRGVmRXNUV0MwM2lyQUNJTGlkV0J3V1FOTjBkdmJtR1ZSdE0xZGJYakhFSTQ0czlmNU90QVB1UFFmRUE?oc=5)
+  - 7 outlets · first report 40 h ago · [news](https://news.google.com/rss/articles/CBMihwFBVV95cUxPSEtIaFN4cGVyT21Qb0k0Y2FhaTFfOTkwZnFHcVR5WHdDVkYzeWszd0VmMkhQeVl3cE5xOHJWY1JQa3ZhR0YtejBMTW1WRGVmRXNUV0MwM2lyQUNJTGlkV0J3V1FOTjBkdmJtR1ZSdE0xZGJYakhFSTQ0czlmNU90QVB1UFFmRUE?oc=5)
 - **48** 📹 **South Korea ship collision oil spill** — A ship collision off the coast of Jindo, South Korea, has resulted in an estimated 422,000-liter oil spill.
   - Angle: 422,000 Liters of Oil Spilled in Ship Collision Off South Korea · Show: oil spill aerials · Next: environmental impact report
-  - 7 outlets · first report 39 h ago · [news](https://news.google.com/rss/articles/CBMihwFBVV95cUxPSEtIaFN4cGVyT21Qb0k0Y2FhaTFfOTkwZnFHcVR5WHdDVkYzeWszd0VmMkhQeVl3cE5xOHJWY1JQa3ZhR0YtejBMTW1WRGVmRXNUV0MwM2lyQUNJTGlkV0J3V1FOTjBkdmJtR1ZSdE0xZGJYakhFSTQ0czlmNU90QVB1UFFmRUE?oc=5)
+  - 7 outlets · first report 40 h ago · [news](https://news.google.com/rss/articles/CBMihwFBVV95cUxPSEtIaFN4cGVyT21Qb0k0Y2FhaTFfOTkwZnFHcVR5WHdDVkYzeWszd0VmMkhQeVl3cE5xOHJWY1JQa3ZhR0YtejBMTW1WRGVmRXNUV0MwM2lyQUNJTGlkV0J3V1FOTjBkdmJtR1ZSdE0xZGJYakhFSTQ0czlmNU90QVB1UFFmRUE?oc=5)
 - **47** **Ecuador boat sinking** — Six people are dead and three remain missing after a boat sank off the coast of Ecuador.
   - Angle: 6 Dead, 3 Missing After Boat Sinks Off Ecuador Coast · Show: rescue operation photos
-  - 2 outlets · first report 55 min ago · [news](https://news.google.com/rss/articles/CBMioAFBVV95cUxNOW91ZU94b2syeUtObEJMZExYNmFKRGNtVG9HT2NjN1duQnQwUjJNeGpDa1EwSEdRVjBKNUoxZk1rbnF5ZU5tRjRaa1B1V3dfdFNLVjdaV056Q3BpTFppZlptcEU4N3pfVU1SZlNWOFFDVDVsdUxyY09sWWRwS2Y5Zzg0bUZkN0ktUjRwdDJ3UC1QT2dFOEx3eFpKSWFsQ1g2?oc=5)
+  - 2 outlets · first report 1 h ago · [news](https://news.google.com/rss/articles/CBMioAFBVV95cUxNOW91ZU94b2syeUtObEJMZExYNmFKRGNtVG9HT2NjN1duQnQwUjJNeGpDa1EwSEdRVjBKNUoxZk1rbnF5ZU5tRjRaa1B1V3dfdFNLVjdaV056Q3BpTFppZlptcEU4N3pfVU1SZlNWOFFDVDVsdUxyY09sWWRwS2Y5Zzg0bUZkN0ktUjRwdDJ3UC1QT2dFOEx3eFpKSWFsQ1g2?oc=5)
 - **46** 📹 **HMS Glasgow water ingress** — Emergency crews were called to a BAE Systems shipyard after the Royal Navy warship HMS Glasgow began taking on water.
   - Angle: Emergency Services Scramble as Royal Navy Warship HMS Glasgow Takes on Water · Show: shipyard emergency · Next: damage assessment report
-  - 3 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5EdEh5UTAya1JXWVdzUExvbTFOcDhjOE45YzRmRG54Ry1hVllhbk5lTFk2NGJtbWRwWWdqWExaOVRoQWl5MWc5dlBFekVjdG1GelFFRUJwMlpHeUE?oc=5)
+  - 3 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5EdEh5UTAya1JXWVdzUExvbTFOcDhjOE45YzRmRG54Ry1hVllhbk5lTFk2NGJtbWRwWWdqWExaOVRoQWl5MWc5dlBFekVjdG1GelFFRUJwMlpHeUE?oc=5)
 - **46** 📹 **Coron tourist boat sinking** — All 22 people on board were rescued after a tourist boat sank near Coron Reef in the Philippines.
   - Angle: 22 Rescued After Tourist Boat Sinks Off Coron Reef · Show: rescue footage
   - 8 outlets · first report 14 h ago · [news](https://news.google.com/rss/articles/CBMijwFBVV95cUxQaGxIdEw2ZHktUGVIQmJWbENZd2hYVmJ6Ny1wV0xaeldMYzNvRXBzdk16MXFYUy1IRUZvR1VzNUQ1OElUY0lrR29KRFhTV1F1LVQ1OGF1QklUT1J6UTBXcGdsU1NkaFNocGhyRWZBTFp0QnFGamM2NGdwTjB6WmhUbndaWWdQZjFueUppdF90bw?oc=5)
@@ -47,13 +47,10 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 5 outlets · first report 37 h ago · [news](https://news.google.com/rss/articles/CBMihwFBVV95cUxPSEtIaFN4cGVyT21Qb0k0Y2FhaTFfOTkwZnFHcVR5WHdDVkYzeWszd0VmMkhQeVl3cE5xOHJWY1JQa3ZhR0YtejBMTW1WRGVmRXNUV0MwM2lyQUNJTGlkV0J3V1FOTjBkdmJtR1ZSdE0xZGJYakhFSTQ0czlmNU90QVB1UFFmRUE?oc=5)
 - **41** **Boat fire injury** — Two children, aged 2 and 4, have suffered burns in a boat fire.
   - Angle: Children aged 2 and 4 suffer burns in horror boat fire · Show: burnt boat photos
-  - 2 outlets · first report 5 h ago · [news](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPRFpnR2RVYmpLYk1LcHlVckY2T3cxa20wSHZkUHJTbFNJWlEyLVRMNnRGZzQ1anJvVEMzNElQMmg2RzhMUVpxMk04dzllTFg0Q1ZJVlhsWlpYTWt1YktfTVJrVGlvQWRqVUtyZ3dISUNhTWRKcFhzX0xDOXFwblRoQkk0Tlh0a254anQ3cUVaT2EyeUZHaUFKNHhJYWd3ZjlteHJKWmZySGViaWdXMUhwQlhlM3RyZ0JFRmp4cms1NkVDa253Y0EtM0gtMTVSbjVoWVcwZGZsQ1Q2dTNVOXE1NzhBdDNaeEE?oc=5)
+  - 2 outlets · first report 6 h ago · [news](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPRFpnR2RVYmpLYk1LcHlVckY2T3cxa20wSHZkUHJTbFNJWlEyLVRMNnRGZzQ1anJvVEMzNElQMmg2RzhMUVpxMk04dzllTFg0Q1ZJVlhsWlpYTWt1YktfTVJrVGlvQWRqVUtyZ3dISUNhTWRKcFhzX0xDOXFwblRoQkk0Tlh0a254anQ3cUVaT2EyeUZHaUFKNHhJYWd3ZjlteHJKWmZySGViaWdXMUhwQlhlM3RyZ0JFRmp4cms1NkVDa253Y0EtM0gtMTVSbjVoWVcwZGZsQ1Q2dTNVOXE1NzhBdDNaeEE?oc=5)
 - **41** **HMS Glasgow water leak** — Emergency crews were called to a BAE Systems shipyard after the Royal Navy warship HMS Glasgow began taking on water.
   - Angle: Emergency Services Scrambled as Royal Navy Warship HMS Glasgow Takes on Water · Show: shipyard photos · Next: official damage assessment
-  - 3 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5EdEh5UTAya1JXWVdzUExvbTFOcDhjOE45YzRmRG54Ry1hVllhbk5lTFk2NGJtbWRwWWdqWExaOVRoQWl5MWc5dlBFekVjdG1GelFFRUJwMlpHeUE?oc=5)
+  - 3 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5EdEh5UTAya1JXWVdzUExvbTFOcDhjOE45YzRmRG54Ry1hVllhbk5lTFk2NGJtbWRwWWdqWExaOVRoQWl5MWc5dlBFekVjdG1GelFFRUJwMlpHeUE?oc=5)
 - **41** 📹 **South Korea ship collision** — A ship collision off Jindo, South Korea, resulted in a 422,000-liter oil spill.
   - Angle: Ship collision spills 422,000 liters of oil off South Korea · Show: oil spill aerials · Next: cleanup update
-  - 9 outlets · first report 39 h ago · [news](https://news.google.com/rss/articles/CBMihwFBVV95cUxPSEtIaFN4cGVyT21Qb0k0Y2FhaTFfOTkwZnFHcVR5WHdDVkYzeWszd0VmMkhQeVl3cE5xOHJWY1JQa3ZhR0YtejBMTW1WRGVmRXNUV0MwM2lyQUNJTGlkV0J3V1FOTjBkdmJtR1ZSdE0xZGJYakhFSTQ0czlmNU90QVB1UFFmRUE?oc=5)
-- **41** **Water taxi capsizing** — A water taxi capsized between St. Kitts and Nevis, resulting in one confirmed fatality.
-  - Angle: Water taxi capsizes between St. Kitts and Nevis, one dead · Show: rescue scene
-  - 2 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMilgFBVV95cUxOYWhSdi04UTE0UnF5WVdwWlF1NmdnUjZreFpuek5zOV82TzU1dzkwVEhTWHdjbGVjbFVQRHJsdnc4ZGEtdF9nNWt3Vk9aNGc4Sk9wQkF0WlBRXzFzdkM2d0g1VVBubnMySDhiUWwyUGs5OUdUaWtFaHY1ZW4zcXkxc2UxQmFyYlRIUFhqYmZZaV9tWHFnZWc?oc=5)
+  - 9 outlets · first report 40 h ago · [news](https://news.google.com/rss/articles/CBMihwFBVV95cUxPSEtIaFN4cGVyT21Qb0k0Y2FhaTFfOTkwZnFHcVR5WHdDVkYzeWszd0VmMkhQeVl3cE5xOHJWY1JQa3ZhR0YtejBMTW1WRGVmRXNUV0MwM2lyQUNJTGlkV0J3V1FOTjBkdmJtR1ZSdE0xZGJYakhFSTQ0czlmNU90QVB1UFFmRUE?oc=5)

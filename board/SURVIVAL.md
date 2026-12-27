@@ -1,4 +1,4 @@
-# News board — Sun 27 Dec 19:38 Vilnius
+# News board — Sun 27 Dec 20:07 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -14,10 +14,10 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 3 outlets · first report 35 h ago · [news](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZzRUUV9LNDBGVXZrYVA3M204RURRRFlzZXkzTDUwY3VPM096bFVyT3IyOGl6WjI3XzJ4SUVIckhVVWxWZk5FWldweFAxTFd4TGhKMzRzS2FLZ0xCbnBzOWdpYjFjZDJSOXlYaFdmRGVLNGZWSWhKbW90SzdQMGFNdDVHRnhPeXlJSzVrbnJOa1pWbDJINkwyWmhndzNSM2FmU3kxUFRpb2tkOVJUZTB2Z1dSanh1NHJ0ZUVMVVBiS3A?oc=5)
 - **52** 🇺🇸 📹 **Staten Island missing boy** — A 5-year-old autistic boy who went missing on Christmas was found dead near his Staten Island home.
   - Angle: Missing 5-year-old boy found dead on Staten Island · Show: search footage
-  - 3 outlets · first report 43 h ago · [news](https://news.google.com/rss/articles/CBMingFBVV95cUxNVkhPSzBMRjBtQnhNQ1gzZUN2dE8zSEt2M0pHVlk3cUt0Q0tTZlJlVHNZdjY2X25zN0ZORDRBTWIxTmctVjgwUUQwM3BqRnR5X281UkUybXVYTkJPY0pFQmpnaFBJdFpIVTBBQzVKNGtfc3JvSldlQ1RIUjVzWXp0ZmZtSk5iSnFteFFEUjhXdXhZOWszMmNac2hGR3lwZw?oc=5)
+  - 3 outlets · first report 44 h ago · [news](https://news.google.com/rss/articles/CBMingFBVV95cUxNVkhPSzBMRjBtQnhNQ1gzZUN2dE8zSEt2M0pHVlk3cUt0Q0tTZlJlVHNZdjY2X25zN0ZORDRBTWIxTmctVjgwUUQwM3BqRnR5X281UkUybXVYTkJPY0pFQmpnaFBJdFpIVTBBQzVKNGtfc3JvSldlQ1RIUjVzWXp0ZmZtSk5iSnFteFFEUjhXdXhZOWszMmNac2hGR3lwZw?oc=5)
 - **51** 🇺🇸 **Staten Island child death** — A missing 5-year-old boy with autism was found dead in the water on Staten Island on Christmas.
   - Angle: Tragedy in Staten Island: Missing 5-Year-Old Boy Found Dead · Show: search scene
-  - 3 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMingFBVV95cUxNVkhPSzBMRjBtQnhNQ1gzZUN2dE8zSEt2M0pHVlk3cUt0Q0tTZlJlVHNZdjY2X25zN0ZORDRBTWIxTmctVjgwUUQwM3BqRnR5X281UkUybXVYTkJPY0pFQmpnaFBJdFpIVTBBQzVKNGtfc3JvSldlQ1RIUjVzWXp0ZmZtSk5iSnFteFFEUjhXdXhZOWszMmNac2hGR3lwZw?oc=5)
+  - 3 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMingFBVV95cUxNVkhPSzBMRjBtQnhNQ1gzZUN2dE8zSEt2M0pHVlk3cUt0Q0tTZlJlVHNZdjY2X25zN0ZORDRBTWIxTmctVjgwUUQwM3BqRnR5X281UkUybXVYTkJPY0pFQmpnaFBJdFpIVTBBQzVKNGtfc3JvSldlQ1RIUjVzWXp0ZmZtSk5iSnFteFFEUjhXdXhZOWszMmNac2hGR3lwZw?oc=5)
 - **43** **Missing child found** — A missing three-year-old girl was found alive on Christmas Eve after spending two nights in the bush.
   - Angle: Missing toddler found alive after 2 nights in bush · Show: photos of child
   - 3 outlets · first report 35 h ago · [news](https://news.google.com/rss/articles/CBMingFBVV95cUxQdi02cEM3NEN3M01FWDdiSUVsUG95RUF1aFNSZy11NGFKbk16Mks3LXhkZlUwOWt5LXJGRXF1aTBDNE5Wa2ZfT05aNF9USWxuYXhDaGF1aXVPYUV5OWJYc0VFLXF4U1ktV3RPZUtTQUtSMXRZMkZBVmRWVFFjMm90WTAxMHBRcHVrV1BiQ19yRGpkZ3hhRlVwTFo1VzhwQQ?oc=5)

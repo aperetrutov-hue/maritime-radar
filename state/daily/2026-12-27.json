@@ -1,5 +1,5 @@
 {
- "ai_calls": 215,
+ "ai_calls": 221,
  "alerts": [],
  "blocked": [
   {
@@ -426,6 +426,11 @@
    "conf": 90,
    "reason": "Relates to US-South Korea military exercises and regional defense posture.",
    "title": "Number of major South Korea-U.S. combined exercises remains below 200 for 2nd year"
+  },
+  {
+   "conf": 90,
+   "reason": "Naval deployment in a potential conflict zone",
+   "title": "US warship spotted off Cuba as fears of an attack mount | Hindustan Times Amritsar"
   }
  ],
  "items": [
@@ -1793,6 +1798,34 @@
    "story": "local-medical-emergency",
    "title": "Boy rescued from trash chute in DC on Christmas Eve",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "toronto-ferry-terminal-incident",
+   "title": "Continued search in Lake Ontario after a report of a person falling from the Toronto ferry",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "local-fire-accident",
+   "title": "Oyo fire agency rescues eight persons as flame consumes properties worth millions of naira",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "hms-glasgow-fire-flooding",
+   "title": "Navy frigate floods during fit-out at Scottish shipyard",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "lobster-smuggling-fine",
+   "title": "Cray fisherman fined $208,240 for lobster poaching in marine reserve",
+   "us": false
   }
  ],
  "morning_sent": true,
