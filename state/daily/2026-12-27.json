@@ -1,5 +1,5 @@
 {
- "ai_calls": 40,
+ "ai_calls": 45,
  "alerts": [],
  "blocked": [
   {
@@ -51,6 +51,46 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "US warship spotted off Communist-run Cuba as fears of military strike grow"
+  },
+  {
+   "conf": 95,
+   "reason": "US naval presence near Cuba amid potential military conflict threats",
+   "title": "US warship seen near Cuba after Trump’s latest threat: What we know so far"
+  },
+  {
+   "conf": 95,
+   "reason": "US naval presence near Cuba amid potential military conflict threats",
+   "title": "U.S. warship spotted near Cuba as Trump weighs military action"
+  },
+  {
+   "conf": 95,
+   "reason": "US naval presence near Cuba amid potential military conflict threats",
+   "title": "US flexes military muscle amid talk of potential Cuba attack"
+  },
+  {
+   "conf": 95,
+   "reason": "US naval presence near Cuba amid potential military conflict threats",
+   "title": "Is the U.S. About to Invade Cuba? U.S. Warship USS Hershel 'Woody' Williams, Air Force Tankers Tracked"
+  },
+  {
+   "conf": 95,
+   "reason": "US naval presence near Cuba amid potential military conflict threats",
+   "title": "US warship near Cuba sparks fears of another Caribbean conflict: What we know"
+  },
+  {
+   "conf": 95,
+   "reason": "US naval presence near Cuba amid potential military conflict threats",
+   "title": "As US Navy Warship Spotted Off Cuban Coast, Democrats Urged to Block Trump Attack"
+  },
+  {
+   "conf": 80,
+   "reason": "Political rhetoric regarding potential military action against Cuba",
+   "title": "Cuba is 'losing its footing,' Waltz says as Trump mulls attack"
+  },
+  {
+   "conf": 95,
+   "reason": "US naval presence near Cuba amid potential military conflict threats",
+   "title": "US Warship Appears Off Cuba as Trump Threatens Military Action"
   }
  ],
  "items": [
@@ -186,6 +226,34 @@
    "story": "dallas-freeway-crash",
    "title": "De Leon Springs Man, 62, Dies in Christmas Day Pickup Crash on SR-11",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "local-gas-leak",
+   "title": "Odor of gas reported in Broad Street basement, New York NY",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "yt-cruise-passenger-behavior-and-policies",
+   "title": "10 Things NEVER to Do in Port on a Cruise",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "none",
+   "title": "IMD expects Pune afternoons to turn partly cloudy as temperatures reach 32°C",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "none",
+   "title": "Pune police arrest man after woman alleges pressure to marry and convert",
+   "us": false
   }
  ],
  "morning_sent": false,
