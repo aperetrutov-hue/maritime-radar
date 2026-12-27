@@ -1,7 +1,98 @@
 {
- "ai_calls": 7,
+ "ai_calls": 9,
  "alerts": [],
- "blocked": [],
+ "blocked": [
+  {
+   "conf": 90,
+   "reason": "Military submarine development",
+   "title": "Taiwan’s Hai Kun Submarine Conducts First Deep-Submergence Trial"
+  },
+  {
+   "conf": 80,
+   "reason": "Military submarine production",
+   "title": "Electric Boat smashing records, driving economy as federal watchdog pushes for faster sub production"
+  },
+  {
+   "conf": 80,
+   "reason": "Military drone technology",
+   "title": "A 20-foot British drone boat dropped a submarine-listening buoy into the water with nobody aboard, a job navies normally hand to patrol planes and helicopters, and two people can pull that load out and slide in an attack drone without bringing the boat home"
+  },
+  {
+   "conf": 95,
+   "reason": "Military submarine construction",
+   "title": "Lee Jae Myung Says Nuclear Submarine Construction Begins as U.S. Talks Stall"
+  },
+  {
+   "conf": 100,
+   "reason": "Active war strike",
+   "title": "Russia says it struck cargo vessel near Ukraine’s Odesa"
+  },
+  {
+   "conf": 90,
+   "reason": "Military defense spending",
+   "title": "Secret sums: $368bn AUKUS cost doesn’t add up, questions unanswered"
+  },
+  {
+   "conf": 90,
+   "reason": "Military vessel commissioning",
+   "title": "Indian Navy to commission anti-submarine warfare shallow water craft Anjadip on Feb 27"
+  },
+  {
+   "conf": 90,
+   "reason": "Military naval positioning",
+   "title": "Russian sub at base closest to NATO"
+  },
+  {
+   "conf": 90,
+   "reason": "Military submarine project",
+   "title": "South Korea launches nuclear submarine project, seeks US fuel supply"
+  },
+  {
+   "conf": 90,
+   "reason": "Military vessel commissioning",
+   "title": "Indian Navy Commissions Indigenous Anti-Submarine Warfare Shallow Water Craft INS Mangrol"
+  },
+  {
+   "conf": 90,
+   "reason": "Military submarine construction",
+   "title": "Lee urges construction of nuclear submarines by mid-2030s"
+  },
+  {
+   "conf": 90,
+   "reason": "Military submarine development",
+   "title": "South Korea advances development of its first nuclear-powered submarine, but still depends on the U.S. for fuel"
+  },
+  {
+   "conf": 85,
+   "reason": "Military drone development",
+   "title": "China unveils new submarine hunting drone wingmen: Xi's pre-Taiwan 'war' warning to Trump’s Navy? | Hindustan Times"
+  },
+  {
+   "conf": 90,
+   "reason": "Military vessel delivery",
+   "title": "Newport News shipyard delivers Arkansas submarine to US Navy — UK Defence Journal"
+  },
+  {
+   "conf": 80,
+   "reason": "Nuclear submarine development is a strategic military capability in regional tensions.",
+   "title": "South Korea Begins Process To Build Nuclear Submarines"
+  },
+  {
+   "conf": 80,
+   "reason": "Nuclear submarine development is a strategic military capability in regional tensions.",
+   "title": "South Korea Advances Nuclear Submarine Plan as US Fuel Deal Hangs in Balance"
+  },
+  {
+   "conf": 80,
+   "reason": "Nuclear submarine development is a strategic military capability in regional tensions.",
+   "title": "South Korea Begins Nuclear-Powered Submarine Project, Seeks US Fuel"
+  },
+  {
+   "conf": 80,
+   "reason": "Nuclear submarine development is a strategic military capability in regional tensions.",
+   "title": "South Korea Begins Process to Build Its First Nuclear-Powered Submarines Using Domestic Technology"
+  }
+ ],
  "items": [
   {
    "breaking": false,
@@ -43,6 +134,111 @@
    "score": 65,
    "story": "hms-glasgow-fire-flooding",
    "title": "HMS Glasgow takes on water at BAE Systems shipyard",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "none",
+   "title": "10 die in two separate road crashes in Ogun",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "titanic-historical-reference",
+   "title": "The former Springfield journalist and Drury graduate who broke the Titanic story",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "uss-batfish-muskogee-oklahoma",
+   "title": "A 920-ton German submarine captured at sea by the US Navy was jacked up four feet by hand on a Chicago beach and rolled across Lake Shore Drive in a single night, with about 10,000 people watching while police held the road shut until she was on the ot",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "none",
+   "title": "Yellow Submarine – RISE",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "none",
+   "title": "Attack on Titan's Brand-New Release Is Already Getting a Major Update",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "submarine-tech-explainer",
+   "title": "Why Are Small Modular Reactors So Hard To Build When Submarines Have Had Them For 70 Years?",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "uk-sub-recycling",
+   "title": "UK Recycles Its First Nuclear Submarine: HMS Swiftsure",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "none",
+   "title": "Does A Warhound Titan Fit In A 2,000-Point Warhammer 40K Army? It'll Cost Over Half Your Points!",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "ship-launches-2026",
+   "title": "Ocean Network Express names First Methanol Dual-Fuel Vessel ONE Green",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "none",
+   "title": "Scientists Spot a Life-Linked Molecule in Titan's Sky: Why Five Atoms Matter",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "uk-sub-recycling",
+   "title": "Britain Dismantles Its First Nuclear Submarine After 34 Years, With 22 More Awaiting Disposal",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "none",
+   "title": "Police sub-inspector killed after being shot in clash with activities-banned Awami League in Jashore",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "none",
+   "title": "15 armed men attack Tshwane sub-station, steal hundreds of metres of cable",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "us-navy-operations",
+   "title": "$850,000,000 Australian Submarine 'Sank' $5,500,000,000 US Navy Nimitz-Class Nuclear Aircraft Carrier By Evading US, Japanese, Canadian, Chilean, Korean, and British Forces — 6 Navies — and Photographed the Supercarrier",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "ship-launches-2026",
+   "title": "Hooghly Cochin Shipyard Launches First Luxury River Cruise Vessel",
    "us": false
   }
  ],
