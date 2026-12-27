@@ -1,5 +1,5 @@
 {
- "ai_calls": 214,
+ "ai_calls": 215,
  "alerts": [],
  "blocked": [
   {
@@ -421,6 +421,11 @@
    "conf": 85,
    "reason": "Potential military action",
    "title": "Pressure builds on Cuba as President Trump weighs military action"
+  },
+  {
+   "conf": 90,
+   "reason": "Relates to US-South Korea military exercises and regional defense posture.",
+   "title": "Number of major South Korea-U.S. combined exercises remains below 200 for 2nd year"
   }
  ],
  "items": [
