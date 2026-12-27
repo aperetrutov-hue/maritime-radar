@@ -1,5 +1,5 @@
 {
- "ai_calls": 241,
+ "ai_calls": 246,
  "alerts": [],
  "blocked": [
   {
@@ -446,6 +446,31 @@
    "conf": 100,
    "reason": "Attacks on commercial shipping in the Persian Gulf and Oman region linked to ongoing regional conflict.",
    "title": "Deadly Christmas Attacks on Shipping Push Gulf Maritime Crisis Past 250 Incidents"
+  },
+  {
+   "conf": 90,
+   "reason": "Iran defense spending increase due to war strain",
+   "title": "Iran Budget 2027: Defense Spending Hits 12.9% as War Strains Finances"
+  },
+  {
+   "conf": 80,
+   "reason": "Military airspace restrictions near Cuba",
+   "title": "FAA Reroutes Florida Flights Amid Airspace Restrictions Near Cuba"
+  },
+  {
+   "conf": 85,
+   "reason": "US warship presence near Cuba",
+   "title": "Scott Sanfilippo records U.S. war ship from MS Volendam cruise ship near Cuba"
+  },
+  {
+   "conf": 90,
+   "reason": "Political warnings regarding potential military action against Cuba",
+   "title": "US Democrats, some Republicans warn against Trump attack on Cuba"
+  },
+  {
+   "conf": 70,
+   "reason": "FAA special operations near Bahamas",
+   "title": "Miami flights rerouted via Bahamas over FAA special operations"
   }
  ],
  "items": [
@@ -1925,6 +1950,69 @@
    "story": "cruise-passenger-billing-glitch",
    "title": "NCL Guest Goes to Pay Cruise Balance and Sees More Than $2M Due",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "hms-glasgow-fire-flooding",
+   "title": "Royal Navy frigate floods during fit-out at Scottish shipyard",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "japan-bus-crash",
+   "title": "Japan: 15 injured after local bus crashes into apartment building in Kobe",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "toronto-ferry-terminal-incident",
+   "title": "Search operation on the Toronto Islands ferry",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "none",
+   "title": "Srinagar, Qazigund and Kokernag Break All-Time December Rainfall Records",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "i-95-crash",
+   "title": "“This Is My Car!” — Woman Jumps Into Driver’s Seat at I-95 Gas Station and Won’t Get Out",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "none",
+   "title": "World No. 2 Andreeva defeats 3rd-ranked Sabalenka to win S. Korea exhibition",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "none",
+   "title": "Highworth hit-and-run: Second man arrested after collision",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 50,
+   "story": "king-tide-ferry-impact",
+   "title": "Drone footage shows powerful king-tide waves crashing into Pacificas bluffs and seawall sending water high into the air Repeated waves have damaged the city and left several homes uninhabitable",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "none",
+   "title": "Around the World in 2 Minutes",
+   "us": false
   }
  ],
  "morning_sent": true,
