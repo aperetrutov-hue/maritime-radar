@@ -1,5 +1,5 @@
 {
- "ai_calls": 118,
+ "ai_calls": 119,
  "alerts": [],
  "blocked": [
   {
@@ -281,6 +281,16 @@
    "conf": 80,
    "reason": "war/politics (competitor video)",
    "title": "YouTube: Is the U.S. Preparing to Strike Cuba? Tracking Two Key Navy Ships (Woody Williams and Comfort)"
+  },
+  {
+   "conf": 85,
+   "reason": "US Navy deployment in a geopolitical tension zone",
+   "title": "US Navy Deploys Warship Near Cuba Amid Rising Tensions"
+  },
+  {
+   "conf": 70,
+   "reason": "Seizure of fuel linked to international sanctions and embargoes against Cuba",
+   "title": "Dominican Republic Seizes 265740 Liters of Diesel Bound for Cuba"
   }
  ],
  "items": [
@@ -1010,6 +1020,20 @@
    "score": 30,
    "story": "tasmania-boating-tragedy",
    "title": "Tasmania’s grim 20-year boating toll: 57 dead",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "coast-guard-rescue-sandusky",
+   "title": "News - Coast Guard rescues 2 teenagers from disabled vessel in Sandusky Bay",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "philippines-boat-rescue-dec-2026",
+   "title": "All 22 rescued after tour boat sinks off Palawan in the Philippines",
    "us": false
   }
  ],

@@ -4491,6 +4491,33 @@
   "topic": "Coast Guard search operation",
   "us": true
  },
+ "coast-guard-rescue-sandusky": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "first_seen": "2026-12-27T09:00:49+00:00",
+  "headlines": [
+   "News - Coast Guard rescues 2 teenagers from disabled vessel in Sandusky Bay"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-27T09:00:49+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdVFvbVp6VFgzSV9tck4xRE1GaE1OWE5wMEhPZ1hfblE3dDJkSTZYZzkxdzBKekFzdlNqclBjV1MtN0Iwdjk3NUpMSk1RUm1JZ0FBSnI5MDlJTzZxMk9IdWR2akRqZkZlV1lTTEl6cC1FSXU4WU5WVFhaNkUxWWpKVlpzV0EyN25YUXZHMjRpVlgwWmtjaHZtUWg5T2NxQQ?oc=5",
+   "published": "2026-12-26T20:51:00+00:00",
+   "title": "News - Coast Guard rescues 2 teenagers from disabled vessel in Sandusky Bay"
+  },
+  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdVFvbVp6VFgzSV9tck4xRE1GaE1OWE5wMEhPZ1hfblE3dDJkSTZYZzkxdzBKekFzdlNqclBjV1MtN0Iwdjk3NUpMSk1RUm1JZ0FBSnI5MDlJTzZxMk9IdWR2akRqZkZlV1lTTEl6cC1FSXU4WU5WVFhaNkUxWWpKVlpzV0EyN25YUXZHMjRpVlgwWmtjaHZtUWg5T2NxQQ?oc=5",
+  "names": [],
+  "one_line": "The US Coast Guard rescued two teenagers from a disabled vessel in Sandusky Bay.",
+  "recent": [],
+  "score": 45,
+  "sources": [
+   "DVIDS"
+  ],
+  "title": "News - Coast Guard rescues 2 teenagers from disabled vessel in Sandusky Bay",
+  "topic": "Coast Guard rescue Sandusky",
+  "us": true
+ },
  "columbia-county-townhouse-fire": {
   "alerted": null,
   "big_sent": false,
@@ -15136,7 +15163,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-27T06:24:19+00:00",
+  "brk_at": "2026-12-27T09:00:49+00:00",
   "brk_score": 65,
   "checked_old": null,
   "eff": 65,
@@ -15146,14 +15173,15 @@
    "5 fishers rescued after nearly 11 hours adrift in the Sulu Sea",
    "Coast Guard Rescues Injured Fisherman Off Palawan After Ice Crusher Belt Snaps And Strikes His Neck",
    "22 rescued after tourist boat sinks off Philippines’ Palawan",
-   "Coast Guard rescues 14-year-old swimmer from near-drowning in Cagayan de Oro"
+   "Coast Guard rescues 14-year-old swimmer from near-drowning in Cagayan de Oro",
+   "All 22 rescued after tour boat sinks off Palawan in the Philippines"
   ],
   "hot": null,
-  "last_seen": "2026-12-27T08:41:24+00:00",
+  "last_seen": "2026-12-27T09:00:49+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUmZMblRRZjVRSEhXSTFmRVFob2UtNUpsR1ZjNmZHd0xUOVV4eHdZWGlnVGM3LUpqVkhoMkpnU0tuUGRNVHFyYWRlWTMxNjVTSzJJb2FmZWVqRUN0M2daVjR0RUN1TmZaRmx6bVJ5WXdET25PcWJoSUFwUjY0NHF3YVpKclJDNUp3Vk83TTJPX2VsMTN3SHdEdUZsOTZRaGlraV9J?oc=5",
-   "published": "2026-12-27T06:15:00+00:00",
-   "title": "22 rescued after tourist boat sinks off Philippines’ Palawan"
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYlRpXzNuMjg0azRVZmcteUpQejZvRGdqWGFhUXNhUTllbUF2MFp0ZGV2RlhpMVdIajFBYmRkMDAycUllci1COEIwNHZpM04ybzhHTWlrbGI2V1h0NTB6ZDFER2FZdDRmWlFNWDIySU53d3lZUmQ4SWxfS0RWZEhLSWNjQWllY1U1UEpPSFY2OHJKWVBVSU9rYWd3?oc=5",
+   "published": "2026-12-27T08:29:33+00:00",
+   "title": "All 22 rescued after tour boat sinks off Palawan in the Philippines"
   },
   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQaHhSbGlVR1YtdFVxZVFyX3JJUFVMWmlXSWVOQ0RIUFpnRHlxTk5HelJPVkNnSTl4VklpdVY1bTJHLVRhNTE5cnNESUs5eVdqN0NqMGJuQk84WVVMekRCUXEyWHB5ck5SNVRoczFMekRMSGI3ZE1lUHNOVURKNEUtaDZXN092WmMtNDBxZDJVVdIBlAFBVV95cUxQOVR6VVdsR1FqUzJJMEVUNHlFUlpqVFppOWYwTjYxMlNPQjdZRkR6MlJSdDVLTDFvSlVIcllweDFYZWhCaE42V3h2RUdzVGdleUNKRGRodHNWMWpTbjZzN0hKZXM4UzNXdTBrVV9SUHkySXppQWdLVzJEUm5uekhackpzMWd0TjJ3c3BvbGxQZ1ZXNUgy?oc=5",
   "names": [],
@@ -15168,6 +15196,11 @@
     "published": "2026-12-27T06:15:00+00:00",
     "source": "The Straits Times",
     "trade": false
+   },
+   {
+    "published": "2026-12-27T08:29:33+00:00",
+    "source": "联合早报",
+    "trade": false
    }
   ],
   "score": 65,
@@ -15176,7 +15209,8 @@
    "astig.ph",
    "PhilNews",
    "The Straits Times",
-   "Daily Tribune"
+   "Daily Tribune",
+   "联合早报"
   ],
   "title": "5 fishers saved by foreign ship after boat sinks",
   "topic": "Philippines boat rescue",
