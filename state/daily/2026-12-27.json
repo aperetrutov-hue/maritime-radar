@@ -1,5 +1,5 @@
 {
- "ai_calls": 107,
+ "ai_calls": 112,
  "alerts": [],
  "blocked": [
   {
@@ -261,6 +261,16 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Iran wants missiles and drones rolling out 24/7 as Pezeshkian presents 2027 budget"
+  },
+  {
+   "conf": 95,
+   "reason": "Refers to the ongoing Ukraine war and its regional naval implications.",
+   "title": "Ukraine War Reaches Within 480km of Crete"
+  },
+  {
+   "conf": 80,
+   "reason": "Military buildup and potential conflict zone activity.",
+   "title": "U.S. Military Buildup Intensifies Near Cuba as Trump Weighs Possible Military Action"
   }
  ],
  "items": [
@@ -934,6 +944,27 @@
    "score": 25,
    "story": "none",
    "title": "from prep to evacuation #wildfire #firefighter #nevada #fire #fyp",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "guwahati-tanker-collision",
+   "title": "Rangia Youth Killed as Water Tanker Hits Two-Wheeler in Guwahati’s Ganeshguri",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "yacht-hacking-blackmail",
+   "title": "Hackers Are Taking Control of Luxury Yachts and Using Private Camera Footage to Blackmail Owners",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "john-glenn-history",
+   "title": "John Glenn Orbited Earth at 40. He Flew to Space Again at 77. ⭐",
    "us": true
   }
  ],
