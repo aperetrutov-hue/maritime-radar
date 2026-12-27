@@ -1,5 +1,5 @@
 {
- "ai_calls": 182,
+ "ai_calls": 183,
  "alerts": [],
  "blocked": [
   {
@@ -1528,6 +1528,13 @@
    "score": 75,
    "story": "bayesian-superyacht",
    "title": "Divers searching sunken yacht for UK tycoon’s daughter find body",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "highway-accident",
+   "title": "Driver in critical condition after head-on collision in Laval",
    "us": false
   }
  ],
