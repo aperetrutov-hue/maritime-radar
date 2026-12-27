@@ -1,5 +1,5 @@
 {
- "ai_calls": 145,
+ "ai_calls": 150,
  "alerts": [],
  "blocked": [
   {
@@ -311,6 +311,16 @@
    "conf": 85,
    "reason": "Military mobilization and strategic movement of assets in a potential conflict zone.",
    "title": "US Moves 22 Tanker Aircraft to Florida as Military Activity Near Cuba Grows"
+  },
+  {
+   "conf": 85,
+   "reason": "US warship presence near Cuba linked to economic war tensions",
+   "title": "WATCH: Cruise ship passenger captures video of US warship seen off Cuba’s coast amid economic war"
+  },
+  {
+   "conf": 90,
+   "reason": "Suspected Chinese military surveillance equipment found near strategic hub",
+   "title": "1-Ton-Class Unmanned Submersible Found Off Taiwan's Strategic Military Hub, 'Believed Chinese-Made'"
   }
  ],
  "items": [
@@ -1187,6 +1197,41 @@
    "score": 20,
    "story": "indonesia-landslide-dec-2026",
    "title": "Peru landslide death toll rises to 73, around 60 missing",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "titanic-historical-reference",
+   "title": "It's bigger than an American football field, as heavy as the Eiffel Tower and lies at the bottom of the Atlantic Ocean where sharks and giant predators rule",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "jindo-tanker-collision",
+   "title": "Bunker C Oil Spilled in Jindo Cargo Ship Collision Spreads as Far as Waters Around Chuja Island",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "history-trivia-list",
+   "title": "This hotel's remarkable past includes shipwrecks, storms and wartime secrets",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "aviation-accident-report",
+   "title": "Four bodies recovered after helicopter carrying construction materials crashes in Nepal's Dolakha",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "aviation-accident-report",
+   "title": "Nepal Helicopter Crash: Four Killed After Chopper Hits Zipline Near Tamakoshi River",
    "us": false
   }
  ],

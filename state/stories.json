@@ -1105,20 +1105,20 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-27T11:17:10+00:00",
-  "brk_score": 20,
+  "brk_at": "2026-12-27T11:46:14+00:00",
+  "brk_score": 25,
   "eff": 30,
   "first_seen": "2026-12-23T03:58:36+00:00",
   "headlines": [
-   "NTSB Final Report: Taylorcraft BL-65",
-   "Glaciers release plane wreckage kilometres from the crash site — and no rule covers recovery",
    "I’ve been in two air crashes and died three times – but somehow lived",
    "Fifteen dead as military helicopter crashes in South Sudan",
    "NTSB Final Report: Timothy G Tarris Early Bird Jenny",
-   "4 killed in Nepal helicopter crash, Asia News"
+   "4 killed in Nepal helicopter crash, Asia News",
+   "Four bodies recovered after helicopter carrying construction materials crashes in Nepal's Dolakha",
+   "Nepal Helicopter Crash: Four Killed After Chopper Hits Zipline Near Tamakoshi River"
   ],
   "hot": null,
-  "last_seen": "2026-12-27T11:17:10+00:00",
+  "last_seen": "2026-12-27T11:46:14+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA1dlIxWmhRWW1WY1ZsbXFZVzZIRjVvYmJWa1hFSDI5RzgwSTJjQS00eVM2emJUUW1MQ0lQOFZwakdIUXlKZmM1d0d3M1JwWXB2UkpJOEY4ODhDR2FUTTFDNg?oc=5",
    "published": "2026-12-27T07:24:14+00:00",
@@ -1139,6 +1139,16 @@
     "published": "2026-12-27T07:24:14+00:00",
     "source": "AsiaOne.com",
     "trade": false
+   },
+   {
+    "published": "2026-12-27T06:57:10+00:00",
+    "source": "Lokmat Times",
+    "trade": false
+   },
+   {
+    "published": "2026-12-27T07:08:00+00:00",
+    "source": "The Daily Jagran",
+    "trade": false
    }
   ],
   "score": 30,
@@ -1152,7 +1162,9 @@
    "Air Traveler Club",
    "Metro.co.uk",
    "Newswav",
-   "AsiaOne.com"
+   "AsiaOne.com",
+   "Lokmat Times",
+   "The Daily Jagran"
   ],
   "title": "NTSB Releases Final Findings in Fatal West Alton Helicopter Crash",
   "topic": "Aviation accident report",
@@ -8288,19 +8300,19 @@
   "eff": 30,
   "first_seen": "2026-12-22T07:46:35+00:00",
   "headlines": [
-   "Northrop N-3PB — History, Specs & Stories",
    "Historic Great Lakes ships get second life in Michigan artist's work",
    "Maritime artist Robert McGreevy illustrates legendary Great Lakes shipwrecks",
    "Portopalo, 30 years on from the “ghost shipwreck”: the Christmas night 283 migrants died",
    "Barrow-built submarine sank twice in 1912 after fatal collision",
-   "The River: Bidding farewell to a tough year for river boats and looking forward to a prosperous 2027"
+   "The River: Bidding farewell to a tough year for river boats and looking forward to a prosperous 2027",
+   "This hotel's remarkable past includes shipwrecks, storms and wartime secrets"
   ],
   "hot": null,
-  "last_seen": "2026-12-27T09:30:54+00:00",
+  "last_seen": "2026-12-27T11:46:14+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPcGg3aTJEdjUtVGN4ZDZEcm8zbnNKY3Nmd1c4d2h0RVV3R1hCSUpmOVB6QU9GY0V0S0Nfdy1qVURrTF9xQ2hMajlUTktkTVNUMzR2ZTVISXJUNm5hMXZlWTcxSURhQ0VvbGN3b21MVUFfOTdsSHVsSEhNNzBCa3hsSGZCUU9aVlhKMzdlaFNlNG1xaEE1cDFmNFg0S2VmTU16QWdUVHUwS29nbHJlWlAwQ0lqWV94TEI1Q0pFZW53dlVhOHZPZWVyQTE5WQ?oc=5",
-   "published": "2026-12-27T05:50:05+00:00",
-   "title": "The River: Bidding farewell to a tough year for river boats and looking forward to a prosperous 2027"
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSzJtbmozYUdVQVpRVGZPaGRPaFoyemNWMGZSaHV0T3lOaEV0X3RmeXhfWXlnX2VJWFhtMVlodDFFa3ljenRGWjZpZ0lQMm9DcE5jUFVnaDRKWU11UnVFeGxPZ2E2WXprcno1X3dlU19SSUd4X3Fpd0l3ZkhhLTAwLUN0NURkbjVYdnlsUllnUXVGVWUxRndVTEJvdEg?oc=5",
+   "published": "2026-12-27T09:01:00+00:00",
+   "title": "This hotel's remarkable past includes shipwrecks, storms and wartime secrets"
   },
   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYUptYlN3bnVRdmZVZ0VpbUJlZUxzNlJwUF9aVnU5cHFZeDRwNy1HV2xib1A1TFI0Q1B0N1NJX0dJZGVLNnI1N2RoeGU0QWVRZTFEZGdjRHlDcTd4SndwX0xiemNLd2tWWVZnc2pkQ2sxVU91aEM2WVJUdEoxVW9TLUt3aHQ2LUgxNGJZblFqeFVlQ1BCRzhoYXZMMzdmRG50RGRVb1VyN1IxX1JkVEhpWkNrN3Y4Zw?oc=5",
   "names": [
@@ -8322,6 +8334,11 @@
     "published": "2026-12-27T05:50:05+00:00",
     "source": "Northern Kentucky Tribune",
     "trade": false
+   },
+   {
+    "published": "2026-12-27T09:01:00+00:00",
+    "source": "The Western Telegraph",
+    "trade": false
    }
   ],
   "score": 30,
@@ -8340,7 +8357,8 @@
    "The Detroit News",
    "www.wltv.it",
    "NW Mail",
-   "Northern Kentucky Tribune"
+   "Northern Kentucky Tribune",
+   "The Western Telegraph"
   ],
   "title": "The Black Virginian who secretly photographed America’s greatest ocean liner",
   "topic": "World history facts",
@@ -9801,48 +9819,33 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-26T18:12:10+00:00",
+  "brk_at": "2026-12-27T11:46:14+00:00",
   "brk_score": 85,
   "checked_old": null,
   "eff": 85,
   "first_seen": "2026-12-24T22:37:30+00:00",
   "headlines": [
-   "Two tankers collide off South Korea’s Jindo coast, spilling hundreds of kilolitres of heavy fuel oil",
    "Ship Collision Off Jindo Spills 422 kL of Oil; Two People Booked",
    "422 Kiloliters of Bunker C Oil Estimated Spilled in Ship Collision off Jindo... Coast Guard Books Two People Involved",
    "2 Tankers Collide Off South Korea On Christmas Day Triggering Oil Spill",
    "422kl of oil spilled off Jindo coast; 12,000kl of bunker-C oil remains",
-   "Korea Coast Guard Responds After Tankers Collide on Southern Coast"
+   "Korea Coast Guard Responds After Tankers Collide on Southern Coast",
+   "Bunker C Oil Spilled in Jindo Cargo Ship Collision Spreads as Far as Waters Around Chuja Island"
   ],
   "hot": "jindo-tanker-collision",
-  "last_seen": "2026-12-26T18:12:10+00:00",
+  "last_seen": "2026-12-27T11:46:14+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPV2Z1RkZXMm1DUDI1QndaUWlzdnhvd0p3eW1GYjVWR01PRGpnSElSZUdXVHYweC15dlZqUXVjRG9JZElTRUZldVpFdS1ZbnRaRkdWbkR4Z2FFOVBObmwxSWF1ZmxXZjE1djRsWTk1Y2szYWRXcG1pbnQzUl9JU3pNRlRSUDlibUswRFR2Mll2dm1GbVZRWFdMZWI0TXhCaVhGV1FtTE9mY1I?oc=5",
-   "published": "2026-12-26T18:01:20+00:00",
-   "title": "Korea Coast Guard Responds After Tankers Collide on Southern Coast"
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE13S29jLVFKVnN6SC1NRmxXeXdnd05NeXJRMnVDeE4xeG4wV1oyenZISWo5ZW1wRjktSUVSYW1XWk5KdDc4UXo2OVN0Yk9IMC1MWTJ3X3JR?oc=5",
+   "published": "2026-12-27T11:04:54+00:00",
+   "title": "Bunker C Oil Spilled in Jindo Cargo Ship Collision Spreads as Far as Waters Around Chuja Island"
   },
   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4zb0ZvMHJIUy1NY2xIUTg3aFV0M0t2RjJHaC1CWndhb0k4c29LZHpfOGl2YkVpTkoyeHNqTGJOa3RycDl2SE92YUctSzl4cVRWN2lZdUozdw?oc=5",
   "names": [],
   "one_line": "Two vessels collided off Jindo on Christmas morning, sparking concerns over a potential oil spill.",
   "recent": [
    {
-    "published": "2026-12-26T06:49:49+00:00",
-    "source": "아시아경제",
-    "trade": false
-   },
-   {
-    "published": "2026-12-26T08:17:54+00:00",
-    "source": "Marine Insight",
-    "trade": true
-   },
-   {
-    "published": "2026-12-26T07:40:05+00:00",
-    "source": "재경일보",
-    "trade": false
-   },
-   {
-    "published": "2026-12-26T18:01:20+00:00",
-    "source": "The Maritime Executive",
+    "published": "2026-12-27T11:04:54+00:00",
+    "source": "뉴스1",
     "trade": false
    }
   ],
@@ -11582,42 +11585,6 @@
   "title": "Semi-truck goes over retaining wall in Lone Tree, causes fuel spill and hazmat response",
   "topic": "Truck crash fuel spill",
   "us": true
- },
- "m6-hgv-van-crash": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-20T11:29:38+00:00",
-  "brk_score": 15,
-  "eff": -48,
-  "first_seen": "2026-12-20T11:29:38+00:00",
-  "headlines": [
-   "Two men killed in M6 horror crash after HGV hits broken down van"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-20T11:29:38+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSjRtVnk5dUF2S05FY3BiYnZKbGgzUlFOT21OMGJrWHUzcWwwYmdBUUxLSmNjQXZvSHl4bmg5ODlibjZyX1NkSVhXdWhyT3RMQ0h3Nzdzb0pGTmNta3pxM1hrUEtzM21pVXVkcVJOcDg3aWcyS0dSclhCcEtBSGQ4MWtoam90djRLemFBNdIBkgFBVV95cUxQRFpvQWxtRWZpNmVwVEQzT1VCcFNvMm00RGpzZ3RSb0RYc2JSbl9PWXlMdm01dUxxSlZpcUxCRGhWYk9vdldZQkprZVl5S2ZhVF9POS02RTlpcmU2OHhkNXRYRjhlalJIUUFWMjVrQ2d3Uzh4d1VXd2ZsOWZKQV9ESjRrMjdhTlVEdFBEa1VYcTZEdw?oc=5",
-   "published": "2026-12-20T10:46:00+00:00",
-   "title": "Two men killed in M6 horror crash after HGV hits broken down van"
-  },
-  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSjRtVnk5dUF2S05FY3BiYnZKbGgzUlFOT21OMGJrWHUzcWwwYmdBUUxLSmNjQXZvSHl4bmg5ODlibjZyX1NkSVhXdWhyT3RMQ0h3Nzdzb0pGTmNta3pxM1hrUEtzM21pVXVkcVJOcDg3aWcyS0dSclhCcEtBSGQ4MWtoam90djRLemFBNdIBkgFBVV95cUxQRFpvQWxtRWZpNmVwVEQzT1VCcFNvMm00RGpzZ3RSb0RYc2JSbl9PWXlMdm01dUxxSlZpcUxCRGhWYk9vdldZQkprZVl5S2ZhVF9POS02RTlpcmU2OHhkNXRYRjhlalJIUUFWMjVrQ2d3Uzh4d1VXd2ZsOWZKQV9ESjRrMjdhTlVEdFBEa1VYcTZEdw?oc=5",
-  "names": [],
-  "one_line": "Two men were killed on the M6 after a heavy goods vehicle collided with a broken-down van.",
-  "recent": [
-   {
-    "published": "2026-12-20T10:46:00+00:00",
-    "source": "Liverpool Echo",
-    "trade": false
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "Liverpool Echo"
-  ],
-  "title": "Two men killed in M6 horror crash after HGV hits broken down van",
-  "topic": "M6 HGV van crash",
-  "us": false
  },
  "malaysia-trafficking-rescue": {
   "alerted": null,
@@ -19462,19 +19429,19 @@
   "eff": 40,
   "first_seen": "2026-12-22T21:28:04+00:00",
   "headlines": [
-   "Documentary about Port Byron Titanic survivor a nice surprise",
    "Most Iconic Scene from a James Cameron Movie",
    "In the midst of World War II, American pilot Charlie Brown was struggling to keep his heavily damaged B 17 Flying Fortress in the air after a devastat [DY jtP0IKs9] #FirstVideoChallenge #ThePawfectMoment",
    "Titanic Survivor Who Returned as a Hero at Dunkirk Charles Lightoller's .",
    "A Newsroom astir during the night the Titanic sank",
-   "How Fast Was The Titanic? A Look At Its Top Speed"
+   "How Fast Was The Titanic? A Look At Its Top Speed",
+   "It's bigger than an American football field, as heavy as the Eiffel Tower and lies at the bottom of the Atlantic Ocean where sharks and giant predators rule"
   ],
   "hot": null,
-  "last_seen": "2026-12-26T23:14:58+00:00",
+  "last_seen": "2026-12-27T11:46:14+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOR1VmWEE2d0gxTXZURFV4R3lHYTBKdm4xR2RHemVKVC1WdWNuVUNuZ0xELUJPakFBMlRpLUtBUFhvVzAzMUtyam0xS3RVdjl6YVhxVmtSSzVTaXc2ZTBEQTNCbFgyNDRjQUdJMS1jM3FpRTFtdnUzaDNsNXE1aGRkRngzUEJfaWNmcnc?oc=5",
-   "published": "2026-12-26T21:45:00+00:00",
-   "title": "How Fast Was The Titanic? A Look At Its Top Speed"
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5UR0tsZldmOEtjcFhKaHVjQm13WHV6WGJCZVlWbFNfdHBwR01ZTDJnOGEzU29yU0JWVGhXSnF1ZDNKS3o3NEg4dG5kbkluWDNuQ1g5VkMzTkNQQnJyRHNtSW9xZEpoRmd5Uk9LX3p1NklxQUFVbHByMg?oc=5",
+   "published": "2026-12-27T10:47:59+00:00",
+   "title": "It's bigger than an American football field, as heavy as the Eiffel Tower and lies at the bottom of the Atlantic Ocean where sharks and giant predators rule"
   },
   "link": "https://news.google.com/rss/articles/CBMitwNBVV95cUxQSGZmWS1Kdnk3ejN6RHRBVlRhRkhuTEZ2eGxUNjdJeWZKWlVSTkNjYVhobV9fcldoMUlhNldfaDZvczQ1U1N5b19yenhWRXNsRkRaVElfcVNxeWJIakxYZnQyTFFnZmxvenV0Q0lBdU1IUkdVUUV1VU1mMEx1OFNyc29EdGtJZXFmWVp1ZXFUWHY3eFNGNVV2TXIxT0pKQi1WV3lJaHBSR1RsbHQ5U0pGQkxxb3F3bWRIams0TXB1XzZ2WDVmT216NWkzV2NhMjFFLUIxMHhueDVpUHc4MmhwaE5fYjNxXzB3YkxrRGVKb3ZoMTdBV2FmT082VG9qc21ycGVjcWVXSXFfVWloSnBRT3B2MW9yUzhwNGVaRzRqbkwzbUFnRDZXRmhIZmZZckt2am5yTkVxeG5sRXVjeFFfeGY2WkNNWWJjbko2UzBqbUFBeTREeEc3cXhycngydWxZZmN5RnlSaHpOTExMSm1JS08yS3o3VTNyU3lxQVF0UGVYTFRGbmR6Vk9RMTZkX3dVY2R1dVh6V1QtNTZpWG8xVlNhWnNLV2NES3Bpcl9sRHFrUmwxVDEw?oc=5",
   "names": [
@@ -19487,13 +19454,8 @@
   "one_line": "A look back at James Cameron's massive production efforts for the 1997 Titanic film.",
   "recent": [
    {
-    "published": "2026-12-26T21:00:00+00:00",
-    "source": "San Francisco Examiner",
-    "trade": false
-   },
-   {
-    "published": "2026-12-26T21:45:00+00:00",
-    "source": "Yahoo Tech",
+    "published": "2026-12-27T10:47:59+00:00",
+    "source": "BBC Wildlife Magazine",
     "trade": false
    }
   ],
@@ -19513,7 +19475,8 @@
    "auburnpub.com",
    "IMDb",
    "San Francisco Examiner",
-   "Yahoo Tech"
+   "Yahoo Tech",
+   "BBC Wildlife Magazine"
   ],
   "title": "Remember when James Cameron bought 40 acres of the Mexican coastline, built a 17-million-gallon ocean tank, constructed a nearly full-size 775-foot steel replica of the Titanic, and literally sank it on camera instead of using CGI.Nobody will ever build a mov",
   "topic": "Titanic historical reference",
@@ -20384,43 +20347,6 @@
   ],
   "title": "Sailors return after 352 day deployment",
   "topic": "Sailors return from deployment",
-  "us": true
- },
- "us-navy-ships-collision-caribbean": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-20T11:29:38+00:00",
-  "brk_score": 95,
-  "eff": 32,
-  "first_seen": "2026-12-20T11:29:38+00:00",
-  "headlines": [
-   "2 US Navy ships collide in Caribbean, minor injuries reported"
-  ],
-  "hot": "us-navy-ships-collision-caribbean",
-  "last_seen": "2026-12-20T11:29:38+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTmpHS3BxbE5mb3pseDJ0NTV6cTZtUjN6ZXg2M3JVV0d3NU41U3VmQmZZWXFKd3MzUm1nN3VUQjJQUlZDb2FLMU9xbGJvdTdBNGdtY19WZFVINVhNR3BLSmp5ODF0eWVvRWd3Q0dod3pDbmtPcjBIV2RKcy1TaG9fM1JpSnBuM2YzRC1pLS15RFBVTDZacWxTR0VuMWnSAaIBQVVfeXFMUGU4Q01md21kdkhuLTJmWEtlNFhOWWYyb2h1ck5rX0N5elRlekNFbVVLYTNILUdON0w3bFFZR0tNVG5BWUFiUFVoSThkei1zd2hzNEJPWUlCY1FfdHc5ejdvZUMzNmRYcGJtRzFqUlNueVdqY0FPRE9la09KYzdsRE44TlJvWE0weDQtbm9nSllrc1pWc0Uydm5rWC1uUFJVTkVR?oc=5",
-   "published": "2026-12-20T10:07:35+00:00",
-   "title": "2 US Navy ships collide in Caribbean, minor injuries reported"
-  },
-  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTmpHS3BxbE5mb3pseDJ0NTV6cTZtUjN6ZXg2M3JVV0d3NU41U3VmQmZZWXFKd3MzUm1nN3VUQjJQUlZDb2FLMU9xbGJvdTdBNGdtY19WZFVINVhNR3BLSmp5ODF0eWVvRWd3Q0dod3pDbmtPcjBIV2RKcy1TaG9fM1JpSnBuM2YzRC1pLS15RFBVTDZacWxTR0VuMWnSAaIBQVVfeXFMUGU4Q01md21kdkhuLTJmWEtlNFhOWWYyb2h1ck5rX0N5elRlekNFbVVLYTNILUdON0w3bFFZR0tNVG5BWUFiUFVoSThkei1zd2hzNEJPWUlCY1FfdHc5ejdvZUMzNmRYcGJtRzFqUlNueVdqY0FPRE9la09KYzdsRE44TlJvWE0weDQtbm9nSllrc1pWc0Uydm5rWC1uUFJVTkVR?oc=5",
-  "names": [],
-  "one_line": "Two US Navy ships collided in the Caribbean, resulting in minor injuries.",
-  "recent": [
-   {
-    "published": "2026-12-20T10:07:35+00:00",
-    "source": "ABC News - Breaking News, Latest News and Videos",
-    "trade": false
-   }
-  ],
-  "score": 95,
-  "sources": [
-   "ABC News - Breaking News, Latest News and Videos"
-  ],
-  "started": null,
-  "title": "2 US Navy ships collide in Caribbean, minor injuries reported",
-  "topic": "US Navy ships collision",
   "us": true
  },
  "us-solomon-islands-maritime-cooperation": {
@@ -21457,42 +21383,6 @@
   ],
   "title": "A 433-foot ship turning inside a Danish port with nine wind turbine blades hanging 197 feet over its side swept them into the crane of a ship tied up nearby, damaged all nine and then hit the dock about six minutes later, and no alarm had gone off",
   "topic": "Wind turbine ship allision",
-  "us": false
- },
- "windstar-cruises-star-explorer-delivery": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -38,
-  "first_seen": "2026-12-20T11:29:38+00:00",
-  "headlines": [
-   "Windstar Cruises takes delivery of Star Explorer following conversion in Portugal"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-20T11:29:38+00:00",
-  "latest": {
-   "link": "https://www.cruisemapper.com/news/17076-windstar-cruises-takes-delivery-star-explorer",
-   "published": "2026-12-20T11:29:38+00:00",
-   "title": "Windstar Cruises takes delivery of Star Explorer following conversion in Portugal"
-  },
-  "link": "https://www.cruisemapper.com/news/17076-windstar-cruises-takes-delivery-star-explorer",
-  "names": [
-   "Star Explorer"
-  ],
-  "one_line": "Windstar Cruises takes delivery of the Star Explorer following its conversion in Portugal.",
-  "recent": [
-   {
-    "published": "2026-12-20T11:29:38+00:00",
-    "source": "CruiseMapper cruise news",
-    "trade": true
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "CruiseMapper cruise news"
-  ],
-  "title": "Windstar Cruises takes delivery of Star Explorer following conversion in Portugal",
-  "topic": "Star Explorer cruise ship delivery",
   "us": false
  },
  "windstar-cruises-tahiti": {

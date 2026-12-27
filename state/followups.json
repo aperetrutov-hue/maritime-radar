@@ -77,11 +77,11 @@
   "first": "2026-12-26T03:14:32+00:00",
   "last_check": "2026-12-27T05:25:56+00:00",
   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSTFBM0NYalV2MDV6c09hS3hEdWpKVkNkUS1JZF9NNTdrVTRCZkZaRUc2ZmRBWkl5MDR4M0dXOUxIUFg5Q09NRV9OaHJaUW1HS1hQWHhvZjgtN1NJYWx1MmQ5WFRuVlRMV2xzdklNbVFiVWJna25fUmVPWXRqWFZNeXhNZ3RQRnh3X3Rkc2dsal9DQ05GWGVuZ0wtVjRfN3c?oc=5",
-  "next": "official safety report",
+  "next": "Safety report",
   "next_date": "2027-01-27",
   "niche": "ENG",
-  "one_line": "A gas leak is being blamed for an explosion that rattled neighbors of the 3M plant in Pulaski County, Arkansas.",
-  "topic": "3M plant explosion Arkansas",
+  "one_line": "A gas leak has been identified as the cause of an explosion that rattled neighbors of the 3M plant in Pulaski County.",
+  "topic": "3M plant explosion",
   "waves": [
    {
     "at": "2026-12-27T05:25:56+00:00",
@@ -690,7 +690,7 @@
  "albuquerque-house-explosion-car-crash": {
   "added": "2026-12-25T16:59:56+00:00",
   "first": "2026-12-24T18:29:56+00:00",
-  "last_check": "2026-12-25T16:59:56+00:00",
+  "last_check": "2026-12-27T11:46:14+00:00",
   "link": "https://youtu.be/A5al3_MACM0",
   "next": "Fire department press conference",
   "next_date": "2026-12-27",
@@ -704,7 +704,7 @@
   "first": "2026-12-27T02:42:19+00:00",
   "last_check": "2026-12-27T06:24:19+00:00",
   "link": "https://youtu.be/nngAfEwL_0o",
-  "next": "official police statement",
+  "next": "Official police statement on cause",
   "next_date": "2026-12-28",
   "niche": "VIRAL",
   "one_line": "Thousands were evacuated from the American Dream mall in New Jersey following a major police response.",
@@ -3620,8 +3620,8 @@
   "next": "containment report",
   "next_date": "2027-01-03",
   "niche": "ENG",
-  "one_line": "California has declared a state of emergency at the Chiquita Canyon Landfill as landslides continue to impact the area.",
-  "topic": "Chiquita Canyon Landfill emergency",
+  "one_line": "California has declared a state of emergency at the Chiquita Canyon Landfill.",
+  "topic": "Chiquita Canyon landfill emergency",
   "waves": [
    {
     "at": "2026-12-26T03:53:47+00:00",
@@ -7266,8 +7266,8 @@
   "first": "2026-12-25T02:08:00+00:00",
   "last_check": "2026-12-26T00:48:14+00:00",
   "link": "https://youtu.be/o-PsMIWYO84",
-  "next": "official damage assessment report",
-  "next_date": "2027-01-15",
+  "next": "Damage assessment report",
+  "next_date": "2026-12-29",
   "niche": "ENG",
   "one_line": "A dam in Georgia failed on Christmas Eve, forcing emergency evacuations in three areas.",
   "topic": "Georgia dam failure",
@@ -7323,10 +7323,10 @@
  "georgia-neighborhood-flooding-11-inches": {
   "added": "2026-12-25T16:59:56+00:00",
   "first": "2026-12-24T11:17:56+00:00",
-  "last_check": "2026-12-25T16:59:56+00:00",
+  "last_check": "2026-12-27T11:46:14+00:00",
   "link": "https://youtu.be/2ZQflW45qt8",
-  "next": "Damage assessment reports and potential federal aid requests",
-  "next_date": "2026-12-27",
+  "next": "Assessment of property damage after water recedes",
+  "next_date": "2026-12-30",
   "niche": "WEATHER",
   "one_line": "Severe flooding forced evacuations in Georgia after 11 inches of rain washed away roads.",
   "topic": "Georgia neighborhood flood evacuation",
@@ -7339,6 +7339,15 @@
     "outlets": 3,
     "size": 6,
     "what": "Governor Kemp has officially declared a state of emergency in response to the Christmas Eve flooding and partial dam failure."
+   },
+   {
+    "at": "2026-12-27T11:46:14+00:00",
+    "headline": "Satilla River nears historic flood levels across South Georgia; some residents urged to evacuate",
+    "kind": "other",
+    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbGN3eHVxWE1lbk44MU5pcXJHZGhmQ241SnBMNUx4aDRITFg0NndVYVJZbm9ySjNma0xKOFRKNzZEX0lGVXBCZmRpSTRZY2J6VUQ0d1hubm5xaUJwdDNUV01IWjRRbEgzbE9oZVdiektnYzRGcmhaaUx6NHBMU19Oc1Z3ZkUyNnZTRTZ2QXp1eHF6dFQwOGdrMURzUTdWVG1hZmNfeUswNkVrSUhrUzlUUWFKRXFTYk1kS1F4d1dzT1VpMk5RaDRCR2k2c3pScGZNaHUwLVoxeW5OOEk?oc=5",
+    "outlets": 2,
+    "size": 5,
+    "what": "The Satilla River has reached near-historic flood levels, prompting new evacuation orders and a state emergency declaration."
    }
   ]
  },
@@ -9649,7 +9658,7 @@
   "next": "NTSB preliminary report",
   "next_date": "2027-01-27",
   "niche": "ENG",
-  "one_line": "New 3D reconstruction details released regarding the Laredo warehouse collapse.",
+  "one_line": "A warehouse in Laredo collapsed, with new 3D reconstruction details now available.",
   "topic": "Laredo warehouse collapse",
   "waves": [
    {
@@ -9675,7 +9684,7 @@
  "laredo-warehouse-collapse-criminal-probe": {
   "added": "2026-12-25T16:59:56+00:00",
   "first": "2026-12-24T18:30:00+00:00",
-  "last_check": "2026-12-25T16:59:56+00:00",
+  "last_check": "2026-12-27T11:46:14+00:00",
   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYU50SURJMkNsVk1FSnp1bGlhRjd6dlVIOVVEeHo4SC1lVFBYeUlYTlA4N0hBd0NHZ09JeVJkTS1tTEk0STFHQVg4eDZlZjJUZ0xFSXhmci1EcUdycFdaSlFadnN2WF9LUVNVeHZRT2V4TnpReUEwVWdfY3lSWWgyd2RCWFZ4S2EwclFTSEVtNVNKNDNpRVRjZlFROA?oc=5",
   "next": "OSHA investigation report",
   "next_date": "2027-01-25",
@@ -10121,7 +10130,7 @@
  "learjet-crash-preliminary-ntsb-report": {
   "added": "2026-12-19T13:23:16+00:00",
   "first": "2026-12-18T15:09:50+00:00",
-  "last_check": "2026-12-24T11:04:35+00:00",
+  "last_check": "2026-12-27T11:46:14+00:00",
   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQk9WZnYtRENpTEFXQ3N3SkZoT3JYYllSeHhjWU9lZ1dCTGp4SVk2MVl3Y1JDeDlIOTR6RzJRMlZOeS1LUS1Oa2hZVUVFWGJMOVF0VnRqbFBrMktxZUx3cFBPU3Zabk9ObWQwZGlITkZXUXhFd29vcVhYeW54RC13d0tOQThOdDVJWlJ0enFmdTVxSFAyT2U3MFVHWTFwZXdLemFKMDNNREl2Q3h2aFVWZkZaVk94RE5CVm5tbXk4b2FXOUI4RkE?oc=5",
   "next": "NTSB preliminary report release",
   "next_date": "2027-01-18",
@@ -10229,7 +10238,7 @@
  "learjet-florida-crash-ntsb-cvr-50000-fpm": {
   "added": "2026-12-19T12:54:08+00:00",
   "first": "2026-12-18T13:24:16+00:00",
-  "last_check": "2026-12-24T11:04:35+00:00",
+  "last_check": "2026-12-27T11:46:14+00:00",
   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNOWF0b3l3WDl6a1NpanlwVERQRTdUVjhoSUtQbnNpaEZNMlQ2eTRreVd1enhDN1dDektLUTNfNFBFbzY4ejA0Z2ZVbExSb09DZGtqQXM4NnBNVkFZQnVHN0VMZ0tndVNoZnY4bXZVaGllaHhfTTZtSHNGVjMzY1JxSVkyZDhZdGVnZHduMk5xdmRTa0xPdlJTXw?oc=5",
   "next": "NTSB preliminary accident report",
   "next_date": "2027-01-18",
@@ -10891,6 +10900,7 @@
   "aka": [
    "malibu-pch-landslide-closure",
    "pacific-coast-highway-landslide",
+   "pch-landslide-closure",
    "pch-landslide-malibu",
    "pch-malibu-landslide"
   ],
@@ -10970,14 +10980,24 @@
  "marines-guantanamo-bay-cuba": {
   "added": "2026-12-25T16:59:56+00:00",
   "first": "2026-12-24T01:59:56+00:00",
-  "last_check": "2026-12-25T16:59:56+00:00",
+  "last_check": "2026-12-27T11:46:14+00:00",
   "link": "https://youtu.be/KKoTFi8BZpY",
-  "next": "Pentagon official briefing",
+  "next": "Official Pentagon statement on regional security",
   "next_date": "2026-12-28",
   "niche": "MILITARY",
   "one_line": "Marines are sent to Guantanamo Bay amid escalating military activity near Cuba.",
   "topic": "Marines deployed to Guantanamo Bay",
-  "waves": []
+  "waves": [
+   {
+    "at": "2026-12-27T11:46:14+00:00",
+    "headline": "Cuba Rocket Launchers Reported Near Guantánamo, Residents Tell WSJ",
+    "kind": "other",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOeFEtSjFGR1ROT192aVhRQXIxcTU4MEw5dlpNZVo0ZWN6c1VLZ01mRkF2WDBfSjh4QkJYd3pSVTdBUmZOc0ljNnJNYllkRFhvSnNBb3VtYW1Dem1lMVg2T0VUNHVZeXJfa0E1ZVl5VUp3UldQNkNmV0ctRXY3eG54T2RPRWwzSk5KS05lRk5xMUhPTkt4UHB2Q3RJLVltclpjQTJiZmFNQTJsOGY4TVZzdWt0UFF2ZjhLMm1Kc3ZEWThmM1FXUUE?oc=5",
+    "outlets": 1,
+    "size": 7,
+    "what": "New intelligence reports indicate that rocket launchers have been positioned near the Guantánamo Bay facility."
+   }
+  ]
  },
  "maryland-ai-cyber-emergency": {
   "added": "2026-12-14T11:56:59+00:00",
@@ -12576,7 +12596,7 @@
    "nj-christmas-eve-flooding"
   ],
   "first": "2026-12-23T15:25:30+00:00",
-  "last_check": "2026-12-25T16:30:33+00:00",
+  "last_check": "2026-12-27T11:46:14+00:00",
   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZlk5QnY5NEFlSzdKMG1HaGluR3JVRFByMXppLXNZOWM1eTdrSmFqYjFjMGM3QkFCNTlzVHJRSVpoeGRUem1NVDd2dTJZV1Z0cTczTzUtQnotRXNYREVPcXdSd2tpRWRGRnRkMHhjQU5XNVMtVWwtbjFlMzg0WjdoQ0t2dHJjbnFjWVRxMnAzREJITGJkTWIxckU4UzRMN3BmUGlzYm9wM2ZwTllQUVhUQmVpUXZRM21kR1hKTFJTeXZCX2lkRjJaRlNKQnU?oc=5",
   "next": "storm damage assessment",
   "next_date": "2026-12-26",
@@ -14599,7 +14619,7 @@
    "pelican-lake-good-samaritan-rescue"
   ],
   "first": "2026-12-25T00:11:56+00:00",
-  "last_check": "2026-12-25T16:59:56+00:00",
+  "last_check": "2026-12-27T11:46:14+00:00",
   "link": "https://youtu.be/yGZL0biqhEU",
   "niche": "SURVIVAL",
   "one_line": "Good Samaritans successfully rescued two people from freezing waters on Pelican Lake.",
@@ -15423,10 +15443,10 @@
   "first": "2026-12-26T18:52:46+00:00",
   "last_check": "2026-12-27T03:58:03+00:00",
   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUHE3a21seU5TazdEWEgtM1h6OFdWcFpPbHUxckNJMTdwQVpDV1dhZE42azhTYlotTjJ2ZnZQMDMxZEN6N1BtZzlibVV4TjgtTUVkTVAwZk41YTBkSHNNRkNxdGRXOHY3Z2VLWmdDZUUxR2xxNGxzeHp6VHBNVVdZQ2RheDFxRFdIV2p2UXlaTGxKMFk4QzhfamdhNF9BNUJlS19EedIBqgFBVV95cUxOVG9OUWhXenpmOEdtQ2Q2VWMxX1MwdVVMVHc4S21vdUx1ZmVSMjlxZlFaVFhhZVh4eF9uTXhmWFhfdW0xd1cxWFFpWVZTZV9iTzJLbmlmLXJKbE9lMUIxMEhTZWYzWkpzdlU3cnlpY3hDSmtkQTFIMlFOUkExT2g4c0Z6Q09ZSmg2S0ZCbTk2QlZHUGJ4NXRzRVBJel9ocVEtN1BkWFZMNDVXQQ?oc=5",
-  "next": "bridge repair timeline",
+  "next": "Bridge repair timeline",
   "next_date": "2027-01-03",
   "niche": "ENG",
-  "one_line": "A bridge partially collapsed in Rehoboth, Maine, leaving a truck teetering over the edge.",
+  "one_line": "A partial bridge collapse in Rehoboth, Maine, has left a truck teetering over the edge.",
   "topic": "Rehoboth bridge collapse",
   "waves": []
  },
@@ -16428,6 +16448,28 @@
   "one_line": "Heavy snow and ice shut down Seattle-Tacoma International Airport runways, triggering over 500 flight cancellations and massive passenger delays.",
   "topic": "Seattle-Tacoma airport snow ground stop",
   "waves": []
+ },
+ "seattle-windstorm-outages": {
+  "added": "2026-12-27T11:46:14+00:00",
+  "first": "2026-12-26T18:24:15+00:00",
+  "last_check": "2026-12-27T11:46:14+00:00",
+  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA3ZFFiTWpNY09FZ1ZUVkNOQ1kzUzdOLTJxY2R6RUp1eWw2ZlRIb0NkX3F6ZVFpaDBIWjd0LUVkVldBaW1COTlidnZjZ1FTaGFxQzd6MkwtR2RnSURVdWpXblY5SDJDZDjSAWxBVV95cUxOMFNrcG50MGFac0ZNdGpDNUVDUkY2Zng2MGFqU3N2aUdYUG9ubXFOZzZMQWxiWjkzYUFtYkhSRVpUZEZCNDR0QVlQOFIyNW0zNUhMSFBXTDc0eHF4ZHFCd3pybXRDWTZvc3N4SzI?oc=5",
+  "next": "Restoration of power to remaining customers",
+  "next_date": "2026-12-30",
+  "niche": "WEATHER",
+  "one_line": "Powerful winds have left thousands without power in the Seattle area.",
+  "topic": "Seattle windstorm power outages",
+  "waves": [
+   {
+    "at": "2026-12-27T11:46:14+00:00",
+    "headline": "Powerful east winds cause new power outages in King County as PSE crews continue storm recovery",
+    "kind": "other",
+    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQY2VNZUFjdUtibmtzeWdYc1cxZnJoYWxsQm12aDZxY1RDbEc1ZUZVMkZISWlzeDlYRS02U0UxSHJoVk1iLUF1WmNKOVowdGdrRzlvMjNOWmxReGg3eUNSYjMwRGJ6eGpqSjdMUFFIZ2J2WDJtUTNSMF9UcnBRMExlYTJRdVNsYjVqUzF3TGZrMlBMcTQwSUFKVnFMYUhrcFp4Qzh5VTk2QnRKNnNrQm9QZ2hLTXp5VnZvVDZYcjVIcS1iZDZ3T0M0UEl4R2hXQURwTTlLdTRxYlh6SmRWMHZJbEFRY0jSAfgBQVVfeXFMUHIzY2hWQWFkcFRWWXVlb0lqR0FGRW5qc2plbVR1ZlhOMUZaWkczQnRnc01VNkZRekpRRTJuQWJGWGZGMU55U1pHMTctQXR5cHk5UU9jRkMySzU1bVBUSTFkS28teDV4YmtNVWdVR0Fpd01wQlZfd2xFTXljekR0UXpuUTZaU2E4NmVlQkxuOXVGQzhzZm9RTmQ1OHA3Q01fS2dsWUdZUDR3SkRzZG11SmxhSHhOc21CbzF3NHZiQnJ0czl4cFdKQko1VW5ZVnpzc2p4b05FbGhCY3l2Q0o1aEVBN2cweUNqVHM3ZXVuUldpNHI5LWt5RmM?oc=5",
+    "outlets": 2,
+    "size": 4,
+    "what": "PSE has issued a warning that a second incoming storm will likely extend current power outages for multiple days."
+   }
+  ]
  },
  "seattle-winter-storm": {
   "added": "2026-12-23T08:22:08+00:00",
@@ -19177,6 +19219,18 @@
   "niche": "FLIGHT",
   "one_line": "The FAA has issued ground stops at major US airports due to a severe winter storm, causing widespread Christmas Eve travel disruptions.",
   "topic": "US airport ground stops",
+  "waves": []
+ },
+ "us-bomb-cyclone": {
+  "added": "2026-12-27T11:46:14+00:00",
+  "first": "2026-12-26T16:16:14+00:00",
+  "last_check": "2026-12-27T11:46:14+00:00",
+  "link": "https://youtu.be/KwhvqtwYiWk",
+  "next": "Landfall and power outage reports",
+  "next_date": "2026-12-28",
+  "niche": "WEATHER",
+  "one_line": "A super El Niño-fueled nor'easter is threatening 60 million people as it intensifies into a potential bomb cyclone.",
+  "topic": "US bomb cyclone storm",
   "waves": []
  },
  "us-bomb-cyclone-forecast": {
