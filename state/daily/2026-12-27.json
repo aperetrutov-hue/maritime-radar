@@ -1,5 +1,5 @@
 {
- "ai_calls": 123,
+ "ai_calls": 124,
  "alerts": [],
  "blocked": [
   {
@@ -296,6 +296,11 @@
    "conf": 100,
    "reason": "Naval mines are weapons of war used in a conflict zone.",
    "title": "Two oil tankers catch fire after colliding with naval mines in the Strait of Ormuz"
+  },
+  {
+   "conf": 85,
+   "reason": "Military mobilization and strategic positioning in a potential conflict zone",
+   "title": "Capturing Cuba? Wave of US military aircraft positioned in Florida"
   }
  ],
  "items": [
@@ -1061,6 +1066,20 @@
    "story": "coast-guard-missing-person-search",
    "title": "Deputies: Missing Va. teen may have caught a ride to Maryland on Christmas",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "highway-accident",
+   "title": "Lorry driver remanded after fatal crash involving driving school car",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "highway-accident",
+   "title": "A13 shut near Rainham due to car on fire",
+   "us": false
   }
  ],
  "morning_sent": true,
