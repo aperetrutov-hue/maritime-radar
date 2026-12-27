@@ -72,6 +72,28 @@
   "topic": "1880 Lake Superior shipwreck found",
   "waves": []
  },
+ "3m-plant-explosion-arkansas": {
+  "added": "2026-12-27T05:25:56+00:00",
+  "first": "2026-12-26T03:14:32+00:00",
+  "last_check": "2026-12-27T05:25:56+00:00",
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSTFBM0NYalV2MDV6c09hS3hEdWpKVkNkUS1JZF9NNTdrVTRCZkZaRUc2ZmRBWkl5MDR4M0dXOUxIUFg5Q09NRV9OaHJaUW1HS1hQWHhvZjgtN1NJYWx1MmQ5WFRuVlRMV2xzdklNbVFiVWJna25fUmVPWXRqWFZNeXhNZ3RQRnh3X3Rkc2dsal9DQ05GWGVuZ0wtVjRfN3c?oc=5",
+  "next": "Final safety inspection report",
+  "next_date": "2027-01-15",
+  "niche": "ENG",
+  "one_line": "A gas leak has been identified as the cause of an explosion at the 3M plant in Pulaski County, Arkansas.",
+  "topic": "3M plant explosion Arkansas",
+  "waves": [
+   {
+    "at": "2026-12-27T05:25:56+00:00",
+    "headline": "Gas leak blamed for explosion that rattled neighbors of Pulaski County 3M plant",
+    "kind": "cause",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSTFBM0NYalV2MDV6c09hS3hEdWpKVkNkUS1JZF9NNTdrVTRCZkZaRUc2ZmRBWkl5MDR4M0dXOUxIUFg5Q09NRV9OaHJaUW1HS1hQWHhvZjgtN1NJYWx1MmQ5WFRuVlRMV2xzdklNbVFiVWJna25fUmVPWXRqWFZNeXhNZ3RQRnh3X3Rkc2dsal9DQ05GWGVuZ0wtVjRfN3c?oc=5",
+    "outlets": 1,
+    "size": 3,
+    "what": "Investigators have officially identified a gas leak as the cause of the explosion at the 3M plant."
+   }
+  ]
+ },
  "activist-priest-survives-cartel-hit-mexico": {
   "added": "2026-12-20T04:39:24+00:00",
   "first": "2026-12-19T16:33:24+00:00",
@@ -437,7 +459,7 @@
  "air-ambulance-crash-nantucket-coast": {
   "added": "2026-12-21T22:57:54+00:00",
   "first": "2026-12-21T17:03:44+00:00",
-  "last_check": "2026-12-25T11:28:00+00:00",
+  "last_check": "2026-12-27T05:25:56+00:00",
   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1zcTY3VWJLOVFoUlFzT21jRzJwNWtlNXNpYVVCYmN5ampZZ3FqTmdTcVpOdVZBZjZ4UFRiS3VRakRLOGtyc0l0ZXRxaDVVQ0NkMDY2cTlnSmpKcndlWUxFa29GenBZOEpuZDB5Qkk4RGY?oc=5",
   "next": "NTSB preliminary report",
   "next_date": "2027-01-22",
@@ -2250,10 +2272,10 @@
   "first": "2026-12-26T16:15:23+00:00",
   "last_check": "2026-12-27T01:51:23+00:00",
   "link": "https://youtu.be/KwhvqtwYiWk",
-  "next": "storm landfall",
+  "next": "landfall",
   "next_date": "2026-12-28",
   "niche": "WEATHER",
-  "one_line": "A powerful bomb cyclone is threatening over 60 million Americans with heavy rain and snow.",
+  "one_line": "A powerful bomb cyclone nor'easter threatens 60 million people with rain and snow across the US.",
   "topic": "Bomb cyclone nor'easter",
   "waves": []
  },
@@ -2829,7 +2851,7 @@
    "old-saybrook-building-collapse"
   ],
   "first": "2026-12-21T00:32:28+00:00",
-  "last_check": "2026-12-25T11:28:00+00:00",
+  "last_check": "2026-12-27T05:25:56+00:00",
   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQUlxb0RYRWdBVEFaVzk0aEZjc2Nna3U0Z01sWjVpdG1hM0x3YjItVTlxRGlOYUpmMUpUa2VxQTRCZU5vTENVLXJsSzgtdzBoT2hoaE0zM3IycE9wWUdrUWdrYzhNNU1icnZ4QnJnbWFENzFtclhaQnBJZnBDY0RuczVZVEZZako5NmdpS0otNGI0ZmU3WFMwdjhPbUZ5SzFWc25uN1hwdUJIa0xNRlE?oc=5",
   "next": "OSHA investigation update",
   "next_date": "2027-01-22",
@@ -2865,9 +2887,11 @@
   "added": "2026-12-26T13:09:35+00:00",
   "first": "2026-12-25T18:06:29+00:00",
   "last_check": "2026-12-26T13:09:35+00:00",
-  "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA1a3UyNVJNNkZRdk5yeXAyai01bUxsSjN4emFmdjVEa0MzSEZKYnk2bTNoeHNFSFF0ekx3Q2xnZjVZbzVDcXlsX21EbzdoUlNpOEg5bFY5eWJIU2M2blAyNDJvQzRGWW82dzNzTkJTbDRuQXNkTDRMN2VCSdIBgAFBVV95cUxNYWUwWDBpUjNpQ3JtajRVaHB3cngydXFudXRDcnl0VFJmQmFEQVhZSGVkR3czQUk5R3d3dV95ZVNzWFdSUHNuT3RCWXdDOVpfdEFiSndtc3o3SGxfS3NMTGVtUnpvZlBsWGJBckd5cHE5cGk2UHNSdlBSOTN1Y2JwQg?oc=5",
+  "link": "https://youtu.be/gujYZC_-2VU",
+  "next": "storm dissipation",
+  "next_date": "2026-12-29",
   "niche": "WEATHER",
-  "one_line": "Southern California is bracing for days of flooding rain as an atmospheric river approaches.",
+  "one_line": "Heavy rain, snow, and king tides are causing significant flooding across Northern California and the Pacific Northwest.",
   "topic": "California atmospheric river",
   "waves": []
  },
@@ -3548,11 +3572,11 @@
   ],
   "first": "2026-12-24T22:17:58+00:00",
   "last_check": "2026-12-26T03:53:47+00:00",
-  "link": "https://youtu.be/Zm89-83DDn4",
+  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNYUF1S1hEVWIwZlM3UVhJcTBTdHJEd3N3X1E3RHpPXzFmYjZsLXBPTFBDSDh5X0d3ZjUzZ3NNU0VfQTVJOXNZY1owU1F6TUt2cnY0ZmNaQmN5enNjb0lpejdTQ3huMWFmRmdTUzNJRGgxRlJEWWQzNmVUZ1QtaXoxadIBhgFBVV95cUxPZW42YW5yR1h2SVRONExfdlV3cGo3VS1USTNBSE05LTBPQnFKVU5EUFR6NXdEMmtDcXpRU3dVeVk4SVRUV0tTUnJLeGgtWFl3aDNzSkZYenZoYlRMT1ZYMUQzS05GdGc2TWlTR01PTHgtdkFhZWFVSURoWXhfU1BZUUs4YS1oQQ?oc=5",
   "next": "NTSB or state environmental report",
   "next_date": "2027-01-27",
   "niche": "ENG",
-  "one_line": "Governor Newsom declared a state of emergency for the Chiquita Canyon landfill crisis.",
+  "one_line": "Governor Newsom has declared a state of emergency for the Chiquita Canyon Landfill crisis.",
   "topic": "Chiquita Canyon landfill emergency",
   "waves": [
    {
@@ -4374,7 +4398,7 @@
  "colombian-immigrant-california-councilman-flag": {
   "added": "2026-12-21T23:38:19+00:00",
   "first": "2026-12-21T15:02:19+00:00",
-  "last_check": "2026-12-25T11:28:00+00:00",
+  "last_check": "2026-12-27T05:25:56+00:00",
   "link": "https://youtu.be/ISA5I0KjnPw",
   "niche": "VIRAL",
   "one_line": "A Colombian immigrant confronts a California councilman who refused to stand for the American flag.",
@@ -4658,7 +4682,7 @@
  "cuba-president-hell-on-earth-us-military-op": {
   "added": "2026-12-21T23:38:19+00:00",
   "first": "2026-12-21T20:32:19+00:00",
-  "last_check": "2026-12-25T11:28:00+00:00",
+  "last_check": "2026-12-27T05:25:56+00:00",
   "link": "https://youtu.be/-T4cDGJqrgs",
   "next": "Official U.S. response or policy announcement on Cuba",
   "next_date": "2026-12-25",
@@ -7289,7 +7313,7 @@
  "giant-tree-collapse-camera": {
   "added": "2026-12-23T22:51:13+00:00",
   "first": "2026-12-22T18:15:13+00:00",
-  "last_check": "2026-12-25T10:58:49+00:00",
+  "last_check": "2026-12-27T05:25:56+00:00",
   "link": "https://youtu.be/Z8WLrJQOQ9I",
   "niche": "WEATHER",
   "one_line": "Surveillance cameras captured the dramatic moment a giant tree collapsed during severe weather.",
@@ -7362,7 +7386,7 @@
  "harrowing-drive-massive-snowstorm": {
   "added": "2026-12-23T22:51:13+00:00",
   "first": "2026-12-22T15:33:13+00:00",
-  "last_check": "2026-12-25T10:58:49+00:00",
+  "last_check": "2026-12-27T05:25:56+00:00",
   "link": "https://youtu.be/ewOS-rjWLWQ",
   "niche": "WEATHER",
   "one_line": "Footage shows a harrowing drive through blinding conditions during a massive winter snowstorm.",
@@ -9626,10 +9650,10 @@
    "texas-warehouse-collapse-laredo"
   ],
   "first": "2026-12-23T17:38:00+00:00",
-  "last_check": "2026-12-25T11:28:00+00:00",
+  "last_check": "2026-12-27T05:25:56+00:00",
   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQjZHY0VNNFVVWk9jVkw4ZVEwUWZyZzBGSC1aM2xkQjBHX0tubk5DVUp5SW5DV0xsSlQxeDd3ZVV3OTRLU01fdFJRVWdhaThpUkFxbnlXRUhVTWhpRUpSRENYclpWeFQ5TGsxM2hkU1daR3pEc05KQ3VXWVFYLUpnM0R6bXU3RzVuc3BvWmtqdw?oc=5",
-  "next": "OSHA preliminary investigation report",
-  "next_date": "2027-01-24",
+  "next": "Arrests or formal charges",
+  "next_date": "2027-01-10",
   "niche": "ENG",
   "one_line": "A warehouse collapse north of Laredo, Texas killed 3 people and injured 2 others.",
   "topic": "Laredo warehouse roof collapse",
@@ -9651,6 +9675,15 @@
     "outlets": 8,
     "size": 4,
     "what": "Authorities have officially identified the three individuals who were killed in the warehouse collapse."
+   },
+   {
+    "at": "2026-12-27T05:25:56+00:00",
+    "headline": "Laredo Warehouse Collapse Kills 3, Injures 3: Investigators Probe 'Potential Criminal Activity'",
+    "kind": "other",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUU1YQ00yMHdXcTNlbmFWZkhncFR3VlFtX1hoZk52Z296YUJBMDJRODA0R3B4dXdlc2pObDVfbU42V0tObkV6WWt6a2hDbXdmY05jakNoTDlZMkpqaWRiT3V4OFJPTkRDVjJXNHVhUFpRSGpXVmlTMGVuNFhqdVFNaDBUT09hV0RfV1VPVGVQQ2JrSXM4eXdfeA?oc=5",
+    "outlets": 2,
+    "size": 6,
+    "what": "Authorities are now investigating potential criminal activity related to the warehouse collapse that killed three people."
    }
   ]
  },
@@ -10809,10 +10842,10 @@
   "first": "2026-12-24T20:32:55+00:00",
   "last_check": "2026-12-25T21:52:43+00:00",
   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeFYwLXlOcjQxYVZBR2YtZVBOSjc5bHZ4cmoweklkR3FPWFVQZXNXM0ZKdVEwdUo4Tk92WFhPYXp2NERBNGQzOEhiRUdzT0laNUtPNk1MVFJDbkNpbFJLeXN4MmtybXRUdU5oRVdQSXhhbUNpdU10UGVCNGZhTk5OajZZS2FfZmxROXZOM2kzcnNyUGhpRlV4VTN1ZHN0OEhFZkZuVUhBVF85QQ?oc=5",
-  "next": "Reopening timeline",
+  "next": "reopening date",
   "next_date": "2027-01-05",
   "niche": "ROAD",
-  "one_line": "A massive landslide has indefinitely shut down the Pacific Coast Highway near Malibu.",
+  "one_line": "A massive landslide has shut down the Pacific Coast Highway near Malibu indefinitely.",
   "topic": "Malibu PCH landslide",
   "waves": []
  },
@@ -12597,7 +12630,7 @@
  "northern-china-chemical-plant-explosion": {
   "added": "2026-12-23T23:20:48+00:00",
   "first": "2026-12-23T16:09:19+00:00",
-  "last_check": "2026-12-25T11:28:00+00:00",
+  "last_check": "2026-12-27T05:25:56+00:00",
   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOeXJjTzYtVUIxNVRyY0RNbkluWlBpbVRFSjlWV1c4RHJRVmQ2djRhRDJ5c2JycTFzR25NclJjQkVSaHhRb0FMYnk3VmJCV01NWVVjSk1UUXk4NWgzMlBacFJHNTVVUkYxUTFWcktWWnM4eU8yRWZLSXEzNTJFZlJtUFZSbHI1NWZpOFI2N0NrQUplTjROMS1kd0xFVEFOMFRwQmxMV3gwbFVwdXRxS2VFM1U1czVBQXpRWHZkSml5ZHBSaWVn?oc=5",
   "next": "Official casualty update",
   "next_date": "2026-12-26",
@@ -14634,10 +14667,10 @@
  "peru-highway-landslide-disaster": {
   "added": "2026-12-23T22:51:13+00:00",
   "first": "2026-12-22T23:32:00+00:00",
-  "last_check": "2026-12-25T11:28:00+00:00",
+  "last_check": "2026-12-27T05:25:56+00:00",
   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRHNwRWRaVGlCel8xRVlzSUVQNkplZy13RzdlSFM4NlVoOVZFOHQ3UGJlc29xU3dnRFNYSHQ4RjVqQm5PcjB5WVVDaEZyUTFuaEZyVkFGc18yVVlqSWNFbWZ4OUF0OVJVWkZUWXh2R1Bnc0NNRUFJSU11X3RoN08xZzdOYWlrRWhqdmw3ZjlZS1NvNkpHX2ZHNHFlNWZPdktibFpKRmZ3?oc=5",
-  "next": "Search and rescue death toll update",
-  "next_date": "2026-12-26",
+  "next": "Final recovery and search operation conclusion",
+  "next_date": "2026-12-30",
   "niche": "DISASTER",
   "one_line": "A massive landslide triggered by floods and heavy storms buried cars and buses on a Peru highway, leaving at least 31 to 54 dead and dozens injured.",
   "topic": "Peru highway landslide disaster",
@@ -14659,6 +14692,15 @@
     "outlets": 7,
     "size": 7,
     "what": "The death toll from the landslide has risen to 64 as rescue operations continue to uncover more victims."
+   },
+   {
+    "at": "2026-12-27T05:25:56+00:00",
+    "headline": "San Gabán: 74 dead in Peru landslide",
+    "kind": "toll",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1DRXZ3NldjdUoxWkYyQk5qSDBCRHF6cTViekNibVNLeDdYdDdmZmMzUTJ3VFhfbWpFa0Y0S2Nhb0I2aFJxRTNwRWhLd01wc1hTMHJndmsyLWtRR0VMTnkxSkx2VEVHWFBNdFVUZWJaWDZ6eUxLUThYUXZB?oc=5",
+    "outlets": 4,
+    "size": 7,
+    "what": "The official death toll from the Peru highway landslide has risen to 74 as recovery efforts continue."
    }
   ]
  },
@@ -15252,10 +15294,10 @@
   "first": "2026-12-26T18:52:46+00:00",
   "last_check": "2026-12-27T03:58:03+00:00",
   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUHE3a21seU5TazdEWEgtM1h6OFdWcFpPbHUxckNJMTdwQVpDV1dhZE42azhTYlotTjJ2ZnZQMDMxZEN6N1BtZzlibVV4TjgtTUVkTVAwZk41YTBkSHNNRkNxdGRXOHY3Z2VLWmdDZUUxR2xxNGxzeHp6VHBNVVdZQ2RheDFxRFdIV2p2UXlaTGxKMFk4QzhfamdhNF9BNUJlS19EedIBqgFBVV95cUxOVG9OUWhXenpmOEdtQ2Q2VWMxX1MwdVVMVHc4S21vdUx1ZmVSMjlxZlFaVFhhZVh4eF9uTXhmWFhfdW0xd1cxWFFpWVZTZV9iTzJLbmlmLXJKbE9lMUIxMEhTZWYzWkpzdlU3cnlpY3hDSmtkQTFIMlFOUkExT2g4c0Z6Q09ZSmg2S0ZCbTk2QlZHUGJ4NXRzRVBJel9ocVEtN1BkWFZMNDVXQQ?oc=5",
-  "next": "bridge repair timeline",
-  "next_date": "",
+  "next": "bridge inspection report",
+  "next_date": "2027-01-27",
   "niche": "ENG",
-  "one_line": "A storm triggered a partial bridge collapse in Rehoboth, leaving a truck teetering over the edge.",
+  "one_line": "A bridge in Rehoboth partially collapsed during a storm, leaving a truck teetering over the edge.",
   "topic": "Rehoboth bridge collapse",
   "waves": []
  },
@@ -19969,12 +20011,12 @@
   "added": "2026-12-22T10:42:29+00:00",
   "first": "2026-12-21T13:48:28+00:00",
   "last_check": "2026-12-25T21:52:43+00:00",
-  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBGZlpNcHVNUWVZOEgxQk1rX05aaTJiSTgyTWlma0Y4RVZCQ2pHQlVRWWdZMy03Rk1pNW5fSVh1U21CNUlMMW5DS25YdHZIUjQxaXkwV0hPQXpQcHM1eVkxRTBxVGhsTjRKVmfSAW9BVV95cUxNRkktVkFyY2x5V0ctMzRmbG5NNjBSZjJrS2pvY21Od0t5TDZ5OG1zNzZOOU9Uajg4OHlJdURuQXN4SjY4Vm10MjlHN0NkR0RyOTJIbFg0aU01VVFfWlA5QkxYUFJ4WjkxQlNWYlNwZ1U?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1MM19hOXJVTklFUUJiMUF1MXE4RmlCcjgzU0NodmZ2bWU0YmluZG5YSkxkQXk3TUE5bGJBNlZWcHROX2o0Z1B4WWhYOXQwTUxLWURsYWZKQnNkQVItaEhBRGx3SzVsb0k?oc=5",
   "next": "Updated restoration timeline from utility companies",
   "next_date": "2026-12-26",
   "niche": "ENG",
-  "one_line": "Hundreds of thousands of residents in Washington state are without power following a severe winter storm.",
-  "topic": "Washington power outages",
+  "one_line": "A second consecutive winter storm has caused widespread power outages across Western Washington.",
+  "topic": "Washington state power outages",
   "waves": [
    {
     "at": "2026-12-25T21:52:43+00:00",

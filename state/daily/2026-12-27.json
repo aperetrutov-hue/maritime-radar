@@ -1,5 +1,5 @@
 {
- "ai_calls": 74,
+ "ai_calls": 79,
  "alerts": [],
  "blocked": [
   {
@@ -201,6 +201,16 @@
    "conf": 80,
    "reason": "Naval movements in a potential conflict zone involving US assets.",
    "title": "Cuba war fears erupt as US warship spotted after 'invasion' threats"
+  },
+  {
+   "conf": 85,
+   "reason": "Naval presence in a sensitive geopolitical zone",
+   "title": "US Navy Ship Spotted Off Cuban Coast Amid Rising Tensions Pajhwok Afghan News"
+  },
+  {
+   "conf": 85,
+   "reason": "Naval presence in a sensitive geopolitical zone",
+   "title": "Reports indicate the passage of the hospital ship USNS Comfort off the coast of Cuba"
   }
  ],
  "items": [
@@ -700,12 +710,41 @@
    "story": "history-trivia-list",
    "title": "Barrow-built submarine sank twice in 1912 after fatal collision",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "cachar-tanker-motorcycle-collision",
+   "title": "Two Motorcycle Riders Killed After Collision with Trailer in Banswara",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "toronto-ferry-terminal-incident",
+   "title": "Search underway after Toronto Islands ferry incident",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 40,
+   "story": "toronto-ferry-terminal-incident",
+   "title": "Police Move Stranded Toronto Islanders to Mainland",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "king-tide-ferry-impact",
+   "title": "Low tides, silt deposits disrupt Langkawi ferry services, operator says",
+   "us": false
   }
  ],
  "morning_sent": false,
  "world_sent": [
   "malibu-pch-landslide",
-  "australia-cyclone-deaths"
+  "australia-cyclone-deaths",
+  "3m-plant-explosion-arkansas"
  ],
  "yt_searches": 0
 }
