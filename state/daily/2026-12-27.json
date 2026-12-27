@@ -1,5 +1,5 @@
 {
- "ai_calls": 140,
+ "ai_calls": 144,
  "alerts": [],
  "blocked": [
   {
@@ -306,6 +306,11 @@
    "conf": 85,
    "reason": "The seizure is linked to potential military action and geopolitical tensions involving Cuba.",
    "title": "Thousands of gallons of diesel seized from Cuba amid concern Trump is planning military action"
+  },
+  {
+   "conf": 85,
+   "reason": "Military mobilization and strategic movement of assets in a potential conflict zone.",
+   "title": "US Moves 22 Tanker Aircraft to Florida as Military Activity Near Cuba Grows"
   }
  ],
  "items": [
@@ -1141,6 +1146,34 @@
    "story": "local-medical-emergency",
    "title": "52-year-old woman falls at South Ferry Street Albany, Albany NY",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "i-95-crash",
+   "title": "Reckless big rig driving on I-580 in Castro Valley, Castro Valley CA",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "i-95-crash",
+   "title": "Rollover crash on southbound I-794 in Milwaukee, Milwaukee WI",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "aviation-accident-report",
+   "title": "4 killed in Nepal helicopter crash, Asia News",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "indonesia-landslide-dec-2026",
+   "title": "Moment landslide crashes down an Indonesian hillside on Christmas Day",
+   "us": false
   }
  ],
  "morning_sent": true,
