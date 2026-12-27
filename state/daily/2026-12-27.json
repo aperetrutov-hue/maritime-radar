@@ -1,5 +1,5 @@
 {
- "ai_calls": 51,
+ "ai_calls": 52,
  "alerts": [],
  "blocked": [
   {
@@ -131,6 +131,11 @@
    "conf": 90,
    "reason": "Enforcement of sanctions against a state actor",
    "title": "Why did the Dominican Republic seize diesel bound for Cuba? Tampered seals, with US agents helping"
+  },
+  {
+   "conf": 90,
+   "reason": "Interdiction of fuel shipment linked to US sanctions and geopolitical pressure on Cuba.",
+   "title": "Dominican Republic Says It Seized Diesel Fuel Headed For Cuba"
   }
  ],
  "items": [
@@ -413,6 +418,55 @@
    "story": "greek-wreck-archaeology",
    "title": "More deep wreck puzzles on Gando Shoal",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "king-tide-ferry-impact",
+   "title": "Busy Ferry Days Meet King Tides",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "toronto-ferry-terminal-incident",
+   "title": "Around 80 people stuck on Toronto Islands following ferry incident heading back to mainland: police",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 40,
+   "story": "philippines-boat-rescue",
+   "title": "PCG rescues injured fishing vessel crew member off Palawan",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "i-95-crash",
+   "title": "Woman dies after Christmas Eve crash with propane tanker",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "brazil-retirement-home-fire",
+   "title": "Fire in a Brazilian retirement home kills 14 people, officials say",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "indonesia-maritime-accidents",
+   "title": "Koh Chang ferry queue stretches 1.5 kilometres ahead of New Year",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "local-crime-tacoma",
+   "title": "Truck occupant fires shots at yard on Streets Ferry Rd, Vanceboro NC",
+   "us": true
   }
  ],
  "morning_sent": false,
