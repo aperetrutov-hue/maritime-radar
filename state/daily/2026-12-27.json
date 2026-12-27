@@ -1,5 +1,5 @@
 {
- "ai_calls": 257,
+ "ai_calls": 258,
  "alerts": [],
  "blocked": [
   {
@@ -2155,6 +2155,20 @@
    "story": "deep-sea-biology-report",
    "title": "Thomas Pesquet on a new underwater lunar adventure",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "pune-tanker-collision",
+   "title": "Three persons die as tanker, two luxury buses crash in Ogun",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "coast-guard-missing-person-search",
+   "title": "Coast Guard seeks owner of power boat found adrift in Solano County",
+   "us": true
   }
  ],
  "morning_sent": true,
