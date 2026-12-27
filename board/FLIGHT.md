@@ -1,4 +1,4 @@
-# News board — Sun 27 Dec 09:23 Vilnius
+# News board — Sun 27 Dec 09:52 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -8,13 +8,13 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 4 outlets · first report 39 h ago · YT best: WCVB 26K in 40.8h · [news](https://news.google.com/rss/articles/CBMiogFBVV95cUxPMWpBSUM1eU9WWlVnRzNhZHp3ZTlxTVVTS3lNR2VERWwxV1ZUbTJLOXR5djloNDQyVnEzOWxpbHRJalF5Z3pLYTRfdkhzYldsZWpUdFgzQlluYXhvT2dvTzItazR5dEVrTnczZXJsN3JTZ1BvdkZFMnZBTWVfZF9fbFJEQUp2QVhTY0dzTGFNZXExbHdNTml3cmdmazNFY2FqVFE?oc=5)
 - **72** 🇺🇸 🎥 **Airbus A320 overhead bin fire** — An Airbus A320 was forced to make an emergency landing after a fire broke out in an overhead bin.
   - Angle: Flames erupt from overhead bin on Airbus A320, forcing emergency landing · Show: passenger phone video · Next: NTSB or aviation authority report
-  - 2 outlets · first report 19 h ago · [news](https://news.google.com/rss/articles/CBMibkFVX3lxTE1oaWNDRklmcmhEcDlmUkpqd21LTFpRaVNCT1NMNHR5enpaM0hoOUxuRGEzSUpidkpXRTRraTBsb1FMMFFYLVU0ck9KWTgyd1FJaHFyYUY4WWd5ZDhjNkJXMUtzYXFSMnlGOXVhMGJn?oc=5)
+  - 2 outlets · first report 20 h ago · [news](https://news.google.com/rss/articles/CBMibkFVX3lxTE1oaWNDRklmcmhEcDlmUkpqd21LTFpRaVNCT1NMNHR5enpaM0hoOUxuRGEzSUpidkpXRTRraTBsb1FMMFFYLVU0ck9KWTgyd1FJaHFyYUY4WWd5ZDhjNkJXMUtzYXFSMnlGOXVhMGJn?oc=5)
 - **72** 🇺🇸 📹 **United Flight 800 incapacitated first officer** — United Airlines A321neo lands safely in Denver after first officer becomes incapacitated mid-flight.
   - Angle: United A321neo lands in Denver after first officer incapacitated, captain flies solo · Show: flight deck audio and aircraft landing · Next: FAA incident report
   - 4 outlets · first report 39 h ago · YT best: Flight Follower 69K in 43.2h · [news](https://news.google.com/rss/articles/CBMilAFBVV95cUxOcS1MWkdjOFpHVUJnMWo2UGZaWGdkSDFOZ3hYQWxZWUgyZEJxby04WXozMUhWYlJlMmVLaXYxTWw4Z21COWE2ZGtrUWJCZnptd2o0bGlveFUzTElkRk9VeW5qbmRic28wRUR2MlRMRHE5R3Mzb2phNmNNaEprRTRzaEdQMmlYbHRvNFl3Z1dmTEl1WEVT?oc=5)
 - **70** 🎥 **Airbus A320 overhead bin fire** — An Airbus A320 was forced to make an emergency landing after flames erupted from an overhead bin.
   - Angle: Airbus A320 makes emergency landing after overhead bin catches fire · Show: cabin fire video · Next: NTSB or aviation authority report
-  - 2 outlets · first report 19 h ago · [news](https://news.google.com/rss/articles/CBMibkFVX3lxTE1oaWNDRklmcmhEcDlmUkpqd21LTFpRaVNCT1NMNHR5enpaM0hoOUxuRGEzSUpidkpXRTRraTBsb1FMMFFYLVU0ck9KWTgyd1FJaHFyYUY4WWd5ZDhjNkJXMUtzYXFSMnlGOXVhMGJn?oc=5)
+  - 2 outlets · first report 20 h ago · [news](https://news.google.com/rss/articles/CBMibkFVX3lxTE1oaWNDRklmcmhEcDlmUkpqd21LTFpRaVNCT1NMNHR5enpaM0hoOUxuRGEzSUpidkpXRTRraTBsb1FMMFFYLVU0ck9KWTgyd1FJaHFyYUY4WWd5ZDhjNkJXMUtzYXFSMnlGOXVhMGJn?oc=5)
 - **68** 🇺🇸 📹 **United Airlines emergency landing** — A United Airlines flight attendant helped land a plane after the co-pilot became incapacitated mid-air.
   - Angle: Flight Attendant Forced to Land Plane After Co-Pilot Incapacitated · Show: ATC audio · Next: NTSB preliminary report
   - 2 outlets · first report 39 h ago · YT best: Flight Follower 66K in 36.2h · [news](https://news.google.com/rss/articles/CBMisgFBVV95cUxOMzZtS2dhaHdHX2hyUm1USmEwcGszc2duVDlaOVFPY2RFWGVOOEthaFQ0d3o4Tkl3MlpwUzdKSmtnV3FXYjZxdFNjMnhESFVaUzhwNl9CVXR5S1ZsMDladUZ4Q3l0WnRKYzB0UzNTZ1VGQmFFOGJ4a0NpYTJmNWVOUGFYVWxLQ0JNUHNMb0dFS1RJZmZucHA4MXBseGQ3M1ZIRkMtcl81MUFEZ3ZIM3Z6NGJn?oc=5)
@@ -45,9 +45,6 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **62** 🇺🇸 📹 **Christmas Day US flight cancellations** — Over 400 US flights were canceled and thousands left without power as winter storms stretched into Christmas Day.
   - Angle: More than 400 US flights canceled, thousands left without power as storms stretch into Christmas Day · Show: airport terminal crowds · Next: Flight schedule normalization update
   - 4 outlets · first report 39 h ago · [news](https://news.google.com/rss/articles/CBMiowFBVV95cUxQaGRJYUc0dVJFMFJYaWtQV1lGRVU1ckV6a2k4ZThoWVIzQ0hTT3YxMFFrY19CbG44aXpzQjFGbEpYWDRib2tGMzFsYi1FX1NPa25MN1FPVWl3MWR4elJqOUJiUk9pRG55aEkwZDUtQVBOdGE1OEdpaldBUU5ISVpZZUp6R096bkJMNVZ2djhTX2hiLVo4czJ6dEJEUTM0U1UtdGFR?oc=5)
-- **62** 🇺🇸 🎥 **Delta plane runway excursion** — A Delta jet slid off the taxiway at Minneapolis-St. Paul International Airport during winter weather.
-  - Angle: Delta jet slides off runway at MSP Airport · Show: plane in snow · Next: NTSB report
-  - 4 outlets · first report 41 h ago · YT best: FOX 9 109K in 35.1h · [news](https://news.google.com/rss/articles/CBMipAFBVV95cUxOYm5HN2syQ2U3amRidno3S2hZWm9iQmY1emhhQ1RyOEZGTkZNZ2NjbmU0TXl2ZjBBdWUtU1dBNVR1VE5KTDN5Q2xKYmdockVNTzVMRWZfMVhvaFF4RFcwWVFSM3JvVFRTVldhcUVwWVh4VHluLWh0SkpjNnhqUzc0ZHdxZFNKRzhqRUU1eE1Ha3NvV0ppT0pYa3lOeDJuXzFkQ21aStIBpAFBVV95cUxOYm5HN2syQ2U3amRidno3S2hZWm9iQmY1emhhQ1RyOEZGTkZNZ2NjbmU0TXl2ZjBBdWUtU1dBNVR1VE5KTDN5Q2xKYmdockVNTzVMRWZfMVhvaFF4RFcwWVFSM3JvVFRTVldhcUVwWVh4VHluLWh0SkpjNnhqUzc0ZHdxZFNKRzhqRUU1eE1Ha3NvV0ppT0pYa3lOeDJuXzFkQ21aSg?oc=5)
 - **62** 🇺🇸 📹 **United A321neo lands in Denver after first officer incapacitated** — A United Airlines A321neo safely landed in Denver after the first officer became incapacitated mid-air and a flight attendant assisted the captain.
   - Angle: Flight Attendant Helps Land United Airlines A321neo After Co-Pilot Falls Ill · Show: flight arrival footage · Next: FAA medical and operational review
   - 4 outlets · first report 39 h ago · [news](https://news.google.com/rss/articles/CBMilAFBVV95cUxOcS1MWkdjOFpHVUJnMWo2UGZaWGdkSDFOZ3hYQWxZWUgyZEJxby04WXozMUhWYlJlMmVLaXYxTWw4Z21COWE2ZGtrUWJCZnptd2o0bGlveFUzTElkRk9VeW5qbmRic28wRUR2MlRMRHE5R3Mzb2phNmNNaEprRTRzaEdQMmlYbHRvNFl3Z1dmTEl1WEVT?oc=5)
@@ -57,6 +54,12 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **62** 🇺🇸 📹 **US Christmas flight cancellations** — Over 400 US flights are canceled and thousands are left without power as severe storms stretch into Christmas Day.
   - Angle: More than 400 US flights canceled as storms stretch into Christmas Day · Show: crowded airport terminals · Next: Aviation delay update
   - 4 outlets · first report 39 h ago · [news](https://news.google.com/rss/articles/CBMiowFBVV95cUxQaGRJYUc0dVJFMFJYaWtQV1lGRVU1ckV6a2k4ZThoWVIzQ0hTT3YxMFFrY19CbG44aXpzQjFGbEpYWDRib2tGMzFsYi1FX1NPa25MN1FPVWl3MWR4elJqOUJiUk9pRG55aEkwZDUtQVBOdGE1OEdpaldBUU5ISVpZZUp6R096bkJMNVZ2djhTX2hiLVo4czJ6dEJEUTM0U1UtdGFR?oc=5)
+- **58** 🇺🇸 🎥 **Delta plane runway excursion** — A Delta jet slid off the taxiway at Minneapolis-St. Paul International Airport during winter weather.
+  - Angle: Delta jet slides off runway at MSP Airport · Show: plane in snow · Next: NTSB report
+  - 4 outlets · first report 42 h ago · YT best: FOX 9 109K in 35.1h · [news](https://news.google.com/rss/articles/CBMipAFBVV95cUxOYm5HN2syQ2U3amRidno3S2hZWm9iQmY1emhhQ1RyOEZGTkZNZ2NjbmU0TXl2ZjBBdWUtU1dBNVR1VE5KTDN5Q2xKYmdockVNTzVMRWZfMVhvaFF4RFcwWVFSM3JvVFRTVldhcUVwWVh4VHluLWh0SkpjNnhqUzc0ZHdxZFNKRzhqRUU1eE1Ha3NvV0ppT0pYa3lOeDJuXzFkQ21aStIBpAFBVV95cUxOYm5HN2syQ2U3amRidno3S2hZWm9iQmY1emhhQ1RyOEZGTkZNZ2NjbmU0TXl2ZjBBdWUtU1dBNVR1VE5KTDN5Q2xKYmdockVNTzVMRWZfMVhvaFF4RFcwWVFSM3JvVFRTVldhcUVwWVh4VHluLWh0SkpjNnhqUzc0ZHdxZFNKRzhqRUU1eE1Ha3NvV0ppT0pYa3lOeDJuXzFkQ21aSg?oc=5)
+- **58** 📹 **Nepal helicopter crash** — A helicopter carrying construction materials crashed in Nepal's Dolakha district, killing all four people on board.
+  - Angle: Four killed in Nepal helicopter crash after hitting cable · Show: crash site · Next: investigation report
+  - 34 outlets · first report 2 h ago · [news](https://news.google.com/rss/articles/CBMic0FVX3lxTE92djZLWTV1c181M20wMjB2MlMzT1M0WXlac3UzcEgybzdnRjhQVmVBTVI4ZTVnRGVEVWl6ckxQQ0tTWlNkTW1CaC1OYjRuajJXUG5NNUNFR2hfbk5qZS0xVDB1eDJUcW9ueDI1WWlTcEk2TUU?oc=5)
 - **57** 🇺🇸 **american eagle erj145 extreme turbulence harrisburg** — An American Eagle ERJ145 encountered extreme turbulence on descent into Harrisburg on Christmas Eve, landing safely.
   - Angle: American Eagle ERJ145 Hit By Extreme Turbulence On Descent Into Harrisburg · Show: aircraft photos · Next: NTSB preliminary report
   - 2 outlets · first report 36 h ago · YT best: Flight Follower 15K in 8.2h · [news](https://news.google.com/rss/articles/CBMic0FVX3lxTE9leTg2Z2JmeGlscEhWM1BEYjhSNEFNNTc5Nkl6bDQtdktSYmZ2dFhIU3NteEpWdF9rcDFhMHZ0THVqVk1ydEk4cVg4NmR5NlZwalRsYXJnbjZ5RjdHZWpXRksyS24zYVBZSGZWOFk1U25jQVU?oc=5)
@@ -68,10 +71,10 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 4 outlets · first report 39 h ago · [news](https://news.google.com/rss/articles/CBMiogFBVV95cUxPMWpBSUM1eU9WWlVnRzNhZHp3ZTlxTVVTS3lNR2VERWwxV1ZUbTJLOXR5djloNDQyVnEzOWxpbHRJalF5Z3pLYTRfdkhzYldsZWpUdFgzQlluYXhvT2dvTzItazR5dEVrTnczZXJsN3JTZ1BvdkZFMnZBTWVfZF9fbFJEQUp2QVhTY0dzTGFNZXExbHdNTml3cmdmazNFY2FqVFE?oc=5)
 - **56** 🇺🇸 🎥 **Delta plane slide** — A Delta jet slid off the runway at MSP Airport during winter weather conditions.
   - Angle: Delta jet slides off runway at Minneapolis-St. Paul Airport · Show: plane in snow
-  - 2 outlets · first report 39 h ago · YT best: FOX 9 109K in 36.6h · [news](https://news.google.com/rss/articles/CBMipAFBVV95cUxOYm5HN2syQ2U3amRidno3S2hZWm9iQmY1emhhQ1RyOEZGTkZNZ2NjbmU0TXl2ZjBBdWUtU1dBNVR1VE5KTDN5Q2xKYmdockVNTzVMRWZfMVhvaFF4RFcwWVFSM3JvVFRTVldhcUVwWVh4VHluLWh0SkpjNnhqUzc0ZHdxZFNKRzhqRUU1eE1Ha3NvV0ppT0pYa3lOeDJuXzFkQ21aStIBpAFBVV95cUxOYm5HN2syQ2U3amRidno3S2hZWm9iQmY1emhhQ1RyOEZGTkZNZ2NjbmU0TXl2ZjBBdWUtU1dBNVR1VE5KTDN5Q2xKYmdockVNTzVMRWZfMVhvaFF4RFcwWVFSM3JvVFRTVldhcUVwWVh4VHluLWh0SkpjNnhqUzc0ZHdxZFNKRzhqRUU1eE1Ha3NvV0ppT0pYa3lOeDJuXzFkQ21aSg?oc=5)
+  - 2 outlets · first report 40 h ago · YT best: FOX 9 109K in 36.6h · [news](https://news.google.com/rss/articles/CBMipAFBVV95cUxOYm5HN2syQ2U3amRidno3S2hZWm9iQmY1emhhQ1RyOEZGTkZNZ2NjbmU0TXl2ZjBBdWUtU1dBNVR1VE5KTDN5Q2xKYmdockVNTzVMRWZfMVhvaFF4RFcwWVFSM3JvVFRTVldhcUVwWVh4VHluLWh0SkpjNnhqUzc0ZHdxZFNKRzhqRUU1eE1Ha3NvV0ppT0pYa3lOeDJuXzFkQ21aStIBpAFBVV95cUxOYm5HN2syQ2U3amRidno3S2hZWm9iQmY1emhhQ1RyOEZGTkZNZ2NjbmU0TXl2ZjBBdWUtU1dBNVR1VE5KTDN5Q2xKYmdockVNTzVMRWZfMVhvaFF4RFcwWVFSM3JvVFRTVldhcUVwWVh4VHluLWh0SkpjNnhqUzc0ZHdxZFNKRzhqRUU1eE1Ha3NvV0ppT0pYa3lOeDJuXzFkQ21aSg?oc=5)
 - **53** 📹 **South Sudan military helicopter crash 15 dead** — A South Sudan military helicopter crashed on Christmas Day due to a technical malfunction, killing all 15 people on board.
   - Angle: Military helicopter crash kills all 15 on board in South Sudan · Show: crash site wreckage · Next: Investigation findings on technical malfunction
-  - 28 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMijgFBVV95cUxQdVlQa2QzeWxDbUlmY0hYSmRvV2ZfbWIyZDh2a3NmRjM3WU55aG4xWEFyOXBKbllvSnJGY3FsRlhwbEM1QUZRRTRhcUg4cktoNUh1VFV2ejc1d3RudkhFZ1UxSlNsSTlyX2YwNnhlR3FxdjVYUXhZVU41UUxfR1BjbV8yT08yTk9xNkVLQjFB?oc=5)
+  - 28 outlets · first report 37 h ago · [news](https://news.google.com/rss/articles/CBMijgFBVV95cUxQdVlQa2QzeWxDbUlmY0hYSmRvV2ZfbWIyZDh2a3NmRjM3WU55aG4xWEFyOXBKbllvSnJGY3FsRlhwbEM1QUZRRTRhcUg4cktoNUh1VFV2ejc1d3RudkhFZ1UxSlNsSTlyX2YwNnhlR3FxdjVYUXhZVU41UUxfR1BjbV8yT08yTk9xNkVLQjFB?oc=5)
 - **53** 🇺🇸 **United Airlines flight emergency** — A United Airlines flight attendant helped land an A321neo in Denver after the first officer became incapacitated.
   - Angle: United Flight Attendant Lands Plane After First Officer Becomes Incapacitated · Show: flight path data · Next: NTSB preliminary report
   - 4 outlets · first report 39 h ago · YT best: Flight Follower 66K in 35.2h · [news](https://news.google.com/rss/articles/CBMilAFBVV95cUxOcS1MWkdjOFpHVUJnMWo2UGZaWGdkSDFOZ3hYQWxZWUgyZEJxby04WXozMUhWYlJlMmVLaXYxTWw4Z21COWE2ZGtrUWJCZnptd2o0bGlveFUzTElkRk9VeW5qbmRic28wRUR2MlRMRHE5R3Mzb2phNmNNaEprRTRzaEdQMmlYbHRvNFl3Z1dmTEl1WEVT?oc=5)
@@ -80,13 +83,10 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 2 outlets · first report 39 h ago · YT best: Flight Follower 66K in 35.7h · [news](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOOVZKaXhfN2VfeDF6Zi1Md0hFakd3TFhJY1BNN2l6Qk1IX1R4dDFXY3FZc29fMEFoeGFBdHB2aF9kSzZPbHlsam04dWh1Nmt1dk93V1VvdFd4TFBrdjhKQTRoUlNVVVptWm1mYXJlTVU0Z293UzBtZWp5QU0tbXYtSFBGU2dHTG1Hc2h1d1dEVlFUbF9XZnhvTjFZb1ZIbkNxc0lPZDZBV0EyRVlYeThVOGNwenVDQ3FZTmp0am85ZFg?oc=5)
 - **52** 📹 **Simrik Air helicopter crash** — Four people were killed when a Simrik Air helicopter crashed near the Tamakoshi River in Dolakha.
   - Angle: Four dead in Simrik Air helicopter crash in Nepal · Show: crash site footage · Next: investigation report
-  - 6 outlets · first report 1 h ago · [news](https://news.google.com/rss/articles/CBMimAFBVV95cUxPbXN1cDFzaVExVjNlSXhKMmV6Tld1SnpUV2d3blRtZldQcmt6TGk2Qi1YWjZpZDJ6UXdTam5YLXJHWS1wbGh0NFJRbm5mS0Z6SWpmdnlVUHRLcmNBZXdqWWNNOGsyX2tCVHhHYmVaX1NtYmhtb2NmQ1NjanFQNkliUVZTWTNvMzAxSmdTeHRUWVBsRGxhdVBTbQ?oc=5)
+  - 6 outlets · first report 2 h ago · [news](https://news.google.com/rss/articles/CBMimAFBVV95cUxPbXN1cDFzaVExVjNlSXhKMmV6Tld1SnpUV2d3blRtZldQcmt6TGk2Qi1YWjZpZDJ6UXdTam5YLXJHWS1wbGh0NFJRbm5mS0Z6SWpmdnlVUHRLcmNBZXdqWWNNOGsyX2tCVHhHYmVaX1NtYmhtb2NmQ1NjanFQNkliUVZTWTNvMzAxSmdTeHRUWVBsRGxhdVBTbQ?oc=5)
 - **52** 🇺🇸 📹 **United Airlines flight emergency** — A 32-year-old United Boeing 757 declared a flight control emergency while approaching Newark.
   - Angle: United 757 declares emergency over Newark · Show: flight path map · Next: NTSB preliminary report
-  - 3 outlets · first report 43 h ago · [news](https://airlive.net/emergency/2026/12/25/united-32-year-old-boeing-757-declares-emergency-over-flight-control-malfunction-on-approach-to-newark/)
-- **52** 📹 **Nepal helicopter crash** — Four people were killed when a Simrik Air helicopter crashed into a river cable in Dolakha, Nepal.
-  - Angle: Four killed in Nepal helicopter crash after hitting river cable · Show: crash site footage · Next: investigation report
-  - 19 outlets · first report 1 h ago · [news](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9BNlMxZldsYnZXbmtGUVRaZVJaSzdOb18wV0VDU1Rtb1ZjUEd2Q0oyN0ZhN3UxSFlEMkFxU1BoSkZ6TjFKX19wcDdqQ3pyT1hQSlp2b2VqTjQ?oc=5)
+  - 3 outlets · first report 44 h ago · [news](https://airlive.net/emergency/2026/12/25/united-32-year-old-boeing-757-declares-emergency-over-flight-control-malfunction-on-approach-to-newark/)
 - **51** 🇺🇸 **American Eagle turbulence incident** — An American Eagle ERJ145 flight encountered extreme turbulence on Christmas Eve while descending into Harrisburg, landing safely.
   - Angle: American Eagle Flight Encounters Extreme Turbulence on Descent into Harrisburg · Show: flight path map · Next: NTSB preliminary report
   - 2 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMic0FVX3lxTE9leTg2Z2JmeGlscEhWM1BEYjhSNEFNNTc5Nkl6bDQtdktSYmZ2dFhIU3NteEpWdF9rcDFhMHZ0THVqVk1ydEk4cVg4NmR5NlZwalRsYXJnbjZ5RjdHZWpXRksyS24zYVBZSGZWOFk1U25jQVU?oc=5)
@@ -95,16 +95,16 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 2 outlets · first report 21 h ago · [news](https://news.google.com/rss/articles/CBMilwFBVV95cUxON2JhenMzMXJ1a3RHTVREVmtlSVB1bTRXTTlKQTNvOGNRZlByLXpnSFNXS1JzVy1Rc2dOQW9hbDRRbllhY2Y4WU5NR0drTnAtcUpKVFpxN0VqT2p0V3g0S25CdlplRnFjbUdFOGwtSWhyZHdHaVlvemV0OTVUSnlEWmJ0N0xEaGVtRjRBOF8yTjBySFpVX1ZV?oc=5)
 - **48** 📹 **South Sudan helicopter crash** — All 15 people on board were killed when a military helicopter crashed in South Sudan on Christmas Day.
   - Angle: 15 killed in South Sudan military helicopter crash on Christmas Day · Show: crash site photos · Next: investigation report
-  - 28 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMijgFBVV95cUxQdVlQa2QzeWxDbUlmY0hYSmRvV2ZfbWIyZDh2a3NmRjM3WU55aG4xWEFyOXBKbllvSnJGY3FsRlhwbEM1QUZRRTRhcUg4cktoNUh1VFV2ejc1d3RudkhFZ1UxSlNsSTlyX2YwNnhlR3FxdjVYUXhZVU41UUxfR1BjbV8yT08yTk9xNkVLQjFB?oc=5)
+  - 28 outlets · first report 37 h ago · [news](https://news.google.com/rss/articles/CBMijgFBVV95cUxQdVlQa2QzeWxDbUlmY0hYSmRvV2ZfbWIyZDh2a3NmRjM3WU55aG4xWEFyOXBKbllvSnJGY3FsRlhwbEM1QUZRRTRhcUg4cktoNUh1VFV2ejc1d3RudkhFZ1UxSlNsSTlyX2YwNnhlR3FxdjVYUXhZVU41UUxfR1BjbV8yT08yTk9xNkVLQjFB?oc=5)
 - **47** **Dolakha helicopter crash** — Four people are dead after a Simrik Air helicopter crashed near the Tamakoshi River in Dolakha, Nepal.
   - Angle: Four Dead After Helicopter Carrying Construction Material Crashes in Nepal · Show: crash site photos · Next: preliminary investigation report
-  - 10 outlets · first report 1 h ago · [news](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPRDdyNWlnS1RRT3lKc0ZfQVhyMW1BMHE3VkR5cVJJRDk4R001YWlfa3UxT3MwcFd2T1BBd0U2RzYtNDdmMDY5REhwTWFva0xGVFprdkxIZGJsZ3doODZyTi1PWm15bEdkZm5pLVBXSjlxbWc2SV92QkZlVklIZ1h2Wjh5QVEwLUVRTmZ5bDZXajZvbWpoZzNjRHdObTVuSDJVM3RoQ2FaNjR5cTNtdDRUNWlxTUwwcnB5Q1JONEJmVU1qaUVxMW9FeURFTmZDSTZka2cxSUV3?oc=5)
+  - 10 outlets · first report 2 h ago · [news](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPRDdyNWlnS1RRT3lKc0ZfQVhyMW1BMHE3VkR5cVJJRDk4R001YWlfa3UxT3MwcFd2T1BBd0U2RzYtNDdmMDY5REhwTWFva0xGVFprdkxIZGJsZ3doODZyTi1PWm15bEdkZm5pLVBXSjlxbWc2SV92QkZlVklIZ1h2Wjh5QVEwLUVRTmZ5bDZXajZvbWpoZzNjRHdObTVuSDJVM3RoQ2FaNjR5cTNtdDRUNWlxTUwwcnB5Q1JONEJmVU1qaUVxMW9FeURFTmZDSTZka2cxSUV3?oc=5)
 - **47** 🇺🇸 **United 757 flight control emergency** — A 32-year-old United Boeing 757 declared an emergency due to a flight control malfunction near Newark.
   - Angle: United Boeing 757 Declares Emergency Over Flight Control Malfunction · Show: plane photo · Next: NTSB preliminary report
-  - 2 outlets · first report 43 h ago · [news](https://airlive.net/emergency/2026/12/25/united-32-year-old-boeing-757-declares-emergency-over-flight-control-malfunction-on-approach-to-newark/)
+  - 2 outlets · first report 44 h ago · [news](https://airlive.net/emergency/2026/12/25/united-32-year-old-boeing-757-declares-emergency-over-flight-control-malfunction-on-approach-to-newark/)
 - **47** 🇺🇸 **United Boeing 757 flight control emergency Newark** — A 32-year-old United Airlines Boeing 757 declared an emergency due to a flight control malfunction on approach to Newark Airport.
   - Angle: United Boeing 757 Declares Flight Control Emergency Over Newark · Show: aircraft photos · Next: FAA preliminary incident report
-  - 2 outlets · first report 43 h ago · [news](https://airlive.net/emergency/2026/12/25/united-32-year-old-boeing-757-declares-emergency-over-flight-control-malfunction-on-approach-to-newark/)
+  - 2 outlets · first report 44 h ago · [news](https://airlive.net/emergency/2026/12/25/united-32-year-old-boeing-757-declares-emergency-over-flight-control-malfunction-on-approach-to-newark/)
 - **47** 🇺🇸 **United flight emergency** — A United Airlines flight attendant assisted in landing an A321neo in Denver after the first officer became incapacitated.
   - Angle: Flight Attendant Helps Land United Plane After Co-Pilot Falls Ill · Show: ATC audio · Next: NTSB preliminary report
   - 4 outlets · first report 39 h ago · YT best: WCVB 25K in 38.8h · [news](https://news.google.com/rss/articles/CBMiogFBVV95cUxPMWpBSUM1eU9WWlVnRzNhZHp3ZTlxTVVTS3lNR2VERWwxV1ZUbTJLOXR5djloNDQyVnEzOWxpbHRJalF5Z3pLYTRfdkhzYldsZWpUdFgzQlluYXhvT2dvTzItazR5dEVrTnczZXJsN3JTZ1BvdkZFMnZBTWVfZF9fbFJEQUp2QVhTY0dzTGFNZXExbHdNTml3cmdmazNFY2FqVFE?oc=5)
@@ -113,22 +113,22 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 2 outlets · first report 19 h ago · [news](https://news.google.com/rss/articles/CBMiWEFVX3lxTE96NmI3U0tOYUlKRjFURy0tSDJMOHp6UXFQN1ZCTG9hbW44Uno1dWpjQm5mN0M2WTRuMFBNTW5ySHVCNzJaaXdwUmVmNDRGZkhXZXRhNDAwVDk?oc=5)
 - **46** 🇺🇸 📹 **United Airlines emergency** — A 32-year-old United Boeing 757 declared an emergency due to a flight control malfunction while approaching Newark.
   - Angle: United Boeing 757 declares emergency over flight control malfunction · Show: plane on tarmac · Next: NTSB preliminary report
-  - 3 outlets · first report 43 h ago · [news](https://airlive.net/emergency/2026/12/25/united-32-year-old-boeing-757-declares-emergency-over-flight-control-malfunction-on-approach-to-newark/)
+  - 3 outlets · first report 44 h ago · [news](https://airlive.net/emergency/2026/12/25/united-32-year-old-boeing-757-declares-emergency-over-flight-control-malfunction-on-approach-to-newark/)
 - **46** 📹 **Wizz Air emergency landing** — A Wizz Air flight from Tenerife made an emergency landing following a Mayday alert.
   - Angle: Wizz Air flight makes emergency landing after Mayday alert · Show: plane on tarmac
   - 2 outlets · first report 21 h ago · [news](https://news.google.com/rss/articles/CBMihgFBVV95cUxObEFsMkxlbWM5YVBhMGJDMEFfNXRpUjBidGxzOHBZUlZRZURxdjF1bW8yOEdOYkliT2dlU0w5LVBiYmRGSG1JcVVmMUxVYmZMUjNTOHMtTGdua3g0SmdGS1F6ZklrbC1mUDZyajkzbkJPRGx1bUtvZnBidklGd21XMk9XNkdKUQ?oc=5)
 - **42** 📹 **Auckland Airport security incident** — A security incident at Auckland Airport caused a two-hour halt to arrivals and diverted multiple flights.
   - Angle: Security incident halts arrivals at Auckland Airport · Show: airport terminal
-  - 2 outlets · first report 31 h ago · [news](https://news.google.com/rss/articles/CBMingFBVV95cUxQWGFNaVcxTjVsYnlXdHBmcXB5dVVMbVNuRzVlZG9xaGx3N3lsTnRkSzI4TnVWNVc3X0d0clVJSjctY3dXbndmbFdCR1g5eVA1cG5Fa3ZkUjd5Yjh5akl4UE1ZQ3VkWk5CTk1wSW9SZ25mX3EwX0ctYl9Yd3pCN1NYd3ZaanVNbW5MOGhQZHAtb3Y2YWx5VElzYU8tcXhKQQ?oc=5)
+  - 2 outlets · first report 32 h ago · [news](https://news.google.com/rss/articles/CBMingFBVV95cUxQWGFNaVcxTjVsYnlXdHBmcXB5dVVMbVNuRzVlZG9xaGx3N3lsTnRkSzI4TnVWNVc3X0d0clVJSjctY3dXbndmbFdCR1g5eVA1cG5Fa3ZkUjd5Yjh5akl4UE1ZQ3VkWk5CTk1wSW9SZ25mX3EwX0ctYl9Yd3pCN1NYd3ZaanVNbW5MOGhQZHAtb3Y2YWx5VElzYU8tcXhKQQ?oc=5)
 - **41** 📹 **Biman flight emergency landing Dhaka engine glitch** — A Sharjah-bound Biman Bangladesh flight made an emergency landing in Dhaka due to an engine vibration and glitch.
   - Angle: Biman flight makes emergency landing in Dhaka after engine glitch · Show: airport tarmac photos · Next: Aviation authority incident report
   - 5 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMisAFBVV95cUxQRFVCSDgzWDVZYmxOWncyVmgtdnhnOVExYUtKT3hXdmpWbnd4UjJZOVQ3RjVaUWZmNzFEVW05ZUhhMWNfZ2NpS0V6UHhFRDJuYXJyZjZJdHBNYjNLWTdVWGI3WVV0VVB3Z0FWUkpiZENESVVmR3dlcTU0alFpX05IX0Q0eHVqYmszUF9tWlZwNi1zbTB0LUZVSlYtVW5wTjY4VlBleHNVY1RLYVVUc3hDMQ?oc=5)
 - **41** 🇺🇸 **United Airlines emergency landing** — A 32-year-old United Boeing 757 declared a flight control emergency before landing at Newark.
   - Angle: United Boeing 757 Declares Emergency Over Flight Control Malfunction · Show: aircraft on runway · Next: NTSB preliminary report
-  - 2 outlets · first report 43 h ago · [news](https://airlive.net/emergency/2026/12/25/united-32-year-old-boeing-757-declares-emergency-over-flight-control-malfunction-on-approach-to-newark/)
+  - 2 outlets · first report 44 h ago · [news](https://airlive.net/emergency/2026/12/25/united-32-year-old-boeing-757-declares-emergency-over-flight-control-malfunction-on-approach-to-newark/)
 - **41** 🇺🇸 **United 757 emergency landing** — A 32-year-old United Boeing 757 declared an emergency due to a flight control malfunction while on approach to Newark.
   - Angle: United Boeing 757 declares emergency over flight control malfunction · Show: flight path map · Next: NTSB preliminary report
-  - 2 outlets · first report 43 h ago · [news](https://airlive.net/emergency/2026/12/25/united-32-year-old-boeing-757-declares-emergency-over-flight-control-malfunction-on-approach-to-newark/)
+  - 2 outlets · first report 44 h ago · [news](https://airlive.net/emergency/2026/12/25/united-32-year-old-boeing-757-declares-emergency-over-flight-control-malfunction-on-approach-to-newark/)
 - **41** 🇺🇸 **United Boeing 757 emergency** — A 32-year-old United Boeing 757 declared an emergency due to a flight control malfunction while approaching Newark.
   - Angle: United Boeing 757 Declares Emergency Over Control Malfunction · Show: plane on tarmac
-  - 2 outlets · first report 43 h ago · [news](https://airlive.net/emergency/2026/12/25/united-32-year-old-boeing-757-declares-emergency-over-flight-control-malfunction-on-approach-to-newark/)
+  - 2 outlets · first report 44 h ago · [news](https://airlive.net/emergency/2026/12/25/united-32-year-old-boeing-757-declares-emergency-over-flight-control-malfunction-on-approach-to-newark/)

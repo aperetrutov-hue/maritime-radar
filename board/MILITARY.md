@@ -1,4 +1,4 @@
-# News board — Sun 27 Dec 09:23 Vilnius
+# News board — Sun 27 Dec 09:52 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -11,7 +11,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 7 outlets · first report 41 h ago · [news](https://news.google.com/rss/articles/CBMimgFBVV95cUxQUG5LdWlDMjNjTGdOVGlFUlBlVFRFRTl2bFVSWGdxaGd2dC1MRUdpNG1YZ05UQkFoSTFoRW82UkdsTFpiWmU4UTJRQTFGWlhJWTdlbUNyYVFYdlNYVFBuM1BjLW5kenpKUnhqNzJvTUVfdVdFczVGSDA1WVBkc3lQTXF5WVhvQVppVXgtZ2JJcUt0NVZzXzc3OW5B0gGfAUFVX3lxTE5GUVJGR1RPb2VRVENyTlQxNDVIbUdscUtEM0R0REF3UmhvR2VEMHJJQWh2OGdBRnJfNHJjMVU0M081bDh6cXpwWVlWWDRsSWEzNmNSUkFhNVN3aWVUelowZ0VFeWtNVnVTZThNaXVHSFBmTzZ1VFFNZGxPejRmdzJFS2Y3bVdqbVc5SWdsQ2lqeE8tYTlpUjB3UkJ1SjJOMA?oc=5)
 - **48** 🎥 **Turkish KAAN fighter flight** — The second prototype of Turkey's KAAN fighter jet has successfully completed its maiden flight.
   - Angle: Turkey's KAAN Fighter Jet Completes First Successful Flight · Show: flight footage
-  - 4 outlets · first report 34 h ago · [news](https://news.google.com/rss/articles/CBMif0FVX3lxTE5jRXlqZkRhRkFFZnRQOXotMDMyZ0pTdXhJSVgwNnNFNlhtMm5taTlOcXYtZmloaGcwdE5WOFdrcG9UZnF0cTNGUExESEFnaVUzSGRIa3ctcVlZak8xYXRrOWlYWDdMWHZyNXFpQURRbW9LV1ZrZktOTzFtejBmXzg?oc=5)
+  - 4 outlets · first report 35 h ago · [news](https://news.google.com/rss/articles/CBMif0FVX3lxTE5jRXlqZkRhRkFFZnRQOXotMDMyZ0pTdXhJSVgwNnNFNlhtMm5taTlOcXYtZmloaGcwdE5WOFdrcG9UZnF0cTNGUExESEFnaVUzSGRIa3ctcVlZak8xYXRrOWlYWDdMWHZyNXFpQURRbW9LV1ZrZktOTzFtejBmXzg?oc=5)
 - **44** 📹 **Missing soldiers Malaysia Morocco rivers** — A soldier went missing after falling into Sungai Sedili during a Malaysian army exercise, while two US service members went missing in Morocco.
   - Angle: Search Underway for Missing Soldiers in Malaysia and Morocco Military Exercises · Show: river search operations · Next: Search recovery update
   - 10 outlets · first report 47 h ago · [news](https://news.google.com/rss/articles/CBMitAFBVV95cUxPUG9xMmtCV0wwdW1aOVlIMHZybVZidC1nazlSRnhwNE5mRlVhY1dOZFBpWVJJeVN1QURPc0hqVWtGY0E0QkY2V3V5QmJGQ2s2VmR6RmN4ejJzX1VQNVpBbmJCV2hTT0dEZDQzU3hqM19Ob1diUW9YOVl4LUl4ekNnel9GX1hlQ2kzLUZ2aUlzU1Vhc0VqSmFVdnBzdkJqaTZMcnRSWk1UWkxjd3lRRE1MOWZyOGI?oc=5)
@@ -20,4 +20,4 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 6 outlets · first report 43 h ago · [news](https://news.google.com/rss/articles/CBMimgFBVV95cUxQUG5LdWlDMjNjTGdOVGlFUlBlVFRFRTl2bFVSWGdxaGd2dC1MRUdpNG1YZ05UQkFoSTFoRW82UkdsTFpiWmU4UTJRQTFGWlhJWTdlbUNyYVFYdlNYVFBuM1BjLW5kenpKUnhqNzJvTUVfdVdFczVGSDA1WVBkc3lQTXF5WVhvQVppVXgtZ2JJcUt0NVZzXzc3OW5B0gGfAUFVX3lxTE5GUVJGR1RPb2VRVENyTlQxNDVIbUdscUtEM0R0REF3UmhvR2VEMHJJQWh2OGdBRnJfNHJjMVU0M081bDh6cXpwWVlWWDRsSWEzNmNSUkFhNVN3aWVUelowZ0VFeWtNVnVTZThNaXVHSFBmTzZ1VFFNZGxPejRmdzJFS2Y3bVdqbVc5SWdsQ2lqeE8tYTlpUjB3UkJ1SjJOMA?oc=5)
 - **41** 🎥 **KAAN fighter jet** — Turkey's second prototype of the KAAN combat fighter jet has successfully completed its first flight.
   - Angle: Turkey's new KAAN fighter jet completes maiden flight · Show: flight footage
-  - 5 outlets · first report 38 h ago · [news](https://news.google.com/rss/articles/CBMiigFBVV95cUxPcjJxN3M0QXFsWm0tQ1pTTnpxb3dnTXo2U2tCUmVGTTFDbXBOVWcwZWU2T3F6Ri0xRmVFdUpwbHlQYjh0b2piNTl5a2VSZ2JRUDRTNFU2TURuQkVjaXBYUERQQUVyNWZaZC1zcWd3WV9CczZ3V2VIQXh5aXZFTW5nV004d1VwbEZjS3c?oc=5)
+  - 5 outlets · first report 39 h ago · [news](https://news.google.com/rss/articles/CBMiigFBVV95cUxPcjJxN3M0QXFsWm0tQ1pTTnpxb3dnTXo2U2tCUmVGTTFDbXBOVWcwZWU2T3F6Ri0xRmVFdUpwbHlQYjh0b2piNTl5a2VSZ2JRUDRTNFU2TURuQkVjaXBYUERQQUVyNWZaZC1zcWd3WV9CczZ3V2VIQXh5aXZFTW5nV004d1VwbEZjS3c?oc=5)

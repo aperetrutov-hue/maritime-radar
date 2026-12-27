@@ -1,4 +1,4 @@
-# News board — Sun 27 Dec 09:23 Vilnius
+# News board — Sun 27 Dec 09:52 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -18,9 +18,12 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **45** 🇺🇸 **LA bird flu restrictions** — New bird flu restrictions have been implemented at live bird markets in Los Angeles County.
   - Angle: Bird Flu Outbreak Triggers New Restrictions in LA County · Show: poultry market signage · Next: health department update
   - 5 outlets · first report 41 h ago · [news](https://news.google.com/rss/articles/CBMihwJBVV95cUxPeXQwNjFhR01oMVdPemd0UFQyRWJES0ZNRWpDN1JTSWNPdzZQQ0lsMk9vWXdoS2M1dkN2NFN5Vmd1ckI1aUpxOUFGc1IzNmtNR0pDckNPbk5YbXBVQzBoeC1EeXZJTlFKQ0dCQ1RWbXBQRFdUajJoSVNjcjlQaXpBZzVhZVR3aklaZmsyejJNazRISmNOWjd2RmJGQWxIRmJuMVhpU1V5SDRKcVl0dnQ5UzZtLUpQRzNPcFZ3cXUxaFFBM19rYTdWTnBpQW5FdmJMLVc4UFUtT1F3aUdMNGx0M29mRnB1WEhsUHNTeHFlUWQ5UEdpQW5iNEh5TU5XVjJibE5DcElqSQ?oc=5)
+- **45** 🇺🇸 **Michigan measles case** — A case of measles has been confirmed in Eaton County, Michigan, with health officials tracing potential exposure sites.
+  - Angle: Measles case confirmed in Eaton County, Michigan · Show: health department presser · Next: additional case reports
+  - 10 outlets · first report 22 h ago · [news](https://news.google.com/rss/articles/CBMihAFBVV95cUxPbkNwWG02Y1lIRW1FM0dKdjAyd1Z1M0JJQjZVbHNvbVVHWHFUZ18yYWc4N2V1a1VlY01hdFI4Y0VwMGZaRno2ZG1mUDhUWmp2d0g0NkhySTctc0hoeVVwOE44anl2WW5vbnpPb2tfUlctczRMdFhwWl8wYnVMRHhXbW1PMk4?oc=5)
 - **45** 🇺🇸 **Minnesota measles outbreak** — Measles cases in Minnesota have surpassed 400, marking a 30% increase in two weeks.
   - Angle: Minnesota measles cases surge past 400 in alarming outbreak · Show: health department graphics · Next: CDC updated case count
-  - 3 outlets · first report 18 h ago · [news](https://news.google.com/rss/articles/CBMisgFBVV95cUxQRUEzSlRVSzZycDlmaHJvdHlaQTRUSktnNWxCajJVUzB2eXdkUFlwWE4xUUNtVXoxNFlBOThoOXRzV3BKN0JaMVlURkNLRlNzZGt2Y29uYm9jeWxJM0JxMFRzZWlvbnVpNlVoUnRIRmhBeVVfaXBYOVZaV0Rqd29yUzFiZVBlOFNmRDhQLTJOZWVkVWpnX3NlcG5YeEpmYTl0OHdFNU9qT3ppNWhicndiNk13?oc=5)
-- **45** 🇺🇸 **Powassan virus death** — A 23-year-old Illinois man has died from the rare tick-borne Powassan virus.
-  - Angle: 23-Year-Old Illinois Man Dies From Rare Powassan Virus · Show: medical graphics
-  - 5 outlets · first report 10 h ago · [news](https://news.google.com/rss/articles/CBMiogFBVV95cUxQVkxaaFp1Zk1tRG9tNzFfVDliYmJqSDI3REVfN0p0N0lSRkNMNFBiQzFEZUFEQmxwRDlQLUNqNXJYd3FDelJSdVFhTHptVTZkaF93cFNGeXRYZk4zZFFfei0zZUtGVFZSQlR4cFE4NlVPVlRqOUVJaWJYXzZkaTY4eTlSUmZIRXNSeXRfRGNNX0xfQkF1NEhFcXY4R0otVXlzN2fSAacBQVVfeXFMTl9TdjAwNThRVlBDS19WVndQbFNGOHNTcDF5TXJjSUhvWWsyWDFySnlZZ2ZKRVByNlMxV2dvR3NiS1lrNnVKb2pVdE8xeHczbUhTdXp0cFBOOFlBUmZZOTFVYUFCU1BjTWR2a19Sb0o3TWIwc2FnWnJlZDNxSU1pRnNrVnlONEpUdGRkalVoLUpOQVhhb1FjXzRMbWgwNURwUGxWbWVEVDg?oc=5)
+  - 3 outlets · first report 19 h ago · [news](https://news.google.com/rss/articles/CBMisgFBVV95cUxQRUEzSlRVSzZycDlmaHJvdHlaQTRUSktnNWxCajJVUzB2eXdkUFlwWE4xUUNtVXoxNFlBOThoOXRzV3BKN0JaMVlURkNLRlNzZGt2Y29uYm9jeWxJM0JxMFRzZWlvbnVpNlVoUnRIRmhBeVVfaXBYOVZaV0Rqd29yUzFiZVBlOFNmRDhQLTJOZWVkVWpnX3NlcG5YeEpmYTl0OHdFNU9qT3ppNWhicndiNk13?oc=5)
+- **45** 🇺🇸 **Powassan virus death** — A 23-year-old Illinois man has died after contracting the rare tick-borne Powassan virus.
+  - Angle: 23-year-old Illinois man dies from rare tick-borne Powassan virus · Show: photos
+  - 6 outlets · first report 10 h ago · [news](https://news.google.com/rss/articles/CBMiogFBVV95cUxQVkxaaFp1Zk1tRG9tNzFfVDliYmJqSDI3REVfN0p0N0lSRkNMNFBiQzFEZUFEQmxwRDlQLUNqNXJYd3FDelJSdVFhTHptVTZkaF93cFNGeXRYZk4zZFFfei0zZUtGVFZSQlR4cFE4NlVPVlRqOUVJaWJYXzZkaTY4eTlSUmZIRXNSeXRfRGNNX0xfQkF1NEhFcXY4R0otVXlzN2fSAacBQVVfeXFMTl9TdjAwNThRVlBDS19WVndQbFNGOHNTcDF5TXJjSUhvWWsyWDFySnlZZ2ZKRVByNlMxV2dvR3NiS1lrNnVKb2pVdE8xeHczbUhTdXp0cFBOOFlBUmZZOTFVYUFCU1BjTWR2a19Sb0o3TWIwc2FnWnJlZDNxSU1pRnNrVnlONEpUdGRkalVoLUpOQVhhb1FjXzRMbWgwNURwUGxWbWVEVDg?oc=5)
