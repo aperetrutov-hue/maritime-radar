@@ -1,5 +1,5 @@
 {
- "ai_calls": 35,
+ "ai_calls": 36,
  "alerts": [],
  "blocked": [
   {
@@ -36,6 +36,11 @@
    "conf": 85,
    "reason": "The deployment of a US Navy warship near a geopolitical hotspot (Cuba) constitutes a naval move in a sensitive zone.",
    "title": "JUST IN - The US navy warship Hershel \"Woody\" Williams spotted off the coast of Cuba by passengers on a cruise ship"
+  },
+  {
+   "conf": 85,
+   "reason": "Seizure of fuel cargo linked to international sanctions/embargo enforcement.",
+   "title": "MV Grace: What We Know About the Ship and Cuba-Bound Diesel Seized in Haina"
   }
  ],
  "items": [
@@ -156,6 +161,20 @@
    "score": 5,
    "story": "highway-accident",
    "title": "Modesto, CA – One Killed in Multi-Vehicle Crash on Geer Road Near Fox Road",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "toronto-ferry-terminal-incident",
+   "title": "Approximately 80 people stranded on Toronto Islands following incident near Jack Layton Ferry Terminal",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "dallas-freeway-crash",
+   "title": "De Leon Springs Man, 62, Dies in Christmas Day Pickup Crash on SR-11",
    "us": true
   }
  ],
