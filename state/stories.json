@@ -5747,6 +5747,33 @@
   "topic": "Dark web investigation",
   "us": true
  },
+ "dausa-tanker-car-collision": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "first_seen": "2026-12-27T06:05:06+00:00",
+  "headlines": [
+   "4 killed in Rajasthan’s Dausa as car hits chemical tanker"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-27T06:05:06+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNGd6bnc0NGpZUUtjMGxiQ1cybXdZWkpleTVFZHdZcFphN2xnZXBUQVB0c0FnZEdBVldyODJNc0h6cmt2Y1RsVUoxU3R4THJFX3NPNElWOGVCVXhEQ29XUWliYjYxRFBzM1ZpTVE4N3FPY2JCLXVFckN3cUYzRzFmSUJxSVJHTHZiMkVPZy1qSEcyUVhNeVduM2c2eHl1WEhmZzJz0gGnAUFVX3lxTFBDWnprNExlSF9FcGV5QTRQYVNEcmhJVjVoZWYwZ0U0MW5hTUlENHBhVzgzZ1RCSXdPNUM3VE5EZnBfTFE5c1dJYno3OXBPMnJTTWpRN0c3SDVwVmNIQXdpRlNjeWF6QjBYdzJ2MHFwQjc0b0hraklTSVFsWUZ1TEloWVVTdFBVd21sT1AzN2V1Y085c01NbUdIeTB6SEU4ZWptWWNWTVdj?oc=5",
+   "published": "2026-12-26T06:58:35+00:00",
+   "title": "4 killed in Rajasthan’s Dausa as car hits chemical tanker"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNGd6bnc0NGpZUUtjMGxiQ1cybXdZWkpleTVFZHdZcFphN2xnZXBUQVB0c0FnZEdBVldyODJNc0h6cmt2Y1RsVUoxU3R4THJFX3NPNElWOGVCVXhEQ29XUWliYjYxRFBzM1ZpTVE4N3FPY2JCLXVFckN3cUYzRzFmSUJxSVJHTHZiMkVPZy1qSEcyUVhNeVduM2c2eHl1WEhmZzJz0gGnAUFVX3lxTFBDWnprNExlSF9FcGV5QTRQYVNEcmhJVjVoZWYwZ0U0MW5hTUlENHBhVzgzZ1RCSXdPNUM3VE5EZnBfTFE5c1dJYno3OXBPMnJTTWpRN0c3SDVwVmNIQXdpRlNjeWF6QjBYdzJ2MHFwQjc0b0hraklTSVFsWUZ1TEloWVVTdFBVd21sT1AzN2V1Y085c01NbUdIeTB6SEU4ZWptWWNWTVdj?oc=5",
+  "names": [],
+  "one_line": "Four people were killed in Rajasthan when their car collided with a chemical tanker.",
+  "recent": [],
+  "score": 25,
+  "sources": [
+   "The Tribune"
+  ],
+  "title": "4 killed in Rajasthan’s Dausa as car hits chemical tanker",
+  "topic": "Tanker car collision",
+  "us": false
+ },
  "dci-dredge-godavari-trials": {
   "alerted": null,
   "big_sent": false,
@@ -8736,34 +8763,6 @@
   "topic": "Pre-holiday storm Hudson Valley travel",
   "us": true
  },
- "humboldt-submarine-cable": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -40,
-  "first_seen": "2026-12-20T05:38:16+00:00",
-  "headlines": [
-   "Humboldt Submarine Cable Connects Chile to Asia-Pacific"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-20T05:38:16+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMGJuTmswUHZmajc0cnVxVjEzWk9rWkhfN3FFWEIyNEotOWlwclhseGhZcUdtZzdjU0k1eF8wa0lWRmJHN2VSQ25abVFJNjc2dGhkbHlRNTA5eVRSc3pjcWZtam1jQm1aSmJ2bFhjNmVjbHRscGpVRGZvelBMTEsyYl9zVlIxV2R4aVZ5azE5V1ZlaS1TTVhVbS1wdG5hZw?oc=5",
-   "published": "2026-12-19T07:06:04+00:00",
-   "title": "Humboldt Submarine Cable Connects Chile to Asia-Pacific"
-  },
-  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMGJuTmswUHZmajc0cnVxVjEzWk9rWkhfN3FFWEIyNEotOWlwclhseGhZcUdtZzdjU0k1eF8wa0lWRmJHN2VSQ25abVFJNjc2dGhkbHlRNTA5eVRSc3pjcWZtam1jQm1aSmJ2bFhjNmVjbHRscGpVRGZvelBMTEsyYl9zVlIxV2R4aVZ5azE5V1ZlaS1TTVhVbS1wdG5hZw?oc=5",
-  "names": [],
-  "one_line": "The Humboldt Submarine Cable project successfully connects Chile to the Asia-Pacific region.",
-  "recent": [],
-  "score": 15,
-  "sources": [
-   "StratNews Global"
-  ],
-  "title": "Humboldt Submarine Cable Connects Chile to Asia-Pacific",
-  "topic": "Humboldt submarine cable Chile",
-  "us": false
- },
  "hwy-120-milk-tanker-crash": {
   "alerted": null,
   "big_sent": false,
@@ -9397,6 +9396,41 @@
   "topic": "Sea marshals receive IMO award",
   "us": false
  },
+ "indonesia-landslide-dec-2026": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-27T06:05:06+00:00",
+  "brk_score": 20,
+  "first_seen": "2026-12-27T06:05:06+00:00",
+  "headlines": [
+   "LANDSLIDE CAUGHT ON CAMERA IN INDONESIA A dramatic landslide was captured on surveillance video in West Sumatra, Indonesia, on Christmas Day, December 25. The footage shows a section of land collapsing near a roadway, sending..."
+  ],
+  "hot": null,
+  "last_seen": "2026-12-27T06:05:06+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMilgNBVV95cUxOQ0ZjeEsyYlQ2TDBTelZReGZNQk15U1MycDlyOE5zWXBKVmw0LXJXbWtUX3dQZWE3V00ycUd6R2Rmc1BWYTBNX3dQU0RoOEctT3dSWjRUNERkY3BLZVFDVVFDa0FlXzUwZUU1QWRDUWg5QzJ3TFlKcldfeFJUY25pbS1UbVJpSVlTX3JDRXJOZXBwM1FTd0pkWEtHVGZzYmV2ODVCclJWSjJISnFkeExrZmpOUkRSbU50OHB2Mjh4N1F0YW54dU5ySG9FdVJZdVFOcEw4SFdPWVdtVkYweV94TkdrWGk3WEMyM0JwNG9vdUlIa01QSVNZeTlMblBBZXVLWTlVMjIxMlZPazRLYmE5dURCNVZhWDIwY3FXeUd4RmhFWHA3a1dtZXNWcXFVcjJpdW1YQllvdUZrMHZ4cmYzMW0wckJoTVJfellSczMwWHVUUVotZkQyb2VkbVBidEt3Q01qb1RsZUR4QjZOd2ZwX0U5Wk9DaksxMUkxR3BXRFVMLW1XNG5WaC1aelIyclp5ckVWX1dn?oc=5",
+   "published": "2026-12-26T22:17:14+00:00",
+   "title": "LANDSLIDE CAUGHT ON CAMERA IN INDONESIA A dramatic landslide was captured on surveillance video in West Sumatra, Indonesia, on Christmas Day, December 25. The footage shows a section of land collapsing near a roadway, sending..."
+  },
+  "link": "https://news.google.com/rss/articles/CBMilgNBVV95cUxOQ0ZjeEsyYlQ2TDBTelZReGZNQk15U1MycDlyOE5zWXBKVmw0LXJXbWtUX3dQZWE3V00ycUd6R2Rmc1BWYTBNX3dQU0RoOEctT3dSWjRUNERkY3BLZVFDVVFDa0FlXzUwZUU1QWRDUWg5QzJ3TFlKcldfeFJUY25pbS1UbVJpSVlTX3JDRXJOZXBwM1FTd0pkWEtHVGZzYmV2ODVCclJWSjJISnFkeExrZmpOUkRSbU50OHB2Mjh4N1F0YW54dU5ySG9FdVJZdVFOcEw4SFdPWVdtVkYweV94TkdrWGk3WEMyM0JwNG9vdUlIa01QSVNZeTlMblBBZXVLWTlVMjIxMlZPazRLYmE5dURCNVZhWDIwY3FXeUd4RmhFWHA3a1dtZXNWcXFVcjJpdW1YQllvdUZrMHZ4cmYzMW0wckJoTVJfellSczMwWHVUUVotZkQyb2VkbVBidEt3Q01qb1RsZUR4QjZOd2ZwX0U5Wk9DaksxMUkxR3BXRFVMLW1XNG5WaC1aelIyclp5ckVWX1dn?oc=5",
+  "names": [],
+  "one_line": "Surveillance footage captured a dramatic landslide near a roadway in West Sumatra on Christmas Day.",
+  "recent": [
+   {
+    "published": "2026-12-26T22:17:14+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 20,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "LANDSLIDE CAUGHT ON CAMERA IN INDONESIA A dramatic landslide was captured on surveillance video in West Sumatra, Indonesia, on Christmas Day, December 25. The footage shows a section of land collapsing near a roadway, sending...",
+  "topic": "Indonesia landslide footage",
+  "us": false
+ },
  "indonesia-maritime-accidents": {
   "alerted": null,
   "big_sent": false,
@@ -9708,42 +9742,6 @@
   ],
   "title": "Three Young Women from Same Family Killed as Speeding SUV Rams into Truck in Jaipur; Three Injured",
   "topic": "SUV rams into truck",
-  "us": false
- },
- "jalpaiguri-dense-fog-road-accident": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -45,
-  "first_seen": "2026-12-19T22:38:45+00:00",
-  "headlines": [
-   "WB: Two medical college doctors die in road accident amid dense fog in Jalpaiguri",
-   "Three women killed as SUV rams into truck amid dense fog in Jaipur"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-20T05:57:35+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZ0NBTEZ6RTl6RTkyMUlwdXFxMHlETkpwY2dScl96X0FiV1dneFJZT3lVT2k5dnVtVWtERi01R2c2cXpzbXltbU5td0ZmVkduT1ZQaHRNdFdKaTlPQmpzZzFJeGU2TE5abUgzelI5ZzlGWllyNk1QM2hET1NZN2FYU0V1d0hxSndDYjVVSDhsakx2MWZ2dFlWWDJUMjVsWHgwVmNwU0N4RkRiOGxhcURaMkYya0FabF9VbHlV?oc=5",
-   "published": "2026-12-20T05:50:51+00:00",
-   "title": "Three women killed as SUV rams into truck amid dense fog in Jaipur"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZ0NBTEZ6RTl6RTkyMUlwdXFxMHlETkpwY2dScl96X0FiV1dneFJZT3lVT2k5dnVtVWtERi01R2c2cXpzbXltbU5td0ZmVkduT1ZQaHRNdFdKaTlPQmpzZzFJeGU2TE5abUgzelI5ZzlGWllyNk1QM2hET1NZN2FYU0V1d0hxSndDYjVVSDhsakx2MWZ2dFlWWDJUMjVsWHgwVmNwU0N4RkRiOGxhcURaMkYya0FabF9VbHlV?oc=5",
-  "names": [],
-  "one_line": "Three women were killed when an SUV rammed into a truck amid dense fog in Jaipur.",
-  "recent": [
-   {
-    "published": "2026-12-20T05:50:51+00:00",
-    "source": "The Hawk",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "ANI News",
-   "The Hawk"
-  ],
-  "title": "Three women killed as SUV rams into truck amid dense fog in Jaipur",
-  "topic": "jalpaiguri fog road accident",
   "us": false
  },
  "jammu-road-accident-death": {
@@ -15605,57 +15603,6 @@
   "topic": "Police investigate Reece Walsh",
   "us": false
  },
- "ponza-hydrofoil-crashes-into-rocks": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-20T05:57:35+00:00",
-  "brk_score": 88,
-  "eff": 33,
-  "first_seen": "2026-12-16T22:03:12+00:00",
-  "headlines": [
-   "The hydrofoil that sank after the collision off Ponza. “The challenge now is to recover the wreck”",
-   "Aponte-managed fast ferry sinks after hitting rocks in Italy",
-   "The hydrofoil crash in Ponza: the Rigel sinks to a depth of 15 metres. “Environmental risks are feared”",
-   "Hydrofoil sunk off Ponza: the key to the mysterious incident in a minute and a half",
-   "Hydrofoil sunk off Ponza: the captain of the Rigel is a suspect. “He did not switch on the night-vision goggles”",
-   "The Rigel hydrofoil crashes into the Scoglio Rosso reef and sinks in Ponza"
-  ],
-  "hot": "ponza-hydrofoil-crashes-into-rocks",
-  "last_seen": "2026-12-20T05:57:35+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOU0U5TEgzMk5EUTFTSjEtOU1sNmFlM3FaTDBEQXc0ZFlMOTFUcTJDVDBha2tUVi1sZ0ROM01QclRFRkFpOTE1X1FYQXFmdmF4dmxVZjZHX0JiTDBVQ1JQRGlibDdGNHN0WWdpeU14a3JFYUNkbkU2Y0dHdE5EX29kZmtkVC16d0pkRGdFdmJISHZ5UmRYR0g5RWhNZ2hob0tQTy1xMEIwSmd1VWpMU0RHNw?oc=5",
-   "published": "2026-12-19T18:24:59+00:00",
-   "title": "The Rigel hydrofoil crashes into the Scoglio Rosso reef and sinks in Ponza"
-  },
-  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdFVJWVp4QmNPazYwQUlWTE9ZVm1LZ1h2VVNady16UVdIaldIeEN4a2YwWXZLdzFsYmNNWmtkVk1HUXBOX2FQZkdpMzhqcEQ5ZDVlQzQydnFkTFlldnpjanE0dXNxZzNZdHY0bTJZRFI2VnhCamhPMWVvdzhFbV9hNGM3YmNoN3lqTElKekxSaDZFa3dyRW5tNnVrbVFZWG5MaVpqQVg1dXZZRGZlejRBQVB5RU8?oc=5",
-  "names": [
-   "Rigel"
-  ],
-  "one_line": "A fast passenger ferry managed by an Aponte entity sank off Ponza after crashing into rocks.",
-  "recent": [
-   {
-    "published": "2026-12-19T18:24:59+00:00",
-    "source": "Foro3D",
-    "trade": false
-   }
-  ],
-  "score": 88,
-  "sources": [
-   "L'Unione Sarda",
-   "needtoknow.co.uk",
-   "italien.news",
-   "Baird Maritime",
-   "la Repubblica",
-   "Marine Insight",
-   "TradeWinds News",
-   "Foro3D"
-  ],
-  "started": "2026-12-09T14:09:00+00:00",
-  "title": "Aponte-managed fast ferry sinks after hitting rocks in Italy",
-  "topic": "Hydrofoil crashes into rocks",
-  "us": false
- },
  "port-ny-nj-berth-upgrade": {
   "alerted": null,
   "big_sent": false,
@@ -17968,42 +17915,6 @@
   "topic": "Social media post",
   "us": true
  },
- "sonipat-bus-truck-collision": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-20T05:38:16+00:00",
-  "brk_score": 10,
-  "eff": -45,
-  "first_seen": "2026-12-20T05:38:16+00:00",
-  "headlines": [
-   "One killed, several injured in bus-truck collision in Haryana's Sonipat"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-20T05:38:16+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRUMzTG1Da3lGU2lHbGtMWkxJdG9TdlVoeDBDS1hMc2JhU256UnZycDMyWDUtNWxiNEpUNWU3dzRTZC1VVkppeE9pUzV1LUZLcVJUX014YkVEbUdHRGNhNm1fWDFpSXhfVkRkNnJDWkhobXAtT21xeERpbDZGR2tqTnhoTjZJdV9DbVlzeDBWT2kxUVY0RGZxdWZXZTVzdVo4clotYm1GUjBmNHNQTzR5Y251aGlzTHdHTk1pVw?oc=5",
-   "published": "2026-12-20T05:25:52+00:00",
-   "title": "One killed, several injured in bus-truck collision in Haryana's Sonipat"
-  },
-  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRUMzTG1Da3lGU2lHbGtMWkxJdG9TdlVoeDBDS1hMc2JhU256UnZycDMyWDUtNWxiNEpUNWU3dzRTZC1VVkppeE9pUzV1LUZLcVJUX014YkVEbUdHRGNhNm1fWDFpSXhfVkRkNnJDWkhobXAtT21xeERpbDZGR2tqTnhoTjZJdV9DbVlzeDBWT2kxUVY0RGZxdWZXZTVzdVo4clotYm1GUjBmNHNQTzR5Y251aGlzTHdHTk1pVw?oc=5",
-  "names": [],
-  "one_line": "One person was killed and several others injured in a bus-truck collision in Haryana's Sonipat.",
-  "recent": [
-   {
-    "published": "2026-12-20T05:25:52+00:00",
-    "source": "The Hawk",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "The Hawk"
-  ],
-  "title": "One killed, several injured in bus-truck collision in Haryana's Sonipat",
-  "topic": "Bus truck collision Sonipat",
-  "us": false
- },
  "south-carolina-multi-vehicle-collision": {
   "alerted": null,
   "big_sent": false,
@@ -19159,6 +19070,47 @@
   "topic": "Swedish frigate naval gun",
   "us": false
  },
+ "sydney-harbour-salvage": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-27T06:05:06+00:00",
+  "brk_score": 45,
+  "first_seen": "2026-12-27T06:05:06+00:00",
+  "headlines": [
+   "Ship’s fate sealed as semi-submersible sails in to scoop it out of Sydney Harbour"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-27T06:05:06+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQQzFSR29hWkJIR21VczJDM1ZLQ1FrcENqLVpXUmx0UHhyOVAteHhMNHVIVXE2bklOcmVjZVVTbXpmc3hFOHdWNzNZTjQtLUVBNVZYY0N3WXZxTmFKVUhBS1hxWVhLOUpJZG1KNHVGNkVRZVNkaWt1bmtRWXFDVmN0R05RR1FSZlJ6blpSV0FOUFl2ZzN3MjdyNXdQLUwxLWFScFQxZEFjV2JkNHVpdDl6NHVFMmt6R3BaWGZtUkIyM3g0QTNJVm9RS051UUx6LU5uMmZqTA?oc=5",
+   "published": "2026-12-27T05:45:00+00:00",
+   "title": "Ship’s fate sealed as semi-submersible sails in to scoop it out of Sydney Harbour"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQQzFSR29hWkJIR21VczJDM1ZLQ1FrcENqLVpXUmx0UHhyOVAteHhMNHVIVXE2bklOcmVjZVVTbXpmc3hFOHdWNzNZTjQtLUVBNVZYY0N3WXZxTmFKVUhBS1hxWVhLOUpJZG1KNHVGNkVRZVNkaWt1bmtRWXFDVmN0R05RR1FSZlJ6blpSV0FOUFl2ZzN3MjdyNXdQLUwxLWFScFQxZEFjV2JkNHVpdDl6NHVFMmt6R3BaWGZtUkIyM3g0QTNJVm9RS051UUx6LU5uMmZqTA?oc=5",
+  "names": [],
+  "one_line": "A semi-submersible vessel has arrived in Sydney Harbour to recover a ship.",
+  "recent": [
+   {
+    "published": "2026-12-27T05:45:00+00:00",
+    "source": "SMH.com.au",
+    "trade": false
+   },
+   {
+    "published": "2026-12-27T05:45:00+00:00",
+    "source": "The Age",
+    "trade": false
+   }
+  ],
+  "score": 45,
+  "sources": [
+   "SMH.com.au",
+   "The Age"
+  ],
+  "title": "Ship’s fate sealed as semi-submersible sails in to scoop it out of Sydney Harbour",
+  "topic": "Ship salvage operation",
+  "us": false
+ },
  "taic-nz-barge-grounding-report": {
   "alerted": null,
   "big_sent": false,
@@ -19200,34 +19152,6 @@
   ],
   "title": "New Zealand accident investigators call for stronger coastal shipping oversight after barge grounding",
   "topic": "New Zealand barge grounding report",
-  "us": false
- },
- "taiwan-cga-auctions-chinese-vessel": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -30,
-  "first_seen": "2026-12-20T05:38:16+00:00",
-  "headlines": [
-   "CGA auctions off confiscated Chinese vessel in Kaohsiung"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-20T05:38:16+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA0N3JqbWVwcVF2TmdhRGxtSEQ5dHNhTHRILTl5T21US3B2cXgxN2thZjR6R1FDTmxUZlJaQTR5RnFEcEdJSXBIU3JlVGUwamEzaC1PQnRXT3ZvNl9yaGlTOG5lcWxwcllMNWxKbGpRdWh2dVN5NEF3RUdB?oc=5",
-   "published": "2026-12-19T16:00:00+00:00",
-   "title": "CGA auctions off confiscated Chinese vessel in Kaohsiung"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA0N3JqbWVwcVF2TmdhRGxtSEQ5dHNhTHRILTl5T21US3B2cXgxN2thZjR6R1FDTmxUZlJaQTR5RnFEcEdJSXBIU3JlVGUwamEzaC1PQnRXT3ZvNl9yaGlTOG5lcWxwcllMNWxKbGpRdWh2dVN5NEF3RUdB?oc=5",
-  "names": [],
-  "one_line": "Taiwan's Coast Guard Administration auctioned off a confiscated Chinese vessel in Kaohsiung.",
-  "recent": [],
-  "score": 25,
-  "sources": [
-   "Taipei Times"
-  ],
-  "title": "CGA auctions off confiscated Chinese vessel in Kaohsiung",
-  "topic": "CGA auctions confiscated vessel",
   "us": false
  },
  "tall-ship-niagara-refit": {
@@ -20057,20 +19981,20 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-27T05:35:37+00:00",
+  "brk_at": "2026-12-27T06:05:06+00:00",
   "brk_score": 65,
   "checked_old": null,
   "first_seen": "2026-12-27T01:41:41+00:00",
   "headlines": [
-   "Approximately 80 people stranded on Toronto Islands following incident near Jack Layton Ferry Terminal",
    "Around 80 people stuck on Toronto Islands following ferry incident heading back to mainland: police",
    "Search underway after Toronto Islands ferry incident",
    "Police Move Stranded Toronto Islanders to Mainland",
    "What happened on the Toronto Island ferry? A mayday and harbor search left about 80 people stranded",
-   "Search conducted after Toronto Islands ferry incident"
+   "Search conducted after Toronto Islands ferry incident",
+   "Toronto Police Arrange Air Travel for 80 Stranded Island Passengers"
   ],
   "hot": null,
-  "last_seen": "2026-12-27T05:35:37+00:00",
+  "last_seen": "2026-12-27T06:05:06+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPM0pOV2M4dVBkbzlnaTgycWs1dFg0UTlFZmlFQ1o2Sk5FTUNPaW0ySGJBZnlfYUk4dTkxR29jWFVnakE2RV9qbXlaWVBraXpDZ3JyTHdEWk54OEFzQTNrWm9wanJkc19OeHQyN1cxWEpYVW5PUnQwOFJPUksxbTlfbG1EMzNneFE?oc=5",
    "published": "2026-12-27T05:25:42+00:00",
@@ -20114,6 +20038,11 @@
     "published": "2026-12-27T05:19:00+00:00",
     "source": "Yahoo News Canada",
     "trade": false
+   },
+   {
+    "published": "2026-12-27T05:20:29+00:00",
+    "source": "gadget.qoo10.co.id",
+    "trade": false
    }
   ],
   "score": 65,
@@ -20122,7 +20051,8 @@
    "CBC",
    "cwibc.co.id",
    "Nacionale",
-   "Yahoo News Canada"
+   "Yahoo News Canada",
+   "gadget.qoo10.co.id"
   ],
   "title": "Approximately 80 people stranded on Toronto Islands following incident near Jack Layton Ferry Terminal",
   "topic": "Toronto ferry terminal incident",
@@ -20685,58 +20615,6 @@
   ],
   "title": "Sailors return after 352 day deployment",
   "topic": "Sailors return from deployment",
-  "us": true
- },
- "us-navy-receives-uss-arkansas": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": 5,
-  "first_seen": "2026-12-19T09:39:07+00:00",
-  "headlines": [
-   "U.S. Navy Receives Virginia-Class Submarine Arkansas (SSN 800)",
-   "US Navy Receives Its Newest Virginia-Class Nuclear-Powered Submarine Arkansas",
-   "HII’s Newport News Shipbuilding Delivers Arkansas (SSN 800) to the U.S. Nav",
-   "U.S. Navy gets new attack submarine Arkansas",
-   "US Navy receives 27th Virginia-class submarine Arkansas",
-   "US Navy receives Virginia-class submarine USS Arkansas amid widening production gap with China"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-20T05:38:16+00:00",
-  "latest": {
-   "link": "https://maritime-executive.com/article/hii-s-newport-news-shipbuilding-delivers-arkansas-ssn-800-to-the-u-s-nav",
-   "published": "2026-12-19T19:47:18+00:00",
-   "title": "HII’s Newport News Shipbuilding Delivers Arkansas (SSN 800) to the U.S. Nav"
-  },
-  "link": "https://www.marineinsight.com/arkansas-ssn-800-delivered-us-navy/?utm_source=rss&utm_medium=rss&utm_campaign=arkansas-ssn-800-delivered-us-navy",
-  "names": [
-   "USS Arkansas",
-   "Arkansas"
-  ],
-  "one_line": "The US Navy officially takes delivery of its newest Virginia-class nuclear-powered submarine, the Arkansas.",
-  "recent": [
-   {
-    "published": "2026-12-19T19:47:18+00:00",
-    "source": "The Maritime Executive",
-    "trade": true
-   },
-   {
-    "published": "2026-12-19T17:55:00+00:00",
-    "source": "The Times of India",
-    "trade": false
-   }
-  ],
-  "score": 60,
-  "sources": [
-   "Naval News",
-   "Marine Insight",
-   "The Maritime Executive",
-   "The Defence Blog",
-   "The Times of India",
-   "Army Recognition"
-  ],
-  "title": "US Navy Receives Its Newest Virginia-Class Nuclear-Powered Submarine Arkansas",
-  "topic": "Navy receives USS Arkansas",
   "us": true
  },
  "us-navy-ships-collision-caribbean": {

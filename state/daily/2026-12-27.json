@@ -1,5 +1,5 @@
 {
- "ai_calls": 85,
+ "ai_calls": 86,
  "alerts": [],
  "blocked": [
   {
@@ -758,6 +758,34 @@
    "score": 55,
    "story": "water-taxi-capsizing-st-kitts",
    "title": "UPDATE: Police Release Further Details on Fatal Water Taxi Collision",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "dausa-tanker-car-collision",
+   "title": "4 killed in Rajasthan’s Dausa as car hits chemical tanker",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "sydney-harbour-salvage",
+   "title": "Ship’s fate sealed as semi-submersible sails in to scoop it out of Sydney Harbour",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "toronto-ferry-terminal-incident",
+   "title": "Toronto Police Arrange Air Travel for 80 Stranded Island Passengers",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "indonesia-landslide-dec-2026",
+   "title": "LANDSLIDE CAUGHT ON CAMERA IN INDONESIA A dramatic landslide was captured on surveillance video in West Sumatra, Indonesia, on Christmas Day, December 25. The footage shows a section of land collapsing near a roadway, sending...",
    "us": false
   }
  ],
