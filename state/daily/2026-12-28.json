@@ -1,5 +1,5 @@
 {
- "ai_calls": 5,
+ "ai_calls": 7,
  "alerts": [],
  "blocked": [],
  "items": [
@@ -29,6 +29,20 @@
    "score": 45,
    "story": "drug-seizure-vessel",
    "title": "NACOC tracks suspected mid-sea cocaine transfer off West Africa",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "pune-tanker-collision",
+   "title": "Engineering student dies after tanker collision in Pimpri-Chinchwad",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "hms-glasgow-fire-flooding",
+   "title": "HMS Glasgow takes on water at BAE Systems shipyard",
    "us": false
   }
  ],
