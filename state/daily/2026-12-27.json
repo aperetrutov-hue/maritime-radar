@@ -1,5 +1,5 @@
 {
- "ai_calls": 251,
+ "ai_calls": 252,
  "alerts": [],
  "blocked": [
   {
@@ -2127,6 +2127,20 @@
    "story": "highway-accident",
    "title": "Ogun: 6 killed, injured in multiple crash",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "south-jeolla-ferry-disruption",
+   "title": "Ferry services resume on two routes after 3-hour suspension due to dense fog",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "coast-guard-missing-person-search",
+   "title": "Solano Co.: Coast Guard Seeks Owner Of White Power Boat Found Adrift Near Vallejo",
+   "us": true
   }
  ],
  "morning_sent": true,
