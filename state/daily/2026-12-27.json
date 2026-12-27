@@ -1,5 +1,5 @@
 {
- "ai_calls": 160,
+ "ai_calls": 162,
  "alerts": [],
  "blocked": [
   {
@@ -331,6 +331,11 @@
    "conf": 85,
    "reason": "Military mobilization near a geopolitical flashpoint",
    "title": "US moves 22 tanker planes to Florida close to Cuba"
+  },
+  {
+   "conf": 75,
+   "reason": "Military buildup and regional tensions involving US forces near a conflict-sensitive zone.",
+   "title": "US military aircraft buildup near Cuba raises tensions"
   }
  ],
  "items": [
@@ -1327,6 +1332,34 @@
    "story": "china-coast-guard-rescue",
    "title": "Remember the four Malaysians rescued by China Coast Guard? Their yacht allegedly carried 230kg of cocaine",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "titanic-historical-reference",
+   "title": "It's longer than an American football field, as heavy as the Eiffel Tower and lies at the bottom of the Atlantic Ocean where sharks and giant predators rule",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "pune-tanker-collision",
+   "title": "Speeding tanker kills woman heading to college in Pune’s Pimpri-Chinchwad",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "highway-accident",
+   "title": "RECAP as vehicle 'on fire' on A13 near Rainham with smoke spotted",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "local-fire-accident",
+   "title": "Investigation underway into early morning barbershop fire on 33 Ave.",
+   "us": true
   }
  ],
  "morning_sent": true,
