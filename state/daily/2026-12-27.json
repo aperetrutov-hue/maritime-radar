@@ -1,5 +1,5 @@
 {
- "ai_calls": 225,
+ "ai_calls": 226,
  "alerts": [],
  "blocked": [
   {
@@ -431,6 +431,11 @@
    "conf": 90,
    "reason": "Naval deployment in a potential conflict zone",
    "title": "US warship spotted off Cuba as fears of an attack mount | Hindustan Times Amritsar"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Houthi Supply Chain Skirts Customs Controls in Djibouti"
   }
  ],
  "items": [
@@ -1825,6 +1830,34 @@
    "score": 30,
    "story": "lobster-smuggling-fine",
    "title": "Cray fisherman fined $208,240 for lobster poaching in marine reserve",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "toronto-ferry-terminal-incident",
+   "title": "Search continues after Toronto Island ferry incident",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "i-95-crash",
+   "title": "Deadly overnight crash claims driver’s life on Indian Head Highway",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "none",
+   "title": "At least 21 killed in Cameroon concert crowd crush",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 40,
+   "story": "south-jeolla-ferry-disruption",
+   "title": "“Snow Bomb” Hits During Christmas Holiday... Damage Mounts in South Jeolla and Gwangju, With Barn Collapses and Traffic Accidents",
    "us": false
   }
  ],

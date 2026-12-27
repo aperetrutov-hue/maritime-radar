@@ -3416,12 +3416,12 @@
   "yt": [
    {
     "channel": "Be The Captain",
-    "hours": 72,
+    "hours": 73,
     "id": "j-KZo7zlGlM",
     "published": "2026-12-24T16:49:16+00:00",
     "ratio": 2.4,
     "title": "The Greatest Christmas Rescue in Sailing History | Pete Goss, 1996",
-    "views": 124279
+    "views": 124798
    }
   ]
  },
@@ -6346,40 +6346,6 @@
   "topic": "Everglades boat rescue",
   "us": true
  },
- "exeter-fatal-fire": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -60,
-  "first_seen": "2026-12-20T18:24:34+00:00",
-  "headlines": [
-   "87-year-old man dead after Exeter fire"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-20T18:24:34+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNEozangyU05OeDhqQjQyaTJDc0dZR1o4Q051eHNjZXJacHlianVNQkRoTXBtR3Y3dTVnZXB3cWhyNlFNUlJWaVl1OTBHSzM1WDZCVlNaQzJFTENCa3k0eFZ1RUpjN1AxLTNadkZncW9OMVYzSmNpYnBpOUpRcnhWTl9qbThCMVFFdmc?oc=5",
-   "published": "2026-12-20T16:16:27+00:00",
-   "title": "87-year-old man dead after Exeter fire"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNEozangyU05OeDhqQjQyaTJDc0dZR1o4Q051eHNjZXJacHlianVNQkRoTXBtR3Y3dTVnZXB3cWhyNlFNUlJWaVl1OTBHSzM1WDZCVlNaQzJFTENCa3k0eFZ1RUpjN1AxLTNadkZncW9OMVYzSmNpYnBpOUpRcnhWTl9qbThCMVFFdmc?oc=5",
-  "names": [],
-  "one_line": "An 87-year-old man died following a fire in Exeter.",
-  "recent": [
-   {
-    "published": "2026-12-20T16:16:27+00:00",
-    "source": "The Standard-Speaker",
-    "trade": false
-   }
-  ],
-  "score": 0,
-  "sources": [
-   "The Standard-Speaker"
-  ],
-  "title": "87-year-old man dead after Exeter fire",
-  "topic": "Exeter residential fire fatality",
-  "us": false
- },
  "faroese-newbuild-engine-fire": {
   "alerted": null,
   "big_sent": false,
@@ -8563,41 +8529,31 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-27T11:17:10+00:00",
+  "brk_at": "2026-12-27T18:46:35+00:00",
   "brk_score": 30,
   "eff": 30,
   "first_seen": "2026-12-24T15:27:59+00:00",
   "headlines": [
-   "Traffic crash on Route 16 eastbound near Vine Street, Everett MA",
    "Two Children Hospitalized After Christmas Day Beltway Crash In Maryland (DEVELOPING)",
    "Woman dies after Christmas Eve crash with propane tanker",
    "CHP releases information on what led to fatal Christmas Day crash in Hughson",
    "Reckless big rig driving on I-580 in Castro Valley, Castro Valley CA",
-   "Rollover crash on southbound I-794 in Milwaukee, Milwaukee WI"
+   "Rollover crash on southbound I-794 in Milwaukee, Milwaukee WI",
+   "Deadly overnight crash claims driver’s life on Indian Head Highway"
   ],
   "hot": null,
-  "last_seen": "2026-12-27T11:17:10+00:00",
+  "last_seen": "2026-12-27T18:46:35+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZHQzSVRXR3gxbTlvdDBmekF6TGEwU18xUldLWlFUOV9jc3VJelFaZ19jdjdhb2NoRkZKU1JKeTBhR0VDTVNWdzRuLXNFbXVTOF96eUtiMFdlUC03anQ3MUNFNXJualdWcEVjQ1otc3NOTUZOamRDZWw1cGphUU9kR3djQlVOaUExQU1HbUdzMHNSWXFXVjVJSERpRU42bTREVWFUOFlLaHZUeHR5MVFjSjF3R3g5NVFpalE?oc=5",
-   "published": "2026-12-27T01:30:00+00:00",
-   "title": "Rollover crash on southbound I-794 in Milwaukee, Milwaukee WI"
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNcWFKc3N1NDJ4NWlES0dlU2VTVVZXcGUxSUNxLThFalRwRTNMTHpaT24tRzlBbFp3T0NhZ1lodlBUMmpUbjc2dTFIWXUtejhWQmZLV2J2LXo2M1lWcHU5cjZQMlJ6cnZGWkVUbmtMbWZXRWFmTmsxRGtOU09ScjM3SjZyQXlHVXhOMTdtX2JhMkx1V29sQ1hHa2xrSE1SMVZtYlVfc25NQTBmQ25oRk54SkxaSlhnVllvVFB5ZlhKbnZOc1I3YW9ZMm1nWlk?oc=5",
+   "published": "2026-12-27T12:15:00+00:00",
+   "title": "Deadly overnight crash claims driver’s life on Indian Head Highway"
   },
   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZGgycG9aWF9IbmNBRlc3V3dkMmRYbzZudXZZbjhHQzUtTEw0d20xRGdkVEdZMTF0R283SUZWX2ZIWlpVQVhmWXM3dW54TUNpWDJ5VEJCdHlJZ2g4Skd2N1lmTkRNTFBzTWlpVTQzeG41U1poVHBSbFM0T2pSU28zLTBvZmdvRkZZM01KSlR1MHQ3VFZzcTlCSXFuRmZGUElfbm5zOUNySdIBrAFBVV95cUxQMVlHZDFGdHVfUlVaM19FUFhNWUxEMXh1b3NkUDc4aDNCRzAzQ0txUEdRZWFvbTZMdVp3aXdnWmZVUndVYXp4UTNmeTMzMGtETEtvcFVnaVhfNmdmYkFSYlNCYVhLeVNzYlk2OHR0U1BhSzJBY2VkZjdwR0JDc0VIa3RMeURYY01YeXE1czRvZGw4NjBoVnpoVWoxV1NJNVVlcXVWb1BCQ1BxUEpF?oc=5",
   "names": [],
   "one_line": "A cargo theft investigation led to a fatal crash on I-95.",
   "recent": [
    {
-    "published": "2026-12-27T00:57:11+00:00",
-    "source": "Vermont Daily Chronicle",
-    "trade": false
-   },
-   {
-    "published": "2026-12-27T01:12:34+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   },
-   {
-    "published": "2026-12-27T01:30:00+00:00",
+    "published": "2026-12-27T12:15:00+00:00",
     "source": "NewsBreak: Local News & Alerts",
     "trade": false
    }
@@ -9281,34 +9237,6 @@
   "title": "Caretaker accused of draining disabled man's $330K inheritance to buy cryptocurrency",
   "topic": "Caretaker inheritance fraud",
   "us": true
- },
- "iphone-18-design-leaks": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -60,
-  "first_seen": "2026-12-20T18:24:34+00:00",
-  "headlines": [
-   "iPhone 18 Series Design Leaks Ahead of Launch"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-20T18:24:34+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBzMklPNFNwNUZkLWNrVFpodzQzWnJleFVVSms1ZTJOZ09DNlUtcld5M0hROUcwc29EeERwNkttdVliaE90U29DRHhyYkcxdGE0QVdiSlNKd2dSdXNXTC1nSzVlelZodGpSajEtbGRlWDdpc3hFNWZIVG9Ddw?oc=5",
-   "published": "2026-12-20T05:08:28+00:00",
-   "title": "iPhone 18 Series Design Leaks Ahead of Launch"
-  },
-  "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBzMklPNFNwNUZkLWNrVFpodzQzWnJleFVVSms1ZTJOZ09DNlUtcld5M0hROUcwc29EeERwNkttdVliaE90U29DRHhyYkcxdGE0QVdiSlNKd2dSdXNXTC1nSzVlelZodGpSajEtbGRlWDdpc3hFNWZIVG9Ddw?oc=5",
-  "names": [],
-  "one_line": "Details regarding the upcoming iPhone 18 series design have reportedly leaked ahead of launch.",
-  "recent": [],
-  "score": 0,
-  "sources": [
-   "Udaipur Kiran"
-  ],
-  "title": "iPhone 18 Series Design Leaks Ahead of Launch",
-  "topic": "iPhone 18 design leaks",
-  "us": false
  },
  "japan-bus-crash": {
   "alerted": null,
@@ -13316,24 +13244,24 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-27T07:42:38+00:00",
+  "brk_at": "2026-12-27T18:46:35+00:00",
   "brk_score": 30,
   "eff": 35,
   "first_seen": "2026-12-25T18:08:07+00:00",
   "headlines": [
-   "10 people, including 3 kids and 2 police officers, taken to the hospital following Hamilton apartment fire",
    "from prep to evacuation #wildfire #firefighter #nevada #fire #fyp",
    "NASCAR Driver’s Talladega Wreck Follows Him Into New Team Chapter",
    "Minerva restoration still needs $600,000 before tourist attraction can sail",
    "5 Best Star Trek: The Original Series Villains, Ranked",
-   "Chris Jericho Explains Behind-the-Scenes Struggles of AEW Collision Cruise Broadcast"
+   "Chris Jericho Explains Behind-the-Scenes Struggles of AEW Collision Cruise Broadcast",
+   "At least 21 killed in Cameroon concert crowd crush"
   ],
   "hot": null,
-  "last_seen": "2026-12-27T16:20:07+00:00",
+  "last_seen": "2026-12-27T18:46:35+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOS1kwTEdSWjJfRWpPdENwNHFweUJZMERHRnNlOVN3Q3BUTExkZUlCeW9NNGlFb1VwNkN5WUtrV1RmeWR3Q01QQUtHY0JFd3ZKVmtpaHB2MC1fc0g0ZGMtRFc4bF9KeDhNSlZuRjA4OWJieC1DWWdBUnpYQkQ1OTRzQjhTX2podWliblZZM0dJY2dUYXQ3VFNuQ2pCUFUwSkdBaWYtZXFPLUxZalE?oc=5",
-   "published": "2026-12-27T16:15:06+00:00",
-   "title": "Chris Jericho Explains Behind-the-Scenes Struggles of AEW Collision Cruise Broadcast"
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9taVRzdGhLWmdFZ2dmZ1B5OXpsR2NzVmdsdWRXd0RSVGNtb04tX2FTMy1tZDRJUmJaQVBQbXViMDJKSlEzV29WMWZqdWtFaWYyWEI1elBaX0lBZjQ?oc=5",
+   "published": "2026-12-27T18:32:29+00:00",
+   "title": "At least 21 killed in Cameroon concert crowd crush"
   },
   "link": "https://maritime-executive.com/article/beyond-the-sea-14-fuel-use-for-a-chemical-tanker-with-a-1-4-scale-kite",
   "names": [
@@ -13345,11 +13273,6 @@
   ],
   "one_line": "The chemical tanker Huemul achieves reduced fuel use during sea trials with a scale kite.",
   "recent": [
-   {
-    "published": "2026-12-27T06:45:35+00:00",
-    "source": "NST Online",
-    "trade": false
-   },
    {
     "published": "2026-12-27T07:33:38+00:00",
     "source": "Nacionale",
@@ -13373,6 +13296,11 @@
    {
     "published": "2026-12-27T16:15:06+00:00",
     "source": "Ringside News",
+    "trade": false
+   },
+   {
+    "published": "2026-12-27T18:32:29+00:00",
+    "source": "Sharjah24",
     "trade": false
    }
   ],
@@ -13404,7 +13332,8 @@
    "Heavy.com",
    "NZ Herald",
    "TVLine",
-   "Ringside News"
+   "Ringside News",
+   "Sharjah24"
   ],
   "title": "Beyond the Sea: -14% Fuel Use for a Chemical Tanker With a 1/4-Scale Kite",
   "topic": "Warhammer game news",
@@ -14348,12 +14277,12 @@
   "yt": [
    {
     "channel": "Be The Captain",
-    "hours": 194,
+    "hours": 195,
     "id": "NGOn5DhvMVQ",
     "published": "2026-12-19T15:00:30+00:00",
     "ratio": 2.6,
     "title": "A Submariner Explains the Kursk: 23 Men Survived. None Came Home",
-    "views": 135513
+    "views": 135647
    }
   ]
  },
@@ -17160,42 +17089,38 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-26T13:09:35+00:00",
-  "brk_score": 30,
+  "brk_at": "2026-12-27T18:46:35+00:00",
+  "brk_score": 40,
   "eff": 28,
   "first_seen": "2026-12-26T11:32:01+00:00",
   "headlines": [
    "Heavy Snow Strands Vehicles, Disrupts Flights and Ferry Services in South Jeolla-Gwangju",
-   "Vehicles Stranded, Flights and Ferries Disrupted as Heavy Snow Hits Jeonnam-Gwangju"
+   "Vehicles Stranded, Flights and Ferries Disrupted as Heavy Snow Hits Jeonnam-Gwangju",
+   "“Snow Bomb” Hits During Christmas Holiday... Damage Mounts in South Jeolla and Gwangju, With Barn Collapses and Traffic Accidents"
   ],
   "hot": null,
-  "last_seen": "2026-12-26T13:09:35+00:00",
+  "last_seen": "2026-12-27T18:46:35+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9FZ0p2clJWNGJWRVRoLTRBcWtPVjhGd0ViSWVnU1p2dTF6czBxR3NuaFA1RHgtckEtU1g3ajN4RUhwbWMxUTdvNGdOZTkyaHVRSXI3elB3?oc=5",
-   "published": "2026-12-26T12:33:53+00:00",
-   "title": "Vehicles Stranded, Flights and Ferries Disrupted as Heavy Snow Hits Jeonnam-Gwangju"
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1pRGhMNlpJWEJFb1Z2SVJIYUJlS3JxQ1k5S2lTRFlPbkNLUnBhbHJPd1dEMFoyWkpGYkJzZnlXX2JtVDRfYWhkU1Z0aHRnTDExZlE?oc=5",
+   "published": "2026-12-27T10:20:38+00:00",
+   "title": "“Snow Bomb” Hits During Christmas Holiday... Damage Mounts in South Jeolla and Gwangju, With Barn Collapses and Traffic Accidents"
   },
-  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1TTjNFdHg4ZkdDMnBhcE95RkRlLTl4Y19lT1FNTGpoTTlzd3d5X3F0S0NsbEdZSGJwTmxHWXZ1V2JHWFNYNVAwZVZwMkgzMkpVaVE?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1pRGhMNlpJWEJFb1Z2SVJIYUJlS3JxQ1k5S2lTRFlPbkNLUnBhbHJPd1dEMFoyWkpGYkJzZnlXX2JtVDRfYWhkU1Z0aHRnTDExZlE?oc=5",
   "names": [],
-  "one_line": "Heavy snow in South Jeolla and Gwangju has caused significant travel disruptions including ferry services.",
+  "one_line": "Heavy snowfall in South Jeolla and Gwangju has caused barn collapses and significant traffic disruptions.",
   "recent": [
    {
-    "published": "2026-12-26T10:38:08+00:00",
+    "published": "2026-12-27T10:20:38+00:00",
     "source": "매일경제",
-    "trade": false
-   },
-   {
-    "published": "2026-12-26T12:33:53+00:00",
-    "source": "뉴스1",
     "trade": false
    }
   ],
-  "score": 30,
+  "score": 40,
   "sources": [
    "매일경제",
    "뉴스1"
   ],
-  "title": "Heavy Snow Strands Vehicles, Disrupts Flights and Ferry Services in South Jeolla-Gwangju",
+  "title": "“Snow Bomb” Hits During Christmas Holiday... Damage Mounts in South Jeolla and Gwangju, With Barn Collapses and Traffic Accidents",
   "topic": "South Jeolla ferry disruption",
   "us": false
  },
@@ -19076,15 +19001,15 @@
   "eff": 65,
   "first_seen": "2026-12-27T01:41:41+00:00",
   "headlines": [
-   "Toronto Police Arrange Air Travel for 80 Stranded Island Passengers",
    "Is the Toronto Island ferry running today? What to check after Saturday's mayday",
    "Toronto Ferry Mayday Chaos Leaves 80 Stranded on Islands as Police Search Freezing Harbour for Passenger Feared Overboard",
    "Search to resume in Lake Ontario after possible overboard call from Toronto ferry",
    "Toronto Island Ferry Search Resumes After 80 Were Stranded",
-   "Continued search in Lake Ontario after a report of a person falling from the Toronto ferry"
+   "Continued search in Lake Ontario after a report of a person falling from the Toronto ferry",
+   "Search continues after Toronto Island ferry incident"
   ],
   "hot": "toronto-ferry-terminal-incident",
-  "last_seen": "2026-12-27T18:07:14+00:00",
+  "last_seen": "2026-12-27T18:46:35+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQR21qTVR3V29ybkMxNUdyWWFKM3JZMEdoZVBEV2loQnZjMVc4NHR2WmtVdWRLY3YxNzMxNl9oUmpwOUhINnJ2dkdKZm9LdkNydjFiLTBqV2Rsa2hRMFV2OEVDWThIZ1UzNFZGVXI4N2lSYVVoN0NjRFBvQlc3aVVxWkdzWmdudUxnaE5waURYVDIxMFZlbXZXNlhSWElVOU5yaFVta3ktRWN1dXJOZjloWVBYR1YwUTJWMVo5Zy1mZFlQZTdDVkE?oc=5",
    "published": "2026-12-27T17:54:39+00:00",
@@ -19094,11 +19019,6 @@
   "names": [],
   "one_line": "Emergency services are searching Lake Ontario after a passenger was reported overboard from a Toronto ferry.",
   "recent": [
-   {
-    "published": "2026-12-27T06:30:41+00:00",
-    "source": "Nacionale",
-    "trade": false
-   },
    {
     "published": "2026-12-27T12:21:37+00:00",
     "source": "The Union Star",
@@ -21086,12 +21006,12 @@
   "yt": [
    {
     "channel": "Neu",
-    "hours": 121,
+    "hours": 122,
     "id": "AxQ_LYImTjA",
     "published": "2026-12-22T16:13:46+00:00",
-    "ratio": 3.6,
+    "ratio": 3.7,
     "title": "Why A Bank Is Buying Oil Tankers",
-    "views": 287037
+    "views": 288810
    }
   ]
  },
@@ -21117,12 +21037,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 75,
+    "hours": 76,
     "id": "hBquxlk9nYY",
     "published": "2026-12-24T13:59:57+00:00",
     "ratio": 2.3,
     "title": "Idiots in Boats Caught on Camera | Ep. 38 (Best of 2026)",
-    "views": 147022
+    "views": 147005
    }
   ]
  },
@@ -21157,12 +21077,12 @@
   "yt": [
    {
     "channel": "The Shiplife ",
-    "hours": 64,
+    "hours": 65,
     "id": "NWgTQuU64BA",
     "published": "2026-12-25T01:37:43+00:00",
     "ratio": 2.4,
     "title": "Reckless Cruise Passengers Don’t Care About Getting Banned ",
-    "views": 125327
+    "views": 126269
    }
   ]
  },
@@ -21209,12 +21129,12 @@
   "yt": [
    {
     "channel": "Embrace Today",
-    "hours": 90,
+    "hours": 91,
     "id": "tvkFqHl82LE",
     "published": "2026-12-23T23:33:34+00:00",
     "ratio": 1.8,
     "title": "What ACTUALLY Happens on a Cruise Ship on Christmas Day",
-    "views": 50776
+    "views": 50953
    }
   ]
  },
@@ -21262,12 +21182,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 171,
+    "hours": 172,
     "id": "47a6wDfNC_M",
     "published": "2026-12-20T14:00:06+00:00",
     "ratio": 1.2,
     "title": "Most Incredible Cruise Ship Videos Ever Captured in 2026, Ep 14",
-    "views": 74279
+    "views": 74388
    }
   ]
  },
@@ -21327,7 +21247,7 @@
   "yt": [
    {
     "channel": "Shaft Alley",
-    "hours": 187,
+    "hours": 188,
     "id": "reGApIzZ6fg",
     "published": "2026-12-19T22:00:10+00:00",
     "ratio": 3.2,
@@ -21358,12 +21278,12 @@
   "yt": [
    {
     "channel": "Neu",
-    "hours": 71,
+    "hours": 72,
     "id": "DosKZS2oYWA",
     "published": "2026-12-24T18:45:34+00:00",
     "ratio": 2.3,
     "title": "Why the World’s Biggest Shipping Company Is Buying Planes",
-    "views": 179861
+    "views": 181478
    }
   ]
  },
