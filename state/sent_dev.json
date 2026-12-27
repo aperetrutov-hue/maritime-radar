@@ -7389,5 +7389,25 @@
    "toll"
   ],
   "what": "The death toll from the explosives factory blast has risen to 20, with new reports suggesting potential Russian sabotage."
+ },
+ {
+  "alts": [],
+  "at": "2026-12-27T04:56:40+00:00",
+  "id": [
+   "australia"
+  ],
+  "key": "australia-cyclone-deaths",
+  "kind": "event",
+  "niche": "DISASTER",
+  "src": "first",
+  "tid": [
+   "australia"
+  ],
+  "tk": [
+   "34",
+   "catastrophic",
+   "cyclone"
+  ],
+  "what": "34 people are dead following a catastrophic cyclone in Australia."
  }
 ]
