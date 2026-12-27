@@ -1,5 +1,5 @@
 {
- "ai_calls": 252,
+ "ai_calls": 257,
  "alerts": [],
  "blocked": [
   {
@@ -2141,6 +2141,20 @@
    "story": "coast-guard-missing-person-search",
    "title": "Solano Co.: Coast Guard Seeks Owner Of White Power Boat Found Adrift Near Vallejo",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "dallas-freeway-crash",
+   "title": "Two-vehicle collision on Dowdy Ferry Road, Dallas TX",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "deep-sea-biology-report",
+   "title": "Thomas Pesquet on a new underwater lunar adventure",
+   "us": false
   }
  ],
  "morning_sent": true,

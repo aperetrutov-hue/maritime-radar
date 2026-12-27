@@ -323,7 +323,7 @@
  "afton-mountain-rockslide-i64-repairs": {
   "added": "2026-12-19T20:22:10+00:00",
   "first": "2026-12-18T17:57:00+00:00",
-  "last_check": "2026-12-26T06:20:15+00:00",
+  "last_check": "2026-12-27T21:32:05+00:00",
   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNY0JROUlvNnpfNnZ6YUUxQncxNlpLWWhqbUFXQnZJMmdtSV9Zd1QzcE1kOE1kTEVvNjl4cHRpNWVFT1NWbGw1RENxTVRGbWczanl2VlFYT1djU0IwZjB2UENPM0ttemNzVFZKRUs1SV9tSGFrbkdGNG5jQV90Z2hjaGRHX0FhWU9RNDZ0amZkeUZoV2otcGZCX1pWSFc0X0JQQjk5Mk1DUkQ0UHAxdDBWMjUteVJmT0xsbXhVeg?oc=5",
   "next": "Westbound lanes reopening update",
   "next_date": "2026-12-28",
@@ -1174,7 +1174,7 @@
   "added": "2026-12-23T10:19:24+00:00",
   "first": "2026-12-21T20:45:19+00:00",
   "last_check": "2026-12-26T16:05:34+00:00",
-  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYUduS1dWZGxPdWZFS1dFalhVYUZtRWpVZHFHZVZlUGkzdFR6ckVjOFFHYUpiUmw5VW5PQ3FxSnRaN1kzTDNOWVdNb1NIOXlYNXNUNFlTX29nRVFmNm5hX1VZTUlab2NZaXdPVkVlbVExNGxwZjV0azgycTJyRG1uWm1ld0VLclhnZFN2QktLZVV1ZmNTWDhrUkZjcnRPZUdDR0JhVXMtRHJaSW85MFp1RzdGONIBugFBVV95cUxPLWdsYk1CblhQNGROeE5zMjZRZlBNYU85NFVwZmY0SzZWVS0wd09fNVJiSjMtRFo1NzlURzdfVk9mVmhxS1BsbUlvZ1prcjA5aTBjbmFYUjlaNjdXZmpvRzBmRk9wZ0xtVW5LZExnT3phSzFLZWZtcVhTbHN3OXZpckl1SVBrdW5aZGVUdHhwTl9ENURXdXpIeW9HbGdKTnRrd2JwLXByX2dfdmh3M29YbHVubFEwRy16dEE?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZTJ6MmQzSHNYSWhzR0I3cmFGbDczdXhxQ0tUR1pidjJtUVV3a0FHWHhJSU8xSHJtd09qcmZEVkZmT3A3WHViVWYzUWFwMmZLUnJvRjZWQ2dpeFgxNEwtRlhhRTA3cnNYeUtXLVpFeU83TnNMYTR5ZV8ycldWOUgtYmNwMXJaMExCWVh0YzIxd1dCek12VVVv?oc=5",
   "next": "rescue operation update",
   "next_date": "2026-12-28",
   "niche": "DISASTER",
@@ -1240,10 +1240,10 @@
    "asansol-chinakuri-coal-mine-explosion-final-phase"
   ],
   "first": "2026-12-15T14:32:29+00:00",
-  "last_check": "2026-12-26T05:50:49+00:00",
+  "last_check": "2026-12-27T21:32:05+00:00",
   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB6eDJxR0c5Q2hfbmFQZHQydkZWd3lEV0lkc1lUSUV4VFVSREZmcE5NcFQ3VkhsVGppbEw1V1RkUXZ6aU9NRzg1MkhsN3dueXRlYkVZSndZUThXRzNxcFpIZzFTODNLVGdFaHVJbTdyMWxFWU0?oc=5",
-  "next": "Official death toll report",
-  "next_date": "2026-12-25",
+  "next": "Official investigation report on safety violations",
+  "next_date": "2027-01-15",
   "niche": "ENG",
   "one_line": "Severe flooding hampered rescue operations at the Asansol coal mine in India following a deadly explosion.",
   "topic": "Asansol coal mine flooding rescue",
@@ -1314,6 +1314,15 @@
     "outlets": 6,
     "size": 6,
     "what": "The death toll at the Asansol coal mine has increased to 42, with 19 miners still missing as rescue operations continue into the 10th day."
+   },
+   {
+    "at": "2026-12-27T21:32:05+00:00",
+    "headline": "DW News. . An explosion at an illegal coal mine in India’s Meghalaya state has killed at least five people, according to local media. The incident comes after a blast at a state-owned coal mine in West Bengal killed 42 workers on December 13. #dwnews",
+    "kind": "toll",
+    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPZ2x1Mk5hMFRfeWczTnlrZnJTQzlqVkxjQzBXdHFNSU1mR3VxbnEtdEVRcUJMNDBlTURMZ2JkM1ZrMjB3ZjJnWEJHZXhuYzhibVlFUXBncEhoYjU4LVU0TUZPbFQyd0V5NkpFTzJpN1h5MDBOczFlWFloVm1zWWg5U3IzR28xUDBoZS1qSHIzSDFxaHlpQW9vZTNLYkxGTGl2VDJLTUFoNmZ3S2hxa2NnSWZZZUVQT1VQX1l4WS02SXdma2pLdnp0N0lKM242MkY1clgzMGFiSkFtNTd4a1NQN0F3?oc=5",
+    "outlets": 1,
+    "size": 6,
+    "what": "Authorities have confirmed the death toll has reached 42 workers following the coal mine explosion in West Bengal."
    }
   ]
  },
@@ -3129,7 +3138,7 @@
   "next": "storm landfall",
   "next_date": "2026-12-28",
   "niche": "WEATHER",
-  "one_line": "A massive winter storm has shut down Donner Pass and is bringing 5 days of rain and snow to California.",
+  "one_line": "A powerful winter storm and Nor'easter are causing road closures, power outages, and flooding across California and the US.",
   "topic": "California winter storm",
   "waves": []
  },
@@ -3829,7 +3838,7 @@
  "christmas-holiday-travel-winter-storm": {
   "added": "2026-12-21T01:17:22+00:00",
   "first": "2026-12-20T18:17:22+00:00",
-  "last_check": "2026-12-26T05:50:49+00:00",
+  "last_check": "2026-12-27T21:32:05+00:00",
   "link": "https://youtu.be/FCPz3JNrt5g",
   "next": "Updated power restoration and casualty reports",
   "next_date": "2026-12-25",
@@ -5642,8 +5651,8 @@
   "next": "Containment percentage update from fire officials",
   "next_date": "2026-12-28",
   "niche": "DISASTER",
-  "one_line": "Mandatory evacuations have been lifted after a wildfire near Estes Park, Colorado, was successfully contained.",
-  "topic": "Estes Park wildfire containment",
+  "one_line": "Mandatory evacuations have been lifted after a wildfire near Estes Park, Colorado, was contained.",
+  "topic": "Estes Park wildfire",
   "waves": [
    {
     "at": "2026-12-27T17:08:44+00:00",
@@ -7976,7 +7985,7 @@
  "howe-police-department-resignation": {
   "added": "2026-12-14T13:24:12+00:00",
   "first": "2026-12-13T12:51:08+00:00",
-  "last_check": "2026-12-26T05:50:49+00:00",
+  "last_check": "2026-12-27T21:32:05+00:00",
   "link": "https://youtu.be/1Nj4Uj7tUYk",
   "next": "FBI findings or federal charges",
   "next_date": "2026-12-25",
@@ -8470,7 +8479,7 @@
  "iowa-blizzard-interstate-closure": {
   "added": "2026-12-24T18:53:25+00:00",
   "first": "2026-12-24T02:11:51+00:00",
-  "last_check": "2026-12-26T05:50:49+00:00",
+  "last_check": "2026-12-27T21:32:05+00:00",
   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPT2YyM2xuZmxOTE1KdnZrdWw0ZFVrbjhZTTZMZDRCV3dSaTJlQ0JyTFpQbU81ci02NkFzaEVnOVpxZGR3X09NWTNhc3VJSW1makYtV0tGNVpQTWZWRDljbDgxYVZ0M2ZQVEtuZXQtdjREMWFxUGVxRk9MbVVySm4yOHlNTXFKOG41YUlHakhSV1JDTnB5XzJ4aDlqSlV5ZjlvNGc?oc=5",
   "next": "I-35 reopening",
   "next_date": "2026-12-25",
@@ -9783,7 +9792,7 @@
   "next": "NTSB preliminary report",
   "next_date": "2027-01-27",
   "niche": "ENG",
-  "one_line": "A warehouse in Laredo collapsed, with new 3D reconstruction details released.",
+  "one_line": "A 3D reconstruction provides new details on the Laredo warehouse collapse.",
   "topic": "Laredo warehouse collapse",
   "waves": [
    {
@@ -11573,7 +11582,7 @@
  "missing-american-pilot-russia": {
   "added": "2026-12-19T21:50:01+00:00",
   "first": "2026-12-19T04:38:01+00:00",
-  "last_check": "2026-12-24T21:19:23+00:00",
+  "last_check": "2026-12-27T21:32:05+00:00",
   "link": "https://youtu.be/f_hU0BAtxWY",
   "next": "US government extradition request",
   "next_date": "",
@@ -12536,7 +12545,7 @@
   "next": "investigation report",
   "next_date": "2027-01-27",
   "niche": "FLIGHT",
-  "one_line": "A Simrik Air helicopter carrying heavy equipment crashed into a river in Nepal, killing all four people on board.",
+  "one_line": "A helicopter carrying heavy equipment crashed into a river cable in Nepal, killing all four people on board.",
   "topic": "Nepal helicopter crash",
   "waves": [
    {
@@ -15700,7 +15709,7 @@
   "next": "repair timeline",
   "next_date": "2027-01-03",
   "niche": "ENG",
-  "one_line": "A bridge in Rehoboth, Maine, partially collapsed following a storm.",
+  "one_line": "A bridge in Rehoboth, Maine, partially collapsed, leaving a truck teetering on the edge.",
   "topic": "Rehoboth bridge collapse",
   "waves": []
  },
@@ -17649,7 +17658,7 @@
  "snohomish-county-power-outage": {
   "added": "2026-12-22T23:05:26+00:00",
   "first": "2026-12-22T02:36:12+00:00",
-  "last_check": "2026-12-26T05:21:42+00:00",
+  "last_check": "2026-12-27T21:32:05+00:00",
   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE44dTFrdGEzNVk0bnk5N2JvNDVoTnpvck9mVFJvQl9yWGkzYVlPbjlQdUVmc2ZtYWpoNUI4U1JzRVVVaDFWQkdpLWZaVzhpVkUxMU1EZkhpVG05ek5wOG5wYTFicnM5UlNFUkFhd1otMWpIbmNRa2owcmU1SQ?oc=5",
   "niche": "ENG",
   "one_line": "",
@@ -19121,7 +19130,7 @@
  "texas-warehouse-construction-collapse": {
   "added": "2026-12-24T17:54:39+00:00",
   "first": "2026-12-23T22:41:00+00:00",
-  "last_check": "2026-12-26T05:50:49+00:00",
+  "last_check": "2026-12-27T21:32:05+00:00",
   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORk4tMVZKMGExWTI2SDV2bVhDd0ZPQWgwZ1p1N0JXOS13M3V1WmRYc09wVVRnNzFvc1NkS0ZtampjbEpnQzhzeVVBTTkySDhIa0duYmtfT2lGajNtX25aOGh1Z3NvRFZ4SGhvYVVDcjFQMEJwOG1zaWRPMXlLOEFleEpPUjA?oc=5",
   "next": "OSHA investigation findings",
   "next_date": "2027-01-24",
@@ -19740,7 +19749,7 @@
  "us-christmas-winter-storm-travel-power-outages": {
   "added": "2026-12-26T05:50:49+00:00",
   "first": "2026-12-25T01:16:00+00:00",
-  "last_check": "2026-12-26T05:50:49+00:00",
+  "last_check": "2026-12-27T21:32:05+00:00",
   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdGxOZ3R1a2pzT2g3MWplZ0dlTXFXTEFUcTc3d3g5T19pczNqM2x4OUpLcmpDdDRseWNQLU9jcy1rMDV0cVVhTFFaa2hQTXpaU3FRcnBvVVg2a1l3NDRhVG12MnFsSmpfbnItbnpEaUtmTHpKd193NlRfSUs0NlBXV0ZQbXFLR2RFcGpUc2RRTkpaeU9YTnVhamR6ajk2VnhTV2lPV0FERk5zZDctMXdleVNXMkhBY01ORzh3?oc=5",
   "next": "power restoration updates",
   "next_date": "2026-12-27",
@@ -20802,7 +20811,7 @@
  "west-coast-king-tides": {
   "added": "2026-12-22T22:36:19+00:00",
   "first": "2026-12-22T00:37:00+00:00",
-  "last_check": "2026-12-26T05:21:42+00:00",
+  "last_check": "2026-12-27T21:32:05+00:00",
   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTXhfdXg3SUFOaVA3cmJHeGpRNkFwVzlKTS10dU1xTEVJTkpwNzVvQ3NLUGh1Z09HY2pqbDFxQ1VBMHhJbFY4NGJmQ21TZS1abzVLWGc3QTF3Wmh2cUVRaTZ2eU9TQXBRUm1ablpqSV9LTVRLRkU2Q3hsWnBWWXJmVlU2R0FVdm5jWVVyaERyektmQQ?oc=5",
   "next": "Peak tide levels",
   "next_date": "2026-12-25",

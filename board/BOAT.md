@@ -1,4 +1,4 @@
-# News board — Sun 27 Dec 23:02 Vilnius
+# News board — Sun 27 Dec 23:32 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -11,22 +11,22 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 3 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMingFBVV95cUxQdVFvbVp6VFgzSV9tck4xRE1GaE1OWE5wMEhPZ1hfblE3dDJkSTZYZzkxdzBKekFzdlNqclBjV1MtN0Iwdjk3NUpMSk1RUm1JZ0FBSnI5MDlJTzZxMk9IdWR2akRqZkZlV1lTTEl6cC1FSXU4WU5WVFhaNkUxWWpKVlpzV0EyN25YUXZHMjRpVlgwWmtjaHZtUWg5T2NxQQ?oc=5)
 - **58** 📹 **Ecuador boat capsizing** — At least 6 people are dead after a boat capsized off the coast of Ecuador during heavy El Niño rains.
   - Angle: 6 Dead as Boat Capsizes Off Ecuador Coast · Show: rescue footage · Next: search update
-  - 8 outlets · first report 2 h ago · [news](https://news.google.com/rss/articles/CBMiowFBVV95cUxPOTJUcmRzSXR1UjI5X29qYWN3UHJhU2NRbVN5Y2pkRFFYbDJzSjQ0TUZNYTlEU3U4TXZRMlI0UWtobTZ2b2gzMGtGQ2t1c1lERDBOTWZBdndyNVo5WjNtUG5zd0RhLWxtSTd1em1sMUVkZGVqeUpOQ2RkMHpKWG85VmluTEd2d3lCVUN0c2ZnaGpmM2QzajBNOU9iNzZUZjcwWTNF0gGoAUFVX3lxTFBBN2NpS1NzMVdIbkZWWjk1MFdhWXRTNDhGbU41aXI3MDU2QTZKb3lNSndwT25GQmhUU1N0ZFpMR1o1TW9QeWszLXJ6Sm96dWs1anVwNnU0UkwtclY3S1NCdVNrY0tEWGU1OUFQUGNNaV9rUlpFTEVmblVxdXJoaEpUTDVEb0ozUTN3dERLTUcyZ2N3aDB1cDdtaV9QNHM4VC13a1M3RkxuOQ?oc=5)
+  - 8 outlets · first report 3 h ago · [news](https://news.google.com/rss/articles/CBMiowFBVV95cUxPOTJUcmRzSXR1UjI5X29qYWN3UHJhU2NRbVN5Y2pkRFFYbDJzSjQ0TUZNYTlEU3U4TXZRMlI0UWtobTZ2b2gzMGtGQ2t1c1lERDBOTWZBdndyNVo5WjNtUG5zd0RhLWxtSTd1em1sMUVkZGVqeUpOQ2RkMHpKWG85VmluTEd2d3lCVUN0c2ZnaGpmM2QzajBNOU9iNzZUZjcwWTNF0gGoAUFVX3lxTFBBN2NpS1NzMVdIbkZWWjk1MFdhWXRTNDhGbU41aXI3MDU2QTZKb3lNSndwT25GQmhUU1N0ZFpMR1o1TW9QeWszLXJ6Sm96dWs1anVwNnU0UkwtclY3S1NCdVNrY0tEWGU1OUFQUGNNaV9rUlpFTEVmblVxdXJoaEpUTDVEb0ozUTN3dERLTUcyZ2N3aDB1cDdtaV9QNHM4VC13a1M3RkxuOQ?oc=5)
 - **58** 📹 **Ecuador boat sinking** — At least 6 people are dead and 3 missing after a boat capsized off the coast of Ecuador during heavy El Niño rains.
   - Angle: 6 Dead, 3 Missing After Boat Capsizes Off Ecuador Coast Amid El Niño Rains · Show: rescue footage · Next: search and rescue update
   - 3 outlets · first report 4 h ago · [news](https://news.google.com/rss/articles/CBMifEFVX3lxTFAwV2FWeGszUlgzVERkS2tzRF9oQVRVd3o0MTlDSEhxU1VGZFFCYjBNWDhUNjh5R1d6VGd5eTZUYnJzWUs1RE5NaGtnSHpFZG0zajhKWmNvS18xS3J3eGU4U0hMX2VGTnB6ck9JUFZrQVJWVGpTYlBwN09YZXo?oc=5)
 - **54** 🇺🇸 📹 **Winterport boat fire** — A man was found dead following a boat fire in Winterport on Christmas Day.
   - Angle: Man found dead after Christmas Day boat fire in Winterport · Show: burnt boat · Next: fire marshal report
-  - 5 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMiowFBVV95cUxPd25wQnFSNmFGcFNtaTdJbUNyNUZIWXJIXzFZMTZQcXpiZXBOSmRZejNYWnFXTHY4UnJERFFXejZCZmhVRW1xR2xJVXhrUUhvRDJNU2YxVERvZHI2SVB2Sk96anhlMFY5ek5JeTVoWG90TzlhOGw4VS1vM2FDX1lnRHpDZFFxdUxoTG9oemZNSkdscHprSV9KaWZCaW1nS3g5dk5J?oc=5)
+  - 5 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMiowFBVV95cUxPd25wQnFSNmFGcFNtaTdJbUNyNUZIWXJIXzFZMTZQcXpiZXBOSmRZejNYWnFXTHY4UnJERFFXejZCZmhVRW1xR2xJVXhrUUhvRDJNU2YxVERvZHI2SVB2Sk96anhlMFY5ek5JeTVoWG90TzlhOGw4VS1vM2FDX1lnRHpDZFFxdUxoTG9oemZNSkdscHprSV9KaWZCaW1nS3g5dk5J?oc=5)
 - **52** 📹 **Coron tourist boat sinking** — 22 people were rescued after a tourist boat sank near Coron Reef in the Philippines.
   - Angle: 22 tourists rescued after boat sinks off Coron Reef · Show: rescue photos
-  - 9 outlets · first report 17 h ago · [news](https://news.google.com/rss/articles/CBMijwFBVV95cUxQaGxIdEw2ZHktUGVIQmJWbENZd2hYVmJ6Ny1wV0xaeldMYzNvRXBzdk16MXFYUy1IRUZvR1VzNUQ1OElUY0lrR29KRFhTV1F1LVQ1OGF1QklUT1J6UTBXcGdsU1NkaFNocGhyRWZBTFp0QnFGamM2NGdwTjB6WmhUbndaWWdQZjFueUppdF90bw?oc=5)
+  - 9 outlets · first report 18 h ago · [news](https://news.google.com/rss/articles/CBMijwFBVV95cUxQaGxIdEw2ZHktUGVIQmJWbENZd2hYVmJ6Ny1wV0xaeldMYzNvRXBzdk16MXFYUy1IRUZvR1VzNUQ1OElUY0lrR29KRFhTV1F1LVQ1OGF1QklUT1J6UTBXcGdsU1NkaFNocGhyRWZBTFp0QnFGamM2NGdwTjB6WmhUbndaWWdQZjFueUppdF90bw?oc=5)
 - **49** 🇺🇸 **Winterport boat fire death** — A man was found dead following a fire on a dry-docked sailboat in Winterport on Christmas night.
   - Angle: Man Killed in Christmas Night Boat Fire in Winterport · Show: aftermath photos
   - 4 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMipgFBVV95cUxNTjg1OE83MUdPaHZXX0pEWnhZcGJ3bWZRSmNsVERCNFc4ZUYySlM5WVRZZXhXNXplRWV5QWtyc1A3SzNOb3B5VDkwb3QwWFY2Y0JlYnJvQ0NlSVJwZXE2d2toMFhHTFJfWmV4ZUJVc0x1RFBMWEtYWFNyc3hBSERSQWxhcDEzMTB2cy01aEpVNU8ydmswQ2xGRW9jRzZFeGdPTnprQUdn?oc=5)
 - **49** 🇺🇸 **Winterport sailboat fire** — A man was found dead following a fire on a dry-docked sailboat in Winterport on Christmas night.
   - Angle: Man found dead after sailboat fire in Winterport · Show: fire aftermath
-  - 2 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPeHI0YVNNZFIzTWRlWlJzdldlRGIxMlVuMmFVQmIzb0IwSVY2VUFPcFJ6Skd1emRVb3l2QnFvYU9Gb1ZWUkd2QVF1djA1ZHlmZ1RrVUhrZnNmZ3p4X2hfOUNIZ2M1YmxuV0huSlFIQUEyRjZSYjlTeFVBQU5zZElxNmpBVTRSQmxvMnQ5MjVtcEROMG8xWlJ0SlFDNGN3Um85NW1pV3J1cml5QQ?oc=5)
+  - 2 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPeHI0YVNNZFIzTWRlWlJzdldlRGIxMlVuMmFVQmIzb0IwSVY2VUFPcFJ6Skd1emRVb3l2QnFvYU9Gb1ZWUkd2QVF1djA1ZHlmZ1RrVUhrZnNmZ3p4X2hfOUNIZ2M1YmxuV0huSlFIQUEyRjZSYjlTeFVBQU5zZElxNmpBVTRSQmxvMnQ5MjVtcEROMG8xWlJ0SlFDNGN3Um85NW1pV3J1cml5QQ?oc=5)
 - **48** 📹 **HMS Glasgow flooding** — Fire crews were called to the BAE Systems shipyard after the Royal Navy warship HMS Glasgow began taking on water.
   - Angle: Royal Navy warship HMS Glasgow takes on water at shipyard, investigation launched · Show: shipyard photos · Next: investigation findings
   - 8 outlets · first report 30 h ago · [news](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5EdEh5UTAya1JXWVdzUExvbTFOcDhjOE45YzRmRG54Ry1hVllhbk5lTFk2NGJtbWRwWWdqWExaOVRoQWl5MWc5dlBFekVjdG1GelFFRUJwMlpHeUE?oc=5)
@@ -35,13 +35,13 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 7 outlets · first report 43 h ago · [news](https://news.google.com/rss/articles/CBMihwFBVV95cUxPSEtIaFN4cGVyT21Qb0k0Y2FhaTFfOTkwZnFHcVR5WHdDVkYzeWszd0VmMkhQeVl3cE5xOHJWY1JQa3ZhR0YtejBMTW1WRGVmRXNUV0MwM2lyQUNJTGlkV0J3V1FOTjBkdmJtR1ZSdE0xZGJYakhFSTQ0czlmNU90QVB1UFFmRUE?oc=5)
 - **48** 📹 **Philippines tourist boat sinking** — All 22 people, including five foreigners, were rescued after a tourist boat sank near Coron Reef in the Philippines.
   - Angle: 22 rescued after tourist boat sinks off Coron Reef · Show: rescue footage
-  - 8 outlets · first report 31 h ago · [news](https://news.google.com/rss/articles/CBMijwFBVV95cUxQaGxIdEw2ZHktUGVIQmJWbENZd2hYVmJ6Ny1wV0xaeldMYzNvRXBzdk16MXFYUy1IRUZvR1VzNUQ1OElUY0lrR29KRFhTV1F1LVQ1OGF1QklUT1J6UTBXcGdsU1NkaFNocGhyRWZBTFp0QnFGamM2NGdwTjB6WmhUbndaWWdQZjFueUppdF90bw?oc=5)
+  - 8 outlets · first report 32 h ago · [news](https://news.google.com/rss/articles/CBMijwFBVV95cUxQaGxIdEw2ZHktUGVIQmJWbENZd2hYVmJ6Ny1wV0xaeldMYzNvRXBzdk16MXFYUy1IRUZvR1VzNUQ1OElUY0lrR29KRFhTV1F1LVQ1OGF1QklUT1J6UTBXcGdsU1NkaFNocGhyRWZBTFp0QnFGamM2NGdwTjB6WmhUbndaWWdQZjFueUppdF90bw?oc=5)
 - **46** 📹 **Palawan boat sinking** — All 22 people on board were rescued after a tourist boat sank off the coast of Palawan, Philippines.
   - Angle: 22 Rescued After Tourist Boat Sinks in Philippines · Show: rescue footage
   - 3 outlets · first report 16 h ago · [news](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQVUVISXhFSE1ab2M0cGJ3emhmUGtkVGNWOFMzdmhrQXZMTDlzUG9pWHFGSlp1RFV3QzFZZjYydG9rZG9tTUNBbW9UanRoUVcxVGFwQmlyYjBwd2tITV9VS0NjaUdCdGwzblJha3RBZXZpRWxsc0xhRk1vdFNXaWdod1V2SkZkTkM4NjAtcDEzTjlLekZ1dEZiUG5RRWJDeFRHMnFQUV9tRmFsOUpCWmRXd21WMnp6VUFDaExkM0VQUVpQVklYYk40cUs4bGdNN01BUEFfZ3NRV3RxWEpXX2JGUUFB?oc=5)
 - **46** 📹 **Philippines boat sinking** — All 22 people on board were rescued after a tourist boat sank off the coast of Palawan, Philippines.
   - Angle: 22 rescued after tourist boat sinks off Palawan · Show: rescue footage
-  - 8 outlets · first report 17 h ago · [news](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQVUVISXhFSE1ab2M0cGJ3emhmUGtkVGNWOFMzdmhrQXZMTDlzUG9pWHFGSlp1RFV3QzFZZjYydG9rZG9tTUNBbW9UanRoUVcxVGFwQmlyYjBwd2tITV9VS0NjaUdCdGwzblJha3RBZXZpRWxsc0xhRk1vdFNXaWdod1V2SkZkTkM4NjAtcDEzTjlLekZ1dEZiUG5RRWJDeFRHMnFQUV9tRmFsOUpCWmRXd21WMnp6VUFDaExkM0VQUVpQVklYYk40cUs4bGdNN01BUEFfZ3NRV3RxWEpXX2JGUUFB?oc=5)
+  - 8 outlets · first report 18 h ago · [news](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQVUVISXhFSE1ab2M0cGJ3emhmUGtkVGNWOFMzdmhrQXZMTDlzUG9pWHFGSlp1RFV3QzFZZjYydG9rZG9tTUNBbW9UanRoUVcxVGFwQmlyYjBwd2tITV9VS0NjaUdCdGwzblJha3RBZXZpRWxsc0xhRk1vdFNXaWdod1V2SkZkTkM4NjAtcDEzTjlLekZ1dEZiUG5RRWJDeFRHMnFQUV9tRmFsOUpCWmRXd21WMnp6VUFDaExkM0VQUVpQVklYYk40cUs4bGdNN01BUEFfZ3NRV3RxWEpXX2JGUUFB?oc=5)
 - **44** 📹 **South Korea ship collision oil spill** — A ship collision off the coast of Jindo, South Korea, has resulted in an estimated 422,000-liter oil spill.
   - Angle: 422,000 Liters of Oil Spilled in Ship Collision Off South Korea · Show: oil spill aerials · Next: environmental impact report
   - 7 outlets · first report 43 h ago · [news](https://news.google.com/rss/articles/CBMihwFBVV95cUxPSEtIaFN4cGVyT21Qb0k0Y2FhaTFfOTkwZnFHcVR5WHdDVkYzeWszd0VmMkhQeVl3cE5xOHJWY1JQa3ZhR0YtejBMTW1WRGVmRXNUV0MwM2lyQUNJTGlkV0J3V1FOTjBkdmJtR1ZSdE0xZGJYakhFSTQ0czlmNU90QVB1UFFmRUE?oc=5)
