@@ -1,5 +1,5 @@
 {
- "ai_calls": 193,
+ "ai_calls": 194,
  "alerts": [],
  "blocked": [
   {
@@ -391,6 +391,16 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Two violating oil tankers blast in Hormuz after hitting mines"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "It transported troops, medical supplies and more thorough the Cuban Missile Crisis. Now it lies at the bottom of the Atlantic Ocean visited by sharks"
+  },
+  {
+   "conf": 90,
+   "reason": "Naval deployment and geopolitical tension involving US-Cuba relations",
+   "title": "US turns up heat on Cuba: Warship spotted off coast as 19 tankers move to Florida"
   }
  ],
  "items": [
@@ -1603,6 +1613,20 @@
    "score": 10,
    "story": "dallas-freeway-crash",
    "title": "Major crash at Ross and Routh intersection, Dallas TX",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "tallahassee-flood-rescue",
+   "title": "Extreme Flood Rescue! Helicopter Saves a Stranded Person🚠🚡🚁 😱😱😱😱😱🥱🥱🥱🥱😭💟💟💟 #USA #USATikTok #USARescue #AmericanRescue #FloodRescue #HelicopterRescue #ExtremeFlood #RescueMission #FloodEmergency #EmergencyRescue #Rescu",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "history-trivia-list",
+   "title": "Williamsburg photographer secretly documented life aboard America’s greatest ocean liner",
    "us": true
   }
  ],
