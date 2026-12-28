@@ -1,5 +1,5 @@
 {
- "ai_calls": 124,
+ "ai_calls": 125,
  "alerts": [],
  "blocked": [
   {
@@ -291,6 +291,16 @@
    "conf": 100,
    "reason": "Sanctions and energy trade shifts due to the war in Ukraine.",
    "title": "Russia Shifts LNG Focus to New Markets as Europe Closes Door"
+  },
+  {
+   "conf": 90,
+   "reason": "Drone strike on a commercial vessel in a conflict-prone region",
+   "title": "Drone-Hit Container Ship Sinks Off Bulgaria’s Black Sea Coast"
+  },
+  {
+   "conf": 100,
+   "reason": "Military strike on a naval shipyard",
+   "title": "US President Donald Trump said on December 28 that the US military had struck a military facility and naval shipyard in Havana. He also threatened a more powerful attack if Cuba took offensive action against the United States. \n\n#DWNews"
   }
  ],
  "items": [
@@ -1265,6 +1275,20 @@
    "score": 35,
    "story": "cruise-passenger-theft",
    "title": "Cruise passengers turned away after Durban agent's bookings allegedly found to be fake",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "superyacht-tragedy-antigua",
+   "title": "Woman dies in collision involving superyacht travelling from Antigua",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "china-coast-guard-rescue",
+   "title": "China Rescues Malaysian Boat, Finds 230kg Of Cocaine Inside",
    "us": false
   }
  ],
