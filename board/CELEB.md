@@ -1,4 +1,4 @@
-# News board — Mon 28 Dec 03:56 Vilnius
+# News board — Mon 28 Dec 04:25 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -11,4 +11,4 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 7 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMijAFBVV95cUxOcEwycHA0alpwSGRYYm5mRDh3TDRRN1ZrYk1NNlBVamdrZUx2TmI4RWZDYkxRYUN0cks5OGdOWmtST0EtOXloRm1ReHZiU2dvdzdiRDF2bU52TUMyZDEwNUFrLXphUnlPU0dZelZkZVc4b1pJbVdjR2dFVmJ0dGJMUUdRWXdHVXZkeVM3cA?oc=5)
 - **45** 🇺🇸 **Death of Boots Southerland** — Yellowstone actor Boots Southerland has passed away at the age of 80.
   - Angle: Yellowstone actor Boots Southerland dies at 80 · Show: photos
-  - 9 outlets · first report 34 h ago · [news](https://news.google.com/rss/articles/CBMifkFVX3lxTE5xdkpUZjFfYUh0OU1KTG8zSlRkb3BTSXh0QkoxYWdjTkg5RFFCdGppQ1pwSFFGRnAwMUp0RGdHbkJwMFVNR0VwMm5DSHZjbGNXUzFsbGEwYWFiRVI4cGgta2w5eVNxTUJPOFhWOTd4U28xNVAwaThTNWpua2M5QQ?oc=5)
+  - 9 outlets · first report 35 h ago · [news](https://news.google.com/rss/articles/CBMifkFVX3lxTE5xdkpUZjFfYUh0OU1KTG8zSlRkb3BTSXh0QkoxYWdjTkg5RFFCdGppQ1pwSFFGRnAwMUp0RGdHbkJwMFVNR0VwMm5DSHZjbGNXUzFsbGEwYWFiRVI4cGgta2w5eVNxTUJPOFhWOTd4U28xNVAwaThTNWpua2M5QQ?oc=5)
