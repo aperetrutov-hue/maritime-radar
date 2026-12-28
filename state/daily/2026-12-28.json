@@ -1,5 +1,5 @@
 {
- "ai_calls": 188,
+ "ai_calls": 189,
  "alerts": [],
  "blocked": [
   {
@@ -1972,6 +1972,27 @@
    "score": 35,
    "story": "drug-seizure-vessel",
    "title": "Krebs Geo cocaine seizure: NACOC traces suspected drug shipment from Takoradi to Spain",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "local-fire-accident",
+   "title": "Cinderford house fire: what we know after a man in his 80s dies",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "titanic-historical-reference",
+   "title": "Titanic series featuring young County Roscommon actor airs on RTÉ this week",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "deep-sea-biology-report",
+   "title": "Two protected Marshall Islands atolls reveal a remarkable wealth of tropical ocean life",
    "us": false
   }
  ],
