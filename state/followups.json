@@ -516,7 +516,7 @@
  "air-traffic-controllers-suspended-laguardia": {
   "added": "2026-12-18T01:52:36+00:00",
   "first": "2026-12-16T20:55:32+00:00",
-  "last_check": "2026-12-25T18:27:34+00:00",
+  "last_check": "2026-12-28T18:33:04+00:00",
   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQT0lKSUZxd2RuX0JmUUJNYVYzY2pCTTI3N1J4aS01ZU5Db2VpQWRQb015bUdUUlFtRi03SlRZM0prU0c0RllkNHB2SzNDZlRWR2xVdzk1V3RPTTJ5aWk4WDVCdmxUeGwxS1FadmFWMEZKSUM4NnFfWEhQZVUzRFBvOEFhN2FXMWhhTkFpa0xBYW1FX3hsNjFhS0pn0gGfAUFVX3lxTE9QY2dqNnNHMnpjWF96YkUyNFhTX2lvTWRET0NVWDR3X3BEZnl4d1dyYVlueG01Q25Yb2VoS1pUeDhNZ3VxTFFLQXJPa21PRlhpRzBsbFFGYmMtXzljVksxMUpfd2FTblRjcUR6SDhVVnBGOFZRZFB6MHNQYWZvcnJNd2g3UTkyUFJ5R2hPMDkzSUJaUFZnamU3Ml9iQTFzbw?oc=5",
   "next": "FAA safety review",
   "next_date": "2027-01-20",
@@ -1206,11 +1206,11 @@
   "first": "2026-12-21T20:45:19+00:00",
   "last_check": "2026-12-28T06:48:51+00:00",
   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPcTNhQkRuX2hqWlh2TGtQcTNmaHhhTW0yWjVud0VoeW9XRWlvbUtFZkg4R01BVFpGOXMtUjJTODdGbWNpdFV0cXVDQ0E2R2ZJWmR2TTRKTGNjV0x1THpwM2Vwa0p5ZnhJcGx4VHBySDVKYUxyN1dFbXlQOGVFTWNJTTlpVUZ6UdIBiwFBVV95cUxQMFpsRDh4UExOWlF4Uk92eEVTVzlOVjdmX2xMaWlqYjdqLW5kT3VuNi1tcnBHU05nejdRaU5kWWk1ejFyNEwzSTlzUFBFSDQ3N0g0ME5wQjhQSGdhcVlIYW94bmpCRU5HaGxJanotc21NYW41T21OOE9UN25kQWd4U0pRdjFfUUNWRkhB?oc=5",
-  "next": "dewatering progress report",
+  "next": "recovery update",
   "next_date": "2026-12-29",
   "niche": "DISASTER",
-  "one_line": "Rescue teams have lowered a fourth pump to accelerate dewatering operations at the site of the Bengal mine disaster where 19 people remain missing.",
-  "topic": "Chinakuri mine disaster rescue",
+  "one_line": "Nineteen people remain missing in the Bengal mine disaster as dewatering operations continue.",
+  "topic": "Chinakuri mine disaster",
   "waves": [
    {
     "at": "2026-12-23T10:19:24+00:00",
@@ -3495,6 +3495,18 @@
    }
   ]
  },
+ "chambers-county-train-derailment": {
+  "added": "2026-12-28T18:33:04+00:00",
+  "first": "2026-12-28T16:19:00+00:00",
+  "last_check": "2026-12-28T18:33:04+00:00",
+  "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPdFFrcDI4eEJNcW1xZzg5Q1JqWWZ6bGRydlk4RWUxc3N3dUtwRllMeE9iYlFIdWV6Y2xKcTl2OXB1U2hCN1lPeWFXaGs2LUtKaTk2OEJPeE50emlqaU5lbm14YUJKelQtcUdxTjZLZm4xb2Ztcm45Y0ZMSEhmRWVpRi1lY2dIbnh6cWI1dVpXQVg0TXM1dHhlODIzbVhCZkFpaE9MMUYzNWRQRlJTby1LQXdxZTZ4U3FEMVpBS291TFlpUHpoUkZGNnJLT2dkOWF0c0xqRzlRSHRDdw?oc=5",
+  "next": "NTSB preliminary report",
+  "next_date": "2027-01-27",
+  "niche": "RAIL",
+  "one_line": "A train derailment involving about 21 cars has shut down Highway 146 in Chambers County, Texas.",
+  "topic": "Chambers County derailment",
+  "waves": []
+ },
  "channelview-lyondellbasell-plant-fire": {
   "added": "2026-12-17T15:10:25+00:00",
   "first": "2026-12-16T19:10:25+00:00",
@@ -3820,12 +3832,12 @@
   ],
   "first": "2026-12-26T20:22:00+00:00",
   "last_check": "2026-12-28T02:25:09+00:00",
-  "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPZ1FWSmpYY0ZIdXlwRWZlT1RkelB4eGN4Szd4eE5CU2xNMXhPWV8tZktTYk4tdDF1czdqbC1VQzkyTndYVXpicDlsMi1YVmVUZkJEb2lLSGYxY21PSldTc2FDZDBVcnFmN0pOY0F1R2REMmZ2eUxHNU5kN1B2a1p1UWh3d0VGY09KcGY5VHNib1I4SF8zaWt6OUJ2RWwyRTRQb293TGsteF94TER4c1NYSDI5TU1qTmFTbDczZ1g2OFdvODBzQUxoVXB6Ty0wTHdlYWZOWDhLRGlGcnZySlViMkNlMzRpSWlRZUs5TWdoXzBhR2x4WHFqQ1VacmJ0d205UU5yd3BicjNCZWg2TVNsMW9qM0dVVUNyb2wta3UtOVd0dGM?oc=5",
-  "next": "Damage assessment",
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRnkxYWxDTDFDZVZkZzFCcmlzN3o1OWtONWo5cmpQNFpxenFHd1lwbEI3cGFtYUlGT29nNWg0c0dmWms0WnhHZEcybG84NnJ1RklzLUVkR1czWTRZZHJKWW9wdnBmMVhWMC1vVmtBX2lzR2ZxcmdjcnY2N2xxV1FQRXVtTDAwcGRFQ1BxN0pzVnUzLWtnTUgxR3NZSDZsRWPSAbgBQVVfeXFMTkhTOWNhN3ZfaTFoTEthZTZDZ3JncHdEYmRkWUhtWjBReEpzTmZZMG9jbkxvaVZZM0hTRThzNXFqTDBWaFdOZkZETm53Y1ZyeFlLdC1jODBnZGNoajlqUXR5UkNYWVd1RUpkM0VGcVU2bVV4YnBaRERuZFlJY2Y5OHVfd2pkY2lKOFdSNG9XM2I3ajF2RzhBV0lrclNraFhxM2NXLXU3WGlkSzZOSmRuSC1jQVQybVVNMg?oc=5",
+  "next": "power restoration updates",
   "next_date": "2026-12-29",
   "niche": "WEATHER",
-  "one_line": "A powerful nor'easter is causing widespread power outages and dangerous wind gusts across the US East Coast.",
-  "topic": "Christmas 2026 Nor'easter",
+  "one_line": "A powerful nor'easter is causing widespread power outages across New Jersey and Long Island, with hundreds of flights canceled.",
+  "topic": "Christmas 2026 nor'easter",
   "waves": []
  },
  "christmas-2026-storm": {
@@ -5299,8 +5311,8 @@
   "first": "2026-12-27T19:05:35+00:00",
   "last_check": "2026-12-28T18:03:37+00:00",
   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNaWJDR0VLUlh0cER3eHh0WU1WSnNoUjVLRm9UNkc4UUkxcVhBSHczdDd0T0d5aUlGdFhubHB6UTByVjVPWXFLT2ZBSVdFYUJCUHQ5TzVFWWI5RE01WVBFUGRSS20xX1FST2tpcmdaRGdoWkJ6a1ZFd21YbDF6b0UwemszaEM1cE5ZVHNWSk0yMU5xNUlpX19TNzI4Q0FOTWZUUzAyRkh2M1l4aWs2Yjh6czFXNGN3SC02Q3FF?oc=5",
-  "next": "Release of preliminary NTSB or FAA incident report",
-  "next_date": "2027-01-15",
+  "next": "NTSB preliminary report",
+  "next_date": "2027-01-27",
   "niche": "FLIGHT",
   "one_line": "A Delta A220 carrying 111 people avoided a mid-air collision with a private jet over Kansas, coming within 700 feet.",
   "topic": "Delta near-miss Kansas",
@@ -5446,7 +5458,7 @@
  "dulles-severe-turbulence-emergencies": {
   "added": "2026-12-16T21:13:58+00:00",
   "first": "2026-12-16T04:49:00+00:00",
-  "last_check": "2026-12-25T17:58:12+00:00",
+  "last_check": "2026-12-28T18:33:04+00:00",
   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUUFZYVRuQURWdUZUa0J5QUswcVRiX3QtZ3E4c1ZCMGRpVkZjcDR1OW1tVWRvLWs0aGw3RzZVUHNTWnlSdUVkQ2JpSUJlcjI2bHlLZ0RrUktQYTRDUE1zOEZGRC13WkFnaDhvU2liSlYxcUhGTDA1ZnI1XzFfdV8zd2I4ODJrbUlITi02dEZiYUZuM0dIQUl4LVFtV1VyZ1dKelFPZVRIRmhDTUpwRlZlWUMwdmdoWnQ4?oc=5",
   "next": "FAA inquiry into wind shear",
   "next_date": "2027-01-05",
@@ -7291,7 +7303,7 @@
  "florida-learjet-crash-weather-warnings": {
   "added": "2026-12-18T01:23:45+00:00",
   "first": "2026-12-17T13:52:29+00:00",
-  "last_check": "2026-12-25T17:58:12+00:00",
+  "last_check": "2026-12-28T18:33:04+00:00",
   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUWlWTW1aQTVYVDRxTWRfQlFjY1JxYTkyUHl0T0VRQ1lTVlp2ZXU1cnlNYnRRU1FacndfQTduSnlDWDUtTzkyOU8wSmsyVi1WZk9OdlJMQldqWEs0WDdXRDROUE5abGhrd0poVm92a3NSODByNXl5Y1B5ZGpZcmtGdVY4S3VNcFJiMVNZcFJ3?oc=5",
   "next": "NTSB preliminary report",
   "next_date": "2027-01-18",
@@ -8686,11 +8698,11 @@
   "added": "2026-12-28T16:35:40+00:00",
   "first": "2026-12-27T18:23:00+00:00",
   "last_check": "2026-12-28T16:35:40+00:00",
-  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcEsxdjBFLXRFRU5oZU1XZXdjWjNrSGhxTm4tY0NGZWx0eVB3UE1hbU5CZXVwMGlCUF9qU1lBSUduUG1yMmlVWHZjZnZqclR6VWFEWnc0VVRWazJmY3NuQzJjN2k5XzcwZElIWXNIMk5TeVoxM3RxNUQ1bXZiTlRlMUJuQ2xISzRmUTl6M013?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMilwNBVV95cUxOcUN1bFR0cE11bDJHUnBST2t3ZFBZeXM0Mlk2TURmelRYaW1lOVhPLXFNTUQ2Z2UxWGlWbm93dU9rdnFKTjk1RnRrSUl2U3FvOXhiVTdiVnBSa1NlMURlOThDbTVTS19TS1F6Q25JWXpxWDhDMDFMQ2loWTcyX2t1ZkFuY2I1b1ptUXh1c2tUM2dvYk5ZTS0yb1FQWXVHTTZ6MnJDdnBtQTliU2ZXY01lZ3pfZmtaU2dqbzFmQk5pdHVIMWxBZzkzSUItUHc3SlBKUUxyTEE0QUdkdzdIZkpRR3lxelpOVDBlNV9SNEVFSDJELWQyNkx5Ymo1RTQxWThvMVRlaTM4T0FCOEt4dlJJODN4dlFQMHp0RTRIbzFQQ01aOVhpektxT3JIQ2ZNMU8xX2dSd21QRE52VWJOcllSR0F3R2hhWDlHR3ZwelBpajRQUjFCQk9KbW9VdzRoMUxKUjRJSWluOGRyd0Y4ME5zSmFVV2dDamU3bEVqRHA1LUZrY0RYTm1zMmdJWGNPcjZRMEtuVlBIbw?oc=5",
   "next": "death toll update",
   "next_date": "2026-12-29",
   "niche": "DISASTER",
-  "one_line": "19 people are dead and two are missing after a landslide in Indonesia was captured on surveillance cameras.",
+  "one_line": "Nineteen people are dead and two are missing after a landslide, captured on CCTV, struck West Sumatra, Indonesia, on Christmas Day.",
   "topic": "Indonesia landslide",
   "waves": [
    {
@@ -9303,9 +9315,9 @@
  "jensen-huang-affairs-scandal": {
   "added": "2026-12-16T21:24:43+00:00",
   "first": "2026-12-16T03:01:26+00:00",
-  "last_check": "2026-12-25T18:27:34+00:00",
+  "last_check": "2026-12-28T18:33:04+00:00",
   "link": "https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html",
-  "next": "Formal announcement of a permanent CEO successor",
+  "next": "Additional international regulatory filings or company response",
   "next_date": "2027-01-05",
   "niche": "CELEB",
   "one_line": "NVIDIA CEO Jensen Huang faces personal scandal and divorce speculation following disclosures of affairs.",
@@ -9346,6 +9358,15 @@
     "outlets": 2,
     "size": 9,
     "what": "The Nvidia board of directors has officially stated they do not intend to reinstate Jensen Huang following the ongoing scandal."
+   },
+   {
+    "at": "2026-12-28T18:33:04+00:00",
+    "headline": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+    "kind": "charges",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAxY3ZyNURDQkdTbE9ZYU1aRWVvdXZRYkg1UjJ6ejJkSGxDYklzX3JYTmxib0FnV3JCc1VvakpOY2ROWnZ1dTZZMk9iZktTNFBSaGtpY19Sbk02OGM?oc=5",
+    "outlets": 1,
+    "size": 7,
+    "what": "Singapore has officially filed charges against the company Megaspeed in connection with the ongoing Nvidia chip scandal."
    }
   ]
  },
@@ -9812,7 +9833,7 @@
  "lake-superior-150-year-old-shipwreck": {
   "added": "2026-12-18T01:23:45+00:00",
   "first": "2026-12-17T09:29:00+00:00",
-  "last_check": "2026-12-25T18:27:34+00:00",
+  "last_check": "2026-12-28T18:33:04+00:00",
   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVWx3dlpTRmw4QkVzZE53UXRya1QtRFJWQmpmZHZmaDVIUFpjNTV1Z2FzTWVlMUJyN1VtZGdfTkFjYTVmX3h6SUVFUE9aNHpGSFhhNnlLQWRIcVZtdHZpSDBBUlF2Z1psYi1JUUJKMEtUdVFqWmcwaU02Y1cyY216OTc5Q2xHZw?oc=5",
   "next": "Archaeological survey report",
   "next_date": "2027-01-18",
@@ -11061,8 +11082,8 @@
   ],
   "first": "2026-12-28T05:13:33+00:00",
   "last_check": "2026-12-28T08:47:07+00:00",
-  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVUJ2N0pNZTZZRUFwWUVFSXRjOTVQam9yYXhCNTJBSUpxVUFqWU93QnJIT09rRXI1N3hTd2l5UWFEVmVYeUJoT29DMW1Qd2V2aElPd0ZLLWFObU5IbTBiQmpqX3VTWFlkTDZNX0x2RVBSRUhkZUpQQjluR1VVRlJvS00zYkZITDFXOGpKSTlJNVFEV2pWd1IwREg5ZElOTlXSAZ8BQVVfeXFMTUs3U0hYNTh2VFNTQ0txd1lwVDlrbERWbmJhU19FelRha0E1NUZKM3NJT2tQVkxkVFV3WG5xR1FlX1B6dV9OSkpTUmNqVkR0VnZBSmRhcGwyVzNEelBlY1I4alVHRjJTQ1d6ZG9YV2NaSUhVNUFES2ZKVnpfYXdldlNYOXk4TmNwcDBzaG1lZGtXenJRbTliUDJPeFlYdlo4?oc=5",
-  "next": "Search and rescue update",
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNi1Gb1pLQ1hjNVNLTHJHeXV5cFVobnlidlVFU1M4Sm5jZ2ZNUTVlc0k5ZFYxdG11ekVpYk5jdUR4Tk5FRERfaDVMYlNndzhXQjhSdkJvTWoteEdOYXhCek5JWmRLLUVEaUVxcHk2bmdjQUJfTmhCZ1ZRVVFEVU80TmdDTmhETmNyNFZEYTFDUnF1bmxCbEhyZ01SLVFtNFhpRkHSAaIBQVVfeXFMUGtYYWVPbmJxaG1UV0s1Q1BZN1YyRHBJbDlfWndSZkF1aXZjZTd4VzlBUy1pajNSb25MYmhxZ01wYTM1dFhpYzIwWkd1WTFSYktDd0Zaa2dCaFBETFhvMVdjSnlxMkZmMnNHRXhUNWRyWmFtWHBzUktVUmpOUkdrX0ZyZUdnSGRzMm1TLUtJN2VVWkdiN3dUa2F0ZEs2TUdmbmVR?oc=5",
+  "next": "search and rescue update",
   "next_date": "2026-12-29",
   "niche": "ENG",
   "one_line": "An apartment building in Leverkusen, Germany, partially collapsed, leaving at least 2 dead and several missing.",
@@ -11125,7 +11146,7 @@
   "first": "2026-12-27T19:37:42+00:00",
   "last_check": "2026-12-28T06:19:16+00:00",
   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeHBjVzgzcGhBTzlmSGluUV9uZVhqMUZ1a0dnRVZTRjNIbVhvVnJ2a3BkVXBBOHM2RzJBZURfcG1TZDRFZlpTWG9lenRUTzcxeF9HWUk1MTJSVFBqLUFaTDI2S21aTlhpNkZTZkZ1SUtxMV9hUDJrTEF5RWxnaW9nekl4cEpUZnQxM2JfUDZveldIX1Etc1pUdzRIZjhBdTNwbTZzSjJn?oc=5",
-  "next": "NTSB investigation",
+  "next": "NTSB preliminary report",
   "next_date": "2027-01-27",
   "niche": "FLIGHT",
   "one_line": "A small plane made an emergency landing on the sand in Long Beach after losing engine power; no injuries were reported.",
@@ -12943,9 +12964,9 @@
   "last_check": "2026-12-27T12:44:54+00:00",
   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOejctRmxlQXVremlRc1pEeEJEWmNkaUZEVVdGOUJuN0dkYUJGWXMtSVE1QWZNeVpzTjNhS1pYYWt0R1JPeHowU2YxN09pZHZnRTVlc2dsSXl3VkFDVU1wYnpkNzZYTFk3Z3NWelVGSmRkQklpek5EV2NOSXlZYl9qakEtbklSdjVka0VSUGF2d25uRDdpZ2fSAZsBQVVfeXFMUFoxbmZiRzhVa29Bc1NFMGdEZGl6d3hNSEtYMmJUR2J6c3hyS25wc0lmSHBCNFNQRktlcTBkMUFBMVluNkhyUGxGYXpPblZVRTliZGVPNnZ2SERUM2MxNU5WRFh1dTBESExfT0tQMzZ5a2VweTZfbzMxSXBLczI5dzNpemdtbDRkUnF3eTBZaUZMbEt4WDVJQ1NTdlU?oc=5",
   "next": "NTSB-style investigation report",
-  "next_date": "2027-01-28",
+  "next_date": "2027-01-27",
   "niche": "FLIGHT",
-  "one_line": "All four people on board were killed when a helicopter crashed in a mountainous region of Nepal.",
+  "one_line": "Four people were killed when a helicopter crashed on a mountain in Nepal while transporting construction materials.",
   "topic": "Nepal helicopter crash",
   "waves": [
    {
@@ -13262,6 +13283,12 @@
  },
  "noreaster-december-2026": {
   "added": "2026-12-27T20:04:24+00:00",
+  "aka": [
+   "nj-nor-easter-storm",
+   "nj-noreaster-dec-2026",
+   "noreaster-emergency",
+   "us-noreaster-december-2026"
+  ],
   "first": "2026-12-26T05:20:35+00:00",
   "last_check": "2026-12-27T20:04:24+00:00",
   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPXzlCaXNJdnRfMThSUkRuU3VVVExfSEI0S0c1ZC1NU1JCTFlUYWMxT05kdHVqeFhqZkZkN1JLSmJwc3pQWmhOd3VmVVFEazZMQ2ZWQmN0ZXRLUXlqM2tCM2ZBRS1RWThnZFppbExUU09VWGVsVlp3eEVNU250a05pNWZRLXk5ZFgt0gGOAUFVX3lxTE1UZzZ5UUlkcnRyN2laMXcxV1g0WGpOaDNOSGY2TU05VnBiM0FKWlFSSGltREF1SC1TbVhPbFlQNHBHTW5KT1FmTHBlLVlmTEY1X096OENuSDU0cVhRdkFPSWEzSGh0MDdHZVN5THdPMmM0N2s4dmhrX0ZiNjh0RHQ3cXVwaE55dHp2dERJeUE?oc=5",
@@ -14798,7 +14825,7 @@
  "our-new-orleans-riverboat": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-11-20T00:00:00+00:00",
-  "last_check": "2026-12-28T12:12:16+00:00",
+  "last_check": "2026-12-28T18:33:04+00:00",
   "niche": "BOAT",
   "one_line": "riverboat capsized in New Orleans, cofferdam and airbag salvage",
   "ours": true,
@@ -18678,7 +18705,7 @@
  "spacex-starship-flight-16": {
   "added": "2026-12-18T00:54:13+00:00",
   "first": "2026-12-16T23:42:13+00:00",
-  "last_check": "2026-12-25T17:58:12+00:00",
+  "last_check": "2026-12-28T18:33:04+00:00",
   "link": "https://youtu.be/baGihisshrI",
   "next": "next starship launch",
   "next_date": "2027-03-15",
@@ -18848,7 +18875,7 @@
  "spacex-starship-florida-pad-39a": {
   "added": "2026-12-17T23:55:57+00:00",
   "first": "2026-12-17T05:58:13+00:00",
-  "last_check": "2026-12-25T17:58:12+00:00",
+  "last_check": "2026-12-28T18:33:04+00:00",
   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNV0l5TUQ1TzIzNFg1YWRWSzRrUW04ZHVjUjhSM1ZjdXk5eExyQTdyMHMtRDVwOXN4NVJ2RVVKVjR0N3BmZjFjUm1hSThLemRWdnpXdFhiNElfSVU0Tk4xbHhBc2c2OGV5M2N0RVZ3MDNEeXhwTklnZWZ6MF84OEg3Nlh2Z3dtdjFN?oc=5",
   "next": "First Florida Starship launch test",
   "next_date": "2027-01-15",
@@ -21110,6 +21137,18 @@
     "what": "Authorities have officially reopened I-64 following the cleanup of the major rockslide on Afton Mountain."
    }
   ]
+ },
+ "virginia-winter-storm": {
+  "added": "2026-12-28T18:33:04+00:00",
+  "first": "2026-12-28T12:27:04+00:00",
+  "last_check": "2026-12-28T18:33:04+00:00",
+  "link": "https://youtu.be/pdSdyyRIlqw",
+  "next": "power restoration updates",
+  "next_date": "2026-12-29",
+  "niche": "WEATHER",
+  "one_line": "",
+  "topic": "virginia-winter-storm",
+  "waves": []
  },
  "washington-oregon-winter-storm": {
   "added": "2026-12-23T23:20:48+00:00",
