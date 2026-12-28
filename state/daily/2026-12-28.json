@@ -1,5 +1,5 @@
 {
- "ai_calls": 88,
+ "ai_calls": 94,
  "alerts": [],
  "blocked": [
   {
@@ -206,6 +206,11 @@
    "conf": 80,
    "reason": "Military command changes in a conflict-prone region",
    "title": "Iraq appoints new military commanders amid rising tensions with Iran-backed militia"
+  },
+  {
+   "conf": 100,
+   "reason": "Military strikes on infrastructure in an active conflict zone.",
+   "title": "Russia strikes bridge, power substations in Ukraine's Kharkiv, Mykolaiv | Daily Sabah"
   }
  ],
  "items": [
@@ -852,9 +857,44 @@
    "story": "seoul-ship-collision-spill",
    "title": "Fuel spill estimated at over 422,000 litres following collision between two tankers off South Korea",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "jindo-tanker-collision",
+   "title": "South Korea responds to bunker spill after tanker collision off Jindo",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "none",
+   "title": "2nd anniv. of Jeju Air plane crash",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "christmas-eve-storm-prep",
+   "title": "Nor’easter warning: 65 mph winds are closing in on Boston",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "local-medical-emergency",
+   "title": "80-year-old woman falls, bleeds from head at Harborside, Galveston TX",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "water-taxi-capsizing-st-kitts",
+   "title": "Guyanese woman dies, 21 rescued after water taxi capsizes between St. Kitts and Nevis",
+   "us": true
   }
  ],
- "morning_sent": false,
+ "morning_sent": true,
  "world_sent": [],
  "yt_searches": 0
 }
