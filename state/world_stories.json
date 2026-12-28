@@ -555,61 +555,6 @@
   "visual_what": "plane in water",
   "war": false
  },
- "afton-mountain-i64-rockslide": {
-  "angle": "Eastbound I-64 reopens on Afton Mountain after rockslide",
-  "event": true,
-  "first": "2026-12-21T13:11:55+00:00",
-  "first_seen": "2026-12-22T13:09:34+00:00",
-  "fresh": true,
-  "last_dev": "2026-12-21T13:11:55+00:00",
-  "last_seen": "2026-12-23T07:23:46+00:00",
-  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdEdWT185THRmM2NUeWwwdGNDSnoxZGs0SlNVSHdOS2pEX2NDcWJ1czdhVnpQVmNQR2dEMllqTFBaNDJPM3ZDOUFENWk0TW9nTWNPUGRvRWlwaUNONzkyZGxPa1RmMWUwS2NtZWJ2VExMSGs0MC1JNXlGUGN3a0t5NGZYLU1HMWpWQklud0EtSFA4UlR3N1FsQ2lDYW5HbnRvWVE?oc=5",
-  "next": "westbound lane reopening",
-  "next_date": "2027-01-20",
-  "niche": "ROAD",
-  "one_line": "Eastbound lanes of I-64 on Afton Mountain have reopened following a rockslide, while westbound lanes remain closed.",
-  "outlets": [
-   "13newsnow.com",
-   "AOL.co.uk",
-   "AOL.com",
-   "FOX 5 DC",
-   "InsideNoVa",
-   "Lynchburg News and Advance",
-   "NewsBreak: Local News & Alerts",
-   "NewsCord",
-   "Patch",
-   "Royal Examiner",
-   "The Daily Progress",
-   "The River 95.3",
-   "The Roanoke Star",
-   "TheTrucker.com",
-   "Virginia Department of Transportation (.gov)",
-   "WAVY.com",
-   "WDBJ7",
-   "WNCT",
-   "cbs19news.com"
-  ],
-  "pot": 18,
-  "proven": false,
-  "sent": null,
-  "size": 7,
-  "title": "Eastbound I-64 lanes reopen earlier than expected after rockslide",
-  "topic": "I-64 Afton Mountain rockslide",
-  "us": 2,
-  "visual": 2,
-  "visual_what": "aerial road video",
-  "war": false,
-  "yt_best": {
-   "channel": "WSET ABC 13",
-   "comp": false,
-   "hours": 25.7,
-   "title": "Work begins on next phase to reopen westbound lanes of I-64 after rockslide",
-   "vid": "zAbNrHRkoxg",
-   "views": 14385,
-   "vph": 559,
-   "x": 62
-  }
- },
  "afton-mountain-i64-rockslide-reopening": {
   "angle": "VDOT sets January reopening for I-64 lane after rockslide",
   "event": true,
@@ -1353,7 +1298,7 @@
    "The Express Tribune",
    "The Observer Post"
   ],
-  "pot": 45,
+  "pot": 41,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -1977,16 +1922,16 @@
   "war": false
  },
  "amanzimtoti-tanker-fire": {
-  "angle": "Tanker Explodes on Highway Near Amanzimtoti Mall",
+  "angle": "Massive Tanker Fire Closes N2 Highway Near South African Mall",
   "event": true,
   "first": "2026-12-27T03:37:36+00:00",
   "first_seen": "2026-12-27T20:04:24+00:00",
   "fresh": true,
   "last_dev": "2026-12-27T03:37:36+00:00",
-  "last_seen": "2026-12-28T07:18:39+00:00",
+  "last_seen": "2026-12-28T07:48:30+00:00",
   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQmxiNUYxOU1SaU1GWk1fVEw5cmlxeVJBNVNSb2c3QVo0dnRrbFh0UUJLYUVJeXVOOXMtaHhDczNzMHNwdkkzdTU1bHBCUjVnRDRKSzhiUFdBZTQtd3BwTHItOFFZT2NDREw3bVA1OU1wMjVpcWZYbHp1dVRZXzgwUl93cm1xajFWMlpDVnJHbDJydm5kdkdCb0pOUmxUMjBNcnFZRjJyWjgwcUJ0N0NENQ?oc=5",
   "niche": "ROAD",
-  "one_line": "A tanker caught fire and exploded on the N2 highway near a mall in Amanzimtoti.",
+  "one_line": "A tanker exploded on the N2 highway near the Galleria Mall in Amanzimtoti, causing significant traffic disruption.",
   "outlets": [
    "IOL",
    "Joburg ETC",
@@ -2001,7 +1946,7 @@
   "topic": "Amanzimtoti tanker fire",
   "us": 1,
   "visual": 3,
-  "visual_what": "tanker fire video",
+  "visual_what": "tanker explosion video",
   "war": false
  },
  "amazon-warehouse-theft": {
@@ -2217,24 +2162,24 @@
   "ytc_at": "2026-12-27T08:21:40+00:00"
  },
  "american-dream-mall-shooting": {
-  "angle": "Shooting at American Dream Mall: 3 Suspects Still at Large",
+  "angle": "Panic at American Dream Mall: Gunfire Prompts Massive Police Response",
   "event": true,
   "first": "2026-12-27T02:38:51+00:00",
   "first_seen": "2026-12-27T17:08:44+00:00",
   "fresh": true,
   "last_dev": "2026-12-28T06:19:16+00:00",
-  "last_seen": "2026-12-28T06:48:51+00:00",
-  "link": "https://youtu.be/qvnLxHfUsew",
-  "next": "suspects arrested",
-  "next_date": "2026-12-30",
+  "last_seen": "2026-12-28T07:48:30+00:00",
+  "link": "https://youtu.be/Q9Ikfj9o2fo",
+  "next": "Suspect identification and motive",
+  "next_date": "2026-12-29",
   "niche": "CRIME",
-  "one_line": "Three suspects are on the run after a shooting occurred inside the American Dream Mall in New Jersey.",
+  "one_line": "Gunfire at the American Dream mall in New Jersey triggered a massive police response and evacuation.",
   "outlets": [],
   "pot": 94,
   "proven": true,
   "sent": null,
   "size": 9,
-  "title": "Search continues for 3 men after shooting inside American Dream Mall | NBC New York",
+  "title": "Gunfire at one of nation’s largest malls prompts massive police response",
   "topic": "American Dream Mall shooting",
   "us": 2,
   "visual": 3,
@@ -4617,7 +4562,7 @@
    "Hindustan Times",
    "Magzter"
   ],
-  "pot": 34,
+  "pot": 30,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -6880,7 +6825,7 @@
    "ThePrint",
    "Times Now"
   ],
-  "pot": 23,
+  "pot": 19,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -7821,7 +7766,7 @@
    "The News Mill",
    "The Sentinel - of this Land, for its People"
   ],
-  "pot": 16,
+  "pot": 12,
   "proven": false,
   "sent": null,
   "size": 4,
@@ -9003,7 +8948,7 @@
    "The Business Standard",
    "Times of Suriname"
   ],
-  "pot": 52,
+  "pot": 48,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -11152,44 +11097,6 @@
   "visual_what": "flooded coastal streets and waves",
   "war": false
  },
- "california-earthquake": {
-  "angle": "Magnitude 3.1 earthquake strikes near Ontario, California",
-  "event": true,
-  "first": "2026-12-22T09:41:43+00:00",
-  "first_seen": "2026-12-23T01:02:34+00:00",
-  "fresh": true,
-  "last_dev": "2026-12-22T09:41:43+00:00",
-  "last_seen": "2026-12-23T07:23:46+00:00",
-  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZHJpUjVRdXZReld2NDZWV1Bpd3czQzNLVHFyaDhpV1QwVTlvMjJBZjlPTnVWMXptOVpWdjNmR3preEFwOVh4ZUJlM2VKZ0pGQjlYT2t6OThxTUdiNXFoQXlBVmhwZEVhRG5UQk1ubmJVaFYtaVQzbXZMN1RiSzJoQk5ndjFPTUdXbXhGbXJLYTNzSXRSQjhWYXZCeGViTUFyS1BOclRCS3Q?oc=5",
-  "niche": "DISASTER",
-  "one_line": "A magnitude 3.1 earthquake shook the Southern California region near Ontario.",
-  "outlets": [
-   "Cincinnati Enquirer",
-   "Daily Bulletin",
-   "Los Angeles Daily News",
-   "Milwaukee Journal Sentinel",
-   "Montgomery Advertiser",
-   "Peradaban.id",
-   "Redlands Daily Facts",
-   "Sacramento Bee",
-   "The Columbus Dispatch",
-   "The Des Moines Register",
-   "The Oklahoman",
-   "The Tennessean",
-   "cwibc.co.id",
-   "www.pressenterprise.com"
-  ],
-  "pot": 9,
-  "proven": false,
-  "sent": null,
-  "size": 5,
-  "title": "Magnitude 3.1 earthquake hits Southern California",
-  "topic": "Southern California earthquake",
-  "us": 2,
-  "visual": 1,
-  "visual_what": "seismic map",
-  "war": false
- },
  "california-earthquake-activity": {
   "angle": "Multiple small earthquakes recorded across California",
   "event": true,
@@ -12976,7 +12883,7 @@
    "Wrestling Inc.",
    "Yahoo Sports"
   ],
-  "pot": 19,
+  "pot": 15,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -14200,19 +14107,20 @@
   "war": false
  },
  "china-yacht-cocaine-seizure": {
-  "angle": "Engine Trouble Leads to 230kg Cocaine Discovery on Yacht, Four Malaysians Held by China",
+  "angle": "230kg of Cocaine Found on Yacht: Four Malaysians Detained in China",
   "event": true,
-  "first": "2026-12-27T10:45:45+00:00",
+  "first": "2026-12-27T08:58:50+00:00",
   "first_seen": "2026-12-28T03:23:36+00:00",
   "fresh": true,
   "last_dev": "2026-12-27T10:45:45+00:00",
-  "last_seen": "2026-12-28T03:23:36+00:00",
+  "last_seen": "2026-12-28T07:48:30+00:00",
   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUzlDT295M3pmMXRJN1FjUFA0bGtKVGprM2NWV0dBSVpzR0pTTV9mU3ZwdWNuUTBFVFhYWVFEa1hLTTkxajItbDFOYU1pSktGZVRWWS1TcldUWks5My14ZHZLTUtwQXpFTzhrUS0yZ3loZVVPNV9MX3BtWGdoR01nZUYyYzVBbWlKN2dNQUpDNnZDU0xZRnNEWTNONjA2eUltM0g3RjZxOV9mWk9lX3lGQnFMZEFRM1RVV3NPT2Z3?oc=5",
-  "next": "Court arraignment",
+  "next": "Trial proceedings",
   "next_date": "2027-01-05",
-  "niche": "BOAT",
-  "one_line": "Chinese authorities detained four Malaysians after engine trouble on their yacht led to the discovery of 230 kilograms of suspected cocaine.",
+  "niche": "CRIME",
+  "one_line": "Chinese authorities detained four Malaysians after discovering 230kg of suspected cocaine on their yacht.",
   "outlets": [
+   "NST Online",
    "The Malaysian Reserve",
    "scoop.my"
   ],
@@ -14224,7 +14132,7 @@
   "topic": "China yacht cocaine seizure",
   "us": 0,
   "visual": 1,
-  "visual_what": "seized drugs and yacht photos",
+  "visual_what": "cocaine seizure photos",
   "war": false
  },
  "chinakuri-coal-mine-disaster": {
@@ -14511,7 +14419,7 @@
    "Down To Earth",
    "Telegraph India"
   ],
-  "pot": 37,
+  "pot": 33,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -14689,7 +14597,7 @@
   "niche": "MONEY",
   "one_line": "China's lab-grown diamond boom is shaking up the global gem industry.",
   "outlets": [],
-  "pot": 24,
+  "pot": 20,
   "proven": true,
   "sent": null,
   "size": 3,
@@ -15730,7 +15638,7 @@
    "bsinews.id",
    "cwibc.co.id"
   ],
-  "pot": 76,
+  "pot": 72,
   "proven": true,
   "sent": null,
   "size": 8,
@@ -17491,7 +17399,7 @@
    "Live and Let's Fly",
    "boardingarea.bsky.social"
   ],
-  "pot": 21,
+  "pot": 17,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -17520,7 +17428,7 @@
    "creaseandassist.bsky.social",
    "wardcarroll.bsky.social"
   ],
-  "pot": 9,
+  "pot": 5,
   "proven": false,
   "sent": null,
   "size": 3,
@@ -17609,7 +17517,7 @@
    "The Independent",
    "Yahoo News New Zealand"
   ],
-  "pot": 27,
+  "pot": 23,
   "proven": false,
   "sent": null,
   "size": 2,
@@ -18643,7 +18551,7 @@
    "Ratopati",
    "arthurgcarter1.bsky.social"
   ],
-  "pot": 28,
+  "pot": 24,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -20473,18 +20381,18 @@
   "ytc_at": "2026-12-24T15:27:59+00:00"
  },
  "delta-737-smoke-cockpit": {
-  "angle": "Delta Boeing 737 forced to return to LAX after smoke fills cockpit",
+  "angle": "Delta 737-900ER Forced to Return to LAX After Cockpit Smoke",
   "event": true,
   "first": "2026-12-27T19:55:09+00:00",
   "first_seen": "2026-12-28T03:53:07+00:00",
   "fresh": true,
   "last_dev": "2026-12-27T19:55:09+00:00",
-  "last_seen": "2026-12-28T06:19:16+00:00",
+  "last_seen": "2026-12-28T07:48:30+00:00",
   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOT3hWSWU5NU56X1hHY0FZakpfM2JPbzdteWdfMnZUbnVXY242dEdqRC1mWU54UHIwM0NtM1MyUkZvU3hKbS1jT1c4MXFnRUpLZm5sQlZfckFoMFF6NzIzWWJTVGZUZVZScS1WdW5sdVA4SE5qQWpVbzNGZTl0MFB2SVdSX0FyWDlCMDJxR3JTNkpKQU85d3lTNU90NEs2UmlpN1FYRHc1cw?oc=5",
-  "next": "NTSB report",
+  "next": "NTSB preliminary report",
   "next_date": "2027-01-28",
   "niche": "FLIGHT",
-  "one_line": "A Delta Boeing 737-900ER returned to Los Angeles shortly after takeoff due to smoke in the cockpit.",
+  "one_line": "A Delta Air Lines Boeing 737-900ER returned to Los Angeles shortly after takeoff due to smoke in the cockpit.",
   "outlets": [
    "AIRLIVE",
    "Simple Flying"
@@ -20494,10 +20402,10 @@
   "sent": null,
   "size": 5,
   "title": "Delta Air Lines Boeing 737-900ER Forced To Return To Los Angeles After Smoke Fills Cockpit",
-  "topic": "Delta 737 emergency landing",
+  "topic": "Delta flight emergency",
   "us": 2,
   "visual": 1,
-  "visual_what": "plane on tarmac",
+  "visual_what": "none",
   "war": false
  },
  "delta-a220-near-miss": {
@@ -21849,7 +21757,7 @@
    "NewsBreak: Local News & Alerts",
    "Saudi Gazette"
   ],
-  "pot": 54,
+  "pot": 50,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -22839,7 +22747,7 @@
    "The Irish News",
    "kimskashmir.com"
   ],
-  "pot": 31,
+  "pot": 27,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -22974,7 +22882,7 @@
    "Orange County Register",
    "Pottsville Republican Herald"
   ],
-  "pot": 14,
+  "pot": 10,
   "proven": false,
   "sent": null,
   "size": 3,
@@ -23495,18 +23403,18 @@
   "ytc_at": "2026-12-26T09:15:32+00:00"
  },
  "ecuador-boat-capsizing": {
-  "angle": "6 Dead, 3 Missing After Boat Capsizes Off Ecuador Coast",
+  "angle": "6 Dead After Boat Capsizes Off Ecuador Coast During El Niño Floods",
   "event": true,
   "first": "2026-12-27T07:45:01+00:00",
   "first_seen": "2026-12-27T19:06:04+00:00",
   "fresh": true,
   "last_dev": "2026-12-27T18:31:00+00:00",
-  "last_seen": "2026-12-28T07:18:39+00:00",
-  "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNY2NtOGFBTzdwU0MtdnFKRm1WRmVZM08ybUtCandGU1ZyWEU5Wmx1Q3ozMml2NFJTRXhLOEVkMXJlTFoxMmJ2M09SUGJySmtYdTZ2bFFmZnFDTVNBSVd6eXl0ZHVVY2duY2x1REdUb2NDZXM4RFRDRjNBckNQNmRoUzU4ZU9iVlBOZFFfSTAxVG1fYWdndVVadFpDNTVISjQwaW9kVFJnYm16M043Z2t0clBHS2pSZG5yREhDNmg5QXdraFNCUHNzOFJB?oc=5",
+  "last_seen": "2026-12-28T07:48:30+00:00",
+  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUVZXZzhqUElBNWo3Tk1RdDBDVWU3YVg3ejdFMzZqMldrREJOT2lUZDk2SWoxeTF3NzNnWEtrRFh0akFqeGtjejVnUUQzTjEzUmFzWEJ4SmNTdkdKaEdiSEZ4VWUwRUN3bzNxV1dmODY3bjQxZHlRMGhEUEwtUDV4YlNuTmctalFSNldqYlpnOEoyYUM4bDBtNW1waUp5TzgwQ0lmTUJydnhVWWNOQU5lN0xNdnZTaUJhdWc?oc=5",
   "next": "search update",
   "next_date": "2026-12-29",
   "niche": "BOAT",
-  "one_line": "At least 6 people died and 3 are missing after a boat capsized off the coast of Ecuador.",
+  "one_line": "At least 6 people died and 3 are missing after a boat capsized off the coast of Ecuador amid heavy rains.",
   "outlets": [
    "10TV",
    "24signal.bsky.social",
@@ -23545,11 +23453,11 @@
   "proven": false,
   "sent": null,
   "size": 7,
-  "title": "At least 6 killed as boat capsizes off Ecuador's coast as heavy rains linked to El Niño lash region",
-  "topic": "Ecuador boat sinking",
+  "title": "At least 6 killed as boat capsizes off Ecuador's coast amid floods linked to El Niño",
+  "topic": "Ecuador boat disaster",
   "us": 1,
   "visual": 2,
-  "visual_what": "rescue footage",
+  "visual_what": "rescue operation video",
   "war": false
  },
  "ecuador-boat-sinking": {
@@ -27144,7 +27052,7 @@
    "The Manila Times",
    "cwibc.co.id"
   ],
-  "pot": 49,
+  "pot": 45,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -27772,7 +27680,7 @@
    "RFI",
    "UA.NEWS"
   ],
-  "pot": 27,
+  "pot": 23,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -27800,7 +27708,7 @@
    "RFI",
    "UA.NEWS"
   ],
-  "pot": 20,
+  "pot": 16,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -28133,7 +28041,7 @@
    "KHOU",
    "www.mcgoo.com.au"
   ],
-  "pot": 50,
+  "pot": 46,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -28291,7 +28199,7 @@
    "https://novanews.co.za/",
    "thenational.co.za"
   ],
-  "pot": 9,
+  "pot": 5,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -28402,7 +28310,7 @@
    "GhanaWeb",
    "Yeni Safak English"
   ],
-  "pot": 13,
+  "pot": 9,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -28714,7 +28622,7 @@
   "first": "2026-12-24T11:23:32+00:00",
   "first_seen": "2026-12-24T22:47:31+00:00",
   "fresh": true,
-  "last_dev": "2026-12-24T21:08:23+00:00",
+  "last_dev": "2026-12-28T07:48:30+00:00",
   "last_seen": "2026-12-26T02:16:18+00:00",
   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQnk4MzhRZTJMdlZNSTFodTZVYk9KaERLbENxV2FYOFRtekFIMl85TWt2REpTSVJRdWdEbnNjN2ZiSl9abXpWdnEwTVRCQlFMWHBjVEIwa2hQZzQ5Zmw3M1RXQk0yNFJMcTRFSFk2MVJUb2c1VDl5Zmhoci1PT2RwaF9xeFlNNjNWbUtYZGxhY2plU08ySEg3UkIwQWN1VEhoRFVydg?oc=5",
   "next": "Damage assessment report",
@@ -30764,7 +30672,7 @@
    "PennLive.com",
    "Taste of Country"
   ],
-  "pot": 27,
+  "pot": 23,
   "proven": false,
   "sent": null,
   "size": 4,
@@ -32862,7 +32770,7 @@
    "Bloomberg.com",
    "PSU Watch"
   ],
-  "pot": 4,
+  "pot": 0,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -32921,7 +32829,7 @@
    "The Times of India",
    "ThePrint"
   ],
-  "pot": 47,
+  "pot": 43,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -35063,7 +34971,7 @@
    "The Daily Galaxy",
    "Yahoo News UK"
   ],
-  "pot": 48,
+  "pot": 44,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -35134,7 +35042,7 @@
    "Yahoo News Canada",
    "jay-ho.com"
   ],
-  "pot": 58,
+  "pot": 54,
   "proven": true,
   "sent": null,
   "size": 7,
@@ -37344,10 +37252,10 @@
   "first_seen": "2026-12-27T18:07:14+00:00",
   "fresh": true,
   "last_dev": "2026-12-27T06:25:11+00:00",
-  "last_seen": "2026-12-28T06:19:16+00:00",
-  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObjZrQktNMXBxOVZ4Z3IzZjljMk9DdXVOcVZNbF8zTXNlRTZUTUg3ZVl4a19vVU92UE8xSFVpOE1aanlIYUctNG54Wk9TWUFVZ2ZuNGlNVUd2WjU2Z2Y1UGZqTDN0VmRkaU5lUUUtSzJJVkltV2llaFp3Qzh1RG9yYy1pb1ZESURWY1VudG9UN0hlZlEyR1IwQ1Bia0xaVnk3dENUakkzc3FVcEJaR1lN?oc=5",
-  "niche": "ANIMALS",
-  "one_line": "A passenger train derailed in Hazaribag, Jharkhand, after colliding with a herd of elephants, killing one elephant.",
+  "last_seen": "2026-12-28T07:48:30+00:00",
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNckxqX3kxLWsyY3RWLWZtSU03TXZzeHdhWVFKYk5HLTRVSFVva0YzQkhMaUNrSjJ6a2RnbHFUVHNSWGRfQ3JCbzF2YktfU3B6LTU0SF9rTlRzUWdnSWhaYmJqa3VnNzFuVUM5TzI0OW5sMHdfeFFLVms2T1IyN2pzVHBFVGdDMHRqM2N4bl9RQnVLMlA5dmZWOTN2cDd6VEludHd2TFJ4X2tZdUsxSVRN?oc=5",
+  "niche": "RAIL",
+  "one_line": "A passenger train derailed in Jharkhand, India, after striking a herd of elephants, resulting in the death of an elephant.",
   "outlets": [
    "Daijiworld",
    "Deccan Herald",
@@ -37364,11 +37272,11 @@
   "proven": false,
   "sent": null,
   "size": 5,
-  "title": "Elephant killed as passenger train hits herd in eastern India",
-  "topic": "Jharkhand train elephant collision",
+  "title": "Train hits elephant in Jharkhand's Hazaribag, derails after collision",
+  "topic": "Train-elephant collision",
   "us": 0,
   "visual": 2,
-  "visual_what": "derailment aftermath",
+  "visual_what": "train wreckage",
   "war": false
  },
  "jindo-cargo-ship-collision-oil-spill": {
@@ -40425,7 +40333,7 @@
    "People Daily",
    "Uzalendo News"
   ],
-  "pot": 47,
+  "pot": 43,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -43983,12 +43891,12 @@
   "first_seen": "2026-12-28T01:56:13+00:00",
   "fresh": true,
   "last_dev": "2026-12-27T19:48:13+00:00",
-  "last_seen": "2026-12-28T06:48:51+00:00",
+  "last_seen": "2026-12-28T07:48:30+00:00",
   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcFZBajh6MnFlbUc1NjcydFlKRmJ2UzdOYlJjMVF4ZU1uckUyMFdoV3B4MjRsTWpiNmRFbGNwYlJyRG9qTVNWc29YenRJamh2Z1F0NzVjdGVBbVFRRkZuSlJrcTBkNVJIZjJkZ3FHbXdRZVc1UVZIM0JaTmtCeHBtMG45NHNMNDJZRTNwalMzVDUxNHhqTnEyczliaEZpOTBYcUphUEF4dE9PdXlJb1pfSGdvLW9MY1hYSzV3?oc=5",
   "next": "NTSB preliminary report",
   "next_date": "2027-01-27",
   "niche": "FLIGHT",
-  "one_line": "A small plane made an emergency landing on the sand near Belmont Pier in Long Beach with no reported injuries.",
+  "one_line": "A small plane made an emergency landing on the sand near Belmont Pier in Long Beach with no injuries reported.",
   "outlets": [
    "ABC7 Los Angeles",
    "CBS News",
@@ -44013,7 +43921,7 @@
   "sent": null,
   "size": 6,
   "title": "Small plane makes emergency landing near Long Beach pier; no injuries reported",
-  "topic": "Long Beach plane landing",
+  "topic": "Long Beach plane emergency landing",
   "us": 2,
   "visual": 3,
   "visual_what": "plane on beach",
@@ -46692,7 +46600,7 @@
    "MassLive",
    "Yahoo"
   ],
-  "pot": 54,
+  "pot": 50,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -46718,7 +46626,7 @@
    "MassLive",
    "Yahoo"
   ],
-  "pot": 54,
+  "pot": 50,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -47048,7 +46956,7 @@
    "WJCL",
    "WTOP News"
   ],
-  "pot": 25,
+  "pot": 21,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -47265,7 +47173,7 @@
    "WJCL",
    "WTOP News"
   ],
-  "pot": 31,
+  "pot": 27,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -49373,7 +49281,7 @@
    "jiji press",
    "صوت الإمارات"
   ],
-  "pot": 21,
+  "pot": 17,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -49847,7 +49755,7 @@
    "Wide Open Country",
    "Yahoo"
   ],
-  "pot": 49,
+  "pot": 45,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -50404,6 +50312,36 @@
    "n": 9
   },
   "ytc_at": "2026-12-24T11:34:04+00:00"
+ },
+ "migrant-boat-sinking-crete": {
+  "angle": "Migrant Boat Sinks Off Crete: 3 Dead, 45 Rescued",
+  "event": true,
+  "first": "2026-12-27T18:32:00+00:00",
+  "first_seen": "2026-12-28T07:48:30+00:00",
+  "fresh": true,
+  "last_dev": "2026-12-27T18:32:00+00:00",
+  "last_seen": "2026-12-28T07:48:30+00:00",
+  "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8yelJlR3V4b2ZEXzRJVlZFamRKdkhuM0NUOVRvUlpldkd2QUh2bGVqVGViMzM3NV9KZnVDak5JbFQ1Qm9uOGN6YzFPanVaZG5HXzdoQ3JhM1lqb0RzX21kM3NaMHFuUWR3WjJxVlpFSUhDeTl3X1V3?oc=5",
+  "niche": "BOAT",
+  "one_line": "A migrant boat sank off the coast of Crete, leaving 3 people dead and 45 rescued by the Greek coast guard.",
+  "outlets": [
+   "CNA",
+   "Greek City Times",
+   "LEADERSHIP Newspapers",
+   "UkrMedia News",
+   "blue News",
+   "سانا"
+  ],
+  "pot": 52,
+  "proven": false,
+  "sent": null,
+  "size": 6,
+  "title": "Migrant boat sinks off Crete, leaving three dead and 45 rescued",
+  "topic": "Migrant boat sinking off Crete",
+  "us": 1,
+  "visual": 2,
+  "visual_what": "rescue operation",
+  "war": false
  },
  "mini-cooper-recall": {
   "angle": "BMW recalls 106,000 MINI cars over software flaw",
@@ -53032,18 +52970,18 @@
   "war": false
  },
  "nepal-helicopter-crash": {
-  "angle": "4 Killed in Helicopter Crash on Nepal Mountain",
+  "angle": "Tragedy in Nepal: Helicopter Crash Kills All 4 Aboard",
   "event": true,
   "first": "2026-12-26T16:15:02+00:00",
   "first_seen": "2026-12-27T07:23:12+00:00",
   "fresh": true,
   "last_dev": "2026-12-27T14:12:59+00:00",
-  "last_seen": "2026-12-28T07:18:39+00:00",
+  "last_seen": "2026-12-28T07:48:30+00:00",
   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMGxZbW5NVXhzdVdoQjZqdXdMZE53cV8yVGlGcW9QdWhyb1FEY0hpODFsMEtSOWlpbjRJRG5TekFoQm5jVEZDWkxkajFvSm1udjIwRy1XOHg2ZU85N0N5UkwxRmdGLTlNZWxqQmpwTUEwd3M0QmZIV2lnM0k1RHMtYUEtMW9MeThmelE?oc=5",
-  "next": "investigation report",
+  "next": "Investigation report",
   "next_date": "2027-01-27",
   "niche": "FLIGHT",
-  "one_line": "A helicopter crash on a mountain in Nepal has killed all 4 people on board.",
+  "one_line": "A helicopter crash on a mountain in Nepal has resulted in the deaths of all 4 people on board.",
   "outlets": [
    "ABC News - Breaking News, Latest News and Videos",
    "ANI News",
@@ -53979,7 +53917,7 @@
    "CityNews Halifax",
    "NewsCord"
   ],
-  "pot": 8,
+  "pot": 4,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -56282,7 +56220,7 @@
    "Yahoo News Canada",
    "upi"
   ],
-  "pot": 78,
+  "pot": 74,
   "proven": true,
   "sent": null,
   "size": 8,
@@ -57021,7 +56959,7 @@
    "Wisdom 92.1",
    "조선일보"
   ],
-  "pot": 45,
+  "pot": 41,
   "proven": true,
   "sent": null,
   "size": 8,
@@ -57129,7 +57067,7 @@
    "upstract.com.web.brid.gy",
    "wktv.bsky.social"
   ],
-  "pot": 30,
+  "pot": 26,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -60210,7 +60148,7 @@
    "Newsweek",
    "Quartz"
   ],
-  "pot": 35,
+  "pot": 31,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -61621,7 +61559,7 @@
    "Noticias Ambientales",
    "Social News XYZ"
   ],
-  "pot": 54,
+  "pot": 50,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -61953,7 +61891,7 @@
    "Yahoo",
    "inkl"
   ],
-  "pot": 74,
+  "pot": 70,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -63345,7 +63283,7 @@
    "Social News XYZ",
    "The Mirror"
   ],
-  "pot": 19,
+  "pot": 15,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -63821,7 +63759,7 @@
    "Українські Національні Новини (УНН)",
    "سانا"
   ],
-  "pot": 66,
+  "pot": 62,
   "proven": false,
   "sent": "2026-12-23T07:53:02+00:00",
   "size": 8,
@@ -63900,7 +63838,7 @@
    "NewsBreak: Local News & Alerts",
    "dukagjini.com"
   ],
-  "pot": 23,
+  "pot": 19,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -65100,34 +65038,6 @@
    "x": 48
   }
  },
- "philippine-lotto-win": {
-  "angle": "Lone bettor wins P788.5-million Ultra Lotto jackpot",
-  "event": false,
-  "first": "2026-12-22T13:42:22+00:00",
-  "first_seen": "2026-12-23T07:23:46+00:00",
-  "fresh": true,
-  "last_dev": "2026-12-22T13:42:22+00:00",
-  "last_seen": "2026-12-23T07:23:46+00:00",
-  "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOZmMxOEpZMHZSYVFzVnl3NFVJWndaLXc4VVZGTnQ0QXlhd2p0TzcxYkwydHpSLThibTljNTFIbFY4TmJTSXhYY25RTFFEbmU4eHctWVdVU3VnM2g4QmlUZXoxVVlfT2M4VWduN2xWa0EwOFZPb3J1aTFZYlg5VUVjNE5VSEt1OTVtUkk4MzBYa3U0TWxqR3ZwdVpFYmtWYmlrM3ZGbUZlTHZjLUZGSVVyX0tveFhPOVhfal9ZQVVTT2REME9vTC1oOUxoS0J6VTJoZXVxakVaMVRiRXo3?oc=5",
-  "niche": "MONEY",
-  "one_line": "A single bettor won the P788.5-million Ultra Lotto 6/58 jackpot in the Philippines.",
-  "outlets": [
-   "Cebu Daily News",
-   "Facebook",
-   "GMA Network",
-   "Manila Bulletin",
-   "Philippine News Agency"
-  ],
-  "pot": 0,
-  "proven": false,
-  "sent": null,
-  "size": 0,
-  "title": "MAGPAPASKONG MILYONARYO! 🤑🎄\n\nA lone bettor wins the P788.5-million jackpot in the Ultra Lotto 6/58 drawn on Tuesday. \n\nThe winning combination is 15-43-06-12-36-18.",
-  "topic": "Philippine Ultra Lotto jackpot",
-  "us": 0,
-  "visual": 0,
-  "war": false
- },
  "philippines-boat-rescue": {
   "angle": "Retired US police officer helps rescue passenger from sinking boat in Philippines",
   "event": true,
@@ -65575,7 +65485,7 @@
    "TD World",
    "WHYY"
   ],
-  "pot": 11,
+  "pot": 7,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -65936,7 +65846,7 @@
    "97.3 The Dawg",
    "NewsBreak: Local News & Alerts"
   ],
-  "pot": 15,
+  "pot": 11,
   "proven": false,
   "sent": null,
   "size": 4,
@@ -66408,7 +66318,7 @@
    "bsinews.id",
    "seenit.co.uk"
   ],
-  "pot": 7,
+  "pot": 3,
   "proven": false,
   "sent": null,
   "size": 2,
@@ -66435,7 +66345,7 @@
    "bsinews.id",
    "seenit.co.uk"
   ],
-  "pot": 7,
+  "pot": 3,
   "proven": false,
   "sent": null,
   "size": 2,
@@ -67345,7 +67255,7 @@
    "theage.nzcow.com",
    "xpodtech.com"
   ],
-  "pot": 19,
+  "pot": 15,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -68474,7 +68384,7 @@
    "The Sun",
    "Ukranews"
   ],
-  "pot": 15,
+  "pot": 11,
   "proven": false,
   "sent": null,
   "size": 2,
@@ -68929,7 +68839,7 @@
    "Pluang",
    "The Globe and Mail"
   ],
-  "pot": 21,
+  "pot": 17,
   "proven": false,
   "sent": null,
   "size": 3,
@@ -69015,7 +68925,7 @@
    "Pluang",
    "The Globe and Mail"
   ],
-  "pot": 15,
+  "pot": 11,
   "proven": false,
   "sent": null,
   "size": 2,
@@ -69042,7 +68952,7 @@
    "Pluang",
    "The Globe and Mail"
   ],
-  "pot": 31,
+  "pot": 27,
   "proven": false,
   "sent": null,
   "size": 4,
@@ -70562,16 +70472,18 @@
   "war": true
  },
  "saudi-arabia-tanker-fire": {
-  "angle": "Oil Tanker Hit by Projectile Near Saudi Arabia",
+  "angle": "Oil Tanker Catches Fire After Projectile Strike Near Saudi Arabia",
   "event": true,
   "first": "2026-12-27T08:31:41+00:00",
   "first_seen": "2026-12-27T20:33:41+00:00",
   "fresh": true,
   "last_dev": "2026-12-27T08:31:41+00:00",
-  "last_seen": "2026-12-27T20:33:41+00:00",
+  "last_seen": "2026-12-28T07:48:30+00:00",
   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1CczNESm1iU015SE93eUFVSjh6WUpDRUFhbm9SOTNGam1Ral9vZDMzbFFUWlQwVmhLRXYxS0NLTkJNNFIzT2V1NVJPLTZaZGlFYXczRQ?oc=5",
+  "next": "Attribution of strike",
+  "next_date": "2026-12-30",
   "niche": "BOAT",
-  "one_line": "An oil tanker caught fire near Jubail, Saudi Arabia, after being struck by an unknown projectile.",
+  "one_line": "An oil tanker caught fire near Jubail, Saudi Arabia, following an unknown projectile strike.",
   "outlets": [
    "Anadolu Ajansı",
    "AzerNews",
@@ -70580,15 +70492,15 @@
    "UA.NEWS",
    "خبرگزاری اطلس"
   ],
-  "pot": 52,
+  "pot": 58,
   "proven": false,
   "sent": null,
-  "size": 6,
+  "size": 7,
   "title": "Tanker catches fire after projectile strike near Saudi Arabia",
   "topic": "Saudi Arabia tanker fire",
   "us": 1,
   "visual": 2,
-  "visual_what": "tanker fire",
+  "visual_what": "burning tanker",
   "war": true
  },
  "saudi-arabia-tanker-projectile-strike": {
@@ -76914,12 +76826,12 @@
   "first_seen": "2026-12-26T13:09:35+00:00",
   "fresh": true,
   "last_dev": "2026-12-26T12:44:52+00:00",
-  "last_seen": "2026-12-28T07:18:39+00:00",
+  "last_seen": "2026-12-28T07:48:30+00:00",
   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdGhLZDdfSi1GeWM5RGJqZ0FuLTkwXzYxck1pZVFiRTE0OVVDNEVaX0JoazZLb1N4angxbXFVaUJPUEdlamQxT3Z3UjZvSFptc1NBNjhONngxZ2lMcVRvUml4ZC1LX29VM1VQdGFYNC0taTNfNEI5RVRUakdHVlhPRNIBhgFBVV95cUxNeHM3TVNNanZKYVdmWHFUR2VfR3BVejJLRHl0cEcwR19FLWtnM0VTX2xaSUVMM3pzSnFGbWNvQzNHeUNTUUhkTUx6MHh3UWdxd253ZDRKLWR4bTdic2ZPQ2N2eE8yTVpPR3RLMk85VTdMQXZsYUZkUDFpVW5yRUFlVl9fQ3JtZw?oc=5",
-  "next": "official investigation report",
-  "next_date": "2027-01-28",
+  "next": "Official investigation results",
+  "next_date": "2027-01-27",
   "niche": "FLIGHT",
-  "one_line": "A military helicopter crash in South Sudan has resulted in 15 deaths.",
+  "one_line": "A military helicopter crash in South Sudan has resulted in the deaths of 15 security personnel.",
   "outlets": [
    "1News.az",
    "ASHARQ AL-AWSAT English",
@@ -79293,7 +79205,7 @@
    "wktv.bsky.social",
    "wtvcfox"
   ],
-  "pot": 30,
+  "pot": 26,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -85442,7 +85354,7 @@
    "People Daily",
    "Uzalendo News"
   ],
-  "pot": 41,
+  "pot": 37,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -85469,7 +85381,7 @@
    "People Daily",
    "Uzalendo News"
   ],
-  "pot": 41,
+  "pot": 37,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -85858,7 +85770,7 @@
    "朝日新聞",
    "联合早报"
   ],
-  "pot": 25,
+  "pot": 21,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -88466,7 +88378,7 @@
    "NDTV Profit",
    "NewsBreak: Local News & Alerts"
   ],
-  "pot": 40,
+  "pot": 36,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -90761,6 +90673,47 @@
   "visual": 0,
   "war": false
  },
+ "us-cuba-military-strike": {
+  "angle": "US Launches Military Strikes on Cuba: What We Know",
+  "event": true,
+  "first": "2026-12-28T07:20:00+00:00",
+  "first_seen": "2026-12-28T07:48:30+00:00",
+  "fresh": true,
+  "last_dev": "2026-12-28T07:20:00+00:00",
+  "last_seen": "2026-12-28T07:48:30+00:00",
+  "link": "https://www.cnn.com/2026/12/28/politics/us-strike-cuba-trump-hnk",
+  "next": "Official Pentagon briefing",
+  "next_date": "2026-12-29",
+  "niche": "MILITARY",
+  "one_line": "The US has launched military strikes against Cuba following weeks of escalating tensions.",
+  "outlets": [
+   "CBS News",
+   "CNN",
+   "Reuters"
+  ],
+  "pot": 94,
+  "proven": true,
+  "sent": null,
+  "size": 10,
+  "title": "US launches strike on Cuba, Trump says",
+  "topic": "US military strike on Cuba",
+  "trend": "us attacks cuba",
+  "trend_traffic": 20000,
+  "us": 2,
+  "visual": 2,
+  "visual_what": "military ships, jets",
+  "war": true,
+  "yt_best": {
+   "channel": "NBC News",
+   "comp": false,
+   "hours": 7.2,
+   "title": "Lawmakers warn Trump against military action in Cuba as U.S. flexes muscle",
+   "vid": "RhTYT2LDNls",
+   "views": 235021,
+   "vph": 32710,
+   "x": 27
+  }
+ },
  "us-cuba-military-tensions": {
   "angle": "U.S. Warship Spotted Near Cuba as Military Action Considered",
   "event": true,
@@ -91483,7 +91436,7 @@
    "WJCL",
    "WTOP News"
   ],
-  "pot": 19,
+  "pot": 15,
   "proven": false,
   "sent": null,
   "size": 4,
@@ -91637,7 +91590,7 @@
    "NewsNation",
    "Newsweek"
   ],
-  "pot": 60,
+  "pot": 56,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -93134,7 +93087,7 @@
    "Simple Flying",
    "airlive"
   ],
-  "pot": 32,
+  "pot": 28,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -93163,7 +93116,7 @@
    "Simple Flying",
    "airlive"
   ],
-  "pot": 32,
+  "pot": 28,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -93195,7 +93148,7 @@
    "Stuff",
    "airlive"
   ],
-  "pot": 32,
+  "pot": 28,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -93224,7 +93177,7 @@
    "Simple Flying",
    "airlive"
   ],
-  "pot": 32,
+  "pot": 28,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -93327,7 +93280,7 @@
    "MoparInsiders",
    "Motor1.com"
   ],
-  "pot": 35,
+  "pot": 31,
   "proven": false,
   "sent": null,
   "size": 4,
@@ -94943,7 +94896,7 @@
   "niche": "ANIMALS",
   "one_line": "Scientists warn Southern California beachgoers about the presence of a venomous yellow-bellied sea snake.",
   "outlets": [],
-  "pot": 41,
+  "pot": 37,
   "proven": true,
   "sent": null,
   "size": 6,

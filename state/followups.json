@@ -3208,7 +3208,7 @@
  "car-slams-into-missouri-home": {
   "added": "2026-12-20T05:08:48+00:00",
   "first": "2026-12-19T19:26:48+00:00",
-  "last_check": "2026-12-25T07:33:58+00:00",
+  "last_check": "2026-12-28T07:48:30+00:00",
   "link": "https://youtu.be/iZgHuHfx-2U",
   "next": "Police report",
   "next_date": "2026-12-22",
@@ -4260,7 +4260,7 @@
  "christmas-week-winter-storm-cross-country": {
   "added": "2026-12-21T10:37:21+00:00",
   "first": "2026-12-21T10:20:00+00:00",
-  "last_check": "2026-12-26T17:03:51+00:00",
+  "last_check": "2026-12-28T07:48:30+00:00",
   "link": "https://www.cnn.com/2026/12/20/weather/a-storm-sweeping-the-country-could-disrupt-christmas-travel-climate",
   "next": "storm landfall and travel disruptions",
   "next_date": "2026-12-23",
@@ -7524,14 +7524,24 @@
    "georgia-flooding-state-of-emergency"
   ],
   "first": "2026-12-24T20:15:00+00:00",
-  "last_check": "2026-12-26T18:02:30+00:00",
+  "last_check": "2026-12-28T07:48:30+00:00",
   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQnk4MzhRZTJMdlZNSTFodTZVYk9KaERLbENxV2FYOFRtekFIMl85TWt2REpTSVJRdWdEbnNjN2ZiSl9abXpWdnEwTVRCQlFMWHBjVEIwa2hQZzQ5Zmw3M1RXQk0yNFJMcTRFSFk2MVJUb2c1VDl5Zmhoci1PT2RwaF9xeFlNNjNWbUtYZGxhY2plU08ySEg3UkIwQWN1VEhoRFVydg?oc=5",
-  "next": "Damage assessment report",
-  "next_date": "2026-12-28",
+  "next": "Damage assessment reports and federal aid declarations",
+  "next_date": "2026-12-30",
   "niche": "WEATHER",
   "one_line": "Georgia Governor Brian Kemp has declared a state of emergency following severe flooding across southern counties.",
   "topic": "Georgia flooding emergency",
-  "waves": []
+  "waves": [
+   {
+    "at": "2026-12-28T07:48:30+00:00",
+    "headline": "LIVE UPDATES: Satilla River flooding prompts evacuations, emergency declarations",
+    "kind": "toll",
+    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZmdCR3JNTXdaamFsU2ZMTHlia3NHTGJhaUtYT3hWU3R6RHpGTFlqc2FqcF84YXFfMEhjMVJlMFN5RGppaWEwNHFLUjV2c1A4eFhRcmYxOGNHM1UzX2cyTjlDdG5BUFlqSDVmWHdCaG9vWU5tNmNhWkUxOU4ybmxRLTNqdFU4SHBYMHZKVmdnV0g0cWFoOGRhaWxaUXN3WXdHVHBsdnJucnhERHpUZ3pnaW9weUZfT0pVQ0NGWnR2QTNxcElPVlpDZ1J2TVZOclZiNFJGSHZOMllPdXRpbGFfc9IB9AFBVV95cUxPb3loNnI1bGxwYUJrQXFWUlBhdDhxMUtRTWRId3lpV3htUzlFMWlnRHA1OXNPVHVRbWFCQ29xTHU0WmJ2T1hlTTVoeE9Nb2RQdGlLS0hNUHptUjVteGJvaW84M3BFd1Fpdnc5YVgxRTBnWGRfZ2hscThEYkJzTjd1MmlRd2k5N1N1V1NQSHQtS2NHcVBuWWliYVE1RUNJNmNhUGRoRlFUV3E1VVlDRENBbmNEOHhFMmxSeDFMVHg2NU1zMUlZdlMxTlZvZzRlQUZHbDByemVfSUYzczUxRV9jTm96dThyeHdyQUg2TXpuVXczcGtR?oc=5",
+    "outlets": 3,
+    "size": 3,
+    "what": "Authorities have identified the victim who died in the South Georgia flooding as a man who was driving to work."
+   }
+  ]
  },
  "georgia-flooding-evacuations-11-inches": {
   "added": "2026-12-25T19:26:21+00:00",
@@ -7640,7 +7650,7 @@
  "global-outage-warnings-dec-2026": {
   "added": "2026-12-26T18:02:30+00:00",
   "first": "2026-12-26T06:02:30+00:00",
-  "last_check": "2026-12-26T18:02:30+00:00",
+  "last_check": "2026-12-28T07:48:30+00:00",
   "link": "https://youtu.be/aLFLyYYWuA0",
   "niche": "TECH",
   "one_line": "Multiple countries have urged citizens to prepare for major infrastructure and power outages amid rising global concerns.",
@@ -9921,7 +9931,7 @@
  "lampedusa-migrant-boat-shipwreck": {
   "added": "2026-12-18T14:04:38+00:00",
   "first": "2026-12-18T08:46:00+00:00",
-  "last_check": "2026-12-25T07:33:58+00:00",
+  "last_check": "2026-12-28T07:48:30+00:00",
   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE80Z2VCZXNpYXhTdVM4WnllODRFQlljOXNWNGR3bzhwSFJzTHhuSEZEZTNfX3RjdGRUX3hla25waDFFc2t5TGhhSW8xV3pER01DTHR6ZG9FaWRzY21HYmota1h0RjhWZzg1UjhhWlZJQlVQRk0xbjcyR2pKVQ?oc=5",
   "next": "investigation findings",
   "next_date": "2027-01-05",
@@ -12734,10 +12744,10 @@
   "first": "2026-12-27T05:41:00+00:00",
   "last_check": "2026-12-27T12:44:54+00:00",
   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMGxZbW5NVXhzdVdoQjZqdXdMZE53cV8yVGlGcW9QdWhyb1FEY0hpODFsMEtSOWlpbjRJRG5TekFoQm5jVEZDWkxkajFvSm1udjIwRy1XOHg2ZU85N0N5UkwxRmdGLTlNZWxqQmpwTUEwd3M0QmZIV2lnM0k1RHMtYUEtMW9MeThmelE?oc=5",
-  "next": "investigation report",
+  "next": "Investigation report",
   "next_date": "2027-01-27",
   "niche": "FLIGHT",
-  "one_line": "A helicopter crash on a mountain in Nepal has killed all 4 people on board.",
+  "one_line": "A helicopter crash on a mountain in Nepal has resulted in the deaths of all 4 people on board.",
   "topic": "Nepal helicopter crash",
   "waves": [
    {
@@ -16356,7 +16366,7 @@
  "seatac-snowstorm-tarmac-stranded-passengers": {
   "added": "2026-12-21T10:37:21+00:00",
   "first": "2026-12-21T05:02:29+00:00",
-  "last_check": "2026-12-26T17:32:45+00:00",
+  "last_check": "2026-12-28T07:48:30+00:00",
   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUDFpVGNna192d2U3WUZCU1BaT1BGdVNlWU5ld2RWY0ZrWTh5SGtFd3RlX3ZPWEN3Wk5rYS1ndXN4RUFQa0FibnhvcEZ5aEhvQ3o1SEN3S1hjTi1xT0lrcS1Xd1N3bFRYY0x1bEJ2ckFOTm1zMXBIRWctTlFiVFhLV1RkWTdqYnA2N0FEdEdiRGNaZVZCdHNfdlJxU1luLTVqSUtFXzBnd2MyYnRFZ25FSE9ZUHY1Y1dmb0V1Ug?oc=5",
   "next": "Potential FAA or airline investigation into tarmac delay rules",
   "next_date": "2026-12-30",
@@ -18181,7 +18191,7 @@
  "southeast-texas-tornado": {
   "added": "2026-12-23T09:50:02+00:00",
   "first": "2026-12-23T01:01:44+00:00",
-  "last_check": "2026-12-26T16:34:27+00:00",
+  "last_check": "2026-12-28T07:48:30+00:00",
   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOTnp3SjJ4M0FuZzdaQlJBNldSR1IybzdTTDNBbHFUQU5rWmhLb3c4bW4tX2ctWTN2UmhqSV9iZklfWXZ4MzJwZzNPVXVIOUNrcjZXUU1FelA5X05OMUh5b1VDMXR4WG4xS05mWkFUUmJJUzJPUjh0bFc0M294ZG5iNFA2TUpzSnAwYjhZdkVOQl9TRk1BQXVJekMyeTcybmFMWjJ6QmVkaTI2SUtlVWY5VVdBckR1cUMtQkZSMHY2YjdiZkQtT1QtTVRCMkNoaDBGcTQ1SkVWcXJ1QUlpM1RDc2tjZ0ZDWHFkQTY0bGE4LXRtY0hSekJ0TUd6SklJMWc?oc=5",
   "next": "Final damage assessment and recovery updates",
   "next_date": "2026-12-28",
@@ -19233,7 +19243,7 @@
  "texas-severe-weather": {
   "added": "2026-12-23T10:48:51+00:00",
   "first": "2026-12-23T03:45:09+00:00",
-  "last_check": "2026-12-26T16:34:27+00:00",
+  "last_check": "2026-12-28T07:48:30+00:00",
   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZUhnZnk0V1BiN1hpSGk5blZkdEswcjRpRXlzdVNPMTVPUHNXR28zOExNREpUcU9iRzdHR1lCekMtQlpDMnV2R1VoTW1jWmVESlhfSjZxRjdVeEZ3NmFOLV94SmQtYUF3Mm1KZi1udDY4QnBiMHZJZjEzcVhOTWRhX08zbTJfeERWTW5wcHZhXzVaZ0lzdzBDSFVXLU8tcTJCTXkyWg?oc=5",
   "niche": "WEATHER",
   "one_line": "Severe weather and tornadoes in Texas have resulted in at least 1 death and disrupted holiday travel.",
@@ -19571,7 +19581,7 @@
  "united-airlines-las-vegas-aborted-landing": {
   "added": "2026-12-23T11:47:11+00:00",
   "first": "2026-12-23T04:45:14+00:00",
-  "last_check": "2026-12-26T17:32:45+00:00",
+  "last_check": "2026-12-28T07:48:30+00:00",
   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTTNhUWx0Q1pKOWtrdnRKOXJ3WHduYUxHMFl1T0hkM1lGSHNoaWpFcE4ycE9GYkZxTmRsSF91enRZS0pBZE1lN0FIbjFFNTBUNHZzdE9weHR5Z1RFRWhtdGIxS0ttSXlnUEFaLUFxV3VHb0FFWGNFNERuNC1EaGdEeXlEdmEzT3ZkYm1DRlhKQ1I4OUxNNmZqaG1xcXlfeDI2TEtjdWU4djdDZXN3anRVemxHSUI4aEY2MXRmOW1XLUNCc0E?oc=5",
   "next": "NTSB preliminary report",
   "next_date": "2027-01-22",
@@ -21000,7 +21010,7 @@
  "washington-winter-storm-power-outage": {
   "added": "2026-12-23T10:48:51+00:00",
   "first": "2026-12-23T00:46:32+00:00",
-  "last_check": "2026-12-26T16:34:27+00:00",
+  "last_check": "2026-12-28T07:48:30+00:00",
   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVjBwNjdXN0hXSk9idzBaMmUteG8zYktoRS1YSEhUNEdldVpEY21uT0dETm9qU29obEZuVG5fNW9scTdUQjBaZjc5VHdReXJnS1puVkdNVG9WVXFRWmtNSWtoY1ZrWWVycm1ZNTVjXzdmS3UtQktBcER4U0lUbF9jMnRlcHJKM05aUEJhcVpSNmM1c0pmQzFPanNyYVk0X2FmdXNlQW1ZbXZ4NnlnVlhCRExJS2tjaTh3aXFOSGR2VUhoV0XSAdcBQVVfeXFMUHBhV2F0dXl0THlzNWtEZzNoQVhRYk5DU3pnMTdzZzVWenFTRUdDWHFNQndpR0s1QnptUm5VZ0NxZ2Q2X0RwUHNRWk9QclF4MEJuTEwxZ201UXI1VkdlSFNUZDJ3M3hERlFmZW9idWZBcTZETFJQSE5XQzdpQXBIX3NEbjRNdGpqb1p6YTFoVVJFRGUwZXFlcWtpZmRFM3BnSm9iSWVISnZfQlg4TWl1YmxobEY5T0t6X2lERFlDTmUwWUliNWltaHAySndXQzZzMW1neDhrdms?oc=5",
   "next": "power restoration updates",
   "next_date": "2026-12-24",

@@ -1,5 +1,5 @@
 {
- "ai_calls": 100,
+ "ai_calls": 104,
  "alerts": [],
  "blocked": [
   {
@@ -221,6 +221,11 @@
    "conf": 100,
    "reason": "Active military strikes on infrastructure in a conflict zone",
    "title": "Russia hits bridge, power substations in Ukraine"
+  },
+  {
+   "conf": 90,
+   "reason": "The story concerns diplomatic talks regarding geopolitical tensions between the US and Iran, which are central to maritime security and conflict in the region.",
+   "title": "US proposed direct talks with Tehran earlier this month – Reuters"
   }
  ],
  "items": [
@@ -1056,6 +1061,20 @@
    "story": "local-fire-accident",
    "title": "Outdoor fire reported near Imperial Hwy NB I-710 on-ramp, Hawthorne CA",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "jindo-tanker-collision",
+   "title": "\"Fear Sales Will Dry Up Like After the Sewol Ferry Disaster\"... Jindo Oil Spill Leaves Fishers Facing a Double Blow",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "pune-tanker-collision",
+   "title": "N2 Tanker Explosion: Five Diesel Compartments Saved As All Lanes Reopen Near Galleria Mall | SA Trucker",
+   "us": false
   }
  ],
  "morning_sent": true,
