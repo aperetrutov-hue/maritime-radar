@@ -1,5 +1,5 @@
 {
- "ai_calls": 39,
+ "ai_calls": 40,
  "alerts": [],
  "blocked": [
   {
@@ -141,6 +141,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Two Russia-Linked Shadow Fleet Tankers Spotted Loitering Near Subsea Cable"
+  },
+  {
+   "conf": 85,
+   "reason": "Military aircraft positioning is a direct indicator of potential armed conflict or naval blockade operations.",
+   "title": "Wave of US military aircraft positioning near Cuba: AFP analysis"
   }
  ],
  "items": [
@@ -465,6 +470,34 @@
    "story": "shipyard-infrastructure-launch",
    "title": "Fatal fall halts work at South Korean shipyard",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "pune-tanker-collision",
+   "title": "More than 49 hours, a leaking tanker and no Christmas at home: inside massive highway operation",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "shipyard-infrastructure-launch",
+   "title": "Hanwha Ocean eyes production restart after Christmas Day fatality",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 95,
+   "story": "coral-princess-overboard",
+   "title": "Woman Reportedly Rescued After Coral Princess Overboard Incident",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "richland-county-shooting",
+   "title": "John Dorsch Arrested After Christmas Day Stabbing, Hours-Long SWAT Standoff",
+   "us": true
   }
  ],
  "morning_sent": false,
