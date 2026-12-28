@@ -1,4 +1,4 @@
-# News board — Tue 29 Dec 00:56 Vilnius
+# News board — Tue 29 Dec 01:25 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -8,7 +8,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 39 outlets · first report 35 h ago · [news](https://news.google.com/rss/articles/CBMie0FVX3lxTE5LY2tLb3BMNG5YOWNNYnhXd3pXN29DaTJrYmE5emtfcTZ3RlVIeXJQTkZ3b2F0N093eUdPTWxiMzdmaWtqRWZGQWZmTm1seTJucUt3aUE0blo5cUhCbGloWTFwdTZCSy1hOVpGR0hEZ0lWbmZ1cDlHd2dUTdIBgAFBVV95cUxPMDh0OXV2bDRycUpuOElsaXNhR1dwVlVTTUZrT2dwVDh0V3NHWGdRemNiSG8yRlJtMVRTRWYyY1VYY1JrbkNoY2lKeWV5cVQya0JHYkZzZGszMGotRlZNSDBhVmVTTG94dVNkMGI2THZXaktFRDVkNVlpX25XeTg5Zg?oc=5)
 - **49** 🇺🇸 **Zac Brown and Kendra Scott split** — Zac Brown and Kendra Scott have split up just months after their wedding ceremony.
   - Angle: Zac Brown and Kendra Scott split after months of marriage · Show: celebrity couple photos
-  - 3 outlets · first report 3 h ago · [news](https://www.tmz.com/2026/12/28/zac-brown-and-kendra-scott-split/)
+  - 3 outlets · first report 4 h ago · [news](https://www.tmz.com/2026/12/28/zac-brown-and-kendra-scott-split/)
 - **43** 🇺🇸 **Death of Eve Brenner** — Veteran actress Eve Brenner, known for her roles in Star Trek and The Great Mouse Detective, has died at age 101.
   - Angle: Veteran actress Eve Brenner dies at 101 · Show: photos of actress
   - 8 outlets · first report 4 h ago · [news](https://news.google.com/rss/articles/CBMiswFBVV95cUxQNWhwWF9mZ05KVUppRTR0VF9VaG1XTF9kb2w1dXM1VW9mSTlzN19OVGZWQXNLYXU1YzY4ZXpWQXFYc052RFBnZEdFVF9GSmdDTGJSZm80VmpqV0dIdmtaYTlTUjFJd09EZFZpaVNsWUo3b1lRNnFDS1Fzai04NDJ0UnlFVS05dDladXB1MzQtS3Y0VlJXYi1UMmlFQU5ZSTh4QWdCYm1naWhfR1phc0tUb0FJUQ?oc=5)
@@ -17,4 +17,4 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 8 outlets · first report 45 h ago · [news](https://news.google.com/rss/articles/CBMijAFBVV95cUxOcEwycHA0alpwSGRYYm5mRDh3TDRRN1ZrYk1NNlBVamdrZUx2TmI4RWZDYkxRYUN0cks5OGdOWmtST0EtOXloRm1ReHZiU2dvdzdiRDF2bU52TUMyZDEwNUFrLXphUnlPU0dZelZkZVc4b1pJbVdjR2dFVmJ0dGJMUUdRWXdHVXZkeVM3cA?oc=5)
 - **40** **Death of Ana Gabriela** — Al-Qadsiah has confirmed the death of Ana Gabriela, the wife of footballer Julián Quiñones.
   - Angle: Julián Quiñones’ wife Ana Gabriela passes away · Show: photos
-  - 3 outlets · first report 56 min ago · [news](https://www.soyfutbol.com/en/news/julian-quinones-agent-and-al-qadsiah-confirm-heartbreaking-passing-of-his-wife-ana-gabriela-20261228-0061.html)
+  - 3 outlets · first report 1 h ago · [news](https://www.soyfutbol.com/en/news/julian-quinones-agent-and-al-qadsiah-confirm-heartbreaking-passing-of-his-wife-ana-gabriela-20261228-0061.html)

@@ -7791,5 +7791,52 @@
    "thousand"
   ],
   "what": "Thousands were evacuated from the American Dream mall in New Jersey following an active police situation."
+ },
+ {
+  "alts": [],
+  "at": "2026-12-28T23:25:42+00:00",
+  "id": [
+   "kashmir",
+   "machil"
+  ],
+  "key": "kashmir-avalanche-soldiers",
+  "kind": "event",
+  "niche": "DISASTER",
+  "src": "first",
+  "tid": [
+   "kashmir"
+  ],
+  "tk": [
+   "18",
+   "avalanche",
+   "sector",
+   "soldier"
+  ],
+  "what": "An avalanche in the Machil sector of Kashmir has killed 18 soldiers."
+ },
+ {
+  "alts": [],
+  "at": "2026-12-28T23:25:42+00:00",
+  "id": [
+   "german",
+   "germany"
+  ],
+  "key": "germany-building-collapse",
+  "kind": "event",
+  "niche": "ENG",
+  "src": "first",
+  "tid": [
+   "german"
+  ],
+  "tk": [
+   "apartment",
+   "building",
+   "collapsed",
+   "least",
+   "missing",
+   "several",
+   "western"
+  ],
+  "what": "At least two people are dead and several missing after an apartment building collapsed in western Germany."
  }
 ]

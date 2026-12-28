@@ -1,5 +1,5 @@
 {
- "ai_calls": 12,
+ "ai_calls": 16,
  "alerts": [],
  "blocked": [
   {
@@ -151,6 +151,9 @@
   }
  ],
  "morning_sent": false,
- "world_sent": [],
+ "world_sent": [
+  "kashmir-avalanche-soldiers",
+  "germany-building-collapse"
+ ],
  "yt_searches": 0
 }
