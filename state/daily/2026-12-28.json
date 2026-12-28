@@ -1,5 +1,5 @@
 {
- "ai_calls": 172,
+ "ai_calls": 183,
  "alerts": [],
  "blocked": [
   {
@@ -496,6 +496,11 @@
    "conf": 90,
    "reason": "Military strikes on Cuba involving maritime commerce threats",
    "title": "Trump administration cites threats to Louisiana commerce in Cuba strikes"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Russian shadow fleet tankers spotted over critical cables off UK coast"
   }
  ],
  "items": [

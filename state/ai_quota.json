@@ -1,9 +1,10 @@
 {
  "day": "2026-12-28",
  "exhausted": {},
- "n": 68,
+ "n": 79,
  "sent": {
-  "gemini-3.1-flash-lite": 67,
-  "gemini-3.5-flash-lite": 1
+  "gemini-3.1-flash-lite": 73,
+  "gemini-3.5-flash-lite": 5,
+  "gemini-flash-lite-latest": 1
  }
 }
