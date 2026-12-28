@@ -1,5 +1,5 @@
 {
- "ai_calls": 130,
+ "ai_calls": 131,
  "alerts": [],
  "blocked": [
   {
@@ -1325,6 +1325,27 @@
    "score": 30,
    "story": "drug-seizure-vessel",
    "title": "BOC, Navy intercept P72.15M ‘smuggled ‘cigarettes off Zamboanga Sibugay",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "suez-tug-tanker-collision",
+   "title": "One missing after tug sinks in Suez collision with tanker",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "cameroon-concert-stampede",
+   "title": "Concert Turns to Nightmare: Stampede in Cameroon Claims 21 Young Lives",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "drug-seizure-vessel",
+   "title": "1500kg cocaine seizure: Evidence suggests tugboat loaded drugs mid-sea after leaving Ghana – NACOC",
    "us": false
   }
  ],
