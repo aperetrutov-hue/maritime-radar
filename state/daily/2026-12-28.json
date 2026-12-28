@@ -1,5 +1,5 @@
 {
- "ai_calls": 206,
+ "ai_calls": 207,
  "alerts": [],
  "blocked": [
   {
@@ -2164,6 +2164,27 @@
    "story": "ship-launches-2026",
    "title": "RSSC-Regent Seven Seas Cruises takes delivery of Seven Seas Prestige",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "hms-glasgow-fire-flooding",
+   "title": "UK Probes Flooding of First Type 26 Frigate HMS Glasgow at Shipyard",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "local-fire-accident",
+   "title": "Recycling truck catches fire in Punggol; SCDF firefighters scale rubbish heap to douse flames",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "titanic-historical-reference",
+   "title": "Biltmore Estate: Titanic: The Human Story",
+   "us": true
   }
  ],
  "learned": [
