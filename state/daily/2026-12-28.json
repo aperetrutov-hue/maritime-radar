@@ -1,5 +1,5 @@
 {
- "ai_calls": 243,
+ "ai_calls": 248,
  "alerts": [],
  "blocked": [
   {
@@ -691,6 +691,26 @@
    "conf": 90,
    "reason": "Shadow fleet tankers linked to sanctions and potential sabotage of subsea infrastructure.",
    "title": "Two UK-sanctioned tankers loiter near subsea cable off Faroe Islands"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Ybor City's Cuban community reacts to overnight U.S. airstrikes"
+  },
+  {
+   "conf": 90,
+   "reason": "US military strikes on Cuba",
+   "title": "US Military Attacks Cuba: The Travel Impact"
+  },
+  {
+   "conf": 90,
+   "reason": "US-Cuba military conflict",
+   "title": "Royal Caribbean Ships Maintain Course Near Cuba Amid Rising U.S. Attack Concerns"
+  },
+  {
+   "conf": 90,
+   "reason": "US-Cuba military conflict",
+   "title": "Florida Keys residents feel U.S.-Cuba tensions"
   }
  ],
  "items": [
@@ -2555,6 +2575,62 @@
    "story": "damaged-oil-tanker",
    "title": "Equinor resumes production at Brazil’s Bacalhau field after 29-day FPSO shutdown",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "history-trivia-list",
+   "title": "19650802SpechtsFerryDepotFire2.jpg",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "hms-glasgow-fire-flooding",
+   "title": "Royal Navy Investigates Water Ingress on Under Construction Frigate",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "highway-accident",
+   "title": "Crash with tanker truck closed Highway 46 East overnight near Cholame",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 5,
+   "story": "local-crime-tacoma",
+   "title": "1 dead, 1 hurt after shooting outside Palm Bay nightclub, police say",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 5,
+   "story": "local-crime-tacoma",
+   "title": "2 People Found Dead At Toms River Bus Terminal: Reports",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "ss-united-states-reef",
+   "title": "SS United States: first research dives on the new reef",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "cruise-news-roundup-dec-2026",
+   "title": "Viking Mars Makes First Full Turnaround at Palm Beach",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 5,
+   "story": "local-crime-tacoma",
+   "title": "Man Found Shot To Death At Vallejo Apartment Complex",
+   "us": true
   }
  ],
  "learned": [
@@ -2572,7 +2648,8 @@
   "meghalaya-coal-mine-blast",
   "afl-player-missing-boat",
   "indonesia-landslide",
-  "delta-near-miss-kansas"
+  "delta-near-miss-kansas",
+  "american-dream-mall-evacuation"
  ],
  "yt_searches": 0
 }

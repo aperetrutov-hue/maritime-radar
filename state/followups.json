@@ -109,10 +109,10 @@
   "first": "2026-12-28T12:01:00+00:00",
   "last_check": "2026-12-28T16:35:40+00:00",
   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOM3p4aWdyRlZJbTRzLWhBRnRsUFFjQ0ZXcWxod19vVUFyN3ltWWZyQ2lELVFYcnNxOGQ5amRmOEdfR0lvOGFxTUQ4bVJfYW8yYWhaOXhDV05BcmpyQzFQMU9jOXQzRGhqZFFBeDlKVkZsekFSbWM2aHZvVzI4Mll1MDZIZjFoQkZEQWNxREw1aUc?oc=5",
-  "next": "discovery of missing person",
+  "next": "search and rescue update",
   "next_date": "2026-12-29",
   "niche": "BOAT",
-  "one_line": "A prominent AFL player is missing and feared dead following a boating accident on the Murray River.",
+  "one_line": "A search is underway for an AFL star after his boat capsized in the Murray River, New South Wales.",
   "topic": "AFL player missing in boat accident",
   "waves": []
  },
@@ -724,10 +724,10 @@
  "american-dream-mall-evacuation": {
   "added": "2026-12-27T06:24:19+00:00",
   "first": "2026-12-27T02:42:19+00:00",
-  "last_check": "2026-12-27T06:24:19+00:00",
+  "last_check": "2026-12-28T20:30:09+00:00",
   "link": "https://youtu.be/nngAfEwL_0o",
-  "next": "official police statement",
-  "next_date": "2026-12-28",
+  "next": "Police release of suspect information or surveillance footage",
+  "next_date": "2026-12-29",
   "niche": "VIRAL",
   "one_line": "Thousands were evacuated from the American Dream mall in New Jersey following an active police situation.",
   "topic": "American Dream mall evacuation",
@@ -740,6 +740,15 @@
     "outlets": 5,
     "size": 8,
     "what": "Local authorities confirmed that shots were fired at the American Dream mall, leading to a mass evacuation with no reported injuries."
+   },
+   {
+    "at": "2026-12-28T20:30:09+00:00",
+    "headline": "Gunfire at American Dream mall sparks mass evacuation",
+    "kind": "other",
+    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1qSlRfLUhLdG5tdkdDQ1JUNjEyTmpxakZaUnJxajVkLW5vNFJfQzB4LWg2SktET3VTREdkZGtQV2dEaG5Yel9jcU8yeVVZT28?oc=5",
+    "outlets": 7,
+    "size": 5,
+    "what": "The American Dream mall has officially reopened following the evacuation caused by gunfire and an altercation."
    }
   ]
  },
@@ -5095,7 +5104,7 @@
  "december-2026-winter-storm": {
   "added": "2026-12-24T00:48:26+00:00",
   "first": "2026-12-22T15:36:26+00:00",
-  "last_check": "2026-12-27T06:24:19+00:00",
+  "last_check": "2026-12-28T20:30:09+00:00",
   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYkVZNVRTWHRxVFNibzlpVUs1aTFrTHdVZERGMlFjNXdGUmFFRTVRQUNPNEUyejQ0WTdnbUNkQ3RLWHVRYURvTDRsVXhvQ1MzSW40VlduOVdlOFVHVmw5UGZubWZkY3YydzFKOUhmaXpPZURIR1ZhcW0wN0NOOWhYaXk2U2NCTThqRGJYazVTZ0pQREdGZTdYONIBngFBVV95cUxPaUJuYWg1aDl4dTVDTS1zbDR6MTR5d2pBc2dMSlhNMnZQX2FIZW10enAwMFZEdnBWSXBWeGpaYlZiTTkxTkdhWVNmUVo0Z0pkeXZJTGktR3owMzh3cjlZVy1xY1lSOHo1ZmJQcFNuTHVCQm1vcllRYWF2Wl9qV28zb0h3SWNaSXBuQTdiM3g0ZnhaMF9lbXpfR3I2VE14Zw?oc=5",
   "niche": "WEATHER",
   "one_line": "New Jersey has declared a state of emergency as a major winter storm impacts the region.",
@@ -5323,11 +5332,11 @@
   "first": "2026-12-27T19:05:35+00:00",
   "last_check": "2026-12-28T18:03:37+00:00",
   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNaWJDR0VLUlh0cER3eHh0WU1WSnNoUjVLRm9UNkc4UUkxcVhBSHczdDd0T0d5aUlGdFhubHB6UTByVjVPWXFLT2ZBSVdFYUJCUHQ5TzVFWWI5RE01WVBFUGRSS20xX1FST2tpcmdaRGdoWkJ6a1ZFd21YbDF6b0UwemszaEM1cE5ZVHNWSk0yMU5xNUlpX19TNzI4Q0FOTWZUUzAyRkh2M1l4aWs2Yjh6czFXNGN3SC02Q3FF?oc=5",
-  "next": "NTSB preliminary report",
+  "next": "FAA preliminary investigation report",
   "next_date": "2027-01-27",
   "niche": "FLIGHT",
-  "one_line": "A Delta A220 carrying 111 people avoided a mid-air collision with a private jet over Kansas, coming within 700 feet.",
-  "topic": "Delta near-miss Kansas",
+  "one_line": "A Delta A220 flight with 111 people on board narrowly avoided a mid-air collision with a private jet over Kansas.",
+  "topic": "Delta A220 near-miss incident",
   "waves": [
    {
     "at": "2026-12-28T18:03:37+00:00",
@@ -5581,8 +5590,8 @@
   "added": "2026-12-26T00:18:57+00:00",
   "first": "2026-12-25T20:00:57+00:00",
   "last_check": "2026-12-27T18:07:14+00:00",
-  "link": "https://youtu.be/wBWlaiqac1U",
-  "next": "Official reports on power restoration and damage assessments",
+  "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPZ1FWSmpYY0ZIdXlwRWZlT1RkelB4eGN4Szd4eE5CU2xNMXhPWV8tZktTYk4tdDF1czdqbC1VQzkyTndYVXpicDlsMi1YVmVUZkJEb2lLSGYxY21PSldTc2FDZDBVcnFmN0pOY0F1R2REMmZ2eUxHNU5kN1B2a1p1UWh3d0VGY09KcGY5VHNib1I4SF8zaWt6OUJ2RWwyRTRQb293TGsteF94TER4c1NYSDI5TU1qTmFTbDczZ1g2OFdvODBzQUxoVXB6Ty0wTHdlYWZOWDhLRGlGcnZySlViMkNlMzRpSWlRZUs5TWdoXzBhR2x4WHFqQ1VacmJ0d205UU5yd3BicjNCZWg2TVNsMW9qM0dVVUNyb2wta3UtOVd0dGM?oc=5",
+  "next": "Power restoration update",
   "next_date": "2026-12-29",
   "niche": "WEATHER",
   "one_line": "A Super El Niño-fueled Nor'easter caused flooding and power outages across the East Coast.",
@@ -5604,7 +5613,7 @@
   "first": "2026-12-28T12:00:43+00:00",
   "last_check": "2026-12-28T20:00:43+00:00",
   "link": "https://youtu.be/1pYnIxiqn5Q",
-  "next": "Restoration of power and updated damage assessments",
+  "next": "Storm clearing and power restoration updates",
   "next_date": "2026-12-29",
   "niche": "WEATHER",
   "one_line": "A powerful nor'easter is slamming the East Coast with heavy rain, 50+ mph wind gusts, and severe storm conditions, triggering emergency declarations.",
@@ -7937,7 +7946,7 @@
  "hialeah-postal-employee-charged-customer-confrontation": {
   "added": "2026-12-19T10:57:01+00:00",
   "first": "2026-12-18T23:39:01+00:00",
-  "last_check": "2026-12-25T20:25:16+00:00",
+  "last_check": "2026-12-28T20:30:09+00:00",
   "link": "https://youtu.be/MoygdzBa318",
   "next": "court arraignment",
   "next_date": "2026-12-22",
@@ -9112,7 +9121,7 @@
    "the-plaza-nyc-hotel-close-renovations"
   ],
   "first": "2026-12-18T12:47:29+00:00",
-  "last_check": "2026-12-25T20:25:16+00:00",
+  "last_check": "2026-12-28T20:30:09+00:00",
   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQcTBsZlh5NUJFRDFEeU9SZWoyRnMwbjJnMzZ5WmZvLWZ1R05FaTdCcDJYMENzRVdubnhIRDk4TGtEZHhPX2UwellyOWhNeFhEdWJRT1VsNE9KYlowcGNPVi02X2M4dTVuc3JFalFrZ1dDai1UaDA2V2t2VElhSmNpNVFKaUVVbzlpSUZoZTVGY1pVRTRyVVI3Wmd5aDZCQXJMbVdCMXVZTm5FVUl5c0cwOGpkdkE2YnNiQ19GSVBHVQ?oc=5",
   "next": "Trial proceedings",
   "next_date": "2027-01-15",
@@ -11116,11 +11125,11 @@
   ],
   "first": "2026-12-28T05:13:33+00:00",
   "last_check": "2026-12-28T08:47:07+00:00",
-  "link": "https://briefly.co/anchor/Germany_news/story/leverkusen-apartment-building-collapse-leaves-at-least-two-dead-2?hl=1&via=llnSATa6zI&utm_source=bluesky&utm_medium=auto&utm_campaign=germany_news&utm_content=llnSATa6zI",
-  "next": "rescue operation update",
+  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVnlxTm5qNXMxRGdac01pYVFUbFZvU0NNVWRNeHAyUC1sUFlDVGFmcVNQajFST2lzNThBX3hfa0UtWDZ2ZjY5TWZ6Qkd3cEpMNndFR012SjJoelNJQkxpOEtnRkpkS18tdTdkS2cybTNrdmNCLVNmSG5Ua0JHdjNHb2tEbzdCc2l3Qzl4emhDYk9yQVY2bGk4WXBqYzhldzh1?oc=5",
+  "next": "recovery of missing persons",
   "next_date": "2026-12-29",
   "niche": "ENG",
-  "one_line": "An apartment building partially collapsed in Leverkusen, Germany, leaving at least two dead and 11 missing.",
+  "one_line": "An apartment building collapse in Leverkusen, Germany, has left at least two dead and several missing.",
   "topic": "Leverkusen apartment building collapse",
   "waves": [
    {
@@ -11164,7 +11173,7 @@
   "added": "2026-12-28T14:38:27+00:00",
   "first": "2026-12-27T18:48:57+00:00",
   "last_check": "2026-12-28T14:38:27+00:00",
-  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcFZBajh6MnFlbUc1NjcydFlKRmJ2UzdOYlJjMVF4ZU1uckUyMFdoV3B4MjRsTWpiNmRFbGNwYlJyRG9qTVNWc29YenRJamh2Z1F0NzVjdGVBbVFRRkZuSlJrcTBkNVJIZjJkZ3FHbXdRZVc1UVZIM0JaTmtCeHBtMG45NHNMNDJZRTNwalMzVDUxNHhqTnEyczliaEZpOTBYcUphUEF4dE9PdXlJb1pfSGdvLW9MY1hYSzV3?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNSFkwV2NZRkFnUXE1U0VYa25OamZmUFNPYU9HYVFWWTQ5QWQtanZpSGFHdkt1VXpEY2NFeFI0VlJoM2RQTkxhRXRNSlFKNkJPa25wVWVDbnVteFJodHlzeXM5UU9ZaEVmUkwyMjYxaHVzN2JQeGdjbl9kN2liZjhfMzVEUDBoVm4wWl9rQ19UV05fd2FUb3RKT1BYX2NPSWpJRmd4a050LUdHcUg4cnU4UXJUUGRPdGVhdFlsdGZlZ29nUkhC?oc=5",
   "next": "NTSB preliminary report",
   "next_date": "2027-01-27",
   "niche": "FLIGHT",
@@ -11681,11 +11690,11 @@
   "first": "2026-12-25T07:43:14+00:00",
   "last_check": "2026-12-28T12:41:19+00:00",
   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPR1BMcDdYVlliZWtYV1kzSW5TcGFsQkZnc3JiNUVzZXk4ZWhEYnlPQWlsMjA5VlZiRTk5azlDSDFGb2MyQUlIanRZTUdSRHlpZVJpMFJDSUNJaDF2SUdnMUZ6cTl3VTc4ejlvdEFxMDVEZjl1VHVBV1VqSDRFd1lWV1JGNDZYaXo4aDdLSlVNbFhhVFpWOWFRUlpTemNDLXl3aGtRUDh4NTVKdjZ6bDJ3?oc=5",
-  "next": "Final casualty count",
-  "next_date": "2026-12-29",
+  "next": "investigation report",
+  "next_date": "2027-01-28",
   "niche": "ENG",
-  "one_line": "Eight workers were killed and several are feared trapped following a coal mine explosion in Meghalaya.",
-  "topic": "Meghalaya coal mine explosion",
+  "one_line": "Eight workers were killed and several remain trapped following a coal mine explosion in Meghalaya, India.",
+  "topic": "Meghalaya coal mine blast",
   "waves": [
    {
     "at": "2026-12-28T12:41:19+00:00",
@@ -13258,11 +13267,23 @@
   "first": "2026-12-27T21:10:55+00:00",
   "last_check": "2026-12-28T00:28:12+00:00",
   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSkRzUGczVzdIZVhDZmdVLUhwVzVORmY4ekZibGNhVm9BZmpTSzFPckFiZW5BWWVPei1BOWJhU0F4QmJmWDlVRm11NGhzUjRYSnZRX1dsYUx5RXJnYWhzRHVjbGM4dHVEb2x3a0YwRjhqU18yWnRwZGZxVTluWGRnUmpPcGJLeXIwd1pGanVFeXJ0MU1pSW1J0gGcAUFVX3lxTE5hNmhYb3NMVjNrcGNaTWNKNGUzR29oNTl4MXd0a2ZrZHVlc25CR3piUm1xUDd1QTZOSlhKakJob01VZ2I5VU5rS3NOQ3U0OVBXbTY1bkdHUV9FMzlkM2xIWm9HdWhDWWltSEJCRlpCcGxPWHBxN2I2V0QzeDM3WUF2cXFoTW5vNzVXRm9oR3Y4akcwRFc0YnZEdl9ESQ?oc=5",
-  "next": "Storm landfall and damage reports",
+  "next": "storm impact report",
   "next_date": "2026-12-29",
   "niche": "WEATHER",
-  "one_line": "New Jersey has declared a state of emergency as a powerful nor'easter brings heavy rain and wind to the region.",
+  "one_line": "Governor Sherrill has declared a statewide state of emergency in New Jersey in preparation for a powerful nor'easter.",
   "topic": "New Jersey nor'easter emergency",
+  "waves": []
+ },
+ "nj-noreaster-power-outages": {
+  "added": "2026-12-28T20:30:09+00:00",
+  "first": "2026-12-28T13:05:00+00:00",
+  "last_check": "2026-12-28T20:30:09+00:00",
+  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPX3FXMktDY2VvTjZjTERWR3l6MjJ3U0diUnR2S3pMcW1xMmVqWFVFSXV3WmIxMWNzWFdaQ094SmoxTmdwYlhZT2RYS2RTcWVYNE9zb2x1SFlYbnNsNXc4b0ZpRHZ6RVh1NTN5bDJDZ1hlbHVCMVRuV2pvbVY1YXZ6U1lWaHNKOVJ1Y3h4dmhR?oc=5",
+  "next": "power restoration update",
+  "next_date": "2026-12-29",
+  "niche": "WEATHER",
+  "one_line": "A powerful nor'easter has left tens of thousands of residents without power across New Jersey.",
+  "topic": "New Jersey nor'easter outages",
   "waves": []
  },
  "nj-noreaster-storm": {
@@ -13454,7 +13475,7 @@
  "northeast-noreaster-december-2026": {
   "added": "2026-12-27T06:24:19+00:00",
   "first": "2026-12-26T10:02:10+00:00",
-  "last_check": "2026-12-27T06:24:19+00:00",
+  "last_check": "2026-12-28T20:30:09+00:00",
   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNzlyUEZSWlYtTUZLSk9ZMmtSU2tLZzRiamV5NVZyUE9vSjNzNXdaeGM5RUNJTGszUWpaWHpxUFFLc0VwY2cyem8wWHlTV2ZEUmo0UDVpcnAzLXMzRFMwTTktVmxTektFWl9hdlZjY3RtZXNBZks4TERvN0cwaHRHcVlkaUlXYkNYZTdtcC0xRnZBV2M3?oc=5",
   "next": "landfall",
   "next_date": "2026-12-28",
@@ -15523,7 +15544,7 @@
  "pentagon-ufo-files-december-2026": {
   "added": "2026-12-14T15:49:50+00:00",
   "first": "2026-12-13T12:31:45+00:00",
-  "last_check": "2026-12-25T20:25:16+00:00",
+  "last_check": "2026-12-28T20:30:09+00:00",
   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE41ZGNSUmhxM0JPOW14cFlwMmZKTEFKV0NSZGJEVGpHZmF2WWlDSHBWeWJmT0VTcVYzXzQ4UEE3M284ejNualBGTVFsMXBWb19zb19zeFhRMjRxbTZKd0g5NF9lc2VtWDhKMGZDcjJDNEVyQ2ExUk9WVGJkN3JXUQ?oc=5",
   "next": "Further declassified archive releases",
   "next_date": "2027-01-15",
@@ -20959,7 +20980,7 @@
  "virginia-i64-rockslide": {
   "added": "2026-12-16T23:20:35+00:00",
   "first": "2026-12-15T23:43:43+00:00",
-  "last_check": "2026-12-27T06:24:19+00:00",
+  "last_check": "2026-12-28T20:30:09+00:00",
   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1vV252M0txZlVqZGFrbmhjUVpLc1B6UC11aHJwUVBsNmVxOEJZUkhnUjBsbElJSmdlYUdoVHY3NUdnSFJhV18wb0VMZ2M3R2FGT1puNkxlM08zSmlzYXNQV190VnFhcG5RbDFGVURtRlVVTW5zQzJpUjVzWkI?oc=5",
   "next": "Highway reopening updates",
   "next_date": "2026-12-30",
@@ -21184,6 +21205,7 @@
  "virginia-winter-storm": {
   "added": "2026-12-28T18:33:04+00:00",
   "aka": [
+   "virginia-i77-storm",
    "virginia-winter-storm-i77"
   ],
   "first": "2026-12-28T12:27:04+00:00",
@@ -21199,7 +21221,7 @@
  "washington-oregon-winter-storm": {
   "added": "2026-12-23T23:20:48+00:00",
   "first": "2026-12-23T00:47:07+00:00",
-  "last_check": "2026-12-27T05:55:25+00:00",
+  "last_check": "2026-12-28T20:30:09+00:00",
   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVjBwNjdXN0hXSk9idzBaMmUteG8zYktoRS1YSEhUNEdldVpEY21uT0dETm9qU29obEZuVG5fNW9scTdUQjBaZjc5VHdReXJnS1puVkdNVG9WVXFRWmtNSWtoY1ZrWWVycm1ZNTVjXzdmS3UtQktBcER4U0lUbF9jMnRlcHJKM05aUEJhcVpSNmM1c0pmQzFPanNyYVk0X2FmdXNlQW1ZbXZ4NnlnVlhCRExJS2tjaTh3aXFOSGR2VUhoV0XSAdcBQVVfeXFMUHBhV2F0dXl0THlzNWtEZzNoQVhRYk5DU3pnMTdzZzVWenFTRUdDWHFNQndpR0s1QnptUm5VZ0NxZ2Q2X0RwUHNRWk9QclF4MEJuTEwxZ201UXI1VkdlSFNUZDJ3M3hERlFmZW9idWZBcTZETFJQSE5XQzdpQXBIX3NEbjRNdGpqb1p6YTFoVVJFRGUwZXFlcWtpZmRFM3BnSm9iSWVISnZfQlg4TWl1YmxobEY5T0t6X2lERFlDTmUwWUliNWltaHAySndXQzZzMW1neDhrdms?oc=5",
   "niche": "WEATHER",
   "one_line": "Hundreds of thousands remain without power in Washington and Oregon following a major winter storm.",
@@ -21598,7 +21620,7 @@
  "winter-storm-travel-chaos": {
   "added": "2026-12-24T00:19:27+00:00",
   "first": "2026-12-22T15:31:27+00:00",
-  "last_check": "2026-12-27T06:24:19+00:00",
+  "last_check": "2026-12-28T20:30:09+00:00",
   "link": "https://youtu.be/ewOS-rjWLWQ",
   "next": "storm landfall",
   "next_date": "2026-12-25",
