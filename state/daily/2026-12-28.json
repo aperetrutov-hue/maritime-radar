@@ -1,5 +1,5 @@
 {
- "ai_calls": 214,
+ "ai_calls": 215,
  "alerts": [],
  "blocked": [
   {
@@ -591,6 +591,26 @@
    "conf": 100,
    "reason": "Naval blockade and sanctions",
    "title": "Iran Says No Talks With Washington Until Naval Blockade Ends"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Four oil tankers catch fire after hitting naval mines in Strait of Hormuz: Iran"
+  },
+  {
+   "conf": 90,
+   "reason": "Attack on a ship in a conflict-prone region.",
+   "title": "Vizag Sailor Missing After Ship Attack Off Djibouti, Family Calls For Search"
+  },
+  {
+   "conf": 85,
+   "reason": "Naval presence in a potential conflict zone.",
+   "title": "Aruba-bound cruise passengers spot US warship near Cuba"
+  },
+  {
+   "conf": 100,
+   "reason": "Military strikes on sovereign territory.",
+   "title": "Trump says US launched strikes against Cuban military sites"
   }
  ],
  "items": [
@@ -2293,6 +2313,13 @@
    "score": 20,
    "story": "georgia-flooding-douglas",
    "title": "Flood warning issued for Baltimore and Howard, Maryland",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "schooner-maine-rescue",
+   "title": "Historic but leaky schooner survives storm in Rockland",
    "us": true
   }
  ],
