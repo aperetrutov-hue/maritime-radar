@@ -1,5 +1,5 @@
 {
- "ai_calls": 143,
+ "ai_calls": 144,
  "alerts": [],
  "blocked": [
   {
@@ -341,6 +341,61 @@
    "conf": 90,
    "reason": "Mentions US military strikes and drone technology in conflict zones.",
    "title": "New in SpyWeek: US Strikes Cuba, CIA SpecOps Departures, Ratcliffe-Pulte Spat, Nvidia Chips in Iran Drones, China’s Chip Spies"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Putin's bodyguard may have revealed his vacation spots through running app"
+  },
+  {
+   "conf": 100,
+   "reason": "Military strike on port infrastructure",
+   "title": "Cuba confirms US attack on Havana port, condemns strike"
+  },
+  {
+   "conf": 100,
+   "reason": "Active military flight operations",
+   "title": "13th MEU | VMM-364 (Rein). Conducts Flight Operations Aboard USS Makin Island [Image 10 of 19]"
+  },
+  {
+   "conf": 90,
+   "reason": "Geopolitical tension involving military pressure",
+   "title": "US Puts Maximum End-of-Year Pressure on the Cuban Regime"
+  },
+  {
+   "conf": 100,
+   "reason": "Military strike on port infrastructure",
+   "title": "Díaz-Canel reports 1 injured during U.S. strike in Havana"
+  },
+  {
+   "conf": 100,
+   "reason": "Military strike on port infrastructure",
+   "title": "Cuban diplomats on U.S. strike in Havana: ‘We demand respect’"
+  },
+  {
+   "conf": 95,
+   "reason": "Diplomatic efforts to avert military confrontation",
+   "title": "Caribbean nations’ group offers to mediate U.S.-Cuba talks to ‘avert military confrontation’"
+  },
+  {
+   "conf": 100,
+   "reason": "Naval presence in a conflict zone",
+   "title": "US Navy warship spotted off Cuba as tensions rise"
+  },
+  {
+   "conf": 100,
+   "reason": "Naval presence in a conflict zone",
+   "title": "US Warship Appears Off Cuba Amid Fears of Military Action"
+  },
+  {
+   "conf": 95,
+   "reason": "Analysis of military tensions",
+   "title": "Why are US-Cuba tensions rising? Warship sighting, military plans and Trump's warning explained"
+  },
+  {
+   "conf": 95,
+   "reason": "Military movements near conflict zone",
+   "title": "U.S. Military Movements Near Cuba: What’s Verified and What's Not"
   }
  ],
  "items": [
@@ -1421,6 +1476,55 @@
    "story": "history-trivia-list",
    "title": "Over 100 years after ‘Christmas Tree Ship’ sank in Lake Michigan, its legacy lives on",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "south-jeolla-ferry-disruption",
+   "title": "Ferry Company Apologizes After Christmas Sailing Leaves Early",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "drug-seizure-vessel",
+   "title": "1.2 tons of cocaine found floating in Pacific Ocean route used by cartels to transport drugs to U.S., Mexico says",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "south-jeolla-ferry-disruption",
+   "title": "Ferry Schedule Change Separates Pregnant Couple at Christmas",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "bayesian-superyacht",
+   "title": "Bayesian’s 15-Second Knockdown Exposed A Risk Its Crew Never Knew",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 65,
+   "story": "capsized-diesel-tanker-cartagena",
+   "title": "Anticipation Surrounds the Complex Righting Maneuver of the Oil Tanker “Med Emre”, Which Remains Keel Up in Escombreras",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 40,
+   "story": "coast-guard-medevac-cruise-ship",
+   "title": "South African cruise passenger evacuated from cruise ship off Richards Bay",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "pune-tanker-collision",
+   "title": "Assam: Several Injured after Bus Collides with Tanker at Palasbari",
+   "us": false
   }
  ],
  "morning_sent": true,
