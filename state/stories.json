@@ -498,36 +498,45 @@
  "ancient-shipwreck-discovery": {
   "alerted": null,
   "big_sent": false,
-  "breaking": false,
+  "breaking": true,
+  "brk_at": "2026-12-28T22:46:45+00:00",
+  "brk_score": 50,
   "eff": 40,
   "first_seen": "2026-12-27T21:12:38+00:00",
   "headlines": [
    "They found 500 iron bars in the Danube that could have come from a shipwreck from 2,200 years ago",
-   "Archaeologists Sent Robots Down to a Shipwreck Off Turkey, and What They Found Resting on the Seabed Is Surprisingly Well Preserved"
+   "Archaeologists Sent Robots Down to a Shipwreck Off Turkey, and What They Found Resting on the Seabed Is Surprisingly Well Preserved",
+   "Heavy waves expose centuries-old shipwreck in Hoi An"
   ],
   "hot": null,
-  "last_seen": "2026-12-28T17:24:37+00:00",
+  "last_seen": "2026-12-28T22:46:45+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA4NldMUE9iVjg1bmd2dXhDeUVQVTkteEwtc3hSU3FaWHhpSzhrQzlFT3dYdlFTSl9objMxMHpwV2hVNjFwbGt6VUprcEg3SmpnWXlPMEU3dmFFVzRjUkhTZ1BDUzg0Mmp5MmxhWkhCWTRKRmNWN3FFTFRjOEM?oc=5",
    "published": "2026-12-28T13:15:00+00:00",
    "title": "Archaeologists Sent Robots Down to a Shipwreck Off Turkey, and What They Found Resting on the Seabed Is Surprisingly Well Preserved"
   },
-  "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxONGlpcUN3QnNjbEp0S08zVUNtS21mMm81NE0zUEVSaE1jQlkwZnlldkFmWHJlcmdMQndsVG5acnZKODg5a3cyYXZrYUpkZDNIUV9ka3ZBVHZSZUZVOVZjUXdHa0RnQzVRSFMybjdFRVhHRDQzN0hUcDVFLXNzQnFEZnlXRndyc2d0UUlHZEVyckxPXzVpYlB4d1ZiTzB1R2ZFRG43NFUxREJfa0JBbTgtY3hJTmhhMzlGWUFfbFdOQlZZVFJnVk9kZWJmdFo4SllPbF9wNUxmWDHSAd4BQVVfeXFMTWZtMUQxZUlYN1VFcGJvZ1k2SEotVWtKOUh4TzEwTGZUcUFWQm02VEJKSnV5NE1qRG43SFFSa280c184YXFuM00tRGQ0bnZsQVlqVHBoeFhyY3QxVFYyLTFwdjFKRTFGc0xtdW9IQkozNzNQWTRMMVgtTm9jeXhIS3FhQWVfWkU3RFp4dXp2cGJwNVlDbmgyUk5nNGp4OERXR3E3UFpLWGs0WEtsNU0zQkFkblI0bkxJZjU5UmxDZlZHUnV6alZKa2l1VTJZRVltc1MwVmN0QlFKOGpfVE1R?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRnRKSmY1eTBNNFNQSzRHQkNDQUdCMHlqcEoxbTVEYWUyWGd3elZ6a1dMbTQ2Ym04dWU5Z0hTczk1V2xiVjJhdXNSZFB3eUxGMHhoNFQ1TWJYQkpUUzhTQ0JjYkdITmFlS193WF9hYS1GUGtFckVqN3gwY2Nfd1dSZnhiNFFCN2t6YUZtVXc3b1JvcllPRjlGUmhZYXBnakdXSmRQSzNUQlI4M3Y1MkYwcXlDTEF0a0xiRFE?oc=5",
   "names": [],
-  "one_line": "Iron bars dating back 2,200 years have been recovered from the Danube, likely from an ancient shipwreck.",
+  "one_line": "Heavy waves in Hoi An have exposed the remains of a centuries-old shipwreck.",
   "recent": [
    {
     "published": "2026-12-28T13:15:00+00:00",
     "source": "The Daily Galaxy",
     "trade": false
+   },
+   {
+    "published": "2026-12-28T12:32:00+00:00",
+    "source": "DTiNews",
+    "trade": false
    }
   ],
-  "score": 40,
+  "score": 50,
   "sources": [
    "Demócrata",
-   "The Daily Galaxy"
+   "The Daily Galaxy",
+   "DTiNews"
   ],
-  "title": "They found 500 iron bars in the Danube that could have come from a shipwreck from 2,200 years ago",
+  "title": "Heavy waves expose centuries-old shipwreck in Hoi An",
   "topic": "Ancient shipwreck discovery",
   "us": false
  },
@@ -2437,40 +2446,6 @@
   "topic": "Storm repair scams",
   "us": true
  },
- "carnival-cruise-high-prices-bookings": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -29,
-  "first_seen": "2026-12-21T22:09:07+00:00",
-  "headlines": [
-   "Carnival announces nearly two-thirds of 2027 cruises already sold — despite ‘historic high prices’"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-21T22:09:07+00:00",
-  "latest": {
-   "link": "https://nypost.com/2026/12/21/business/carnival-says-nearly-two-thirds-of-2027-cruises-already-sold/",
-   "published": "2026-12-21T22:00:11+00:00",
-   "title": "Carnival announces nearly two-thirds of 2027 cruises already sold — despite ‘historic high prices’"
-  },
-  "link": "https://nypost.com/2026/12/21/business/carnival-says-nearly-two-thirds-of-2027-cruises-already-sold/",
-  "names": [],
-  "one_line": "Carnival Cruise Line reports that nearly two-thirds of its 2027 cruises are already sold despite historic high prices.",
-  "recent": [
-   {
-    "published": "2026-12-21T22:00:11+00:00",
-    "source": "NY Post tag cruises",
-    "trade": true
-   }
-  ],
-  "score": 30,
-  "sources": [
-   "NY Post tag cruises"
-  ],
-  "title": "Carnival announces nearly two-thirds of 2027 cruises already sold — despite ‘historic high prices’",
-  "topic": "Carnival cruise bookings and high prices",
-  "us": true
- },
  "cattle-smuggling-arrest": {
   "alerted": null,
   "big_sent": false,
@@ -4261,40 +4236,6 @@
   "topic": "Cruise passenger health monitoring",
   "us": true
  },
- "cruise-passenger-overboard-legal-advice": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -34,
-  "first_seen": "2026-12-21T22:09:07+00:00",
-  "headlines": [
-   "Chalik & Chalik Urges Independent Investigations After Cruise Ship Overboard Incidents"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-21T22:09:07+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORWpEZUswSVY2ZXNIcWlNam1Mc2tUanMzUXlKODFiNFZ1VmdwUWxlWHZnVWE4RHdrZHJlOEhEejdxYWdIQXVwUHVSaHhUekJwcFZVLWt3a1dnem51Wm9UT0FGNllmXzBrYzRUREhhbVQ4aWdPYk1WNEd2QjdIaTMtZXV3YUpyNS1Wc0lkcGVfSVpLQUhsUzZkeWQwUWFsYjItZjd3MklZbDBvMzlWTHAtQnFoNGZ2SGhqWG5ya1d5OENMRUFE?oc=5",
-   "published": "2026-12-21T22:00:00+00:00",
-   "title": "Chalik & Chalik Urges Independent Investigations After Cruise Ship Overboard Incidents"
-  },
-  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORWpEZUswSVY2ZXNIcWlNam1Mc2tUanMzUXlKODFiNFZ1VmdwUWxlWHZnVWE4RHdrZHJlOEhEejdxYWdIQXVwUHVSaHhUekJwcFZVLWt3a1dnem51Wm9UT0FGNllmXzBrYzRUREhhbVQ4aWdPYk1WNEd2QjdIaTMtZXV3YUpyNS1Wc0lkcGVfSVpLQUhsUzZkeWQwUWFsYjItZjd3MklZbDBvMzlWTHAtQnFoNGZ2SGhqWG5ya1d5OENMRUFE?oc=5",
-  "names": [],
-  "one_line": "A legal firm urges independent investigations following a series of cruise ship passenger overboard incidents.",
-  "recent": [
-   {
-    "published": "2026-12-21T22:00:00+00:00",
-    "source": "EIN News",
-    "trade": false
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "EIN News"
-  ],
-  "title": "Chalik & Chalik Urges Independent Investigations After Cruise Ship Overboard Incidents",
-  "topic": "Legal advice on cruise overboard incidents",
-  "us": true
- },
  "cruise-passenger-theft": {
   "alerted": null,
   "big_sent": false,
@@ -5521,42 +5462,6 @@
   "topic": "Ice skater rescue",
   "us": true
  },
- "fort-pierce-infant-toilet-death": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-21T22:38:22+00:00",
-  "brk_score": 0,
-  "eff": -58,
-  "first_seen": "2026-12-21T22:38:22+00:00",
-  "headlines": [
-   "Fort Pierce infant dies after being found in toilet; investigation underway"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-21T22:38:22+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPYVJzVFJjNk5OdFpKOHF1ZzZFa04yX0ZGWVItN09waWFfYmVVek5lSk1yTkNaQzZSTXpVRGpoM29raHVJV2xLVFppRmZuVDdOeVRQUVZORXdOdWJvOS1wTGY5SXJOSW80UXRlbWhCRWJoT1VPRDZmZXptVzdkZ0J6cUwtX09fRGVBRVJNQWJsY29RWGk3OGliSDUzMzVVNDJVNVNEbTloTk5mek1ndEhGdzQ5c000X0QwMmRwN0d6d28wVGt3cUt4djZ3MXlUVVU0bXFodTV6SHFSWTBYWlBlSGN5SE1HOVJVc3Vma2l1cDg?oc=5",
-   "published": "2026-12-21T22:28:32+00:00",
-   "title": "Fort Pierce infant dies after being found in toilet; investigation underway"
-  },
-  "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPYVJzVFJjNk5OdFpKOHF1ZzZFa04yX0ZGWVItN09waWFfYmVVek5lSk1yTkNaQzZSTXpVRGpoM29raHVJV2xLVFppRmZuVDdOeVRQUVZORXdOdWJvOS1wTGY5SXJOSW80UXRlbWhCRWJoT1VPRDZmZXptVzdkZ0J6cUwtX09fRGVBRVJNQWJsY29RWGk3OGliSDUzMzVVNDJVNVNEbTloTk5mek1ndEhGdzQ5c000X0QwMmRwN0d6d28wVGt3cUt4djZ3MXlUVVU0bXFodTV6SHFSWTBYWlBlSGN5SE1HOVJVc3Vma2l1cDg?oc=5",
-  "names": [],
-  "one_line": "An investigation is underway in Fort Pierce after an infant was found dead in a toilet.",
-  "recent": [
-   {
-    "published": "2026-12-21T22:28:32+00:00",
-    "source": "cw34.com",
-    "trade": false
-   }
-  ],
-  "score": 0,
-  "sources": [
-   "cw34.com"
-  ],
-  "title": "Fort Pierce infant dies after being found in toilet; investigation underway",
-  "topic": "Fort Pierce infant investigation",
-  "us": true
- },
  "gabe-newell-leviathan-superyacht": {
   "alerted": null,
   "big_sent": false,
@@ -6242,20 +6147,20 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-28T20:30:09+00:00",
+  "brk_at": "2026-12-28T22:46:45+00:00",
   "brk_score": 45,
   "eff": 45,
   "first_seen": "2026-12-24T05:32:48+00:00",
   "headlines": [
-   "Family escapes with bruises after rolling vehicle on Riviera Maya highway",
    "M40 Closure Near Oxford: Southbound Reopens as Northbound Inquiry Goes On",
    "Single vehicle accident kills driver returning from Christmas Eve party",
    "SUV crashes into tree on Maple Hill Road, Lebanon TN",
    "Crash with tanker truck closed Highway 46 East overnight near Cholame",
-   "CT State Police Report 3 Fatal Collisions Over Christmas Holiday"
+   "CT State Police Report 3 Fatal Collisions Over Christmas Holiday",
+   "Conyers couple killed in I-85 crash in Banks County"
   ],
   "hot": null,
-  "last_seen": "2026-12-28T21:38:16+00:00",
+  "last_seen": "2026-12-28T22:46:45+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeVU1Ty1nR0E4cWVLNUUzcDZlUGRodnU1enhFS0N6ZzBBOG00WlMtUl9RLTFJYXZKcDFzQnU1NldkZWRmNDVNWG9wQTMtLVRCX2c3UEdja3ljWTVWRlNrY0R6V3pYRGd3RHlFeFV4dmd3VjNMOE9hRUN1NURkQy1ZWkxxWXlCSGVJZ2Fra1lrLTA3bFFUUG1Ja3FGcDdWZEdXWUVlMDQ0d9IBuAFBVV95cUxNUlhkaXF5V2F5bXpFNGFLR0w3SW9USGd5SFRpX2ZWa2t3NWNibmN6aGh6MkRobXlxVXRHaDF6YjBwbkZqX0NvMDhLWURRdE5JV1UzRldzUkFIbGYwUDdKQUJNVDhQZXNJY3hBRF9aWU5DS1ZoaENOT1piV1BEaEhkeUJ0aWdFNWNIUUlLRm9FdXcwaXdBYlV0MEN1Z0FtdG9zSGN5VHYwSm5BOTdOdXRCRUtNT3U0NHA5?oc=5",
    "published": "2026-12-28T21:21:50+00:00",
@@ -6296,11 +6201,15 @@
     "published": "2026-12-28T21:21:50+00:00",
     "source": "Patch",
     "trade": false
+   },
+   {
+    "published": "2026-12-28T15:00:21+00:00",
+    "source": "Now Georgia",
+    "trade": false
    }
   ],
   "score": 45,
   "sources": [
-   "The Sun",
    "Riviera Maya News",
    "Vallarta Daily",
    "KMPH Fox 26",
@@ -6339,7 +6248,8 @@
    "News Karnataka",
    "Around Prague",
    "Paso Robles Daily News",
-   "Patch"
+   "Patch",
+   "Now Georgia"
   ],
   "title": "WATCH VIRAL VIDEO: Gas Tanker Erupts Into Massive Fire After Truck Crashes Into It on Mathura-Gwalior Highway, Two Drivers Injured as Flames Bring Traffic to a Halt!",
   "topic": "Highway accident",
@@ -6723,40 +6633,6 @@
   ],
   "title": "2.4-magnitude earthquake hits Hudson Valley; did Long Island feel the jolt?",
   "topic": "Hudson Valley earthquake",
-  "us": true
- },
- "hudson-valley-storm-travel-disruption": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -49,
-  "first_seen": "2026-12-21T22:09:07+00:00",
-  "headlines": [
-   "STORM WATCH: Mostly cloudy Tuesday before pre-holiday storm disrupts travel for the Hudson Valley"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-21T22:09:07+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPczI4ZlZOWUlLWkhfMWpvNzZlNTA1Q2xlMFdZc2I1VE1Fa3ZvSFN6QUltT3hmbGF0YjNWYi1LR0ZwSzk5M3ZxNU5DVmt6OUNOMWltRTdGU3E3aUxFMWZPUUFnU1NZMUFtUU5TVFhUc0ttN0wxSFhLQTROdlhYMjZnMXlvTmlGczhoUDNSTThnMU8ybUZTdmJPTWtsZ0tOSTBYbFFOeUJVNTh0ZFFmY1dlYW1XaGliUVExZG9laWo0cUI2QmFXc3FmR3l2V2NrdW9IbWw1QWNJMkJZcjFqaWpBc0lUdE5ROG8?oc=5",
-   "published": "2026-12-21T20:47:00+00:00",
-   "title": "STORM WATCH: Mostly cloudy Tuesday before pre-holiday storm disrupts travel for the Hudson Valley"
-  },
-  "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPczI4ZlZOWUlLWkhfMWpvNzZlNTA1Q2xlMFdZc2I1VE1Fa3ZvSFN6QUltT3hmbGF0YjNWYi1LR0ZwSzk5M3ZxNU5DVmt6OUNOMWltRTdGU3E3aUxFMWZPUUFnU1NZMUFtUU5TVFhUc0ttN0wxSFhLQTROdlhYMjZnMXlvTmlGczhoUDNSTThnMU8ybUZTdmJPTWtsZ0tOSTBYbFFOeUJVNTh0ZFFmY1dlYW1XaGliUVExZG9laWo0cUI2QmFXc3FmR3l2V2NrdW9IbWw1QWNJMkJZcjFqaWpBc0lUdE5ROG8?oc=5",
-  "names": [],
-  "one_line": "A pre-holiday storm is forecasted to disrupt travel across the Hudson Valley.",
-  "recent": [
-   {
-    "published": "2026-12-21T20:47:00+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "STORM WATCH: Mostly cloudy Tuesday before pre-holiday storm disrupts travel for the Hudson Valley",
-  "topic": "Pre-holiday storm Hudson Valley travel",
   "us": true
  },
  "i-15-fiery-wreck": {
@@ -9413,34 +9289,6 @@
   "topic": "Mangaluru road collision",
   "us": false
  },
- "mansehra-gas-leak-deaths": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -59,
-  "first_seen": "2026-12-21T22:09:07+00:00",
-  "headlines": [
-   "Man and Wife Die After Gas Leak in Mansehra Home"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-21T22:09:07+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUHRYV0tKUzhVblVQLW1yZU10ZS1HZjkzV09Jcm5YSS1wNnp2YTNLSkNBb1hoREVsb21aQ2M5S1lWcWg2cmI1T0ctUHk2SjBGb2Q2NGY1eGdIZ0VnbVRKT2RucS1NNTJTY0hsdnU0OFBNd3Q5TVdsNFJoNElMQTNrMkJGRjE1ZnU4N1pFX1J6TVF1WHo0eURSWWZ4TQ?oc=5",
-   "published": "2026-12-21T08:26:00+00:00",
-   "title": "Man and Wife Die After Gas Leak in Mansehra Home"
-  },
-  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUHRYV0tKUzhVblVQLW1yZU10ZS1HZjkzV09Jcm5YSS1wNnp2YTNLSkNBb1hoREVsb21aQ2M5S1lWcWg2cmI1T0ctUHk2SjBGb2Q2NGY1eGdIZ0VnbVRKT2RucS1NNTJTY0hsdnU0OFBNd3Q5TVdsNFJoNElMQTNrMkJGRjE1ZnU4N1pFX1J6TVF1WHo0eURSWWZ4TQ?oc=5",
-  "names": [],
-  "one_line": "A man and his wife died after a gas leak in their home in Mansehra.",
-  "recent": [],
-  "score": 0,
-  "sources": [
-   "UrduPoint"
-  ],
-  "title": "Man and Wife Die After Gas Leak in Mansehra Home",
-  "topic": "Gas leak deaths in Mansehra",
-  "us": false
- },
  "manxman-weather-disruption": {
   "alerted": null,
   "big_sent": false,
@@ -9614,55 +9462,6 @@
   ],
   "title": "Hospital workers reflect on decision to evacuate during Marshall Fire 5 years ago",
   "topic": "Marshall Fire anniversary",
-  "us": true
- },
- "massachusetts-grounded-vessel-rescue": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-21T22:09:07+00:00",
-  "brk_score": 50,
-  "eff": -9,
-  "first_seen": "2026-12-21T15:18:43+00:00",
-  "headlines": [
-   "Coast Guard rescues four fishermen from grounded vessel off Massachusetts",
-   "Coast Guard rescues sailboat off coast of Maine",
-   "Coast Guard rescues historic ship flooding off Maine coast"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-21T22:09:07+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQYzZXQnVXX3M5bGh0azBsVHZMVExpMlVQTGlROEdKdGJiUTktWV9pNFgtOGlzc2pILVBpdEJnTVFiVTh3TTl1VGxFUENHTlpZcXhtOWg4OS1XSkM5T0ZtdGNOY0hEb2dxNVg0eWdWN1pHQ19zUXpLakNIZ3ZPLVlldTZIQVJhMi1qVXJlMzY0c0VURE11cXducGNZR0VFY2lOTkh1RTN4bWpzR1NGcjVBZEtKV29BQjhlTkRhbGpWa1JvNGZ1ckNHdWxCSmR3MU12YVRYTmNKUExFbTJldlVqc0pzaGFYc0dmZTRmS21nWVBzVFNrVkE?oc=5",
-   "published": "2026-12-21T21:48:00+00:00",
-   "title": "Coast Guard rescues historic ship flooding off Maine coast"
-  },
-  "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQYzZXQnVXX3M5bGh0azBsVHZMVExpMlVQTGlROEdKdGJiUTktWV9pNFgtOGlzc2pILVBpdEJnTVFiVTh3TTl1VGxFUENHTlpZcXhtOWg4OS1XSkM5T0ZtdGNOY0hEb2dxNVg0eWdWN1pHQ19zUXpLakNIZ3ZPLVlldTZIQVJhMi1qVXJlMzY0c0VURE11cXducGNZR0VFY2lOTkh1RTN4bWpzR1NGcjVBZEtKV29BQjhlTkRhbGpWa1JvNGZ1ckNHdWxCSmR3MU12YVRYTmNKUExFbTJldlVqc0pzaGFYc0dmZTRmS21nWVBzVFNrVkE?oc=5",
-  "names": [],
-  "one_line": "The Coast Guard intervened to rescue a historic ship that was taking on water off the Maine coast.",
-  "recent": [
-   {
-    "published": "2026-12-21T14:31:43+00:00",
-    "source": "National Fisherman",
-    "trade": false
-   },
-   {
-    "published": "2026-12-21T21:48:00+00:00",
-    "source": "newscentermaine.com",
-    "trade": false
-   },
-   {
-    "published": "2026-12-21T21:48:00+00:00",
-    "source": "newscentermaine.com",
-    "trade": false
-   }
-  ],
-  "score": 50,
-  "sources": [
-   "National Fisherman",
-   "newscentermaine.com"
-  ],
-  "title": "Coast Guard rescues historic ship flooding off Maine coast",
-  "topic": "Coast Guard vessel rescue",
   "us": true
  },
  "master-boat-tug-delivery": {
@@ -9962,43 +9761,6 @@
   "title": "MN weather: Blowing and drifting snow Thursday",
   "topic": "Minnesota weather report",
   "us": true
- },
- "moby-prince-agip-abruzzo-collision-investigation": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -33,
-  "first_seen": "2026-12-21T22:38:22+00:00",
-  "headlines": [
-   "The Agip Abruzzo officer: \"They put the automatic rudder on and left. Everyone on the Moby Prince was asleep.\" Collision with Pittalis"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-21T22:38:22+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQWkNjaDlDdTIwb0VYejktT2VzT0dmVDVsXzZtOGFOSFNhalRtT3lYNG5LOG5GdjRDNTcxR1lwWEZVemVKX3hPd2V5c0EwREVOcDlWM3JTNmRjTVRvSWpYaFJwc1EtMXZTOUcxby1teXFaMmlVak9UcEtPbjJLRDRzM0dScGR0dFNBWWNJclRCSDd3SWFCNnVIdXJ4M1lveDF6SE1WYzladGlFMlA0dHVORlZ5b0VEWUR6aWRwdU16R2VrX3hGblZGYXJqLXZoYnQ5bUFBNnBqeWh6QVA4WWp0alZKTmhKT2hhbmpCdHhkUlQtcFdpWjZkNEpvRVVzNU9fWUNrZWw0T0l0ZjZxcnhva9IBmAJBVV95cUxPcDlBODYzUjNwZnJPSnF5TWN0OXVfX3RSRVViRno5Vk4xeER1U1E0NTlUTGhXYkhMY1hQWW9LVHMxUm1lNm1zZEJ3ZmM3b2xMRHFrY3QxQnZKMkRFa0JfN2pleTMzLXRlN2dWdDUxMWtvaTFDeEZhWHhnYlQzZnB1RjduOThYQmNKc2dCVE8yRkhYZG00WHZtcDNrb25taFo5QmQ1c09UeDlkZkxHX05LZlJJc19yOGhkT1pCSFFyVndnMTFOMlpqQjk2MThXMVY0a0c2Y2RKZ3pqa25pWGZJMlhNUmU3X2dYUWFqMDczRERXdnRwdkc0MUMxS0REOElVaTIzVTVOX0VmVlRMTDB3ZGxSeWVlcHlv?oc=5",
-   "published": "2026-12-21T18:06:33+00:00",
-   "title": "The Agip Abruzzo officer: \"They put the automatic rudder on and left. Everyone on the Moby Prince was asleep.\" Collision with Pittalis"
-  },
-  "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQWkNjaDlDdTIwb0VYejktT2VzT0dmVDVsXzZtOGFOSFNhalRtT3lYNG5LOG5GdjRDNTcxR1lwWEZVemVKX3hPd2V5c0EwREVOcDlWM3JTNmRjTVRvSWpYaFJwc1EtMXZTOUcxby1teXFaMmlVak9UcEtPbjJLRDRzM0dScGR0dFNBWWNJclRCSDd3SWFCNnVIdXJ4M1lveDF6SE1WYzladGlFMlA0dHVORlZ5b0VEWUR6aWRwdU16R2VrX3hGblZGYXJqLXZoYnQ5bUFBNnBqeWh6QVA4WWp0alZKTmhKT2hhbmpCdHhkUlQtcFdpWjZkNEpvRVVzNU9fWUNrZWw0T0l0ZjZxcnhva9IBmAJBVV95cUxPcDlBODYzUjNwZnJPSnF5TWN0OXVfX3RSRVViRno5Vk4xeER1U1E0NTlUTGhXYkhMY1hQWW9LVHMxUm1lNm1zZEJ3ZmM3b2xMRHFrY3QxQnZKMkRFa0JfN2pleTMzLXRlN2dWdDUxMWtvaTFDeEZhWHhnYlQzZnB1RjduOThYQmNKc2dCVE8yRkhYZG00WHZtcDNrb25taFo5QmQ1c09UeDlkZkxHX05LZlJJc19yOGhkT1pCSFFyVndnMTFOMlpqQjk2MThXMVY0a0c2Y2RKZ3pqa25pWGZJMlhNUmU3X2dYUWFqMDczRERXdnRwdkc0MUMxS0REOElVaTIzVTVOX0VmVlRMTDB3ZGxSeWVlcHlv?oc=5",
-  "names": [
-   "Agip Abruzzo",
-   "Moby Prince"
-  ],
-  "one_line": "An officer from the Agip Abruzzo gave testimony regarding the tragic Moby Prince collision.",
-  "recent": [
-   {
-    "published": "2026-12-21T18:06:33+00:00",
-    "source": "L'Unione Sarda",
-    "trade": false
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "L'Unione Sarda"
-  ],
-  "title": "The Agip Abruzzo officer: \"They put the automatic rudder on and left. Everyone on the Moby Prince was asleep.\" Collision with Pittalis",
-  "topic": "Moby Prince collision testimony",
-  "us": false
  },
  "mq-25a-flight-test": {
   "alerted": null,
@@ -10506,50 +10268,6 @@
   "title": "Fishing boat rears up like the Titanic as it sinks off South Korea",
   "topic": "Fishing boat capsizing",
   "us": false
- },
- "nantucket-air-ambulance-crash": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-21T22:09:07+00:00",
-  "brk_score": 65,
-  "checked_old": null,
-  "eff": 6,
-  "first_seen": "2026-12-21T19:51:54+00:00",
-  "headlines": [
-   "Electrical issue reported moments before air ambulance crashed off Nantucket coast",
-   "Air ambulance reported electrical problems moments before crashing into ocean near Nantucket"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-21T22:09:07+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOcnMyaFRqNlVKQnNpWVBuSFFrSUJjd1Jvb1QyNjFXOFI3XzhXOFlFTEZjZW9nMlEzc2Z3MmJiNFNBYjBRNk1EaWYzYUlNWWgwVmxGbkdKbHhTOWZOeXoyNjRpQ1NHVHV0MF8zVktqOXk1aXhjbUdHSWtpSTlKOENfQ1R5NDRQUU5iMVRjbmNWLXhOSUJwUnJYUk83NnVPVDN0Ri1TU0pKOTU0MDFfcnFHSHVoUzJsQVNUeTd4dGFjbVpyTXpxZV9Ja0kwNlc2cFRCMHhYbXNBVWVacmQweGlsWDdVYUt0d25xbGxSNWRmdHE4Y091QzhVSmU0R2tOcXM?oc=5",
-   "published": "2026-12-21T19:48:02+00:00",
-   "title": "Electrical issue reported moments before air ambulance crashed off Nantucket coast"
-  },
-  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1zcTY3VWJLOVFoUlFzT21jRzJwNWtlNXNpYVVCYmN5ampZZ3FqTmdTcVpOdVZBZjZ4UFRiS3VRakRLOGtyc0l0ZXRxaDVVQ0NkMDY2cTlnSmpKcndlWUxFa29GenBZOEpuZDB5Qkk4RGY?oc=5",
-  "names": [],
-  "one_line": "An air ambulance reported electrical problems moments before crashing into the ocean near Nantucket.",
-  "recent": [
-   {
-    "published": "2026-12-21T19:48:02+00:00",
-    "source": "WLNE-TV (ABC6)",
-    "trade": false
-   },
-   {
-    "published": "2026-12-21T17:03:44+00:00",
-    "source": "CNN",
-    "trade": false
-   }
-  ],
-  "score": 65,
-  "sources": [
-   "WLNE-TV (ABC6)",
-   "CNN"
-  ],
-  "title": "Air ambulance reported electrical problems moments before crashing into ocean near Nantucket",
-  "topic": "Nantucket air ambulance crash",
-  "us": true
  },
  "napoles-collision-investigation": {
   "alerted": null,
@@ -12278,40 +11996,6 @@
   "topic": "New dredger delivery",
   "us": false
  },
- "poseidon-vs-quark-expeditions": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -39,
-  "first_seen": "2026-12-21T22:09:07+00:00",
-  "headlines": [
-   "Poseidon Expeditions vs Quark Expeditions"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-21T22:09:07+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0tX1lzV0lMYjV1b1Z6TDVLb0pRSVVuUDYwcHd4VjBPUjdRWlZMek1qTVp1aWFjTHRibi15ZmJtQzY3U2lsMXllTHJCR3JoNzZKTmt3ZWpLYlpBd05RVFM4eVBBZ3hWbHB0OXZqcHB1TUwxUzQtTDJOUnNXRnFXRFU?oc=5",
-   "published": "2026-12-21T18:41:50+00:00",
-   "title": "Poseidon Expeditions vs Quark Expeditions"
-  },
-  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0tX1lzV0lMYjV1b1Z6TDVLb0pRSVVuUDYwcHd4VjBPUjdRWlZMek1qTVp1aWFjTHRibi15ZmJtQzY3U2lsMXllTHJCR3JoNzZKTmt3ZWpLYlpBd05RVFM4eVBBZ3hWbHB0OXZqcHB1TUwxUzQtTDJOUnNXRnFXRFU?oc=5",
-  "names": [],
-  "one_line": "An editorial compares polar expedition operators Poseidon Expeditions and Quark Expeditions.",
-  "recent": [
-   {
-    "published": "2026-12-21T18:41:50+00:00",
-    "source": "2 Urban Girls",
-    "trade": false
-   }
-  ],
-  "score": 20,
-  "sources": [
-   "2 Urban Girls"
-  ],
-  "title": "Poseidon Expeditions vs Quark Expeditions",
-  "topic": "Expedition cruise lines comparison",
-  "us": false
- },
  "prince-andrew-threat-case": {
   "alerted": null,
   "big_sent": false,
@@ -12535,40 +12219,6 @@
   ],
   "title": "Grounded cargo ship poses oil spill risk in Quang Ngai",
   "topic": "cargo ship grounding oil risk",
-  "us": false
- },
- "queensferry-waste-site-fire-investigation": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -44,
-  "first_seen": "2026-12-21T22:09:07+00:00",
-  "headlines": [
-   "Queensferry waste site investigation continues two years after devastating fire"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-21T22:09:07+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQM08wcXhGWnhTeWRZQkRTSnFzTWJXZHl5TmhwNlo4c3pEWkhKZGt1ZVQwaXFtbF9ndHk0b1lVanhsUUNINXFlOXN6aWM1eTJNZHlseFFJWjY0UnNOVG94VUY2YTVxVDdIWjhCMVdNbUd1dGZTbmhqRXhuWkdJUE1PUGo4T0drV0NMcm5SczhMQWpockd1Zk9xN1BpMG1ZZUJrVzByM3haWE9nemJnVVZNYVVIVQ?oc=5",
-   "published": "2026-12-21T11:13:17+00:00",
-   "title": "Queensferry waste site investigation continues two years after devastating fire"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQM08wcXhGWnhTeWRZQkRTSnFzTWJXZHl5TmhwNlo4c3pEWkhKZGt1ZVQwaXFtbF9ndHk0b1lVanhsUUNINXFlOXN6aWM1eTJNZHlseFFJWjY0UnNOVG94VUY2YTVxVDdIWjhCMVdNbUd1dGZTbmhqRXhuWkdJUE1PUGo4T0drV0NMcm5SczhMQWpockd1Zk9xN1BpMG1ZZUJrVzByM3haWE9nemJnVVZNYVVIVQ?oc=5",
-  "names": [],
-  "one_line": "Investigations continue into a massive waste site fire in Queensferry two years after the incident.",
-  "recent": [
-   {
-    "published": "2026-12-21T11:13:17+00:00",
-    "source": "Herald.Wales",
-    "trade": false
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "Herald.Wales"
-  ],
-  "title": "Queensferry waste site investigation continues two years after devastating fire",
-  "topic": "Queensferry waste site fire investigation",
   "us": false
  },
  "rehoboth-bridge-collapse": {
@@ -13413,25 +13063,25 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-24T00:19:27+00:00",
+  "brk_at": "2026-12-28T22:46:45+00:00",
   "brk_score": 75,
   "checked_old": null,
   "eff": 75,
   "first_seen": "2026-12-22T14:47:30+00:00",
   "headlines": [
-   "Update: Roseway Allowed To Reach Rockland and Relative Safety",
    "Coast Guard clears Roseway schooner to sail after temporary repairs",
    "Historic schooner Roseway relocates to Rockland ahead of storm",
    "Maine Schooner Roseway Captain Accuses Helper Of Stealing Dinghy Amid Derelict Vessel 's Troubled Sail Home",
    "Still Alive! Roseway Survives Gale in South End",
-   "Shipyard Owner Says He Will Help Save the Roseway, but ‘the Community’ Must Step Up"
+   "Shipyard Owner Says He Will Help Save the Roseway, but ‘the Community’ Must Step Up",
+   "Concerns rise for schooner Roseway as Maine braces for another storm"
   ],
   "hot": "schooner-roseway-water-ingress",
-  "last_seen": "2026-12-27T19:15:52+00:00",
+  "last_seen": "2026-12-28T22:46:45+00:00",
   "latest": {
-   "link": "https://loosecannon.substack.com/p/shipyard-owner-says-he-will-help",
-   "published": "2026-12-27T18:34:30+00:00",
-   "title": "Shipyard Owner Says He Will Help Save the Roseway, but ‘the Community’ Must Step Up"
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQ2RHclc2QU1JRWFLb0RxNjRfeDgxNlZUbFQtZWhQYTlNVEtaa05ZeEh4bnJpU0c5THlkYXVQZEJ2blRMdzB3dWhUQkJTNHRlLWRfXzFqUGViRWttdHVkcGFFQm4xUXJDWGVkNUlvNEFxeG5fUnhMeW1VWWk5ay1yQkVPN0diaW03eDE5RHBvMGJaTDQ?oc=5",
+   "published": "2026-12-28T21:51:00+00:00",
+   "title": "Concerns rise for schooner Roseway as Maine braces for another storm"
   },
   "link": "https://loosecannon.substack.com/p/roseway-in-rockport-the-next-24-hours",
   "names": [
@@ -13440,9 +13090,9 @@
   "one_line": "The schooner Roseway is facing critical conditions in Rockport harbor due to an incoming winter storm.",
   "recent": [
    {
-    "published": "2026-12-27T18:34:30+00:00",
-    "source": "Loose Cannon",
-    "trade": true
+    "published": "2026-12-28T21:51:00+00:00",
+    "source": "WABI",
+    "trade": false
    }
   ],
   "score": 75,
@@ -13925,52 +13575,6 @@
   ],
   "title": "Fatal fall halts work at South Korean shipyard",
   "topic": "Shipyard platform launch",
-  "us": false
- },
- "smyril-line-freight-ship-fire": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-21T22:18:53+00:00",
-  "brk_score": 75,
-  "checked_old": null,
-  "eff": 16,
-  "first_seen": "2026-12-21T08:38:36+00:00",
-  "headlines": [
-   "Fire breaks out on brand-new Smyril Line freight ship days after entering service",
-   "Smyril Line's new Ro-Ro ship suffers engine room fire",
-   "New Symril Line RoRo Heavily Damaged by Fire Days After Naming Ceremony"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-21T22:18:53+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMUl4eXg1RHMwSjdOZXA4ZWV1Tjg1a0cyRFJnM1lsS1JENlRNb3JxX2tSaE16YTExcUtfNE1wQmo0dThVbkpUYmZ3NzlNb3dpWC1JVHM1LVRLZGxJcGJPb1FCcVdpODJPaEdJMjFXNzRmMG51UU9uZjYyOE5kNlZTNmZveTBvMEpOVzRhcXhYYTRLV1puYXExNldITXZxeTJ5ZUZ2czk0WE5kVTY3a3Fv?oc=5",
-   "published": "2026-12-21T22:10:47+00:00",
-   "title": "New Symril Line RoRo Heavily Damaged by Fire Days After Naming Ceremony"
-  },
-  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMUl4eXg1RHMwSjdOZXA4ZWV1Tjg1a0cyRFJnM1lsS1JENlRNb3JxX2tSaE16YTExcUtfNE1wQmo0dThVbkpUYmZ3NzlNb3dpWC1JVHM1LVRLZGxJcGJPb1FCcVdpODJPaEdJMjFXNzRmMG51UU9uZjYyOE5kNlZTNmZveTBvMEpOVzRhcXhYYTRLV1puYXExNldITXZxeTJ5ZUZ2czk0WE5kVTY3a3Fv?oc=5",
-  "names": [],
-  "one_line": "A newly named Smyril Line RoRo freight ship has suffered heavy damage in a severe engine or cargo fire shortly after entering service.",
-  "recent": [
-   {
-    "published": "2026-12-21T11:18:38+00:00",
-    "source": "Baird Maritime",
-    "trade": true
-   },
-   {
-    "published": "2026-12-21T22:10:47+00:00",
-    "source": "The Maritime Executive",
-    "trade": false
-   }
-  ],
-  "score": 75,
-  "sources": [
-   "Shetland Times",
-   "Baird Maritime",
-   "The Maritime Executive"
-  ],
-  "title": "New Symril Line RoRo Heavily Damaged by Fire Days After Naming Ceremony",
-  "topic": "Freight ship fire after entering service",
   "us": false
  },
  "snowy-roads-gmr": {
@@ -15233,40 +14837,6 @@
   ],
   "title": "Another Fatal Tesla Crash Points to Autopilot Danger Around Semi Trucks",
   "topic": "Tesla autopilot crash",
-  "us": true
- },
- "texas-driver-sentenced-cycling-crash": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -49,
-  "first_seen": "2026-12-21T22:09:07+00:00",
-  "headlines": [
-   "Driver sentenced to spend every Christmas in jail after fatal North Texas cycling crash"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-21T22:09:07+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPS3E1OThaVUhFeV9LNHFrN3FKeWZhUWEyVDZqVndlVFNUVzFYSmRNV3VCdU1PRFptZjR6YXB2U0RnM2VXbWw2WF94NFhMRE5nYm90VXdaRnFYZDl4VXJGRHpJQzU4TmV4alVWOFFBYXpwa1pvQUViUHBkNU5CR2xnQ1Y1M19kdG10OE1jdE01U0FSSXZ3VnVBcGh3TDRVR0Uwb1c5ZkNmRW04Y05LWktNMnVneDlsOFQ2dnQyN0VnZ0xLMWFGdFVjWFFxdk1rY2NVdGFOU3o0eGNIbDJGNFp0eXRTU3g3YTd1NGpvTXlKTTVtLXM?oc=5",
-   "published": "2026-12-21T11:24:26+00:00",
-   "title": "Driver sentenced to spend every Christmas in jail after fatal North Texas cycling crash"
-  },
-  "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPS3E1OThaVUhFeV9LNHFrN3FKeWZhUWEyVDZqVndlVFNUVzFYSmRNV3VCdU1PRFptZjR6YXB2U0RnM2VXbWw2WF94NFhMRE5nYm90VXdaRnFYZDl4VXJGRHpJQzU4TmV4alVWOFFBYXpwa1pvQUViUHBkNU5CR2xnQ1Y1M19kdG10OE1jdE01U0FSSXZ3VnVBcGh3TDRVR0Uwb1c5ZkNmRW04Y05LWktNMnVneDlsOFQ2dnQyN0VnZ0xLMWFGdFVjWFFxdk1rY2NVdGFOU3o0eGNIbDJGNFp0eXRTU3g3YTd1NGpvTXlKTTVtLXM?oc=5",
-  "names": [],
-  "one_line": "A driver was sentenced to spend every Christmas in jail after a fatal cycling crash in North Texas.",
-  "recent": [
-   {
-    "published": "2026-12-21T11:24:26+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Driver sentenced to spend every Christmas in jail after fatal North Texas cycling crash",
-  "topic": "Driver sentenced for cycling crash",
   "us": true
  },
  "titanic-distillers-belfast": {

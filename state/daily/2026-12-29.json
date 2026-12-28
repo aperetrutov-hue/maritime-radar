@@ -1,5 +1,5 @@
 {
- "ai_calls": 5,
+ "ai_calls": 6,
  "alerts": [],
  "blocked": [
   {
@@ -61,6 +61,16 @@
    "conf": 100,
    "reason": "US military strikes on Cuba",
    "title": "Metro Detroit cruise ship passenger near Cuba when strike happened"
+  },
+  {
+   "conf": 100,
+   "reason": "Active military conflict involving strikes on a sovereign nation.",
+   "title": "Bombs fall on Havana as Trump launches new war"
+  },
+  {
+   "conf": 100,
+   "reason": "Political justification for ongoing military conflict.",
+   "title": "Trump said Cuba's drones and weapons were a threat"
   }
  ],
  "items": [
@@ -97,6 +107,27 @@
    "score": 5,
    "story": "local-medical-emergency",
    "title": "Longtime volunteer essential to the Colchester Food Network",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "schooner-roseway-water-ingress",
+   "title": "Concerns rise for schooner Roseway as Maine braces for another storm",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "highway-accident",
+   "title": "Conyers couple killed in I-85 crash in Banks County",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 50,
+   "story": "ancient-shipwreck-discovery",
+   "title": "Heavy waves expose centuries-old shipwreck in Hoi An",
    "us": false
   }
  ],
