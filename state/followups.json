@@ -63,7 +63,7 @@
    "1880-lake-superior-shipwreck-found-intact"
   ],
   "first": "2026-12-19T19:23:00+00:00",
-  "last_check": "2026-12-25T04:09:23+00:00",
+  "last_check": "2026-12-28T04:22:13+00:00",
   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1VeGZGbU05WUstbURzYjZDdWg1d05UQ3M2b1BSbGNjRkZ1VllMc2JyVkpBRVRubUZxcEpNOEQ2NzR4aVFIaGJuaXdvTmRtLWUtTDlwXzFLR0lINEtjR1AwckJyZXlLRjV4MXBuRHA5aEhZMVlDVHpReFFMZi0wQ3M?oc=5",
   "next": "further expedition details",
   "next_date": "2027-01-10",
@@ -550,8 +550,8 @@
   "first": "2026-12-26T11:39:33+00:00",
   "last_check": "2026-12-28T03:53:07+00:00",
   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1oaWNDRklmcmhEcDlmUkpqd21LTFpRaVNCT1NMNHR5enpaM0hoOUxuRGEzSUpidkpXRTRraTBsb1FMMFFYLVU0ck9KWTgyd1FJaHFyYUY4WWd5ZDhjNkJXMUtzYXFSMnlGOXVhMGJn?oc=5",
-  "next": "Official investigation report from Indonesian aviation authorities",
-  "next_date": "2027-01-15",
+  "next": "NTSB or aviation authority report",
+  "next_date": "2027-01-27",
   "niche": "FLIGHT",
   "one_line": "An Airbus A320 was forced to make an emergency landing after flames erupted from an overhead bin.",
   "topic": "Airbus A320 overhead bin fire",
@@ -2260,6 +2260,16 @@
    }
   ]
  },
+ "bc-coast-windstorm": {
+  "added": "2026-12-28T04:22:13+00:00",
+  "first": "2026-12-27T05:52:24+00:00",
+  "last_check": "2026-12-28T04:22:13+00:00",
+  "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNdnM3YnhGd1lxNGVZb3NUblp3S0NoRVFmVUtqSi1jS0JfU2JJVTl2YWh1X0l6RTZKMHNKZnFGdnl1TGowQ1BDZi1JVUZnYlVGRXBYYjhVZ2ZUajNrWGwzbWxkUndBR21kcFRyLThJbDhlSnZ6UUoyX2F6UjBvWnByZGV0Yld4WVh2ajM3V01TaFczM01tZ3pRZ1B1N2lNUDkzNUE4dlBGNm1HX19nMG5fYnJTbjFpeldRblN6aTJ3SzlqRTRZWFBlb2cwaUMzOFAwWnlFUmxSeVU2ZklVcUpMTUtXMjFfQkc2MEZ5TGFZdjdkUVdGNmZqanln?oc=5",
+  "niche": "WEATHER",
+  "one_line": "Thousands are without power and ferry services have been cancelled due to a severe windstorm on the British Columbia coast.",
+  "topic": "British Columbia windstorm",
+  "waves": []
+ },
  "bc-windstorm": {
   "added": "2026-12-27T10:18:47+00:00",
   "first": "2026-12-26T17:51:22+00:00",
@@ -3635,7 +3645,7 @@
    "china-pulls-cnn-nvidia-report"
   ],
   "first": "2026-12-19T18:10:24+00:00",
-  "last_check": "2026-12-25T04:09:23+00:00",
+  "last_check": "2026-12-28T04:22:13+00:00",
   "link": "https://youtu.be/KCIfANQT4D8",
   "next": "Media network updates",
   "next_date": "2026-12-22",
@@ -3756,11 +3766,11 @@
   ],
   "first": "2026-12-26T20:22:00+00:00",
   "last_check": "2026-12-28T02:25:09+00:00",
-  "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQZ2tSMjZBRThKOExKaWs0VDFaQnQ0VnVEa2MwRlZkMERzQXBXYTYxRWp6dzMzaXVaX0Mzc0RjejVpNHlua1BZM0RSS0F6ODkyWVVObWd6QXVacFVKNXN6SHdtZVJQT3h5bHRDZE9hZGgwdzRWYlFmN0tZa1I0bXRtbzNmY1M1TTlrMzRyZmN5RXk1dFVlQlM0Qm1jRmhqd2owY1JZRUVDSHhmMVFsTmRlUS1fX0g2WTNQS21JYks1T2JvdFNVWVIxYjI0QlNjS0RDRDUwQ0d6dTRPdmZ5b2xEUVZsNjJhTGpRMjBUZGdna2tnNEVTVkE?oc=5",
-  "next": "storm landfall and damage reports",
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbUFHUWtkRjUwWHh6Mlc1MXBJdUI2WEduWlJpUWo3MG9NZThDejJJdlcwQmE2Q1hVd3lNajhKNHpZLVVDSnVaQ3M3dU1mSU5uRGdkd3g3QUMwVUNtMmZta3NZMXI1ZmotTlBCLWRlck8ydWh6RkdlNmRNVDFqNExYRnlpSGsxWVg0aDhLVTFyTU55R0hRVTNZVmxjMllIZno5ZEk0LQ?oc=5",
+  "next": "power restoration updates",
   "next_date": "2026-12-29",
   "niche": "WEATHER",
-  "one_line": "A powerful nor'easter has triggered a state of emergency in New Jersey, bringing high winds and coastal flooding to the East Coast.",
+  "one_line": "A powerful nor'easter is bringing snow, 60 mph wind gusts, and flooding to the East Coast.",
   "topic": "Christmas 2026 nor'easter",
   "waves": []
  },
@@ -4659,6 +4669,28 @@
     "outlets": 4,
     "size": 8,
     "what": "Congress successfully overrode the presidential veto of the Epstein Transparency Act, passing the records disclosure bill into law."
+   }
+  ]
+ },
+ "connecticut-bomb-cyclone": {
+  "added": "2026-12-28T04:22:13+00:00",
+  "first": "2026-12-27T14:49:21+00:00",
+  "last_check": "2026-12-28T04:22:13+00:00",
+  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMEFyUTN4TnVaZ2F0QThXVUhJV2pkdFU3OFZ0YnZEazBibHlna2NzSFhkM2FXMml2dGRjYmdwZ3Rlam9YVVBDRjg0emN0TFdwRGtubDZCQzVKR0xXVnlFaDBMUTFBSUJ5TTNDeHRXVWNwbmtVb2N5YjdfYnFRU1Y4QmFpSW43dmhPYnRUSmRqdXRRQTJvS0kxSnlQbkZwQXdSdGY0?oc=5",
+  "next": "Power outage reports and storm damage assessments",
+  "next_date": "2026-12-29",
+  "niche": "WEATHER",
+  "one_line": "A bomb cyclone is expected to bring 60 mph winds and flooding to Connecticut on Monday.",
+  "topic": "Connecticut bomb cyclone",
+  "waves": [
+   {
+    "at": "2026-12-28T04:22:13+00:00",
+    "headline": "State of emergency declared as nor'easter threatens 60M+ with rain, snow as bomb cyclone potential looms",
+    "kind": "other",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOT3BpNTJRMVRSV29Kd0xOWUppaktxeldXa0dWbHZ6dVNsWXJxYXdSY1FKY2Q4VnpyLW1tUTdnM1lXLTZQWDdZR1EtTjgzc2JYS3JKcDBJMnptN0w2Y05ua2NXX1BubUYtVkZhcXlWaWc2VFAtZXFEMW16RFlOMUlFbTc4RnJ4M3QwSzg4aGtBUUpsRmZsUXfSAZsBQVVfeXFMTmQ0UHFqUG1KSWVvYVpFOFpMWWQwY0hqV19iM1dPanlfVllld2FGRVlzU0NyQkpTYzVveHhXV0FLSXFCdGpiMjdxQnhEb2ZJMFZfX3ZXZXd3ZlJENTJldkRXQjhiYXBaUzcyOTZUbjV0U1NIdTg5a29GSUlTcHRZaXNfVlVvcU9oeUlDNHFRS1Y5YzlYazhpV2NfZ0k?oc=5",
+    "outlets": 4,
+    "size": 7,
+    "what": "The Governor of Connecticut has officially declared a state of emergency in anticipation of the incoming bomb cyclone."
    }
   ]
  },
@@ -7188,7 +7220,7 @@
  "florida-plane-crash-9-dead": {
   "added": "2026-12-18T12:37:01+00:00",
   "first": "2026-12-18T10:00:00+00:00",
-  "last_check": "2026-12-25T04:09:23+00:00",
+  "last_check": "2026-12-28T04:22:13+00:00",
   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPc0F4SFV0YTRvTUFZV1hWcm8yYjJNQjBveGU3R2ktSklYMThMa2NxOXdRaTVGb09qT3hRWWp1WjFSWWFpWUVsQmkzOVhrZXhGSjRHRGNlUTJRRHlOZVcyMWg3LXFCM0lEVEZlekxZQXNFdXl6Vi0xdm8yZm1QMExYN0NDSjdJRzN4V0JTLWdfWVgycWFHc0cwTE1NOWdfVVZ6ajRCbEF2VktlVkRlRUZmdEd3RUczRXBoSVU0R2pGSkUwOURHSVFn0gHbAUFVX3lxTFBqTHNFaEJRRnJhTENlcTJJd3FiZDBlOUxtS19VQ0pqd1oySzV1REVVWUZKLWdITXZWejdRdHBmS2JickV3cjJ6V2VZT3M5bnZuRGJCX1NTTE9CLUZQelRHaGdwSDRsUlA5Sm9DbkEwdjdSNUExcmV6dnM3NS1DSllXbHpqOUhMblZVZzREUWV4T09ORUNxMHJVRWl2ZHkza1N0aUNoQklTSWJsTVBOS1Q0dUlGMkdTMjZHLVZYVnY4M2ZaNlpwZXo3djJtQzZBYzdfazltLThKWEliNA?oc=5",
   "niche": "FLIGHT",
   "one_line": "Investigators reveal what happened before a Florida plane crash killed 9 people.",
@@ -9882,7 +9914,7 @@
   "next": "NTSB preliminary report",
   "next_date": "2027-01-28",
   "niche": "ENG",
-  "one_line": "A warehouse in Laredo collapsed, with new 3D reconstruction details emerging.",
+  "one_line": "A warehouse in Laredo collapsed, with new 3D reconstruction details released.",
   "topic": "Laredo warehouse collapse",
   "waves": [
    {
@@ -12643,11 +12675,11 @@
   "added": "2026-12-27T12:44:54+00:00",
   "first": "2026-12-27T05:41:00+00:00",
   "last_check": "2026-12-27T12:44:54+00:00",
-  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMGxZbW5NVXhzdVdoQjZqdXdMZE53cV8yVGlGcW9QdWhyb1FEY0hpODFsMEtSOWlpbjRJRG5TekFoQm5jVEZDWkxkajFvSm1udjIwRy1XOHg2ZU85N0N5UkwxRmdGLTlNZWxqQmpwTUEwd3M0QmZIV2lnM0k1RHMtYUEtMW9MeThmelE?oc=5",
-  "next": "preliminary investigation report",
-  "next_date": "2027-01-28",
+  "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPVEtwX0dsTFJwQzBlXzlXRkZkQllNUU1XV0lYTk1xNGZ4ZHBHeFB1M1FxQVVibEdSVkFVeHFObEhPQnFTckVNMERHOV93QzAxZTlGZERJanNTWGpWNWhraFZsazlvNlhpN2hkYVB4NURXZVZkeUZMZHRGU2RDY0dFaVp3dDd5YmpIN01UYjM0SDBWRlJqVmVjYnN1UWd1MjRBOEZ1WVlUMUFfRU9SeXJhUFo1V211SUxBMUlQV0l3RkgtOE1BM3ZFMG1ISUZQai0zNGMwekx2VDNuWEVkc1NTdkFkaENqdTI10gHwAUFVX3lxTE5KeTl2UVJWWXpmMGRBWjJob1VWRG5LN2c3X3lsR1RhOXNGcVQ2VGprM05nZVBYSmItRWl4TVpmTlVfdndZLVN3aE5NZFdBakpuWVdpSVk4RkJFd19vZGpUUzVxOW04MlF1SmxKNlRZcVZobzhvVFowdkpXNnoxQ0ZtX2ZNU1d2ME1yTC0xbDRvUHdBcHg5U2FKbFBnb3h6RnpVaTJHZmFKbGJDcGgya002ZmgzN2VNa3Bvb19LbWY0X2plcDI3V3U3ZjVHY0sxZ3lKM2l4ckUzYVZFS0NsR0Jsck5wM3N2WTNaZkgzTmEzVg?oc=5",
+  "next": "investigation report",
+  "next_date": "2027-01-27",
   "niche": "FLIGHT",
-  "one_line": "A helicopter crash in the mountains of Nepal has killed all four people on board.",
+  "one_line": "A Simrik Air helicopter carrying heavy equipment crashed in Dolakha, Nepal, killing all 4 people on board.",
   "topic": "Nepal helicopter crash",
   "waves": [
    {
@@ -13968,7 +14000,7 @@
  "our-flagler-biplane": {
   "added": "2026-12-18T16:25:32+00:00",
   "first": "2026-12-01T00:00:00+00:00",
-  "last_check": "2026-12-27T22:01:14+00:00",
+  "last_check": "2026-12-28T04:22:13+00:00",
   "niche": "FLIGHT",
   "one_line": "biplane crashed upside down in the surf at Flagler Beach, Florida",
   "ours": true,
@@ -14142,7 +14174,7 @@
  "our-jfk-el-al-crj": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-12-15T00:00:00+00:00",
-  "last_check": "2026-12-27T22:01:14+00:00",
+  "last_check": "2026-12-28T04:22:13+00:00",
   "niche": "FLIGHT",
   "one_line": "towed El Al 787 struck a Delta Connection CRJ-900 at JFK",
   "ours": true,
@@ -14152,7 +14184,7 @@
  "our-key-bridge-dali": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2024-03-26T00:00:00+00:00",
-  "last_check": "2026-12-27T22:01:14+00:00",
+  "last_check": "2026-12-28T04:22:13+00:00",
   "next": "Court proceedings and settlement disbursement updates",
   "next_date": "2027-01-15",
   "niche": "BOAT",
