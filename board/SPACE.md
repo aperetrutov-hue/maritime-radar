@@ -1,4 +1,4 @@
-# News board — Mon 28 Dec 23:28 Vilnius
+# News board — Mon 28 Dec 23:57 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -17,16 +17,16 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 14 outlets · first report 38 h ago · [news](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPT2lWeWh5MGJHdDRaRlJOZGNWVUlYcEszbGZXZWdiNnB4RDJOZXJPTkl5THdJOFNoTUJDNlUwQ3EzVVViSld4Q2VYcVlrMzBNaE5KMnpEeWQxTUpreG5aRGhYMXZWeVBBaHpaYXVzTGYyR1dxWnV5cndjb1A3dUFrN09FRllzSzZ0RzA4M3ZjNHBKd3d3N25yVFJuUHdxaVNIUW03aU1CM3hCejdhTHA5bXVMY3JJd2lPTzhlb1NmOUpjcFk0d2FibjlXVHY0bDRlWkpzZERqRmQ5aWhWcnJHc1A1ekRpYm5o?oc=5)
 - **56** 🇺🇸 🎥 **ISS spacewalk repairs** — Astronauts successfully completed a six-hour spacewalk to replace a failed coolant pump module on the International Space Station.
   - Angle: Astronauts complete critical ISS spacewalk to fix coolant pump · Show: spacewalk footage
-  - 12 outlets · first report 39 h ago · [news](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPT2lWeWh5MGJHdDRaRlJOZGNWVUlYcEszbGZXZWdiNnB4RDJOZXJPTkl5THdJOFNoTUJDNlUwQ3EzVVViSld4Q2VYcVlrMzBNaE5KMnpEeWQxTUpreG5aRGhYMXZWeVBBaHpaYXVzTGYyR1dxWnV5cndjb1A3dUFrN09FRllzSzZ0RzA4M3ZjNHBKd3d3N25yVFJuUHdxaVNIUW03aU1CM3hCejdhTHA5bXVMY3JJd2lPTzhlb1NmOUpjcFk0d2FibjlXVHY0bDRlWkpzZERqRmQ5aWhWcnJHc1A1ekRpYm5o?oc=5)
+  - 12 outlets · first report 40 h ago · [news](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPT2lWeWh5MGJHdDRaRlJOZGNWVUlYcEszbGZXZWdiNnB4RDJOZXJPTkl5THdJOFNoTUJDNlUwQ3EzVVViSld4Q2VYcVlrMzBNaE5KMnpEeWQxTUpreG5aRGhYMXZWeVBBaHpaYXVzTGYyR1dxWnV5cndjb1A3dUFrN09FRllzSzZ0RzA4M3ZjNHBKd3d3N25yVFJuUHdxaVNIUW03aU1CM3hCejdhTHA5bXVMY3JJd2lPTzhlb1NmOUpjcFk0d2FibjlXVHY0bDRlWkpzZERqRmQ5aWhWcnJHc1A1ekRpYm5o?oc=5)
 - **56** 🇺🇸 🎥 **ISS spacewalk repair** — Astronauts successfully completed a six-hour spacewalk to replace a failed coolant pump module on the International Space Station.
   - Angle: Astronauts complete spacewalk to fix ISS cooling system · Show: NASA spacewalk footage
-  - 18 outlets · first report 39 h ago · YT best: NASA 272K in 10.6h · [news](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPT2lWeWh5MGJHdDRaRlJOZGNWVUlYcEszbGZXZWdiNnB4RDJOZXJPTkl5THdJOFNoTUJDNlUwQ3EzVVViSld4Q2VYcVlrMzBNaE5KMnpEeWQxTUpreG5aRGhYMXZWeVBBaHpaYXVzTGYyR1dxWnV5cndjb1A3dUFrN09FRllzSzZ0RzA4M3ZjNHBKd3d3N25yVFJuUHdxaVNIUW03aU1CM3hCejdhTHA5bXVMY3JJd2lPTzhlb1NmOUpjcFk0d2FibjlXVHY0bDRlWkpzZERqRmQ5aWhWcnJHc1A1ekRpYm5o?oc=5)
+  - 18 outlets · first report 40 h ago · YT best: NASA 272K in 10.6h · [news](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPT2lWeWh5MGJHdDRaRlJOZGNWVUlYcEszbGZXZWdiNnB4RDJOZXJPTkl5THdJOFNoTUJDNlUwQ3EzVVViSld4Q2VYcVlrMzBNaE5KMnpEeWQxTUpreG5aRGhYMXZWeVBBaHpaYXVzTGYyR1dxWnV5cndjb1A3dUFrN09FRllzSzZ0RzA4M3ZjNHBKd3d3N25yVFJuUHdxaVNIUW03aU1CM3hCejdhTHA5bXVMY3JJd2lPTzhlb1NmOUpjcFk0d2FibjlXVHY0bDRlWkpzZERqRmQ5aWhWcnJHc1A1ekRpYm5o?oc=5)
 - **56** 🇺🇸 🎥 **Rocket Lab launch record** — Rocket Lab completed its 26th Electron launch of 2026, setting a new annual record for the company.
   - Angle: Rocket Lab Sets New Annual Launch Record · Show: rocket launch footage
   - 17 outlets · first report 30 h ago · [news](https://news.google.com/rss/articles/CBMiigFBVV95cUxPY1NsY3Azem9rRmttbEpZZURDb1F2d3NmQkdiWU5saHlWN2RTanJBMmFobDBtZkhfT3RmUEw5OWY4b3NsSjdITUdPazNFZkxlTkRXU2ZDMmN3djdqR0pwX2RrSUk1SFBMbzhaaFYxLXk3SkliRDhlM19IeFc1dzZXalhJWGFtX1EtNkE?oc=5)
 - **54** 🇺🇸 📹 **Rocket Lab launch record** — Rocket Lab closed 2026 with a record-breaking 26 Electron launches.
   - Angle: Rocket Lab sets annual launch record with 26 missions · Show: rocket launch footage · Next: Neutron rocket updates
-  - 6 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMilgFBVV95cUxOazNYLXZScy04OUQtR3p5Nk1GWWloY2U3ZVJneDRyaDBfMkNtcV82RmNmU21qSnlRVFdGUi10Z3VHT0tnUi1xcWZDV0laSWRQNTVhZVdzQTA5Z25GQXdXcW4yUUxsM1pBTWJjR1o0VnBMQTVBY0tYQUV3NGF1c3l6MEhqZnJhVmMtaE5TU0RvcHZTd2ViUlE?oc=5)
+  - 6 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMilgFBVV95cUxOazNYLXZScy04OUQtR3p5Nk1GWWloY2U3ZVJneDRyaDBfMkNtcV82RmNmU21qSnlRVFdGUi10Z3VHT0tnUi1xcWZDV0laSWRQNTVhZVdzQTA5Z25GQXdXcW4yUUxsM1pBTWJjR1o0VnBMQTVBY0tYQUV3NGF1c3l6MEhqZnJhVmMtaE5TU0RvcHZTd2ViUlE?oc=5)
 - **50** 🇺🇸 📹 **Rocket Lab 2026 record** — Rocket Lab concluded 2026 with a record 26 successful Electron launches.
   - Angle: Rocket Lab wraps up record-breaking 2026 with 26 launches · Show: rocket launch footage · Next: Neutron rocket debut
   - 33 outlets · first report 30 h ago · YT best: Fox News Clips 35K in 7.2h · [news](https://news.google.com/rss/articles/CBMimAFBVV95cUxOVlhBVHhzYTJfM1ZWNVZ4cFAzVFJaUWxyWmNScFR2SzZvUEcwYVI4alk0WE10YTN1MEZrRW84NnR3U3kwY19vYWNGRVBQT3lrRFQ0Vy02cURLZFAwRF9uTjlOUlYyaFBBbnRkWDhSUENYalc1d0dydzU2bklZaks5cjlZNHV5a2Y0UVJZcDNtZnVyQWw3SzNPdQ?oc=5)
