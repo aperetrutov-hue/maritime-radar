@@ -1,4 +1,4 @@
-# News board — Mon 28 Dec 12:15 Vilnius
+# News board — Mon 28 Dec 12:44 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -26,16 +26,16 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 25 outlets · first report 42 h ago · [news](https://news.google.com/rss/articles/CBMiugFBVV95cUxQMHpHQzA2YW5HblB1Ui10N3o1OWZXMlNpc3FzMjVMcFg3eTJ2ajBQWXh0bkx6cS1uVGk0S00wdHVydF9iaDhqODdZend3QW1SUmYxcGlPNy00TWRBRFdjX1dPRkg5WnNvQlYwRlE5cXVoandzdjB3Y1NaaUtFM3laYXdOYnRpeFl4R0FLU1VHc1BObDhrR3VkdVhLSHM1QjlFeVNsWDhUZHN2WjYyeWNpaDZ4bkk1RWt2Smc?oc=5)
 - **49** **Maybank cyberattack** — Maybank Singapore suffered a cyberattack resulting in S$227,000 stolen from 138 customer accounts.
   - Angle: Maybank Singapore breach drains S$227,000 from 138 accounts · Show: none
-  - 14 outlets · first report 18 h ago · [news](https://news.google.com/rss/articles/CBMitgFBVV95cUxPSlpYakdDQjdVYWc0NHZNZlgtTm5EdGxoSXFnNk8zUll6OUY4eTdoc3BlOG5OanNWWE45bzdOUklxbUFmTnlSUFhKRjdVY0JZVEYyTTdUbVhHWUkwX0dYWEN4elM5Ymc4cGk2b0hmcW9McE1GUE10YlMyLW9qLVJMUjBIWllRd0hFWVJqZ3Ftc1Y1LThpaElqUXFWNmFJczBYcnp0RUl1VmNMd0JmRjd1MU00RlA4d9IBtgFBVV95cUxOTnFkU1A3T1BGeWliajJGdVdsc2drNmZ0c2h5NUJpM0o2MVh5WjBNb0dMQUtVUUpJNW5FNTFpdFZGblFnRDNScnR2cl9mMVJwdUNRdnZuSnAzaW5oOUpiMDJEMjhHSnYxdWU0WWJnVEJYYUQxbEd2LWFBcGtxa1pqSHNjV2tVR0IzQTh6Y2EzM2dWRWx3bkdwUnE3R3lFMWFZVFZtYUcxLXgtLUJ1MGVLdmNXV2Jndw?oc=5)
+  - 14 outlets · first report 19 h ago · [news](https://news.google.com/rss/articles/CBMitgFBVV95cUxPSlpYakdDQjdVYWc0NHZNZlgtTm5EdGxoSXFnNk8zUll6OUY4eTdoc3BlOG5OanNWWE45bzdOUklxbUFmTnlSUFhKRjdVY0JZVEYyTTdUbVhHWUkwX0dYWEN4elM5Ymc4cGk2b0hmcW9McE1GUE10YlMyLW9qLVJMUjBIWllRd0hFWVJqZ3Ftc1Y1LThpaElqUXFWNmFJczBYcnp0RUl1VmNMd0JmRjd1MU00RlA4d9IBtgFBVV95cUxOTnFkU1A3T1BGeWliajJGdVdsc2drNmZ0c2h5NUJpM0o2MVh5WjBNb0dMQUtVUUpJNW5FNTFpdFZGblFnRDNScnR2cl9mMVJwdUNRdnZuSnAzaW5oOUpiMDJEMjhHSnYxdWU0WWJnVEJYYUQxbEd2LWFBcGtxa1pqSHNjV2tVR0IzQTh6Y2EzM2dWRWx3bkdwUnE3R3lFMWFZVFZtYUcxLXgtLUJ1MGVLdmNXV2Jndw?oc=5)
 - **47** 🇺🇸 **Coinbase cyberattack** — Coinbase confirmed hackers exploited a platform bug to steal corporate funds.
   - Angle: Coinbase hit by cyberattack, corporate cash stolen · Show: -
-  - 4 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMirwFBVV95cUxQRHZSS2VKQzBtQndRc2ZnR3QzWnFyQ0lHNFAxV3gzcW9hZlF1LXJCMEx6UEgzSTJhYWJXLWZBSXR5YklhMnYtUEpEM00tWWZKdjRaakg1SkFIQ0xsOFQ4RTU5UnZuTDUwWUhkSnVBTl9ZMzhBTGdpWU9yUVA4UF9iNlU1NzNWdkVHVlhjRUd4ejkydUtBSlIxUHJqd0w3bzVmX2pjRXlFZG1HbDNDTTFr?oc=5)
+  - 4 outlets · first report 37 h ago · [news](https://news.google.com/rss/articles/CBMirwFBVV95cUxQRHZSS2VKQzBtQndRc2ZnR3QzWnFyQ0lHNFAxV3gzcW9hZlF1LXJCMEx6UEgzSTJhYWJXLWZBSXR5YklhMnYtUEpEM00tWWZKdjRaakg1SkFIQ0xsOFQ4RTU5UnZuTDUwWUhkSnVBTl9ZMzhBTGdpWU9yUVA4UF9iNlU1NzNWdkVHVlhjRUd4ejkydUtBSlIxUHJqd0w3bzVmX2pjRXlFZG1HbDNDTTFr?oc=5)
 - **47** 🇺🇸 **Orlando Health cyberattack** — Orlando Health confirmed that an AI-powered Artex cyberattack caused a week of hospital IT disruptions.
   - Angle: Orlando Health Confirms AI-Powered Cyberattack Disrupted Hospital Systems · Show: none · Next: investigation report
   - 9 outlets · first report 41 h ago · [news](https://news.google.com/rss/articles/CBMiV0FVX3lxTE56aHZDRmZ1R3FQam1wTnU3cFhGS1d5a2xoX0dTVHNFWTdScEhBNkF6Qk9SNTdmSm55WklqdW1QMUxhWE9OVXVTYUhwMkswS05nVFVvczBISQ?oc=5)
 - **43** 🇺🇸 **Blackboard global security outage** — Blackboard has taken its learning platform offline worldwide following a major security incident.
   - Angle: Blackboard platform goes offline worldwide due to security incident · Show: none · Next: service restoration
-  - 4 outlets · first report 45 h ago · [news](https://news.google.com/rss/articles/CBMihgFBVV95cUxPUVVZNGEtUWY2dDlmYy1ranJaNVJxaUFZWl82ejlpOElxWEp0YkdvamQ0cVNrWE03cW94UU5PQnU0QlJvNHNhQVg3aklDS2d3TV9IbFhGbE9xdlU1dFpEUWF6alBob2lOZHo2ZW9Qa01lWThaR3dvdjZ2UmhzVjFQX19ZVXNwUQ?oc=5)
+  - 4 outlets · first report 46 h ago · [news](https://news.google.com/rss/articles/CBMihgFBVV95cUxPUVVZNGEtUWY2dDlmYy1ranJaNVJxaUFZWl82ejlpOElxWEp0YkdvamQ0cVNrWE03cW94UU5PQnU0QlJvNHNhQVg3aklDS2d3TV9IbFhGbE9xdlU1dFpEUWF6alBob2lOZHo2ZW9Qa01lWThaR3dvdjZ2UmhzVjFQX19ZVXNwUQ?oc=5)
 - **43** **Vodafone data breach** — Vodafone UK has confirmed a cyber attack that resulted in a breach of customer data.
   - Angle: Vodafone UK Hit by Major Cyber Attack · Show: none
   - 4 outlets · first report 19 h ago · [news](https://news.google.com/rss/articles/CBMirAFBVV95cUxQdVR3UEpPTDBqYmpsWm5wMmVEVGNPbkNUY3ZkM2VoU2NPSlhRbEtCS1o1ekJTRGdKTWtENG9YZjZoMXZXMVZ0UFRTZ1FuSDk4YUZQSGlDTGdyU2xJTHU2Y1MwOFdVaWhWVVp2ME54UnhBTFE5RFQyNTRwUjdOQnZWMzVWbUlCTEM0N2lyYmRyXzBuMmEwY0daRHhrTzlnamszVEJOQy1VaFBrZGEx?oc=5)
@@ -44,4 +44,4 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 27 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMiogFBVV95cUxNR3FyN3hTaWtXbG9KazNlcWp1NVJvdUdhNFpKbnR6VHd0YVJSdnowd2E0T2RFN0JrX2NhWDN1NEx0WnR3WXp2SmVyLWN4RVVmNjdfcjR4MEdGRXE2MUN2bDAwdUtxVEhqNjhmQTZnaDRxejZJc0J3VWlVQldRUHo3bTNFQmJFeHNUMWZGYy1GbVZsMXF0X3ZrRXlnMXduSWRuYkE?oc=5)
 - **41** 🇺🇸 **Blackboard security incident** — Blackboard took its learning platform offline worldwide following a security incident.
   - Angle: Blackboard learning platform goes offline worldwide · Show: logo/statement · Next: Security breach details
-  - 4 outlets · first report 45 h ago · [news](https://news.google.com/rss/articles/CBMihgFBVV95cUxPUVVZNGEtUWY2dDlmYy1ranJaNVJxaUFZWl82ejlpOElxWEp0YkdvamQ0cVNrWE03cW94UU5PQnU0QlJvNHNhQVg3aklDS2d3TV9IbFhGbE9xdlU1dFpEUWF6alBob2lOZHo2ZW9Qa01lWThaR3dvdjZ2UmhzVjFQX19ZVXNwUQ?oc=5)
+  - 4 outlets · first report 46 h ago · [news](https://news.google.com/rss/articles/CBMihgFBVV95cUxPUVVZNGEtUWY2dDlmYy1ranJaNVJxaUFZWl82ejlpOElxWEp0YkdvamQ0cVNrWE03cW94UU5PQnU0QlJvNHNhQVg3aklDS2d3TV9IbFhGbE9xdlU1dFpEUWF6alBob2lOZHo2ZW9Qa01lWThaR3dvdjZ2UmhzVjFQX19ZVXNwUQ?oc=5)
