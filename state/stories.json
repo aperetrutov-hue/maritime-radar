@@ -12255,6 +12255,41 @@
   "topic": "Tourist bus tanker collision",
   "us": false
  },
+ "namhae-hadong-fishing-boat-capsizing": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-28T04:02:41+00:00",
+  "brk_score": 45,
+  "first_seen": "2026-12-28T04:02:41+00:00",
+  "headlines": [
+   "Fishing Boats Capsize or Flood at Ports in Namhae and Hadong; No Casualties"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-28T04:02:41+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBnc29nUnRiT1d1czVZTWs2R0xVVkRhcXFyZXNLTHUxWmpldEVpc2pxbU9qWnlPTkZpZkliV2ptbHF1QTRjaUVDMUNFMnNjVDRvY2pLTFJEcFdRckNGNE1SeVo3UTY?oc=5",
+   "published": "2026-12-28T02:13:05+00:00",
+   "title": "Fishing Boats Capsize or Flood at Ports in Namhae and Hadong; No Casualties"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBnc29nUnRiT1d1czVZTWs2R0xVVkRhcXFyZXNLTHUxWmpldEVpc2pxbU9qWnlPTkZpZkliV2ptbHF1QTRjaUVDMUNFMnNjVDRvY2pLTFJEcFdRckNGNE1SeVo3UTY?oc=5",
+  "names": [],
+  "one_line": "Multiple fishing boats capsized or flooded at ports in Namhae and Hadong with no casualties reported.",
+  "recent": [
+   {
+    "published": "2026-12-28T02:13:05+00:00",
+    "source": "아시아경제",
+    "trade": false
+   }
+  ],
+  "score": 45,
+  "sources": [
+   "아시아경제"
+  ],
+  "title": "Fishing Boats Capsize or Flood at Ports in Namhae and Hadong; No Casualties",
+  "topic": "Fishing boat capsizing",
+  "us": false
+ },
  "nantucket-air-ambulance-crash": {
   "alerted": null,
   "big_sent": false,
@@ -20881,37 +20916,6 @@
     "ratio": 1.2,
     "title": "Most Incredible Cruise Ship Videos Ever Captured in 2026, Ep 14",
     "views": 74700
-   }
-  ]
- },
- "yt-hamilton-class-coast-guard-cutters-history": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -7,
-  "first_seen": "2026-12-21T03:55:19+00:00",
-  "headlines": [],
-  "hot": null,
-  "kind": "evergreen",
-  "last_seen": "2026-12-21T03:55:19+00:00",
-  "link": "https://youtu.be/2limGUPBX7A",
-  "names": [],
-  "one_line": "A retrospective look at the history and final disposition of the twelve US Coast Guard Hamilton-class cutters.",
-  "recent": [],
-  "score": 49,
-  "sources": [],
-  "title": "Where Are All 12 Hamilton-Class Cutters Now?",
-  "topic": "Hamilton-class Coast Guard cutters history",
-  "us": false,
-  "yt": [
-   {
-    "channel": "Final Berth",
-    "hours": 239,
-    "id": "2limGUPBX7A",
-    "published": "2026-12-12T21:45:21+00:00",
-    "ratio": 2.7,
-    "title": "Where Are All 12 Hamilton-Class Cutters Now?",
-    "views": 50560
    }
   ]
  },
