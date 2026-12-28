@@ -2551,36 +2551,6 @@
   "topic": "Carnival cruise bookings and high prices",
   "us": true
  },
- "carnival-liberty-year-round-brooklyn": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -26,
-  "first_seen": "2026-12-21T15:38:47+00:00",
-  "headlines": [
-   "Carnival Cruise Line to Sail Year-Round From Brooklyn for the First Time"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-21T15:38:47+00:00",
-  "latest": {
-   "link": "https://maritime-executive.com/article/carnival-cruise-line-to-sail-year-round-from-brooklyn-for-the-first-time",
-   "published": "2026-12-20T14:29:30+00:00",
-   "title": "Carnival Cruise Line to Sail Year-Round From Brooklyn for the First Time"
-  },
-  "link": "https://maritime-executive.com/article/carnival-cruise-line-to-sail-year-round-from-brooklyn-for-the-first-time",
-  "names": [
-   "Carnival Liberty"
-  ],
-  "one_line": "Carnival Cruise Line announces that Carnival Liberty will sail year-round from Brooklyn for the first time.",
-  "recent": [],
-  "score": 35,
-  "sources": [
-   "The Maritime Executive"
-  ],
-  "title": "Carnival Cruise Line to Sail Year-Round From Brooklyn for the First Time",
-  "topic": "Carnival Liberty year-round Brooklyn",
-  "us": true
- },
  "cattle-smuggling-arrest": {
   "alerted": null,
   "big_sent": false,
@@ -2647,40 +2617,6 @@
   ],
   "title": "Cavorite X7 hides its lift fans to fly like a plane",
   "topic": "Cavorite X7 aircraft",
-  "us": false
- },
- "cedar-cove-cargo-ship-scrapping": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -46,
-  "first_seen": "2026-12-21T15:38:47+00:00",
-  "headlines": [
-   "Weather is having an impact on scrapping the final portion of a grounded cargo ship in Cedar Cove"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-21T15:38:47+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPUEpDbU9LLUZiV3J4RlU4NExzQzFiZE5QR2FBMVpYQk1PWHM2eWFVYzZ1VVYxS2M2ZEtMcTJ0a3gtdHNVWTZjV2tkTlVqbmJNS1Q4Z3VYN0gwVFUyRGota2hXSm1MMzNBM2MzaFY5eEJJejVQZ2E1RS03LVN0dU1YaDQ3bHZ3RERhOGt4NXZLUXJaUWxoVW1BUHVKbWJaN1I0bWY3V2o0NlFIT1dWSmVOWEUyLV9MOXd3T3Flc3JYWElPYjZCVUk1YlVB?oc=5",
-   "published": "2026-12-21T15:34:25+00:00",
-   "title": "Weather is having an impact on scrapping the final portion of a grounded cargo ship in Cedar Cove"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPUEpDbU9LLUZiV3J4RlU4NExzQzFiZE5QR2FBMVpYQk1PWHM2eWFVYzZ1VVYxS2M2ZEtMcTJ0a3gtdHNVWTZjV2tkTlVqbmJNS1Q4Z3VYN0gwVFUyRGota2hXSm1MMzNBM2MzaFY5eEJJejVQZ2E1RS03LVN0dU1YaDQ3bHZ3RERhOGt4NXZLUXJaUWxoVW1BUHVKbWJaN1I0bWY3V2o0NlFIT1dWSmVOWEUyLV9MOXd3T3Flc3JYWElPYjZCVUk1YlVB?oc=5",
-  "names": [],
-  "one_line": "Bad weather impacts the scrapping of the final portion of a grounded cargo ship in Cedar Cove.",
-  "recent": [
-   {
-    "published": "2026-12-21T15:34:25+00:00",
-    "source": "100.1 BayFM",
-    "trade": false
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "100.1 BayFM"
-  ],
-  "title": "Weather is having an impact on scrapping the final portion of a grounded cargo ship in Cedar Cove",
-  "topic": "Cargo ship scrapping weather delay",
   "us": false
  },
  "celebrity-ascent-award": {
@@ -3335,24 +3271,24 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-25T20:05:10+00:00",
+  "brk_at": "2026-12-28T15:56:24+00:00",
   "brk_score": 60,
   "eff": 60,
   "first_seen": "2026-12-23T05:16:40+00:00",
   "headlines": [
-   "Christmas on Bondi Beach canceled as wild weather hits Australia",
    "LIVE UPDATES: Crews work to recover from Christmas Eve storm aftermath across the Hudson Valley",
    "DC Weather: Flood and winter storm watches issued ahead of powerful coastal storm",
    "Nor’easter warning: 65 mph winds are closing in on Boston",
    "46 cm of snow in 2 days: Korea braces for freezing lows & ice festival season",
-   "Cleanup continues across B.C. after holiday storm triggers outages and cancellations"
+   "Cleanup continues across B.C. after holiday storm triggers outages and cancellations",
+   "Traffic Signals Out On Route 37 In Toms River Amid Storm"
   ],
   "hot": null,
-  "last_seen": "2026-12-28T07:38:22+00:00",
+  "last_seen": "2026-12-28T15:56:24+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE81QXZIMFFZd1QwcXVYeG5CbVRjcUFyX0pBZ01sZ1V4VFQtbkVRR1A1dFE4aTJ0bG84ZTdTRVVPREltNVZ1dUpfRnAtOGxpbTZpcnk0SjJUaHVpR3PSAVZBVV95cUxPLWRCbl9lR1VHNkFfSjhWd0RtaFBlOEJ6Rmp0bXJkTG5pdjZ3Qm9GRERvVDkzZEIyaHZTT0xBRWg5U1B4OWZESFZVTUtsdU42eU5MUXNrQQ?oc=5",
-   "published": "2026-12-28T05:30:19+00:00",
-   "title": "46 cm of snow in 2 days: Korea braces for freezing lows & ice festival season"
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSi1tU1Vjd2NNTXZxYzd6bUlGVUU2OTRqVHlJRkYtMGpHS2hRN1Y4dmRhZ3RjM2dEOS11ektmUzJ3SFIwNDhrN29OaTc4bVJqaHVsRWRYNkZsUm1NTFNHTXR0OWo0YTh2Yi1SVHlmVm1fWW4wZHpXMUkzQWVrckxxVDFqLXc0bXBLdFd6djk3Skp4VlHSAawBQVVfeXFMTmRBSTI5cVhuS3VWeTI1OUxNN3JsLWxQSjNVUUpPaHB5NkQ3WmU4X2NjV0JvRU93dlJ6ZldPQWFVTWs1R0VwN0ZPNWRSai1mMW0xUjNEdktQTEVJenZ6cV90dzRLaFVRWk94S0hxbGMwRzZmc0VJZjRlUWtLaHVTNU1wb3NhdGx2SDRPN1RBODhFdXFXNDlMTm1mYXhYcHoyZGZZMEotdjJFMzJaTQ?oc=5",
+   "published": "2026-12-28T15:34:39+00:00",
+   "title": "Traffic Signals Out On Route 37 In Toms River Amid Storm"
   },
   "link": "https://www.cruisehive.com/cold-front-forces-royal-caribbean-to-cancel-christmas-day-at-cococay/228793",
   "names": [],
@@ -3361,6 +3297,11 @@
    {
     "published": "2026-12-28T05:30:19+00:00",
     "source": "K-VIBE",
+    "trade": false
+   },
+   {
+    "published": "2026-12-28T15:34:39+00:00",
+    "source": "Patch",
     "trade": false
    }
   ],
@@ -3378,7 +3319,8 @@
    "헤럴드경제",
    "News12 | Westchester",
    "Rolling Out",
-   "K-VIBE"
+   "K-VIBE",
+   "Patch"
   ],
   "title": "Cold Front Forces Royal Caribbean to Cancel Christmas Day at CocoCay",
   "topic": "Christmas storm preparations",
@@ -5190,20 +5132,20 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-28T15:36:54+00:00",
+  "brk_at": "2026-12-28T15:56:24+00:00",
   "brk_score": 65,
   "eff": 65,
   "first_seen": "2026-12-24T05:32:48+00:00",
   "headlines": [
-   "Cocaine concealment on ships raises security concerns for crews and owners",
    "1.5 Tonnes of Cocaine: NACOC explains suspicious vessel movements",
    "Cocaine on tug from Takoradi was likely loaded at sea, not in Ghana, NACOC says",
    "Four Malaysians Held In China After 230 Kg Of Suspected Cocaine Found On Yacht",
    "Krebs Geo cocaine seizure: NACOC traces suspected drug shipment from Takoradi to Spain",
-   "P72 million worth of smuggled cigarettes seized in Zamboanga Sibugay"
+   "P72 million worth of smuggled cigarettes seized in Zamboanga Sibugay",
+   "Four Malaysians detained in China after 230kg suspected cocaine found on yacht on Christmas day"
   ],
   "hot": null,
-  "last_seen": "2026-12-28T15:36:54+00:00",
+  "last_seen": "2026-12-28T15:56:24+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQmZESEtNTUVISkdjLVMzcW9URDVkSlhzMkdUb0lMcGNzbFBSd1Y2dnkyM1BoT21fZVBOS05kTlN5U0FjeHBxUEU0SC1MSlNBUG5kWGhBblZ3UmNvVm9nNXV2TmNDZ0VHUzVJNXBFVHJSdDJCcE8wbGxvZmVicXBNSS1PUTJRWElmbTRoNTRTUW9GQ0V4YkEwYU9zMlUyZFBVZHRmNVNERTd5anNKLV9WV0VHa1c0Q1NWd28tNGM0T09rd0ZVNkVSNGdvNi0xZ0HSAdQBQVVfeXFMT25nc2w2bEEzVjBDWEhqdUJjV3MwdnBfeG1xLWdWY29zSmRtV3JsYWJHdm9yUURtQTBzMUFQU1FGVklxZTZWdFJSMl9oMVBoVmdXY3NFREVucE9uMjRYdFptTkJsOG02T1RvbmljTmphajFkTFVESXZuaDg4eUdSdWx0NXU1Q09kMjVCMUFhb2U0Mk9INVJydTZFNWRrZ0xzM0tibUFLWTFPQzVVTG10OG5LLWNpSmtadFBNVThwaGVQX0J3Mkcwb3hQX0FQbkxkWjRJby0?oc=5",
    "published": "2026-12-28T15:25:52+00:00",
@@ -5293,6 +5235,11 @@
    {
     "published": "2026-12-28T15:25:52+00:00",
     "source": "GMA Network",
+    "trade": false
+   },
+   {
+    "published": "2026-12-28T14:59:00+00:00",
+    "source": "Newswav",
     "trade": false
    }
   ],
@@ -5644,42 +5591,6 @@
   "title": "Five weeks underwater, sunk shrimp boat off Little River shows early reef growth",
   "topic": "Shipwreck coast pollution",
   "us": true
- },
- "europa-2-kenya-maiden-arrival": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -36,
-  "first_seen": "2026-12-21T15:38:47+00:00",
-  "headlines": [
-   "Maiden Arrival in Kenya Highlights Cruise Opportunities for East Africa"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-21T15:38:47+00:00",
-  "latest": {
-   "link": "https://maritime-executive.com/article/maiden-arrival-in-kenya-highlights-cruise-opportunities-for-east-africa",
-   "published": "2026-12-21T15:37:13+00:00",
-   "title": "Maiden Arrival in Kenya Highlights Cruise Opportunities for East Africa"
-  },
-  "link": "https://maritime-executive.com/article/maiden-arrival-in-kenya-highlights-cruise-opportunities-for-east-africa",
-  "names": [
-   "Europa 2"
-  ],
-  "one_line": "Luxury cruise ship Europa 2 arrives in Kenya for the first time, boosting East African cruise tourism.",
-  "recent": [
-   {
-    "published": "2026-12-21T15:37:13+00:00",
-    "source": "The Maritime Executive",
-    "trade": true
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "The Maritime Executive"
-  ],
-  "title": "Maiden Arrival in Kenya Highlights Cruise Opportunities for East Africa",
-  "topic": "Europa 2 cruise maiden arrival Kenya",
-  "us": false
  },
  "everglades-boat-capsizing": {
   "alerted": null,
@@ -6681,34 +6592,36 @@
   "first_seen": "2026-12-28T03:23:36+00:00",
   "headlines": [
    "Worker Falls to His Death During Block Transport at Hanwha Ocean Geoje",
-   "Worker Dies in Hanwha Ocean Geoje Accident"
+   "Worker Dies in Hanwha Ocean Geoje Accident",
+   "Worker dies following collision at Hanwha Ocean shipyard"
   ],
   "hot": null,
-  "last_seen": "2026-12-28T08:27:28+00:00",
+  "last_seen": "2026-12-28T15:56:24+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5qZWw0WGRxODZZd3JmaUkwcFVWcHdPaXgxOXlVN0VxbkhWcEtRZ0E2SHN3NExMeVNzNWZtbFVHaHBsZ2lCbXdkZ3o4S0RXOFRSdElyZHQyQXJuMllLcHlRNWNmNGVPYnFHWVFoNTRYUVg2MmY3?oc=5",
-   "published": "2026-12-28T06:30:00+00:00",
-   "title": "Worker Dies in Hanwha Ocean Geoje Accident"
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZTFuc0lVLWJoTkxlcXZnY1Z2T056aXZaOUNpYzZvZjRqS2JJVFNYWGc0YV9DeWhQRWFDMHlrc2Ftc3BrQVVQcWZBTkkwbTB2M0dKS0NZVElsemxKNExhdDAtaVNBaXpOemRzX1c1OU5BUE5hOTRjdkxqZkxCdk9jSlE5Rll4N3M?oc=5",
+   "published": "2026-12-28T14:31:30+00:00",
+   "title": "Worker dies following collision at Hanwha Ocean shipyard"
   },
   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONGQ3eEZISzVaYXBhenR4cVdiZ1lDUkg4MUZXZ1llT2tmZ1JYQ0I5TnBsSm12LXhGMDVVaDRTdklLczlTeWt4M0ZjNnVJSjBhY2M5aVpBN2R1UFFTTllDUUl4NXlOOHl6Q1o0ZHVYT2s2NG80YXJOSTZTNC1kLTVURzJqcnJEN05UT3B6YkJjZTdLczN2Tldsb3Q0WkdaMEtva0pKSnpZSFlad2R5WXc?oc=5",
   "names": [],
   "one_line": "A worker died during a block transport operation at the Hanwha Ocean shipyard in Geoje.",
   "recent": [
    {
-    "published": "2026-12-28T02:44:00+00:00",
-    "source": "The Maritime Executive",
+    "published": "2026-12-28T06:30:00+00:00",
+    "source": "Businesskorea",
     "trade": false
    },
    {
-    "published": "2026-12-28T06:30:00+00:00",
-    "source": "Businesskorea",
+    "published": "2026-12-28T14:31:30+00:00",
+    "source": "safety4sea",
     "trade": false
    }
   ],
   "score": 45,
   "sources": [
    "The Maritime Executive",
-   "Businesskorea"
+   "Businesskorea",
+   "safety4sea"
   ],
   "title": "Worker Falls to His Death During Block Transport at Hanwha Ocean Geoje",
   "topic": "Shipyard worker fatality",
@@ -6751,19 +6664,19 @@
   "eff": 45,
   "first_seen": "2026-12-24T05:32:48+00:00",
   "headlines": [
-   "Multiple people injured in traffic accident in Hangzhou, China, police say, China News",
    "Six injured in car collision at Pangala, two in critical condition",
    "One glance at the horizon and every driver knew to pull back.#tornadofootage #stormchaser #severeweather #highwayweather #dashcamstorm",
    "Water tanker mows down people waiting at bus stop in Telangana's Narsingi, 2 killed, 3 injured",
    "Family escapes with bruises after rolling vehicle on Riviera Maya highway",
-   "M40 Closure Near Oxford: Southbound Reopens as Northbound Inquiry Goes On"
+   "M40 Closure Near Oxford: Southbound Reopens as Northbound Inquiry Goes On",
+   "Single vehicle accident kills driver returning from Christmas Eve party"
   ],
   "hot": null,
-  "last_seen": "2026-12-28T15:07:41+00:00",
+  "last_seen": "2026-12-28T15:56:24+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQY2dLdlRwTTZPSVVuNUlYeFNZajVPeDE2N2VSUzA5X05PQjJydjBVOXNxLTZiaTFxcGExS0QySUFtMGh1S3FjREQ2WmU1UWZ3WDd0OFowM3lYYkR6cHVzVEt0b1BnRWpxSlBoUVowaDR3eHhZV0RHYkJtWFo3YVRSaXplSHZsVGRTejltS2IyaWhaYk9US0tfd2lZUE9GdHE2ckxDSGROZFdpaDBaUndiSExzMUhBeUY3OUlKTGphYm56UVRIMW54OUtSLW9TNjNtdUdEa0h1Umw0bjlRMGhXVlh4RWpyZUdQZGhRLTZURTdRZjVqakoxZ2ZZZVjSAYICQVVfeXFMTkFCVzRpbV9VRWw2WG9CanM5WXBMamNqSjdjX2hIeEE5UmNiNWdWdHBGS2tkQ01ubFlZWjRfdWg3cWVvRWw1cEpLNGFpSF9ma01BOEVDS0l5N2ZLbXNMcDV0ZnIxbEJDUnFQY0xQanE1TnFLc1NRLVNTV1hSM1FtY3F1YXptMm9QUG1vYVhpQ2FrbVd2SjZEUGM5YktjNi1VV1dHR0p4RDRyc0V1ZEppMVhMM3NLeEZVTktWckQzT091akxwOGVjMWcxeUxyTUgwWmljUlBYS3YzdzBqTDctUFJoMS1Pb3J1cG1mNmc3ZTBVMFZyckstSGFTZnRnV0FxLWtn?oc=5",
-   "published": "2026-12-28T14:33:00+00:00",
-   "title": "Water tanker mows down people waiting at bus stop in Telangana's Narsingi, 2 killed, 3 injured"
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaHh0THdJMWJFLVFySGxRT2R1WG9INFhlSjJpNEptb01IOVRLVGdHU3RKTS1idnpyNWY4ZUFRU3FmZTdfSm5VUHY5UHRkSnJQRzlHeVN2dHR5NHpCZWM3Y3VnbmxDbkFjWmJwdll4enRUWlFXd1JCM1FYUFJzNFdES0dHUkNZaGtCTGh4Tkk1RXJrcWc5a1V5M0JnZ2RpbEI0RWxTbGhfRHNhXzUxbjlkSg?oc=5",
+   "published": "2026-12-28T15:42:31+00:00",
+   "title": "Single vehicle accident kills driver returning from Christmas Eve party"
   },
   "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNdER0YWV4ZUJlZjVReTdVRW11a2dkV0c0RGNhaWI3dzdxYWdSU2s4bEVtUllVd0l4UFJLOEJMTXlPM1Y4Y1ZRMmVCUjlZZW51QVhjRzlEV1g3UUJWVVNLRkZBWk1Bdkl0QzJpemxyb19tbjAtaE9VU1VUd3JUU241dmhrb21BVVVjYWVETGcxbTFWNUMzNUtNUFNIbF8tVjNBejVIQVBaVkQ0STJERzFhNExLcWpvbnVWU0daY1c5NVZzZE1CWDdrNE5rX2NIMVZHa0VTNFd1MnltU1J5ZXd3eEpwTGVpQlhSaFUtNkxPamUzOW9tdC05WEV2M2c5VmVPU0xydTk5Tlk0S1lEUjc3RmFRMGFFRlRfekZZUzhBNXlXdGlfVGRjNjU2dUl0Y2hNc2J4dg?oc=5",
   "names": [
@@ -6799,6 +6712,11 @@
    {
     "published": "2026-12-28T07:16:11+00:00",
     "source": "Around Prague",
+    "trade": false
+   },
+   {
+    "published": "2026-12-28T15:42:31+00:00",
+    "source": "Riviera Maya News",
     "trade": false
    }
   ],
@@ -6942,15 +6860,15 @@
   "eff": 30,
   "first_seen": "2026-12-22T07:46:35+00:00",
   "headlines": [
-   "#oldhollywood #throwback #nostalgia #thenandnow #CaughtOnCamera",
    "Mischievous ship's extraordinary odyssey from drug runner to TV star",
    "The biggest tragedies that shook the Philippines and the world in 2026",
    "Today I Learned: The Story of the Soviet Scientist Who Jumped Off a Cruise Ship and Ended Up in Siargao",
    "Over 100 years after ‘Christmas Tree Ship’ sank in Lake Michigan, its legacy lives on",
-   "Sole survivor of the 1966 Daniel J. Morrell wreck"
+   "Sole survivor of the 1966 Daniel J. Morrell wreck",
+   "The Disaster of the Oil Tanker 'Amoco Cádiz', 40 Years Later"
   ],
   "hot": null,
-  "last_seen": "2026-12-28T13:20:30+00:00",
+  "last_seen": "2026-12-28T15:56:24+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOM3NacE1yZ0h6ZjBLazlLSndQdThTazRqck93bVo0aURnYVl5TG5GelBxcW1Hdm15VlVJU0ZwSzlSYmQyTHpha1VlX251NjlRMkFtN3l4X19OUVJ6WVBmWFFYSllxSnJ2NUVXeDdhMEpJMW5TcHh0ekUyY2JhVC0zVnNqWFNZSW5YdEQ4akhDVEtGdWlUU0E?oc=5",
    "published": "2026-12-28T13:01:00+00:00",
@@ -6986,6 +6904,11 @@
     "published": "2026-12-28T13:01:00+00:00",
     "source": "The Watchers - Watching the world evolve and transform",
     "trade": false
+   },
+   {
+    "published": "2026-12-28T06:04:24+00:00",
+    "source": "Puente de Mando",
+    "trade": false
    }
   ],
   "score": 30,
@@ -7012,7 +6935,8 @@
    "Philstar Life",
    "esquiremag.ph",
    "Mesabi Tribune",
-   "The Watchers - Watching the world evolve and transform"
+   "The Watchers - Watching the world evolve and transform",
+   "Puente de Mando"
   ],
   "title": "The Black Virginian who secretly photographed America’s greatest ocean liner",
   "topic": "World history facts",
@@ -8062,42 +7986,6 @@
   "title": "Texas Tornado Overturns Semi-Trucks and Damages Up to 150 Homes",
   "topic": "Jasper County tornado",
   "us": true
- },
- "jeff-bezos-yacht-koru-australia": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -36,
-  "first_seen": "2026-12-21T15:38:47+00:00",
-  "headlines": [
-   "After stealing the limelight for three consecutive New Year's Eves in St. Barts, Jeff Bezos' $500 million yacht Koru is more than 10,500 miles away in Australia, giving other billionaires' superyachts a chance to shine in the Caribbean"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-21T15:38:47+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTzNiYkxNWDF4RlRpajFwMmhnMVkyWHhxN0NmdE05cVllZHNGd25HcVNBOTlRVzdZQXBEb0N6eERWZmw1VzBWZGZtaVhGZmMzUU5yREJtbzE3RkZLUldpYmNUdjg5c0U3Vk45QzZ1b1hYc0FNVjhYbFV5QURSdnh1LQ?oc=5",
-   "published": "2026-12-21T13:47:07+00:00",
-   "title": "After stealing the limelight for three consecutive New Year's Eves in St. Barts, Jeff Bezos' $500 million yacht Koru is more than 10,500 miles away in Australia, giving other billionaires' superyachts a chance to shine in the Caribbean"
-  },
-  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTzNiYkxNWDF4RlRpajFwMmhnMVkyWHhxN0NmdE05cVllZHNGd25HcVNBOTlRVzdZQXBEb0N6eERWZmw1VzBWZGZtaVhGZmMzUU5yREJtbzE3RkZLUldpYmNUdjg5c0U3Vk45QzZ1b1hYc0FNVjhYbFV5QURSdnh1LQ?oc=5",
-  "names": [
-   "Koru"
-  ],
-  "one_line": "Jeff Bezos's superyacht Koru is located in Australia instead of St. Barts for New Year's Eve.",
-  "recent": [
-   {
-    "published": "2026-12-21T13:47:07+00:00",
-    "source": "Luxurylaunches",
-    "trade": false
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "Luxurylaunches"
-  ],
-  "title": "After stealing the limelight for three consecutive New Year's Eves in St. Barts, Jeff Bezos' $500 million yacht Koru is more than 10,500 miles away in Australia, giving other billionaires' superyachts a chance to shine in the Caribbean",
-  "topic": "Superyacht Koru in Australia",
-  "us": false
  },
  "jeju-fishing-boat-fire": {
   "alerted": null,
@@ -10057,36 +9945,6 @@
   "topic": "Atlantic cocaine seizure operation",
   "us": false
  },
- "margaritaville-at-sea-beachcomber-miami": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -16,
-  "first_seen": "2026-12-21T15:38:47+00:00",
-  "headlines": [
-   "Margaritaville at Sea's Beachcomber Sails Transatlantic to Miami for Debut"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-21T15:38:47+00:00",
-  "latest": {
-   "link": "https://maritime-executive.com/article/margaritaville-at-sea-s-beachcomber-sails-transatlantic-to-miami-for-debut",
-   "published": "2026-12-20T16:10:18+00:00",
-   "title": "Margaritaville at Sea's Beachcomber Sails Transatlantic to Miami for Debut"
-  },
-  "link": "https://maritime-executive.com/article/margaritaville-at-sea-s-beachcomber-sails-transatlantic-to-miami-for-debut",
-  "names": [
-   "Beachcomber"
-  ],
-  "one_line": "Margaritaville at Sea's newest and largest ship, Beachcomber, sails across the Atlantic to Miami for its debut.",
-  "recent": [],
-  "score": 45,
-  "sources": [
-   "The Maritime Executive"
-  ],
-  "title": "Margaritaville at Sea's Beachcomber Sails Transatlantic to Miami for Debut",
-  "topic": "Beachcomber transatlantic delivery",
-  "us": true
- },
  "marine-biology-snails": {
   "alerted": null,
   "big_sent": false,
@@ -11338,42 +11196,6 @@
   ],
   "title": "Miscreants set fire to ferry in Narsingdi, two engines burnt!",
   "topic": "Ferry arson attack",
-  "us": false
- },
- "nausicaa-superyacht-charter": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -31,
-  "first_seen": "2026-12-21T15:38:47+00:00",
-  "headlines": [
-   "A Japanese billionaire spent 13 years building his $500 million Nausicaä superyacht, and just months after taking delivery, he is offering the 375-foot vessel for charter at $3 million a week, giving 18 guests a $13 million submarine, Kusama pumpkins, and a gl"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-21T15:38:47+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNc2ttaGJnQXdtLWdGWTJ4aWRrQ3dpbkJBNzB3Sk8yTHpQN0dKMFNIenE5ZkZQSzl5R3U5aUxPaFQzeXVxWVo1RW1kV09PMWJBU0xMRXo3WnNQWjFISXNMekJNcXJMNEpNdXEzc2ZJMWk2aEpGWTNtR0t4UWhSTmg4bF9KTUEzR0E?oc=5",
-   "published": "2026-12-21T13:08:27+00:00",
-   "title": "A Japanese billionaire spent 13 years building his $500 million Nausicaä superyacht, and just months after taking delivery, he is offering the 375-foot vessel for charter at $3 million a week, giving 18 guests a $13 million submarine, Kusama pumpkins, and a gl"
-  },
-  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNc2ttaGJnQXdtLWdGWTJ4aWRrQ3dpbkJBNzB3Sk8yTHpQN0dKMFNIenE5ZkZQSzl5R3U5aUxPaFQzeXVxWVo1RW1kV09PMWJBU0xMRXo3WnNQWjFISXNMekJNcXJMNEpNdXEzc2ZJMWk2aEpGWTNtR0t4UWhSTmg4bF9KTUEzR0E?oc=5",
-  "names": [
-   "Nausicaä"
-  ],
-  "one_line": "A newly delivered 375-foot superyacht is offered for charter at $3 million a week.",
-  "recent": [
-   {
-    "published": "2026-12-21T13:08:27+00:00",
-    "source": "Luxurylaunches",
-    "trade": false
-   }
-  ],
-  "score": 30,
-  "sources": [
-   "Luxurylaunches"
-  ],
-  "title": "A Japanese billionaire spent 13 years building his $500 million Nausicaä superyacht, and just months after taking delivery, he is offering the 375-foot vessel for charter at $3 million a week, giving 18 guests a $13 million submarine, Kusama pumpkins, and a gl",
-  "topic": "Nausicaa superyacht charter",
   "us": false
  },
  "neptune-pireas-nikos-travlos-review": {
@@ -12910,40 +12732,6 @@
   ],
   "title": "Entire crew of a tour boat arrested in Phuket after police swooped and found an array of illicit drugs",
   "topic": "Tour boat drug arrest",
-  "us": false
- },
- "playa-del-carmen-road-collision": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -51,
-  "first_seen": "2026-12-21T15:48:31+00:00",
-  "headlines": [
-   "Paramedics pronounce a Playa del Carmen driver dead in two vehicle collision"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-21T15:48:31+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOblpOVllQVFZ0cWlINHRURjJSSndqZkpGS1E2WHBXQ3NaUTEyVUpMWUR3dHJGbXQwSVFCM3o2SFNBNzZEN2pwV3ZnaDg1SjZfLWpldVRGaDMtVlBsanl5UWR6VUZpdW11a3VNamJITUV3ZDJkVURUVlJJUTQ3T3owRUlwRUlUU2gxMmdCZTh6MFVKcVg4MmVuMjdoajVINWtBUTFwaEVjZTlwZGNqamRGVk5yMXlTWkE?oc=5",
-   "published": "2026-12-21T15:42:40+00:00",
-   "title": "Paramedics pronounce a Playa del Carmen driver dead in two vehicle collision"
-  },
-  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOblpOVllQVFZ0cWlINHRURjJSSndqZkpGS1E2WHBXQ3NaUTEyVUpMWUR3dHJGbXQwSVFCM3o2SFNBNzZEN2pwV3ZnaDg1SjZfLWpldVRGaDMtVlBsanl5UWR6VUZpdW11a3VNamJITUV3ZDJkVURUVlJJUTQ3T3owRUlwRUlUU2gxMmdCZTh6MFVKcVg4MmVuMjdoajVINWtBUTFwaEVjZTlwZGNqamRGVk5yMXlTWkE?oc=5",
-  "names": [],
-  "one_line": "A two vehicle collision in Playa del Carmen resulted in one driver being pronounced dead by paramedics.",
-  "recent": [
-   {
-    "published": "2026-12-21T15:42:40+00:00",
-    "source": "Riviera Maya News",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "Riviera Maya News"
-  ],
-  "title": "Paramedics pronounce a Playa del Carmen driver dead in two vehicle collision",
-  "topic": "Playa del Carmen road collision",
   "us": false
  },
  "poland-coast-fog-warning": {
@@ -14886,40 +14674,6 @@
   "title": "SNOWY ROADS GMR 6AM A BLOCK",
   "topic": "Snowy roads traffic alert",
   "us": true
- },
- "social-media-gas-station-robbery": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -61,
-  "first_seen": "2026-12-21T15:48:31+00:00",
-  "headlines": [
-   "Alleged thief boasted on social media after robbing gas station: ‘So easy’"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-21T15:48:31+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZmdCMjEtcWFRT2FVSUZvMnN2NmlDTExWSENLOHRBb1NMMTQtdm1ZdDlTMmlTQTNkYmVYdVUxREw5MjI4UGZCbkRhSG5yanV4THhlN1pEZDBhWUtMVXNibDBrOXBna3l3cE1PRU01NVJ1SEhRYVIta0RHMy0wQTA5UklCMHk0VWI0V2hGN0VmOERNN19IRkRONUM5dHBoQTlhNVBvamRYd25LaWc?oc=5",
-   "published": "2026-12-21T15:40:00+00:00",
-   "title": "Alleged thief boasted on social media after robbing gas station: ‘So easy’"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZmdCMjEtcWFRT2FVSUZvMnN2NmlDTExWSENLOHRBb1NMMTQtdm1ZdDlTMmlTQTNkYmVYdVUxREw5MjI4UGZCbkRhSG5yanV4THhlN1pEZDBhWUtMVXNibDBrOXBna3l3cE1PRU01NVJ1SEhRYVIta0RHMy0wQTA5UklCMHk0VWI0V2hGN0VmOERNN19IRkRONUM5dHBoQTlhNVBvamRYd25LaWc?oc=5",
-  "names": [],
-  "one_line": "An alleged thief who boasted on social media after robbing a gas station has been reported.",
-  "recent": [
-   {
-    "published": "2026-12-21T15:40:00+00:00",
-    "source": "Face2Face Africa",
-    "trade": false
-   }
-  ],
-  "score": 0,
-  "sources": [
-   "Face2Face Africa"
-  ],
-  "title": "Alleged thief boasted on social media after robbing gas station: ‘So easy’",
-  "topic": "Gas station robbery boast",
-  "us": false
  },
  "social-media-post": {
   "alerted": null,
@@ -18302,36 +18056,6 @@
   "title": "Master Boat Builders Successfully Launches C Haden Towboat",
   "topic": "Wilson Sons tugboat delivery",
   "us": true
- },
- "wind-surf-dry-dock-renovation": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -36,
-  "first_seen": "2026-12-21T15:38:47+00:00",
-  "headlines": [
-   "Windstar Unveils Wind Surf’s New Look After Her Largest Dry Dock"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-21T15:38:47+00:00",
-  "latest": {
-   "link": "https://maritime-executive.com/article/windstar-unveils-wind-surfs-new-look-after-her-largest-dry-dock",
-   "published": "2026-12-20T13:32:50+00:00",
-   "title": "Windstar Unveils Wind Surf’s New Look After Her Largest Dry Dock"
-  },
-  "link": "https://maritime-executive.com/article/windstar-unveils-wind-surfs-new-look-after-her-largest-dry-dock",
-  "names": [
-   "Wind Surf"
-  ],
-  "one_line": "Windstar unveils Wind Surf's new look following its largest dry dock overhaul.",
-  "recent": [],
-  "score": 25,
-  "sources": [
-   "The Maritime Executive"
-  ],
-  "title": "Windstar Unveils Wind Surf’s New Look After Her Largest Dry Dock",
-  "topic": "Wind Surf dry dock renovation",
-  "us": false
  },
  "wind-turbine-ship-allision-england": {
   "alerted": null,

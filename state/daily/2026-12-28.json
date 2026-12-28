@@ -1,5 +1,5 @@
 {
- "ai_calls": 195,
+ "ai_calls": 196,
  "alerts": [],
  "blocked": [
   {
@@ -2042,6 +2042,41 @@
    "score": 35,
    "story": "drug-seizure-vessel",
    "title": "P72 million worth of smuggled cigarettes seized in Zamboanga Sibugay",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "highway-accident",
+   "title": "Single vehicle accident kills driver returning from Christmas Eve party",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "history-trivia-list",
+   "title": "The Disaster of the Oil Tanker 'Amoco Cádiz', 40 Years Later",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "drug-seizure-vessel",
+   "title": "Four Malaysians detained in China after 230kg suspected cocaine found on yacht on Christmas day",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "christmas-eve-storm-prep",
+   "title": "Traffic Signals Out On Route 37 In Toms River Amid Storm",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "hanwha-ocean-worker-fatality",
+   "title": "Worker dies following collision at Hanwha Ocean shipyard",
    "us": false
   }
  ],
