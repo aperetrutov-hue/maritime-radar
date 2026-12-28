@@ -1,5 +1,5 @@
 {
- "ai_calls": 33,
+ "ai_calls": 34,
  "alerts": [],
  "blocked": [
   {
@@ -432,6 +432,13 @@
    "story": "none",
    "title": "Peter Jackson filmed the treasures of the Sentieri dei Morti after the Oscar",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "local-fire-accident",
+   "title": "Fire on Alki Avenue in West Seattle, public asked to avoid the area",
+   "us": true
   }
  ],
  "morning_sent": false,
