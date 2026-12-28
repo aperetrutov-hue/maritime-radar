@@ -1,5 +1,5 @@
 {
- "ai_calls": 98,
+ "ai_calls": 99,
  "alerts": [],
  "blocked": [
   {
@@ -957,6 +957,27 @@
    "score": 50,
    "story": "california-migrant-boat-landing",
    "title": "Turkish Coast Guard detains 29 irregular migrants, suspected smuggler off Aydin coast",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "aviation-accident-report",
+   "title": "NTSB takes over investigation after crop duster helicopter crash in Kings County",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "drug-seizure-vessel",
+   "title": "China detains four Malaysians after 230kg of suspected cocaine found on yacht",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "coron-ferry-fire",
+   "title": "22 Rescued After Tourist Boat Submerges Near Coron Reef In Palawan — 5 Foreigners Among Survivors",
    "us": false
   }
  ],
