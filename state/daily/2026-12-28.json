@@ -1,5 +1,5 @@
 {
- "ai_calls": 35,
+ "ai_calls": 39,
  "alerts": [],
  "blocked": [
   {
@@ -136,6 +136,11 @@
    "conf": 100,
    "reason": "Discusses the use of unmanned vessels for supply chains in a potential conflict with China.",
    "title": "How Unmanned \"Narco-Subs\" Could Help Keep Taiwan and Other Islands Supplied in War With China"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Two Russia-Linked Shadow Fleet Tankers Spotted Loitering Near Subsea Cable"
   }
  ],
  "items": [
