@@ -1,5 +1,5 @@
 {
- "ai_calls": 248,
+ "ai_calls": 249,
  "alerts": [],
  "blocked": [
   {
@@ -2631,6 +2631,34 @@
    "story": "local-crime-tacoma",
    "title": "Man Found Shot To Death At Vallejo Apartment Complex",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "india-mine-blast",
+   "title": "Bengal mine blast: Rescue operations enter 15th day, 20 still feared trapped",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "india-mine-blast",
+   "title": "Chinakuri mine blast: Rescue operations continue for 15th day, 20 feared trapped",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "coast-guard-rescue-sandusky",
+   "title": "Coast Guard Rescues Two Teens From Sandusky Bay Vessel",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "indonesia-maritime-accidents",
+   "title": "Indonesian Freighter Sinks Off Bali, Eight Rescued",
+   "us": false
   }
  ],
  "learned": [

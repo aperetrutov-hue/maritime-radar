@@ -1195,61 +1195,6 @@
   "topic": "BC Ferries weather cancellations",
   "us": true
  },
- "beirut-port-blast-indictment": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -14,
-  "first_seen": "2026-12-21T17:06:27+00:00",
-  "headlines": [
-   "Lebanese Judge Issues Long-awaited Indictment over 2020 Port Blast",
-   "Lebanese Judge Issues 2020 Beirut Port Blast Indictment",
-   "Long-awaited indictment issued over 2020 Beirut port explosion",
-   "Lebanon Arrests Ex-Government and Military in 2020 Port Explosion Probe"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-21T20:41:17+00:00",
-  "latest": {
-   "link": "https://maritime-executive.com/article/lebanon-arrests-ex-government-and-military-in-2020-port-explosion-probe",
-   "published": "2026-12-21T20:37:48+00:00",
-   "title": "Lebanon Arrests Ex-Government and Military in 2020 Port Explosion Probe"
-  },
-  "link": "https://maritime-executive.com/article/lebanon-arrests-ex-government-and-military-in-2020-port-explosion-probe",
-  "names": [],
-  "one_line": "Lebanese authorities have arrested former government and military officials in an ongoing probe into the 2020 Beirut port explosion.",
-  "recent": [
-   {
-    "published": "2026-12-21T16:42:26+00:00",
-    "source": "gCaptain",
-    "trade": true
-   },
-   {
-    "published": "2026-12-21T17:27:22+00:00",
-    "source": "MarineLink",
-    "trade": true
-   },
-   {
-    "published": "2026-12-21T18:31:35+00:00",
-    "source": "Baird Maritime",
-    "trade": true
-   },
-   {
-    "published": "2026-12-21T20:37:48+00:00",
-    "source": "The Maritime Executive",
-    "trade": true
-   }
-  ],
-  "score": 45,
-  "sources": [
-   "gCaptain",
-   "MarineLink",
-   "Baird Maritime",
-   "The Maritime Executive"
-  ],
-  "title": "Lebanon Arrests Ex-Government and Military in 2020 Port Explosion Probe",
-  "topic": "Beirut port blast indictment",
-  "us": true
- },
  "beirut-port-disaster": {
   "alerted": null,
   "big_sent": false,
@@ -3567,37 +3512,39 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-28T07:18:39+00:00",
-  "brk_score": 60,
+  "brk_at": "2026-12-28T20:49:37+00:00",
+  "brk_score": 65,
   "eff": 41,
   "first_seen": "2026-12-27T09:00:49+00:00",
   "headlines": [
    "News - Coast Guard rescues 2 teenagers from disabled vessel in Sandusky Bay",
-   "Coast Guard Rescues Two Teenagers From Disabled Vessel in Sandusky Bay"
+   "Coast Guard Rescues Two Teenagers From Disabled Vessel in Sandusky Bay",
+   "Coast Guard Rescues Two Teens From Sandusky Bay Vessel"
   ],
   "hot": null,
-  "last_seen": "2026-12-28T07:18:39+00:00",
+  "last_seen": "2026-12-28T20:49:37+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRkU1OWVsaDNVNHU2RWctazBFb2pMeWlLYS1Za2JoczJXRG9mcDNCeHhYQmlEcHVKT0dPR1h0Zm5EcU9aZVV4Z0dwdks2N18xd241ZHgxaXB2OXp2S2dsY0ViQ0VsQUlaUkdHVm85SmEwd3pGOVJzdElKRUh4RHZtSjBzRjlnYkxTT0lPSHR3a01XWFdfNExvNmxnbWxCQnFwRFRZ?oc=5",
-   "published": "2026-12-28T07:14:27+00:00",
-   "title": "Coast Guard Rescues Two Teenagers From Disabled Vessel in Sandusky Bay"
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPLXh2V25vdmJ5bHkwczlsOUNTVFlMd2Z3Rm5oLWRBaDY2NXRhTDhGTnAwa3dVaDdPaDE1N0d0YmkwdVlkeFZ1aFIyMUZTcnNkOGdtYi0tanh2b2RyTFZwTjFheEU4QXFFUVB1QUlHa1VLWVpBWW9LRXZYNmZGOGdKd1hMZ3ZwMVptcTZkMkppd0xlTWNCc2dVVWZpOXdjNHVqU1FkTlBB?oc=5",
+   "published": "2026-12-28T20:45:21+00:00",
+   "title": "Coast Guard Rescues Two Teens From Sandusky Bay Vessel"
   },
-  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRkU1OWVsaDNVNHU2RWctazBFb2pMeWlLYS1Za2JoczJXRG9mcDNCeHhYQmlEcHVKT0dPR1h0Zm5EcU9aZVV4Z0dwdks2N18xd241ZHgxaXB2OXp2S2dsY0ViQ0VsQUlaUkdHVm85SmEwd3pGOVJzdElKRUh4RHZtSjBzRjlnYkxTT0lPSHR3a01XWFdfNExvNmxnbWxCQnFwRFRZ?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPLXh2V25vdmJ5bHkwczlsOUNTVFlMd2Z3Rm5oLWRBaDY2NXRhTDhGTnAwa3dVaDdPaDE1N0d0YmkwdVlkeFZ1aFIyMUZTcnNkOGdtYi0tanh2b2RyTFZwTjFheEU4QXFFUVB1QUlHa1VLWVpBWW9LRXZYNmZGOGdKd1hMZ3ZwMVptcTZkMkppd0xlTWNCc2dVVWZpOXdjNHVqU1FkTlBB?oc=5",
   "names": [],
-  "one_line": "The Coast Guard rescues two teenagers from a disabled vessel in Sandusky Bay.",
+  "one_line": "The Coast Guard rescued two teenagers from a vessel in Sandusky Bay.",
   "recent": [
    {
-    "published": "2026-12-28T07:14:27+00:00",
-    "source": "MilitarySpot -",
+    "published": "2026-12-28T20:45:21+00:00",
+    "source": "Hoodline",
     "trade": false
    }
   ],
-  "score": 60,
+  "score": 65,
   "sources": [
    "DVIDS",
-   "MilitarySpot -"
+   "MilitarySpot -",
+   "Hoodline"
   ],
-  "title": "Coast Guard Rescues Two Teenagers From Disabled Vessel in Sandusky Bay",
+  "title": "Coast Guard Rescues Two Teens From Sandusky Bay Vessel",
   "topic": "Coast Guard rescue Sandusky",
   "us": true
  },
@@ -6973,15 +6920,15 @@
   "eff": 30,
   "first_seen": "2026-12-22T23:05:26+00:00",
   "headlines": [
-   "Tense Situation outside Blast-Hit Coal Mine over Slow Pace of Dewatering Process",
-   "Chinakuri mine blast: Dewatering ops begin, but recovery of bodies may take another week",
    "'No sign of water being flushed out': Families protest outside Bengal mine as rescue operation continues",
    "Bengal mine blast: Rescue operations enter 15th day, 20 workers feared trapped as dewatering continues",
    "Bengal mine blast: Rescue operations enter day 15, 20 still feared trapped",
-   "Bengal mine blast: Rescue operation enters 15th day, 20 workers feared trapped"
+   "Bengal mine blast: Rescue operation enters 15th day, 20 workers feared trapped",
+   "Bengal mine blast: Rescue operations enter 15th day, 20 still feared trapped",
+   "Chinakuri mine blast: Rescue operations continue for 15th day, 20 feared trapped"
   ],
   "hot": null,
-  "last_seen": "2026-12-28T06:19:16+00:00",
+  "last_seen": "2026-12-28T20:49:37+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQT0pvN2FMZXN5VkdDeFdSRHVteW9WVHhjaW83dy13THpBT01xWDdESXZCd3AwTXN3WkJ6cDlJRzBMd29TSzIyc3VXWjA2WWNjcjh3MUlUelVaWGJZUWJ0bVB6UzhkNDdjeUp0dUVvR2JLOE82dlVkd2xweDJ0ODhraUVQMXRXa2ZxUjNtSmkwOVBod29GY1VRSW96c0QzYTBPWnVWS051LUNkdFU2WkFHWHRjNU9rQXQyZE1rMzM1akbSAcYBQVVfeXFMTzQtUTRqYXBNQklZd3dzVVU5cnNwcmkwTmFGYll3bTJhRXA3d3hCTG4yak9sRzhYQUJuakx5VVhIeldzZzBJX3VWMm1yVzRHMXBPandseGRUazZfcFM0TTNrZm5vQ1dkT3RtU2xfMEFGWXIxNjFOaWZPODNidy1EakpMaDg4LTYybzlVTjFLb0owd0hGZUJjTlVrcU5OV2xLUFFxNTdGZHRlU1VQVWtWYWpkb2ZaWEZxVF90dVhzQ3pieWZIMnhB?oc=5",
    "published": "2026-12-28T05:40:30+00:00",
@@ -6990,23 +6937,7 @@
   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPLVEwRHYtNHFmQXhUbURHdDRrQWZHc3VlNU9OclpQLVdyVXRIaHUwOUdpVEl0LUx5MTg2dWxWSmpDYWRoWUlLSVFJRHBSUHJUc21pSGQzakFZel80MVltU2dMbUFvMEhLZklyZ3dyTGhGaGN1UmNxdnJLMDYzaldVd0pCMWN0OGdrZW8tLXp1UlFiNVhPNE5fUQ?oc=5",
   "names": [],
   "one_line": "Ten suspects have been arrested in connection with the Chinakuri mine blast in West Bengal.",
-  "recent": [
-   {
-    "published": "2026-12-28T03:01:53+00:00",
-    "source": "The New Indian Express",
-    "trade": false
-   },
-   {
-    "published": "2026-12-28T03:06:50+00:00",
-    "source": "Business Standard",
-    "trade": false
-   },
-   {
-    "published": "2026-12-28T05:40:30+00:00",
-    "source": "Vartha Bharati",
-    "trade": false
-   }
-  ],
+  "recent": [],
   "score": 30,
   "sources": [
    "NewsBreak: Local News & Alerts",
@@ -7028,7 +6959,9 @@
    "Revoi.in",
    "Dailyhunt",
    "Business Standard",
-   "Vartha Bharati"
+   "Vartha Bharati",
+   "ET EnergyWorld",
+   "OrissaPOST"
   ],
   "title": "Chinakuri Mine Blast: All 10 Accused Arrested in West Bengal",
   "topic": "India mine blast",
@@ -7306,8 +7239,8 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-27T03:09:35+00:00",
-  "brk_score": 30,
+  "brk_at": "2026-12-28T20:49:37+00:00",
+  "brk_score": 55,
   "eff": 43,
   "first_seen": "2026-12-24T23:07:01+00:00",
   "headlines": [
@@ -7315,34 +7248,36 @@
    "Man killed in Burela boat capsize was 27-year-old from Santander",
    "Second notice na! Cokaliong Shipping faces possible fines, vessel certificate suspension over safety lapses",
    "Ferry services on Aricha-Kazirhat route halted due to low navigability",
-   "Koh Chang ferry queue stretches 1.5 kilometres ahead of New Year"
+   "Koh Chang ferry queue stretches 1.5 kilometres ahead of New Year",
+   "Indonesian Freighter Sinks Off Bali, Eight Rescued"
   ],
   "hot": null,
-  "last_seen": "2026-12-27T03:09:35+00:00",
+  "last_seen": "2026-12-28T20:49:37+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSTh2QWhkRmtZYlFaWGE0eVdoTkJZUmNsZjNZUEJ0UlA1NENRSC1Ya0J2U29zQzh6UE5RNzZ0cW1wWmwwM2hkOUFzWWltM2dQTUNPUXF5MnNnc0pqN1l3aVNaQzFzdi16X0YxSFVXYzhJMHpkNjRGUlJsUUhNZ0ZmNkhZdzV1aEk?oc=5",
-   "published": "2026-12-27T03:01:46+00:00",
-   "title": "Koh Chang ferry queue stretches 1.5 kilometres ahead of New Year"
+   "link": "https://maritime-executive.com/article/indonesian-freighter-sinks-off-bali-eight-rescued",
+   "published": "2026-12-28T20:30:00+00:00",
+   "title": "Indonesian Freighter Sinks Off Bali, Eight Rescued"
   },
-  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZ3UwRnNDN3hxWXNmTEVYNU1lcHRqYURFQXAwQWlyRXBJRUR0WkJSeWpSSlAwcjI1czdaaFpycjVaTkYxNUlwcVlqckN2NkZkUTdyQ0ZtNFdFNHduMkdsTjZuSkxvZWdlTXVOczJuS0RxYUkwby1FMjQ5YVJoTlFwV1VHcG9OT29SQ0VaYlltaDlscDFBTlNVY2FCc3I0Ync?oc=5",
+  "link": "https://maritime-executive.com/article/indonesian-freighter-sinks-off-bali-eight-rescued",
   "names": [],
-  "one_line": "A 27-year-old man died following a boat capsize in Burela.",
+  "one_line": "An aging freighter sank off the coast of Bali in rough weather, resulting in the rescue of all eight crew members.",
   "recent": [
    {
-    "published": "2026-12-27T03:01:46+00:00",
-    "source": "Thaiger",
-    "trade": false
+    "published": "2026-12-28T20:30:00+00:00",
+    "source": "The Maritime Executive",
+    "trade": true
    }
   ],
-  "score": 50,
+  "score": 55,
   "sources": [
    "DD News",
    "RUSSPAIN.com",
    "Bilyonaryo Business",
    "New Age BD",
-   "Thaiger"
+   "Thaiger",
+   "The Maritime Executive"
   ],
-  "title": "Man killed in Burela boat capsize was 27-year-old from Santander",
+  "title": "Indonesian Freighter Sinks Off Bali, Eight Rescued",
   "topic": "Indonesia maritime accidents",
   "us": false
  },
