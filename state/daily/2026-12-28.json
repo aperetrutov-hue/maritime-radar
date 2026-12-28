@@ -1,5 +1,5 @@
 {
- "ai_calls": 80,
+ "ai_calls": 82,
  "alerts": [],
  "blocked": [
   {
@@ -770,6 +770,41 @@
    "story": "ship-launches-2026",
    "title": "Polish builder lays keel of dual-fuel Ro-Pax ferry",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "south-jeolla-ferry-disruption",
+   "title": "Floods: Ferry suspension forces 6,000 villagers to rely on water taxis",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "none",
+   "title": "The Soldier Who Survived 29 Years Alone in the Jungle(720P_HD)",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "water-taxi-capsizing-st-kitts",
+   "title": "Boxing Day collision off St Kitts leaves one dead and 21 rescued",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "sydney-harbour-salvage",
+   "title": "Fate of Historic Australian Vessel Sealed with Dismantling Underway",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "highway-accident",
+   "title": "Police: Truck’s brakes didn’t fail in fatal wreck — The Exponent Telegram",
+   "us": true
   }
  ],
  "morning_sent": false,
