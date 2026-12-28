@@ -35,40 +35,6 @@
   "topic": "Abandoned ship investigation",
   "us": false
  },
- "abl-maritime-archaeology-shipwrecks": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -39,
-  "first_seen": "2026-12-21T08:38:36+00:00",
-  "headlines": [
-   "ABL and Maritime Archaeology Trust map 489 shipwrecks"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-21T08:38:36+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5lc1l2MDhuazh0UjF6Q29CclpFLTZaMWo2NHF0dm96Y0tnR3VULTZITm8za0pnYVVOaGFoM3RuR0wyaGNSWE9MVFppWk96ZU5oRTRpUGh4LXg3NmdIdTRMdHI3aE82d0p2bmctbm1LOWFrYlY3UXcwbzE1OW9ueFk?oc=5",
-   "published": "2026-12-21T08:05:10+00:00",
-   "title": "ABL and Maritime Archaeology Trust map 489 shipwrecks"
-  },
-  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5lc1l2MDhuazh0UjF6Q29CclpFLTZaMWo2NHF0dm96Y0tnR3VULTZITm8za0pnYVVOaGFoM3RuR0wyaGNSWE9MVFppWk96ZU5oRTRpUGh4LXg3NmdIdTRMdHI3aE82d0p2bmctbm1LOWFrYlY3UXcwbzE1OW9ueFk?oc=5",
-  "names": [],
-  "one_line": "ABL and the Maritime Archaeology Trust have mapped 489 historical shipwrecks.",
-  "recent": [
-   {
-    "published": "2026-12-21T08:05:10+00:00",
-    "source": "Maritimt Magasin",
-    "trade": false
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "Maritimt Magasin"
-  ],
-  "title": "ABL and Maritime Archaeology Trust map 489 shipwrecks",
-  "topic": "Maritime archaeology shipwreck mapping",
-  "us": false
- },
  "ad-ports-al-qurm-acquisition": {
   "alerted": null,
   "big_sent": false,
@@ -5233,40 +5199,6 @@
   "topic": "Tanker car collision",
   "us": false
  },
- "dci-dredge-godavari-trials": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -44,
-  "first_seen": "2026-12-21T08:38:36+00:00",
-  "headlines": [
-   "VESSEL REVIEW | DCI Dredge Godavari – India's largest locally built dredger provides 12,000 cubic metres of hopper capacity"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-21T08:38:36+00:00",
-  "latest": {
-   "link": "https://www.bairdmaritime.com/marine-projects/dredging/dci-dredge-godavari-vessel-review",
-   "published": "2026-12-21T07:56:00+00:00",
-   "title": "VESSEL REVIEW | DCI Dredge Godavari – India's largest locally built dredger provides 12,000 cubic metres of hopper capacity"
-  },
-  "link": "https://www.bairdmaritime.com/marine-projects/dredging/dci-dredge-godavari-vessel-review",
-  "names": [],
-  "one_line": "India's largest locally built dredger has completed sea trials at Kochi.",
-  "recent": [
-   {
-    "published": "2026-12-21T07:56:00+00:00",
-    "source": "Baird Maritime",
-    "trade": true
-   }
-  ],
-  "score": 20,
-  "sources": [
-   "Baird Maritime"
-  ],
-  "title": "VESSEL REVIEW | DCI Dredge Godavari – India's largest locally built dredger provides 12,000 cubic metres of hopper capacity",
-  "topic": "Dredger Godavari sea trials",
-  "us": false
- },
  "deep-sea-bamboo-coral-discovery": {
   "alerted": null,
   "big_sent": false,
@@ -5610,24 +5542,24 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-28T07:18:39+00:00",
+  "brk_at": "2026-12-28T09:06:43+00:00",
   "brk_score": 65,
   "eff": 65,
   "first_seen": "2026-12-24T05:32:48+00:00",
   "headlines": [
-   "NACOC Uncovers Suspected Mid-Sea Cocaine Transfer Involving Tugboat",
-   "BOC, Navy intercept P72.15-M cigarette shipment off Zamboanga Sibugay",
    "NEWS UPDATE: The Bureau of Customs (BOC) and Philippine Navy intercepted a motorized boat carrying an estimated P72.15 million worth of suspected smuggled cigarettes off the coast of Zamboanga Sibugay on Dec. 21.\n\nThe BOC reported that the shipment consisted of 467 master cases and 43 reams of modern cigarettes believed to be bound for Ipil, Zamboanga Sibugay. (📷: BOC) | via Sheila Natividad",
    "Spain seizes 1.5 tonnes of cocaine on tug that had sailed from Takoradi",
    "Spain seizes 1.5 tonnes of cocaine from tugboat last docked at Takoradi",
-   "China detains four Malaysians after 230kg of suspected cocaine found on yacht"
+   "China detains four Malaysians after 230kg of suspected cocaine found on yacht",
+   "Engine trouble leads to 230kg cocaine discovery, four Malaysians held by Chinese authorities",
+   "P72.15-M smuggled cigarettes seized off Zamboanga Sibugay"
   ],
   "hot": null,
-  "last_seen": "2026-12-28T07:28:27+00:00",
+  "last_seen": "2026-12-28T09:06:43+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPVXVkRUR4a2ZvUDZXcVEtZzFkamVaNWxObVViaWNJQkNoRVI1akdHWTFLbVVzckJuZUJUOE5LMFQta0h3R0pVNG5zN25iNEd2WXZNVi1MRmhrYV9xZXBMRVpXSFYySWhtYVNwNjV4T1YyenpQeWMxWDRUdWNvSC12TmNzVk1fWXAweXUteVY5SkNlT2NWQ1ZUNlRkNlNiS3VfZ3FHSk42Z2dVMVY0Y0toZkdLellTRTlja2JUbGNYZmw1aG5iRldhWVd3?oc=5",
-   "published": "2026-12-28T07:07:10+00:00",
-   "title": "Spain seizes 1.5 tonnes of cocaine from tugboat last docked at Takoradi"
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNX1pzYUE4YjVyQ2h3MGVlZENlMUtfclZEeUdFYU5VWjlUdFFiWkpYRTF2ZTJPdVAtZ3ZDck9EcjBiMzU1UHVIeUdUR0F5a19JbTQxcGZjM0EyeUc4akhhU0VsN0U4WjJXQnZpNlFwWUFzWTl2cTQ3X1J0c2VwSzVBRElHYldFUUE1R2lEaXZR?oc=5",
+   "published": "2026-12-28T08:48:56+00:00",
+   "title": "P72.15-M smuggled cigarettes seized off Zamboanga Sibugay"
   },
   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOYlNwNWVkZkVJam96Mi1Ld3ZYWnlCWFZBRFc3NERBbVpyOFFaZVhCMmxDTVFzQVdxOS1sbmRMRkd0Ri1KbU5YcjRzbm9ZZ1o2eUlIUm9TQnRUWkltUkVJRV9ZN1dHLWRYbU9ZOHpwYnN0d1pHbm5LRE9WOUliV2pJeEpDTFFpMzVnZ3NBSEFJajk5VzIwbTlJTHh6VFJHSTJnaXMyU2NaR1dHWW84MGNrcE8xa1Q2dFJrM3hOTmdBOWx5elNXZ215dUI0Qk5NVDTSAdQBQVVfeXFMTk1ielBSTk1WSWEySUJ3bE5FUXUwOEhWc3FVbkU2ZHRSTWNESlh5clFDdzBENVFXOGpkX1VTRWhSWGNlT1Rzc1Z6M1BCcWRza2xfZlREQmp4c0NVMDF4OE1TbEVXZk1QYm44RzJLdFpGUTJ0WEZ6Z2lTR0NmUWV0VXpRbjBIUENtUHlmXzYwcFRQdHNnWnJzWkk2d0R2MmVCNTlwU2N3OERySTN4X05Zd0Q3aXplOVVGZEpkNnRyLXRiRldsamtKbVBQLTcxWm1rY2VCYWk?oc=5",
   "names": [
@@ -5635,11 +5567,6 @@
   ],
   "one_line": "The Mexican Navy seized a large quantity of cocaine in the Pacific Ocean.",
   "recent": [
-   {
-    "published": "2026-12-27T20:29:44+00:00",
-    "source": "Around Prague",
-    "trade": false
-   },
    {
     "published": "2026-12-27T22:34:34+00:00",
     "source": "MyJoyOnline",
@@ -5674,6 +5601,11 @@
     "published": "2026-12-28T07:07:10+00:00",
     "source": "GhanaWeb",
     "trade": false
+   },
+   {
+    "published": "2026-12-28T08:48:56+00:00",
+    "source": "Manila Bulletin",
+    "trade": false
    }
   ],
   "score": 65,
@@ -5695,7 +5627,9 @@
    "Facebook",
    "3News",
    "GhanaWeb",
-   "NST Online"
+   "NST Online",
+   "Newswav",
+   "Manila Bulletin"
   ],
   "title": "Mexico seizes massive amount of cocaine in Pacific as Sheinbaum steps up crackdown",
   "topic": "Maritime drug seizure",
@@ -6754,40 +6688,6 @@
   "topic": "Golf course fire",
   "us": true
  },
- "gozo-ferry-previous-collisions": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -34,
-  "first_seen": "2026-12-21T08:57:46+00:00",
-  "headlines": [
-   "Italian Media Reports Reveal Two Previous Collisions Involving Gozo’s Incoming Ferry"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-21T08:57:46+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPeDZzS3o3V3JXT1UwY3ItaENaZ0gtLTZnTzEwb2o5UVYyTEtTRUN3d1RnV1V4czVvWXM2c2ZtdjFBUGNTcWNra19MSklrY3ExeG1INzlab1ZYWURta2lBOVlYS2RtU25Iblp2SnV1VzhfaEJ4NlU4Nmg1NTJsNmkxck1ub0FpRVRadGVBVVFzc0NheXRzVEhrckM0VkJTNU92d1l2dU1tRjFJV0tKZ09NYWdOSkdFQTAtNWc?oc=5",
-   "published": "2026-12-21T08:50:39+00:00",
-   "title": "Italian Media Reports Reveal Two Previous Collisions Involving Gozo’s Incoming Ferry"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPeDZzS3o3V3JXT1UwY3ItaENaZ0gtLTZnTzEwb2o5UVYyTEtTRUN3d1RnV1V4czVvWXM2c2ZtdjFBUGNTcWNra19MSklrY3ExeG1INzlab1ZYWURta2lBOVlYS2RtU25Iblp2SnV1VzhfaEJ4NlU4Nmg1NTJsNmkxck1ub0FpRVRadGVBVVFzc0NheXRzVEhrckM0VkJTNU92d1l2dU1tRjFJV0tKZ09NYWdOSkdFQTAtNWc?oc=5",
-  "names": [],
-  "one_line": "Reports reveal two previous collisions involving Gozo's incoming ferry.",
-  "recent": [
-   {
-    "published": "2026-12-21T08:50:39+00:00",
-    "source": "Lovin Malta",
-    "trade": false
-   }
-  ],
-  "score": 30,
-  "sources": [
-   "Lovin Malta"
-  ],
-  "title": "Italian Media Reports Reveal Two Previous Collisions Involving Gozo’s Incoming Ferry",
-  "topic": "Gozo ferry past collisions",
-  "us": false
- },
  "greater-noida-fog-crash": {
   "alerted": null,
   "big_sent": false,
@@ -7458,19 +7358,19 @@
   "eff": 30,
   "first_seen": "2026-12-22T07:46:35+00:00",
   "headlines": [
-   "Barrow-built submarine sank twice in 1912 after fatal collision",
    "The River: Bidding farewell to a tough year for river boats and looking forward to a prosperous 2027",
    "This hotel's remarkable past includes shipwrecks, storms and wartime secrets",
    "Williamsburg photographer secretly documented life aboard America’s greatest ocean liner",
    "#oldhollywood #throwback #nostalgia #thenandnow #CaughtOnCamera",
-   "Mischievous ship's extraordinary odyssey from drug runner to TV star"
+   "Mischievous ship's extraordinary odyssey from drug runner to TV star",
+   "The biggest tragedies that shook the Philippines and the world in 2026"
   ],
   "hot": null,
-  "last_seen": "2026-12-28T05:40:24+00:00",
+  "last_seen": "2026-12-28T09:06:43+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbUU1S2lIS3NqNVBnODN0OW1LbVFPYWVmQ3VhUlpkS1hKbEYwUGo3V3YxTHJKNnYtZElPNDJIX204U3M3SnNMUVdSMGFjLW11UnpLanNFQWVlN1JUX09KSGpYY0hKdktsNWR4S05tTHFnWEVMY1BPYktjYV9zOGNSVlRRaGJmTUlzYU9EWHhQazd4V3UwUVRjbk9BbmthSFVlMkRCdEFxbVd5VFJBQlVNSg?oc=5",
-   "published": "2026-12-27T19:06:06+00:00",
-   "title": "Mischievous ship's extraordinary odyssey from drug runner to TV star"
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE51OHlRSEQ2aGw2VWM0dV9QMEFYRlVoVkl5VG5sZUxwWjRoOVBNWjloaWFWd2hoZy1uLXhGQXJoS1pFUWlsczJDeGpaanB2dmthU1VnVkxPWDlXd0JfZlVxSko1RVRDZnhtemNwUkdOYkpIbnZwTDlJTA?oc=5",
+   "published": "2026-12-28T08:27:23+00:00",
+   "title": "The biggest tragedies that shook the Philippines and the world in 2026"
   },
   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYUptYlN3bnVRdmZVZ0VpbUJlZUxzNlJwUF9aVnU5cHFZeDRwNy1HV2xib1A1TFI0Q1B0N1NJX0dJZGVLNnI1N2RoeGU0QWVRZTFEZGdjRHlDcTd4SndwX0xiemNLd2tWWVZnc2pkQ2sxVU91aEM2WVJUdEoxVW9TLUt3aHQ2LUgxNGJZblFqeFVlQ1BCRzhoYXZMMzdmRG50RGRVb1VyN1IxX1JkVEhpWkNrN3Y4Zw?oc=5",
   "names": [
@@ -7484,8 +7384,8 @@
   "one_line": "A historical look at a photographer who secretly documented a famous American ocean liner.",
   "recent": [
    {
-    "published": "2026-12-27T19:06:06+00:00",
-    "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+    "published": "2026-12-28T08:27:23+00:00",
+    "source": "Philstar Life",
     "trade": false
    }
   ],
@@ -7509,7 +7409,8 @@
    "The Western Telegraph",
    "Williamsburg Yorktown Daily",
    "NewsBreak: Local News & Alerts",
-   "ABC News & Headlines – Australian Broadcasting Corporation"
+   "ABC News & Headlines – Australian Broadcasting Corporation",
+   "Philstar Life"
   ],
   "title": "The Black Virginian who secretly photographed America’s greatest ocean liner",
   "topic": "World history facts",
@@ -13582,25 +13483,25 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-28T00:57:22+00:00",
+  "brk_at": "2026-12-28T09:06:43+00:00",
   "brk_score": 65,
   "checked_old": null,
   "eff": 65,
   "first_seen": "2026-12-24T21:58:36+00:00",
   "headlines": [
-   "Coast Guard Rescues Injured Fisherman Off Palawan After Ice Crusher Belt Snaps And Strikes His Neck",
    "22 rescued after tourist boat sinks off Philippines’ Palawan",
    "Coast Guard rescues 14-year-old swimmer from near-drowning in Cagayan de Oro",
    "All 22 rescued after tour boat sinks off Palawan in the Philippines",
    "SDRF Rescues Around 40 Tourists Stranded on Houseboats in Nigeen Lake",
-   "PCG evacuates injured fisherman"
+   "PCG evacuates injured fisherman",
+   "PCG rescues 11 from cargo vessel off Palawan"
   ],
   "hot": null,
-  "last_seen": "2026-12-28T00:57:22+00:00",
+  "last_seen": "2026-12-28T09:06:43+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE95ZUdoNlZhWlczYnA1Q24xdDQxd003NzVEOXIzVjJKaUF6b0J1Q0RaSjFXZnloQkNMUXRkYi05Tmw4bFRoNlUzTnZRSE83aXRmNkRFUUxYaGFudF9raDJfWm1TX0lSd09fN2hibnFDN25uYUk?oc=5",
-   "published": "2026-12-28T00:29:22+00:00",
-   "title": "PCG evacuates injured fisherman"
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNOVpXUGpLZkZXTXR6SnBwZWZnNWp6OTFUWFNYcGZkMVVkMDBocjJDQU5uRTJEODFPbFFDaUE2UTNhbUZkN1EwTC1VVHlyRHR0dnVadTRIVWxiaS13YXJmR0VILU5XLTZBZVNXRHlFQjMyZVdiMk1KRHkxR19fV1k1TjJB?oc=5",
+   "published": "2026-12-28T07:57:11+00:00",
+   "title": "PCG rescues 11 from cargo vessel off Palawan"
   },
   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQaHhSbGlVR1YtdFVxZVFyX3JJUFVMWmlXSWVOQ0RIUFpnRHlxTk5HelJPVkNnSTl4VklpdVY1bTJHLVRhNTE5cnNESUs5eVdqN0NqMGJuQk84WVVMekRCUXEyWHB5ck5SNVRoczFMekRMSGI3ZE1lUHNOVURKNEUtaDZXN092WmMtNDBxZDJVVdIBlAFBVV95cUxQOVR6VVdsR1FqUzJJMEVUNHlFUlpqVFppOWYwTjYxMlNPQjdZRkR6MlJSdDVLTDFvSlVIcllweDFYZWhCaE42V3h2RUdzVGdleUNKRGRodHNWMWpTbjZzN0hKZXM4UzNXdTBrVV9SUHkySXppQWdLVzJEUm5uekhackpzMWd0TjJ3c3BvbGxQZ1ZXNUgy?oc=5",
   "names": [],
@@ -13609,6 +13510,11 @@
    {
     "published": "2026-12-28T00:29:22+00:00",
     "source": "Daily Tribune",
+    "trade": false
+   },
+   {
+    "published": "2026-12-28T07:57:11+00:00",
+    "source": "Manila Standard",
     "trade": false
    }
   ],
@@ -13620,7 +13526,8 @@
    "The Straits Times",
    "Daily Tribune",
    "联合早报",
-   "Brighter Kashmir"
+   "Brighter Kashmir",
+   "Manila Standard"
   ],
   "title": "5 fishers saved by foreign ship after boat sinks",
   "topic": "Philippines boat rescue",
@@ -15454,21 +15361,21 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-28T06:19:16+00:00",
+  "brk_at": "2026-12-28T09:06:43+00:00",
   "brk_score": 85,
   "checked_old": null,
   "eff": 85,
   "first_seen": "2026-12-24T23:07:01+00:00",
   "headlines": [
-   "Two tankers collide off South Korea’s southwest coast, spilling heavy fuel oil into the sea",
    "Ship collision spills estimated 422 kiloliters of oil off South Korea",
    "Ship collision spills 422,000 liters of oil off South Korea",
    "South Korea Scrambles to Contain Oil Spill After Two Tankers Collide",
    "Korea Coast Guard Responds After Tankers Collide Off Southern Coast",
-   "Fuel spill estimated at over 422,000 litres following collision between two tankers off South Korea"
+   "Fuel spill estimated at over 422,000 litres following collision between two tankers off South Korea",
+   "West Sea Coast Guard mobilizes around the clock to contain oil spill from tanker collision"
   ],
   "hot": "seoul-ship-collision-spill",
-  "last_seen": "2026-12-28T06:19:16+00:00",
+  "last_seen": "2026-12-28T09:06:43+00:00",
   "latest": {
    "link": "https://www.bairdmaritime.com/security/incidents/accidents/south-korea-tanker-fuel-spill",
    "published": "2026-12-28T06:11:06+00:00",
@@ -15482,6 +15389,11 @@
     "published": "2026-12-28T06:11:06+00:00",
     "source": "Baird Maritime",
     "trade": true
+   },
+   {
+    "published": "2026-12-27T23:41:39+00:00",
+    "source": "헤럴드경제",
+    "trade": false
    }
   ],
   "score": 85,
@@ -15506,7 +15418,8 @@
    "Latest news from Azerbaijan",
    "تین نیوز",
    "The Maritime Executive",
-   "Baird Maritime"
+   "Baird Maritime",
+   "헤럴드경제"
   ],
   "started": "2026-12-23T10:00:00+00:00",
   "title": "South Korea Battles Oil Spill After Two Tankers Collide",
@@ -15598,19 +15511,19 @@
   "eff": 40,
   "first_seen": "2026-12-23T02:01:38+00:00",
   "headlines": [
-   "Indian Navy receives ‘Sanshodhak’, completes four-ship survey vessel project",
    "Ocean Network Express names First Methanol Dual-Fuel Vessel ONE Green",
    "Hooghly Cochin Shipyard Launches First Luxury River Cruise Vessel",
    "Semi-submersible Vessel \"Xiang Qing Kou\" Embarks on Maiden Voyage to Transport Floating Power Plant",
    "Polish builder lays keel of dual-fuel Ro-Pax ferry",
-   "Chinese builder completes sea trials of Greek owner's new 64,000DWT bulk carrier"
+   "Chinese builder completes sea trials of Greek owner's new 64,000DWT bulk carrier",
+   "Chinese yard launches 2,340TEU and 3,600TEU containerships on same day"
   ],
   "hot": null,
-  "last_seen": "2026-12-28T07:18:39+00:00",
+  "last_seen": "2026-12-28T09:06:43+00:00",
   "latest": {
-   "link": "https://www.bairdmaritime.com/shipping/dry-cargo/bulkers/zhoushan-cosco-bulk-carrier-trials",
-   "published": "2026-12-28T06:28:06+00:00",
-   "title": "Chinese builder completes sea trials of Greek owner's new 64,000DWT bulk carrier"
+   "link": "https://www.bairdmaritime.com/shipping/boxships/zhejiang-hexing-launches-two-containerships",
+   "published": "2026-12-28T08:06:07+00:00",
+   "title": "Chinese yard launches 2,340TEU and 3,600TEU containerships on same day"
   },
   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQT2NaMlZyTzcxa1FOdE5lU3pLR3VlRDBDN0Z4OTZkUDF6dmo1T1hSTXpyNWVVS2x4djQxYTQ3aDNZY19CeGhpRTJRWDNHQ3NZVUxRZnBKb3pZTVJnMVV6dUxYSmNCZXdvS0dDcFN1b1h2Y0JFdDZjM2U2ZDJWVFJmMWk3clFiVlZKeDkyVTVhU0YxY09lM1lPRg?oc=5",
   "names": [
@@ -15635,6 +15548,11 @@
    },
    {
     "published": "2026-12-28T06:28:06+00:00",
+    "source": "Baird Maritime",
+    "trade": true
+   },
+   {
+    "published": "2026-12-28T08:06:07+00:00",
     "source": "Baird Maritime",
     "trade": true
    }
@@ -17017,40 +16935,6 @@
   ],
   "title": "Swan Alloy 44 arrives in La Spezia for outfitting",
   "topic": "Swan Alloy 44 yacht outfitting",
-  "us": false
- },
- "sweden-lulea-class-frigates-gun": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -39,
-  "first_seen": "2026-12-21T08:57:46+00:00",
-  "headlines": [
-   "Naval gun selected for Sweden's Lulea-class frigates"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-21T08:57:46+00:00",
-  "latest": {
-   "link": "https://www.bairdmaritime.com/security/weaponry/bae-bofors-guns-lulea-frigates",
-   "published": "2026-12-21T08:41:27+00:00",
-   "title": "Naval gun selected for Sweden's Lulea-class frigates"
-  },
-  "link": "https://www.bairdmaritime.com/security/weaponry/bae-bofors-guns-lulea-frigates",
-  "names": [],
-  "one_line": "A naval gun has been selected for Sweden's upcoming Lulea-class frigates currently under construction.",
-  "recent": [
-   {
-    "published": "2026-12-21T08:41:27+00:00",
-    "source": "Baird Maritime",
-    "trade": true
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "Baird Maritime"
-  ],
-  "title": "Naval gun selected for Sweden's Lulea-class frigates",
-  "topic": "Swedish frigate naval gun",
   "us": false
  },
  "sydney-harbour-salvage": {

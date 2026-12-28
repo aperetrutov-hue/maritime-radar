@@ -1,5 +1,5 @@
 {
- "ai_calls": 115,
+ "ai_calls": 116,
  "alerts": [],
  "blocked": [
   {
@@ -236,6 +236,36 @@
    "conf": 80,
    "reason": "Military training platform development.",
    "title": "DAPA completes development of Army training platform incorporating live, virtual drills"
+  },
+  {
+   "conf": 80,
+   "reason": "vessel designed for military logistics and weapons handling",
+   "title": "Russian Navy takes delivery of self-propelled crane vessel"
+  },
+  {
+   "conf": 100,
+   "reason": "diplomatic reaction to military strikes",
+   "title": "Iran condemns US strikes on Cuba"
+  },
+  {
+   "conf": 100,
+   "reason": "US naval presence in a conflict zone",
+   "title": "US warship spotted off Cuba as fears of an attack mount | Hindustan Times Gurugram"
+  },
+  {
+   "conf": 90,
+   "reason": "military operations against narco-terrorism",
+   "title": "U.S. Southern Command highlights ‘Shield of the Americas’ role against hemisphere’s ‘narco-terrorism’"
+  },
+  {
+   "conf": 100,
+   "reason": "military strike target documentation",
+   "title": "SOUTHCOM releases photos of U.S. strike’s target in Cuba"
+  },
+  {
+   "conf": 100,
+   "reason": "military strike on port infrastructure",
+   "title": "US strikes Cuba: F-35s hit Havana port, and Europe should say “that’s enough”"
   }
  ],
  "items": [
@@ -1113,6 +1143,48 @@
    "story": "cruise-passenger-theft",
    "title": "NCL Norwegian Jewel cruise passenger arrested in Miami over alleged theft of $23,000 Rolex",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "history-trivia-list",
+   "title": "The biggest tragedies that shook the Philippines and the world in 2026",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "ship-launches-2026",
+   "title": "Chinese yard launches 2,340TEU and 3,600TEU containerships on same day",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "drug-seizure-vessel",
+   "title": "Engine trouble leads to 230kg cocaine discovery, four Malaysians held by Chinese authorities",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "seoul-ship-collision-spill",
+   "title": "West Sea Coast Guard mobilizes around the clock to contain oil spill from tanker collision",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 50,
+   "story": "philippines-boat-rescue-dec-2026",
+   "title": "PCG rescues 11 from cargo vessel off Palawan",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 35,
+   "story": "drug-seizure-vessel",
+   "title": "P72.15-M smuggled cigarettes seized off Zamboanga Sibugay",
+   "us": false
   }
  ],
  "morning_sent": true,
