@@ -2965,7 +2965,7 @@
  "california-atmospheric-river": {
   "added": "2026-12-26T13:09:35+00:00",
   "first": "2026-12-25T18:06:29+00:00",
-  "last_check": "2026-12-26T13:09:35+00:00",
+  "last_check": "2026-12-28T06:19:16+00:00",
   "link": "https://youtu.be/YVbaJ4BjTKc",
   "next": "storm arrival",
   "next_date": "2026-12-29",
@@ -5406,7 +5406,7 @@
  "east-coast-bomb-cyclone-december-2026": {
   "added": "2026-12-26T13:09:35+00:00",
   "first": "2026-12-25T11:05:00+00:00",
-  "last_check": "2026-12-26T13:09:35+00:00",
+  "last_check": "2026-12-28T06:19:16+00:00",
   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQLVpURFY4YktsWDJkV2RXeC12MlY1dVd0X1gwUFJUX1o0ZGFpTllFejdGdW5HbXlYcHRtZTl4LURnN0tpak1QWHd0TzdiXzJ2Z2M1TXNIaXVreEh6QnZUeGozalNqNGtCZ3pFV1dsNVY1YmtLemN3OWlNaEV1aWVFcFk1cWpRM2U1N1JaVjVyU19EVjhiLUtSbnBKeWhVM3c0NkR3?oc=5",
   "next": "storm landfall",
   "next_date": "2026-12-27",
@@ -10919,6 +10919,18 @@
    }
   ]
  },
+ "long-beach-plane-landing": {
+  "added": "2026-12-28T06:19:16+00:00",
+  "first": "2026-12-27T19:37:42+00:00",
+  "last_check": "2026-12-28T06:19:16+00:00",
+  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcFZBajh6MnFlbUc1NjcydFlKRmJ2UzdOYlJjMVF4ZU1uckUyMFdoV3B4MjRsTWpiNmRFbGNwYlJyRG9qTVNWc29YenRJamh2Z1F0NzVjdGVBbVFRRkZuSlJrcTBkNVJIZjJkZ3FHbXdRZVc1UVZIM0JaTmtCeHBtMG45NHNMNDJZRTNwalMzVDUxNHhqTnEyczliaEZpOTBYcUphUEF4dE9PdXlJb1pfSGdvLW9MY1hYSzV3?oc=5",
+  "next": "NTSB report",
+  "next_date": "2027-01-27",
+  "niche": "FLIGHT",
+  "one_line": "A small plane made an emergency landing on the sand near Belmont Pier in Long Beach with no injuries.",
+  "topic": "Long Beach plane landing",
+  "waves": []
+ },
  "lyondellbasell-channelview-fire": {
   "added": "2026-12-17T09:40:35+00:00",
   "first": "2026-12-16T19:05:55+00:00",
@@ -12694,11 +12706,11 @@
   "added": "2026-12-27T12:44:54+00:00",
   "first": "2026-12-27T05:41:00+00:00",
   "last_check": "2026-12-27T12:44:54+00:00",
-  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQX3oycFM0Nm9yYmJUYWNDZEdhUl9iaVFFaHRnamRocmsySlZaM0dLdjNFd2ZMQVRjeDBya0lpaFRsMDVUTWswYnY1UXhrVXZTcTZld25jX3AwT0k5RXg2dHltalVUS2JMaWJUVmZkSnBrVkxQQkJIcEJnejZUS3d2R3Vzc2dueXZwXzNpT1VDWE1xVktKWHY2amstRFlXRnJtczdZQVNrTTlWdnhv?oc=5",
-  "next": "official investigation report",
-  "next_date": "2027-01-28",
+  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMGxZbW5NVXhzdVdoQjZqdXdMZE53cV8yVGlGcW9QdWhyb1FEY0hpODFsMEtSOWlpbjRJRG5TekFoQm5jVEZDWkxkajFvSm1udjIwRy1XOHg2ZU85N0N5UkwxRmdGLTlNZWxqQmpwTUEwd3M0QmZIV2lnM0k1RHMtYUEtMW9MeThmelE?oc=5",
+  "next": "investigation report",
+  "next_date": "2027-01-27",
   "niche": "FLIGHT",
-  "one_line": "Four people were killed in a private helicopter crash in northeastern Nepal.",
+  "one_line": "All 4 people aboard were killed in a helicopter crash on a mountain in Nepal.",
   "topic": "Nepal helicopter crash",
   "waves": [
    {
@@ -13044,14 +13056,24 @@
  "northeast-bomb-cyclone": {
   "added": "2026-12-26T14:37:12+00:00",
   "first": "2026-12-25T19:42:01+00:00",
-  "last_check": "2026-12-26T14:37:12+00:00",
+  "last_check": "2026-12-28T06:19:16+00:00",
   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQOWNIVnpMZ0xibXBDREJ3Q2ZEcUJLaFZDXzFUWldIVTlGM3h4bkRXd2pKbGxuRjVPeFFJX1NKWm8yWmtjQk9ISURSQjFwX0w0QlM1S0xqSzdWcU5OaUo5Um5DQ1BsT28tTjVqVGRrWEVFeEllM256NURlZUp3cTdDaXB5S0ZOSnVpbjFPZEttcm1iQmhsX2RUbkVhUVZnZkdUVUlfVnlEUG8tWmpFMktqdW1nZW9zTmxHMUtkNzhNb1lOY2RxRTFnWkhKMDFrMGpBNXN6bm1hZ3ZSZDl6dy1Lb2dYTXh0dG1l?oc=5",
-  "next": "storm landfall",
-  "next_date": "2026-12-28",
+  "next": "Official damage reports and power outage statistics",
+  "next_date": "2026-12-30",
   "niche": "WEATHER",
   "one_line": "A powerful nor'easter is forecast to become a bomb cyclone, threatening the Northeast with heavy rain and flooding.",
   "topic": "Northeast bomb cyclone",
-  "waves": []
+  "waves": [
+   {
+    "at": "2026-12-28T06:19:16+00:00",
+    "headline": "State of emergency declared as nor'easter threatens 60M+ with rain, snow as bomb cyclone potential looms",
+    "kind": "other",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOT3BpNTJRMVRSV29Kd0xOWUppaktxeldXa0dWbHZ6dVNsWXJxYXdSY1FKY2Q4VnpyLW1tUTdnM1lXLTZQWDdZR1EtTjgzc2JYS3JKcDBJMnptN0w2Y05ua2NXX1BubUYtVkZhcXlWaWc2VFAtZXFEMW16RFlOMUlFbTc4RnJ4M3QwSzg4aGtBUUpsRmZsUXfSAZsBQVVfeXFMTmQ0UHFqUG1KSWVvYVpFOFpMWWQwY0hqV19iM1dPanlfVllld2FGRVlzU0NyQkpTYzVveHhXV0FLSXFCdGpiMjdxQnhEb2ZJMFZfX3ZXZXd3ZlJENTJldkRXQjhiYXBaUzcyOTZUbjV0U1NIdTg5a29GSUlTcHRZaXNfVlVvcU9oeUlDNHFRS1Y5YzlYazhpV2NfZ0k?oc=5",
+    "outlets": 1,
+    "size": 7,
+    "what": "A state of emergency has been declared in anticipation of the bomb cyclone threatening the Northeast."
+   }
+  ]
  },
  "northeast-bomb-cyclone-december-2026": {
   "added": "2026-12-27T05:55:25+00:00",
@@ -15342,7 +15364,7 @@
  "peru-landslide-disaster": {
   "added": "2026-12-23T07:53:02+00:00",
   "first": "2026-12-22T07:55:55+00:00",
-  "last_check": "2026-12-26T13:38:46+00:00",
+  "last_check": "2026-12-28T06:19:16+00:00",
   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE53R21SNEVYTU8wbm01UzZ4TkM4eXl4RGQ0U3ZHYkhCV0xPSjA0YllhMXBRbmZaX0xBRmNSMGl2MGNtaVJjaG1TU3Y2akJISmV1dWViV2hnN2t5MWh1TUV2NUExOUpDbDNJRTZrNVFqQTJKZktEaXRMci1EcVRYM0E?oc=5",
   "next": "search and rescue update",
   "next_date": "2026-12-26",
@@ -16942,7 +16964,7 @@
  "seattle-winter-storm": {
   "added": "2026-12-23T08:22:08+00:00",
   "first": "2026-12-21T15:46:08+00:00",
-  "last_check": "2026-12-26T13:38:46+00:00",
+  "last_check": "2026-12-28T06:19:16+00:00",
   "link": "https://youtu.be/TohIXPLeIvA",
   "next": "storm clearing",
   "next_date": "2026-12-24",
@@ -17989,13 +18011,23 @@
  "socal-atmospheric-river-flooding": {
   "added": "2026-12-26T14:37:12+00:00",
   "first": "2026-12-25T18:06:29+00:00",
-  "last_check": "2026-12-26T14:37:12+00:00",
+  "last_check": "2026-12-28T06:19:16+00:00",
   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA1a3UyNVJNNkZRdk5yeXAyai01bUxsSjN4emFmdjVEa0MzSEZKYnk2bTNoeHNFSFF0ekx3Q2xnZjVZbzVDcXlsX21EbzdoUlNpOEg5bFY5eWJIU2M2blAyNDJvQzRGWW82dzNzTkJTbDRuQXNkTDRMN2VCSdIBgAFBVV95cUxNYWUwWDBpUjNpQ3JtajRVaHB3cngydXFudXRDcnl0VFJmQmFEQVhZSGVkR3czQUk5R3d3dV95ZVNzWFdSUHNuT3RCWXdDOVpfdEFiSndtc3o3SGxfS3NMTGVtUnpvZlBsWGJBckd5cHE5cGk2UHNSdlBSOTN1Y2JwQg?oc=5",
   "next": "landfall of next storm",
   "next_date": "2026-12-27",
   "niche": "WEATHER",
   "one_line": "Atmospheric river causes $16.6 million in damage and closes PCH in Southern California.",
   "topic": "Southern California atmospheric river",
+  "waves": []
+ },
+ "socal-rain-storm": {
+  "added": "2026-12-28T06:19:16+00:00",
+  "first": "2026-12-27T19:37:16+00:00",
+  "last_check": "2026-12-28T06:19:16+00:00",
+  "link": "https://youtu.be/tDZd6RoG3ro",
+  "niche": "WEATHER",
+  "one_line": "Southern California faces 48 hours of nonstop rain and potential flooding.",
+  "topic": "Southern California winter storm",
   "waves": []
  },
  "solar-storm-aurora-northern-lights-us": {
@@ -19369,7 +19401,7 @@
  "toddler-found-alive-christmas": {
   "added": "2026-12-26T14:08:01+00:00",
   "first": "2026-12-25T15:55:28+00:00",
-  "last_check": "2026-12-26T14:08:01+00:00",
+  "last_check": "2026-12-28T06:19:16+00:00",
   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZzRUUV9LNDBGVXZrYVA3M204RURRRFlzZXkzTDUwY3VPM096bFVyT3IyOGl6WjI3XzJ4SUVIckhVVWxWZk5FWldweFAxTFd4TGhKMzRzS2FLZ0xCbnBzOWdpYjFjZDJSOXlYaFdmRGVLNGZWSWhKbW90SzdQMGFNdDVHRnhPeXlJSzVrbnJOa1pWbDJINkwyWmhndzNSM2FmU3kxUFRpb2tkOVJUZTB2Z1dSanh1NHJ0ZUVMVVBiS3A?oc=5",
   "niche": "SURVIVAL",
   "one_line": "A missing three-year-old girl was found alive in the bush after a two-day search on Christmas Eve.",
@@ -19744,7 +19776,7 @@
  "us-christmas-blizzard-outages": {
   "added": "2026-12-23T08:22:08+00:00",
   "first": "2026-12-22T11:46:27+00:00",
-  "last_check": "2026-12-26T13:38:46+00:00",
+  "last_check": "2026-12-28T06:19:16+00:00",
   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOOThwdGl0bnhwMlpRRG1LazdnTE4taE51RFRheTA4Sm9WOFhpTF90bURRekJUbDUzRjRPeFloWVNTbGtnb3ZRcHM5R0NZZmhzd0taX2xQOXlGdEZSdkpxNl9iNS0yeEt0NVkzeXRTTEVldURjaktub2ZoeHkxUDNwQi1kZ1hXeUd0ZXA0WHRDdkc4cXV3UVlldXNBVndwWXRybHBBcFZteDZZWUtRXzFaRzRndWRqZ2c?oc=5",
   "next": "Restoration of power to affected areas",
   "next_date": "2026-12-27",

@@ -1,5 +1,5 @@
 {
- "ai_calls": 82,
+ "ai_calls": 88,
  "alerts": [],
  "blocked": [
   {
@@ -201,6 +201,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Chinese bulker reports explosion in Hormuz as fresh attacks mount in Middle East and Black Sea regions"
+  },
+  {
+   "conf": 80,
+   "reason": "Military command changes in a conflict-prone region",
+   "title": "Iraq appoints new military commanders amid rising tensions with Iran-backed militia"
   }
  ],
  "items": [
@@ -805,6 +810,48 @@
    "story": "highway-accident",
    "title": "Police: Truck’s brakes didn’t fail in fatal wreck — The Exponent Telegram",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "india-mine-blast",
+   "title": "Bengal mine blast: Rescue operation enters 15th day, 20 workers feared trapped",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "drug-seizure-vessel",
+   "title": "Spain seizes 1.5 tonnes of cocaine on tug that had sailed from Takoradi",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "none",
+   "title": "East Orange man charged after police seize guns, drugs and ammunition",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "none",
+   "title": "This is how the Spanish Navy trains to intercept ships carrying illegal weapons in international waters",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "none",
+   "title": "Minister takes charge of expanding human trafficking investigation in Krabi. 14 arrest warrants issued",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "seoul-ship-collision-spill",
+   "title": "Fuel spill estimated at over 422,000 litres following collision between two tankers off South Korea",
+   "us": false
   }
  ],
  "morning_sent": false,
