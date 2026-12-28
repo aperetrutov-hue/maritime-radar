@@ -1,5 +1,5 @@
 {
- "ai_calls": 152,
+ "ai_calls": 158,
  "alerts": [],
  "blocked": [
   {
@@ -411,6 +411,16 @@
    "conf": 80,
    "reason": "Follow-up on a legal case involving a ship detained in a conflict-adjacent region.",
    "title": "India allows MSC Elsa 3 captain and chief engineer to return home"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Iran Designates Royal Australian Navy As Terrorist Organisation In Retaliation For IRGC Listing"
+  },
+  {
+   "conf": 85,
+   "reason": "The vessel was struck off the coast of Oman, a region currently experiencing high-risk maritime security incidents linked to regional conflicts.",
+   "title": "IMO Confirms Death Of 2 Seafarers Aboard Oil Tanker Al Tarf Struck Off Oman"
   }
  ],
  "items": [
@@ -1658,6 +1668,34 @@
    "score": 35,
    "story": "drug-seizure-vessel",
    "title": "Cocaine concealment on ships raises security concerns for crews and owners",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "seoul-ship-collision-spill",
+   "title": "Oil From South Korean Tanker Collision Spreads To Jeju Waters As 422,000 Litres Leak Into Sea",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 80,
+   "story": "indonesia-ferry-capsizes",
+   "title": "Indonesian Ferry Carrying 718 People Runs Aground Amid Strong Winds And High Waves",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "sydney-harbour-salvage",
+   "title": "Australia's Last Lighthouse Supply Ship MV Cape Don Lifted Out Of Sydney Harbour Over Sinking Risk",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "highway-accident",
+   "title": "Six injured in car collision at Pangala, two in critical condition",
    "us": false
   }
  ],
