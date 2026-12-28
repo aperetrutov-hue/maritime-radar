@@ -1,5 +1,5 @@
 {
- "ai_calls": 69,
+ "ai_calls": 71,
  "alerts": [],
  "blocked": [
   {
@@ -630,6 +630,41 @@
    "story": "drug-seizure-vessel",
    "title": "BOC, Navy intercept P72.15-M cigarette shipment off Zamboanga Sibugay",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "chilika-ferry-fog-stranding",
+   "title": "Fog strands ferry in Chilika with 50 on board",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "sydney-harbour-salvage",
+   "title": "2,000 Tonne Rusting Maritime Vessel Presenting 'Catastrophic' Risk Is Being Removed From Sydney Harbour",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "us-navy-operations",
+   "title": "13th MEU | Hoist Training Aboard USS Makin Island [Image 17 of 17]",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "none",
+   "title": "How Wind and Terrain Drove the 2018 Camp Fire Toward Paradise · The 2018 Camp Fire was reported in the morning, and soon evacuation routes out of Paradise were part of the emergency. This documentary examines how wind, terrain,...",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "titanic-historical-reference",
+   "title": "Titanic review",
+   "us": true
   }
  ],
  "morning_sent": false,

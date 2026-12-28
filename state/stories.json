@@ -1599,44 +1599,6 @@
   "topic": "Ferry rescue Bengal coast",
   "us": false
  },
- "bengal-mine-disaster-body-retrieved": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-20T05:38:16+00:00",
-  "brk_score": 10,
-  "eff": -41,
-  "first_seen": "2026-12-20T05:38:16+00:00",
-  "headlines": [
-   "Bengal mine disaster: One more body retrieved from shaft",
-   "Pike River: Man charged with 29 counts of manslaughter being extradited this week"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-21T04:43:52+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNT2dvYzQ2a1RDaVJEd2dwanM5QjgxUGVISGFyY3Z3N2E2MVIzczY3Y0l2U2thQXBXcTZwTjJudU5tbjlocDJGZ0IwYXdJT3JDTUhJc2lBS3hfdTNoU0NYR1RPeFFya0RLTUJMMThwRG5pRG91T0dpT2x3dkttMnpieHBVOWItQ1JNd2M3U0MxTTNkbzRxLXNkYlRWaWdfdTJ5N19RN2NVN2Nva0h2a2hpc2ZnSlE2cTBQWHdkek5wWGdQRzFPdEdlekhzOEJnNW4tSWUtQW02TkhjTk12OWZoNExQQmlrNnJDYnUw?oc=5",
-   "published": "2026-12-20T22:18:00+00:00",
-   "title": "Pike River: Man charged with 29 counts of manslaughter being extradited this week"
-  },
-  "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNT2dvYzQ2a1RDaVJEd2dwanM5QjgxUGVISGFyY3Z3N2E2MVIzczY3Y0l2U2thQXBXcTZwTjJudU5tbjlocDJGZ0IwYXdJT3JDTUhJc2lBS3hfdTNoU0NYR1RPeFFya0RLTUJMMThwRG5pRG91T0dpT2x3dkttMnpieHBVOWItQ1JNd2M3U0MxTTNkbzRxLXNkYlRWaWdfdTJ5N19RN2NVN2Nva0h2a2hpc2ZnSlE2cTBQWHdkek5wWGdQRzFPdEdlekhzOEJnNW4tSWUtQW02TkhjTk12OWZoNExQQmlrNnJDYnUw?oc=5",
-  "names": [],
-  "one_line": "A man charged with manslaughter over the Pike River mine disaster is being extradited.",
-  "recent": [
-   {
-    "published": "2026-12-20T22:18:00+00:00",
-    "source": "Newstalk ZB",
-    "trade": false
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "www.thehawk.in",
-   "Newstalk ZB"
-  ],
-  "title": "Pike River: Man charged with 29 counts of manslaughter being extradited this week",
-  "topic": "Bengal mine disaster body",
-  "us": false
- },
  "benue-wedding-boat-capsizing": {
   "alerted": null,
   "big_sent": false,
@@ -3456,6 +3418,33 @@
   ],
   "title": "Chinese vessel leaves 115-kilometer oil slick off Chilean coast, providing evidence of increased IUU presence",
   "topic": "Chinese vessel oil slick",
+  "us": false
+ },
+ "chilika-ferry-fog-stranding": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "first_seen": "2026-12-28T05:11:07+00:00",
+  "headlines": [
+   "Fog strands ferry in Chilika with 50 on board"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-28T05:11:07+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRlhGMUlFbktLenZjTWp4QUpmMWR2dDlqdlB4SENJRHBYQ3gxRkwtU1gxMGZxLS1EZDZha280R3UyLS0xN2NRakFaREI5NjZnN0E3ckZDYVNsVmFLX2ZYMkFPemU2MF9NY1NieE91RWJqcGZVMTRUTzBYcHN4c2ZiXzNYR2hpemZLVzRNd1VQbHVlb1JNZEl0cVYwUXZUYWRDSTBVaWs1RnRCRjhvT3UwSW9nUEYxcnVTM3ZLV3dLNmdTQdIBxwFBVV95cUxOc1BCUXNpQ0FNUnZIUmZCLU9oVVB6SUY3cGtrT3g0WXYzTm9USnJ4ZGlCMUt0V0dkYmdia0U1d255dWlwVktWUnFTT2pFSWdQM0VGNXctMUQtdXhpdkZhaVktYnpCa1ZMT0tSdzZuclN0bGhGVTcwcFMzQ0dSUjg2bnBLa19NczktUk1SUXo1WmdfT21JQUNzYzEwV3NiZTdCb2VOX0IzeEh5T2xiOWJBWHltZ1hyUTVLdnhNSHFyaTNLa3ZUTDA0?oc=5",
+   "published": "2026-12-27T12:35:00+00:00",
+   "title": "Fog strands ferry in Chilika with 50 on board"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRlhGMUlFbktLenZjTWp4QUpmMWR2dDlqdlB4SENJRHBYQ3gxRkwtU1gxMGZxLS1EZDZha280R3UyLS0xN2NRakFaREI5NjZnN0E3ckZDYVNsVmFLX2ZYMkFPemU2MF9NY1NieE91RWJqcGZVMTRUTzBYcHN4c2ZiXzNYR2hpemZLVzRNd1VQbHVlb1JNZEl0cVYwUXZUYWRDSTBVaWs1RnRCRjhvT3UwSW9nUEYxcnVTM3ZLV3dLNmdTQdIBxwFBVV95cUxOc1BCUXNpQ0FNUnZIUmZCLU9oVVB6SUY3cGtrT3g0WXYzTm9USnJ4ZGlCMUt0V0dkYmdia0U1d255dWlwVktWUnFTT2pFSWdQM0VGNXctMUQtdXhpdkZhaVktYnpCa1ZMT0tSdzZuclN0bGhGVTcwcFMzQ0dSUjg2bnBLa19NczktUk1SUXo1WmdfT21JQUNzYzEwV3NiZTdCb2VOX0IzeEh5T2xiOWJBWHltZ1hyUTVLdnhNSHFyaTNLa3ZUTDA0?oc=5",
+  "names": [],
+  "one_line": "A ferry carrying 50 passengers is stranded in Chilika due to heavy fog.",
+  "recent": [],
+  "score": 45,
+  "sources": [
+   "The Times of India"
+  ],
+  "title": "Fog strands ferry in Chilika with 50 on board",
+  "topic": "Ferry stranded in fog",
   "us": false
  },
  "china-coast-guard-rescue": {
@@ -6464,45 +6453,6 @@
   "topic": "Ice skater rescue",
   "us": true
  },
- "flanagan-road-medical-incident": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-21T04:43:52+00:00",
-  "brk_score": 5,
-  "eff": -46,
-  "first_seen": "2026-12-19T14:21:44+00:00",
-  "headlines": [
-   "Person with altered consciousness at Flanagan Road, West Monroe LA",
-   "Female reported sick near Pearl Street in Albany, Albany NY",
-   "Male overdose found unresponsive at Streets Ferry Road, Vanceboro NC",
-   "Outside gas leak reported near Ferry Road, Fredericksburg VA"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-21T04:43:52+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMWxCNC12NlBjdXJUVnVXNk1qSUIwZlVmNU1UVm1tU0k1OGg4YkJsZG16QkNGWWc2cURMd0cyMEo2NVFLQUhCb0c2ckcxNG54WkJnRXlBTFhIdU9SOEstOU4yNnA0TkxQNlZScGZ4NVIxR1A4VmZKS1dSY0laVnExTFJPTXJ2UkNrVDJTQk1wOWZlemlka2RMQ1NFZHNHeVFMZGowOWxOY3FSUnBQZzIySkpBbzhPZVk?oc=5",
-   "published": "2026-12-20T23:14:27+00:00",
-   "title": "Outside gas leak reported near Ferry Road, Fredericksburg VA"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPd2FiSENwUFNrZ2FkNmVaWFlmS3Fwb2Y5WWFDektFRWpFeGFJOEdNU2tuYkJoTUN6QVRkNU92WHFGVk5DTGlFb2NlZ1RKOUtTZXd5dC1LbEtvMi1SeGoxTHZpMk9pbkpUUDNtNS1xalpzNXZ6S01uVm9zQXRBX2RkRTZGeUN5Q1RweHUwNU1DMjh1RmxYS3VhQVVYQlNjSVd4VHhxZnZqeXZJNWROVVFRNTh5V29QWm04YmNMaDNZZ0FvTU0?oc=5",
-  "names": [],
-  "one_line": "Emergency responders found an unresponsive male following an overdose call in Vanceboro, North Carolina.",
-  "recent": [
-   {
-    "published": "2026-12-20T23:14:27+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Male overdose found unresponsive at Streets Ferry Road, Vanceboro NC",
-  "topic": "Medical emergency response",
-  "us": true
- },
  "florida-firm-usv-contract": {
   "alerted": null,
   "big_sent": false,
@@ -7303,49 +7253,6 @@
   ],
   "title": "Rangia Youth Killed as Water Tanker Hits Two-Wheeler in Guwahati’s Ganeshguri",
   "topic": "Tanker motorcycle collision",
-  "us": false
- },
- "halima-shipwreck-artemisa-reef-damage": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -6,
-  "first_seen": "2026-12-20T20:41:14+00:00",
-  "headlines": [
-   "Underwater images reveal severe damage to reefs in Artemisa following the sinking of the Halima",
-   "Underwater Footage Exposes Extensive Damage to Artemisa Reefs Following Halima Shipwreck"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-21T04:43:52+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ydTR0Zk1iZ25BRGk5WlFrTk1NWmtONHltdG83dmoxakQxekNGZklrQUpacW04Z2FhcDh3NG5Uay1lWWxBNnpQV19MZ1BPcHlsbS0zOWVnekw?oc=5",
-   "published": "2026-12-21T03:01:50+00:00",
-   "title": "Underwater Footage Exposes Extensive Damage to Artemisa Reefs Following Halima Shipwreck"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ydTR0Zk1iZ25BRGk5WlFrTk1NWmtONHltdG83dmoxakQxekNGZklrQUpacW04Z2FhcDh3NG5Uay1lWWxBNnpQV19MZ1BPcHlsbS0zOWVnekw?oc=5",
-  "names": [
-   "Halima"
-  ],
-  "one_line": "Underwater footage exposes extensive damage to Artemisa reefs following the Halima shipwreck.",
-  "recent": [
-   {
-    "published": "2026-12-20T19:05:50+00:00",
-    "source": "CiberCuba",
-    "trade": false
-   },
-   {
-    "published": "2026-12-21T03:01:50+00:00",
-    "source": "CubaHeadlines",
-    "trade": false
-   }
-  ],
-  "score": 50,
-  "sources": [
-   "CiberCuba",
-   "CubaHeadlines"
-  ],
-  "title": "Underwater Footage Exposes Extensive Damage to Artemisa Reefs Following Halima Shipwreck",
-  "topic": "Halima shipwreck reef damage",
   "us": false
  },
  "halima-sinking": {
@@ -12920,15 +12827,15 @@
   "eff": 35,
   "first_seen": "2026-12-25T18:08:07+00:00",
   "headlines": [
-   "Scientists Spot a Life-Linked Molecule in Titan's Sky: Why Five Atoms Matter",
    "Police sub-inspector killed after being shot in clash with activities-banned Awami League in Jashore",
    "15 armed men attack Tshwane sub-station, steal hundreds of metres of cable",
    "Coimbatore techie's murder: Accused confesses, cites misunderstanding in relationship, say police",
    "Peter Jackson filmed the treasures of the Sentieri dei Morti after the Oscar",
-   "Street racing with multiple cars on Fernleaf Court, Atlanta GA"
+   "Street racing with multiple cars on Fernleaf Court, Atlanta GA",
+   "How Wind and Terrain Drove the 2018 Camp Fire Toward Paradise · The 2018 Camp Fire was reported in the morning, and soon evacuation routes out of Paradise were part of the emergency. This documentary examines how wind, terrain,..."
   ],
   "hot": null,
-  "last_seen": "2026-12-28T03:23:36+00:00",
+  "last_seen": "2026-12-28T05:11:07+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbGR0VS11MTBESnlmNF9ubHFNZW9Jd2hlczZoYU9fXzZtZVV1QWs1VkhFbHdpd3B3Nk1uVDBzbnNTbFAyR3ZUazcxY0JsMFpvV0RRYUoybGpMNFpYU2czbEJpWm5pcGpMN1JTWVNWLTdJZkJJVWhCbEQ5VnNPSkpkUzB1elZVZlRIaWFYdzNPb3FoSWxoa21SbDBhVHU1ejNLZVJMVTltTXpyU1BURkdPOFR3?oc=5",
    "published": "2026-12-27T23:16:10+00:00",
@@ -12945,21 +12852,6 @@
   ],
   "one_line": "The chemical tanker Huemul achieves reduced fuel use during sea trials with a scale kite.",
   "recent": [
-   {
-    "published": "2026-12-27T15:56:50+00:00",
-    "source": "Heavy.com",
-    "trade": false
-   },
-   {
-    "published": "2026-12-27T16:04:17+00:00",
-    "source": "NZ Herald",
-    "trade": false
-   },
-   {
-    "published": "2026-12-27T16:15:06+00:00",
-    "source": "Ringside News",
-    "trade": false
-   },
    {
     "published": "2026-12-27T18:32:29+00:00",
     "source": "Sharjah24",
@@ -12998,6 +12890,11 @@
    {
     "published": "2026-12-27T23:16:10+00:00",
     "source": "Foro3D",
+    "trade": false
+   },
+   {
+    "published": "2026-12-27T22:30:37+00:00",
+    "source": "NewsBreak: Local News & Alerts",
     "trade": false
    }
   ],
@@ -14562,34 +14459,6 @@
   "topic": "Threat against royal",
   "us": false
  },
- "princes-highway-collision-cctv": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "eff": -41,
-  "first_seen": "2026-12-21T04:53:34+00:00",
-  "headlines": [
-   "CCTV Released in Princes Highway Collision Investigation"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-21T04:53:34+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQaHhoWDJTMkRiM0E4QlVpYWJ5QU14Q3hRT2hjM3Q3LVI4bmZEdENiSVhnWmFpZHVZNWh2b0gySGxTTldhRVJlVXhCQ29ZSUpITEozZTQzSDRPbG5ia1JEM3o3YXhhRnp5NXhYMnJYcjdFRTZFMUVtNndJRTZlUExOc1pGODk?oc=5",
-   "published": "2026-12-20T16:49:00+00:00",
-   "title": "CCTV Released in Princes Highway Collision Investigation"
-  },
-  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQaHhoWDJTMkRiM0E4QlVpYWJ5QU14Q3hRT2hjM3Q3LVI4bmZEdENiSVhnWmFpZHVZNWh2b0gySGxTTldhRVJlVXhCQ29ZSUpITEozZTQzSDRPbG5ia1JEM3o3YXhhRnp5NXhYMnJYcjdFRTZFMUVtNndJRTZlUExOc1pGODk?oc=5",
-  "names": [],
-  "one_line": "Police released CCTV footage as part of an ongoing highway collision investigation.",
-  "recent": [],
-  "score": 15,
-  "sources": [
-   "Mirage News"
-  ],
-  "title": "CCTV Released in Princes Highway Collision Investigation",
-  "topic": "Princes Highway collision CCTV",
-  "us": false
- },
  "providence-fire-engine-bus-collision": {
   "alerted": null,
   "big_sent": false,
@@ -15390,42 +15259,6 @@
   "title": "Royal Caribbean's adorable stowaway owl is getting a ride home after weeks at sea",
   "topic": "Cruise ship stowaway owl",
   "us": true
- },
- "rugby-match-report": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -56,
-  "first_seen": "2026-12-20T00:45:31+00:00",
-  "headlines": [
-   "Dobbo, Ruhan hail ‘Robertson Express’",
-   "Wellington Phoenix women preview their match against Brisbane Roar"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-21T04:43:52+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNemZfTWV2aTJUcElyX0NwNlMwTlFaTEJRdmlVSFNSODdENF9CR2JGV0Y2NFZvUGdidmxyS0hta012emJOS2ZLcTE1NkZJeE9XTk9EV0E3RmJHdDFCNDI4VHgyWUdybDRpMlFJTnVCd1FIV20yZUVnVXdOOGM4ZXE2NTlyajdfQXRsQi1hRXIyVmdBcTJJcWJhT3BBelpQcXduMUZnU1lWc3FabEJ0dDBsSnZncHdJY2NhRWR5NXFBbUI5czlKWEU0cFJZVGVVLXRDSUFzd0VOYjUzdWRvbzVYcjhpeG9OLW5HLU5WZFFZa2tSVTA1SGFlWUh3?oc=5",
-   "published": "2026-12-20T22:32:00+00:00",
-   "title": "Wellington Phoenix women preview their match against Brisbane Roar"
-  },
-  "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1DaFR6NVpXanpqTkd5ZkNJTUV0blIxSHZyUzZadkFCRjMtaWR0Q2NidXJ0eUtSc1dPVVo5dDBHTTFGcWtyOGNZRHphNTJNY1BzTmlRYzhtSFN5UzN5blpRREt0TnYzSGF3RloySUh0eWhxQQ?oc=5",
-  "names": [],
-  "one_line": "Rugby players comment on the Robertson Express performance.",
-  "recent": [
-   {
-    "published": "2026-12-20T22:32:00+00:00",
-    "source": "Newstalk ZB",
-    "trade": false
-   }
-  ],
-  "score": 0,
-  "sources": [
-   "SA Rugby magazine",
-   "Newstalk ZB"
-  ],
-  "title": "Dobbo, Ruhan hail ‘Robertson Express’",
-  "topic": "Rugby match commentary",
-  "us": false
  },
  "russian-antarctic-expedition": {
   "alerted": null,
@@ -17765,34 +17598,31 @@
   "eff": 45,
   "first_seen": "2026-12-27T06:05:06+00:00",
   "headlines": [
-   "Ship’s fate sealed as semi-submersible sails in to scoop it out of Sydney Harbour"
+   "Ship’s fate sealed as semi-submersible sails in to scoop it out of Sydney Harbour",
+   "2,000 Tonne Rusting Maritime Vessel Presenting 'Catastrophic' Risk Is Being Removed From Sydney Harbour"
   ],
   "hot": null,
-  "last_seen": "2026-12-27T06:05:06+00:00",
+  "last_seen": "2026-12-28T05:11:07+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQQzFSR29hWkJIR21VczJDM1ZLQ1FrcENqLVpXUmx0UHhyOVAteHhMNHVIVXE2bklOcmVjZVVTbXpmc3hFOHdWNzNZTjQtLUVBNVZYY0N3WXZxTmFKVUhBS1hxWVhLOUpJZG1KNHVGNkVRZVNkaWt1bmtRWXFDVmN0R05RR1FSZlJ6blpSV0FOUFl2ZzN3MjdyNXdQLUwxLWFScFQxZEFjV2JkNHVpdDl6NHVFMmt6R3BaWGZtUkIyM3g0QTNJVm9RS051UUx6LU5uMmZqTA?oc=5",
-   "published": "2026-12-27T05:45:00+00:00",
-   "title": "Ship’s fate sealed as semi-submersible sails in to scoop it out of Sydney Harbour"
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQnFRdUo5aG9fYjFNTnBlR18wUUwtWUZ1LWI0dV9lcjNmcnMyakpmMmtaSVNQcmNjSlh2dHl3TEN6YWNlbldiZ1BCNnA3RGt0TDd5cEkySUNJUVN3LVNSN3B1YWQ4VnR6WHU0UkJYR0FQcndZX0lZbDR5VnFyY25ncFVhbjdPZEZlR0Q4S3BKMzEycnZHbDlNeHR4N0tVN09zUDN6LTNiRGxSVHNtbmQxZEVpMldSV0ZTWXJ4SVVtbS0xdw?oc=5",
+   "published": "2026-12-28T01:07:30+00:00",
+   "title": "2,000 Tonne Rusting Maritime Vessel Presenting 'Catastrophic' Risk Is Being Removed From Sydney Harbour"
   },
   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQQzFSR29hWkJIR21VczJDM1ZLQ1FrcENqLVpXUmx0UHhyOVAteHhMNHVIVXE2bklOcmVjZVVTbXpmc3hFOHdWNzNZTjQtLUVBNVZYY0N3WXZxTmFKVUhBS1hxWVhLOUpJZG1KNHVGNkVRZVNkaWt1bmtRWXFDVmN0R05RR1FSZlJ6blpSV0FOUFl2ZzN3MjdyNXdQLUwxLWFScFQxZEFjV2JkNHVpdDl6NHVFMmt6R3BaWGZtUkIyM3g0QTNJVm9RS051UUx6LU5uMmZqTA?oc=5",
   "names": [],
   "one_line": "A semi-submersible vessel has arrived in Sydney Harbour to recover a ship.",
   "recent": [
    {
-    "published": "2026-12-27T05:45:00+00:00",
-    "source": "SMH.com.au",
-    "trade": false
-   },
-   {
-    "published": "2026-12-27T05:45:00+00:00",
-    "source": "The Age",
+    "published": "2026-12-28T01:07:30+00:00",
+    "source": "City Hub Sydney",
     "trade": false
    }
   ],
   "score": 45,
   "sources": [
    "SMH.com.au",
-   "The Age"
+   "The Age",
+   "City Hub Sydney"
   ],
   "title": "Ship’s fate sealed as semi-submersible sails in to scoop it out of Sydney Harbour",
   "topic": "Ship salvage operation",
@@ -18350,19 +18180,19 @@
   "eff": 40,
   "first_seen": "2026-12-22T21:28:04+00:00",
   "headlines": [
-   "How Fast Was The Titanic? A Look At Its Top Speed",
    "It's bigger than an American football field, as heavy as the Eiffel Tower and lies at the bottom of the Atlantic Ocean where sharks and giant predators rule",
    "️🚢 THE GRAND STAIRCASE OF THE TITANIC WAS SO BEAUTIFUL THAT PASSENGERS STOPPED TO ADMIRE IT WHILE THE SHIP WAS SINKING The Grand Staircase spanned se #FirstVideoChallenge #OddlySatisfying",
    "It's longer than an American football field, as heavy as the Eiffel Tower and lies at the bottom of the Atlantic Ocean where sharks and giant predators rule",
    "How did Jack Phillips and Harold Bride call for help from the Titanic?",
-   "The former Springfield journalist and Drury graduate who broke the Titanic story"
+   "The former Springfield journalist and Drury graduate who broke the Titanic story",
+   "Titanic review"
   ],
   "hot": null,
-  "last_seen": "2026-12-27T23:10:11+00:00",
+  "last_seen": "2026-12-28T05:11:07+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9KOEVHZFgxdVc5Y0ZZaXU5R2Z5Z3RmWThoZ2ZMLW9uZ3I3LVpwVWxCZjVFakVzc095Z3hCekNRd2JQUFUwNWlQdEdvOFBZMmlIVmRUWFZSUUtvYnYxQW4wYjJjOVFVVGg2NDBIV182aGZXRENBYTJr0gF8QVVfeXFMT3JwUldHSVVnS2tIaDRVOVNvZ2xJbkc0Zk9GRlR1Smp0OVE2S2pQeUc2Rkp0QUpDOHNFOW9SUTAteGlJZDU0RTFvV2UyM2Y5cWxlXzFyUkU2Y05uS0FicUoxdEM1U2lkbEdhaGtBb2JjbXdNOXdzelhrSEdZSw?oc=5",
-   "published": "2026-12-27T21:26:21+00:00",
-   "title": "The former Springfield journalist and Drury graduate who broke the Titanic story"
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1IdnFIT3M5RTJSTEREOTRUQXlxSWl0d0Z6dE5yajdMZHQ2WHBraVAxZUZKNFh1S0FodU5J?oc=5",
+   "published": "2026-12-28T05:04:06+00:00",
+   "title": "Titanic review"
   },
   "link": "https://news.google.com/rss/articles/CBMitwNBVV95cUxQSGZmWS1Kdnk3ejN6RHRBVlRhRkhuTEZ2eGxUNjdJeWZKWlVSTkNjYVhobV9fcldoMUlhNldfaDZvczQ1U1N5b19yenhWRXNsRkRaVElfcVNxeWJIakxYZnQyTFFnZmxvenV0Q0lBdU1IUkdVUUV1VU1mMEx1OFNyc29EdGtJZXFmWVp1ZXFUWHY3eFNGNVV2TXIxT0pKQi1WV3lJaHBSR1RsbHQ5U0pGQkxxb3F3bWRIams0TXB1XzZ2WDVmT216NWkzV2NhMjFFLUIxMHhueDVpUHc4MmhwaE5fYjNxXzB3YkxrRGVKb3ZoMTdBV2FmT082VG9qc21ycGVjcWVXSXFfVWloSnBRT3B2MW9yUzhwNGVaRzRqbkwzbUFnRDZXRmhIZmZZckt2am5yTkVxeG5sRXVjeFFfeGY2WkNNWWJjbko2UzBqbUFBeTREeEc3cXhycngydWxZZmN5RnlSaHpOTExMSm1JS08yS3o3VTNyU3lxQVF0UGVYTFRGbmR6Vk9RMTZkX3dVY2R1dVh6V1QtNTZpWG8xVlNhWnNLV2NES3Bpcl9sRHFrUmwxVDEw?oc=5",
   "names": [
@@ -18376,13 +18206,13 @@
   "one_line": "A look back at James Cameron's massive production efforts for the 1997 Titanic film.",
   "recent": [
    {
-    "published": "2026-12-27T14:01:42+00:00",
-    "source": "Britannica",
+    "published": "2026-12-27T21:26:21+00:00",
+    "source": "OzarksFirst.com",
     "trade": false
    },
    {
-    "published": "2026-12-27T21:26:21+00:00",
-    "source": "OzarksFirst.com",
+    "published": "2026-12-28T05:04:06+00:00",
+    "source": "Howl.link",
     "trade": false
    }
   ],
@@ -18405,7 +18235,8 @@
    "Yahoo Tech",
    "BBC Wildlife Magazine",
    "Britannica",
-   "OzarksFirst.com"
+   "OzarksFirst.com",
+   "Howl.link"
   ],
   "title": "Remember when James Cameron bought 40 acres of the Mexican coastline, built a 17-million-gallon ocean tank, constructed a nearly full-size 775-foot steel replica of the Titanic, and literally sank it on camera instead of using CGI.Nobody will ever build a mov",
   "topic": "Titanic historical reference",
@@ -19316,10 +19147,11 @@
   "first_seen": "2026-12-27T21:12:38+00:00",
   "headlines": [
    "13th MEU | VMM-364 (Rein). Conducts Flight Operations Aboard USS Makin Island [Image 19 of 19]",
-   "$850,000,000 Australian Submarine 'Sank' $5,500,000,000 US Navy Nimitz-Class Nuclear Aircraft Carrier By Evading US, Japanese, Canadian, Chilean, Korean, and British Forces — 6 Navies — and Photographed the Supercarrier"
+   "$850,000,000 Australian Submarine 'Sank' $5,500,000,000 US Navy Nimitz-Class Nuclear Aircraft Carrier By Evading US, Japanese, Canadian, Chilean, Korean, and British Forces — 6 Navies — and Photographed the Supercarrier",
+   "13th MEU | Hoist Training Aboard USS Makin Island [Image 17 of 17]"
   ],
   "hot": null,
-  "last_seen": "2026-12-27T23:10:11+00:00",
+  "last_seen": "2026-12-28T05:11:07+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNTE5LSDFzOEFDWnlRcEU0WWpjdGpZOEtyUjBhZG1ua3VHZnJKUVdlUno1SlBPc080OWlRa250anhQMTdMeUNVRXlydkxGQUU3Um5SRHhTZkVoaThuZUZCMDE0eDBVZW16NVdsVXdwLVQ2djdyTHRXNEtqZ3N4Y2NxQ054Sy1OMDdxYTkyMEVLTVl5dGd2VThJZzVqUHBDdWRZRDU5bHAxbmp2TlNNc0dERlpLZkoyRzRCS1RwemZDQzNPNzNXVFBGMWcwdHV6emZsM1BhYjBUY2Y0cTlMZEdyaUVQS0dMOG05OTVrVF9kczhkSkpXQjVybGpYbWRqY1FxN0puSWZCeDlySFV6T1NSTXhVZkVBVG5SNUlyd3pPd3JaMDdBNTdaNmhTOHo?oc=5",
    "published": "2026-12-27T16:55:50+00:00",
@@ -19330,18 +19162,7 @@
    "USS Makin Island"
   ],
   "one_line": "An Australian submarine successfully evaded a multi-national naval task force during a training exercise.",
-  "recent": [
-   {
-    "published": "2026-12-27T13:51:00+00:00",
-    "source": "DVIDS",
-    "trade": false
-   },
-   {
-    "published": "2026-12-27T16:55:50+00:00",
-    "source": "19FortyFive",
-    "trade": false
-   }
-  ],
+  "recent": [],
   "score": 45,
   "sources": [
    "DVIDS",
