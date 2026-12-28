@@ -1,5 +1,5 @@
 {
- "ai_calls": 159,
+ "ai_calls": 164,
  "alerts": [],
  "blocked": [
   {
@@ -441,6 +441,46 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Saudi-Led Coalition Acts Against 4 More Ships Accused Of Supplying Houthis At Yemen’s Ras Isa Port"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "U.S. Embassy in Havana issues new instructions after U.S. military strike"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Cuban migrants near Mar-a-Lago celebrate U.S. military strike in Havana"
+  },
+  {
+   "conf": 100,
+   "reason": "US military strikes on Havana",
+   "title": "Foreign Office updates Cuba travel advice after US strikes on Havana"
+  },
+  {
+   "conf": 100,
+   "reason": "US naval presence in conflict zone",
+   "title": "Holland America Line Passengers Spot U.S. Warship Near Cuba"
+  },
+  {
+   "conf": 100,
+   "reason": "US naval presence in conflict zone",
+   "title": "US warship spotted off Cuba as fears of an attack mount | Hindustan Times Punjab"
+  },
+  {
+   "conf": 100,
+   "reason": "US military strikes on Havana",
+   "title": "From Christmas Eve to the bombing in Havana: Five days of escalation between the U.S. and Cuba"
+  },
+  {
+   "conf": 100,
+   "reason": "US military strikes on Havana",
+   "title": "Live: US military launches a precision strike against Cuba, Trump announces"
+  },
+  {
+   "conf": 100,
+   "reason": "US naval presence in conflict zone",
+   "title": "US sends warship near Cuba's coast: What is Trump planning?"
   }
  ],
  "items": [
@@ -1752,6 +1792,27 @@
    "story": "none",
    "title": "6 months after Richmond, B.C., maritime disaster, a mother wants answers",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "highway-accident",
+   "title": "One glance at the horizon and every driver knew to pull back.#tornadofootage #stormchaser #severeweather #highwayweather #dashcamstorm",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "fisherman-rescues-sea-turtle",
+   "title": "Stranded olive ridley sea turtle rescued, released in Ilocos Sur",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "local-fire-accident",
+   "title": "Carmel quarry water level down about 85 feet as city releases White River flood review",
+   "us": true
   }
  ],
  "morning_sent": true,

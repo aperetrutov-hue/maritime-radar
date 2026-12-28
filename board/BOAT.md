@@ -1,17 +1,17 @@
-# News board — Mon 28 Dec 15:10 Vilnius
+# News board — Mon 28 Dec 15:40 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## BOAT
 - **60** 🇺🇸 📹 **Poulsbo boat fire** — A boat fire in Poulsbo has left one man hospitalized.
   - Angle: Man hospitalized after boat fire in Poulsbo · Show: photos of boat · Next: Fire marshal cause determination
-  - 2 outlets · first report 17 h ago · [news](https://news.google.com/rss/articles/CBMisgFBVV95cUxOeWF5QTNJdF9XRGxzMVV5OUNJYkxmdXJNSTdYdUotcHFTR1FVYW5XZHNhS3U2YkRtcFZ2VDNnSE1mNG9ZbWwtX2JyclcySy1lQlVtRzRGNFlqRW9DNS1YTTZwOHp0aDFCdkhJZmxwbkJSZFRvNUpJZW14ZHRKT3dDcVZlS0F1UlVITTFsVHpiWVRDOF8zR3Q5djRzZzFaaTFSOVlKTkVsVGgwcXd2RkNwMDBn?oc=5)
+  - 2 outlets · first report 18 h ago · [news](https://news.google.com/rss/articles/CBMisgFBVV95cUxOeWF5QTNJdF9XRGxzMVV5OUNJYkxmdXJNSTdYdUotcHFTR1FVYW5XZHNhS3U2YkRtcFZ2VDNnSE1mNG9ZbWwtX2JyclcySy1lQlVtRzRGNFlqRW9DNS1YTTZwOHp0aDFCdkhJZmxwbkJSZFRvNUpJZW14ZHRKT3dDcVZlS0F1UlVITTFsVHpiWVRDOF8zR3Q5djRzZzFaaTFSOVlKTkVsVGgwcXd2RkNwMDBn?oc=5)
 - **60** 🇺🇸 📹 **Susquehanna River boat capsizing rescue** — Three hunters are rescued from a Susquehanna River island in Luzerne County after their boat capsizes.
   - Angle: Three Hunters Rescued From Susquehanna River Island After Boat Capsizes in Luzerne County · Show: river rescue boat footage
   - 3 outlets · first report 19 h ago · [news](https://news.google.com/rss/articles/CBMi7gFBVV95cUxObE0yRTRZX2wyUXJBZ1RKcmlkQzdBX3NTMVI5Q0djYUVxTlpOUkpGV3JLVEZqNXFNTV9JMXVhUnBwOHNjcHR6aUlVRWItTXFQdS1sNEMxQmtLRXVCT0N0cmdwVjFLQmxid3EtaU82Slc3Ukh3QUtWZjhid3JMQ3F3aEZwd21kSTRSZjh5ZWptX0tVcmtzblRiblBEZlhHYjZheEVHUkU5cEl2RlNyY0ZRZ1JmclFHc0duSHpLMVNKWlprZElrMl9oYURjeDdxQW9WZUpnOTBlWGVHZGVhVTlmNmU5QUc2QS1uVGFodnBR?oc=5)
-- **58** 📹 **Migrant boat sinks off Crete** — Three migrants, including a woman and a newborn, die after a boat sinks south of Crete, while 45 are rescued.
-  - Angle: Migrant Boat Sinks Off Crete, Leaving Three Dead Including Newborn and Child · Show: coast guard rescue video · Next: Greek coast guard survivor statements
-  - 7 outlets · first report 20 h ago · [news](https://news.google.com/rss/articles/CBMid0FVX3lxTE8yelJlR3V4b2ZEXzRJVlZFamRKdkhuM0NUOVRvUlpldkd2QUh2bGVqVGViMzM3NV9KZnVDak5JbFQ1Qm9uOGN6YzFPanVaZG5HXzdoQ3JhM1lqb0RzX21kM3NaMHFuUWR3WjJxVlpFSUhDeTl3X1V3?oc=5)
+- **58** 📹 **Crete migrant boat sinking** — Three migrants have died and 45 were rescued after their boat sank off the Greek island of Crete.
+  - Angle: Three dead after migrant boat sinks off Crete · Show: coast guard rescue · Next: Greek coast guard survivor statements
+  - 8 outlets · first report 20 h ago · [news](https://news.google.com/rss/articles/CBMid0FVX3lxTE8yelJlR3V4b2ZEXzRJVlZFamRKdkhuM0NUOVRvUlpldkd2QUh2bGVqVGViMzM3NV9KZnVDak5JbFQ1Qm9uOGN6YzFPanVaZG5HXzdoQ3JhM1lqb0RzX21kM3NaMHFuUWR3WjJxVlpFSUhDeTl3X1V3?oc=5)
 - **58** 📹 **Ecuador boat disaster** — At least 6 people died after a boat capsized off the coast of Ecuador during heavy rains.
   - Angle: 6 Dead, 3 Missing After Boat Capsizes Off Ecuador Coast · Show: rescue boat footage · Next: Search and rescue update
   - 38 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMif0FVX3lxTE02VHdVNmtrdVVOM2E2cXEwdnBEazYzNGRUUTVpYlZ1U0NqeVN3Z2h6YUFORUFCdF9Sa1pkTDBNVDl1TlFXb2h0NkRXT0JTR01XQ28wMkMtUXFOeFM1VUpjM3FOY0FBbS1XVTIxd1E5bDZXOWp4eFR2RkF3QjEzSTA?oc=5)
@@ -27,8 +27,8 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **56** 🇺🇸 🎥 **Sandusky Bay rescue** — The Coast Guard performed a helicopter rescue of two teenagers from a disabled vessel in Sandusky Bay.
   - Angle: Coast Guard Rescues Teens from Disabled Boat · Show: coast guard hoist
   - 3 outlets · first report 40 h ago · [news](https://news.google.com/rss/articles/CBMingFBVV95cUxQdVFvbVp6VFgzSV9tck4xRE1GaE1OWE5wMEhPZ1hfblE3dDJkSTZYZzkxdzBKekFzdlNqclBjV1MtN0Iwdjk3NUpMSk1RUm1JZ0FBSnI5MDlJTzZxMk9IdWR2akRqZkZlV1lTTEl6cC1FSXU4WU5WVFhaNkUxWWpKVlpzV0EyN25YUXZHMjRpVlgwWmtjaHZtUWg5T2NxQQ?oc=5)
-- **55** 🇺🇸 **Boat fire injuries** — Two children, aged 2 and 4, suffered burns in a boat fire.
-  - Angle: Children aged 2 and 4 suffer burns in horror boat fire · Show: photos of scene · Next: Medical update on children
+- **55** 🇺🇸 **Boat fire injuries** — Two children, aged 2 and 4, suffered severe burns in a boat fire.
+  - Angle: Horror Boat Fire Leaves Children Aged 2 and 4 With Severe Burns · Show: burnt boat · Next: Medical update on children
   - 3 outlets · first report 25 h ago · YT best: WSB-TV 40K in 36.4h · [news](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPRFpnR2RVYmpLYk1LcHlVckY2T3cxa20wSHZkUHJTbFNJWlEyLVRMNnRGZzQ1anJvVEMzNElQMmg2RzhMUVpxMk04dzllTFg0Q1ZJVlhsWlpYTWt1YktfTVJrVGlvQWRqVUtyZ3dISUNhTWRKcFhzX0xDOXFwblRoQkk0Tlh0a254anQ3cUVaT2EyeUZHaUFKNHhJYWd3ZjlteHJKWmZySGViaWdXMUhwQlhlM3RyZ0JFRmp4cms1NkVDa253Y0EtM0gtMTVSbjVoWVcwZGZsQ1Q2dTNVOXE1NzhBdDNaeEE?oc=5)
 - **54** 🇺🇸 📹 **Mare Island empty boat search** — The Coast Guard launched a search after an empty boat was discovered near Mare Island.
   - Angle: Empty Boat Found Near Mare Island Prompts Coast Guard Search · Show: coast guard boat search · Next: Coast guard search findings
@@ -36,18 +36,18 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **54** 🇺🇸 📹 **Susquehanna River boat rescue** — Three hunters were rescued from a Susquehanna River island after their boat capsized in Luzerne County.
   - Angle: Three hunters rescued from Susquehanna River island after boat capsizes · Show: rescue footage
   - 5 outlets · first report 19 h ago · [news](https://news.google.com/rss/articles/CBMi7gFBVV95cUxObE0yRTRZX2wyUXJBZ1RKcmlkQzdBX3NTMVI5Q0djYUVxTlpOUkpGV3JLVEZqNXFNTV9JMXVhUnBwOHNjcHR6aUlVRWItTXFQdS1sNEMxQmtLRXVCT0N0cmdwVjFLQmxid3EtaU82Slc3Ukh3QUtWZjhid3JMQ3F3aEZwd21kSTRSZjh5ZWptX0tVcmtzblRiblBEZlhHYjZheEVHUkU5cEl2RlNyY0ZRZ1JmclFHc0duSHpLMVNKWlprZElrMl9oYURjeDdxQW9WZUpnOTBlWGVHZGVhVTlmNmU5QUc2QS1uVGFodnBR?oc=5)
-- **54** 🇺🇸 📹 **Susquehanna River boat rescue** — Three hunters were rescued from an island in the Susquehanna River after their boat capsized.
-  - Angle: 3 hunters rescued from Susquehanna River island · Show: rescue footage
-  - 4 outlets · first report 22 h ago · [news](https://news.google.com/rss/articles/CBMi7gFBVV95cUxObE0yRTRZX2wyUXJBZ1RKcmlkQzdBX3NTMVI5Q0djYUVxTlpOUkpGV3JLVEZqNXFNTV9JMXVhUnBwOHNjcHR6aUlVRWItTXFQdS1sNEMxQmtLRXVCT0N0cmdwVjFLQmxid3EtaU82Slc3Ukh3QUtWZjhid3JMQ3F3aEZwd21kSTRSZjh5ZWptX0tVcmtzblRiblBEZlhHYjZheEVHUkU5cEl2RlNyY0ZRZ1JmclFHc0duSHpLMVNKWlprZElrMl9oYURjeDdxQW9WZUpnOTBlWGVHZGVhVTlmNmU5QUc2QS1uVGFodnBR?oc=5)
+- **54** 🇺🇸 📹 **Susquehanna River boat rescue** — Three hunters were rescued from an island in the Susquehanna River in Luzerne County after their boat capsized.
+  - Angle: Three hunters rescued from Susquehanna River island after boat capsizes · Show: rescue footage
+  - 5 outlets · first report 22 h ago · [news](https://news.google.com/rss/articles/CBMiiwJBVV95cUxNRWlDa0YzaXNuTWluYnMyYXZPM3F2R2VQWDZFbjJsaWxkMEFtUDBQUTJqUTEybjNHVjBJeEZfVHF6ZmhQS3ZGWHhwVGJwcnUzWUZjSldtLXlTNTV3eG9Md2tmOXhIYkgtY2JaTTJtZlhLWWRWeXNsdHN1N0pFNGlWWWpPdjNITklMNXd4UHc2TDIzbXFZUk8ycDR4ZW9IRmdCT2pXNjctR3p6ZWJ6Rk9GcHdGLUhRZktnUGxFcGI3bXYxUERCRXM5SjIxRVlLVV9HeGZSTFVJZjJzUVpncUpobUI0YWJORlBVUm9zdTRCZTlLbG1weW5nbmJRUjR4aTNHa3hjZGx2eVh6eE0?oc=5)
+- **52** 📹 **Altona Beach jet ski crash** — Two people were killed and two injured after a jet ski collided with swimmers at Altona Beach.
+  - Angle: Two Dead After Jet Ski Hits Swimmers at Melbourne Beach · Show: beach scene · Next: Police investigation update
+  - 2 outlets · first report 2 h ago · [news](https://news.google.com/rss/articles/CBMirAFBVV95cUxORU9NRVgxc3U5d3Vlalo0SWlkVDNwX25qMTlPUGNCM1lJNEpfNWlOWlNnbFd0ZEVmdHFxVTVaeDhYckNUanZLd1JhRWwtcFBPT0hFbHg4TTV1cUVxZjJJR0p1ekZyTjBfSVhGLVdWQ20tajQ3b1RYRHBRMjBJdmVWVWJvM0xtY0d2UE5DcklLYUgyNDB5TFF5cHpIT3V0RkZfOV9YcWZHWklQcDRa?oc=5)
 - **52** 📹 **Fatal boat capsizing** — At least 6 people are dead and 3 are missing after a boat capsized during heavy El Niño rains.
   - Angle: 6 dead, 3 missing after boat capsizes in El Niño rains · Show: aftermath photos
-  - 2 outlets · first report 16 h ago · [news](https://news.google.com/rss/articles/CBMiswFBVV95cUxOYmktSmt4QTNtRXA5by1WZ3FqVUxPZ0RDQkN2Vk1FMVpPQ2ZrTmdtSldRMGJZZS1NcnJHTWFxOS1XN3VJWHBjVVd4OS1MMUZFVVNoZEtnUTFMclFwT3NLYXNhUmlyYzZKandCUjZLSGpzX0JZWWotQU52d2RjenZISUc1SXJ5YjNreHJ0T3djeU9GUmJ3c3RCWHEyWkQ0RVdMVG94YkNiOExjYlVRSjVhQXExNA?oc=5)
+  - 2 outlets · first report 17 h ago · [news](https://news.google.com/rss/articles/CBMiswFBVV95cUxOYmktSmt4QTNtRXA5by1WZ3FqVUxPZ0RDQkN2Vk1FMVpPQ2ZrTmdtSldRMGJZZS1NcnJHTWFxOS1XN3VJWHBjVVd4OS1MMUZFVVNoZEtnUTFMclFwT3NLYXNhUmlyYzZKandCUjZLSGpzX0JZWWotQU52d2RjenZISUc1SXJ5YjNreHJ0T3djeU9GUmJ3c3RCWHEyWkQ0RVdMVG94YkNiOExjYlVRSjVhQXExNA?oc=5)
 - **52** 📹 **Migrant boat sinking off Crete** — Three migrants died and 45 were rescued after their boat sank off the coast of Crete.
   - Angle: Three dead as migrant boat sinks off Crete · Show: rescue operation footage
-  - 7 outlets · first report 18 h ago · [news](https://news.google.com/rss/articles/CBMid0FVX3lxTE8yelJlR3V4b2ZEXzRJVlZFamRKdkhuM0NUOVRvUlpldkd2QUh2bGVqVGViMzM3NV9KZnVDak5JbFQ1Qm9uOGN6YzFPanVaZG5HXzdoQ3JhM1lqb0RzX21kM3NaMHFuUWR3WjJxVlpFSUhDeTl3X1V3?oc=5)
-- **52** 📹 **altona-beach-jet-ski-crash** — 
-  - Angle: Two Dead, Two Injured After Jet Ski Hits Swimmers at Melbourne Beach · Show: beach scene · Next: Police investigation findings
-  - 2 outlets · first report 2 h ago · [news](https://news.google.com/rss/articles/CBMirAFBVV95cUxORU9NRVgxc3U5d3Vlalo0SWlkVDNwX25qMTlPUGNCM1lJNEpfNWlOWlNnbFd0ZEVmdHFxVTVaeDhYckNUanZLd1JhRWwtcFBPT0hFbHg4TTV1cUVxZjJJR0p1ekZyTjBfSVhGLVdWQ20tajQ3b1RYRHBRMjBJdmVWVWJvM0xtY0d2UE5DcklLYUgyNDB5TFF5cHpIT3V0RkZfOV9YcWZHWklQcDRa?oc=5)
+  - 7 outlets · first report 19 h ago · [news](https://news.google.com/rss/articles/CBMid0FVX3lxTE8yelJlR3V4b2ZEXzRJVlZFamRKdkhuM0NUOVRvUlpldkd2QUh2bGVqVGViMzM3NV9KZnVDak5JbFQ1Qm9uOGN6YzFPanVaZG5HXzdoQ3JhM1lqb0RzX21kM3NaMHFuUWR3WjJxVlpFSUhDeTl3X1V3?oc=5)
 - **51** 📹 **Jindo cargo ship oil spill spreading** — Oil spilled from a cargo ship collision off Jindo spread as far as the waters around Chuja Island, prompting intensive Coast Guard responses.
   - Angle: Bunker C Oil Spilled in Jindo Cargo Ship Collision Spreads to Jeju Waters · Show: oil spill cleanup aerials · Next: Coast guard containment update
   - 2 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMiXEFVX3lxTFB2WkNYWEdfSzNLUEpVdEtjeDI0Nm91MkxSVVJ1Qm9VZU9ZVGNIQUJUaXZwRy1iY0xOSk5xSDZPUGVsdTJxVFNrY3Byc3RyeFNqeFEwU0FObFQteXBp?oc=5)
@@ -62,37 +62,40 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 3 outlets · first report 19 h ago · [news](https://news.google.com/rss/articles/CBMi7gFBVV95cUxObE0yRTRZX2wyUXJBZ1RKcmlkQzdBX3NTMVI5Q0djYUVxTlpOUkpGV3JLVEZqNXFNTV9JMXVhUnBwOHNjcHR6aUlVRWItTXFQdS1sNEMxQmtLRXVCT0N0cmdwVjFLQmxid3EtaU82Slc3Ukh3QUtWZjhid3JMQ3F3aEZwd21kSTRSZjh5ZWptX0tVcmtzblRiblBEZlhHYjZheEVHUkU5cEl2RlNyY0ZRZ1JmclFHc0duSHpLMVNKWlprZElrMl9oYURjeDdxQW9WZUpnOTBlWGVHZGVhVTlmNmU5QUc2QS1uVGFodnBR?oc=5)
 - **48** 📹 **Coron tour boat sinking** — All 22 people on board, including five foreigners, were rescued after a tourist boat sank off the coast of Palawan, Philippines.
   - Angle: 22 Rescued After Tourist Boat Sinks Off Coron Reef · Show: rescue footage
-  - 10 outlets · first report 33 h ago · [news](https://news.google.com/rss/articles/CBMijwFBVV95cUxQaGxIdEw2ZHktUGVIQmJWbENZd2hYVmJ6Ny1wV0xaeldMYzNvRXBzdk16MXFYUy1IRUZvR1VzNUQ1OElUY0lrR29KRFhTV1F1LVQ1OGF1QklUT1J6UTBXcGdsU1NkaFNocGhyRWZBTFp0QnFGamM2NGdwTjB6WmhUbndaWWdQZjFueUppdF90bw?oc=5)
+  - 10 outlets · first report 34 h ago · [news](https://news.google.com/rss/articles/CBMijwFBVV95cUxQaGxIdEw2ZHktUGVIQmJWbENZd2hYVmJ6Ny1wV0xaeldMYzNvRXBzdk16MXFYUy1IRUZvR1VzNUQ1OElUY0lrR29KRFhTV1F1LVQ1OGF1QklUT1J6UTBXcGdsU1NkaFNocGhyRWZBTFp0QnFGamM2NGdwTjB6WmhUbndaWWdQZjFueUppdF90bw?oc=5)
 - **48** 📹 **Philippines boat sinking** — All 22 people on board were rescued after a tourist boat sank off the coast of Palawan in the Philippines.
   - Angle: 22 Rescued After Tourist Boat Sinks Off Philippines · Show: rescue video
-  - 10 outlets · first report 33 h ago · [news](https://news.google.com/rss/articles/CBMijwFBVV95cUxQaGxIdEw2ZHktUGVIQmJWbENZd2hYVmJ6Ny1wV0xaeldMYzNvRXBzdk16MXFYUy1IRUZvR1VzNUQ1OElUY0lrR29KRFhTV1F1LVQ1OGF1QklUT1J6UTBXcGdsU1NkaFNocGhyRWZBTFp0QnFGamM2NGdwTjB6WmhUbndaWWdQZjFueUppdF90bw?oc=5)
+  - 10 outlets · first report 34 h ago · [news](https://news.google.com/rss/articles/CBMijwFBVV95cUxQaGxIdEw2ZHktUGVIQmJWbENZd2hYVmJ6Ny1wV0xaeldMYzNvRXBzdk16MXFYUy1IRUZvR1VzNUQ1OElUY0lrR29KRFhTV1F1LVQ1OGF1QklUT1J6UTBXcGdsU1NkaFNocGhyRWZBTFp0QnFGamM2NGdwTjB6WmhUbndaWWdQZjFueUppdF90bw?oc=5)
 - **47** **Australian beach jet ski accident** — Two people are dead and two injured after a jet ski hit swimmers at a Melbourne beach.
   - Angle: Tragedy at Australian beach: Two dead after jet ski strikes swimmers · Show: beach scene photos
   - 2 outlets · first report 4 h ago · [news](https://news.google.com/rss/articles/CBMijwFBVV95cUxOLXVCRlBZWi16ZWhhWnQ5Q2FqdUVZRGN6STNsNWItVWhyR2NiakZiSUpVUmNLMFYydFc0R01Scmx5bldqZUY0dHhxREhDaXVhQ29Lem9VcFBua0tpX2NKMU4yRjcwMC04LTU0a2JHWDdWY2NjNXBkT0U1VkcteU0tbmdZUExPekMwaUExXy1mYw?oc=5)
-- **47** **murray-river-boat-accident** — 
-  - Angle: AFL Star Feared Missing After Boat Capsizes on Murray River · Show: search operation · Next: Search recovery update
-  - 7 outlets · first report 1 h ago · [news](https://www.abc.net.au/news/2026-12-29/man-missing-in-murray-river/107541674)
+- **47** **Murray River boat accident** — A search is underway for a man, reportedly an AFL player, after a boat capsized on the Murray River.
+  - Angle: AFL Star Feared Missing After Boat Capsizes on Murray River · Show: search operation · Next: Search and rescue update
+  - 8 outlets · first report 1 h ago · [news](https://www.vublox.com/posts/man-missing-after-boat-capsizes-in-murray-river-in-southern-new-south-wales-j0uzna)
 - **46** 📹 **Palawan boat sinking** — All 22 people, including five foreigners, were rescued after a tourist boat sank off Palawan, Philippines.
   - Angle: 22 rescued after tourist boat sinks off Palawan · Show: rescue footage
-  - 2 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMiswJBVV95cUxNd0FqdVFDcDhhclJ4RDlpekRxMlpMWE92SHozNU5ZSF9jdUdmQzJPUzNjLVpaR2prZFU0aFVGUFBEb1pPM2hQM3Z3NzlqUEt6cE05bVlncXJTbjVkMjd5dmRuY2JQSTRjcWlHWGNiQnhUYXoxREVLRnFhMWxXX1dnZkU5WXhqSjdLd1BzMVdUOGcwWnNpWW5MMGtRRzhwRG1hN3pwZkdpemNtSGZCenQwX2FUWHU3ZmtlbTBaRFpVa1lWbFg0MXFiRXVfU0dsS2Ricm1lek9KU0hQOWxxWUVkRXo3VG9iMExRN1VkZ1phM1JmRnBxMVFyM0xjVnlacjNVQ3NCeEM1UjdIZU5kX2VxQTJZNnd1aW9nMFJNdGdoMGlzSnk5UVhSM2hSRy1UMFJfTFlB?oc=5)
+  - 2 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMiswJBVV95cUxNd0FqdVFDcDhhclJ4RDlpekRxMlpMWE92SHozNU5ZSF9jdUdmQzJPUzNjLVpaR2prZFU0aFVGUFBEb1pPM2hQM3Z3NzlqUEt6cE05bVlncXJTbjVkMjd5dmRuY2JQSTRjcWlHWGNiQnhUYXoxREVLRnFhMWxXX1dnZkU5WXhqSjdLd1BzMVdUOGcwWnNpWW5MMGtRRzhwRG1hN3pwZkdpemNtSGZCenQwX2FUWHU3ZmtlbTBaRFpVa1lWbFg0MXFiRXVfU0dsS2Ricm1lek9KU0hQOWxxWUVkRXo3VG9iMExRN1VkZ1phM1JmRnBxMVFyM0xjVnlacjNVQ3NCeEM1UjdIZU5kX2VxQTJZNnd1aW9nMFJNdGdoMGlzSnk5UVhSM2hSRy1UMFJfTFlB?oc=5)
 - **46** 🇺🇸 📹 **Winterport boat fire** — A man was found dead following a boat fire in Winterport on Christmas Day.
   - Angle: Man found dead after Christmas Day boat fire in Winterport · Show: burnt boat · Next: fire marshal report
-  - 5 outlets · first report 43 h ago · [news](https://news.google.com/rss/articles/CBMiowFBVV95cUxPd25wQnFSNmFGcFNtaTdJbUNyNUZIWXJIXzFZMTZQcXpiZXBOSmRZejNYWnFXTHY4UnJERFFXejZCZmhVRW1xR2xJVXhrUUhvRDJNU2YxVERvZHI2SVB2Sk96anhlMFY5ek5JeTVoWG90TzlhOGw4VS1vM2FDX1lnRHpDZFFxdUxoTG9oemZNSkdscHprSV9KaWZCaW1nS3g5dk5J?oc=5)
+  - 5 outlets · first report 44 h ago · [news](https://news.google.com/rss/articles/CBMiowFBVV95cUxPd25wQnFSNmFGcFNtaTdJbUNyNUZIWXJIXzFZMTZQcXpiZXBOSmRZejNYWnFXTHY4UnJERFFXejZCZmhVRW1xR2xJVXhrUUhvRDJNU2YxVERvZHI2SVB2Sk96anhlMFY5ek5JeTVoWG90TzlhOGw4VS1vM2FDX1lnRHpDZFFxdUxoTG9oemZNSkdscHprSV9KaWZCaW1nS3g5dk5J?oc=5)
+- **46** 📹 **Boat capsizing disaster** — At least 6 people are dead and 3 are missing after a boat capsized during heavy El Niño rains.
+  - Angle: 6 Dead, 3 Missing After Boat Capsizes in El Niño Storms · Show: rescue aftermath
+  - 2 outlets · first report 17 h ago · [news](https://news.google.com/rss/articles/CBMiswFBVV95cUxOYmktSmt4QTNtRXA5by1WZ3FqVUxPZ0RDQkN2Vk1FMVpPQ2ZrTmdtSldRMGJZZS1NcnJHTWFxOS1XN3VJWHBjVVd4OS1MMUZFVVNoZEtnUTFMclFwT3NLYXNhUmlyYzZKandCUjZLSGpzX0JZWWotQU52d2RjenZISUc1SXJ5YjNreHJ0T3djeU9GUmJ3c3RCWHEyWkQ0RVdMVG94YkNiOExjYlVRSjVhQXExNA?oc=5)
 - **45** 📹 **Tourist boat sinks off Coron** — All 22 people, including five foreign tourists, are rescued after a tourist boat submerges near Coron Reef in Palawan.
   - Angle: 22 Rescued After Tourist Boat Sinks Near Coron Reef in Palawan · Show: coast guard rescue footage · Next: Philippine Coast Guard incident report
-  - 7 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMijwFBVV95cUxOcFVDdFU2RGhRUXVzM1ZJU2dUNkgwU3N2Q1FxWVZJU0NXU1EwLUdZNWkxaEl2QW83RV9sd0dLSzNjLWs3QzNvNjlVYU9tSGhaNFY3d2VSbW8zcWp6U2I5cW96Y1Z4aWJUcFVmWWx5WG9JU2lmMmZRVk1UMEVxNURCampseE1CM25SUmRUTnhHSdIBlgFBVV95cUxNb2pYRWNXenJoUjE4RUpYcEdqaFFab3BZWjM0SklGcExYNlF2RFBDTWFWTllyVGJOWjY0d2h3aU9DSmdud1A1WDlwSVFwLWYzUGVRYUI4a2NfVFlhVEJ1VkJ3eDIyMGUycFhOQnpWRnlkTkZpTnd5UXdmNWtSNEZlVzV5UnFJaFhsbV9xT0dFMGVkd3BMU0E?oc=5)
+  - 7 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMijwFBVV95cUxOcFVDdFU2RGhRUXVzM1ZJU2dUNkgwU3N2Q1FxWVZJU0NXU1EwLUdZNWkxaEl2QW83RV9sd0dLSzNjLWs3QzNvNjlVYU9tSGhaNFY3d2VSbW8zcWp6U2I5cW96Y1Z4aWJUcFVmWWx5WG9JU2lmMmZRVk1UMEVxNURCampseE1CM25SUmRUTnhHSdIBlgFBVV95cUxNb2pYRWNXenJoUjE4RUpYcEdqaFFab3BZWjM0SklGcExYNlF2RFBDTWFWTllyVGJOWjY0d2h3aU9DSmdud1A1WDlwSVFwLWYzUGVRYUI4a2NfVFlhVEJ1VkJ3eDIyMGUycFhOQnpWRnlkTkZpTnd5UXdmNWtSNEZlVzV5UnFJaFhsbV9xT0dFMGVkd3BMU0E?oc=5)
 - **45** 📹 **Boat capsizes in El Nino heavy rains** — At least 6 people are dead and 3 are missing after a boat capsizes amid heavy rains fueled by El Nino.
   - Angle: At Least 6 Dead and 3 Missing After Boat Capsizes Amid El Nino Rains · Show: flood and rescue boat footage · Next: Search and rescue updates
-  - 2 outlets · first report 16 h ago · [news](https://news.google.com/rss/articles/CBMiswFBVV95cUxOYmktSmt4QTNtRXA5by1WZ3FqVUxPZ0RDQkN2Vk1FMVpPQ2ZrTmdtSldRMGJZZS1NcnJHTWFxOS1XN3VJWHBjVVd4OS1MMUZFVVNoZEtnUTFMclFwT3NLYXNhUmlyYzZKandCUjZLSGpzX0JZWWotQU52d2RjenZISUc1SXJ5YjNreHJ0T3djeU9GUmJ3c3RCWHEyWkQ0RVdMVG94YkNiOExjYlVRSjVhQXExNA?oc=5)
+  - 2 outlets · first report 17 h ago · [news](https://news.google.com/rss/articles/CBMiswFBVV95cUxOYmktSmt4QTNtRXA5by1WZ3FqVUxPZ0RDQkN2Vk1FMVpPQ2ZrTmdtSldRMGJZZS1NcnJHTWFxOS1XN3VJWHBjVVd4OS1MMUZFVVNoZEtnUTFMclFwT3NLYXNhUmlyYzZKandCUjZLSGpzX0JZWWotQU52d2RjenZISUc1SXJ5YjNreHJ0T3djeU9GUmJ3c3RCWHEyWkQ0RVdMVG94YkNiOExjYlVRSjVhQXExNA?oc=5)
+- **45** 📹 **Jindo tanker oil spill** — An oil spill from a tanker collision off Jindo, South Korea, has spread to Jeju waters with 422,000 liters leaked.
+  - Angle: 422,000 liters of oil leak into sea following tanker collision off South Korea · Show: oil slick aerials · Next: cleanup progress report
+  - 7 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMif0FVX3lxTE9XdnhzSDByV1pySGd2NmpreDItMmVPTl9uR0FQRDZtRjY0ZjRra1JqZExzeWdFTnJFTVJLZ285bFpUQVFEb2Q3ZjJBTUptVFc3UzgyMl9XSTVVRkdOdXBWTFJpQ2dDUmh0LU1Xd280SE83azZkSl9YeTZ6RUpLVUE?oc=5)
 - **45** 🇺🇸 **Winterport boat fire death** — A man was found dead following a fire on a dry-docked sailboat in Winterport on Christmas night.
   - Angle: Man Killed in Christmas Night Boat Fire in Winterport · Show: aftermath photos
   - 4 outlets · first report 42 h ago · [news](https://news.google.com/rss/articles/CBMipgFBVV95cUxNTjg1OE83MUdPaHZXX0pEWnhZcGJ3bWZRSmNsVERCNFc4ZUYySlM5WVRZZXhXNXplRWV5QWtyc1A3SzNOb3B5VDkwb3QwWFY2Y0JlYnJvQ0NlSVJwZXE2d2toMFhHTFJfWmV4ZUJVc0x1RFBMWEtYWFNyc3hBSERSQWxhcDEzMTB2cy01aEpVNU8ydmswQ2xGRW9jRzZFeGdPTnprQUdn?oc=5)
 - **44** 📹 **HMS Glasgow flooding** — An investigation is underway after the Royal Navy warship HMS Glasgow took on water at a shipyard.
   - Angle: Investigation launched after Royal Navy warship HMS Glasgow takes on water · Show: shipyard footage · Next: Investigation report
   - 8 outlets · first report 46 h ago · [news](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1WZXZwYjhVcUtEaVFLOHZhZEE2UTJ6UmczMHJTejR3T0J5SzZSei04dmN3ak5XdWJ1MG1jTEIxT3U4SExtdVVBaTdZbHNtdUh0dGgyLXNqMU14YnM?oc=5)
-- **44** 📹 **Philippines boat sinking** — All 22 people were rescued after a tourist boat sank off the coast of Palawan, Philippines.
-  - Angle: 22 rescued after tourist boat sinks off Palawan · Show: rescue footage
-  - 12 outlets · first report 47 h ago · [news](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQVUVISXhFSE1ab2M0cGJ3emhmUGtkVGNWOFMzdmhrQXZMTDlzUG9pWHFGSlp1RFV3QzFZZjYydG9rZG9tTUNBbW9UanRoUVcxVGFwQmlyYjBwd2tITV9VS0NjaUdCdGwzblJha3RBZXZpRWxsc0xhRk1vdFNXaWdod1V2SkZkTkM4NjAtcDEzTjlLekZ1dEZiUG5RRWJDeFRHMnFQUV9tRmFsOUpCWmRXd21WMnp6VUFDaExkM0VQUVpQVklYYk40cUs4bGdNN01BUEFfZ3NRV3RxWEpXX2JGUUFB?oc=5)
 - **43** 🇺🇸 **Mare Island boat search** — The Coast Guard is searching for an empty boat found near Mare Island.
   - Angle: Coast Guard searches for missing boat near Mare Island · Show: Coast Guard search
   - 2 outlets · first report 18 h ago · [news](https://news.google.com/rss/articles/CBMijwFBVV95cUxPd29heDFYOGwwMC13ZUxVX29sRjk3ZlZ3NGtqbWM5RF9uUUN0VTNsZndMcUhkTTlTMWk3MEJUNWhFUmlENkh5bTh6aUZNSmR6MVNqc25MdlpTQ2xOTTdxR2ppUWdKdUdTQ0EzSWNWMWN0dDJxYUplWkhLbV93ZXBBbjRHaEpxVUUyV0c5ZmFwNNIBlAFBVV95cUxQbmtKREIyM3ZKOVI1a2hIYklESXhuMC0zeW5ORFlJY1lpMkE0Sk4xTzJZZWIyS1k0NFgybUNQcTdaSXJTMWdTS2hxQVRvT19CeUx3TjJWM2hrX0Y2Tm5TdnBLd0RFa3RHZGpWQWpFUmFBTy1kS1RMQkhia2N2ZjNZNVBXdUczYjE1RnpYNTFLa1hCVXFP?oc=5)
@@ -104,7 +107,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 2 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPRFpnR2RVYmpLYk1LcHlVckY2T3cxa20wSHZkUHJTbFNJWlEyLVRMNnRGZzQ1anJvVEMzNElQMmg2RzhMUVpxMk04dzllTFg0Q1ZJVlhsWlpYTWt1YktfTVJrVGlvQWRqVUtyZ3dISUNhTWRKcFhzX0xDOXFwblRoQkk0Tlh0a254anQ3cUVaT2EyeUZHaUFKNHhJYWd3ZjlteHJKWmZySGViaWdXMUhwQlhlM3RyZ0JFRmp4cms1NkVDa253Y0EtM0gtMTVSbjVoWVcwZGZsQ1Q2dTNVOXE1NzhBdDNaeEE?oc=5)
 - **41** 🇺🇸 **Winterport sailboat fire** — A man was found dead following a fire on a dry-docked sailboat in Winterport on Christmas night.
   - Angle: Man found dead after sailboat fire in Winterport · Show: fire aftermath
-  - 2 outlets · first report 43 h ago · [news](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPeHI0YVNNZFIzTWRlWlJzdldlRGIxMlVuMmFVQmIzb0IwSVY2VUFPcFJ6Skd1emRVb3l2QnFvYU9Gb1ZWUkd2QVF1djA1ZHlmZ1RrVUhrZnNmZ3p4X2hfOUNIZ2M1YmxuV0huSlFIQUEyRjZSYjlTeFVBQU5zZElxNmpBVTRSQmxvMnQ5MjVtcEROMG8xWlJ0SlFDNGN3Um85NW1pV3J1cml5QQ?oc=5)
+  - 2 outlets · first report 44 h ago · [news](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPeHI0YVNNZFIzTWRlWlJzdldlRGIxMlVuMmFVQmIzb0IwSVY2VUFPcFJ6Skd1emRVb3l2QnFvYU9Gb1ZWUkd2QVF1djA1ZHlmZ1RrVUhrZnNmZ3p4X2hfOUNIZ2M1YmxuV0huSlFIQUEyRjZSYjlTeFVBQU5zZElxNmpBVTRSQmxvMnQ5MjVtcEROMG8xWlJ0SlFDNGN3Um85NW1pV3J1cml5QQ?oc=5)
 - **40** **Yacht cocaine seizure** — Four Malaysians were detained in China after 230kg of suspected cocaine was found on their yacht.
   - Angle: 230kg of cocaine found on yacht in China · Show: cocaine seizure · Next: Court arraignment
   - 4 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMivgFBVV95cUxPUzlDT295M3pmMXRJN1FjUFA0bGtKVGprM2NWV0dBSVpzR0pTTV9mU3ZwdWNuUTBFVFhYWVFEa1hLTTkxajItbDFOYU1pSktGZVRWWS1TcldUWks5My14ZHZLTUtwQXpFTzhrUS0yZ3loZVVPNV9MX3BtWGdoR01nZUYyYzVBbWlKN2dNQUpDNnZDU0xZRnNEWTNONjA2eUltM0g3RjZxOV9mWk9lX3lGQnFMZEFRM1RVV3NPT2Z3?oc=5)
