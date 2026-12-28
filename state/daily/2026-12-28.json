@@ -1,5 +1,5 @@
 {
- "ai_calls": 125,
+ "ai_calls": 130,
  "alerts": [],
  "blocked": [
   {
@@ -301,6 +301,21 @@
    "conf": 100,
    "reason": "Military strike on a naval shipyard",
    "title": "US President Donald Trump said on December 28 that the US military had struck a military facility and naval shipyard in Havana. He also threatened a more powerful attack if Cuba took offensive action against the United States. \n\n#DWNews"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "US says its airstrikes destroyed attack drones at Cuban naval shipyard"
+  },
+  {
+   "conf": 90,
+   "reason": "Russia's crude oil exports are heavily impacted by international sanctions related to the ongoing war in Ukraine.",
+   "title": "Russia struggles to grow crude exports beyond China and India"
+  },
+  {
+   "conf": 85,
+   "reason": "The incident involves a projectile strike on a tanker in a region frequently associated with regional conflict and shadow fleet activity.",
+   "title": "Tanker Struck off Oman, All Crew Reported Safe"
   }
  ],
  "items": [
@@ -1289,6 +1304,27 @@
    "score": 65,
    "story": "china-coast-guard-rescue",
    "title": "China Rescues Malaysian Boat, Finds 230kg Of Cocaine Inside",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "none",
+   "title": "B.C. mall, grocery store evacuated after bear spray used in attempted robbery: RCMP",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "superyacht-tragedy-antigua",
+   "title": "Woman killed in collision involving superyacht travelling from Antigua to St. Kitts",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "drug-seizure-vessel",
+   "title": "BOC, Navy intercept P72.15M ‘smuggled ‘cigarettes off Zamboanga Sibugay",
    "us": false
   }
  ],
