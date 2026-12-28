@@ -1,5 +1,5 @@
 {
- "ai_calls": 224,
+ "ai_calls": 225,
  "alerts": [],
  "blocked": [
   {
@@ -631,6 +631,46 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Why Has the US Attacked Cuba and What Could Happen Next?"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Putin confirms Russian missile crossed into Finland last week in ‘unintentional’ incident"
+  },
+  {
+   "conf": 80,
+   "reason": "Tensions and potential conflict between US and Cuba.",
+   "title": "President Trump Cites ‘Very Strong Indication’ Cuba Posed a Threat to the US But Gives No Timeline"
+  },
+  {
+   "conf": 90,
+   "reason": "Military escalation and weapons acquisition.",
+   "title": "Trump says he had proof months ago that Cuba had acquired \"highly sophisticated weapons\""
+  },
+  {
+   "conf": 100,
+   "reason": "Military strike on Cuba justified by maritime threats.",
+   "title": "US Shipping Was Threatened Says Trump Justifying Attack on Cuba"
+  },
+  {
+   "conf": 90,
+   "reason": "Market reaction to US military strike.",
+   "title": "Oil prices drop despite brief spike after US strike on Cuba"
+  },
+  {
+   "conf": 85,
+   "reason": "Naval blockade and sanctions context.",
+   "title": "No US talks while sanctions and naval blockade remain, Iran says"
+  },
+  {
+   "conf": 70,
+   "reason": "Sanctioned ship incident.",
+   "title": "Sanctioned Russian ship Baltic Leader likely sank off Egypt"
+  },
+  {
+   "conf": 80,
+   "reason": "Diplomatic tensions related to potential conflict.",
+   "title": "Iranian foreign ministry denies failing to respond to US vice president’s proposal for direct talks"
   }
  ],
  "items": [
@@ -2369,6 +2409,55 @@
    "story": "steamboat-museum-relocation",
    "title": "A 171-foot steamboat that sank in the Missouri River ended up 45 feet under a Kansas cornfield, and a family that ran a refrigerator business dug it out with 200 tons of cargo still inside. Now they have six months to move all of it out of its museum",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "none",
+   "title": "Nancy Guthrie's oldest daughter speaks out for first time since her mother disappeared",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "coast-guard-rescue-ohio",
+   "title": "Coast Guard Rescues Two Teenagers From Disabled Vessel in Ohio",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "titanic-historical-reference",
+   "title": "Raise the Titanic",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "none",
+   "title": "Geeta Palli Water Pump Failure Hits 500 Lucknow Homes",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "none",
+   "title": "Highway 101 pavement sinking north of Newport, ODOT warns drivers",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 50,
+   "story": "lunenburg-yacht-sinking",
+   "title": "Cleanup underway after luxury yacht partially sinks in Lunenburg",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 80,
+   "story": "hms-glasgow-fire-flooding",
+   "title": "Fire service called to bail out Navy warship as it floods while in dock",
+   "us": false
   }
  ],
  "learned": [

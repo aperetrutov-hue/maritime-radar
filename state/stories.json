@@ -3532,6 +3532,41 @@
   "topic": "Coast Guard search operation",
   "us": true
  },
+ "coast-guard-rescue-ohio": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-28T18:23:12+00:00",
+  "brk_score": 65,
+  "first_seen": "2026-12-28T18:23:12+00:00",
+  "headlines": [
+   "Coast Guard Rescues Two Teenagers From Disabled Vessel in Ohio"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-28T18:23:12+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZExwVEI5bnV0T2xHTExycjlZRDlocGo4Uzladzd2WTk5aldzSU82dkh1UXdrdjFMN2NOcVdodFU3QmhXWmZmY2FCZXk1dXJFQnlHWVV3NHZmb1V2Q3ZUNmI1dVd3YUtkSW5YY2czSFFwQTMtdkR1YlhZd0Fxd2FON3JMd1A1d2JiM19BS0taSGZZOVFjWHNqYW5ZMzRlYk41eHJYY2FjTjNwOGE2eFViWU0yZmd1blVRM1JlbGNPWjlvTFk?oc=5",
+   "published": "2026-12-28T17:55:39+00:00",
+   "title": "Coast Guard Rescues Two Teenagers From Disabled Vessel in Ohio"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZExwVEI5bnV0T2xHTExycjlZRDlocGo4Uzladzd2WTk5aldzSU82dkh1UXdrdjFMN2NOcVdodFU3QmhXWmZmY2FCZXk1dXJFQnlHWVV3NHZmb1V2Q3ZUNmI1dVd3YUtkSW5YY2czSFFwQTMtdkR1YlhZd0Fxd2FON3JMd1A1d2JiM19BS0taSGZZOVFjWHNqYW5ZMzRlYk41eHJYY2FjTjNwOGE2eFViWU0yZmd1blVRM1JlbGNPWjlvTFk?oc=5",
+  "names": [],
+  "one_line": "Coast Guard rescues two teenagers from a disabled vessel in Ohio.",
+  "recent": [
+   {
+    "published": "2026-12-28T17:55:39+00:00",
+    "source": "U.S. Department of War (.gov)",
+    "trade": false
+   }
+  ],
+  "score": 65,
+  "sources": [
+   "U.S. Department of War (.gov)"
+  ],
+  "title": "Coast Guard Rescues Two Teenagers From Disabled Vessel in Ohio",
+  "topic": "Coast Guard rescue",
+  "us": true
+ },
  "coast-guard-rescue-sandusky": {
   "alerted": null,
   "big_sent": false,
@@ -4003,40 +4038,6 @@
   "title": "Woman arrested for allegedly falsifying Medicaid work hours on a Carnival cruise",
   "topic": "Cruise fraud arrest",
   "us": true
- },
- "cruise-line-rhinestone-ducks": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -50,
-  "first_seen": "2026-12-21T18:14:27+00:00",
-  "headlines": [
-   "Why this cruise line is hiding rhinestone ducks across its ships"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-21T18:14:27+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9abk9jSGhKOFB6NUI5VGhEME5jNlVSSm41WmFPRENSVnNoRmI5M1BreDhBUjdTR1hWRzlnMnVqVnJuRksxLWZvRjZIMnlNbnZtcms5UzlraGZmeFVuRkRJX1NROXg0Wk14bVB1ZGE2VnVySHJpWnZMbUdlWDFQV3M?oc=5",
-   "published": "2026-12-21T17:55:50+00:00",
-   "title": "Why this cruise line is hiding rhinestone ducks across its ships"
-  },
-  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9abk9jSGhKOFB6NUI5VGhEME5jNlVSSm41WmFPRENSVnNoRmI5M1BreDhBUjdTR1hWRzlnMnVqVnJuRksxLWZvRjZIMnlNbnZtcms5UzlraGZmeFVuRkRJX1NROXg0Wk14bVB1ZGE2VnVySHJpWnZMbUdlWDFQV3M?oc=5",
-  "names": [],
-  "one_line": "A cruise line is hiding rhinestone ducks across its ships for passengers to find.",
-  "recent": [
-   {
-    "published": "2026-12-21T17:55:50+00:00",
-    "source": "Yahoo News New Zealand",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "Yahoo News New Zealand"
-  ],
-  "title": "Why this cruise line is hiding rhinestone ducks across its ships",
-  "topic": "Cruise line rhinestone ducks",
-  "us": false
  },
  "cruise-news-roundup-dec-2026": {
   "alerted": null,
@@ -5594,40 +5595,6 @@
   "topic": "Ice skater rescue",
   "us": true
  },
- "florida-firm-usv-contract": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -35,
-  "first_seen": "2026-12-21T18:14:27+00:00",
-  "headlines": [
-   "US awards $28m contract to Florida-based firm to build USVs"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-21T18:14:27+00:00",
-  "latest": {
-   "link": "https://www.bairdmaritime.com/security/naval/unmanned-naval-systems/marcurius-uncrewed-surface-vessels-award",
-   "published": "2026-12-21T17:55:11+00:00",
-   "title": "US awards $28m contract to Florida-based firm to build USVs"
-  },
-  "link": "https://www.bairdmaritime.com/security/naval/unmanned-naval-systems/marcurius-uncrewed-surface-vessels-award",
-  "names": [],
-  "one_line": "A Florida firm secures a $28 million US contract to build unmanned surface vessels and expands its workforce.",
-  "recent": [
-   {
-    "published": "2026-12-21T17:55:11+00:00",
-    "source": "Baird Maritime",
-    "trade": true
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "Baird Maritime"
-  ],
-  "title": "US awards $28m contract to Florida-based firm to build USVs",
-  "topic": "USVs building contract Florida",
-  "us": true
- },
  "fort-pierce-infant-toilet-death": {
   "alerted": null,
   "big_sent": false,
@@ -6711,20 +6678,20 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-28T16:45:24+00:00",
+  "brk_at": "2026-12-28T18:23:12+00:00",
   "brk_score": 85,
   "eff": 85,
   "first_seen": "2026-12-27T00:42:48+00:00",
   "headlines": [
-   "BAE Systems Investigates Flooding Aboard HMS Glasgow",
    "BAE Systems Investigates Flooding Incident Aboard HMS Glasgow at Scotstoun",
    "UK’s Most Advanced Anti-Submarine Warship HMS Glasgow Suffers Flooding At Shipyard",
    "Royal Caribbean Guest Accounts Getting New Security Rules in 2027",
    "New embarrassment for Royal Navy as new warship floods before it has left the dock",
-   "UK Probes Flooding of First Type 26 Frigate HMS Glasgow at Shipyard"
+   "UK Probes Flooding of First Type 26 Frigate HMS Glasgow at Shipyard",
+   "Fire service called to bail out Navy warship as it floods while in dock"
   ],
   "hot": "hms-glasgow-fire-flooding",
-  "last_seen": "2026-12-28T16:45:24+00:00",
+  "last_seen": "2026-12-28T18:23:12+00:00",
   "latest": {
    "link": "https://www.cruisehive.com/royal-caribbean-guest-accounts-getting-new-security-rules-in-2027/229023",
    "published": "2026-12-28T16:14:59+00:00",
@@ -6749,6 +6716,11 @@
    {
     "published": "2026-12-28T11:14:10+00:00",
     "source": "The Defense Post",
+    "trade": false
+   },
+   {
+    "published": "2026-12-28T06:26:23+00:00",
+    "source": "PressReader",
     "trade": false
    }
   ],
@@ -6784,7 +6756,8 @@
    "Marine Insight",
    "Cruise Hive",
    "Daily Mail",
-   "The Defense Post"
+   "The Defense Post",
+   "PressReader"
   ],
   "started": "2026-12-22T14:22:17+00:00",
   "title": "Fire crews called after Royal Navy warship HMS Glasgow takes on water",
@@ -9382,6 +9355,41 @@
   "topic": "Truck crash fuel spill",
   "us": true
  },
+ "lunenburg-yacht-sinking": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-28T18:23:12+00:00",
+  "brk_score": 50,
+  "first_seen": "2026-12-28T18:23:12+00:00",
+  "headlines": [
+   "Cleanup underway after luxury yacht partially sinks in Lunenburg"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-28T18:23:12+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQmVvNkNnLVBGaTJlN2tQUjhEWlc3VmpvcG44WlFhMFk1endZMHZPaXRKV1dqZjZjZzJhXzgxQzc2MjZjb21kODhBREJWNFZMRXlUUVpYbHBNQjVkNlNYR25Dd2EzMThhZENLSnF5dk5TVHFfUmVMOFFORHNpYzNHRGxhVW1hcXJJQ1hBT2F6UVZveVAwNjBha2JjcGY?oc=5",
+   "published": "2026-12-28T18:16:55+00:00",
+   "title": "Cleanup underway after luxury yacht partially sinks in Lunenburg"
+  },
+  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQmVvNkNnLVBGaTJlN2tQUjhEWlc3VmpvcG44WlFhMFk1endZMHZPaXRKV1dqZjZjZzJhXzgxQzc2MjZjb21kODhBREJWNFZMRXlUUVpYbHBNQjVkNlNYR25Dd2EzMThhZENLSnF5dk5TVHFfUmVMOFFORHNpYzNHRGxhVW1hcXJJQ1hBT2F6UVZveVAwNjBha2JjcGY?oc=5",
+  "names": [],
+  "one_line": "A luxury yacht partially sinks in Lunenburg.",
+  "recent": [
+   {
+    "published": "2026-12-28T18:16:55+00:00",
+    "source": "Halifax Herald",
+    "trade": false
+   }
+  ],
+  "score": 50,
+  "sources": [
+   "Halifax Herald"
+  ],
+  "title": "Cleanup underway after luxury yacht partially sinks in Lunenburg",
+  "topic": "Yacht sinking",
+  "us": false
+ },
  "malaysia-trafficking-rescue": {
   "alerted": null,
   "big_sent": false,
@@ -10405,54 +10413,6 @@
   "topic": "MSC Elsa 3 crew release",
   "us": false
  },
- "msc-frontier-class-newbuilds": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -30,
-  "first_seen": "2026-12-21T16:18:20+00:00",
-  "headlines": [
-   "MSC Reveals Next Generation Frontier Class Newbuilds",
-   "MSC Cruises Finalizes Mega-Order for Four Cruise Ships at Meyer Werft, Eyes Potential Stake in Shipyard",
-   "MSC Cruises Orders Four Smaller New Frontier Class Ships"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-21T17:55:04+00:00",
-  "latest": {
-   "link": "https://www.cruisehive.com/msc-cruises-orders-four-smaller-new-frontier-class-ships/228614",
-   "published": "2026-12-21T17:45:36+00:00",
-   "title": "MSC Cruises Orders Four Smaller New Frontier Class Ships"
-  },
-  "link": "https://cruiseindustrynews.com/cruise-news/2026/12/msc-reveals-next-generation-frontier-class-newbuilds/",
-  "names": [],
-  "one_line": "MSC Cruises has announced a landmark agreement with Meyer Werft for four new Frontier-class cruise ships.",
-  "recent": [
-   {
-    "published": "2026-12-21T16:01:27+00:00",
-    "source": "Cruise Industry News",
-    "trade": true
-   },
-   {
-    "published": "2026-12-21T16:46:20+00:00",
-    "source": "gCaptain",
-    "trade": true
-   },
-   {
-    "published": "2026-12-21T17:45:36+00:00",
-    "source": "Cruise Hive",
-    "trade": true
-   }
-  ],
-  "score": 30,
-  "sources": [
-   "Cruise Industry News",
-   "gCaptain",
-   "Cruise Hive"
-  ],
-  "title": "MSC Reveals Next Generation Frontier Class Newbuilds",
-  "topic": "MSC Cruises new Frontier class ships",
-  "us": true
- },
  "msc-world-europa-antigua": {
   "alerted": null,
   "big_sent": false,
@@ -11266,24 +11226,24 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-28T16:35:40+00:00",
+  "brk_at": "2026-12-28T18:23:12+00:00",
   "brk_score": 35,
   "eff": 35,
   "first_seen": "2026-12-25T18:08:07+00:00",
   "headlines": [
-   "Preschool under fire after boy, 3, disappears, dies during ski trip",
-   "6 months after Richmond, B.C., maritime disaster, a mother wants answers",
-   "6 Hurt In Mass Shooting | Deadly SWAT Standoff | Boat Found Adrift | Plane Runs Off Runway: NorCal In Brief",
    "Two sisters killed in accident in Telangana’s Janwada",
    "Three Canadians in custody for murder of fellow Canadian man during Isla Mujeres hotel nightclub altercation",
-   "Bangor shoppers give back at monthly clothing swap"
+   "Bangor shoppers give back at monthly clothing swap",
+   "Nancy Guthrie's oldest daughter speaks out for first time since her mother disappeared",
+   "Geeta Palli Water Pump Failure Hits 500 Lucknow Homes",
+   "Highway 101 pavement sinking north of Newport, ODOT warns drivers"
   ],
   "hot": null,
-  "last_seen": "2026-12-28T16:35:40+00:00",
+  "last_seen": "2026-12-28T18:23:12+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQOVJOa0ZHOHpWX3dzRFJQbC1NVkpna2pFZ3F2YTZtcE05T2x2S0VvMTh3SnFSOU1KX1pZd25RbUJYa3pHcWd5SDFaUDB5QWdBaklzRkd3Z2RMTWg3QjVNOVl0ekxLUkl1YXFrbGZzMENwcjJQdE9fOHpEVWJQak16NXdqMEdNZ2xObVlfc0pWT0RRaWpfaWdJeVJsajdCMnVGVTFYMmlENDd2WUYweGVYTzBteENGRWMxVzNYcmhMcTdhYlVQTHQ4VEdHRUR6VHdXRWwtbkJtbFdqYlUtSy1VTVF3?oc=5",
-   "published": "2026-12-28T16:17:38+00:00",
-   "title": "Three Canadians in custody for murder of fellow Canadian man during Isla Mujeres hotel nightclub altercation"
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1aY0s3RDRrYjg5bUIzMi1YX01VbVRLT05HUnlEbjdGTjVhdnl2SnZxLVhoVjlwMExGcDl2ZDdiOHN3Y1dBMF9HR2xjc0NsdG84Qks3WkV5bWYxMXhYOHBjdGNLRXRfaG1yY3lMdjFxdTUwNUZBbkZnd0NR?oc=5",
+   "published": "2026-12-28T18:09:09+00:00",
+   "title": "Geeta Palli Water Pump Failure Hits 500 Lucknow Homes"
   },
   "link": "https://maritime-executive.com/article/beyond-the-sea-14-fuel-use-for-a-chemical-tanker-with-a-1-4-scale-kite",
   "names": [
@@ -11296,11 +11256,6 @@
   ],
   "one_line": "The chemical tanker Huemul achieves reduced fuel use during sea trials with a scale kite.",
   "recent": [
-   {
-    "published": "2026-12-28T05:26:26+00:00",
-    "source": "K-VIBE",
-    "trade": false
-   },
    {
     "published": "2026-12-28T08:12:47+00:00",
     "source": "Türkiye Today",
@@ -11345,11 +11300,25 @@
     "published": "2026-12-28T15:55:15+00:00",
     "source": "NewsBreak: Local News & Alerts",
     "trade": false
+   },
+   {
+    "published": "2026-12-28T16:38:35+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   },
+   {
+    "published": "2026-12-28T18:09:09+00:00",
+    "source": "Urban Acres",
+    "trade": false
+   },
+   {
+    "published": "2026-12-28T06:34:26+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
    }
   ],
   "score": 35,
   "sources": [
-   "Astronomy Magazine",
    "Dawn",
    "Autonocion.com",
    "NYOOOZ",
@@ -11388,7 +11357,8 @@
    "Patch",
    "The Siasat Daily",
    "Riviera Maya News",
-   "NewsBreak: Local News & Alerts"
+   "NewsBreak: Local News & Alerts",
+   "Urban Acres"
   ],
   "title": "Beyond the Sea: -14% Fuel Use for a Chemical Tanker With a 1/4-Scale Kite",
   "topic": "Warhammer game news",
@@ -15849,19 +15819,19 @@
   "eff": 40,
   "first_seen": "2026-12-22T21:28:04+00:00",
   "headlines": [
-   "Titanic sits second on the UK's inflation-adjusted box office chart with £160.3 million, while only one film from the entire 1980s makes the top 50.\n\nThe data was obtained by the Press Association through a Freedom of Information request to the British Film Institute (BFI).\n\nFull list in the comments 👇",
    "Watch what she will do!! 🥹❤️ Today in Los Angeles, she asked me to play \"My Heart Will Go On\" by Celine Dion 🤩🥲🫶 and started to sing 🤯 music celinedion piano losangeles california Titanic myheartwillgoonEmilio Piano",
    "James Cameron admits that Leonardo DiCaprio was close to turning down ‘Titanic’: “He didn’t want to do it because he thought it wasn’t challenging enough”",
    "Listen: MJay Releases THE SECRET OF THE TITANIC, an Original Sung-Through Musical on the 1912 Sinking",
    "Titanic series featuring young County Roscommon actor airs on RTÉ this week",
-   "Biltmore Estate: Titanic: The Human Story"
+   "Biltmore Estate: Titanic: The Human Story",
+   "Raise the Titanic"
   ],
   "hot": null,
-  "last_seen": "2026-12-28T16:45:24+00:00",
+  "last_seen": "2026-12-28T18:23:12+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbTExTUctQTV5NmIwNmU5eXlmTy0ydnBlSUdxMXdrdDZlWVVJUURtc1gwNmRqb0tyNU5CMHVhWnVWNmpGVnhkRjF1NEFCVFJLYzRUZTlpQTRVVGRDYjZONWxYSXFmanBXVU52TVh4bVQyaGxpNWhLUG9hakEyMTF0UDhB?oc=5",
-   "published": "2026-12-28T16:14:18+00:00",
-   "title": "Biltmore Estate: Titanic: The Human Story"
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE82WURTVGphNXRPa1VNUHlaWWhjY19rRV9fTmRrUFFRcmQ1cWNRWFFFV1ZEd2k0RFcweTdSNHAyc3hLQUxZLU9FSXZBLUdleVEyN0s1T0tmakZDR0pXbnY0SkZvNHdpRk51d1k5YjZrbWxuQ0ZYVzYwZmZ5SmRhZw?oc=5",
+   "published": "2026-12-28T18:01:19+00:00",
+   "title": "Raise the Titanic"
   },
   "link": "https://news.google.com/rss/articles/CBMitwNBVV95cUxQSGZmWS1Kdnk3ejN6RHRBVlRhRkhuTEZ2eGxUNjdJeWZKWlVSTkNjYVhobV9fcldoMUlhNldfaDZvczQ1U1N5b19yenhWRXNsRkRaVElfcVNxeWJIakxYZnQyTFFnZmxvenV0Q0lBdU1IUkdVUUV1VU1mMEx1OFNyc29EdGtJZXFmWVp1ZXFUWHY3eFNGNVV2TXIxT0pKQi1WV3lJaHBSR1RsbHQ5U0pGQkxxb3F3bWRIams0TXB1XzZ2WDVmT216NWkzV2NhMjFFLUIxMHhueDVpUHc4MmhwaE5fYjNxXzB3YkxrRGVKb3ZoMTdBV2FmT082VG9qc21ycGVjcWVXSXFfVWloSnBRT3B2MW9yUzhwNGVaRzRqbkwzbUFnRDZXRmhIZmZZckt2am5yTkVxeG5sRXVjeFFfeGY2WkNNWWJjbko2UzBqbUFBeTREeEc3cXhycngydWxZZmN5RnlSaHpOTExMSm1JS08yS3o3VTNyU3lxQVF0UGVYTFRGbmR6Vk9RMTZkX3dVY2R1dVh6V1QtNTZpWG8xVlNhWnNLV2NES3Bpcl9sRHFrUmwxVDEw?oc=5",
   "names": [
@@ -15874,11 +15844,6 @@
   ],
   "one_line": "A look back at James Cameron's massive production efforts for the 1997 Titanic film.",
   "recent": [
-   {
-    "published": "2026-12-28T05:04:06+00:00",
-    "source": "Howl.link",
-    "trade": false
-   },
    {
     "published": "2026-12-28T07:01:33+00:00",
     "source": "Facebook",
@@ -15908,6 +15873,11 @@
     "published": "2026-12-28T16:14:18+00:00",
     "source": "WKRN News 2",
     "trade": false
+   },
+   {
+    "published": "2026-12-28T18:01:19+00:00",
+    "source": "Maribyrnong & Hobsons Bay | Star Weekly",
+    "trade": false
    }
   ],
   "score": 40,
@@ -15935,7 +15905,8 @@
    "MARCA",
    "BroadwayWorld",
    "roscommonherald.ie",
-   "WKRN News 2"
+   "WKRN News 2",
+   "Maribyrnong & Hobsons Bay | Star Weekly"
   ],
   "title": "Remember when James Cameron bought 40 acres of the Mexican coastline, built a 17-million-gallon ocean tank, constructed a nearly full-size 775-foot steel replica of the Titanic, and literally sank it on camera instead of using CGI.Nobody will ever build a mov",
   "topic": "Titanic historical reference",
