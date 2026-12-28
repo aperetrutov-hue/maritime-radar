@@ -1,5 +1,5 @@
 {
- "ai_calls": 238,
+ "ai_calls": 239,
  "alerts": [],
  "blocked": [
   {
@@ -2527,6 +2527,34 @@
    "story": "none",
    "title": "Coast Guard Cutter Harriet Lane returns home following 56-day Operation Blue Pacific patro",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "coast-guard-missing-person-search",
+   "title": "Coast Guard suspends missing boat owner search near Vallejo",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "none",
+   "title": "Fallen tree over powerlines in Vienna, Va",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "namhae-hadong-fishing-boat-capsizing",
+   "title": "Fishing boat rears up like the Titanic as it sinks off South Korea",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "damaged-oil-tanker",
+   "title": "Equinor resumes production at Brazil’s Bacalhau field after 29-day FPSO shutdown",
+   "us": false
   }
  ],
  "learned": [
