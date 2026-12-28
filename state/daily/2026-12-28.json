@@ -1,5 +1,5 @@
 {
- "ai_calls": 94,
+ "ai_calls": 98,
  "alerts": [],
  "blocked": [
   {
@@ -211,6 +211,16 @@
    "conf": 100,
    "reason": "Military strikes on infrastructure in an active conflict zone.",
    "title": "Russia strikes bridge, power substations in Ukraine's Kharkiv, Mykolaiv | Daily Sabah"
+  },
+  {
+   "conf": 80,
+   "reason": "Military equipment development for Marine Corps",
+   "title": "State arms agency inks deal with Hyundai Rotem to develop K2 tanks for Marine Corps"
+  },
+  {
+   "conf": 100,
+   "reason": "Active military strikes on infrastructure in a conflict zone",
+   "title": "Russia hits bridge, power substations in Ukraine"
   }
  ],
  "items": [
@@ -892,6 +902,62 @@
    "story": "water-taxi-capsizing-st-kitts",
    "title": "Guyanese woman dies, 21 rescued after water taxi capsizes between St. Kitts and Nevis",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "christmas-eve-storm-prep",
+   "title": "46 cm of snow in 2 days: Korea braces for freezing lows & ice festival season",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "ship-launches-2026",
+   "title": "Chinese builder completes sea trials of Greek owner's new 64,000DWT bulk carrier",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "titanic-historical-reference",
+   "title": "Titanic sits second on the UK's inflation-adjusted box office chart with £160.3 million, while only one film from the entire 1980s makes the top 50.\n\nThe data was obtained by the Press Association through a Freedom of Information request to the British Film Institute (BFI).\n\nFull list in the comments 👇",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "titanic-historical-reference",
+   "title": "Watch what she will do!! 🥹❤️ Today in Los Angeles, she asked me to play \"My Heart Will Go On\" by Celine Dion 🤩🥲🫶 and started to sing 🤯 music celinedion piano losangeles california Titanic myheartwillgoonEmilio Piano",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "drug-seizure-vessel",
+   "title": "Spain seizes 1.5 tonnes of cocaine from tugboat last docked at Takoradi",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 60,
+   "story": "coast-guard-rescue-sandusky",
+   "title": "Coast Guard Rescues Two Teenagers From Disabled Vessel in Sandusky Bay",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "local-fire-accident",
+   "title": "Outdoor fire in Hobby Lobby parking lot, Hawthorne CA",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 50,
+   "story": "california-migrant-boat-landing",
+   "title": "Turkish Coast Guard detains 29 irregular migrants, suspected smuggler off Aydin coast",
+   "us": false
   }
  ],
  "morning_sent": true,
