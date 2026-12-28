@@ -1,5 +1,5 @@
 {
- "ai_calls": 23,
+ "ai_calls": 28,
  "alerts": [],
  "blocked": [
   {
@@ -121,6 +121,16 @@
    "conf": 85,
    "reason": "Involves US-sanctioned fuel movement and military-linked logistics.",
    "title": "Cuba-bound diesel seized as US tanker planes move to Florida"
+  },
+  {
+   "conf": 80,
+   "reason": "Speculation regarding military invasion",
+   "title": "Warship sighting fuels speculation America is gearing up for invasion of Cuba"
+  },
+  {
+   "conf": 60,
+   "reason": "Geopolitical tension",
+   "title": "Finland demands an explanation from Russia"
   }
  ],
  "items": [
@@ -332,6 +342,55 @@
    "score": 25,
    "story": "environmental-pollution-report",
    "title": "Victoria’s Shipwreck Coast Is Catching Plastic From Indonesia and Passing Ships",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "highway-accident",
+   "title": "Crash victims waited for an ambulance from Techiman, Kintampo South DCE says",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "georgia-flooding-douglas",
+   "title": "Flooding affects Rivers Sports Bar in Waycross",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "richland-county-shooting",
+   "title": "Florida Boy, 14, Fatally Shot Inside Apartment as Gun Violence Claims Another Young Life",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "philippines-boat-rescue-dec-2026",
+   "title": "PCG evacuates injured fisherman",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "king-tide-ferry-impact",
+   "title": "Fire Island Ferries Stop Monday, Dec. 28: When Boats Return",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "hms-glasgow-fire-flooding",
+   "title": "HMS Glasgow Flooding Prompts Investigation at Shipyard",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "hms-glasgow-fire-flooding",
+   "title": "BAE Systems Investigates Flooding Aboard HMS Glasgow",
    "us": false
   }
  ],
