@@ -1,5 +1,5 @@
 {
- "ai_calls": 145,
+ "ai_calls": 146,
  "alerts": [],
  "blocked": [
   {
@@ -396,6 +396,16 @@
    "conf": 95,
    "reason": "Military movements near conflict zone",
    "title": "U.S. Military Movements Near Cuba: What’s Verified and What's Not"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Trump says US strikes Havana shipyard to destroy Cuba's drone, missile program"
+  },
+  {
+   "conf": 100,
+   "reason": "US military strike on a target in Cuba.",
+   "title": "SOUTHCOM and Trump release photos related to U.S. strike’s target in Cuba"
   }
  ],
  "items": [
@@ -1524,6 +1534,48 @@
    "score": 25,
    "story": "pune-tanker-collision",
    "title": "Assam: Several Injured after Bus Collides with Tanker at Palasbari",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "south-carolina-arrest-ferry-cancellation",
+   "title": "South Carolina Arrests Murder Suspect as Alaska Cancels Ferry Trips",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "philippines-boat-rescue-dec-2026",
+   "title": "Rescued fisherman returns to Neg. Or.",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "missing-person-liverpool",
+   "title": "Missing girl, 16, has not been seen since Boxing Day",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 40,
+   "story": "jasper-county-boat-sinking",
+   "title": "Jasper County Hunters Saved After Boat Sinks",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "gijon-port-car-fire",
+   "title": "255 New BYD Cars Burn At Spanish Port After Storm Diane Batters Gijón",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 60,
+   "story": "drug-seizure-vessel",
+   "title": "China Coast Guard Finds 230 Kg Of Suspected Cocaine On Malaysian Yacht After Engine Failure",
    "us": false
   }
  ],
