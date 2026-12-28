@@ -1,5 +1,5 @@
 {
- "ai_calls": 99,
+ "ai_calls": 100,
  "alerts": [],
  "blocked": [
   {
@@ -979,6 +979,83 @@
    "story": "coron-ferry-fire",
    "title": "22 Rescued After Tourist Boat Submerges Near Coron Reef In Palawan — 5 Foreigners Among Survivors",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "richland-county-shooting",
+   "title": "Eastover Man Charged With Murder After Christmas Day Shooting Ends in Fatal Crash",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "sydney-harbour-salvage",
+   "title": "Historic Sydney Harbour ship scrapped",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "none",
+   "title": "Police Drones Joined Five-Hour Hunt for American Who Escaped in India",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "highway-accident",
+   "title": "10 Pilgrims Killed in Karnataka Road Crash",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "christmas-eve-storm-prep",
+   "title": "Cleanup continues across B.C. after holiday storm triggers outages and cancellations",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "local-crime-tacoma",
+   "title": "Police renew appeal to find wanted Swindon woman Suzanne Tayler in robbery investigation",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "lampedusa-migrant-shipwreck-dec-2026",
+   "title": "Video: Nine people taken to hospital after migrants found on ferry",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "richland-county-shooting",
+   "title": "Shooting reported near Main and Ferry South in Buffalo, Buffalo NY",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "south-jeolla-ferry-disruption",
+   "title": "Kashmir snowfall damages floating post office as railways ferry 25,000 passengers amid disruptions",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "none",
+   "title": "Witnesses describe chaos before Cameroon concert crush",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "local-fire-accident",
+   "title": "Outdoor fire reported near Imperial Hwy NB I-710 on-ramp, Hawthorne CA",
+   "us": true
   }
  ],
  "morning_sent": true,
