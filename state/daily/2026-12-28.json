@@ -1,5 +1,5 @@
 {
- "ai_calls": 190,
+ "ai_calls": 195,
  "alerts": [],
  "blocked": [
   {
@@ -2014,6 +2014,34 @@
    "score": 5,
    "story": "local-fire-accident",
    "title": "Four of family killed in Darbhanga house fire, TV short circuit suspected",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "seoul-ship-collision-spill",
+   "title": "Two-Tanker Collision in South Korea Spills 422,000 Liters of Bunker Fuel",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "local-medical-emergency",
+   "title": "American dies during tourist scuba excursion in water off Puerto Morelos",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "missing-person-liverpool",
+   "title": "All Mersey Ferries cancelled until further notice",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 35,
+   "story": "drug-seizure-vessel",
+   "title": "P72 million worth of smuggled cigarettes seized in Zamboanga Sibugay",
    "us": false
   }
  ],
