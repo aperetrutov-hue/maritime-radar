@@ -1,5 +1,5 @@
 {
- "ai_calls": 34,
+ "ai_calls": 35,
  "alerts": [],
  "blocked": [
   {
@@ -439,6 +439,27 @@
    "story": "local-fire-accident",
    "title": "Fire on Alki Avenue in West Seattle, public asked to avoid the area",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "lake-erie-ice-explainer",
+   "title": "Safety for Ice Fishing Weekend",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "coast-guard-missing-person-search",
+   "title": "Mysterious boat found adrift in Bay Area waters prompts Coast Guard search",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "shipyard-infrastructure-launch",
+   "title": "Fatal fall halts work at South Korean shipyard",
+   "us": false
   }
  ],
  "morning_sent": false,
