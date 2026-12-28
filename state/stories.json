@@ -637,14 +637,15 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-28T12:31:34+00:00",
+  "brk_at": "2026-12-28T12:41:19+00:00",
   "brk_score": 25,
   "first_seen": "2026-12-28T12:31:34+00:00",
   "headlines": [
-   "Several Injured as Bus Collides Head-On With Tanker in Assam’s Bongara"
+   "Several Injured as Bus Collides Head-On With Tanker in Assam’s Bongara",
+   "Palasbari Bus Accident: Several Injured as Ultra Bus Driver Flees After Tanker Collision"
   ],
   "hot": null,
-  "last_seen": "2026-12-28T12:31:34+00:00",
+  "last_seen": "2026-12-28T12:41:19+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcEdxWmo0ZkRnSEp1S2d5Z3JXT1F3ZDFUUXFvZHdnU2FSUlBhaG5hWUMyNUhNZmpPVnBISVJpMHFxLVJpT3dQUVhtSHF5ZGMzTFVybjBpOHhsd0MzMGpqd0EyZVhKRHVxNEo1YmZlbjZjM0tfQWRsblNYdXplNGxLMlVPUXF0bHR4cFpKWFU3UnphNjZjSjBlWHJ5dnZESHZ0TlFYT0NIQQ?oc=5",
    "published": "2026-12-28T12:30:52+00:00",
@@ -658,11 +659,17 @@
     "published": "2026-12-28T12:30:52+00:00",
     "source": "G Plus News",
     "trade": false
+   },
+   {
+    "published": "2026-12-28T12:21:09+00:00",
+    "source": "The Sentinel - of this Land, for its People",
+    "trade": false
    }
   ],
   "score": 25,
   "sources": [
-   "G Plus News"
+   "G Plus News",
+   "The Sentinel - of this Land, for its People"
   ],
   "title": "Several Injured as Bus Collides Head-On With Tanker in Assam’s Bongara",
   "topic": "Tanker bus collision",
@@ -4125,31 +4132,39 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-26T20:38:06+00:00",
-  "brk_score": 75,
+  "brk_at": "2026-12-28T12:41:19+00:00",
+  "brk_score": 85,
   "eff": 95,
   "first_seen": "2026-12-26T20:38:06+00:00",
   "headlines": [
    "Coral Princess overboard: Person reportedly rescued in Florida",
-   "Woman Reportedly Rescued After Coral Princess Overboard Incident"
+   "Woman Reportedly Rescued After Coral Princess Overboard Incident",
+   "Cruise News Today: Coral Princess Overboard Rescue, Princess Payment Emails and MSC Seascape Credits"
   ],
   "hot": "coral-princess-overboard",
-  "last_seen": "2026-12-28T02:05:42+00:00",
+  "last_seen": "2026-12-28T12:41:19+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE10VlpYdExGdUZmNzZBTzdVcW1RX0tIclhsTGhlX3poQktzRGVJTkc1X2ZjSlFVVkpKVEdleURHZHRESnh1Rk56N1R6eTJwYmxDMGt5dXlOTkc3N0I5bnl1alFQMnp6c3hSOTNvRGFCWi1JZW9aLXc?oc=5",
-   "published": "2026-12-27T13:05:11+00:00",
-   "title": "Woman Reportedly Rescued After Coral Princess Overboard Incident"
+   "link": "https://cruiseradio.net/cruise-news-today-december-28-2026-coral-princess-overboard-msc-seascape/",
+   "published": "2026-12-28T12:36:54+00:00",
+   "title": "Cruise News Today: Coral Princess Overboard Rescue, Princess Payment Emails and MSC Seascape Credits"
   },
   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE10VlpYdExGdUZmNzZBTzdVcW1RX0tIclhsTGhlX3poQktzRGVJTkc1X2ZjSlFVVkpKVEdleURHZHRESnh1Rk56N1R6eTJwYmxDMGt5dXlOTkc3N0I5bnl1alFQMnp6c3hSOTNvRGFCWi1JZW9aLXc?oc=5",
   "names": [
    "Coral Princess"
   ],
   "one_line": "A woman was rescued after going overboard from the cruise ship Coral Princess.",
-  "recent": [],
+  "recent": [
+   {
+    "published": "2026-12-28T12:36:54+00:00",
+    "source": "Cruise Radio",
+    "trade": true
+   }
+  ],
   "score": 95,
   "sources": [
    "UKNIP",
-   "Cruise Addicts"
+   "Cruise Addicts",
+   "Cruise Radio"
   ],
   "started": "2026-10-09T07:00:00+00:00",
   "title": "Woman Reportedly Rescued After Coral Princess Overboard Incident",
@@ -5551,20 +5566,20 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-28T12:21:49+00:00",
+  "brk_at": "2026-12-28T12:41:19+00:00",
   "brk_score": 65,
   "eff": 65,
   "first_seen": "2026-12-24T05:32:48+00:00",
   "headlines": [
-   "Engine trouble leads to 230kg cocaine discovery, four Malaysians held by Chinese authorities",
    "P72.15-M smuggled cigarettes seized off Zamboanga Sibugay",
    "BOC, Navy intercept P72.15M ‘smuggled ‘cigarettes off Zamboanga Sibugay",
    "1500kg cocaine seizure: Evidence suggests tugboat loaded drugs mid-sea after leaving Ghana – NACOC",
    "1.2 tons of cocaine found floating in Pacific Ocean route used by cartels to transport drugs to U.S., Mexico says",
-   "China Coast Guard Finds 230 Kg Of Suspected Cocaine On Malaysian Yacht After Engine Failure"
+   "China Coast Guard Finds 230 Kg Of Suspected Cocaine On Malaysian Yacht After Engine Failure",
+   "Dominican Republic Seizes 70,200 Gallons Of Diesel From Cuba-Bound Ship"
   ],
   "hot": null,
-  "last_seen": "2026-12-28T12:21:49+00:00",
+  "last_seen": "2026-12-28T12:41:19+00:00",
   "latest": {
    "link": "https://www.marineinsight.com/china-coast-guard-suspected-cocaine-malaysian-yacht/?utm_source=rss&utm_medium=rss&utm_campaign=china-coast-guard-suspected-cocaine-malaysian-yacht",
    "published": "2026-12-28T12:13:35+00:00",
@@ -5625,6 +5640,11 @@
     "published": "2026-12-28T12:13:35+00:00",
     "source": "Marine Insight",
     "trade": true
+   },
+   {
+    "published": "2026-12-28T12:00:09+00:00",
+    "source": "Marine Insight",
+    "trade": false
    }
   ],
   "score": 65,
@@ -15152,25 +15172,25 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-28T09:55:34+00:00",
+  "brk_at": "2026-12-28T12:41:19+00:00",
   "brk_score": 85,
   "checked_old": null,
   "eff": 85,
   "first_seen": "2026-12-24T23:07:01+00:00",
   "headlines": [
-   "Ship collision spills 422,000 liters of oil off South Korea",
    "South Korea Scrambles to Contain Oil Spill After Two Tankers Collide",
    "Korea Coast Guard Responds After Tankers Collide Off Southern Coast",
    "Fuel spill estimated at over 422,000 litres following collision between two tankers off South Korea",
    "West Sea Coast Guard mobilizes around the clock to contain oil spill from tanker collision",
-   "Oil Spill Off Jindo Spreads to Jeju as South Korea Launches Emergency Inspection"
+   "Oil Spill Off Jindo Spreads to Jeju as South Korea Launches Emergency Inspection",
+   "Oil spill from tanker collision off South Korea reaches Jeju waters"
   ],
   "hot": "seoul-ship-collision-spill",
-  "last_seen": "2026-12-28T09:55:34+00:00",
+  "last_seen": "2026-12-28T12:41:19+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBESG1nSUtQOHJCS2hHUnR1OTlLZG1WMkNVTXczX09pTlhackdfZ0UtRmxyVi1neVBmZkJGNXpub1lJQnFVcGlJV0dxUmNJTGtwQlE?oc=5",
-   "published": "2026-12-28T08:33:55+00:00",
-   "title": "Oil Spill Off Jindo Spreads to Jeju as South Korea Launches Emergency Inspection"
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeDJiQUJFWTRPSTdiQkNiX0VkNUpycWoxRUVqZGxiSDZuT29LYWlVQkxmR3lVYV9vOUY5RV83UmpObWpUZHdWMlhvU1JZZEY2My1CNTFkV3VoUWR4YWwtOG0zX0ZXQm5Ram1wa3dncUdFX3Rlc3VJdHdobXNRcDk0Z3BGUVJ3NXFxOXBhaEEtNE5JbmFOVmc?oc=5",
+   "published": "2026-12-28T12:31:53+00:00",
+   "title": "Oil spill from tanker collision off South Korea reaches Jeju waters"
   },
   "link": "https://www.marinelink.com/news/south-korea-battles-oil-spill-two-tankers-545350",
   "names": [],
@@ -15182,13 +15202,13 @@
     "trade": true
    },
    {
-    "published": "2026-12-27T23:41:39+00:00",
-    "source": "헤럴드경제",
+    "published": "2026-12-28T08:33:55+00:00",
+    "source": "매일경제",
     "trade": false
    },
    {
-    "published": "2026-12-28T08:33:55+00:00",
-    "source": "매일경제",
+    "published": "2026-12-28T12:31:53+00:00",
+    "source": "safety4sea",
     "trade": false
    }
   ],
@@ -15216,7 +15236,8 @@
    "The Maritime Executive",
    "Baird Maritime",
    "헤럴드경제",
-   "매일경제"
+   "매일경제",
+   "safety4sea"
   ],
   "started": "2026-12-23T10:00:00+00:00",
   "title": "South Korea Battles Oil Spill After Two Tankers Collide",

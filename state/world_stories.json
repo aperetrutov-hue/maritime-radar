@@ -1668,7 +1668,7 @@
   "niche": "DISASTER",
   "one_line": "A house exploded following a car crash in Albuquerque, destroying the residence.",
   "outlets": [],
-  "pot": 52,
+  "pot": 48,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -1703,7 +1703,7 @@
   "niche": "DISASTER",
   "one_line": "A house exploded in Albuquerque following a car crash.",
   "outlets": [],
-  "pot": 62,
+  "pot": 58,
   "proven": true,
   "sent": null,
   "size": 7,
@@ -1752,7 +1752,7 @@
   "niche": "DISASTER",
   "one_line": "A house exploded following a car crash in Albuquerque.",
   "outlets": [],
-  "pot": 52,
+  "pot": 48,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -2146,7 +2146,7 @@
   "niche": "DISASTER",
   "one_line": "Thousands were evacuated from the American Dream mall in New Jersey following an active police situation.",
   "outlets": [],
-  "pot": 88,
+  "pot": 84,
   "proven": true,
   "sent": "2026-12-27T14:42:18+00:00",
   "size": 8,
@@ -2182,13 +2182,13 @@
   "ytc_at": "2026-12-27T08:21:40+00:00"
  },
  "american-dream-mall-shooting": {
-  "angle": "Panic at American Dream Mall: Search for Suspects After Shooting",
+  "angle": "Search for suspects after American Dream Mall shooting",
   "event": true,
   "first": "2026-12-27T02:38:51+00:00",
   "first_seen": "2026-12-27T17:08:44+00:00",
   "fresh": true,
   "last_dev": "2026-12-28T06:19:16+00:00",
-  "last_seen": "2026-12-28T12:12:16+00:00",
+  "last_seen": "2026-12-28T12:41:19+00:00",
   "link": "https://youtu.be/qvnLxHfUsew",
   "next": "suspect arrest",
   "next_date": "2026-12-29",
@@ -2203,7 +2203,7 @@
   "topic": "American Dream Mall shooting",
   "us": 2,
   "visual": 3,
-  "visual_what": "mall evacuation footage",
+  "visual_what": "police scene",
   "war": false,
   "yt_best": {
    "channel": "NBC News",
@@ -2910,7 +2910,7 @@
    "cwibc.co.id",
    "Українські Національні Новини (УНН)"
   ],
-  "pot": 12,
+  "pot": 8,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -3018,7 +3018,7 @@
    "NewsBreak: Local News & Alerts",
    "cbs19.tv"
   ],
-  "pot": 24,
+  "pot": 20,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -4394,7 +4394,7 @@
    "DNP India",
    "Dailyhunt"
   ],
-  "pot": 13,
+  "pot": 9,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -4602,7 +4602,7 @@
    "www.thenationalnews.com",
    "شبكة يافا الإخبارية"
   ],
-  "pot": 48,
+  "pot": 44,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -4638,7 +4638,7 @@
    "www.thenationalnews.com",
    "شبكة يافا الإخبارية"
   ],
-  "pot": 41,
+  "pot": 37,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -9103,7 +9103,7 @@
    "blue News",
    "thecanadianpressnews.ca"
   ],
-  "pot": 54,
+  "pot": 50,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -9414,7 +9414,7 @@
    "wmbfnews.com",
    "wsfa.com"
   ],
-  "pot": 28,
+  "pot": 24,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -9461,7 +9461,7 @@
    "wmbfnews.com",
    "wsfa.com"
   ],
-  "pot": 28,
+  "pot": 24,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -9886,9 +9886,9 @@
   "first_seen": "2026-12-27T15:11:29+00:00",
   "fresh": true,
   "last_dev": "2026-12-27T15:04:24+00:00",
-  "last_seen": "2026-12-28T11:13:43+00:00",
+  "last_seen": "2026-12-28T12:41:19+00:00",
   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQclhUZnV6azNxTHVmbHI2VlhhTXhPbk1Dd0RsNUg0NnM2V0ZWQXFUQWF1OHlrTnRYcmNwMTR4Z1p4MkR0QlZjR0w0dFlmQmVmNnlDNTFsWk45Q2o3R2RyUXRiTGdPeWZzRU5pdTJmaU9sZUpWY0ZYTTNVdm85UERKZVBtRkU4R3FoYktLSHV4a0x0cnhueEZ6SkEzaGpxbXRWUjNOay1sUGR5WXYyZWFEZ05ibG0tUTNZVDlHRUhxMS1wNXp2QXhDaEUxRUE3S3h0Z3FSZjNJTUd3aVR4?oc=5",
-  "next": "Airline incident report",
+  "next": "incident report",
   "next_date": "2027-01-27",
   "niche": "FLIGHT",
   "one_line": "Passengers were ordered to leave their luggage and evacuate a British Airways A321 at Gatwick Airport.",
@@ -9906,7 +9906,7 @@
   "topic": "British Airways Gatwick evacuation",
   "us": 1,
   "visual": 2,
-  "visual_what": "evacuated plane",
+  "visual_what": "evacuation footage",
   "war": false,
   "yt_best": {
    "channel": "WCVB",
@@ -9934,7 +9934,7 @@
    "AIRLIVE",
    "Aviation A2Z"
   ],
-  "pot": 7,
+  "pot": 3,
   "proven": false,
   "sent": null,
   "size": 4,
@@ -13608,7 +13608,7 @@
    "jiji press",
    "صوت الإمارات"
   ],
-  "pot": 41,
+  "pot": 37,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -14169,7 +14169,7 @@
    "The Siasat Daily",
    "The Tribune"
   ],
-  "pot": 39,
+  "pot": 35,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -18321,7 +18321,7 @@
    "매일경제",
    "헤럴드경제"
   ],
-  "pot": 40,
+  "pot": 36,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -18958,7 +18958,7 @@
    "tldane.bsky.social",
    "ulfrgrarsson.bsky.social"
   ],
-  "pot": 11,
+  "pot": 7,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -18985,7 +18985,7 @@
    "The Star",
    "The Vibes"
   ],
-  "pot": 45,
+  "pot": 41,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -19012,7 +19012,7 @@
    "The Star",
    "The Vibes"
   ],
-  "pot": 34,
+  "pot": 30,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -19040,7 +19040,7 @@
    "The Star",
    "The Vibes"
   ],
-  "pot": 40,
+  "pot": 36,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -19364,7 +19364,7 @@
    "Ynetnews",
    "재경일보"
   ],
-  "pot": 9,
+  "pot": 5,
   "proven": false,
   "sent": null,
   "size": 3,
@@ -19495,7 +19495,7 @@
    "ontariopost.ca",
    "primetimer.com"
   ],
-  "pot": 20,
+  "pot": 16,
   "proven": false,
   "sent": null,
   "size": 4,
@@ -20382,18 +20382,18 @@
   "ytc_at": "2026-12-24T15:27:59+00:00"
  },
  "delta-737-smoke-cockpit": {
-  "angle": "Delta flight returns to LAX after smoke fills cockpit",
+  "angle": "Delta Boeing 737 forced to return to LAX after smoke fills cockpit",
   "event": true,
   "first": "2026-12-27T19:55:09+00:00",
   "first_seen": "2026-12-28T03:53:07+00:00",
   "fresh": true,
   "last_dev": "2026-12-27T19:55:09+00:00",
-  "last_seen": "2026-12-28T09:16:13+00:00",
+  "last_seen": "2026-12-28T12:41:19+00:00",
   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOT3hWSWU5NU56X1hHY0FZakpfM2JPbzdteWdfMnZUbnVXY242dEdqRC1mWU54UHIwM0NtM1MyUkZvU3hKbS1jT1c4MXFnRUpLZm5sQlZfckFoMFF6NzIzWWJTVGZUZVZScS1WdW5sdVA4SE5qQWpVbzNGZTl0MFB2SVdSX0FyWDlCMDJxR3JTNkpKQU85d3lTNU90NEs2UmlpN1FYRHc1cw?oc=5",
-  "next": "NTSB report",
+  "next": "NTSB preliminary report",
   "next_date": "2027-01-27",
   "niche": "FLIGHT",
-  "one_line": "A Delta Boeing 737-900ER returned to Los Angeles after smoke was reported in the cockpit.",
+  "one_line": "A Delta Air Lines Boeing 737-900ER returned to Los Angeles International Airport shortly after takeoff due to smoke in the cockpit.",
   "outlets": [
    "AIRLIVE",
    "Simple Flying"
@@ -20403,10 +20403,10 @@
   "sent": null,
   "size": 5,
   "title": "Delta Air Lines Boeing 737-900ER Forced To Return To Los Angeles After Smoke Fills Cockpit",
-  "topic": "Delta flight emergency",
+  "topic": "Delta flight emergency landing",
   "us": 2,
   "visual": 1,
-  "visual_what": "aircraft photos",
+  "visual_what": "aircraft on tarmac",
   "war": false
  },
  "delta-737-smoke-lax-return": {
@@ -20492,15 +20492,15 @@
   "ytc_at": "2026-12-28T10:44:31+00:00"
  },
  "delta-a220-near-miss": {
-  "angle": "Delta A220 Pilots Report Near Mid-Air Collision Over Kansas",
+  "angle": "Delta A220 crew reports near mid-air collision over Kansas",
   "event": true,
   "first": "2026-12-27T19:34:03+00:00",
   "first_seen": "2026-12-28T02:25:09+00:00",
   "fresh": true,
   "last_dev": "2026-12-27T19:34:03+00:00",
-  "last_seen": "2026-12-28T08:47:07+00:00",
+  "last_seen": "2026-12-28T12:41:19+00:00",
   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNaWJDR0VLUlh0cER3eHh0WU1WSnNoUjVLRm9UNkc4UUkxcVhBSHczdDd0T0d5aUlGdFhubHB6UTByVjVPWXFLT2ZBSVdFYUJCUHQ5TzVFWWI5RE01WVBFUGRSS20xX1FST2tpcmdaRGdoWkJ6a1ZFd21YbDF6b0UwemszaEM1cE5ZVHNWSk0yMU5xNUlpX19TNzI4Q0FOTWZUUzAyRkh2M1l4aWs2Yjh6czFXNGN3SC02Q3FF?oc=5",
-  "next": "FAA preliminary report",
+  "next": "FAA investigation update",
   "next_date": "2027-01-27",
   "niche": "FLIGHT",
   "one_line": "A Delta A220 flight narrowly avoided a mid-air collision with a private jet over Kansas.",
@@ -20519,7 +20519,7 @@
   "topic": "Delta near miss Kansas",
   "us": 2,
   "visual": 0,
-  "visual_what": "radar track graphics",
+  "visual_what": "flight path map",
   "war": false
  },
  "delta-a220-near-miss-kansas": {
@@ -20990,7 +20990,7 @@
    "cwibc.co.id",
    "https://deeparrival.com/"
   ],
-  "pot": 46,
+  "pot": 42,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -21030,7 +21030,7 @@
    "cedarnews.net",
    "https://deeparrival.com/"
   ],
-  "pot": 40,
+  "pot": 36,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -21751,7 +21751,7 @@
    "KFYR-TV",
    "Northern News Now"
   ],
-  "pot": 74,
+  "pot": 70,
   "proven": true,
   "sent": null,
   "size": 8,
@@ -23148,7 +23148,7 @@
    "The Indian Express",
    "The News Mill"
   ],
-  "pot": 9,
+  "pot": 5,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -23232,7 +23232,7 @@
    "The Indian Express",
    "The News Mill"
   ],
-  "pot": 28,
+  "pot": 24,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -23481,7 +23481,7 @@
   "niche": "WEATHER",
   "one_line": "A Super El Niño-fueled Nor'easter caused flooding and power outages across the East Coast.",
   "outlets": [],
-  "pot": 94,
+  "pot": 88,
   "proven": true,
   "sent": null,
   "size": 8,
@@ -23503,18 +23503,18 @@
   },
   "ytc": {
    "best": {
-    "channel": "FOX Weather",
-    "hours": 13.2,
-    "title": "Super El Niño-Fueled Nor'easter To Slam Millions Along The East Coast As 2026 Comes To A Close",
-    "vid": "wBWlaiqac1U",
-    "views": 277634,
-    "vph": 20954
+    "channel": "Direct Weather",
+    "hours": 13.3,
+    "title": "This BOMB CYCLONE Just Took A MAJOR Turn...",
+    "vid": "pt1KQfYBIW8",
+    "views": 250351,
+    "vph": 18758
    },
-   "best_vph": 20954,
+   "best_vph": 18758,
    "footage": false,
-   "n": 6
+   "n": 8
   },
-  "ytc_at": "2026-12-26T09:15:32+00:00"
+  "ytc_at": "2026-12-28T12:41:19+00:00"
  },
  "ecuador-boat-capsizing": {
   "angle": "6 Dead After Boat Capsizes Off Ecuador Coast",
@@ -23685,7 +23685,7 @@
    "dukagjini.com",
    "巴士的報"
   ],
-  "pot": 62,
+  "pot": 58,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -24028,7 +24028,7 @@
    "bloggersminds.com",
    "شبكة يافا الإخبارية"
   ],
-  "pot": 42,
+  "pot": 38,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -24851,7 +24851,7 @@
    "CBS News",
    "Hoodline"
   ],
-  "pot": 32,
+  "pot": 28,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -25563,7 +25563,7 @@
    "PhilNews",
    "astig.ph"
   ],
-  "pot": 9,
+  "pot": 5,
   "proven": false,
   "sent": null,
   "size": 4,
@@ -27018,7 +27018,7 @@
    "cwibc.co.id",
    "www.mcgoo.com.au"
   ],
-  "pot": 33,
+  "pot": 29,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -29366,7 +29366,7 @@
   "niche": "WEATHER",
   "one_line": "Surveillance cameras captured the dramatic moment a giant tree collapsed during severe weather.",
   "outlets": [],
-  "pot": 40,
+  "pot": 36,
   "proven": true,
   "sent": null,
   "size": 6,
@@ -29485,7 +29485,7 @@
    "아시아경제",
    "헤럴드경제"
   ],
-  "pot": 29,
+  "pot": 25,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -29564,7 +29564,7 @@
    "Yeni Safak English",
    "news.lavx.hu"
   ],
-  "pot": 37,
+  "pot": 33,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -30416,7 +30416,7 @@
    "The Express Tribune",
    "US Muslims"
   ],
-  "pot": 36,
+  "pot": 32,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -31043,7 +31043,7 @@
    "CiberCuba",
    "CubaHeadlines"
   ],
-  "pot": 29,
+  "pot": 25,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -32102,7 +32102,7 @@
    "TheGrio",
    "Yahoo"
   ],
-  "pot": 58,
+  "pot": 54,
   "proven": true,
   "sent": null,
   "size": 8,
@@ -33325,7 +33325,7 @@
    "ThePrint",
    "Udayavani"
   ],
-  "pot": 10,
+  "pot": 6,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -33365,7 +33365,7 @@
    "ThePrint",
    "Udayavani"
   ],
-  "pot": 16,
+  "pot": 12,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -33397,7 +33397,7 @@
    "The New Indian Express",
    "The Peninsula Qatar"
   ],
-  "pot": 45,
+  "pot": 41,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -33823,7 +33823,7 @@
    "Pakistan Observer",
    "İlke Haber Ajansı"
   ],
-  "pot": 36,
+  "pot": 32,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -33956,7 +33956,7 @@
    "Pakistan Observer",
    "İlke Haber Ajansı"
   ],
-  "pot": 18,
+  "pot": 14,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -34409,7 +34409,7 @@
    "navynana2.bsky.social",
    "ukaq.co.uk"
   ],
-  "pot": 19,
+  "pot": 15,
   "proven": false,
   "sent": null,
   "size": 4,
@@ -34914,7 +34914,7 @@
    "The Express Tribune",
    "US Muslims"
   ],
-  "pot": 19,
+  "pot": 15,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -35426,7 +35426,7 @@
    "The Times of India",
    "UA.NEWS"
   ],
-  "pot": 52,
+  "pot": 48,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -36132,7 +36132,7 @@
    "Yahoo News UK",
    "jay-ho.com"
   ],
-  "pot": 76,
+  "pot": 72,
   "proven": true,
   "sent": null,
   "size": 8,
@@ -36521,7 +36521,7 @@
    "ThePrint",
    "Udayavani"
   ],
-  "pot": 45,
+  "pot": 41,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -37393,7 +37393,7 @@
    "The New Indian Express",
    "The Peninsula Qatar"
   ],
-  "pot": 39,
+  "pot": 35,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -39040,7 +39040,7 @@
    "thekashmirimages.com",
    "联合早报"
   ],
-  "pot": 18,
+  "pot": 14,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -39400,7 +39400,7 @@
    "kimskashmir.com",
    "联合早报"
   ],
-  "pot": 18,
+  "pot": 14,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -40680,7 +40680,7 @@
    "Yeni Safak English",
    "news.lavx.hu"
   ],
-  "pot": 33,
+  "pot": 29,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -40932,7 +40932,7 @@
    "Weatherboy",
    "cwibc.co.id"
   ],
-  "pot": 24,
+  "pot": 20,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -41397,7 +41397,7 @@
    "HeraldLIVE",
    "IOL"
   ],
-  "pot": 13,
+  "pot": 9,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -41428,7 +41428,7 @@
    "HeraldLIVE",
    "IOL"
   ],
-  "pot": 7,
+  "pot": 3,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -43636,16 +43636,16 @@
   "ytc_at": "2026-12-24T11:04:35+00:00"
  },
  "leverkusen-building-collapse": {
-  "angle": "11 Missing After Apartment Building Collapse in Germany",
+  "angle": "Building collapse in Germany leaves one dead, several missing",
   "event": true,
   "first": "2026-12-28T04:54:01+00:00",
   "first_seen": "2026-12-28T05:50:20+00:00",
   "fresh": true,
   "last_dev": "2026-12-28T08:47:07+00:00",
-  "last_seen": "2026-12-28T12:12:16+00:00",
-  "link": "https://nexa.news/one-dead-and-several-missing-after-apartment-building-collapse-in-leverkusen",
+  "last_seen": "2026-12-28T12:41:19+00:00",
+  "link": "https://www.dw.com/en/germany-one-dead-several-missing-after-apartment-building-collapses/a-80303577?mobileApp=true",
   "next": "rescue operation update",
-  "next_date": "2026-12-29",
+  "next_date": "2026-12-28",
   "niche": "DISASTER",
   "one_line": "One person is dead and 11 are missing after an apartment building partially collapsed in Leverkusen, Germany.",
   "outlets": [
@@ -43680,6 +43680,7 @@
    "jiji press",
    "la Repubblica",
    "madarwire.bsky.social",
+   "mariaurea.bsky.social",
    "newsfor38yearolds.com",
    "nexa-news.bsky.social",
    "some-news.bsky.social",
@@ -43690,11 +43691,11 @@
   "proven": false,
   "sent": "2026-12-28T08:17:35+00:00",
   "size": 8,
-  "title": "One dead and several missing after building collapse in Leverkusen",
+  "title": "Germany: One dead, several missing after apartment building partially collapses in Leverkusen",
   "topic": "Leverkusen building collapse",
   "us": 1,
   "visual": 3,
-  "visual_what": "collapse aftermath aerials",
+  "visual_what": "rubble aerials",
   "war": false
  },
  "liberty-island-boat-capsizing": {
@@ -43953,6 +43954,30 @@
   },
   "ytc_at": "2026-12-27T13:43:49+00:00"
  },
+ "local-tribute-story": {
+  "event": false,
+  "first": "2026-12-28T03:18:55+00:00",
+  "first_seen": "2026-12-28T12:41:19+00:00",
+  "fresh": false,
+  "last_dev": "2026-12-28T03:18:55+00:00",
+  "last_seen": "2026-12-28T12:41:19+00:00",
+  "link": "https://www.theadvocate.com.au/story/9414542/adrian-slater-remembered-as-family-man-following-his-death/?src=rss&utm_source=Bluesky&utm_medium=Post",
+  "niche": "OTHER",
+  "one_line": "A local tribute story regarding a deceased individual.",
+  "outlets": [
+   "launcestonexaminer.bsky.social",
+   "theadvocatetas.bsky.social"
+  ],
+  "pot": 15,
+  "proven": false,
+  "sent": null,
+  "size": 0,
+  "title": "Niece pays tribute to family man who taught her to drive and play darts",
+  "topic": "Local tribute story",
+  "us": 2,
+  "visual": 0,
+  "war": false
+ },
  "long-beach-plane-emergency": {
   "angle": "Small Plane Makes Emergency Landing on Long Beach Sand",
   "event": true,
@@ -44021,13 +44046,13 @@
   "ytc_at": "2026-12-28T11:13:43+00:00"
  },
  "long-beach-plane-emergency-landing": {
-  "angle": "Small Plane Makes Dramatic Emergency Landing on Long Beach Sand",
+  "angle": "Small plane makes emergency landing on Long Beach sand",
   "event": true,
   "first": "2026-12-27T19:37:42+00:00",
   "first_seen": "2026-12-28T01:56:13+00:00",
   "fresh": true,
   "last_dev": "2026-12-27T19:48:13+00:00",
-  "last_seen": "2026-12-28T11:42:56+00:00",
+  "last_seen": "2026-12-28T12:41:19+00:00",
   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcFZBajh6MnFlbUc1NjcydFlKRmJ2UzdOYlJjMVF4ZU1uckUyMFdoV3B4MjRsTWpiNmRFbGNwYlJyRG9qTVNWc29YenRJamh2Z1F0NzVjdGVBbVFRRkZuSlJrcTBkNVJIZjJkZ3FHbXdRZVc1UVZIM0JaTmtCeHBtMG45NHNMNDJZRTNwalMzVDUxNHhqTnEyczliaEZpOTBYcUphUEF4dE9PdXlJb1pfSGdvLW9MY1hYSzV3?oc=5",
   "next": "NTSB preliminary report",
   "next_date": "2027-01-27",
@@ -45023,7 +45048,7 @@
    "WGME",
    "WMTW"
   ],
-  "pot": 60,
+  "pot": 56,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -45691,7 +45716,7 @@
    "WHDH",
    "bsinews.id"
   ],
-  "pot": 76,
+  "pot": 72,
   "proven": true,
   "sent": null,
   "size": 8,
@@ -47606,7 +47631,7 @@
   "first": "2026-12-25T07:43:14+00:00",
   "first_seen": "2026-12-25T10:58:49+00:00",
   "fresh": true,
-  "last_dev": "2026-12-28T11:42:56+00:00",
+  "last_dev": "2026-12-28T12:41:19+00:00",
   "last_seen": "2026-12-28T11:42:56+00:00",
   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVGprMmNmSmZzVnNVQTNENnZMSzFqRzZzUnA5NlpKWU9RRmU4S3VVa21RemlZcE9fd3B3bEdlVXhYRUV4aWRnb2dpYi0xWk5OS0hBVU03RGRsS3hYTUxtejJiTUpKamRtT0hBc09ZeURBWWtKaUtOcVZDLVJIRWg1T3ZyR3Y?oc=5",
   "next": "recovery of remaining bodies",
@@ -48125,7 +48150,7 @@
    "NST Online",
    "The Bangladesh Today"
   ],
-  "pot": 49,
+  "pot": 45,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -48589,7 +48614,7 @@
    "Telegraph India",
    "The Hindu"
   ],
-  "pot": 26,
+  "pot": 22,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -48943,7 +48968,7 @@
    "The New Indian Express",
    "The Quint"
   ],
-  "pot": 45,
+  "pot": 41,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -49692,6 +49717,32 @@
    "x": 65
   }
  },
+ "miami-flight-reroutes": {
+  "angle": "FAA reroutes Miami flights for 'special operations' amid Cuba strikes",
+  "event": true,
+  "first": "2026-12-27T19:08:00+00:00",
+  "first_seen": "2026-12-28T12:41:19+00:00",
+  "fresh": true,
+  "last_dev": "2026-12-27T19:08:00+00:00",
+  "last_seen": "2026-12-28T12:41:19+00:00",
+  "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1xQnMwZHp1cXh6RHNNTWFudi1zemFjQ2ZoQm4ta1ltQ3VFSE5tMUZaNFFZcENvS2pNTDBpcFFxQTZLcS1BeHFfMHI1dU1abnVDMUh6SmdORUptdUlEU1Q0a1h3?oc=5",
+  "niche": "FLIGHT",
+  "one_line": "The FAA has rerouted Miami flights via the Bahamas due to ongoing military special operations.",
+  "outlets": [
+   "Aviation Nepal",
+   "UKNIP"
+  ],
+  "pot": 51,
+  "proven": false,
+  "sent": null,
+  "size": 6,
+  "title": "FAA Miami Flight Reroutes Extended for ‘Special Operations’",
+  "topic": "Miami flight reroutes",
+  "us": 2,
+  "visual": 0,
+  "visual_what": "flight path maps",
+  "war": true
+ },
  "miami-heat-dancer-collapse": {
   "angle": "Miami Heat dancer collapses during halftime show",
   "event": true,
@@ -49792,7 +49843,7 @@
    "NBA.com",
    "Yahoo Sports"
   ],
-  "pot": 48,
+  "pot": 44,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -51375,7 +51426,7 @@
    "NEWS.am",
    "Report.az"
   ],
-  "pot": 13,
+  "pot": 9,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -51773,7 +51824,7 @@
    "The Peninsula Qatar",
    "アラブニュース"
   ],
-  "pot": 42,
+  "pot": 38,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -52104,7 +52155,7 @@
    "cedarnews.net",
    "cwibc.co.id"
   ],
-  "pot": 1,
+  "pot": 0,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -52297,7 +52348,7 @@
    "bdnews24.com",
    "www.daily-sun.com"
   ],
-  "pot": 35,
+  "pot": 31,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -52365,7 +52416,7 @@
    "bdnews24.com",
    "www.daily-sun.com"
   ],
-  "pot": 35,
+  "pot": 31,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -52441,35 +52492,6 @@
    "vph": 8250,
    "x": 32
   }
- },
- "nba-las-vegas-expansion": {
-  "angle": "NBA owners approve Las Vegas expansion team",
-  "event": false,
-  "first": "2026-12-23T11:50:00+00:00",
-  "first_seen": "2026-12-23T12:16:23+00:00",
-  "fresh": true,
-  "last_dev": "2026-12-23T11:50:00+00:00",
-  "last_seen": "2026-12-23T12:16:23+00:00",
-  "link": "https://www.espn.com/nba/story/_/id/50862104/nba-owners-unanimously-approve-las-vegas-expansion-team",
-  "niche": "SPORTS",
-  "one_line": "NBA owners have unanimously approved the addition of an expansion team in Las Vegas.",
-  "outlets": [
-   "ESPN",
-   "NBA.com",
-   "The New York Times"
-  ],
-  "pot": 1,
-  "proven": false,
-  "sent": null,
-  "size": 3,
-  "title": "NBA owners unanimously approve Las Vegas expansion team",
-  "topic": "NBA Las Vegas expansion",
-  "trend": "nba expansion",
-  "trend_traffic": 2000,
-  "us": 2,
-  "visual": 0,
-  "visual_what": "press conference",
-  "war": false
  },
  "nbc-nightly-news-dec-24": {
   "angle": "NBC Nightly News Full Episode - Dec. 24",
@@ -52586,7 +52608,7 @@
    "Dunya News",
    "UrduPoint"
   ],
-  "pot": 54,
+  "pot": 50,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -52615,7 +52637,7 @@
    "Dunya News",
    "UrduPoint"
   ],
-  "pot": 54,
+  "pot": 50,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -52654,7 +52676,7 @@
    "Times of Oman",
    "UrduPoint"
   ],
-  "pot": 48,
+  "pot": 44,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -52683,7 +52705,7 @@
    "Aaj TV",
    "Pakistan Today"
   ],
-  "pot": 51,
+  "pot": 47,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -52710,7 +52732,7 @@
    "Aaj TV",
    "Pakistan Today"
   ],
-  "pot": 39,
+  "pot": 35,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -52856,15 +52878,15 @@
   "war": false
  },
  "nepal-helicopter-crash": {
-  "angle": "Helicopter Crash on Nepal Mountain Kills All 4 Aboard",
+  "angle": "Four killed in Nepal mountain helicopter crash",
   "event": true,
   "first": "2026-12-26T16:15:02+00:00",
   "first_seen": "2026-12-27T07:23:12+00:00",
   "fresh": true,
   "last_dev": "2026-12-27T14:12:59+00:00",
-  "last_seen": "2026-12-28T11:42:56+00:00",
+  "last_seen": "2026-12-28T12:41:19+00:00",
   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMGxZbW5NVXhzdVdoQjZqdXdMZE53cV8yVGlGcW9QdWhyb1FEY0hpODFsMEtSOWlpbjRJRG5TekFoQm5jVEZDWkxkajFvSm1udjIwRy1XOHg2ZU85N0N5UkwxRmdGLTlNZWxqQmpwTUEwd3M0QmZIV2lnM0k1RHMtYUEtMW9MeThmelE?oc=5",
-  "next": "Investigation findings",
+  "next": "investigation report",
   "next_date": "2027-01-27",
   "niche": "FLIGHT",
   "one_line": "All four people aboard were killed when a helicopter crashed on a mountain in Nepal.",
@@ -52881,6 +52903,7 @@
    "Azat TV",
    "Bangladesh Post",
    "Banglanews24",
+   "Bol News",
    "CNA",
    "CTV News",
    "Connected to India",
@@ -52910,6 +52933,7 @@
    "India Today",
    "Indiablooms",
    "Inshorts",
+   "Khaama Press",
    "Khabarhub",
    "Kuwait Times",
    "Mathrubhumi English",
@@ -53035,7 +53059,7 @@
   "topic": "Nepal helicopter crash",
   "us": 1,
   "visual": 3,
-  "visual_what": "crash site photos",
+  "visual_what": "crash site footage",
   "war": false,
   "yt_best": {
    "channel": "KTVU",
@@ -53071,7 +53095,7 @@
    "Republic World",
    "The Times of India"
   ],
-  "pot": 51,
+  "pot": 47,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -53328,7 +53352,7 @@
    "Rural Radio Network",
    "Rus Tourism News"
   ],
-  "pot": 31,
+  "pot": 27,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -53865,7 +53889,7 @@
    "NFL.com",
    "SB Nation"
   ],
-  "pot": 9,
+  "pot": 5,
   "proven": false,
   "sent": null,
   "size": 1,
@@ -58475,6 +58499,54 @@
    "x": 230
   }
  },
+ "nyc-noreaster-december-2026": {
+  "angle": "NYC Nor'easter: 50mph gusts and flooding expected",
+  "event": true,
+  "first": "2026-12-27T18:53:19+00:00",
+  "first_seen": "2026-12-28T12:41:19+00:00",
+  "fresh": true,
+  "last_dev": "2026-12-27T18:53:19+00:00",
+  "last_seen": "2026-12-28T12:41:19+00:00",
+  "link": "https://youtu.be/FqLrvTLGQ40",
+  "next": "storm landfall",
+  "next_date": "2026-12-28",
+  "niche": "WEATHER",
+  "one_line": "",
+  "outlets": [],
+  "pot": 76,
+  "proven": true,
+  "sent": null,
+  "size": 7,
+  "title": "When to expect tonight's nor'easter to strike NYC; 50+ mph wind gusts likely | NBC New York",
+  "topic": "nyc-noreaster-december-2026",
+  "us": 2,
+  "visual": 2,
+  "visual_what": "storm footage",
+  "war": false,
+  "yt_best": {
+   "channel": "Eyewitness News ABC7NY",
+   "hours": 14.0,
+   "title": "NYC nor'easter: High wind warnings, 60 mph gusts, flooding rain",
+   "vid": "4lGkRSBLJ-s",
+   "views": 142487,
+   "vph": 10170,
+   "x": 0
+  },
+  "ytc": {
+   "best": {
+    "channel": "Eyewitness News ABC7NY",
+    "hours": 14.0,
+    "title": "NYC nor'easter: High wind warnings, 60 mph gusts, flooding rain",
+    "vid": "4lGkRSBLJ-s",
+    "views": 142487,
+    "vph": 10170
+   },
+   "best_vph": 10170,
+   "footage": false,
+   "n": 4
+  },
+  "ytc_at": "2026-12-28T12:41:19+00:00"
+ },
  "nyc-powder-attack": {
   "angle": "Pregnant reality TV star attacked in NYC",
   "event": true,
@@ -59531,7 +59603,7 @@
    "CiberCuba",
    "CubaHeadlines"
   ],
-  "pot": 40,
+  "pot": 36,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -59559,7 +59631,7 @@
    "CiberCuba",
    "CubaHeadlines"
   ],
-  "pot": 40,
+  "pot": 36,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -59587,7 +59659,7 @@
    "CiberCuba",
    "CubaHeadlines"
   ],
-  "pot": 40,
+  "pot": 36,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -60928,7 +61000,7 @@
    "Weatherboy",
    "cwibc.co.id"
   ],
-  "pot": 18,
+  "pot": 14,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -64832,7 +64904,7 @@
    "PhilNews",
    "astig.ph"
   ],
-  "pot": 4,
+  "pot": 0,
   "proven": false,
   "sent": null,
   "size": 4,
@@ -66510,7 +66582,7 @@
    "The Express Tribune",
    "US Muslims"
   ],
-  "pot": 25,
+  "pot": 21,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -66616,7 +66688,7 @@
    "The Express Tribune",
    "US Muslims"
   ],
-  "pot": 24,
+  "pot": 20,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -66642,7 +66714,7 @@
    "The Express Tribune",
    "US Muslims"
   ],
-  "pot": 9,
+  "pot": 5,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -67178,7 +67250,7 @@
   "niche": "CRIME",
   "one_line": "New evidence reveals disturbing details in the daycare attack case where a raccoon mauled a baby.",
   "outlets": [],
-  "pot": 66,
+  "pot": 62,
   "proven": true,
   "sent": null,
   "size": 8,
@@ -67308,7 +67380,7 @@
    "The Hindu",
    "The New Indian Express"
   ],
-  "pot": 20,
+  "pot": 16,
   "proven": false,
   "sent": null,
   "size": 4,
@@ -68869,7 +68941,7 @@
    "NFL.com",
    "Yahoo Sports"
   ],
-  "pot": 42,
+  "pot": 38,
   "proven": false,
   "sent": null,
   "size": 4,
@@ -69017,7 +69089,7 @@
    "매일경제",
    "아시아경제"
   ],
-  "pot": 35,
+  "pot": 31,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -72931,7 +73003,7 @@
    "dukagjini.com",
    "صوت الإمارات"
   ],
-  "pot": 50,
+  "pot": 46,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -73940,7 +74012,7 @@
    "ukranews",
    "Цензор.НЕТ"
   ],
-  "pot": 42,
+  "pot": 38,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -74166,7 +74238,7 @@
    "Euronews.com",
    "The Independent"
   ],
-  "pot": 32,
+  "pot": 28,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -74369,7 +74441,7 @@
    "24NewsHD",
    "UrduPoint"
   ],
-  "pot": 41,
+  "pot": 37,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -75511,7 +75583,7 @@
    "Cleveland.com",
    "Newsweek"
   ],
-  "pot": 35,
+  "pot": 31,
   "proven": false,
   "sent": null,
   "size": 4,
@@ -75584,7 +75656,7 @@
    "The Straits Times",
    "Ynetnews"
   ],
-  "pot": 30,
+  "pot": 26,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -75613,7 +75685,7 @@
    "KELO-AM",
    "The Straits Times"
   ],
-  "pot": 24,
+  "pot": 20,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -75642,7 +75714,7 @@
    "Times Now",
    "UrduPoint"
   ],
-  "pot": 27,
+  "pot": 23,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -75672,7 +75744,7 @@
    "Reuters",
    "UrduPoint"
   ],
-  "pot": 37,
+  "pot": 33,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -75728,7 +75800,7 @@
    "Reuters",
    "UrduPoint"
   ],
-  "pot": 31,
+  "pot": 27,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -76309,7 +76381,7 @@
    "شبكة يافا الإخبارية",
    "صوت الإمارات"
   ],
-  "pot": 40,
+  "pot": 36,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -76451,7 +76523,7 @@
    "شبكة يافا الإخبارية",
    "صوت الإمارات"
   ],
-  "pot": 45,
+  "pot": 41,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -77690,7 +77762,7 @@
    "Bloomberg.com",
    "Business Today"
   ],
-  "pot": 4,
+  "pot": 0,
   "proven": false,
   "sent": null,
   "size": 4,
@@ -77716,7 +77788,7 @@
    "Bloomberg.com",
    "Business Today"
   ],
-  "pot": 10,
+  "pot": 6,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -78811,7 +78883,7 @@
    "TRT World",
    "The Eastleigh Voice"
   ],
-  "pot": 8,
+  "pot": 4,
   "proven": false,
   "sent": null,
   "size": 4,
@@ -79248,7 +79320,7 @@
    "TRT World",
    "The Eastleigh Voice"
   ],
-  "pot": 29,
+  "pot": 25,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -79311,7 +79383,7 @@
    "Sharjah24",
    "صوت الإمارات"
   ],
-  "pot": 16,
+  "pot": 12,
   "proven": false,
   "sent": null,
   "size": 4,
@@ -79387,7 +79459,7 @@
    "GMA Network",
    "PhilNews"
   ],
-  "pot": 21,
+  "pot": 17,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -79413,7 +79485,7 @@
    "GMA Network",
    "PhilNews"
   ],
-  "pot": 21,
+  "pot": 17,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -79439,7 +79511,7 @@
    "GMA Network",
    "PhilNews"
   ],
-  "pot": 3,
+  "pot": 0,
   "proven": false,
   "sent": null,
   "size": 3,
@@ -81825,7 +81897,7 @@
    "smhaustralia.nzcow.com",
    "theage.nzcow.com"
   ],
-  "pot": 29,
+  "pot": 25,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -82715,7 +82787,7 @@
   "first": "2026-12-27T02:04:00+00:00",
   "first_seen": "2026-12-27T23:58:44+00:00",
   "fresh": true,
-  "last_dev": "2026-12-27T02:04:00+00:00",
+  "last_dev": "2026-12-28T12:41:19+00:00",
   "last_seen": "2026-12-28T01:56:13+00:00",
   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQejFuWE5DY0FaMjA4dW1JajZCQmtnUEtWOEtjZnltVnFiaE1pZU55c0hwSExOWWFJTVlLUER2SHRmSUFlT3VhVmtTWTZIMXpfYmFGYVBRY0hLaG9tZkZ4cnBKNUViUUJGbUZidlhqZGlncE91ZzhuZkl4Y1Z2ZWVLZ1c0UGljRTZvNW5zN0k4MFR1Qkp6QUE?oc=5",
   "niche": "OTHER",
@@ -84697,7 +84769,7 @@
    "TheRadar",
    "Western Post"
   ],
-  "pot": 35,
+  "pot": 31,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -85334,7 +85406,7 @@
    "Investing.com",
    "NewsGhana"
   ],
-  "pot": 25,
+  "pot": 21,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -85474,7 +85546,7 @@
    "The New Indian Express",
    "The Peninsula Qatar"
   ],
-  "pot": 51,
+  "pot": 47,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -85504,7 +85576,7 @@
    "Newsd.in",
    "The New Indian Express"
   ],
-  "pot": 39,
+  "pot": 35,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -85532,7 +85604,7 @@
    "The New Indian Express",
    "The Peninsula Qatar"
   ],
-  "pot": 45,
+  "pot": 41,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -85647,7 +85719,7 @@
   "niche": "DISASTER",
   "one_line": "A giant tree collapse was caught on camera, causing significant damage.",
   "outlets": [],
-  "pot": 34,
+  "pot": 30,
   "proven": true,
   "sent": null,
   "size": 5,
@@ -85680,7 +85752,7 @@
   "niche": "VIRAL",
   "one_line": "A giant tree collapse was caught on camera.",
   "outlets": [],
-  "pot": 34,
+  "pot": 30,
   "proven": true,
   "sent": null,
   "size": 5,
@@ -85713,7 +85785,7 @@
   "niche": "VIRAL",
   "one_line": "A giant tree collapse was captured on camera.",
   "outlets": [],
-  "pot": 34,
+  "pot": 30,
   "proven": true,
   "sent": null,
   "size": 5,
@@ -86388,7 +86460,7 @@
    "Türkiye Today",
    "dukagjini.com"
   ],
-  "pot": 21,
+  "pot": 17,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -87037,7 +87109,7 @@
    "Investing.com",
    "The Detroit News"
   ],
-  "pot": 17,
+  "pot": 13,
   "proven": false,
   "sent": null,
   "size": 3,
@@ -89406,7 +89478,7 @@
    "teleSUR English",
    "파이낸셜뉴스"
   ],
-  "pot": 94,
+  "pot": 88,
   "proven": true,
   "sent": null,
   "size": 10,
@@ -89430,18 +89502,18 @@
   },
   "ytc": {
    "best": {
-    "channel": "NBC News",
-    "hours": 8.4,
-    "title": "NBC Nightly News with Tom Llamas Full Episode - Dec. 21",
-    "vid": "bu6dUQllQB8",
-    "views": 261349,
-    "vph": 31120
+    "channel": "ABC News",
+    "hours": 81.7,
+    "title": "ABC World News Tonight with David Muir Full Broadcast - (Dec. 24, 2026)",
+    "vid": "SZkcsCgb9YE",
+    "views": 1509123,
+    "vph": 18475
    },
-   "best_vph": 31120,
+   "best_vph": 18475,
    "footage": false,
-   "n": 5
+   "n": 8
   },
-  "ytc_at": "2026-12-22T12:10:33+00:00"
+  "ytc_at": "2026-12-28T12:41:19+00:00"
  },
  "us-christmas-winter-storm-2026": {
   "angle": "Winter Storm Hits U.S. Christmas Holiday: Travel Chaos, Heavy Snow, Flooding, and Power Outages",
@@ -91375,15 +91447,15 @@
   "war": false
  },
  "us-strike-cuba": {
-  "angle": "US Launches Precision Strike on Cuba: What We Know",
+  "angle": "US launches precision strike on Cuba: What we know",
   "event": true,
   "first": "2026-12-27T19:48:36+00:00",
   "first_seen": "2026-12-28T08:47:07+00:00",
   "fresh": true,
-  "last_dev": "2026-12-28T12:12:16+00:00",
-  "last_seen": "2026-12-28T12:12:16+00:00",
+  "last_dev": "2026-12-28T12:41:19+00:00",
+  "last_seen": "2026-12-28T12:41:19+00:00",
   "link": "https://youtu.be/5FKX8C1AqKE",
-  "next": "official military briefing",
+  "next": "retaliation or official statement",
   "next_date": "2026-12-29",
   "niche": "MILITARY",
   "one_line": "President Trump announced a precision US military strike on Cuba following regional tensions.",
@@ -91406,7 +91478,7 @@
   "topic": "US military strike on Cuba",
   "us": 2,
   "visual": 2,
-  "visual_what": "military strike footage",
+  "visual_what": "aerial footage",
   "war": true,
   "yt_best": {
    "channel": "Al Jazeera English",
@@ -93321,7 +93393,7 @@
    "AOL.com",
    "CBS News"
   ],
-  "pot": 32,
+  "pot": 28,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -93717,7 +93789,7 @@
    "TheGrio",
    "nationwideradiojm.com"
   ],
-  "pot": 46,
+  "pot": 42,
   "proven": true,
   "sent": null,
   "size": 7,

@@ -1,5 +1,5 @@
 {
- "ai_calls": 147,
+ "ai_calls": 151,
  "alerts": [],
  "blocked": [
   {
@@ -1584,6 +1584,34 @@
    "story": "assam-tanker-bus-collision",
    "title": "Several Injured as Bus Collides Head-On With Tanker in Assam’s Bongara",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "seoul-ship-collision-spill",
+   "title": "Oil spill from tanker collision off South Korea reaches Jeju waters",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "assam-tanker-bus-collision",
+   "title": "Palasbari Bus Accident: Several Injured as Ultra Bus Driver Flees After Tanker Collision",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "drug-seizure-vessel",
+   "title": "Dominican Republic Seizes 70,200 Gallons Of Diesel From Cuba-Bound Ship",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "coral-princess-overboard",
+   "title": "Cruise News Today: Coral Princess Overboard Rescue, Princess Payment Emails and MSC Seascape Credits",
+   "us": true
   }
  ],
  "morning_sent": true,

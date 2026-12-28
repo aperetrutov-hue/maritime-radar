@@ -5252,7 +5252,7 @@
  "delta-pilots-ufos-oklahoma": {
   "added": "2026-12-17T22:27:48+00:00",
   "first": "2026-12-17T07:47:14+00:00",
-  "last_check": "2026-12-25T12:26:35+00:00",
+  "last_check": "2026-12-28T12:41:19+00:00",
   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMEdYU2dPLTBJNlFqbzRLekJVd216V3IzSk1UQ0FRYjZyejNQTmhLTHRvdUgydEVCYlFkRkR3dEdHQUJoREVFU3dnQ3NmTk9XeTZZR3dvX0ZFWEFuakpBN0xRdDY4OU52VU03Yk9ZY3ZNaDBKVk5uV2NpOThBOVl1S1MzNVBNek1BNFE?oc=5",
   "next": "FAA statement",
   "next_date": "2026-12-21",
@@ -10969,9 +10969,9 @@
   "added": "2026-12-28T08:47:07+00:00",
   "first": "2026-12-28T05:13:33+00:00",
   "last_check": "2026-12-28T08:47:07+00:00",
-  "link": "https://nexa.news/one-dead-and-several-missing-after-apartment-building-collapse-in-leverkusen",
+  "link": "https://www.dw.com/en/germany-one-dead-several-missing-after-apartment-building-collapses/a-80303577?mobileApp=true",
   "next": "rescue operation update",
-  "next_date": "2026-12-29",
+  "next_date": "2026-12-28",
   "niche": "ENG",
   "one_line": "One person is dead and 11 are missing after an apartment building partially collapsed in Leverkusen, Germany.",
   "topic": "Leverkusen building collapse",
@@ -11508,14 +11508,24 @@
  "meghalaya-coal-mine-blast": {
   "added": "2026-12-28T12:12:16+00:00",
   "first": "2026-12-25T07:43:14+00:00",
-  "last_check": null,
+  "last_check": "2026-12-28T12:41:19+00:00",
   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVGprMmNmSmZzVnNVQTNENnZMSzFqRzZzUnA5NlpKWU9RRmU4S3VVa21RemlZcE9fd3B3bEdlVXhYRUV4aWRnb2dpYi0xWk5OS0hBVU03RGRsS3hYTUxtejJiTUpKamRtT0hBc09ZeURBWWtKaUtOcVZDLVJIRWg1T3ZyR3Y?oc=5",
-  "next": "recovery of remaining bodies",
-  "next_date": "2026-12-30",
+  "next": "Autopsy results and further arrests of mine owners",
+  "next_date": "2027-01-05",
   "niche": "ENG",
   "one_line": "Three people have been arrested following a fatal explosion at an illegal coal mine in Meghalaya, India.",
   "topic": "Meghalaya coal mine blast",
-  "waves": []
+  "waves": [
+   {
+    "at": "2026-12-28T12:41:19+00:00",
+    "headline": "Three arrested in Meghalaya coal mine blast case",
+    "kind": "other",
+    "link": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxQb3Z5eWtLZWp0TnZ4dHdHWGo5NVpGYXdGWmkyOGZZYmljQW1uSEFkLXZVVXY1aW05MXVQSFduQlFHLXhKQzhRMzl1Q20tRFFORGpsY3ZFVm0xUnhCalRza09tMnJQRVRDZjB4QTQtLTdncllqX2EwTy1rVUItaXhNeUxvSzFuLXVZQUZkSXpGSFBpcDJBWGRuU1I4ejd2VUE5NmlHSVlHN08ybG1MZElENVpoUkp5aF9jcjQ3MDVCM0I3TWVkZi1SRDZOY2JDOU9NamdnZWYzMUlQNVpoa3N1d2xsOHhWSk9RMUZrMThXRVRIYlY4NW5Vall1YW43d1ZjdFRINDY4aTRwNjBIYWIxNWU1bkU1YnJHaGhjVU9QUDVPUkVwWjNqWTZhZmdDbWdUZ043bC1Nem9Vb2NpTG1lUXgzeXdFUmxUNl9nZ2F1c0UtYS1Ucm1SLU9vS2XSAeMCQVVfeXFMT3dLQ0M0WXN3RUVtVnpBam9FRTlvWl9FUUpJVDVqQ245bFNJV3dfamN5dk5Td3JMdk5YVkQ2c3hPNXRGQ1V5dlAySHdjVHh3UWdaRkpxZUdIck50SWM5YVYtV3JDRmEyaTFRRFdYVWNFeE1zWnhueWIxRG92VUlYbnBzRU0tS2ZiQU1VTExnc19tZG1LRHYyYmdoVGZhVkJCenU2SGM1WGlLSzJSOGwzMXlYamVWSWxTbWc5YzdaSGt1dGl4cWx6enU2TzJHMWp3TWRTWE41bk14V1gtTnlxTGt5TThFZWIyNy1QTU5IVlJXOHkxMTB2LVROelUwbFNxTDhQTWtXOXF2cE9TVXByXy0yeDlPQTh2N3Z5ZU0yQ1JoRnNLVXZUVEdMY2VKUlhOY0poSU10UHV3bkRkOWJSVFFPcl9xRFEtMnIwWHpKTFB2R29pWE5RdEI4YlBFQUVOUlFzVQ?oc=5",
+    "outlets": 8,
+    "size": 4,
+    "what": "Authorities have exhumed two bodies in Assam as part of the ongoing investigation into the illegal coal mine explosion."
+   }
+  ]
  },
  "mesa-police-shooting-armed-teen-bodycam": {
   "added": "2026-12-20T22:28:36+00:00",
@@ -12816,7 +12826,7 @@
   "first": "2026-12-27T05:41:00+00:00",
   "last_check": "2026-12-27T12:44:54+00:00",
   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMGxZbW5NVXhzdVdoQjZqdXdMZE53cV8yVGlGcW9QdWhyb1FEY0hpODFsMEtSOWlpbjRJRG5TekFoQm5jVEZDWkxkajFvSm1udjIwRy1XOHg2ZU85N0N5UkwxRmdGLTlNZWxqQmpwTUEwd3M0QmZIV2lnM0k1RHMtYUEtMW9MeThmelE?oc=5",
-  "next": "Investigation findings",
+  "next": "investigation report",
   "next_date": "2027-01-27",
   "niche": "FLIGHT",
   "one_line": "All four people aboard were killed when a helicopter crashed on a mountain in Nepal.",
@@ -13617,13 +13627,25 @@
  "nyc-construction-site-soil-collapse-landslide": {
   "added": "2026-12-20T07:10:54+00:00",
   "first": "2026-12-19T11:47:00+00:00",
-  "last_check": "2026-12-25T12:26:35+00:00",
+  "last_check": "2026-12-28T12:41:19+00:00",
   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSnhSWVRuTXZLTVNaQmVLb0p0VDdlQi1WSmdPYnh6N2tHN096VnFSMmlVbDAzSF84OEVfUWhYblBtWUhMLWtYd3NwdkVDYzJRNzhMOVlyem5Zb0R3SFZXemF4ZHNNbC1OVUthNFI2blpKdk56RXNHOU1JVS1WNmRzaHJrYWhtNkpQcFIyUHRQZFlQZ1o3N0RmTUlfQ0ZmUnNVcnJCeFFKT0tFa0owd3V1SmhHSUtuMHVJZnZqNFc4TQ?oc=5",
   "next": "OSHA investigation findings",
   "next_date": "2027-02-20",
   "niche": "DISASTER",
   "one_line": "Two women are killed in a soil collapse and landslide at an NYC construction site.",
   "topic": "NYC construction site soil collapse deaths",
+  "waves": []
+ },
+ "nyc-noreaster-december-2026": {
+  "added": "2026-12-28T12:41:19+00:00",
+  "first": "2026-12-27T18:53:19+00:00",
+  "last_check": "2026-12-28T12:41:19+00:00",
+  "link": "https://youtu.be/FqLrvTLGQ40",
+  "next": "storm landfall",
+  "next_date": "2026-12-28",
+  "niche": "WEATHER",
+  "one_line": "",
+  "topic": "nyc-noreaster-december-2026",
   "waves": []
  },
  "nypd-harlem-river-girl-rescue": {
@@ -14665,7 +14687,7 @@
  "our-new-orleans-tanker": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-11-16T00:00:00+00:00",
-  "last_check": "2026-12-28T05:50:20+00:00",
+  "last_check": "2026-12-28T12:41:19+00:00",
   "next": "Release of preliminary NTSB accident report",
   "next_date": "2027-01-15",
   "niche": "BOAT",
@@ -14688,7 +14710,7 @@
  "our-siloam-springs-tornado": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-12-01T00:00:00+00:00",
-  "last_check": "2026-12-28T05:50:20+00:00",
+  "last_check": "2026-12-28T12:41:19+00:00",
   "next": "National Weather Service damage survey report",
   "next_date": "2026-12-30",
   "niche": "ENG",
@@ -14729,7 +14751,7 @@
    "spacex-starship-sonic-booms"
   ],
   "first": "2026-12-21T00:00:00+00:00",
-  "last_check": "2026-12-28T05:50:20+00:00",
+  "last_check": "2026-12-28T12:41:19+00:00",
   "next": "FAA flight data review and announcement of the next launch window",
   "next_date": "2027-01-15",
   "niche": "SPACE",
@@ -14792,7 +14814,7 @@
  "our-titan-sub": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2023-06-18T00:00:00+00:00",
-  "last_check": "2026-12-28T05:50:20+00:00",
+  "last_check": "2026-12-28T12:41:19+00:00",
   "niche": "BOAT",
   "one_line": "OceanGate Titan submersible implosion, Coast Guard final report",
   "ours": true,
@@ -14805,7 +14827,7 @@
    "1880-lake-superior-shipwreck-found-intact"
   ],
   "first": "2026-12-16T00:00:00+00:00",
-  "last_check": "2026-12-28T05:50:20+00:00",
+  "last_check": "2026-12-28T12:41:19+00:00",
   "next": "Release of underwater survey footage by the GLSHS",
   "next_date": "2027-01-15",
   "niche": "BOAT",
@@ -19049,12 +19071,24 @@
  "tel-aviv-protest-clashes": {
   "added": "2026-12-28T12:12:16+00:00",
   "first": "2026-12-27T02:04:00+00:00",
-  "last_check": null,
+  "last_check": "2026-12-28T12:41:19+00:00",
   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQejFuWE5DY0FaMjA4dW1JajZCQmtnUEtWOEtjZnltVnFiaE1pZU55c0hwSExOWWFJTVlLUER2SHRmSUFlT3VhVmtTWTZIMXpfYmFGYVBRY0hLaG9tZkZ4cnBKNUViUUJGbUZidlhqZGlncE91ZzhuZkl4Y1Z2ZWVLZ1c0UGljRTZvNW5zN0k4MFR1Qkp6QUE?oc=5",
+  "next": "Outcome of the meeting between the Prime Minister and the National Security Minister",
+  "next_date": "2026-12-29",
   "niche": "OTHER",
   "one_line": "Over 70 people were injured and 100 arrested during violent anti-government protests in Tel Aviv.",
   "topic": "Tel Aviv protests",
-  "waves": []
+  "waves": [
+   {
+    "at": "2026-12-28T12:41:19+00:00",
+    "headline": "100 people arrested, 74 injured in violent anti-government protests in Tel Aviv, authorities say",
+    "kind": "other",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVWxueXVfZGh5NDFPMkdQSGlZeUw5SFlqcGVOVzFLYVBPeFZQcXEyZms1eElSUm1ETDR2M0JjZjlRUElqM0pmaWV5SU56dzhseEVhcWxMVk9tbk1fMXV6b1lGbHg1UjZuN0w0QnVPRGpnelNhdFN4UlphWGpEeHB4cDhmUEI2ZUJHMGNyd2dyWVBQQQ?oc=5",
+    "outlets": 8,
+    "size": 7,
+    "what": "The Israeli government has established a special task force to address the surge in violence following the arrest of 100 protesters."
+   }
+  ]
  },
  "tesla-autopilot-fatal-crash": {
   "added": "2026-12-16T13:19:11+00:00",
