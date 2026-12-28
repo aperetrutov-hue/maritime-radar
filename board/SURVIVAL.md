@@ -1,11 +1,11 @@
-# News board — Mon 28 Dec 19:34 Vilnius
+# News board — Mon 28 Dec 20:03 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## SURVIVAL
 - **64** 📹 📨 sent **Murray River boat accident** — An AFL star is missing following a boat capsize on the Murray River in New South Wales.
   - Angle: AFL star missing after Murray River boat capsize · Show: search operation · Next: Search results
-  - 23 outlets · first report 5 h ago · [news](https://news.google.com/rss/articles/CBMikAFBVV95cUxOM3p4aWdyRlZJbTRzLWhBRnRsUFFjQ0ZXcWxod19vVUFyN3ltWWZyQ2lELVFYcnNxOGQ5amRmOEdfR0lvOGFxTUQ4bVJfYW8yYWhaOXhDV05BcmpyQzFQMU9jOXQzRGhqZFFBeDlKVkZsekFSbWM2aHZvVzI4Mll1MDZIZjFoQkZEQWNxREw1aUc?oc=5)
+  - 23 outlets · first report 6 h ago · [news](https://news.google.com/rss/articles/CBMikAFBVV95cUxOM3p4aWdyRlZJbTRzLWhBRnRsUFFjQ0ZXcWxod19vVUFyN3ltWWZyQ2lELVFYcnNxOGQ5amRmOEdfR0lvOGFxTUQ4bVJfYW8yYWhaOXhDV05BcmpyQzFQMU9jOXQzRGhqZFFBeDlKVkZsekFSbWM2aHZvVzI4Mll1MDZIZjFoQkZEQWNxREw1aUc?oc=5)
 - **48** 🇺🇸 📹 **Koko Head rescue** — A woman was rescued and hospitalized after a fall on the Koko Head Crater Trail.
   - Angle: Woman rescued from Koko Head Crater Trail · Show: rescue footage
-  - 2 outlets · first report 17 h ago · [news](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQV1dWZ19SWnV5T25lYkxLNWx5amd0UWxkb3NJem8zb09SbkoxaGxrYkt5MzFoTHlnMFQ1eXpvbFBSMS1HeFRfS2FVbGlNQ2VieUdtU1FfWG0xRUtfel8tOGgtdWlXbk4xYWw5a3huWWt1SjNUREpxNW1UR0dBMW5ZWm43NEZRS2ZKTS10VDlGaEcxMnNhZExwSHBVMXJ6SU5TY2NSVm00aWJMTzNZc0FZZW9FQU9aTFBNVkRUcmhoVEdPakF3WjU0TG9hc1BMS1B2OVhxaXdsbWw3ODhBSGJ1NDQybWF0aTZCX0pCcjlB?oc=5)
+  - 2 outlets · first report 18 h ago · [news](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQV1dWZ19SWnV5T25lYkxLNWx5amd0UWxkb3NJem8zb09SbkoxaGxrYkt5MzFoTHlnMFQ1eXpvbFBSMS1HeFRfS2FVbGlNQ2VieUdtU1FfWG0xRUtfel8tOGgtdWlXbk4xYWw5a3huWWt1SjNUREpxNW1UR0dBMW5ZWm43NEZRS2ZKTS10VDlGaEcxMnNhZExwSHBVMXJ6SU5TY2NSVm00aWJMTzNZc0FZZW9FQU9aTFBNVkRUcmhoVEdPakF3WjU0TG9hc1BMS1B2OVhxaXdsbWw3ODhBSGJ1NDQybWF0aTZCX0pCcjlB?oc=5)

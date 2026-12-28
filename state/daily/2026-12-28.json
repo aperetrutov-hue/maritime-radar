@@ -1,5 +1,5 @@
 {
- "ai_calls": 219,
+ "ai_calls": 224,
  "alerts": [],
  "blocked": [
   {
@@ -626,6 +626,11 @@
    "conf": 100,
    "reason": "Military operations involving drones in a conflict-adjacent zone.",
    "title": "Romania hunts Russian drones in its waters and skies"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Why Has the US Attacked Cuba and What Could Happen Next?"
   }
  ],
  "items": [
@@ -2380,7 +2385,8 @@
   "leverkusen-building-collapse",
   "meghalaya-coal-mine-blast",
   "afl-player-missing-boat",
-  "indonesia-landslide"
+  "indonesia-landslide",
+  "delta-near-miss-kansas"
  ],
  "yt_searches": 0
 }

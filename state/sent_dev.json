@@ -7602,7 +7602,18 @@
   "what": "Eleven people are missing following a residential building collapse in Leverkusen, Germany."
  },
  {
-  "alts": [],
+  "alts": [
+   [
+    "11",
+    "apartment",
+    "building",
+    "collapsed",
+    "least",
+    "leaving",
+    "missing",
+    "person"
+   ]
+  ],
   "at": "2026-12-28T08:47:07+00:00",
   "id": [
    "germany",
@@ -7654,7 +7665,15 @@
   "what": "Three people have been arrested following a fatal explosion at an illegal coal mine in Meghalaya, India."
  },
  {
-  "alts": [],
+  "alts": [
+   [
+    "boat",
+    "capsize",
+    "feared",
+    "missing",
+    "river"
+   ]
+  ],
   "at": "2026-12-28T16:06:11+00:00",
   "id": [
    "afl",
@@ -7666,7 +7685,8 @@
   "niche": "BOAT",
   "src": "first",
   "tid": [
-   "afl"
+   "afl",
+   "murray"
   ],
   "tk": [
    "boat",
@@ -7702,5 +7722,34 @@
    "surveillance"
   ],
   "what": "19 people are dead and two are missing after a landslide in Indonesia was captured on surveillance cameras."
+ },
+ {
+  "alts": [],
+  "at": "2026-12-28T18:03:37+00:00",
+  "id": [
+   "a220",
+   "delta",
+   "kansas"
+  ],
+  "key": "delta-near-miss-kansas",
+  "kind": "event",
+  "niche": "FLIGHT",
+  "src": "first",
+  "tid": [
+   "delta",
+   "kansas"
+  ],
+  "tk": [
+   "111",
+   "700",
+   "avoided",
+   "carrying",
+   "collision",
+   "coming",
+   "feet",
+   "private",
+   "within"
+  ],
+  "what": "A Delta A220 carrying 111 people avoided a mid-air collision with a private jet over Kansas, coming within 700 feet."
  }
 ]
