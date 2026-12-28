@@ -1,5 +1,5 @@
 {
- "ai_calls": 229,
+ "ai_calls": 234,
  "alerts": [],
  "blocked": [
   {
@@ -676,6 +676,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Oil Prices Drop $1 Despite US Strike on Cuba"
+  },
+  {
+   "conf": 100,
+   "reason": "Russian military strikes on Ukrainian infrastructure.",
+   "title": "Russia hits bridge and power sites in Ukrainian regions"
   }
  ],
  "items": [
@@ -2463,6 +2468,20 @@
    "story": "hms-glasgow-fire-flooding",
    "title": "Fire service called to bail out Navy warship as it floods while in dock",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 65,
+   "story": "cruise-passenger-theft",
+   "title": "Ontario man, 73, accused of stealing $23K Rolex from cruise ship jewelry store charged in Florida",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "coast-guard-cocaine-seizure-19000",
+   "title": "1.2 Tons Of Cocaine Found Floating In Pacific On Christmas Day",
+   "us": true
   }
  ],
  "learned": [
