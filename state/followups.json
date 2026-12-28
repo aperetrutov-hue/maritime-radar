@@ -3138,7 +3138,7 @@
   "next": "storm landfall",
   "next_date": "2026-12-29",
   "niche": "WEATHER",
-  "one_line": "A massive winter storm is forecast to bring 5 days of rain, snow, and flooding to Northern California.",
+  "one_line": "Northern California faces 5 days of heavy rain, snow, and flooding concerns.",
   "topic": "California winter storm",
   "waves": []
  },
@@ -3158,11 +3158,11 @@
   "added": "2026-12-27T15:11:29+00:00",
   "first": "2026-12-27T02:00:05+00:00",
   "last_check": "2026-12-27T15:11:29+00:00",
-  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPeTBwaWNRQk5KaGU3VlZYaHExakFxVmRGWFY2QUw2TlhGR0p1bGlaa2c0MVdxTmU3UTh5WWROMHBYMjF2VGY1dHN3d24weW41ZXJFNW91NTdhdG52WFg2Zm9Jc3NjM2tRWVd3RHJ0OF83M2JEUTJYc3QwR3NldVFUQU5YZWN4UGlNdDc2dE4zT3JkRVN2?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPRGFUa253aC1vc2NZdVNGNDRvMVVkclF6cS1UazB0djZNX01ySUc5ZVB6aDhucE9xc2ExNnJQSEZlLU94TURVNnNIbHhWbFk5RF9IbDlveG90NGY2X0I2V2pMTmUwNnV6UE5scnpmc0JGWThyVWtxdDVhUDVOWDA2OEQzV1FhWmVVVHZnLTV4LXFTdmlmRjNLOWk5RmdtZnpIcm5mSzNyNTJGWF9Va29UcnpHTXEyekdqVG1meDhxYw?oc=5",
   "next": "Official death toll confirmation",
   "next_date": "2026-12-28",
   "niche": "DISASTER",
-  "one_line": "At least 21 people have died in a crowd crush at a concert venue in Cameroon.",
+  "one_line": "At least 21 people were killed in a crowd crush before a concert in Cameroon.",
   "topic": "Cameroon stadium crush",
   "waves": [
    {
@@ -12545,7 +12545,7 @@
   "next": "investigation report",
   "next_date": "2027-01-27",
   "niche": "FLIGHT",
-  "one_line": "A helicopter crash on a Nepal mountain has killed all 4 people on board.",
+  "one_line": "All 4 people aboard were killed when a helicopter crashed on a mountain in Nepal.",
   "topic": "Nepal helicopter crash",
   "waves": [
    {
@@ -12780,6 +12780,16 @@
     "what": "New Jersey officials have confirmed widespread power outages and infrastructure damage following the Christmas Eve storm that triggered a state of emergency."
    }
   ]
+ },
+ "nj-noreaster-emergency": {
+  "added": "2026-12-28T00:28:12+00:00",
+  "first": "2026-12-27T21:10:55+00:00",
+  "last_check": "2026-12-28T00:28:12+00:00",
+  "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE53ODFjRVU1V0oxSkNSOFVNUzZRNTVpdTMwNnVVeHRGVDBoNk5FMzBTMjZrUXI4MWZTS1hvZXg2dVFfckpBOWRYX1ZhR2QyenBObmlNZUdheExRbGxCQ2l2VHR1bTZFd1pNWk1DYkpqeHpwT1ZwNEhB0gF8QVVfeXFMUHR5WWxaSklReEY3RXpnV2JHTVRISmswLV9zNzhwOTJZWFp6dlZZMHpnbENvQ3pEX2l3ckVsV05TSGp5OUpRYVkxc0JWSUpZVzJmN1hIWW1pckpyYVMweTJZVlhnS25sNFpzVHJfTVN6M2t0UFJOdGxNY1V3Vw?oc=5",
+  "niche": "WEATHER",
+  "one_line": "Governor Sherrill declared a state of emergency in New Jersey ahead of a major Nor'easter.",
+  "topic": "New Jersey Nor'easter",
+  "waves": []
  },
  "nj-state-of-emergency-storm": {
   "added": "2026-12-24T07:39:40+00:00",
@@ -13248,7 +13258,7 @@
  "nyc-construction-site-building-collapse-landslide": {
   "added": "2026-12-19T23:17:41+00:00",
   "first": "2026-12-19T11:47:00+00:00",
-  "last_check": "2026-12-24T23:16:45+00:00",
+  "last_check": "2026-12-28T00:28:12+00:00",
   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPV1IyNHI2S1BzOWV3T2NjOE9xM1BhbkhzNGl3S3c1QzB6X2x2TGxfeV9TeXdGWUxpY0UtaTZQclBSSmhyOWpKUVdwRzd4N1A1cXFBZVRtZ2lZUFR1MS15cUxta1NkNmx4Vmw5ckJMdTNRcVdobEF4UnFocm8wVHpWQ3A2TUQ2Z0txTHZoaW9vMlpHekFuY0M3NDBjYjZFS3ZDQWhkSUZWeXRZd3lmeTRuWGMxWVl0eXJnSzhvX3VaRQ?oc=5",
   "next": "DOB investigation report",
   "next_date": "2027-01-10",
@@ -15840,7 +15850,7 @@
  "sanford-retention-pond-body-found": {
   "added": "2026-12-19T22:48:31+00:00",
   "first": "2026-12-18T22:06:31+00:00",
-  "last_check": "2026-12-24T23:16:45+00:00",
+  "last_check": "2026-12-28T00:28:12+00:00",
   "link": "https://youtu.be/rVxg0WrGGfQ",
   "next": "Medical examiner autopsy results",
   "next_date": "2027-01-05",
