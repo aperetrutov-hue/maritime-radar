@@ -1,5 +1,5 @@
 {
- "ai_calls": 76,
+ "ai_calls": 80,
  "alerts": [],
  "blocked": [
   {
@@ -191,6 +191,16 @@
    "conf": 75,
    "reason": "Nuclear submarine strategy is inherently linked to regional military conflict.",
    "title": "Seoul must build a joint roadmap for nuclear submarines"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Hezbollah Announces Martyrdom of Senior Commander in Israeli Regime Attack"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Chinese bulker reports explosion in Hormuz as fresh attacks mount in Middle East and Black Sea regions"
   }
  ],
  "items": [
