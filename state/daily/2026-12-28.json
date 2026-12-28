@@ -1,5 +1,5 @@
 {
- "ai_calls": 19,
+ "ai_calls": 20,
  "alerts": [],
  "blocked": [
   {
@@ -304,6 +304,34 @@
    "score": 30,
    "story": "pune-tanker-collision",
    "title": "Tanker explodes on South Africa's N2 highway, forcing major road closure near Durban",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "ecuador-boat-sinking-dec-2026",
+   "title": "Boat sinks off northern Ecuador, leaving at least 6 dead, 3 missing",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "ecuador-boat-sinking-dec-2026",
+   "title": "At least 6 killed as boat capsizes off Ecuador's coast as heavy rains linked to El Niño lash region",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "ecuador-boat-sinking-dec-2026",
+   "title": "6 dead, 3 missing as boat sinks off Ecuador coast",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "environmental-pollution-report",
+   "title": "Victoria’s Shipwreck Coast Is Catching Plastic From Indonesia and Passing Ships",
    "us": false
   }
  ],

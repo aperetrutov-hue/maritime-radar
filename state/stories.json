@@ -6159,6 +6159,56 @@
   "topic": "Road repair completion",
   "us": true
  },
+ "ecuador-boat-sinking-dec-2026": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-28T00:20:18+00:00",
+  "brk_score": 65,
+  "checked_old": null,
+  "first_seen": "2026-12-28T00:20:18+00:00",
+  "headlines": [
+   "Boat sinks off northern Ecuador, leaving at least 6 dead, 3 missing",
+   "At least 6 killed as boat capsizes off Ecuador's coast as heavy rains linked to El Niño lash region",
+   "6 dead, 3 missing as boat sinks off Ecuador coast"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-28T00:20:18+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAwV2FWeGszUlgzVERkS2tzRF9oQVRVd3o0MTlDSEhxU1VGZFFCYjBNWDhUNjh5R1d6VGd5eTZUYnJzWUs1RE5NaGtnSHpFZG0zajhKWmNvS18xS3J3eGU4U0hMX2VGTnB6ck9JUFZrQVJWVGpTYlBwN09YZXo?oc=5",
+   "published": "2026-12-27T20:39:15+00:00",
+   "title": "Boat sinks off northern Ecuador, leaving at least 6 dead, 3 missing"
+  },
+  "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAwV2FWeGszUlgzVERkS2tzRF9oQVRVd3o0MTlDSEhxU1VGZFFCYjBNWDhUNjh5R1d6VGd5eTZUYnJzWUs1RE5NaGtnSHpFZG0zajhKWmNvS18xS3J3eGU4U0hMX2VGTnB6ck9JUFZrQVJWVGpTYlBwN09YZXo?oc=5",
+  "names": [],
+  "one_line": "A boat capsized off the coast of Ecuador, resulting in at least six deaths and three people missing.",
+  "recent": [
+   {
+    "published": "2026-12-27T20:39:15+00:00",
+    "source": "Xinhua",
+    "trade": false
+   },
+   {
+    "published": "2026-12-27T18:31:18+00:00",
+    "source": "wdtimes.com",
+    "trade": false
+   },
+   {
+    "published": "2026-12-27T17:21:00+00:00",
+    "source": "New Age BD",
+    "trade": false
+   }
+  ],
+  "score": 65,
+  "sources": [
+   "Xinhua",
+   "wdtimes.com",
+   "New Age BD"
+  ],
+  "title": "Boat sinks off northern Ecuador, leaving at least 6 dead, 3 missing",
+  "topic": "Ecuador boat sinking",
+  "us": false
+ },
  "electric-cars-ship-fire-greece": {
   "alerted": null,
   "big_sent": false,
@@ -6235,6 +6285,39 @@
   ],
   "title": "DMW assures assistance to family of deceased M/T Elka Cosmos seafarer",
   "topic": "Seafarer death assistance",
+  "us": false
+ },
+ "environmental-pollution-report": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-28T00:20:18+00:00",
+  "headlines": [
+   "Victoria’s Shipwreck Coast Is Catching Plastic From Indonesia and Passing Ships"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-28T00:20:18+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQS1g5NGw1VXBYRmw0aG80M0NLdkFFRHpEZ2FPeDVOSXNOcGRNMkFsSENSWGJTTlRCWC1EeFFnX05HOGhqUDZ3SUVFeDc2Q0R0YnNaNmRDWUlxTGtXR1YwSGU4T0ZpT19GVHNLeFdudWtfeGxTYzR1TnV6aEprbG1iemtIRWNTLUlJdUNtTlhqSFVnT2ltZnpvZ05VMlQ5dGprUUtFVmRhcEpELW5QWmxXaGJMaEFacjA?oc=5",
+   "published": "2026-12-27T22:00:02+00:00",
+   "title": "Victoria’s Shipwreck Coast Is Catching Plastic From Indonesia and Passing Ships"
+  },
+  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQS1g5NGw1VXBYRmw0aG80M0NLdkFFRHpEZ2FPeDVOSXNOcGRNMkFsSENSWGJTTlRCWC1EeFFnX05HOGhqUDZ3SUVFeDc2Q0R0YnNaNmRDWUlxTGtXR1YwSGU4T0ZpT19GVHNLeFdudWtfeGxTYzR1TnV6aEprbG1iemtIRWNTLUlJdUNtTlhqSFVnT2ltZnpvZ05VMlQ5dGprUUtFVmRhcEpELW5QWmxXaGJMaEFacjA?oc=5",
+  "names": [],
+  "one_line": "A report highlights how plastic waste from passing ships and Indonesia is impacting Australia's Shipwreck Coast.",
+  "recent": [
+   {
+    "published": "2026-12-27T22:00:02+00:00",
+    "source": "Around Prague",
+    "trade": false
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "Around Prague"
+  ],
+  "title": "Victoria’s Shipwreck Coast Is Catching Plastic From Indonesia and Passing Ships",
+  "topic": "Shipwreck coast pollution",
   "us": false
  },
  "europa-2-kenya-maiden-arrival": {
