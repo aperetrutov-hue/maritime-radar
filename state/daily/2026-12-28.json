@@ -1,5 +1,5 @@
 {
- "ai_calls": 183,
+ "ai_calls": 188,
  "alerts": [],
  "blocked": [
   {
@@ -506,6 +506,36 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Waltz: U.S. strikes on Cuba drone and missile facilities 'fully consistent' with 'Donroe Doctrine'"
+  },
+  {
+   "conf": 90,
+   "reason": "Military strikes on a target linked to geopolitical conflict.",
+   "title": "Analysis-Trump’s Cuba strikes defy voters’ midterm rebuke"
+  },
+  {
+   "conf": 95,
+   "reason": "Military flight operations by a Marine Expeditionary Unit.",
+   "title": "13th MEU | VMM-364 (Rein) Conduct Flight Operations [Image 20 of 23]"
+  },
+  {
+   "conf": 95,
+   "reason": "Military flight operations by a Marine Expeditionary Unit.",
+   "title": "13th MEU | VMM-364 (Rein) Conduct Flight Operations [Image 15 of 23]"
+  },
+  {
+   "conf": 95,
+   "reason": "Military flight operations by a Marine Expeditionary Unit.",
+   "title": "13th MEU | VMM-364 (Rein) Conduct Flight Operations [Image 23 of 23]"
+  },
+  {
+   "conf": 90,
+   "reason": "Military strikes on a target linked to geopolitical conflict.",
+   "title": "Trump's Cuba strikes defy voters' midterm rebuke"
+  },
+  {
+   "conf": 90,
+   "reason": "Sanctions enforcement and blockade-related maritime activity.",
+   "title": "US and Dominican Republic Seize Diesel Cargo for Cuba"
   }
  ],
  "items": [
@@ -1879,6 +1909,69 @@
    "score": 15,
    "story": "assam-tanker-bus-collision",
    "title": "Assam: Several injured as Ultra bus collides head-on with tanker in Bongara",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "highway-accident",
+   "title": "Water tanker mows down people waiting at bus stop in Telangana's Narsingi, 2 killed, 3 injured",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "highway-accident",
+   "title": "Family escapes with bruises after rolling vehicle on Riviera Maya highway",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "coast-guard-missing-person-search",
+   "title": "Mare Island Vallejo Boat Found Empty, Coast Guard Searches",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "cruise-news-roundup-dec-2026",
+   "title": "MSC Seascape Missed 2 Ports: What Did Guests Get Back?",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 40,
+   "story": "drug-seizure-vessel",
+   "title": "Four Malaysians Held In China After 230 Kg Of Suspected Cocaine Found On Yacht",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "underwater-drone-tech",
+   "title": "The amazing deep-sea diving submersible Alvin",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "local-crime-tacoma",
+   "title": "Investigation continues into fatal shooting in Playa del Carmen park",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "highway-accident",
+   "title": "M40 Closure Near Oxford: Southbound Reopens as Northbound Inquiry Goes On",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "drug-seizure-vessel",
+   "title": "Krebs Geo cocaine seizure: NACOC traces suspected drug shipment from Takoradi to Spain",
    "us": false
   }
  ],
