@@ -1,8 +1,8 @@
-# News board — Mon 28 Dec 18:35 Vilnius
+# News board — Mon 28 Dec 19:05 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## SURVIVAL
 - **48** 🇺🇸 📹 **Koko Head rescue** — A woman was rescued and hospitalized after a fall on the Koko Head Crater Trail.
   - Angle: Woman rescued from Koko Head Crater Trail · Show: rescue footage
-  - 2 outlets · first report 16 h ago · [news](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQV1dWZ19SWnV5T25lYkxLNWx5amd0UWxkb3NJem8zb09SbkoxaGxrYkt5MzFoTHlnMFQ1eXpvbFBSMS1HeFRfS2FVbGlNQ2VieUdtU1FfWG0xRUtfel8tOGgtdWlXbk4xYWw5a3huWWt1SjNUREpxNW1UR0dBMW5ZWm43NEZRS2ZKTS10VDlGaEcxMnNhZExwSHBVMXJ6SU5TY2NSVm00aWJMTzNZc0FZZW9FQU9aTFBNVkRUcmhoVEdPakF3WjU0TG9hc1BMS1B2OVhxaXdsbWw3ODhBSGJ1NDQybWF0aTZCX0pCcjlB?oc=5)
+  - 2 outlets · first report 17 h ago · [news](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQV1dWZ19SWnV5T25lYkxLNWx5amd0UWxkb3NJem8zb09SbkoxaGxrYkt5MzFoTHlnMFQ1eXpvbFBSMS1HeFRfS2FVbGlNQ2VieUdtU1FfWG0xRUtfel8tOGgtdWlXbk4xYWw5a3huWWt1SjNUREpxNW1UR0dBMW5ZWm43NEZRS2ZKTS10VDlGaEcxMnNhZExwSHBVMXJ6SU5TY2NSVm00aWJMTzNZc0FZZW9FQU9aTFBNVkRUcmhoVEdPakF3WjU0TG9hc1BMS1B2OVhxaXdsbWw3ODhBSGJ1NDQybWF0aTZCX0pCcjlB?oc=5)
