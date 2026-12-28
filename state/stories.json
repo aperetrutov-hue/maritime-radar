@@ -156,6 +156,41 @@
   "topic": "Agra-Lucknow expressway collision",
   "us": false
  },
+ "airline-concert-footage": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-28T21:38:16+00:00",
+  "headlines": [
+   "KT Tunstall shares footage of surprise concert aboard Southwest Airlines flight"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-28T21:38:16+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZ1d4bXlSUDhyM19RaDdRTlZaN2pjQ1R5MWF5TEZUYXQ5dTZJTkJ3OEZfQWEtZG5FUzNpR0JMZGpQdGQtaXBtR0lPRDFydHlyVVRFdDlrNVdXMVh5MERTN29pYnF1WUd0UnJDZ0JJVjdoWGlwM1lPbzVNY3RmemdjckhuOU9XQ0RaWFliYzJka2lTMmg5V0E?oc=5",
+   "published": "2026-12-28T13:08:00+00:00",
+   "title": "KT Tunstall shares footage of surprise concert aboard Southwest Airlines flight"
+  },
+  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZ1d4bXlSUDhyM19RaDdRTlZaN2pjQ1R5MWF5TEZUYXQ5dTZJTkJ3OEZfQWEtZG5FUzNpR0JMZGpQdGQtaXBtR0lPRDFydHlyVVRFdDlrNVdXMVh5MERTN29pYnF1WUd0UnJDZ0JJVjdoWGlwM1lPbzVNY3RmemdjckhuOU9XQ0RaWFliYzJka2lTMmg5V0E?oc=5",
+  "names": [
+   "KT Tunstall"
+  ],
+  "one_line": "KT Tunstall performed a surprise concert aboard a Southwest Airlines flight.",
+  "recent": [
+   {
+    "published": "2026-12-28T13:08:00+00:00",
+    "source": "UKNIP",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "UKNIP"
+  ],
+  "title": "KT Tunstall shares footage of surprise concert aboard Southwest Airlines flight",
+  "topic": "Aviation concert footage",
+  "us": true
+ },
  "alicante-boat-fire": {
   "alerted": null,
   "big_sent": false,
@@ -3554,6 +3589,41 @@
   "topic": "Coast Guard rescue Sandusky",
   "us": true
  },
+ "coastal-storm-hampton-roads": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-28T21:38:16+00:00",
+  "brk_score": 30,
+  "first_seen": "2026-12-28T21:38:16+00:00",
+  "headlines": [
+   "Another coastal storm hits Hampton Roads"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-28T21:38:16+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVEVocVluS3lIV1NnNXBzTVBfUUFrUHNDSEFCZXVIbjZYR1Q4T09VSnB2R2ZNdXl1MXIzY1l6dWNENGRhRTJKVHJ4Rk5NdW0yVUt0cF91OVpVYktEUDE4eEhUSUpaNzlyMTgtUmFLekRGVHl5UG9SVmI4bW1Dd1hjakc2SDAxVU04ZFFfcEpGYzd1Y2p5VFRHTTAwaW5NN3M?oc=5",
+   "published": "2026-12-28T15:04:44+00:00",
+   "title": "Another coastal storm hits Hampton Roads"
+  },
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVEVocVluS3lIV1NnNXBzTVBfUUFrUHNDSEFCZXVIbjZYR1Q4T09VSnB2R2ZNdXl1MXIzY1l6dWNENGRhRTJKVHJ4Rk5NdW0yVUt0cF91OVpVYktEUDE4eEhUSUpaNzlyMTgtUmFLekRGVHl5UG9SVmI4bW1Dd1hjakc2SDAxVU04ZFFfcEpGYzd1Y2p5VFRHTTAwaW5NN3M?oc=5",
+  "names": [],
+  "one_line": "A coastal storm has impacted the Hampton Roads area.",
+  "recent": [
+   {
+    "published": "2026-12-28T15:04:44+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Another coastal storm hits Hampton Roads",
+  "topic": "Coastal storm impact",
+  "us": true
+ },
  "columbia-county-townhouse-fire": {
   "alerted": null,
   "big_sent": false,
@@ -4068,28 +4138,30 @@
   "eff": 30,
   "first_seen": "2026-12-27T19:54:44+00:00",
   "headlines": [
-   "NCL Guest Goes to Pay Cruise Balance and Sees More Than $2M Due"
+   "NCL Guest Goes to Pay Cruise Balance and Sees More Than $2M Due",
+   "Norwegian Cruise Line Guest Shocked By $2 Million Cruise Bill"
   ],
   "hot": null,
-  "last_seen": "2026-12-27T19:54:44+00:00",
+  "last_seen": "2026-12-28T21:38:16+00:00",
   "latest": {
-   "link": "https://www.cruisehive.com/ncl-guest-goes-to-pay-cruise-balance-and-sees-more-than-2m-due/228995",
-   "published": "2026-12-27T19:53:29+00:00",
-   "title": "NCL Guest Goes to Pay Cruise Balance and Sees More Than $2M Due"
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNb3dVYS1Ib2RkUjQ1bjl6bHA3ZkNPN3pLR0l5cUY2d0dOZ3dPaHJEWEFhQ1B2bHRJYnh4UHdhbEtRMmdzeUJLemJWSUtpUW82ckgtc0laUXpDVm1ySmFzRjZLUWw3V0N4cjg5Q3d1ZnNmdmVNV1B3bkw3R3prSFVNcmVuVEppYnYySHZZcF92aFBwNGxsM2c?oc=5",
+   "published": "2026-12-28T17:50:37+00:00",
+   "title": "Norwegian Cruise Line Guest Shocked By $2 Million Cruise Bill"
   },
   "link": "https://www.cruisehive.com/ncl-guest-goes-to-pay-cruise-balance-and-sees-more-than-2m-due/228995",
   "names": [],
   "one_line": "A cruise line passenger encountered a technical glitch showing an erroneous two million dollar balance on their account.",
   "recent": [
    {
-    "published": "2026-12-27T19:53:29+00:00",
-    "source": "Cruise Hive",
-    "trade": true
+    "published": "2026-12-28T17:50:37+00:00",
+    "source": "Cruise Mummy",
+    "trade": false
    }
   ],
   "score": 30,
   "sources": [
-   "Cruise Hive"
+   "Cruise Hive",
+   "Cruise Mummy"
   ],
   "title": "NCL Guest Goes to Pay Cruise Balance and Sees More Than $2M Due",
   "topic": "Cruise billing error",
@@ -5174,50 +5246,6 @@
   "topic": "Ecuador boat sinking",
   "us": false
  },
- "electric-cars-ship-fire-greece": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-21T21:29:59+00:00",
-  "brk_score": 75,
-  "checked_old": null,
-  "eff": 16,
-  "first_seen": "2026-12-21T14:40:16+00:00",
-  "headlines": [
-   "Fire engulfs hundreds of electric cars – The ship had also delivered cars to Greece",
-   "Video: Saltwater Flooding Sparks Massive Electric Car Fire at Port of Gijon"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-21T21:29:59+00:00",
-  "latest": {
-   "link": "https://maritime-executive.com/article/video-saltwater-flooding-sparks-massive-electric-car-fire-at-port-of-gijon",
-   "published": "2026-12-21T21:04:00+00:00",
-   "title": "Video: Saltwater Flooding Sparks Massive Electric Car Fire at Port of Gijon"
-  },
-  "link": "https://maritime-executive.com/article/video-saltwater-flooding-sparks-massive-electric-car-fire-at-port-of-gijon",
-  "names": [],
-  "one_line": "Saltwater flooding from a severe storm triggers a massive electric car fire at the Port of Gijon.",
-  "recent": [
-   {
-    "published": "2026-12-21T14:19:39+00:00",
-    "source": "ProtoThema English",
-    "trade": false
-   },
-   {
-    "published": "2026-12-21T21:04:00+00:00",
-    "source": "The Maritime Executive",
-    "trade": true
-   }
-  ],
-  "score": 75,
-  "sources": [
-   "ProtoThema English",
-   "The Maritime Executive"
-  ],
-  "title": "Video: Saltwater Flooding Sparks Massive Electric Car Fire at Port of Gijon",
-  "topic": "Fire engulfs electric cars on ship",
-  "us": false
- },
  "elka-cosmos-seafarer-death": {
   "alerted": null,
   "big_sent": false,
@@ -5902,40 +5930,6 @@
   "topic": "Multiple vehicle collision",
   "us": false
  },
- "greece-organized-crime-arrests": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -39,
-  "first_seen": "2026-12-21T21:29:59+00:00",
-  "headlines": [
-   "Greece: Three suspects arrested in 'blow to organized crime'"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-21T21:29:59+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRHhvdV9RV1NraFJTTUtSa0JKRGVoNE00TlQ4YXlQZU93MXVKbEYtQ2ppaF85ZGs1QmdqVTB0ZndPb29MdE5wTGdNY1JKVTlrVlRIUkZGeU5icXVNYURfNmtwTWxJS2tzcjl2elRyaGVrSEJRZHFHaU8yWWdUemNYNnVBdVA2bkpWajhHZElxZU5ORHhYWEJBc2pTa2Jwb1Q3LUE?oc=5",
-   "published": "2026-12-21T14:28:47+00:00",
-   "title": "Greece: Three suspects arrested in 'blow to organized crime'"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRHhvdV9RV1NraFJTTUtSa0JKRGVoNE00TlQ4YXlQZU93MXVKbEYtQ2ppaF85ZGs1QmdqVTB0ZndPb29MdE5wTGdNY1JKVTlrVlRIUkZGeU5icXVNYURfNmtwTWxJS2tzcjl2elRyaGVrSEJRZHFHaU8yWWdUemNYNnVBdVA2bkpWajhHZElxZU5ORHhYWEJBc2pTa2Jwb1Q3LUE?oc=5",
-  "names": [],
-  "one_line": "Three suspects are arrested in Greece in what officials call a blow to organized crime.",
-  "recent": [
-   {
-    "published": "2026-12-21T14:28:47+00:00",
-    "source": "InfoMigrants",
-    "trade": false
-   }
-  ],
-  "score": 20,
-  "sources": [
-   "InfoMigrants"
-  ],
-  "title": "Greece: Three suspects arrested in 'blow to organized crime'",
-  "topic": "Greece organized crime arrests",
-  "us": false
- },
  "greek-company-oily-discharge-fine": {
   "alerted": null,
   "big_sent": false,
@@ -6247,19 +6241,19 @@
   "eff": 45,
   "first_seen": "2026-12-24T05:32:48+00:00",
   "headlines": [
-   "Water tanker mows down people waiting at bus stop in Telangana's Narsingi, 2 killed, 3 injured",
    "Family escapes with bruises after rolling vehicle on Riviera Maya highway",
    "M40 Closure Near Oxford: Southbound Reopens as Northbound Inquiry Goes On",
    "Single vehicle accident kills driver returning from Christmas Eve party",
    "SUV crashes into tree on Maple Hill Road, Lebanon TN",
-   "Crash with tanker truck closed Highway 46 East overnight near Cholame"
+   "Crash with tanker truck closed Highway 46 East overnight near Cholame",
+   "CT State Police Report 3 Fatal Collisions Over Christmas Holiday"
   ],
   "hot": null,
-  "last_seen": "2026-12-28T20:30:09+00:00",
+  "last_seen": "2026-12-28T21:38:16+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNk41clZCc0pMeUJmQ1hSTzMza1YtV0ZJc0ZteUE1M0tDZGRiSnVHdmt5eHdsNmlINVBqOXFKbHowclVhWENfVVNHcGxOOUlhTU5UU0l4ZVhKemlzOEtrbERtaHpTdVg2bkRrdk5LRTNWdUVLZG9RY2xOVGJ4bjVEckF1emxxTHpSRzA5LTdEQjVXRDdxRzluUkk3M1p6OHV4MjA3X0JvUkhmUnM5cEE?oc=5",
-   "published": "2026-12-28T20:03:36+00:00",
-   "title": "Crash with tanker truck closed Highway 46 East overnight near Cholame"
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeVU1Ty1nR0E4cWVLNUUzcDZlUGRodnU1enhFS0N6ZzBBOG00WlMtUl9RLTFJYXZKcDFzQnU1NldkZWRmNDVNWG9wQTMtLVRCX2c3UEdja3ljWTVWRlNrY0R6V3pYRGd3RHlFeFV4dmd3VjNMOE9hRUN1NURkQy1ZWkxxWXlCSGVJZ2Fra1lrLTA3bFFUUG1Ja3FGcDdWZEdXWUVlMDQ0d9IBuAFBVV95cUxNUlhkaXF5V2F5bXpFNGFLR0w3SW9USGd5SFRpX2ZWa2t3NWNibmN6aGh6MkRobXlxVXRHaDF6YjBwbkZqX0NvMDhLWURRdE5JV1UzRldzUkFIbGYwUDdKQUJNVDhQZXNJY3hBRF9aWU5DS1ZoaENOT1piV1BEaEhkeUJ0aWdFNWNIUUlLRm9FdXcwaXdBYlV0MEN1Z0FtdG9zSGN5VHYwSm5BOTdOdXRCRUtNT3U0NHA5?oc=5",
+   "published": "2026-12-28T21:21:50+00:00",
+   "title": "CT State Police Report 3 Fatal Collisions Over Christmas Holiday"
   },
   "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNdER0YWV4ZUJlZjVReTdVRW11a2dkV0c0RGNhaWI3dzdxYWdSU2s4bEVtUllVd0l4UFJLOEJMTXlPM1Y4Y1ZRMmVCUjlZZW51QVhjRzlEV1g3UUJWVVNLRkZBWk1Bdkl0QzJpemxyb19tbjAtaE9VU1VUd3JUU241dmhrb21BVVVjYWVETGcxbTFWNUMzNUtNUFNIbF8tVjNBejVIQVBaVkQ0STJERzFhNExLcWpvbnVWU0daY1c5NVZzZE1CWDdrNE5rX2NIMVZHa0VTNFd1MnltU1J5ZXd3eEpwTGVpQlhSaFUtNkxPamUzOW9tdC05WEV2M2c5VmVPU0xydTk5Tlk0S1lEUjc3RmFRMGFFRlRfekZZUzhBNXlXdGlfVGRjNjU2dUl0Y2hNc2J4dg?oc=5",
   "names": [
@@ -6267,11 +6261,6 @@
   ],
   "one_line": "A gas tanker truck erupted into flames following a collision on the Mathura-Gwalior highway.",
   "recent": [
-   {
-    "published": "2026-12-28T08:35:24+00:00",
-    "source": "AsiaOne.com",
-    "trade": false
-   },
    {
     "published": "2026-12-28T13:03:13+00:00",
     "source": "News Karnataka",
@@ -6296,11 +6285,15 @@
     "published": "2026-12-28T20:03:36+00:00",
     "source": "Paso Robles Daily News",
     "trade": false
+   },
+   {
+    "published": "2026-12-28T21:21:50+00:00",
+    "source": "Patch",
+    "trade": false
    }
   ],
   "score": 45,
   "sources": [
-   "The Sunday Guardian",
    "The Sun",
    "Riviera Maya News",
    "Vallarta Daily",
@@ -6339,7 +6332,8 @@
    "AsiaOne.com",
    "News Karnataka",
    "Around Prague",
-   "Paso Robles Daily News"
+   "Paso Robles Daily News",
+   "Patch"
   ],
   "title": "WATCH VIRAL VIDEO: Gas Tanker Erupts Into Massive Fire After Truck Crashes Into It on Mathura-Gwalior Highway, Two Drivers Injured as Flames Bring Traffic to a Halt!",
   "topic": "Highway accident",
@@ -6390,15 +6384,15 @@
   "eff": 30,
   "first_seen": "2026-12-22T07:46:35+00:00",
   "headlines": [
-   "Over 100 years after ‘Christmas Tree Ship’ sank in Lake Michigan, its legacy lives on",
    "Sole survivor of the 1966 Daniel J. Morrell wreck",
    "The Disaster of the Oil Tanker 'Amoco Cádiz', 40 Years Later",
    "From Star Wars To Titanic, 11 Masterpiece Movies Are Celebrating Huge Anniversaries In 2027",
    "Noel (2004) Cast Then vs Now 2026 🎄 22 Years Later… Three Stars We Still Miss 🕊️ 22 Christmases have passed since Noel touched our hearts. #CaughtOnCamera",
-   "19650802SpechtsFerryDepotFire2.jpg"
+   "19650802SpechtsFerryDepotFire2.jpg",
+   "Australia's first locally built warship, Ex-HMCS Spitfire, sank off Queensland in 1898; maritime archaeol"
   ],
   "hot": null,
-  "last_seen": "2026-12-28T20:30:09+00:00",
+  "last_seen": "2026-12-28T21:38:16+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOVGhCRXNDSUtJQVZpaU1MOFRfRmRNTlBCR2piekY2dzd1T0VSam1JSmptMG9GQnhQUDNCSFlKRFBvcXBhZnAyZF82MFIzT0owMndXZWs0YlktQzJDcDRCWTVGXzhubER2c1JWNXdkUjIzMVF6QWM3UElzYnFnRE5NSTJZYXJWQQ?oc=5",
    "published": "2026-12-28T19:34:00+00:00",
@@ -6415,11 +6409,6 @@
   ],
   "one_line": "A historical look at a photographer who secretly documented a famous American ocean liner.",
   "recent": [
-   {
-    "published": "2026-12-28T09:10:31+00:00",
-    "source": "esquiremag.ph",
-    "trade": false
-   },
    {
     "published": "2026-12-28T11:00:00+00:00",
     "source": "Mesabi Tribune",
@@ -7041,47 +7030,6 @@
   ],
   "title": "Indian Coast Guard Commissions New-Generation Fast Patrol Vessel Aparajit Built By Goa Shipyard",
   "topic": "Indian Coast Guard new vessel",
-  "us": false
- },
- "indian-ocean-drug-seizure-charges": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -14,
-  "first_seen": "2026-12-21T21:29:59+00:00",
-  "headlines": [
-   "Iranian and Pakistani nationals charged following record Indian Ocean drug seizure",
-   "Indian Navy, Mauritius Coast Guard seize 360 kg of drugs worth over Rs 500 crore in Indian Ocean"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-21T21:29:59+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZm1PX1kyZzJPNEdKYlBiZWhaM0lKdWVkZk9GY3lObnA5b2p4RHlaRFNyR0ctT3VtNW9oa0RmV0JqRFBIdDBSR0pnUGxUYzJiVENoVS1oYjMtcUYyZUxUQVJBZndHZmx3TzVvVDRaWng1SF9fYTByR3ctc2JMVXFIMlhwd3VtNHg0TWIyUy14bVBSZUdZQlh2TlVwSXZzb2wyYXphTmRaTktnSk5XdHlNdHNMWkQ5N09DWkV1eXhJUzJTUQ?oc=5",
-   "published": "2026-12-21T19:10:47+00:00",
-   "title": "Iranian and Pakistani nationals charged following record Indian Ocean drug seizure"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZm1PX1kyZzJPNEdKYlBiZWhaM0lKdWVkZk9GY3lObnA5b2p4RHlaRFNyR0ctT3VtNW9oa0RmV0JqRFBIdDBSR0pnUGxUYzJiVENoVS1oYjMtcUYyZUxUQVJBZndHZmx3TzVvVDRaWng1SF9fYTByR3ctc2JMVXFIMlhwd3VtNHg0TWIyUy14bVBSZUdZQlh2TlVwSXZzb2wyYXphTmRaTktnSk5XdHlNdHNMWkQ5N09DWkV1eXhJUzJTUQ?oc=5",
-  "names": [],
-  "one_line": "Iranian and Pakistani nationals are charged following a record Indian Ocean drug seizure.",
-  "recent": [
-   {
-    "published": "2026-12-21T19:10:47+00:00",
-    "source": "National Security News",
-    "trade": false
-   },
-   {
-    "published": "2026-12-21T12:22:30+00:00",
-    "source": "Organiser",
-    "trade": false
-   }
-  ],
-  "score": 45,
-  "sources": [
-   "National Security News",
-   "Organiser"
-  ],
-  "title": "Iranian and Pakistani nationals charged following record Indian Ocean drug seizure",
-  "topic": "Indian Ocean drug seizure arrests",
   "us": false
  },
  "indian-ocean-tanker-fire-rescue": {
@@ -8584,40 +8532,6 @@
   "topic": "Road crash victim identified",
   "us": true
  },
- "legend-of-the-seas-crowd-review": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -19,
-  "first_seen": "2026-12-21T21:29:59+00:00",
-  "headlines": [
-   "How Crowded Is Legend of the Seas? We Sailed to Find Out"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-21T21:29:59+00:00",
-  "latest": {
-   "link": "https://cruiseradio.net/how-crowded-is-legend-of-the-seas/",
-   "published": "2026-12-21T21:14:14+00:00",
-   "title": "How Crowded Is Legend of the Seas? We Sailed to Find Out"
-  },
-  "link": "https://cruiseradio.net/how-crowded-is-legend-of-the-seas/",
-  "names": [],
-  "one_line": "A cruise review examines crowd levels aboard Legend of the Seas on a voyage from Fort Lauderdale to CocoCay.",
-  "recent": [
-   {
-    "published": "2026-12-21T21:14:14+00:00",
-    "source": "Cruise Radio",
-    "trade": true
-   }
-  ],
-  "score": 40,
-  "sources": [
-   "Cruise Radio"
-  ],
-  "title": "How Crowded Is Legend of the Seas? We Sailed to Find Out",
-  "topic": "Legend of the Seas review",
-  "us": true
- },
  "limpopo-smuggling-raft-fire": {
   "alerted": null,
   "big_sent": false,
@@ -9162,19 +9076,55 @@
   "topic": "Truck crash fuel spill",
   "us": true
  },
+ "louisiana-boat-capsizing": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-28T21:38:16+00:00",
+  "brk_score": 55,
+  "first_seen": "2026-12-28T21:38:16+00:00",
+  "headlines": [
+   "Louisiana Fisherman Rescued After Boat Capsizes"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-28T21:38:16+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbnNVNXR3WDJGOXc1a3AzRk5FX0t0bWtFNm9vSGxyOWxlM3lCQUR1eGxRc3dxeEFrQlBUTFp4Y0VQcUpPamg0Yi1qeGVNYWVSS2ktX3h5Z2t3MlhEOF8tSkpCdVQ2bFRVUkJNY1I0ZEYxQWtCNkVVRWs2X1ZEVDJmQS1MOGh5V1BBSFhGLW93?oc=5",
+   "published": "2026-12-28T16:30:44+00:00",
+   "title": "Louisiana Fisherman Rescued After Boat Capsizes"
+  },
+  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbnNVNXR3WDJGOXc1a3AzRk5FX0t0bWtFNm9vSGxyOWxlM3lCQUR1eGxRc3dxeEFrQlBUTFp4Y0VQcUpPamg0Yi1qeGVNYWVSS2ktX3h5Z2t3MlhEOF8tSkpCdVQ2bFRVUkJNY1I0ZEYxQWtCNkVVRWs2X1ZEVDJmQS1MOGh5V1BBSFhGLW93?oc=5",
+  "names": [],
+  "one_line": "A fisherman was rescued in Louisiana after his boat capsized.",
+  "recent": [
+   {
+    "published": "2026-12-28T16:30:44+00:00",
+    "source": "AOL.com",
+    "trade": false
+   }
+  ],
+  "score": 55,
+  "sources": [
+   "AOL.com"
+  ],
+  "title": "Louisiana Fisherman Rescued After Boat Capsizes",
+  "topic": "Louisiana boat rescue",
+  "us": true
+ },
  "lunenburg-yacht-sinking": {
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-28T19:41:13+00:00",
+  "brk_at": "2026-12-28T21:38:16+00:00",
   "brk_score": 50,
   "first_seen": "2026-12-28T18:23:12+00:00",
   "headlines": [
    "Cleanup underway after luxury yacht partially sinks in Lunenburg",
-   "Crews working to recover 29-metre yacht submerged at Lunenburg Shipyard"
+   "Crews working to recover 29-metre yacht submerged at Lunenburg Shipyard",
+   "Breaking News: Nova Scotia's largest privately owned yacht sinks in Lunenburg on Boxing Day; Capt Boutilier Talks"
   ],
   "hot": null,
-  "last_seen": "2026-12-28T19:41:13+00:00",
+  "last_seen": "2026-12-28T21:38:16+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQmVvNkNnLVBGaTJlN2tQUjhEWlc3VmpvcG44WlFhMFk1endZMHZPaXRKV1dqZjZjZzJhXzgxQzc2MjZjb21kODhBREJWNFZMRXlUUVpYbHBNQjVkNlNYR25Dd2EzMThhZENLSnF5dk5TVHFfUmVMOFFORHNpYzNHRGxhVW1hcXJJQ1hBT2F6UVZveVAwNjBha2JjcGY?oc=5",
    "published": "2026-12-28T18:16:55+00:00",
@@ -9193,12 +9143,18 @@
     "published": "2026-12-28T17:28:57+00:00",
     "source": "CBC",
     "trade": false
+   },
+   {
+    "published": "2026-12-28T17:04:11+00:00",
+    "source": "The Macdonald Notebook",
+    "trade": false
    }
   ],
   "score": 50,
   "sources": [
    "Halifax Herald",
-   "CBC"
+   "CBC",
+   "The Macdonald Notebook"
   ],
   "title": "Cleanup underway after luxury yacht partially sinks in Lunenburg",
   "topic": "Yacht sinking",
@@ -9776,46 +9732,6 @@
   "topic": "Tractor accident death",
   "us": false
  },
- "mediterranean-migrant-boat-rescue-dec-2026": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-21T09:46:39+00:00",
-  "brk_score": 45,
-  "eff": -14,
-  "first_seen": "2026-12-20T20:12:00+00:00",
-  "headlines": [
-   "A small boat loses its engine, leaving migrants adrift for three days: a massive rescue operation is called.",
-   "SOS Mediterranee rescues 113 people across three operations",
-   "Night patrols in the waters off Ceuta: ‘We’ve rescued the same people several times in a row’"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-21T21:29:59+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQMjBzNHJrakJVdmlQeDhaNTdFVy1ndDd5ZUdPd3hXMDBsTTZYV0tVSkNiNmNXWE93enhxdjJtdnhMWkdNaGJ1NFVPOHZueGw2VWoxNzI2Smc5RmdsWFM3Tjh4enJnWjJlbm4tZWtMbVpPQlBPYzBvVmUtcFJvTWNlRDdwY1ViVHVVYllSaWlmZGpQQ0VGRHJmQUNWa2trOUNkNjVZcjlUVlYycXBJS1lwcGtzNW9uUzQ1aFBCVGN0NU11ZjhYOEZfV0JMaWI4dWoyRFVUalBvVW5CQldlS3pz0gHzAUFVX3lxTE0wVVFsa214SzJzRVV0bnQ3SFNtdW5JdWVuMy10NEJBQl8tRVN0OVFDWDhmbU5mMWRkbWN5Q2R5bzFmak5kWlBCTG1EVnpQaWI2cy0tcG5EeXpKS1ZoWGNRbDRRNzRCaV9FaE1FMWFjT1ZTMVUzZVdwVU9BM1ZKeC1JbUVDLS1tMk9PM3l6Vms3Sko5aEMyNWJURGRNM3pMd1lmWS1MM1cxUE1kRWhRc0VudTV2aF96b1p6QWFFUG8wbjhvbUNudGM5Nl9JbmhlaVZJNjZvQXJEbC14eThWV1VubkhQSmpVazRJM25fZkc0NnVEVQ?oc=5",
-   "published": "2026-12-21T15:59:56+00:00",
-   "title": "Night patrols in the waters off Ceuta: ‘We’ve rescued the same people several times in a row’"
-  },
-  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUzFqYTNkV0FqZTdFeDZ3REY0OXlQY2VGcnFFRHo0MWZMVE1XdUt0VUoyUmFFemd6ZWhLSVY3VHZmMWwwMW1EZFRkSmhVd1VrYlZCSm1UcUFTdWFCdEt4NDVKYko4SWd0ZjdCUGs5U0loZHNRaEZHam01TUlWXzVFTGtOYlpraTJubV9ySU5YaUNjNDhPcTBEUW9vYmtCOFhHSmFFcQ?oc=5",
-  "names": [],
-  "one_line": "SOS Mediterranee rescued 113 people across three operations in the Mediterranean.",
-  "recent": [
-   {
-    "published": "2026-12-21T15:59:56+00:00",
-    "source": "EL PAÍS English",
-    "trade": false
-   }
-  ],
-  "score": 45,
-  "sources": [
-   "L'Unione Sarda",
-   "InfoMigrants",
-   "EL PAÍS English"
-  ],
-  "title": "SOS Mediterranee rescues 113 people across three operations",
-  "topic": "Migrant boat rescue Mediterranean",
-  "us": false
- },
  "mexican-navy-smuggling-seizure": {
   "alerted": null,
   "big_sent": false,
@@ -10076,40 +9992,6 @@
   "topic": "Moby Prince collision testimony",
   "us": false
  },
- "morocco-airport-drug-seizure": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -44,
-  "first_seen": "2026-12-21T21:29:59+00:00",
-  "headlines": [
-   "Morocco joins 38-country airport operation that seizes 1.36 tonnes of drugs"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-21T21:29:59+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTzZlU3pydTMyT2Z4MG1tQzk3OGhwZG5zZnVGOTg0X1hMNDNocU9famdJeUZiNkswN1dVV0thWElfTzBrSFFZbl91LVlJaDkzMS11Yk9lM2dQRlNvZ1drOHdRQUVXS25SR2tKWFdCYUJXTUhVb0VreHV2LWZPU3l4QjM5eFdJTF9ydXE4clc4TklTRVNSLUlJTEZDN2V2QThJZy04ZTdvS2RpNzZINlgtUw?oc=5",
-   "published": "2026-12-21T14:34:05+00:00",
-   "title": "Morocco joins 38-country airport operation that seizes 1.36 tonnes of drugs"
-  },
-  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTzZlU3pydTMyT2Z4MG1tQzk3OGhwZG5zZnVGOTg0X1hMNDNocU9famdJeUZiNkswN1dVV0thWElfTzBrSFFZbl91LVlJaDkzMS11Yk9lM2dQRlNvZ1drOHdRQUVXS25SR2tKWFdCYUJXTUhVb0VreHV2LWZPU3l4QjM5eFdJTF9ydXE4clc4TklTRVNSLUlJTEZDN2V2QThJZy04ZTdvS2RpNzZINlgtUw?oc=5",
-  "names": [],
-  "one_line": "Morocco joins a 38-country airport operation that seizes 1.36 tonnes of drugs.",
-  "recent": [
-   {
-    "published": "2026-12-21T14:34:05+00:00",
-    "source": "HESPRESS English - Morocco News",
-    "trade": false
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "HESPRESS English - Morocco News"
-  ],
-  "title": "Morocco joins 38-country airport operation that seizes 1.36 tonnes of drugs",
-  "topic": "Morocco airport drug seizure",
-  "us": false
- },
  "mq-25a-flight-test": {
   "alerted": null,
   "big_sent": false,
@@ -10270,6 +10152,82 @@
   "topic": "MSC World Europa arrival",
   "us": false
  },
+ "murray-river-boat-capsizing": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-28T21:38:16+00:00",
+  "brk_score": 60,
+  "first_seen": "2026-12-28T21:38:16+00:00",
+  "headlines": [
+   "Fears for well-known AFL player after boating tragedy",
+   "Fears for AFL star after boat capsizes",
+   "AFL star believed to be missing after boat accident on Murray River",
+   "Search resumes for missing man after boat capsize",
+   "Man missing after Murray River boat capsize",
+   "Search for missing man after Murray River boat accident as reports link him to Australian AFL"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-28T21:38:16+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNmNlTjN6eGJWT0dyWGFDMlN2azd1MUx0NnluMTNGQ2V5MndpNTJuVXA4U0U1LTV1M24zUGlndE0zY05pQWxrNnRDazVuSklrOE5aMXdGdVFmSS1WaUtkd1ZnTDQ5NkhHY0ZjeDBrVEgwOHhSaDFPTnRnd0dnWVJsakFGbWtqOHkxb2NWV1NieGZfVkJfVzNNQjFESVhuUQ?oc=5",
+   "published": "2026-12-28T21:02:06+00:00",
+   "title": "Search resumes for missing man after boat capsize"
+  },
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMmt6dkxXSWRrdGNQUGdmMGRVS3NJUEw4SDlpTkIxUUFVQkNSeWYyd3c1YjNlcDBKLVdhcjNTMWNqa09idlpVTGV4T05KUVE5NVBpUW5lWUJSaDl3SXNhbHRKWHJvUlRKa1l1cDcxc0FRQ0g3RHZ0YXJUUC1wMEQ4eFFuM3VxaldsVTBxWHBkSE81T3hMLUgtSUR6djloYURjc1BoUndSTUFxLU40UjRR?oc=5",
+  "names": [],
+  "one_line": "A boat capsized on the Murray River with an AFL player reported missing.",
+  "recent": [
+   {
+    "published": "2026-12-28T14:52:10+00:00",
+    "source": "Around Prague",
+    "trade": false
+   },
+   {
+    "published": "2026-12-28T19:30:58+00:00",
+    "source": "The New Daily",
+    "trade": false
+   },
+   {
+    "published": "2026-12-28T20:09:25+00:00",
+    "source": "The Australian",
+    "trade": false
+   },
+   {
+    "published": "2026-12-28T12:45:00+00:00",
+    "source": "National Indigenous Times",
+    "trade": false
+   },
+   {
+    "published": "2026-12-28T21:02:06+00:00",
+    "source": "The Canberra Times",
+    "trade": false
+   },
+   {
+    "published": "2026-12-28T16:04:02+00:00",
+    "source": "https://aapnews.aap.com.au/",
+    "trade": false
+   },
+   {
+    "published": "2026-12-28T12:42:31+00:00",
+    "source": "KarloBag.eu",
+    "trade": false
+   }
+  ],
+  "score": 60,
+  "sources": [
+   "Around Prague",
+   "The New Daily",
+   "The Australian",
+   "National Indigenous Times",
+   "The Canberra Times",
+   "https://aapnews.aap.com.au/",
+   "KarloBag.eu"
+  ],
+  "title": "Murray River Boat Capsize: What We Know as AFL Player Is Reported Missing",
+  "topic": "Murray River boat capsize",
+  "us": false
+ },
  "mv-barima-sinking": {
   "alerted": null,
   "big_sent": false,
@@ -10278,14 +10236,15 @@
   "first_seen": "2026-12-26T11:41:47+00:00",
   "headlines": [
    "Guyana’s MV Barima sank in July. A family is still waiting to bury a son.",
-   "Salvaging of MV Barima faces serious “mud” challenges, vehicle retrieved"
+   "Salvaging of MV Barima faces serious “mud” challenges, vehicle retrieved",
+   "Edghill denies instructing loading of T&HD ferries; has no update on salvaging MV Barima"
   ],
   "hot": null,
-  "last_seen": "2026-12-26T15:36:09+00:00",
+  "last_seen": "2026-12-28T21:38:16+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdTFQeWtHTGtuY0xpMmtPZXFfS005MGplZkhuUW1Pd29JQTdnYkwxSGNRVElXb19nOHNyNllmM3ExT1lleTN2ZDRnOVBtRUZEamRDdkRKVXNMUG0xWm90YThSSEVBZjVpNERDOHUxT2xvZU9RWUQ4TE42eF82c29jdjJKLVM0T1lpN2U0Tm9kRDJWbHo3WFhlRnlyUXNYZ2RFZjAzSDZwbTRab1k?oc=5",
-   "published": "2026-12-26T15:29:12+00:00",
-   "title": "Salvaging of MV Barima faces serious “mud” challenges, vehicle retrieved"
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNaGhHZkI1WnpwMWxtQ3M0anctM09aNU1rR1BOcUE4bWdyVEh0b3RMeFB1ZFZyLXh1RS1FVWp1em1RMHhwbl8ySjVxRklFcENGU0lRVk56YUxsUVpJWTFBU2xuWFBXSEFnajZPLWtlSXozWmluMTc3eUlOdURKOUU2MWNCdVNvY0RfT0RuYWRmS1ZmZHdUbkpuRGM4Nm53Zk04NEFaMmotaEVZM3Fzemd6eVdSV0Q?oc=5",
+   "published": "2026-12-28T18:56:22+00:00",
+   "title": "Edghill denies instructing loading of T&HD ferries; has no update on salvaging MV Barima"
   },
   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdTFQeWtHTGtuY0xpMmtPZXFfS005MGplZkhuUW1Pd29JQTdnYkwxSGNRVElXb19nOHNyNllmM3ExT1lleTN2ZDRnOVBtRUZEamRDdkRKVXNMUG0xWm90YThSSEVBZjVpNERDOHUxT2xvZU9RWUQ4TE42eF82c29jdjJKLVM0T1lpN2U0Tm9kRDJWbHo3WFhlRnlyUXNYZ2RFZjAzSDZwbTRab1k?oc=5",
   "names": [
@@ -10294,12 +10253,7 @@
   "one_line": "Salvage operations for the sunken MV Barima are facing significant difficulties due to mud.",
   "recent": [
    {
-    "published": "2026-12-26T11:37:27+00:00",
-    "source": "Antigua News",
-    "trade": false
-   },
-   {
-    "published": "2026-12-26T15:29:12+00:00",
+    "published": "2026-12-28T18:56:22+00:00",
     "source": "Demerara Waves Online News- Guyana",
     "trade": false
    }
@@ -11196,40 +11150,6 @@
   "title": "Beyond the Sea: -14% Fuel Use for a Chemical Tanker With a 1/4-Scale Kite",
   "topic": "Warhammer game news",
   "us": true
- },
- "north-east-port-harbour-feature": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -34,
-  "first_seen": "2026-12-21T21:29:59+00:00",
-  "headlines": [
-   "Inside the North East's 'friendliest port' with a colourful harbour and seafood gems"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-21T21:29:59+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTGFheDN1eWZsSlR3bTE3RVA1aHJkZnJJZkhlSXhaaExuUGlUWUdKOWxiMlk3UEcwZVdsQ0FYVGpUaGlLeEtFd3BCdi1HajR6dHVqSzJiOVluMmNudzRGa3pzWk5QbWZIMnJLZ01nUXFVdnBJUndnRUlKSGNQNHVWV1lsOWVxSTR6ZWxGWUFOMjktT1lITS1rX2JYOA?oc=5",
-   "published": "2026-12-21T16:00:00+00:00",
-   "title": "Inside the North East's 'friendliest port' with a colourful harbour and seafood gems"
-  },
-  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTGFheDN1eWZsSlR3bTE3RVA1aHJkZnJJZkhlSXhaaExuUGlUWUdKOWxiMlk3UEcwZVdsQ0FYVGpUaGlLeEtFd3BCdi1HajR6dHVqSzJiOVluMmNudzRGa3pzWk5QbWZIMnJLZ01nUXFVdnBJUndnRUlKSGNQNHVWV1lsOWVxSTR6ZWxGWUFOMjktT1lITS1rX2JYOA?oc=5",
-  "names": [],
-  "one_line": "A feature highlights the colorful harbour and seafood gems at a North East port.",
-  "recent": [
-   {
-    "published": "2026-12-21T16:00:00+00:00",
-    "source": "The Northern Echo",
-    "trade": false
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "The Northern Echo"
-  ],
-  "title": "Inside the North East's 'friendliest port' with a colourful harbour and seafood gems",
-  "topic": "North East port harbor feature",
-  "us": false
  },
  "northlink-christmas-disruption": {
   "alerted": null,
@@ -13775,19 +13695,19 @@
   "eff": 40,
   "first_seen": "2026-12-23T02:01:38+00:00",
   "headlines": [
-   "Semi-submersible Vessel \"Xiang Qing Kou\" Embarks on Maiden Voyage to Transport Floating Power Plant",
-   "Polish builder lays keel of dual-fuel Ro-Pax ferry",
    "Chinese builder completes sea trials of Greek owner's new 64,000DWT bulk carrier",
    "Chinese yard launches 2,340TEU and 3,600TEU containerships on same day",
    "South Korea Launches Four More Patrol Boats With Upgraded Anti-Jamming Gear",
-   "RSSC-Regent Seven Seas Cruises takes delivery of Seven Seas Prestige"
+   "RSSC-Regent Seven Seas Cruises takes delivery of Seven Seas Prestige",
+   "Maehata launches Amane, NYK's restaurant cruise ship bound for Tokyo Bay",
+   "Foiling superyachts, 40-knot cruisers and an Oyster cat: The top boat launch stories of 2026"
   ],
   "hot": null,
-  "last_seen": "2026-12-28T16:35:40+00:00",
+  "last_seen": "2026-12-28T21:38:16+00:00",
   "latest": {
-   "link": "https://www.cruisemapper.com/news/17111-regent-seven-seas-cruises-takes-delivery-seven-seas-prestige",
-   "published": "2026-12-28T16:35:40+00:00",
-   "title": "RSSC-Regent Seven Seas Cruises takes delivery of Seven Seas Prestige"
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPeFo3Q1F4VUtha0tWbWlWWkpPTU1qa3VYLTVVVndYNThMT2NwY1NQcUdkU2tlandoUExUcDkyNEV1RjRoRnBsWWZiTUUwZVk2OEZySFRjWHpHR0h4bGs5X29aSW1yNTlPREJhVkhvSW1pRHhVaW9NUU52eGpoa2hhMzJ1dHg2aXpCTWd6aS1TNE13ZjRLTDdfMktWaTN6VzVpU0NvbTVYTVRValVwbjB3aVNySVRCa1ZsWURmVkYzMlRudHpnem16X3VwWTBZQTA?oc=5",
+   "published": "2026-12-28T18:10:08+00:00",
+   "title": "Maehata launches Amane, NYK's restaurant cruise ship bound for Tokyo Bay"
   },
   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQT2NaMlZyTzcxa1FOdE5lU3pLR3VlRDBDN0Z4OTZkUDF6dmo1T1hSTXpyNWVVS2x4djQxYTQ3aDNZY19CeGhpRTJRWDNHQ3NZVUxRZnBKb3pZTVJnMVV6dUxYSmNCZXdvS0dDcFN1b1h2Y0JFdDZjM2U2ZDJWVFJmMWk3clFiVlZKeDkyVTVhU0YxY09lM1lPRg?oc=5",
   "names": [
@@ -13801,29 +13721,14 @@
   "one_line": "The USS Arkansas has been officially delivered to the U.S. Navy to join the submarine fleet.",
   "recent": [
    {
-    "published": "2026-12-28T05:32:24+00:00",
-    "source": "Baird Maritime",
-    "trade": true
-   },
-   {
-    "published": "2026-12-28T06:28:06+00:00",
-    "source": "Baird Maritime",
-    "trade": true
-   },
-   {
-    "published": "2026-12-28T08:06:07+00:00",
-    "source": "Baird Maritime",
-    "trade": true
-   },
-   {
-    "published": "2026-12-28T09:21:14+00:00",
-    "source": "The Defense Post",
-    "trade": false
-   },
-   {
     "published": "2026-12-28T16:35:40+00:00",
     "source": "CruiseMapper cruise news",
     "trade": true
+   },
+   {
+    "published": "2026-12-28T18:10:08+00:00",
+    "source": "Data Portuaria",
+    "trade": false
    }
   ],
   "score": 40,
@@ -13837,7 +13742,9 @@
    "PSU Connect",
    "www.imarinenews.com",
    "The Defense Post",
-   "CruiseMapper cruise news"
+   "CruiseMapper cruise news",
+   "Data Portuaria",
+   "Yachting World"
   ],
   "title": "USS Arkansas officially delivered to U.S. Navy, ready to join submarine fleet",
   "topic": "Chemical tanker launch",
@@ -15139,47 +15046,6 @@
   ],
   "title": "Extreme Flood Rescue! Helicopter Saves a Stranded Person🚠🚡🚁 😱😱😱😱😱🥱🥱🥱🥱😭💟💟💟 #USA #USATikTok #USARescue #AmericanRescue #FloodRescue #HelicopterRescue #ExtremeFlood #RescueMission #FloodEmergency #EmergencyRescue #Rescu",
   "topic": "Tallahassee flood rescue",
-  "us": true
- },
- "tampa-sunken-oldsmobile-investigation": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -14,
-  "first_seen": "2026-12-21T20:21:12+00:00",
-  "headlines": [
-   "Who Owned The Sunken 1979 Oldsmobile? Bumper Stickers Lead Tampa Police To North Carolina",
-   "Police seek tips about sunken car found near Howard Frankland Bridge"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-21T21:29:59+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUEt3ZXRmU0JVZXo0RHU1QXduci0zME1RRFBPTDdNaUM3amk2WTFvbHFZMHJmaXFqbUFDd1V5c2JoajBnbzhrYXpocTE1OEZhZWFOaDBLbXJYM3otR1NoYlR4MXpxNmRVX2haQXgyb2p2RDMxZ1BwRU8wMmJJX0p5bWN0RjFnU0M3U1R0TUhBcXlRN2dueHV0UlVwcFM5SGRIbHBnTFR4RlM?oc=5",
-   "published": "2026-12-21T21:04:50+00:00",
-   "title": "Police seek tips about sunken car found near Howard Frankland Bridge"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUEt3ZXRmU0JVZXo0RHU1QXduci0zME1RRFBPTDdNaUM3amk2WTFvbHFZMHJmaXFqbUFDd1V5c2JoajBnbzhrYXpocTE1OEZhZWFOaDBLbXJYM3otR1NoYlR4MXpxNmRVX2haQXgyb2p2RDMxZ1BwRU8wMmJJX0p5bWN0RjFnU0M3U1R0TUhBcXlRN2dueHV0UlVwcFM5SGRIbHBnTFR4RlM?oc=5",
-  "names": [],
-  "one_line": "Police are seeking tips regarding a sunken car found near the Howard Frankland Bridge in Tampa.",
-  "recent": [
-   {
-    "published": "2026-12-21T20:01:27+00:00",
-    "source": "Tampa Free Press",
-    "trade": false
-   },
-   {
-    "published": "2026-12-21T21:04:50+00:00",
-    "source": "Tampa Bay Times",
-    "trade": false
-   }
-  ],
-  "score": 45,
-  "sources": [
-   "Tampa Free Press",
-   "Tampa Bay Times"
-  ],
-  "title": "Police seek tips about sunken car found near Howard Frankland Bridge",
-  "topic": "Sunken Oldsmobile investigation Tampa",
   "us": true
  },
  "tasmania-boating-tragedy": {
@@ -16963,40 +16829,6 @@
   "title": "Man Found Asleep On Waldorf Holiday Inn Express Lobby Floor Accused Of Cursing At Officers, Returning After Being Told To Leave",
   "topic": "Hotel lobby disturbance",
   "us": true
- },
- "walmer-rnli-volunteers-itv": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -44,
-  "first_seen": "2026-12-21T21:29:59+00:00",
-  "headlines": [
-   "Walmer RNLI volunteers feature on popular ITV show"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-21T21:29:59+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcmRqN25JQ2M4X2trbjhkRXNXaVUtXzJJOGFBNGRwZ2VySXpWbnlEdHRUbFZMZjFDVWg4MTYzZHA4ZEdOdGVhR0dES001RjBYcHlFZkFXZWVGVGtfNUlnblB3THFJMWYxUnNsOGJ5OWtTb21aY243YXVNcDFTYmZ2YTJpd0xmV0NDY2g0elBYRmMxNUs2eXBoaHRJUm9GWUxB?oc=5",
-   "published": "2026-12-21T20:40:28+00:00",
-   "title": "Walmer RNLI volunteers feature on popular ITV show"
-  },
-  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcmRqN25JQ2M4X2trbjhkRXNXaVUtXzJJOGFBNGRwZ2VySXpWbnlEdHRUbFZMZjFDVWg4MTYzZHA4ZEdOdGVhR0dES001RjBYcHlFZkFXZWVGVGtfNUlnblB3THFJMWYxUnNsOGJ5OWtTb21aY243YXVNcDFTYmZ2YTJpd0xmV0NDY2g0elBYRmMxNUs2eXBoaHRJUm9GWUxB?oc=5",
-  "names": [],
-  "one_line": "Walmer RNLI volunteers are featured on a popular ITV television show.",
-  "recent": [
-   {
-    "published": "2026-12-21T20:40:28+00:00",
-    "source": "RNLI",
-    "trade": false
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "RNLI"
-  ],
-  "title": "Walmer RNLI volunteers feature on popular ITV show",
-  "topic": "RNLI volunteers TV feature",
-  "us": false
  },
  "warehouse-collapse-laredo": {
   "alerted": null,

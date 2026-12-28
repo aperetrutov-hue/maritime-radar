@@ -1,5 +1,5 @@
 {
- "ai_calls": 265,
+ "ai_calls": 266,
  "alerts": [],
  "blocked": [
   {
@@ -716,6 +716,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Trump Administration Cites U.S. LNG Export Security in Justifying Cuba Strikes"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Russian Shadow Fleet Tankers Loiter Near Undersea Cable Off the Faroe Islands"
   }
  ],
  "items": [
@@ -2692,6 +2697,125 @@
    "story": "local-fire-accident",
    "title": "Fire Damages Oceania Cruise Ship Under Construction in Italy",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "highway-accident",
+   "title": "CT State Police Report 3 Fatal Collisions Over Christmas Holiday",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "coastal-storm-hampton-roads",
+   "title": "Another coastal storm hits Hampton Roads",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "airline-concert-footage",
+   "title": "KT Tunstall shares footage of surprise concert aboard Southwest Airlines flight",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "ship-launches-2026",
+   "title": "Maehata launches Amane, NYK's restaurant cruise ship bound for Tokyo Bay",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "cruise-passenger-billing-glitch",
+   "title": "Norwegian Cruise Line Guest Shocked By $2 Million Cruise Bill",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "mv-barima-sinking",
+   "title": "Edghill denies instructing loading of T&HD ferries; has no update on salvaging MV Barima",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 60,
+   "story": "murray-river-boat-capsizing",
+   "title": "Murray River Boat Capsize: What We Know as AFL Player Is Reported Missing",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "ship-launches-2026",
+   "title": "Foiling superyachts, 40-knot cruisers and an Oyster cat: The top boat launch stories of 2026",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "louisiana-boat-capsizing",
+   "title": "Louisiana Fisherman Rescued After Boat Capsizes",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 60,
+   "story": "murray-river-boat-capsizing",
+   "title": "Fears for well-known AFL player after boating tragedy",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 60,
+   "story": "murray-river-boat-capsizing",
+   "title": "Fears for AFL star after boat capsizes",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 60,
+   "story": "murray-river-boat-capsizing",
+   "title": "AFL star believed to be missing after boat accident on Murray River",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 50,
+   "story": "lunenburg-yacht-sinking",
+   "title": "Breaking News: Nova Scotia's largest privately owned yacht sinks in Lunenburg on Boxing Day; Capt Boutilier Talks",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "history-trivia-list",
+   "title": "Australia's first locally built warship, Ex-HMCS Spitfire, sank off Queensland in 1898; maritime archaeol",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 60,
+   "story": "murray-river-boat-capsizing",
+   "title": "Search resumes for missing man after boat capsize",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 60,
+   "story": "murray-river-boat-capsizing",
+   "title": "Man missing after Murray River boat capsize",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 60,
+   "story": "murray-river-boat-capsizing",
+   "title": "Search for missing man after Murray River boat accident as reports link him to Australian AFL",
+   "us": false
   }
  ],
  "learned": [
