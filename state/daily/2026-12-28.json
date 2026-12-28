@@ -1,5 +1,5 @@
 {
- "ai_calls": 18,
+ "ai_calls": 19,
  "alerts": [],
  "blocked": [
   {
@@ -116,6 +116,11 @@
    "conf": 100,
    "reason": "Military posturing and potential strike planning against Cuba.",
    "title": "CNN: US demonstrates military power, Trump is considering the possibility of an attack on Cuba"
+  },
+  {
+   "conf": 85,
+   "reason": "Involves US-sanctioned fuel movement and military-linked logistics.",
+   "title": "Cuba-bound diesel seized as US tanker planes move to Florida"
   }
  ],
  "items": [
@@ -278,6 +283,27 @@
    "score": 0,
    "story": "none",
    "title": "Coimbatore techie's murder: Accused confesses, cites misunderstanding in relationship, say police",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "drug-seizure-vessel",
+   "title": "NACOC tracks suspected mid-sea cocaine transfer involving tugboat off West Africa",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 60,
+   "story": "lampedusa-migrant-shipwreck-dec-2026",
+   "title": "Three dead as migrant boat sinks off Crete: Greek coast guard",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "pune-tanker-collision",
+   "title": "Tanker explodes on South Africa's N2 highway, forcing major road closure near Durban",
    "us": false
   }
  ],
