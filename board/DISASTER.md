@@ -1,11 +1,11 @@
-# News board — Mon 28 Dec 22:30 Vilnius
+# News board — Mon 28 Dec 22:59 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## DISASTER
-- **84** 🇺🇸 🎥 📨 sent **American Dream mall evacuation** — Thousands were evacuated from the American Dream mall in New Jersey following an active police situation.
+- **88** 🇺🇸 🎥 📨 sent **American Dream mall evacuation** — Thousands were evacuated from the American Dream mall in New Jersey following an active police situation.
   - Angle: Thousands Evacuated from American Dream Mall Amid Police Response · Show: mall evacuation · Next: official police statement
-  - 0 outlets · first report 41 h ago · YT best: FOX 5 New York 274K in 5.7h · [news](https://youtu.be/nngAfEwL_0o)
+  - 0 outlets · first report 42 h ago · YT best: FOX 5 New York 274K in 5.7h · [news](https://youtu.be/nngAfEwL_0o)
 - **74** 🇺🇸 🎥 **Pacifica king tide flooding** — King tides are causing significant coastal flooding and threatening a seawall in Pacifica, California.
   - Angle: King Tides Pound Pacifica: Seawall Crumbling Under Pressure · Show: king tide flooding
   - 0 outlets · first report 44 h ago · YT best: KTVU 220K in 18.1h · [news](https://youtu.be/FFD6yqZkI0E)
@@ -18,15 +18,9 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **70** 🎥 📨 sent **Indonesia landslide** — Nineteen people are dead and two are missing after a landslide, captured on CCTV, struck West Sumatra, Indonesia, on Christmas Day.
   - Angle: Terrifying CCTV captures moment hillside collapses in Indonesia · Show: CCTV of landslide · Next: death toll update
   - 7 outlets · first report 26 h ago · YT best: BBC News Telugu 76K in 4.8h · [news](https://news.google.com/rss/articles/CBMilwNBVV95cUxOcUN1bFR0cE11bDJHUnBST2t3ZFBZeXM0Mlk2TURmelRYaW1lOVhPLXFNTUQ2Z2UxWGlWbm93dU9rdnFKTjk1RnRrSUl2U3FvOXhiVTdiVnBSa1NlMURlOThDbTVTS19TS1F6Q25JWXpxWDhDMDFMQ2loWTcyX2t1ZkFuY2I1b1ptUXh1c2tUM2dvYk5ZTS0yb1FQWXVHTTZ6MnJDdnBtQTliU2ZXY01lZ3pfZmtaU2dqbzFmQk5pdHVIMWxBZzkzSUItUHc3SlBKUUxyTEE0QUdkdzdIZkpRR3lxelpOVDBlNV9SNEVFSDJELWQyNkx5Ymo1RTQxWThvMVRlaTM4T0FCOEt4dlJJODN4dlFQMHp0RTRIbzFQQ01aOVhpektxT3JIQ2ZNMU8xX2dSd21QRE52VWJOcllSR0F3R2hhWDlHR3ZwelBpajRQUjFCQk9KbW9VdzRoMUxKUjRJSWluOGRyd0Y4ME5zSmFVV2dDamU3bEVqRHA1LUZrY0RYTm1zMmdJWGNPcjZRMEtuVlBIbw?oc=5)
-- **70** 🎥 📨 sent **Leverkusen apartment building collapse** — An apartment building collapse in Leverkusen, Germany, has left at least two dead and several missing.
-  - Angle: Deadly Building Collapse in Germany: 2 Confirmed Dead · Show: rubble and rescue · Next: recovery of missing persons
-  - 72 outlets · first report 15 h ago · [news](https://news.google.com/rss/articles/CBMioAFBVV95cUxQVnlxTm5qNXMxRGdac01pYVFUbFZvU0NNVWRNeHAyUC1sUFlDVGFmcVNQajFST2lzNThBX3hfa0UtWDZ2ZjY5TWZ6Qkd3cEpMNndFR012SjJoelNJQkxpOEtnRkpkS18tdTdkS2cybTNrdmNCLVNmSG5Ua0JHdjNHb2tEbzdCc2l3Qzl4emhDYk9yQVY2bGk4WXBqYzhldzh1?oc=5)
 - **66** 🎥 **Indonesia Christmas Day landslide** — Surveillance cameras capture a terrifying hillside landslide crashing down in Mandeh, West Sumatra, Indonesia on Christmas Day.
   - Angle: CCTV Captures Terrifying Christmas Day Landslide Collapsing Hillside in Indonesia · Show: CCTV landslide footage
   - 7 outlets · first report 36 h ago · YT best: South China Morning Post 142K in 31.6h · [news](https://news.google.com/rss/articles/CBMijgFBVV95cUxOcEsxdjBFLXRFRU5oZU1XZXdjWjNrSGhxTm4tY0NGZWx0eVB3UE1hbU5CZXVwMGlCUF9qU1lBSUduUG1yMmlVWHZjZnZqclR6VWFEWnc0VVRWazJmY3NuQzJjN2k5XzcwZElIWXNIMk5TeVoxM3RxNUQ1bXZiTlRlMUJuQ2xISzRmUTl6M013?oc=5)
-- **64** 🎥 **Istanbul building collapse** — An 11-storey building collapsed onto a busy highway in Istanbul, with survivors reported.
-  - Angle: Shocking Video: 11-Storey Building Collapses onto Istanbul Highway · Show: collapse footage · Next: casualty report
-  - 9 outlets · first report 47 h ago · [news](https://news.google.com/rss/articles/CBMingFBVV95cUxPVEpka0J1RFNRRDJ2Y0p3cHMxSXlKM2UxU1N3a3hkWnRnbGdrODYwczRWbEc0Rl8zR3NUb3lNQ0NzYnlOcGtDWEJCZ2N0LWdOVGpXa0pXQzN6UmUwWHh5cTJrX2J2V245SnZHUWYtWkwySWx4OVRjWC1aX1J0dUF2VzBvYzJrWHZGZENDRUROUENKSGlLdENaNXEyc3JwZw?oc=5)
 - **62** 🎥 **Cameroon concert stampede** — At least 21 people were killed in a crowd crush at a French rapper's concert in Cameroon.
   - Angle: 21 dead in stampede at French rapper's concert in Cameroon · Show: crowd crush aftermath · Next: Official investigation report
   - 58 outlets · first report 42 h ago · YT best: LeHuffPost 24K in 7.3h · [news](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNc0RTSm9aTzFuOS1wTUNJVzBzVzZudjgtMElGVW9CWDdMZzhLZDdKUkZ6VUNfdkJKajgyeW05Q2hOZFU5YVVZanA3WUs3c25RY0YwZ2Z0cnY4dkhkRlh6WGVPMVV6UUZIWGdGVE5yaE01NTBMYlFGZElRWEtLWUVJa1hHcGlIeFVDWS1n?oc=5)

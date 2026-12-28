@@ -1,4 +1,4 @@
-# News board — Mon 28 Dec 22:30 Vilnius
+# News board — Mon 28 Dec 22:59 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -26,10 +26,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 30 outlets · first report 38 h ago · [news](https://news.google.com/rss/articles/CBMijAFBVV95cUxOSHg0UnVpZndIelJZd3plNlRfbGxUbzMxUFU0TWhuU3oxTXNJYW9ab3BRWVQwRXJieDlsM01VMG1PbFJfalExVzY3LTRXbkg2RW55VzZQOFY1Rkdta3J0Tmc3ZEp1S0E3QTU0eFlrbERJemJtam81RXRPR0dmbEZEY0FXcXdwY3Y1QlVpNQ?oc=5)
 - **43** 🇺🇸 **Coinbase cyberattack** — Coinbase confirmed hackers exploited a platform bug to steal corporate funds.
   - Angle: Coinbase hit by cyberattack, corporate cash stolen · Show: -
-  - 4 outlets · first report 46 h ago · [news](https://news.google.com/rss/articles/CBMirwFBVV95cUxQRHZSS2VKQzBtQndRc2ZnR3QzWnFyQ0lHNFAxV3gzcW9hZlF1LXJCMEx6UEgzSTJhYWJXLWZBSXR5YklhMnYtUEpEM00tWWZKdjRaakg1SkFIQ0xsOFQ4RTU5UnZuTDUwWUhkSnVBTl9ZMzhBTGdpWU9yUVA4UF9iNlU1NzNWdkVHVlhjRUd4ejkydUtBSlIxUHJqd0w3bzVmX2pjRXlFZG1HbDNDTTFr?oc=5)
+  - 4 outlets · first report 47 h ago · [news](https://news.google.com/rss/articles/CBMirwFBVV95cUxQRHZSS2VKQzBtQndRc2ZnR3QzWnFyQ0lHNFAxV3gzcW9hZlF1LXJCMEx6UEgzSTJhYWJXLWZBSXR5YklhMnYtUEpEM00tWWZKdjRaakg1SkFIQ0xsOFQ4RTU5UnZuTDUwWUhkSnVBTl9ZMzhBTGdpWU9yUVA4UF9iNlU1NzNWdkVHVlhjRUd4ejkydUtBSlIxUHJqd0w3bzVmX2pjRXlFZG1HbDNDTTFr?oc=5)
 - **43** **Maybank Singapore cyberattack** — Hackers stole S$227,000 from 138 Maybank Singapore accounts in a recent cyberattack.
   - Angle: Maybank Singapore hit by cyberattack, S$227k stolen · Show: bank logo · Next: repayment confirmation
   - 7 outlets · first report 20 h ago · [news](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNQ0s0Y0NQYnJ6d1doN3FVRG9mWDE3dFZTNWUtQm0waVhwek1Qb2lpVzVoQjJ2MlhHcUd3Y2xXV3VlTV9mT0k0VmFhZEliOFVUSXJjTUhvU3NycnhRUU5DaHdUaHJaWFFqemNRcTBBRmIzb1k0MHoyWThldjFld2NGUnlLYlRWM3IyZElZOUljaV9zNnlrNzhxem8wU05ubGdwUHhlb1hLcWJ4c1ZEOFlaNW5ZS1pUSDBLbzlMN052cEY2QTJNY3Q5ZHBYYVZlY1JBTUHSAdcBQVVfeXFMTTVZZ1gtQjNtd3pUd1VzVmcwSDItNEx2NEtXZDgzUlN1Q2g1MDVycnRWa3RkQVdIMUhKYTd1UlBUbzNxNTVXd2lpMEctRUFCY1NING1xN3ZRakJmdk1tdXlTanhjTXAzdnIwUkY1cVJmb21rQmhJNHh2WkZESFV0eUo4TjBwbG1IdHZaVlNlYzl2LXJTWlBTZFBsYWc5WjVyU0JYdjl5QmtvWDUxSHh5OUpFd29XNEw0bzBOWHRIU05HU29HdkF5TjhnT0ZpY29FbU1mM0hnN3c?oc=5)
-- **43** **Vodafone data breach** — Vodafone UK has confirmed a cyber attack that resulted in a breach of customer data.
-  - Angle: Vodafone UK Hit by Major Cyber Attack · Show: none
-  - 4 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMirAFBVV95cUxQdVR3UEpPTDBqYmpsWm5wMmVEVGNPbkNUY3ZkM2VoU2NPSlhRbEtCS1o1ekJTRGdKTWtENG9YZjZoMXZXMVZ0UFRTZ1FuSDk4YUZQSGlDTGdyU2xJTHU2Y1MwOFdVaWhWVVp2ME54UnhBTFE5RFQyNTRwUjdOQnZWMzVWbUlCTEM0N2lyYmRyXzBuMmEwY0daRHhrTzlnamszVEJOQy1VaFBrZGEx?oc=5)

@@ -1,5 +1,5 @@
 {
- "ai_calls": 249,
+ "ai_calls": 258,
  "alerts": [],
  "blocked": [
   {
@@ -711,6 +711,11 @@
    "conf": 90,
    "reason": "US-Cuba military conflict",
    "title": "Florida Keys residents feel U.S.-Cuba tensions"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Trump Administration Cites U.S. LNG Export Security in Justifying Cuba Strikes"
   }
  ],
  "items": [
