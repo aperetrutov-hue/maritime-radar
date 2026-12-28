@@ -1,5 +1,5 @@
 {
- "ai_calls": 133,
+ "ai_calls": 138,
  "alerts": [],
  "blocked": [
   {
@@ -336,6 +336,11 @@
    "conf": 100,
    "reason": "Connected to EU sanctions and the war in Ukraine.",
    "title": "Russian LNG Tankers Race to Beat EU Ban as Yamal Fleet Faces Insurance Disruption"
+  },
+  {
+   "conf": 90,
+   "reason": "Mentions US military strikes and drone technology in conflict zones.",
+   "title": "New in SpyWeek: US Strikes Cuba, CIA SpecOps Departures, Ratcliffe-Pulte Spat, Nvidia Chips in Iran Drones, China’s Chip Spies"
   }
  ],
  "items": [
@@ -1388,6 +1393,27 @@
    "story": "philippines-boat-rescue-dec-2026",
    "title": "Philippine Palawan Tourist Boat Sinks, All 22 People Rescued",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "local-medical-emergency",
+   "title": "Lift assist called near Grants Ferry Rd, Brandon MS",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "coast-guard-missing-person-search",
+   "title": "Daytona Beach police needs your help to look for a missing 73-year-old woman",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "titanic-historical-reference",
+   "title": "James Cameron admits that Leonardo DiCaprio was close to turning down ‘Titanic’: “He didn’t want to do it because he thought it wasn’t challenging enough”",
+   "us": true
   }
  ],
  "morning_sent": true,
