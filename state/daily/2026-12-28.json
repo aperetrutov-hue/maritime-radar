@@ -1,5 +1,5 @@
 {
- "ai_calls": 75,
+ "ai_calls": 76,
  "alerts": [],
  "blocked": [
   {
@@ -171,6 +171,26 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "US facilitated 105 vessel transits through Hormuz between December 24 and 26: report"
+  },
+  {
+   "conf": 80,
+   "reason": "Nuclear submarine construction is a strategic naval military development.",
+   "title": "President Lee Says Nuclear Submarine Construction Process Has Begun"
+  },
+  {
+   "conf": 70,
+   "reason": "US Navy submarine production delays impact military readiness.",
+   "title": "U.S. Navy falls behind on submarines: Virginia at half target rate, Columbia at least 18 months late, GAO says"
+  },
+  {
+   "conf": 90,
+   "reason": "Tracking nuclear submarines is a core military and conflict-related activity.",
+   "title": "Inside the mountain where Nato tracks Russia’s nuclear submarines"
+  },
+  {
+   "conf": 75,
+   "reason": "Nuclear submarine strategy is inherently linked to regional military conflict.",
+   "title": "Seoul must build a joint roadmap for nuclear submarines"
   }
  ],
  "items": [
@@ -683,6 +703,62 @@
    "score": 20,
    "story": "coast-guard-missing-person-search",
    "title": "Missing man Robert Cook found dead near River Rhymney in Machen",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "pune-tanker-collision",
+   "title": "Three Killed As Tanker, Two Luxury Buses Crash In Ogun",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "history-trivia-list",
+   "title": "Mischievous ship's extraordinary odyssey from drug runner to TV star",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "sydney-harbour-salvage",
+   "title": "‘Rusty relic’ avoids worst-case scenario as larger ship scoops it out of harbour",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "uk-sub-recycling",
+   "title": "Babcock completes landmark submarine recycling programme",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "drug-seizure-vessel",
+   "title": "NEWS UPDATE: The Bureau of Customs (BOC) and Philippine Navy intercepted a motorized boat carrying an estimated P72.15 million worth of suspected smuggled cigarettes off the coast of Zamboanga Sibugay on Dec. 21.\n\nThe BOC reported that the shipment consisted of 467 master cases and 43 reams of modern cigarettes believed to be bound for Ipil, Zamboanga Sibugay. (📷: BOC) | via Sheila Natividad",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "coron-ferry-fire",
+   "title": "PCG assists in rescue of 22 people after tourist boat sinks off Coron",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "new-zealand-wildfire",
+   "title": "WILDFIRE BURNS BESIDE HOMES IN LA CRUZ, CHILE At night, flames and thick smoke rise on a hillside behind dark rooftops. On the night of Dec 18, a forest fire on Cerro 28 de Marzo left 25 people affected, El Observador reporte...",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "ship-launches-2026",
+   "title": "Polish builder lays keel of dual-fuel Ro-Pax ferry",
    "us": false
   }
  ],
