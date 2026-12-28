@@ -1,5 +1,5 @@
 {
- "ai_calls": 28,
+ "ai_calls": 33,
  "alerts": [],
  "blocked": [
   {
@@ -131,6 +131,11 @@
    "conf": 60,
    "reason": "Geopolitical tension",
    "title": "Finland demands an explanation from Russia"
+  },
+  {
+   "conf": 100,
+   "reason": "Discusses the use of unmanned vessels for supply chains in a potential conflict with China.",
+   "title": "How Unmanned \"Narco-Subs\" Could Help Keep Taiwan and Other Islands Supplied in War With China"
   }
  ],
  "items": [
@@ -391,6 +396,41 @@
    "score": 50,
    "story": "hms-glasgow-fire-flooding",
    "title": "BAE Systems Investigates Flooding Aboard HMS Glasgow",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "deep-sea-biology-report",
+   "title": "Exploring deep-sea habitats",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "local-fire-accident",
+   "title": "Alki Pho & Bar on Fire this morning",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "ecuador-boat-sinking-dec-2026",
+   "title": "Ecuador emergency: 6 dead, 3 missing and roads cut off",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "history-trivia-list",
+   "title": "#oldhollywood #throwback #nostalgia #thenandnow #CaughtOnCamera",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "none",
+   "title": "Peter Jackson filmed the treasures of the Sentieri dei Morti after the Oscar",
    "us": false
   }
  ],
