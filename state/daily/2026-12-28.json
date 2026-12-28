@@ -1,5 +1,5 @@
 {
- "ai_calls": 123,
+ "ai_calls": 124,
  "alerts": [],
  "blocked": [
   {
@@ -276,6 +276,21 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Two killed after Saudi attack on Houthi-controlled Yemen port"
+  },
+  {
+   "conf": 80,
+   "reason": "National defense budget increase linked to regional military tensions.",
+   "title": "Iran proposes allocating nearly 13% of public budget to defence"
+  },
+  {
+   "conf": 90,
+   "reason": "Military drone program and geopolitical conflict.",
+   "title": "Rubio on strike: Cuban drone program was ‘dangerous’"
+  },
+  {
+   "conf": 100,
+   "reason": "Sanctions and energy trade shifts due to the war in Ukraine.",
+   "title": "Russia Shifts LNG Focus to New Markets as Europe Closes Door"
   }
  ],
  "items": [
@@ -1222,6 +1237,34 @@
    "score": 30,
    "story": "history-trivia-list",
    "title": "Today I Learned: The Story of the Soviet Scientist Who Jumped Off a Cruise Ship and Ended Up in Siargao",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "seoul-ship-collision-spill",
+   "title": "Oil Spill Off Jindo Spreads to Jeju as South Korea Launches Emergency Inspection",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "philippines-boat-rescue-dec-2026",
+   "title": "Coast Guard rescues 18 after vessel mishap in Cagayan",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "pune-tanker-collision",
+   "title": "N2 reopens after tanker explosion near Galleria Shopping Centre",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "cruise-passenger-theft",
+   "title": "Cruise passengers turned away after Durban agent's bookings allegedly found to be fake",
    "us": false
   }
  ],
