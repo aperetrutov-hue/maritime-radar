@@ -1,5 +1,5 @@
 {
- "ai_calls": 213,
+ "ai_calls": 214,
  "alerts": [],
  "blocked": [
   {
@@ -571,6 +571,26 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Trump Announces US Military Strike Against Cuba"
+  },
+  {
+   "conf": 100,
+   "reason": "US military strikes on Cuba",
+   "title": "What's the 'Donroe Doctrine,' the policy underpinning Trump's Cuba strikes?"
+  },
+  {
+   "conf": 100,
+   "reason": "Military escalation and weapons investigation",
+   "title": "Trump Claims Cuba Had Advanced Torpedoes: 'Where They Got Them, We Will Find Out'"
+  },
+  {
+   "conf": 100,
+   "reason": "US military strike on naval infrastructure",
+   "title": "U.S. Strikes Cuban Naval Shipyard in Major Escalation Against Havana"
+  },
+  {
+   "conf": 100,
+   "reason": "Naval blockade and sanctions",
+   "title": "Iran Says No Talks With Washington Until Naval Blockade Ends"
   }
  ],
  "items": [
@@ -2189,6 +2209,90 @@
    "score": 30,
    "story": "titanic-historical-reference",
    "title": "Biltmore Estate: Titanic: The Human Story",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "pune-tanker-collision",
+   "title": "Sisters Killed As Tanker Rams Bus Stop",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "bc-ferries-weather-cancellations",
+   "title": "Scilly ferry left a day early, keeping pregnant woman and partner apart at Christmas",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "ancient-shipwreck-discovery",
+   "title": "Archaeologists Sent Robots Down to a Shipwreck Off Turkey, and What They Found Resting on the Seabed Is Surprisingly Well Preserved",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "history-trivia-list",
+   "title": "Noel (2004) Cast Then vs Now 2026 🎄 22 Years Later… Three Stars We Still Miss 🕊️ 22 Christmases have passed since Noel touched our hearts. #CaughtOnCamera",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "cruise-news-roundup-dec-2026",
+   "title": "Fincantieri delivered RSSC-Regent's newest and largest ship, Seven Seas Prestige",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "cruise-passenger-theft",
+   "title": "NCL Norwegian Jewel cruise passenger arrested in Miami over alleged theft of US$23K Rolex",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "local-fire-accident",
+   "title": "Saratoga County completes emergency radio communication improvements, officials say",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "bc-ferries-weather-cancellations",
+   "title": "Block Island Ferry Stays in Port Today: Which Boat to Try Tuesday",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "local-fire-accident",
+   "title": "Fried Chicken Owner Finds Out on Facebook Her Brand Is Closing",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "highway-accident",
+   "title": "SUV crashes into tree on Maple Hill Road, Lebanon TN",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "cruise-news-roundup-dec-2026",
+   "title": "Princess Cruises warns guests over fraudulent payment emails containing booking details",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "georgia-flooding-douglas",
+   "title": "Flood warning issued for Baltimore and Howard, Maryland",
    "us": true
   }
  ],
