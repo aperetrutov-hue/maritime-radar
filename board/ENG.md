@@ -1,29 +1,29 @@
-# News board — Mon 28 Dec 15:40 Vilnius
+# News board — Mon 28 Dec 16:09 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## ENG
-- **70** 🎥 📨 sent **Leverkusen apartment building collapse** — An apartment building partially collapsed in Leverkusen, Germany, leaving one dead and 11 missing.
-  - Angle: Building Collapse in Germany Leaves One Dead, Many Missing · Show: rubble and rescue · Next: Search and rescue update
-  - 45 outlets · first report 8 h ago · [news](https://news.google.com/rss/articles/CBMinwFBVV95cUxQVUJ2N0pNZTZZRUFwWUVFSXRjOTVQam9yYXhCNTJBSUpxVUFqWU93QnJIT09rRXI1N3hTd2l5UWFEVmVYeUJoT29DMW1Qd2V2aElPd0ZLLWFObU5IbTBiQmpqX3VTWFlkTDZNX0x2RVBSRUhkZUpQQjluR1VVRlJvS00zYkZITDFXOGpKSTlJNVFEV2pWd1IwREg5ZElOTlXSAZ8BQVVfeXFMTUs3U0hYNTh2VFNTQ0txd1lwVDlrbERWbmJhU19FelRha0E1NUZKM3NJT2tQVkxkVFV3WG5xR1FlX1B6dV9OSkpTUmNqVkR0VnZBSmRhcGwyVzNEelBlY1I4alVHRjJTQ1d6ZG9YV2NaSUhVNUFES2ZKVnpfYXdldlNYOXk4TmNwcDBzaG1lZGtXenJRbTliUDJPeFlYdlo4?oc=5)
+- **70** 🎥 📨 sent **Leverkusen building collapse** — One person is dead and at least 10 are missing after an apartment building collapsed in Leverkusen, Germany.
+  - Angle: Apartment building collapses in Germany, 10+ missing · Show: rubble aerials · Next: rescue operation update
+  - 52 outlets · first report 9 h ago · [news](https://news.google.com/rss/articles/CBMiigFBVV95cUxPYlpmNGw2eEZfZUZpblVHeEMzeHdoSXNTLXQxcHdxcmplbkpyeU42MVVMSG9VczRpY1dJNzQ0cm5kYnVwZF9ITzVWOEZsMm55bGFpQUpGdnBWY3lhS2hoanNsVDJJRzgzRWJscmZlSXk1NmRvbHJWelFIaVlOOG42eHl4ZmktZmYtZWc?oc=5)
 - **66** 🇺🇸 📹 **Los Angeles windstorm power outages** — Fallen trees and power poles crushed cars and left thousands of residents in Los Angeles without power amid severe weather.
   - Angle: Trees and Power Poles Fall on Cars as Outages Leave Thousands Without Power in Los Angeles · Show: downed power poles on cars · Next: Power restoration update
   - 2 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMigAFBVV95cUxOQmczWGRLY1hveTRwU3FwWUxCaEhZVDk5ZnFnT0lZQ0c5V2ZaY045ZUZsQTRJbHZtX21OazZsM0VNd3ExR3FTeGdYRnNpUE9nQXJBS1ZpNElZaFVxaTNoU2U1NXlYSHU0Q04wX3Z0N1djRWpLMGFUOHRFbG5tSElPNg?oc=5)
 - **64** 🇺🇸 🎥 **Bridge collapse** — A bridge in Rehoboth has partially collapsed.
   - Angle: Partial bridge collapse reported in Rehoboth · Show: bridge photos · Next: Official investigation report
-  - 10 outlets · first report 42 h ago · YT best: Live Storms Media 3K in 12.9h · [news](https://news.google.com/rss/articles/CBMioAFBVV95cUxOLWZ0eFduTTJjWWJXdVI5S08wcGUyUUp6eE40azQzbUJkbXVWcFc4bEYzdVBzOUt3NXl1d3hqQkFDT3J4MjZvZ2hNRWlmcjNTczVMdGM1aHg4MmhmSmdkc3lxb3JKTWZDUURqR09aS2RaNzUtbDFQUEY4dmYwTUxiQXJWR1ppMjZXX0lRaHlPTlZnUnU1WDdlRmpaM2tzZWlh?oc=5)
+  - 10 outlets · first report 43 h ago · YT best: Live Storms Media 3K in 12.9h · [news](https://news.google.com/rss/articles/CBMioAFBVV95cUxOLWZ0eFduTTJjWWJXdVI5S08wcGUyUUp6eE40azQzbUJkbXVWcFc4bEYzdVBzOUt3NXl1d3hqQkFDT3J4MjZvZ2hNRWlmcjNTczVMdGM1aHg4MmhmSmdkc3lxb3JKTWZDUURqR09aS2RaNzUtbDFQUEY4dmYwTUxiQXJWR1ppMjZXX0lRaHlPTlZnUnU1WDdlRmpaM2tzZWlh?oc=5)
 - **60** 🎥 **Istanbul building explosion** — Four people were injured, one seriously, in a building explosion in the Pendik district of Istanbul.
   - Angle: 4 injured in Istanbul building explosion · Show: building damage · Next: Cause of explosion
   - 5 outlets · first report 41 h ago · [news](https://news.google.com/rss/articles/CBMigwFBVV95cUxQR291X1Z2cERVRlhKVTZDZXVldXEwa1RGeWh6UGNyNUVQaUdyUU1sQmVnOEVKYzZRMWVVWHUxNGNWTmNReHV4RnQ2cHVKM2dETzI2c3N1blMtSEJwWlQzYnUwZ2xHVW1VUDg1UlJfVjVFTXlTZzZrcUl2UTFJXzlEVTlzTQ?oc=5)
 - **60** 📹 **Serbia munitions plant explosion** — A deadly munitions plant explosion in Serbia has cast a shadow over the presidential election.
   - Angle: Deadly Munitions Factory Blast Casts Shadow Over Serbia’s Presidential Election · Show: factory ruins · Next: official investigation report
-  - 46 outlets · first report 38 h ago · [news](https://news.google.com/rss/articles/CBMijgFBVV95cUxPRU1LMWVYVE1xb0hoM0Y4RW5rU1hla3lVaC1MYkdkY20tRDNMenBwdHFubzE1dmxzanZLVTk3NTNtN0VIODZKZlYxUWRvb2ZkeUlCVl9BU3g2dlMxMnlFd2NZS2pQbUtaSkxuNTd4MzdiYWdjdXhoT1V2NDh2VklCV3p5RENaRnM5SHY0d1JR?oc=5)
+  - 46 outlets · first report 39 h ago · [news](https://news.google.com/rss/articles/CBMijgFBVV95cUxPRU1LMWVYVE1xb0hoM0Y4RW5rU1hla3lVaC1MYkdkY20tRDNMenBwdHFubzE1dmxzanZLVTk3NTNtN0VIODZKZlYxUWRvb2ZkeUlCVl9BU3g2dlMxMnlFd2NZS2pQbUtaSkxuNTd4MzdiYWdjdXhoT1V2NDh2VklCV3p5RENaRnM5SHY0d1JR?oc=5)
 - **58** 📹 **Germany building collapse** — A building collapse in Germany has left one person dead and several missing.
   - Angle: Building collapse in Germany leaves one dead and several missing · Show: rubble and rescue · Next: official cause of collapse
   - 5 outlets · first report 6 h ago · [news](https://news.google.com/rss/articles/CBMipAFBVV95cUxNOUdFTjJ6UXR3cUZzMl9ndU5rNDM0ckZvMUd1X3BpWFo0S2JGUzZlU0s0WXllVTFLN0pDWDBCc3hpZ2hyQzJrV2NESjlGLUdmOHRsXzduNjBZUlNjaF9sb2U1YW91MUkxc2NKX0NCLTBDTUpndDk5QkxqckUzUjc3RWp0aEFwZzFHckRwZjRyNTdZX1cxZnBrTUV0c2VrTEJndkJ0RA?oc=5)
 - **54** 📹 **British Columbia windstorm outages** — Severe windstorms whipped the British Columbia coast, leaving thousands without power and forcing ferry cancellations.
   - Angle: Thousands Without Power and Ferries Cancelled as High Winds Whip B.C. Coast · Show: storm weather and choppy seas · Next: Service resumption update
-  - 2 outlets · first report 31 h ago · [news](https://news.google.com/rss/articles/CBMi-gFBVV95cUxNdnM3YnhGd1lxNGVZb3NUblp3S0NoRVFmVUtqSi1jS0JfU2JJVTl2YWh1X0l6RTZKMHNKZnFGdnl1TGowQ1BDZi1JVUZnYlVGRXBYYjhVZ2ZUajNrWGwzbWxkUndBR21kcFRyLThJbDhlSnZ6UUoyX2F6UjBvWnByZGV0Yld4WVh2ajM3V01TaFczM01tZ3pRZ1B1N2lNUDkzNUE4dlBGNm1HX19nMG5fYnJTbjFpeldRblN6aTJ3SzlqRTRZWFBlb2cwaUMzOFAwWnlFUmxSeVU2ZklVcUpMTUtXMjFfQkc2MEZ5TGFZdjdkUVdGNmZqanln?oc=5)
+  - 2 outlets · first report 32 h ago · [news](https://news.google.com/rss/articles/CBMi-gFBVV95cUxNdnM3YnhGd1lxNGVZb3NUblp3S0NoRVFmVUtqSi1jS0JfU2JJVTl2YWh1X0l6RTZKMHNKZnFGdnl1TGowQ1BDZi1JVUZnYlVGRXBYYjhVZ2ZUajNrWGwzbWxkUndBR21kcFRyLThJbDhlSnZ6UUoyX2F6UjBvWnByZGV0Yld4WVh2ajM3V01TaFczM01tZ3pRZ1B1N2lNUDkzNUE4dlBGNm1HX19nMG5fYnJTbjFpeldRblN6aTJ3SzlqRTRZWFBlb2cwaUMzOFAwWnlFUmxSeVU2ZklVcUpMTUtXMjFfQkc2MEZ5TGFZdjdkUVdGNmZqanln?oc=5)
 - **54** 🇺🇸 📹 **Los Angeles power outages** — Thousands of Los Angeles residents are without power after a storm caused trees and power poles to fall.
   - Angle: Thousands without power in LA after storm downs poles · Show: downed power lines
   - 2 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMigAFBVV95cUxOQmczWGRLY1hveTRwU3FwWUxCaEhZVDk5ZnFnT0lZQ0c5V2ZaY045ZUZsQTRJbHZtX21OazZsM0VNd3ExR3FTeGdYRnNpUE9nQXJBS1ZpNElZaFVxaTNoU2U1NXlYSHU0Q04wX3Z0N1djRWpLMGFUOHRFbG5tSElPNg?oc=5)
@@ -47,10 +47,10 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 3 outlets · first report 31 h ago · [news](https://news.google.com/rss/articles/CBMiTEFVX3lxTE0xZlJjUWpnVnFzX3ExYXFVMjBXVVFCS2pJc2pSYkhQaXFzV3k0dzVOeWkyd2o2SW9Ob0V4SUVoZ2pEVF9wNmFqc3U3ajbSAUxBVV95cUxNMWZSY1FqZ1Zxc19xMWFxVTIwV1VRQktqSXNqUmJIUGlxc1d5NHc1TnlpMndqNklvTm9FeElFaGdqRFRfcDZhanN1N2o2?oc=5)
 - **45** 📹 **St Helens building collapse** — Emergency services responded to a building collapse in St Helens that forced home evacuations.
   - Angle: Building collapse in St Helens leaves residents evacuated · Show: aftermath footage · Next: Structural safety assessment
-  - 2 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMiowFBVV95cUxQWDJUMWFpamRIbHZkTUtRVi1VY1VRMWZjbzBhaVg2cHBNLTFTR3o3RmkxRzVqanlxM2ZQZDhfRTdvM0ZRZ2JucWJ6d25UOXVvTzEtSm92Uk91bEFZOXgtMUVuZlZBUEVYejltRXI2VUUxdFlNUmxkNWpHNmJrTk5DbXJmZVpkVUxVVnZ5UWZ1MFhtdzJtejdiQXM0UHBPa1cwRHQw?oc=5)
+  - 2 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMiowFBVV95cUxQWDJUMWFpamRIbHZkTUtRVi1VY1VRMWZjbzBhaVg2cHBNLTFTR3o3RmkxRzVqanlxM2ZQZDhfRTdvM0ZRZ2JucWJ6d25UOXVvTzEtSm92Uk91bEFZOXgtMUVuZlZBUEVYejltRXI2VUUxdFlNUmxkNWpHNmJrTk5DbXJmZVpkVUxVVnZ5UWZ1MFhtdzJtejdiQXM0UHBPa1cwRHQw?oc=5)
 - **44** 📹 **Neelum Valley bridge collapse** — Three people were killed and six injured following a bridge collapse and landslides in Neelum Valley.
   - Angle: 3 Killed, 6 Injured in Neelum Valley Bridge Collapse · Show: bridge collapse aftermath · Next: rescue update
   - 13 outlets · first report 43 h ago · [news](https://news.google.com/rss/articles/CBMiTEFVX3lxTE0xZlJjUWpnVnFzX3ExYXFVMjBXVVFCS2pJc2pSYkhQaXFzV3k0dzVOeWkyd2o2SW9Ob0V4SUVoZ2pEVF9wNmFqc3U3ajbSAUxBVV95cUxNMWZSY1FqZ1Zxc19xMWFxVTIwV1VRQktqSXNqUmJIUGlxc1d5NHc1TnlpMndqNklvTm9FeElFaGdqRFRfcDZhanN1N2o2?oc=5)
 - **41** 📹 **Palmyra building collapse** — A building collapsed directly into the street in Palmyra, sending debris across the roadway.
   - Angle: Building Collapses Into Street in Palmyra · Show: rubble in street · Next: Cleanup and safety assessment
-  - 2 outlets · first report 33 h ago · [news](https://news.google.com/rss/articles/CBMihgFBVV95cUxNUERicHd2V3ZiWWpUUGh0QmJKMjJMRVI5SFhLeDNLc01nRlA5MWNDclVUTlB3Qno5YktkQ3V3T2dlME1YUGJaU2lqRjhoODI0NGpKS3dZQkZ4MFdDRG1mSUowUklEbi1XUHlDZ1h6dXlyMXJwS3M3OVVTbzRnUW40cVhtSW8xQQ?oc=5)
+  - 2 outlets · first report 34 h ago · [news](https://news.google.com/rss/articles/CBMihgFBVV95cUxNUERicHd2V3ZiWWpUUGh0QmJKMjJMRVI5SFhLeDNLc01nRlA5MWNDclVUTlB3Qno5YktkQ3V3T2dlME1YUGJaU2lqRjhoODI0NGpKS3dZQkZ4MFdDRG1mSUowUklEbi1XUHlDZ1h6dXlyMXJwS3M3OVVTbzRnUW40cVhtSW8xQQ?oc=5)
