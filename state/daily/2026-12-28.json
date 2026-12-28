@@ -1,5 +1,5 @@
 {
- "ai_calls": 116,
+ "ai_calls": 119,
  "alerts": [],
  "blocked": [
   {
@@ -1184,6 +1184,34 @@
    "score": 35,
    "story": "drug-seizure-vessel",
    "title": "P72.15-M smuggled cigarettes seized off Zamboanga Sibugay",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "jindo-tanker-collision",
+   "title": "Bunker C Oil from Jindo Tanker Collision Spotted 13 km Northeast of Jeju Port",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "pune-tanker-collision",
+   "title": "N2 reopens after tanker explosion in Amanzimtoti",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "highway-accident",
+   "title": "Multiple people injured in traffic accident in Hangzhou, China, police say, China News",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "history-trivia-list",
+   "title": "Today I Learned: The Story of the Soviet Scientist Who Jumped Off a Cruise Ship and Ended Up in Siargao",
    "us": false
   }
  ],
