@@ -1,4 +1,4 @@
-# News board — Mon 28 Dec 09:48 Vilnius
+# News board — Mon 28 Dec 10:17 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -8,7 +8,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 31 outlets · first report 20 h ago · [news](https://news.google.com/rss/articles/CBMimwFBVV95cUxPdHpjTGxpb2xyeEx5RElkUEFuZ21BMERqTlhYajNGNmp1U05WUjVBQTg0ZFpzeGJhTzhmTmhRVkphUGRyV0QwakhBX0NHdlYyTDZlMWUxV0pxcXoyTllZYmVrWWctMkVnUDlJYnVvN2lnbEJBTXgzTXZIdGlmRFpjeDhwTUp3WU5vT2FlMlQtVjdsMUpZM1JxRGR6SQ?oc=5)
 - **51** 🇺🇸 **Boots Southerland death** — Yellowstone actor Boots Southerland has passed away in New Mexico at the age of 80.
   - Angle: Yellowstone Actor Boots Southerland Dies at 80 · Show: actor photos
-  - 13 outlets · first report 40 h ago · [news](https://news.google.com/rss/articles/CBMifkFVX3lxTE5xdkpUZjFfYUh0OU1KTG8zSlRkb3BTSXh0QkoxYWdjTkg5RFFCdGppQ1pwSFFGRnAwMUp0RGdHbkJwMFVNR0VwMm5DSHZjbGNXUzFsbGEwYWFiRVI4cGgta2w5eVNxTUJPOFhWOTd4U28xNVAwaThTNWpua2M5QQ?oc=5)
+  - 13 outlets · first report 41 h ago · [news](https://news.google.com/rss/articles/CBMifkFVX3lxTE5xdkpUZjFfYUh0OU1KTG8zSlRkb3BTSXh0QkoxYWdjTkg5RFFCdGppQ1pwSFFGRnAwMUp0RGdHbkJwMFVNR0VwMm5DSHZjbGNXUzFsbGEwYWFiRVI4cGgta2w5eVNxTUJPOFhWOTd4U28xNVAwaThTNWpua2M5QQ?oc=5)
 - **45** 🇺🇸 **Death of Michael Gray** — The cause of death for Shazam! and The Brady Bunch actor Michael Gray has been confirmed at age 79.
   - Angle: Cause of Death Revealed for Shazam! Star Michael Gray · Show: photos
   - 8 outlets · first report 30 h ago · [news](https://news.google.com/rss/articles/CBMijAFBVV95cUxOcEwycHA0alpwSGRYYm5mRDh3TDRRN1ZrYk1NNlBVamdrZUx2TmI4RWZDYkxRYUN0cks5OGdOWmtST0EtOXloRm1ReHZiU2dvdzdiRDF2bU52TUMyZDEwNUFrLXphUnlPU0dZelZkZVc4b1pJbVdjR2dFVmJ0dGJMUUdRWXdHVXZkeVM3cA?oc=5)

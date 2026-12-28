@@ -1,5 +1,5 @@
 {
- "ai_calls": 104,
+ "ai_calls": 110,
  "alerts": [],
  "blocked": [
   {
@@ -1078,6 +1078,8 @@
   }
  ],
  "morning_sent": true,
- "world_sent": [],
+ "world_sent": [
+  "leverkusen-building-collapse"
+ ],
  "yt_searches": 0
 }

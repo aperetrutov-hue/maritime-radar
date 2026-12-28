@@ -6938,6 +6938,15 @@
     "saint",
     "slid",
     "taxiway"
+   ],
+   [
+    "190",
+    "airport",
+    "causing",
+    "injurie",
+    "passenger",
+    "slid",
+    "taxiway"
    ]
   ],
   "at": "2026-12-24T23:16:45+00:00",
@@ -7290,19 +7299,32 @@
   "what": "California Governor Gavin Newsom declared a state of emergency for the Chiquita Canyon Landfill in Los Angeles County due to worsening underground temperatures and toxic emissions."
  },
  {
-  "alts": [],
+  "alts": [
+   [
+    "area",
+    "explosion",
+    "fire",
+    "massive",
+    "plant",
+    "responding"
+   ]
+  ],
   "at": "2026-12-26T12:40:28+00:00",
   "id": [
    "arkansas",
+   "college",
    "little",
-   "rock"
+   "rock",
+   "station"
   ],
   "key": "3m-plant-explosion-arkansas",
   "kind": "event",
   "niche": "ENG",
   "src": "first",
   "tid": [
-   "arkansas"
+   "arkansas",
+   "little",
+   "rock"
   ],
   "tk": [
    "explosion",
@@ -7555,5 +7577,28 @@
    "violent"
   ],
   "what": "Authorities reported that 100 people were arrested and 74 individuals were injured during violent anti-government protests in Tel Aviv."
+ },
+ {
+  "alts": [],
+  "at": "2026-12-28T08:17:35+00:00",
+  "id": [
+   "germany",
+   "leverkusen"
+  ],
+  "key": "leverkusen-building-collapse",
+  "kind": "event",
+  "niche": "ENG",
+  "src": "first",
+  "tid": [
+   "leverkusen"
+  ],
+  "tk": [
+   "building",
+   "collapse",
+   "eleven",
+   "missing",
+   "residential"
+  ],
+  "what": "Eleven people are missing following a residential building collapse in Leverkusen, Germany."
  }
 ]
