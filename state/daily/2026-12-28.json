@@ -1,5 +1,5 @@
 {
- "ai_calls": 63,
+ "ai_calls": 64,
  "alerts": [],
  "blocked": [
   {
@@ -161,6 +161,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "'StravaLeaks': Putin's private movements traceable via bodyguards' fitness app data"
+  },
+  {
+   "conf": 75,
+   "reason": "US Navy special operations near a geopolitical flashpoint",
+   "title": "US Navy Ship Filmed 12 km off Cuba as FAA Reroutes Miami Arrivals for 'Special Operations'"
   }
  ],
  "items": [
@@ -610,6 +615,20 @@
    "score": 45,
    "story": "namhae-hadong-fishing-boat-capsizing",
    "title": "Fishing Boats Capsize or Flood at Ports in Namhae and Hadong; No Casualties",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "environmental-pollution-report",
+   "title": "Five weeks underwater, sunk shrimp boat off Little River shows early reef growth",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "drug-seizure-vessel",
+   "title": "BOC, Navy intercept P72.15-M cigarette shipment off Zamboanga Sibugay",
    "us": false
   }
  ],
