@@ -1,5 +1,5 @@
 {
- "ai_calls": 146,
+ "ai_calls": 147,
  "alerts": [],
  "blocked": [
   {
@@ -1576,6 +1576,13 @@
    "score": 60,
    "story": "drug-seizure-vessel",
    "title": "China Coast Guard Finds 230 Kg Of Suspected Cocaine On Malaysian Yacht After Engine Failure",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "assam-tanker-bus-collision",
+   "title": "Several Injured as Bus Collides Head-On With Tanker in Assam’s Bongara",
    "us": false
   }
  ],

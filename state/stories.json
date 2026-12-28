@@ -633,6 +633,41 @@
   "topic": "New rescue helicopter",
   "us": true
  },
+ "assam-tanker-bus-collision": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-28T12:31:34+00:00",
+  "brk_score": 25,
+  "first_seen": "2026-12-28T12:31:34+00:00",
+  "headlines": [
+   "Several Injured as Bus Collides Head-On With Tanker in Assam’s Bongara"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-28T12:31:34+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcEdxWmo0ZkRnSEp1S2d5Z3JXT1F3ZDFUUXFvZHdnU2FSUlBhaG5hWUMyNUhNZmpPVnBISVJpMHFxLVJpT3dQUVhtSHF5ZGMzTFVybjBpOHhsd0MzMGpqd0EyZVhKRHVxNEo1YmZlbjZjM0tfQWRsblNYdXplNGxLMlVPUXF0bHR4cFpKWFU3UnphNjZjSjBlWHJ5dnZESHZ0TlFYT0NIQQ?oc=5",
+   "published": "2026-12-28T12:30:52+00:00",
+   "title": "Several Injured as Bus Collides Head-On With Tanker in Assam’s Bongara"
+  },
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcEdxWmo0ZkRnSEp1S2d5Z3JXT1F3ZDFUUXFvZHdnU2FSUlBhaG5hWUMyNUhNZmpPVnBISVJpMHFxLVJpT3dQUVhtSHF5ZGMzTFVybjBpOHhsd0MzMGpqd0EyZVhKRHVxNEo1YmZlbjZjM0tfQWRsblNYdXplNGxLMlVPUXF0bHR4cFpKWFU3UnphNjZjSjBlWHJ5dnZESHZ0TlFYT0NIQQ?oc=5",
+  "names": [],
+  "one_line": "A head-on collision between a bus and a tanker truck in Assam has resulted in several injuries.",
+  "recent": [
+   {
+    "published": "2026-12-28T12:30:52+00:00",
+    "source": "G Plus News",
+    "trade": false
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "G Plus News"
+  ],
+  "title": "Several Injured as Bus Collides Head-On With Tanker in Assam’s Bongara",
+  "topic": "Tanker bus collision",
+  "us": false
+ },
  "athens-storm-damage": {
   "alerted": null,
   "big_sent": false,
