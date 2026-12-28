@@ -3343,12 +3343,12 @@
   "yt": [
    {
     "channel": "Be The Captain",
-    "hours": 81,
+    "hours": 82,
     "id": "j-KZo7zlGlM",
     "published": "2026-12-24T16:49:16+00:00",
     "ratio": 2.5,
     "title": "The Greatest Christmas Rescue in Sailing History | Pete Goss, 1996",
-    "views": 129598
+    "views": 130264
    }
   ]
  },
@@ -7466,6 +7466,41 @@
   "topic": "Hamden road crash",
   "us": true
  },
+ "hanwha-ocean-worker-fatality": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-28T03:23:36+00:00",
+  "brk_score": 45,
+  "first_seen": "2026-12-28T03:23:36+00:00",
+  "headlines": [
+   "Worker Falls to His Death During Block Transport at Hanwha Ocean Geoje"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-28T03:23:36+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONGQ3eEZISzVaYXBhenR4cVdiZ1lDUkg4MUZXZ1llT2tmZ1JYQ0I5TnBsSm12LXhGMDVVaDRTdklLczlTeWt4M0ZjNnVJSjBhY2M5aVpBN2R1UFFTTllDUUl4NXlOOHl6Q1o0ZHVYT2s2NG80YXJOSTZTNC1kLTVURzJqcnJEN05UT3B6YkJjZTdLczN2Tldsb3Q0WkdaMEtva0pKSnpZSFlad2R5WXc?oc=5",
+   "published": "2026-12-28T02:44:00+00:00",
+   "title": "Worker Falls to His Death During Block Transport at Hanwha Ocean Geoje"
+  },
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONGQ3eEZISzVaYXBhenR4cVdiZ1lDUkg4MUZXZ1llT2tmZ1JYQ0I5TnBsSm12LXhGMDVVaDRTdklLczlTeWt4M0ZjNnVJSjBhY2M5aVpBN2R1UFFTTllDUUl4NXlOOHl6Q1o0ZHVYT2s2NG80YXJOSTZTNC1kLTVURzJqcnJEN05UT3B6YkJjZTdLczN2Tldsb3Q0WkdaMEtva0pKSnpZSFlad2R5WXc?oc=5",
+  "names": [],
+  "one_line": "A worker died during a block transport operation at the Hanwha Ocean shipyard in Geoje.",
+  "recent": [
+   {
+    "published": "2026-12-28T02:44:00+00:00",
+    "source": "The Maritime Executive",
+    "trade": false
+   }
+  ],
+  "score": 45,
+  "sources": [
+   "The Maritime Executive"
+  ],
+  "title": "Worker Falls to His Death During Block Transport at Hanwha Ocean Geoje",
+  "topic": "Shipyard worker fatality",
+  "us": false
+ },
  "harrison-police-shooting": {
   "alerted": null,
   "big_sent": false,
@@ -8423,29 +8458,40 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-26T12:59:55+00:00",
-  "brk_score": 15,
+  "brk_at": "2026-12-28T03:23:36+00:00",
+  "brk_score": 30,
   "eff": 30,
   "first_seen": "2026-12-22T23:05:26+00:00",
   "headlines": [
-   "West Bengal’s Chinakuri mine faces delay in water drainage: Workers' families protest, clash with police; 2...",
-   "West Bengal mine tragedy: Families protest as rescue operations delayed",
    "Bengal Mine Rescue: Families Protest Slow Dewatering",
    "Tense Situation outside Blast-Hit Coal Mine over Slow Pace of Dewatering Process",
    "Chinakuri mine blast: Dewatering ops begin, but recovery of bodies may take another week",
-   "'No sign of water being flushed out': Families protest outside Bengal mine as rescue operation continues"
+   "'No sign of water being flushed out': Families protest outside Bengal mine as rescue operation continues",
+   "Bengal mine blast: Rescue operations enter 15th day, 20 workers feared trapped as dewatering continues",
+   "Bengal mine blast: Rescue operations enter day 15, 20 still feared trapped"
   ],
   "hot": null,
-  "last_seen": "2026-12-27T04:37:09+00:00",
+  "last_seen": "2026-12-28T03:23:36+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUVBfbWQ5MHUzTEpEaVdWNE10ZDU1dW8zbF85UWVjRUVzUWRwNGNTMzZ4UGNnc2gwakgtVGVJOTVKT0c4dDNQMkJMLVQ0YjNQb1dxQm56SnZrdnR0QUV2SjlfbnI4ZGp1dS1Jcko4X1FiSTVlMjFVd2xCV3VKTHF2a200QUpvc2pTdmdUSHBMUThBSGplQUpkQWpvUjZQd3JhTWI4QzNtV0dmUQ?oc=5",
-   "published": "2026-12-26T15:32:24+00:00",
-   "title": "Tense Situation outside Blast-Hit Coal Mine over Slow Pace of Dewatering Process"
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNelF4YnBQTWZjVEc4TktmNWdfR1VwX1A5Q2VlRXlwX3ZPVThoUDcwZkZLU2dXUGdjY2haZkNwODZUN0ZrcG55M244c2g3c1B1ZDdOdzJGNnFzX2ljLVJYWXNka3pOOXMwdTV4UkJZYnBkdjQ3b2ZTcDVVdWVLQzVxNkp1b0JSZE9Na0RwdUUtWmRSMzRGRmZiQTlES3BuVENhSS1sTkpGeUxBaTZhZ0RLeTBBNjNzZWdLWTBRWU9BaEM4ZWFMZ3BHOUs3cG9ibEM0VG1z0gHYAUFVX3lxTE9JMEs0dkpaNW1BUE9MMzBnd2JhY2VjZk5nUTJySlJ3Y0t5enVSdlpPRUp0bUJ2UmZ3cHVhWktQdnhQZjMwcE40N3otN05wQmFEWWRXeHJRVFdDdEU2aF8zZ2NIV0tSZnBuQUphMGh3ZWhzU3dHVkFjaERyYzg3bmhYYVUwbnNUOUdpaEVJTW5QTzVqelk3MFZXRHEzWFdlQ0NtOWxTRUhLdFBCakRqa190d2lPXzhTaGRBdy0wbWxIUjdUZDFZV21MTkp0b2JlLUdMQzF0OEJrQQ?oc=5",
+   "published": "2026-12-28T03:06:50+00:00",
+   "title": "Bengal mine blast: Rescue operations enter day 15, 20 still feared trapped"
   },
   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPLVEwRHYtNHFmQXhUbURHdDRrQWZHc3VlNU9OclpQLVdyVXRIaHUwOUdpVEl0LUx5MTg2dWxWSmpDYWRoWUlLSVFJRHBSUHJUc21pSGQzakFZel80MVltU2dMbUFvMEhLZklyZ3dyTGhGaGN1UmNxdnJLMDYzaldVd0pCMWN0OGdrZW8tLXp1UlFiNVhPNE5fUQ?oc=5",
   "names": [],
   "one_line": "Ten suspects have been arrested in connection with the Chinakuri mine blast in West Bengal.",
-  "recent": [],
+  "recent": [
+   {
+    "published": "2026-12-28T03:01:53+00:00",
+    "source": "The New Indian Express",
+    "trade": false
+   },
+   {
+    "published": "2026-12-28T03:06:50+00:00",
+    "source": "Business Standard",
+    "trade": false
+   }
+  ],
   "score": 30,
   "sources": [
    "NewsBreak: Local News & Alerts",
@@ -8465,7 +8511,8 @@
    "NewsBytes",
    "The Cliff News",
    "Revoi.in",
-   "Dailyhunt"
+   "Dailyhunt",
+   "Business Standard"
   ],
   "title": "Chinakuri Mine Blast: All 10 Accused Arrested in West Bengal",
   "topic": "India mine blast",
@@ -12951,15 +12998,15 @@
   "eff": 35,
   "first_seen": "2026-12-25T18:08:07+00:00",
   "headlines": [
-   "Does A Warhound Titan Fit In A 2,000-Point Warhammer 40K Army? It'll Cost Over Half Your Points!",
    "Scientists Spot a Life-Linked Molecule in Titan's Sky: Why Five Atoms Matter",
    "Police sub-inspector killed after being shot in clash with activities-banned Awami League in Jashore",
    "15 armed men attack Tshwane sub-station, steal hundreds of metres of cable",
    "Coimbatore techie's murder: Accused confesses, cites misunderstanding in relationship, say police",
-   "Peter Jackson filmed the treasures of the Sentieri dei Morti after the Oscar"
+   "Peter Jackson filmed the treasures of the Sentieri dei Morti after the Oscar",
+   "Street racing with multiple cars on Fernleaf Court, Atlanta GA"
   ],
   "hot": null,
-  "last_seen": "2026-12-28T01:26:47+00:00",
+  "last_seen": "2026-12-28T03:23:36+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbGR0VS11MTBESnlmNF9ubHFNZW9Jd2hlczZoYU9fXzZtZVV1QWs1VkhFbHdpd3B3Nk1uVDBzbnNTbFAyR3ZUazcxY0JsMFpvV0RRYUoybGpMNFpYU2czbEJpWm5pcGpMN1JTWVNWLTdJZkJJVWhCbEQ5VnNPSkpkUzB1elZVZlRIaWFYdzNPb3FoSWxoa21SbDBhVHU1ejNLZVJMVTltTXpyU1BURkdPOFR3?oc=5",
    "published": "2026-12-27T23:16:10+00:00",
@@ -12984,11 +13031,6 @@
    {
     "published": "2026-12-27T16:04:17+00:00",
     "source": "NZ Herald",
-    "trade": false
-   },
-   {
-    "published": "2026-12-27T15:12:00+00:00",
-    "source": "TVLine",
     "trade": false
    },
    {
@@ -13024,11 +13066,6 @@
    {
     "published": "2026-12-27T20:11:00+00:00",
     "source": "GameFragger.com",
-    "trade": false
-   },
-   {
-    "published": "2026-12-27T14:37:24+00:00",
-    "source": "Prothom Alo English",
     "trade": false
    },
    {
@@ -14027,12 +14064,12 @@
   "yt": [
    {
     "channel": "Be The Captain",
-    "hours": 203,
+    "hours": 204,
     "id": "NGOn5DhvMVQ",
     "published": "2026-12-19T15:00:30+00:00",
     "ratio": 2.6,
     "title": "A Submariner Explains the Kursk: 23 Men Survived. None Came Home",
-    "views": 136744
+    "views": 136871
    }
   ]
  },
@@ -16317,23 +16354,25 @@
  "ship-launches-2026": {
   "alerted": null,
   "big_sent": false,
-  "breaking": false,
+  "breaking": true,
+  "brk_at": "2026-12-28T03:23:36+00:00",
+  "brk_score": 35,
   "eff": 30,
   "first_seen": "2026-12-23T02:01:38+00:00",
   "headlines": [
-   "SDHI to Build Four Methanol Ready Dry Cargo Vessels for Wilson ASA",
    "USS Arkansas officially delivered to U.S. Navy, ready to join submarine fleet",
    "Local shipbuilder launches wind-powered vessel",
    "Indian Navy receives ‘Sanshodhak’, completes four-ship survey vessel project",
    "Ocean Network Express names First Methanol Dual-Fuel Vessel ONE Green",
-   "Hooghly Cochin Shipyard Launches First Luxury River Cruise Vessel"
+   "Hooghly Cochin Shipyard Launches First Luxury River Cruise Vessel",
+   "Semi-submersible Vessel \"Xiang Qing Kou\" Embarks on Maiden Voyage to Transport Floating Power Plant"
   ],
   "hot": null,
-  "last_seen": "2026-12-27T23:10:11+00:00",
+  "last_seen": "2026-12-28T03:23:36+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNOTJURFU5QzJ4WHgzZGd4ejZSYWNndmFFOGdPUjdzSExPZHlhQ1VrUWlEdlRrMGMyM05EMXZRRUVUZFFPbmI5a0NfYXI3U2ZmOWVnNjJ1X3drVm5tM1AwVXcyYk9VdGtoOUhtX29CaDlUVzlFSEk4d0RNLUF6cklMQUI0Xy1qYVo3YWNkM2w3NGdoSHFOdUtnNnpFbXoyYm5yZEE?oc=5",
-   "published": "2026-12-27T13:57:08+00:00",
-   "title": "Ocean Network Express names First Methanol Dual-Fuel Vessel ONE Green"
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBScURwYklUMEZwUmdUTkhfVTFNU1JrNTY4V3I4WXB3cjJxUVdwb0dhajhNbFduOWIyLWJfVjRlZDgzY3cxUHd0bHJkXy11SmM?oc=5",
+   "published": "2026-12-28T03:15:34+00:00",
+   "title": "Semi-submersible Vessel \"Xiang Qing Kou\" Embarks on Maiden Voyage to Transport Floating Power Plant"
   },
   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQT2NaMlZyTzcxa1FOdE5lU3pLR3VlRDBDN0Z4OTZkUDF6dmo1T1hSTXpyNWVVS2x4djQxYTQ3aDNZY19CeGhpRTJRWDNHQ3NZVUxRZnBKb3pZTVJnMVV6dUxYSmNCZXdvS0dDcFN1b1h2Y0JFdDZjM2U2ZDJWVFJmMWk3clFiVlZKeDkyVTVhU0YxY09lM1lPRg?oc=5",
   "names": [
@@ -16347,8 +16386,8 @@
   "one_line": "The USS Arkansas has been officially delivered to the U.S. Navy to join the submarine fleet.",
   "recent": [
    {
-    "published": "2026-12-27T13:57:08+00:00",
-    "source": "Ships Monthly",
+    "published": "2026-12-28T03:15:34+00:00",
+    "source": "www.imarinenews.com",
     "trade": false
    }
   ],
@@ -16360,7 +16399,8 @@
    "The Arkansas Democrat-Gazette",
    "SGGP English Edition",
    "Ships Monthly",
-   "PSU Connect"
+   "PSU Connect",
+   "www.imarinenews.com"
   ],
   "title": "USS Arkansas officially delivered to U.S. Navy, ready to join submarine fleet",
   "topic": "Chemical tanker launch",
@@ -19071,6 +19111,39 @@
   "topic": "Diving year review",
   "us": false
  },
+ "underwater-drone-tech": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-28T03:23:36+00:00",
+  "headlines": [
+   "Russian university tests flight-capable underwater drone"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-28T03:23:36+00:00",
+  "latest": {
+   "link": "https://www.bairdmaritime.com/unmanned/unmanned-survey/russian-maritime-university-tests-amphibious-drone",
+   "published": "2026-12-28T02:47:47+00:00",
+   "title": "Russian university tests flight-capable underwater drone"
+  },
+  "link": "https://www.bairdmaritime.com/unmanned/unmanned-survey/russian-maritime-university-tests-amphibious-drone",
+  "names": [],
+  "one_line": "A Russian university is testing an amphibious underwater drone designed for hull inspections.",
+  "recent": [
+   {
+    "published": "2026-12-28T02:47:47+00:00",
+    "source": "Baird Maritime",
+    "trade": true
+   }
+  ],
+  "score": 40,
+  "sources": [
+   "Baird Maritime"
+  ],
+  "title": "Russian university tests flight-capable underwater drone",
+  "topic": "Underwater drone testing",
+  "us": false
+ },
  "united-states-coast-guard-news": {
   "alerted": null,
   "big_sent": false,
@@ -20718,12 +20791,12 @@
   "yt": [
    {
     "channel": "Neu",
-    "hours": 130,
+    "hours": 131,
     "id": "AxQ_LYImTjA",
     "published": "2026-12-22T16:13:46+00:00",
     "ratio": 3.8,
     "title": "Why A Bank Is Buying Oil Tankers",
-    "views": 297924
+    "views": 298593
    }
   ]
  },
@@ -20749,12 +20822,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 84,
+    "hours": 85,
     "id": "hBquxlk9nYY",
     "published": "2026-12-24T13:59:57+00:00",
     "ratio": 2.3,
     "title": "Idiots in Boats Caught on Camera | Ep. 38 (Best of 2026)",
-    "views": 147603
+    "views": 147782
    }
   ]
  },
@@ -20789,12 +20862,12 @@
   "yt": [
    {
     "channel": "The Shiplife ",
-    "hours": 72,
+    "hours": 73,
     "id": "NWgTQuU64BA",
     "published": "2026-12-25T01:37:43+00:00",
     "ratio": 2.5,
     "title": "Reckless Cruise Passengers Don’t Care About Getting Banned ",
-    "views": 131374
+    "views": 132069
    }
   ]
  },
@@ -20846,7 +20919,7 @@
     "published": "2026-12-23T23:33:34+00:00",
     "ratio": 1.9,
     "title": "What ACTUALLY Happens on a Cruise Ship on Christmas Day",
-    "views": 52703
+    "views": 52888
    }
   ]
  },
@@ -20894,7 +20967,7 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 180,
+    "hours": 181,
     "id": "47a6wDfNC_M",
     "published": "2026-12-20T14:00:06+00:00",
     "ratio": 1.2,
@@ -20956,12 +21029,12 @@
   "yt": [
    {
     "channel": "Neu",
-    "hours": 79,
+    "hours": 80,
     "id": "DosKZS2oYWA",
     "published": "2026-12-24T18:45:34+00:00",
-    "ratio": 2.4,
+    "ratio": 2.5,
     "title": "Why the World’s Biggest Shipping Company Is Buying Planes",
-    "views": 192376
+    "views": 193242
    }
   ]
  },

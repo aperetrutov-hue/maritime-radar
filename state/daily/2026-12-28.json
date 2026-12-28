@@ -1,5 +1,5 @@
 {
- "ai_calls": 47,
+ "ai_calls": 53,
  "alerts": [],
  "blocked": [
   {
@@ -146,6 +146,16 @@
    "conf": 85,
    "reason": "Military aircraft positioning is a direct indicator of potential armed conflict or naval blockade operations.",
    "title": "Wave of US military aircraft positioning near Cuba: AFP analysis"
+  },
+  {
+   "conf": 90,
+   "reason": "Defense budget for military naval assets.",
+   "title": "Japan's record FY2027 defence budget proposal funds submarine and surveillance ship but defers new frigates"
+  },
+  {
+   "conf": 85,
+   "reason": "US Navy warship deployment in a region of geopolitical tension.",
+   "title": "US Navy warship spotted near Cuba amid mounting tensions"
   }
  ],
  "items": [
@@ -512,6 +522,48 @@
    "story": "superyacht-tragedy-antigua",
    "title": "Boxing Day Maritime Tragedy Claims Woman’s Life as Superyacht Arrives from Antigua",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "hanwha-ocean-worker-fatality",
+   "title": "Worker Falls to His Death During Block Transport at Hanwha Ocean Geoje",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "underwater-drone-tech",
+   "title": "Russian university tests flight-capable underwater drone",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 0,
+   "story": "none",
+   "title": "Street racing with multiple cars on Fernleaf Court, Atlanta GA",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "india-mine-blast",
+   "title": "Bengal mine blast: Rescue operations enter 15th day, 20 workers feared trapped as dewatering continues",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "india-mine-blast",
+   "title": "Bengal mine blast: Rescue operations enter day 15, 20 still feared trapped",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 35,
+   "story": "ship-launches-2026",
+   "title": "Semi-submersible Vessel \"Xiang Qing Kou\" Embarks on Maiden Voyage to Transport Floating Power Plant",
+   "us": false
   }
  ],
  "morning_sent": false,
