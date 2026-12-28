@@ -1,5 +1,5 @@
 {
- "ai_calls": 258,
+ "ai_calls": 260,
  "alerts": [],
  "blocked": [
   {
@@ -2664,6 +2664,27 @@
    "story": "indonesia-maritime-accidents",
    "title": "Indonesian Freighter Sinks Off Bali, Eight Rescued",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "cruise-passenger-theft",
+   "title": "Cruise guest arrested for allegedly stealing $23K Rolex from jewelry store on ship",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "coast-guard-rescue-sandusky",
+   "title": "Coast Guard Helicopter Pulls Two Teens From Disabled Boat In Sandusky Bay",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "local-fire-accident",
+   "title": "Tinsel Trail Christmas tree catches fire in Huntsville",
+   "us": true
   }
  ],
  "learned": [
