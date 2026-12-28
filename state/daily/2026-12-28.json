@@ -1,5 +1,5 @@
 {
- "ai_calls": 171,
+ "ai_calls": 172,
  "alerts": [],
  "blocked": [
   {
@@ -491,6 +491,11 @@
    "conf": 100,
    "reason": "US military strikes on a foreign target.",
    "title": "The US explained its strikes on Cuba – how real was the threat that Washington had declared?"
+  },
+  {
+   "conf": 90,
+   "reason": "Military strikes on Cuba involving maritime commerce threats",
+   "title": "Trump administration cites threats to Louisiana commerce in Cuba strikes"
   }
  ],
  "items": [
@@ -1858,6 +1863,13 @@
    "story": "titanic-historical-reference",
    "title": "Listen: MJay Releases THE SECRET OF THE TITANIC, an Original Sung-Through Musical on the 1912 Sinking",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "assam-tanker-bus-collision",
+   "title": "Assam: Several injured as Ultra bus collides head-on with tanker in Bongara",
+   "us": false
   }
  ],
  "learned": [

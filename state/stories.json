@@ -639,19 +639,20 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-28T12:41:19+00:00",
+  "brk_at": "2026-12-28T14:28:46+00:00",
   "brk_score": 25,
   "first_seen": "2026-12-28T12:31:34+00:00",
   "headlines": [
    "Several Injured as Bus Collides Head-On With Tanker in Assam’s Bongara",
-   "Palasbari Bus Accident: Several Injured as Ultra Bus Driver Flees After Tanker Collision"
+   "Palasbari Bus Accident: Several Injured as Ultra Bus Driver Flees After Tanker Collision",
+   "Assam: Several injured as Ultra bus collides head-on with tanker in Bongara"
   ],
   "hot": null,
-  "last_seen": "2026-12-28T12:41:19+00:00",
+  "last_seen": "2026-12-28T14:28:46+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcEdxWmo0ZkRnSEp1S2d5Z3JXT1F3ZDFUUXFvZHdnU2FSUlBhaG5hWUMyNUhNZmpPVnBISVJpMHFxLVJpT3dQUVhtSHF5ZGMzTFVybjBpOHhsd0MzMGpqd0EyZVhKRHVxNEo1YmZlbjZjM0tfQWRsblNYdXplNGxLMlVPUXF0bHR4cFpKWFU3UnphNjZjSjBlWHJ5dnZESHZ0TlFYT0NIQQ?oc=5",
-   "published": "2026-12-28T12:30:52+00:00",
-   "title": "Several Injured as Bus Collides Head-On With Tanker in Assam’s Bongara"
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQM2RvN1dRN1JWbkxERGVCdUJzLVo0cUczdk9ZQmJVRk5lbUhxckVOSXZxUnZHTDJDLXc5S3N2cThwbHNMYTFGcTdYM19SdWRaOVF2Z3JzUWhELWJBQTh2UnY0SUVBUGZnLU8tX2lNUVZJM3lXMXFhcm4yazVXZW1GbDZwT045N0pObkJ5MkQyTVZSaW5IUkZXdE5mSGJIZWh2ZDJNeXhWOW96cHhITS05cHlXaEs5TGZYbVHSAboBQVVfeXFMTWFqc1Y3b0ZwQVNKcjh1WjhwLWRHWHBua1BzQUdHc3NqQm1wdEtUX0o2NXp5OWRFMDNzSzg3b01lZndvYUlCNERUaVFWMXdqNTY1VVVYLUxMeFdEZG5jQ3o0SWdSVXYyZllWeHlxMGZWaGo1OFJ3LVR1VE5KSkxBMVhFSXJvWEJnVWx2Yk8zTWZibEVsbW1nOUh2dTh6SjU2eE5VVFcwM05jWER4OVdYaEhaeVFrWjlxRlZ3?oc=5",
+   "published": "2026-12-28T12:54:42+00:00",
+   "title": "Assam: Several injured as Ultra bus collides head-on with tanker in Bongara"
   },
   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcEdxWmo0ZkRnSEp1S2d5Z3JXT1F3ZDFUUXFvZHdnU2FSUlBhaG5hWUMyNUhNZmpPVnBISVJpMHFxLVJpT3dQUVhtSHF5ZGMzTFVybjBpOHhsd0MzMGpqd0EyZVhKRHVxNEo1YmZlbjZjM0tfQWRsblNYdXplNGxLMlVPUXF0bHR4cFpKWFU3UnphNjZjSjBlWHJ5dnZESHZ0TlFYT0NIQQ?oc=5",
   "names": [],
@@ -666,12 +667,18 @@
     "published": "2026-12-28T12:21:09+00:00",
     "source": "The Sentinel - of this Land, for its People",
     "trade": false
+   },
+   {
+    "published": "2026-12-28T12:54:42+00:00",
+    "source": "NE NOW",
+    "trade": false
    }
   ],
   "score": 25,
   "sources": [
    "G Plus News",
-   "The Sentinel - of this Land, for its People"
+   "The Sentinel - of this Land, for its People",
+   "NE NOW"
   ],
   "title": "Several Injured as Bus Collides Head-On With Tanker in Assam’s Bongara",
   "topic": "Tanker bus collision",
@@ -5334,40 +5341,6 @@
   "title": "Disney Wish Turns Around Shortly After Leaving Port Canaveral",
   "topic": "Disney Wish return",
   "us": true
- },
- "domestic-assault-incident": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -62,
-  "first_seen": "2026-12-21T14:21:06+00:00",
-  "headlines": [
-   "Father Brutally Beats Two Young Sons; Both Injured, One Suffers Broken Arm"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-21T14:21:06+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUWw0RDlJTV9RckpvWm5Ha3BvYUZ5YVhJNlZVN3VDZTZSdUZVTFVPSFFBbU5xYlhWbVExODBRaElnZ2d6OVlqVFBBcGJfR01aeDRQZWJlcVBBcDBDUHZVY2VRVk0wSDBfRjQ4SVZVV3lMamJPQlBBaUNyb1c5WkFRazcxTnk5TFlHdVY4aUxmRjVITjc4U3lLN3Rn?oc=5",
-   "published": "2026-12-21T08:09:19+00:00",
-   "title": "Father Brutally Beats Two Young Sons; Both Injured, One Suffers Broken Arm"
-  },
-  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUWw0RDlJTV9RckpvWm5Ha3BvYUZ5YVhJNlZVN3VDZTZSdUZVTFVPSFFBbU5xYlhWbVExODBRaElnZ2d6OVlqVFBBcGJfR01aeDRQZWJlcVBBcDBDUHZVY2VRVk0wSDBfRjQ4SVZVV3lMamJPQlBBaUNyb1c5WkFRazcxTnk5TFlHdVY4aUxmRjVITjc4U3lLN3Rn?oc=5",
-  "names": [],
-  "one_line": "A father brutally beats his two young sons, leaving one with a broken arm.",
-  "recent": [
-   {
-    "published": "2026-12-21T08:09:19+00:00",
-    "source": "UrduPoint",
-    "trade": false
-   }
-  ],
-  "score": 0,
-  "sources": [
-   "UrduPoint"
-  ],
-  "title": "Father Brutally Beats Two Young Sons; Both Injured, One Suffers Broken Arm",
-  "topic": "Domestic assault incident",
-  "us": false
  },
  "dominican-republic-drug-seizures": {
   "alerted": null,
@@ -13372,42 +13345,6 @@
   "title": "Port Otago's new dredger departs for New Zealand on delivery voyage",
   "topic": "New dredger delivery",
   "us": false
- },
- "portland-residential-alarm": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-21T14:21:06+00:00",
-  "brk_score": 0,
-  "eff": -62,
-  "first_seen": "2026-12-21T14:21:06+00:00",
-  "headlines": [
-   "Residential alarm on Southwest 25th Avenue, Portland OR"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-21T14:21:06+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQLVpMUVg3bGM5a0VEYnM4Undjd0ZxTEkyWURKeDZfMHQ5VTFXZlRiSWIyQUF4eHc1VXB2WjBBUnRMczlQa1FKUE53YWt5aVRvZlB1Q0o3RW1WOFhQU2pKb2pOQXlsSzB6bENQcDlPSV95MVd6UnZqc1BORTRTNHlkVFJZZnBqYURTVlp3N2VVbExQU2ozQjZhUXQtbzVDSEJUUVM5RXhIYVpGMEZwSS1qMEJB?oc=5",
-   "published": "2026-12-21T09:59:09+00:00",
-   "title": "Residential alarm on Southwest 25th Avenue, Portland OR"
-  },
-  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQLVpMUVg3bGM5a0VEYnM4Undjd0ZxTEkyWURKeDZfMHQ5VTFXZlRiSWIyQUF4eHc1VXB2WjBBUnRMczlQa1FKUE53YWt5aVRvZlB1Q0o3RW1WOFhQU2pKb2pOQXlsSzB6bENQcDlPSV95MVd6UnZqc1BORTRTNHlkVFJZZnBqYURTVlp3N2VVbExQU2ozQjZhUXQtbzVDSEJUUVM5RXhIYVpGMEZwSS1qMEJB?oc=5",
-  "names": [],
-  "one_line": "Emergency services responded to a residential alarm on Southwest 25th Avenue in Portland, Oregon.",
-  "recent": [
-   {
-    "published": "2026-12-21T09:59:09+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 0,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Residential alarm on Southwest 25th Avenue, Portland OR",
-  "topic": "Residential alarm Portland OR",
-  "us": true
  },
  "poseidon-vs-quark-expeditions": {
   "alerted": null,
