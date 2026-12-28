@@ -1,5 +1,5 @@
 {
- "ai_calls": 10,
+ "ai_calls": 12,
  "alerts": [],
  "blocked": [
   {
@@ -71,6 +71,11 @@
    "conf": 100,
    "reason": "Political justification for ongoing military conflict.",
    "title": "Trump said Cuba's drones and weapons were a threat"
+  },
+  {
+   "conf": 85,
+   "reason": "Attacks on tankers in a volatile region often linked to regional conflict or shadow fleet activity",
+   "title": "Xinde Daily Brief | Second Tanker Hit off Jubail in Two Days; IMO Confirms Two Deaths on Al Tarf; COSCO Shareholders to Vote on 36 VLCCs"
   }
  ],
  "items": [
@@ -128,6 +133,20 @@
    "score": 50,
    "story": "ancient-shipwreck-discovery",
    "title": "Heavy waves expose centuries-old shipwreck in Hoi An",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "drug-seizure-vessel",
+   "title": "Shadowy Tug Seized After Leaving West Africa with 1.5 Tonnes of Cocaine",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "water-taxi-capsizing-st-kitts",
+   "title": "One Dead After Water Taxi Collides With Superyacht Tender off St. Kitts",
    "us": false
   }
  ],
