@@ -1,5 +1,5 @@
 {
- "ai_calls": 169,
+ "ai_calls": 171,
  "alerts": [],
  "blocked": [
   {
@@ -481,6 +481,16 @@
    "conf": 100,
    "reason": "US naval presence in conflict zone",
    "title": "US sends warship near Cuba's coast: What is Trump planning?"
+  },
+  {
+   "conf": 100,
+   "reason": "US military strikes on a foreign target.",
+   "title": "Incoming White House press secretary Waltz says U.S. strikes on Cuba eliminated potential threats to Florida nuclear plants, nearly 20 million Americans"
+  },
+  {
+   "conf": 100,
+   "reason": "US military strikes on a foreign target.",
+   "title": "The US explained its strikes on Cuba – how real was the threat that Washington had declared?"
   }
  ],
  "items": [
@@ -1813,6 +1823,50 @@
    "story": "local-fire-accident",
    "title": "Carmel quarry water level down about 85 feet as city releases White River flood review",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "drug-seizure-vessel",
+   "title": "1.5 Tonnes of Cocaine: NACOC explains suspicious vessel movements",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "drug-seizure-vessel",
+   "title": "Cocaine on tug from Takoradi was likely loaded at sea, not in Ghana, NACOC says",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "cruise-news-roundup-dec-2026",
+   "title": "MSC Adjusts Seaview Itineraries in South America Due to Technical Issue",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 35,
+   "story": "none",
+   "title": "6 Hurt In Mass Shooting | Deadly SWAT Standoff | Boat Found Adrift | Plane Runs Off Runway: NorCal In Brief",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "titanic-historical-reference",
+   "title": "Listen: MJay Releases THE SECRET OF THE TITANIC, an Original Sung-Through Musical on the 1912 Sinking",
+   "us": true
+  }
+ ],
+ "learned": [
+  {
+   "first_outlets": [],
+   "known_before_video": false,
+   "news_lead_hours": null,
+   "story": "billionaire-superyacht-lawsuit",
+   "video": "Superaycht Involved in Multiple Incidents and MASSIVE lawsuit Finally Sold | SY "
   }
  ],
  "morning_sent": true,
