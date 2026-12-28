@@ -1,4 +1,4 @@
-# News board — Mon 28 Dec 23:57 Vilnius
+# News board — Tue 29 Dec 00:27 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -14,13 +14,13 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 16 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMigAFBVV95cUxNV0N1bDRGdUpJc1V0ODZhWVhvbGM5MGhqWWlkM3JRa0JGVUlOLWNHRDJiczJ3S1VGSmNKU25MZ3JmbUtyeWxYOW45T1l2aGlkSjMwNG1EVXFPd2hMdk1ha1JnYmxIUnRQYmloQjlZc01PcXphVlNZWU1pOWdSTG90VQ?oc=5)
 - **47** 📹 **Train elephant collision** — A passenger train derailed in Jharkhand after striking a herd of elephants, killing one.
   - Angle: Passenger train derails after hitting elephant herd in India · Show: derailed train
-  - 10 outlets · first report 39 h ago · [news](https://news.google.com/rss/articles/CBMirwFBVV95cUxObjZrQktNMXBxOVZ4Z3IzZjljMk9DdXVOcVZNbF8zTXNlRTZUTUg3ZVl4a19vVU92UE8xSFVpOE1aanlIYUctNG54Wk9TWUFVZ2ZuNGlNVUd2WjU2Z2Y1UGZqTDN0VmRkaU5lUUUtSzJJVkltV2llaFp3Qzh1RG9yYy1pb1ZESURWY1VudG9UN0hlZlEyR1IwQ1Bia0xaVnk3dENUakkzc3FVcEJaR1lN?oc=5)
+  - 10 outlets · first report 40 h ago · [news](https://news.google.com/rss/articles/CBMirwFBVV95cUxObjZrQktNMXBxOVZ4Z3IzZjljMk9DdXVOcVZNbF8zTXNlRTZUTUg3ZVl4a19vVU92UE8xSFVpOE1aanlIYUctNG54Wk9TWUFVZ2ZuNGlNVUd2WjU2Z2Y1UGZqTDN0VmRkaU5lUUUtSzJJVkltV2llaFp3Qzh1RG9yYy1pb1ZESURWY1VudG9UN0hlZlEyR1IwQ1Bia0xaVnk3dENUakkzc3FVcEJaR1lN?oc=5)
 - **41** 📹 **Lahad Datu crocodile attack** — The body of a fisherman was recovered following a suspected crocodile attack in Lahad Datu.
   - Angle: Fisherman killed in crocodile attack · Show: recovery scene
-  - 3 outlets · first report 39 h ago · [news](https://news.google.com/rss/articles/CBMinwFBVV95cUxNb2N1eUpwX0U2NTdiTHJkZHZkU0hiX1ZqcDVGb05DbjA5ZGNkSlo5bFd3OE9ELU5PcmVkQi1PUl9XTlkyYU1STzg4T0Nhcml0UG9pZHdUakttMzI5dDhNeWdnZmQxZ2ctR0tFVzUxWnhaemI0U1V4NG5zOGZjd2RZQlZBc2pZd0xBck9tcDlJOFFENHQ3YjRCVlhmV0RoUTQ?oc=5)
+  - 3 outlets · first report 40 h ago · [news](https://news.google.com/rss/articles/CBMinwFBVV95cUxNb2N1eUpwX0U2NTdiTHJkZHZkU0hiX1ZqcDVGb05DbjA5ZGNkSlo5bFd3OE9ELU5PcmVkQi1PUl9XTlkyYU1STzg4T0Nhcml0UG9pZHdUakttMzI5dDhNeWdnZmQxZ2ctR0tFVzUxWnhaemI0U1V4NG5zOGZjd2RZQlZBc2pZd0xBck9tcDlJOFFENHQ3YjRCVlhmV0RoUTQ?oc=5)
 - **41** 📹 **Elephant train collision** — An elephant was killed and train services were affected after a passenger train hit a herd in Jharkhand, India.
   - Angle: Elephant killed after train hits herd in India · Show: train scene
-  - 8 outlets · first report 39 h ago · [news](https://news.google.com/rss/articles/CBMirwFBVV95cUxObjZrQktNMXBxOVZ4Z3IzZjljMk9DdXVOcVZNbF8zTXNlRTZUTUg3ZVl4a19vVU92UE8xSFVpOE1aanlIYUctNG54Wk9TWUFVZ2ZuNGlNVUd2WjU2Z2Y1UGZqTDN0VmRkaU5lUUUtSzJJVkltV2llaFp3Qzh1RG9yYy1pb1ZESURWY1VudG9UN0hlZlEyR1IwQ1Bia0xaVnk3dENUakkzc3FVcEJaR1lN?oc=5)
+  - 8 outlets · first report 40 h ago · [news](https://news.google.com/rss/articles/CBMirwFBVV95cUxObjZrQktNMXBxOVZ4Z3IzZjljMk9DdXVOcVZNbF8zTXNlRTZUTUg3ZVl4a19vVU92UE8xSFVpOE1aanlIYUctNG54Wk9TWUFVZ2ZuNGlNVUd2WjU2Z2Y1UGZqTDN0VmRkaU5lUUUtSzJJVkltV2llaFp3Qzh1RG9yYy1pb1ZESURWY1VudG9UN0hlZlEyR1IwQ1Bia0xaVnk3dENUakkzc3FVcEJaR1lN?oc=5)
 - **41** 📹 **Train hits elephant herd** — An elephant was killed and a train partially derailed after hitting a herd in Jharkhand, India.
   - Angle: Train hits elephant herd in Jharkhand · Show: derailed train photos
-  - 4 outlets · first report 39 h ago · [news](https://news.google.com/rss/articles/CBMirwFBVV95cUxObjZrQktNMXBxOVZ4Z3IzZjljMk9DdXVOcVZNbF8zTXNlRTZUTUg3ZVl4a19vVU92UE8xSFVpOE1aanlIYUctNG54Wk9TWUFVZ2ZuNGlNVUd2WjU2Z2Y1UGZqTDN0VmRkaU5lUUUtSzJJVkltV2llaFp3Qzh1RG9yYy1pb1ZESURWY1VudG9UN0hlZlEyR1IwQ1Bia0xaVnk3dENUakkzc3FVcEJaR1lN?oc=5)
+  - 4 outlets · first report 40 h ago · [news](https://news.google.com/rss/articles/CBMirwFBVV95cUxObjZrQktNMXBxOVZ4Z3IzZjljMk9DdXVOcVZNbF8zTXNlRTZUTUg3ZVl4a19vVU92UE8xSFVpOE1aanlIYUctNG54Wk9TWUFVZ2ZuNGlNVUd2WjU2Z2Y1UGZqTDN0VmRkaU5lUUUtSzJJVkltV2llaFp3Qzh1RG9yYy1pb1ZESURWY1VudG9UN0hlZlEyR1IwQ1Bia0xaVnk3dENUakkzc3FVcEJaR1lN?oc=5)
