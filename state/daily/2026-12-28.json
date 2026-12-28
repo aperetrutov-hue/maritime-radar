@@ -1,5 +1,5 @@
 {
- "ai_calls": 260,
+ "ai_calls": 261,
  "alerts": [],
  "blocked": [
   {
@@ -2684,6 +2684,13 @@
    "score": 15,
    "story": "local-fire-accident",
    "title": "Tinsel Trail Christmas tree catches fire in Huntsville",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "local-fire-accident",
+   "title": "Fire Damages Oceania Cruise Ship Under Construction in Italy",
    "us": true
   }
  ],
