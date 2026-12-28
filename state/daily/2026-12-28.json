@@ -1,5 +1,5 @@
 {
- "ai_calls": 119,
+ "ai_calls": 123,
  "alerts": [],
  "blocked": [
   {
@@ -271,6 +271,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Putin’s Secret Getaways and a $100,000 Mechanical Shark Exposed by His Own Bodyguard"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Two killed after Saudi attack on Houthi-controlled Yemen port"
   }
  ],
  "items": [

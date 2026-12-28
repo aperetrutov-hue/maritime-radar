@@ -1184,12 +1184,12 @@
   "added": "2026-12-23T10:19:24+00:00",
   "first": "2026-12-21T20:45:19+00:00",
   "last_check": "2026-12-28T06:48:51+00:00",
-  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZTJ6MmQzSHNYSWhzR0I3cmFGbDczdXhxQ0tUR1pidjJtUVV3a0FHWHhJSU8xSHJtd09qcmZEVkZmT3A3WHViVWYzUWFwMmZLUnJvRjZWQ2dpeFgxNEwtRlhhRTA3cnNYeUtXLVpFeU83TnNMYTR5ZV8ycldWOUgtYmNwMXJaMExCWVh0YzIxd1dCek12VVVv?oc=5",
-  "next": "rescue operation update",
+  "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNNEhqb090eDE0YjV3UkZ1TXBtNXhKMjNJcTZyRG05MXgxdFowbVlFM3VSb053ZFd4UjR2X3JveDhseTdCMHMxSG9ncnJScGVSNC1VYkNKZ21UWTRnUXVwYVRpVWNUMU5NTV91djR2MTJNa1ZWRTJITndwSkRMUWpzeUdIYTJ4OU5PRGVhdjhZd3RiS1AxbTRwY2hjX1NhNmJ4Ukl5cHZxTUx3ZU9wVHc3OTdwal9CRlJtckgySjJuMlFKcVR2RGt1TGtWVnZWM2RGUDNrREVzeXg0anfSAeIBQVVfeXFMTUFBQVd1eVlCMVFWRFgyVlBqX2NxQ1BxaEI0eW1aT1EwN1gtWERsTGx2YmM4S3VYVnJJU29lVlM1MXBTcEROcmhqam5ld0s5X2d3d3FUZ1ZmRzVLWUJjOUVCdlJiX295emNQelJMT0I4X3dkcFJNRDAzdnNOU2lxT2hFQjVfNlh1N2JLVWRnbGR5Rzk2TEpCNk9FWGR3VkJvSFU1cU81WkxfTmhZSXU5YUhqVlVhU0tTbHNpRF9KczQxbS1kSm0yNERTTHJ1SVp0Yk1sSGdpZURtRUdaVkdFOWZBdw?oc=5",
+  "next": "Rescue operation conclusion",
   "next_date": "2026-12-28",
   "niche": "DISASTER",
-  "one_line": "This report reviews the history of major mining disasters in India, including the Chinakuri incident.",
-  "topic": "Chinakuri mine disaster history",
+  "one_line": "Rescue operations continue for the 15th day at the Chinakuri mine, where 20 workers remain trapped.",
+  "topic": "Chinakuri mine disaster",
   "waves": [
    {
     "at": "2026-12-23T10:19:24+00:00",
@@ -2374,14 +2374,24 @@
    "super-el-nino-noreaster"
   ],
   "first": "2026-12-26T16:14:37+00:00",
-  "last_check": "2026-12-26T21:56:37+00:00",
+  "last_check": "2026-12-28T09:45:36+00:00",
   "link": "https://youtu.be/KwhvqtwYiWk",
-  "next": "landfall",
-  "next_date": "2026-12-28",
+  "next": "Actual landfall and damage reports",
+  "next_date": "2026-12-29",
   "niche": "WEATHER",
   "one_line": "A potential bomb cyclone fueled by Super El Niño threatens 60 million Americans with rain and snow.",
   "topic": "Bomb cyclone storm",
-  "waves": []
+  "waves": [
+   {
+    "at": "2026-12-28T09:45:36+00:00",
+    "headline": "State of emergency declared as nor'easter threatens 60M+ with rain, snow as bomb cyclone potential looms",
+    "kind": "other",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOT3BpNTJRMVRSV29Kd0xOWUppaktxeldXa0dWbHZ6dVNsWXJxYXdSY1FKY2Q4VnpyLW1tUTdnM1lXLTZQWDdZR1EtTjgzc2JYS3JKcDBJMnptN0w2Y05ua2NXX1BubUYtVkZhcXlWaWc2VFAtZXFEMW16RFlOMUlFbTc4RnJ4M3QwSzg4aGtBUUpsRmZsUXfSAZsBQVVfeXFMTmQ0UHFqUG1KSWVvYVpFOFpMWWQwY0hqV19iM1dPanlfVllld2FGRVlzU0NyQkpTYzVveHhXV0FLSXFCdGpiMjdxQnhEb2ZJMFZfX3ZXZXd3ZlJENTJldkRXQjhiYXBaUzcyOTZUbjV0U1NIdTg5a29GSUlTcHRZaXNfVlVvcU9oeUlDNHFRS1Y5YzlYazhpV2NfZ0k?oc=5",
+    "outlets": 1,
+    "size": 7,
+    "what": "A state of emergency has been declared in anticipation of a bomb cyclone threatening 60 million people with severe weather."
+   }
+  ]
  },
  "brooklyn-building-collapse": {
   "added": "2026-12-21T00:01:02+00:00",
@@ -3976,7 +3986,7 @@
  "christmas-storm-tornadoes": {
   "added": "2026-12-23T15:17:34+00:00",
   "first": "2026-12-23T11:35:07+00:00",
-  "last_check": "2026-12-26T19:59:13+00:00",
+  "last_check": "2026-12-28T09:45:36+00:00",
   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOV3ZXU3pyZWxldlAyMHVJQ1F5Z0tGSW1Kby1jZFROeUJFRHZlSTlnWE1lS3VyMDJfeV9oY29jR1lodFl0U1R1cklDUjkzZHFDUGlpSW5waXF5R3FOS2lmbU1HenBfTEhfRTA3SS1yZkVDbjNnNjRfN0dQZXg5S1lZdDdsM3VnVWN3S3Q5RnliYjRheDZXS05CUEVKbFNqajhQblRGampocTVfNkd4dlVDUlhnZXU?oc=5",
   "next": "damage assessment",
   "next_date": "2026-12-24",
@@ -5108,7 +5118,7 @@
  "delhi-dtc-bus-crash": {
   "added": "2026-12-21T16:06:26+00:00",
   "first": "2026-12-21T08:54:02+00:00",
-  "last_check": "2026-12-26T20:28:22+00:00",
+  "last_check": "2026-12-28T09:45:36+00:00",
   "link": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxOa2NnWWRUc3hxOHpIaDAtTkVHVXJMVGtJZ25ZM3hlSm1mYU96a3RzYURSM0FmcF9CWVZiT3lFdWpHU2o2Q3NhaFY4bGZtVjV5Y1pvNWNFaWt2MEpCWi0wYWRkNHNDMGszU1ZVT1dnejJfcjh6MXV3dnZYRXdXTWVNcXZSTUxmMzZ6TFl6Q3BaVVNpZTJ0THhLTWMyTHpJUVhMZ1hTMmlYR19VT3BBM0VNQktZTTNlV1o3Qy1yNTdSLVR4dzl3aVN5ZHNtM2RrRWJWXzlDdjEweHk0MHB0NDFaTlJJaEY2aVFYalFyUUp6S1pONXZodldXeDM0RmpNbVJuaDQ5ZW1mRzdSX2QwZC1Fd2pwMk9raVRram5LUFRKZmliMWh6WE1XcHlYMnFFSnpvbG1scy1HSWk2MWdpOFdBZnVZeDdzOUpfR0ZobXNteHBVVktaZmEzRmNrWk1VUm91bl9J0gHoAkFVX3lxTE1YcWoyX3lEMUNkNm15TWc0Mm44anhCbl9hb0FPNzFZQ1pQZE9BQkpXeVhOTkUtVnR3YlJpMjVaY0VrdzczemxHUDdvbEV1dnlEaWpUYy1nLWY3alRXZzl6Z2h3YWJseDlfdzZvM0FaSHZHRnRrQVYzMDdVUGhaTWwxSDZIbkRjMEUtZlJUV3Y1bWdjR1FDXzBZMFN3T1pTNFFvNUpfYXVpZTBleEFfZ2RnZm9iUXdmOTJhV3RVRlVZbkktZlAtVEpNTGJ6SWptUjJDYk9QRG0yajFqSHhJYVo1MjZ3LTRfUG1VZVhaZ3k1WUt3YlpPU3RPYTB1cjMxVDJEQ2xDU25DOHBvLU1leEV2TVN0dG5UV3lkcm1ySGl2aHp6V0xxLUpKSWZXTHFCYlRpN25JdDlVOVRuQ0RSWkdtWnNZams4VXhPSk5adG00QnNVbGpuYXpXLWdoZ3VsbFJBZWg1Ul9TNw?oc=5",
   "next": "Police arrest report",
   "next_date": "2026-12-27",
@@ -9983,7 +9993,7 @@
   "next": "NTSB preliminary report",
   "next_date": "2027-01-28",
   "niche": "ENG",
-  "one_line": "New 3D reconstruction details released regarding the Laredo warehouse collapse.",
+  "one_line": "A warehouse collapse in Laredo is analyzed in a new 3D reconstruction.",
   "topic": "Laredo warehouse collapse",
   "waves": [
    {
@@ -10948,11 +10958,11 @@
   "added": "2026-12-28T08:47:07+00:00",
   "first": "2026-12-28T05:13:33+00:00",
   "last_check": "2026-12-28T08:47:07+00:00",
-  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWkZIZzNablZISXJUOVVUVU83b1p1N1NROFlGbzVMbUhoMzVpOXlqU2NDY1VycE4zT0FCdXE0OTVOQ2YwdUFGZkpuNmdMazZSenhiVi0tdW90WTczVmJhX29QeU9ieXRyZnhUX204VlNuaVJvX0ZCMHlneUhKcU9ieHpSYmFhRmdaMHl6U2ZaVTh4Ukx30gGaAUFVX3lxTE1raEZjS09MTTZoaE9ocEk5LUZBWGlwcURRRXowQjU0V0tqaktMcVJiZDdLZzRzQmVzMEEwUm9ITDJOV2JRMUtRZnBQQ0gyV1l5T3Y3LUxnVTN4SEJQcEJlVy1XMWhqaEYzdEtUQ1ZCd3lDTEdubzlmYnFndi1jQTZBRGtIbC10dkN3X2R6aWQ2Um9yelQtdGswN1E?oc=5",
-  "next": "rescue operation update",
+  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRF9mSnc0YjdzejM1dklxdTlVSjRZaDZQU0NZWGJseGQ5X2F4Skl2dURQNzUza29mQUJVSExjSlpwWVh0Ylo2ZTRhZWxUNnBySDh3TTNZS1hTZE9LTnNuTnllcUx2ZmpZWDNrVXhvaDdqSTlmOW1LQjB2WENSRDByU2pCSWhnZy1mbS1FdmpHRFNGaWdPdWV2Y3JBcVpCcXY5UUdMN0ZDZ2ExOXJ0US1XcWEwSW9BdTNGVDlfcGVtSUFYUGt1aEVhbkZGWQ?oc=5",
+  "next": "search and rescue update",
   "next_date": "2026-12-29",
   "niche": "ENG",
-  "one_line": "An apartment building collapsed in Leverkusen, Germany, leaving 11 people missing and at least one dead.",
+  "one_line": "An apartment building collapse in Leverkusen, Germany, has left at least one person dead and 11 missing.",
   "topic": "Leverkusen building collapse",
   "waves": [
    {
@@ -12779,11 +12789,11 @@
   "added": "2026-12-27T12:44:54+00:00",
   "first": "2026-12-27T05:41:00+00:00",
   "last_check": "2026-12-27T12:44:54+00:00",
-  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMGxZbW5NVXhzdVdoQjZqdXdMZE53cV8yVGlGcW9QdWhyb1FEY0hpODFsMEtSOWlpbjRJRG5TekFoQm5jVEZDWkxkajFvSm1udjIwRy1XOHg2ZU85N0N5UkwxRmdGLTlNZWxqQmpwTUEwd3M0QmZIV2lnM0k1RHMtYUEtMW9MeThmelE?oc=5",
-  "next": "investigation report",
-  "next_date": "2027-01-27",
+  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOejctRmxlQXVremlRc1pEeEJEWmNkaUZEVVdGOUJuN0dkYUJGWXMtSVE1QWZNeVpzTjNhS1pYYWt0R1JPeHowU2YxN09pZHZnRTVlc2dsSXl3VkFDVU1wYnpkNzZYTFk3Z3NWelVGSmRkQklpek5EV2NOSXlZYl9qakEtbklSdjVka0VSUGF2d25uRDdpZ2fSAZsBQVVfeXFMUFoxbmZiRzhVa29Bc1NFMGdEZGl6d3hNSEtYMmJUR2J6c3hyS25wc0lmSHBCNFNQRktlcTBkMUFBMVluNkhyUGxGYXpPblZVRTliZGVPNnZ2SERUM2MxNU5WRFh1dTBESExfT0tQMzZ5a2VweTZfbzMxSXBLczI5dzNpemdtbDRkUnF3eTBZaUZMbEt4WDVJQ1NTdlU?oc=5",
+  "next": "NTSB-style investigation report",
+  "next_date": "2027-01-28",
   "niche": "FLIGHT",
-  "one_line": "A helicopter crash on a Nepal mountain killed all 4 people on board.",
+  "one_line": "Four people were killed in a helicopter crash in Nepal's Dolakha district.",
   "topic": "Nepal helicopter crash",
   "waves": [
    {
@@ -13035,6 +13045,7 @@
   "added": "2026-12-28T00:28:12+00:00",
   "aka": [
    "christmas-2026-noreaster",
+   "nj-nor-easter-storm",
    "us-noreaster-december-2026"
   ],
   "first": "2026-12-27T21:10:55+00:00",
@@ -14054,7 +14065,7 @@
  "our-california-levee": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-12-01T00:00:00+00:00",
-  "last_check": "2026-12-28T03:23:36+00:00",
+  "last_check": "2026-12-28T09:45:36+00:00",
   "niche": "ENG",
   "one_line": "California levee broke during the record 2026 El Nino storms",
   "ours": true,
@@ -18013,7 +18024,7 @@
  "snowstorm-harrowing-drive": {
   "added": "2026-12-23T14:42:54+00:00",
   "first": "2026-12-22T15:36:54+00:00",
-  "last_check": "2026-12-26T19:30:02+00:00",
+  "last_check": "2026-12-28T09:45:36+00:00",
   "link": "https://youtu.be/ewOS-rjWLWQ",
   "niche": "WEATHER",
   "one_line": "Dashcam footage shows a harrowing drive through a massive snowstorm.",
@@ -18073,7 +18084,7 @@
  "socal-atmospheric-river": {
   "added": "2026-12-23T14:42:54+00:00",
   "first": "2026-12-23T01:12:54+00:00",
-  "last_check": "2026-12-26T19:59:13+00:00",
+  "last_check": "2026-12-28T09:45:36+00:00",
   "link": "https://youtu.be/L8d9hnSvIPQ",
   "next": "landfall",
   "next_date": "2026-12-26",
@@ -19848,7 +19859,7 @@
  "us-bomb-cyclone-forecast": {
   "added": "2026-12-26T20:57:47+00:00",
   "first": "2026-12-26T02:51:21+00:00",
-  "last_check": "2026-12-26T21:27:15+00:00",
+  "last_check": "2026-12-28T09:45:36+00:00",
   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQM2k2SVYxV3JjZ3dKZFFUdFNqQTFaZzZ2eUtZdjFDRTY1cnFaWThIQlZlTmxsNUJLcVJZeUVzWHRrOE5DZ2RiM1VDSm9tNnd4d2lQcml6d1NJekNtZldnMnV6QXFlTnpvQ1VxWTJGbnFMYkM0V1VVMUtyNVNyRXkwYkdvVTVFcHZZZC1Ua19vejlmQWk1b2paMVFyWXZhbkc2NGc?oc=5",
   "next": "landfall",
   "next_date": "2026-12-27",
@@ -19921,7 +19932,7 @@
  "us-christmas-storm-outages": {
   "added": "2026-12-23T14:42:54+00:00",
   "first": "2026-12-22T15:13:19+00:00",
-  "last_check": "2026-12-26T19:59:13+00:00",
+  "last_check": "2026-12-28T09:45:36+00:00",
   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQR09FaFA5UGNFRkZpUlo0X1R3ZmZmdzlDNm56bW9NQlh6SXJ6RmpKWVZrU2ZoaUJIUmw5dWZmRlFQVTMycjc2VTRqWnVScmZHWm5BWHVnWjJHcWFDWUZFY29hRjd2RlRza3BIN3JaUXVCRFBRQ2tBNnlXNmNlTXpzdmcxWUNWakU1SnRPWlZ2Ri1EQQ?oc=5",
   "next": "storm landfall",
   "next_date": "2026-12-28",
@@ -19973,7 +19984,7 @@
    "us-winter-storm-dec-2026"
   ],
   "first": "2026-12-23T12:09:14+00:00",
-  "last_check": "2026-12-26T19:59:13+00:00",
+  "last_check": "2026-12-28T09:45:36+00:00",
   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdUN0OEpseFg1YTBBTUJ0N1pDMHppVUNqblUzRWZRNmNtY29yN2gxWmVNcnR2S2JKTlpMcUU3dXNoRl93d1JwQ3ZRbEx2cnV2TmxKRTlCWlg0UFBpNVg3QUNsR0k2X3hTemFCNlQxQ29ZbEc3R2p3c0FPdnNDbi0xbUpabWlVSkpWLXROSzZGU1hZMnZOZk1YcG5EYWxvLXluN0Y3MGtGck8wOHhL?oc=5",
   "next": "National Weather Service damage survey report",
   "next_date": "2026-12-28",
@@ -20497,7 +20508,7 @@
  "us-winter-storm-tornadoes": {
   "added": "2026-12-23T13:44:00+00:00",
   "first": "2026-12-23T03:45:09+00:00",
-  "last_check": "2026-12-26T19:30:02+00:00",
+  "last_check": "2026-12-28T09:45:36+00:00",
   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQcS1oQWNzOTg1bUFFM2I4Nkk5aW92QnQ4MEVSQVNUTWJWNFhUNXRjTDVpODY0LWtEdTRBbTVIVlVVby1jbUFNNkxZcFZLVm80R2VWTE8yWFNzMWZSaXpiU1laMkZpaGFZeF9SaXcwVHpJaTlkN2hyWUNwSmFVeGlfUXNnX3lSSGFLcVQzR2JEUG5qSnRMSFozOFliRjVMTDhIbk5XbzBMaDhnVUYxYVRuMzVpQjQtTXhWdmlfSkVnc2N3Z1JCcENLVmR4c3pZdjA4WDh0clhLeU1BbXdTSWZ5S21CTVhzVnFPWEQzVEtvajNGVS1oUTFyQ3QtUTJnOUQw?oc=5",
   "niche": "WEATHER",
   "one_line": "",
