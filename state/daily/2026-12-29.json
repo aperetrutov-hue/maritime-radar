@@ -1,0 +1,105 @@
+{
+ "ai_calls": 1,
+ "alerts": [],
+ "blocked": [
+  {
+   "conf": 100,
+   "reason": "US military strikes on Cuba",
+   "title": "Will the Cuba Strikes Embolden America’s Rivals?"
+  },
+  {
+   "conf": 100,
+   "reason": "US military strikes on Cuba",
+   "title": "US strikes Cuba: The Caribbean island explained in maps and charts"
+  },
+  {
+   "conf": 100,
+   "reason": "US military strikes on Cuba",
+   "title": "Trump bombs Cuba, unleashing a new war for the new year"
+  },
+  {
+   "conf": 100,
+   "reason": "US military strikes on Cuba",
+   "title": "Havana Strike Buildup: Sea Base, Tankers and Troops Before U.S. Attack"
+  },
+  {
+   "conf": 100,
+   "reason": "US military strikes on Cuba",
+   "title": "8 Nights of Key West Airspace Warnings Preceded US F-35 Strikes on Cuba, Mirroring Maduro Raid"
+  },
+  {
+   "conf": 100,
+   "reason": "US military strikes on Cuba",
+   "title": "U.S. launches 'precision strike' in military attack on Cuba, Trump says"
+  },
+  {
+   "conf": 100,
+   "reason": "US military strikes on Cuba",
+   "title": "US launches 'precision strike' on Cuba, Trump announces"
+  },
+  {
+   "conf": 100,
+   "reason": "US military strikes on Cuba",
+   "title": "Cruise Ship Captain Addresses Cuba Situation as Vessel Visits Key West"
+  },
+  {
+   "conf": 100,
+   "reason": "US military strikes on Cuba",
+   "title": "How the US carried out precision strike on Cuba"
+  },
+  {
+   "conf": 100,
+   "reason": "US military strikes on Cuba",
+   "title": "Carnival Ships Update Guests on Cuba Situation"
+  },
+  {
+   "conf": 100,
+   "reason": "US military strikes on Cuba",
+   "title": "Ambassador Cruise Line Shares Update on Cuba Developments"
+  },
+  {
+   "conf": 100,
+   "reason": "US military strikes on Cuba",
+   "title": "Metro Detroit cruise ship passenger near Cuba when strike happened"
+  }
+ ],
+ "items": [
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "local-traffic-stop",
+   "title": "Traffic stop and medical call on Congress Street, Troy NY",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "parana-bridge-allision",
+   "title": "Bridge Over Parana River Hit By Barge Tow for Second Time in Three Months",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "cruise-news-roundup-dec-2026",
+   "title": "Seven Seas Prestige Kicks Off Maiden Season in Miami",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "local-fire-accident",
+   "title": "Vehicles parked in airport fire lane, Shreveport LA",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "local-medical-emergency",
+   "title": "Longtime volunteer essential to the Colchester Food Network",
+   "us": false
+  }
+ ],
+ "morning_sent": false,
+ "yt_searches": 0
+}
