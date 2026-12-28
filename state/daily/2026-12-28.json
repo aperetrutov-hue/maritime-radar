@@ -1,5 +1,5 @@
 {
- "ai_calls": 151,
+ "ai_calls": 152,
  "alerts": [],
  "blocked": [
   {
@@ -406,6 +406,11 @@
    "conf": 100,
    "reason": "US military strike on a target in Cuba.",
    "title": "SOUTHCOM and Trump release photos related to U.S. strike’s target in Cuba"
+  },
+  {
+   "conf": 80,
+   "reason": "Follow-up on a legal case involving a ship detained in a conflict-adjacent region.",
+   "title": "India allows MSC Elsa 3 captain and chief engineer to return home"
   }
  ],
  "items": [
@@ -1612,6 +1617,48 @@
    "story": "coral-princess-overboard",
    "title": "Cruise News Today: Coral Princess Overboard Rescue, Princess Payment Emails and MSC Seascape Credits",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "cruise-news-roundup-dec-2026",
+   "title": "Cruise News: Passenger Overboard, Scam Emails, MSC Credit",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "philippines-boat-rescue-dec-2026",
+   "title": "Bach Long Vi Border Post joins rescue of distressed fishing vessel",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "coron-ferry-fire",
+   "title": "Tourist boat sinks off Coron; 22 rescued",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "none",
+   "title": "Eric Dane and how he discovered ALS: he couldn't hold chopsticks and two years later the disease ended his life",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "abandoned-ship-wages",
+   "title": "Abandoned seafarers face food shortages as flag State rejects vessel registration",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "drug-seizure-vessel",
+   "title": "Cocaine concealment on ships raises security concerns for crews and owners",
+   "us": false
   }
  ],
  "morning_sent": true,
