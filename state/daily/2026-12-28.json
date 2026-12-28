@@ -1,5 +1,5 @@
 {
- "ai_calls": 189,
+ "ai_calls": 190,
  "alerts": [],
  "blocked": [
   {
@@ -1993,6 +1993,27 @@
    "score": 25,
    "story": "deep-sea-biology-report",
    "title": "Two protected Marshall Islands atolls reveal a remarkable wealth of tropical ocean life",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "pune-tanker-collision",
+   "title": "Tragedy at Janwada bus stop: Speeding water tanker kills 2 sisters, injures 3",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "winter-storm-rescue",
+   "title": "Snowbound Kashmir: Police, Army rescue stranded tourists, ferry patients to hospitals",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 5,
+   "story": "local-fire-accident",
+   "title": "Four of family killed in Darbhanga house fire, TV short circuit suspected",
    "us": false
   }
  ],
