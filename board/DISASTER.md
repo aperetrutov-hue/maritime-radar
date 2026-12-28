@@ -1,4 +1,4 @@
-# News board — Mon 28 Dec 06:51 Vilnius
+# News board — Mon 28 Dec 07:20 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -8,34 +8,31 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 0 outlets · first report 26 h ago · YT best: FOX 5 New York 274K in 5.7h · [news](https://youtu.be/nngAfEwL_0o)
 - **82** 🇺🇸 🎥 **Pacifica king tide flooding** — King tides are causing significant coastal flooding and threatening a seawall in Pacifica, California.
   - Angle: King Tides Pound Pacifica: Seawall Crumbling Under Pressure · Show: king tide flooding
-  - 0 outlets · first report 28 h ago · YT best: KTVU 220K in 18.1h · [news](https://youtu.be/FFD6yqZkI0E)
+  - 0 outlets · first report 29 h ago · YT best: KTVU 220K in 18.1h · [news](https://youtu.be/FFD6yqZkI0E)
 - **72** 🇺🇸 🎥 🟢 open field **Estes Park wildfire** — Mandatory evacuations have been lifted following the containment of a wildfire near Estes Park, Colorado.
   - Angle: Wildfire near Estes Park contained, evacuations lifted · Show: fire aftermath
   - 7 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMinwFBVV95cUxQNWFLcFltd0FCOVRvODZ2V05EVGxoZ3k2SG1FQmJqQ0ZkOVhtYV95OGVSeEFGbGM2ZG4xQVNvQTYteEoyLXFHYWMzWWhRU01vZng4MU5BWjBEeDQzZFpBNkhWZFJRUDUtM1JtQjMwTFozWDJ5U3NyOGVrN1VGU29DZDJNX3Fyb3FxMU5Mek5zVHBxTGtzdnB0MXkzaDFFODg?oc=5)
 - **70** 📹 📨 sent **Australia cyclone deaths** — The death toll from the recent cyclone in Australia has reached 34.
   - Angle: 34 dead in Australian cyclone disaster · Show: storm aftermath
-  - 3 outlets · first report 34 h ago · YT best: 7News Boston 51K in 6.7h · [news](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQNC1KMV9ISW9jb3A0YTNOSDZFN3lBTzlPNWhJc29Ec0lkT2pIN0k3TnFlRWVIRFdKT05kVHRWOGxvOHI3N0pKLUxTbllpcV9wcVluNS1Zb2JYSzlzRXppRllhZ3l6SjdaYS1ET3ZjSEpUZXpGUlpONjRncjhVSFdmWHJHYjFzVlhjTXJOS0hNb180SU42NjhzQTFsWngxeFpXRWE5ME9yUmxNWEFzNTdnT1hkR1FjeU16YjVvX2xNT19wdXJORVdPc2dWdlBRYzlybktacmNCc3NmZFA1M3A0MFRYZXQ1eGlWcWdCX0ZsRlRERnVxdXc?oc=5)
+  - 3 outlets · first report 35 h ago · YT best: 7News Boston 51K in 6.7h · [news](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQNC1KMV9ISW9jb3A0YTNOSDZFN3lBTzlPNWhJc29Ec0lkT2pIN0k3TnFlRWVIRFdKT05kVHRWOGxvOHI3N0pKLUxTbllpcV9wcVluNS1Zb2JYSzlzRXppRllhZ3l6SjdaYS1ET3ZjSEpUZXpGUlpONjRncjhVSFdmWHJHYjFzVlhjTXJOS0hNb180SU42NjhzQTFsWngxeFpXRWE5ME9yUmxNWEFzNTdnT1hkR1FjeU16YjVvX2xNT19wdXJORVdPc2dWdlBRYzlybktacmNCc3NmZFA1M3A0MFRYZXQ1eGlWcWdCX0ZsRlRERnVxdXc?oc=5)
 - **70** 🎥 **Cameroon stadium crush** — At least 21 people were killed in a stadium crush before a concert in Cameroon.
   - Angle: Cameroon concert stampede death toll rises to 21 · Show: crowd crush footage · Next: official inquiry report
-  - 23 outlets · first report 26 h ago · YT best: Al Jazeera English 1K in 0.8h · [news](https://news.google.com/rss/articles/CBMiowFBVV95cUxPWHpuVnAtZ2lxcDFvZjI1amFyMHhpUWc2ejQ0TEJiQmRXRWZqVURaS0hJMnlmNk1udDJ4ZUx2LUd6cDItZF81OGF4MmpyNy0tT3gtcEhOYllNTGFXaWVOU3l5OTBWQWpNWXVndDgtOXBFLTM5cl8xVW5yck5CbGl2TXpUZDgwdnM1ek5vaXBjdmdHVmE2Y1ZfOC00ZXdVeG9GZGk4?oc=5)
+  - 23 outlets · first report 27 h ago · YT best: Al Jazeera English 1K in 0.8h · [news](https://news.google.com/rss/articles/CBMiowFBVV95cUxPWHpuVnAtZ2lxcDFvZjI1amFyMHhpUWc2ejQ0TEJiQmRXRWZqVURaS0hJMnlmNk1udDJ4ZUx2LUd6cDItZF81OGF4MmpyNy0tT3gtcEhOYllNTGFXaWVOU3l5OTBWQWpNWXVndDgtOXBFLTM5cl8xVW5yck5CbGl2TXpUZDgwdnM1ek5vaXBjdmdHVmE2Y1ZfOC00ZXdVeG9GZGk4?oc=5)
 - **70** 🎥 **Indonesia landslide** — Surveillance cameras captured the moment a landslide struck in Indonesia on Christmas Day.
   - Angle: CCTV captures terrifying moment landslide hits Indonesia · Show: CCTV footage
   - 11 outlets · first report 40 h ago · YT best: Reuters 79K in 26h · [news](https://news.google.com/rss/articles/CBMilwFBVV95cUxORng0eW5xUHd4VnR4b1RzU1BVWV9QblA0RUtqSFI4SVIzelhUVE1TdDBCc25CVzdUNUh6dXh3eDRNYUJKNmRLelp3bGVZRVZnNzBEMnJ6S2ZhRUVvSHU2TmpJcXhxUmN0b0dLZ295bVZYZG1pVjFremxUakE0cWdjVjZTX3hfYm9kcVB4QWZsczA3ZW4zNGVj?oc=5)
-- **64** 📹 **Cameroon concert stampede** — At least 21 people died in a crowd crush at a rapper's concert in Cameroon.
-  - Angle: 21 dead in Cameroon concert stampede · Show: concert aftermath · Next: investigation report
-  - 41 outlets · first report 26 h ago · YT best: LeHuffPost 24K in 7.3h · [news](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVnFBMDNteUs3MVhfSkxjTlVsY1RHeXhzRUhFcHdCSm1lMGtQbDJmeUNmR0pQRHJzRGdkVElJeGg1NzljQTNjMHFVeGtsMjdveVJFRXYweVMyUFY5N2dvOFgzT2UySzdjbE83c0RKaERkcUpwRnhBYTc2QTAzb0Y4cjZINEYwWWlRcDVpWUNEanpyeW1UY0pRV2dHMWNlTDFWajJld21LV3hoU1pNLWx1b2gzY1lZdkVS?oc=5)
+- **64** 📹 **Cameroon concert stampede** — The death toll from a crowd crush at a Tiakola concert in Cameroon has risen to 21.
+  - Angle: Cameroon concert stampede death toll climbs to 21 · Show: stadium aftermath · Next: investigation report
+  - 43 outlets · first report 27 h ago · YT best: LeHuffPost 24K in 7.3h · [news](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9rY1dqbjlfTlE5WjJ5NFhiWVFlSWRWd2ZvdUV0NXZDNnFvWExCQkJpc0JGWnBxb3hKYkJHS0E2ZGpLSEpFZkVPOWNCLTZ4TF9xS3hRN0Z0Mzc1cW8?oc=5)
 - **64** 📹 **Nigeria holiday stampedes** — At least 32 people have been killed in multiple stampedes during holiday food distribution events in Nigeria.
   - Angle: Dozens Killed in Back-to-Back Stampedes at Nigeria Holiday Food Distributions · Show: crowd footage
-  - 10 outlets · first report 23 h ago · [news](https://news.google.com/rss/articles/CBMimwFBVV95cUxOREpmTGh4QTd2NUlSZVhzUzBvSlJuRGh6SWhXY3pyOUppV240TXl1RWJja3lrNTJpRUdfZDYxcnhMU3lzUXBHeS1OVUxURU9NbHFIV0ljdW5NRjg3VGotblNDeEFWMVR3eGc3Z1NBWGxFTzNhRk1qZ2pHS2x6d3JGS2FXVFB5UHNqbUtkQVY0MWhRVVFicEx0X25FVQ?oc=5)
-- **64** 📹 **Serbia munitions plant explosion** — A deadly munitions factory explosion in Serbia has impacted the national presidential election.
-  - Angle: Deadly munitions factory blast shadows Serbian presidential election · Show: factory ruins · Next: official investigation report
-  - 43 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQUkZtRU5FTjkzYTNzQmFlVkpiTE1NVXE0dkNlTDFMQTk3ZXFoQy1ReFVKUnF4SGdYNGtfRDJZWGNidmFVUUUwWTB1SFlKUGpjS0dCUGhRSHREVTdJZUM0VnZobElOLUQ0OGVPVVJOMWFEaXVFdmdFYjd6ekNUdEdnaVprcnFDLWUzSExhS0NPQ0hDVkVrOWdfSmxpdFNNaUNZWldqUGE4UUhLMXliMmZKdV9EQWJwZFdVRTBEOTEwbUM4VmJocDZST0dRdHYwX1hMMWtr?oc=5)
+  - 10 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMimwFBVV95cUxOREpmTGh4QTd2NUlSZVhzUzBvSlJuRGh6SWhXY3pyOUppV240TXl1RWJja3lrNTJpRUdfZDYxcnhMU3lzUXBHeS1OVUxURU9NbHFIV0ljdW5NRjg3VGotblNDeEFWMVR3eGc3Z1NBWGxFTzNhRk1qZ2pHS2x6d3JGS2FXVFB5UHNqbUtkQVY0MWhRVVFicEx0X25FVQ?oc=5)
 - **62** 🇺🇸 🎥 **Philadelphia sinkhole** — A water main break caused a massive sinkhole in Philadelphia that swallowed two vehicles.
   - Angle: Massive sinkhole swallows two cars in Philadelphia · Show: sinkhole footage · Next: sinkhole repair update
   - 5 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMinwFBVV95cUxQNVJKa2JnaS1oMkNNQmI0S3hYXzBVd1k1WmlNcW9jZmxzcGJ4cFRrZkJUUV9vcDBpX0FpZy1pZnRkUDVZbjhPRTBZUkVSNHdnZEdWak42OC1yTDhfSTRYR3hwS2FzYWhOMERGVkcwd3FZcnAxMWtLME15aDNsQmxNdU45NGhRbmk4a2RUdExrejE0TVNZZEtFWDJTTDFKY2vSAaQBQVVfeXFMUGYybXlGdUNSVUxvRGlKclVmeFpFazZrRl83QTNHUUo3T1c2NWFWSkR4bFlhWnJVb0xmeUNNS2hoNXNFZUxFTjZlZzQxZm1oNGltcXhOcXFOSjRlVU56d04xVFNKd1dlVjZzSV9MeVZpV0ZvVVU0X3VuRDlyckRSWmV4RXpTYUdmR2J0amlHMktUeWRQQUVvOWRMVnpFQjhPT3dySWE?oc=5)
-- **60** 📹 **Nigeria stampede disaster** — At least 20 women were killed in a second stampede during Christmas food distribution in Nigeria.
-  - Angle: Dozens killed in back-to-back Christmas food stampedes in Nigeria · Show: aftermath footage
-  - 5 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMimgFBVV95cUxPeUhrUGRaS0tZX19oQ3JuMUdpamNLNEwyWXoyWENRaWYwYjdnUWFabXBvejJFeks0LVNRR0RtT1J5eHBFa0lTUXhONG13QXFtM3E2R0haRVlzU0Mtc214X3c3cTV1RDFyeGtGc2VfVGNNdXVBQ21vX0pwLW45c2x3R3dGbkdRYTJlaDNJaEM5cXIwNF9RckozYkV3?oc=5)
+- **60** 📹 **Nigeria stampede deaths** — Stampedes in Nigeria have left 12 dead in Ebonyi and 21 dead in Bauchi, with dozens hospitalized.
+  - Angle: Stampede death toll rises to 12 in Ebonyi and 21 in Bauchi · Show: crowd scene photos
+  - 10 outlets · first report 37 h ago · [news](https://news.google.com/rss/articles/CBMikwFBVV95cUxOU0tUeFFoSWVId3M2eWRSejZQcWJybU1QbDJxMmxsZVRxOVpTdFdBeWdCYXlLZ3BwYjlGVUdoYmVtai1KMmJITmRRaHQ0M05UUm8tbDRBTnhReXVadXN1RTFKZk8xQkYyVEJMOVItbi12R0szZjJ0MlpJQ3BvQmV2cHEzSFdWc2RGaEVnUDRpZGFsY2vSAZgBQVVfeXFMTXdkcC1mT3J0aWdGckVrZTJ1Y1NrMU5NTDY1TWZCLTNCZS1JM2IwbnU2VkEtWko0SlY3Z0dvYmNQUF8xVXRMb29lamZ1b0tFUHVuc2pSOTFJLW8zTHg0bmEwSG1YYVoyN01FQWE4Y1hMOWFza1h4eEVTeFNiNk1QTEJNQ3VKU01iX0Y1YnJlLV9keVNoMDNKUDU?oc=5)
 - **54** 📹 **Gurez avalanche** — A fresh avalanche struck Gurez, India, with several people feared trapped.
   - Angle: Fresh avalanche hits Gurez, India, following earlier tragedy · Show: avalanche footage
   - 5 outlets · first report 37 h ago · [news](https://news.google.com/rss/articles/CBMixgFBVV95cUxPQ3RkcVYzaU5hY0FndzRQNERFcFFJQU43T2ZtRFFORUJkT2Y3TUtjc1NsZUQ1elVoTTV1eGJVWGZybng5ZzhBWjV5WTFpX3BWQmVuN0FQektFUGNBbEk1QmRnQTlGN1NVRzFkOUF5RXlkZFlXOUZNNEU0WFhxSktzRVNvZGJtNVRXVXdlVHYtdjQ2dGhkOFNqWUJIWmQ2dnNmNm5uNFc5VkxNcnZobVllU2ZUbDMxUmpnMFJCQUtPeE4yb1YwNXc?oc=5)
@@ -44,16 +41,16 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 11 outlets · first report 40 h ago · YT best: NBC News 36K in 9.6h · [news](https://news.google.com/rss/articles/CBMilwFBVV95cUxORng0eW5xUHd4VnR4b1RzU1BVWV9QblA0RUtqSFI4SVIzelhUVE1TdDBCc25CVzdUNUh6dXh3eDRNYUJKNmRLelp3bGVZRVZnNzBEMnJ6S2ZhRUVvSHU2TmpJcXhxUmN0b0dLZ295bVZYZG1pVjFremxUakE0cWdjVjZTX3hfYm9kcVB4QWZsczA3ZW4zNGVj?oc=5)
 - **54** 🎥 **Indonesia landslide** — Surveillance cameras captured a massive landslide collapsing a hillside in Indonesia on Christmas Day.
   - Angle: Terrifying CCTV captures Christmas Day landslide in Indonesia · Show: CCTV of landslide
-  - 12 outlets · first report 35 h ago · YT best: Reuters 85K in 29.9h · [news](https://news.google.com/rss/articles/CBMijgFBVV95cUxOcEsxdjBFLXRFRU5oZU1XZXdjWjNrSGhxTm4tY0NGZWx0eVB3UE1hbU5CZXVwMGlCUF9qU1lBSUduUG1yMmlVWHZjZnZqclR6VWFEWnc0VVRWazJmY3NuQzJjN2k5XzcwZElIWXNIMk5TeVoxM3RxNUQ1bXZiTlRlMUJuQ2xISzRmUTl6M013?oc=5)
+  - 12 outlets · first report 36 h ago · YT best: Reuters 85K in 29.9h · [news](https://news.google.com/rss/articles/CBMijgFBVV95cUxOcEsxdjBFLXRFRU5oZU1XZXdjWjNrSGhxTm4tY0NGZWx0eVB3UE1hbU5CZXVwMGlCUF9qU1lBSUduUG1yMmlVWHZjZnZqclR6VWFEWnc0VVRWazJmY3NuQzJjN2k5XzcwZElIWXNIMk5TeVoxM3RxNUQ1bXZiTlRlMUJuQ2xISzRmUTl6M013?oc=5)
 - **54** 📹 **Nigeria food distribution stampedes** — Dozens were killed in back-to-back stampedes during Christmas food distribution events in Nigeria.
   - Angle: Dozens killed in back-to-back Nigeria Christmas stampedes · Show: aftermath footage
-  - 6 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMimgFBVV95cUxPeUhrUGRaS0tZX19oQ3JuMUdpamNLNEwyWXoyWENRaWYwYjdnUWFabXBvejJFeks0LVNRR0RtT1J5eHBFa0lTUXhONG13QXFtM3E2R0haRVlzU0Mtc214X3c3cTV1RDFyeGtGc2VfVGNNdXVBQ21vX0pwLW45c2x3R3dGbkdRYTJlaDNJaEM5cXIwNF9RckozYkV3?oc=5)
+  - 6 outlets · first report 37 h ago · [news](https://news.google.com/rss/articles/CBMimgFBVV95cUxPeUhrUGRaS0tZX19oQ3JuMUdpamNLNEwyWXoyWENRaWYwYjdnUWFabXBvejJFeks0LVNRR0RtT1J5eHBFa0lTUXhONG13QXFtM3E2R0haRVlzU0Mtc214X3c3cTV1RDFyeGtGc2VfVGNNdXVBQ21vX0pwLW45c2x3R3dGbkdRYTJlaDNJaEM5cXIwNF9RckozYkV3?oc=5)
 - **54** 📹 **Nigeria food stampede** — At least 20 women were killed in a stampede during a Christmas food distribution in Nigeria.
   - Angle: 20 women killed in Nigeria Christmas food distribution stampede · Show: crowd photos
-  - 8 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMimAFBVV95cUxNaXJYUWxGeWhzRHVGNm5fVXVNVDdnZkdnR21kSmhjdmNCNFN3NHBQa09MZWVIaW56OEVCbUZlZDVkSW15SkVRQ184NVBDSjRNZWhjR185cnJnQWxBblQ5dmg5X0VwVU51MkQtVk5tek1BN3RRSGFrMVNRQWd5b3VQU05Md24yZUU1dV9BN0RObjBYd1RISGNhSg?oc=5)
+  - 8 outlets · first report 37 h ago · [news](https://news.google.com/rss/articles/CBMimAFBVV95cUxNaXJYUWxGeWhzRHVGNm5fVXVNVDdnZkdnR21kSmhjdmNCNFN3NHBQa09MZWVIaW56OEVCbUZlZDVkSW15SkVRQ184NVBDSjRNZWhjR185cnJnQWxBblQ5dmg5X0VwVU51MkQtVk5tek1BN3RRSGFrMVNRQWd5b3VQU05Md24yZUU1dV9BN0RObjBYd1RISGNhSg?oc=5)
 - **54** 📹 **Nigeria stampede** — At least 20 women were killed in a stampede during a Christmas food distribution in Nigeria.
   - Angle: Dozens killed in Nigeria holiday stampedes · Show: stampede aftermath
-  - 8 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMimwFBVV95cUxOREpmTGh4QTd2NUlSZVhzUzBvSlJuRGh6SWhXY3pyOUppV240TXl1RWJja3lrNTJpRUdfZDYxcnhMU3lzUXBHeS1OVUxURU9NbHFIV0ljdW5NRjg3VGotblNDeEFWMVR3eGc3Z1NBWGxFTzNhRk1qZ2pHS2x6d3JGS2FXVFB5UHNqbUtkQVY0MWhRVVFicEx0X25FVQ?oc=5)
+  - 8 outlets · first report 37 h ago · [news](https://news.google.com/rss/articles/CBMimwFBVV95cUxOREpmTGh4QTd2NUlSZVhzUzBvSlJuRGh6SWhXY3pyOUppV240TXl1RWJja3lrNTJpRUdfZDYxcnhMU3lzUXBHeS1OVUxURU9NbHFIV0ljdW5NRjg3VGotblNDeEFWMVR3eGc3Z1NBWGxFTzNhRk1qZ2pHS2x6d3JGS2FXVFB5UHNqbUtkQVY0MWhRVVFicEx0X25FVQ?oc=5)
 - **53** 🎥 **Kashmir and Ladakh avalanches** — Heavy snowfall triggered avalanches and landslides in Kashmir and Ladakh, leaving nine people dead and seven missing.
   - Angle: 9 killed in Kashmir and Ladakh avalanches · Show: avalanche footage · Next: rescue updates
   - 14 outlets · first report 37 h ago · [news](https://news.google.com/rss/articles/CBMiygFBVV95cUxQYUpENi10LVRjTkxCSFY2VVZPVVJhVV9SVlNydVQyRFNWSW0wOUN1RmtiZ2FOTlZwRGlnM2JoOVdYNnA1TUt4T05rVk1uWlRiOVlEeWFqTGVYYWRSWGMyclo1SEdKWlROTUtXalNmb29WcnV2Y0IzbWthWi1EekY3c05JcU1lOUc5Rnk5VmNzNGZvZEJIY2xFVGFiaDRKVFhDV0hYTnp0THVOdEt1WjkwSExUbHloODNWY0tCeWR2WE5hRmtXdGJuZUhn0gHPAUFVX3lxTFAzN3YyQlZqQzVtT3dHWllXM2tjWUU2RjR0SzZyOFZQM3pPaUk4ekxic3VqQzJFbVVjVzBCZmJ6OE5MS2dZbW1RQlozcm9leWtmY0VXX0xMSlFhUG53dmk1eHlmMWlRX3Y1MFEzNUJrQmxQTDgyNm1ZX2ZHVzBiX2ROYWgwenZkVjRHb20tcmdRel9zbmJzUjBralZPcjVjYTNoNzVzYjZ4NlZHbDlsVmp5WlVSN044UDBtNmRMc19rcU1qM3FlRWg4Zkplc2pEYw?oc=5)
@@ -61,26 +58,26 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - Angle: Deadly El Niño Heat Wave Kills 13 in Bolivia · Show: heat wave footage
   - 11 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMijAFBVV95cUxQOXFsUlJibzVZN05nN3ZYZ0w1cERHZk9jM3NrRjh1ZDVzLVpYRzVmSEFpeDRreVpKcWpseTJWUGJ3MDVVNDJXTDd2Q3hpVlU3ekhscWsxcTRyT2JXVmZOS2N6c2VFY1BadjdfYkE3SDVmZDUzakVrOWotS2p5RTNQZ2tBZmhfbExkVENuag?oc=5)
 - **52** 📹 **Bolivia heat wave** — An extreme El Niño-linked heat wave in Bolivia has resulted in 13 deaths over three days.
-  - Angle: 13 dead in Bolivia as El Niño-linked heat wave turns deadly · Show: heat wave aftermath
-  - 8 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMijgFBVV95cUxNTnlNY0pZOFB3cWFHazRwVHo2WXlmUWl0b09uSWhoNDJFRHJROUI3TWIzUEZDNXpWbHZaUnpYby1iMzRBeTBOeG1UNy1hM3A2ckF1bEVyOFNUbEtvdTFtZGFfM0RsandpTFpWSVFZRTJ0LUtaRjlBNE03Q3NOQ0lCYjNweVR0SWotLXBTRGZR?oc=5)
+  - Angle: El Niño-linked heat wave kills 13 in Bolivia · Show: heat wave footage
+  - 10 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMijAFBVV95cUxQOXFsUlJibzVZN05nN3ZYZ0w1cERHZk9jM3NrRjh1ZDVzLVpYRzVmSEFpeDRreVpKcWpseTJWUGJ3MDVVNDJXTDd2Q3hpVlU3ekhscWsxcTRyT2JXVmZOS2N6c2VFY1BadjdfYkE3SDVmZDUzakVrOWotS2p5RTNQZ2tBZmhfbExkVENuag?oc=5)
 - **50** 📹 **Brazil retirement home fire** — At least 14 people were killed and eight injured in a Christmas Day fire at a retirement home in Brazil.
   - Angle: 14 killed in Brazil retirement home fire · Show: fire aftermath · Next: Official fire cause report
-  - 4 outlets · first report 46 h ago · [news](https://news.google.com/rss/articles/CBMitwFBVV95cUxOaHpSUGhxeXVpRWNvVzNPT0VXSl85am8tcFl6SlRwdmh1anNZU3Via2U0LTAxMFRuODM1akJGY1dKN2huQVUxV0tfcGRzMm4zRUNFUXJkNllHT0VIUVZCd3cxNjB5aDlWQVNEWXBTX0pteHFGV1pBRDUtazRkc0pUMlI5YnpnUzljMTdkQmtMUEJaTUQ2TzRBekN2UUhFRWNiZG1xMGdYMUFsNXJCNTB1T29zWEFUbnM?oc=5)
+  - 4 outlets · first report 47 h ago · [news](https://news.google.com/rss/articles/CBMitwFBVV95cUxOaHpSUGhxeXVpRWNvVzNPT0VXSl85am8tcFl6SlRwdmh1anNZU3Via2U0LTAxMFRuODM1akJGY1dKN2huQVUxV0tfcGRzMm4zRUNFUXJkNllHT0VIUVZCd3cxNjB5aDlWQVNEWXBTX0pteHFGV1pBRDUtazRkc0pUMlI5YnpnUzljMTdkQmtMUEJaTUQ2TzRBekN2UUhFRWNiZG1xMGdYMUFsNXJCNTB1T29zWEFUbnM?oc=5)
 - **50** 📹 **DRC flood disaster** — Devastating floods in the Democratic Republic of Congo have claimed 115 lives, with 12 people still missing.
   - Angle: 115 dead in devastating DR Congo floods · Show: flood aftermath
   - 3 outlets · first report 43 h ago · [news](https://news.google.com/rss/articles/CBMipgFBVV95cUxPUC1NVkVnODNTVFNPMU1UU082cklaaGxNNUJCdldmUzFVQnZCNjZOTkt5dUlGMjVCTEc3Qm5raXBPVWFjaUJjX2dxZC1MUlhhbkRJTTh3OHlTSml0MXhlUG1rSmZ2d290cTZUWEVBS051Tkl6QUo2WFlTOHlJck9vRDNpMjlnREdxc2JiekZTTUVaaFNyVjd3MGtKRDhiU1V2QVJDcER3?oc=5)
 - **50** 📹 **Ecuador landslide disaster** — At least 17 people are dead following El Niño-linked landslides in Ecuador's Esmeraldas province.
   - Angle: El Niño-linked landslides in Ecuador leave at least 17 dead · Show: landslide aftermath · Next: recovery operations update
-  - 12 outlets · first report 43 h ago · [news](https://news.google.com/rss/articles/CBMickFVX3lxTE5TbVNPdExfbG05UnRRMmNWVGJJYjE2SUNNYW5DUFZsdUhvN0FjUy1yRjhaeEQ5VUZxMXdLd1ZBT2RpMGJmX2Q3UFVMdzZYanAzcVB3dE8ySm9XVDgwUzlNZy02RXVXbm1MNGdkbWdQUDVlZw?oc=5)
+  - 12 outlets · first report 44 h ago · [news](https://news.google.com/rss/articles/CBMickFVX3lxTE5TbVNPdExfbG05UnRRMmNWVGJJYjE2SUNNYW5DUFZsdUhvN0FjUy1yRjhaeEQ5VUZxMXdLd1ZBT2RpMGJmX2Q3UFVMdzZYanAzcVB3dE8ySm9XVDgwUzlNZy02RXVXbm1MNGdkbWdQUDVlZw?oc=5)
 - **50** 📹 **Ladakh avalanche** — 9 people are dead and 63 rescued following avalanches in J&K and Ladakh.
   - Angle: 9 dead in Ladakh avalanche tragedy · Show: snow rescue footage · Next: search and rescue completion
-  - 22 outlets · first report 44 h ago · [news](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBUUUFOcmJFVmpxaDUtXzlmcmctazJScW1UTzBuMnBLVUlWYlpzeHhwQ01oZk42by1pM1NLZjRoaW5faEstTTNkSVloalB0UU9OV3RnWG1Na0sxY1VOc2c?oc=5)
+  - 22 outlets · first report 45 h ago · [news](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBUUUFOcmJFVmpxaDUtXzlmcmctazJScW1UTzBuMnBLVUlWYlpzeHhwQ01oZk42by1pM1NLZjRoaW5faEstTTNkSVloalB0UU9OV3RnWG1Na0sxY1VOc2c?oc=5)
 - **50** 📹 **Ladakh and J&K avalanches** — Heavy snowfall and avalanches in J&K and Ladakh have killed nine people and left several missing, with 63 rescued.
   - Angle: 9 Dead, 63 Rescued After Avalanches Hit J&K and Ladakh · Show: avalanche aftermath · Next: search and rescue update
-  - 27 outlets · first report 44 h ago · [news](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBUUUFOcmJFVmpxaDUtXzlmcmctazJScW1UTzBuMnBLVUlWYlpzeHhwQ01oZk42by1pM1NLZjRoaW5faEstTTNkSVloalB0UU9OV3RnWG1Na0sxY1VOc2c?oc=5)
+  - 27 outlets · first report 45 h ago · [news](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBUUUFOcmJFVmpxaDUtXzlmcmctazJScW1UTzBuMnBLVUlWYlpzeHhwQ01oZk42by1pM1NLZjRoaW5faEstTTNkSVloalB0UU9OV3RnWG1Na0sxY1VOc2c?oc=5)
 - **48** 📹 **Australia tragedy** — An extraordinary emergency response is underway following a tragedy that left 34 Australians dead.
   - Angle: Extraordinary Response After 34 Aussies Killed · Show: emergency response footage
-  - 3 outlets · first report 34 h ago · [news](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQNC1KMV9ISW9jb3A0YTNOSDZFN3lBTzlPNWhJc29Ec0lkT2pIN0k3TnFlRWVIRFdKT05kVHRWOGxvOHI3N0pKLUxTbllpcV9wcVluNS1Zb2JYSzlzRXppRllhZ3l6SjdaYS1ET3ZjSEpUZXpGUlpONjRncjhVSFdmWHJHYjFzVlhjTXJOS0hNb180SU42NjhzQTFsWngxeFpXRWE5ME9yUmxNWEFzNTdnT1hkR1FjeU16YjVvX2xNT19wdXJORVdPc2dWdlBRYzlybktacmNCc3NmZFA1M3A0MFRYZXQ1eGlWcWdCX0ZsRlRERnVxdXc?oc=5)
+  - 3 outlets · first report 35 h ago · [news](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQNC1KMV9ISW9jb3A0YTNOSDZFN3lBTzlPNWhJc29Ec0lkT2pIN0k3TnFlRWVIRFdKT05kVHRWOGxvOHI3N0pKLUxTbllpcV9wcVluNS1Zb2JYSzlzRXppRllhZ3l6SjdaYS1ET3ZjSEpUZXpGUlpONjRncjhVSFdmWHJHYjFzVlhjTXJOS0hNb180SU42NjhzQTFsWngxeFpXRWE5ME9yUmxNWEFzNTdnT1hkR1FjeU16YjVvX2xNT19wdXJORVdPc2dWdlBRYzlybktacmNCc3NmZFA1M3A0MFRYZXQ1eGlWcWdCX0ZsRlRERnVxdXc?oc=5)
 - **47** 🎥 **Kashmir avalanche disaster** — At least 10 people were killed in avalanches and landslides triggered by heavy snowfall in Kashmir.
   - Angle: 10 killed in Kashmir avalanches and landslides · Show: snow-covered debris
   - 15 outlets · first report 38 h ago · [news](https://news.google.com/rss/articles/CBMiygFBVV95cUxQYUpENi10LVRjTkxCSFY2VVZPVVJhVV9SVlNydVQyRFNWSW0wOUN1RmtiZ2FOTlZwRGlnM2JoOVdYNnA1TUt4T05rVk1uWlRiOVlEeWFqTGVYYWRSWGMyclo1SEdKWlROTUtXalNmb29WcnV2Y0IzbWthWi1EekY3c05JcU1lOUc5Rnk5VmNzNGZvZEJIY2xFVGFiaDRKVFhDV0hYTnp0THVOdEt1WjkwSExUbHloODNWY0tCeWR2WE5hRmtXdGJuZUhn0gHPAUFVX3lxTFAzN3YyQlZqQzVtT3dHWllXM2tjWUU2RjR0SzZyOFZQM3pPaUk4ekxic3VqQzJFbVVjVzBCZmJ6OE5MS2dZbW1RQlozcm9leWtmY0VXX0xMSlFhUG53dmk1eHlmMWlRX3Y1MFEzNUJrQmxQTDgyNm1ZX2ZHVzBiX2ROYWgwenZkVjRHb20tcmdRel9zbmJzUjBralZPcjVjYTNoNzVzYjZ4NlZHbDlsVmp5WlVSN044UDBtNmRMc19rcU1qM3FlRWg4Zkplc2pEYw?oc=5)
@@ -95,13 +92,13 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 3 outlets · first report 43 h ago · [news](https://news.google.com/rss/articles/CBMipgFBVV95cUxPUC1NVkVnODNTVFNPMU1UU082cklaaGxNNUJCdldmUzFVQnZCNjZOTkt5dUlGMjVCTEc3Qm5raXBPVWFjaUJjX2dxZC1MUlhhbkRJTTh3OHlTSml0MXhlUG1rSmZ2d290cTZUWEVBS051Tkl6QUo2WFlTOHlJck9vRDNpMjlnREdxc2JiekZTTUVaaFNyVjd3MGtKRDhiU1V2QVJDcER3?oc=5)
 - **44** 📹 **Ladakh Drass avalanche** — An avalanche in Ladakh's Drass region has killed two people, with 19 others rescued by emergency teams.
   - Angle: Two Dead, 19 Rescued After Avalanche Strikes Drass · Show: avalanche rescue · Next: search and rescue update
-  - 6 outlets · first report 44 h ago · [news](https://news.google.com/rss/articles/CBMimwFBVV95cUxNdkNGVkNOY1ZzUnkxT0pzUklsRE9STkNFUjB0MEZ0VFRhOXVVYUl3SHBtdUxKaVRtdFlvUFhvT0dlNG5DWi02OFVGOUVkdk1pSnVVNUZvNllpQ1dvTmUzUC1tamd3SU8yWTRtZFgxUFlsWkNzMWVuVXo0UXhoNVdrWHQ1TFk1RjVnTzlYdWhIQ0lPWGR3T1VySVlmcw?oc=5)
+  - 6 outlets · first report 45 h ago · [news](https://news.google.com/rss/articles/CBMimwFBVV95cUxNdkNGVkNOY1ZzUnkxT0pzUklsRE9STkNFUjB0MEZ0VFRhOXVVYUl3SHBtdUxKaVRtdFlvUFhvT0dlNG5DWi02OFVGOUVkdk1pSnVVNUZvNllpQ1dvTmUzUC1tamd3SU8yWTRtZFgxUFlsWkNzMWVuVXo0UXhoNVdrWHQ1TFk1RjVnTzlYdWhIQ0lPWGR3T1VySVlmcw?oc=5)
 - **43** 📹 **DRC flood disaster** — Devastating floods in the Democratic Republic of Congo have killed 115 people and left 12 missing.
   - Angle: 115 dead in devastating Kinshasa floods · Show: flood aftermath
   - 3 outlets · first report 43 h ago · [news](https://news.google.com/rss/articles/CBMipgFBVV95cUxPUC1NVkVnODNTVFNPMU1UU082cklaaGxNNUJCdldmUzFVQnZCNjZOTkt5dUlGMjVCTEc3Qm5raXBPVWFjaUJjX2dxZC1MUlhhbkRJTTh3OHlTSml0MXhlUG1rSmZ2d290cTZUWEVBS051Tkl6QUo2WFlTOHlJck9vRDNpMjlnREdxc2JiekZTTUVaaFNyVjd3MGtKRDhiU1V2QVJDcER3?oc=5)
 - **43** 📹 **Ladakh Srinagar-Leh highway avalanche** — Two people died and 19 were rescued after an avalanche struck near the Srinagar-Leh Highway in Ladakh.
   - Angle: Two dead, 19 rescued following avalanche in Ladakh · Show: snow avalanche rescue · Next: Highway clearance update
-  - 5 outlets · first report 44 h ago · [news](https://news.google.com/rss/articles/CBMif0FVX3lxTE1jV0V5dmJyOG05bHpDTmxCVmRQZWVmSllzZklNOFFabWNMTTNHQkU5M0NPbEVXTXRuUFNZMnVrZ1dCSTBtZ3k5eU9Qdk5tc1FobF85REpVRzlvbGRrNDdDcnhmUEVIMTVaRkVnVHlnMnVIZkdUMXlEMGs5TzZ6ckk?oc=5)
+  - 5 outlets · first report 45 h ago · [news](https://news.google.com/rss/articles/CBMif0FVX3lxTE1jV0V5dmJyOG05bHpDTmxCVmRQZWVmSllzZklNOFFabWNMTTNHQkU5M0NPbEVXTXRuUFNZMnVrZ1dCSTBtZ3k5eU9Qdk5tc1FobF85REpVRzlvbGRrNDdDcnhmUEVIMTVaRkVnVHlnMnVIZkdUMXlEMGs5TzZ6ckk?oc=5)
 - **43** **Nigeria Christmas stampede** — 39 people were killed in back-to-back stampedes during a Christmas food distribution event in Nigeria.
   - Angle: 39 dead in horrific Christmas food distribution stampede in Nigeria · Show: photos of aftermath
   - 3 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMimAFBVV95cUxNaXJYUWxGeWhzRHVGNm5fVXVNVDdnZkdnR21kSmhjdmNCNFN3NHBQa09MZWVIaW56OEVCbUZlZDVkSW15SkVRQ184NVBDSjRNZWhjR185cnJnQWxBblQ5dmg5X0VwVU51MkQtVk5tek1BN3RRSGFrMVNRQWd5b3VQU05Md24yZUU1dV9BN0RObjBYd1RISGNhSg?oc=5)

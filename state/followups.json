@@ -12684,11 +12684,11 @@
   "added": "2026-12-27T12:44:54+00:00",
   "first": "2026-12-27T05:41:00+00:00",
   "last_check": "2026-12-27T12:44:54+00:00",
-  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMGxZbW5NVXhzdVdoQjZqdXdMZE53cV8yVGlGcW9QdWhyb1FEY0hpODFsMEtSOWlpbjRJRG5TekFoQm5jVEZDWkxkajFvSm1udjIwRy1XOHg2ZU85N0N5UkwxRmdGLTlNZWxqQmpwTUEwd3M0QmZIV2lnM0k1RHMtYUEtMW9MeThmelE?oc=5",
-  "next": "investigation report",
-  "next_date": "2027-01-27",
+  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOejctRmxlQXVremlRc1pEeEJEWmNkaUZEVVdGOUJuN0dkYUJGWXMtSVE1QWZNeVpzTjNhS1pYYWt0R1JPeHowU2YxN09pZHZnRTVlc2dsSXl3VkFDVU1wYnpkNzZYTFk3Z3NWelVGSmRkQklpek5EV2NOSXlZYl9qakEtbklSdjVka0VSUGF2d25uRDdpZ2fSAZsBQVVfeXFMUFoxbmZiRzhVa29Bc1NFMGdEZGl6d3hNSEtYMmJUR2J6c3hyS25wc0lmSHBCNFNQRktlcTBkMUFBMVluNkhyUGxGYXpPblZVRTliZGVPNnZ2SERUM2MxNU5WRFh1dTBESExfT0tQMzZ5a2VweTZfbzMxSXBLczI5dzNpemdtbDRkUnF3eTBZaUZMbEt4WDVJQ1NTdlU?oc=5",
+  "next": "NTSB-style investigation report",
+  "next_date": "2027-01-28",
   "niche": "FLIGHT",
-  "one_line": "All 4 people on board were killed when a helicopter crashed on a mountain in Nepal.",
+  "one_line": "Four people were killed when a Simrik Air helicopter crashed into a river cable in Nepal's Dolakha district.",
   "topic": "Nepal helicopter crash",
   "waves": [
    {
@@ -14344,7 +14344,7 @@
  "our-learjet60-greenacres": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-11-01T00:00:00+00:00",
-  "last_check": "2026-12-27T23:00:23+00:00",
+  "last_check": "2026-12-28T05:20:52+00:00",
   "next": "NTSB preliminary investigation report",
   "next_date": "2027-01-10",
   "niche": "FLIGHT",
@@ -14461,7 +14461,7 @@
  "our-maine-silo": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-12-01T00:00:00+00:00",
-  "last_check": "2026-12-27T23:00:23+00:00",
+  "last_check": "2026-12-28T05:20:52+00:00",
   "niche": "ENG",
   "one_line": "sawdust silo explosion at Robbins Lumber, Searsmont, Maine, 3 dead; OSHA settlement terms and the State Fire Marshal final report still to come",
   "ours": true,
@@ -14471,7 +14471,7 @@
  "our-mh370": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2014-03-08T00:00:00+00:00",
-  "last_check": "2026-12-27T23:00:23+00:00",
+  "last_check": "2026-12-28T05:20:52+00:00",
   "niche": "FLIGHT",
   "one_line": "Malaysia Airlines MH370 new seabed search by Ocean Infinity",
   "ours": true,
@@ -20119,6 +20119,16 @@
     "what": "The United States has increased its military presence by sending additional troops to the Guantanamo Bay naval base amid rising tensions with Cuba."
    }
   ]
+ },
+ "us-noreaster-storm": {
+  "added": "2026-12-28T05:20:52+00:00",
+  "first": "2026-12-27T07:12:46+00:00",
+  "last_check": null,
+  "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPMi00a0xDWjMwOEdEUUV3ZmdIcEJsUmlhNXUxWnJ4eDN2eFdLdHJKWlBBOU9WWVFtZ1R5YXBUV28tclkwQWpJRG15SC1YZVpOd1FkM3J6ai1oVlFIekRJXzlha2JEX0pEUS1IQlJ4Zmo4YzR3bzlvZEkydWJiTzBZLVhOaTJaa2lOajRiMU0yV1pnWnRIWGlMTFJBaExKNi1yeVdyWk5ZbndlWjktbWNQWXRXTy1QWGhuUUtqeVNnbnhNMDRBelN6UnZwdElXbzBj?oc=5",
+  "niche": "WEATHER",
+  "one_line": "A state of emergency has been declared in New Jersey as a powerful nor'easter threatens the coastline with flooding and high winds.",
+  "topic": "US nor'easter storm",
+  "waves": []
  },
  "us-northwest-winter-storm-power-outages": {
   "added": "2026-12-21T19:51:54+00:00",

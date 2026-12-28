@@ -1,11 +1,11 @@
-# News board — Mon 28 Dec 06:51 Vilnius
+# News board — Mon 28 Dec 07:20 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## FLIGHT
-- **80** 🎥 📨 sent **Nepal helicopter crash** — All 4 people on board were killed when a helicopter crashed on a mountain in Nepal.
-  - Angle: 4 Killed in Nepal Mountain Helicopter Crash · Show: crash site aerials · Next: investigation report
-  - 145 outlets · first report 36 h ago · YT best: KTVU 218K in 16.7h · [news](https://news.google.com/rss/articles/CBMiigFBVV95cUxQMGxZbW5NVXhzdVdoQjZqdXdMZE53cV8yVGlGcW9QdWhyb1FEY0hpODFsMEtSOWlpbjRJRG5TekFoQm5jVEZDWkxkajFvSm1udjIwRy1XOHg2ZU85N0N5UkwxRmdGLTlNZWxqQmpwTUEwd3M0QmZIV2lnM0k1RHMtYUEtMW9MeThmelE?oc=5)
+- **80** 🎥 📨 sent **Nepal helicopter crash** — Four people were killed when a Simrik Air helicopter crashed into a river cable in Nepal's Dolakha district.
+  - Angle: Four killed in Simrik Air helicopter crash in Nepal · Show: crash site aerials · Next: NTSB-style investigation report
+  - 147 outlets · first report 37 h ago · YT best: KTVU 218K in 16.7h · [news](https://news.google.com/rss/articles/CBMilgFBVV95cUxOejctRmxlQXVremlRc1pEeEJEWmNkaUZEVVdGOUJuN0dkYUJGWXMtSVE1QWZNeVpzTjNhS1pYYWt0R1JPeHowU2YxN09pZHZnRTVlc2dsSXl3VkFDVU1wYnpkNzZYTFk3Z3NWelVGSmRkQklpek5EV2NOSXlZYl9qakEtbklSdjVka0VSUGF2d25uRDdpZ2fSAZsBQVVfeXFMUFoxbmZiRzhVa29Bc1NFMGdEZGl6d3hNSEtYMmJUR2J6c3hyS25wc0lmSHBCNFNQRktlcTBkMUFBMVluNkhyUGxGYXpPblZVRTliZGVPNnZ2SERUM2MxNU5WRFh1dTBESExfT0tQMzZ5a2VweTZfbzMxSXBLczI5dzNpemdtbDRkUnF3eTBZaUZMbEt4WDVJQ1NTdlU?oc=5)
 - **70** 🎥 **Airbus A320 overhead bin fire** — An Airbus A320 was forced to make an emergency landing after flames erupted from an overhead bin.
   - Angle: Airbus A320 makes emergency landing after overhead bin catches fire · Show: cabin fire video · Next: NTSB or aviation authority report
   - 2 outlets · first report 41 h ago · YT best: True Stories About Your Life (Seek It) 23 in 3.7h · [news](https://news.google.com/rss/articles/CBMibkFVX3lxTE1oaWNDRklmcmhEcDlmUkpqd21LTFpRaVNCT1NMNHR5enpaM0hoOUxuRGEzSUpidkpXRTRraTBsb1FMMFFYLVU0ck9KWTgyd1FJaHFyYUY4WWd5ZDhjNkJXMUtzYXFSMnlGOXVhMGJn?oc=5)
@@ -15,24 +15,27 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **66** 🇺🇸 🎥 **Long Beach plane emergency** — A small plane made an emergency landing on the sand near Long Beach pier with no injuries reported.
   - Angle: Small plane makes emergency landing on Long Beach sand · Show: beach landing footage · Next: NTSB report
   - 18 outlets · first report 9 h ago · [news](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcFZBajh6MnFlbUc1NjcydFlKRmJ2UzdOYlJjMVF4ZU1uckUyMFdoV3B4MjRsTWpiNmRFbGNwYlJyRG9qTVNWc29YenRJamh2Z1F0NzVjdGVBbVFRRkZuSlJrcTBkNVJIZjJkZ3FHbXdRZVc1UVZIM0JaTmtCeHBtMG45NHNMNDJZRTNwalMzVDUxNHhqTnEyczliaEZpOTBYcUphUEF4dE9PdXlJb1pfSGdvLW9MY1hYSzV3?oc=5)
-- **66** 🇺🇸 🎥 **Long Beach plane emergency landing** — A small plane made an emergency landing on the sand near Long Beach's Belmont Pier after losing engine power; no injuries were reported.
-  - Angle: Small Plane Makes Emergency Landing on Long Beach Sand · Show: plane on beach · Next: NTSB report
+- **66** 🇺🇸 🎥 **Long Beach plane emergency landing** — A small plane made an emergency landing on the sand near Belmont Pier in Long Beach after losing engine power; no injuries were reported.
+  - Angle: Small plane makes emergency landing on Long Beach sand · Show: plane on beach · Next: FAA preliminary report
   - 17 outlets · first report 9 h ago · [news](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcFZBajh6MnFlbUc1NjcydFlKRmJ2UzdOYlJjMVF4ZU1uckUyMFdoV3B4MjRsTWpiNmRFbGNwYlJyRG9qTVNWc29YenRJamh2Z1F0NzVjdGVBbVFRRkZuSlJrcTBkNVJIZjJkZ3FHbXdRZVc1UVZIM0JaTmtCeHBtMG45NHNMNDJZRTNwalMzVDUxNHhqTnEyczliaEZpOTBYcUphUEF4dE9PdXlJb1pfSGdvLW9MY1hYSzV3?oc=5)
 - **61** 🇺🇸 **Delta Allegiant near miss** — A Delta flight reported a near mid-air collision with an Allegiant Air aircraft over Kansas.
   - Angle: Delta A220 crew reports near mid-air collision over Kansas · Show: flight path graphics · Next: NTSB preliminary report
-  - 4 outlets · first report 9 h ago · [news](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNaWJDR0VLUlh0cER3eHh0WU1WSnNoUjVLRm9UNkc4UUkxcVhBSHczdDd0T0d5aUlGdFhubHB6UTByVjVPWXFLT2ZBSVdFYUJCUHQ5TzVFWWI5RE01WVBFUGRSS20xX1FST2tpcmdaRGdoWkJ6a1ZFd21YbDF6b0UwemszaEM1cE5ZVHNWSk0yMU5xNUlpX19TNzI4Q0FOTWZUUzAyRkh2M1l4aWs2Yjh6czFXNGN3SC02Q3FF?oc=5)
+  - 4 outlets · first report 10 h ago · [news](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNaWJDR0VLUlh0cER3eHh0WU1WSnNoUjVLRm9UNkc4UUkxcVhBSHczdDd0T0d5aUlGdFhubHB6UTByVjVPWXFLT2ZBSVdFYUJCUHQ5TzVFWWI5RE01WVBFUGRSS20xX1FST2tpcmdaRGdoWkJ6a1ZFd21YbDF6b0UwemszaEM1cE5ZVHNWSk0yMU5xNUlpX19TNzI4Q0FOTWZUUzAyRkh2M1l4aWs2Yjh6czFXNGN3SC02Q3FF?oc=5)
 - **60** 🇺🇸 🎥 **Long Beach plane landing** — A small plane made an emergency landing on the sand near Long Beach pier with no injuries.
   - Angle: Small plane lands on Long Beach sand · Show: beach landing footage · Next: FAA investigation
   - 16 outlets · first report 9 h ago · [news](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcFZBajh6MnFlbUc1NjcydFlKRmJ2UzdOYlJjMVF4ZU1uckUyMFdoV3B4MjRsTWpiNmRFbGNwYlJyRG9qTVNWc29YenRJamh2Z1F0NzVjdGVBbVFRRkZuSlJrcTBkNVJIZjJkZ3FHbXdRZVc1UVZIM0JaTmtCeHBtMG45NHNMNDJZRTNwalMzVDUxNHhqTnEyczliaEZpOTBYcUphUEF4dE9PdXlJb1pfSGdvLW9MY1hYSzV3?oc=5)
 - **55** 🇺🇸 **Delta flight smoke emergency LAX** — A Delta Air Lines Boeing 737-900ER was forced to return to Los Angeles International Airport shortly after takeoff due to smoke in the cockpit.
   - Angle: Delta Air Lines Boeing 737-900ER Returns to LAX After Smoke Fills Cockpit · Show: plane on tarmac · Next: FAA incident report
-  - 2 outlets · first report 8 h ago · [news](https://news.google.com/rss/articles/CBMipwFBVV95cUxOT3hWSWU5NU56X1hHY0FZakpfM2JPbzdteWdfMnZUbnVXY242dEdqRC1mWU54UHIwM0NtM1MyUkZvU3hKbS1jT1c4MXFnRUpLZm5sQlZfckFoMFF6NzIzWWJTVGZUZVZScS1WdW5sdVA4SE5qQWpVbzNGZTl0MFB2SVdSX0FyWDlCMDJxR3JTNkpKQU85d3lTNU90NEs2UmlpN1FYRHc1cw?oc=5)
+  - 2 outlets · first report 9 h ago · [news](https://news.google.com/rss/articles/CBMipwFBVV95cUxOT3hWSWU5NU56X1hHY0FZakpfM2JPbzdteWdfMnZUbnVXY242dEdqRC1mWU54UHIwM0NtM1MyUkZvU3hKbS1jT1c4MXFnRUpLZm5sQlZfckFoMFF6NzIzWWJTVGZUZVZScS1WdW5sdVA4SE5qQWpVbzNGZTl0MFB2SVdSX0FyWDlCMDJxR3JTNkpKQU85d3lTNU90NEs2UmlpN1FYRHc1cw?oc=5)
 - **55** 🇺🇸 **Delta flight emergency landing** — A Delta Boeing 737-900ER returns to Los Angeles after smoke is reported in the cockpit shortly after takeoff.
   - Angle: Delta Flight Returns to LAX After Smoke Fills Cockpit · Show: plane on tarmac · Next: NTSB preliminary report
-  - 2 outlets · first report 8 h ago · [news](https://news.google.com/rss/articles/CBMipwFBVV95cUxOT3hWSWU5NU56X1hHY0FZakpfM2JPbzdteWdfMnZUbnVXY242dEdqRC1mWU54UHIwM0NtM1MyUkZvU3hKbS1jT1c4MXFnRUpLZm5sQlZfckFoMFF6NzIzWWJTVGZUZVZScS1WdW5sdVA4SE5qQWpVbzNGZTl0MFB2SVdSX0FyWDlCMDJxR3JTNkpKQU85d3lTNU90NEs2UmlpN1FYRHc1cw?oc=5)
-- **52** 📹 **British Airways Gatwick evacuation** — Passengers were evacuated from a British Airways flight to Tenerife at Gatwick Airport.
-  - Angle: British Airways flight evacuated at Gatwick Airport · Show: evacuation scene · Next: Official incident report
-  - 4 outlets · first report 13 h ago · YT best: WCVB 11K in 24.4h · [news](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQclhUZnV6azNxTHVmbHI2VlhhTXhPbk1Dd0RsNUg0NnM2V0ZWQXFUQWF1OHlrTnRYcmNwMTR4Z1p4MkR0QlZjR0w0dFlmQmVmNnlDNTFsWk45Q2o3R2RyUXRiTGdPeWZzRU5pdTJmaU9sZUpWY0ZYTTNVdm85UERKZVBtRkU4R3FoYktLSHV4a0x0cnhueEZ6SkEzaGpxbXRWUjNOay1sUGR5WXYyZWFEZ05ibG0tUTNZVDlHRUhxMS1wNXp2QXhDaEUxRUE3S3h0Z3FSZjNJTUd3aVR4?oc=5)
+  - 2 outlets · first report 9 h ago · [news](https://news.google.com/rss/articles/CBMipwFBVV95cUxOT3hWSWU5NU56X1hHY0FZakpfM2JPbzdteWdfMnZUbnVXY242dEdqRC1mWU54UHIwM0NtM1MyUkZvU3hKbS1jT1c4MXFnRUpLZm5sQlZfckFoMFF6NzIzWWJTVGZUZVZScS1WdW5sdVA4SE5qQWpVbzNGZTl0MFB2SVdSX0FyWDlCMDJxR3JTNkpKQU85d3lTNU90NEs2UmlpN1FYRHc1cw?oc=5)
+- **55** 🇺🇸 **Kansas midair near miss** — A Delta A220 flight reported a verified near-miss with an Allegiant Air aircraft over Kansas.
+  - Angle: Delta A220 crew reports near mid-air collision over Kansas · Show: flight path map · Next: FAA investigation report
+  - 4 outlets · first report 10 h ago · [news](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNaWJDR0VLUlh0cER3eHh0WU1WSnNoUjVLRm9UNkc4UUkxcVhBSHczdDd0T0d5aUlGdFhubHB6UTByVjVPWXFLT2ZBSVdFYUJCUHQ5TzVFWWI5RE01WVBFUGRSS20xX1FST2tpcmdaRGdoWkJ6a1ZFd21YbDF6b0UwemszaEM1cE5ZVHNWSk0yMU5xNUlpX19TNzI4Q0FOTWZUUzAyRkh2M1l4aWs2Yjh6czFXNGN3SC02Q3FF?oc=5)
+- **52** 📹 **British Airways Gatwick evacuation** — Passengers were ordered to abandon their luggage and evacuate a British Airways A321 at Gatwick Airport.
+  - Angle: British Airways flight to Tenerife evacuated at Gatwick · Show: evacuated plane · Next: Official incident report
+  - 4 outlets · first report 14 h ago · YT best: WCVB 11K in 24.4h · [news](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQclhUZnV6azNxTHVmbHI2VlhhTXhPbk1Dd0RsNUg0NnM2V0ZWQXFUQWF1OHlrTnRYcmNwMTR4Z1p4MkR0QlZjR0w0dFlmQmVmNnlDNTFsWk45Q2o3R2RyUXRiTGdPeWZzRU5pdTJmaU9sZUpWY0ZYTTNVdm85UERKZVBtRkU4R3FoYktLSHV4a0x0cnhueEZ6SkEzaGpxbXRWUjNOay1sUGR5WXYyZWFEZ05ibG0tUTNZVDlHRUhxMS1wNXp2QXhDaEUxRUE3S3h0Z3FSZjNJTUd3aVR4?oc=5)
 - **52** 📹 **Dolakha helicopter crash** — Four victims have been identified and recovered following a helicopter crash in Dolakha, Nepal.
   - Angle: Four Dead in Nepal Helicopter Crash · Show: crash site · Next: NTSB-style investigation report
   - 10 outlets · first report 23 h ago · [news](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBMWHRlMy0yS29nbk5McUxSM3JLdEsyMkRET29XZ3pSTmw5cnoycF9JcDRlNkt5b1B5Ulc4RFlpT0Fkc3BiWjlhV3VJX0kwZXR2R3NkZzdWeGc?oc=5)
@@ -47,16 +50,22 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 6 outlets · first report 22 h ago · [news](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPVEtwX0dsTFJwQzBlXzlXRkZkQllNUU1XV0lYTk1xNGZ4ZHBHeFB1M1FxQVVibEdSVkFVeHFObEhPQnFTckVNMERHOV93QzAxZTlGZERJanNTWGpWNWhraFZsazlvNlhpN2hkYVB4NURXZVZkeUZMZHRGU2RDY0dFaVp3dDd5YmpIN01UYjM0SDBWRlJqVmVjYnN1UWd1MjRBOEZ1WVlUMUFfRU9SeXJhUFo1V211SUxBMUlQV0l3RkgtOE1BM3ZFMG1ISUZQai0zNGMwekx2VDNuWEVkc1NTdkFkaENqdTI10gHwAUFVX3lxTE5KeTl2UVJWWXpmMGRBWjJob1VWRG5LN2c3X3lsR1RhOXNGcVQ2VGprM05nZVBYSmItRWl4TVpmTlVfdndZLVN3aE5NZFdBakpuWVdpSVk4RkJFd19vZGpUUzVxOW04MlF1SmxKNlRZcVZobzhvVFowdkpXNnoxQ0ZtX2ZNU1d2ME1yTC0xbDRvUHdBcHg5U2FKbFBnb3h6RnpVaTJHZmFKbGJDcGgya002ZmgzN2VNa3Bvb19LbWY0X2plcDI3V3U3ZjVHY0sxZ3lKM2l4ckUzYVZFS0NsR0Jsck5wM3N2WTNaZkgzTmEzVg?oc=5)
 - **49** 🇺🇸 **Delta 737 emergency landing** — A Delta Boeing 737-900ER returned to Los Angeles shortly after takeoff due to smoke in the cockpit.
   - Angle: Delta flight returns to LAX after smoke in cockpit · Show: plane on tarmac · Next: NTSB report
-  - 2 outlets · first report 8 h ago · [news](https://news.google.com/rss/articles/CBMipwFBVV95cUxOT3hWSWU5NU56X1hHY0FZakpfM2JPbzdteWdfMnZUbnVXY242dEdqRC1mWU54UHIwM0NtM1MyUkZvU3hKbS1jT1c4MXFnRUpLZm5sQlZfckFoMFF6NzIzWWJTVGZUZVZScS1WdW5sdVA4SE5qQWpVbzNGZTl0MFB2SVdSX0FyWDlCMDJxR3JTNkpKQU85d3lTNU90NEs2UmlpN1FYRHc1cw?oc=5)
+  - 2 outlets · first report 9 h ago · [news](https://news.google.com/rss/articles/CBMipwFBVV95cUxOT3hWSWU5NU56X1hHY0FZakpfM2JPbzdteWdfMnZUbnVXY242dEdqRC1mWU54UHIwM0NtM1MyUkZvU3hKbS1jT1c4MXFnRUpLZm5sQlZfckFoMFF6NzIzWWJTVGZUZVZScS1WdW5sdVA4SE5qQWpVbzNGZTl0MFB2SVdSX0FyWDlCMDJxR3JTNkpKQU85d3lTNU90NEs2UmlpN1FYRHc1cw?oc=5)
 - **49** 🇺🇸 **Delta flight emergency landing** — A Delta Boeing 737-900ER returned to Los Angeles shortly after takeoff due to smoke in the cockpit.
   - Angle: Delta flight returns to LAX after smoke fills cockpit · Show: flight tracking data · Next: NTSB report
-  - 2 outlets · first report 8 h ago · [news](https://news.google.com/rss/articles/CBMipwFBVV95cUxOT3hWSWU5NU56X1hHY0FZakpfM2JPbzdteWdfMnZUbnVXY242dEdqRC1mWU54UHIwM0NtM1MyUkZvU3hKbS1jT1c4MXFnRUpLZm5sQlZfckFoMFF6NzIzWWJTVGZUZVZScS1WdW5sdVA4SE5qQWpVbzNGZTl0MFB2SVdSX0FyWDlCMDJxR3JTNkpKQU85d3lTNU90NEs2UmlpN1FYRHc1cw?oc=5)
+  - 2 outlets · first report 9 h ago · [news](https://news.google.com/rss/articles/CBMipwFBVV95cUxOT3hWSWU5NU56X1hHY0FZakpfM2JPbzdteWdfMnZUbnVXY242dEdqRC1mWU54UHIwM0NtM1MyUkZvU3hKbS1jT1c4MXFnRUpLZm5sQlZfckFoMFF6NzIzWWJTVGZUZVZScS1WdW5sdVA4SE5qQWpVbzNGZTl0MFB2SVdSX0FyWDlCMDJxR3JTNkpKQU85d3lTNU90NEs2UmlpN1FYRHc1cw?oc=5)
 - **49** 🇺🇸 **Delta flight emergency** — A Delta Boeing 737-900ER returned to Los Angeles shortly after takeoff due to smoke in the cockpit.
   - Angle: Delta flight returns to LAX after smoke fills cockpit · Show: plane on tarmac · Next: FAA incident report
-  - 2 outlets · first report 8 h ago · [news](https://news.google.com/rss/articles/CBMipwFBVV95cUxOT3hWSWU5NU56X1hHY0FZakpfM2JPbzdteWdfMnZUbnVXY242dEdqRC1mWU54UHIwM0NtM1MyUkZvU3hKbS1jT1c4MXFnRUpLZm5sQlZfckFoMFF6NzIzWWJTVGZUZVZScS1WdW5sdVA4SE5qQWpVbzNGZTl0MFB2SVdSX0FyWDlCMDJxR3JTNkpKQU85d3lTNU90NEs2UmlpN1FYRHc1cw?oc=5)
+  - 2 outlets · first report 9 h ago · [news](https://news.google.com/rss/articles/CBMipwFBVV95cUxOT3hWSWU5NU56X1hHY0FZakpfM2JPbzdteWdfMnZUbnVXY242dEdqRC1mWU54UHIwM0NtM1MyUkZvU3hKbS1jT1c4MXFnRUpLZm5sQlZfckFoMFF6NzIzWWJTVGZUZVZScS1WdW5sdVA4SE5qQWpVbzNGZTl0MFB2SVdSX0FyWDlCMDJxR3JTNkpKQU85d3lTNU90NEs2UmlpN1FYRHc1cw?oc=5)
+- **49** 🇺🇸 **Delta flight emergency landing** — A Delta Boeing 737-900ER returned to Los Angeles shortly after takeoff due to smoke in the cockpit.
+  - Angle: Delta Flight Forced to Return to LAX After Smoke Fills Cockpit · Show: plane on tarmac · Next: NTSB preliminary report
+  - 2 outlets · first report 9 h ago · [news](https://news.google.com/rss/articles/CBMipwFBVV95cUxOT3hWSWU5NU56X1hHY0FZakpfM2JPbzdteWdfMnZUbnVXY242dEdqRC1mWU54UHIwM0NtM1MyUkZvU3hKbS1jT1c4MXFnRUpLZm5sQlZfckFoMFF6NzIzWWJTVGZUZVZScS1WdW5sdVA4SE5qQWpVbzNGZTl0MFB2SVdSX0FyWDlCMDJxR3JTNkpKQU85d3lTNU90NEs2UmlpN1FYRHc1cw?oc=5)
 - **48** 🎥 **Turkish KAAN fighter jet** — Turkey's first indigenous KAAN fighter jet prototype successfully completed its maiden flight.
   - Angle: Turkey's KAAN fighter jet completes first test flight · Show: jet flight footage
-  - 2 outlets · first report 40 h ago · [news](https://news.google.com/rss/articles/CBMiWEFVX3lxTE96NmI3U0tOYUlKRjFURy0tSDJMOHp6UXFQN1ZCTG9hbW44Uno1dWpjQm5mN0M2WTRuMFBNTW5ySHVCNzJaaXdwUmVmNDRGZkhXZXRhNDAwVDk?oc=5)
+  - 2 outlets · first report 41 h ago · [news](https://news.google.com/rss/articles/CBMiWEFVX3lxTE96NmI3U0tOYUlKRjFURy0tSDJMOHp6UXFQN1ZCTG9hbW44Uno1dWpjQm5mN0M2WTRuMFBNTW5ySHVCNzJaaXdwUmVmNDRGZkhXZXRhNDAwVDk?oc=5)
+- **45** 🇺🇸 **Miami flight reroutes** — Flights in Miami are being rerouted via the Bahamas due to FAA special operations.
+  - Angle: FAA Reroutes Miami Flights for 'Special Operations' · Show: flight path maps
+  - 2 outlets · first report 10 h ago · [news](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1xQnMwZHp1cXh6RHNNTWFudi1zemFjQ2ZoQm4ta1ltQ3VFSE5tMUZaNFFZcENvS2pNTDBpcFFxQTZLcS1BeHFfMHI1dU1abnVDMUh6SmdORUptdUlEU1Q0a1h3?oc=5)
 - **40** 🇺🇸 📹 **Missouri helicopter crash rescue** — A Missouri State Parks employee was honored for heroic actions following a helicopter crash.
   - Angle: Missouri State Parks employee honored for helicopter crash rescue · Show: hero award ceremony
-  - 2 outlets · first report 42 h ago · [news](https://news.google.com/rss/articles/CBMilwFBVV95cUxON2JhenMzMXJ1a3RHTVREVmtlSVB1bTRXTTlKQTNvOGNRZlByLXpnSFNXS1JzVy1Rc2dOQW9hbDRRbllhY2Y4WU5NR0drTnAtcUpKVFpxN0VqT2p0V3g0S25CdlplRnFjbUdFOGwtSWhyZHdHaVlvemV0OTVUSnlEWmJ0N0xEaGVtRjRBOF8yTjBySFpVX1ZV?oc=5)
+  - 2 outlets · first report 43 h ago · [news](https://news.google.com/rss/articles/CBMilwFBVV95cUxON2JhenMzMXJ1a3RHTVREVmtlSVB1bTRXTTlKQTNvOGNRZlByLXpnSFNXS1JzVy1Rc2dOQW9hbDRRbllhY2Y4WU5NR0drTnAtcUpKVFpxN0VqT2p0V3g0S25CdlplRnFjbUdFOGwtSWhyZHdHaVlvemV0OTVUSnlEWmJ0N0xEaGVtRjRBOF8yTjBySFpVX1ZV?oc=5)

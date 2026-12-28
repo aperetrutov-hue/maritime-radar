@@ -1,5 +1,5 @@
 {
- "ai_calls": 71,
+ "ai_calls": 75,
  "alerts": [],
  "blocked": [
   {
@@ -665,6 +665,20 @@
    "story": "titanic-historical-reference",
    "title": "Titanic review",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "local-fire-accident",
+   "title": "Fire on Alki draws full response",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "coast-guard-missing-person-search",
+   "title": "Missing man Robert Cook found dead near River Rhymney in Machen",
+   "us": false
   }
  ],
  "morning_sent": false,

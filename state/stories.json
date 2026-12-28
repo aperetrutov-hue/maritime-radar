@@ -4016,22 +4016,24 @@
   "eff": 65,
   "first_seen": "2026-12-22T07:46:35+00:00",
   "headlines": [
-   "What We Know About the Missing Kayaker at Mystic Park in Northern Victoria",
    "Deputies: Missing Va. teen may have caught a ride to Maryland on Christmas",
    "Empty boat found near Mare Island prompts Coast Guard search",
    "Solano Co.: Coast Guard Seeks Owner Of White Power Boat Found Adrift Near Vallejo",
    "Coast Guard seeks owner of power boat found adrift in Solano County",
-   "Mysterious boat found adrift in Bay Area waters prompts Coast Guard search"
+   "Mysterious boat found adrift in Bay Area waters prompts Coast Guard search",
+   "Missing man Robert Cook found dead near River Rhymney in Machen"
   ],
   "hot": null,
-  "last_seen": "2026-12-28T01:46:15+00:00",
+  "last_seen": "2026-12-28T05:20:52+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQanpQOVNnU2RHRlE3SEJSalJvTmxfdzFZN29iVVVLS2EzQXRfZmxJZUhhUmNVSzJ1bmVlY2xDaDY1SjhmYmpSZFM3T2FRLXppMi02NnM1dEZvc0dWeGdHVWQxSmc2ZEZuNWYtcjdoeFNESXFWY3AzSzh4b1cxYlhua3B0VnBNMnZB?oc=5",
    "published": "2026-12-28T01:42:58+00:00",
    "title": "Mysterious boat found adrift in Bay Area waters prompts Coast Guard search"
   },
   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZkFPM2l3UVBzd1dnMFM2ZDlZSG5EYWNBTDVGdm1BV2wzUlFaWTFjWVFYZ0oycnEzRXV3cjhrWUFjZmRhZTdwNDZfSWcyOFpka0VaWlViaVBYeGpYS1RCOW1rMFpOb3pURktBQzNJX2ExSU1UTjFaRVlXWWZWblBMT2h2Ml84cjFWRGtsYnA1Vkd6QkVSNFVkOVV4clA0dE9XRmtfcHFQSG1OZw?oc=5",
-  "names": [],
+  "names": [
+   "Robert Cook"
+  ],
   "one_line": "The U.S. Coast Guard successfully located a man reported missing on a boat in Dulac.",
   "recent": [
    {
@@ -4072,7 +4074,8 @@
    "United States Coast Guard News (.mil)",
    "KTVU",
    "SFGATE",
-   "San Francisco Chronicle"
+   "San Francisco Chronicle",
+   "UKNIP"
   ],
   "title": "U.S. Coast Guard locates man reported missing on boat in Dulac",
   "topic": "Coast Guard search operation",
@@ -10302,19 +10305,19 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-28T01:36:51+00:00",
+  "brk_at": "2026-12-28T05:20:52+00:00",
   "brk_score": 55,
   "first_seen": "2026-12-27T10:38:15+00:00",
   "headlines": [
-   "Oyo fire agency rescues eight persons as flame consumes properties worth millions of naira",
    "Boat fire in Poulsbo leaves one man in the hospital",
    "UPDATE: Tanker fire near Galleria Mall extinguished",
    "Alki Pho & Bar on Fire this morning",
    "Fire on Alki Avenue in West Seattle, public asked to avoid the area",
-   "Tributes paid to two men killed in Christmas Day house fire in Gainsborough"
+   "Tributes paid to two men killed in Christmas Day house fire in Gainsborough",
+   "Fire on Alki draws full response"
   ],
   "hot": null,
-  "last_seen": "2026-12-28T03:53:07+00:00",
+  "last_seen": "2026-12-28T05:20:52+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSEtZS3RxM1RVMEhhM1JaZWVaYXludThkV29FZFhpTmdWYWJtYmZDVVNoUFRiZVctaUVVNFRVYVVxV3diTGxhVUNGRVkyZ0E5YzZNVHlBMm8yWUJIVnhnVFl0LTFVVkNJcHdXVU9YdHlhZGM4aXdjZkxoZXhSWjVzQ0VYWnFrdklRTWVkc052cVVPS2xpZnJGQ25R?oc=5",
    "published": "2026-12-28T03:39:00+00:00",
@@ -10335,11 +10338,6 @@
     "trade": false
    },
    {
-    "published": "2026-12-27T17:03:03+00:00",
-    "source": "The Citizen",
-    "trade": false
-   },
-   {
     "published": "2026-12-28T01:18:20+00:00",
     "source": "KIRO 7 News Seattle",
     "trade": false
@@ -10353,6 +10351,11 @@
     "published": "2026-12-28T03:39:00+00:00",
     "source": "UKNIP",
     "trade": false
+   },
+   {
+    "published": "2026-12-27T21:32:13+00:00",
+    "source": "Westside Seattle",
+    "trade": false
    }
   ],
   "score": 55,
@@ -10365,7 +10368,8 @@
    "Daily Post Nigeria",
    "KIRO 7 News Seattle",
    "The Citizen",
-   "UKNIP"
+   "UKNIP",
+   "Westside Seattle"
   ],
   "title": "Boat fire in Poulsbo leaves one man in the hospital",
   "topic": "Local fire accident",
