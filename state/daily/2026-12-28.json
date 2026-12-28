@@ -1,5 +1,5 @@
 {
- "ai_calls": 234,
+ "ai_calls": 236,
  "alerts": [],
  "blocked": [
   {
@@ -681,6 +681,11 @@
    "conf": 100,
    "reason": "Russian military strikes on Ukrainian infrastructure.",
    "title": "Russia hits bridge and power sites in Ukrainian regions"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Carnival Ship Adjusts Route as Cruise Lines Respond to Cuba Strikes"
   }
  ],
  "items": [
