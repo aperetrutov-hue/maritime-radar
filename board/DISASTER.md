@@ -1,11 +1,11 @@
-# News board — Tue 29 Dec 00:27 Vilnius
+# News board — Tue 29 Dec 00:56 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## DISASTER
 - **88** 🇺🇸 🎥 📨 sent **American Dream mall evacuation** — Thousands were evacuated from the American Dream mall in New Jersey following an active police situation.
   - Angle: Thousands Evacuated from American Dream Mall Amid Police Response · Show: mall evacuation · Next: official police statement
-  - 0 outlets · first report 43 h ago · YT best: FOX 5 New York 274K in 5.7h · [news](https://youtu.be/nngAfEwL_0o)
+  - 0 outlets · first report 44 h ago · YT best: FOX 5 New York 274K in 5.7h · [news](https://youtu.be/nngAfEwL_0o)
 - **74** 🇺🇸 🎥 **Pacifica king tide flooding** — King tides are causing significant coastal flooding and threatening a seawall in Pacifica, California.
   - Angle: King Tides Pound Pacifica: Seawall Crumbling Under Pressure · Show: king tide flooding
   - 0 outlets · first report 46 h ago · YT best: KTVU 220K in 18.1h · [news](https://youtu.be/FFD6yqZkI0E)
@@ -24,9 +24,9 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **66** 🇺🇸 🎥 **Kilauea volcano eruption** — Kilauea volcano on Hawaii's Big Island erupted with record-breaking lava fountains reaching 650 feet.
   - Angle: Kilauea volcano erupts with record lava output · Show: lava fountains
   - 15 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQM0hlTWdiQXpxNkdwMUNsblFRSzBlNHNOdmpHaFFkN09jVUdYcHlnSDllOUpJbGpNWHJCNzhRR0Q2UnprRl9ZbVpqQjAzTnhDMGJ4dWdzRE5PWDFYemhDYWZUb3M5ZkltTjZGcHRLSlVrQlBvWWZfMjJnNGdQMG52REpxZ203WFlXV0R4T0lIU0draHJOb0RKQ2Y3a1dib21iUGw4SHpLd0g?oc=5)
-- **62** 🎥 **Cameroon concert stampede** — At least 21 people were killed in a crowd crush ahead of a French rapper's concert in Cameroon.
-  - Angle: 21 Dead in Crowd Crush at Cameroon Concert · Show: stadium scene · Next: Official death toll confirmation
-  - 59 outlets · first report 44 h ago · YT best: LeHuffPost 24K in 7.3h · [news](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNc0RTSm9aTzFuOS1wTUNJVzBzVzZudjgtMElGVW9CWDdMZzhLZDdKUkZ6VUNfdkJKajgyeW05Q2hOZFU5YVVZanA3WUs3c25RY0YwZ2Z0cnY4dkhkRlh6WGVPMVV6UUZIWGdGVE5yaE01NTBMYlFGZElRWEtLWUVJa1hHcGlIeFVDWS1n?oc=5)
+- **62** 🎥 **Cameroon concert stampede** — At least 21 people were killed in a crowd crush at a concert in Cameroon ahead of a French rapper's performance.
+  - Angle: 21 dead in horrific crowd crush at French rapper's concert in Cameroon · Show: concert venue aftermath · Next: Official investigation report
+  - 60 outlets · first report 44 h ago · YT best: LeHuffPost 24K in 7.3h · [news](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNc0RTSm9aTzFuOS1wTUNJVzBzVzZudjgtMElGVW9CWDdMZzhLZDdKUkZ6VUNfdkJKajgyeW05Q2hOZFU5YVVZanA3WUs3c25RY0YwZ2Z0cnY4dkhkRlh6WGVPMVV6UUZIWGdGVE5yaE01NTBMYlFGZElRWEtLWUVJa1hHcGlIeFVDWS1n?oc=5)
 - **60** 📹 **Nigeria holiday stampedes** — At least 32 people have been killed in multiple stampedes during holiday food distribution events in Nigeria.
   - Angle: Dozens Killed in Back-to-Back Stampedes at Nigeria Holiday Food Distributions · Show: crowd footage
   - 10 outlets · first report 41 h ago · [news](https://news.google.com/rss/articles/CBMimwFBVV95cUxOREpmTGh4QTd2NUlSZVhzUzBvSlJuRGh6SWhXY3pyOUppV240TXl1RWJja3lrNTJpRUdfZDYxcnhMU3lzUXBHeS1OVUxURU9NbHFIV0ljdW5NRjg3VGotblNDeEFWMVR3eGc3Z1NBWGxFTzNhRk1qZ2pHS2x6d3JGS2FXVFB5UHNqbUtkQVY0MWhRVVFicEx0X25FVQ?oc=5)
@@ -50,7 +50,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 3 outlets · first report 31 h ago · [news](https://news.google.com/rss/articles/CBMinwFBVV95cUxQNWFLcFltd0FCOVRvODZ2V05EVGxoZ3k2SG1FQmJqQ0ZkOVhtYV95OGVSeEFGbGM2ZG4xQVNvQTYteEoyLXFHYWMzWWhRU01vZng4MU5BWjBEeDQzZFpBNkhWZFJRUDUtM1JtQjMwTFozWDJ5U3NyOGVrN1VGU29DZDJNX3Fyb3FxMU5Mek5zVHBxTGtzdnB0MXkzaDFFODg?oc=5)
 - **41** 📹 **Kanlaon volcano landslide** — A magnitude 4.1 earthquake beneath the Kanlaon Volcano triggered a landslide, with 17 people reported dead in the region.
   - Angle: Magnitude 4.1 quake triggers landslide at Kanlaon Volcano · Show: landslide aftermath
-  - 4 outlets · first report 35 h ago · [news](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbnRuRlZza2JJb2FpYk9VeXE0U2Q2UlFFWXRSZFNvVkd6V0Ruc29qQVVxMzY5Z05wTzByMm9RZHdPMTdIYndQOTRrMWlYek9TcXVZT0lkMXQyRGNkQ21ERHJQZnQ3N3ROZWU0OUtmNV9va0MxR2pOaW94c2J4MndOVEhaT1NLdjloVUhoSXJoVnY5REc0LWV4S2wwUUFYVjRyNnJPdnJwSTc5NW00MV9rRXo3UzFNR3hkM1JSWGlzRy3SAcYBQVVfeXFMTy00SnJ4NWlOWDFYWFFKNl9OXzlDMTlJLTJHNmlYSmtQQUtscnJjQWNjTm9IenFwZkZiQ3RWNkNDQV9xLUFFWjhYWDZFWUpEYUZTaUZvTzNmRGl0YnpES21iYkRSX1F6TmM5SEhPQUlWQnB4VFdFYVBXb0M5OGlmRmNCT0xZcmtEaFFEUnYyaXBtXzdCWVN3cTdwZWFzN2FFY3cyMVZLZlZ3NnpEa3REX2lZZlRkR3NZOEZWUk5FMGNXNzZhVlpR?oc=5)
+  - 4 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbnRuRlZza2JJb2FpYk9VeXE0U2Q2UlFFWXRSZFNvVkd6V0Ruc29qQVVxMzY5Z05wTzByMm9RZHdPMTdIYndQOTRrMWlYek9TcXVZT0lkMXQyRGNkQ21ERHJQZnQ3N3ROZWU0OUtmNV9va0MxR2pOaW94c2J4MndOVEhaT1NLdjloVUhoSXJoVnY5REc0LWV4S2wwUUFYVjRyNnJPdnJwSTc5NW00MV9rRXo3UzFNR3hkM1JSWGlzRy3SAcYBQVVfeXFMTy00SnJ4NWlOWDFYWFFKNl9OXzlDMTlJLTJHNmlYSmtQQUtscnJjQWNjTm9IenFwZkZiQ3RWNkNDQV9xLUFFWjhYWDZFWUpEYUZTaUZvTzNmRGl0YnpES21iYkRSX1F6TmM5SEhPQUlWQnB4VFdFYVBXb0M5OGlmRmNCT0xZcmtEaFFEUnYyaXBtXzdCWVN3cTdwZWFzN2FFY3cyMVZLZlZ3NnpEa3REX2lZZlRkR3NZOEZWUk5FMGNXNzZhVlpR?oc=5)
 - **41** 📹 **Kashmir avalanche disaster** — Heavy snowfall in Kashmir and Ladakh triggered avalanches and boulder strikes, killing 9 people.
   - Angle: 9 Killed in Kashmir Avalanches and Boulder Strikes · Show: avalanche aftermath
-  - 5 outlets · first report 38 h ago · [news](https://news.google.com/rss/articles/CBMiygFBVV95cUxQYUpENi10LVRjTkxCSFY2VVZPVVJhVV9SVlNydVQyRFNWSW0wOUN1RmtiZ2FOTlZwRGlnM2JoOVdYNnA1TUt4T05rVk1uWlRiOVlEeWFqTGVYYWRSWGMyclo1SEdKWlROTUtXalNmb29WcnV2Y0IzbWthWi1EekY3c05JcU1lOUc5Rnk5VmNzNGZvZEJIY2xFVGFiaDRKVFhDV0hYTnp0THVOdEt1WjkwSExUbHloODNWY0tCeWR2WE5hRmtXdGJuZUhn0gHPAUFVX3lxTFAzN3YyQlZqQzVtT3dHWllXM2tjWUU2RjR0SzZyOFZQM3pPaUk4ekxic3VqQzJFbVVjVzBCZmJ6OE5MS2dZbW1RQlozcm9leWtmY0VXX0xMSlFhUG53dmk1eHlmMWlRX3Y1MFEzNUJrQmxQTDgyNm1ZX2ZHVzBiX2ROYWgwenZkVjRHb20tcmdRel9zbmJzUjBralZPcjVjYTNoNzVzYjZ4NlZHbDlsVmp5WlVSN044UDBtNmRMc19rcU1qM3FlRWg4Zkplc2pEYw?oc=5)
+  - 5 outlets · first report 39 h ago · [news](https://news.google.com/rss/articles/CBMiygFBVV95cUxQYUpENi10LVRjTkxCSFY2VVZPVVJhVV9SVlNydVQyRFNWSW0wOUN1RmtiZ2FOTlZwRGlnM2JoOVdYNnA1TUt4T05rVk1uWlRiOVlEeWFqTGVYYWRSWGMyclo1SEdKWlROTUtXalNmb29WcnV2Y0IzbWthWi1EekY3c05JcU1lOUc5Rnk5VmNzNGZvZEJIY2xFVGFiaDRKVFhDV0hYTnp0THVOdEt1WjkwSExUbHloODNWY0tCeWR2WE5hRmtXdGJuZUhn0gHPAUFVX3lxTFAzN3YyQlZqQzVtT3dHWllXM2tjWUU2RjR0SzZyOFZQM3pPaUk4ekxic3VqQzJFbVVjVzBCZmJ6OE5MS2dZbW1RQlozcm9leWtmY0VXX0xMSlFhUG53dmk1eHlmMWlRX3Y1MFEzNUJrQmxQTDgyNm1ZX2ZHVzBiX2ROYWgwenZkVjRHb20tcmdRel9zbmJzUjBralZPcjVjYTNoNzVzYjZ4NlZHbDlsVmp5WlVSN044UDBtNmRMc19rcU1qM3FlRWg4Zkplc2pEYw?oc=5)

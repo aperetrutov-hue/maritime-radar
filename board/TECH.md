@@ -1,11 +1,14 @@
-# News board — Tue 29 Dec 00:27 Vilnius
+# News board — Tue 29 Dec 00:56 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## TECH
-- **57** 🇺🇸 **bank-data-breach** — 
-  - Angle: TD Bank and Maybank hit by massive data breaches · Show: data breach graphics · Next: Security audit report
-  - 23 outlets · first report 21 h ago · [news](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBwOFJsZ2JRMjdiZVZBay1fWTZ1WHZQak45ajVfbzZDU3c2TmxpQU1icUFVQjVEUGxRMHlDRmVpUFZ5b2RnWmRKcTJZZHhwWVFLNm1fMFFYREo5WG5mVEdJbFpFd20?oc=5)
+- **57** 🇺🇸 **Bank and corporate data breaches** — TD Bank, Vodafone, and other firms report data breaches exposing sensitive customer information including social security numbers.
+  - Angle: Massive data breach hits TD Bank and Vodafone, exposing customer social security numbers · Show: data breach warning · Next: Class action lawsuit filings
+  - 26 outlets · first report 21 h ago · [news](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBwOFJsZ2JRMjdiZVZBay1fWTZ1WHZQak45ajVfbzZDU3c2TmxpQU1icUFVQjVEUGxRMHlDRmVpUFZ5b2RnWmRKcTJZZHhwWVFLNm1fMFFYREo5WG5mVEdJbFpFd20?oc=5)
+- **57** 🇺🇸 **Wyoming cyberattack state of emergency** — Governor Gordon has declared a state of emergency in Wyoming and alerted the National Guard in response to a series of cyberattacks.
+  - Angle: Wyoming declares state of emergency following series of cyberattacks · Show: governor press conference · Next: National Guard deployment update
+  - 10 outlets · first report 5 h ago · [news](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPX0FYWENYbk96eEFMZGx6UFBTcGdvVnNvZk5sRlJrZXE3ZkY2VlZYdkpMaU5GYkFmNWZhV2RyUUwwUlNxaFlHUmxJWDhvYXRYdXJuXy1tb0FPY3NSRkV5bmVUeWRBSVdNbEtzcDlSTkYtbkZOWjNvdjBwNlh4RWl3aE9Jc0Z5bnVTbk5qRXlvNDBYRTBWaENtcTJuaU1mOEJIbll0RkV5ODU2Y3NaSGRwZm5NY3lkZkRVM1NzeE4yZDM?oc=5)
 - **49** **Maybank cyberattack** — Maybank Singapore suffered a cyberattack resulting in S$227,000 stolen from 138 customer accounts.
   - Angle: Maybank Singapore breach drains S$227,000 from 138 accounts · Show: none
   - 14 outlets · first report 31 h ago · [news](https://news.google.com/rss/articles/CBMitgFBVV95cUxPSlpYakdDQjdVYWc0NHZNZlgtTm5EdGxoSXFnNk8zUll6OUY4eTdoc3BlOG5OanNWWE45bzdOUklxbUFmTnlSUFhKRjdVY0JZVEYyTTdUbVhHWUkwX0dYWEN4elM5Ymc4cGk2b0hmcW9McE1GUE10YlMyLW9qLVJMUjBIWllRd0hFWVJqZ3Ftc1Y1LThpaElqUXFWNmFJczBYcnp0RUl1VmNMd0JmRjd1MU00RlA4d9IBtgFBVV95cUxOTnFkU1A3T1BGeWliajJGdVdsc2drNmZ0c2h5NUJpM0o2MVh5WjBNb0dMQUtVUUpJNW5FNTFpdFZGblFnRDNScnR2cl9mMVJwdUNRdnZuSnAzaW5oOUpiMDJEMjhHSnYxdWU0WWJnVEJYYUQxbEd2LWFBcGtxa1pqSHNjV2tVR0IzQTh6Y2EzM2dWRWx3bkdwUnE3R3lFMWFZVFZtYUcxLXgtLUJ1MGVLdmNXV2Jndw?oc=5)

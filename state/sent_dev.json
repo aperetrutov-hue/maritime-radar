@@ -7612,10 +7612,23 @@
     "leaving",
     "missing",
     "person"
+   ],
+   [
+    "11",
+    "apartment",
+    "building",
+    "collapse",
+    "death",
+    "missing",
+    "ongoing",
+    "operation",
+    "partial",
+    "rescue"
    ]
   ],
   "at": "2026-12-28T08:47:07+00:00",
   "id": [
+   "german",
    "germany",
    "leverkusen"
   ],
@@ -7624,6 +7637,7 @@
   "niche": "ENG",
   "src": "followup",
   "tid": [
+   "german",
    "leverkusen"
   ],
   "tk": [
