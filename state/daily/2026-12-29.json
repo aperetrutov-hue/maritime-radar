@@ -1,5 +1,5 @@
 {
- "ai_calls": 16,
+ "ai_calls": 17,
  "alerts": [],
  "blocked": [
   {
@@ -76,6 +76,16 @@
    "conf": 85,
    "reason": "Attacks on tankers in a volatile region often linked to regional conflict or shadow fleet activity",
    "title": "Xinde Daily Brief | Second Tanker Hit off Jubail in Two Days; IMO Confirms Two Deaths on Al Tarf; COSCO Shareholders to Vote on 36 VLCCs"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Russian shadow fleet tankers spotted near vital UK undersea communications cable"
+  },
+  {
+   "conf": 100,
+   "reason": "US military strike on a foreign naval shipyard",
+   "title": "Trump says US strike destroyed naval shipyard at Port of Havana"
   }
  ],
  "items": [
@@ -148,6 +158,20 @@
    "story": "water-taxi-capsizing-st-kitts",
    "title": "One Dead After Water Taxi Collides With Superyacht Tender off St. Kitts",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "local-fire-accident",
+   "title": "Firefighters work on Bark Hut Road grass fire started by lightning",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "coast-guard-rescue-operation",
+   "title": "watch this rescue mission",
+   "us": true
   }
  ],
  "morning_sent": false,
