@@ -548,14 +548,24 @@
    "airbus-overhead-bin-fire"
   ],
   "first": "2026-12-26T11:39:33+00:00",
-  "last_check": "2026-12-26T12:10:51+00:00",
+  "last_check": "2026-12-28T03:53:07+00:00",
   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1oaWNDRklmcmhEcDlmUkpqd21LTFpRaVNCT1NMNHR5enpaM0hoOUxuRGEzSUpidkpXRTRraTBsb1FMMFFYLVU0ck9KWTgyd1FJaHFyYUY4WWd5ZDhjNkJXMUtzYXFSMnlGOXVhMGJn?oc=5",
-  "next": "NTSB or aviation authority report",
-  "next_date": "2027-01-27",
+  "next": "Official investigation report from Indonesian aviation authorities",
+  "next_date": "2027-01-15",
   "niche": "FLIGHT",
   "one_line": "An Airbus A320 was forced to make an emergency landing after flames erupted from an overhead bin.",
   "topic": "Airbus A320 overhead bin fire",
-  "waves": []
+  "waves": [
+   {
+    "at": "2026-12-28T03:53:07+00:00",
+    "headline": "Watch: Flames Erupt From Overhead Bin On Airbus A320, Forcing Emergency Landing",
+    "kind": "cause",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1oaWNDRklmcmhEcDlmUkpqd21LTFpRaVNCT1NMNHR5enpaM0hoOUxuRGEzSUpidkpXRTRraTBsb1FMMFFYLVU0ck9KWTgyd1FJaHFyYUY4WWd5ZDhjNkJXMUtzYXFSMnlGOXVhMGJn?oc=5",
+    "outlets": 2,
+    "size": 6,
+    "what": "Aviation authorities confirmed the fire on the Pelita Air Airbus A320 was caused by a lithium battery inside an overhead bin."
+   }
+  ]
  },
  "airline-data-breach-2026": {
   "added": "2026-12-14T19:12:55+00:00",
@@ -3158,11 +3168,11 @@
   "added": "2026-12-27T15:11:29+00:00",
   "first": "2026-12-27T02:00:05+00:00",
   "last_check": "2026-12-27T15:11:29+00:00",
-  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPeTBwaWNRQk5KaGU3VlZYaHExakFxVmRGWFY2QUw2TlhGR0p1bGlaa2c0MVdxTmU3UTh5WWROMHBYMjF2VGY1dHN3d24weW41ZXJFNW91NTdhdG52WFg2Zm9Jc3NjM2tRWVd3RHJ0OF83M2JEUTJYc3QwR3NldVFUQU5YZWN4UGlNdDc2dE4zT3JkRVN2?oc=5",
-  "next": "Official inquiry results",
-  "next_date": "2027-01-15",
+  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWHpuVnAtZ2lxcDFvZjI1amFyMHhpUWc2ejQ0TEJiQmRXRWZqVURaS0hJMnlmNk1udDJ4ZUx2LUd6cDItZF81OGF4MmpyNy0tT3gtcEhOYllNTGFXaWVOU3l5OTBWQWpNWXVndDgtOXBFLTM5cl8xVW5yck5CbGl2TXpUZDgwdnM1ek5vaXBjdmdHVmE2Y1ZfOC00ZXdVeG9GZGk4?oc=5",
+  "next": "official inquiry report",
+  "next_date": "2027-01-28",
   "niche": "DISASTER",
-  "one_line": "At least 21 people were killed in a crowd crush before a concert by French rapper Tiakola in Cameroon.",
+  "one_line": "At least 21 people were killed in a stadium crush before a concert in Cameroon.",
   "topic": "Cameroon stadium crush",
   "waves": [
    {
@@ -3329,7 +3339,7 @@
  "cascades-snow-lowland-storm": {
   "added": "2026-12-20T03:11:39+00:00",
   "first": "2026-12-19T02:41:39+00:00",
-  "last_check": "2026-12-25T03:11:05+00:00",
+  "last_check": "2026-12-28T03:53:07+00:00",
   "link": "https://youtu.be/lbpgttFcA-8",
   "niche": "WEATHER",
   "one_line": "Up to 3 feet of snow is expected in the Cascades with a chance of lowland snow.",
@@ -3727,6 +3737,13 @@
  "christmas-2026-noreaster": {
   "added": "2026-12-28T02:25:09+00:00",
   "aka": [
+   "christmas-eve-storm-2026",
+   "christmas-nor-easter-2026",
+   "christmas-nor-easter-bomb-cyclone",
+   "northeast-bomb-cyclone-dec-2026",
+   "northeast-bomb-cyclone-forecast",
+   "northeast-bomb-cyclone-noreaster",
+   "northeast-christmas-storm",
    "northeast-christmas-storm-2026",
    "nyc-christmas-eve-rainfall-record",
    "nyc-christmas-eve-storm",
@@ -3734,16 +3751,17 @@
    "nyc-christmas-eve-storm-power-outages",
    "nyc-christmas-storm",
    "nyc-christmas-storm-records",
-   "nyc-shatters-christmas-eve-rainfall-record"
+   "nyc-shatters-christmas-eve-rainfall-record",
+   "super-el-nino-noreaster"
   ],
   "first": "2026-12-26T20:22:00+00:00",
   "last_check": "2026-12-28T02:25:09+00:00",
-  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdmZxQ0dlaVNoYUx5eWl6VDRlWGYxLW9CNXk5cUQ5X0t6dDFuNFdvQ2lleExwZm5sZ1ZNcjJRUVRrT1VwbzNDdzlyenI2ZUFpbWdHc2ZaVVZreW5SN2NxdjlLSHFXLXlaX21md1pnYkplTlFHNlc0QlQyX3VuMmNHd3N5VXMydzRCd1pRSWRn0gGTAUFVX3lxTE4tQVFnVHRDbmN3a0p0am8tTElpajN1VnJvREFWRzAtcXZKYW9rNUlTM2lqZjhxWmpYVlpMa3pmZGM0Ymh4am9OUkJ0R0k2UnJ2eHlJZXkwcExEY2V4UHdYVWhXWTN2c1ZGUE5zRFRGNmFQSkJqVkNtLXRiNTZ1ZlZBbFVEcnRnS2pteG5ZbkRkRVV3Zw?oc=5",
-  "next": "Storm progression and snowfall totals",
+  "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQZ2tSMjZBRThKOExKaWs0VDFaQnQ0VnVEa2MwRlZkMERzQXBXYTYxRWp6dzMzaXVaX0Mzc0RjejVpNHlua1BZM0RSS0F6ODkyWVVObWd6QXVacFVKNXN6SHdtZVJQT3h5bHRDZE9hZGgwdzRWYlFmN0tZa1I0bXRtbzNmY1M1TTlrMzRyZmN5RXk1dFVlQlM0Qm1jRmhqd2owY1JZRUVDSHhmMVFsTmRlUS1fX0g2WTNQS21JYks1T2JvdFNVWVIxYjI0QlNjS0RDRDUwQ0d6dTRPdmZ5b2xEUVZsNjJhTGpRMjBUZGdna2tnNEVTVkE?oc=5",
+  "next": "storm landfall and damage reports",
   "next_date": "2026-12-29",
   "niche": "WEATHER",
-  "one_line": "States of emergency were issued across parts of New Jersey and the Northeast as a powerful Nor'easter brought severe coastal flooding and heavy snow.",
-  "topic": "Christmas 2026 nor'easter storm",
+  "one_line": "A powerful nor'easter has triggered a state of emergency in New Jersey, bringing high winds and coastal flooding to the East Coast.",
+  "topic": "Christmas 2026 nor'easter",
   "waves": []
  },
  "christmas-2026-storm": {
@@ -5303,7 +5321,7 @@
  "durban-tanker-explosion": {
   "added": "2026-12-28T03:23:36+00:00",
   "first": "2026-12-27T11:05:00+00:00",
-  "last_check": null,
+  "last_check": "2026-12-28T03:53:07+00:00",
   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOdFpaNm9fUXNhdmFiYmc1Z3U5NXlSeXhGZ2VDSU13SGpSNjVoZ0JQdXZVMGF3QU5sZEpmdU1aREQwNHU5V1ZiRG9UN29TUlhFeUdoQXpxYnZHSmZPRjU4R1dpY0gxaFZSYTg5b3duNS12WnhwMXZiMHhQdmZjTFItM21HcHhJMDVxUWhDSnByYUpYaTRUcnlBazZ0WGJQeHZtb2JqNU5jZFBaejVEUnM1aThMdlV3a3dweDFjeDNaNHFscFlmalB5UjVCQ0M?oc=5",
   "next": "Highway reopening update",
   "next_date": "2026-12-29",
@@ -5971,7 +5989,7 @@
  "firefighters-rescue-woman-and-dog-drone": {
   "added": "2026-12-20T02:13:02+00:00",
   "first": "2026-12-19T04:23:00+00:00",
-  "last_check": "2026-12-25T03:40:12+00:00",
+  "last_check": "2026-12-28T03:53:07+00:00",
   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUVRDTmpULWVuYUlpbzc1bXpkbFZ6MnpEVjFCRFd2bnZ5a0ZWa255U2tnTjZ6d3h2em1HdTZiWlZoOVhjWkJEZ012dnJid1BIOUlrMjlUV0Z2a1FoUzRpQU9LbUFQSnZIUGRmM211UW9Md0h5b3RWc2VKOERndWpTUFRmS3BHQVJFQS1BUw?oc=5",
   "niche": "VIRAL",
   "one_line": "Dramatic drone video captured firefighters rescuing a woman and her dog from fast-moving flames.",
@@ -6612,7 +6630,7 @@
  "florida-learjet-crash-lawsuit": {
   "added": "2026-12-18T10:39:43+00:00",
   "first": "2026-12-18T03:20:02+00:00",
-  "last_check": "2026-12-25T02:41:53+00:00",
+  "last_check": "2026-12-28T03:53:07+00:00",
   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPOVBwTERIQl9ZaUNRWXUzNUVVcmwxb1R1NU9maFNqU2M5N3ZZOEFuWW1tSEZkc0tpZUlnUmJNRjhxelhnRUhfVVhfUVQwRDdFZWNZQXlVR084OTI1NmhLNDQ1SUsyQUFTbWdELTV3R2p6SWZ2cXpTeWJVOXBZMkR2TGs5Zzh0SksyY0ZHLWFfNTXSAZYBQVVfeXFMUHlwNXVuZ2JVVFE0eU9sOW9CVWtMVDJ1UmlYTU5SbEZhVGgtelNTczZRNmI1X2RHc3k1Um9QRjlYTzZFZDZBaU9nODhsVmt6NjhiUVJpXy10WmozcjV2T2MzYTJWV0kzZ3NzbmMtbjNzMzRDZHFTY1RLVWgyd3pKZ3U3QnpHWHZGa0RTYUppSk14MkQ4MzRR?oc=5",
   "next": "NTSB preliminary report",
   "next_date": "2027-01-18",
@@ -9864,7 +9882,7 @@
   "next": "NTSB preliminary report",
   "next_date": "2027-01-28",
   "niche": "ENG",
-  "one_line": "New 3D reconstruction details emerge following the warehouse collapse in Laredo.",
+  "one_line": "A warehouse in Laredo collapsed, with new 3D reconstruction details emerging.",
   "topic": "Laredo warehouse collapse",
   "waves": [
    {
@@ -9989,7 +10007,7 @@
  "lax-ground-stop-radar-outage": {
   "added": "2026-12-20T02:42:13+00:00",
   "first": "2026-12-18T21:27:00+00:00",
-  "last_check": "2026-12-25T03:40:12+00:00",
+  "last_check": "2026-12-28T03:53:07+00:00",
   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBQZjJJMFU4aWNXUWJlenV6QUhUZTJiSUUwdFVqQWtNNmlhT2FkcFdzdkw0ZEtQaEhXbWVLNTFmVndNU1RnZHdsVktabU1EcE11SXFzMlluVEdxeVhI?oc=5",
   "next": "FAA technical incident report",
   "next_date": "2027-01-20",
@@ -10734,7 +10752,7 @@
  "learjet-weather-warning-ntsb-report": {
   "added": "2026-12-17T02:44:20+00:00",
   "first": "2026-12-16T21:47:14+00:00",
-  "last_check": "2026-12-25T03:11:05+00:00",
+  "last_check": "2026-12-28T03:53:07+00:00",
   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOTGZ2WFNCWW0yc1Y4TDR6dEJrNVJ2Q0g5MnEtMVhhLXkxd1hUMDJjRS1KSGN6SmVDOHMycVRDRnBCZHhwVXFzdlRpV3pnSTJVanV2VFFHTVowVkZEZ2h5dWU0TDE2UHc1SzdBc0pLQXp2UnB1VlRhNUxRMXhrMl8zRThhMEdvSUdMV05FVzBmNHVwUjZ3RVBkTUtVMTMxd0hHYnR1U0hFd1JRTUdvdDFZVEZ3UDh5ODFFZjA1UGEzQ2NTdlpLeHlKeGp4aE5wNkxJRGpUWkRrekdjOW44V1pWREN3?oc=5",
   "next": "NTSB final report",
   "next_date": "2027-11-15",
@@ -12625,11 +12643,11 @@
   "added": "2026-12-27T12:44:54+00:00",
   "first": "2026-12-27T05:41:00+00:00",
   "last_check": "2026-12-27T12:44:54+00:00",
-  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQX3oycFM0Nm9yYmJUYWNDZEdhUl9iaVFFaHRnamRocmsySlZaM0dLdjNFd2ZMQVRjeDBya0lpaFRsMDVUTWswYnY1UXhrVXZTcTZld25jX3AwT0k5RXg2dHltalVUS2JMaWJUVmZkSnBrVkxQQkJIcEJnejZUS3d2R3Vzc2dueXZwXzNpT1VDWE1xVktKWHY2amstRFlXRnJtczdZQVNrTTlWdnhv?oc=5",
-  "next": "Civil Aviation Authority preliminary report",
-  "next_date": "2027-01-27",
+  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMGxZbW5NVXhzdVdoQjZqdXdMZE53cV8yVGlGcW9QdWhyb1FEY0hpODFsMEtSOWlpbjRJRG5TekFoQm5jVEZDWkxkajFvSm1udjIwRy1XOHg2ZU85N0N5UkwxRmdGLTlNZWxqQmpwTUEwd3M0QmZIV2lnM0k1RHMtYUEtMW9MeThmelE?oc=5",
+  "next": "preliminary investigation report",
+  "next_date": "2027-01-28",
   "niche": "FLIGHT",
-  "one_line": "Four people were killed in a Simrik Air helicopter crash in Nepal.",
+  "one_line": "A helicopter crash in the mountains of Nepal has killed all four people on board.",
   "topic": "Nepal helicopter crash",
   "waves": [
    {
@@ -14114,7 +14132,7 @@
  "our-jeju-air-2216": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2024-12-29T00:00:00+00:00",
-  "last_check": "2026-12-27T21:02:51+00:00",
+  "last_check": "2026-12-28T03:53:07+00:00",
   "niche": "FLIGHT",
   "one_line": "Jeju Air flight 2216 belly landing and mound crash at Muan",
   "ours": true,
@@ -17030,7 +17048,7 @@
  "seattle-winter-storm-travel": {
   "added": "2026-12-23T03:58:36+00:00",
   "first": "2026-12-21T15:46:36+00:00",
-  "last_check": "2026-12-26T11:41:47+00:00",
+  "last_check": "2026-12-28T03:53:07+00:00",
   "link": "https://youtu.be/TohIXPLeIvA",
   "niche": "WEATHER",
   "one_line": "A massive snowstorm in Seattle has caused widespread power outages and holiday travel chaos.",
@@ -18502,7 +18520,7 @@
  "spacex-vandenberg-space-force-launch": {
   "added": "2026-12-17T11:48:58+00:00",
   "first": "2026-12-16T08:17:03+00:00",
-  "last_check": "2026-12-25T03:11:05+00:00",
+  "last_check": "2026-12-28T03:53:07+00:00",
   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSEtET3FYdWNqTXU1b0lJcl9BYnNJRWpKRjZCaXJvRUY0YVhLak1fNE5CMFpaZGdTdHl6eHVjVUVzSTBJZWdPY3NTaUFtMjdwVTNxWkE2LXd5aFhIaHEwSm4xQUprZE5VZUVnOFVBU08xZGtZMFczQ3lQNExkRkQxN09zVkhQZHlVT3hFbTBsZ3JjdkpTZWN3YzJiNUFLc2pHVEtiTDFqLUFlZVZ5ZmpoUlBGMzBDQ1A0SlZpeXJB?oc=5",
   "next": "next space force launch",
   "next_date": "2027-01-15",

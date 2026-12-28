@@ -1,5 +1,5 @@
 {
- "ai_calls": 53,
+ "ai_calls": 58,
  "alerts": [],
  "blocked": [
   {
@@ -563,6 +563,41 @@
    "score": 35,
    "story": "ship-launches-2026",
    "title": "Semi-submersible Vessel \"Xiang Qing Kou\" Embarks on Maiden Voyage to Transport Floating Power Plant",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "msc-elsa-3-crew-release",
+   "title": "Kerala High Court allows MSC Elsa 3 master and chief engineer to leave India",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "highway-accident",
+   "title": "Vehicle crash with car on its side in ditch, Christiansburg VA",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "local-fire-accident",
+   "title": "Tributes paid to two men killed in Christmas Day house fire in Gainsborough",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "drug-seizure-vessel",
+   "title": "NACOC Uncovers Suspected Mid-Sea Cocaine Transfer Involving Tugboat",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "hms-glasgow-fire-flooding",
+   "title": "BAE Systems Investigates Flooding Incident Aboard HMS Glasgow at Scotstoun",
    "us": false
   }
  ],
