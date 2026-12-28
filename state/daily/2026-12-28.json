@@ -1,5 +1,5 @@
 {
- "ai_calls": 138,
+ "ai_calls": 139,
  "alerts": [],
  "blocked": [
   {
@@ -1413,6 +1413,13 @@
    "score": 30,
    "story": "titanic-historical-reference",
    "title": "James Cameron admits that Leonardo DiCaprio was close to turning down ‘Titanic’: “He didn’t want to do it because he thought it wasn’t challenging enough”",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "history-trivia-list",
+   "title": "Over 100 years after ‘Christmas Tree Ship’ sank in Lake Michigan, its legacy lives on",
    "us": true
   }
  ],
