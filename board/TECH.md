@@ -1,17 +1,17 @@
-# News board — Mon 28 Dec 18:06 Vilnius
+# News board — Mon 28 Dec 18:35 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## TECH
 - **52** 🎥 **Canadian Army robot dogs** — The Canadian Army is testing robotic dogs for bomb disposal missions at CFB Gagetown.
   - Angle: Canadian Army Testing Robot Dogs for Bomb Disposal · Show: robot dog footage
-  - 4 outlets · first report 30 h ago · [news](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWVpaTGpLZXdjSzA3dl96WDk0Q3I2ZWpPMlN5VFJGLWdNaDF6QjNUdTdzQ0dRZ0t3S19pOWJ1amFySDl2VS1rQlRLMVVncDBQa3hmZ1VfYUV3T21jTlVDU09PUV9PQjk2M1c3dkVrSl9QSDJJekZwRUcyQ3RrVjNWSVk5SVlzQ1lqQlJGMERwTWVsV0JMT0xQc2Z4d2tOeEswUEpGaEk3aERHZw?oc=5)
+  - 4 outlets · first report 31 h ago · [news](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWVpaTGpLZXdjSzA3dl96WDk0Q3I2ZWpPMlN5VFJGLWdNaDF6QjNUdTdzQ0dRZ0t3S19pOWJ1amFySDl2VS1rQlRLMVVncDBQa3hmZ1VfYUV3T21jTlVDU09PUV9PQjk2M1c3dkVrSl9QSDJJekZwRUcyQ3RrVjNWSVk5SVlzQ1lqQlJGMERwTWVsV0JMT0xQc2Z4d2tOeEswUEpGaEk3aERHZw?oc=5)
 - **49** 🇺🇸 **Coinbase cyberattack** — Hackers exploited a platform bug to steal an estimated $86 million in corporate and user assets from Coinbase on Christmas Day.
   - Angle: Coinbase hit by Christmas Day hack, $86 million in crypto withdrawn · Show: Coinbase logo · Next: security audit report
   - 11 outlets · first report 43 h ago · [news](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNU3hOdmxSVHF6T053clNvbVRVT3VNTmNaRlBLWkx1ZkIxOWN1WkphVUtzSVF1WGhrMVMydEFwckhmb0NLMlRJTktQZUdvTmhRejBzendRcnRQWGh2amM5RTR1VTd1c2MtYTZ2NlhQLTBSeGdYRjAyRW40TVZPOUpWQmNDVU83aXdqMjlFVGJnZVdxMEJ1ZXpLN0VTVFMteWZIWldkOU9DbktUNWFTWFIyU24xREFoVlZT?oc=5)
 - **49** **Maybank cyberattack** — Maybank Singapore suffered a cyberattack resulting in S$227,000 stolen from 138 customer accounts.
   - Angle: Maybank Singapore breach drains S$227,000 from 138 accounts · Show: none
-  - 14 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMitgFBVV95cUxPSlpYakdDQjdVYWc0NHZNZlgtTm5EdGxoSXFnNk8zUll6OUY4eTdoc3BlOG5OanNWWE45bzdOUklxbUFmTnlSUFhKRjdVY0JZVEYyTTdUbVhHWUkwX0dYWEN4elM5Ymc4cGk2b0hmcW9McE1GUE10YlMyLW9qLVJMUjBIWllRd0hFWVJqZ3Ftc1Y1LThpaElqUXFWNmFJczBYcnp0RUl1VmNMd0JmRjd1MU00RlA4d9IBtgFBVV95cUxOTnFkU1A3T1BGeWliajJGdVdsc2drNmZ0c2h5NUJpM0o2MVh5WjBNb0dMQUtVUUpJNW5FNTFpdFZGblFnRDNScnR2cl9mMVJwdUNRdnZuSnAzaW5oOUpiMDJEMjhHSnYxdWU0WWJnVEJYYUQxbEd2LWFBcGtxa1pqSHNjV2tVR0IzQTh6Y2EzM2dWRWx3bkdwUnE3R3lFMWFZVFZtYUcxLXgtLUJ1MGVLdmNXV2Jndw?oc=5)
+  - 14 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMitgFBVV95cUxPSlpYakdDQjdVYWc0NHZNZlgtTm5EdGxoSXFnNk8zUll6OUY4eTdoc3BlOG5OanNWWE45bzdOUklxbUFmTnlSUFhKRjdVY0JZVEYyTTdUbVhHWUkwX0dYWEN4elM5Ymc4cGk2b0hmcW9McE1GUE10YlMyLW9qLVJMUjBIWllRd0hFWVJqZ3Ftc1Y1LThpaElqUXFWNmFJczBYcnp0RUl1VmNMd0JmRjd1MU00RlA4d9IBtgFBVV95cUxOTnFkU1A3T1BGeWliajJGdVdsc2drNmZ0c2h5NUJpM0o2MVh5WjBNb0dMQUtVUUpJNW5FNTFpdFZGblFnRDNScnR2cl9mMVJwdUNRdnZuSnAzaW5oOUpiMDJEMjhHSnYxdWU0WWJnVEJYYUQxbEd2LWFBcGtxa1pqSHNjV2tVR0IzQTh6Y2EzM2dWRWx3bkdwUnE3R3lFMWFZVFZtYUcxLXgtLUJ1MGVLdmNXV2Jndw?oc=5)
 - **49** 🇺🇸 **Orlando Health AI hack** — Orlando Health confirmed that an AI-powered ARTEX cyberattack forced hospital systems offline for six days.
   - Angle: Orlando Health confirms AI-powered ARTEX cyberattack caused IT outage · Show: hospital exterior · Next: system restoration
   - 5 outlets · first report 47 h ago · [news](https://news.google.com/rss/articles/CBMiswFBVV95cUxPZzhyX1ZPclg2Q3ItcVFmaTRrckM1S3pzbzdRQVNxN2d5Qmp5VGNRSTJJRHVyUmlZOEtsZ2hfNE15WENkZVlVakNQQmdhelExYnVPa3JDU3BqaGZrakFGamVXWnZNck80VTh1bVRuSVFOaGQ0eWlrVW9BRjJ1dHE0WUN3b2ktaUc5aml2YkxwaDE4cUhuZnZSWkFoNk5pRllzZ0ltcnMtMXJOUGZWbFV1Wl9FZ9IBuAFBVV95cUxPRGsxX2J4emlrdmRiOGo4dnpCTEtIUmNHQTFyOHFCVVhWSm5fVzk1YXotY2l6TE9uY0NRMU56SGJ1Nm4yN0dSZFh0dVNNX1J1QUZmRjJXcklaS0FwTzRHTk5BMFd3bUdVdTdOcDZIZE1MbTMzOGFYWVpLcnNwWkZPZS1Fb01HTmJEUHhYNWh1VXJPU09jWEdSMnIxb3dHel9XSFJpM3BJVjBJU283UnVENVJGYURtNjNr?oc=5)
@@ -24,6 +24,9 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **43** 🇺🇸 **Coinbase cyberattack** — Coinbase confirmed hackers exploited a platform bug to steal corporate funds.
   - Angle: Coinbase hit by cyberattack, corporate cash stolen · Show: -
   - 4 outlets · first report 42 h ago · [news](https://news.google.com/rss/articles/CBMirwFBVV95cUxQRHZSS2VKQzBtQndRc2ZnR3QzWnFyQ0lHNFAxV3gzcW9hZlF1LXJCMEx6UEgzSTJhYWJXLWZBSXR5YklhMnYtUEpEM00tWWZKdjRaakg1SkFIQ0xsOFQ4RTU5UnZuTDUwWUhkSnVBTl9ZMzhBTGdpWU9yUVA4UF9iNlU1NzNWdkVHVlhjRUd4ejkydUtBSlIxUHJqd0w3bzVmX2pjRXlFZG1HbDNDTTFr?oc=5)
+- **43** **Maybank Singapore cyberattack** — Hackers stole S$227,000 from 138 Maybank Singapore accounts in a recent cyberattack.
+  - Angle: Maybank Singapore hit by cyberattack, S$227k stolen · Show: bank logo · Next: repayment confirmation
+  - 7 outlets · first report 16 h ago · [news](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNQ0s0Y0NQYnJ6d1doN3FVRG9mWDE3dFZTNWUtQm0waVhwek1Qb2lpVzVoQjJ2MlhHcUd3Y2xXV3VlTV9mT0k0VmFhZEliOFVUSXJjTUhvU3NycnhRUU5DaHdUaHJaWFFqemNRcTBBRmIzb1k0MHoyWThldjFld2NGUnlLYlRWM3IyZElZOUljaV9zNnlrNzhxem8wU05ubGdwUHhlb1hLcWJ4c1ZEOFlaNW5ZS1pUSDBLbzlMN052cEY2QTJNY3Q5ZHBYYVZlY1JBTUHSAdcBQVVfeXFMTTVZZ1gtQjNtd3pUd1VzVmcwSDItNEx2NEtXZDgzUlN1Q2g1MDVycnRWa3RkQVdIMUhKYTd1UlBUbzNxNTVXd2lpMEctRUFCY1NING1xN3ZRakJmdk1tdXlTanhjTXAzdnIwUkY1cVJmb21rQmhJNHh2WkZESFV0eUo4TjBwbG1IdHZaVlNlYzl2LXJTWlBTZFBsYWc5WjVyU0JYdjl5QmtvWDUxSHh5OUpFd29XNEw0bzBOWHRIU05HU29HdkF5TjhnT0ZpY29FbU1mM0hnN3c?oc=5)
 - **43** 🇺🇸 **Orlando Health cyberattack** — Orlando Health confirmed that an AI-powered Artex cyberattack caused a week of hospital IT disruptions.
   - Angle: Orlando Health Confirms AI-Powered Cyberattack Disrupted Hospital Systems · Show: none · Next: investigation report
   - 9 outlets · first report 47 h ago · [news](https://news.google.com/rss/articles/CBMiV0FVX3lxTE56aHZDRmZ1R3FQam1wTnU3cFhGS1d5a2xoX0dTVHNFWTdScEhBNkF6Qk9SNTdmSm55WklqdW1QMUxhWE9OVXVTYUhwMkswS05nVFVvczBISQ?oc=5)

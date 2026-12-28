@@ -36,7 +36,7 @@
  "1880-lake-superior-shipwreck-found-intact": {
   "added": "2026-12-20T11:29:38+00:00",
   "first": "2026-12-19T19:23:00+00:00",
-  "last_check": "2026-12-25T16:30:33+00:00",
+  "last_check": "2026-12-28T16:35:40+00:00",
   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1VeGZGbU05WUstbURzYjZDdWg1d05UQ3M2b1BSbGNjRkZ1VllMc2JyVkpBRVRubUZxcEpNOEQ2NzR4aVFIaGJuaXdvTmRtLWUtTDlwXzFLR0lINEtjR1AwckJyZXlLRjV4MXBuRHA5aEhZMVlDVHpReFFMZi0wQ3M?oc=5",
   "next": "Marine archaeologist analysis",
   "next_date": "2027-01-05",
@@ -102,6 +102,18 @@
   "niche": "SURVIVAL",
   "one_line": "An activist priest in Mexico survived an assassination attempt by a cartel, releasing dramatic dashcam footage of the ambush.",
   "topic": "Activist priest survives cartel hit Mexico",
+  "waves": []
+ },
+ "afl-player-missing-boat": {
+  "added": "2026-12-28T16:35:40+00:00",
+  "first": "2026-12-28T12:01:00+00:00",
+  "last_check": "2026-12-28T16:35:40+00:00",
+  "link": "https://www.vublox.com/posts/man-missing-after-boat-capsizes-in-murray-river-in-southern-new-south-wales-j0uzna",
+  "next": "recovery of body or survivor",
+  "next_date": "2026-12-29",
+  "niche": "BOAT",
+  "one_line": "An AFL player is feared dead after a boat capsized in the Murray River in New South Wales.",
+  "topic": "AFL player missing in boat accident",
   "waves": []
  },
  "afton-mountain-rockslide-emergency": {
@@ -482,7 +494,7 @@
  "air-traffic-controllers-fired-crash": {
   "added": "2026-12-17T23:26:48+00:00",
   "first": "2026-12-16T20:55:32+00:00",
-  "last_check": "2026-12-25T16:30:33+00:00",
+  "last_check": "2026-12-28T16:35:40+00:00",
   "link": "https://www.thedailybeast.com/air-traffic-controllers-fired-after-deadly-laguardia-plane-crash",
   "next": "FAA safety review",
   "next_date": "2027-01-18",
@@ -3271,7 +3283,7 @@
  "car-slams-missouri-home-flip": {
   "added": "2026-12-20T11:29:38+00:00",
   "first": "2026-12-19T19:29:38+00:00",
-  "last_check": "2026-12-25T16:30:33+00:00",
+  "last_check": "2026-12-28T16:35:40+00:00",
   "link": "https://youtu.be/1S3XJlhBo3A",
   "niche": "ROAD",
   "one_line": "A car slammed into a Missouri home and the driver attempted to flip it back over.",
@@ -7804,7 +7816,7 @@
  "hialeah-postal-employee-charged-confrontation": {
   "added": "2026-12-19T09:59:33+00:00",
   "first": "2026-12-18T23:38:41+00:00",
-  "last_check": "2026-12-25T16:30:33+00:00",
+  "last_check": "2026-12-28T16:35:40+00:00",
   "link": "https://youtu.be/MoygdzBa318",
   "next": "Court appearance",
   "next_date": "2027-01-05",
@@ -7866,7 +7878,7 @@
  "hialeah-postal-employee-confrontation": {
   "added": "2026-12-19T09:19:25+00:00",
   "first": "2026-12-18T23:43:25+00:00",
-  "last_check": "2026-12-25T16:30:33+00:00",
+  "last_check": "2026-12-28T16:35:40+00:00",
   "link": "https://youtu.be/MoygdzBa318",
   "next": "Court appearance",
   "next_date": "2026-12-22",
@@ -8625,6 +8637,28 @@
   "one_line": "At least 2 people were killed in a massive 13-vehicle pileup crash on I-69 in Indianapolis amid slick black ice conditions.",
   "topic": "Indianapolis 13-vehicle pileup crash",
   "waves": []
+ },
+ "indonesia-landslide": {
+  "added": "2026-12-28T16:35:40+00:00",
+  "first": "2026-12-27T18:23:00+00:00",
+  "last_check": "2026-12-28T16:35:40+00:00",
+  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcEsxdjBFLXRFRU5oZU1XZXdjWjNrSGhxTm4tY0NGZWx0eVB3UE1hbU5CZXVwMGlCUF9qU1lBSUduUG1yMmlVWHZjZnZqclR6VWFEWnc0VVRWazJmY3NuQzJjN2k5XzcwZElIWXNIMk5TeVoxM3RxNUQ1bXZiTlRlMUJuQ2xISzRmUTl6M013?oc=5",
+  "next": "Recovery of the two missing individuals",
+  "next_date": "2026-12-30",
+  "niche": "DISASTER",
+  "one_line": "19 people are dead and two are missing after a landslide in Indonesia was captured on surveillance cameras.",
+  "topic": "Indonesia landslide",
+  "waves": [
+   {
+    "at": "2026-12-28T16:35:40+00:00",
+    "headline": "CCTV footage reveals moment landslide hits Indonesia",
+    "kind": "video",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNclg5QzF2dHIydm9JWENraHJQa1ZBZkZweVRnR1M3cUVsOEYyelNmMzdXN1h3aE41M2dCQkllSEo3aEhsOGQ1bmFxV05hVXVsT0w4Ylh1WjFlV0d2TGpDVGFNOVRrNjRMbDNUMG5GdERxY0dnRFdOX1E2QUNQbVlEMmhNUDdmWWhHeEVtMEpnUV9Ud3dFREtUUGEybDVJYVBkcFJiUkFnb3BlaFFvLXBJ?oc=5",
+    "outlets": 7,
+    "size": 6,
+    "what": "CCTV footage has been released showing the exact moment the landslide struck a hillside in West Sumatra on Christmas Day."
+   }
+  ]
  },
  "indonesia-landslide-cctv": {
   "added": "2026-12-27T21:02:51+00:00",
@@ -9877,7 +9911,7 @@
  "lake-superior-shipwreck-1880-found": {
   "added": "2026-12-16T19:46:51+00:00",
   "first": "2026-12-16T13:21:51+00:00",
-  "last_check": "2026-12-25T16:30:33+00:00",
+  "last_check": "2026-12-28T16:35:40+00:00",
   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdjRoY09MRzBnUmVEbWhlenlEYlNiZEthSFg3NFhQOGFmRUx5U1MyQ2lxSmVQS2J5LWllN2JIWEt6NU5wcXd2OHdUeWVrdjJqYnJFRHNJVUhTNU9mQWhISHFHcXQ5bmFDb3U0SnRUSW5xN2p1RE56NDlPOUhheHRPdlZYX3liRDdUZ1BaNnM3dWhmT2FKR3o4RTBUMnAzMjB5OGk2akFjb0RhVmhxNExLTk5ETkYxbm04UVJxYlJR?oc=5",
   "next": "Marine archeology report",
   "next_date": "2027-01-15",
@@ -10980,12 +11014,12 @@
   "added": "2026-12-28T08:47:07+00:00",
   "first": "2026-12-28T05:13:33+00:00",
   "last_check": "2026-12-28T08:47:07+00:00",
-  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNi1Gb1pLQ1hjNVNLTHJHeXV5cFVobnlidlVFU1M4Sm5jZ2ZNUTVlc0k5ZFYxdG11ekVpYk5jdUR4Tk5FRERfaDVMYlNndzhXQjhSdkJvTWoteEdOYXhCek5JWmRLLUVEaUVxcHk2bmdjQUJfTmhCZ1ZRVVFEVU80TmdDTmhETmNyNFZEYTFDUnF1bmxCbEhyZ01SLVFtNFhpRkHSAaIBQVVfeXFMUGtYYWVPbmJxaG1UV0s1Q1BZN1YyRHBJbDlfWndSZkF1aXZjZTd4VzlBUy1pajNSb25MYmhxZ01wYTM1dFhpYzIwWkd1WTFSYktDd0Zaa2dCaFBETFhvMVdjSnlxMkZmMnNHRXhUNWRyWmFtWHBzUktVUmpOUkdrX0ZyZUdnSGRzMm1TLUtJN2VVWkdiN3dUa2F0ZEs2TUdmbmVR?oc=5",
-  "next": "Recovery of missing persons",
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVUJ2N0pNZTZZRUFwWUVFSXRjOTVQam9yYXhCNTJBSUpxVUFqWU93QnJIT09rRXI1N3hTd2l5UWFEVmVYeUJoT29DMW1Qd2V2aElPd0ZLLWFObU5IbTBiQmpqX3VTWFlkTDZNX0x2RVBSRUhkZUpQQjluR1VVRlJvS00zYkZITDFXOGpKSTlJNVFEV2pWd1IwREg5ZElOTlXSAZ8BQVVfeXFMTUs3U0hYNTh2VFNTQ0txd1lwVDlrbERWbmJhU19FelRha0E1NUZKM3NJT2tQVkxkVFV3WG5xR1FlX1B6dV9OSkpTUmNqVkR0VnZBSmRhcGwyVzNEelBlY1I4alVHRjJTQ1d6ZG9YV2NaSUhVNUFES2ZKVnpfYXdldlNYOXk4TmNwcDBzaG1lZGtXenJRbTliUDJPeFlYdlo4?oc=5",
+  "next": "recovery of missing persons",
   "next_date": "2026-12-29",
   "niche": "ENG",
-  "one_line": "At least one person is dead and several remain missing after an apartment building collapsed in Leverkusen, Germany.",
-  "topic": "Leverkusen apartment building collapse",
+  "one_line": "An apartment building in Leverkusen, Germany, partially collapsed, leaving at least two dead and several missing.",
+  "topic": "Leverkusen building collapse",
   "waves": [
    {
     "at": "2026-12-28T08:47:07+00:00",
@@ -11533,11 +11567,11 @@
   "first": "2026-12-25T07:43:14+00:00",
   "last_check": "2026-12-28T12:41:19+00:00",
   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPR1BMcDdYVlliZWtYV1kzSW5TcGFsQkZnc3JiNUVzZXk4ZWhEYnlPQWlsMjA5VlZiRTk5azlDSDFGb2MyQUlIanRZTUdSRHlpZVJpMFJDSUNJaDF2SUdnMUZ6cTl3VTc4ejlvdEFxMDVEZjl1VHVBV1VqSDRFd1lWV1JGNDZYaXo4aDdLSlVNbFhhVFpWOWFRUlpTemNDLXl3aGtRUDh4NTVKdjZ6bDJ3?oc=5",
-  "next": "Rescue and recovery update",
-  "next_date": "2026-12-29",
+  "next": "official investigation report",
+  "next_date": "2027-01-25",
   "niche": "ENG",
-  "one_line": "At least 8 workers, including 5 from Assam, were killed in an illegal coal mine explosion in Meghalaya with several feared trapped.",
-  "topic": "Meghalaya coal mine blast deaths",
+  "one_line": "Eight workers were killed and several are feared trapped following a coal mine explosion in Meghalaya.",
+  "topic": "Meghalaya coal mine explosion",
   "waves": [
    {
     "at": "2026-12-28T12:41:19+00:00",
@@ -12848,11 +12882,11 @@
   "added": "2026-12-27T12:44:54+00:00",
   "first": "2026-12-27T05:41:00+00:00",
   "last_check": "2026-12-27T12:44:54+00:00",
-  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOejctRmxlQXVremlRc1pEeEJEWmNkaUZEVVdGOUJuN0dkYUJGWXMtSVE1QWZNeVpzTjNhS1pYYWt0R1JPeHowU2YxN09pZHZnRTVlc2dsSXl3VkFDVU1wYnpkNzZYTFk3Z3NWelVGSmRkQklpek5EV2NOSXlZYl9qakEtbklSdjVka0VSUGF2d25uRDdpZ2fSAZsBQVVfeXFMUFoxbmZiRzhVa29Bc1NFMGdEZGl6d3hNSEtYMmJUR2J6c3hyS25wc0lmSHBCNFNQRktlcTBkMUFBMVluNkhyUGxGYXpPblZVRTliZGVPNnZ2SERUM2MxNU5WRFh1dTBESExfT0tQMzZ5a2VweTZfbzMxSXBLczI5dzNpemdtbDRkUnF3eTBZaUZMbEt4WDVJQ1NTdlU?oc=5",
-  "next": "NTSB-style investigation report",
+  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMGxZbW5NVXhzdVdoQjZqdXdMZE53cV8yVGlGcW9QdWhyb1FEY0hpODFsMEtSOWlpbjRJRG5TekFoQm5jVEZDWkxkajFvSm1udjIwRy1XOHg2ZU85N0N5UkwxRmdGLTlNZWxqQmpwTUEwd3M0QmZIV2lnM0k1RHMtYUEtMW9MeThmelE?oc=5",
+  "next": "investigation report",
   "next_date": "2027-01-28",
   "niche": "FLIGHT",
-  "one_line": "A Simrik Air helicopter crashed in Nepal's Dolakha district, killing all four people on board.",
+  "one_line": "A helicopter crash on a Nepal mountain has killed all four people on board.",
   "topic": "Nepal helicopter crash",
   "waves": [
    {
@@ -14388,7 +14422,7 @@
  "our-jeju-air-2216": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2024-12-29T00:00:00+00:00",
-  "last_check": "2026-12-28T10:15:03+00:00",
+  "last_check": "2026-12-28T16:35:40+00:00",
   "niche": "FLIGHT",
   "one_line": "Jeju Air flight 2216 belly landing and mound crash at Muan",
   "ours": true,
@@ -14950,7 +14984,7 @@
  "pacific-northwest-heavy-rain-snow-storm": {
   "added": "2026-12-19T08:20:41+00:00",
   "first": "2026-12-19T08:00:00+00:00",
-  "last_check": "2026-12-25T16:30:33+00:00",
+  "last_check": "2026-12-28T16:35:40+00:00",
   "link": "https://weather.com/2026/12/18/storms/winter/heavy-rain-snow-pacific-northwest-washington-oregon-winter-storm-arabella",
   "next": "storm system progression",
   "next_date": "2026-12-20",

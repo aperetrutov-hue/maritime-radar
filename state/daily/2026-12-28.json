@@ -1,5 +1,5 @@
 {
- "ai_calls": 200,
+ "ai_calls": 206,
  "alerts": [],
  "blocked": [
   {
@@ -536,6 +536,36 @@
    "conf": 90,
    "reason": "Sanctions enforcement and blockade-related maritime activity.",
    "title": "US and Dominican Republic Seize Diesel Cargo for Cuba"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "From Ras Isa to Hormuz: Commercial shipping keeps facing threats"
+  },
+  {
+   "conf": 90,
+   "reason": "Cargo ship strike linked to ongoing conflict and energy sanctions",
+   "title": "Russia claims new cargo ship strike as LNG shipments approach EU import deadline"
+  },
+  {
+   "conf": 85,
+   "reason": "Chinese submersible found in Taiwan waters suspected of reconnaissance",
+   "title": "Taiwan Finds Chinese Submersible That May Be Linked to Reconnaissance Operations"
+  },
+  {
+   "conf": 100,
+   "reason": "US military strikes on a naval shipyard",
+   "title": "The New York Times. . A music producer captured the sound of U.S. strikes targeting a naval shipyard in Havana from his balcony on Monday."
+  },
+  {
+   "conf": 70,
+   "reason": "Military vessel operations near conflict zone",
+   "title": "A 90,000-ton Navy ship drawn up from an oil tanker's design is back at sea after more than a year in a Virginia shipyard, and passengers on a passing cruise ship filmed her off Cuba with helicopters parked on a flight deck that has room for four at once"
+  },
+  {
+   "conf": 100,
+   "reason": "US military strike on Cuba",
+   "title": "WATCH: Trump’s Full Remarks Following U.S. Strike On Cuba"
   }
  ],
  "items": [
@@ -2078,6 +2108,62 @@
    "story": "hanwha-ocean-worker-fatality",
    "title": "Worker dies following collision at Hanwha Ocean shipyard",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "none",
+   "title": "Two sisters killed in accident in Telangana’s Janwada",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 80,
+   "story": "hms-glasgow-fire-flooding",
+   "title": "Royal Caribbean Guest Accounts Getting New Security Rules in 2027",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "none",
+   "title": "Three Canadians in custody for murder of fellow Canadian man during Isla Mujeres hotel nightclub altercation",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "history-trivia-list",
+   "title": "From Star Wars To Titanic, 11 Masterpiece Movies Are Celebrating Huge Anniversaries In 2027",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "none",
+   "title": "Bangor shoppers give back at monthly clothing swap",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "ship-launches-2026",
+   "title": "South Korea Launches Four More Patrol Boats With Upgraded Anti-Jamming Gear",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 80,
+   "story": "hms-glasgow-fire-flooding",
+   "title": "New embarrassment for Royal Navy as new warship floods before it has left the dock",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "ship-launches-2026",
+   "title": "RSSC-Regent Seven Seas Cruises takes delivery of Seven Seas Prestige",
+   "us": false
   }
  ],
  "learned": [
@@ -2093,7 +2179,8 @@
  "world_sent": [
   "leverkusen-building-collapse",
   "meghalaya-coal-mine-blast",
-  "afl-player-missing-boat"
+  "afl-player-missing-boat",
+  "indonesia-landslide"
  ],
  "yt_searches": 0
 }
