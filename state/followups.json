@@ -2502,7 +2502,7 @@
  "brooklyn-building-collapse-pregnant-woman-rescue": {
   "added": "2026-12-18T15:03:28+00:00",
   "first": "2026-12-18T13:55:40+00:00",
-  "last_check": "2026-12-25T08:32:16+00:00",
+  "last_check": "2026-12-28T08:47:07+00:00",
   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZXlMN3pnM2o3VmwtaHRNTmhPQnhKQVpxZnI4czhTYjlMTzJnRXdteHRoaTdDVWJ6V3lmZU93dkpLRHVOckRLd0RLc3dvM3hsTVBqeXVoeTltSy1pelVULUxTdkpuelp2WXZHUDlKT0tZdHBxT09qTklybXcxVWxnLUNQWWdTYXpsV0l4bmVsRFd6WEVxRFZPSzhPMW0?oc=5",
   "next": "substance and fine hearings",
   "next_date": "2027-01-15",
@@ -3887,8 +3887,8 @@
   "first": "2026-12-23T04:48:54+00:00",
   "last_check": "2026-12-28T08:17:35+00:00",
   "link": "https://youtu.be/nVAbpwwLDCo",
-  "next": "Damage assessment reports from local authorities",
-  "next_date": "2026-12-30",
+  "next": "storm landfall",
+  "next_date": "2026-12-24",
   "niche": "WEATHER",
   "one_line": "A powerful Christmas Eve storm is forecast to bring heavy rain and damaging winds to the US.",
   "topic": "Christmas Eve storm",
@@ -7650,7 +7650,7 @@
  "global-outage-warnings": {
   "added": "2026-12-26T19:00:47+00:00",
   "first": "2026-12-26T06:00:47+00:00",
-  "last_check": "2026-12-26T19:00:47+00:00",
+  "last_check": "2026-12-28T08:47:07+00:00",
   "link": "https://youtu.be/aLFLyYYWuA0",
   "niche": "TECH",
   "one_line": "Global authorities are urging citizens to prepare for potential major infrastructure outages.",
@@ -8895,8 +8895,8 @@
   "next": "spacewalk completion",
   "next_date": "2026-12-27",
   "niche": "SPACE",
-  "one_line": "Astronauts successfully completed a six-hour spacewalk to replace a faulty coolant pump on the International Space Station.",
-  "topic": "ISS coolant pump repair",
+  "one_line": "Astronauts successfully completed a six-hour spacewalk to replace a faulty coolant pump module on the ISS.",
+  "topic": "ISS spacewalk",
   "waves": [
    {
     "at": "2026-12-25T18:27:34+00:00",
@@ -8987,7 +8987,7 @@
  "jacky-liang-subway-killing": {
   "added": "2026-12-17T10:09:43+00:00",
   "first": "2026-12-12T17:57:22+00:00",
-  "last_check": "2026-12-25T08:32:16+00:00",
+  "last_check": "2026-12-28T08:47:07+00:00",
   "link": "https://youtu.be/oRcrHZcisls",
   "next": "Further court proceedings or official charges updates",
   "next_date": "2026-12-23",
@@ -9128,7 +9128,7 @@
    "texas-tornado-jasper"
   ],
   "first": "2026-12-23T02:47:59+00:00",
-  "last_check": "2026-12-26T19:00:47+00:00",
+  "last_check": "2026-12-28T08:47:07+00:00",
   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE81OFh2cEp0TEp1MXhXN0JDODZsUENwWkhNaFNGblRONUVvcU5oNXlMeUNfSWZnQ05WR2RCSDJWOXFaSjltVmwyUWNZOHpSNFJNakZHMlhOdFYxR0doWUZqbUxOTjhESkFibkM1dTctVmtNQXpsc05qM0xqWXBFYkk?oc=5",
   "next": "damage assessment report",
   "next_date": "2026-12-26",
@@ -10944,6 +10944,29 @@
   "topic": "Lee Majors death at 87",
   "waves": []
  },
+ "leverkusen-building-collapse": {
+  "added": "2026-12-28T08:47:07+00:00",
+  "first": "2026-12-28T05:13:33+00:00",
+  "last_check": "2026-12-28T08:47:07+00:00",
+  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWkZIZzNablZISXJUOVVUVU83b1p1N1NROFlGbzVMbUhoMzVpOXlqU2NDY1VycE4zT0FCdXE0OTVOQ2YwdUFGZkpuNmdMazZSenhiVi0tdW90WTczVmJhX29QeU9ieXRyZnhUX204VlNuaVJvX0ZCMHlneUhKcU9ieHpSYmFhRmdaMHl6U2ZaVTh4Ukx30gGaAUFVX3lxTE1raEZjS09MTTZoaE9ocEk5LUZBWGlwcURRRXowQjU0V0tqaktMcVJiZDdLZzRzQmVzMEEwUm9ITDJOV2JRMUtRZnBQQ0gyV1l5T3Y3LUxnVTN4SEJQcEJlVy1XMWhqaEYzdEtUQ1ZCd3lDTEdubzlmYnFndi1jQTZBRGtIbC10dkN3X2R6aWQ2Um9yelQtdGswN1E?oc=5",
+  "next": "Recovery of victims and official investigation into the cause of the collapse",
+  "next_date": "2026-12-29",
+  "niche": "ENG",
+  "one_line": "An apartment building collapsed in Leverkusen, Germany, leaving 11 people missing and at least one dead.",
+  "topic": "Leverkusen building collapse",
+  "waves": [
+   {
+    "at": "2026-12-28T08:47:07+00:00",
+    "headline": "Block of flats collapses in Germany, 11 missing",
+    "kind": "toll",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYlpmNGw2eEZfZUZpblVHeEMzeHdoSXNTLXQxcHdxcmplbkpyeU42MVVMSG9VczRpY1dJNzQ0cm5kYnVwZF9ITzVWOEZsMm55bGFpQUpGdnBWY3lhS2hoanNsVDJJRzgzRWJscmZlSXk1NmRvbHJWelFIaVlOOG42eHl4ZmktZmYtZWc?oc=5",
+    "outlets": 8,
+    "size": 8,
+    "tg": "2026-12-28T08:47:07+00:00",
+    "what": "Emergency services have confirmed that 11 people are missing and at least one person has died following the collapse of an apartment building in Leverkusen."
+   }
+  ]
+ },
  "little-rock-3m-plant-fire": {
   "added": "2026-12-26T09:15:32+00:00",
   "aka": [
@@ -12655,7 +12678,7 @@
  "nagarahole-wild-elephant-capture": {
   "added": "2026-12-20T05:38:16+00:00",
   "first": "2026-12-18T22:30:00+00:00",
-  "last_check": "2026-12-25T08:32:16+00:00",
+  "last_check": "2026-12-28T08:47:07+00:00",
   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNbFlMT1hsZGFBbTJqclJuUy16bXBPTW4xUUhwaWU1WFNzNjFiX0RhREhuNVBHaGpNaGxxU2N1c2NBcVUzMTJEMWJ5QzRKMGNXblNFZEtVenVER3hDUDlBN0R3QlM0aV9Bc0tOU0ctWjYyTE9fVFRUVzRNMGVKc0h3dk01djBERDI4REVtVnUxbGdPc09HVkZzc1V3UUZ4Wl9YVWdqcE9MVnNZSUJkcmRLSWFWWE9OSHg2c2ZqT3NsOVhrNE1tZHFkWUVTS083MlZwNTdkZ2VNdmF0UQ?oc=5",
   "next": "Wildlife department health report on captured elephant",
   "next_date": "2026-12-22",
@@ -12756,11 +12779,11 @@
   "added": "2026-12-27T12:44:54+00:00",
   "first": "2026-12-27T05:41:00+00:00",
   "last_check": "2026-12-27T12:44:54+00:00",
-  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMGxZbW5NVXhzdVdoQjZqdXdMZE53cV8yVGlGcW9QdWhyb1FEY0hpODFsMEtSOWlpbjRJRG5TekFoQm5jVEZDWkxkajFvSm1udjIwRy1XOHg2ZU85N0N5UkwxRmdGLTlNZWxqQmpwTUEwd3M0QmZIV2lnM0k1RHMtYUEtMW9MeThmelE?oc=5",
-  "next": "investigation report",
+  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOejctRmxlQXVremlRc1pEeEJEWmNkaUZEVVdGOUJuN0dkYUJGWXMtSVE1QWZNeVpzTjNhS1pYYWt0R1JPeHowU2YxN09pZHZnRTVlc2dsSXl3VkFDVU1wYnpkNzZYTFk3Z3NWelVGSmRkQklpek5EV2NOSXlZYl9qakEtbklSdjVka0VSUGF2d25uRDdpZ2fSAZsBQVVfeXFMUFoxbmZiRzhVa29Bc1NFMGdEZGl6d3hNSEtYMmJUR2J6c3hyS25wc0lmSHBCNFNQRktlcTBkMUFBMVluNkhyUGxGYXpPblZVRTliZGVPNnZ2SERUM2MxNU5WRFh1dTBESExfT0tQMzZ5a2VweTZfbzMxSXBLczI5dzNpemdtbDRkUnF3eTBZaUZMbEt4WDVJQ1NTdlU?oc=5",
+  "next": "NTSB-style investigation report",
   "next_date": "2027-01-27",
   "niche": "FLIGHT",
-  "one_line": "A helicopter crash on a mountain in Nepal has resulted in the deaths of all four people on board.",
+  "one_line": "A Simrik Air helicopter crashed in Nepal's Dolakha district after striking a river-crossing cable, killing all four people on board.",
   "topic": "Nepal helicopter crash",
   "waves": [
    {
@@ -13076,12 +13099,12 @@
   "added": "2026-12-27T20:04:24+00:00",
   "first": "2026-12-26T05:20:35+00:00",
   "last_check": "2026-12-27T20:04:24+00:00",
-  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVEx6SEItVHJBckV4bFo1N0tKVFAwMDVGSVNYeE13elIya2ktdU11VkVWcnFOQjI1OTJpcWs3V004VkctMktzSjhmV3FVdEJocktncGtGYkZYOENsUTdpcV8tU2dXUkFuR08xZFpEb2V6cHo4aHJVeWVMWk9kNjl4WHJHekFzOVAyTW9WOXVhUHdxYlRGVDVmb3JONkFySXBrTWJrSQ?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPXzlCaXNJdnRfMThSUkRuU3VVVExfSEI0S0c1ZC1NU1JCTFlUYWMxT05kdHVqeFhqZkZkN1JLSmJwc3pQWmhOd3VmVVFEazZMQ2ZWQmN0ZXRLUXlqM2tCM2ZBRS1RWThnZFppbExUU09VWGVsVlp3eEVNU250a05pNWZRLXk5ZFgt0gGOAUFVX3lxTE1UZzZ5UUlkcnRyN2laMXcxV1g0WGpOaDNOSGY2TU05VnBiM0FKWlFSSGltREF1SC1TbVhPbFlQNHBHTW5KT1FmTHBlLVlmTEY1X096OENuSDU0cVhRdkFPSWEzSGh0MDdHZVN5THdPMmM0N2s4dmhrX0ZiNjh0RHQ3cXVwaE55dHp2dERJeUE?oc=5",
   "next": "Official reports on power outage numbers and flood damage assessments",
   "next_date": "2026-12-28",
   "niche": "WEATHER",
-  "one_line": "A powerful nor'easter is bringing flooding, heavy snow, and 60 mph wind gusts to the US East Coast.",
-  "topic": "December 2026 Nor'easter",
+  "one_line": "A state of emergency has been declared in New Jersey as a Nor'easter brings heavy rain and flooding.",
+  "topic": "Nor'easter storm",
   "waves": [
    {
     "at": "2026-12-27T20:04:24+00:00",
@@ -13499,7 +13522,7 @@
  "nyc-construction-site-building-collapse": {
   "added": "2026-12-20T05:08:48+00:00",
   "first": "2026-12-19T11:47:00+00:00",
-  "last_check": "2026-12-25T08:32:16+00:00",
+  "last_check": "2026-12-28T08:47:07+00:00",
   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSnhSWVRuTXZLTVNaQmVLb0p0VDdlQi1WSmdPYnh6N2tHN096VnFSMmlVbDAzSF84OEVfUWhYblBtWUhMLWtYd3NwdkVDYzJRNzhMOVlyem5Zb0R3SFZXemF4ZHNNbC1OVUthNFI2blpKdk56RXNHOU1JVS1WNmRzaHJrYWhtNkpQcFIyUHRQZFlQZ1o3N0RmTUlfQ0ZmUnNVcnJCeFFKT0tFa0owd3V1SmhHSUtuMHVJZnZqNFc4TQ?oc=5",
   "next": "OSHA safety investigation findings",
   "next_date": "2027-01-20",
@@ -13988,7 +14011,7 @@
  "our-andrew-mahn-n40812": {
   "added": "2026-12-22T14:37:41+00:00",
   "first": "2026-12-13T00:00:00+00:00",
-  "last_check": "2026-12-28T02:25:09+00:00",
+  "last_check": "2026-12-28T08:47:07+00:00",
   "next": "Official statement from the NTSB or State Department regarding the pilot's status",
   "next_date": "2026-12-27",
   "niche": "FLIGHT",
@@ -15059,7 +15082,7 @@
  "passenger-jet-nearly-hits-van-australia-runway": {
   "added": "2026-12-18T14:33:50+00:00",
   "first": "2026-12-18T10:32:13+00:00",
-  "last_check": "2026-12-25T08:32:16+00:00",
+  "last_check": "2026-12-28T08:47:07+00:00",
   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZ1JlTDU2aWNvZFBNWHluRlA3ZWd2UkhwMGwzTU1iVWpteWFfRFdlR3ZPQTZPbkhiMExVZnpVcEVIcjNBaF8tbXZoVUNMV1JIZFdpYVlHRlNrZ0E2OXVxd1k1Z3dUTmdsMEdHcVZlVGpQTHZoODd6OE9oVWFUNl9IMVh1eWswUEN2c2VKNmFQbmtsdk40NU14Y1RTS0o5S3BCLWJKVmNRS2hxVnl1?oc=5",
   "next": "aviation safety board findings",
   "next_date": "2027-01-15",
@@ -18030,7 +18053,7 @@
  "snowy-weekend-mountains-driving": {
   "added": "2026-12-20T05:08:48+00:00",
   "first": "2026-12-19T19:44:48+00:00",
-  "last_check": "2026-12-25T08:32:16+00:00",
+  "last_check": "2026-12-28T08:47:07+00:00",
   "link": "https://youtu.be/e4q0C_7u_7A",
   "niche": "WEATHER",
   "one_line": "A snowy weekend arrives in the mountains with hazardous winter driving conditions.",

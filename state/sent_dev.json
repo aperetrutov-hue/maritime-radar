@@ -7600,5 +7600,33 @@
    "residential"
   ],
   "what": "Eleven people are missing following a residential building collapse in Leverkusen, Germany."
+ },
+ {
+  "alts": [],
+  "at": "2026-12-28T08:47:07+00:00",
+  "id": [
+   "germany",
+   "leverkusen"
+  ],
+  "key": "leverkusen-building-collapse",
+  "kind": "toll",
+  "niche": "ENG",
+  "src": "followup",
+  "tid": [
+   "leverkusen"
+  ],
+  "tk": [
+   "11",
+   "apartment",
+   "building",
+   "collapse",
+   "died",
+   "emergency",
+   "least",
+   "missing",
+   "person",
+   "service"
+  ],
+  "what": "Emergency services have confirmed that 11 people are missing and at least one person has died following the collapse of an apartment building in Leverkusen."
  }
 ]
