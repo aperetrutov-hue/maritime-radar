@@ -1,5 +1,5 @@
 {
- "ai_calls": 132,
+ "ai_calls": 133,
  "alerts": [],
  "blocked": [
   {
@@ -321,6 +321,21 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Finland lifts missile crash site cordon as investigators examine recovered electronics"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Putin's bodyguard exposes dictator's secret trips to Kuril Islands and Ladoga villas via Strava"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "US Launches ‘Precision Strike’ On Cuba in Dramatic Escalation"
+  },
+  {
+   "conf": 100,
+   "reason": "Connected to EU sanctions and the war in Ukraine.",
+   "title": "Russian LNG Tankers Race to Beat EU Ban as Yamal Fleet Faces Insurance Disruption"
   }
  ],
  "items": [
@@ -1351,6 +1366,27 @@
    "score": 45,
    "story": "drug-seizure-vessel",
    "title": "1500kg cocaine seizure: Evidence suggests tugboat loaded drugs mid-sea after leaving Ghana – NACOC",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "coron-ferry-fire",
+   "title": "Coron town digs temporary mass grave for ferry fatalities",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "greek-wreck-archaeology",
+   "title": "Centuries Later: Researchers crack code of lock from 1583 shipwreck",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 60,
+   "story": "philippines-boat-rescue-dec-2026",
+   "title": "Philippine Palawan Tourist Boat Sinks, All 22 People Rescued",
    "us": false
   }
  ],

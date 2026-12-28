@@ -1735,40 +1735,6 @@
   "topic": "Border security operations",
   "us": true
  },
- "borgland-dolphin-oil-well-sealing": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -28,
-  "first_seen": "2026-12-21T10:37:21+00:00",
-  "headlines": [
-   "The semi-submersible platform \"Borgland Dolphin\" arrives in Tarragona to seal the oil wells of Casablanca"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-21T10:37:21+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOekZqLUU1b1FxMkFSdTJJaFBBZkxxUXNNbXJzUF9la2RnQ2U5RXAyZl9HVktOOGhJSzYtem9qY3NvaXpsZ0xndjlJVEZfazVHQnhTTTJ1VTg5SmpheURDUnlEZTRuYUdJVzdJb0xCNFV2aXBfb0FyODc4YllsSDNibDVKaw?oc=5",
-   "published": "2026-12-21T09:13:51+00:00",
-   "title": "The semi-submersible platform \"Borgland Dolphin\" arrives in Tarragona to seal the oil wells of Casablanca"
-  },
-  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOekZqLUU1b1FxMkFSdTJJaFBBZkxxUXNNbXJzUF9la2RnQ2U5RXAyZl9HVktOOGhJSzYtem9qY3NvaXpsZ0xndjlJVEZfazVHQnhTTTJ1VTg5SmpheURDUnlEZTRuYUdJVzdJb0xCNFV2aXBfb0FyODc4YllsSDNibDVKaw?oc=5",
-  "names": [],
-  "one_line": "The semi-submersible platform Borgland Dolphin arrived in Tarragona to seal the Casablanca oil wells.",
-  "recent": [
-   {
-    "published": "2026-12-21T09:13:51+00:00",
-    "source": "Puente de Mando",
-    "trade": false
-   }
-  ],
-  "score": 35,
-  "sources": [
-   "Puente de Mando"
-  ],
-  "title": "The semi-submersible platform \"Borgland Dolphin\" arrives in Tarragona to seal the oil wells of Casablanca",
-  "topic": "Platform Borgland Dolphin arrives to seal oil wells",
-  "us": false
- },
  "brazil-retirement-home-fire": {
   "alerted": null,
   "big_sent": false,
@@ -4203,19 +4169,19 @@
   "eff": 65,
   "first_seen": "2026-12-25T10:49:07+00:00",
   "headlines": [
-   "22 rescued, 4 taken to hospital after tourist boat sinks off Coron",
    "22 rescued after tourist boat sinks off Coron",
    "Coron Tour Boat Sinks: All 22 Rescued Off Palawan",
    "22 tourists rescued as boat sinks in the waters of Coron Reef",
    "PCG assists in rescue of 22 people after tourist boat sinks off Coron",
-   "22 Rescued After Tourist Boat Submerges Near Coron Reef In Palawan — 5 Foreigners Among Survivors"
+   "22 Rescued After Tourist Boat Submerges Near Coron Reef In Palawan — 5 Foreigners Among Survivors",
+   "Coron town digs temporary mass grave for ferry fatalities"
   ],
   "hot": null,
-  "last_seen": "2026-12-28T07:28:27+00:00",
+  "last_seen": "2026-12-28T11:04:01+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQmdkRzVpMkFNbnAySWptQ1JBOW55bnF4UDFUWnQ0OXR4bld6RmJCYnBtaHNpdXFoRHBhU2lzV2JOTUcyUi1WQy1ibEt2UnduN1laNXI4T0trTXF2c1RmODA4OFNpajFGZkVfQ1cySUdXeHNLcG54V3J6NVBtcVdBZG9OZmJTdV9lMWpTRlAyWllyTjJvbk5lRHJKalFBdkE?oc=5",
-   "published": "2026-12-27T23:36:57+00:00",
-   "title": "PCG assists in rescue of 22 people after tourist boat sinks off Coron"
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTVg5SVh4WDVYMUUzeVg0WllhR2xBdWpNbGpjTnAweGRYOGhla0R4QzFqVlVDSF9ReHNFUUwxVHhJRDhxdnhkZldLb1J2dXRER3VHRjdxTmczMGhNR1BzZ2JwQXRKUE9ObE90NGpMbkVtOXc2ZDZMV2xGT0FfX3gzckczTDl4MlZkX1JrQkxMbExMZkU?oc=5",
+   "published": "2026-12-28T09:40:31+00:00",
+   "title": "Coron town digs temporary mass grave for ferry fatalities"
   },
   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTG54UEk2WTdCOEVuQmQ5WGh2X0MxMlhIOHMxWmlYbVVlcnVmR21MNHhfSmUyMlVEVmx5VFhWNXp4UnROSGozWF96VXIzSVVzTmNxaG8wcmdaaEgtTEp5NHdtV1d5OGpNdTlucDdvbnJ2bW1VeG1BaTR2RWM3MWdiMzJDQkM2djg0bGxMRA?oc=5",
   "names": [],
@@ -4224,6 +4190,11 @@
    {
     "published": "2026-12-27T23:36:57+00:00",
     "source": "thechronicle.com.ph",
+    "trade": false
+   },
+   {
+    "published": "2026-12-28T09:40:31+00:00",
+    "source": "Manila Standard",
     "trade": false
    }
   ],
@@ -6308,48 +6279,6 @@
   "topic": "Fort Pierce infant investigation",
   "us": true
  },
- "fredericksburg-medical-emergency": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-21T10:37:21+00:00",
-  "brk_score": 10,
-  "eff": -53,
-  "first_seen": "2026-12-21T05:51:59+00:00",
-  "headlines": [
-   "Priority 1 medical emergency near shackelford well road, Fredericksburg VA",
-   "64-year-old man with breathing issues at S Ferry St, Albany NY"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-21T10:37:21+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQeXhkNFdndGp6V05NNDF2dWV1ZTRTc3hEdUY0NzRBQ0lmWEhlSmlGcDlwQ1ZxLWY1dzhnWTM4OVZUX0V5QmJ1Z2Z1UU9pRThTWDVsalFwRmJYNkt4WjBrcEctaFozczAxazB1ZGlJUlZkVGtxeG81dXB1MnloTkR0VkpHN0lFZUUzQk5JLS03amtHRW13TE1qQk1obDFOQ21WRlVCNjJpZ0dDZWV1U2RoRFVuQl9kaEJOd3d1WHdzVnFIUQ?oc=5",
-   "published": "2026-12-21T07:45:24+00:00",
-   "title": "64-year-old man with breathing issues at S Ferry St, Albany NY"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOb2pocVFwbjlVd3JYaE04OXhyZl9sdzNYaWkwYmJMZTV1UGpldG1jVnNnTWpKNjZoWWhwRElhQXJBS2RkXzA4blB0SENRQWd2b2VjQWxCVk0zT2JHTENSNmhkZmRrNFRzZlBpSjJhZ1dUSU5BWXdfeW1FOWh6Y2RLcVVFWTd4WkZQM1JFcjBOVWk0SmRrRlV5VDJYaXRyeGwzTS1yc3BlbDhYUHBXamgzQk1SX1RFN3RiQ2ZoeGpoczhKa0FLc3FYU2l3?oc=5",
-  "names": [],
-  "one_line": "A priority 1 medical emergency was reported near Fredericksburg, VA.",
-  "recent": [
-   {
-    "published": "2026-12-21T03:07:18+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   },
-   {
-    "published": "2026-12-21T07:45:24+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Priority 1 medical emergency near shackelford well road, Fredericksburg VA",
-  "topic": "Medical emergency response",
-  "us": true
- },
  "french-navy-narco-sub": {
   "alerted": "2026-12-11T14:40:37+00:00",
   "big_sent": true,
@@ -6855,30 +6784,24 @@
   "eff": 42,
   "first_seen": "2026-12-22T07:46:35+00:00",
   "headlines": [
-   "Archaeological discovery: Bronze Age shipwreck off the Mediterranean coast reveals vessels up to 4,700 years old",
    "World’s Oldest Shipwreck Discovered",
    "Winter seas off Lizard Point are moving a 1721 shipwreck’s cannon",
    "A sunken stone 'bridge' in a Mallorca cave was said to put people on the island 5,600 years ago, over a m",
    "More deep wreck puzzles on Gando Shoal",
-   "Treasure from the Spargi wreck seized: La Maddalena naval museum seized"
+   "Treasure from the Spargi wreck seized: La Maddalena naval museum seized",
+   "Centuries Later: Researchers crack code of lock from 1583 shipwreck"
   ],
   "hot": null,
-  "last_seen": "2026-12-27T12:25:31+00:00",
+  "last_seen": "2026-12-28T11:04:01+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONGNqZjlqMld3NHhJVmJuUXNDT2VXUU1NbFJOQTdIVlpLdXAxbUlXRGxYVTRzbWNzdFlJWkFWMTJsVzFKcjdONDd2dmtKRTZzMkNjTWRGcnBEYTAzdHhJOTVkcEsydXJEejNCcGwtaXFUYzRJdU81TDFCS2lwTWlFeWl3Nk95YnpKcC0zd3hVUHl1Wi1oblFvODM4U1pyX2RaRWFjaVcyVjBxeHg4ZlF3dlNhM1F2ejQ4VEHSAcIBQVVfeXFMTkJXS0NtUGE0eS00VDAzQkUwUzZ3RWlpRHh1YWp0LTlseVk3OFRNSFBhZDFxLWE4RXBla1FKSWt6aU9YbzJXT05XdDdxT0JRWDFYVVo0bl9vdHZ6SWhDVU5IUjNMbWNqZ0VmdWhFUVN4dWFzNUhwMGJXNlBoelNoYXBxbGZSQktJdnBaOXprc294RS1WdEVNdjd4TndkMGxYcFUxM3lnVGNsZnZfU2xHcXhFSGplajExUTdpSlNfRmZvcWc?oc=5",
-   "published": "2026-12-27T08:42:50+00:00",
-   "title": "Treasure from the Spargi wreck seized: La Maddalena naval museum seized"
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9HLXFoZTBidC0xbmVtVWpvSGhVdDNtWmU4Q2lneXhZa2ZQVGhRbXNScHotbWthVUFVRUxtbkF5NkNnZ3pzMFRnOXJ5ek83dFFJWk4wUDQ2ZEloUQ?oc=5",
+   "published": "2026-12-27T16:32:32+00:00",
+   "title": "Centuries Later: Researchers crack code of lock from 1583 shipwreck"
   },
   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZTZLdkNZbHM3UUNndHNFbUJRM3Z1WnZuaVJId1NfVzkzaU9XSVl3ZWd1QWt5ZE96UGdXd29zYWh5RGlnVHZfSjRmYnRzOTJwZVFSVGNNaDRhTmt6M056RjZHTm5SX0FHX0ZpVlBST01oVHBwNXBfVndCUVNRZmRoamFYY3VSblBwOW1NUzVKRDJxUjlrOEJTV0EwdU1JYzZTV2VxaXR0T2J5eUNRVlZMS1B4NNIBuAFBVV95cUxPQzRuSkE2cGx1NDVOUkQyeUh4QzVTOVdPT0hWNVhVOWNpRVJ6bmZZbEl5UHZOYmNqbzhwVE1GOE96SzZJSjNTM1R1dGVpNFlXOVZFaGFKM29zbFp1eVdYRHRsRnQ4NlpsTy15U3hUTUpBQmpYdkp5d3J5UXBVaFN3NmFUdjEteEJWOGNaX1BuTGk3bTN1ZnVQa3p3V1hoN1FfdzFDMlUyQWtqci1GbTRMaEtlR3VFOENo?oc=5",
   "names": [],
   "one_line": "The world's oldest shipwreck has been discovered off the coast of Turkey.",
-  "recent": [
-   {
-    "published": "2026-12-27T08:42:50+00:00",
-    "source": "L'Unione Sarda",
-    "trade": false
-   }
-  ],
+  "recent": [],
   "score": 45,
   "sources": [
    "Hindustan Times",
@@ -6889,7 +6812,8 @@
    "CornishStuff",
    "The Times of India",
    "Divernet",
-   "L'Unione Sarda"
+   "L'Unione Sarda",
+   "Israel National News"
   ],
   "title": "Shipwreck believed to be the world's oldest discovered off the coast of Turkey",
   "topic": "Ancient shipwreck discovery",
@@ -7115,42 +7039,6 @@
   ],
   "title": "Harrison, NY police open fire on \"intended subject\"",
   "topic": "Police shooting incident",
-  "us": true
- },
- "highway-120-milk-tanker-crash": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-21T10:25:51+00:00",
-  "brk_score": 20,
-  "eff": -43,
-  "first_seen": "2026-12-21T10:25:51+00:00",
-  "headlines": [
-   "Driver Killed in Crash With Milk Tanker Big Rig on Highway 120 at French Camp Road Near Ripon"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-21T10:25:51+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNk5sMlZhUFpZa3VsYTlHRHhnT1lFbzM3X2ZWVjdPZXFoektHTFNEcXhkaHpXV2Q4RGhVVWxQYXRaMTBYWlQ4aU9zel9ETHA1YS15eW8zRTZjdTJ2MHEyWjVoaFhKSGhrMkYzV1pxdnpReC1RalV1cmRWVkF2bTRlLTNDcTNsYzdGYlZ5TmcwLWxIRXR3X1ZDLU1CRTZLZUVhdmM0RW54dk9wMmdoNXpseHRGdw?oc=5",
-   "published": "2026-12-21T09:23:27+00:00",
-   "title": "Driver Killed in Crash With Milk Tanker Big Rig on Highway 120 at French Camp Road Near Ripon"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNk5sMlZhUFpZa3VsYTlHRHhnT1lFbzM3X2ZWVjdPZXFoektHTFNEcXhkaHpXV2Q4RGhVVWxQYXRaMTBYWlQ4aU9zel9ETHA1YS15eW8zRTZjdTJ2MHEyWjVoaFhKSGhrMkYzV1pxdnpReC1RalV1cmRWVkF2bTRlLTNDcTNsYzdGYlZ5TmcwLWxIRXR3X1ZDLU1CRTZLZUVhdmM0RW54dk9wMmdoNXpseHRGdw?oc=5",
-  "names": [],
-  "one_line": "A driver was killed in a crash with a milk tanker big rig on Highway 120.",
-  "recent": [
-   {
-    "published": "2026-12-21T09:23:27+00:00",
-    "source": "Carrazco Law",
-    "trade": false
-   }
-  ],
-  "score": 20,
-  "sources": [
-   "Carrazco Law"
-  ],
-  "title": "Driver Killed in Crash With Milk Tanker Big Rig on Highway 120 at French Camp Road Near Ripon",
-  "topic": "Highway 120 milk tanker crash",
   "us": true
  },
  "highway-accident": {
@@ -7769,42 +7657,6 @@
   ],
   "title": "STORM WATCH: Mostly cloudy Tuesday before pre-holiday storm disrupts travel for the Hudson Valley",
   "topic": "Pre-holiday storm Hudson Valley travel",
-  "us": true
- },
- "hwy-120-milk-tanker-crash": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-21T10:37:21+00:00",
-  "brk_score": 10,
-  "eff": -53,
-  "first_seen": "2026-12-21T10:37:21+00:00",
-  "headlines": [
-   "Driver Killed in Crash With Milk Tanker Big Rig on Highway 120 at French Camp Road Near Ripon"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-21T10:37:21+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNk5sMlZhUFpZa3VsYTlHRHhnT1lFbzM3X2ZWVjdPZXFoektHTFNEcXhkaHpXV2Q4RGhVVWxQYXRaMTBYWlQ4aU9zel9ETHA1YS15eW8zRTZjdTJ2MHEyWjVoaFhKSGhrMkYzV1pxdnpReC1RalV1cmRWVkF2bTRlLTNDcTNsYzdGYlZ5TmcwLWxIRXR3X1ZDLU1CRTZLZUVhdmM0RW54dk9wMmdoNXpseHRGdw?oc=5",
-   "published": "2026-12-21T09:23:27+00:00",
-   "title": "Driver Killed in Crash With Milk Tanker Big Rig on Highway 120 at French Camp Road Near Ripon"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNk5sMlZhUFpZa3VsYTlHRHhnT1lFbzM3X2ZWVjdPZXFoektHTFNEcXhkaHpXV2Q4RGhVVWxQYXRaMTBYWlQ4aU9zel9ETHA1YS15eW8zRTZjdTJ2MHEyWjVoaFhKSGhrMkYzV1pxdnpReC1RalV1cmRWVkF2bTRlLTNDcTNsYzdGYlZ5TmcwLWxIRXR3X1ZDLU1CRTZLZUVhdmM0RW54dk9wMmdoNXpseHRGdw?oc=5",
-  "names": [],
-  "one_line": "A driver was killed in a crash involving a milk tanker big rig on Highway 120.",
-  "recent": [
-   {
-    "published": "2026-12-21T09:23:27+00:00",
-    "source": "Carrazco Law",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "Carrazco Law"
-  ],
-  "title": "Driver Killed in Crash With Milk Tanker Big Rig on Highway 120 at French Camp Road Near Ripon",
-  "topic": "Highway milk tanker fatal crash",
   "us": true
  },
  "i-15-fiery-wreck": {
@@ -9583,40 +9435,6 @@
   ],
   "title": "Ships warned to avoid the area where a cargo ship sank off the coast of Lam Dong province.",
   "topic": "Cargo ship sinks Vietnam",
-  "us": false
- },
- "lam-dong-cargo-ship-warning": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -38,
-  "first_seen": "2026-12-21T10:37:21+00:00",
-  "headlines": [
-   "Warning ships to avoid areas where cargo ships sink at sea in Lam Dong"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-21T10:37:21+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMnlEeWN3VmNsVTB5QW1oa1VRVDhPYmg3WkdwLXUwcHN1N0QxTWVFYUVQaFhPNVJKQ2lqaF9nNVE4LTloRGpuY0NiMTVqWnhlWlFEZ1pVMkMwcFpfdHRMcnZBMXVweEpUbkl3OVZGN2pUaDJiSkdLTkNTMmtsdlpxczJ6WE4ySC1LS0ljYkJmNXdGUzVxMGJDVm5XOVhnbi1LdklhSlRPd19jQ1NJOEFnZkhUUQ?oc=5",
-   "published": "2026-12-21T10:22:42+00:00",
-   "title": "Warning ships to avoid areas where cargo ships sink at sea in Lam Dong"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMnlEeWN3VmNsVTB5QW1oa1VRVDhPYmg3WkdwLXUwcHN1N0QxTWVFYUVQaFhPNVJKQ2lqaF9nNVE4LTloRGpuY0NiMTVqWnhlWlFEZ1pVMkMwcFpfdHRMcnZBMXVweEpUbkl3OVZGN2pUaDJiSkdLTkNTMmtsdlpxczJ6WE4ySC1LS0ljYkJmNXdGUzVxMGJDVm5XOVhnbi1LdklhSlRPd19jQ1NJOEFnZkhUUQ?oc=5",
-  "names": [],
-  "one_line": "Authorities issued warnings for ships to avoid areas where cargo ships have sunk off Lam Dong.",
-  "recent": [
-   {
-    "published": "2026-12-21T10:22:42+00:00",
-    "source": "Laodong.vn",
-    "trade": false
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "Laodong.vn"
-  ],
-  "title": "Warning ships to avoid areas where cargo ships sink at sea in Lam Dong",
-  "topic": "Navigation warning for sunken ships in Lam Dong",
   "us": false
  },
  "lampedusa-migrant-shipwreck-dec-2026": {
@@ -12600,47 +12418,6 @@
   "topic": "Floating wind data center Norway",
   "us": true
  },
- "norwegian-cruise-line-60th-birthday": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -38,
-  "first_seen": "2026-12-21T02:42:04+00:00",
-  "headlines": [
-   "Norwegian Goes All In on a Fan Tradition for Its 60th Birthday",
-   "15 Royal Caribbean Perks Most Passengers Never Actually Use"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-21T10:55:18+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSXViejJESW9zd1ZLQloyUjlyTmdjU0VYMHMzdTNPYzNwaUx2TzRQVzlzNkpfV084Q1JNUEZqWkJZREl1aXRSdmJxTV9wX0VWMFNnVmQ4QTN6cUJOWEdOOHpQMG8xeTVHM1R2VTRUbUhmcmhPOTQ2MWZkc0FxdXJMSGRQeHVxVUhvd2NyM0VYQ2g?oc=5",
-   "published": "2026-12-21T09:32:57+00:00",
-   "title": "15 Royal Caribbean Perks Most Passengers Never Actually Use"
-  },
-  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYWRqVVZzQ1FjOUJ1VkxISXFZcnhDelc0M2tqbWJkYmZtWk1ZaDNJSVgtVWpmdk13eGkxOVZMWnd2bXllbk9aS21zUnNmR2ZsYzJMOEtGTHA1MFh4ZGVNZ2ZuYXFCaVRzLUc1ZWNXSmswVlNFVEF2MjluclNVS19FSGJibWotZ3hNU3E3MURQUUwwS1puWnh4Tko1alFyNTZKMVpIc0VhOEF6M2RKSGZhYk5n?oc=5",
-  "names": [],
-  "one_line": "Norwegian Cruise Line is embracing fan traditions to celebrate its 60th birthday.",
-  "recent": [
-   {
-    "published": "2026-12-21T01:33:00+00:00",
-    "source": "https://travelhost.com/",
-    "trade": false
-   },
-   {
-    "published": "2026-12-21T09:32:57+00:00",
-    "source": "Cruise Mummy",
-    "trade": false
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "https://travelhost.com/",
-   "Cruise Mummy"
-  ],
-  "title": "Norwegian Goes All In on a Fan Tradition for Its 60th Birthday",
-  "topic": "Norwegian Cruise Line anniversary",
-  "us": true
- },
  "norwegian-star-25th-anniversary": {
   "alerted": null,
   "big_sent": false,
@@ -12788,45 +12565,6 @@
   ],
   "title": "Oil dislodged from 1953 shipwreck prompts big rescue effort of seabirds",
   "topic": "Historic shipwreck oil spill",
-  "us": true
- },
- "old-bethpage-commercial-building-fire": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-21T10:55:18+00:00",
-  "brk_score": 25,
-  "eff": -38,
-  "first_seen": "2026-12-20T13:26:57+00:00",
-  "headlines": [
-   "Massive fire burns through roof of commercial building in Old Bethpage",
-   "Massive fire burns through roof of commercial cement facility in Old Bethpage",
-   "Crews work to put out flames as fire tears through abandoned building in Camden"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-21T10:55:18+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQWWs1YXcxdzJkT0hQSmRxSWZueUhFTXg2TGtudS1JZ05SYzFEQXdGVmhFTXp6R2x0eDBlN0FCT2J5MUVDS0Z5V2U2a1I3dGNTUThqMWV3WXhnYWRtZGVmbTNSOHQ0clR1RFlEcEVfbjBLRGhYYV9kRXU1Wm9rY3FxZGRUSGpGcXZyWGszbTBCSXY1Q2xXTEVEc2pNTkE3N0FvQllWaWtNVVlGSUFGNDFqQ2tfMmJCN0VGb2QzVTZTLWZja29BQllkNXR0MNIB0wFBVV95cUxOa20yWXQyX1VXNHR1V1hsdUhsaGRPNzNhQWhNNDdINEtubUxNanVxWWNzQUZKYWJHVTVNMkVibHAwclBWNG9HbHhNa0x1d2ZnTExMVDllTk1BVXRMcXpnNkxKWHNWd3gxMGJRSU1oeFNzaThOTFZQUy1mX0tlNGNkVkpDVlBwUV9lRVBXSmZHZWtqd2N3ZFRlY2V1T3ZMSEN5dFRIRlZrSURfNWdtU2VhTEFsc2otWmU3c3dHSXY0MzdtcDd5N0c5UkdzSnVuT1pMMGxZ?oc=5",
-   "published": "2026-12-21T10:38:07+00:00",
-   "title": "Crews work to put out flames as fire tears through abandoned building in Camden"
-  },
-  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcWRTb0JJU1NzTEIwVFhMNENheWZwYXNzcWI0Qjkya1RVR05ZTHJma1IwZW5rblZVZ3ZvS1FZZHBIUE9YOGx2WG44Yk1HdnEwMmlqWHY5RGw2aDJ3d2tXbms0OEJneWxvWnFlbGxnaVR6X2VLYW45Y0d3ZWZFU3NCSHg1ZmVtNlU?oc=5",
-  "names": [],
-  "one_line": "A massive fire heavily damaged the roof of a commercial cement facility in Old Bethpage, New York.",
-  "recent": [
-   {
-    "published": "2026-12-21T10:38:07+00:00",
-    "source": "NBC10 Philadelphia",
-    "trade": false
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "Newsday",
-   "NBC10 Philadelphia"
-  ],
-  "title": "Massive fire burns through roof of commercial cement facility in Old Bethpage",
-  "topic": "Commercial building fire in Old Bethpage",
   "us": true
  },
  "old-saybrook-building-collapse": {
@@ -13544,21 +13282,21 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-28T09:55:34+00:00",
+  "brk_at": "2026-12-28T11:04:01+00:00",
   "brk_score": 65,
   "checked_old": null,
   "eff": 65,
   "first_seen": "2026-12-24T21:58:36+00:00",
   "headlines": [
-   "Coast Guard rescues 14-year-old swimmer from near-drowning in Cagayan de Oro",
    "All 22 rescued after tour boat sinks off Palawan in the Philippines",
    "SDRF Rescues Around 40 Tourists Stranded on Houseboats in Nigeen Lake",
    "PCG evacuates injured fisherman",
    "PCG rescues 11 from cargo vessel off Palawan",
-   "Coast Guard rescues 18 after vessel mishap in Cagayan"
+   "Coast Guard rescues 18 after vessel mishap in Cagayan",
+   "Philippine Palawan Tourist Boat Sinks, All 22 People Rescued"
   ],
   "hot": null,
-  "last_seen": "2026-12-28T09:55:34+00:00",
+  "last_seen": "2026-12-28T11:04:01+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdmlNTTUxNTJlZlFSNnNzNF9TaVYwemZRd29KeENEaWoybWVkY3pSbXlMNnlKRHpGbnJkdFh4a3dCeG9PeUVMTi1WMnlNT3lLT0xkRklCVnlIb3lhd1pEM3dzRVM4YktTejlacXhQMUczNFhaQnZyeEZYSWJSVW5CVlB5eWw5UklyVEFQR0N3?oc=5",
    "published": "2026-12-28T08:32:17+00:00",
@@ -13582,6 +13320,11 @@
     "published": "2026-12-28T08:32:17+00:00",
     "source": "Manila Standard",
     "trade": false
+   },
+   {
+    "published": "2026-12-28T01:58:10+00:00",
+    "source": "联合日报",
+    "trade": false
    }
   ],
   "score": 65,
@@ -13593,7 +13336,8 @@
    "Daily Tribune",
    "联合早报",
    "Brighter Kashmir",
-   "Manila Standard"
+   "Manila Standard",
+   "联合日报"
   ],
   "title": "5 fishers saved by foreign ship after boat sinks",
   "topic": "Philippines boat rescue",
@@ -14964,76 +14708,6 @@
   "topic": "Santa Maria discovery",
   "us": false
  },
- "saudi-linked-tanker-sinks-djibouti": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-21T10:37:21+00:00",
-  "brk_score": 80,
-  "checked_old": null,
-  "eff": 17,
-  "first_seen": "2026-12-16T23:20:35+00:00",
-  "headlines": [
-   "Two Indian Sailors Missing After MT LILAC Sinks Off Djibouti",
-   "Seven missing after oil tanker fire off African coast",
-   "Two Indians missing after oil vessel sinks off Djibouti",
-   "Djibouti reports on rescue of sailors from ablaze Lilac",
-   "Good Samaritans Rescue 23 From Burning Product Tanker in Bay of Bengal",
-   "Sri Lanka coordinates rescue of 23 seafarers from fire-hit tanker"
-  ],
-  "hot": "saudi-linked-tanker-sinks-djibouti",
-  "last_seen": "2026-12-21T10:37:21+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNb3VtU1FDNkhoTjNDWUVObl9WSHUxMzZZWW84bXZqWnV1bm4weW9BdDU5RmJvZHVyUDh0N3lyMk1XVmxwZXU0RnBGMzViMnVnUjhjYUIxRkdFMzY4ekVJQ1ExX3RMdWhXR25mTkxBY3lLM1Vfbm1zVHZMVlVIWS1MbHoyTGRMU2tycE5lMGFtdVc1b1U?oc=5",
-   "published": "2026-12-21T10:23:33+00:00",
-   "title": "Sri Lanka coordinates rescue of 23 seafarers from fire-hit tanker"
-  },
-  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPc1RPUEN1RTB1WmhBdVF1T3JnVGJlYk1wVENiNm0tdFBHWlVvWTNQTkNDcUxEVWF4Yk9aLXlTdHBZQXI0djVWX0lwMldFaXhTOFg4RzdWa2hxZ3RDUmtpX3VXNi1QTUFzM0NBLXdubFRsS3R5bUZzTEktUzdfU2NFLXZZV3FPSktUYXR2aW9CX1hRV2pSeFkyLVpiUXRvcml3dHhfR2h6dEZ5bXBlb251S3RjcWJZb2wtcjFMUA?oc=5",
-  "names": [
-   "Lilac"
-  ],
-  "one_line": "Two Indian sailors are missing after the MT Lilac sank off the coast of Djibouti.",
-  "recent": [
-   {
-    "published": "2026-12-21T06:59:44+00:00",
-    "source": "Insurance Marine News",
-    "trade": true
-   },
-   {
-    "published": "2026-12-21T02:52:00+00:00",
-    "source": "The Maritime Executive",
-    "trade": true
-   },
-   {
-    "published": "2026-12-21T10:23:33+00:00",
-    "source": "safety4sea",
-    "trade": false
-   }
-  ],
-  "score": 80,
-  "sources": [
-   "houseofsaud.com",
-   "Antigua News",
-   "Data Portuaria",
-   "Times Now",
-   "Oil & Gas Middle East",
-   "Garowe Online",
-   "Rediff.com",
-   "3News",
-   "BBC",
-   "TimesLIVE",
-   "Mereja",
-   "Dainik Jagran MP CG",
-   "Big News Network.com",
-   "The Hans India",
-   "Insurance Marine News",
-   "The Maritime Executive",
-   "safety4sea"
-  ],
-  "title": "Two Indian Sailors Missing After MT LILAC Sinks Off Djibouti",
-  "topic": "Tanker sinks off Djibouti",
-  "us": false
- },
  "saudi-port-seafarer-death": {
   "alerted": null,
   "big_sent": false,
@@ -16196,58 +15870,6 @@
   "topic": "Vehicle terminal damage",
   "us": false
  },
- "sri-lanka-navy-drug-smuggling-operation": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-21T10:37:21+00:00",
-  "brk_score": 35,
-  "eff": -18,
-  "first_seen": "2026-12-19T15:39:21+00:00",
-  "headlines": [
-   "Navy seizes fishing trawler suspected of drug smuggling off Dondra",
-   "Sri Lanka arrests six suspects in major drug seizure",
-   "Indian fishing boat seized with over two tonnes of beedi leaves off Chilaw",
-   "Coast Guard seizes Indian fishing vessel carrying over two tonnes of beedi leaves off Chilaw",
-   "Three Indians arrested with 65 sacks of smuggled Kendu leaves off Puttalam",
-   "Navy seizes multi-day fishing trawler with over 111kg heroin haul off southern coast"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-21T10:37:21+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNzV4bWhGM3lTYTZZNU9IY1pYRTdCY1FUcVd6WU9wak9SLUg5NW5jdDByMXlzQTMtRGJGeHQ0TGI2SEFFT3g5Zm80RXM0dXRMNU9qblpNajRQbzQ1SEl0SXBHRmxtZzdXMGFtMENia0VjNEREb1Y3LWV1Tkw5dTVxc09Pd1Fza1FmWTFIbHFTQ21RRXlrNXBzSEx5VHBNWC1Wa0l0bDExWjhqNEtNS004?oc=5",
-   "published": "2026-12-21T06:11:28+00:00",
-   "title": "Three Indians arrested with 65 sacks of smuggled Kendu leaves off Puttalam"
-  },
-  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNLVF1bi1pY3BWZ0MtR24wNXVNZTNvTW1NQXpuNGJMcmk4a3BSSDI2dEhlQk9QR0d6WWtDS0M4QlR6LWthWGM1alFwTGp2TXYtT2l6a181ZF9WQzl4REZZZ29henZwSURkdmFyQVI0eEswVWJheGlILUFCQmxjckVadlc2NmxSTXpXNGNlNGZXRGF4ZjB3cTBqdUViOWZsdmdicTlHWGMtcUwyTF9w?oc=5",
-  "names": [],
-  "one_line": "The navy seizes a multi-day fishing trawler suspected of smuggling narcotics off the southern coast.",
-  "recent": [
-   {
-    "published": "2026-12-21T06:11:28+00:00",
-    "source": "Newswire",
-    "trade": false
-   },
-   {
-    "published": "2026-12-21T03:29:36+00:00",
-    "source": "Colombo Gazette",
-    "trade": false
-   }
-  ],
-  "score": 45,
-  "sources": [
-   "Ada Derana",
-   "Island.lk",
-   "Daily Mirror - Sri Lanka",
-   "Latest news from Azerbaijan",
-   "Hiru News",
-   "Newswire",
-   "Colombo Gazette"
-  ],
-  "title": "Navy seizes multi-day fishing trawler suspected of smuggling narcotics off southern coast",
-  "topic": "Navy drug seizure operation",
-  "us": false
- },
  "sri-lanka-smuggling-seizure": {
   "alerted": null,
   "big_sent": false,
@@ -17249,42 +16871,6 @@
   "title": "Extreme Flood Rescue! Helicopter Saves a Stranded Person🚠🚡🚁 😱😱😱😱😱🥱🥱🥱🥱😭💟💟💟 #USA #USATikTok #USARescue #AmericanRescue #FloodRescue #HelicopterRescue #ExtremeFlood #RescueMission #FloodEmergency #EmergencyRescue #Rescu",
   "topic": "Tallahassee flood rescue",
   "us": true
- },
- "tamil-nadu-narcotics-arrests": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-21T10:37:21+00:00",
-  "brk_score": 25,
-  "eff": -38,
-  "first_seen": "2026-12-21T10:37:21+00:00",
-  "headlines": [
-   "3 Arrested As Police Seize 18 KG Of Sri Lanka-Bound Narcotics In Tamil Nadu"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-21T10:37:21+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcjlEU282MWZBWTg3dUctbmxsZnhoMUh4ekRkeHRfUEJmamdmY3dlOE1zbGZrT2FUUHFBSXdBd0o2VG1STkZibWVjODBnaVZGcGZkZDVSakJaQUdQMEFCeENSUTR0ZV9ZOU9EdWRheV9FekFJTzRCRjFxNFhsdmZTWGh0WDA2QVBTaWhINXNES0l4Y3FGcTI2dm44OU1RTC1uc1ZGWHdSc3BBT01mRjBJRGQ3bFlGWFJ0YnBYN0tRUXFYYjlp0gHKAUFVX3lxTFBtSnBmVWxTRm1SaFFQcTN4ZzNyVk52cGpyMVNlbWdHa2ZnYWo1dnlleHd1UHUxeU9zdGZHX0I4YkVuVTc1UV9tOGNCb2p5SEpXZXNaNTI3LWVhWWtlUjUtS20tdDdNakJmTUx1NHZqQndfN3NmZHZra1A4dlBPR0ExdFNVTnRKMFJoQmtyMzdKREd0dDU0ajVvZDJ1aW9wMjY3Y2l3em5jblVia0VTYk0wQjAwTGtFbHB0V0V2cWRHVW9XZWFGS0p5a3c?oc=5",
-   "published": "2026-12-21T04:17:30+00:00",
-   "title": "3 Arrested As Police Seize 18 KG Of Sri Lanka-Bound Narcotics In Tamil Nadu"
-  },
-  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcjlEU282MWZBWTg3dUctbmxsZnhoMUh4ekRkeHRfUEJmamdmY3dlOE1zbGZrT2FUUHFBSXdBd0o2VG1STkZibWVjODBnaVZGcGZkZDVSakJaQUdQMEFCeENSUTR0ZV9ZOU9EdWRheV9FekFJTzRCRjFxNFhsdmZTWGh0WDA2QVBTaWhINXNES0l4Y3FGcTI2dm44OU1RTC1uc1ZGWHdSc3BBT01mRjBJRGQ3bFlGWFJ0YnBYN0tRUXFYYjlp0gHKAUFVX3lxTFBtSnBmVWxTRm1SaFFQcTN4ZzNyVk52cGpyMVNlbWdHa2ZnYWo1dnlleHd1UHUxeU9zdGZHX0I4YkVuVTc1UV9tOGNCb2p5SEpXZXNaNTI3LWVhWWtlUjUtS20tdDdNakJmTUx1NHZqQndfN3NmZHZra1A4dlBPR0ExdFNVTnRKMFJoQmtyMzdKREd0dDU0ajVvZDJ1aW9wMjY3Y2l3em5jblVia0VTYk0wQjAwTGtFbHB0V0V2cWRHVW9XZWFGS0p5a3c?oc=5",
-  "names": [],
-  "one_line": "Police arrested three individuals and seized 18 kg of Sri Lanka-bound narcotics in Tamil Nadu.",
-  "recent": [
-   {
-    "published": "2026-12-21T04:17:30+00:00",
-    "source": "ETV Bharat",
-    "trade": false
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "ETV Bharat"
-  ],
-  "title": "3 Arrested As Police Seize 18 KG Of Sri Lanka-Bound Narcotics In Tamil Nadu",
-  "topic": "Police seize narcotics bound for Sri Lanka",
-  "us": false
  },
  "tampa-sunken-oldsmobile-investigation": {
   "alerted": null,
