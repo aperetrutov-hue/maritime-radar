@@ -1,5 +1,5 @@
 {
- "ai_calls": 236,
+ "ai_calls": 238,
  "alerts": [],
  "blocked": [
   {
@@ -686,6 +686,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Carnival Ship Adjusts Route as Cruise Lines Respond to Cuba Strikes"
+  },
+  {
+   "conf": 90,
+   "reason": "Shadow fleet tankers linked to sanctions and potential sabotage of subsea infrastructure.",
+   "title": "Two UK-sanctioned tankers loiter near subsea cable off Faroe Islands"
   }
  ],
  "items": [
@@ -2486,6 +2491,41 @@
    "score": 85,
    "story": "coast-guard-cocaine-seizure-19000",
    "title": "1.2 Tons Of Cocaine Found Floating In Pacific On Christmas Day",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "none",
+   "title": "Don’t Lose The Stick, Part Two",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "pune-tanker-collision",
+   "title": "PMS tanker falls on Lagos-Ibadan Expressway",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 40,
+   "story": "lunenburg-yacht-sinking",
+   "title": "Crews working to recover 29-metre yacht submerged at Lunenburg Shipyard",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "mexican-navy-smuggling-seizure",
+   "title": "Mexican navy finds 1.2 tonnes of suspected cocaine floating in Pacific Ocean",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "none",
+   "title": "Coast Guard Cutter Harriet Lane returns home following 56-day Operation Blue Pacific patro",
    "us": true
   }
  ],
