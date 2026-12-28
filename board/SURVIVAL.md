@@ -1,14 +1,14 @@
-# News board — Mon 28 Dec 22:59 Vilnius
+# News board — Mon 28 Dec 23:28 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## SURVIVAL
 - **54** 🇺🇸 📹 **Lost Dutchman State Park rescue** — A hiker is in the ICU after falling 30 feet at Lost Dutchman State Park, requiring a helicopter rescue.
   - Angle: Hiker in ICU after 30-foot fall at Lost Dutchman State Park · Show: helicopter rescue
-  - 2 outlets · first report 18 h ago · [news](https://news.google.com/rss/articles/CBMipgFBVV95cUxQRmJkUzVzRGlxNElJVzYxZVdBQ1BGWHdtT3RLSThjT0NlU1IxdlJtZGI3dFZHQk8xUW96Nm8wVDNDaXFDakRkc2JDcnhFaFd3ZF83ZW52bHBmWFBlUE1sU3JBd2RkUXdiVzZLdWxWdG5BU081YWpET3FlS056WkExUGZnUTJfc3BveTczSVNsU0h2bmJvemlvMlMtMlYwQm9GdHlZLTF3?oc=5)
-- **54** 🇺🇸 📹 **Susquehanna River rescue** — Three hunters were rescued from a Susquehanna River island after becoming stranded.
+  - 2 outlets · first report 19 h ago · [news](https://news.google.com/rss/articles/CBMipgFBVV95cUxQRmJkUzVzRGlxNElJVzYxZVdBQ1BGWHdtT3RLSThjT0NlU1IxdlJtZGI3dFZHQk8xUW96Nm8wVDNDaXFDakRkc2JDcnhFaFd3ZF83ZW52bHBmWFBlUE1sU3JBd2RkUXdiVzZLdWxWdG5BU081YWpET3FlS056WkExUGZnUTJfc3BveTczSVNsU0h2bmJvemlvMlMtMlYwQm9GdHlZLTF3?oc=5)
+- **50** 🇺🇸 📹 **Susquehanna River rescue** — Three hunters were rescued from a Susquehanna River island after becoming stranded.
   - Angle: 3 hunters rescued from island in Susquehanna River · Show: rescue footage
-  - 5 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMiiwJBVV95cUxNRWlDa0YzaXNuTWluYnMyYXZPM3F2R2VQWDZFbjJsaWxkMEFtUDBQUTJqUTEybjNHVjBJeEZfVHF6ZmhQS3ZGWHhwVGJwcnUzWUZjSldtLXlTNTV3eG9Md2tmOXhIYkgtY2JaTTJtZlhLWWRWeXNsdHN1N0pFNGlWWWpPdjNITklMNXd4UHc2TDIzbXFZUk8ycDR4ZW9IRmdCT2pXNjctR3p6ZWJ6Rk9GcHdGLUhRZktnUGxFcGI3bXYxUERCRXM5SjIxRVlLVV9HeGZSTFVJZjJzUVpncUpobUI0YWJORlBVUm9zdTRCZTlLbG1weW5nbmJRUjR4aTNHa3hjZGx2eVh6eE0?oc=5)
+  - 5 outlets · first report 30 h ago · [news](https://news.google.com/rss/articles/CBMiiwJBVV95cUxNRWlDa0YzaXNuTWluYnMyYXZPM3F2R2VQWDZFbjJsaWxkMEFtUDBQUTJqUTEybjNHVjBJeEZfVHF6ZmhQS3ZGWHhwVGJwcnUzWUZjSldtLXlTNTV3eG9Md2tmOXhIYkgtY2JaTTJtZlhLWWRWeXNsdHN1N0pFNGlWWWpPdjNITklMNXd4UHc2TDIzbXFZUk8ycDR4ZW9IRmdCT2pXNjctR3p6ZWJ6Rk9GcHdGLUhRZktnUGxFcGI3bXYxUERCRXM5SjIxRVlLVV9HeGZSTFVJZjJzUVpncUpobUI0YWJORlBVUm9zdTRCZTlLbG1weW5nbmJRUjR4aTNHa3hjZGx2eVh6eE0?oc=5)
 - **48** 🇺🇸 📹 **Koko Head rescue** — A woman was rescued and hospitalized after a fall on the Koko Head Crater Trail.
   - Angle: Woman rescued from Koko Head Crater Trail · Show: rescue footage
   - 2 outlets · first report 21 h ago · [news](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQV1dWZ19SWnV5T25lYkxLNWx5amd0UWxkb3NJem8zb09SbkoxaGxrYkt5MzFoTHlnMFQ1eXpvbFBSMS1HeFRfS2FVbGlNQ2VieUdtU1FfWG0xRUtfel8tOGgtdWlXbk4xYWw5a3huWWt1SjNUREpxNW1UR0dBMW5ZWm43NEZRS2ZKTS10VDlGaEcxMnNhZExwSHBVMXJ6SU5TY2NSVm00aWJMTzNZc0FZZW9FQU9aTFBNVkRUcmhoVEdPakF3WjU0TG9hc1BMS1B2OVhxaXdsbWw3ODhBSGJ1NDQybWF0aTZCX0pCcjlB?oc=5)

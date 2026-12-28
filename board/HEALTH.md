@@ -1,8 +1,8 @@
-# News board — Mon 28 Dec 22:59 Vilnius
+# News board — Mon 28 Dec 23:28 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## HEALTH
-- **47** 🇺🇸 **Powassan virus death** — A 23-year-old Illinois man has died after an 18-month battle with brain inflammation caused by a rare Powassan virus tick bite.
-  - Angle: 23-Year-Old Dies After Rare Tick-Borne Powassan Virus · Show: medical graphics
-  - 18 outlets · first report 47 h ago · [news](https://news.google.com/rss/articles/CBMikgFBVV95cUxNLVU1QVlLU0dYNDE4emhqTmViMGUzNm1BVWt4djJiNHNaVEJHQnhSRlZoM3U3U0UzTWxvU3lqMUoyYlh1OWktaDdDcE5peFRrYjc3OEt4MFZQVmpnWWFEdi1JUUNaVkxubldCYnh6NE9tOVhlMjJhSTdGTlRzTGU3S2dkc2NMUTNKb1NvNFZwQ1hiZ9IBlwFBVV95cUxNbnNrNGQ4WGVYN1RHclQ3WDRmWmlOeUMtN3JOVE5LeGQyVTJuYmlnSzdzUzhYcC1ESmYxaVZ3dXpQcTVoM0JQeGczcU4wZ2liQW5mbXlDaWpuTVZ0S3dMZnRJUXJVUi11MFpFNVRTRmxHY2cxVk1VOGpOV3JLWWpEd0Y0TWNhOHVJZDRRa2lMcGJnUHVUYkNz?oc=5)
+- **45** 🇺🇸 **Webster County measles outbreak** — Health officials have confirmed 20 cases of measles in Webster County and are urging residents to get vaccinated.
+  - Angle: 20 measles cases confirmed in Webster County · Show: health department sign
+  - 3 outlets · first report 5 h ago · [news](https://news.google.com/rss/articles/CBMic0FVX3lxTE9zNG1yY1UwR1RqN2EyNGhYb05qUVFUWThpclNwVEpCc0tiN1dNaFFLeWU1RFNDLWIyM0syalduRmVramktczRta3JGVEh2UzVJZkV4SkZlU2hRSUpubnZqWWtfMWcxT2N1TDF5ODRwai1RaTDSAXhBVV95cUxNOGlRZU1yZWdSU3ROejY0RnQzbmhDNXFBMFo4Q0pVTmNHcy1yU3BzRGlSUkR4QWFiWWtVR3JJYWl1REFPUWlLZER3SWE3bEdLT3lTNTMzQ0pGd2NtYmh6Ql9ybEhQTkxBUUZ2YXRDZUhrVHppQmVubG8?oc=5)
