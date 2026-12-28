@@ -1,4 +1,4 @@
-# News board — Mon 28 Dec 01:29 Vilnius
+# News board — Mon 28 Dec 01:58 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -62,27 +62,27 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - 2026-12-25 · ✈️ **US winter storm flight disruptions** — storm landfall update
 - 2026-12-25 · 🌪 **US winter storm outages** — power restoration updates
 
-## 🌪 WEATHER (42) — [all](WEATHER.md)
+## 🌪 WEATHER (44) — [all](WEATHER.md)
 - **90** 🇺🇸 🎥 **US bomb cyclone** — A Super El Niño-fueled nor'easter is forecast to become a bomb cyclone, threatening over 60 million people.
   - Angle: Bomb Cyclone Threatens 60M+ Americans With Rain and Snow · Show: weather maps · Next: storm peak
   - 17 outlets · first report 37 h ago · YT best: FOX Weather 178K in 17.1h · [news](https://youtu.be/KwhvqtwYiWk)
-- **90** 🇺🇸 🎥 **California winter storm** — A powerful winter storm is causing road closures and stranding hundreds in California.
-  - Angle: Donner Pass Shut Down: Hundreds Stranded in Massive Winter Storm · Show: storm footage · Next: Storm landfall
-  - 0 outlets · first report 31 h ago · YT best: ABC10 191K in 17.1h · [news](https://youtu.be/YVbaJ4BjTKc)
+- **90** 🇺🇸 🎥 **California winter storm** — A massive winter storm is forecast to bring 5 days of rain, snow, and flooding to Northern California.
+  - Angle: California Storm Forecast: 5 Days of Rain and Flooding · Show: storm aerials · Next: storm landfall
+  - 0 outlets · first report 32 h ago · YT best: ABC10 194K in 19.5h · [news](https://youtu.be/YVbaJ4BjTKc)
 - **88** 🇺🇸 🎥 **US bomb cyclone** — A powerful Nor'easter is threatening 60 million people across the US with potential bomb cyclone conditions, heavy snow, and flooding.
   - Angle: Powerful Nor'easter threatens 60 million with bomb cyclone conditions · Show: storm footage · Next: landfall
-  - 21 outlets · first report 32 h ago · YT best: ABC10 188K in 15.1h · [news](https://news.google.com/rss/articles/CBMif0FVX3lxTFBIOGltRzlsanU5WTU3VzBVZGdraTgxVDZnY1BWZW4tR1N3TXcwUHVoWlJjWU12R1Nab3kxby10M2NxMXMtNUswQmtWOGdxT3BfdnRMNkFNUzVOcld0SkhuMUVxeUszVGZ4UlZ1ZmxPSkxUdGdSbUVldnViOUVrbms?oc=5)
+  - 21 outlets · first report 33 h ago · YT best: ABC10 188K in 15.1h · [news](https://news.google.com/rss/articles/CBMif0FVX3lxTFBIOGltRzlsanU5WTU3VzBVZGdraTgxVDZnY1BWZW4tR1N3TXcwUHVoWlJjWU12R1Nab3kxby10M2NxMXMtNUswQmtWOGdxT3BfdnRMNkFNUzVOcld0SkhuMUVxeUszVGZ4UlZ1ZmxPSkxUdGdSbUVldnViOUVrbms?oc=5)
 - **84** 🇺🇸 📹 **Bomb cyclone storm** — A potential bomb cyclone fueled by Super El Niño threatens 60 million Americans with rain and snow.
   - Angle: Super El Niño-fueled Nor'easter threatens 60M with bomb cyclone · Show: storm satellite imagery · Next: landfall
-  - 20 outlets · first report 45 h ago · YT best: Max Velocity - Severe Weather Center 1.1M in 20.3h · [news](https://youtu.be/KwhvqtwYiWk)
+  - 20 outlets · first report 46 h ago · YT best: Max Velocity - Severe Weather Center 1.1M in 20.3h · [news](https://youtu.be/KwhvqtwYiWk)
 - **82** 🇺🇸 📹 **Christmas 2026 Nor'easter** — A powerful nor'easter is bringing flooding, heavy snow, and high winds to the Northeast, prompting a state of emergency in New Jersey.
   - Angle: State of emergency declared as powerful nor'easter hits Northeast · Show: storm footage · Next: storm peak
   - 24 outlets · first report 27 h ago · YT best: FOX Weather 39K in 5.9h · [news](https://news.google.com/rss/articles/CBMimgFBVV95cUxNNmxKdFM5TjNqdm8wckxvRmZZdkQ1TS1uTjJDYUFTb1BzemxoQVlkUXQ4bUNablMyWXNJZEs5Wjl2OUN5VGpZcjhUOXJhWDlRSDJNU0t4a0tUblAwaDYxS3Fka0JJNngxSnFVYWh0S0dKNXhzNW56M2VPak5seGEwTnNEbVdnZ0dWVDVvU1NSRkJHZFBoX2tBMVZn?oc=5)
 
-## 🌋 DISASTER (49) — [all](DISASTER.md)
+## 🌋 DISASTER (48) — [all](DISASTER.md)
 - **88** 🇺🇸 🎥 📨 sent **American Dream mall evacuation** — Thousands were evacuated from the American Dream mall in New Jersey following an active police situation.
   - Angle: Thousands Evacuated from American Dream Mall Amid Police Response · Show: mall evacuation · Next: official police statement
-  - 0 outlets · first report 20 h ago · YT best: FOX 5 New York 274K in 5.7h · [news](https://youtu.be/nngAfEwL_0o)
+  - 0 outlets · first report 21 h ago · YT best: FOX 5 New York 274K in 5.7h · [news](https://youtu.be/nngAfEwL_0o)
 - **82** 🇺🇸 🎥 **Pacifica king tide flooding** — King tides are causing significant coastal flooding and threatening a seawall in Pacifica, California.
   - Angle: King Tides Pound Pacifica: Seawall Crumbling Under Pressure · Show: king tide flooding
   - 0 outlets · first report 23 h ago · YT best: KTVU 220K in 18.1h · [news](https://youtu.be/FFD6yqZkI0E)
@@ -92,23 +92,23 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **72** 🇺🇸 🎥 🟢 open field **Estes Park wildfire** — Mandatory evacuations have been lifted after a wildfire near Estes Park, Colorado, was contained.
   - Angle: Colorado wildfire contained near Estes Park · Show: fire aftermath
   - 6 outlets · first report 23 h ago · [news](https://news.google.com/rss/articles/CBMinwFBVV95cUxQNWFLcFltd0FCOVRvODZ2V05EVGxoZ3k2SG1FQmJqQ0ZkOVhtYV95OGVSeEFGbGM2ZG4xQVNvQTYteEoyLXFHYWMzWWhRU01vZng4MU5BWjBEeDQzZFpBNkhWZFJRUDUtM1JtQjMwTFozWDJ5U3NyOGVrN1VGU29DZDJNX3Fyb3FxMU5Mek5zVHBxTGtzdnB0MXkzaDFFODg?oc=5)
-- **70** 🎥 **Cameroon stadium crush** — A crowd crush at a concert in Cameroon has left 21 people dead ahead of a performance by French rapper Tiakola.
-  - Angle: 21 dead in concert stampede in Cameroon · Show: stadium aftermath · Next: Official death toll confirmation
+- **70** 🎥 **Cameroon stadium crush** — At least 21 people have died in a crowd crush at a concert venue in Cameroon.
+  - Angle: Death toll rises to 21 in Cameroon concert stampede · Show: stadium aftermath · Next: Official death toll confirmation
   - 21 outlets · first report 21 h ago · YT best: Al Jazeera English 1K in 0.8h · [news](https://news.google.com/rss/articles/CBMilAFBVV95cUxPeTBwaWNRQk5KaGU3VlZYaHExakFxVmRGWFY2QUw2TlhGR0p1bGlaa2c0MVdxTmU3UTh5WWROMHBYMjF2VGY1dHN3d24weW41ZXJFNW91NTdhdG52WFg2Zm9Jc3NjM2tRWVd3RHJ0OF83M2JEUTJYc3QwR3NldVFUQU5YZWN4UGlNdDc2dE4zT3JkRVN2?oc=5)
 
 ## ✈️ FLIGHT (14) — [all](FLIGHT.md)
-- **80** 🎥 📨 sent **Nepal helicopter crash** — A helicopter crashed on a mountain in Nepal, killing all four people on board.
-  - Angle: 4 killed in Nepal mountain helicopter crash · Show: crash site photos · Next: investigation report
+- **80** 🎥 📨 sent **Nepal helicopter crash** — A helicopter crash on a Nepal mountain has killed all 4 people on board.
+  - Angle: All 4 killed in Nepal mountain helicopter crash · Show: crash site footage · Next: investigation report
   - 133 outlets · first report 31 h ago · YT best: KTVU 218K in 16.7h · [news](https://news.google.com/rss/articles/CBMiigFBVV95cUxQMGxZbW5NVXhzdVdoQjZqdXdMZE53cV8yVGlGcW9QdWhyb1FEY0hpODFsMEtSOWlpbjRJRG5TekFoQm5jVEZDWkxkajFvSm1udjIwRy1XOHg2ZU85N0N5UkwxRmdGLTlNZWxqQmpwTUEwd3M0QmZIV2lnM0k1RHMtYUEtMW9MeThmelE?oc=5)
 - **68** 🇺🇸 🎥 **Airbus A320 overhead bin fire** — An Airbus A320 was forced to make an emergency landing after a fire broke out in an overhead bin.
   - Angle: Flames erupt from overhead bin on Airbus A320, forcing emergency landing · Show: passenger phone video · Next: NTSB or aviation authority report
-  - 2 outlets · first report 35 h ago · YT best: True Stories About Your Life (Seek It) 15 in 1.8h · [news](https://news.google.com/rss/articles/CBMibkFVX3lxTE1oaWNDRklmcmhEcDlmUkpqd21LTFpRaVNCT1NMNHR5enpaM0hoOUxuRGEzSUpidkpXRTRraTBsb1FMMFFYLVU0ck9KWTgyd1FJaHFyYUY4WWd5ZDhjNkJXMUtzYXFSMnlGOXVhMGJn?oc=5)
+  - 2 outlets · first report 36 h ago · YT best: True Stories About Your Life (Seek It) 15 in 1.8h · [news](https://news.google.com/rss/articles/CBMibkFVX3lxTE1oaWNDRklmcmhEcDlmUkpqd21LTFpRaVNCT1NMNHR5enpaM0hoOUxuRGEzSUpidkpXRTRraTBsb1FMMFFYLVU0ck9KWTgyd1FJaHFyYUY4WWd5ZDhjNkJXMUtzYXFSMnlGOXVhMGJn?oc=5)
 - **66** 🎥 **Airbus A320 overhead bin fire** — An Airbus A320 was forced to make an emergency landing after flames erupted from an overhead bin.
   - Angle: Airbus A320 makes emergency landing after overhead bin catches fire · Show: cabin fire video · Next: NTSB or aviation authority report
-  - 2 outlets · first report 35 h ago · YT best: True Stories About Your Life (Seek It) 23 in 3.7h · [news](https://news.google.com/rss/articles/CBMibkFVX3lxTE1oaWNDRklmcmhEcDlmUkpqd21LTFpRaVNCT1NMNHR5enpaM0hoOUxuRGEzSUpidkpXRTRraTBsb1FMMFFYLVU0ck9KWTgyd1FJaHFyYUY4WWd5ZDhjNkJXMUtzYXFSMnlGOXVhMGJn?oc=5)
-- **54** 🇺🇸 📹 **Long Beach plane emergency** — A small plane made an emergency landing on the beach near Belmont Pier in Long Beach with no reported injuries.
-  - Angle: Small plane makes emergency landing on Long Beach sand · Show: plane on beach · Next: NTSB preliminary report
-  - 9 outlets · first report 3 h ago · [news](https://news.google.com/rss/articles/CBMid0FVX3lxTE1mOFR3cFB5NWlxaUF2MlJneXdidWlOUk5OMjhEdUszaVhQUUZvNUhkakNwdE1GeXBINDl1S0ZsMWx2ZWFTS21ibVdLOHZSS3RqeDVtN2ZSczBTM0ttLWVDUkRMVkhFN09hODE1bHFOV29hR0xteVY00gF8QVVfeXFMUFdGUW5ZM2Y5cFI3cTB0MEIwc3NkOUk1OS1jOThvQjQ1dlVpZ2VXdWhFamI3cnFWR0Y5bGtVazR3ZzdYWnhqbjVJUjRvWXZKQXVrYm5FNWZqNlNUbnVJM1pUeUFQV2t3M2NhWkpSb1hsRkZSa25QRWRSRVZvTA?oc=5)
+  - 2 outlets · first report 36 h ago · YT best: True Stories About Your Life (Seek It) 23 in 3.7h · [news](https://news.google.com/rss/articles/CBMibkFVX3lxTE1oaWNDRklmcmhEcDlmUkpqd21LTFpRaVNCT1NMNHR5enpaM0hoOUxuRGEzSUpidkpXRTRraTBsb1FMMFFYLVU0ck9KWTgyd1FJaHFyYUY4WWd5ZDhjNkJXMUtzYXFSMnlGOXVhMGJn?oc=5)
+- **60** 🇺🇸 🎥 **Long Beach plane landing** — A small plane made an emergency landing on the sand near the Belmont Pier in Long Beach with no injuries reported.
+  - Angle: Small plane makes emergency landing on Long Beach sand · Show: plane on beach · Next: NTSB report
+  - 9 outlets · first report 4 h ago · [news](https://news.google.com/rss/articles/CBMid0FVX3lxTE1mOFR3cFB5NWlxaUF2MlJneXdidWlOUk5OMjhEdUszaVhQUUZvNUhkakNwdE1GeXBINDl1S0ZsMWx2ZWFTS21ibVdLOHZSS3RqeDVtN2ZSczBTM0ttLWVDUkRMVkhFN09hODE1bHFOV29hR0xteVY00gF8QVVfeXFMUFdGUW5ZM2Y5cFI3cTB0MEIwc3NkOUk1OS1jOThvQjQ1dlVpZ2VXdWhFamI3cnFWR0Y5bGtVazR3ZzdYWnhqbjVJUjRvWXZKQXVrYm5FNWZqNlNUbnVJM1pUeUFQV2t3M2NhWkpSb1hsRkZSa25QRWRSRVZvTA?oc=5)
 - **54** 🇺🇸 📹 **Long Beach plane landing** — A small plane made an emergency landing on the beach near the Long Beach pier with no injuries reported.
   - Angle: Small plane makes emergency landing on Long Beach sand · Show: plane on beach · Next: NTSB report
   - 3 outlets · first report 2 h ago · [news](https://lbpost.com/news/small-plane-makes-emergency-landing-on-the-beach-near-belmont-pier?utm_campaign=snd-autopilot)
@@ -116,52 +116,52 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 ## 🚗 ROAD (36) — [all](ROAD.md)
 - **74** 🇺🇸 🎥 **Malibu PCH landslide** — A massive landslide has shut down the Pacific Coast Highway indefinitely near Malibu.
   - Angle: Pacific Coast Highway closed indefinitely after massive landslide · Show: aerial landslide video · Next: reopening timeline
-  - 13 outlets · first report 33 h ago · YT best: FOX Weather 29K in 21.6h · [news](https://news.google.com/rss/articles/CBMipwFBVV95cUxPaU9MRzRUQW5NNFBvWkh4QVdreHNkb2M5MmYxUVFpTS16TklNSzNVYXh6RXExZWxyVTUxODZqQkpnN3M2WGhKck9ZRHE3NnRndVBleWFkU0FaTEhRa1pwWm4zNGt0bEhWVzRwME80bmVrTFdaM1IwMDBvTWtwMWpGSnZmUG1pOTBCb1pPSXh0Z2c0RWdfMUNaejZYZmlDQkpZZmgxUk9RSQ?oc=5)
+  - 13 outlets · first report 34 h ago · YT best: FOX Weather 29K in 21.6h · [news](https://news.google.com/rss/articles/CBMipwFBVV95cUxPaU9MRzRUQW5NNFBvWkh4QVdreHNkb2M5MmYxUVFpTS16TklNSzNVYXh6RXExZWxyVTUxODZqQkpnN3M2WGhKck9ZRHE3NnRndVBleWFkU0FaTEhRa1pwWm4zNGt0bEhWVzRwME80bmVrTFdaM1IwMDBvTWtwMWpGSnZmUG1pOTBCb1pPSXh0Z2c0RWdfMUNaejZYZmlDQkpZZmgxUk9RSQ?oc=5)
 - **72** 🇺🇸 🎥 **Northeast Philadelphia sinkhole** — A massive sinkhole in Northeast Philadelphia swallowed two cars after a water main break.
   - Angle: Massive sinkhole swallows cars in Philadelphia · Show: sinkhole footage
-  - 6 outlets · first report 30 h ago · YT best: NBC10 Philadelphia 16K in 11.3h · [news](https://news.google.com/rss/articles/CBMitwFBVV95cUxPUFplQy12NzlUUnNzNjFJdUNVRnZxbk9sUVBfUjlmNmxrU3VPTU9QUWhXRFc0bFJiWHpNdWV6MzNBMnEtVWNFYmgzQlpyc3pYVFRSWlpiVVpHTWw4WUlsa2dnbExQSlQtdkM5S2JYMTZncEJSYnVScGJUR0YyV1JGZV9ISlMtcklWZTVOVWIzb1hJbUc2NkwyNmRPZ2hTWWh3V2xtWW9lWDJrUzhzd0swUnA0WjdsUUHSAb8BQVVfeXFMTmJ6djdrWGQzSlFVREE4ZWg2NlBKaDFXWFl5Ync3MnRaTjZ0d0dFQ0JzNG1wRGdFT0RHX2FKOUgzMDJqVnUxaC1ScmhIb2xlV19rQWZQSUhxbGFOaGxsajhoOVdDN0ltWFhLXzRSQ0pvMnZkWE1WUU8xUTNZR2luUVFXN3pITGJZcUFCM3lFY3ljaE9yVld2Nl9aM0UyZWRTR00wc3lqTUtLaWtXMUpfSFVtN1A1YUpsQkV5MVc2YzA?oc=5)
+  - 6 outlets · first report 31 h ago · YT best: NBC10 Philadelphia 16K in 11.3h · [news](https://news.google.com/rss/articles/CBMitwFBVV95cUxPUFplQy12NzlUUnNzNjFJdUNVRnZxbk9sUVBfUjlmNmxrU3VPTU9QUWhXRFc0bFJiWHpNdWV6MzNBMnEtVWNFYmgzQlpyc3pYVFRSWlpiVVpHTWw4WUlsa2dnbExQSlQtdkM5S2JYMTZncEJSYnVScGJUR0YyV1JGZV9ISlMtcklWZTVOVWIzb1hJbUc2NkwyNmRPZ2hTWWh3V2xtWW9lWDJrUzhzd0swUnA0WjdsUUHSAb8BQVVfeXFMTmJ6djdrWGQzSlFVREE4ZWg2NlBKaDFXWFl5Ync3MnRaTjZ0d0dFQ0JzNG1wRGdFT0RHX2FKOUgzMDJqVnUxaC1ScmhIb2xlV19rQWZQSUhxbGFOaGxsajhoOVdDN0ltWFhLXzRSQ0pvMnZkWE1WUU8xUTNZR2luUVFXN3pITGJZcUFCM3lFY3ljaE9yVld2Nl9aM0UyZWRTR00wc3lqTUtLaWtXMUpfSFVtN1A1YUpsQkV5MVc2YzA?oc=5)
 - **68** 🇺🇸 🎥 **PCH landslide closure** — The Pacific Coast Highway remains closed near the Ventura County line due to a Christmas Eve landslide and ongoing rockfall risks.
   - Angle: Pacific Coast Highway remains closed following Christmas Eve landslide · Show: landslide aerials · Next: highway reopening
-  - 18 outlets · first report 33 h ago · YT best: FOX Weather 29K in 23.6h · [news](https://news.google.com/rss/articles/CBMilAFBVV95cUxNc0tYU0pTVDJxUnpoMmdjRHBLbFdUMkRrODFoYVd5MnNjWFNzUS1OVC1hcnEtWHZ6RHdKajlBQ3huREd1NXNGSTB2ckhqNkRhU0o1U0FwZlMtR0t6MFNodTg2V2F1bDlIUjRmU2prUEJnRUN0bENWUXQ1LVJTX20yTEpLVUdBREdVYm5lQ3cweWN0RXJZ0gGaAUFVX3lxTFBmRTFIVlNIalJXaGJZdDF4UGhSRzFnUmRBQXRPa043UzE1eGJTUWpnajIwN1BvSzE5T25LZHRvMFNQWWFzd2dxYzhEV0ZQMHpmWC1hU0g1UGhORGpQQXl4ZTNva1lqUlhLNmhjUGRTVFpzd0ZEUE5ubldPY0RIWDZjdFhfOUE4T0lrQ3ExYk5qVEZxM181LWNQdXc?oc=5)
+  - 18 outlets · first report 34 h ago · YT best: FOX Weather 29K in 23.6h · [news](https://news.google.com/rss/articles/CBMilAFBVV95cUxNc0tYU0pTVDJxUnpoMmdjRHBLbFdUMkRrODFoYVd5MnNjWFNzUS1OVC1hcnEtWHZ6RHdKajlBQ3huREd1NXNGSTB2ckhqNkRhU0o1U0FwZlMtR0t6MFNodTg2V2F1bDlIUjRmU2prUEJnRUN0bENWUXQ1LVJTX20yTEpLVUdBREdVYm5lQ3cweWN0RXJZ0gGaAUFVX3lxTFBmRTFIVlNIalJXaGJZdDF4UGhSRzFnUmRBQXRPa043UzE1eGJTUWpnajIwN1BvSzE5T25LZHRvMFNQWWFzd2dxYzhEV0ZQMHpmWC1hU0g1UGhORGpQQXl4ZTNva1lqUlhLNmhjUGRTVFpzd0ZEUE5ubldPY0RIWDZjdFhfOUE4T0lrQ3ExYk5qVEZxM181LWNQdXc?oc=5)
 - **66** 🇺🇸 📹 **Pacific Coast Highway landslide** — A massive landslide has shut down six miles of the Pacific Coast Highway indefinitely.
   - Angle: Pacific Coast Highway closed indefinitely after massive landslide near Malibu · Show: aerial landslide video · Next: reopening timeline
   - 5 outlets · first report 28 h ago · YT best: FOX Weather 29K in 23.1h · [news](https://news.google.com/rss/articles/CBMipwFBVV95cUxPaU9MRzRUQW5NNFBvWkh4QVdreHNkb2M5MmYxUVFpTS16TklNSzNVYXh6RXExZWxyVTUxODZqQkpnN3M2WGhKck9ZRHE3NnRndVBleWFkU0FaTEhRa1pwWm4zNGt0bEhWVzRwME80bmVrTFdaM1IwMDBvTWtwMWpGSnZmUG1pOTBCb1pPSXh0Z2c0RWdfMUNaejZYZmlDQkpZZmgxUk9RSQ?oc=5)
-- **66** 🎥 **China tunnel fire** — A road tunnel fire in China's Fujian Province killed 26 people and injured 10 others.
-  - Angle: 26 dead in highway tunnel fire in China · Show: tunnel fire aftermath · Next: Official investigation report
-  - 3 outlets · first report 41 h ago · YT best: Rick & Brick 53 in 21.9h · [news](https://news.google.com/rss/articles/CBMikwFBVV95cUxPdF9LU01YTHdPWjJBb2dmNUhuWlk2LVNaNHVqd1FUMDJ4Q3hKYi0wa05waXg2Vk1jWmhQczlBcHZ2OWliM1JnUlhMSTA3SGRFaHVoNVc0clhzckpVUTJ5UktCWklNSGdpWmxzclRfQ0J5V2QyaW90d2lJWE1JNTFib0dRNjczNnNHMTR4Y0k4Vi1kbnc?oc=5)
+- **66** 🇺🇸 🎥 **Philadelphia sinkhole** — Two cars were swallowed by a massive sinkhole in Northeast Philadelphia following a water main break.
+  - Angle: Massive sinkhole swallows two cars in Northeast Philadelphia · Show: sinkhole footage
+  - 6 outlets · first report 31 h ago · YT best: NBC10 Philadelphia 17K in 17.1h · [news](https://news.google.com/rss/articles/CBMitwFBVV95cUxPUFplQy12NzlUUnNzNjFJdUNVRnZxbk9sUVBfUjlmNmxrU3VPTU9QUWhXRFc0bFJiWHpNdWV6MzNBMnEtVWNFYmgzQlpyc3pYVFRSWlpiVVpHTWw4WUlsa2dnbExQSlQtdkM5S2JYMTZncEJSYnVScGJUR0YyV1JGZV9ISlMtcklWZTVOVWIzb1hJbUc2NkwyNmRPZ2hTWWh3V2xtWW9lWDJrUzhzd0swUnA0WjdsUUHSAb8BQVVfeXFMTmJ6djdrWGQzSlFVREE4ZWg2NlBKaDFXWFl5Ync3MnRaTjZ0d0dFQ0JzNG1wRGdFT0RHX2FKOUgzMDJqVnUxaC1ScmhIb2xlV19rQWZQSUhxbGFOaGxsajhoOVdDN0ltWFhLXzRSQ0pvMnZkWE1WUU8xUTNZR2luUVFXN3pITGJZcUFCM3lFY3ljaE9yVld2Nl9aM0UyZWRTR00wc3lqTUtLaWtXMUpfSFVtN1A1YUpsQkV5MVc2YzA?oc=5)
 
 ## 🚆 RAIL (1) — [all](RAIL.md)
 - **41** 📹 **Taiwan train derailment** — A Taiwan Railways express train derailed at Liuying station, injuring one passenger.
   - Angle: Passenger injured as Taiwan express train derails at Liuying station · Show: derailed train · Next: NTSB-style report
-  - 5 outlets · first report 38 h ago · [news](https://news.google.com/rss/articles/CBMidEFVX3lxTFBLZ04tUVZybm9SQVdRVnFqMmlMbFNFMDVGT0JUYlJLT3lRT3BUM3kxWXBfMHhTTHZ4aFdIZ2xMbWlqRjdrRUhBalhXX1JJS0d1YmpqYTdhZldlaE5oRmx3S2ZidFpVeXhMVExtZXhnN3JCZkZB?oc=5)
+  - 5 outlets · first report 39 h ago · [news](https://news.google.com/rss/articles/CBMidEFVX3lxTFBLZ04tUVZybm9SQVdRVnFqMmlMbFNFMDVGT0JUYlJLT3lRT3BUM3kxWXBfMHhTTHZ4aFdIZ2xMbWlqRjdrRUhBalhXX1JJS0d1YmpqYTdhZldlaE5oRmx3S2ZidFpVeXhMVExtZXhnN3JCZkZB?oc=5)
 
 ## ⚓ BOAT (16) — [all](BOAT.md)
 - **60** 🇺🇸 🎥 **Sandusky Bay boat rescue** — The Coast Guard used a helicopter to rescue two teenagers from a disabled vessel in Sandusky Bay, Ohio.
   - Angle: Coast Guard rescues teenagers from disabled boat in Sandusky Bay · Show: coast guard hoist video
-  - 3 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMingFBVV95cUxQdVFvbVp6VFgzSV9tck4xRE1GaE1OWE5wMEhPZ1hfblE3dDJkSTZYZzkxdzBKekFzdlNqclBjV1MtN0Iwdjk3NUpMSk1RUm1JZ0FBSnI5MDlJTzZxMk9IdWR2akRqZkZlV1lTTEl6cC1FSXU4WU5WVFhaNkUxWWpKVlpzV0EyN25YUXZHMjRpVlgwWmtjaHZtUWg5T2NxQQ?oc=5)
+  - 3 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMingFBVV95cUxQdVFvbVp6VFgzSV9tck4xRE1GaE1OWE5wMEhPZ1hfblE3dDJkSTZYZzkxdzBKekFzdlNqclBjV1MtN0Iwdjk3NUpMSk1RUm1JZ0FBSnI5MDlJTzZxMk9IdWR2akRqZkZlV1lTTEl6cC1FSXU4WU5WVFhaNkUxWWpKVlpzV0EyN25YUXZHMjRpVlgwWmtjaHZtUWg5T2NxQQ?oc=5)
 - **60** 🇺🇸 🎥 **Sandusky Bay rescue** — The Coast Guard performed a helicopter rescue of two teenagers from a disabled vessel in Sandusky Bay.
   - Angle: Coast Guard Rescues Teens from Disabled Boat · Show: coast guard hoist
-  - 3 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMingFBVV95cUxQdVFvbVp6VFgzSV9tck4xRE1GaE1OWE5wMEhPZ1hfblE3dDJkSTZYZzkxdzBKekFzdlNqclBjV1MtN0Iwdjk3NUpMSk1RUm1JZ0FBSnI5MDlJTzZxMk9IdWR2akRqZkZlV1lTTEl6cC1FSXU4WU5WVFhaNkUxWWpKVlpzV0EyN25YUXZHMjRpVlgwWmtjaHZtUWg5T2NxQQ?oc=5)
-- **58** 📹 **Ecuador boat capsizing** — At least 6 people died and 3 are missing after a boat capsized off the coast of Ecuador during heavy rains.
-  - Angle: 6 dead as boat capsizes off Ecuador coast · Show: rescue operation photos · Next: Search update
-  - 18 outlets · first report 6 h ago · [news](https://news.google.com/rss/articles/CBMiygFBVV95cUxNY2NtOGFBTzdwU0MtdnFKRm1WRmVZM08ybUtCandGU1ZyWEU5Wmx1Q3ozMml2NFJTRXhLOEVkMXJlTFoxMmJ2M09SUGJySmtYdTZ2bFFmZnFDTVNBSVd6eXl0ZHVVY2duY2x1REdUb2NDZXM4RFRDRjNBckNQNmRoUzU4ZU9iVlBOZFFfSTAxVG1fYWdndVVadFpDNTVISjQwaW9kVFJnYm16M043Z2t0clBHS2pSZG5yREhDNmg5QXdraFNCUHNzOFJB?oc=5)
-- **58** 📹 **Ecuador boat sinking** — At least 6 people are dead and 3 missing after a boat capsized off the coast of Ecuador during heavy El Niño rains.
-  - Angle: 6 Dead, 3 Missing After Boat Capsizes Off Ecuador Coast Amid El Niño Rains · Show: rescue footage · Next: search and rescue update
-  - 3 outlets · first report 6 h ago · [news](https://news.google.com/rss/articles/CBMifEFVX3lxTFAwV2FWeGszUlgzVERkS2tzRF9oQVRVd3o0MTlDSEhxU1VGZFFCYjBNWDhUNjh5R1d6VGd5eTZUYnJzWUs1RE5NaGtnSHpFZG0zajhKWmNvS18xS3J3eGU4U0hMX2VGTnB6ck9JUFZrQVJWVGpTYlBwN09YZXo?oc=5)
+  - 3 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMingFBVV95cUxQdVFvbVp6VFgzSV9tck4xRE1GaE1OWE5wMEhPZ1hfblE3dDJkSTZYZzkxdzBKekFzdlNqclBjV1MtN0Iwdjk3NUpMSk1RUm1JZ0FBSnI5MDlJTzZxMk9IdWR2akRqZkZlV1lTTEl6cC1FSXU4WU5WVFhaNkUxWWpKVlpzV0EyN25YUXZHMjRpVlgwWmtjaHZtUWg5T2NxQQ?oc=5)
+- **58** 📹 **Ecuador boat disaster** — At least 6 people are dead and 3 missing after a boat capsized off the coast of Ecuador during heavy rains.
+  - Angle: 6 dead as boat capsizes off Ecuador coast · Show: rescue footage · Next: Search update
+  - 19 outlets · first report 7 h ago · [news](https://news.google.com/rss/articles/CBMiigJBVV95cUxQTFEzV0I1R2FBWGNpUklic01Tenl6YXAyaEFYMkJROEV6WUFsU25qMzZ1cXNKNC1DRDl5TmtrbmR5UzR2U3JkR2w2OHYyVlJQM1NoVGg4TF9VbmRaYmJRdGRPN28zcFgxWF82d3JPSXZKVVJrcHNlZVc5SnQwaXp3NG9LWWd6VFRpRVBRM2RiMFFvNjZMeFBPSHV2aGd2Y1QwdEZjY3U1UXlfYWtBOEZ5ck9YaHlLOUlxdUw4dFFHR3B1TDBEOTR4TU5yS1dGZ2RaYzRfVUFZcWlZNEtQMnNkUkw1aDJLc2NtWEFpNFVJaGxqQUdMX09OZWpGS01SLWFsUHh3RnhObm8tdw?oc=5)
+- **58** 📹 **Ecuador boat sinking** — A boat sank off the coast of Ecuador, leaving at least 6 dead and 3 missing.
+  - Angle: 6 dead, 3 missing after boat sinks off Ecuador · Show: rescue operation · Next: search and rescue update
+  - 3 outlets · first report 7 h ago · [news](https://news.google.com/rss/articles/CBMifEFVX3lxTFAwV2FWeGszUlgzVERkS2tzRF9oQVRVd3o0MTlDSEhxU1VGZFFCYjBNWDhUNjh5R1d6VGd5eTZUYnJzWUs1RE5NaGtnSHpFZG0zajhKWmNvS18xS3J3eGU4U0hMX2VGTnB6ck9JUFZrQVJWVGpTYlBwN09YZXo?oc=5)
 - **52** 📹 **Coron tourist boat sinking** — 22 people were rescued after a tourist boat sank near Coron Reef in the Philippines.
   - Angle: 22 tourists rescued after boat sinks off Coron Reef · Show: rescue photos
-  - 9 outlets · first report 19 h ago · [news](https://news.google.com/rss/articles/CBMijwFBVV95cUxQaGxIdEw2ZHktUGVIQmJWbENZd2hYVmJ6Ny1wV0xaeldMYzNvRXBzdk16MXFYUy1IRUZvR1VzNUQ1OElUY0lrR29KRFhTV1F1LVQ1OGF1QklUT1J6UTBXcGdsU1NkaFNocGhyRWZBTFp0QnFGamM2NGdwTjB6WmhUbndaWWdQZjFueUppdF90bw?oc=5)
+  - 9 outlets · first report 20 h ago · [news](https://news.google.com/rss/articles/CBMijwFBVV95cUxQaGxIdEw2ZHktUGVIQmJWbENZd2hYVmJ6Ny1wV0xaeldMYzNvRXBzdk16MXFYUy1IRUZvR1VzNUQ1OElUY0lrR29KRFhTV1F1LVQ1OGF1QklUT1J6UTBXcGdsU1NkaFNocGhyRWZBTFp0QnFGamM2NGdwTjB6WmhUbndaWWdQZjFueUppdF90bw?oc=5)
 
 ## 🏗 ENG (20) — [all](ENG.md)
 - **94** 🇺🇸 🎥 🟢 open field 📨 sent **3M plant explosion** — A gas leak was identified as the cause of an explosion that rattled the 3M plant in Pulaski County, Arkansas.
   - Angle: Gas leak blamed for 3M plant explosion in Arkansas · Show: plant site photos · Next: official investigation report
   - 5 outlets · first report 44 h ago · YT best: Zach Bitango 61K in 2.3h · [news](https://news.google.com/rss/articles/CBMinwFBVV95cUxOSTFBM0NYalV2MDV6c09hS3hEdWpKVkNkUS1JZF9NNTdrVTRCZkZaRUc2ZmRBWkl5MDR4M0dXOUxIUFg5Q09NRV9OaHJaUW1HS1hQWHhvZjgtN1NJYWx1MmQ5WFRuVlRMV2xzdklNbVFiVWJna25fUmVPWXRqWFZNeXhNZ3RQRnh3X3Rkc2dsal9DQ05GWGVuZ0wtVjRfN3c?oc=5)
-- **72** 🇺🇸 🎥 🟢 open field **Rehoboth bridge collapse** — A bridge in Rehoboth, Maine, partially collapsed, leaving a truck teetering on the edge.
-  - Angle: Bridge Partially Collapses in Maine: Truck Left Teetering · Show: bridge collapse · Next: repair timeline
-  - 10 outlets · first report 28 h ago · YT best: Live Storms Media 3K in 12.9h · [news](https://news.google.com/rss/articles/CBMipAFBVV95cUxOUHE3a21seU5TazdEWEgtM1h6OFdWcFpPbHUxckNJMTdwQVpDV1dhZE42azhTYlotTjJ2ZnZQMDMxZEN6N1BtZzlibVV4TjgtTUVkTVAwZk41YTBkSHNNRkNxdGRXOHY3Z2VLWmdDZUUxR2xxNGxzeHp6VHBNVVdZQ2RheDFxRFdIV2p2UXlaTGxKMFk4QzhfamdhNF9BNUJlS19EedIBqgFBVV95cUxOVG9OUWhXenpmOEdtQ2Q2VWMxX1MwdVVMVHc4S21vdUx1ZmVSMjlxZlFaVFhhZVh4eF9uTXhmWFhfdW0xd1cxWFFpWVZTZV9iTzJLbmlmLXJKbE9lMUIxMEhTZWYzWkpzdlU3cnlpY3hDSmtkQTFIMlFOUkExT2g4c0Z6Q09ZSmg2S0ZCbTk2QlZHUGJ4NXRzRVBJel9ocVEtN1BkWFZMNDVXQQ?oc=5)
-- **64** 🎥 **Istanbul building explosion** — An explosion in a building in Pendik, Istanbul, left four people injured, one of them seriously.
-  - Angle: Four injured in Istanbul building explosion · Show: building damage · Next: Cause of explosion
-  - 5 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMigwFBVV95cUxQR291X1Z2cERVRlhKVTZDZXVldXEwa1RGeWh6UGNyNUVQaUdyUU1sQmVnOEVKYzZRMWVVWHUxNGNWTmNReHV4RnQ2cHVKM2dETzI2c3N1blMtSEJwWlQzYnUwZ2xHVW1VUDg1UlJfVjVFTXlTZzZrcUl2UTFJXzlEVTlzTQ?oc=5)
+- **72** 🇺🇸 🎥 🟢 open field **Rehoboth bridge collapse** — A bridge in Rehoboth has partially collapsed, causing local disruption.
+  - Angle: Partial bridge collapse reported in Rehoboth · Show: bridge damage · Next: repair timeline
+  - 10 outlets · first report 29 h ago · YT best: Live Storms Media 3K in 12.9h · [news](https://news.google.com/rss/articles/CBMipAFBVV95cUxOUHE3a21seU5TazdEWEgtM1h6OFdWcFpPbHUxckNJMTdwQVpDV1dhZE42azhTYlotTjJ2ZnZQMDMxZEN6N1BtZzlibVV4TjgtTUVkTVAwZk41YTBkSHNNRkNxdGRXOHY3Z2VLWmdDZUUxR2xxNGxzeHp6VHBNVVdZQ2RheDFxRFdIV2p2UXlaTGxKMFk4QzhfamdhNF9BNUJlS19EedIBqgFBVV95cUxOVG9OUWhXenpmOEdtQ2Q2VWMxX1MwdVVMVHc4S21vdUx1ZmVSMjlxZlFaVFhhZVh4eF9uTXhmWFhfdW0xd1cxWFFpWVZTZV9iTzJLbmlmLXJKbE9lMUIxMEhTZWYzWkpzdlU3cnlpY3hDSmtkQTFIMlFOUkExT2g4c0Z6Q09ZSmg2S0ZCbTk2QlZHUGJ4NXRzRVBJel9ocVEtN1BkWFZMNDVXQQ?oc=5)
+- **64** 🎥 **Istanbul building explosion** — Four people were injured, one seriously, in a building explosion in the Pendik district of Istanbul.
+  - Angle: 4 injured in Istanbul building explosion · Show: building damage · Next: Cause of explosion
+  - 5 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMigwFBVV95cUxQR291X1Z2cERVRlhKVTZDZXVldXEwa1RGeWh6UGNyNUVQaUdyUU1sQmVnOEVKYzZRMWVVWHUxNGNWTmNReHV4RnQ2cHVKM2dETzI2c3N1blMtSEJwWlQzYnUwZ2xHVW1VUDg1UlJfVjVFTXlTZzZrcUl2UTFJXzlEVTlzTQ?oc=5)
 - **64** 🇺🇸 🎥 **Little Rock 3M plant fire** — Fire crews are responding to a massive explosion and fire at a 3M plant in the College Station area near Little Rock.
   - Angle: Huge explosion and fire rock 3M plant near Little Rock · Show: massive plant fire
   - 3 outlets · first report 44 h ago · YT best: Zach Bitango 60K in 27.4h · [news](https://news.google.com/rss/articles/CBMinwFBVV95cUxNNHVHa2tBZUJMZHFWNk14cFpQRzBFZ0lxaVNMNnlWWVprS1h0UDRvMnRZWElQRUZsaEtOYjQ2OWpBdzRjZXhDSi1SZmpnNnpjaGl1dHpyNmxVNDlIdVAwLXFkZ2p1V1V6bERvMlpQQVN1RFVhYzcwOGFoMXhGS2lPZHIwZUE4UU8ycmowN0dEcDB0OUdUS2s4c0lfODBPblk?oc=5)
@@ -178,7 +178,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 4 outlets · first report 41 h ago · [news](https://news.google.com/rss/articles/CBMi9AFBVV95cUxOODQ1UFBWWnFvZ3JCR2lKV0N2X1FhSEs0TVJaUGd6eUdka0pNVTVLNWYtcUNNeE9yZUU0TzBqeFFfQ2w3NmNkUkVOR09UVU9VRmJSNURRQmtGcV9KaVZyUmlQYlpPRDJlUzZteWNkY2ZWVWM0bGJiUTFaSGtTamhQM0JOaU9INWdNSDJZT0FIRzl1QlUxTnRPanp0ajN3UlRPY3IyV2JwQ0RGaEN1Vi04ZlhoR2Q3RXRuTTNyQ1BoZHppdWlheUZVSDJKZmJYcEY4OGQwZWFhOEFPN25NUHJWNURJZFR1TlQ3YkZTRWdOQlB3LXhD0gH6AUFVX3lxTE92SEVTQmFubDdKaXlmXy1hRzQ4NUx4THJOUjJmUXoxdUVTaHRDNXo4NDR2TzlqSWRaYUtKc3pHWmFrNkdtRWMweUdSVDRiV3llMkkzVjVzU1VXQXdNZkJDR19tWDhwSFZna1ZaUWdwVnVyYTkyNkZ3TDQwTTZmWGEyQVpqXzluTnhsX29POEJualhiNHFuWi1DbTVzZmoxMGMwS0J3alBmVU9vbG9hZUY3eVhINDdldDU4dGZDaGYycDE0UW5xSjVwNFZJWjlTcEVFSHpJbW95LXJ2MDNmMEQtdEtWZndHSDhVampIb0tSWWxZSUItWUZjeGc?oc=5)
 - **56** 🇺🇸 🎥 **SpaceX Starlink launch** — SpaceX successfully launched 27 Starlink satellites and landed the Falcon 9 booster.
   - Angle: SpaceX launches 27 Starlink satellites · Show: rocket launch
-  - 5 outlets · first report 30 h ago · [news](https://news.google.com/rss/articles/CBMinAFBVV95cUxQR09ZemlCZlp4eG5sTEpzUXdWNTJtb0JLNTU2RmxSOTRvWGJRbTFSQXFVM3cwRFNvbHJNd29XNzFkTGM5MFVyRElnTDFieEYybUpxREdUdDNDYUZqdG9Tbl9wNVJrSTd3bVVIUXNzUUMyNGEyd1gySGhHNzNJZVgwc25DTFkzeWlCcUUxTV9DeU5kUnRyd1pkbTZ0dng?oc=5)
+  - 5 outlets · first report 31 h ago · [news](https://news.google.com/rss/articles/CBMinAFBVV95cUxQR09ZemlCZlp4eG5sTEpzUXdWNTJtb0JLNTU2RmxSOTRvWGJRbTFSQXFVM3cwRFNvbHJNd29XNzFkTGM5MFVyRElnTDFieEYybUpxREdUdDNDYUZqdG9Tbl9wNVJrSTd3bVVIUXNzUUMyNGEyd1gySGhHNzNJZVgwc25DTFkzeWlCcUUxTV9DeU5kUnRyd1pkbTZ0dng?oc=5)
 - **54** 🇺🇸 🎥 **Rocket Lab launch record** — Rocket Lab successfully completed its 26th Electron mission of 2026, setting a new company record for annual launches.
   - Angle: Rocket Lab sets new annual record with 26th Electron launch · Show: launch footage
   - 9 outlets · first report 8 h ago · [news](https://news.google.com/rss/articles/CBMiigFBVV95cUxPY1NsY3Azem9rRmttbEpZZURDb1F2d3NmQkdiWU5saHlWN2RTanJBMmFobDBtZkhfT3RmUEw5OWY4b3NsSjdITUdPazNFZkxlTkRXU2ZDMmN3djdqR0pwX2RrSUk1SFBMbzhaaFYxLXk3SkliRDhlM19IeFc1dzZXalhJWGFtX1EtNkE?oc=5)
@@ -189,16 +189,19 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 ## ⭐ CELEB (2) — [all](CELEB.md)
 - **49** 🇺🇸 **Denosh Bennett death** — Making the Band star Denosh Bennett has died at age 50 following a cancer battle.
   - Angle: Making the Band star Denosh Bennett dies at 50 · Show: photos
-  - 18 outlets · first report 11 h ago · [news](https://news.google.com/rss/articles/CBMiYEFVX3lxTFByd0Z2QmRoR1ZpWS1qVC1nRTdKUkdkLUphbmxSTnhoRGNSZG5nZ2pxUGgzanBQLWczZVRQMU4ya3VabUxsWmpXcEZEV3Q4S2FUQU1UdGwxRGx2ZHpEY1FzNw?oc=5)
+  - 18 outlets · first report 12 h ago · [news](https://news.google.com/rss/articles/CBMiYEFVX3lxTFByd0Z2QmRoR1ZpWS1qVC1nRTdKUkdkLUphbmxSTnhoRGNSZG5nZ2pxUGgzanBQLWczZVRQMU4ya3VabUxsWmpXcEZEV3Q4S2FUQU1UdGwxRGx2ZHpEY1FzNw?oc=5)
 - **49** 🇺🇸 **Michael Gray death** — The cause of death for Shazam! and The Brady Bunch actor Michael Gray has been revealed at age 79.
   - Angle: Shazam! star Michael Gray's cause of death revealed · Show: photos
   - 6 outlets · first report 22 h ago · [news](https://news.google.com/rss/articles/CBMif0FVX3lxTE5BbC05dnNCNzZDbjVpUXBxUXpPeEdDSXZ0ZllNU1pLUEh3bk5hcWFqVjh2QnBPS0dIN3dtU0tmaDdCTExreF9kMmdSdVFycXI3cjMxcDloNEliNnVqN0JRMl9JbEw1cjJLRVN5Q2dEaVhGVWNvSWdKQVJ5Nkx2Q0U?oc=5)
 
-## 🦈 ANIMALS (10) — [all](ANIMALS.md)
+## 🦈 ANIMALS (11) — [all](ANIMALS.md)
 - **58** 🇺🇸 📹 **Montana bear attack survivor home** — A grizzly bear attack survivor returned home to Montana for Christmas after a lengthy Utah hospital stay.
   - Angle: 'Miracle': Bear Attack Survivor Released From Hospital, Returns to Montana for Christmas · Show: survivor home interview
   - 4 outlets · first report 45 h ago · [news](https://news.google.com/rss/articles/CBMipwFBVV95cUxNWTdlVDhWaEtfclpYcXY2TDJJc2l0U1EtLXNUTWgtMS1udEdlQmVRb0dFOG1Zbml4T0YxcGVlQnhneWY1d2RYT0c1cWVoelhFaUFJaUpWVDk2R0FUSlYxdF9WM3pMWnR3WUlrcl9DbzVKb2QyWDctUE5LZnBNZVVZaDF4Rm9fY2RWR0ZHY1N4TnRsWWxtTVFEU1pqX3V6X001YVhlVS1waw?oc=5)
-- **56** 🇺🇸 🎥 **White humpback whale sighting** — A rare white humpback whale was spotted off the Kona Coast in Hawaii on Christmas Eve.
+- **54** 🇺🇸 📹 **Stinson Beach whale** — A 41-foot adult female gray whale was found dead on Stinson Beach in Marin County.
+  - Angle: 41-foot gray whale washes up dead at Stinson Beach · Show: whale on beach
+  - 5 outlets · first report 4 h ago · [news](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPclZCSDBSeDU1M1FDV0lRUjBIa3lsQ2JHZHRVQUlfQjB6bEdjVlFXYXVXNElTWkJxYzV6VHIxMWZpTWZiNVNtcXpFYXJoUDB6NGVKSlpsU1FwR2NETXdKckxPNGJKYUZfeVRjQUJ0RGdzQll0WkpSaHB6akdGdjZsRG9SblNZUDBQcDJTVHBxeTNsY3VIdVNyNWtLNkpybUVhZTUxaE04ZXJvOUpxdWJGdzh2cWxxWjBETzdIRXVVQjVWYzFiMUxXbmxxdGVqbUptcWx1UmRJWdIB3AFBVV95cUxOUVVLQjFLbTl3WVpzSkhTSVFTY2N2cHFUdEdrRVkyLTlYNThjZjN1YmhHb0FZcVZNakloTzZDd2tKcl9Uazdub3dLeFZ3Sk9NOXNOR0VZNmFYVGdWOUFwNVM0Z2NOSUg1eXR3SkVjdW43eEd6ZzRiVWhwNHYzWHFRRlZhNkp6VVRNdXZJcDNQTk9xRHVZLVcxUnZFNENpSTNad3M4MnFMamhBOVBHSzJkdU1KTjRJaTZKN29vbXFadUpzdlhVQzJXaW94alJTdmdpenNuMnNLNDJFTlFu?oc=5)
+- **52** 🇺🇸 🎥 **White humpback whale sighting** — A rare white humpback whale was spotted off the Kona Coast in Hawaii on Christmas Eve.
   - Angle: Rare white humpback whale spotted off Hawaii · Show: whale footage
   - 4 outlets · first report 43 h ago · [news](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOb0hXRVFiRWZRMG9RbktCZURLLUVUc2ZSTEpaYmx3aVBZdXE1VXlaOExXYlJLOU9KU05YaGVwa0pLVVFneUZlTDNZUU01NGNmM2Robnhzd0xhTXYtYkplUW1JUVVnVnVuVk1saHJPTXUxNlN3Tkc4YzBnaWdUZzFDXzRIVUJQTVlyV3A40gGQAUFVX3lxTFBQYWJoUDY5SnF2OW5Pd2U2czVYY3VpMkg2Y3VqOHhmZUF5TkhDeG1OVVBnM05tVWFFSTFBYTZlZWY3UU0yTy1LNnRnMkxqRkZYS0l2Zm5uUHlBNjNyTWZ0VW5NWExCWm9kc2QzUU9oQUZSUFpfSC1BcC1tSkZ1OG56VkY4ckRPRE0tWFU0VnowYg?oc=5)
 - **48** 🇺🇸 📹 **Dead whale Stinson Beach** — A 41-foot adult female gray whale was found dead on Stinson Beach in Marin County.
@@ -207,14 +210,11 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **46** 🇺🇸 📹 **Bear attack survivor** — A grizzly bear attack survivor has been released from a Utah hospital and returned home to Montana for Christmas.
   - Angle: Grizzly Attack Survivor Returns Home to Montana · Show: survivor footage
   - 4 outlets · first report 45 h ago · [news](https://news.google.com/rss/articles/CBMipwFBVV95cUxNWTdlVDhWaEtfclpYcXY2TDJJc2l0U1EtLXNUTWgtMS1udEdlQmVRb0dFOG1Zbml4T0YxcGVlQnhneWY1d2RYT0c1cWVoelhFaUFJaUpWVDk2R0FUSlYxdF9WM3pMWnR3WUlrcl9DbzVKb2QyWDctUE5LZnBNZVVZaDF4Rm9fY2RWR0ZHY1N4TnRsWWxtTVFEU1pqX3V6X001YVhlVS1waw?oc=5)
-- **46** 🇺🇸 📹 **Grizzly attack survivor** — A grizzly attack survivor has returned home to Montana for the holidays following an extended hospital stay in Utah.
-  - Angle: Grizzly attack survivor returns home to Montana for Christmas · Show: survivor interview
-  - 5 outlets · first report 45 h ago · [news](https://news.google.com/rss/articles/CBMipwFBVV95cUxNWTdlVDhWaEtfclpYcXY2TDJJc2l0U1EtLXNUTWgtMS1udEdlQmVRb0dFOG1Zbml4T0YxcGVlQnhneWY1d2RYT0c1cWVoelhFaUFJaUpWVDk2R0FUSlYxdF9WM3pMWnR3WUlrcl9DbzVKb2QyWDctUE5LZnBNZVVZaDF4Rm9fY2RWR0ZHY1N4TnRsWWxtTVFEU1pqX3V6X001YVhlVS1waw?oc=5)
 
 ## 🧗 SURVIVAL (7) — [all](SURVIVAL.md)
 - **62** 🇺🇸 🎥 **Ochlockonee River flood car rescue** — Two people were rescued after their car ignored road barricades and was swept away by Ochlockonee River floodwaters.
   - Angle: Two rescued after vehicle swept away by Ochlockonee River floodwaters · Show: swift water rescue
-  - 2 outlets · first report 31 h ago · YT best: USA Pulse Daily 342 in 23.2h · [news](https://news.google.com/rss/articles/CBMidEFVX3lxTFBLbWtYNTlGenE4LXJ3LUhiOVlTN01lUXlRTlh4UFhHQ2pZWk1Xa2ZfZkJfdFAtXzFPVjd2MGFLazRaTzdzdXBrbUtKaWRrNU9RZVNlUEdyU3N6cUlGODZzTWdCNnk4SHowMFZyVzFuYl81NFk1?oc=5)
+  - 2 outlets · first report 32 h ago · YT best: USA Pulse Daily 342 in 23.2h · [news](https://news.google.com/rss/articles/CBMidEFVX3lxTFBLbWtYNTlGenE4LXJ3LUhiOVlTN01lUXlRTlh4UFhHQ2pZWk1Xa2ZfZkJfdFAtXzFPVjd2MGFLazRaTzdzdXBrbUtKaWRrNU9RZVNlUEdyU3N6cUlGODZzTWdCNnk4SHowMFZyVzFuYl81NFk1?oc=5)
 - **54** 📹 **Missing toddler found** — A missing three-year-old girl was found alive on Christmas Eve after surviving two nights in the rain.
   - Angle: Missing 3-Year-Old Found Alive After 2 Nights in the Bush · Show: rescue footage
   - 3 outlets · first report 41 h ago · [news](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZzRUUV9LNDBGVXZrYVA3M204RURRRFlzZXkzTDUwY3VPM096bFVyT3IyOGl6WjI3XzJ4SUVIckhVVWxWZk5FWldweFAxTFd4TGhKMzRzS2FLZ0xCbnBzOWdpYjFjZDJSOXlYaFdmRGVLNGZWSWhKbW90SzdQMGFNdDVHRnhPeXlJSzVrbnJOa1pWbDJINkwyWmhndzNSM2FmU3kxUFRpb2tkOVJUZTB2Z1dSanh1NHJ0ZUVMVVBiS3A?oc=5)
@@ -223,7 +223,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 3 outlets · first report 35 h ago · YT best: NBC New York 19K in 8.6h · [news](https://news.google.com/rss/articles/CBMihAFBVV95cUxQVmR5U2VsbTBUckNnR2dGWEdTakJBbTJGTl9oVTlpRUl5NkF0UExKY2VqS1JMOHUxZzJVSmtrUS1nTnJqcndaZlhDQ05TWC1SNU51UVFZWEs2VEFhSFdVSjMzNlR5T0ZrMTVTeVVYYTFhRkZBWEN3VDhOVENwZzRVc3hGWVo?oc=5)
 - **47** 🇺🇸 **Staten Island child death** — A missing 5-year-old boy with autism was found dead in the water on Staten Island on Christmas.
   - Angle: Tragedy in Staten Island: Missing 5-Year-Old Boy Found Dead · Show: search scene
-  - 3 outlets · first report 32 h ago · [news](https://news.google.com/rss/articles/CBMingFBVV95cUxNVkhPSzBMRjBtQnhNQ1gzZUN2dE8zSEt2M0pHVlk3cUt0Q0tTZlJlVHNZdjY2X25zN0ZORDRBTWIxTmctVjgwUUQwM3BqRnR5X281UkUybXVYTkJPY0pFQmpnaFBJdFpIVTBBQzVKNGtfc3JvSldlQ1RIUjVzWXp0ZmZtSk5iSnFteFFEUjhXdXhZOWszMmNac2hGR3lwZw?oc=5)
+  - 3 outlets · first report 33 h ago · [news](https://news.google.com/rss/articles/CBMingFBVV95cUxNVkhPSzBMRjBtQnhNQ1gzZUN2dE8zSEt2M0pHVlk3cUt0Q0tTZlJlVHNZdjY2X25zN0ZORDRBTWIxTmctVjgwUUQwM3BqRnR5X281UkUybXVYTkJPY0pFQmpnaFBJdFpIVTBBQzVKNGtfc3JvSldlQ1RIUjVzWXp0ZmZtSk5iSnFteFFEUjhXdXhZOWszMmNac2hGR3lwZw?oc=5)
 - **46** 🇺🇸 📹 **Grizzly attack survivor** — A grizzly attack survivor has returned home to Montana in time for Christmas.
   - Angle: Grizzly attack survivor returns home for Christmas · Show: survivor photos
   - 6 outlets · first report 45 h ago · [news](https://news.google.com/rss/articles/CBMikAFBVV95cUxOalVBSGtabDRxaWM4MU9jalJyU3cwcGRZMDc4aVI2dldFbDZWMXVNWXc3UHU2REJySFZOY080WThLLVU3R25UV0JQRFhfWnI3SDRtLTRjdVlSQUFyaHB6VnB3VlYtMVczY3J1aWhjREFnT3lFOUh1aGthNUd5aFp2OHliZ2JheGY1MXFWbDZGb3o?oc=5)
@@ -245,7 +245,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 11 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNU3hOdmxSVHF6T053clNvbVRVT3VNTmNaRlBLWkx1ZkIxOWN1WkphVUtzSVF1WGhrMVMydEFwckhmb0NLMlRJTktQZUdvTmhRejBzendRcnRQWGh2amM5RTR1VTd1c2MtYTZ2NlhQLTBSeGdYRjAyRW40TVZPOUpWQmNDVU83aXdqMjlFVGJnZVdxMEJ1ZXpLN0VTVFMteWZIWldkOU9DbktUNWFTWFIyU24xREFoVlZT?oc=5)
 - **57** 🇺🇸 **North Korean AI hack** — North Korean hackers reportedly used AI tools like ChatGPT and Gemini to steal over $400 million in cryptocurrency.
   - Angle: North Korean Hackers Used AI Tools to Steal $400 Million in Crypto · Show: none
-  - 9 outlets · first report 34 h ago · YT best: Lisa Haven 147K in 15.4h · [news](https://news.google.com/rss/articles/CBMiowFBVV95cUxQWDY0SjR1a0xqZ01SVzFMZXFCVk0xcFNka1ZyZU1GR1VBbmtYUkdvVTRzUjFNdlh5ZWgzOG1OOUZISk11bzF5OVVhNl9kaElyZFowT2xYMklvb1VYWVFkZWV1UWJVdDV3ZGJ3VkNGbEd6cFMySzA1TlR3YjlMR2ZPVUxrV1l2Y3QwVFY2dTRCT2UzSWFKR3lIN2dYU3dOSU1hYVN3?oc=5)
+  - 9 outlets · first report 35 h ago · YT best: Lisa Haven 147K in 15.4h · [news](https://news.google.com/rss/articles/CBMiowFBVV95cUxQWDY0SjR1a0xqZ01SVzFMZXFCVk0xcFNka1ZyZU1GR1VBbmtYUkdvVTRzUjFNdlh5ZWgzOG1OOUZISk11bzF5OVVhNl9kaElyZFowT2xYMklvb1VYWVFkZWV1UWJVdDV3ZGJ3VkNGbEd6cFMySzA1TlR3YjlMR2ZPVUxrV1l2Y3QwVFY2dTRCT2UzSWFKR3lIN2dYU3dOSU1hYVN3?oc=5)
 - **55** 🇺🇸 **AI-assisted bank hack** — North Korean hackers used AI chatbots to steal approximately $400 million in a sophisticated face-stealing scheme.
   - Angle: North Korean hackers used AI to steal $400 million in crypto · Show: security graphics · Next: official cybersecurity report
   - 10 outlets · first report 47 h ago · [news](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNU3hOdmxSVHF6T053clNvbVRVT3VNTmNaRlBLWkx1ZkIxOWN1WkphVUtzSVF1WGhrMVMydEFwckhmb0NLMlRJTktQZUdvTmhRejBzendRcnRQWGh2amM5RTR1VTd1c2MtYTZ2NlhQLTBSeGdYRjAyRW40TVZPOUpWQmNDVU83aXdqMjlFVGJnZVdxMEJ1ZXpLN0VTVFMteWZIWldkOU9DbktUNWFTWFIyU24xREFoVlZT?oc=5)
@@ -262,7 +262,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 13 outlets · first report 38 h ago · [news](https://news.google.com/rss/articles/CBMihwFBVV95cUxQZ0gtV3NIbEZjMmc4S1NSN1MwV0xaZkpHeGZxTmg4TVluVDZxUkxQNnBZQnlOOFFQNVJ3VmFIcEVlWlFUaEUtMmxpUktxMW9YWDhZcjJHQ3d0ZWhwQVdLSjN4VFp6TlExWXFfaGRHaUZDZUhIdkFxUjRMX2xqTGVRcTRMYl9Od0E?oc=5)
 - **45** **Global mystery virus** — A mystery virus has killed 35 people globally, sparking concerns about potential spread.
   - Angle: Mystery virus kills 35 globally as health officials investigate · Show: medical graphics · Next: WHO official report
-  - 4 outlets · first report 34 h ago · [news](https://news.google.com/rss/articles/CBMihgFBVV95cUxNSWZuT1ZnU1BqeTlwVm9RMEFSUWcxaThOT0phMDBvdzItZmRKalBrTjU4QWRPZTdTR2JKTVMxZzJWY29CaGV6aGllSU5YbDl0aFVaTmVXa0tNWHNZMkRiTV9ZSjlfM0s4bFF5dnBiOHRydW1Vc0pfRDBCNTJtZ1lDTlhqU0FNZw?oc=5)
+  - 4 outlets · first report 35 h ago · [news](https://news.google.com/rss/articles/CBMihgFBVV95cUxNSWZuT1ZnU1BqeTlwVm9RMEFSUWcxaThOT0phMDBvdzItZmRKalBrTjU4QWRPZTdTR2JKTVMxZzJWY29CaGV6aGllSU5YbDl0aFVaTmVXa0tNWHNZMkRiTV9ZSjlfM0s4bFF5dnBiOHRydW1Vc0pfRDBCNTJtZ1lDTlhqU0FNZw?oc=5)
 - **43** 🇺🇸 **Frozen pizza recall** — Over 55,000 pounds of frozen pizza sold at Walmart and other stores have been recalled due to plastic contamination.
   - Angle: 55,000 pounds of frozen pizza recalled over plastic contamination · Show: photos
   - 3 outlets · first report 44 h ago · [news](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWFJPVnhNLTdWYzhiUTBIOHVBald5ZGdDMjNCTWZHcnNNUzVVeGlJRVZSaE5mNnlMMFBfQzlveWtuc2ZnUHF1MkNGaXhhMnEyVktCSmlaWTJ5U2Z6Q0hWTUFZVzZRdWJINUxhOUZqSEFOREg3dXBSWTlaaDVQMkk1Q0YwQWhLU1poZEJDRC1QaWtnYTBkMnNkRDVCZVJHTlFWWGNoX0g5N05Id2xCaEV6QmFzZnBFd25TUElEUUFwVFZCZUJua3R4X1FnZnFkSE1POG9VVk43ZkloQdIB7gFBVV95cUxPQzdrcWx5cGlldm9icC1lSDRCcHJhYTBISDNmYV8wVko3V1ZiR0NIbklOQWhJOEk2U3pEQ2RfeDNkbnNXUFNzTmFHWGtfUnBMUy1HYndkYW1pRl9kVWswU3RQUVBUc3c3MVJfcVBLenhjOVpwb2Y5ZzMtNzBsSnh5UUtVcHhCUDB5QXJZeHNtY0xpbUc2YWZaV0NSUkMweHJyVFhFemdHUm15dUs1SlpEU2FHdkswbURaemtoWWpFYVM1clBKeTU1aTV2NVBvZ0NjbmRMR2xwUmRsM2pPcHhxb1MzMzBQOEQtV0dVSFNB?oc=5)
@@ -270,9 +270,14 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 ## 💰 MONEY (1) — [all](MONEY.md)
 - **49** 🇺🇸 **Coinbase corporate cash theft** — Coinbase confirmed a platform bug allowed hackers to steal corporate funds, with reports estimating losses around $80 million.
   - Angle: Coinbase Confirms Corporate Cash Stolen via Platform Bug · Show: company logo · Next: security audit results
-  - 5 outlets · first report 43 h ago · [news](https://news.google.com/rss/articles/CBMinwFBVV95cUxNdVVwN2VubHRXLUdyWmxxY050eUZlWVVRajlpbzZlZDRjNkp4NVhGRXNnelBZZ2Z5aW9kaVJUaEVZaVRuSEQyOE8xanZBT1lGcU1jbG5LeXVBWnQ2ekQ4MmVLSk5FNW5SUjc1bFV1bjg0Rlp1STQxbkoyd05pbGlubEZvTlJ1X2RkbmlXdWFodXRmbEJCSU5ycWIxdHY0aU0?oc=5)
+  - 5 outlets · first report 44 h ago · [news](https://news.google.com/rss/articles/CBMinwFBVV95cUxNdVVwN2VubHRXLUdyWmxxY050eUZlWVVRajlpbzZlZDRjNkp4NVhGRXNnelBZZ2Z5aW9kaVJUaEVZaVRuSEQyOE8xanZBT1lGcU1jbG5LeXVBWnQ2ekQ4MmVLSk5FNW5SUjc1bFV1bjg0Rlp1STQxbkoyd05pbGlubEZvTlJ1X2RkbmlXdWFodXRmbEJCSU5ycWIxdHY0aU0?oc=5)
 
 ## 🔬 SCIENCE (1) — [all](SCIENCE.md)
 - **44** 📹 **Syria Byzantine mosaic discovery** — A Byzantine mosaic, potentially from an early church, was discovered beneath rubble in Syria.
   - Angle: Byzantine Mosaic Found Under War Rubble in Syria · Show: mosaic photos
   - 2 outlets · first report 47 h ago · [news](https://news.google.com/rss/articles/CBMivAFBVV95cUxOSHRfTGlnRkV2MUdqbEJQckdWVm1EUXVOQXBheGtsRVdzRDJTSGsyZDJrTkE2aEE2bkg5Mi1qZjVmUDJ6VmM1UzR2UlJSYk83dlFMUHdVWFZidlUxbEE4QkVGaXFYX0Z2X1hZRG5LUGVneTAxamlXWENEdUllckFaX08tVTRwWkR1TWg0VlhWMHZBREk5SlRyVjVwS0lPSGhJQWxkUHZKRkYtVUtUUVo4bVo2MXhiSEFFWUVZTg?oc=5)
+
+## 📰 OTHER (1) — [all](OTHER.md)
+- **58** 🎥 **Tel Aviv protests** — Over 100 people were arrested and dozens injured during violent clashes between protesters and police in Tel Aviv.
+  - Angle: Violent clashes erupt at anti-government protest in Tel Aviv · Show: protest clashes
+  - 7 outlets · first report 21 h ago · [news](https://news.google.com/rss/articles/CBMiigFBVV95cUxPMlM5akVHMU1Gck9Gd3d0WkUyajB5NGEyTXBQaUNNeGJnLThRY3dBTThrOGZDd2dzNDVlSlpOa0RSNm56UnpBendHbDJkRzBzQm1ZaHY5WHZKREFMM1BVMWdkOFJwTndseUFjLUJxX1MxNjhBX3ZTb18zU0Q5Wm1aS0dUVlNHbTJpaHc?oc=5)

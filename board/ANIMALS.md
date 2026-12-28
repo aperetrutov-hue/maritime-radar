@@ -1,4 +1,4 @@
-# News board — Mon 28 Dec 01:29 Vilnius
+# News board — Mon 28 Dec 01:58 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -6,7 +6,10 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **58** 🇺🇸 📹 **Montana bear attack survivor home** — A grizzly bear attack survivor returned home to Montana for Christmas after a lengthy Utah hospital stay.
   - Angle: 'Miracle': Bear Attack Survivor Released From Hospital, Returns to Montana for Christmas · Show: survivor home interview
   - 4 outlets · first report 45 h ago · [news](https://news.google.com/rss/articles/CBMipwFBVV95cUxNWTdlVDhWaEtfclpYcXY2TDJJc2l0U1EtLXNUTWgtMS1udEdlQmVRb0dFOG1Zbml4T0YxcGVlQnhneWY1d2RYT0c1cWVoelhFaUFJaUpWVDk2R0FUSlYxdF9WM3pMWnR3WUlrcl9DbzVKb2QyWDctUE5LZnBNZVVZaDF4Rm9fY2RWR0ZHY1N4TnRsWWxtTVFEU1pqX3V6X001YVhlVS1waw?oc=5)
-- **56** 🇺🇸 🎥 **White humpback whale sighting** — A rare white humpback whale was spotted off the Kona Coast in Hawaii on Christmas Eve.
+- **54** 🇺🇸 📹 **Stinson Beach whale** — A 41-foot adult female gray whale was found dead on Stinson Beach in Marin County.
+  - Angle: 41-foot gray whale washes up dead at Stinson Beach · Show: whale on beach
+  - 5 outlets · first report 4 h ago · [news](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPclZCSDBSeDU1M1FDV0lRUjBIa3lsQ2JHZHRVQUlfQjB6bEdjVlFXYXVXNElTWkJxYzV6VHIxMWZpTWZiNVNtcXpFYXJoUDB6NGVKSlpsU1FwR2NETXdKckxPNGJKYUZfeVRjQUJ0RGdzQll0WkpSaHB6akdGdjZsRG9SblNZUDBQcDJTVHBxeTNsY3VIdVNyNWtLNkpybUVhZTUxaE04ZXJvOUpxdWJGdzh2cWxxWjBETzdIRXVVQjVWYzFiMUxXbmxxdGVqbUptcWx1UmRJWdIB3AFBVV95cUxOUVVLQjFLbTl3WVpzSkhTSVFTY2N2cHFUdEdrRVkyLTlYNThjZjN1YmhHb0FZcVZNakloTzZDd2tKcl9Uazdub3dLeFZ3Sk9NOXNOR0VZNmFYVGdWOUFwNVM0Z2NOSUg1eXR3SkVjdW43eEd6ZzRiVWhwNHYzWHFRRlZhNkp6VVRNdXZJcDNQTk9xRHVZLVcxUnZFNENpSTNad3M4MnFMamhBOVBHSzJkdU1KTjRJaTZKN29vbXFadUpzdlhVQzJXaW94alJTdmdpenNuMnNLNDJFTlFu?oc=5)
+- **52** 🇺🇸 🎥 **White humpback whale sighting** — A rare white humpback whale was spotted off the Kona Coast in Hawaii on Christmas Eve.
   - Angle: Rare white humpback whale spotted off Hawaii · Show: whale footage
   - 4 outlets · first report 43 h ago · [news](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOb0hXRVFiRWZRMG9RbktCZURLLUVUc2ZSTEpaYmx3aVBZdXE1VXlaOExXYlJLOU9KU05YaGVwa0pLVVFneUZlTDNZUU01NGNmM2Robnhzd0xhTXYtYkplUW1JUVVnVnVuVk1saHJPTXUxNlN3Tkc4YzBnaWdUZzFDXzRIVUJQTVlyV3A40gGQAUFVX3lxTFBQYWJoUDY5SnF2OW5Pd2U2czVYY3VpMkg2Y3VqOHhmZUF5TkhDeG1OVVBnM05tVWFFSTFBYTZlZWY3UU0yTy1LNnRnMkxqRkZYS0l2Zm5uUHlBNjNyTWZ0VW5NWExCWm9kc2QzUU9oQUZSUFpfSC1BcC1tSkZ1OG56VkY4ckRPRE0tWFU0VnowYg?oc=5)
 - **48** 🇺🇸 📹 **Dead whale Stinson Beach** — A 41-foot adult female gray whale was found dead on Stinson Beach in Marin County.
