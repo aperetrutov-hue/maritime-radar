@@ -1,5 +1,5 @@
 {
- "ai_calls": 110,
+ "ai_calls": 111,
  "alerts": [],
  "blocked": [
   {
@@ -226,6 +226,16 @@
    "conf": 90,
    "reason": "The story concerns diplomatic talks regarding geopolitical tensions between the US and Iran, which are central to maritime security and conflict in the region.",
    "title": "US proposed direct talks with Tehran earlier this month – Reuters"
+  },
+  {
+   "conf": 90,
+   "reason": "Development of indigenous submarines in Taiwan is a strategic military response to regional tensions.",
+   "title": "Taiwan's first locally built submarine conducts deep submergence trial"
+  },
+  {
+   "conf": 80,
+   "reason": "Military training platform development.",
+   "title": "DAPA completes development of Army training platform incorporating live, virtual drills"
   }
  ],
  "items": [
@@ -1075,6 +1085,34 @@
    "story": "pune-tanker-collision",
    "title": "N2 Tanker Explosion: Five Diesel Compartments Saved As All Lanes Reopen Near Galleria Mall | SA Trucker",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "highway-accident",
+   "title": "Hangzhou car crash injures several, including two seriously; 25-year-old driver detained",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "hanwha-ocean-worker-fatality",
+   "title": "Worker Dies in Hanwha Ocean Geoje Accident",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "none",
+   "title": "Remains of possible 14th-century Islamic palace found near Spain’s Alhambra",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "cruise-passenger-theft",
+   "title": "NCL Norwegian Jewel cruise passenger arrested in Miami over alleged theft of $23,000 Rolex",
+   "us": true
   }
  ],
  "morning_sent": true,
