@@ -1,5 +1,5 @@
 {
- "ai_calls": 218,
+ "ai_calls": 219,
  "alerts": [],
  "blocked": [
   {
@@ -611,6 +611,21 @@
    "conf": 100,
    "reason": "Military strikes on sovereign territory.",
    "title": "Trump says US launched strikes against Cuban military sites"
+  },
+  {
+   "conf": 80,
+   "reason": "Concerns regarding foreign military weapons and potential US military involvement.",
+   "title": "Trump claims Cuba built weapons that could threaten US; Rubio signals path forward"
+  },
+  {
+   "conf": 100,
+   "reason": "US military strikes in a foreign territory.",
+   "title": "What Georgia politicians are saying about US strikes in Cuba"
+  },
+  {
+   "conf": 100,
+   "reason": "Military operations involving drones in a conflict-adjacent zone.",
+   "title": "Romania hunts Russian drones in its waters and skies"
   }
  ],
  "items": [
@@ -2320,6 +2335,34 @@
    "score": 55,
    "story": "schooner-maine-rescue",
    "title": "Historic but leaky schooner survives storm in Rockland",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "indonesia-landslide-dec-2026",
+   "title": "Landslide Caught on Camera in Indonesia! Hillside Collapses on Christmas Day.A frightening landslide was captured on surveillance footage at Pandan View, in Mandeh, West Sumatra, Indonesia, on Christmas Day. Initial reports fro...",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "christmas-eve-storm-prep",
+   "title": "VDOT grappling with severe weather",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "local-fire-accident",
+   "title": "UPDATE: Fire on Alki draws full response",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "steamboat-museum-relocation",
+   "title": "A 171-foot steamboat that sank in the Missouri River ended up 45 feet under a Kansas cornfield, and a family that ran a refrigerator business dug it out with 200 tons of cargo still inside. Now they have six months to move all of it out of its museum",
    "us": true
   }
  ],
