@@ -1,14 +1,11 @@
-# News board — Mon 28 Dec 13:42 Vilnius
+# News board — Mon 28 Dec 14:12 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## ENG
-- **70** 🎥 📨 sent **Leverkusen building collapse** — An apartment building collapse in Leverkusen, Germany, has left at least one person dead and 11 missing.
-  - Angle: Building Collapse in Leverkusen: 1 Dead, 11 Missing · Show: rubble aerials · Next: Search and rescue update
-  - 34 outlets · first report 6 h ago · [news](https://news.google.com/rss/articles/CBMiogFBVV95cUxQNi1Gb1pLQ1hjNVNLTHJHeXV5cFVobnlidlVFU1M4Sm5jZ2ZNUTVlc0k5ZFYxdG11ekVpYk5jdUR4Tk5FRERfaDVMYlNndzhXQjhSdkJvTWoteEdOYXhCek5JWmRLLUVEaUVxcHk2bmdjQUJfTmhCZ1ZRVVFEVU80TmdDTmhETmNyNFZEYTFDUnF1bmxCbEhyZ01SLVFtNFhpRkHSAaIBQVVfeXFMUGtYYWVPbmJxaG1UV0s1Q1BZN1YyRHBJbDlfWndSZkF1aXZjZTd4VzlBUy1pajNSb25MYmhxZ01wYTM1dFhpYzIwWkd1WTFSYktDd0Zaa2dCaFBETFhvMVdjSnlxMkZmMnNHRXhUNWRyWmFtWHBzUktVUmpOUkdrX0ZyZUdnSGRzMm1TLUtJN2VVWkdiN3dUa2F0ZEs2TUdmbmVR?oc=5)
 - **68** 🇺🇸 🎥 **Rehoboth bridge collapse** — A bridge in Rehoboth has partially collapsed.
   - Angle: Partial bridge collapse reported in Rehoboth · Show: bridge damage photos · Next: Official investigation report
-  - 10 outlets · first report 40 h ago · YT best: Live Storms Media 3K in 12.9h · [news](https://news.google.com/rss/articles/CBMioAFBVV95cUxOLWZ0eFduTTJjWWJXdVI5S08wcGUyUUp6eE40azQzbUJkbXVWcFc4bEYzdVBzOUt3NXl1d3hqQkFDT3J4MjZvZ2hNRWlmcjNTczVMdGM1aHg4MmhmSmdkc3lxb3JKTWZDUURqR09aS2RaNzUtbDFQUEY4dmYwTUxiQXJWR1ppMjZXX0lRaHlPTlZnUnU1WDdlRmpaM2tzZWlh?oc=5)
+  - 10 outlets · first report 41 h ago · YT best: Live Storms Media 3K in 12.9h · [news](https://news.google.com/rss/articles/CBMioAFBVV95cUxOLWZ0eFduTTJjWWJXdVI5S08wcGUyUUp6eE40azQzbUJkbXVWcFc4bEYzdVBzOUt3NXl1d3hqQkFDT3J4MjZvZ2hNRWlmcjNTczVMdGM1aHg4MmhmSmdkc3lxb3JKTWZDUURqR09aS2RaNzUtbDFQUEY4dmYwTUxiQXJWR1ppMjZXX0lRaHlPTlZnUnU1WDdlRmpaM2tzZWlh?oc=5)
 - **66** 🇺🇸 📹 **Los Angeles windstorm power outages** — Fallen trees and power poles crushed cars and left thousands of residents in Los Angeles without power amid severe weather.
   - Angle: Trees and Power Poles Fall on Cars as Outages Leave Thousands Without Power in Los Angeles · Show: downed power poles on cars · Next: Power restoration update
   - 2 outlets · first report 22 h ago · [news](https://news.google.com/rss/articles/CBMigAFBVV95cUxOQmczWGRLY1hveTRwU3FwWUxCaEhZVDk5ZnFnT0lZQ0c5V2ZaY045ZUZsQTRJbHZtX21OazZsM0VNd3ExR3FTeGdYRnNpUE9nQXJBS1ZpNElZaFVxaTNoU2U1NXlYSHU0Q04wX3Z0N1djRWpLMGFUOHRFbG5tSElPNg?oc=5)
@@ -17,10 +14,10 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 5 outlets · first report 39 h ago · [news](https://news.google.com/rss/articles/CBMigwFBVV95cUxQR291X1Z2cERVRlhKVTZDZXVldXEwa1RGeWh6UGNyNUVQaUdyUU1sQmVnOEVKYzZRMWVVWHUxNGNWTmNReHV4RnQ2cHVKM2dETzI2c3N1blMtSEJwWlQzYnUwZ2xHVW1VUDg1UlJfVjVFTXlTZzZrcUl2UTFJXzlEVTlzTQ?oc=5)
 - **60** 📹 **Serbia munitions plant explosion** — A deadly munitions plant explosion in Serbia has cast a shadow over the presidential election.
   - Angle: Deadly Munitions Factory Blast Casts Shadow Over Serbia’s Presidential Election · Show: factory ruins · Next: official investigation report
-  - 46 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMijgFBVV95cUxPRU1LMWVYVE1xb0hoM0Y4RW5rU1hla3lVaC1MYkdkY20tRDNMenBwdHFubzE1dmxzanZLVTk3NTNtN0VIODZKZlYxUWRvb2ZkeUlCVl9BU3g2dlMxMnlFd2NZS2pQbUtaSkxuNTd4MzdiYWdjdXhoT1V2NDh2VklCV3p5RENaRnM5SHY0d1JR?oc=5)
-- **58** 📹 **British Columbia windstorm outages** — Severe windstorms whipped the British Columbia coast, leaving thousands without power and forcing ferry cancellations.
+  - 46 outlets · first report 37 h ago · [news](https://news.google.com/rss/articles/CBMijgFBVV95cUxPRU1LMWVYVE1xb0hoM0Y4RW5rU1hla3lVaC1MYkdkY20tRDNMenBwdHFubzE1dmxzanZLVTk3NTNtN0VIODZKZlYxUWRvb2ZkeUlCVl9BU3g2dlMxMnlFd2NZS2pQbUtaSkxuNTd4MzdiYWdjdXhoT1V2NDh2VklCV3p5RENaRnM5SHY0d1JR?oc=5)
+- **54** 📹 **British Columbia windstorm outages** — Severe windstorms whipped the British Columbia coast, leaving thousands without power and forcing ferry cancellations.
   - Angle: Thousands Without Power and Ferries Cancelled as High Winds Whip B.C. Coast · Show: storm weather and choppy seas · Next: Service resumption update
-  - 2 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMi-gFBVV95cUxNdnM3YnhGd1lxNGVZb3NUblp3S0NoRVFmVUtqSi1jS0JfU2JJVTl2YWh1X0l6RTZKMHNKZnFGdnl1TGowQ1BDZi1JVUZnYlVGRXBYYjhVZ2ZUajNrWGwzbWxkUndBR21kcFRyLThJbDhlSnZ6UUoyX2F6UjBvWnByZGV0Yld4WVh2ajM3V01TaFczM01tZ3pRZ1B1N2lNUDkzNUE4dlBGNm1HX19nMG5fYnJTbjFpeldRblN6aTJ3SzlqRTRZWFBlb2cwaUMzOFAwWnlFUmxSeVU2ZklVcUpMTUtXMjFfQkc2MEZ5TGFZdjdkUVdGNmZqanln?oc=5)
+  - 2 outlets · first report 30 h ago · [news](https://news.google.com/rss/articles/CBMi-gFBVV95cUxNdnM3YnhGd1lxNGVZb3NUblp3S0NoRVFmVUtqSi1jS0JfU2JJVTl2YWh1X0l6RTZKMHNKZnFGdnl1TGowQ1BDZi1JVUZnYlVGRXBYYjhVZ2ZUajNrWGwzbWxkUndBR21kcFRyLThJbDhlSnZ6UUoyX2F6UjBvWnByZGV0Yld4WVh2ajM3V01TaFczM01tZ3pRZ1B1N2lNUDkzNUE4dlBGNm1HX19nMG5fYnJTbjFpeldRblN6aTJ3SzlqRTRZWFBlb2cwaUMzOFAwWnlFUmxSeVU2ZklVcUpMTUtXMjFfQkc2MEZ5TGFZdjdkUVdGNmZqanln?oc=5)
 - **54** 🇺🇸 📹 **Los Angeles power outages** — Thousands of Los Angeles residents are without power after a storm caused trees and power poles to fall.
   - Angle: Thousands without power in LA after storm downs poles · Show: downed power lines
   - 2 outlets · first report 22 h ago · [news](https://news.google.com/rss/articles/CBMigAFBVV95cUxOQmczWGRLY1hveTRwU3FwWUxCaEhZVDk5ZnFnT0lZQ0c5V2ZaY045ZUZsQTRJbHZtX21OazZsM0VNd3ExR3FTeGdYRnNpUE9nQXJBS1ZpNElZaFVxaTNoU2U1NXlYSHU0Q04wX3Z0N1djRWpLMGFUOHRFbG5tSElPNg?oc=5)
@@ -47,10 +44,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 13 outlets · first report 41 h ago · [news](https://news.google.com/rss/articles/CBMiTEFVX3lxTE0xZlJjUWpnVnFzX3ExYXFVMjBXVVFCS2pJc2pSYkhQaXFzV3k0dzVOeWkyd2o2SW9Ob0V4SUVoZ2pEVF9wNmFqc3U3ajbSAUxBVV95cUxNMWZSY1FqZ1Zxc19xMWFxVTIwV1VRQktqSXNqUmJIUGlxc1d5NHc1TnlpMndqNklvTm9FeElFaGdqRFRfcDZhanN1N2o2?oc=5)
 - **45** 📹 **St Helens building collapse** — Emergency services responded to a building collapse in St Helens that forced home evacuations.
   - Angle: Building collapse in St Helens leaves residents evacuated · Show: aftermath footage · Next: Structural safety assessment
-  - 2 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMiowFBVV95cUxQWDJUMWFpamRIbHZkTUtRVi1VY1VRMWZjbzBhaVg2cHBNLTFTR3o3RmkxRzVqanlxM2ZQZDhfRTdvM0ZRZ2JucWJ6d25UOXVvTzEtSm92Uk91bEFZOXgtMUVuZlZBUEVYejltRXI2VUUxdFlNUmxkNWpHNmJrTk5DbXJmZVpkVUxVVnZ5UWZ1MFhtdzJtejdiQXM0UHBPa1cwRHQw?oc=5)
-- **43** 📹 **Lagos transmission tower collapse blackout** — Christmas accidents and truck collisions caused transmission towers to collapse, leaving Ojo, Amuwo, and Apapa in darkness.
-  - Angle: Fallen power towers plunge parts of Lagos into darkness on Christmas · Show: fallen power towers · Next: Grid restoration update
-  - 2 outlets · first report 47 h ago · [news](https://news.google.com/rss/articles/CBMijAFBVV95cUxNVWMwdW1ka1pfYmdlTjRVT2tmWXFXNDlRd1lySVNGa2ZMTFV0dkNKTTJPbVhFRC1TOFlmSDRxMTd6MDhvQ3UtN3Mtd0ZfTXRBLVkxX1gydEV4ZnFBZ0trVTNGRzAtUXU2RXFSbVROQmt3aHZKYzJwUUtuU2VmdjFmdTdnU1N6dy1IcEpWWA?oc=5)
+  - 2 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMiowFBVV95cUxQWDJUMWFpamRIbHZkTUtRVi1VY1VRMWZjbzBhaVg2cHBNLTFTR3o3RmkxRzVqanlxM2ZQZDhfRTdvM0ZRZ2JucWJ6d25UOXVvTzEtSm92Uk91bEFZOXgtMUVuZlZBUEVYejltRXI2VUUxdFlNUmxkNWpHNmJrTk5DbXJmZVpkVUxVVnZ5UWZ1MFhtdzJtejdiQXM0UHBPa1cwRHQw?oc=5)
 - **43** **Serbia drone shootdown** — The Serbian military shot down an unknown drone near the Prva Iskra explosives factory, which was previously damaged by a major blast.
   - Angle: Serbian Military Shoots Down Drone Over Blast-Damaged Explosives Plant · Show: factory site photos
   - 9 outlets · first report 40 h ago · [news](https://news.google.com/rss/articles/CBMivAFBVV95cUxOdVFOYVdIbjBQVVd0MGF0SUw3SHN2amFKTFZERUdudmM1MlM1V1VzMEdvSi1iYmdEYTBNNllnTzE4a3MxWW41OEFlenFmcDQ0bGs0blNhR3VPczVyT0M2WDV6cXdub21ZQWN4bXc0NTZLMjZXT1J5dkIxV1MxNVJLdHRrdlgxSHhQMHFNRmxSblNqME01bG1uUHpoNXpsYVIweGNnSDBQMGxGckdVYlNxbWp2M2hHa1RJY3VRWNIBuAFBVV95cUxPMVRYQkVJaXZSTjQ4a3A4c2tjRmEzYmVFaWQzMFdWbDhZT3VfVGNkYmtnbUhZSXVZeWdhM001dWN0S1c3ZEMtcEhFX0Y3ckFLeG5ySU80b0dxREJFSmdGNDJSNEhxNVAyZ0NLaHdaUE4tOEEtUi1UZlFuMlJfTjBoc3dPbTNvcEZpMHNFT1pENjFBVTg1UE5rbTFiSmJCV3FPdENsQV9HVWRjSE5XLWZZTFFIYS05SXl1?oc=5)
@@ -59,7 +53,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 3 outlets · first report 40 h ago · [news](https://news.google.com/rss/articles/CBMipwFBVV95cUxNRTRQVTJhZHpDa3dVRm1aUk9TZkt5SHd5S1R3SnRXbXF4S3htaXQ3c3NTM3hvRjNWNWhJWWY5TjlfQ0RTVGdKRGc2X2hjY0JXMDlnU19OcUJSaFFSSWlQVEdIUHZQRGZGQ1dDSFA3Zzc4SmVLaHlJWk15U3dpRHBlbDVkcFdkRjdVVUR5NXVNT3ZCc2JvRWJNZ1hETE1Eb2ZzSDFjYmpDbw?oc=5)
 - **41** 📹 **Palmyra building collapse** — A building collapsed directly into the street in Palmyra, sending debris across the roadway.
   - Angle: Building Collapses Into Street in Palmyra · Show: rubble in street · Next: Cleanup and safety assessment
-  - 2 outlets · first report 31 h ago · [news](https://news.google.com/rss/articles/CBMihgFBVV95cUxNUERicHd2V3ZiWWpUUGh0QmJKMjJMRVI5SFhLeDNLc01nRlA5MWNDclVUTlB3Qno5YktkQ3V3T2dlME1YUGJaU2lqRjhoODI0NGpKS3dZQkZ4MFdDRG1mSUowUklEbi1XUHlDZ1h6dXlyMXJwS3M3OVVTbzRnUW40cVhtSW8xQQ?oc=5)
+  - 2 outlets · first report 32 h ago · [news](https://news.google.com/rss/articles/CBMihgFBVV95cUxNUERicHd2V3ZiWWpUUGh0QmJKMjJMRVI5SFhLeDNLc01nRlA5MWNDclVUTlB3Qno5YktkQ3V3T2dlME1YUGJaU2lqRjhoODI0NGpKS3dZQkZ4MFdDRG1mSUowUklEbi1XUHlDZ1h6dXlyMXJwS3M3OVVTbzRnUW40cVhtSW8xQQ?oc=5)
 - **41** 📹 **Sharda bridge collapse** — A newly built bridge collapsed into the Neelum River in Sharda, sweeping away several people.
   - Angle: New bridge collapses into Neelum River in Sharda · Show: bridge collapse footage
   - 2 outlets · first report 41 h ago · [news](https://news.google.com/rss/articles/CBMijwFBVV95cUxPemFvZjVQVDhid2pabFRzWmRITVpyUXB1bWhiM2FDUXBjcWxTNE8yRE4wQzZ5eDh5M0s0YmNEUk8yMjJNQXNFVUxwakNUVzZZUUF3X1U4Y3NCYTZMcmNBQlJjU3k0VXJ3Q2NNM2hGaHZVTlNQeDN6LW95UlZVdzJFX1FBTXhpQzd3bW5LWFpNcw?oc=5)
