@@ -11687,40 +11687,6 @@
   "topic": "Tour boat drug arrest",
   "us": false
  },
- "poland-coast-fog-warning": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -32,
-  "first_seen": "2026-12-22T01:24:46+00:00",
-  "headlines": [
-   "Orange fog warning on Poland's western coast: visibility risks, ferry travel advice and maritime safety"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-22T01:24:46+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRW5HTXAzUVY2dEV5TXB5RGh4Y3UwNkdZcU95MEZwWTB5NHRPU3lqbE5BTnF5S3lNalpFTnZ3aXNmeVpWNUtrNXd1RDVnMjVHVl9Zenc3bHpYc2dobXQ5SU9rTzM0ekxjb2huT29aaE9rNHc4bG5OYlZaX1BRaVgybWxXcFBjTVRTX3dTU0FXcXVlUndvLW9NS2ZxdVRvT3RGbnQ0ZmpfNFhiR0lGQlFpNmh2TnNpZzVt?oc=5",
-   "published": "2026-12-22T01:21:06+00:00",
-   "title": "Orange fog warning on Poland's western coast: visibility risks, ferry travel advice and maritime safety"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRW5HTXAzUVY2dEV5TXB5RGh4Y3UwNkdZcU95MEZwWTB5NHRPU3lqbE5BTnF5S3lNalpFTnZ3aXNmeVpWNUtrNXd1RDVnMjVHVl9Zenc3bHpYc2dobXQ5SU9rTzM0ekxjb2huT29aaE9rNHc4bG5OYlZaX1BRaVgybWxXcFBjTVRTX3dTU0FXcXVlUndvLW9NS2ZxdVRvT3RGbnQ0ZmpfNFhiR0lGQlFpNmh2TnNpZzVt?oc=5",
-  "names": [],
-  "one_line": "An orange fog warning is issued for Poland's western coast affecting visibility, ferry travel, and maritime safety.",
-  "recent": [
-   {
-    "published": "2026-12-22T01:21:06+00:00",
-    "source": "KarloBag.eu",
-    "trade": false
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "KarloBag.eu"
-  ],
-  "title": "Orange fog warning on Poland's western coast: visibility risks, ferry travel advice and maritime safety",
-  "topic": "Poland coast fog warning",
-  "us": false
- },
  "police-exam-admit-card": {
   "alerted": null,
   "big_sent": false,
@@ -15407,50 +15373,6 @@
   ],
   "title": "Russian university tests flight-capable underwater drone",
   "topic": "Underwater drone testing",
-  "us": true
- },
- "united-states-coast-guard-news": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -27,
-  "first_seen": "2026-12-19T08:06:40+00:00",
-  "headlines": [
-   "261031-G-G0200-1001",
-   "261101-G-G0200-1001",
-   "261201-G-GK178-1126",
-   "261118-G-FK377-1216",
-   "U.S. Coast Guard presents Silver Lifesaving Medal",
-   "Coast Guard urges caution during king tides in Washington, Oregon"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-22T01:24:46+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNd2VvX2lKY2dxY1hNb3poOGpMX0UzbHdKSGVnd01KYlRISzAwdW1kVV9pMGNSNVA2c2ttcWlqMnRndmgwRzZZN3Ryb056SDRTNm5BMVlmSGIzOUFkb3BZY3lYcGZHNWtxQnBrSl9rSmI3OUpNZUJkV1RsbDJ0SnlHdlJXZ2FQbnY4SFFLVHBHYllqcXQtTEc1d1ViemZLWHZJeTV4N1QwRVZLemVRa04zemRrZE5NR2FHaUpXRXlNMA?oc=5",
-   "published": "2026-12-22T00:48:32+00:00",
-   "title": "Coast Guard urges caution during king tides in Washington, Oregon"
-  },
-  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNd2VvX2lKY2dxY1hNb3poOGpMX0UzbHdKSGVnd01KYlRISzAwdW1kVV9pMGNSNVA2c2ttcWlqMnRndmgwRzZZN3Ryb056SDRTNm5BMVlmSGIzOUFkb3BZY3lYcGZHNWtxQnBrSl9rSmI3OUpNZUJkV1RsbDJ0SnlHdlJXZ2FQbnY4SFFLVHBHYllqcXQtTEc1d1ViemZLWHZJeTV4N1QwRVZLemVRa04zemRrZE5NR2FHaUpXRXlNMA?oc=5",
-  "names": [],
-  "one_line": "The Coast Guard urges caution during king tides along the coasts of Washington and Oregon.",
-  "recent": [
-   {
-    "published": "2026-12-21T14:21:34+00:00",
-    "source": "United States Coast Guard News (.mil)",
-    "trade": false
-   },
-   {
-    "published": "2026-12-22T00:48:32+00:00",
-    "source": "United States Coast Guard News (.mil)",
-    "trade": false
-   }
-  ],
-  "score": 30,
-  "sources": [
-   "United States Coast Guard News (.mil)"
-  ],
-  "title": "Coast Guard urges caution during king tides in Washington, Oregon",
-  "topic": "Cutter Oliver Berry completes patrol",
   "us": true
  },
  "unknown-person-profile": {
