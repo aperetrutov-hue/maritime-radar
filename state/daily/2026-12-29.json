@@ -1,5 +1,5 @@
 {
- "ai_calls": 147,
+ "ai_calls": 148,
  "alerts": [],
  "blocked": [
   {
@@ -416,6 +416,31 @@
    "conf": 90,
    "reason": "Military activity near Guantanamo Bay in the context of US-Cuba military strikes.",
    "title": "U.S. Navy Helicopter Spotted South of Guantanamo"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "US Aircraft Destroys Iranian Sea Drone Suspected Of Laying Mines In Strait Of Hormuz"
+  },
+  {
+   "conf": 100,
+   "reason": "US military strikes on Cuba affecting cruise routes",
+   "title": "Carnival Celebration Changes Caribbean Sailing Route Following US Strikes on Cuba"
+  },
+  {
+   "conf": 100,
+   "reason": "US naval blockade of Iranian crude exports",
+   "title": "53 Iranian Oil Tankers Stranded Off Iran's Coast As US Naval Blockade Chokes Crude Exports"
+  },
+  {
+   "conf": 100,
+   "reason": "US military strike on Cuban naval shipyard",
+   "title": "Cuba’s Havana Naval Shipyard Hit By 32 Bombs From 4 US F-35 Fighter Jets"
+  },
+  {
+   "conf": 100,
+   "reason": "Cruise rerouting due to US military strikes in Cuba",
+   "title": "Cruise News Today: Ships Reroute Around Cuba, Royal Caribbean Two-Factor Login, Viking Mars in Palm Beach"
   }
  ],
  "items": [
@@ -1768,6 +1793,69 @@
    "score": 30,
    "story": "cruise-news-roundup-dec-2026",
    "title": "Cruise Ships to Visit Hong Kong for New Year’s Firework Display",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "seoul-ship-collision-spill",
+   "title": "Third Officer Booked Over 422,000-Litre Oil Spill After Tanker Collision In South Korea",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "barge-grounding-malaysia",
+   "title": "Barge Carrying 311 Containers Runs Aground On Malaysian Beach After Towline Is Released",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "seoul-ship-collision-spill",
+   "title": "Oil Spilled Off Jindo Reaches Jeju Fishing Grounds 100km Away",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "none",
+   "title": "What Happens When A Freighter Hits A Lock Wall",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "abandoned-ship-wages",
+   "title": "22 Seafarers Including Indians Stranded In Kenya Without Pay For 5 Months",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 60,
+   "story": "parana-bridge-allision",
+   "title": "56 Vessels Reportedly Stranded In Argentina After Barge Hits Bridge Pier On Paraná River",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 70,
+   "story": "shipyard-fire",
+   "title": "Fire Breaks Out On 86,000-Ton Cruise Ship Oceania Sonata At Italian Shipyard",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 50,
+   "story": "mexican-navy-smuggling-seizure",
+   "title": "Mexican Navy Finds 1.2 Tonnes Of Cocaine Floating In The Pacific Ocean",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "parana-bridge-allision",
+   "title": "Barge Carrying Over 2,900 Tonnes Of Iron Ore Sinks After Convoy Hits Bridge In Paraguay",
    "us": false
   }
  ],
