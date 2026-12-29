@@ -1,0 +1,45 @@
+{
+ "ai_calls": 6,
+ "alerts": [],
+ "blocked": [],
+ "items": [
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "shipwreck-oil-pollution",
+   "title": "Oil Spill Off UAE Coast Prompts Beach Closures, Cleanup Effort",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "local-medical-emergency",
+   "title": "Person needing medical transport near Portland, Portland OR",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "schooner-roseway-water-ingress",
+   "title": "Roseway Goes Down in Rockland",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "local-fire-accident",
+   "title": "Courts, Some Downtown Businesses Closed After Power Line Fire Causes Outage",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "cruise-news-roundup-dec-2026",
+   "title": "Carnival Taps Natasha Bedingfield for Celebration Key New Year’s Eve Party",
+   "us": true
+  }
+ ],
+ "morning_sent": false,
+ "world_sent": [],
+ "yt_searches": 0
+}
