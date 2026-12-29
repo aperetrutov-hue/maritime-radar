@@ -7874,5 +7874,29 @@
    "several"
   ],
   "what": "An XEJet aircraft crashed near Owerri airport, with reports indicating one fatality and several crew members missing."
+ },
+ {
+  "alts": [],
+  "at": "2026-12-29T03:48:59+00:00",
+  "id": [
+   "owerri",
+   "xejet"
+  ],
+  "key": "owerri-aircraft-crash",
+  "kind": "event",
+  "niche": "FLIGHT",
+  "src": "first",
+  "tid": [
+   "owerri",
+   "xejet"
+  ],
+  "tk": [
+   "airport",
+   "death",
+   "four",
+   "resulting",
+   "survivor"
+  ],
+  "what": "An XEJet aircraft crashed near Owerri Airport, resulting in four confirmed deaths and one survivor."
  }
 ]
