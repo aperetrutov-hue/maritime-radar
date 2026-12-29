@@ -1,5 +1,5 @@
 {
- "ai_calls": 31,
+ "ai_calls": 32,
  "alerts": [],
  "blocked": [
   {
@@ -111,6 +111,11 @@
    "conf": 100,
    "reason": "Discusses naval warfare tactics in the Black Sea and Baltic",
    "title": "Deception at Sea is Moving Above the Task Group"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "U.S. Destroys Another Iranian Mine-Laying Drone Days After Trump Administration Dismisses Hormuz Mine Threat"
   }
  ],
  "items": [
@@ -246,6 +251,13 @@
    "story": "local-traffic-stop",
    "title": "Princeton Avenue In Brick Reopened, Tree Cleared",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "china-bulker-liquefaction-warning",
+   "title": "After a Sudden Sinking, China Warns of Risk of Bulk Cargo Liquefaction",
+   "us": false
   }
  ],
  "morning_sent": false,
