@@ -1,4 +1,4 @@
-# News board — Tue 29 Dec 07:28 Vilnius
+# News board — Tue 29 Dec 07:38 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -6,8 +6,8 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **74** 📹 📨 sent **Kashmir avalanche tragedy** — An avalanche in the Machil sector of Kashmir has killed 18 soldiers.
   - Angle: 18 Soldiers Killed in Kashmir Avalanche Disaster · Show: snowy mountain rescue
   - 20 outlets · first report 20 h ago · YT best: Global Weather Network 115K in 5.4h · [news](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPOVFjaDhrTUVLS2VPekYwTkNDR01zbVdnRTNraEVoZnVuTXFuc2lqMkgtXzhPRVZSc2V5SWlMYjZaV2hsbE1LcG11dk1EWU1nbzBQajVPSTdXeVNfZHpfU2dYZGRHeC16d0xLWkZFZGZtajdhSU55cGNtRWRocXNLRHljTXgyOEpubUpOb1pEb3Nab3IxTFRqUGZTWE5yVUc1cVA4bVJqSjdsZ1BTQzNvYU5MaVJTdHV5OVlMMEwtUW10U19DaHRyYTZJU3gwdERPbURYNWdHeXI?oc=5)
-- **72** 🇺🇸 🎥 **Kilauea volcano eruption** — Kilauea volcano in Hawaii erupts with record-breaking 650-foot lava fountains.
-  - Angle: Hawaii's Kilauea Volcano Erupts With 650-Foot Lava Fountains · Show: lava fountains
+- **72** 🇺🇸 🎥 **Kilauea volcano eruption** — Hawaii's Kilauea volcano has erupted, sending lava fountains up to 650 feet into the air.
+  - Angle: Hawaii's Kilauea Volcano Erupts with Record 650-Foot Lava Fountains · Show: lava fountains
   - 26 outlets · first report 31 h ago · [news](https://news.google.com/rss/articles/CBMihgFBVV95cUxNeU1SYk5uWGJmcHVCalRNUzNkcGdvQzB5Y0V5bUtTaThEOWRnNVVHRDVuWUM4OC1hV0lLZ2RJZlpxNHM2TmRTQlNMWmxsWi1KMXl0SmJnQjAyN3pINnQxMmVEQmxzQmJJWmhmNjhSX1hTNC1pWEdVUmNEUDh2NG5oMjlYblFrZw?oc=5)
 - **70** 🎥 📨 sent **Leverkusen building collapse** — An apartment building collapse in Leverkusen, Germany, has left at least two people dead and several missing.
   - Angle: Deadly Apartment Building Collapse in Germany Leaves Two Dead · Show: collapse site · Next: Rescue operation update

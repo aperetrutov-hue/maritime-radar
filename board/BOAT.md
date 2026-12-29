@@ -1,4 +1,4 @@
-# News board — Tue 29 Dec 07:28 Vilnius
+# News board — Tue 29 Dec 07:38 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -56,13 +56,13 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 2 outlets · first report 9 h ago · [news](https://news.google.com/rss/articles/CBMicEFVX3lxTFBhRVBBSEJRcjlSS1pId0VzMWN6ZHpzRGR5ZkduZ3VEd2pxcjA3bzJJWnhWd0VDODdyWl9FcFZ3dnNKNlhwNzVrZTJYN05aeG9qbXhBYnRKUFpuYnc1YnIwOTB3SEx2NUxudjBsUDV1LW0?oc=5)
 - **48** 📹 **Ecuador boat capsize** — At least six people have died and three are missing after a boat capsized off the coast of Ecuador.
   - Angle: Six dead, three missing after boat capsizes off Ecuador’s coast · Show: rescue scene · Next: search and rescue update
-  - 16 outlets · first report 34 h ago · [news](https://news.google.com/rss/articles/CBMipgFBVV95cUxPQVA0VTBlSUlYSlpGU0tjbnVVakMycTdPS2pFcVRFdzV6M0tJaWRlZUlFRFdkU0ItUS1acTZScXBvZm9peDJvSTV4d1ZDdDBIN3oyQTJUU0VxeGxGT0xUQXdGYWY3VXQ4REh4WmszMmNZU0E3MmpBY21hamEwTmMwQ2t3bENpbG1UNEZVcklwbloxc0RnLUxnNG5aNHRRUnhRX1dOdktR0gGiAUFVX3lxTE5qck0yckRCWmk3QVVqQlZSeG42UWFHU1lxUzQ4dUtrSkItbFdvTmJxNVpoZDBUT2VySTRQTGdiNDluYkRtakF3V2pzazRkUndrQms3UWU0aWN2V3BDNF9aU0FuaGlMcUN2cGpMR2ZObWZaTzRMdHRGU0puUXQ4eUpVb2tqQzc2bE9HUC12SUlJbWpheV94dmJNb2NQd0lJRmotQQ?oc=5)
+  - 16 outlets · first report 35 h ago · [news](https://news.google.com/rss/articles/CBMipgFBVV95cUxPQVA0VTBlSUlYSlpGU0tjbnVVakMycTdPS2pFcVRFdzV6M0tJaWRlZUlFRFdkU0ItUS1acTZScXBvZm9peDJvSTV4d1ZDdDBIN3oyQTJUU0VxeGxGT0xUQXdGYWY3VXQ4REh4WmszMmNZU0E3MmpBY21hamEwTmMwQ2t3bENpbG1UNEZVcklwbloxc0RnLUxnNG5aNHRRUnhRX1dOdktR0gGiAUFVX3lxTE5qck0yckRCWmk3QVVqQlZSeG42UWFHU1lxUzQ4dUtrSkItbFdvTmJxNVpoZDBUT2VySTRQTGdiNDluYkRtakF3V2pzazRkUndrQms3UWU0aWN2V3BDNF9aU0FuaGlMcUN2cGpMR2ZObWZaTzRMdHRGU0puUXQ4eUpVb2tqQzc2bE9HUC12SUlJbWpheV94dmJNb2NQd0lJRmotQQ?oc=5)
 - **48** 📹 **Fatal boat capsizing** — At least 6 people are dead and 3 are missing after a boat capsized during heavy El Niño rains.
   - Angle: 6 dead, 3 missing after boat capsizes in El Niño rains · Show: aftermath photos
   - 2 outlets · first report 33 h ago · [news](https://news.google.com/rss/articles/CBMiswFBVV95cUxOYmktSmt4QTNtRXA5by1WZ3FqVUxPZ0RDQkN2Vk1FMVpPQ2ZrTmdtSldRMGJZZS1NcnJHTWFxOS1XN3VJWHBjVVd4OS1MMUZFVVNoZEtnUTFMclFwT3NLYXNhUmlyYzZKandCUjZLSGpzX0JZWWotQU52d2RjenZISUc1SXJ5YjNreHJ0T3djeU9GUmJ3c3RCWHEyWkQ0RVdMVG94YkNiOExjYlVRSjVhQXExNA?oc=5)
 - **48** 📹 **Crete migrant boat sinking** — Three people died and 45 were rescued after a migrant boat sank off the coast of Crete.
   - Angle: Three dead as migrant boat sinks off the coast of Crete · Show: coast guard rescue
-  - 8 outlets · first report 34 h ago · [news](https://news.google.com/rss/articles/CBMid0FVX3lxTE8yelJlR3V4b2ZEXzRJVlZFamRKdkhuM0NUOVRvUlpldkd2QUh2bGVqVGViMzM3NV9KZnVDak5JbFQ1Qm9uOGN6YzFPanVaZG5HXzdoQ3JhM1lqb0RzX21kM3NaMHFuUWR3WjJxVlpFSUhDeTl3X1V3?oc=5)
+  - 8 outlets · first report 35 h ago · [news](https://news.google.com/rss/articles/CBMid0FVX3lxTE8yelJlR3V4b2ZEXzRJVlZFamRKdkhuM0NUOVRvUlpldkd2QUh2bGVqVGViMzM3NV9KZnVDak5JbFQ1Qm9uOGN6YzFPanVaZG5HXzdoQ3JhM1lqb0RzX21kM3NaMHFuUWR3WjJxVlpFSUhDeTl3X1V3?oc=5)
 - **48** 🇺🇸 📹 **Ohio boat rescue** — The Coast Guard rescued two teenagers from a disabled vessel in Sandusky Bay, Ohio.
   - Angle: Coast Guard rescues two teens from disabled boat in Ohio · Show: rescue footage
   - 2 outlets · first report 22 h ago · [news](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZExwVEI5bnV0T2xHTExycjlZRDlocGo4Uzladzd2WTk5aldzSU82dkh1UXdrdjFMN2NOcVdodFU3QmhXWmZmY2FCZXk1dXJFQnlHWVV3NHZmb1V2Q3ZUNmI1dVd3YUtkSW5YY2czSFFwQTMtdkR1YlhZd0Fxd2FON3JMd1A1d2JiM19BS0taSGZZOVFjWHNqYW5ZMzRlYk41eHJYY2FjTjNwOGE2eFViWU0yZmd1blVRM1JlbGNPWjlvTFk?oc=5)
@@ -78,9 +78,9 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **47** **Murray River boat accident** — A man is missing and feared dead following a boat capsize on the Murray River in Australia.
   - Angle: AFL Player Missing After Murray River Boat Capsize · Show: search operation · Next: recovery of missing person
   - 27 outlets · first report 17 h ago · [news](https://news.google.com/rss/articles/CBMikAFBVV95cUxOM3p4aWdyRlZJbTRzLWhBRnRsUFFjQ0ZXcWxod19vVUFyN3ltWWZyQ2lELVFYcnNxOGQ5amRmOEdfR0lvOGFxTUQ4bVJfYW8yYWhaOXhDV05BcmpyQzFQMU9jOXQzRGhqZFFBeDlKVkZsekFSbWM2aHZvVzI4Mll1MDZIZjFoQkZEQWNxREw1aUc?oc=5)
-- **46** **AFL star boat death** — AFL star Jarman Impey was found dead following a boating accident on the Murray River.
-  - Angle: Body of AFL star Jarman Impey found after Murray River boating tragedy · Show: photos · Next: Coroner report
-  - 54 outlets · first report 17 h ago · [news](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOckIxeV9MbnM0QWZ2d0g0ckwtZDFNOWlWLTcxTkltOEJydGNBYldOWUhOcWk5N1hZRE92bGQxOG8tTk11RTl3ZS1tdlZTbEdKSlRrOUp1RTBva0E2Qm5BOTVaN3NmX3NmeWREdVJlc093M04zSmNIM29HclNlb0puMXd2OWtUT0M0Vko2bDhZYjd2ZS1WNUhOajh2U19sR2NfcGpoUnJadE5RTklIRW5LaVhXalJXOHhqeE9ZcVg5Z1U0ZnExTVA1WG16VjUtTUN3d0E?oc=5)
+- **46** **AFL star boat death** — The body of AFL star Jarman Impey was recovered following a boating accident on the Murray River.
+  - Angle: AFL star Jarman Impey found dead after Murray River boating tragedy · Show: photos · Next: coroner report
+  - 52 outlets · first report 17 h ago · [news](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOckIxeV9MbnM0QWZ2d0g0ckwtZDFNOWlWLTcxTkltOEJydGNBYldOWUhOcWk5N1hZRE92bGQxOG8tTk11RTl3ZS1tdlZTbEdKSlRrOUp1RTBva0E2Qm5BOTVaN3NmX3NmeWREdVJlc093M04zSmNIM29HclNlb0puMXd2OWtUT0M0Vko2bDhZYjd2ZS1WNUhOajh2U19sR2NfcGpoUnJadE5RTklIRW5LaVhXalJXOHhqeE9ZcVg5Z1U0ZnExTVA1WG16VjUtTUN3d0E?oc=5)
 - **45** 🇺🇸 **Children boat fire** — Two children, aged 2 and 4, suffered burns in a boat fire.
   - Angle: Two children suffer burns in horror boat fire · Show: fire scene
   - 2 outlets · first report 41 h ago · [news](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPRFpnR2RVYmpLYk1LcHlVckY2T3cxa20wSHZkUHJTbFNJWlEyLVRMNnRGZzQ1anJvVEMzNElQMmg2RzhMUVpxMk04dzllTFg0Q1ZJVlhsWlpYTWt1YktfTVJrVGlvQWRqVUtyZ3dISUNhTWRKcFhzX0xDOXFwblRoQkk0Tlh0a254anQ3cUVaT2EyeUZHaUFKNHhJYWd3ZjlteHJKWmZySGViaWdXMUhwQlhlM3RyZ0JFRmp4cms1NkVDa253Y0EtM0gtMTVSbjVoWVcwZGZsQ1Q2dTNVOXE1NzhBdDNaeEE?oc=5)

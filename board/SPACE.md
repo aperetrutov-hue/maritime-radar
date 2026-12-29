@@ -1,4 +1,4 @@
-# News board — Tue 29 Dec 07:28 Vilnius
+# News board — Tue 29 Dec 07:38 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -9,6 +9,9 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **66** 🇺🇸 🎥 **Artemis III rocket rollout** — NASA has rolled the Artemis III SLS rocket to the launch pad for upcoming fueling tests.
   - Angle: NASA rolls Artemis III moon rocket to launch pad · Show: rocket rollout footage · Next: fueling test results
   - 9 outlets · first report 21 h ago · YT best: The Launch Pad 6K in 5.7h · [news](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPU1NHcEdCdlBwU24zRkNLVzd6eVE1d2x5TmR2bFlOR0J3MTVyTWo4enEzdUgtQXg0blUxN0NOS1h5c2NsbVlld3djNTBDejVCQ0NpdGdxWTRFMndoWjJuNnZXaUJ1WHNtTXNtRmwwc0x1a2MzQ2I1bi1wQkxDdHdNMl9nMkRUS1lsQUNHUFJ6anY5R0xxcF9zRUJ5Y3o3SzM2LWZSSnlXdnNYYnNXbkZreVc0T1lxeWVVM3I0YlprQ2ZGMDhyeF9xWDFRR2Q1a3ZVcnc?oc=5)
+- **60** 🇺🇸 📹 **Artemis III rocket rollout** — NASA has moved the Artemis III moon rocket to the launch pad to begin fueling tests.
+  - Angle: NASA rolls Artemis III moon rocket to launch pad for testing · Show: rocket rollout · Next: fueling test
+  - 16 outlets · first report 21 h ago · [news](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPU1NHcEdCdlBwU24zRkNLVzd6eVE1d2x5TmR2bFlOR0J3MTVyTWo4enEzdUgtQXg0blUxN0NOS1h5c2NsbVlld3djNTBDejVCQ0NpdGdxWTRFMndoWjJuNnZXaUJ1WHNtTXNtRmwwc0x1a2MzQ2I1bi1wQkxDdHdNMl9nMkRUS1lsQUNHUFJ6anY5R0xxcF9zRUJ5Y3o3SzM2LWZSSnlXdnNYYnNXbkZreVc0T1lxeWVVM3I0YlprQ2ZGMDhyeF9xWDFRR2Q1a3ZVcnc?oc=5)
 - **56** 🇺🇸 📹 **ISS emergency repair** — Astronauts completed a six-hour spacewalk to install a spare pump on the International Space Station.
   - Angle: Astronauts complete emergency ISS cooling system repair · Show: spacewalk footage · Next: third spacewalk
   - 6 outlets · first report 34 h ago · [news](https://news.google.com/rss/articles/CBMivwFBVV95cUxNeXJLNTVGcm5RZzQ5YktYUk5BZTNpR0t6R2Y2aGx0UWhfRzRNLVhqTnBybjdUbHl2a1p6X1NGcXJFTFptTkxFZkFqQ3lnX1lUc3ZyVXMwdVFHRGFDb1lpOXdPYzBmZXRUdmRsN01aTEN4U0VzY24wbk83Vi02Ri1fZ0ZCRTZDeDlIMlljdVRsY1dBT2dFVmwwbGV1TVRhaGlNQ0N1Qzdra1pkYW5uZUlDNlh0VlFvR2xGeTh5Y0drTQ?oc=5)

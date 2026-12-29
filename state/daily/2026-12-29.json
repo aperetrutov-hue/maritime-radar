@@ -1,5 +1,5 @@
 {
- "ai_calls": 75,
+ "ai_calls": 76,
  "alerts": [],
  "blocked": [
   {
@@ -179,12 +179,7 @@
   },
   {
    "conf": 100,
-   "reason": "conflict word (safety layer)",
-   "title": "Ukrainian Naval Drone Strikes Pier at Occupied Yevpatoria Port With Target Unclear"
-  },
-  {
-   "conf": 100,
-   "reason": "Directly linked to a military strike and ongoing armed conflict involving the US.",
+   "reason": "The incident is directly linked to a military strike on Havana.",
    "title": "Panic aboard Celebrity cruise ship packed with US tourists that sailed towards Cuba hours after Trump bombed Havana"
   }
  ],
@@ -502,27 +497,6 @@
    "score": 45,
    "story": "drug-seizure-vessel",
    "title": "Spanish authorities seize 1.5 tonnes of cocaine from tug that sailed from Ghana",
-   "us": false
-  },
-  {
-   "breaking": true,
-   "score": 30,
-   "story": "ki-ferry-strike",
-   "title": "Maritime unions to disrupt KI ferry services, daily sailings reduced",
-   "us": false
-  },
-  {
-   "breaking": true,
-   "score": 10,
-   "story": "local-medical-emergency",
-   "title": "Girl, age withheld, transported with cardiac monitor, Atlanta GA",
-   "us": true
-  },
-  {
-   "breaking": false,
-   "score": 20,
-   "story": "abandoned-boat-recovery",
-   "title": "Abandoned boat recovered from river and towed to marina",
    "us": false
   }
  ],
