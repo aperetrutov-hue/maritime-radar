@@ -1,5 +1,5 @@
 {
- "ai_calls": 250,
+ "ai_calls": 253,
  "alerts": [],
  "blocked": [
   {
@@ -601,6 +601,11 @@
    "conf": 80,
    "reason": "Disposal of historical naval ordnance (sea mine).",
    "title": "Royal Navy robot destroys Dorset sea mine in first"
+  },
+  {
+   "conf": 90,
+   "reason": "Connected to armed conflict and military strikes in Cuba region affecting maritime routes.",
+   "title": "LNG Tankers Turn Away From Florida Straits After Strikes on Cuba"
   }
  ],
  "items": [
@@ -2870,6 +2875,48 @@
    "score": 65,
    "story": "fishing-boat-adrift-rocks",
    "title": "ROUGH RIDE: Powerful winds from Monday’s nor’easter sent a fishing boat adrift before it came to rest on rocks along the South Shore.",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "local-traffic-stop",
+   "title": "Traffic stop involving gray Tesla on Johnson Ferry Rd, Atlanta GA",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "local-medical-emergency",
+   "title": "Fire department assists EMS with patient lift at River Road, Vanceboro NC",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "local-crime-tacoma",
+   "title": "Hold and secure at HSC prompted by out-of-country phone threat: Winnipeg police",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "schooner-maine-rescue",
+   "title": "Historic schooner now underwater in Rockland",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "underwater-drone-tech",
+   "title": "Royal Navy robot destroys sea mine in first",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "airline-concert-footage",
+   "title": "#celebrity#favmovieclip#caughtoncamera#firstvideoever#usa",
    "us": true
   }
  ],
