@@ -1,5 +1,5 @@
 {
- "ai_calls": 118,
+ "ai_calls": 119,
  "alerts": [],
  "blocked": [
   {
@@ -909,6 +909,13 @@
    "score": 75,
    "story": "murray-river-boat-capsizing",
    "title": "Jarman Impey: AFL star’s body found in tragic end to police search following boat accident on Murray River",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "missing-person-liverpool",
+   "title": "Woman fighting for life after New Ferry assault as attempted murder arrest made",
    "us": false
   }
  ],

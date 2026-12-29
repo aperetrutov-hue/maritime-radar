@@ -190,42 +190,6 @@
   "topic": "Aviation concert footage",
   "us": true
  },
- "alicante-boat-fire": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-22T10:22:46+00:00",
-  "brk_score": 65,
-  "eff": 1,
-  "first_seen": "2026-12-22T10:22:46+00:00",
-  "headlines": [
-   "WATCH: Plumes of black smoke over port of Alicante after boat catches fire at docks due to 'faulty heater'"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-22T10:22:46+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZUpoRTQ4clZDbHA4bTdKRnYwRW9fMmZBc2VVYUFrRUJuNHEwLU9YTkU2U0VDUG5reVVLMEhPbm1Pdm1IckVJQXFvUld0RnByUE11TUVwWUlaMm5wODJHQkw4QTE0c2FuaFc4WWo5cldhWFFWU0ljbUt1cExidEt6YjdrSHZlMlpndUZDVVlIZDlFeWU3V0NpS3FQaHg5bXBRYmNZNFZ3b29iajBWUjhOblNCSy1mMXdoUmc?oc=5",
-   "published": "2026-12-22T10:15:00+00:00",
-   "title": "WATCH: Plumes of black smoke over port of Alicante after boat catches fire at docks due to 'faulty heater'"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZUpoRTQ4clZDbHA4bTdKRnYwRW9fMmZBc2VVYUFrRUJuNHEwLU9YTkU2U0VDUG5reVVLMEhPbm1Pdm1IckVJQXFvUld0RnByUE11TUVwWUlaMm5wODJHQkw4QTE0c2FuaFc4WWo5cldhWFFWU0ljbUt1cExidEt6YjdrSHZlMlpndUZDVVlIZDlFeWU3V0NpS3FQaHg5bXBRYmNZNFZ3b29iajBWUjhOblNCSy1mMXdoUmc?oc=5",
-  "names": [],
-  "one_line": "A boat caught fire at the port of Alicante due to a faulty heater, sending plumes of black smoke over the docks.",
-  "recent": [
-   {
-    "published": "2026-12-22T10:15:00+00:00",
-    "source": "Olive Press News Spain",
-    "trade": false
-   }
-  ],
-  "score": 65,
-  "sources": [
-   "Olive Press News Spain"
-  ],
-  "title": "WATCH: Plumes of black smoke over port of Alicante after boat catches fire at docks due to 'faulty heater'",
-  "topic": "Boat fire in Alicante",
-  "us": false
- },
  "allure-of-the-seas-itinerary-change": {
   "alerted": null,
   "big_sent": false,
@@ -8744,32 +8708,28 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-28T15:36:54+00:00",
+  "brk_at": "2026-12-29T10:29:18+00:00",
   "brk_score": 30,
   "eff": 28,
   "first_seen": "2026-12-28T12:21:49+00:00",
   "headlines": [
    "Missing girl, 16, has not been seen since Boxing Day",
-   "All Mersey Ferries cancelled until further notice"
+   "All Mersey Ferries cancelled until further notice",
+   "Woman fighting for life after New Ferry assault as attempted murder arrest made"
   ],
   "hot": null,
-  "last_seen": "2026-12-28T15:36:54+00:00",
+  "last_seen": "2026-12-29T10:29:18+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSmMtWGNnbnMtZDc1YUVrUEdJbDduV0lTNUIzcDBjNzl0dWRaV3lmVXA2ZXJkMDYyUFRGd1BYSThqaGRIWURibFJDNGlpREp1UzBBd0tTQnFDVzB0TS1iZUp6bVBVQW9qRWVzYndtQklnTW9kQUhtXzlRMWJsX25EYTJnV0JlTGdxZDB0VkV3ZWxxaFNERmdKT0Q1Tk4yMTBN0gGmAUFVX3lxTE5YUGh3WlBXczVUQWd6bGZjWUZlNVd0eWg1YUxEekRwdG12VnBSX0tyYnFuMHBYTjB4Q2pITENfSWU5MUVhb1VkaDk2ZXBKdzMtOVN2TkxTWmdmVV9CTzlROXNyVHRMMDZHTngxMnA2bFlTbkhBUlNKN2I5d0U3X2hGelIwNkV2R0hoWUNQbXhQd0hGZ2dKNlctSnZWaVFQT3BiZ0JjZUE?oc=5",
-   "published": "2026-12-28T14:10:00+00:00",
-   "title": "All Mersey Ferries cancelled until further notice"
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWTdwaUMwSE9wUGd5QzJNWVNJTllaR0hRMmc0c1VwSzYxV1FxNmcwTGFTSW54NmhIdU4zWFJqLS1RbTZrcE1sNHN4YUVuYk9ZMnByMjJUcFpleUlKeDRqZm9FX3pBX2Z1Qk14MzZaQWYtb2lxYmdWRzdVa1l2VmlvU1ZSeXJJVkJvX0VPZnNjbmtyd3dQ0gGaAUFVX3lxTE1yZVRYY0I5ZWpPUFlYWnptNlNCbTc5eHNuaEprOXdrYUxuY2R2X3V0UlZRcWd0NjBKczJHbGVBalNVd2tSWjgtVDFqYnd4aXhxVTN5NVRYcjkwQWRWV0xZbXB4TXloVGFHWDhlSHZCeUcxR1dINjVSckxSREFDOTFRXzE0YVRlbG5ULWVCM2ZwQUJzVXNUU1pXbkE?oc=5",
+   "published": "2026-12-29T10:18:45+00:00",
+   "title": "Woman fighting for life after New Ferry assault as attempted murder arrest made"
   },
   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSmMtWGNnbnMtZDc1YUVrUEdJbDduV0lTNUIzcDBjNzl0dWRaV3lmVXA2ZXJkMDYyUFRGd1BYSThqaGRIWURibFJDNGlpREp1UzBBd0tTQnFDVzB0TS1iZUp6bVBVQW9qRWVzYndtQklnTW9kQUhtXzlRMWJsX25EYTJnV0JlTGdxZDB0VkV3ZWxxaFNERmdKT0Q1Tk4yMTBN0gGmAUFVX3lxTE5YUGh3WlBXczVUQWd6bGZjWUZlNVd0eWg1YUxEekRwdG12VnBSX0tyYnFuMHBYTjB4Q2pITENfSWU5MUVhb1VkaDk2ZXBKdzMtOVN2TkxTWmdmVV9CTzlROXNyVHRMMDZHTngxMnA2bFlTbkhBUlNKN2I5d0U3X2hGelIwNkV2R0hoWUNQbXhQd0hGZ2dKNlctSnZWaVFQT3BiZ0JjZUE?oc=5",
   "names": [],
   "one_line": "All Mersey Ferry services have been suspended until further notice.",
   "recent": [
    {
-    "published": "2026-12-28T12:14:00+00:00",
-    "source": "Liverpool Echo",
-    "trade": false
-   },
-   {
-    "published": "2026-12-28T14:10:00+00:00",
+    "published": "2026-12-29T10:18:45+00:00",
     "source": "Liverpool Echo",
     "trade": false
    }
@@ -14062,40 +14022,6 @@
   "title": "Unnao Horror: 3 Killed, Including 2 From Delhi, As SUV Crashes Into Stranded Tanker, Then Gets Hit By Bus",
   "topic": "Unnao road collision",
   "us": false
- },
- "us-navy-deployment-return": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -39,
-  "first_seen": "2026-12-22T10:22:46+00:00",
-  "headlines": [
-   "Sailors return after 352 day deployment"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-22T10:22:46+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdHhGUG1VSU1yLUJPUTlyUFRudkxtWmhoOXk3WHFJUGpkTDhLanAyWEdndEl0SlFEX1k4ZmdpaUxkUGstWTZ0VFRBQnp6MVpXQ0lkd1lkZzZMWkNKV2Z4Z05HbktQakRXUU56Z3JrYTdTbUEtVnRaaVRiRk0xcnFxZXhNdzJzd29rXzdVdVg5QWJkVmV0V0VuYmlfa2EzNXZXUUg1Tg?oc=5",
-   "published": "2026-12-21T22:59:47+00:00",
-   "title": "Sailors return after 352 day deployment"
-  },
-  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdHhGUG1VSU1yLUJPUTlyUFRudkxtWmhoOXk3WHFJUGpkTDhLanAyWEdndEl0SlFEX1k4ZmdpaUxkUGstWTZ0VFRBQnp6MVpXQ0lkd1lkZzZMWkNKV2Z4Z05HbktQakRXUU56Z3JrYTdTbUEtVnRaaVRiRk0xcnFxZXhNdzJzd29rXzdVdVg5QWJkVmV0V0VuYmlfa2EzNXZXUUg1Tg?oc=5",
-  "names": [],
-  "one_line": "US sailors have returned home following a 352-day deployment.",
-  "recent": [
-   {
-    "published": "2026-12-21T22:59:47+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Sailors return after 352 day deployment",
-  "topic": "Sailors return from deployment",
-  "us": true
  },
  "us-navy-maintenance": {
   "alerted": null,
