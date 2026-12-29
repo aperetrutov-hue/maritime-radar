@@ -7637,6 +7637,17 @@
     "operation",
     "partial",
     "rescue"
+   ],
+   [
+    "apartment",
+    "building",
+    "collapse",
+    "death",
+    "individual",
+    "least",
+    "missing",
+    "risen",
+    "toll"
    ]
   ],
   "at": "2026-12-28T08:47:07+00:00",
@@ -7651,6 +7662,7 @@
   "src": "followup",
   "tid": [
    "german",
+   "germany",
    "leverkusen"
   ],
   "tk": [
@@ -7925,5 +7937,24 @@
    "winter"
   ],
   "what": "A massive multicar pileup occurred on Washington's Snoqualmie Pass during winter weather."
+ },
+ {
+  "alts": [],
+  "at": "2026-12-29T08:51:20+00:00",
+  "id": [
+   "nepal"
+  ],
+  "key": "nepal-helicopter-crash",
+  "kind": "update",
+  "niche": "FLIGHT",
+  "src": "update",
+  "tid": [
+   "nepal"
+  ],
+  "tk": [
+   "four",
+   "helicopter"
+  ],
+  "what": "Four people were killed in a helicopter crash in Nepal."
  }
 ]

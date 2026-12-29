@@ -1,5 +1,5 @@
 {
- "ai_calls": 97,
+ "ai_calls": 102,
  "alerts": [],
  "blocked": [
   {
@@ -236,6 +236,11 @@
    "conf": 80,
    "reason": "Military naval defense strategy",
    "title": "Could Britain's Royal Navy run out of submarine-hunting frigates in 2028?"
+  },
+  {
+   "conf": 80,
+   "reason": "Sanctions enforcement and smuggling",
+   "title": "Dominican authorities seize over 260,000 litres of Cuba-bound diesel"
   }
  ],
  "items": [
@@ -778,7 +783,8 @@
   "germany-building-collapse",
   "xejet-aircraft-crash-owerri",
   "owerri-aircraft-crash",
-  "snoqualmie-pass-pileup"
+  "snoqualmie-pass-pileup",
+  "nepal-helicopter-crash"
  ],
  "yt_searches": 0
 }
