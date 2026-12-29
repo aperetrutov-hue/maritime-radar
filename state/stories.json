@@ -466,40 +466,6 @@
   "topic": "Icebreaker rescue Antarctica",
   "us": false
  },
- "antarctica-shipwreck-search": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -30,
-  "first_seen": "2026-12-22T18:12:40+00:00",
-  "headlines": [
-   "Researchers Plan to Locate Wreck of Swedish Explorer's Ship in Antarctica"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-22T18:12:40+00:00",
-  "latest": {
-   "link": "https://maritime-executive.com/article/researchers-plan-to-locate-wreck-of-swedish-explorer-s-ship-in-antarctica",
-   "published": "2026-12-22T18:10:00+00:00",
-   "title": "Researchers Plan to Locate Wreck of Swedish Explorer's Ship in Antarctica"
-  },
-  "link": "https://maritime-executive.com/article/researchers-plan-to-locate-wreck-of-swedish-explorer-s-ship-in-antarctica",
-  "names": [],
-  "one_line": "Swedish researchers are planning an expedition to locate a historic shipwreck in Antarctica.",
-  "recent": [
-   {
-    "published": "2026-12-22T18:10:00+00:00",
-    "source": "The Maritime Executive",
-    "trade": true
-   }
-  ],
-  "score": 30,
-  "sources": [
-   "The Maritime Executive"
-  ],
-  "title": "Researchers Plan to Locate Wreck of Swedish Explorer's Ship in Antarctica",
-  "topic": "Antarctic shipwreck search",
-  "us": false
- },
  "assam-tanker-bus-collision": {
   "alerted": null,
   "big_sent": false,
@@ -1497,42 +1463,6 @@
   ],
   "title": "600 Crew Including About 100 Indians Stuck On Cruise Ship Buenavista As Brazil Orders Second Arrest",
   "topic": "Buenavista arrest order",
-  "us": false
- },
- "burela-speedboat-capsizing": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-22T18:22:22+00:00",
-  "brk_score": 65,
-  "eff": 5,
-  "first_seen": "2026-12-22T18:22:22+00:00",
-  "headlines": [
-   "One dead and one missing after Burela speedboat capsizes"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-22T18:22:22+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUDdyUVRQNVkyaTRNT3BCT25fclU3RTQtQ3JnRE0tR0w4TWR5eVBmdTg4OHpJU0tub0VhQ2U1Z3V6VjVtcWlHVnlFbzFnUjltb3o3Z0JQMnE4ME0xaERJWWdyWk03OTVSUXMwUzh3ZFFzc244SmNhU0EzSDBDNURTcTlCWHJ4bHdFeUh3akRBT1BiQndx?oc=5",
-   "published": "2026-12-22T18:02:01+00:00",
-   "title": "One dead and one missing after Burela speedboat capsizes"
-  },
-  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUDdyUVRQNVkyaTRNT3BCT25fclU3RTQtQ3JnRE0tR0w4TWR5eVBmdTg4OHpJU0tub0VhQ2U1Z3V6VjVtcWlHVnlFbzFnUjltb3o3Z0JQMnE4ME0xaERJWWdyWk03OTVSUXMwUzh3ZFFzc244SmNhU0EzSDBDNURTcTlCWHJ4bHdFeUh3akRBT1BiQndx?oc=5",
-  "names": [],
-  "one_line": "A speedboat capsized off Burela, Spain, resulting in one death and one person missing.",
-  "recent": [
-   {
-    "published": "2026-12-22T18:02:01+00:00",
-    "source": "RUSSPAIN.com",
-    "trade": false
-   }
-  ],
-  "score": 65,
-  "sources": [
-   "RUSSPAIN.com"
-  ],
-  "title": "One dead and one missing after Burela speedboat capsizes",
-  "topic": "Burela speedboat capsizing",
   "us": false
  },
  "burning-tanker-indian-ocean-rescue": {
@@ -5366,15 +5296,15 @@
   "eff": 30,
   "first_seen": "2026-12-22T07:46:35+00:00",
   "headlines": [
-   "Australia's first locally built warship, Ex-HMCS Spitfire, sank off Queensland in 1898; maritime archaeol",
    "Our biggest stories from 2026",
    "Digby County 2026 Year in Review: A look back at the news",
    "Remains of navy steward from Miramichi recovered 79 years after plane crash",
    "He Shot Down 12 Enemy Aircraft The WWII Story of William Dixie Sloan army(720P_HD)",
-   "A cargo ship lost 34,300 hockey gloves in the Pacific in 1994, and 13 months later, a beachcomber found 5"
+   "A cargo ship lost 34,300 hockey gloves in the Pacific in 1994, and 13 months later, a beachcomber found 5",
+   "U.S. Army, Italian Communities Honor Fallen WWII B-24 Crew at Lago di Fimon"
   ],
   "hot": null,
-  "last_seen": "2026-12-29T18:08:53+00:00",
+  "last_seen": "2026-12-29T18:28:25+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxQVVF2c21xZl9CcVdudTRtTTJQRDYwVExjc0VXTUVhSlBRS0VHcWNjSFJoN0h0MlBwX18zaXM1OUQxUFJHWnlQdGQ5bHFtRmRraHJZeC01eUJ0OTlmQ3VKTm81d2tWaVFSYzhINEZGZ01WVUdJWGdtdEtyRndzeHBiUzd3Y196S19hcGtqdWJDd0lFSEdhbmN3ZHY2X0pnNHBkTDJqTm1oNlRVNnhLYUFyNVJkVFhhSU9zLUlTRm1TWlp6b2FQLU1SU3QwaHFlOVlwNzg1MF91WnBYaFF4aGhjMTAweGt0aWVXblJPUldJMnY5NHBiTm4tMDhiWVd0QXBZT1lhNEVXTUJ1M0RLTkJsbThzaml6Y2d5eFg0ZkdpZFFwemI0dU5FemxxVWlxdXo4RkhMSExR0gG7AkFVX3lxTFBFa2I5X2RDN2RkWXFRN0ZHT0JJM3ZtaGk0Y3pqX3RoTnZEakN0NUpLWTc2YzZJbGpMaEZsUEVFSUtWVnU4dDcxVDV1REZ4LVlLd0lrd3lFMVRPRUlXanYzcmg0V3l0SHhRN2R4REpfcEM0TDBtUldFVktyd2pHMUhUZGt0cHdPb19Dbm9KZjBxdFdzQ0ZaWnNtUDdiWHhlNnhvSktjZHA4TGhJQnVMbC1nV19GU1MxaUJlWDJjRm1ETUViMmUxcGYtT1FRUFlyNDJuamtxUWE5cWRTZmtUNXVoQ3pLVlQ3dWtGOTc2UVUyRnVCUUpWT0d0Nkd6SzhHV2pmYU4xN2M2cWNxemdqMkN1cEpIUU5YTTRjVUlySlMtQ2lCMGFoM3FSNVJERmluRndCRnlHQmxYN0otbw?oc=5",
    "published": "2026-12-29T17:50:00+00:00",
@@ -5404,6 +5334,11 @@
    {
     "published": "2026-12-29T17:50:00+00:00",
     "source": "The Times of India",
+    "trade": false
+   },
+   {
+    "published": "2026-12-29T15:11:06+00:00",
+    "source": "MilitarySpot -",
     "trade": false
    }
   ],
@@ -5437,7 +5372,8 @@
    "TelegraphHerald.com",
    "WWLTV.com",
    "Halifax Herald",
-   "Yahoo News Canada"
+   "Yahoo News Canada",
+   "MilitarySpot -"
   ],
   "title": "The Black Virginian who secretly photographed America’s greatest ocean liner",
   "topic": "World history facts",
@@ -5451,30 +5387,36 @@
   "brk_score": 15,
   "first_seen": "2026-12-29T17:30:01+00:00",
   "headlines": [
-   "Driver flees the scene of collision with two-year-old passenger"
+   "Driver flees the scene of collision with two-year-old passenger",
+   "Vancouver senior succumbs to injuries weeks after hit-and-run"
   ],
   "hot": null,
-  "last_seen": "2026-12-29T17:30:01+00:00",
+  "last_seen": "2026-12-29T18:28:25+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZG1QYkxGV0hVdll5ckgxZGZQaWRFYk1tbzJ5MEd5OG45M2VwenFqOFFDZzhPa2s1LUNYdkFZLVV1T0FZVV9HdUQ5MllESS1PS3k2STVWY0U3dDlwZWI1YTV1UVB3UlVtM0YxZWRYTV9FMnRjakVFOUowckd0ZTBpaDdrSHJNeVN6WHJoTTdNcTNMc1BFdUFtaFFQejlBckJOajVBRQ?oc=5",
-   "published": "2026-12-29T17:20:49+00:00",
-   "title": "Driver flees the scene of collision with two-year-old passenger"
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQOFNmbUx4NktORDFFUXUxbnYzYUFXNTdLLVRFMnlTQjhpNUNTa3E1RmhST1g3SlJ4cUtUemN4VWpRbnFSdXg3MC1hOE8wV3dqUXltVEpiUjNYLXMwZThHVF9jNVY5UjZhYVU1ZzZTdEZOcFRwRWRrcUdtelZyZnVDQjBKQVVPTHhYNlVpRTg3MTFBN2ZfMmJWRWRzN0hBTndMY1BlbnZn?oc=5",
+   "published": "2026-12-29T18:23:53+00:00",
+   "title": "Vancouver senior succumbs to injuries weeks after hit-and-run"
   },
-  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZG1QYkxGV0hVdll5ckgxZGZQaWRFYk1tbzJ5MEd5OG45M2VwenFqOFFDZzhPa2s1LUNYdkFZLVV1T0FZVV9HdUQ5MllESS1PS3k2STVWY0U3dDlwZWI1YTV1UVB3UlVtM0YxZWRYTV9FMnRjakVFOUowckd0ZTBpaDdrSHJNeVN6WHJoTTdNcTNMc1BFdUFtaFFQejlBckJOajVBRQ?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQOFNmbUx4NktORDFFUXUxbnYzYUFXNTdLLVRFMnlTQjhpNUNTa3E1RmhST1g3SlJ4cUtUemN4VWpRbnFSdXg3MC1hOE8wV3dqUXltVEpiUjNYLXMwZThHVF9jNVY5UjZhYVU1ZzZTdEZOcFRwRWRrcUdtelZyZnVDQjBKQVVPTHhYNlVpRTg3MTFBN2ZfMmJWRWRzN0hBTndMY1BlbnZn?oc=5",
   "names": [],
-  "one_line": "A driver fled the scene after a collision involving a two-year-old passenger.",
+  "one_line": "A Vancouver senior has died from injuries sustained in a hit-and-run accident.",
   "recent": [
    {
     "published": "2026-12-29T17:20:49+00:00",
     "source": "CTV News",
     "trade": false
+   },
+   {
+    "published": "2026-12-29T18:23:53+00:00",
+    "source": "CTV News",
+    "trade": false
    }
   ],
-  "score": 15,
+  "score": 20,
   "sources": [
    "CTV News"
   ],
-  "title": "Driver flees the scene of collision with two-year-old passenger",
+  "title": "Vancouver senior succumbs to injuries weeks after hit-and-run",
   "topic": "Hit and run collision",
   "us": false
  },
@@ -6157,40 +6099,6 @@
   ],
   "title": "Indonesia Banana Boat Horror Caught on Video as Speedboat Crash Kills Tourist and Leaves Her Husband Injured",
   "topic": "Indonesia speedboat crash",
-  "us": false
- },
- "indonesian-seafarer-archaeology": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -35,
-  "first_seen": "2026-12-22T18:22:22+00:00",
-  "headlines": [
-   "Gulf of Carpentaria Dig Finds Traces of Indonesian Seafarers From 1750s"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-22T18:22:22+00:00",
-  "latest": {
-   "link": "https://maritime-executive.com/article/gulf-of-carpentaria-dig-finds-traces-of-indonesian-seafarers-from-1750s",
-   "published": "2026-12-22T18:12:00+00:00",
-   "title": "Gulf of Carpentaria Dig Finds Traces of Indonesian Seafarers From 1750s"
-  },
-  "link": "https://maritime-executive.com/article/gulf-of-carpentaria-dig-finds-traces-of-indonesian-seafarers-from-1750s",
-  "names": [],
-  "one_line": "Archaeologists have discovered traces of 18th-century Indonesian seafarers in Australia's Gulf of Carpentaria.",
-  "recent": [
-   {
-    "published": "2026-12-22T18:12:00+00:00",
-    "source": "The Maritime Executive",
-    "trade": true
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "The Maritime Executive"
-  ],
-  "title": "Gulf of Carpentaria Dig Finds Traces of Indonesian Seafarers From 1750s",
-  "topic": "Indonesian seafarer archaeology",
   "us": false
  },
  "japan-bus-crash": {
@@ -7235,14 +7143,15 @@
   "breaking": false,
   "first_seen": "2026-12-29T10:58:29+00:00",
   "headlines": [
-   "New Fortress Energy restarts LNG production off Mexico after turbine replacement"
+   "New Fortress Energy restarts LNG production off Mexico after turbine replacement",
+   "Indonesia finds no fundamental safety obstacles in preliminary review of Russian floating nuclear power unit"
   ],
   "hot": null,
-  "last_seen": "2026-12-29T10:58:29+00:00",
+  "last_seen": "2026-12-29T18:28:25+00:00",
   "latest": {
-   "link": "https://www.bairdmaritime.com/offshore/vessels-rigs/fposfpsos/altamira-lng-production-restart",
-   "published": "2026-12-29T10:29:11+00:00",
-   "title": "New Fortress Energy restarts LNG production off Mexico after turbine replacement"
+   "link": "https://www.bairdmaritime.com/offshore/renewables/other-renewables/indonesia-rosatom-floating-nuclear-review",
+   "published": "2026-12-29T18:05:53+00:00",
+   "title": "Indonesia finds no fundamental safety obstacles in preliminary review of Russian floating nuclear power unit"
   },
   "link": "https://www.bairdmaritime.com/offshore/vessels-rigs/fposfpsos/altamira-lng-production-restart",
   "names": [],
@@ -7250,6 +7159,11 @@
   "recent": [
    {
     "published": "2026-12-29T10:29:11+00:00",
+    "source": "Baird Maritime",
+    "trade": true
+   },
+   {
+    "published": "2026-12-29T18:05:53+00:00",
     "source": "Baird Maritime",
     "trade": true
    }
@@ -7625,15 +7539,15 @@
   "eff": 30,
   "first_seen": "2026-12-21T09:07:30+00:00",
   "headlines": [
-   "Road Closures in the Doylestown Area During Monday’s Nor’easter",
    "Princeton Avenue In Brick Reopened, Tree Cleared",
    "10 tonnes of coal seized in Patenga",
    "Drivers leave scene after crash at gas station, Atlanta GA",
    "Driver arrested in fatal intersection crash that killed Cancun food delivery courier",
-   "Woman struck by vehicle in Brampton suffers serious injuries"
+   "Woman struck by vehicle in Brampton suffers serious injuries",
+   "Man arrested after police find firearms during traffic stop, seize 12 more from residence"
   ],
   "hot": null,
-  "last_seen": "2026-12-29T16:50:46+00:00",
+  "last_seen": "2026-12-29T18:28:25+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONlhVMVlINklFbW5VakY0akpGemFXcHE0WVlGVGd3OTRESlJTTnRyQUhDMGlna3NXc1E4ZW5UVy12dUp4VjNKSG1SejI0dGlzaVZxR1ZUVFZBWjloaFlUbmtCNkViSVZDZ1J4aUJMUTJqcFNuVzNzTUVERndWZW1YVTRhQUZMMmt4Um5VT0RoLXc4WXQ0eFdINTE2d19VZ01vMlNmVGNsZXdZeGp3S1FKRUMyWTl6OTFGbXY1N2JLTFhUQQ?oc=5",
    "published": "2026-12-29T15:05:16+00:00",
@@ -8612,19 +8526,19 @@
   "eff": 65,
   "first_seen": "2026-12-28T21:38:16+00:00",
   "headlines": [
-   "Search resumes for Jarman Impey after Murray River accident",
-   "Body found in search for Jarman Impey",
    "The Hawks were enjoying their holidays. Then they were summoned for a distressing group call",
    "Watch 9News Latest Stories - Season 2026 - AFL star Jarman Impey killed in a horror speedboat crash",
    "‘CORKSCREWED’: Tragic last seconds before boat crash killed Impey",
-   "Hawthorn’s Jarman Impey dies at 31 after boat capsizes on Murray River"
+   "Hawthorn’s Jarman Impey dies at 31 after boat capsizes on Murray River",
+   "Jarman Impey: outpouring of grief is testament to him as a human and an athlete | Jonathan Horn",
+   "By the Murray River’s banks, campers heard a bang – and Jarman Impey’s boat disappeared"
   ],
   "hot": "murray-river-boat-capsizing",
-  "last_seen": "2026-12-29T17:30:01+00:00",
+  "last_seen": "2026-12-29T18:28:25+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQZllwZnJKYnA4a2lIMGFLV1hEZjIwc2t4OUdISHFKWkFtbkcwdWFRamhyVDQxVEdxRm1fbGVKOEJqcmhreWlCekhkM3hXTlBWOUllblQ5VDczZ1haREpvcjRrZHFkV2NBOEh5dFc0X3VlUHZWWHZLTHY1MkQ2SFlTZF9XMFRxenRkaGE4bm1XV05wTEc2a3JpelpqN2lsRmpsbG9UV3pEeFBGR3RnN0t4NXVDZHFTU0ZCMTMyQzdFXzJSalViYWlWY3JRMEZQdkQ4bmw1cVJOZHJGYmpOd0dySmhWLVByOXF2XzB3bkdObVBUZ9IB9wFBVV95cUxPakJHRS1URlpPSU9vcnpCWmp1OWtzRk5BV0RTNTFxMkRWU1U0Q293WUdCT3ZsbnRzNm5OX1dPemlZd3hHckVpTFZDYk1YTXpjenQ0MTlYWVBCMm5oTFRLODU4TlJjNS1McmF3NHJiUmhISV9pQUJsWGpWSFNzNWhySjNGUW5qWURKcjBfUWFhcUZ6Ymp6RktnSHZrR0lEclgxV3FmTjNpT0R5SDlLUXNuYW5kRWh4c1JTazZiZE1wRTdLQmhyeF9fZzVOMklDMHpVVjRPT0Y4dGptYi1qSUItN1RSSlZQNG1uQVp0LXFBQW1pUzFJWmZ3?oc=5",
-   "published": "2026-12-29T15:53:48+00:00",
-   "title": "‘CORKSCREWED’: Tragic last seconds before boat crash killed Impey"
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOdUQ2aGpZWHB6Ql9TMzVlOXRsbGNBYTdtR0JkZmtGaEdmQ0w4b2NFSHM5RTRFMkQzcEdJdG1IbjdmVXNVU0l3Y2VkOXBDLXpEMjUySm5zdEhaVEpkMERwWXRkeXJicUFER3dicjc3OUxpdGYtTGVoa2VaVkhtSHF0SFNYenNQdVY1aXNxRFJtNDM5dDZhQUJyamRnclk0bjFHaGNLN0tROE5qMGVNUHUwVUxxNEtWQS1hakFyblJxWUFSUnFYU3pxanZNcF9XdFZlT1FFN01RdmFtVWNVMm0w?oc=5",
+   "published": "2026-12-29T18:00:00+00:00",
+   "title": "By the Murray River’s banks, campers heard a bang – and Jarman Impey’s boat disappeared"
   },
   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQS05pdVU2VUZnS3ZERzdmTWJmbGxjc1dfMWpDU3FicDd3UERidFRUbzJVcC1odHppMTFxZExrM1VBVEJrbnU2bDBoOTh5WjBkUkhQWG55Q1NEcmR2ZU1qZlNoTHA1UWx2M0djWkdwQWFqNnZpb21qU1lLbHp1ZHRpZ1pIY283TkhLRy15NE8wTWdvNjZNZTBlMjhZTnAydm1qSVpMTXNEemJRSm5NR1hNQUN2aUFrT0RFdjU5SVRSMHU?oc=5",
   "names": [
@@ -8702,11 +8616,30 @@
     "published": "2026-12-29T10:02:44+00:00",
     "source": "Antigua News",
     "trade": false
+   },
+   {
+    "published": "2026-12-29T14:01:00+00:00",
+    "source": "The Guardian",
+    "trade": false
+   },
+   {
+    "published": "2026-12-29T18:00:00+00:00",
+    "source": "SMH.com.au",
+    "trade": false
+   },
+   {
+    "published": "2026-12-29T18:00:00+00:00",
+    "source": "The Age",
+    "trade": false
+   },
+   {
+    "published": "2026-12-29T18:00:00+00:00",
+    "source": "Brisbane Times",
+    "trade": false
    }
   ],
   "score": 100,
   "sources": [
-   "BBC",
    "NewsBreak: Local News & Alerts",
    "dukagjini.com",
    "Nacionale",
@@ -8745,7 +8678,8 @@
    "Social News XYZ",
    "Ticker News",
    "The Age",
-   "Antigua News"
+   "Antigua News",
+   "SMH.com.au"
   ],
   "title": "Video: Boat of Jarman Impey that was reportedly capsized in Murray River",
   "topic": "Murray River boat capsize",
@@ -9210,15 +9144,15 @@
   "eff": 35,
   "first_seen": "2026-12-25T18:08:07+00:00",
   "headlines": [
-   "Aussie tradie who “pole-axed” Gabriel Medina admits strangling Japanese Olympian Kanoa Igarashi",
    "What Happens When A Freighter Hits A Lock Wall",
    "The drilling vessel “West Capella” to be repaired in Tenerife",
    "Possible 14th-century Nasrid palace unearthed near Spain’s Alhambra",
    "Teen Buys Totaled Tesla Model 3 for $15,000, Finds Crash Video",
-   "Victoria police close part of Pandora Avenue after overnight ‘incident’"
+   "Victoria police close part of Pandora Avenue after overnight ‘incident’",
+   "Toronto police identify victim of city’s latest homicide"
   ],
   "hot": null,
-  "last_seen": "2026-12-29T17:19:56+00:00",
+  "last_seen": "2026-12-29T18:28:25+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZ3RsQmdRMHlDN1BDcGQ1QmVxcVB6VjloWmg5N2FhVDl4TEtaS0FlRUN6eElRUWJwWElnbFpxYTlLTEhOMUNRTXZMTWlDTzRMdHNlbGZqZDZhRTllQXo0RThpV3JwZ1RHQXh3Z3lFWkZUcWhOSnlCbzNVVFE1bnNxcDdodnRLSm9Dcl9CQ0hiMXNUQV83YjVNc3d6ZGpWelR4UlUxMVhSRWJqT1k3LUx0Ng?oc=5",
    "published": "2026-12-29T16:18:48+00:00",
@@ -9236,16 +9170,6 @@
   "one_line": "The chemical tanker Huemul achieves reduced fuel use during sea trials with a scale kite.",
   "recent": [
    {
-    "published": "2026-12-29T06:06:24+00:00",
-    "source": "Yonhap News Agency",
-    "trade": false
-   },
-   {
-    "published": "2026-12-29T06:02:32+00:00",
-    "source": "https://www.thetraveler.org/",
-    "trade": false
-   },
-   {
     "published": "2026-12-29T08:39:15+00:00",
     "source": "UrduPoint",
     "trade": false
@@ -9261,11 +9185,6 @@
     "trade": false
    },
    {
-    "published": "2026-12-29T06:18:46+00:00",
-    "source": "Puente de Mando",
-    "trade": false
-   },
-   {
     "published": "2026-12-29T12:41:49+00:00",
     "source": "سانا",
     "trade": false
@@ -9277,6 +9196,11 @@
    },
    {
     "published": "2026-12-29T16:18:48+00:00",
+    "source": "CTV News",
+    "trade": false
+   },
+   {
+    "published": "2026-12-29T16:16:08+00:00",
     "source": "CTV News",
     "trade": false
    }
@@ -11420,19 +11344,19 @@
   "eff": 40,
   "first_seen": "2026-12-23T02:01:38+00:00",
   "headlines": [
-   "RSSC-Regent Seven Seas Cruises takes delivery of Seven Seas Prestige",
-   "Maehata launches Amane, NYK's restaurant cruise ship bound for Tokyo Bay",
    "Foiling superyachts, 40-knot cruisers and an Oyster cat: The top boat launch stories of 2026",
    "Wilson Sons Launches High-Powered Tug to Handle New Panamax Ships",
    "COSCO Shipping Bulk names 82,000DWT newbuild",
-   "Russian shipbuilder delivers 245-passenger river ferry to GTLK"
+   "Russian shipbuilder delivers 245-passenger river ferry to GTLK",
+   "First of four new LNG dual-fuel ferries for GNV launched in China",
+   "Chinese shipbuilder cuts steel for two Russian Arctic ice-class tugs"
   ],
   "hot": null,
-  "last_seen": "2026-12-29T10:58:29+00:00",
+  "last_seen": "2026-12-29T18:28:25+00:00",
   "latest": {
-   "link": "https://www.bairdmaritime.com/inland-waters/inland-passenger/viktor-astafyev-yenisei-ship-delivery",
-   "published": "2026-12-29T10:32:03+00:00",
-   "title": "Russian shipbuilder delivers 245-passenger river ferry to GTLK"
+   "link": "https://www.bairdmaritime.com/tugs/offshore-tugs-and-operations/hgc-arc4-tugs-steel-cutting",
+   "published": "2026-12-29T18:14:05+00:00",
+   "title": "Chinese shipbuilder cuts steel for two Russian Arctic ice-class tugs"
   },
   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQT2NaMlZyTzcxa1FOdE5lU3pLR3VlRDBDN0Z4OTZkUDF6dmo1T1hSTXpyNWVVS2x4djQxYTQ3aDNZY19CeGhpRTJRWDNHQ3NZVUxRZnBKb3pZTVJnMVV6dUxYSmNCZXdvS0dDcFN1b1h2Y0JFdDZjM2U2ZDJWVFJmMWk3clFiVlZKeDkyVTVhU0YxY09lM1lPRg?oc=5",
   "names": [
@@ -11446,17 +11370,22 @@
   "one_line": "The USS Arkansas has been officially delivered to the U.S. Navy to join the submarine fleet.",
   "recent": [
    {
-    "published": "2026-12-29T02:32:00+00:00",
-    "source": "The Maritime Executive",
-    "trade": true
-   },
-   {
     "published": "2026-12-29T06:56:10+00:00",
     "source": "Baird Maritime",
     "trade": true
    },
    {
     "published": "2026-12-29T10:32:03+00:00",
+    "source": "Baird Maritime",
+    "trade": true
+   },
+   {
+    "published": "2026-12-29T17:57:47+00:00",
+    "source": "Baird Maritime",
+    "trade": true
+   },
+   {
+    "published": "2026-12-29T18:14:05+00:00",
     "source": "Baird Maritime",
     "trade": true
    }
@@ -11488,19 +11417,19 @@
   "eff": 19,
   "first_seen": "2026-12-24T18:13:57+00:00",
   "headlines": [
-   "Karachi port berths its largest-draft vessel in ‘milestone’ for Pakistan maritime sector",
    "Deepest-draft vessel in Karachi Port's history berths at South Asia Pakistan Terminal",
    "Russia Struggles To Restore Heating And Water In Key Arctic Port",
    "How Many Trucks One Great Lakes Freighter Replaces",
    "What Happens When A Barge Sinks On The Mississippi",
-   "Lessons learned: Breaking strength alone does not ensure towing safety"
+   "Lessons learned: Breaking strength alone does not ensure towing safety",
+   "New Singapore-built FPSO arrives at Petrobras’ Buzios field off Brazil"
   ],
   "hot": null,
-  "last_seen": "2026-12-29T17:19:56+00:00",
+  "last_seen": "2026-12-29T18:28:25+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxON3ZuMUQ5QmJZQXNtLVVDWFA0RHpmaE9Id0ZkbkIzVFNzRmFHNUFuTS1SdVdneTlnSS1wRjhTb25ObDNCWnE2aXF0eW9ja3JSVGo4blgzUmFYQUFUOVk4Q3FtZDNlMS03M3hVNGdIR3R0TGpBSHd2UEVQLTdLWTJtYU9VVnZyaExwU1h0NzdIVW5JeXc2MHhVXw?oc=5",
-   "published": "2026-12-29T16:04:23+00:00",
-   "title": "Lessons learned: Breaking strength alone does not ensure towing safety"
+   "link": "https://www.bairdmaritime.com/offshore/vessels-rigs/fposfpsos/p82-fpso-arrives-buzios",
+   "published": "2026-12-29T18:00:00+00:00",
+   "title": "New Singapore-built FPSO arrives at Petrobras’ Buzios field off Brazil"
   },
   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeV9PU0VQZ2RfUGJyUHIxdGtzZXhsZ2pCcGpIWVctb0RwVTRrclZwNWNzOEc1R1pBMDNjTGN4TTUxX2VFT2N6Zm1ablAzYjFFTl9wWGVINjl1T2ZZaU5vV0tJVWVfbjc5Z0lKaE9nSEg4U0RQZEJFQmZOUnVYSm9aaTRfVndBN1RFSWJvQ2pNS04zMm8?oc=5",
   "names": [
@@ -11517,6 +11446,11 @@
     "published": "2026-12-29T16:04:23+00:00",
     "source": "safety4sea",
     "trade": false
+   },
+   {
+    "published": "2026-12-29T18:00:00+00:00",
+    "source": "Baird Maritime",
+    "trade": true
    }
   ],
   "score": 40,
@@ -11529,7 +11463,8 @@
    "Arab News PK",
    "Dawn",
    "gCaptain",
-   "safety4sea"
+   "safety4sea",
+   "Baird Maritime"
   ],
   "title": "What Happens When A Barge Sinks On The Mississippi",
   "topic": "Shipping container transit",
@@ -13443,23 +13378,24 @@
   "first_seen": "2026-12-28T03:23:36+00:00",
   "headlines": [
    "Russian university tests flight-capable underwater drone",
-   "The amazing deep-sea diving submersible Alvin"
+   "The amazing deep-sea diving submersible Alvin",
+   "India completes deep-dive trials of autonomous underwater vehicle in Arabian Sea"
   ],
   "hot": null,
-  "last_seen": "2026-12-28T15:07:41+00:00",
+  "last_seen": "2026-12-29T18:28:25+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPeU1yXzdJUnl1VTVnWVJJZUZSdVQ5bElNdG5GZTRGOFRhamFQQmpzbFN1T3ZGRXFsNFBma0wzN3ZtT0tWLUJGbTJhc3JvZXU1WkdTTExSazk3UEV6UG1oOGtZVm5lNHY3ZERPb1Y3VU0wQXdjYlNnRUdFV0JlWVpfUjUzb2p4NjRodkg2c1lB?oc=5",
-   "published": "2026-12-28T14:43:13+00:00",
-   "title": "The amazing deep-sea diving submersible Alvin"
+   "link": "https://www.bairdmaritime.com/unmanned/unmanned-survey/india-autonomous-underwater-vehicle-trials",
+   "published": "2026-12-29T17:50:45+00:00",
+   "title": "India completes deep-dive trials of autonomous underwater vehicle in Arabian Sea"
   },
   "link": "https://www.bairdmaritime.com/unmanned/unmanned-survey/russian-maritime-university-tests-amphibious-drone",
   "names": [],
   "one_line": "A Russian university is testing an amphibious underwater drone designed for hull inspections.",
   "recent": [
    {
-    "published": "2026-12-28T14:43:13+00:00",
-    "source": "Canadian Geographic",
-    "trade": false
+    "published": "2026-12-29T17:50:45+00:00",
+    "source": "Baird Maritime",
+    "trade": true
    }
   ],
   "score": 40,
@@ -13555,14 +13491,15 @@
    "$850,000,000 Australian Submarine 'Sank' $5,500,000,000 US Navy Nimitz-Class Nuclear Aircraft Carrier By Evading US, Japanese, Canadian, Chilean, Korean, and British Forces — 6 Navies — and Photographed the Supercarrier",
    "13th MEU | Hoist Training Aboard USS Makin Island [Image 17 of 17]",
    "U.S. Navy Accepts Delivery of Virginia-Class Attack Submarine USS Arkansas (SSN 800)",
-   "3 Years Late: New Powerful American Virginia-Class Nuclear Attack Submarine Joins U.S. Navy. USS Arkansas Has Been 'Delivered'"
+   "3 Years Late: New Powerful American Virginia-Class Nuclear Attack Submarine Joins U.S. Navy. USS Arkansas Has Been 'Delivered'",
+   "Republic of Korea Navy retires last two original Ulsan-class frigates and a minehunter"
   ],
   "hot": null,
-  "last_seen": "2026-12-29T08:31:33+00:00",
+  "last_seen": "2026-12-29T18:28:25+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOdHN5LXhKRDB6VExWaVczN29fTzJWQTNfeVo2cEVMQjFWUmFEVy1RRGJNZ20zVG5Gd2phWWVkZW9tRzdyTFdvbjlHQkxWT3Q2cEhRZk5yTDBpMmM2c3U3R1hydTdweDRLU2ZlTzNJTlAxd3VQWHJNOG9JRjFuaGpRRF9SLXJNOU9XZGd3MkN1VXpVVFZqRDZRbTFLMHJ2MXVrOE4tcmNZZUpWcTlxMmcwZzduVlR1bloyQjA4VFBmanRuVHhLTm90V21Tc0tzY294ZjljZzd4UHluVGZZT3NEa1dQVFNiSFJKbVpocmpwZw?oc=5",
-   "published": "2026-12-28T18:00:29+00:00",
-   "title": "3 Years Late: New Powerful American Virginia-Class Nuclear Attack Submarine Joins U.S. Navy. USS Arkansas Has Been 'Delivered'"
+   "link": "https://www.bairdmaritime.com/security/naval/naval-ships/ulsan-class-frigates-retired-jinhae",
+   "published": "2026-12-29T17:54:07+00:00",
+   "title": "Republic of Korea Navy retires last two original Ulsan-class frigates and a minehunter"
   },
   "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNTE5LSDFzOEFDWnlRcEU0WWpjdGpZOEtyUjBhZG1ua3VHZnJKUVdlUno1SlBPc080OWlRa250anhQMTdMeUNVRXlydkxGQUU3Um5SRHhTZkVoaThuZUZCMDE0eDBVZW16NVdsVXdwLVQ2djdyTHRXNEtqZ3N4Y2NxQ054Sy1OMDdxYTkyMEVLTVl5dGd2VThJZzVqUHBDdWRZRDU5bHAxbmp2TlNNc0dERlpLZkoyRzRCS1RwemZDQzNPNzNXVFBGMWcwdHV6emZsM1BhYjBUY2Y0cTlMZEdyaUVQS0dMOG05OTVrVF9kczhkSkpXQjVybGpYbWRqY1FxN0puSWZCeDlySFV6T1NSTXhVZkVBVG5SNUlyd3pPd3JaMDdBNTdaNmhTOHo?oc=5",
   "names": [
@@ -13570,12 +13507,19 @@
    "USS Arkansas"
   ],
   "one_line": "An Australian submarine successfully evaded a multi-national naval task force during a training exercise.",
-  "recent": [],
+  "recent": [
+   {
+    "published": "2026-12-29T17:54:07+00:00",
+    "source": "Baird Maritime",
+    "trade": true
+   }
+  ],
   "score": 45,
   "sources": [
    "DVIDS",
    "19FortyFive",
-   "Overt Defense -"
+   "Overt Defense -",
+   "Baird Maritime"
   ],
   "title": "$850,000,000 Australian Submarine 'Sank' $5,500,000,000 US Navy Nimitz-Class Nuclear Aircraft Carrier By Evading US, Japanese, Canadian, Chilean, Korean, and British Forces — 6 Navies — and Photographed the Supercarrier",
   "topic": "US Navy operations",
@@ -14136,7 +14080,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-28T23:06:06+00:00",
+  "brk_at": "2026-12-29T18:28:25+00:00",
   "brk_score": 85,
   "eff": 85,
   "first_seen": "2026-12-26T23:14:58+00:00",
@@ -14145,22 +14089,23 @@
    "UPDATE: Police Release Further Details on Fatal Water Taxi Collision",
    "Boxing Day collision off St Kitts leaves one dead and 21 rescued",
    "Guyanese woman dies, 21 rescued after water taxi capsizes between St. Kitts and Nevis",
-   "One Dead After Water Taxi Collides With Superyacht Tender off St. Kitts"
+   "One Dead After Water Taxi Collides With Superyacht Tender off St. Kitts",
+   "Guyanese woman dies after water taxi collision off St. Kitts"
   ],
   "hot": "water-taxi-capsizing-st-kitts",
-  "last_seen": "2026-12-28T23:06:06+00:00",
+  "last_seen": "2026-12-29T18:28:25+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSzhtVHFqQW9MeFU0Qk5UTG0tVkVDaHZ1MUlObFQ3RzhoOWRyaklEMnJWN09hRktQQ2huUjl5azRyeVNKVHpnRzUyUVhJYWFEckl1N01uSURISFJpazM2am1ZU0FMcWNrOVNnMUN1N01maWpBZUFKR3pNWEphanlHeHJLZmFsMkZDRjl0ZlFhRUt1QkF5NFBDLWJwdU44Zk9kX0l2UXpWaG0?oc=5",
-   "published": "2026-12-28T17:29:00+00:00",
-   "title": "One Dead After Water Taxi Collides With Superyacht Tender off St. Kitts"
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbm1yUFM2X3E0MEdDVWEtWGlDS01kS21DYzA4MGhwYzlZZGtqN1B0N1ZObjNoOGhNU0lXWFl3bHdJOWpCRlpBeFhjYzRoaW5qZkFabnI3bEV2V1I5QTdyRldBenVCWG1Fd3ZiNnM3OFZpV1o2NEdDUjRaLWdpZzdTcUcwQlZEdGF0UmswVl9FTTdFVnc?oc=5",
+   "published": "2026-12-29T12:50:06+00:00",
+   "title": "Guyanese woman dies after water taxi collision off St. Kitts"
   },
   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPS3NFX0ZyTmFtWnhqcTJYdXFoNm1Bbl9VV2hfaTBPYmgySWc4b1N5anZZclRpUzY3ZU9fck8zU2RoWnRkbXVRWFJLMzg0OEh0RDdCOW9QQVRtckRPeG1EWmktUjZtdHZUZFN2ek9kaHFDZEF2OHdCckF0T0w1OTBtdkRnRFhLNEdjV25zaDRLS0pGeE0taGs0M2lYczBoVUY3a3N0T19XZkM3aG5OTU9FQ0FNOFU?oc=5",
   "names": [],
   "one_line": "A water taxi collision off St. Kitts resulted in one fatality and 21 rescues.",
   "recent": [
    {
-    "published": "2026-12-28T17:29:00+00:00",
-    "source": "The Triton",
+    "published": "2026-12-29T12:50:06+00:00",
+    "source": "WINN FM",
     "trade": false
    }
   ],
@@ -14170,7 +14115,8 @@
    "The St Kitts Nevis Observer",
    "Antigua News",
    "WIC News",
-   "The Triton"
+   "The Triton",
+   "WINN FM"
   ],
   "title": "Boxing Day collision off St Kitts leaves one dead and 21 rescued",
   "topic": "Water taxi capsizing",

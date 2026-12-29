@@ -1,5 +1,5 @@
 {
- "ai_calls": 226,
+ "ai_calls": 227,
  "alerts": [],
  "blocked": [
   {
@@ -561,6 +561,11 @@
    "conf": 100,
    "reason": "US military strikes on a foreign capital",
    "title": "UN Security Council to hear Cuba, Russia and China after US strikes on Havana"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Fresh Hormuz tanker attacks fail to lift oil prices"
   }
  ],
  "items": [
@@ -2550,6 +2555,97 @@
    "score": 25,
    "story": "history-trivia-list",
    "title": "A cargo ship lost 34,300 hockey gloves in the Pacific in 1994, and 13 months later, a beachcomber found 5",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "none",
+   "title": "Toronto police identify victim of city’s latest homicide",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "lng-production-restart",
+   "title": "Indonesia finds no fundamental safety obstacles in preliminary review of Russian floating nuclear power unit",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "shipping-logistics-explainer",
+   "title": "New Singapore-built FPSO arrives at Petrobras’ Buzios field off Brazil",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "ship-launches-2026",
+   "title": "First of four new LNG dual-fuel ferries for GNV launched in China",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "us-navy-operations",
+   "title": "Republic of Korea Navy retires last two original Ulsan-class frigates and a minehunter",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "underwater-drone-tech",
+   "title": "India completes deep-dive trials of autonomous underwater vehicle in Arabian Sea",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "local-traffic-stop",
+   "title": "Man arrested after police find firearms during traffic stop, seize 12 more from residence",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "history-trivia-list",
+   "title": "U.S. Army, Italian Communities Honor Fallen WWII B-24 Crew at Lago di Fimon",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "water-taxi-capsizing-st-kitts",
+   "title": "Guyanese woman dies after water taxi collision off St. Kitts",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "hit-and-run-collision",
+   "title": "Vancouver senior succumbs to injuries weeks after hit-and-run",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "murray-river-boat-capsizing",
+   "title": "Jarman Impey: outpouring of grief is testament to him as a human and an athlete | Jonathan Horn",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "murray-river-boat-capsizing",
+   "title": "By the Murray River’s banks, campers heard a bang – and Jarman Impey’s boat disappeared",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "ship-launches-2026",
+   "title": "Chinese shipbuilder cuts steel for two Russian Arctic ice-class tugs",
    "us": false
   }
  ],
