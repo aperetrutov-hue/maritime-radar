@@ -1,5 +1,5 @@
 {
- "ai_calls": 175,
+ "ai_calls": 179,
  "alerts": [],
  "blocked": [
   {
@@ -2158,6 +2158,13 @@
    "score": 40,
    "story": "shipping-logistics-explainer",
    "title": "What Happens When A Barge Sinks On The Mississippi",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "ki-ferry-strike",
+   "title": "Sea conditions postpone morning ferry service to Block Island",
    "us": true
   }
  ],
