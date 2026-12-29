@@ -3347,25 +3347,25 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-28T15:07:41+00:00",
+  "brk_at": "2026-12-29T01:22:45+00:00",
   "brk_score": 65,
   "checked_old": null,
   "eff": 65,
   "first_seen": "2026-12-22T07:46:35+00:00",
   "headlines": [
-   "Coast Guard seeks owner of power boat found adrift in Solano County",
    "Mysterious boat found adrift in Bay Area waters prompts Coast Guard search",
    "Missing man Robert Cook found dead near River Rhymney in Machen",
    "Daytona Beach police needs your help to look for a missing 73-year-old woman",
    "Mare Island Vallejo Boat Found Empty, Coast Guard Searches",
-   "Coast Guard suspends missing boat owner search near Vallejo"
+   "Coast Guard suspends missing boat owner search near Vallejo",
+   "Massive sneaker wave drags California fisherman out to sea as desperate search underway"
   ],
   "hot": null,
-  "last_seen": "2026-12-28T19:50:55+00:00",
+  "last_seen": "2026-12-29T01:22:45+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOUFkb0NMMXZLNFpod0dPVEEtM0VDeEpuVkt2RFo4NFFVZWdzTjBNN2lWaU1kYVE1SFJ4QUtsZU1zWlVTYXpJMXpBa19wQV95RU5WenZmSTAtLXl6Q3Q5VFlMM295R3Rva3NVa2pQY3RiV2xzXzlIUmpFR3BQamNTNnRGZXBvTU1wdVdQMTRIS0w1WFlDS2F5ZC1JRlM0T055NXMtalF4ZXljSUxz?oc=5",
-   "published": "2026-12-28T14:36:57+00:00",
-   "title": "Mare Island Vallejo Boat Found Empty, Coast Guard Searches"
+   "link": "https://nypost.com/2026/12/28/us-news/california-man-missing-after-being-swept-up-by-big-sur-sneaker-wave/",
+   "published": "2026-12-29T01:12:49+00:00",
+   "title": "Massive sneaker wave drags California fisherman out to sea as desperate search underway"
   },
   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZkFPM2l3UVBzd1dnMFM2ZDlZSG5EYWNBTDVGdm1BV2wzUlFaWTFjWVFYZ0oycnEzRXV3cjhrWUFjZmRhZTdwNDZfSWcyOFpka0VaWlViaVBYeGpYS1RCOW1rMFpOb3pURktBQzNJX2ExSU1UTjFaRVlXWWZWblBMT2h2Ml84cjFWRGtsYnA1Vkd6QkVSNFVkOVV4clA0dE9XRmtfcHFQSG1OZw?oc=5",
   "names": [
@@ -3377,6 +3377,11 @@
     "published": "2026-12-28T14:36:57+00:00",
     "source": "Hoodline",
     "trade": false
+   },
+   {
+    "published": "2026-12-29T01:12:49+00:00",
+    "source": "NY Post tag coast-guard",
+    "trade": true
    }
   ],
   "score": 65,
@@ -3397,7 +3402,8 @@
    "KTVU",
    "SFGATE",
    "San Francisco Chronicle",
-   "UKNIP"
+   "UKNIP",
+   "NY Post tag coast-guard"
   ],
   "title": "U.S. Coast Guard locates man reported missing on boat in Dulac",
   "topic": "Coast Guard search operation",
@@ -6934,36 +6940,41 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-28T20:49:37+00:00",
-  "brk_score": 55,
+  "brk_at": "2026-12-29T01:22:45+00:00",
+  "brk_score": 60,
   "eff": 43,
   "first_seen": "2026-12-24T23:07:01+00:00",
   "headlines": [
-   "Tragedy at sea: Inside Indonesia’s deadly ‘Bermuda Triangle’",
    "Man killed in Burela boat capsize was 27-year-old from Santander",
    "Second notice na! Cokaliong Shipping faces possible fines, vessel certificate suspension over safety lapses",
    "Ferry services on Aricha-Kazirhat route halted due to low navigability",
    "Koh Chang ferry queue stretches 1.5 kilometres ahead of New Year",
-   "Indonesian Freighter Sinks Off Bali, Eight Rescued"
+   "Indonesian Freighter Sinks Off Bali, Eight Rescued",
+   "Eight dead after cargo ship collides with boat near China’s Hainan"
   ],
   "hot": null,
-  "last_seen": "2026-12-28T20:49:37+00:00",
+  "last_seen": "2026-12-29T01:22:45+00:00",
   "latest": {
    "link": "https://maritime-executive.com/article/indonesian-freighter-sinks-off-bali-eight-rescued",
    "published": "2026-12-28T20:30:00+00:00",
    "title": "Indonesian Freighter Sinks Off Bali, Eight Rescued"
   },
-  "link": "https://maritime-executive.com/article/indonesian-freighter-sinks-off-bali-eight-rescued",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1zdHhwam9hVGpIYmNCWHpDak5fTzJoYlBzaXctRjhESmpfMHZUOWt0aFZzMDcwZ093azNiUm5mWm9Bc3Y5Sk4wNmlya3VKaDRxeV9STTBIam9sR2Z5RHNBdUc4S3JVYWdRZVYtdGNxR2V4SFBuM3c?oc=5",
   "names": [],
-  "one_line": "An aging freighter sank off the coast of Bali in rough weather, resulting in the rescue of all eight crew members.",
+  "one_line": "Eight people are dead following a collision between a cargo ship and a smaller boat near Hainan, China.",
   "recent": [
    {
     "published": "2026-12-28T20:30:00+00:00",
     "source": "The Maritime Executive",
     "trade": true
+   },
+   {
+    "published": "2026-12-28T19:41:48+00:00",
+    "source": "New Age BD",
+    "trade": false
    }
   ],
-  "score": 55,
+  "score": 60,
   "sources": [
    "DD News",
    "RUSSPAIN.com",
@@ -6972,7 +6983,7 @@
    "Thaiger",
    "The Maritime Executive"
   ],
-  "title": "Indonesian Freighter Sinks Off Bali, Eight Rescued",
+  "title": "Eight dead after cargo ship collides with boat near China’s Hainan",
   "topic": "Indonesia maritime accidents",
   "us": false
  },

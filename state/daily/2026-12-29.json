@@ -1,5 +1,5 @@
 {
- "ai_calls": 32,
+ "ai_calls": 37,
  "alerts": [],
  "blocked": [
   {
@@ -121,6 +121,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Tanker crew member injured as Hormuz attacks continue, Iran downplays sanctions"
+  },
+  {
+   "conf": 80,
+   "reason": "Story involves hypothetical US military strikes on Cuba.",
+   "title": "Panic breaks out aboard tourist-packed Celebrity cruise ships sailing near Cuba after US strike"
   }
  ],
  "items": [
@@ -262,6 +267,20 @@
    "score": 45,
    "story": "china-bulker-liquefaction-warning",
    "title": "After a Sudden Sinking, China Warns of Risk of Bulk Cargo Liquefaction",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "coast-guard-missing-person-search",
+   "title": "Massive sneaker wave drags California fisherman out to sea as desperate search underway",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 60,
+   "story": "indonesia-maritime-accidents",
+   "title": "Eight dead after cargo ship collides with boat near China’s Hainan",
    "us": false
   }
  ],
