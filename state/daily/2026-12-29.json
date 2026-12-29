@@ -1,5 +1,5 @@
 {
- "ai_calls": 214,
+ "ai_calls": 215,
  "alerts": [],
  "blocked": [
   {
@@ -541,6 +541,16 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Qatar’s LNG Fleet Comes Under Mounting Attack as Hormuz Shipping Crisis Deepens"
+  },
+  {
+   "conf": 100,
+   "reason": "US military strikes on foreign territory.",
+   "title": "Windsor-Essex residents denounce U.S. strikes in Cuba"
+  },
+  {
+   "conf": 90,
+   "reason": "Military technology development.",
+   "title": "Cuba was already testing an underwater drone in 2009 and awarded the research for its contribution to defense"
   }
  ],
  "items": [
@@ -2398,6 +2408,55 @@
    "story": "shipyard-fire",
    "title": "Fire breaks out aboard Oceania Sonata at Fincantieri shipyard in Italy",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "shipping-logistics-explainer",
+   "title": "Lessons learned: Breaking strength alone does not ensure towing safety",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 40,
+   "story": "coastal-storm-hampton-roads",
+   "title": "Hamilton County opens evacuation shelter amid river flooding",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "highway-accident",
+   "title": "2 hit, seriously injured after truck breaks down on Anthony Henday Drive",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "local-fire-accident",
+   "title": "Sault man accused of setting fire to restroom garbage can",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "none",
+   "title": "Victoria police close part of Pandora Avenue after overnight ‘incident’",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "highway-accident",
+   "title": "Driver seriously injured in Barnsdale Road crash",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "cruise-passenger-behavior",
+   "title": "Lawyer, 78, jailed for 9 months after HOA dispute missed hearing while he was on cruise — and now owes $150K",
+   "us": true
   }
  ],
  "learned": [
