@@ -1,5 +1,5 @@
 {
- "ai_calls": 85,
+ "ai_calls": 91,
  "alerts": [],
  "blocked": [
   {
@@ -672,6 +672,41 @@
    "story": "ship-launches-2026",
    "title": "COSCO Shipping Bulk names 82,000DWT newbuild",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "highway-accident",
+   "title": "Disastrous conditions lead to multiple strandings, spinouts, crashes on Northern California roads",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "cruise-news-roundup-dec-2026",
+   "title": "Port welcomes Mitsui Ocean Fuji for New Year’s cruise",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "none",
+   "title": "Norwich weather driving people inside and boosting business for indoor golf",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "cruise-news-roundup-dec-2026",
+   "title": "cruise ship",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "none",
+   "title": "Loose deer reported near softball complex, Rome GA",
+   "us": true
   }
  ],
  "morning_sent": true,
