@@ -1,4 +1,4 @@
-# News board — Tue 29 Dec 09:52 Vilnius
+# News board — Tue 29 Dec 10:21 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -8,7 +8,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 2 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMipgFBVV95cUxQRmJkUzVzRGlxNElJVzYxZVdBQ1BGWHdtT3RLSThjT0NlU1IxdlJtZGI3dFZHQk8xUW96Nm8wVDNDaXFDakRkc2JDcnhFaFd3ZF83ZW52bHBmWFBlUE1sU3JBd2RkUXdiVzZLdWxWdG5BU081YWpET3FlS056WkExUGZnUTJfc3BveTczSVNsU0h2bmJvemlvMlMtMlYwQm9GdHlZLTF3?oc=5)
 - **50** 🇺🇸 📹 **Susquehanna River rescue** — Three hunters were rescued from a Susquehanna River island after becoming stranded.
   - Angle: 3 hunters rescued from island in Susquehanna River · Show: rescue footage
-  - 5 outlets · first report 40 h ago · [news](https://news.google.com/rss/articles/CBMiiwJBVV95cUxNRWlDa0YzaXNuTWluYnMyYXZPM3F2R2VQWDZFbjJsaWxkMEFtUDBQUTJqUTEybjNHVjBJeEZfVHF6ZmhQS3ZGWHhwVGJwcnUzWUZjSldtLXlTNTV3eG9Md2tmOXhIYkgtY2JaTTJtZlhLWWRWeXNsdHN1N0pFNGlWWWpPdjNITklMNXd4UHc2TDIzbXFZUk8ycDR4ZW9IRmdCT2pXNjctR3p6ZWJ6Rk9GcHdGLUhRZktnUGxFcGI3bXYxUERCRXM5SjIxRVlLVV9HeGZSTFVJZjJzUVpncUpobUI0YWJORlBVUm9zdTRCZTlLbG1weW5nbmJRUjR4aTNHa3hjZGx2eVh6eE0?oc=5)
+  - 5 outlets · first report 41 h ago · [news](https://news.google.com/rss/articles/CBMiiwJBVV95cUxNRWlDa0YzaXNuTWluYnMyYXZPM3F2R2VQWDZFbjJsaWxkMEFtUDBQUTJqUTEybjNHVjBJeEZfVHF6ZmhQS3ZGWHhwVGJwcnUzWUZjSldtLXlTNTV3eG9Md2tmOXhIYkgtY2JaTTJtZlhLWWRWeXNsdHN1N0pFNGlWWWpPdjNITklMNXd4UHc2TDIzbXFZUk8ycDR4ZW9IRmdCT2pXNjctR3p6ZWJ6Rk9GcHdGLUhRZktnUGxFcGI3bXYxUERCRXM5SjIxRVlLVV9HeGZSTFVJZjJzUVpncUpobUI0YWJORlBVUm9zdTRCZTlLbG1weW5nbmJRUjR4aTNHa3hjZGx2eVh6eE0?oc=5)
 - **45** 🎥 **Italian mountain rescue** — Four climbers were airlifted to safety by Italian rescue crews from snowy mountains.
   - Angle: Dramatic helicopter rescue of four climbers stranded in Italian mountains · Show: helicopter rescue video
   - 2 outlets · first report 17 h ago · [news](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbGJCc1RIbVN6MlMtMDhmY3JCbEFvTHZ3a1pseTVYT0FSbW9DSmRMZy1XY1MxNGNDT3AzQm01ODVqZ3BodlV1SjdvTUc1Z25lVE10aU5mMjFmc1p6UVdrcVJKMTVTWkE5a0pQQkZPT3NCTXBtNkNwcmZHQW82UHNqc01GcjJLZWxwUi1RUU9pamt5TTZ5eWk0cElURDFQbGlsLXV2YjlDLUJqNHM5Vk5pR3F3YnhPSkN6TlFB?oc=5)
