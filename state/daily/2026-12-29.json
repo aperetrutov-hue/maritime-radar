@@ -1,5 +1,5 @@
 {
- "ai_calls": 157,
+ "ai_calls": 158,
  "alerts": [],
  "blocked": [
   {
@@ -1919,6 +1919,13 @@
    "story": "none",
    "title": "Possible 14th-century Nasrid palace unearthed near Spain’s Alhambra",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "schooner-maine-rescue",
+   "title": "3 people, 2 dogs rescued off Rockland after historic sailboat runs aground in storm",
+   "us": true
   }
  ],
  "learned": [

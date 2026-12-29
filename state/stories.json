@@ -11375,24 +11375,24 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-29T13:25:35+00:00",
+  "brk_at": "2026-12-29T13:35:21+00:00",
   "brk_score": 85,
   "eff": 84,
   "first_seen": "2026-12-22T12:00:31+00:00",
   "headlines": [
-   "A 26-year-old from Maine paid $1 for a 137-foot schooner left taking on water in a Canadian harbor. Her captain and four of her crew got off before the overnight crossing, so three people brought her home, and the pumps quit off the coast of Maine",
    "A 26-year-old bought a 101-year-old schooner for $1 and set out to bring it home to Maine; when it lost p",
    "Historic but leaky schooner shelters from storm in Rockland",
    "Historic but leaky schooner survives storm in Rockland",
    "Controversy follows leaky Maine schooner’s do-or-die journey as another storm approaches",
-   "Coast Guard rescues 3 people, 2 dogs from grounded schooner in Rockland Harbor"
+   "Coast Guard rescues 3 people, 2 dogs from grounded schooner in Rockland Harbor",
+   "3 people, 2 dogs rescued off Rockland after historic sailboat runs aground in storm"
   ],
   "hot": "schooner-maine-rescue",
-  "last_seen": "2026-12-29T13:25:35+00:00",
+  "last_seen": "2026-12-29T13:35:21+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNWNIamU5OWJnY2g5UGYwYzFfRWFJS3JPQkZvRm1CVEZVb0Z2QWRCLUducEQwRGxLS3JuMV81ZC00cjJaVU1oM01RdEVwWHd3NUxzY3VOcU1tM0wwX3o2RUJGVV9zOEhGbW10QWFKZUJfMTQ5VHhtT1liemZya0hoQVNNUFZ5RU9yaGg0R0NNY3pwTkFEOEU3NkhHMmxRemJ1TFI4?oc=5",
-   "published": "2026-12-29T11:24:00+00:00",
-   "title": "Coast Guard rescues 3 people, 2 dogs from grounded schooner in Rockland Harbor"
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOX3JFcmhYblpWMXR6eFE3TjBSb21FWFJqNEMxWjg2bWVwRU5PRm11ajBkM1FieGJEWVJSa1Z2d01vU3A4LXFPcUJtTk1QZnNKTW9zQmxTSFdMNUxiWlFIamtiaU9uZUNlTHhpU3Q1VjRUQXZHMlNjV3lqcFl2aUJFZFZMcDJwcTdmUFVzT193Rk5sRGRVQkRGYjR2N3l0TG50QWhqRVN6a0JtVVl2ZW1Ya2JWMFJIWFA3c0hJVkpWdw?oc=5",
+   "published": "2026-12-29T13:26:18+00:00",
+   "title": "3 people, 2 dogs rescued off Rockland after historic sailboat runs aground in storm"
   },
   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBWcWdNS0tFU1dVcWhVczRmY0xzdUgzcXljYm44N3Nsa2I5eS13VmF1d19RNXgwRXhLR241ZlB6R29KMER4LTFkdjJRQ1Qwc3MzakNmMXVVZEZKSzdMZEJxc0kweHZWcWhLSGJxYl92QzdrRXc5V2xGUE1vQXk?oc=5",
   "names": [],
@@ -11407,6 +11407,11 @@
     "published": "2026-12-29T11:24:00+00:00",
     "source": "WABI",
     "trade": false
+   },
+   {
+    "published": "2026-12-29T13:26:18+00:00",
+    "source": "The Portland Press Herald",
+    "trade": false
    }
   ],
   "score": 85,
@@ -11415,7 +11420,8 @@
    "The Times of India",
    "NewsBreak: Local News & Alerts",
    "Bangor Daily News",
-   "WABI"
+   "WABI",
+   "The Portland Press Herald"
   ],
   "title": "A 26-year-old from Maine paid $1 for a 137-foot schooner left taking on water in a Canadian harbor. Her captain and four of her crew got off before the overnight crossing, so three people brought her home, and the pumps quit off the coast of Maine",
   "topic": "Schooner rescue off Maine",
