@@ -1,4 +1,4 @@
-# News board — Tue 29 Dec 02:24 Vilnius
+# News board — Tue 29 Dec 02:53 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -21,6 +21,9 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **43** **Maybank Singapore cyberattack** — Hackers stole S$227,000 from 138 Maybank Singapore accounts in a recent cyberattack.
   - Angle: Maybank Singapore hit by cyberattack, S$227k stolen · Show: bank logo · Next: repayment confirmation
   - 7 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNQ0s0Y0NQYnJ6d1doN3FVRG9mWDE3dFZTNWUtQm0waVhwek1Qb2lpVzVoQjJ2MlhHcUd3Y2xXV3VlTV9mT0k0VmFhZEliOFVUSXJjTUhvU3NycnhRUU5DaHdUaHJaWFFqemNRcTBBRmIzb1k0MHoyWThldjFld2NGUnlLYlRWM3IyZElZOUljaV9zNnlrNzhxem8wU05ubGdwUHhlb1hLcWJ4c1ZEOFlaNW5ZS1pUSDBLbzlMN052cEY2QTJNY3Q5ZHBYYVZlY1JBTUHSAdcBQVVfeXFMTTVZZ1gtQjNtd3pUd1VzVmcwSDItNEx2NEtXZDgzUlN1Q2g1MDVycnRWa3RkQVdIMUhKYTd1UlBUbzNxNTVXd2lpMEctRUFCY1NING1xN3ZRakJmdk1tdXlTanhjTXAzdnIwUkY1cVJmb21rQmhJNHh2WkZESFV0eUo4TjBwbG1IdHZaVlNlYzl2LXJTWlBTZFBsYWc5WjVyU0JYdjl5QmtvWDUxSHh5OUpFd29XNEw0bzBOWHRIU05HU29HdkF5TjhnT0ZpY29FbU1mM0hnN3c?oc=5)
+- **43** **Global cyberattacks and data breaches** — Multiple major companies including Vodafone and international banks have confirmed cyberattacks and data breaches affecting millions of customers.
+  - Angle: Massive data breaches hit Vodafone and major banks: Millions of customers at risk · Show: data breach graphics
+  - 20 outlets · first report 23 h ago · [news](https://news.google.com/rss/articles/CBMivAFBVV95cUxOSWczZWJkSlJIQXBwaTd1MEdNXzlfYkN6aGVKVUtWdmdFM2pIVW5FM2FfRFh2TUtvWmowWlo4YWhzSHhLaDlYSlBWY25CQUtKc2NVSXpza3VZVEdjMGFGZk82dWhZRGZJN3pudjNzSzFYSU9DLXRGN0g2bVExa1Y4SlZFYzJJTkV1cElxY1FzUGNWWWJESVhpN3Jsb1YybjdkRW53czJrZk90Vk1mVlEyb0ViV2ZmRVJrNEktRA?oc=5)
 - **41** **Vodafone data breach bank details** — Vodafone warned that a data breach exposed bank and purchase details of up to 25,000 UK customers.
   - Angle: Vodafone UK Data Breach Exposes Bank Details of Up to 25,000 Customers · Show: cybersecurity advisory · Next: Official investigation report
   - 30 outlets · first report 42 h ago · [news](https://news.google.com/rss/articles/CBMijAFBVV95cUxOSHg0UnVpZndIelJZd3plNlRfbGxUbzMxUFU0TWhuU3oxTXNJYW9ab3BRWVQwRXJieDlsM01VMG1PbFJfalExVzY3LTRXbkg2RW55VzZQOFY1Rkdta3J0Tmc3ZEp1S0E3QTU0eFlrbERJemJtam81RXRPR0dmbEZEY0FXcXdwY3Y1QlVpNQ?oc=5)

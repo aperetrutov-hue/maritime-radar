@@ -1,5 +1,5 @@
 {
- "ai_calls": 26,
+ "ai_calls": 31,
  "alerts": [],
  "blocked": [
   {
@@ -101,6 +101,16 @@
    "conf": 100,
    "reason": "Naval movements in a conflict zone",
    "title": "US Warship Spotted Near Cuba Amid Fears Of Military Action"
+  },
+  {
+   "conf": 90,
+   "reason": "Mentions conflict with Iran and seafarer safety concerns",
+   "title": "The Most Popular Articles of 2026 That Appeared on The Maritime Executive"
+  },
+  {
+   "conf": 100,
+   "reason": "Discusses naval warfare tactics in the Black Sea and Baltic",
+   "title": "Deception at Sea is Moving Above the Task Group"
   }
  ],
  "items": [
@@ -214,6 +224,27 @@
    "score": 50,
    "story": "uss-missouri-drydock-maintenance",
    "title": "USS New Jersey Hull Found Half as Thick in Areas After 33 Years Afloat",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "local-fire-accident",
+   "title": "Buna Family Seeks Help for 82-Year-Old After Tornado Destroys Home",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "local-traffic-stop",
+   "title": "Road Closures in the Doylestown Area During Monday’s Nor’easter",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "local-traffic-stop",
+   "title": "Princeton Avenue In Brick Reopened, Tree Cleared",
    "us": true
   }
  ],
