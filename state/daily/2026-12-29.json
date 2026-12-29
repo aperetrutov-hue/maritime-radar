@@ -1,5 +1,5 @@
 {
- "ai_calls": 179,
+ "ai_calls": 186,
  "alerts": [],
  "blocked": [
   {
@@ -491,6 +491,11 @@
    "conf": 95,
    "reason": "Ongoing attacks on commercial shipping in the Red Sea/Gulf of Aden region linked to regional conflict.",
    "title": "Fourth Nakilat LNG Carrier Hit This Month"
+  },
+  {
+   "conf": 90,
+   "reason": "The incident involves military strikes linked to US-Cuba geopolitical tensions.",
+   "title": "Trump’s Cuba strikes alarmed Celebrity Cruise ship passengers just off Havana coast"
   }
  ],
  "items": [
@@ -2165,6 +2170,20 @@
    "score": 10,
    "story": "ki-ferry-strike",
    "title": "Sea conditions postpone morning ferry service to Block Island",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "local-traffic-stop",
+   "title": "Driver arrested in fatal intersection crash that killed Cancun food delivery courier",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "new-zealand-wildfire",
+   "title": "Brush fire threatening homes and forcing evacuations on Hawaii's Big Island",
    "us": true
   }
  ],
