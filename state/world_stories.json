@@ -2088,6 +2088,32 @@
   "visual_what": "airline and FAA logos",
   "war": true
  },
+ "american-airlines-emergency": {
+  "angle": "American Airlines flight returns to Dallas after landing gear failure",
+  "event": true,
+  "first": "2026-12-28T14:40:59+00:00",
+  "first_seen": "2026-12-29T06:31:22+00:00",
+  "fresh": true,
+  "last_dev": "2026-12-28T14:40:59+00:00",
+  "last_seen": "2026-12-29T06:31:22+00:00",
+  "link": "https://airlive.net/emergency/2026/12/28/american-airlines-boeing-737-declares-emergency-and-returns-to-dallas-after-its-landing-gear-refuses-to-retract/",
+  "niche": "FLIGHT",
+  "one_line": "An American Airlines Boeing 737 declared an emergency and returned to Dallas after its landing gear failed to retract.",
+  "outlets": [
+   "43j-zeroshiki.bsky.social",
+   "AIRLIVE"
+  ],
+  "pot": 49,
+  "proven": false,
+  "sent": null,
+  "size": 5,
+  "title": "American Airlines Boeing 737 declares emergency and returns to Dallas after its landing gear refuses to retract",
+  "topic": "American Airlines emergency landing",
+  "us": 2,
+  "visual": 1,
+  "visual_what": "plane on runway",
+  "war": false
+ },
  "american-airlines-emergency-landing": {
   "angle": "American Airlines Boeing 737 Declares Emergency After Landing Gear Failure",
   "event": true,
@@ -2486,7 +2512,7 @@
    "뉴스1",
    "아시아경제"
   ],
-  "pot": 47,
+  "pot": 43,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -6336,7 +6362,7 @@
    "Periskopi",
    "www.mojkraj.hr"
   ],
-  "pot": 19,
+  "pot": 15,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -8144,7 +8170,7 @@
    "KarloBag.eu",
    "Motor1.com"
   ],
-  "pot": 57,
+  "pot": 53,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -8171,7 +8197,7 @@
    "Euro Weekly News",
    "KarloBag.eu"
   ],
-  "pot": 45,
+  "pot": 41,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -11276,7 +11302,7 @@
    "Periskopi",
    "www.mojkraj.hr"
   ],
-  "pot": 19,
+  "pot": 15,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -11308,7 +11334,7 @@
    "TradingView",
    "www.mojkraj.hr"
   ],
-  "pot": 34,
+  "pot": 30,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -11336,7 +11362,7 @@
    "Periskopi",
    "www.mojkraj.hr"
   ],
-  "pot": 19,
+  "pot": 15,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -11365,7 +11391,7 @@
    "TradingView",
    "www.mojkraj.hr"
   ],
-  "pot": 23,
+  "pot": 19,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -11631,7 +11657,7 @@
    "TradingView",
    "www.mojkraj.hr"
   ],
-  "pot": 23,
+  "pot": 19,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -11729,18 +11755,18 @@
   "war": false
  },
  "canton-plane-crash": {
-  "angle": "Small plane crash-lands in Canton neighborhood street",
+  "angle": "Small plane crash-lands in Canton neighborhood intersection",
   "event": true,
   "first": "2026-12-28T23:09:33+00:00",
   "first_seen": "2026-12-29T00:24:14+00:00",
   "fresh": true,
   "last_dev": "2026-12-28T23:09:33+00:00",
-  "last_seen": "2026-12-29T06:14:25+00:00",
-  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPT1RFSks4RS1mWEVYenFVdGNfMUdxcF9UYTAzSWplQkZZcDhsNjlGZ2w0OWdRSUwtU3RfbUZPY0EtVlRPZThrRzFicGdwOWsxbjdEOE9XU2c2VWpPUHdWSkJZcWNySDBsZ3lScWdjeVI5c3dua250LWxscVNKUHdnWll6czFpSGJPQTFLRmhlcVRyc2FQelE1UmRqNNIBoAFBVV95cUxQYXhYbHAtY2Nyb29xMHpWVmhRbWxiQjMwT0tabE9FRU9YcjVLWFRBSk85VUd6VDg0c1NwbUVVRXZxeEZZbXBBbFFDYUhrMnRwMnBSZnFWZ1M5dGQ2TmlSQVAzY25QQkRvOXVHVzBkUTg5MDBTVHY1Ykt5OWo2NzJYWWtOUEtsdHVpdHdDQ3FMZkJ0LWNiNnZxR1ZrNlhHR0pU?oc=5",
+  "last_seen": "2026-12-29T06:31:22+00:00",
+  "link": "https://www.fox2detroit.com/news/small-plane-crash-lands-canton-neighborhood-pilot-hospitalized",
   "next": "NTSB preliminary report",
   "next_date": "2027-01-28",
   "niche": "FLIGHT",
-  "one_line": "A small plane crash-landed in a Canton Township neighborhood street, with the pilot surviving.",
+  "one_line": "A small plane crash-landed at an intersection in Canton Township, leaving the pilot hospitalized.",
   "outlets": [
    "CBS News",
    "ClickOnDetroit | WDIV Local 4",
@@ -11763,10 +11789,10 @@
   "sent": null,
   "size": 6,
   "title": "Small plane crash lands in Canton neighborhood, pilot hospitalized",
-  "topic": "Canton small plane crash",
+  "topic": "Canton plane crash",
   "us": 2,
   "visual": 2,
-  "visual_what": "crash site aftermath",
+  "visual_what": "plane wreckage",
   "war": false
  },
  "canton-small-plane-crash": {
@@ -16749,7 +16775,7 @@
    "WGN Radio 720",
    "YourCentralValley.com"
   ],
-  "pot": 46,
+  "pot": 42,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -16782,7 +16808,7 @@
    "WGN Radio 720",
    "YourCentralValley.com"
   ],
-  "pot": 46,
+  "pot": 42,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -16895,7 +16921,7 @@
    "TradingView",
    "cwibc.co.id"
   ],
-  "pot": 47,
+  "pot": 43,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -16968,7 +16994,7 @@
    "cwibc.co.id",
    "gadget.qoo10.co.id"
   ],
-  "pot": 43,
+  "pot": 39,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -17004,7 +17030,7 @@
    "Yahoo Finance",
    "cwibc.co.id"
   ],
-  "pot": 37,
+  "pot": 33,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -17098,7 +17124,7 @@
    "The Crypto Times",
    "TradingView"
   ],
-  "pot": 37,
+  "pot": 33,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -17131,7 +17157,7 @@
    "TradingView",
    "cwibc.co.id"
   ],
-  "pot": 47,
+  "pot": 43,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -17165,7 +17191,7 @@
    "TradingView",
    "cwibc.co.id"
   ],
-  "pot": 43,
+  "pot": 39,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -17198,7 +17224,7 @@
    "TradingView",
    "gadget.qoo10.co.id"
   ],
-  "pot": 43,
+  "pot": 39,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -17230,7 +17256,7 @@
    "TradingView",
    "cwibc.co.id"
   ],
-  "pot": 47,
+  "pot": 43,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -22283,7 +22309,7 @@
    "Johannesburg Sunday World",
    "NewsGhana"
   ],
-  "pot": 23,
+  "pot": 19,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -23754,7 +23780,7 @@
    "Punch Newspapers",
    "The Guardian Nigeria News"
   ],
-  "pot": 14,
+  "pot": 10,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -23782,7 +23808,7 @@
    "Punch Newspapers",
    "The Guardian Nigeria News"
   ],
-  "pot": 8,
+  "pot": 4,
   "proven": false,
   "sent": null,
   "size": 4,
@@ -23809,7 +23835,7 @@
    "Punch Newspapers",
    "The Guardian Nigeria News"
   ],
-  "pot": 8,
+  "pot": 4,
   "proven": false,
   "sent": null,
   "size": 4,
@@ -23865,7 +23891,7 @@
    "Punch Newspapers",
    "The Guardian Nigeria News"
   ],
-  "pot": 2,
+  "pot": 0,
   "proven": false,
   "sent": null,
   "size": 3,
@@ -24962,7 +24988,7 @@
    "The Independent",
    "Yahoo"
   ],
-  "pot": 29,
+  "pot": 25,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -25271,7 +25297,7 @@
    "South China Morning Post",
    "US Muslims"
   ],
-  "pot": 28,
+  "pot": 24,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -25406,7 +25432,7 @@
    "Українські Національні Новини (УНН)",
    "سانا"
   ],
-  "pot": 34,
+  "pot": 30,
   "proven": false,
   "sent": null,
   "size": 9,
@@ -25458,7 +25484,7 @@
    "Daily Tribune",
    "thechronicle.com.ph"
   ],
-  "pot": 22,
+  "pot": 18,
   "proven": false,
   "sent": null,
   "size": 3,
@@ -27146,7 +27172,7 @@
    "UA.NEWS",
    "US Muslims"
   ],
-  "pot": 6,
+  "pot": 2,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -27332,7 +27358,7 @@
    "UA.NEWS",
    "US Muslims"
   ],
-  "pot": 19,
+  "pot": 15,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -28739,7 +28765,7 @@
    "Periskopi",
    "www.mojkraj.hr"
   ],
-  "pot": 25,
+  "pot": 21,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -29977,7 +30003,7 @@
    "ThePrint",
    "WION"
   ],
-  "pot": 30,
+  "pot": 26,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -32249,7 +32275,7 @@
    "The Times of India",
    "WION"
   ],
-  "pot": 5,
+  "pot": 1,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -32324,7 +32350,7 @@
    "WION",
    "صوت الإمارات"
   ],
-  "pot": 18,
+  "pot": 14,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -32413,7 +32439,7 @@
    "The Straits Times",
    "The Weekly Times"
   ],
-  "pot": 46,
+  "pot": 42,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -32573,7 +32599,7 @@
    "The Straits Times",
    "The Weekly Times"
   ],
-  "pot": 68,
+  "pot": 64,
   "proven": true,
   "sent": null,
   "size": 8,
@@ -35673,6 +35699,40 @@
   "us": 0,
   "visual": 1,
   "visual_what": "photos",
+  "war": false
+ },
+ "jarman-impey-death": {
+  "angle": "Body of AFL star Jarman Impey recovered after Murray River boating tragedy",
+  "dup_of_sent": true,
+  "dup_why": "R2 same event, same news, already sent",
+  "event": true,
+  "first": "2026-12-28T22:44:01+00:00",
+  "first_seen": "2026-12-29T06:31:22+00:00",
+  "fresh": true,
+  "last_dev": "2026-12-28T22:44:01+00:00",
+  "last_seen": "2026-12-29T06:31:22+00:00",
+  "link": "https://www.sbs.com.au/news/article/body-believed-to-be-that-of-afl-star-jarman-impey-found-after-murray-river-boating-tragedy/ecpjq4gou",
+  "niche": "BOAT",
+  "one_line": "The body of Hawthorn AFL player Jarman Impey was recovered following a fatal boat capsizing on the Murray River.",
+  "outlets": [
+   "blazetrends.bsky.social",
+   "britbrif.bsky.social",
+   "newsfreeofficial.bsky.social",
+   "nexa-news.bsky.social",
+   "sbs-news-bot.bsky.social",
+   "sbsaustralia.nzcow.com",
+   "tbyrne75.bsky.social",
+   "vincentsworkisdone.bsky.social"
+  ],
+  "pot": 59,
+  "proven": false,
+  "sent": null,
+  "size": 8,
+  "title": "Body believed to be that of AFL star Jarman Impey found after Murray River boating tragedy",
+  "topic": "Jarman Impey death",
+  "us": 1,
+  "visual": 1,
+  "visual_what": "photos of athlete",
   "war": false
  },
  "jasper-county-texas-tornado": {
@@ -42509,18 +42569,18 @@
   "war": false
  },
  "leverkusen-building-collapse": {
-  "angle": "Two dead, 10 missing after German apartment building collapse",
+  "angle": "Two dead, several missing after apartment building collapse in Leverkusen, Germany",
   "event": true,
   "first": "2026-12-28T04:54:01+00:00",
   "first_seen": "2026-12-28T05:50:20+00:00",
   "fresh": true,
-  "last_dev": "2026-12-28T18:33:04+00:00",
-  "last_seen": "2026-12-29T06:14:25+00:00",
-  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRnVhVGFiaFFFTDUyRDJoQTRuenNVRXB0NHRlbkVKaWZhU05CaXVEM1BZeTdwRThpODhyTTdHYlhiT1UtUmtSLS1mYWtCc0gwRDd1VWkyMjQ4Vmh1OTk2VllzbHhlX1pIRF9kRU5FWnh1Q0tYWjBGLXVPQjN2cWpTWk5RNnZpY3R5T0RyT3hYVVFfUkYwdDFPRVYtVE9NaHQ2NDR2NHVMT0syQ2dwRnNkd9IBtgFBVV95cUxQaEVSLUhwelhyZEFwTTdHODNBbThkY1E5cFBTVXgwWlpHT2ZOalJCSkw4Nk04X1J1Wm9oVmYxbjktSHo1d0taNXp1SVItbHYyczZPMmpUWkRIRGtrWkdVOERTMndNWGtjNDFwRzVEd2RxSzJSUUNlLWRpTmsyMXY0OFEzVENWZDBIMFhQTUgzd3loMjhMUHR4WU9QNzdNWHJZOXRkZUFWc0xsRFhVX2lxTmFzdFhQZw?oc=5",
-  "next": "official casualty count update",
+  "last_dev": "2026-12-29T06:31:22+00:00",
+  "last_seen": "2026-12-29T06:31:22+00:00",
+  "link": "https://bloggersminds.com/post/two-dead-and-several-missing-after-leverkusen-building-collapse-18187",
+  "next": "search and rescue update",
   "next_date": "2026-12-30",
   "niche": "ENG",
-  "one_line": "Two people are confirmed dead and 10 are missing following an apartment building collapse in Germany.",
+  "one_line": "An apartment building partially collapsed in Leverkusen, Germany, leaving at least two people dead and several missing.",
   "outlets": [
    "1News.az",
    "A News",
@@ -42639,11 +42699,11 @@
   "proven": false,
   "sent": "2026-12-28T08:17:35+00:00",
   "size": 8,
-  "title": "Two dead and 10 missing in Germany after apartment building collapses",
+  "title": "Two Dead and Several Missing After Leverkusen Building Collapse",
   "topic": "Leverkusen building collapse",
   "us": 1,
   "visual": 3,
-  "visual_what": "rescue scene video",
+  "visual_what": "rubble and rescue",
   "war": false
  },
  "libya-tripoli-airport-reopens": {
@@ -45626,7 +45686,7 @@
    "News Karnataka",
    "The Vibes"
   ],
-  "pot": 43,
+  "pot": 39,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -46886,7 +46946,7 @@
    "vijesti.me",
    "صوت الإمارات"
   ],
-  "pot": 37,
+  "pot": 33,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -47693,7 +47753,7 @@
    "Vartha Bharati",
    "WION"
   ],
-  "pot": 31,
+  "pot": 27,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -51811,7 +51871,7 @@
    "www.suaralandak.co.id",
    "سانا"
   ],
-  "pot": 54,
+  "pot": 50,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -53972,7 +54032,7 @@
   "first": "2026-12-28T15:17:20+00:00",
   "first_seen": "2026-12-29T05:28:04+00:00",
   "fresh": true,
-  "last_dev": "2026-12-28T15:17:20+00:00",
+  "last_dev": "2026-12-29T06:31:22+00:00",
   "last_seen": "2026-12-29T05:28:04+00:00",
   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOTFhlMzExdkQyTVA1NVBkR1dsLXBHeXVmQUlBV1FFTy1fVkpFTWVTMjM0bGJBa25MN182TF9IcTVMRHRGTnNXc1RaMDVQTWxYNTFHbnZDbHpwckYzNURfVGZISnVCRTEwWkJTVXp0V2N6QW5fQmdDZmhRbmt6R2JUQVQ4VUJFdmdPYXd2YktSdjBUTmxhYU5kOGI1cEk3N1UxcGFxUDhwUVdWYUJuUHdXd2lsclFTMHhkUndVd1k4TTNyTkxVUUE?oc=5",
   "niche": "WEATHER",
@@ -54266,7 +54326,7 @@
    "WTKR",
    "WTVR.com"
   ],
-  "pot": 30,
+  "pot": 26,
   "proven": false,
   "sent": null,
   "size": 3,
@@ -57479,7 +57539,7 @@
    "Times Now",
    "www.thehawk.in"
   ],
-  "pot": 25,
+  "pot": 21,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -60735,7 +60795,7 @@
    "The Guardian",
    "www.mojkraj.hr"
   ],
-  "pot": 48,
+  "pot": 44,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -61325,7 +61385,7 @@
    "www.indiagazette.com",
    "صوت الإمارات"
   ],
-  "pot": 16,
+  "pot": 12,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -62283,7 +62343,7 @@
    "teleSUR English",
    "Українські Національні Новини (УНН)"
   ],
-  "pot": 66,
+  "pot": 62,
   "proven": false,
   "sent": "2026-12-27T12:15:40+00:00",
   "size": 8,
@@ -62463,7 +62523,7 @@
   "niche": "CRIME",
   "one_line": "A 15-year-old boy was killed in Philadelphia on Christmas Eve after more than 30 shots were fired.",
   "outlets": [],
-  "pot": 38,
+  "pot": 34,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -62498,7 +62558,7 @@
   "niche": "CRIME",
   "one_line": "A 15-year-old boy was killed in a Christmas Eve shooting after more than 30 shots were fired.",
   "outlets": [],
-  "pot": 32,
+  "pot": 28,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -62562,7 +62622,7 @@
   "niche": "CRIME",
   "one_line": "A 15-year-old boy was killed in a shooting in Philadelphia on Christmas Eve.",
   "outlets": [],
-  "pot": 32,
+  "pot": 28,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -62625,7 +62685,7 @@
    "Daily Tribune",
    "thechronicle.com.ph"
   ],
-  "pot": 22,
+  "pot": 18,
   "proven": false,
   "sent": null,
   "size": 3,
@@ -66197,7 +66257,7 @@
    "Daily Tribune",
    "thechronicle.com.ph"
   ],
-  "pot": 33,
+  "pot": 29,
   "proven": false,
   "sent": null,
   "size": 4,
@@ -66223,7 +66283,7 @@
    "Daily Tribune",
    "thechronicle.com.ph"
   ],
-  "pot": 28,
+  "pot": 24,
   "proven": false,
   "sent": null,
   "size": 4,
@@ -66249,7 +66309,7 @@
    "Daily Tribune",
    "thechronicle.com.ph"
   ],
-  "pot": 33,
+  "pot": 29,
   "proven": false,
   "sent": null,
   "size": 4,
@@ -66548,7 +66608,7 @@
    "아시아경제",
    "헤럴드경제"
   ],
-  "pot": 8,
+  "pot": 4,
   "proven": false,
   "sent": null,
   "size": 4,
@@ -67150,7 +67210,7 @@
    "IMDb",
    "Yahoo"
   ],
-  "pot": 7,
+  "pot": 3,
   "proven": false,
   "sent": null,
   "size": 2,
@@ -71607,16 +71667,16 @@
   "ytc_at": "2026-12-26T11:12:24+00:00"
  },
  "snoqualmie-pass-pileup": {
-  "angle": "Terrifying dashcam: Multicar pileup on Snoqualmie Pass",
+  "angle": "Terrifying dashcam captures multicar pileup on Washington's Snoqualmie Pass",
   "event": true,
-  "first": "2026-12-28T18:55:52+00:00",
+  "first": "2026-12-28T18:55:22+00:00",
   "first_seen": "2026-12-28T23:54:54+00:00",
   "fresh": true,
   "last_dev": "2026-12-28T19:00:54+00:00",
-  "last_seen": "2026-12-29T05:38:01+00:00",
+  "last_seen": "2026-12-29T06:31:22+00:00",
   "link": "https://youtu.be/coGd8Jt7wY8",
   "niche": "ROAD",
-  "one_line": "A massive multicar pileup occurred on Washington's Snoqualmie Pass during winter weather.",
+  "one_line": "A multicar pileup occurred on Washington's Snoqualmie Pass during winter storm conditions, captured on dashcam.",
   "outlets": [],
   "pot": 88,
   "proven": true,
@@ -71626,17 +71686,17 @@
   "topic": "Snoqualmie Pass pileup",
   "us": 2,
   "visual": 3,
-  "visual_what": "dashcam footage",
+  "visual_what": "dashcam of pileup",
   "war": false,
   "yt_best": {
    "channel": "AccuWeather",
    "comp": false,
-   "hours": 10.7,
+   "hours": 11.6,
    "title": "Multicar Pileup Unfolds in Front of Couple on Washington’s Snoqualmie Pass",
    "vid": "coGd8Jt7wY8",
-   "views": 988228,
-   "vph": 92659,
-   "x": 16
+   "views": 1029030,
+   "vph": 89059,
+   "x": 17
   }
  },
  "snow-road-accidents": {
@@ -74050,6 +74110,41 @@
    "vid": "9ltXFQgPLSM",
    "views": 127227,
    "vph": 19106,
+   "x": 75
+  }
+ },
+ "st-pete-quadruple-stabbing": {
+  "angle": "Florida mother and three children identified as victims in quadruple stabbing",
+  "event": true,
+  "first": "2026-12-28T17:13:22+00:00",
+  "first_seen": "2026-12-29T06:31:22+00:00",
+  "fresh": true,
+  "last_dev": "2026-12-28T17:13:22+00:00",
+  "last_seen": "2026-12-29T06:31:22+00:00",
+  "link": "https://youtu.be/9ltXFQgPLSM",
+  "next": "suspect arraignment",
+  "next_date": "2026-12-30",
+  "niche": "CRIME",
+  "one_line": "A Florida mother and her three children were killed in a quadruple stabbing incident linked to domestic violence.",
+  "outlets": [],
+  "pot": 65,
+  "proven": true,
+  "sent": null,
+  "size": 6,
+  "title": "Florida mom, 3 kids stabbed to death identified by police",
+  "topic": "St. Petersburg quadruple stabbing",
+  "us": 2,
+  "visual": 1,
+  "visual_what": "police press conference",
+  "war": false,
+  "yt_best": {
+   "channel": "FOX 13 Tampa Bay",
+   "comp": false,
+   "hours": 13.3,
+   "title": "Florida mom, 3 kids stabbed to death identified by police",
+   "vid": "9ltXFQgPLSM",
+   "views": 185539,
+   "vph": 13985,
    "x": 75
   }
  },
@@ -79784,7 +79879,7 @@
    "oregonlive.com.web.brid.gy",
    "silive.com"
   ],
-  "pot": 74,
+  "pot": 70,
   "proven": false,
   "sent": "2026-12-24T02:16:45+00:00",
   "size": 8,
@@ -81853,7 +81948,7 @@
    "ssbulten.com.tr",
    "Оборонка • Межа"
   ],
-  "pot": 32,
+  "pot": 28,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -81939,7 +82034,7 @@
    "Defense Express",
    "TRT World"
   ],
-  "pot": 40,
+  "pot": 36,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -82022,7 +82117,7 @@
    "GB News",
    "International Business Times UK"
   ],
-  "pot": 27,
+  "pot": 23,
   "proven": false,
   "sent": null,
   "size": 4,
@@ -83513,18 +83608,18 @@
   }
  },
  "us-airstrikes-cuba": {
-  "angle": "US launches precision airstrikes on Cuba: What we know",
+  "angle": "US launches precision strikes on Cuba: Trump warns of 'phase one'",
   "event": true,
   "first": "2026-12-28T09:09:46+00:00",
   "first_seen": "2026-12-28T19:31:37+00:00",
   "fresh": true,
-  "last_dev": "2026-12-29T05:38:01+00:00",
-  "last_seen": "2026-12-29T05:38:01+00:00",
-  "link": "https://youtu.be/WiBDiXV2lwU",
+  "last_dev": "2026-12-29T06:31:22+00:00",
+  "last_seen": "2026-12-29T06:31:22+00:00",
+  "link": "https://youtu.be/P9qN8YGo4U8",
   "next": "further military action or diplomatic response",
   "next_date": "2026-12-30",
   "niche": "MILITARY",
-  "one_line": "US military launches precision strikes on military facilities and shipyards in Havana, Cuba.",
+  "one_line": "The US launched precision strikes on a military facility and shipyard in Havana, Cuba, sparking international reaction and domestic debate.",
   "outlets": [
    "ABC News & Headlines – Australian Broadcasting Corporation",
    "AIRLIVE",
@@ -83541,11 +83636,11 @@
   "proven": true,
   "sent": null,
   "size": 10,
-  "title": "U.S. F-35 jets strike four warehouses in Cuba; Rubio, Democrats react | FOX 10 Phoenix",
+  "title": "US launches ‘precision strike’ on Cuba, destroys military facility shipyard in Havana, Trump says",
   "topic": "US airstrikes on Cuba",
   "us": 2,
   "visual": 3,
-  "visual_what": "aerials of damage",
+  "visual_what": "airstrike footage",
   "war": true,
   "yt_best": {
    "channel": "WCNC",
@@ -87368,28 +87463,28 @@
   }
  },
  "virginia-i77-storm": {
-  "angle": "Drivers Trapped on I-77 as 16 Inches of Snow Falls",
+  "angle": "Drivers trapped on I-77 as 16 inches of snow knocks out power for 211,000",
   "event": true,
   "first": "2026-12-28T12:29:31+00:00",
   "first_seen": "2026-12-28T20:30:09+00:00",
   "fresh": true,
   "last_dev": "2026-12-28T12:30:09+00:00",
-  "last_seen": "2026-12-29T00:53:31+00:00",
+  "last_seen": "2026-12-29T06:31:22+00:00",
   "link": "https://youtu.be/pdSdyyRIlqw",
   "next": "storm clearance",
   "next_date": "2026-12-29",
   "niche": "WEATHER",
-  "one_line": "Over 211,000 are without power and drivers were trapped on I-77 in Virginia following 16 inches of snowfall.",
+  "one_line": "Over 211,000 people lost power and drivers were trapped on I-77 after 16 inches of snow fell in Virginia.",
   "outlets": [],
   "pot": 82,
   "proven": true,
   "sent": null,
   "size": 7,
   "title": "VIRGINIA DRIVERS TRAPPED ON I 77 — 16 Inches Fall, 211,000 Lose Power",
-  "topic": "Virginia winter storm",
+  "topic": "Virginia I-77 snowstorm",
   "us": 2,
   "visual": 3,
-  "visual_what": "trapped cars",
+  "visual_what": "trapped cars on highway",
   "war": false,
   "yt_best": {
    "channel": "American Weather System",
@@ -87942,7 +88037,7 @@
    "KOMO",
    "cwibc.co.id"
   ],
-  "pot": 52,
+  "pot": 48,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -89312,6 +89407,32 @@
   "visual_what": "fire aftermath",
   "war": false
  },
+ "yesan-chemical-plant-fire": {
+  "angle": "One dead, two injured in chemical plant explosion and fire in South Korea",
+  "event": true,
+  "first": "2026-12-29T04:31:22+00:00",
+  "first_seen": "2026-12-29T06:31:22+00:00",
+  "fresh": true,
+  "last_dev": "2026-12-29T04:31:22+00:00",
+  "last_seen": "2026-12-29T06:31:22+00:00",
+  "link": "https://english.news.cn/20261229/1cce8f57c6ed459ca3bff2fa493ab991/c.html",
+  "niche": "ENG",
+  "one_line": "A chemical plant fire in Yesan, South Korea, resulted in one death and two critical injuries.",
+  "outlets": [
+   "arthurgcarter1.bsky.social",
+   "koreajoongangdaily.com"
+  ],
+  "pot": 45,
+  "proven": false,
+  "sent": null,
+  "size": 6,
+  "title": "1 killed, 2 injured in suspected explosion, fire at S. Korean chemical plant",
+  "topic": "Yesan chemical plant fire",
+  "us": 0,
+  "visual": 2,
+  "visual_what": "fire aftermath",
+  "war": false
+ },
  "yonsei-university-data-breach": {
   "angle": "Yonsei University Data Breach Exposes National IDs and Bank Details",
   "event": true,
@@ -89571,7 +89692,7 @@
    "SecNews.gr",
    "shattered.io"
   ],
-  "pot": 27,
+  "pot": 23,
   "proven": false,
   "sent": null,
   "size": 6,
