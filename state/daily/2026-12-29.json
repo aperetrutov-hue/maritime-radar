@@ -1,5 +1,5 @@
 {
- "ai_calls": 65,
+ "ai_calls": 66,
  "alerts": [],
  "blocked": [
   {
@@ -156,6 +156,26 @@
    "conf": 90,
    "reason": "Launch of military patrol boats with combat systems.",
    "title": "South Korean yard launches four more PKX-B batch-II navy patrol boats"
+  },
+  {
+   "conf": 90,
+   "reason": "Military strike justification.",
+   "title": "Trump Cites Shipping Lanes Around Cuba to Justify Havana Strike"
+  },
+  {
+   "conf": 100,
+   "reason": "Attack on merchant vessel.",
+   "title": "Eleven days on, Vizag sailor missing after vessel attack off Djibouti coast"
+  },
+  {
+   "conf": 100,
+   "reason": "Attack on merchant vessel.",
+   "title": "Vizag sailor missing after ship attack off Djibouti"
+  },
+  {
+   "conf": 100,
+   "reason": "Attack on merchant vessel.",
+   "title": "Pakistan rights group takes up case of missing seafarers after attack on vessel off Djibouti"
   }
  ],
  "items": [
@@ -388,6 +408,62 @@
    "score": 20,
    "story": "pune-tanker-collision",
    "title": "Tanker collision in Pimpri kills 20-year-old engineering student",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "india-mine-blast",
+   "title": "Bengal mine blast: ECL moves to install 4 pumps",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "murray-river-boat-capsizing",
+   "title": "AFL star Jarman Impey found dead after Murray River boat crash",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "murray-river-boat-capsizing",
+   "title": "Body of AFL star Jarman Impey is found after boating accident",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "seoul-ship-collision-spill",
+   "title": "Jeju Oil Spill: Tanker Fuel Drifts Near the Korean Island",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "pune-tanker-collision",
+   "title": "2 Sisters Dead, 3 Injured As Water Tanker Rams Bus Stop In Telangana",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "local-medical-emergency",
+   "title": "Man, 53, found unconscious and not breathing, Vanceboro NC",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "local-fire-accident",
+   "title": "Pets rescued from Kansas house fire",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "gijon-port-car-fire",
+   "title": "VIDEO | Cruise ship suffers onboard fire while undergoing outfitting near Venice, Italy",
    "us": false
   }
  ],

@@ -5533,34 +5533,37 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-28T12:21:49+00:00",
-  "brk_score": 55,
+  "brk_at": "2026-12-29T04:08:37+00:00",
+  "brk_score": 75,
+  "checked_old": null,
   "first_seen": "2026-12-28T12:21:49+00:00",
   "headlines": [
-   "255 New BYD Cars Burn At Spanish Port After Storm Diane Batters Gijón"
+   "255 New BYD Cars Burn At Spanish Port After Storm Diane Batters Gijón",
+   "VIDEO | Cruise ship suffers onboard fire while undergoing outfitting near Venice, Italy"
   ],
   "hot": null,
-  "last_seen": "2026-12-28T12:21:49+00:00",
+  "last_seen": "2026-12-29T04:08:37+00:00",
   "latest": {
-   "link": "https://www.marineinsight.com/byd-cars-burn-gijon-port-storm/?utm_source=rss&utm_medium=rss&utm_campaign=byd-cars-burn-gijon-port-storm",
-   "published": "2026-12-28T12:20:07+00:00",
-   "title": "255 New BYD Cars Burn At Spanish Port After Storm Diane Batters Gijón"
+   "link": "https://www.bairdmaritime.com/security/incidents/accidents/oceania-sonata-fire-marghera-shipyard",
+   "published": "2026-12-29T03:41:46+00:00",
+   "title": "VIDEO | Cruise ship suffers onboard fire while undergoing outfitting near Venice, Italy"
   },
-  "link": "https://www.marineinsight.com/byd-cars-burn-gijon-port-storm/?utm_source=rss&utm_medium=rss&utm_campaign=byd-cars-burn-gijon-port-storm",
+  "link": "https://www.bairdmaritime.com/security/incidents/accidents/oceania-sonata-fire-marghera-shipyard",
   "names": [],
-  "one_line": "Over 250 vehicles were destroyed by fire at the Port of Gijón after storm waves breached the breakwater.",
+  "one_line": "A fire broke out on a new cruise ship during outfitting near Venice, Italy.",
   "recent": [
    {
-    "published": "2026-12-28T12:20:07+00:00",
-    "source": "Marine Insight",
+    "published": "2026-12-29T03:41:46+00:00",
+    "source": "Baird Maritime",
     "trade": true
    }
   ],
-  "score": 55,
+  "score": 75,
   "sources": [
-   "Marine Insight"
+   "Marine Insight",
+   "Baird Maritime"
   ],
-  "title": "255 New BYD Cars Burn At Spanish Port After Storm Diane Batters Gijón",
+  "title": "VIDEO | Cruise ship suffers onboard fire while undergoing outfitting near Venice, Italy",
   "topic": "Port car fire",
   "us": false
  },
@@ -6647,24 +6650,30 @@
   "eff": 30,
   "first_seen": "2026-12-22T23:05:26+00:00",
   "headlines": [
-   "Bengal mine blast: Rescue operations enter 15th day, 20 workers feared trapped as dewatering continues",
    "Bengal mine blast: Rescue operations enter day 15, 20 still feared trapped",
    "Bengal mine blast: Rescue operation enters 15th day, 20 workers feared trapped",
    "Bengal mine blast: Rescue operations enter 15th day, 20 still feared trapped",
    "Chinakuri mine blast: Rescue operations continue for 15th day, 20 feared trapped",
-   "Bengal mine blast rescue operations enter 15th day"
+   "Bengal mine blast rescue operations enter 15th day",
+   "Bengal mine blast: ECL moves to install 4 pumps"
   ],
   "hot": null,
-  "last_seen": "2026-12-29T03:10:05+00:00",
+  "last_seen": "2026-12-29T04:08:37+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQT0pvN2FMZXN5VkdDeFdSRHVteW9WVHhjaW83dy13THpBT01xWDdESXZCd3AwTXN3WkJ6cDlJRzBMd29TSzIyc3VXWjA2WWNjcjh3MUlUelVaWGJZUWJ0bVB6UzhkNDdjeUp0dUVvR2JLOE82dlVkd2xweDJ0ODhraUVQMXRXa2ZxUjNtSmkwOVBod29GY1VRSW96c0QzYTBPWnVWS051LUNkdFU2WkFHWHRjNU9rQXQyZE1rMzM1akbSAcYBQVVfeXFMTzQtUTRqYXBNQklZd3dzVVU5cnNwcmkwTmFGYll3bTJhRXA3d3hCTG4yak9sRzhYQUJuakx5VVhIeldzZzBJX3VWMm1yVzRHMXBPandseGRUazZfcFM0TTNrZm5vQ1dkT3RtU2xfMEFGWXIxNjFOaWZPODNidy1EakpMaDg4LTYybzlVTjFLb0owd0hGZUJjTlVrcU5OV2xLUFFxNTdGZHRlU1VQVWtWYWpkb2ZaWEZxVF90dVhzQ3pieWZIMnhB?oc=5",
-   "published": "2026-12-28T05:40:30+00:00",
-   "title": "Bengal mine blast: Rescue operation enters 15th day, 20 workers feared trapped"
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE01Z0UxQjVXdjVWWG5zaHRnRDlFbFhuVmFNcjJ5dkV4S2hEQVk3Z2tONnRpdENtUHJ0NERWUVhXUnJkUFJaeXhjcnljbno2QmpuUWM4T0JETi16SFVmWE9FaUdvdDVob3lxN0ppYllPNkxUbHBVYXpyTVMyQ3Y?oc=5",
+   "published": "2026-12-29T03:52:08+00:00",
+   "title": "Bengal mine blast: ECL moves to install 4 pumps"
   },
   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPLVEwRHYtNHFmQXhUbURHdDRrQWZHc3VlNU9OclpQLVdyVXRIaHUwOUdpVEl0LUx5MTg2dWxWSmpDYWRoWUlLSVFJRHBSUHJUc21pSGQzakFZel80MVltU2dMbUFvMEhLZklyZ3dyTGhGaGN1UmNxdnJLMDYzaldVd0pCMWN0OGdrZW8tLXp1UlFiNVhPNE5fUQ?oc=5",
   "names": [],
   "one_line": "Ten suspects have been arrested in connection with the Chinakuri mine blast in West Bengal.",
-  "recent": [],
+  "recent": [
+   {
+    "published": "2026-12-29T03:52:08+00:00",
+    "source": "Nagaland Post",
+    "trade": false
+   }
+  ],
   "score": 30,
   "sources": [
    "NewsBreak: Local News & Alerts",
@@ -6689,7 +6698,8 @@
    "Vartha Bharati",
    "ET EnergyWorld",
    "OrissaPOST",
-   "Mathrubhumi English"
+   "Mathrubhumi English",
+   "Nagaland Post"
   ],
   "title": "Chinakuri Mine Blast: All 10 Accused Arrested in West Bengal",
   "topic": "India mine blast",
@@ -8447,21 +8457,21 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-28T23:45:12+00:00",
+  "brk_at": "2026-12-29T04:08:37+00:00",
   "brk_score": 65,
   "checked_old": null,
   "eff": 55,
   "first_seen": "2026-12-27T10:38:15+00:00",
   "headlines": [
-   "Tinsel Trail Christmas tree catches fire in Huntsville",
    "Fire Damages Oceania Cruise Ship Under Construction in Italy",
    "Vehicles parked in airport fire lane, Shreveport LA",
    "Firefighters work on Bark Hut Road grass fire started by lightning",
    "Buna Family Seeks Help for 82-Year-Old After Tornado Destroys Home",
-   "Fire chief's heroic West Melton mission in 40-year-old truck"
+   "Fire chief's heroic West Melton mission in 40-year-old truck",
+   "Pets rescued from Kansas house fire"
   ],
   "hot": null,
-  "last_seen": "2026-12-29T02:21:30+00:00",
+  "last_seen": "2026-12-29T04:08:37+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWWxzVzFWMUxNbEN0c3dUNk8wT0dENnVsVGNlOGswcVNwQ18yRkZMLU9FRllSQkloU2N4X05KQi1YTEYzSk9RTWstejE2V09aQldPaUMzN2JkRmtpOF9aUlFabG5WZjFhUVlnNjhmSnVhZF83NFhPYjlNUVZ4OVB5WVcxMWV2WDAyWFNkM1g1ZVFaelVvVEtsam1LQQ?oc=5",
    "published": "2026-12-29T02:16:49+00:00",
@@ -8471,11 +8481,6 @@
   "names": [],
   "one_line": "A fire broke out on a cruise ship currently under construction at the Fincantieri shipyard in Italy.",
   "recent": [
-   {
-    "published": "2026-12-28T15:04:23+00:00",
-    "source": "Around Prague",
-    "trade": false
-   },
    {
     "published": "2026-12-28T17:08:45+00:00",
     "source": "Saratogian",
@@ -8504,6 +8509,11 @@
    {
     "published": "2026-12-29T02:16:49+00:00",
     "source": "1News",
+    "trade": false
+   },
+   {
+    "published": "2026-12-28T20:29:36+00:00",
+    "source": "NewsBreak: Local News & Alerts",
     "trade": false
    }
   ],
@@ -8582,36 +8592,36 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-29T02:01:48+00:00",
+  "brk_at": "2026-12-29T04:08:37+00:00",
   "brk_score": 45,
   "eff": 30,
   "first_seen": "2026-12-23T02:21:02+00:00",
   "headlines": [
-   "Coast Guard evacuates ailing crew member off La Union",
    "80-year-old woman falls, bleeds from head at Harborside, Galveston TX",
    "Lift assist called near Grants Ferry Rd, Brandon MS",
    "American dies during tourist scuba excursion in water off Puerto Morelos",
    "Longtime volunteer essential to the Colchester Food Network",
-   "One person pulled out of storm drain during rescue in San Diego, California neighborhood"
+   "One person pulled out of storm drain during rescue in San Diego, California neighborhood",
+   "Man, 53, found unconscious and not breathing, Vanceboro NC"
   ],
   "hot": null,
-  "last_seen": "2026-12-29T02:01:48+00:00",
+  "last_seen": "2026-12-29T04:08:37+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWk5OeTBzUjdOV0VzSVlOMEFXVko3QnBxbnhpVHZLcFR2WDNxenVBTG96NHNzbDlWNlBpUkRETHlSemZRMzE0cmtxQlFNbnhiSTlWMWV1RkxjYmQ5dzNTMV9wZDV6Wm55OXNQcndoM05MNTZjdVZWNVVmTV8xZUZnQ01heW9FckpjcTRRb3pKa1BRQzhfY1dfNkhoMW10ZlFEd1M4anR1MHVXU2FDMVluNjhxNDF6Mk9LOXpyYjktaFpzN1lzM3VhT2pFQmRiUllOemM1elR6SQ?oc=5",
-   "published": "2026-12-28T20:57:02+00:00",
-   "title": "One person pulled out of storm drain during rescue in San Diego, California neighborhood"
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONV9YcTZzdm9IeFVXMThJWGNVQVFFSGY2RWNhckhfTVdNSk1rY01wMm9oZ0FCckxGZ09UVE55eVE3TjdnbDZKYjEzNTZMT3hYZ3pZVUVxSzd2dHdXUHZfOVQ2R20xRnRaRDcyLU9zV2w4aWtDZTJWMko5NF9JQXBCUUtwajZLenhRaHhiUWpaZ3Z6Ui1qWGJRcnUzcElDWFBuN2xRekdqTXNoU1Z6eHByTWJaR0FsMlNXc3c?oc=5",
+   "published": "2026-12-29T00:53:14+00:00",
+   "title": "Man, 53, found unconscious and not breathing, Vanceboro NC"
   },
   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUHA1dmpseUVtTG1hYWdkc1VGSW9SVWdUZDhYNmRiNU5KNmlLanBtQUZwUmR5cGZkWkpLT3ZqODI0R2JyOWhtc09RVDBlRWRIS1hmSlV3SjZoOHVKM1pSdXo5Vll6SEdnZ1VBQ1p1VkhwU0F6UFZyelQwSXBacFJTYi0wd0c4cU5ZRzRicmZnRDd2ajJMeU5GdDhRVkUxb01PV0YxdldBNGlCbmhPdFAteFBB?oc=5",
   "names": [],
   "one_line": "An American tourist died during a scuba diving excursion off the coast of Puerto Morelos.",
   "recent": [
    {
-    "published": "2026-12-28T15:27:57+00:00",
-    "source": "Riviera Maya News",
+    "published": "2026-12-28T20:57:02+00:00",
+    "source": "NewsBreak: Local News & Alerts",
     "trade": false
    },
    {
-    "published": "2026-12-28T20:57:02+00:00",
+    "published": "2026-12-29T00:53:14+00:00",
     "source": "NewsBreak: Local News & Alerts",
     "trade": false
    }
@@ -9676,33 +9686,31 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-28T21:38:16+00:00",
-  "brk_score": 60,
+  "brk_at": "2026-12-29T04:08:37+00:00",
+  "brk_score": 65,
+  "checked_old": null,
   "first_seen": "2026-12-28T21:38:16+00:00",
   "headlines": [
-   "Fears for well-known AFL player after boating tragedy",
-   "Fears for AFL star after boat capsizes",
    "AFL star believed to be missing after boat accident on Murray River",
    "Search resumes for missing man after boat capsize",
    "Man missing after Murray River boat capsize",
-   "Search for missing man after Murray River boat accident as reports link him to Australian AFL"
+   "Search for missing man after Murray River boat accident as reports link him to Australian AFL",
+   "AFL star Jarman Impey found dead after Murray River boat crash",
+   "Body of AFL star Jarman Impey is found after boating accident"
   ],
   "hot": null,
-  "last_seen": "2026-12-28T21:38:16+00:00",
+  "last_seen": "2026-12-29T04:08:37+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNmNlTjN6eGJWT0dyWGFDMlN2azd1MUx0NnluMTNGQ2V5MndpNTJuVXA4U0U1LTV1M24zUGlndE0zY05pQWxrNnRDazVuSklrOE5aMXdGdVFmSS1WaUtkd1ZnTDQ5NkhHY0ZjeDBrVEgwOHhSaDFPTnRnd0dnWVJsakFGbWtqOHkxb2NWV1NieGZfVkJfVzNNQjFESVhuUQ?oc=5",
-   "published": "2026-12-28T21:02:06+00:00",
-   "title": "Search resumes for missing man after boat capsize"
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTlY0VWJUUEF3NWJmd2luSmZyT19KWjdnUFZyTTN1WkJHeElfTHo4TzhPakNQT01oNGpBcUlRSThLdUxmMEFBbnFBUGdsMVhhSWExMVhfQUp4VkRWRWlXS0NXTU9HSUdVdXJEeUIzMXdiREg5Q3h0c3lUVWdJWU1RMktqMlVGdVBueFNacGJqNzV1NHRWcFZWOW8zSmNJT0FyT0JrOEFDNnE4SWZvanpn?oc=5",
+   "published": "2026-12-28T21:53:30+00:00",
+   "title": "Body of AFL star Jarman Impey is found after boating accident"
   },
-  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMmt6dkxXSWRrdGNQUGdmMGRVS3NJUEw4SDlpTkIxUUFVQkNSeWYyd3c1YjNlcDBKLVdhcjNTMWNqa09idlpVTGV4T05KUVE5NVBpUW5lWUJSaDl3SXNhbHRKWHJvUlRKa1l1cDcxc0FRQ0g3RHZ0YXJUUC1wMEQ4eFFuM3VxaldsVTBxWHBkSE81T3hMLUgtSUR6djloYURjc1BoUndSTUFxLU40UjRR?oc=5",
-  "names": [],
-  "one_line": "A boat capsized on the Murray River with an AFL player reported missing.",
+  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTENjbmZQQms2NVF0LXJOUnBhS3k5VVl2aTByLXl2M3JNcTFaZjkySktlSS1aWUtGZWptbktfSUJja2swdWxaMGVzUGQzcnZtTjI2RzV2NVBDZ1haOWxrSDFzTmhFd0g2T2pWd1g3OVptNmZsbzlBTk0yRXdEelJRRFdRM0tTREpoMUM3cE90QzAxTW1qQzVRMzZaV3ZJZ3JEQXVjRUMzcUw4blZqUFBiUnEwazR2SHR0MDBxYVRubw?oc=5",
+  "names": [
+   "Jarman Impey"
+  ],
+  "one_line": "AFL star Jarman Impey has been found dead following a boating accident on the Murray River.",
   "recent": [
-   {
-    "published": "2026-12-28T14:52:10+00:00",
-    "source": "Around Prague",
-    "trade": false
-   },
    {
     "published": "2026-12-28T19:30:58+00:00",
     "source": "The New Daily",
@@ -9714,27 +9722,22 @@
     "trade": false
    },
    {
-    "published": "2026-12-28T12:45:00+00:00",
-    "source": "National Indigenous Times",
-    "trade": false
-   },
-   {
     "published": "2026-12-28T21:02:06+00:00",
     "source": "The Canberra Times",
     "trade": false
    },
    {
-    "published": "2026-12-28T16:04:02+00:00",
-    "source": "https://aapnews.aap.com.au/",
+    "published": "2026-12-28T20:49:20+00:00",
+    "source": "SMH.com.au",
     "trade": false
    },
    {
-    "published": "2026-12-28T12:42:31+00:00",
-    "source": "KarloBag.eu",
+    "published": "2026-12-28T21:53:30+00:00",
+    "source": "Daily Mail",
     "trade": false
    }
   ],
-  "score": 60,
+  "score": 65,
   "sources": [
    "Around Prague",
    "The New Daily",
@@ -9742,9 +9745,11 @@
    "National Indigenous Times",
    "The Canberra Times",
    "https://aapnews.aap.com.au/",
-   "KarloBag.eu"
+   "KarloBag.eu",
+   "SMH.com.au",
+   "Daily Mail"
   ],
-  "title": "Murray River Boat Capsize: What We Know as AFL Player Is Reported Missing",
+  "title": "AFL star Jarman Impey found dead after Murray River boat crash",
   "topic": "Murray River boat capsize",
   "us": false
  },
@@ -11731,24 +11736,24 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-28T19:41:13+00:00",
+  "brk_at": "2026-12-29T04:08:37+00:00",
   "brk_score": 45,
   "eff": 30,
   "first_seen": "2026-12-27T13:04:44+00:00",
   "headlines": [
-   "N2 reopens after tanker explosion near Galleria Shopping Centre",
    "Assam: Several Injured after Bus Collides with Tanker at Palasbari",
    "Tragedy at Janwada bus stop: Speeding water tanker kills 2 sisters, injures 3",
    "Sisters Killed As Tanker Rams Bus Stop",
    "PMS tanker falls on Lagos-Ibadan Expressway",
-   "Tanker collision in Pimpri kills 20-year-old engineering student"
+   "Tanker collision in Pimpri kills 20-year-old engineering student",
+   "2 Sisters Dead, 3 Injured As Water Tanker Rams Bus Stop In Telangana"
   ],
   "hot": null,
-  "last_seen": "2026-12-29T03:29:37+00:00",
+  "last_seen": "2026-12-29T04:08:37+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5Za09Td2NPbVYwQTFfX0pxaG9ZZEtNSGVxYV80bmE4NW5vdkFhUk5PdFBjTlZfM0FRdmxTVTVPTEU4OHkzNzN6LWoxZmVoWnVOVWswNE9fNl9OYlNzbEZEbWJBWTZZTkpTQUdoQWQzc2Y2OTZnYmV3?oc=5",
-   "published": "2026-12-28T19:09:49+00:00",
-   "title": "PMS tanker falls on Lagos-Ibadan Expressway"
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbzRIb09yYThIZk4yeUxia3NqR0o0UGZGU0RoQVBQRGtCMFFHVXY1UVJsTnBzal90T04yN19ER1ZVMWNGMUd1Q3Q0Qmk1X3dhS1R2SFJ1YXZEcUZQcTM1TlQ4N0VjVFJnYlZyV0pLelAtR2YyZWF3dG1xeHBYLXlXQVFaaXZvMTE1aUVfNDB5bDFOcW51RzdVdnNqSnlEdmk0Y1FOMl9ua0xGUWd3U2wtbjdR0gG6AUFVX3lxTE1IOHNSM2hEZXk0S2lPU2ZMWlU0VG4xd0VwY2l0REI3ZnhqS2FzaGIzTjFWQVN4R05BbHhDVGJpUVZHRDhCOFJaOGFieG9ld0tDdFo3ZTdsbGl3UFRFa0pzbWVOQl93bTlQSFRlblBHNGhKSXBrS1VoUXkwTzdMQ000QnBXVnVrbklEdnpuR2p3RW9NREpCT3Z5UGZYRGdIb2hfajUzM25RVzZGaFljaGEzQUlFdkxOU1B3UQ?oc=5",
+   "published": "2026-12-29T03:57:09+00:00",
+   "title": "2 Sisters Dead, 3 Injured As Water Tanker Rams Bus Stop In Telangana"
   },
   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTXdtRm5YTmVsLVNvbUN0S3cteUdqaGxRWVJIUEdrX2V1dzZwUG1XRk51N2s1LXNuOU9CVHJ2THpsTXItaVJhdUlXZzVRaVFNYmRpcDVjUUhlUlB4dDBqclVDczZNWWxwU3J4VUVTWDI5ZmVMWjhoX2IxVjZrX215SlJfTlkyc0x3NG5xZDJPUjA?oc=5",
   "names": [],
@@ -11762,6 +11767,11 @@
    {
     "published": "2026-12-28T19:09:49+00:00",
     "source": "Punch Newspapers",
+    "trade": false
+   },
+   {
+    "published": "2026-12-29T03:57:09+00:00",
+    "source": "NDTV",
     "trade": false
    }
   ],
@@ -11782,7 +11792,8 @@
    "ECR",
    "Pratidin Time",
    "NewsMeter",
-   "Punch Newspapers"
+   "Punch Newspapers",
+   "NDTV"
   ],
   "title": "N2 reopens after tanker explosion near Galleria Shopping Centre",
   "topic": "Tanker road collision",
@@ -12794,53 +12805,33 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-28T15:36:54+00:00",
+  "brk_at": "2026-12-29T04:08:37+00:00",
   "brk_score": 85,
   "checked_old": null,
   "eff": 85,
   "first_seen": "2026-12-24T23:07:01+00:00",
   "headlines": [
-   "Fuel spill estimated at over 422,000 litres following collision between two tankers off South Korea",
    "West Sea Coast Guard mobilizes around the clock to contain oil spill from tanker collision",
    "Oil Spill Off Jindo Spreads to Jeju as South Korea Launches Emergency Inspection",
    "Oil spill from tanker collision off South Korea reaches Jeju waters",
    "Oil From South Korean Tanker Collision Spreads To Jeju Waters As 422,000 Litres Leak Into Sea",
-   "Two-Tanker Collision in South Korea Spills 422,000 Liters of Bunker Fuel"
+   "Two-Tanker Collision in South Korea Spills 422,000 Liters of Bunker Fuel",
+   "Jeju Oil Spill: Tanker Fuel Drifts Near the Korean Island"
   ],
   "hot": "seoul-ship-collision-spill",
-  "last_seen": "2026-12-28T15:36:54+00:00",
+  "last_seen": "2026-12-29T04:08:37+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSms5STdvN2o2UE45el9fbmsya0ZwNkxqdjlVdHA0V2pfZG9BYzNuUk1lN3B4MlFSZUNlUVpTRXRNQTkyWWlYT0RmZ1Ezak1OYWxRWWFWN1poVmkwYUJDVHpXYzFTdWo3ZVMyT1JUcVlhaHRhTThOVnR4Q0FrUVRpWVRfUE5WU1E5eUpMdmRrUDg1ZE9aM21jclMtNWpuZlB4SUdZQ2xJa045LS01MF85TERQRzIzdENBZkxV?oc=5",
-   "published": "2026-12-28T15:25:20+00:00",
-   "title": "Two-Tanker Collision in South Korea Spills 422,000 Liters of Bunker Fuel"
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQb0FMc05fZmh1VTBKN0IzeFJocW9fYWREcjRraGxzWHVjX1gxU2Jjc182cnlHcTFiRU5lSmk0Y2ZJQy1OTG5teFV6dm03MmI4elB5MGRJZm5CWTFBam5FVFIxOGdwZU1CRVQzNnZDWlQwdUowMEozaWhOZzVZTUFBdXU2UEN5ekhCaWdFV293YnpqOHp0T3F1VVVGYzYtYVVtaEoySWg5eWxfX3J6c0swR1Q0WlV5dTZEbjNwbzI5Z191MDQyZi1wamJLQXo3M3dlVlQwRjVtZ3hkQTZTU1RRVGlFbzJHTEk?oc=5",
+   "published": "2026-12-29T04:02:32+00:00",
+   "title": "Jeju Oil Spill: Tanker Fuel Drifts Near the Korean Island"
   },
   "link": "https://www.marinelink.com/news/south-korea-battles-oil-spill-two-tankers-545350",
   "names": [],
   "one_line": "Two tankers collided off the coast of South Korea, resulting in an oil spill and containment efforts.",
   "recent": [
    {
-    "published": "2026-12-28T06:11:06+00:00",
-    "source": "Baird Maritime",
-    "trade": true
-   },
-   {
-    "published": "2026-12-28T08:33:55+00:00",
-    "source": "매일경제",
-    "trade": false
-   },
-   {
-    "published": "2026-12-28T12:31:53+00:00",
-    "source": "safety4sea",
-    "trade": false
-   },
-   {
-    "published": "2026-12-28T12:29:07+00:00",
-    "source": "Marine Insight",
-    "trade": false
-   },
-   {
-    "published": "2026-12-28T15:25:20+00:00",
-    "source": "Data Portuaria",
+    "published": "2026-12-29T04:02:32+00:00",
+    "source": "Nature World News",
     "trade": false
    }
   ],
@@ -12871,7 +12862,8 @@
    "매일경제",
    "safety4sea",
    "Marine Insight",
-   "Data Portuaria"
+   "Data Portuaria",
+   "Nature World News"
   ],
   "started": "2026-12-23T10:00:00+00:00",
   "title": "South Korea Battles Oil Spill After Two Tankers Collide",
