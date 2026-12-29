@@ -1,5 +1,5 @@
 {
- "ai_calls": 113,
+ "ai_calls": 118,
  "alerts": [],
  "blocked": [
   {
@@ -266,6 +266,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Oil Climbs as Fresh Tanker Attacks Fuel Supply Fears"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Two Tankers Hit in Strait of Hormuz, One Crew Member Injured"
   }
  ],
  "items": [
@@ -828,6 +833,96 @@
    "story": "history-trivia-list",
    "title": "Digby County 2026 Year in Review: A look back at the news",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "local-medical-emergency",
+   "title": "Woman dead after car crashes into lake in Brevard County, FHP says",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 70,
+   "story": "ntsb-tanker-steering-failure-cruise-ship",
+   "title": "DCA93MM028.aspx",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "jindo-tanker-collision",
+   "title": "Oil spill reaches Jeju coast four days after ship collision off Jindo",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "aviation-accident-report",
+   "title": "\"Tell Us Why 179 Never Came Home\": Jeju Air Crash Remembered on Second Anniversary",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "local-traffic-stop",
+   "title": "Drivers leave scene after crash at gas station, Atlanta GA",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "titanic-historical-reference",
+   "title": "Titanic Sinks Tonight",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "history-trivia-list",
+   "title": "Remains of navy steward from Miramichi recovered 79 years after plane crash",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 70,
+   "story": "murray-river-boat-capsizing",
+   "title": "AFL star Jarman Impey killed in boating accident ahead of former teammate’s New Year’s Eve wedding",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "murray-river-boat-capsizing",
+   "title": "AFL world mourns loss of irreplaceable star",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "highway-accident",
+   "title": "Jinja Woman MP Injured, Personal Assistant Killed in Buikwe Road Crash",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "murray-river-boat-capsizing",
+   "title": "Jarman Impey: AFL star’s body found in tragic end to police search following boat accident on Murray River",
+   "us": false
+  }
+ ],
+ "learned": [
+  {
+   "first_outlets": [
+    "Cruise Mummy",
+    "https://deeparrival.com/",
+    "WorldAtlas"
+   ],
+   "known_before_video": true,
+   "news_lead_hours": 484,
+   "story": "coral-princess-overboard",
+   "video": "Cruise Passenger Rescued Alive After Going Overboard"
   }
  ],
  "morning_sent": true,

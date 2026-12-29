@@ -15,6 +15,14 @@
    "carnival-luggage-policy"
   ]
  },
+ "cruisemummy.co.uk": {
+  "last": "2026-12-29T10:23:26+00:00",
+  "outlet": "Cruise Mummy",
+  "points": 3,
+  "stories": [
+   "coral-princess-overboard"
+  ]
+ },
  "cruiseradio.net": {
   "last": "2026-12-02T13:23:40+00:00",
   "outlet": "Cruise Radio",
@@ -29,6 +37,14 @@
   "points": 3,
   "stories": [
    "cozumel-crocodile-attack"
+  ]
+ },
+ "deeparrival.com": {
+  "last": "2026-12-29T10:23:26+00:00",
+  "outlet": "https://deeparrival.com/",
+  "points": 2,
+  "stories": [
+   "coral-princess-overboard"
   ]
  },
  "disneyparksblog.com": {
@@ -120,11 +136,12 @@
   ]
  },
  "worldatlas.com": {
-  "last": "2026-12-17T05:19:36+00:00",
+  "last": "2026-12-29T10:23:26+00:00",
   "outlet": "WorldAtlas",
-  "points": 3,
+  "points": 4,
   "stories": [
-   "paul-r-tregurtha-captain-retirement-duluth"
+   "paul-r-tregurtha-captain-retirement-duluth",
+   "coral-princess-overboard"
   ]
  }
 }
