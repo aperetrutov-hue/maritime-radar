@@ -5982,24 +5982,24 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-28T22:46:45+00:00",
+  "brk_at": "2026-12-29T02:21:30+00:00",
   "brk_score": 45,
   "eff": 45,
   "first_seen": "2026-12-24T05:32:48+00:00",
   "headlines": [
-   "M40 Closure Near Oxford: Southbound Reopens as Northbound Inquiry Goes On",
-   "Single vehicle accident kills driver returning from Christmas Eve party",
    "SUV crashes into tree on Maple Hill Road, Lebanon TN",
    "Crash with tanker truck closed Highway 46 East overnight near Cholame",
    "CT State Police Report 3 Fatal Collisions Over Christmas Holiday",
-   "Conyers couple killed in I-85 crash in Banks County"
+   "Conyers couple killed in I-85 crash in Banks County",
+   "Tanker truck, 2 other vehicles involved in crash in Concord Township",
+   "Highway 11 closed between Pendleton and Milton-Freewater due to dust from wildfires"
   ],
   "hot": null,
-  "last_seen": "2026-12-28T22:46:45+00:00",
+  "last_seen": "2026-12-29T02:21:30+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeVU1Ty1nR0E4cWVLNUUzcDZlUGRodnU1enhFS0N6ZzBBOG00WlMtUl9RLTFJYXZKcDFzQnU1NldkZWRmNDVNWG9wQTMtLVRCX2c3UEdja3ljWTVWRlNrY0R6V3pYRGd3RHlFeFV4dmd3VjNMOE9hRUN1NURkQy1ZWkxxWXlCSGVJZ2Fra1lrLTA3bFFUUG1Ja3FGcDdWZEdXWUVlMDQ0d9IBuAFBVV95cUxNUlhkaXF5V2F5bXpFNGFLR0w3SW9USGd5SFRpX2ZWa2t3NWNibmN6aGh6MkRobXlxVXRHaDF6YjBwbkZqX0NvMDhLWURRdE5JV1UzRldzUkFIbGYwUDdKQUJNVDhQZXNJY3hBRF9aWU5DS1ZoaENOT1piV1BEaEhkeUJ0aWdFNWNIUUlLRm9FdXcwaXdBYlV0MEN1Z0FtdG9zSGN5VHYwSm5BOTdOdXRCRUtNT3U0NHA5?oc=5",
-   "published": "2026-12-28T21:21:50+00:00",
-   "title": "CT State Police Report 3 Fatal Collisions Over Christmas Holiday"
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVjNjalZtQ3pVN0xURk54WlVELTEtNkpnZlNLZ25ObUt5bDRONEZ4TXpBV2RtcVBpS1RQbVpwTE5fZ2NwVThCdkl6bnpJbE8tb1poZWZCLWo3UXJvaUNlX1Fmam5wLTFNdUhQQ1BtOXo5UWJLWGx4RHVXOXVNcVpJODJ0TUhRZjAyc0gwcFdTMXhEWUhsZG43VmF2cDdNV3NmaDMtMFgxdm5zNWtHd2hvZ2VRakdCcUMwSVB1U0RB0gHSAUFVX3lxTE54bnpYbFRhZUVPSnpoa0ZhaUpoSEd4TTFEN1JrY1lLVnQ3eDczQmMzSzNLZmU5aU1RekpFZHhzODJZaUF3NkM5UjQtX0RSaFVlWGkwWjlHb2w0eG1sVHRyUmYyVG1zUjRaa2tOZWpoRWNBN1ptRzVmSWVIaVlsanJFUng0WE1oSjl2bzlRc3hJSHFUSWZlTENwdndYRlNXZUdrRW90ZXVPLWpYZDNBSVRqZmdsd3ZWa2FncUkyMEhYTDJuZElfclNLZVZST0p2a29lQQ?oc=5",
+   "published": "2026-12-29T02:09:00+00:00",
+   "title": "Tanker truck, 2 other vehicles involved in crash in Concord Township"
   },
   "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNdER0YWV4ZUJlZjVReTdVRW11a2dkV0c0RGNhaWI3dzdxYWdSU2s4bEVtUllVd0l4UFJLOEJMTXlPM1Y4Y1ZRMmVCUjlZZW51QVhjRzlEV1g3UUJWVVNLRkZBWk1Bdkl0QzJpemxyb19tbjAtaE9VU1VUd3JUU241dmhrb21BVVVjYWVETGcxbTFWNUMzNUtNUFNIbF8tVjNBejVIQVBaVkQ0STJERzFhNExLcWpvbnVWU0daY1c5NVZzZE1CWDdrNE5rX2NIMVZHa0VTNFd1MnltU1J5ZXd3eEpwTGVpQlhSaFUtNkxPamUzOW9tdC05WEV2M2c5VmVPU0xydTk5Tlk0S1lEUjc3RmFRMGFFRlRfekZZUzhBNXlXdGlfVGRjNjU2dUl0Y2hNc2J4dg?oc=5",
   "names": [
@@ -6007,11 +6007,6 @@
   ],
   "one_line": "A gas tanker truck erupted into flames following a collision on the Mathura-Gwalior highway.",
   "recent": [
-   {
-    "published": "2026-12-28T13:03:13+00:00",
-    "source": "News Karnataka",
-    "trade": false
-   },
    {
     "published": "2026-12-28T14:33:00+00:00",
     "source": "The Times of India",
@@ -6041,12 +6036,20 @@
     "published": "2026-12-28T15:00:21+00:00",
     "source": "Now Georgia",
     "trade": false
+   },
+   {
+    "published": "2026-12-29T02:09:00+00:00",
+    "source": "WPXI",
+    "trade": false
+   },
+   {
+    "published": "2026-12-28T20:38:16+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
    }
   ],
   "score": 45,
   "sources": [
-   "Riviera Maya News",
-   "Vallarta Daily",
    "KMPH Fox 26",
    "News24Online",
    "WYFF",
@@ -6084,7 +6087,9 @@
    "Around Prague",
    "Paso Robles Daily News",
    "Patch",
-   "Now Georgia"
+   "Now Georgia",
+   "WPXI",
+   "NewsBreak: Local News & Alerts"
   ],
   "title": "WATCH VIRAL VIDEO: Gas Tanker Erupts Into Massive Fire After Truck Crashes Into It on Mathura-Gwalior Highway, Two Drivers Injured as Flames Bring Traffic to a Halt!",
   "topic": "Highway accident",
@@ -8439,29 +8444,24 @@
   "eff": 55,
   "first_seen": "2026-12-27T10:38:15+00:00",
   "headlines": [
-   "UPDATE: Fire on Alki draws full response",
    "Tinsel Trail Christmas tree catches fire in Huntsville",
    "Fire Damages Oceania Cruise Ship Under Construction in Italy",
    "Vehicles parked in airport fire lane, Shreveport LA",
    "Firefighters work on Bark Hut Road grass fire started by lightning",
-   "Buna Family Seeks Help for 82-Year-Old After Tornado Destroys Home"
+   "Buna Family Seeks Help for 82-Year-Old After Tornado Destroys Home",
+   "Fire chief's heroic West Melton mission in 40-year-old truck"
   ],
   "hot": null,
-  "last_seen": "2026-12-29T00:53:31+00:00",
+  "last_seen": "2026-12-29T02:21:30+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdWItZTZRd0swUDEwVmFqM3BDYW5kLUFOYUZJaTI0dG9YWGVIWnVNb0NnVjluelhqeGtfUkc2MlFiSGJMSlJVcWlzQ1pfLXJOY0hmRktsa2FrS1hscDdkLWIxMzZWR1FxQTBncDdDc2ozUW1PWXNvTFF3WHNrUVpfNVBGaTVtNVpfcG1PTjZZdTdYTVptX1ZzNkRkZlJqNkVxUjQ5RWhRZkptdmNERkFJdXJOSklESUN1ckw3eDlXOUo?oc=5",
-   "published": "2026-12-28T23:43:58+00:00",
-   "title": "Buna Family Seeks Help for 82-Year-Old After Tornado Destroys Home"
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWWxzVzFWMUxNbEN0c3dUNk8wT0dENnVsVGNlOGswcVNwQ18yRkZMLU9FRllSQkloU2N4X05KQi1YTEYzSk9RTWstejE2V09aQldPaUMzN2JkRmtpOF9aUlFabG5WZjFhUVlnNjhmSnVhZF83NFhPYjlNUVZ4OVB5WVcxMWV2WDAyWFNkM1g1ZVFaelVvVEtsam1LQQ?oc=5",
+   "published": "2026-12-29T02:16:49+00:00",
+   "title": "Fire chief's heroic West Melton mission in 40-year-old truck"
   },
   "link": "https://maritime-executive.com/article/fire-damages-oceania-cruise-ship-under-construction-in-italy",
   "names": [],
   "one_line": "A fire broke out on a cruise ship currently under construction at the Fincantieri shipyard in Italy.",
   "recent": [
-   {
-    "published": "2026-12-28T13:29:34+00:00",
-    "source": "Hoosier Enquirer",
-    "trade": false
-   },
    {
     "published": "2026-12-28T15:04:23+00:00",
     "source": "Around Prague",
@@ -8491,6 +8491,11 @@
     "published": "2026-12-28T23:43:58+00:00",
     "source": "NewsBreak: Local News & Alerts",
     "trade": false
+   },
+   {
+    "published": "2026-12-29T02:16:49+00:00",
+    "source": "1News",
+    "trade": false
    }
   ],
   "score": 65,
@@ -8512,7 +8517,8 @@
    "Saratogian",
    "TRP | The Rakyat Post",
    "The Maritime Executive",
-   "theislanderonline.com.au"
+   "theislanderonline.com.au",
+   "1News"
   ],
   "title": "Fire Damages Oceania Cruise Ship Under Construction in Italy",
   "topic": "Local fire accident",

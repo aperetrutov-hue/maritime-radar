@@ -1,5 +1,5 @@
 {
- "ai_calls": 43,
+ "ai_calls": 48,
  "alerts": [],
  "blocked": [
   {
@@ -298,6 +298,27 @@
    "score": 20,
    "story": "local-medical-emergency",
    "title": "One person pulled out of storm drain during rescue in San Diego, California neighborhood",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "highway-accident",
+   "title": "Tanker truck, 2 other vehicles involved in crash in Concord Township",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "local-fire-accident",
+   "title": "Fire chief's heroic West Melton mission in 40-year-old truck",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "highway-accident",
+   "title": "Highway 11 closed between Pendleton and Milton-Freewater due to dust from wildfires",
    "us": true
   }
  ],
