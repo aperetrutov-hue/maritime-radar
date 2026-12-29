@@ -8035,5 +8035,33 @@
    "injured"
   ],
   "what": "Four people were killed and one injured after an XEJet aircraft crashed in Imo, Nigeria."
+ },
+ {
+  "alts": [],
+  "at": "2026-12-29T23:30:55+00:00",
+  "id": [
+   "embraer",
+   "erj145",
+   "imo",
+   "nigeria",
+   "xejet"
+  ],
+  "key": "nigeria-xejet-crash",
+  "kind": "report",
+  "niche": "FLIGHT",
+  "src": "followup",
+  "tid": [
+   "nigeria",
+   "xejet"
+  ],
+  "tk": [
+   "145",
+   "authoritie",
+   "black",
+   "recovered",
+   "successfully",
+   "wreckage"
+  ],
+  "what": "Authorities have successfully recovered the black box from the wreckage of the XEJet Embraer ERJ-145 that crashed in Imo, Nigeria."
  }
 ]
