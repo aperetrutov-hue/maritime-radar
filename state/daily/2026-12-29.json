@@ -1,5 +1,5 @@
 {
- "ai_calls": 227,
+ "ai_calls": 232,
  "alerts": [],
  "blocked": [
   {
@@ -2646,6 +2646,13 @@
    "score": 25,
    "story": "ship-launches-2026",
    "title": "Chinese shipbuilder cuts steel for two Russian Arctic ice-class tugs",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "jindo-tanker-collision",
+   "title": "South Korea Arrests Seafarers on Negligence Charges After Tanker Collision",
    "us": false
   }
  ],
