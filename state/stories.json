@@ -6030,6 +6030,41 @@
   "topic": "Indonesia speedboat crash",
   "us": false
  },
+ "iran-tanker-collision": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-29T22:42:05+00:00",
+  "brk_score": 65,
+  "first_seen": "2026-12-29T22:42:05+00:00",
+  "headlines": [
+   "Iran announces the collision of three oil tankers..."
+  ],
+  "hot": null,
+  "last_seen": "2026-12-29T22:42:05+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQQlVPa3E1SkNwNk1ZR0o1OUVCMTR1REZBUkhuWnlSM1VRYkM5ZHNRQ1luX3phMV9ZN2hKVjNhZEtHZ2pBSlR5X0NrWnluSlJIRmMxR0tVUml4bThrckk4LWhnX2VKSXo4b2JteUY1RkMxcWpWTUhHTV92bFg3RTlNcmdGcmlTZ3d6WlViM3dsZ2dhVnBtQm54UHMzcTJEZ2JsLWxRWkE2OTVsY2RFc1ZmVzZFczJkc3dZTFB3XzRIM0hQcF9Cb2twWVFyZlE3QTBXU3NXZWMxZUZES1ZseWlGSmJaejFBMFBNM1dzOXlWNVFQME9nVnNsSVJnR3N4Zw?oc=5",
+   "published": "2026-12-29T14:21:58+00:00",
+   "title": "Iran announces the collision of three oil tankers..."
+  },
+  "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQQlVPa3E1SkNwNk1ZR0o1OUVCMTR1REZBUkhuWnlSM1VRYkM5ZHNRQ1luX3phMV9ZN2hKVjNhZEtHZ2pBSlR5X0NrWnluSlJIRmMxR0tVUml4bThrckk4LWhnX2VKSXo4b2JteUY1RkMxcWpWTUhHTV92bFg3RTlNcmdGcmlTZ3d6WlViM3dsZ2dhVnBtQm54UHMzcTJEZ2JsLWxRWkE2OTVsY2RFc1ZmVzZFczJkc3dZTFB3XzRIM0hQcF9Cb2twWVFyZlE3QTBXU3NXZWMxZUZES1ZseWlGSmJaejFBMFBNM1dzOXlWNVFQME9nVnNsSVJnR3N4Zw?oc=5",
+  "names": [],
+  "one_line": "Three oil tankers have collided off the coast of Iran.",
+  "recent": [
+   {
+    "published": "2026-12-29T14:21:58+00:00",
+    "source": "arabcanadanews.ca",
+    "trade": false
+   }
+  ],
+  "score": 65,
+  "sources": [
+   "arabcanadanews.ca"
+  ],
+  "title": "Iran announces the collision of three oil tankers...",
+  "topic": "Tanker collision Iran",
+  "us": false
+ },
  "japan-bus-crash": {
   "alerted": null,
   "big_sent": false,

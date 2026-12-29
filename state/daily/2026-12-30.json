@@ -1,5 +1,5 @@
 {
- "ai_calls": 12,
+ "ai_calls": 13,
  "alerts": [],
  "blocked": [
   {
@@ -11,6 +11,16 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Bulker hit running the Hormuz gauntlet while on first voyage under new owner"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Iran: Three tankers collide with mines in Strait of Hormuz"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Iran’s IRGC says three tankers exploded in Hormuz Strait after hitting mines"
   }
  ],
  "items": [
@@ -76,6 +86,13 @@
    "story": "new-york-harbor-boat-capsizing",
    "title": "Unlicensed boat operator pleads guilty in fatal New York Harbor capsizing",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "iran-tanker-collision",
+   "title": "Iran announces the collision of three oil tankers...",
+   "us": false
   }
  ],
  "morning_sent": false,
