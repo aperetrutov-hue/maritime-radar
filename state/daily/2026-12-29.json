@@ -1,5 +1,5 @@
 {
- "ai_calls": 79,
+ "ai_calls": 82,
  "alerts": [],
  "blocked": [
   {
@@ -186,6 +186,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Los Angeles-area Cuban Americans react to U.S. military strikes in Cuba"
+  },
+  {
+   "conf": 90,
+   "reason": "Attack on a vessel in a conflict-prone region.",
+   "title": "Indian Crew Member Dies After Strike on Vessel Diverted to Khor Fakkan"
   }
  ],
  "items": [
@@ -510,9 +515,37 @@
    "story": "mexican-navy-smuggling-seizure",
    "title": "China Coast Guard Rescues Malaysian Yacht and Finds Cocaine Cargo on Board",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "titanic-historical-reference",
+   "title": "Titanic Exhibition – Edinburgh -a dramatic and immersive voyage on board the iconic Ocean Liner",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "seoul-ship-collision-spill",
+   "title": "Bunker C Fuel from Jindo Tanker Collision Reaches Jeju, Polluting Gujwa-eup Coast",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "pune-tanker-collision",
+   "title": "Janwada water tanker runs over five people, leaves them critical",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "coast-guard-rescue-operation",
+   "title": "Italian firefighters rescue climbers stranded on mountains",
+   "us": false
   }
  ],
- "morning_sent": false,
+ "morning_sent": true,
  "world_sent": [
   "kashmir-avalanche-soldiers",
   "germany-building-collapse",

@@ -3,6 +3,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
+  "eff": 20,
   "first_seen": "2026-12-29T05:28:04+00:00",
   "headlines": [
    "Abandoned boat recovered from river and towed to marina"
@@ -36,7 +37,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": 16,
+  "eff": 27,
   "first_seen": "2026-12-26T08:26:58+00:00",
   "headlines": [
    "Fake-Flagged Container Ship Abandoned With $100,000 In Unpaid Crew Wages Leaves Chinese Waters",
@@ -74,7 +75,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": -24,
+  "eff": -34,
   "first_seen": "2026-12-22T09:13:50+00:00",
   "headlines": [
    "AD Ports Group buys South Korean containership for feeder routes"
@@ -112,7 +113,7 @@
   "breaking": true,
   "brk_at": "2026-12-23T14:52:38+00:00",
   "brk_score": 10,
-  "eff": 19,
+  "eff": 9,
   "first_seen": "2026-12-23T14:52:38+00:00",
   "headlines": [
    "Woman killed in Adyar tanker-scooter collision; rider dies by suicide",
@@ -150,7 +151,7 @@
   "breaking": true,
   "brk_at": "2026-12-22T12:20:15+00:00",
   "brk_score": 35,
-  "eff": -9,
+  "eff": -19,
   "first_seen": "2026-12-22T07:43:01+00:00",
   "headlines": [
    "3 killed as SUV hits stationary tanker, bus rams into it on fog-hit Agra-Lucknow Expressway",
@@ -193,6 +194,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
+  "eff": 10,
   "first_seen": "2026-12-28T21:38:16+00:00",
   "headlines": [
    "KT Tunstall shares footage of surprise concert aboard Southwest Airlines flight"
@@ -230,7 +232,7 @@
   "breaking": true,
   "brk_at": "2026-12-22T10:22:46+00:00",
   "brk_score": 65,
-  "eff": 11,
+  "eff": 1,
   "first_seen": "2026-12-22T10:22:46+00:00",
   "headlines": [
    "WATCH: Plumes of black smoke over port of Alicante after boat catches fire at docks due to 'faulty heater'"
@@ -266,7 +268,7 @@
   "breaking": true,
   "brk_at": "2026-12-23T01:12:33+00:00",
   "brk_score": 45,
-  "eff": -2,
+  "eff": -12,
   "first_seen": "2026-12-23T01:12:33+00:00",
   "headlines": [
    "Allure of the Seas Cuts Jan 10 Sailing to 4 Nights"
@@ -302,7 +304,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": -25,
+  "eff": -35,
   "first_seen": "2026-12-23T06:54:27+00:00",
   "headlines": [
    "Santa Claus Skips The Sleigh, Travels By Boat Along Amazon River To Reach Remote Brazilian Community"
@@ -330,7 +332,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": -16,
+  "eff": -26,
   "first_seen": "2026-12-23T05:16:40+00:00",
   "headlines": [
    "McDermott completes subsea installation campaign for Prio in Brazil's Campos Basin"
@@ -366,7 +368,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": 1,
+  "eff": -9,
   "first_seen": "2026-12-22T07:55:30+00:00",
   "headlines": [
    "American Heritage crew member sues American Cruise Lines",
@@ -406,7 +408,7 @@
   "breaking": true,
   "brk_at": "2026-12-14T06:08:54+00:00",
   "brk_score": 100,
-  "eff": 49,
+  "eff": 39,
   "first_seen": "2026-12-02T12:20:38+00:00",
   "headlines": [
    "American Heritage wreck to be removed from New Orleans in sections",
@@ -498,7 +500,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": -25,
+  "eff": -35,
   "first_seen": "2026-12-22T07:43:01+00:00",
   "headlines": [
    "Underwater archaeologists surveyed a Greek wreck; the 2,400-year-old cargo holds up to 650 amphorae from 2,400 years ago | World News"
@@ -534,7 +536,7 @@
   "breaking": true,
   "brk_at": "2026-12-28T22:46:45+00:00",
   "brk_score": 50,
-  "eff": 40,
+  "eff": 50,
   "first_seen": "2026-12-27T21:12:38+00:00",
   "headlines": [
    "They found 500 iron bars in the Danube that could have come from a shipwreck from 2,200 years ago",
@@ -579,7 +581,7 @@
   "brk_at": "2026-12-22T23:54:20+00:00",
   "brk_score": 65,
   "checked_old": null,
-  "eff": 17,
+  "eff": 7,
   "first_seen": "2026-12-22T23:54:20+00:00",
   "headlines": [
    "Russian Icebreaker Helps Two Chinese Icebreakers Escape From Fast Ice"
@@ -613,7 +615,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": -20,
+  "eff": -30,
   "first_seen": "2026-12-22T18:12:40+00:00",
   "headlines": [
    "Researchers Plan to Locate Wreck of Swedish Explorer's Ship in Antarctica"
@@ -647,7 +649,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": -34,
+  "eff": -44,
   "first_seen": "2026-12-22T08:34:50+00:00",
   "headlines": [
    "New helicopter brings rescue capabilities to eastern Arizona"
@@ -683,6 +685,7 @@
   "breaking": true,
   "brk_at": "2026-12-28T14:28:46+00:00",
   "brk_score": 25,
+  "eff": 23,
   "first_seen": "2026-12-28T12:31:34+00:00",
   "headlines": [
    "Several Injured as Bus Collides Head-On With Tanker in Assam’s Bongara",
@@ -732,7 +735,7 @@
   "breaking": true,
   "brk_at": "2026-12-22T07:46:35+00:00",
   "brk_score": 25,
-  "eff": -30,
+  "eff": -40,
   "first_seen": "2026-12-22T07:46:35+00:00",
   "headlines": [
    "Heavy rain and lightning hit Athens, as gale-force winds bring down trees and cause damage"
@@ -768,7 +771,7 @@
   "breaking": true,
   "brk_at": "2026-12-22T19:50:38+00:00",
   "brk_score": 10,
-  "eff": -40,
+  "eff": -50,
   "first_seen": "2026-12-22T19:50:38+00:00",
   "headlines": [
    "Fire alarm at Paces Ferry Road apartment complex, Atlanta GA"
@@ -802,7 +805,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": -28,
+  "eff": -38,
   "first_seen": "2026-12-23T01:12:33+00:00",
   "headlines": [
    "Where To Find Lost Items In Attack On Titan 3",
@@ -847,7 +850,7 @@
   "breaking": true,
   "brk_at": "2026-12-22T07:46:35+00:00",
   "brk_score": 35,
-  "eff": -7,
+  "eff": -18,
   "first_seen": "2026-12-22T07:46:35+00:00",
   "headlines": [
    "Aerial surveillance leads to illegal foreign fishing vessel apprehension off Western Australia",
@@ -888,7 +891,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": -28,
+  "eff": -38,
   "first_seen": "2026-12-24T12:03:17+00:00",
   "headlines": [
    "Karnataka's Sathya Shankar borrowed money under government scheme to buy autorickshaw at 18, drove it to"
@@ -926,7 +929,7 @@
   "breaking": true,
   "brk_at": "2026-12-29T00:14:31+00:00",
   "brk_score": 30,
-  "eff": 28,
+  "eff": 30,
   "first_seen": "2026-12-23T03:58:36+00:00",
   "headlines": [
    "Four bodies recovered after helicopter carrying construction materials crashes in Nepal's Dolakha",
@@ -981,7 +984,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": -34,
+  "eff": -44,
   "first_seen": "2026-12-22T20:39:25+00:00",
   "headlines": [
    "Taxiing Cessna 172 Hits Piper PA-28 That Was Holding Short"
@@ -1018,7 +1021,7 @@
   "brk_at": "2026-12-27T03:48:11+00:00",
   "brk_score": 65,
   "checked_old": null,
-  "eff": 59,
+  "eff": 49,
   "first_seen": "2026-12-27T03:48:11+00:00",
   "headlines": [
    "Bakauheni Ferry Aground for 7 Hours: All 666 Passengers Safe",
@@ -1059,7 +1062,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": 25,
+  "eff": 15,
   "first_seen": "2026-12-27T19:54:44+00:00",
   "headlines": [
    "The Baltic Express Makes for Safety in Vladivostok"
@@ -1095,7 +1098,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": -17,
+  "eff": -27,
   "first_seen": "2026-12-23T14:03:42+00:00",
   "headlines": [
    "Van Oord Completes 111-Monopile Installation Campaign at Baltica 2"
@@ -1131,7 +1134,7 @@
   "breaking": true,
   "brk_at": "2026-12-23T15:24:05+00:00",
   "brk_score": 35,
-  "eff": -6,
+  "eff": -16,
   "first_seen": "2026-12-22T21:32:23+00:00",
   "headlines": [
    "Coast Guard arrests 2 ‘smugglers’ with illegal cigarettes in Ctg",
@@ -1181,7 +1184,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": 73,
+  "eff": 72,
   "first_seen": "2026-12-26T01:47:00+00:00",
   "headlines": [
    "Bayesian Sailing Ship Sinking: Body of Hannah Lynch Found, Italy's Last Missing Person",
@@ -1223,7 +1226,7 @@
   "breaking": true,
   "brk_at": "2026-12-28T17:24:37+00:00",
   "brk_score": 65,
-  "eff": 56,
+  "eff": 64,
   "first_seen": "2026-12-23T14:52:38+00:00",
   "headlines": [
    "Christmas morning ferry to Vancouver Island delayed due to smoke rising from the vessel’s vehicle deck",
@@ -1276,7 +1279,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": -8,
+  "eff": -18,
   "first_seen": "2026-12-23T12:45:38+00:00",
   "headlines": [
    "Beirut port disaster: Six years later the case moves closer to trial"
@@ -1310,7 +1313,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": -18,
+  "eff": -28,
   "first_seen": "2026-12-22T17:23:53+00:00",
   "headlines": [
    "Belize City's Violent Weekend: Three Charged in Weapons Bust, While Grenade Blast and Killings Remain Unsolved",
@@ -1349,7 +1352,7 @@
   "brk_at": "2026-12-24T10:35:39+00:00",
   "brk_score": 65,
   "checked_old": null,
-  "eff": 48,
+  "eff": 38,
   "first_seen": "2026-12-24T03:05:51+00:00",
   "headlines": [
    "Coast Guard rescues 105 pilgrims after ferry gets stranded off Bengal coast",
@@ -1394,7 +1397,7 @@
   "breaking": true,
   "brk_at": "2026-12-22T16:44:31+00:00",
   "brk_score": 45,
-  "eff": -6,
+  "eff": -16,
   "first_seen": "2026-12-22T16:44:31+00:00",
   "headlines": [
    "Seven wedding guests drown in boat mishap",
@@ -1435,7 +1438,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": 28,
+  "eff": 18,
   "first_seen": "2026-12-26T02:26:02+00:00",
   "headlines": [
    "How Bering Sea Crab Boats Ride Out A Storm"
@@ -1471,7 +1474,7 @@
   "breaking": true,
   "brk_at": "2026-12-22T19:30:56+00:00",
   "brk_score": 40,
-  "eff": 9,
+  "eff": -1,
   "first_seen": "2026-12-22T01:24:46+00:00",
   "headlines": [
    "‘Serious injuries’ reported in tanker crash on Route 9 in Berlin",
@@ -1515,6 +1518,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
+  "eff": 80,
   "first_seen": "2026-12-28T14:19:21+00:00",
   "headlines": [],
   "hot": null,
@@ -1545,7 +1549,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": 13,
+  "eff": 3,
   "first_seen": "2026-12-24T21:58:36+00:00",
   "headlines": [
    "Black Rhino Wreck Reaches Final Phase as Transport Minister Inspects Douala Port Clearance",
@@ -1577,7 +1581,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": -16,
+  "eff": -26,
   "first_seen": "2026-12-23T05:16:40+00:00",
   "headlines": [
    "Behind the Scenes of Border Security From the Sky to the Sea – The Epoch Times"
@@ -1613,7 +1617,7 @@
   "breaking": true,
   "brk_at": "2026-12-27T03:09:35+00:00",
   "brk_score": 10,
-  "eff": 14,
+  "eff": 4,
   "first_seen": "2026-12-26T11:41:47+00:00",
   "headlines": [
    "Brazil Retirement Home Fire Kills 14",
@@ -1651,7 +1655,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": 20,
+  "eff": 10,
   "first_seen": "2026-12-24T05:03:01+00:00",
   "headlines": [
    "Brazilian Navy's fourth Riachuelo-class submarine completes first submerged navigation trial",
@@ -1691,7 +1695,7 @@
   "breaking": true,
   "brk_at": "2026-12-23T13:05:05+00:00",
   "brk_score": 60,
-  "eff": 29,
+  "eff": 19,
   "first_seen": "2026-12-22T12:00:31+00:00",
   "headlines": [
    "Corazul’s Buenavista Faces Second Arrest Order",
@@ -1739,7 +1743,7 @@
   "breaking": true,
   "brk_at": "2026-12-22T18:22:22+00:00",
   "brk_score": 65,
-  "eff": 15,
+  "eff": 5,
   "first_seen": "2026-12-22T18:22:22+00:00",
   "headlines": [
    "One dead and one missing after Burela speedboat capsizes"
@@ -1775,7 +1779,7 @@
   "breaking": true,
   "brk_at": "2026-12-22T07:46:35+00:00",
   "brk_score": 85,
-  "eff": 44,
+  "eff": 34,
   "first_seen": "2026-12-21T16:29:17+00:00",
   "headlines": [
    "All 23 Crew Rescued From Burning Tanker in Indian Ocean",
@@ -1812,7 +1816,7 @@
   "brk_at": "2026-12-22T20:49:06+00:00",
   "brk_score": 65,
   "checked_old": null,
-  "eff": 16,
+  "eff": 6,
   "first_seen": "2026-12-22T18:12:40+00:00",
   "headlines": [
    "South Korean fishing vessel sinks after collision off Busan coast",
@@ -1862,7 +1866,7 @@
   "breaking": true,
   "brk_at": "2026-12-27T05:25:56+00:00",
   "brk_score": 25,
-  "eff": 19,
+  "eff": 9,
   "first_seen": "2026-12-24T09:55:55+00:00",
   "headlines": [
    "Car crashes into chemical tanker in fog, killing 4: One injured; vehicle heading to Delhi from Mumbai",
@@ -1907,7 +1911,7 @@
   "breaking": true,
   "brk_at": "2026-12-28T07:18:39+00:00",
   "brk_score": 75,
-  "eff": 64,
+  "eff": 70,
   "first_seen": "2026-12-21T00:01:02+00:00",
   "headlines": [
    "CBP Intercepts Smuggling Boat With 31 Aboard Off Southern California Coast",
@@ -1960,7 +1964,7 @@
   "brk_at": "2026-12-22T00:06:36+00:00",
   "brk_score": 68,
   "checked_old": null,
-  "eff": 14,
+  "eff": 4,
   "first_seen": "2026-12-21T17:25:51+00:00",
   "headlines": [
    "A freighter lying 180 feet down off San Francisco since 1953 is leaking again, and more than 480 seabirds coated in its oil have washed ashore since November, from the same wreck crews sealed in 2002 after pumping out 85,000 gallons",
@@ -2012,7 +2016,7 @@
   "brk_at": "2026-12-21T21:29:59+00:00",
   "brk_score": 65,
   "checked_old": null,
-  "eff": 21,
+  "eff": 11,
   "first_seen": "2026-12-21T21:29:59+00:00",
   "headlines": [
    "Adored California elementary school teacher dies on cruise ship after warning from family",
@@ -2054,7 +2058,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": -42,
+  "eff": -52,
   "first_seen": "2026-12-22T14:47:30+00:00",
   "headlines": [
    "Historic brass bear finds new home after 'California Welcome Center' closes in Anderson"
@@ -2090,7 +2094,7 @@
   "breaking": true,
   "brk_at": "2026-12-21T15:18:43+00:00",
   "brk_score": 10,
-  "eff": -30,
+  "eff": -40,
   "first_seen": "2026-12-21T11:24:13+00:00",
   "headlines": [
    "Crews work to put out flames at abandoned building in Camden",
@@ -2126,6 +2130,7 @@
   "breaking": true,
   "brk_at": "2026-12-28T10:24:45+00:00",
   "brk_score": 10,
+  "eff": 6,
   "first_seen": "2026-12-28T10:24:45+00:00",
   "headlines": [
    "Concert Turns to Nightmare: Stampede in Cameroon Claims 21 Young Lives"
@@ -2159,7 +2164,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": 8,
+  "eff": -2,
   "first_seen": "2026-12-22T13:58:48+00:00",
   "headlines": [
    "Two die at scene in fatal rear end crash in Cancun",
@@ -2199,7 +2204,7 @@
   "breaking": true,
   "brk_at": "2026-12-25T15:51:43+00:00",
   "brk_score": 85,
-  "eff": 85,
+  "eff": 82,
   "first_seen": "2026-12-02T12:20:38+00:00",
   "headlines": [
    "Environmental Disaster Averted as 7,000 Tonnes of Diesel Removed from Capsized Tanker in Cartagena",
@@ -2271,7 +2276,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": -34,
+  "eff": -44,
   "first_seen": "2026-12-24T08:08:39+00:00",
   "headlines": [
    "Cardiff Council approves fire safety works for well-known residential development"
@@ -2301,7 +2306,7 @@
   "breaking": true,
   "brk_at": "2026-12-24T15:27:59+00:00",
   "brk_score": 75,
-  "eff": 44,
+  "eff": 34,
   "first_seen": "2026-12-19T23:46:53+00:00",
   "headlines": [
    "10 sailors rescued after a ship ran aground in Istanbul",
@@ -2338,7 +2343,7 @@
   "breaking": true,
   "brk_at": "2026-12-24T18:13:57+00:00",
   "brk_score": 85,
-  "eff": 55,
+  "eff": 45,
   "first_seen": "2026-12-08T03:59:27+00:00",
   "headlines": [
    "Raging Turkish Black Sea storm grounds ship as 15 seafarers rescued",
@@ -2387,7 +2392,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": -27,
+  "eff": -37,
   "first_seen": "2026-12-23T12:55:22+00:00",
   "headlines": [
    "Del Mar-Carmel Valley Homeowners Warned About Storm Repair Scams"
@@ -2415,7 +2420,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": -23,
+  "eff": -33,
   "first_seen": "2026-12-24T12:03:17+00:00",
   "headlines": [
    "Two Cattle Smugglers Arrested With Two Smuggled Cattle in Kokrajhar"
@@ -2449,7 +2454,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": -35,
+  "eff": -45,
   "first_seen": "2026-12-24T06:11:41+00:00",
   "headlines": [
    "Cavorite X7 hides its lift fans to fly like a plane"
@@ -2483,7 +2488,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": -1,
+  "eff": -11,
   "first_seen": "2026-12-24T17:34:53+00:00",
   "headlines": [
    "Celebrity Ascent Is the Caribbean Cruise Ship of the Year for 2026"
@@ -2519,7 +2524,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": -10,
+  "eff": -20,
   "first_seen": "2026-12-23T19:26:13+00:00",
   "headlines": [
    "Puerto Madryn Marks First of Seven Celebrity Equinox Visits"
@@ -2557,7 +2562,7 @@
   "breaking": true,
   "brk_at": "2026-12-24T02:46:18+00:00",
   "brk_score": 60,
-  "eff": 23,
+  "eff": 13,
   "first_seen": "2026-12-24T02:46:18+00:00",
   "headlines": [
    "Baldwin Man Missing After Boat Capsizes in Charenton Canal"
@@ -2591,7 +2596,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "eff": 35,
+  "eff": 25,
   "first_seen": "2026-12-26T18:02:30+00:00",
   "headlines": [
    "Charisma Boat Sinks at Ala Wai Harbor, Honolulu"
@@ -2621,7 +2626,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": -32,
+  "eff": -42,
   "first_seen": "2026-12-22T13:09:34+00:00",
   "headlines": [
    "Titanic Survivor Who Returned as a Hero at Dunkirk Charles Lightollers Incredible Story(720P_HD)"
@@ -2657,7 +2662,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": 28,
+  "eff": 18,
   "first_seen": "2026-12-27T14:03:18+00:00",
   "headlines": [
    "Months after fatal charter boat sinking, vessel remains on ocean floor: RCMP"
@@ -2691,7 +2696,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": 53,
+  "eff": 43,
   "first_seen": "2026-12-25T16:32:32+00:00",
   "headlines": [],
   "hot": null,
@@ -2725,7 +2730,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": -21,
+  "eff": -31,
   "first_seen": "2026-12-22T16:44:31+00:00",
   "headlines": [
    "Shedd Aquarium and Urban Rivers team up to remove sunken boats from the Chicago River"
@@ -2761,7 +2766,7 @@
   "breaking": true,
   "brk_at": "2026-12-26T14:37:12+00:00",
   "brk_score": 40,
-  "eff": 28,
+  "eff": 18,
   "first_seen": "2026-12-26T14:37:12+00:00",
   "headlines": [
    "A 74-foot yacht that a Chicago man bought for scrap value and spent five years turning into a home now sits half-sunk in a canal off the Chicago River, and after two other wrecks nearby were cut up and hauled out, the city's aquarium wants to talk about his"
@@ -2797,7 +2802,7 @@
   "breaking": true,
   "brk_at": "2026-12-23T01:12:33+00:00",
   "brk_score": 45,
-  "eff": -2,
+  "eff": -12,
   "first_seen": "2026-12-23T01:12:33+00:00",
   "headlines": [
    "Chinese vessel leaves 115-kilometer oil slick off Chilean coast, providing evidence of increased IUU presence"
@@ -2831,7 +2836,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "eff": 45,
+  "eff": 39,
   "first_seen": "2026-12-28T05:11:07+00:00",
   "headlines": [
    "Fog strands ferry in Chilika with 50 on board"
@@ -2861,6 +2866,7 @@
   "breaking": true,
   "brk_at": "2026-12-29T01:03:29+00:00",
   "brk_score": 45,
+  "eff": 45,
   "first_seen": "2026-12-29T01:03:29+00:00",
   "headlines": [
    "After a Sudden Sinking, China Warns of Risk of Bulk Cargo Liquefaction"
@@ -2897,7 +2903,7 @@
   "brk_at": "2026-12-28T10:05:20+00:00",
   "brk_score": 65,
   "checked_old": null,
-  "eff": 62,
+  "eff": 61,
   "first_seen": "2026-12-24T15:27:59+00:00",
   "headlines": [
    "Four Malaysians rescued by China Coast Guard after yacht breaks down in South China Sea",
@@ -2950,7 +2956,7 @@
   "breaking": true,
   "brk_at": "2026-12-26T07:48:02+00:00",
   "brk_score": 25,
-  "eff": 30,
+  "eff": 20,
   "first_seen": "2026-12-21T10:37:21+00:00",
   "headlines": [
    "China launches expedition to study deep-sea habitats in Indian Ocean",
@@ -3016,7 +3022,7 @@
   "breaking": true,
   "brk_at": "2026-12-24T14:38:14+00:00",
   "brk_score": 55,
-  "eff": 23,
+  "eff": 13,
   "first_seen": "2026-12-24T14:38:14+00:00",
   "headlines": [
    "7 missing after fishing boat capsizes off northeast China",
@@ -3063,7 +3069,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": -7,
+  "eff": -17,
   "first_seen": "2026-12-22T14:47:30+00:00",
   "headlines": [
    "China looked at the lifebuoy — a design unchanged for a century — and said \"what if it flew.\" Takes off vertically from shore, flies 43km/h over reefs and shallows, lands on the water, then turns into a jet-powered rescue boat. Holds two adults, tows 300kg, runs"
@@ -3150,7 +3156,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": -27,
+  "eff": -37,
   "first_seen": "2026-12-22T13:09:34+00:00",
   "headlines": [
    "Jacques Cousteau Made the 1944 Chuuk Lagoon Wrecks Famous, and Some Sailors Who Went Down with Them Are Still on Board"
@@ -3186,7 +3192,7 @@
   "breaking": true,
   "brk_at": "2026-12-23T21:22:57+00:00",
   "brk_score": 10,
-  "eff": -29,
+  "eff": -39,
   "first_seen": "2026-12-23T20:14:50+00:00",
   "headlines": [
    "Clark County fire engine rolls over on snowy road",
@@ -3223,7 +3229,7 @@
   "breaking": true,
   "brk_at": "2026-12-28T19:02:16+00:00",
   "brk_score": 85,
-  "eff": 39,
+  "eff": 88,
   "first_seen": "2026-12-04T14:19:17+00:00",
   "headlines": [
    "US Coast Guard seizes nearly 150 tons of cocaine in Pacific over 16 months",
@@ -3290,7 +3296,7 @@
   "brk_at": "2026-12-28T11:52:38+00:00",
   "brk_score": 85,
   "checked_old": "2026-06-23T07:00:00+00:00",
-  "eff": 30,
+  "eff": 82,
   "first_seen": "2026-12-07T00:30:47+00:00",
   "headlines": [
    "Carnival Sunrise Airlift Unfolds Night Before Miami Return",
@@ -3419,6 +3425,7 @@
   "breaking": true,
   "brk_at": "2026-12-28T18:23:12+00:00",
   "brk_score": 65,
+  "eff": 65,
   "first_seen": "2026-12-28T18:23:12+00:00",
   "headlines": [
    "Coast Guard Rescues Two Teenagers From Disabled Vessel in Ohio"
@@ -3454,27 +3461,23 @@
   "breaking": true,
   "brk_at": "2026-12-28T23:45:12+00:00",
   "brk_score": 65,
+  "eff": 65,
   "first_seen": "2026-12-28T23:45:12+00:00",
   "headlines": [
-   "watch this rescue mission"
+   "watch this rescue mission",
+   "Italian firefighters rescue climbers stranded on mountains"
   ],
   "hot": null,
-  "last_seen": "2026-12-28T23:45:12+00:00",
+  "last_seen": "2026-12-29T06:53:41+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOek1aaFlraGFVX0lqbGJPQWozVkRObGZMNE9uZm9Pa3JMbDE5WUdVVEEwcGNsZ1RfbjhrdGNmSjlKTDExQTcxWGVrbUx4QVFiMWNVTFM0VFVjNGhLV0ZjLTNwVWo4ZEhNOE1iTWZxYXZiNURlc3Y5cU1rT3dpdUYyR2V3MXFNZzBkYktkcXk4NzFqWVY5?oc=5",
-   "published": "2026-12-28T13:01:07+00:00",
-   "title": "watch this rescue mission"
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbGJCc1RIbVN6MlMtMDhmY3JCbEFvTHZ3a1pseTVYT0FSbW9DSmRMZy1XY1MxNGNDT3AzQm01ODVqZ3BodlV1SjdvTUc1Z25lVE10aU5mMjFmc1p6UVdrcVJKMTVTWkE5a0pQQkZPT3NCTXBtNkNwcmZHQW82UHNqc01GcjJLZWxwUi1RUU9pamt5TTZ5eWk0cElURDFQbGlsLXV2YjlDLUJqNHM5Vk5pR3F3YnhPSkN6TlFB?oc=5",
+   "published": "2026-12-28T14:27:50+00:00",
+   "title": "Italian firefighters rescue climbers stranded on mountains"
   },
   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOek1aaFlraGFVX0lqbGJPQWozVkRObGZMNE9uZm9Pa3JMbDE5WUdVVEEwcGNsZ1RfbjhrdGNmSjlKTDExQTcxWGVrbUx4QVFiMWNVTFM0VFVjNGhLV0ZjLTNwVWo4ZEhNOE1iTWZxYXZiNURlc3Y5cU1rT3dpdUYyR2V3MXFNZzBkYktkcXk4NzFqWVY5?oc=5",
   "names": [],
   "one_line": "Footage shows a rescue mission being conducted by emergency responders.",
-  "recent": [
-   {
-    "published": "2026-12-28T13:01:07+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
+  "recent": [],
   "score": 65,
   "sources": [
    "NewsBreak: Local News & Alerts"
@@ -3489,7 +3492,7 @@
   "breaking": true,
   "brk_at": "2026-12-28T21:09:04+00:00",
   "brk_score": 65,
-  "eff": 41,
+  "eff": 65,
   "first_seen": "2026-12-27T09:00:49+00:00",
   "headlines": [
    "News - Coast Guard rescues 2 teenagers from disabled vessel in Sandusky Bay",
@@ -3535,6 +3538,7 @@
   "breaking": true,
   "brk_at": "2026-12-29T02:31:38+00:00",
   "brk_score": 30,
+  "eff": 30,
   "first_seen": "2026-12-28T21:38:16+00:00",
   "headlines": [
    "Another coastal storm hits Hampton Roads",
@@ -3576,7 +3580,7 @@
   "breaking": true,
   "brk_at": "2026-12-22T07:46:35+00:00",
   "brk_score": 15,
-  "eff": -35,
+  "eff": -45,
   "first_seen": "2026-12-21T19:12:59+00:00",
   "headlines": [
    "Columbia County crews battling townhouse fire",
@@ -3616,7 +3620,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": -49,
+  "eff": -59,
   "first_seen": "2026-12-22T21:32:23+00:00",
   "headlines": [
    "5 Best Indoor Grills of 2026: Top Picks for Every Kitchen"
@@ -3652,7 +3656,7 @@
   "breaking": true,
   "brk_at": "2026-12-28T12:41:19+00:00",
   "brk_score": 85,
-  "eff": 95,
+  "eff": 92,
   "first_seen": "2026-12-26T20:38:06+00:00",
   "headlines": [
    "Coral Princess overboard: Person reportedly rescued in Florida",
@@ -3695,7 +3699,7 @@
   "breaking": true,
   "brk_at": "2026-12-28T05:40:24+00:00",
   "brk_score": 65,
-  "eff": 65,
+  "eff": 62,
   "first_seen": "2026-12-25T10:49:07+00:00",
   "headlines": [
    "Coron Tour Boat Sinks: All 22 Rescued Off Palawan",
@@ -3744,7 +3748,7 @@
   "brk_at": "2026-12-13T23:42:22+00:00",
   "brk_score": 92,
   "checked_old": null,
-  "eff": 45,
+  "eff": 35,
   "first_seen": "2026-12-07T19:54:35+00:00",
   "headlines": [
    "Missing Hungarian cruise passenger may have travelled using someone else’s passport",
@@ -3830,7 +3834,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": -30,
+  "eff": -40,
   "first_seen": "2026-12-22T07:46:35+00:00",
   "headlines": [
    "Costa Serena cruise ship makes first call at Puerto Madryn, Chubut"
@@ -3866,7 +3870,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": -30,
+  "eff": -40,
   "first_seen": "2026-12-23T19:26:13+00:00",
   "headlines": [
    "Before the 2008 Covina Attack, the Ortegas Hosted a Family Party Every Christmas Eve"
@@ -3894,7 +3898,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": -37,
+  "eff": -47,
   "first_seen": "2026-12-23T01:12:33+00:00",
   "headlines": [
    "John Pawson’s Bold Redesign of a Sub-Penthouse in England’s Historic Cromwell Tower"
@@ -3924,7 +3928,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": -17,
+  "eff": -27,
   "first_seen": "2026-12-23T12:55:22+00:00",
   "headlines": [
    "Carnival Crew Help Bring 400 Christmas Gifts to Children in Vanuatu and New Caledonia"
@@ -3958,7 +3962,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": -11,
+  "eff": -21,
   "first_seen": "2026-12-22T17:23:53+00:00",
   "headlines": [
    "Woman arrested for allegedly falsifying Medicaid work hours on a Carnival cruise",
@@ -4008,7 +4012,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": 39,
+  "eff": 40,
   "first_seen": "2026-12-27T03:28:50+00:00",
   "headlines": [
    "MSC Adjusts Seaview Itineraries in South America Due to Technical Issue",
@@ -4123,7 +4127,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": 54,
+  "eff": 44,
   "first_seen": "2026-12-22T09:33:23+00:00",
   "headlines": [
    "Stepbrother charged with murder, sex abuse in teen girl's cruise ship death: DOJ",
@@ -4177,7 +4181,7 @@
   "breaking": true,
   "brk_at": "2026-12-24T23:55:46+00:00",
   "brk_score": 65,
-  "eff": 62,
+  "eff": 52,
   "first_seen": "2026-12-23T18:46:57+00:00",
   "headlines": [
    "Officials in Arizona, Georgia monitoring some hantavirus cruise ship passengers who have returned to US",
@@ -4213,7 +4217,7 @@
   "breaking": true,
   "brk_at": "2026-12-28T17:24:37+00:00",
   "brk_score": 55,
-  "eff": 49,
+  "eff": 65,
   "first_seen": "2026-12-24T14:19:36+00:00",
   "headlines": [
    "Cruise News Today: $23,000 Rolex Theft Arrest, Ship Flooding and NCL Deployment Changes",
@@ -4281,7 +4285,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": 18,
+  "eff": 8,
   "first_seen": "2026-12-24T14:19:36+00:00",
   "headlines": [
    "I sailed on Royal Caribbean's oldest megaship. I was surprised by how it compares to its newest ships",
@@ -4329,7 +4333,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": -10,
+  "eff": -20,
   "first_seen": "2026-12-22T07:46:35+00:00",
   "headlines": [
    "Huge new Southampton cruise ship among nine launches worldwide in 2027",
@@ -4371,7 +4375,7 @@
   "breaking": true,
   "brk_at": "2026-12-24T22:37:30+00:00",
   "brk_score": 95,
-  "eff": 87,
+  "eff": 77,
   "first_seen": "2026-12-24T15:27:59+00:00",
   "headlines": [
    "Moment giant wave smashes into cruise ship off Taiwan",
@@ -4414,7 +4418,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "eff": -7,
+  "eff": -17,
   "first_seen": "2026-12-22T21:32:23+00:00",
   "headlines": [
    "PM Modi Meets Captain Smit Machchhar, Praises His Courage",
@@ -4493,7 +4497,7 @@
   "breaking": true,
   "brk_at": "2026-12-27T15:41:01+00:00",
   "brk_score": 30,
-  "eff": 30,
+  "eff": 21,
   "first_seen": "2026-12-23T22:41:18+00:00",
   "headlines": [
    "Motor vehicle crash on LBJ Freeway eastbound, Dallas TX",
@@ -4528,7 +4532,7 @@
   "breaking": true,
   "brk_at": "2026-12-26T04:52:34+00:00",
   "brk_score": 45,
-  "eff": 29,
+  "eff": 45,
   "first_seen": "2026-12-26T04:52:34+00:00",
   "headlines": [
    "Damaged oil tanker",
@@ -4564,7 +4568,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": -45,
+  "eff": -55,
   "first_seen": "2026-12-22T07:46:35+00:00",
   "headlines": [
    "Dark web investigation leads to guilty plea from Minneapolis man"
@@ -4592,7 +4596,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "eff": 20,
+  "eff": 10,
   "first_seen": "2026-12-27T06:05:06+00:00",
   "headlines": [
    "4 killed in Rajasthan’s Dausa as car hits chemical tanker"
@@ -4620,7 +4624,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": 30,
+  "eff": 28,
   "first_seen": "2026-12-27T13:53:28+00:00",
   "headlines": [
    "At cold seeps in Pacific trenches, tube worms and mussels live crammed together at up to 5,000 per square meter",
@@ -4662,7 +4666,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": -19,
+  "eff": -29,
   "first_seen": "2026-12-24T21:58:36+00:00",
   "headlines": [
    "Video: Did This Company Really Revive the Dire Wolf?"
@@ -4696,7 +4700,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "eff": 21,
+  "eff": 11,
   "first_seen": "2026-12-23T20:14:50+00:00",
   "headlines": [
    "Disney Wish Turns Around Shortly After Leaving Port Canaveral"
@@ -4726,7 +4730,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": -35,
+  "eff": -45,
   "first_seen": "2026-12-22T07:46:35+00:00",
   "headlines": [
    "Dominican Republic reports record drug seizures in street raids"
@@ -4760,7 +4764,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": -37,
+  "eff": -47,
   "first_seen": "2026-12-23T01:12:33+00:00",
   "headlines": [
    "Making A Sub-250 Gram Long-Range Flying Wing Drone"
@@ -4874,7 +4878,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": 26,
+  "eff": 16,
   "first_seen": "2026-12-26T04:52:34+00:00",
   "headlines": [
    "Photos: Orca pay a Christmas Day visit to Dunedin waters",
@@ -4910,7 +4914,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": -34,
+  "eff": -44,
   "first_seen": "2026-12-23T09:10:51+00:00",
   "headlines": [
    "Nonprofit supports East Hartford restaurant recover after fire"
@@ -4944,7 +4948,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": -41,
+  "eff": -51,
   "first_seen": "2026-12-22T17:23:53+00:00",
   "headlines": [
    "Easthampton Reopens Ferry Street After 78 Days of Repairs Following 30-Foot-Deep Sinkhole"
@@ -4981,7 +4985,7 @@
   "brk_at": "2026-12-28T01:26:47+00:00",
   "brk_score": 65,
   "checked_old": null,
-  "eff": 65,
+  "eff": 58,
   "first_seen": "2026-12-28T00:20:18+00:00",
   "headlines": [
    "Boat sinks off northern Ecuador, leaving at least 6 dead, 3 missing",
@@ -5036,7 +5040,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": 13,
+  "eff": 3,
   "first_seen": "2026-12-26T13:19:24+00:00",
   "headlines": [
    "DMW assures assistance to family of deceased M/T Elka Cosmos seafarer"
@@ -5111,7 +5115,7 @@
   "brk_at": "2026-12-24T06:40:40+00:00",
   "brk_score": 65,
   "checked_old": null,
-  "eff": 30,
+  "eff": 20,
   "first_seen": "2026-12-24T02:46:18+00:00",
   "headlines": [
    "Men await rescue on top of capsized boat in Everglades",
@@ -5157,7 +5161,7 @@
   "brk_at": "2026-12-22T12:20:15+00:00",
   "brk_score": 65,
   "checked_old": null,
-  "eff": 12,
+  "eff": 2,
   "first_seen": "2026-12-21T10:37:21+00:00",
   "headlines": [
    "Faroese newbuild suffers engine-room fire in Tórshavn",
@@ -5206,7 +5210,7 @@
   "breaking": true,
   "brk_at": "2026-12-27T03:48:11+00:00",
   "brk_score": 40,
-  "eff": 40,
+  "eff": 32,
   "first_seen": "2026-12-27T03:48:11+00:00",
   "headlines": [
    "PCG seeks family of Filipino fisherman found near Indonesian waters",
@@ -5244,7 +5248,7 @@
   "breaking": true,
   "brk_at": "2026-12-26T23:14:58+00:00",
   "brk_score": 30,
-  "eff": 22,
+  "eff": 28,
   "first_seen": "2026-12-26T23:14:58+00:00",
   "headlines": [
    "Fisherman rescues sea turtle in Romblon",
@@ -5274,7 +5278,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "eff": -18,
+  "eff": -28,
   "first_seen": "2026-12-22T23:15:05+00:00",
   "headlines": [
    "Ice skater rescued from Flagstaff Lake after falling into water"
@@ -5302,7 +5306,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": 9,
+  "eff": -1,
   "first_seen": "2026-12-24T15:27:59+00:00",
   "headlines": [
    "While Mark Zuckerberg is likely on diaper duty with baby Leo, his 75-strong superyacht crew is 8,500 miles away near Thailand's full moon party waters enjoying all the comforts of his $400M Launchpad superyacht and its support ship Wingman"
@@ -5338,7 +5342,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": 1,
+  "eff": -9,
   "first_seen": "2026-12-24T21:58:36+00:00",
   "headlines": [
    "Galeb opens as a museum: restoration cost exceeded 17 million euros"
@@ -5376,7 +5380,7 @@
   "breaking": true,
   "brk_at": "2026-12-24T17:24:59+00:00",
   "brk_score": 30,
-  "eff": -1,
+  "eff": -11,
   "first_seen": "2026-12-24T14:19:36+00:00",
   "headlines": [
    "Man Tased at Gas Pump Lights on Fire but End Up Alright",
@@ -5421,7 +5425,7 @@
   "breaking": true,
   "brk_at": "2026-12-28T17:24:37+00:00",
   "brk_score": 45,
-  "eff": 45,
+  "eff": 44,
   "first_seen": "2026-12-27T01:22:08+00:00",
   "headlines": [
    "Waking up to your entire home underwater is heartbreaking. A state of emergency is now in effect after major flooding hit Douglas, Georgia—keeping everyone affected in our thoughts. Stay safe out there. #GeorgiaFlooding #DouglasGA",
@@ -5461,7 +5465,7 @@
   "breaking": true,
   "brk_at": "2026-12-24T05:32:48+00:00",
   "brk_score": 65,
-  "eff": 29,
+  "eff": 19,
   "first_seen": "2026-12-24T05:32:48+00:00",
   "headlines": [
    "Emergency crews rush to the Georgia Queen in Savannah"
@@ -5497,7 +5501,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": 26,
+  "eff": 16,
   "first_seen": "2026-12-26T08:26:58+00:00",
   "headlines": [
    "Marshall Islands-Flagged Ship Barred From Sailing After Damaging 30 Metres Of German Pier"
@@ -5534,6 +5538,7 @@
   "brk_at": "2026-12-29T04:08:37+00:00",
   "brk_score": 75,
   "checked_old": null,
+  "eff": 75,
   "first_seen": "2026-12-28T12:21:49+00:00",
   "headlines": [
    "255 New BYD Cars Burn At Spanish Port After Storm Diane Batters Gijón",
@@ -5571,7 +5576,7 @@
   "breaking": true,
   "brk_at": "2026-12-26T05:41:06+00:00",
   "brk_score": 10,
-  "eff": 0,
+  "eff": -11,
   "first_seen": "2026-12-25T10:49:07+00:00",
   "headlines": [
    "Person fighting for life after Christmas morning collision in Glouchestshire",
@@ -5614,7 +5619,7 @@
   "breaking": true,
   "brk_at": "2026-12-22T07:43:01+00:00",
   "brk_score": 10,
-  "eff": -45,
+  "eff": -55,
   "first_seen": "2026-12-22T07:43:01+00:00",
   "headlines": [
    "Massive fire damages Ocean View Golf Course"
@@ -5650,7 +5655,7 @@
   "breaking": true,
   "brk_at": "2026-12-22T07:46:35+00:00",
   "brk_score": 20,
-  "eff": -35,
+  "eff": -45,
   "first_seen": "2026-12-22T07:46:35+00:00",
   "headlines": [
    "Greater Noida fog chaos: Multiple vehicles collide on Dadri Bypass, several injured | Watch"
@@ -5684,7 +5689,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": -20,
+  "eff": -30,
   "first_seen": "2026-12-22T07:55:30+00:00",
   "headlines": [
    "Greek company fined $2m after oily discharge offences"
@@ -5762,7 +5767,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": -31,
+  "eff": -41,
   "first_seen": "2026-12-22T14:47:30+00:00",
   "headlines": [
    "Car fire call found to be overheated vehicle, Groton CT",
@@ -5804,7 +5809,7 @@
   "breaking": true,
   "brk_at": "2026-12-27T08:21:40+00:00",
   "brk_score": 30,
-  "eff": 26,
+  "eff": 16,
   "first_seen": "2026-12-27T08:21:40+00:00",
   "headlines": [
    "Rangia Youth Killed as Water Tanker Hits Two-Wheeler in Guwahati’s Ganeshguri"
@@ -5838,7 +5843,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": 34,
+  "eff": 24,
   "first_seen": "2026-12-22T17:43:26+00:00",
   "headlines": [
    "Egyptian survivors recount how the Halima sank after calling for assistance at the port of Mariel",
@@ -5885,7 +5890,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": -30,
+  "eff": -40,
   "first_seen": "2026-12-23T18:46:57+00:00",
   "headlines": [
    "Hamden crime scene unit joins Whitney Avenue crash investigation"
@@ -5915,7 +5920,7 @@
   "breaking": true,
   "brk_at": "2026-12-28T03:23:36+00:00",
   "brk_score": 45,
-  "eff": 45,
+  "eff": 44,
   "first_seen": "2026-12-28T03:23:36+00:00",
   "headlines": [
    "Worker Falls to His Death During Block Transport at Hanwha Ocean Geoje",
@@ -5958,7 +5963,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "eff": -21,
+  "eff": -31,
   "first_seen": "2026-12-22T17:23:53+00:00",
   "headlines": [
    "Harrison, NY police open fire on \"intended subject\""
@@ -6093,7 +6098,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": 27,
+  "eff": 17,
   "first_seen": "2026-12-24T19:32:20+00:00",
   "headlines": [
    "“Something sticking out from the seaweed” leads divers to rare 1495 chainmail",
@@ -6309,7 +6314,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": 39,
+  "eff": 29,
   "first_seen": "2026-12-25T17:29:21+00:00",
   "headlines": [
    "Sunken treasure of HMS Victory could be recovered after nearly 300 years",
@@ -6368,7 +6373,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": -12,
+  "eff": -22,
   "first_seen": "2026-12-23T13:05:05+00:00",
   "headlines": [
    "World’s Largest Offshore Wind Farm Hornsea 3 Sends First Power To UK Grid"
@@ -6404,7 +6409,7 @@
   "breaking": true,
   "brk_at": "2026-12-23T05:55:34+00:00",
   "brk_score": 30,
-  "eff": -6,
+  "eff": -16,
   "first_seen": "2026-12-22T16:44:31+00:00",
   "headlines": [
    "Overturned tanker on IH-45 blocking exit ramp, frontage road lanes at Longstreet, Houston TranStar cameras show",
@@ -6443,7 +6448,7 @@
   "breaking": true,
   "brk_at": "2026-12-24T22:47:31+00:00",
   "brk_score": 20,
-  "eff": 5,
+  "eff": -5,
   "first_seen": "2026-12-23T15:24:05+00:00",
   "headlines": [
    "2.4-magnitude earthquake hits Hudson Valley; did Long Island feel the jolt?",
@@ -6474,7 +6479,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "eff": -7,
+  "eff": -17,
   "first_seen": "2026-12-23T23:20:48+00:00",
   "headlines": [
    "Fundraiser Started for Family of Mom Killed in Fiery Wreck on I-15",
@@ -6508,7 +6513,7 @@
   "breaking": true,
   "brk_at": "2026-12-26T21:47:16+00:00",
   "brk_score": 20,
-  "eff": 11,
+  "eff": 1,
   "first_seen": "2026-12-26T19:30:02+00:00",
   "headlines": [
    "Vehicle with hazard lights on along southbound I-5, Tracy CA",
@@ -6546,7 +6551,7 @@
   "breaking": true,
   "brk_at": "2026-12-27T20:33:41+00:00",
   "brk_score": 30,
-  "eff": 30,
+  "eff": 21,
   "first_seen": "2026-12-24T15:27:59+00:00",
   "headlines": [
    "Woman dies after Christmas Eve crash with propane tanker",
@@ -6594,7 +6599,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": -23,
+  "eff": -33,
   "first_seen": "2026-12-22T12:40:17+00:00",
   "headlines": [
    "India completes its first LNG and ammonia ship-to-ship transfers"
@@ -6692,7 +6697,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": -27,
+  "eff": -37,
   "first_seen": "2026-12-23T01:12:33+00:00",
   "headlines": [
    "India’s aging submarine fleet"
@@ -6720,7 +6725,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": -23,
+  "eff": -33,
   "first_seen": "2026-12-21T13:04:53+00:00",
   "headlines": [
    "Indian Coast Guard Inducts Samudra Prachet, Its Second Indigenous Pollution Control Vessel",
@@ -6763,7 +6768,7 @@
   "breaking": true,
   "brk_at": "2026-12-22T07:55:30+00:00",
   "brk_score": 75,
-  "eff": 20,
+  "eff": 10,
   "first_seen": "2026-12-21T16:18:20+00:00",
   "headlines": [
    "All 23 Crew Rescued From Burning Tanker in Indian Ocean",
@@ -6803,7 +6808,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": -41,
+  "eff": -51,
   "first_seen": "2026-12-22T16:44:31+00:00",
   "headlines": [
    "Indonesia charges schoolgirls in fatal bullying case"
@@ -6839,7 +6844,7 @@
   "breaking": true,
   "brk_at": "2026-12-28T13:10:47+00:00",
   "brk_score": 95,
-  "eff": 56,
+  "eff": 93,
   "first_seen": "2026-12-16T12:40:19+00:00",
   "headlines": [
    "Indonesia resumes search for 53 shipwreck victims missing since Sept",
@@ -6887,7 +6892,7 @@
   "breaking": true,
   "brk_at": "2026-12-27T06:05:06+00:00",
   "brk_score": 20,
-  "eff": 22,
+  "eff": 45,
   "first_seen": "2026-12-27T06:05:06+00:00",
   "headlines": [
    "LANDSLIDE CAUGHT ON CAMERA IN INDONESIA A dramatic landslide was captured on surveillance video in West Sumatra, Indonesia, on Christmas Day, December 25. The footage shows a section of land collapsing near a roadway, sending...",
@@ -6921,7 +6926,7 @@
   "breaking": true,
   "brk_at": "2026-12-29T01:22:45+00:00",
   "brk_score": 60,
-  "eff": 43,
+  "eff": 60,
   "first_seen": "2026-12-24T23:07:01+00:00",
   "headlines": [
    "Man killed in Burela boat capsize was 27-year-old from Santander",
@@ -6972,7 +6977,7 @@
   "breaking": true,
   "brk_at": "2026-12-24T08:57:13+00:00",
   "brk_score": 65,
-  "eff": 36,
+  "eff": 26,
   "first_seen": "2026-12-22T16:44:31+00:00",
   "headlines": [
    "Female Tourist Dies After Speedboat Crashes Into Banana Boat Carrying Her Family at Indonesian Beach",
@@ -7010,7 +7015,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": -25,
+  "eff": -35,
   "first_seen": "2026-12-22T18:22:22+00:00",
   "headlines": [
    "Gulf of Carpentaria Dig Finds Traces of Indonesian Seafarers From 1750s"
@@ -7044,7 +7049,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": -41,
+  "eff": -51,
   "first_seen": "2026-12-22T07:43:01+00:00",
   "headlines": [
    "‘One of a kind’: Tributes flow for Lars Christian Skarsgard",
@@ -7077,7 +7082,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": -47,
+  "eff": -57,
   "first_seen": "2026-12-22T13:09:34+00:00",
   "headlines": [
    "Caretaker accused of draining disabled man's $330K inheritance to buy cryptocurrency"
@@ -7107,7 +7112,7 @@
   "breaking": true,
   "brk_at": "2026-12-27T10:38:15+00:00",
   "brk_score": 10,
-  "eff": 25,
+  "eff": 16,
   "first_seen": "2026-12-27T10:38:15+00:00",
   "headlines": [
    "Japan Bus Crash: Emergency Services Rush To Residential Area In Kobe After Bus Rams Into Apartment Building,",
@@ -7145,6 +7150,7 @@
   "breaking": true,
   "brk_at": "2026-12-28T12:21:49+00:00",
   "brk_score": 40,
+  "eff": 37,
   "first_seen": "2026-12-28T12:21:49+00:00",
   "headlines": [
    "Jasper County Hunters Saved After Boat Sinks"
@@ -7180,7 +7186,7 @@
   "breaking": true,
   "brk_at": "2026-12-24T10:35:39+00:00",
   "brk_score": 30,
-  "eff": 7,
+  "eff": -3,
   "first_seen": "2026-12-23T23:20:48+00:00",
   "headlines": [
    "Tornado damage in Jasper County",
@@ -7212,7 +7218,7 @@
   "breaking": true,
   "brk_at": "2026-12-22T09:33:23+00:00",
   "brk_score": 45,
-  "eff": -9,
+  "eff": -19,
   "first_seen": "2026-12-22T09:33:23+00:00",
   "headlines": [
    "Fishing Boat Catches Fire off Jeju; All Four Aboard Rescued"
@@ -7248,7 +7254,7 @@
   "breaking": true,
   "brk_at": "2026-12-22T12:00:31+00:00",
   "brk_score": 65,
-  "eff": 12,
+  "eff": 2,
   "first_seen": "2026-12-22T12:00:31+00:00",
   "headlines": [
    "Fishing boat sinks off the coast of Gimnyeong Port, Jeju; all 16 on board safe"
@@ -7285,7 +7291,7 @@
   "brk_at": "2026-12-28T09:16:13+00:00",
   "brk_score": 85,
   "checked_old": null,
-  "eff": 85,
+  "eff": 81,
   "first_seen": "2026-12-24T22:37:30+00:00",
   "headlines": [
    "Bunker C Oil Spilled in Jindo Cargo Ship Collision Spreads as Far as Waters Around Chuja Island",
@@ -7365,7 +7371,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": 21,
+  "eff": 11,
   "first_seen": "2026-12-27T08:21:40+00:00",
   "headlines": [
    "John Glenn Orbited Earth at 40. He Flew to Space Again at 77. ⭐"
@@ -7397,7 +7403,7 @@
   "breaking": true,
   "brk_at": "2026-12-20T14:35:38+00:00",
   "brk_score": 75,
-  "eff": 45,
+  "eff": 85,
   "first_seen": "2026-12-06T18:52:30+00:00",
   "headlines": [
    "BTA :: Bulgarian Navy Secures Access to Grounded Tanker Kairos Ahead of Hull Inspection",
@@ -7446,7 +7452,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": -17,
+  "eff": -27,
   "first_seen": "2026-12-24T03:05:51+00:00",
   "headlines": [
    "Keller Ferry gets a new engine"
@@ -7480,7 +7486,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": 13,
+  "eff": 3,
   "first_seen": "2026-12-26T13:58:16+00:00",
   "headlines": [
    "What Happens To Kelleys Island When The Ferries Stop For Winter"
@@ -7514,7 +7520,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "eff": 32,
+  "eff": 22,
   "first_seen": "2026-12-23T10:48:51+00:00",
   "headlines": [
    "LNG tanker and cargo ship struck near Khor Fakkan"
@@ -7544,6 +7550,7 @@
   "breaking": true,
   "brk_at": "2026-12-29T05:28:04+00:00",
   "brk_score": 30,
+  "eff": 30,
   "first_seen": "2026-12-29T05:28:04+00:00",
   "headlines": [
    "Maritime unions to disrupt KI ferry services, daily sailings reduced"
@@ -7577,7 +7584,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": -7,
+  "eff": -17,
   "first_seen": "2026-12-24T14:38:14+00:00",
   "headlines": [
    "Tribute created to crew lost in sinking of fishing boat Kilda"
@@ -7621,7 +7628,7 @@
   "breaking": true,
   "brk_at": "2026-12-27T03:09:35+00:00",
   "brk_score": 45,
-  "eff": 50,
+  "eff": 43,
   "first_seen": "2026-12-23T23:20:48+00:00",
   "headlines": [
    "Ferry routes impact by King Tides",
@@ -7665,7 +7672,7 @@
   "breaking": true,
   "brk_at": "2026-12-23T19:45:24+00:00",
   "brk_score": 15,
-  "eff": -25,
+  "eff": -35,
   "first_seen": "2026-12-23T02:21:02+00:00",
   "headlines": [
    "Woman, child thrown from car in fatal Klang collision",
@@ -7710,7 +7717,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": -22,
+  "eff": -32,
   "first_seen": "2026-12-22T13:09:34+00:00",
   "headlines": [
    "Coast Guard Adds $60 Million to Kodiak Pier Upgrade for Arctic Security Cutters"
@@ -7746,7 +7753,7 @@
   "breaking": true,
   "brk_at": "2026-12-26T18:51:09+00:00",
   "brk_score": 10,
-  "eff": 1,
+  "eff": -9,
   "first_seen": "2026-12-26T18:51:09+00:00",
   "headlines": [
    "5 die as bus, rickshaw-van collide in Kushtia",
@@ -7789,7 +7796,7 @@
   "breaking": true,
   "brk_at": "2026-12-22T09:13:50+00:00",
   "brk_score": 45,
-  "eff": -9,
+  "eff": -19,
   "first_seen": "2026-12-22T09:13:50+00:00",
   "headlines": [
    "Big waves sink fishing boat at La Gi port, 6 crew members escape"
@@ -7823,7 +7830,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": 30,
+  "eff": 23,
   "first_seen": "2026-12-26T15:36:09+00:00",
   "headlines": [
    "Why Lake Erie Ice Can Break Away In Minutes",
@@ -7859,7 +7866,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": -14,
+  "eff": -24,
   "first_seen": "2026-12-22T23:05:26+00:00",
   "headlines": [
    "Sunken settlement reveals evidence of Silk Road trade beneath Lake Issyk-Kul",
@@ -7895,7 +7902,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": -16,
+  "eff": -26,
   "first_seen": "2026-12-22T16:44:31+00:00",
   "headlines": [
    "Milton man charged in 2025 boat crash on Lake Koshkonong"
@@ -7923,7 +7930,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": 19,
+  "eff": 9,
   "first_seen": "2026-12-26T17:13:21+00:00",
   "headlines": [
    "A schooner sank in Lake Michigan in 1881, and 142 years later, it was found with dishes still stacked in"
@@ -7957,7 +7964,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "eff": 23,
+  "eff": 13,
   "first_seen": "2026-12-24T02:46:18+00:00",
   "headlines": [
    "Fisherman Rescued From Capsized Boat On Lake Pontchartrain, Home Safe For The Holidays",
@@ -7990,7 +7997,7 @@
   "brk_at": "2026-12-24T20:11:15+00:00",
   "brk_score": 70,
   "checked_old": null,
-  "eff": 60,
+  "eff": 49,
   "first_seen": "2026-12-17T18:43:43+00:00",
   "headlines": [
    "Researchers Looking For A Downed Jet On The Bottom Of Lake Superior Stumbled Upon A 146-Year-Old Shipwreck Instead",
@@ -8054,7 +8061,7 @@
   "breaking": true,
   "brk_at": "2026-12-23T10:10:04+00:00",
   "brk_score": 45,
-  "eff": 1,
+  "eff": -9,
   "first_seen": "2026-12-22T12:40:17+00:00",
   "headlines": [
    "Ships warned to avoid the area where a cargo ship sank off the coast of Lam Dong province.",
@@ -8094,7 +8101,7 @@
   "brk_at": "2026-12-28T07:38:22+00:00",
   "brk_score": 68,
   "checked_old": null,
-  "eff": 68,
+  "eff": 63,
   "first_seen": "2026-12-18T16:40:47+00:00",
   "headlines": [
    "One Migrant Drowns Off Greece, 130 Rescued",
@@ -8177,7 +8184,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": -35,
+  "eff": -45,
   "first_seen": "2026-12-22T07:46:35+00:00",
   "headlines": [
    "‘One of a kind’: Tributes flow for Lars Christian Skarsgard"
@@ -8215,7 +8222,7 @@
   "breaking": true,
   "brk_at": "2026-12-26T06:29:59+00:00",
   "brk_score": 10,
-  "eff": 5,
+  "eff": -5,
   "first_seen": "2026-12-24T09:46:29+00:00",
   "headlines": [
    "Victim identified by coroner week after deadly crash in Laurens County",
@@ -8251,7 +8258,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": -1,
+  "eff": -11,
   "first_seen": "2026-12-23T14:03:42+00:00",
   "headlines": [
    "Police set fire to makeshift raft used for illegal smuggling at Limpopo border",
@@ -8289,7 +8296,7 @@
   "breaking": true,
   "brk_at": "2026-12-23T09:59:45+00:00",
   "brk_score": 25,
-  "eff": -15,
+  "eff": -25,
   "first_seen": "2026-12-23T03:58:36+00:00",
   "headlines": [
    "Police appeal after report of sexual touching at Liverpool hotel event",
@@ -8345,7 +8352,7 @@
   "breaking": true,
   "brk_at": "2026-12-25T09:11:15+00:00",
   "brk_score": 30,
-  "eff": 30,
+  "eff": 20,
   "first_seen": "2026-12-24T14:19:36+00:00",
   "headlines": [
    "Fisherman loses parents’ boat, fined $208k over lobster plot",
@@ -8385,7 +8392,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": -42,
+  "eff": -52,
   "first_seen": "2026-12-23T01:12:33+00:00",
   "headlines": [
    "Sadasivapet Sub-Registrar in ACB Net"
@@ -8415,7 +8422,7 @@
   "breaking": true,
   "brk_at": "2026-12-28T20:30:09+00:00",
   "brk_score": 10,
-  "eff": 23,
+  "eff": 25,
   "first_seen": "2026-12-23T03:58:36+00:00",
   "headlines": [
    "Investigation underway after car slams into Thornhill jewelry store",
@@ -8478,7 +8485,7 @@
   "brk_at": "2026-12-29T04:08:37+00:00",
   "brk_score": 65,
   "checked_old": null,
-  "eff": 55,
+  "eff": 65,
   "first_seen": "2026-12-27T10:38:15+00:00",
   "headlines": [
    "Firefighters work on Bark Hut Road grass fire started by lightning",
@@ -8567,7 +8574,7 @@
   "breaking": true,
   "brk_at": "2026-12-27T02:20:40+00:00",
   "brk_score": 20,
-  "eff": 13,
+  "eff": 3,
   "first_seen": "2026-12-23T07:23:46+00:00",
   "headlines": [
    "A Sylvania dog park faces an uncertain future",
@@ -8612,7 +8619,7 @@
   "breaking": true,
   "brk_at": "2026-12-29T05:28:04+00:00",
   "brk_score": 45,
-  "eff": 30,
+  "eff": 45,
   "first_seen": "2026-12-23T02:21:02+00:00",
   "headlines": [
    "Lift assist called near Grants Ferry Rd, Brandon MS",
@@ -8671,7 +8678,7 @@
   "breaking": true,
   "brk_at": "2026-12-22T19:01:40+00:00",
   "brk_score": 10,
-  "eff": -40,
+  "eff": -50,
   "first_seen": "2026-12-22T17:23:53+00:00",
   "headlines": [
    "Wanted Hazleton man turns himself in",
@@ -8734,7 +8741,7 @@
   "breaking": true,
   "brk_at": "2026-12-23T20:47:35+00:00",
   "brk_score": 10,
-  "eff": 29,
+  "eff": 30,
   "first_seen": "2026-12-21T09:07:30+00:00",
   "headlines": [
    "A Virginia Woman Says a Cop Calling Himself ‘FBI’ Stopped Her Over the Left Lane, Then Pulled Up a Map of Where Her Plate Had Been",
@@ -8792,7 +8799,7 @@
   "breaking": true,
   "brk_at": "2026-12-22T07:43:01+00:00",
   "brk_score": 35,
-  "eff": -20,
+  "eff": -30,
   "first_seen": "2026-12-22T07:43:01+00:00",
   "headlines": [
    "Semi-truck goes over retaining wall in Lone Tree, causes fuel spill and hazmat response"
@@ -8828,6 +8835,7 @@
   "breaking": true,
   "brk_at": "2026-12-28T21:38:16+00:00",
   "brk_score": 55,
+  "eff": 55,
   "first_seen": "2026-12-28T21:38:16+00:00",
   "headlines": [
    "Louisiana Fisherman Rescued After Boat Capsizes"
@@ -8863,6 +8871,7 @@
   "breaking": true,
   "brk_at": "2026-12-28T21:38:16+00:00",
   "brk_score": 50,
+  "eff": 50,
   "first_seen": "2026-12-28T18:23:12+00:00",
   "headlines": [
    "Cleanup underway after luxury yacht partially sinks in Lunenburg",
@@ -8912,7 +8921,7 @@
   "breaking": true,
   "brk_at": "2026-12-23T20:53:45+00:00",
   "brk_score": 40,
-  "eff": 1,
+  "eff": -9,
   "first_seen": "2026-12-23T20:53:45+00:00",
   "headlines": [
    "Coast Guard rescues 51 from Malaysia-bound boats, arrests 19 traffickers"
@@ -8948,7 +8957,7 @@
   "breaking": true,
   "brk_at": "2026-12-25T10:49:07+00:00",
   "brk_score": 30,
-  "eff": 7,
+  "eff": -3,
   "first_seen": "2026-12-25T10:49:07+00:00",
   "headlines": [
    "Malaysian Army Searches for Missing Soldier in Sungai Sedili: 5 outlets compared"
@@ -8982,7 +8991,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": -12,
+  "eff": -22,
   "first_seen": "2026-12-23T14:03:42+00:00",
   "headlines": [
    "Submerged boat remains in Manasquan River"
@@ -9018,7 +9027,7 @@
   "breaking": true,
   "brk_at": "2026-12-26T11:22:15+00:00",
   "brk_score": 40,
-  "eff": 27,
+  "eff": 17,
   "first_seen": "2026-12-23T09:10:51+00:00",
   "headlines": [
    "Mangaluru accident claims two college students’ lives",
@@ -9078,7 +9087,7 @@
   "breaking": true,
   "brk_at": "2026-12-26T17:13:21+00:00",
   "brk_score": 30,
-  "eff": 19,
+  "eff": 9,
   "first_seen": "2026-12-26T17:13:21+00:00",
   "headlines": [
    "Manxman Returns to Liverpool After Rough Seas Close Pilot Boarding Area"
@@ -9114,7 +9123,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": -35,
+  "eff": -45,
   "first_seen": "2026-12-22T20:00:29+00:00",
   "headlines": [
    "These Snails Deliberately Choose How to Decorate Their Shells"
@@ -9148,7 +9157,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": -12,
+  "eff": -22,
   "first_seen": "2026-12-23T13:05:05+00:00",
   "headlines": [
    "US Navy Scientists Find Copper-Resistant Bacteria That Could Shape Future Ship Hull Coatings"
@@ -9182,7 +9191,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": -3,
+  "eff": -13,
   "first_seen": "2026-12-22T10:52:18+00:00",
   "headlines": [
    "Lessons learned: Hands-free does not mean distraction-free",
@@ -9223,7 +9232,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": -30,
+  "eff": -40,
   "first_seen": "2026-12-23T18:46:57+00:00",
   "headlines": [
    "Hospital workers reflect on decision to evacuate during Marshall Fire 5 years ago"
@@ -9251,7 +9260,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": -17,
+  "eff": -27,
   "first_seen": "2026-12-23T01:12:33+00:00",
   "headlines": [
    "Master Boat launches new Bay-Houston RApport 3000 escort tug",
@@ -9292,7 +9301,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": -30,
+  "eff": -40,
   "first_seen": "2026-12-23T18:46:57+00:00",
   "headlines": [
    "Medak Tractor Accident: Seven-Year-Old Boy Dies"
@@ -9328,7 +9337,7 @@
   "breaking": true,
   "brk_at": "2026-12-28T19:41:13+00:00",
   "brk_score": 55,
-  "eff": 58,
+  "eff": 60,
   "first_seen": "2026-12-23T20:53:45+00:00",
   "headlines": [
    "Western Mindanao’s December smuggling haul tops P120 million after 4 Navy interdictions and 2 roadside recoveries",
@@ -9385,6 +9394,7 @@
   "breaking": true,
   "brk_at": "2026-12-28T15:36:54+00:00",
   "brk_score": 30,
+  "eff": 29,
   "first_seen": "2026-12-28T12:21:49+00:00",
   "headlines": [
    "Missing girl, 16, has not been seen since Boxing Day",
@@ -9426,7 +9436,7 @@
   "breaking": true,
   "brk_at": "2026-12-18T04:28:46+00:00",
   "brk_score": 100,
-  "eff": 52,
+  "eff": 42,
   "first_seen": "2026-12-02T13:23:40+00:00",
   "headlines": [
    "Crew member sues for negligence after injury from New Orleans riverboat collision",
@@ -9521,7 +9531,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": -19,
+  "eff": -29,
   "first_seen": "2026-12-24T21:58:36+00:00",
   "headlines": [
    "MN weather: Blowing and drifting snow Thursday"
@@ -9555,7 +9565,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": 13,
+  "eff": 3,
   "first_seen": "2026-12-24T13:30:57+00:00",
   "headlines": [
    "World's First Carrier-Based Unmanned Aircraft MQ-25A Flies 875 Miles Nonstop To US Navy Test Base"
@@ -9591,7 +9601,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": 2,
+  "eff": -8,
   "first_seen": "2026-12-22T13:58:48+00:00",
   "headlines": [
    "Contractors halt MSC Baltic III wreck removal work in Canada as project nears completion",
@@ -9638,7 +9648,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": 45,
+  "eff": 39,
   "first_seen": "2026-12-24T21:58:36+00:00",
   "headlines": [
    "MSC Releases Captain and Chief Engineer of MSC Elsa 3",
@@ -9679,7 +9689,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": -23,
+  "eff": -33,
   "first_seen": "2026-12-22T12:00:31+00:00",
   "headlines": [
    "Antigua Welcomes MSC World Europa as Its Largest Ship Ever"
@@ -9718,6 +9728,7 @@
   "brk_at": "2026-12-29T04:08:37+00:00",
   "brk_score": 65,
   "checked_old": null,
+  "eff": 65,
   "first_seen": "2026-12-28T21:38:16+00:00",
   "headlines": [
    "AFL star believed to be missing after boat accident on Murray River",
@@ -9786,7 +9797,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": 29,
+  "eff": 40,
   "first_seen": "2026-12-26T11:41:47+00:00",
   "headlines": [
    "Guyana’s MV Barima sank in July. A family is still waiting to bury a son.",
@@ -9825,7 +9836,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": 4,
+  "eff": -6,
   "first_seen": "2026-12-24T05:32:48+00:00",
   "headlines": [
    "Passengers Struggle Aboard MV Bharat Seema Vessel, Demand Better Ships"
@@ -9861,7 +9872,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": 25,
+  "eff": 15,
   "first_seen": "2026-12-24T01:47:39+00:00",
   "headlines": [
    "Marina: Poor maintenance caused vessel flooding; ship line fined P130K",
@@ -9931,7 +9942,7 @@
   "breaking": true,
   "brk_at": "2026-12-22T17:23:53+00:00",
   "brk_score": 40,
-  "eff": -11,
+  "eff": -21,
   "first_seen": "2026-12-19T16:08:48+00:00",
   "headlines": [
    "3 killed as SUV hits stationary tanker, bus rams into it on fog-hit Agra-Lucknow Expressway",
@@ -10021,7 +10032,7 @@
   "breaking": true,
   "brk_at": "2026-12-28T19:50:55+00:00",
   "brk_score": 65,
-  "eff": 45,
+  "eff": 65,
   "first_seen": "2026-12-28T04:02:41+00:00",
   "headlines": [
    "Fishing Boats Capsize or Flood at Ports in Namhae and Hadong; No Casualties",
@@ -10059,7 +10070,7 @@
   "breaking": true,
   "brk_at": "2026-12-26T17:42:52+00:00",
   "brk_score": 45,
-  "eff": 35,
+  "eff": 25,
   "first_seen": "2026-12-26T17:42:52+00:00",
   "headlines": [
    "Miscreants set fire to ferry in Narsingdi, two engines burnt!"
@@ -10093,7 +10104,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": -24,
+  "eff": -34,
   "first_seen": "2026-12-22T08:34:50+00:00",
   "headlines": [
    "VESSEL REVIEW | Neptune Pireas & Nikos Travlos – Greek operator's dual-fuel PCTCs for European short-sea trades"
@@ -10132,7 +10143,7 @@
   "breaking": true,
   "brk_at": "2026-12-27T03:58:03+00:00",
   "brk_score": 75,
-  "eff": 69,
+  "eff": 59,
   "first_seen": "2026-12-24T06:50:29+00:00",
   "headlines": [
    "New Bedford Firefighters Battle Engine Room Fire Aboard Docked Fishing Vessel “Osprey”",
@@ -10173,7 +10184,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": -30,
+  "eff": -40,
   "first_seen": "2026-12-22T07:43:01+00:00",
   "headlines": [
    "Huge new Southampton cruise ship among nine launches worldwide in 2027"
@@ -10209,7 +10220,7 @@
   "breaking": true,
   "brk_at": "2026-12-22T16:14:02+00:00",
   "brk_score": 85,
-  "eff": 63,
+  "eff": 53,
   "first_seen": "2026-12-19T12:44:20+00:00",
   "headlines": [
    "Captain of boat that capsized in N.Y. Habor pleads guilty to federal charges",
@@ -10259,7 +10270,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": -15,
+  "eff": -25,
   "first_seen": "2026-12-23T06:54:27+00:00",
   "headlines": [
    "New Zealand grounding reveals gap in oversight"
@@ -10295,7 +10306,7 @@
   "breaking": true,
   "brk_at": "2026-12-26T10:43:18+00:00",
   "brk_score": 20,
-  "eff": 20,
+  "eff": 14,
   "first_seen": "2026-12-26T10:43:18+00:00",
   "headlines": [
    "New Zealand Wildfire Destroys 19 Homes, Forces Hundreds To Evacuate",
@@ -10336,7 +10347,7 @@
   "breaking": true,
   "brk_at": "2026-12-22T07:46:35+00:00",
   "brk_score": 20,
-  "eff": -29,
+  "eff": -39,
   "first_seen": "2026-12-22T07:46:35+00:00",
   "headlines": [
    "Newfoundland winter storm road closures: where travel is halted and when snow eases",
@@ -10366,7 +10377,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": -50,
+  "eff": -60,
   "first_seen": "2026-12-20T03:40:48+00:00",
   "headlines": [
    "Bryce Young faces Joe Burrow with more than a Panthers title at stake",
@@ -10412,7 +10423,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": 5,
+  "eff": -5,
   "first_seen": "2026-12-27T07:03:32+00:00",
   "headlines": [
    "40 dead in two stampedes over gifts and charitable aid in Nigeria"
@@ -10442,7 +10453,7 @@
   "breaking": true,
   "brk_at": "2026-12-22T09:13:50+00:00",
   "brk_score": 30,
-  "eff": -24,
+  "eff": -34,
   "first_seen": "2026-12-22T07:43:01+00:00",
   "headlines": [
    "Greater Noida fog chaos: Multiple vehicles collide on Dadri Bypass, several injured | Watch",
@@ -10602,7 +10613,7 @@
   "breaking": true,
   "brk_at": "2026-12-21T20:51:02+00:00",
   "brk_score": 45,
-  "eff": -8,
+  "eff": -18,
   "first_seen": "2026-12-21T13:21:37+00:00",
   "headlines": [
    "Possibility of NorthLink disruption over Christmas period",
@@ -10639,6 +10650,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
+  "eff": 75,
   "first_seen": "2026-12-29T06:14:25+00:00",
   "headlines": [
    "DCA76H050.aspx"
@@ -10678,7 +10690,7 @@
   "breaking": true,
   "brk_at": "2026-12-22T07:46:35+00:00",
   "brk_score": 10,
-  "eff": -45,
+  "eff": -55,
   "first_seen": "2026-12-22T07:46:35+00:00",
   "headlines": [
    "Massive fire damages Ocean View Golf Course"
@@ -10714,7 +10726,7 @@
   "breaking": true,
   "brk_at": "2026-12-22T00:45:48+00:00",
   "brk_score": 45,
-  "eff": -8,
+  "eff": -18,
   "first_seen": "2026-12-22T00:45:48+00:00",
   "headlines": [
    "Oil dislodged from 1953 shipwreck prompts big rescue effort of seabirds",
@@ -10757,7 +10769,7 @@
   "breaking": true,
   "brk_at": "2026-12-22T08:34:50+00:00",
   "brk_score": 30,
-  "eff": -24,
+  "eff": -34,
   "first_seen": "2026-12-22T08:34:50+00:00",
   "headlines": [
    "Building under construction collapses, leaves 4 injured in Old Saybrook"
@@ -10791,7 +10803,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": -19,
+  "eff": -29,
   "first_seen": "2026-12-22T09:13:50+00:00",
   "headlines": [
    "Oman's two new naval landing craft christened in Thailand"
@@ -10831,7 +10843,7 @@
   "brk_at": "2026-12-24T12:52:01+00:00",
   "brk_score": 65,
   "checked_old": null,
-  "eff": 51,
+  "eff": 41,
   "first_seen": "2026-12-24T12:52:01+00:00",
   "headlines": [
    "13 Indians aboard Oman vessel; 8 rescued, 3 injured, 2 missing",
@@ -10867,7 +10879,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": -20,
+  "eff": -30,
   "first_seen": "2026-12-22T11:31:24+00:00",
   "headlines": [
    "ONE's First Methanol Dual-Fuel Containership Gets Its Name",
@@ -10910,7 +10922,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": 21,
+  "eff": 11,
   "first_seen": "2026-12-23T19:26:13+00:00",
   "headlines": [
    "An orca swallowed tuna with a tracker. This is how it spent 11 days",
@@ -10950,7 +10962,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": -25,
+  "eff": -35,
   "first_seen": "2026-12-22T17:53:09+00:00",
   "headlines": [
    "How Orcas Hunt Whales Off California"
@@ -10986,7 +10998,7 @@
   "breaking": true,
   "brk_at": "2026-12-23T07:23:46+00:00",
   "brk_score": 30,
-  "eff": -15,
+  "eff": -25,
   "first_seen": "2026-12-22T19:50:38+00:00",
   "headlines": [
    "Reckless tricycle rider collides with fuel tanker at Osino, two injured",
@@ -11022,7 +11034,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": -45,
+  "eff": -55,
   "first_seen": "2026-12-22T07:46:35+00:00",
   "headlines": [
    "South Indian OTT Releases This Week (Dec 21-27, 2026): 12 New Movies And Shows On ZEE5, Netflix, And More"
@@ -11056,7 +11068,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": -16,
+  "eff": -26,
   "first_seen": "2026-12-23T01:12:33+00:00",
   "headlines": [
    "10 Most Peaceful Small Towns on the Pacific Coast",
@@ -11109,7 +11121,7 @@
   "breaking": true,
   "brk_at": "2026-12-27T12:25:31+00:00",
   "brk_score": 30,
-  "eff": 27,
+  "eff": 17,
   "first_seen": "2026-12-27T04:46:56+00:00",
   "headlines": [
    "Awami League sabotage: BGB vehicles torched; traffic to 21 districts via Padma Bridge halted",
@@ -11156,7 +11168,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "eff": -27,
+  "eff": -37,
   "first_seen": "2026-12-21T18:14:27+00:00",
   "headlines": [
    "One Killed in Two-Vehicle Collision in Paintsville, Kentucky",
@@ -11192,7 +11204,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "eff": 39,
+  "eff": 29,
   "first_seen": "2026-12-27T04:46:56+00:00",
   "headlines": [
    "Wreckage of missing cargo plane found off Pakistan's coast"
@@ -11222,6 +11234,7 @@
   "breaking": true,
   "brk_at": "2026-12-28T22:07:33+00:00",
   "brk_score": 55,
+  "eff": 55,
   "first_seen": "2026-12-28T22:07:33+00:00",
   "headlines": [
    "Bridge Over Parana River Hit By Barge Tow for Second Time in Three Months"
@@ -11255,7 +11268,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": 65,
+  "eff": 55,
   "first_seen": "2026-12-25T22:31:47+00:00",
   "headlines": [
    "A 4,266-ton Navy submarine sank at her own dock in California before she was finished, after one crew filled tanks near her tail while another filled tanks at her nose, neither knowing about the other, and the river poured in through an open manhole"
@@ -11303,7 +11316,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": -9,
+  "eff": -19,
   "first_seen": "2026-12-24T18:13:57+00:00",
   "headlines": [
    "Verdict expected next month in pedestrian collision case",
@@ -11344,7 +11357,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": 11,
+  "eff": 1,
   "first_seen": "2026-12-24T10:15:30+00:00",
   "headlines": [
    "Pentagon’s narco sub prototype targets 18,000-pound payload capacity"
@@ -11380,7 +11393,7 @@
   "breaking": true,
   "brk_at": "2026-12-23T07:23:46+00:00",
   "brk_score": 65,
-  "eff": 20,
+  "eff": 10,
   "first_seen": "2026-12-23T07:23:46+00:00",
   "headlines": [
    "Philippine ferry fire death toll jumps to 35"
@@ -11417,7 +11430,7 @@
   "brk_at": "2026-12-27T03:09:35+00:00",
   "brk_score": 65,
   "checked_old": null,
-  "eff": 58,
+  "eff": 48,
   "first_seen": "2026-12-23T02:01:38+00:00",
   "headlines": [
    "Panamanian vessel rescues 5 drifting fishermen in Basilan",
@@ -11468,7 +11481,7 @@
   "brk_at": "2026-12-28T12:51:17+00:00",
   "brk_score": 65,
   "checked_old": null,
-  "eff": 65,
+  "eff": 62,
   "first_seen": "2026-12-24T21:58:36+00:00",
   "headlines": [
    "PCG evacuates injured fisherman",
@@ -11539,7 +11552,7 @@
   "breaking": true,
   "brk_at": "2026-12-26T07:38:20+00:00",
   "brk_score": 35,
-  "eff": 20,
+  "eff": 10,
   "first_seen": "2026-12-23T14:03:42+00:00",
   "headlines": [
    "Bicyclist dies in crash involving tanker truck in west Phoenix",
@@ -11592,7 +11605,7 @@
   "breaking": true,
   "brk_at": "2026-12-23T05:55:34+00:00",
   "brk_score": 45,
-  "eff": 0,
+  "eff": -10,
   "first_seen": "2026-12-23T05:55:34+00:00",
   "headlines": [
    "Entire crew of a tour boat arrested in Phuket after police swooped and found an array of illicit drugs"
@@ -11626,7 +11639,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": -42,
+  "eff": -52,
   "first_seen": "2026-12-23T01:12:33+00:00",
   "headlines": [
    "Odisha Police SI Admit Card 2026 OUT: CPSE Sub Inspector Hall Ticket PDF Download Link Active"
@@ -11654,7 +11667,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": -23,
+  "eff": -33,
   "first_seen": "2026-12-23T00:23:45+00:00",
   "headlines": [
    "Port of NY/NJ Replaces Deteriorated Berth in Newark to Expand Capacity"
@@ -11688,7 +11701,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": -35,
+  "eff": -45,
   "first_seen": "2026-12-22T07:46:35+00:00",
   "headlines": [
    "Port Otago's new dredger departs for New Zealand on delivery voyage"
@@ -11722,7 +11735,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": -40,
+  "eff": -50,
   "first_seen": "2026-12-22T19:50:38+00:00",
   "headlines": [
    "A man is found guilty of threatening former Prince Andrew near his home"
@@ -11756,7 +11769,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": -24,
+  "eff": -34,
   "first_seen": "2026-12-22T08:34:50+00:00",
   "headlines": [
    "VESSEL REVIEW | Prysmian Alessandro Volta – New hybrid cable layer with 19,000-tonne capacity"
@@ -11794,18 +11807,18 @@
   "breaking": true,
   "brk_at": "2026-12-29T04:28:28+00:00",
   "brk_score": 45,
-  "eff": 30,
+  "eff": 45,
   "first_seen": "2026-12-27T13:04:44+00:00",
   "headlines": [
-   "Tragedy at Janwada bus stop: Speeding water tanker kills 2 sisters, injures 3",
    "Sisters Killed As Tanker Rams Bus Stop",
    "PMS tanker falls on Lagos-Ibadan Expressway",
    "Tanker collision in Pimpri kills 20-year-old engineering student",
    "2 Sisters Dead, 3 Injured As Water Tanker Rams Bus Stop In Telangana",
-   "Two sisters killed in Telangana tanker crash at bus stop"
+   "Two sisters killed in Telangana tanker crash at bus stop",
+   "Janwada water tanker runs over five people, leaves them critical"
   ],
   "hot": null,
-  "last_seen": "2026-12-29T04:28:28+00:00",
+  "last_seen": "2026-12-29T06:53:41+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUnVJSDB5MXVGdFBUVUFTQ3NoVm5Qc2V0OTBfSTVOV0xwd2dVTTA3VTJaYTRmcjUzQlhSdjVsaWl5ZzBHczlvNGV0TDFHdk5pWW1vdFdQWkZDa251ekllMGNIUUVMb2Z0QmFVTnZkWFhkWUpKalU3aXMtbVdVT2N6QTJENDd1WWx2eUFiczdoMGp4ZDkwN1E2dmxqY21UUVRKMVpF?oc=5",
    "published": "2026-12-29T04:17:30+00:00",
@@ -11815,11 +11828,6 @@
   "names": [],
   "one_line": "The N2 highway has reopened following a tanker explosion near the Galleria Shopping Centre.",
   "recent": [
-   {
-    "published": "2026-12-28T16:51:08+00:00",
-    "source": "Deccan Chronicle",
-    "trade": false
-   },
    {
     "published": "2026-12-28T19:09:49+00:00",
     "source": "Punch Newspapers",
@@ -11855,7 +11863,8 @@
    "NewsMeter",
    "Punch Newspapers",
    "NDTV",
-   "NewsBytes"
+   "NewsBytes",
+   "Hyderabad Mail"
   ],
   "title": "N2 reopens after tanker explosion near Galleria Shopping Centre",
   "topic": "Tanker road collision",
@@ -11867,7 +11876,7 @@
   "breaking": true,
   "brk_at": "2026-12-27T07:03:32+00:00",
   "brk_score": 65,
-  "eff": 60,
+  "eff": 50,
   "first_seen": "2026-12-27T07:03:32+00:00",
   "headlines": [
    "Bridge in Rehoboth partially collapses"
@@ -11901,7 +11910,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "eff": -45,
+  "eff": -55,
   "first_seen": "2026-12-22T07:43:01+00:00",
   "headlines": [
    "Fire leaves West 38th Street home damaged Monday morning"
@@ -11931,7 +11940,7 @@
   "breaking": true,
   "brk_at": "2026-12-23T01:41:52+00:00",
   "brk_score": 10,
-  "eff": -37,
+  "eff": -47,
   "first_seen": "2026-12-22T23:05:26+00:00",
   "headlines": [
    "Deadly house fire in Goodlettsville",
@@ -11974,7 +11983,7 @@
   "breaking": true,
   "brk_at": "2026-12-25T17:29:21+00:00",
   "brk_score": 10,
-  "eff": -7,
+  "eff": -17,
   "first_seen": "2026-12-25T17:29:21+00:00",
   "headlines": [
    "UPDATED: Man who shot Reston Hospital doctor lay in wait, left ‘manifesto,' police say",
@@ -12009,7 +12018,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": -10,
+  "eff": -20,
   "first_seen": "2026-12-24T18:33:53+00:00",
   "headlines": [
    "How a Regiment of Massachusetts Sailors Saved the American Revolution Twice: A Christmas Story"
@@ -12091,7 +12100,7 @@
   "breaking": true,
   "brk_at": "2026-12-23T08:12:26+00:00",
   "brk_score": 20,
-  "eff": -24,
+  "eff": -34,
   "first_seen": "2026-12-23T00:23:45+00:00",
   "headlines": [
    "Three-Truck Crash, Tanker Fire Close Two Lanes on Gyeongbu Expressway in Chilgok",
@@ -12141,7 +12150,7 @@
   "breaking": true,
   "brk_at": "2026-12-24T01:28:02+00:00",
   "brk_score": 15,
-  "eff": -2,
+  "eff": -12,
   "first_seen": "2026-12-23T12:55:22+00:00",
   "headlines": [
    "Pillion rider killed in tanker crash in Mangaluru, youth ends life",
@@ -12188,7 +12197,7 @@
   "breaking": true,
   "brk_at": "2026-12-22T19:30:56+00:00",
   "brk_score": 30,
-  "eff": -20,
+  "eff": -30,
   "first_seen": "2026-12-22T13:09:34+00:00",
   "headlines": [
    "Man killed, wife and infant son injured in car-tanker crash on Shapadu Highway",
@@ -12229,7 +12238,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": 37,
+  "eff": 27,
   "first_seen": "2026-12-23T19:26:13+00:00",
   "headlines": [
    "KR, Hyundai and Kia Robotics LAB Extend MobED Robot Trials to Car Carrier",
@@ -12269,7 +12278,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": -12,
+  "eff": -22,
   "first_seen": "2026-12-24T14:19:36+00:00",
   "headlines": [
    "Two arrested after door torn off police car in Rock Ferry 'drug-deal getaway'"
@@ -12305,7 +12314,7 @@
   "breaking": true,
   "brk_at": "2026-12-22T07:43:01+00:00",
   "brk_score": 5,
-  "eff": -50,
+  "eff": -60,
   "first_seen": "2026-12-22T07:43:01+00:00",
   "headlines": [
    "female fallen but not injured in rome ga, Rome GA"
@@ -12339,7 +12348,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": -20,
+  "eff": -30,
   "first_seen": "2026-12-24T12:52:01+00:00",
   "headlines": [
    "A&N Rowing Team Bags Medals at 27th Sub-Junior National Rowing Championship",
@@ -12375,7 +12384,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": 25,
+  "eff": 18,
   "first_seen": "2026-12-28T02:44:47+00:00",
   "headlines": [
    "Russian Navy research ship sails for Antarctica with uncrewed survey catamaran"
@@ -12409,7 +12418,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": 10,
+  "eff": 0,
   "first_seen": "2026-12-24T05:32:48+00:00",
   "headlines": [
    "India launches advanced ocean research vessel ‘Sagar Manthan’ in Kolkata",
@@ -12447,7 +12456,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": -32,
+  "eff": -42,
   "first_seen": "2026-12-22T13:49:26+00:00",
   "headlines": [
    "Don’t Lose the Stick"
@@ -12481,7 +12490,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": -32,
+  "eff": -42,
   "first_seen": "2026-12-23T01:12:33+00:00",
   "headlines": [
    "Dressed as Santa, 80-year-old firefighter rappels from bridge"
@@ -12515,7 +12524,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": -2,
+  "eff": -12,
   "first_seen": "2026-12-24T02:46:18+00:00",
   "headlines": [
    "Explorers thought they'd found Christopher Columbus's lost flagship Santa Maria, until archaeologists examined the evidence."
@@ -12545,7 +12554,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": 8,
+  "eff": -2,
   "first_seen": "2026-12-22T09:33:23+00:00",
   "headlines": [
    "DMW confirms death of Filipino seafarer in Saudi Arabia port strike",
@@ -12587,7 +12596,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": 3,
+  "eff": -7,
   "first_seen": "2026-12-23T16:59:25+00:00",
   "headlines": [
    "Woodside Ships First LNG Cargo From $12.5 Billion Scarborough Project to Japan",
@@ -12629,7 +12638,7 @@
   "breaking": true,
   "brk_at": "2026-12-28T17:27:55+00:00",
   "brk_score": 85,
-  "eff": 57,
+  "eff": 84,
   "first_seen": "2026-12-22T12:00:31+00:00",
   "headlines": [
    "A 26-year-old from Maine paid $1 for a 137-foot schooner left taking on water in a Canadian harbor. Her captain and four of her crew got off before the overnight crossing, so three people brought her home, and the pumps quit off the coast of Maine",
@@ -12718,7 +12727,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": -34,
+  "eff": -44,
   "first_seen": "2026-12-22T21:32:23+00:00",
   "headlines": [
    "Isles of Scilly Ferry Scillonian IV: When Will It Start in 2027?"
@@ -12754,7 +12763,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": -35,
+  "eff": -45,
   "first_seen": "2026-12-24T06:40:40+00:00",
   "headlines": [
    "The SCREEN-SPACE Best Films of 2026"
@@ -12788,7 +12797,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": -7,
+  "eff": -17,
   "first_seen": "2026-12-24T13:21:14+00:00",
   "headlines": [
    "SeaLink crews set to strike during peak holiday period"
@@ -12824,7 +12833,7 @@
   "breaking": true,
   "brk_at": "2026-12-22T19:30:56+00:00",
   "brk_score": 20,
-  "eff": -30,
+  "eff": -40,
   "first_seen": "2026-12-21T22:09:07+00:00",
   "headlines": [
    "Heavy Snow Disrupts Flights at Seattle Airport",
@@ -12873,19 +12882,19 @@
   "eff": 85,
   "first_seen": "2026-12-24T23:07:01+00:00",
   "headlines": [
-   "West Sea Coast Guard mobilizes around the clock to contain oil spill from tanker collision",
    "Oil Spill Off Jindo Spreads to Jeju as South Korea Launches Emergency Inspection",
    "Oil spill from tanker collision off South Korea reaches Jeju waters",
    "Oil From South Korean Tanker Collision Spreads To Jeju Waters As 422,000 Litres Leak Into Sea",
    "Two-Tanker Collision in South Korea Spills 422,000 Liters of Bunker Fuel",
-   "Jeju Oil Spill: Tanker Fuel Drifts Near the Korean Island"
+   "Jeju Oil Spill: Tanker Fuel Drifts Near the Korean Island",
+   "Bunker C Fuel from Jindo Tanker Collision Reaches Jeju, Polluting Gujwa-eup Coast"
   ],
   "hot": "seoul-ship-collision-spill",
-  "last_seen": "2026-12-29T04:08:37+00:00",
+  "last_seen": "2026-12-29T06:53:41+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQb0FMc05fZmh1VTBKN0IzeFJocW9fYWREcjRraGxzWHVjX1gxU2Jjc182cnlHcTFiRU5lSmk0Y2ZJQy1OTG5teFV6dm03MmI4elB5MGRJZm5CWTFBam5FVFIxOGdwZU1CRVQzNnZDWlQwdUowMEozaWhOZzVZTUFBdXU2UEN5ekhCaWdFV293YnpqOHp0T3F1VVVGYzYtYVVtaEoySWg5eWxfX3J6c0swR1Q0WlV5dTZEbjNwbzI5Z191MDQyZi1wamJLQXo3M3dlVlQwRjVtZ3hkQTZTU1RRVGlFbzJHTEk?oc=5",
-   "published": "2026-12-29T04:02:32+00:00",
-   "title": "Jeju Oil Spill: Tanker Fuel Drifts Near the Korean Island"
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBUSWUzclpyWWZiZ0Y2bENfUFU0eDlYX2FoM2d4MUxUS3VkbGZpQlZEX0JCT21nOEJjc25mNnZ1Y05lVTl6ZmJpQXNiSG8yMTZYWTZXMmxQS0E5bkFUOWxWLWxVc21GX3lXbVhRSnJn?oc=5",
+   "published": "2026-12-29T06:47:03+00:00",
+   "title": "Bunker C Fuel from Jindo Tanker Collision Reaches Jeju, Polluting Gujwa-eup Coast"
   },
   "link": "https://www.marinelink.com/news/south-korea-battles-oil-spill-two-tankers-545350",
   "names": [],
@@ -12894,6 +12903,11 @@
    {
     "published": "2026-12-29T04:02:32+00:00",
     "source": "Nature World News",
+    "trade": false
+   },
+   {
+    "published": "2026-12-29T06:47:03+00:00",
+    "source": "news.sbs.co.kr",
     "trade": false
    }
   ],
@@ -12925,7 +12939,8 @@
    "safety4sea",
    "Marine Insight",
    "Data Portuaria",
-   "Nature World News"
+   "Nature World News",
+   "news.sbs.co.kr"
   ],
   "started": "2026-12-23T10:00:00+00:00",
   "title": "South Korea Battles Oil Spill After Two Tankers Collide",
@@ -12936,7 +12951,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": -25,
+  "eff": -35,
   "first_seen": "2026-12-24T06:40:40+00:00",
   "headlines": [
    "Trial set Dec. 29 for Shasta County man charged in fatal DUI crash on Balls Ferry Road"
@@ -13034,7 +13049,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": 29,
+  "eff": 19,
   "first_seen": "2026-12-24T18:13:57+00:00",
   "headlines": [
    "India-flagged vessel Green Asha with 15,400 tonnes of LPG reaches Mumbai’s JNPA",
@@ -13087,7 +13102,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": 50,
+  "eff": 41,
   "first_seen": "2026-12-27T21:12:38+00:00",
   "headlines": [
    "Oil from shipwreck coats seabirds | Los Angeles Times"
@@ -13123,7 +13138,7 @@
   "breaking": true,
   "brk_at": "2026-12-28T01:46:15+00:00",
   "brk_score": 45,
-  "eff": 45,
+  "eff": 38,
   "first_seen": "2026-12-24T12:52:01+00:00",
   "headlines": [
    "SDP-1 unveiling: HSL in Visakhapatnam launches platform to dock submarines, vessels",
@@ -13168,6 +13183,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
+  "eff": 35,
   "first_seen": "2026-12-29T06:14:25+00:00",
   "headlines": [
    "CLdN’s MAXINE returns to Smyril Line after AKRANES fire"
@@ -13204,7 +13220,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": -45,
+  "eff": -55,
   "first_seen": "2026-12-21T04:43:52+00:00",
   "headlines": [
    "Newly found tape reveals a creepier 1970s Woody the Talking Tree",
@@ -13261,6 +13277,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
+  "eff": 22,
   "first_seen": "2026-12-28T12:21:49+00:00",
   "headlines": [
    "South Carolina Arrests Murder Suspect as Alaska Cancels Ferry Trips"
@@ -13296,7 +13313,7 @@
   "breaking": true,
   "brk_at": "2026-12-21T13:21:37+00:00",
   "brk_score": 15,
-  "eff": -27,
+  "eff": -37,
   "first_seen": "2026-12-21T13:21:37+00:00",
   "headlines": [
    "Two people killed in multi-vehicle collision in South Carolina, police say",
@@ -13329,7 +13346,7 @@
   "breaking": true,
   "brk_at": "2026-12-28T05:59:44+00:00",
   "brk_score": 45,
-  "eff": 45,
+  "eff": 42,
   "first_seen": "2026-12-26T11:32:01+00:00",
   "headlines": [
    "“Snow Bomb” Hits During Christmas Holiday... Damage Mounts in South Jeolla and Gwangju, With Barn Collapses and Traffic Accidents",
@@ -13384,7 +13401,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": -4,
+  "eff": -14,
   "first_seen": "2026-12-23T20:53:45+00:00",
   "headlines": [
    "COPEX 26 simulates an armed boarding operation: Spain's FGNE and Navy intercept a suspicious vessel"
@@ -13420,7 +13437,7 @@
   "breaking": true,
   "brk_at": "2026-12-23T06:54:27+00:00",
   "brk_score": 55,
-  "eff": 21,
+  "eff": 11,
   "first_seen": "2026-12-22T10:52:18+00:00",
   "headlines": [
    "Storm and fire cause significant damage at Spanish vehicle terminal",
@@ -13460,7 +13477,7 @@
   "breaking": true,
   "brk_at": "2026-12-23T20:53:45+00:00",
   "brk_score": 30,
-  "eff": -9,
+  "eff": -19,
   "first_seen": "2026-12-23T20:53:45+00:00",
   "headlines": [
    "Navy seizes consignment of smuggled Kendu leaves in Kandakkuliya, Puttalam"
@@ -13496,7 +13513,7 @@
   "breaking": true,
   "brk_at": "2026-12-24T13:21:14+00:00",
   "brk_score": 55,
-  "eff": 23,
+  "eff": 13,
   "first_seen": "2026-12-24T13:21:14+00:00",
   "headlines": [
    "1953 Shipwreck SS Jacob Luckenbach Leaks Oil Again As 535 Oiled Seabirds Rescued In California"
@@ -13532,7 +13549,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": 40,
+  "eff": 31,
   "first_seen": "2026-12-27T21:12:38+00:00",
   "headlines": [
    "The Real S.S. Minnow From ‘Gilligan’s Island’ Survived An Actual Shipwreck And Was Restored"
@@ -13570,7 +13587,7 @@
   "breaking": true,
   "brk_at": "2026-12-03T03:30:43+00:00",
   "brk_score": 100,
-  "eff": 69,
+  "eff": 100,
   "first_seen": "2026-12-03T03:30:43+00:00",
   "headlines": [
    "Record-holder SS United States goes underwater on Florida's Gulf Coast",
@@ -13645,7 +13662,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": 44,
+  "eff": 34,
   "first_seen": "2026-12-21T06:31:13+00:00",
   "headlines": [
    "A 767-foot steam freighter that was the last ship in contact with the Edmund Fitzgerald has been towed out of a nearly two-year layup into a Toledo dry dock built for ships up to 806 feet, for the inspections that could put it back on the Great Lakes",
@@ -13686,7 +13703,7 @@
   "brk_at": "2026-12-25T17:29:21+00:00",
   "brk_score": 70,
   "checked_old": null,
-  "eff": 49,
+  "eff": 39,
   "first_seen": "2026-12-25T17:29:21+00:00",
   "headlines": [
    "Rough Weather Cracks Windows, Floods Cabins on Star Navigator"
@@ -13724,7 +13741,7 @@
   "breaking": true,
   "brk_at": "2026-12-26T11:32:01+00:00",
   "brk_score": 40,
-  "eff": 27,
+  "eff": 17,
   "first_seen": "2026-12-26T11:32:01+00:00",
   "headlines": [
    "Body of missing 5-year-old boy recovered in water near Staten Island home, police say"
@@ -13761,7 +13778,7 @@
   "brk_at": "2026-12-22T16:34:49+00:00",
   "brk_score": 70,
   "checked_old": null,
-  "eff": 43,
+  "eff": 33,
   "first_seen": "2026-12-22T13:09:34+00:00",
   "headlines": [
    "Boat operator pleads guilty to capsizing that killed mother and baby",
@@ -13819,6 +13836,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
+  "eff": 40,
   "first_seen": "2026-12-28T17:44:12+00:00",
   "headlines": [
    "A 171-foot steamboat that sank in the Missouri River ended up 45 feet under a Kansas cornfield, and a family that ran a refrigerator business dug it out with 200 tons of cargo still inside. Now they have six months to move all of it out of its museum"
@@ -13855,7 +13873,7 @@
   "brk_at": "2026-12-26T13:09:35+00:00",
   "brk_score": 75,
   "checked_old": null,
-  "eff": 63,
+  "eff": 53,
   "first_seen": "2026-12-26T13:09:35+00:00",
   "headlines": [
    "31-yo Dutch woman missing after falling overboard from Stena Scandinavica ferry"
@@ -13891,7 +13909,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": -50,
+  "eff": -60,
   "first_seen": "2026-12-22T07:43:01+00:00",
   "headlines": [
    "South Indian OTT Releases This Week (Dec 21-27, 2026): 12 New Movies And Shows On ZEE5, Netflix, And More"
@@ -13925,7 +13943,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": 40,
+  "eff": 32,
   "first_seen": "2026-12-24T12:52:01+00:00",
   "headlines": [
    "What Is AIP (Air-Independent Propulsion) in Submarines?",
@@ -13957,7 +13975,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": -27,
+  "eff": -37,
   "first_seen": "2026-12-23T01:12:33+00:00",
   "headlines": [
    "Chris Hemsworth dives deep in first look at submarine thriller ‘Subversion’ (exclusive)"
@@ -13995,6 +14013,7 @@
   "breaking": true,
   "brk_at": "2026-12-28T10:24:45+00:00",
   "brk_score": 75,
+  "eff": 71,
   "first_seen": "2026-12-28T10:24:45+00:00",
   "headlines": [
    "One missing after tug sinks in Suez collision with tanker"
@@ -14030,7 +14049,7 @@
   "breaking": true,
   "brk_at": "2026-12-22T14:28:02+00:00",
   "brk_score": 15,
-  "eff": -37,
+  "eff": -47,
   "first_seen": "2026-12-22T14:28:02+00:00",
   "headlines": [
    "Sunken Meadow State Parkway closed for crash investigation"
@@ -14067,7 +14086,7 @@
   "brk_at": "2026-12-28T10:15:03+00:00",
   "brk_score": 85,
   "checked_old": null,
-  "eff": 65,
+  "eff": 81,
   "first_seen": "2026-12-28T02:44:47+00:00",
   "headlines": [
    "Boxing Day Maritime Tragedy Claims Woman’s Life as Superyacht Arrives from Antigua",
@@ -14117,7 +14136,7 @@
   "breaking": true,
   "brk_at": "2026-12-28T13:10:47+00:00",
   "brk_score": 55,
-  "eff": 45,
+  "eff": 53,
   "first_seen": "2026-12-27T06:05:06+00:00",
   "headlines": [
    "Ship’s fate sealed as semi-submersible sails in to scoop it out of Sydney Harbour",
@@ -14178,7 +14197,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": 13,
+  "eff": 3,
   "first_seen": "2026-12-23T19:26:13+00:00",
   "headlines": [
    "Tall Ship Niagara Completes $7M Refit, Gets New Captain",
@@ -14220,7 +14239,7 @@
   "breaking": true,
   "brk_at": "2026-12-26T23:53:51+00:00",
   "brk_score": 45,
-  "eff": 64,
+  "eff": 54,
   "first_seen": "2026-12-26T17:13:21+00:00",
   "headlines": [
    "TFD: Two rescued after car swept away by flooding in Tallahassee",
@@ -14255,7 +14274,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": 36,
+  "eff": 26,
   "first_seen": "2026-12-26T18:02:30+00:00",
   "headlines": [
    "Tributes for victims of Tasmania's worst recreational boating tragedy in decades",
@@ -14293,7 +14312,7 @@
   "breaking": true,
   "brk_at": "2026-12-23T20:53:45+00:00",
   "brk_score": 40,
-  "eff": 14,
+  "eff": 4,
   "first_seen": "2026-12-23T20:53:45+00:00",
   "headlines": [
    "75 rescued from trafficking boats off Teknaf, 21 suspects detained",
@@ -14331,7 +14350,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": -35,
+  "eff": -45,
   "first_seen": "2026-12-22T19:50:38+00:00",
   "headlines": [
    "Another Fatal Tesla Crash Points to Autopilot Danger Around Semi Trucks"
@@ -14365,7 +14384,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": 21,
+  "eff": 11,
   "first_seen": "2026-12-26T09:44:38+00:00",
   "headlines": [
    "Titanic Distillers Revives Belfast Whiskey Production After Nearly 90 Years",
@@ -14403,7 +14422,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": -10,
+  "eff": -20,
   "first_seen": "2026-12-22T07:46:35+00:00",
   "headlines": [
    "New Titanic exhibition set to launch on Liverpool’s waterfront",
@@ -14465,19 +14484,19 @@
   "eff": 40,
   "first_seen": "2026-12-22T21:28:04+00:00",
   "headlines": [
-   "Watch what she will do!! 🥹❤️ Today in Los Angeles, she asked me to play \"My Heart Will Go On\" by Celine Dion 🤩🥲🫶 and started to sing 🤯 music celinedion piano losangeles california Titanic myheartwillgoonEmilio Piano",
    "James Cameron admits that Leonardo DiCaprio was close to turning down ‘Titanic’: “He didn’t want to do it because he thought it wasn’t challenging enough”",
    "Listen: MJay Releases THE SECRET OF THE TITANIC, an Original Sung-Through Musical on the 1912 Sinking",
    "Titanic series featuring young County Roscommon actor airs on RTÉ this week",
    "Biltmore Estate: Titanic: The Human Story",
-   "Raise the Titanic"
+   "Raise the Titanic",
+   "Titanic Exhibition – Edinburgh -a dramatic and immersive voyage on board the iconic Ocean Liner"
   ],
   "hot": null,
-  "last_seen": "2026-12-28T18:23:12+00:00",
+  "last_seen": "2026-12-29T06:53:41+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE82WURTVGphNXRPa1VNUHlaWWhjY19rRV9fTmRrUFFRcmQ1cWNRWFFFV1ZEd2k0RFcweTdSNHAyc3hLQUxZLU9FSXZBLUdleVEyN0s1T0tmakZDR0pXbnY0SkZvNHdpRk51d1k5YjZrbWxuQ0ZYVzYwZmZ5SmRhZw?oc=5",
-   "published": "2026-12-28T18:01:19+00:00",
-   "title": "Raise the Titanic"
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5IUjJsZ3RJS2E5WmFPTHVrZlo4ZmNuc2ZuQ0M1OGVab0FHYldsOG9hRVVQUmRlbFNHRVNTUEZGUlRMT3A4QjhuSTNqa3NyendYc2pzNzg2WQ?oc=5",
+   "published": "2026-12-29T06:10:00+00:00",
+   "title": "Titanic Exhibition – Edinburgh -a dramatic and immersive voyage on board the iconic Ocean Liner"
   },
   "link": "https://news.google.com/rss/articles/CBMitwNBVV95cUxQSGZmWS1Kdnk3ejN6RHRBVlRhRkhuTEZ2eGxUNjdJeWZKWlVSTkNjYVhobV9fcldoMUlhNldfaDZvczQ1U1N5b19yenhWRXNsRkRaVElfcVNxeWJIakxYZnQyTFFnZmxvenV0Q0lBdU1IUkdVUUV1VU1mMEx1OFNyc29EdGtJZXFmWVp1ZXFUWHY3eFNGNVV2TXIxT0pKQi1WV3lJaHBSR1RsbHQ5U0pGQkxxb3F3bWRIams0TXB1XzZ2WDVmT216NWkzV2NhMjFFLUIxMHhueDVpUHc4MmhwaE5fYjNxXzB3YkxrRGVKb3ZoMTdBV2FmT082VG9qc21ycGVjcWVXSXFfVWloSnBRT3B2MW9yUzhwNGVaRzRqbkwzbUFnRDZXRmhIZmZZckt2am5yTkVxeG5sRXVjeFFfeGY2WkNNWWJjbko2UzBqbUFBeTREeEc3cXhycngydWxZZmN5RnlSaHpOTExMSm1JS08yS3o3VTNyU3lxQVF0UGVYTFRGbmR6Vk9RMTZkX3dVY2R1dVh6V1QtNTZpWG8xVlNhWnNLV2NES3Bpcl9sRHFrUmwxVDEw?oc=5",
   "names": [
@@ -14491,38 +14510,8 @@
   "one_line": "A look back at James Cameron's massive production efforts for the 1997 Titanic film.",
   "recent": [
    {
-    "published": "2026-12-28T07:01:33+00:00",
-    "source": "Facebook",
-    "trade": false
-   },
-   {
-    "published": "2026-12-28T06:53:44+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   },
-   {
-    "published": "2026-12-28T11:05:30+00:00",
-    "source": "MARCA",
-    "trade": false
-   },
-   {
-    "published": "2026-12-28T14:00:32+00:00",
-    "source": "BroadwayWorld",
-    "trade": false
-   },
-   {
-    "published": "2026-12-28T15:13:07+00:00",
-    "source": "roscommonherald.ie",
-    "trade": false
-   },
-   {
-    "published": "2026-12-28T16:14:18+00:00",
-    "source": "WKRN News 2",
-    "trade": false
-   },
-   {
-    "published": "2026-12-28T18:01:19+00:00",
-    "source": "Maribyrnong & Hobsons Bay | Star Weekly",
+    "published": "2026-12-29T06:10:00+00:00",
+    "source": "The Edinburgh Reporter",
     "trade": false
    }
   ],
@@ -14552,7 +14541,8 @@
    "BroadwayWorld",
    "roscommonherald.ie",
    "WKRN News 2",
-   "Maribyrnong & Hobsons Bay | Star Weekly"
+   "Maribyrnong & Hobsons Bay | Star Weekly",
+   "The Edinburgh Reporter"
   ],
   "title": "Remember when James Cameron bought 40 acres of the Mexican coastline, built a 17-million-gallon ocean tank, constructed a nearly full-size 775-foot steel replica of the Titanic, and literally sank it on camera instead of using CGI.Nobody will ever build a mov",
   "topic": "Titanic historical reference",
@@ -14562,7 +14552,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": -14,
+  "eff": -24,
   "first_seen": "2026-12-19T11:55:32+00:00",
   "headlines": [
    "Permanent Titanic exhibition to open on Liverpool waterfront",
@@ -14613,7 +14603,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": 54,
+  "eff": 44,
   "first_seen": "2026-12-02T12:20:38+00:00",
   "headlines": [
    "Titanic artefacts go on display as exhibition opens in Ingliston",
@@ -14686,7 +14676,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": -20,
+  "eff": -30,
   "first_seen": "2026-12-21T19:22:44+00:00",
   "headlines": [
    "Titaníque Broadway Cast To Reunite In London For 2027 Cinema Release",
@@ -14753,7 +14743,7 @@
   "brk_at": "2026-12-27T20:33:41+00:00",
   "brk_score": 75,
   "checked_old": null,
-  "eff": 75,
+  "eff": 66,
   "first_seen": "2026-12-27T01:41:41+00:00",
   "headlines": [
    "Toronto Ferry Mayday Chaos Leaves 80 Stranded on Islands as Police Search Freezing Harbour for Passenger Feared Overboard",
@@ -14822,7 +14812,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "eff": 15,
+  "eff": 5,
   "first_seen": "2026-12-27T03:48:11+00:00",
   "headlines": [
    "23-year-old Toronto man charged after allegedly striking pedestrian and fleeing scene",
@@ -14853,7 +14843,7 @@
   "breaking": true,
   "brk_at": "2026-12-22T07:46:35+00:00",
   "brk_score": 10,
-  "eff": -45,
+  "eff": -55,
   "first_seen": "2026-12-21T22:09:07+00:00",
   "headlines": [
    "79-year-old woman conscious after fall at Shepherd Lane, Troy NY",
@@ -14888,7 +14878,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": -16,
+  "eff": -26,
   "first_seen": "2026-12-23T05:16:40+00:00",
   "headlines": [
    "Chinese builder launches firefighting tug for use at LNG terminals"
@@ -14922,7 +14912,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": 8,
+  "eff": -2,
   "first_seen": "2026-12-23T07:23:46+00:00",
   "headlines": [
    "Turkey bans foreign-flagged cargo ship from its ports for 12 months after three detentions",
@@ -14960,7 +14950,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": -16,
+  "eff": -26,
   "first_seen": "2026-12-23T03:58:36+00:00",
   "headlines": [
    "Turkish Shipyard Proposes Building Two U.S. Navy Frigates in Istanbul"
@@ -14994,7 +14984,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "eff": 45,
+  "eff": 39,
   "first_seen": "2026-12-23T01:12:33+00:00",
   "headlines": [
    "Famous Barrow-built Cold War submarine dismantled and recycled",
@@ -15064,7 +15054,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": 3,
+  "eff": -7,
   "first_seen": "2026-12-25T05:08:09+00:00",
   "headlines": [
    "Ullswater’s oldest working passenger vessel to celebrate 150 years in 2027",
@@ -15107,7 +15097,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": -7,
+  "eff": -17,
   "first_seen": "2026-12-24T14:19:36+00:00",
   "headlines": [
    "The Year Underwater: What Divers Lost, Found And Broke In 2026",
@@ -15148,7 +15138,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": 40,
+  "eff": 38,
   "first_seen": "2026-12-28T03:23:36+00:00",
   "headlines": [
    "Russian university tests flight-capable underwater drone",
@@ -15184,7 +15174,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": -19,
+  "eff": -29,
   "first_seen": "2026-12-24T18:33:53+00:00",
   "headlines": [
    "Rachel Vickers-Price",
@@ -15229,7 +15219,7 @@
   "breaking": true,
   "brk_at": "2026-12-22T10:52:18+00:00",
   "brk_score": 30,
-  "eff": -23,
+  "eff": -33,
   "first_seen": "2026-12-22T07:43:01+00:00",
   "headlines": [
    "Three, including two from Delhi, killed as SUV rams stranded tanker, then hit by bus in UP's Unnao | India News",
@@ -15279,7 +15269,7 @@
   "breaking": true,
   "brk_at": "2026-12-22T07:43:01+00:00",
   "brk_score": 30,
-  "eff": -25,
+  "eff": -35,
   "first_seen": "2026-12-22T07:43:01+00:00",
   "headlines": [
    "Three killed, one injured as SUV crashes into parked tanker, hit by bus amid fog on UP expressway",
@@ -15320,7 +15310,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": -29,
+  "eff": -39,
   "first_seen": "2026-12-22T10:22:46+00:00",
   "headlines": [
    "Sailors return after 352 day deployment"
@@ -15354,7 +15344,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": 30,
+  "eff": 21,
   "first_seen": "2026-12-27T21:12:38+00:00",
   "headlines": [
    "U.S. Marines conduct maintenance on an MV-22B Osprey aboard USS Anchorage [Image 1 of 7]"
@@ -15384,7 +15374,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": 45,
+  "eff": 39,
   "first_seen": "2026-12-27T21:12:38+00:00",
   "headlines": [
    "13th MEU | VMM-364 (Rein). Conducts Flight Operations Aboard USS Makin Island [Image 19 of 19]",
@@ -15417,7 +15407,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": -16,
+  "eff": -26,
   "first_seen": "2026-12-23T05:16:40+00:00",
   "headlines": [
    "U.S. Coast Guard, Solomon Islands authorities conduct inaugural bilateral maritime law enforcement operations"
@@ -15451,7 +15441,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": 41,
+  "eff": 31,
   "first_seen": "2026-12-25T10:39:23+00:00",
   "headlines": [
    "US Navy submarine visits Scotland for scheduled maintenance",
@@ -15489,7 +15479,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": 12,
+  "eff": 2,
   "first_seen": "2026-12-25T10:39:23+00:00",
   "headlines": [
    "American nuke sub back at sea after Scotland pit stop"
@@ -15517,7 +15507,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": -5,
+  "eff": -15,
   "first_seen": "2026-12-23T06:54:27+00:00",
   "headlines": [
    "Attack submarine Arkansas delivered to US Navy"
@@ -15553,7 +15543,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": 74,
+  "eff": 66,
   "first_seen": "2026-12-21T02:57:20+00:00",
   "headlines": [
    "USS Batfish hoping to relocate in 2027",
@@ -15603,6 +15593,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
+  "eff": 50,
   "first_seen": "2026-12-29T00:14:31+00:00",
   "headlines": [
    "USS New Jersey Hull Found Half as Thick in Areas After 33 Years Afloat"
@@ -15638,7 +15629,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": -27,
+  "eff": -37,
   "first_seen": "2026-12-22T13:09:34+00:00",
   "headlines": [
    "Vard Books $320M-Plus Order for Two Cable Layers from NCT Offshore"
@@ -15672,7 +15663,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": 6,
+  "eff": -4,
   "first_seen": "2026-12-24T21:58:36+00:00",
   "headlines": [
    "VIDEO: Orcas, humpbacks, pelicans headline Greater Victoria’s wild 2026",
@@ -15717,7 +15708,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": 13,
+  "eff": 3,
   "first_seen": "2026-12-26T13:09:35+00:00",
   "headlines": [
    "Victory Ships Undergo Drydock and Maintenance"
@@ -15750,7 +15741,7 @@
   "breaking": true,
   "brk_at": "2026-12-26T08:26:58+00:00",
   "brk_score": 60,
-  "eff": 46,
+  "eff": 36,
   "first_seen": "2026-12-26T08:26:58+00:00",
   "headlines": [
    "199-Metre Car Carrier Stops Just Metres From Türkiye’s Coast After Reported Rudder Jam"
@@ -15786,7 +15777,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": -2,
+  "eff": -12,
   "first_seen": "2026-12-24T02:46:18+00:00",
   "headlines": [
    "A Mysterious Shipwreck Buried Under a Cuban Beach Could Prove Vikings Reached the Caribbean 500 Years Before Columbus"
@@ -15822,7 +15813,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": 2,
+  "eff": -8,
   "first_seen": "2026-12-22T22:55:45+00:00",
   "headlines": [
    "Failed Cruise Start-Up Disembarks Crew After More Court Orders"
@@ -15858,7 +15849,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": 19,
+  "eff": 9,
   "first_seen": "2026-12-23T23:20:48+00:00",
   "headlines": [
    "WATCH: Thirsty Elephant Opens Water Tanker Lid At Traffic Signal, Video Goes Viral",
@@ -15898,7 +15889,7 @@
   "breaking": true,
   "brk_at": "2026-12-26T23:14:58+00:00",
   "brk_score": 20,
-  "eff": 12,
+  "eff": 2,
   "first_seen": "2026-12-26T23:14:58+00:00",
   "headlines": [
    "Newly released footage captures the spectacular eruption of Guatemala’s Volcán de Fuego (Volcano of Fire) as hikers watched from neighbouring Volcán Acatenango on December 6. As darkness fell, the volcano blasted a plume of ash..."
@@ -15932,7 +15923,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "eff": -15,
+  "eff": -25,
   "first_seen": "2026-12-26T07:08:54+00:00",
   "headlines": [
    "Man Found Asleep On Waldorf Holiday Inn Express Lobby Floor Accused Of Cursing At Officers, Returning After Being Told To Leave"
@@ -15962,7 +15953,7 @@
   "breaking": true,
   "brk_at": "2026-12-26T04:13:18+00:00",
   "brk_score": 40,
-  "eff": 24,
+  "eff": 14,
   "first_seen": "2026-12-24T12:03:17+00:00",
   "headlines": [
    "Surveillance video captures deadly warehouse collapse near Laredo",
@@ -16047,7 +16038,7 @@
   "breaking": true,
   "brk_at": "2026-12-23T15:24:05+00:00",
   "brk_score": 60,
-  "eff": 19,
+  "eff": 9,
   "first_seen": "2026-12-23T15:24:05+00:00",
   "headlines": [
    "Vessel crashes into Hyatt waterfront after engine malfunction"
@@ -16081,7 +16072,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": -26,
+  "eff": -36,
   "first_seen": "2026-12-22T15:26:41+00:00",
   "headlines": [
    "CorPower's Wave Energy Device Weathers Record Atlantic Ocean Waves"
@@ -16115,7 +16106,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "eff": -45,
+  "eff": -55,
   "first_seen": "2026-12-22T07:46:35+00:00",
   "headlines": [
    "Fire leaves West 38th Street home damaged Monday morning"
@@ -16143,7 +16134,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": -7,
+  "eff": -17,
   "first_seen": "2026-12-22T13:49:26+00:00",
   "headlines": [
    "A young fin whale rode into a New Jersey port on a cargo ship’s bow. Florida scientists found a ship is quietest right in front of its bow"
@@ -16173,7 +16164,7 @@
   "breaking": true,
   "brk_at": "2026-12-26T09:44:38+00:00",
   "brk_score": 20,
-  "eff": 6,
+  "eff": -4,
   "first_seen": "2026-12-26T09:44:38+00:00",
   "headlines": [
    "This Huge Fire in Wildberries Russia Looks Like the Apocalypse"
@@ -16207,7 +16198,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": -19,
+  "eff": -29,
   "first_seen": "2026-12-21T22:38:22+00:00",
   "headlines": [
    "Wilson Sons Delivers WS Canopus Tugboat",
@@ -16247,7 +16238,7 @@
   "breaking": true,
   "brk_at": "2026-12-24T20:11:15+00:00",
   "brk_score": 85,
-  "eff": 56,
+  "eff": 46,
   "first_seen": "2026-12-24T20:11:15+00:00",
   "headlines": [
    "A 433-foot ship turning inside a Danish port with nine wind turbine blades hanging 197 feet over its side swept them into the crane of a ship tied up nearby, damaged all nine and then hit the dock about six minutes later, and no alarm had gone off"
@@ -16283,7 +16274,7 @@
   "breaking": true,
   "brk_at": "2026-12-28T15:27:08+00:00",
   "brk_score": 45,
-  "eff": 54,
+  "eff": 64,
   "first_seen": "2026-12-23T18:46:57+00:00",
   "headlines": [
    "‘Best Christmas present ever’: How sailor defied 150km/h winds in epic rescue",
@@ -16336,7 +16327,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": -13,
+  "eff": -23,
   "first_seen": "2026-12-23T10:38:51+00:00",
   "headlines": [
    "The Wolfe Island ferry failed last Christmas. Reports show even minor vibrations caused shutdowns"
@@ -16372,7 +16363,7 @@
   "breaking": true,
   "brk_at": "2026-12-26T07:08:54+00:00",
   "brk_score": 10,
-  "eff": -5,
+  "eff": -15,
   "first_seen": "2026-12-26T07:08:54+00:00",
   "headlines": [
    "Jackknifed semi crash causes holiday travel delays in Woodland"
@@ -16406,7 +16397,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": -17,
+  "eff": -27,
   "first_seen": "2026-12-22T13:09:34+00:00",
   "headlines": [
    "The biggest yacht deliveries to look out for in 2027",
@@ -16450,7 +16441,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "eff": 33,
+  "eff": 23,
   "first_seen": "2026-12-24T02:46:18+00:00",
   "headlines": [
    "Terrifying moment luxury boat goes up in flames & sinks in Brit hols hotspot",
@@ -16482,7 +16473,7 @@
   "breaking": true,
   "brk_at": "2026-12-23T18:46:57+00:00",
   "brk_score": 55,
-  "eff": 15,
+  "eff": 5,
   "first_seen": "2026-12-22T18:22:22+00:00",
   "headlines": [
    "The worst yacht fires and incidents of 2026",
@@ -16518,7 +16509,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": 36,
+  "eff": 26,
   "first_seen": "2026-12-27T08:21:40+00:00",
   "headlines": [
    "Hackers Are Taking Control of Luxury Yachts and Using Private Camera Footage to Blackmail Owners"
@@ -16546,7 +16537,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": 27,
+  "eff": 17,
   "first_seen": "2026-12-25T13:35:19+00:00",
   "headlines": [],
   "hot": null,
@@ -16577,7 +16568,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": 19,
+  "eff": 9,
   "first_seen": "2026-12-24T18:06:56+00:00",
   "headlines": [],
   "hot": null,
@@ -16608,6 +16599,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
+  "eff": 49,
   "first_seen": "2026-12-28T23:06:32+00:00",
   "headlines": [],
   "hot": null,
@@ -16638,7 +16630,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": 42,
+  "eff": 49,
   "first_seen": "2026-12-25T18:37:44+00:00",
   "headlines": [
    "10 Things NEVER to Do in Port on a Cruise",
@@ -16686,7 +16678,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": 31,
+  "eff": 21,
   "first_seen": "2026-12-25T03:50:32+00:00",
   "headlines": [
    "Surfing Santa spreads holiday cheer in SoCal",
@@ -16738,7 +16730,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "eff": 33,
+  "eff": 23,
   "first_seen": "2026-12-26T03:23:54+00:00",
   "headlines": [],
   "hot": null,
@@ -16769,7 +16761,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "eff": 41,
+  "eff": 31,
   "first_seen": "2026-12-22T12:40:17+00:00",
   "headlines": [
    "World: Death toll in Zimbabwe ferry capsizing rises to 68",
