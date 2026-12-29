@@ -5406,15 +5406,15 @@
   "eff": 45,
   "first_seen": "2026-12-24T05:32:48+00:00",
   "headlines": [
-   "Jinja Woman MP Injured, Personal Assistant Killed in Buikwe Road Crash",
    "Caught On Camera: Car Plunges From Elevated Parking Area Into Narrow Pedestrian Walkway As Man Narrowly Escapes Being Hit; Watch Shocking CCTV Footage",
    "Pedestrian killed after being struck by two vehicles in west Windsor",
    "Part of Anthony Henday Drive closed as police respond to crash",
    "Hit-and-run crash at Peppers Ferry and Franklin, Christiansburg VA",
-   "Father, 1-year-old daughter, and driver dead after Montreal park car crash"
+   "Father, 1-year-old daughter, and driver dead after Montreal park car crash",
+   "Ariss teenager charged after truck strikes home in Palmerston"
   ],
   "hot": null,
-  "last_seen": "2026-12-29T15:32:33+00:00",
+  "last_seen": "2026-12-29T16:02:06+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQRzV1TVlGajY0VG0tdFhnSVA0aXkxT2NILWU1TVpESm1reDhhWEx4Z043NWtRSVk2WmtoY3lHTnlhVk1JRmxZVEhjcnQ5OVlRMGNPME5wazhOVHBpNV9MVlJDdXhjNzRNejRaMV9DbWJnbWt5cXBsNElxSzFSdklpZk9kQWtGMldNb0gtZnNiYjJ2NThaS2RCMXBtemJOV3QtSXF1aHJ6MEdhc0w3S2FrdExHVzloNk1oQTExWGFrWVNreTRHU3V2NzR3c2NjLUJlaXdfdU95RV8zb044SFZxcFRUTVR3R2tpV2NJT2xtOGY5YTRsMmlOWjFneWlud2FqcVNnOEtYMGNpd2xESmtKb0NNR2ZNb2tmM0hfbUpfTnlGdw?oc=5",
    "published": "2026-12-29T08:39:40+00:00",
@@ -5426,11 +5426,6 @@
   ],
   "one_line": "A gas tanker truck erupted into flames following a collision on the Mathura-Gwalior highway.",
   "recent": [
-   {
-    "published": "2026-12-29T03:46:41+00:00",
-    "source": "Pulse Kenya",
-    "trade": false
-   },
    {
     "published": "2026-12-29T08:39:40+00:00",
     "source": "The Sunday Guardian",
@@ -11516,21 +11511,21 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-29T12:26:18+00:00",
+  "brk_at": "2026-12-29T16:02:06+00:00",
   "brk_score": 85,
   "checked_old": null,
   "eff": 85,
   "first_seen": "2026-12-24T23:07:01+00:00",
   "headlines": [
-   "Two-Tanker Collision in South Korea Spills 422,000 Liters of Bunker Fuel",
    "Jeju Oil Spill: Tanker Fuel Drifts Near the Korean Island",
    "Bunker C Fuel from Jindo Tanker Collision Reaches Jeju, Polluting Gujwa-eup Coast",
    "422㎘ of Bunker-C Oil Spilled... Oil Lumps Found off the Coast of Sehwa Port, Jeju",
    "Third Officer Booked Over 422,000-Litre Oil Spill After Tanker Collision In South Korea",
-   "Oil Spilled Off Jindo Reaches Jeju Fishing Grounds 100km Away"
+   "Oil Spilled Off Jindo Reaches Jeju Fishing Grounds 100km Away",
+   "Oil From Jindo Ship Collision Reaches Jeju Coast; Civilians, Authorities and Military Mobilize for Cleanup"
   ],
   "hot": "seoul-ship-collision-spill",
-  "last_seen": "2026-12-29T12:26:18+00:00",
+  "last_seen": "2026-12-29T16:02:06+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1halU2YzVxYnhwUVBnTm9pUjVzZ3lEcnlvcFBnaDNPZ21ObzRHLTJsUGYtajdmX2NUa2xBOWdMQ2o1SkxsbVlSb0RHc01GazZ5QmxLTDhYX2hIckxnRVAzZmpSMTVUM0dUb1U5WGtB0gFmQVVfeXFMTUI5OG1TRkwxdF9MQXVCV2pLWkMzSXE1Zzhub2JuWTc5bjB4SU5yVFA4S256NHdwZGF3d2ttSFhuTjB0YUxnUU5pZUJkcXVfdGRIY0FDZldDZlZYSmlTNHFoelVOOGJn?oc=5",
    "published": "2026-12-29T12:21:16+00:00",
@@ -11564,6 +11559,11 @@
     "published": "2026-12-29T12:21:16+00:00",
     "source": "SBS 뉴스",
     "trade": false
+   },
+   {
+    "published": "2026-12-29T08:29:29+00:00",
+    "source": "국민일보",
+    "trade": false
    }
   ],
   "score": 85,
@@ -11596,7 +11596,8 @@
    "Data Portuaria",
    "Nature World News",
    "news.sbs.co.kr",
-   "SBS 뉴스"
+   "SBS 뉴스",
+   "국민일보"
   ],
   "started": "2026-12-23T10:00:00+00:00",
   "title": "South Korea Battles Oil Spill After Two Tankers Collide",

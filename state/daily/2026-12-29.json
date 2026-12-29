@@ -1,5 +1,5 @@
 {
- "ai_calls": 196,
+ "ai_calls": 197,
  "alerts": [],
  "blocked": [
   {
@@ -506,6 +506,16 @@
    "conf": 95,
    "reason": "Military strikes on a sovereign nation affecting maritime shipping lanes",
    "title": "US strikes on Cuba raise questions for shipping"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Gulf Markets Rise Despite Increased Tensions, Tanker Attacks"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Oil Prices Remain Steady Despite Renewed Hormuz Tanker Attacks"
   }
  ],
  "items": [
@@ -2286,6 +2296,20 @@
    "story": "abandoned-boat-recovery",
    "title": "Doomed or Salvageable? Historic Schooner Drags and Goes Aground in Nor’easter",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "highway-accident",
+   "title": "Ariss teenager charged after truck strikes home in Palmerston",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "seoul-ship-collision-spill",
+   "title": "Oil From Jindo Ship Collision Reaches Jeju Coast; Civilians, Authorities and Military Mobilize for Cleanup",
+   "us": false
   }
  ],
  "learned": [
