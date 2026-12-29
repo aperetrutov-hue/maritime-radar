@@ -1,5 +1,5 @@
 {
- "ai_calls": 81,
+ "ai_calls": 86,
  "alerts": [],
  "blocked": [
   {
@@ -188,14 +188,19 @@
    "title": "Los Angeles-area Cuban Americans react to U.S. military strikes in Cuba"
   },
   {
-   "conf": 100,
-   "reason": "conflict word (safety layer)",
-   "title": "One dead after bulker hit while running the Hormuz gauntlet on first voyage under new owner"
+   "conf": 90,
+   "reason": "Attack on a vessel in a conflict-prone region.",
+   "title": "Indian Crew Member Dies After Strike on Vessel Diverted to Khor Fakkan"
   },
   {
-   "conf": 90,
-   "reason": "Maritime drug smuggling seizure",
-   "title": "China Coast Guard Rescues Malaysian Yacht and Finds Cocaine Cargo on Board"
+   "conf": 80,
+   "reason": "Trade flow changes due to regional conflict.",
+   "title": "US Crude Heads to Asia via Panama Canal as Iran Crisis Redraws Trade Flows"
+  },
+  {
+   "conf": 85,
+   "reason": "Market impact of a conflict-related strike.",
+   "title": "Global markets react to Cuba strike: US dollar strengthens, oil eases to $88-$90, and gold dips below $3,610"
   }
  ],
  "items": [
@@ -617,6 +622,55 @@
    "score": 30,
    "story": "ship-launches-2026",
    "title": "Wilson Sons Launches High-Powered Tug to Handle New Panamax Ships",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "titanic-historical-reference",
+   "title": "Titanic Exhibition – Edinburgh -a dramatic and immersive voyage on board the iconic Ocean Liner",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "seoul-ship-collision-spill",
+   "title": "Bunker C Fuel from Jindo Tanker Collision Reaches Jeju, Polluting Gujwa-eup Coast",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "seoul-ship-collision-spill",
+   "title": "422㎘ of Bunker-C Oil Spilled... Oil Lumps Found off the Coast of Sehwa Port, Jeju",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "coast-guard-rescue-operation",
+   "title": "Italian firefighters rescue climbers stranded on mountains",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "ship-launches-2026",
+   "title": "Wilson Sons Launches High-Powered Tug to Handle New Panamax Ships",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "hms-glasgow-fire-flooding",
+   "title": "Water ingress reported on drydocked Royal Navy frigate in Scotland",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "ship-launches-2026",
+   "title": "COSCO Shipping Bulk names 82,000DWT newbuild",
    "us": false
   }
  ],

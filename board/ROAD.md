@@ -1,4 +1,4 @@
-# News board — Tue 29 Dec 08:55 Vilnius
+# News board — Tue 29 Dec 09:18 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -6,24 +6,24 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **88** 🇺🇸 🎥 **Baltimore I-895 truck crash** — A tractor-trailer crashed and was left dangling off an I-895 overpass in Baltimore during a nor'easter.
   - Angle: Tractor-trailer dangles off Baltimore bridge after crash · Show: truck dangling off bridge · Next: NTSB investigation report
   - 10 outlets · first report 13 h ago · YT best: WCNC 57K in 7.6h · [news](https://news.google.com/rss/articles/CBMipAFBVV95cUxQeFl4NGNRdXdRSHJrM3JHcEEta0VqaUFnUHpucXBKNXl2TVNPOERLN0lsWVl1QVV5N0l6U2xIY0xHOWU3UWVOYVliYXZCVV9qdGI1dzVNamxWMTFtLU43Ti1JUUxCZkdqLUVDMUNFYVNzTmVQRWdZSC0tbGVfQnBvUHJYQkdVT3cyMmp3dzNGd1JLbUN2aVhIcXh5MEFwVUxYTTRYMA?oc=5)
-- **88** 🇺🇸 🎥 📨 sent **Snoqualmie Pass multicar pileup** — A multicar pileup occurred on Washington's Snoqualmie Pass during winter storm conditions.
-  - Angle: Terrifying dashcam captures multicar pileup on Snoqualmie Pass · Show: dashcam of pileup
-  - 0 outlets · first report 12 h ago · YT best: AccuWeather 1.1M in 12h · [news](https://youtu.be/coGd8Jt7wY8)
+- **88** 🇺🇸 🎥 📨 sent **Snoqualmie Pass pileup** — A multicar pileup occurred on Washington's Snoqualmie Pass during winter storm conditions, captured on dashcam.
+  - Angle: Terrifying dashcam captures multicar pileup on Washington's Snoqualmie Pass · Show: dashcam of pileup
+  - 0 outlets · first report 12 h ago · YT best: AccuWeather 1.0M in 11.6h · [news](https://youtu.be/coGd8Jt7wY8)
 - **66** 🇺🇸 📹 **Charlotte I-85 pileup** — A driver has been charged after a 6-car pileup on I-85 in Charlotte left one person dead and 16 injured.
   - Angle: Driver charged in deadly 6-car I-85 pileup · Show: crash aftermath · Next: court appearance
   - 10 outlets · first report 19 h ago · YT best: WCNC 4K in 9.7h · [news](https://news.google.com/rss/articles/CBMisAFBVV95cUxOeHNRaFBCSTYyUXZsRjRLX3hjT1p3bFdTTkdSME04QTZOTWtGTE95dFBKZnR6emROano5SHRIWlh3cllrU0dna2lCTVVVU2NoOHFxUXFPLTBTemotZGdmMklLYmxvb3ZyX19nNlJWOUE3eGJWd0xvTWNIeVBObnc3YjVEUWxVQ25Jc2I4T0l3YUFkTVZuRUYwWndHbWs5YzRZLUZHVXFobkxKZnFmSVNQTQ?oc=5)
 - **62** 🎥 **Durban tanker explosion** — A massive tanker explosion shut down the N2 highway near Durban, causing significant traffic disruption.
   - Angle: Massive Tanker Explosion Shuts Down N2 Near Durban · Show: tanker fire video · Next: Highway reopening update
-  - 3 outlets · first report 43 h ago · YT best: Geo News 26K in 3.1h · [news](https://news.google.com/rss/articles/CBMizAFBVV95cUxOdFpaNm9fUXNhdmFiYmc1Z3U5NXlSeXhGZ2VDSU13SGpSNjVoZ0JQdXZVMGF3QU5sZEpmdU1aREQwNHU5V1ZiRG9UN29TUlhFeUdoQXpxYnZHSmZPRjU4R1dpY0gxaFZSYTg5b3duNS12WnhwMXZiMHhQdmZjTFItM21HcHhJMDVxUWhDSnByYUpYaTRUcnlBazZ0WGJQeHZtb2JqNU5jZFBaejVEUnM1aThMdlV3a3dweDFjeDNaNHFscFlmalB5UjVCQ0M?oc=5)
+  - 3 outlets · first report 44 h ago · YT best: Geo News 26K in 3.1h · [news](https://news.google.com/rss/articles/CBMizAFBVV95cUxOdFpaNm9fUXNhdmFiYmc1Z3U5NXlSeXhGZ2VDSU13SGpSNjVoZ0JQdXZVMGF3QU5sZEpmdU1aREQwNHU5V1ZiRG9UN29TUlhFeUdoQXpxYnZHSmZPRjU4R1dpY0gxaFZSYTg5b3duNS12WnhwMXZiMHhQdmZjTFItM21HcHhJMDVxUWhDSnByYUpYaTRUcnlBazZ0WGJQeHZtb2JqNU5jZFBaejVEUnM1aThMdlV3a3dweDFjeDNaNHFscFlmalB5UjVCQ0M?oc=5)
 - **60** 🇺🇸 📹 **I-85 crash** — A driver has been charged in a 6-car pileup on I-85 that left 1 dead and 16 injured.
   - Angle: Driver charged in deadly 6-car pileup on I-85 in Charlotte · Show: crash scene
   - 5 outlets · first report 19 h ago · [news](https://news.google.com/rss/articles/CBMivwFBVV95cUxOMk15cWVlWDVOWVp0MkZ2SldOTHVhX0JmVk16LXBrdExEbUc2T3RTaHZHMUxWR1B0QXdlbG4zeTFOZzZzMnJRNkhhc1BhMG5ZMDA0cDVUNHFCWWhDUG83cUxxLXJCMmtuN25lSFdRVExaQ21hTkh5WF9fR0dwRzI5TmZZTU9yanI0UUZoZzI3REo0d2dOSVNKclE5NHY5STZrX3VGWUxCRmdXb01tZDQ1YV9tdnZCdzhxVUpHT3V1UdIB0wFBVV95cUxOTXQxVmNtaDFRTHFRSUdETzltWldUVXpsTmhfZUdzWEx3dE1RZExqNlRTa2cwYTd6ZEpOUDI4enc1a18yUGVYZDRlcVNBbzBlVUd4MXZCX1h6ajhJMTBxZGEzYXR5WWZSb1JvR1FYWWJOMUNjZF9ONExHU3FXS05ZME9kWUxiY1ZCVnRrSDY4aW5XZHFoNmxtQ0ctbmpGN0hUZ0w1MXQ1b2ctU3hjMXo2UDg0aUthSWx2bzg0elVxQXFOY0NfSjZHcGI0OV9xWnhLc2Jz?oc=5)
 - **56** 🇺🇸 🎥 **Tallahassee flood rescue** — Two people were rescued after their car was swept away by floodwaters in Tallahassee.
   - Angle: Two rescued after car swept away by flooding in Tallahassee · Show: rescue video
-  - 2 outlets · first report 39 h ago · [news](https://news.google.com/rss/articles/CBMinwFBVV95cUxQczctMk93aVpxUWVybHZ4dUxPYXdMTXRFNHoyci04aVZubHF2cDZvSFNxMjZaekxfLXd3bmt5NDZfU1dlcS13Tzhodmt5ZjZVTVJIM1c1Wkg4WnMtX1JrMVFRUDNfdW5INm14X3BiLVcteEo1cmk1NDJYMUw4b2R4X1NnM284Qkl5Nll4WU1xT3NLWktNVVFKTW9zRHZCN0k?oc=5)
+  - 2 outlets · first report 40 h ago · [news](https://news.google.com/rss/articles/CBMinwFBVV95cUxQczctMk93aVpxUWVybHZ4dUxPYXdMTXRFNHoyci04aVZubHF2cDZvSFNxMjZaekxfLXd3bmt5NDZfU1dlcS13Tzhodmt5ZjZVTVJIM1c1Wkg4WnMtX1JrMVFRUDNfdW5INm14X3BiLVcteEo1cmk1NDJYMUw4b2R4X1NnM284Qkl5Nll4WU1xT3NLWktNVVFKTW9zRHZCN0k?oc=5)
 - **53** 🎥 **Amanzimtoti tanker fire** — A tanker fire on the N2 highway near Galleria Mall in Amanzimtoti caused a major road closure.
   - Angle: Massive tanker fire shuts down N2 highway near mall · Show: tanker fire video · Next: Traffic department reopening update
-  - 5 outlets · first report 38 h ago · [news](https://news.google.com/rss/articles/CBMisAFBVV95cUxOQmxiNUYxOU1SaU1GWk1fVEw5cmlxeVJBNVNSb2c3QVo0dnRrbFh0UUJLYUVJeXVOOXMtaHhDczNzMHNwdkkzdTU1bHBCUjVnRDRKSzhiUFdBZTQtd3BwTHItOFFZT2NDREw3bVA1OU1wMjVpcWZYbHp1dVRZXzgwUl93cm1xajFWMlpDVnJHbDJydm5kdkdCb0pOUmxUMjBNcnFZRjJyWjgwcUJ0N0NENQ?oc=5)
+  - 5 outlets · first report 39 h ago · [news](https://news.google.com/rss/articles/CBMisAFBVV95cUxOQmxiNUYxOU1SaU1GWk1fVEw5cmlxeVJBNVNSb2c3QVo0dnRrbFh0UUJLYUVJeXVOOXMtaHhDczNzMHNwdkkzdTU1bHBCUjVnRDRKSzhiUFdBZTQtd3BwTHItOFFZT2NDREw3bVA1OU1wMjVpcWZYbHp1dVRZXzgwUl93cm1xajFWMlpDVnJHbDJydm5kdkdCb0pOUmxUMjBNcnFZRjJyWjgwcUJ0N0NENQ?oc=5)
 - **53** 🇺🇸 **BMW recall** — BMW is recalling two million vehicles worldwide due to a starter motor fire risk.
   - Angle: BMW recalls 2 million vehicles over fire risk · Show: car photos
   - 4 outlets · first report 42 h ago · [news](https://news.google.com/rss/articles/CBMikAFBVV95cUxOejV5TDRzMGFiZ0YzRXJkbzlIdU5XNEpCQTl2cEMtX0pPcE5sRy1Ua3dCd2Fuc2Fjay05UmZKNV9wTzFCUTB6MDFXUWNSNWRKN3hIU1hZVGNnYjQ0d05TeUJkUmw3Q29Rdm94bExxNFA5QWYzMnYxb1VpaHI3eHNudDBnZ1luN0dTQkJJNmFfaFE?oc=5)
