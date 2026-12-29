@@ -1,5 +1,5 @@
 {
- "ai_calls": 125,
+ "ai_calls": 126,
  "alerts": [],
  "blocked": [
   {
@@ -276,6 +276,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "South Korea sends naval unit closer to the Strait of Hormuz"
+  },
+  {
+   "conf": 80,
+   "reason": "Sanctions-linked shipping",
+   "title": "Russia Sends LNG Tanker on Risky Midwinter Arctic Crossing as EU Import Ban Looms"
   }
  ],
  "items": [
@@ -922,6 +927,76 @@
    "story": "missing-person-liverpool",
    "title": "Woman fighting for life after New Ferry assault as attempted murder arrest made",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "railway-accident-poland",
+   "title": "Truck driver killed in railway level crossing crash in Poland",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "drug-seizure-vessel",
+   "title": "China Coast Guard finds 230 kilograms of suspected cocaine aboard disabled Malaysian yacht",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "port-tartus-dredging",
+   "title": "Dredging work begins at Syria’s Port of Tartus after 20 years",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "mv-barima-sinking",
+   "title": "Guyana’s public works minister denies directing what went aboard the MV Barima",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "cruise-news-roundup-dec-2026",
+   "title": "Cordelia Cruises liner with 1,500 tourists sails to Maldives",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "local-fire-accident",
+   "title": "Two Fresno restaurants damaged after suspected grease fire; sprinklers stop spread",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "drug-seizure-vessel",
+   "title": "Gambia-Registered Vessel Seized With 1,500kg Of Cocaine",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "smyril-line-freight-ship-fire",
+   "title": "Smyril Line recharters CLdN ship to replace fire-damaged newbuild",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "ship-launches-2026",
+   "title": "Russian shipbuilder delivers 245-passenger river ferry to GTLK",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "lng-production-restart",
+   "title": "New Fortress Energy restarts LNG production off Mexico after turbine replacement",
+   "us": true
   }
  ],
  "learned": [
