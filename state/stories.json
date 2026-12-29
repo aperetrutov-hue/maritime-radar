@@ -3213,31 +3213,38 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-29T02:31:38+00:00",
-  "brk_score": 30,
+  "brk_at": "2026-12-29T15:32:33+00:00",
+  "brk_score": 45,
   "eff": 30,
   "first_seen": "2026-12-28T21:38:16+00:00",
   "headlines": [
    "Another coastal storm hits Hampton Roads",
    "STORM WATCH: Terrible winds leave tens of thousands without power as the nor'easter intensifies this evening",
-   "Thousands lose power across Central Virginia as strong winds bring down trees, power lines"
+   "Thousands lose power across Central Virginia as strong winds bring down trees, power lines",
+   "Deadly nor’easter isn’t done yet"
   ],
   "hot": null,
-  "last_seen": "2026-12-29T11:47:08+00:00",
+  "last_seen": "2026-12-29T15:32:33+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPSHJQdFpMeEpWdWZHM2dNOHRaaDJwYVJZaXFEXzd0MDkwSzRhMEFoTnlRNkZCZmVHanNkNDlESEFHZE1TZ3gyWnNSbnlVTWEzQXZzQ2hIQ2lLV1lWTExycmRCSFFhbl9EZlN4X2NRdjIxbVllVzR5UlNnMGdjbzV0MzNqajlweTMxZktDdEctbGZhNFhoQlB6ajB0MGNlb1lkanlKNzZtSUN2N2NNSmRDVFUyR09ZUVlkNE9Ec181XzVfX1JsSUx6dWtkQ2VTckVqU08zNlFxQU9iUXFKc3V3NA?oc=5",
-   "published": "2026-12-28T21:46:23+00:00",
-   "title": "Thousands lose power across Central Virginia as strong winds bring down trees, power lines"
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSXpBWlpqV3ZfSUYweXEtZ0d6TWZIYWZkZk0wS25WYkZWV2xxYWlwRFAxbl9iay1kZE15M19ZWHZ0SGZQTjBOUkstUDBhOEpjVW12TzBKcldCTUpKaXphUHV2c3pJRUhoVjgwdjdMcnkzMVpOT1FycUlyZ2lFTHhUc3BFUk5seVVMbndwaWRGSGY?oc=5",
+   "published": "2026-12-29T14:29:20+00:00",
+   "title": "Deadly nor’easter isn’t done yet"
   },
-  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVEVocVluS3lIV1NnNXBzTVBfUUFrUHNDSEFCZXVIbjZYR1Q4T09VSnB2R2ZNdXl1MXIzY1l6dWNENGRhRTJKVHJ4Rk5NdW0yVUt0cF91OVpVYktEUDE4eEhUSUpaNzlyMTgtUmFLekRGVHl5UG9SVmI4bW1Dd1hjakc2SDAxVU04ZFFfcEpGYzd1Y2p5VFRHTTAwaW5NN3M?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSXpBWlpqV3ZfSUYweXEtZ0d6TWZIYWZkZk0wS25WYkZWV2xxYWlwRFAxbl9iay1kZE15M19ZWHZ0SGZQTjBOUkstUDBhOEpjVW12TzBKcldCTUpKaXphUHV2c3pJRUhoVjgwdjdMcnkzMVpOT1FycUlyZ2lFTHhUc3BFUk5seVVMbndwaWRGSGY?oc=5",
   "names": [],
-  "one_line": "A coastal storm has impacted the Hampton Roads area.",
-  "recent": [],
-  "score": 30,
+  "one_line": "A powerful nor'easter is causing ongoing severe weather impacts across the US East Coast.",
+  "recent": [
+   {
+    "published": "2026-12-29T14:29:20+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 45,
   "sources": [
    "NewsBreak: Local News & Alerts"
   ],
-  "title": "Another coastal storm hits Hampton Roads",
+  "title": "Deadly nor’easter isn’t done yet",
   "topic": "Coastal storm impact",
   "us": true
  },
@@ -5425,15 +5432,15 @@
   "eff": 45,
   "first_seen": "2026-12-24T05:32:48+00:00",
   "headlines": [
-   "Big rig hits barrier on southbound 710 in Long Beach, Long Beach CA",
    "Jinja Woman MP Injured, Personal Assistant Killed in Buikwe Road Crash",
    "Caught On Camera: Car Plunges From Elevated Parking Area Into Narrow Pedestrian Walkway As Man Narrowly Escapes Being Hit; Watch Shocking CCTV Footage",
    "Pedestrian killed after being struck by two vehicles in west Windsor",
    "Part of Anthony Henday Drive closed as police respond to crash",
-   "Hit-and-run crash at Peppers Ferry and Franklin, Christiansburg VA"
+   "Hit-and-run crash at Peppers Ferry and Franklin, Christiansburg VA",
+   "Father, 1-year-old daughter, and driver dead after Montreal park car crash"
   ],
   "hot": null,
-  "last_seen": "2026-12-29T14:53:23+00:00",
+  "last_seen": "2026-12-29T15:32:33+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQRzV1TVlGajY0VG0tdFhnSVA0aXkxT2NILWU1TVpESm1reDhhWEx4Z043NWtRSVk2WmtoY3lHTnlhVk1JRmxZVEhjcnQ5OVlRMGNPME5wazhOVHBpNV9MVlJDdXhjNzRNejRaMV9DbWJnbWt5cXBsNElxSzFSdklpZk9kQWtGMldNb0gtZnNiYjJ2NThaS2RCMXBtemJOV3QtSXF1aHJ6MEdhc0w3S2FrdExHVzloNk1oQTExWGFrWVNreTRHU3V2NzR3c2NjLUJlaXdfdU95RV8zb044SFZxcFRUTVR3R2tpV2NJT2xtOGY5YTRsMmlOWjFneWlud2FqcVNnOEtYMGNpd2xESmtKb0NNR2ZNb2tmM0hfbUpfTnlGdw?oc=5",
    "published": "2026-12-29T08:39:40+00:00",
@@ -7537,15 +7544,15 @@
   "eff": 25,
   "first_seen": "2026-12-23T03:58:36+00:00",
   "headlines": [
-   "Investigation underway after car slams into Thornhill jewelry store",
    "Police renew appeal to find wanted Swindon woman Suzanne Tayler in robbery investigation",
    "Investigation continues into fatal shooting in Playa del Carmen park",
    "1 dead, 1 hurt after shooting outside Palm Bay nightclub, police say",
    "2 People Found Dead At Toms River Bus Terminal: Reports",
-   "Man Found Shot To Death At Vallejo Apartment Complex"
+   "Man Found Shot To Death At Vallejo Apartment Complex",
+   "Facebook Marketplace listing leads police to nearly $18K in stolen fire department equipment"
   ],
   "hot": null,
-  "last_seen": "2026-12-28T20:30:09+00:00",
+  "last_seen": "2026-12-29T15:32:33+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQOWdhWFBUV0RlcGlKVHF6ajhEcTB4QklxYXBFdlpwOUI3UjJGRF8wanh3REE1SEZ3SjFxX2JFWEpWeUFJdTN5U1dHalBYSlo5X2pwUldZckFiZG40c2pTUEtPWmNtQ244d3d1dVgzalh6TmtWVGEzbTRQOVFieFRQRVJrenVqOFRZLUxzRVZETnkxcDRP0gGqAUFVX3lxTE1mdmVOcEpVNkJwYlVjN2dRRHdEM0tKLTVreGR3cG5uRkFlcFpVek1rU1prS3NkSmVQdG55WUlvQWlHNElmeDJLenRLVnhEdEhQQ1pNNW5raE1GRVRobG9LUDVtSmJVeHlYeU11Q19KLWNTU0tyZ1loN2R2M3o4TDU4U2NtR0pndEE0WERnOUpEcDRveXlNZDB3NTE4T1BiZ3FaV0YteXlXaS1n?oc=5",
    "published": "2026-12-28T20:16:50+00:00",
@@ -7556,23 +7563,7 @@
    "Suzanne Tayler"
   ],
   "one_line": "Police are investigating a report of shots fired in Vanceboro, North Carolina.",
-  "recent": [
-   {
-    "published": "2026-12-28T14:47:57+00:00",
-    "source": "Riviera Maya News",
-    "trade": false
-   },
-   {
-    "published": "2026-12-28T20:16:50+00:00",
-    "source": "Patch",
-    "trade": false
-   },
-   {
-    "published": "2026-12-28T14:00:40+00:00",
-    "source": "Patch",
-    "trade": false
-   }
-  ],
+  "recent": [],
   "score": 25,
   "sources": [
    "KOMO",
@@ -14514,40 +14505,6 @@
   ],
   "title": "Vessel crashes into Hyatt waterfront after engine malfunction",
   "topic": "Waterfront vessel collision",
-  "us": false
- },
- "wave-energy-device-test": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -37,
-  "first_seen": "2026-12-22T15:26:41+00:00",
-  "headlines": [
-   "CorPower's Wave Energy Device Weathers Record Atlantic Ocean Waves"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-22T15:26:41+00:00",
-  "latest": {
-   "link": "https://www.marinelink.com/news/corpowers-wave-energy-device-weathers-545270",
-   "published": "2026-12-22T11:08:01+00:00",
-   "title": "CorPower's Wave Energy Device Weathers Record Atlantic Ocean Waves"
-  },
-  "link": "https://www.marinelink.com/news/corpowers-wave-energy-device-weathers-545270",
-  "names": [],
-  "one_line": "A wave energy converter successfully survived record-breaking Atlantic waves during a recent storm.",
-  "recent": [
-   {
-    "published": "2026-12-22T11:08:01+00:00",
-    "source": "MarineLink",
-    "trade": true
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "MarineLink"
-  ],
-  "title": "CorPower's Wave Energy Device Weathers Record Atlantic Ocean Waves",
-  "topic": "Wave energy device",
   "us": false
  },
  "wildberries-warehouse-fire": {

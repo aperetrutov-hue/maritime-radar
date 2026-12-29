@@ -1,5 +1,5 @@
 {
- "ai_calls": 188,
+ "ai_calls": 189,
  "alerts": [],
  "blocked": [
   {
@@ -2204,6 +2204,27 @@
    "story": "lunenburg-yacht-sinking",
    "title": "Lunenburg says sinking yacht has not affected water supply",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "coastal-storm-hampton-roads",
+   "title": "Deadly nor’easter isn’t done yet",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "local-crime-tacoma",
+   "title": "Facebook Marketplace listing leads police to nearly $18K in stolen fire department equipment",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "highway-accident",
+   "title": "Father, 1-year-old daughter, and driver dead after Montreal park car crash",
+   "us": false
   }
  ],
  "learned": [
