@@ -1,5 +1,5 @@
 {
- "ai_calls": 220,
+ "ai_calls": 221,
  "alerts": [],
  "blocked": [
   {
@@ -556,6 +556,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Indian seafarer killed in drone attack on vessel in Strait of Hormuz; 16 others safe"
+  },
+  {
+   "conf": 100,
+   "reason": "US military strikes on a foreign capital",
+   "title": "UN Security Council to hear Cuba, Russia and China after US strikes on Havana"
   }
  ],
  "items": [
@@ -2517,6 +2522,13 @@
    "score": 65,
    "story": "murray-river-boat-capsizing",
    "title": "Hawthorn’s Jarman Impey dies at 31 after boat capsizes on Murray River",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "coastal-storm-hampton-roads",
+   "title": "Some roads closing in Vancouver amid coastal flooding warning",
    "us": false
   }
  ],

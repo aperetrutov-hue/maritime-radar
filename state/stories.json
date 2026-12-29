@@ -3074,20 +3074,20 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-29T17:19:56+00:00",
+  "brk_at": "2026-12-29T17:49:26+00:00",
   "brk_score": 45,
   "eff": 30,
   "first_seen": "2026-12-28T21:38:16+00:00",
   "headlines": [
-   "STORM WATCH: Terrible winds leave tens of thousands without power as the nor'easter intensifies this evening",
    "Thousands lose power across Central Virginia as strong winds bring down trees, power lines",
    "Deadly nor’easter isn’t done yet",
    "Virginia Storm Strands Drivers in Up to 20 Inches of Snow",
    "Hamilton County opens evacuation shelter amid river flooding",
-   "River flooding concerns continue as nor’easter moves out"
+   "River flooding concerns continue as nor’easter moves out",
+   "Some roads closing in Vancouver amid coastal flooding warning"
   ],
   "hot": null,
-  "last_seen": "2026-12-29T17:30:01+00:00",
+  "last_seen": "2026-12-29T17:49:26+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMzB3M0IwZF9SVTdGZGRpYWY5VTVZcWdsVVRkS2paNUpzVEFDVTd2bmJueHR5SFNJU2lYZ21OdzlBY016Y09aZFJFUVZRcG1xSlAxSVBXb3MwaWdSdXdLUFpKOXlfRmRHZDhyZEhvVlpROC1WWkI4VmFvZ1RaamlFUzF1YmRlU19qeE40bmY4VExsMV9Jb0pkQTFaTE12NEpyRTE4OVR3eXpSUDNqdS1lblhLa05nM3hXSnVZSWFIdW9VQQ?oc=5",
    "published": "2026-12-29T16:12:57+00:00",
@@ -3116,11 +3116,17 @@
     "published": "2026-12-29T14:14:16+00:00",
     "source": "NewsBreak: Local News & Alerts",
     "trade": false
+   },
+   {
+    "published": "2026-12-29T15:09:32+00:00",
+    "source": "CTV News",
+    "trade": false
    }
   ],
   "score": 45,
   "sources": [
-   "NewsBreak: Local News & Alerts"
+   "NewsBreak: Local News & Alerts",
+   "CTV News"
   ],
   "title": "Deadly nor’easter isn’t done yet",
   "topic": "Coastal storm impact",
