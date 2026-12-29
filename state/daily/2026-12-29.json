@@ -1,5 +1,5 @@
 {
- "ai_calls": 96,
+ "ai_calls": 97,
  "alerts": [],
  "blocked": [
   {
@@ -231,6 +231,11 @@
    "conf": 100,
    "reason": "Military strike on a sovereign nation",
    "title": "With Cuba strikes, Trump again seeks to assert dominance over Western Hemisphere"
+  },
+  {
+   "conf": 80,
+   "reason": "Military naval defense strategy",
+   "title": "Could Britain's Royal Navy run out of submarine-hunting frigates in 2028?"
   }
  ],
  "items": [
@@ -758,6 +763,13 @@
    "story": "us-navy-operations",
    "title": "3 Years Late: New Powerful American Virginia-Class Nuclear Attack Submarine Joins U.S. Navy. USS Arkansas Has Been 'Delivered'",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "local-traffic-stop",
+   "title": "10 tonnes of coal seized in Patenga",
+   "us": false
   }
  ],
  "morning_sent": true,

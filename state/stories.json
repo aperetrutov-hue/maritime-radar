@@ -611,40 +611,6 @@
   "topic": "Antarctic shipwreck search",
   "us": false
  },
- "arizona-rescue-helicopter": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -44,
-  "first_seen": "2026-12-22T08:34:50+00:00",
-  "headlines": [
-   "New helicopter brings rescue capabilities to eastern Arizona"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-22T08:34:50+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMVU3M2VHZ0dyNEhxSFFneFgzWXVuMlJvYzFBYzlzSlNUY2t5aHU0RDExU2o2NmtLSmdkZk00aU5Ib1NId2p5aXo4ODNwUEVlLVRTWURieHRad1ZoYzc2Y2E0YUhPTTU0ajN0U3VsTVkwZUN2bkJ0eFNoMmlROTRVNEhNZXY5UEhaeHpIV1BRcUxzRmtzajBXQWFNcFdkMzlsQ3JpYkh5X0RhZ2hSdmJmVGFJNnFwSUlrRm9fdU5TdDlCdw?oc=5",
-   "published": "2026-12-21T23:27:43+00:00",
-   "title": "New helicopter brings rescue capabilities to eastern Arizona"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMVU3M2VHZ0dyNEhxSFFneFgzWXVuMlJvYzFBYzlzSlNUY2t5aHU0RDExU2o2NmtLSmdkZk00aU5Ib1NId2p5aXo4ODNwUEVlLVRTWURieHRad1ZoYzc2Y2E0YUhPTTU0ajN0U3VsTVkwZUN2bkJ0eFNoMmlROTRVNEhNZXY5UEhaeHpIV1BRcUxzRmtzajBXQWFNcFdkMzlsQ3JpYkh5X0RhZ2hSdmJmVGFJNnFwSUlrRm9fdU5TdDlCdw?oc=5",
-  "names": [],
-  "one_line": "A new helicopter has been deployed to enhance rescue capabilities in eastern Arizona.",
-  "recent": [
-   {
-    "published": "2026-12-21T23:27:43+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 20,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "New helicopter brings rescue capabilities to eastern Arizona",
-  "topic": "New rescue helicopter",
-  "us": true
- },
  "assam-tanker-bus-collision": {
   "alerted": null,
   "big_sent": false,
@@ -8325,24 +8291,24 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-23T20:47:35+00:00",
-  "brk_score": 10,
+  "brk_at": "2026-12-29T08:41:17+00:00",
+  "brk_score": 30,
   "eff": 30,
   "first_seen": "2026-12-21T09:07:30+00:00",
   "headlines": [
-   "A Virginia Woman Says a Cop Calling Himself ‘FBI’ Stopped Her Over the Left Lane, Then Pulled Up a Map of Where Her Plate Had Been",
    "Report of intoxicated driver on Interstate 45, Hutchins TX",
    "Traffic stop and ID check on McKinney Avenue, Dallas TX",
    "Traffic stop and medical call on Congress Street, Troy NY",
    "Road Closures in the Doylestown Area During Monday’s Nor’easter",
-   "Princeton Avenue In Brick Reopened, Tree Cleared"
+   "Princeton Avenue In Brick Reopened, Tree Cleared",
+   "10 tonnes of coal seized in Patenga"
   ],
   "hot": null,
-  "last_seen": "2026-12-29T00:53:31+00:00",
+  "last_seen": "2026-12-29T08:41:17+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSnBRM09NSGxZQWxsMnlrLWdXdkU5cW1ILVVHaTdzc2IzdGVGMlVLVTdUYTNSUmM4TklpWVgybWVGcU01LVp3TUM4Vk1keUd6eG1sM3ZqWHpESjlrN0FRUUJDTjZmM1hEWmRabTFOUmpyVElMbTJxOVNYZHFHT0dZOEFvWUpkLV9uOXJvZEVwSncyZmxWSTh2RkR0WjI2dm50V2h6WURxTy00eWo1eHZVSXAzdw?oc=5",
-   "published": "2026-12-29T00:39:41+00:00",
-   "title": "Road Closures in the Doylestown Area During Monday’s Nor’easter"
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE90VmZVbGxFYUxXSGk0VDBsSy1BUm5jb0VjaEJBX0xQcC01djBmSl83cy1ieFM5aWhvOFpOZ3NJeWQtYjhnMnRGNFVn?oc=5",
+   "published": "2026-12-29T08:18:21+00:00",
+   "title": "10 tonnes of coal seized in Patenga"
   },
   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQM2hJTERSeFR2UGpKRlgyaTdtS2NTQmRHejdxai1SYWRvNW0wdjZNelBjNW9kWW02Q3ZBSUFZQjd1T3ZNMUlUVVhrYUdjWWY3SE9jRHNELTFIR1pwX1FGOUt1U2hpeU5oNmJQRkpRbHVTTmw4TFZkc09MdnBnQUg1c2RwNmFJcHU2WVgxemdKMF9lekJ1RWJyOWc3cnRBazRyZ3pwa2I2TEFOOWloM3hnTFZ4TkxYVmdY?oc=5",
   "names": [
@@ -8352,18 +8318,13 @@
   "one_line": "A hit-and-run incident occurred at a Circle K in Chapin, South Carolina.",
   "recent": [
    {
-    "published": "2026-12-28T13:13:12+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   },
-   {
     "published": "2026-12-29T00:39:41+00:00",
     "source": "TAPinto",
     "trade": false
    },
    {
-    "published": "2026-12-28T14:42:08+00:00",
-    "source": "Patch",
+    "published": "2026-12-29T08:18:21+00:00",
+    "source": "Daily Observer",
     "trade": false
    }
   ],
@@ -8373,7 +8334,8 @@
    "The New Indian Express",
    "Newsday",
    "TAPinto",
-   "Patch"
+   "Patch",
+   "Daily Observer"
   ],
   "title": "Hit-and-run crash at Circle K on Chapin Road, Chapin SC",
   "topic": "Local traffic stop",
@@ -9650,43 +9612,6 @@
   "topic": "Ferry arson attack",
   "us": false
  },
- "neptune-pireas-nikos-travlos-review": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -34,
-  "first_seen": "2026-12-22T08:34:50+00:00",
-  "headlines": [
-   "VESSEL REVIEW | Neptune Pireas & Nikos Travlos – Greek operator's dual-fuel PCTCs for European short-sea trades"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-22T08:34:50+00:00",
-  "latest": {
-   "link": "https://www.bairdmaritime.com/shipping/dry-cargo/pcc-pctc/neptune-pireas-nikos-travlos-review",
-   "published": "2026-12-22T07:55:00+00:00",
-   "title": "VESSEL REVIEW | Neptune Pireas & Nikos Travlos – Greek operator's dual-fuel PCTCs for European short-sea trades"
-  },
-  "link": "https://www.bairdmaritime.com/shipping/dry-cargo/pcc-pctc/neptune-pireas-nikos-travlos-review",
-  "names": [
-   "Neptune Pireas",
-   "Nikos Travlos"
-  ],
-  "one_line": "A review of the new dual-fuel PCTCs Neptune Pireas and Nikos Travlos designed for short-sea trades.",
-  "recent": [
-   {
-    "published": "2026-12-22T07:55:00+00:00",
-    "source": "Baird Maritime",
-    "trade": true
-   }
-  ],
-  "score": 30,
-  "sources": [
-   "Baird Maritime"
-  ],
-  "title": "VESSEL REVIEW | Neptune Pireas & Nikos Travlos – Greek operator's dual-fuel PCTCs for European short-sea trades",
-  "topic": "PCTC vessel review",
-  "us": false
- },
  "new-bedford-fishing-vessel-fire": {
   "alerted": null,
   "big_sent": false,
@@ -10186,42 +10111,6 @@
   ],
   "title": "Oil dislodged from 1953 shipwreck prompts big rescue effort of seabirds",
   "topic": "Historic shipwreck oil spill",
-  "us": true
- },
- "old-saybrook-building-collapse": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-22T08:34:50+00:00",
-  "brk_score": 30,
-  "eff": -34,
-  "first_seen": "2026-12-22T08:34:50+00:00",
-  "headlines": [
-   "Building under construction collapses, leaves 4 injured in Old Saybrook"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-22T08:34:50+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOc3BuX1hLR0JNWDNseFZFREJBaktFYmkyV2dPMmlLRlNxal9tQUZncFZvemlsZ3NUdUxYdHFJei1USjQweUlzczlPc2JsSzFLQUVUNGZ6ZEVaM0kxaEdvMEVLLTdMbjh4LUhkenZ4VTJ5UVZ3ZEp5ZS00dE8tMEstN1JnaW1qWVBmMDhSX0JLd1NlUnN1V05mb3FLdFNGVEtXcW9uTGE3SXlWZFo4RkMwTzRUYTQweHNZX1lBOXRjZU8?oc=5",
-   "published": "2026-12-21T20:56:11+00:00",
-   "title": "Building under construction collapses, leaves 4 injured in Old Saybrook"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOc3BuX1hLR0JNWDNseFZFREJBaktFYmkyV2dPMmlLRlNxal9tQUZncFZvemlsZ3NUdUxYdHFJei1USjQweUlzczlPc2JsSzFLQUVUNGZ6ZEVaM0kxaEdvMEVLLTdMbjh4LUhkenZ4VTJ5UVZ3ZEp5ZS00dE8tMEstN1JnaW1qWVBmMDhSX0JLd1NlUnN1V05mb3FLdFNGVEtXcW9uTGE3SXlWZFo4RkMwTzRUYTQweHNZX1lBOXRjZU8?oc=5",
-  "names": [],
-  "one_line": "A building under construction collapsed in Old Saybrook, Connecticut, resulting in four injuries.",
-  "recent": [
-   {
-    "published": "2026-12-21T20:56:11+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 30,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Building under construction collapses, leaves 4 injured in Old Saybrook",
-  "topic": "Building collapse incident",
   "us": true
  },
  "oman-naval-landing-craft-delivery": {
@@ -11120,42 +11009,6 @@
   ],
   "title": "A man is found guilty of threatening former Prince Andrew near his home",
   "topic": "Threat against royal",
-  "us": false
- },
- "prysmian-alessandro-volta-review": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -34,
-  "first_seen": "2026-12-22T08:34:50+00:00",
-  "headlines": [
-   "VESSEL REVIEW | Prysmian Alessandro Volta – New hybrid cable layer with 19,000-tonne capacity"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-22T08:34:50+00:00",
-  "latest": {
-   "link": "https://www.bairdmaritime.com/offshore/exploration-development/offshore-construction/prysmian-alessandro-volta-vessel-review",
-   "published": "2026-12-22T07:56:00+00:00",
-   "title": "VESSEL REVIEW | Prysmian Alessandro Volta – New hybrid cable layer with 19,000-tonne capacity"
-  },
-  "link": "https://www.bairdmaritime.com/offshore/exploration-development/offshore-construction/prysmian-alessandro-volta-vessel-review",
-  "names": [
-   "Prysmian Alessandro Volta"
-  ],
-  "one_line": "A review of the new hybrid cable-laying vessel Prysmian Alessandro Volta highlights its increased capacity and capabilities.",
-  "recent": [
-   {
-    "published": "2026-12-22T07:56:00+00:00",
-    "source": "Baird Maritime",
-    "trade": true
-   }
-  ],
-  "score": 30,
-  "sources": [
-   "Baird Maritime"
-  ],
-  "title": "VESSEL REVIEW | Prysmian Alessandro Volta – New hybrid cable layer with 19,000-tonne capacity",
-  "topic": "Cable layer review",
   "us": false
  },
  "pune-tanker-collision": {
