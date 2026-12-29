@@ -1,5 +1,5 @@
 {
- "ai_calls": 71,
+ "ai_calls": 76,
  "alerts": [],
  "blocked": [
   {
@@ -176,6 +176,16 @@
    "conf": 100,
    "reason": "Attack on merchant vessel.",
    "title": "Pakistan rights group takes up case of missing seafarers after attack on vessel off Djibouti"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Ukrainian Naval Drone Strikes Pier at Occupied Yevpatoria Port With Target Unclear"
+  },
+  {
+   "conf": 100,
+   "reason": "The incident is directly linked to a military bombing strike on Havana.",
+   "title": "Panic aboard Celebrity cruise ship packed with US tourists that sailed towards Cuba hours after Trump bombed Havana"
   }
  ],
  "items": [
@@ -485,6 +495,27 @@
    "score": 15,
    "story": "ancient-shipwreck-discovery",
    "title": "Archaeologists at the Alhambra followed pencil lines on a 1924 plan to the Cerro del Sol and found a possible Nasrid palace of about 41 by 12 meters, built around a sunken garden",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "drug-seizure-vessel",
+   "title": "Spanish authorities seize 1.5 tonnes of cocaine from tug that sailed from Ghana",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "ki-ferry-disruption",
+   "title": "Maritime unions to disrupt KI ferry services, daily sailings reduced",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "abandoned-boat-recovery",
+   "title": "Abandoned boat recovered from river and towed to marina",
    "us": false
   }
  ],
