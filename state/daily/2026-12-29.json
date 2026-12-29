@@ -1,5 +1,5 @@
 {
- "ai_calls": 70,
+ "ai_calls": 71,
  "alerts": [],
  "blocked": [
   {
@@ -464,6 +464,27 @@
    "score": 75,
    "story": "gijon-port-car-fire",
    "title": "VIDEO | Cruise ship suffers onboard fire while undergoing outfitting near Venice, Italy",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "pune-tanker-collision",
+   "title": "Two sisters killed in Telangana tanker crash at bus stop",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "local-fire-accident",
+   "title": "Family recalls history of popular department store lost in Fort Valley fire",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "ancient-shipwreck-discovery",
+   "title": "Archaeologists at the Alhambra followed pencil lines on a 1924 plan to the Cerro del Sol and found a possible Nasrid palace of about 41 by 12 meters, built around a sunken garden",
    "us": false
   }
  ],
