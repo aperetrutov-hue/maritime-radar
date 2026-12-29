@@ -1,5 +1,5 @@
 {
- "ai_calls": 244,
+ "ai_calls": 245,
  "alerts": [],
  "blocked": [
   {
@@ -2783,6 +2783,41 @@
    "score": 25,
    "story": "coastal-storm-hampton-roads",
    "title": "Tens of thousands in Maine without power after overnight nor’easter rips across state",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "cruise-news-roundup-dec-2026",
+   "title": "MSC Seaview South America Itineraries Adjusted Amid Reported Technical Issue",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "local-fire-accident",
+   "title": "Smoke detector credited after pellet stove fills King Ferry home with smoke",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "highway-accident",
+   "title": "Cars speeding and weaving on I-24 westbound, Chattanooga TN",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "none",
+   "title": "Calgary fire department urges residents to leave fireworks to professionals on New Year's Eve",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "us-navy-operations",
+   "title": "US shipbuilders tapped for $3.5 billion Navy procurement program",
    "us": true
   }
  ],
