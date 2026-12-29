@@ -6769,42 +6769,6 @@
   "topic": "Jasper County tornado",
   "us": true
  },
- "jeju-fishing-boat-fire": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-22T09:33:23+00:00",
-  "brk_score": 45,
-  "eff": -19,
-  "first_seen": "2026-12-22T09:33:23+00:00",
-  "headlines": [
-   "Fishing Boat Catches Fire off Jeju; All Four Aboard Rescued"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-22T09:33:23+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9TOXFUMWhKZG9lTXlqY1JDcmY5V29HYVhwcFpfY09BX1lsNndJZDZZOE9LcnJBejVYZlR3ZkRjT003Uk1EWXRLekdqOXE2QllQVGM3dnUtblJNR1RF?oc=5",
-   "published": "2026-12-22T00:15:39+00:00",
-   "title": "Fishing Boat Catches Fire off Jeju; All Four Aboard Rescued"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9TOXFUMWhKZG9lTXlqY1JDcmY5V29HYVhwcFpfY09BX1lsNndJZDZZOE9LcnJBejVYZlR3ZkRjT003Uk1EWXRLekdqOXE2QllQVGM3dnUtblJNR1RF?oc=5",
-  "names": [],
-  "one_line": "A fishing boat caught fire off the coast of Jeju, and all four crew members were rescued.",
-  "recent": [
-   {
-    "published": "2026-12-22T00:15:39+00:00",
-    "source": "국민일보",
-    "trade": false
-   }
-  ],
-  "score": 45,
-  "sources": [
-   "국민일보"
-  ],
-  "title": "Fishing Boat Catches Fire off Jeju; All Four Aboard Rescued",
-  "topic": "Fishing boat fire",
-  "us": false
- },
  "jeju-fishing-boat-sinking": {
   "alerted": null,
   "big_sent": false,
