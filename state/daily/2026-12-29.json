@@ -1,5 +1,5 @@
 {
- "ai_calls": 76,
+ "ai_calls": 75,
  "alerts": [],
  "blocked": [
   {
@@ -184,7 +184,7 @@
   },
   {
    "conf": 100,
-   "reason": "The incident is directly linked to a military bombing strike on Havana.",
+   "reason": "Directly linked to a military strike and ongoing armed conflict involving the US.",
    "title": "Panic aboard Celebrity cruise ship packed with US tourists that sailed towards Cuba hours after Trump bombed Havana"
   }
  ],
@@ -507,13 +507,20 @@
   {
    "breaking": true,
    "score": 30,
-   "story": "ki-ferry-disruption",
+   "story": "ki-ferry-strike",
    "title": "Maritime unions to disrupt KI ferry services, daily sailings reduced",
    "us": false
   },
   {
+   "breaking": true,
+   "score": 10,
+   "story": "local-medical-emergency",
+   "title": "Girl, age withheld, transported with cardiac monitor, Atlanta GA",
+   "us": true
+  },
+  {
    "breaking": false,
-   "score": 25,
+   "score": 20,
    "story": "abandoned-boat-recovery",
    "title": "Abandoned boat recovered from river and towed to marina",
    "us": false
@@ -524,7 +531,8 @@
   "kashmir-avalanche-soldiers",
   "germany-building-collapse",
   "xejet-aircraft-crash-owerri",
-  "owerri-aircraft-crash"
+  "owerri-aircraft-crash",
+  "snoqualmie-pass-pileup"
  ],
  "yt_searches": 0
 }

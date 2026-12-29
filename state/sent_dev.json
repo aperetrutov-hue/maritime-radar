@@ -7901,26 +7901,29 @@
  },
  {
   "alts": [],
-  "at": "2026-12-29T05:15:35+00:00",
+  "at": "2026-12-29T05:28:04+00:00",
   "id": [
-   "serbia",
-   "serbian"
+   "pass",
+   "snoqualmie",
+   "washingtons"
   ],
-  "key": "serbia-explosives-factory-blast",
-  "kind": "other",
-  "niche": "DISASTER",
-  "src": "followup",
+  "key": "snoqualmie-pass-pileup",
+  "kind": "event",
+  "niche": "ROAD",
+  "src": "first",
   "tid": [
-   "serbian"
+   "pass",
+   "snoqualmie"
   ],
   "tk": [
-   "blast",
-   "explosive",
-   "factory",
-   "intelligence",
-   "linked",
-   "russian"
+   "massive",
+   "multicar",
+   "occurred",
+   "pileup",
+   "washington",
+   "weather",
+   "winter"
   ],
-  "what": "Russian intelligence has been officially linked to the explosives factory blast in Serbia."
+  "what": "A massive multicar pileup occurred on Washington's Snoqualmie Pass during winter weather."
  }
 ]

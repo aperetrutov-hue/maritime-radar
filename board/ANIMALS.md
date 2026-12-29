@@ -1,4 +1,4 @@
-# News board — Tue 29 Dec 07:15 Vilnius
+# News board — Tue 29 Dec 07:28 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -17,4 +17,4 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 16 outlets · first report 33 h ago · [news](https://news.google.com/rss/articles/CBMigAFBVV95cUxNV0N1bDRGdUpJc1V0ODZhWVhvbGM5MGhqWWlkM3JRa0JGVUlOLWNHRDJiczJ3S1VGSmNKU25MZ3JmbUtyeWxYOW45T1l2aGlkSjMwNG1EVXFPd2hMdk1ha1JnYmxIUnRQYmloQjlZc01PcXphVlNZWU1pOWdSTG90VQ?oc=5)
 - **43** 📹 **Train elephant collision** — A passenger train derailed in Jharkhand after striking a herd of elephants, killing one.
   - Angle: Passenger train derails after hitting elephant herd in India · Show: derailed train
-  - 10 outlets · first report 46 h ago · [news](https://news.google.com/rss/articles/CBMirwFBVV95cUxObjZrQktNMXBxOVZ4Z3IzZjljMk9DdXVOcVZNbF8zTXNlRTZUTUg3ZVl4a19vVU92UE8xSFVpOE1aanlIYUctNG54Wk9TWUFVZ2ZuNGlNVUd2WjU2Z2Y1UGZqTDN0VmRkaU5lUUUtSzJJVkltV2llaFp3Qzh1RG9yYy1pb1ZESURWY1VudG9UN0hlZlEyR1IwQ1Bia0xaVnk3dENUakkzc3FVcEJaR1lN?oc=5)
+  - 10 outlets · first report 47 h ago · [news](https://news.google.com/rss/articles/CBMirwFBVV95cUxObjZrQktNMXBxOVZ4Z3IzZjljMk9DdXVOcVZNbF8zTXNlRTZUTUg3ZVl4a19vVU92UE8xSFVpOE1aanlIYUctNG54Wk9TWUFVZ2ZuNGlNVUd2WjU2Z2Y1UGZqTDN0VmRkaU5lUUUtSzJJVkltV2llaFp3Qzh1RG9yYy1pb1ZESURWY1VudG9UN0hlZlEyR1IwQ1Bia0xaVnk3dENUakkzc3FVcEJaR1lN?oc=5)

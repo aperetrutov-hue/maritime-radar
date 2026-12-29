@@ -3,12 +3,12 @@
   "alerted": null,
   "big_sent": false,
   "breaking": false,
-  "first_seen": "2026-12-29T05:15:35+00:00",
+  "first_seen": "2026-12-29T05:28:04+00:00",
   "headlines": [
    "Abandoned boat recovered from river and towed to marina"
   ],
   "hot": null,
-  "last_seen": "2026-12-29T05:15:35+00:00",
+  "last_seen": "2026-12-29T05:28:04+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNa1BfUUVtSDBmRW9peUNScWt1YjI3d1djQ0kyQnpQZmVvdGJGTmo3ZGFXVmZQVWFRbzNyb202VUdTek50TEJvRk4xNExNNjJ0WHEydXlZZ0c0UTBrWmNrcmdub2U3UmN2N3pPSUZGMnA2aVIzYlNHRk5CbDBjYUhmalpud2Z1V1JaTVlIWVdhbWxPcGoxUHVOd1FsQUh4R0lVWVQ2emZfc25lZVU?oc=5",
    "published": "2026-12-29T05:00:00+00:00",
@@ -16,7 +16,7 @@
   },
   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNa1BfUUVtSDBmRW9peUNScWt1YjI3d1djQ0kyQnpQZmVvdGJGTmo3ZGFXVmZQVWFRbzNyb202VUdTek50TEJvRk4xNExNNjJ0WHEydXlZZ0c0UTBrWmNrcmdub2U3UmN2N3pPSUZGMnA2aVIzYlNHRk5CbDBjYUhmalpud2Z1V1JaTVlIWVdhbWxPcGoxUHVOd1FsQUh4R0lVWVQ2emZfc25lZVU?oc=5",
   "names": [],
-  "one_line": "An abandoned boat was recovered from a river and towed to a local marina.",
+  "one_line": "An abandoned boat was recovered from a river and towed to a marina.",
   "recent": [
    {
     "published": "2026-12-29T05:00:00+00:00",
@@ -24,7 +24,7 @@
     "trade": false
    }
   ],
-  "score": 25,
+  "score": 20,
   "sources": [
    "Kent Online"
   ],
@@ -1535,9 +1535,9 @@
     "hours": 31,
     "id": "zHxEZ4s9Vls",
     "published": "2026-12-27T22:00:15+00:00",
-    "ratio": 21.5,
+    "ratio": 21.6,
     "title": "Superaycht Involved in Multiple Incidents and MASSIVE lawsuit Finally Sold | SY News",
-    "views": 66846
+    "views": 67021
    }
   ]
  },
@@ -2717,7 +2717,7 @@
     "published": "2026-12-24T16:49:16+00:00",
     "ratio": 2.7,
     "title": "The Greatest Christmas Rescue in Sailing History | Pete Goss, 1996",
-    "views": 142271
+    "views": 142362
    }
   ]
  },
@@ -4801,9 +4801,9 @@
    "Spanish authorities seize 1.5 tonnes of cocaine from tug that sailed from Ghana"
   ],
   "hot": null,
-  "last_seen": "2026-12-29T05:15:35+00:00",
+  "last_seen": "2026-12-29T05:28:04+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOejBZYkFzXzBLT3o5Tm1KbUtYSEdELUw4N0QyZXVjelRQcm1jZkVVcDdRZWhDZkM1RjRnYU9yRGNUdWZyMjhkdWozWDd3OUdiSlVnSjU1RE8zR2hyX0ZzUUpBRW12WkNSWTkxVHpWdGFibEJ1Q3ljZVVLbTRob2E0NW5CUXB0OW9KUU9IV1NZVVZHWENh0gGiAUFVX3lxTE1aZ3lnckhKa0stU3VEN1pUX0MzY0VoUk52M2RRRnhhNkFIU2ZDRFpsME5fYnJ2TWRFZmpnWDFYeG95ZVZ2VUNzMVROc1p0UHlkSTl2T1F0emRLYUwxOVFIVW9WNWR4VmhMVUlOUXNGM0w2YlNaVjFLUnppYVNjd2V5aTN5UUxhb3Vtdm1iTjUweDNEUTFnZ1JSUndYamZRSWk4Zw?oc=5",
+   "link": "https://www.bairdmaritime.com/security/incidents/piracy/ghana-tug-tenerife-cocaine-seizure",
    "published": "2026-12-29T03:59:33+00:00",
    "title": "Spanish authorities seize 1.5 tonnes of cocaine from tug that sailed from Ghana"
   },
@@ -4816,6 +4816,11 @@
    {
     "published": "2026-12-28T22:49:06+00:00",
     "source": "The Maritime Executive",
+    "trade": true
+   },
+   {
+    "published": "2026-12-29T03:59:33+00:00",
+    "source": "Baird Maritime",
     "trade": true
    },
    {
@@ -7546,18 +7551,18 @@
   "topic": "LNG tanker collision",
   "us": false
  },
- "ki-ferry-disruption": {
+ "ki-ferry-strike": {
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-29T05:15:35+00:00",
+  "brk_at": "2026-12-29T05:28:04+00:00",
   "brk_score": 30,
-  "first_seen": "2026-12-29T05:15:35+00:00",
+  "first_seen": "2026-12-29T05:28:04+00:00",
   "headlines": [
    "Maritime unions to disrupt KI ferry services, daily sailings reduced"
   ],
   "hot": null,
-  "last_seen": "2026-12-29T05:15:35+00:00",
+  "last_seen": "2026-12-29T05:28:04+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZmFwemxyZnJHNmxBZFM0Z3l4VV9VRTlsYm8tZFhSR2FFdlpOZ1dMMHdsV21zRTREMmJhbDdsR0hjOXB0TUFYRlVScUN1bXUwaTdFd2ZnNU85b1kyRnJJSk9DSnczYlE1ZWtwOWFnMERkamVCall3T2puOUhzZ0hkZzA2XzJaNVZQU0xsbWduQnFoblFTV0w3eG14UEw4MHhzMTFOUEU2VmVxeVNsTEJEQ3lqNXpUenFG?oc=5",
    "published": "2026-12-28T22:42:25+00:00",
@@ -8623,24 +8628,24 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-29T04:08:37+00:00",
+  "brk_at": "2026-12-29T05:28:04+00:00",
   "brk_score": 45,
   "eff": 30,
   "first_seen": "2026-12-23T02:21:02+00:00",
   "headlines": [
-   "80-year-old woman falls, bleeds from head at Harborside, Galveston TX",
    "Lift assist called near Grants Ferry Rd, Brandon MS",
    "American dies during tourist scuba excursion in water off Puerto Morelos",
    "Longtime volunteer essential to the Colchester Food Network",
    "One person pulled out of storm drain during rescue in San Diego, California neighborhood",
-   "Man, 53, found unconscious and not breathing, Vanceboro NC"
+   "Man, 53, found unconscious and not breathing, Vanceboro NC",
+   "Girl, age withheld, transported with cardiac monitor, Atlanta GA"
   ],
   "hot": null,
-  "last_seen": "2026-12-29T04:08:37+00:00",
+  "last_seen": "2026-12-29T05:28:04+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONV9YcTZzdm9IeFVXMThJWGNVQVFFSGY2RWNhckhfTVdNSk1rY01wMm9oZ0FCckxGZ09UVE55eVE3TjdnbDZKYjEzNTZMT3hYZ3pZVUVxSzd2dHdXUHZfOVQ2R20xRnRaRDcyLU9zV2w4aWtDZTJWMko5NF9JQXBCUUtwajZLenhRaHhiUWpaZ3Z6Ui1qWGJRcnUzcElDWFBuN2xRekdqTXNoU1Z6eHByTWJaR0FsMlNXc3c?oc=5",
-   "published": "2026-12-29T00:53:14+00:00",
-   "title": "Man, 53, found unconscious and not breathing, Vanceboro NC"
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUGxES0FwVDdfdTJvUHhaMkczS0RGelBIYWlfRU9PNGRUWjZXdngyaDFaOTFqOUVJV0dlTDFiUUJyNjdMeXpOTTU4WXBRWU0yS1E1cUp4M2lGbDdRZEkxam9iekFwOVZsUFlJcjVBbm9uZjdGU1hybmdhUE9xaFlTVnIycVFlMFVHQnAyQ3NXT2cwdHBXbkpSMzhqdTVqcVZWdFcyUURQc0tTbUE1SmZqRmVtZUM4dUlOam1n?oc=5",
+   "published": "2026-12-29T04:57:34+00:00",
+   "title": "Girl, age withheld, transported with cardiac monitor, Atlanta GA"
   },
   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUHA1dmpseUVtTG1hYWdkc1VGSW9SVWdUZDhYNmRiNU5KNmlLanBtQUZwUmR5cGZkWkpLT3ZqODI0R2JyOWhtc09RVDBlRWRIS1hmSlV3SjZoOHVKM1pSdXo5Vll6SEdnZ1VBQ1p1VkhwU0F6UFZyelQwSXBacFJTYi0wd0c4cU5ZRzRicmZnRDd2ajJMeU5GdDhRVkUxb01PV0YxdldBNGlCbmhPdFAteFBB?oc=5",
   "names": [],
@@ -8653,6 +8658,11 @@
    },
    {
     "published": "2026-12-29T00:53:14+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   },
+   {
+    "published": "2026-12-29T04:57:34+00:00",
     "source": "NewsBreak: Local News & Alerts",
     "trade": false
    }
@@ -11270,7 +11280,7 @@
     "published": "2026-12-19T15:00:30+00:00",
     "ratio": 2.7,
     "title": "A Submariner Explains the Kursk: 23 Men Survived. None Came Home",
-    "views": 139220
+    "views": 139238
    }
   ]
  },
@@ -16508,7 +16518,7 @@
     "published": "2026-12-22T16:13:46+00:00",
     "ratio": 4.1,
     "title": "Why A Bank Is Buying Oil Tankers",
-    "views": 326226
+    "views": 326409
    }
   ]
  },
@@ -16539,7 +16549,7 @@
     "published": "2026-12-24T13:59:57+00:00",
     "ratio": 2.4,
     "title": "Idiots in Boats Caught on Camera | Ep. 38 (Best of 2026)",
-    "views": 149284
+    "views": 149294
    }
   ]
  },
@@ -16569,7 +16579,7 @@
     "published": "2026-12-27T14:00:05+00:00",
     "ratio": 1.4,
     "title": "Idiots in Boats Caught on Camera | Ep. 40 (Best of 2026)",
-    "views": 87829
+    "views": 88015
    }
   ]
  },
@@ -16617,7 +16627,7 @@
     "published": "2026-12-25T01:37:43+00:00",
     "ratio": 2.7,
     "title": "Reckless Cruise Passengers Don’t Care About Getting Banned ",
-    "views": 139566
+    "views": 139602
    }
   ]
  },
@@ -16669,7 +16679,7 @@
     "published": "2026-12-23T23:33:34+00:00",
     "ratio": 2.0,
     "title": "What ACTUALLY Happens on a Cruise Ship on Christmas Day",
-    "views": 55295
+    "views": 55312
    }
   ]
  },
@@ -16700,7 +16710,7 @@
     "published": "2026-12-24T18:45:34+00:00",
     "ratio": 2.8,
     "title": "Why the World’s Biggest Shipping Company Is Buying Planes",
-    "views": 217961
+    "views": 218058
    }
   ]
  },
