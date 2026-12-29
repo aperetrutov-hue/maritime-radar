@@ -1,5 +1,5 @@
 {
- "ai_calls": 95,
+ "ai_calls": 96,
  "alerts": [],
  "blocked": [
   {
@@ -221,6 +221,16 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Indian sailor dead after drone attack targets vessel carrying 17 crew near UAE"
+  },
+  {
+   "conf": 100,
+   "reason": "Military strike on a sovereign nation",
+   "title": "Trump cites major shipping lanes around Cuba in justification for strike on Havana"
+  },
+  {
+   "conf": 100,
+   "reason": "Military strike on a sovereign nation",
+   "title": "With Cuba strikes, Trump again seeks to assert dominance over Western Hemisphere"
   }
  ],
  "items": [
@@ -726,6 +736,27 @@
    "score": 5,
    "story": "none",
    "title": "Loose deer reported near softball complex, Rome GA",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "highway-accident",
+   "title": "Big rig hits barrier on southbound 710 in Long Beach, Long Beach CA",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "us-navy-operations",
+   "title": "U.S. Navy Accepts Delivery of Virginia-Class Attack Submarine USS Arkansas (SSN 800)",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "us-navy-operations",
+   "title": "3 Years Late: New Powerful American Virginia-Class Nuclear Attack Submarine Joins U.S. Navy. USS Arkansas Has Been 'Delivered'",
    "us": true
   }
  ],
