@@ -1,4 +1,4 @@
-# News board — Tue 29 Dec 09:18 Vilnius
+# News board — Tue 29 Dec 09:24 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -17,7 +17,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 14 outlets · first report 40 h ago · [news](https://news.google.com/rss/articles/CBMitgFBVV95cUxPSlpYakdDQjdVYWc0NHZNZlgtTm5EdGxoSXFnNk8zUll6OUY4eTdoc3BlOG5OanNWWE45bzdOUklxbUFmTnlSUFhKRjdVY0JZVEYyTTdUbVhHWUkwX0dYWEN4elM5Ymc4cGk2b0hmcW9McE1GUE10YlMyLW9qLVJMUjBIWllRd0hFWVJqZ3Ftc1Y1LThpaElqUXFWNmFJczBYcnp0RUl1VmNMd0JmRjd1MU00RlA4d9IBtgFBVV95cUxOTnFkU1A3T1BGeWliajJGdVdsc2drNmZ0c2h5NUJpM0o2MVh5WjBNb0dMQUtVUUpJNW5FNTFpdFZGblFnRDNScnR2cl9mMVJwdUNRdnZuSnAzaW5oOUpiMDJEMjhHSnYxdWU0WWJnVEJYYUQxbEd2LWFBcGtxa1pqSHNjV2tVR0IzQTh6Y2EzM2dWRWx3bkdwUnE3R3lFMWFZVFZtYUcxLXgtLUJ1MGVLdmNXV2Jndw?oc=5)
 - **45** **Maybank and Vodafone cyber breach** — A cybersecurity breach at Maybank and Vodafone has exposed customer bank details and resulted in unauthorized transfers.
   - Angle: Cybersecurity breach hits Maybank and Vodafone, exposing customer bank details · Show: bank logo graphics · Next: official security audit report
-  - 28 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMijAFBVV95cUxOSHg0UnVpZndIelJZd3plNlRfbGxUbzMxUFU0TWhuU3oxTXNJYW9ab3BRWVQwRXJieDlsM01VMG1PbFJfalExVzY3LTRXbkg2RW55VzZQOFY1Rkdta3J0Tmc3ZEp1S0E3QTU0eFlrbERJemJtam81RXRPR0dmbEZEY0FXcXdwY3Y1QlVpNQ?oc=5)
+  - 28 outlets · first report 37 h ago · [news](https://news.google.com/rss/articles/CBMijAFBVV95cUxOSHg0UnVpZndIelJZd3plNlRfbGxUbzMxUFU0TWhuU3oxTXNJYW9ab3BRWVQwRXJieDlsM01VMG1PbFJfalExVzY3LTRXbkg2RW55VzZQOFY1Rkdta3J0Tmc3ZEp1S0E3QTU0eFlrbERJemJtam81RXRPR0dmbEZEY0FXcXdwY3Y1QlVpNQ?oc=5)
 - **44** 🎥 **Canadian Army robot dogs** — The Canadian Army is testing robotic dogs for bomb disposal missions at CFB Gagetown.
   - Angle: Canadian Army Testing Robot Dogs for Bomb Disposal · Show: robot dog footage
   - 4 outlets · first report 46 h ago · [news](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWVpaTGpLZXdjSzA3dl96WDk0Q3I2ZWpPMlN5VFJGLWdNaDF6QjNUdTdzQ0dRZ0t3S19pOWJ1amFySDl2VS1rQlRLMVVncDBQa3hmZ1VfYUV3T21jTlVDU09PUV9PQjk2M1c3dkVrSl9QSDJJekZwRUcyQ3RrVjNWSVk5SVlzQ1lqQlJGMERwTWVsV0JMT0xQc2Z4d2tOeEswUEpGaEk3aERHZw?oc=5)
