@@ -1,5 +1,5 @@
 {
- "ai_calls": 126,
+ "ai_calls": 131,
  "alerts": [],
  "blocked": [
   {
@@ -281,6 +281,61 @@
    "conf": 80,
    "reason": "Sanctions-linked shipping",
    "title": "Russia Sends LNG Tanker on Risky Midwinter Arctic Crossing as EU Import Ban Looms"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Sailor Killed In Drone Attack On Vessel Carrying 17 Indian Seafarers"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Indian Seafarer Killed After Drone Attack on Antigua and Barbuda-Flagged Vessel Carrying 17 Indians"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Indian Seafarer Killed in Drone Attack on Vessel Near UAE"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Indian seafarer killed after drone attack on vessel near UAE"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Japan Plans Vertical Launch Missile Submarines Amid U.S. Ties and China's Naval Expansion"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Indian sailor killed after MV Ocean Freedom vessel carrying 17 Indian seafarers attacked by drone near Hormuz"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Indian seafarer killed in drone attack on vessel carrying 17 Indians: Sarbananda Sonowal"
+  },
+  {
+   "conf": 90,
+   "reason": "Development of nuclear-powered submarines for national defense against North Korea.",
+   "title": "Korea to fast-track nuclear sub design, construction, pick Hanwha Ocean or HD Hyundai"
+  },
+  {
+   "conf": 95,
+   "reason": "Regional arms race between North and South Korea.",
+   "title": "South Korea races to build nuclear sub as North Korea advances its own programme"
+  },
+  {
+   "conf": 90,
+   "reason": "Military technology cooperation involving nuclear fuel for submarines.",
+   "title": "South Korea seeks swift US agreement on nuclear submarine fuel, Yonhap reports"
+  },
+  {
+   "conf": 80,
+   "reason": "Geopolitical tension and potential blockade/sanctions at a port.",
+   "title": "Tensions rise between Cuba and the U.S. after Havana port strike; UN calls it \"a violation of international law\""
   }
  ],
  "items": [
@@ -997,6 +1052,69 @@
    "story": "lng-production-restart",
    "title": "New Fortress Energy restarts LNG production off Mexico after turbine replacement",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "local-fire-accident",
+   "title": "One Person Injured in Deary House Fire",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 70,
+   "story": "murray-river-boat-capsizing",
+   "title": "Jarman Impey: Body Found After Boat Capsizes on the Murray River in Australia",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 70,
+   "story": "murray-river-boat-capsizing",
+   "title": "AFL: Jarman Impey's body found after boat capsizes on river",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "murray-river-boat-capsizing",
+   "title": "Police blame 'antisocial jet ski behaviour' for deaths as victim remembered",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 70,
+   "story": "murray-river-boat-capsizing",
+   "title": "Hawthorn star Jarman Impey confirmed dead after boating accident",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 70,
+   "story": "murray-river-boat-capsizing",
+   "title": "Man believed to be AFL star missing after Murray River boat capsize",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "murray-river-boat-capsizing",
+   "title": "AFL star missing after boat accident on Murray River",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 70,
+   "story": "murray-river-boat-capsizing",
+   "title": "AFL star's body found after boat capsizes on river",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "drug-seizure-vessel",
+   "title": "1,500kg cocaine seizure: Krebs Geo did not load or offload cargo at Takoradi Port – NACOC insists",
+   "us": false
   }
  ],
  "learned": [
