@@ -1,5 +1,5 @@
 {
- "ai_calls": 108,
+ "ai_calls": 112,
  "alerts": [],
  "blocked": [
   {
@@ -256,6 +256,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Insurer sanctioned by EU over Russian shadow fleet lists Iran-linked vessels in portfolio"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "U.S. strikes Cuba, destroys drone, missile program, Naval shipyard"
   }
  ],
  "items": [
