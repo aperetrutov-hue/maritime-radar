@@ -1,5 +1,5 @@
 {
- "ai_calls": 53,
+ "ai_calls": 54,
  "alerts": [],
  "blocked": [
   {
@@ -136,6 +136,11 @@
    "conf": 90,
    "reason": "Mentions conflict with Iran and seafarer safety concerns.",
    "title": "The Maritime Executive's Most Popular Articles of 2026"
+  },
+  {
+   "conf": 85,
+   "reason": "Ship attack in a high-risk zone near Djibouti, likely linked to regional maritime conflict.",
+   "title": "Vizag Sailor Missing After Ship Attack Near Djibouti; Family Seeks Urgent Search"
   }
  ],
  "items": [
@@ -340,6 +345,20 @@
    "score": 25,
    "story": "ancient-shipwreck-discovery",
    "title": "India, Denmark join hands to trace 400-year-old shipwreck off Karaikal",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "india-mine-blast",
+   "title": "Bengal mine blast rescue operations enter 15th day",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "kairos-tanker-grounding-sozopol",
+   "title": "Tanker Kairos Remains Without Flag, Insurance as State Prepares Removal Plan",
    "us": false
   }
  ],
