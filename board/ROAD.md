@@ -1,17 +1,17 @@
-# News board — Tue 29 Dec 19:39 Vilnius
+# News board — Tue 29 Dec 20:08 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## ROAD
 - **94** 🇺🇸 🎥 🟢 open field **Multicar pileup on Washington Snoqualmie Pass** — A multicar pileup unfolded live on dashcam in front of a couple driving on Washington’s Snoqualmie Pass during severe winter weather.
   - Angle: Multicar Pileup Unfolds in Front of Couple on Washington’s Snoqualmie Pass · Show: dashcam crash video
-  - 0 outlets · first report 22 h ago · YT best: AccuWeather 1.4M in 20.3h · [news](https://youtu.be/coGd8Jt7wY8)
+  - 0 outlets · first report 23 h ago · YT best: AccuWeather 1.4M in 20.3h · [news](https://youtu.be/coGd8Jt7wY8)
 - **88** 🇺🇸 🎥 🟢 open field **Baltimore I-895 truck crash** — A tractor-trailer crashed and was left dangling off an I-895 overpass in Baltimore during a nor'easter.
   - Angle: Tractor-trailer dangles off Baltimore bridge after crash · Show: truck dangling off bridge · Next: NTSB investigation report
-  - 10 outlets · first report 23 h ago · YT best: WCNC 57K in 7.6h · [news](https://news.google.com/rss/articles/CBMipAFBVV95cUxQeFl4NGNRdXdRSHJrM3JHcEEta0VqaUFnUHpucXBKNXl2TVNPOERLN0lsWVl1QVV5N0l6U2xIY0xHOWU3UWVOYVliYXZCVV9qdGI1dzVNamxWMTFtLU43Ti1JUUxCZkdqLUVDMUNFYVNzTmVQRWdZSC0tbGVfQnBvUHJYQkdVT3cyMmp3dzNGd1JLbUN2aVhIcXh5MEFwVUxYTTRYMA?oc=5)
-- **88** 🇺🇸 🎥 📨 sent **Snoqualmie Pass pileup** — A major multicar pileup occurred on Washington's Snoqualmie Pass during winter weather conditions.
-  - Angle: Multicar Pileup Unfolds in Front of Couple on Washington’s Snoqualmie Pass · Show: dashcam of pileup
-  - 0 outlets · first report 22 h ago · YT best: AccuWeather 1.5M in 21.7h · [news](https://youtu.be/coGd8Jt7wY8)
+  - 10 outlets · first report 24 h ago · YT best: WCNC 57K in 7.6h · [news](https://news.google.com/rss/articles/CBMipAFBVV95cUxQeFl4NGNRdXdRSHJrM3JHcEEta0VqaUFnUHpucXBKNXl2TVNPOERLN0lsWVl1QVV5N0l6U2xIY0xHOWU3UWVOYVliYXZCVV9qdGI1dzVNamxWMTFtLU43Ti1JUUxCZkdqLUVDMUNFYVNzTmVQRWdZSC0tbGVfQnBvUHJYQkdVT3cyMmp3dzNGd1JLbUN2aVhIcXh5MEFwVUxYTTRYMA?oc=5)
+- **88** 🇺🇸 🎥 📨 sent **Snoqualmie Pass pileup** — A multicar pileup occurred on Washington's Snoqualmie Pass during winter weather conditions.
+  - Angle: Terrifying Multicar Pileup Caught on Dashcam in Washington · Show: dashcam footage
+  - 0 outlets · first report 23 h ago · YT best: AccuWeather 1.6M in 23.2h · [news](https://youtu.be/coGd8Jt7wY8)
 - **62** 🇺🇸 📹 **Charlotte I-85 pileup** — A driver has been charged after a 6-car pileup on I-85 in Charlotte left one person dead and 16 injured.
   - Angle: Driver charged in deadly 6-car I-85 pileup · Show: crash aftermath · Next: court appearance
   - 10 outlets · first report 30 h ago · YT best: WCNC 4K in 9.7h · [news](https://news.google.com/rss/articles/CBMisAFBVV95cUxOeHNRaFBCSTYyUXZsRjRLX3hjT1p3bFdTTkdSME04QTZOTWtGTE95dFBKZnR6emROano5SHRIWlh3cllrU0dna2lCTVVVU2NoOHFxUXFPLTBTemotZGdmMklLYmxvb3ZyX19nNlJWOUE3eGJWd0xvTWNIeVBObnc3YjVEUWxVQ25Jc2I4T0l3YUFkTVZuRUYwWndHbWs5YzRZLUZHVXFobkxKZnFmSVNQTQ?oc=5)

@@ -1,5 +1,5 @@
 {
- "ai_calls": 222,
+ "ai_calls": 226,
  "alerts": [],
  "blocked": [
   {
@@ -2536,6 +2536,20 @@
    "score": 10,
    "story": "local-fire-accident",
    "title": "Suspect sought in suspicious fire in Huntsville, Ont.",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "local-medical-emergency",
+   "title": "Fire crew sent for lift assist near Alto Park Elementary, Rome GA",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "history-trivia-list",
+   "title": "A cargo ship lost 34,300 hockey gloves in the Pacific in 1994, and 13 months later, a beachcomber found 5",
    "us": false
   }
  ],
