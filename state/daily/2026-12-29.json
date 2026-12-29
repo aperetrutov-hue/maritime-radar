@@ -1,5 +1,5 @@
 {
- "ai_calls": 269,
+ "ai_calls": 270,
  "alerts": [],
  "blocked": [
   {
@@ -621,6 +621,21 @@
    "conf": 100,
    "reason": "Tankers diverting due to US military strikes on Cuba.",
    "title": "Two LNG Tankers Divert Away From Florida Straits After U.S. Strikes on Cuba"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Putin admits the missile in Finland was Russian but denies a Russian drone entered Poland. Polish Prime Minister answers with photos of the wreckage"
+  },
+  {
+   "conf": 100,
+   "reason": "NATO-Russia tensions",
+   "title": "Tusk warns Russia is trying to divide NATO over airspace violations in Finland and Poland"
+  },
+  {
+   "conf": 100,
+   "reason": "Military attack",
+   "title": "US Attacks Cuba: First Footage Shows Collapsed Buildings, Wreckage In Havana | Firstpost America"
   }
  ],
  "items": [
@@ -3038,6 +3053,41 @@
    "story": "local-fire-accident",
    "title": "Commercial high-rise fire alarm on Peachtree Dunwoody, Atlanta GA",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "schooner-maine-rescue",
+   "title": "Historic Schooner Sinks in Maine Harbor After a Dangerous Crossing",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "shipwreck-oil-pollution",
+   "title": "California rescuers save 500-plus birds oiled by 1953 shipwreck",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "aviation-accident-report",
+   "title": "Black Box Recovered Air Crash In Imo, Survivor In ICU",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 60,
+   "story": "murray-river-boat-capsizing",
+   "title": "Body of AFL star Impey found",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 70,
+   "story": "hydromover-sinking-singapore",
+   "title": "Video: Battery-Electric Supply Boat Sinks off Singapore",
+   "us": false
   }
  ],
  "learned": [
