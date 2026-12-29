@@ -1,5 +1,5 @@
 {
- "ai_calls": 264,
+ "ai_calls": 265,
  "alerts": [],
  "blocked": [
   {
@@ -2982,6 +2982,48 @@
    "story": "abandoned-boat-recovery",
    "title": "1973 Ford Galaxie 500 Recovered After 40 Years Under Water",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "nyc-ferry-staten-island-collision",
+   "title": "Investigation into NYC Ferry crash by Staten Island is ongoing, officials say",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "local-fire-accident",
+   "title": "Two presumed dead in northern Manitoba house fire: RCMP",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "schooner-roseway-water-ingress",
+   "title": "Crew and two dogs rescued from historic Roseway after ship was grounded",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "underwater-drone-tech",
+   "title": "Moment of Science: Mapping coral reefs with an autonomous underwater robot",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "murray-river-boat-capsizing",
+   "title": "Chilling details of Jarman Impey’s final moments revealed",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "murray-river-boat-capsizing",
+   "title": "Watch 9News Latest Stories - Season 2026 - Tributes flow for Jarman Impey",
+   "us": false
   }
  ],
  "learned": [
