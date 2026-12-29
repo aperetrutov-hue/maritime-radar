@@ -1,5 +1,5 @@
 {
- "ai_calls": 48,
+ "ai_calls": 49,
  "alerts": [],
  "blocked": [
   {
@@ -320,6 +320,27 @@
    "story": "highway-accident",
    "title": "Highway 11 closed between Pendleton and Milton-Freewater due to dust from wildfires",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "coastal-storm-hampton-roads",
+   "title": "STORM WATCH: Terrible winds leave tens of thousands without power as the nor'easter intensifies this evening",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "highway-accident",
+   "title": "Vehicle fire on Wisconsin highway causes temporary exit ramp closure",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "ancient-shipwreck-discovery",
+   "title": "India, Denmark join hands to trace 400-year-old shipwreck off Karaikal",
+   "us": false
   }
  ],
  "morning_sent": false,
