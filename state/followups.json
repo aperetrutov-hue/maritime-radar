@@ -2285,7 +2285,7 @@
   "next": "NTSB investigation report",
   "next_date": "2027-01-28",
   "niche": "ROAD",
-  "one_line": "A tractor-trailer crashed and was left dangling over the side of the I-895 bridge in Baltimore during a nor'easter.",
+  "one_line": "A tractor-trailer crashed and was left dangling off an I-895 overpass in Baltimore during a nor'easter.",
   "topic": "Baltimore I-895 truck crash",
   "waves": []
  },
@@ -5432,6 +5432,18 @@
    }
   ]
  },
+ "delta-private-jet-near-miss": {
+  "added": "2026-12-29T03:19:52+00:00",
+  "first": "2026-12-27T23:02:20+00:00",
+  "last_check": "2026-12-29T03:19:52+00:00",
+  "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQanhacE5zSlB4SjB5LVB1cEl1WTdzdXJ4c2ZzUmRyMV9Sdng5T2w3MkVJbUJOcXFrTGRqajRFR0RxVXVaWmJBdFBURmdGWW03VkJ6SzZzcG1qYVlNSHpFM0Zxc3NhSWh6UHlGUGdWbVJUMVNmZTBwbGVETklaaEw2ZEdLSi04Vm5TQ0JXbDVtN3A5UEJOOXRmanFmbEtMazdmVE9UV1pVbHRQdXg2aHliUzNYcmhxMlhKSW9aU2piOGIwLVB6LUpHMVJxOG50Y3FKSnJiV3FZVnR5Z1RNa01wTUltOHd2WmN2dmdr?oc=5",
+  "next": "NTSB preliminary report",
+  "next_date": "2027-01-28",
+  "niche": "FLIGHT",
+  "one_line": "A Delta flight carrying 106 passengers narrowly avoided a mid-air collision with a private jet that descended without permission.",
+  "topic": "Delta flight near-miss",
+  "waves": []
+ },
  "demolition-worst-place-on-earth": {
   "added": "2026-12-15T10:12:44+00:00",
   "first": "2026-12-14T17:00:44+00:00",
@@ -6048,14 +6060,24 @@
  "faa-nationwide-ground-stop-router": {
   "added": "2026-12-20T20:22:03+00:00",
   "first": "2026-12-20T02:10:36+00:00",
-  "last_check": "2026-12-26T03:19:38+00:00",
+  "last_check": "2026-12-29T03:19:52+00:00",
   "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPZXRxRDItX1dibVdxQVRjWWtfcm54UHZfZ2hYMkJVRWhibHFyZzAwazlQM1lVanRaamxjRHRPZGxEbk1FZVRZSWFaRUJWYXRYRjJQa19oMTBMUENOZGc5akFqczFzUEt6TkhhZUxLSE5sMWJrQXgwd19CNHVYOGJzeWwyV1ptQXk5ajVaMHpIZ1BPWC03UGlMQlV0bE1WaDJNZEFkX2FwdmphZE50M0JvNkptc3ZDWFhlNll6dXB1WVZtY0szRmFrSDE1NFJiWlludmc4ekgtWGpzTmQxM3p4SGllZklsaWJNS2YwejRkbWdIZmFkNERpblZrOFFKVFZQVUlKSDFBRDBHU0JxdVlXbkk4T2M1OXFZYjVqcmIxOTFlLUVwdGdLRlozQ0l1RzVVYk0wMldSLWY4aktYYlZ0OA?oc=5",
-  "next": "FAA technical report on router failure",
-  "next_date": "2027-01-21",
+  "next": "Final NTSB or FAA investigative report",
+  "next_date": "2027-03-01",
   "niche": "FLIGHT",
   "one_line": "Air travel fully resumed across the US after a single router failure triggered a nationwide FAA ground stop affecting 17 air traffic centers.",
   "topic": "FAA nationwide ground stop router",
-  "waves": []
+  "waves": [
+   {
+    "at": "2026-12-29T03:19:52+00:00",
+    "headline": "L3Harris Attributes November 13 Nationwide FAA Ground Stop to Router Incompatibility",
+    "kind": "cause",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5KSGRsU3lIRWF1WkJQT1hoU2FSWGFBc3oyanBHY2c1ZXE2am9kczBWc3NLQmtkSEtuTk9ZbHlGNjc0YmMtVzlpRGI2TXFSbEVWUms5RmMtaVlKZkpYa0VzeVQxRG1JaXhsaXBZamJHck44dnc?oc=5",
+    "outlets": 1,
+    "size": 4,
+    "what": "L3Harris has officially identified a router incompatibility as the root cause of the November 13 nationwide FAA ground stop."
+   }
+  ]
  },
  "faa-nationwide-ground-stop-router-outage": {
   "added": "2026-12-20T13:26:57+00:00",
@@ -7173,7 +7195,7 @@
  "florida-learjet-crash-ntsb-preliminary-2": {
   "added": "2026-12-17T16:57:16+00:00",
   "first": "2026-12-16T15:50:47+00:00",
-  "last_check": "2026-12-26T03:19:38+00:00",
+  "last_check": "2026-12-29T03:19:52+00:00",
   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNQmxWWDMyMjY0REhVLU9WUUVhOUkxQnhVZnI0TVZNMHZGcmdlclNYdUFuZ3FtR05ObXlST05QRTNaNzNEMlFtZ3hvcUE4QlVDR05GWFJ1ODhhbGpKTEdWblVlZERPbW5yOGQzWDFkM1JBSnNhUUtUZHdGN0NsdmJiU21xbDktellPZ0RDVGxzRDF6WG5SeDJESWdDMl9qTFhzbVhEMkktSXRLeWFoaHNpemZhR0V1T2lqZHZ2LW90Y3JJNVM2RVdROGR4VVdQTEY2VHE4eGY2N0d6TjQ?oc=5",
   "next": "NTSB investigative update",
   "next_date": "2027-01-18",
@@ -7292,7 +7314,7 @@
  "florida-learjet-crash-storm-warning": {
   "added": "2026-12-16T23:49:38+00:00",
   "first": "2026-12-16T20:58:02+00:00",
-  "last_check": "2026-12-26T03:19:38+00:00",
+  "last_check": "2026-12-29T03:19:52+00:00",
   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE03SXExREJEQkZfSVd4bnJmc2d1b2ozRUhhNHRVVlZlaUE2NjJsNy1OSG1ZMW5tQjhkX2w4NFlxc05RMmFZRDFIaWVDc040b29janpxSmRmLUhxMlk?oc=5",
   "next": "NTSB preliminary report",
   "next_date": "2027-01-15",
@@ -7839,12 +7861,12 @@
   "added": "2026-12-28T22:56:45+00:00",
   "first": "2026-12-28T06:58:06+00:00",
   "last_check": "2026-12-28T22:56:45+00:00",
-  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRnVhVGFiaFFFTDUyRDJoQTRuenNVRXB0NHRlbkVKaWZhU05CaXVEM1BZeTdwRThpODhyTTdHYlhiT1UtUmtSLS1mYWtCc0gwRDd1VWkyMjQ4Vmh1OTk2VllzbHhlX1pIRF9kRU5FWnh1Q0tYWjBGLXVPQjN2cWpTWk5RNnZpY3R5T0RyT3hYVVFfUkYwdDFPRVYtVE9NaHQ2NDR2NHVMT0syQ2dwRnNkd9IBtgFBVV95cUxQaEVSLUhwelhyZEFwTTdHODNBbThkY1E5cFBTVXgwWlpHT2ZOalJCSkw4Nk04X1J1Wm9oVmYxbjktSHo1d0taNXp1SVItbHYyczZPMmpUWkRIRGtrWkdVOERTMndNWGtjNDFwRzVEd2RxSzJSUUNlLWRpTmsyMXY0OFEzVENWZDBIMFhQTUgzd3loMjhMUHR4WU9QNzdNWHJZOXRkZUFWc0xsRFhVX2lxTmFzdFhQZw?oc=5",
-  "next": "rescue update",
+  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVnlxTm5qNXMxRGdac01pYVFUbFZvU0NNVWRNeHAyUC1sUFlDVGFmcVNQajFST2lzNThBX3hfa0UtWDZ2ZjY5TWZ6Qkd3cEpMNndFR012SjJoelNJQkxpOEtnRkpkS18tdTdkS2cybTNrdmNCLVNmSG5Ua0JHdjNHb2tEbzdCc2l3Qzl4emhDYk9yQVY2bGk4WXBqYzhldzh1?oc=5",
+  "next": "Rescue operation update",
   "next_date": "2026-12-30",
   "niche": "ENG",
-  "one_line": "Two people are dead and 10 are missing after an apartment building collapsed in Germany.",
-  "topic": "Germany building collapse",
+  "one_line": "An apartment building collapse in Leverkusen, Germany, has left at least two people dead and several missing.",
+  "topic": "Leverkusen building collapse",
   "waves": [
    {
     "at": "2026-12-28T22:56:45+00:00",
@@ -11234,11 +11256,11 @@
   ],
   "first": "2026-12-28T05:13:33+00:00",
   "last_check": "2026-12-28T08:47:07+00:00",
-  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVnlxTm5qNXMxRGdac01pYVFUbFZvU0NNVWRNeHAyUC1sUFlDVGFmcVNQajFST2lzNThBX3hfa0UtWDZ2ZjY5TWZ6Qkd3cEpMNndFR012SjJoelNJQkxpOEtnRkpkS18tdTdkS2cybTNrdmNCLVNmSG5Ua0JHdjNHb2tEbzdCc2l3Qzl4emhDYk9yQVY2bGk4WXBqYzhldzh1?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWlR2VktYTVZsT1dBbHhHMVpLVHg5VDlJSUM3NzRhYjBYM3dLMFRZb2Z0dlduZzltRExXd2lmWkJqSVd3LXJPc183NzByRE8xREJRbERDR1gxMFgya2htYnhULXpxbW43ZjJIeV92NUJMc2JwcFhkQXUzVndjTHJWMTEtSWRzdEYwOWFETENmLXF3TU0xaDRyLWtQOFlMUzhwbEdERVQxVVQ0dw?oc=5",
   "next": "Rescue operation update",
   "next_date": "2026-12-30",
   "niche": "ENG",
-  "one_line": "A 4-story apartment building collapsed in Leverkusen, Germany, leaving 1 dead, 4 injured, and approximately 10 missing.",
+  "one_line": "At least one person is dead following a building collapse in a German city.",
   "topic": "Leverkusen building collapse",
   "waves": [
    {
@@ -12883,7 +12905,7 @@
  "mountain-snowy-weekend-winter-driving": {
   "added": "2026-12-20T19:52:23+00:00",
   "first": "2026-12-19T19:46:23+00:00",
-  "last_check": "2026-12-26T03:14:54+00:00",
+  "last_check": "2026-12-29T03:19:52+00:00",
   "link": "https://youtu.be/e4q0C_7u_7A",
   "next": "Clearing of the highway and reopening of traffic lanes",
   "next_date": "2026-12-23",
@@ -14397,7 +14419,7 @@
  "our-alalunga-v": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-12-10T00:00:00+00:00",
-  "last_check": "2026-12-28T20:59:20+00:00",
+  "last_check": "2026-12-29T03:19:52+00:00",
   "next": "Possible recovery operations or international maritime investigation reports",
   "next_date": "2026-12-24",
   "niche": "BOAT",
@@ -14428,7 +14450,7 @@
  "our-amazon-767-miami": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-12-01T00:00:00+00:00",
-  "last_check": "2026-12-28T20:59:20+00:00",
+  "last_check": "2026-12-29T03:19:52+00:00",
   "niche": "FLIGHT",
   "one_line": "Amazon Air Boeing 767 cargo jet crash at Miami, could not stop",
   "ours": true,
@@ -18462,7 +18484,7 @@
   "last_check": "2026-12-28T23:54:54+00:00",
   "link": "https://youtu.be/coGd8Jt7wY8",
   "niche": "ROAD",
-  "one_line": "A multicar pileup occurred on Washington's Snoqualmie Pass during winter weather conditions.",
+  "one_line": "A massive multicar pileup occurred on Washington's Snoqualmie Pass during severe winter weather.",
   "topic": "Snoqualmie Pass pileup",
   "waves": []
  },
@@ -19354,7 +19376,7 @@
  "sunset-park-brooklyn-sinkhole-water-main": {
   "added": "2026-12-20T19:52:23+00:00",
   "first": "2026-12-19T21:06:08+00:00",
-  "last_check": "2026-12-26T03:14:54+00:00",
+  "last_check": "2026-12-29T03:19:52+00:00",
   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQaHJsRHExLTZidUVySU9XUkQtaXJyMi1JU1dqaXZyZWxwQ292dEtXajR5U2pyU3VtYVJsRHR3YkdSenNwWFpaZ1hOajNaQ0lqMmlHeHB6VlFqdGZhOWM2RjNRNHEwZHduUzVkdkE3M19zaVgwMDZKdVdIaGpHczNFb0tmWUg3aHlHcFcyT0o2RXprUXYwXzZkRzduanVRZnNXQTJYTzZtM1pEWnBxMEZCbUhvM0VRNFozMnJBNERyc21OcHBJblRhbF9yN3RYWHBzc2c?oc=5",
   "next": "Repairs completion update",
   "next_date": "2026-12-22",
@@ -20382,8 +20404,8 @@
   "first": "2026-12-26T16:16:14+00:00",
   "last_check": "2026-12-29T02:50:36+00:00",
   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbUFHUWtkRjUwWHh6Mlc1MXBJdUI2WEduWlJpUWo3MG9NZThDejJJdlcwQmE2Q1hVd3lNajhKNHpZLVVDSnVaQ3M3dU1mSU5uRGdkd3g3QUMwVUNtMmZta3NZMXI1ZmotTlBCLWRlck8ydWh6RkdlNmRNVDFqNExYRnlpSGsxWVg0aDhLVTFyTU55R0hRVTNZVmxjMllIZno5ZEk0LQ?oc=5",
-  "next": "Updated casualty reports and power outage statistics",
-  "next_date": "2026-12-30",
+  "next": "storm landfall",
+  "next_date": "2026-12-29",
   "niche": "WEATHER",
   "one_line": "A nor'easter is expected to intensify into a bomb cyclone, threatening travel for millions of Americans.",
   "topic": "US bomb cyclone threat",
@@ -21454,12 +21476,12 @@
   ],
   "first": "2026-12-28T12:27:04+00:00",
   "last_check": "2026-12-28T18:33:04+00:00",
-  "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1MY0hILVpaTHQ1UG0yTDJGTWl0ZWpzTnI1SFBhWThsZzl3MmtpM0w1WVlPd0djcVJzdzczbkttdF8yWFVrRGJkUERoZlA0bG4yRTJ3N0o3WHNfbjNMNDNCZkVvWTNFRmRULTJJeHdRU3FUNGNWSVJJck9OSXA?oc=5",
+  "link": "https://youtu.be/pdSdyyRIlqw",
   "next": "Power restoration updates",
   "next_date": "2026-12-29",
   "niche": "WEATHER",
-  "one_line": "A severe winter storm in Virginia has left over 211,000 residents without power after 16 inches of snow fell.",
-  "topic": "Virginia winter storm power outages",
+  "one_line": "A winter storm in Virginia left 211,000 without power and trapped drivers after 16 inches of snowfall.",
+  "topic": "Virginia winter storm",
   "waves": []
  },
  "washington-oregon-winter-storm": {

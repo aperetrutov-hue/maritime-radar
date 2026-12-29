@@ -1,5 +1,5 @@
 {
- "ai_calls": 54,
+ "ai_calls": 59,
  "alerts": [],
  "blocked": [
   {
@@ -360,6 +360,13 @@
    "story": "kairos-tanker-grounding-sozopol",
    "title": "Tanker Kairos Remains Without Flag, Insurance as State Prepares Removal Plan",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "none",
+   "title": "Sinking Ship? HC Mike McCarthy Responds to Steelers Culture Concerns",
+   "us": true
   }
  ],
  "morning_sent": false,
