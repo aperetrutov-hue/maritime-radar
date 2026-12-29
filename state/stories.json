@@ -71,42 +71,6 @@
   "topic": "Abandoned ship investigation",
   "us": false
  },
- "ad-ports-al-qurm-acquisition": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -34,
-  "first_seen": "2026-12-22T09:13:50+00:00",
-  "headlines": [
-   "AD Ports Group buys South Korean containership for feeder routes"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-22T09:13:50+00:00",
-  "latest": {
-   "link": "https://www.bairdmaritime.com/shipping/boxships/ad-ports-buys-panstar-acro",
-   "published": "2026-12-22T09:02:10+00:00",
-   "title": "AD Ports Group buys South Korean containership for feeder routes"
-  },
-  "link": "https://www.bairdmaritime.com/shipping/boxships/ad-ports-buys-panstar-acro",
-  "names": [
-   "Al Qurm"
-  ],
-  "one_line": "AD Ports Group has acquired a South Korean containership, renamed Al Qurm, for feeder route operations.",
-  "recent": [
-   {
-    "published": "2026-12-22T09:02:10+00:00",
-    "source": "Baird Maritime",
-    "trade": true
-   }
-  ],
-  "score": 30,
-  "sources": [
-   "Baird Maritime"
-  ],
-  "title": "AD Ports Group buys South Korean containership for feeder routes",
-  "topic": "Containership acquisition",
-  "us": false
- },
  "adyar-tanker-scooter-collision": {
   "alerted": null,
   "big_sent": false,
@@ -7373,42 +7337,6 @@
   "topic": "Bus rickshaw collision",
   "us": false
  },
- "la-gi-fishing-boat-sinking": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-22T09:13:50+00:00",
-  "brk_score": 45,
-  "eff": -19,
-  "first_seen": "2026-12-22T09:13:50+00:00",
-  "headlines": [
-   "Big waves sink fishing boat at La Gi port, 6 crew members escape"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-22T09:13:50+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUnBVbTRZZURHbTRpbzg4LTFRcnJDMkZQYUdZMHJ2djlGVlUyV0QwbmlJcVFtS3JzUzlGcHZnTXU4Sno2SUswNEIwUmNQd3BEQWZZelVkLVlHdng4SEo1VmxBVUVvZU14ZFgwZXIzZkExSzMzRmd0XzVIWjJvS09sUTVQdFYtMHpndkFDVUZmd2t3N0R6aU1HYW5hOTlTZ3dHVmp4QmZwN1ZoMzVsRHc?oc=5",
-   "published": "2026-12-22T08:36:45+00:00",
-   "title": "Big waves sink fishing boat at La Gi port, 6 crew members escape"
-  },
-  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUnBVbTRZZURHbTRpbzg4LTFRcnJDMkZQYUdZMHJ2djlGVlUyV0QwbmlJcVFtS3JzUzlGcHZnTXU4Sno2SUswNEIwUmNQd3BEQWZZelVkLVlHdng4SEo1VmxBVUVvZU14ZFgwZXIzZkExSzMzRmd0XzVIWjJvS09sUTVQdFYtMHpndkFDVUZmd2t3N0R6aU1HYW5hOTlTZ3dHVmp4QmZwN1ZoMzVsRHc?oc=5",
-  "names": [],
-  "one_line": "A fishing boat sank at La Gi port due to high waves, with all six crew members safely escaping.",
-  "recent": [
-   {
-    "published": "2026-12-22T08:36:45+00:00",
-    "source": "Laodong.vn",
-    "trade": false
-   }
-  ],
-  "score": 45,
-  "sources": [
-   "Laodong.vn"
-  ],
-  "title": "Big waves sink fishing boat at La Gi port, 6 crew members escape",
-  "topic": "Fishing boat sinks",
-  "us": false
- },
  "lake-erie-ice-explainer": {
   "alerted": null,
   "big_sent": false,
@@ -9842,49 +9770,6 @@
   "topic": "Nigeria aid stampede",
   "us": false
  },
- "noida-fog-collision": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-22T09:13:50+00:00",
-  "brk_score": 30,
-  "eff": -34,
-  "first_seen": "2026-12-22T07:43:01+00:00",
-  "headlines": [
-   "Greater Noida fog chaos: Multiple vehicles collide on Dadri Bypass, several injured | Watch",
-   "WATCH VIDEO: Dense Fog Turns Uttar Pradesh Highways Into Accident Zones! Multiple Vehicles Collide In Greater Noida, 3 Killed In Unnao"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-22T09:13:50+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxPZmI1SW9Kd0VJMGRIVUZFbTIwZ3ZZZDRJZmkweTA1TkVBSUhpd3M2RFJOYi1OMUhFNEZsMllWZkYxOUFWSlg5SXRTcFVSQ1NmdEVYSzRqeTMtdWFZZzhEcWs4M2VPcXNaOU11MU8tSHdrS3o2Wno3b0pmTXVheVFhQ2ozSU5KTjVXd2h3bVgycTZ2QUk2eWZxYXhmWHhTZzB6S3BwMXNyejR6VjBOUENMd295U2s5VDhEWFVCS0R0VDR2cHdvVkNsZFk4T0ZyQ05pU1ZxZHRHUkhWZWpsaE5nZzMwZUlpa29yYzRLRUxOOVA5alJSUEJkTlhpSkhLemtUQ0FQRUpKLUlyOUxfZWVjbF90TnFvMmRuOHdPS2NNekRCMGRUckEtczhDUFF5UHV2aU1zN19oOA?oc=5",
-   "published": "2026-12-22T06:07:22+00:00",
-   "title": "WATCH VIDEO: Dense Fog Turns Uttar Pradesh Highways Into Accident Zones! Multiple Vehicles Collide In Greater Noida, 3 Killed In Unnao"
-  },
-  "link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxPZmI1SW9Kd0VJMGRIVUZFbTIwZ3ZZZDRJZmkweTA1TkVBSUhpd3M2RFJOYi1OMUhFNEZsMllWZkYxOUFWSlg5SXRTcFVSQ1NmdEVYSzRqeTMtdWFZZzhEcWs4M2VPcXNaOU11MU8tSHdrS3o2Wno3b0pmTXVheVFhQ2ozSU5KTjVXd2h3bVgycTZ2QUk2eWZxYXhmWHhTZzB6S3BwMXNyejR6VjBOUENMd295U2s5VDhEWFVCS0R0VDR2cHdvVkNsZFk4T0ZyQ05pU1ZxZHRHUkhWZWpsaE5nZzMwZUlpa29yYzRLRUxOOVA5alJSUEJkTlhpSkhLemtUQ0FQRUpKLUlyOUxfZWVjbF90TnFvMmRuOHdPS2NNekRCMGRUckEtczhDUFF5UHV2aU1zN19oOA?oc=5",
-  "names": [],
-  "one_line": "Dense fog caused multiple vehicle collisions on highways in Uttar Pradesh, resulting in three fatalities.",
-  "recent": [
-   {
-    "published": "2026-12-22T05:24:51+00:00",
-    "source": "Moneycontrol.com",
-    "trade": false
-   },
-   {
-    "published": "2026-12-22T06:07:22+00:00",
-    "source": "The Sunday Guardian",
-    "trade": false
-   }
-  ],
-  "score": 30,
-  "sources": [
-   "Moneycontrol.com",
-   "The Sunday Guardian"
-  ],
-  "title": "WATCH VIDEO: Dense Fog Turns Uttar Pradesh Highways Into Accident Zones! Multiple Vehicles Collide In Greater Noida, 3 Killed In Unnao",
-  "topic": "Noida fog collision",
-  "us": false
- },
  "none": {
   "alerted": null,
   "big_sent": false,
@@ -9894,19 +9779,19 @@
   "eff": 35,
   "first_seen": "2026-12-25T18:08:07+00:00",
   "headlines": [
-   "Snowy Mount Halla",
-   "Best Walks and Lookouts Around Sydney Harbour",
    "Christmas cheer behind bars",
    "Eker Group Scales Up 3D Printing for Components up to 12 Meters Long",
    "Norwich weather driving people inside and boosting business for indoor golf",
-   "Loose deer reported near softball complex, Rome GA"
+   "Loose deer reported near softball complex, Rome GA",
+   "Bodies of 13 Workers Killed in Sharjah Bus Crash Sent to Pakistan, India",
+   "Repsol kicks off P&A programme offshore Spain"
   ],
   "hot": null,
-  "last_seen": "2026-12-29T07:52:55+00:00",
+  "last_seen": "2026-12-29T09:30:52+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE54bEJRWFY3aEg4WXZGc3RLTmhUamhYd3U4dW9yNnVqaUo4U3ZlOU4zUUQ5WDRiYmVFZFFETVRra0hBdG5Cb1BaNVYxZ1hVYndsQUtLSGpTaDdmY3hoSGh1Z01IZS13eXlqb2wtalhzR0RlcUhLMi1R?oc=5",
-   "published": "2026-12-29T06:06:24+00:00",
-   "title": "Snowy Mount Halla"
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUVF0QkE5djAyZjlHMEt1U2FDbXRrdDVsSklqbEwyNG9sR0tBWXFFSnJoWFJ2RERpeVFPS3czSVBKUlhXbkJSNjRzWWZCYllqbzR1ai1NNVJaYUpYZ1RqYXdqbUtDRE5rVHZHY0ltbjdVc3JHMGt2Ykx2ZnJsQ1lPUEE0NnhXcjN6cnFqRHNGSG53MFZlOW1BYTFmd0RLSFhuVW9sV1FDY3E?oc=5",
+   "published": "2026-12-29T09:12:54+00:00",
+   "title": "Repsol kicks off P&A programme offshore Spain"
   },
   "link": "https://maritime-executive.com/article/beyond-the-sea-14-fuel-use-for-a-chemical-tanker-with-a-1-4-scale-kite",
   "names": [
@@ -9948,12 +9833,20 @@
     "published": "2026-12-28T22:37:36+00:00",
     "source": "NewsBreak: Local News & Alerts",
     "trade": false
+   },
+   {
+    "published": "2026-12-29T08:39:15+00:00",
+    "source": "UrduPoint",
+    "trade": false
+   },
+   {
+    "published": "2026-12-29T09:12:54+00:00",
+    "source": "Upstream Online",
+    "trade": false
    }
   ],
   "score": 35,
   "sources": [
-   "CTV News",
-   "Heavy.com",
    "NZ Herald",
    "TVLine",
    "Ringside News",
@@ -9991,7 +9884,9 @@
    "Steelers Now",
    "Yonhap News Agency",
    "https://www.thetraveler.org/",
-   "The Maritime Executive"
+   "The Maritime Executive",
+   "UrduPoint",
+   "Upstream Online"
   ],
   "title": "Beyond the Sea: -14% Fuel Use for a Chemical Tanker With a 1/4-Scale Kite",
   "topic": "Warhammer game news",
@@ -10112,43 +10007,6 @@
   "title": "Oil dislodged from 1953 shipwreck prompts big rescue effort of seabirds",
   "topic": "Historic shipwreck oil spill",
   "us": true
- },
- "oman-naval-landing-craft-delivery": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -29,
-  "first_seen": "2026-12-22T09:13:50+00:00",
-  "headlines": [
-   "Oman's two new naval landing craft christened in Thailand"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-22T09:13:50+00:00",
-  "latest": {
-   "link": "https://www.bairdmaritime.com/security/naval/naval-auxiliary-support/marsun-names-oman-landing-craft",
-   "published": "2026-12-22T08:42:33+00:00",
-   "title": "Oman's two new naval landing craft christened in Thailand"
-  },
-  "link": "https://www.bairdmaritime.com/security/naval/naval-auxiliary-support/marsun-names-oman-landing-craft",
-  "names": [
-   "Salamah",
-   "Al-Anber"
-  ],
-  "one_line": "Oman has christened two new naval landing craft built in Thailand, with delivery expected in 2027.",
-  "recent": [
-   {
-    "published": "2026-12-22T08:42:33+00:00",
-    "source": "Baird Maritime",
-    "trade": true
-   }
-  ],
-  "score": 35,
-  "sources": [
-   "Baird Maritime"
-  ],
-  "title": "Oman's two new naval landing craft christened in Thailand",
-  "topic": "New naval landing craft",
-  "us": false
  },
  "oman-vessel-accident": {
   "alerted": null,

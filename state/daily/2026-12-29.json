@@ -1,5 +1,5 @@
 {
- "ai_calls": 106,
+ "ai_calls": 107,
  "alerts": [],
  "blocked": [
   {
@@ -251,6 +251,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Russian Cargo Ship Linked to Iranian Missile Shipments May Have Sunk off Egypt"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Insurer sanctioned by EU over Russian shadow fleet lists Iran-linked vessels in portfolio"
   }
  ],
  "items": [
@@ -784,6 +789,20 @@
    "score": 30,
    "story": "local-traffic-stop",
    "title": "10 tonnes of coal seized in Patenga",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "none",
+   "title": "Bodies of 13 Workers Killed in Sharjah Bus Crash Sent to Pakistan, India",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "none",
+   "title": "Repsol kicks off P&A programme offshore Spain",
    "us": false
   }
  ],
