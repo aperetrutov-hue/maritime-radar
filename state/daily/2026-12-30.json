@@ -1,7 +1,13 @@
 {
  "ai_calls": 6,
  "alerts": [],
- "blocked": [],
+ "blocked": [
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "U.S. strikes on Cuba raise maritime security questions"
+  }
+ ],
  "items": [
   {
    "breaking": true,
