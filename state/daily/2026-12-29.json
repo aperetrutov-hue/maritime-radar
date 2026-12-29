@@ -1,5 +1,5 @@
 {
- "ai_calls": 102,
+ "ai_calls": 106,
  "alerts": [],
  "blocked": [
   {
@@ -246,6 +246,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Iraq Tests Hormuz Workaround With Second Oil Cargo Through Syria"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Russian Cargo Ship Linked to Iranian Missile Shipments May Have Sunk off Egypt"
   }
  ],
  "items": [
