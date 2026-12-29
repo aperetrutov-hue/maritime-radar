@@ -1,5 +1,5 @@
 {
- "ai_calls": 21,
+ "ai_calls": 22,
  "alerts": [],
  "blocked": [
   {
@@ -86,6 +86,21 @@
    "conf": 100,
    "reason": "US military strike on a foreign naval shipyard",
    "title": "Trump says US strike destroyed naval shipyard at Port of Havana"
+  },
+  {
+   "conf": 90,
+   "reason": "Political justification for military strikes on Cuba",
+   "title": "‘Donroe Doctrine’ meets Democratic outrage as Trump makes case for why Cuba needed hit now"
+  },
+  {
+   "conf": 100,
+   "reason": "Protests against ongoing US military strikes",
+   "title": "Charlotte protesters rally against U.S. strikes on Cuba"
+  },
+  {
+   "conf": 100,
+   "reason": "Naval movements in a conflict zone",
+   "title": "US Warship Spotted Near Cuba Amid Fears Of Military Action"
   }
  ],
  "items": [
@@ -171,6 +186,34 @@
    "score": 65,
    "story": "coast-guard-rescue-operation",
    "title": "watch this rescue mission",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "aviation-accident-report",
+   "title": "FAA Investigates After Delta Flight Avoids Collision With Private Jet",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "history-trivia-list",
+   "title": "Our biggest stories from 2026",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "yt-cruise-passenger-behavior-and-policies",
+   "title": "A Cruise Expert Shares Why Everyone Needs To Arrive For Their Vacation At Least A Day Early",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "uss-missouri-drydock-maintenance",
+   "title": "USS New Jersey Hull Found Half as Thick in Areas After 33 Years Afloat",
    "us": true
   }
  ],
