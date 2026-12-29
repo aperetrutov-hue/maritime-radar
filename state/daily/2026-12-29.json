@@ -1,5 +1,5 @@
 {
- "ai_calls": 76,
+ "ai_calls": 81,
  "alerts": [],
  "blocked": [
   {
@@ -502,6 +502,62 @@
    "score": 45,
    "story": "drug-seizure-vessel",
    "title": "Spanish authorities seize 1.5 tonnes of cocaine from tug that sailed from Ghana",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "environmental-pollution-report",
+   "title": "Oil cleanup operations",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "highway-accident",
+   "title": "Video Shows Agape Gospel Band Members Repairing Damaged Rim Hours Before Fatal Crash",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "none",
+   "title": "Buna churches step up to provide clothing and food after tornado",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "ntsb-tanker-steering-failure-cruise-ship",
+   "title": "DCA76H050.aspx",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "none",
+   "title": "Snowy Mount Halla",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "smyril-line-freight-ship-fire",
+   "title": "CLdN’s MAXINE returns to Smyril Line after AKRANES fire",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "local-fire-accident",
+   "title": "Building a 'major loss' after Cross Plains fire",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "none",
+   "title": "Best Walks and Lookouts Around Sydney Harbour",
    "us": false
   }
  ],
