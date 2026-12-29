@@ -1,5 +1,5 @@
 {
- "ai_calls": 42,
+ "ai_calls": 43,
  "alerts": [],
  "blocked": [
   {
@@ -131,6 +131,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Iran Continues Harassing Vessel Traffic With Three More Strikes"
+  },
+  {
+   "conf": 90,
+   "reason": "Mentions conflict with Iran and seafarer safety concerns.",
+   "title": "The Maritime Executive's Most Popular Articles of 2026"
   }
  ],
  "items": [
@@ -287,6 +292,13 @@
    "story": "indonesia-maritime-accidents",
    "title": "Eight dead after cargo ship collides with boat near China’s Hainan",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "local-medical-emergency",
+   "title": "One person pulled out of storm drain during rescue in San Diego, California neighborhood",
+   "us": true
   }
  ],
  "morning_sent": false,
