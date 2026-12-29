@@ -1,5 +1,5 @@
 {
- "ai_calls": 131,
+ "ai_calls": 141,
  "alerts": [],
  "blocked": [
   {
@@ -346,6 +346,76 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Indian seafarer dies after drone attack on vessel near UAE"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Indian seafarer killed as attacks on shipping intensify in Strait of Hormuz"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Indian sailor killed in drone attack on ship in West Asia, says govt"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Cuban Catholics turn to Lady of Charity in Miami after U.S. military strike in Havana"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Here is what Trump told reporters at Mar-a-Lago about U.S. military strikes in Cuba"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "U.S. military strikes in Cuba: Gen. Dan Caine describes official operational timeline"
+  },
+  {
+   "conf": 100,
+   "reason": "US military strikes on Cuba",
+   "title": "US Military Attack on Cuba Calls for the Lifeline of International Solidarity"
+  },
+  {
+   "conf": 80,
+   "reason": "Regional maritime tension and fuel smuggling enforcement in Gulf of Oman",
+   "title": "Iran claims seizing two foreign vessels found smuggling fuel in Gulf of Oman"
+  },
+  {
+   "conf": 100,
+   "reason": "US military strikes on Cuba",
+   "title": "Cuban American Sisters React to U.S. Strikes on Cuba in Miami"
+  },
+  {
+   "conf": 100,
+   "reason": "US military strikes on Cuba",
+   "title": "Navy Vet Explains Just How Real Cuba’s Terror Threat Was To U.S. Cruise Ships"
+  },
+  {
+   "conf": 100,
+   "reason": "US military strikes on Cuba",
+   "title": "This Is What the Giant U.S. Military Ship Spotted Off the Coast of Cuba Four Days Before the Bombing Looks Like"
+  },
+  {
+   "conf": 90,
+   "reason": "US-Cuba sanctions",
+   "title": "Cuban athletes have systematically been denied US-Visa since 2025"
+  },
+  {
+   "conf": 90,
+   "reason": "Military activity near Guantanamo Bay in the context of US-Cuba military strikes.",
+   "title": "U.S. Navy helicopter spotted south of Guantánamo"
+  },
+  {
+   "conf": 100,
+   "reason": "Cruise ship course alteration directly caused by US military strikes on Cuba.",
+   "title": "Cruise Alters Course Following U.S. Strike on Cuba: Captain's Message to Passengers"
+  },
+  {
+   "conf": 90,
+   "reason": "Military activity near Guantanamo Bay in the context of US-Cuba military strikes.",
+   "title": "U.S. Navy Helicopter Spotted South of Guantanamo"
   }
  ],
  "items": [
@@ -1124,6 +1194,552 @@
    "score": 30,
    "story": "drug-seizure-vessel",
    "title": "1,500kg cocaine seizure: Krebs Geo did not load or offload cargo at Takoradi Port – NACOC insists",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "highway-accident",
+   "title": "Caught On Camera: Car Plunges From Elevated Parking Area Into Narrow Pedestrian Walkway As Man Narrowly Escapes Being Hit; Watch Shocking CCTV Footage",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "american-queen-scrapping",
+   "title": "Scrapping Underway for American Queen",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "none",
+   "title": "Aussie tradie who “pole-axed” Gabriel Medina admits strangling Japanese Olympian Kanoa Igarashi",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 50,
+   "story": "shipyard-fire",
+   "title": "Fire breaks out aboard cruise ship under construction at Fincantieri",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "china-bulker-liquefaction-warning",
+   "title": "China warns of cargo liquefaction risks after bulker sinking",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "parana-bridge-allision",
+   "title": "Barge convoy strikes bridge on Paraná River disrupting navigation",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "local-fire-accident",
+   "title": "Multiple fire units dispatched to house fire, Marietta GA",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "coastal-storm-hampton-roads",
+   "title": "Thousands lose power across Central Virginia as strong winds bring down trees, power lines",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "lunenburg-yacht-sinking",
+   "title": "Salvage crews lift sunken 29-metre yacht in Lunenburg Harbour",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "drug-seizure-vessel",
+   "title": "Now on FilmOn: 1.3 Tonnes of Cocaine Seized Off Pedernales in Caribbean Bust",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "murray-river-boat-capsizing",
+   "title": "Family’s heartache as wreckage of Impey’s boat revealed",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 70,
+   "story": "murray-river-boat-capsizing",
+   "title": "Jarman Impey: Hawthorn Hawks AFL star dies in boat accident",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "murray-river-boat-capsizing",
+   "title": "Australia boat capsize leaves Jarman Impey missing, 3 rescued",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 80,
+   "story": "murray-river-boat-capsizing",
+   "title": "Jarman Impey's Body Recovered From Murray River After Boat Capsize",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 65,
+   "story": "murray-river-boat-capsizing",
+   "title": "Jarman Impey dies at 31 after boat capsizes on Murray River",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "murray-river-boat-capsizing",
+   "title": "What did Sam Mitchell say about Jarman Impey? The Hawthorn coach says 'our hearts are broken'",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "murray-river-boat-capsizing",
+   "title": "‘CAN’T SEE HIM GROW’: Impey’s eerie interview resurfaces after tragedy",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 70,
+   "story": "murray-river-boat-capsizing",
+   "title": "Jarman Impey Missing After Murray River Boat Accident: What We Know",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 70,
+   "story": "murray-river-boat-capsizing",
+   "title": "AFL star Jarman Impey confirmed dead after Murray River boat crash",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 65,
+   "story": "murray-river-boat-capsizing",
+   "title": "Hawthorn AFL player Jarman Impey dies in boating accident on Murray River",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 60,
+   "story": "murray-river-boat-capsizing",
+   "title": "Hawthorn star Jarman Impey dead at age 31",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "murray-river-boat-capsizing",
+   "title": "Tributes for Hawks star as police probe boat tragedy",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "murray-river-boat-capsizing",
+   "title": "Has Jarman Impey been found? Police find a man's body in the Murray River search",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "murray-river-boat-capsizing",
+   "title": "Jarman Impey: Body of Hawthorn Player Found in Murray River After Boat Capsize",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "murray-river-boat-capsizing",
+   "title": "When do Hawthorn play next after Jarman Impey's death? Brisbane at the MCG on 19 March",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "murray-river-boat-capsizing",
+   "title": "Body Found In Search For Hawthorn's Jarman Impey After Murray River Boat Incident",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "murray-river-boat-capsizing",
+   "title": "What caused the Jarman Impey boat accident? Police say it is not yet known",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "murray-river-boat-capsizing",
+   "title": "Was Jarman Impey Indigenous? Yes, a Yorta Yorta man, and the Murray runs through his people's country",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "murray-river-boat-capsizing",
+   "title": "What happens now after Jarman Impey's death? Identification, a coroner's report and the police inquiry",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "murray-river-boat-capsizing",
+   "title": "Videos show Jarman Impey enjoying Murray River before boat crash",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "murray-river-boat-capsizing",
+   "title": "Body found in search for missing AFL star after horror boat incident on Murray River",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "murray-river-boat-capsizing",
+   "title": "Hawthorn star killed after speedboat overturns at bend",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "murray-river-boat-capsizing",
+   "title": "'Devastated and heartbroken': Tributes flow for Hawthorn AFL star after boating tragedy",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "murray-river-boat-capsizing",
+   "title": "‘Gone in five seconds’: AFL star’s final moments",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "murray-river-boat-capsizing",
+   "title": "Search for AFL star Jarman Impey comes to a tragic end",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "murray-river-boat-capsizing",
+   "title": "Heartbreaking final posts of AFL star",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "murray-river-boat-capsizing",
+   "title": "Australian sports star's body found after boat capsizes on river",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "murray-river-boat-capsizing",
+   "title": "Tragic coincidence in AFL star’s interview before death",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "murray-river-boat-capsizing",
+   "title": "‘I’m broken’: Tributes flow for beloved star",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "murray-river-boat-capsizing",
+   "title": "'Heartbreaking': AFL star dead in boating accident",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "murray-river-boat-capsizing",
+   "title": "Devastating twist after AFL star killed in boating accident",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "murray-river-boat-capsizing",
+   "title": "Harrowing scenes as Impey’s wife watches as body recovered",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "murray-river-boat-capsizing",
+   "title": "Australian football star Jarman Impey’s body found after river boating accident",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "murray-river-boat-capsizing",
+   "title": "What does Jarman Impey's death mean for Hawthorn and the AFL?",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "murray-river-boat-capsizing",
+   "title": "AFL star’s eerie videos on same river where he died",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "murray-river-boat-capsizing",
+   "title": "Jarman Impey: body believed to be the Hawthorn All-Australian's found after Murray River capsize",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "murray-river-boat-capsizing",
+   "title": "AFL player Jarman Impey killed in boating accident days before friend’s wedding",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "murray-river-boat-capsizing",
+   "title": "'How can this happen?' Teary coach pays tribute as club confirms Hawks star Impey's tragic death",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "murray-river-boat-capsizing",
+   "title": "‘You can’t replace Jarman Impey’: Tearful coach Sam Mitchell speaks after Hawks star’s death",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "murray-river-boat-capsizing",
+   "title": "‘Like a younger brother to me’: Tributes flow for Jarman Impey after his death at 31",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "murray-river-boat-capsizing",
+   "title": "Body found in search for AFL player Jarman Impey who vanished after boating accident",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 95,
+   "story": "murray-river-boat-capsizing",
+   "title": "Jarman Impey: AFL player’s heartbreaking final post before body recovered in Murray River",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 95,
+   "story": "murray-river-boat-capsizing",
+   "title": "Boat-loving AFL star found dead after tragic accident",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 95,
+   "story": "murray-river-boat-capsizing",
+   "title": "Watch 9News Latest Stories - Season 2026 - Football world pays tribute to Jarman Impey after fatal boat tragedy",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 95,
+   "story": "murray-river-boat-capsizing",
+   "title": "Club speaks amid search for missing AFL star",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 95,
+   "story": "murray-river-boat-capsizing",
+   "title": "Jarman Impey: Speedboat ‘snapped in two’ in Murray River as police investigate cause of AFL star’s crash",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 95,
+   "story": "murray-river-boat-capsizing",
+   "title": "Wedding trip ends in tragedy for AFL star",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 95,
+   "story": "murray-river-boat-capsizing",
+   "title": "‘My little brother’: Ex-Power star’s heartbreaking tribute to Impey",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 95,
+   "story": "murray-river-boat-capsizing",
+   "title": "Chad Wingard ‘broken’ by Jarman Impey’s shock death",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "murray-river-boat-capsizing",
+   "title": "Why is the Murray River so dangerous? Australia's deadliest river for drowning, explained",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 95,
+   "story": "murray-river-boat-capsizing",
+   "title": "Body of Jarman Impey recovered after horrific boating accident",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 95,
+   "story": "murray-river-boat-capsizing",
+   "title": "Body of Jarman Impey found after tragic boating accident",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 95,
+   "story": "murray-river-boat-capsizing",
+   "title": "AFL star Jarman Impey’s body found after horror boating accident on Murray River",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 95,
+   "story": "murray-river-boat-capsizing",
+   "title": "Hawthorn, AFL statements after Hawks star named as missing man in Murray River boat accident",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 95,
+   "story": "murray-river-boat-capsizing",
+   "title": "Devastated footy fans pray for Jarman Impey",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 95,
+   "story": "murray-river-boat-capsizing",
+   "title": "AFL player Jarman Impey believed missing after boat capsizes on Murray River near Torrumbarry",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 95,
+   "story": "murray-river-boat-capsizing",
+   "title": "Jarman Impey: Hawthorn and AFL confirm Hawks star as missing man after boat accident",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 95,
+   "story": "murray-river-boat-capsizing",
+   "title": "‘Vale’ – Jarman Impey found dead following tragic boating accident",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 80,
+   "story": "murray-river-boat-capsizing",
+   "title": "Is an AFL player missing? Man in his 30s missing after boat capsizes on Murray River",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 95,
+   "story": "murray-river-boat-capsizing",
+   "title": "AFL star Jarman Impey missing after boat accident on Murray River",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "murray-river-boat-capsizing",
+   "title": "When does the Murray River search resume? Search for missing man near Torrumbarry due back on Tuesday",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "murray-river-boat-capsizing",
+   "title": "Is the Murray River in NSW or Victoria? Why NSW Police are leading the Torrumbarry boat search",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 95,
+   "story": "murray-river-boat-capsizing",
+   "title": "Who Was Jarman Impey? AFL Star's Death Confirmed In Boat Tragedy As Wife's Devastating Photo Emerges",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 95,
+   "story": "murray-river-boat-capsizing",
+   "title": "Hawthorn star Jarman Impey dies after Murray River boat capsizes",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 100,
+   "story": "murray-river-boat-capsizing",
+   "title": "Video: Boat of Jarman Impey that was reportedly capsized in Murray River",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 90,
+   "story": "murray-river-boat-capsizing",
+   "title": "Video: AFL star Jarman Impey takes his boat out for fun on the water",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "hms-glasgow-fire-flooding",
+   "title": "HMS Glasgow Frigate Suffers Flooding at BAE Systems Shipyard in Scotland",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "hms-glasgow-fire-flooding",
+   "title": "Type 26 City-Class Frigate: How Powerful Is Britain’s New Warship?",
    "us": false
   }
  ],

@@ -424,6 +424,41 @@
   "topic": "American Heritage collision, New Orleans",
   "us": true
  },
+ "american-queen-scrapping": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-29T11:47:08+00:00",
+  "headlines": [
+   "Scrapping Underway for American Queen"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-29T11:47:08+00:00",
+  "latest": {
+   "link": "https://cruiseindustrynews.com/cruise-news/2026/12/scrapping-underway-for-american-queen/",
+   "published": "2026-12-29T11:21:37+00:00",
+   "title": "Scrapping Underway for American Queen"
+  },
+  "link": "https://cruiseindustrynews.com/cruise-news/2026/12/scrapping-underway-for-american-queen/",
+  "names": [
+   "American Queen"
+  ],
+  "one_line": "The historic steamboat American Queen is being scrapped in Louisiana.",
+  "recent": [
+   {
+    "published": "2026-12-29T11:21:37+00:00",
+    "source": "Cruise Industry News",
+    "trade": true
+   }
+  ],
+  "score": 40,
+  "sources": [
+   "Cruise Industry News"
+  ],
+  "title": "Scrapping Underway for American Queen",
+  "topic": "American Queen scrapping",
+  "us": true
+ },
  "ancient-shipwreck-discovery": {
   "alerted": null,
   "big_sent": false,
@@ -2606,14 +2641,15 @@
   "eff": 45,
   "first_seen": "2026-12-29T01:03:29+00:00",
   "headlines": [
-   "After a Sudden Sinking, China Warns of Risk of Bulk Cargo Liquefaction"
+   "After a Sudden Sinking, China Warns of Risk of Bulk Cargo Liquefaction",
+   "China warns of cargo liquefaction risks after bulker sinking"
   ],
   "hot": null,
-  "last_seen": "2026-12-29T01:03:29+00:00",
+  "last_seen": "2026-12-29T11:47:08+00:00",
   "latest": {
-   "link": "https://maritime-executive.com/article/after-a-sudden-sinking-china-warns-of-risk-of-bulk-cargo-liquefaction",
-   "published": "2026-12-29T00:35:00+00:00",
-   "title": "After a Sudden Sinking, China Warns of Risk of Bulk Cargo Liquefaction"
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZk5QdmxuZUFfWlNVaHhkc3BudENsZnhZOU9pVzFTdHdtVnBzcGhxZHBxeF9DQnpxd29VbUtFb2NTN2lWSjBOWnpURDVfZmNSR0FrQWVQbFZhZW1fYXBxUXFFdVVaRFBvUGJKTzBKOTBuNWZzWWlnZ0s3c2NlcG8wdEN3V1MyeDFTSU41dA?oc=5",
+   "published": "2026-12-29T11:02:48+00:00",
+   "title": "China warns of cargo liquefaction risks after bulker sinking"
   },
   "link": "https://maritime-executive.com/article/after-a-sudden-sinking-china-warns-of-risk-of-bulk-cargo-liquefaction",
   "names": [],
@@ -2623,11 +2659,17 @@
     "published": "2026-12-29T00:35:00+00:00",
     "source": "The Maritime Executive",
     "trade": true
+   },
+   {
+    "published": "2026-12-29T11:02:48+00:00",
+    "source": "safety4sea",
+    "trade": false
    }
   ],
   "score": 45,
   "sources": [
-   "The Maritime Executive"
+   "The Maritime Executive",
+   "safety4sea"
   ],
   "title": "After a Sudden Sinking, China Warns of Risk of Bulk Cargo Liquefaction",
   "topic": "Bulker cargo liquefaction warning",
@@ -3279,30 +3321,20 @@
   "first_seen": "2026-12-28T21:38:16+00:00",
   "headlines": [
    "Another coastal storm hits Hampton Roads",
-   "STORM WATCH: Terrible winds leave tens of thousands without power as the nor'easter intensifies this evening"
+   "STORM WATCH: Terrible winds leave tens of thousands without power as the nor'easter intensifies this evening",
+   "Thousands lose power across Central Virginia as strong winds bring down trees, power lines"
   ],
   "hot": null,
-  "last_seen": "2026-12-29T02:31:38+00:00",
+  "last_seen": "2026-12-29T11:47:08+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNVjZnV3J4cmthcHNuanFkeFVmYUp2Rmk1WFk4c1pZc1RGdE5FU3RwU1k5ai1nTU9VdFhTNTZHQVQzZUQzLUFWb1BVSXRsYWVCdGRtbmtyQTFLS1lkdWZmeTBKZ2JXTXhKaFRrMUwwd1FnYVFuVlllWmx1YkFOMzVUcS1ucnJBSTVEWjE3NklvRXk1ZFkzbEFkc05BZHBwdm9DNlFoMnBZODl0Wm4wNXhlR1kzY2ZocUdGRXV4dTVpTlR1MmF0eUsyQVVjVldaZVUxb1Jad09MQkhsMlpTQ3AxRXZIQWRiaUhicDdkX1dWalJ0b2pndnc?oc=5",
-   "published": "2026-12-28T21:36:38+00:00",
-   "title": "STORM WATCH: Terrible winds leave tens of thousands without power as the nor'easter intensifies this evening"
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPSHJQdFpMeEpWdWZHM2dNOHRaaDJwYVJZaXFEXzd0MDkwSzRhMEFoTnlRNkZCZmVHanNkNDlESEFHZE1TZ3gyWnNSbnlVTWEzQXZzQ2hIQ2lLV1lWTExycmRCSFFhbl9EZlN4X2NRdjIxbVllVzR5UlNnMGdjbzV0MzNqajlweTMxZktDdEctbGZhNFhoQlB6ajB0MGNlb1lkanlKNzZtSUN2N2NNSmRDVFUyR09ZUVlkNE9Ec181XzVfX1JsSUx6dWtkQ2VTckVqU08zNlFxQU9iUXFKc3V3NA?oc=5",
+   "published": "2026-12-28T21:46:23+00:00",
+   "title": "Thousands lose power across Central Virginia as strong winds bring down trees, power lines"
   },
   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVEVocVluS3lIV1NnNXBzTVBfUUFrUHNDSEFCZXVIbjZYR1Q4T09VSnB2R2ZNdXl1MXIzY1l6dWNENGRhRTJKVHJ4Rk5NdW0yVUt0cF91OVpVYktEUDE4eEhUSUpaNzlyMTgtUmFLekRGVHl5UG9SVmI4bW1Dd1hjakc2SDAxVU04ZFFfcEpGYzd1Y2p5VFRHTTAwaW5NN3M?oc=5",
   "names": [],
   "one_line": "A coastal storm has impacted the Hampton Roads area.",
-  "recent": [
-   {
-    "published": "2026-12-28T15:04:44+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   },
-   {
-    "published": "2026-12-28T21:36:38+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
+  "recent": [],
   "score": 30,
   "sources": [
    "NewsBreak: Local News & Alerts"
@@ -4427,24 +4459,24 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-29T10:58:29+00:00",
+  "brk_at": "2026-12-29T11:47:08+00:00",
   "brk_score": 65,
   "eff": 65,
   "first_seen": "2026-12-24T05:32:48+00:00",
   "headlines": [
-   "Four Malaysians detained in China after 230kg suspected cocaine found on yacht on Christmas day",
    "Shadowy Tug Seized After Leaving West Africa with 1.5 Tonnes of Cocaine",
    "Spanish authorities seize 1.5 tonnes of cocaine from tug that sailed from Ghana",
    "China Coast Guard finds 230 kilograms of suspected cocaine aboard disabled Malaysian yacht",
    "Gambia-Registered Vessel Seized With 1,500kg Of Cocaine",
-   "1,500kg cocaine seizure: Krebs Geo did not load or offload cargo at Takoradi Port – NACOC insists"
+   "1,500kg cocaine seizure: Krebs Geo did not load or offload cargo at Takoradi Port – NACOC insists",
+   "Now on FilmOn: 1.3 Tonnes of Cocaine Seized Off Pedernales in Caribbean Bust"
   ],
   "hot": null,
-  "last_seen": "2026-12-29T11:17:56+00:00",
+  "last_seen": "2026-12-29T11:47:08+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWEJkRkVSbjJlMzdFRGU2UUVwNzFpOUVVOXRJQkJsQklrNFEwQnlfU1BvamIyX2hybzhvUENTZFhqMTdBdzQwb1lucHFpbV9TMm1kbmlMdndPeUZVV251RmhhN2lKMHNRRXJCSlVudkVNdHphQXlzaUlTMlk4S2RjSllBeGZrSWJpS3dBU1dibUpNMWtxOVHSAZQBQVVfeXFMTmk4cDV6UWJhU25DdDJiNzlXTl9qTk5wQmFaVkVVaDF4UzB1Nk1GU3A2R1B0c3BPSmlYdllmQ3RRX081UEttbjFVaER2aEpiTnpmQWd2djQ1X09PNHRmM3UzU2twVHJVMjByWlhRM2xvVTcwTkd1NGlKZmU4NW5haXM3cXJudWp3ZHI0RzkwYXlCVFZCTA?oc=5",
-   "published": "2026-12-29T11:05:00+00:00",
-   "title": "1,500kg cocaine seizure: Krebs Geo did not load or offload cargo at Takoradi Port – NACOC insists"
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeUVyY3MwWHdQYWhjSmRJN0Z3UVpEbFJuX1VXd1M4MDNQRWxuNV93eFl4Q293MGtrd29La0tfd1FreE1aWTNfTDdwVDNfY0s0UTg2eUtXczl2QzVZY2hzazlpVkVTakFtU19yUzJvQlg3bnM2TUpROHo4dFB6LUhXYlpESlhBM3h0RUxheWlZZ21xbldsRFJ5U0JjM0tiVGY3WGtKb1AxVTlpT3Nad2hMMGVxR3NFRlU?oc=5",
+   "published": "2026-12-29T11:19:37+00:00",
+   "title": "Now on FilmOn: 1.3 Tonnes of Cocaine Seized Off Pedernales in Caribbean Bust"
   },
   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOYlNwNWVkZkVJam96Mi1Ld3ZYWnlCWFZBRFc3NERBbVpyOFFaZVhCMmxDTVFzQVdxOS1sbmRMRkd0Ri1KbU5YcjRzbm9ZZ1o2eUlIUm9TQnRUWkltUkVJRV9ZN1dHLWRYbU9ZOHpwYnN0d1pHbm5LRE9WOUliV2pJeEpDTFFpMzVnZ3NBSEFJajk5VzIwbTlJTHh6VFJHSTJnaXMyU2NaR1dHWW84MGNrcE8xa1Q2dFJrM3hOTmdBOWx5elNXZ215dUI0Qk5NVDTSAdQBQVVfeXFMTk1ielBSTk1WSWEySUJ3bE5FUXUwOEhWc3FVbkU2ZHRSTWNESlh5clFDdzBENVFXOGpkX1VTRWhSWGNlT1Rzc1Z6M1BCcWRza2xfZlREQmp4c0NVMDF4OE1TbEVXZk1QYm44RzJLdFpGUTJ0WEZ6Z2lTR0NmUWV0VXpRbjBIUENtUHlmXzYwcFRQdHNnWnJzWkk2d0R2MmVCNTlwU2N3OERySTN4X05Zd0Q3aXplOVVGZEpkNnRyLXRiRldsamtKbVBQLTcxWm1rY2VCYWk?oc=5",
   "names": [
@@ -4481,6 +4513,11 @@
     "published": "2026-12-29T11:05:00+00:00",
     "source": "Modern Ghana",
     "trade": false
+   },
+   {
+    "published": "2026-12-29T11:19:37+00:00",
+    "source": "Shockya",
+    "trade": false
    }
   ],
   "score": 65,
@@ -4514,7 +4551,8 @@
    "GMA Network",
    "The Maritime Executive",
    "Baird Maritime",
-   "standard.gm"
+   "standard.gm",
+   "Shockya"
   ],
   "title": "Mexico seizes massive amount of cocaine in Pacific as Sheinbaum steps up crackdown",
   "topic": "Maritime drug seizure",
@@ -5531,24 +5569,24 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-29T08:31:33+00:00",
+  "brk_at": "2026-12-29T11:47:08+00:00",
   "brk_score": 45,
   "eff": 45,
   "first_seen": "2026-12-24T05:32:48+00:00",
   "headlines": [
-   "Highway 11 closed between Pendleton and Milton-Freewater due to dust from wildfires",
    "Vehicle fire on Wisconsin highway causes temporary exit ramp closure",
    "Video Shows Agape Gospel Band Members Repairing Damaged Rim Hours Before Fatal Crash",
    "Disastrous conditions lead to multiple strandings, spinouts, crashes on Northern California roads",
    "Big rig hits barrier on southbound 710 in Long Beach, Long Beach CA",
-   "Jinja Woman MP Injured, Personal Assistant Killed in Buikwe Road Crash"
+   "Jinja Woman MP Injured, Personal Assistant Killed in Buikwe Road Crash",
+   "Caught On Camera: Car Plunges From Elevated Parking Area Into Narrow Pedestrian Walkway As Man Narrowly Escapes Being Hit; Watch Shocking CCTV Footage"
   ],
   "hot": null,
-  "last_seen": "2026-12-29T10:19:36+00:00",
+  "last_seen": "2026-12-29T11:47:08+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcVFNWm5tQk9sVU84ZXFtT0E3OGZhNjF5U2Z2Tm41dFdxbEE4X0lVRUg0dm93aGttYmFRbGtzT2Y4dVpNTTQ3Q01KZUhxd3AxUWsyZDdLNnNGZUxaUjBpUjl3NldlWG95THNfaE83azJISFlZQnFQZ05WNzhkYThTQVBkQUM2U2JBbFJ0UWRUZnJNaDhzanc?oc=5",
-   "published": "2026-12-29T03:46:41+00:00",
-   "title": "Video Shows Agape Gospel Band Members Repairing Damaged Rim Hours Before Fatal Crash"
+   "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQRzV1TVlGajY0VG0tdFhnSVA0aXkxT2NILWU1TVpESm1reDhhWEx4Z043NWtRSVk2WmtoY3lHTnlhVk1JRmxZVEhjcnQ5OVlRMGNPME5wazhOVHBpNV9MVlJDdXhjNzRNejRaMV9DbWJnbWt5cXBsNElxSzFSdklpZk9kQWtGMldNb0gtZnNiYjJ2NThaS2RCMXBtemJOV3QtSXF1aHJ6MEdhc0w3S2FrdExHVzloNk1oQTExWGFrWVNreTRHU3V2NzR3c2NjLUJlaXdfdU95RV8zb044SFZxcFRUTVR3R2tpV2NJT2xtOGY5YTRsMmlOWjFneWlud2FqcVNnOEtYMGNpd2xESmtKb0NNR2ZNb2tmM0hfbUpfTnlGdw?oc=5",
+   "published": "2026-12-29T08:39:40+00:00",
+   "title": "Caught On Camera: Car Plunges From Elevated Parking Area Into Narrow Pedestrian Walkway As Man Narrowly Escapes Being Hit; Watch Shocking CCTV Footage"
   },
   "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNdER0YWV4ZUJlZjVReTdVRW11a2dkV0c0RGNhaWI3dzdxYWdSU2s4bEVtUllVd0l4UFJLOEJMTXlPM1Y4Y1ZRMmVCUjlZZW51QVhjRzlEV1g3UUJWVVNLRkZBWk1Bdkl0QzJpemxyb19tbjAtaE9VU1VUd3JUU241dmhrb21BVVVjYWVETGcxbTFWNUMzNUtNUFNIbF8tVjNBejVIQVBaVkQ0STJERzFhNExLcWpvbnVWU0daY1c5NVZzZE1CWDdrNE5rX2NIMVZHa0VTNFd1MnltU1J5ZXd3eEpwTGVpQlhSaFUtNkxPamUzOW9tdC05WEV2M2c5VmVPU0xydTk5Tlk0S1lEUjc3RmFRMGFFRlRfekZZUzhBNXlXdGlfVGRjNjU2dUl0Y2hNc2J4dg?oc=5",
   "names": [
@@ -5570,11 +5608,15 @@
     "published": "2026-12-29T01:46:39+00:00",
     "source": "NewsBreak: Local News & Alerts",
     "trade": false
+   },
+   {
+    "published": "2026-12-29T08:39:40+00:00",
+    "source": "The Sunday Guardian",
+    "trade": false
    }
   ],
   "score": 45,
   "sources": [
-   "WYFF",
    "San Luis Obispo Tribune",
    "Newport Dispatch",
    "NDTV",
@@ -5613,7 +5655,8 @@
    "WPXI",
    "NewsBreak: Local News & Alerts",
    "Pulse Kenya",
-   "ChimpReports"
+   "ChimpReports",
+   "The Sunday Guardian"
   ],
   "title": "WATCH VIRAL VIDEO: Gas Tanker Erupts Into Massive Fire After Truck Crashes Into It on Mathura-Gwalior Highway, Two Drivers Injured as Flames Bring Traffic to a Halt!",
   "topic": "Highway accident",
@@ -5740,24 +5783,24 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-29T07:18:21+00:00",
+  "brk_at": "2026-12-29T11:47:08+00:00",
   "brk_score": 85,
   "eff": 85,
   "first_seen": "2026-12-27T00:42:48+00:00",
   "headlines": [
-   "Royal Caribbean Guest Accounts Getting New Security Rules in 2027",
-   "New embarrassment for Royal Navy as new warship floods before it has left the dock",
    "UK Probes Flooding of First Type 26 Frigate HMS Glasgow at Shipyard",
    "Fire service called to bail out Navy warship as it floods while in dock",
    "Royal Navy Investigates Water Ingress on Under Construction Frigate",
-   "Water ingress reported on drydocked Royal Navy frigate in Scotland"
+   "Water ingress reported on drydocked Royal Navy frigate in Scotland",
+   "HMS Glasgow Frigate Suffers Flooding at BAE Systems Shipyard in Scotland",
+   "Type 26 City-Class Frigate: How Powerful Is Britain’s New Warship?"
   ],
   "hot": "hms-glasgow-fire-flooding",
-  "last_seen": "2026-12-29T07:18:21+00:00",
+  "last_seen": "2026-12-29T11:47:08+00:00",
   "latest": {
-   "link": "https://www.bairdmaritime.com/security/incidents/accidents/hms-glasgow-water-ingress-investigation",
-   "published": "2026-12-29T07:09:10+00:00",
-   "title": "Water ingress reported on drydocked Royal Navy frigate in Scotland"
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZE5NbC1iSzVWR013ZUZ1NDdWMWVhUE5PdjZQRVRWdHF1Q2dxS21sazdyWWZlZ3dRZ2dVMmsycmVrZ1VwT3hpWnZFbW1xODFoVUpDZWlJaDZHZi1aWTF1RDVuTXlWc09fSnlrdVhNTi05QmRsLTQ2b2lnSmdzX09HZlFkbUotVzQ?oc=5",
+   "published": "2026-12-29T11:20:27+00:00",
+   "title": "Type 26 City-Class Frigate: How Powerful Is Britain’s New Warship?"
   },
   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5EdEh5UTAya1JXWVdzUExvbTFOcDhjOE45YzRmRG54Ry1hVllhbk5lTFk2NGJtbWRwWWdqWExaOVRoQWl5MWc5dlBFekVjdG1GelFFRUJwMlpHeUE?oc=5",
   "names": [
@@ -5766,14 +5809,19 @@
   "one_line": "Fire crews were called to the Royal Navy warship HMS Glasgow after reports that the vessel was taking on water while in port.",
   "recent": [
    {
-    "published": "2026-12-28T19:44:11+00:00",
-    "source": "The Maritime Executive",
-    "trade": true
-   },
-   {
     "published": "2026-12-29T07:09:10+00:00",
     "source": "Baird Maritime",
     "trade": true
+   },
+   {
+    "published": "2026-12-29T10:15:22+00:00",
+    "source": "Data Portuaria",
+    "trade": false
+   },
+   {
+    "published": "2026-12-29T11:20:27+00:00",
+    "source": "Defense Feeds",
+    "trade": false
    }
   ],
   "score": 85,
@@ -5811,7 +5859,9 @@
    "The Defense Post",
    "PressReader",
    "The Maritime Executive",
-   "Baird Maritime"
+   "Baird Maritime",
+   "Data Portuaria",
+   "Defense Feeds"
   ],
   "started": "2026-12-22T14:22:17+00:00",
   "title": "Fire crews called after Royal Navy warship HMS Glasgow takes on water",
@@ -7879,15 +7929,15 @@
   "eff": 65,
   "first_seen": "2026-12-27T10:38:15+00:00",
   "headlines": [
-   "Fire chief's heroic West Melton mission in 40-year-old truck",
    "Pets rescued from Kansas house fire",
    "Family recalls history of popular department store lost in Fort Valley fire",
    "Building a 'major loss' after Cross Plains fire",
    "Two Fresno restaurants damaged after suspected grease fire; sprinklers stop spread",
-   "One Person Injured in Deary House Fire"
+   "One Person Injured in Deary House Fire",
+   "Multiple fire units dispatched to house fire, Marietta GA"
   ],
   "hot": null,
-  "last_seen": "2026-12-29T11:17:56+00:00",
+  "last_seen": "2026-12-29T11:47:08+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPLWREcGpVSnZwaTJaS1NmUTd1aDBuRllMaXFwaXVYUWRFa01Jcjg0Sk9VYUx2Z05ETXBqc0hmNUt5am9NajF3NlVzZ0ltVTFrQjRDYkxVd2hucjZiSE9odHB3cnFMN2tHUzJQcTctUzlMZTNjTkoxYjRyRXU5ZlNESGY5d2lPRmgySTJ0YXNnR1RKNnNYS2dycFIxSTRtWktYSklZWHJvbFUxeEVUNnZCV1hCVmU1VGRyODBZdjhfMjFFMFdl?oc=5",
    "published": "2026-12-29T06:03:12+00:00",
@@ -7897,16 +7947,6 @@
   "names": [],
   "one_line": "A fire broke out on a cruise ship currently under construction at the Fincantieri shipyard in Italy.",
   "recent": [
-   {
-    "published": "2026-12-28T23:38:38+00:00",
-    "source": "theislanderonline.com.au",
-    "trade": false
-   },
-   {
-    "published": "2026-12-28T23:43:58+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   },
    {
     "published": "2026-12-29T02:16:49+00:00",
     "source": "1News",
@@ -8220,39 +8260,30 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-28T21:38:16+00:00",
+  "brk_at": "2026-12-29T11:47:08+00:00",
   "brk_score": 50,
   "eff": 50,
   "first_seen": "2026-12-28T18:23:12+00:00",
   "headlines": [
    "Cleanup underway after luxury yacht partially sinks in Lunenburg",
    "Crews working to recover 29-metre yacht submerged at Lunenburg Shipyard",
-   "Breaking News: Nova Scotia's largest privately owned yacht sinks in Lunenburg on Boxing Day; Capt Boutilier Talks"
+   "Breaking News: Nova Scotia's largest privately owned yacht sinks in Lunenburg on Boxing Day; Capt Boutilier Talks",
+   "Salvage crews lift sunken 29-metre yacht in Lunenburg Harbour"
   ],
   "hot": null,
-  "last_seen": "2026-12-28T21:38:16+00:00",
+  "last_seen": "2026-12-29T11:47:08+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQmVvNkNnLVBGaTJlN2tQUjhEWlc3VmpvcG44WlFhMFk1endZMHZPaXRKV1dqZjZjZzJhXzgxQzc2MjZjb21kODhBREJWNFZMRXlUUVpYbHBNQjVkNlNYR25Dd2EzMThhZENLSnF5dk5TVHFfUmVMOFFORHNpYzNHRGxhVW1hcXJJQ1hBT2F6UVZveVAwNjBha2JjcGY?oc=5",
-   "published": "2026-12-28T18:16:55+00:00",
-   "title": "Cleanup underway after luxury yacht partially sinks in Lunenburg"
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZkJOSkhUT2ZUVGhlX0Q3d3dnSWJXSFpZY0s2VlBSdkx1enphWGRiRlFwUnhwbXNaOFdKZTJncGxaQ1pUTlVFMzVFdGE4cjBIcDhubzBrcGdOZ2dnWXNEWGp6TWZpRV9FNTRoMFRubkFIb1pRaG9KS3VUT09CcGhjWHBPSWctcjZhVFlQRC1qZlUzRmRxMGlCaF9ZalZydjM4eS12ekZUSQ?oc=5",
+   "published": "2026-12-29T11:40:54+00:00",
+   "title": "Salvage crews lift sunken 29-metre yacht in Lunenburg Harbour"
   },
   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQmVvNkNnLVBGaTJlN2tQUjhEWlc3VmpvcG44WlFhMFk1endZMHZPaXRKV1dqZjZjZzJhXzgxQzc2MjZjb21kODhBREJWNFZMRXlUUVpYbHBNQjVkNlNYR25Dd2EzMThhZENLSnF5dk5TVHFfUmVMOFFORHNpYzNHRGxhVW1hcXJJQ1hBT2F6UVZveVAwNjBha2JjcGY?oc=5",
   "names": [],
   "one_line": "A luxury yacht partially sinks in Lunenburg.",
   "recent": [
    {
-    "published": "2026-12-28T18:16:55+00:00",
-    "source": "Halifax Herald",
-    "trade": false
-   },
-   {
-    "published": "2026-12-28T17:28:57+00:00",
-    "source": "CBC",
-    "trade": false
-   },
-   {
-    "published": "2026-12-28T17:04:11+00:00",
-    "source": "The Macdonald Notebook",
+    "published": "2026-12-29T11:40:54+00:00",
+    "source": "Dosya Haber",
     "trade": false
    }
   ],
@@ -8260,7 +8291,8 @@
   "sources": [
    "Halifax Herald",
    "CBC",
-   "The Macdonald Notebook"
+   "The Macdonald Notebook",
+   "Dosya Haber"
   ],
   "title": "Cleanup underway after luxury yacht partially sinks in Lunenburg",
   "topic": "Yacht sinking",
@@ -9072,88 +9104,178 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-29T11:17:56+00:00",
-  "brk_score": 75,
+  "brk_at": "2026-12-29T11:47:08+00:00",
+  "brk_score": 100,
   "checked_old": null,
   "eff": 65,
   "first_seen": "2026-12-28T21:38:16+00:00",
   "headlines": [
-   "AFL: Jarman Impey's body found after boat capsizes on river",
-   "Police blame 'antisocial jet ski behaviour' for deaths as victim remembered",
-   "Hawthorn star Jarman Impey confirmed dead after boating accident",
-   "Man believed to be AFL star missing after Murray River boat capsize",
-   "AFL star missing after boat accident on Murray River",
-   "AFL star's body found after boat capsizes on river"
+   "When does the Murray River search resume? Search for missing man near Torrumbarry due back on Tuesday",
+   "Is the Murray River in NSW or Victoria? Why NSW Police are leading the Torrumbarry boat search",
+   "Who Was Jarman Impey? AFL Star's Death Confirmed In Boat Tragedy As Wife's Devastating Photo Emerges",
+   "Hawthorn star Jarman Impey dies after Murray River boat capsizes",
+   "Video: Boat of Jarman Impey that was reportedly capsized in Murray River",
+   "Video: AFL star Jarman Impey takes his boat out for fun on the water"
   ],
   "hot": "murray-river-boat-capsizing",
-  "last_seen": "2026-12-29T11:17:56+00:00",
+  "last_seen": "2026-12-29T11:47:08+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPV2J2LU1UTkFYU0pJLWg1MkRLaXAwbTZpdHlCMC1KVGotdGNmUS1WTHVqOVlibWU5cndfWjNvVHRoSTNMbnlDdHZNWWJzNEZfdnVXbW1VY2trQUQ1am5lNm9WaFRuYzllckJqMXJFODItZ0VlZ1VvQVBVWjdDc3AyUHYzNDE3X09aVVM3cExBb2M2Q1BNdkYyUVJ1WkQ1TjRETW0yZjZmZXQ1elN1aUZnVmhET0I5Rl90TkI1Sm9tOHpGQTI5MUFkekZod2tzSEZNemc5ZmNDUlJlYTI4ZE83cEdxY3otT1hsa0tKcHZmaWM1SW9XdjZwaGZ1Q29sWkFtOXZYOA?oc=5",
-   "published": "2026-12-29T08:26:15+00:00",
-   "title": "AFL world mourns loss of irreplaceable star"
+   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOei1EVlJXR0RLV1dsdDlkRlVaTEcwWVZUVEJLRVBNZS1tQzgwREVwVkwtWGd2N1hueWNqUUNVNDk5eVl5Ui1vRHY2b1VDanhSa1RLbTFBU3ZGWVlSZFZWcEROU0lDa3JWMlc0VmNoTGhqaWU2M1EwMFRpWFJRdTVZVFRjUFdmVlA4OWkzMFZXR0t5XzNJbmEzaENTbU1OdHFfS1pkb3QxZk1NcW0wTGtPZFJlSlpDX29EWS15RjE3MnlBYVBiQU54Vml3cnVsbWdERFN5V29QVEtsZHlMWUJfTDQwTlc1cm5YbmwyNWtSTXZZN29hODdVOU9uTm8zOEU4NkU1OXRR?oc=5",
+   "published": "2026-12-29T11:34:26+00:00",
+   "title": "Family’s heartache as wreckage of Impey’s boat revealed"
   },
-  "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNQnFiY3hxS1AzS3NJZ0g5MW0wNlFjUDdfcWg0cUI3RGM3OHlFRkE1MkRzLUJaWXVlM0MyelpTeV83TmJfa0F5eUJVOHRSWjZ2NTd3MU1xSW4ySjVWV3ZncmNmcEp6R3Rrd2ZxVTJsLVZiOUs2Y0JBbWMwa0x2dEYyaHY2SjRxcmw3dVQzcDBlWmlhUzdJUXVEMU43S3NxNlRadFhVVFIzZ2JNUWlpXzMxNkw1THNjRVZfNDg4X3NLeEgxSXRkSEM2cUJNbjctYWU3bGE1VFVnNUl2UTZqaVFRQU5n0gHnAUFVX3lxTE9rMHRJMTR4alNYV3dYMkJuaHVLVE1mZ0dpaHd1aFdEMG9wZkk4TUNCTjd3S3IybHZhNkZ1RldtUl9OdVBUSVJfYUdfWGVRWjI0T3psb0JtajU2NGpxNFFSN3VpN3B1dnVIZjlTVDA0SmNOajdfMWo0cTk5WU41S1BpLTdBZ0ZjRUQ5RTNaVzhNTnNSTHNzSWhuMkl2WHdPcHlEQmUzUHhQTXNWbi1ESmRINksxSGlXRXByNVJ2NlRBOGEzTzFKTXcyYWkwSm1UMVQ1b0FRYlh3UkNFdlNzekhTVmZSZjlkRQ?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQS05pdVU2VUZnS3ZERzdmTWJmbGxjc1dfMWpDU3FicDd3UERidFRUbzJVcC1odHppMTFxZExrM1VBVEJrbnU2bDBoOTh5WjBkUkhQWG55Q1NEcmR2ZU1qZlNoTHA1UWx2M0djWkdwQWFqNnZpb21qU1lLbHp1ZHRpZ1pIY283TkhLRy15NE8wTWdvNjZNZTBlMjhZTnAydm1qSVpMTXNEemJRSm5NR1hNQUN2aUFrT0RFdjU5SVRSMHU?oc=5",
   "names": [
-   "Jarman Impey"
+   "Jarman Impey",
+   "Sam Mitchell"
   ],
-  "one_line": "The body of Jarman Impey has been recovered following a search after a boat accident.",
+  "one_line": "Footage emerges of the speedboat involved in the fatal accident of Jarman Impey.",
   "recent": [
    {
-    "published": "2026-12-29T06:36:00+00:00",
-    "source": "New York Post",
+    "published": "2026-12-29T07:30:57+00:00",
+    "source": "Fox Sports",
     "trade": false
    },
    {
-    "published": "2026-12-29T08:26:15+00:00",
-    "source": "The Weekly Times",
+    "published": "2026-12-29T00:28:40+00:00",
+    "source": "WAtoday",
     "trade": false
    },
    {
-    "published": "2026-12-29T00:57:00+00:00",
+    "published": "2026-12-29T01:08:42+00:00",
+    "source": "Nine.com.au",
+    "trade": false
+   },
+   {
+    "published": "2026-12-29T03:13:09+00:00",
+    "source": "The Canberra Times",
+    "trade": false
+   },
+   {
+    "published": "2026-12-29T08:00:35+00:00",
+    "source": "9Now",
+    "trade": false
+   },
+   {
+    "published": "2026-12-28T23:56:48+00:00",
+    "source": "News.com.au",
+    "trade": false
+   },
+   {
+    "published": "2026-12-29T09:26:00+00:00",
     "source": "The West Australian",
     "trade": false
    },
    {
-    "published": "2026-12-29T04:01:07+00:00",
-    "source": "Around Prague",
+    "published": "2026-12-29T02:17:00+00:00",
+    "source": "Toowoomba Chronicle",
     "trade": false
    },
    {
-    "published": "2026-12-29T02:12:33+00:00",
-    "source": "Sport Nation",
+    "published": "2026-12-29T07:47:32+00:00",
+    "source": "Adelaide Now",
     "trade": false
    },
    {
-    "published": "2026-12-29T01:58:06+00:00",
-    "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+    "published": "2026-12-29T06:59:38+00:00",
+    "source": "The Cairns Post",
     "trade": false
    },
    {
-    "published": "2026-12-29T01:08:36+00:00",
-    "source": "The Courier | Ballarat, VIC",
+    "published": "2026-12-29T04:07:00+00:00",
+    "source": "Toowoomba Chronicle",
+    "trade": false
+   },
+   {
+    "published": "2026-12-29T01:43:57+00:00",
+    "source": "Zero Hanger",
+    "trade": false
+   },
+   {
+    "published": "2026-12-29T01:10:00+00:00",
+    "source": "National Indigenous Times",
+    "trade": false
+   },
+   {
+    "published": "2026-12-29T03:05:32+00:00",
+    "source": "CODE Sports",
+    "trade": false
+   },
+   {
+    "published": "2026-12-29T00:48:28+00:00",
+    "source": "The Daily Telegraph",
+    "trade": false
+   },
+   {
+    "published": "2026-12-29T00:41:58+00:00",
+    "source": "Gold Coast Bulletin",
+    "trade": false
+   },
+   {
+    "published": "2026-12-29T01:18:03+00:00",
+    "source": "2GB",
+    "trade": false
+   },
+   {
+    "published": "2026-12-29T09:27:05+00:00",
+    "source": "BollywoodShaadis",
+    "trade": false
+   },
+   {
+    "published": "2026-12-29T01:02:20+00:00",
+    "source": "Periskopi",
+    "trade": false
+   },
+   {
+    "published": "2026-12-29T08:04:32+00:00",
+    "source": "Daily Mail",
     "trade": false
    }
   ],
-  "score": 75,
+  "score": 100,
   "sources": [
-   "Around Prague",
-   "The New Daily",
-   "The Australian",
-   "National Indigenous Times",
-   "The Canberra Times",
-   "https://aapnews.aap.com.au/",
-   "KarloBag.eu",
-   "SMH.com.au",
-   "Daily Mail",
-   "New York Post",
-   "The Weekly Times",
    "The West Australian",
    "Sport Nation",
    "ABC News & Headlines – Australian Broadcasting Corporation",
    "7NEWS",
-   "The Courier | Ballarat, VIC"
+   "The Courier | Ballarat, VIC",
+   "Herald Sun",
+   "BBC",
+   "NewsBreak: Local News & Alerts",
+   "dukagjini.com",
+   "Nacionale",
+   "News.com.au",
+   "The Guardian",
+   "Flashscore.com",
+   "Yahoo News Australia",
+   "Pedestrian TV",
+   "Geelong Advertiser",
+   "SBS",
+   "The Nightly",
+   "News24",
+   "1News",
+   "PerthNow",
+   "NZ Herald",
+   "inkl",
+   "Nine.com.au",
+   "Fox Sports",
+   "Brisbane Times",
+   "WAtoday",
+   "9Now",
+   "Toowoomba Chronicle",
+   "Adelaide Now",
+   "The Cairns Post",
+   "Zero Hanger",
+   "CODE Sports",
+   "The Daily Telegraph",
+   "Gold Coast Bulletin",
+   "2GB",
+   "National Indigenous Times",
+   "BollywoodShaadis",
+   "Periskopi",
+   "Daily Mail"
   ],
-  "title": "Jarman Impey: AFL star’s body found in tragic end to police search following boat accident on Murray River",
+  "title": "Video: Boat of Jarman Impey that was reportedly capsized in Murray River",
   "topic": "Murray River boat capsize",
   "us": false
  },
@@ -9704,15 +9826,15 @@
   "eff": 35,
   "first_seen": "2026-12-25T18:08:07+00:00",
   "headlines": [
-   "Christmas cheer behind bars",
    "Eker Group Scales Up 3D Printing for Components up to 12 Meters Long",
    "Norwich weather driving people inside and boosting business for indoor golf",
    "Loose deer reported near softball complex, Rome GA",
    "Bodies of 13 Workers Killed in Sharjah Bus Crash Sent to Pakistan, India",
-   "Repsol kicks off P&A programme offshore Spain"
+   "Repsol kicks off P&A programme offshore Spain",
+   "Aussie tradie who “pole-axed” Gabriel Medina admits strangling Japanese Olympian Kanoa Igarashi"
   ],
   "hot": null,
-  "last_seen": "2026-12-29T09:30:52+00:00",
+  "last_seen": "2026-12-29T11:47:08+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUVF0QkE5djAyZjlHMEt1U2FDbXRrdDVsSklqbEwyNG9sR0tBWXFFSnJoWFJ2RERpeVFPS3czSVBKUlhXbkJSNjRzWWZCYllqbzR1ai1NNVJaYUpYZ1RqYXdqbUtDRE5rVHZHY0ltbjdVc3JHMGt2Ykx2ZnJsQ1lPUEE0NnhXcjN6cnFqRHNGSG53MFZlOW1BYTFmd0RLSFhuVW9sV1FDY3E?oc=5",
    "published": "2026-12-29T09:12:54+00:00",
@@ -9750,16 +9872,6 @@
     "trade": true
    },
    {
-    "published": "2026-12-28T22:53:02+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   },
-   {
-    "published": "2026-12-28T22:37:36+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   },
-   {
     "published": "2026-12-29T08:39:15+00:00",
     "source": "UrduPoint",
     "trade": false
@@ -9768,11 +9880,15 @@
     "published": "2026-12-29T09:12:54+00:00",
     "source": "Upstream Online",
     "trade": false
+   },
+   {
+    "published": "2026-12-29T04:57:31+00:00",
+    "source": "BeachGrit.com",
+    "trade": false
    }
   ],
   "score": 35,
   "sources": [
-   "NZ Herald",
    "TVLine",
    "Ringside News",
    "Sharjah24",
@@ -9811,7 +9927,8 @@
    "https://www.thetraveler.org/",
    "The Maritime Executive",
    "UrduPoint",
-   "Upstream Online"
+   "Upstream Online",
+   "BeachGrit.com"
   ],
   "title": "Beyond the Sea: -14% Fuel Use for a Chemical Tanker With a 1/4-Scale Kite",
   "topic": "Warhammer game news",
@@ -9855,49 +9972,6 @@
   ],
   "title": "DCA76H050.aspx",
   "topic": "NTSB accident report",
-  "us": true
- },
- "oil-dislodged-1953-shipwreck": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-22T00:45:48+00:00",
-  "brk_score": 45,
-  "eff": -18,
-  "first_seen": "2026-12-22T00:45:48+00:00",
-  "headlines": [
-   "Oil dislodged from 1953 shipwreck prompts big rescue effort of seabirds",
-   "Oiled Birds From 1953 Shipwreck Pass 530"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-22T11:41:18+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPNU1lNENrWWxqRHFVUXpKdFJ4UXpKOXdaT3E5Wk5WZ05DdVBMaHJ4dlRsLW1jNUU2QjBTQ0tacUdLT2lnaHU5X09FT1ZlRXhuQkxUb0VYQ1hEcnBVajdVRVFib2Y3Szc4SG9XbFRla3A0UUNEODNZeHpwOFdWeEFlNWN6clg4a0JnVGVGMWdUNnV2djQteVBQS1NCc2cxUjB6MkZOajdCLW0wOVdYeGllenl3VjV1R19kY1ZIVC1rMFNReUpfZHB1SGZPeDh1RVE2bjFOS0VwVTlNM1p0TnFzWktsN3pVM00?oc=5",
-   "published": "2026-12-22T11:36:34+00:00",
-   "title": "Oiled Birds From 1953 Shipwreck Pass 530"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRm1yZnpPaWlaMVlFaHd4LURXZjZHNS1yOTl5cnpYRGlTZjdEVkRmNFdUMXBZbWJicWZRQlZwVmkwQ0tnWnFfQml3RDV1SFI3YUVZd2oxazNWQm01NmJ6OU1aeVVBYmpfNEtYZkk3WEhycUxpdFh1QlJ2YU83ZThjZFJqLVlYeDhWSW9qNUZGT2xxa1ZYQkZWTU13ekoxMDJxVkRV?oc=5",
-  "names": [],
-  "one_line": "Oil dislodged from a 1953 historical shipwreck triggers a major seabird rescue effort.",
-  "recent": [
-   {
-    "published": "2026-12-21T23:53:00+00:00",
-    "source": "The Guardian",
-    "trade": false
-   },
-   {
-    "published": "2026-12-22T11:36:34+00:00",
-    "source": "Nature World News",
-    "trade": false
-   }
-  ],
-  "score": 45,
-  "sources": [
-   "The Guardian",
-   "Nature World News"
-  ],
-  "title": "Oil dislodged from 1953 shipwreck prompts big rescue effort of seabirds",
-  "topic": "Historic shipwreck oil spill",
   "us": true
  },
  "oman-vessel-accident": {
@@ -10262,35 +10336,37 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-28T22:07:33+00:00",
-  "brk_score": 55,
+  "brk_at": "2026-12-29T11:47:08+00:00",
+  "brk_score": 65,
   "eff": 55,
   "first_seen": "2026-12-28T22:07:33+00:00",
   "headlines": [
-   "Bridge Over Parana River Hit By Barge Tow for Second Time in Three Months"
+   "Bridge Over Parana River Hit By Barge Tow for Second Time in Three Months",
+   "Barge convoy strikes bridge on Paraná River disrupting navigation"
   ],
   "hot": null,
-  "last_seen": "2026-12-28T22:07:33+00:00",
+  "last_seen": "2026-12-29T11:47:08+00:00",
   "latest": {
-   "link": "https://maritime-executive.com/article/bridge-over-parana-river-hit-by-barge-tow-for-second-time-in-three-months",
-   "published": "2026-12-28T21:47:00+00:00",
-   "title": "Bridge Over Parana River Hit By Barge Tow for Second Time in Three Months"
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSGZ3cFBkN0lYOWlva204ajItRlJPbnVtZFRJTG8zd3VkRy1mTG5HWmJuSnlWMjVOakhzYllsMGx0UTZGc3U0SlJxeU9tZzZac2dUMXNRNzBDRzVyRkQ2cHFZVkNwLWY3VjNmRkticzgxdU9CckhlOGNyVUxMSS1rR2ZKT21MWmhVSTkyOGl4NW5kNmc?oc=5",
+   "published": "2026-12-29T11:02:50+00:00",
+   "title": "Barge convoy strikes bridge on Paraná River disrupting navigation"
   },
-  "link": "https://maritime-executive.com/article/bridge-over-parana-river-hit-by-barge-tow-for-second-time-in-three-months",
+  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSGZ3cFBkN0lYOWlva204ajItRlJPbnVtZFRJTG8zd3VkRy1mTG5HWmJuSnlWMjVOakhzYllsMGx0UTZGc3U0SlJxeU9tZzZac2dUMXNRNzBDRzVyRkQ2cHFZVkNwLWY3VjNmRkticzgxdU9CckhlOGNyVUxMSS1rR2ZKT21MWmhVSTkyOGl4NW5kNmc?oc=5",
   "names": [],
-  "one_line": "A barge tow has struck a bridge over the Parana River for the second time in three months.",
+  "one_line": "A barge convoy struck a bridge on the Paraná River, disrupting navigation.",
   "recent": [
    {
-    "published": "2026-12-28T21:47:00+00:00",
-    "source": "The Maritime Executive",
-    "trade": true
+    "published": "2026-12-29T11:02:50+00:00",
+    "source": "safety4sea",
+    "trade": false
    }
   ],
-  "score": 55,
+  "score": 65,
   "sources": [
-   "The Maritime Executive"
+   "The Maritime Executive",
+   "safety4sea"
   ],
-  "title": "Bridge Over Parana River Hit By Barge Tow for Second Time in Three Months",
+  "title": "Barge convoy strikes bridge on Paraná River disrupting navigation",
   "topic": "Parana bridge allision",
   "us": false
  },
@@ -12107,6 +12183,41 @@
   "title": "Oil from shipwreck coats seabirds | Los Angeles Times",
   "topic": "Shipwreck oil spill",
   "us": true
+ },
+ "shipyard-fire": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-29T11:47:08+00:00",
+  "brk_score": 50,
+  "first_seen": "2026-12-29T11:47:08+00:00",
+  "headlines": [
+   "Fire breaks out aboard cruise ship under construction at Fincantieri"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-29T11:47:08+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSEN0dTl3a25yUzBSbThXUVhQYzk3YWFnU2dmSld5UzltLWhkOEtDb2ZXeTFXQ1M5TFgzMWNGcmpiUFNoMTlna3NudGo3RUV5N1A2bUQyR0VyWTF2YTFvRWVldVozMXB5c3k1d09jdWYyYVRWY21GN1ZWUWJ1YkNPc2l5eTVYOGM2ZFl4Wm1mYjF1ZWVpM1ZN?oc=5",
+   "published": "2026-12-29T11:02:49+00:00",
+   "title": "Fire breaks out aboard cruise ship under construction at Fincantieri"
+  },
+  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSEN0dTl3a25yUzBSbThXUVhQYzk3YWFnU2dmSld5UzltLWhkOEtDb2ZXeTFXQ1M5TFgzMWNGcmpiUFNoMTlna3NudGo3RUV5N1A2bUQyR0VyWTF2YTFvRWVldVozMXB5c3k1d09jdWYyYVRWY21GN1ZWUWJ1YkNPc2l5eTVYOGM2ZFl4Wm1mYjF1ZWVpM1ZN?oc=5",
+  "names": [],
+  "one_line": "A fire has broken out on a cruise ship under construction at a Fincantieri shipyard.",
+  "recent": [
+   {
+    "published": "2026-12-29T11:02:49+00:00",
+    "source": "safety4sea",
+    "trade": false
+   }
+  ],
+  "score": 50,
+  "sources": [
+   "safety4sea"
+  ],
+  "title": "Fire breaks out aboard cruise ship under construction at Fincantieri",
+  "topic": "Shipyard fire",
+  "us": false
  },
  "shipyard-infrastructure-launch": {
   "alerted": null,
