@@ -7359,12 +7359,25 @@
   "what": "Three workers were buried when a warehouse wall collapsed in Laredo."
  },
  {
-  "alts": [],
+  "alts": [
+   [
+    "closed",
+    "coast",
+    "county",
+    "highway",
+    "landslide",
+    "line",
+    "remain"
+   ]
+  ],
   "at": "2026-12-26T23:24:40+00:00",
   "id": [
+   "angeles",
+   "los",
    "malibu",
    "pacific",
-   "pch"
+   "pch",
+   "ventura"
   ],
   "key": "malibu-pch-landslide",
   "kind": "update",
@@ -7838,5 +7851,28 @@
    "western"
   ],
   "what": "At least two people are dead and several missing after an apartment building collapsed in western Germany."
+ },
+ {
+  "alts": [],
+  "at": "2026-12-29T01:51:51+00:00",
+  "id": [
+   "owerri",
+   "xejet"
+  ],
+  "key": "xejet-aircraft-crash-owerri",
+  "kind": "event",
+  "niche": "FLIGHT",
+  "src": "first",
+  "tid": [
+   "xejet"
+  ],
+  "tk": [
+   "airport",
+   "fatality",
+   "indicating",
+   "missing",
+   "several"
+  ],
+  "what": "An XEJet aircraft crashed near Owerri airport, with reports indicating one fatality and several crew members missing."
  }
 ]
