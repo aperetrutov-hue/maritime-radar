@@ -1,5 +1,5 @@
 {
- "ai_calls": 195,
+ "ai_calls": 196,
  "alerts": [],
  "blocked": [
   {
@@ -2279,6 +2279,13 @@
    "story": "tanker-seafarer-missing",
    "title": "Vizag Seafarer Missing: Family Seeks Answers on Search",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "abandoned-boat-recovery",
+   "title": "Doomed or Salvageable? Historic Schooner Drags and Goes Aground in Nor’easter",
+   "us": true
   }
  ],
  "learned": [

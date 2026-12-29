@@ -3,24 +3,26 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-29T14:33:55+00:00",
-  "brk_score": 40,
+  "brk_at": "2026-12-29T15:52:17+00:00",
+  "brk_score": 65,
+  "checked_old": null,
   "eff": 20,
   "first_seen": "2026-12-29T05:28:04+00:00",
   "headlines": [
    "Abandoned boat recovered from river and towed to marina",
-   "Sailboat stranded on rocks in the Penobscot River in Orrington"
+   "Sailboat stranded on rocks in the Penobscot River in Orrington",
+   "Doomed or Salvageable? Historic Schooner Drags and Goes Aground in Nor’easter"
   ],
   "hot": null,
-  "last_seen": "2026-12-29T14:33:55+00:00",
+  "last_seen": "2026-12-29T15:52:17+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQX2dTbDYzSlAzQjJ5MHNscVc5TzIzZ3lBcUUtNVJKeHUtRnBSa2ZzQWJBNlpiYksyYV83bmZCVVFZZHd3RVFPYk10S1BqeThKdnZCRXJOTmdXQTlnSE9DT2kwUkhMbEtWeW9mSUg5MVlTQU94allhMVdSbUtlY1otdExHTkdPWUJhenlQS2F3bngwZ0k2RWltMi05TUJEQ1pXcTg1bk1YZnJQTm5sdWROVXRQZVJWanl4QXc5WmplNVpPU3BHTWNrNG5TOA?oc=5",
-   "published": "2026-12-29T14:16:23+00:00",
-   "title": "Sailboat stranded on rocks in the Penobscot River in Orrington"
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1NNE9nQ01jTTBDY3JJR2dUS25iRTFuc3ZnRGpEc0FHM29iaUEzNTh2OWJJVm9qamZxdHRSOEU4aU9ZS0NhZjJNMEhpZGt5SnBKMzNCcGFSUDlFQWdQOElSa19leEFLLUxDc1JWWkgxcmtvaHg3Q0RVeTFRd0VfcE0?oc=5",
+   "published": "2026-12-29T15:43:21+00:00",
+   "title": "Doomed or Salvageable? Historic Schooner Drags and Goes Aground in Nor’easter"
   },
-  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQX2dTbDYzSlAzQjJ5MHNscVc5TzIzZ3lBcUUtNVJKeHUtRnBSa2ZzQWJBNlpiYksyYV83bmZCVVFZZHd3RVFPYk10S1BqeThKdnZCRXJOTmdXQTlnSE9DT2kwUkhMbEtWeW9mSUg5MVlTQU94allhMVdSbUtlY1otdExHTkdPWUJhenlQS2F3bngwZ0k2RWltMi05TUJEQ1pXcTg1bk1YZnJQTm5sdWROVXRQZVJWanl4QXc5WmplNVpPU3BHTWNrNG5TOA?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1NNE9nQ01jTTBDY3JJR2dUS25iRTFuc3ZnRGpEc0FHM29iaUEzNTh2OWJJVm9qamZxdHRSOEU4aU9ZS0NhZjJNMEhpZGt5SnBKMzNCcGFSUDlFQWdQOElSa19leEFLLUxDc1JWWkgxcmtvaHg3Q0RVeTFRd0VfcE0?oc=5",
   "names": [],
-  "one_line": "A sailboat is stranded on rocks in the Penobscot River in Orrington.",
+  "one_line": "A historic schooner has run aground after dragging its moorings during a severe nor'easter storm.",
   "recent": [
    {
     "published": "2026-12-29T05:00:00+00:00",
@@ -31,14 +33,20 @@
     "published": "2026-12-29T14:16:23+00:00",
     "source": "Bangor Daily News",
     "trade": false
+   },
+   {
+    "published": "2026-12-29T15:43:21+00:00",
+    "source": "LOOSE CANNON | Peter Swanson",
+    "trade": false
    }
   ],
-  "score": 40,
+  "score": 65,
   "sources": [
    "Kent Online",
-   "Bangor Daily News"
+   "Bangor Daily News",
+   "LOOSE CANNON | Peter Swanson"
   ],
-  "title": "Sailboat stranded on rocks in the Penobscot River in Orrington",
+  "title": "Doomed or Salvageable? Historic Schooner Drags and Goes Aground in Nor’easter",
   "topic": "Abandoned boat recovery",
   "us": true
  },
