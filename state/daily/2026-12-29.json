@@ -1,5 +1,5 @@
 {
- "ai_calls": 141,
+ "ai_calls": 143,
  "alerts": [],
  "blocked": [
   {
@@ -1740,6 +1740,34 @@
    "score": 55,
    "story": "hms-glasgow-fire-flooding",
    "title": "Type 26 City-Class Frigate: How Powerful Is Britain’s New Warship?",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "christmas-eve-storm-prep",
+   "title": "Wet weather could disrupt New Year's plans across the Central Coast",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "local-fire-accident",
+   "title": "Man airlifted with burns after shed fire near Clinton",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "coast-guard-rescue-operation",
+   "title": "3 people, 2 dogs rescued after sailboat runs aground in Rockland",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "cruise-news-roundup-dec-2026",
+   "title": "Cruise Ships to Visit Hong Kong for New Year’s Firework Display",
    "us": false
   }
  ],
