@@ -1,5 +1,5 @@
 {
- "ai_calls": 240,
+ "ai_calls": 244,
  "alerts": [],
  "blocked": [
   {
@@ -2777,6 +2777,13 @@
    "story": "cruise-news-roundup-dec-2026",
    "title": "AIDAmar ship restarts cruises following AIDA Evolution drydock refurbishment",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "coastal-storm-hampton-roads",
+   "title": "Tens of thousands in Maine without power after overnight nor’easter rips across state",
+   "us": true
   }
  ],
  "learned": [

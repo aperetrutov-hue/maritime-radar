@@ -1,4 +1,4 @@
-# News board — Tue 29 Dec 21:07 Vilnius
+# News board — Tue 29 Dec 21:36 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -11,7 +11,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 16 outlets · first report 35 h ago · [news](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPU1NHcEdCdlBwU24zRkNLVzd6eVE1d2x5TmR2bFlOR0J3MTVyTWo4enEzdUgtQXg0blUxN0NOS1h5c2NsbVlld3djNTBDejVCQ0NpdGdxWTRFMndoWjJuNnZXaUJ1WHNtTXNtRmwwc0x1a2MzQ2I1bi1wQkxDdHdNMl9nMkRUS1lsQUNHUFJ6anY5R0xxcF9zRUJ5Y3o3SzM2LWZSSnlXdnNYYnNXbkZreVc0T1lxeWVVM3I0YlprQ2ZGMDhyeF9xWDFRR2Q1a3ZVcnc?oc=5)
 - **52** 🇺🇸 📹 **ISS cooling system repair** — Astronauts have successfully installed a spare pump to fix a cooling-loop failure on the International Space Station.
   - Angle: Astronauts complete emergency cooling system repair on the ISS · Show: spacewalk footage · Next: final spacewalk completion
-  - 5 outlets · first report 45 h ago · [news](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSkxKWnVTcHFLb2R1dzFvTmhjWGVDVVRlaWVSNWl4bDc4b0pqQkw5RUVod0VPS0tWQ2dWU3IzVWhUd3Z2TC1WaWhCQTBtRHNQRHM4VW9KclA2MWJjWWNHcFNnT040OGRYV3RMYnhNQ29xTmotVk44b3hQOHM4Z0VhVk1USU1fYVZSVERGQ2l6S1NFSVVBME1lelc4WktfSzVyWGtwaVg5MlJ0M1RNLW5lQ2x4TkNBeVhj?oc=5)
+  - 5 outlets · first report 46 h ago · [news](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSkxKWnVTcHFLb2R1dzFvTmhjWGVDVVRlaWVSNWl4bDc4b0pqQkw5RUVod0VPS0tWQ2dWU3IzVWhUd3Z2TC1WaWhCQTBtRHNQRHM4VW9KclA2MWJjWWNHcFNnT040OGRYV3RMYnhNQ29xTmotVk44b3hQOHM4Z0VhVk1USU1fYVZSVERGQ2l6S1NFSVVBME1lelc4WktfSzVyWGtwaVg5MlJ0M1RNLW5lQ2x4TkNBeVhj?oc=5)
 - **50** 🇺🇸 📹 **Rocket Lab launches** — Rocket Lab successfully completed 26 launches in 2026, marking a record year for the company.
   - Angle: Rocket Lab completes record 26 launches in 2026 · Show: launch footage
-  - 16 outlets · first report 31 h ago · [news](https://news.google.com/rss/articles/CBMivwFBVV95cUxQNEpaZlJKWkhoODRQLWNIU2JIZ0pJYTlsdnVpN2VzRmRxZ0RYYjRpWnlNOTBBTnp6dGZlLWsxYnNIUXJCU0stai00bUpyNEh5LUJxbHFYMW1GWEtKTXhZbzV4bmNzX0FHcll4aEJyT19ydEoxMmdBR0Y2bjFVck1qMXAtbEphWUpVT0xDenNfVXRSazR1SUxUNWNtN3U2TzdOdTFqNnk3QUVhV1k3MHVCU3RmSGpqOUM2RE9ZSHRiTQ?oc=5)
+  - 16 outlets · first report 32 h ago · [news](https://news.google.com/rss/articles/CBMivwFBVV95cUxQNEpaZlJKWkhoODRQLWNIU2JIZ0pJYTlsdnVpN2VzRmRxZ0RYYjRpWnlNOTBBTnp6dGZlLWsxYnNIUXJCU0stai00bUpyNEh5LUJxbHFYMW1GWEtKTXhZbzV4bmNzX0FHcll4aEJyT19ydEoxMmdBR0Y2bjFVck1qMXAtbEphWUpVT0xDenNfVXRSazR1SUxUNWNtN3U2TzdOdTFqNnk3QUVhV1k3MHVCU3RmSGpqOUM2RE9ZSHRiTQ?oc=5)

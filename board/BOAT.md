@@ -1,11 +1,8 @@
-# News board — Tue 29 Dec 21:07 Vilnius
+# News board — Tue 29 Dec 21:36 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## BOAT
-- **69** **AFL player boat death** — AFL star Jarman Impey was killed in a boating accident on the Murray River.
-  - Angle: AFL star Jarman Impey killed in boating accident · Show: photos · Next: Coroner report
-  - 73 outlets · first report 31 h ago · YT best: 9 News Australia 48K in 4.5h · [news](https://news.google.com/rss/articles/CBMinwFBVV95cUxPTjdseURxSlNEYkcxLThZSmEybVJMMWQwdjAwVWRGUVlJMmVIUmZwSjUtTk1ISkxabDZiMFAzVXY1di1RMUdpSkhtUmh4TVdQTjdRcm96SXFGVkM5SDFWUk9aQVNLT0NweENTeGtLSzZNd2E2aXVuQXE3TkN4SDBSeTE1a2xzc0EyOE1pMENCVURlWF9IbDh2OXNRNThHcVU?oc=5)
 - **66** 🇺🇸 🎥 **Cruise passenger hat rescue** — A Royal Caribbean passenger jumped into the sea from a Cozumel cruise pier to retrieve her hat.
   - Angle: Video shows cruise passenger jump into sea to save hat · Show: CCTV of jump
   - 2 outlets · first report 9 h ago · [news](https://news.google.com/rss/articles/CBMilwFBVV95cUxNRTlaa2Jaam1uNWF3N3FnSmNURnEtUHJtVTl3eC0xTUtORUFtazFIWWw3bnU0Wm1Ka0pzbXZlVmdGOUFjMERfYl9TSlpTaGdRNjdIZXhXMjF0anFJdmV3NkVsenlnVkFqbGE2aGN0Sjc2MHFaQ0F2TTBZaUtuUlFLRXctQ0xUaV80dWNsU3ZYa3hWRDIxbWtZ?oc=5)
@@ -14,25 +11,25 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 88 outlets · first report 31 h ago · [news](https://news.google.com/rss/articles/CBMiekFVX3lxTFBidkI4NTJJMDJmUVY4WV9OYmpmN2NUcm5OeTFaZjhubVVzUDBQbVVRclJjTXNmQTZheVFvTTJka3lMcWFtNVM0V25PR3VXeGFRUmlFS2FHMnloQXBNRmlSaE9SeUM2bUhwT2RSMEV5dXpia2RrOVJoMHdR?oc=5)
 - **62** 📹 **Altona Beach jet ski crash** — A jet ski driver has been arrested following a crash that left two people seriously injured at Altona Beach.
   - Angle: Jet ski driver arrested after crash injures two · Show: jet ski photos · Next: court appearance
-  - 17 outlets · first report 34 h ago · YT best: ABC News 1.3M in 9.3h · [news](https://www.abc.net.au/news/2026-12-29/murray-bridge-jet-ski-crash-charges-woman-teen-injured/107543282?utm_source=abc_news_app)
+  - 17 outlets · first report 35 h ago · YT best: ABC News 1.3M in 9.3h · [news](https://www.abc.net.au/news/2026-12-29/murray-bridge-jet-ski-crash-charges-woman-teen-injured/107543282?utm_source=abc_news_app)
 - **58** 📹 **Jarman Impey boating death** — AFL star Jarman Impey's body was recovered from the Murray River following a fatal boating accident.
   - Angle: AFL star Jarman Impey found dead after Murray River boat capsize · Show: photos of athlete · Next: recovery of body
   - 28 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNenRzRkhPRi0tck1Fck5Fd3l3cUZxT1EzMmgyR2lEODhvTHpBeVNrLVZ2WDVNRmRHN0Rjb2x5TktfYi1EMFZlaDJoeFBibnNncDN1UVZxdFNGTDExWjdER2I1MmJjelFpbEJ6MUNScVEzNzhadUlrSG1QUUt2SC1LVGVob1ZLa2kzQ0JxeEVQU3lvS0xoeUhtS2xvQl8wYm81YThqT3pQZXRETXEwS0RRX1l0WDRvZUxjVlZSZVpCU0VuM3RlUVFfY2FhV0xBZU8tTHFCUzBSa01lYjh5b0R0WjR3?oc=5)
 - **57** 📹 **AFL star Jarman Impey Murray River boat tragedy** — A body believed to be AFL star Jarman Impey was found after a boating tragedy on the Murray River in Australia that left three rescued.
   - Angle: Body Found in Search for Missing AFL Star Jarman Impey After Murray River Boating Tragedy · Show: river search aerials · Next: Police official identification confirmation
-  - 30 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNenRzRkhPRi0tck1Fck5Fd3l3cUZxT1EzMmgyR2lEODhvTHpBeVNrLVZ2WDVNRmRHN0Rjb2x5TktfYi1EMFZlaDJoeFBibnNncDN1UVZxdFNGTDExWjdER2I1MmJjelFpbEJ6MUNScVEzNzhadUlrSG1QUUt2SC1LVGVob1ZLa2kzQ0JxeEVQU3lvS0xoeUhtS2xvQl8wYm81YThqT3pQZXRETXEwS0RRX1l0WDRvZUxjVlZSZVpCU0VuM3RlUVFfY2FhV0xBZU8tTHFCUzBSa01lYjh5b0R0WjR3?oc=5)
+  - 30 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNenRzRkhPRi0tck1Fck5Fd3l3cUZxT1EzMmgyR2lEODhvTHpBeVNrLVZ2WDVNRmRHN0Rjb2x5TktfYi1EMFZlaDJoeFBibnNncDN1UVZxdFNGTDExWjdER2I1MmJjelFpbEJ6MUNScVEzNzhadUlrSG1QUUt2SC1LVGVob1ZLa2kzQ0JxeEVQU3lvS0xoeUhtS2xvQl8wYm81YThqT3pQZXRETXEwS0RRX1l0WDRvZUxjVlZSZVpCU0VuM3RlUVFfY2FhV0xBZU8tTHFCUzBSa01lYjh5b0R0WjR3?oc=5)
 - **54** 🇺🇸 📹 **Chickamauga Lake boat fire** — A duck hunter was rescued after their boat motor caught fire near Pinky’s Point on Chickamauga Lake.
   - Angle: Duck hunter rescued after boat motor fire on Chickamauga Lake · Show: boat fire
   - 2 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMitgFBVV95cUxNai1IV3BWQ3FEU1VleGFFM2tQRVJ5MWhMbDR2bGw4eWl2d3E5MG52S2dzbGU3VUh3cFNhWXlCdl85OGNBREdxZHZDOE9qTmJ2ODU5WDRWV3FXcWN2TzBUbldnU29vSHVTMXJUeUNlWndhVkR2LVlBNmF6Q1V3WlJta1pyM0JuRGN0VFJpMy04QUNGVDd1YXd6dWdYVFBOSFI4a2pPaVIxYUFaVWV1dE9ZaGlXVEgwdw?oc=5)
 - **54** 📹 **Jindo tanker collision oil spill** — Over 422,000 liters of bunker fuel spilled into the sea following a two-tanker collision off Jindo, South Korea, with the slick reaching Jeju waters.
   - Angle: Massive 422,000-Liter Oil Spill Reaches Jeju Waters After South Korea Tanker Collision · Show: oil slick aerials · Next: Containment and cleanup progress report
-  - 7 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMif0FVX3lxTE9XdnhzSDByV1pySGd2NmpreDItMmVPTl9uR0FQRDZtRjY0ZjRra1JqZExzeWdFTnJFTVJLZ285bFpUQVFEb2Q3ZjJBTUptVFc3UzgyMl9XSTVVRkdOdXBWTFJpQ2dDUmh0LU1Xd280SE83azZkSl9YeTZ6RUpLVUE?oc=5)
+  - 7 outlets · first report 37 h ago · [news](https://news.google.com/rss/articles/CBMif0FVX3lxTE9XdnhzSDByV1pySGd2NmpreDItMmVPTl9uR0FQRDZtRjY0ZjRra1JqZExzeWdFTnJFTVJLZ285bFpUQVFEb2Q3ZjJBTUptVFc3UzgyMl9XSTVVRkdOdXBWTFJpQ2dDUmh0LU1Xd280SE83azZkSl9YeTZ6RUpLVUE?oc=5)
 - **54** 🇺🇸 📹 **Rockland boat rescue** — Three people and two dogs were rescued after their sailboat ran aground in Rockland during a nor'easter.
   - Angle: Coast Guard Rescues 3 People and 2 Dogs from Grounded Schooner · Show: rescue footage
   - 2 outlets · first report 7 h ago · [news](https://news.google.com/rss/articles/CBMixwFBVV95cUxNZjUtVEZZNFp3NXVmZ01FZFlBY1ZEM2ZVOWhnOU44U2MwbGIwZmZVVFdvd2t6dXdQU1F1V085YXFMVWJORjZzMlZZei10ZHptYklMZXZFRlFlLWpBcnEwS0ZtTU1aUFpaRnpWaHd0M2dSYTFXM2xYYUdZYkpJakVIYk5PRmpLVnUtbHA2eEw4M1NnM2hNTWR5ZnlWT1g1bkV3cHdrdy05V3AyYkd3OVBEeGk0WnQybk8yeTFvenFFeFZBRkd0aGNr?oc=5)
-- **52** 🇺🇸 📹 **Poulsbo boat fire** — A man was hospitalized following a boat fire in Poulsbo.
-  - Angle: Man hospitalized after boat fire in Poulsbo · Show: photos · Next: Fire marshal cause determination
-  - 2 outlets · first report 47 h ago · [news](https://news.google.com/rss/articles/CBMisgFBVV95cUxOeWF5QTNJdF9XRGxzMVV5OUNJYkxmdXJNSTdYdUotcHFTR1FVYW5XZHNhS3U2YkRtcFZ2VDNnSE1mNG9ZbWwtX2JyclcySy1lQlVtRzRGNFlqRW9DNS1YTTZwOHp0aDFCdkhJZmxwbkJSZFRvNUpJZW14ZHRKT3dDcVZlS0F1UlVITTFsVHpiWVRDOF8zR3Q5djRzZzFaaTFSOVlKTkVsVGgwcXd2RkNwMDBn?oc=5)
+- **52** 📹 **Oceania cruise ship fire** — A fire damaged an Oceania cruise ship currently under construction at a Fincantieri shipyard in Italy.
+  - Angle: Fire breaks out aboard cruise ship under construction at Fincantieri · Show: shipyard fire footage
+  - 2 outlets · first report 22 h ago · [news](https://news.google.com/rss/articles/CBMilwFBVV95cUxQSEN0dTl3a25yUzBSbThXUVhQYzk3YWFnU2dmSld5UzltLWhkOEtDb2ZXeTFXQ1M5TFgzMWNGcmpiUFNoMTlna3NudGo3RUV5N1A2bUQyR0VyWTF2YTFvRWVldVozMXB5c3k1d09jdWYyYVRWY21GN1ZWUWJ1YkNPc2l5eTVYOGM2ZFl4Wm1mYjF1ZWVpM1ZN?oc=5)
 - **49** 🇺🇸 **Big Sur sneaker wave death** — A Central Valley man has died after being swept into the ocean by a sneaker wave in Big Sur.
   - Angle: Central Valley man dies after Big Sur sneaker wave sweeps him into ocean · Show: coastal scene
   - 2 outlets · first report 23 h ago · [news](https://news.google.com/rss/articles/CBMicEFVX3lxTFBhRVBBSEJRcjlSS1pId0VzMWN6ZHpzRGR5ZkduZ3VEd2pxcjA3bzJJWnhWd0VDODdyWl9FcFZ3dnNKNlhwNzVrZTJYN05aeG9qbXhBYnRKUFpuYnc1YnIwOTB3SEx2NUxudjBsUDV1LW0?oc=5)
@@ -44,16 +41,16 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 7 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQb0FMc05fZmh1VTBKN0IzeFJocW9fYWREcjRraGxzWHVjX1gxU2Jjc182cnlHcTFiRU5lSmk0Y2ZJQy1OTG5teFV6dm03MmI4elB5MGRJZm5CWTFBam5FVFIxOGdwZU1CRVQzNnZDWlQwdUowMEozaWhOZzVZTUFBdXU2UEN5ekhCaWdFV293YnpqOHp0T3F1VVVGYzYtYVVtaEoySWg5eWxfX3J6c0swR1Q0WlV5dTZEbjNwbzI5Z191MDQyZi1wamJLQXo3M3dlVlQwRjVtZ3hkQTZTU1RRVGlFbzJHTEk?oc=5)
 - **48** 🇺🇸 📹 **Louisiana boat rescue** — A Louisiana fisherman was rescued after his boat capsized.
   - Angle: Louisiana fisherman rescued after boat capsizes · Show: rescue footage
-  - 2 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMijgFBVV95cUxQbnNVNXR3WDJGOXc1a3AzRk5FX0t0bWtFNm9vSGxyOWxlM3lCQUR1eGxRc3dxeEFrQlBUTFp4Y0VQcUpPamg0Yi1qeGVNYWVSS2ktX3h5Z2t3MlhEOF8tSkpCdVQ2bFRVUkJNY1I0ZEYxQWtCNkVVRWs2X1ZEVDJmQS1MOGh5V1BBSFhGLW93?oc=5)
+  - 2 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMijgFBVV95cUxQbnNVNXR3WDJGOXc1a3AzRk5FX0t0bWtFNm9vSGxyOWxlM3lCQUR1eGxRc3dxeEFrQlBUTFp4Y0VQcUpPamg0Yi1qeGVNYWVSS2ktX3h5Z2t3MlhEOF8tSkpCdVQ2bFRVUkJNY1I0ZEYxQWtCNkVVRWs2X1ZEVDJmQS1MOGh5V1BBSFhGLW93?oc=5)
 - **48** 🇺🇸 📹 **Louisiana fisherman rescue** — A Louisiana fisherman was rescued after their boat capsized.
   - Angle: Louisiana fisherman rescued after boat capsizes · Show: rescue video
-  - 2 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMijgFBVV95cUxQbnNVNXR3WDJGOXc1a3AzRk5FX0t0bWtFNm9vSGxyOWxlM3lCQUR1eGxRc3dxeEFrQlBUTFp4Y0VQcUpPamg0Yi1qeGVNYWVSS2ktX3h5Z2t3MlhEOF8tSkpCdVQ2bFRVUkJNY1I0ZEYxQWtCNkVVRWs2X1ZEVDJmQS1MOGh5V1BBSFhGLW93?oc=5)
+  - 2 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMijgFBVV95cUxQbnNVNXR3WDJGOXc1a3AzRk5FX0t0bWtFNm9vSGxyOWxlM3lCQUR1eGxRc3dxeEFrQlBUTFp4Y0VQcUpPamg0Yi1qeGVNYWVSS2ktX3h5Z2t3MlhEOF8tSkpCdVQ2bFRVUkJNY1I0ZEYxQWtCNkVVRWs2X1ZEVDJmQS1MOGh5V1BBSFhGLW93?oc=5)
 - **48** 📹 **Malaysian yacht cocaine seizure** — China Coast Guard seized 230kg of cocaine from a Malaysian yacht after engine failure.
   - Angle: 230kg of cocaine found on Malaysian yacht · Show: cocaine seizure photos · Next: court proceedings
   - 4 outlets · first report 33 h ago · [news](https://news.google.com/rss/articles/CBMiigFBVV95cUxQUElMOFlMNE9IVlczVWF4Y0owNllWalQzNEt2TVVoWWdoc3ZmUFFmVFgwQkpaUGZiRFdnbGdHalRZbUdpNURVcUlNeGV4V1ZEQVNnVlhsdnhyLTJDUS1GM24ybzBkWEsyM1pqTnlLVkVncUs5N0d5R05FbGp4eXRPbjhhRnlETGJIb2c?oc=5)
 - **48** 📹 **South Korea tanker collision** — A collision between two tankers off the coast of Jindo has resulted in a 422,000-liter oil spill reaching Jeju waters.
   - Angle: 422,000 liters of bunker fuel leak into sea following tanker collision off South Korea · Show: oil spill aerials · Next: Environmental impact assessment
-  - 7 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMif0FVX3lxTE9XdnhzSDByV1pySGd2NmpreDItMmVPTl9uR0FQRDZtRjY0ZjRra1JqZExzeWdFTnJFTVJLZ285bFpUQVFEb2Q3ZjJBTUptVFc3UzgyMl9XSTVVRkdOdXBWTFJpQ2dDUmh0LU1Xd280SE83azZkSl9YeTZ6RUpLVUE?oc=5)
+  - 7 outlets · first report 37 h ago · [news](https://news.google.com/rss/articles/CBMif0FVX3lxTE9XdnhzSDByV1pySGd2NmpreDItMmVPTl9uR0FQRDZtRjY0ZjRra1JqZExzeWdFTnJFTVJLZ285bFpUQVFEb2Q3ZjJBTUptVFc3UzgyMl9XSTVVRkdOdXBWTFJpQ2dDUmh0LU1Xd280SE83azZkSl9YeTZ6RUpLVUE?oc=5)
 - **47** 📹 **Ecuador coast boat capsizing El Nino** — At least 6 people were killed when a boat capsized off Ecuador's coast as heavy rains linked to El Niño lashed the region.
   - Angle: At least 6 killed as boat capsizes off Ecuador's coast amid heavy El Nino rains · Show: rescue boats off coast · Next: Rescue and casualty updates
   - 3 outlets · first report 32 h ago · [news](https://bit.ly/4ajZW7O)
@@ -62,22 +59,19 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 2 outlets · first report 22 h ago · [news](https://news.google.com/rss/articles/CBMilwFBVV95cUxQSEN0dTl3a25yUzBSbThXUVhQYzk3YWFnU2dmSld5UzltLWhkOEtDb2ZXeTFXQ1M5TFgzMWNGcmpiUFNoMTlna3NudGo3RUV5N1A2bUQyR0VyWTF2YTFvRWVldVozMXB5c3k1d09jdWYyYVRWY21GN1ZWUWJ1YkNPc2l5eTVYOGM2ZFl4Wm1mYjF1ZWVpM1ZN?oc=5)
 - **45** 🎥 **Altona jet ski crash** — Tributes are being paid to the victim of a fatal jet ski crash at Altona Pier.
   - Angle: Tributes for victim of Altona jet ski crash · Show: victim photo
-  - 4 outlets · first report 18 h ago · [news](https://www.abc.net.au/news/2026-12-29/vic-altona-beach-pier-fatal-jetski-crash-police/107542622)
+  - 4 outlets · first report 19 h ago · [news](https://www.abc.net.au/news/2026-12-29/vic-altona-beach-pier-fatal-jetski-crash-police/107542622)
 - **45** 📹 **Chenab River boat disaster** — Nine people are missing after a boat capsized in Pakistan's Chenab River.
-  - Angle: Search continues for 9 missing after boat capsizes in Pakistan's Chenab River · Show: search operation · Next: recovery of victims
-  - 2 outlets · first report 13 h ago · [news](https://news.google.com/rss/articles/CBMioAFBVV95cUxNMjNOelFMUmNtT1o3Ykcta3ZjZ1E2TGt4UHJKVDU4eXRQNUctdFFuTXJPRmFGeGgyZFNldU04ZnF1elVJWFBBS2RBMFRHTEgtRkluX0pZUldnTUNJZ01DcDZnNnk1TGY5Z0xxTzVVM2hQelBkSF9JU0szZFZQOTBfVlZ0V01VNzIzR1lUUHdjdmVaSWNnTnRac3BIX0x5TGRN?oc=5)
-- **45** 📹 **Cruise ship fire** — A fire broke out aboard an Oceania cruise ship currently under construction at a Fincantieri shipyard in Italy.
-  - Angle: Fire damages Oceania cruise ship under construction in Italy · Show: ship fire footage
-  - 2 outlets · first report 22 h ago · [news](https://news.google.com/rss/articles/CBMilwFBVV95cUxQSEN0dTl3a25yUzBSbThXUVhQYzk3YWFnU2dmSld5UzltLWhkOEtDb2ZXeTFXQ1M5TFgzMWNGcmpiUFNoMTlna3NudGo3RUV5N1A2bUQyR0VyWTF2YTFvRWVldVozMXB5c3k1d09jdWYyYVRWY21GN1ZWUWJ1YkNPc2l5eTVYOGM2ZFl4Wm1mYjF1ZWVpM1ZN?oc=5)
+  - Angle: Nine missing after boat capsizes in Pakistan’s Chenab River · Show: river search footage · Next: recovery of missing persons
+  - 2 outlets · first report 14 h ago · [news](https://news.google.com/rss/articles/CBMioAFBVV95cUxNMjNOelFMUmNtT1o3Ykcta3ZjZ1E2TGt4UHJKVDU4eXRQNUctdFFuTXJPRmFGeGgyZFNldU04ZnF1elVJWFBBS2RBMFRHTEgtRkluX0pZUldnTUNJZ01DcDZnNnk1TGY5Z0xxTzVVM2hQelBkSF9JU0szZFZQOTBfVlZ0V01VNzIzR1lUUHdjdmVaSWNnTnRac3BIX0x5TGRN?oc=5)
 - **45** 🎥 **Tuen Mun boat fire** — A boat caught fire at the Tuen Mun typhoon shelter late Monday.
   - Angle: Fire erupts at Tuen Mun typhoon shelter · Show: boat fire video
   - 2 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMimwFBVV95cUxQY0g1RVgzNmRTNnRtU01hM0d1Y1MyNlhFdXdObzdxaXBUVC0talVLaDVhSDhncFY3d1hIZ2p4OVlrZHVvNEZQWXYxMU5kUlJ5VlJNLUMyYzRtbFkzSEVkVm10SmU2T2tMVFM3NEVpR3RZZDZtWEpkeWs1RGpyQ2FLSlNFbUJZaV9hLTdsbDRBVE5HMnRhVWtMLUUxMA?oc=5)
 - **44** 📹 **Fatal boat capsizing** — At least 6 people are dead and 3 are missing after a boat capsized during heavy El Niño rains.
   - Angle: 6 dead, 3 missing after boat capsizes in El Niño rains · Show: aftermath photos
-  - 2 outlets · first report 46 h ago · [news](https://news.google.com/rss/articles/CBMiswFBVV95cUxOYmktSmt4QTNtRXA5by1WZ3FqVUxPZ0RDQkN2Vk1FMVpPQ2ZrTmdtSldRMGJZZS1NcnJHTWFxOS1XN3VJWHBjVVd4OS1MMUZFVVNoZEtnUTFMclFwT3NLYXNhUmlyYzZKandCUjZLSGpzX0JZWWotQU52d2RjenZISUc1SXJ5YjNreHJ0T3djeU9GUmJ3c3RCWHEyWkQ0RVdMVG94YkNiOExjYlVRSjVhQXExNA?oc=5)
+  - 2 outlets · first report 47 h ago · [news](https://news.google.com/rss/articles/CBMiswFBVV95cUxOYmktSmt4QTNtRXA5by1WZ3FqVUxPZ0RDQkN2Vk1FMVpPQ2ZrTmdtSldRMGJZZS1NcnJHTWFxOS1XN3VJWHBjVVd4OS1MMUZFVVNoZEtnUTFMclFwT3NLYXNhUmlyYzZKandCUjZLSGpzX0JZWWotQU52d2RjenZISUc1SXJ5YjNreHJ0T3djeU9GUmJ3c3RCWHEyWkQ0RVdMVG94YkNiOExjYlVRSjVhQXExNA?oc=5)
 - **44** 🇺🇸 📹 **Ohio boat rescue** — The Coast Guard rescued two teenagers from a disabled vessel in Sandusky Bay, Ohio.
   - Angle: Coast Guard rescues two teens from disabled boat in Ohio · Show: rescue footage
-  - 2 outlets · first report 35 h ago · [news](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZExwVEI5bnV0T2xHTExycjlZRDlocGo4Uzladzd2WTk5aldzSU82dkh1UXdrdjFMN2NOcVdodFU3QmhXWmZmY2FCZXk1dXJFQnlHWVV3NHZmb1V2Q3ZUNmI1dVd3YUtkSW5YY2czSFFwQTMtdkR1YlhZd0Fxd2FON3JMd1A1d2JiM19BS0taSGZZOVFjWHNqYW5ZMzRlYk41eHJYY2FjTjNwOGE2eFViWU0yZmd1blVRM1JlbGNPWjlvTFk?oc=5)
+  - 2 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZExwVEI5bnV0T2xHTExycjlZRDlocGo4Uzladzd2WTk5aldzSU82dkh1UXdrdjFMN2NOcVdodFU3QmhXWmZmY2FCZXk1dXJFQnlHWVV3NHZmb1V2Q3ZUNmI1dVd3YUtkSW5YY2czSFFwQTMtdkR1YlhZd0Fxd2FON3JMd1A1d2JiM19BS0taSGZZOVFjWHNqYW5ZMzRlYk41eHJYY2FjTjNwOGE2eFViWU0yZmd1blVRM1JlbGNPWjlvTFk?oc=5)
 - **44** 🇺🇸 📹 **Vallejo boat search** — The Coast Guard has suspended the search for a missing boat owner near Vallejo.
   - Angle: Coast Guard suspends search for missing boat owner near Vallejo · Show: Coast Guard search
   - 2 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMingFBVV95cUxNbTVsRExMRnNQcHh0T0xUMlc4SUlQN3JQMUFDYXRxaEVFV1VGbnh6V0s0eERKZGJLOGZmcXJzWWdtVUUwdTFLMTVzNnM0RE12cGFBUXZ4RkVueXB6UThlVWNDWUVLS0ZvazE2R1l3dlVOV19TTlZHT3NMYmNXYmVqVjNueTltT0VwNkIxUEp0TzhMQnFvRkdDYklyOTBKUQ?oc=5)
@@ -86,16 +80,16 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 2 outlets · first report 34 h ago · [news](https://news.google.com/rss/articles/CBMijwFBVV95cUxOLXVCRlBZWi16ZWhhWnQ5Q2FqdUVZRGN6STNsNWItVWhyR2NiakZiSUpVUmNLMFYydFc0R01Scmx5bldqZUY0dHhxREhDaXVhQ29Lem9VcFBua0tpX2NKMU4yRjcwMC04LTU0a2JHWDdWY2NjNXBkT0U1VkcteU0tbmdZUExPekMwaUExXy1mYw?oc=5)
 - **43** 🇺🇸 **Boat fire child injuries** — Two children, aged 2 and 4, suffered burns in a boat fire.
   - Angle: Children aged 2 and 4 suffer burns in horror boat fire · Show: none
-  - 2 outlets · first report 45 h ago · [news](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPRFpnR2RVYmpLYk1LcHlVckY2T3cxa20wSHZkUHJTbFNJWlEyLVRMNnRGZzQ1anJvVEMzNElQMmg2RzhMUVpxMk04dzllTFg0Q1ZJVlhsWlpYTWt1YktfTVJrVGlvQWRqVUtyZ3dISUNhTWRKcFhzX0xDOXFwblRoQkk0Tlh0a254anQ3cUVaT2EyeUZHaUFKNHhJYWd3ZjlteHJKWmZySGViaWdXMUhwQlhlM3RyZ0JFRmp4cms1NkVDa253Y0EtM0gtMTVSbjVoWVcwZGZsQ1Q2dTNVOXE1NzhBdDNaeEE?oc=5)
+  - 2 outlets · first report 46 h ago · [news](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPRFpnR2RVYmpLYk1LcHlVckY2T3cxa20wSHZkUHJTbFNJWlEyLVRMNnRGZzQ1anJvVEMzNElQMmg2RzhMUVpxMk04dzllTFg0Q1ZJVlhsWlpYTWt1YktfTVJrVGlvQWRqVUtyZ3dISUNhTWRKcFhzX0xDOXFwblRoQkk0Tlh0a254anQ3cUVaT2EyeUZHaUFKNHhJYWd3ZjlteHJKWmZySGViaWdXMUhwQlhlM3RyZ0JFRmp4cms1NkVDa253Y0EtM0gtMTVSbjVoWVcwZGZsQ1Q2dTNVOXE1NzhBdDNaeEE?oc=5)
 - **43** **Jarman Impey boating death** — AFL star Jarman Impey was found dead following a boating accident on the Murray River in Australia.
   - Angle: AFL star Jarman Impey found dead after Murray River boat accident · Show: photos of athlete · Next: coroner report
   - 47 outlets · first report 31 h ago · [news](https://news.google.com/rss/articles/CBMijgFBVV95cUxQNXBRVndvTzNTODE1UlBPZnNZWWQtWUdqdGFuMmZpaERsSWZub05EZXJ0SkY2WFlRNkRkSmZyR2F4SkdDQldieWNpMTBsWG5pZ2N0OFl4R0d0a2U2N0RuNDRzLURMbEQwbmlzc1lOUWJqNWl0M09WUUlOM0ZnSGVxUFVTbDlPai14ODFqVnh3?oc=5)
 - **43** 🇺🇸 **Louisiana boat rescue** — A Louisiana fisherman was rescued after his boat capsized.
   - Angle: Louisiana fisherman rescued after boat capsizes · Show: photos
-  - 2 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMijgFBVV95cUxQbnNVNXR3WDJGOXc1a3AzRk5FX0t0bWtFNm9vSGxyOWxlM3lCQUR1eGxRc3dxeEFrQlBUTFp4Y0VQcUpPamg0Yi1qeGVNYWVSS2ktX3h5Z2t3MlhEOF8tSkpCdVQ2bFRVUkJNY1I0ZEYxQWtCNkVVRWs2X1ZEVDJmQS1MOGh5V1BBSFhGLW93?oc=5)
+  - 2 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMijgFBVV95cUxQbnNVNXR3WDJGOXc1a3AzRk5FX0t0bWtFNm9vSGxyOWxlM3lCQUR1eGxRc3dxeEFrQlBUTFp4Y0VQcUpPamg0Yi1qeGVNYWVSS2ktX3h5Z2t3MlhEOF8tSkpCdVQ2bFRVUkJNY1I0ZEYxQWtCNkVVRWs2X1ZEVDJmQS1MOGh5V1BBSFhGLW93?oc=5)
 - **43** 🇺🇸 **Louisiana boat capsizing** — A fisherman was rescued after his boat capsized in a Louisiana canal.
   - Angle: Louisiana fisherman rescued after boat capsizes in canal · Show: rescue photos
-  - 2 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMijgFBVV95cUxQbnNVNXR3WDJGOXc1a3AzRk5FX0t0bWtFNm9vSGxyOWxlM3lCQUR1eGxRc3dxeEFrQlBUTFp4Y0VQcUpPamg0Yi1qeGVNYWVSS2ktX3h5Z2t3MlhEOF8tSkpCdVQ2bFRVUkJNY1I0ZEYxQWtCNkVVRWs2X1ZEVDJmQS1MOGh5V1BBSFhGLW93?oc=5)
+  - 2 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMijgFBVV95cUxQbnNVNXR3WDJGOXc1a3AzRk5FX0t0bWtFNm9vSGxyOWxlM3lCQUR1eGxRc3dxeEFrQlBUTFp4Y0VQcUpPamg0Yi1qeGVNYWVSS2ktX3h5Z2t3MlhEOF8tSkpCdVQ2bFRVUkJNY1I0ZEYxQWtCNkVVRWs2X1ZEVDJmQS1MOGh5V1BBSFhGLW93?oc=5)
 - **43** **Murray River boat accident** — A man is missing and feared dead following a boat capsize on the Murray River in Australia.
   - Angle: AFL Player Missing After Murray River Boat Capsize · Show: search operation · Next: recovery of missing person
   - 27 outlets · first report 31 h ago · [news](https://news.google.com/rss/articles/CBMikAFBVV95cUxOM3p4aWdyRlZJbTRzLWhBRnRsUFFjQ0ZXcWxod19vVUFyN3ltWWZyQ2lELVFYcnNxOGQ5amRmOEdfR0lvOGFxTUQ4bVJfYW8yYWhaOXhDV05BcmpyQzFQMU9jOXQzRGhqZFFBeDlKVkZsekFSbWM2aHZvVzI4Mll1MDZIZjFoQkZEQWNxREw1aUc?oc=5)

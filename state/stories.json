@@ -3007,20 +3007,20 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-29T17:49:26+00:00",
+  "brk_at": "2026-12-29T19:36:59+00:00",
   "brk_score": 45,
   "eff": 30,
   "first_seen": "2026-12-28T21:38:16+00:00",
   "headlines": [
-   "Thousands lose power across Central Virginia as strong winds bring down trees, power lines",
    "Deadly nor’easter isn’t done yet",
    "Virginia Storm Strands Drivers in Up to 20 Inches of Snow",
    "Hamilton County opens evacuation shelter amid river flooding",
    "River flooding concerns continue as nor’easter moves out",
-   "Some roads closing in Vancouver amid coastal flooding warning"
+   "Some roads closing in Vancouver amid coastal flooding warning",
+   "Tens of thousands in Maine without power after overnight nor’easter rips across state"
   ],
   "hot": null,
-  "last_seen": "2026-12-29T17:49:26+00:00",
+  "last_seen": "2026-12-29T19:36:59+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMzB3M0IwZF9SVTdGZGRpYWY5VTVZcWdsVVRkS2paNUpzVEFDVTd2bmJueHR5SFNJU2lYZ21OdzlBY016Y09aZFJFUVZRcG1xSlAxSVBXb3MwaWdSdXdLUFpKOXlfRmRHZDhyZEhvVlpROC1WWkI4VmFvZ1RaamlFUzF1YmRlU19qeE40bmY4VExsMV9Jb0pkQTFaTE12NEpyRTE4OVR3eXpSUDNqdS1lblhLa05nM3hXSnVZSWFIdW9VQQ?oc=5",
    "published": "2026-12-29T16:12:57+00:00",
@@ -3054,12 +3054,18 @@
     "published": "2026-12-29T15:09:32+00:00",
     "source": "CTV News",
     "trade": false
+   },
+   {
+    "published": "2026-12-29T12:48:00+00:00",
+    "source": "The Portland Press Herald",
+    "trade": false
    }
   ],
   "score": 45,
   "sources": [
    "NewsBreak: Local News & Alerts",
-   "CTV News"
+   "CTV News",
+   "The Portland Press Herald"
   ],
   "title": "Deadly nor’easter isn’t done yet",
   "topic": "Coastal storm impact",
@@ -10553,49 +10559,6 @@
   "topic": "Road collision death",
   "us": true
  },
- "road-collision-shapadu": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-22T19:30:56+00:00",
-  "brk_score": 30,
-  "eff": -30,
-  "first_seen": "2026-12-22T13:09:34+00:00",
-  "headlines": [
-   "Man killed, wife and infant son injured in car-tanker crash on Shapadu Highway",
-   "Two injured after 'reckless' tricycle rider crashed with fuel tanker at Osino"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-22T19:30:56+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWG9TbHlFcE9ORi1tVXpMX1VSTkNITFBrRC14aU5IYnAxc25TZzlWc2hFLUZsOUVWZG9wbXN4M1hIRUZlNXVmQ1BLWmNiS1JBaHdjZmZqbnpXcUZCX1RqTEdUMUVpRXUtaGxsSnVUZFd0TURvT2V0SE1QNEFOYnpmbzZnNGNLcTZIN2JPRFVyYkJSYXlMTHJtTVJPNWlwUnYtSXc?oc=5",
-   "published": "2026-12-22T15:03:49+00:00",
-   "title": "Two injured after 'reckless' tricycle rider crashed with fuel tanker at Osino"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWG9TbHlFcE9ORi1tVXpMX1VSTkNITFBrRC14aU5IYnAxc25TZzlWc2hFLUZsOUVWZG9wbXN4M1hIRUZlNXVmQ1BLWmNiS1JBaHdjZmZqbnpXcUZCX1RqTEdUMUVpRXUtaGxsSnVUZFd0TURvT2V0SE1QNEFOYnpmbzZnNGNLcTZIN2JPRFVyYkJSYXlMTHJtTVJPNWlwUnYtSXc?oc=5",
-  "names": [],
-  "one_line": "Two people were injured following a collision between a tricycle and a fuel tanker in Osino.",
-  "recent": [
-   {
-    "published": "2026-12-22T12:52:00+00:00",
-    "source": "The Star",
-    "trade": false
-   },
-   {
-    "published": "2026-12-22T15:03:49+00:00",
-    "source": "Graphic Online",
-    "trade": false
-   }
-  ],
-  "score": 30,
-  "sources": [
-   "The Star",
-   "Graphic Online"
-  ],
-  "title": "Two injured after 'reckless' tricycle rider crashed with fuel tanker at Osino",
-  "topic": "Road tanker collision",
-  "us": false
- },
  "robot-ship-trials": {
   "alerted": null,
   "big_sent": false,
@@ -11188,51 +11151,6 @@
   "title": "SeaLink crews set to strike during peak holiday period",
   "topic": "SeaLink holiday strike",
   "us": false
- },
- "seattle-airport-snow-disruption": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-22T19:30:56+00:00",
-  "brk_score": 20,
-  "eff": -40,
-  "first_seen": "2026-12-21T22:09:07+00:00",
-  "headlines": [
-   "Heavy Snow Disrupts Flights at Seattle Airport",
-   "Vehicles were stuck in the snow at Seattle-Tacoma International Airport as a snowstorm hit the area. Video shows multiple vehicles stopped on a roadway near the airport and a group of people trying to push a car through the sn...",
-   "Severe storms threaten to snarl holiday travel as Seattle faces lingering power outages"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-22T19:30:56+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB2Qm1BVFp5X1lraE1iZVI3QzRpYjhOTzFQeHdOeWswSTAyeTJldjloOGNyTGhFQTFyZnVrNlprYjh2QWdrZzQtSkVxVi0weFlfcmdpWjdlV2JVbFFaQWQ4ejBfeUxzTEFsSVh6VnpPTHh6S0RYU25YMTN3?oc=5",
-   "published": "2026-12-22T17:41:53+00:00",
-   "title": "Severe storms threaten to snarl holiday travel as Seattle faces lingering power outages"
-  },
-  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTWlBdjZEZXlyanA5ZXpXbTZrS2I1QUVGdF92TEM5TEc3SkdYa3BhOHVDd0p5WkRRaUp2VTMyWXQ3em96TlVaWXdfdVA5ZGluZ3hNMDF1cm13NkhqX0RWQl9vSDRMbUZYaG5UemRSQ1B5dTc4WFFBaFpLUVY3M0xoUXFtQmR1QVlQOXhGNXpqZHA?oc=5",
-  "names": [],
-  "one_line": "Heavy snowfall caused significant flight disruptions at Seattle Airport.",
-  "recent": [
-   {
-    "published": "2026-12-22T12:06:11+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   },
-   {
-    "published": "2026-12-22T17:41:53+00:00",
-    "source": "The Mercury",
-    "trade": false
-   }
-  ],
-  "score": 20,
-  "sources": [
-   "NTD News",
-   "NewsBreak: Local News & Alerts",
-   "The Mercury"
-  ],
-  "title": "Heavy Snow Disrupts Flights at Seattle Airport",
-  "topic": "Heavy snow disrupts Seattle airport flights",
-  "us": true
  },
  "seoul-ship-collision-spill": {
   "alerted": null,
