@@ -1,5 +1,5 @@
 {
- "ai_calls": 221,
+ "ai_calls": 222,
  "alerts": [],
  "blocked": [
   {
@@ -2529,6 +2529,13 @@
    "score": 30,
    "story": "coastal-storm-hampton-roads",
    "title": "Some roads closing in Vancouver amid coastal flooding warning",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "local-fire-accident",
+   "title": "Suspect sought in suspicious fire in Huntsville, Ont.",
    "us": false
   }
  ],

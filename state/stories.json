@@ -3132,48 +3132,6 @@
   "topic": "Coastal storm impact",
   "us": true
  },
- "columbia-county-townhouse-fire": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-22T07:46:35+00:00",
-  "brk_score": 15,
-  "eff": -46,
-  "first_seen": "2026-12-21T19:12:59+00:00",
-  "headlines": [
-   "Columbia County crews battling townhouse fire",
-   "Crews respond to active townhome fire in Columbia County, road blocked",
-   "Crews respond to active townhome fire in Columbia County",
-   "Columbia County crews battle townhouse fire",
-   "Four homes engulfed in Columbia County townhome fire",
-   "Fire impacts multiple homes in Columbia County"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-22T17:53:09+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxObHpYelR6ODJ1cHVUYXpoci1xZEktVlBmc0JOTVlUc2hEWFQ0TnlBeU9nQXFKcGlSZlhUSFM2Yy1mYUo2V0tmcUsyN3FUbzlaQS13RG1CdVdKSVlXYnFaRnYtR3V1MWJmWHNfbVpDd2NlcmFxUG54Sk1qM3ZBODZWT0RKYUtMaVFIdUd0Qk9XQ0xid0F1NlBKVW01Z0JkUm52OGlhY2NZZk9TeG8xLWhJdDRkb3lQQXh1UElCczFndw?oc=5",
-   "published": "2026-12-22T17:42:02+00:00",
-   "title": "Fire impacts multiple homes in Columbia County"
-  },
-  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPaXc3UWJXcWVrN1NSR3A3TkNtQndkNVB5SGw5OTduVy11cGlaS2lMcTdiSVl0ZG1KUXhjWXZGV053QU92bFEtazVHbHh0NnpvaUNkTGlET3dQcEtCcDFvMjNsdTg1Tk9xZEN4WlhRM2VuVS1HSDJXQndycU1HY3Z0QnFmckVSSnNWQnkyRUpNM2NtaTE2RHdTRzJjYmt1dUU3UHk2Q3ZGcDFQUDdQN3BDVWJva1Ftd1MwcFdMcm1kdHhRZzYzNTJn?oc=5",
-  "names": [],
-  "one_line": "Firefighters battled a blaze that engulfed four townhomes in Columbia County.",
-  "recent": [
-   {
-    "published": "2026-12-22T17:42:02+00:00",
-    "source": "WFXG",
-    "trade": false
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "WRDW",
-   "WFXG"
-  ],
-  "title": "Four homes engulfed in Columbia County townhome fire",
-  "topic": "Columbia County crews battle townhouse fire",
-  "us": true
- },
  "consumer-product-review": {
   "alerted": null,
   "big_sent": false,
@@ -7425,19 +7383,19 @@
   "eff": 65,
   "first_seen": "2026-12-27T10:38:15+00:00",
   "headlines": [
-   "One Person Injured in Deary House Fire",
    "Multiple fire units dispatched to house fire, Marietta GA",
    "Man airlifted with burns after shed fire near Clinton",
    "Innisfil home is a total loss, engulfed in flames",
    "Like something out of a movie; cat rescued from tree has happy ending",
-   "Sault man accused of setting fire to restroom garbage can"
+   "Sault man accused of setting fire to restroom garbage can",
+   "Suspect sought in suspicious fire in Huntsville, Ont."
   ],
   "hot": null,
-  "last_seen": "2026-12-29T17:19:56+00:00",
+  "last_seen": "2026-12-29T17:59:12+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVjlReTZsM1d1dFhKX29pSzFTS1FGd05fUXFyR1N2OFpUVlNUamgzSWFSU1lqa2FuX1BBS0tNUDJjT1dYdk5DVTRmcEtZMmZ6MWV1RThtazdQREN3WE5fbjUxOUUwelphY1cwNm0wc0hmeW9TNUd2V0VEWC01U0VNQmNmU1VHVXJ2Rjg5VG9SLVdlMmhrd1g3VVBULVBHaGRLWUR4Q0oyYjd6QQ?oc=5",
-   "published": "2026-12-29T15:46:16+00:00",
-   "title": "Sault man accused of setting fire to restroom garbage can"
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTzJDRlNFMXNoU2w2M2ZOcmFtX3daQTNqWEhvdk9yTVh3bEpVZXNoYlZwV3pmV25CY1ZVUXEzbEdGajFLZmNvdmJnbTc3RTZ4alVlS0w2UHlKMjhLc0ctN2xMVzR5VFh6eDUyM0ViamlhV2lZQ3FlbmVnbzViVFlrY1B6WHFOUG1Mb3JFZzYtb2I5VlBC?oc=5",
+   "published": "2026-12-29T17:49:25+00:00",
+   "title": "Suspect sought in suspicious fire in Huntsville, Ont."
   },
   "link": "https://maritime-executive.com/article/fire-damages-oceania-cruise-ship-under-construction-in-italy",
   "names": [],
@@ -7455,6 +7413,11 @@
    },
    {
     "published": "2026-12-29T15:46:16+00:00",
+    "source": "CTV News",
+    "trade": false
+   },
+   {
+    "published": "2026-12-29T17:49:25+00:00",
     "source": "CTV News",
     "trade": false
    }
@@ -9524,40 +9487,6 @@
    "Facebook"
   ],
   "title": "An orca swallowed tuna with a tracker. This is how it spent 11 days",
-  "topic": "Orca hunting behavior",
-  "us": true
- },
- "orcas-hunting-whales": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -36,
-  "first_seen": "2026-12-22T17:53:09+00:00",
-  "headlines": [
-   "How Orcas Hunt Whales Off California"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-22T17:53:09+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbkJlWVBZak4ydFdld3U4X19HSXdHdjBfWERMaXpOcGFpUnJ1cWRkemNENTVTd3NKN0Rta0R3azZEcjhOZkZ6YjFnc2dQVnhQVG5OWFpncTJUVTkyTkpsOW5KU2o3dUQ0THpiV1hVYXhwamFHRmVqa2NwbTV1YzRLTA?oc=5",
-   "published": "2026-12-22T17:45:00+00:00",
-   "title": "How Orcas Hunt Whales Off California"
-  },
-  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbkJlWVBZak4ydFdld3U4X19HSXdHdjBfWERMaXpOcGFpUnJ1cWRkemNENTVTd3NKN0Rta0R3azZEcjhOZkZ6YjFnc2dQVnhQVG5OWFpncTJUVTkyTkpsOW5KU2o3dUQ0THpiV1hVYXhwamFHRmVqa2NwbTV1YzRLTA?oc=5",
-  "names": [],
-  "one_line": "An educational look at how orcas hunt whales off the coast of California.",
-  "recent": [
-   {
-    "published": "2026-12-22T17:45:00+00:00",
-    "source": "WorldAtlas",
-    "trade": false
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "WorldAtlas"
-  ],
-  "title": "How Orcas Hunt Whales Off California",
   "topic": "Orca hunting behavior",
   "us": true
  },
