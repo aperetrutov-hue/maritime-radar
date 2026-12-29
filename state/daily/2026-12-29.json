@@ -1,5 +1,5 @@
 {
- "ai_calls": 59,
+ "ai_calls": 61,
  "alerts": [],
  "blocked": [
   {
@@ -141,6 +141,21 @@
    "conf": 85,
    "reason": "Ship attack in a high-risk zone near Djibouti, likely linked to regional maritime conflict.",
    "title": "Vizag Sailor Missing After Ship Attack Near Djibouti; Family Seeks Urgent Search"
+  },
+  {
+   "conf": 100,
+   "reason": "Direct military strike on a naval facility during an active conflict.",
+   "title": "Naval shipyard in Port of Havana destroyed by U.S. bombing campaign"
+  },
+  {
+   "conf": 90,
+   "reason": "Naval expansion and submarine trials in the context of regional tensions.",
+   "title": "Security Vessel News Roundup | December 29 – US patrol boat orders for Denmark, Taiwanese submarine trials and South Korea's continued naval expansion"
+  },
+  {
+   "conf": 90,
+   "reason": "Launch of military patrol boats with combat systems.",
+   "title": "South Korean yard launches four more PKX-B batch-II navy patrol boats"
   }
  ],
  "items": [
@@ -367,6 +382,13 @@
    "story": "none",
    "title": "Sinking Ship? HC Mike McCarthy Responds to Steelers Culture Concerns",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "pune-tanker-collision",
+   "title": "Tanker collision in Pimpri kills 20-year-old engineering student",
+   "us": false
   }
  ],
  "morning_sent": false,
