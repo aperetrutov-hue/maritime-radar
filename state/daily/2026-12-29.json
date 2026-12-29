@@ -1,5 +1,5 @@
 {
- "ai_calls": 233,
+ "ai_calls": 238,
  "alerts": [],
  "blocked": [
   {
@@ -576,6 +576,21 @@
    "conf": 80,
    "reason": "Concerns military drone procurement and supply chain sanctions.",
    "title": "Waltz questions how the Cuban regime obtains parts for drones while there are shortages of food and medicine"
+  },
+  {
+   "conf": 80,
+   "reason": "Discusses potential maritime choke points and oil market impacts linked to Iran war fatigue and US-Cuba tensions.",
+   "title": "Oil Dips On Iran War Fatigue, But Alarm Sounds On Potential New Cuba/U.S. Waterway Choke Point"
+  },
+  {
+   "conf": 100,
+   "reason": "Attacks on commercial vessels in the Gulf are linked to regional conflict and maritime security threats.",
+   "title": "Fourth Qatari LNG carrier hit in Gulf waters this month"
+  },
+  {
+   "conf": 100,
+   "reason": "Ferry service suspension is a direct result of military attacks by the Russian Federation.",
+   "title": "Ukraine and Romania have suspended ferry service due to attacks by the Russian Federation"
   }
  ],
  "items": [
@@ -2678,6 +2693,13 @@
    "story": "history-trivia-list",
    "title": "Best of PBO 2026: The sailing adventures you loved most this year",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 40,
+   "story": "aviation-accident-report",
+   "title": "FAA Investigates Delta Near-Midair Collision Involving Private Jet",
+   "us": true
   }
  ],
  "learned": [

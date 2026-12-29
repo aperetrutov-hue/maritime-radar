@@ -635,38 +635,38 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-29T00:14:31+00:00",
-  "brk_score": 30,
+  "brk_at": "2026-12-29T19:07:17+00:00",
+  "brk_score": 40,
   "eff": 30,
   "first_seen": "2026-12-23T03:58:36+00:00",
   "headlines": [
-   "Nepal Helicopter Crash: Four Killed After Chopper Hits Zipline Near Tamakoshi River",
    "NTSB releases final helicopter crash report",
    "Four killed in helicopter crash in eastern Nepal",
    "NTSB takes over investigation after crop duster helicopter crash in Kings County",
    "FAA Investigates After Delta Flight Avoids Collision With Private Jet",
-   "\"Tell Us Why 179 Never Came Home\": Jeju Air Crash Remembered on Second Anniversary"
+   "\"Tell Us Why 179 Never Came Home\": Jeju Air Crash Remembered on Second Anniversary",
+   "FAA Investigates Delta Near-Midair Collision Involving Private Jet"
   ],
   "hot": null,
-  "last_seen": "2026-12-29T10:19:36+00:00",
+  "last_seen": "2026-12-29T19:07:17+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBKalpqVmFMX2pjcFE1MUo1X3BSOVhwN0tRR1N5Mmp2ZEJpbTZRamJBaHhhRVU2eTBReUhPOXA1SFBXblBqZWd1c1J3LW9HOXBGZC1LeHRWaGpVNDJ0?oc=5",
-   "published": "2026-12-29T04:03:37+00:00",
-   "title": "\"Tell Us Why 179 Never Came Home\": Jeju Air Crash Remembered on Second Anniversary"
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB6U2Fqd3p5a0tSdk5CdXFxX3QxMW9zdnluNndxUHNSeTFVblJ3dUM5LVNWSkw1MEE5VlJ0UTVxRFlwNHRYQ2lQSjV3dHMwWW5yOU1VQ1pzc09QNF92WW43QmtCSm4?oc=5",
+   "published": "2026-12-29T18:46:30+00:00",
+   "title": "FAA Investigates Delta Near-Midair Collision Involving Private Jet"
   },
-  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdHRLcmZHYVlaTTVubDl0dWRHNW5pWXdKMHJMS0lpN2llbS1tbVBPUFpOSmc4VlZrZVNCdWpsUWlGaDJGcUVGMU5BQlp5YW5CekRfQWpaQjgtbVBYSkpjYlE4RmlGQVZwWFFCRE1saVV0SDA5WkZTZ1BfMTJxQnlDRk93MmFMbWpoelZ4TWdVN04wQVkxTUMwTlQ3SGVmNTZNUEl2Mmp6a3p2U3NRNXJraU93UHpiZ1k?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB6U2Fqd3p5a0tSdk5CdXFxX3QxMW9zdnluNndxUHNSeTFVblJ3dUM5LVNWSkw1MEE5VlJ0UTVxRFlwNHRYQ2lQSjV3dHMwWW5yOU1VQ1pzc09QNF92WW43QmtCSm4?oc=5",
   "names": [
    "Timothy G Tarris"
   ],
-  "one_line": "The NTSB has released its final findings regarding a fatal helicopter crash in West Alton.",
+  "one_line": "The FAA is investigating a near-midair collision involving a Delta flight and a private jet.",
   "recent": [
    {
-    "published": "2026-12-29T04:03:37+00:00",
-    "source": "국민일보",
+    "published": "2026-12-29T18:46:30+00:00",
+    "source": "Cruise Addicts",
     "trade": false
    }
   ],
-  "score": 30,
+  "score": 40,
   "sources": [
    "Avi-Go",
    "Alton Telegraph",
@@ -683,9 +683,10 @@
    "AdVantageNews.com",
    "Sharjah24",
    "Travel Pulse",
-   "국민일보"
+   "국민일보",
+   "Cruise Addicts"
   ],
-  "title": "NTSB Releases Final Findings in Fatal West Alton Helicopter Crash",
+  "title": "FAA Investigates Delta Near-Midair Collision Involving Private Jet",
   "topic": "Aviation accident report",
   "us": true
  },
