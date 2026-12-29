@@ -1,4 +1,4 @@
-# News board — Tue 29 Dec 18:12 Vilnius
+# News board — Tue 29 Dec 18:41 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -17,7 +17,4 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 6 outlets · first report 45 h ago · [news](https://news.google.com/rss/articles/CBMivwFBVV95cUxNeXJLNTVGcm5RZzQ5YktYUk5BZTNpR0t6R2Y2aGx0UWhfRzRNLVhqTnBybjdUbHl2a1p6X1NGcXJFTFptTkxFZkFqQ3lnX1lUc3ZyVXMwdVFHRGFDb1lpOXdPYzBmZXRUdmRsN01aTEN4U0VzY24wbk83Vi02Ri1fZ0ZCRTZDeDlIMlljdVRsY1dBT2dFVmwwbGV1TVRhaGlNQ0N1Qzdra1pkYW5uZUlDNlh0VlFvR2xGeTh5Y0drTQ?oc=5)
 - **52** 🇺🇸 📹 **ISS cooling system repair** — Astronauts have successfully installed a spare pump to fix a cooling-loop failure on the International Space Station.
   - Angle: Astronauts complete emergency cooling system repair on the ISS · Show: spacewalk footage · Next: final spacewalk completion
-  - 5 outlets · first report 42 h ago · [news](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSkxKWnVTcHFLb2R1dzFvTmhjWGVDVVRlaWVSNWl4bDc4b0pqQkw5RUVod0VPS0tWQ2dWU3IzVWhUd3Z2TC1WaWhCQTBtRHNQRHM4VW9KclA2MWJjWWNHcFNnT040OGRYV3RMYnhNQ29xTmotVk44b3hQOHM4Z0VhVk1USU1fYVZSVERGQ2l6S1NFSVVBME1lelc4WktfSzVyWGtwaVg5MlJ0M1RNLW5lQ2x4TkNBeVhj?oc=5)
-- **46** 🇺🇸 📹 **Rocket Lab launch record** — Rocket Lab closed 2026 with a record-breaking 26 Electron launches.
-  - Angle: Rocket Lab sets annual launch record with 26 missions · Show: rocket launch footage · Next: Neutron rocket updates
-  - 6 outlets · first report 47 h ago · [news](https://news.google.com/rss/articles/CBMilgFBVV95cUxOazNYLXZScy04OUQtR3p5Nk1GWWloY2U3ZVJneDRyaDBfMkNtcV82RmNmU21qSnlRVFdGUi10Z3VHT0tnUi1xcWZDV0laSWRQNTVhZVdzQTA5Z25GQXdXcW4yUUxsM1pBTWJjR1o0VnBMQTVBY0tYQUV3NGF1c3l6MEhqZnJhVmMtaE5TU0RvcHZTd2ViUlE?oc=5)
+  - 5 outlets · first report 43 h ago · [news](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSkxKWnVTcHFLb2R1dzFvTmhjWGVDVVRlaWVSNWl4bDc4b0pqQkw5RUVod0VPS0tWQ2dWU3IzVWhUd3Z2TC1WaWhCQTBtRHNQRHM4VW9KclA2MWJjWWNHcFNnT040OGRYV3RMYnhNQ29xTmotVk44b3hQOHM4Z0VhVk1USU1fYVZSVERGQ2l6S1NFSVVBME1lelc4WktfSzVyWGtwaVg5MlJ0M1RNLW5lQ2x4TkNBeVhj?oc=5)

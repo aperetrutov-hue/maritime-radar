@@ -1,4 +1,4 @@
-# News board — Tue 29 Dec 18:12 Vilnius
+# News board — Tue 29 Dec 18:41 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -17,4 +17,4 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 22 outlets · first report 39 h ago · [news](https://news.google.com/rss/articles/CBMivAFBVV95cUxOSWczZWJkSlJIQXBwaTd1MEdNXzlfYkN6aGVKVUtWdmdFM2pIVW5FM2FfRFh2TUtvWmowWlo4YWhzSHhLaDlYSlBWY25CQUtKc2NVSXpza3VZVEdjMGFGZk82dWhZRGZJN3pudjNzSzFYSU9DLXRGN0g2bVExa1Y4SlZFYzJJTkV1cElxY1FzUGNWWWJESVhpN3Jsb1YybjdkRW53czJrZk90Vk1mVlEyb0ViV2ZmRVJrNEktRA?oc=5)
 - **41** **Maybank and Vodafone cyber breach** — A cybersecurity breach at Maybank and Vodafone has exposed customer bank details and resulted in unauthorized transfers.
   - Angle: Cybersecurity breach hits Maybank and Vodafone, exposing customer bank details · Show: bank logo graphics · Next: official security audit report
-  - 28 outlets · first report 45 h ago · [news](https://news.google.com/rss/articles/CBMijAFBVV95cUxOSHg0UnVpZndIelJZd3plNlRfbGxUbzMxUFU0TWhuU3oxTXNJYW9ab3BRWVQwRXJieDlsM01VMG1PbFJfalExVzY3LTRXbkg2RW55VzZQOFY1Rkdta3J0Tmc3ZEp1S0E3QTU0eFlrbERJemJtam81RXRPR0dmbEZEY0FXcXdwY3Y1QlVpNQ?oc=5)
+  - 28 outlets · first report 46 h ago · [news](https://news.google.com/rss/articles/CBMijAFBVV95cUxOSHg0UnVpZndIelJZd3plNlRfbGxUbzMxUFU0TWhuU3oxTXNJYW9ab3BRWVQwRXJieDlsM01VMG1PbFJfalExVzY3LTRXbkg2RW55VzZQOFY1Rkdta3J0Tmc3ZEp1S0E3QTU0eFlrbERJemJtam81RXRPR0dmbEZEY0FXcXdwY3Y1QlVpNQ?oc=5)
