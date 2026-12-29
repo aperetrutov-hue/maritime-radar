@@ -1,5 +1,5 @@
 {
- "ai_calls": 189,
+ "ai_calls": 195,
  "alerts": [],
  "blocked": [
   {
@@ -501,6 +501,11 @@
    "conf": 80,
    "reason": "Political commentary on warmongering.",
    "title": "How To Stop the Lawless Warmonger"
+  },
+  {
+   "conf": 95,
+   "reason": "Military strikes on a sovereign nation affecting maritime shipping lanes",
+   "title": "US strikes on Cuba raise questions for shipping"
   }
  ],
  "items": [
@@ -2224,6 +2229,55 @@
    "score": 15,
    "story": "highway-accident",
    "title": "Father, 1-year-old daughter, and driver dead after Montreal park car crash",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "coastal-storm-hampton-roads",
+   "title": "Virginia Storm Strands Drivers in Up to 20 Inches of Snow",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "schooner-roseway-water-ingress",
+   "title": "Rockland thanks Coast Guard following overnight rescue of Schooner Roseway",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 60,
+   "story": "murray-river-boat-capsizing",
+   "title": "Search resumes for Jarman Impey after Murray River accident",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 70,
+   "story": "murray-river-boat-capsizing",
+   "title": "Body found in search for Jarman Impey",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "murray-river-boat-capsizing",
+   "title": "The Hawks were enjoying their holidays. Then they were summoned for a distressing group call",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 65,
+   "story": "murray-river-boat-capsizing",
+   "title": "Watch 9News Latest Stories - Season 2026 - AFL star Jarman Impey killed in a horror speedboat crash",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "tanker-seafarer-missing",
+   "title": "Vizag Seafarer Missing: Family Seeks Answers on Search",
    "us": false
   }
  ],
