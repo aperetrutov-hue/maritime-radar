@@ -1,5 +1,5 @@
 {
- "ai_calls": 112,
+ "ai_calls": 113,
  "alerts": [],
  "blocked": [
   {
@@ -261,6 +261,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "U.S. strikes Cuba, destroys drone, missile program, Naval shipyard"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Oil Climbs as Fresh Tanker Attacks Fuel Supply Fears"
   }
  ],
  "items": [
@@ -809,6 +814,20 @@
    "story": "none",
    "title": "Repsol kicks off P&A programme offshore Spain",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "jindo-tanker-collision",
+   "title": "Oil From Jindo Tanker Collision Reaches Waters 3 Kilometers Off Jeju Island",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "history-trivia-list",
+   "title": "Digby County 2026 Year in Review: A look back at the news",
+   "us": true
   }
  ],
  "morning_sent": true,
