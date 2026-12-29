@@ -1,17 +1,17 @@
-# News board — Tue 29 Dec 19:10 Vilnius
+# News board — Tue 29 Dec 19:39 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## BOAT
-- **69** **AFL player boat accident** — Police are investigating a boating tragedy involving an AFL player.
-  - Angle: Police investigate boat tragedy involving AFL star · Show: police scene photos · Next: coroner report
-  - 61 outlets · first report 29 h ago · YT best: 9 News Australia 48K in 4.5h · [news](https://news.google.com/rss/articles/CBMiekFVX3lxTFBidkI4NTJJMDJmUVY4WV9OYmpmN2NUcm5OeTFaZjhubVVzUDBQbVVRclJjTXNmQTZheVFvTTJka3lMcWFtNVM0V25PR3VXeGFRUmlFS2FHMnloQXBNRmlSaE9SeUM2bUhwT2RSMEV5dXpia2RrOVJoMHdR?oc=5)
+- **69** **AFL player boat death** — An AFL star was found dead following a boating accident on the Murray River.
+  - Angle: AFL Star Found Dead in Tragic Boating Accident · Show: photos of player · Next: Coroner report
+  - 73 outlets · first report 29 h ago · YT best: 9 News Australia 48K in 4.5h · [news](https://news.google.com/rss/articles/CBMif0FVX3lxTE5mTEdreHJ3RnB3by1EeUk0aVhzcTlXR0pEMW5nZVlGaElRVjdOdm52SWZKN0s5d2Y0SGV6NUo3ZDVEQW8tcmowWVhOczVYZU5UenVZaC03NWNuSzQ1REFvYVNoNGxuRnpQc0RKQmNFOGExWFlnLUotVmVNeTBRbkE?oc=5)
 - **64** 📹 📨 sent **AFL player boat accident** — An AFL star is missing after a boat capsized on the Murray River.
   - Angle: AFL star feared missing after boat capsize · Show: photos · Next: search and rescue update
   - 88 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMiekFVX3lxTFBidkI4NTJJMDJmUVY4WV9OYmpmN2NUcm5OeTFaZjhubVVzUDBQbVVRclJjTXNmQTZheVFvTTJka3lMcWFtNVM0V25PR3VXeGFRUmlFS2FHMnloQXBNRmlSaE9SeUM2bUhwT2RSMEV5dXpia2RrOVJoMHdR?oc=5)
 - **62** 📹 **Altona Beach jet ski crash** — A jet ski driver has been arrested following a crash that left two people seriously injured at Altona Beach.
   - Angle: Jet ski driver arrested after crash injures two · Show: jet ski photos · Next: court appearance
-  - 17 outlets · first report 32 h ago · YT best: ABC News 1.3M in 9.3h · [news](https://www.abc.net.au/news/2026-12-29/murray-bridge-jet-ski-crash-charges-woman-teen-injured/107543282?utm_source=abc_news_app)
+  - 17 outlets · first report 33 h ago · YT best: ABC News 1.3M in 9.3h · [news](https://www.abc.net.au/news/2026-12-29/murray-bridge-jet-ski-crash-charges-woman-teen-injured/107543282?utm_source=abc_news_app)
 - **59** **Jarman Impey boating death** — AFL star Jarman Impey's body was recovered after a boating accident on the Murray River.
   - Angle: AFL star Jarman Impey found dead after boating accident · Show: photos of athlete · Next: coroner report
   - 39 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMijgFBVV95cUxQNXBRVndvTzNTODE1UlBPZnNZWWQtWUdqdGFuMmZpaERsSWZub05EZXJ0SkY2WFlRNkRkSmZyR2F4SkdDQldieWNpMTBsWG5pZ2N0OFl4R0d0a2U2N0RuNDRzLURMbEQwbmlzc1lOUWJqNWl0M09WUUlOM0ZnSGVxUFVTbDlPai14ODFqVnh3?oc=5)
@@ -20,25 +20,22 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 28 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNenRzRkhPRi0tck1Fck5Fd3l3cUZxT1EzMmgyR2lEODhvTHpBeVNrLVZ2WDVNRmRHN0Rjb2x5TktfYi1EMFZlaDJoeFBibnNncDN1UVZxdFNGTDExWjdER2I1MmJjelFpbEJ6MUNScVEzNzhadUlrSG1QUUt2SC1LVGVob1ZLa2kzQ0JxeEVQU3lvS0xoeUhtS2xvQl8wYm81YThqT3pQZXRETXEwS0RRX1l0WDRvZUxjVlZSZVpCU0VuM3RlUVFfY2FhV0xBZU8tTHFCUzBSa01lYjh5b0R0WjR3?oc=5)
 - **57** 📹 **AFL star Jarman Impey Murray River boat tragedy** — A body believed to be AFL star Jarman Impey was found after a boating tragedy on the Murray River in Australia that left three rescued.
   - Angle: Body Found in Search for Missing AFL Star Jarman Impey After Murray River Boating Tragedy · Show: river search aerials · Next: Police official identification confirmation
-  - 30 outlets · first report 22 h ago · [news](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNenRzRkhPRi0tck1Fck5Fd3l3cUZxT1EzMmgyR2lEODhvTHpBeVNrLVZ2WDVNRmRHN0Rjb2x5TktfYi1EMFZlaDJoeFBibnNncDN1UVZxdFNGTDExWjdER2I1MmJjelFpbEJ6MUNScVEzNzhadUlrSG1QUUt2SC1LVGVob1ZLa2kzQ0JxeEVQU3lvS0xoeUhtS2xvQl8wYm81YThqT3pQZXRETXEwS0RRX1l0WDRvZUxjVlZSZVpCU0VuM3RlUVFfY2FhV0xBZU8tTHFCUzBSa01lYjh5b0R0WjR3?oc=5)
+  - 30 outlets · first report 23 h ago · [news](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNenRzRkhPRi0tck1Fck5Fd3l3cUZxT1EzMmgyR2lEODhvTHpBeVNrLVZ2WDVNRmRHN0Rjb2x5TktfYi1EMFZlaDJoeFBibnNncDN1UVZxdFNGTDExWjdER2I1MmJjelFpbEJ6MUNScVEzNzhadUlrSG1QUUt2SC1LVGVob1ZLa2kzQ0JxeEVQU3lvS0xoeUhtS2xvQl8wYm81YThqT3pQZXRETXEwS0RRX1l0WDRvZUxjVlZSZVpCU0VuM3RlUVFfY2FhV0xBZU8tTHFCUzBSa01lYjh5b0R0WjR3?oc=5)
 - **54** 🇺🇸 📹 **Chickamauga Lake boat fire** — A duck hunter was rescued after their boat motor caught fire near Pinky’s Point on Chickamauga Lake.
   - Angle: Duck hunter rescued after boat motor fire on Chickamauga Lake · Show: boat fire
   - 2 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMitgFBVV95cUxNai1IV3BWQ3FEU1VleGFFM2tQRVJ5MWhMbDR2bGw4eWl2d3E5MG52S2dzbGU3VUh3cFNhWXlCdl85OGNBREdxZHZDOE9qTmJ2ODU5WDRWV3FXcWN2TzBUbldnU29vSHVTMXJUeUNlWndhVkR2LVlBNmF6Q1V3WlJta1pyM0JuRGN0VFJpMy04QUNGVDd1YXd6dWdYVFBOSFI4a2pPaVIxYUFaVWV1dE9ZaGlXVEgwdw?oc=5)
 - **54** 📹 **Jindo tanker collision oil spill** — Over 422,000 liters of bunker fuel spilled into the sea following a two-tanker collision off Jindo, South Korea, with the slick reaching Jeju waters.
   - Angle: Massive 422,000-Liter Oil Spill Reaches Jeju Waters After South Korea Tanker Collision · Show: oil slick aerials · Next: Containment and cleanup progress report
-  - 7 outlets · first report 34 h ago · [news](https://news.google.com/rss/articles/CBMif0FVX3lxTE9XdnhzSDByV1pySGd2NmpreDItMmVPTl9uR0FQRDZtRjY0ZjRra1JqZExzeWdFTnJFTVJLZ285bFpUQVFEb2Q3ZjJBTUptVFc3UzgyMl9XSTVVRkdOdXBWTFJpQ2dDUmh0LU1Xd280SE83azZkSl9YeTZ6RUpLVUE?oc=5)
+  - 7 outlets · first report 35 h ago · [news](https://news.google.com/rss/articles/CBMif0FVX3lxTE9XdnhzSDByV1pySGd2NmpreDItMmVPTl9uR0FQRDZtRjY0ZjRra1JqZExzeWdFTnJFTVJLZ285bFpUQVFEb2Q3ZjJBTUptVFc3UzgyMl9XSTVVRkdOdXBWTFJpQ2dDUmh0LU1Xd280SE83azZkSl9YeTZ6RUpLVUE?oc=5)
 - **54** 🇺🇸 📹 **Rockland boat rescue** — Three people and two dogs were rescued after their sailboat ran aground in Rockland during a nor'easter.
   - Angle: Coast Guard Rescues 3 People and 2 Dogs from Grounded Schooner · Show: rescue footage
   - 2 outlets · first report 5 h ago · [news](https://news.google.com/rss/articles/CBMixwFBVV95cUxNZjUtVEZZNFp3NXVmZ01FZFlBY1ZEM2ZVOWhnOU44U2MwbGIwZmZVVFdvd2t6dXdQU1F1V085YXFMVWJORjZzMlZZei10ZHptYklMZXZFRlFlLWpBcnEwS0ZtTU1aUFpaRnpWaHd0M2dSYTFXM2xYYUdZYkpJakVIYk5PRmpLVnUtbHA2eEw4M1NnM2hNTWR5ZnlWT1g1bkV3cHdrdy05V3AyYkd3OVBEeGk0WnQybk8yeTFvenFFeFZBRkd0aGNr?oc=5)
 - **52** 🇺🇸 📹 **Poulsbo boat fire** — A man was hospitalized following a boat fire in Poulsbo.
   - Angle: Man hospitalized after boat fire in Poulsbo · Show: photos · Next: Fire marshal cause determination
-  - 2 outlets · first report 45 h ago · [news](https://news.google.com/rss/articles/CBMisgFBVV95cUxOeWF5QTNJdF9XRGxzMVV5OUNJYkxmdXJNSTdYdUotcHFTR1FVYW5XZHNhS3U2YkRtcFZ2VDNnSE1mNG9ZbWwtX2JyclcySy1lQlVtRzRGNFlqRW9DNS1YTTZwOHp0aDFCdkhJZmxwbkJSZFRvNUpJZW14ZHRKT3dDcVZlS0F1UlVITTFsVHpiWVRDOF8zR3Q5djRzZzFaaTFSOVlKTkVsVGgwcXd2RkNwMDBn?oc=5)
+  - 2 outlets · first report 46 h ago · [news](https://news.google.com/rss/articles/CBMisgFBVV95cUxOeWF5QTNJdF9XRGxzMVV5OUNJYkxmdXJNSTdYdUotcHFTR1FVYW5XZHNhS3U2YkRtcFZ2VDNnSE1mNG9ZbWwtX2JyclcySy1lQlVtRzRGNFlqRW9DNS1YTTZwOHp0aDFCdkhJZmxwbkJSZFRvNUpJZW14ZHRKT3dDcVZlS0F1UlVITTFsVHpiWVRDOF8zR3Q5djRzZzFaaTFSOVlKTkVsVGgwcXd2RkNwMDBn?oc=5)
 - **52** 🇺🇸 📹 **Susquehanna River boat capsizing rescue** — Three hunters are rescued from a Susquehanna River island in Luzerne County after their boat capsizes.
   - Angle: Three Hunters Rescued From Susquehanna River Island After Boat Capsizes in Luzerne County · Show: river rescue boat footage
   - 3 outlets · first report 47 h ago · [news](https://news.google.com/rss/articles/CBMi7gFBVV95cUxObE0yRTRZX2wyUXJBZ1RKcmlkQzdBX3NTMVI5Q0djYUVxTlpOUkpGV3JLVEZqNXFNTV9JMXVhUnBwOHNjcHR6aUlVRWItTXFQdS1sNEMxQmtLRXVCT0N0cmdwVjFLQmxid3EtaU82Slc3Ukh3QUtWZjhid3JMQ3F3aEZwd21kSTRSZjh5ZWptX0tVcmtzblRiblBEZlhHYjZheEVHUkU5cEl2RlNyY0ZRZ1JmclFHc0duSHpLMVNKWlprZElrMl9oYURjeDdxQW9WZUpnOTBlWGVHZGVhVTlmNmU5QUc2QS1uVGFodnBR?oc=5)
-- **50** 📹 **Boat capsizes off Ecuador coast leaving 6 dead** — At least 6 people died and 3 remain missing after a boat capsized off Ecuador's coast amid heavy rains linked to El Niño.
-  - Angle: At Least 6 Dead and 3 Missing After Boat Capsizes Off Ecuador Coast Amid El Nino Rains · Show: coastal rescue boats · Next: search operations update
-  - 20 outlets · first report 47 h ago · [news](https://news.google.com/rss/articles/CBMif0FVX3lxTE02VHdVNmtrdVVOM2E2cXEwdnBEazYzNGRUUTVpYlZ1U0NqeVN3Z2h6YUFORUFCdF9Sa1pkTDBNVDl1TlFXb2h0NkRXT0JTR01XQ28wMkMtUXFOeFM1VUpjM3FOY0FBbS1XVTIxd1E5bDZXOWp4eFR2RkF3QjEzSTA?oc=5)
 - **49** 🇺🇸 **Big Sur sneaker wave death** — A Central Valley man has died after being swept into the ocean by a sneaker wave in Big Sur.
   - Angle: Central Valley man dies after Big Sur sneaker wave sweeps him into ocean · Show: coastal scene
   - 2 outlets · first report 21 h ago · [news](https://news.google.com/rss/articles/CBMicEFVX3lxTFBhRVBBSEJRcjlSS1pId0VzMWN6ZHpzRGR5ZkduZ3VEd2pxcjA3bzJJWnhWd0VDODdyWl9FcFZ3dnNKNlhwNzVrZTJYN05aeG9qbXhBYnRKUFpuYnc1YnIwOTB3SEx2NUxudjBsUDV1LW0?oc=5)
@@ -50,16 +47,16 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 7 outlets · first report 34 h ago · [news](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQb0FMc05fZmh1VTBKN0IzeFJocW9fYWREcjRraGxzWHVjX1gxU2Jjc182cnlHcTFiRU5lSmk0Y2ZJQy1OTG5teFV6dm03MmI4elB5MGRJZm5CWTFBam5FVFIxOGdwZU1CRVQzNnZDWlQwdUowMEozaWhOZzVZTUFBdXU2UEN5ekhCaWdFV293YnpqOHp0T3F1VVVGYzYtYVVtaEoySWg5eWxfX3J6c0swR1Q0WlV5dTZEbjNwbzI5Z191MDQyZi1wamJLQXo3M3dlVlQwRjVtZ3hkQTZTU1RRVGlFbzJHTEk?oc=5)
 - **48** 🇺🇸 📹 **Louisiana boat rescue** — A Louisiana fisherman was rescued after his boat capsized.
   - Angle: Louisiana fisherman rescued after boat capsizes · Show: rescue footage
-  - 2 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMijgFBVV95cUxQbnNVNXR3WDJGOXc1a3AzRk5FX0t0bWtFNm9vSGxyOWxlM3lCQUR1eGxRc3dxeEFrQlBUTFp4Y0VQcUpPamg0Yi1qeGVNYWVSS2ktX3h5Z2t3MlhEOF8tSkpCdVQ2bFRVUkJNY1I0ZEYxQWtCNkVVRWs2X1ZEVDJmQS1MOGh5V1BBSFhGLW93?oc=5)
+  - 2 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMijgFBVV95cUxQbnNVNXR3WDJGOXc1a3AzRk5FX0t0bWtFNm9vSGxyOWxlM3lCQUR1eGxRc3dxeEFrQlBUTFp4Y0VQcUpPamg0Yi1qeGVNYWVSS2ktX3h5Z2t3MlhEOF8tSkpCdVQ2bFRVUkJNY1I0ZEYxQWtCNkVVRWs2X1ZEVDJmQS1MOGh5V1BBSFhGLW93?oc=5)
 - **48** 🇺🇸 📹 **Louisiana fisherman rescue** — A Louisiana fisherman was rescued after their boat capsized.
   - Angle: Louisiana fisherman rescued after boat capsizes · Show: rescue video
-  - 2 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMijgFBVV95cUxQbnNVNXR3WDJGOXc1a3AzRk5FX0t0bWtFNm9vSGxyOWxlM3lCQUR1eGxRc3dxeEFrQlBUTFp4Y0VQcUpPamg0Yi1qeGVNYWVSS2ktX3h5Z2t3MlhEOF8tSkpCdVQ2bFRVUkJNY1I0ZEYxQWtCNkVVRWs2X1ZEVDJmQS1MOGh5V1BBSFhGLW93?oc=5)
+  - 2 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMijgFBVV95cUxQbnNVNXR3WDJGOXc1a3AzRk5FX0t0bWtFNm9vSGxyOWxlM3lCQUR1eGxRc3dxeEFrQlBUTFp4Y0VQcUpPamg0Yi1qeGVNYWVSS2ktX3h5Z2t3MlhEOF8tSkpCdVQ2bFRVUkJNY1I0ZEYxQWtCNkVVRWs2X1ZEVDJmQS1MOGh5V1BBSFhGLW93?oc=5)
 - **48** 📹 **Malaysian yacht cocaine seizure** — China Coast Guard seized 230kg of cocaine from a Malaysian yacht after engine failure.
   - Angle: 230kg of cocaine found on Malaysian yacht · Show: cocaine seizure photos · Next: court proceedings
   - 4 outlets · first report 31 h ago · [news](https://news.google.com/rss/articles/CBMiigFBVV95cUxQUElMOFlMNE9IVlczVWF4Y0owNllWalQzNEt2TVVoWWdoc3ZmUFFmVFgwQkpaUGZiRFdnbGdHalRZbUdpNURVcUlNeGV4V1ZEQVNnVlhsdnhyLTJDUS1GM24ybzBkWEsyM1pqTnlLVkVncUs5N0d5R05FbGp4eXRPbjhhRnlETGJIb2c?oc=5)
 - **48** 📹 **South Korea tanker collision** — A collision between two tankers off the coast of Jindo has resulted in a 422,000-liter oil spill reaching Jeju waters.
   - Angle: 422,000 liters of bunker fuel leak into sea following tanker collision off South Korea · Show: oil spill aerials · Next: Environmental impact assessment
-  - 7 outlets · first report 34 h ago · [news](https://news.google.com/rss/articles/CBMif0FVX3lxTE9XdnhzSDByV1pySGd2NmpreDItMmVPTl9uR0FQRDZtRjY0ZjRra1JqZExzeWdFTnJFTVJLZ285bFpUQVFEb2Q3ZjJBTUptVFc3UzgyMl9XSTVVRkdOdXBWTFJpQ2dDUmh0LU1Xd280SE83azZkSl9YeTZ6RUpLVUE?oc=5)
+  - 7 outlets · first report 35 h ago · [news](https://news.google.com/rss/articles/CBMif0FVX3lxTE9XdnhzSDByV1pySGd2NmpreDItMmVPTl9uR0FQRDZtRjY0ZjRra1JqZExzeWdFTnJFTVJLZ285bFpUQVFEb2Q3ZjJBTUptVFc3UzgyMl9XSTVVRkdOdXBWTFJpQ2dDUmh0LU1Xd280SE83azZkSl9YeTZ6RUpLVUE?oc=5)
 - **47** 📹 **Ecuador coast boat capsizing El Nino** — At least 6 people were killed when a boat capsized off Ecuador's coast as heavy rains linked to El Niño lashed the region.
   - Angle: At least 6 killed as boat capsizes off Ecuador's coast amid heavy El Nino rains · Show: rescue boats off coast · Next: Rescue and casualty updates
   - 3 outlets · first report 30 h ago · [news](https://bit.ly/4ajZW7O)
@@ -77,31 +74,31 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 5 outlets · first report 47 h ago · [news](https://news.google.com/rss/articles/CBMi7gFBVV95cUxObE0yRTRZX2wyUXJBZ1RKcmlkQzdBX3NTMVI5Q0djYUVxTlpOUkpGV3JLVEZqNXFNTV9JMXVhUnBwOHNjcHR6aUlVRWItTXFQdS1sNEMxQmtLRXVCT0N0cmdwVjFLQmxid3EtaU82Slc3Ukh3QUtWZjhid3JMQ3F3aEZwd21kSTRSZjh5ZWptX0tVcmtzblRiblBEZlhHYjZheEVHUkU5cEl2RlNyY0ZRZ1JmclFHc0duSHpLMVNKWlprZElrMl9oYURjeDdxQW9WZUpnOTBlWGVHZGVhVTlmNmU5QUc2QS1uVGFodnBR?oc=5)
 - **45** 🎥 **Altona jet ski crash** — Tributes are being paid to the victim of a fatal jet ski crash at Altona Pier.
   - Angle: Tributes for victim of Altona jet ski crash · Show: victim photo
-  - 4 outlets · first report 16 h ago · [news](https://www.abc.net.au/news/2026-12-29/vic-altona-beach-pier-fatal-jetski-crash-police/107542622)
-- **45** 📹 **Chenab River boat disaster** — Nine people are missing after a boat capsized in Pakistan's Chenab River.
-  - Angle: Nine missing after boat capsizes in Pakistan's Chenab River · Show: river search photos · Next: recovery of victims
-  - 2 outlets · first report 11 h ago · [news](https://news.google.com/rss/articles/CBMioAFBVV95cUxNMjNOelFMUmNtT1o3Ykcta3ZjZ1E2TGt4UHJKVDU4eXRQNUctdFFuTXJPRmFGeGgyZFNldU04ZnF1elVJWFBBS2RBMFRHTEgtRkluX0pZUldnTUNJZ01DcDZnNnk1TGY5Z0xxTzVVM2hQelBkSF9JU0szZFZQOTBfVlZ0V01VNzIzR1lUUHdjdmVaSWNnTnRac3BIX0x5TGRN?oc=5)
+  - 4 outlets · first report 17 h ago · [news](https://www.abc.net.au/news/2026-12-29/vic-altona-beach-pier-fatal-jetski-crash-police/107542622)
+- **45** 📹 **Chenab River boat disaster** — Nine people remain missing after a boat capsized in Pakistan's Chenab River.
+  - Angle: Search continues for nine missing after boat capsizes in Pakistan's Chenab River · Show: river rescue footage · Next: recovery of victims
+  - 2 outlets · first report 12 h ago · [news](https://news.google.com/rss/articles/CBMioAFBVV95cUxNMjNOelFMUmNtT1o3Ykcta3ZjZ1E2TGt4UHJKVDU4eXRQNUctdFFuTXJPRmFGeGgyZFNldU04ZnF1elVJWFBBS2RBMFRHTEgtRkluX0pZUldnTUNJZ01DcDZnNnk1TGY5Z0xxTzVVM2hQelBkSF9JU0szZFZQOTBfVlZ0V01VNzIzR1lUUHdjdmVaSWNnTnRac3BIX0x5TGRN?oc=5)
 - **45** 📹 **Yacht cocaine seizure** — The China Coast Guard seized 230 kg of suspected cocaine from a Malaysian yacht following an engine failure.
   - Angle: China Coast Guard finds 230kg of cocaine on Malaysian yacht · Show: coast guard footage
   - 2 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMiswFBVV95cUxNMS1YQm5lbFUwbldWcnpMQVE5OHNTTGcwX3hPQWpFS0xoVnZheS0tbzBaVFJXMDlFQVYwRlRJbFdpczRNbGhuVTh4Snl0RE5qSFlnTmFKZ3lGVUJFdVJhcnZlY2Y1WWJwaUhsWHpGbEpwa3N6LUZ3cW4ydWhWbFktRkp3dDQ4eGZjb2ZmVVZIRGhHOWFfUmZORU1ucnh1M1MtUEdZaWNtWlNpVS1pdGFOLURmVQ?oc=5)
-- **45** 📹 **Oceania cruise ship fire** — A fire broke out aboard an Oceania cruise ship currently under construction at a Fincantieri shipyard in Italy.
-  - Angle: Fire breaks out on Oceania cruise ship under construction in Italy · Show: shipyard fire
+- **45** 📹 **Cruise ship fire** — A fire broke out aboard an Oceania cruise ship currently under construction at a Fincantieri shipyard in Italy.
+  - Angle: Fire damages Oceania cruise ship under construction in Italy · Show: shipyard fire video
   - 2 outlets · first report 20 h ago · [news](https://news.google.com/rss/articles/CBMilwFBVV95cUxQSEN0dTl3a25yUzBSbThXUVhQYzk3YWFnU2dmSld5UzltLWhkOEtDb2ZXeTFXQ1M5TFgzMWNGcmpiUFNoMTlna3NudGo3RUV5N1A2bUQyR0VyWTF2YTFvRWVldVozMXB5c3k1d09jdWYyYVRWY21GN1ZWUWJ1YkNPc2l5eTVYOGM2ZFl4Wm1mYjF1ZWVpM1ZN?oc=5)
 - **45** 🎥 **Tuen Mun boat fire** — A boat caught fire at the Tuen Mun typhoon shelter late Monday.
   - Angle: Fire erupts at Tuen Mun typhoon shelter · Show: boat fire video
   - 2 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMimwFBVV95cUxQY0g1RVgzNmRTNnRtU01hM0d1Y1MyNlhFdXdObzdxaXBUVC0talVLaDVhSDhncFY3d1hIZ2p4OVlrZHVvNEZQWXYxMU5kUlJ5VlJNLUMyYzRtbFkzSEVkVm10SmU2T2tMVFM3NEVpR3RZZDZtWEpkeWs1RGpyQ2FLSlNFbUJZaV9hLTdsbDRBVE5HMnRhVWtMLUUxMA?oc=5)
 - **44** 📹 **Ecuador boat capsize** — At least six people have died and three are missing after a boat capsized off the coast of Ecuador.
   - Angle: Six dead, three missing after boat capsizes off Ecuador’s coast · Show: rescue scene · Next: search and rescue update
-  - 16 outlets · first report 46 h ago · [news](https://news.google.com/rss/articles/CBMipgFBVV95cUxPQVA0VTBlSUlYSlpGU0tjbnVVakMycTdPS2pFcVRFdzV6M0tJaWRlZUlFRFdkU0ItUS1acTZScXBvZm9peDJvSTV4d1ZDdDBIN3oyQTJUU0VxeGxGT0xUQXdGYWY3VXQ4REh4WmszMmNZU0E3MmpBY21hamEwTmMwQ2t3bENpbG1UNEZVcklwbloxc0RnLUxnNG5aNHRRUnhRX1dOdktR0gGiAUFVX3lxTE5qck0yckRCWmk3QVVqQlZSeG42UWFHU1lxUzQ4dUtrSkItbFdvTmJxNVpoZDBUT2VySTRQTGdiNDluYkRtakF3V2pzazRkUndrQms3UWU0aWN2V3BDNF9aU0FuaGlMcUN2cGpMR2ZObWZaTzRMdHRGU0puUXQ4eUpVb2tqQzc2bE9HUC12SUlJbWpheV94dmJNb2NQd0lJRmotQQ?oc=5)
+  - 16 outlets · first report 47 h ago · [news](https://news.google.com/rss/articles/CBMipgFBVV95cUxPQVA0VTBlSUlYSlpGU0tjbnVVakMycTdPS2pFcVRFdzV6M0tJaWRlZUlFRFdkU0ItUS1acTZScXBvZm9peDJvSTV4d1ZDdDBIN3oyQTJUU0VxeGxGT0xUQXdGYWY3VXQ4REh4WmszMmNZU0E3MmpBY21hamEwTmMwQ2t3bENpbG1UNEZVcklwbloxc0RnLUxnNG5aNHRRUnhRX1dOdktR0gGiAUFVX3lxTE5qck0yckRCWmk3QVVqQlZSeG42UWFHU1lxUzQ4dUtrSkItbFdvTmJxNVpoZDBUT2VySTRQTGdiNDluYkRtakF3V2pzazRkUndrQms3UWU0aWN2V3BDNF9aU0FuaGlMcUN2cGpMR2ZObWZaTzRMdHRGU0puUXQ4eUpVb2tqQzc2bE9HUC12SUlJbWpheV94dmJNb2NQd0lJRmotQQ?oc=5)
 - **44** 📹 **Fatal boat capsizing** — At least 6 people are dead and 3 are missing after a boat capsized during heavy El Niño rains.
   - Angle: 6 dead, 3 missing after boat capsizes in El Niño rains · Show: aftermath photos
-  - 2 outlets · first report 44 h ago · [news](https://news.google.com/rss/articles/CBMiswFBVV95cUxOYmktSmt4QTNtRXA5by1WZ3FqVUxPZ0RDQkN2Vk1FMVpPQ2ZrTmdtSldRMGJZZS1NcnJHTWFxOS1XN3VJWHBjVVd4OS1MMUZFVVNoZEtnUTFMclFwT3NLYXNhUmlyYzZKandCUjZLSGpzX0JZWWotQU52d2RjenZISUc1SXJ5YjNreHJ0T3djeU9GUmJ3c3RCWHEyWkQ0RVdMVG94YkNiOExjYlVRSjVhQXExNA?oc=5)
+  - 2 outlets · first report 45 h ago · [news](https://news.google.com/rss/articles/CBMiswFBVV95cUxOYmktSmt4QTNtRXA5by1WZ3FqVUxPZ0RDQkN2Vk1FMVpPQ2ZrTmdtSldRMGJZZS1NcnJHTWFxOS1XN3VJWHBjVVd4OS1MMUZFVVNoZEtnUTFMclFwT3NLYXNhUmlyYzZKandCUjZLSGpzX0JZWWotQU52d2RjenZISUc1SXJ5YjNreHJ0T3djeU9GUmJ3c3RCWHEyWkQ0RVdMVG94YkNiOExjYlVRSjVhQXExNA?oc=5)
 - **44** 📹 **Crete migrant boat sinking** — Three people died and 45 were rescued after a migrant boat sank off the coast of Crete.
   - Angle: Three dead as migrant boat sinks off the coast of Crete · Show: coast guard rescue
-  - 8 outlets · first report 46 h ago · [news](https://news.google.com/rss/articles/CBMid0FVX3lxTE8yelJlR3V4b2ZEXzRJVlZFamRKdkhuM0NUOVRvUlpldkd2QUh2bGVqVGViMzM3NV9KZnVDak5JbFQ1Qm9uOGN6YzFPanVaZG5HXzdoQ3JhM1lqb0RzX21kM3NaMHFuUWR3WjJxVlpFSUhDeTl3X1V3?oc=5)
+  - 8 outlets · first report 47 h ago · [news](https://news.google.com/rss/articles/CBMid0FVX3lxTE8yelJlR3V4b2ZEXzRJVlZFamRKdkhuM0NUOVRvUlpldkd2QUh2bGVqVGViMzM3NV9KZnVDak5JbFQ1Qm9uOGN6YzFPanVaZG5HXzdoQ3JhM1lqb0RzX21kM3NaMHFuUWR3WjJxVlpFSUhDeTl3X1V3?oc=5)
 - **44** 🇺🇸 📹 **Ohio boat rescue** — The Coast Guard rescued two teenagers from a disabled vessel in Sandusky Bay, Ohio.
   - Angle: Coast Guard rescues two teens from disabled boat in Ohio · Show: rescue footage
-  - 2 outlets · first report 33 h ago · [news](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZExwVEI5bnV0T2xHTExycjlZRDlocGo4Uzladzd2WTk5aldzSU82dkh1UXdrdjFMN2NOcVdodFU3QmhXWmZmY2FCZXk1dXJFQnlHWVV3NHZmb1V2Q3ZUNmI1dVd3YUtkSW5YY2czSFFwQTMtdkR1YlhZd0Fxd2FON3JMd1A1d2JiM19BS0taSGZZOVFjWHNqYW5ZMzRlYk41eHJYY2FjTjNwOGE2eFViWU0yZmd1blVRM1JlbGNPWjlvTFk?oc=5)
+  - 2 outlets · first report 34 h ago · [news](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZExwVEI5bnV0T2xHTExycjlZRDlocGo4Uzladzd2WTk5aldzSU82dkh1UXdrdjFMN2NOcVdodFU3QmhXWmZmY2FCZXk1dXJFQnlHWVV3NHZmb1V2Q3ZUNmI1dVd3YUtkSW5YY2czSFFwQTMtdkR1YlhZd0Fxd2FON3JMd1A1d2JiM19BS0taSGZZOVFjWHNqYW5ZMzRlYk41eHJYY2FjTjNwOGE2eFViWU0yZmd1blVRM1JlbGNPWjlvTFk?oc=5)
 - **44** 🇺🇸 📹 **Vallejo boat search** — The Coast Guard has suspended the search for a missing boat owner near Vallejo.
   - Angle: Coast Guard suspends search for missing boat owner near Vallejo · Show: Coast Guard search
   - 2 outlets · first report 34 h ago · [news](https://news.google.com/rss/articles/CBMingFBVV95cUxNbTVsRExMRnNQcHh0T0xUMlc4SUlQN3JQMUFDYXRxaEVFV1VGbnh6V0s0eERKZGJLOGZmcXJzWWdtVUUwdTFLMTVzNnM0RE12cGFBUXZ4RkVueXB6UThlVWNDWUVLS0ZvazE2R1l3dlVOV19TTlZHT3NMYmNXYmVqVjNueTltT0VwNkIxUEp0TzhMQnFvRkdDYklyOTBKUQ?oc=5)
@@ -110,13 +107,13 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 2 outlets · first report 32 h ago · [news](https://news.google.com/rss/articles/CBMijwFBVV95cUxOLXVCRlBZWi16ZWhhWnQ5Q2FqdUVZRGN6STNsNWItVWhyR2NiakZiSUpVUmNLMFYydFc0R01Scmx5bldqZUY0dHhxREhDaXVhQ29Lem9VcFBua0tpX2NKMU4yRjcwMC04LTU0a2JHWDdWY2NjNXBkT0U1VkcteU0tbmdZUExPekMwaUExXy1mYw?oc=5)
 - **43** 🇺🇸 **Boat fire child injuries** — Two children, aged 2 and 4, suffered burns in a boat fire.
   - Angle: Children aged 2 and 4 suffer burns in horror boat fire · Show: none
-  - 2 outlets · first report 43 h ago · [news](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPRFpnR2RVYmpLYk1LcHlVckY2T3cxa20wSHZkUHJTbFNJWlEyLVRMNnRGZzQ1anJvVEMzNElQMmg2RzhMUVpxMk04dzllTFg0Q1ZJVlhsWlpYTWt1YktfTVJrVGlvQWRqVUtyZ3dISUNhTWRKcFhzX0xDOXFwblRoQkk0Tlh0a254anQ3cUVaT2EyeUZHaUFKNHhJYWd3ZjlteHJKWmZySGViaWdXMUhwQlhlM3RyZ0JFRmp4cms1NkVDa253Y0EtM0gtMTVSbjVoWVcwZGZsQ1Q2dTNVOXE1NzhBdDNaeEE?oc=5)
+  - 2 outlets · first report 44 h ago · [news](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPRFpnR2RVYmpLYk1LcHlVckY2T3cxa20wSHZkUHJTbFNJWlEyLVRMNnRGZzQ1anJvVEMzNElQMmg2RzhMUVpxMk04dzllTFg0Q1ZJVlhsWlpYTWt1YktfTVJrVGlvQWRqVUtyZ3dISUNhTWRKcFhzX0xDOXFwblRoQkk0Tlh0a254anQ3cUVaT2EyeUZHaUFKNHhJYWd3ZjlteHJKWmZySGViaWdXMUhwQlhlM3RyZ0JFRmp4cms1NkVDa253Y0EtM0gtMTVSbjVoWVcwZGZsQ1Q2dTNVOXE1NzhBdDNaeEE?oc=5)
 - **43** 🇺🇸 **Louisiana boat rescue** — A Louisiana fisherman was rescued after his boat capsized.
   - Angle: Louisiana fisherman rescued after boat capsizes · Show: photos
-  - 2 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMijgFBVV95cUxQbnNVNXR3WDJGOXc1a3AzRk5FX0t0bWtFNm9vSGxyOWxlM3lCQUR1eGxRc3dxeEFrQlBUTFp4Y0VQcUpPamg0Yi1qeGVNYWVSS2ktX3h5Z2t3MlhEOF8tSkpCdVQ2bFRVUkJNY1I0ZEYxQWtCNkVVRWs2X1ZEVDJmQS1MOGh5V1BBSFhGLW93?oc=5)
+  - 2 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMijgFBVV95cUxQbnNVNXR3WDJGOXc1a3AzRk5FX0t0bWtFNm9vSGxyOWxlM3lCQUR1eGxRc3dxeEFrQlBUTFp4Y0VQcUpPamg0Yi1qeGVNYWVSS2ktX3h5Z2t3MlhEOF8tSkpCdVQ2bFRVUkJNY1I0ZEYxQWtCNkVVRWs2X1ZEVDJmQS1MOGh5V1BBSFhGLW93?oc=5)
 - **43** 🇺🇸 **Louisiana boat capsizing** — A fisherman was rescued after his boat capsized in a Louisiana canal.
   - Angle: Louisiana fisherman rescued after boat capsizes in canal · Show: rescue photos
-  - 2 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMijgFBVV95cUxQbnNVNXR3WDJGOXc1a3AzRk5FX0t0bWtFNm9vSGxyOWxlM3lCQUR1eGxRc3dxeEFrQlBUTFp4Y0VQcUpPamg0Yi1qeGVNYWVSS2ktX3h5Z2t3MlhEOF8tSkpCdVQ2bFRVUkJNY1I0ZEYxQWtCNkVVRWs2X1ZEVDJmQS1MOGh5V1BBSFhGLW93?oc=5)
+  - 2 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMijgFBVV95cUxQbnNVNXR3WDJGOXc1a3AzRk5FX0t0bWtFNm9vSGxyOWxlM3lCQUR1eGxRc3dxeEFrQlBUTFp4Y0VQcUpPamg0Yi1qeGVNYWVSS2ktX3h5Z2t3MlhEOF8tSkpCdVQ2bFRVUkJNY1I0ZEYxQWtCNkVVRWs2X1ZEVDJmQS1MOGh5V1BBSFhGLW93?oc=5)
 - **41** 🇺🇸 **Susquehanna River boat rescue** — Three hunters were rescued from a Susquehanna River island in Luzerne County after their boat capsized.
   - Angle: Three Hunters Rescued From Susquehanna River Island After Boat Capsizes · Show: rescue photos
   - 3 outlets · first report 47 h ago · [news](https://news.google.com/rss/articles/CBMi7gFBVV95cUxObE0yRTRZX2wyUXJBZ1RKcmlkQzdBX3NTMVI5Q0djYUVxTlpOUkpGV3JLVEZqNXFNTV9JMXVhUnBwOHNjcHR6aUlVRWItTXFQdS1sNEMxQmtLRXVCT0N0cmdwVjFLQmxid3EtaU82Slc3Ukh3QUtWZjhid3JMQ3F3aEZwd21kSTRSZjh5ZWptX0tVcmtzblRiblBEZlhHYjZheEVHUkU5cEl2RlNyY0ZRZ1JmclFHc0duSHpLMVNKWlprZElrMl9oYURjeDdxQW9WZUpnOTBlWGVHZGVhVTlmNmU5QUc2QS1uVGFodnBR?oc=5)
