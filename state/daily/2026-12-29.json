@@ -1,5 +1,5 @@
 {
- "ai_calls": 215,
+ "ai_calls": 216,
  "alerts": [],
  "blocked": [
   {
@@ -551,6 +551,11 @@
    "conf": 90,
    "reason": "Military technology development.",
    "title": "Cuba was already testing an underwater drone in 2009 and awarded the research for its contribution to defense"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Indian seafarer killed in drone attack on vessel in Strait of Hormuz; 16 others safe"
   }
  ],
  "items": [
@@ -2457,6 +2462,62 @@
    "story": "cruise-passenger-behavior",
    "title": "Lawyer, 78, jailed for 9 months after HOA dispute missed hearing while he was on cruise — and now owes $150K",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "i-90-truck-crash",
+   "title": "Overnight deadly crash involving semi-truck blocking eastbound lanes of I-90 near Medical Lake",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "coastal-storm-hampton-roads",
+   "title": "River flooding concerns continue as nor’easter moves out",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "hit-and-run-collision",
+   "title": "Driver flees the scene of collision with two-year-old passenger",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "grain-elevator-cleanup",
+   "title": "Site of collapsed grain elevator cleaned up over a year after fire",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "motorcycle-crash-chatham",
+   "title": "Motorcyclist’s condition stabilizes following serious crash in Chatham",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "scots-coast-rescue",
+   "title": "Man pulled from water after major emergency on Scots coast",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 65,
+   "story": "murray-river-boat-capsizing",
+   "title": "‘CORKSCREWED’: Tragic last seconds before boat crash killed Impey",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 65,
+   "story": "murray-river-boat-capsizing",
+   "title": "Hawthorn’s Jarman Impey dies at 31 after boat capsizes on Murray River",
+   "us": false
   }
  ],
  "learned": [

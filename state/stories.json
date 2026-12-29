@@ -3079,15 +3079,15 @@
   "eff": 30,
   "first_seen": "2026-12-28T21:38:16+00:00",
   "headlines": [
-   "Another coastal storm hits Hampton Roads",
    "STORM WATCH: Terrible winds leave tens of thousands without power as the nor'easter intensifies this evening",
    "Thousands lose power across Central Virginia as strong winds bring down trees, power lines",
    "Deadly nor’easter isn’t done yet",
    "Virginia Storm Strands Drivers in Up to 20 Inches of Snow",
-   "Hamilton County opens evacuation shelter amid river flooding"
+   "Hamilton County opens evacuation shelter amid river flooding",
+   "River flooding concerns continue as nor’easter moves out"
   ],
   "hot": null,
-  "last_seen": "2026-12-29T17:19:56+00:00",
+  "last_seen": "2026-12-29T17:30:01+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMzB3M0IwZF9SVTdGZGRpYWY5VTVZcWdsVVRkS2paNUpzVEFDVTd2bmJueHR5SFNJU2lYZ21OdzlBY016Y09aZFJFUVZRcG1xSlAxSVBXb3MwaWdSdXdLUFpKOXlfRmRHZDhyZEhvVlpROC1WWkI4VmFvZ1RaamlFUzF1YmRlU19qeE40bmY4VExsMV9Jb0pkQTFaTE12NEpyRTE4OVR3eXpSUDNqdS1lblhLa05nM3hXSnVZSWFIdW9VQQ?oc=5",
    "published": "2026-12-29T16:12:57+00:00",
@@ -3109,6 +3109,11 @@
    },
    {
     "published": "2026-12-29T16:12:57+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   },
+   {
+    "published": "2026-12-29T14:14:16+00:00",
     "source": "NewsBreak: Local News & Alerts",
     "trade": false
    }
@@ -4452,40 +4457,6 @@
   "topic": "Restaurant fire recovery",
   "us": true
  },
- "easthampton-sinkhole-repair": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -51,
-  "first_seen": "2026-12-22T17:23:53+00:00",
-  "headlines": [
-   "Easthampton Reopens Ferry Street After 78 Days of Repairs Following 30-Foot-Deep Sinkhole"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-22T17:23:53+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQTE5tekZIamxFRnBTVGhDQnVzVGtaNTE0LVROQWZfb0VBTkV3Smk4bG53NUp3S2czNEV1REppR3VtMVJJODRjVXVtckQ0NGNLN2NIVldMTjJWZ01zTjY5S1IzUVVneFNfeEpyRHplTHcxbjFDQ0hpdE9fVjkza3FiRGo1SXFXNXU1akg1YWJoaTJDSHlNUmtFY01BckNCXzd1Z3ZzRUJPMGR2SjR6bzJpYU50Ri1US0pCVVI0ZlMtc2FOSTViZjFVTnM4RFl1V1E?oc=5",
-   "published": "2026-12-22T07:21:48+00:00",
-   "title": "Easthampton Reopens Ferry Street After 78 Days of Repairs Following 30-Foot-Deep Sinkhole"
-  },
-  "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQTE5tekZIamxFRnBTVGhDQnVzVGtaNTE0LVROQWZfb0VBTkV3Smk4bG53NUp3S2czNEV1REppR3VtMVJJODRjVXVtckQ0NGNLN2NIVldMTjJWZ01zTjY5S1IzUVVneFNfeEpyRHplTHcxbjFDQ0hpdE9fVjkza3FiRGo1SXFXNXU1akg1YWJoaTJDSHlNUmtFY01BckNCXzd1Z3ZzRUJPMGR2SjR6bzJpYU50Ri1US0pCVVI0ZlMtc2FOSTViZjFVTnM4RFl1V1E?oc=5",
-  "names": [],
-  "one_line": "Easthampton reopened Ferry Street following extensive repairs to a major sinkhole.",
-  "recent": [
-   {
-    "published": "2026-12-22T07:21:48+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Easthampton Reopens Ferry Street After 78 Days of Repairs Following 30-Foot-Deep Sinkhole",
-  "topic": "Road repair completion",
-  "us": true
- },
  "ecuador-boat-sinking-dec-2026": {
   "alerted": null,
   "big_sent": false,
@@ -5071,6 +5042,39 @@
   "topic": "Road collision accident",
   "us": true
  },
+ "grain-elevator-cleanup": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-29T17:30:01+00:00",
+  "headlines": [
+   "Site of collapsed grain elevator cleaned up over a year after fire"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-29T17:30:01+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOclJmNENRYmg4LWt4Nk0xdWM3WkRCVzNxbGs3V2Fyb01zSkpGb3NESzdrUHV2MVpHYkdFRlYzeDF0STlfblBvcnRGWXBLYVF0b2dRYVQzeDA5WmlxRFlqSHh5UHp0Z2dpd3dLS21JdkZEeU1KcFVfWWNCNS10VzUzWlN3NURFQzFxVzdFa2VwN2ljYktreUotS1NFZkl3UmNncVFkNG1KTl9ZeXM?oc=5",
+   "published": "2026-12-29T16:54:17+00:00",
+   "title": "Site of collapsed grain elevator cleaned up over a year after fire"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOclJmNENRYmg4LWt4Nk0xdWM3WkRCVzNxbGs3V2Fyb01zSkpGb3NESzdrUHV2MVpHYkdFRlYzeDF0STlfblBvcnRGWXBLYVF0b2dRYVQzeDA5WmlxRFlqSHh5UHp0Z2dpd3dLS21JdkZEeU1KcFVfWWNCNS10VzUzWlN3NURFQzFxVzdFa2VwN2ljYktreUotS1NFZkl3UmNncVFkNG1KTl9ZeXM?oc=5",
+  "names": [],
+  "one_line": "The site of a collapsed grain elevator has been cleaned up over a year after a fire.",
+  "recent": [
+   {
+    "published": "2026-12-29T16:54:17+00:00",
+    "source": "CTV News",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "CTV News"
+  ],
+  "title": "Site of collapsed grain elevator cleaned up over a year after fire",
+  "topic": "Grain elevator cleanup",
+  "us": false
+ },
  "greek-wreck-archaeology": {
   "alerted": null,
   "big_sent": false,
@@ -5271,34 +5275,6 @@
   "topic": "Shipyard worker fatality",
   "us": false
  },
- "harrison-police-shooting": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "eff": -31,
-  "first_seen": "2026-12-22T17:23:53+00:00",
-  "headlines": [
-   "Harrison, NY police open fire on \"intended subject\""
-  ],
-  "hot": null,
-  "last_seen": "2026-12-22T17:23:53+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWUhDeXpxWmR5Z2RyU2NTck1iZHZpLWR1dzd3d3cxanpFTVBMUWd5MHNBaEM4TTcyNXFaemZPNzE2d1BkMTFud2pHcl8zdnV3TkYzcDFkVE91dlc4UElGd2RERnRIclM3dFhZMUI3aE0yTkdVM2o4aURybllEaUl1ZUdPbGYyZ0FIdGVmQ0xSc1g?oc=5",
-   "published": "2026-12-22T05:09:00+00:00",
-   "title": "Harrison, NY police open fire on \"intended subject\""
-  },
-  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWUhDeXpxWmR5Z2RyU2NTck1iZHZpLWR1dzd3d3cxanpFTVBMUWd5MHNBaEM4TTcyNXFaemZPNzE2d1BkMTFud2pHcl8zdnV3TkYzcDFkVE91dlc4UElGd2RERnRIclM3dFhZMUI3aE0yTkdVM2o4aURybllEaUl1ZUdPbGYyZ0FIdGVmQ0xSc1g?oc=5",
-  "names": [],
-  "one_line": "Harrison police opened fire on an intended subject during an incident.",
-  "recent": [],
-  "score": 30,
-  "sources": [
-   "CBS News"
-  ],
-  "title": "Harrison, NY police open fire on \"intended subject\"",
-  "topic": "Police shooting incident",
-  "us": true
- },
  "highway-accident": {
   "alerted": null,
   "big_sent": false,
@@ -5497,6 +5473,41 @@
   "title": "The Black Virginian who secretly photographed America’s greatest ocean liner",
   "topic": "World history facts",
   "us": true
+ },
+ "hit-and-run-collision": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-29T17:30:01+00:00",
+  "brk_score": 15,
+  "first_seen": "2026-12-29T17:30:01+00:00",
+  "headlines": [
+   "Driver flees the scene of collision with two-year-old passenger"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-29T17:30:01+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZG1QYkxGV0hVdll5ckgxZGZQaWRFYk1tbzJ5MEd5OG45M2VwenFqOFFDZzhPa2s1LUNYdkFZLVV1T0FZVV9HdUQ5MllESS1PS3k2STVWY0U3dDlwZWI1YTV1UVB3UlVtM0YxZWRYTV9FMnRjakVFOUowckd0ZTBpaDdrSHJNeVN6WHJoTTdNcTNMc1BFdUFtaFFQejlBckJOajVBRQ?oc=5",
+   "published": "2026-12-29T17:20:49+00:00",
+   "title": "Driver flees the scene of collision with two-year-old passenger"
+  },
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZG1QYkxGV0hVdll5ckgxZGZQaWRFYk1tbzJ5MEd5OG45M2VwenFqOFFDZzhPa2s1LUNYdkFZLVV1T0FZVV9HdUQ5MllESS1PS3k2STVWY0U3dDlwZWI1YTV1UVB3UlVtM0YxZWRYTV9FMnRjakVFOUowckd0ZTBpaDdrSHJNeVN6WHJoTTdNcTNMc1BFdUFtaFFQejlBckJOajVBRQ?oc=5",
+  "names": [],
+  "one_line": "A driver fled the scene after a collision involving a two-year-old passenger.",
+  "recent": [
+   {
+    "published": "2026-12-29T17:20:49+00:00",
+    "source": "CTV News",
+    "trade": false
+   }
+  ],
+  "score": 15,
+  "sources": [
+   "CTV News"
+  ],
+  "title": "Driver flees the scene of collision with two-year-old passenger",
+  "topic": "Hit and run collision",
+  "us": false
  },
  "hms-glasgow-fire-flooding": {
   "alerted": null,
@@ -5820,6 +5831,41 @@
   ],
   "title": "Traffic crash with possible injuries on Lower Boones, Portland OR",
   "topic": "I-5 vehicle hazard",
+  "us": true
+ },
+ "i-90-truck-crash": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-29T17:30:01+00:00",
+  "brk_score": 10,
+  "first_seen": "2026-12-29T17:30:01+00:00",
+  "headlines": [
+   "Overnight deadly crash involving semi-truck blocking eastbound lanes of I-90 near Medical Lake"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-29T17:30:01+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOT2EtMGlDYkpkZUxmNW11UEZUaDQwNVFpMDZidGNoallod1RhNmY3MFgyRm9UcDFBQmo1aGFJbGJTQmpGNmJBZ3ZtMkFXZ3lSTHkwMFdyR3l5TTk4MGdSVElYWGRZZ3RicHJOUVFfcEo1WDA4dTR3Z0NOdWN1d3RUX1RCdDk0THlCOEF1QzR2bUpOSHhqZzNiU3hJTUkzbDhiSldGeDc4ZGhWNi1lOVNvM21nLTBXeDJKeVJ0MDljUHJZUUlrMXBseXBmYUFLXzU2MHlCZG5ZZmdPQl81cGFrbg?oc=5",
+   "published": "2026-12-29T14:03:30+00:00",
+   "title": "Overnight deadly crash involving semi-truck blocking eastbound lanes of I-90 near Medical Lake"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOT2EtMGlDYkpkZUxmNW11UEZUaDQwNVFpMDZidGNoallod1RhNmY3MFgyRm9UcDFBQmo1aGFJbGJTQmpGNmJBZ3ZtMkFXZ3lSTHkwMFdyR3l5TTk4MGdSVElYWGRZZ3RicHJOUVFfcEo1WDA4dTR3Z0NOdWN1d3RUX1RCdDk0THlCOEF1QzR2bUpOSHhqZzNiU3hJTUkzbDhiSldGeDc4ZGhWNi1lOVNvM21nLTBXeDJKeVJ0MDljUHJZUUlrMXBseXBmYUFLXzU2MHlCZG5ZZmdPQl81cGFrbg?oc=5",
+  "names": [],
+  "one_line": "A deadly semi-truck crash has blocked eastbound lanes of I-90 near Medical Lake.",
+  "recent": [
+   {
+    "published": "2026-12-29T14:03:30+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Overnight deadly crash involving semi-truck blocking eastbound lanes of I-90 near Medical Lake",
+  "topic": "I-90 truck crash",
   "us": true
  },
  "i-95-crash": {
@@ -6177,39 +6223,6 @@
   "title": "Gulf of Carpentaria Dig Finds Traces of Indonesian Seafarers From 1750s",
   "topic": "Indonesian seafarer archaeology",
   "us": false
- },
- "industry-obituary": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -51,
-  "first_seen": "2026-12-22T07:43:01+00:00",
-  "headlines": [
-   "‘One of a kind’: Tributes flow for Lars Christian Skarsgard",
-   "Merle Burger Obituary (2026) - Olean, NY"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-22T17:23:53+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOc3p4ZDFSc3RtMzRLV3hvY2tSdmZOQ2ZmTjdkSm1JS3gxcjNQMFNFQ0xsQWQ2YTM3c1ktT2lzaWVJYmhPOHRZS1A5clZkVmRJY1pQdncxS011YUN5a1MzOVhscnpNX2Mwd1J3a25VQUNpdG1TbU84MHdqRjBEeGxSb21uYjEwNkxGV3F1RVhfdFVHSjZTM19v?oc=5",
-   "published": "2026-12-22T01:02:08+00:00",
-   "title": "Merle Burger Obituary (2026) - Olean, NY"
-  },
-  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVGc4ZmVPTjJnVnc4dUp6SmFjSWtNc2xEVW0tZTE5RnhNT05Lc0dEM3hMY0J0YWRuNzVvYWFRX0ZJUlIwWlVuczc4U3hXZlZadHl1bExNVGIxVk5WWlZRVjc4NURfc054bjMzVHlFS0R1NVFnYWR3dlRRVmUzQ09iTzROSFJfaXZGTkUweGowQm9scEtjY2k2SWladVZIZno1SE9va3loVVpjWTVH?oc=5",
-  "names": [
-   "Lars Christian Skarsgard",
-   "Merle Burger"
-  ],
-  "one_line": "Tributes are being paid to Lars Christian Skarsgard.",
-  "recent": [],
-  "score": 10,
-  "sources": [
-   "TradeWinds News",
-   "Legacy | Obituary"
-  ],
-  "title": "‘One of a kind’: Tributes flow for Lars Christian Skarsgard",
-  "topic": "Industry tribute",
-  "us": true
  },
  "japan-bus-crash": {
   "alerted": null,
@@ -8463,6 +8476,39 @@
   "topic": "Minnesota weather report",
   "us": true
  },
+ "motorcycle-crash-chatham": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-29T17:30:01+00:00",
+  "headlines": [
+   "Motorcyclist’s condition stabilizes following serious crash in Chatham"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-29T17:30:01+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPak5BVHRoZzlhMS05OFJZT0JSMEluX2lHa09hcC1kenQ4Qm90bnBUUVFnRFNwMW5WYXc0cWs4NVRad0Qza1huMV9LYWZfTDQtdFF2eWV2SDY1VnVZRXZwTlR5cm93OVNGMTg4RmZENUxBcl9pdlBETHZKLUxubExMZVY1ZUhRSTZmZjJUNmVOcjRTTTlMV2Q0UXdyUDM5Mlk4SlBBRTVWTDdhc21lTVE?oc=5",
+   "published": "2026-12-29T17:16:42+00:00",
+   "title": "Motorcyclist’s condition stabilizes following serious crash in Chatham"
+  },
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPak5BVHRoZzlhMS05OFJZT0JSMEluX2lHa09hcC1kenQ4Qm90bnBUUVFnRFNwMW5WYXc0cWs4NVRad0Qza1huMV9LYWZfTDQtdFF2eWV2SDY1VnVZRXZwTlR5cm93OVNGMTg4RmZENUxBcl9pdlBETHZKLUxubExMZVY1ZUhRSTZmZjJUNmVOcjRTTTlMV2Q0UXdyUDM5Mlk4SlBBRTVWTDdhc21lTVE?oc=5",
+  "names": [],
+  "one_line": "A motorcyclist's condition has stabilized following a serious crash in Chatham.",
+  "recent": [
+   {
+    "published": "2026-12-29T17:16:42+00:00",
+    "source": "CTV News",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "CTV News"
+  ],
+  "title": "Motorcyclist’s condition stabilizes following serious crash in Chatham",
+  "topic": "Motorcycle crash",
+  "us": false
+ },
  "mq-25a-flight-test": {
   "alerted": null,
   "big_sent": false,
@@ -8597,19 +8643,19 @@
   "eff": 65,
   "first_seen": "2026-12-28T21:38:16+00:00",
   "headlines": [
-   "‘You were like a son’: Heartbreaking tributes flow for AFL star Jarman Impey after Murray River tragedy",
-   "Hawthorn star Jarman Impey, 31, dies after boat capsizes on Murray River",
    "Search resumes for Jarman Impey after Murray River accident",
    "Body found in search for Jarman Impey",
    "The Hawks were enjoying their holidays. Then they were summoned for a distressing group call",
-   "Watch 9News Latest Stories - Season 2026 - AFL star Jarman Impey killed in a horror speedboat crash"
+   "Watch 9News Latest Stories - Season 2026 - AFL star Jarman Impey killed in a horror speedboat crash",
+   "‘CORKSCREWED’: Tragic last seconds before boat crash killed Impey",
+   "Hawthorn’s Jarman Impey dies at 31 after boat capsizes on Murray River"
   ],
   "hot": "murray-river-boat-capsizing",
-  "last_seen": "2026-12-29T15:42:35+00:00",
+  "last_seen": "2026-12-29T17:30:01+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSWNnazBSbVZwQ19uZTVMWGpaT21hWTJkeFhvVUNLOXJhbFQ1c0FkZEFaN3ZhMmJmQU9WNVh2ODNza0dkQldyVkJZWHYzMGE3dFN6el9kVHBJbXBIWEktNG9oNlZ0bFlTcVAyM0RWcXhrem5aeVd4UmhDMUFSekp4RGcwQV91RTRzNlpBQktEUldpMV90S3BXT1VkQnRLYkdGYk5Qd2ItMGJaTnpPc3hSYjROcUxyb181?oc=5",
-   "published": "2026-12-29T13:11:21+00:00",
-   "title": "Jarman Impey Dies After Murray River Capsize as Divers Recover His Body, Reports Say"
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQZllwZnJKYnA4a2lIMGFLV1hEZjIwc2t4OUdISHFKWkFtbkcwdWFRamhyVDQxVEdxRm1fbGVKOEJqcmhreWlCekhkM3hXTlBWOUllblQ5VDczZ1haREpvcjRrZHFkV2NBOEh5dFc0X3VlUHZWWHZLTHY1MkQ2SFlTZF9XMFRxenRkaGE4bm1XV05wTEc2a3JpelpqN2lsRmpsbG9UV3pEeFBGR3RnN0t4NXVDZHFTU0ZCMTMyQzdFXzJSalViYWlWY3JRMEZQdkQ4bmw1cVJOZHJGYmpOd0dySmhWLVByOXF2XzB3bkdObVBUZ9IB9wFBVV95cUxPakJHRS1URlpPSU9vcnpCWmp1OWtzRk5BV0RTNTFxMkRWU1U0Q293WUdCT3ZsbnRzNm5OX1dPemlZd3hHckVpTFZDYk1YTXpjenQ0MTlYWVBCMm5oTFRLODU4TlJjNS1McmF3NHJiUmhISV9pQUJsWGpWSFNzNWhySjNGUW5qWURKcjBfUWFhcUZ6Ymp6RktnSHZrR0lEclgxV3FmTjNpT0R5SDlLUXNuYW5kRWh4c1JTazZiZE1wRTdLQmhyeF9fZzVOMklDMHpVVjRPT0Y4dGptYi1qSUItN1RSSlZQNG1uQVp0LXFBQW1pUzFJWmZ3?oc=5",
+   "published": "2026-12-29T15:53:48+00:00",
+   "title": "‘CORKSCREWED’: Tragic last seconds before boat crash killed Impey"
   },
   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQS05pdVU2VUZnS3ZERzdmTWJmbGxjc1dfMWpDU3FicDd3UERidFRUbzJVcC1odHppMTFxZExrM1VBVEJrbnU2bDBoOTh5WjBkUkhQWG55Q1NEcmR2ZU1qZlNoTHA1UWx2M0djWkdwQWFqNnZpb21qU1lLbHp1ZHRpZ1pIY283TkhLRy15NE8wTWdvNjZNZTBlMjhZTnAydm1qSVpMTXNEemJRSm5NR1hNQUN2aUFrT0RFdjU5SVRSMHU?oc=5",
   "names": [
@@ -8641,11 +8687,6 @@
    {
     "published": "2026-12-29T06:59:38+00:00",
     "source": "The Cairns Post",
-    "trade": false
-   },
-   {
-    "published": "2026-12-29T04:07:00+00:00",
-    "source": "Toowoomba Chronicle",
     "trade": false
    },
    {
@@ -8682,11 +8723,20 @@
     "published": "2026-12-29T07:30:39+00:00",
     "source": "9Now",
     "trade": false
+   },
+   {
+    "published": "2026-12-29T15:53:48+00:00",
+    "source": "News.com.au",
+    "trade": false
+   },
+   {
+    "published": "2026-12-29T10:02:44+00:00",
+    "source": "Antigua News",
+    "trade": false
    }
   ],
   "score": 100,
   "sources": [
-   "Herald Sun",
    "BBC",
    "NewsBreak: Local News & Alerts",
    "dukagjini.com",
@@ -8725,7 +8775,8 @@
    "Around Prague",
    "Social News XYZ",
    "Ticker News",
-   "The Age"
+   "The Age",
+   "Antigua News"
   ],
   "title": "Video: Boat of Jarman Impey that was reportedly capsized in Murray River",
   "topic": "Murray River boat capsize",
@@ -8873,96 +8924,6 @@
   ],
   "title": "MARINA fines Cokaliong P130,000 over flooding on MV Filipinas Butuan",
   "topic": "Ferry flooding fine",
-  "us": false
- },
- "nagaur-tourist-bus-tanker-collision": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-22T17:23:53+00:00",
-  "brk_score": 40,
-  "eff": -21,
-  "first_seen": "2026-12-19T16:08:48+00:00",
-  "headlines": [
-   "3 killed as SUV hits stationary tanker, bus rams into it on fog-hit Agra-Lucknow Expressway",
-   "Three killed, one injured as SUV crashes into parked tanker, hit by bus amid fog on UP expressway",
-   "3 killed as car rams into stationary tanker, hit by bus on UP expressway amid fog",
-   "Unnao Horror: 3 Killed, Including 2 From Delhi, As SUV Crashes Into Stranded Tanker, Then Gets Hit By Bus",
-   "3 Killed, One Injured as SUV Hits Parked Tanker Amid Dense Fog, Bus Rams Vehicle From Behind on Agra-Lucknow Expressway",
-   "3 killed as car rams into stationary tanker"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-22T17:23:53+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOU2JSbzROeC02VWhWRjFybzB3d0U2LTJ0UnI3MjBEWW5Rei1wX0djcUlDdEpIWWN5aHFZamFEOUR1UjhGdndlZlBscFRmRVRySTdCMW1PdkwxX0MxclIzbENLNE5yR0ZoQkswcVF3UktONGdPMXpUTTlnNGw0WGdGVjJLT1VYZUV0MmM1VTh5Z2tVOUNEQWUwMXVR0gGfAUFVX3lxTE1EMWNpbl9kQjVpUDhwQUVLem53bWl1MTVtaXlkMjdBel9fT000VVBVNTRyeTloT0k3dDBfcHd5X1R2Qk00LWZRUWhpVlM2SXBlcWF5cUd4Rk4xVk1tMXM4N2hoOW5EcUwxNHVtWTI5ak5xcUZwMjlOelZpVHlpZERMRjIyN3ZDaHM5VWQ2TGhKenBRMGk4RU5DQUNmcXJFNA?oc=5",
-   "published": "2026-12-22T16:54:09+00:00",
-   "title": "3 killed as car rams into stationary tanker"
-  },
-  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOU2JSbzROeC02VWhWRjFybzB3d0U2LTJ0UnI3MjBEWW5Rei1wX0djcUlDdEpIWWN5aHFZamFEOUR1UjhGdndlZlBscFRmRVRySTdCMW1PdkwxX0MxclIzbENLNE5yR0ZoQkswcVF3UktONGdPMXpUTTlnNGw0WGdGVjJLT1VYZUV0MmM1VTh5Z2tVOUNEQWUwMXVR0gGfAUFVX3lxTE1EMWNpbl9kQjVpUDhwQUVLem53bWl1MTVtaXlkMjdBel9fT000VVBVNTRyeTloT0k3dDBfcHd5X1R2Qk00LWZRUWhpVlM2SXBlcWF5cUd4Rk4xVk1tMXM4N2hoOW5EcUwxNHVtWTI5ak5xcUZwMjlOelZpVHlpZERMRjIyN3ZDaHM5VWQ2TGhKenBRMGk4RU5DQUNmcXJFNA?oc=5",
-  "names": [],
-  "one_line": "Three people were killed after a car collided with a stationary tanker.",
-  "recent": [
-   {
-    "published": "2026-12-22T05:39:11+00:00",
-    "source": "The New Indian Express",
-    "trade": false
-   },
-   {
-    "published": "2026-12-22T06:52:23+00:00",
-    "source": "Business Recorder",
-    "trade": false
-   },
-   {
-    "published": "2026-12-22T06:04:01+00:00",
-    "source": "Republic World",
-    "trade": false
-   },
-   {
-    "published": "2026-12-22T07:16:17+00:00",
-    "source": "NewsX",
-    "trade": false
-   },
-   {
-    "published": "2026-12-22T16:54:09+00:00",
-    "source": "The Hans India",
-    "trade": false
-   }
-  ],
-  "score": 40,
-  "sources": [
-   "First India",
-   "Bhaskar English",
-   "The Times of India",
-   "Dailyhunt",
-   "The News Mill",
-   "Republic World",
-   "ETV Bharat",
-   "www.thehawk.in",
-   "Telangana Today",
-   "Gujarat Samachar",
-   "The Economic Times",
-   "News9live",
-   "NDTV",
-   "Udaipur Kiran",
-   "Kalinga TV",
-   "Odisha Bytes",
-   "DD India",
-   "Zoom News",
-   "globalgovernancenews.com",
-   "G Plus News",
-   "Hindusthan Samachar English",
-   "News On AIR",
-   "The Shillong Times",
-   "Uzalendo News",
-   "Hindustan Times",
-   "The New Indian Express",
-   "The Tribune",
-   "Business Recorder",
-   "NewsX",
-   "The Hans India"
-  ],
-  "title": "3 killed as car rams into stationary tanker",
-  "topic": "Tourist bus tanker collision",
   "us": false
  },
  "namhae-hadong-fishing-boat-capsizing": {
@@ -11239,6 +11200,41 @@
   ],
   "title": "Isles of Scilly Ferry Scillonian IV: When Will It Start in 2027?",
   "topic": "Ferry schedule update",
+  "us": false
+ },
+ "scots-coast-rescue": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-29T17:30:01+00:00",
+  "brk_score": 45,
+  "first_seen": "2026-12-29T17:30:01+00:00",
+  "headlines": [
+   "Man pulled from water after major emergency on Scots coast"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-29T17:30:01+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE92RmwtdTRlSDJ2NlBOckgweEhFTi1QU2VmZjRnUDZLZnF2UVdvTU1QVk0wa195WlJGM1ViUkpJNm9EdVJtY0NEVW9DMlN6ZEZhQURqZ0J3UEFHUm9wMUxMb2JFM3kwYmM1WjR2UTBuMVpqU2NZSXBRMXRfRQ?oc=5",
+   "published": "2026-12-29T12:44:00+00:00",
+   "title": "Man pulled from water after major emergency on Scots coast"
+  },
+  "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE92RmwtdTRlSDJ2NlBOckgweEhFTi1QU2VmZjRnUDZLZnF2UVdvTU1QVk0wa195WlJGM1ViUkpJNm9EdVJtY0NEVW9DMlN6ZEZhQURqZ0J3UEFHUm9wMUxMb2JFM3kwYmM1WjR2UTBuMVpqU2NZSXBRMXRfRQ?oc=5",
+  "names": [],
+  "one_line": "A man was pulled from the water following a major emergency on the Scottish coast.",
+  "recent": [
+   {
+    "published": "2026-12-29T12:44:00+00:00",
+    "source": "The Scottish Sun",
+    "trade": false
+   }
+  ],
+  "score": 45,
+  "sources": [
+   "The Scottish Sun"
+  ],
+  "title": "Man pulled from water after major emergency on Scots coast",
+  "topic": "Coast rescue operation",
   "us": false
  },
  "screen-space-best-films-2026": {
