@@ -663,40 +663,6 @@
   "topic": "Aviation accident report",
   "us": true
  },
- "aviation-ground-collision": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -44,
-  "first_seen": "2026-12-22T20:39:25+00:00",
-  "headlines": [
-   "Taxiing Cessna 172 Hits Piper PA-28 That Was Holding Short"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-22T20:39:25+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMEhLTWwwczRwdGJDTHhSdmlrclhmdUhpMzlXR3FNTVFpQmtKMlVXMDI5Y3RsRzVaYWhQcS0xQlRXTUpnb2RYZHZlcXl2OUpTZmhNUE5QaWhWVWhFazNsRTZucmhEbEFpVXo0eHFZRmlxZE5DYy1CYjRMbkt4MnVsdHAwVUVTS1AzVndTQ1QzQ1kxMFVoWkZHT1ZMb3AteGd6UWlnTg?oc=5",
-   "published": "2026-12-22T14:09:00+00:00",
-   "title": "Taxiing Cessna 172 Hits Piper PA-28 That Was Holding Short"
-  },
-  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMEhLTWwwczRwdGJDTHhSdmlrclhmdUhpMzlXR3FNTVFpQmtKMlVXMDI5Y3RsRzVaYWhQcS0xQlRXTUpnb2RYZHZlcXl2OUpTZmhNUE5QaWhWVWhFazNsRTZucmhEbEFpVXo0eHFZRmlxZE5DYy1CYjRMbkt4MnVsdHAwVUVTS1AzVndTQ1QzQ1kxMFVoWkZHT1ZMb3AteGd6UWlnTg?oc=5",
-  "names": [],
-  "one_line": "Two small aircraft collided while taxiing at an airport.",
-  "recent": [
-   {
-    "published": "2026-12-22T14:09:00+00:00",
-    "source": "General Aviation News",
-    "trade": false
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "General Aviation News"
-  ],
-  "title": "Taxiing Cessna 172 Hits Piper PA-28 That Was Holding Short",
-  "topic": "Airport ground collision",
-  "us": true
- },
  "bakauheni-ferry-grounding": {
   "alerted": null,
   "big_sent": false,
@@ -11360,10 +11326,11 @@
   "first_seen": "2026-12-27T21:12:38+00:00",
   "headlines": [
    "Oil from shipwreck coats seabirds | Los Angeles Times",
-   "A Ship That Sank in 1953 Is Oiling California Birds. 555 Have Been Taken In"
+   "A Ship That Sank in 1953 Is Oiling California Birds. 555 Have Been Taken In",
+   "Scuttled ship shows signs of life months after sinking, as fish return"
   ],
   "hot": null,
-  "last_seen": "2026-12-29T19:56:30+00:00",
+  "last_seen": "2026-12-29T20:45:09+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQXzVMcWU2NktYMU45ckFqclhRRE5TTUd5SGs3dVlaQTVEd0ZzRF85V04zWjJ2cjBzQ2lUaWRtaEJKclAwRGlpRVh1V19TdXVzMTE5N0k1WjQ5YXljOEhSUU50bWJuYWNSVF9faVFnYlA4bk5Fd01ocmpSSjFVMGVPTHRuMm1KMjhUcXQ1QnlobE1SNkg1OUdXOUZuMUxjUi1GT2M3d0hWT1NkNUdxRURGZERUMXM?oc=5",
    "published": "2026-12-29T19:44:09+00:00",
@@ -11377,12 +11344,18 @@
     "published": "2026-12-29T19:44:09+00:00",
     "source": "Around Prague",
     "trade": false
+   },
+   {
+    "published": "2026-12-29T19:11:47+00:00",
+    "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+    "trade": false
    }
   ],
   "score": 50,
   "sources": [
    "Magzter",
-   "Around Prague"
+   "Around Prague",
+   "ABC News & Headlines – Australian Broadcasting Corporation"
   ],
   "title": "Oil from shipwreck coats seabirds | Los Angeles Times",
   "topic": "Shipwreck oil spill",
@@ -12684,57 +12657,6 @@
   ],
   "title": "Remember when James Cameron bought 40 acres of the Mexican coastline, built a 17-million-gallon ocean tank, constructed a nearly full-size 775-foot steel replica of the Titanic, and literally sank it on camera instead of using CGI.Nobody will ever build a mov",
   "topic": "Titanic historical reference",
-  "us": true
- },
- "titanic-movie-anniversary-parade": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -24,
-  "first_seen": "2026-12-19T11:55:32+00:00",
-  "headlines": [
-   "Permanent Titanic exhibition to open on Liverpool waterfront",
-   "Titanic 666 (2022)",
-   "‘Titanique’ Live Capture Film in the Works",
-   "‘Titanique’ Live-Capture Coming to Movie Theaters in 2027 After Broadway Success",
-   "New Titanic exhibition set to launch on Liverpool’s waterfront",
-   "Down Like the Titanic (2018)"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-22T20:39:25+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOb0NrbWU0bnB1SnBFajVLNjUyWVJ6SENXUjV4WU5aN2ZBOS1zTkxmT1dlZk5sM3VWOS1DRlhGbHFIU0FtUDdwc3BRSUlIdGhHb1FhV0g3NWxvMUJ6dURLNDBoWkYwQlVZSnpEUkY5QU9fSTdwSE9HRm1ya3RwMnNmcEFqMA?oc=5",
-   "published": "2026-12-22T11:45:05+00:00",
-   "title": "Down Like the Titanic (2018)"
-  },
-  "link": "https://marineindustrynews.co.uk/titanic-exhibition-liverpool-opening/",
-  "names": [
-   "Titanic",
-   "Leonardo DiCaprio",
-   "Celine Dion"
-  ],
-  "one_line": "A permanent Titanic exhibition featuring over 250 artifacts is set to open on the Liverpool waterfront.",
-  "recent": [
-   {
-    "published": "2026-12-22T11:45:05+00:00",
-    "source": "IMDb",
-    "trade": false
-   }
-  ],
-  "score": 35,
-  "sources": [
-   "Parade Magazine",
-   "Men's Journal",
-   "Yahoo",
-   "UrduPoint",
-   "Cinema Express",
-   "The Irish News",
-   "Marine Industry News",
-   "IMDb",
-   "Insider Media Ltd"
-  ],
-  "title": "Permanent Titanic exhibition to open on Liverpool waterfront",
-  "topic": "Titanic movie anniversary",
   "us": true
  },
  "titanic-titan": {

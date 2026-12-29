@@ -1,5 +1,5 @@
 {
- "ai_calls": 257,
+ "ai_calls": 258,
  "alerts": [],
  "blocked": [
   {
@@ -2931,6 +2931,13 @@
    "score": 65,
    "story": "hydromover-sinking-singapore",
    "title": "Video: Electric Supply Boat Sinks off Singapore",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "shipwreck-oil-pollution",
+   "title": "Scuttled ship shows signs of life months after sinking, as fish return",
    "us": false
   }
  ],
