@@ -1,4 +1,4 @@
-# News board — Tue 29 Dec 14:16 Vilnius
+# News board — Tue 29 Dec 14:46 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -17,7 +17,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 22 outlets · first report 35 h ago · [news](https://news.google.com/rss/articles/CBMivAFBVV95cUxOSWczZWJkSlJIQXBwaTd1MEdNXzlfYkN6aGVKVUtWdmdFM2pIVW5FM2FfRFh2TUtvWmowWlo4YWhzSHhLaDlYSlBWY25CQUtKc2NVSXpza3VZVEdjMGFGZk82dWhZRGZJN3pudjNzSzFYSU9DLXRGN0g2bVExa1Y4SlZFYzJJTkV1cElxY1FzUGNWWWJESVhpN3Jsb1YybjdkRW53czJrZk90Vk1mVlEyb0ViV2ZmRVJrNEktRA?oc=5)
 - **45** **Maybank cyberattack** — Maybank Singapore suffered a cyberattack resulting in S$227,000 stolen from 138 customer accounts.
   - Angle: Maybank Singapore breach drains S$227,000 from 138 accounts · Show: none
-  - 14 outlets · first report 44 h ago · [news](https://news.google.com/rss/articles/CBMitgFBVV95cUxPSlpYakdDQjdVYWc0NHZNZlgtTm5EdGxoSXFnNk8zUll6OUY4eTdoc3BlOG5OanNWWE45bzdOUklxbUFmTnlSUFhKRjdVY0JZVEYyTTdUbVhHWUkwX0dYWEN4elM5Ymc4cGk2b0hmcW9McE1GUE10YlMyLW9qLVJMUjBIWllRd0hFWVJqZ3Ftc1Y1LThpaElqUXFWNmFJczBYcnp0RUl1VmNMd0JmRjd1MU00RlA4d9IBtgFBVV95cUxOTnFkU1A3T1BGeWliajJGdVdsc2drNmZ0c2h5NUJpM0o2MVh5WjBNb0dMQUtVUUpJNW5FNTFpdFZGblFnRDNScnR2cl9mMVJwdUNRdnZuSnAzaW5oOUpiMDJEMjhHSnYxdWU0WWJnVEJYYUQxbEd2LWFBcGtxa1pqSHNjV2tVR0IzQTh6Y2EzM2dWRWx3bkdwUnE3R3lFMWFZVFZtYUcxLXgtLUJ1MGVLdmNXV2Jndw?oc=5)
-- **45** **Maybank and Vodafone cyber breach** — A cybersecurity breach at Maybank and Vodafone has exposed customer bank details and resulted in unauthorized transfers.
+  - 14 outlets · first report 45 h ago · [news](https://news.google.com/rss/articles/CBMitgFBVV95cUxPSlpYakdDQjdVYWc0NHZNZlgtTm5EdGxoSXFnNk8zUll6OUY4eTdoc3BlOG5OanNWWE45bzdOUklxbUFmTnlSUFhKRjdVY0JZVEYyTTdUbVhHWUkwX0dYWEN4elM5Ymc4cGk2b0hmcW9McE1GUE10YlMyLW9qLVJMUjBIWllRd0hFWVJqZ3Ftc1Y1LThpaElqUXFWNmFJczBYcnp0RUl1VmNMd0JmRjd1MU00RlA4d9IBtgFBVV95cUxOTnFkU1A3T1BGeWliajJGdVdsc2drNmZ0c2h5NUJpM0o2MVh5WjBNb0dMQUtVUUpJNW5FNTFpdFZGblFnRDNScnR2cl9mMVJwdUNRdnZuSnAzaW5oOUpiMDJEMjhHSnYxdWU0WWJnVEJYYUQxbEd2LWFBcGtxa1pqSHNjV2tVR0IzQTh6Y2EzM2dWRWx3bkdwUnE3R3lFMWFZVFZtYUcxLXgtLUJ1MGVLdmNXV2Jndw?oc=5)
+- **41** **Maybank and Vodafone cyber breach** — A cybersecurity breach at Maybank and Vodafone has exposed customer bank details and resulted in unauthorized transfers.
   - Angle: Cybersecurity breach hits Maybank and Vodafone, exposing customer bank details · Show: bank logo graphics · Next: official security audit report
-  - 28 outlets · first report 41 h ago · [news](https://news.google.com/rss/articles/CBMijAFBVV95cUxOSHg0UnVpZndIelJZd3plNlRfbGxUbzMxUFU0TWhuU3oxTXNJYW9ab3BRWVQwRXJieDlsM01VMG1PbFJfalExVzY3LTRXbkg2RW55VzZQOFY1Rkdta3J0Tmc3ZEp1S0E3QTU0eFlrbERJemJtam81RXRPR0dmbEZEY0FXcXdwY3Y1QlVpNQ?oc=5)
+  - 28 outlets · first report 42 h ago · [news](https://news.google.com/rss/articles/CBMijAFBVV95cUxOSHg0UnVpZndIelJZd3plNlRfbGxUbzMxUFU0TWhuU3oxTXNJYW9ab3BRWVQwRXJieDlsM01VMG1PbFJfalExVzY3LTRXbkg2RW55VzZQOFY1Rkdta3J0Tmc3ZEp1S0E3QTU0eFlrbERJemJtam81RXRPR0dmbEZEY0FXcXdwY3Y1QlVpNQ?oc=5)
