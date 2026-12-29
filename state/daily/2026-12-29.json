@@ -1,5 +1,5 @@
 {
- "ai_calls": 232,
+ "ai_calls": 233,
  "alerts": [],
  "blocked": [
   {
@@ -566,6 +566,16 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Fresh Hormuz tanker attacks fail to lift oil prices"
+  },
+  {
+   "conf": 85,
+   "reason": "Involves military-grade submersible technology and geopolitical tensions regarding Cuba.",
+   "title": "Waltz praises the \"brave Cubans\" by presenting a photo of the Havana submersible at the UN"
+  },
+  {
+   "conf": 80,
+   "reason": "Concerns military drone procurement and supply chain sanctions.",
+   "title": "Waltz questions how the Cuban regime obtains parts for drones while there are shortages of food and medicine"
   }
  ],
  "items": [
@@ -2653,6 +2663,20 @@
    "score": 55,
    "story": "jindo-tanker-collision",
    "title": "South Korea Arrests Seafarers on Negligence Charges After Tanker Collision",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "schooner-maine-rescue",
+   "title": "Three rescued from Essex-built schooner grounded in Maine",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "history-trivia-list",
+   "title": "Best of PBO 2026: The sailing adventures you loved most this year",
    "us": false
   }
  ],
