@@ -1,5 +1,5 @@
 {
- "ai_calls": 151,
+ "ai_calls": 152,
  "alerts": [],
  "blocked": [
   {
@@ -441,6 +441,21 @@
    "conf": 100,
    "reason": "Cruise rerouting due to US military strikes in Cuba",
    "title": "Cruise News Today: Ships Reroute Around Cuba, Royal Caribbean Two-Factor Login, Viking Mars in Palm Beach"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Tamil Nadu sailor killed after drone strikes vessel carrying 17 Indian seafarers near UAE"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Indian seafarer killed in drone strike on Antigua and Barbuda-flagged vessel"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Drone Attack on Antigua-Flagged Vessel Kills Indian Sailor, 16 Other Indians Aboard"
   }
  ],
  "items": [
@@ -1856,6 +1871,20 @@
    "score": 65,
    "story": "parana-bridge-allision",
    "title": "Barge Carrying Over 2,900 Tonnes Of Iron Ore Sinks After Convoy Hits Bridge In Paraguay",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "mexican-navy-smuggling-seizure",
+   "title": "Mexico seizes 1.2 tons of cocaine floating in Pacific Ocean along smuggling route to US",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "none",
+   "title": "The drilling vessel “West Capella” to be repaired in Tenerife",
    "us": false
   }
  ],
