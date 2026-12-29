@@ -1,5 +1,5 @@
 {
- "ai_calls": 253,
+ "ai_calls": 257,
  "alerts": [],
  "blocked": [
   {
@@ -2918,6 +2918,20 @@
    "story": "airline-concert-footage",
    "title": "#celebrity#favmovieclip#caughtoncamera#firstvideoever#usa",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "abandoned-ship-wages",
+   "title": "India Orders Auction of Abandoned Tanker After Rescue Months Ago",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "hydromover-sinking-singapore",
+   "title": "Video: Electric Supply Boat Sinks off Singapore",
+   "us": false
   }
  ],
  "learned": [
