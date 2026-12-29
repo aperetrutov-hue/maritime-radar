@@ -1,4 +1,4 @@
-# News board — Tue 29 Dec 14:46 Vilnius
+# News board — Tue 29 Dec 15:15 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -11,7 +11,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 32 outlets · first report 18 h ago · [news](https://news.google.com/rss/articles/CBMixwFBVV95cUxQY2E5NHIwX3JBc25jcDJya2RNSlMwbkpDQzlKQWR5NnBaRW0wQTZYQTVXMDBZOUgtbzJNT3Z1elBHRmxqMExtUzZJVTdBcTIwWDJka0diMklNOUFvQnJpUXBtQ1hsTUhpbVNvODZnNUlzSmlNVEJlWVVaUzh6MTVSajV1a0p5cGNMMnA1OXNoVTFFUUFpNkltVS1RU0IwajE4ZTNwN0M0c3JvZDIwY1VVOXBxbGJqVWtlR1Q3QThyNGtfbGk4X2Zn?oc=5)
 - **49** 🇺🇸 **Zac Brown and Kendra Scott split** — Zac Brown and Kendra Scott have split up just months after their wedding ceremony.
   - Angle: Zac Brown and Kendra Scott split after months of marriage · Show: celebrity couple photos
-  - 3 outlets · first report 17 h ago · [news](https://www.tmz.com/2026/12/28/zac-brown-and-kendra-scott-split/)
+  - 3 outlets · first report 18 h ago · [news](https://www.tmz.com/2026/12/28/zac-brown-and-kendra-scott-split/)
 - **40** **Death of Ana Gabriela** — Al-Qadsiah has confirmed the death of Ana Gabriela, the wife of footballer Julián Quiñones.
   - Angle: Julián Quiñones’ wife Ana Gabriela passes away · Show: photos
-  - 3 outlets · first report 14 h ago · [news](https://www.soyfutbol.com/en/news/julian-quinones-agent-and-al-qadsiah-confirm-heartbreaking-passing-of-his-wife-ana-gabriela-20261228-0061.html)
+  - 3 outlets · first report 15 h ago · [news](https://www.soyfutbol.com/en/news/julian-quinones-agent-and-al-qadsiah-confirm-heartbreaking-passing-of-his-wife-ana-gabriela-20261228-0061.html)
