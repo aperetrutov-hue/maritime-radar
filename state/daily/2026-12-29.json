@@ -1,5 +1,5 @@
 {
- "ai_calls": 156,
+ "ai_calls": 157,
  "alerts": [],
  "blocked": [
   {
@@ -456,6 +456,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Drone Attack on Antigua-Flagged Vessel Kills Indian Sailor, 16 Other Indians Aboard"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Virginia lawmakers react to military strikes on Cuba"
   }
  ],
  "items": [
@@ -1885,6 +1890,34 @@
    "score": 25,
    "story": "none",
    "title": "The drilling vessel “West Capella” to be repaired in Tenerife",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "maine-marina-sailboat-fire",
+   "title": "Man killed in Christmas Day sailboat fire at Maine marina",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 70,
+   "story": "schooner-maine-rescue",
+   "title": "Coast Guard rescues 3 people, 2 dogs from grounded schooner in Rockland Harbor",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "history-trivia-list",
+   "title": "He Shot Down 12 Enemy Aircraft The WWII Story of William Dixie Sloan army(720P_HD)",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "none",
+   "title": "Possible 14th-century Nasrid palace unearthed near Spain’s Alhambra",
    "us": false
   }
  ],
