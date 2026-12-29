@@ -1,5 +1,5 @@
 {
- "ai_calls": 169,
+ "ai_calls": 170,
  "alerts": [],
  "blocked": [
   {
@@ -481,6 +481,11 @@
    "conf": 90,
    "reason": "Military operations",
    "title": "Former Luzerne County resident recounts spotting military vessel days before US strikes on Cuba"
+  },
+  {
+   "conf": 80,
+   "reason": "Geopolitical maritime blockade/strike",
+   "title": "US–Cuba crisis deepens after Havana port strike as Trump continues threats"
   }
  ],
  "items": [
@@ -2030,6 +2035,97 @@
    "story": "deep-sea-biology-report",
    "title": "Never-before-seen creature the size of a human hand – with huge hairy arms – captured on film 2,200m deep in the Pacific",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "local-medical-emergency",
+   "title": "Natalino, the dog like Palla, had a tight band around his neck that prevented him from breathing: saved in extremis",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "christmas-eve-storm-prep",
+   "title": "Powerful nor'easter poised to strike more than a dozen states to start year's final week",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 35,
+   "story": "chilika-ferry-fog-stranding",
+   "title": "Dense fog disrupts ferry services on two river routes",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "local-fire-accident",
+   "title": "Innisfil home is a total loss, engulfed in flames",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "highway-accident",
+   "title": "Pedestrian killed after being struck by two vehicles in west Windsor",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "airline-concert-footage",
+   "title": "KT Tunstall Discovers Nobody Asked for a Concert at 35,000 Feet",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "dunedin-orca-visit",
+   "title": "Algarve sailors and Iberian orcas: new educational guide seeks to bridge knowledge and experience",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 5,
+   "story": "local-medical-emergency",
+   "title": "25-year-old woman with severe stomach pain in Atlanta, Atlanta GA",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "cruise-passenger-theft",
+   "title": "Florida Charges Canadian Passenger in $23K Rolex Theft",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "highway-accident",
+   "title": "Part of Anthony Henday Drive closed as police respond to crash",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "none",
+   "title": "Teen Buys Totaled Tesla Model 3 for $15,000, Finds Crash Video",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 40,
+   "story": "abandoned-boat-recovery",
+   "title": "Sailboat stranded on rocks in the Penobscot River in Orrington",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "titanic-historical-reference",
+   "title": "Cameron refused to cut Titanic and Fox had to accept his standoff",
+   "us": true
   }
  ],
  "learned": [

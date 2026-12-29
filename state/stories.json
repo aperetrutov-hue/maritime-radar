@@ -2,36 +2,45 @@
  "abandoned-boat-recovery": {
   "alerted": null,
   "big_sent": false,
-  "breaking": false,
+  "breaking": true,
+  "brk_at": "2026-12-29T14:33:55+00:00",
+  "brk_score": 40,
   "eff": 20,
   "first_seen": "2026-12-29T05:28:04+00:00",
   "headlines": [
-   "Abandoned boat recovered from river and towed to marina"
+   "Abandoned boat recovered from river and towed to marina",
+   "Sailboat stranded on rocks in the Penobscot River in Orrington"
   ],
   "hot": null,
-  "last_seen": "2026-12-29T05:28:04+00:00",
+  "last_seen": "2026-12-29T14:33:55+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNa1BfUUVtSDBmRW9peUNScWt1YjI3d1djQ0kyQnpQZmVvdGJGTmo3ZGFXVmZQVWFRbzNyb202VUdTek50TEJvRk4xNExNNjJ0WHEydXlZZ0c0UTBrWmNrcmdub2U3UmN2N3pPSUZGMnA2aVIzYlNHRk5CbDBjYUhmalpud2Z1V1JaTVlIWVdhbWxPcGoxUHVOd1FsQUh4R0lVWVQ2emZfc25lZVU?oc=5",
-   "published": "2026-12-29T05:00:00+00:00",
-   "title": "Abandoned boat recovered from river and towed to marina"
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQX2dTbDYzSlAzQjJ5MHNscVc5TzIzZ3lBcUUtNVJKeHUtRnBSa2ZzQWJBNlpiYksyYV83bmZCVVFZZHd3RVFPYk10S1BqeThKdnZCRXJOTmdXQTlnSE9DT2kwUkhMbEtWeW9mSUg5MVlTQU94allhMVdSbUtlY1otdExHTkdPWUJhenlQS2F3bngwZ0k2RWltMi05TUJEQ1pXcTg1bk1YZnJQTm5sdWROVXRQZVJWanl4QXc5WmplNVpPU3BHTWNrNG5TOA?oc=5",
+   "published": "2026-12-29T14:16:23+00:00",
+   "title": "Sailboat stranded on rocks in the Penobscot River in Orrington"
   },
-  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNa1BfUUVtSDBmRW9peUNScWt1YjI3d1djQ0kyQnpQZmVvdGJGTmo3ZGFXVmZQVWFRbzNyb202VUdTek50TEJvRk4xNExNNjJ0WHEydXlZZ0c0UTBrWmNrcmdub2U3UmN2N3pPSUZGMnA2aVIzYlNHRk5CbDBjYUhmalpud2Z1V1JaTVlIWVdhbWxPcGoxUHVOd1FsQUh4R0lVWVQ2emZfc25lZVU?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQX2dTbDYzSlAzQjJ5MHNscVc5TzIzZ3lBcUUtNVJKeHUtRnBSa2ZzQWJBNlpiYksyYV83bmZCVVFZZHd3RVFPYk10S1BqeThKdnZCRXJOTmdXQTlnSE9DT2kwUkhMbEtWeW9mSUg5MVlTQU94allhMVdSbUtlY1otdExHTkdPWUJhenlQS2F3bngwZ0k2RWltMi05TUJEQ1pXcTg1bk1YZnJQTm5sdWROVXRQZVJWanl4QXc5WmplNVpPU3BHTWNrNG5TOA?oc=5",
   "names": [],
-  "one_line": "An abandoned boat was recovered from a river and towed to a marina.",
+  "one_line": "A sailboat is stranded on rocks in the Penobscot River in Orrington.",
   "recent": [
    {
     "published": "2026-12-29T05:00:00+00:00",
     "source": "Kent Online",
     "trade": false
+   },
+   {
+    "published": "2026-12-29T14:16:23+00:00",
+    "source": "Bangor Daily News",
+    "trade": false
    }
   ],
-  "score": 20,
+  "score": 40,
   "sources": [
-   "Kent Online"
+   "Kent Online",
+   "Bangor Daily News"
   ],
-  "title": "Abandoned boat recovered from river and towed to marina",
+  "title": "Sailboat stranded on rocks in the Penobscot River in Orrington",
   "topic": "Abandoned boat recovery",
-  "us": false
+  "us": true
  },
  "abandoned-ship-wages": {
   "alerted": null,
@@ -162,32 +171,34 @@
   "eff": 10,
   "first_seen": "2026-12-28T21:38:16+00:00",
   "headlines": [
-   "KT Tunstall shares footage of surprise concert aboard Southwest Airlines flight"
+   "KT Tunstall shares footage of surprise concert aboard Southwest Airlines flight",
+   "KT Tunstall Discovers Nobody Asked for a Concert at 35,000 Feet"
   ],
   "hot": null,
-  "last_seen": "2026-12-28T21:38:16+00:00",
+  "last_seen": "2026-12-29T14:33:55+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZ1d4bXlSUDhyM19RaDdRTlZaN2pjQ1R5MWF5TEZUYXQ5dTZJTkJ3OEZfQWEtZG5FUzNpR0JMZGpQdGQtaXBtR0lPRDFydHlyVVRFdDlrNVdXMVh5MERTN29pYnF1WUd0UnJDZ0JJVjdoWGlwM1lPbzVNY3RmemdjckhuOU9XQ0RaWFliYzJka2lTMmg5V0E?oc=5",
-   "published": "2026-12-28T13:08:00+00:00",
-   "title": "KT Tunstall shares footage of surprise concert aboard Southwest Airlines flight"
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPOWRNUUpaekRrckZwUjNJMWd5QmtUWEs4TktnZG9WOElBM1haejFQN0duOVIzdm4xemdEWGVucEg1RkFSUFVzNUlMOXA5Q3l4c0ZkdFlrQmlwUEtwbjIyLUlfMzlnSVE0a092MWdnSk9EZ1ItaGM3RGMyaTItTXZjTjBfcllxUnhRbUxMQmNFRQ?oc=5",
+   "published": "2026-12-29T14:12:15+00:00",
+   "title": "KT Tunstall Discovers Nobody Asked for a Concert at 35,000 Feet"
   },
-  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZ1d4bXlSUDhyM19RaDdRTlZaN2pjQ1R5MWF5TEZUYXQ5dTZJTkJ3OEZfQWEtZG5FUzNpR0JMZGpQdGQtaXBtR0lPRDFydHlyVVRFdDlrNVdXMVh5MERTN29pYnF1WUd0UnJDZ0JJVjdoWGlwM1lPbzVNY3RmemdjckhuOU9XQ0RaWFliYzJka2lTMmg5V0E?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPOWRNUUpaekRrckZwUjNJMWd5QmtUWEs4TktnZG9WOElBM1haejFQN0duOVIzdm4xemdEWGVucEg1RkFSUFVzNUlMOXA5Q3l4c0ZkdFlrQmlwUEtwbjIyLUlfMzlnSVE0a092MWdnSk9EZ1ItaGM3RGMyaTItTXZjTjBfcllxUnhRbUxMQmNFRQ?oc=5",
   "names": [
    "KT Tunstall"
   ],
-  "one_line": "KT Tunstall performed a surprise concert aboard a Southwest Airlines flight.",
+  "one_line": "KT Tunstall performed a concert on an airplane at 35,000 feet.",
   "recent": [
    {
-    "published": "2026-12-28T13:08:00+00:00",
-    "source": "UKNIP",
+    "published": "2026-12-29T14:12:15+00:00",
+    "source": "Crave Online",
     "trade": false
    }
   ],
-  "score": 10,
+  "score": 20,
   "sources": [
-   "UKNIP"
+   "UKNIP",
+   "Crave Online"
   ],
-  "title": "KT Tunstall shares footage of surprise concert aboard Southwest Airlines flight",
+  "title": "KT Tunstall Discovers Nobody Asked for a Concert at 35,000 Feet",
   "topic": "Aviation concert footage",
   "us": true
  },
@@ -2565,25 +2576,35 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
+  "brk_at": "2026-12-29T14:33:55+00:00",
+  "brk_score": 35,
   "eff": 39,
   "first_seen": "2026-12-28T05:11:07+00:00",
   "headlines": [
-   "Fog strands ferry in Chilika with 50 on board"
+   "Fog strands ferry in Chilika with 50 on board",
+   "Dense fog disrupts ferry services on two river routes"
   ],
   "hot": null,
-  "last_seen": "2026-12-28T05:11:07+00:00",
+  "last_seen": "2026-12-29T14:33:55+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRlhGMUlFbktLenZjTWp4QUpmMWR2dDlqdlB4SENJRHBYQ3gxRkwtU1gxMGZxLS1EZDZha280R3UyLS0xN2NRakFaREI5NjZnN0E3ckZDYVNsVmFLX2ZYMkFPemU2MF9NY1NieE91RWJqcGZVMTRUTzBYcHN4c2ZiXzNYR2hpemZLVzRNd1VQbHVlb1JNZEl0cVYwUXZUYWRDSTBVaWs1RnRCRjhvT3UwSW9nUEYxcnVTM3ZLV3dLNmdTQdIBxwFBVV95cUxOc1BCUXNpQ0FNUnZIUmZCLU9oVVB6SUY3cGtrT3g0WXYzTm9USnJ4ZGlCMUt0V0dkYmdia0U1d255dWlwVktWUnFTT2pFSWdQM0VGNXctMUQtdXhpdkZhaVktYnpCa1ZMT0tSdzZuclN0bGhGVTcwcFMzQ0dSUjg2bnBLa19NczktUk1SUXo1WmdfT21JQUNzYzEwV3NiZTdCb2VOX0IzeEh5T2xiOWJBWHltZ1hyUTVLdnhNSHFyaTNLa3ZUTDA0?oc=5",
-   "published": "2026-12-27T12:35:00+00:00",
-   "title": "Fog strands ferry in Chilika with 50 on board"
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0zaG9jemdjaFl6VlZvbXdUcElhOW5wZUdxU044ZllSMUlqU2JKRnVkV3h4SlZVcGhWTzBoNXZOTUQ4cE8xZi01MXpkNkVLLWlzRGJ2VUQ1eG5WMnRDUE1RWjdKaC1VT2tWZmdiOEg5MER5QlFuajlEX0dPaw?oc=5",
+   "published": "2026-12-29T07:29:12+00:00",
+   "title": "Dense fog disrupts ferry services on two river routes"
   },
   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRlhGMUlFbktLenZjTWp4QUpmMWR2dDlqdlB4SENJRHBYQ3gxRkwtU1gxMGZxLS1EZDZha280R3UyLS0xN2NRakFaREI5NjZnN0E3ckZDYVNsVmFLX2ZYMkFPemU2MF9NY1NieE91RWJqcGZVMTRUTzBYcHN4c2ZiXzNYR2hpemZLVzRNd1VQbHVlb1JNZEl0cVYwUXZUYWRDSTBVaWs1RnRCRjhvT3UwSW9nUEYxcnVTM3ZLV3dLNmdTQdIBxwFBVV95cUxOc1BCUXNpQ0FNUnZIUmZCLU9oVVB6SUY3cGtrT3g0WXYzTm9USnJ4ZGlCMUt0V0dkYmdia0U1d255dWlwVktWUnFTT2pFSWdQM0VGNXctMUQtdXhpdkZhaVktYnpCa1ZMT0tSdzZuclN0bGhGVTcwcFMzQ0dSUjg2bnBLa19NczktUk1SUXo1WmdfT21JQUNzYzEwV3NiZTdCb2VOX0IzeEh5T2xiOWJBWHltZ1hyUTVLdnhNSHFyaTNLa3ZUTDA0?oc=5",
   "names": [],
   "one_line": "A ferry carrying 50 passengers is stranded in Chilika due to heavy fog.",
-  "recent": [],
+  "recent": [
+   {
+    "published": "2026-12-29T07:29:12+00:00",
+    "source": "Daily Times Of Bangladesh",
+    "trade": false
+   }
+  ],
   "score": 45,
   "sources": [
-   "The Times of India"
+   "The Times of India",
+   "Daily Times Of Bangladesh"
   ],
   "title": "Fog strands ferry in Chilika with 50 on board",
   "topic": "Ferry stranded in fog",
@@ -2833,24 +2854,24 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-28T17:44:12+00:00",
+  "brk_at": "2026-12-29T14:33:55+00:00",
   "brk_score": 60,
   "eff": 59,
   "first_seen": "2026-12-23T05:16:40+00:00",
   "headlines": [
-   "Nor’easter warning: 65 mph winds are closing in on Boston",
    "46 cm of snow in 2 days: Korea braces for freezing lows & ice festival season",
    "Cleanup continues across B.C. after holiday storm triggers outages and cancellations",
    "Traffic Signals Out On Route 37 In Toms River Amid Storm",
    "VDOT grappling with severe weather",
-   "Wet weather could disrupt New Year's plans across the Central Coast"
+   "Wet weather could disrupt New Year's plans across the Central Coast",
+   "Powerful nor'easter poised to strike more than a dozen states to start year's final week"
   ],
   "hot": null,
-  "last_seen": "2026-12-29T11:56:51+00:00",
+  "last_seen": "2026-12-29T14:33:55+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONm5IYXg1ZHAwdUhWQ01QUy05Qk5hOWR2ajJyck1FSVdhRmpBTVplaUtFV2IyTTZoSW9PMGJvLTVfdnRKYi1KY0JPcmxDTFFSMml5SlJQM0U3UG1EQmRxLVNMUGlFUjVZQldna0hXUWZzUlZFNkZjeDNFdTVNeXdobVpiT3FGQkJfcFFJcmdRTUJrbFJHVVV2VWtXUkxXTDc3bFdyWHh4NVJyX21XdmFyY0hCcXc1U0pMVHREbDFEVi0zQQ?oc=5",
-   "published": "2026-12-29T05:07:54+00:00",
-   "title": "Wet weather could disrupt New Year's plans across the Central Coast"
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPc1BUS3BIeC1rWHUwaFU3SnhyZmd3dGdkd1A1Nzd1aHFoTnhodXg0SGQwWkdNRGhPOE5INUFQcnFhN3JnTkFXWG1ITjJza1ZVWktyM0l3V0Z0UnMyWWk5U1owZTNkRFp1SUx0NE9IbVY2dG8ySmhxemZxS3R3VUNZTFQtNU5yc19VODdIRlZmQVpFVEpub2FpNHJjd2o3VF91ZFo1S2VzZVlIM1dFWFh1NW94M0NvcFFXa2hvdEwwenZoc09kUEZpc2I3MGZjc1NYVTdKZ195MA?oc=5",
+   "published": "2026-12-29T11:51:25+00:00",
+   "title": "Powerful nor'easter poised to strike more than a dozen states to start year's final week"
   },
   "link": "https://www.cruisehive.com/cold-front-forces-royal-caribbean-to-cancel-christmas-day-at-cococay/228793",
   "names": [],
@@ -2858,6 +2879,11 @@
   "recent": [
    {
     "published": "2026-12-29T05:07:54+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   },
+   {
+    "published": "2026-12-29T11:51:25+00:00",
     "source": "NewsBreak: Local News & Alerts",
     "trade": false
    }
@@ -3888,19 +3914,19 @@
   "eff": 65,
   "first_seen": "2026-12-24T14:19:36+00:00",
   "headlines": [
-   "Cruise News Today: $23,000 Rolex Theft Arrest, Ship Flooding and NCL Deployment Changes",
    "NCL Norwegian Jewel cruise passenger arrested in Miami over alleged theft of $23,000 Rolex",
    "Cruise passengers turned away after Durban agent's bookings allegedly found to be fake",
    "NCL Norwegian Jewel cruise passenger arrested in Miami over alleged theft of US$23K Rolex",
    "Ontario man, 73, accused of stealing $23K Rolex from cruise ship jewelry store charged in Florida",
-   "Cruise guest arrested for allegedly stealing $23K Rolex from jewelry store on ship"
+   "Cruise guest arrested for allegedly stealing $23K Rolex from jewelry store on ship",
+   "Florida Charges Canadian Passenger in $23K Rolex Theft"
   ],
   "hot": null,
-  "last_seen": "2026-12-28T21:09:04+00:00",
+  "last_seen": "2026-12-29T14:33:55+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbGVtemF6X3JoSlF5NG1lX2Q0MkZvamVZTXNYU2VjcXBMYzR6QWplTzl0cXh3dWxKc19UT1ZJeklkdGhpQ1kydV9VMGNramVVZHhoLWFWeVVXcERLSXBLNk1fWmtsWS00czlFek9wV2FlOFFGVjZ3UTJkTVZJX3JjM2hkTW12NFpEVnhWbHRUTmR1NjlqZEszWER4QdIBoAFBVV95cUxNanRTUTlQekV5c1BtMWtCRTR5YmdwelB5NUFvc3RTY0M5QncyUEdSX0t2SDRIT1dLcmpuR3pVdWJsN21PQUZOcjNReXJRRVhkSi1naWdFSUlHdllLdXRJRG9pbWN0ZlFLd1gybTFPSXFucFFDaVlaNG1XVk5sX0JSWEJJSWFiUC04eE9PcHEwSl9Qa0plQXU2UUhmSWxWX0xJ?oc=5",
-   "published": "2026-12-28T20:35:41+00:00",
-   "title": "Cruise guest arrested for allegedly stealing $23K Rolex from jewelry store on ship"
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4wOFYzWjB0R0syS0owV3FtT3BHTTBEOG42LVFYUW5UdjRraFFvMVlDcnNLRFBXYU4wYWV5MFJ0YlJkMHdGdGlUdXR5Z0JyNDB3LVpyWFQ5bS01eHROeFlERg?oc=5",
+   "published": "2026-12-29T14:17:26+00:00",
+   "title": "Florida Charges Canadian Passenger in $23K Rolex Theft"
   },
   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9OTW1jclVtemRWQ2dpaW5aNzFiN2tYNE1VNE14dS0xYVQxTGNzREVnUnRpekkyTXh5Zm9MS0ZlSksxNl9UZy1qMkUweG1LaHQybTl4dTNGWEFTNF9SaUFZaU1QV3l6UHNiZVJKVnJTTjNENmZxZURTa2JSdDE?oc=5",
   "names": [
@@ -3911,23 +3937,8 @@
   "one_line": "A 73-year-old man has been charged in Florida for allegedly stealing a luxury watch from a cruise ship jewelry store.",
   "recent": [
    {
-    "published": "2026-12-28T09:52:14+00:00",
-    "source": "IOL",
-    "trade": false
-   },
-   {
-    "published": "2026-12-28T17:24:37+00:00",
-    "source": "CruiseMapper cruise news",
-    "trade": true
-   },
-   {
-    "published": "2026-12-28T18:27:27+00:00",
-    "source": "Yahoo News Canada",
-    "trade": false
-   },
-   {
-    "published": "2026-12-28T20:35:41+00:00",
-    "source": "Daily Express US",
+    "published": "2026-12-29T14:17:26+00:00",
+    "source": "cwibc.co.id",
     "trade": false
    }
   ],
@@ -3943,7 +3954,8 @@
    "CruiseMapper cruise news",
    "IOL",
    "Yahoo News Canada",
-   "Daily Express US"
+   "Daily Express US",
+   "cwibc.co.id"
   ],
   "title": "Ontario man, 73, accused of stealing $23K Rolex from cruise ship jewelry store charged in Florida",
   "topic": "Cruise ship theft",
@@ -4515,29 +4527,31 @@
   "first_seen": "2026-12-26T04:52:34+00:00",
   "headlines": [
    "Photos: Orca pay a Christmas Day visit to Dunedin waters",
-   "Four unfamiliar orcas surfaced beside a whale-watching boat off Western Australia as 18 local killer whal"
+   "Four unfamiliar orcas surfaced beside a whale-watching boat off Western Australia as 18 local killer whal",
+   "Algarve sailors and Iberian orcas: new educational guide seeks to bridge knowledge and experience"
   ],
   "hot": null,
-  "last_seen": "2026-12-27T09:59:22+00:00",
+  "last_seen": "2026-12-29T14:33:55+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxPbms5VU1fZ2REeVdFd3BDM2tDaUdBcm1FVVAxeVZaNFMyWmdZRUZ6b21lM0dLSjZKaFJMeS1uUzdEQWdvd3JhVHJlUmYwcEhxeF95cmVwN0c5TE5ZS2ZfUU16SldDNDUxT19mTVkyWDNSZmdwdjFZMHlQSlAxVDhUcDhsTE9xcDlDUU84Y1RLMG9sUm93ZE5QcFVxQWJVamQ5dnp6RVg3bklkRF8wSk5lS01lN2VFTWFOSldKclVLRTU5cExvRERkdnljeF9tdGNxVXZxTVZkNlZPd1lId254bmpjWVp0ckFLczZCLTMwMUhUUUVuUjQtV3pydEd0SlBwX1hJX0x1YWxaWlJScW5LZFRfa19mMU53WjU3ZlE5VXZBNTZPczc2TFVGVDEtQ01Sc1NuQ3dvMFdLNlBvNDZEUzB3QUFVUFJXQnJBdlVtTUN2LUVleG1tTHlsNVFwekJOeTl5ME51RmtGakgyVjVfbnpyUE5aU29fYU96SG11U19JWWtGOHNPSlRqc9IBkANBVV95cUxQdkVteDFmMm5UMGVCWWt0dnY5VDcxS1drYUFReFlaSFlTbmlqSDVudV9TY0IyY3M4cnZiMk94TWpPMlBWQmdtU2lHNGpYTG1UTzFkUndnbEgtYkpoYVRrYmROQWtiN256eFZMalk4enllZ0tSdmJ5cHNzMUdLMm9PUHZ3ZVE5Z2lVckMxRWlkZU5kVUtyTlRPQ3hvUGpPSUNtS0dRbTlSQU9pN3dFQUNZMjhmdF9maWdHRmVJRlI5cXJxaHM4QnJ6bm9OMmhneWRORkc0UDBIcFVibG13SEJMY3ZOSzBHNkpveUx2RlAzS3pUOE1Oczhia252MndFcUIxYm0xZjVYREwzcXV0Q0J4N2Q0UllFUFBaUmNZQWpmcWtPalVJdGdXSld0YzNFVk5udjQ3UFZ4cVlSRVlXZlYwLUpnS0h0VHZNeVNzMzA4cC1IcFE5OVhGNnVFMFFtTENyUFI4RWNuWE45b2c4ZGtMSXRqQzdzUFhwSWpvME0yeE1GLUZxR0RnYV9WZnN5VVNy?oc=5",
-   "published": "2026-12-27T09:30:00+00:00",
-   "title": "Four unfamiliar orcas surfaced beside a whale-watching boat off Western Australia as 18 local killer whal"
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNbHgtbnRHMGFiWHlLVnYtUE5jbkxwTFJCYV9jek5YTW1oVHpTcUVBYkdIdE5JaWdNR2xfdzNIbFBTTjd3TDVlXzVWdkJEeGFWMFV5aGJqVGRBQ01UY0Rval95NGk4TXpreDgtam0tcGtabXVKbFBaSWl3NDBEaThvNnVDV2o3NWx3dmwzYXBMNWVHMnkwcVFrQTFIQjFOYkZYU2Y1ZTdVSmkyTEVPbDBzOUpiZE9YVlZ4Tm1uaU1EdkZOR3dtamZSb0RR?oc=5",
+   "published": "2026-12-29T14:08:28+00:00",
+   "title": "Algarve sailors and Iberian orcas: new educational guide seeks to bridge knowledge and experience"
   },
   "link": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxPbms5VU1fZ2REeVdFd3BDM2tDaUdBcm1FVVAxeVZaNFMyWmdZRUZ6b21lM0dLSjZKaFJMeS1uUzdEQWdvd3JhVHJlUmYwcEhxeF95cmVwN0c5TE5ZS2ZfUU16SldDNDUxT19mTVkyWDNSZmdwdjFZMHlQSlAxVDhUcDhsTE9xcDlDUU84Y1RLMG9sUm93ZE5QcFVxQWJVamQ5dnp6RVg3bklkRF8wSk5lS01lN2VFTWFOSldKclVLRTU5cExvRERkdnljeF9tdGNxVXZxTVZkNlZPd1lId254bmpjWVp0ckFLczZCLTMwMUhUUUVuUjQtV3pydEd0SlBwX1hJX0x1YWxaWlJScW5LZFRfa19mMU53WjU3ZlE5VXZBNTZPczc2TFVGVDEtQ01Sc1NuQ3dvMFdLNlBvNDZEUzB3QUFVUFJXQnJBdlVtTUN2LUVleG1tTHlsNVFwekJOeTl5ME51RmtGakgyVjVfbnpyUE5aU29fYU96SG11U19JWWtGOHNPSlRqc9IBkANBVV95cUxQdkVteDFmMm5UMGVCWWt0dnY5VDcxS1drYUFReFlaSFlTbmlqSDVudV9TY0IyY3M4cnZiMk94TWpPMlBWQmdtU2lHNGpYTG1UTzFkUndnbEgtYkpoYVRrYmROQWtiN256eFZMalk4enllZ0tSdmJ5cHNzMUdLMm9PUHZ3ZVE5Z2lVckMxRWlkZU5kVUtyTlRPQ3hvUGpPSUNtS0dRbTlSQU9pN3dFQUNZMjhmdF9maWdHRmVJRlI5cXJxaHM4QnJ6bm9OMmhneWRORkc0UDBIcFVibG13SEJMY3ZOSzBHNkpveUx2RlAzS3pUOE1Oczhia252MndFcUIxYm0xZjVYREwzcXV0Q0J4N2Q0UllFUFBaUmNZQWpmcWtPalVJdGdXSld0YzNFVk5udjQ3UFZ4cVlSRVlXZlYwLUpnS0h0VHZNeVNzMzA4cC1IcFE5OVhGNnVFMFFtTENyUFI4RWNuWE45b2c4ZGtMSXRqQzdzUFhwSWpvME0yeE1GLUZxR0RnYV9WZnN5VVNy?oc=5",
   "names": [],
   "one_line": "Four orcas were spotted surfacing beside a whale-watching boat off the coast of Western Australia.",
   "recent": [
    {
-    "published": "2026-12-27T09:30:00+00:00",
-    "source": "The Times of India",
+    "published": "2026-12-29T14:08:28+00:00",
+    "source": "Portugal Resident",
     "trade": false
    }
   ],
   "score": 30,
   "sources": [
    "ODT",
-   "The Times of India"
+   "The Times of India",
+   "Portugal Resident"
   ],
   "title": "Four unfamiliar orcas surfaced beside a whale-watching boat off Western Australia as 18 local killer whal",
   "topic": "Orcas visit Dunedin waters",
@@ -5473,15 +5487,15 @@
   "eff": 45,
   "first_seen": "2026-12-24T05:32:48+00:00",
   "headlines": [
-   "Vehicle fire on Wisconsin highway causes temporary exit ramp closure",
-   "Video Shows Agape Gospel Band Members Repairing Damaged Rim Hours Before Fatal Crash",
    "Disastrous conditions lead to multiple strandings, spinouts, crashes on Northern California roads",
    "Big rig hits barrier on southbound 710 in Long Beach, Long Beach CA",
    "Jinja Woman MP Injured, Personal Assistant Killed in Buikwe Road Crash",
-   "Caught On Camera: Car Plunges From Elevated Parking Area Into Narrow Pedestrian Walkway As Man Narrowly Escapes Being Hit; Watch Shocking CCTV Footage"
+   "Caught On Camera: Car Plunges From Elevated Parking Area Into Narrow Pedestrian Walkway As Man Narrowly Escapes Being Hit; Watch Shocking CCTV Footage",
+   "Pedestrian killed after being struck by two vehicles in west Windsor",
+   "Part of Anthony Henday Drive closed as police respond to crash"
   ],
   "hot": null,
-  "last_seen": "2026-12-29T11:47:08+00:00",
+  "last_seen": "2026-12-29T14:33:55+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQRzV1TVlGajY0VG0tdFhnSVA0aXkxT2NILWU1TVpESm1reDhhWEx4Z043NWtRSVk2WmtoY3lHTnlhVk1JRmxZVEhjcnQ5OVlRMGNPME5wazhOVHBpNV9MVlJDdXhjNzRNejRaMV9DbWJnbWt5cXBsNElxSzFSdklpZk9kQWtGMldNb0gtZnNiYjJ2NThaS2RCMXBtemJOV3QtSXF1aHJ6MEdhc0w3S2FrdExHVzloNk1oQTExWGFrWVNreTRHU3V2NzR3c2NjLUJlaXdfdU95RV8zb044SFZxcFRUTVR3R2tpV2NJT2xtOGY5YTRsMmlOWjFneWlud2FqcVNnOEtYMGNpd2xESmtKb0NNR2ZNb2tmM0hfbUpfTnlGdw?oc=5",
    "published": "2026-12-29T08:39:40+00:00",
@@ -5494,18 +5508,8 @@
   "one_line": "A gas tanker truck erupted into flames following a collision on the Mathura-Gwalior highway.",
   "recent": [
    {
-    "published": "2026-12-29T02:09:00+00:00",
-    "source": "WPXI",
-    "trade": false
-   },
-   {
     "published": "2026-12-29T03:46:41+00:00",
     "source": "Pulse Kenya",
-    "trade": false
-   },
-   {
-    "published": "2026-12-29T01:46:39+00:00",
-    "source": "NewsBreak: Local News & Alerts",
     "trade": false
    },
    {
@@ -7656,15 +7660,15 @@
   "eff": 65,
   "first_seen": "2026-12-27T10:38:15+00:00",
   "headlines": [
-   "Family recalls history of popular department store lost in Fort Valley fire",
    "Building a 'major loss' after Cross Plains fire",
    "Two Fresno restaurants damaged after suspected grease fire; sprinklers stop spread",
    "One Person Injured in Deary House Fire",
    "Multiple fire units dispatched to house fire, Marietta GA",
-   "Man airlifted with burns after shed fire near Clinton"
+   "Man airlifted with burns after shed fire near Clinton",
+   "Innisfil home is a total loss, engulfed in flames"
   ],
   "hot": null,
-  "last_seen": "2026-12-29T11:56:51+00:00",
+  "last_seen": "2026-12-29T14:33:55+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPLWREcGpVSnZwaTJaS1NmUTd1aDBuRllMaXFwaXVYUWRFa01Jcjg0Sk9VYUx2Z05ETXBqc0hmNUt5am9NajF3NlVzZ0ltVTFrQjRDYkxVd2hucjZiSE9odHB3cnFMN2tHUzJQcTctUzlMZTNjTkoxYjRyRXU5ZlNESGY5d2lPRmgySTJ0YXNnR1RKNnNYS2dycFIxSTRtWktYSklZWHJvbFUxeEVUNnZCV1hCVmU1VGRyODBZdjhfMjFFMFdl?oc=5",
    "published": "2026-12-29T06:03:12+00:00",
@@ -7674,11 +7678,6 @@
   "names": [],
   "one_line": "A fire broke out on a cruise ship currently under construction at the Fincantieri shipyard in Italy.",
   "recent": [
-   {
-    "published": "2026-12-29T02:16:49+00:00",
-    "source": "1News",
-    "trade": false
-   },
    {
     "published": "2026-12-29T03:53:20+00:00",
     "source": "NewsBreak: Local News & Alerts",
@@ -7775,41 +7774,41 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-29T05:28:04+00:00",
+  "brk_at": "2026-12-29T14:33:55+00:00",
   "brk_score": 45,
   "eff": 45,
   "first_seen": "2026-12-23T02:21:02+00:00",
   "headlines": [
-   "Longtime volunteer essential to the Colchester Food Network",
-   "One person pulled out of storm drain during rescue in San Diego, California neighborhood",
    "Man, 53, found unconscious and not breathing, Vanceboro NC",
    "Girl, age withheld, transported with cardiac monitor, Atlanta GA",
    "Buna churches step up to provide clothing and food after tornado",
-   "Woman dead after car crashes into lake in Brevard County, FHP says"
+   "Woman dead after car crashes into lake in Brevard County, FHP says",
+   "Natalino, the dog like Palla, had a tight band around his neck that prevented him from breathing: saved in extremis",
+   "25-year-old woman with severe stomach pain in Atlanta, Atlanta GA"
   ],
   "hot": null,
-  "last_seen": "2026-12-29T10:19:36+00:00",
+  "last_seen": "2026-12-29T14:33:55+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUGxES0FwVDdfdTJvUHhaMkczS0RGelBIYWlfRU9PNGRUWjZXdngyaDFaOTFqOUVJV0dlTDFiUUJyNjdMeXpOTTU4WXBRWU0yS1E1cUp4M2lGbDdRZEkxam9iekFwOVZsUFlJcjVBbm9uZjdGU1hybmdhUE9xaFlTVnIycVFlMFVHQnAyQ3NXT2cwdHBXbkpSMzhqdTVqcVZWdFcyUURQc0tTbUE1SmZqRmVtZUM4dUlOam1n?oc=5",
-   "published": "2026-12-29T04:57:34+00:00",
-   "title": "Girl, age withheld, transported with cardiac monitor, Atlanta GA"
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMXNPd0pNMDNIaFRNZjRCS1N6VGxrZDBtWjdldHd2RVl4b1hrZGtnOU9qRFlUS3YxUUlTU0F3VGE5bFpvNDR0dFFObHhFQzBHOWx5eEgzdmdZMzZxQnozVURXcHN6dWZtR1B4NE5xUzRCclJpZjkwZ1JTRHlPTVE4UXg4WElNbno3MjA5OTRRVjc5SGJER2dWQmx3OHh0QkZCdkR2UmtiaDdNR3VaNFA0eXZjUUNuRjIzZHFVeGpYSQ?oc=5",
+   "published": "2026-12-29T14:08:14+00:00",
+   "title": "25-year-old woman with severe stomach pain in Atlanta, Atlanta GA"
   },
   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUHA1dmpseUVtTG1hYWdkc1VGSW9SVWdUZDhYNmRiNU5KNmlLanBtQUZwUmR5cGZkWkpLT3ZqODI0R2JyOWhtc09RVDBlRWRIS1hmSlV3SjZoOHVKM1pSdXo5Vll6SEdnZ1VBQ1p1VkhwU0F6UFZyelQwSXBacFJTYi0wd0c4cU5ZRzRicmZnRDd2ajJMeU5GdDhRVkUxb01PV0YxdldBNGlCbmhPdFAteFBB?oc=5",
   "names": [],
   "one_line": "An American tourist died during a scuba diving excursion off the coast of Puerto Morelos.",
   "recent": [
    {
-    "published": "2026-12-29T00:53:14+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   },
-   {
     "published": "2026-12-29T04:57:34+00:00",
     "source": "NewsBreak: Local News & Alerts",
     "trade": false
    },
    {
-    "published": "2026-12-29T01:01:57+00:00",
+    "published": "2026-12-29T11:27:25+00:00",
+    "source": "L'Unione Sarda",
+    "trade": false
+   },
+   {
+    "published": "2026-12-29T14:08:14+00:00",
     "source": "NewsBreak: Local News & Alerts",
     "trade": false
    }
@@ -7824,7 +7823,8 @@
    "CNA",
    "Daily Tribune",
    "Riviera Maya News",
-   "Halifax Herald"
+   "Halifax Herald",
+   "L'Unione Sarda"
   ],
   "title": "American dies during tourist scuba excursion in water off Puerto Morelos",
   "topic": "Local medical emergency",
@@ -9538,19 +9538,19 @@
   "eff": 35,
   "first_seen": "2026-12-25T18:08:07+00:00",
   "headlines": [
-   "Bodies of 13 Workers Killed in Sharjah Bus Crash Sent to Pakistan, India",
    "Repsol kicks off P&A programme offshore Spain",
    "Aussie tradie who “pole-axed” Gabriel Medina admits strangling Japanese Olympian Kanoa Igarashi",
    "What Happens When A Freighter Hits A Lock Wall",
    "The drilling vessel “West Capella” to be repaired in Tenerife",
-   "Possible 14th-century Nasrid palace unearthed near Spain’s Alhambra"
+   "Possible 14th-century Nasrid palace unearthed near Spain’s Alhambra",
+   "Teen Buys Totaled Tesla Model 3 for $15,000, Finds Crash Video"
   ],
   "hot": null,
-  "last_seen": "2026-12-29T13:25:35+00:00",
+  "last_seen": "2026-12-29T14:33:55+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1oQnlHLVI3T1AxNFNPM3ZNX3F1UHAtSVlNZmRBOWxSNS1nb2tUbm5jMEw4NmktNm1PSGFwXy1IX1Y5ZHBRQkt1Y2Z0SDJWcldmOGZZ?oc=5",
-   "published": "2026-12-29T12:41:49+00:00",
-   "title": "Possible 14th-century Nasrid palace unearthed near Spain’s Alhambra"
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNU1YwTXR4akRuNXZmTk1xQzExbzRSVTItTmdiMDZSc1hXZkUyLUhxMlN3MHl3RmYycE96aUNmQmxDUVZkanNsY2kyb2w4OU1KYktMekZwdU05c0VlV29GSHBzQVI0X242LXo2VHVuSVBxSy1YWUZmMm5yZElZQ0ZNTjZHYzhjRXNzNGJvNVRJZw?oc=5",
+   "published": "2026-12-29T14:20:42+00:00",
+   "title": "Teen Buys Totaled Tesla Model 3 for $15,000, Finds Crash Video"
   },
   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNR28ydVVib0hDUWVfTkY1d3FlX1hPTEJqVDRxUHdyN3oxZHBlel9FM0lMYURfTVotMmFQOVE5YkZWUWNDVUtSaGpjN0RpYkhvQmpUYnpGMVltb3R6UFVCbEdOdE9CdFNYa0Utc29kc1FpTnBiLVpGZE5IQ2NDZWtoZW1WWFB6djhjd2ExLQ?oc=5",
   "names": [
@@ -9572,11 +9572,6 @@
     "published": "2026-12-29T06:02:32+00:00",
     "source": "https://www.thetraveler.org/",
     "trade": false
-   },
-   {
-    "published": "2026-12-29T02:33:00+00:00",
-    "source": "The Maritime Executive",
-    "trade": true
    },
    {
     "published": "2026-12-29T08:39:15+00:00",
@@ -9607,11 +9602,15 @@
     "published": "2026-12-29T12:41:49+00:00",
     "source": "سانا",
     "trade": false
+   },
+   {
+    "published": "2026-12-29T14:20:42+00:00",
+    "source": "shattered.io",
+    "trade": false
    }
   ],
   "score": 40,
   "sources": [
-   "Brighter Kashmir",
    "UKNIP",
    "Post and Courier",
    "La Brújula Verde",
@@ -9650,7 +9649,8 @@
    "BeachGrit.com",
    "WorldAtlas",
    "Puente de Mando",
-   "سانا"
+   "سانا",
+   "shattered.io"
   ],
   "title": "What Happens When A Freighter Hits A Lock Wall",
   "topic": "Warhammer game news",
@@ -12726,42 +12726,6 @@
   "topic": "Suez tugboat sinking",
   "us": false
  },
- "sunken-meadow-parkway-crash": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-22T14:28:02+00:00",
-  "brk_score": 15,
-  "eff": -47,
-  "first_seen": "2026-12-22T14:28:02+00:00",
-  "headlines": [
-   "Sunken Meadow State Parkway closed for crash investigation"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-22T14:28:02+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE96OUpCU29iYjB1cEEtSEVtOUl2cnNRTHJKREJpUk1RbkNXQTZBaHhxUmtuc19EMkk5RElfQ3V4Z2tQMFd2cmNKZXlMYnA3bDVwVlpPSHpXcmJwclVHam1jOWJkLW92SFcySU9paU45QXlqUnhaTUpjRGdR?oc=5",
-   "published": "2026-12-22T13:55:07+00:00",
-   "title": "Sunken Meadow State Parkway closed for crash investigation"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE96OUpCU29iYjB1cEEtSEVtOUl2cnNRTHJKREJpUk1RbkNXQTZBaHhxUmtuc19EMkk5RElfQ3V4Z2tQMFd2cmNKZXlMYnA3bDVwVlpPSHpXcmJwclVHam1jOWJkLW92SFcySU9paU45QXlqUnhaTUpjRGdR?oc=5",
-  "names": [],
-  "one_line": "The Sunken Meadow State Parkway is closed for an investigation into a vehicle collision.",
-  "recent": [
-   {
-    "published": "2026-12-22T13:55:07+00:00",
-    "source": "Newsday",
-    "trade": false
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "Newsday"
-  ],
-  "title": "Sunken Meadow State Parkway closed for crash investigation",
-  "topic": "Parkway crash investigation",
-  "us": true
- },
  "superyacht-tragedy-antigua": {
   "alerted": null,
   "big_sent": false,
@@ -13167,19 +13131,19 @@
   "eff": 40,
   "first_seen": "2026-12-22T21:28:04+00:00",
   "headlines": [
-   "Listen: MJay Releases THE SECRET OF THE TITANIC, an Original Sung-Through Musical on the 1912 Sinking",
    "Titanic series featuring young County Roscommon actor airs on RTÉ this week",
    "Biltmore Estate: Titanic: The Human Story",
    "Raise the Titanic",
    "Titanic Exhibition – Edinburgh -a dramatic and immersive voyage on board the iconic Ocean Liner",
-   "Titanic Sinks Tonight"
+   "Titanic Sinks Tonight",
+   "Cameron refused to cut Titanic and Fox had to accept his standoff"
   ],
   "hot": null,
-  "last_seen": "2026-12-29T10:19:36+00:00",
+  "last_seen": "2026-12-29T14:33:55+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBud1EwcXM5a3l4Rk5ZWm9OYzRXS3Y0SVRoT1pOV0FCbFF0bVl4elpEQ0ZvcGlXQzNBRTd3blFZRUJqOHV3VGRmUnpldDkyTXhzcDJQamw4WDNjU3FGejh2Y3AzY0h5ZkJ5RjlaLU5TLS1ISHBrSnZ1S19hWQ?oc=5",
-   "published": "2026-12-29T10:17:08+00:00",
-   "title": "Titanic Sinks Tonight"
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQXJwUkFFcXJzTVFneGEzOF9SUDJZOHVOcEl2WEZ0YWxVbG5xTk90VnhTTnk5QXVEWi0ybzYzVmk5SmRyRkdONDFEbkEyWGxGVFhDdzVuTnhyYVJBR09ZdGdQOEd3dmFjMC0xRnFLRDdPenB3QndDcnlaaXhnZnM4SmY0SDI0VHV3cGNOTGVyQ1NTUlN4TTlFQzJSTkp5OTY0clRlUzA5RklVU01k?oc=5",
+   "published": "2026-12-29T13:24:22+00:00",
+   "title": "Cameron refused to cut Titanic and Fox had to accept his standoff"
   },
   "link": "https://news.google.com/rss/articles/CBMitwNBVV95cUxQSGZmWS1Kdnk3ejN6RHRBVlRhRkhuTEZ2eGxUNjdJeWZKWlVSTkNjYVhobV9fcldoMUlhNldfaDZvczQ1U1N5b19yenhWRXNsRkRaVElfcVNxeWJIakxYZnQyTFFnZmxvenV0Q0lBdU1IUkdVUUV1VU1mMEx1OFNyc29EdGtJZXFmWVp1ZXFUWHY3eFNGNVV2TXIxT0pKQi1WV3lJaHBSR1RsbHQ5U0pGQkxxb3F3bWRIams0TXB1XzZ2WDVmT216NWkzV2NhMjFFLUIxMHhueDVpUHc4MmhwaE5fYjNxXzB3YkxrRGVKb3ZoMTdBV2FmT082VG9qc21ycGVjcWVXSXFfVWloSnBRT3B2MW9yUzhwNGVaRzRqbkwzbUFnRDZXRmhIZmZZckt2am5yTkVxeG5sRXVjeFFfeGY2WkNNWWJjbko2UzBqbUFBeTREeEc3cXhycngydWxZZmN5RnlSaHpOTExMSm1JS08yS3o3VTNyU3lxQVF0UGVYTFRGbmR6Vk9RMTZkX3dVY2R1dVh6V1QtNTZpWG8xVlNhWnNLV2NES3Bpcl9sRHFrUmwxVDEw?oc=5",
   "names": [
@@ -13200,6 +13164,11 @@
    {
     "published": "2026-12-29T10:17:08+00:00",
     "source": "RTE.ie",
+    "trade": false
+   },
+   {
+    "published": "2026-12-29T13:24:22+00:00",
+    "source": "Foro3D",
     "trade": false
    }
   ],
@@ -13231,7 +13200,8 @@
    "WKRN News 2",
    "Maribyrnong & Hobsons Bay | Star Weekly",
    "The Edinburgh Reporter",
-   "RTE.ie"
+   "RTE.ie",
+   "Foro3D"
   ],
   "title": "Remember when James Cameron bought 40 acres of the Mexican coastline, built a 17-million-gallon ocean tank, constructed a nearly full-size 775-foot steel replica of the Titanic, and literally sank it on camera instead of using CGI.Nobody will ever build a mov",
   "topic": "Titanic historical reference",
