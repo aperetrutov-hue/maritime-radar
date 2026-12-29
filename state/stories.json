@@ -516,42 +516,6 @@
   "topic": "Tanker bus collision",
   "us": false
  },
- "atlanta-apartment-fire": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-22T19:50:38+00:00",
-  "brk_score": 10,
-  "eff": -50,
-  "first_seen": "2026-12-22T19:50:38+00:00",
-  "headlines": [
-   "Fire alarm at Paces Ferry Road apartment complex, Atlanta GA"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-22T19:50:38+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdGhONXd0amxGVnpTbzF6Nl94Z2ZVT1lsS3FWWlFVT0xycXdiTXNlMU9ETEFtakxnZ1dKR2ZXVWdxTXBmVDJ1QkJXc3hzVFdGM05EZlRpM2FBZFpWcW9pWTdacnd1Yi1ncmxpSlh0LXQ1SF8yeXlidU5ueU44NmdSSjgzdEVyaFR5OC1MQjBlSXdzVEpkZ0pWY0xBeU16VlV6V0lXWGM1MWszUWJwUjNHS2Y2dVA4emd2LTd6SzRIQQ?oc=5",
-   "published": "2026-12-22T15:45:47+00:00",
-   "title": "Fire alarm at Paces Ferry Road apartment complex, Atlanta GA"
-  },
-  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdGhONXd0amxGVnpTbzF6Nl94Z2ZVT1lsS3FWWlFVT0xycXdiTXNlMU9ETEFtakxnZ1dKR2ZXVWdxTXBmVDJ1QkJXc3hzVFdGM05EZlRpM2FBZFpWcW9pWTdacnd1Yi1ncmxpSlh0LXQ1SF8yeXlidU5ueU44NmdSSjgzdEVyaFR5OC1MQjBlSXdzVEpkZ0pWY0xBeU16VlV6V0lXWGM1MWszUWJwUjNHS2Y2dVA4emd2LTd6SzRIQQ?oc=5",
-  "names": [],
-  "one_line": "A fire alarm was triggered at an apartment complex on Paces Ferry Road in Atlanta.",
-  "recent": [
-   {
-    "published": "2026-12-22T15:45:47+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Fire alarm at Paces Ferry Road apartment complex, Atlanta GA",
-  "topic": "Apartment fire alarm",
-  "us": true
- },
  "attack-on-titan-game": {
   "alerted": null,
   "big_sent": false,
@@ -7494,69 +7458,6 @@
   "topic": "Local medical emergency",
   "us": true
  },
- "local-police-arrest": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-22T19:01:40+00:00",
-  "brk_score": 10,
-  "eff": -50,
-  "first_seen": "2026-12-22T17:23:53+00:00",
-  "headlines": [
-   "Wanted Hazleton man turns himself in",
-   "14-year-old steals Mercedes for a joyride through New Haven, C.T., police say",
-   "RCMP arrests woman for impaired driving following collision",
-   "Man steals package worth $20k on Long Island, police say",
-   "'Hands on' masseuse led police to his door because of what he did after birthday walk"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-22T19:50:38+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZmJoM1ZDOThCYWxYak1KamRhd1A5d3Z1R1RhWWgxNzFlMVZJVWppVkhfVEJieWh4b19DQ0d5VVp5T2VPLURtV3JnZjJ2WEhhYkNKV2NIRElUcmV2WFZSeHdZWkNHRDZmdmxqM2NueWk0N0laRXluMW5QOE55QXRWaHUzVS11X0xSQXprSlBPV0tOdlM2VVNWMUdR?oc=5",
-   "published": "2026-12-22T18:43:00+00:00",
-   "title": "RCMP arrests woman for impaired driving following collision"
-  },
-  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbkJuTUlZQ3ZJcEoxZVlwUlFFTXZPQ3pQTDJzNjFTVGgxNlNVSGZIUkZXY0lXRUE3cVNQUVFjME01dFVvckd0QUVQTVcwLXpPNUR1cURWaXVBQjFwc1Z1YTZOM0kyRkdVSXBBNEZhelVrQXZwU0NuWE10RFVMZ1Rib255cVVvZkU?oc=5",
-  "names": [],
-  "one_line": "A wanted man from Hazleton has turned himself in to authorities.",
-  "recent": [
-   {
-    "published": "2026-12-22T14:30:19+00:00",
-    "source": "The Standard-Speaker",
-    "trade": false
-   },
-   {
-    "published": "2026-12-22T18:23:00+00:00",
-    "source": "CBS News",
-    "trade": false
-   },
-   {
-    "published": "2026-12-22T18:43:00+00:00",
-    "source": "Waterfront Media HFX",
-    "trade": false
-   },
-   {
-    "published": "2026-12-22T18:25:00+00:00",
-    "source": "CBS News",
-    "trade": false
-   },
-   {
-    "published": "2026-12-22T16:00:00+00:00",
-    "source": "Liverpool Echo",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "The Standard-Speaker",
-   "CBS News",
-   "Waterfront Media HFX",
-   "Liverpool Echo"
-  ],
-  "title": "Wanted Hazleton man turns himself in",
-  "topic": "Wanted man surrenders",
-  "us": true
- },
  "local-traffic-stop": {
   "alerted": null,
   "big_sent": false,
@@ -9176,19 +9077,19 @@
   "eff": 35,
   "first_seen": "2026-12-25T18:08:07+00:00",
   "headlines": [
-   "The drilling vessel “West Capella” to be repaired in Tenerife",
    "Possible 14th-century Nasrid palace unearthed near Spain’s Alhambra",
    "Teen Buys Totaled Tesla Model 3 for $15,000, Finds Crash Video",
    "Victoria police close part of Pandora Avenue after overnight ‘incident’",
    "Toronto police identify victim of city’s latest homicide",
-   "Calgary fire department urges residents to leave fireworks to professionals on New Year's Eve"
+   "Calgary fire department urges residents to leave fireworks to professionals on New Year's Eve",
+   "Road Crashes Claim 53 Nigerian Lives in Just 5 Days"
   ],
   "hot": null,
-  "last_seen": "2026-12-29T19:46:42+00:00",
+  "last_seen": "2026-12-29T19:56:30+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNaGppaUhybEcwS0VmV0Y0cThoWlNpX2pXUklKSVluTmQyLWJjRll2bFZTaUUxckFVbVdnUFVnaFprbmZtRGlFZ2thN2ZIeUtRRzFWY2JGUm13OWY3RWp2dnpjVGwtNGZoeS1YVU1CMXpiUTMyLVRRcm5FbTlFLU9JbnoybFZUX1UyTHpZTjRWX0ZUWHBneWp3cTYteFBGNFVTck9aNEZvSkZqRkptY1RyMkJLa2p3THVSSzgtUkd1cVE5eElLc00xbjFUSlA?oc=5",
-   "published": "2026-12-29T19:31:10+00:00",
-   "title": "Calgary fire department urges residents to leave fireworks to professionals on New Year's Eve"
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1WLXNCb1BPTXRlY1B1WjA1ZWRLSm5NRGQteFpsbHRwSlFXdTY2MWZ2UnNDYzJsN01HSDdFaU9ENUFDRXg2eC1wd2h1dFRJckJIMTVPWThIV3VyWVA0Qkx1MDQ0VWdhN0EtLVkxel9mc2RYRDFaRWpTU05FUk5TM0U?oc=5",
+   "published": "2026-12-29T19:50:42+00:00",
+   "title": "Road Crashes Claim 53 Nigerian Lives in Just 5 Days"
   },
   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNR28ydVVib0hDUWVfTkY1d3FlX1hPTEJqVDRxUHdyN3oxZHBlel9FM0lMYURfTVotMmFQOVE5YkZWUWNDVUtSaGpjN0RpYkhvQmpUYnpGMVltb3R6UFVCbEdOdE9CdFNYa0Utc29kc1FpTnBiLVpGZE5IQ2NDZWtoZW1WWFB6djhjd2ExLQ?oc=5",
   "names": [
@@ -9240,11 +9141,15 @@
     "published": "2026-12-29T19:31:10+00:00",
     "source": "CTV News",
     "trade": false
+   },
+   {
+    "published": "2026-12-29T19:50:42+00:00",
+    "source": "FIJ NG",
+    "trade": false
    }
   ],
   "score": 40,
   "sources": [
-   "Post and Courier",
    "La Brújula Verde",
    "Big News Network.com",
    "K-VIBE",
@@ -9283,7 +9188,8 @@
    "Puente de Mando",
    "سانا",
    "shattered.io",
-   "CTV News"
+   "CTV News",
+   "FIJ NG"
   ],
   "title": "What Happens When A Freighter Hits A Lock Wall",
   "topic": "Warhammer game news",
@@ -10135,40 +10041,6 @@
   "topic": "Port Tartus dredging",
   "us": false
  },
- "prince-andrew-threat-case": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -50,
-  "first_seen": "2026-12-22T19:50:38+00:00",
-  "headlines": [
-   "A man is found guilty of threatening former Prince Andrew near his home"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-22T19:50:38+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcVVmSW93dC0zT0Jfancyd3BrVWFvMzBmcUNqeEM3bjQ1ZGRGQW1iMmtvNFFXelFWcWNFVG41VUZGMXJnanVneUMxTXJ0cGtFLW9xS0tDVjFtckJCN0V4dVkyQS15ZHR6dzByajJQWU9mWGNfT29teUZrdjlWRExrS0pTNDVaMDJ4VjhFMWdGRnY?oc=5",
-   "published": "2026-12-22T17:46:53+00:00",
-   "title": "A man is found guilty of threatening former Prince Andrew near his home"
-  },
-  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcVVmSW93dC0zT0Jfancyd3BrVWFvMzBmcUNqeEM3bjQ1ZGRGQW1iMmtvNFFXelFWcWNFVG41VUZGMXJnanVneUMxTXJ0cGtFLW9xS0tDVjFtckJCN0V4dVkyQS15ZHR6dzByajJQWU9mWGNfT29teUZrdjlWRExrS0pTNDVaMDJ4VjhFMWdGRnY?oc=5",
-  "names": [],
-  "one_line": "A man was found guilty of making threats against Prince Andrew.",
-  "recent": [
-   {
-    "published": "2026-12-22T17:46:53+00:00",
-    "source": "The Mercury",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "The Mercury"
-  ],
-  "title": "A man is found guilty of threatening former Prince Andrew near his home",
-  "topic": "Threat against royal",
-  "us": false
- },
  "pune-tanker-collision": {
   "alerted": null,
   "big_sent": false,
@@ -10900,20 +10772,20 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-29T18:48:14+00:00",
+  "brk_at": "2026-12-29T19:56:30+00:00",
   "brk_score": 85,
   "eff": 84,
   "first_seen": "2026-12-22T12:00:31+00:00",
   "headlines": [
-   "Historic but leaky schooner shelters from storm in Rockland",
    "Historic but leaky schooner survives storm in Rockland",
    "Controversy follows leaky Maine schooner’s do-or-die journey as another storm approaches",
    "Coast Guard rescues 3 people, 2 dogs from grounded schooner in Rockland Harbor",
    "3 people, 2 dogs rescued off Rockland after historic sailboat runs aground in storm",
-   "Three rescued from Essex-built schooner grounded in Maine"
+   "Three rescued from Essex-built schooner grounded in Maine",
+   "SUNK"
   ],
   "hot": "schooner-maine-rescue",
-  "last_seen": "2026-12-29T18:48:14+00:00",
+  "last_seen": "2026-12-29T19:56:30+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPT2ZzSFlVVTlpNTVyMzlGWS1jcmZ0a0YwLW9GSXdiR2tid1hTSE1YaUVaMlNLa2I0SVlrc1BBd0tOa0ZkMzdKY0RwT0Nma1o3QXllMUtBUnZGTExCNGZUSlpIN19DQlotQVllOGdGUDFZekFhazZXUUNsQTVtN3lMamFmU3JJa3hZMGRKNGlHWEtKdjZvQ3NFR3NEUWxNaTdWMDRqcGIxQWE5dzBlcDc1Q01WQUlkN21TRzMyZmNrQ0Y2d2d3c1g2NjdLaVJWU3V0TTR1R2VpekViSWRMOTB5VlBGQjQ3WHNXd0FV?oc=5",
    "published": "2026-12-29T17:40:00+00:00",
@@ -10937,6 +10809,11 @@
     "published": "2026-12-29T17:40:00+00:00",
     "source": "Gloucester Daily Times",
     "trade": false
+   },
+   {
+    "published": "2026-12-29T11:20:00+00:00",
+    "source": "Midcoast Villager",
+    "trade": false
    }
   ],
   "score": 85,
@@ -10947,7 +10824,8 @@
    "Bangor Daily News",
    "WABI",
    "The Portland Press Herald",
-   "Gloucester Daily Times"
+   "Gloucester Daily Times",
+   "Midcoast Villager"
   ],
   "title": "A 26-year-old from Maine paid $1 for a 137-foot schooner left taking on water in a Canadian harbor. Her captain and four of her crew got off before the overnight crossing, so three people brought her home, and the pumps quit off the coast of Maine",
   "topic": "Schooner rescue off Maine",
@@ -11427,28 +11305,30 @@
   "eff": 41,
   "first_seen": "2026-12-27T21:12:38+00:00",
   "headlines": [
-   "Oil from shipwreck coats seabirds | Los Angeles Times"
+   "Oil from shipwreck coats seabirds | Los Angeles Times",
+   "A Ship That Sank in 1953 Is Oiling California Birds. 555 Have Been Taken In"
   ],
   "hot": null,
-  "last_seen": "2026-12-27T21:12:38+00:00",
+  "last_seen": "2026-12-29T19:56:30+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSW4tSTA5YTJKZ1hrQjlyWDB6NnRWMmlJeVNGYUVHZlVmUlNCTXZ4V1AxNjNEa1paMDVCVDdNM2lDZ3dmQjZuVUxvaS1oYnNGbnFkME13Wmd5cEV4Q21tOHNXenZJZmF3d0tHdWZUUmQxN2w0T21Dd3FvalF5U0txaWJNei1VVXVzTDdQSDB4VTZ2T0JwZUhMdw?oc=5",
-   "published": "2026-12-27T12:31:51+00:00",
-   "title": "Oil from shipwreck coats seabirds | Los Angeles Times"
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQXzVMcWU2NktYMU45ckFqclhRRE5TTUd5SGs3dVlaQTVEd0ZzRF85V04zWjJ2cjBzQ2lUaWRtaEJKclAwRGlpRVh1V19TdXVzMTE5N0k1WjQ5YXljOEhSUU50bWJuYWNSVF9faVFnYlA4bk5Fd01ocmpSSjFVMGVPTHRuMm1KMjhUcXQ1QnlobE1SNkg1OUdXOUZuMUxjUi1GT2M3d0hWT1NkNUdxRURGZERUMXM?oc=5",
+   "published": "2026-12-29T19:44:09+00:00",
+   "title": "A Ship That Sank in 1953 Is Oiling California Birds. 555 Have Been Taken In"
   },
   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSW4tSTA5YTJKZ1hrQjlyWDB6NnRWMmlJeVNGYUVHZlVmUlNCTXZ4V1AxNjNEa1paMDVCVDdNM2lDZ3dmQjZuVUxvaS1oYnNGbnFkME13Wmd5cEV4Q21tOHNXenZJZmF3d0tHdWZUUmQxN2w0T21Dd3FvalF5U0txaWJNei1VVXVzTDdQSDB4VTZ2T0JwZUhMdw?oc=5",
   "names": [],
   "one_line": "Oil leaking from a shipwreck is impacting local seabird populations.",
   "recent": [
    {
-    "published": "2026-12-27T12:31:51+00:00",
-    "source": "Magzter",
+    "published": "2026-12-29T19:44:09+00:00",
+    "source": "Around Prague",
     "trade": false
    }
   ],
   "score": 50,
   "sources": [
-   "Magzter"
+   "Magzter",
+   "Around Prague"
   ],
   "title": "Oil from shipwreck coats seabirds | Los Angeles Times",
   "topic": "Shipwreck oil spill",
@@ -11458,21 +11338,22 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-29T16:50:46+00:00",
+  "brk_at": "2026-12-29T19:56:30+00:00",
   "brk_score": 70,
   "checked_old": "2026-08-27T07:00:00+00:00",
   "first_seen": "2026-12-29T11:47:08+00:00",
   "headlines": [
    "Fire breaks out aboard cruise ship under construction at Fincantieri",
    "Fire Breaks Out On 86,000-Ton Cruise Ship Oceania Sonata At Italian Shipyard",
-   "Fire breaks out aboard Oceania Sonata at Fincantieri shipyard in Italy"
+   "Fire breaks out aboard Oceania Sonata at Fincantieri shipyard in Italy",
+   "Fire breaks out aboard Oceania Sonata at Fincantieri's Marghera/Venice shipyard"
   ],
   "hot": null,
-  "last_seen": "2026-12-29T16:50:46+00:00",
+  "last_seen": "2026-12-29T19:56:30+00:00",
   "latest": {
    "link": "https://www.cruisemapper.com/news/17113-fire-breaks-out-aboard-oceania-sonata",
-   "published": "2026-12-29T16:50:46+00:00",
-   "title": "Fire breaks out aboard Oceania Sonata at Fincantieri shipyard in Italy"
+   "published": "2026-12-29T19:56:30+00:00",
+   "title": "Fire breaks out aboard Oceania Sonata at Fincantieri's Marghera/Venice shipyard"
   },
   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE53OS1ORnFiMWNJdzIzTmplM3JpS0N6Qjd3S0FMejRMUzdoajA5ZGNJaGk5eEJvM1FFWDhWWnl6X2ZUNkRzNWVLdzB1Wjg4WWRGVXhqbWxZQVlYRmNySXNTNHdlV0tWa1JpUXBtbEVmRkZ2bHF0aXBv?oc=5",
   "names": [
@@ -11492,6 +11373,11 @@
    },
    {
     "published": "2026-12-29T16:50:46+00:00",
+    "source": "CruiseMapper cruise news",
+    "trade": true
+   },
+   {
+    "published": "2026-12-29T19:56:30+00:00",
     "source": "CruiseMapper cruise news",
     "trade": true
    }
@@ -12617,40 +12503,6 @@
   ],
   "title": "Navy rescues 24 people, detains two suspected human traffickers",
   "topic": "Trafficking boat rescue",
-  "us": true
- },
- "tesla-autopilot-crash": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -45,
-  "first_seen": "2026-12-22T19:50:38+00:00",
-  "headlines": [
-   "Another Fatal Tesla Crash Points to Autopilot Danger Around Semi Trucks"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-22T19:50:38+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE16NzdrMER6OUxOSE03b3YyaEl5UGdxbUtkeDNpVndmM3cydUFUamd5TjhrMDRydUpZSXN4eHdxTXdvcmwtRnU0NzZHaTloZy1NUEpHcXBROHpBbFIxcnhzZGVxOVRMazQ1RW9qYzRuS1g?oc=5",
-   "published": "2026-12-22T19:00:00+00:00",
-   "title": "Another Fatal Tesla Crash Points to Autopilot Danger Around Semi Trucks"
-  },
-  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE16NzdrMER6OUxOSE03b3YyaEl5UGdxbUtkeDNpVndmM3cydUFUamd5TjhrMDRydUpZSXN4eHdxTXdvcmwtRnU0NzZHaTloZy1NUEpHcXBROHpBbFIxcnhzZGVxOVRMazQ1RW9qYzRuS1g?oc=5",
-  "names": [],
-  "one_line": "A fatal Tesla crash involving a semi-truck has raised concerns about autopilot safety.",
-  "recent": [
-   {
-    "published": "2026-12-22T19:00:00+00:00",
-    "source": "Bloomberg.com",
-    "trade": false
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "Bloomberg.com"
-  ],
-  "title": "Another Fatal Tesla Crash Points to Autopilot Danger Around Semi Trucks",
-  "topic": "Tesla autopilot crash",
   "us": true
  },
  "titanic-distillers-belfast": {

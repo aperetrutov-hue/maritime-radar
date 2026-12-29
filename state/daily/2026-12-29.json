@@ -1,5 +1,5 @@
 {
- "ai_calls": 245,
+ "ai_calls": 246,
  "alerts": [],
  "blocked": [
   {
@@ -591,6 +591,11 @@
    "conf": 100,
    "reason": "Ferry service suspension is a direct result of military attacks by the Russian Federation.",
    "title": "Ukraine and Romania have suspended ferry service due to attacks by the Russian Federation"
+  },
+  {
+   "conf": 100,
+   "reason": "Military procurement",
+   "title": "Bangladesh Orders Six T129 ATAK Helicopters from Türkiye"
   }
  ],
  "items": [
@@ -2819,6 +2824,34 @@
    "story": "us-navy-operations",
    "title": "US shipbuilders tapped for $3.5 billion Navy procurement program",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "shipwreck-oil-pollution",
+   "title": "A Ship That Sank in 1953 Is Oiling California Birds. 555 Have Been Taken In",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "none",
+   "title": "Road Crashes Claim 53 Nigerian Lives in Just 5 Days",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "schooner-maine-rescue",
+   "title": "SUNK",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 70,
+   "story": "shipyard-fire",
+   "title": "Fire breaks out aboard Oceania Sonata at Fincantieri's Marghera/Venice shipyard",
+   "us": false
   }
  ],
  "learned": [
