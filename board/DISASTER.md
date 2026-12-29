@@ -1,4 +1,4 @@
-# News board — Tue 29 Dec 08:31 Vilnius
+# News board — Tue 29 Dec 08:55 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -20,10 +20,10 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 10 outlets · first report 21 h ago · [news](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPOVFjaDhrTUVLS2VPekYwTkNDR01zbVdnRTNraEVoZnVuTXFuc2lqMkgtXzhPRVZSc2V5SWlMYjZaV2hsbE1LcG11dk1EWU1nbzBQajVPSTdXeVNfZHpfU2dYZGRHeC16d0xLWkZFZGZtajdhSU55cGNtRWRocXNLRHljTXgyOEpubUpOb1pEb3Nab3IxTFRqUGZTWE5yVUc1cVA4bVJqSjdsZ1BTQzNvYU5MaVJTdHV5OVlMMEwtUW10U19DaHRyYTZJU3gwdERPbURYNWdHeXI?oc=5)
 - **45** 📹 **Meghalaya mine blast arrests** — Three people have been arrested following a Christmas Eve explosion at an illegal coal mine in Meghalaya, India, which killed 18 people.
   - Angle: 3 Arrested After Deadly Illegal Coal Mine Blast in India · Show: arrest footage · Next: trial proceedings
-  - 15 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMinwFBVV95cUxOSmhwWmZ5eUZpaTEzWERsM1RUV3dYNGpYZ0c2MG1FTUZGVkhfc1NpZ2VLUVBvOFh6WlpjVzd5U2lLSGhQWkFsdjQ4WldpbjYzMDA4V081cXdkWTlIVWVhM3pHTlhuOUhMSzNDUGV2cFd3U1UwUHVhN2dsOU4zVnZ0cmRsUy14aGN5dC1EQ0dtUTRiTTFITlNod0xkRk1BZHPSAaQBQVVfeXFMTml2LUVmUXRhNld4Wjc3QW9wT0tUS0ZhbjhaenZBMjRZTnBFVm1sUjFkOG8wb2hXWHJwSjdudmRtOHF4dVNNVXhfR2JPZWRkdDNZNlBZd2dKb2JITUhxM2UtN2JVNmR4VnRIYlFtS0o2dHJieEdkNHpXWGNheE9qMlNrYjlza0swbXYzam9fUkRYTFhmNzhaWVR0dTA4N2FhMVlkTHg?oc=5)
+  - 15 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMinwFBVV95cUxOSmhwWmZ5eUZpaTEzWERsM1RUV3dYNGpYZ0c2MG1FTUZGVkhfc1NpZ2VLUVBvOFh6WlpjVzd5U2lLSGhQWkFsdjQ4WldpbjYzMDA4V081cXdkWTlIVWVhM3pHTlhuOUhMSzNDUGV2cFd3U1UwUHVhN2dsOU4zVnZ0cmRsUy14aGN5dC1EQ0dtUTRiTTFITlNod0xkRk1BZHPSAaQBQVVfeXFMTml2LUVmUXRhNld4Wjc3QW9wT0tUS0ZhbjhaenZBMjRZTnBFVm1sUjFkOG8wb2hXWHJwSjdudmRtOHF4dVNNVXhfR2JPZWRkdDNZNlBZd2dKb2JITUhxM2UtN2JVNmR4VnRIYlFtS0o2dHJieEdkNHpXWGNheE9qMlNrYjlza0swbXYzam9fUkRYTFhmNzhaWVR0dTA4N2FhMVlkTHg?oc=5)
 - **45** 📹 **Serbia defense plant explosion** — A deadly explosion at a defense plant in Serbia has raised concerns about the country's geopolitical ties.
   - Angle: Deadly Explosion at Serbian Defense Plant · Show: explosion site footage
-  - 3 outlets · first report 9 h ago · [news](https://globalincidenttracker.com/incident/serbias-deadly-defense-plant-explosion-may-affect-belgrades-russia-ties-more-than-sundays-712393)
+  - 3 outlets · first report 10 h ago · [news](https://globalincidenttracker.com/incident/serbias-deadly-defense-plant-explosion-may-affect-belgrades-russia-ties-more-than-sundays-712393)
 - **44** 🇺🇸 📹 **Estes Park wildfire** — Mandatory evacuations have been lifted after a wildfire near Estes Park, Colorado, was contained.
   - Angle: Wildfire near Estes Park contained, evacuations lifted · Show: fire aftermath
   - 3 outlets · first report 39 h ago · [news](https://news.google.com/rss/articles/CBMinwFBVV95cUxQNWFLcFltd0FCOVRvODZ2V05EVGxoZ3k2SG1FQmJqQ0ZkOVhtYV95OGVSeEFGbGM2ZG4xQVNvQTYteEoyLXFHYWMzWWhRU01vZng4MU5BWjBEeDQzZFpBNkhWZFJRUDUtM1JtQjMwTFozWDJ5U3NyOGVrN1VGU29DZDJNX3Fyb3FxMU5Mek5zVHBxTGtzdnB0MXkzaDFFODg?oc=5)

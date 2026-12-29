@@ -1,5 +1,5 @@
 {
- "ai_calls": 82,
+ "ai_calls": 81,
  "alerts": [],
  "blocked": [
   {
@@ -188,9 +188,14 @@
    "title": "Los Angeles-area Cuban Americans react to U.S. military strikes in Cuba"
   },
   {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "One dead after bulker hit while running the Hormuz gauntlet on first voyage under new owner"
+  },
+  {
    "conf": 90,
-   "reason": "Attack on a vessel in a conflict-prone region.",
-   "title": "Indian Crew Member Dies After Strike on Vessel Diverted to Khor Fakkan"
+   "reason": "Maritime drug smuggling seizure",
+   "title": "China Coast Guard Rescues Malaysian Yacht and Finds Cocaine Cargo on Board"
   }
  ],
  "items": [
@@ -511,23 +516,44 @@
   },
   {
    "breaking": false,
-   "score": 45,
-   "story": "mexican-navy-smuggling-seizure",
-   "title": "China Coast Guard Rescues Malaysian Yacht and Finds Cocaine Cargo on Board",
+   "score": 35,
+   "story": "seoul-ship-collision-spill",
+   "title": "Oil cleanup operations",
    "us": false
   },
   {
    "breaking": false,
-   "score": 25,
-   "story": "titanic-historical-reference",
-   "title": "Titanic Exhibition – Edinburgh -a dramatic and immersive voyage on board the iconic Ocean Liner",
+   "score": 10,
+   "story": "highway-accident",
+   "title": "Video Shows Agape Gospel Band Members Repairing Damaged Rim Hours Before Fatal Crash",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "local-medical-emergency",
+   "title": "Buna churches step up to provide clothing and food after tornado",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "ntsb-tanker-steering-failure-cruise-ship",
+   "title": "DCA76H050.aspx",
    "us": true
   },
   {
    "breaking": false,
    "score": 55,
-   "story": "seoul-ship-collision-spill",
+   "story": "jindo-tanker-collision",
    "title": "Bunker C Fuel from Jindo Tanker Collision Reaches Jeju, Polluting Gujwa-eup Coast",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "none",
+   "title": "Snowy Mount Halla",
    "us": false
   },
   {
@@ -538,10 +564,59 @@
    "us": false
   },
   {
+   "breaking": false,
+   "score": 35,
+   "story": "smyril-line-freight-ship-fire",
+   "title": "CLdN’s MAXINE returns to Smyril Line after AKRANES fire",
+   "us": false
+  },
+  {
    "breaking": true,
+   "score": 15,
+   "story": "local-fire-accident",
+   "title": "Building a 'major loss' after Cross Plains fire",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "none",
+   "title": "Best Walks and Lookouts Around Sydney Harbour",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "none",
+   "title": "Christmas cheer behind bars",
+   "us": true
+  },
+  {
+   "breaking": false,
    "score": 20,
-   "story": "coast-guard-rescue-operation",
-   "title": "Italian firefighters rescue climbers stranded on mountains",
+   "story": "titanic-historical-reference",
+   "title": "Titanic Exhibition – Edinburgh -a dramatic and immersive voyage on board the iconic Ocean Liner",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "schooner-maine-rescue",
+   "title": "Controversy follows leaky Maine schooner’s do-or-die journey as another storm approaches",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "none",
+   "title": "Eker Group Scales Up 3D Printing for Components up to 12 Meters Long",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "ship-launches-2026",
+   "title": "Wilson Sons Launches High-Powered Tug to Handle New Panamax Ships",
    "us": false
   }
  ],

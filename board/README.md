@@ -1,10 +1,9 @@
-# News board — Tue 29 Dec 08:31 Vilnius
+# News board — Tue 29 Dec 08:55 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 
 ## 🔁 FOLLOW-UPS (last 3 days) — 876 events watched for 12 months
-- **6** 🌪 **East Coast nor'easter** — other: The nor'easter has caused widespread power outages affecting over 500,000 people across the East Coast. · [news](https://news.google.com/rss/articles/CBMihAFBVV95cUxOOVJ2b0NpS2ZKaFNQLWh6MHUwRUJlY2pzNEJUbVdlNFpYTWd1cTJZZ2JjRVBEWmVpd2VvbzNRMmd4UEtHbVlxeUs2bGFvVHBDV0RERzIzUWRoWVE3T1NQZmVycU1oQUNHUl84ZzZSaWtRUnUwT3lVSHVJQVd2eVV5TWJmbUw?oc=5)
 - **7** 🌋 **Serbian explosives factory blast deaths** — other: Russian intelligence has been officially linked to the explosives factory blast in Serbia. · [news](https://news.google.com/rss/articles/CBMiWEFVX3lxTE04em1lbUlvalhwemE5UlVSOUNPb0c5T3BVS29jbl9JRTBTQ2dFWmdMSlVWSVZhVEtLYUpUSUx0Ri0xVzRtOHlwRzFocTNEZmtKdVFybXppUE8?oc=5)
 - **4** 🌪 **December 2026 nor'easter** — other: The nor'easter has caused widespread power outages affecting nearly 200,000 customers across Massachusetts and New Hampshire. · [news](https://news.google.com/rss/articles/CBMihAFBVV95cUxOOVJ2b0NpS2ZKaFNQLWh6MHUwRUJlY2pzNEJUbVdlNFpYTWd1cTJZZ2JjRVBEWmVpd2VvbzNRMmd4UEtHbVlxeUs2bGFvVHBDV0RERzIzUWRoWVE3T1NQZmVycU1oQUNHUl84ZzZSaWtRUnUwT3lVSHVJQVd2eVV5TWJmbUw?oc=5)
 - **4** ✈️ **FAA nationwide ground stop router** — cause: L3Harris has officially identified a router incompatibility as the root cause of the November 13 nationwide FAA ground stop. · [news](https://news.google.com/rss/articles/CBMic0FVX3lxTE5KSGRsU3lIRWF1WkJQT1hoU2FSWGFBc3oyanBHY2c1ZXE2am9kczBWc3NLQmtkSEtuTk9ZbHlGNjc0YmMtVzlpRGI2TXFSbEVWUms5RmMtaVlKZkpYa0VzeVQxRG1JaXhsaXBZamJHck44dnc?oc=5)
@@ -18,7 +17,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **6** 🧗 **SoCal lake ice rescue** — video: Cellphone footage has been released showing the moment multiple tourists fell through the ice at Big Bear Lake. · [news](https://news.google.com/rss/articles/CBMipwFBVV95cUxQcUZhcDNrMWc0T3lDOUxWTTBrYVZic3RhR0J6YjZLOXVrWVY5QkxUcVRpTzFDOEhvY1B3Y2JoU2JFNUlnZXR4dml5OEVvdHY4R1E1Qk1BWkk0cXBwTDEtT3FmMXgzazNVdkZnWDBRaC1YUGJFRVhXRmg4aUlFeWR5NjBZbFJVTHlYejNLYThrYUZqX2hUM3EzdGY3QWdULWljMXVNc2tKUdIBrAFBVV95cUxPaHN1a3c4T2s1OEJ4TlJHZU5QVmwwVzVNNmVtRkwtUzVLOVBhUnlOYVhkN25RREZTWFgxTXBzMHVYNTRjOHRHakZTQWlIMl8ySWM2a0ZHb3dZYlpIb2JhcnJNQ0FYU01sRklzNzRTNzNabF85YVVmcm1fa1AwMFNSUE5Takp1d3RZWXFOd3lTYnExd3ZQVEhONHlTMXl6SFRYLWRDcXlxSHB3b0xq?oc=5)
 - **6** 🌋 **SoCal lake ice collapse** — toll: New reports confirm that three ice fishers were hospitalized following a separate incident at a Southern California lake on Sunday, bringing the total number of victims to seven across multiple incidents. · [news](https://news.google.com/rss/articles/CBMigAFBVV95cUxOYWxsakhCLXp5QVZtNUxzM05WVTBwVUE2dWl4YTRaYnZDNTNMblZvZjFxTXIzR09ON25GWDdsT2M2LWdpdXFucGVEclNpQUFkWlU3eGczcUpqdXNmVjMzZUI3bmZsM1QxQlBxdnNxQWo3WG5JT0Jtenk3aWYtQnYyQ9IBhgFBVV95cUxNeG5fUE1YNjBMcUdlb1JvaEdaV2xwQmR1bUwzV1dUOEpqSVFfQTFteHBGWUlLX3paR1NYWVg0MjRDalhoUUhPeXAzOFlRbll6YkdYbDFzYkFhUzJrU0kwQ0wwbTZNX2kwRzE5SEYzVTdUdXVJcGJmRUFrRDRlSGltT3c3cmd3dw?oc=5)
 - **6** 🌋 **Kashmir avalanche tragedy** — toll: The death toll from the Machil sector avalanche has risen to four soldiers, with ongoing rescue operations hampered by fresh snowfall. · [news](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcm45a3N3cTNVNU9PQ1lReDhod1hBenE3M09Mdi1hUmxzOGtyYVFtZHdnTWxEVndMYTF0Um03UW9FelJET042OUs3SlZsd2Rrb05zM19TaXpjOXczcXI0VGZTUWZfeTVqX1llR1dVR3RydmE3a2U3b3JDTk1yVi1haV9jUGY4QnAydzNZRXQ2cDZ1R0RiSGZjYXRrSFlPTFY5ZnNKVlB1ZElaSkE4Wm5kUktLOE5EMXp2?oc=5)
-- **7** 🏗 **Leverkusen building collapse** — toll: Rescue operations are ongoing in Leverkusen with one confirmed death and 11 people still reported missing following the partial collapse of an apartment building. · [news](https://news.google.com/rss/articles/CBMiigFBVV95cUxPYlpmNGw2eEZfZUZpblVHeEMzeHdoSXNTLXQxcHdxcmplbkpyeU42MVVMSG9VczRpY1dJNzQ0cm5kYnVwZF9ITzVWOEZsMm55bGFpQUpGdnBWY3lhS2hoanNsVDJJRzgzRWJscmZlSXk1NmRvbHJWelFIaVlOOG42eHl4ZmktZmYtZWc?oc=5)
+- **7** 🏗 **Germany building collapse** — toll: Rescue operations are ongoing in Leverkusen with one confirmed death and 11 people still reported missing following the partial collapse of an apartment building. · [news](https://news.google.com/rss/articles/CBMiigFBVV95cUxPYlpmNGw2eEZfZUZpblVHeEMzeHdoSXNTLXQxcHdxcmplbkpyeU42MVVMSG9VczRpY1dJNzQ0cm5kYnVwZF9ITzVWOEZsMm55bGFpQUpGdnBWY3lhS2hoanNsVDJJRzgzRWJscmZlSXk1NmRvbHJWelFIaVlOOG42eHl4ZmktZmYtZWc?oc=5)
 - **4** 📰 **Arkansas bar exam tampering controversy** — other: The Arkansas Supreme Court has officially delayed the suspension of lawyers implicated in the ongoing bar exam scoring scandal. · [news](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPRlNwck94YVJTMGJGVEtEdVVELWNNblYxNjFmRm9VbU1UcXgybUpJZHAyaVNKNmRoQkFPUi1NMDVMVmxZUW5NcFBvdXRxaEgzTUJiWnU0ZjE0bWZyR215MDlnYkJhb01WMkhLN1hMeHRhSVVQS0dZbFpKWkNtdkV6RzdpSEloaU4zMmhsUlJaczNNbHBSdzZwMVBFNHJ5TGRpT3NZN0FvRVdqaEJqaHBMVEtsTnFBM0pFX1JqR3R0b28xSkxXYVVhSWduWmxhczk5UDFZZlNxQ0k?oc=5)
 - **8** 🚀 **Starship flight 16** — other: SpaceX successfully caught both the booster and the upper stage of Starship Flight 16 within 22.5 hours of each other. · [news](https://news.google.com/rss/articles/CBMisgFBVV95cUxQZFFTeGxvUkRJQ0VrMlZPX0Y3d1MzMXVRZ0otTDVsRXpvU2NQWVJYSWRyUDhLV3BPdWxHSEp0WGFyczRlakZ6RzhLZTJHX1psbkpmX2ZCM3hzUHVYMmJJMFZpZExaMWFlUkIzSDFISUhIaV9aZThuTkNNZS12cHo0T3RPckQ2dHdaUzNrV0FEbjNrYnpobDBrNlVsNmNGMjY5Y25kU1ZTanBvN2ZnLWZmemln?oc=5)
 - **5** 📱 **American Dream mall evacuation** — other: The American Dream mall has officially reopened following the evacuation caused by gunfire and an altercation. · [news](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1qSlRfLUhLdG5tdkdDQ1JUNjEyTmpxakZaUnJxajVkLW5vNFJfQzB4LWg2SktET3VTREdkZGtQV2dEaG5Yel9jcU8yeVVZT28?oc=5)
@@ -62,9 +61,9 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - 2026-12-27 · 🌪 **US Christmas storm power outages travel chaos** — Power restoration update
 - 2026-12-27 · 🌪 **US Christmas winter storm** — Flight schedule restoration update
 
-## 🌪 WEATHER (54) — [all](WEATHER.md)
-- **88** 🇺🇸 🎥 **Virginia winter storm** — A major winter storm in Virginia left 211,000 without power after 16 inches of snowfall.
-  - Angle: 16 inches of snow, 211,000 without power in Virginia · Show: storm footage · Next: Power restoration updates
+## 🌪 WEATHER (55) — [all](WEATHER.md)
+- **88** 🇺🇸 🎥 **Virginia winter storm** — A winter storm in Virginia left 211,000 without power and resulted in two deaths.
+  - Angle: Virginia drivers trapped as 16 inches of snow causes massive power outages · Show: snowy road conditions · Next: Power restoration updates
   - 2 outlets · first report 28 h ago · YT best: FOX Weather 88K in 6.5h · [news](https://youtu.be/pdSdyyRIlqw)
 - **84** 🇺🇸 📹 **Nor'easter storm** — New Jersey has declared a state of emergency ahead of a powerful nor'easter expected to bring flooding and high winds.
   - Angle: State of emergency in NJ ahead of powerful nor'easter · Show: storm footage
@@ -72,8 +71,8 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **82** 🇺🇸 🎥 **East Coast nor'easter storm** — A powerful nor'easter is slamming the East Coast with heavy rain, 50+ mph wind gusts, and severe storm conditions, triggering emergency declarations.
   - Angle: Nor'easter Begins To Slam The East Coast With Nasty Storm Conditions · Show: storm flooding and wind · Next: Storm clearing and power restoration updates
   - 0 outlets · first report 18 h ago · YT best: FOX Weather 100K in 8h · [news](https://youtu.be/1pYnIxiqn5Q)
-- **82** 🇺🇸 🎥 **Virginia I-77 snowstorm** — Over 211,000 people lost power and drivers were trapped on I-77 after 16 inches of snow fell in Virginia.
-  - Angle: Drivers trapped on I-77 as 16 inches of snow knocks out power for 211,000 · Show: trapped cars on highway · Next: storm clearance
+- **82** 🇺🇸 🎥 **Virginia winter storm** — Over 211,000 are without power and drivers were trapped on I-77 in Virginia following 16 inches of snowfall.
+  - Angle: Drivers Trapped on I-77 as 16 Inches of Snow Falls · Show: trapped cars · Next: storm clearance
   - 0 outlets · first report 18 h ago · YT best: American Weather System 109K in 10.9h · [news](https://youtu.be/pdSdyyRIlqw)
 - **80** 🇺🇸 📹 **US East Coast Nor'easter** — A powerful nor'easter is threatening the US East Coast with flooding and strong winds, prompting states of emergency in New Jersey.
   - Angle: Powerful Nor'easter Slams East Coast: Millions Under Flood and Wind Alerts · Show: storm aftermath aerials · Next: storm landfall and damage reports
@@ -96,30 +95,30 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - Angle: Three soldiers killed in Kashmir avalanche · Show: rescue operation photos · Next: search completion report
   - 10 outlets · first report 21 h ago · [news](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPOVFjaDhrTUVLS2VPekYwTkNDR01zbVdnRTNraEVoZnVuTXFuc2lqMkgtXzhPRVZSc2V5SWlMYjZaV2hsbE1LcG11dk1EWU1nbzBQajVPSTdXeVNfZHpfU2dYZGRHeC16d0xLWkZFZGZtajdhSU55cGNtRWRocXNLRHljTXgyOEpubUpOb1pEb3Nab3IxTFRqUGZTWE5yVUc1cVA4bVJqSjdsZ1BTQzNvYU5MaVJTdHV5OVlMMEwtUW10U19DaHRyYTZJU3gwdERPbURYNWdHeXI?oc=5)
 
-## ✈️ FLIGHT (51) — [all](FLIGHT.md)
+## ✈️ FLIGHT (50) — [all](FLIGHT.md)
 - **84** 🇺🇸 🎥 **Long Beach plane emergency landing** — A single-engine plane made an emergency landing on the sand at Belmont Pier in Long Beach after losing engine power.
   - Angle: Small Plane Makes Emergency Landing on Long Beach · Show: plane on beach · Next: NTSB preliminary report
-  - 21 outlets · first report 34 h ago · YT best: AviationMP4 534K in 14.3h · [news](https://news.google.com/rss/articles/CBMiogFBVV95cUxPQlhOWXhmTjZPdV9QSmNkcDl3WENuVkNmNlI2ZC04Q2V4WE5uREtpb3NEQm9sdkpMNC1jeVcwOUZPVElJd3FJb0ZOVGw4UThQMTJxdko2QVl5UjgteGRxazJCLUFhb0tiU2gxaTZ0ck4wcERkc2RDUERVZ21lUEJYUVI3allGN2pWUUMzdDh0QWxFd0pNMWhOT3lPWG5RV3dPWnfSAbsBQVVfeXFMTi1YOFhBNGlLcEJPMDBmam9sWTRzdEV4cldaLV96WXVoeU1qLTM1RnhBZnk5MDJrTlNyVy1TZWx3Y1FqUFpHbDFDMlpxOXNjSnNuVFkySGg4aXhVclEtQ0JreFRRUW5OVFhFdlBxb3VDMmNHV3JQXzBvU19kRlllUWlSNVFPcGRZTmVyLWZiRXJlNm90a01iRmg4VERyWnEyaGEzQXRocDdSVElWYnR1Q0cta1A2WUtBbjFuTQ?oc=5)
+  - 21 outlets · first report 35 h ago · YT best: AviationMP4 534K in 14.3h · [news](https://news.google.com/rss/articles/CBMiogFBVV95cUxPQlhOWXhmTjZPdV9QSmNkcDl3WENuVkNmNlI2ZC04Q2V4WE5uREtpb3NEQm9sdkpMNC1jeVcwOUZPVElJd3FJb0ZOVGw4UThQMTJxdko2QVl5UjgteGRxazJCLUFhb0tiU2gxaTZ0ck4wcERkc2RDUERVZ21lUEJYUVI3allGN2pWUUMzdDh0QWxFd0pNMWhOT3lPWG5RV3dPWnfSAbsBQVVfeXFMTi1YOFhBNGlLcEJPMDBmam9sWTRzdEV4cldaLV96WXVoeU1qLTM1RnhBZnk5MDJrTlNyVy1TZWx3Y1FqUFpHbDFDMlpxOXNjSnNuVFkySGg4aXhVclEtQ0JreFRRUW5OVFhFdlBxb3VDMmNHV3JQXzBvU19kRlllUWlSNVFPcGRZTmVyLWZiRXJlNm90a01iRmg4VERyWnEyaGEzQXRocDdSVElWYnR1Q0cta1A2WUtBbjFuTQ?oc=5)
 - **72** 🇺🇸 📹 📨 sent **Delta flight near-miss** — The FAA is investigating a near-midair collision between a Delta A220 and a private jet over Kansas airspace.
   - Angle: FAA investigates near-miss between Delta flight and private jet over Kansas · Show: flight path data · Next: NTSB preliminary report
   - 38 outlets · first report 35 h ago · YT best: ATC Tapes 1K in 16.4h · [news](https://news.google.com/rss/articles/CBMilgFBVV95cUxPb2c3NThhVE1xNXpucWNHVjF1M2NKRTBpaGFOZldIVGRtLVRTeWFMVmxtVEVFMUhpb0ZLbjlfa3RDbk1PdUV2V3lfU3JGRUVvU2JqRVFqYXJRcDVxbVVsR19YcmVvQXlTbWlmV0VZSVN2T1pUQlJvenhnT2lPbnpQRlNZc2Jra0xKX3NDZVN4YmxTRUdCVFHSAZsBQVVfeXFMT0xoNFhDWWtxS2hCRXFWTGxyYjV4M295VENLOWttUUJ4R2NEVWQyZmdDZk5MRGM4d0FVdDF4MlZTMk9XNDBtd3ZjcUI0Ty1FT3hEOWZrM09WdFFlUkxqU3NITjAtNUc5VngySGg3NzhrTDFZcFF1YnJfdnltdmxKQi00SFpzeUdWZGstb1ZsQmdHUUhmbGVFUUtxTlE?oc=5)
 - **72** 🇺🇸 📹 **Delta near-miss** — The FAA is investigating a near-mid-air collision between a Delta flight and a private jet over Kansas City.
   - Angle: FAA investigates near-miss between Delta flight and private jet · Show: none · Next: FAA preliminary report
   - 34 outlets · first report 31 h ago · [news](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQanhacE5zSlB4SjB5LVB1cEl1WTdzdXJ4c2ZzUmRyMV9Sdng5T2w3MkVJbUJOcXFrTGRqajRFR0RxVXVaWmJBdFBURmdGWW03VkJ6SzZzcG1qYVlNSHpFM0Zxc3NhSWh6UHlGUGdWbVJUMVNmZTBwbGVETklaaEw2ZEdLSi04Vm5TQ0JXbDVtN3A5UEJOOXRmanFmbEtMazdmVE9UV1pVbHRQdXg2aHliUzNYcmhxMlhKSW9aU2piOGIwLVB6LUpHMVJxOG50Y3FKSnJiV3FZVnR5Z1RNa01wTUltOHd2WmN2dmdr?oc=5)
-- **70** 🇺🇸 📹 **Air France Miami threat** — A potential threat against an Air France flight triggered a ground stop at Miami International Airport.
-  - Angle: Ground stop at Miami Airport after threat to Air France flight · Show: airport footage · Next: Official investigation results
-  - 15 outlets · first report 10 h ago · YT best: CBS Miami 31K in 5.1h · [news](https://news.google.com/rss/articles/CBMivAFBVV95cUxPc2RJZS1aNHlfR19QMjZaRVduQ0RINmZxRTBXVnNHSTQtLTU4ZkZKSThmTnI4aDYtQTJrVnRmMnJmN1Q5QkFrcnJ5OThMc1hFdmxTQnZBam0xZ1NGeG1venJIMlZneVA1STB3SG1Fc1RhNEhINDFjd1hvQ2FJV05fOVhPQjZRc0xHSFEyVU8xeTd4VDU0YTN3MDN4ZGR5cUFLaGRNc2ZwcTc3XzNBYnc3UkFPNHR0ZjVQblRobA?oc=5)
-- **68** 🇺🇸 🎥 **Long Beach plane emergency landing** — A single-engine plane made a safe emergency landing on the sand near Belmont Pier in Long Beach after losing engine power.
-  - Angle: Small plane makes emergency landing on Long Beach sand · Show: plane on beach · Next: NTSB preliminary report
-  - 21 outlets · first report 35 h ago · YT best: ABC7 43K in 6.3h · [news](https://news.google.com/rss/articles/CBMiogFBVV95cUxPQlhOWXhmTjZPdV9QSmNkcDl3WENuVkNmNlI2ZC04Q2V4WE5uREtpb3NEQm9sdkpMNC1jeVcwOUZPVElJd3FJb0ZOVGw4UThQMTJxdko2QVl5UjgteGRxazJCLUFhb0tiU2gxaTZ0ck4wcERkc2RDUERVZ21lUEJYUVI3allGN2pWUUMzdDh0QWxFd0pNMWhOT3lPWG5RV3dPWnfSAbsBQVVfeXFMTi1YOFhBNGlLcEJPMDBmam9sWTRzdEV4cldaLV96WXVoeU1qLTM1RnhBZnk5MDJrTlNyVy1TZWx3Y1FqUFpHbDFDMlpxOXNjSnNuVFkySGg4aXhVclEtQ0JreFRRUW5OVFhFdlBxb3VDMmNHV3JQXzBvU19kRlllUWlSNVFPcGRZTmVyLWZiRXJlNm90a01iRmg4VERyWnEyaGEzQXRocDdSVElWYnR1Q0cta1A2WUtBbjFuTQ?oc=5)
+- **70** 🇺🇸 📹 **Air France Miami threat** — A potential threat involving an Air France flight prompted a ground stop at Miami International Airport.
+  - Angle: Ground stop at Miami International Airport following threat to Air France flight · Show: airport tarmac footage · Next: Official investigation results
+  - 16 outlets · first report 11 h ago · YT best: CBS Miami 31K in 5.1h · [news](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOY2JmajA1VS0tTVhhNkQwQWQ1NjlxdEdWZjI1NlhnMTFib2ZTaXdfdERQWURIdXNRRlkzT3Y0RGdHOTZCVnNVX2E0TVJ4bDJmYl9RS1pvX19HUUdQcW1KTnZ3cVBBVUZoV3hvTU1MZ2NFVE1XdUR5TEJLQWpIN1E2elp4T1hqUkF1MDNGLTdKVG1vdVVPM1MtZHJtS0VBZkR2eVNrWDhkRzI?oc=5)
+- **68** 🇺🇸 🎥 **Long Beach plane landing** — A single-engine plane made an emergency landing on the sand at Long Beach after losing engine power.
+  - Angle: Small plane makes emergency landing on Long Beach sand · Show: beach landing footage · Next: NTSB investigation update
+  - 21 outlets · first report 36 h ago · YT best: ABC7 43K in 6.3h · [news](https://news.google.com/rss/articles/CBMigAJBVV95cUxNbmlIWldySWNnRkRVZXBUXzF6NDFHeVVBZ01vYW1SYVpPb2ZycEpRZjlYMVFmWEk1R29PeFBtNHVjY051U2ZZdU1ucndUUC1JQTNSeG1hT1g2dTRtM0lmZlI5Ql9xZE9kV3c1QXczNnJJLTZjMFdsWC1razF3OUdxOW05dFZLOEJONE1oZVFNUlpPZjhZeXJOVW5hckNpeHplMWotNFZ2VmpYT01wUlpXU0k4eTNWWk1SNkVReFdVWU90TGtaY2VjaDRGcklfY0p5aDNkMVoyZF9PbndBeWFmV0JYUTRuV2o4Sk9uT2pBbVRvLWFmSXpRbmd5Qkl1SU4x0gGGAkFVX3lxTE56cEhicENvbVU0TVJ6Ul9JbU9tMHFUZlpheng1RlNjV2pXSnFEQkpyS3FqVmFFZk9NbmE3aGZnNVAtYzh0Q0NadW1penV4bzN1bmM5VWRURVlaZUFzR1MwcHNycm9KaVJKZ3hqS1ZpRGljNDJ1c3NTLWVJaGliVFZPWkIyakQ2NkxmUXk3MWhQVHFGbFdPYzBWYUhLaDhDZmVQM3BQdHptZ0RFQmtyWHdoWUl0STU1TGI3VkJhVzZzemYyVHBaZW5QUmptOWhKOTZSZjRlTUlRM3I1N1VjZXdfQ3JnWi1GVjhkTklPRGNUc0NKLVJkazdKWVRhcXQ5YTBsVHlMSUE?oc=5)
 
 ## 🚗 ROAD (13) — [all](ROAD.md)
 - **88** 🇺🇸 🎥 **Baltimore I-895 truck crash** — A tractor-trailer crashed and was left dangling off an I-895 overpass in Baltimore during a nor'easter.
   - Angle: Tractor-trailer dangles off Baltimore bridge after crash · Show: truck dangling off bridge · Next: NTSB investigation report
-  - 10 outlets · first report 12 h ago · YT best: WCNC 57K in 7.6h · [news](https://news.google.com/rss/articles/CBMipAFBVV95cUxQeFl4NGNRdXdRSHJrM3JHcEEta0VqaUFnUHpucXBKNXl2TVNPOERLN0lsWVl1QVV5N0l6U2xIY0xHOWU3UWVOYVliYXZCVV9qdGI1dzVNamxWMTFtLU43Ti1JUUxCZkdqLUVDMUNFYVNzTmVQRWdZSC0tbGVfQnBvUHJYQkdVT3cyMmp3dzNGd1JLbUN2aVhIcXh5MEFwVUxYTTRYMA?oc=5)
-- **88** 🇺🇸 🎥 📨 sent **Snoqualmie Pass pileup** — A multicar pileup occurred on Washington's Snoqualmie Pass during winter storm conditions, captured on dashcam.
-  - Angle: Terrifying dashcam captures multicar pileup on Washington's Snoqualmie Pass · Show: dashcam of pileup
-  - 0 outlets · first report 11 h ago · YT best: AccuWeather 1.0M in 11.6h · [news](https://youtu.be/coGd8Jt7wY8)
+  - 10 outlets · first report 13 h ago · YT best: WCNC 57K in 7.6h · [news](https://news.google.com/rss/articles/CBMipAFBVV95cUxQeFl4NGNRdXdRSHJrM3JHcEEta0VqaUFnUHpucXBKNXl2TVNPOERLN0lsWVl1QVV5N0l6U2xIY0xHOWU3UWVOYVliYXZCVV9qdGI1dzVNamxWMTFtLU43Ti1JUUxCZkdqLUVDMUNFYVNzTmVQRWdZSC0tbGVfQnBvUHJYQkdVT3cyMmp3dzNGd1JLbUN2aVhIcXh5MEFwVUxYTTRYMA?oc=5)
+- **88** 🇺🇸 🎥 📨 sent **Snoqualmie Pass multicar pileup** — A multicar pileup occurred on Washington's Snoqualmie Pass during winter storm conditions.
+  - Angle: Terrifying dashcam captures multicar pileup on Snoqualmie Pass · Show: dashcam of pileup
+  - 0 outlets · first report 12 h ago · YT best: AccuWeather 1.1M in 12h · [news](https://youtu.be/coGd8Jt7wY8)
 - **66** 🇺🇸 📹 **Charlotte I-85 pileup** — A driver has been charged after a 6-car pileup on I-85 in Charlotte left one person dead and 16 injured.
   - Angle: Driver charged in deadly 6-car I-85 pileup · Show: crash aftermath · Next: court appearance
   - 10 outlets · first report 19 h ago · YT best: WCNC 4K in 9.7h · [news](https://news.google.com/rss/articles/CBMisAFBVV95cUxOeHNRaFBCSTYyUXZsRjRLX3hjT1p3bFdTTkdSME04QTZOTWtGTE95dFBKZnR6emROano5SHRIWlh3cllrU0dna2lCTVVVU2NoOHFxUXFPLTBTemotZGdmMklLYmxvb3ZyX19nNlJWOUE3eGJWd0xvTWNIeVBObnc3YjVEUWxVQ25Jc2I4T0l3YUFkTVZuRUYwWndHbWs5YzRZLUZHVXFobkxKZnFmSVNQTQ?oc=5)
@@ -142,9 +141,6 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **64** 📹 📨 sent **AFL player boat accident** — An AFL star is missing and presumed dead after a boat capsized on an Australian river.
   - Angle: AFL Star Confirmed Missing After River Boat Capsize · Show: search operation · Next: Recovery of body or rescue
   - 64 outlets · first report 18 h ago · [news](https://news.google.com/rss/articles/CBMilgFBVV95cUxQSUJITnVSM3lUdUdZWHpmUTBwamdrb01zbGdGUmo2aTJ1b3VnYXR4YWZUM2dwNFo1Y2pHdTdRbHRmdFFrcVUtODJNV3RXdDdmSUZnVF9Td1BDMjBscVRGaDBUNTBJUndkYmt1OVlCTGppdnEyV3ZoaXBTOTFrYjlFRnEtR0pqZ3pmQjl0SXV2MHJkekltVVE?oc=5)
-- **59** **Jarman Impey death** — The body of Hawthorn AFL player Jarman Impey was recovered following a fatal boat capsizing on the Murray River.
-  - Angle: Body of AFL star Jarman Impey recovered after Murray River boating tragedy · Show: photos of athlete
-  - 8 outlets · first report 7 h ago · [news](https://www.sbs.com.au/news/article/body-believed-to-be-that-of-afl-star-jarman-impey-found-after-murray-river-boating-tragedy/ecpjq4gou)
 - **58** 📹 **Jindo tanker collision oil spill** — Over 422,000 liters of bunker fuel spilled into the sea following a two-tanker collision off Jindo, South Korea, with the slick reaching Jeju waters.
   - Angle: Massive 422,000-Liter Oil Spill Reaches Jeju Waters After South Korea Tanker Collision · Show: oil slick aerials · Next: Containment and cleanup progress report
   - 7 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMif0FVX3lxTE9XdnhzSDByV1pySGd2NmpreDItMmVPTl9uR0FQRDZtRjY0ZjRra1JqZExzeWdFTnJFTVJLZ285bFpUQVFEb2Q3ZjJBTUptVFc3UzgyMl9XSTVVRkdOdXBWTFJpQ2dDUmh0LU1Xd280SE83azZkSl9YeTZ6RUpLVUE?oc=5)
@@ -154,17 +150,20 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **56** 🇺🇸 📹 **Susquehanna River boat capsizing rescue** — Three hunters are rescued from a Susquehanna River island in Luzerne County after their boat capsizes.
   - Angle: Three Hunters Rescued From Susquehanna River Island After Boat Capsizes in Luzerne County · Show: river rescue boat footage
   - 3 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMi7gFBVV95cUxObE0yRTRZX2wyUXJBZ1RKcmlkQzdBX3NTMVI5Q0djYUVxTlpOUkpGV3JLVEZqNXFNTV9JMXVhUnBwOHNjcHR6aUlVRWItTXFQdS1sNEMxQmtLRXVCT0N0cmdwVjFLQmxid3EtaU82Slc3Ukh3QUtWZjhid3JMQ3F3aEZwd21kSTRSZjh5ZWptX0tVcmtzblRiblBEZlhHYjZheEVHUkU5cEl2RlNyY0ZRZ1JmclFHc0duSHpLMVNKWlprZElrMl9oYURjeDdxQW9WZUpnOTBlWGVHZGVhVTlmNmU5QUc2QS1uVGFodnBR?oc=5)
+- **54** 📹 **Crete migrant boat sinking** — Three people died and 45 were rescued after a migrant boat sank off the coast of Crete.
+  - Angle: 3 dead as migrant boat sinks off Crete · Show: rescue footage · Next: Greek coast guard survivor statements
+  - 10 outlets · first report 38 h ago · [news](https://news.google.com/rss/articles/CBMid0FVX3lxTE8yelJlR3V4b2ZEXzRJVlZFamRKdkhuM0NUOVRvUlpldkd2QUh2bGVqVGViMzM3NV9KZnVDak5JbFQ1Qm9uOGN6YzFPanVaZG5HXzdoQ3JhM1lqb0RzX21kM3NaMHFuUWR3WjJxVlpFSUhDeTl3X1V3?oc=5)
 
-## 🏗 ENG (27) — [all](ENG.md)
-- **70** 🎥 📨 sent **Leverkusen building collapse** — An apartment building collapse in Leverkusen, Germany, has left at least two people dead and ten missing.
-  - Angle: Apartment Building Collapses in Germany: 2 Dead, 10 Missing · Show: rubble, rescue teams · Next: Recovery of missing persons
-  - 74 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMioAFBVV95cUxQVnlxTm5qNXMxRGdac01pYVFUbFZvU0NNVWRNeHAyUC1sUFlDVGFmcVNQajFST2lzNThBX3hfa0UtWDZ2ZjY5TWZ6Qkd3cEpMNndFR012SjJoelNJQkxpOEtnRkpkS18tdTdkS2cybTNrdmNCLVNmSG5Ua0JHdjNHb2tEbzdCc2l3Qzl4emhDYk9yQVY2bGk4WXBqYzhldzh1?oc=5)
+## 🏗 ENG (25) — [all](ENG.md)
+- **70** 🎥 📨 sent **Germany building collapse** — An apartment building collapsed in western Germany, leaving at least two dead and several missing as rescue teams search the rubble.
+  - Angle: Deadly apartment building collapse in Germany: Rescue efforts underway · Show: rescue operations · Next: Recovery of missing persons
+  - 74 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5xcUQ3Rzc3NjNNOW9jZ0hLUUZ2VEhjZVF3b3o2ZmstaEFRZllFWWtkU1IwTzZWbGFjdW9IUHVlYmJ2Z3B0WXBjN2p3enFjek5VTFRteThNcmhOWlVPd2tRZnppakg4VTA?oc=5)
 - **70** 🎥 **Leverkusen apartment building disaster** — An apartment building partially collapsed in Leverkusen, Germany, leaving at least two dead and 11 missing as emergency crews search the rubble.
   - Angle: Leverkusen apartment building collapse leaves at least two dead · Show: emergency response aerials · Next: Official cause of collapse investigation report
   - 32 outlets · first report 24 h ago · YT best: MIRROR NOW 3K in 5h · [news](https://briefly.co/anchor/Germany_news/story/leverkusen-apartment-building-collapse-leaves-at-least-two-dead-2?hl=1&via=llnSATa6zI&utm_source=bluesky&utm_medium=auto&utm_campaign=germany_news&utm_content=llnSATa6zI)
-- **70** 🎥 📨 sent **Leverkusen building collapse** — An apartment building partially collapsed in Leverkusen, Germany, leaving at least two people dead and several missing.
-  - Angle: Two dead, several missing after apartment building collapse in Leverkusen, Germany · Show: rubble and rescue · Next: search and rescue update
-  - 112 outlets · first report 25 h ago · [news](https://bloggersminds.com/post/two-dead-and-several-missing-after-leverkusen-building-collapse-18187)
+- **70** 🎥 📨 sent **Leverkusen building collapse** — An apartment building collapse in Leverkusen, Germany, has left at least two people dead.
+  - Angle: Rescue efforts continue after deadly apartment collapse in Leverkusen · Show: collapse site aerials · Next: search and rescue update
+  - 113 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMioAFBVV95cUxQVnlxTm5qNXMxRGdac01pYVFUbFZvU0NNVWRNeHAyUC1sUFlDVGFmcVNQajFST2lzNThBX3hfa0UtWDZ2ZjY5TWZ6Qkd3cEpMNndFR012SjJoelNJQkxpOEtnRkpkS18tdTdkS2cybTNrdmNCLVNmSG5Ua0JHdjNHb2tEbzdCc2l3Qzl4emhDYk9yQVY2bGk4WXBqYzhldzh1?oc=5)
 - **66** 🇺🇸 📹 **New Jersey Nor'easter power outages** — A powerful Nor'easter has left tens of thousands of New Jersey residents without power.
   - Angle: Tens of thousands in the dark as Nor'easter slams New Jersey · Show: storm damage
   - 2 outlets · first report 17 h ago · YT best: CBS New York 52K in 11.9h · [news](https://news.google.com/rss/articles/CBMijgFBVV95cUxPX3FXMktDY2VvTjZjTERWR3l6MjJ3U0diUnR2S3pMcW1xMmVqWFVFSXV3WmIxMWNzWFdaQ094SmoxTmdwYlhZT2RYS2RTcWVYNE9zb2x1SFlYbnNsNXc4b0ZpRHZ6RVh1NTN5bDJDZ1hlbHVCMVRuV2pvbVY1YXZ6U1lWaHNKOVJ1Y3h4dmhR?oc=5)
@@ -198,10 +197,10 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 3 outlets · first report 11 h ago · [news](https://www.tmz.com/2026/12/28/zac-brown-and-kendra-scott-split/)
 - **47** 🇺🇸 **Death of Denosh Bennett** — Denosh Bennett, a star of MTV's Making the Band, has died at age 50 following a battle with cancer.
   - Angle: Making the Band star Denosh Bennett dies at 50 · Show: photos of singer
-  - 39 outlets · first report 42 h ago · [news](https://news.google.com/rss/articles/CBMie0FVX3lxTE5LY2tLb3BMNG5YOWNNYnhXd3pXN29DaTJrYmE5emtfcTZ3RlVIeXJQTkZ3b2F0N093eUdPTWxiMzdmaWtqRWZGQWZmTm1seTJucUt3aUE0blo5cUhCbGloWTFwdTZCSy1hOVpGR0hEZ0lWbmZ1cDlHd2dUTdIBgAFBVV95cUxPMDh0OXV2bDRycUpuOElsaXNhR1dwVlVTTUZrT2dwVDh0V3NHWGdRemNiSG8yRlJtMVRTRWYyY1VYY1JrbkNoY2lKeWV5cVQya0JHYkZzZGszMGotRlZNSDBhVmVTTG94dVNkMGI2THZXaktFRDVkNVlpX25XeTg5Zg?oc=5)
+  - 39 outlets · first report 43 h ago · [news](https://news.google.com/rss/articles/CBMie0FVX3lxTE5LY2tLb3BMNG5YOWNNYnhXd3pXN29DaTJrYmE5emtfcTZ3RlVIeXJQTkZ3b2F0N093eUdPTWxiMzdmaWtqRWZGQWZmTm1seTJucUt3aUE0blo5cUhCbGloWTFwdTZCSy1hOVpGR0hEZ0lWbmZ1cDlHd2dUTdIBgAFBVV95cUxPMDh0OXV2bDRycUpuOElsaXNhR1dwVlVTTUZrT2dwVDh0V3NHWGdRemNiSG8yRlJtMVRTRWYyY1VYY1JrbkNoY2lKeWV5cVQya0JHYkZzZGszMGotRlZNSDBhVmVTTG94dVNkMGI2THZXaktFRDVkNVlpX25XeTg5Zg?oc=5)
 - **43** 🇺🇸 **Death of Eve Brenner** — Actress Eve Brenner, known for her roles in 'The Great Mouse Detective' and 'Baskets', has died at age 101.
   - Angle: Actress Eve Brenner Dies at 101 · Show: photos
-  - 16 outlets · first report 11 h ago · [news](https://www.hollywoodreporter.com/tv/tv-news/eve-brenner-dead-great-mouse-detective-baskets-star-trek-1236786408/)
+  - 16 outlets · first report 12 h ago · [news](https://www.hollywoodreporter.com/tv/tv-news/eve-brenner-dead-great-mouse-detective-baskets-star-trek-1236786408/)
 - **40** **Death of Ana Gabriela** — Al-Qadsiah has confirmed the death of Ana Gabriela, the wife of footballer Julián Quiñones.
   - Angle: Julián Quiñones’ wife Ana Gabriela passes away · Show: photos
   - 3 outlets · first report 8 h ago · [news](https://www.soyfutbol.com/en/news/julian-quinones-agent-and-al-qadsiah-confirm-heartbreaking-passing-of-his-wife-ana-gabriela-20261228-0061.html)
@@ -214,7 +213,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 ## 🦈 ANIMALS (4) — [all](ANIMALS.md)
 - **67** 🇺🇸 **LaPlace alligator attack** — A 27-year-old man was found dead in a LaPlace canal, with authorities suspecting an alligator attack.
   - Angle: Missing man found dead in canal after apparent alligator attack · Show: canal scene · Next: autopsy results
-  - 12 outlets · first report 7 h ago · [news](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNTHNETzVJS0VISzJTUDBNNGVRV2xrRWJmcmp4RHF0MzJuSlhXS3FKa3dFWEkxODJ6QTE2UHEwSWFYQk4tOXZYSTk4T2JpcFFvSVVNRzE4VV9BOTllY3Jsd2ZoSjhHVG1ta29yZ3daendTMXJQcUxnUGpEY19EcGxkOXczLUk4Y1FIeVBSUmN3T3JYX0xseVFuaEdwY0hfRmFMQUtveDZUWHh3RW91VWFnZ0dQZ21lb0xBaW5SOV9zWXZaR0wyVUl6Qmx5NkFuazBpUldkQ0NoN2gtX243cVg0SWVWYW95WnRi?oc=5)
+  - 12 outlets · first report 8 h ago · [news](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNTHNETzVJS0VISzJTUDBNNGVRV2xrRWJmcmp4RHF0MzJuSlhXS3FKa3dFWEkxODJ6QTE2UHEwSWFYQk4tOXZYSTk4T2JpcFFvSVVNRzE4VV9BOTllY3Jsd2ZoSjhHVG1ta29yZ3daendTMXJQcUxnUGpEY19EcGxkOXczLUk4Y1FIeVBSUmN3T3JYX0xseVFuaEdwY0hfRmFMQUtveDZUWHh3RW91VWFnZ0dQZ21lb0xBaW5SOV9zWXZaR0wyVUl6Qmx5NkFuazBpUldkQ0NoN2gtX243cVg0SWVWYW95WnRi?oc=5)
 - **50** 🇺🇸 📹 **Stinson Beach whale death** — A 41-foot adult female gray whale was found dead on Stinson Beach in Marin County.
   - Angle: 41-foot gray whale washes up on Stinson Beach · Show: dead whale on beach · Next: Necropsy results
   - 15 outlets · first report 35 h ago · [news](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPclZCSDBSeDU1M1FDV0lRUjBIa3lsQ2JHZHRVQUlfQjB6bEdjVlFXYXVXNElTWkJxYzV6VHIxMWZpTWZiNVNtcXpFYXJoUDB6NGVKSlpsU1FwR2NETXdKckxPNGJKYUZfeVRjQUJ0RGdzQll0WkpSaHB6akdGdjZsRG9SblNZUDBQcDJTVHBxeTNsY3VIdVNyNWtLNkpybUVhZTUxaE04ZXJvOUpxdWJGdzh2cWxxWjBETzdIRXVVQjVWYzFiMUxXbmxxdGVqbUptcWx1UmRJWdIB3AFBVV95cUxOUVVLQjFLbTl3WVpzSkhTSVFTY2N2cHFUdEdrRVkyLTlYNThjZjN1YmhHb0FZcVZNakloTzZDd2tKcl9Uazdub3dLeFZ3Sk9NOXNOR0VZNmFYVGdWOUFwNVM0Z2NOSUg1eXR3SkVjdW43eEd6ZzRiVWhwNHYzWHFRRlZhNkp6VVRNdXZJcDNQTk9xRHVZLVcxUnZFNENpSTNad3M4MnFMamhBOVBHSzJkdU1KTjRJaTZKN29vbXFadUpzdlhVQzJXaW94alJTdmdpenNuMnNLNDJFTlFu?oc=5)
@@ -225,16 +224,19 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - Angle: 41-foot gray whale washes up dead at Stinson Beach · Show: beach carcass footage · Next: necropsy results
   - 16 outlets · first report 35 h ago · [news](https://news.google.com/rss/articles/CBMigAFBVV95cUxNV0N1bDRGdUpJc1V0ODZhWVhvbGM5MGhqWWlkM3JRa0JGVUlOLWNHRDJiczJ3S1VGSmNKU25MZ3JmbUtyeWxYOW45T1l2aGlkSjMwNG1EVXFPd2hMdk1ha1JnYmxIUnRQYmloQjlZc01PcXphVlNZWU1pOWdSTG90VQ?oc=5)
 
-## 🧗 SURVIVAL (3) — [all](SURVIVAL.md)
+## 🧗 SURVIVAL (4) — [all](SURVIVAL.md)
 - **54** 🇺🇸 📹 **Lost Dutchman State Park rescue** — A hiker is in the ICU after falling 30 feet at Lost Dutchman State Park, requiring a helicopter rescue.
   - Angle: Hiker in ICU after 30-foot fall at Lost Dutchman State Park · Show: helicopter rescue
   - 2 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMipgFBVV95cUxQRmJkUzVzRGlxNElJVzYxZVdBQ1BGWHdtT3RLSThjT0NlU1IxdlJtZGI3dFZHQk8xUW96Nm8wVDNDaXFDakRkc2JDcnhFaFd3ZF83ZW52bHBmWFBlUE1sU3JBd2RkUXdiVzZLdWxWdG5BU081YWpET3FlS056WkExUGZnUTJfc3BveTczSVNsU0h2bmJvemlvMlMtMlYwQm9GdHlZLTF3?oc=5)
 - **50** 🇺🇸 📹 **Susquehanna River rescue** — Three hunters were rescued from a Susquehanna River island after becoming stranded.
   - Angle: 3 hunters rescued from island in Susquehanna River · Show: rescue footage
   - 5 outlets · first report 39 h ago · [news](https://news.google.com/rss/articles/CBMiiwJBVV95cUxNRWlDa0YzaXNuTWluYnMyYXZPM3F2R2VQWDZFbjJsaWxkMEFtUDBQUTJqUTEybjNHVjBJeEZfVHF6ZmhQS3ZGWHhwVGJwcnUzWUZjSldtLXlTNTV3eG9Md2tmOXhIYkgtY2JaTTJtZlhLWWRWeXNsdHN1N0pFNGlWWWpPdjNITklMNXd4UHc2TDIzbXFZUk8ycDR4ZW9IRmdCT2pXNjctR3p6ZWJ6Rk9GcHdGLUhRZktnUGxFcGI3bXYxUERCRXM5SjIxRVlLVV9HeGZSTFVJZjJzUVpncUpobUI0YWJORlBVUm9zdTRCZTlLbG1weW5nbmJRUjR4aTNHa3hjZGx2eVh6eE0?oc=5)
+- **45** 🎥 **Italian mountain rescue** — Four climbers were airlifted to safety by Italian rescue crews from snowy mountains.
+  - Angle: Dramatic helicopter rescue of four climbers stranded in Italian mountains · Show: helicopter rescue video
+  - 2 outlets · first report 16 h ago · [news](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbGJCc1RIbVN6MlMtMDhmY3JCbEFvTHZ3a1pseTVYT0FSbW9DSmRMZy1XY1MxNGNDT3AzQm01ODVqZ3BodlV1SjdvTUc1Z25lVE10aU5mMjFmc1p6UVdrcVJKMTVTWkE5a0pQQkZPT3NCTXBtNkNwcmZHQW82UHNqc01GcjJLZWxwUi1RUU9pamt5TTZ5eWk0cElURDFQbGlsLXV2YjlDLUJqNHM5Vk5pR3F3YnhPSkN6TlFB?oc=5)
 - **44** 🇺🇸 📹 **Koko Head rescue** — A woman was rescued and hospitalized after a fall on the Koko Head Crater Trail.
   - Angle: Woman rescued from Koko Head Crater Trail · Show: rescue footage
-  - 2 outlets · first report 30 h ago · [news](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQV1dWZ19SWnV5T25lYkxLNWx5amd0UWxkb3NJem8zb09SbkoxaGxrYkt5MzFoTHlnMFQ1eXpvbFBSMS1HeFRfS2FVbGlNQ2VieUdtU1FfWG0xRUtfel8tOGgtdWlXbk4xYWw5a3huWWt1SjNUREpxNW1UR0dBMW5ZWm43NEZRS2ZKTS10VDlGaEcxMnNhZExwSHBVMXJ6SU5TY2NSVm00aWJMTzNZc0FZZW9FQU9aTFBNVkRUcmhoVEdPakF3WjU0TG9hc1BMS1B2OVhxaXdsbWw3ODhBSGJ1NDQybWF0aTZCX0pCcjlB?oc=5)
+  - 2 outlets · first report 31 h ago · [news](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQV1dWZ19SWnV5T25lYkxLNWx5amd0UWxkb3NJem8zb09SbkoxaGxrYkt5MzFoTHlnMFQ1eXpvbFBSMS1HeFRfS2FVbGlNQ2VieUdtU1FfWG0xRUtfel8tOGgtdWlXbk4xYWw5a3huWWt1SjNUREpxNW1UR0dBMW5ZWm43NEZRS2ZKTS10VDlGaEcxMnNhZExwSHBVMXJ6SU5TY2NSVm00aWJMTzNZc0FZZW9FQU9aTFBNVkRUcmhoVEdPakF3WjU0TG9hc1BMS1B2OVhxaXdsbWw3ODhBSGJ1NDQybWF0aTZCX0pCcjlB?oc=5)
 
 ## 💻 TECH (6) — [all](TECH.md)
 - **61** 🇺🇸 **Wyoming cyberattack emergency** — Governor Gordon has declared a state of emergency in Wyoming following cyberattacks on state servers.
@@ -261,4 +263,4 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 ## 📰 OTHER (1) — [all](OTHER.md)
 - **55** 🇺🇸 **Jetski accident death** — A man and a child were killed in a jetski accident while swimming.
   - Angle: Man and Child Killed in Tragic Jetski Accident · Show: scene photos
-  - 4 outlets · first report 20 h ago · [news](https://news.google.com/rss/articles/CBMiggJBVV95cUxQWkx0cXFSc2ktbnRyeE01dC1YaUFuT1p2My1IQUc3YTM1SDBNTXdwUXVobGJnNHQzUWl1QjFVUnlWbXp2WkkyMWhlaGxXeGRVb0VZSHdBaWxpS183WXFING83a2YwMGpLU1FuTWNabEdqem9MV1JOcUxNQkRhbnVyTzJZRGw4WjBtQXhzWmtmaDR0V2ZMTWlESGd5dVNFaF9sY2Q3dkhEaUZLbW9DQmdTZk5sNEdyVEhmd0lUUDFZbGJNR1NFU1c3NUhfUDF3ZXNnbE54WmxEVkN1MW0tZVZ0dXdxYVN6d0JfN2RiQVhIX0FxM0twelFrOWFXZ1BsUGdQNFE?oc=5)
+  - 4 outlets · first report 21 h ago · [news](https://news.google.com/rss/articles/CBMiggJBVV95cUxQWkx0cXFSc2ktbnRyeE01dC1YaUFuT1p2My1IQUc3YTM1SDBNTXdwUXVobGJnNHQzUWl1QjFVUnlWbXp2WkkyMWhlaGxXeGRVb0VZSHdBaWxpS183WXFING83a2YwMGpLU1FuTWNabEdqem9MV1JOcUxNQkRhbnVyTzJZRGw4WjBtQXhzWmtmaDR0V2ZMTWlESGd5dVNFaF9sY2Q3dkhEaUZLbW9DQmdTZk5sNEdyVEhmd0lUUDFZbGJNR1NFU1c3NUhfUDF3ZXNnbE54WmxEVkN1MW0tZVZ0dXdxYVN6d0JfN2RiQVhIX0FxM0twelFrOWFXZ1BsUGdQNFE?oc=5)
