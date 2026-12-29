@@ -1,5 +1,5 @@
 {
- "ai_calls": 22,
+ "ai_calls": 23,
  "alerts": [],
  "blocked": [
   {
@@ -21,6 +21,16 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Iran’s IRGC says three tankers exploded in Hormuz Strait after hitting mines"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Seafarer Killed in Drone Attack on Vessel in the Strait of Hormuz"
+  },
+  {
+   "conf": 100,
+   "reason": "Naval moves in a conflict zone (Taiwan Strait).",
+   "title": "Chinese Naval Tactics Around Taiwan Are Maturing"
   }
  ],
  "items": [
@@ -128,6 +138,41 @@
    "story": "history-trivia-list",
    "title": "Submerged schooner latest among historic Maine vessels with sad chapters",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "yt-compilation-of-boating-accidents",
+   "title": "2026: One year, many tragedies",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "schooner-roseway-water-ingress",
+   "title": "Coast Guard rescues three people and two dogs from the Schooner Roseway in Rockland",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "none",
+   "title": "Island Photographer Embarks on Epic 5,000-Mile Sail From California…",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 70,
+   "story": "ntsb-tanker-steering-failure-cruise-ship",
+   "title": "DCA78AM035.aspx",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 50,
+   "story": "ancient-shipwreck-discovery",
+   "title": "Waves Dig Up Hoi An’s Wooden ‘Ghost Ship’ Before Vietnam Can Lift It",
+   "us": false
   }
  ],
  "morning_sent": false,
