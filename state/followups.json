@@ -496,11 +496,11 @@
   "first": "2026-12-28T19:47:26+00:00",
   "last_check": "2026-12-29T05:38:01+00:00",
   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOY2JmajA1VS0tTVhhNkQwQWQ1NjlxdEdWZjI1NlhnMTFib2ZTaXdfdERQWURIdXNRRlkzT3Y0RGdHOTZCVnNVX2E0TVJ4bDJmYl9RS1pvX19HUUdQcW1KTnZ3cVBBVUZoV3hvTU1MZ2NFVE1XdUR5TEJLQWpIN1E2elp4T1hqUkF1MDNGLTdKVG1vdVVPM1MtZHJtS0VBZkR2eVNrWDhkRzI?oc=5",
-  "next": "Law enforcement security briefing",
+  "next": "Official security statement",
   "next_date": "2026-12-30",
   "niche": "FLIGHT",
-  "one_line": "An Air France flight from Paris to Miami triggers an FAA ground stop and security investigation following a potential threat.",
-  "topic": "Air France Miami flight threat",
+  "one_line": "A potential threat involving an Air France flight triggered a ground stop at Miami International Airport.",
+  "topic": "Air France Miami threat",
   "waves": []
  },
  "air-traffic-controllers-fired-crash": {
@@ -3881,6 +3881,18 @@
    }
   ]
  },
+ "christmas-2026-bomb-cyclone": {
+  "added": "2026-12-29T12:16:22+00:00",
+  "first": "2026-12-29T12:00:00+00:00",
+  "last_check": "2026-12-29T12:16:22+00:00",
+  "link": "https://www.cnn.com/2026/12/27/weather/live-news/northeast-mid-atlantic-noreaster-after-christmas",
+  "next": "Power restoration updates",
+  "next_date": "2026-12-30",
+  "niche": "WEATHER",
+  "one_line": "A powerful bomb cyclone nor'easter has left at least 3 dead and 700,000 without power across the US East Coast.",
+  "topic": "Christmas 2026 bomb cyclone",
+  "waves": []
+ },
  "christmas-2026-noreaster": {
   "added": "2026-12-28T02:25:09+00:00",
   "aka": [
@@ -5488,12 +5500,12 @@
   "added": "2026-12-29T03:19:52+00:00",
   "first": "2026-12-27T23:02:20+00:00",
   "last_check": "2026-12-29T03:19:52+00:00",
-  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQVg4TmJtcnIySkpIVU5XTDJvdkxuQUNtWG1PSEEwdDFxUC1ONXY2VFFiZ3ljM3U2TnJlUUdXc3JqYllyS0FaMUI1cWNfZHg4Vk1IX1YtMm4xWUlESTFuVWU2dG5XVWR4WHBvbnJjbmdYc3lrLUtrNFhwSlBOYjNlWlZoay15cFRfazVvZGh3?oc=5",
-  "next": "NTSB preliminary report",
-  "next_date": "2027-01-28",
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQV3hkS3Q4ZjN2MDNGNXB1VWRKVGlxOGhQRjhZZFNMSnl2WGppVzFmZDk0VEZmMFN0MlFaeU0zWmN5U050OWk2TC1wR0pQenZQVFU1NzdqbGVxU2Jmc2tYSlh0a2pxek1mclIyTklvYjV3R3hDcTRGQXh5cFIwbnhkVG9uQ2hKQWRrbnlOclRrM1lTTDFFMS14emgwc0s3dXhoR09ra3dXRWxvTERXOVE?oc=5",
+  "next": "FAA preliminary report",
+  "next_date": "2027-01-26",
   "niche": "FLIGHT",
-  "one_line": "The FAA is investigating a near-mid-air collision between a Delta flight and a private jet over Kansas airspace.",
-  "topic": "Delta private jet near-miss",
+  "one_line": "A Delta flight with 106 passengers narrowly avoided a mid-air collision with a private jet over Kansas.",
+  "topic": "Delta flight near-miss",
   "waves": []
  },
  "demolition-worst-place-on-earth": {
@@ -6156,7 +6168,7 @@
   "first": "2026-12-28T12:52:36+00:00",
   "last_check": "2026-12-29T11:47:08+00:00",
   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPb2c3NThhVE1xNXpucWNHVjF1M2NKRTBpaGFOZldIVGRtLVRTeWFMVmxtVEVFMUhpb0ZLbjlfa3RDbk1PdUV2V3lfU3JGRUVvU2JqRVFqYXJRcDVxbVVsR19YcmVvQXlTbWlmV0VZSVN2T1pUQlJvenhnT2lPbnpQRlNZc2Jra0xKX3NDZVN4YmxTRUdCVFHSAZsBQVVfeXFMT0xoNFhDWWtxS2hCRXFWTGxyYjV4M295VENLOWttUUJ4R2NEVWQyZmdDZk5MRGM4d0FVdDF4MlZTMk9XNDBtd3ZjcUI0Ty1FT3hEOWZrM09WdFFlUkxqU3NITjAtNUc5VngySGg3NzhrTDFZcFF1YnJfdnltdmxKQi00SFpzeUdWZGstb1ZsQmdHUUhmbGVFUUtxTlE?oc=5",
-  "next": "Release of preliminary NTSB incident report",
+  "next": "FAA preliminary incident report",
   "next_date": "2027-01-15",
   "niche": "FLIGHT",
   "one_line": "Delta Flight 2970 carrying 106 passengers avoids a mid-air collision with a private jet over Kansas, prompting an FAA investigation.",
@@ -6644,7 +6656,7 @@
  "florida-jet-crash-ntsb-preliminary": {
   "added": "2026-12-18T09:11:58+00:00",
   "first": "2026-12-16T22:31:00+00:00",
-  "last_check": "2026-12-26T12:10:51+00:00",
+  "last_check": "2026-12-29T12:16:22+00:00",
   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQN2U1T2luS1Q3SG5uTjVVV1VGU2l2TG1ETjlfTWEtLUs4VEtyYmk0cTVrR3Jnakcxb3ZtZmZpTHRyMlF3bnFMbjR1dENSMVhUZFdVdjh2Vm8xeXh5UFY0ZFJHUGxiNm1uZk9XTkNMWUVkXzhnU2pVeTRMVVl3M0E4S0daTXZ5R3BCZzNNV2RRQ0pmYm9PR2ZSUm0xUTcwNTVWMWYyN3hmeHJsQVVHdmktYU12aVB5U3hmLV9iX0p0ZDQyNkxYcG9Qcmc1bS11X0FlT01Wc3VaMV9QakU?oc=5",
   "next": "NTSB docket opening",
   "next_date": "2027-06-18",
@@ -6972,7 +6984,7 @@
  "florida-learjet-crash-last-minutes": {
   "added": "2026-12-17T08:42:45+00:00",
   "first": "2026-12-16T23:21:00+00:00",
-  "last_check": "2026-12-26T12:10:51+00:00",
+  "last_check": "2026-12-29T12:16:22+00:00",
   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdjV4OUs2Y2RPMzkzR19aNm1ZSk5kbVVNVHJ3OUNOcVI1ZFctV0NHVkFFdVRXZDR1MnB0RlFVb1JqcGtid2JVSFRxVXVsWnJfYWxIenVRMEFMcHBRUDgzNUE1cWRuUTJUTFEtaUlidjRIdkVrUGREcFJiRnZQV0xIWS1EZk9JRkFzdXo5NWIwTnNqNmc?oc=5",
   "next": "NTSB cockpit voice recorder transcript",
   "next_date": "2027-02-17",
@@ -9872,6 +9884,16 @@
    }
   ]
  },
+ "kona-wildfire": {
+  "added": "2026-12-29T12:16:22+00:00",
+  "first": "2026-12-28T14:18:14+00:00",
+  "last_check": "2026-12-29T12:16:22+00:00",
+  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQVVLT0I0QXI3WTRsNTVqUEpsOFF5WWExd2VJekFXMUdvd0J5TnExTDFHeXhtTVRvMnlKNjhhSjFmLUFQTjJycUhIZTFIWlh5cWZyRXg0MHpSUFpsWUEzVzVBVnBzb3hIMzZGd0J3YkJnM24zMm9peGpTcmhJS0U1cmhVZ29pSVdWSE5WSUZLZ0Vpdzh3OUFITjVzUEp3Zw?oc=5",
+  "niche": "DISASTER",
+  "one_line": "A 400-acre wildfire near Kona has forced mandatory evacuations.",
+  "topic": "Kona wildfire",
+  "waves": []
+ },
  "konya-building-collapse": {
   "added": "2026-12-23T04:28:14+00:00",
   "first": "2026-12-21T22:39:06+00:00",
@@ -10299,7 +10321,7 @@
  "lake-superior-shipwreck-1880": {
   "added": "2026-12-17T19:02:46+00:00",
   "first": "2026-12-16T16:42:28+00:00",
-  "last_check": "2026-12-26T12:10:51+00:00",
+  "last_check": "2026-12-29T12:16:22+00:00",
   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdjRoY09MRzBnUmVEbWhlenlEYlNiZEthSFg3NFhQOGFmRUx5U1MyQ2lxSmVQS2J5LWllN2JIWEt6NU5wcXd2OHdUeWVrdjJqYnJFRHNJVUhTNU9mQWhISHFHcXQ5bmFDb3U0SnRUSW5xN2p1RE56NDlPOUhheHRPdlZYX3liRDdUZ1BaNnM3dWhmT2FKR3o4RTBUMnAzMjB5OGk2akFjb0RhVmhxNExLTk5ETkYxbm04UVJxYlJR?oc=5",
   "next": "Further underwater exploration footage",
   "next_date": "2027-01-17",
@@ -10446,6 +10468,28 @@
     "outlets": 3,
     "size": 4,
     "what": "The death toll from the migrant boat shipwreck off Lampedusa island has risen to 19, including nine children."
+   }
+  ]
+ },
+ "laplace-alligator-attack": {
+  "added": "2026-12-29T12:16:22+00:00",
+  "first": "2026-12-28T22:32:38+00:00",
+  "last_check": "2026-12-29T12:16:22+00:00",
+  "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNTHNETzVJS0VISzJTUDBNNGVRV2xrRWJmcmp4RHF0MzJuSlhXS3FKa3dFWEkxODJ6QTE2UHEwSWFYQk4tOXZYSTk4T2JpcFFvSVVNRzE4VV9BOTllY3Jsd2ZoSjhHVG1ta29yZ3daendTMXJQcUxnUGpEY19EcGxkOXczLUk4Y1FIeVBSUmN3T3JYX0xseVFuaEdwY0hfRmFMQUtveDZUWHh3RW91VWFnZ0dQZ21lb0xBaW5SOV9zWXZaR0wyVUl6Qmx5NkFuazBpUldkQ0NoN2gtX243cVg0SWVWYW95WnRi?oc=5",
+  "next": "Coroner's report confirming cause of death",
+  "next_date": "2027-01-05",
+  "niche": "ANIMALS",
+  "one_line": "A 27-year-old man was found dead in a LaPlace canal following an apparent alligator attack captured on camera.",
+  "topic": "LaPlace alligator attack",
+  "waves": [
+   {
+    "at": "2026-12-29T12:16:22+00:00",
+    "headline": "LaPlace man found dead in canal after alligator attack",
+    "kind": "report",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSlNoUEFzRzBNVEQzRnhaOUZyWHg2ZkRablk1TUQ5aU1wYldOUkNYM294MTFrdEZGM0o1dTlhWTRYVHA4X0J4anZDZ0ZCa1JPQUhMRVk1UXpSbmxkWDR6UjVodkRKeVNKdGVULUdocjMxLWJlM2c0R0VtazA5anBaeWdZUVl4ZG5MSElj?oc=5",
+    "outlets": 7,
+    "size": 6,
+    "what": "Deputies have confirmed the discovery of a 27-year-old man's body in a LaPlace canal following an apparent alligator attack."
    }
   ]
  },
@@ -20719,7 +20763,7 @@
    "us-christmas-winter-storm-travel"
   ],
   "first": "2026-12-23T20:56:39+00:00",
-  "last_check": "2026-12-27T16:10:23+00:00",
+  "last_check": "2026-12-29T12:16:22+00:00",
   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQb3FHV0RzcDRBVTg3MTVEODV3cXZxZE9ZSnpydG9ldUk3b1RyMVZ6RFE0dUFMakNPeXU1emFQcGR5blZxZnVjZmVXWThNRnVvdnVfOU9TTUliemItRmJ6UGhzUXdUWVRqdmttcEV2TUtHaDVaVzhDSTRNN1RLYjM5U2wteXNtMUVQMDVmQ19mWHcwUDBqcHZnSERJR3V0Y2s?oc=5",
   "next": "power restoration updates",
   "next_date": "2026-12-28",
@@ -20836,19 +20880,29 @@
  "us-christmas-storm-travel-power-outages": {
   "added": "2026-12-25T20:54:11+00:00",
   "first": "2026-12-24T21:17:00+00:00",
-  "last_check": "2026-12-27T16:10:23+00:00",
+  "last_check": "2026-12-29T12:16:22+00:00",
   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUGVvZEo4X3VWSExmVXFGWWZPMDJlNWZybW04OTMwSEQzSW4tUVNhb1plV25USzVvRFpfYmUwZGNMSXEwWndVUEZSWWNtUGcyMWFyR3VpRVhWQWhWRFN3ZkhrYmZYZ1VWTnl3QVVUTlJlVlhPdmZGTzZSNkFpbTNucXRDX25HQURvWUJLN2ZvTXVoV2dUNmVwNnBHbWFwd0lQR3o1QkZQY016VXN4XzNKNzBfYjNhZWNKQkVN0gHAAUFVX3lxTE9qZUI5M2RhSExOWmplaEJ4TDY2LVV2YnJtakNFWWh0ZDNDbHJaNWpCbWhBWWQ2eEF4bnZyRDh6YUc4WHFndVZ6aEVVR3hTTWVhWkVRdmpMc3ptWHJrS193SkR1MEM5UE5uSnJ2U3hEc0JiUEtQT0VTTEtYZzNIbDFaeGNOX3hQekNRbXlyd2xfYUlDZlAwZE9lb2NZSi00M0p3ZHpVSVdlZ0tqZFRhbG1WMTZNd0pYUENKVFFyWDlNbg?oc=5",
-  "next": "Power restoration update",
-  "next_date": "2026-12-27",
+  "next": "Final assessment of total holiday travel disruptions",
+  "next_date": "2026-12-31",
   "niche": "WEATHER",
   "one_line": "Severe winter storms disrupted Christmas travel across the US, causing flight cancellations and leaving over 200,000 homes without power.",
   "topic": "US Christmas storm power outages travel chaos",
-  "waves": []
+  "waves": [
+   {
+    "at": "2026-12-29T12:16:22+00:00",
+    "headline": "US storm threat grows, 93,000 without power",
+    "kind": "toll",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQXUtd0c1QnhOc00tMlEyRVZmekNIZjNLcWpUR0cwNnctVUxCRi1vSUNBTVl4T2llWEtkaHVpRVowd25mMzNhWkxHUFd0WGMycXpaX2lpT29CWVdvdmV4ZTBhRkNydENmbmNiQzR3M3VwY1JUdC1KWU0yMF9FRmpDRW80RFI2STAxWmZuUHVjU1FfdTDSAaYBQVVfeXFMT1FjWlBoOWdwaXhNYkNnVFdxU191MkkwTVNDckFwS1NNdEY5VEhsVW4wNmNqQ29fa2FkbWtXZ0JxNUFCRU1aX3UxQ21VYmI2WTdGeDhiaFB1cklCdGJFV1MycDd4MmpEaXczUXRUaHEzcjc2bGdkYWo5cjBiZy1fMWdQY01ycU1vbEd4VzZKeEY1UmJZZk41Y2hLcFMzX0FKbUZURDRyUQ?oc=5",
+    "outlets": 1,
+    "size": 4,
+    "what": "The number of power outages across the US has been updated to 93,000 as the storm threat continues to evolve."
+   }
+  ]
  },
  "us-christmas-travel-chaos": {
   "added": "2026-12-25T20:54:11+00:00",
   "first": "2026-12-25T00:54:49+00:00",
-  "last_check": "2026-12-27T16:10:23+00:00",
+  "last_check": "2026-12-29T12:16:22+00:00",
   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNUGk0YTJuZGhGY2ZVLVZkams3Rk5BWm9KSC1ESE1YRVZObmItS2loVlQ0SDNlZnRmVGZjNTNOS2ZtYkRNR1owb2NtdUJ0R0kwbndqeENxeVRTeF8tQ3VKOUFZVVQ5WWpDNndiRmJRM1hqQktfZFJWNlFFNkZaMlE2RjFNTFdUaHdha2lEdklfd2txVEIxLW4ySlNOek1sb3RBcE9hOUhjR2tOTU16RHJtMU9pa1BLNDMwUkRPalc2d0U4b0JsSXVtQUozQjRMTWpJc1ZVX01HNzlWaVRuTjljQ3d2X2NrNFFOMFFNa3ZwNFBsakVn0gH6AUFVX3lxTE4yejNqYXVRRVFHSmt0TmNzVmNNRUsxZXhWa1FDTkJzQjhWUGFRY1kxR0ZEVFNoVDN2SllnZmk5cFF1bXdWaEpyb0lwOWlTVHNMMjhEbkJzQmZFUzV5QUN6ckVsLTBXX1dPU0FCYm1ETlFIc2hUbEZPTlloSWluYzFOREdVNDY3ZnJjc3JTY0xVM0F0THVYQUI3RWp3S2ZEbGloQllRNnEwbWNFQ0VkUnVnNzVER0JDem41WDQ4RzMwWXB5dy1uSjJBYzZvU20xaU9ZQXN4RmlMM213VzE0aUZfa0NlOXRhVXhMbG1ud3ZMSHg1bXNoaWJjbnc?oc=5",
   "niche": "FLIGHT",
   "one_line": "Severe Christmas storms caused 10,000 flight delays and a Delta jet to skid off a taxiway in Minneapolis.",
@@ -22121,7 +22175,7 @@
  "winter-storm-mountain-snow": {
   "added": "2026-12-21T04:04:38+00:00",
   "first": "2026-12-19T19:46:38+00:00",
-  "last_check": "2026-12-26T12:10:51+00:00",
+  "last_check": "2026-12-29T12:16:22+00:00",
   "link": "https://youtu.be/e4q0C_7u_7A",
   "niche": "WEATHER",
   "one_line": "Winter storms bring heavy snow to mountain passes and metro areas, impacting holiday travel.",
