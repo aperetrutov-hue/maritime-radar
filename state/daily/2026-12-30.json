@@ -1,11 +1,16 @@
 {
- "ai_calls": 6,
+ "ai_calls": 7,
  "alerts": [],
  "blocked": [
   {
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "U.S. strikes on Cuba raise maritime security questions"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Bulker hit running the Hormuz gauntlet while on first voyage under new owner"
   }
  ],
  "items": [
@@ -42,6 +47,55 @@
    "score": 25,
    "story": "cruise-news-roundup-dec-2026",
    "title": "Carnival Taps Natasha Bedingfield for Celebration Key New Year’s Eve Party",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "highway-accident",
+   "title": "Woman charged with DUI following two-vehicle crash in East Hampton",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "local-fire-accident",
+   "title": "Crans-Montana fire: One year on, survivors struggle to rebuild",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "highway-accident",
+   "title": "Man taken to hospital with serious injuries after collision between e-bike, vehicle in Mississauga",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "highway-accident",
+   "title": "What the Round Rock Cybercab police report reveals about the barrier crash",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "murray-river-boat-capsizing",
+   "title": "New details of Jarman Impey’s tragic boat accident emerge",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "murray-river-boat-capsizing",
+   "title": "Tributes pour in for after sports star, 31, dies in horror Christmas boat crash",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "none",
+   "title": "Patricia Stucky Obituary (2026)",
    "us": true
   }
  ],
