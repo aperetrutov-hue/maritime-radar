@@ -1,5 +1,5 @@
 {
- "ai_calls": 158,
+ "ai_calls": 164,
  "alerts": [],
  "blocked": [
   {
@@ -461,6 +461,26 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Virginia lawmakers react to military strikes on Cuba"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Indian Seafarer Killed In Drone Strike On Antigua & Barbuda-Flagged Vessel"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Indian sailor killed in drone attack on ship: Minister - Region"
+  },
+  {
+   "conf": 85,
+   "reason": "Attack on a vessel in a conflict-prone region",
+   "title": "Indian seafarer killed in attack on vessel near UAE"
+  },
+  {
+   "conf": 90,
+   "reason": "Military operations",
+   "title": "Former Luzerne County resident recounts spotting military vessel days before US strikes on Cuba"
   }
  ],
  "items": [
@@ -1925,6 +1945,69 @@
    "score": 75,
    "story": "schooner-maine-rescue",
    "title": "3 people, 2 dogs rescued off Rockland after historic sailboat runs aground in storm",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "coast-guard-rescue-operation",
+   "title": "3 people, 2 dogs rescued after boat runs aground during nor'easter in Rockland",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "deep-sea-biology-report",
+   "title": "Yu Kai Tan went down in a submersible off Curaçao and found that carrier snails choose the objects they attach to their shells",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "murray-river-boat-capsizing",
+   "title": "Police Recover Jarman Impey’s Body After Murray River Boat Capsizes: 49 outlets compared",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "murray-river-boat-capsizing",
+   "title": "Jarman Impey Dies After Murray River Capsize as Divers Recover His Body, Reports Say",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 70,
+   "story": "murray-river-boat-capsizing",
+   "title": "‘You were like a son’: Heartbreaking tributes flow for AFL star Jarman Impey after Murray River tragedy",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 70,
+   "story": "murray-river-boat-capsizing",
+   "title": "Hawthorn star Jarman Impey, 31, dies after boat capsizes on Murray River",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 70,
+   "story": "schooner-roseway-water-ingress",
+   "title": "Roseway Grounded",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 80,
+   "story": "schooner-roseway-water-ingress",
+   "title": "Coast Guard rescues 3 people and 2 dogs from leaky schooner off Maine coast",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 70,
+   "story": "schooner-roseway-water-ingress",
+   "title": "Schooner Roseway grounded during storm",
    "us": true
   }
  ],

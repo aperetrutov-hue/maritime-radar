@@ -1,14 +1,14 @@
-# News board — Tue 29 Dec 15:15 Vilnius
+# News board — Tue 29 Dec 15:45 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## CELEB
 - **49** 🇺🇸 **Death of Daniel Lillford** — Trailer Park Boys actor Daniel Lillford, known for playing Private Leslie Dancer, has died at age 80.
   - Angle: Trailer Park Boys actor Daniel Lillford dies on Christmas Day · Show: photos
-  - 11 outlets · first report 17 h ago · [news](https://news.google.com/rss/articles/CBMivAFBVV95cUxPMG14Tk1uNUJYZVVfbUx3ZWk2MnlDOE1KWm9qRlhHMFdJWmllNEJfWlZaeE9WMmI2emxtaVIxMndCc083YmtxYW8tTkRyZVRVWHRxWFRTc3hYUDFWWlRnOHItOTlrQV9Gb2pqMkFDZ2dqX1B1amZ5aE5lck5zT3RhV29lWkRPRGJuNmc4NS1BN19iOE5PQTExWlFHVEJ6U1VKaUhJVUV4cGNhV3ZjdkpMUTFEN1BncjlMZi1LSQ?oc=5)
+  - 11 outlets · first report 18 h ago · [news](https://news.google.com/rss/articles/CBMivAFBVV95cUxPMG14Tk1uNUJYZVVfbUx3ZWk2MnlDOE1KWm9qRlhHMFdJWmllNEJfWlZaeE9WMmI2emxtaVIxMndCc083YmtxYW8tTkRyZVRVWHRxWFRTc3hYUDFWWlRnOHItOTlrQV9Gb2pqMkFDZ2dqX1B1amZ5aE5lck5zT3RhV29lWkRPRGJuNmc4NS1BN19iOE5PQTExWlFHVEJ6U1VKaUhJVUV4cGNhV3ZjdkpMUTFEN1BncjlMZi1LSQ?oc=5)
 - **49** 🇺🇸 **Death of Eve Brenner** — Veteran actress Eve Brenner, known for her roles in Star Trek and The Great Mouse Detective, has died at 101.
   - Angle: Star Trek and Disney actress Eve Brenner dies at 101 · Show: photos of actress
-  - 32 outlets · first report 18 h ago · [news](https://news.google.com/rss/articles/CBMixwFBVV95cUxQY2E5NHIwX3JBc25jcDJya2RNSlMwbkpDQzlKQWR5NnBaRW0wQTZYQTVXMDBZOUgtbzJNT3Z1elBHRmxqMExtUzZJVTdBcTIwWDJka0diMklNOUFvQnJpUXBtQ1hsTUhpbVNvODZnNUlzSmlNVEJlWVVaUzh6MTVSajV1a0p5cGNMMnA1OXNoVTFFUUFpNkltVS1RU0IwajE4ZTNwN0M0c3JvZDIwY1VVOXBxbGJqVWtlR1Q3QThyNGtfbGk4X2Zn?oc=5)
+  - 32 outlets · first report 19 h ago · [news](https://news.google.com/rss/articles/CBMixwFBVV95cUxQY2E5NHIwX3JBc25jcDJya2RNSlMwbkpDQzlKQWR5NnBaRW0wQTZYQTVXMDBZOUgtbzJNT3Z1elBHRmxqMExtUzZJVTdBcTIwWDJka0diMklNOUFvQnJpUXBtQ1hsTUhpbVNvODZnNUlzSmlNVEJlWVVaUzh6MTVSajV1a0p5cGNMMnA1OXNoVTFFUUFpNkltVS1RU0IwajE4ZTNwN0M0c3JvZDIwY1VVOXBxbGJqVWtlR1Q3QThyNGtfbGk4X2Zn?oc=5)
 - **49** 🇺🇸 **Zac Brown and Kendra Scott split** — Zac Brown and Kendra Scott have split up just months after their wedding ceremony.
   - Angle: Zac Brown and Kendra Scott split after months of marriage · Show: celebrity couple photos
   - 3 outlets · first report 18 h ago · [news](https://www.tmz.com/2026/12/28/zac-brown-and-kendra-scott-split/)

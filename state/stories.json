@@ -3156,21 +3156,23 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-29T11:56:51+00:00",
+  "brk_at": "2026-12-29T13:45:05+00:00",
   "brk_score": 65,
+  "checked_old": null,
   "eff": 65,
   "first_seen": "2026-12-28T23:45:12+00:00",
   "headlines": [
    "watch this rescue mission",
    "Italian firefighters rescue climbers stranded on mountains",
-   "3 people, 2 dogs rescued after sailboat runs aground in Rockland"
+   "3 people, 2 dogs rescued after sailboat runs aground in Rockland",
+   "3 people, 2 dogs rescued after boat runs aground during nor'easter in Rockland"
   ],
   "hot": null,
-  "last_seen": "2026-12-29T11:56:51+00:00",
+  "last_seen": "2026-12-29T13:45:05+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPXzF0XzR0Zkg2MzdVd1J2WTA3ZFJLMUNWNl9MN1lYaGR3VVlqblpfbzJ1bG5VQl9zV1ozZktuLTBLX09SZ0ZaR0hyVGdhcWY3c2tLRUlDNkY3M1FMZGY0ajFjZVozWkxzVlVGWDgwYTJmTUZZWVU0VzIzaEFjU1ZiVy1CSFI0eUZuWVZtWVpzZ1ZnTkFPNmFobGg5Rmt6LXBjaFRpWk82V1pxNFJfcTZ2RHQwTG5WQzB0cEt5Q2p5YzVUTkZtanAteVlya1c3R0lxdW5VWENQWEQzNTN1c3VnT2ZKbzlKSzBzLVNyUlBQdWZaRUtMejVOMGJ2eXo?oc=5",
-   "published": "2026-12-29T11:50:00+00:00",
-   "title": "3 people, 2 dogs rescued after sailboat runs aground in Rockland"
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZjUtVEZZNFp3NXVmZ01FZFlBY1ZEM2ZVOWhnOU44U2MwbGIwZmZVVFdvd2t6dXdQU1F1V085YXFMVWJORjZzMlZZei10ZHptYklMZXZFRlFlLWpBcnEwS0ZtTU1aUFpaRnpWaHd0M2dSYTFXM2xYYUdZYkpJakVIYk5PRmpLVnUtbHA2eEw4M1NnM2hNTWR5ZnlWT1g1bkV3cHdrdy05V3AyYkd3OVBEeGk0WnQybk8yeTFvenFFeFZBRkd0aGNr?oc=5",
+   "published": "2026-12-29T13:40:32+00:00",
+   "title": "3 people, 2 dogs rescued after boat runs aground during nor'easter in Rockland"
   },
   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOek1aaFlraGFVX0lqbGJPQWozVkRObGZMNE9uZm9Pa3JMbDE5WUdVVEEwcGNsZ1RfbjhrdGNmSjlKTDExQTcxWGVrbUx4QVFiMWNVTFM0VFVjNGhLV0ZjLTNwVWo4ZEhNOE1iTWZxYXZiNURlc3Y5cU1rT3dpdUYyR2V3MXFNZzBkYktkcXk4NzFqWVY5?oc=5",
   "names": [],
@@ -3180,12 +3182,18 @@
     "published": "2026-12-29T11:50:00+00:00",
     "source": "newscentermaine.com",
     "trade": false
+   },
+   {
+    "published": "2026-12-29T13:40:32+00:00",
+    "source": "WGME",
+    "trade": false
    }
   ],
   "score": 65,
   "sources": [
    "NewsBreak: Local News & Alerts",
-   "newscentermaine.com"
+   "newscentermaine.com",
+   "WGME"
   ],
   "title": "watch this rescue mission",
   "topic": "Coast Guard rescue",
@@ -4262,24 +4270,26 @@
    "At cold seeps in Pacific trenches, tube worms and mussels live crammed together at up to 5,000 per square meter",
    "Thomas Pesquet on a new underwater lunar adventure",
    "Exploring deep-sea habitats",
-   "Two protected Marshall Islands atolls reveal a remarkable wealth of tropical ocean life"
+   "Two protected Marshall Islands atolls reveal a remarkable wealth of tropical ocean life",
+   "Yu Kai Tan went down in a submersible off Curaçao and found that carrier snails choose the objects they attach to their shells"
   ],
   "hot": null,
-  "last_seen": "2026-12-28T15:17:26+00:00",
+  "last_seen": "2026-12-29T13:45:05+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZjhLLUlfQXV2QlFYb0c1WkkxMDZUOGNpb3dUc1Z3eXZkUTdNNzZCNGcyZW03Sy1hUTU1QjFJNjE2anpQazNQVXl6ekJ3eTlyYmpPOFlzUTBibWg1TmZZOWx5VzVGcmlvOUNiNXBNRXJkYUtGb1piX05DU3N2aE9WMmlYZnVobmFxa1NVZVByaUdnZWxDbnVPejFscFRHTFBSU0xNUnJEMUs4eHJONHp2S192MFAxdWZGcFhsRXhpdjBWZ0J1?oc=5",
-   "published": "2026-12-28T15:07:00+00:00",
-   "title": "Two protected Marshall Islands atolls reveal a remarkable wealth of tropical ocean life"
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNejRoRko4ZjVMNV83bFdsN2YzRjBJdGtHYldmVnpPVS1ITDVhTjdoZk1PNHB5Zjg0dmlaWmppSzlLczVzci1FRUNjbllVdWZjVlVXWjNiVWpESGtVcDBqb3RiTU1ieXRiUmh3aURqZUhReW9JdTkxYVhrVHJmMVVfOTZxX2ducUt5QWN3czY4cXBKb203R0FVNlVjUFl5TnQ4SFNoV2pn?oc=5",
+   "published": "2026-12-29T13:34:00+00:00",
+   "title": "Yu Kai Tan went down in a submersible off Curaçao and found that carrier snails choose the objects they attach to their shells"
   },
   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSXR6VVg0S3ZiejNodTFWR3kteDBCN29oWDItMUxCVldWQTZvMlpxYThfaExSZnJEcEQ4M1hyRUphNUlpN2xkRDFKNktURmlIMHZ1MHVWWmgwd0NzV0dUTTAxZTlhQnN4MkxkLW50X2x2Z0lFcnZMU2ZaUEFWZVdQME93?oc=5",
   "names": [
-   "Thomas Pesquet"
+   "Thomas Pesquet",
+   "Yu Kai Tan"
   ],
   "one_line": "Researchers are conducting explorations of deep-sea habitats.",
   "recent": [
    {
-    "published": "2026-12-28T15:07:00+00:00",
-    "source": "The Brighter Side of News",
+    "published": "2026-12-29T13:34:00+00:00",
+    "source": "ECOticias.com",
     "trade": false
    }
   ],
@@ -4288,7 +4298,8 @@
    "AOL.com",
    "ESA",
    "China Daily Global Edition",
-   "The Brighter Side of News"
+   "The Brighter Side of News",
+   "ECOticias.com"
   ],
   "title": "Exploring deep-sea habitats",
   "topic": "Deep sea tube worms",
@@ -8815,25 +8826,25 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-29T11:47:08+00:00",
+  "brk_at": "2026-12-29T13:45:05+00:00",
   "brk_score": 100,
   "checked_old": null,
   "eff": 65,
   "first_seen": "2026-12-28T21:38:16+00:00",
   "headlines": [
-   "When does the Murray River search resume? Search for missing man near Torrumbarry due back on Tuesday",
-   "Is the Murray River in NSW or Victoria? Why NSW Police are leading the Torrumbarry boat search",
-   "Who Was Jarman Impey? AFL Star's Death Confirmed In Boat Tragedy As Wife's Devastating Photo Emerges",
-   "Hawthorn star Jarman Impey dies after Murray River boat capsizes",
    "Video: Boat of Jarman Impey that was reportedly capsized in Murray River",
-   "Video: AFL star Jarman Impey takes his boat out for fun on the water"
+   "Video: AFL star Jarman Impey takes his boat out for fun on the water",
+   "Police Recover Jarman Impey’s Body After Murray River Boat Capsizes: 49 outlets compared",
+   "Jarman Impey Dies After Murray River Capsize as Divers Recover His Body, Reports Say",
+   "‘You were like a son’: Heartbreaking tributes flow for AFL star Jarman Impey after Murray River tragedy",
+   "Hawthorn star Jarman Impey, 31, dies after boat capsizes on Murray River"
   ],
   "hot": "murray-river-boat-capsizing",
-  "last_seen": "2026-12-29T11:47:08+00:00",
+  "last_seen": "2026-12-29T13:45:05+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOei1EVlJXR0RLV1dsdDlkRlVaTEcwWVZUVEJLRVBNZS1tQzgwREVwVkwtWGd2N1hueWNqUUNVNDk5eVl5Ui1vRHY2b1VDanhSa1RLbTFBU3ZGWVlSZFZWcEROU0lDa3JWMlc0VmNoTGhqaWU2M1EwMFRpWFJRdTVZVFRjUFdmVlA4OWkzMFZXR0t5XzNJbmEzaENTbU1OdHFfS1pkb3QxZk1NcW0wTGtPZFJlSlpDX29EWS15RjE3MnlBYVBiQU54Vml3cnVsbWdERFN5V29QVEtsZHlMWUJfTDQwTlc1cm5YbmwyNWtSTXZZN29hODdVOU9uTm8zOEU4NkU1OXRR?oc=5",
-   "published": "2026-12-29T11:34:26+00:00",
-   "title": "Family’s heartache as wreckage of Impey’s boat revealed"
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSWNnazBSbVZwQ19uZTVMWGpaT21hWTJkeFhvVUNLOXJhbFQ1c0FkZEFaN3ZhMmJmQU9WNVh2ODNza0dkQldyVkJZWHYzMGE3dFN6el9kVHBJbXBIWEktNG9oNlZ0bFlTcVAyM0RWcXhrem5aeVd4UmhDMUFSekp4RGcwQV91RTRzNlpBQktEUldpMV90S3BXT1VkQnRLYkdGYk5Qd2ItMGJaTnpPc3hSYjROcUxyb181?oc=5",
+   "published": "2026-12-29T13:11:21+00:00",
+   "title": "Jarman Impey Dies After Murray River Capsize as Divers Recover His Body, Reports Say"
   },
   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQS05pdVU2VUZnS3ZERzdmTWJmbGxjc1dfMWpDU3FicDd3UERidFRUbzJVcC1odHppMTFxZExrM1VBVEJrbnU2bDBoOTh5WjBkUkhQWG55Q1NEcmR2ZU1qZlNoTHA1UWx2M0djWkdwQWFqNnZpb21qU1lLbHp1ZHRpZ1pIY283TkhLRy15NE8wTWdvNjZNZTBlMjhZTnAydm1qSVpMTXNEemJRSm5NR1hNQUN2aUFrT0RFdjU5SVRSMHU?oc=5",
   "names": [
@@ -8848,16 +8859,6 @@
     "trade": false
    },
    {
-    "published": "2026-12-29T00:28:40+00:00",
-    "source": "WAtoday",
-    "trade": false
-   },
-   {
-    "published": "2026-12-29T01:08:42+00:00",
-    "source": "Nine.com.au",
-    "trade": false
-   },
-   {
     "published": "2026-12-29T03:13:09+00:00",
     "source": "The Canberra Times",
     "trade": false
@@ -8865,11 +8866,6 @@
    {
     "published": "2026-12-29T08:00:35+00:00",
     "source": "9Now",
-    "trade": false
-   },
-   {
-    "published": "2026-12-28T23:56:48+00:00",
-    "source": "News.com.au",
     "trade": false
    },
    {
@@ -8898,33 +8894,8 @@
     "trade": false
    },
    {
-    "published": "2026-12-29T01:43:57+00:00",
-    "source": "Zero Hanger",
-    "trade": false
-   },
-   {
-    "published": "2026-12-29T01:10:00+00:00",
-    "source": "National Indigenous Times",
-    "trade": false
-   },
-   {
     "published": "2026-12-29T03:05:32+00:00",
     "source": "CODE Sports",
-    "trade": false
-   },
-   {
-    "published": "2026-12-29T00:48:28+00:00",
-    "source": "The Daily Telegraph",
-    "trade": false
-   },
-   {
-    "published": "2026-12-29T00:41:58+00:00",
-    "source": "Gold Coast Bulletin",
-    "trade": false
-   },
-   {
-    "published": "2026-12-29T01:18:03+00:00",
-    "source": "2GB",
     "trade": false
    },
    {
@@ -8933,21 +8904,33 @@
     "trade": false
    },
    {
-    "published": "2026-12-29T01:02:20+00:00",
-    "source": "Periskopi",
+    "published": "2026-12-29T08:04:32+00:00",
+    "source": "Daily Mail",
     "trade": false
    },
    {
-    "published": "2026-12-29T08:04:32+00:00",
-    "source": "Daily Mail",
+    "published": "2026-12-29T12:21:39+00:00",
+    "source": "NewsCord",
+    "trade": false
+   },
+   {
+    "published": "2026-12-29T13:11:21+00:00",
+    "source": "Around Prague",
+    "trade": false
+   },
+   {
+    "published": "2026-12-29T07:09:36+00:00",
+    "source": "News24",
+    "trade": false
+   },
+   {
+    "published": "2026-12-29T12:43:08+00:00",
+    "source": "Social News XYZ",
     "trade": false
    }
   ],
   "score": 100,
   "sources": [
-   "The West Australian",
-   "Sport Nation",
-   "ABC News & Headlines – Australian Broadcasting Corporation",
    "7NEWS",
    "The Courier | Ballarat, VIC",
    "Herald Sun",
@@ -8984,7 +8967,10 @@
    "National Indigenous Times",
    "BollywoodShaadis",
    "Periskopi",
-   "Daily Mail"
+   "Daily Mail",
+   "NewsCord",
+   "Around Prague",
+   "Social News XYZ"
   ],
   "title": "Video: Boat of Jarman Impey that was reportedly capsized in Murray River",
   "topic": "Murray River boat capsize",
@@ -11431,48 +11417,60 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-28T22:46:45+00:00",
-  "brk_score": 75,
+  "brk_at": "2026-12-29T13:45:05+00:00",
+  "brk_score": 80,
   "checked_old": null,
   "eff": 75,
   "first_seen": "2026-12-22T14:47:30+00:00",
   "headlines": [
-   "Coast Guard clears Roseway schooner to sail after temporary repairs",
-   "Historic schooner Roseway relocates to Rockland ahead of storm",
-   "Maine Schooner Roseway Captain Accuses Helper Of Stealing Dinghy Amid Derelict Vessel 's Troubled Sail Home",
    "Still Alive! Roseway Survives Gale in South End",
    "Shipyard Owner Says He Will Help Save the Roseway, but ‘the Community’ Must Step Up",
-   "Concerns rise for schooner Roseway as Maine braces for another storm"
+   "Concerns rise for schooner Roseway as Maine braces for another storm",
+   "Roseway Grounded",
+   "Coast Guard rescues 3 people and 2 dogs from leaky schooner off Maine coast",
+   "Schooner Roseway grounded during storm"
   ],
   "hot": "schooner-roseway-water-ingress",
-  "last_seen": "2026-12-28T22:46:45+00:00",
+  "last_seen": "2026-12-29T13:45:05+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQ2RHclc2QU1JRWFLb0RxNjRfeDgxNlZUbFQtZWhQYTlNVEtaa05ZeEh4bnJpU0c5THlkYXVQZEJ2blRMdzB3dWhUQkJTNHRlLWRfXzFqUGViRWttdHVkcGFFQm4xUXJDWGVkNUlvNEFxeG5fUnhMeW1VWWk5ay1yQkVPN0diaW03eDE5RHBvMGJaTDQ?oc=5",
-   "published": "2026-12-28T21:51:00+00:00",
-   "title": "Concerns rise for schooner Roseway as Maine braces for another storm"
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOTjFuVHJULWZmemJ0NzFsZTJNY3BIUDlQVy1vRXd1cEFhdUdQdll1UGJYaFlPOTJXd002WlNnZ0prbzlvTDV5Nkt0cUtDVzltUmxBb1NlbW9IbWdhZjdHMVBVd0dKZ25fdXltZ2Z3NU1aRFQ0a3VxLVBmS2k1TVc3U19jUjB3aEpJUVhzZGNOREpPRllfZjRZeGdZbUNEa1FCc2VoMFFfZW5POFNUeG5TZXlrZ3BSVUJ6UHE1c3U0WVN2eDA3clE?oc=5",
+   "published": "2026-12-29T13:40:25+00:00",
+   "title": "Coast Guard rescues 3 people and 2 dogs from leaky schooner off Maine coast"
   },
-  "link": "https://loosecannon.substack.com/p/roseway-in-rockport-the-next-24-hours",
+  "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOTjFuVHJULWZmemJ0NzFsZTJNY3BIUDlQVy1vRXd1cEFhdUdQdll1UGJYaFlPOTJXd002WlNnZ0prbzlvTDV5Nkt0cUtDVzltUmxBb1NlbW9IbWdhZjdHMVBVd0dKZ25fdXltZ2Z3NU1aRFQ0a3VxLVBmS2k1TVc3U19jUjB3aEpJUVhzZGNOREpPRllfZjRZeGdZbUNEa1FCc2VoMFFfZW5POFNUeG5TZXlrZ3BSVUJ6UHE1c3U0WVN2eDA3clE?oc=5",
   "names": [
    "Roseway"
   ],
-  "one_line": "The schooner Roseway is facing critical conditions in Rockport harbor due to an incoming winter storm.",
+  "one_line": "The Coast Guard rescued three people and two dogs from the schooner Roseway off the coast of Maine.",
   "recent": [
    {
-    "published": "2026-12-28T21:51:00+00:00",
-    "source": "WABI",
+    "published": "2026-12-29T11:20:00+00:00",
+    "source": "Midcoast Villager",
+    "trade": false
+   },
+   {
+    "published": "2026-12-29T13:40:25+00:00",
+    "source": "Bangor Daily News",
+    "trade": false
+   },
+   {
+    "published": "2026-12-29T12:41:00+00:00",
+    "source": "foxbangor.com",
     "trade": false
    }
   ],
-  "score": 75,
+  "score": 80,
   "sources": [
    "WMTW",
    "Loose Cannon",
    "The Maine Wire",
    "WHDH",
    "WABI",
-   "Midcoast Villager"
+   "Midcoast Villager",
+   "Bangor Daily News",
+   "foxbangor.com"
   ],
-  "title": "Roseway in Rockport: The Next 24 Hours Are Critical",
+  "title": "Coast Guard rescues 3 people and 2 dogs from leaky schooner off Maine coast",
   "topic": "Schooner Roseway water ingress",
   "us": true
  },
