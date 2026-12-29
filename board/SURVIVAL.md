@@ -1,4 +1,4 @@
-# News board — Tue 29 Dec 17:42 Vilnius
+# News board — Tue 29 Dec 18:12 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -11,7 +11,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 2 outlets · first report 37 h ago · [news](https://news.google.com/rss/articles/CBMipgFBVV95cUxQRmJkUzVzRGlxNElJVzYxZVdBQ1BGWHdtT3RLSThjT0NlU1IxdlJtZGI3dFZHQk8xUW96Nm8wVDNDaXFDakRkc2JDcnhFaFd3ZF83ZW52bHBmWFBlUE1sU3JBd2RkUXdiVzZLdWxWdG5BU081YWpET3FlS056WkExUGZnUTJfc3BveTczSVNsU0h2bmJvemlvMlMtMlYwQm9GdHlZLTF3?oc=5)
 - **49** 🇺🇸 **Big Sur sneaker wave death** — A Central Valley man died after being swept into the ocean by a sneaker wave in Big Sur.
   - Angle: Central Valley man swept into ocean by sneaker wave in Big Sur · Show: search area photos
-  - 2 outlets · first report 19 h ago · [news](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQVTg5NVNNelpwVFdKVUpKU2tfeEhhdWRabVlvTi0zUDRrZDdHc3pvQUhGXzlvR2NVTllNS2hYV0Exd0ktQVo5OVo5aWMxNFQ2bHFjdmtWV2hxTHdNc2JtNVFpT3ZqNF8yU1FTalRheU1JZm51OVJpY2piOVFKX1lueC1EVzY3b1RZUVJHMHJaczN3Rzh3dUJtUTZUMTFzRHdEdC1Pa3VyTFZGeUt4RnhiYVRjTW9WMEQxY3h1LVBxTEgxM0JNWTllSXcyRlZPMXg1N04wTE9PX08xZXZGa0duZ0VRcTFfZ2s0?oc=5)
+  - 2 outlets · first report 20 h ago · [news](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQVTg5NVNNelpwVFdKVUpKU2tfeEhhdWRabVlvTi0zUDRrZDdHc3pvQUhGXzlvR2NVTllNS2hYV0Exd0ktQVo5OVo5aWMxNFQ2bHFjdmtWV2hxTHdNc2JtNVFpT3ZqNF8yU1FTalRheU1JZm51OVJpY2piOVFKX1lueC1EVzY3b1RZUVJHMHJaczN3Rzh3dUJtUTZUMTFzRHdEdC1Pa3VyTFZGeUt4RnhiYVRjTW9WMEQxY3h1LVBxTEgxM0JNWTllSXcyRlZPMXg1N04wTE9PX08xZXZGa0duZ0VRcTFfZ2s0?oc=5)
 - **45** 🎥 **Italian mountain rescue** — Four climbers were airlifted to safety by rescue crews in the Italian mountains.
   - Angle: Dramatic helicopter rescue of four climbers in Italian mountains · Show: helicopter rescue video
   - 2 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbGJCc1RIbVN6MlMtMDhmY3JCbEFvTHZ3a1pseTVYT0FSbW9DSmRMZy1XY1MxNGNDT3AzQm01ODVqZ3BodlV1SjdvTUc1Z25lVE10aU5mMjFmc1p6UVdrcVJKMTVTWkE5a0pQQkZPT3NCTXBtNkNwcmZHQW82UHNqc01GcjJLZWxwUi1RUU9pamt5TTZ5eWk0cElURDFQbGlsLXV2YjlDLUJqNHM5Vk5pR3F3YnhPSkN6TlFB?oc=5)

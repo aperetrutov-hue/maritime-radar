@@ -1,5 +1,5 @@
 {
- "ai_calls": 197,
+ "ai_calls": 204,
  "alerts": [],
  "blocked": [
   {
@@ -2309,6 +2309,13 @@
    "score": 75,
    "story": "seoul-ship-collision-spill",
    "title": "Oil From Jindo Ship Collision Reaches Jeju Coast; Civilians, Authorities and Military Mobilize for Cleanup",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "indonesia-ferry-capsizes",
+   "title": "IMO honors PCG marshals over Basilan ferry rescue",
    "us": false
   }
  ],
