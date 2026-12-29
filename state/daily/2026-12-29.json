@@ -1,5 +1,5 @@
 {
- "ai_calls": 258,
+ "ai_calls": 259,
  "alerts": [],
  "blocked": [
   {
@@ -606,6 +606,11 @@
    "conf": 90,
    "reason": "Connected to armed conflict and military strikes in Cuba region affecting maritime routes.",
    "title": "LNG Tankers Turn Away From Florida Straits After Strikes on Cuba"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Carnival and Celebrity cruise ships reroute away from Cuba following reported US military strikes"
   }
  ],
  "items": [
@@ -2939,6 +2944,13 @@
    "story": "shipwreck-oil-pollution",
    "title": "Scuttled ship shows signs of life months after sinking, as fish return",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "local-fire-accident",
+   "title": "Jet ski fire breaks out at Fort Myers Sun Sports, no injuries reported",
+   "us": true
   }
  ],
  "learned": [

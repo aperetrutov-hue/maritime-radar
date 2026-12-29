@@ -1441,57 +1441,6 @@
   "topic": "Burning tanker crew rescue",
   "us": true
  },
- "busan-fishing-boat-sinking": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-22T20:49:06+00:00",
-  "brk_score": 65,
-  "checked_old": null,
-  "eff": 6,
-  "first_seen": "2026-12-22T18:12:40+00:00",
-  "headlines": [
-   "South Korean fishing vessel sinks after collision off Busan coast",
-   "South Korean fishing boat sinks after collision near Busan, eight crew rescued [VIDEO]",
-   "South Korea Fishing Boat Sinks After Collision Near Busan"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-22T20:49:06+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9TWlBJR19TYmV5VFJqOHNQdU1sSzJXUzR1UmpjdFhPaVk5ekphVW1yU3J0OGRCSHkzZ242azducTFTczN1MFlheHVhVEl6amRNVDhTaQ?oc=5",
-   "published": "2026-12-22T19:56:19+00:00",
-   "title": "South Korean fishing boat sinks after collision near Busan, eight crew rescued [VIDEO]"
-  },
-  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQN2ttYlZmVFlfX25QVk5uQXJDTzR4LXJIUDFfOFJobndZXzJZT2lOcUt6QmRsRl9OQ1hUOXgyYVhvZDg1WGRZY21iVzdpZzJ0UU1SY1FXblQyS3poUWJYQXl2SzhCYjFxa1pBejBZYnNDNGlYRGZBbkNUNC01aWI0WEx3Z3E1cGxaM1FCTUJ2LWIyTFVNVTJURmk3dzBLc3RKRDlOSA?oc=5",
-  "names": [],
-  "one_line": "A South Korean fishing vessel has sunk following a collision off the coast of Busan.",
-  "recent": [
-   {
-    "published": "2026-12-22T17:36:32+00:00",
-    "source": "De Último Minuto",
-    "trade": false
-   },
-   {
-    "published": "2026-12-22T19:56:19+00:00",
-    "source": "AzerNews",
-    "trade": false
-   },
-   {
-    "published": "2026-12-22T18:51:54+00:00",
-    "source": "International Business Times",
-    "trade": false
-   }
-  ],
-  "score": 65,
-  "sources": [
-   "De Último Minuto",
-   "AzerNews",
-   "International Business Times"
-  ],
-  "title": "South Korean fishing vessel sinks after collision off Busan coast",
-  "topic": "Fishing boat sinks Busan",
-  "us": false
- },
  "cachar-tanker-motorcycle-collision": {
   "alerted": null,
   "big_sent": false,
@@ -7346,15 +7295,15 @@
   "eff": 65,
   "first_seen": "2026-12-27T10:38:15+00:00",
   "headlines": [
-   "Man airlifted with burns after shed fire near Clinton",
    "Innisfil home is a total loss, engulfed in flames",
    "Like something out of a movie; cat rescued from tree has happy ending",
    "Sault man accused of setting fire to restroom garbage can",
    "Suspect sought in suspicious fire in Huntsville, Ont.",
-   "Smoke detector credited after pellet stove fills King Ferry home with smoke"
+   "Smoke detector credited after pellet stove fills King Ferry home with smoke",
+   "Jet ski fire breaks out at Fort Myers Sun Sports, no injuries reported"
   ],
   "hot": null,
-  "last_seen": "2026-12-29T19:46:42+00:00",
+  "last_seen": "2026-12-29T20:54:52+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNkNrZkVlYV9IdlVGbmlFQ2ktTWxsVVRpU2I4ZzhweTZadVFVMGhxU3FvVFlweHBOZmtkUVhQQkNDOWpib1MzejBqM0czWlVoR0lGb0tZSFlFQlhyTGJJSEdhZzIzWGFleHFDOFBwaFhpSi1XUkVLaFBvOXFYTExoay15OTZLeUpaRVp4VTNKdVZDekE1cEhnLUh3b0FSbXllSURZZkRhWllabndjX0NFLUt1dHAyc1U?oc=5",
    "published": "2026-12-29T19:43:53+00:00",
@@ -13935,44 +13884,6 @@
   "title": "This Huge Fire in Wildberries Russia Looks Like the Apocalypse",
   "topic": "Wildberries warehouse fire",
   "us": false
- },
- "wilson-sons-ws-canopus-tugboat-delivery": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -29,
-  "first_seen": "2026-12-21T22:38:22+00:00",
-  "headlines": [
-   "Wilson Sons Delivers WS Canopus Tugboat",
-   "Master Boat Builders Successfully Launches C Haden Towboat"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-22T20:49:06+00:00",
-  "latest": {
-   "link": "https://www.marinelink.com/news/master-boat-builders-successfully-545290",
-   "published": "2026-12-22T20:38:28+00:00",
-   "title": "Master Boat Builders Successfully Launches C Haden Towboat"
-  },
-  "link": "https://www.marinelink.com/news/master-boat-builders-successfully-545290",
-  "names": [
-   "WS Canopus",
-   "C Haden"
-  ],
-  "one_line": "Master Boat Builders has launched the new RApport 3000-class escort tug C Haden.",
-  "recent": [
-   {
-    "published": "2026-12-22T20:38:28+00:00",
-    "source": "MarineLink",
-    "trade": true
-   }
-  ],
-  "score": 30,
-  "sources": [
-   "MarineLink"
-  ],
-  "title": "Master Boat Builders Successfully Launches C Haden Towboat",
-  "topic": "Wilson Sons tugboat delivery",
-  "us": true
  },
  "wind-turbine-ship-allision-england": {
   "alerted": null,
