@@ -1,5 +1,5 @@
 {
- "ai_calls": 263,
+ "ai_calls": 264,
  "alerts": [],
  "blocked": [
   {
@@ -616,6 +616,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Drone Attack Kills Indian Seafarer in Strait of Hormuz"
+  },
+  {
+   "conf": 100,
+   "reason": "Tankers diverting due to US military strikes on Cuba.",
+   "title": "Two LNG Tankers Divert Away From Florida Straits After U.S. Strikes on Cuba"
   }
  ],
  "items": [
@@ -2955,6 +2960,27 @@
    "score": 25,
    "story": "local-fire-accident",
    "title": "Jet ski fire breaks out at Fort Myers Sun Sports, no injuries reported",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "schooner-maine-rescue",
+   "title": "Coast Guard rescues 3 people from historic schooner in Rockland during nor'easter",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "local-fire-accident",
+   "title": "Basement flooding and fire alarm on Alpha Ave, Groton CT",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "abandoned-boat-recovery",
+   "title": "1973 Ford Galaxie 500 Recovered After 40 Years Under Water",
    "us": true
   }
  ],
