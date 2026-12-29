@@ -1,5 +1,5 @@
 {
- "ai_calls": 249,
+ "ai_calls": 250,
  "alerts": [],
  "blocked": [
   {
@@ -596,6 +596,11 @@
    "conf": 100,
    "reason": "Military procurement",
    "title": "Bangladesh Orders Six T129 ATAK Helicopters from Türkiye"
+  },
+  {
+   "conf": 80,
+   "reason": "Disposal of historical naval ordnance (sea mine).",
+   "title": "Royal Navy robot destroys Dorset sea mine in first"
   }
  ],
  "items": [
@@ -2852,6 +2857,20 @@
    "story": "shipyard-fire",
    "title": "Fire breaks out aboard Oceania Sonata at Fincantieri's Marghera/Venice shipyard",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "prestige-oil-spill-settlement",
+   "title": "The Prestige case closes with an out-of-court settlement 24 years after the accident",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "fishing-boat-adrift-rocks",
+   "title": "ROUGH RIDE: Powerful winds from Monday’s nor’easter sent a fishing boat adrift before it came to rest on rocks along the South Shore.",
+   "us": true
   }
  ],
  "learned": [
