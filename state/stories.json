@@ -323,44 +323,6 @@
   "topic": "Subsea infrastructure installation",
   "us": false
  },
- "american-heritage-lawsuit": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -9,
-  "first_seen": "2026-12-22T07:55:30+00:00",
-  "headlines": [
-   "American Heritage crew member sues American Cruise Lines",
-   "american heritage salvage.0003.jpg"
-  ],
-  "hot": "american-heritage-new-orleans",
-  "last_seen": "2026-12-22T21:32:23+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUDkxSXJhWDZCS3IxelhkaEhpbXAzcVpmaDYwWWNKNEJFN21LeE5YZjVzaDFuWksxdzJNSkl6Q0RwbkRPS1BiR2hCbHM3UjkxNmNGYjFwSUdZdVhURFg5ZmZGZFEtdS1yTjV0OUd2VUJ3UXNQR0ZTZUF2azAzLUVhdjd4eHBoVzRMUHBPOVhLYnZvTFRLZC1RYnVQUDZFclVmTXlITXN3?oc=5",
-   "published": "2026-12-22T15:45:06+00:00",
-   "title": "american heritage salvage.0003.jpg"
-  },
-  "link": "https://insurancemarinenews.com/insurance-marine-news/american-heritage-crew-member-sues-american-cruise-lines/",
-  "names": [
-   "American Heritage"
-  ],
-  "one_line": "A crew member from the American Heritage has filed a lawsuit against American Cruise Lines.",
-  "recent": [
-   {
-    "published": "2026-12-22T15:45:06+00:00",
-    "source": "NOLA.com",
-    "trade": false
-   }
-  ],
-  "score": 50,
-  "sources": [
-   "Insurance Marine News",
-   "NOLA.com"
-  ],
-  "title": "American Heritage crew member sues American Cruise Lines",
-  "topic": "American Heritage lawsuit",
-  "us": true
- },
  "american-queen-scrapping": {
   "alerted": null,
   "big_sent": false,
@@ -2961,40 +2923,6 @@
   "topic": "Coastal storm impact",
   "us": true
  },
- "consumer-product-review": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -59,
-  "first_seen": "2026-12-22T21:32:23+00:00",
-  "headlines": [
-   "5 Best Indoor Grills of 2026: Top Picks for Every Kitchen"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-22T21:32:23+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE40TGE1bjBWcHc0WTNXd0pSMUJfelhNbVl1ZjNqcnQzeXJnLW5najgyTjVsSFFWOWVGeUtKQ0FiSFhMNjE0aFoxM2c3WUxyaEtSWlBfbTJMRnJuU1g5dmZNN2RR?oc=5",
-   "published": "2026-12-22T21:20:00+00:00",
-   "title": "5 Best Indoor Grills of 2026: Top Picks for Every Kitchen"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE40TGE1bjBWcHc0WTNXd0pSMUJfelhNbVl1ZjNqcnQzeXJnLW5najgyTjVsSFFWOWVGeUtKQ0FiSFhMNjE0aFoxM2c3WUxyaEtSWlBfbTJMRnJuU1g5dmZNN2RR?oc=5",
-  "names": [],
-  "one_line": "A review of the best indoor grills for 2026.",
-  "recent": [
-   {
-    "published": "2026-12-22T21:20:00+00:00",
-    "source": "재경일보",
-    "trade": false
-   }
-  ],
-  "score": 0,
-  "sources": [
-   "재경일보"
-  ],
-  "title": "5 Best Indoor Grills of 2026: Top Picks for Every Kitchen",
-  "topic": "Indoor grill review",
-  "us": false
- },
  "coral-princess-overboard": {
   "alerted": null,
   "big_sent": false,
@@ -5118,24 +5046,24 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-29T11:47:08+00:00",
+  "brk_at": "2026-12-29T21:33:49+00:00",
   "brk_score": 45,
   "eff": 45,
   "first_seen": "2026-12-24T05:32:48+00:00",
   "headlines": [
-   "Father, 1-year-old daughter, and driver dead after Montreal park car crash",
    "Ariss teenager charged after truck strikes home in Palmerston",
    "Highway 1 lanes reopen in Fraser Valley after truck crash",
    "2 hit, seriously injured after truck breaks down on Anthony Henday Drive",
    "Driver seriously injured in Barnsdale Road crash",
-   "Cars speeding and weaving on I-24 westbound, Chattanooga TN"
+   "Cars speeding and weaving on I-24 westbound, Chattanooga TN",
+   "‘Boom that I never heard before’ by West Town server after car crashes into Winston-Salem restaurant"
   ],
   "hot": null,
-  "last_seen": "2026-12-29T19:46:42+00:00",
+  "last_seen": "2026-12-29T21:33:49+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQRzV1TVlGajY0VG0tdFhnSVA0aXkxT2NILWU1TVpESm1reDhhWEx4Z043NWtRSVk2WmtoY3lHTnlhVk1JRmxZVEhjcnQ5OVlRMGNPME5wazhOVHBpNV9MVlJDdXhjNzRNejRaMV9DbWJnbWt5cXBsNElxSzFSdklpZk9kQWtGMldNb0gtZnNiYjJ2NThaS2RCMXBtemJOV3QtSXF1aHJ6MEdhc0w3S2FrdExHVzloNk1oQTExWGFrWVNreTRHU3V2NzR3c2NjLUJlaXdfdU95RV8zb044SFZxcFRUTVR3R2tpV2NJT2xtOGY5YTRsMmlOWjFneWlud2FqcVNnOEtYMGNpd2xESmtKb0NNR2ZNb2tmM0hfbUpfTnlGdw?oc=5",
-   "published": "2026-12-29T08:39:40+00:00",
-   "title": "Caught On Camera: Car Plunges From Elevated Parking Area Into Narrow Pedestrian Walkway As Man Narrowly Escapes Being Hit; Watch Shocking CCTV Footage"
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRm1taktCa3A4TTJGSWdDOEZFcDVESlQ2STVEakt3Z0cxek50NXNWZ1N3TkVwSVhkUkxUdlNueVRMeHBReGtxOVA2QXN0UXhyc0dpWHRiY29hME5CcjV4eDJKNTRsQzEwaE9HOUFlaXRXZjZCZnQ1MXFxLV81STlSNW1HdDd6d0tRTTYxTW03emp3UldPNmlIWC0tLWIxcnZtZ3JKWnhicDI0a2Z3S0wzMHJ4NHpwVXY4RFB6aDRZbw?oc=5",
+   "published": "2026-12-29T21:24:00+00:00",
+   "title": "‘Boom that I never heard before’ by West Town server after car crashes into Winston-Salem restaurant"
   },
   "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNdER0YWV4ZUJlZjVReTdVRW11a2dkV0c0RGNhaWI3dzdxYWdSU2s4bEVtUllVd0l4UFJLOEJMTXlPM1Y4Y1ZRMmVCUjlZZW51QVhjRzlEV1g3UUJWVVNLRkZBWk1Bdkl0QzJpemxyb19tbjAtaE9VU1VUd3JUU241dmhrb21BVVVjYWVETGcxbTFWNUMzNUtNUFNIbF8tVjNBejVIQVBaVkQ0STJERzFhNExLcWpvbnVWU0daY1c5NVZzZE1CWDdrNE5rX2NIMVZHa0VTNFd1MnltU1J5ZXd3eEpwTGVpQlhSaFUtNkxPamUzOW9tdC05WEV2M2c5VmVPU0xydTk5Tlk0S1lEUjc3RmFRMGFFRlRfekZZUzhBNXlXdGlfVGRjNjU2dUl0Y2hNc2J4dg?oc=5",
   "names": [
@@ -5144,14 +5072,13 @@
   "one_line": "A gas tanker truck erupted into flames following a collision on the Mathura-Gwalior highway.",
   "recent": [
    {
-    "published": "2026-12-29T08:39:40+00:00",
-    "source": "The Sunday Guardian",
+    "published": "2026-12-29T21:24:00+00:00",
+    "source": "WXII",
     "trade": false
    }
   ],
   "score": 45,
   "sources": [
-   "San Luis Obispo Tribune",
    "Newport Dispatch",
    "NDTV",
    "The Times of India",
@@ -5190,7 +5117,8 @@
    "NewsBreak: Local News & Alerts",
    "Pulse Kenya",
    "ChimpReports",
-   "The Sunday Guardian"
+   "The Sunday Guardian",
+   "WXII"
   ],
   "title": "WATCH VIRAL VIDEO: Gas Tanker Erupts Into Massive Fire After Truck Crashes Into It on Mathura-Gwalior Highway, Two Drivers Injured as Flames Bring Traffic to a Halt!",
   "topic": "Highway accident",
@@ -7291,25 +7219,25 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-29T21:24:12+00:00",
+  "brk_at": "2026-12-29T21:33:49+00:00",
   "brk_score": 65,
   "checked_old": null,
   "eff": 65,
   "first_seen": "2026-12-27T10:38:15+00:00",
   "headlines": [
-   "Sault man accused of setting fire to restroom garbage can",
    "Suspect sought in suspicious fire in Huntsville, Ont.",
    "Smoke detector credited after pellet stove fills King Ferry home with smoke",
    "Jet ski fire breaks out at Fort Myers Sun Sports, no injuries reported",
    "Basement flooding and fire alarm on Alpha Ave, Groton CT",
-   "Two presumed dead in northern Manitoba house fire: RCMP"
+   "Two presumed dead in northern Manitoba house fire: RCMP",
+   "Commercial high-rise fire alarm on Peachtree Dunwoody, Atlanta GA"
   ],
   "hot": null,
-  "last_seen": "2026-12-29T21:24:12+00:00",
+  "last_seen": "2026-12-29T21:33:49+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYWtPZkxNZGtWbzBCYWJCMURYQUF0SzQtMk8wOTNNX1c2X21qYUpaM3d5c09JeS0wWWV0T1FDUDdzOVNrYVM0eVJfZlcxWVdhS1BWcUJ6UThUT3dyS0cwUEVwSzRIRWtUM3FKVkprZTlNb1JKTy0xVTQ1aElRbnpoeHByQ3hEVDRqNEVveno3c2g0WjVtV2huNmp3WQ?oc=5",
-   "published": "2026-12-29T20:00:57+00:00",
-   "title": "Two presumed dead in northern Manitoba house fire: RCMP"
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOOGxNU0I1cm9qcG1GNlF5S3ozUWpQWENPb3FBUlVTbjhxWHhZTHB0aHFZalNYOVZTLUJyamZ0Vnc5VVJ2QUVwMXNMVTBRNlQ3Q2djcC0zck9lZl9VMG9XN0NxeVhxZUc1Nl96MGFsM3R1NkNPQUg3VDhSLWFGaGhteGprdVlyZjFKYUM4dTF4MmJ4c1ZvcWx5OUNMMGJLcmhua0xybDNoRVVic19xYTQ3RjZRN2Z6TkNFYUFXZmFuWExLS091eFE?oc=5",
+   "published": "2026-12-29T20:47:28+00:00",
+   "title": "Commercial high-rise fire alarm on Peachtree Dunwoody, Atlanta GA"
   },
   "link": "https://maritime-executive.com/article/fire-damages-oceania-cruise-ship-under-construction-in-italy",
   "names": [],
@@ -7343,6 +7271,11 @@
    {
     "published": "2026-12-29T20:00:57+00:00",
     "source": "CTV News",
+    "trade": false
+   },
+   {
+    "published": "2026-12-29T20:47:28+00:00",
+    "source": "NewsBreak: Local News & Alerts",
     "trade": false
    }
   ],
@@ -10908,42 +10841,6 @@
   "title": "Coast Guard rescues 3 people and 2 dogs from leaky schooner off Maine coast",
   "topic": "Schooner Roseway water ingress",
   "us": true
- },
- "scillonian-iv-schedule": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -44,
-  "first_seen": "2026-12-22T21:32:23+00:00",
-  "headlines": [
-   "Isles of Scilly Ferry Scillonian IV: When Will It Start in 2027?"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-22T21:32:23+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1OakkwU251VXZpR3NTUm4ya08xNmNuOUUyZ0hEZmI1bWlfUFgtYWJ6V2tfYnpic0dlNmlyWElTR3BZQktXVDk0YTZEa1lyN3JoX3F0VVhnbjFUS0hHU3lDbWhLUFJTRGwtSVVwZnhPVm5POE9IeVJ0Q1FB?oc=5",
-   "published": "2026-12-22T20:28:26+00:00",
-   "title": "Isles of Scilly Ferry Scillonian IV: When Will It Start in 2027?"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1OakkwU251VXZpR3NTUm4ya08xNmNuOUUyZ0hEZmI1bWlfUFgtYWJ6V2tfYnpic0dlNmlyWElTR3BZQktXVDk0YTZEa1lyN3JoX3F0VVhnbjFUS0hHU3lDbWhLUFJTRGwtSVVwZnhPVm5POE9IeVJ0Q1FB?oc=5",
-  "names": [
-   "Scillonian IV"
-  ],
-  "one_line": "The Scillonian IV ferry schedule for the 2027 season remains under discussion.",
-  "recent": [
-   {
-    "published": "2026-12-22T20:28:26+00:00",
-    "source": "https://deeparrival.com/",
-    "trade": false
-   }
-  ],
-  "score": 15,
-  "sources": [
-   "https://deeparrival.com/"
-  ],
-  "title": "Isles of Scilly Ferry Scillonian IV: When Will It Start in 2027?",
-  "topic": "Ferry schedule update",
-  "us": false
  },
  "scots-coast-rescue": {
   "alerted": null,

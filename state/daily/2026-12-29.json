@@ -1,5 +1,5 @@
 {
- "ai_calls": 265,
+ "ai_calls": 269,
  "alerts": [],
  "blocked": [
   {
@@ -3024,6 +3024,20 @@
    "story": "murray-river-boat-capsizing",
    "title": "Watch 9News Latest Stories - Season 2026 - Tributes flow for Jarman Impey",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "highway-accident",
+   "title": "‘Boom that I never heard before’ by West Town server after car crashes into Winston-Salem restaurant",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 5,
+   "story": "local-fire-accident",
+   "title": "Commercial high-rise fire alarm on Peachtree Dunwoody, Atlanta GA",
+   "us": true
   }
  ],
  "learned": [
