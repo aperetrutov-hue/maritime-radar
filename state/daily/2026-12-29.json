@@ -1,5 +1,5 @@
 {
- "ai_calls": 239,
+ "ai_calls": 240,
  "alerts": [],
  "blocked": [
   {
@@ -2700,6 +2700,83 @@
    "story": "aviation-accident-report",
    "title": "FAA Investigates Delta Near-Midair Collision Involving Private Jet",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "cruise-passenger-theft",
+   "title": "Thornhill senior accused of stealing $23,000 Rolex watch on cruise ship",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "tanker-seafarer-missing",
+   "title": "Six Indian Sailors Rescued, Three Injured and Two Missing After Vessel Incident off Oman",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "environmental-pollution-report",
+   "title": "More Than 500 Oil-Covered Birds Have Been Rescued in California. A 1953 Shipwreck Near San Francisco Is to Blame",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "us-navy-operations",
+   "title": "Boxer Amphibious Ready Group Departs Thailand After Port Visit",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 35,
+   "story": "coast-guard-rescue-operation",
+   "title": "Naval patrol in Argentina rescues 6 capybara pups drifting on a raft of water plants",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "environmental-pollution-report",
+   "title": "Scuttled ship showing signs of life months after sinking off SA coast",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 60,
+   "story": "murray-river-boat-capsizing",
+   "title": "AFL player Jarman Impey dies aged 31 after boating accident",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "murray-river-boat-capsizing",
+   "title": "Tragic last seconds before Impey boat crash",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "murray-river-boat-capsizing",
+   "title": "AFL star Jarman Impey takes his boat out for fun on the water",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "murray-river-boat-capsizing",
+   "title": "Impey’s eerie interview resurfaces",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "cruise-news-roundup-dec-2026",
+   "title": "AIDAmar ship restarts cruises following AIDA Evolution drydock refurbishment",
+   "us": false
   }
  ],
  "learned": [
