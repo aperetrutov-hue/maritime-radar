@@ -1,5 +1,5 @@
 {
- "ai_calls": 174,
+ "ai_calls": 175,
  "alerts": [],
  "blocked": [
   {
@@ -486,6 +486,11 @@
    "conf": 80,
    "reason": "Geopolitical maritime blockade/strike",
    "title": "US–Cuba crisis deepens after Havana port strike as Trump continues threats"
+  },
+  {
+   "conf": 95,
+   "reason": "Ongoing attacks on commercial shipping in the Red Sea/Gulf of Aden region linked to regional conflict.",
+   "title": "Fourth Nakilat LNG Carrier Hit This Month"
   }
  ],
  "items": [
@@ -2125,6 +2130,34 @@
    "score": 30,
    "story": "titanic-historical-reference",
    "title": "Cameron refused to cut Titanic and Fox had to accept his standoff",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "robot-ship-trials",
+   "title": "China begins underwater trials of a floating sea farm combining solar panels, wind turbines and fish cages",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "titanic-historical-reference",
+   "title": "Child star from Titanic revealed surprising amount he still earns from movie nearly 30 years later",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "highway-accident",
+   "title": "Hit-and-run crash at Peppers Ferry and Franklin, Christiansburg VA",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "shipping-logistics-explainer",
+   "title": "What Happens When A Barge Sinks On The Mississippi",
    "us": true
   }
  ],
