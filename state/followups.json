@@ -108,11 +108,11 @@
   "added": "2026-12-29T22:03:02+00:00",
   "first": "2026-12-28T11:57:25+00:00",
   "last_check": "2026-12-29T22:32:33+00:00",
-  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNXBRVndvTzNTODE1UlBPZnNZWWQtWUdqdGFuMmZpaERsSWZub05EZXJ0SkY2WFlRNkRkSmZyR2F4SkdDQldieWNpMTBsWG5pZ2N0OFl4R0d0a2U2N0RuNDRzLURMbEQwbmlzc1lOUWJqNWl0M09WUUlOM0ZnSGVxUFVTbDlPai14ODFqVnh3?oc=5",
-  "next": "Coroner's report and police investigation findings",
-  "next_date": "2027-01-15",
+  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOOGp5U2JEQ0tnOEh6S1dBbUZ6V3JqbDNheUl2OE4takhOcHpxd2pLdzdFTEJoRExHdko1YTRkUW1ySm9GLV9lZzFFZTZGVy04S0EyOU40ZzIwUGpWZGsyQVJhM2xic3hpZHkzMnBpUlk1XzhsS0ctaG1YVHNCdk1qUU81Vmc?oc=5",
+  "next": "Police investigation report",
+  "next_date": "2027-01-05",
   "niche": "BOAT",
-  "one_line": "AFL star Jarman Impey has died following a boating accident on the Murray River.",
+  "one_line": "AFL star Jarman Impey was found dead following a boating accident on the Murray River.",
   "topic": "Jarman Impey boating death",
   "waves": [
    {
@@ -518,11 +518,11 @@
   "first": "2026-12-28T19:47:26+00:00",
   "last_check": "2026-12-29T05:38:01+00:00",
   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOY2JmajA1VS0tTVhhNkQwQWQ1NjlxdEdWZjI1NlhnMTFib2ZTaXdfdERQWURIdXNRRlkzT3Y0RGdHOTZCVnNVX2E0TVJ4bDJmYl9RS1pvX19HUUdQcW1KTnZ3cVBBVUZoV3hvTU1MZ2NFVE1XdUR5TEJLQWpIN1E2elp4T1hqUkF1MDNGLTdKVG1vdVVPM1MtZHJtS0VBZkR2eVNrWDhkRzI?oc=5",
-  "next": "FAA investigation report",
-  "next_date": "2027-01-30",
+  "next": "Official security briefing",
+  "next_date": "2026-12-31",
   "niche": "FLIGHT",
-  "one_line": "A potential security threat on an Air France flight inbound to Miami triggered a temporary FAA ground stop.",
-  "topic": "Air France Miami threat",
+  "one_line": "An Air France flight was grounded at Miami International Airport following a potential security threat.",
+  "topic": "Air France Miami security threat",
   "waves": []
  },
  "air-traffic-controllers-fired-crash": {
@@ -822,14 +822,24 @@
  "arizona-f16-runway-collision": {
   "added": "2026-12-29T22:32:33+00:00",
   "first": "2026-12-29T21:28:00+00:00",
-  "last_check": null,
+  "last_check": "2026-12-29T23:01:46+00:00",
   "link": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxNZmQtcFYweHdRTTkydG1GeXBNV2h4ek9QZW5rUndRalFYcWZOcGRxc3RMQ2h1dkNUNG5rUkpJXzluUVk2RlZtWEN3TkZaVDVZbUdFbVZUVFhCenNTSDVtVDl2eTV6XzEtd0JGSVFpbjc1bENJRmROSHdpZzZjVk9xZzBBZVhIZnF1SVlxdmhfTDZ6Z2NKM2FxNFVuNFV1X2l3SV92SHpoQ0R5ZWV2WkVycHpySlE0S0VBSlZfeTYyaFRENnNPZENQYk9vcWRLaUVkN3BrXzFNODg4UVVyX28tU2tmbFdMYkN5bXNFbE9hS0hGTk9iSDl5bmhEYWRpbTlFVFNveGZJM0dNNE1xZnprT2xQckF0S1R1MFBGM1d1a0FfM2J1M0ZsQ1VJaDlqb1JnMVhDWlZ4S21IQU9raGJzUGM0Y2d6ckpvOHFmSDRseFJ1dFluci1odVFybnVPd0VDeFkzcjFRUHI5QWdEMTNaeTJPR2JhUQ?oc=5",
-  "next": "Air Force investigation report",
-  "next_date": "2027-06-30",
+  "next": "NTSB preliminary investigation report",
+  "next_date": "2027-01-15",
   "niche": "FLIGHT",
-  "one_line": "Two F-16 fighter jets collided and erupted in flames on a runway at an Arizona airport.",
-  "topic": "Arizona F-16 collision",
-  "waves": []
+  "one_line": "Two F-16 fighter jets collided and caught fire on an Arizona airport runway.",
+  "topic": "Arizona F-16 runway collision",
+  "waves": [
+   {
+    "at": "2026-12-29T23:01:46+00:00",
+    "headline": "2 F-16 fighter jets erupt in flames after runway collision on airport runway in Arizona",
+    "kind": "report",
+    "link": "https://news.google.com/rss/articles/CBMi-gJBVV95cUxOUENGTkZzX0ZselNjWTBBbWI0emlNOUxWM0hwWl9nRUxHaWk1UXV3Njd3aFVfc0tiMENmenJJdFphUTY5TW40V2VhNXY3eWxqSldQT1N1QjV1M0x6aTRoQ3F3ZmluM29CNGZ1MnZXdEFNUWczNXV0UWxZMDFNeTFtSUh3MV9aTUxjMUQwdUVZNVRyM3l0UGd6aFZueW9XdmQ2cElSMmpMSDNWUTBMV3A1SkdRYXlhWlVkQ1VhWHFWWUFHWFBnOXk2U0lYVFUwV3NSc3haWTdOSkVZZ2lJQ0xON3VncUg2dHNMUHZFbEkyWDhlZnBjdFNXdkR1Sk5oTkR0RU5DcTM2VUF6V2dsWmxtWWxnekl5M1dRZ3dEblQxUlhvblJKSGRQMmg0Um1Na1FXSXZSQ0V0emFBOTM1YzYxeWtkc05pZDRWQ1VBTUpJNUY3bWlCQnh6bDNVYmluRzU2RWRGZU5Uc3VCOGVaMUlBcVB2dUFVRU5qYmc?oc=5",
+    "outlets": 8,
+    "size": 6,
+    "what": "The FAA confirmed that the collision occurred after an air traffic controller instructed the lead plane to stop on the runway."
+   }
+  ]
  },
  "arizona-man-survives-weeks-lost": {
   "added": "2026-12-18T07:53:19+00:00",
@@ -2392,7 +2402,7 @@
   "next": "NTSB investigation update",
   "next_date": "2027-01-29",
   "niche": "RAIL",
-  "one_line": "A 21-car freight train derailment in Baytown, Texas, caused significant traffic disruptions on Highway 146.",
+  "one_line": "A 21-car freight train derailment in Baytown, Texas, forced the closure of SH-146.",
   "topic": "Baytown train derailment",
   "waves": []
  },
@@ -4011,10 +4021,10 @@
   "added": "2026-12-29T14:14:24+00:00",
   "first": "2026-12-29T00:25:00+00:00",
   "last_check": "2026-12-29T14:14:24+00:00",
-  "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOSHBQbUkwUDZYN2ZZLXBma2hwaTNsNkRWVTJDVjl0cFBrVVZQekp5U3FqMWltWE5IMHhXVXRPUWFBcXc0RDZXTkEyRjJlTjE5MXpleDdnTTlwemVWNnlpNmVaRDZsOHV0X2hBOWpiSFl6Y1hsME9JSXIzekRRTlFvYmNucVlPV0o3TUk3bG9KbzM5WkV5Vzg2N2lUQUpCX052cWNkWTFJc1B2a1I4NDhQYTMtM1VJTndKc3JUclBwZE5uTVk0WEt4TTNoU1RCZmtCbm5iMEQ5QkI?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeV9rd1FLN3ZRSW1oYjJDMDN5RUFYeUE2b2EtbXBVaXhYak5UbWhzV1ptVGIzZWZjOHlYV1hCZ0VMT0ZXQ3NkcFpYQzBoN05KNVFWREVsYnpYdDZMYWItRmVDVGVVVTluRUZqMC1DZkIwQ3hqZllaMzcyeVpLWUk4WVlCc3Y5MElx?oc=5",
   "niche": "WEATHER",
-  "one_line": "A bomb cyclone battered the US East Coast, leaving at least four dead and over 600,000 without power.",
-  "topic": "Christmas bomb cyclone",
+  "one_line": "A powerful bomb-cyclone nor'easter hit the US East Coast, resulting in at least 4 deaths and widespread power outages.",
+  "topic": "Christmas 2026 bomb cyclone",
   "waves": []
  },
  "christmas-eve-semi-truck-chase": {
@@ -9453,6 +9463,18 @@
    }
   ]
  },
+ "istanbul-building-collapse": {
+  "added": "2026-12-29T23:01:46+00:00",
+  "first": "2026-12-26T20:39:34+00:00",
+  "last_check": "2026-12-29T23:01:46+00:00",
+  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8wdG1SMzB4V1I0LXk5NjlWdlNBRi1ocFFOX0NMRXVmQTlxMGpDSUY5c1JEc1JqajRfXzd0YTZ3OENlMWZHeEI0U2pNUm8tNjE5U1hDRmNrU0FqT1k2cnZWbXJwTXc4ZWtrZ1VJT2ZFaE5JT2o1WW9RWndOTEtVZVE?oc=5",
+  "next": "official demolition safety report",
+  "next_date": "2027-01-15",
+  "niche": "ENG",
+  "one_line": "An 11-story building collapsed onto a busy highway in Istanbul during a controlled demolition.",
+  "topic": "Istanbul building collapse",
+  "waves": []
+ },
  "istanbul-highway-building-collapse": {
   "added": "2026-12-29T06:14:25+00:00",
   "first": "2026-12-28T19:44:48+00:00",
@@ -9898,6 +9920,26 @@
    }
   ]
  },
+ "kashmir-avalanche-rescue": {
+  "added": "2026-12-29T23:01:46+00:00",
+  "first": "2026-12-29T09:34:58+00:00",
+  "last_check": "2026-12-29T23:01:46+00:00",
+  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYVJQd1hGSjh6bXM3b1NBNXNvMGFWcXRkdGh2QUdYck9oVE5TVUxvcEdQMjYwMTRIZldLdENlbTVaUDVsRkg2ZzBndzZ3Um1NemJmOW1OQ1liUVZQUFR4SjY5cHVmSnBfZjI0SjVQN2RtdUtuYm9id2FsbklCd3I0YXM3ek1yYVBQejA5bWdLZDJXRl9pZUxRalNPX1Rkc2w3eHBEQmIwTWFXRl9PajdnbUJWMm5KZ9IBvgFBVV95cUxON2pQSkFMMngxOTViN0xBN3FnbmYtVTMyMlZpTmtiYVd5V3hPUFh1dnQyclBweHcwYk45cUwyQV9CdUk4cG0tMEU5a1h1b1JhazgtVWFZdlNGZzJwY2ZIT29yemF2NHIzZFYyQ2JlcXVncUhmeko4VlJtb2czX214M24xR2xod2RpWkw1MGVQR3lkR3BhMnZQVC1JQkpEdXd5UzJtUExhai1NT1B5TTJvOXhQaVZQWGl1NlpBak9B?oc=5",
+  "niche": "DISASTER",
+  "one_line": "Two people were pulled alive from snow in Drass, Kashmir, four days after being trapped by an avalanche.",
+  "topic": "Kashmir avalanche survivor rescue",
+  "waves": [
+   {
+    "at": "2026-12-29T23:01:46+00:00",
+    "headline": "Kashmir Avalanche Kills Soldiers in the Machil Sector",
+    "kind": "other",
+    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPOVFjaDhrTUVLS2VPekYwTkNDR01zbVdnRTNraEVoZnVuTXFuc2lqMkgtXzhPRVZSc2V5SWlMYjZaV2hsbE1LcG11dk1EWU1nbzBQajVPSTdXeVNfZHpfU2dYZGRHeC16d0xLWkZFZGZtajdhSU55cGNtRWRocXNLRHljTXgyOEpubUpOb1pEb3Nab3IxTFRqUGZTWE5yVUc1cVA4bVJqSjdsZ1BTQzNvYU5MaVJTdHV5OVlMMEwtUW10U19DaHRyYTZJU3gwdERPbURYNWdHeXI?oc=5",
+    "outlets": 4,
+    "size": 5,
+    "what": "A driver was miraculously found alive after being buried under avalanche snow for four days in Ladakh."
+   }
+  ]
+ },
  "kashmir-avalanche-soldiers": {
   "added": "2026-12-28T23:25:42+00:00",
   "first": "2026-12-28T09:10:18+00:00",
@@ -9968,9 +10010,9 @@
   "added": "2026-12-29T22:03:02+00:00",
   "first": "2026-12-29T15:36:59+00:00",
   "last_check": "2026-12-29T22:32:33+00:00",
-  "link": "https://youtu.be/DamEUGcOuJU",
+  "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPT0MzSGxEZmlERERha092c2NEQ2t4aXpaeFZiSmNEb0c3UGE5NEpwM0Y3RldrUkFjbWlFVG1WNXJzTzNVcDdWaFFUUkFsTlRZXzkzUzZqcUxnU1BJc0h4V21NSF9ncC01N1JYc0tqUXFXZ2R0ZDNzRnVqeDIyVEx0UFRKZXVjTGJQZjI5ckxDZ1hxcXluaGFyd19DOXhTZXpTaVc1UzZPZjlkUmVHcUZQSlpyVFVQNWU3Tzliak5mS1JYOHAtZW1DSjY5bVFNTVAxSWgwcXhDMV9sSWt0OUEydC1OT1BMRGZmVUJj?oc=5",
   "niche": "DISASTER",
-  "one_line": "A record-setting two-hour eruption at Kilauea hurled lava 650 feet into the air, dropping debris on a nearby highway.",
+  "one_line": "Hawaii's Kilauea volcano erupted with record-breaking 650-foot lava fountains, scattering debris on nearby highways.",
   "topic": "Kilauea volcano eruption",
   "waves": []
  },
@@ -11634,10 +11676,10 @@
   "first": "2026-12-28T05:13:33+00:00",
   "last_check": "2026-12-28T08:47:07+00:00",
   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbzNKWlVrSEpqZkFxcTB5QTdpR0hGX2Q3OUMtLTJISmF2dk42VU1NRjhuaVhkT2FDbEkzMWYtNC1hdVZSTWktekp6NWlpY0VDN1c5a1pFdlNWeTRpZjkybkhnZTNPVFlFQlZ4bm9fZ0JLcEdSUDlabkhsS0YyaTFHVjV5TGtFYTMwY05ZTm1vUlJvZG9uV0FGRUhjbW9URm0tZU83VThIZ3h3MmRFWVQ4QjlNSWk?oc=5",
-  "next": "Police investigation update",
+  "next": "Search and rescue update",
   "next_date": "2026-12-31",
   "niche": "ENG",
-  "one_line": "At least two people are dead and several missing after an apartment building partially collapsed in Leverkusen, Germany, in a suspected deliberate blast.",
+  "one_line": "At least two people are dead and several are missing following a partial apartment building collapse in Leverkusen, Germany.",
   "topic": "Leverkusen building collapse",
   "waves": [
    {
@@ -12198,10 +12240,10 @@
   "first": "2026-12-25T07:43:14+00:00",
   "last_check": "2026-12-28T12:41:19+00:00",
   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOaGJYRWU5ZnVoUkZOeWY0T2cwckNuaWE4WlNYTzktZ1dsUkpEWnQ3aUZtcFNVQm9FelVCaHptd3Q0R09ya3JrMmVXbC1faEVrV08xWTBfUWJ3ejIxVGJURVczUUpKQld5Q1JXRnFfa2pvSXd6NnZ4SWhZU3FyZFk2V0VDUlh3OUE?oc=5",
-  "next": "official investigation report",
-  "next_date": "2027-01-30",
+  "next": "Rescue operation update",
+  "next_date": "2026-12-31",
   "niche": "ENG",
-  "one_line": "Eight workers were killed in an explosion at an illegal coal mine in Meghalaya, India.",
+  "one_line": "At least eight workers were killed in an explosion at an illegal coal mine in Meghalaya, India.",
   "topic": "Meghalaya coal mine explosion",
   "waves": [
    {
@@ -13553,7 +13595,7 @@
  "new-england-nor-easter-outages": {
   "added": "2026-12-29T22:03:02+00:00",
   "first": "2026-12-28T19:47:00+00:00",
-  "last_check": null,
+  "last_check": "2026-12-29T23:01:46+00:00",
   "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOMjR6QlJodzZpNndTR0hxRnowOU5WRzFpUTBycExmVGNRRmtjU29qX1RSNU5ROUF5d2pTSG1HQ1J1NGVGQTZaN2JUYjZhM2tHZjV2V01melkxZkpsT3pkZUNzcHlUUmZxc3U4RnNtb1BpQld0UU5nMmlQMTlCV3U5NUxXd0QtSVo4cmktS01LcVNyRkVadkw2X3hPTkNxc3ZScXF3WW5BZnh1bF9OMjRERzVDOGFrYzMtNnBxQUJtamRlNWk3akpiUHl6a1o0WnJHQmZmc0JwbzRCRlVmU1l6NHpCMUhGSWhFTTdZRXRsaEtyU1RYYmo1S0s1Y3ZqQUpZa3pIYXIyNEN1S2VYaFBZ?oc=5",
   "next": "Power restoration updates",
   "next_date": "2026-12-30",
@@ -14940,7 +14982,7 @@
  "our-bayesian": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2024-08-19T00:00:00+00:00",
-  "last_check": "2026-12-29T16:41:01+00:00",
+  "last_check": "2026-12-29T23:01:46+00:00",
   "niche": "BOAT",
   "one_line": "superyacht Bayesian sank off Porticello Sicily, 7 dead, MAIB and Italian probe",
   "ours": true,
@@ -14960,7 +15002,7 @@
  "our-carlin-tunnel": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-12-10T00:00:00+00:00",
-  "last_check": "2026-12-29T16:41:01+00:00",
+  "last_check": "2026-12-29T23:01:46+00:00",
   "next": "Official cause determination and final investigation report",
   "next_date": "2027-01-15",
   "niche": "ENG",
@@ -15021,7 +15063,7 @@
  "our-flatbush-collapse": {
   "added": "2026-12-22T14:37:41+00:00",
   "first": "2026-11-11T00:00:00+00:00",
-  "last_check": "2026-12-29T16:41:01+00:00",
+  "last_check": "2026-12-29T23:01:46+00:00",
   "next": "Response from the defendants or updates from the Department of Buildings investigation",
   "next_date": "2027-01-15",
   "niche": "ENG",
@@ -15044,7 +15086,7 @@
  "our-hudson-helicopter": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2025-04-10T00:00:00+00:00",
-  "last_check": "2026-12-29T16:41:01+00:00",
+  "last_check": "2026-12-29T23:01:46+00:00",
   "next": "Final safety recommendations for tour operators",
   "next_date": "2027-02-01",
   "niche": "FLIGHT",
@@ -15076,7 +15118,7 @@
  "our-i64-afton-rockslide": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-12-15T00:00:00+00:00",
-  "last_check": "2026-12-29T16:41:01+00:00",
+  "last_check": "2026-12-29T23:01:46+00:00",
   "next": "Full reopening of I-64",
   "next_date": "2027-01-15",
   "niche": "ENG",
@@ -20215,14 +20257,24 @@
  "tesla-door-handle-probe": {
   "added": "2026-12-29T22:03:02+00:00",
   "first": "2026-12-29T10:01:06+00:00",
-  "last_check": null,
+  "last_check": "2026-12-29T23:01:46+00:00",
   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9OSll2RUpJN2tYd3RtMkk5ZHhaMWgxV21pSW5NRnN6Q0syOHBONXR5eUpfaGVtaFp0NUVvbGM1dGRIc0J3ZFlDRjV6VnZkSWJBeUlFdWx3WnpfYVdpNkxTblZ4VVd2TmhNb0pwZEdVNWgxenE2cmxOa2VTMWlkUQ?oc=5",
-  "next": "NHTSA final report",
-  "next_date": "2027-06-01",
+  "next": "Potential recall announcement",
+  "next_date": "",
   "niche": "TECH",
-  "one_line": "Federal regulators have expanded an investigation into Tesla door handles to cover 3.7 million vehicles.",
+  "one_line": "Federal regulators have expanded an investigation into Tesla door handles, now covering 3.7 million vehicles.",
   "topic": "Tesla door handle investigation",
-  "waves": []
+  "waves": [
+   {
+    "at": "2026-12-29T23:01:46+00:00",
+    "headline": "NHTSA Widens Tesla Door Handle Probe to 3.7 Million Vehicles",
+    "kind": "report",
+    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9OSll2RUpJN2tYd3RtMkk5ZHhaMWgxV21pSW5NRnN6Q0syOHBONXR5eUpfaGVtaFp0NUVvbGM1dGRIc0J3ZFlDRjV6VnZkSWJBeUlFdWx3WnpfYVdpNkxTblZ4VVd2TmhNb0pwZEdVNWgxenE2cmxOa2VTMWlkUQ?oc=5",
+    "outlets": 3,
+    "size": 7,
+    "what": "The NHTSA has officially expanded its investigation into Tesla door handles to cover 3.7 million vehicles."
+   }
+  ]
  },
  "tesla-fsd-crash-12-year-old": {
   "added": "2026-12-16T08:28:26+00:00",

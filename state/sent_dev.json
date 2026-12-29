@@ -7956,5 +7956,84 @@
    "helicopter"
   ],
   "what": "Four people were killed in a helicopter crash in Nepal."
+ },
+ {
+  "alts": [],
+  "at": "2026-12-29T23:01:46+00:00",
+  "id": [
+   "kilauea"
+  ],
+  "key": "kilauea-eruption",
+  "kind": "event",
+  "niche": "DISASTER",
+  "src": "first",
+  "tid": [
+   "kilauea"
+  ],
+  "tk": [
+   "650",
+   "breaking",
+   "debri",
+   "erupted",
+   "foot",
+   "fountain",
+   "hawaii",
+   "highway",
+   "lava",
+   "nearby",
+   "record",
+   "scattering",
+   "volcano"
+  ],
+  "what": "Hawaii's Kilauea volcano erupted with record-breaking 650-foot lava fountains, scattering debris on nearby highways."
+ },
+ {
+  "alts": [],
+  "at": "2026-12-29T23:01:46+00:00",
+  "id": [
+   "arizona",
+   "f16"
+  ],
+  "key": "arizona-f16-runway-collision",
+  "kind": "event",
+  "niche": "FLIGHT",
+  "src": "first",
+  "tid": [
+   "arizona",
+   "f16"
+  ],
+  "tk": [
+   "16",
+   "airport",
+   "caught",
+   "collided",
+   "fighter",
+   "fire",
+   "jets",
+   "runway"
+  ],
+  "what": "Two F-16 fighter jets collided and caught fire on an Arizona airport runway."
+ },
+ {
+  "alts": [],
+  "at": "2026-12-29T23:01:46+00:00",
+  "id": [
+   "imo",
+   "nigeria",
+   "xejet"
+  ],
+  "key": "nigeria-xejet-crash",
+  "kind": "event",
+  "niche": "FLIGHT",
+  "src": "first",
+  "tid": [
+   "nigeria",
+   "xejet"
+  ],
+  "tk": [
+   "four",
+   "injured"
+  ],
+  "what": "Four people were killed and one injured after an XEJet aircraft crashed in Imo, Nigeria."
  }
 ]

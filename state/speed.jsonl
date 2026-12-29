@@ -70,3 +70,6 @@
 {"key": "xejet-aircraft-crash-owerri", "niche": "FLIGHT", "size": 8, "pot": 57, "first": "2026-12-28T23:49:31+00:00", "first_seen": "2026-12-29T01:22:45+00:00", "sent": "2026-12-29T01:51:51+00:00", "lag_h": 2.0}
 {"key": "owerri-aircraft-crash", "niche": "FLIGHT", "size": 8, "pot": 64, "first": "2026-12-29T00:44:59+00:00", "first_seen": "2026-12-29T02:50:36+00:00", "sent": "2026-12-29T03:48:59+00:00", "lag_h": 3.1}
 {"key": "snoqualmie-pass-pileup", "niche": "ROAD", "size": 8, "pot": 88, "first": "2026-12-28T18:55:52+00:00", "first_seen": "2026-12-28T23:54:54+00:00", "sent": "2026-12-29T05:28:04+00:00", "lag_h": 10.5}
+{"key": "kilauea-eruption", "niche": "DISASTER", "size": 8, "pot": 88, "first": "2026-12-28T23:56:05+00:00", "first_seen": "2026-12-29T19:36:59+00:00", "sent": "2026-12-29T23:01:46+00:00", "lag_h": 23.1}
+{"key": "arizona-f16-runway-collision", "niche": "FLIGHT", "size": 8, "pot": 78, "first": "2026-12-29T21:16:10+00:00", "first_seen": "2026-12-29T22:32:33+00:00", "sent": "2026-12-29T23:01:46+00:00", "lag_h": 1.8}
+{"key": "nigeria-xejet-crash", "niche": "FLIGHT", "size": 8, "pot": 64, "first": "2026-12-29T01:25:44+00:00", "first_seen": "2026-12-29T12:16:22+00:00", "sent": "2026-12-29T23:01:46+00:00", "lag_h": 21.6}

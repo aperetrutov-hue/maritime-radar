@@ -1,5 +1,5 @@
 {
- "ai_calls": 13,
+ "ai_calls": 18,
  "alerts": [],
  "blocked": [
   {
@@ -93,9 +93,48 @@
    "story": "iran-tanker-collision",
    "title": "Iran announces the collision of three oil tankers...",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "kilauea-eruption",
+   "title": "Lava spews from Hawaii's Kilauea volcano in the latest eruption which marks the 59th time this year.",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "schooner-maine-rescue",
+   "title": "Veteran Maine Shipyard Dawg Offers To Haul Troubled Rockland Schooner For Free",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "whitefish-mountain-fatality",
+   "title": "Missing snowboarder found dead at Whitefish Mountain Resort",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "schooner-maine-rescue",
+   "title": "Coast Guard makes dramatic rescue but historic schooner sinks off Maine",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "history-trivia-list",
+   "title": "Submerged schooner latest among historic Maine vessels with sad chapters",
+   "us": true
   }
  ],
  "morning_sent": false,
- "world_sent": [],
+ "world_sent": [
+  "kilauea-eruption",
+  "arizona-f16-runway-collision",
+  "nigeria-xejet-crash"
+ ],
  "yt_searches": 0
 }
