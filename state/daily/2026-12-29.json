@@ -1,5 +1,5 @@
 {
- "ai_calls": 186,
+ "ai_calls": 188,
  "alerts": [],
  "blocked": [
   {
@@ -496,6 +496,11 @@
    "conf": 90,
    "reason": "The incident involves military strikes linked to US-Cuba geopolitical tensions.",
    "title": "Trump’s Cuba strikes alarmed Celebrity Cruise ship passengers just off Havana coast"
+  },
+  {
+   "conf": 80,
+   "reason": "Political commentary on warmongering.",
+   "title": "How To Stop the Lawless Warmonger"
   }
  ],
  "items": [
@@ -2184,6 +2189,20 @@
    "score": 20,
    "story": "new-zealand-wildfire",
    "title": "Brush fire threatening homes and forcing evacuations on Hawaii's Big Island",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "tanker-seafarer-missing",
+   "title": "Tanker strike leaves families of missing seafarers awaiting news from owner",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "lunenburg-yacht-sinking",
+   "title": "Lunenburg says sinking yacht has not affected water supply",
    "us": true
   }
  ],
