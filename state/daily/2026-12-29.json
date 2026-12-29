@@ -1,5 +1,5 @@
 {
- "ai_calls": 208,
+ "ai_calls": 210,
  "alerts": [],
  "blocked": [
   {
@@ -516,6 +516,26 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Oil Prices Remain Steady Despite Renewed Hormuz Tanker Attacks"
+  },
+  {
+   "conf": 75,
+   "reason": "Security incidents involving tankers in the Persian Gulf are frequently linked to regional tensions and maritime blockades.",
+   "title": "UK reports tanker security incident off coast of Iraq"
+  },
+  {
+   "conf": 80,
+   "reason": "Military strikes on Cuba involve potential naval blockades and regional conflict escalation.",
+   "title": "With Cuba strikes, Trump again seeks to assert dominance over the Western Hemisphere"
+  },
+  {
+   "conf": 60,
+   "reason": "Tensions involving Cuba and potential naval blockades impact global energy shipping routes.",
+   "title": "Why tensions around Cuba could affect global LNG shipments"
+  },
+  {
+   "conf": 95,
+   "reason": "Sabotage of energy infrastructure is a direct act of war/conflict.",
+   "title": "Kaliningrad Ready to Ship Around Gas Supply Interruptions"
   }
  ],
  "items": [
@@ -2316,6 +2336,62 @@
    "score": 40,
    "story": "indonesia-ferry-capsizes",
    "title": "IMO honors PCG marshals over Basilan ferry rescue",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "local-traffic-stop",
+   "title": "Woman struck by vehicle in Brampton suffers serious injuries",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "highway-accident",
+   "title": "Highway 1 lanes reopen in Fraser Valley after truck crash",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "bridge-strike-longview",
+   "title": "Produce truck loses load after crashing into Green Street Bridge in Longview",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "seoul-ship-collision-spill",
+   "title": "Foreign third officer added to investigation over DLM Amber oil spill",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "local-fire-accident",
+   "title": "Like something out of a movie; cat rescued from tree has happy ending",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "coast-guard-rescue-sandusky",
+   "title": "2 Teens Rescued From Disabled Vessel In Lake Erie’s Sandusky Bay",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 70,
+   "story": "cruise-passenger-behavior",
+   "title": "Video Shows Woman Jumping Off Cozumel Cruise Pier to Retrieve Her Hat",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "shipyard-fire",
+   "title": "Fire breaks out aboard Oceania Sonata at Fincantieri shipyard in Italy",
    "us": false
   }
  ],
