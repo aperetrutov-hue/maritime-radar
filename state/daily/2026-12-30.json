@@ -1,5 +1,5 @@
 {
- "ai_calls": 7,
+ "ai_calls": 12,
  "alerts": [],
  "blocked": [
   {
@@ -69,6 +69,13 @@
    "story": "murray-river-boat-capsizing",
    "title": "Tributes pour in for after sports star, 31, dies in horror Christmas boat crash",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "new-york-harbor-boat-capsizing",
+   "title": "Unlicensed boat operator pleads guilty in fatal New York Harbor capsizing",
+   "us": true
   }
  ],
  "morning_sent": false,

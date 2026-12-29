@@ -107,14 +107,24 @@
  "afl-player-boat-accident": {
   "added": "2026-12-29T22:03:02+00:00",
   "first": "2026-12-28T11:57:25+00:00",
-  "last_check": null,
+  "last_check": "2026-12-29T22:32:33+00:00",
   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNXBRVndvTzNTODE1UlBPZnNZWWQtWUdqdGFuMmZpaERsSWZub05EZXJ0SkY2WFlRNkRkSmZyR2F4SkdDQldieWNpMTBsWG5pZ2N0OFl4R0d0a2U2N0RuNDRzLURMbEQwbmlzc1lOUWJqNWl0M09WUUlOM0ZnSGVxUFVTbDlPai14ODFqVnh3?oc=5",
-  "next": "coroner report",
+  "next": "Coroner's report and police investigation findings",
   "next_date": "2027-01-15",
   "niche": "BOAT",
   "one_line": "AFL star Jarman Impey has died following a boating accident on the Murray River.",
   "topic": "Jarman Impey boating death",
-  "waves": []
+  "waves": [
+   {
+    "at": "2026-12-29T22:32:33+00:00",
+    "headline": "Jarman Impey: Hawthorn Hawks AFL star dies in boat accident",
+    "kind": "other",
+    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBocFN4b2lybTJEa19hY19ndUo4TEp2NXNYdTBMYVJKdkRpc2hnNU85c1d1Zm4wSFMtblJqazlJblZOOExzVjZ4bUdVNzBqWlNqOEpmWEFiQUt3eXVh?oc=5",
+    "outlets": 8,
+    "size": 6,
+    "what": "Authorities have recovered the body of AFL star Jarman Impey following his fatal boating accident on the Murray River."
+   }
+  ]
  },
  "afl-player-missing-boat": {
   "added": "2026-12-28T16:35:40+00:00",
@@ -511,8 +521,8 @@
   "next": "FAA investigation report",
   "next_date": "2027-01-30",
   "niche": "FLIGHT",
-  "one_line": "A potential security threat on an Air France flight prompted a temporary ground stop at Miami International Airport.",
-  "topic": "Air France Miami security threat",
+  "one_line": "A potential security threat on an Air France flight inbound to Miami triggered a temporary FAA ground stop.",
+  "topic": "Air France Miami threat",
   "waves": []
  },
  "air-traffic-controllers-fired-crash": {
@@ -808,6 +818,18 @@
     "what": "The missing New Hampshire pilot and convicted fraudster admitted he fled the country to Russia for protection from the US government after his plane was found in Canada."
    }
   ]
+ },
+ "arizona-f16-runway-collision": {
+  "added": "2026-12-29T22:32:33+00:00",
+  "first": "2026-12-29T21:28:00+00:00",
+  "last_check": null,
+  "link": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxNZmQtcFYweHdRTTkydG1GeXBNV2h4ek9QZW5rUndRalFYcWZOcGRxc3RMQ2h1dkNUNG5rUkpJXzluUVk2RlZtWEN3TkZaVDVZbUdFbVZUVFhCenNTSDVtVDl2eTV6XzEtd0JGSVFpbjc1bENJRmROSHdpZzZjVk9xZzBBZVhIZnF1SVlxdmhfTDZ6Z2NKM2FxNFVuNFV1X2l3SV92SHpoQ0R5ZWV2WkVycHpySlE0S0VBSlZfeTYyaFRENnNPZENQYk9vcWRLaUVkN3BrXzFNODg4UVVyX28tU2tmbFdMYkN5bXNFbE9hS0hGTk9iSDl5bmhEYWRpbTlFVFNveGZJM0dNNE1xZnprT2xQckF0S1R1MFBGM1d1a0FfM2J1M0ZsQ1VJaDlqb1JnMVhDWlZ4S21IQU9raGJzUGM0Y2d6ckpvOHFmSDRseFJ1dFluci1odVFybnVPd0VDeFkzcjFRUHI5QWdEMTNaeTJPR2JhUQ?oc=5",
+  "next": "Air Force investigation report",
+  "next_date": "2027-06-30",
+  "niche": "FLIGHT",
+  "one_line": "Two F-16 fighter jets collided and erupted in flames on a runway at an Arizona airport.",
+  "topic": "Arizona F-16 collision",
+  "waves": []
  },
  "arizona-man-survives-weeks-lost": {
   "added": "2026-12-18T07:53:19+00:00",
@@ -9945,10 +9967,10 @@
  "kilauea-eruption": {
   "added": "2026-12-29T22:03:02+00:00",
   "first": "2026-12-29T15:36:59+00:00",
-  "last_check": null,
+  "last_check": "2026-12-29T22:32:33+00:00",
   "link": "https://youtu.be/DamEUGcOuJU",
   "niche": "DISASTER",
-  "one_line": "A record-setting 2-hour eruption at Kilauea hurled lava 650 feet and dropped debris on a highway.",
+  "one_line": "A record-setting two-hour eruption at Kilauea hurled lava 650 feet into the air, dropping debris on a nearby highway.",
   "topic": "Kilauea volcano eruption",
   "waves": []
  },
@@ -11612,10 +11634,10 @@
   "first": "2026-12-28T05:13:33+00:00",
   "last_check": "2026-12-28T08:47:07+00:00",
   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbzNKWlVrSEpqZkFxcTB5QTdpR0hGX2Q3OUMtLTJISmF2dk42VU1NRjhuaVhkT2FDbEkzMWYtNC1hdVZSTWktekp6NWlpY0VDN1c5a1pFdlNWeTRpZjkybkhnZTNPVFlFQlZ4bm9fZ0JLcEdSUDlabkhsS0YyaTFHVjV5TGtFYTMwY05ZTm1vUlJvZG9uV0FGRUhjbW9URm0tZU83VThIZ3h3MmRFWVQ4QjlNSWk?oc=5",
-  "next": "Official investigation report",
-  "next_date": "2027-01-30",
+  "next": "Police investigation update",
+  "next_date": "2026-12-31",
   "niche": "ENG",
-  "one_line": "At least 4 people are dead and several missing after a deliberate apartment building explosion in Leverkusen, Germany.",
+  "one_line": "At least two people are dead and several missing after an apartment building partially collapsed in Leverkusen, Germany, in a suspected deliberate blast.",
   "topic": "Leverkusen building collapse",
   "waves": [
    {
@@ -12179,7 +12201,7 @@
   "next": "official investigation report",
   "next_date": "2027-01-30",
   "niche": "ENG",
-  "one_line": "Eight workers were killed in an illegal coal mine explosion in Meghalaya, India.",
+  "one_line": "Eight workers were killed in an explosion at an illegal coal mine in Meghalaya, India.",
   "topic": "Meghalaya coal mine explosion",
   "waves": [
    {
@@ -14844,7 +14866,7 @@
  "our-alalunga-v": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-12-10T00:00:00+00:00",
-  "last_check": "2026-12-29T15:42:35+00:00",
+  "last_check": "2026-12-29T22:32:33+00:00",
   "next": "Possible recovery operations or international maritime investigation reports",
   "next_date": "2026-12-24",
   "niche": "BOAT",
@@ -14875,7 +14897,7 @@
  "our-amazon-767-miami": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-12-01T00:00:00+00:00",
-  "last_check": "2026-12-29T15:42:35+00:00",
+  "last_check": "2026-12-29T22:32:33+00:00",
   "niche": "FLIGHT",
   "one_line": "Amazon Air Boeing 767 cargo jet crash at Miami, could not stop",
   "ours": true,
@@ -14885,7 +14907,7 @@
  "our-andrew-mahn-n40812": {
   "added": "2026-12-22T14:37:41+00:00",
   "first": "2026-12-13T00:00:00+00:00",
-  "last_check": "2026-12-29T16:12:02+00:00",
+  "last_check": "2026-12-29T22:32:33+00:00",
   "next": "Official statement from the NTSB or State Department regarding the pilot's status",
   "next_date": "2026-12-27",
   "niche": "FLIGHT",
@@ -15480,7 +15502,7 @@
  "our-new-orleans-tanker": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-11-16T00:00:00+00:00",
-  "last_check": "2026-12-29T13:45:05+00:00",
+  "last_check": "2026-12-29T22:32:33+00:00",
   "next": "Release of preliminary NTSB accident report",
   "next_date": "2027-01-15",
   "niche": "BOAT",
@@ -15503,7 +15525,7 @@
  "our-siloam-springs-tornado": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-12-01T00:00:00+00:00",
-  "last_check": "2026-12-29T13:45:05+00:00",
+  "last_check": "2026-12-29T22:32:33+00:00",
   "next": "National Weather Service damage survey report",
   "next_date": "2026-12-30",
   "niche": "ENG",
@@ -15544,7 +15566,7 @@
    "spacex-starship-sonic-booms"
   ],
   "first": "2026-12-21T00:00:00+00:00",
-  "last_check": "2026-12-29T13:45:05+00:00",
+  "last_check": "2026-12-29T22:32:33+00:00",
   "next": "FAA flight data review and announcement of the next launch window",
   "next_date": "2027-01-15",
   "niche": "SPACE",
@@ -15607,7 +15629,7 @@
  "our-titan-sub": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2023-06-18T00:00:00+00:00",
-  "last_check": "2026-12-29T13:45:05+00:00",
+  "last_check": "2026-12-29T22:32:33+00:00",
   "niche": "BOAT",
   "one_line": "OceanGate Titan submersible implosion, Coast Guard final report",
   "ours": true,
@@ -15620,7 +15642,7 @@
    "1880-lake-superior-shipwreck-found-intact"
   ],
   "first": "2026-12-16T00:00:00+00:00",
-  "last_check": "2026-12-29T13:45:05+00:00",
+  "last_check": "2026-12-29T22:32:33+00:00",
   "next": "Release of underwater survey footage by the GLSHS",
   "next_date": "2027-01-15",
   "niche": "BOAT",
@@ -21998,7 +22020,7 @@
   "next": "Power restoration update",
   "next_date": "2026-12-30",
   "niche": "WEATHER",
-  "one_line": "A severe winter storm in Virginia dropped 16 inches of snow, leaving 211,000 without power and killing two people.",
+  "one_line": "A powerful winter storm in Virginia left 211,000 without power, trapped drivers on I-77, and resulted in two deaths.",
   "topic": "Virginia winter storm",
   "waves": []
  },
