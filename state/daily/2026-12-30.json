@@ -50,31 +50,10 @@
    "us": true
   },
   {
-   "breaking": false,
-   "score": 10,
-   "story": "highway-accident",
-   "title": "Woman charged with DUI following two-vehicle crash in East Hampton",
-   "us": true
-  },
-  {
-   "breaking": false,
-   "score": 10,
-   "story": "local-fire-accident",
-   "title": "Crans-Montana fire: One year on, survivors struggle to rebuild",
-   "us": false
-  },
-  {
-   "breaking": false,
-   "score": 10,
-   "story": "highway-accident",
-   "title": "Man taken to hospital with serious injuries after collision between e-bike, vehicle in Mississauga",
-   "us": false
-  },
-  {
-   "breaking": false,
-   "score": 15,
-   "story": "highway-accident",
-   "title": "What the Round Rock Cybercab police report reveals about the barrier crash",
+   "breaking": true,
+   "score": 40,
+   "story": "bc-ferries-weather-cancellations",
+   "title": "High winds and rough seas battered Puget Sound delaying or stopping multiple ferries as they faced hazardous conditions",
    "us": true
   },
   {
@@ -86,17 +65,10 @@
   },
   {
    "breaking": false,
-   "score": 50,
+   "score": 55,
    "story": "murray-river-boat-capsizing",
    "title": "Tributes pour in for after sports star, 31, dies in horror Christmas boat crash",
    "us": false
-  },
-  {
-   "breaking": false,
-   "score": 0,
-   "story": "none",
-   "title": "Patricia Stucky Obituary (2026)",
-   "us": true
   }
  ],
  "morning_sent": false,
