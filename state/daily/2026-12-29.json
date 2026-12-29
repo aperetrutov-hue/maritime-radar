@@ -1,5 +1,5 @@
 {
- "ai_calls": 164,
+ "ai_calls": 165,
  "alerts": [],
  "blocked": [
   {
@@ -2009,6 +2009,27 @@
    "story": "schooner-roseway-water-ingress",
    "title": "Schooner Roseway grounded during storm",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "indonesia-ferry-capsizes",
+   "title": "They Helped Save Hundreds of Lives on Sinking Ferry and Were Last to Be Rescued",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 40,
+   "story": "lunenburg-yacht-sinking",
+   "title": "Luxury yacht partially sinks in Lunenburg, N.S.",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "deep-sea-biology-report",
+   "title": "Never-before-seen creature the size of a human hand – with huge hairy arms – captured on film 2,200m deep in the Pacific",
+   "us": false
   }
  ],
  "learned": [
