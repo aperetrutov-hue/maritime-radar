@@ -1,5 +1,5 @@
 {
- "ai_calls": 209,
+ "ai_calls": 210,
  "alerts": [],
  "blocked": [
   {
@@ -356,6 +356,46 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Russia’s Oscar II-Class Nuclear Submarine Carried 24 Supersonic Missiles Between Its 2 Hulls to Hunt US Navy Aircraft Carriers"
+  },
+  {
+   "conf": 80,
+   "reason": "Strategic military concern regarding undersea cables in a geopolitical tension zone.",
+   "title": "GIUK Gap: The Cold War Submarine Gate Where Undersea Cables Are the New Worry"
+  },
+  {
+   "conf": 90,
+   "reason": "Military pact involving submarine capabilities in a contested region.",
+   "title": "What a Three-Nation Submarine Pact Means for the Philippines and Its Neighbors"
+  },
+  {
+   "conf": 85,
+   "reason": "Procurement of nuclear materials for military submarine fleet.",
+   "title": "Government Pushes to Import Uranium Ingot for Nuclear Submarines"
+  },
+  {
+   "conf": 90,
+   "reason": "Expansion of naval military capabilities.",
+   "title": "Turkey accepts third Reis-class submarine into service; Hisar-O and UMTAS Cirit deliveries continue"
+  },
+  {
+   "conf": 95,
+   "reason": "Military naval operations in a contested maritime zone.",
+   "title": "U.S. Says China Expands Nuclear Submarine Operations in Yellow Sea"
+  },
+  {
+   "conf": 90,
+   "reason": "Testing of military submarine technology.",
+   "title": "Taiwan’s most advanced submarine to date completes its first deep-diving test"
+  },
+  {
+   "conf": 85,
+   "reason": "Procurement of nuclear materials for military submarine fleet.",
+   "title": "Seoul seeks uranium ingots for nuclear submarines"
+  },
+  {
+   "conf": 95,
+   "reason": "Military naval fleet expansion and threat assessment.",
+   "title": "Pentagon doubles estimate of China’s nuclear attack submarine fleet to 12 in sobering report"
   }
  ],
  "items": [
@@ -1841,6 +1881,27 @@
    "score": 50,
    "story": "murray-river-boat-capsizing",
    "title": "Premier offers Tasmania’s condolences to Hawthorn after death of Jarman Impey",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "titanic-historical-reference",
+   "title": "New Liverpool bar to open alongside permanent Titanic exhibition",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "local-medical-emergency",
+   "title": "Person with abdominal pain at Parrotts Ferry Road, Sonora CA",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "none",
+   "title": "Driver issued warning for not clearing snow from vehicle on Ottawa highway",
    "us": false
   }
  ],
