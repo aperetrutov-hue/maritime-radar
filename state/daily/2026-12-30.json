@@ -1,5 +1,5 @@
 {
- "ai_calls": 263,
+ "ai_calls": 268,
  "alerts": [],
  "blocked": [
   {
@@ -2487,6 +2487,13 @@
    "score": 30,
    "story": "coastal-storm-hampton-roads",
    "title": "California braces for up to 12 feet of Sierra snow, flooding",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "schooner-maine-rescue",
+   "title": "Coast Guard rescues three people from historic schooner Roseway grounded, sank off Maine coast during nor’easter",
    "us": true
   }
  ],

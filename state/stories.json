@@ -9341,24 +9341,24 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-30T20:21:28+00:00",
+  "brk_at": "2026-12-30T20:50:47+00:00",
   "brk_score": 95,
   "eff": 85,
   "first_seen": "2026-12-22T12:00:31+00:00",
   "headlines": [
-   "Coast Guard makes dramatic rescue but historic schooner sinks off Maine",
    "Supporters hope to rescue historic schooner submerged in Rockland",
    "101-Year-Old Historic Schooner Sinks Off US Coast After Running Aground In Powerful Storm",
    "Historic Ship Sinks Off the Coast of Maine",
    "Aging, Proud Maine Schooner Sinks In Gale Coastal Storm, Likely Not Salvageable",
-   "Nor'easter leaves schooner Roseway underwater in Maine"
+   "Nor'easter leaves schooner Roseway underwater in Maine",
+   "Coast Guard rescues three people from historic schooner Roseway grounded, sank off Maine coast during nor’easter"
   ],
   "hot": "schooner-maine-rescue",
-  "last_seen": "2026-12-30T20:21:28+00:00",
+  "last_seen": "2026-12-30T20:50:47+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVVdYWmhUYzJldkd1U1pjNVBsOFpYeUN1T2JYb3d5RkZzaGt2aFllSmVWeUI5bnJwQnNBVWRVbFpSeUlFTUZjeFlxV1daemZuRmNadFN6VlExN1ZzWW5tLU1LdHJYZHJJR3lPYXFsTTA2U1QxXy1fXzExLTYtX0JiZ3QxRVZCOVlrWlItajhTUTdRQ1FJZHc?oc=5",
-   "published": "2026-12-30T19:13:42+00:00",
-   "title": "Nor'easter leaves schooner Roseway underwater in Maine"
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNcW5WRmJvUmxJOGl0R2xOaTJmZ2w4Q1FBdENHUVRkNzhDQUliQXdHRHZuSFVmS1dLUDQ1YUlOVGVfa0NXUVdvNXk3bTdabEE5aUtlSlVpOC11SXpTVjNOV1A5N210Q3Q5aXh3LThIVy1rUzJkaTFpZUUxZEZMcGtJRjg5Yw?oc=5",
+   "published": "2026-12-30T20:35:03+00:00",
+   "title": "Coast Guard rescues three people from historic schooner Roseway grounded, sank off Maine coast during nor’easter"
   },
   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSHk1T1VYWGNjM1JDS0JnYS1ZWHo4NHpyWXFjSWhIWDBaRnpqV0FyekpTMVZvNU03UXozN0RWZFFWVk1jQV9lVHZsRl80bnVQQkRzaE5FeUFWQWJHNkdVQjVBdTZRQUtrNVVPd181a1hBdko0ZnVkUXJmM1ZtNGNxNFA5LUs?oc=5",
   "names": [
@@ -9385,6 +9385,11 @@
     "published": "2026-12-30T19:13:42+00:00",
     "source": "The Weather Channel",
     "trade": false
+   },
+   {
+    "published": "2026-12-30T20:35:03+00:00",
+    "source": "The Boston Globe",
+    "trade": false
    }
   ],
   "score": 95,
@@ -9403,7 +9408,8 @@
    "Portland Press Herald - Maine Sunday Telegram",
    "Marine Insight",
    "b985.fm",
-   "The Weather Channel"
+   "The Weather Channel",
+   "The Boston Globe"
   ],
   "title": "101-Year-Old Historic Schooner Sinks Off US Coast After Running Aground In Powerful Storm",
   "topic": "Schooner rescue off Maine",
