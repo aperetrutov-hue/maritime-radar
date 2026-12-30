@@ -1,5 +1,5 @@
 {
- "ai_calls": 272,
+ "ai_calls": 273,
  "alerts": [],
  "blocked": [
   {
@@ -2541,6 +2541,34 @@
    "score": 10,
    "story": "local-fire-accident",
    "title": "Man charged with two counts of manslaughter in fatal Thunder Bay fire",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "coast-guard-missing-person-search",
+   "title": "Coast Guard ends 22-hour search for missing person off San Diego",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "schooner-roseway-water-ingress",
+   "title": "UPDATED: Roseway recovery efforts spend Day 2 removing hazmat materials",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "somali-piracy-resurgence",
+   "title": "Somali Pirates Seize Fishing Boat as Attacks Return off Horn of Africa",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 60,
+   "story": "yacht-tender-collision-fatality",
+   "title": "Harrowing new details in death of goalkeeper, 25, & family after boat driver ‘left passengers to drown to save own life’",
    "us": false
   }
  ],
