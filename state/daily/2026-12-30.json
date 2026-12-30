@@ -1,5 +1,5 @@
 {
- "ai_calls": 136,
+ "ai_calls": 137,
  "alerts": [],
  "blocked": [
   {
@@ -161,6 +161,21 @@
    "conf": 90,
    "reason": "Energy supply chain impacted by geopolitical conflict and sanctions.",
    "title": "Russian gas flows to Europe via undersea pipeline stay at lowest since mid-1970s"
+  },
+  {
+   "conf": 90,
+   "reason": "Vessels avoiding area due to military strikes in Cuba",
+   "title": "Playing it safe? Two LNG tankers steer clear of Florida Straits after Cuba strikes"
+  },
+  {
+   "conf": 80,
+   "reason": "Naval expansion in potential conflict zone",
+   "title": "Iran Navy Expands Operations to Gulf of Oman, Indian Ocean"
+  },
+  {
+   "conf": 70,
+   "reason": "Military-grade counter-drone tech for maritime assets",
+   "title": "ACUA to Lead $1M UK Program to Equip USV with Counter-Drone Technology"
   }
  ],
  "items": [
@@ -1142,6 +1157,55 @@
    "score": 50,
    "story": "seoul-ship-collision-spill",
    "title": "South Korean coast guard books tanker’s third mate after collision and oil spill",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "murray-river-boat-capsizing",
+   "title": "Jarman Impey Boat Crash: What Police Are Examining and What Is Still Unclear",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 40,
+   "story": "aviation-accident-report",
+   "title": "Two F-16 fighter jets collide at Tucson International Airport, pilots medically evaluated",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "local-medical-emergency",
+   "title": "Elevator entrapment on Montgomery Ferry Drive, Atlanta GA",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "local-traffic-stop",
+   "title": "Garners Ferry Road water main repaired; road work expected to continue into next week",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "none",
+   "title": "Ringing in 2027 across Northern Ireland",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "titanic-historical-reference",
+   "title": "The Titanic of the VMSZ iceberg-proof, Pásztor silent as a grave",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 60,
+   "story": "hydromover-sinking-singapore",
+   "title": "Electric cargo vessel sinks after incident with bunker barge in Singapore",
    "us": false
   }
  ],

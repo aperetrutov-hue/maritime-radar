@@ -386,24 +386,24 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-30T06:51:06+00:00",
+  "brk_at": "2026-12-30T10:45:39+00:00",
   "brk_score": 40,
   "eff": 40,
   "first_seen": "2026-12-23T03:58:36+00:00",
   "headlines": [
-   "Black Box Recovered Air Crash In Imo, Survivor In ICU",
    "Two Arizona Air National Guard fighter jets collide on Tucson tarmac",
    "Two F-16 fighter jets collide while taxiing at Arizona airport; pilots undergo medical evaluation",
    "Two US F-16 Fighter Jets Collide at Tucson International Airport in Arizona; Pilots Safe",
    "Bomb threat aboard LGA-bound flight",
-   "Two military jets catch fire after colliding on the ground at Tucson International Airport"
+   "Two military jets catch fire after colliding on the ground at Tucson International Airport",
+   "Two F-16 fighter jets collide at Tucson International Airport, pilots medically evaluated"
   ],
   "hot": null,
-  "last_seen": "2026-12-30T06:51:06+00:00",
+  "last_seen": "2026-12-30T10:45:39+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQ0FLNERXay1rNkpXUXRPSEtvUWl4dlJ4ZV9ESVhoajRxRE5rS1hnWWVDSmdpa2NHdk9KWjVOd1c3OHlwSktjeG53M0kyOHQzX2FpUzFydFk5am9tM3BXQWZZQjYtZWlnZ3RycnZNUFl1LU54cGpYbXFzS0tubGtHX1J1czV3Q3VuUmdxeVR0SUZiNVpweW01UjVMVnctS2x0WjgxVlZ0eWpKb2F2eDFvMkVYQXhTZDRhUkpqRFVYeVlxY1JyT0FLWkJaelBydVcw0gHWAUFVX3lxTE1wWFVBaGlnMUlVWnRIYlZfa0RId3FMS0dQRFRkMU1DWFp0RmNJR3hsRU03b1AtN1J6OElIVE14ZGpkYVNMcnY4YmsxUm92czlVUnRaOEQxT29iTU83alhGNGlNRkE0c3JnYmxheXdVUlBQZWRiLVM2cGxob1d5dkpCUVlHLUdHVG1EVFJ0NGVBaU9xTkZ2NzJ3MW1rdlA4WlNUNmt5WmhRMzNsQm1RaFF2VVlDZUlyeUo4VDZMR0d3a1poTG5Ta3lOb2FvQ25TZXFCb1pYZlE?oc=5",
-   "published": "2026-12-30T03:26:07+00:00",
-   "title": "Two US F-16 Fighter Jets Collide at Tucson International Airport in Arizona; Pilots Safe"
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPWlhXNk5DTThJcW1nVjZuOXZNeVJUbmNSUUpiY0EtVTNiUzRiS055SUp2cFJhYklmVzY1b2ROaXlhQWl2NjNYeTByNjFLdUdkNGNRRUgyYzNaaks1a2JqMEtHemd4R0NXaHBzT1BXQUVUT2V6Q0ppNkNtQXhSc3hqYTNWS0NhU3lSX1F6akZuaktrbWUxQWJicXRheXA4VXZHdVotRzB1ZEdJTGNiX1JqVFdUaXVQYXRhUWgzOWIwNjl6d3pVX2c1VkNjNzFUaHluWlJyeEVlU0JBbTRPQjlYZkFpTUtPZGJlV2c?oc=5",
+   "published": "2026-12-30T05:06:02+00:00",
+   "title": "Two F-16 fighter jets collide at Tucson International Airport, pilots medically evaluated"
   },
   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB6U2Fqd3p5a0tSdk5CdXFxX3QxMW9zdnluNndxUHNSeTFVblJ3dUM5LVNWSkw1MEE5VlJ0UTVxRFlwNHRYQ2lQSjV3dHMwWW5yOU1VQ1pzc09QNF92WW43QmtCSm4?oc=5",
   "names": [
@@ -411,11 +411,6 @@
   ],
   "one_line": "The FAA is investigating a near-midair collision involving a Delta flight and a private jet.",
   "recent": [
-   {
-    "published": "2026-12-29T22:31:03+00:00",
-    "source": "GMA Network",
-    "trade": false
-   },
    {
     "published": "2026-12-30T00:59:58+00:00",
     "source": "Lokmat Times",
@@ -434,6 +429,11 @@
    {
     "published": "2026-12-29T23:19:28+00:00",
     "source": "Daily Sitka Sentinel",
+    "trade": false
+   },
+   {
+    "published": "2026-12-30T05:06:02+00:00",
+    "source": "NewsBreak: Local News & Alerts",
     "trade": false
    }
   ],
@@ -5100,7 +5100,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-30T03:44:54+00:00",
+  "brk_at": "2026-12-30T10:45:39+00:00",
   "brk_score": 70,
   "checked_old": null,
   "eff": 70,
@@ -5109,14 +5109,15 @@
    "Video: Electric Supply Boat Sinks off Singapore",
    "Video: Battery-Electric Supply Boat Sinks off Singapore",
    "Electric supply boat sinks in Singapore harbour; all on board evacuated",
-   "Electric Vessel Hydromover 002 Sinks in Singapore During Sea Trials"
+   "Electric Vessel Hydromover 002 Sinks in Singapore During Sea Trials",
+   "Electric cargo vessel sinks after incident with bunker barge in Singapore"
   ],
   "hot": null,
-  "last_seen": "2026-12-30T03:44:54+00:00",
+  "last_seen": "2026-12-30T10:45:39+00:00",
   "latest": {
-   "link": "https://www.bairdmaritime.com/security/incidents/accidents/hydromover-002-sinks-singapore-harbour",
-   "published": "2026-12-30T02:51:06+00:00",
-   "title": "Electric supply boat sinks in Singapore harbour; all on board evacuated"
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZVdVblo4dTNoNDFET2ZvaVVheFVkWnE0d2ZiS1RqemZUSjNnNmZWdTBtZUxrY21ST05ubjA1dGNDRFdlT2FIRUJiZzh4c2hpQzdzQmpadnNvZVNoNmp4dVNGcEhtZTJ4VmdhZ1MzclJJcUhPd3pzNnZwNnZQSlBfNDQwRlcyVzNQWDNsb2p1V0NqeVVvUk9vLU16RmMyQQ?oc=5",
+   "published": "2026-12-30T09:06:51+00:00",
+   "title": "Electric cargo vessel sinks after incident with bunker barge in Singapore"
   },
   "link": "https://maritime-executive.com/article/video-electric-supply-boat-sinks-off-singapore",
   "names": [
@@ -5124,16 +5125,6 @@
   ],
   "one_line": "Footage captures the sinking of the electric supply boat Hydromover 002 off Singapore.",
   "recent": [
-   {
-    "published": "2026-12-29T20:16:00+00:00",
-    "source": "The Maritime Executive",
-    "trade": true
-   },
-   {
-    "published": "2026-12-29T20:16:00+00:00",
-    "source": "The Maritime Executive",
-    "trade": true
-   },
    {
     "published": "2026-12-30T02:51:06+00:00",
     "source": "Baird Maritime",
@@ -5143,13 +5134,19 @@
     "published": "2026-12-29T23:25:20+00:00",
     "source": "Data Portuaria",
     "trade": false
+   },
+   {
+    "published": "2026-12-30T09:06:51+00:00",
+    "source": "safety4sea",
+    "trade": false
    }
   ],
   "score": 70,
   "sources": [
    "The Maritime Executive",
    "Baird Maritime",
-   "Data Portuaria"
+   "Data Portuaria",
+   "safety4sea"
   ],
   "title": "Video: Battery-Electric Supply Boat Sinks off Singapore",
   "topic": "Electric boat sinking",
@@ -6434,45 +6431,6 @@
   "topic": "Lake Superior historic schooner found",
   "us": true
  },
- "lam-dong-cargo-ship-sinking": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-23T10:10:04+00:00",
-  "brk_score": 45,
-  "eff": -19,
-  "first_seen": "2026-12-22T12:40:17+00:00",
-  "headlines": [
-   "Ships warned to avoid the area where a cargo ship sank off the coast of Lam Dong province.",
-   "Lam Dong province promptly provided assistance to two fishing boats that sank after being hit by large waves.",
-   "Sunken cargo vessel poses oil spill risk off Lam Dong"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-23T10:10:04+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORmFSUjF5OW43VHM4VlJHSXdIcER5dkNXaWMxMHJ6U3hnLUxvS3BvT0h1dkNvejJHNWl3V1J5cklCS04tc3JfQVpiUU9UdkYwVnRjSzN5Q2lZank3di1EeFp6VjRDVnM1Qm14aHV3VmVtQkQ1Tl96VHlFS0dtZ3k1VjllTXB3SUpOMjIxSGZ5MHViZzItMzIzVlFqR2h4QXdVZ1lMcUtaTFFlT0pBd0lLckVncVNzZldxSGNZ?oc=5",
-   "published": "2026-12-23T10:00:00+00:00",
-   "title": "Sunken cargo vessel poses oil spill risk off Lam Dong"
-  },
-  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSngyMTlLejBCS216MkZTNC1VdGJJSjQwVzVoRTBiS191aFJ5aFpCR0lJVVFqMHpmUWV6TjNoRjJHaXNHMmtTaGJLTy1XNThTczYyT3VqcUg1ZUhUNDJnd2ZTM2lVdUVpQkhOZzZXX3N3bVl5Q0RKcWlDRjhqbkdsb2dNZFJqczh2MmQ0QnRvOEhxZVpKS1Y0?oc=5",
-  "names": [],
-  "one_line": "A cargo ship has sunk off the coast of Lam Dong province, prompting authorities to issue a navigation warning to nearby vessels.",
-  "recent": [
-   {
-    "published": "2026-12-23T10:00:00+00:00",
-    "source": "DTiNews",
-    "trade": false
-   }
-  ],
-  "score": 45,
-  "sources": [
-   "Vietnam.vn",
-   "DTiNews"
-  ],
-  "title": "Ships warned to avoid the area where a cargo ship sank off the coast of Lam Dong province.",
-  "topic": "Cargo ship sinks Vietnam",
-  "us": false
- },
  "lampedusa-migrant-shipwreck-dec-2026": {
   "alerted": null,
   "big_sent": false,
@@ -6934,34 +6892,29 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-30T06:51:06+00:00",
+  "brk_at": "2026-12-30T10:45:39+00:00",
   "brk_score": 45,
   "eff": 45,
   "first_seen": "2026-12-23T02:21:02+00:00",
   "headlines": [
-   "Fire crew sent for lift assist near Alto Park Elementary, Rome GA",
    "Fire department assists EMS with patient lift at River Road, Vanceboro NC",
    "Person needing medical transport near Portland, Portland OR",
    "Eight people were evaluated after reportedly feeling ill in the pool area of the Margaritaville Resort in Hyannis Tuesday night.",
    "Caller disputes being removed from hospital, Atlanta GA",
-   "Animal bite reported near Dowdy Ferry Road in Dallas, Dallas TX"
+   "Animal bite reported near Dowdy Ferry Road in Dallas, Dallas TX",
+   "Elevator entrapment on Montgomery Ferry Drive, Atlanta GA"
   ],
   "hot": null,
-  "last_seen": "2026-12-30T06:51:06+00:00",
+  "last_seen": "2026-12-30T10:45:39+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNeW91SmNqTTh0OUNxcE1DVXNaSGJEanNEb1huM3N2eUFCSzdPX3dRLVV3US16bXdYQldaeUtGWTI2ODYzdkdQUkhaY0JuaTVJanJKSk5KZUF1cUtyVW9IMjZnYlJNeVROcVVLOXltOFVjUkFoQnAwUHcxMjFMZDl1NlBEb2JqZ202QUV5STJzR3IzamVOUzZGN3VWRkJETndrMXRpVFROTE5fZUxHTzBudldmSmhCTzRjWHVoZU95R3g5aWlTNHFpS2w3bHo2MUdhVHNWQTRuS1dIaVk?oc=5",
-   "published": "2026-12-30T04:25:03+00:00",
-   "title": "Eight people were evaluated after reportedly feeling ill in the pool area of the Margaritaville Resort in Hyannis Tuesday night."
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRkkyUUwxUFlkazBoMmllQ1dTZ3JJa21yTDJWTGhzWUNJUno0VXhEOE5rSFVMTnpzdzJvNlhHZTRGem5reFBWSlowRm1LYUpyV0Z5eFFWdUNQd29MSDFjbFNBTG1jQlR1SVlRUm9uZDRDajRSVGtOR0xOLWg3R0FnRk9aTlpCVnRCcjJKekJ3WXR2VVdQaERSV1BrSm5RSDZDN25OTzJ5aUlKNXJhQlZyRl9qSUo?oc=5",
+   "published": "2026-12-30T10:08:12+00:00",
+   "title": "Elevator entrapment on Montgomery Ferry Drive, Atlanta GA"
   },
   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUHA1dmpseUVtTG1hYWdkc1VGSW9SVWdUZDhYNmRiNU5KNmlLanBtQUZwUmR5cGZkWkpLT3ZqODI0R2JyOWhtc09RVDBlRWRIS1hmSlV3SjZoOHVKM1pSdXo5Vll6SEdnZ1VBQ1p1VkhwU0F6UFZyelQwSXBacFJTYi0wd0c4cU5ZRzRicmZnRDd2ajJMeU5GdDhRVkUxb01PV0YxdldBNGlCbmhPdFAteFBB?oc=5",
   "names": [],
   "one_line": "An American tourist died during a scuba diving excursion off the coast of Puerto Morelos.",
   "recent": [
-   {
-    "published": "2026-12-29T19:21:49+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   },
    {
     "published": "2026-12-30T04:25:03+00:00",
     "source": "Facebook",
@@ -6974,6 +6927,11 @@
    },
    {
     "published": "2026-12-29T22:48:48+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   },
+   {
+    "published": "2026-12-30T10:08:12+00:00",
     "source": "NewsBreak: Local News & Alerts",
     "trade": false
    }
@@ -7005,19 +6963,19 @@
   "eff": 30,
   "first_seen": "2026-12-21T09:07:30+00:00",
   "headlines": [
-   "10 tonnes of coal seized in Patenga",
    "Drivers leave scene after crash at gas station, Atlanta GA",
    "Driver arrested in fatal intersection crash that killed Cancun food delivery courier",
    "Woman struck by vehicle in Brampton suffers serious injuries",
    "Man arrested after police find firearms during traffic stop, seize 12 more from residence",
-   "Traffic stop involving gray Tesla on Johnson Ferry Rd, Atlanta GA"
+   "Traffic stop involving gray Tesla on Johnson Ferry Rd, Atlanta GA",
+   "Garners Ferry Road water main repaired; road work expected to continue into next week"
   ],
   "hot": null,
-  "last_seen": "2026-12-29T20:25:37+00:00",
+  "last_seen": "2026-12-30T10:45:39+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORVMyQ0Nuc3lUMlpBWnNzRXNaQlpJcWFpdEFCZWxaaDBqeERIX1Jja3plakFKQUlaN3ZnOFZSbVZzYW5lMlYzZlVCY2dKMDEtRDJaQ25oZEVUY0VCOWZ3WjRTYUtEaUVsTkU2Sm1vZmdwalV4TWNiR2Zla3d4NzZaWTVBUjFCWEVQcU9SLUZPa3EtZUpHWVk3V0xvenhBUklneE1keXQ0SVZOSnUwN0xTNk50WDZCNUo0ZU1YeGVINVJMNDhtanc?oc=5",
-   "published": "2026-12-29T20:10:05+00:00",
-   "title": "Traffic stop involving gray Tesla on Johnson Ferry Rd, Atlanta GA"
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQRHZEcHR0YlhmN1AzWmVOdzVkeGh1WktHVzBMbjBBb25RRlZIRlVDVFVBQmRjMVRPX1d6TDh0TllJaGxGT1RjM2s2c1VEVk5TcjZmR1lHcjJYT1Y3NkNnREVsVncyemdHTnY4eXBxVDdMUG84NHlyVF9TT2IxZkRJbEtPVFNOaHZFWUxjSW9qN2JMdWwwNE80WW5LajlMdFZ1TWZ0NjVGUkZZYVNxcW9xa1Rjbjg4SnB0M0lQYmZHelhQbE1mWHU1RklLWTZraHR5NFE?oc=5",
+   "published": "2026-12-29T21:30:00+00:00",
+   "title": "Garners Ferry Road water main repaired; road work expected to continue into next week"
   },
   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQM2hJTERSeFR2UGpKRlgyaTdtS2NTQmRHejdxai1SYWRvNW0wdjZNelBjNW9kWW02Q3ZBSUFZQjd1T3ZNMUlUVVhrYUdjWWY3SE9jRHNELTFIR1pwX1FGOUt1U2hpeU5oNmJQRkpRbHVTTmw4TFZkc09MdnBnQUg1c2RwNmFJcHU2WVgxemdKMF9lekJ1RWJyOWc3cnRBazRyZ3pwa2I2TEFOOWloM3hnTFZ4TkxYVmdY?oc=5",
   "names": [
@@ -7025,23 +6983,7 @@
    "Matthew Barber"
   ],
   "one_line": "A hit-and-run incident occurred at a Circle K in Chapin, South Carolina.",
-  "recent": [
-   {
-    "published": "2026-12-29T15:05:16+00:00",
-    "source": "Riviera Maya News",
-    "trade": false
-   },
-   {
-    "published": "2026-12-29T13:09:45+00:00",
-    "source": "CTV News",
-    "trade": false
-   },
-   {
-    "published": "2026-12-29T20:10:05+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
+  "recent": [],
   "score": 30,
   "sources": [
    "NewsBreak: Local News & Alerts",
@@ -7851,19 +7793,19 @@
   "eff": 100,
   "first_seen": "2026-12-28T21:38:16+00:00",
   "headlines": [
-   "Jarman Impey was a hometown hero. After his death, it may never be whole",
    "Jarman Impey 'travelling at 130km/h before his boat snapped in two'",
    "Jarman Impey death: Police examine boat for mechanical failure after tragic accident",
    "Jarman Impey crash: Police probe mechanical failure after AFL star’s speedboat split in two on Murray River",
    "Jarman Impey Tributes: AFL Mourns ‘One of Our Very Best’ as Police Examine Capsize",
-   "Jarman Impey Missing as Hawks Rally Around Family"
+   "Jarman Impey Missing as Hawks Rally Around Family",
+   "Jarman Impey Boat Crash: What Police Are Examining and What Is Still Unclear"
   ],
   "hot": "murray-river-boat-capsizing",
-  "last_seen": "2026-12-30T10:06:27+00:00",
+  "last_seen": "2026-12-30T10:45:39+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQcl8waUthMHF5MnJyaGJYZVJBT3Uzd1UzNnh1UVVmVjY4TkNrM1FwQWdrejZvZWpIaVRlcGZKdGRYNk41T2xzX1poRzAzdnM2di1YSy1sOHBEc3ZGOG1na3I2TFJYLWg0VWFRTkhla0lmTHNKeWZZT24wTGxRNXktUy1aXzZ1MlNQYlpnM2ZGV1lDWU82Wm9raWxWTXNQVDhrTkNWelgzZWItb0JZMDdNWm9PdjBMaHZfSUtjVUZuMkVTSk5sa1l3YWRvN0NCMkpEVVZtVlQ3LTJMVDlvVnhQOEtNTdIB6AFBVV95cUxPTmpjVkxMLU5BdkR5RnMtQjh2dDFHVE5mNnVIQTBRd29pN18wUmxUdXNBREFvNVBxaWdtdzZuRC1jY2FJSjZlWk5hVGpWRUdZOV8tXzA0ZnlucTJaQmlMTmdIUnRhdElyOEdTSTVUamctN053TjdBTXNrQnVJNkN0OTlpTUtfMDU3bG1PQVFTTVFnZkN4bl80LTZPblIwUmxsMDJ1VzhvNFkyVGVxY3JZMmZza3psNWZGUjlnS2FFNkR5cFNWanpDM1VVaG9hZUg1T0ZMbVg1NE9INDRBVW52MGxRaWJDdmRR?oc=5",
-   "published": "2026-12-30T09:39:00+00:00",
-   "title": "Jarman Impey crash: Police probe mechanical failure after AFL star’s speedboat split in two on Murray River"
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRWcwdjlwZElQQzZYM0FmRXFoaE5fWUZic014UWhHVjJUR21veGVlWmgxbVdHQzBnc1pSTmUzOUFuTXloSmhMRE4tWE0zWXZNV0RTOERsbXJvOTNDWGR6d2FsbHpUNEo0cFpJdExpQndiVUZYQ2kyeXRwaGRqbVZhVjVLNVBHNUpYWm9aejZRQ2U5TERBcU80VnRLTGY1SE1ydlBBaWttRVVTSGl1WVVMdV9wcw?oc=5",
+   "published": "2026-12-30T10:10:54+00:00",
+   "title": "Jarman Impey Boat Crash: What Police Are Examining and What Is Still Unclear"
   },
   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQS05pdVU2VUZnS3ZERzdmTWJmbGxjc1dfMWpDU3FicDd3UERidFRUbzJVcC1odHppMTFxZExrM1VBVEJrbnU2bDBoOTh5WjBkUkhQWG55Q1NEcmR2ZU1qZlNoTHA1UWx2M0djWkdwQWFqNnZpb21qU1lLbHp1ZHRpZ1pIY283TkhLRy15NE8wTWdvNjZNZTBlMjhZTnAydm1qSVpMTXNEemJRSm5NR1hNQUN2aUFrT0RFdjU5SVRSMHU?oc=5",
   "names": [
@@ -7872,11 +7814,6 @@
   ],
   "one_line": "Footage emerges of the speedboat involved in the fatal accident of Jarman Impey.",
   "recent": [
-   {
-    "published": "2026-12-30T00:22:37+00:00",
-    "source": "News24",
-    "trade": false
-   },
    {
     "published": "2026-12-29T23:47:16+00:00",
     "source": "ABC News & Headlines – Australian Broadcasting Corporation",
@@ -7970,6 +7907,11 @@
    {
     "published": "2026-12-30T09:39:00+00:00",
     "source": "The West Australian",
+    "trade": false
+   },
+   {
+    "published": "2026-12-30T10:10:54+00:00",
+    "source": "Around Prague",
     "trade": false
    }
   ],
@@ -8415,19 +8357,19 @@
   "eff": 40,
   "first_seen": "2026-12-25T18:08:07+00:00",
   "headlines": [
-   "An osprey named Somone broke her wing and missed her flight to West Africa. Then two ornithologists booked her a seat on a plane",
    "Slight increase in copper, nitrogen, phosphate concentrations in the Black Sea",
    "MARINA orders Cokaliong to explain vessel grounding",
    "VESSEL REVIEW | Santa Elena – French builder unveils solar-electric catamaran yacht",
    "VESSEL REVIEW | Pearl Odyssey – Singapore operator's new methanol bunkering ship with 9,000cbm capacity",
-   "Tianjin Southwest's new ammonia dual-fuel gas carrier formally named"
+   "Tianjin Southwest's new ammonia dual-fuel gas carrier formally named",
+   "Ringing in 2027 across Northern Ireland"
   ],
   "hot": null,
-  "last_seen": "2026-12-30T08:09:14+00:00",
+  "last_seen": "2026-12-30T10:45:39+00:00",
   "latest": {
-   "link": "https://www.bairdmaritime.com/superyachts/whisper-52-santa-elena-review",
-   "published": "2026-12-30T07:56:00+00:00",
-   "title": "VESSEL REVIEW | Santa Elena – French builder unveils solar-electric catamaran yacht"
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNc1N2cmFEQV83QzFVM2xIY3FHUDBSeXc5NmpjWGwxTjhFZDNERDZqbGU5dmhFUnVCbXBBUHZZN0xLQzBLRU9GSHA1ZWNCbkN0OWxDRjgtV0F4cWhsSHBzajBZTVJtZVJkaGI3MVZxVFpIek1GREE2ZzRFLTR0TlFUMXZyblprSHNjaXhSeVlkMldXRUZKQVo4dXdXMA?oc=5",
+   "published": "2026-12-30T10:37:00+00:00",
+   "title": "Ringing in 2027 across Northern Ireland"
   },
   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNR28ydVVib0hDUWVfTkY1d3FlX1hPTEJqVDRxUHdyN3oxZHBlel9FM0lMYURfTVotMmFQOVE5YkZWUWNDVUtSaGpjN0RpYkhvQmpUYnpGMVltb3R6UFVCbEdOdE9CdFNYa0Utc29kc1FpTnBiLVpGZE5IQ2NDZWtoZW1WWFB6djhjd2ExLQ?oc=5",
   "names": [
@@ -8441,21 +8383,6 @@
   "one_line": "The chemical tanker Huemul achieves reduced fuel use during sea trials with a scale kite.",
   "recent": [
    {
-    "published": "2026-12-29T21:33:29+00:00",
-    "source": "Legacy | Obituary",
-    "trade": false
-   },
-   {
-    "published": "2026-12-29T21:45:00+00:00",
-    "source": "Nantucket Current",
-    "trade": false
-   },
-   {
-    "published": "2026-12-29T21:48:00+00:00",
-    "source": "WXII",
-    "trade": false
-   },
-   {
     "published": "2026-12-30T00:15:58+00:00",
     "source": "NewsBreak: Local News & Alerts",
     "trade": false
@@ -8468,11 +8395,6 @@
    {
     "published": "2026-12-30T01:17:32+00:00",
     "source": "Legacy | Obituary",
-    "trade": false
-   },
-   {
-    "published": "2026-12-29T22:28:31+00:00",
-    "source": "Soap Hub",
     "trade": false
    },
    {
@@ -8501,11 +8423,6 @@
     "trade": false
    },
    {
-    "published": "2026-12-29T21:33:05+00:00",
-    "source": "Marine Log",
-    "trade": false
-   },
-   {
     "published": "2026-12-30T07:37:40+00:00",
     "source": "БНР Новини",
     "trade": false
@@ -8529,11 +8446,15 @@
     "published": "2026-12-30T07:44:31+00:00",
     "source": "Baird Maritime",
     "trade": true
+   },
+   {
+    "published": "2026-12-30T10:37:00+00:00",
+    "source": "Farming Life",
+    "trade": false
    }
   ],
   "score": 40,
   "sources": [
-   "MARCA",
    "WJAR",
    "朝日新聞",
    "CBC",
@@ -8572,7 +8493,8 @@
    "A-Z Animals",
    "БНР Новини",
    "Manila Standard",
-   "Baird Maritime"
+   "Baird Maritime",
+   "Farming Life"
   ],
   "title": "What Happens When A Freighter Hits A Lock Wall",
   "topic": "Warhammer game news",
@@ -11798,15 +11720,15 @@
   "eff": 40,
   "first_seen": "2026-12-22T21:28:04+00:00",
   "headlines": [
-   "Cameron refused to cut Titanic and Fox had to accept his standoff",
    "Child star from Titanic revealed surprising amount he still earns from movie nearly 30 years later",
    "A new headstone honoring two unknown victims of the mysterious 1934 SS Morro Castle fire was revealed at a cemetery in Neptune, N.J., according to News 12 New Jersey. The major tragedy killed 137 people on board and to this day...",
    "Between Chicago & Milwaukee Is A Museum With The Dark Knight's Batmobile, A Titanic Deck Replica, & A 1928 Carousel",
    "Rare Titanic artefacts go on display in Liverpool",
-   "New Titanic exhibition to open in Liverpool with rare artefacts"
+   "New Titanic exhibition to open in Liverpool with rare artefacts",
+   "The Titanic of the VMSZ iceberg-proof, Pásztor silent as a grave"
   ],
   "hot": null,
-  "last_seen": "2026-12-30T07:20:19+00:00",
+  "last_seen": "2026-12-30T10:45:39+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5jUUY3Y2ZIMjhza0tfS0lmRlBPdzVzU0pFT3RHVHJ1czJUVmFBZUROOEk2bjBDS3pFYmx0M0xwdFNXbVUzcnE1T1ZmcTZVREstZTMxQkVNNlhCX28?oc=5",
    "published": "2026-12-30T06:14:16+00:00",
@@ -11871,7 +11793,8 @@
    "Foro3D",
    "VT",
    "Yahoo",
-   "BBC"
+   "BBC",
+   "BALK Magazin"
   ],
   "title": "Remember when James Cameron bought 40 acres of the Mexican coastline, built a 17-million-gallon ocean tank, constructed a nearly full-size 775-foot steel replica of the Titanic, and literally sank it on camera instead of using CGI.Nobody will ever build a mov",
   "topic": "Titanic historical reference",
@@ -13113,40 +13036,6 @@
   "title": "‘Best Christmas present ever’: How sailor defied 150km/h winds in epic rescue",
   "topic": "Winter storm rescue",
   "us": true
- },
- "wolfe-island-ferry-failure": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -33,
-  "first_seen": "2026-12-23T10:38:51+00:00",
-  "headlines": [
-   "The Wolfe Island ferry failed last Christmas. Reports show even minor vibrations caused shutdowns"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-23T10:38:51+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPc0JhNGlSZ3F6blhSMGgzR1FBM1hOTTQ5NWJZa19QVU9uZHpYZ0hCWTFpbXdyMUFwckxPX2xxbjF3cFhPcHcxOGR3V3BoT1NET0tBU0NWVnNoNVRrU0wtWHFNRmpmam5lQnQ2LVhndllUdWtXMDAyX2I1UHg2a0NyUHowUll1cGdya0w5a3B3WUNNdTdmZnVv?oc=5",
-   "published": "2026-12-23T09:04:13+00:00",
-   "title": "The Wolfe Island ferry failed last Christmas. Reports show even minor vibrations caused shutdowns"
-  },
-  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPc0JhNGlSZ3F6blhSMGgzR1FBM1hOTTQ5NWJZa19QVU9uZHpYZ0hCWTFpbXdyMUFwckxPX2xxbjF3cFhPcHcxOGR3V3BoT1NET0tBU0NWVnNoNVRrU0wtWHFNRmpmam5lQnQ2LVhndllUdWtXMDAyX2I1UHg2a0NyUHowUll1cGdya0w5a3B3WUNNdTdmZnVv?oc=5",
-  "names": [],
-  "one_line": "Reports indicate that the Wolfe Island ferry experienced shutdowns last Christmas due to mechanical vibrations.",
-  "recent": [
-   {
-    "published": "2026-12-23T09:04:13+00:00",
-    "source": "CBC",
-    "trade": false
-   }
-  ],
-  "score": 30,
-  "sources": [
-   "CBC"
-  ],
-  "title": "The Wolfe Island ferry failed last Christmas. Reports show even minor vibrations caused shutdowns",
-  "topic": "Wolfe Island ferry",
-  "us": false
  },
  "woodland-semi-crash": {
   "alerted": null,
