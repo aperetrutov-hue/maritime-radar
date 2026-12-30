@@ -1,5 +1,5 @@
 {
- "ai_calls": 217,
+ "ai_calls": 221,
  "alerts": [],
  "blocked": [
   {
@@ -421,6 +421,11 @@
    "conf": 95,
    "reason": "Attack on commercial shipping in a conflict-prone region",
    "title": "Vehicle Carrier Ablaze After Attack Off UAE Coast"
+  },
+  {
+   "conf": 70,
+   "reason": "Involves military strike/operation against a cartel, which is an armed conflict scenario.",
+   "title": "American held captive by the Cártel Jalisco Nueva Generación freed by Mexican military"
   }
  ],
  "items": [
@@ -1977,6 +1982,20 @@
    "story": "aviation-accident-report",
    "title": "F-16 fighter jets collide at Tucson International Airport",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "local-medical-emergency",
+   "title": "Puerto Aventuras police confirm dead man on second floor of building",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "yacht-tender-collision-fatality",
+   "title": "Woman dies after collision with tender towed by 44m yacht Muchos Mas",
+   "us": false
   }
  ],
  "learned": [

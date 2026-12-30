@@ -6544,19 +6544,19 @@
   "eff": 45,
   "first_seen": "2026-12-23T02:21:02+00:00",
   "headlines": [
-   "Caller disputes being removed from hospital, Atlanta GA",
    "Animal bite reported near Dowdy Ferry Road in Dallas, Dallas TX",
    "Elevator entrapment on Montgomery Ferry Drive, Atlanta GA",
    "Medical call on Schuylkill Expressway near Ferry Avenue, Philadelphia PA",
    "Medical call near Paces Ferry Road SE, Atlanta GA",
-   "Person with abdominal pain at Parrotts Ferry Road, Sonora CA"
+   "Person with abdominal pain at Parrotts Ferry Road, Sonora CA",
+   "Puerto Aventuras police confirm dead man on second floor of building"
   ],
   "hot": null,
-  "last_seen": "2026-12-30T16:37:06+00:00",
+  "last_seen": "2026-12-30T17:25:50+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRkkyUUwxUFlkazBoMmllQ1dTZ3JJa21yTDJWTGhzWUNJUno0VXhEOE5rSFVMTnpzdzJvNlhHZTRGem5reFBWSlowRm1LYUpyV0Z5eFFWdUNQd29MSDFjbFNBTG1jQlR1SVlRUm9uZDRDajRSVGtOR0xOLWg3R0FnRk9aTlpCVnRCcjJKekJ3WXR2VVdQaERSV1BrSm5RSDZDN25OTzJ5aUlKNXJhQlZyRl9qSUo?oc=5",
-   "published": "2026-12-30T10:08:12+00:00",
-   "title": "Elevator entrapment on Montgomery Ferry Drive, Atlanta GA"
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMWZoczl1cFBzam81WnI1WnFxalNkbzA0MGZBZUVULTdhT3BMU2hSaGtYcVg3QkQtTUwzUTY1MzZTNDRtSm8zR3BPcVM0cS1zNEF6bHpEWXpybzdRM20ya1RmblRLNGw2ODRKeDc5QnJzMkRZaFQ3SS1XR21ST0FzS3g0dWtuNVlHSmtlWDFaY1ktTmVKUHQ4MFY0bEp6UXBKbE1rUloycDFVQ0tX?oc=5",
+   "published": "2026-12-30T17:06:05+00:00",
+   "title": "Puerto Aventuras police confirm dead man on second floor of building"
   },
   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUHA1dmpseUVtTG1hYWdkc1VGSW9SVWdUZDhYNmRiNU5KNmlLanBtQUZwUmR5cGZkWkpLT3ZqODI0R2JyOWhtc09RVDBlRWRIS1hmSlV3SjZoOHVKM1pSdXo5Vll6SEdnZ1VBQ1p1VkhwU0F6UFZyelQwSXBacFJTYi0wd0c4cU5ZRzRicmZnRDd2ajJMeU5GdDhRVkUxb01PV0YxdldBNGlCbmhPdFAteFBB?oc=5",
   "names": [],
@@ -6565,6 +6565,11 @@
    {
     "published": "2026-12-30T10:08:12+00:00",
     "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   },
+   {
+    "published": "2026-12-30T17:06:05+00:00",
+    "source": "Riviera Maya News",
     "trade": false
    }
   ],
@@ -12726,6 +12731,43 @@
   "title": "Hackers Are Taking Control of Luxury Yachts and Using Private Camera Footage to Blackmail Owners",
   "topic": "Luxury yacht hacking",
   "us": true
+ },
+ "yacht-tender-collision-fatality": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-30T17:25:50+00:00",
+  "brk_score": 65,
+  "first_seen": "2026-12-30T17:25:50+00:00",
+  "headlines": [
+   "Woman dies after collision with tender towed by 44m yacht Muchos Mas"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-30T17:25:50+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdWdSRi13Szc5cktKcU9wUTB6ZzE0dUdlMktvWjk2OVFpQ1ZILTlEeVFVUWJxWjk1dlVFaHNYd3NhdEFCRy1kUUJqOFBLNGlHNXh2SG5LZGtEU2JWV3FGaE52V1JtNmVuZmZGdk1HN0t4czFEbXo3ZWFudlI1c2FDcnFyNENIZ1MxRldudlJtZXdNeW92QTN2Y3VDQWgtellHSUJHYQ?oc=5",
+   "published": "2026-12-30T17:07:38+00:00",
+   "title": "Woman dies after collision with tender towed by 44m yacht Muchos Mas"
+  },
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdWdSRi13Szc5cktKcU9wUTB6ZzE0dUdlMktvWjk2OVFpQ1ZILTlEeVFVUWJxWjk1dlVFaHNYd3NhdEFCRy1kUUJqOFBLNGlHNXh2SG5LZGtEU2JWV3FGaE52V1JtNmVuZmZGdk1HN0t4czFEbXo3ZWFudlI1c2FDcnFyNENIZ1MxRldudlJtZXdNeW92QTN2Y3VDQWgtellHSUJHYQ?oc=5",
+  "names": [
+   "Muchos Mas"
+  ],
+  "one_line": "A woman has died following a collision involving a tender towed by the 44-meter yacht Muchos Mas.",
+  "recent": [
+   {
+    "published": "2026-12-30T17:07:38+00:00",
+    "source": "BOAT International",
+    "trade": false
+   }
+  ],
+  "score": 65,
+  "sources": [
+   "BOAT International"
+  ],
+  "title": "Woman dies after collision with tender towed by 44m yacht Muchos Mas",
+  "topic": "Yacht tender collision",
+  "us": false
  },
  "yt-bank-investment-in-oil-tankers": {
   "alerted": null,
