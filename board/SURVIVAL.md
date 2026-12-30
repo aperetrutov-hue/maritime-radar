@@ -1,4 +1,4 @@
-# News board — Wed 30 Dec 15:31 Vilnius
+# News board — Wed 30 Dec 16:00 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -24,9 +24,9 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **47** 🎥 **Ladakh avalanche survivor** — A driver was found alive after being buried for four days under snow following an avalanche on the Srinagar-Leh highway.
   - Angle: Miracle in Ladakh: Driver found alive after 4 days buried under avalanche · Show: rescue footage
   - 10 outlets · first report 30 h ago · [news](https://news.google.com/rss/articles/CBMiogFBVV95cUxNQmRfcjJ0VTVJUy12SEJqSV9BWkZTVE1nY3loTzdkUlF3dEhUOWhhR0pNS1o3YjVlZDdLeU1lZGhqbGJfeHFuS2hHMU5pVzNzUVVMaWVNUE0tMmlDMmE3MGwwMHpRdng3cVlnTkJiLWY2d0NBYklTUE10alE3dU1HMkp2czRKNjZNQVJlb3E5VzJDWDVQcEV3TWs3eFFRV1VLRkHSAagBQVVfeXFMUGlaTU9HOUZOY1NWN2RIWEhCdkRZbTAxYVhZNlYwS3dmS2JaNTBJbzVpcmtnamQ0by1RSEhDS0JabWlMMHB2cXdfS1BEY0RlazBJdmxpcVRGOF9HZEtZUjhxeGpxTXNNSy1CdUJ6OU1KSllpY0VaOFpmVmVJUWZFbUs4dFdvMm1na1dRQ2VwbHMxSDZRVlhkeHNadmY2WHZHRjY5Y3pNTVkx?oc=5)
-- **45** 🇺🇸 **Big Sur sneaker wave death** — A Central Valley man died after being swept into the ocean by a sneaker wave in Big Sur.
-  - Angle: Central Valley man swept into ocean by sneaker wave in Big Sur · Show: search area photos
-  - 2 outlets · first report 41 h ago · [news](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQVTg5NVNNelpwVFdKVUpKU2tfeEhhdWRabVlvTi0zUDRrZDdHc3pvQUhGXzlvR2NVTllNS2hYV0Exd0ktQVo5OVo5aWMxNFQ2bHFjdmtWV2hxTHdNc2JtNVFpT3ZqNF8yU1FTalRheU1JZm51OVJpY2piOVFKX1lueC1EVzY3b1RZUVJHMHJaczN3Rzh3dUJtUTZUMTFzRHdEdC1Pa3VyTFZGeUt4RnhiYVRjTW9WMEQxY3h1LVBxTEgxM0JNWTllSXcyRlZPMXg1N04wTE9PX08xZXZGa0duZ0VRcTFfZ2s0?oc=5)
 - **45** 🇺🇸 **Missing man in France** — The family of a 43-year-old Cobb County man fears he was swept into the ocean by a wave while in France.
   - Angle: Family fears Georgia man swept into ocean by wave in France · Show: missing person photo
   - 2 outlets · first report 17 h ago · [news](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPN1d2SnNSUEJBX1VWRzNOc1FwMG5tVVpUeGJrdUJjZ3AxVGY0emIyYUVlQ3lwc1IwMFlQT3U5QWp1WHpuWlhCZGJGWkFTQ2syalJYc1dJNzl2VzZsQkhUVWNpaUdMWTFzSTFmdjl4dDQzWUJZVnpzemJXc2xRT1FQMUVQTnRNcmVHSEtZYlJLSkltNXJEY3g0VURRd0lCVUpZNG5mMXgtZ1BOSzZNUi1yaWhsV1RHSmZjclkyTjZvR0R0NWxGMGFxMWY5ZkZJcFNIOEo40gHnAUFVX3lxTFA4bW03ZmRjblVhOElPdnhsbmdidVdOWERITnhKeWR4NllwV3ZpT0dDSjl5TmY1QXJNbFI2dTB5SDdoSDM0RTAwQ3QwMW9WZzVGZlVmd0k3TU03RDdDS0VNV1NJY1c2R25PSkQ0YTF5eUtFV3pyWl9CQTdZMWJBRWRyVHBoTE1GcjY0UG44emVpcmVodUhCS29tVUV1WVdJdlZzVzl3Xzg1enJDcktZMjg3Xy0xNkhyRmlXaWdjM1dxM3R3M3I5czVYMnk5b1Itd0JtcFRFNGNGU29sSlVGcXd3SW5DdjZRaw?oc=5)
+- **41** 🇺🇸 **Big Sur sneaker wave death** — A Central Valley man died after being swept into the ocean by a sneaker wave in Big Sur.
+  - Angle: Central Valley man swept into ocean by sneaker wave in Big Sur · Show: search area photos
+  - 2 outlets · first report 42 h ago · [news](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQVTg5NVNNelpwVFdKVUpKU2tfeEhhdWRabVlvTi0zUDRrZDdHc3pvQUhGXzlvR2NVTllNS2hYV0Exd0ktQVo5OVo5aWMxNFQ2bHFjdmtWV2hxTHdNc2JtNVFpT3ZqNF8yU1FTalRheU1JZm51OVJpY2piOVFKX1lueC1EVzY3b1RZUVJHMHJaczN3Rzh3dUJtUTZUMTFzRHdEdC1Pa3VyTFZGeUt4RnhiYVRjTW9WMEQxY3h1LVBxTEgxM0JNWTllSXcyRlZPMXg1N04wTE9PX08xZXZGa0duZ0VRcTFfZ2s0?oc=5)
