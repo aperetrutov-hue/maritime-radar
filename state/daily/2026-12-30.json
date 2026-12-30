@@ -1,5 +1,5 @@
 {
- "ai_calls": 145,
+ "ai_calls": 146,
  "alerts": [],
  "blocked": [
   {
@@ -1237,6 +1237,34 @@
    "score": 60,
    "story": "shipyard-fire",
    "title": "Fire breaks out on new luxury cruise ship bound for Southampton in 2027",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "pune-tanker-collision",
+   "title": "Five killed, 14 injured after tanker hits workers' quarters in Pakistan's Punjab",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "none",
+   "title": "Train derails in north Georgia",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "yt-compilation-of-boating-accidents",
+   "title": "White Water Raft Flips in Intense Rapids Before Guide Flips Boat Upright to Rescue Rafters",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "barge-grounding-malaysia",
+   "title": "Container barge carrying 311 containers runs aground in Malaysia",
    "us": false
   }
  ],
