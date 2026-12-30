@@ -1,5 +1,5 @@
 {
- "ai_calls": 93,
+ "ai_calls": 99,
  "alerts": [],
  "blocked": [
   {
@@ -91,6 +91,16 @@
    "conf": 70,
    "reason": "F-16 fighter jets are military assets; explosions of military aircraft are typically linked to training or combat operations.",
    "title": "Two F-16 fighter jets explode in huge fireball"
+  },
+  {
+   "conf": 90,
+   "reason": "Sanctions and travel restrictions linked to Iranian military personnel.",
+   "title": "Members of Iranian military holidaying in Phuket stuck as US blocks their flights | Video showed chaos at the airport | Inshorts"
+  },
+  {
+   "conf": 100,
+   "reason": "Direct military strikes and active conflict escalation.",
+   "title": "US warns Americans in Cuba to 'stay out of sight' | US launched strikes on Cuba on Monday | Inshorts"
   }
  ],
  "items": [
@@ -765,9 +775,44 @@
    "story": "murray-river-boat-capsizing",
    "title": "Wreck analysis could reveal what caused the Jarman Impey crash",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "jindo-tanker-collision",
+   "title": "South Korea Sends 40 Million Won to Contain Jindo Oil Spill Reaching Jeju",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "local-medical-emergency",
+   "title": "Animal bite reported near Dowdy Ferry Road in Dallas, Dallas TX",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "christmas-eve-storm-prep",
+   "title": "Mixed rain and snow showers move through early Wednesday on Long Island",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 40,
+   "story": "aviation-accident-report",
+   "title": "Two military jets catch fire after colliding on the ground at Tucson International Airport",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "abandoned-boat-recovery",
+   "title": "Yacht wreck salvaged at Ettalong",
+   "us": false
   }
  ],
- "morning_sent": false,
+ "morning_sent": true,
  "world_sent": [
   "kilauea-eruption",
   "arizona-f16-runway-collision",
