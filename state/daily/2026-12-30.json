@@ -1,5 +1,5 @@
 {
- "ai_calls": 162,
+ "ai_calls": 168,
  "alerts": [],
  "blocked": [
   {
@@ -246,6 +246,16 @@
    "conf": 100,
    "reason": "Military operation in Cuba",
    "title": "U.S. Coast Guard reiterates warning to rafters after military operation in Cuba: \"They will not reach the United States.\""
+  },
+  {
+   "conf": 90,
+   "reason": "Discusses potential US military strikes on Cuba and their impact on maritime cruise routes.",
+   "title": "How US Strikes on Cuba Could Hit Caribbean Cruises: What To Know"
+  },
+  {
+   "conf": 100,
+   "reason": "The ship is a Russian nuclear-powered military cruiser undergoing sea trials for active service.",
+   "title": "Russia’s 27,000 Ton Nuclear Cruiser Admiral Nakhimov Returns From New Sea Trials In White Sea"
   }
  ],
  "items": [
@@ -1493,6 +1503,27 @@
    "score": 30,
    "story": "ghana-cocaine-tug",
    "title": "NACOC Says Cocaine Likely Loaded At Sea After Tug Left Ghana: how 9 outlets split",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "ship-launches-2026",
+   "title": "UK’s Largest Offshore Wind Turbines Start Generating Electricity In North Sea",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "lng-production-restart",
+   "title": "US Firm Restarts Floating LNG Plant Built On 3 Jack-Up Rigs After Months-Long Shutdown",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "jeju-tanker-spill",
+   "title": "Oil From South Korean Tanker Collision Washes Ashore On Jeju Island Four Days After The Accident",
    "us": false
   }
  ],

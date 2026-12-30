@@ -5594,34 +5594,42 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-30T12:23:29+00:00",
-  "brk_score": 60,
+  "brk_at": "2026-12-30T13:31:32+00:00",
+  "brk_score": 65,
+  "checked_old": null,
   "first_seen": "2026-12-30T12:23:29+00:00",
   "headlines": [
-   "Tanker Oil Spill Puts Jeju on High Alert, More Oil Reaching Shore Unlikely"
+   "Tanker Oil Spill Puts Jeju on High Alert, More Oil Reaching Shore Unlikely",
+   "Oil From South Korean Tanker Collision Washes Ashore On Jeju Island Four Days After The Accident"
   ],
   "hot": null,
-  "last_seen": "2026-12-30T12:23:29+00:00",
+  "last_seen": "2026-12-30T13:31:32+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBXdVVjeXQzUExnWWpoM0NhcDZpSDlianZELVYtOERvUHAtZmZfN1BGc09CMExZVXlBQkpSOEFMSzZ5WU53cGpaM3dWMkpuaFhJVDNNUWdn?oc=5",
-   "published": "2026-12-30T11:35:37+00:00",
-   "title": "Tanker Oil Spill Puts Jeju on High Alert, More Oil Reaching Shore Unlikely"
+   "link": "https://www.marineinsight.com/jeju-oil-spill-washes-ashore-tanker-collision/?utm_source=rss&utm_medium=rss&utm_campaign=jeju-oil-spill-washes-ashore-tanker-collision",
+   "published": "2026-12-30T12:25:30+00:00",
+   "title": "Oil From South Korean Tanker Collision Washes Ashore On Jeju Island Four Days After The Accident"
   },
-  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBXdVVjeXQzUExnWWpoM0NhcDZpSDlianZELVYtOERvUHAtZmZfN1BGc09CMExZVXlBQkpSOEFMSzZ5WU53cGpaM3dWMkpuaFhJVDNNUWdn?oc=5",
+  "link": "https://www.marineinsight.com/jeju-oil-spill-washes-ashore-tanker-collision/?utm_source=rss&utm_medium=rss&utm_campaign=jeju-oil-spill-washes-ashore-tanker-collision",
   "names": [],
-  "one_line": "A tanker oil spill has put Jeju on high alert.",
+  "one_line": "Oil from a recent tanker collision has reached the shores of Jeju Island, triggering a massive multi-agency cleanup operation.",
   "recent": [
    {
     "published": "2026-12-30T11:35:37+00:00",
     "source": "뉴스1",
     "trade": false
+   },
+   {
+    "published": "2026-12-30T12:25:30+00:00",
+    "source": "Marine Insight",
+    "trade": true
    }
   ],
-  "score": 60,
+  "score": 65,
   "sources": [
-   "뉴스1"
+   "뉴스1",
+   "Marine Insight"
   ],
-  "title": "Tanker Oil Spill Puts Jeju on High Alert, More Oil Reaching Shore Unlikely",
+  "title": "Oil From South Korean Tanker Collision Washes Ashore On Jeju Island Four Days After The Accident",
   "topic": "tanker oil spill",
   "us": false
  },
@@ -6524,33 +6532,30 @@
   "first_seen": "2026-12-29T10:58:29+00:00",
   "headlines": [
    "New Fortress Energy restarts LNG production off Mexico after turbine replacement",
-   "Indonesia finds no fundamental safety obstacles in preliminary review of Russian floating nuclear power unit"
+   "Indonesia finds no fundamental safety obstacles in preliminary review of Russian floating nuclear power unit",
+   "US Firm Restarts Floating LNG Plant Built On 3 Jack-Up Rigs After Months-Long Shutdown"
   ],
   "hot": null,
-  "last_seen": "2026-12-29T18:28:25+00:00",
+  "last_seen": "2026-12-30T13:31:32+00:00",
   "latest": {
-   "link": "https://www.bairdmaritime.com/offshore/renewables/other-renewables/indonesia-rosatom-floating-nuclear-review",
-   "published": "2026-12-29T18:05:53+00:00",
-   "title": "Indonesia finds no fundamental safety obstacles in preliminary review of Russian floating nuclear power unit"
+   "link": "https://www.marineinsight.com/new-fortress-energy-flng-1-restarts-mexico/?utm_source=rss&utm_medium=rss&utm_campaign=new-fortress-energy-flng-1-restarts-mexico",
+   "published": "2026-12-30T12:35:46+00:00",
+   "title": "US Firm Restarts Floating LNG Plant Built On 3 Jack-Up Rigs After Months-Long Shutdown"
   },
   "link": "https://www.bairdmaritime.com/offshore/vessels-rigs/fposfpsos/altamira-lng-production-restart",
   "names": [],
   "one_line": "New Fortress Energy has resumed LNG production off Mexico following a turbine replacement.",
   "recent": [
    {
-    "published": "2026-12-29T10:29:11+00:00",
-    "source": "Baird Maritime",
-    "trade": true
-   },
-   {
-    "published": "2026-12-29T18:05:53+00:00",
-    "source": "Baird Maritime",
+    "published": "2026-12-30T12:35:46+00:00",
+    "source": "Marine Insight",
     "trade": true
    }
   ],
   "score": 30,
   "sources": [
-   "Baird Maritime"
+   "Baird Maritime",
+   "Marine Insight"
   ],
   "title": "New Fortress Energy restarts LNG production off Mexico after turbine replacement",
   "topic": "LNG production restart",
@@ -10165,19 +10170,19 @@
   "eff": 40,
   "first_seen": "2026-12-23T02:01:38+00:00",
   "headlines": [
-   "Wilson Sons Launches High-Powered Tug to Handle New Panamax Ships",
    "COSCO Shipping Bulk names 82,000DWT newbuild",
    "Russian shipbuilder delivers 245-passenger river ferry to GTLK",
    "First of four new LNG dual-fuel ferries for GNV launched in China",
    "Chinese shipbuilder cuts steel for two Russian Arctic ice-class tugs",
-   "China Merchants Deploys Methanol-Fueled Car Carrier with Wind Sails"
+   "China Merchants Deploys Methanol-Fueled Car Carrier with Wind Sails",
+   "UK’s Largest Offshore Wind Turbines Start Generating Electricity In North Sea"
   ],
   "hot": null,
-  "last_seen": "2026-12-30T00:19:32+00:00",
+  "last_seen": "2026-12-30T13:31:32+00:00",
   "latest": {
-   "link": "https://maritime-executive.com/article/china-merchants-deploys-methanol-fueled-car-carrier-with-wind-sails",
-   "published": "2026-12-29T23:33:01+00:00",
-   "title": "China Merchants Deploys Methanol-Fueled Car Carrier with Wind Sails"
+   "link": "https://www.marineinsight.com/uk-largest-offshore-wind-turbines-inch-cape-first-power/?utm_source=rss&utm_medium=rss&utm_campaign=uk-largest-offshore-wind-turbines-inch-cape-first-power",
+   "published": "2026-12-30T12:36:21+00:00",
+   "title": "UK’s Largest Offshore Wind Turbines Start Generating Electricity In North Sea"
   },
   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQT2NaMlZyTzcxa1FOdE5lU3pLR3VlRDBDN0Z4OTZkUDF6dmo1T1hSTXpyNWVVS2x4djQxYTQ3aDNZY19CeGhpRTJRWDNHQ3NZVUxRZnBKb3pZTVJnMVV6dUxYSmNCZXdvS0dDcFN1b1h2Y0JFdDZjM2U2ZDJWVFJmMWk3clFiVlZKeDkyVTVhU0YxY09lM1lPRg?oc=5",
   "names": [
@@ -10191,18 +10196,8 @@
   "one_line": "The USS Arkansas has been officially delivered to the U.S. Navy to join the submarine fleet.",
   "recent": [
    {
-    "published": "2026-12-29T17:57:47+00:00",
-    "source": "Baird Maritime",
-    "trade": true
-   },
-   {
-    "published": "2026-12-29T18:14:05+00:00",
-    "source": "Baird Maritime",
-    "trade": true
-   },
-   {
-    "published": "2026-12-29T23:33:01+00:00",
-    "source": "The Maritime Executive",
+    "published": "2026-12-30T12:36:21+00:00",
+    "source": "Marine Insight",
     "trade": true
    }
   ],
@@ -10220,7 +10215,8 @@
    "CruiseMapper cruise news",
    "Data Portuaria",
    "Yachting World",
-   "The Maritime Executive"
+   "The Maritime Executive",
+   "Marine Insight"
   ],
   "title": "USS Arkansas officially delivered to U.S. Navy, ready to join submarine fleet",
   "topic": "Chemical tanker launch",
