@@ -832,6 +832,33 @@
   "topic": "Black Rhino wreck removal",
   "us": true
  },
+ "brazil-fishing-ship-sinks": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "first_seen": "2026-12-30T23:26:49+00:00",
+  "headlines": [
+   "Goalkeeper for Brazil's Santos goes missing after shipwreck"
+  ],
+  "hot": "brazil-fishing-ship-sinks",
+  "last_seen": "2026-12-30T23:26:49+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5pMkh1c1ZCMmM4ZFdjSE12cDI0cldzNGN3aFNJSEd0LXZXcUR1ZGZCcDZTNTBYZFVJVlc0d21JRGR6QlJyWUQwSEtzTmJ6T25yMlNCQQ?oc=5",
+   "published": "2026-12-30T07:41:00+00:00",
+   "title": "Goalkeeper for Brazil's Santos goes missing after shipwreck"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5pMkh1c1ZCMmM4ZFdjSE12cDI0cldzNGN3aFNJSEd0LXZXcUR1ZGZCcDZTNTBYZFVJVlc0d21JRGR6QlJyWUQwSEtzTmJ6T25yMlNCQQ?oc=5",
+  "names": [],
+  "one_line": "A professional goalkeeper for the Brazilian club Santos is missing following a shipwreck.",
+  "recent": [],
+  "score": 65,
+  "sources": [
+   "Radar Armenia"
+  ],
+  "title": "Goalkeeper for Brazil's Santos goes missing after shipwreck",
+  "topic": "Brazil fishing ship sinks",
+  "us": false
+ },
  "brazil-retirement-home-fire": {
   "alerted": null,
   "big_sent": false,
@@ -7218,15 +7245,15 @@
   "eff": 100,
   "first_seen": "2026-12-28T21:38:16+00:00",
   "headlines": [
-   "Today was meant to be the wedding: Cruel twist as cops wait to grill Impey boat survivors",
    "Police exploring mechanical failure as possible cause of Jarman Impey’s fatal boat accident",
    "Jarman Impey loved a ‘thrill’, friend reveals after tragic passing",
    "Tributes continue for Jarman Impey as police investigate potential mechanical fault in boat",
    "Former Hawthorn defender Jarman Impey dies in boating accident",
-   "Beloved pro athlete dies at 31 after boating accident"
+   "Beloved pro athlete dies at 31 after boating accident",
+   "Jarman Impey lived life in the fast lane but was not reckless, friend says"
   ],
   "hot": "murray-river-boat-capsizing",
-  "last_seen": "2026-12-30T22:47:42+00:00",
+  "last_seen": "2026-12-30T23:26:49+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNQUh2TjBmc294OVpudDhVOTNYOFZaekNubWFiV1Y0VkZOLXdlcy11WXh6eE9qeWlJMjR3aUdUWmlrYzVjYXRIbi1uNGxoOTJMdDhNcjdwWDBEelY1d2JYTXNaemxuUklGQ0lPYkIxaHJpRm03WENYdnhEcTFqSWxNeWNDX29LYVYwTDQ1OU41M01NNzVfalRCMzZ6R3NlS2Q2eVVmN1FEWEhlenJzT2hTNEdjUUItNzhVRzU4QVlTUkxDVHVUOUR0YmN4XzlZbUJJbTU4eG10T1JEdXN3NUlrYl8xVGpidw?oc=5",
    "published": "2026-12-30T22:43:50+00:00",
@@ -7277,6 +7304,11 @@
    {
     "published": "2026-12-30T16:38:00+00:00",
     "source": "Cleveland.com",
+    "trade": false
+   },
+   {
+    "published": "2026-12-30T18:16:23+00:00",
+    "source": "ABC News & Headlines – Australian Broadcasting Corporation",
     "trade": false
    }
   ],

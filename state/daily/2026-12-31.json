@@ -1,5 +1,5 @@
 {
- "ai_calls": 15,
+ "ai_calls": 16,
  "alerts": [],
  "blocked": [
   {
@@ -215,6 +215,20 @@
    "story": "christmas-eve-storm-prep",
    "title": "Caltrans turns trucks around on I-80 near Applegate amid storm",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "brazil-fishing-ship-sinks",
+   "title": "Goalkeeper for Brazil's Santos goes missing after shipwreck",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "murray-river-boat-capsizing",
+   "title": "Jarman Impey lived life in the fast lane but was not reckless, friend says",
+   "us": false
   }
  ],
  "morning_sent": false,
