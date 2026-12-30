@@ -1,5 +1,5 @@
 {
- "ai_calls": 73,
+ "ai_calls": 74,
  "alerts": [],
  "blocked": [
   {
@@ -81,6 +81,11 @@
    "conf": 100,
    "reason": "WWII wreck site",
    "title": "FEATURE: Finds from Japanese \"hell ship\" in Philippines offer clues to missing POWs"
+  },
+  {
+   "conf": 90,
+   "reason": "US warship presence near Cuba",
+   "title": "Cuba: US warship 12 kilometers off the coast: Trump to decide within two weeks"
   }
  ],
  "items": [
@@ -537,6 +542,125 @@
    "score": 30,
    "story": "titanic-historical-reference",
    "title": "A new headstone honoring two unknown victims of the mysterious 1934 SS Morro Castle fire was revealed at a cemetery in Neptune, N.J., according to News 12 New Jersey. The major tragedy killed 137 people on board and to this day...",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "murray-river-boat-capsizing",
+   "title": "Witness tells why AFL star’s boat flipped",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 70,
+   "story": "murray-river-boat-capsizing",
+   "title": "Sinister name of AFL star’s boat takes on haunting meaning",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "murray-river-boat-capsizing",
+   "title": "Images reveal shocking state of Impey’s boat after crash",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "murray-river-boat-capsizing",
+   "title": "Sun above, glistening water ahead: The moments before Jarman Impey died",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "murray-river-boat-capsizing",
+   "title": "A quiet bend of the Murray, a sudden bang and the frantic search for Jarman Impey",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "none",
+   "title": "Patricia L. Stucky Obituary (2026) - Osprey, FL - Toale Brothers Funeral Home & Crematory - Colonial Chapel",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "cruise-news-roundup-dec-2026",
+   "title": "Two Japanese cruise vessels brings 1,830 visitors to Guam ahead of New Year",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "cruise-news-roundup-dec-2026",
+   "title": "Holland America’s Ocean-Aged Bourbon Completes Its 11-Ship Journey",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "titanic-historical-reference",
+   "title": "Between Chicago & Milwaukee Is A Museum With The Dark Knight's Batmobile, A Titanic Deck Replica, & A 1928 Carousel",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "none",
+   "title": "Mary Ann Evou Obituary",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "none",
+   "title": "Aer Lingus said we got our extra legroom seats. The flight attendant said otherwise.",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "none",
+   "title": "3 Unforgettable New Year’s Eves on General Hospital",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 40,
+   "story": "india-mine-blast",
+   "title": "Flooded tunnels, fading hopes: West Bengal mine rescue remains stalled",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "local-medical-emergency",
+   "title": "Eight people were evaluated after reportedly feeling ill in the pool area of the Margaritaville Resort in Hyannis Tuesday night.",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 50,
+   "story": "environmental-pollution-report",
+   "title": "Oil covers Jeju's basalt shores, worrying Coast Guard and residents alike",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "highway-accident",
+   "title": "Vehicle crashes into building on Memorial Drive, Atlanta GA",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "none",
+   "title": "\"I Can Point Fingers, He Can Point Fingers\"- Sprint Car Veteran Refuses to Blame HMS Star After White-Flag Wreck",
    "us": true
   }
  ],
