@@ -1,5 +1,5 @@
 {
- "ai_calls": 156,
+ "ai_calls": 157,
  "alerts": [],
  "blocked": [
   {
@@ -1438,6 +1438,13 @@
    "score": 55,
    "story": "us-navy-operations",
    "title": "US Navy Amphibious Assault Ship Uses 3D Printing To Make Replacement Parts At Sea",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "christmas-eve-storm-prep",
+   "title": "Arizona fire officials give warning as New Year storm approaches",
    "us": true
   }
  ],
