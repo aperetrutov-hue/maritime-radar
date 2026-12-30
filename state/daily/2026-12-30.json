@@ -1,5 +1,5 @@
 {
- "ai_calls": 150,
+ "ai_calls": 151,
  "alerts": [],
  "blocked": [
   {
@@ -201,6 +201,21 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Houthis attack tanker after Saudis target shipping in port bombardment"
+  },
+  {
+   "conf": 100,
+   "reason": "Military strike on naval facilities in a conflict zone.",
+   "title": "Ukraine Strikes Russian Airfield and Naval Facilities Ahead of 48-Hour Ceasefire"
+  },
+  {
+   "conf": 90,
+   "reason": "Military strike impact on shipping logistics.",
+   "title": "LNG carriers divert after Trump's Cuba strike"
+  },
+  {
+   "conf": 100,
+   "reason": "Military operation involving sea mines.",
+   "title": "Royal Navy robot destroys sea mine"
   }
  ],
  "items": [
@@ -1280,6 +1295,111 @@
    "score": 45,
    "story": "barge-grounding-malaysia",
    "title": "Container barge carrying 311 containers runs aground in Malaysia",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "ancient-shipwreck-discovery",
+   "title": "Hoi An’s ‘Ghost Ship’ Resurfaces as Experts Split on How to Save It",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "ship-sunk-as-reef",
+   "title": "Ship sunk to help South Australia's reefs recover from algal bloom is coming alive",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "maritime-safety-warning",
+   "title": "Marshall Islands warns of navigational risks following 12 fatal collisions",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "maritime-tech-research",
+   "title": "EU-funded research explores real-time battery safety monitoring for ships",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "murray-river-boat-capsizing",
+   "title": "AFL Player Jarman Impey Dead at 31 Following Boating Accident: ‘A Young Man in the Prime of His Life’",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "murray-river-boat-capsizing",
+   "title": "‘Reminds me not to take time for granted’: Impey’s heartbreaking social media post",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "none",
+   "title": "SLS Rocket Pad 39B: Osprey Unbothered By 4-Mile Crawl",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "cruise-news-roundup-dec-2026",
+   "title": "Puerto Rico to receive nearly 60,000 cruise passengers at year's end",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "cruise-news-roundup-dec-2026",
+   "title": "Bourbon Aged Across 11 Cruise Ships Heads Back to Kentucky",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "cruise-news-roundup-dec-2026",
+   "title": "Five New Cruise Brands That Launched in 2026",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 60,
+   "story": "jeju-tanker-spill",
+   "title": "Tanker Oil Spill Puts Jeju on High Alert, More Oil Reaching Shore Unlikely",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "local-medical-emergency",
+   "title": "Medical call on Schuylkill Expressway near Ferry Avenue, Philadelphia PA",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "cruise-news-roundup-dec-2026",
+   "title": "Cruise News Today: Virgin and Azamara Scam Warnings, Celebration Key on New Year’s Eve, Explora in Emily in Paris",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 50,
+   "story": "pune-tanker-collision",
+   "title": "5 killed, 14 injured as oil tanker crashes into workers' quarters in Pakistan",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "underwater-drone-tech",
+   "title": "Power Beneath the Surface: The Evolution of Subsea Energy Storage",
    "us": false
   }
  ],
