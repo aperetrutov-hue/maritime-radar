@@ -1,4 +1,4 @@
-# News board — Wed 30 Dec 06:24 Vilnius
+# News board — Wed 30 Dec 06:53 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -20,4 +20,4 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 2 outlets · first report 32 h ago · [news](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQVTg5NVNNelpwVFdKVUpKU2tfeEhhdWRabVlvTi0zUDRrZDdHc3pvQUhGXzlvR2NVTllNS2hYV0Exd0ktQVo5OVo5aWMxNFQ2bHFjdmtWV2hxTHdNc2JtNVFpT3ZqNF8yU1FTalRheU1JZm51OVJpY2piOVFKX1lueC1EVzY3b1RZUVJHMHJaczN3Rzh3dUJtUTZUMTFzRHdEdC1Pa3VyTFZGeUt4RnhiYVRjTW9WMEQxY3h1LVBxTEgxM0JNWTllSXcyRlZPMXg1N04wTE9PX08xZXZGa0duZ0VRcTFfZ2s0?oc=5)
 - **41** 🎥 **Italian mountain rescue** — Four climbers were airlifted to safety by rescue crews in the Italian mountains.
   - Angle: Dramatic helicopter rescue of four climbers in Italian mountains · Show: helicopter rescue video
-  - 2 outlets · first report 37 h ago · [news](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbGJCc1RIbVN6MlMtMDhmY3JCbEFvTHZ3a1pseTVYT0FSbW9DSmRMZy1XY1MxNGNDT3AzQm01ODVqZ3BodlV1SjdvTUc1Z25lVE10aU5mMjFmc1p6UVdrcVJKMTVTWkE5a0pQQkZPT3NCTXBtNkNwcmZHQW82UHNqc01GcjJLZWxwUi1RUU9pamt5TTZ5eWk0cElURDFQbGlsLXV2YjlDLUJqNHM5Vk5pR3F3YnhPSkN6TlFB?oc=5)
+  - 2 outlets · first report 38 h ago · [news](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbGJCc1RIbVN6MlMtMDhmY3JCbEFvTHZ3a1pseTVYT0FSbW9DSmRMZy1XY1MxNGNDT3AzQm01ODVqZ3BodlV1SjdvTUc1Z25lVE10aU5mMjFmc1p6UVdrcVJKMTVTWkE5a0pQQkZPT3NCTXBtNkNwcmZHQW82UHNqc01GcjJLZWxwUi1RUU9pamt5TTZ5eWk0cElURDFQbGlsLXV2YjlDLUJqNHM5Vk5pR3F3YnhPSkN6TlFB?oc=5)

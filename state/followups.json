@@ -108,8 +108,8 @@
   "added": "2026-12-29T22:03:02+00:00",
   "first": "2026-12-28T11:57:25+00:00",
   "last_check": "2026-12-29T22:32:33+00:00",
-  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOOGp5U2JEQ0tnOEh6S1dBbUZ6V3JqbDNheUl2OE4takhOcHpxd2pLdzdFTEJoRExHdko1YTRkUW1ySm9GLV9lZzFFZTZGVy04S0EyOU40ZzIwUGpWZGsyQVJhM2xic3hpZHkzMnBpUlk1XzhsS0ctaG1YVHNCdk1qUU81Vmc?oc=5",
-  "next": "Police investigation report",
+  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNXBRVndvTzNTODE1UlBPZnNZWWQtWUdqdGFuMmZpaERsSWZub05EZXJ0SkY2WFlRNkRkSmZyR2F4SkdDQldieWNpMTBsWG5pZ2N0OFl4R0d0a2U2N0RuNDRzLURMbEQwbmlzc1lOUWJqNWl0M09WUUlOM0ZnSGVxUFVTbDlPai14ODFqVnh3?oc=5",
+  "next": "coroner report",
   "next_date": "2027-01-05",
   "niche": "BOAT",
   "one_line": "AFL star Jarman Impey has been found dead following a boating accident on the Murray River.",
@@ -518,7 +518,7 @@
   "first": "2026-12-28T19:47:26+00:00",
   "last_check": "2026-12-29T05:38:01+00:00",
   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOa0o2dFdVSGZSVHhUMGlVaWwydWU5RXdocTlYLWpXWFhKYmNYejNHVUxycFk2cjVuc0tDMGRLdDhJT1otWFJfTlJMZWhlLVlub08wVlUyY1hqUWlkeHNEdGNZTGNPV3VVMkpZRWlEcE5LN3lmUWNwRWM3aUJtdW9ObXhLUnhQb1Q1emdaY0ctaEVGR051cFdoaUV0aw?oc=5",
-  "next": "Official security investigation results",
+  "next": "official security investigation results",
   "next_date": "2027-01-05",
   "niche": "FLIGHT",
   "one_line": "An Air France flight to Miami was grounded following a security threat and FAA intervention.",
@@ -1292,8 +1292,8 @@
   "added": "2026-12-23T10:19:24+00:00",
   "first": "2026-12-21T20:45:19+00:00",
   "last_check": "2026-12-28T06:48:51+00:00",
-  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOaGJYRWU5ZnVoUkZOeWY0T2cwckNuaWE4WlNYTzktZ1dsUkpEWnQ3aUZtcFNVQm9FelVCaHptd3Q0R09ya3JrMmVXbC1faEVrV08xWTBfUWJ3ejIxVGJURVczUUpKQld5Q1JXRnFfa2pvSXd6NnZ4SWhZU3FyZFk2V0VDUlh3OUE?oc=5",
-  "next": "Rescue operation completion",
+  "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQajdPRTBITVVjZVA5c0Z2Wml4ZVV3SnctQU5sZGEwOWdVNXhoRThCOFBtaUNqcnNnZC01ZXJGMXlIRHdPaEdacTJ0M19SeFNIajdNb1Y1NUFESFBfeWpOQndpN0lqVzI1X3pQRVRQc0ExT0pjTU1SRHRzVEdEQnJnQW1KNUtKblF4ekVkdlptUDQzWmp2R280XzlZaVpnRkJzYW0zcnlFMVB0R1NoaW1RS2pmVm9YTm5WSkYxZ2cydzZMcXl5STI4ZDNHbWp4QkxFWkgzSU1kcmkyVW400gHjAUFVX3lxTE10ZmR4NTd1OFVPZG14NUdyV1BwWE5lWkRyX2JZMmlzeXQzMFhsaC0xV2RMNnNadG5CX2QzSmdMaF9iSXVDcFhTUVl1U3J5b1VDZDYyLXFVMUJqWVFvaXNmb2R2OTlXT0JzVDlMUFdCTy12dllJcXQ4ajY0V2FMaE9NMUxoMUNpMHFjZkJERGRWSnd3UURCWWR1ajVMVnpqLW1JTUhiS0NCUzdqRGw1RGE4d0V2ajBLODk2ZnhzMHRnLV9vNy1iTTZBU0tDQk5WYW5sdmlNaTY3YjZFaWZNbXVUOTVz?oc=5",
+  "next": "recovery of remaining bodies",
   "next_date": "2027-01-05",
   "niche": "DISASTER",
   "one_line": "At least eight workers were killed in an explosion at an illegal coal mine in Meghalaya, India.",
@@ -3213,6 +3213,18 @@
    }
   ]
  },
+ "california-bomb-cyclone-storm": {
+  "added": "2026-12-30T04:53:23+00:00",
+  "first": "2026-12-30T04:30:00+00:00",
+  "last_check": null,
+  "link": "https://weather.com/2026/12/29/forecast/regional/wet-new-year-california-pacific-storms-sierra-snow",
+  "next": "landfall and flood damage reports",
+  "next_date": "2026-12-31",
+  "niche": "WEATHER",
+  "one_line": "",
+  "topic": "california-bomb-cyclone-storm",
+  "waves": []
+ },
  "california-brisbane-king-tides": {
   "added": "2026-12-26T04:23:06+00:00",
   "aka": [
@@ -4213,7 +4225,7 @@
  "christmas-noreaster-power-outages": {
   "added": "2026-12-30T04:24:18+00:00",
   "first": "2026-12-29T11:15:00+00:00",
-  "last_check": null,
+  "last_check": "2026-12-30T04:53:23+00:00",
   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZktfS0FUbUtRSl9RaFU4THRMdE8tcWJTeFhhRl9hZWtvUVYycFlKLXpCd2JmcGc2aWxhWms3NGR6NnNzV2FZUy0wS0YwX1NKS0JadmRNMVAweE9LekxPODRuSnkxUmhWSXVGWUtNZ1cwTHFpSnRaVzhKMDNZNWZSd3FhWXR1WlJhLWlZSVgyT1E4alY4RkJRLWRDbXJfUWVmWUp5YmNPcVdhRFo50gGyAUFVX3lxTE5BaHQyb2tGMDVKSkFwYWgyVmFUS3ZTbmk0ZjFkOTBYNjg3dC13dlE5ek5nb0swTFRja2NEMFZoUm84SHJGcUlxdkwtcnRFUENvQ19ielJpUEtPdEJ3NWg3bE1kTnlSVTB6Qk1UWWxZZlZ0cV80aUlJUXVzV3RsRnA5bVc2bDh6MzRIT0lEb05zUzhXdlJmMWNuMWVSRXluRnZuYkdWSXh2WjF5eHp2bmhWRWc?oc=5",
   "next": "Restoration updates",
   "next_date": "2027-01-02",
@@ -7931,8 +7943,8 @@
   "first": "2026-12-29T22:10:18+00:00",
   "last_check": "2026-12-30T00:29:34+00:00",
   "link": "https://www.thegatewaypundit.com/2026/12/developing-frontier-airlines-pilots-contact-dispatch-about-five/",
-  "next": "investigation results",
-  "next_date": "2027-01-05",
+  "next": "passenger interviews",
+  "next_date": "2026-12-31",
   "niche": "FLIGHT",
   "one_line": "A Frontier Airlines flight made an emergency landing at LaGuardia after reports of multiple bombs on board.",
   "topic": "Frontier Airlines bomb threat",
@@ -10106,14 +10118,24 @@
  "kilauea-lava-record": {
   "added": "2026-12-30T04:24:18+00:00",
   "first": "2026-12-29T06:12:48+00:00",
-  "last_check": null,
+  "last_check": "2026-12-30T04:53:23+00:00",
   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNeC16SlJJdUZlVHpJNnBMOU1TdlZaWWhycG5uZ1ROYzhOR0Y0cVNGQnJrMzI2eDRkWTFBOFZSNDZCQUoteFZUeVlZVDB0bFdqOG1jVUZacEt4cjJaTlF2eDhxMXQ0b0tnNTNIUXF1SlB5dGhudUdINzNCR3VjdEZhbFMxQ25QMUNGMXVERkxWZC0yYktGbVhwTkp5UTlTWW9MclHSAacBQVVfeXFMTzVfWVlVNWdUcEFFNmhNaGtveE5sc0JUekoydnZNYS1wZ2YwQWpKVUozRUZiaFM4aTVrclNsYU9zSFlCUWxkeHNRTDRkYXlURklLRFppZmpiT3JHbkZ0Y0EzbERWSWVsOEJqZ09kQUZDNUZobFludVdUZGgxWWFpdEZHa21BVGc2UWVwVVdxdFFfbUY3ZnZuUzNrbDJBblhWZjloaFBmcW8?oc=5",
-  "next": "USGS eruption update",
-  "next_date": "",
+  "next": "Geological survey report on the total volume of lava emitted during the episode",
+  "next_date": "2027-01-05",
   "niche": "DISASTER",
   "one_line": "Hawaii's Kilauea volcano has set a record for peak lava-effusion rate during its 59th eruptive episode.",
   "topic": "Kilauea volcano eruption",
-  "waves": []
+  "waves": [
+   {
+    "at": "2026-12-30T04:53:23+00:00",
+    "headline": "The New York Times. . The Kilauea volcano on Hawaii’s Big Island shot fountains of lava about 650 feet into the air on Monday. It has been spewing lava periodically for two years.",
+    "kind": "other",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbGlhdHViUE15TVg2R0QxRTZVeXhlbWZxbmQ3TEZ6WVRVMUFCLTZ4bXZmTExKUE0yM2h3b3oxMmtTYzNSLXloTE9JMG1SZ0Y1VGpBanJEbEdENGxKSGl4MExCT0VUSVNTZHJJTkVkLVJLRWFlZVFLRVRnU1drMU05dG9WVG9lVVd0MWY5Y3JVRmtGOF94QW9sOVA3dkdIdFhEUENjbUpXSjdGUk5xa2UzbkxfR09mOU1KVmJkcg?oc=5",
+    "outlets": 8,
+    "size": 4,
+    "what": "The 59th eruptive episode of Kilauea has officially ended after a two-hour period of record-breaking lava fountaining."
+   }
+  ]
  },
  "kilauea-volcano-eruption": {
   "added": "2026-12-14T10:29:55+00:00",
@@ -15066,7 +15088,7 @@
  "our-alalunga-v": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-12-10T00:00:00+00:00",
-  "last_check": "2026-12-29T22:32:33+00:00",
+  "last_check": "2026-12-30T04:53:23+00:00",
   "next": "Possible recovery operations or international maritime investigation reports",
   "next_date": "2026-12-24",
   "niche": "BOAT",
@@ -15097,7 +15119,7 @@
  "our-amazon-767-miami": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-12-01T00:00:00+00:00",
-  "last_check": "2026-12-29T22:32:33+00:00",
+  "last_check": "2026-12-30T04:53:23+00:00",
   "niche": "FLIGHT",
   "one_line": "Amazon Air Boeing 767 cargo jet crash at Miami, could not stop",
   "ours": true,
@@ -15107,7 +15129,7 @@
  "our-andrew-mahn-n40812": {
   "added": "2026-12-22T14:37:41+00:00",
   "first": "2026-12-13T00:00:00+00:00",
-  "last_check": "2026-12-29T22:32:33+00:00",
+  "last_check": "2026-12-30T04:53:23+00:00",
   "next": "Official statement from the NTSB or State Department regarding the pilot's status",
   "next_date": "2026-12-27",
   "niche": "FLIGHT",
@@ -15702,7 +15724,7 @@
  "our-new-orleans-tanker": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-11-16T00:00:00+00:00",
-  "last_check": "2026-12-29T22:32:33+00:00",
+  "last_check": "2026-12-30T04:53:23+00:00",
   "next": "Release of preliminary NTSB accident report",
   "next_date": "2027-01-15",
   "niche": "BOAT",
@@ -15725,7 +15747,7 @@
  "our-siloam-springs-tornado": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-12-01T00:00:00+00:00",
-  "last_check": "2026-12-29T22:32:33+00:00",
+  "last_check": "2026-12-30T04:53:23+00:00",
   "next": "National Weather Service damage survey report",
   "next_date": "2026-12-30",
   "niche": "ENG",
@@ -15766,7 +15788,7 @@
    "spacex-starship-sonic-booms"
   ],
   "first": "2026-12-21T00:00:00+00:00",
-  "last_check": "2026-12-29T22:32:33+00:00",
+  "last_check": "2026-12-30T04:53:23+00:00",
   "next": "FAA flight data review and announcement of the next launch window",
   "next_date": "2027-01-15",
   "niche": "SPACE",
@@ -15829,7 +15851,7 @@
  "our-titan-sub": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2023-06-18T00:00:00+00:00",
-  "last_check": "2026-12-29T22:32:33+00:00",
+  "last_check": "2026-12-30T04:53:23+00:00",
   "niche": "BOAT",
   "one_line": "OceanGate Titan submersible implosion, Coast Guard final report",
   "ours": true,
@@ -15842,7 +15864,7 @@
    "1880-lake-superior-shipwreck-found-intact"
   ],
   "first": "2026-12-16T00:00:00+00:00",
-  "last_check": "2026-12-29T22:32:33+00:00",
+  "last_check": "2026-12-30T04:53:23+00:00",
   "next": "Release of underwater survey footage by the GLSHS",
   "next_date": "2027-01-15",
   "niche": "BOAT",
