@@ -1,5 +1,5 @@
 {
- "ai_calls": 169,
+ "ai_calls": 170,
  "alerts": [],
  "blocked": [
   {
@@ -1568,6 +1568,13 @@
    "story": "sydney-harbour-salvage",
    "title": "Poland Lifts 97-Tonne Tunnel Boring Machine From Baltic Seabed After Nearly 6 Months",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "coast-guard-rescue-operation",
+   "title": "3 rescued from vessel during storm in Rockland Harbor",
+   "us": true
   }
  ],
  "learned": [
