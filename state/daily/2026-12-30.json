@@ -1,5 +1,5 @@
 {
- "ai_calls": 262,
+ "ai_calls": 263,
  "alerts": [],
  "blocked": [
   {
@@ -521,6 +521,11 @@
    "conf": 90,
    "reason": "Possible military or hostile projectile attack",
    "title": "Vessel Hit by Unknown Projectile off UAE Coast..."
+  },
+  {
+   "conf": 90,
+   "reason": "Projectile attack on a commercial vessel in a conflict-prone region",
+   "title": "Chinese Car Carrier Hit and Damaged Off Fujairah"
   }
  ],
  "items": [
@@ -2448,6 +2453,41 @@
    "story": "none",
    "title": "Shanghai improves access to weekend cruises with new exit-entry services",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "kairos-tanker-grounding-sozopol",
+   "title": "Bulgaria Will Remove Derelict Tanker After Chinese Owner Fails to Act",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "aviation-accident-report",
+   "title": "NTSB opening hazardous materials investigation after charger catches fire on Chicago flight",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 70,
+   "story": "schooner-roseway-water-ingress",
+   "title": "Coast Guard rescues three people from historic schooner Roseway grounded off Maine coast during nor’easter",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "somali-piracy-resurgence",
+   "title": "Somali pirates hijack a fishing vessel as piracy resurges",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "coastal-storm-hampton-roads",
+   "title": "California braces for up to 12 feet of Sierra snow, flooding",
+   "us": true
   }
  ],
  "learned": [
