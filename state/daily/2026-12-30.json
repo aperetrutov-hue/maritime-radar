@@ -1,5 +1,5 @@
 {
- "ai_calls": 140,
+ "ai_calls": 141,
  "alerts": [],
  "blocked": [
   {
@@ -181,6 +181,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Iraq Tests Hormuz Bypass With Second Oil Cargo Through Syria"
+  },
+  {
+   "conf": 95,
+   "reason": "Vessels are part of a 'shadow fleet' or sanctioned trade route impacted by war-linked sanctions on Russian energy exports.",
+   "title": "Russian LNG Tankers Pile Up Off Norway as Sanctions Threaten Moscow’s Arctic Gas Exports"
   }
  ],
  "items": [
@@ -1211,6 +1216,27 @@
    "score": 60,
    "story": "hydromover-sinking-singapore",
    "title": "Electric cargo vessel sinks after incident with bunker barge in Singapore",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "aviation-accident-report",
+   "title": "29 DEC 26 - On a peak holiday travel day, two F-16s collided on a Tucson airport runway. A passenger plane landed at New York City’s LaGuardia after a bomb threat.",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "coastal-storm-hampton-roads",
+   "title": "Storms move in over California",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 60,
+   "story": "shipyard-fire",
+   "title": "Fire breaks out on new luxury cruise ship bound for Southampton in 2027",
    "us": false
   }
  ],
