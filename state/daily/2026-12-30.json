@@ -1,5 +1,5 @@
 {
- "ai_calls": 27,
+ "ai_calls": 28,
  "alerts": [],
  "blocked": [
   {
@@ -31,6 +31,11 @@
    "conf": 100,
    "reason": "Naval moves in a conflict zone (Taiwan Strait).",
    "title": "Chinese Naval Tactics Around Taiwan Are Maturing"
+  },
+  {
+   "conf": 100,
+   "reason": "Naval mission in Middle East conflict zone",
+   "title": "South Korea Approves Small Upgrade for Mideast Naval Mission, Angering Iran"
   }
  ],
  "items": [
@@ -173,6 +178,48 @@
    "story": "ancient-shipwreck-discovery",
    "title": "Waves Dig Up Hoi An’s Wooden ‘Ghost Ship’ Before Vietnam Can Lift It",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "ship-launches-2026",
+   "title": "China Merchants Deploys Methanol-Fueled Car Carrier with Wind Sails",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "schooner-roseway-water-ingress",
+   "title": "Historic schooner Roseway submerged off Maine coast after running aground in Rockland Harbor",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 40,
+   "story": "aviation-accident-report",
+   "title": "Two Arizona Air National Guard fighter jets collide on Tucson tarmac",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 65,
+   "story": "murray-river-boat-capsizing",
+   "title": "Police haul AFL star Jarman Impey’s wrecked speedboat from river",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "murray-river-boat-capsizing",
+   "title": "Impey remembered as 'true leader and one-of-a-kind person'",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "cruise-news-roundup-dec-2026",
+   "title": "MSC Cruises Ship Sailing From Galveston, Texas Lost Both of Its Mexico Port Stops to Rough Weather, Then the Line Handed Every Cabin Up to $800 in Onboard Credit",
+   "us": true
   }
  ],
  "morning_sent": false,

@@ -404,43 +404,6 @@
   "topic": "Ancient shipwreck discovery",
   "us": false
  },
- "antarctic-icebreaker-rescue": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-22T23:54:20+00:00",
-  "brk_score": 65,
-  "checked_old": null,
-  "eff": 7,
-  "first_seen": "2026-12-22T23:54:20+00:00",
-  "headlines": [
-   "Russian Icebreaker Helps Two Chinese Icebreakers Escape From Fast Ice"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-22T23:54:20+00:00",
-  "latest": {
-   "link": "https://maritime-executive.com/article/russian-icebreaker-helps-two-chinese-icebreakers-escape-from-fast-ice",
-   "published": "2026-12-22T23:14:00+00:00",
-   "title": "Russian Icebreaker Helps Two Chinese Icebreakers Escape From Fast Ice"
-  },
-  "link": "https://maritime-executive.com/article/russian-icebreaker-helps-two-chinese-icebreakers-escape-from-fast-ice",
-  "names": [],
-  "one_line": "A Russian icebreaker successfully freed two Chinese icebreakers trapped in fast ice near the Antarctic coast.",
-  "recent": [
-   {
-    "published": "2026-12-22T23:14:00+00:00",
-    "source": "The Maritime Executive",
-    "trade": true
-   }
-  ],
-  "score": 65,
-  "sources": [
-   "The Maritime Executive"
-  ],
-  "title": "Russian Icebreaker Helps Two Chinese Icebreakers Escape From Fast Ice",
-  "topic": "Icebreaker rescue Antarctica",
-  "us": false
- },
  "assam-tanker-bus-collision": {
   "alerted": null,
   "big_sent": false,
@@ -574,24 +537,24 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-29T21:43:38+00:00",
+  "brk_at": "2026-12-30T00:19:32+00:00",
   "brk_score": 40,
   "eff": 30,
   "first_seen": "2026-12-23T03:58:36+00:00",
   "headlines": [
-   "Four killed in helicopter crash in eastern Nepal",
    "NTSB takes over investigation after crop duster helicopter crash in Kings County",
    "FAA Investigates After Delta Flight Avoids Collision With Private Jet",
    "\"Tell Us Why 179 Never Came Home\": Jeju Air Crash Remembered on Second Anniversary",
    "FAA Investigates Delta Near-Midair Collision Involving Private Jet",
-   "Black Box Recovered Air Crash In Imo, Survivor In ICU"
+   "Black Box Recovered Air Crash In Imo, Survivor In ICU",
+   "Two Arizona Air National Guard fighter jets collide on Tucson tarmac"
   ],
   "hot": null,
-  "last_seen": "2026-12-29T21:43:38+00:00",
+  "last_seen": "2026-12-30T00:19:32+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB6U2Fqd3p5a0tSdk5CdXFxX3QxMW9zdnluNndxUHNSeTFVblJ3dUM5LVNWSkw1MEE5VlJ0UTVxRFlwNHRYQ2lQSjV3dHMwWW5yOU1VQ1pzc09QNF92WW43QmtCSm4?oc=5",
-   "published": "2026-12-29T18:46:30+00:00",
-   "title": "FAA Investigates Delta Near-Midair Collision Involving Private Jet"
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOcG1EX1hPaEktZzBGS1pLS1QxMi1DVnRONmtGT0VCOUdZMTZWa3lBZEozWTMzMFpMdk9fQ2c2SmxSZ2ItRFRMNXpnandOMkZRci16Tm9VUFlocWlJWDNKMGlHR3lhaWFBUXJ0T2ZxYW90V01IVFk0WWN6eXBOSGlTNDVaUzdrUWFxdEk4XzJZbGxCdUVLbWZfWmRlZUp0X1pwSXhQTENKMWRTLTFDU2tHSVhwMWp0Z1AzM2U3aWlKaGE0Uk5CTXB3VXZMZy3SAdIBQVVfeXFMUHhiSVdVZy1xZHFtZEJ2WWVIWE5hUzRLVXJyeEhFazN0RFBxRk1XeXpFLWlUSXJ2WVBEdndKYTloRURSVkNLOS1vX191VkVRX0NEOWJvUzVtWWVZSS1GVnRzU0lzZF9Ib2g1OXhnWkc3WGZ0cklXUXRNRTVWUU9UcjN2bmVMZHphMTJGWmkzTjZPcEltZzZkMzk4dWxBRkgyYlAyNU5OV0pLc3FHWmNwTzJyQUF1YWRtaEd4WklIZHEwWXNYMFNReW9fNTdHTXBLUFJB?oc=5",
+   "published": "2026-12-29T22:31:03+00:00",
+   "title": "Two Arizona Air National Guard fighter jets collide on Tucson tarmac"
   },
   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB6U2Fqd3p5a0tSdk5CdXFxX3QxMW9zdnluNndxUHNSeTFVblJ3dUM5LVNWSkw1MEE5VlJ0UTVxRFlwNHRYQ2lQSjV3dHMwWW5yOU1VQ1pzc09QNF92WW43QmtCSm4?oc=5",
   "names": [
@@ -607,6 +570,11 @@
    {
     "published": "2026-12-29T14:28:49+00:00",
     "source": "Channels Television",
+    "trade": false
+   },
+   {
+    "published": "2026-12-29T22:31:03+00:00",
+    "source": "GMA Network",
     "trade": false
    }
   ],
@@ -629,7 +597,8 @@
    "Travel Pulse",
    "국민일보",
    "Cruise Addicts",
-   "Channels Television"
+   "Channels Television",
+   "GMA Network"
   ],
   "title": "FAA Investigates Delta Near-Midair Collision Involving Private Jet",
   "topic": "Aviation accident report",
@@ -3262,19 +3231,19 @@
   "eff": 40,
   "first_seen": "2026-12-27T03:28:50+00:00",
   "headlines": [
-   "cruise ship",
    "Cordelia Cruises liner with 1,500 tourists sails to Maldives",
    "Cruise Ships to Visit Hong Kong for New Year’s Firework Display",
    "AIDAmar ship restarts cruises following AIDA Evolution drydock refurbishment",
    "MSC Seaview South America Itineraries Adjusted Amid Reported Technical Issue",
-   "Carnival Taps Natasha Bedingfield for Celebration Key New Year’s Eve Party"
+   "Carnival Taps Natasha Bedingfield for Celebration Key New Year’s Eve Party",
+   "MSC Cruises Ship Sailing From Galveston, Texas Lost Both of Its Mexico Port Stops to Rough Weather, Then the Line Handed Every Cabin Up to $800 in Onboard Credit"
   ],
   "hot": null,
-  "last_seen": "2026-12-29T22:03:02+00:00",
+  "last_seen": "2026-12-30T00:19:32+00:00",
   "latest": {
-   "link": "https://cruiseindustrynews.com/cruise-news/2026/12/carnival-taps-natasha-bedingfield-for-celebration-key-new-years-eve-party/",
-   "published": "2026-12-29T21:59:19+00:00",
-   "title": "Carnival Taps Natasha Bedingfield for Celebration Key New Year’s Eve Party"
+   "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNRF9Sck84OW1rUjRxLUt6d0lPZTJaRVpHUlg5czlUN2JNZUVSMzhpeEdRWXJjWk9HYTE1bE9vMmJleUI1MXo5bng1RXoxM1l0UFdlYlFfTFlQcklsSnlnZ2NUX0EwQkNLSHhTcDZpZklOaWJRTTJuSXRkSVlSUjVoVVZrNFdBZmhzNFpxNk1qeXh6S2NhZnhqZzBudWQzLTBpcE9NYllGc1N5VkMwWkRwX0hfdVN1S05uWjdfTUd0Y0RvcURUZ3Q0eTRIOGp2WnlwOEo5SUJsUUtpWExkWDBWT3pCYndXWGt2c2h5eW1TM3hPNmp5bDdYNm9yWUxyTUtWVF9uNkdEWlFqYUNyOFZGQUdibmRyRUpzWGc?oc=5",
+   "published": "2026-12-29T22:25:25+00:00",
+   "title": "MSC Cruises Ship Sailing From Galveston, Texas Lost Both of Its Mexico Port Stops to Rough Weather, Then the Line Handed Every Cabin Up to $800 in Onboard Credit"
   },
   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOXzRUWDdjcG4xQUJRcG45clZaUVNWYU01VkZCOGFIWkZqbUZEVmVKc3dRYnlmb21pN2RVdnl3WFZjNTB4NkdmbFdqbEFFX01jVWJkWDMxcTN6VVF2STN6WDVBbHdWUV9HNzNWZlZqdUJxUlZhWHV4NmMtSTFJM00tcjdyaUJhVXpfbGpF?oc=5",
   "names": [
@@ -3288,11 +3257,6 @@
   "one_line": "Passengers on the MSC Seascape are receiving onboard credit following the cancellation of two Christmas port calls.",
   "recent": [
    {
-    "published": "2026-12-29T11:53:00+00:00",
-    "source": "Cruise Industry News",
-    "trade": true
-   },
-   {
     "published": "2026-12-29T19:27:03+00:00",
     "source": "CruiseMapper cruise news",
     "trade": true
@@ -3301,6 +3265,11 @@
     "published": "2026-12-29T21:59:19+00:00",
     "source": "Cruise Industry News",
     "trade": true
+   },
+   {
+    "published": "2026-12-29T22:25:25+00:00",
+    "source": "FODMAP Everyday",
+    "trade": false
    }
   ],
   "score": 40,
@@ -3313,7 +3282,8 @@
    "guampdn.com",
    "Cayman News Service",
    "Edition.mv",
-   "Travel And Tour World"
+   "Travel And Tour World",
+   "FODMAP Everyday"
   ],
   "title": "MSC Seascape Guests Report Onboard Credit After Two Christmas Port Cancellations",
   "topic": "Cruise industry news roundup",
@@ -8339,19 +8309,19 @@
   "eff": 65,
   "first_seen": "2026-12-28T21:38:16+00:00",
   "headlines": [
-   "Impey’s eerie interview resurfaces",
-   "Chilling details of Jarman Impey’s final moments revealed",
    "Watch 9News Latest Stories - Season 2026 - Tributes flow for Jarman Impey",
    "Body of AFL star Impey found",
    "New details of Jarman Impey’s tragic boat accident emerge",
-   "Tributes pour in for after sports star, 31, dies in horror Christmas boat crash"
+   "Tributes pour in for after sports star, 31, dies in horror Christmas boat crash",
+   "Police haul AFL star Jarman Impey’s wrecked speedboat from river",
+   "Impey remembered as 'true leader and one-of-a-kind person'"
   ],
   "hot": "murray-river-boat-capsizing",
-  "last_seen": "2026-12-29T22:23:26+00:00",
+  "last_seen": "2026-12-30T00:19:32+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMWhLVHdVNWhSOUVqTE96M3ZLWVJjRklMa3EzOXkxQ2paYTJMVS1hdGIyeFdHemRpQlNNX2dxTEhVQmFEYnlMN1V5OWtwRWFPT3ptQmU0MnMxNDF1dHU1TEdqQkpRaklDbng2R2c4TTFmYzliSHExSmQ5VVdVUW9VakpXazMtQUM5TTBlTTVsQlN4THRDeEhQUEprdHl2c3PSAaQBQVVfeXFMT3N5c1h1ZUJoMEFQdXdfWnllTTJzNnF1czZfTnVyMWUxRGFUVmRET21CVWxjX2l2VmV6TExjd1N2MTJoSW1ETnhZdmlCZmY3YWxSNEw1ZkRpaDZuc3A1aDNCQk1RUld4cUg0dU8xdDUxbU02U1NNLXdacFR3dUVyeHRQZmJ1d285N2p2dGRycDR2RGE0WG0xNGNpOThaNW1vSC1wRkw?oc=5",
-   "published": "2026-12-29T21:45:00+00:00",
-   "title": "New details of Jarman Impey’s tragic boat accident emerge"
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUVpCUWdWXzV6QkZGdm1VZGVyN193ZGh4M29GbVdLbzRYN0FDYzNZQnM2SmVTUFBfMUpxQ0t5bWp0N0Y1ZlJIYnhocGtBUE1NUXJmbzBWYlpQMlEyVU1mckNSb2pLSXljYWt6dE45dl9JM0FNaFRyWTlZYXdSQ29ERmhqS3gwQXlfMWZINW81cGJCV25aVVZicVp6Mkg?oc=5",
+   "published": "2026-12-29T23:47:16+00:00",
+   "title": "Impey remembered as 'true leader and one-of-a-kind person'"
   },
   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQS05pdVU2VUZnS3ZERzdmTWJmbGxjc1dfMWpDU3FicDd3UERidFRUbzJVcC1odHppMTFxZExrM1VBVEJrbnU2bDBoOTh5WjBkUkhQWG55Q1NEcmR2ZU1qZlNoTHA1UWx2M0djWkdwQWFqNnZpb21qU1lLbHp1ZHRpZ1pIY283TkhLRy15NE8wTWdvNjZNZTBlMjhZTnAydm1qSVpMTXNEemJRSm5NR1hNQUN2aUFrT0RFdjU5SVRSMHU?oc=5",
   "names": [
@@ -8429,12 +8399,20 @@
     "published": "2026-12-29T21:45:00+00:00",
     "source": "7NEWS",
     "trade": false
+   },
+   {
+    "published": "2026-12-29T23:34:36+00:00",
+    "source": "The Australian",
+    "trade": false
+   },
+   {
+    "published": "2026-12-29T23:47:16+00:00",
+    "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+    "trade": false
    }
   ],
   "score": 100,
   "sources": [
-   "Flashscore.com",
-   "Yahoo News Australia",
    "Pedestrian TV",
    "Geelong Advertiser",
    "SBS",
@@ -8472,7 +8450,9 @@
    "NewsBreak: Local News & Alerts",
    "Shepparton News",
    "7NEWS",
-   "The Mirror"
+   "The Mirror",
+   "The Australian",
+   "ABC News & Headlines – Australian Broadcasting Corporation"
   ],
   "title": "Video: Boat of Jarman Impey that was reportedly capsized in Murray River",
   "topic": "Murray River boat capsize",
@@ -10711,25 +10691,25 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-29T23:40:35+00:00",
+  "brk_at": "2026-12-30T00:19:32+00:00",
   "brk_score": 85,
   "checked_old": null,
   "eff": 75,
   "first_seen": "2026-12-22T14:47:30+00:00",
   "headlines": [
-   "Coast Guard rescues 3 people and 2 dogs from leaky schooner off Maine coast",
    "Schooner Roseway grounded during storm",
    "Rockland thanks Coast Guard following overnight rescue of Schooner Roseway",
    "Crew and two dogs rescued from historic Roseway after ship was grounded",
    "Roseway Goes Down in Rockland",
-   "Coast Guard rescues three people and two dogs from the Schooner Roseway in Rockland"
+   "Coast Guard rescues three people and two dogs from the Schooner Roseway in Rockland",
+   "Historic schooner Roseway submerged off Maine coast after running aground in Rockland Harbor"
   ],
   "hot": "schooner-roseway-water-ingress",
-  "last_seen": "2026-12-29T23:40:35+00:00",
+  "last_seen": "2026-12-30T00:19:32+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNeThBOE8tcVF3NWdxZzVyUFVseE1ZMmREYmptT0YzVjdpQmo3U2pDcjNvNFRacDRJcTg3U3BfSTZfUGw2MWxYVkNBX0tPNzdjSEVvNHhVTEd6UGVZOGxiS2FoN1VURVcwWkZWX21XaXpmNFBBUF9zS2EtU2NSLXFobXFsSmJRblM2V3ctRWdFUjNzSnpnSEF1UnFLWkU3RTBQeUJTemtqVXN1d1RTNG9jWHVHRFV1LXBFck85ZW5tQzhDb2F5WWtmTWI1VnhOSkx1ZEV1aGdXZWZtcllmbUpRRjhfUldIVjlrMDRWdy1zRFZyUDBHdWkyT1lqZ1I1bFBNZHJUZw?oc=5",
-   "published": "2026-12-29T21:10:00+00:00",
-   "title": "Crew and two dogs rescued from historic Roseway after ship was grounded"
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdXRhVThCUm9POTRLVlN0dV9wZFlxcktPeWI4YXBqNHZwMnE5TGpkMUNZakdRb0MzSFprdHZDTEdBRU45MEFhM0FqVTNEZmRXV3g0ZnBzcW5ZNEVLdi1DSUxsZGlsRW9jY05MLUVkQ0cwYVpaZTRoNFY1VEhGMTNqVXpyZUw3eC15emJTelNPcw?oc=5",
+   "published": "2026-12-30T00:03:00+00:00",
+   "title": "Historic schooner Roseway submerged off Maine coast after running aground in Rockland Harbor"
   },
   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPWjUzQmV1djZTYUpFM3JfMHBDVk1GbnJiWk9BYVV2ekV1SkhiYmhIOFhGQ2hDdVJvSzN4bWlkZHotUVAxd1NTSHVBemFxUVpPUnhjeWNRRzU1NHZkRHBnUTR6R29yTU9pb1BlU0JyZ2hkZDN6eHdMdUZua0ZFNHRUM0pfSmVYMTZmZWdGdDk3bXZNR3FoeHZfaGJRZDZDd1pKTW41ZkloWjRva2NxdUItUXVSd2ZEaFNWVWVMVHhqR3AycmRvckR6R014aVJIenEteWFkM0NmRUFSQ0p6VU5UTUQwSFlWY2twZHdQdV9nQW9fT2RRR204NzZSc1VkdXNYMkE?oc=5",
   "names": [
@@ -10765,6 +10745,11 @@
    {
     "published": "2026-12-29T17:13:00+00:00",
     "source": "newscentermaine.com",
+    "trade": false
+   },
+   {
+    "published": "2026-12-30T00:03:00+00:00",
+    "source": "WMTW",
     "trade": false
    }
   ],
@@ -11023,19 +11008,19 @@
   "eff": 40,
   "first_seen": "2026-12-23T02:01:38+00:00",
   "headlines": [
-   "Foiling superyachts, 40-knot cruisers and an Oyster cat: The top boat launch stories of 2026",
    "Wilson Sons Launches High-Powered Tug to Handle New Panamax Ships",
    "COSCO Shipping Bulk names 82,000DWT newbuild",
    "Russian shipbuilder delivers 245-passenger river ferry to GTLK",
    "First of four new LNG dual-fuel ferries for GNV launched in China",
-   "Chinese shipbuilder cuts steel for two Russian Arctic ice-class tugs"
+   "Chinese shipbuilder cuts steel for two Russian Arctic ice-class tugs",
+   "China Merchants Deploys Methanol-Fueled Car Carrier with Wind Sails"
   ],
   "hot": null,
-  "last_seen": "2026-12-29T18:28:25+00:00",
+  "last_seen": "2026-12-30T00:19:32+00:00",
   "latest": {
-   "link": "https://www.bairdmaritime.com/tugs/offshore-tugs-and-operations/hgc-arc4-tugs-steel-cutting",
-   "published": "2026-12-29T18:14:05+00:00",
-   "title": "Chinese shipbuilder cuts steel for two Russian Arctic ice-class tugs"
+   "link": "https://maritime-executive.com/article/china-merchants-deploys-methanol-fueled-car-carrier-with-wind-sails",
+   "published": "2026-12-29T23:33:01+00:00",
+   "title": "China Merchants Deploys Methanol-Fueled Car Carrier with Wind Sails"
   },
   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQT2NaMlZyTzcxa1FOdE5lU3pLR3VlRDBDN0Z4OTZkUDF6dmo1T1hSTXpyNWVVS2x4djQxYTQ3aDNZY19CeGhpRTJRWDNHQ3NZVUxRZnBKb3pZTVJnMVV6dUxYSmNCZXdvS0dDcFN1b1h2Y0JFdDZjM2U2ZDJWVFJmMWk3clFiVlZKeDkyVTVhU0YxY09lM1lPRg?oc=5",
   "names": [
@@ -11049,16 +11034,6 @@
   "one_line": "The USS Arkansas has been officially delivered to the U.S. Navy to join the submarine fleet.",
   "recent": [
    {
-    "published": "2026-12-29T06:56:10+00:00",
-    "source": "Baird Maritime",
-    "trade": true
-   },
-   {
-    "published": "2026-12-29T10:32:03+00:00",
-    "source": "Baird Maritime",
-    "trade": true
-   },
-   {
     "published": "2026-12-29T17:57:47+00:00",
     "source": "Baird Maritime",
     "trade": true
@@ -11066,6 +11041,11 @@
    {
     "published": "2026-12-29T18:14:05+00:00",
     "source": "Baird Maritime",
+    "trade": true
+   },
+   {
+    "published": "2026-12-29T23:33:01+00:00",
+    "source": "The Maritime Executive",
     "trade": true
    }
   ],
