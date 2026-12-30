@@ -1,5 +1,5 @@
 {
- "ai_calls": 21,
+ "ai_calls": 22,
  "alerts": [],
  "blocked": [
   {
@@ -31,6 +31,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Second Tanker Hit at Port of Jazan, Saudi Arabia"
+  },
+  {
+   "conf": 90,
+   "reason": "Military aviation accidents involving fighter jets are classified as military/war-related operations.",
+   "title": "Fire breaks out as fighter jets collide on US airport runway"
   }
  ],
  "items": [
@@ -235,6 +240,13 @@
    "score": 75,
    "story": "schooner-maine-rescue",
    "title": "Coast Guard rescues three people aboard grounded schooner off Maine coast",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "i-90-truck-crash",
+   "title": "One injured in series of crashes on I-74 near Murray Baker Bridge",
    "us": true
   }
  ],
