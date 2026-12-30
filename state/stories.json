@@ -8912,44 +8912,6 @@
   "topic": "Orca hunting behavior",
   "us": true
  },
- "osino-tricycle-tanker-collision": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-23T07:23:46+00:00",
-  "brk_score": 30,
-  "eff": -35,
-  "first_seen": "2026-12-22T19:50:38+00:00",
-  "headlines": [
-   "Reckless tricycle rider collides with fuel tanker at Osino, two injured",
-   "Mangaluru: College student dies in scooter-tanker collision in Adyar"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-23T07:23:46+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9zdkpDaGU1OFM2ZmM5aThkcXp0MDM1NG9ZZUIxdU9tWmVISldBbjgyY0hfMVIxb21HX1dkSVh5SDFIQVZpQmluVVhZWDg2emhyT1pQREN5LURHRzFEOHlneFhWM1FpVk5vekNwVEdDd0FFNk5uQllz?oc=5",
-   "published": "2026-12-23T07:19:07+00:00",
-   "title": "Mangaluru: College student dies in scooter-tanker collision in Adyar"
-  },
-  "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9zdkpDaGU1OFM2ZmM5aThkcXp0MDM1NG9ZZUIxdU9tWmVISldBbjgyY0hfMVIxb21HX1dkSVh5SDFIQVZpQmluVVhZWDg2emhyT1pQREN5LURHRzFEOHlneFhWM1FpVk5vekNwVEdDd0FFNk5uQllz?oc=5",
-  "names": [],
-  "one_line": "A college student died following a collision between a scooter and a tanker in Adyar, Mangaluru.",
-  "recent": [
-   {
-    "published": "2026-12-23T07:19:07+00:00",
-    "source": "Daijiworld",
-    "trade": false
-   }
-  ],
-  "score": 30,
-  "sources": [
-   "Modern Ghana",
-   "Daijiworld"
-  ],
-  "title": "Mangaluru: College student dies in scooter-tanker collision in Adyar",
-  "topic": "Tricycle tanker collision",
-  "us": false
- },
  "pacific-coast-towns": {
   "alerted": null,
   "big_sent": false,
@@ -8999,6 +8961,41 @@
   ],
   "title": "St. Kitts welcomes 12,060 cruise passengers as four ships dock at Port Zante",
   "topic": "Pacific coast travel",
+  "us": true
+ },
+ "pacific-ocean-cocaine-seizure": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-30T07:30:20+00:00",
+  "brk_score": 45,
+  "first_seen": "2026-12-30T07:30:20+00:00",
+  "headlines": [
+   "Suspected cocaine totalling 1.2 tonnes recovered in Pacific Ocean off Mexico"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-30T07:30:20+00:00",
+  "latest": {
+   "link": "https://www.bairdmaritime.com/security/incidents/piracy/mexican-navy-cocaine-puerto-chiapas",
+   "published": "2026-12-30T07:12:54+00:00",
+   "title": "Suspected cocaine totalling 1.2 tonnes recovered in Pacific Ocean off Mexico"
+  },
+  "link": "https://www.bairdmaritime.com/security/incidents/piracy/mexican-navy-cocaine-puerto-chiapas",
+  "names": [],
+  "one_line": "Authorities recovered 1.2 tonnes of cocaine floating in the Pacific Ocean off the coast of Mexico.",
+  "recent": [
+   {
+    "published": "2026-12-30T07:12:54+00:00",
+    "source": "Baird Maritime",
+    "trade": true
+   }
+  ],
+  "score": 45,
+  "sources": [
+   "Baird Maritime"
+  ],
+  "title": "Suspected cocaine totalling 1.2 tonnes recovered in Pacific Ocean off Mexico",
+  "topic": "Pacific cocaine seizure",
   "us": true
  },
  "padma-bridge-traffic-halt": {
@@ -9252,42 +9249,6 @@
   "title": "Pentagon’s narco sub prototype targets 18,000-pound payload capacity",
   "topic": "Pentagon narco sub",
   "us": true
- },
- "philippine-ferry-fire": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-23T07:23:46+00:00",
-  "brk_score": 65,
-  "eff": 0,
-  "first_seen": "2026-12-23T07:23:46+00:00",
-  "headlines": [
-   "Philippine ferry fire death toll jumps to 35"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-23T07:23:46+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBjd2ptVWhzejFRTkRYSzZka3hHN243X0VicEJXWnAxU2Jnc09VeERvUEFXNmxHNHhpbW1weE04c09YeHRldUdjelJFcllYaUtzMzkwNGgtdzgtZXl6RVNWcmtWM0RIcGhwTGU1NDI0N2hfVm16Z0tURkZR?oc=5",
-   "published": "2026-12-23T02:54:46+00:00",
-   "title": "Philippine ferry fire death toll jumps to 35"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBjd2ptVWhzejFRTkRYSzZka3hHN243X0VicEJXWnAxU2Jnc09VeERvUEFXNmxHNHhpbW1weE04c09YeHRldUdjelJFcllYaUtzMzkwNGgtdzgtZXl6RVNWcmtWM0RIcGhwTGU1NDI0N2hfVm16Z0tURkZR?oc=5",
-  "names": [],
-  "one_line": "The death toll from a recent Philippine ferry fire has risen to 35.",
-  "recent": [
-   {
-    "published": "2026-12-23T02:54:46+00:00",
-    "source": "DD News",
-    "trade": false
-   }
-  ],
-  "score": 65,
-  "sources": [
-   "DD News"
-  ],
-  "title": "Philippine ferry fire death toll jumps to 35",
-  "topic": "Ferry fire death toll",
-  "us": false
  },
  "philippines-boat-rescue": {
   "alerted": null,
@@ -11895,6 +11856,41 @@
   "title": "Navy rescues 24 people, detains two suspected human traffickers",
   "topic": "Trafficking boat rescue",
   "us": true
+ },
+ "thailand-tour-boat-sinking": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-30T07:30:20+00:00",
+  "brk_score": 65,
+  "first_seen": "2026-12-30T07:30:20+00:00",
+  "headlines": [
+   "Tour Boat Carrying Russian Tourists Sinks During Excursion in Thailand"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-30T07:30:20+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONWdpbTQ0R3RZd2E5YkxURmhGX3FWVjZ4MHVBM3drWEl1bFI1aGE5dlo2S0N2ZGdaVkppMkN6SmxsTXZkblRDN2U4N2VTWjFvMFFaemM4cGxzUEVFa3V5bDQ3OGs1WjZhVHQ1ZFBDSjIzSk1QdHRBX212dTFYVWZVbXlqNEJXUnRXYXRseG45YXVNeERjRHRiWWR1cjFGcVJVWU9Ud3gzcEVxaks0?oc=5",
+   "published": "2026-12-30T07:25:40+00:00",
+   "title": "Tour Boat Carrying Russian Tourists Sinks During Excursion in Thailand"
+  },
+  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONWdpbTQ0R3RZd2E5YkxURmhGX3FWVjZ4MHVBM3drWEl1bFI1aGE5dlo2S0N2ZGdaVkppMkN6SmxsTXZkblRDN2U4N2VTWjFvMFFaemM4cGxzUEVFa3V5bDQ3OGs1WjZhVHQ1ZFBDSjIzSk1QdHRBX212dTFYVWZVbXlqNEJXUnRXYXRseG45YXVNeERjRHRiWWR1cjFGcVJVWU9Ud3gzcEVxaks0?oc=5",
+  "names": [],
+  "one_line": "A tour boat carrying Russian tourists sank during an excursion in Thailand.",
+  "recent": [
+   {
+    "published": "2026-12-30T07:25:40+00:00",
+    "source": "Caspian Post",
+    "trade": false
+   }
+  ],
+  "score": 65,
+  "sources": [
+   "Caspian Post"
+  ],
+  "title": "Tour Boat Carrying Russian Tourists Sinks During Excursion in Thailand",
+  "topic": "Thailand tour boat sinking",
+  "us": false
  },
  "titanic-distillers-belfast": {
   "alerted": null,

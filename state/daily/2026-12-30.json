@@ -1,5 +1,5 @@
 {
- "ai_calls": 105,
+ "ai_calls": 106,
  "alerts": [],
  "blocked": [
   {
@@ -121,6 +121,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Iran warns South Korea over expansion of Cheonghae naval mission towards Strait of Hormuz"
+  },
+  {
+   "conf": 100,
+   "reason": "US-Iran war ongoing since February 2026",
+   "title": "Trump blames Democrats for delaying Iran peace deal | US-Iran war began on Feb 28 | Inshorts"
   }
  ],
  "items": [
@@ -858,6 +863,20 @@
    "story": "orca-ship-attack",
    "title": "Pod of 20 orcas ‘systematically attack’ passing ship in Spain",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "thailand-tour-boat-sinking",
+   "title": "Tour Boat Carrying Russian Tourists Sinks During Excursion in Thailand",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "pacific-ocean-cocaine-seizure",
+   "title": "Suspected cocaine totalling 1.2 tonnes recovered in Pacific Ocean off Mexico",
+   "us": true
   }
  ],
  "morning_sent": true,
