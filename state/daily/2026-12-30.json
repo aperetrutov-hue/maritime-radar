@@ -1,5 +1,5 @@
 {
- "ai_calls": 87,
+ "ai_calls": 88,
  "alerts": [],
  "blocked": [
   {
@@ -710,6 +710,34 @@
    "score": 40,
    "story": "coast-guard-missing-person-search",
    "title": "Coast Guard suspends search for missing person in the water off San Diego",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "island-photographer-sailing-journey",
+   "title": "Island Photographer Embarks on Epic 5,000-Mile Sail From Baja…",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "highway-accident",
+   "title": "NC crash turns deadly SUV crashes into windshield, lands top of another SUV near ATMs in Raleigh parking lot in North Hills",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "coastal-storm-hampton-roads",
+   "title": "Nor'easter slams Massachusetts: 100K+ power outages, trees down, roads blocked",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "local-medical-emergency",
+   "title": "Caller disputes being removed from hospital, Atlanta GA",
    "us": true
   }
  ],
