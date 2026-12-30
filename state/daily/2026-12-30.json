@@ -1,5 +1,5 @@
 {
- "ai_calls": 146,
+ "ai_calls": 150,
  "alerts": [],
  "blocked": [
   {
@@ -186,6 +186,21 @@
    "conf": 95,
    "reason": "Vessels are part of a 'shadow fleet' or sanctioned trade route impacted by war-linked sanctions on Russian energy exports.",
    "title": "Russian LNG Tankers Pile Up Off Norway as Sanctions Threaten Moscow’s Arctic Gas Exports"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Latest news on the war in Ukraine. Russian air strikes on Kyiv ahead of the New Year’s Eve ceasefire. Lavrov: ‘Bellicose European rhetoric’"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Disruption serves no one: Iran President calls for regional stability around Hormuz"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Houthis attack tanker after Saudis target shipping in port bombardment"
   }
  ],
  "items": [

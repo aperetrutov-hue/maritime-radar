@@ -1,4 +1,4 @@
-# News board — Wed 30 Dec 13:34 Vilnius
+# News board — Wed 30 Dec 14:03 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -20,4 +20,4 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 10 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMiogFBVV95cUxNQmRfcjJ0VTVJUy12SEJqSV9BWkZTVE1nY3loTzdkUlF3dEhUOWhhR0pNS1o3YjVlZDdLeU1lZGhqbGJfeHFuS2hHMU5pVzNzUVVMaWVNUE0tMmlDMmE3MGwwMHpRdng3cVlnTkJiLWY2d0NBYklTUE10alE3dU1HMkp2czRKNjZNQVJlb3E5VzJDWDVQcEV3TWs3eFFRV1VLRkHSAagBQVVfeXFMUGlaTU9HOUZOY1NWN2RIWEhCdkRZbTAxYVhZNlYwS3dmS2JaNTBJbzVpcmtnamQ0by1RSEhDS0JabWlMMHB2cXdfS1BEY0RlazBJdmxpcVRGOF9HZEtZUjhxeGpxTXNNSy1CdUJ6OU1KSllpY0VaOFpmVmVJUWZFbUs4dFdvMm1na1dRQ2VwbHMxSDZRVlhkeHNadmY2WHZHRjY5Y3pNTVkx?oc=5)
 - **45** 🇺🇸 **Big Sur sneaker wave death** — A Central Valley man died after being swept into the ocean by a sneaker wave in Big Sur.
   - Angle: Central Valley man swept into ocean by sneaker wave in Big Sur · Show: search area photos
-  - 2 outlets · first report 39 h ago · [news](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQVTg5NVNNelpwVFdKVUpKU2tfeEhhdWRabVlvTi0zUDRrZDdHc3pvQUhGXzlvR2NVTllNS2hYV0Exd0ktQVo5OVo5aWMxNFQ2bHFjdmtWV2hxTHdNc2JtNVFpT3ZqNF8yU1FTalRheU1JZm51OVJpY2piOVFKX1lueC1EVzY3b1RZUVJHMHJaczN3Rzh3dUJtUTZUMTFzRHdEdC1Pa3VyTFZGeUt4RnhiYVRjTW9WMEQxY3h1LVBxTEgxM0JNWTllSXcyRlZPMXg1N04wTE9PX08xZXZGa0duZ0VRcTFfZ2s0?oc=5)
+  - 2 outlets · first report 40 h ago · [news](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQVTg5NVNNelpwVFdKVUpKU2tfeEhhdWRabVlvTi0zUDRrZDdHc3pvQUhGXzlvR2NVTllNS2hYV0Exd0ktQVo5OVo5aWMxNFQ2bHFjdmtWV2hxTHdNc2JtNVFpT3ZqNF8yU1FTalRheU1JZm51OVJpY2piOVFKX1lueC1EVzY3b1RZUVJHMHJaczN3Rzh3dUJtUTZUMTFzRHdEdC1Pa3VyTFZGeUt4RnhiYVRjTW9WMEQxY3h1LVBxTEgxM0JNWTllSXcyRlZPMXg1N04wTE9PX08xZXZGa0duZ0VRcTFfZ2s0?oc=5)
