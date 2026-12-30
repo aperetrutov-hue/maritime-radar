@@ -4214,7 +4214,7 @@
   "next": "storm cleanup",
   "next_date": "2027-01-02",
   "niche": "WEATHER",
-  "one_line": "The Christmas bomb cyclone has resulted in 4 deaths and widespread power outages across the US.",
+  "one_line": "A bomb cyclone on the US East Coast has left 4 dead and over 600,000 without power.",
   "topic": "Christmas bomb cyclone",
   "waves": []
  },
@@ -10483,12 +10483,12 @@
   "added": "2026-12-14T10:29:55+00:00",
   "first": "2026-12-14T05:53:55+00:00",
   "last_check": "2026-12-29T01:51:51+00:00",
-  "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOOGJhS1ZEZEtYVkh1T1V1TzJFNEFSdWZjOGkzS2pxUGpLMmtUXzBwclMyeDM3dk5nSUhhOU01NXoyUFVXRWhsQnE0Z0luZnJuYjlHbng4Tk5VUkROdi0zN2N6UjR4YmZTVWphOTA0azJyWFhLcEhrdXlPeVF1OE1oemhWa01rNTNMWVNqRUdzUXVLYzNOV18yT1pqRS1ob2RvUGYxVV80VkpGMnNIcG0tRGc5VHB6SW9rWldQQkFuNlJGbGZQUVV3ZkVLSGhWbW8yRW11TnJFT24ydnJNamNFbVFiUXdUQQ?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB4RFVmck1scjRCQS14UjEyVmZtTzFHVmV4cTZFeDRHNU93d2w1NkdRRXVCdnpkcXJ0anlPTUEwNWQwQ0haTkU4c1NZcVVXVUFRZVpjaGFxOXJXOE5RRDJqZ1dsTGtxYlBOZnNLOQ?oc=5",
   "next": "USGS volcanic activity update",
   "next_date": "2026-12-31",
   "niche": "DISASTER",
-  "one_line": "Hawaii's Kilauea volcano has erupted, sending lava shooting into the air and breaking records for activity.",
-  "topic": "Kilauea volcano eruption",
+  "one_line": "Hawaii's Kilauea volcano has erupted, sending lava into the air and breaking records.",
+  "topic": "Kilauea eruption",
   "waves": [
    {
     "at": "2026-12-14T17:16:54+00:00",
@@ -10645,7 +10645,7 @@
  "la-metro-bus-crashes-power-pole": {
   "added": "2026-12-15T19:44:12+00:00",
   "first": "2026-12-15T13:08:05+00:00",
-  "last_check": "2026-12-27T22:01:14+00:00",
+  "last_check": "2026-12-30T22:18:35+00:00",
   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONkFnY2diWnhIbFZlazNYYjhVYUxmMnZJRTZwZU9fM19iME1SaGFCekNIMzRvaVRocGRYcUpXNUF5RjJfMzlGRS1HUlZRZnpJZmt3QlRiN0dGUkFyQ2hNTmp2ZmdLZkhOeUUxZFgzSGlxUE1XRWNQSG0tV0tydDdteXlKQmdtcXEzamk2TFlCYTZkdjlKaEEtRVN3RmZCQ2E4NjIw?oc=5",
   "next": "NTSB transit safety report",
   "next_date": "2027-01-15",
@@ -18885,10 +18885,10 @@
   "first": "2026-12-30T01:14:00+00:00",
   "last_check": "2026-12-30T15:28:33+00:00",
   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRXRYa2tvRG1iM3FZRERzcHFfWFJlb3hoVnRlSDNJUzVydTJUSE5JSVRtSmZaOVZPbFdWRE1ONXZXZXJnTHF2Q1h0NUVlUHdyNFVHa3VsYk9QTGV5c3E5UFR3U3ZpbmdZcDBOUDgyNjh4RnZ3Q0YtZFBtS3RGTlhWVXhOZzd0Um9qUGZsRThLSnVSaGNwM2VQcy1ZYlVNdw?oc=5",
-  "next": "NTSB preliminary report",
-  "next_date": "2027-01-30",
+  "next": "NTSB investigation report",
+  "next_date": "2027-12-31",
   "niche": "RAIL",
-  "one_line": "A 10-car freight train derailed in Seneca Falls due to a mechanical failure.",
+  "one_line": "A freight train derailed in Seneca Falls due to a mechanical failure, prompting a cleanup operation.",
   "topic": "Seneca Falls train derailment",
   "waves": []
  },
@@ -21060,10 +21060,10 @@
   "first": "2026-12-29T10:01:06+00:00",
   "last_check": "2026-12-29T23:01:46+00:00",
   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOaXloN0ZRc2xaQjVvWHNHWkV2WWFVeWVOWHpOZ3BDVTRkR1E5cUxDVnAwczhnYVBWUGtONi1TaFgtZU5zbEk3SWtPSVMyX0VSZ0l4eC1JeFlHYjRTZU9DZ0MyeE0tdnNSX2UyUWJsQ1RoNE9EN1VqX2ZDbGZkQzU0NUlLaDJXZGJTdmc?oc=5",
-  "next": "NHTSA final ruling",
+  "next": "NHTSA report",
   "next_date": "2027-06-30",
   "niche": "TECH",
-  "one_line": "Federal regulators have expanded an investigation into Tesla door handles to cover 3.7 million vehicles across multiple models.",
+  "one_line": "Federal regulators have expanded their investigation into Tesla door handles to cover 3.7 million vehicles.",
   "topic": "Tesla door handle investigation",
   "waves": [
    {
