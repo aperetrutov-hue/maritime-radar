@@ -8118,5 +8118,35 @@
    "year"
   ],
   "what": "Authorities have identified a 56-year-old man as the primary suspect for allegedly creating the blast that caused the building collapse."
+ },
+ {
+  "alts": [],
+  "at": "2026-12-30T00:59:01+00:00",
+  "id": [
+   "f16",
+   "tucson"
+  ],
+  "key": "tucson-f16-collision",
+  "kind": "event",
+  "niche": "FLIGHT",
+  "src": "first",
+  "tid": [
+   "f16",
+   "tucson"
+  ],
+  "tk": [
+   "16",
+   "airport",
+   "both",
+   "causing",
+   "collided",
+   "fighter",
+   "fire",
+   "injuring",
+   "international",
+   "jets",
+   "runway"
+  ],
+  "what": "Two F-16 fighter jets collided on a runway at Tucson International Airport, causing a fire and injuring both pilots."
  }
 ]

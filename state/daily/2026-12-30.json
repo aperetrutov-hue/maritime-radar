@@ -1,5 +1,5 @@
 {
- "ai_calls": 34,
+ "ai_calls": 38,
  "alerts": [],
  "blocked": [
   {
@@ -41,6 +41,11 @@
    "conf": 100,
    "reason": "US military strikes on shipping lanes in a conflict context",
    "title": "US Attacks on Cuba Put Critical LNG Shipping Lanes in Spotlight"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Trump Administration Increasingly Invokes Shipping Security to Justify Cuba Strikes, but Where Was the Threat?"
   }
  ],
  "items": [
@@ -267,13 +272,21 @@
    "story": "houseboat-runway-boston",
    "title": "We're not in Marina anymore! A very nice houseboat (or actual house was knocked loose and ended up right next to a runway at Boston Logan.Airport during last night's storm. You definitely don't see this everyday. They need to wait to high tide to try and float i",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "environmental-pollution-report",
+   "title": "More Than 500 Birds Rescued as El Niño Stirs Up Oil From 1953 Shipwreck Off SF Coast",
+   "us": true
   }
  ],
  "morning_sent": false,
  "world_sent": [
   "kilauea-eruption",
   "arizona-f16-runway-collision",
-  "nigeria-xejet-crash"
+  "nigeria-xejet-crash",
+  "tucson-f16-collision"
  ],
  "yt_searches": 0
 }
