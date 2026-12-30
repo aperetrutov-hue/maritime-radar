@@ -1,5 +1,5 @@
 {
- "ai_calls": 249,
+ "ai_calls": 250,
  "alerts": [],
  "blocked": [
   {
@@ -486,6 +486,11 @@
    "conf": 90,
    "reason": "Oil market volatility linked to US-Israeli war on Iran.",
    "title": "Oil Prices Drop More Than 2% as US Inventories Increase"
+  },
+  {
+   "conf": 100,
+   "reason": "Military strikes on a sovereign nation",
+   "title": "US Strikes on Cuba prompt cruise ships to adjust Caribbean routes"
   }
  ],
  "items": [
@@ -2280,6 +2285,27 @@
    "story": "ferry-car-accident",
    "title": "Car slips off ferry into river while crossing; driver miraculously survives",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "coastal-storm-hampton-roads",
+   "title": "Winter storm continues to impact Northern California, roads closed",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "coast-guard-rescue-operation",
+   "title": "Woman rescued after 90 minutes in Bay water off Alameda",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "coast-guard-missing-person-search",
+   "title": "San Diego Coast Guard Search Ends, Passenger Still Missing",
+   "us": true
   }
  ],
  "learned": [
