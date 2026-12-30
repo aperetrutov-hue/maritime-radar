@@ -1,5 +1,5 @@
 {
- "ai_calls": 33,
+ "ai_calls": 34,
  "alerts": [],
  "blocked": [
   {
@@ -260,6 +260,13 @@
    "story": "sydney-harbour-salvage",
    "title": "Boat collision injures four on Sydney Harbour",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "houseboat-runway-boston",
+   "title": "We're not in Marina anymore! A very nice houseboat (or actual house was knocked loose and ended up right next to a runway at Boston Logan.Airport during last night's storm. You definitely don't see this everyday. They need to wait to high tide to try and float i",
+   "us": true
   }
  ],
  "morning_sent": false,
