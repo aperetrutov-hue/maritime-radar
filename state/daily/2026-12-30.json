@@ -1,5 +1,5 @@
 {
- "ai_calls": 126,
+ "ai_calls": 132,
  "alerts": [],
  "blocked": [
   {
@@ -146,6 +146,21 @@
    "conf": 95,
    "reason": "Projectile attack on a commercial vessel in a high-risk maritime security zone.",
    "title": "Vehicle Carrier Hit by Projectile in Gulf of Oman, Sparking Fire"
+  },
+  {
+   "conf": 100,
+   "reason": "Directly linked to ongoing military conflict in the Kursk region.",
+   "title": "Kursk reports 3 dead, 11 injured in separate Ukrainian attacks as civilian toll mounts"
+  },
+  {
+   "conf": 90,
+   "reason": "Attack on energy infrastructure linked to regional conflict.",
+   "title": "Tanker hit at Jazan Aramco refinery as Saudi authorities clear threat"
+  },
+  {
+   "conf": 90,
+   "reason": "Energy supply chain impacted by geopolitical conflict and sanctions.",
+   "title": "Russian gas flows to Europe via undersea pipeline stay at lowest since mid-1970s"
   }
  ],
  "items": [
@@ -1086,6 +1101,48 @@
    "story": "local-fire-accident",
    "title": "Massive tree damages home during winter break, student uninjured",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "croatian-ferry-collision-charges",
+   "title": "Indictment filed against first officer of catamaran over accident near Šolta",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "murray-river-boat-capsizing",
+   "title": "Jarman Impey death: Police examine boat for mechanical failure after tragic accident",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "murray-river-boat-capsizing",
+   "title": "Jarman Impey crash: Police probe mechanical failure after AFL star’s speedboat split in two on Murray River",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "murray-river-boat-capsizing",
+   "title": "Jarman Impey Tributes: AFL Mourns ‘One of Our Very Best’ as Police Examine Capsize",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "murray-river-boat-capsizing",
+   "title": "Jarman Impey Missing as Hawks Rally Around Family",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "seoul-ship-collision-spill",
+   "title": "South Korean coast guard books tanker’s third mate after collision and oil spill",
+   "us": false
   }
  ],
  "learned": [

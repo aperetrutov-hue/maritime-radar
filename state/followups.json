@@ -112,8 +112,8 @@
   "next": "Police maritime accident report",
   "next_date": "2027-01-15",
   "niche": "BOAT",
-  "one_line": "Hawthorn Hawks AFL star Jarman Impey died in a fatal boating accident on the Murray River.",
-  "topic": "AFL star Jarman Impey dies in boating accident",
+  "one_line": "AFL star Jarman Impey has died in a boating accident.",
+  "topic": "AFL star Jarman Impey boat death",
   "waves": [
    {
     "at": "2026-12-29T22:32:33+00:00",
@@ -516,14 +516,24 @@
  "air-france-miami-security-threat": {
   "added": "2026-12-30T09:17:31+00:00",
   "first": "2026-12-29T00:11:56+00:00",
-  "last_check": null,
+  "last_check": "2026-12-30T10:06:27+00:00",
   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPVkZfQ1ZBYnRMQThLSUR6S1FTbkZyUWstUHlmakU1d0xXNlR3dk9HLUIyM0VJNmJiMi12NFMtVXpMUU1kYTJmdTVwc2N4OW1KRHMwNy1oa0NwelBYMTJWQ29DeE5mSGVURm9LbHBNV1NSbHlxb0pUeTBPWDZFdHBwSzNqaERBbzNyaVZwUUxZSUQ3R1RrRDBaWjlkWDBhRUVjZGZTQ3pVak15OHRyUG9OMnpSN1lNR1Z3am5wR2RZUUlxcnpO0gHYAUFVX3lxTE1XMExsMFBzX3ZBUUI0djVwZlRKVUNlXzBPWjFkaFdzbHQ2bFlQR1E5Mm9Mam1xcmo0dkk5cmRkRndoQ2FISlJ1NlQtUEdya1g5cVQyVl84QUhsaEtnelJkQk90Um4zc2M2dmFtUi05NzRzVF9FTE05Nk9mZGtMTE8tdG9Tc3lqZXdXQ0lna1VkOFVRSXJ3V1lvS1B2R2FpeEFGTHZMS1VjTzJISDRRM3pMdFlucnlHUnVOVkVpM0RuWWhJNmRUUGlRVkNxd3luc1ROWFpRemZucA?oc=5",
-  "next": "Investigation update",
-  "next_date": "2027-01-02",
+  "next": "Official statement on the nature of the threat",
+  "next_date": "2026-12-31",
   "niche": "FLIGHT",
   "one_line": "An Air France flight prompted a security investigation and a temporary FAA ground stop at Miami International Airport following a potential threat.",
   "topic": "Air France Miami security threat ground stop",
-  "waves": []
+  "waves": [
+   {
+    "at": "2026-12-30T10:06:27+00:00",
+    "headline": "Air France flight sparks security scare in Miami. Why did FAA stop incoming flights?",
+    "kind": "other",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPVkZfQ1ZBYnRMQThLSUR6S1FTbkZyUWstUHlmakU1d0xXNlR3dk9HLUIyM0VJNmJiMi12NFMtVXpMUU1kYTJmdTVwc2N4OW1KRHMwNy1oa0NwelBYMTJWQ29DeE5mSGVURm9LbHBNV1NSbHlxb0pUeTBPWDZFdHBwSzNqaERBbzNyaVZwUUxZSUQ3R1RrRDBaWjlkWDBhRUVjZGZTQ3pVak15OHRyUG9OMnpSN1lNR1Z3am5wR2RZUUlxcnpO0gHYAUFVX3lxTE1XMExsMFBzX3ZBUUI0djVwZlRKVUNlXzBPWjFkaFdzbHQ2bFlQR1E5Mm9Mam1xcmo0dkk5cmRkRndoQ2FISlJ1NlQtUEdya1g5cVQyVl84QUhsaEtnelJkQk90Um4zc2M2dmFtUi05NzRzVF9FTE05Nk9mZGtMTE8tdG9Tc3lqZXdXQ0lna1VkOFVRSXJ3V1lvS1B2R2FpeEFGTHZMS1VjTzJISDRRM3pMdFlucnlHUnVOVkVpM0RuWWhJNmRUUGlRVkNxd3luc1ROWFpRemZucA?oc=5",
+    "outlets": 8,
+    "size": 4,
+    "what": "Authorities completed a security sweep of the Air France aircraft in Miami and lifted the temporary FAA ground stop."
+   }
+  ]
  },
  "air-france-miami-threat": {
   "added": "2026-12-29T05:38:01+00:00",
@@ -533,8 +543,8 @@
   "next": "FAA investigation report",
   "next_date": "2027-01-29",
   "niche": "FLIGHT",
-  "one_line": "An Air France flight was subjected to a security sweep and FAA ground stop at Miami International Airport due to a potential threat.",
-  "topic": "Air France Miami security threat",
+  "one_line": "A potential security threat on an Air France flight prompted a security sweep and a temporary ground stop at Miami International Airport.",
+  "topic": "Air France Miami threat",
   "waves": []
  },
  "air-traffic-controllers-fired-crash": {
@@ -4025,11 +4035,11 @@
   ],
   "first": "2026-12-29T12:00:00+00:00",
   "last_check": "2026-12-29T12:16:22+00:00",
-  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZktfS0FUbUtRSl9RaFU4THRMdE8tcWJTeFhhRl9hZWtvUVYycFlKLXpCd2JmcGc2aWxhWms3NGR6NnNzV2FZUy0wS0YwX1NKS0JadmRNMVAweE9LekxPODRuSnkxUmhWSXVGWUtNZ1cwTHFpSnRaVzhKMDNZNWZSd3FhWXR1WlJhLWlZSVgyT1E4alY4RkJRLWRDbXJfUWVmWUp5YmNPcVdhRFo50gGyAUFVX3lxTE5BaHQyb2tGMDVKSkFwYWgyVmFUS3ZTbmk0ZjFkOTBYNjg3dC13dlE5ek5nb0swTFRja2NEMFZoUm84SHJGcUlxdkwtcnRFUENvQ19ielJpUEtPdEJ3NWg3bE1kTnlSVTB6Qk1UWWxZZlZ0cV80aUlJUXVzV3RsRnA5bVc2bDh6MzRIT0lEb05zUzhXdlJmMWNuMWVSRXluRnZuYkdWSXh2WjF5eHp2bmhWRWc?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQU3hrUHZUWHdBZ0pVZkVIc0dDcHdwRHpOYmdJNU5GS1JERkpPVmMyRkxVbk9rUVhqR0R3T3FGLW44bEZRX2RIOXZVMWtVV1ZXbFotSEhoS2Q1b2pvQ3p5LTRETVNqbzlpVU16Vy04UWdZaFM4SjMybEpibmJhQ29HR2Z1cEg5S1QzOTlyUEVhbnM?oc=5",
   "next": "Power restoration updates",
   "next_date": "2026-12-31",
   "niche": "WEATHER",
-  "one_line": "A powerful bomb cyclone has left at least 6 people dead and over 570,000 without power in the Northeast while California faces flooding and heavy snow.",
+  "one_line": "A powerful bomb cyclone has left four people dead and thousands without power across the East Coast.",
   "topic": "Christmas 2026 bomb cyclone",
   "waves": []
  },
@@ -4547,7 +4557,7 @@
  "christmas-week-winter-storm": {
   "added": "2026-12-22T08:15:04+00:00",
   "first": "2026-12-21T13:06:00+00:00",
-  "last_check": "2026-12-27T09:49:34+00:00",
+  "last_check": "2026-12-30T10:06:27+00:00",
   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNc0pXV3RnOXBWRHlZMHcwNlY0VEdQSmJjUy1MaTZhdjNQd19MOTBFNTd1eWgwMWJabUNXMngwdTdZLWZkSklYTmdibllCdHQxTlpxTngxb213emgzMnNjcm9sYzgyeEw4UkpmTnlRbG92TDJpX0R0OFI5MnV6Ny1HMXZOLWRHanNRcmJza3pzV2EzWE1YZ3c?oc=5",
   "niche": "WEATHER",
   "one_line": "A massive winter storm has left hundreds of thousands without power and disrupted holiday travel across the US.",
@@ -5230,7 +5240,7 @@
   "last_check": "2026-12-30T02:26:55+00:00",
   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQVVkzbFdIeEZBUVFicXRtTEJhZkpJRG4wNjJzM1d6clB0N2tjS243el84dXktNHM0Mk1yM1d1V3EwQXgxZzlJUWJqUkZKS1RnSTBOZkNQMFZTZUUyMlZaRnBqN1RaRjZ4NkRudTlzTDNHcFZEMnpwRE44MklIR1ZmRjR3cWFEWlIxY3d2VjhkYkw1RFZBVFhzX2xyN25Cc01RX200dEFEc0VRQ3hHdTlkQmttVXlLMkt3akJrZ3cxSXpZcjRHemp5bXNxUQ?oc=5",
   "niche": "BOAT",
-  "one_line": "Viral video shows a woman jumping off a cruise pier in Cozumel to retrieve her hat.",
+  "one_line": "Video shows a woman jumping off a cruise pier in Cozumel to retrieve her hat.",
   "topic": "Cozumel cruise pier jump",
   "waves": []
  },
@@ -7995,8 +8005,8 @@
   "next": "Arraignment of suspects",
   "next_date": "2026-12-31",
   "niche": "FLIGHT",
-  "one_line": "Frontier Airlines pilots made an emergency landing at LaGuardia after reports of bombs on board, leading to three arrests.",
-  "topic": "Frontier Airlines emergency landing",
+  "one_line": "Three passengers were arrested after a Frontier Airlines flight made an emergency landing at LaGuardia due to a reported bomb threat.",
+  "topic": "Frontier Airlines bomb threat",
   "waves": [
    {
     "at": "2026-12-30T00:29:34+00:00",
@@ -8654,7 +8664,7 @@
    "japan-hokkaido-megaquake-advisory"
   ],
   "first": "2026-12-18T01:00:00+00:00",
-  "last_check": "2026-12-27T09:49:34+00:00",
+  "last_check": "2026-12-30T10:06:27+00:00",
   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNl9feGh3ZUN6cHFTV1JNTVdNY3ZvdVU2X18wc1BBUFFUX0xEblByZTh5eGluQXpzUS10RTFrZ1phbjZiVnE4c1FkZlBhSEpFM3l1a19DS3lPbEdtbkRadnFXYlp3RDRUYTJ4bEFWS2lMT21zQVZtaG9WcEVJbG1YeElGOXZBam4zbHVwOTJJNXZwVlVSRTgwSXJfNldaVXpaYWJSUnRzdVlBc0VubGxOYWJtV3NBeFpyZW9fZA?oc=5",
   "next": "Updates on seismic activity or lifting of the advisory",
   "next_date": "2026-12-25",
@@ -11925,11 +11935,11 @@
   ],
   "first": "2026-12-28T05:13:33+00:00",
   "last_check": "2026-12-28T08:47:07+00:00",
-  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbHU3dTZha3FQYUpORzdLT0dCbkZTaVFCblI1b2FKNWVGX09SSHo1eExwR1VmcDZlSUFXMTlwcVl5eGM2cFNKSWhHZWlWcU9nVFFNTnYtX3R4YVYwUktMSFk1NXpQZ2YtQWg1MUtCU1FDVjNKbXNLVGVYRUdydzBoamI1Y0hpVnFjZGtyTXFnejd0T3ZaS29wV09QMDlQRXly?oc=5",
-  "next": "Police investigation findings",
-  "next_date": "2027-01-30",
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNem9VQ2FXX29WMG9hX3JfallOOW9EeFduQ3diYV9wUnFZMmpGeFIwUWdyaWF6VmIwREtqSXlYTk04OGdIZk56UHZSMTI0a0ZWR1BzVnlmdExpYl9kTFJTU19jTGxJVUR6WTZvVXItZGt0QXdiWkxiWkRBMUdEWFVlRXdRSU1VSWUya1gzdndHMzNuRWRpNUp4aTZUSFdRWVM2OWRVYjBnWDA?oc=5",
+  "next": "Official investigation report",
+  "next_date": "2027-06-30",
   "niche": "ENG",
-  "one_line": "Eight people were confirmed dead following the collapse of an apartment building in Leverkusen, Germany, with police investigating a possible deliberate explosion.",
+  "one_line": "At least 8 people have been confirmed dead following the collapse of an apartment building in Leverkusen, Germany.",
   "topic": "Leverkusen building collapse",
   "waves": [
    {
@@ -13850,7 +13860,7 @@
   "next": "power restoration updates",
   "next_date": "2026-12-31",
   "niche": "WEATHER",
-  "one_line": "A powerful nor'easter brought down trees and utility poles, leaving thousands without power across Massachusetts and Maine.",
+  "one_line": "A powerful nor'easter has left thousands without power across Massachusetts and Maine due to downed trees and utility lines.",
   "topic": "New England nor'easter outages",
   "waves": []
  },
@@ -13892,7 +13902,7 @@
  "new-orleans-plane-steep-spiral-crash": {
   "added": "2026-12-19T11:26:09+00:00",
   "first": "2026-12-18T18:40:06+00:00",
-  "last_check": "2026-12-27T09:20:23+00:00",
+  "last_check": "2026-12-30T10:06:27+00:00",
   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOc2cwQlZYSGRpR1g1NzlRd2lESHdOeXA1dXk3Zkd5TTYtMFhvUm9FX2R4THVrVGRzUk9Bc25iLWRxc1JmYW1VUGxpQ0RveHhTWXM1clpLZGFIalJPLXRWbXhHS241UGZ3cHNWbVNxTlNBOGtPbGF2b3ZOc2djU3EyRDhJdGRRQmVuRV9qR052TW5vTTN3OFpCQlVzT1RteVhVbFNzbDNvS1ROblI3aXlMNWppYU9FYlpWX2puVWVnTXM2ZjNDOVFMSUp0U3oyLWN0MzJEX28xSVE0WDdrbzlLNGZnQnhjNE1wY1Jzc1kwWnFERXA0R2gtMllDNGJ2ajlXUG12ZEc0dVZWUQ?oc=5",
   "next": "NTSB final report",
   "next_date": "2027-12-19",
@@ -14440,12 +14450,24 @@
  "northeast-noreaster-power-outages": {
   "added": "2026-12-30T09:17:31+00:00",
   "first": "2026-12-29T10:11:52+00:00",
-  "last_check": null,
+  "last_check": "2026-12-30T10:06:27+00:00",
   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNZEU5NmNYWjhIdXZHT3JxX3ZEbDFhUnE5WjdWUEh0cGhyVXZPX01tM1NUTWhCQ3V5aGdqcVRncUY0RFpCNXN4bktRcWlEM2ItSGRRWm43OXNDbGRJYzQtd1pHc081VG9sQ1QwVkp3NDk2Qm9hQkhVUWV4Nm9rMlFQQXFuX09RUnpxQUl5WHhqeGUwQ0Fob3hMR3AyU3BlZ0dYdFpBSEVjTWVLRlcwdkpTcXE3Z3ljclcxM1l0c0ZSblJweGFHWjFYSGNZanVxTmszVUtfeWFOQmpOV0RpOFc1anNkQVFoQzIwa0l1enpxTdIBgwJBVV95cUxPWVBNbHFydkYyaHUwbTlrWDVSX0lwWUlxSWs2aGtKT1FXWVl1SzB6MW1STlVNVkppVlQ4QVZadnN6VnJFVHd2WFFoVGxjQm5MWE5wZmhpR2ZEQW5FRGRiLXU4YjAwbjFHcHh2Uk5YTEhnWW5SdkhFdURZVHkwX08zUFFybHY3eUVHZDB2cHd1ZnFKWWxNejhNc1FUQ0xyOEhib0ZnaWJpbkliTlZubXluNjhCbFMyX1FvQUNQZllqZER2SWl4RVYyTTJwQ1hVcG96b3N3ejRlUGlPNi1tUTJsUmxVb05oQmZZV1RJOUNubG9kWUV6bGdmQ29NMVB6cERTem1n?oc=5",
+  "next": "Updated restoration timeline from utility companies",
+  "next_date": "2026-12-31",
   "niche": "ENG",
   "one_line": "National Grid warns Merrimack Valley residents they could be without power for days following a severe nor'easter.",
   "topic": "Merrimack Valley storm power outages",
-  "waves": []
+  "waves": [
+   {
+    "at": "2026-12-30T10:06:27+00:00",
+    "headline": "National Grid warns some Merrimack Valley customers, \"You're going to be last\" to get power",
+    "kind": "report",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQb3Z3dkIxby1sTjY5alE0NE5PT3JUVkNDTUR5bEg0dHJqMm05OEVLT3k4NWh6TXU5WUlfN0JzOXlkRjduaVVKenh6VmhQdUVXM3NFN3RsT0o0OXFnekF2Q1NWZU1mb1lpdG5iRHVyQTlIQ1dGOWJYOGQyemxORFY2dmx2SDJRSWRQVDc5ZzQ3c2otU2R3bmNMZA?oc=5",
+    "outlets": 8,
+    "size": 6,
+    "what": "National Grid has issued a formal warning that some customers in the Merrimack Valley will be among the last to have their power restored."
+   }
+  ]
  },
  "northern-china-chemical-plant-explosion": {
   "added": "2026-12-23T23:20:48+00:00",
@@ -14599,7 +14621,7 @@
  "ntsb-report-helicopter-crash-mcminnville-horn-island": {
   "added": "2026-12-19T11:26:09+00:00",
   "first": "2026-12-18T20:11:27+00:00",
-  "last_check": "2026-12-27T09:20:23+00:00",
+  "last_check": "2026-12-30T10:06:27+00:00",
   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPTFpNTzE3dW0yb1NMMjB4NS1aS0RVb2c0czhFczRlZ1A2VlBfSHdQbE1lYmVBSk9YUXBWUHljQkZjOEwxV0ctZE1xWUxpSUZjcTExdU5feVdXOUpsdlpvU1h2OExlczd1Rk52d3NuRzVLaEJjUWkxdmI0dzllcXB3SVpnd0dMd04yWEtnakVzdTlubnhQdGZUUUVqdVpjVWRKTGw1WXM5YXdzUmw3aHFXUHJMUXY4dGUyaS16OGszRlR2TjRqbnI0dVdjX1VBOXcxeXdwNUFKc0ZLMFM3VjRLNnZ4c0p0dDQ?oc=5",
   "next": "NTSB final report",
   "next_date": "2027-12-19",
@@ -16897,7 +16919,7 @@
  "pilot-tried-maneuver-rain-mississippi-crash": {
   "added": "2026-12-19T11:26:09+00:00",
   "first": "2026-12-18T20:40:12+00:00",
-  "last_check": "2026-12-27T09:20:23+00:00",
+  "last_check": "2026-12-30T10:06:27+00:00",
   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQMzRHVG5kWjR1S2EtWXJ4cktnNHBRZ3p4YlJaQmREa3dPTjRXclR2Tk9fRGRPcDUxTUhPWXNpVW1yclR6MVhhWklCdDMtSGVzMzIyV05FLVdIeVNobjlaWW45dC1WOXRHRzFnVWRrbXdQa3lQbGlJeVlkbkg1ZjN2WnljZ0N6T2tBSFRKUDNjaXN1MG9KRVdwU0VxaWN5R01JOXlmWjVfX0JDRmZyLXR4WDhJRzZMX0hrc2YzSkVmUDhOTWdHeHZTVFUwQzFwV1lGdGlaUWdhblZ0RUtHQzVoSE9R?oc=5",
   "next": "NTSB final report",
   "next_date": "2027-12-19",
@@ -17008,7 +17030,7 @@
  "postal-worker-returns-viral-video": {
   "added": "2026-12-16T10:55:26+00:00",
   "first": "2026-12-16T00:14:55+00:00",
-  "last_check": "2026-12-27T09:20:23+00:00",
+  "last_check": "2026-12-30T10:06:27+00:00",
   "link": "https://youtu.be/4L2JdUDXh-4",
   "next": "Updates on his ongoing dispute or advocacy",
   "next_date": "",
@@ -17101,7 +17123,7 @@
  "pregnant-woman-rescued-brooklyn-collapse-meets-rescuers": {
   "added": "2026-12-19T11:26:09+00:00",
   "first": "2026-12-18T13:55:40+00:00",
-  "last_check": "2026-12-27T09:20:23+00:00",
+  "last_check": "2026-12-30T10:06:27+00:00",
   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZXlMN3pnM2o3VmwtaHRNTmhPQnhKQVpxZnI4czhTYjlMTzJnRXdteHRoaTdDVWJ6V3lmZU93dkpLRHVOckRLd0RLc3dvM3hsTVBqeXVoeTltSy1pelVULUxTdkpuelp2WXZHUDlKT0tZdHBxT09qTklybXcxVWxnLUNQWWdTYXpsV0l4bmVsRFd6WEVxRFZPSzhPMW0?oc=5",
   "niche": "ENG",
   "one_line": "A pregnant woman rescued from the deadly Brooklyn building collapse broke down in tears during an emotional reunion with her rescuers.",
@@ -17383,7 +17405,7 @@
  "rockland-schooner-grounding-rescue": {
   "added": "2026-12-30T09:17:31+00:00",
   "first": "2026-12-29T11:24:00+00:00",
-  "last_check": null,
+  "last_check": "2026-12-30T10:06:27+00:00",
   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdXRhVThCUm9POTRLVlN0dV9wZFlxcktPeWI4YXBqNHZwMnE5TGpkMUNZakdRb0MzSFprdHZDTEdBRU45MEFhM0FqVTNEZmRXV3g0ZnBzcW5ZNEVLdi1DSUxsZGlsRW9jY05MLUVkQ0cwYVpaZTRoNFY1VEhGMTNqVXpyZUw3eC15emJTelNPcw?oc=5",
   "next": "Salvage and wreck removal report",
   "next_date": "2027-01-10",
