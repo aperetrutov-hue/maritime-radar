@@ -521,7 +521,7 @@
   "next": "FAA investigation report",
   "next_date": "2027-01-30",
   "niche": "FLIGHT",
-  "one_line": "A potential security threat on an inbound Air France flight triggered a temporary FAA ground stop at Miami International Airport.",
+  "one_line": "A potential threat on an inbound Air France flight triggered a security sweep and a temporary FAA ground stop at Miami International Airport.",
   "topic": "Air France Miami security threat",
   "waves": [
    {
@@ -2540,6 +2540,28 @@
    }
   ]
  },
+ "bomb-cyclone-impact": {
+  "added": "2026-12-30T11:34:33+00:00",
+  "first": "2026-12-29T16:28:00+00:00",
+  "last_check": "2026-12-30T11:34:33+00:00",
+  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQU3hrUHZUWHdBZ0pVZkVIc0dDcHdwRHpOYmdJNU5GS1JERkpPVmMyRkxVbk9rUVhqR0R3T3FGLW44bEZRX2RIOXZVMWtVV1ZXbFotSEhoS2Q1b2pvQ3p5LTRETVNqbzlpVU16Vy04UWdZaFM4SjMybEpibmJhQ29HR2Z1cEg5S1QzOTlyUEVhbnM?oc=5",
+  "next": "Updated casualty figures and power restoration timelines",
+  "next_date": "2026-12-31",
+  "niche": "WEATHER",
+  "one_line": "A bomb cyclone has caused four deaths and widespread power outages across the United States.",
+  "topic": "Bomb cyclone impact",
+  "waves": [
+   {
+    "at": "2026-12-30T11:34:33+00:00",
+    "headline": "California Bomb Cyclone: Full List of Warnings as El Niño-Fueled Storm Hits",
+    "kind": "toll",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONGRuT2QwczBvQTFvS21QLTVkRWxtNmowWW1acl9oM1lHRFNZd2ZheG5tSC15QlB1Rl9HM2kxMHZkVS1lQnhIWHotRGRSV0hQckZTUS1BQzhENEhYODBsdm9nRXBacF9OQnJYcUhMbWVHWjdRVjRhVEdYRy1ucUJYRVZ5TFp1YVhyM2tRVVJNR09kYWs5dWZpOUxpN18zYmZfRDVFMThSN0dtVmZX?oc=5",
+    "outlets": 2,
+    "size": 7,
+    "what": "The death toll from the bomb cyclone has increased as multiple eastern states report new fatalities."
+   }
+  ]
+ },
  "bomb-cyclone-nor-easter": {
   "added": "2026-12-27T01:51:23+00:00",
   "first": "2026-12-26T16:15:23+00:00",
@@ -3401,7 +3423,7 @@
  "california-train-derailment-wind": {
   "added": "2026-12-30T10:35:58+00:00",
   "first": "2026-12-29T11:34:15+00:00",
-  "last_check": null,
+  "last_check": "2026-12-30T11:34:33+00:00",
   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZlZLc0VwR1BWOW5QODJ6OVBxZVFwNVpVTWNLM3J2eUdoN0hVNVMxbXQzbHVZQWdIaFVCRFh6d01RM3pXYXVaTUNxYzlzVVc0NGVQcjJHQUN4SlZReE9iakIwbjBRb1lmNDYtUlc4b1BDQ3VmME9zalNGUkY3dy04UW94bEU5WTY2cHdGYUJiME0wNmVIak1weTBxWGzSAaIBQVVfeXFMT3FUV2RwTHhzOWhvQnVvU1U4SVRXUEF3U0UzSTJacEpIZnE2a1BBQjE1OUxXMWdTTVVtZHNJZHVoMnFzeXl4bEhxYlBrOE1NN3ZzMXB1TGEzR3BkTHdoVmhXT1Y4d0lsUTBNYXdhZ3BTX3BsU3Vpcm1tSmdHQ1pwRkE5N2FTb09DTnRpNWRkUFN0SkZ0MzNHY1RpV0k1d0JSVXV3?oc=5",
   "next": "NTSB preliminary report",
   "next_date": "2027-01-30",
@@ -4120,7 +4142,7 @@
   "last_check": "2026-12-29T14:14:24+00:00",
   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOdW9tSVRkNVhEM2NLeWNkbDNOc0tjV2lZUy0wNDRUbHZ2bEt0SUJFdnprT3JzT3lHN2trdW9GamRrLXp6a2ZZYnRvSWhUVlVqQWhYUUtaUlk0NnROQjRLb01OckRjYmtkOTBIZWRCNkgzV2NDbTZmZWR1Z0ZJcnZNTnc2SQ?oc=5",
   "niche": "WEATHER",
-  "one_line": "A bomb cyclone nor'easter has left at least 4 people dead across the US East Coast.",
+  "one_line": "A bomb cyclone nor'easter has caused multiple deaths and widespread power outages across the US East Coast.",
   "topic": "Christmas bomb cyclone",
   "waves": []
  },
@@ -5252,7 +5274,7 @@
   "last_check": "2026-12-30T02:26:55+00:00",
   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQVVkzbFdIeEZBUVFicXRtTEJhZkpJRG4wNjJzM1d6clB0N2tjS243el84dXktNHM0Mk1yM1d1V3EwQXgxZzlJUWJqUkZKS1RnSTBOZkNQMFZTZUUyMlZaRnBqN1RaRjZ4NkRudTlzTDNHcFZEMnpwRE44MklIR1ZmRjR3cWFEWlIxY3d2VjhkYkw1RFZBVFhzX2xyN25Cc01RX200dEFEc0VRQ3hHdTlkQmttVXlLMkt3akJrZ3cxSXpZcjRHemp5bXNxUQ?oc=5",
   "niche": "BOAT",
-  "one_line": "Video shows a woman jumping off a cruise pier in Cozumel to retrieve her hat.",
+  "one_line": "A viral video shows a woman jumping off a cruise pier in Cozumel to retrieve her hat.",
   "topic": "Cozumel cruise pier jump",
   "waves": []
  },
@@ -8013,11 +8035,11 @@
   ],
   "first": "2026-12-29T22:10:18+00:00",
   "last_check": "2026-12-30T00:29:34+00:00",
-  "link": "https://www.thegatewaypundit.com/2026/12/developing-frontier-airlines-pilots-contact-dispatch-about-five/",
+  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWFlJZ05LZ0JaUUl3bm11SmR1NEU1OWVsemtSOGsxbzI2WVBBcU1wMkVKc1ZBLUh3UkhQSFo0V3Mxay0zb0kxQkY0UDdnakg2c2ZFLVBlV1pnSFc5LXFZcEpqU3A2bUVWYzhvNUgtRWJtT2UtNklwSVJKek10S1JUUWRGcUFNNzVKcjh2VUFpTV9GNnJSYlE?oc=5",
   "next": "Arraignment of suspects",
   "next_date": "2026-12-31",
   "niche": "FLIGHT",
-  "one_line": "Frontier Airlines flight makes emergency landing after reports of bombs on board; three passengers arrested.",
+  "one_line": "A Frontier Airlines flight was evacuated at LaGuardia Airport following a bomb threat that was later deemed non-credible.",
   "topic": "Frontier Airlines bomb threat",
   "waves": [
    {
@@ -8269,9 +8291,9 @@
   "last_check": "2026-12-28T22:56:45+00:00",
   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbzNKWlVrSEpqZkFxcTB5QTdpR0hGX2Q3OUMtLTJISmF2dk42VU1NRjhuaVhkT2FDbEkzMWYtNC1hdVZSTWktekp6NWlpY0VDN1c5a1pFdlNWeTRpZjkybkhnZTNPVFlFQlZ4bm9fZ0JLcEdSUDlabkhsS0YyaTFHVjV5TGtFYTMwY05ZTm1vUlJvZG9uV0FGRUhjbW9URm0tZU83VThIZ3h3MmRFWVQ4QjlNSWk?oc=5",
   "next": "investigation report",
-  "next_date": "2027-01-30",
+  "next_date": "2027-01-15",
   "niche": "ENG",
-  "one_line": "The death toll from a building collapse in Germany has risen to eight, with police suspecting a deliberate explosion.",
+  "one_line": "German police suspect a deliberate explosion caused a building collapse that killed eight people.",
   "topic": "Germany building collapse",
   "waves": [
    {
@@ -9639,7 +9661,7 @@
  "iss-spacewalk-repairs": {
   "added": "2026-12-30T11:05:09+00:00",
   "first": "2026-12-29T11:40:51+00:00",
-  "last_check": null,
+  "last_check": "2026-12-30T11:34:33+00:00",
   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSjF1Sm5BVGJMcGR4cHZjYlh0S3ZPaVFVZmtnN2RjTldXOHkwR0FyODZlVEVNX3dTMHFtRjVQQ3pXazBzS3l0S0VsX0U1a29qTENib2xDWnRZc2lXWUZDOVBTUFhZbnVUVEVlRkk0TGdHUGcwM2RheG1tMWhGejFQbXRLQ0x3NVFGd19aZ044RDRVbEVGWFl3Yg?oc=5",
   "niche": "SPACE",
   "one_line": "Astronauts complete a third emergency spacewalk to repair the International Space Station's cooling system.",
@@ -10247,11 +10269,11 @@
   "added": "2026-12-14T10:29:55+00:00",
   "first": "2026-12-14T05:53:55+00:00",
   "last_check": "2026-12-29T01:51:51+00:00",
-  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSXZ5VEVkWlBwUkxON0ZzeFlHNUxpUTdLZFRwV3RxcWpxNjFLTExBU3FpZURMOWtEWWV0YlJDODdnLXk4UVpUVzZkNVNSdm1mYkxPQUpDVkhrdlpFekZWUk04STNlMnBYT2REUXFPN1lORElLc0JTSXRtUTVDQzM4LU5DSjdHNlFxNklBLVY2NnE2YzhXWk0welhOU2pBNWIzR2w0OGU5bEhLU2RCZ1gzUDZJck0?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBLMEE0RDZBMkJUMUtzZE9BQUg2bEp4MjRhVzNDYWxzbWJLQUFtQmJjZWRFbVJMWFR0aUNBckNQakFHYVhsRjl2SW5YNzlfOXNEYmQwd29IblE?oc=5",
   "next": "USGS volcanic activity update",
   "next_date": "2026-12-31",
   "niche": "DISASTER",
-  "one_line": "Hawaii's Kilauea volcano erupts with record-breaking 650-foot lava fountains.",
+  "one_line": "Hawaii's Kilauea volcano has erupted with record-breaking 650-foot lava fountains.",
   "topic": "Kilauea volcano eruption",
   "waves": [
    {
@@ -11957,11 +11979,11 @@
   ],
   "first": "2026-12-28T05:13:33+00:00",
   "last_check": "2026-12-28T08:47:07+00:00",
-  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbHU3dTZha3FQYUpORzdLT0dCbkZTaVFCblI1b2FKNWVGX09SSHo1eExwR1VmcDZlSUFXMTlwcVl5eGM2cFNKSWhHZWlWcU9nVFFNTnYtX3R4YVYwUktMSFk1NXpQZ2YtQWg1MUtCU1FDVjNKbXNLVGVYRUdydzBoamI1Y0hpVnFjZGtyTXFnejd0T3ZaS29wV09QMDlQRXly?oc=5",
-  "next": "Official investigation report",
-  "next_date": "2027-06-30",
+  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPek9lY3R3TzREMk1wcE9sdWNfNk5La3AyVHpvXzhiYm1MX3VmS0dFT3J0Tnh2bkE2aVBsX0pDZlV0elpBazg0N1B0N0NUX1VrRVBDejBSaUV4X2JnMlB0Rk5ZX1VmQmVRcW1TSUM5LXE1eXZ4Vi1NQzVEV2QzOUJBZHVpbmoyclFmR0R5Y2IyMmxFZU9OajdVRkRDRTBVYnda?oc=5",
+  "next": "official investigation report",
+  "next_date": "2027-02-01",
   "niche": "ENG",
-  "one_line": "Eight people were confirmed dead following the partial collapse of an apartment building in Leverkusen, Germany.",
+  "one_line": "Eight people were killed in a German apartment building collapse suspected to be caused by an intentional explosion.",
   "topic": "Leverkusen building collapse",
   "waves": [
    {
@@ -15335,7 +15357,7 @@
  "our-bayesian": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2024-08-19T00:00:00+00:00",
-  "last_check": "2026-12-30T05:22:43+00:00",
+  "last_check": "2026-12-30T11:34:33+00:00",
   "niche": "BOAT",
   "one_line": "superyacht Bayesian sank off Porticello Sicily, 7 dead, MAIB and Italian probe",
   "ours": true,
@@ -15355,7 +15377,7 @@
  "our-carlin-tunnel": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-12-10T00:00:00+00:00",
-  "last_check": "2026-12-30T05:22:43+00:00",
+  "last_check": "2026-12-30T11:34:33+00:00",
   "next": "Official cause determination and final investigation report",
   "next_date": "2027-01-15",
   "niche": "ENG",
@@ -15416,7 +15438,7 @@
  "our-flatbush-collapse": {
   "added": "2026-12-22T14:37:41+00:00",
   "first": "2026-11-11T00:00:00+00:00",
-  "last_check": "2026-12-30T05:22:43+00:00",
+  "last_check": "2026-12-30T11:34:33+00:00",
   "next": "Response from the defendants or updates from the Department of Buildings investigation",
   "next_date": "2027-01-15",
   "niche": "ENG",
@@ -15439,7 +15461,7 @@
  "our-hudson-helicopter": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2025-04-10T00:00:00+00:00",
-  "last_check": "2026-12-30T05:22:43+00:00",
+  "last_check": "2026-12-30T11:34:33+00:00",
   "next": "Final safety recommendations for tour operators",
   "next_date": "2027-02-01",
   "niche": "FLIGHT",
@@ -15471,7 +15493,7 @@
  "our-i64-afton-rockslide": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-12-15T00:00:00+00:00",
-  "last_check": "2026-12-30T05:22:43+00:00",
+  "last_check": "2026-12-30T11:34:33+00:00",
   "next": "Full reopening of I-64",
   "next_date": "2027-01-15",
   "niche": "ENG",
@@ -16024,7 +16046,7 @@
  "our-titan-sub": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2023-06-18T00:00:00+00:00",
-  "last_check": "2026-12-30T04:53:23+00:00",
+  "last_check": "2026-12-30T11:34:33+00:00",
   "niche": "BOAT",
   "one_line": "OceanGate Titan submersible implosion, Coast Guard final report",
   "ours": true,
@@ -16037,7 +16059,7 @@
    "1880-lake-superior-shipwreck-found-intact"
   ],
   "first": "2026-12-16T00:00:00+00:00",
-  "last_check": "2026-12-30T04:53:23+00:00",
+  "last_check": "2026-12-30T11:34:33+00:00",
   "next": "Release of underwater survey footage by the GLSHS",
   "next_date": "2027-01-15",
   "niche": "BOAT",
@@ -19381,7 +19403,7 @@
   "last_check": "2026-12-28T23:54:54+00:00",
   "link": "https://youtu.be/coGd8Jt7wY8",
   "niche": "ROAD",
-  "one_line": "A massive multicar pileup occurred on Washington's Snoqualmie Pass during severe winter weather.",
+  "one_line": "A multicar pileup was caught on dashcam during a winter storm on Washington's Snoqualmie Pass.",
   "topic": "Snoqualmie Pass pileup",
   "waves": []
  },
@@ -20663,10 +20685,10 @@
   "first": "2026-12-29T10:01:06+00:00",
   "last_check": "2026-12-29T23:01:46+00:00",
   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9OSll2RUpJN2tYd3RtMkk5ZHhaMWgxV21pSW5NRnN6Q0syOHBONXR5eUpfaGVtaFp0NUVvbGM1dGRIc0J3ZFlDRjV6VnZkSWJBeUlFdWx3WnpfYVdpNkxTblZ4VVd2TmhNb0pwZEdVNWgxenE2cmxOa2VTMWlkUQ?oc=5",
-  "next": "NHTSA final ruling",
+  "next": "NHTSA final report",
   "next_date": "2027-06-30",
   "niche": "TECH",
-  "one_line": "NHTSA has expanded its investigation into potentially unsafe door handles to 3.7 million Tesla vehicles.",
+  "one_line": "US regulators have expanded an investigation into Tesla door handles to cover 3.7 million vehicles.",
   "topic": "Tesla door handle investigation",
   "waves": [
    {
@@ -22486,7 +22508,7 @@
   "next": "Power restoration update",
   "next_date": "2026-12-30",
   "niche": "WEATHER",
-  "one_line": "A severe winter storm in Virginia left 211,000 without power and trapped drivers on I-77 and I-81.",
+  "one_line": "A severe winter storm in Virginia dropped 16 inches of snow, leaving 211,000 without power and trapping drivers on I-77.",
   "topic": "Virginia winter storm",
   "waves": []
  },
