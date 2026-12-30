@@ -1,5 +1,5 @@
 {
- "ai_calls": 56,
+ "ai_calls": 57,
  "alerts": [],
  "blocked": [
   {
@@ -449,6 +449,27 @@
    "story": "croatian-ferry-collision-charges",
    "title": "Croatian Fast Ferry's First Mate Faces Charges After Deadly Collision",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "georgia-flooding-douglas",
+   "title": "Satilla River at Atkinson expected to reach major flood stage Tuesday",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "highway-accident",
+   "title": "Flooding overwhelms Massachusetts bridge's culvert, leaving truck halfway over the edge",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "none",
+   "title": "Driver brings hawk stuck in truck grille to Oklahoma wildlife hospital, then helps free it",
+   "us": true
   }
  ],
  "morning_sent": false,
