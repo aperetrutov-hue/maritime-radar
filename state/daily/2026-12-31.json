@@ -1,11 +1,31 @@
 {
- "ai_calls": 5,
+ "ai_calls": 10,
  "alerts": [],
  "blocked": [
   {
    "conf": 100,
    "reason": "US military strikes on Cuba",
    "title": "MSC Cruises cancels Jamaica port stop following U.S. strikes on Cuba"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Ukrainian drone attack kills 18 in Russia's border Kursk region, governor says"
+  },
+  {
+   "conf": 70,
+   "reason": "Sabotage is a common concern in current geopolitical conflicts involving naval assets.",
+   "title": "Sabotage fears after flooding threatens delays to HMS Glasgow"
+  },
+  {
+   "conf": 100,
+   "reason": "Direct military strikes in an ongoing armed conflict.",
+   "title": "Russia, Ukraine exchange deadly strikes hours before New Year truce"
+  },
+  {
+   "conf": 80,
+   "reason": "Military procurement for active duty naval/air assets.",
+   "title": "Bell Boeing secures $18M Navy delivery order for V-22 Osprey fleet readiness"
   }
  ],
  "items": [
@@ -119,6 +139,41 @@
    "score": 5,
    "story": "none",
    "title": "Prancer (1989) Cast Then vs Now 2026 😱🎄 37 Years Later! #Prancer #ThenVsNow #ChristmasMovies #80sNostalgia #CaughtOnCamera",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "murray-river-boat-capsizing",
+   "title": "Police exploring mechanical failure as possible cause of Jarman Impey’s fatal boat accident",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "murray-river-boat-capsizing",
+   "title": "Jarman Impey loved a ‘thrill’, friend reveals after tragic passing",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "murray-river-boat-capsizing",
+   "title": "Tributes continue for Jarman Impey as police investigate potential mechanical fault in boat",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "murray-river-boat-capsizing",
+   "title": "Former Hawthorn defender Jarman Impey dies in boating accident",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "murray-river-boat-capsizing",
+   "title": "Beloved pro athlete dies at 31 after boating accident",
    "us": true
   }
  ],
