@@ -1,5 +1,5 @@
 {
- "ai_calls": 106,
+ "ai_calls": 111,
  "alerts": [],
  "blocked": [
   {
@@ -876,6 +876,20 @@
    "score": 45,
    "story": "pacific-ocean-cocaine-seizure",
    "title": "Suspected cocaine totalling 1.2 tonnes recovered in Pacific Ocean off Mexico",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "abandoned-ship-wages",
+   "title": "Indian court orders auction of abandoned tanker Sea Gull 9",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "none",
+   "title": "Video shows fiery aftermath of jet collision at Tucson airport",
    "us": true
   }
  ],
