@@ -1,5 +1,5 @@
 {
- "ai_calls": 38,
+ "ai_calls": 39,
  "alerts": [],
  "blocked": [
   {
@@ -46,6 +46,21 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Trump Administration Increasingly Invokes Shipping Security to Justify Cuba Strikes, but Where Was the Threat?"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "MV Ocean Freedom Drone Attack: Indian Seafarer Killed As Antigua-Flagged Ship Carrying 17 Indians Diverted To UAE"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "UK Maritime Agency Reports Tanker Hit by Unknown Projectile in Strait of Hormuz"
+  },
+  {
+   "conf": 90,
+   "reason": "Military aircraft collision.",
+   "title": "Two F-16 jets collide at Tucson International Airport"
   }
  ],
  "items": [
@@ -278,6 +293,97 @@
    "score": 45,
    "story": "environmental-pollution-report",
    "title": "More Than 500 Birds Rescued as El Niño Stirs Up Oil From 1953 Shipwreck Off SF Coast",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "none",
+   "title": "‘Boom that I never heard before’ by Westtown server after Winston-Salem restaurant hit by car",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "none",
+   "title": "Former Maine deputy pleads guilty to trying to steal $320K from deceased people",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "none",
+   "title": "Community rallies around Air Rescue 3 crew member hospitalized after motorcycle crash",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "ntsb-tanker-steering-failure-cruise-ship",
+   "title": "DCA69A0007.aspx",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "none",
+   "title": "Thunder Bay man who fled RIDE check charged with impaired",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 35,
+   "story": "jet-ski-crash",
+   "title": "Man arrested after a woman and teen injured in jet-ski crash",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "murray-river-boat-capsizing",
+   "title": "AFL star’s tragic wreckage pictures emerge",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 60,
+   "story": "murray-river-boat-capsizing",
+   "title": "Hawthorn star Jarman Impey's body found after boat capsizes on river",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "murray-river-boat-capsizing",
+   "title": "‘Corkscrewed’: New details emerge about the capsized boat that killed AFL star Jarman Impey",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "murray-river-boat-capsizing",
+   "title": "Hawks players gather at club HQ following death of Jarman Impey",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "murray-river-boat-capsizing",
+   "title": "Salvaged wreck holds key in Jarman Impey fatal boat crash investigation",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "murray-river-boat-capsizing",
+   "title": "Past and present Port stars in heartbreaking tributes to Impey",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "drug-seizure-vessel",
+   "title": "Mexican Navy Seizes Cocaine Found Floating in the Pacific on Christmas Day",
    "us": true
   }
  ],
