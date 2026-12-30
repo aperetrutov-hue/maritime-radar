@@ -1,5 +1,5 @@
 {
- "ai_calls": 216,
+ "ai_calls": 217,
  "alerts": [],
  "blocked": [
   {
@@ -416,6 +416,11 @@
    "conf": 95,
    "reason": "Naval operations in a conflict zone",
    "title": "South Korean naval unit gets larger Middle East remit"
+  },
+  {
+   "conf": 95,
+   "reason": "Attack on commercial shipping in a conflict-prone region",
+   "title": "Vehicle Carrier Ablaze After Attack Off UAE Coast"
   }
  ],
  "items": [
@@ -1957,6 +1962,20 @@
    "score": 20,
    "story": "none",
    "title": "Photographer Captures Osprey Unbothered as SLS Rocket Crawls Toward Pad 39B",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "maafilaafushi-ferry-fire-sinking",
+   "title": "Fire breaks out on a RTL ferry",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "aviation-accident-report",
+   "title": "F-16 fighter jets collide at Tucson International Airport",
    "us": true
   }
  ],

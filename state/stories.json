@@ -380,24 +380,24 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-30T11:24:52+00:00",
+  "brk_at": "2026-12-30T17:06:26+00:00",
   "brk_score": 40,
   "eff": 40,
   "first_seen": "2026-12-23T03:58:36+00:00",
   "headlines": [
-   "Bomb threat aboard LGA-bound flight",
    "Two military jets catch fire after colliding on the ground at Tucson International Airport",
    "Two F-16 fighter jets collide at Tucson International Airport, pilots medically evaluated",
    "29 DEC 26 - On a peak holiday travel day, two F-16s collided on a Tucson airport runway. A passenger plane landed at New York City’s LaGuardia after a bomb threat.",
    "Spatial Disorientation and Delayed Recovery Damage Cessna 172",
-   "Nigeria: Four Killed in XE Jet Embraer ERJ-145 Crash"
+   "Nigeria: Four Killed in XE Jet Embraer ERJ-145 Crash",
+   "F-16 fighter jets collide at Tucson International Airport"
   ],
   "hot": null,
-  "last_seen": "2026-12-30T15:18:43+00:00",
+  "last_seen": "2026-12-30T17:06:26+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYnFLX3I4bWEwUTRKS0p4SWpqcDdZV3ItSDQtOXhSUC1lZVE5RW93N3JBRlh6TlZ4d2hrOHRrOTdFTlpOX1U0c2NfV1Y4d0NOS3VPdWRnZVdhYjhlaU5GS2RUUHBIMzRacXNpV0JoUDNfNWlzRVdiYlBWY1NGUUNXbmJfUl9ScmZZZGpITmZDVGFoTzZhWnJ3SGx2dDBtS3hDSjBVNy02OUo?oc=5",
-   "published": "2026-12-30T14:09:00+00:00",
-   "title": "Spatial Disorientation and Delayed Recovery Damage Cessna 172"
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcGdnTGJFbnJOODhJOGp4eWZ6NXRwRURIVi1xdVpoT2hoOUxBcnU3b2RtV3ItaDNqNk9xQldYN214SWxaLVo5cENhbk9Pa0xzOVhySDJ2TE1HMWtwdWVBaGlOOVVLUDE1b0Y5ZV9idzRqaUlvaGt5VHFkVC1WdHg1UVlJc3I3NFVBeVFCbVpLUzB3WnhSbG02TlU3Q1VOTVJHbUJjWjBaSjRLa29tZUppTXh3?oc=5",
+   "published": "2026-12-30T16:21:33+00:00",
+   "title": "F-16 fighter jets collide at Tucson International Airport"
   },
   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB6U2Fqd3p5a0tSdk5CdXFxX3QxMW9zdnluNndxUHNSeTFVblJ3dUM5LVNWSkw1MEE5VlJ0UTVxRFlwNHRYQ2lQSjV3dHMwWW5yOU1VQ1pzc09QNF92WW43QmtCSm4?oc=5",
   "names": [
@@ -406,16 +406,6 @@
   "one_line": "The FAA is investigating a near-midair collision involving a Delta flight and a private jet.",
   "recent": [
    {
-    "published": "2026-12-30T03:26:07+00:00",
-    "source": "Lokmat Times",
-    "trade": false
-   },
-   {
-    "published": "2026-12-30T05:06:02+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   },
-   {
     "published": "2026-12-30T07:22:45+00:00",
     "source": "NewsBreak: Local News & Alerts",
     "trade": false
@@ -423,6 +413,11 @@
    {
     "published": "2026-12-30T14:09:00+00:00",
     "source": "General Aviation News",
+    "trade": false
+   },
+   {
+    "published": "2026-12-30T16:21:33+00:00",
+    "source": "NewsBreak: Local News & Alerts",
     "trade": false
    }
   ],
@@ -2518,56 +2513,6 @@
   "title": "Croatian Fast Ferry's First Mate Faces Charges After Deadly Collision",
   "topic": "Ferry collision charges",
   "us": false
- },
- "cruise-fraud-arrest": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -31,
-  "first_seen": "2026-12-22T17:23:53+00:00",
-  "headlines": [
-   "Woman arrested for allegedly falsifying Medicaid work hours on a Carnival cruise",
-   "Non-Profit Founder Admits Fraud That Included $4,060 Alaskan Cruise",
-   "Woman accused of billing Medicaid with fraudulent time sheets while on cruise",
-   "LA woman accused of billing Medicaid for home care while on a cruise"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-23T16:59:25+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMWFBeDcyZzBwNU42bGQ1YjdrekF4dTBVYkk5R0NZek1aT2hZSk12V3dZQkNLUGRsVzE0eDM0RlNOQlh6b1VyeTY3TnAwTTNqX3VFSXJXcUhOdDhhZzdhMHpmM2tfdWNyczZpTEUtQ2loVlB6VXpueW1fZ205TGYtam4zQlh6dkVobUlHWnFxZDZESzFHT2xYUXJEWWxjZTd4TnZKQVNPam1qbkZBRnluRHBmdEs5MVlw?oc=5",
-   "published": "2026-12-23T15:23:00+00:00",
-   "title": "LA woman accused of billing Medicaid for home care while on a cruise"
-  },
-  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQ3pfbWNxb1Vkb3kwYkJZUThGTmo5Q3BENmVueE5uTmRKSEtuUGNIbUxjS0dfVWh0NFlxT3pTYTczZ0NGNDliSnJzVUVvNkVRNHBzWF9oT1MyYmtwYnR4Z2txeVBsQzh6U3VETkJ2cGNfQWw5SXd1R0ZFckRCNlFFZFJRSGU0dE5VYTJPVnRERW9nMnNnOTYtNTJxOXo2dnIz?oc=5",
-  "names": [],
-  "one_line": "A woman was arrested for allegedly falsifying Medicaid work hours while on a Carnival cruise.",
-  "recent": [
-   {
-    "published": "2026-12-23T14:24:41+00:00",
-    "source": "Cruise Hive",
-    "trade": true
-   },
-   {
-    "published": "2026-12-23T15:23:00+00:00",
-    "source": "NJ.com",
-    "trade": false
-   },
-   {
-    "published": "2026-12-23T15:23:00+00:00",
-    "source": "MLive.com",
-    "trade": false
-   }
-  ],
-  "score": 30,
-  "sources": [
-   "Cruise.Blog",
-   "Cruise Hive",
-   "NJ.com",
-   "MLive.com"
-  ],
-  "title": "Woman arrested for allegedly falsifying Medicaid work hours on a Carnival cruise",
-  "topic": "Cruise fraud arrest",
-  "us": true
  },
  "cruise-news-roundup-dec-2026": {
   "alerted": null,
@@ -6788,18 +6733,20 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-30T16:46:38+00:00",
+  "brk_at": "2026-12-30T17:06:26+00:00",
   "brk_score": 65,
+  "checked_old": null,
   "first_seen": "2026-12-30T16:46:38+00:00",
   "headlines": [
-   "RTL ferry sinks near Maafilaafushi after catching fire, two crew members rescued"
+   "RTL ferry sinks near Maafilaafushi after catching fire, two crew members rescued",
+   "Fire breaks out on a RTL ferry"
   ],
   "hot": null,
-  "last_seen": "2026-12-30T16:46:38+00:00",
+  "last_seen": "2026-12-30T17:06:26+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1HcmRDem84WkNZZ20zaDRfb0hJcXhfMVdSQ0JtUmNTbVBUNTdwM1RQS0RqdGlLZS1ibURrWEpaRGVkLWs?oc=5",
-   "published": "2026-12-30T15:13:06+00:00",
-   "title": "RTL ferry sinks near Maafilaafushi after catching fire, two crew members rescued"
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBZOHpCLVFUTWVkN1oyWGFtVXROZ01tVmtIdWM1VElabjNwSVdad3M0aVVKU2hoMHpJbW01Q3dlNWkycF9MR3JmNGs5N1FNNDdJeFRZ?oc=5",
+   "published": "2026-12-30T17:04:53+00:00",
+   "title": "Fire breaks out on a RTL ferry"
   },
   "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1HcmRDem84WkNZZ20zaDRfb0hJcXhfMVdSQ0JtUmNTbVBUNTdwM1RQS0RqdGlLZS1ibURrWEpaRGVkLWs?oc=5",
   "names": [],
@@ -6809,11 +6756,17 @@
     "published": "2026-12-30T15:13:06+00:00",
     "source": "SunOnline International",
     "trade": false
+   },
+   {
+    "published": "2026-12-30T17:04:53+00:00",
+    "source": "Edition.mv",
+    "trade": false
    }
   ],
   "score": 65,
   "sources": [
-   "SunOnline International"
+   "SunOnline International",
+   "Edition.mv"
   ],
   "title": "RTL ferry sinks near Maafilaafushi after catching fire, two crew members rescued",
   "topic": "Ferry fire and sinking",
