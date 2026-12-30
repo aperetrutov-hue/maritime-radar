@@ -1,11 +1,11 @@
-# News board — Wed 30 Dec 17:28 Vilnius
+# News board — Wed 30 Dec 17:57 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## HEALTH
 - **45** 🇺🇸 **Cincinnati measles exposure** — Health officials have issued a measles exposure warning for the Burnet Campus of Cincinnati Children's Hospital.
   - Angle: Measles exposure warning issued for Cincinnati Children's Hospital · Show: -
-  - 5 outlets · first report 12 h ago · [news](https://news.google.com/rss/articles/CBMikwFBVV95cUxQdFVZblhnTEk5X2FoUlpta0ZGWHZRcFlRQW9aS2dwelB6V016d1hLeDA1bnJZWEw4LXR2S0l3bUdjM1RSTnNvb0dKWUh6bHJaaDhQekd6VHRNTVRhMEZtNFlEZzB6S1ZtalV5dVkyRGRJXzMycy1yNTlmYy1NMVlhMGhUQU9Za1F4cURsNEs0MDBOcE0?oc=5)
+  - 5 outlets · first report 13 h ago · [news](https://news.google.com/rss/articles/CBMikwFBVV95cUxQdFVZblhnTEk5X2FoUlpta0ZGWHZRcFlRQW9aS2dwelB6V016d1hLeDA1bnJZWEw4LXR2S0l3bUdjM1RSTnNvb0dKWUh6bHJaaDhQekd6VHRNTVRhMEZtNFlEZzB6S1ZtalV5dVkyRGRJXzMycy1yNTlmYy1NMVlhMGhUQU9Za1F4cURsNEs0MDBOcE0?oc=5)
 - **45** 🇺🇸 **Hyundai Kia engine fire settlement** — Hyundai and Kia have agreed to pay $80 million to settle claims regarding slow recalls of fire-prone engines.
   - Angle: Hyundai and Kia to pay $80 million in engine fire settlement · Show: - · Next: settlement distribution
   - 10 outlets · first report 18 h ago · [news](https://news.google.com/rss/articles/CBMilwFBVV95cUxPYW5WMXFQM19XaHpqUWttbmROUTdsWGFkQXZUQjR0UkFqdWNweFYxYlFvU1N4MDl2cFFOWnN1VWdkNnhhZ0tGS2FCUDEyZ1FWTE9Bek4wbUxGeGxMUklLRmVRN1hmNG5tUVNnV0RVc3ZTVmVMTzFqbFo5YlNMSTR4cTYwa0YzTGpfRW50RG9KeWZWalJhNGJV0gGcAUFVX3lxTE1ENlZZQlBweGN6Vk96UTFtdm9sMUlZMWJpYldROEoyMjFyMXB5Tm45czcyZDZITkhPanBNb01tbXNtNk1ndkI1TEQzVmRmSktVdkF4VFprOW9wNUZxVm9ybFB5WXBPZmlzdmtCRXpCUG02aEVOc0JfbDBFUlhsTmZKYjFIdFBic1V3WGs2WTE5UksyUThYZ0taOUNIaA?oc=5)

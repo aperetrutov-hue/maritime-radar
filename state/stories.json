@@ -4565,42 +4565,26 @@
   "eff": 82,
   "first_seen": "2026-12-27T00:42:48+00:00",
   "headlines": [
-   "UK Probes Flooding of First Type 26 Frigate HMS Glasgow at Shipyard",
    "Fire service called to bail out Navy warship as it floods while in dock",
    "Royal Navy Investigates Water Ingress on Under Construction Frigate",
    "Water ingress reported on drydocked Royal Navy frigate in Scotland",
    "HMS Glasgow Frigate Suffers Flooding at BAE Systems Shipyard in Scotland",
-   "Type 26 City-Class Frigate: How Powerful Is Britain’s New Warship?"
+   "Type 26 City-Class Frigate: How Powerful Is Britain’s New Warship?",
+   "Probe under way after HMS Glasgow takes on water in Glasgow shipyard"
   ],
   "hot": "hms-glasgow-fire-flooding",
-  "last_seen": "2026-12-29T11:47:08+00:00",
+  "last_seen": "2026-12-30T15:57:53+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZE5NbC1iSzVWR013ZUZ1NDdWMWVhUE5PdjZQRVRWdHF1Q2dxS21sazdyWWZlZ3dRZ2dVMmsycmVrZ1VwT3hpWnZFbW1xODFoVUpDZWlJaDZHZi1aWTF1RDVuTXlWc09fSnlrdVhNTi05QmRsLTQ2b2lnSmdzX09HZlFkbUotVzQ?oc=5",
-   "published": "2026-12-29T11:20:27+00:00",
-   "title": "Type 26 City-Class Frigate: How Powerful Is Britain’s New Warship?"
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1HYUxKbDVPTnhFSlNISlRMLXZ4SW9mNnJrRlNsZ2F0Y3h6UW5Xcm1JNVBhZ3hocUVVNy1RdnlKdkZTYXlNeEdMYUVvU0RLaW95SGRoaldYOUhrLVNRZFpVY1hCSk9mR1F1VGlDcEVCVQ?oc=5",
+   "published": "2026-12-29T16:54:03+00:00",
+   "title": "Probe under way after HMS Glasgow takes on water in Glasgow shipyard"
   },
   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5EdEh5UTAya1JXWVdzUExvbTFOcDhjOE45YzRmRG54Ry1hVllhbk5lTFk2NGJtbWRwWWdqWExaOVRoQWl5MWc5dlBFekVjdG1GelFFRUJwMlpHeUE?oc=5",
   "names": [
    "HMS Glasgow"
   ],
   "one_line": "Fire crews were called to the Royal Navy warship HMS Glasgow after reports that the vessel was taking on water while in port.",
-  "recent": [
-   {
-    "published": "2026-12-29T07:09:10+00:00",
-    "source": "Baird Maritime",
-    "trade": true
-   },
-   {
-    "published": "2026-12-29T10:15:22+00:00",
-    "source": "Data Portuaria",
-    "trade": false
-   },
-   {
-    "published": "2026-12-29T11:20:27+00:00",
-    "source": "Defense Feeds",
-    "trade": false
-   }
-  ],
+  "recent": [],
   "score": 85,
   "sources": [
    "AOL.com",
@@ -4638,7 +4622,8 @@
    "The Maritime Executive",
    "Baird Maritime",
    "Data Portuaria",
-   "Defense Feeds"
+   "Defense Feeds",
+   "Naval Technology"
   ],
   "started": "2026-12-22T14:22:17+00:00",
   "title": "Fire crews called after Royal Navy warship HMS Glasgow takes on water",
@@ -5414,14 +5399,15 @@
    "Tanker Oil Spill Puts Jeju on High Alert, More Oil Reaching Shore Unlikely",
    "Oil From South Korean Tanker Collision Washes Ashore On Jeju Island Four Days After The Accident",
    "Bunker Fuel Oil From Jindo Collision Coats Jeju Coastline",
-   "Oil From South Korean Tanker Collision Washes Ashore On Jeju Island Four Days After Accident"
+   "Oil From South Korean Tanker Collision Washes Ashore On Jeju Island Four Days After Accident",
+   "Bunker C Oil From Tanker Collision Spreads to Jeju Coast"
   ],
   "hot": null,
-  "last_seen": "2026-12-30T14:20:06+00:00",
+  "last_seen": "2026-12-30T15:57:53+00:00",
   "latest": {
-   "link": "https://www.marineinsight.com/jeju-oil-spill-washes-ashore-tanker-collision/?utm_source=rss&utm_medium=rss&utm_campaign=jeju-oil-spill-washes-ashore-tanker-collision",
-   "published": "2026-12-30T12:25:30+00:00",
-   "title": "Oil From South Korean Tanker Collision Washes Ashore On Jeju Island Four Days After The Accident"
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUlAzb0F6bVBfU3Jva0k5SjJFVXdEeVJIN011aW9GcE15NWw0aTd1aXdyNmFyR1pNdk9QdDVUNnFRTW9kc0pZSXZBNHNzMWgtWG5KckFUQUVzNzU4NV9DVXlhWnpJaTlXcDdDNnNRSlp3ZnROckp6NVFDNmNNZUxldXc2ZmU1RnlN?oc=5",
+   "published": "2026-12-30T15:51:00+00:00",
+   "title": "Bunker C Oil From Tanker Collision Spreads to Jeju Coast"
   },
   "link": "https://www.marineinsight.com/jeju-oil-spill-washes-ashore-tanker-collision/?utm_source=rss&utm_medium=rss&utm_campaign=jeju-oil-spill-washes-ashore-tanker-collision",
   "names": [],
@@ -5446,13 +5432,19 @@
     "published": "2026-12-30T11:55:30+00:00",
     "source": "Marine Insight",
     "trade": false
+   },
+   {
+    "published": "2026-12-30T15:51:00+00:00",
+    "source": "조선일보",
+    "trade": false
    }
   ],
   "score": 65,
   "sources": [
    "뉴스1",
    "Marine Insight",
-   "Seoul Economic Daily"
+   "Seoul Economic Daily",
+   "조선일보"
   ],
   "title": "Oil From South Korean Tanker Collision Washes Ashore On Jeju Island Four Days After The Accident",
   "topic": "tanker oil spill",
@@ -7451,15 +7443,15 @@
   "eff": 100,
   "first_seen": "2026-12-28T21:38:16+00:00",
   "headlines": [
-   "‘Reminds me not to take time for granted’: Impey’s heartbreaking social media post",
    "Jarman Impey Tributes: Hawthorn and AFL Mourn 31-Year-Old After Murray River Capsize",
    "It's been a tragic week on Australian waterways. Here's everything we know.",
    "‘Beautiful’: Ex-skipper’s tribute to AFL star",
    "'Heartbreaking tragedy': AFL world in shock after Hawks star dies in boating accident",
-   "Tragic details of AFL star's last moments as body is recovered"
+   "Tragic details of AFL star's last moments as body is recovered",
+   "Premier offers Tasmania’s condolences to Hawthorn after death of Jarman Impey"
   ],
   "hot": "murray-river-boat-capsizing",
-  "last_seen": "2026-12-30T14:59:16+00:00",
+  "last_seen": "2026-12-30T15:57:53+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcWpjME5LMHNiUjNMc0lIb0xQMXM1WDRjY3BGMU1xdzZCYlhXWEE4WTZqSmd5aXVmTGdUU0RGUHBodGRKN0sxZ1BXVEVUR1RMZllzWTdtd05CaXFYZVlyS3prSVpneGhGemp6bEIzMmdrNzNab01fLUpSeEF0eEhtMVhPb2JJbnl2UmFVbG1DempVSlFXY2RHWnlyQ1djWWFQMnMzbTQ2TUhEWFRpUTlaUg?oc=5",
    "published": "2026-12-30T13:19:06+00:00",
@@ -7475,11 +7467,6 @@
    {
     "published": "2026-12-30T04:01:34+00:00",
     "source": "News.com.au",
-    "trade": false
-   },
-   {
-    "published": "2026-12-30T03:35:00+00:00",
-    "source": "PerthNow",
     "trade": false
    },
    {
@@ -7556,11 +7543,15 @@
     "published": "2026-12-30T13:19:06+00:00",
     "source": "The Canberra Times",
     "trade": false
+   },
+   {
+    "published": "2026-12-30T07:36:53+00:00",
+    "source": "Pulse Tasmania",
+    "trade": false
    }
   ],
   "score": 100,
   "sources": [
-   "Brisbane Times",
    "WAtoday",
    "9Now",
    "Toowoomba Chronicle",
@@ -7599,7 +7590,8 @@
    "The Weekly Times",
    "Mamamia",
    "The Canberra Times",
-   "The New Daily"
+   "The New Daily",
+   "Pulse Tasmania"
   ],
   "started": "2026-12-28T10:30:00+00:00",
   "title": "Video: Boat of Jarman Impey that was reportedly capsized in Murray River",

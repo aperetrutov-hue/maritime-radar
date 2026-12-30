@@ -1,8 +1,8 @@
-# News board — Wed 30 Dec 17:28 Vilnius
+# News board — Wed 30 Dec 17:57 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## MONEY
-- **55** 🇺🇸 **Hyundai Kia engine fire settlement 50 states** — Hyundai and Kia reached an $80 million settlement with 50 states and DC over vehicles with engines prone to bursting into flames.
-  - Angle: Hyundai and Kia Settle With 50 States Over Engine Fire Risk for $80M · Show: attorneys general press conference · Next: Distribution of settlement funds
-  - 8 outlets · first report 18 h ago · [news](https://news.google.com/rss/articles/CBMirAFBVV95cUxNQUY2cUdVbDF5Y3lmdlhwc296cjJtNENwTlJ0SG9UeDliWTB1Z3dZMVdfaFN2TUJ5Vk1BQmdGYXJOb0NKX19CQUhzd05ITG9qRWExTzl4a2hZR3paYWwzZFRQTWlhZUgzYkUwcVNqdUtxbW5KRndGMHU3aF9FREV4czhhcUEtNnFMdktfd2V3TFFwRXp0RlBjUWhmTmlKN1dKd0ZSa1RWZjR2a2lk?oc=5)
+- **55** 🇺🇸 **Hyundai Kia settlement** — Hyundai and Kia agreed to pay $80 million to settle claims regarding slow recalls of fire-prone engines.
+  - Angle: Hyundai and Kia Pay $80 Million to Settle Engine Fire Probe · Show: documents · Next: Distribution of settlement funds
+  - 12 outlets · first report 19 h ago · [news](https://news.google.com/rss/articles/CBMilwFBVV95cUxPYW5WMXFQM19XaHpqUWttbmROUTdsWGFkQXZUQjR0UkFqdWNweFYxYlFvU1N4MDl2cFFOWnN1VWdkNnhhZ0tGS2FCUDEyZ1FWTE9Bek4wbUxGeGxMUklLRmVRN1hmNG5tUVNnV0RVc3ZTVmVMTzFqbFo5YlNMSTR4cTYwa0YzTGpfRW50RG9KeWZWalJhNGJV0gGcAUFVX3lxTE1ENlZZQlBweGN6Vk96UTFtdm9sMUlZMWJpYldROEoyMjFyMXB5Tm45czcyZDZITkhPanBNb01tbXNtNk1ndkI1TEQzVmRmSktVdkF4VFprOW9wNUZxVm9ybFB5WXBPZmlzdmtCRXpCUG02aEVOc0JfbDBFUlhsTmZKYjFIdFBic1V3WGs2WTE5UksyUThYZ0taOUNIaA?oc=5)

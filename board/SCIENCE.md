@@ -1,4 +1,4 @@
-# News board — Wed 30 Dec 17:28 Vilnius
+# News board — Wed 30 Dec 17:57 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -11,4 +11,4 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 9 outlets · first report 20 h ago · [news](https://news.google.com/rss/articles/CBMixAFBVV95cUxPb1IwYTVYRnJsbDJHR3BZNE8tY0x6WHBXZmpONEpBeV9TQXpfVXAxSFlPX202aW5YV3hJSG1UMGdxWUZ0LUxkMF84Ri1zUTB3N0lkR0RodmJ5Y0lNakpjLTM3ajV3SFN2ZmJoTkpkbE5XN1pZaXcyRmQxb0pCaHRzYlJtNWhZckE1cHl3cTRnbU1seGgwQ0ZTUVJZcnFPVFhmMDVyM1dFcU1vRlhHT2ROQ0pwLXZ6S1JmaDhEVzhxeGxQbkNT0gHXAUFVX3lxTE9nVkI4SlJzQ0lNeUU1MlNqZlltNGtVRl9ndUhCRFdpejBxdFZ0aWI4akFkMjdqZnNSdUFsVjdEQ01pcW82VnRKU29FTVlNY0xMQnFySDVQU21tS1dPSEoyeGh0cUl6TmtMU1hhQ1Y5ckY0NkVnN3hFNk9IY3FQY2lDcE1LQV9SeEYySHJ4aWpvVHdDOXpveUx6MHVHYUdkdW83OGRMNlpnd0JmTm1BWUFTbjlGNGtFS0dyRkVKZFJ6UVlzWGdYdENySGw1WWtyQVRTLWxaZzFn?oc=5)
 - **45** 🇺🇸 **AI heart attack prediction** — Oxford scientists have developed an AI tool capable of detecting heart inflammation and predicting heart attack risk years before symptoms appear.
   - Angle: New AI tool predicts heart attack risk years in advance · Show: - · Next: clinical trial results
-  - 5 outlets · first report 19 h ago · [news](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVGpZWFJDN0h0SUZfUWEwcDFZT044LUhhUFpZcHgtMzM4WVZUdWM2azhHakxwempBVXRESXNCdmJRMmFQMGRyOUpiOTZld0xfalRJLWVVSHQxQkhNT1haNGl0ME9KMUtsUHlsUVlMYWVab0cwa1c4UGNtVVpBU3JhbEI5aVV1Qm9zdXU0YTFoNTI5WTFYWTQwWEF1OVF3UkVTOVRQTTAzM1AwNVpLN2NLM0dreTlKMjdDTHVmLVlPV1Y?oc=5)
+  - 5 outlets · first report 20 h ago · [news](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVGpZWFJDN0h0SUZfUWEwcDFZT044LUhhUFpZcHgtMzM4WVZUdWM2azhHakxwempBVXRESXNCdmJRMmFQMGRyOUpiOTZld0xfalRJLWVVSHQxQkhNT1haNGl0ME9KMUtsUHlsUVlMYWVab0cwa1c4UGNtVVpBU3JhbEI5aVV1Qm9zdXU0YTFoNTI5WTFYWTQwWEF1OVF3UkVTOVRQTTAzM1AwNVpLN2NLM0dreTlKMjdDTHVmLVlPV1Y?oc=5)

@@ -1,5 +1,5 @@
 {
- "ai_calls": 200,
+ "ai_calls": 205,
  "alerts": [],
  "blocked": [
   {
@@ -311,6 +311,36 @@
    "conf": 75,
    "reason": "Espionage case involving a foreign adversary (Cuba) and maritime escape planning.",
    "title": "Behind the Headlines: American Couple Spying for Cuba Planned Sailboat Getaway"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Iranian Army Navy: Fire breaks out on another violating oil tanker east of Strait of Hormuz"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Pezeshkian: Pulse of Global Economy Runs Through the Strait of Hormuz"
+  },
+  {
+   "conf": 90,
+   "reason": "Escalating tanker attacks in the Gulf and naval mission expansion linked to regional conflict.",
+   "title": "Tanker attacks heighten Gulf security concerns as South Korea expands naval mission"
+  },
+  {
+   "conf": 100,
+   "reason": "Ongoing Russia-Ukraine war strikes.",
+   "title": "Russia and Ukraine trade deadly strikes ahead of new year ceasefire"
+  },
+  {
+   "conf": 100,
+   "reason": "Ongoing Russia-Ukraine war strikes.",
+   "title": "Ten people killed in Ukrainian attack on Russia's Kursk region, governor says"
+  },
+  {
+   "conf": 100,
+   "reason": "Ongoing Russia-Ukraine war strikes.",
+   "title": "Russia and Ukraine Trade Deadly Strikes Before New Year Truce Begins"
   }
  ],
  "items": [
@@ -1775,6 +1805,27 @@
    "score": 15,
    "story": "local-fire-accident",
    "title": "Fire leaves Peguis school with extensive damage; restoration to take weeks",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "jeju-tanker-spill",
+   "title": "Bunker C Oil From Tanker Collision Spreads to Jeju Coast",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "hms-glasgow-fire-flooding",
+   "title": "Probe under way after HMS Glasgow takes on water in Glasgow shipyard",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "murray-river-boat-capsizing",
+   "title": "Premier offers Tasmania’s condolences to Hawthorn after death of Jarman Impey",
    "us": false
   }
  ],
