@@ -1,5 +1,5 @@
 {
- "ai_calls": 4,
+ "ai_calls": 5,
  "alerts": [],
  "blocked": [
   {
@@ -71,6 +71,55 @@
    "story": "murray-river-boat-capsizing",
    "title": "Today was meant to be the wedding: Cruel twist as cops wait to grill Impey boat survivors",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "local-medical-emergency",
+   "title": "Person experiencing chest pain at Old Wards Ferry Road, Sonora CA",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "none",
+   "title": "Victoria Boyd Dies After Reported Domestic Incident in Wirral",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "local-fire-accident",
+   "title": "Franklin Street closed due to a possible building collapse",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "none",
+   "title": "GRT, AMIX Complete Demolition of Port Alberni Ship-to-Shore Cranes",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "none",
+   "title": "2026 in Words & Pictures: The Year in Review Along Fire Island and the Great South Bay",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "none",
+   "title": "Six arrested over illegal liquor trade at safari liveaboard",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "none",
+   "title": "Prancer (1989) Cast Then vs Now 2026 😱🎄 37 Years Later! #Prancer #ThenVsNow #ChristmasMovies #80sNostalgia #CaughtOnCamera",
+   "us": true
   }
  ],
  "morning_sent": false,
