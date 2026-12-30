@@ -1,5 +1,5 @@
 {
- "ai_calls": 233,
+ "ai_calls": 238,
  "alerts": [],
  "blocked": [
   {
@@ -2178,6 +2178,41 @@
    "story": "seoul-ship-collision-spill",
    "title": "South Korea Arrests Three Seafarers Following Tanker Collision and Oil Spill",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "local-fire-accident",
+   "title": "Cancun firemen douse Miami registered boat reported in flames in hotel zone",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "local-medical-emergency",
+   "title": "Diver found dead off Fairhaven after reported missing",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "san-diego-boat-evasion-missing",
+   "title": "Coast Guard Ends Search for Missing Passenger After Boat Evades Authorities Off San Diego",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "murray-river-boat-capsizing",
+   "title": "Jarman Impey Death: Police Recover Hawthorn Star's Body as Investigation Continues",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "schooner-roseway-water-ingress",
+   "title": "Coast Guard hires Clean Harbors to help prevent pollution from schooner Roseway",
+   "us": true
   }
  ],
  "learned": [
@@ -2194,6 +2229,7 @@
   "kilauea-eruption",
   "arizona-f16-runway-collision",
   "nigeria-xejet-crash",
+  "tucson-f16-collision",
   "tucson-f16-collision"
  ],
  "yt_searches": 0
