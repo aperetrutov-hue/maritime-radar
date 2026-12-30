@@ -6409,42 +6409,6 @@
   "topic": "Lake Erie ice dynamics",
   "us": true
  },
- "lake-issyk-kul-archaeology": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -34,
-  "first_seen": "2026-12-22T23:05:26+00:00",
-  "headlines": [
-   "Sunken settlement reveals evidence of Silk Road trade beneath Lake Issyk-Kul",
-   "Two 3,000-Year-Old Skeletons Discovered in Tamil Nadu’s Tenkasi"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-23T08:12:26+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbThMZXNPU1VLRDlIZjVwVTh6Y3RkNEpmZnFqZzhIc0dLN21TbFZzVmJGUmxJNkNXZlE2N3M2Y1NCdjhkSHlSZzRaUDJWaE1ELWpXaVhMYWo4Nkd6ajA1bHlhRE1xcjJyN1VXcXdOOWJMT01mSEJQTFRzcUZIMGtaVzFDX0tHc3VHMDc5RnkyeUdESW11NFVDLWVnSnotbW53LXR4VFpHTjNLV2YzZkVhZ0R1UnkyTHNha0pfQXJR?oc=5",
-   "published": "2026-12-22T22:43:24+00:00",
-   "title": "Sunken settlement reveals evidence of Silk Road trade beneath Lake Issyk-Kul"
-  },
-  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbThMZXNPU1VLRDlIZjVwVTh6Y3RkNEpmZnFqZzhIc0dLN21TbFZzVmJGUmxJNkNXZlE2N3M2Y1NCdjhkSHlSZzRaUDJWaE1ELWpXaVhMYWo4Nkd6ajA1bHlhRE1xcjJyN1VXcXdOOWJMT01mSEJQTFRzcUZIMGtaVzFDX0tHc3VHMDc5RnkyeUdESW11NFVDLWVnSnotbW53LXR4VFpHTjNLV2YzZkVhZ0R1UnkyTHNha0pfQXJR?oc=5",
-  "names": [],
-  "one_line": "Archaeologists have discovered evidence of an ancient Silk Road settlement submerged beneath Lake Issyk-Kul.",
-  "recent": [
-   {
-    "published": "2026-12-22T22:43:24+00:00",
-    "source": "HeritageDaily",
-    "trade": false
-   }
-  ],
-  "score": 30,
-  "sources": [
-   "HeritageDaily",
-   "Global Governance News"
-  ],
-  "title": "Sunken settlement reveals evidence of Silk Road trade beneath Lake Issyk-Kul",
-  "topic": "Silk Road underwater discovery",
-  "us": false
- },
  "lake-michigan-schooner-discovery": {
   "alerted": null,
   "big_sent": false,
@@ -9833,56 +9797,6 @@
   ],
   "title": "Shooting reported near Main and Ferry South in Buffalo, Buffalo NY",
   "topic": "Christmas Day shooting",
-  "us": true
- },
- "road-collision-gyeongbu-expressway": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-23T08:12:26+00:00",
-  "brk_score": 20,
-  "eff": -44,
-  "first_seen": "2026-12-23T00:23:45+00:00",
-  "headlines": [
-   "Three-Truck Crash, Tanker Fire Close Two Lanes on Gyeongbu Expressway in Chilgok",
-   "Truck Collision and Fire Paralyze Both Directions of Gyeongbu Expressway in Chilgok",
-   "One killed, another injured in two car collision on Mississippi highway"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-23T08:12:26+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbjFYUEZEWTRKcEhBUlAteGFXanZsOWpKWGZDY2pBaTBlNGk1NmdwdUlqbFZQWTNOenRGb04wVXVob21FVHZEdFFwY2hmazY3YnZJeFN1SEpJU2I1eU9HdFk3bnk5LW5UeTh5d1p3NGFPaEQwbkY2amVFdGh1bHZfUGJQd1pZUm1H?oc=5",
-   "published": "2026-12-23T00:14:02+00:00",
-   "title": "Truck Collision and Fire Paralyze Both Directions of Gyeongbu Expressway in Chilgok"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1pNTc3WHRiSU0zOE5iSHJqdEFlSlIwS2FFaFlOQUhLeUtwNGVkZEZiMUlXRkhtcy0zVm1IbnBtUG9pYlczNWN0Sy1td3otVWlFV0pIZ2Vn?oc=5",
-  "names": [],
-  "one_line": "A multi-vehicle collision involving a tanker caused a fire and lane closures on the Gyeongbu Expressway in South Korea.",
-  "recent": [
-   {
-    "published": "2026-12-22T23:49:31+00:00",
-    "source": "뉴스1",
-    "trade": false
-   },
-   {
-    "published": "2026-12-23T00:14:02+00:00",
-    "source": "조선일보",
-    "trade": false
-   },
-   {
-    "published": "2026-12-22T22:45:31+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 20,
-  "sources": [
-   "뉴스1",
-   "조선일보",
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Three-Truck Crash, Tanker Fire Close Two Lanes on Gyeongbu Expressway in Chilgok",
-  "topic": "Gyeongbu expressway collision",
   "us": true
  },
  "road-collision-pillion-rider": {
