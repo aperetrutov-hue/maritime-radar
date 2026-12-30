@@ -1,5 +1,5 @@
 {
- "ai_calls": 111,
+ "ai_calls": 112,
  "alerts": [],
  "blocked": [
   {
@@ -126,6 +126,16 @@
    "conf": 100,
    "reason": "US-Iran war ongoing since February 2026",
    "title": "Trump blames Democrats for delaying Iran peace deal | US-Iran war began on Feb 28 | Inshorts"
+  },
+  {
+   "conf": 80,
+   "reason": "Israeli political security related to ongoing conflict",
+   "title": "Netanyahu asks new Israeli PM not to reduce his security | Eisenkot had ousted Netanyahu from power | Inshorts"
+  },
+  {
+   "conf": 90,
+   "reason": "Geopolitical conflict analysis",
+   "title": "How did wars break out in 2026? | Venezuela and Cuba haven't retaliated | Inshorts"
   }
  ],
  "items": [
@@ -891,6 +901,160 @@
    "story": "none",
    "title": "Video shows fiery aftermath of jet collision at Tucson airport",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "thailand-tour-boat-sinking",
+   "title": "Speedboat carrying 20 foreigners and 3 crew sinks at Krabi sea",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "none",
+   "title": "Helicopters ferry relief supplies to snowbound Gurez as avalanche death toll rises to 24 in Kashmir",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "none",
+   "title": "Phivolcs: 6.1-magnitude quake due to Philippine Trench movement",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 95,
+   "story": "murray-river-boat-capsizing",
+   "title": "Horrifying details emerge of Christmas boat crash that killed sports star, 31",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 90,
+   "story": "murray-river-boat-capsizing",
+   "title": "Police examine Jarman Impey’s boat for mechanical failure after tragic accident",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 80,
+   "story": "murray-river-boat-capsizing",
+   "title": "Jarman Impey Death: Hawks Players Gather as Fans Leave Scarves at Club Gates",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "murray-river-boat-capsizing",
+   "title": "Haunting name of boat used in AFL star’s final boat trip",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 80,
+   "story": "murray-river-boat-capsizing",
+   "title": "'This will never feel real': Hawks players lead tributes for Jarman Impey",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "murray-river-boat-capsizing",
+   "title": "Hawks stars break silence on Impey’s death",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 80,
+   "story": "murray-river-boat-capsizing",
+   "title": "‘Still in shock’: Hawthorn coach Sam Mitchell pays emotional tribute to AFL star Jarman Impey",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "murray-river-boat-capsizing",
+   "title": "Devastated Port fans mourn tragic death of Jarman Impey",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 85,
+   "story": "murray-river-boat-capsizing",
+   "title": "Death of AFL player Jarman Impey to be investigated",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 70,
+   "story": "murray-river-boat-capsizing",
+   "title": "Jarman Impey was a hometown hero. After his death, it may never be whole",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 95,
+   "story": "murray-river-boat-capsizing",
+   "title": "Jarman Impey 'travelling at 130km/h before his boat snapped in two'",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "none",
+   "title": "New Polish search and rescue vessel will have Steerprop propulsion package",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "mississippi-river-tanker-allision",
+   "title": "📅 American Heritage on the Fourth set for July 4, 2027",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "none",
+   "title": "An osprey named Somone broke her wing and missed her flight to West Africa. Then two ornithologists booked her a seat on a plane",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "none",
+   "title": "Slight increase in copper, nitrogen, phosphate concentrations in the Black Sea",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "none",
+   "title": "MARINA orders Cokaliong to explain vessel grounding",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "none",
+   "title": "VESSEL REVIEW | Santa Elena – French builder unveils solar-electric catamaran yacht",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "none",
+   "title": "VESSEL REVIEW | Pearl Odyssey – Singapore operator's new methanol bunkering ship with 9,000cbm capacity",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "none",
+   "title": "Tianjin Southwest's new ammonia dual-fuel gas carrier formally named",
+   "us": false
   }
  ],
  "morning_sent": true,
