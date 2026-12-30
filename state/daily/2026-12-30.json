@@ -1,5 +1,5 @@
 {
- "ai_calls": 268,
+ "ai_calls": 272,
  "alerts": [],
  "blocked": [
   {
@@ -526,6 +526,11 @@
    "conf": 90,
    "reason": "Projectile attack on a commercial vessel in a conflict-prone region",
    "title": "Chinese Car Carrier Hit and Damaged Off Fujairah"
+  },
+  {
+   "conf": 90,
+   "reason": "Discusses ongoing maritime tensions and conflict with Iran affecting global shipping.",
+   "title": "10 Things We’re Watching in Maritime Heading Into 2027"
   }
  ],
  "items": [
@@ -2495,6 +2500,48 @@
    "story": "schooner-maine-rescue",
    "title": "Coast Guard rescues three people from historic schooner Roseway grounded, sank off Maine coast during nor’easter",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "ship-launches-2026",
+   "title": "China Deploys World’s First Methanol Dual-Fuel Car Carrier Equipped With Wind Sails",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "cruise-passenger-behavior",
+   "title": "Fernando Colunga and Blanca Soto Seen With Child on Disney Cruise",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "highway-accident",
+   "title": "Crash reported on Pond Branch Road at I-20, bridge closed",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 0,
+   "story": "local-medical-emergency",
+   "title": "Person with abdominal pain in front of cafe in Sonora, Sonora CA",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "none",
+   "title": "Today's top stories",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "local-fire-accident",
+   "title": "Man charged with two counts of manslaughter in fatal Thunder Bay fire",
+   "us": false
   }
  ],
  "learned": [
