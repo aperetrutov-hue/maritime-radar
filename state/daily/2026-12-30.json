@@ -1,5 +1,5 @@
 {
- "ai_calls": 120,
+ "ai_calls": 132,
  "alerts": [],
  "blocked": [
   {
@@ -1061,6 +1061,13 @@
    "score": 20,
    "story": "history-trivia-list",
    "title": "An anecdote about Estonia, a tram march and a sunken frigate: morning coffee with EADaily",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "seoul-ship-collision-spill",
+   "title": "Cormorant Covered In Oil After Tanker Collision",
    "us": false
   }
  ],

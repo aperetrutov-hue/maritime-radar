@@ -3704,40 +3704,6 @@
   "topic": "Orcas visit Dunedin waters",
   "us": false
  },
- "east-hartford-restaurant-fire": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -54,
-  "first_seen": "2026-12-23T09:10:51+00:00",
-  "headlines": [
-   "Nonprofit supports East Hartford restaurant recover after fire"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-23T09:10:51+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQ1FpTnZxOXN0SVVjMU14dGl3NUQ2UTllYktjWU9JZnFzRnU4bm1Nd3JPX2hBdzJnRl9YanljVzhqUk0yNXNqZUo4ZEVVbURDUV85ejFycUdKdU54QkJ1dTdRQk5oZjY2OGpTSXdtS25XYXlQbzJUSzlUY3BsbVh0dmFUMElydEpFWkV1QkZvSmhjYzYzZENOY0JpUnBuQWNLQ3VPUkRxYmhncXFjbVl5SlBOTGlGM0k?oc=5",
-   "published": "2026-12-23T03:36:54+00:00",
-   "title": "Nonprofit supports East Hartford restaurant recover after fire"
-  },
-  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQ1FpTnZxOXN0SVVjMU14dGl3NUQ2UTllYktjWU9JZnFzRnU4bm1Nd3JPX2hBdzJnRl9YanljVzhqUk0yNXNqZUo4ZEVVbURDUV85ejFycUdKdU54QkJ1dTdRQk5oZjY2OGpTSXdtS25XYXlQbzJUSzlUY3BsbVh0dmFUMElydEpFWkV1QkZvSmhjYzYzZENOY0JpUnBuQWNLQ3VPUkRxYmhncXFjbVl5SlBOTGlGM0k?oc=5",
-  "names": [],
-  "one_line": "A nonprofit organization is assisting an East Hartford restaurant in its recovery efforts following a fire.",
-  "recent": [
-   {
-    "published": "2026-12-23T03:36:54+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Nonprofit supports East Hartford restaurant recover after fire",
-  "topic": "Restaurant fire recovery",
-  "us": true
- },
  "ecuador-boat-sinking-dec-2026": {
   "alerted": null,
   "big_sent": false,
@@ -10368,25 +10334,25 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-30T05:22:43+00:00",
+  "brk_at": "2026-12-30T09:17:31+00:00",
   "brk_score": 85,
   "checked_old": null,
   "eff": 85,
   "first_seen": "2026-12-24T23:07:01+00:00",
   "headlines": [
-   "Oil From Jindo Ship Collision Reaches Jeju Coast; Civilians, Authorities and Military Mobilize for Cleanup",
    "Foreign third officer added to investigation over DLM Amber oil spill",
    "Oil spill reaches Jeju's shores",
    "Oil spill cleanup on Jeju",
    "Jeju's Coast Covered in Oil... \"Abalone and Conch Are Going to Die\"",
-   "Jindo Collision Oil Reaches Jeju Haenyeo Fishing Grounds, Coats Cormorant"
+   "Jindo Collision Oil Reaches Jeju Haenyeo Fishing Grounds, Coats Cormorant",
+   "Cormorant Covered In Oil After Tanker Collision"
   ],
   "hot": "seoul-ship-collision-spill",
-  "last_seen": "2026-12-30T05:22:43+00:00",
+  "last_seen": "2026-12-30T09:17:31+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5XRVp5RkRSaU9fTC1pakpucXZyQmZNc3ZTTWFCeHZxSFV5TUFhWk5UOXVnMHdLN3IzNlE5Vi1lNHJWU2dELW5oYXpfWE40aGZISl9IOS10NnU?oc=5",
-   "published": "2026-12-30T04:47:37+00:00",
-   "title": "Jindo Collision Oil Reaches Jeju Haenyeo Fishing Grounds, Coats Cormorant"
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOEp5UG5uaC0wWUVQSlpiVVhPRXFrcjI1N0llQlJzd29jZ3BUajR2TXZYWHF6N0dVZFJNbm5HSEd5NFFTUlFxcDV2SnRVV19STmNYMmlIbzltRDgza05IeDFSNUhsYVNZR2pzeE1MQ0VCcTNJdXkyM21uSGxMcGlRVXJ3anNsTWctRU14TUx0bnRJa1ZKYmVBYTNIeUsyaE0?oc=5",
+   "published": "2026-12-30T06:00:01+00:00",
+   "title": "Cormorant Covered In Oil After Tanker Collision"
   },
   "link": "https://www.marinelink.com/news/south-korea-battles-oil-spill-two-tankers-545350",
   "names": [],
@@ -10410,6 +10376,11 @@
    {
     "published": "2026-12-30T04:47:37+00:00",
     "source": "파이낸셜뉴스",
+    "trade": false
+   },
+   {
+    "published": "2026-12-30T06:00:01+00:00",
+    "source": "Prokerala",
     "trade": false
    }
   ],
@@ -10446,7 +10417,8 @@
    "SBS 뉴스",
    "국민일보",
    "K-VIBE",
-   "파이낸셜뉴스"
+   "파이낸셜뉴스",
+   "Prokerala"
   ],
   "started": "2026-12-23T10:00:00+00:00",
   "title": "South Korea Battles Oil Spill After Two Tankers Collide",
