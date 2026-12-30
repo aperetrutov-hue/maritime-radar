@@ -1,5 +1,5 @@
 {
- "ai_calls": 32,
+ "ai_calls": 33,
  "alerts": [],
  "blocked": [
   {
@@ -36,6 +36,11 @@
    "conf": 100,
    "reason": "Naval mission in Middle East conflict zone",
    "title": "South Korea Approves Small Upgrade for Mideast Naval Mission, Angering Iran"
+  },
+  {
+   "conf": 100,
+   "reason": "US military strikes on shipping lanes in a conflict context",
+   "title": "US Attacks on Cuba Put Critical LNG Shipping Lanes in Spotlight"
   }
  ],
  "items": [
@@ -220,6 +225,41 @@
    "story": "cruise-news-roundup-dec-2026",
    "title": "MSC Cruises Ship Sailing From Galveston, Texas Lost Both of Its Mexico Port Stops to Rough Weather, Then the Line Handed Every Cabin Up to $800 in Onboard Credit",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "local-fire-accident",
+   "title": "Sprinkler water flow alarm at Atlanta high-rise, Atlanta GA",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "christmas-eve-storm-prep",
+   "title": "Laguna Beach residents scared as land beneath their homes crumble ahead of massive storm",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 60,
+   "story": "sydney-harbour-salvage",
+   "title": "Four people hospitalised after boats collide on Sydney Harbour",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "murray-river-boat-capsizing",
+   "title": "Horror scenes as jet ski runs over two people at River Murray hotspot",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 60,
+   "story": "sydney-harbour-salvage",
+   "title": "Boat collision injures four on Sydney Harbour",
+   "us": false
   }
  ],
  "morning_sent": false,
