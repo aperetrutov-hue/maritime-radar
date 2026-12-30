@@ -8193,5 +8193,33 @@
    "operation"
   ],
   "what": "New intelligence reports have linked the explosives factory blast in Serbia to Russian intelligence operations."
+ },
+ {
+  "alts": [],
+  "at": "2026-12-30T18:24:26+00:00",
+  "id": [
+   "aipowered",
+   "missouri",
+   "virginia",
+   "wyoming"
+  ],
+  "key": "state-of-emergency-cyberattacks",
+  "kind": "other",
+  "niche": "ENG",
+  "src": "followup",
+  "tid": [],
+  "tk": [
+   "cyberattack",
+   "declared",
+   "emergency",
+   "government",
+   "governor",
+   "other",
+   "powered",
+   "spread",
+   "system",
+   "targeting"
+  ],
+  "what": "The governors of Wyoming and other states have officially declared states of emergency following the spread of AI-powered cyberattacks targeting government systems."
  }
 ]

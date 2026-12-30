@@ -317,7 +317,7 @@
    "afton-mountain-rockslide-i64-reopening"
   ],
   "first": "2026-12-18T16:39:19+00:00",
-  "last_check": "2026-12-27T17:08:44+00:00",
+  "last_check": "2026-12-30T18:24:26+00:00",
   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOekZHZV9ZeWtxSWl4TjFoNEMwNks1TFpwbVRFTXdwY0ZURERjNXZKMjBiRU5HQnllYzZ6REpoSWJ6TW5SWV9KSE9JN3hucTZmZS1pZUlaTUhtb0NDdlhoQVhXclJialdFMHEwazl3SHV1OHZyQlRnWjRkdFZ2LVNkclpMbUpHbDB2eWtXcFJyS1Q3OEpDVDZMMm5GVHdTT3ZabDREaFRZRmVZM1k1Nll5VUp6NWhDX0dqSklz?oc=5",
   "next": "VDOT reopening milestone",
   "next_date": "2026-12-25",
@@ -440,7 +440,7 @@
  "afton-mountain-rockslide-repairs-cost": {
   "added": "2026-12-19T13:23:16+00:00",
   "first": "2026-12-18T15:09:17+00:00",
-  "last_check": "2026-12-27T17:08:44+00:00",
+  "last_check": "2026-12-30T18:24:26+00:00",
   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOX2Y0Ync2VFJEN0FmaXh3RU81QmZ5aVFBVnlHN0duMXJuUm5MRlh0QjlseFhZOXRFYkRlWE43cW96LUdaTG9xd2NLc1pjTGhQd2tmN3laMzI0RXpNVXZKZTNSd0g2bnUzdFI5LXNnX0U2TnprMms3MW1Scy1xSzFqelNPMm0wVERWU0d6YUFjVmxYWU9QNERRN2tRSnFvUGPSAbMBQVVfeXFMTzJCNUtrWUJjaUpKOWZlanRoSmpJT2dHSDhIalZfQ3VESkt6eVNOSVg4endWbnNYdTlTNUxJaHU0MEV1SnpKQmZ0c3REWGh1Y3M0LS1Ddlg1WV9FWHJlZHcxcVdqRjI2eEREcVVCYkRubDhjem1YUUE2bklsOG83QmRRN3B6ZGtJRHJHRmd3RTdKYUVsWVJxT255SXM3VXJxY05hOGdSMlltRUMwOHdlckpGWFE?oc=5",
   "next": "VDOT repair update",
   "next_date": "2026-12-26",
@@ -2867,7 +2867,7 @@
    "sunset-park-brooklyn-sinkhole-evacuations"
   ],
   "first": "2026-12-18T19:36:37+00:00",
-  "last_check": "2026-12-27T18:07:14+00:00",
+  "last_check": "2026-12-30T18:24:26+00:00",
   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQaHJsRHExLTZidUVySU9XUkQtaXJyMi1JU1dqaXZyZWxwQ292dEtXajR5U2pyU3VtYVJsRHR3YkdSenNwWFpaZ1hOajNaQ0lqMmlHeHB6VlFqdGZhOWM2RjNRNHEwZHduUzVkdkE3M19zaVgwMDZKdVdIaGpHczNFb0tmWUg3aHlHcFcyT0o2RXprUXYwXzZkRzduanVRZnNXQTJYTzZtM1pEWnBxMEZCbUhvM0VRNFozMnJBNERyc21OcHBJblRhbF9yN3RYWHBzc2c?oc=5",
   "next": "Water and road repairs update",
   "next_date": "2026-12-23",
@@ -3229,8 +3229,8 @@
   "next": "Damage assessment and casualty reports following the storm's peak",
   "next_date": "2027-01-02",
   "niche": "WEATHER",
-  "one_line": "A powerful atmospheric river is causing flash flooding and blizzard conditions across California.",
-  "topic": "California atmospheric river storm",
+  "one_line": "A powerful atmospheric river is causing dangerous flash flooding and blizzard conditions across California.",
+  "topic": "California atmospheric river",
   "waves": [
    {
     "at": "2026-12-30T17:55:19+00:00",
@@ -4394,6 +4394,18 @@
   "niche": "WEATHER",
   "one_line": "A powerful bomb-cyclone nor'easter left multiple dead and tens of thousands without power across Massachusetts and the Northeast.",
   "topic": "Northeast nor'easter power outages",
+  "waves": []
+ },
+ "christmas-noreaster-storm": {
+  "added": "2026-12-30T18:24:26+00:00",
+  "first": "2026-12-28T22:54:26+00:00",
+  "last_check": "2026-12-30T18:24:26+00:00",
+  "link": "https://youtu.be/7gwoR9gkaX8",
+  "next": "power restoration updates",
+  "next_date": "2026-12-31",
+  "niche": "WEATHER",
+  "one_line": "A bomb cyclone nor'easter has left at least 4 dead and thousands without power across the East Coast.",
+  "topic": "Christmas 2026 nor'easter",
   "waves": []
  },
  "christmas-storm-2026": {
@@ -7736,7 +7748,7 @@
  "florida-learjet-crash-ntsb-spiral": {
   "added": "2026-12-19T18:25:00+00:00",
   "first": "2026-12-18T18:40:06+00:00",
-  "last_check": "2026-12-27T17:38:02+00:00",
+  "last_check": "2026-12-30T18:24:26+00:00",
   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOc2cwQlZYSGRpR1g1NzlRd2lESHdOeXA1dXk3Zkd5TTYtMFhvUm9FX2R4THVrVGRzUk9Bc25iLWRxc1JmYW1VUGxpQ0RveHhTWXM1clpLZGFIalJPLXRWbXhHS241UGZ3cHNWbVNxTlNBOGtPbGF2b3ZOc2djU3EyRDhJdGRRQmVuRV9qR052TW5vTTN3OFpCQlVzT1RteVhVbFNzbDNvS1ROblI3aXlMNWppYU9FYlpWX2puVWVnTXM2ZjNDOVFMSUp0U3oyLWN0MzJEX28xSVE0WDdrbzlLNGZnQnhjNE1wY1Jzc1kwWnFERXA0R2gtMllDNGJ2ajlXUG12ZEc0dVZWUQ?oc=5",
   "next": "NTSB preliminary accident docket",
   "next_date": "2027-01-18",
@@ -8443,7 +8455,7 @@
  "gulf-coast-fisherman-rescue": {
   "added": "2026-12-16T13:19:11+00:00",
   "first": "2026-12-15T13:55:14+00:00",
-  "last_check": "2026-12-27T16:39:33+00:00",
+  "last_check": "2026-12-30T18:24:26+00:00",
   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOTFKX0d3MG5Gc1NsbVU3MF8wU3lUZGRMMmxvOEM3S1pWbmdLVE84a18yZFRSbmNsQ1FUWG9VMEpmQ0w0azBhVHZKX2RzaVh6cUp1THkxTEVONkpMZHFSRnh2OFl2djF1eDV0NzBrbFN2d2dFajNqSDdRVmF2dGFQZnhKRjRKMjV1N0FmUjZzdGFKaHlDOWJhS2NiaEIzQXp4djBvLXRKTnA0dUF2NkI0NFQ3TG9yeGdj0gG-AUFVX3lxTE9Kb0ZvcExIWWVINDVDRWEtbTFHZkpuamwxclFGSnhKRlRQNUpTZE5kT3lCaHVYa0VnT2FleGdENXQwdkZ2UXRMTTZVZ1NQRG5jemJ4Qld2RnlVenFRMUpXU0tLdUlmbXZGczZPcXZWYUR1WUliNklPek9BQnBELXZXVmlNQjJnMWhUM3JpWTNMVXdfOEgxNG5PYVFGdENWT1ZlMzZNNUNKN0lUQ1VrUmZVdE94clNvSVRPcTFzeFE?oc=5",
   "next": "Vessel salvage operations",
   "next_date": "2026-12-20",
@@ -10381,11 +10393,11 @@
   "added": "2026-12-14T10:29:55+00:00",
   "first": "2026-12-14T05:53:55+00:00",
   "last_check": "2026-12-29T01:51:51+00:00",
-  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPa3RzTENrancwVTlyeHE3aEhVZUpiTFAwWmJpWGpHb3JpYTh2anZLQW1wVkRkTWluT09YU2xzdnp5RWFnVjJRQnlaMEd3SW9SQUM1WHBLOFFZeFpnRFFVWEU1cnRISUlpM244bXhMSWFRdnZiZDVsWmRfUG5kOEdqUE1aU0VwRHA4QTNuX1RyS2c4eU9JWE8wT2NtQ2ZvSXk0ZVJXc21Yb1FZS3ctVlZ5TEM3aw?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBLMEE0RDZBMkJUMUtzZE9BQUg2bEp4MjRhVzNDYWxzbWJLQUFtQmJjZWRFbVJMWFR0aUNBckNQakFHYVhsRjl2SW5YNzlfOXNEYmQwd29IblE?oc=5",
   "next": "USGS volcanic activity update",
   "next_date": "2026-12-31",
   "niche": "DISASTER",
-  "one_line": "Hawaii's Kilauea volcano erupted, sending lava 650 feet into the air and breaking eruption records.",
+  "one_line": "Hawaii's Kilauea volcano has erupted again, marking its 59th eruption since 2024 and setting new records for lava fountaining.",
   "topic": "Kilauea volcano eruption",
   "waves": [
    {
@@ -11458,7 +11470,7 @@
  "learjet-crash-blackbox-damaged-recovered": {
   "added": "2026-12-19T17:55:55+00:00",
   "first": "2026-12-18T19:08:00+00:00",
-  "last_check": "2026-12-27T17:08:44+00:00",
+  "last_check": "2026-12-30T18:24:26+00:00",
   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPV3Rrd0c1dkVkTWhLRTdyNEhGMmJLbTlOWmRQRlBNUmttWF9QODJQalFzeHU4eVNMWnVnZzdUYldrbnk2ZVh0WkxlMGZSNFZzMjlTMk5PVFBvOHY0a0xSUTJBaVlmRGJpOXFpTHlkcGVUSlJEdDBCNUhZbFdBWDFIYXJnWC1QZEo3V1ZnNXdyLTZtMThvNWJfb2FQaFZOb2dVZ3pUMGdIWGR6RkpNN0pkQ2tJLXhfaDdxX0U1aE9wd3A3WlU1UjU4S3hzYlBaTndiQ1F6c2djYjJUOVVZdzFNbGM4N0lTT25qYy1qck90LWdFR3lOWGc?oc=5",
   "next": "Black box data readout",
   "next_date": "2027-01-19",
@@ -17554,7 +17566,7 @@
  "rocket-lab-space-force-contract-launch": {
   "added": "2026-12-19T17:21:26+00:00",
   "first": "2026-12-18T17:15:00+00:00",
-  "last_check": "2026-12-27T17:08:44+00:00",
+  "last_check": "2026-12-30T18:24:26+00:00",
   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOeXpBX3NkMDFUQjkycGJFT1RsLTJvODFPM2pHT1ZxY2xOZkdkV3QtQVNidW5RZXNJQ3o5RGZxVzdMVGNWc05mby16a2pabFVjTjVUYlFqQzgyb2NBVXVPYU5ubDl4SE1MZTFGUUhvM3Y4T0RiVldIMHFHenVsV0JSQ3IwZXJpMkJJTERoOTUwUzBVNVpGVTloZV8zSElPQkRJYUhsU0tFR01WclR6cnB6UjhVY3JxY0E?oc=5",
   "next": "Next Rocket Lab launch mission",
   "next_date": "2027-01-15",
@@ -18600,7 +18612,7 @@
  "seattle-winter-storm-chaos": {
   "added": "2026-12-22T15:36:25+00:00",
   "first": "2026-12-22T01:54:25+00:00",
-  "last_check": "2026-12-27T17:38:02+00:00",
+  "last_check": "2026-12-30T18:24:26+00:00",
   "link": "https://youtu.be/obW2beE7gDQ",
   "next": "Restoration of power for remaining residents",
   "next_date": "2026-12-26",
@@ -18742,10 +18754,10 @@
   "first": "2026-12-30T01:14:00+00:00",
   "last_check": "2026-12-30T15:28:33+00:00",
   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRXRYa2tvRG1iM3FZRERzcHFfWFJlb3hoVnRlSDNJUzVydTJUSE5JSVRtSmZaOVZPbFdWRE1ONXZXZXJnTHF2Q1h0NUVlUHdyNFVHa3VsYk9QTGV5c3E5UFR3U3ZpbmdZcDBOUDgyNjh4RnZ3Q0YtZFBtS3RGTlhWVXhOZzd0Um9qUGZsRThLSnVSaGNwM2VQcy1ZYlVNdw?oc=5",
-  "next": "NTSB preliminary report",
+  "next": "NTSB investigation report",
   "next_date": "2027-01-30",
   "niche": "RAIL",
-  "one_line": "A 10-car freight train derailed in Seneca Falls due to a mechanical failure.",
+  "one_line": "A 10-car freight train derailed in Seneca Falls, Georgia, due to a mechanical failure.",
   "topic": "Seneca Falls train derailment",
   "waves": []
  },
@@ -19596,7 +19608,7 @@
   "last_check": "2026-12-28T23:54:54+00:00",
   "link": "https://youtu.be/coGd8Jt7wY8",
   "niche": "ROAD",
-  "one_line": "A massive multicar pileup occurred on Washington's Snoqualmie Pass during winter conditions.",
+  "one_line": "A multicar pileup occurred on Washington's Snoqualmie Pass during winter storm conditions.",
   "topic": "Snoqualmie Pass pileup",
   "waves": []
  },
@@ -20417,10 +20429,10 @@
  "state-of-emergency-cyberattacks": {
   "added": "2026-12-16T12:49:54+00:00",
   "first": "2026-12-15T09:59:48+00:00",
-  "last_check": "2026-12-27T16:39:33+00:00",
+  "last_check": "2026-12-30T18:24:26+00:00",
   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQYm5HQWM4U2didUFNVGhSQ0FVYzVtempyU1k3RGlNQkoxSlFXRlhrN04tV3JsVFpVdDE1cUJfNUpQcWtIZlBUQ2xCblViOHZCVXk2V2dMeWRYQWFPMEc1LV9yczRHYTk1MXNRRzVfb0dDQUs4OWp4YWtBM1lHUzZCTUdUeF9wTEI0SlBEV0NjS0liYnU4MFVJaXdWY3d2X0tKR3k4OV8wdWNYQjFtSkJjbDYySFgzM0VMb05rQWRzZzZ2QnN0?oc=5",
-  "next": "Federal cybersecurity briefing",
-  "next_date": "2026-12-18",
+  "next": "Federal cybersecurity task force report on the origin of the AI attacks",
+  "next_date": "2027-01-15",
   "niche": "ENG",
   "one_line": "The governors of Missouri and Virginia announced emergency actions to counter targeted AI-powered cyberattacks on state unemployment systems.",
   "topic": "AI cyberattacks state emergency",
@@ -20443,6 +20455,16 @@
     "outlets": 3,
     "size": 7,
     "what": "Missouri declared a state of emergency following targeted AI-powered cyberattacks on state information systems."
+   },
+   {
+    "at": "2026-12-30T18:24:26+00:00",
+    "headline": "Four US governors declare state emergencies following AI cyberattacks",
+    "kind": "other",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZVR2cVhOcDNxNTM1S3YyMHdweS1kOUx1NnRYbG1sVGlleWtFQl9fc2Q2WnFYanNVLUlvZDY0VnJrbUVqM2h2dDJFQTFtUzBuU0pvRnlKWWhFM0Frb3M2dmZOc0o4ejdSZTVNS245WFkyd3BRVzYySEItS0hUUDg4NjQ5WWYxRDVWcmtQWUMxY3VSd3FmZnpNV1VB?oc=5",
+    "outlets": 2,
+    "size": 7,
+    "tg": "2026-12-30T18:24:26+00:00",
+    "what": "The governors of Wyoming and other states have officially declared states of emergency following the spread of AI-powered cyberattacks targeting government systems."
    }
   ]
  },
