@@ -1,5 +1,5 @@
 {
- "ai_calls": 125,
+ "ai_calls": 127,
  "alerts": [],
  "blocked": [
   {
@@ -136,6 +136,16 @@
    "conf": 90,
    "reason": "Geopolitical conflict analysis",
    "title": "How did wars break out in 2026? | Venezuela and Cuba haven't retaliated | Inshorts"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "South Korea to Expand Naval Presence Near Hormuz Despite Iran’s Objections"
+  },
+  {
+   "conf": 95,
+   "reason": "Projectile attack on a commercial vessel in a high-risk maritime security zone.",
+   "title": "Vehicle Carrier Hit by Projectile in Gulf of Oman, Sparking Fire"
   }
  ],
  "items": [
@@ -1076,6 +1086,15 @@
    "story": "local-fire-accident",
    "title": "Massive tree damages home during winter break, student uninjured",
    "us": true
+  }
+ ],
+ "learned": [
+  {
+   "first_outlets": [],
+   "known_before_video": true,
+   "news_lead_hours": null,
+   "story": "cruise-passenger-behavior",
+   "video": "Paid $8,300 for a Cruise to Be Insulted by Crew?!"
   }
  ],
  "morning_sent": true,
