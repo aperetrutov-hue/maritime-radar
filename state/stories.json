@@ -378,20 +378,20 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-30T20:40:51+00:00",
+  "brk_at": "2026-12-30T22:08:32+00:00",
   "brk_score": 40,
   "eff": 40,
   "first_seen": "2026-12-23T03:58:36+00:00",
   "headlines": [
-   "29 DEC 26 - On a peak holiday travel day, two F-16s collided on a Tucson airport runway. A passenger plane landed at New York City’s LaGuardia after a bomb threat.",
    "Spatial Disorientation and Delayed Recovery Damage Cessna 172",
    "Nigeria: Four Killed in XE Jet Embraer ERJ-145 Crash",
    "F-16 fighter jets collide at Tucson International Airport",
    "Two F-16s crash on runway at Tucson airport",
-   "NTSB opening hazardous materials investigation after charger catches fire on Chicago flight"
+   "NTSB opening hazardous materials investigation after charger catches fire on Chicago flight",
+   "Surveillance video shows small plane crash land in Canton"
   ],
   "hot": null,
-  "last_seen": "2026-12-30T20:40:51+00:00",
+  "last_seen": "2026-12-30T22:08:32+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTC1RNXhrWHZSX09Oa2JWbS1aZS1jblVqNEZNMzdYSm5hVnRpalN5MGFMMFRwbUhDdGNQWXl3a09yekhMVXg0SXdzZFBRVmxhVlJCTzNNUVFQS3ZyRFQxQ21UZFozWnJ3VDd4c2x2S2hucEdNaE5jbG9YdUhiQ0xPTzBzVzZkajdhZXNXMzFzek9XNnRLeUpyWWE2VVVBOGZYWEE?oc=5",
    "published": "2026-12-30T20:13:06+00:00",
@@ -421,6 +421,11 @@
    {
     "published": "2026-12-30T20:13:06+00:00",
     "source": "Yahoo",
+    "trade": false
+   },
+   {
+    "published": "2026-12-30T19:38:40+00:00",
+    "source": "NewsBreak: Local News & Alerts",
     "trade": false
    }
   ],
@@ -621,15 +626,15 @@
   "eff": 65,
   "first_seen": "2026-12-23T14:52:38+00:00",
   "headlines": [
-   "Two small fires break out on BC ferry Christmas morning",
    "Thousands without power, ferries cancelled as wind whips B.C. coast",
    "Scilly ferry left a day early, keeping pregnant woman and partner apart at Christmas",
    "Block Island Ferry Stays in Port Today: Which Boat to Try Tuesday",
    "High winds and rough seas battered Puget Sound delaying or stopping multiple ferries as they faced hazardous conditions",
-   "BC Ferries warns of disruptions due to high wind as weather system hits coast"
+   "BC Ferries warns of disruptions due to high wind as weather system hits coast",
+   "Why are Barra's shop shelves empty? Ferry cancellations left the island eight days without food deliveries"
   ],
   "hot": null,
-  "last_seen": "2026-12-30T16:56:20+00:00",
+  "last_seen": "2026-12-30T22:08:32+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeHFVdUl0YXdfZHB5N3BvWEhES016Yzh5VWs4MFZqUUVzVkF3cUUwdkZUMnlqR3lhZ0F4cjNmOVBLb3VMaUU1Rzh2c0FGU3pRZjlEdTdrZlpZZ1dqZVpITXhqRWdFYkVvVWl2VlF2TnVHcXV6dzk2TEx0bW1SWjVIMTdPazJhQ3RtYlF6eWx3ME5fLVRlU09TbURMNjdxZFl6NjRZcEpCMnVvaEs4Ukg4WHNtRnhXWll6c2dB?oc=5",
    "published": "2026-12-30T16:51:20+00:00",
@@ -657,7 +662,8 @@
    "Cruise Industry News",
    "Around Prague",
    "deeparrival.com",
-   "NewsBreak: Local News & Alerts"
+   "NewsBreak: Local News & Alerts",
+   "Nacionale"
   ],
   "title": "Christmas morning ferry to Vancouver Island delayed due to smoke rising from the vessel’s vehicle deck",
   "topic": "BC Ferries weather cancellations",
@@ -749,16 +755,31 @@
   "breaking": false,
   "eff": 70,
   "first_seen": "2026-12-28T14:19:21+00:00",
-  "headlines": [],
-  "hot": null,
+  "headlines": [
+   "Built to look like a menacing warship and scare off pirates, this 279-foot superyacht hides a Manhattan-style loft and a helicopter hangar that turns into a disco. After a $4.3 million price cut, Bold can now be yours for $91 million"
+  ],
+  "hot": "billionaire-superyacht-lawsuit",
   "kind": "follow_up",
-  "last_seen": "2026-12-28T14:19:21+00:00",
+  "last_seen": "2026-12-30T22:08:32+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE53V1BUcVFnT3MyR1Z6c2J3VEtRREY1UlI5YlVCQl9LS3AxNjBNbDhTREZBZGZ1b1NrSS1SZUtjWUEzS0Z6S0hQZU9hOWNDZ0ExZmJBdHI3RkpHY252Wl9zX0loYjhCQTRienB1R0pPZmkxYWpIdHljUzIzWGZTdw?oc=5",
+   "published": "2026-12-30T12:13:52+00:00",
+   "title": "Built to look like a menacing warship and scare off pirates, this 279-foot superyacht hides a Manhattan-style loft and a helicopter hangar that turns into a disco. After a $4.3 million price cut, Bold can now be yours for $91 million"
+  },
   "link": "https://youtu.be/zHxEZ4s9Vls",
   "names": [],
   "one_line": "A superyacht involved in multiple incidents and a massive lawsuit has finally been sold.",
-  "recent": [],
+  "recent": [
+   {
+    "published": "2026-12-30T12:13:52+00:00",
+    "source": "Luxurylaunches",
+    "trade": false
+   }
+  ],
   "score": 82,
-  "sources": [],
+  "sources": [
+   "Luxurylaunches"
+  ],
   "title": "Superaycht Involved in Multiple Incidents and MASSIVE lawsuit Finally Sold | SY News",
   "topic": "Superyacht lawsuit and sale",
   "us": false,
@@ -4143,15 +4164,15 @@
   "eff": 45,
   "first_seen": "2026-12-24T05:32:48+00:00",
   "headlines": [
-   "Medical assistance on Schuylkill Expressway at Ferry Ave exit, Philadelphia PA",
    "Pacific Coast Highway Landslide (Unedited Sky5 footage)",
    "3-Vehicle Crash Interstate 5 Freeway, Balls Ferry Road in Anderson",
    "Transport driver charged in Hwy. 11 collision",
    "NBC 6. . Video shows moment train slams into SUV stuck on tracks.\n\nA driver in Gates, New York, mistakenly turned onto railroad tracks and got stuck, but everyone inside the SUV managed to escape before a train slammed into the vehicle, police said.\n\n#NY #Crash #Train",
-   "Crash reported on Pond Branch Road at I-20, bridge closed"
+   "Crash reported on Pond Branch Road at I-20, bridge closed",
+   "Father and daughter among 3 dead in Montreal park car crash"
   ],
   "hot": null,
-  "last_seen": "2026-12-30T21:19:49+00:00",
+  "last_seen": "2026-12-30T22:08:32+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNN19oZnk4cGtCWVpFN1dnVU5YXzJHWFdtaVlqanA0RUFyMWFJRTlpVmhTVFBWZEJRbWN1R3R5RzU5NG9oaUJBNGU5cmRMblRzblpSUUJqZDljSFVDMUlSblRNWXllcUljYnI5R1VHa0ZXdmdsY3RoeVJsTDd5X3lRcVU5NWIzZ2M?oc=5",
    "published": "2026-12-30T20:47:00+00:00",
@@ -4186,7 +4207,6 @@
   ],
   "score": 45,
   "sources": [
-   "News Shopper",
    "Modesto Bee",
    "The Sentinel - of this Land, for its People",
    "Pacific Attorney Group",
@@ -4225,7 +4245,8 @@
    "The Cool Down",
    "ABC11 News",
    "californiainjuryaccidentlawyer.com",
-   "WIS News 10"
+   "WIS News 10",
+   "CTV News"
   ],
   "title": "WATCH VIRAL VIDEO: Gas Tanker Erupts Into Massive Fire After Truck Crashes Into It on Mathura-Gwalior Highway, Two Drivers Injured as Flames Bring Traffic to a Halt!",
   "topic": "Highway accident",
@@ -6347,34 +6368,29 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-30T18:53:41+00:00",
+  "brk_at": "2026-12-30T22:08:32+00:00",
   "brk_score": 45,
   "eff": 45,
   "first_seen": "2026-12-23T02:21:02+00:00",
   "headlines": [
-   "Medical call on Schuylkill Expressway near Ferry Avenue, Philadelphia PA",
    "Medical call near Paces Ferry Road SE, Atlanta GA",
    "Person with abdominal pain at Parrotts Ferry Road, Sonora CA",
    "Puerto Aventuras police confirm dead man on second floor of building",
    "Diver found dead off Fairhaven after reported missing",
-   "Person with abdominal pain in front of cafe in Sonora, Sonora CA"
+   "Person with abdominal pain in front of cafe in Sonora, Sonora CA",
+   "Mum dies after New Ferry incident as family pay tribute to 'beautiful queen'"
   ],
   "hot": null,
-  "last_seen": "2026-12-30T21:19:49+00:00",
+  "last_seen": "2026-12-30T22:08:32+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPR1doR3BtSGJ2RzVzbEM5aGpXVXBwbGE4aDFndWtFcURDOWVrcFRTcVdtTjQ0RldkS0JiVlBvbHJiLUZsTmYzSlR1SXA0R0FBaHhnOWNPTkZqLU9IVTVNZEtlRmVuU2xtY2tXXzZrMkRhdVhIOGJMZlZXLVZsaFIySFI3UnV1MmNIYTQzSGRxS0FoSGJFQnlZSFBzSDY?oc=5",
-   "published": "2026-12-30T18:43:41+00:00",
-   "title": "Diver found dead off Fairhaven after reported missing"
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNLWZ5NVZYYnJORHVJMHFrdnVVMXZIcEVxb3lYVmZVdzltam5PTTFWSXdtbnJKZGluRGl3QUZ4ZExRTkVQeHh6Q0hNdEFPN2Q1NWFjcE56TXdSaWVIUEp2YnBDRkxzQmc3bDRPYnlDM0w0dkFmd2NtaE4yc0UwV3lZcHhHbmJ3Sm1sZTRxeUdvQ0VpYjjSAZgBQVVfeXFMUHdjckZRZ3AxX2FDaWpfVmNtenlaM1U5Wk1rNUFoN2ZsV3NnWDUxLXdUdmwwWHFVdFhvaDZUMHhqRm1oMHRfTlRpNGJxS2phOGM1V256X1l1b2FXV0FMOUZJNzJteVJPWmJpVmhtSHFJTTF5ZlpHeFVpUDRCVlNMRm5NQld5WFZwTGtmSFFQUzBRQ1JfS2VTbHo?oc=5",
+   "published": "2026-12-30T21:40:56+00:00",
+   "title": "Mum dies after New Ferry incident as family pay tribute to 'beautiful queen'"
   },
   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUHA1dmpseUVtTG1hYWdkc1VGSW9SVWdUZDhYNmRiNU5KNmlLanBtQUZwUmR5cGZkWkpLT3ZqODI0R2JyOWhtc09RVDBlRWRIS1hmSlV3SjZoOHVKM1pSdXo5Vll6SEdnZ1VBQ1p1VkhwU0F6UFZyelQwSXBacFJTYi0wd0c4cU5ZRzRicmZnRDd2ajJMeU5GdDhRVkUxb01PV0YxdldBNGlCbmhPdFAteFBB?oc=5",
   "names": [],
   "one_line": "An American tourist died during a scuba diving excursion off the coast of Puerto Morelos.",
   "recent": [
-   {
-    "published": "2026-12-30T10:08:12+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   },
    {
     "published": "2026-12-30T17:06:05+00:00",
     "source": "Riviera Maya News",
@@ -6383,6 +6399,11 @@
    {
     "published": "2026-12-30T18:43:41+00:00",
     "source": "Cascadia Daily News",
+    "trade": false
+   },
+   {
+    "published": "2026-12-30T21:40:56+00:00",
+    "source": "Liverpool Echo",
     "trade": false
    }
   ],
@@ -6399,7 +6420,8 @@
    "Halifax Herald",
    "L'Unione Sarda",
    "Facebook",
-   "Cascadia Daily News"
+   "Cascadia Daily News",
+   "Liverpool Echo"
   ],
   "title": "American dies during tourist scuba excursion in water off Puerto Morelos",
   "topic": "Local medical emergency",
@@ -7187,19 +7209,19 @@
   "eff": 100,
   "first_seen": "2026-12-28T21:38:16+00:00",
   "headlines": [
-   "‘Beautiful’: Ex-skipper’s tribute to AFL star",
-   "'Heartbreaking tragedy': AFL world in shock after Hawks star dies in boating accident",
    "Tragic details of AFL star's last moments as body is recovered",
    "Premier offers Tasmania’s condolences to Hawthorn after death of Jarman Impey",
    "Australian rules player Impey dies in boat accident",
-   "Jarman Impey Death: Police Recover Hawthorn Star's Body as Investigation Continues"
+   "Jarman Impey Death: Police Recover Hawthorn Star's Body as Investigation Continues",
+   "Speedboat driver ‘left footballer & family to drown to save his own life’",
+   "Today was meant to be the wedding: Cruel twist as cops wait to grill Impey boat survivors"
   ],
   "hot": "murray-river-boat-capsizing",
-  "last_seen": "2026-12-30T18:53:41+00:00",
+  "last_seen": "2026-12-30T22:08:32+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVl9ZcG9DTVFIS2hNUmE3aVNmbkVsaFNXeTNmc0U1QnBHTGg1LWg3OTJlallpZDFCNnhtU0dPOXlsbklYWjNPdi1uUDNwbGdpYlZadko5STdVWGJJOGNLcXZZa0xxQjdrNkhNN1ZnWElneXJrTVZKc0VWemFvNWNwa0U2MDhRU0RUSmZXNVV6TU1qVHF6Zm1mZHdPVVdkRy1KLUVYMmFaN3ZhOWtqTnc?oc=5",
-   "published": "2026-12-30T17:56:15+00:00",
-   "title": "Jarman Impey Death: Police Recover Hawthorn Star's Body as Investigation Continues"
+   "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQODZxTjBqM0RzeVJSVTFRTXR5S0dYbHVzLWtOTEtlREFvUnFLWXpGZFc3bXM2VDRJRU8zZG1jUmM1R0lQcmJSZm42Q2pid1VKRW1wV3pGSTVHcnZpT0VtMjQxb3dxUkFUc0ZWTi1oYXJBX1Jjb1ByeWw3OVJVaGJ6T09fSy1oMEdYRnpPck5XZ0lfOWM4dTdMcHhHWlhva1RIMXNhdzFJZ2tObXc4aS1hWURsVFhnbE9IX3pSOVF0S0ViZnU5Q1NSMzZqeDNCS0dMR3lNZFI4U0lBenRvQ2JGVGI5a3lPZ1VRMUhkUDdiS3JCc0tWLTVTZ0VsUkxBRUpzNE0wem8tRUVhNUx5RkVRaDM0ZDhtZVF3Zl8tRC12RlRHQQ?oc=5",
+   "published": "2026-12-30T22:03:54+00:00",
+   "title": "Today was meant to be the wedding: Cruel twist as cops wait to grill Impey boat survivors"
   },
   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQS05pdVU2VUZnS3ZERzdmTWJmbGxjc1dfMWpDU3FicDd3UERidFRUbzJVcC1odHppMTFxZExrM1VBVEJrbnU2bDBoOTh5WjBkUkhQWG55Q1NEcmR2ZU1qZlNoTHA1UWx2M0djWkdwQWFqNnZpb21qU1lLbHp1ZHRpZ1pIY283TkhLRy15NE8wTWdvNjZNZTBlMjhZTnAydm1qSVpMTXNEemJRSm5NR1hNQUN2aUFrT0RFdjU5SVRSMHU?oc=5",
   "names": [
@@ -7209,28 +7231,8 @@
   "one_line": "Footage emerges of the speedboat involved in the fatal accident of Jarman Impey.",
   "recent": [
    {
-    "published": "2026-12-30T07:05:00+00:00",
-    "source": "The Mirror",
-    "trade": false
-   },
-   {
-    "published": "2026-12-30T07:56:41+00:00",
-    "source": "SMH.com.au",
-    "trade": false
-   },
-   {
-    "published": "2026-12-30T09:39:00+00:00",
-    "source": "The West Australian",
-    "trade": false
-   },
-   {
     "published": "2026-12-30T10:10:54+00:00",
     "source": "Around Prague",
-    "trade": false
-   },
-   {
-    "published": "2026-12-30T09:21:08+00:00",
-    "source": "The Weekly Times",
     "trade": false
    },
    {
@@ -7239,19 +7241,23 @@
     "trade": false
    },
    {
-    "published": "2026-12-30T07:36:53+00:00",
-    "source": "Pulse Tasmania",
+    "published": "2026-12-30T17:56:15+00:00",
+    "source": "Around Prague",
     "trade": false
    },
    {
-    "published": "2026-12-30T17:56:15+00:00",
-    "source": "Around Prague",
+    "published": "2026-12-30T17:12:00+00:00",
+    "source": "The Sun",
+    "trade": false
+   },
+   {
+    "published": "2026-12-30T22:03:54+00:00",
+    "source": "Herald Sun",
     "trade": false
    }
   ],
   "score": 100,
   "sources": [
-   "9Now",
    "Toowoomba Chronicle",
    "Adelaide Now",
    "The Cairns Post",
@@ -7290,7 +7296,8 @@
    "The Canberra Times",
    "The New Daily",
    "Pulse Tasmania",
-   "Hiru News"
+   "Hiru News",
+   "The Sun"
   ],
   "started": "2026-12-28T10:30:00+00:00",
   "title": "Video: Boat of Jarman Impey that was reportedly capsized in Murray River",
@@ -7691,15 +7698,15 @@
   "eff": 40,
   "first_seen": "2026-12-25T18:08:07+00:00",
   "headlines": [
-   "What to expect from security at Seattle Center during New Year's celebration",
    "Historic Lightship to Return to Swansea Following Restoration",
    "Year in Review: The most unexpected headlines of 2026 (some of them topless)",
    "+*【TOTALSPORTEK】 Arsenal vs Fulham live Stream fREE 30 December, 2026",
    "Shanghai improves access to weekend cruises with new exit-entry services",
-   "Today's top stories"
+   "Today's top stories",
+   "Manatees flock to warmer waters in Florida"
   ],
   "hot": null,
-  "last_seen": "2026-12-30T21:19:49+00:00",
+  "last_seen": "2026-12-30T22:08:32+00:00",
   "latest": {
    "link": "https://www.cruisemapper.com/news/17120-shanghai-improves-access-weekend-cruises",
    "published": "2026-12-30T20:21:28+00:00",
@@ -7722,28 +7729,8 @@
     "trade": false
    },
    {
-    "published": "2026-12-30T09:30:00+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   },
-   {
-    "published": "2026-12-30T09:57:50+00:00",
-    "source": "freeyork",
-    "trade": false
-   },
-   {
     "published": "2026-12-30T14:15:40+00:00",
     "source": "TradeWinds News",
-    "trade": false
-   },
-   {
-    "published": "2026-12-30T10:00:00+00:00",
-    "source": "MLive.com",
-    "trade": false
-   },
-   {
-    "published": "2026-12-30T09:57:50+00:00",
-    "source": "freeyork",
     "trade": false
    },
    {
@@ -10056,20 +10043,21 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-30T21:29:50+00:00",
+  "brk_at": "2026-12-30T22:08:32+00:00",
   "brk_score": 65,
   "checked_old": null,
   "first_seen": "2026-12-30T20:40:51+00:00",
   "headlines": [
    "Somali pirates hijack a fishing vessel as piracy resurges",
-   "Somali Pirates Seize Fishing Boat as Attacks Return off Horn of Africa"
+   "Somali Pirates Seize Fishing Boat as Attacks Return off Horn of Africa",
+   "New Piracy Warning Off Somalia After Fishing Vessel is Seized"
   ],
   "hot": null,
-  "last_seen": "2026-12-30T21:29:50+00:00",
+  "last_seen": "2026-12-30T22:08:32+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZkJWWXZzUXZtNG1ISnVjSlBNSVZwd2RWMTRwcGVmNGhZN0x5ZHBvNjhsUFlvMGMxUllMN0NINDRTcVJtOGZQUjhSY0JRYlhqWTRWTWs2b3NZejVIdDVzdzNoR1pIR09PRmJzNEZ2ZXlMQjRaS3ZOMm51dzA3NDcwWnA5UkhnSmNqc3VXT0FMV0RzMG1uWDBmQXFQMUQ0WFMyNlVaX3J6Ukh0TVpQ?oc=5",
-   "published": "2026-12-30T20:53:18+00:00",
-   "title": "Somali Pirates Seize Fishing Boat as Attacks Return off Horn of Africa"
+   "link": "https://maritime-executive.com/article/new-piracy-warning-off-somalia-after-fishing-vessel-is-seized",
+   "published": "2026-12-30T21:38:20+00:00",
+   "title": "New Piracy Warning Off Somalia After Fishing Vessel is Seized"
   },
   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZkJWWXZzUXZtNG1ISnVjSlBNSVZwd2RWMTRwcGVmNGhZN0x5ZHBvNjhsUFlvMGMxUllMN0NINDRTcVJtOGZQUjhSY0JRYlhqWTRWTWs2b3NZejVIdDVzdzNoR1pIR09PRmJzNEZ2ZXlMQjRaS3ZOMm51dzA3NDcwWnA5UkhnSmNqc3VXT0FMV0RzMG1uWDBmQXFQMUQ0WFMyNlVaX3J6Ukh0TVpQ?oc=5",
   "names": [],
@@ -10084,16 +10072,22 @@
     "published": "2026-12-30T20:53:18+00:00",
     "source": "Around Prague",
     "trade": false
+   },
+   {
+    "published": "2026-12-30T21:38:20+00:00",
+    "source": "The Maritime Executive",
+    "trade": true
    }
   ],
   "score": 65,
   "sources": [
    "Daily Sitka Sentinel",
-   "Around Prague"
+   "Around Prague",
+   "The Maritime Executive"
   ],
   "title": "Somali Pirates Seize Fishing Boat as Attacks Return off Horn of Africa",
   "topic": "Somali pirate hijacking",
-  "us": false
+  "us": true
  },
  "south-carolina-arrest-ferry-cancellation": {
   "alerted": null,

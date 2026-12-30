@@ -1,0 +1,78 @@
+{
+ "ai_calls": 1,
+ "alerts": [],
+ "blocked": [
+  {
+   "conf": 100,
+   "reason": "US military strikes on Cuba",
+   "title": "MSC Cruises cancels Jamaica port stop following U.S. strikes on Cuba"
+  }
+ ],
+ "items": [
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "highway-accident",
+   "title": "Father and daughter among 3 dead in Montreal park car crash",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 60,
+   "story": "somali-piracy-resurgence",
+   "title": "New Piracy Warning Off Somalia After Fishing Vessel is Seized",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "bc-ferries-weather-cancellations",
+   "title": "Why are Barra's shop shelves empty? Ferry cancellations left the island eight days without food deliveries",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 40,
+   "story": "aviation-accident-report",
+   "title": "Surveillance video shows small plane crash land in Canton",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "local-medical-emergency",
+   "title": "Mum dies after New Ferry incident as family pay tribute to 'beautiful queen'",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "billionaire-superyacht-lawsuit",
+   "title": "Built to look like a menacing warship and scare off pirates, this 279-foot superyacht hides a Manhattan-style loft and a helicopter hangar that turns into a disco. After a $4.3 million price cut, Bold can now be yours for $91 million",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "none",
+   "title": "Manatees flock to warmer waters in Florida",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 65,
+   "story": "murray-river-boat-capsizing",
+   "title": "Speedboat driver ‘left footballer & family to drown to save his own life’",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 60,
+   "story": "murray-river-boat-capsizing",
+   "title": "Today was meant to be the wedding: Cruel twist as cops wait to grill Impey boat survivors",
+   "us": false
+  }
+ ],
+ "morning_sent": false,
+ "yt_searches": 0
+}
