@@ -858,12 +858,12 @@
   ],
   "first": "2026-12-29T21:28:00+00:00",
   "last_check": "2026-12-29T23:01:46+00:00",
-  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNEVscTh0Tm1hVWhDUlA3em9OWGxvQXpTdWZ6S1o2NFUzVWJJZ0xNNnU1U3FqNHFOUHFhdGNESWdaSURTalRHajBWYTFnUVBtRUFMcFkzQzFGWHFOeG1OWUMyOGIyYVBxd0h6QjVCcnJMejV2TVlBbW5uSUNXd01UVmJodDZ1U0lZNjlHazhsQ2xxaVNKTkpNMjJhVTBiMm1GbVQzYTVkT3BmTVNqaDRjUlgwVHhVVTdSY2ZDU09GOEtsUTlu?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxOdDhOeWhncXFwbEhRWmc3cUhqd3JuYUs5dVZRSm5oUmh5QTAwM29ybHhPTENsLU9jeVFRRXpPd1psZFhSUXZjd21IQ0oyekZ4RHVMUXAwN3RMMGY5SlQtYXcxZEJxTFhSVHliUkpDTmZ2Nk5xQWM0a2dUYUhCNzBRVVRJOGRLWXAwaVFkUTNBRzdFN1BLNEluSkZDNXBKaUphN0d4S2Q0dWl4RHFHakhfa0RUSU9hc2ZqSHc2RGxDSXF2bjU4dldiZS1sSFh0RHZ0b3JpTHBJelFLRmdLVHFnSGtqa0FlejBXdWdPVnRLUXg2Q2hVdmk0TmF6UkFRLXluSlBkT040eDJsSDJ6akI5cmhJbGotN0VpX1JmWFhlMGM2eFFrSkFiTml4RGgxRU5JaHRQZFpEX0EtSUNVLWVmb0RnUTY3TjFhVmtEUXdpMFFuSHItYzZZQy0teFRpZE1abC1vd09hcHQyTUtMdlZoMndSZ2M?oc=5",
   "next": "NTSB preliminary report",
-  "next_date": "2027-01-29",
+  "next_date": "2027-01-28",
   "niche": "FLIGHT",
-  "one_line": "Two F-16 fighter jets collided on the tarmac at Tucson International Airport, resulting in a massive fireball.",
-  "topic": "Tucson F-16 collision",
+  "one_line": "Two F-16 fighter jets collided on the runway at Tucson International Airport in Arizona, injuring two pilots.",
+  "topic": "F-16 fighter jets collide at Tucson airport",
   "waves": [
    {
     "at": "2026-12-29T23:01:46+00:00",
@@ -4094,7 +4094,7 @@
   "next": "Power restoration updates",
   "next_date": "2026-12-31",
   "niche": "WEATHER",
-  "one_line": "The Christmas 2026 bomb cyclone has resulted in 4 deaths and widespread power outages across the Northeast.",
+  "one_line": "The Christmas 2026 bomb cyclone has left 4 people dead and thousands without power across the region.",
   "topic": "Christmas 2026 bomb cyclone",
   "waves": []
  },
@@ -4363,11 +4363,11 @@
   "added": "2026-12-30T04:24:18+00:00",
   "first": "2026-12-29T11:15:00+00:00",
   "last_check": "2026-12-30T04:53:23+00:00",
-  "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOMjR6QlJodzZpNndTR0hxRnowOU5WRzFpUTBycExmVGNRRmtjU29qX1RSNU5ROUF5d2pTSG1HQ1J1NGVGQTZaN2JUYjZhM2tHZjV2V01melkxZkpsT3pkZUNzcHlUUmZxc3U4RnNtb1BpQld0UU5nMmlQMTlCV3U5NUxXd0QtSVo4cmktS01LcVNyRkVadkw2X3hPTkNxc3ZScXF3WW5BZnh1bF9OMjRERzVDOGFrYzMtNnBxQUJtamRlNWk3akpiUHl6a1o0WnJHQmZmc0JwbzRCRlVmU1l6NHpCMUhGSWhFTTdZRXRsaEtyU1RYYmo1S0s1Y3ZqQUpZa3pIYXIyNEN1S2VYaFBZ?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOdW9tSVRkNVhEM2NLeWNkbDNOc0tjV2lZUy0wNDRUbHZ2bEt0SUJFdnprT3JzT3lHN2trdW9GamRrLXp6a2ZZYnRvSWhUVlVqQWhYUUtaUlk0NnROQjRLb01OckRjYmtkOTBIZWRCNkgzV2NDbTZmZWR1Z0ZJcnZNTnc2SQ?oc=5",
   "next": "Restoration updates",
   "next_date": "2027-01-02",
   "niche": "WEATHER",
-  "one_line": "A powerful nor'easter has left thousands without power across Massachusetts and Maine after downing trees and utility lines.",
+  "one_line": "A powerful bomb-cyclone nor'easter left multiple dead and tens of thousands without power across Massachusetts and the Northeast.",
   "topic": "Northeast nor'easter power outages",
   "waves": []
  },
@@ -8466,6 +8466,16 @@
   "niche": "WEATHER",
   "one_line": "Footage shows a harrowing drive through blinding conditions during a massive winter snowstorm.",
   "topic": "Harrowing drive massive snowstorm",
+  "waves": []
+ },
+ "hawaii-kilauea-volcano-eruption": {
+  "added": "2026-12-30T15:28:33+00:00",
+  "first": "2026-12-29T15:45:47+00:00",
+  "last_check": "2026-12-30T15:28:33+00:00",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBLMEE0RDZBMkJUMUtzZE9BQUg2bEp4MjRhVzNDYWxzbWJLQUFtQmJjZWRFbVJMWFR0aUNBckNQakFHYVhsRjl2SW5YNzlfOXNEYmQwd29IblE?oc=5",
+  "niche": "DISASTER",
+  "one_line": "Hawaii's Kilauea volcano erupted with record-breaking 650-foot lava fountains, marking its 59th eruption since 2024.",
+  "topic": "Hawaii Kilauea volcano eruption records",
   "waves": []
  },
  "hawaii-kona-wildfire": {
@@ -18688,6 +18698,18 @@
   "topic": "Seattle winter storm",
   "waves": []
  },
+ "seneca-falls-train-derailment": {
+  "added": "2026-12-30T15:28:33+00:00",
+  "first": "2026-12-30T01:14:00+00:00",
+  "last_check": "2026-12-30T15:28:33+00:00",
+  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRXRYa2tvRG1iM3FZRERzcHFfWFJlb3hoVnRlSDNJUzVydTJUSE5JSVRtSmZaOVZPbFdWRE1ONXZXZXJnTHF2Q1h0NUVlUHdyNFVHa3VsYk9QTGV5c3E5UFR3U3ZpbmdZcDBOUDgyNjh4RnZ3Q0YtZFBtS3RGTlhWVXhOZzd0Um9qUGZsRThLSnVSaGNwM2VQcy1ZYlVNdw?oc=5",
+  "next": "NTSB preliminary report",
+  "next_date": "2027-01-30",
+  "niche": "RAIL",
+  "one_line": "A 10-car freight train derailed in Seneca Falls due to a mechanical failure.",
+  "topic": "Seneca Falls train derailment",
+  "waves": []
+ },
  "serbia-ammunition-factory-explosion-16-dead": {
   "added": "2026-12-19T08:50:14+00:00",
   "first": "2026-12-18T14:42:33+00:00",
@@ -19770,11 +19792,11 @@
   "added": "2026-12-25T19:26:21+00:00",
   "first": "2026-12-25T00:32:46+00:00",
   "last_check": "2026-12-29T11:17:56+00:00",
-  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSEtIaFN4cGVyT21Qb0k0Y2FhaTFfOTkwZnFHcVR5WHdDVkYzeWszd0VmMkhQeVl3cE5xOHJWY1JQa3ZhR0YtejBMTW1WRGVmRXNUV0MwM2lyQUNJTGlkV0J3V1FOTjBkdmJtR1ZSdE0xZGJYakhFSTQ0czlmNU90QVB1UFFmRUE?oc=5",
-  "next": "Coast guard containment report",
-  "next_date": "2026-12-29",
+  "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbjc4Z3h2SGtvaWVjQzU1WUdjcm5tQkl1OHRoaHFVZk5TU2dRdDNzXzBNZUwxSXFkRFVOTHVsdFdLcV9KRXBnQzRZWGFDd3lqVl9sV3VfVm9fRVpicHdhVlVWZEZ6X21DdWprNVRfZG9NUnJ4cTZ6N0duV3BiU0RKMVhR?oc=5",
+  "next": "Environmental damage assessment report",
+  "next_date": "2027-01-15",
   "niche": "BOAT",
-  "one_line": "Two tankers collided off Jindo, South Korea on Christmas Day, spilling 422,000 liters of Bunker C oil into the ocean as the coast guard books the crew.",
+  "one_line": "South Korea arrested three seafarers after a tanker collision spilled waste oil that washed ashore on Jeju Island.",
   "topic": "South Korea tanker collision oil spill",
   "waves": [
    {
