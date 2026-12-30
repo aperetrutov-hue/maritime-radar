@@ -747,40 +747,6 @@
   "topic": "BC Ferries weather cancellations",
   "us": true
  },
- "beirut-port-disaster": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -28,
-  "first_seen": "2026-12-23T12:45:38+00:00",
-  "headlines": [
-   "Beirut port disaster: Six years later the case moves closer to trial"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-23T12:45:38+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbEM1eFhqcks4NjROOW8xVzVhM1BsX0lpSTY1SXFFVUkwS3huUW1HRkpFaG9zc2ExREtIUzNvaHhIRnNPNXg4cVZ5X21UMW5JNHRiSmhCdEFFNHBIZFpjd0M4YjhnVHVFN0ZCY08zZU15TWhCci11VDZxRkVqN3UwNWhqQ1RXUkFtMWktMmFSSGd3ZERRUmc?oc=5",
-   "published": "2026-12-23T11:52:19+00:00",
-   "title": "Beirut port disaster: Six years later the case moves closer to trial"
-  },
-  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbEM1eFhqcks4NjROOW8xVzVhM1BsX0lpSTY1SXFFVUkwS3huUW1HRkpFaG9zc2ExREtIUzNvaHhIRnNPNXg4cVZ5X21UMW5JNHRiSmhCdEFFNHBIZFpjd0M4YjhnVHVFN0ZCY08zZU15TWhCci11VDZxRkVqN3UwNWhqQ1RXUkFtMWktMmFSSGd3ZERRUmc?oc=5",
-  "names": [],
-  "one_line": "The legal case regarding the 2020 Beirut port explosion moves closer to trial.",
-  "recent": [
-   {
-    "published": "2026-12-23T11:52:19+00:00",
-    "source": "safety4sea",
-    "trade": false
-   }
-  ],
-  "score": 35,
-  "sources": [
-   "safety4sea"
-  ],
-  "title": "Beirut port disaster: Six years later the case moves closer to trial",
-  "topic": "Beirut port trial",
-  "us": false
- },
  "bengal-ferry-rescue": {
   "alerted": null,
   "big_sent": false,
@@ -1474,34 +1440,6 @@
   "title": "An abandoned tanker built to carry about 150,000 tons is stuck on the rocks less than 500 feet from shore on the Black Sea, its owners say they can't move it, and getting it off may mean cutting away the rock before five or more tugboats can pull it free",
   "topic": "Cargo ship aground Black Sea",
   "us": false
- },
- "carmel-storm-scams": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -47,
-  "first_seen": "2026-12-23T12:55:22+00:00",
-  "headlines": [
-   "Del Mar-Carmel Valley Homeowners Warned About Storm Repair Scams"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-23T12:55:22+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOd1lYbDM3WDZoaXRUQ2VKck43aTM0bFVFOTVYYW80ZTJybm9VcndPTzdNeWY5SnhOcTVxOTVhNlR0Z1d1dFJsdlBKZWRkeU9LNW1POHgzSm8zUVlaRll1Tk9yWmhQbHZrT1k1WnRDdlh4ZHRIc0pNUHhLSEhKWE9lcTZtZ0tjRUhOYU9YSVpucHRsU1picEZ6QUFPM0lIZ1BscllMSDhXaHZTSm_SAcQBQVVfeXFMTklpdEsxLWhtT0JuMkZuSC0zVVpZSUpDeWRtaUFIWFZTSWRmNFZ6bS1hUUpRY0E2S0ZWMWpXd2FuVTZXODFSbFY5MVFGSFNMSXpXV2xBWlNVZzRuWHQxbXFMa1pTX1dOOC15cFM5WkU2djVIVndNZnpKaUZwZmxOcjlkdUlheUZvVTJ5dlJNSzBSOUV4Q09WbzJWWEs2d2FLQzBzV0ZFS2pFUlNfZUtPT3FxVEYxcE9SWERFbFlpWU5FcDZMUA?oc=5",
-   "published": "2026-12-22T20:07:38+00:00",
-   "title": "Del Mar-Carmel Valley Homeowners Warned About Storm Repair Scams"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOd1lYbDM3WDZoaXRUQ2VKck43aTM0bFVFOTVYYW80ZTJybm9VcndPTzdNeWY5SnhOcTVxOTVhNlR0Z1d1dFJsdlBKZWRkeU9LNW1POHgzSm8zUVlaRll1Tk9yWmhQbHZrT1k1WnRDdlh4ZHRIc0pNUHhLSEhKWE9lcTZtZ0tjRUhOYU9YSVpucHRsU1picEZ6QUFPM0lIZ1BscllMSDhXaHZTSm_SAcQBQVVfeXFMTklpdEsxLWhtT0JuMkZuSC0zVVpZSUpDeWRtaUFIWFZTSWRmNFZ6bS1hUUpRY0E2S0ZWMWpXd2FuVTZXODFSbFY5MVFGSFNMSXpXV2xBWlNVZzRuWHQxbXFMa1pTX1dOOC15cFM5WkU2djVIVndNZnpKaUZwZmxOcjlkdUlheUZvVTJ5dlJNSzBSOUV4Q09WbzJWWEs2d2FLQzBzV0ZFS2pFUlNfZUtPT3FxVEYxcE9SWERFbFlpWU5FcDZMUA?oc=5",
-  "names": [],
-  "one_line": "Homeowners in Del Mar and Carmel Valley are being warned about potential storm repair scams.",
-  "recent": [],
-  "score": 15,
-  "sources": [
-   "Patch"
-  ],
-  "title": "Del Mar-Carmel Valley Homeowners Warned About Storm Repair Scams",
-  "topic": "Storm repair scams",
-  "us": true
  },
  "cattle-smuggling-arrest": {
   "alerted": null,
@@ -2694,40 +2632,6 @@
   ],
   "title": "Croatian Fast Ferry's First Mate Faces Charges After Deadly Collision",
   "topic": "Ferry collision charges",
-  "us": false
- },
- "cruise-charity-gifts": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -37,
-  "first_seen": "2026-12-23T12:55:22+00:00",
-  "headlines": [
-   "Carnival Crew Help Bring 400 Christmas Gifts to Children in Vanuatu and New Caledonia"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-23T12:55:22+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONW1uQlhHcXRpb1dsOVZlVnBFTmxJMXRaQ1VSTGVVMF92WnF3XzFYVmpUS1NiYkR3Y0FJbVdBczJXYmVIQWt1dXB6VlBJcmpuT2lmYWthb0RVSHZTSTM1WmlVNG1VSTlkY0pTNGUzbWNGcXhBa1V4b19KUGxoeWs2cVJJUktxTjJZdW9CY01qMjNrc19CdjBaZzB4VTA5UFBUNmVLWTB3?oc=5",
-   "published": "2026-12-23T09:28:17+00:00",
-   "title": "Carnival Crew Help Bring 400 Christmas Gifts to Children in Vanuatu and New Caledonia"
-  },
-  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONW1uQlhHcXRpb1dsOVZlVnBFTmxJMXRaQ1VSTGVVMF92WnF3XzFYVmpUS1NiYkR3Y0FJbVdBczJXYmVIQWt1dXB6VlBJcmpuT2lmYWthb0RVSHZTSTM1WmlVNG1VSTlkY0pTNGUzbWNGcXhBa1V4b19KUGxoeWs2cVJJUktxTjJZdW9CY01qMjNrc19CdjBaZzB4VTA5UFBUNmVLWTB3?oc=5",
-  "names": [],
-  "one_line": "Carnival crew members delivered 400 Christmas gifts to children in Vanuatu and New Caledonia.",
-  "recent": [
-   {
-    "published": "2026-12-23T09:28:17+00:00",
-    "source": "Crew Center",
-    "trade": false
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "Crew Center"
-  ],
-  "title": "Carnival Crew Help Bring 400 Christmas Gifts to Children in Vanuatu and New Caledonia",
-  "topic": "Cruise crew charity",
   "us": false
  },
  "cruise-fraud-arrest": {
@@ -4179,6 +4083,33 @@
   "topic": "Ship pier collision",
   "us": false
  },
+ "ghana-cocaine-tug": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-30T13:11:44+00:00",
+  "headlines": [
+   "NACOC Says Cocaine Likely Loaded At Sea After Tug Left Ghana: how 9 outlets split"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-30T13:11:44+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOMTZRNHV5SHdXZGtOUHNXa1dKQVZTS0JDZFFkQ0VCY3F0RGR6SVpRM1BZMlZPeVZmZlVFR2Q2UGVKRUpFZmp6OVg1emI1Z0JPb3V5WXhyVzlBbldacUdxYmpqVkRsZXo0Tmc3MkR3VE45VWN6dU03bzk1YkFuSk9xWTJIdzc2N0ZQcXpKcVQ5eTFoMnZPcGNlVTg5dVRyLVMzek9OMVcwTHdxbTB3Mm5VcDNlUGI3VTlnMzRueU10eVFXTC0ydlFZelFFWXRfVWc?oc=5",
+   "published": "2026-12-29T20:43:34+00:00",
+   "title": "NACOC Says Cocaine Likely Loaded At Sea After Tug Left Ghana: how 9 outlets split"
+  },
+  "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOMTZRNHV5SHdXZGtOUHNXa1dKQVZTS0JDZFFkQ0VCY3F0RGR6SVpRM1BZMlZPeVZmZlVFR2Q2UGVKRUpFZmp6OVg1emI1Z0JPb3V5WXhyVzlBbldacUdxYmpqVkRsZXo0Tmc3MkR3VE45VWN6dU03bzk1YkFuSk9xWTJIdzc2N0ZQcXpKcVQ5eTFoMnZPcGNlVTg5dVRyLVMzek9OMVcwTHdxbTB3Mm5VcDNlUGI3VTlnMzRueU10eVFXTC0ydlFZelFFWXRfVWc?oc=5",
+  "names": [],
+  "one_line": "Authorities investigate how cocaine was loaded onto a vessel after a tug departed Ghana.",
+  "recent": [],
+  "score": 30,
+  "sources": [
+   "NewsCord"
+  ],
+  "title": "NACOC Says Cocaine Likely Loaded At Sea After Tug Left Ghana: how 9 outlets split",
+  "topic": "Cocaine loading investigation",
+  "us": false
+ },
  "gijon-port-car-fire": {
   "alerted": null,
   "big_sent": false,
@@ -4917,40 +4848,6 @@
   ],
   "title": "Britain May Raise 18th-Century Ship That Sank with $1.4 Billion Gold Treasure. The Reason: YouTube Divers",
   "topic": "HMS Victory recovery",
-  "us": false
- },
- "hornsea-3-wind-farm": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -32,
-  "first_seen": "2026-12-23T13:05:05+00:00",
-  "headlines": [
-   "World’s Largest Offshore Wind Farm Hornsea 3 Sends First Power To UK Grid"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-23T13:05:05+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMGRVb2lpRWVOVGE2RzcwV1FkVm1TTkJzTDVNRHg4SW9qM09GTi1meXI3bDg3WVpTdGVPS0xfN2xpUHV4bUdQbWZ5Yk0zeFQ2ek9TeEhmdHI5UFdsX2c3NVRZQWZ4ZmEwVUZXaHk5dUNGM1VxbC1vLWF1NFJOWU95Wjh0eWx0STcweXJWWnZJdw?oc=5",
-   "published": "2026-12-23T12:00:04+00:00",
-   "title": "World’s Largest Offshore Wind Farm Hornsea 3 Sends First Power To UK Grid"
-  },
-  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMGRVb2lpRWVOVGE2RzcwV1FkVm1TTkJzTDVNRHg4SW9qM09GTi1meXI3bDg3WVpTdGVPS0xfN2xpUHV4bUdQbWZ5Yk0zeFQ2ek9TeEhmdHI5UFdsX2c3NVRZQWZ4ZmEwVUZXaHk5dUNGM1VxbC1vLWF1NFJOWU95Wjh0eWx0STcweXJWWnZJdw?oc=5",
-  "names": [],
-  "one_line": "The Hornsea 3 offshore wind farm has begun transmitting its first power to the UK national grid.",
-  "recent": [
-   {
-    "published": "2026-12-23T12:00:04+00:00",
-    "source": "Marine Insight",
-    "trade": false
-   }
-  ],
-  "score": 30,
-  "sources": [
-   "Marine Insight"
-  ],
-  "title": "World’s Largest Offshore Wind Farm Hornsea 3 Sends First Power To UK Grid",
-  "topic": "Offshore wind power milestone",
   "us": false
  },
  "houseboat-runway-boston": {
@@ -7290,40 +7187,6 @@
   "topic": "Manxman weather disruption",
   "us": false
  },
- "marine-hull-coating-research": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -32,
-  "first_seen": "2026-12-23T13:05:05+00:00",
-  "headlines": [
-   "US Navy Scientists Find Copper-Resistant Bacteria That Could Shape Future Ship Hull Coatings"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-23T13:05:05+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQ0k4Z2NkYUczRVRsTkRZUkdhQkd6ay0tSHdyQUlxbEEtUU1JSmNHYUVDaTY0SkU2ZXJEVVdSd3dzSk90VTdOb19qMG1zT3hmY1pHbUxJcGVTUWdaSzZRb3ZfdHlfazFnc3JRc21UNFd6OVh6QkhSdWtCemxEVWoxSC1HZ3Q?oc=5",
-   "published": "2026-12-23T11:40:03+00:00",
-   "title": "US Navy Scientists Find Copper-Resistant Bacteria That Could Shape Future Ship Hull Coatings"
-  },
-  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQ0k4Z2NkYUczRVRsTkRZUkdhQkd6ay0tSHdyQUlxbEEtUU1JSmNHYUVDaTY0SkU2ZXJEVVdSd3dzSk90VTdOb19qMG1zT3hmY1pHbUxJcGVTUWdaSzZRb3ZfdHlfazFnc3JRc21UNFd6OVh6QkhSdWtCemxEVWoxSC1HZ3Q?oc=5",
-  "names": [],
-  "one_line": "US Navy scientists have discovered copper-resistant bacteria that could lead to more effective and environmentally friendly ship hull coatings.",
-  "recent": [
-   {
-    "published": "2026-12-23T11:40:03+00:00",
-    "source": "Marine Insight",
-    "trade": false
-   }
-  ],
-  "score": 30,
-  "sources": [
-   "Marine Insight"
-  ],
-  "title": "US Navy Scientists Find Copper-Resistant Bacteria That Could Shape Future Ship Hull Coatings",
-  "topic": "Ship hull coating research",
-  "us": true
- },
  "maritime-safety-lessons": {
   "alerted": null,
   "big_sent": false,
@@ -7727,53 +7590,6 @@
   "title": "World's First Carrier-Based Unmanned Aircraft MQ-25A Flies 875 Miles Nonstop To US Navy Test Base",
   "topic": "MQ-25A flight test",
   "us": true
- },
- "msc-baltic-iii-salvage": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -18,
-  "first_seen": "2026-12-22T13:58:48+00:00",
-  "headlines": [
-   "Contractors halt MSC Baltic III wreck removal work in Canada as project nears completion",
-   "Salvage of MSC Baltic III Suspended Due to Winter Conditions",
-   "Canada Pauses MSC Baltic III Wreck Removal For Winter With 88% Of Ship Already Removed",
-   "Winter conditions halt final phase of MSC Baltic III wreck removal"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-23T12:45:38+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMk1YMFowQUctaGtqZkhSVk9ZRXhsN2VhY1hrc2g1bm1sanJzUDFVQmNnYmlvVkJmWTYwZkozMUQzR1I1WnJjeGFqUkV4ZElHUk03bktuR2VDclhNRGRLMUdSZHF0ZlV2N2gydlI4M1BXSFFZRzFWZFRTOEFSWGlBTG5XXzFHei1scjFXd0dDb0JSTnNw?oc=5",
-   "published": "2026-12-23T11:52:22+00:00",
-   "title": "Winter conditions halt final phase of MSC Baltic III wreck removal"
-  },
-  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTE5ydkJRNzEwQU1iMkpFSFZqaklrT3pkVk9jSmgwS1dvYjBPOHV5THRybXJITHpzN3RJekdWSmVNdG1wRC1qUzFfaHE1Nm5WSkRvelZ5cjZBVW5yN05GdzROX01TdXRCYTctVkJvOElsc0RQM2Z6el9hMkw1UEdZUUxRQ3lkSDljVkNxV2RjYTdhRXRNVkQzWHdtTVNaMXc5?oc=5",
-  "names": [
-   "MSC Baltic III"
-  ],
-  "one_line": "Salvage operations for the MSC Baltic III have been suspended due to harsh winter weather conditions.",
-  "recent": [
-   {
-    "published": "2026-12-23T11:10:49+00:00",
-    "source": "Marine Insight",
-    "trade": false
-   },
-   {
-    "published": "2026-12-23T11:52:22+00:00",
-    "source": "safety4sea",
-    "trade": false
-   }
-  ],
-  "score": 45,
-  "sources": [
-   "www.rivieramm.com",
-   "The Maritime Executive",
-   "Marine Insight",
-   "safety4sea"
-  ],
-  "title": "Salvage of MSC Baltic III Suspended Due to Winter Conditions",
-  "topic": "MSC Baltic III salvage",
-  "us": false
  },
  "msc-elsa-3-crew-release": {
   "alerted": null,
@@ -10566,7 +10382,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-30T11:24:52+00:00",
+  "brk_at": "2026-12-30T13:11:44+00:00",
   "brk_score": 70,
   "checked_old": "2026-08-27T07:00:00+00:00",
   "eff": 70,
@@ -10576,10 +10392,11 @@
    "Fire Breaks Out On 86,000-Ton Cruise Ship Oceania Sonata At Italian Shipyard",
    "Fire breaks out aboard Oceania Sonata at Fincantieri shipyard in Italy",
    "Fire breaks out aboard Oceania Sonata at Fincantieri's Marghera/Venice shipyard",
-   "Fire breaks out on new luxury cruise ship bound for Southampton in 2027"
+   "Fire breaks out on new luxury cruise ship bound for Southampton in 2027",
+   "Oceania Sonata Cruise Ship Fire Ahead of Southampton Naming"
   ],
   "hot": null,
-  "last_seen": "2026-12-30T11:24:52+00:00",
+  "last_seen": "2026-12-30T13:11:44+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPcENYUnU4Uks3ZDgtSU40UXlobUJpR25oZFAzY2xhSmdQWVBRam5SbGFJQkxkM3FsVzg1eV9ES3JYQWJ5WXZvTkpEWmlBVG1vc2tnVHBhbVdMVDFPMWtsOHNQRm9VQmNKY0EzRUZ1RFpVMEpCb0RrajJZNllXQkR2UzVPLTJrR05Ib2t4RHJnN28?oc=5",
    "published": "2026-12-30T11:16:38+00:00",
@@ -10595,6 +10412,11 @@
     "published": "2026-12-30T11:16:38+00:00",
     "source": "Daily Echo",
     "trade": false
+   },
+   {
+    "published": "2026-12-30T08:45:00+00:00",
+    "source": "UKNIP",
+    "trade": false
    }
   ],
   "score": 70,
@@ -10602,7 +10424,8 @@
    "safety4sea",
    "Marine Insight",
    "CruiseMapper cruise news",
-   "Daily Echo"
+   "Daily Echo",
+   "UKNIP"
   ],
   "started": "2026-08-27T07:00:00+00:00",
   "title": "Fire Breaks Out On 86,000-Ton Cruise Ship Oceania Sonata At Italian Shipyard",
@@ -10654,6 +10477,33 @@
   ],
   "title": "Fatal fall halts work at South Korean shipyard",
   "topic": "Shipyard platform launch",
+  "us": false
+ },
+ "sierra-leone-cocaine-seizure": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "first_seen": "2026-12-30T13:11:44+00:00",
+  "headlines": [
+   "Ship Went Dark In Sierra Leone Waters, Later Seized With 1.5 Tonnes Of Cocaine"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-30T13:11:44+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE41U015WTI3V0I5Y25wcHRhNkZTY01tLVNtcHpzTXMtZEVlVU1PUWQyLUNUZnhSZ3djM2wxNmQ1RG9HdkZ2WHhuQ2hWcDFJY0xqeldHNmdqMGpkYnlyV0M3eUJuMEdNdHp6U0xkbGFVeGdEdEFnMS0wYWxn?oc=5",
+   "published": "2026-12-29T14:26:38+00:00",
+   "title": "Ship Went Dark In Sierra Leone Waters, Later Seized With 1.5 Tonnes Of Cocaine"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE41U015WTI3V0I5Y25wcHRhNkZTY01tLVNtcHpzTXMtZEVlVU1PUWQyLUNUZnhSZ3djM2wxNmQ1RG9HdkZ2WHhuQ2hWcDFJY0xqeldHNmdqMGpkYnlyV0M3eUJuMEdNdHp6U0xkbGFVeGdEdEFnMS0wYWxn?oc=5",
+  "names": [],
+  "one_line": "A ship was seized in Sierra Leone waters after being found with 1.5 tonnes of cocaine.",
+  "recent": [],
+  "score": 40,
+  "sources": [
+   "Sierra Leone Monitor"
+  ],
+  "title": "Ship Went Dark In Sierra Leone Waters, Later Seized With 1.5 Tonnes Of Cocaine",
+  "topic": "Cocaine ship seizure",
   "us": false
  },
  "smyril-line-freight-ship-fire": {
@@ -10863,6 +10713,41 @@
   ],
   "title": "Saltwater flooding leads to massive electric car fire at Spanish port",
   "topic": "Vehicle terminal damage",
+  "us": false
+ },
+ "sri-lanka-fishermen-arrest": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-30T13:11:44+00:00",
+  "brk_score": 30,
+  "first_seen": "2026-12-30T13:11:44+00:00",
+  "headlines": [
+   "Sri Lankan Navy Arrests 10 Puducherry Fishermen, Seizes Boat"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-30T13:11:44+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbGtUSjBpS0ZRM2xNVFhuRVllOG9rekx4dm1CWW1WY2t4VTlHa1ZyWVljVFdFVnBZTkRKZ1E5TTZmbmpkYXZSLUktS1ZPTU5ZTXdXcUo0enk5R2EtUF96S0FfWElTaGFyRzlrNEFVcVA2dkpEalR5S3d0c2hPXzhLdi1qdm5HZnFOdEFBZDIxZlphLS10RTduODA0Y2ZlUDdVdVB4TXpOQUlGdHM4VEhoS284NNIBuAFBVV95cUxOWjBjenBjV01SNEdnYjBOMGxYYWFYc2hGQzFmM2xMZTFGZjE0WnNrWnEyVmpBeHV6NTVnMEJGeW81N3B1NjJyVnBBeC1pRU1XZnE0aTVSNXlTRFduNHA4X3NTWlEtWmw1cEMycUh6bWZPZEs4QmdGdW8yQzd5UGhTSlF0Z0N3cDBfS0VXbFRHeDNBLW51bDQzNXZ6S1FkLTVpckF6cDFoLUtxYVlNUk9wMG1lbVFXWld0?oc=5",
+   "published": "2026-12-30T03:58:41+00:00",
+   "title": "Sri Lankan Navy Arrests 10 Puducherry Fishermen, Seizes Boat"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbGtUSjBpS0ZRM2xNVFhuRVllOG9rekx4dm1CWW1WY2t4VTlHa1ZyWVljVFdFVnBZTkRKZ1E5TTZmbmpkYXZSLUktS1ZPTU5ZTXdXcUo0enk5R2EtUF96S0FfWElTaGFyRzlrNEFVcVA2dkpEalR5S3d0c2hPXzhLdi1qdm5HZnFOdEFBZDIxZlphLS10RTduODA0Y2ZlUDdVdVB4TXpOQUlGdHM4VEhoS284NNIBuAFBVV95cUxOWjBjenBjV01SNEdnYjBOMGxYYWFYc2hGQzFmM2xMZTFGZjE0WnNrWnEyVmpBeHV6NTVnMEJGeW81N3B1NjJyVnBBeC1pRU1XZnE0aTVSNXlTRFduNHA4X3NTWlEtWmw1cEMycUh6bWZPZEs4QmdGdW8yQzd5UGhTSlF0Z0N3cDBfS0VXbFRHeDNBLW51bDQzNXZ6S1FkLTVpckF6cDFoLUtxYVlNUk9wMG1lbVFXWld0?oc=5",
+  "names": [],
+  "one_line": "The Sri Lankan Navy arrested 10 Indian fishermen and seized their boat for illegal entry.",
+  "recent": [
+   {
+    "published": "2026-12-30T03:58:41+00:00",
+    "source": "Lokmat Times",
+    "trade": false
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "Lokmat Times"
+  ],
+  "title": "Sri Lankan Navy Arrests 10 Puducherry Fishermen, Seizes Boat",
+  "topic": "Fishermen arrested by Navy",
   "us": false
  },
  "sri-lanka-smuggling-seizure": {
@@ -11163,67 +11048,6 @@
   ],
   "title": "Body of missing 5-year-old boy recovered in water near Staten Island home, police say",
   "topic": "Staten Island child recovery",
-  "us": true
- },
- "statue-of-liberty-boat-capsizing": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-22T16:34:49+00:00",
-  "brk_score": 70,
-  "checked_old": null,
-  "eff": 23,
-  "first_seen": "2026-12-22T13:09:34+00:00",
-  "headlines": [
-   "Boat operator pleads guilty to capsizing that killed mother and baby",
-   "Boat Operator Pleads Not Guilty In NYC Harbor Capsizing That Killed Mother And Baby",
-   "NYC boat operator pleads guilty in capsizing that killed mom and baby",
-   "N.J. boat captain pleads guilty in deaths of mother, infant in boat capsizing",
-   "New York Boat Captain Pleads Guilty After Fatal Statue of Liberty Capsizing",
-   "US Boat Operator Pleads Guilty After New York Harbor Capsizing Killed Mother And 5-Month-Old Baby"
-  ],
-  "hot": "statue-of-liberty-boat-capsizing",
-  "last_seen": "2026-12-23T13:05:05+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOajRteUZjaThYbXcxU2s3T2hmRzBqaHpUWWI0a0RHWnBfLWtkcFU2NlpiTTJQVmw1cDVrRnRDSjRPT2lzX2dEbzRteEZhajVIU3FZdElLbmg4UGpvTWJZREdFdHVjb0YyQUZIcUxMakdmc1g4SHdaMGptRHJJR2lKMEQ3UVhtV3VKRWM3SQ?oc=5",
-   "published": "2026-12-23T11:50:03+00:00",
-   "title": "US Boat Operator Pleads Guilty After New York Harbor Capsizing Killed Mother And 5-Month-Old Baby"
-  },
-  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNkM5bS1mb3drbzJoUDFucTR6aDV5bzVRdjZWVnpSWlYxOXpKMTU0WkI1RGxjNFZsSlRxMlRxdG1jazdXNVZQX1lGYnVTMDVGSENFb0ZIc1hNb1JOcDg4Z05tdmZaRGVJUEhaLXhBY1cyajJacDBsOF8xTnBtcVZFRE13TldQOUN5eUY3ejdYeVdoZ1RtdnFock9nY0xlLXJFNmlzYkdWdlZCRUo5bUHSAbMBQVVfeXFMTll2YXhnM1Y1Zkc4dnAzdWJ4Qk1aNXloZlRjenFZcWcyRm5yQnRVVjZSMldYQlVldFJfMzlvb2wwZTFYMzZ5RUEwWlEzdGQtNkwzdzVmeVZZZUgyNmNCTDFIRGEtWlVBTnJrU29XaWtYNXZNT3FxdDRLbUlUSHh6Smc1Yk5JSFhfWFdCcW9pdjc4MTgwUXdFajZkNWNNejBaUGdLRVVlSkkwVDdQU1ZVOWNFT0E?oc=5",
-  "names": [
-   "Manuel Hernandez"
-  ],
-  "one_line": "Captain Manuel Hernandez pleaded guilty to charges related to the 2026 New York Harbor boat capsizing that killed a woman and an infant.",
-  "recent": [
-   {
-    "published": "2026-12-23T11:50:03+00:00",
-    "source": "Marine Insight",
-    "trade": false
-   }
-  ],
-  "score": 85,
-  "sources": [
-   "ABC7 New York",
-   "CBS News",
-   "ABC11 News",
-   "ABC News - Breaking News, Latest News and Videos",
-   "The New York Times",
-   "Newsday",
-   "KEYE",
-   "News12 | New Jersey",
-   "FOX 5 New York",
-   "upi",
-   "The Independent",
-   "Washington Times",
-   "Spectrum News NY1",
-   "Patch",
-   "Gothamist",
-   "NJ.com",
-   "gadget.qoo10.co.id",
-   "Marine Insight"
-  ],
-  "title": "Manuel Hernandez pleads guilty in boat capsizing that killed woman, baby",
-  "topic": "Statue of Liberty capsizing",
   "us": true
  },
  "steamboat-museum-relocation": {

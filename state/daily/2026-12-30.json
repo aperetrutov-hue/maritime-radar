@@ -1,5 +1,5 @@
 {
- "ai_calls": 161,
+ "ai_calls": 162,
  "alerts": [],
  "blocked": [
   {
@@ -231,6 +231,21 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Trump worried Cuba's sea drones could disrupt shipping lanes"
+  },
+  {
+   "conf": 100,
+   "reason": "US military strikes in Cuba",
+   "title": "See latest Florida airport cancellations after US strikes in Cuba"
+  },
+  {
+   "conf": 100,
+   "reason": "Attacks on commercial shipping in a conflict zone",
+   "title": "Three oil tankers hit mines, Qatari LNG carrier damaged, and Iran seizes two fuel-smuggling vessels"
+  },
+  {
+   "conf": 100,
+   "reason": "Military operation in Cuba",
+   "title": "U.S. Coast Guard reiterates warning to rafters after military operation in Cuba: \"They will not reach the United States.\""
   }
  ],
  "items": [
@@ -1451,6 +1466,34 @@
    "story": "christmas-eve-storm-prep",
    "title": "Arizona fire officials give warning as New Year storm approaches",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 40,
+   "story": "sierra-leone-cocaine-seizure",
+   "title": "Ship Went Dark In Sierra Leone Waters, Later Seized With 1.5 Tonnes Of Cocaine",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "sri-lanka-fishermen-arrest",
+   "title": "Sri Lankan Navy Arrests 10 Puducherry Fishermen, Seizes Boat",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "shipyard-fire",
+   "title": "Oceania Sonata Cruise Ship Fire Ahead of Southampton Naming",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "ghana-cocaine-tug",
+   "title": "NACOC Says Cocaine Likely Loaded At Sea After Tug Left Ghana: how 9 outlets split",
+   "us": false
   }
  ],
  "learned": [
