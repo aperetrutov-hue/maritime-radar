@@ -1,5 +1,5 @@
 {
- "ai_calls": 92,
+ "ai_calls": 93,
  "alerts": [],
  "blocked": [
   {
@@ -86,6 +86,11 @@
    "conf": 90,
    "reason": "US warship presence near Cuba",
    "title": "Cuba: US warship 12 kilometers off the coast: Trump to decide within two weeks"
+  },
+  {
+   "conf": 70,
+   "reason": "F-16 fighter jets are military assets; explosions of military aircraft are typically linked to training or combat operations.",
+   "title": "Two F-16 fighter jets explode in huge fireball"
   }
  ],
  "items": [
@@ -739,6 +744,27 @@
    "story": "local-medical-emergency",
    "title": "Caller disputes being removed from hospital, Atlanta GA",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "titanic-historical-reference",
+   "title": "Rare Titanic artefacts go on display in Liverpool",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "history-trivia-list",
+   "title": "All at sea over SS Nomadic",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "murray-river-boat-capsizing",
+   "title": "Wreck analysis could reveal what caused the Jarman Impey crash",
+   "us": false
   }
  ],
  "morning_sent": false,
