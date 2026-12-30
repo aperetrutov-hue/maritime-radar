@@ -1,5 +1,5 @@
 {
- "ai_calls": 205,
+ "ai_calls": 209,
  "alerts": [],
  "blocked": [
   {
@@ -341,6 +341,21 @@
    "conf": 100,
    "reason": "Ongoing Russia-Ukraine war strikes.",
    "title": "Russia and Ukraine Trade Deadly Strikes Before New Year Truce Begins"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "South Korea Wants Three 8,000-Ton Nuclear Submarines For Ballistic Missiles But Has Not Yet Settled How To Buy Enriched Uranium"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Indian sailor killed in attack on commercial vessel in Strait of Hormuz"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Russia’s Oscar II-Class Nuclear Submarine Carried 24 Supersonic Missiles Between Its 2 Hulls to Hunt US Navy Aircraft Carriers"
   }
  ],
  "items": [

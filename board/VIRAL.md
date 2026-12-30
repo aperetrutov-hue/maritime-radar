@@ -1,10 +1,10 @@
-# News board — Wed 30 Dec 17:57 Vilnius
+# News board — Wed 30 Dec 18:27 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## VIRAL
-- **68** 🇺🇸 🎥 **Cozumel cruise pier jump** — A viral video shows a woman jumping off a cruise pier in Cozumel to retrieve her hat.
-  - Angle: Woman Jumps Off Cozumel Cruise Pier to Retrieve Hat in Viral Video · Show: CCTV of jump
+- **68** 🇺🇸 🎥 **Cozumel cruise pier jump** — Video captures a woman jumping off a cruise pier in Cozumel to retrieve her hat.
+  - Angle: Woman jumps off Cozumel cruise pier to retrieve hat · Show: CCTV of jump
   - 3 outlets · first report 30 h ago · YT best: Cruise Hive 755 in 9.1h · [news](https://news.google.com/rss/articles/CBMiywFBVV95cUxQVVkzbFdIeEZBUVFicXRtTEJhZkpJRG4wNjJzM1d6clB0N2tjS243el84dXktNHM0Mk1yM1d1V3EwQXgxZzlJUWJqUkZKS1RnSTBOZkNQMFZTZUUyMlZaRnBqN1RaRjZ4NkRudTlzTDNHcFZEMnpwRE44MklIR1ZmRjR3cWFEWlIxY3d2VjhkYkw1RFZBVFhzX2xyN25Cc01RX200dEFEc0VRQ3hHdTlkQmttVXlLMkt3akJrZ3cxSXpZcjRHemp5bXNxUQ?oc=5)
 - **62** 🇺🇸 🎥 **Cozumel cruise pier jump** — A Royal Caribbean passenger jumped into the sea at a Cozumel cruise pier to retrieve her hat.
   - Angle: Passenger Jumps Off Cruise Pier to Save Hat · Show: CCTV of jump
