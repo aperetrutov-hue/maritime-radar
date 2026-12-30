@@ -1,5 +1,5 @@
 {
- "ai_calls": 100,
+ "ai_calls": 105,
  "alerts": [],
  "blocked": [
   {
@@ -829,6 +829,34 @@
    "score": 30,
    "story": "abandoned-boat-recovery",
    "title": "Yacht wreck salvaged at Ettalong",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "jindo-tanker-collision",
+   "title": "Large-Scale Pollution Risk Was Said to Be Low; Then Oil from Jindo Hit Jeju Island, 100 km Away",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 80,
+   "story": "jindo-tanker-collision",
+   "title": "Oil From Tanker Collision Off Jindo Spreads as Far as Jeju; Interior Ministry Provides $30,000 in Emergency Aid",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "titanic-historical-reference",
+   "title": "New Titanic exhibition to open in Liverpool with rare artefacts",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "orca-ship-attack",
+   "title": "Pod of 20 orcas ‘systematically attack’ passing ship in Spain",
    "us": false
   }
  ],
