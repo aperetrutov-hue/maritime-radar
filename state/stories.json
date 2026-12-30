@@ -499,24 +499,24 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-30T01:57:45+00:00",
+  "brk_at": "2026-12-30T03:35:26+00:00",
   "brk_score": 40,
   "eff": 30,
   "first_seen": "2026-12-23T03:58:36+00:00",
   "headlines": [
-   "FAA Investigates After Delta Flight Avoids Collision With Private Jet",
    "\"Tell Us Why 179 Never Came Home\": Jeju Air Crash Remembered on Second Anniversary",
    "FAA Investigates Delta Near-Midair Collision Involving Private Jet",
    "Black Box Recovered Air Crash In Imo, Survivor In ICU",
    "Two Arizona Air National Guard fighter jets collide on Tucson tarmac",
-   "Two F-16 fighter jets collide while taxiing at Arizona airport; pilots undergo medical evaluation"
+   "Two F-16 fighter jets collide while taxiing at Arizona airport; pilots undergo medical evaluation",
+   "Two US F-16 Fighter Jets Collide at Tucson International Airport in Arizona; Pilots Safe"
   ],
   "hot": null,
-  "last_seen": "2026-12-30T01:57:45+00:00",
+  "last_seen": "2026-12-30T03:35:26+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQcm42eVVEYlg1OGw1OXZDTUZTTkJ2VDIwYWFickE5bHVlOUh4S2RPSXZDT1B4SW1pR1Q3aG5qZUFLTDFPdTlrUF9ZZ0tENGdZbDllbFdZSmdPWkptVlpMZ0g2ODZkdjFTZE1sN2NLRlRfc2J5LTkweWNEa1BrdWI2enlVQWF4UVc1MElLeXVBbEVFeEhEeWtZdUp0TTIzOXJ0WGQ0ZjduWE56cDU4bEF5TmNzODFodHRjWWM5M2FuSERIUWFrd2JzbkRiT2Y1cHNMU2NIWFd6aG9lTzhaTVN1ejh30gHnAUFVX3lxTFB1UzJPakE4SmlSbWtQV2lVcy1lYUtPN2IxYVVSZ0kwVjN1b3VaaDFKTnRtREtjdFRsMXE4QS1qcVVVbWlPVHlQQVlqcmdmMjczRjVnQjRaT3pTSzJra2g2NzVsemdWbEVJclRGcXpNWVh1b2VldzRBODFPYnhHZ3ZaamV6ZEpMN2tFNkxCNzdmWGpNaXl1ZXlNZXpTWFJBU1J3VGNjRnVpRU16REN4dlo1d25ueVBGaU8yVEZORTB1TFh1Z0JGcjRGbHhjMU1LOXdQanI0ajVRb0hUODM4Tk5xNjAtczlITQ?oc=5",
-   "published": "2026-12-30T00:59:58+00:00",
-   "title": "Two F-16 fighter jets collide while taxiing at Arizona airport; pilots undergo medical evaluation"
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQ0FLNERXay1rNkpXUXRPSEtvUWl4dlJ4ZV9ESVhoajRxRE5rS1hnWWVDSmdpa2NHdk9KWjVOd1c3OHlwSktjeG53M0kyOHQzX2FpUzFydFk5am9tM3BXQWZZQjYtZWlnZ3RycnZNUFl1LU54cGpYbXFzS0tubGtHX1J1czV3Q3VuUmdxeVR0SUZiNVpweW01UjVMVnctS2x0WjgxVlZ0eWpKb2F2eDFvMkVYQXhTZDRhUkpqRFVYeVlxY1JyT0FLWkJaelBydVcw0gHWAUFVX3lxTE1wWFVBaGlnMUlVWnRIYlZfa0RId3FMS0dQRFRkMU1DWFp0RmNJR3hsRU03b1AtN1J6OElIVE14ZGpkYVNMcnY4YmsxUm92czlVUnRaOEQxT29iTU83alhGNGlNRkE0c3JnYmxheXdVUlBQZWRiLVM2cGxob1d5dkpCUVlHLUdHVG1EVFJ0NGVBaU9xTkZ2NzJ3MW1rdlA4WlNUNmt5WmhRMzNsQm1RaFF2VVlDZUlyeUo4VDZMR0d3a1poTG5Ta3lOb2FvQ25TZXFCb1pYZlE?oc=5",
+   "published": "2026-12-30T03:26:07+00:00",
+   "title": "Two US F-16 Fighter Jets Collide at Tucson International Airport in Arizona; Pilots Safe"
   },
   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB6U2Fqd3p5a0tSdk5CdXFxX3QxMW9zdnluNndxUHNSeTFVblJ3dUM5LVNWSkw1MEE5VlJ0UTVxRFlwNHRYQ2lQSjV3dHMwWW5yOU1VQ1pzc09QNF92WW43QmtCSm4?oc=5",
   "names": [
@@ -530,17 +530,17 @@
     "trade": false
    },
    {
-    "published": "2026-12-29T14:28:49+00:00",
-    "source": "Channels Television",
-    "trade": false
-   },
-   {
     "published": "2026-12-29T22:31:03+00:00",
     "source": "GMA Network",
     "trade": false
    },
    {
     "published": "2026-12-30T00:59:58+00:00",
+    "source": "Lokmat Times",
+    "trade": false
+   },
+   {
+    "published": "2026-12-30T03:26:07+00:00",
     "source": "Lokmat Times",
     "trade": false
    }
@@ -10575,53 +10575,38 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-29T16:02:06+00:00",
+  "brk_at": "2026-12-30T03:35:26+00:00",
   "brk_score": 85,
   "checked_old": null,
   "eff": 85,
   "first_seen": "2026-12-24T23:07:01+00:00",
   "headlines": [
-   "Bunker C Fuel from Jindo Tanker Collision Reaches Jeju, Polluting Gujwa-eup Coast",
-   "422㎘ of Bunker-C Oil Spilled... Oil Lumps Found off the Coast of Sehwa Port, Jeju",
    "Third Officer Booked Over 422,000-Litre Oil Spill After Tanker Collision In South Korea",
    "Oil Spilled Off Jindo Reaches Jeju Fishing Grounds 100km Away",
    "Oil From Jindo Ship Collision Reaches Jeju Coast; Civilians, Authorities and Military Mobilize for Cleanup",
-   "Foreign third officer added to investigation over DLM Amber oil spill"
+   "Foreign third officer added to investigation over DLM Amber oil spill",
+   "Oil spill reaches Jeju's shores",
+   "Oil spill cleanup on Jeju"
   ],
   "hot": "seoul-ship-collision-spill",
-  "last_seen": "2026-12-29T16:50:46+00:00",
+  "last_seen": "2026-12-30T03:35:26+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1halU2YzVxYnhwUVBnTm9pUjVzZ3lEcnlvcFBnaDNPZ21ObzRHLTJsUGYtajdmX2NUa2xBOWdMQ2o1SkxsbVlSb0RHc01GazZ5QmxLTDhYX2hIckxnRVAzZmpSMTVUM0dUb1U5WGtB0gFmQVVfeXFMTUI5OG1TRkwxdF9MQXVCV2pLWkMzSXE1Zzhub2JuWTc5bjB4SU5yVFA4S256NHdwZGF3d2ttSFhuTjB0YUxnUU5pZUJkcXVfdGRIY0FDZldDZlZYSmlTNHFoelVOOGJn?oc=5",
-   "published": "2026-12-29T12:21:16+00:00",
-   "title": "Oil Spilled Off Jindo Reaches Jeju Fishing Grounds 100km Away"
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5jRzlmVTBydUhEVHpWOHZPb1pBVG14Q1drNFhOU19VcEFJX1dlWmo1Y2xFVFNnZ05rWWNGUWtLV09GelBwSHY3WEdpX245OXhJbEdmZkh5aw?oc=5",
+   "published": "2026-12-30T02:17:05+00:00",
+   "title": "Oil spill reaches Jeju's shores"
   },
   "link": "https://www.marinelink.com/news/south-korea-battles-oil-spill-two-tankers-545350",
   "names": [],
   "one_line": "Two tankers collided off the coast of South Korea, resulting in an oil spill and containment efforts.",
   "recent": [
    {
-    "published": "2026-12-29T06:47:03+00:00",
-    "source": "news.sbs.co.kr",
+    "published": "2026-12-30T02:17:05+00:00",
+    "source": "The Korea Herald",
     "trade": false
    },
    {
-    "published": "2026-12-29T05:40:07+00:00",
-    "source": "재경일보",
-    "trade": false
-   },
-   {
-    "published": "2026-12-29T11:21:12+00:00",
-    "source": "Marine Insight",
-    "trade": false
-   },
-   {
-    "published": "2026-12-29T12:21:16+00:00",
-    "source": "SBS 뉴스",
-    "trade": false
-   },
-   {
-    "published": "2026-12-29T08:29:29+00:00",
-    "source": "국민일보",
+    "published": "2026-12-30T01:40:01+00:00",
+    "source": "K-VIBE",
     "trade": false
    }
   ],
@@ -10656,7 +10641,8 @@
    "Nature World News",
    "news.sbs.co.kr",
    "SBS 뉴스",
-   "국민일보"
+   "국민일보",
+   "K-VIBE"
   ],
   "started": "2026-12-23T10:00:00+00:00",
   "title": "South Korea Battles Oil Spill After Two Tankers Collide",
@@ -11763,19 +11749,19 @@
   "eff": 52,
   "first_seen": "2026-12-27T06:05:06+00:00",
   "headlines": [
-   "‘Rusty relic’ avoids worst-case scenario as larger ship scoops it out of harbour",
    "Fate of Historic Australian Vessel Sealed with Dismantling Underway",
    "Historic Sydney Harbour ship scrapped",
    "Australia's Last Lighthouse Supply Ship MV Cape Don Lifted Out Of Sydney Harbour Over Sinking Risk",
    "Four people hospitalised after boats collide on Sydney Harbour",
-   "Boat collision injures four on Sydney Harbour"
+   "Boat collision injures four on Sydney Harbour",
+   "Photos: Floating Crane Lifts Giant Tunnel Boring Machine From Baltic Seabed"
   ],
   "hot": null,
-  "last_seen": "2026-12-30T00:39:20+00:00",
+  "last_seen": "2026-12-30T03:35:26+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdkZSUHloVWRxMEJmbmxmeTJKeXBfMVlqTGMyb3JkT2g4Vmk4V21RclRZTzhuVzVLSldYalp4dDU4cEhYTHRNY0szSkhWd3NnMzVMdElfb1BfVHhCeDdOWVpmdDBvbTB4Z2Z0OFR2VTVENC1zT1VobGpKbUtpNmJmN3FZeU9MNUhualU0LTk5TkRVd3Jha21kajBZNVQ2WGExZ2FyekJJeU8zQdIBrwFBVV95cUxNTWUtU3VfQkFraUNpMFAxLTZaOEJjM2xIbkVFRFZlMVo5c2tJelpDSUZ5RW13U3FZRDRxVFAwS2lKYUs2aUJKcVRIeU9hZ0E0LTVCM0oxSlJPcFNrblp2Yjlzc1dNbF83ek5LTk0yajV5UjhrcEpPMG83R3FrdE8xTC1mNVdlbTREMVg1RFE0N0NsN3lnTnZfc2k4WllyNl9PN1E2OW1PSTlrQjkxdXNn?oc=5",
-   "published": "2026-12-29T22:58:00+00:00",
-   "title": "Four people hospitalised after boats collide on Sydney Harbour"
+   "link": "https://maritime-executive.com/article/floating-crane-lifts-97-tonne-tunnel-boring-machine-from-baltic-seabed",
+   "published": "2026-12-30T03:19:00+00:00",
+   "title": "Photos: Floating Crane Lifts Giant Tunnel Boring Machine From Baltic Seabed"
   },
   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdkZSUHloVWRxMEJmbmxmeTJKeXBfMVlqTGMyb3JkT2g4Vmk4V21RclRZTzhuVzVLSldYalp4dDU4cEhYTHRNY0szSkhWd3NnMzVMdElfb1BfVHhCeDdOWVpmdDBvbTB4Z2Z0OFR2VTVENC1zT1VobGpKbUtpNmJmN3FZeU9MNUhualU0LTk5TkRVd3Jha21kajBZNVQ2WGExZ2FyekJJeU8zQdIBrwFBVV95cUxNTWUtU3VfQkFraUNpMFAxLTZaOEJjM2xIbkVFRFZlMVo5c2tJelpDSUZ5RW13U3FZRDRxVFAwS2lKYUs2aUJKcVRIeU9hZ0E0LTVCM0oxSlJPcFNrblp2Yjlzc1dNbF83ek5LTk0yajV5UjhrcEpPMG83R3FrdE8xTC1mNVdlbTREMVg1RFE0N0NsN3lnTnZfc2k4WllyNl9PN1E2OW1PSTlrQjkxdXNn?oc=5",
   "names": [
@@ -11792,6 +11778,11 @@
     "published": "2026-12-29T20:31:36+00:00",
     "source": "7NEWS",
     "trade": false
+   },
+   {
+    "published": "2026-12-30T03:19:00+00:00",
+    "source": "The Maritime Executive",
+    "trade": true
    }
   ],
   "score": 60,
