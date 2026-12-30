@@ -1,5 +1,5 @@
 {
- "ai_calls": 226,
+ "ai_calls": 227,
  "alerts": [],
  "blocked": [
   {
@@ -2070,6 +2070,34 @@
    "story": "none",
    "title": "Year in review: Take a look at WMAR-2 News' top stories of 2026",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "highway-accident",
+   "title": "3-Vehicle Crash Interstate 5 Freeway, Balls Ferry Road in Anderson",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "highway-accident",
+   "title": "Transport driver charged in Hwy. 11 collision",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "san-diego-boat-evasion-missing",
+   "title": "Coast Guard suspends search for person missing at sea in suspected smuggling attempt off San Diego",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "maritime-tech-research",
+   "title": "Exploring a marine diesel engine in 3D",
+   "us": false
   }
  ],
  "learned": [
