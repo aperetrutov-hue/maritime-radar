@@ -8063,5 +8063,60 @@
    "wreckage"
   ],
   "what": "Authorities have successfully recovered the black box from the wreckage of the XEJet Embraer ERJ-145 that crashed in Imo, Nigeria."
+ },
+ {
+  "alts": [],
+  "at": "2026-12-30T00:29:34+00:00",
+  "id": [
+   "airlines",
+   "frontier",
+   "laguardia"
+  ],
+  "key": "frontier-airlines-bomb-threat",
+  "kind": "arrest",
+  "niche": "FLIGHT",
+  "src": "followup",
+  "tid": [
+   "airlines",
+   "frontier"
+  ],
+  "tk": [
+   "arrested",
+   "bomb",
+   "passenger",
+   "threat",
+   "three"
+  ],
+  "what": "Three passengers were arrested following the bomb threat on the Frontier Airlines flight to LaGuardia."
+ },
+ {
+  "alts": [],
+  "at": "2026-12-30T00:29:34+00:00",
+  "id": [
+   "germany",
+   "leverkusen"
+  ],
+  "key": "leverkusen-apartment-building-collapse",
+  "kind": "arrest",
+  "niche": "ENG",
+  "src": "followup",
+  "tid": [
+   "leverkusen"
+  ],
+  "tk": [
+   "56",
+   "allegedly",
+   "authoritie",
+   "blast",
+   "building",
+   "caused",
+   "collapse",
+   "creating",
+   "identified",
+   "primary",
+   "suspect",
+   "year"
+  ],
+  "what": "Authorities have identified a 56-year-old man as the primary suspect for allegedly creating the blast that caused the building collapse."
  }
 ]
