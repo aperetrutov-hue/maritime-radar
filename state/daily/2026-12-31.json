@@ -1,5 +1,5 @@
 {
- "ai_calls": 16,
+ "ai_calls": 17,
  "alerts": [],
  "blocked": [
   {
@@ -229,6 +229,13 @@
    "story": "murray-river-boat-capsizing",
    "title": "Jarman Impey lived life in the fast lane but was not reckless, friend says",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "schooner-maine-rescue",
+   "title": "Coast Guard rescues three people aboard grounded schooner off Maine coast",
+   "us": true
   }
  ],
  "morning_sent": false,
