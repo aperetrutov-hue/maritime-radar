@@ -1,5 +1,5 @@
 {
- "ai_calls": 182,
+ "ai_calls": 188,
  "alerts": [],
  "blocked": [
   {
@@ -271,6 +271,41 @@
    "conf": 85,
    "reason": "Military hardware discovery linked to regional geopolitical tensions.",
    "title": "Suspected 1-Tonne Chinese Underwater Drone Washes Ashore In Taiwan"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Ukrainian air defences down or jam two Russian ballistic missiles, 38 cruise missiles and 310 drones"
+  },
+  {
+   "conf": 70,
+   "reason": "Seizure of vessels in a conflict-prone region often linked to shadow fleet or sanctions enforcement",
+   "title": "Iran Seizes Two Foreign Vessels In Gulf Of Oman, 39 Arrested In Major Diesel Smuggling Bust"
+  },
+  {
+   "conf": 100,
+   "reason": "Attack on a ship in the Yemen conflict zone",
+   "title": "Tanker crew refuses to reboard following attack off Yemen"
+  },
+  {
+   "conf": 100,
+   "reason": "Military strike in a conflict zone",
+   "title": "10 killed in strike on Russia's Kursk region, governor says"
+  },
+  {
+   "conf": 100,
+   "reason": "Military strike in a conflict zone",
+   "title": "Russia Hits Lviv With Kinzhal, Says Kursk Strike Kills 10 Before Truce"
+  },
+  {
+   "conf": 100,
+   "reason": "Military strike in a conflict zone",
+   "title": "Ukrainian Forces Kill 10 in Lgov, Kursk Governor Says: 15 outlets compared"
+  },
+  {
+   "conf": 100,
+   "reason": "Military strike in a conflict zone",
+   "title": "Last strikes before the New Year truce: 8 dead in Ukraine, 10 in Kursk"
   }
  ],
  "items": [
@@ -1589,6 +1624,76 @@
    "story": "aviation-accident-report",
    "title": "Spatial Disorientation and Delayed Recovery Damage Cessna 172",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "highway-accident",
+   "title": "Pacific Coast Highway Landslide (Unedited Sky5 footage)",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "maritime-tech-research",
+   "title": "Ship Rudder, Main Parts, Types & Working On Modern Merchant Ships",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "titanic-historical-reference",
+   "title": "Son of West Bromwich factory worker made a remarkable decision aboard Titanic as it sank",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "murray-river-boat-capsizing",
+   "title": "Jarman Impey Tributes: Hawthorn and AFL Mourn 31-Year-Old After Murray River Capsize",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "murray-river-boat-capsizing",
+   "title": "It's been a tragic week on Australian waterways. Here's everything we know.",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "murray-river-boat-capsizing",
+   "title": "‘Beautiful’: Ex-skipper’s tribute to AFL star",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "murray-river-boat-capsizing",
+   "title": "'Heartbreaking tragedy': AFL world in shock after Hawks star dies in boating accident",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "murray-river-boat-capsizing",
+   "title": "Tragic details of AFL star's last moments as body is recovered",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "kairos-tanker-grounding-sozopol",
+   "title": "Bulgaria’s Maritime Administration Agency begins emergency rescue operation to tow stranded tanker Kairos",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 50,
+   "story": "none",
+   "title": "Pirate group seizes fishing dhow off Somalia in new threat for shipping",
+   "us": false
   }
  ],
  "learned": [

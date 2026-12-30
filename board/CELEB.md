@@ -1,4 +1,4 @@
-# News board — Wed 30 Dec 16:30 Vilnius
+# News board — Wed 30 Dec 16:59 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -8,10 +8,10 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 45 outlets · first report 41 h ago · [news](https://news.google.com/rss/articles/CBMikgFBVV95cUxNVEFNY0Q0NV8wcllpVXl6MGNHSnlBeF9jY01uN1R3STZQZnlDallGblgtd1hLV3R1MWVxM1U1OXRTXy12M2JMUXplQk1oRTBfTFVUQjE3NnU4aHgwYm9WRW1NbkltMmtLRFdCcHZyNld3azZoTlhMYURSb21TZFFMVVVtbElYTnRFTzlMZUhQS3N2Zw?oc=5)
 - **55** 🇺🇸 **Eve Brenner death** — Famed voice actress Eve Brenner, known for her roles in 'Star Trek' and Disney films, has died at age 101.
   - Angle: Star Trek and voice actress Eve Brenner dies at 101 · Show: photos
-  - 47 outlets · first report 43 h ago · [news](https://news.google.com/rss/articles/CBMiywFBVV95cUxQRTBVdXlzQi1FVGt6Y1JfSVpxSkRhODBZSEhWUDFCQlZRSWNjYmJuRXJrWGZLSEdERG9TZDEzMmN5WnVMSWtWOGtTUXhVVzIzSi1rdU9WVmV1Zkl0T2Z5ODNuUVVpV2t4RW9IS1lNRDlPakhQMHRTaGo1OWFHaDh5V3pvdFFiTFhDNWttX2ZKTmltTER5LU5kWnZLQXNkLXhCOF9TUmxDRWxMWTZWVXhKaVVNUTFGaFc3MWd0anlzS2Z4dGdnZTVvX3dqTQ?oc=5)
+  - 47 outlets · first report 44 h ago · [news](https://news.google.com/rss/articles/CBMiywFBVV95cUxQRTBVdXlzQi1FVGt6Y1JfSVpxSkRhODBZSEhWUDFCQlZRSWNjYmJuRXJrWGZLSEdERG9TZDEzMmN5WnVMSWtWOGtTUXhVVzIzSi1rdU9WVmV1Zkl0T2Z5ODNuUVVpV2t4RW9IS1lNRDlPakhQMHRTaGo1OWFHaDh5V3pvdFFiTFhDNWttX2ZKTmltTER5LU5kWnZLQXNkLXhCOF9TUmxDRWxMWTZWVXhKaVVNUTFGaFc3MWd0anlzS2Z4dGdnZTVvX3dqTQ?oc=5)
 - **55** 🇺🇸 **Niall Horan tour cancellation** — One Direction alum Niall Horan abruptly canceled five spring 2027 US tour dates via Ticketmaster without specific explanation.
   - Angle: Niall Horan Cancels US Tour Dates via Ticketmaster Sparks Health Worries · Show: tour photos · Next: Official health update from management
-  - 3 outlets · first report 23 h ago · [news](https://www.ctpost.com/entertainment/article/niall-horan-hartford-concert-canceled-22599798.php)
+  - 3 outlets · first report 24 h ago · [news](https://www.ctpost.com/entertainment/article/niall-horan-hartford-concert-canceled-22599798.php)
 - **51** 🇺🇸 **Death of Suki Ewers** — Suki Ewers, a founding member of the band Mazzy Star known for the hit song 'Fade Into You', has died at age 66.
   - Angle: Mazzy Star Founding Member Suki Ewers Dies at 66 · Show: photos
   - 43 outlets · first report 36 h ago · YT best: Page Six 43K in 13.6h · [news](https://news.google.com/rss/articles/CBMib0FVX3lxTE1vLTF2ZGY3eVVrZmNBSG5iam5Ud1dyZElURVBtVGctWGo2MUdwaWFyM2ZnUnJ2LS00YXlUazZIaGJIN3NwZFZ2M1htWVBZRml5b19qNTNhbWN0REVndlJjUjdnQzFUNDhxcENfX2czMA?oc=5)
