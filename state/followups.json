@@ -625,7 +625,7 @@
    "airbus-overhead-bin-fire"
   ],
   "first": "2026-12-26T11:39:33+00:00",
-  "last_check": "2026-12-28T03:53:07+00:00",
+  "last_check": "2026-12-30T19:22:48+00:00",
   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1oaWNDRklmcmhEcDlmUkpqd21LTFpRaVNCT1NMNHR5enpaM0hoOUxuRGEzSUpidkpXRTRraTBsb1FMMFFYLVU0ck9KWTgyd1FJaHFyYUY4WWd5ZDhjNkJXMUtzYXFSMnlGOXVhMGJn?oc=5",
   "next": "NTSB or aviation authority report",
   "next_date": "2027-01-27",
@@ -854,6 +854,7 @@
   "added": "2026-12-29T22:32:33+00:00",
   "aka": [
    "tucson-f16-collision",
+   "tucson-f16-ground-collision",
    "tucson-f16-runway-collision"
   ],
   "first": "2026-12-29T21:28:00+00:00",
@@ -3533,6 +3534,7 @@
  "canton-small-plane-crash-landing": {
   "added": "2026-12-29T15:13:09+00:00",
   "aka": [
+   "canton-michigan-plane-crash",
    "canton-plane-crash"
   ],
   "first": "2026-12-28T23:09:33+00:00",
@@ -4148,7 +4150,7 @@
    "us-noreaster-december-2026"
   ],
   "first": "2026-12-26T20:22:00+00:00",
-  "last_check": "2026-12-28T02:25:09+00:00",
+  "last_check": "2026-12-30T19:22:48+00:00",
   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOdW9tSVRkNVhEM2NLeWNkbDNOc0tjV2lZUy0wNDRUbHZ2bEt0SUJFdnprT3JzT3lHN2trdW9GamRrLXp6a2ZZYnRvSWhUVlVqQWhYUUtaUlk0NnROQjRLb01OckRjYmtkOTBIZWRCNkgzV2NDbTZmZWR1Z0ZJcnZNTnc2SQ?oc=5",
   "next": "power restoration updates",
   "next_date": "2026-12-30",
@@ -5080,9 +5082,9 @@
  "congress-overrides-epstein-veto": {
   "added": "2026-12-18T03:03:12+00:00",
   "first": "2026-12-17T23:39:12+00:00",
-  "last_check": "2026-12-27T19:06:04+00:00",
+  "last_check": "2026-12-30T19:22:48+00:00",
   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYzdWNW82aHJWWjVPU3RPbG1SNkRHYWVyeDBkenhvOEctRUI3czVCaHlnTjlMaWdFWjctNjk0dVp4SmJtYWp1ckE1QWFwNmVLNzNuTkd3cTlQTzZkc3FmakZwS0RQSzVoSXFQYnRpTHQ0eE9TNWFIbkNrbUVqYllrbjRmZ1VMdFpMU2JFaGJBM0pBZ0hMUHFlTUlWZlloa0ZFMURoQW4ydFBXR3RzZUE?oc=5",
-  "next": "DOJ response to the lawsuit",
+  "next": "Court rulings on the DOJ's refusal to release the files",
   "next_date": "2027-01-15",
   "niche": "OTHER",
   "one_line": "Congress voted to override President Trump's veto of the Epstein files bill.",
@@ -5123,6 +5125,15 @@
     "outlets": 4,
     "size": 8,
     "what": "Epstein survivors have filed a lawsuit against the Justice Department following the congressional override of the veto."
+   },
+   {
+    "at": "2026-12-30T19:22:48+00:00",
+    "headline": "DOJ ignores Epstein files deadlines, says court battles are coming",
+    "kind": "report",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPV2JVcW53NlhNVHM2SkRoR1hqM0pjeFRybkg4UlJDeDB5T1htRlFlSDJya0l0bS1VeXl3V0xQSXNYV1lVZkJUekg2V0R5X3VBbGFCOU1TV0VibHZORDdEYVB0NEZMVm9mNlVUM3JTVWxkR2dkNmxJX0I2aTFoM3hzX2NvaXJrZXZyaE5LdmQ1VXNfclNsX1pka2lKeTN6ZUctYTBFR3lDREE5NV9EcjQzMlA4aGhpak5nVUkzSXhn?oc=5",
+    "outlets": 1,
+    "size": 7,
+    "what": "The Department of Justice has officially stated it will ignore the Epstein files release deadlines and expects court battles to follow."
    }
   ]
  },
@@ -5926,7 +5937,7 @@
  "durban-tanker-explosion": {
   "added": "2026-12-28T03:23:36+00:00",
   "first": "2026-12-27T11:05:00+00:00",
-  "last_check": "2026-12-28T03:53:07+00:00",
+  "last_check": "2026-12-30T19:22:48+00:00",
   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOdFpaNm9fUXNhdmFiYmc1Z3U5NXlSeXhGZ2VDSU13SGpSNjVoZ0JQdXZVMGF3QU5sZEpmdU1aREQwNHU5V1ZiRG9UN29TUlhFeUdoQXpxYnZHSmZPRjU4R1dpY0gxaFZSYTg5b3duNS12WnhwMXZiMHhQdmZjTFItM21HcHhJMDVxUWhDSnByYUpYaTRUcnlBazZ0WGJQeHZtb2JqNU5jZFBaejVEUnM1aThMdlV3a3dweDFjeDNaNHFscFlmalB5UjVCQ0M?oc=5",
   "next": "Highway reopening update",
   "next_date": "2026-12-29",
@@ -6101,10 +6112,10 @@
    "ecuador-el-nino-floods-death-toll-19"
   ],
   "first": "2026-12-20T05:00:00+00:00",
-  "last_check": "2026-12-28T02:25:09+00:00",
+  "last_check": "2026-12-30T19:22:48+00:00",
   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOY3dkMjAtdjFjZ2RDRVJkNEZFb1FXX1VHY1FURXJYNHAwSGxtV2o2TVk2clJUZDcteFBsMGp0QkFXWTBnX2x4OFZRRUx1X0h2WGJFd2liQ2ZtSUFoMXRFejVqbnlybXFIZEpBYlc2R0VkY21OWTlYT3J2WUZaaTRUVjZKWUNLLVZiUXd0U2d5Y1AtQlVXa3pteEZhR2hIYkhFVjJKRTVB0gGrAUFVX3lxTE9EUFBIMDROTjExSEFVSE5lcnFZRERyb19sSXNJZVhubDdmTGs3WHg4UlBFUXAzaHRzSGtsLW5GS1RfWXMtU3NGQ0ZIV1hsUGkydGtJWTJxVXpTb0J3b2tlUDV1LTNpZFZGYUo4VHBLM2VJSkotR1NoTFNSdElrTl9keW9oYmgtWFUtV05hbU5zVXE4WG00VXZ0cTdqdTZNVEp2bVpOUE9EVXZ3SQ?oc=5",
-  "next": "Death toll updates",
-  "next_date": "2026-12-28",
+  "next": "International humanitarian aid response updates",
+  "next_date": "",
   "niche": "WEATHER",
   "one_line": "At least 17 people were killed in Ecuador as El Niño rains triggered devastating landslides and floods in Esmeraldas.",
   "topic": "Ecuador El Nino floods landslides",
@@ -6117,6 +6128,15 @@
     "outlets": 6,
     "size": 6,
     "what": "Search and rescue operations are underway in Ecuador after El Nino-triggered flash flooding and landslides left at least 12 people dead and many missing."
+   },
+   {
+    "at": "2026-12-30T19:22:48+00:00",
+    "headline": "Ecuador Floods and Oil Spill El Niño: Emergency in Esmeraldas Province: Flash Update #1 (December 29th 2026)",
+    "kind": "toll",
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPS3lNS1RZejFkbzhwclVYOC14RnNadjRIMjZlZDd2ZDVpYmhpeWRNdTEtcEluQnZvaDVQN1VOZVdGeEV0a2VxS3cxX21IbTJDU29hRU5idkpTMk9qTzR5SndycWE4ZkxiSTlyVmw2ejhEM1pteFFPMmsydmd1YmdIZEgxWmxVX0YyNTFjTEtYWmZCQmFPNHJ6NG9PS0F1WGNXbDF6TWZBaVJ1VFpCVHVUdGhDYVZMVW5qQlMxdWFOU28xSzVkSW9QUzNMQTYyM3YtZUc4?oc=5",
+    "outlets": 2,
+    "size": 6,
+    "what": "The death toll from the El Niño-related floods and landslides in Ecuador has risen to 108 people."
    }
   ]
  },
@@ -8089,7 +8109,7 @@
    "frankie-valli-death-at-92"
   ],
   "first": "2026-12-21T04:00:00+00:00",
-  "last_check": "2026-12-28T02:25:09+00:00",
+  "last_check": "2026-12-30T19:22:48+00:00",
   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVU1yUXpKaG5Nc09qOVRlYkRPemJFaUFQUUNNQXRRb1NndEd3dWJZTHdoMlltbmUtWWh6Tld3MU4xenJKbFRycmQ5YTQyMDFUempxQmtTaWV1aEgzcEN3WHFuT0lXUmRpVXJVbEZpOXQ3VUtMcjBTVTJXRC13eWFBeTRsWlZXV1BMd1FLQ0IzcznSAZYBQVVfeXFMTmVxZkdIaTBSV0JWZTQ1T1lzVVRKVHdDRGMzaWFhRkx0dGpzanlUcGVWSFhmWjFvT05KQ3pUeGM1cmFhVFJzOFA2LVZEWndXcjZ0UEd3ME4yTjFja3ZIMDdDNEhiTkVLd0hCSHNhN2diOHJFY0pMNHp4am5DR1REcWJVLUt0dTdrazFXQXYwNHNlZ2ZicDJn?oc=5",
   "next": "memorial service details",
   "next_date": "2026-12-30",
@@ -8114,6 +8134,15 @@
     "outlets": 1,
     "size": 6,
     "what": "The official cause of death for legendary singer Frankie Valli has been released."
+   },
+   {
+    "at": "2026-12-30T19:22:48+00:00",
+    "headline": "Frankie Valli’s Brother Reveals the Heartfelt Request He Made Before the Singer Died",
+    "kind": "cause",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB3cHd4VmZ3cHJqZ0QwUk5oWmthV2RoUVFaRXotcm9ZN0ZJVzlFUy1qS2RVYTYyRnRrR3ZJLUhvS3FhdUhJd2pPVUl0WDF1RnU2YTM3VGlna1BhN0tRX29iZ2cyb0t4NEl2aUJndE1Tdng?oc=5",
+    "outlets": 5,
+    "size": 5,
+    "what": "The official cause of death for Frankie Valli has been confirmed as pneumonia due to respiratory failure."
    }
   ]
  },
@@ -9580,10 +9609,10 @@
  "israel-anti-government-protests-eisenkot": {
   "added": "2026-12-21T04:33:49+00:00",
   "first": "2026-12-20T06:20:52+00:00",
-  "last_check": "2026-12-28T02:25:09+00:00",
+  "last_check": "2026-12-30T19:22:48+00:00",
   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUW1hZGNSV1RaNVdiSlk3QmUzUC1peF9aMmNzWGN1MWxMYnpsdmM5MkV1SEJ1RXg0c2NfWXZ6ZnY2Qk9WWDgzUElNZ1E5Z0hSQ0dWNkdYTFR4WV85TVZMVTNtczc0eC1LdHRqLU9wRVhEUFBKMUY3Z3dUREsybHVpVUh1UQ?oc=5",
-  "next": "Court hearings for the arrested protesters",
-  "next_date": "2026-12-29",
+  "next": "Internal police investigation results",
+  "next_date": "",
   "niche": "ROAD",
   "one_line": "Thousands gathered in Tel Aviv for Israel's biggest anti-government protest under Prime Minister Eisenkot, which turned violent and drew official condemnation.",
   "topic": "Thousands protest in Israel against new government",
@@ -9633,6 +9662,15 @@
     "size": 8,
     "tg": "2026-12-28T02:25:09+00:00",
     "what": "Authorities reported that 100 people were arrested and 74 individuals were injured during violent anti-government protests in Tel Aviv."
+   },
+   {
+    "at": "2026-12-30T19:22:48+00:00",
+    "headline": "Israeli Tycoon Drorit Wertheim Involved in Funding for Anti-Government, Pro-Netanyahu Protests",
+    "kind": "report",
+    "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNaWRnZ01fYmVxS2xvZFpyeXYyZHJZSl9pWXVmbk5XNllZZTlteGdCWGR3ci1xYzEyc2RPZHpMSHRwcGQ1LVp5X2VVeDRlR3g0dWJkOFNnZGpzYnFoN1JETGVHaEFrT2RhblhKTWh4dXF4b3cyY3hITmIwUlYtQmNSalVXZzBRM3YzLTNYUXFoNURYODVHY08wX0VKd1E4Rm9wWGE5SG9JcFhrWEkydVRFYWtrN1ZsaXRRSVBMX2lfdTBSX0dZeTA2d0cxbmVqT1FzSXFFYktnTF9hNFoxVGx3NmVidFFSYjctY2tXNVZ0anhRT1d6NGhDbzZMYklYN3BaanRWVzdqVFR5WUIyYkVMa1NwR3JOcE0?oc=5",
+    "outlets": 2,
+    "size": 4,
+    "what": "Israeli police have faced scrutiny after reports emerged of a 16-year-old girl being strip-searched following her arrest at an anti-government protest."
    }
   ]
  },
@@ -12135,11 +12173,11 @@
   ],
   "first": "2026-12-28T05:13:33+00:00",
   "last_check": "2026-12-28T08:47:07+00:00",
-  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVGhZcVQzd1lkTC1mNUFVcXNZeGRuR1VmNGxJVWd3blpFRlhLVHZPTTM5b2xFRXlxd1NPT2NWaEVySEJxX0VkYndGV2VsT0tvRU9EU0lpQWlHZW95VnYya20xcUlKMTF2WG1XQWlGUU9jUXk4LTJ4RVBaTWpUdFVvVHpUM0s4SHlXR01ySUtvR3M4VzF3bjFrMlFaMFRDTVhncXVlUXdPeWV4R1ZLS2c?oc=5",
-  "next": "official cause of blast",
-  "next_date": "2027-01-15",
+  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQXdKTmNFX1c5dmU0T3g4LXFVNXNsUmU1MUZ1b2tvemM1VGtaZUFvVklmbWo0QWhqVzMwMzBSamlUNGxGQ2VnMmV5aVl5Qy02RXVlM1lNWG1yVVhyWUx2c2dvQnpYdEl1blpLM1ZCbTVrbm8yWnd6cE5tUFRyRm1vdmpzN0lvMGZYbi1razZQUDg?oc=5",
+  "next": "investigation results",
+  "next_date": "2027-01-10",
   "niche": "ENG",
-  "one_line": "The death toll from a building collapse in Leverkusen, Germany, has risen to 8, with authorities suspecting an intentional explosion.",
+  "one_line": "The death toll from a building collapse in Leverkusen, Germany, has risen to eight as police investigate the incident.",
   "topic": "Leverkusen building collapse",
   "waves": [
    {
@@ -12699,12 +12737,12 @@
   "added": "2026-12-28T12:12:16+00:00",
   "first": "2026-12-25T07:43:14+00:00",
   "last_check": "2026-12-28T12:41:19+00:00",
-  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNOEo4Y1BVN0ozRjZxcTJacms4OVExZ09rMi1zZ1oxNndDaXp3VVpvZ0h3bDJucDhIY1ZVbXgyS0wyZlUtTzF3ZWlDbkpKa2pXYXFrLUQwOGswajZMZTJyS2RVSTVwLW1uOVJLdi1hb2xHalRmX0o0cnEzVG8ydU05S1ItNVhQMkhoVk9adk9vM29wT25VYjdXVllOeTRFRldRLXdab29TLU1SSFFvQ1poZXpB?oc=5",
-  "next": "court hearing",
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObUQ5NWhXc3kxWlhhY1pOakNORGVLUURoUE5mVlFXWnhCbzh6aXE1aXFOczlqRnQzZms0WTFEamh2SDF5ZllXd3BWYzdwXzhkQ3F6TnI0bkVNa1BDWU1Kd1RHTWdnTDlVczNtbmdkaWdqNWhZLUNKZWdIQldUNmQwbkdycHFYWmR2SHdjN2JOZzBxQjhtenNObExWM0hadFctbG5DeDVn0gGzAUFVX3lxTE9ldDJCc010aTJES2lZbnpZdVhfVTRuTHhObUx3SnRGWUFRRVROX3lxVlNXLVdGMlBvbVVWN2Q4N1RzRkNpZl8zNUh6RlAzekg4SHJLeVF1QkwwaWMwWmVrcy1sSENBWXZQaWlXT2hseUJLNUNqWHV1SXRaeEJ1bHQydHlpRTFqbnQtbVdqYUtnRjVEbjEyQjJPUnE5S1Y4dzBGZmxfdzl3V0JBOTZMRmtLQXdr?oc=5",
+  "next": "Further arrests and rescue updates",
   "next_date": "2027-01-02",
   "niche": "ENG",
-  "one_line": "Four individuals, including a local official, have been arrested following an illegal coal mine blast in East Jaintia Hills.",
-  "topic": "Meghalaya mine blast arrests",
+  "one_line": "Police made a fourth arrest in the Meghalaya coal mine blast case that left 8 dead, while search and rescue operations continue.",
+  "topic": "Meghalaya coal mine blast arrests and rescue",
   "waves": [
    {
     "at": "2026-12-28T12:41:19+00:00",
@@ -14317,7 +14355,7 @@
  "nj-nor-easter-emergency": {
   "added": "2026-12-28T02:54:20+00:00",
   "first": "2026-12-27T21:10:55+00:00",
-  "last_check": "2026-12-28T02:54:20+00:00",
+  "last_check": "2026-12-30T19:22:48+00:00",
   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdHg3OUNIMWVFNGpoblVkczdzQlBfSGo5T1BNR1FKT2thZHFTczJrTXVOZ3RWV2VzYlFNWDVkRWRhcFIxMlR5QVg4ZG5HamV2dE1USFpiWmtuTjk0VEtSVE1JdFhKNW9kSTV0cTlzV210VFhEOWpiN2JqanFWaXlKTmpGekJVUnZBUU5tZGNiWDlhdjlTM2dObDNUZlJjRTdKcm0yZDU0TE1aLUplOUVIaU1YaFZydDQ?oc=5",
   "next": "storm landfall",
   "next_date": "2026-12-28",
@@ -19786,7 +19824,7 @@
  "somali-refugee-deportation-minnesota-backlash": {
   "added": "2026-12-21T01:53:17+00:00",
   "first": "2026-12-19T04:21:09+00:00",
-  "last_check": "2026-12-28T01:56:13+00:00",
+  "last_check": "2026-12-30T19:22:48+00:00",
   "link": "https://youtu.be/rYBHnp6Zi_U",
   "next": "protests and legal challenges",
   "next_date": "2026-12-28",
@@ -20656,8 +20694,8 @@
   "last_check": "2026-12-30T18:53:41+00:00",
   "link": "https://youtu.be/n7hRRG0qAB8",
   "niche": "WEATHER",
-  "one_line": "Travelers are trapped on Donner Pass as an 80 mph whiteout blizzard hits the Tahoe region.",
-  "topic": "Tahoe blizzard",
+  "one_line": "Travelers in Tahoe were warned that rescue crews may not reach them during an 80 mph whiteout blizzard.",
+  "topic": "Tahoe blizzard and travel warning",
   "waves": []
  },
  "tallmadge-plane-emergency-landing": {
@@ -21558,7 +21596,7 @@
  "united-flight-attendant-lands-plane": {
   "added": "2026-12-26T11:12:24+00:00",
   "first": "2026-12-25T16:03:15+00:00",
-  "last_check": "2026-12-28T02:25:09+00:00",
+  "last_check": "2026-12-30T19:22:48+00:00",
   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMWpBSUM1eU9WWlVnRzNhZHp3ZTlxTVVTS3lNR2VERWwxV1ZUbTJLOXR5djloNDQyVnEzOWxpbHRJalF5Z3pLYTRfdkhzYldsZWpUdFgzQlluYXhvT2dvTzItazR5dEVrTnczZXJsN3JTZ1BvdkZFMnZBTWVfZF9fbFJEQUp2QVhTY0dzTGFNZXExbHdNTml3cmdmazNFY2FqVFE?oc=5",
   "next": "NTSB preliminary report",
   "next_date": "2027-01-25",

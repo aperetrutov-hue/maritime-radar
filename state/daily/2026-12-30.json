@@ -1,5 +1,5 @@
 {
- "ai_calls": 240,
+ "ai_calls": 248,
  "alerts": [],
  "blocked": [
   {
@@ -471,6 +471,11 @@
    "conf": 100,
    "reason": "Directly linked to Iranian attacks on tankers and shadow fleet operations in a conflict zone.",
    "title": "Vast Network of Gulf Oil Transfers Shifts to Evade Iran Attacks"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Gulf Market Gain Despite Continued Shipping Threats"
   }
  ],
  "items": [
