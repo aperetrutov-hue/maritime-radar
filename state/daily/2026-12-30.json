@@ -1,5 +1,5 @@
 {
- "ai_calls": 68,
+ "ai_calls": 69,
  "alerts": [],
  "blocked": [
   {
@@ -523,6 +523,20 @@
    "score": 10,
    "story": "highway-accident",
    "title": "Multiple lanes blocked after deadly I-80 crash",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "aviation-accident-report",
+   "title": "Bomb threat aboard LGA-bound flight",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "titanic-historical-reference",
+   "title": "A new headstone honoring two unknown victims of the mysterious 1934 SS Morro Castle fire was revealed at a cemetery in Neptune, N.J., according to News 12 New Jersey. The major tragedy killed 137 people on board and to this day...",
    "us": true
   }
  ],
