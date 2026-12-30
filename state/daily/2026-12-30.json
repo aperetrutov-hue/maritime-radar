@@ -1,5 +1,5 @@
 {
- "ai_calls": 221,
+ "ai_calls": 226,
  "alerts": [],
  "blocked": [
   {
@@ -426,6 +426,31 @@
    "conf": 70,
    "reason": "Involves military strike/operation against a cartel, which is an armed conflict scenario.",
    "title": "American held captive by the Cártel Jalisco Nueva Generación freed by Mexican military"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Iran’s Revolutionary Guard Navy Says 2 Tankers Caught Fire In Strait Of Hormuz"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Iran reasserts control over Strait of Hormuz"
+  },
+  {
+   "conf": 60,
+   "reason": "migrant interception in conflict-affected region",
+   "title": "Italian report: Libya intercepted more than 30,000 migrants in 2026"
+  },
+  {
+   "conf": 100,
+   "reason": "military strike in active war zone",
+   "title": "At Least 15 Killed in Ukrainian Strike on Kursk Region"
+  },
+  {
+   "conf": 100,
+   "reason": "US military operations in conflict zone",
+   "title": "U.S. Marines Demonstrate Long-Range Military Reach Near Red Sea With Nighttime MV-22B Osprey Refueling"
   }
  ],
  "items": [
@@ -1996,6 +2021,55 @@
    "story": "yacht-tender-collision-fatality",
    "title": "Woman dies after collision with tender towed by 44m yacht Muchos Mas",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "georgia-flooding-douglas",
+   "title": "Big Sur Flood Messages Extend Across California Bays",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "san-diego-boat-evasion-missing",
+   "title": "Coast Guard Ends Search for Missing Passenger off San Diego",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "island-photographer-sailing-journey",
+   "title": "Man lived completely alone on a Mediterranean island for 32 years after his catamaran broke down while sailing nearby",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "ship-sunk-as-reef",
+   "title": "Ship sunk to help South Australia's reefs recover after algal bloom coming alive",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "schooner-maine-rescue",
+   "title": "Aging, Proud Maine Schooner Sinks In Gale Coastal Storm, Likely Not Salvageable",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 70,
+   "story": "murray-river-boat-capsizing",
+   "title": "Australian rules player Impey dies in boat accident",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "none",
+   "title": "Year in review: Take a look at WMAR-2 News' top stories of 2026",
+   "us": true
   }
  ],
  "learned": [
