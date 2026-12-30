@@ -518,10 +518,10 @@
   "first": "2026-12-28T19:47:26+00:00",
   "last_check": "2026-12-29T05:38:01+00:00",
   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOa0o2dFdVSGZSVHhUMGlVaWwydWU5RXdocTlYLWpXWFhKYmNYejNHVUxycFk2cjVuc0tDMGRLdDhJT1otWFJfTlJMZWhlLVlub08wVlUyY1hqUWlkeHNEdGNZTGNPV3VVMkpZRWlEcE5LN3lmUWNwRWM3aUJtdW9ObXhLUnhQb1Q1emdaY0ctaEVGR051cFdoaUV0aw?oc=5",
-  "next": "NTSB or FAA investigation report",
-  "next_date": "2027-01-30",
+  "next": "Official security investigation results",
+  "next_date": "2027-01-05",
   "niche": "FLIGHT",
-  "one_line": "An Air France flight was grounded at Miami International Airport following a security threat.",
+  "one_line": "An Air France flight to Miami was grounded following a security threat and FAA intervention.",
   "topic": "Air France Miami security threat",
   "waves": []
  },
@@ -2539,7 +2539,7 @@
   "first": "2026-12-29T02:23:35+00:00",
   "last_check": "2026-12-30T02:26:55+00:00",
   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPckdST29RVWxsdUZYd1RfakVnVF9zWnpmbTkyV0h2VGY2NWE4Q2VhQnlMa2Rhb0NoS0RTRlZ6LU0xdkx0YTQybGw2MFhDNzkzNjFmQmh0R0J5U3lxSVlrNk9GX3FKczVmcnBITzk3Y3hnZlVLaUFLREg2Umg1bTVXOHdob09qNlA3TjRWZDdQVHJ0X2NMZUdVY2ZNU3lHUkUyaEhUdy16bkF0RVpKaG1VelBpSWFVRVI0R0RNSjlXcF9nWkVvODZ2RFJiVQ?oc=5",
-  "next": "Massport safety inspection report",
+  "next": "Massport safety review",
   "next_date": "2027-01-15",
   "niche": "ENG",
   "one_line": "A jet bridge collapsed at Boston Logan Airport, causing damage to a JetBlue Airbus A320.",
@@ -4208,6 +4208,18 @@
   "niche": "WEATHER",
   "one_line": "A powerful nor'easter left thousands without power across the DMV and Northeast.",
   "topic": "Christmas 2026 nor'easter",
+  "waves": []
+ },
+ "christmas-noreaster-power-outages": {
+  "added": "2026-12-30T04:24:18+00:00",
+  "first": "2026-12-29T11:15:00+00:00",
+  "last_check": null,
+  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZktfS0FUbUtRSl9RaFU4THRMdE8tcWJTeFhhRl9hZWtvUVYycFlKLXpCd2JmcGc2aWxhWms3NGR6NnNzV2FZUy0wS0YwX1NKS0JadmRNMVAweE9LekxPODRuSnkxUmhWSXVGWUtNZ1cwTHFpSnRaVzhKMDNZNWZSd3FhWXR1WlJhLWlZSVgyT1E4alY4RkJRLWRDbXJfUWVmWUp5YmNPcVdhRFo50gGyAUFVX3lxTE5BaHQyb2tGMDVKSkFwYWgyVmFUS3ZTbmk0ZjFkOTBYNjg3dC13dlE5ek5nb0swTFRja2NEMFZoUm84SHJGcUlxdkwtcnRFUENvQ19ielJpUEtPdEJ3NWg3bE1kTnlSVTB6Qk1UWWxZZlZ0cV80aUlJUXVzV3RsRnA5bVc2bDh6MzRIT0lEb05zUzhXdlJmMWNuMWVSRXluRnZuYkdWSXh2WjF5eHp2bmhWRWc?oc=5",
+  "next": "Restoration updates",
+  "next_date": "2027-01-02",
+  "niche": "WEATHER",
+  "one_line": "At least 6 people are dead and over 570,000 remain without power in the Northeast following the nor'easter.",
+  "topic": "Northeast nor'easter impact",
   "waves": []
  },
  "christmas-storm-2026": {
@@ -8172,11 +8184,11 @@
   ],
   "first": "2026-12-28T06:58:06+00:00",
   "last_check": "2026-12-28T22:56:45+00:00",
-  "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOdzd3WE4zT09aUnBCakhvMVJCOXNxY2hzd3E4b05Ha3Zwck9mRWRtMXNTaDludmE5bDNPbUptc29ETml1QjZnbS04OTlZdXhnc0J5TmhkcTBOWE5zRnNsRk5abjhhbEVtYTNoR3RXeHJ1NWlYcXRZdzVBOUZ6MjF5RUVkUW82amdRVEI4SHp6blBRdFdmdmc2WC14ZkI0bGtJMm82VmNsX3o1emQweTB1enRua25BakswdVdIUGhBWXFDdE1nWjZqa09xYmJHU20yU0RfRmd3UGZiMU9IS0FqUGY5LWgyZ0tkMzNCamh2UHpCXzBNdWM4?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZkRoT0JpQkdSakN2ci15XzJzLW5udVpUX3NWdTVtYU9tQlNZMTR0VFZxOXFBVTM4Y3hIaG5EYUFWYmJwZ3NnaHZFdlQxSDdDYjB2WU5sVy1fb0ZlcXJ4Mk03aTRqTllPQkpnLTZ2d01sUnY2blJIOWtLTVRITy02RWx4VlBYUE1ESEI0YjdBV2NIYU9ydWluZDNDcUI3Vm5Edlp0Zm5WeFhBSmY2OUhlNldPZ25VaWJXeTlSLWVR0gHDAUFVX3lxTFB0Z1liYVNmYkVqZU5UQ0E2dHFESWpUT2gyMC1UWDFfajdPbXlqbUItc3VWUjllSUQ1M3EwOGxqYkNuY0RNQk1tMzNRWDEzSG5oT0liYkNwemJPNDFPZWFTdEdHbG5iM0NzSHRuc0ZJaVlRelJGQy1EdjlRWkhLNm4zaGNVLVZSblQyZHR3WVB2MHFpUXEwN09Cal9LcjhQODBxZk1BVzBpZkwzLVd3V0YwempsdlA1R2dsSTJVdHpfaGFTOA?oc=5",
   "next": "Search completion",
   "next_date": "2026-12-31",
   "niche": "ENG",
-  "one_line": "Rescuers are searching for six people missing after a building collapsed in Germany.",
+  "one_line": "At least two people are dead and several remain missing following a residential building collapse in western Germany.",
   "topic": "Germany building collapse",
   "waves": [
    {
@@ -10091,6 +10103,18 @@
   "topic": "Kilauea volcano eruption",
   "waves": []
  },
+ "kilauea-lava-record": {
+  "added": "2026-12-30T04:24:18+00:00",
+  "first": "2026-12-29T06:12:48+00:00",
+  "last_check": null,
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNeC16SlJJdUZlVHpJNnBMOU1TdlZaWWhycG5uZ1ROYzhOR0Y0cVNGQnJrMzI2eDRkWTFBOFZSNDZCQUoteFZUeVlZVDB0bFdqOG1jVUZacEt4cjJaTlF2eDhxMXQ0b0tnNTNIUXF1SlB5dGhudUdINzNCR3VjdEZhbFMxQ25QMUNGMXVERkxWZC0yYktGbVhwTkp5UTlTWW9MclHSAacBQVVfeXFMTzVfWVlVNWdUcEFFNmhNaGtveE5sc0JUekoydnZNYS1wZ2YwQWpKVUozRUZiaFM4aTVrclNsYU9zSFlCUWxkeHNRTDRkYXlURklLRFppZmpiT3JHbkZ0Y0EzbERWSWVsOEJqZ09kQUZDNUZobFludVdUZGgxWWFpdEZHa21BVGc2UWVwVVdxdFFfbUY3ZnZuUzNrbDJBblhWZjloaFBmcW8?oc=5",
+  "next": "USGS eruption update",
+  "next_date": "",
+  "niche": "DISASTER",
+  "one_line": "Hawaii's Kilauea volcano has set a record for peak lava-effusion rate during its 59th eruptive episode.",
+  "topic": "Kilauea volcano eruption",
+  "waves": []
+ },
  "kilauea-volcano-eruption": {
   "added": "2026-12-14T10:29:55+00:00",
   "first": "2026-12-14T05:53:55+00:00",
@@ -11783,11 +11807,11 @@
   ],
   "first": "2026-12-28T05:13:33+00:00",
   "last_check": "2026-12-28T08:47:07+00:00",
-  "link": "https://www.reuters.com/business/media-telecom/german-police-suspect-deliberate-blast-after-deadly-building-collapse-2026-12-29/?taid=6b3443a7ee45b30001e0413a&utm_campaign=trueAnthem:+Trending+Content&utm_medium=trueAnthem&utm_source=twitter",
-  "next": "forensic investigation report",
-  "next_date": "2027-01-15",
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbXROYlJ2aEdsOFdxVXZzRldmb2RsUnFPRnR5Y0p4MHFsdDNLYjBHVlpES25adlhuWHpTaUY2aFB1aXNjM25teHIwLXNjM01sX2pHMGZJMTMyQlVnMUlGSFNCeHM3ZmoxZG50V2ZOSWE3WlhyaXY5dG1PSTRiSUJ4a3UxRjNHQXd1bXB6YW5Xejl1anZDcU1NYzB0c0ZEamPSAZ8BQVVfeXFMUDlwejlhMGlHdFNMX2szbUZGbVFNczlvLU1TSWNwMnFlZEw5SmZuTFF1WjBuOGVkbS0tdmlHN0o5b0dLOXNGbUdrbk5VY1RPczJYSlJCRE9mUFMtWjhUUGROZnozMjBrM0JMWmxhLXhSWFVzRTNFQ2JwSUNsbW5NTlhwaGh3WUo3dTJkcFdoZzZkTXU2QWtNTUhWXzBWS0U4?oc=5",
+  "next": "Recovery of missing persons",
+  "next_date": "2026-12-31",
   "niche": "ENG",
-  "one_line": "A residential building collapse in Leverkusen, Germany, left at least two dead, with police investigating a possible deliberate blast.",
+  "one_line": "Two people are dead and several remain missing following an apartment building collapse in Leverkusen, Germany.",
   "topic": "Leverkusen building collapse",
   "waves": [
    {
@@ -15126,7 +15150,7 @@
  "our-california-levee": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-12-01T00:00:00+00:00",
-  "last_check": "2026-12-29T22:03:02+00:00",
+  "last_check": "2026-12-30T04:24:18+00:00",
   "niche": "ENG",
   "one_line": "California levee broke during the record 2026 El Nino storms",
   "ours": true,
@@ -15187,7 +15211,7 @@
  "our-flagler-biplane": {
   "added": "2026-12-18T16:25:32+00:00",
   "first": "2026-12-01T00:00:00+00:00",
-  "last_check": "2026-12-29T22:03:02+00:00",
+  "last_check": "2026-12-30T04:24:18+00:00",
   "niche": "FLIGHT",
   "one_line": "biplane crashed upside down in the surf at Flagler Beach, Florida",
   "ours": true,
@@ -15351,7 +15375,7 @@
  "our-jeju-air-2216": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2024-12-29T00:00:00+00:00",
-  "last_check": "2026-12-29T22:03:02+00:00",
+  "last_check": "2026-12-30T04:24:18+00:00",
   "niche": "FLIGHT",
   "one_line": "Jeju Air flight 2216 belly landing and mound crash at Muan",
   "ours": true,
@@ -15361,7 +15385,7 @@
  "our-jfk-el-al-crj": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-12-15T00:00:00+00:00",
-  "last_check": "2026-12-29T22:03:02+00:00",
+  "last_check": "2026-12-30T04:24:18+00:00",
   "niche": "FLIGHT",
   "one_line": "towed El Al 787 struck a Delta Connection CRJ-900 at JFK",
   "ours": true,
@@ -15371,7 +15395,7 @@
  "our-key-bridge-dali": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2024-03-26T00:00:00+00:00",
-  "last_check": "2026-12-29T22:03:02+00:00",
+  "last_check": "2026-12-30T04:24:18+00:00",
   "next": "Court proceedings and settlement disbursement updates",
   "next_date": "2027-01-15",
   "niche": "BOAT",
@@ -15394,7 +15418,7 @@
  "our-laguardia-ac8646": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-03-22T00:00:00+00:00",
-  "last_check": "2026-12-29T22:03:02+00:00",
+  "last_check": "2026-12-30T04:24:18+00:00",
   "next": "Federal disciplinary hearings or further NTSB findings",
   "next_date": "2027-01-15",
   "niche": "FLIGHT",
@@ -15522,7 +15546,7 @@
  "our-learjet60-greenacres": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-11-01T00:00:00+00:00",
-  "last_check": "2026-12-29T22:03:02+00:00",
+  "last_check": "2026-12-30T04:24:18+00:00",
   "next": "Final NTSB accident report",
   "next_date": "2027-06-01",
   "niche": "FLIGHT",
@@ -15648,7 +15672,7 @@
  "our-maine-silo": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-12-01T00:00:00+00:00",
-  "last_check": "2026-12-29T22:03:02+00:00",
+  "last_check": "2026-12-30T04:24:18+00:00",
   "niche": "ENG",
   "one_line": "sawdust silo explosion at Robbins Lumber, Searsmont, Maine, 3 dead; OSHA settlement terms and the State Fire Marshal final report still to come",
   "ours": true,
@@ -15658,7 +15682,7 @@
  "our-mh370": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2014-03-08T00:00:00+00:00",
-  "last_check": "2026-12-29T22:03:02+00:00",
+  "last_check": "2026-12-30T04:24:18+00:00",
   "niche": "FLIGHT",
   "one_line": "Malaysia Airlines MH370 new seabed search by Ocean Infinity",
   "ours": true,
@@ -15668,7 +15692,7 @@
  "our-new-orleans-riverboat": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-11-20T00:00:00+00:00",
-  "last_check": "2026-12-29T22:03:02+00:00",
+  "last_check": "2026-12-30T04:24:18+00:00",
   "niche": "BOAT",
   "one_line": "riverboat capsized in New Orleans, cofferdam and airbag salvage",
   "ours": true,
