@@ -1,5 +1,5 @@
 {
- "ai_calls": 257,
+ "ai_calls": 262,
  "alerts": [],
  "blocked": [
   {
@@ -501,6 +501,26 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Strike near Strait of Hormuz leaves vessel on fire"
+  },
+  {
+   "conf": 100,
+   "reason": "Military strike in an active conflict zone",
+   "title": "15 killed in Ukrainian strike on town of Lgov in Russia's Kursk region"
+  },
+  {
+   "conf": 80,
+   "reason": "Geopolitical tensions affecting maritime routes",
+   "title": "MSC Seaside Drops New Year’s Eve Port Amid Cuba Tensions"
+  },
+  {
+   "conf": 70,
+   "reason": "Submarine warfare analysis",
+   "title": "Editors' picks for 2026: 'Australian research is helping China’s submarine warfare capabilities'"
+  },
+  {
+   "conf": 90,
+   "reason": "Possible military or hostile projectile attack",
+   "title": "Vessel Hit by Unknown Projectile off UAE Coast..."
   }
  ],
  "items": [
@@ -2316,6 +2336,118 @@
    "story": "coast-guard-missing-person-search",
    "title": "San Diego Coast Guard Search Ends, Passenger Still Missing",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "none",
+   "title": "Go With the Flow - Part 4: Proper Use of Current Can Lead to Savings in Time and Money",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "none",
+   "title": "Star Voyager returns to Hong Kong for Spring 2027 cruise season",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "abandoned-ship-wages",
+   "title": "Seafarers Abandoned After Aging Bulker Detained in Kenya",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "georgia-flooding-douglas",
+   "title": "Brantley County issues voluntary evacuation as Satilla River flooding closes roads",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "none",
+   "title": "Hit-and-run crash at Northside Hospital, Atlanta GA",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "none",
+   "title": "Injury crash blocks I-787 SB ramp from Empire State Plaza, Albany NY",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 5,
+   "story": "none",
+   "title": "Commercial sprinkler alarm at office high-rise, Atlanta GA",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "none",
+   "title": "What to expect from security at Seattle Center during New Year's celebration",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "coast-guard-rescue-operation",
+   "title": "Cooktown marine rescue volunteers join MRQ",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "uss-batfish-muskogee-oklahoma",
+   "title": "A 2,500-ton Navy submarine was nudged 20 miles to a New Jersey riverbank by a tugboat to become a museum, and more than 50 years later she can't get back out, because the river silted up around her and 10 feet of water got in through her open hatches",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "none",
+   "title": "Historic Lightship to Return to Swansea Following Restoration",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "none",
+   "title": "Year in Review: The most unexpected headlines of 2026 (some of them topless)",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "none",
+   "title": "+*【TOTALSPORTEK】 Arsenal vs Fulham live Stream fREE 30 December, 2026",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "schooner-maine-rescue",
+   "title": "Nor'easter leaves schooner Roseway underwater in Maine",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 40,
+   "story": "abandoned-boat-recovery",
+   "title": "Sun, Sand and a ‘Shipwreck’: Pompano Beach Boat Removal Draws Applause from Beachgoers",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "none",
+   "title": "Shanghai improves access to weekend cruises with new exit-entry services",
+   "us": false
   }
  ],
  "learned": [
