@@ -1,5 +1,5 @@
 {
- "ai_calls": 132,
+ "ai_calls": 125,
  "alerts": [],
  "blocked": [
   {
@@ -1065,10 +1065,17 @@
   },
   {
    "breaking": true,
-   "score": 75,
-   "story": "seoul-ship-collision-spill",
-   "title": "Cormorant Covered In Oil After Tanker Collision",
-   "us": false
+   "score": 20,
+   "story": "highway-accident",
+   "title": "Medical assistance on Schuylkill Expressway at Ferry Ave exit, Philadelphia PA",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "local-fire-accident",
+   "title": "Massive tree damages home during winter break, student uninjured",
+   "us": true
   }
  ],
  "morning_sent": true,

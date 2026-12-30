@@ -529,11 +529,11 @@
   "added": "2026-12-29T05:38:01+00:00",
   "first": "2026-12-28T19:47:26+00:00",
   "last_check": "2026-12-29T05:38:01+00:00",
-  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOa0o2dFdVSGZSVHhUMGlVaWwydWU5RXdocTlYLWpXWFhKYmNYejNHVUxycFk2cjVuc0tDMGRLdDhJT1otWFJfTlJMZWhlLVlub08wVlUyY1hqUWlkeHNEdGNZTGNPV3VVMkpZRWlEcE5LN3lmUWNwRWM3aUJtdW9ObXhLUnhQb1Q1emdaY0ctaEVGR051cFdoaUV0aw?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPVkZfQ1ZBYnRMQThLSUR6S1FTbkZyUWstUHlmakU1d0xXNlR3dk9HLUIyM0VJNmJiMi12NFMtVXpMUU1kYTJmdTVwc2N4OW1KRHMwNy1oa0NwelBYMTJWQ29DeE5mSGVURm9LbHBNV1NSbHlxb0pUeTBPWDZFdHBwSzNqaERBbzNyaVZwUUxZSUQ3R1RrRDBaWjlkWDBhRUVjZGZTQ3pVak15OHRyUG9OMnpSN1lNR1Z3am5wR2RZUUlxcnpO0gHYAUFVX3lxTE1XMExsMFBzX3ZBUUI0djVwZlRKVUNlXzBPWjFkaFdzbHQ2bFlQR1E5Mm9Mam1xcmo0dkk5cmRkRndoQ2FISlJ1NlQtUEdya1g5cVQyVl84QUhsaEtnelJkQk90Um4zc2M2dmFtUi05NzRzVF9FTE05Nk9mZGtMTE8tdG9Tc3lqZXdXQ0lna1VkOFVRSXJ3V1lvS1B2R2FpeEFGTHZMS1VjTzJISDRRM3pMdFlucnlHUnVOVkVpM0RuWWhJNmRUUGlRVkNxd3luc1ROWFpRemZucA?oc=5",
   "next": "FAA investigation report",
   "next_date": "2027-01-29",
   "niche": "FLIGHT",
-  "one_line": "An Air France flight to Miami was subjected to a security sweep following a potential threat.",
+  "one_line": "An Air France flight was subjected to a security sweep and FAA ground stop at Miami International Airport due to a potential threat.",
   "topic": "Air France Miami security threat",
   "waves": []
  },
@@ -2410,6 +2410,28 @@
    }
   ]
  },
+ "bay-area-storm": {
+  "added": "2026-12-30T09:33:02+00:00",
+  "first": "2026-12-30T07:30:00+00:00",
+  "last_check": "2026-12-30T09:33:02+00:00",
+  "link": "https://www.ktvu.com/live-blog/news/bay-area-storm-updates-san-francisco-streets-close-because-flooding",
+  "next": "Damage assessment and power restoration reports",
+  "next_date": "2026-12-31",
+  "niche": "WEATHER",
+  "one_line": "A powerful storm has caused widespread flash flooding, road closures, and power outages across the San Francisco Bay Area.",
+  "topic": "Bay Area storm flooding",
+  "waves": [
+   {
+    "at": "2026-12-30T09:33:02+00:00",
+    "headline": "Bay Area storm: Heavy rain, damaging wind and coastal flood warning",
+    "kind": "report",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNN0lyNVhkRXRlR0pNTmJJZDNhSi14TWpxamxNZnhKZk9fZFpxd2RONjlzR2ZWN0lONDAxREx4c01ZX054MDhTWGJyLUpWYzkzRU9oMHEwcUtEUnp2a2E4Vnk3SnMtLU1GdXBUTzEzUUVPczJvU3JmRlF5Z2ZzZzlCNDZUOURUWUNvZ09kRDYzbTZDbV9zb3VldtIBoAFBVV95cUxNb05iaktub3FrbHRJMmw1RHFTbG1MaE5URlFSd3JMa2xLcGJxekoxbmtxclJjYS1wSFFvWVNDd0xEUm1uOHNyVE1zaWEtZDhfb0R5ZzhHS2lrQnJ0V0hDRElubnFSdkxKZldSQldfMFhpWXMzNXFqdmJWQm4tWlQwaFZtZXprS19JLXpNSVRRZGVpdWxpREE3eEhvR3Zjb0pP?oc=5",
+    "outlets": 7,
+    "size": 7,
+    "what": "The National Weather Service has issued a flash flood warning for the Bay Area extending through early Wednesday due to ongoing heavy rainfall."
+   }
+  ]
+ },
  "baytown-train-derailment": {
   "added": "2026-12-29T02:21:30+00:00",
   "first": "2026-12-28T16:19:00+00:00",
@@ -3381,7 +3403,7 @@
  "california-winter-storm-warning-snow-yosemite": {
   "added": "2026-12-19T11:55:32+00:00",
   "first": "2026-12-18T19:51:36+00:00",
-  "last_check": "2026-12-27T08:51:02+00:00",
+  "last_check": "2026-12-30T09:33:02+00:00",
   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9iNUJFeXdJQU1KSE1TblZNUC1PZFpGbTlWbFRFdXc4LUNrRnI1RHJfV0tBQkhramJHdEZ1WjYyZTlPQzU0LWZwOUlfbVlLckRlREpkQ2hzQzZMRmUyZmZnNmJreXg2Y2RndG5sTWRqdw?oc=5",
   "next": "Storm peak and snowfall totals",
   "next_date": "2026-12-21",
@@ -4003,11 +4025,11 @@
   ],
   "first": "2026-12-29T12:00:00+00:00",
   "last_check": "2026-12-29T12:16:22+00:00",
-  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQU3hrUHZUWHdBZ0pVZkVIc0dDcHdwRHpOYmdJNU5GS1JERkpPVmMyRkxVbk9rUVhqR0R3T3FGLW44bEZRX2RIOXZVMWtVV1ZXbFotSEhoS2Q1b2pvQ3p5LTRETVNqbzlpVU16Vy04UWdZaFM4SjMybEpibmJhQ29HR2Z1cEg5S1QzOTlyUEVhbnM?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZktfS0FUbUtRSl9RaFU4THRMdE8tcWJTeFhhRl9hZWtvUVYycFlKLXpCd2JmcGc2aWxhWms3NGR6NnNzV2FZUy0wS0YwX1NKS0JadmRNMVAweE9LekxPODRuSnkxUmhWSXVGWUtNZ1cwTHFpSnRaVzhKMDNZNWZSd3FhWXR1WlJhLWlZSVgyT1E4alY4RkJRLWRDbXJfUWVmWUp5YmNPcVdhRFo50gGyAUFVX3lxTE5BaHQyb2tGMDVKSkFwYWgyVmFUS3ZTbmk0ZjFkOTBYNjg3dC13dlE5ek5nb0swTFRja2NEMFZoUm84SHJGcUlxdkwtcnRFUENvQ19ielJpUEtPdEJ3NWg3bE1kTnlSVTB6Qk1UWWxZZlZ0cV80aUlJUXVzV3RsRnA5bVc2bDh6MzRIT0lEb05zUzhXdlJmMWNuMWVSRXluRnZuYkdWSXh2WjF5eHp2bmhWRWc?oc=5",
   "next": "Power restoration updates",
   "next_date": "2026-12-31",
   "niche": "WEATHER",
-  "one_line": "A powerful bomb cyclone has caused 4 deaths and widespread power outages across the United States.",
+  "one_line": "A powerful bomb cyclone has left at least 6 people dead and over 570,000 without power in the Northeast while California faces flooding and heavy snow.",
   "topic": "Christmas 2026 bomb cyclone",
   "waves": []
  },
@@ -5208,7 +5230,7 @@
   "last_check": "2026-12-30T02:26:55+00:00",
   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQVVkzbFdIeEZBUVFicXRtTEJhZkpJRG4wNjJzM1d6clB0N2tjS243el84dXktNHM0Mk1yM1d1V3EwQXgxZzlJUWJqUkZKS1RnSTBOZkNQMFZTZUUyMlZaRnBqN1RaRjZ4NkRudTlzTDNHcFZEMnpwRE44MklIR1ZmRjR3cWFEWlIxY3d2VjhkYkw1RFZBVFhzX2xyN25Cc01RX200dEFEc0VRQ3hHdTlkQmttVXlLMkt3akJrZ3cxSXpZcjRHemp5bXNxUQ?oc=5",
   "niche": "BOAT",
-  "one_line": "A Royal Caribbean passenger was caught on video jumping into the sea from a Cozumel cruise pier to retrieve her hat.",
+  "one_line": "Viral video shows a woman jumping off a cruise pier in Cozumel to retrieve her hat.",
   "topic": "Cozumel cruise pier jump",
   "waves": []
  },
@@ -7970,11 +7992,11 @@
   "first": "2026-12-29T22:10:18+00:00",
   "last_check": "2026-12-30T00:29:34+00:00",
   "link": "https://www.thegatewaypundit.com/2026/12/developing-frontier-airlines-pilots-contact-dispatch-about-five/",
-  "next": "investigation results",
-  "next_date": "2027-01-05",
+  "next": "Arraignment of suspects",
+  "next_date": "2026-12-31",
   "niche": "FLIGHT",
-  "one_line": "A Frontier Airlines flight made an emergency landing at LaGuardia Airport following reports of a bomb threat.",
-  "topic": "Frontier Airlines bomb threat",
+  "one_line": "Frontier Airlines pilots made an emergency landing at LaGuardia after reports of bombs on board, leading to three arrests.",
+  "topic": "Frontier Airlines emergency landing",
   "waves": [
    {
     "at": "2026-12-30T00:29:34+00:00",
@@ -8223,8 +8245,8 @@
   ],
   "first": "2026-12-28T06:58:06+00:00",
   "last_check": "2026-12-28T22:56:45+00:00",
-  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbzNKWlVrSEpqZkFxcTB5QTdpR0hGX2Q3OUMtLTJISmF2dk42VU1NRjhuaVhkT2FDbEkzMWYtNC1hdVZSTWktekp6NWlpY0VDN1c5a1pFdlNWeTRpZjkybkhnZTNPVFlFQlZ4bm9fZ0JLcEdSUDlabkhsS0YyaTFHVjV5TGtFYTMwY05ZTm1vUlJvZG9uV0FGRUhjbW9URm0tZU83VThIZ3h3MmRFWVQ4QjlNSWk?oc=5",
-  "next": "Police investigation findings",
+  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQeThjamRoZ29UaXZOZHJDTDFTSVIzbkc5Q0FIRlY3TDB2S2E5NzNNZTB4RU4xYkliVUV2ZHppMF9DVWJPdUFFZUFZUXh3eUxjdFh5RXBuV2g0ZWVXdHJLZkJiWlAzQV8yd1BXby1vU2FJYTNLd2NMTzdyWGV0TnJ3S0lNcWR5QUJ3UWdaeWFWTzY5OVVuYlA1ZEp5WU1DYXpRVERkc0l2Ujl5b1JXdDV1c3lMWTBRb0w4VThJNHRWd1o?oc=5",
+  "next": "police investigation report",
   "next_date": "2027-01-05",
   "niche": "ENG",
   "one_line": "Eight people are dead following a building collapse in Germany that police suspect was caused by a deliberate blast.",
@@ -11095,7 +11117,7 @@
  "learjet-60-crash-cockpit-storm-warnings-ignored": {
   "added": "2026-12-19T11:26:09+00:00",
   "first": "2026-12-18T15:09:50+00:00",
-  "last_check": "2026-12-27T08:51:02+00:00",
+  "last_check": "2026-12-30T09:33:02+00:00",
   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQk9WZnYtRENpTEFXQ3N3SkZoT3JYYllSeHhjWU9lZ1dCTGp4SVk2MVl3Y1JDeDlIOTR6RzJRMlZOeS1LUS1Oa2hZVUVFWGJMOVF0VnRqbFBrMktxZUx3cFBPU3Zabk9ObWQwZGlITkZXUXhFd29vcVhYeW54RC13d0tOQThOdDVJWlJ0enFmdTVxSFAyT2U3MFVHWTFwZXdLemFKMDNNREl2Q3h2aFVWZkZaVk94RE5CVm5tbXk4b2FXOUI4RkE?oc=5",
   "next": "NTSB final report",
   "next_date": "2027-12-19",
@@ -11127,7 +11149,7 @@
  "learjet-60-crash-preliminary-ntsb-report": {
   "added": "2026-12-19T11:55:32+00:00",
   "first": "2026-12-18T15:09:50+00:00",
-  "last_check": "2026-12-27T09:20:23+00:00",
+  "last_check": "2026-12-30T09:33:02+00:00",
   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQk9WZnYtRENpTEFXQ3N3SkZoT3JYYllSeHhjWU9lZ1dCTGp4SVk2MVl3Y1JDeDlIOTR6RzJRMlZOeS1LUS1Oa2hZVUVFWGJMOVF0VnRqbFBrMktxZUx3cFBPU3Zabk9ObWQwZGlITkZXUXhFd29vcVhYeW54RC13d0tOQThOdDVJWlJ0enFmdTVxSFAyT2U3MFVHWTFwZXdLemFKMDNNREl2Q3h2aFVWZkZaVk94RE5CVm5tbXk4b2FXOUI4RkE?oc=5",
   "next": "Final NTSB accident report",
   "next_date": "2027-11-18",
@@ -11260,7 +11282,7 @@
  "learjet-crash-damaged-blackbox-recovered": {
   "added": "2026-12-19T11:26:09+00:00",
   "first": "2026-12-18T19:08:00+00:00",
-  "last_check": "2026-12-27T08:51:02+00:00",
+  "last_check": "2026-12-30T09:33:02+00:00",
   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPRFZ4WnpBVV9ONmM4b1E3ZUVMSnNBVDFWVUJ5dGVPNGRnT2M5NzhSVGZPRWRxSjVxMy0wb3I3RWN5YVhGRG1YX3cyelNOQXNkckl6UHV2b29KN09aNTU3R1ZGQzlpTjhpRENkbUtIOWdvOVJuUm8wYzJnaGhDSm85NTdzaGNOUkpoaHo1d3h6Y19uR1lWQzZVUnNOS3FLenY1TzVwMG9OUldhWWEzeV83MWY5VndOZVNVRHhlbUFBNFFuZUlHdzNnVW84OGozdGlDTVI2bHRmX2F1U25FSzFPNGlqMXNLdUl6aDZ1Vw?oc=5",
   "next": "Blackbox data readout",
   "next_date": "2027-01-05",
@@ -11903,12 +11925,12 @@
   ],
   "first": "2026-12-28T05:13:33+00:00",
   "last_check": "2026-12-28T08:47:07+00:00",
-  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNem9VQ2FXX29WMG9hX3JfallOOW9EeFduQ3diYV9wUnFZMmpGeFIwUWdyaWF6VmIwREtqSXlYTk04OGdIZk56UHZSMTI0a0ZWR1BzVnlmdExpYl9kTFJTU19jTGxJVUR6WTZvVXItZGt0QXdiWkxiWkRBMUdEWFVlRXdRSU1VSWUya1gzdndHMzNuRWRpNUp4aTZUSFdRWVM2OWRVYjBnWDA?oc=5",
-  "next": "Rescue operation status update",
-  "next_date": "2026-12-31",
+  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbHU3dTZha3FQYUpORzdLT0dCbkZTaVFCblI1b2FKNWVGX09SSHo1eExwR1VmcDZlSUFXMTlwcVl5eGM2cFNKSWhHZWlWcU9nVFFNTnYtX3R4YVYwUktMSFk1NXpQZ2YtQWg1MUtCU1FDVjNKbXNLVGVYRUdydzBoamI1Y0hpVnFjZGtyTXFnejd0T3ZaS29wV09QMDlQRXly?oc=5",
+  "next": "Police investigation findings",
+  "next_date": "2027-01-30",
   "niche": "ENG",
-  "one_line": "An apartment building partially collapsed in Leverkusen, Germany, leaving 2 dead and multiple people missing.",
-  "topic": "Apartment building partially collapses in Leverkusen Germany",
+  "one_line": "Eight people were confirmed dead following the collapse of an apartment building in Leverkusen, Germany, with police investigating a possible deliberate explosion.",
+  "topic": "Leverkusen building collapse",
   "waves": [
    {
     "at": "2026-12-28T08:47:07+00:00",
@@ -13169,7 +13191,7 @@
  "mississippi-family-plane-crash-ntsb": {
   "added": "2026-12-19T11:26:09+00:00",
   "first": "2026-12-18T11:30:00+00:00",
-  "last_check": "2026-12-27T09:20:23+00:00",
+  "last_check": "2026-12-30T09:33:02+00:00",
   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVXpNZ3J1R2lMemV2M1B4amhLRUlyS3NmeEpCWUhCSl90ZXI3Mm5iaW9jejcxNGt2ZWpRbGV1LV9FZ0txYTRBVXFfUkxUX19EbzhLV3VBYVNLY2xXTnFWQUgyQ1hjdHplVkltYjhHUkRwdXhDRFRwQTRfQ1Vsa19PR0wyRGo?oc=5",
   "next": "NTSB preliminary report",
   "next_date": "2027-01-19",
@@ -14039,11 +14061,11 @@
   "first": "2026-12-29T01:25:44+00:00",
   "last_check": "2026-12-29T23:30:55+00:00",
   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZGFINVBLUHRnUm1ibVhEd0lvaDQtRDBBMTNPQ1pudjhHTHNwOS1hQ1U1WExDSDM1bXZLV0ktQkRVZVB3VHRQWm1rcHdqc2VvYlA1cU9HVGpxVG9QNkVSSDUwMlNDNVk0U2pGNkpwbXJtU2lEd19BTzZCTWpleTI3QzFDOFAxbXBPRG4zMnQwYl9pX0RJNmFaTnp4Tmw2NWN1OFhFSnI4TGRVZjg2YWVDeXEtZXRfSTZYQnhuaTA1ZlVPUDQ?oc=5",
-  "next": "Black box recovery report",
+  "next": "Investigation report",
   "next_date": "2027-01-30",
   "niche": "FLIGHT",
-  "one_line": "Four crew members were killed when an XEJet Embraer ERJ-145 crashed on approach to Owerri, Nigeria.",
-  "topic": "XEJet plane crash Nigeria",
+  "one_line": "Four people were killed and one survived when an XEJet Embraer ERJ-145 crashed near Owerri, Nigeria.",
+  "topic": "Nigeria XEJet plane crash",
   "waves": [
    {
     "at": "2026-12-29T23:30:55+00:00",
@@ -19784,7 +19806,7 @@
    "spacex-launches-amazon-leo-satellites-florida"
   ],
   "first": "2026-12-18T11:00:00+00:00",
-  "last_check": "2026-12-27T08:51:02+00:00",
+  "last_check": "2026-12-30T09:33:02+00:00",
   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaldhc0t4VWYxQVQxQjZvU0U3MTU3aU5TMDV0ZDRwT2laa3B3Nk8xZTMzZzVIZHdfTFpwQWFNeUhfZHpQd195ZnpqekZOVmlKWldYSnlPd2FnSXlHald2UEFKcHp4a3ZaejN6Q1NkR01sRVVtQzVpMU1mVDRiRm1vaDloVk43MnB5cEtBWHJaSDhvcUJ3b1otTGV3SHBWakN0LTZRN2l5RQ?oc=5",
   "next": "Launch window execution",
   "next_date": "2026-12-20",
@@ -21971,7 +21993,7 @@
  "us-winter-storm-holiday-travel": {
   "added": "2026-12-22T00:36:00+00:00",
   "first": "2026-12-21T13:06:00+00:00",
-  "last_check": "2026-12-27T08:51:02+00:00",
+  "last_check": "2026-12-30T09:33:02+00:00",
   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBETzRMLUVSdXJfempMV0JOZVlQYTlZcVlHdGVmS1FGc1FyeVAtUlI2cGFVa1JPYlFWM1ozSVBhZF9mcWp2Z3pLb3pMNWVzNlRMUG4wVDZ6M2pEbms?oc=5",
   "next": "Storm system movement updates",
   "next_date": "2026-12-23",
@@ -22471,7 +22493,7 @@
  "washington-state-snowstorm-power-outages": {
   "added": "2026-12-22T01:34:57+00:00",
   "first": "2026-12-21T17:00:02+00:00",
-  "last_check": "2026-12-27T08:51:02+00:00",
+  "last_check": "2026-12-30T09:33:02+00:00",
   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNakJhQnhTS1dJZEVzN2ZoMFF5SjBkYllUSWg5eHFEYmZrYnh2Zm9OYXFCZ1A2Z0FyT09jWUJqOFdTWU03RW90OEl3c2N4UkVNTkM2S2liSUlxYUdSSkJEUXBxV1NxdDNHb3d1cXE2eFp4SUh4UzY3T1ZlNnJWTGp5Q2ZibzBKbGFtQU5YeTZEbDdwT090MlB5cFZXMWlWUEJnWDZTcExTSENJb0k4WURXTA?oc=5",
   "next": "weather clearing forecast",
   "next_date": "2026-12-25",
@@ -22579,7 +22601,7 @@
  "washington-state-winter-storm-power-outages-2026": {
   "added": "2026-12-21T22:57:54+00:00",
   "first": "2026-12-20T23:27:01+00:00",
-  "last_check": "2026-12-27T08:51:02+00:00",
+  "last_check": "2026-12-30T09:33:02+00:00",
   "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNaF9EaEhzQVJYcUk4dnFXc3p5MnpjdlFRbkhMR21iaDBMdHJDOWR6bWZIaG4yUzRoc0liYUxDT1V3R0JHS1FQZFFfMGM2cldiYUVzR19FdDNCMUxvc2x4anFoQXF1Q1VWZVcwX2o5cmtFOGl2RjJ6UW5RT1d5MU1OYWZTV2poR3VlQlZicnd5c05fajB2S0VTTnJCOGt1UDVaZTg1N1dJRWpaX0hnRHFnOHBxN2ttdmtXLU5mWmZMblpiMTRCYUJmZkZSZW1WT2J2UVk4bzhIbzVlWkJwUlpwSTQ5WjJtMmVCTVMzR3VZc29lUERNdFQzUlhudVRwdzNGTTFWeW5iTTVBRTlTWGIzNGQ4V1FaczJ5VkdZN2ZQNzdCQQ?oc=5",
   "next": "storm clearing",
   "next_date": "2026-12-23",
