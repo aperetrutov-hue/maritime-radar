@@ -1,5 +1,5 @@
 {
- "ai_calls": 99,
+ "ai_calls": 100,
  "alerts": [],
  "blocked": [
   {
@@ -101,6 +101,16 @@
    "conf": 100,
    "reason": "Direct military strikes and active conflict escalation.",
    "title": "US warns Americans in Cuba to 'stay out of sight' | US launched strikes on Cuba on Monday | Inshorts"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Putin phones Cuban President after US attack | US struck Cuba over a drone & missile program | Inshorts"
+  },
+  {
+   "conf": 80,
+   "reason": "war/politics (competitor video)",
+   "title": "YouTube: U.S. Strikes on Cuba Prompt Cruise Ship Route Changes"
   }
  ],
  "items": [
