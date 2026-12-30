@@ -1,5 +1,5 @@
 {
- "ai_calls": 43,
+ "ai_calls": 48,
  "alerts": [],
  "blocked": [
   {
@@ -61,6 +61,16 @@
    "conf": 90,
    "reason": "Military aircraft collision.",
    "title": "Two F-16 jets collide at Tucson International Airport"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Trump’s concerns over sea drones influenced decision to strike Cuba, U.S. officials say"
+  },
+  {
+   "conf": 80,
+   "reason": "Military/security drone incident.",
+   "title": "Drones cited in Cuba attack pose little threat, experts say. One can even be purchased on EBay"
   }
  ],
  "items": [
@@ -385,6 +395,34 @@
    "story": "drug-seizure-vessel",
    "title": "Mexican Navy Seizes Cocaine Found Floating in the Pacific on Christmas Day",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "coastal-storm-hampton-roads",
+   "title": "River, neighborhood flooding concerns continue after nor’easter",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "aviation-accident-report",
+   "title": "Two F-16 fighter jets collide while taxiing at Arizona airport; pilots undergo medical evaluation",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "coastal-storm-hampton-roads",
+   "title": "Aftermath of East Coast storms leaves three dead",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "environmental-pollution-report",
+   "title": "Oil-covered cormorant",
+   "us": false
   }
  ],
  "morning_sent": false,
