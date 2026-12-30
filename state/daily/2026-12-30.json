@@ -1,5 +1,5 @@
 {
- "ai_calls": 115,
+ "ai_calls": 120,
  "alerts": [],
  "blocked": [
   {
@@ -1054,6 +1054,13 @@
    "score": 25,
    "story": "none",
    "title": "Tianjin Southwest's new ammonia dual-fuel gas carrier formally named",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "history-trivia-list",
+   "title": "An anecdote about Estonia, a tram march and a sunken frigate: morning coffee with EADaily",
    "us": false
   }
  ],
