@@ -4781,20 +4781,20 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-30T03:06:21+00:00",
+  "brk_at": "2026-12-30T03:44:54+00:00",
   "brk_score": 45,
   "eff": 45,
   "first_seen": "2026-12-24T05:32:48+00:00",
   "headlines": [
-   "Cars speeding and weaving on I-24 westbound, Chattanooga TN",
    "‘Boom that I never heard before’ by West Town server after car crashes into Winston-Salem restaurant",
    "Woman charged with DUI following two-vehicle crash in East Hampton",
    "Man taken to hospital with serious injuries after collision between e-bike, vehicle in Mississauga",
    "What the Round Rock Cybercab police report reveals about the barrier crash",
-   "Flooding overwhelms Massachusetts bridge's culvert, leaving truck halfway over the edge"
+   "Flooding overwhelms Massachusetts bridge's culvert, leaving truck halfway over the edge",
+   "Multiple lanes blocked after deadly I-80 crash"
   ],
   "hot": null,
-  "last_seen": "2026-12-30T03:06:21+00:00",
+  "last_seen": "2026-12-30T03:44:54+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTHlUMWtzWGZyUnJxMGFraVZYQldhN05EYXRIRXNweUxXR3hEbkRVRmNTem9IU2VBbC1SNlh0dW9GSnJ3YjhYMTc0ZFBzTnVNNnFZUU9rM0lEMTBwd0pXV0lxTEd1TWtRblJSeld3V0NERlZKM1hZaGZ5VGZSWVFDQUowLXhFdVgxcTBtdUt3?oc=5",
    "published": "2026-12-30T03:02:00+00:00",
@@ -4824,6 +4824,11 @@
    {
     "published": "2026-12-30T03:02:00+00:00",
     "source": "The Cool Down",
+    "trade": false
+   },
+   {
+    "published": "2026-12-29T23:00:00+00:00",
+    "source": "NewsBreak: Local News & Alerts",
     "trade": false
    }
   ],
@@ -5333,17 +5338,18 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-30T03:15:46+00:00",
+  "brk_at": "2026-12-30T03:44:54+00:00",
   "brk_score": 70,
   "checked_old": null,
   "first_seen": "2026-12-29T20:35:25+00:00",
   "headlines": [
    "Video: Electric Supply Boat Sinks off Singapore",
    "Video: Battery-Electric Supply Boat Sinks off Singapore",
-   "Electric supply boat sinks in Singapore harbour; all on board evacuated"
+   "Electric supply boat sinks in Singapore harbour; all on board evacuated",
+   "Electric Vessel Hydromover 002 Sinks in Singapore During Sea Trials"
   ],
   "hot": null,
-  "last_seen": "2026-12-30T03:15:46+00:00",
+  "last_seen": "2026-12-30T03:44:54+00:00",
   "latest": {
    "link": "https://www.bairdmaritime.com/security/incidents/accidents/hydromover-002-sinks-singapore-harbour",
    "published": "2026-12-30T02:51:06+00:00",
@@ -5369,12 +5375,18 @@
     "published": "2026-12-30T02:51:06+00:00",
     "source": "Baird Maritime",
     "trade": true
+   },
+   {
+    "published": "2026-12-29T23:25:20+00:00",
+    "source": "Data Portuaria",
+    "trade": false
    }
   ],
   "score": 70,
   "sources": [
    "The Maritime Executive",
-   "Baird Maritime"
+   "Baird Maritime",
+   "Data Portuaria"
   ],
   "title": "Video: Battery-Electric Supply Boat Sinks off Singapore",
   "topic": "Electric boat sinking",

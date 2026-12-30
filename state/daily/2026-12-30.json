@@ -1,5 +1,5 @@
 {
- "ai_calls": 63,
+ "ai_calls": 64,
  "alerts": [],
  "blocked": [
   {
@@ -509,6 +509,20 @@
    "score": 30,
    "story": "aviation-accident-report",
    "title": "Two US F-16 Fighter Jets Collide at Tucson International Airport in Arizona; Pilots Safe",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "hydromover-sinking-singapore",
+   "title": "Electric Vessel Hydromover 002 Sinks in Singapore During Sea Trials",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "highway-accident",
+   "title": "Multiple lanes blocked after deadly I-80 crash",
    "us": true
   }
  ],
