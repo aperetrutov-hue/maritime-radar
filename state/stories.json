@@ -4962,7 +4962,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-30T10:45:39+00:00",
+  "brk_at": "2026-12-30T13:41:12+00:00",
   "brk_score": 70,
   "checked_old": null,
   "eff": 70,
@@ -4972,14 +4972,15 @@
    "Video: Battery-Electric Supply Boat Sinks off Singapore",
    "Electric supply boat sinks in Singapore harbour; all on board evacuated",
    "Electric Vessel Hydromover 002 Sinks in Singapore During Sea Trials",
-   "Electric cargo vessel sinks after incident with bunker barge in Singapore"
+   "Electric cargo vessel sinks after incident with bunker barge in Singapore",
+   "Singapore’s Fully Electric Supply Vessel Sinks After Incident Involving Bunker Barge"
   ],
   "hot": null,
-  "last_seen": "2026-12-30T10:45:39+00:00",
+  "last_seen": "2026-12-30T13:41:12+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZVdVblo4dTNoNDFET2ZvaVVheFVkWnE0d2ZiS1RqemZUSjNnNmZWdTBtZUxrY21ST05ubjA1dGNDRFdlT2FIRUJiZzh4c2hpQzdzQmpadnNvZVNoNmp4dVNGcEhtZTJ4VmdhZ1MzclJJcUhPd3pzNnZwNnZQSlBfNDQwRlcyVzNQWDNsb2p1V0NqeVVvUk9vLU16RmMyQQ?oc=5",
-   "published": "2026-12-30T09:06:51+00:00",
-   "title": "Electric cargo vessel sinks after incident with bunker barge in Singapore"
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNd0E5bWRHLURMbkl4WTJTYUx3N1lTR1U1UTNGOTU0bjYxenhGZEtwZXhBcHJXcVhqeTdYU0MzX0d2V1BXUktIck11Zll0TWZQUGhrcVFNNGdYa1E2U3ZkbjZQUjQ2YlJIZXFPaGFJNHRfUWdzNkdwTkdENW9aek1URGFqTmhYSEpDUFlRag?oc=5",
+   "published": "2026-12-30T12:22:33+00:00",
+   "title": "Singapore’s Fully Electric Supply Vessel Sinks After Incident Involving Bunker Barge"
   },
   "link": "https://maritime-executive.com/article/video-electric-supply-boat-sinks-off-singapore",
   "names": [
@@ -4993,13 +4994,13 @@
     "trade": true
    },
    {
-    "published": "2026-12-29T23:25:20+00:00",
-    "source": "Data Portuaria",
+    "published": "2026-12-30T09:06:51+00:00",
+    "source": "safety4sea",
     "trade": false
    },
    {
-    "published": "2026-12-30T09:06:51+00:00",
-    "source": "safety4sea",
+    "published": "2026-12-30T12:22:33+00:00",
+    "source": "Marine Insight",
     "trade": false
    }
   ],
@@ -5008,7 +5009,8 @@
    "The Maritime Executive",
    "Baird Maritime",
    "Data Portuaria",
-   "safety4sea"
+   "safety4sea",
+   "Marine Insight"
   ],
   "title": "Video: Battery-Electric Supply Boat Sinks off Singapore",
   "topic": "Electric boat sinking",
@@ -5600,10 +5602,11 @@
   "first_seen": "2026-12-30T12:23:29+00:00",
   "headlines": [
    "Tanker Oil Spill Puts Jeju on High Alert, More Oil Reaching Shore Unlikely",
-   "Oil From South Korean Tanker Collision Washes Ashore On Jeju Island Four Days After The Accident"
+   "Oil From South Korean Tanker Collision Washes Ashore On Jeju Island Four Days After The Accident",
+   "Bunker Fuel Oil From Jindo Collision Coats Jeju Coastline"
   ],
   "hot": null,
-  "last_seen": "2026-12-30T13:31:32+00:00",
+  "last_seen": "2026-12-30T13:41:12+00:00",
   "latest": {
    "link": "https://www.marineinsight.com/jeju-oil-spill-washes-ashore-tanker-collision/?utm_source=rss&utm_medium=rss&utm_campaign=jeju-oil-spill-washes-ashore-tanker-collision",
    "published": "2026-12-30T12:25:30+00:00",
@@ -5622,12 +5625,18 @@
     "published": "2026-12-30T12:25:30+00:00",
     "source": "Marine Insight",
     "trade": true
+   },
+   {
+    "published": "2026-12-30T08:23:26+00:00",
+    "source": "Seoul Economic Daily",
+    "trade": false
    }
   ],
   "score": 65,
   "sources": [
    "뉴스1",
-   "Marine Insight"
+   "Marine Insight",
+   "Seoul Economic Daily"
   ],
   "title": "Oil From South Korean Tanker Collision Washes Ashore On Jeju Island Four Days After The Accident",
   "topic": "tanker oil spill",
@@ -9770,58 +9779,38 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-29T23:01:46+00:00",
-  "brk_score": 85,
+  "brk_at": "2026-12-30T13:41:12+00:00",
+  "brk_score": 95,
   "eff": 85,
   "first_seen": "2026-12-22T12:00:31+00:00",
   "headlines": [
-   "Historic schooner now underwater in Rockland",
    "Coast Guard rescues 3 people from historic schooner in Rockland during nor'easter",
    "Historic Schooner Sinks in Maine Harbor After a Dangerous Crossing",
    "Veteran Maine Shipyard Dawg Offers To Haul Troubled Rockland Schooner For Free",
    "Coast Guard makes dramatic rescue but historic schooner sinks off Maine",
-   "Supporters hope to rescue historic schooner submerged in Rockland"
+   "Supporters hope to rescue historic schooner submerged in Rockland",
+   "101-Year-Old Historic Schooner Sinks Off US Coast After Running Aground In Powerful Storm"
   ],
   "hot": "schooner-maine-rescue",
-  "last_seen": "2026-12-30T05:22:43+00:00",
+  "last_seen": "2026-12-30T13:41:12+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNEFfYVpKNkEzc0dYUF96QmpVeklFTEctMGJRRGNDTVBuM0JpRFJRdGkxdk91NWw4em9iRmhJWFBYa0U1VHdPdk1qRkZBXzJMY3VUcVZOWlZvSFJrUUVKOWRwSG1aYTVCWkEzZ0JxZXV6ZjF6aGNnRS1mWm8xZERpR3pWSS1wNTUyN0VpVG5qUl9fWGsybjhtUnFqRWhfYm9tUFFHZk5ESTBzVHU4TEJmcVltTHk2VU5oOGdIVzcyUQ?oc=5",
-   "published": "2026-12-30T00:49:00+00:00",
-   "title": "Supporters hope to rescue historic schooner submerged in Rockland"
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSHk1T1VYWGNjM1JDS0JnYS1ZWHo4NHpyWXFjSWhIWDBaRnpqV0FyekpTMVZvNU03UXozN0RWZFFWVk1jQV9lVHZsRl80bnVQQkRzaE5FeUFWQWJHNkdVQjVBdTZRQUtrNVVPd181a1hBdko0ZnVkUXJmM1ZtNGNxNFA5LUs?oc=5",
+   "published": "2026-12-30T12:23:48+00:00",
+   "title": "101-Year-Old Historic Schooner Sinks Off US Coast After Running Aground In Powerful Storm"
   },
-  "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBWcWdNS0tFU1dVcWhVczRmY0xzdUgzcXljYm44N3Nsa2I5eS13VmF1d19RNXgwRXhLR241ZlB6R29KMER4LTFkdjJRQ1Qwc3MzakNmMXVVZEZKSzdMZEJxc0kweHZWcWhLSGJxYl92QzdrRXc5V2xGUE1vQXk?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSHk1T1VYWGNjM1JDS0JnYS1ZWHo4NHpyWXFjSWhIWDBaRnpqV0FyekpTMVZvNU03UXozN0RWZFFWVk1jQV9lVHZsRl80bnVQQkRzaE5FeUFWQWJHNkdVQjVBdTZRQUtrNVVPd181a1hBdko0ZnVkUXJmM1ZtNGNxNFA5LUs?oc=5",
   "names": [
    "Roseway"
   ],
-  "one_line": "A 137-foot schooner purchased for $1 required a rescue off the coast of Maine after its pumps failed during a delivery.",
+  "one_line": "A 101-year-old historic schooner sank off the US coast after running aground during a powerful storm.",
   "recent": [
    {
-    "published": "2026-12-29T17:40:00+00:00",
-    "source": "Gloucester Daily Times",
-    "trade": false
-   },
-   {
-    "published": "2026-12-29T20:10:00+00:00",
-    "source": "Bangor Daily News",
-    "trade": false
-   },
-   {
-    "published": "2026-12-29T20:59:00+00:00",
-    "source": "Maine Public",
-    "trade": false
-   },
-   {
-    "published": "2026-12-29T21:32:00+00:00",
-    "source": "The Maritime Executive",
-    "trade": false
-   },
-   {
-    "published": "2026-12-30T00:49:00+00:00",
-    "source": "Bangor Daily News",
+    "published": "2026-12-30T12:23:48+00:00",
+    "source": "Marine Insight",
     "trade": false
    }
   ],
-  "score": 85,
+  "score": 95,
   "sources": [
    "Autonocion.com",
    "The Times of India",
@@ -9834,9 +9823,10 @@
    "Maine Public",
    "The Maritime Executive",
    "The Maine Wire",
-   "Portland Press Herald - Maine Sunday Telegram"
+   "Portland Press Herald - Maine Sunday Telegram",
+   "Marine Insight"
   ],
-  "title": "A 26-year-old from Maine paid $1 for a 137-foot schooner left taking on water in a Canadian harbor. Her captain and four of her crew got off before the overnight crossing, so three people brought her home, and the pumps quit off the coast of Maine",
+  "title": "101-Year-Old Historic Schooner Sinks Off US Coast After Running Aground In Powerful Storm",
   "topic": "Schooner rescue off Maine",
   "us": true
  },
@@ -11247,39 +11237,36 @@
   "eff": 60,
   "first_seen": "2026-12-27T06:05:06+00:00",
   "headlines": [
-   "Fate of Historic Australian Vessel Sealed with Dismantling Underway",
    "Historic Sydney Harbour ship scrapped",
    "Australia's Last Lighthouse Supply Ship MV Cape Don Lifted Out Of Sydney Harbour Over Sinking Risk",
    "Four people hospitalised after boats collide on Sydney Harbour",
    "Boat collision injures four on Sydney Harbour",
-   "Photos: Floating Crane Lifts Giant Tunnel Boring Machine From Baltic Seabed"
+   "Photos: Floating Crane Lifts Giant Tunnel Boring Machine From Baltic Seabed",
+   "Poland Lifts 97-Tonne Tunnel Boring Machine From Baltic Seabed After Nearly 6 Months"
   ],
   "hot": null,
-  "last_seen": "2026-12-30T03:35:26+00:00",
+  "last_seen": "2026-12-30T13:41:12+00:00",
   "latest": {
-   "link": "https://maritime-executive.com/article/floating-crane-lifts-97-tonne-tunnel-boring-machine-from-baltic-seabed",
-   "published": "2026-12-30T03:19:00+00:00",
-   "title": "Photos: Floating Crane Lifts Giant Tunnel Boring Machine From Baltic Seabed"
+   "link": "https://www.marineinsight.com/poland-lifts-97-tonne-tunnel-boring-machine-baltic/?utm_source=rss&utm_medium=rss&utm_campaign=poland-lifts-97-tonne-tunnel-boring-machine-baltic",
+   "published": "2026-12-30T12:41:41+00:00",
+   "title": "Poland Lifts 97-Tonne Tunnel Boring Machine From Baltic Seabed After Nearly 6 Months"
   },
   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdkZSUHloVWRxMEJmbmxmeTJKeXBfMVlqTGMyb3JkT2g4Vmk4V21RclRZTzhuVzVLSldYalp4dDU4cEhYTHRNY0szSkhWd3NnMzVMdElfb1BfVHhCeDdOWVpmdDBvbTB4Z2Z0OFR2VTVENC1zT1VobGpKbUtpNmJmN3FZeU9MNUhualU0LTk5TkRVd3Jha21kajBZNVQ2WGExZ2FyekJJeU8zQdIBrwFBVV95cUxNTWUtU3VfQkFraUNpMFAxLTZaOEJjM2xIbkVFRFZlMVo5c2tJelpDSUZ5RW13U3FZRDRxVFAwS2lKYUs2aUJKcVRIeU9hZ0E0LTVCM0oxSlJPcFNrblp2Yjlzc1dNbF83ek5LTk0yajV5UjhrcEpPMG83R3FrdE8xTC1mNVdlbTREMVg1RFE0N0NsN3lnTnZfc2k4WllyNl9PN1E2OW1PSTlrQjkxdXNn?oc=5",
   "names": [
-   "MV Cape Don"
+   "MV Cape Don",
+   "Basia",
+   "Maja"
   ],
   "one_line": "Four people were hospitalized following a boat collision on Sydney Harbour.",
   "recent": [
    {
-    "published": "2026-12-29T22:58:00+00:00",
-    "source": "7NEWS",
-    "trade": false
-   },
-   {
-    "published": "2026-12-29T20:31:36+00:00",
-    "source": "7NEWS",
-    "trade": false
-   },
-   {
     "published": "2026-12-30T03:19:00+00:00",
     "source": "The Maritime Executive",
+    "trade": true
+   },
+   {
+    "published": "2026-12-30T12:41:41+00:00",
+    "source": "Marine Insight",
     "trade": true
    }
   ],

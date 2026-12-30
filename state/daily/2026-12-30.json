@@ -1,5 +1,5 @@
 {
- "ai_calls": 168,
+ "ai_calls": 169,
  "alerts": [],
  "blocked": [
   {
@@ -256,6 +256,21 @@
    "conf": 100,
    "reason": "The ship is a Russian nuclear-powered military cruiser undergoing sea trials for active service.",
    "title": "Russia’s 27,000 Ton Nuclear Cruiser Admiral Nakhimov Returns From New Sea Trials In White Sea"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Indian Seafarer Killed In Drone Attack On Merchant Ship Carrying 17 Indians In Strait Of Hormuz"
+  },
+  {
+   "conf": 90,
+   "reason": "The vessel is part of a sanctioned fleet often used to bypass international restrictions.",
+   "title": "Russia Sends Sanctioned LNG Tanker On Rare Midwinter Voyage Through Arctic Waters"
+  },
+  {
+   "conf": 85,
+   "reason": "Military hardware discovery linked to regional geopolitical tensions.",
+   "title": "Suspected 1-Tonne Chinese Underwater Drone Washes Ashore In Taiwan"
   }
  ],
  "items": [
@@ -1524,6 +1539,34 @@
    "score": 65,
    "story": "jeju-tanker-spill",
    "title": "Oil From South Korean Tanker Collision Washes Ashore On Jeju Island Four Days After The Accident",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "hydromover-sinking-singapore",
+   "title": "Singapore’s Fully Electric Supply Vessel Sinks After Incident Involving Bunker Barge",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 95,
+   "story": "schooner-maine-rescue",
+   "title": "101-Year-Old Historic Schooner Sinks Off US Coast After Running Aground In Powerful Storm",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "jeju-tanker-spill",
+   "title": "Bunker Fuel Oil From Jindo Collision Coats Jeju Coastline",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "sydney-harbour-salvage",
+   "title": "Poland Lifts 97-Tonne Tunnel Boring Machine From Baltic Seabed After Nearly 6 Months",
    "us": false
   }
  ],
