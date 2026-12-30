@@ -1,5 +1,5 @@
 {
- "ai_calls": 250,
+ "ai_calls": 257,
  "alerts": [],
  "blocked": [
   {
@@ -491,6 +491,11 @@
    "conf": 100,
    "reason": "Military strikes on a sovereign nation",
    "title": "US Strikes on Cuba prompt cruise ships to adjust Caribbean routes"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Ukrainian drone attack kills 15 in Russia's border Kursk region, governor says"
   }
  ],
  "items": [
