@@ -1,4 +1,4 @@
-# News board — Thu 31 Dec 00:47 Vilnius
+# News board — Thu 31 Dec 01:16 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -14,4 +14,4 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 5 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVGpZWFJDN0h0SUZfUWEwcDFZT044LUhhUFpZcHgtMzM4WVZUdWM2azhHakxwempBVXRESXNCdmJRMmFQMGRyOUpiOTZld0xfalRJLWVVSHQxQkhNT1haNGl0ME9KMUtsUHlsUVlMYWVab0cwa1c4UGNtVVpBU3JhbEI5aVV1Qm9zdXU0YTFoNTI5WTFYWTQwWEF1OVF3UkVTOVRQTTAzM1AwNVpLN2NLM0dreTlKMjdDTHVmLVlPV1Y?oc=5)
 - **45** 🇺🇸 **South Atlantic magnetic anomaly** — NASA is tracking a growing anomaly in Earth's magnetic field that poses a potential threat to satellites.
   - Angle: NASA monitors expanding South Atlantic magnetic anomaly · Show: magnetic field map
-  - 5 outlets · first report 35 h ago · [news](https://news.google.com/rss/articles/CBMimwFBVV95cUxPOE40azBWY1V4ZjRBS3lobkFzZU5aN29VZ05IWEdrZlNyYzdubEtPV2dIRk5TUll0N2w1STBMalZsV1NOeTJiTUM4X2xuMjNjWDZPWEZlYVhmYlBPWHBBSE5XeXpRQV94M0ppeExRMER6WFFFSXNlTjRrRmZlenY1V2oyOHc2bmVaTGcxNTIxajdJakg3MG16cFZnSQ?oc=5)
+  - 5 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMimwFBVV95cUxPOE40azBWY1V4ZjRBS3lobkFzZU5aN29VZ05IWEdrZlNyYzdubEtPV2dIRk5TUll0N2w1STBMalZsV1NOeTJiTUM4X2xuMjNjWDZPWEZlYVhmYlBPWHBBSE5XeXpRQV94M0ppeExRMER6WFFFSXNlTjRrRmZlenY1V2oyOHc2bmVaTGcxNTIxajdJakg3MG16cFZnSQ?oc=5)

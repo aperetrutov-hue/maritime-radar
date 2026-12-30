@@ -881,7 +881,7 @@
  "arizona-man-survives-weeks-lost": {
   "added": "2026-12-18T07:53:19+00:00",
   "first": "2026-12-17T09:04:00+00:00",
-  "last_check": "2026-12-27T23:00:23+00:00",
+  "last_check": "2026-12-30T23:16:52+00:00",
   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSEx1LW94bmJyS3JEX1pyemdBVkV0Q1NLUU9hVVQxcnhDc2lMVVdWSW9ITFpHYWllSVlnQ201aHltWDFyREduaFBxejBzVzhveWV0Z3gyc2JWcmR0MENVaW9QRkxiVjl3alVPeXF1VHNoeUN6NERfQklhZ0dZNEZzdUZCMENVbldJaXZVSVNkaVVtWHo0MnhYTWVqYU9OWXAyRktYUUV3VG5TVXdabzZlVkdYLTFpMG1PYk9hMXdn0gG-AUFVX3lxTE9ITHUtb3huYnJLckRfWnJ6Z0FWRXRDU0tRT2FVVDFyeENzaUxVV1ZJb0hMWkdhaWVJWWdDbTVoeW1YMXJER25oUHF6MHNXOG95ZXRneDJzYlZyZHQwQ1Vpb1BGTGJWOXdqVU95cXVUc2h5Q3o0RF9CSWFnR1k0RnN1RkIwQ1VuV0lpdlVJU2RpVW1YejQyeFhNZWphT05ZcDJGS1hRRXdUblNVd1pvNmVWR1gtMWkwbU9iT2Exd2c?oc=5",
   "next": "interview feature",
   "next_date": "2026-12-22",
@@ -2348,7 +2348,7 @@
  "b21-raider-flight-test-milestone": {
   "added": "2026-12-17T21:29:34+00:00",
   "first": "2026-12-16T15:41:34+00:00",
-  "last_check": "2026-12-27T23:00:23+00:00",
+  "last_check": "2026-12-30T23:16:52+00:00",
   "link": "https://youtu.be/bVkU2FFEyBY",
   "next": "further flight testing milestones",
   "next_date": "2027-06-01",
@@ -14587,14 +14587,24 @@
  "noreaster-bomb-cyclone-dec-2026": {
   "added": "2026-12-26T18:02:30+00:00",
   "first": "2026-12-25T20:02:30+00:00",
-  "last_check": "2026-12-28T08:17:35+00:00",
+  "last_check": "2026-12-30T23:16:52+00:00",
   "link": "https://youtu.be/wBWlaiqac1U",
-  "next": "Storm landfall and impact report",
-  "next_date": "2026-12-27",
+  "next": "Utility companies provide estimated restoration timelines for remaining outages",
+  "next_date": "2027-01-02",
   "niche": "WEATHER",
   "one_line": "A super El Niño-fueled nor'easter and fierce bomb cyclone threaten millions along the East Coast with snow, flooding, and damaging winds.",
   "topic": "Northeast bomb cyclone and nor'easter",
-  "waves": []
+  "waves": [
+   {
+    "at": "2026-12-30T23:16:52+00:00",
+    "headline": "East Coast bomb cyclone hit Northeast with winds, flooding",
+    "kind": "other",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVkFrczU4UEx2VkI1NFA4NG5ITzR2aEV3WDZ3LXQ4cktIN1FsazlEM2NscTVzRE85eVp3Nm1EV1N6eEVlelhRSC13TWhTdTI0WVp4ajNGcExMMXhTNU8zUV8telJqclVxcHNsTG5jbXdzdjVFZUtFdjlSMkFTeDhPT2ZobzlaRTBDSHhyQVBwdUN6TDFtYkZraTd1N3lBMzNTcXc?oc=5",
+    "outlets": 2,
+    "size": 4,
+    "what": "Over 600,000 homes remain without power across the East Coast following the severe bomb cyclone and nor'easter."
+   }
+  ]
  },
  "noreaster-december-2026": {
   "added": "2026-12-27T20:04:24+00:00",
@@ -15708,7 +15718,7 @@
  "our-california-levee": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-12-01T00:00:00+00:00",
-  "last_check": "2026-12-30T16:56:20+00:00",
+  "last_check": "2026-12-30T23:16:52+00:00",
   "niche": "ENG",
   "one_line": "California levee broke during the record 2026 El Nino storms",
   "ours": true,
@@ -15769,7 +15779,7 @@
  "our-flagler-biplane": {
   "added": "2026-12-18T16:25:32+00:00",
   "first": "2026-12-01T00:00:00+00:00",
-  "last_check": "2026-12-30T16:56:20+00:00",
+  "last_check": "2026-12-30T23:16:52+00:00",
   "niche": "FLIGHT",
   "one_line": "biplane crashed upside down in the surf at Flagler Beach, Florida",
   "ours": true,
@@ -15933,7 +15943,7 @@
  "our-jeju-air-2216": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2024-12-29T00:00:00+00:00",
-  "last_check": "2026-12-30T16:56:20+00:00",
+  "last_check": "2026-12-30T23:16:52+00:00",
   "niche": "FLIGHT",
   "one_line": "Jeju Air flight 2216 belly landing and mound crash at Muan",
   "ours": true,
@@ -15943,7 +15953,7 @@
  "our-jfk-el-al-crj": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-12-15T00:00:00+00:00",
-  "last_check": "2026-12-30T16:56:20+00:00",
+  "last_check": "2026-12-30T23:16:52+00:00",
   "niche": "FLIGHT",
   "one_line": "towed El Al 787 struck a Delta Connection CRJ-900 at JFK",
   "ours": true,
@@ -15953,7 +15963,7 @@
  "our-key-bridge-dali": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2024-03-26T00:00:00+00:00",
-  "last_check": "2026-12-30T16:56:20+00:00",
+  "last_check": "2026-12-30T23:16:52+00:00",
   "next": "Court proceedings and settlement disbursement updates",
   "next_date": "2027-01-15",
   "niche": "BOAT",
@@ -17807,7 +17817,7 @@
  "san-diego-atmospheric-river-flooding": {
   "added": "2026-12-26T18:02:30+00:00",
   "first": "2026-12-25T18:06:29+00:00",
-  "last_check": "2026-12-28T08:17:35+00:00",
+  "last_check": "2026-12-30T23:16:52+00:00",
   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPY25zN3MtYlQ5MlpYMjVlckFyRzdPdDVaYkd4VVozU1VGMWpKNnhIX212T25zTXA2U2pDeGVMX0FMbTM2bTUwNkw1bnAwWHVrYkZ2a0VCR3dabjFaTWtpdTAzaTBoaG5wMV9FcXhrS3p0NmEtTkctaGp2ZzlmdGR2NS1oMWVmT3JUeUgwekpnSmpaR1RVTUROeVltRWE5Skcxb3JZcEo3dVBkOXFkMWw0eWdSOGQzcUdLSVVxWklnNnI?oc=5",
   "next": "Southern California incoming storm forecast",
   "next_date": "2026-12-28",
@@ -20644,7 +20654,7 @@
  "stranger-stops-domestic-abuse": {
   "added": "2026-12-25T03:11:05+00:00",
   "first": "2026-12-24T20:35:05+00:00",
-  "last_check": "2026-12-28T08:17:35+00:00",
+  "last_check": "2026-12-30T23:16:52+00:00",
   "link": "https://youtu.be/k31QS8AFmso",
   "next": "Court sentencing details",
   "next_date": "2027-01-15",

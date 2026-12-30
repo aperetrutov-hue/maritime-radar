@@ -1,5 +1,5 @@
 {
- "ai_calls": 10,
+ "ai_calls": 15,
  "alerts": [],
  "blocked": [
   {
@@ -179,6 +179,41 @@
    "score": 55,
    "story": "murray-river-boat-capsizing",
    "title": "Beloved pro athlete dies at 31 after boating accident",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "nyc-ferry-staten-island-collision",
+   "title": "Woman who died after New Ferry incident 'fought until the very end'",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "aviation-accident-report",
+   "title": "Surveillance video shows plane crash landing in Wayne County",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "local-fire-accident",
+   "title": "Fire alarm at business on Powers Ferry Road, Atlanta GA",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "highway-accident",
+   "title": "U.S. 52 back open after crash",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "christmas-eve-storm-prep",
+   "title": "Caltrans turns trucks around on I-80 near Applegate amid storm",
    "us": true
   }
  ],
