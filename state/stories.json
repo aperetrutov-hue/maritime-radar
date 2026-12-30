@@ -7162,6 +7162,39 @@
   "topic": "Tractor accident death",
   "us": false
  },
+ "mexican-cartel-deployment": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-30T18:34:09+00:00",
+  "headlines": [
+   "Hundreds of military ordered deployed from Cancun to battle cartel activity in northwest"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-30T18:34:09+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNRXBTLWFUNVdFZDU3elhPZlZfMVVLcl93VElVQlI2akw4OVpTZWc4V1JBQ3BnSnZNdU85dVpKV0FrWjMwYkF3b0ozVXB0eGhJNVlQWDZ3R1JBUHFEaWhuNEo5VE5rQ016TG9EYVg5TnZjQ2FBa2VoZ0NESkF5a19WUFpPejFLbDd2X3lvWkZZeWQ0VXhaR1AxZTJxakZITTNOdUQyTjdEUUlUR0FjTDlDZHU1U3I3bzQxYmE5MV9jS24ydnZiNGVN?oc=5",
+   "published": "2026-12-30T18:21:44+00:00",
+   "title": "Hundreds of military ordered deployed from Cancun to battle cartel activity in northwest"
+  },
+  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNRXBTLWFUNVdFZDU3elhPZlZfMVVLcl93VElVQlI2akw4OVpTZWc4V1JBQ3BnSnZNdU85dVpKV0FrWjMwYkF3b0ozVXB0eGhJNVlQWDZ3R1JBUHFEaWhuNEo5VE5rQ016TG9EYVg5TnZjQ2FBa2VoZ0NESkF5a19WUFpPejFLbDd2X3lvWkZZeWQ0VXhaR1AxZTJxakZITTNOdUQyTjdEUUlUR0FjTDlDZHU1U3I3bzQxYmE5MV9jS24ydnZiNGVN?oc=5",
+  "names": [],
+  "one_line": "Hundreds of military personnel have been deployed to Cancun to combat cartel activity.",
+  "recent": [
+   {
+    "published": "2026-12-30T18:21:44+00:00",
+    "source": "Riviera Maya News",
+    "trade": false
+   }
+  ],
+  "score": 20,
+  "sources": [
+   "Riviera Maya News"
+  ],
+  "title": "Hundreds of military ordered deployed from Cancun to battle cartel activity in northwest",
+  "topic": "Military deployment Cancun",
+  "us": false
+ },
  "mexican-navy-smuggling-seizure": {
   "alerted": null,
   "big_sent": false,
@@ -7972,15 +8005,15 @@
   "eff": 40,
   "first_seen": "2026-12-25T18:08:07+00:00",
   "headlines": [
-   "Year in review: Take a look at WMAR-2 News' top stories of 2026",
    "Minster-on-Sea Christmas Eve crash: pedestrian dies",
    "Pit bulls attack delivery driver, biting groin area, Dallas TX",
    "Ringing in 2027: Which yachts are in St Barths for New Year’s Eve?",
    "80 MW power barge arrives in Venezuela ahead of planned January grid connection",
-   "India plans pilot voyage on Arctic sea route in 2027, Russian ambassador says"
+   "India plans pilot voyage on Arctic sea route in 2027, Russian ambassador says",
+   "Pit bull attacks person delivering package in Dallas, Dallas TX"
   ],
   "hot": null,
-  "last_seen": "2026-12-30T18:14:42+00:00",
+  "last_seen": "2026-12-30T18:34:09+00:00",
   "latest": {
    "link": "https://www.bairdmaritime.com/work-boat-world/other-workboats/filiz-sultan-powership-arrives-venezuela",
    "published": "2026-12-30T18:01:39+00:00",
@@ -7997,11 +8030,6 @@
   ],
   "one_line": "A pirate group has seized a fishing dhow off the coast of Somalia.",
   "recent": [
-   {
-    "published": "2026-12-30T06:25:15+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   },
    {
     "published": "2026-12-30T07:50:18+00:00",
     "source": "Free Press Kashmir",
@@ -8090,7 +8118,6 @@
   ],
   "score": 50,
   "sources": [
-   "Urban Acres",
    "Loose Cannon",
    "United States Coast Guard News (.mil)",
    "Steelers Now",
@@ -8129,7 +8156,8 @@
    "wfmynews2.com",
    "WMAR 2 News Baltimore",
    "UKNIP",
-   "BOAT International"
+   "BOAT International",
+   "NewsBreak: Local News & Alerts"
   ],
   "title": "Pirate group seizes fishing dhow off Somalia in new threat for shipping",
   "topic": "Warhammer game news",
@@ -9821,53 +9849,33 @@
   "eff": 85,
   "first_seen": "2026-12-24T23:07:01+00:00",
   "headlines": [
-   "Oil spill reaches Jeju's shores",
    "Oil spill cleanup on Jeju",
    "Jeju's Coast Covered in Oil... \"Abalone and Conch Are Going to Die\"",
    "Jindo Collision Oil Reaches Jeju Haenyeo Fishing Grounds, Coats Cormorant",
    "Cormorant Covered In Oil After Tanker Collision",
-   "South Korean coast guard books tanker’s third mate after collision and oil spill"
+   "South Korean coast guard books tanker’s third mate after collision and oil spill",
+   "South Korea Arrests Three Seafarers Following Tanker Collision and Oil Spill"
   ],
   "hot": "seoul-ship-collision-spill",
-  "last_seen": "2026-12-30T10:06:27+00:00",
+  "last_seen": "2026-12-30T18:34:09+00:00",
   "latest": {
-   "link": "https://www.bairdmaritime.com/security/incidents/accidents/new-challenge-third-mate-booked",
-   "published": "2026-12-30T09:51:20+00:00",
-   "title": "South Korean coast guard books tanker’s third mate after collision and oil spill"
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBkZzBvSV93TXo4ZnRvUnhNSlFGbklKLUhRWmtEbG9YRDhOZlNzWUtpX2Y3WGU3M1ZqYXdj?oc=5",
+   "published": "2026-12-30T11:12:01+00:00",
+   "title": "South Korea Arrests Three Seafarers Following Tanker Collision and Oil Spill"
   },
   "link": "https://www.marinelink.com/news/south-korea-battles-oil-spill-two-tankers-545350",
   "names": [],
   "one_line": "Two tankers collided off the coast of South Korea, resulting in an oil spill and containment efforts.",
   "recent": [
    {
-    "published": "2026-12-30T02:17:05+00:00",
-    "source": "The Korea Herald",
-    "trade": false
-   },
-   {
-    "published": "2026-12-30T01:40:01+00:00",
-    "source": "K-VIBE",
-    "trade": false
-   },
-   {
-    "published": "2026-12-30T04:40:38+00:00",
-    "source": "news.sbs.co.kr",
-    "trade": false
-   },
-   {
-    "published": "2026-12-30T04:47:37+00:00",
-    "source": "파이낸셜뉴스",
-    "trade": false
-   },
-   {
-    "published": "2026-12-30T06:00:01+00:00",
-    "source": "Prokerala",
-    "trade": false
-   },
-   {
     "published": "2026-12-30T09:51:20+00:00",
     "source": "Baird Maritime",
     "trade": true
+   },
+   {
+    "published": "2026-12-30T11:12:01+00:00",
+    "source": "Howl.Link",
+    "trade": false
    }
   ],
   "score": 85,
@@ -9904,7 +9912,8 @@
    "국민일보",
    "K-VIBE",
    "파이낸셜뉴스",
-   "Prokerala"
+   "Prokerala",
+   "Howl.Link"
   ],
   "started": "2026-12-23T10:00:00+00:00",
   "title": "South Korea Battles Oil Spill After Two Tankers Collide",

@@ -1,5 +1,5 @@
 {
- "ai_calls": 232,
+ "ai_calls": 233,
  "alerts": [],
  "blocked": [
   {
@@ -456,6 +456,11 @@
    "conf": 80,
    "reason": "EU sanctions on Russian energy exports",
    "title": "Russia sees LNG exports boom in 2026, but EU ban looms as new year nears"
+  },
+  {
+   "conf": 80,
+   "reason": "Mentions war fears as a market factor.",
+   "title": "US crude buildup trumps war fears as oil prices tumble"
   }
  ],
  "items": [
@@ -2151,6 +2156,27 @@
    "score": 25,
    "story": "ship-launches-2026",
    "title": "20,000-cubic-metre LNG bunkering vessel for Shanghai port group launched",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "mexican-cartel-deployment",
+   "title": "Hundreds of military ordered deployed from Cancun to battle cartel activity in northwest",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "none",
+   "title": "Pit bull attacks person delivering package in Dallas, Dallas TX",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "seoul-ship-collision-spill",
+   "title": "South Korea Arrests Three Seafarers Following Tanker Collision and Oil Spill",
    "us": false
   }
  ],
