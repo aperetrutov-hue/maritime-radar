@@ -385,19 +385,19 @@
   "eff": 40,
   "first_seen": "2026-12-23T03:58:36+00:00",
   "headlines": [
-   "Two F-16 fighter jets collide while taxiing at Arizona airport; pilots undergo medical evaluation",
    "Two US F-16 Fighter Jets Collide at Tucson International Airport in Arizona; Pilots Safe",
    "Bomb threat aboard LGA-bound flight",
    "Two military jets catch fire after colliding on the ground at Tucson International Airport",
    "Two F-16 fighter jets collide at Tucson International Airport, pilots medically evaluated",
-   "29 DEC 26 - On a peak holiday travel day, two F-16s collided on a Tucson airport runway. A passenger plane landed at New York City’s LaGuardia after a bomb threat."
+   "29 DEC 26 - On a peak holiday travel day, two F-16s collided on a Tucson airport runway. A passenger plane landed at New York City’s LaGuardia after a bomb threat.",
+   "Spatial Disorientation and Delayed Recovery Damage Cessna 172"
   ],
   "hot": null,
-  "last_seen": "2026-12-30T11:24:52+00:00",
+  "last_seen": "2026-12-30T14:20:06+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMixwJBVV95cUxQMG91VnpEOHJ2dERQSnRSZGRNQk1ITklMWS1LV19XTE1YcnUydnFTWmZlcURBOWZqZVZVN2cxeGd3RHduLU94YWthcnZUWmFlU21MSGJqaFdtMUpRSl9TOUlucTV0NmpIcTdqM3V2aXBXRVJrMG9nWGs4eGZzdTl6dXJjVklFb28wSkJURnVzSmJTRkxTSXhEWlZrTGdxUUtOczFKOE16cG1hXzliY05IczVJSWFzUEZOdXhBQ2JWemFVbUVESTE4S25xemhPQ3pjNWx4QllCbVRndFdaa1BtYXJjVm9RM3YzdTJZbnNtT2ZIa1I3dzc5OEN3NmRSUGE5emxFbEhfRFF1cDZsTnpCRkJud3N2NW1tTUpTMWxZZGY3UmFiaF9QSmVtTTFHeE5uMEVmeGJqMEtmVDR3T3h4dTNxcUdpNmc?oc=5",
-   "published": "2026-12-30T07:22:45+00:00",
-   "title": "29 DEC 26 - On a peak holiday travel day, two F-16s collided on a Tucson airport runway. A passenger plane landed at New York City’s LaGuardia after a bomb threat."
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYnFLX3I4bWEwUTRKS0p4SWpqcDdZV3ItSDQtOXhSUC1lZVE5RW93N3JBRlh6TlZ4d2hrOHRrOTdFTlpOX1U0c2NfV1Y4d0NOS3VPdWRnZVdhYjhlaU5GS2RUUHBIMzRacXNpV0JoUDNfNWlzRVdiYlBWY1NGUUNXbmJfUl9ScmZZZGpITmZDVGFoTzZhWnJ3SGx2dDBtS3hDSjBVNy02OUo?oc=5",
+   "published": "2026-12-30T14:09:00+00:00",
+   "title": "Spatial Disorientation and Delayed Recovery Damage Cessna 172"
   },
   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB6U2Fqd3p5a0tSdk5CdXFxX3QxMW9zdnluNndxUHNSeTFVblJ3dUM5LVNWSkw1MEE5VlJ0UTVxRFlwNHRYQ2lQSjV3dHMwWW5yOU1VQ1pzc09QNF92WW43QmtCSm4?oc=5",
   "names": [
@@ -405,11 +405,6 @@
   ],
   "one_line": "The FAA is investigating a near-midair collision involving a Delta flight and a private jet.",
   "recent": [
-   {
-    "published": "2026-12-30T00:59:58+00:00",
-    "source": "Lokmat Times",
-    "trade": false
-   },
    {
     "published": "2026-12-30T03:26:07+00:00",
     "source": "Lokmat Times",
@@ -428,6 +423,11 @@
    {
     "published": "2026-12-30T07:22:45+00:00",
     "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   },
+   {
+    "published": "2026-12-30T14:09:00+00:00",
+    "source": "General Aviation News",
     "trade": false
    }
   ],
@@ -452,7 +452,8 @@
    "Cruise Addicts",
    "Channels Television",
    "GMA Network",
-   "Daily Sitka Sentinel"
+   "Daily Sitka Sentinel",
+   "General Aviation News"
   ],
   "title": "FAA Investigates Delta Near-Midair Collision Involving Private Jet",
   "topic": "Aviation accident report",
@@ -536,40 +537,6 @@
   ],
   "title": "The Baltic Express Makes for Safety in Vladivostok",
   "topic": "Baltic Express transit",
-  "us": false
- },
- "baltica-2-wind-farm": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -37,
-  "first_seen": "2026-12-23T14:03:42+00:00",
-  "headlines": [
-   "Van Oord Completes 111-Monopile Installation Campaign at Baltica 2"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-23T14:03:42+00:00",
-  "latest": {
-   "link": "https://www.marinelink.com/news/van-oord-completes-monopile-installation-545316",
-   "published": "2026-12-23T13:37:31+00:00",
-   "title": "Van Oord Completes 111-Monopile Installation Campaign at Baltica 2"
-  },
-  "link": "https://www.marinelink.com/news/van-oord-completes-monopile-installation-545316",
-  "names": [],
-  "one_line": "Van Oord has completed the installation of 111 monopile foundations for the Baltica 2 offshore wind farm in Poland.",
-  "recent": [
-   {
-    "published": "2026-12-23T13:37:31+00:00",
-    "source": "MarineLink",
-    "trade": true
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "MarineLink"
-  ],
-  "title": "Van Oord Completes 111-Monopile Installation Campaign at Baltica 2",
-  "topic": "Offshore wind installation",
   "us": false
  },
  "bangladesh-cigarette-smuggling-arrest": {
@@ -5600,10 +5567,11 @@
   "headlines": [
    "Tanker Oil Spill Puts Jeju on High Alert, More Oil Reaching Shore Unlikely",
    "Oil From South Korean Tanker Collision Washes Ashore On Jeju Island Four Days After The Accident",
-   "Bunker Fuel Oil From Jindo Collision Coats Jeju Coastline"
+   "Bunker Fuel Oil From Jindo Collision Coats Jeju Coastline",
+   "Oil From South Korean Tanker Collision Washes Ashore On Jeju Island Four Days After Accident"
   ],
   "hot": null,
-  "last_seen": "2026-12-30T13:41:12+00:00",
+  "last_seen": "2026-12-30T14:20:06+00:00",
   "latest": {
    "link": "https://www.marineinsight.com/jeju-oil-spill-washes-ashore-tanker-collision/?utm_source=rss&utm_medium=rss&utm_campaign=jeju-oil-spill-washes-ashore-tanker-collision",
    "published": "2026-12-30T12:25:30+00:00",
@@ -5626,6 +5594,11 @@
    {
     "published": "2026-12-30T08:23:26+00:00",
     "source": "Seoul Economic Daily",
+    "trade": false
+   },
+   {
+    "published": "2026-12-30T11:55:30+00:00",
+    "source": "Marine Insight",
     "trade": false
    }
   ],
@@ -7065,40 +7038,6 @@
   "title": "Malaysian Army Searches for Missing Soldier in Sungai Sedili: 5 outlets compared",
   "topic": "Missing soldier search",
   "us": false
- },
- "manasquan-river-submerged-boat": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -32,
-  "first_seen": "2026-12-23T14:03:42+00:00",
-  "headlines": [
-   "Submerged boat remains in Manasquan River"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-23T14:03:42+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdDRmSk5nbDB5b2hPODVtQnFSNGpYejZvMkF6YWxCS1lMOHlGRDJPWEdpZWhsSkNiZERIeTB1UXlaR28zR25SWGd1ZG1HTmpzcmFUY0FsX3lfSFE1cWc0cThSc3dpTmluaVZ3eS1sRHFJR2VwVkZuVWxxWm5nX1V4d19RMzFma2tyQzlxak9CdVphZDY1bmRBT0xmemNDT2xsYnB6cWZYMA?oc=5",
-   "published": "2026-12-23T10:52:16+00:00",
-   "title": "Submerged boat remains in Manasquan River"
-  },
-  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdDRmSk5nbDB5b2hPODVtQnFSNGpYejZvMkF6YWxCS1lMOHlGRDJPWEdpZWhsSkNiZERIeTB1UXlaR28zR25SWGd1ZG1HTmpzcmFUY0FsX3lfSFE1cWc0cThSc3dpTmluaVZ3eS1sRHFJR2VwVkZuVWxxWm5nX1V4d19RMzFma2tyQzlxak9CdVphZDY1bmRBT0xmemNDT2xsYnB6cWZYMA?oc=5",
-  "names": [],
-  "one_line": "A submerged boat remains a hazard in the Manasquan River.",
-  "recent": [
-   {
-    "published": "2026-12-23T10:52:16+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 30,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Submerged boat remains in Manasquan River",
-  "topic": "Submerged boat hazard",
-  "us": true
  },
  "mangaluru-scooter-tanker-collision": {
   "alerted": null,

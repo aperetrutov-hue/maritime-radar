@@ -1,5 +1,5 @@
 {
- "ai_calls": 175,
+ "ai_calls": 176,
  "alerts": [],
  "blocked": [
   {
@@ -1574,6 +1574,20 @@
    "score": 65,
    "story": "coast-guard-rescue-operation",
    "title": "3 rescued from vessel during storm in Rockland Harbor",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 65,
+   "story": "jeju-tanker-spill",
+   "title": "Oil From South Korean Tanker Collision Washes Ashore On Jeju Island Four Days After Accident",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "aviation-accident-report",
+   "title": "Spatial Disorientation and Delayed Recovery Damage Cessna 172",
    "us": true
   }
  ],
