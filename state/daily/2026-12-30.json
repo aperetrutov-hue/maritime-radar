@@ -1,5 +1,5 @@
 {
- "ai_calls": 151,
+ "ai_calls": 156,
  "alerts": [],
  "blocked": [
   {
@@ -216,6 +216,16 @@
    "conf": 100,
    "reason": "Military operation involving sea mines.",
    "title": "Royal Navy robot destroys sea mine"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "One Of The World’s Largest LNG Carriers Hit By Multiple Unidentified Objects In Hormuz"
+  },
+  {
+   "conf": 80,
+   "reason": "Claims of witnessing military strikes/bombing operations.",
+   "title": "Cruise passengers say they witnessed US bombers targeting Cuba"
   }
  ],
  "items": [
@@ -1401,6 +1411,34 @@
    "story": "underwater-drone-tech",
    "title": "Power Beneath the Surface: The Evolution of Subsea Energy Storage",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "china-bulker-liquefaction-warning",
+   "title": "China Warns Shipping Companies Of Cargo Liquefaction Risk After Bulk Carrier Loaded With Iron Ore Concentrate Capsizes",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "kairos-tanker-grounding-sozopol",
+   "title": "Tanker Kairos expected to be towed from Sozopol in early January",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "cruise-news-roundup-dec-2026",
+   "title": "Six Cruise Ships to Spend New Year’s Eve in Rio’s Copacabana Beach",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "us-navy-operations",
+   "title": "US Navy Amphibious Assault Ship Uses 3D Printing To Make Replacement Parts At Sea",
+   "us": true
   }
  ],
  "learned": [
