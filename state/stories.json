@@ -5333,20 +5333,21 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-29T21:43:38+00:00",
+  "brk_at": "2026-12-30T03:15:46+00:00",
   "brk_score": 70,
   "checked_old": null,
   "first_seen": "2026-12-29T20:35:25+00:00",
   "headlines": [
    "Video: Electric Supply Boat Sinks off Singapore",
-   "Video: Battery-Electric Supply Boat Sinks off Singapore"
+   "Video: Battery-Electric Supply Boat Sinks off Singapore",
+   "Electric supply boat sinks in Singapore harbour; all on board evacuated"
   ],
   "hot": null,
-  "last_seen": "2026-12-29T21:43:38+00:00",
+  "last_seen": "2026-12-30T03:15:46+00:00",
   "latest": {
-   "link": "https://maritime-executive.com/article/video-electric-supply-boat-sinks-off-singapore",
-   "published": "2026-12-29T20:16:00+00:00",
-   "title": "Video: Battery-Electric Supply Boat Sinks off Singapore"
+   "link": "https://www.bairdmaritime.com/security/incidents/accidents/hydromover-002-sinks-singapore-harbour",
+   "published": "2026-12-30T02:51:06+00:00",
+   "title": "Electric supply boat sinks in Singapore harbour; all on board evacuated"
   },
   "link": "https://maritime-executive.com/article/video-electric-supply-boat-sinks-off-singapore",
   "names": [
@@ -5363,11 +5364,17 @@
     "published": "2026-12-29T20:16:00+00:00",
     "source": "The Maritime Executive",
     "trade": true
+   },
+   {
+    "published": "2026-12-30T02:51:06+00:00",
+    "source": "Baird Maritime",
+    "trade": true
    }
   ],
   "score": 70,
   "sources": [
-   "The Maritime Executive"
+   "The Maritime Executive",
+   "Baird Maritime"
   ],
   "title": "Video: Battery-Electric Supply Boat Sinks off Singapore",
   "topic": "Electric boat sinking",

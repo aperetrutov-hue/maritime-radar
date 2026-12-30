@@ -1,5 +1,5 @@
 {
- "ai_calls": 57,
+ "ai_calls": 58,
  "alerts": [],
  "blocked": [
   {
@@ -470,6 +470,13 @@
    "story": "none",
    "title": "Driver brings hawk stuck in truck grille to Oklahoma wildlife hospital, then helps free it",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "hydromover-sinking-singapore",
+   "title": "Electric supply boat sinks in Singapore harbour; all on board evacuated",
+   "us": false
   }
  ],
  "morning_sent": false,
