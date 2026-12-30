@@ -1,5 +1,5 @@
 {
- "ai_calls": 227,
+ "ai_calls": 228,
  "alerts": [],
  "blocked": [
   {
@@ -451,6 +451,11 @@
    "conf": 100,
    "reason": "US military operations in conflict zone",
    "title": "U.S. Marines Demonstrate Long-Range Military Reach Near Red Sea With Nighttime MV-22B Osprey Refueling"
+  },
+  {
+   "conf": 80,
+   "reason": "EU sanctions on Russian energy exports",
+   "title": "Russia sees LNG exports boom in 2026, but EU ban looms as new year nears"
   }
  ],
  "items": [
@@ -2097,6 +2102,55 @@
    "score": 20,
    "story": "maritime-tech-research",
    "title": "Exploring a marine diesel engine in 3D",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "none",
+   "title": "Minster-on-Sea Christmas Eve crash: pedestrian dies",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "none",
+   "title": "Pit bulls attack delivery driver, biting groin area, Dallas TX",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "none",
+   "title": "Ringing in 2027: Which yachts are in St Barths for New Year’s Eve?",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "none",
+   "title": "80 MW power barge arrives in Venezuela ahead of planned January grid connection",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "none",
+   "title": "India plans pilot voyage on Arctic sea route in 2027, Russian ambassador says",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "croatian-ferry-collision-charges",
+   "title": "Croatian ferry's first officer charged over collision that killed four off Split",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "ship-launches-2026",
+   "title": "20,000-cubic-metre LNG bunkering vessel for Shanghai port group launched",
    "us": false
   }
  ],
