@@ -760,12 +760,12 @@
   "yt": [
    {
     "channel": "SuperYacht & Marine News",
-    "hours": 65,
+    "hours": 66,
     "id": "zHxEZ4s9Vls",
     "published": "2026-12-27T22:00:15+00:00",
-    "ratio": 24.6,
+    "ratio": 24.8,
     "title": "Superaycht Involved in Multiple Incidents and MASSIVE lawsuit Finally Sold | SY News",
-    "views": 91864
+    "views": 92497
    }
   ]
  },
@@ -1581,12 +1581,12 @@
   "yt": [
    {
     "channel": "Be The Captain",
-    "hours": 142,
+    "hours": 143,
     "id": "j-KZo7zlGlM",
     "published": "2026-12-24T16:49:16+00:00",
     "ratio": 3.2,
     "title": "The Greatest Christmas Rescue in Sailing History | Pete Goss, 1996",
-    "views": 152338
+    "views": 152464
    }
   ]
  },
@@ -2387,12 +2387,12 @@
   "yt": [
    {
     "channel": "Cruise News Today",
-    "hours": 51,
+    "hours": 52,
     "id": "DKNC34FmJxQ",
     "published": "2026-12-28T12:00:21+00:00",
     "ratio": 1.5,
     "title": "Cruise Passenger Rescued Alive After Going Overboard",
-    "views": 67165
+    "views": 67325
    }
   ]
  },
@@ -2693,12 +2693,12 @@
   "yt": [
    {
     "channel": "La Lido Loca",
-    "hours": 19,
+    "hours": 20,
     "id": "rthFjHFg244",
     "published": "2026-12-29T20:16:19+00:00",
     "ratio": 1.4,
     "title": "Paid $8,300 for a Cruise to Be Insulted by Crew?!",
-    "views": 125775
+    "views": 129310
    }
   ]
  },
@@ -6778,6 +6778,41 @@
   "topic": "Yacht sinking",
   "us": true
  },
+ "maafilaafushi-ferry-fire-sinking": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-30T16:46:38+00:00",
+  "brk_score": 65,
+  "first_seen": "2026-12-30T16:46:38+00:00",
+  "headlines": [
+   "RTL ferry sinks near Maafilaafushi after catching fire, two crew members rescued"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-30T16:46:38+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1HcmRDem84WkNZZ20zaDRfb0hJcXhfMVdSQ0JtUmNTbVBUNTdwM1RQS0RqdGlLZS1ibURrWEpaRGVkLWs?oc=5",
+   "published": "2026-12-30T15:13:06+00:00",
+   "title": "RTL ferry sinks near Maafilaafushi after catching fire, two crew members rescued"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1HcmRDem84WkNZZ20zaDRfb0hJcXhfMVdSQ0JtUmNTbVBUNTdwM1RQS0RqdGlLZS1ibURrWEpaRGVkLWs?oc=5",
+  "names": [],
+  "one_line": "A ferry caught fire and sank near Maafilaafushi, resulting in the rescue of two crew members.",
+  "recent": [
+   {
+    "published": "2026-12-30T15:13:06+00:00",
+    "source": "SunOnline International",
+    "trade": false
+   }
+  ],
+  "score": 65,
+  "sources": [
+   "SunOnline International"
+  ],
+  "title": "RTL ferry sinks near Maafilaafushi after catching fire, two crew members rescued",
+  "topic": "Ferry fire and sinking",
+  "us": false
+ },
  "maine-marina-sailboat-fire": {
   "alerted": null,
   "big_sent": false,
@@ -9414,6 +9449,41 @@
   "title": "India launches advanced ocean research vessel ‘Sagar Manthan’ in Kolkata",
   "topic": "Research vessel launch",
   "us": false
+ },
+ "san-diego-boat-evasion-missing": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-30T16:46:38+00:00",
+  "brk_score": 70,
+  "first_seen": "2026-12-30T16:46:38+00:00",
+  "headlines": [
+   "Person missing in water off San Diego near border after boat tries to avoid Coast Guard"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-30T16:46:38+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSDhZT3ptTzg5R0x2SFd3RmhKZjloUVAzNm9MX1FaYzc0Ni1xUXp4UHRhNnVuTE1zRHBTMVdWRXRfa1R2WXl2dWdxckNoRVBXTXFpdV9oUHI0bkY5WjVJaGVZczh1TXh0dm92cVpVbi1YdFFwRkl5REViU29IUExjeDBkdlNkZ3VhbXhDeDE3a0RIY1NLbTk1SlZPMW1CRENBWFJfNURnemE?oc=5",
+   "published": "2026-12-30T16:36:39+00:00",
+   "title": "Person missing in water off San Diego near border after boat tries to avoid Coast Guard"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSDhZT3ptTzg5R0x2SFd3RmhKZjloUVAzNm9MX1FaYzc0Ni1xUXp4UHRhNnVuTE1zRHBTMVdWRXRfa1R2WXl2dWdxckNoRVBXTXFpdV9oUHI0bkY5WjVJaGVZczh1TXh0dm92cVpVbi1YdFFwRkl5REViU29IUExjeDBkdlNkZ3VhbXhDeDE3a0RIY1NLbTk1SlZPMW1CRENBWFJfNURnemE?oc=5",
+  "names": [],
+  "one_line": "A search is underway for a person missing in the water off San Diego after a boat attempted to evade the Coast Guard.",
+  "recent": [
+   {
+    "published": "2026-12-30T16:36:39+00:00",
+    "source": "CBS News",
+    "trade": false
+   }
+  ],
+  "score": 70,
+  "sources": [
+   "CBS News"
+  ],
+  "title": "Person missing in water off San Diego near border after boat tries to avoid Coast Guard",
+  "topic": "Boat evasion and search",
+  "us": true
  },
  "santa-maria-archaeology": {
   "alerted": null,
@@ -12760,12 +12830,12 @@
   "yt": [
    {
     "channel": "Neu",
-    "hours": 191,
+    "hours": 192,
     "id": "AxQ_LYImTjA",
     "published": "2026-12-22T16:13:46+00:00",
     "ratio": 4.3,
     "title": "Why A Bank Is Buying Oil Tankers",
-    "views": 358307
+    "views": 359330
    }
   ]
  },
@@ -12791,12 +12861,12 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 145,
+    "hours": 146,
     "id": "hBquxlk9nYY",
     "published": "2026-12-24T13:59:57+00:00",
     "ratio": 2.0,
     "title": "Idiots in Boats Caught on Camera | Ep. 38 (Best of 2026)",
-    "views": 153908
+    "views": 154014
    }
   ]
  },
@@ -12833,21 +12903,21 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 73,
+    "hours": 74,
     "id": "X8qvuvQkKdo",
     "published": "2026-12-27T14:00:05+00:00",
     "ratio": 1.5,
     "title": "Idiots in Boats Caught on Camera | Ep. 40 (Best of 2026)",
-    "views": 114553
+    "views": 114986
    },
    {
     "channel": "Unreal Zone",
-    "hours": 49,
+    "hours": 50,
     "id": "RqQgmBfKF40",
     "published": "2026-12-28T13:59:58+00:00",
     "ratio": 1.4,
     "title": "Idiots in Boats Caught on Camera | Ep. 41 (Best of 2026)",
-    "views": 108882
+    "views": 111370
    }
   ]
  },
@@ -12890,12 +12960,12 @@
   "yt": [
    {
     "channel": "The Shiplife ",
-    "hours": 134,
+    "hours": 135,
     "id": "NWgTQuU64BA",
     "published": "2026-12-25T01:37:43+00:00",
     "ratio": 2.3,
     "title": "Reckless Cruise Passengers Don’t Care About Getting Banned ",
-    "views": 143388
+    "views": 143442
    }
   ]
  },
@@ -12942,12 +13012,12 @@
   "yt": [
    {
     "channel": "Embrace Today",
-    "hours": 160,
+    "hours": 161,
     "id": "tvkFqHl82LE",
     "published": "2026-12-23T23:33:34+00:00",
     "ratio": 1.6,
     "title": "What ACTUALLY Happens on a Cruise Ship on Christmas Day",
-    "views": 57676
+    "views": 57758
    }
   ]
  },
@@ -12973,12 +13043,12 @@
   "yt": [
    {
     "channel": "Neu",
-    "hours": 141,
+    "hours": 142,
     "id": "DosKZS2oYWA",
     "published": "2026-12-24T18:45:34+00:00",
     "ratio": 3.0,
     "title": "Why the World’s Biggest Shipping Company Is Buying Planes",
-    "views": 246266
+    "views": 247422
    }
   ]
  },
