@@ -1,14 +1,14 @@
-# News board — Wed 30 Dec 16:00 Vilnius
+# News board — Wed 30 Dec 16:30 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## TECH
 - **71** 🇺🇸 **Tesla door handle investigation** — US regulators have expanded an investigation into Tesla door handles to cover 3.7 million vehicles.
   - Angle: NHTSA expands Tesla door handle investigation to 3.7 million vehicles · Show: Tesla vehicle footage · Next: NHTSA final report
-  - 53 outlets · first report 27 h ago · YT best: Ryan Shaw 141K in 20.1h · [news](https://news.google.com/rss/articles/CBMifkFVX3lxTE9OSll2RUpJN2tYd3RtMkk5ZHhaMWgxV21pSW5NRnN6Q0syOHBONXR5eUpfaGVtaFp0NUVvbGM1dGRIc0J3ZFlDRjV6VnZkSWJBeUlFdWx3WnpfYVdpNkxTblZ4VVd2TmhNb0pwZEdVNWgxenE2cmxOa2VTMWlkUQ?oc=5)
+  - 53 outlets · first report 28 h ago · YT best: Ryan Shaw 141K in 20.1h · [news](https://news.google.com/rss/articles/CBMifkFVX3lxTE9OSll2RUpJN2tYd3RtMkk5ZHhaMWgxV21pSW5NRnN6Q0syOHBONXR5eUpfaGVtaFp0NUVvbGM1dGRIc0J3ZFlDRjV6VnZkSWJBeUlFdWx3WnpfYVdpNkxTblZ4VVd2TmhNb0pwZEdVNWgxenE2cmxOa2VTMWlkUQ?oc=5)
 - **61** 🇺🇸 **Wyoming cyberattack emergency** — Wyoming has declared a state of emergency and deployed the National Guard following a series of AI-linked cyberattacks.
   - Angle: Wyoming Declares State of Emergency Over AI-Linked Cyberattacks · Show: press conference · Next: investigation report
-  - 46 outlets · first report 44 h ago · [news](https://news.google.com/rss/articles/CBMiugFBVV95cUxNTEFjYlRPTURmZGxCeTl3aDN3anBXLWVwRE1oai1yb21BUGZMOWRyVVdONF8zeEp3aTdrVENVbmpZZ2w4S1FZU29xc1VMcHc4UkRBZzgzTjBuUmZ0NnREV2NQa0ZCWnlSYkNNd09oUzRKNzV3T3c4cWVEVnBPdEc1U21BaGVLVUM2Ry1NZlg5eGE1SGZiZFIzVjVIZm9KWDdsMUxTZDJLX3Y4b0NJS2p2QWdVS3o3bnJieUE?oc=5)
+  - 46 outlets · first report 45 h ago · [news](https://news.google.com/rss/articles/CBMiugFBVV95cUxNTEFjYlRPTURmZGxCeTl3aDN3anBXLWVwRE1oai1yb21BUGZMOWRyVVdONF8zeEp3aTdrVENVbmpZZ2w4S1FZU29xc1VMcHc4UkRBZzgzTjBuUmZ0NnREV2NQa0ZCWnlSYkNNd09oUzRKNzV3T3c4cWVEVnBPdEc1U21BaGVLVUM2Ry1NZlg5eGE1SGZiZFIzVjVIZm9KWDdsMUxTZDJLX3Y4b0NJS2p2QWdVS3o3bnJieUE?oc=5)
 - **57** 🇺🇸 **Google Gemini hack** — Google has confirmed that attackers stole code linked to its Gemini AI models during a cyberattack on Christmas.
   - Angle: Google confirms Gemini AI code stolen in Christmas cyberattack · Show: company logo · Next: security audit report
   - 17 outlets · first report 23 h ago · [news](https://news.google.com/rss/articles/CBMimwFBVV95cUxPb1VqdE4yNDJ3SG5tRk9EVE9LS3hERUR4MEROVUxNaEIyQ3VYTS12dGpSczVpUEZLYmFpR2RHRUt5eHdISURUUlVqRk5FMWVYMXlONHlvR0p6NUpjR3gtUFZSaFo4akFlSDB4ZW56Wmp0aURYSWp2TmRySkhYX1FZNlYtVkRSMi1UcVJnSnZCbkZFaWxIdmc3azF1aw?oc=5)
@@ -26,4 +26,4 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 4 outlets · first report 5 h ago · [news](https://news.google.com/rss/articles/CBMiugFBVV95cUxNbHo0SHc4MDNYN0RCM0JSOTBfMWJKYlBRU0JjTXF6cnZXZ3RMcW5TUS03blFrbE1jWS1semdoeDVDMlNJcm1OQ0dXbGJGVTloZjJjdUN6UXFpWTVyWHBQOWQ3ZjU3cFFNb3ZYemloOTFCMWh1XzRaVmNlUGFNQWNkelNfdDNPMVF4TUJqcy1CRFVmOURxU3lMV0kyRW5CUExEbGVldGplNjk1b0dWTTA4SF9FX28wcHhoTWc?oc=5)
 - **43** **TSB bank outage** — Millions of TSB customers in the UK are unable to access their accounts due to a major banking app outage.
   - Angle: Millions of TSB customers hit by major banking app outage · Show: app error screen
-  - 10 outlets · first report 4 h ago · [news](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTWxWUVk4MVFiZ0FwS3JCb2t5RVBVNjNUZ3RKT0FSVG9LNW9lby1HeTZqRGV4Zi1GS0lUN3F5VVFraGRKWkdJRHkwTnF1dDRiX2lMRENNbV9lOXd2dEZjM2g3UExyaHpuVGtFY0dZTWhqOGNJRnJpbUxMVDFYR0RLU1Mtbnpwb2dnTkFZ?oc=5)
+  - 10 outlets · first report 5 h ago · [news](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTWxWUVk4MVFiZ0FwS3JCb2t5RVBVNjNUZ3RKT0FSVG9LNW9lby1HeTZqRGV4Zi1GS0lUN3F5VVFraGRKWkdJRHkwTnF1dDRiX2lMRENNbV9lOXd2dEZjM2g3UExyaHpuVGtFY0dZTWhqOGNJRnJpbUxMVDFYR0RLU1Mtbnpwb2dnTkFZ?oc=5)
