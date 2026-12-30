@@ -1,5 +1,5 @@
 {
- "ai_calls": 211,
+ "ai_calls": 216,
  "alerts": [],
  "blocked": [
   {
@@ -396,6 +396,26 @@
    "conf": 95,
    "reason": "Military naval fleet expansion and threat assessment.",
    "title": "Pentagon doubles estimate of China’s nuclear attack submarine fleet to 12 in sobering report"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Saudis Continue to Focus on Oil Targets in Houthi Ports"
+  },
+  {
+   "conf": 100,
+   "reason": "Conflict-related shelling incident",
+   "title": "The Russian occupiers sought an international response over the alleged shelling of the Russian city of Lgov"
+  },
+  {
+   "conf": 90,
+   "reason": "Attack on a vessel in a conflict-prone region",
+   "title": "Vessel ablaze after being struck off United Arab Emirates' coast, and other Mideast news"
+  },
+  {
+   "conf": 95,
+   "reason": "Naval operations in a conflict zone",
+   "title": "South Korean naval unit gets larger Middle East remit"
   }
  ],
  "items": [
@@ -1916,6 +1936,27 @@
    "score": 70,
    "story": "san-diego-boat-evasion-missing",
    "title": "Person missing in water off San Diego near border after boat tries to avoid Coast Guard",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "bc-ferries-weather-cancellations",
+   "title": "BC Ferries warns of disruptions due to high wind as weather system hits coast",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "schooner-maine-rescue",
+   "title": "Historic Ship Sinks Off the Coast of Maine",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "none",
+   "title": "Photographer Captures Osprey Unbothered as SLS Rocket Crawls Toward Pad 39B",
    "us": true
   }
  ],

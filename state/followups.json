@@ -3221,6 +3221,16 @@
   "topic": "California atmospheric river storm",
   "waves": []
  },
+ "california-atmospheric-river-storm": {
+  "added": "2026-12-30T16:56:20+00:00",
+  "first": "2026-12-29T20:27:03+00:00",
+  "last_check": null,
+  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOR2ZYQldMUTJ2MXdUQzZ1ekY2R0ZSbU82VDVzaVVYSl9YX29EejYwc0xLblMycEp5aFZxOXRXd1c3MmVQZ1RiRlo0RDczVnY5WVd3ZUYzSXdfa2VvRE10MkVGbjEwQnlfbVNZeUpwZ1JNaVhIY09VMEo4VXdXZHhkOGFXMzdjWDVTU3FXMmRVbFZuN2U3RTBNRjJiSXAteS03VEZYdlA4MEVqVXJ3TWZHZl9yTkNNWFo0dm5kcGlyQdIBxAFBVV95cUxOR3g1VTMwbGtHMVRHOHFiU21OQ3BhdlBPSWtubEdVQm1LN1pLMXZ3MU5qWnFPUUpQUi1POE9hQVJnRzBOT0xBSENnS0UyUHBkOWdlRDZySkN5ZDU0OGFrUU9BVnBwNUl5MWs0RWdkNnpQSC1vNDVVcFRnM2lBWjhHV1NTTFd4RGx3UXpkYzB5UjFIUDZVdi1KNjNVSFRpRndqV3FqODEzeWU5YTZNZ3I2ejM1MG5nSGZXbkJvVEFWQ1ZpQ0R1?oc=5",
+  "niche": "WEATHER",
+  "one_line": "A powerful atmospheric river is causing flash flooding and blizzard conditions across California.",
+  "topic": "California atmospheric river storm",
+  "waves": []
+ },
  "california-avalanche-lawsuit": {
   "added": "2026-12-15T06:49:32+00:00",
   "first": "2026-12-13T11:19:30+00:00",
@@ -3449,8 +3459,8 @@
   "next": "NTSB preliminary report",
   "next_date": "2027-01-30",
   "niche": "RAIL",
-  "one_line": "High winds blow freight train cars off a trestle bridge in Northern California.",
-  "topic": "Northern California train derailment",
+  "one_line": "High winds blew freight train cars off a trestle bridge in Northern California.",
+  "topic": "California train derailment",
   "waves": []
  },
  "california-winter-storm": {
@@ -3510,6 +3520,9 @@
  },
  "canton-small-plane-crash-landing": {
   "added": "2026-12-29T15:13:09+00:00",
+  "aka": [
+   "canton-plane-crash"
+  ],
   "first": "2026-12-28T23:09:33+00:00",
   "last_check": "2026-12-29T15:13:09+00:00",
   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMFBiaDd1d3k2OEM4QTZULW1Na2p5aWYtRlU3TlhtamM0cWptdnJMU09mbWpuTUphdXI3THVZWE5OenNCbVlJNVItcXNrS3NZa1JpcXJrRUpVaUZDMlh2ZXVYbU9PczBsTE9OSWZGdDlKN1YxOVEzbEU0cElZVDNyUVAweDE?oc=5",
@@ -4090,11 +4103,11 @@
   ],
   "first": "2026-12-29T12:00:00+00:00",
   "last_check": "2026-12-29T12:16:22+00:00",
-  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ZVGRlUTFnVVEwSk9IbWRqVGx2LVA0VC14dzQwYkE2TzJuOUFxeXUwX05LZXJBaHhtNHl4UDlPckxqRWFkSllQT2JSYVVBYk9WNTg2WVMzckxCOXN2b3VSdXpvSEpFSkhBV0F3M1MySk5HSEVpcUNseUNTVnV0VFk?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOdW9tSVRkNVhEM2NLeWNkbDNOc0tjV2lZUy0wNDRUbHZ2bEt0SUJFdnprT3JzT3lHN2trdW9GamRrLXp6a2ZZYnRvSWhUVlVqQWhYUUtaUlk0NnROQjRLb01OckRjYmtkOTBIZWRCNkgzV2NDbTZmZWR1Z0ZJcnZNTnc2SQ?oc=5",
   "next": "Power restoration updates",
   "next_date": "2026-12-31",
   "niche": "WEATHER",
-  "one_line": "The Christmas 2026 bomb cyclone has left 4 people dead and thousands without power across the region.",
+  "one_line": "A powerful bomb cyclone caused widespread power outages and blizzard conditions across the US.",
   "topic": "Christmas 2026 bomb cyclone",
   "waves": []
  },
@@ -10344,11 +10357,11 @@
   "added": "2026-12-14T10:29:55+00:00",
   "first": "2026-12-14T05:53:55+00:00",
   "last_check": "2026-12-29T01:51:51+00:00",
-  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSXZ5VEVkWlBwUkxON0ZzeFlHNUxpUTdLZFRwV3RxcWpxNjFLTExBU3FpZURMOWtEWWV0YlJDODdnLXk4UVpUVzZkNVNSdm1mYkxPQUpDVkhrdlpFekZWUk04STNlMnBYT2REUXFPN1lORElLc0JTSXRtUTVDQzM4LU5DSjdHNlFxNklBLVY2NnE2YzhXWk0welhOU2pBNWIzR2w0OGU5bEhLU2RCZ1gzUDZJck0?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPa3RzTENrancwVTlyeHE3aEhVZUpiTFAwWmJpWGpHb3JpYTh2anZLQW1wVkRkTWluT09YU2xzdnp5RWFnVjJRQnlaMEd3SW9SQUM1WHBLOFFZeFpnRFFVWEU1cnRISUlpM244bXhMSWFRdnZiZDVsWmRfUG5kOEdqUE1aU0VwRHA4QTNuX1RyS2c4eU9JWE8wT2NtQ2ZvSXk0ZVJXc21Yb1FZS3ctVlZ5TEM3aw?oc=5",
   "next": "USGS volcanic activity update",
   "next_date": "2026-12-31",
   "niche": "DISASTER",
-  "one_line": "Hawaii's Kilauea volcano has erupted again, setting a record for lava fountaining.",
+  "one_line": "Hawaii's Kilauea volcano erupted, sending lava 650 feet into the air and breaking eruption records.",
   "topic": "Kilauea volcano eruption",
   "waves": [
    {
@@ -15506,7 +15519,7 @@
  "our-california-levee": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-12-01T00:00:00+00:00",
-  "last_check": "2026-12-30T10:35:58+00:00",
+  "last_check": "2026-12-30T16:56:20+00:00",
   "niche": "ENG",
   "one_line": "California levee broke during the record 2026 El Nino storms",
   "ours": true,
@@ -15567,7 +15580,7 @@
  "our-flagler-biplane": {
   "added": "2026-12-18T16:25:32+00:00",
   "first": "2026-12-01T00:00:00+00:00",
-  "last_check": "2026-12-30T10:35:58+00:00",
+  "last_check": "2026-12-30T16:56:20+00:00",
   "niche": "FLIGHT",
   "one_line": "biplane crashed upside down in the surf at Flagler Beach, Florida",
   "ours": true,
@@ -15731,7 +15744,7 @@
  "our-jeju-air-2216": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2024-12-29T00:00:00+00:00",
-  "last_check": "2026-12-30T10:35:58+00:00",
+  "last_check": "2026-12-30T16:56:20+00:00",
   "niche": "FLIGHT",
   "one_line": "Jeju Air flight 2216 belly landing and mound crash at Muan",
   "ours": true,
@@ -15741,7 +15754,7 @@
  "our-jfk-el-al-crj": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-12-15T00:00:00+00:00",
-  "last_check": "2026-12-30T10:35:58+00:00",
+  "last_check": "2026-12-30T16:56:20+00:00",
   "niche": "FLIGHT",
   "one_line": "towed El Al 787 struck a Delta Connection CRJ-900 at JFK",
   "ours": true,
@@ -15751,7 +15764,7 @@
  "our-key-bridge-dali": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2024-03-26T00:00:00+00:00",
-  "last_check": "2026-12-30T10:35:58+00:00",
+  "last_check": "2026-12-30T16:56:20+00:00",
   "next": "Court proceedings and settlement disbursement updates",
   "next_date": "2027-01-15",
   "niche": "BOAT",
@@ -19558,7 +19571,7 @@
   "last_check": "2026-12-28T23:54:54+00:00",
   "link": "https://youtu.be/coGd8Jt7wY8",
   "niche": "ROAD",
-  "one_line": "A multicar pileup was caught on dashcam during a winter storm on Washington's Snoqualmie Pass.",
+  "one_line": "A massive multicar pileup occurred on Washington's Snoqualmie Pass during winter conditions.",
   "topic": "Snoqualmie Pass pileup",
   "waves": []
  },

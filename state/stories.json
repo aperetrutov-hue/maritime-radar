@@ -617,31 +617,37 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-28T17:24:37+00:00",
+  "brk_at": "2026-12-30T16:56:20+00:00",
   "brk_score": 65,
   "eff": 65,
   "first_seen": "2026-12-23T14:52:38+00:00",
   "headlines": [
-   "Christmas morning ferry to Vancouver Island delayed due to smoke on the vessel’s vehicle deck",
    "Two small fires break out on BC ferry Christmas morning",
    "Thousands without power, ferries cancelled as wind whips B.C. coast",
    "Scilly ferry left a day early, keeping pregnant woman and partner apart at Christmas",
    "Block Island Ferry Stays in Port Today: Which Boat to Try Tuesday",
-   "High winds and rough seas battered Puget Sound delaying or stopping multiple ferries as they faced hazardous conditions"
+   "High winds and rough seas battered Puget Sound delaying or stopping multiple ferries as they faced hazardous conditions",
+   "BC Ferries warns of disruptions due to high wind as weather system hits coast"
   ],
   "hot": null,
-  "last_seen": "2026-12-29T22:23:26+00:00",
+  "last_seen": "2026-12-30T16:56:20+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNSXdIa2pzbHM3LXhnZmhjVTMzcDA5ckhvSjZUMHFGMTU2azd1bGxtQ1VURXN0R1YzQUh2OHlQVG5JVGNqZm5yZ1ZnakFoa3BpN0t3OFJDaGpkS3ZlRHlVVHdKeHVoZndzampyekQ0N2h5RUc0RlhaaWFaQnFKVkd0WlM5ME1oMEZENUc4MnZCMTZuSGpPUTJkVTh1LXBoVFE5WkNvT3g0R3Y5clFIODgtUlBlYy1yeVlWZDVQWGpCRkZRZHhUQXM4d1E4TUE0aVd2TzQwdEVfV1BPU0Y4WE1zRmVHZW5QcDZPME9WMGdsZnJKZ2tZa3FIYTFmQzdWdFh2eHA1SU5oTzFrbUNFOUo2ZEh3?oc=5",
-   "published": "2026-12-29T07:55:37+00:00",
-   "title": "High winds and rough seas battered Puget Sound delaying or stopping multiple ferries as they faced hazardous conditions"
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeHFVdUl0YXdfZHB5N3BvWEhES016Yzh5VWs4MFZqUUVzVkF3cUUwdkZUMnlqR3lhZ0F4cjNmOVBLb3VMaUU1Rzh2c0FGU3pRZjlEdTdrZlpZZ1dqZVpITXhqRWdFYkVvVWl2VlF2TnVHcXV6dzk2TEx0bW1SWjVIMTdPazJhQ3RtYlF6eWx3ME5fLVRlU09TbURMNjdxZFl6NjRZcEpCMnVvaEs4Ukg4WHNtRnhXWll6c2dB?oc=5",
+   "published": "2026-12-30T16:51:20+00:00",
+   "title": "BC Ferries warns of disruptions due to high wind as weather system hits coast"
   },
   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOUTIxWHRndUFSYmtMSHY1NV9YMDJsNjJ4OUVEUUlDNUlvX1pHODMwSFo0ZXRWb3V6VXB3NzBDbjVzNDZCUFI4ZXZpSUFBbjg0a1prd3YtVU8tWXZ2Y1RMeFpOc2twaFc4ODNzX3pfeFFBRlJqNUxOeFJNNGRZZXFxRk1nUmVkNWhQbmNpM0plNHRyaUJaclZzbmZ0UlVVWW1HajhVWFFLVVRqa3FSaDgyb0ZoeTlNNjFFck01TEphV3FSNkFLNEtiSU9pOXhrN21QcXkwOFR3Y2luTVk?oc=5",
   "names": [
    "Seven Seas Explorer"
   ],
   "one_line": "A ferry to Vancouver Island was delayed on Christmas morning due to smoke detected on the vehicle deck.",
-  "recent": [],
+  "recent": [
+   {
+    "published": "2026-12-30T16:51:20+00:00",
+    "source": "CTV News",
+    "trade": false
+   }
+  ],
   "score": 65,
   "sources": [
    "CTV News",
@@ -8017,15 +8023,15 @@
   "eff": 40,
   "first_seen": "2026-12-25T18:08:07+00:00",
   "headlines": [
-   "Train derails in north Georgia",
    "SLS Rocket Pad 39B: Osprey Unbothered By 4-Mile Crawl",
    "Pirate group seizes fishing dhow off Somalia in new threat for shipping",
    "Sheriff’s report reveals details behind crash that killed teens, and 4 other major stories",
    "Vehicle crashes into Clemmons restaurant, driver and customer hurt",
-   "Driver issued warning for not clearing snow from vehicle on Ottawa highway"
+   "Driver issued warning for not clearing snow from vehicle on Ottawa highway",
+   "Photographer Captures Osprey Unbothered as SLS Rocket Crawls Toward Pad 39B"
   ],
   "hot": null,
-  "last_seen": "2026-12-30T16:37:06+00:00",
+  "last_seen": "2026-12-30T16:56:20+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWHNlWElHVThDR2puaG9sWS13OWFKNGRXSE9oZ29BQ2IzZV9LOUhSMVN4bXpDVXdKb3F2T0xsZXNKaVJkTHBoVFBjZUVTM1BfVlhTYlBqcjdwblFsOEJPd0tSVldBM0tYcThNNWQ3LWpNRFhlbzE5RHN2cUJrQ1hlcWxiM0V1QTBiZFN5ZXpVaDYyRF9mNmhiQVFFOHdIMDRrYVJOd1kwWGhjNGxSbTJKQnVudXk3MUdCakpDNGFsMA?oc=5",
    "published": "2026-12-30T14:15:40+00:00",
@@ -8100,6 +8106,11 @@
    {
     "published": "2026-12-30T10:00:00+00:00",
     "source": "MLive.com",
+    "trade": false
+   },
+   {
+    "published": "2026-12-30T09:57:50+00:00",
+    "source": "freeyork",
     "trade": false
    }
   ],
@@ -8374,57 +8385,6 @@
   ],
   "title": "An orca swallowed tuna with a tracker. This is how it spent 11 days",
   "topic": "Orca hunting behavior",
-  "us": true
- },
- "pacific-coast-towns": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -36,
-  "first_seen": "2026-12-23T01:12:33+00:00",
-  "headlines": [
-   "10 Most Peaceful Small Towns on the Pacific Coast",
-   "St. Kitts welcomes 12,060 cruise passengers as four ships dock at Port Zante",
-   "Monterey Beach Access: 17 Shores Closed Through Dec. 26",
-   "Fresh snow draws families to Flagstaff for a magical holiday season getaway",
-   "Which 2027 Valdez Cruise Calls Leave Time for a Glacier Trip?"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-23T16:49:36+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVDg2ZVNhbVBPS1c2Yk8wbEtnblYwcHJITEV4bEtqRzA5V1FXdENIeXBCam0xdFUxQW1FQ3kyTVFjWFY0X3JSX2Q5V0xFU1BCQzhUNXFjWV8zNzc0eXlQSnlaM240T1R0X1JZOEpYTDhGMW9Fdld4b0oxUVp4UG51bWFwLTJ6UQ?oc=5",
-   "published": "2026-12-23T15:52:58+00:00",
-   "title": "Which 2027 Valdez Cruise Calls Leave Time for a Glacier Trip?"
-  },
-  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNU1lNV19wSGd2c3UwX3hHeWUzU3lxZjdNNXh0SWI4Ym5SNTVVSWt4UElpZkVkYlNxeWphVzdXVXB4eEstdXBaNVhoeEZBYXNpWTZyMW5lM05LQUtpeElXakhhenR6WmtFRnlvSWM5Z3ZjUXRNblRNdWQ2cENOQ1NReUI1ZkwxQ3lBR3l5VXB5azZsMzZmMnRKMHlVY043ek9FZjF4RjNMeF9kV2RlWmpIZ0F3?oc=5",
-  "names": [],
-  "one_line": "St. Kitts welcomes over 12,000 cruise passengers across four ships.",
-  "recent": [
-   {
-    "published": "2026-12-23T11:52:42+00:00",
-    "source": "WIC News",
-    "trade": false
-   },
-   {
-    "published": "2026-12-23T15:03:51+00:00",
-    "source": "https://deeparrival.com/",
-    "trade": false
-   },
-   {
-    "published": "2026-12-23T15:52:58+00:00",
-    "source": "https://deeparrival.com/",
-    "trade": false
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "WorldAtlas",
-   "WIC News",
-   "https://deeparrival.com/",
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "St. Kitts welcomes 12,060 cruise passengers as four ships dock at Port Zante",
-  "topic": "Pacific coast travel",
   "us": true
  },
  "pacific-ocean-cocaine-seizure": {
@@ -9601,24 +9561,24 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-30T13:41:12+00:00",
+  "brk_at": "2026-12-30T16:56:20+00:00",
   "brk_score": 95,
   "eff": 85,
   "first_seen": "2026-12-22T12:00:31+00:00",
   "headlines": [
-   "Coast Guard rescues 3 people from historic schooner in Rockland during nor'easter",
    "Historic Schooner Sinks in Maine Harbor After a Dangerous Crossing",
    "Veteran Maine Shipyard Dawg Offers To Haul Troubled Rockland Schooner For Free",
    "Coast Guard makes dramatic rescue but historic schooner sinks off Maine",
    "Supporters hope to rescue historic schooner submerged in Rockland",
-   "101-Year-Old Historic Schooner Sinks Off US Coast After Running Aground In Powerful Storm"
+   "101-Year-Old Historic Schooner Sinks Off US Coast After Running Aground In Powerful Storm",
+   "Historic Ship Sinks Off the Coast of Maine"
   ],
   "hot": "schooner-maine-rescue",
-  "last_seen": "2026-12-30T13:41:12+00:00",
+  "last_seen": "2026-12-30T16:56:20+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSHk1T1VYWGNjM1JDS0JnYS1ZWHo4NHpyWXFjSWhIWDBaRnpqV0FyekpTMVZvNU03UXozN0RWZFFWVk1jQV9lVHZsRl80bnVQQkRzaE5FeUFWQWJHNkdVQjVBdTZRQUtrNVVPd181a1hBdko0ZnVkUXJmM1ZtNGNxNFA5LUs?oc=5",
-   "published": "2026-12-30T12:23:48+00:00",
-   "title": "101-Year-Old Historic Schooner Sinks Off US Coast After Running Aground In Powerful Storm"
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1vMXdaMHVvOGVZLXozZGxqLTBvcVlYVkhhYlRsYm5zOTBJa3YtdDNlMEdzcjRrU29BdkRPTEpfX0JjQnR2b0tTS0tMbzc1VU5HMVJ3SVhHZ0U?oc=5",
+   "published": "2026-12-30T16:45:03+00:00",
+   "title": "Historic Ship Sinks Off the Coast of Maine"
   },
   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSHk1T1VYWGNjM1JDS0JnYS1ZWHo4NHpyWXFjSWhIWDBaRnpqV0FyekpTMVZvNU03UXozN0RWZFFWVk1jQV9lVHZsRl80bnVQQkRzaE5FeUFWQWJHNkdVQjVBdTZRQUtrNVVPd181a1hBdko0ZnVkUXJmM1ZtNGNxNFA5LUs?oc=5",
   "names": [
@@ -9629,6 +9589,11 @@
    {
     "published": "2026-12-30T12:23:48+00:00",
     "source": "Marine Insight",
+    "trade": false
+   },
+   {
+    "published": "2026-12-30T16:45:03+00:00",
+    "source": "b985.fm",
     "trade": false
    }
   ],
@@ -9646,7 +9611,8 @@
    "The Maritime Executive",
    "The Maine Wire",
    "Portland Press Herald - Maine Sunday Telegram",
-   "Marine Insight"
+   "Marine Insight",
+   "b985.fm"
   ],
   "title": "101-Year-Old Historic Schooner Sinks Off US Coast After Running Aground In Powerful Storm",
   "topic": "Schooner rescue off Maine",
