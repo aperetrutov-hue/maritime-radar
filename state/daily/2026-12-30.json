@@ -1,5 +1,5 @@
 {
- "ai_calls": 188,
+ "ai_calls": 189,
  "alerts": [],
  "blocked": [
   {
@@ -1693,6 +1693,83 @@
    "score": 50,
    "story": "none",
    "title": "Pirate group seizes fishing dhow off Somalia in new threat for shipping",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "titanic-historical-reference",
+   "title": "Plan to buy ‘Titanic’s little sister’ almost sunk by budget constraints",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "none",
+   "title": "Sheriff’s report reveals details behind crash that killed teens, and 4 other major stories",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "coastal-storm-hampton-roads",
+   "title": "The New York Times. . Areas around San Francisco flooded on Tuesday as a series of storms hit California this week. Forecasters have warned of heavy rain and significant flooding through New Year’s Day, especially across Southern California, where over a month’s worth of rainfall is possible.",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "none",
+   "title": "Vehicle crashes into Clemmons restaurant, driver and customer hurt",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "aviation-accident-report",
+   "title": "Nigeria: Four Killed in XE Jet Embraer ERJ-145 Crash",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "local-traffic-stop",
+   "title": "Officers contact vehicle near car ferry parking lot, Milwaukee WI",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 50,
+   "story": "coastal-storm-hampton-roads",
+   "title": "WATCH: Flash Flooding Batters San Francisco Bay Area! Powerful Storm Triggers Evacuations, Road Closures And Rescues As Heavy Rain And Strong Winds Cause Chaos",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "local-traffic-stop",
+   "title": "Traffic stop at South Pearl and South Ferry, Albany NY",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "local-medical-emergency",
+   "title": "Medical call near Paces Ferry Road SE, Atlanta GA",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "i-90-truck-crash",
+   "title": "Disabled pickup truck on I-90 shoulder near exit 6, Albany NY",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "local-fire-accident",
+   "title": "Fire leaves Peguis school with extensive damage; restoration to take weeks",
    "us": false
   }
  ],
