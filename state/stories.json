@@ -380,24 +380,24 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-30T17:06:26+00:00",
+  "brk_at": "2026-12-30T19:03:20+00:00",
   "brk_score": 40,
   "eff": 40,
   "first_seen": "2026-12-23T03:58:36+00:00",
   "headlines": [
-   "Two military jets catch fire after colliding on the ground at Tucson International Airport",
    "Two F-16 fighter jets collide at Tucson International Airport, pilots medically evaluated",
    "29 DEC 26 - On a peak holiday travel day, two F-16s collided on a Tucson airport runway. A passenger plane landed at New York City’s LaGuardia after a bomb threat.",
    "Spatial Disorientation and Delayed Recovery Damage Cessna 172",
    "Nigeria: Four Killed in XE Jet Embraer ERJ-145 Crash",
-   "F-16 fighter jets collide at Tucson International Airport"
+   "F-16 fighter jets collide at Tucson International Airport",
+   "Two F-16s crash on runway at Tucson airport"
   ],
   "hot": null,
-  "last_seen": "2026-12-30T17:06:26+00:00",
+  "last_seen": "2026-12-30T19:03:20+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcGdnTGJFbnJOODhJOGp4eWZ6NXRwRURIVi1xdVpoT2hoOUxBcnU3b2RtV3ItaDNqNk9xQldYN214SWxaLVo5cENhbk9Pa0xzOVhySDJ2TE1HMWtwdWVBaGlOOVVLUDE1b0Y5ZV9idzRqaUlvaGt5VHFkVC1WdHg1UVlJc3I3NFVBeVFCbVpLUzB3WnhSbG02TlU3Q1VOTVJHbUJjWjBaSjRLa29tZUppTXh3?oc=5",
-   "published": "2026-12-30T16:21:33+00:00",
-   "title": "F-16 fighter jets collide at Tucson International Airport"
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMmhLdkRfak5rUXZDaUVha2RycE9KaXlLLWExUUl5Z2w1bVNUNlNOLTNlTnFTcG5XTFQzbEw5SHVjM3Q0MmdGZTR4b0MxWnFNUkNKRS1zVWc1SXpJOVpJaUdzeVFycTFiSkVEWHZTV1Rnd052d1o3MkhuVEVNXzVJSkEtTjhTZ1hQUmRTd3EzYWZRTTRKeGZPbzVxQnYxb2FxMzU2Zk5fNA?oc=5",
+   "published": "2026-12-30T17:23:36+00:00",
+   "title": "Two F-16s crash on runway at Tucson airport"
   },
   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB6U2Fqd3p5a0tSdk5CdXFxX3QxMW9zdnluNndxUHNSeTFVblJ3dUM5LVNWSkw1MEE5VlJ0UTVxRFlwNHRYQ2lQSjV3dHMwWW5yOU1VQ1pzc09QNF92WW43QmtCSm4?oc=5",
   "names": [
@@ -417,6 +417,11 @@
    },
    {
     "published": "2026-12-30T16:21:33+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   },
+   {
+    "published": "2026-12-30T17:23:36+00:00",
     "source": "NewsBreak: Local News & Alerts",
     "trade": false
    }
@@ -2610,35 +2615,32 @@
   "first_seen": "2026-12-29T16:50:46+00:00",
   "headlines": [
    "Video Shows Woman Jumping Off Cozumel Cruise Pier to Retrieve Her Hat",
-   "Lawyer, 78, jailed for 9 months after HOA dispute missed hearing while he was on cruise — and now owes $150K"
+   "Lawyer, 78, jailed for 9 months after HOA dispute missed hearing while he was on cruise — and now owes $150K",
+   "No known US hantavirus cases after cruise ship outbreak, CDC confirms"
   ],
-  "hot": null,
+  "hot": "cruise-passenger-behavior",
   "kind": "fresh_news",
-  "last_seen": "2026-12-30T09:58:08+00:00",
+  "last_seen": "2026-12-30T19:03:20+00:00",
   "latest": {
-   "link": "https://nypost.com/2026/12/29/us-news/lawyer-78-jailed-for-9-months-after-hoa-dispute-missed-hearing-because-he-was-on-cruise-and-now-owes-150k/",
-   "published": "2026-12-29T17:14:16+00:00",
-   "title": "Lawyer, 78, jailed for 9 months after HOA dispute missed hearing while he was on cruise — and now owes $150K"
+   "link": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxPYXByOGNRYkF4UGQzWGt2SmJiZnA0bHpkZ0duemhRVDhtSGE4bnNHbWd5c3M4YUYzYVRfU3pMeTQtNmVmTkZFa21kZGJqUURyVXVNMm5weV8zbUh0MEdmN2hONVBURUl2bXhMSm9RdkRUVlRPNVNEcWtTYzFGTEhhb2NKNjRMeUMwWmNCU2RVcFU0eFpyTHNVd2ZzRGYzYkFqUnFnMldKQzh4NGVEYmNFdktJN1ZsdnB0RGdCUENjMWJYSHRZU3dOTzB3M1pPUXNQbnM1bVpETkVfUlBic0ZYSy11UVJIRHZiYTZjYWhqcjFHd1V1dFRmemc1X0VTdDNvRVQ4dEZ0eTBVUUc1SWtkSURCd0ZLTzhfeEdfWmpWSF9zM01CQmI1QzYwSGItd3kwQkJ0a2N4NS1vYTVKMl9oZGJQTEU5TVVNMHBjd0tPTC1oUQ?oc=5",
+   "published": "2026-12-30T16:44:27+00:00",
+   "title": "No known US hantavirus cases after cruise ship outbreak, CDC confirms"
   },
   "link": "https://www.cruisehive.com/video-shows-woman-jumping-off-cozumel-cruise-pier-to-retrieve-her-hat/229094",
   "names": [],
   "one_line": "A cruise passenger jumped off a pier in Cozumel to retrieve a hat, causing a security incident.",
   "recent": [
    {
-    "published": "2026-12-29T16:45:36+00:00",
-    "source": "Cruise Hive",
-    "trade": true
-   },
-   {
-    "published": "2026-12-29T17:14:16+00:00",
-    "source": "NY Post tag cruises",
-    "trade": true
+    "published": "2026-12-30T16:44:27+00:00",
+    "source": "WPDE",
+    "trade": false
    }
   ],
   "score": 74,
   "sources": [
    "Cruise Hive",
-   "NY Post tag cruises"
+   "NY Post tag cruises",
+   "WPDE"
   ],
   "title": "Video Shows Woman Jumping Off Cozumel Cruise Pier to Retrieve Her Hat",
   "topic": "Cruise passenger incident",
@@ -2933,7 +2935,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-24T22:37:30+00:00",
+  "brk_at": "2026-12-30T19:03:20+00:00",
   "brk_score": 95,
   "eff": 67,
   "first_seen": "2026-12-24T15:27:59+00:00",
@@ -2941,14 +2943,15 @@
    "Moment giant wave smashes into cruise ship off Taiwan",
    "Cruise ship floods after giant wave smashes two windows",
    "Terrifying moment huge waves crash against cruise windows as ship left flooded",
-   "MSC Seascape Guests Get Onboard Credit After High Winds Cancel Two Ports"
+   "MSC Seascape Guests Get Onboard Credit After High Winds Cancel Two Ports",
+   "Video: Cruise ship passenger hit with furniture as ship tilts '45 degrees'"
   ],
   "hot": "cruise-ship-wave-strike",
-  "last_seen": "2026-12-27T00:32:56+00:00",
+  "last_seen": "2026-12-30T19:03:20+00:00",
   "latest": {
-   "link": "https://www.cruisehive.com/msc-seascape-guests-get-onboard-credit-after-high-winds-cancel-two-ports/228962",
-   "published": "2026-12-27T00:23:46+00:00",
-   "title": "MSC Seascape Guests Get Onboard Credit After High Winds Cancel Two Ports"
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQX2VYNldvR0dkeU9Hd3hQZVBGNjJ0aTVEZEI4cUFsY1UwbGI3TTkzZ2xwYXhEdzFhdEprWW5yN0lYMlY2NFg2cnA5WEZwUHNpeFRQaHpqdUdEU3pSSnA0TlRNT0stNnpwTEp2VDV3R2VXM3pMbGdGbmJkbnE5NmlRWnk5S2tsYnlzeFlndGpsOTdSN0FlOFdvWU9LdDA0WVdLVWhXY3JqN1FLcm5lMWNoMGRWQVZ4RFhQUVlFQUNIcENrQzRfSWlfMzR3?oc=5",
+   "published": "2026-12-30T15:01:38+00:00",
+   "title": "Video: Cruise ship passenger hit with furniture as ship tilts '45 degrees'"
   },
   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNeEZiMU9Qa2pjYjMzRWhRejJQb19qb0t2bWdrU3BjejRxN3ZEMEpCX0E1VjdLVWoxUklzUFB2Nl9aYXc1SFdaTDRidVJGT2RvcXZ0TWNZTERjNnVRX3FlM0g2a3BFdU1vVmY2Q0FhdnRqVUotNnNpejdZaXRtR0JrTTktVEVPdndvTGNsYUROWEZZRGJTand0cXNqMnhQdHN6dHVUakxFRmJmYWRianhBWENCUQ?oc=5",
   "names": [
@@ -2957,9 +2960,9 @@
   "one_line": "A cruise ship sustained damage and flooding after being struck by a rogue wave.",
   "recent": [
    {
-    "published": "2026-12-27T00:23:46+00:00",
-    "source": "Cruise Hive",
-    "trade": true
+    "published": "2026-12-30T15:01:38+00:00",
+    "source": "Daily Mail",
+    "trade": false
    }
   ],
   "score": 95,

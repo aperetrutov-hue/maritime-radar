@@ -1,5 +1,5 @@
 {
- "ai_calls": 238,
+ "ai_calls": 240,
  "alerts": [],
  "blocked": [
   {
@@ -461,6 +461,16 @@
    "conf": 80,
    "reason": "Mentions war fears as a market factor.",
    "title": "US crude buildup trumps war fears as oil prices tumble"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "U.S. Navy Assesses Threat to Merchant Shipping Near Cuba as ‘Low’"
+  },
+  {
+   "conf": 100,
+   "reason": "Directly linked to Iranian attacks on tankers and shadow fleet operations in a conflict zone.",
+   "title": "Vast Network of Gulf Oil Transfers Shifts to Evade Iran Attacks"
   }
  ],
  "items": [
@@ -2212,6 +2222,27 @@
    "score": 40,
    "story": "schooner-roseway-water-ingress",
    "title": "Coast Guard hires Clean Harbors to help prevent pollution from schooner Roseway",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "aviation-accident-report",
+   "title": "Two F-16s crash on runway at Tucson airport",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 95,
+   "story": "cruise-ship-wave-strike",
+   "title": "Video: Cruise ship passenger hit with furniture as ship tilts '45 degrees'",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "cruise-passenger-behavior",
+   "title": "No known US hantavirus cases after cruise ship outbreak, CDC confirms",
    "us": true
   }
  ],
