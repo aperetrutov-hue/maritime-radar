@@ -1,5 +1,5 @@
 {
- "ai_calls": 78,
+ "ai_calls": 84,
  "alerts": [],
  "blocked": [
   {
@@ -661,6 +661,55 @@
    "score": 10,
    "story": "none",
    "title": "\"I Can Point Fingers, He Can Point Fingers\"- Sprint Car Veteran Refuses to Blame HMS Star After White-Flag Wreck",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "seoul-ship-collision-spill",
+   "title": "Jeju's Coast Covered in Oil... \"Abalone and Conch Are Going to Die\"",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "murray-river-boat-capsizing",
+   "title": "How Jarman Impey’s loved ones were left to watch helplessly as speedboat ‘corkscrewed’ in front of them",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "schooner-maine-rescue",
+   "title": "Supporters hope to rescue historic schooner submerged in Rockland",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "none",
+   "title": "So Cal Surfers Shiver And Cry As Ocean Temp Drops Below 70 Degrees",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 70,
+   "story": "seoul-ship-collision-spill",
+   "title": "Jindo Collision Oil Reaches Jeju Haenyeo Fishing Grounds, Coats Cormorant",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "none",
+   "title": "EF-3 Tornado Leaves Evadale Paper Mill Warehouse in Ruins",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 40,
+   "story": "coast-guard-missing-person-search",
+   "title": "Coast Guard suspends search for missing person in the water off San Diego",
    "us": true
   }
  ],

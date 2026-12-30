@@ -249,42 +249,6 @@
   "topic": "Santa Amazon boat",
   "us": false
  },
- "amazon-subsea-installation": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -26,
-  "first_seen": "2026-12-23T05:16:40+00:00",
-  "headlines": [
-   "McDermott completes subsea installation campaign for Prio in Brazil's Campos Basin"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-23T05:16:40+00:00",
-  "latest": {
-   "link": "https://www.bairdmaritime.com/offshore/exploration-development/offshore-construction/mcdermott-prio-wahoo-subsea-installation",
-   "published": "2026-12-23T04:56:15+00:00",
-   "title": "McDermott completes subsea installation campaign for Prio in Brazil's Campos Basin"
-  },
-  "link": "https://www.bairdmaritime.com/offshore/exploration-development/offshore-construction/mcdermott-prio-wahoo-subsea-installation",
-  "names": [
-   "Amazon"
-  ],
-  "one_line": "McDermott has completed a subsea installation campaign in Brazil's Campos Basin using the pipelay vessel Amazon.",
-  "recent": [
-   {
-    "published": "2026-12-23T04:56:15+00:00",
-    "source": "Baird Maritime",
-    "trade": true
-   }
-  ],
-  "score": 30,
-  "sources": [
-   "Baird Maritime"
-  ],
-  "title": "McDermott completes subsea installation campaign for Prio in Brazil's Campos Basin",
-  "topic": "Subsea infrastructure installation",
-  "us": false
- },
  "american-queen-scrapping": {
   "alerted": null,
   "big_sent": false,
@@ -1073,40 +1037,6 @@
   ],
   "title": "Black Rhino Wreck Reaches Final Phase as Transport Minister Inspects Douala Port Clearance",
   "topic": "Black Rhino wreck removal",
-  "us": true
- },
- "border-security-overview": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -26,
-  "first_seen": "2026-12-23T05:16:40+00:00",
-  "headlines": [
-   "Behind the Scenes of Border Security From the Sky to the Sea – The Epoch Times"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-23T05:16:40+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaVEwbnZkNFliV0E5ZFJORVhnRHV4U2RPUEFKZF9LeVVfUG0yVExJdl90WC00QXdEZGpUN01BMDlMTU9Zbm5QTjVXUVI4VFlPblFkM0NOdl8wbWFxc19kOTcxSFBFMEhVN0NPNTFWajA0Nl9EOXY2RXhXTEZ3VGxER2lLNE4wcDdwUkVlWVIwdVhuVjdhWkRBQmFOMEdXbU9vRi1QWXNjdVhkeGt3aXB2dkF1ZVc?oc=5",
-   "published": "2026-12-23T05:12:41+00:00",
-   "title": "Behind the Scenes of Border Security From the Sky to the Sea – The Epoch Times"
-  },
-  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaVEwbnZkNFliV0E5ZFJORVhnRHV4U2RPUEFKZF9LeVVfUG0yVExJdl90WC00QXdEZGpUN01BMDlMTU9Zbm5QTjVXUVI4VFlPblFkM0NOdl8wbWFxc19kOTcxSFBFMEhVN0NPNTFWajA0Nl9EOXY2RXhXTEZ3VGxER2lLNE4wcDdwUkVlWVIwdVhuVjdhWkRBQmFOMEdXbU9vRi1QWXNjdVhkeGt3aXB2dkF1ZVc?oc=5",
-  "names": [],
-  "one_line": "A report examines the logistics and technology behind border security operations across air and sea.",
-  "recent": [
-   {
-    "published": "2026-12-23T05:12:41+00:00",
-    "source": "Prescott eNews",
-    "trade": false
-   }
-  ],
-  "score": 30,
-  "sources": [
-   "Prescott eNews"
-  ],
-  "title": "Behind the Scenes of Border Security From the Sky to the Sea – The Epoch Times",
-  "topic": "Border security operations",
   "us": true
  },
  "brazil-retirement-home-fire": {
@@ -2517,25 +2447,25 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-29T01:22:45+00:00",
+  "brk_at": "2026-12-30T05:22:43+00:00",
   "brk_score": 65,
   "checked_old": null,
   "eff": 65,
   "first_seen": "2026-12-22T07:46:35+00:00",
   "headlines": [
-   "Mysterious boat found adrift in Bay Area waters prompts Coast Guard search",
    "Missing man Robert Cook found dead near River Rhymney in Machen",
    "Daytona Beach police needs your help to look for a missing 73-year-old woman",
    "Mare Island Vallejo Boat Found Empty, Coast Guard Searches",
    "Coast Guard suspends missing boat owner search near Vallejo",
-   "Massive sneaker wave drags California fisherman out to sea as desperate search underway"
+   "Massive sneaker wave drags California fisherman out to sea as desperate search underway",
+   "Coast Guard suspends search for missing person in the water off San Diego"
   ],
   "hot": null,
-  "last_seen": "2026-12-29T01:22:45+00:00",
+  "last_seen": "2026-12-30T05:22:43+00:00",
   "latest": {
-   "link": "https://nypost.com/2026/12/28/us-news/california-man-missing-after-being-swept-up-by-big-sur-sneaker-wave/",
-   "published": "2026-12-29T01:12:49+00:00",
-   "title": "Massive sneaker wave drags California fisherman out to sea as desperate search underway"
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOZDh6R2RRVkdMUVdYZGQ4eTdrdTJUbXAwdlMwNm1CaGd6RTN0RXhkci1jNV9PYWw2SURWQVZoZm5HSUhORC1xTjJOOFIyTzVLYWhza3pKdVpHakZ2YVg0OHNqT3lyanUzcHJfbDRSTmg2SG5WejM2bzZBY3pYQVJ1T0loVHlYS0k5UG41NzhLdEh2S2k4LWQyZzMxb0NZYlZMZ25UeUVQeGdUaFM0c29wS2JBREh1YU50a3dEckFTSDRMSDJfcGFwLVZNUQ?oc=5",
+   "published": "2026-12-30T05:15:23+00:00",
+   "title": "Coast Guard suspends search for missing person in the water off San Diego"
   },
   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZkFPM2l3UVBzd1dnMFM2ZDlZSG5EYWNBTDVGdm1BV2wzUlFaWTFjWVFYZ0oycnEzRXV3cjhrWUFjZmRhZTdwNDZfSWcyOFpka0VaWlViaVBYeGpYS1RCOW1rMFpOb3pURktBQzNJX2ExSU1UTjFaRVlXWWZWblBMT2h2Ml84cjFWRGtsYnA1Vkd6QkVSNFVkOVV4clA0dE9XRmtfcHFQSG1OZw?oc=5",
   "names": [
@@ -2544,14 +2474,9 @@
   "one_line": "The U.S. Coast Guard successfully located a man reported missing on a boat in Dulac.",
   "recent": [
    {
-    "published": "2026-12-28T14:36:57+00:00",
-    "source": "Hoodline",
+    "published": "2026-12-30T05:15:23+00:00",
+    "source": "United States Coast Guard News (.mil)",
     "trade": false
-   },
-   {
-    "published": "2026-12-29T01:12:49+00:00",
-    "source": "NY Post tag coast-guard",
-    "trade": true
    }
   ],
   "score": 65,
@@ -8067,19 +7992,19 @@
   "eff": 65,
   "first_seen": "2026-12-28T21:38:16+00:00",
   "headlines": [
-   "Past and present Port stars in heartbreaking tributes to Impey",
    "Witness tells why AFL star’s boat flipped",
    "Sinister name of AFL star’s boat takes on haunting meaning",
    "Images reveal shocking state of Impey’s boat after crash",
    "Sun above, glistening water ahead: The moments before Jarman Impey died",
-   "A quiet bend of the Murray, a sudden bang and the frantic search for Jarman Impey"
+   "A quiet bend of the Murray, a sudden bang and the frantic search for Jarman Impey",
+   "How Jarman Impey’s loved ones were left to watch helplessly as speedboat ‘corkscrewed’ in front of them"
   ],
   "hot": "murray-river-boat-capsizing",
-  "last_seen": "2026-12-30T04:43:42+00:00",
+  "last_seen": "2026-12-30T05:22:43+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQZllwZnJKYnA4a2lIMGFLV1hEZjIwc2t4OUdISHFKWkFtbkcwdWFRamhyVDQxVEdxRm1fbGVKOEJqcmhreWlCekhkM3hXTlBWOUllblQ5VDczZ1haREpvcjRrZHFkV2NBOEh5dFc0X3VlUHZWWHZLTHY1MkQ2SFlTZF9XMFRxenRkaGE4bm1XV05wTEc2a3JpelpqN2lsRmpsbG9UV3pEeFBGR3RnN0t4NXVDZHFTU0ZCMTMyQzdFXzJSalViYWlWY3JRMEZQdkQ4bmw1cVJOZHJGYmpOd0dySmhWLVByOXF2XzB3bkdObVBUZ9IB9wFBVV95cUxPakJHRS1URlpPSU9vcnpCWmp1OWtzRk5BV0RTNTFxMkRWU1U0Q293WUdCT3ZsbnRzNm5OX1dPemlZd3hHckVpTFZDYk1YTXpjenQ0MTlYWVBCMm5oTFRLODU4TlJjNS1McmF3NHJiUmhISV9pQUJsWGpWSFNzNWhySjNGUW5qWURKcjBfUWFhcUZ6Ymp6RktnSHZrR0lEclgxV3FmTjNpT0R5SDlLUXNuYW5kRWh4c1JTazZiZE1wRTdLQmhyeF9fZzVOMklDMHpVVjRPT0Y4dGptYi1qSUItN1RSSlZQNG1uQVp0LXFBQW1pUzFJWmZ3?oc=5",
-   "published": "2026-12-30T04:01:34+00:00",
-   "title": "Witness tells why AFL star’s boat flipped"
+   "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQODZxTjBqM0RzeVJSVTFRTXR5S0dYbHVzLWtOTEtlREFvUnFLWXpGZFc3bXM2VDRJRU8zZG1jUmM1R0lQcmJSZm42Q2pid1VKRW1wV3pGSTVHcnZpT0VtMjQxb3dxUkFUc0ZWTi1oYXJBX1Jjb1ByeWw3OVJVaGJ6T09fSy1oMEdYRnpPck5XZ0lfOWM4dTdMcHhHWlhva1RIMXNhdzFJZ2tObXc4aS1hWURsVFhnbE9IX3pSOVF0S0ViZnU5Q1NSMzZqeDNCS0dMR3lNZFI4U0lBenRvQ2JGVGI5a3lPZ1VRMUhkUDdiS3JCc0tWLTVTZ0VsUkxBRUpzNE0wem8tRUVhNUx5RkVRaDM0ZDhtZVF3Zl8tRC12RlRHQQ?oc=5",
+   "published": "2026-12-30T05:06:56+00:00",
+   "title": "How Jarman Impey’s loved ones were left to watch helplessly as speedboat ‘corkscrewed’ in front of them"
   },
   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQS05pdVU2VUZnS3ZERzdmTWJmbGxjc1dfMWpDU3FicDd3UERidFRUbzJVcC1odHppMTFxZExrM1VBVEJrbnU2bDBoOTh5WjBkUkhQWG55Q1NEcmR2ZU1qZlNoTHA1UWx2M0djWkdwQWFqNnZpb21qU1lLbHp1ZHRpZ1pIY283TkhLRy15NE8wTWdvNjZNZTBlMjhZTnAydm1qSVpMTXNEemJRSm5NR1hNQUN2aUFrT0RFdjU5SVRSMHU?oc=5",
   "names": [
@@ -8181,6 +8106,11 @@
    {
     "published": "2026-12-29T18:00:00+00:00",
     "source": "The Age",
+    "trade": false
+   },
+   {
+    "published": "2026-12-30T05:06:56+00:00",
+    "source": "Herald Sun",
     "trade": false
    }
   ],
@@ -8654,20 +8584,20 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-29T17:19:56+00:00",
+  "brk_at": "2026-12-30T05:22:43+00:00",
   "brk_score": 35,
   "eff": 35,
   "first_seen": "2026-12-25T18:08:07+00:00",
   "headlines": [
-   "Driver brings hawk stuck in truck grille to Oklahoma wildlife hospital, then helps free it",
-   "Patricia L. Stucky Obituary (2026) - Osprey, FL - Toale Brothers Funeral Home & Crematory - Colonial Chapel",
    "Mary Ann Evou Obituary",
    "Aer Lingus said we got our extra legroom seats. The flight attendant said otherwise.",
    "3 Unforgettable New Year’s Eves on General Hospital",
-   "\"I Can Point Fingers, He Can Point Fingers\"- Sprint Car Veteran Refuses to Blame HMS Star After White-Flag Wreck"
+   "\"I Can Point Fingers, He Can Point Fingers\"- Sprint Car Veteran Refuses to Blame HMS Star After White-Flag Wreck",
+   "So Cal Surfers Shiver And Cry As Ocean Temp Drops Below 70 Degrees",
+   "EF-3 Tornado Leaves Evadale Paper Mill Warehouse in Ruins"
   ],
   "hot": null,
-  "last_seen": "2026-12-30T04:43:42+00:00",
+  "last_seen": "2026-12-30T05:22:43+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNTzhOLXpNbnVZVEJHZDNCMm9SdFNOMmlFSXdXLUUzLWdDS3I4dS1PNEVOelNxNXlhTUdLZTZsY2ZqWDBBQ285bEZVY1VfeS10LTFNREZ4QVFBUGlqMURfdzNGNm9FSzBBUzZ1dF9CTjJXbDV0eEZ3UFNOOWkyX3Q0Q1ZDZFA4WVNMSkpzUFpIZTYwQmFaS3EyMmZURFE2bFd0S3Nob25ZUXBFc3hyME93clpiOV9MaGVJTkwteUZqUjVvQ1RZVnJvOXA5WnFpUEVUcU1Kb3JFODNpd3BLNmRtM3dqd3F3cnI1QkpB?oc=5",
    "published": "2026-12-30T04:34:00+00:00",
@@ -8725,11 +8655,6 @@
     "trade": false
    },
    {
-    "published": "2026-12-29T16:51:53+00:00",
-    "source": "Elliott Report",
-    "trade": false
-   },
-   {
     "published": "2026-12-29T22:28:31+00:00",
     "source": "Soap Hub",
     "trade": false
@@ -8737,6 +8662,16 @@
    {
     "published": "2026-12-30T04:34:00+00:00",
     "source": "EssentiallySports",
+    "trade": false
+   },
+   {
+    "published": "2026-12-29T19:46:44+00:00",
+    "source": "BeachGrit.com",
+    "trade": false
+   },
+   {
+    "published": "2026-12-30T04:30:15+00:00",
+    "source": "NewsBreak: Local News & Alerts",
     "trade": false
    }
   ],
@@ -10296,19 +10231,19 @@
   "eff": 84,
   "first_seen": "2026-12-22T12:00:31+00:00",
   "headlines": [
-   "SUNK",
    "Historic schooner now underwater in Rockland",
    "Coast Guard rescues 3 people from historic schooner in Rockland during nor'easter",
    "Historic Schooner Sinks in Maine Harbor After a Dangerous Crossing",
    "Veteran Maine Shipyard Dawg Offers To Haul Troubled Rockland Schooner For Free",
-   "Coast Guard makes dramatic rescue but historic schooner sinks off Maine"
+   "Coast Guard makes dramatic rescue but historic schooner sinks off Maine",
+   "Supporters hope to rescue historic schooner submerged in Rockland"
   ],
   "hot": "schooner-maine-rescue",
-  "last_seen": "2026-12-29T23:01:46+00:00",
+  "last_seen": "2026-12-30T05:22:43+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMWtPRDRKeVo5ckZTRDNUMzNTZndJQjVmMndmQnNkVC1UdGJ3aWVraHJjTVBFQnY2NmlCR1NiX2Fvdmx6SnNSVFVud2UzWFFwbXI1T2RwcjNTbzVDdTVOLWZ1dW55Zm1hdjd6Z3RvSWNpZDhYU3VuV0FscVVYQUlmLVhpM1ZFNkxodm0wQWRfNXZKcUtPOEUzSTNtZkFRY0U3dTI5VzJncmI?oc=5",
-   "published": "2026-12-29T21:32:00+00:00",
-   "title": "Historic Schooner Sinks in Maine Harbor After a Dangerous Crossing"
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNEFfYVpKNkEzc0dYUF96QmpVeklFTEctMGJRRGNDTVBuM0JpRFJRdGkxdk91NWw4em9iRmhJWFBYa0U1VHdPdk1qRkZBXzJMY3VUcVZOWlZvSFJrUUVKOWRwSG1aYTVCWkEzZ0JxZXV6ZjF6aGNnRS1mWm8xZERpR3pWSS1wNTUyN0VpVG5qUl9fWGsybjhtUnFqRWhfYm9tUFFHZk5ESTBzVHU4TEJmcVltTHk2VU5oOGdIVzcyUQ?oc=5",
+   "published": "2026-12-30T00:49:00+00:00",
+   "title": "Supporters hope to rescue historic schooner submerged in Rockland"
   },
   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBWcWdNS0tFU1dVcWhVczRmY0xzdUgzcXljYm44N3Nsa2I5eS13VmF1d19RNXgwRXhLR241ZlB6R29KMER4LTFkdjJRQ1Qwc3MzakNmMXVVZEZKSzdMZEJxc0kweHZWcWhLSGJxYl92QzdrRXc5V2xGUE1vQXk?oc=5",
   "names": [
@@ -10317,23 +10252,8 @@
   "one_line": "A 137-foot schooner purchased for $1 required a rescue off the coast of Maine after its pumps failed during a delivery.",
   "recent": [
    {
-    "published": "2026-12-29T11:24:00+00:00",
-    "source": "WABI",
-    "trade": false
-   },
-   {
-    "published": "2026-12-29T13:26:18+00:00",
-    "source": "The Portland Press Herald",
-    "trade": false
-   },
-   {
     "published": "2026-12-29T17:40:00+00:00",
     "source": "Gloucester Daily Times",
-    "trade": false
-   },
-   {
-    "published": "2026-12-29T11:20:00+00:00",
-    "source": "Midcoast Villager",
     "trade": false
    },
    {
@@ -10352,13 +10272,8 @@
     "trade": false
    },
    {
-    "published": "2026-12-29T15:39:12+00:00",
-    "source": "The Maine Wire",
-    "trade": false
-   },
-   {
-    "published": "2026-12-29T13:26:18+00:00",
-    "source": "Portland Press Herald - Maine Sunday Telegram",
+    "published": "2026-12-30T00:49:00+00:00",
+    "source": "Bangor Daily News",
     "trade": false
    }
   ],
@@ -10571,25 +10486,25 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-30T03:35:26+00:00",
+  "brk_at": "2026-12-30T05:22:43+00:00",
   "brk_score": 85,
   "checked_old": null,
   "eff": 85,
   "first_seen": "2026-12-24T23:07:01+00:00",
   "headlines": [
-   "Third Officer Booked Over 422,000-Litre Oil Spill After Tanker Collision In South Korea",
-   "Oil Spilled Off Jindo Reaches Jeju Fishing Grounds 100km Away",
    "Oil From Jindo Ship Collision Reaches Jeju Coast; Civilians, Authorities and Military Mobilize for Cleanup",
    "Foreign third officer added to investigation over DLM Amber oil spill",
    "Oil spill reaches Jeju's shores",
-   "Oil spill cleanup on Jeju"
+   "Oil spill cleanup on Jeju",
+   "Jeju's Coast Covered in Oil... \"Abalone and Conch Are Going to Die\"",
+   "Jindo Collision Oil Reaches Jeju Haenyeo Fishing Grounds, Coats Cormorant"
   ],
   "hot": "seoul-ship-collision-spill",
-  "last_seen": "2026-12-30T03:35:26+00:00",
+  "last_seen": "2026-12-30T05:22:43+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5jRzlmVTBydUhEVHpWOHZPb1pBVG14Q1drNFhOU19VcEFJX1dlWmo1Y2xFVFNnZ05rWWNGUWtLV09GelBwSHY3WEdpX245OXhJbEdmZkh5aw?oc=5",
-   "published": "2026-12-30T02:17:05+00:00",
-   "title": "Oil spill reaches Jeju's shores"
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5XRVp5RkRSaU9fTC1pakpucXZyQmZNc3ZTTWFCeHZxSFV5TUFhWk5UOXVnMHdLN3IzNlE5Vi1lNHJWU2dELW5oYXpfWE40aGZISl9IOS10NnU?oc=5",
+   "published": "2026-12-30T04:47:37+00:00",
+   "title": "Jindo Collision Oil Reaches Jeju Haenyeo Fishing Grounds, Coats Cormorant"
   },
   "link": "https://www.marinelink.com/news/south-korea-battles-oil-spill-two-tankers-545350",
   "names": [],
@@ -10603,6 +10518,16 @@
    {
     "published": "2026-12-30T01:40:01+00:00",
     "source": "K-VIBE",
+    "trade": false
+   },
+   {
+    "published": "2026-12-30T04:40:38+00:00",
+    "source": "news.sbs.co.kr",
+    "trade": false
+   },
+   {
+    "published": "2026-12-30T04:47:37+00:00",
+    "source": "파이낸셜뉴스",
     "trade": false
    }
   ],
@@ -10638,7 +10563,8 @@
    "news.sbs.co.kr",
    "SBS 뉴스",
    "국민일보",
-   "K-VIBE"
+   "K-VIBE",
+   "파이낸셜뉴스"
   ],
   "started": "2026-12-23T10:00:00+00:00",
   "title": "South Korea Battles Oil Spill After Two Tankers Collide",
@@ -12285,40 +12211,6 @@
   "topic": "Toronto pedestrian collision",
   "us": false
  },
- "tugboat-delivery-wenzhou": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -26,
-  "first_seen": "2026-12-23T05:16:40+00:00",
-  "headlines": [
-   "Chinese builder launches firefighting tug for use at LNG terminals"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-23T05:16:40+00:00",
-  "latest": {
-   "link": "https://www.bairdmaritime.com/tugs/harbour-tugs-and-operation/jiangxin-wenzhou-lng-firefighting-tug",
-   "published": "2026-12-23T04:44:27+00:00",
-   "title": "Chinese builder launches firefighting tug for use at LNG terminals"
-  },
-  "link": "https://www.bairdmaritime.com/tugs/harbour-tugs-and-operation/jiangxin-wenzhou-lng-firefighting-tug",
-  "names": [],
-  "one_line": "A new 37-meter firefighting tug has been launched in China to support LNG terminal operations.",
-  "recent": [
-   {
-    "published": "2026-12-23T04:44:27+00:00",
-    "source": "Baird Maritime",
-    "trade": true
-   }
-  ],
-  "score": 30,
-  "sources": [
-   "Baird Maritime"
-  ],
-  "title": "Chinese builder launches firefighting tug for use at LNG terminals",
-  "topic": "New firefighting tug",
-  "us": false
- },
  "turkish-port-ban": {
   "alerted": null,
   "big_sent": false,
@@ -12690,40 +12582,6 @@
   ],
   "title": "$850,000,000 Australian Submarine 'Sank' $5,500,000,000 US Navy Nimitz-Class Nuclear Aircraft Carrier By Evading US, Japanese, Canadian, Chilean, Korean, and British Forces — 6 Navies — and Photographed the Supercarrier",
   "topic": "US Navy operations",
-  "us": true
- },
- "us-solomon-islands-maritime-cooperation": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -26,
-  "first_seen": "2026-12-23T05:16:40+00:00",
-  "headlines": [
-   "U.S. Coast Guard, Solomon Islands authorities conduct inaugural bilateral maritime law enforcement operations"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-23T05:16:40+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTkhVUkVJOEMzVFZEMTItbDAxNWt5RXh2RHJ0cTlUbFg5VXpRbnFpWGpLZnVuX25VVHRVQkJaaGtvWVk3a2dJMllYbV9UTllIWEh1Qy1lUlRRSkk0WjNmQ3pnWUFBaGRCc0xybWVkY0wxdFhfT3JkLXdkTmlrd2g0VEFySUZDVzZrZG5qZ2lJNVVtRzF5X3FDZ0V3d3g2YmsyazN3Z2RTMzJybUVVNG9KS2NJY1NrbVFEN0NmandJMGh3U0p3MjhlMjVNejVjNm1CVHpJ?oc=5",
-   "published": "2026-12-22T23:19:50+00:00",
-   "title": "U.S. Coast Guard, Solomon Islands authorities conduct inaugural bilateral maritime law enforcement operations"
-  },
-  "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTkhVUkVJOEMzVFZEMTItbDAxNWt5RXh2RHJ0cTlUbFg5VXpRbnFpWGpLZnVuX25VVHRVQkJaaGtvWVk3a2dJMllYbV9UTllIWEh1Qy1lUlRRSkk0WjNmQ3pnWUFBaGRCc0xybWVkY0wxdFhfT3JkLXdkTmlrd2g0VEFySUZDVzZrZG5qZ2lJNVVtRzF5X3FDZ0V3d3g2YmsyazN3Z2RTMzJybUVVNG9KS2NJY1NrbVFEN0NmandJMGh3U0p3MjhlMjVNejVjNm1CVHpJ?oc=5",
-  "names": [],
-  "one_line": "The U.S. Coast Guard and Solomon Islands authorities have launched inaugural bilateral maritime law enforcement operations.",
-  "recent": [
-   {
-    "published": "2026-12-22T23:19:50+00:00",
-    "source": "United States Coast Guard News (.mil)",
-    "trade": false
-   }
-  ],
-  "score": 30,
-  "sources": [
-   "United States Coast Guard News (.mil)"
-  ],
-  "title": "U.S. Coast Guard, Solomon Islands authorities conduct inaugural bilateral maritime law enforcement operations",
-  "topic": "US Coast Guard operations",
   "us": true
  },
  "us-submarine-maintenance": {
