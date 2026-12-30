@@ -535,58 +535,6 @@
   "topic": "Baltic Express transit",
   "us": false
  },
- "bangladesh-cigarette-smuggling-arrest": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-23T15:24:05+00:00",
-  "brk_score": 35,
-  "eff": -26,
-  "first_seen": "2026-12-22T21:32:23+00:00",
-  "headlines": [
-   "Coast Guard arrests 2 ‘smugglers’ with illegal cigarettes in Ctg",
-   "Packages containing suspected cannabis found on Terengganu beaches",
-   "BCG seizes 150,000 yaba tablets, foreign liquor in Teknaf",
-   "Cocaine hidden in a jacket on arrival: 19-year-old arrested in Lampedusa"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-23T15:24:05+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZERSTkUzLXUzdUtVMHFiY0NoVVVxQWZQRWlTZU5tVlJJMnA2STJiY1BHSXptbGZqVVJaaUZRMTR5TUtaY1pocGtsak5BOUI5bGYxc01ub2JaRXRiQ3ctc1puTzlzOGhqLVphQ1JOOW50Skd1N3ExR1JBODljNWRaS0dBSXZzRE1VcE5POGpaMFc1elYySVV0S0Qzcw?oc=5",
-   "published": "2026-12-23T13:19:48+00:00",
-   "title": "Cocaine hidden in a jacket on arrival: 19-year-old arrested in Lampedusa"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBoTkI3QXJOMi1RYlJTTlJXQzB1ald4Qi1iVVdOLWRLbmV6MGhudHo5TGxPSmQ1djgwWGNqbVVwck00NkNwYWtsa2QxRHdxNEVM?oc=5",
-  "names": [],
-  "one_line": "The Border Guard Bangladesh seized 150,000 yaba tablets and foreign liquor in Teknaf.",
-  "recent": [
-   {
-    "published": "2026-12-23T09:04:00+00:00",
-    "source": "Free Malaysia Today",
-    "trade": false
-   },
-   {
-    "published": "2026-12-23T11:18:01+00:00",
-    "source": "Bangladesh Sangbad Sangstha (BSS)",
-    "trade": false
-   },
-   {
-    "published": "2026-12-23T13:19:48+00:00",
-    "source": "www.wltv.it",
-    "trade": false
-   }
-  ],
-  "score": 35,
-  "sources": [
-   "New Age BD",
-   "Free Malaysia Today",
-   "Bangladesh Sangbad Sangstha (BSS)",
-   "www.wltv.it"
-  ],
-  "title": "BCG seizes 150,000 yaba tablets, foreign liquor in Teknaf",
-  "topic": "Cigarette smuggling arrest",
-  "us": false
- },
  "barge-grounding-malaysia": {
   "alerted": null,
   "big_sent": false,
@@ -1006,42 +954,6 @@
   "title": "600 Crew Including About 100 Indians Stuck On Cruise Ship Buenavista As Brazil Orders Second Arrest",
   "topic": "Buenavista arrest order",
   "us": false
- },
- "burning-tanker-indian-ocean-rescue": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-22T07:46:35+00:00",
-  "brk_score": 85,
-  "eff": 24,
-  "first_seen": "2026-12-21T16:29:17+00:00",
-  "headlines": [
-   "All 23 Crew Rescued From Burning Tanker in Indian Ocean",
-   "Tanker catches fire in Bay of Bengal; all 23 crew rescued",
-   "UAE Coast Guard Rescues 22 Crew Members From Burning Cargo Ship in Gulf of Oman"
-  ],
-  "hot": "burning-tanker-indian-ocean-rescue",
-  "last_seen": "2026-12-23T15:24:05+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMVFkbkxWUjF3UjJfZXBOeDB0dURZNmtOS2c2ejJJMGhQcHZBSU1VX1p2QjJyRGtiakRqZnBEU1VxS3N0SXQ4ZEdxRDRtV0VBQ0txUTNteDVKekJUYWNLdHdzT3NEM1Rzd2JaRUpTM0VqVnVmYWNZdUtUWTRydzNXLVgyaElkU2kxMktQS0xDdUxaSG9GcG1Kc3lfUnlscFdBdlJzTWFHeWpfSFNsOTBiZHhPbEhZT2J4?oc=5",
-   "published": "2026-12-22T19:18:22+00:00",
-   "title": "UAE Coast Guard Rescues 22 Crew Members From Burning Cargo Ship in Gulf of Oman"
-  },
-  "link": "https://www.bairdmaritime.com/security/incidents/accidents/raon-teresa-tanker-fire-rescue",
-  "names": [
-   "Raon Teresa"
-  ],
-  "one_line": "All 23 crew members were rescued from the tanker Raon Teresa after it caught fire in the Bay of Bengal.",
-  "recent": [],
-  "score": 85,
-  "sources": [
-   "gCaptain",
-   "Baird Maritime",
-   "The Media Line"
-  ],
-  "title": "Tanker catches fire in Bay of Bengal; all 23 crew rescued",
-  "topic": "Burning tanker crew rescue",
-  "us": true
  },
  "cachar-tanker-motorcycle-collision": {
   "alerted": null,
@@ -4826,45 +4738,6 @@
   ],
   "title": "We're not in Marina anymore! A very nice houseboat (or actual house was knocked loose and ended up right next to a runway at Boston Logan.Airport during last night's storm. You definitely don't see this everyday. They need to wait to high tide to try and float i",
   "topic": "Houseboat adrift Boston",
-  "us": true
- },
- "houston-i-610-crash": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-23T05:55:34+00:00",
-  "brk_score": 30,
-  "eff": -26,
-  "first_seen": "2026-12-22T16:44:31+00:00",
-  "headlines": [
-   "Overturned tanker on IH-45 blocking exit ramp, frontage road lanes at Longstreet, Houston TranStar cameras show",
-   "Overturned Tanker Accident on IH-45",
-   "Boy Recovering After Four Surgeries, Losing Dad And Dog In Wyoming I-80 Wreck",
-   "Debris blocking westbound I-20 near Dowdy Ferry, Dallas TX",
-   "Fatal crash on I-610 near Houston Ship Channel",
-   "Exit ramp, feeder lanes reopen after overturned tanker on IH-45 at Longstreet Road, Houston TranStar reports"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-23T15:24:05+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdlJjdzZvS1YxUkRpWmtPYW5uaE5YZjBqbnVrZURxN1BnbUc0M0ZwZlFISmJ0MS0tX0hiV3o5WUdxQnJicnc0RmFvb2d4YlNsclFHaElHMDZtSDVWMVRkRVBpc2ZZZVZJR0h3R1RHV2RBbnY3b3BVQTBtbGZPdWZqWGk0Z2RyUGFYZ1kydGZJWWhaS1JVUkpNSnY5bThMUDl1Y0xlYjJVT05BWWpJcHI0UDViQnlGRThT?oc=5",
-   "published": "2026-12-23T00:37:00+00:00",
-   "title": "Boy Recovering After Four Surgeries, Losing Dad And Dog In Wyoming I-80 Wreck"
-  },
-  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNUREUy14Q2lWU0EzVS1iVWhsOEJaVFNhS3dNeDdVZEYxM05vWU05OGxIZ0ZyenlZdVl4X0lBLURzUlZIOHROQXd3eHg5NFF6V19rdUQteFlNWld3VWpVaDdWdTVxQjB4eEtIZkJMb0NwTkVTVlZRT3Jjb09GWG5WTFVad1VpQXZUTjNKWG9iSkRjLTExVVdGS2VOMlBocm9Z?oc=5",
-  "names": [],
-  "one_line": "A fatal crash occurred on I-610 near the Houston Ship Channel.",
-  "recent": [],
-  "score": 35,
-  "sources": [
-   "ABC13 Houston",
-   "The Wooley Law Firm",
-   "Cowboy State Daily",
-   "NewsBreak: Local News & Alerts",
-   "Click2Houston"
-  ],
-  "title": "Fatal crash on I-610 near Houston Ship Channel",
-  "topic": "Houston highway crash",
   "us": true
  },
  "hudson-valley-earthquake": {
@@ -12591,42 +12464,6 @@
   "title": "Boxing Day collision off St Kitts leaves one dead and 21 rescued",
   "topic": "Water taxi capsizing",
   "us": true
- },
- "waterfront-collision-trinidad": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-23T15:24:05+00:00",
-  "brk_score": 60,
-  "eff": -1,
-  "first_seen": "2026-12-23T15:24:05+00:00",
-  "headlines": [
-   "Vessel crashes into Hyatt waterfront after engine malfunction"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-23T15:24:05+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNYng2UnZKWWZXdHp5cnRpXzZtaUdMVm5MaEIxajJiRDBMV0N6N1UxWUdCTkc3ODc1ZnNGNzJQM0RUOENZdHlrX21hcnZXMHpQQnhFcTFha0h2M0tTQlZYYlpYNE5oTVpyc01ibXhTeEd3WkZhTm1IRWplTldoRzBLcDc1aklVNDk1cUt6Y0N5Y3Y1Q1RDU1VNSWdaVXgzYm1RTlZiM2R4Z2JHTTYtWkVYWWRMbmdRYlR2OGJ3Qm5qWERIcGc2Q2czRkw4MWFWN0N1dmRyRDYwOTJUeF9WME91bTgwQdIB6AFBVV95cUxQdm9PVk1fcjdCbzRZb21HdTJFSk82N25NdjR1WjREandmOUVKX2NZYWplZHFkcXNrTTBlS2ZTRmhLVTZNNXRRS1hQTXZaczdlYzNKV1dsZ3dTT0IwQTdSZ3Rzak5SYXVNVVNEUUQ5VVIySUppZW1qbXVBTEp4LVlVdmI4OUpoaVM3OEZDenRHZElRdnBhWmpqS3pvNVFYQnVDTHFZRUppa2NJc2s4a1Z2LU4zY1E5aDVqTGNhYXZOWnFoRkhuSE1DdjJ4bXN5bkhkdm1XVEFtUW5YOWlwQk0wRDlweUdlLU5h?oc=5",
-   "published": "2026-12-23T13:10:00+00:00",
-   "title": "Vessel crashes into Hyatt waterfront after engine malfunction"
-  },
-  "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNYng2UnZKWWZXdHp5cnRpXzZtaUdMVm5MaEIxajJiRDBMV0N6N1UxWUdCTkc3ODc1ZnNGNzJQM0RUOENZdHlrX21hcnZXMHpQQnhFcTFha0h2M0tTQlZYYlpYNE5oTVpyc01ibXhTeEd3WkZhTm1IRWplTldoRzBLcDc1aklVNDk1cUt6Y0N5Y3Y1Q1RDU1VNSWdaVXgzYm1RTlZiM2R4Z2JHTTYtWkVYWWRMbmdRYlR2OGJ3Qm5qWERIcGc2Q2czRkw4MWFWN0N1dmRyRDYwOTJUeF9WME91bTgwQdIB6AFBVV95cUxQdm9PVk1fcjdCbzRZb21HdTJFSk82N25NdjR1WjREandmOUVKX2NZYWplZHFkcXNrTTBlS2ZTRmhLVTZNNXRRS1hQTXZaczdlYzNKV1dsZ3dTT0IwQTdSZ3Rzak5SYXVNVVNEUUQ5VVIySUppZW1qbXVBTEp4LVlVdmI4OUpoaVM3OEZDenRHZElRdnBhWmpqS3pvNVFYQnVDTHFZRUppa2NJc2s4a1Z2LU4zY1E5aDVqTGNhYXZOWnFoRkhuSE1DdjJ4bXN5bkhkdm1XVEFtUW5YOWlwQk0wRDlweUdlLU5h?oc=5",
-  "names": [],
-  "one_line": "A vessel crashed into a waterfront hotel in Trinidad following an engine malfunction.",
-  "recent": [
-   {
-    "published": "2026-12-23T13:10:00+00:00",
-    "source": "Trinidad Express Newspapers",
-    "trade": false
-   }
-  ],
-  "score": 60,
-  "sources": [
-   "Trinidad Express Newspapers"
-  ],
-  "title": "Vessel crashes into Hyatt waterfront after engine malfunction",
-  "topic": "Waterfront vessel collision",
-  "us": false
  },
  "whitefish-mountain-fatality": {
   "alerted": null,

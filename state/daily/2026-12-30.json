@@ -1,5 +1,5 @@
 {
- "ai_calls": 199,
+ "ai_calls": 200,
  "alerts": [],
  "blocked": [
   {
@@ -306,6 +306,11 @@
    "conf": 100,
    "reason": "Military strike in a conflict zone",
    "title": "Last strikes before the New Year truce: 8 dead in Ukraine, 10 in Kursk"
+  },
+  {
+   "conf": 75,
+   "reason": "Espionage case involving a foreign adversary (Cuba) and maritime escape planning.",
+   "title": "Behind the Headlines: American Couple Spying for Cuba Planned Sailboat Getaway"
   }
  ],
  "items": [
