@@ -1,5 +1,5 @@
 {
- "ai_calls": 137,
+ "ai_calls": 140,
  "alerts": [],
  "blocked": [
   {
@@ -176,6 +176,11 @@
    "conf": 70,
    "reason": "Military-grade counter-drone tech for maritime assets",
    "title": "ACUA to Lead $1M UK Program to Equip USV with Counter-Drone Technology"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Iraq Tests Hormuz Bypass With Second Oil Cargo Through Syria"
   }
  ],
  "items": [
