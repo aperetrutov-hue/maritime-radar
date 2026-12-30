@@ -1,5 +1,5 @@
 {
- "ai_calls": 48,
+ "ai_calls": 55,
  "alerts": [],
  "blocked": [
   {
@@ -71,6 +71,11 @@
    "conf": 80,
    "reason": "Military/security drone incident.",
    "title": "Drones cited in Cuba attack pose little threat, experts say. One can even be purchased on EBay"
+  },
+  {
+   "conf": 100,
+   "reason": "US military strike on Cuba is a direct armed conflict action affecting cruise routes.",
+   "title": "What Cruise Lines Are Telling Guests After U.S. Strike on Cuba"
   }
  ],
  "items": [
@@ -422,6 +427,27 @@
    "score": 20,
    "story": "environmental-pollution-report",
    "title": "Oil-covered cormorant",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "nsib-accident-reports-2026",
+   "title": "Dikko Tanker Explosion, Boat Mishaps Top NSIB 14 Accident Reports",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "prestige-oil-spill-settlement",
+   "title": "The Prestige case is closed with an out-of-court settlement 24 years after the accident",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "croatian-ferry-collision-charges",
+   "title": "Croatian Fast Ferry's First Mate Faces Charges After Deadly Collision",
    "us": false
   }
  ],
