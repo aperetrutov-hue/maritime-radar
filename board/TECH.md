@@ -1,11 +1,11 @@
-# News board — Thu 31 Dec 17:22 Vilnius
+# News board — Thu 31 Dec 17:51 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## TECH
 - **53** 🇺🇸 **Google Gemini code theft** — Google has confirmed that hackers stole secret code from two of its Gemini AI models in a December cyberattack.
   - Angle: Google confirms theft of secret Gemini AI model code · Show: none · Next: FBI investigation update
-  - 5 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMimgFBVV95cUxQMkJrUkt4WHM1UEcwY2ozTzZrU0lwMkdrd2ZJajdDZF80OTNUaTNLMDVzbnJpTDRuSlFCaG4yaTBPQUFkSkt0LWtCcnJBQzRoQllPZ3J6MWdjaHFMaHk5ZEJvUDdhZWl2UURIVHJxR3JCSFZFRlJ6amxEVVpZRHdqelFjc1Uxdm5tZk9Fcmw4VmxuTy04MGVsNW93?oc=5)
+  - 5 outlets · first report 37 h ago · [news](https://news.google.com/rss/articles/CBMimgFBVV95cUxQMkJrUkt4WHM1UEcwY2ozTzZrU0lwMkdrd2ZJajdDZF80OTNUaTNLMDVzbnJpTDRuSlFCaG4yaTBPQUFkSkt0LWtCcnJBQzRoQllPZ3J6MWdjaHFMaHk5ZEJvUDdhZWl2UURIVHJxR3JCSFZFRlJ6amxEVVpZRHdqelFjc1Uxdm5tZk9Fcmw4VmxuTy04MGVsNW93?oc=5)
 - **53** 🇺🇸 **Wyoming cyberattack state of emergency and National Guard** — The Wyoming governor declared a state of emergency and deployed the National Guard following a wave of AI-assisted cyberattacks on web servers.
   - Angle: Wyoming declares state of emergency and deploys National Guard after wave of AI-assisted cyberattacks · Show: press conference graphics · Next: State cybersecurity status update
   - 36 outlets · first report 44 h ago · [news](https://news.google.com/rss/articles/CBMisgFBVV95cUxNT21QVkozeGFBRmJIZXU2MEVTUUpLYzd0TVItNFVzVy1CemNEUDF2b1BhVVVHVFlDaS1pamdRNVdsTTFfaTdwVWJIUkdwdnphZVFGYngwOUhETHZEN2tLamUwX2FWdzRsd08zRjRzTklHVTREdElaZThLdnVEQW5xWlBvMEJqM2hTdDBBZ3hmMWhXWUtkbFl6d0NLZGVzRDZSUnJhMGlOVE9tZ3kyaThmT29n0gG3AUFVX3lxTE9BWkZoMHo2MFpRdzdUTU9UZWd0SnFFVjAtU3Z2a1AwRGd2MWVxcDlqRS1CWUVCeEl1X0hiTTRRRzJZY1NPSEJzQzNhSGhqVGhVbDQ3SlAwbHl6QnRDZkV2aVdCcS1oNG1aSG9fR05jTXJtNjdrWmVJYldXUmFUazhPanBnaUxyZm0zWWNnRHZ2RkRGN3BaOHBvWEdXVU5KYmNGdWVSLTZrNnRHSU1iajlvbUZsZDVMNA?oc=5)
