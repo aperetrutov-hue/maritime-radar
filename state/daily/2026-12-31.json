@@ -1,5 +1,5 @@
 {
- "ai_calls": 43,
+ "ai_calls": 44,
  "alerts": [],
  "blocked": [
   {
@@ -81,6 +81,11 @@
    "conf": 100,
    "reason": "Military strike in conflict zone",
    "title": "Ten killed in Ukrainian attack on Kursk region"
+  },
+  {
+   "conf": 95,
+   "reason": "Attack on a commercial vessel in a volatile region.",
+   "title": "Video: Chinese Car Carrier Hit and Damaged Off Fujairah"
   }
  ],
  "items": [
@@ -720,6 +725,48 @@
    "story": "buzios-boat-accident",
    "title": "‘Immeasurable Pain’: Santos Mourns Goalkeeper Diógenes Vinícius After Boat Tragedy",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "local-medical-emergency",
+   "title": "Person bleeding at mobile home park in Christiansburg, Christiansburg VA",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "none",
+   "title": "Eric's First Alert Forecast: mild NYE, monitoring potential for rain and storms early next week",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "buzios-boat-accident",
+   "title": "Soccer Star Diógenes Vinicius Death: New Video Shows Boat Struggling To Navigate",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "nsib-accident-reports-2026",
+   "title": "DCA81AH008.aspx",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "jeju-tanker-spill",
+   "title": "Oil spill cleanup",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 0,
+   "story": "none",
+   "title": "Rose Parade postponed as Palm Springs band hopes to make history",
+   "us": true
   }
  ],
  "morning_sent": false,
