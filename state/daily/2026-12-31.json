@@ -1,5 +1,5 @@
 {
- "ai_calls": 44,
+ "ai_calls": 45,
  "alerts": [],
  "blocked": [
   {
@@ -767,6 +767,13 @@
    "story": "none",
    "title": "Rose Parade postponed as Palm Springs band hopes to make history",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "jeju-tanker-spill",
+   "title": "Bunker C Oil From Tanker Collision Reaches Jeju Coast",
+   "us": false
   }
  ],
  "morning_sent": false,
