@@ -1,5 +1,5 @@
 {
- "ai_calls": 156,
+ "ai_calls": 157,
  "alerts": [],
  "blocked": [
   {
@@ -216,6 +216,41 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Iran Claims Seven Tankers Caught Fire After Striking Naval Mines in Strait of Hormuz"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Bulgaria Takes Over Removal Of 274-Metre Shadow Fleet Tanker After Hong Kong Owner Misses Deadline"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Iran reports fires on seven oil tankers in Strait of Hormuz"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "South Korea Moves Naval Unit Closer To Strait Of Hormuz As Iran Warns Of Consequences"
+  },
+  {
+   "conf": 85,
+   "reason": "US Navy ship activity linked to reported strikes in Cuba",
+   "title": "Cruise passengers spot US Navy ship days before reported Cuba strikes"
+  },
+  {
+   "conf": 95,
+   "reason": "Fire-damaged tanker in Yemen conflict zone",
+   "title": "18 Seafarers Including 11 Indians Refuse To Return To Fire-Damaged Tanker In Yemen"
+  },
+  {
+   "conf": 90,
+   "reason": "Projectile strike on a commercial vessel in a high-risk region",
+   "title": "Car Carrier Loaded With 3,000 Cars Catches Fire After Projectile Strike Off UAE’s Fujairah"
+  },
+  {
+   "conf": 80,
+   "reason": "Military naval expansion",
+   "title": "China’s Biggest-Ever Carrier Could Outsize US Ford-Class As Satellite Images Show Rapid Progress"
   }
  ],
  "items": [
@@ -2443,6 +2478,76 @@
    "score": 25,
    "story": "pune-tanker-collision",
    "title": "Tanker Accident Sparks Anger as Youths Vandalise VIO Office in Jos",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "croatian-ferry-collision-charges",
+   "title": "Croatian Fast Ferry Officer Charged Over Yacht Collision That Killed 4 Off Split",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "ship-sunk-as-reef",
+   "title": "Australian Dredger Deliberately Sunk To Fight Toxic Algal Bloom Is Full Of Fish 3 Months Later",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "maritime-tech-research",
+   "title": "India Launches First 2 Of 14 Coast Guard Fast Patrol Vessels With AI-Based Maintenance System",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "highway-accident",
+   "title": "Car Crashes Into Checkers Restaurant Then Takes Off",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 60,
+   "story": "tunisia-migrant-boat-sinking",
+   "title": "Migrant Boat Sinks in Mediterranean; Over 25 Missing",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "highway-accident",
+   "title": "Traffic crash with injuries on Garners Ferry Road, Columbia SC",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 80,
+   "story": "buzios-boat-accident",
+   "title": "Chilling Video Shows Diogenes Vinicius' Boat Struggling In Rough Waters Before Fatal Accident",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "lake-superior-wreck-discovery-19th-century",
+   "title": "Shipwreck Found in Lake Superior During Search for Missing Jet",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "ship-launches-2026",
+   "title": "World’s First Methanol Car Carrier With Wing Sails Sets Off On Maiden Voyage To Brazil",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "maritime-tech-research",
+   "title": "China Completes 25 MW Offshore Wind Turbine Built To Withstand Category 17 Typhoons",
    "us": false
   }
  ],
