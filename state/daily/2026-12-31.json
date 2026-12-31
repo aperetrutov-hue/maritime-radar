@@ -1,5 +1,5 @@
 {
- "ai_calls": 241,
+ "ai_calls": 246,
  "alerts": [],
  "blocked": [
   {
@@ -356,6 +356,46 @@
    "conf": 90,
    "reason": "Cruise ship course changes linked to US military strikes on Cuba.",
    "title": "Two popular cruise ships change course after US strikes on Cuba"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Ukraine Says 37 of 87 Identified Parts in Russia’s Kh-69 Missile Are US-Made"
+  },
+  {
+   "conf": 85,
+   "reason": "The ship is a warship (HMS Glasgow) and the incident impacts its operational readiness for military service.",
+   "title": "Flooding set to significantly delay UK anti-submarine warship HMS Glasgow: Report"
+  },
+  {
+   "conf": 90,
+   "reason": "The ship is a warship (HMS Glasgow) and the investigation concerns potential sabotage of military equipment.",
+   "title": "Ministry Rules Out Sabotage in HMS Glasgow Flooding"
+  },
+  {
+   "conf": 100,
+   "reason": "Directly related to the ongoing Russia-Ukraine war and ceasefire negotiations.",
+   "title": "Russia and Ukraine enter 2-day New Year ceasefire and swap hundreds more prisoners"
+  },
+  {
+   "conf": 100,
+   "reason": "Directly related to military strikes in the ongoing Russia-Ukraine war.",
+   "title": "Ukrainian attack on Kursk Oblast kills 18, injures 40, Russian official claims"
+  },
+  {
+   "conf": 100,
+   "reason": "Directly related to ongoing military operations and drone strikes in the Russia-Ukraine war.",
+   "title": "Ukraine war, latest news. Mayor of Kharkiv: ‘Russian drones during the ceasefire; a child killed’. Moscow: French military personnel are already carrying out missions in the country"
+  },
+  {
+   "conf": 100,
+   "reason": "Directly related to the ongoing Russia-Ukraine war ceasefire.",
+   "title": "New Year truce takes hold in Ukraine, runs through the evening of Jan. 1"
+  },
+  {
+   "conf": 95,
+   "reason": "Involves US Navy operations and military personnel (13th MEU) aboard a warship (USS Makin Island).",
+   "title": "13th MEU | MARCENT Visits USS Makin Island on Christmas [Image 34 of 34]"
   }
  ],
  "items": [
@@ -3515,6 +3555,111 @@
    "story": "bayesian-superyacht",
    "title": "The untold story: How two Kiwis escaped terror of capsized superyacht",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "avila-pier-collapse",
+   "title": "Video Shows California's Historic Avila Pier Breaking in Dramatic Waves",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 85,
+   "story": "buzios-boat-accident",
+   "title": "Diógenes Vinicius’ Partner Shares Heartbreaking Details from Deadly Boat Accident",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 85,
+   "story": "buzios-boat-accident",
+   "title": "Diogenes Vinicius’ Widow Claims Captain Left Scene of Deadly Accident Despite Her Pleas for Help",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 80,
+   "story": "buzios-boat-accident",
+   "title": "Diogenes Vinicius Boat Tragedy: Brazilian Navy Opens Separate Investigation Into Safety And Technical Causes",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 85,
+   "story": "buzios-boat-accident",
+   "title": "Wife of Santos goalkeeper Diógenes breaks silence after husband and son die in boating accident",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 85,
+   "story": "buzios-boat-accident",
+   "title": "Santos goalkeeper Diogenes Vinicius and family members die in tragic Brazilian speedboat accident",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 85,
+   "story": "buzios-boat-accident",
+   "title": "Soccer Star Diógenes Vinicius’ Widow Shares Heartbreaking Details From Boat Accident That Killed Him & Their Son",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 85,
+   "story": "buzios-boat-accident",
+   "title": "Wife of Brazilian Soccer Star Diogenes Vinicius Breaks Silence After Fatal Boating Accident",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 80,
+   "story": "buzios-boat-accident",
+   "title": "Brazilian Soccer Player Diogenes Vinicius’ Death: What to Know About Investigation",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 85,
+   "story": "buzios-boat-accident",
+   "title": "Diógenes Vinicius’ partner says boat operator didn’t return for passengers during fatal accident",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "buzios-boat-accident",
+   "title": "Bodies of Santos keeper Diógenes Vinicius released by police",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 85,
+   "story": "buzios-boat-accident",
+   "title": "Santos keeper Diógenes Vinícius' widow: 'We were thrown into the sea' in fatal boat accident",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 70,
+   "story": "buzios-boat-accident",
+   "title": "Diogenes Vinicius Boat Accident: Latest News, Photos and Videos",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "georgia-flooding-douglas",
+   "title": "Carmel River flooding damages Carmel Valley home as crews urge residents to evacuate",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 50,
+   "story": "georgia-flooding-douglas",
+   "title": "Carmel search continues after woman is reported missing near river",
+   "us": true
   }
  ],
  "morning_sent": true,
