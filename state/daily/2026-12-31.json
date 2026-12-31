@@ -1,5 +1,5 @@
 {
- "ai_calls": 240,
+ "ai_calls": 241,
  "alerts": [],
  "blocked": [
   {
@@ -3500,6 +3500,20 @@
    "score": 45,
    "story": "french-cargo-ship-rescue",
    "title": "France Rescues Stranded Ship That Was Drifting Toward Offshore Wind Farm",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "highway-accident",
+   "title": "Flooding covers Highway 101 in San Jose",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "bayesian-superyacht",
+   "title": "The untold story: How two Kiwis escaped terror of capsized superyacht",
    "us": false
   }
  ],
