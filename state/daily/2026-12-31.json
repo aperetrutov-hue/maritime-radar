@@ -1,5 +1,5 @@
 {
- "ai_calls": 179,
+ "ai_calls": 181,
  "alerts": [],
  "blocked": [
   {
@@ -2737,6 +2737,76 @@
    "story": "cruise-news-roundup-dec-2026",
    "title": "Puerto Rico to welcome ~60,000 cruise passengers between 29 December and 2 January",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 40,
+   "story": "christmas-eve-storm-prep",
+   "title": "Powerful nor'easter rides up East Coast as atmospheric river develops in the west",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "highway-accident",
+   "title": "Colorado doctor killed in Texas crash",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "local-fire-accident",
+   "title": "Crews respond to reports of possible building collapse",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "highway-accident",
+   "title": "CHP urges drivers to use caution on wet roads",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "billionaire-superyacht-lawsuit",
+   "title": "166 Superyachts And Counting: Who’s In Town For NYE In St Barths?",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "billionaire-superyacht-lawsuit",
+   "title": "Billionaires' bay: Superyacht spotting in St Barths for New Year's Eve 2026",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "billionaire-superyacht-lawsuit",
+   "title": "More Than 150 Luxury Superyachts Are Anchored in St. Barts for New Year’s Eve",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 60,
+   "story": "coast-guard-missing-person-search",
+   "title": "🚨BREAKING | A huge search operation is underway involving specialist underwater teams",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "coastal-storm-hampton-roads",
+   "title": "Big storm is heading toward San Diego. What local spots already have major weather damage",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "highway-accident",
+   "title": "18-year-old driver dies in collision south of Brantford",
+   "us": false
   }
  ],
  "morning_sent": true,
