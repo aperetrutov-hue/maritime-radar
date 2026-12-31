@@ -1,5 +1,5 @@
 {
- "ai_calls": 222,
+ "ai_calls": 223,
  "alerts": [],
  "blocked": [
   {
@@ -311,6 +311,16 @@
    "conf": 90,
    "reason": "Military naval expansion.",
    "title": "India commissions second nuclear-powered submarine"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Iran Claims 6 Oil Tankers Caught Fire In Strait Of Hormuz, Issues Fresh Warning To International Shipping"
+  },
+  {
+   "conf": 85,
+   "reason": "Shipping disruptions in the region are linked to ongoing regional conflicts affecting maritime trade routes.",
+   "title": "India's top LNG importer renews force majeure on gas supplies as shipping disruption persists"
   }
  ],
  "items": [
@@ -3337,6 +3347,69 @@
    "story": "cruise-news-roundup-dec-2026",
    "title": "Puerto Rico to receive ~60,000 cruise ship tourists between Dec 29 and Jan 2",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "ferry-woman-death",
+   "title": "New Ferry woman dies after domestic incident as murder charge review confirmed",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "coast-guard-missing-person-search",
+   "title": "U.S. Coast Guard suspends search for person missing in Ocean near Mexico",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "drug-seizure-vessel",
+   "title": "Coast Guard seizes boat carrying drugs",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 40,
+   "story": "fishermen-rescue-bandits",
+   "title": "10 Fishermen Rescued from Bandits in the Sundarbans; Weapons and Boats Seized",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "drug-seizure-vessel",
+   "title": "Yemeni nationals arrested after boat carrying narcotics seized off Dhofar",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "drug-seizure-vessel",
+   "title": "Yemeni Nationals arrested in Dhofar with boat carrying drugs",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 35,
+   "story": "migrant-boat-landing",
+   "title": "Nine Cuban rafters arrive in the Cayman Islands",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "coast-guard-missing-person-search",
+   "title": "Coast Guard Ends Search for Missing Person Off San Diego",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 50,
+   "story": "migrant-boat-sinking",
+   "title": "Several dead or missing after Sudanese illegal migrants hit trouble off Libya",
+   "us": false
   }
  ],
  "morning_sent": true,

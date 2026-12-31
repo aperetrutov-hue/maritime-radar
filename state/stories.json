@@ -2039,15 +2039,15 @@
   "eff": 65,
   "first_seen": "2026-12-22T07:46:35+00:00",
   "headlines": [
-   "Coast Guard suspends missing boat owner search near Vallejo",
-   "Massive sneaker wave drags California fisherman out to sea as desperate search underway",
    "Coast Guard suspends search for missing person in the water off San Diego",
    "San Diego Coast Guard Search Ends, Passenger Still Missing",
    "Coast Guard ends 22-hour search for missing person off San Diego",
-   "🚨BREAKING | A huge search operation is underway involving specialist underwater teams"
+   "🚨BREAKING | A huge search operation is underway involving specialist underwater teams",
+   "U.S. Coast Guard suspends search for person missing in Ocean near Mexico",
+   "Coast Guard Ends Search for Missing Person Off San Diego"
   ],
   "hot": null,
-  "last_seen": "2026-12-31T14:04:18+00:00",
+  "last_seen": "2026-12-31T17:28:36+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPNkI5d0VNQ01paWJqZVVPalpQeGhQdDNuZmdtUkxVUnlabXpZRkUtNUdmaXF1dFk0VFRTNldQejZMNTF3ZWtvZnhRMlFQcVAzMXBpbVlfRVIyYlNEQU00VUpCRE5lX0VCWEpFbzZEVldwMUswTThBNEhxcm9KS1JtbjN6NUE2Q1Q2WXppQnJEeERSTG8wajZBaTUyZHJQUWJYd1BSTXlCWWRxV3VuVk1pTUJiU21oT3piUkQ5cFduZVMzSDlUdnhXc1pCUGExektwY3JuRWtvbzJjdDF4b01aWTg2X1I3ekk?oc=5",
    "published": "2026-12-31T13:46:08+00:00",
@@ -2084,7 +2084,9 @@
    "SFGATE",
    "San Francisco Chronicle",
    "UKNIP",
-   "NY Post tag coast-guard"
+   "NY Post tag coast-guard",
+   "NBC 7 San Diego",
+   "Limapagi"
   ],
   "title": "U.S. Coast Guard locates man reported missing on boat in Dulac",
   "topic": "Coast Guard search operation",
@@ -3075,20 +3077,20 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-31T16:40:08+00:00",
+  "brk_at": "2026-12-31T17:28:36+00:00",
   "brk_score": 65,
   "eff": 58,
   "first_seen": "2026-12-24T05:32:48+00:00",
   "headlines": [
-   "China Coast Guard finds 230 kilograms of suspected cocaine aboard disabled Malaysian yacht",
-   "Gambia-Registered Vessel Seized With 1,500kg Of Cocaine",
-   "1,500kg cocaine seizure: Krebs Geo did not load or offload cargo at Takoradi Port – NACOC insists",
    "Now on FilmOn: 1.3 Tonnes of Cocaine Seized Off Pedernales in Caribbean Bust",
    "Mexican Navy Seizes Cocaine Found Floating in the Pacific on Christmas Day",
-   "Over 3,500 Pounds Of Cocaine Seized, 4 Detained From Suspected Smuggling Vessel"
+   "Over 3,500 Pounds Of Cocaine Seized, 4 Detained From Suspected Smuggling Vessel",
+   "Coast Guard seizes boat carrying drugs",
+   "Yemeni nationals arrested after boat carrying narcotics seized off Dhofar",
+   "Yemeni Nationals arrested in Dhofar with boat carrying drugs"
   ],
   "hot": null,
-  "last_seen": "2026-12-31T16:40:08+00:00",
+  "last_seen": "2026-12-31T17:28:36+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE41bE1yYnJ5SDBaQmxKZWFudVVqbXl1Y09xSThOb3o5aE5pbzRnZVhMZl83TnpPVmk0T1dzMjVHX1hveDhQYVcwTkhlVVNCZEVDSnBWQWRIVmktQlBYcU1kY2ZFX3lXRl9HSXZEUjV0TjRYclBzeUNR?oc=5",
    "published": "2026-12-31T14:16:25+00:00",
@@ -3103,6 +3105,21 @@
    {
     "published": "2026-12-31T14:16:25+00:00",
     "source": "AOL.ca",
+    "trade": false
+   },
+   {
+    "published": "2026-12-31T06:32:00+00:00",
+    "source": "Times of Oman",
+    "trade": false
+   },
+   {
+    "published": "2026-12-31T07:04:00+00:00",
+    "source": "Times of Oman",
+    "trade": false
+   },
+   {
+    "published": "2026-12-31T11:15:45+00:00",
+    "source": "Muscat Daily",
     "trade": false
    }
   ],
@@ -3139,7 +3156,9 @@
    "Baird Maritime",
    "standard.gm",
    "Shockya",
-   "AOL.ca"
+   "AOL.ca",
+   "Times of Oman",
+   "Muscat Daily"
   ],
   "title": "Mexico seizes massive amount of cocaine in Pacific as Sheinbaum steps up crackdown",
   "topic": "Maritime drug seizure",
@@ -3430,6 +3449,33 @@
   "topic": "Ferry Rishel grounding",
   "us": false
  },
+ "ferry-woman-death": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-31T17:28:36+00:00",
+  "headlines": [
+   "New Ferry woman dies after domestic incident as murder charge review confirmed"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-31T17:28:36+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaXBqWGxCRVhtellkdWJmS3UzYnkzX1E4NWxFdUZfTnlSbWRuUDhoWmpjY0x2OV9wdEx0Wmxvb21SanV6djJJVXU2WTBnZE1jLUJ5V25oQ2NTOHVldUJEMHBfMURtZEdnSS04aDlHQk8xR0NQVGt6d0NUMENWZTdUUVpySjloWG8zNVo1Z1E1emtZdmREalFPdC1wYw?oc=5",
+   "published": "2026-12-30T21:29:31+00:00",
+   "title": "New Ferry woman dies after domestic incident as murder charge review confirmed"
+  },
+  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaXBqWGxCRVhtellkdWJmS3UzYnkzX1E4NWxFdUZfTnlSbWRuUDhoWmpjY0x2OV9wdEx0Wmxvb21SanV6djJJVXU2WTBnZE1jLUJ5V25oQ2NTOHVldUJEMHBfMURtZEdnSS04aDlHQk8xR0NQVGt6d0NUMENWZTdUUVpySjloWG8zNVo1Z1E1emtZdmREalFPdC1wYw?oc=5",
+  "names": [],
+  "one_line": "A woman associated with a ferry service has died following a domestic incident, with a murder charge review currently underway.",
+  "recent": [],
+  "score": 30,
+  "sources": [
+   "Wirral Globe"
+  ],
+  "title": "New Ferry woman dies after domestic incident as murder charge review confirmed",
+  "topic": "Ferry worker death",
+  "us": false
+ },
  "filipino-fisherman-search": {
   "alerted": null,
   "big_sent": false,
@@ -3498,6 +3544,41 @@
   ],
   "title": "Fisherman rescues sea turtle in Romblon",
   "topic": "Sea turtle rescue",
+  "us": false
+ },
+ "fishermen-rescue-bandits": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-31T17:28:36+00:00",
+  "brk_score": 40,
+  "first_seen": "2026-12-31T17:28:36+00:00",
+  "headlines": [
+   "10 Fishermen Rescued from Bandits in the Sundarbans; Weapons and Boats Seized"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-31T17:28:36+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUUxrdzljamd2ckZsT0JIUmFzU1RWLXN4VjhYVHdjbDNHQ3VVVHV6WGg3MFhXN1NzZUI4M09TWjg3VUtBamszZ2tSRG1CRENlS3dwX3JJYV9VYVhjNVZlNDFGQ3o3S1cyWjhDUnFScmFIQnZjVEFyangwSWNRMXI5NlRqTzllWGVZRkh3RDVRTmhLU2M3TV9DQ2ZkajNBNzJCZ1p4aVFhSDNUNldGQVE0?oc=5",
+   "published": "2026-12-31T12:43:20+00:00",
+   "title": "10 Fishermen Rescued from Bandits in the Sundarbans; Weapons and Boats Seized"
+  },
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUUxrdzljamd2ckZsT0JIUmFzU1RWLXN4VjhYVHdjbDNHQ3VVVHV6WGg3MFhXN1NzZUI4M09TWjg3VUtBamszZ2tSRG1CRENlS3dwX3JJYV9VYVhjNVZlNDFGQ3o3S1cyWjhDUnFScmFIQnZjVEFyangwSWNRMXI5NlRqTzllWGVZRkh3RDVRTmhLU2M3TV9DQ2ZkajNBNzJCZ1p4aVFhSDNUNldGQVE0?oc=5",
+  "names": [],
+  "one_line": "Ten fishermen were rescued from bandits in the Sundarbans, with authorities seizing weapons and boats during the operation.",
+  "recent": [
+   {
+    "published": "2026-12-31T12:43:20+00:00",
+    "source": "The daily morning glory",
+    "trade": false
+   }
+  ],
+  "score": 40,
+  "sources": [
+   "The daily morning glory"
+  ],
+  "title": "10 Fishermen Rescued from Bandits in the Sundarbans; Weapons and Boats Seized",
+  "topic": "Fishermen rescue",
   "us": false
  },
  "fishing-boat-adrift-rocks": {
@@ -3604,51 +3685,6 @@
   "title": "Galeb opens as a museum: restoration cost exceeded 17 million euros",
   "topic": "Galeb museum opening",
   "us": false
- },
- "gas-pump-fire": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-24T17:24:59+00:00",
-  "brk_score": 30,
-  "eff": -31,
-  "first_seen": "2026-12-24T14:19:36+00:00",
-  "headlines": [
-   "Man Tased at Gas Pump Lights on Fire but End Up Alright",
-   "Park recycling bin catches fire; Batteries believed cause",
-   "Fire destroys hundreds of Cape Town homes"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-24T17:24:59+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOS1yd2FkZVhnWTBWeEpXTXhKY05KYXAybHVaNTJhaFhra2xkVDJhSmFXOV80ZHctQXFYT084ejNQOGgtOFBUcUNlOGJIa2FDNmN0UTE4SGlmTGdWWkcyU2RodF8taWVVRDlsSG1yNVFWNmRSekJfMUJSd19RdzhhRmtkbWdseWdMWkRod0hqNHJGUzdmbU8tUndMNFVIOVHSAVpBVV95cUxPWm9WN2ZmcGk3cVQwaXRrckpEVTlyNFVUVkVuckFDNVVyYWFJMjk4d3hNUldnRFE2YlVGTWtWNXJ6SDZpbExnSW8wdmptQk1HN2pXbnpmV3QtRmc?oc=5",
-   "published": "2026-12-24T15:42:52+00:00",
-   "title": "Fire destroys hundreds of Cape Town homes"
-  },
-  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOS1yd2FkZVhnWTBWeEpXTXhKY05KYXAybHVaNTJhaFhra2xkVDJhSmFXOV80ZHctQXFYT084ejNQOGgtOFBUcUNlOGJIa2FDNmN0UTE4SGlmTGdWWkcyU2RodF8taWVVRDlsSG1yNVFWNmRSekJfMUJSd19RdzhhRmtkbWdseWdMWkRod0hqNHJGUzdmbU8tUndMNFVIOVHSAVpBVV95cUxPWm9WN2ZmcGk3cVQwaXRrckpEVTlyNFVUVkVuckFDNVVyYWFJMjk4d3hNUldnRFE2YlVGTWtWNXJ6SDZpbExnSW8wdmptQk1HN2pXbnpmV3QtRmc?oc=5",
-  "names": [],
-  "one_line": "A fire has destroyed hundreds of homes in Cape Town.",
-  "recent": [
-   {
-    "published": "2026-12-24T12:59:12+00:00",
-    "source": "Boston's ROCK 92.9",
-    "trade": false
-   },
-   {
-    "published": "2026-12-24T15:42:52+00:00",
-    "source": "Oman Observer",
-    "trade": false
-   }
-  ],
-  "score": 30,
-  "sources": [
-   "Boston's ROCK 92.9",
-   "NewsBreak: Local News & Alerts",
-   "Oman Observer"
-  ],
-  "title": "Fire destroys hundreds of Cape Town homes",
-  "topic": "Local fire accident",
-  "us": true
  },
  "georgia-flooding-douglas": {
   "alerted": null,
@@ -6848,6 +6884,68 @@
   "title": "Mexico seizes 1.2 tons of cocaine floating in Pacific Ocean along smuggling route to US",
   "topic": "Mexican navy smuggling seizure",
   "us": true
+ },
+ "migrant-boat-landing": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "first_seen": "2026-12-31T17:28:36+00:00",
+  "headlines": [
+   "Nine Cuban rafters arrive in the Cayman Islands"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-31T17:28:36+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMTJPUmxVNW92dGJHbjJGTWVQRHhNM3VTSWlKNjRKTU9NRFNOM1NubkZFcG5OZUVjU0IyN0VBZk5UMnpYTnduRzdYa2RnOGtrYXFrNDQ3VDJWdFUtY3FzTDBZdDB4cm5Ka0FCVXloQTdCTnB6NFQ1U1RoVzVoNEFwQnFTaUFpVll2TjFsOWRQZWxlVTRrb25DX3M5a0dvVXAtdEFqNWwwTXdFN2xnSndiYzI2WWtBdw?oc=5",
+   "published": "2026-12-30T23:47:58+00:00",
+   "title": "Nine Cuban rafters arrive in the Cayman Islands"
+  },
+  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMTJPUmxVNW92dGJHbjJGTWVQRHhNM3VTSWlKNjRKTU9NRFNOM1NubkZFcG5OZUVjU0IyN0VBZk5UMnpYTnduRzdYa2RnOGtrYXFrNDQ3VDJWdFUtY3FzTDBZdDB4cm5Ka0FCVXloQTdCTnB6NFQ1U1RoVzVoNEFwQnFTaUFpVll2TjFsOWRQZWxlVTRrb25DX3M5a0dvVXAtdEFqNWwwTXdFN2xnSndiYzI2WWtBdw?oc=5",
+  "names": [],
+  "one_line": "Nine Cuban rafters have arrived in the Cayman Islands after a sea crossing.",
+  "recent": [],
+  "score": 35,
+  "sources": [
+   "CiberCuba"
+  ],
+  "title": "Nine Cuban rafters arrive in the Cayman Islands",
+  "topic": "Migrant boat arrival",
+  "us": false
+ },
+ "migrant-boat-sinking": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-31T17:28:36+00:00",
+  "brk_score": 50,
+  "first_seen": "2026-12-31T17:28:36+00:00",
+  "headlines": [
+   "Several dead or missing after Sudanese illegal migrants hit trouble off Libya"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-31T17:28:36+00:00",
+  "latest": {
+   "link": "https://www.bairdmaritime.com/security/incidents/piracy/several-dead-or-missing-after-sudanese-illegal-migrants-hit-trouble-off-libya",
+   "published": "2026-12-31T17:16:51+00:00",
+   "title": "Several dead or missing after Sudanese illegal migrants hit trouble off Libya"
+  },
+  "link": "https://www.bairdmaritime.com/security/incidents/piracy/several-dead-or-missing-after-sudanese-illegal-migrants-hit-trouble-off-libya",
+  "names": [],
+  "one_line": "Several migrants are dead or missing after their boat encountered trouble while attempting to cross off the coast of Libya.",
+  "recent": [
+   {
+    "published": "2026-12-31T17:16:51+00:00",
+    "source": "Baird Maritime",
+    "trade": true
+   }
+  ],
+  "score": 50,
+  "sources": [
+   "Baird Maritime"
+  ],
+  "title": "Several dead or missing after Sudanese illegal migrants hit trouble off Libya",
+  "topic": "Migrant boat sinking",
+  "us": false
  },
  "missing-person-liverpool": {
   "alerted": null,
@@ -10407,46 +10505,6 @@
   "title": "Tributes for victims of Tasmania's worst recreational boating tragedy in decades",
   "topic": "Tasmania boating tragedy",
   "us": false
- },
- "teknaf-trafficking-rescue": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-23T20:53:45+00:00",
-  "brk_score": 40,
-  "eff": -16,
-  "first_seen": "2026-12-23T20:53:45+00:00",
-  "headlines": [
-   "75 rescued from trafficking boats off Teknaf, 21 suspects detained",
-   "Navy rescues 24 people, detains two suspected human traffickers",
-   "Smugglers who extorted, threatened migrants get lengthy prison terms"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-24T17:24:59+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQYUw5WjkxbWphSXhSZ0djcnhocFBOall2b2ROOWc1RVVuLVU1UmVUbGpIckJSQ0xqV0owUFg4OVNRZzZ3RnNFclhORmpLNGRGUkd2V0tDRHM2R1FPVVRKdm40SXhJZ0lxSU02N1JPTnh6bWZaTktHLUNkMVU0YmxKWFdNSE10LTBmQXN0V1NmWVdzU2JqbjFPNDAxTXA1M2xGWEdhdFVRYVEyZVJ5dDh4WV8yaGVWVXFaSDVBb0h4UXBTbWtYb1otTVY0OHRTbll0N3c?oc=5",
-   "published": "2026-12-24T14:47:58+00:00",
-   "title": "Smugglers who extorted, threatened migrants get lengthy prison terms"
-  },
-  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNallzUTNtMjBXWWp5aHZCUDFMV0NrMjZQYkJIR0Z5eVJCVmpIOXhPaVFUanFQNllPTGRmcHo2ZFoteGljeVlINEsySy13b1RmQnRWeVh0U1FtR3l4OWRHYTdlLTlwNWZKTnR6Zk5Yd09vUnNoUk9NZzA4RWpmd09tUlNnTWJaXy1YVHd0M1FLMEJwZmRNd1dPQmRtVmd2QWJBNWhEc2JTdDFkUDF6QUFQcVdOT0gwcmc?oc=5",
-  "names": [],
-  "one_line": "The Navy rescued 24 people and detained two suspected traffickers at sea.",
-  "recent": [
-   {
-    "published": "2026-12-24T14:47:58+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
-  "score": 45,
-  "sources": [
-   "bdglobaltimes.com",
-   "www.daily-sun.com",
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Navy rescues 24 people, detains two suspected human traffickers",
-  "topic": "Trafficking boat rescue",
-  "us": true
  },
  "thailand-tour-boat-sinking": {
   "alerted": null,
