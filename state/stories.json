@@ -4015,20 +4015,20 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-31T21:22:14+00:00",
+  "brk_at": "2026-12-31T22:11:11+00:00",
   "brk_score": 45,
   "eff": 45,
   "first_seen": "2026-12-24T05:32:48+00:00",
   "headlines": [
-   "'Stay at home': Drivers share their experiences on Interstate 80 during blizzard-like conditions",
    "Flooding covers Highway 101 in San Jose",
    "Ferndale Man Dies Following Two-Vehicle Crash on Guide Meridian in Whatcom County",
    "Man killed in single-vehicle crash on northeastern Alberta highway",
    "Police Seek Dash Cam Footage After Passenger, 27, Dies Hours After Landover Crash; Driver Remains Hospitalized",
-   "Head-on interstate collision kills 2, closes highway for hours in Rutherford County"
+   "Head-on interstate collision kills 2, closes highway for hours in Rutherford County",
+   "One dead, 3 injured in car-bus collision in Amravati"
   ],
   "hot": null,
-  "last_seen": "2026-12-31T21:22:14+00:00",
+  "last_seen": "2026-12-31T22:11:11+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNMVFDbkI0ZFZSeDFNS2VBbHFfT1VJb19UMzVYYVFfdUFMbWNSeV9iMEtVYlN5RmZqYmZNOGVTTEJpcDd3OE1wdEVoWjFZSnVhZE45dlZYUHBLZF9sSW5tU3M2Ri14YUtyZWNzUEp5bmdvckhoVG5OQnhXYVZXd3JtRHNPWjBubVhWbUxsM0FfS3UyVjdwa2U4bkNaZUFzWVl2V3NmUGtJamQxeXF6NkRTRFh1Q3VmaHp3aVJRaDJVMVNVUHhkdklnNWVNUzF0bUVLUG9PUFdTVzhYenZwUF9iVU9OQjBRaWc?oc=5",
    "published": "2026-12-31T19:36:09+00:00",
@@ -4064,11 +4064,15 @@
     "published": "2026-12-31T19:14:14+00:00",
     "source": "NewsBreak: Local News & Alerts",
     "trade": false
+   },
+   {
+    "published": "2026-12-31T14:00:21+00:00",
+    "source": "The Hawk",
+    "trade": false
    }
   ],
   "score": 45,
   "sources": [
-   "The Sentinel - of this Land, for its People",
    "Pacific Attorney Group",
    "The Statesman",
    "UrduPoint",
@@ -4107,7 +4111,8 @@
    "californiainjuryaccidentlawyer.com",
    "WIS News 10",
    "CTV News",
-   "News12 | New Jersey"
+   "News12 | New Jersey",
+   "The Hawk"
   ],
   "title": "WATCH VIRAL VIDEO: Gas Tanker Erupts Into Massive Fire After Truck Crashes Into It on Mathura-Gwalior Highway, Two Drivers Injured as Flames Bring Traffic to a Halt!",
   "topic": "Highway accident",

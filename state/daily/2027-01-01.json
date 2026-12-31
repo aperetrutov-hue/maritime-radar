@@ -1,8 +1,17 @@
 {
- "ai_calls": 0,
+ "ai_calls": 5,
  "alerts": [],
  "blocked": [],
- "items": [],
+ "items": [
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "highway-accident",
+   "title": "One dead, 3 injured in car-bus collision in Amravati",
+   "us": false
+  }
+ ],
  "morning_sent": false,
+ "world_sent": [],
  "yt_searches": 0
 }
