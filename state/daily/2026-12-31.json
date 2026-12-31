@@ -1,5 +1,5 @@
 {
- "ai_calls": 139,
+ "ai_calls": 144,
  "alerts": [],
  "blocked": [
   {
@@ -196,6 +196,16 @@
    "conf": 100,
    "reason": "Attack on a ship in a conflict zone (Yemen)",
    "title": "Crew refuses to reboard sanctioned tanker after air attack at Yemeni port"
+  },
+  {
+   "conf": 80,
+   "reason": "Potential sabotage on a naval vessel",
+   "title": "‘Close to catastrophe’: Fears that new Royal Navy ship flood could have been sabotage"
+  },
+  {
+   "conf": 100,
+   "reason": "Active military conflict",
+   "title": "Ukrainian Attack On Russia’s Kursk Region Kills 10, Governor Says"
   }
  ],
  "items": [
@@ -2325,6 +2335,48 @@
    "score": 55,
    "story": "ferry-rishel-grounding",
    "title": "Ferry Rishel Runs Aground and Is Refloated off Lampung, Indonesia",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "maritime-tech-research",
+   "title": "Subsea Christmas Trees Light Up OE’s 2026 Festive Video Pops",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "f16-ground-collision-arizona",
+   "title": "Traveler 'stuck on plane' at Tucson Airport after two F-16 fighter jets collide",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "yt-compilation-of-boating-accidents",
+   "title": "Dozens of Duck Hunting Deaths and Near Misses Reported This Season",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "brazil-fishing-ship-sinks",
+   "title": "Diogenes's widow breaks her silence, accusing the captain: \"He started the boat and did not return\"",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "brazil-fishing-ship-sinks",
+   "title": "Santos’ Diogenes missing after fatal boat accident",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 60,
+   "story": "murray-river-boat-capsizing",
+   "title": "Jarman Impey dies at 31 after Murray River boating accident as AFL, Hawthorn and Australia pay tribute",
    "us": false
   }
  ],

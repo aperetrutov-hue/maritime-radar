@@ -2550,7 +2550,7 @@
  "bolivia-mine-rescue": {
   "added": "2026-12-25T06:35:53+00:00",
   "first": "2026-12-24T03:47:51+00:00",
-  "last_check": "2026-12-28T11:13:43+00:00",
+  "last_check": "2026-12-31T11:28:08+00:00",
   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNYzFlbTdoN3pVeW5saTcwdGVYVGV4eVNHSmNqQ1cyQzhRZzIyRDZBc2hmZ0lSRFlLelRUdlBYUUEySUFXMFZfN0ZvSXFja3Zwb2dFM2wxd3N2Vzh6UUJnX3A1U3pfelhDV3hfU0tPdk9lcTJIRVk4c0lDZWhTamhrT2NDS3VaZlRzd040UUNjQnpoLTFlVFN5OEZfOGg4Zw?oc=5",
   "next": "Official investigation into mine safety standards",
   "next_date": "2027-01-05",
@@ -2651,6 +2651,18 @@
   "topic": "Boston Logan jet bridge collapse",
   "waves": []
  },
+ "brazilian-soccer-star-boat-accident": {
+  "added": "2026-12-31T11:28:08+00:00",
+  "first": "2026-12-30T04:43:00+00:00",
+  "last_check": "2026-12-31T11:28:08+00:00",
+  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOalQ4cmlEbW9Cc3F2SXlwTUdNeW5rUk9PMGFiY21aZTR2MTVqb0dEUkplQk1VOHpmR2N3cWVyb3JENXVwNlJwemN6U21FYnpxbGJCMmdSR1lmWGtGcVU3SDlBZzJnVHJjQWwtMHVvT0ROSWRtMVR6Qmc5d1hIdUZyUTIwbElKYkhvUEdoZW9JOA?oc=5",
+  "next": "police investigation update",
+  "next_date": "2027-01-05",
+  "niche": "BOAT",
+  "one_line": "Brazilian soccer star Diógenes Vinicius, his 11-month-old son, mother, and nanny died after their speedboat capsized.",
+  "topic": "Diógenes Vinicius boat accident",
+  "waves": []
+ },
  "brooklyn-building-collapse": {
   "added": "2026-12-21T00:01:02+00:00",
   "first": "2026-12-20T19:51:35+00:00",
@@ -2677,7 +2689,7 @@
  "brooklyn-building-collapse-8-dead": {
   "added": "2026-12-16T08:28:26+00:00",
   "first": "2026-12-16T00:23:32+00:00",
-  "last_check": "2026-12-28T11:13:43+00:00",
+  "last_check": "2026-12-31T11:28:08+00:00",
   "link": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxNTnRfZnZ4d3hzQndlbHVLNTdXOFVvaVNpSUdJWkVxU1U4cnNHZFhreUxjX0hDVE01VkFnLXZPT29rOTNOeHNNZW1MR0lxZjczTGtXWjJDTGZWNThSaVhqaEhqMzZfOWZhMXZ6RnFlck1KaTBKLXFtLVNwd3RuYUF0NDNJODNMUXFkNS1rMW02N29zVGJaaEc2YnRfZU56N3VESmhFT2xDaGVEaW5zZVhhUTV4NHo2ZlhGenJiMlRwYVdXZWcyUk5sNXVDYjZMVDJzZmwyd0k3MlJtRFdQZ0hISzNWLXlTekZ0dEN6RmZqUlg1THlkU1MyTjNRd2xVYXAzWV9nRS13djJ6YlhJMVJ5anhfMTR1R0hTdXhvakVENjlMcGZUS1BFTFNkM1BCQmF0TV8wZVhvYWpCRy1xeE1tV2M3bmtVTmpaNk8yTWVLbk91WGg1TE1DQ3B4TXYxU09sc3c?oc=5",
   "next": "Subcontractor fine or inspection report",
   "next_date": "2027-01-15",
@@ -3460,8 +3472,8 @@
   "next": "storm landfall",
   "next_date": "2027-01-01",
   "niche": "WEATHER",
-  "one_line": "Southern California faces a dangerous storm bringing heavy rain and flooding threats through New Year's Day.",
-  "topic": "California winter storm",
+  "one_line": "A powerful storm is bringing heavy rain and flash flood threats to Southern California through New Year's Day.",
+  "topic": "California New Year's storm",
   "waves": []
  },
  "california-police-helicopter-laser-strike": {
@@ -5561,10 +5573,10 @@
  "daycare-raccoon-attack": {
   "added": "2026-12-23T16:20:26+00:00",
   "first": "2026-12-22T20:02:26+00:00",
-  "last_check": "2026-12-28T11:13:43+00:00",
+  "last_check": "2026-12-31T11:28:08+00:00",
   "link": "https://youtu.be/if_YR5unjsQ",
-  "next": "Trial proceedings",
-  "next_date": "",
+  "next": "Formal charges and court arraignment",
+  "next_date": "2027-01-02",
   "niche": "ANIMALS",
   "one_line": "A detective revealed that a raccoon ate parts of a baby following a deadly daycare attack.",
   "topic": "Daycare raccoon attack",
@@ -5586,6 +5598,15 @@
     "outlets": 8,
     "size": 9,
     "what": "The daycare owners were granted bond while a detective revealed disturbing evidence that the raccoon's stomach contained the baby's tissue."
+   },
+   {
+    "at": "2026-12-31T11:28:08+00:00",
+    "headline": "Daycare owner arrested after deadly pet raccoon attack",
+    "kind": "arrest",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5kWXozdkowT1VWM0hFLWtzaHJWWHZtTEhFbWpBcVpmNXd0TTR6SnQwcUM1Vm1xMTNaNzhwT2V3bjBVSTZ0VGxiN0xUN1c2Tzlrd0FyX3E4ZjFKaVE3MUw00gFcQVVfeXFMTWRGdGRDNklLNklXWFIxaVZLUW9iQlV2c3BSMFBPSFpzd1hRMmx2czRGYngzX1ZvNlFkSFB1WkIxaUZhLTdOYUJzMmJ0NVpDT3pSSGxFWkM4QXRvckE?oc=5",
+    "outlets": 1,
+    "size": 8,
+    "what": "The owner of the daycare center has been arrested in connection with the deadly raccoon attack."
    }
   ]
  },
@@ -6361,11 +6382,11 @@
   "added": "2026-12-31T01:14:14+00:00",
   "first": "2026-12-30T21:17:53+00:00",
   "last_check": "2026-12-31T01:14:14+00:00",
-  "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOdlQ1U1hKcWFIVjJRcWcyY2UtTnFKRnhjbFlpbWx0eW9mMjR1Z3Q1V3Y5enhqckRFS3FBQ2JJVUF3NXZGd0NfQkY3NDVtNXJwX0lyM1lCc29QUEdmSl9xLUpUc2t1RW5YSUJMUVdKaUtPOVctNVVfb3AzX0JFa00yM0tBNUg0LVFERnRkVld4alNUVXpQMVRpMWdTZVVVUEpHN1VQcHVqUkpsTXRXN3otdmNmbGhfREw5cFJ0TWVhcjN2WFVnR2pkd3BEdnd1dWpHNVF5NlgybWZBd9IB4gFBVV95cUxQcmVya1BsY0poX3VpY3ZkT0RtRzFhN21kcFVMcF9TUFJrcm5abTAtdkxuVGp5ZjZGZC1PTmRMWkxrdTFUcldSSFkxWlZtZnlRN3N4WXdsUGU4TE53aEJ0RG8xQ0RuNWtTU0p1RGl4ZFJ6UkNwVTNUVE45VU1oeHYyMTRXQnJvTFZJWXdhOWZhR25henNhR211OW1KNVBCdF8xdHJiMmNIVzBjQkgzQjYtR25oOXJmQXBDS2VfajhLRW01d2xvZFg4dzY5akVIQUl5VlhpSm0zdnpIRGpjVi0yd0lB?oc=5",
-  "next": "Official crash report",
+  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOT3ZBekpVVG0xbTlrc0UybVZ2VGtfQjBoc2xjNG5HcGlsTVo1YXBIT1NLcGNBZzYyZ1UxZGV0U3FwdUdfQnFZbHVKWVFBMWE3XzhjekVQelAxaUtVVERFVlg4SGF2bFpxVHRXZlpGOTZYRkgxS09xZlVoaUg1LVZrNVdIczFHdmhlT2pxakpXcWxsSVVIX003bWJLd2xlUmVqTEJBRktNSjdWRjBJVHdpblRuTlNWYWx4UnZR0gHCAUFVX3lxTE5KUlVvak9vSVdwdnVwa2EyQU5tX000NllXcWszSjRJSW5XR2MxR19OLWFIS2tGV1BGcFFrRnRsTE5iOEtjcDFPbkl3LUd2Mks4U1UzMXNva2F4ckF5VkNSc0tReWUwVzhpUF9hZ0RYNXpEQktySzF3dEV2b2hFV05YOGJTTExIdWV4MXdYdnhvb0RTcjZINFRUNTZRYjBCWnpPajlMNllaLTZJdG1xMnRFWjFDSnJSeEs0TlFPMHFCdzRR?oc=5",
+  "next": "official crash report",
   "next_date": "2027-01-30",
   "niche": "FLIGHT",
-  "one_line": "An Ecuadorian military plane crashed into buildings near Cuenca Airport, causing a massive fireball and multiple fatalities.",
+  "one_line": "A military aircraft crashed into buildings near an airport in Ecuador, resulting in multiple fatalities.",
   "topic": "Ecuador military plane crash",
   "waves": [
    {
@@ -10579,8 +10600,8 @@
   "first": "2026-12-25T15:58:14+00:00",
   "last_check": "2026-12-31T10:59:04+00:00",
   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5MZXZ5VmNzNHczS20wdnNWVUJ5MVpTMDhTemxGOVZOZkU2SFRFWVBNbWk3djF4Q2VRQWMydDhkcWtVb21fZ3MwNUxHMXFlN1JDanFIazlJM2ozdUxXQVE?oc=5",
-  "next": "Final casualty count and search and rescue operation conclusion",
-  "next_date": "2027-01-02",
+  "next": "recovery of bodies",
+  "next_date": "2027-01-01",
   "niche": "DISASTER",
   "one_line": "At least 60 people are feared dead after an avalanche buried a remote village in Indian-administered Kashmir.",
   "topic": "Kashmir avalanche",
@@ -12464,11 +12485,11 @@
   ],
   "first": "2026-12-28T05:13:33+00:00",
   "last_check": "2026-12-31T04:38:55+00:00",
-  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWElzZTZDOUpjc05XeXdNWXRIbWQ4T1NTMDFuUTFzRXp6X1NvblJZN1Rzck1yNm1yQUd4UWxPc19vM0lDUzQ3bG5YdkdkWXZkbUNPOWFhZFR5OFFNX0VPODlLX3YtcmhqOEFmbm45ME0wRFYtMTRIRDNDSVI4QjdUOGJoMkR5M25CMVZ5bTA1ZUJoODJ3WG5hLVNLY0habU9DXzJvREwwbUFldms5?oc=5",
-  "next": "Trial of suspect",
-  "next_date": "2027-01-02",
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYXFKZ1I3aEc0aUpzZFpIem9aXzIyQ19zOWVsWmFfZ1dNVmFwOWx4dXJYNjctQzdCTjJaRVg2MjNvNWVUWU05V1BIakNXeXk4ajV0ZTVyRWlhUUhlQ2NmdTc2bFV3QlNwaVNXNXY1WjlvRDh3eHZpaUxuandRVDVRUlR0Q0hDcXlyQkxvSDF3eTBod0pqckJtTlVTWlBicVJ2VEFIMi1leTB5Zw?oc=5",
+  "next": "suspect interrogation results",
+  "next_date": "2027-01-03",
   "niche": "ENG",
-  "one_line": "Eight people were killed in a building collapse in Leverkusen, Germany, with a man now charged with murder.",
+  "one_line": "Eight people were killed in a German building collapse that police now suspect was a deliberate explosion.",
   "topic": "Leverkusen building collapse",
   "waves": [
    {
@@ -17978,7 +17999,7 @@
  "rehoboth-bridge-collapse": {
   "added": "2026-12-27T03:58:03+00:00",
   "first": "2026-12-26T18:52:46+00:00",
-  "last_check": "2026-12-28T14:09:09+00:00",
+  "last_check": "2026-12-31T11:28:08+00:00",
   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOLWZ0eFduTTJjWWJXdVI5S08wcGUyUUp6eE40azQzbUJkbXVWcFc4bEYzdVBzOUt3NXl1d3hqQkFDT3J4MjZvZ2hNRWlmcjNTczVMdGM1aHg4MmhmSmdkc3lxb3JKTWZDUURqR09aS2RaNzUtbDFQUEY4dmYwTUxiQXJWR1ppMjZXX0lRaHlPTlZnUnU1WDdlRmpaM2tzZWlh?oc=5",
   "next": "Official investigation report",
   "next_date": "2027-01-28",
@@ -18990,7 +19011,7 @@
  "seattle-storm-300000-without-power": {
   "added": "2026-12-21T21:29:59+00:00",
   "first": "2026-12-21T16:00:19+00:00",
-  "last_check": "2026-12-28T14:09:09+00:00",
+  "last_check": "2026-12-31T11:28:08+00:00",
   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9Bb3VKSWxxQmFfRndNRWFweEJnSVpNWE8yRTRhSE5nOW9oMlpfYm94anVaWkw2SjZPQk1rY3AyWU51eVVCZDIzTTR5Ri1Cb2NNTzRoSlhTMVhrNkFEZzNPZFVEM1dsM21nNENkWWRCa00tOURDSThWVjl6WkpYZw?oc=5",
   "next": "Full restoration of power to all affected customers",
   "next_date": "2026-12-29",
@@ -19597,7 +19618,7 @@
  "serbia-military-factory-explosion": {
   "added": "2026-12-23T16:49:36+00:00",
   "first": "2026-12-23T00:30:00+00:00",
-  "last_check": "2026-12-28T11:13:43+00:00",
+  "last_check": "2026-12-31T11:28:08+00:00",
   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOR1l4S1JvSDR5bU5Vc0ZybEduS3Z6aUhwTzNEV0stOGJRRWtOSnJVTzE0SlpBZmJ6eWVEYmRrWVBlLWlRaEdFRHFCTHZYVmlLNWFQZmlSXzZWLXQ0aW5Tc2xwYUVNeDFYSk1keUNIWlp2N01yclVDdVljeXdzVmVqRHVVYUlRSW9oaFF2S2xvZDJkZW5YbndKYzcwSkZmVmlVcjJLT2hXVjEzYnlQbVV5cnBaY2Y5WjlxNnfSAb8BQVVfeXFMUHR1Q3NGRkdmS0dRZEhmUzBLNXliWUdPWU1ObXlITE9Wb2pnaE1sR1QyOUlwVEhyXzRwVV85SGFSaE16cmN5dDBubkxhNDRFenlGc2JwM0prTlRPU0RBd2xqak9EcEVCVWotN0p4R1VYLTJnT3VnUDVmMkI0TmpsTlJWUWc1b3ZISDB3aFVUM21fMkRwSlZ6cEFmQXVjdVhXcVowRXdnMXVWRWRlVnBQWlZ1UFRvckwzYUM3NmZ6Znc?oc=5",
   "next": "official investigation report",
   "next_date": "2027-01-23",
@@ -21536,6 +21557,28 @@
   "topic": "Texas chemical plant explosion fire",
   "waves": []
  },
+ "texas-hazardous-materials-fire": {
+  "added": "2026-12-31T11:28:08+00:00",
+  "first": "2026-12-30T23:37:45+00:00",
+  "last_check": "2026-12-31T11:28:08+00:00",
+  "link": "https://www.foxnews.com/us/hazardous-materials-fire-texas-forces-evacuation-orders-black-smoke-fills-sky",
+  "next": "Official report on the cause of the fire and air quality assessment",
+  "next_date": "2027-01-05",
+  "niche": "DISASTER",
+  "one_line": "A hazardous materials fire in Texas has forced evacuation orders as thick black smoke fills the sky.",
+  "topic": "Texas hazardous materials fire",
+  "waves": [
+   {
+    "at": "2026-12-31T11:28:08+00:00",
+    "headline": "Brazos County Fire: Some residents being allowed to return home following hazardous materials fire",
+    "kind": "other",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQUIxMThXUjR4RVVBUWYtOHduMHR4SUloRXpqaUlYbjNkUEYtdERLRWFpMjUtNHN2eFoza2VqWlE3YnFBbjg2aUN1X0tqV0o3dWl5UFNManJLTTVLQ3YzLXZaQ1FTVkxqdHVlSEx1NTlfcXFSUXh0SlpxMGJpejdyV0htdTBnbU5jUHFVTXNuVk5IOGoyaVNfb29qSHJid2owaFhyYWJEUlpHUdIBrwFBVV95cUxQQjNJaEhnU1IyalFta0l3bmhaempHcGcwZ1B0TGZkS3ZPV2liai1nb25KWTlRbHRnZjlzdGhHTTBvampZUlcwalUyQ0YtM3l6cEVQWXpqZ1VHMkIxSVYyYkl4ZlpvZTdUa1FlcDU3SHJZbHQ1S0hyaWRBakktUXdBOXpVbWJPaGZBUHFmcG5HTE5xMHhqNEVFM1lxSWY1YTMxQ0VDVnF4Q0g3VTFaX2tV?oc=5",
+    "outlets": 1,
+    "size": 3,
+    "what": "Authorities have lifted evacuation orders for some residents following the hazardous materials fire in Brazos County."
+   }
+  ]
+ },
  "texas-petrochemical-plant-explosion": {
   "added": "2026-12-16T23:49:38+00:00",
   "first": "2026-12-16T20:40:54+00:00",
@@ -21795,7 +21838,7 @@
  "tree-collapse": {
   "added": "2026-12-23T16:49:36+00:00",
   "first": "2026-12-22T18:13:36+00:00",
-  "last_check": "2026-12-28T11:13:43+00:00",
+  "last_check": "2026-12-31T11:28:08+00:00",
   "link": "https://youtu.be/Z8WLrJQOQ9I",
   "niche": "DISASTER",
   "one_line": "A giant tree collapse was caught on camera, causing significant damage.",
@@ -21879,10 +21922,10 @@
   "first": "2026-12-30T20:18:10+00:00",
   "last_check": "2026-12-31T10:29:54+00:00",
   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMVh2ZkZqNXJtdnQzaDAybTAwMExMUGR3Mm5SMlR3Uml2a250TjZEU0tKVzBiUnkwV0RvalpSaFduRWRUZS04NmNYazZQRlFPSEN5amFMRGZmOURnaHpxSzRXNFJNSHItOUF0T1QwSkVPd3ZXbnJ0WGFKVE9ybXQzaHdSbVJXTGJpbmJWankxbC10LXB4Z05ReFBn?oc=5",
-  "next": "NTSB report",
+  "next": "NTSB investigation findings",
   "next_date": "2027-01-30",
   "niche": "FLIGHT",
-  "one_line": "A passenger was burned after an electronic device caught fire on a United Airlines flight from Chicago to Toronto.",
+  "one_line": "A passenger was injured after a portable charger caught fire on a United Airlines flight, prompting an NTSB investigation.",
   "topic": "United Airlines device fire",
   "waves": [
    {
@@ -23512,7 +23555,7 @@
  "washington-winter-storm-hundreds-thousands-dark": {
   "added": "2026-12-21T20:51:02+00:00",
   "first": "2026-12-21T13:48:28+00:00",
-  "last_check": "2026-12-28T13:40:00+00:00",
+  "last_check": "2026-12-31T11:28:08+00:00",
   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBGZlpNcHVNUWVZOEgxQk1rX05aaTJiSTgyTWlma0Y4RVZCQ2pHQlVRWWdZMy03Rk1pNW5fSVh1U21CNUlMMW5DS25YdHZIUjQxaXkwV0hPQXpQcHM1eVkxRTBxVGhsTjRKVmfSAW9BVV95cUxNRkktVkFyY2x5V0ctMzRmbG5NNjBSZjJrS2pvY21Od0t5TDZ5OG1zNzZOOU9Uajg4OHlJdURuQXN4SjY4Vm10MjlHN0NkR0RyOTJIbFg0aU01VVFfWlA5QkxYUFJ4WjkxQlNWYlNwZ1U?oc=5",
   "next": "Full restoration of power for remaining customers",
   "next_date": "2026-12-30",
