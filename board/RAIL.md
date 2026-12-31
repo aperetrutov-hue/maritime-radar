@@ -1,17 +1,17 @@
-# News board — Thu 31 Dec 21:15 Vilnius
+# News board — Thu 31 Dec 21:44 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## RAIL
 - **78** 🇺🇸 🎥 **Train crashes into SUV stuck on railway tracks in New York** — A speeding train crashed into an SUV stuck on railway tracks in New York, destroying the vehicle in a terrifying collision caught on camera.
   - Angle: Terrifying CCTV Captures Speeding Train Smashing Into SUV Stuck on New York Tracks · Show: train smashing into SUV CCTV
-  - 2 outlets · first report 45 h ago · YT best: NBC News 39K in 28.7h · [news](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVGhqSUtwNl9NbFRXWmU2RTQ5aTBfd0ZHSkpybUNCUGpGZ01DRF9IQUU2aUw2TElTamtuYi1DU0x1WktscHVhbjBDSmUwWkJNMjRndS1wY1puWE9icnJsLWpfR2thLUNsMzdlR09tN3NXMDU5SlhNWXdoS3dOMnJKMXR5WEtVaUtkQXNMbUNURVpLUnNfUUZnVS1qSHBMdDB2elBJck5CMWpSTWstME1QTzAtcVV3Y3lNaHc0?oc=5)
+  - 2 outlets · first report 46 h ago · YT best: NBC News 39K in 28.7h · [news](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVGhqSUtwNl9NbFRXWmU2RTQ5aTBfd0ZHSkpybUNCUGpGZ01DRF9IQUU2aUw2TElTamtuYi1DU0x1WktscHVhbjBDSmUwWkJNMjRndS1wY1puWE9icnJsLWpfR2thLUNsMzdlR09tN3NXMDU5SlhNWXdoS3dOMnJKMXR5WEtVaUtkQXNMbUNURVpLUnNfUUZnVS1qSHBMdDB2elBJck5CMWpSTWstME1QTzAtcVV3Y3lNaHc0?oc=5)
 - **64** 🇺🇸 🎥 **Seneca Falls train derailment** — A 10-car freight train derailed in Seneca Falls, New York, with no injuries reported.
   - Angle: Cleanup underway after freight train derails in Seneca Falls · Show: aerial cleanup footage · Next: NTSB investigation update
   - 31 outlets · first report 43 h ago · YT best: News 8 WROC 2K in 11.8h · [news](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPR20wMVkwNWRyVWRBV2VMaFRoQnZJSHRPR3czRGVlTXFMVlAtdXF5WlJXaDRYWXlTdklkd3J5ZUxCMnZEMmFUcFAxNWFodE9iZk9mZTMxaXdZX2hQQVVTaTZRVV9wY1F4VFlOSDgxTkZMMThzLUlvODhsSVFUUU1MeUExYmV1N0s3ZzI2SzNQQlg1V3FmU050RzVob19JT1pLZldXU2xXcWZQZ24tY3g3WWtta1FzRXVJaXUwWmNIX00yUQ?oc=5)
 - **60** 🇺🇸 📹 **Fleetwood train derailment** — Two trains struck a car stopped on the tracks in Fleetwood, Pennsylvania, causing one train to derail.
   - Angle: Train Derails After Hitting Car in Fleetwood, PA · Show: derailment scene · Next: NTSB investigation report
-  - 3 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNdHJuNElVWnFZa1hxbjhCeVF1STMxVDRvNVh2a21sV3BvM1ZwRDM0X1RWbkZGSEhndXFwZDlrOXNEWFNGbE9GdS1kaDRXYzY4eGxjVEJzLV9Dd2s5TFFSN0VtX0ZUY3BsTU1mb0RUUHAySVhyVXdFeXl2VnRsTGdFM2VmNEJZdWpzaTZnVXY5Y1Z3dnA3OHFZNlZyYm5JLWhCREpMamhJV1daYzd6R1RGWTJ1REFYNE1DQ05aUzR6MG9kSTdKWGZxdGlybHNWcnhCc2M0N19jTTRpWkstOXAwd1VB?oc=5)
+  - 3 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNdHJuNElVWnFZa1hxbjhCeVF1STMxVDRvNVh2a21sV3BvM1ZwRDM0X1RWbkZGSEhndXFwZDlrOXNEWFNGbE9GdS1kaDRXYzY4eGxjVEJzLV9Dd2s5TFFSN0VtX0ZUY3BsTU1mb0RUUHAySVhyVXdFeXl2VnRsTGdFM2VmNEJZdWpzaTZnVXY5Y1Z3dnA3OHFZNlZyYm5JLWhCREpMamhJV1daYzd6R1RGWTJ1REFYNE1DQ05aUzR6MG9kSTdKWGZxdGlybHNWcnhCc2M0N19jTTRpWkstOXAwd1VB?oc=5)
 - **60** 🇺🇸 📹 **Mechanicville train derailment** — A freight train derailed in Mechanicville, New York, causing approximately six railcars to overturn.
   - Angle: Freight Train Derails in Mechanicville: Six Railcars Overturned · Show: derailment aftermath · Next: NTSB preliminary report
   - 9 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMikAFBVV95cUxOSGZRMmxSS3M5d01nTmlrMnRPbDNjaDhlTnJMeS04ajVGLWZzMDlaRXplMEVPdnJ1dkFxd0ItNXV4djE5dUI2a0ZSdndEbU9YckZqYWdoWi1qX0RhNTRmdklhUnFDanl1Q0hTWjRsc0d1azUtbVQ2SWJsQkFGOXdBaGplNnRwVnVvQ1BLMUtBNTQ?oc=5)

@@ -1,35 +1,35 @@
-# News board — Thu 31 Dec 21:15 Vilnius
+# News board — Thu 31 Dec 21:44 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## DISASTER
 - **82** 🇺🇸 🎥 **Texas hazardous materials fire** — A hazardous materials fire in Texas has forced evacuation orders as thick black smoke fills the sky.
   - Angle: Evacuations ordered as hazardous materials fire burns in Texas · Show: smoke and fire · Next: containment update
-  - 2 outlets · first report 19 h ago · YT best: LiveNOW from FOX 471K in 10.3h · [news](https://www.foxnews.com/us/hazardous-materials-fire-texas-forces-evacuation-orders-black-smoke-fills-sky)
-- **76** 🎥 **Himalayas snowfall disaster** — Record snowfall and avalanches in the Himalayas have killed 27 people and trapped hundreds.
+  - 2 outlets · first report 20 h ago · YT best: LiveNOW from FOX 471K in 10.3h · [news](https://www.foxnews.com/us/hazardous-materials-fire-texas-forces-evacuation-orders-black-smoke-fills-sky)
+- **72** 🎥 **Himalayas snowfall disaster** — Record snowfall and avalanches in the Himalayas have killed 27 people and trapped hundreds.
   - Angle: 27 Dead as Record Snowfall Triggers Massive Himalayan Avalanches · Show: avalanche footage · Next: Final death toll report
-  - 11 outlets · first report 41 h ago · YT best: Factocha 165K in 28.1h · [news](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQd1dwaERhRWxuWGVEamM2MlNEb3hDVHhXbmtLb3c2dWFEMjRCOEpwNnVzSlNiR2F5aVFQTFJLVTFvUjM4RjVyX3ZVQzg5SEVXeUVsU2QxQ29qRjlRX05Ga0c3aWxXVnYwb2l5UXQzQzdrYXF4OVZha05uTmN5VG9DSGs3RDZnZmg0MXlhMFZGV2ZJZHRKaXVYZUVGTWZJUUJJSXRUU2lJakg?oc=5)
+  - 11 outlets · first report 42 h ago · YT best: Factocha 165K in 28.1h · [news](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQd1dwaERhRWxuWGVEamM2MlNEb3hDVHhXbmtLb3c2dWFEMjRCOEpwNnVzSlNiR2F5aVFQTFJLVTFvUjM4RjVyX3ZVQzg5SEVXeUVsU2QxQ29qRjlRX05Ga0c3aWxXVnYwb2l5UXQzQzdrYXF4OVZha05uTmN5VG9DSGs3RDZnZmg0MXlhMFZGV2ZJZHRKaXVYZUVGTWZJUUJJSXRUU2lJakg?oc=5)
+- **66** 🇺🇸 🎥 **Texas hazmat fire** — A hazardous materials fire in Texas has forced evacuation orders as black smoke fills the sky.
+  - Angle: Hazardous materials fire in Texas forces evacuations · Show: smoke plume video · Next: containment update
+  - 5 outlets · first report 20 h ago · YT best: Zach Bitango 27K in 9.6h · [news](https://news.google.com/rss/articles/CBMipwFBVV95cUxQdEhfRGtDbU11ZjA3S0ZjU3VGYWpUX3RMRTl1Ny0tY0d1R0hOZWlIdmRTek9ZOXVVU3JET0d3QVZqR1NNOVVJTVNZeVJhZEk5T0VhTl9RWXBCbEtlMEMwUzRWanpfSTc0emtORjdMSVJkYWtiNzI3TGpIYlBUcjNzOXRPcjBzLTlOWU5QeWgxV21uTGR2ZDhkanI4V0RaSDBCa0t3R1RGTdIBrAFBVV95cUxPRTVQeVZjcFVvdlNGZkNXM0Y4QmNMY0lrdEk3US1fNE5HVzQ3bXNuZE11TE51bk1hS19JblBuUTdHS2ppbXVZbGZJd09iU3UwUFVCSzBGZFNHSkxqQ2JBUHZFckh6b3FPeEJFUHEtSnJtTGFxc0JxQmtxblo2TUxqM0xRN1dma2VFc0dpM2ZiVHpPVmZlMnVXdEQ1T2xFb1JwRjNlYWpTaV9TMzdP?oc=5)
 - **64** 📹 **Kashmir avalanche disaster** — An avalanche has buried a remote village in Kashmir, with over 60 people feared dead.
   - Angle: Dozens feared dead as avalanche buries entire Kashmir village · Show: aerial disaster site · Next: official death toll confirmation
   - 22 outlets · first report 10 h ago · YT best: News18 Bihar Jharkhand 4K in 0.7h · [news](https://news.google.com/rss/articles/CBMiywFBVV95cUxPQ3hRUW9QM1B0Y3JETlRPYkkyYkFranlwaFRWMnYzaGVCM2xkRFlRTHhQTk5BaU9UWmJoOVdDWmVyVDhwSlBVcDhqa1QyNUo0T2ZYWVcyZzkzYmt1MzhGVWhoSkhEbE92Y0lXNXlnOVoxT3dySXpyb09ycmZXN1Mzbl85VmpHZUFlTFBLcGJYVjFwWDUyal9jdEpSZTJKZV90LWMwdk9Ic29nckRWMGFPcXI4N1ItNW56TUg2MDFmZHFyejFZenFaUGt5Zw?oc=5)
 - **63** 📹 **Gurez avalanche disaster** — A massive avalanche in the Gurez valley has killed 28 people with 40 still missing.
   - Angle: Massive avalanche in Gurez leaves 28 dead and 40 missing · Show: aerials · Next: rescue updates
-  - 19 outlets · first report 11 h ago · YT best: Aaj Tak 7K in 0.5h · [news](https://news.google.com/rss/articles/CBMiugJBVV95cUxOM0ZGMGxHRE80ZXZqVDhPNE1rQkxSUUhKQ2RIT21rUnhUZXZ2RDFRblFPN1k2ekI0YlRuQnNDZTR0aThFWm53SVNjbVQzTHhmSXZjRndpOXgxdlk0Wmhhajc0SjBzekNJekd1ZHdTNnI5LWQyTENkcG9YeXUyWDZNbnNNaVNXcy1KeGVLQndqbTU2VVFNcWIwMnNFWWhOelNsd0ttajZVMVVocVlUclhSU1ZZM3NRR3hpd1pHZ2NySkQ0Z0pldGRnNlRDQUhQa0hmSDJ6blFpd1NmYUtMYjNhaUFSSzNVS051eHJfMlVsVGVuSU8xRlVHOHRJS0JEMmZOZXdUUUpEc3BfR2dFTndwbV9GM0hzTVlnQnpMNVJ4MGc1QzY3M092NkxOTjlfMzVkY1hlMmYtSnVLZw?oc=5)
-- **60** 📹 **Kashmir avalanche disaster** — At least 24 people, including four army personnel, have died after record snowfall triggered avalanches in the western Himalayas.
-  - Angle: 24 dead as record snowfall triggers avalanches in Kashmir · Show: snow-covered wreckage · Next: final death toll
-  - 15 outlets · first report 41 h ago · [news](https://news.google.com/rss/articles/CBMisAFBVV95cUxOUE8xNml5VzMxVXFORmVGb3F0c0VmNTZ1R2ZxaDlITHgtYUlQaERwRmxSeTNRektfakt5UEc3SnBya25NS3diMFhYWUtpaTcyclduT3JsTEduNWFxYWtjS3ZRWlNENkZ6ZVBTRlZuZE1jVncwQjljaTgxVG1ZdlB3YkFkR2JTYi15OVQxVmtocU1SSENFcW9MNU1DQXppZUJWei1lR2c4TnZHSk1iMHRmbg?oc=5)
-- **58** 🇺🇸 📹 **Hawaii brush fire** — A fast-moving brush fire is threatening homes and forcing evacuations on Hawaii's Big Island.
-  - Angle: Fast-moving brush fire forces evacuations on Hawaii's Big Island · Show: aerial fire footage
-  - 32 outlets · first report 47 h ago · [news](https://news.google.com/rss/articles/CBMivgFBVV95cUxPV0hZMXVDMXVPa2xrNE1pNU8zUEkxZkhGV0h1SndaN2VPZzV2ME5jRHpIcENVSTlvQ0hPYmluMklBM2JYOFFvdjBYM2pZQ21PNnNzdEtuTHJYMkdvMDBzaWJMUU5VbHJGVlJ5a0hZQWNvNDFoY2dCNktrSzNMQUdBaVNPbVUwSnFKRVlPQTBsS0V2SnZabUszT1hfZXVVa09CcjU1eER1Zm5xSHJqaXJYZ0gyNEV3YThNV2JNQnhB?oc=5)
+  - 19 outlets · first report 12 h ago · YT best: Aaj Tak 7K in 0.5h · [news](https://news.google.com/rss/articles/CBMiugJBVV95cUxOM0ZGMGxHRE80ZXZqVDhPNE1rQkxSUUhKQ2RIT21rUnhUZXZ2RDFRblFPN1k2ekI0YlRuQnNDZTR0aThFWm53SVNjbVQzTHhmSXZjRndpOXgxdlk0Wmhhajc0SjBzekNJekd1ZHdTNnI5LWQyTENkcG9YeXUyWDZNbnNNaVNXcy1KeGVLQndqbTU2VVFNcWIwMnNFWWhOelNsd0ttajZVMVVocVlUclhSU1ZZM3NRR3hpd1pHZ2NySkQ0Z0pldGRnNlRDQUhQa0hmSDJ6blFpd1NmYUtMYjNhaUFSSzNVS051eHJfMlVsVGVuSU8xRlVHOHRJS0JEMmZOZXdUUUpEc3BfR2dFTndwbV9GM0hzTVlnQnpMNVJ4MGc1QzY3M092NkxOTjlfMzVkY1hlMmYtSnVLZw?oc=5)
 - **57** 📹 **Gurez Valley avalanche** — A massive avalanche in India's Gurez Valley has left at least 28 people dead and dozens missing.
   - Angle: At least 28 dead as massive avalanche buries remote Gurez Valley village · Show: avalanche aftermath · Next: updated death toll
   - 3 outlets · first report 9 h ago · [news](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaUZlMy1WTWFNOXZBNW9mVTJFUVFnaFlaeHphYlBHT1NWbDFPYmJIcno5ZDN0OGF6OTk4aHowVEdJU3VUazdidUNCbkcyME9XVkNlYkFGemUybjlYNlB4bEMyZ1RLcExkUzhzZnBsWUItaDV1bmtZa2xuNExQWUM0Y1ZhSHZvWm45bjNqSVNDb0UxcWdmdHRDTWVjT3htZXlUMU1TLXVnZ21kOXZudUhuY21kTEpKRUQ0YTJXVGVSWWU?oc=5)
 - **57** 📹 **India avalanche disaster** — At least 65 people are dead after a massive avalanche buried a remote village in India.
   - Angle: 65 Dead: Massive Avalanche Buries Remote Village · Show: aerial snow footage
-  - 2 outlets · first report 10 h ago · [news](https://news.google.com/rss/articles/CBMikgFBVV95cUxPQ2ZFRzhrbGtLSUw1MUNfOHRMVkhhb3RyRWsxaTRnbERDbXNzTDhhaFE3Z1FSdjNVSUY3MU9kY0xfVERCZ3N0UTZPMnZzRHlOZFhyY3VCcXpCZ0YxVWt2ZjE1d1FkdnVSSmtxSGdNX0V3cG5VZU5WQXU3WHdPUWM2bVZ5VWdFRm5oOWJqV0RIcXBodw?oc=5)
+  - 2 outlets · first report 11 h ago · [news](https://news.google.com/rss/articles/CBMikgFBVV95cUxPQ2ZFRzhrbGtLSUw1MUNfOHRMVkhhb3RyRWsxaTRnbERDbXNzTDhhaFE3Z1FSdjNVSUY3MU9kY0xfVERCZ3N0UTZPMnZzRHlOZFhyY3VCcXpCZ0YxVWt2ZjE1d1FkdnVSSmtxSGdNX0V3cG5VZU5WQXU3WHdPUWM2bVZ5VWdFRm5oOWJqV0RIcXBodw?oc=5)
 - **57** 📹 **India avalanche disaster** — At least 65 people are dead after a massive avalanche buried a remote village in India.
   - Angle: At least 65 dead after massive avalanche buries remote village · Show: avalanche aftermath video
   - 3 outlets · first report 9 h ago · YT best: WION 2K in 1.8h · [news](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaUZlMy1WTWFNOXZBNW9mVTJFUVFnaFlaeHphYlBHT1NWbDFPYmJIcno5ZDN0OGF6OTk4aHowVEdJU3VUazdidUNCbkcyME9XVkNlYkFGemUybjlYNlB4bEMyZ1RLcExkUzhzZnBsWUItaDV1bmtZa2xuNExQWUM0Y1ZhSHZvWm45bjNqSVNDb0UxcWdmdHRDTWVjT3htZXlUMU1TLXVnZ21kOXZudUhuY21kTEpKRUQ0YTJXVGVSWWU?oc=5)
+- **56** 📹 **Kashmir avalanche disaster** — At least 24 people, including four army personnel, have died after record snowfall triggered avalanches in the western Himalayas.
+  - Angle: 24 dead as record snowfall triggers avalanches in Kashmir · Show: snow-covered wreckage · Next: final death toll
+  - 15 outlets · first report 42 h ago · [news](https://news.google.com/rss/articles/CBMisAFBVV95cUxOUE8xNml5VzMxVXFORmVGb3F0c0VmNTZ1R2ZxaDlITHgtYUlQaERwRmxSeTNRektfakt5UEc3SnBya25NS3diMFhYWUtpaTcyclduT3JsTEduNWFxYWtjS3ZRWlNENkZ6ZVBTRlZuZE1jVncwQjljaTgxVG1ZdlB3YkFkR2JTYi15OVQxVmtocU1SSENFcW9MNU1DQXppZUJWei1lR2c4TnZHSk1iMHRmbg?oc=5)
 - **54** 🇺🇸 📹 **Hawaii brush fire** — Evacuation orders have been lifted for residents in North Kona, Hawaii, as crews contain over 60% of the brush fire.
   - Angle: Hawaii brush fire: Evacuation orders lifted as containment grows · Show: fire aftermath
   - 12 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMiogFBVV95cUxNUnppaFd0U3pqWnlsSDZ6aUZzNEk4N0ktTDh4dUtVRndOekpKSm9FMXNHTG1wNE5lRWRtaVdpaUdZZ2t2SW0xVmIyTVJ5RVJOUVVKZ0sxbE5mYUZoWHN1NmF3R2JmcUN3Q0Z2YU00M2xzQlIxQ3ZsRWdZSmRQRF9odVVNRE5YeDNkZGZTT3lIUFFJWDZCbjNjTTdNcEtQUUU2dUE?oc=5)
@@ -42,9 +42,9 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **53** 🎥 **1,000+ tourists rescued from snowbound Sonamarg after avalanches** — Over 1,000 tourists and visitors were safely evacuated and rescued from snowbound Sonamarg following 13 avalanches.
   - Angle: Over 1,000 Tourists Rescued From Snowbound Sonamarg After Series of Avalanches · Show: avalanche snow rescue footage
   - 3 outlets · first report 40 h ago · [news](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9jX05rRTBhYjNoVUJibFhWcllSckxYSzVRM2JjaTRkS29JRkVUR1NpNkVuR1p5R2YtN2UxS0ZEaVJ0QnByczE3dWpwbWFncmVpaWppa1JUeEVuMTdVR3pfREY1QQ?oc=5)
-- **51** 📹 **Meghalaya coal mine disaster** — The death toll from the Meghalaya coal mine blast has risen to 13 as rescue efforts continue.
-  - Angle: Death toll rises to 13 in Meghalaya coal mine blast · Show: rescue operations · Next: Final recovery report
-  - 43 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMisAFBVV95cUxQWkZJNUxQVXVDcU8xNXYwa2NpbW5BZzZLcHlvUFZvWl9Hd1hscjNFTUZaU0w3OTBNWTB4dEhsM1k0cmxFXzVDVHloQ21XM2dCN3FLRlZkTFUwSC1LRUJ6MTNjcjdodE1FVGFTZjg4c0NpVzlvMEJyTW5QSVhDTmFaR3JpN3U0WjV6U0dhVE1lT0Ezbm8wTmROWXRmNkRCX2lQZjBsTkJNbUFMM29YTUMxMQ?oc=5)
+- **51** 📹 **Meghalaya coal mine blast** — The death toll from a coal mine blast in Meghalaya has risen to 13 as recovery efforts continue.
+  - Angle: Death toll rises to 13 in Meghalaya coal mine blast · Show: rescue footage · Next: Final recovery report
+  - 44 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMisAFBVV95cUxQWkZJNUxQVXVDcU8xNXYwa2NpbW5BZzZLcHlvUFZvWl9Hd1hscjNFTUZaU0w3OTBNWTB4dEhsM1k0cmxFXzVDVHloQ21XM2dCN3FLRlZkTFUwSC1LRUJ6MTNjcjdodE1FVGFTZjg4c0NpVzlvMEJyTW5QSVhDTmFaR3JpN3U0WjV6U0dhVE1lT0Ezbm8wTmROWXRmNkRCX2lQZjBsTkJNbUFMM29YTUMxMQ?oc=5)
 - **47** 📹 **North India winter storm** — Heavy snowfall and avalanches have killed 28 people and blocked over 300 roads across Kashmir, Ladakh, and Himachal Pradesh.
   - Angle: Heavy snowfall and avalanches kill 28 across Kashmir, Ladakh, and Himachal · Show: snowfall aftermath
   - 12 outlets · first report 41 h ago · [news](https://news.google.com/rss/articles/CBMizAFBVV95cUxQZkdfelZ0YlNVNlpBSTViX2VYQlpBZ2FfZ3BYWlNMRWE1YjBNY2o2Tk1hYUZiUEU3cGs2U3hOTlRIWVhwcnBGeGo4c0JvVUVvbFlVMzdNRklCUWpoWm1VTzBwVlpOSGc2aW1jOTdGdWVua0dNZ1ZrMUZidkRNMmJSNGs0V0wyeDBGcFozMk5NRE5adGpMdHN6Y0VvLVdNSHJzVFB4bnNmUGo1Sk54YVFWeXZ6amp1SW55NTdsNEJudnhvNl9KalJFVjZGSUI?oc=5)
@@ -54,15 +54,12 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **47** 📹 **North India winter disaster** — Severe winter weather and avalanches in J-K, Ladakh, and Himachal Pradesh have left 28 people dead and hundreds of roads blocked.
   - Angle: 28 dead as winter fury and avalanches hit North India · Show: snow-covered roads
   - 10 outlets · first report 41 h ago · [news](https://news.google.com/rss/articles/CBMizAFBVV95cUxQZkdfelZ0YlNVNlpBSTViX2VYQlpBZ2FfZ3BYWlNMRWE1YjBNY2o2Tk1hYUZiUEU3cGs2U3hOTlRIWVhwcnBGeGo4c0JvVUVvbFlVMzdNRklCUWpoWm1VTzBwVlpOSGc2aW1jOTdGdWVua0dNZ1ZrMUZidkRNMmJSNGs0V0wyeDBGcFozMk5NRE5adGpMdHN6Y0VvLVdNSHJzVFB4bnNmUGo1Sk54YVFWeXZ6amp1SW55NTdsNEJudnhvNl9KalJFVjZGSUI?oc=5)
-- **47** 📹 **kashmir-avalanche-snowfall** — 
-  - Angle: Record snowfall and avalanches kill 27 in Kashmir · Show: snowfall aftermath
-  - 14 outlets · first report 41 h ago · [news](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQd1dwaERhRWxuWGVEamM2MlNEb3hDVHhXbmtLb3c2dWFEMjRCOEpwNnVzSlNiR2F5aVFQTFJLVTFvUjM4RjVyX3ZVQzg5SEVXeUVsU2QxQ29qRjlRX05Ga0c3aWxXVnYwb2l5UXQzQzdrYXF4OVZha05uTmN5VG9DSGs3RDZnZmg0MXlhMFZGV2ZJZHRKaXVYZUVGTWZJUUJJSXRUU2lJakg?oc=5)
 - **47** 🎥 **Sonamarg avalanche evacuation** — More than 1,000 tourists were evacuated from Sonamarg following a series of 13 avalanches.
   - Angle: Over 1,000 Tourists Rescued From Sonamarg After 13 Avalanches · Show: avalanche aftermath
   - 3 outlets · first report 40 h ago · [news](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9jX05rRTBhYjNoVUJibFhWcllSckxYSzVRM2JjaTRkS29JRkVUR1NpNkVuR1p5R2YtN2UxS0ZEaVJ0QnByczE3dWpwbWFncmVpaWppa1JUeEVuMTdVR3pfREY1QQ?oc=5)
 - **46** 🇺🇸 📹 **Cumberland shelter flooding** — A Cumberland dog shelter is seeking emergency fosters after flooding forced an evacuation.
   - Angle: Cumberland dog shelter floods, needs emergency fosters · Show: flooded shelter · Next: Shelter reopening
-  - 3 outlets · first report 43 h ago · [news](https://news.google.com/rss/articles/CBMitAFBVV95cUxNVGlWbExCaWpJN1Izend4QnU3NlR4Ykx4TVRQR211cEJDRlV4cVRyUy0wbnNNeG9JcWVRMUdBUDZWNnZMM0hicmxtY3JOZHp4Y3RjekNJN2pwdkQ5OTdqRGttekxFVDF3T3A2MGMtSDB5YzhJNks3OEstOU9FMFktbE9BNV9SaENvaW1leUFTSVZwVmJlQjA2aV91Zi1wVzI0QmdfdFRLak52Nl9wdjd1NW8zMjXSAboBQVVfeXFMTUhTRTNvSlFDNUZBaUpua25oYkZMdXJMVTZ5dzlEUldDRktrRDEtV3dfZUtfeWN0SUlUWHJfbk92bGlDdzZrMnV4MzZaV1JVQjhwSnhwVXBrSkhCMTB0R3JEWW1LOG1Rak9xTVFkT2hoYTFEVGIzY3VsSlU4LXdBMVVzb1BCaVFGUEFIaFZvN1JkNmRUZVQzZEhQMmtlcUdnS3h4S0NIV1J5a05qUGJaX0ZYUXBlbGV5c2ZR?oc=5)
+  - 3 outlets · first report 44 h ago · [news](https://news.google.com/rss/articles/CBMitAFBVV95cUxNVGlWbExCaWpJN1Izend4QnU3NlR4Ykx4TVRQR211cEJDRlV4cVRyUy0wbnNNeG9JcWVRMUdBUDZWNnZMM0hicmxtY3JOZHp4Y3RjekNJN2pwdkQ5OTdqRGttekxFVDF3T3A2MGMtSDB5YzhJNks3OEstOU9FMFktbE9BNV9SaENvaW1leUFTSVZwVmJlQjA2aV91Zi1wVzI0QmdfdFRLak52Nl9wdjd1NW8zMjXSAboBQVVfeXFMTUhTRTNvSlFDNUZBaUpua25oYkZMdXJMVTZ5dzlEUldDRktrRDEtV3dfZUtfeWN0SUlUWHJfbk92bGlDdzZrMnV4MzZaV1JVQjhwSnhwVXBrSkhCMTB0R3JEWW1LOG1Rak9xTVFkT2hoYTFEVGIzY3VsSlU4LXdBMVVzb1BCaVFGUEFIaFZvN1JkNmRUZVQzZEhQMmtlcUdnS3h4S0NIV1J5a05qUGJaX0ZYUXBlbGV5c2ZR?oc=5)
 - **46** **Java earthquake** — A magnitude 6.1 earthquake struck off the coast of Java, Indonesia, with no tsunami threat reported.
   - Angle: Magnitude 6.1 earthquake strikes off Java island · Show: seismic maps
   - 27 outlets · first report 16 h ago · YT best: FOX Weather 60K in 19.5h · [news](https://news.google.com/rss/articles/CBMikwFBVV95cUxPb1B1UFlWaW83SFpicW50djlHZW1VbXZad2ZhRXlPTDNuRzNHcDRfbkpESTdNT1BIc1RkVHVZODdoYXoyWGppZlZSa1JaM1o2bi1PNEFyOUk4RlRuZEEtTzZGZXozVjF2aE16MThreGlfY3diZFY1NmxrY1dFbDBHdkNDYWNDdTY4WkZ1cXFBQTA2ZDA?oc=5)
@@ -72,6 +69,9 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **45** 📹 **Thlangmoui mine disaster** — The death toll from the Thlangmoui coal mine blast has risen to 10.
   - Angle: Death toll in Thlangmoui coal mine blast reaches 10 · Show: mine site footage · Next: trial proceedings
   - 5 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZHZmVG9YN0NLRlRGV3pzTDVVUF9EU2lucWxyT0NUYVNKSXUxZ2s1SjBBYk01UHFDV1pNV2hGRVJuRU0zUkJJVE43bVdBUGpjU1hYOUlwY3FhbUFzYjZfZHVSbUR3MWw1cFExcFFXQjk4WEo0aDViT1VTaE5NQUVReWxnQUlnTDNBY0Rv?oc=5)
+- **43** 📹 **kashmir-avalanche-snowfall** — 
+  - Angle: Record snowfall and avalanches kill 27 in Kashmir · Show: snowfall aftermath
+  - 14 outlets · first report 42 h ago · [news](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQd1dwaERhRWxuWGVEamM2MlNEb3hDVHhXbmtLb3c2dWFEMjRCOEpwNnVzSlNiR2F5aVFQTFJLVTFvUjM4RjVyX3ZVQzg5SEVXeUVsU2QxQ29qRjlRX05Ga0c3aWxXVnYwb2l5UXQzQzdrYXF4OVZha05uTmN5VG9DSGs3RDZnZmg0MXlhMFZGV2ZJZHRKaXVYZUVGTWZJUUJJSXRUU2lJakg?oc=5)
 - **41** 📹 **Minamarg avalanche** — The Army rescued 53 civilians and recovered four bodies following an avalanche in the Minamarg area.
   - Angle: Army rescues 53 in Minamarg avalanche · Show: rescue video
   - 4 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMigAFBVV95cUxQZF9ERDJoU2tESWdmMFRXU2htaU9KWmp3M3p0WVhmOUEzQXRKb3dnZnR2VTl5Um5aM0pNMlJ4c2xCZGNEdWpETGNELXNiQkkxS0ZWMC1CbGd4MGh1VGdXVGlXYlFWMV9mTnFDVkhXTTU5eTdlUllvVGVqSW5yUHlMQg?oc=5)

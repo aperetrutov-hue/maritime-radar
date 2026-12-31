@@ -1,5 +1,5 @@
 {
- "ai_calls": 246,
+ "ai_calls": 251,
  "alerts": [],
  "blocked": [
   {
@@ -3660,6 +3660,27 @@
    "story": "georgia-flooding-douglas",
    "title": "Carmel search continues after woman is reported missing near river",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "highway-accident",
+   "title": "Ferndale Man Dies Following Two-Vehicle Crash on Guide Meridian in Whatcom County",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "local-crime-tacoma",
+   "title": "One hospitalized, several detained after reports of shots fired in Salt Lake",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "tugboat-capsizes-colonia",
+   "title": "Tug Capsizes at Uruguayan Ferry Terminal, Killing Skipper",
+   "us": false
   }
  ],
  "morning_sent": true,
