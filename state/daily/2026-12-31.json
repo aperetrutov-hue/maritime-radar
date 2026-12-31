@@ -1,5 +1,5 @@
 {
- "ai_calls": 56,
+ "ai_calls": 57,
  "alerts": [],
  "blocked": [
   {
@@ -96,6 +96,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Hormuz pulse of global economy: Pezeshkian"
+  },
+  {
+   "conf": 90,
+   "reason": "US military strikes causing travel disruption",
+   "title": "Tourists delayed in Cuba after US strikes create travel uncertainty"
   }
  ],
  "items": [
@@ -1309,6 +1314,34 @@
    "story": "murray-river-boat-capsizing",
    "title": "‘This will never feel real’: Heartbroken teammates’ touching tributes to Jarman Impey",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "none",
+   "title": "In 2020, a cargo ship carrying thousands of cartons of Crocs lost nearly 2000 containers in the Pacific O",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "jeju-tanker-spill",
+   "title": "Oil spill reaches South Korea’s Jeju Island",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "none",
+   "title": "Carbon monoxide alarm near Irby Avenue, Atlanta GA",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "none",
+   "title": "only in new Orleans",
+   "us": true
   }
  ],
  "morning_sent": false,
