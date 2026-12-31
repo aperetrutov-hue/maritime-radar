@@ -1,5 +1,5 @@
 {
- "ai_calls": 121,
+ "ai_calls": 126,
  "alerts": [],
  "blocked": [
   {
@@ -2156,6 +2156,27 @@
    "story": "none",
    "title": "How many people died in the sinking of the Estonia ferry?",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "history-trivia-list",
+   "title": "Marchioness riverboat disaster survivor: Thames rescue service is vital",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "highway-accident",
+   "title": "Warrant: Meth found in wrong-way minivan after crash that killed USU student",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "history-trivia-list",
+   "title": "This Week in History",
+   "us": true
   }
  ],
  "morning_sent": true,
