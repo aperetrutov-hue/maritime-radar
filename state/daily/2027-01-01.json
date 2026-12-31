@@ -1,11 +1,21 @@
 {
- "ai_calls": 11,
+ "ai_calls": 12,
  "alerts": [],
  "blocked": [
   {
    "conf": 100,
    "reason": "Ongoing armed conflict",
    "title": "Israeli forces killed four Palestinians daily in 2026: B’Tselem report"
+  },
+  {
+   "conf": 70,
+   "reason": "Kashmir is a highly militarized conflict zone; evacuations are often linked to regional instability and border tensions.",
+   "title": "Tourists evacuated as locals remain trapped in Kashmir’s Gurez region"
+  },
+  {
+   "conf": 85,
+   "reason": "The ICT (International Crimes Tribunal) in Bangladesh is investigating war crimes related to political violence and historical conflict.",
+   "title": "AL to face trial as organisation after investigation: ICT chief prosecutor"
   }
  ],
  "items": [
@@ -141,6 +151,27 @@
    "story": "murray-river-boat-capsizing",
    "title": "Police probe into beloved Hawks star's tragedy eyes boat issue as details emerge",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "none",
+   "title": "New Brunswick girl finds fossils while beachcombing",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "local-fire-accident",
+   "title": "Evacuation orders lifted, roads reopen after Kurten oil facility fire",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "local-fire-accident",
+   "title": "1 injured, 4 pets killed after dog bed sparks Greenbush home fire",
+   "us": true
   }
  ],
  "morning_sent": false,
