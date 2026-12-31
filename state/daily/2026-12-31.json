@@ -1,5 +1,5 @@
 {
- "ai_calls": 82,
+ "ai_calls": 86,
  "alerts": [],
  "blocked": [
   {
@@ -136,6 +136,11 @@
    "conf": 80,
    "reason": "Military submarine procurement.",
    "title": "Hyundai Pitches Hydrogen Transport Tied to Canada Submarine Bid"
+  },
+  {
+   "conf": 80,
+   "reason": "Mentions a hypothetical or ongoing conflict involving Cuba.",
+   "title": "WATCH: Trump & Panama President Clash Amid Cuba War;. POTUS Gets Fact-Checked"
   }
  ],
  "items": [
@@ -1803,6 +1808,20 @@
    "score": 75,
    "story": "buzios-boat-accident",
    "title": "Santos FC goalkeeper Diógenes Vinicius da Silva found dead in Búzios speedboat tragedy; family left devastated by tragic loss of four lives",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "jindo-tanker-collision",
+   "title": "Jindo Tanker Oil Spill Spreads to Jeju, Interior Ministry Provides $525K in Disaster Grants",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "pune-tanker-collision",
+   "title": "Bike Crashes into Oil Tanker in Koraput; Two Killed, 2 Injured",
    "us": false
   }
  ],
