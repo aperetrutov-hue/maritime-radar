@@ -1,5 +1,5 @@
 {
- "ai_calls": 206,
+ "ai_calls": 213,
  "alerts": [],
  "blocked": [
   {
@@ -301,6 +301,16 @@
    "conf": 100,
    "reason": "Ship is sanctioned by the US and UK due to links with the Russian military and ongoing conflict.",
    "title": "Sanctioned Russian Cargo Ship Heads into the Med"
+  },
+  {
+   "conf": 100,
+   "reason": "Ongoing Russia-Ukraine war.",
+   "title": "Second 48-hour holiday ceasefire takes effect in Russia-Ukraine war; Moscow says Ukrainian strike killed over dozen ahead of truce"
+  },
+  {
+   "conf": 90,
+   "reason": "Military naval expansion.",
+   "title": "India commissions second nuclear-powered submarine"
   }
  ],
  "items": [
@@ -3145,6 +3155,125 @@
    "story": "history-trivia-list",
    "title": "The ghost ship that returned from the dead",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "kairos-tanker-grounding-sozopol",
+   "title": "BTA :: Tanker Kairos Remains Without Flag, Insurance as State Prepares Removal Plan",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "highway-accident",
+   "title": "Top headlines (12.30): Weather pushes back Rose Parade, changes NTX band's plans",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "shark-sighting-australia",
+   "title": "KAYAKER SEES MASSIVE GREAT WHITE OR TIGER SHARK FIN IN CLEAR KAYAK:2026 - Nature wildlife adventurer Brodie Moss sees a massive fin off the coast of Ningaloo Reef / Exmouth Western Australia! As he approaches the fin in his c",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "flood-rescue-incident",
+   "title": "Woman And Friends Spot Something Struggling In Floodwaters During Fishing Trip Before Stepping In",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "buzios-boat-accident",
+   "title": "Boat Operator Arrested After Soccer Star Diógenes Vinicius and His Baby Boy Die",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "buzios-boat-accident",
+   "title": "Santos Goalkeeper, Diogenes Vinicius, Couldn’t Swim But Fought to Reach Baby Son in Fatal Boat Disaster",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 70,
+   "story": "buzios-boat-accident",
+   "title": "Diogenes Vinicius died while trying to save his baby boy from drowning",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 70,
+   "story": "buzios-boat-accident",
+   "title": "'I BEGGED HIM': Diogenes' Wife Makes Explosive Allegations On Boat Driver After Footballer's Death",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "buzios-boat-accident",
+   "title": "Santos to keep paying the widow of goalkeeper Diógenes",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 70,
+   "story": "buzios-boat-accident",
+   "title": "Football star, baby, mother and nanny killed in boat accident",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 60,
+   "story": "hms-glasgow-fire-flooding",
+   "title": "Sabotage ruled out after flooding threatens delays to HMS Glasgow",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 60,
+   "story": "hms-glasgow-fire-flooding",
+   "title": "HMS Glasgow flooding: sabotage ruled out, but delivery questions remain for the frigate",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 60,
+   "story": "hms-glasgow-fire-flooding",
+   "title": "HMS Glasgow Flooding Threatens Type 26 Frigate Delivery",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 60,
+   "story": "hms-glasgow-fire-flooding",
+   "title": "Probe into flooding of Royal Navy warship berthed in Glasgow rules out sabotage",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 60,
+   "story": "hms-glasgow-fire-flooding",
+   "title": "BAE Systems Rules Out Russian Sabotage in HMS Glasgow Flood",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "highway-accident",
+   "title": "Carmel marching band will still perform in Rose Bowl Parade despite delays",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "sports-news",
+   "title": "Six players score in double figures, Wizards down Raptors 138-117",
+   "us": true
   }
  ],
  "morning_sent": true,
