@@ -1,5 +1,5 @@
 {
- "ai_calls": 26,
+ "ai_calls": 27,
  "alerts": [],
  "blocked": [
   {
@@ -36,6 +36,11 @@
    "conf": 90,
    "reason": "Military aviation accidents involving fighter jets are classified as military/war-related operations.",
    "title": "Fire breaks out as fighter jets collide on US airport runway"
+  },
+  {
+   "conf": 70,
+   "reason": "Migration crisis linked to political instability and potential maritime interdiction.",
+   "title": "“Don’t take to the sea”: the U.S. Coast Guard warns Cubans as Washington braces for an exodus"
   }
  ],
  "items": [
@@ -248,6 +253,69 @@
    "story": "i-90-truck-crash",
    "title": "One injured in series of crashes on I-74 near Murray Baker Bridge",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "coastal-storm-hampton-roads",
+   "title": "Stretch of Highway 1 on Big Sur coast to close ahead of winter storm",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "local-medical-emergency",
+   "title": "Outdoor recreation deaths in Banff highest in 20 years",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "titanic-historical-reference",
+   "title": "Titanic's 29-Year Box Office Streak Has Finally Come to an End Thanks to Avengers: Doomsday",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "titanic-historical-reference",
+   "title": "'Avengers: Doomsday' dethrones 'Titanic' from Top 10 domestic box office list after 29 years; Marvel film",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "none",
+   "title": "Crater Lake has a 30-foot log that floats upright, and no one knows exactly why",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "none",
+   "title": "50 Most Anticipated Movies of 2027",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "india-mine-blast",
+   "title": "Meghalaya mine blast: 4th arrested;gear crunch slows Day 5 rescue",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "none",
+   "title": "The BIGGEST gigs coming to Belfast & Dublin in 2027",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "ki-ferry-strike",
+   "title": "Tokyo Bay Ferry Cancels Jan. 1 Sunrise Cruise",
+   "us": false
   }
  ],
  "morning_sent": false,
