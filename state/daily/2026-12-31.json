@@ -1,5 +1,5 @@
 {
- "ai_calls": 181,
+ "ai_calls": 182,
  "alerts": [],
  "blocked": [
   {
@@ -2806,6 +2806,41 @@
    "score": 10,
    "story": "highway-accident",
    "title": "18-year-old driver dies in collision south of Brantford",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "sacramento-river-bulker-grounding",
+   "title": "Bulk Carrier Runs Aground in Sacramento River; No Pollution Observed",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "aviation-accident-report",
+   "title": "Cessna Hits Trees After Delayed Go-Around",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "history-trivia-list",
+   "title": "This Day in Alaska History-December 31st, 2019",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "aviation-accident-report",
+   "title": "Pilot killed after plane crash at Gardner Municipal Airport; authorities investigating",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "cruise-ship-new-year-gathering",
+   "title": "Marella Cruises to celebrate New Year 2027 across 5 ships with 8,500 Champagne glasses",
    "us": false
   }
  ],
