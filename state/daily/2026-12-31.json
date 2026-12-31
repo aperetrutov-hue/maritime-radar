@@ -339,17 +339,17 @@
   },
   {
    "conf": 100,
-   "reason": "Ongoing geopolitical tensions and threat of warfare involving Iran.",
+   "reason": "Directly concerns geopolitical tensions and potential military conflict between the US and Iran.",
    "title": "US weighs next steps against Iran, Tehran warns of all-out warfare"
   },
   {
    "conf": 100,
-   "reason": "Testing of combat systems on naval warships.",
+   "reason": "Military naval vessel testing for the Turkish Navy.",
    "title": "Onboard systems pass harbour acceptance tests aboard three Turkish Navy frigates"
   },
   {
    "conf": 100,
-   "reason": "Sanctions-related insurance issues involving Russian energy exports.",
+   "reason": "Directly related to sanctions and the 'shadow fleet' regarding Russian energy exports.",
    "title": "LNG shipowners scramble for insurance cover as UK tightens Russian maritime ban"
   }
  ],
@@ -3479,15 +3479,15 @@
   {
    "breaking": false,
    "score": 20,
-   "story": "highway-accident",
+   "story": "i-90-truck-crash",
    "title": "'Stay at home': Drivers share their experiences on Interstate 80 during blizzard-like conditions",
    "us": true
   },
   {
    "breaking": true,
-   "score": 40,
-   "story": "local-fire-accident",
-   "title": "Explosion sparks massive oil tank fire, evacuations in Brazos County",
+   "score": 60,
+   "story": "f16-ground-collision-arizona",
+   "title": "US F-16 COLLISION HORROR! Two Fighter Jets Crash On Ground, Both Catch Fire In Arizona",
    "us": true
   }
  ],
