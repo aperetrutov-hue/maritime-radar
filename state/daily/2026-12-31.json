@@ -1,5 +1,5 @@
 {
- "ai_calls": 106,
+ "ai_calls": 111,
  "alerts": [],
  "blocked": [
   {
@@ -1986,6 +1986,13 @@
    "score": 25,
    "story": "maritime-tech-research",
    "title": "Chinese yard launches electric containership with research and training function",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "indonesia-maritime-accidents",
+   "title": "Grounded ferry refloated off Lampung, Indonesia; all 300 passengers safe",
    "us": false
   }
  ],

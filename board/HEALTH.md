@@ -1,4 +1,4 @@
-# News board — Thu 31 Dec 09:34 Vilnius
+# News board — Thu 31 Dec 10:04 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -20,7 +20,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 4 outlets · first report 9 h ago · [news](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQ2ZWV09YLXQyeV9KalZSd2l5eG9TWS1TQVdMSTNPUG4xYTdPVDF6MHB1d1dwSUQ5Rnh4d2JtSnhaTEZHYVlxbklhX1VyMk9TUHZNMmdRUldSVDNPdHMybmFYenRYVFpHVEhwTU9oRHVhY0pqbkdwd3Uwc1FTN1U4TjFrWTMyYVJsd3JFZzF6VUVEQ0ozbFZGY0x4Sk1MLTJzdENqVGRLS1M3TlnSAbABQVVfeXFMTW1YRnZyU01VWGluUmZSVGhJYnhyeS1RSFJ2SkhTd1dIZDZVdm5qTV9Mc3lqSFZRRHpSVEFPX1NaVDJoaG14MFFQSEZDNjVRdnQ2WkhoUnQ5MXYzWFo5NHAxUDVkUE02SXdGVmZDTmdISjN0dFZIdlJrSlVFYmZkei1ScEJILVBtZGgxT1BURnB4b0stMUR3R250WFEzcGYxTDBMQkUzWEpEQ2FlMzhWU1g?oc=5)
 - **45** 🇺🇸 **Cincinnati Children's measles exposure** — Contact tracing is underway after a measles case visited the Cincinnati Children’s Hospital Burnet ER.
   - Angle: Measles exposure reported at Cincinnati Children’s Hospital · Show: none
-  - 6 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMitgFBVV95cUxOdTNLTTd0N0xKSmY2MXdaZ1FaMHdUTkdOdjNRQ01FTThfS1NFLXoyaEx0blo2dnBuMFRTQkJtSEpzd3ZjdEFpc21FNkpyNE9mZ0dObU9VTl93UTRraXRUa3A1UkVqNzE2dUdzNHk2d1NFeEU3VzVUTlFOX0xPOFBmVk5fR1dBTDBzcE1NVDVSLVFQQ0xnMmtWLWlIWm80TUo2ZkN3WFNRM3g5TkZEaUpfZFNETlpVZw?oc=5)
+  - 6 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMitgFBVV95cUxOdTNLTTd0N0xKSmY2MXdaZ1FaMHdUTkdOdjNRQ01FTThfS1NFLXoyaEx0blo2dnBuMFRTQkJtSEpzd3ZjdEFpc21FNkpyNE9mZ0dObU9VTl93UTRraXRUa3A1UkVqNzE2dUdzNHk2d1NFeEU3VzVUTlFOX0xPOFBmVk5fR1dBTDBzcE1NVDVSLVFQQ0xnMmtWLWlIWm80TUo2ZkN3WFNRM3g5TkZEaUpfZFNETlpVZw?oc=5)
 - **45** 🇺🇸 **Mystery virus rumors** — Medical experts have clarified that there is no new 'mystery virus' circulating, despite high rates of respiratory illness.
   - Angle: Doctors dispel rumors of new 'mystery virus' as respiratory illness rates climb · Show: none
   - 3 outlets · first report 10 h ago · [news](https://www.nbcnews.com/health/cold-and-flu/adenovirus-mystery-virus-cold-flu-season-rcna616971)

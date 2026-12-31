@@ -5002,45 +5002,51 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-31T07:05:42+00:00",
-  "brk_score": 60,
+  "brk_at": "2026-12-31T08:04:09+00:00",
+  "brk_score": 65,
   "eff": 43,
   "first_seen": "2026-12-24T23:07:01+00:00",
   "headlines": [
-   "Second notice na! Cokaliong Shipping faces possible fines, vessel certificate suspension over safety lapses",
    "Ferry services on Aricha-Kazirhat route halted due to low navigability",
    "Koh Chang ferry queue stretches 1.5 kilometres ahead of New Year",
    "Indonesian Freighter Sinks Off Bali, Eight Rescued",
    "Eight dead after cargo ship collides with boat near China’s Hainan",
-   "Two Ferries Run Aground off South Sumatra Port in One Week"
+   "Two Ferries Run Aground off South Sumatra Port in One Week",
+   "Grounded ferry refloated off Lampung, Indonesia; all 300 passengers safe"
   ],
   "hot": null,
-  "last_seen": "2026-12-31T07:05:42+00:00",
+  "last_seen": "2026-12-31T08:04:09+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWXhaRUVPUzZtcjlDTnFZLVJuRkJETkhJdnp6VEZsV0hHVGxNQnY1SzR3dmgwei00eDhjd1FyeXZuUndzbDZIcTJ1U2V0X0RPS0J5My1STXB5NTlqRmRjWFBTLWlTenpnakZUMzFROHg4d2dyNEtZMnlDVmF6ZzJpeF8zb2dvT3VqSTVBZTk0NTMtODRrZVlYRzRYWUk5UQ?oc=5",
-   "published": "2026-12-31T02:10:00+00:00",
-   "title": "Two Ferries Run Aground off South Sumatra Port in One Week"
+   "link": "https://www.bairdmaritime.com/security/incidents/accidents/rishel-ferry-refloated-off-sumatra",
+   "published": "2026-12-31T07:50:24+00:00",
+   "title": "Grounded ferry refloated off Lampung, Indonesia; all 300 passengers safe"
   },
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1zdHhwam9hVGpIYmNCWHpDak5fTzJoYlBzaXctRjhESmpfMHZUOWt0aFZzMDcwZ093azNiUm5mWm9Bc3Y5Sk4wNmlya3VKaDRxeV9STTBIam9sR2Z5RHNBdUc4S3JVYWdRZVYtdGNxR2V4SFBuM3c?oc=5",
+  "link": "https://www.bairdmaritime.com/security/incidents/accidents/rishel-ferry-refloated-off-sumatra",
   "names": [],
-  "one_line": "Eight people are dead following a collision between a cargo ship and a smaller boat near Hainan, China.",
+  "one_line": "A ferry carrying 300 passengers was successfully refloated after running aground near Bakauheni port in Indonesia.",
   "recent": [
    {
     "published": "2026-12-31T02:10:00+00:00",
     "source": "The Maritime Executive",
     "trade": false
+   },
+   {
+    "published": "2026-12-31T07:50:24+00:00",
+    "source": "Baird Maritime",
+    "trade": true
    }
   ],
-  "score": 60,
+  "score": 65,
   "sources": [
    "DD News",
    "RUSSPAIN.com",
    "Bilyonaryo Business",
    "New Age BD",
    "Thaiger",
-   "The Maritime Executive"
+   "The Maritime Executive",
+   "Baird Maritime"
   ],
-  "title": "Eight dead after cargo ship collides with boat near China’s Hainan",
+  "title": "Grounded ferry refloated off Lampung, Indonesia; all 300 passengers safe",
   "topic": "Indonesia maritime accidents",
   "us": false
  },
