@@ -1,5 +1,5 @@
 {
- "ai_calls": 162,
+ "ai_calls": 173,
  "alerts": [],
  "blocked": [
   {
@@ -256,6 +256,21 @@
    "conf": 100,
    "reason": "Cruise ship itinerary change directly linked to US military strikes on Cuba.",
    "title": "MSC Seaside cancels Jamaica call following US strikes on Cuba"
+  },
+  {
+   "conf": 100,
+   "reason": "Directly concerns ongoing US-Iran military conflict and potential strikes.",
+   "title": "Iran Warns It Is Ready for Return to War as Trump Said to Mull Resuming Strikes"
+  },
+  {
+   "conf": 100,
+   "reason": "LNG market disruption caused by the US-Iran war.",
+   "title": "China’s LNG Imports Set For Eight-Year Low as War Curbs Demand"
+  },
+  {
+   "conf": 100,
+   "reason": "Economic impact of the US-Iran war on oil sales.",
+   "title": "Pezeshkian says oil sales halted, rial falls past 3 million to dollar"
   }
  ],
  "items": [
@@ -2581,6 +2596,146 @@
    "score": 55,
    "story": "california-migrant-boat-landing",
    "title": "US CBP, federal partners intercept boat off Southern California coast, apprehend 31",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "waterbury-sinkhole",
+   "title": "Road collapse in Waterbury causes 10-foot-wide sinkhole",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "norwegian-pearl-anniversary",
+   "title": "Pearl Completes 20 Years of Service for Norwegian Cruise Line",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "local-reunion-event",
+   "title": "Accidental Reunion of Expendables",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "coast-guard-report",
+   "title": "261031-G-G0200-1002",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "thornbury-collision",
+   "title": "Ollie Cumber Dies After Christmas Day Collision in Thornbury",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "buzios-boat-accident",
+   "title": "Late Brazilian footballer's widow releases statement after surviving horror speedboat incident",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "buzios-boat-accident",
+   "title": "Brazil boat accident claims life of Santos goalkeeper and three family members",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "buzios-boat-accident",
+   "title": "Wife of missing footballer who was found dead shares her heartbreaking final plea",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "buzios-boat-accident",
+   "title": "Santos to bid farewell to Diógenes Vinicius on January 1",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "buzios-boat-accident",
+   "title": "Diógenes' widow Maria Clara: 'I begged him, I pleaded with him to come back' after boat capsized",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 70,
+   "story": "hms-glasgow-fire-flooding",
+   "title": "HMS Glasgow Flooding More Serious Than First Reported, Sources Say",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "hms-glasgow-fire-flooding",
+   "title": "HMS Glasgow Flooding Looks Worse Than First Reported, With Sabotage Question Open",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 80,
+   "story": "schooner-maine-rescue",
+   "title": "Historic schooner Roseway sinks off Maine coast after running aground during nor’easter",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 80,
+   "story": "hms-glasgow-fire-flooding",
+   "title": "HMS Glasgow Flooding: Royal Navy Frigate 'Nearly Tipped Over,' Source Says, as Sabotage Fears Are Raised",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 60,
+   "story": "hms-glasgow-fire-flooding",
+   "title": "'Sabotage' ruled out after HMS Glasgow warship flooded",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "hms-glasgow-fire-flooding",
+   "title": "Sabotage fears after new Royal Navy ship flooding ‘ruled out’ amid investigation",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "hms-glasgow-fire-flooding",
+   "title": "British shipbuilder rules out sabotage in HMS Glasgow flood",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "murray-river-boat-capsizing",
+   "title": "Jarman Impey should've been ringing in the New Year at mate's wedding",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "shipping-logistics-explainer",
+   "title": "Wind-assisted Ships Have to Prove Savings, Voyage by Voyage",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "cruise-news-roundup-dec-2026",
+   "title": "Puerto Rico to welcome ~60,000 cruise passengers between 29 December and 2 January",
    "us": true
   }
  ],
