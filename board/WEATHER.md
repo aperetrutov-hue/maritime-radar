@@ -1,4 +1,4 @@
-# News board — Fri 01 Jan 00:40 Vilnius
+# News board — Fri 01 Jan 01:09 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -11,16 +11,16 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 3 outlets · first report 12 h ago · YT best: Connor Croff 1.2M in 10.3h · [news](https://www.nytimes.com/2026/12/31/climate/california-storm-sierra-snow.html)
 - **94** 🇺🇸 🎥 **California winter storm** — A powerful winter storm in California has caused widespread power outages and the cancellation of the New Year's parade.
   - Angle: Los Angeles cancels New Year parade as storm leaves thousands without power · Show: storm footage
-  - 2 outlets · first report 11 h ago · YT best: WXChasing 527K in 17.9h · [news](https://news.google.com/rss/articles/CBMixwFBVV95cUxNZ0ZTRDJ0Q2VLOGpXMEV1RWlScG1pUGt2TXlpMFdJYnZQRm8zMUVpOG9hM0lDaHAxWDFvd19oaDNDSW9jd2MwNG1zZVYtSTlDYmNtNFJUYm5BaUwzM0hCMUZkd05jZmVWZ3FVMDZRanJQdmJ4NVVzOEZFeXA5ajdpei1oVi1ZazBPZzlCRi02bk5nUnR2TTBQTEJOTEluU1NSenpZVjV0XzltTjBseHcxMVlHVVUwSjF6bTZfNHAwWE1QNmdZaG04?oc=5)
+  - 2 outlets · first report 12 h ago · YT best: WXChasing 527K in 17.9h · [news](https://news.google.com/rss/articles/CBMixwFBVV95cUxNZ0ZTRDJ0Q2VLOGpXMEV1RWlScG1pUGt2TXlpMFdJYnZQRm8zMUVpOG9hM0lDaHAxWDFvd19oaDNDSW9jd2MwNG1zZVYtSTlDYmNtNFJUYm5BaUwzM0hCMUZkd05jZmVWZ3FVMDZRanJQdmJ4NVVzOEZFeXA5ajdpei1oVi1ZazBPZzlCRi02bk5nUnR2TTBQTEJOTEluU1NSenpZVjV0XzltTjBseHcxMVlHVVUwSjF6bTZfNHAwWE1QNmdZaG04?oc=5)
 - **90** 🇺🇸 🎥 **Sierra Nevada blizzard** — A massive blizzard has forced the closure of over a dozen ski resorts in the Sierra Nevada mountains.
   - Angle: Major blizzard shuts down Lake Tahoe ski resorts · Show: blizzard footage
-  - 9 outlets · first report 38 h ago · YT best: WXChasing 1.4M in 24.6h · [news](https://news.google.com/rss/articles/CBMijgFBVV95cUxPSVc4bWNtMTNYMVdtZ0N5TzRfRE5hRnNraTJIQVdlTnZNallVMUhNbkZ6d0VESDh4ZlVMalZpY20zVFZYenFQZU1yQVNYSGd2Y0NmbExHTVIwSVpSbTY3bk50dnlmby1oYkltZkk5eVZvQjFnd0RSaDFKb2J6UlJ3UVpEeHBqTW0yVDM3TmJB?oc=5)
+  - 9 outlets · first report 39 h ago · YT best: WXChasing 1.4M in 24.6h · [news](https://news.google.com/rss/articles/CBMijgFBVV95cUxPSVc4bWNtMTNYMVdtZ0N5TzRfRE5hRnNraTJIQVdlTnZNallVMUhNbkZ6d0VESDh4ZlVMalZpY20zVFZYenFQZU1yQVNYSGd2Y0NmbExHTVIwSVpSbTY3bk50dnlmby1oYkltZkk5eVZvQjFnd0RSaDFKb2J6UlJ3UVpEeHBqTW0yVDM3TmJB?oc=5)
 - **88** 🇺🇸 🎥 🟢 open field **Vermont ice jam** — An ice jam broke on a Vermont river, sending a massive torrent of ice downstream.
   - Angle: Raging torrent of ice breaks through Vermont river · Show: ice jam video
-  - 0 outlets · first report 26 h ago · YT best: AccuWeather 481K in 11.6h · [news](https://youtu.be/FliIjzAOPj8)
+  - 0 outlets · first report 27 h ago · YT best: AccuWeather 481K in 11.6h · [news](https://youtu.be/FliIjzAOPj8)
 - **88** 🇺🇸 🎥 🟢 open field **Vermont river ice jam break and flooding** — An ice jam breaks in Vermont, sending a raging torrent of ice and water rushing down the river.
   - Angle: Ice Jam Breaks, Sending Raging Torrent Down Vermont River · Show: drone and river footage · Next: flood monitoring updates
-  - 0 outlets · first report 26 h ago · YT best: AccuWeather 617K in 17.4h · [news](https://youtu.be/FliIjzAOPj8)
+  - 0 outlets · first report 27 h ago · YT best: AccuWeather 617K in 17.4h · [news](https://youtu.be/FliIjzAOPj8)
 - **88** 🇺🇸 🎥 🟢 open field **Winter storm Tahoe Jackson Hole** — Winter storms bring up to 11 feet of snow and 80 mph gusts to Lake Tahoe and Jackson Hole, forcing New Year's Eve cancellations.
   - Angle: 11 Feet of Snow: Winter Storms Devastate New Year's Plans · Show: blizzard footage · Next: storm cleanup and damage reports
   - 3 outlets · first report 10 h ago · YT best: Connor Croff 1.2M in 10.8h · [news](https://blog.palisadestahoe.com/operations/december-29-operations-update/)
@@ -29,7 +29,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 3 outlets · first report 33 h ago · YT best: WXChasing 1.4M in 5.5h · [news](https://www.kcra.com/article/northern-california-storm-rain-wind-snow-december-2026/74803287)
 - **82** 🇺🇸 🎥 **California storm parade cancellation** — A powerful winter storm has forced the cancellation of a New Year's parade in California after leaving thousands without power.
   - Angle: California storm forces New Year's parade cancellation · Show: flooded streets · Next: storm landfall
-  - 2 outlets · first report 11 h ago · YT best: FOX Weather 156K in 23.1h · [news](https://news.google.com/rss/articles/CBMixwFBVV95cUxNZ0ZTRDJ0Q2VLOGpXMEV1RWlScG1pUGt2TXlpMFdJYnZQRm8zMUVpOG9hM0lDaHAxWDFvd19oaDNDSW9jd2MwNG1zZVYtSTlDYmNtNFJUYm5BaUwzM0hCMUZkd05jZmVWZ3FVMDZRanJQdmJ4NVVzOEZFeXA5ajdpei1oVi1ZazBPZzlCRi02bk5nUnR2TTBQTEJOTEluU1NSenpZVjV0XzltTjBseHcxMVlHVVUwSjF6bTZfNHAwWE1QNmdZaG04?oc=5)
+  - 2 outlets · first report 12 h ago · YT best: FOX Weather 156K in 23.1h · [news](https://news.google.com/rss/articles/CBMixwFBVV95cUxNZ0ZTRDJ0Q2VLOGpXMEV1RWlScG1pUGt2TXlpMFdJYnZQRm8zMUVpOG9hM0lDaHAxWDFvd19oaDNDSW9jd2MwNG1zZVYtSTlDYmNtNFJUYm5BaUwzM0hCMUZkd05jZmVWZ3FVMDZRanJQdmJ4NVVzOEZFeXA5ajdpei1oVi1ZazBPZzlCRi02bk5nUnR2TTBQTEJOTEluU1NSenpZVjV0XzltTjBseHcxMVlHVVUwSjF6bTZfNHAwWE1QNmdZaG04?oc=5)
 - **78** 🇺🇸 🎥 **Bay Area storm flooding** — A powerful storm has caused widespread flash flooding, road closures, and power outages across the San Francisco Bay Area.
   - Angle: Bay Area Storm: Widespread Flooding and Power Outages · Show: flooding and rescues
   - 3 outlets · first report 39 h ago · YT best: ABC7 News Bay Area 82K in 5.3h · [news](https://www.ktvu.com/live-blog/news/bay-area-storm-updates-san-francisco-streets-close-because-flooding)
@@ -38,7 +38,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 3 outlets · first report 42 h ago · YT best: StormCat5 3K in 1.9h · [news](https://weather.com/2026/12/29/forecast/regional/wet-new-year-california-pacific-storms-sierra-snow)
 - **66** 🇺🇸 📹 **Appalachian winter storm outages** — Over 27,000 customers remain without power in West Virginia following a severe winter storm.
   - Angle: Thousands remain without power in Appalachia after winter storm · Show: storm aftermath · Next: power restoration completion
-  - 11 outlets · first report 28 h ago · YT best: WSET ABC 13 5K in 44.5h · [news](https://news.google.com/rss/articles/CBMiywFBVV95cUxPQzcySTd6OGNGYmFEelRYRWp6dnNtT0xhNlQ1RWFZZTVwTmxuSXFqTlNhbV9raHBRRDRpTnpPZWdqWkM4dkM3MU1rNVNXenVONVlmYS1QMTNoTkpqQnpuQmZLamFTWTV4c0c3VUtMZ3Z3Z2h6VEVUNHJkN0FFcmhTdFJBdDlhRUhZbHhqeHg1cG5RaUtaM3JtWUp3VDFGSEwtelgzOGVtSkRtdXlSMThtRnU1NjBOaFNNMFh4RGtObE1Ja1piVG1USW8tOA?oc=5)
+  - 11 outlets · first report 29 h ago · YT best: WSET ABC 13 5K in 44.5h · [news](https://news.google.com/rss/articles/CBMiywFBVV95cUxPQzcySTd6OGNGYmFEelRYRWp6dnNtT0xhNlQ1RWFZZTVwTmxuSXFqTlNhbV9raHBRRDRpTnpPZWdqWkM4dkM3MU1rNVNXenVONVlmYS1QMTNoTkpqQnpuQmZLamFTWTV4c0c3VUtMZ3Z3Z2h6VEVUNHJkN0FFcmhTdFJBdDlhRUhZbHhqeHg1cG5RaUtaM3JtWUp3VDFGSEwtelgzOGVtSkRtdXlSMThtRnU1NjBOaFNNMFh4RGtObE1Ja1piVG1USW8tOA?oc=5)
 - **66** 🇺🇸 📹 **East Coast nor'easter power outages** — Thousands of residents in Massachusetts and Virginia remain without power days after a deadly nor'easter.
   - Angle: Thousands remain without power days after deadly East Coast nor'easter · Show: storm aftermath
   - 8 outlets · first report 29 h ago · YT best: Firstpost 12K in 14.8h · [news](https://news.google.com/rss/articles/CBMinwFBVV95cUxOREJONzJ1ZkJjSDZ5cDh4ZkNwSFJXTk8zQjVLWmZHQ3ZmZExEYXJscFcySUtFcVpLTmI0OFFoN3ViSHVYc1NiRVFTUDB6Rk81Y3dZZlJCRTN3NkdjZTlkVWdPb3Q4MU9RUHdCZWw2MGpaaV9fVGdLSDhDTGZHTVJlamJvUTEtZi11QkVXTHFSSHlxQ2N6NTVDRU5CcFFjamc?oc=5)
@@ -59,10 +59,10 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 2 outlets · first report 30 h ago · [news](https://news.google.com/rss/articles/CBMieEFVX3lxTE1ZQ042NXVEN1QyZ3BaamZ2bnJJTFlRR3dGQWppV2gyUWxqLXBkbEd2aDc2cUVMbDJvQm4zVkk3UWJnMzVxNVlrOXBfSGY1ZlFPMHRtR25TRmUxYmdCRC1RZWFycUdSWDRzaDZ6R0Jrcm1yS3d3X3JrRtIBeEFVX3lxTFBRVTVjRFY0a1cweng2SE9rMHBfbjFwS3VmTmxiNzV1RDZlcmR5WVNfb2lZaXJVUFVkV1UyRl81c21iT2tFTGw2RW9TZnZjNGJaNGY1Wm5GUmRLak5jRUVCZG94NlFWUGFta3hwRHE1QVo2N2d0ZVB1aQ?oc=5)
 - **49** 🇺🇸 **Nor'easter power restoration** — Power has been restored to nearly all customers in Connecticut and Maine following the recent nor'easter.
   - Angle: Power restored to most customers after nor'easter · Show: utility crews
-  - 2 outlets · first report 13 h ago · [news](https://news.google.com/rss/articles/CBMihgFBVV95cUxPZ2FWd3piVmJSZ0FteGV3em8tT3cwQjlRWnF4U3JDYUkzalZQaHhuQTg0ODRQUU9LczY2NnFWUXo5MHhQcWNQNGxkZjhLSUQxbzZlVjF3dGZheXlQNXFrWDdPUlRvWC0wZkZOWHE0eFJmanllYmxyQWtSa3A0T3U2OVRQLWVlZw?oc=5)
+  - 2 outlets · first report 14 h ago · [news](https://news.google.com/rss/articles/CBMihgFBVV95cUxPZ2FWd3piVmJSZ0FteGV3em8tT3cwQjlRWnF4U3JDYUkzalZQaHhuQTg0ODRQUU9LczY2NnFWUXo5MHhQcWNQNGxkZjhLSUQxbzZlVjF3dGZheXlQNXFrWDdPUlRvWC0wZkZOWHE0eFJmanllYmxyQWtSa3A0T3U2OVRQLWVlZw?oc=5)
 - **48** 📹 **Quebec snowstorm power outages** — Thousands of residents remained without power across Quebec following a major weekend winter snowstorm.
   - Angle: Thousands of Quebecers still without power following severe winter snowstorm · Show: snow-covered downed powerlines
-  - 3 outlets · first report 33 h ago · [news](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQekY1Wjd5WjBOOEVEUVRFRTJveU9fZFVKOVdUX29wYTMwOVhSRVRBNGJ3WmxTRVpoNTlLcnQ0aVB5WnpaR3JhbUhHQmEzVGJyM2FNMjFYVmdtVE1oZU5FOTVqWkpvYzNJbkJ4Z3llSHdWRS1mTlpFM3o3UndlUVprRlJQZ3ozZFZyNnVuOC1VZHNiM2gtb3VXc0VIRFUwQ2JpQ09SeC1UWXk?oc=5)
+  - 3 outlets · first report 34 h ago · [news](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQekY1Wjd5WjBOOEVEUVRFRTJveU9fZFVKOVdUX29wYTMwOVhSRVRBNGJ3WmxTRVpoNTlLcnQ0aVB5WnpaR3JhbUhHQmEzVGJyM2FNMjFYVmdtVE1oZU5FOTVqWkpvYzNJbkJ4Z3llSHdWRS1mTlpFM3o3UndlUVprRlJQZ3ozZFZyNnVuOC1VZHNiM2gtb3VXc0VIRFUwQ2JpQ09SeC1UWXk?oc=5)
 - **42** 📹 **Canada storm outages** — Thousands of residents in Quebec remain without power following a severe snowstorm.
   - Angle: Thousands remain without power after Canadian storm · Show: storm aftermath
-  - 3 outlets · first report 33 h ago · [news](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQekY1Wjd5WjBOOEVEUVRFRTJveU9fZFVKOVdUX29wYTMwOVhSRVRBNGJ3WmxTRVpoNTlLcnQ0aVB5WnpaR3JhbUhHQmEzVGJyM2FNMjFYVmdtVE1oZU5FOTVqWkpvYzNJbkJ4Z3llSHdWRS1mTlpFM3o3UndlUVprRlJQZ3ozZFZyNnVuOC1VZHNiM2gtb3VXc0VIRFUwQ2JpQ09SeC1UWXk?oc=5)
+  - 3 outlets · first report 34 h ago · [news](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQekY1Wjd5WjBOOEVEUVRFRTJveU9fZFVKOVdUX29wYTMwOVhSRVRBNGJ3WmxTRVpoNTlLcnQ0aVB5WnpaR3JhbUhHQmEzVGJyM2FNMjFYVmdtVE1oZU5FOTVqWkpvYzNJbkJ4Z3llSHdWRS1mTlpFM3o3UndlUVprRlJQZ3ozZFZyNnVuOC1VZHNiM2gtb3VXc0VIRFUwQ2JpQ09SeC1UWXk?oc=5)

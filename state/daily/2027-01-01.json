@@ -1,5 +1,5 @@
 {
- "ai_calls": 12,
+ "ai_calls": 17,
  "alerts": [],
  "blocked": [
   {
@@ -16,6 +16,11 @@
    "conf": 85,
    "reason": "The ICT (International Crimes Tribunal) in Bangladesh is investigating war crimes related to political violence and historical conflict.",
    "title": "AL to face trial as organisation after investigation: ICT chief prosecutor"
+  },
+  {
+   "conf": 90,
+   "reason": "Attack on a commercial vessel in a conflict-prone region.",
+   "title": "Projectile Sets Vehicle Carrier Ablaze off UAE’s Fujairah, UKMTO Says"
   }
  ],
  "items": [
@@ -171,6 +176,118 @@
    "score": 20,
    "story": "local-fire-accident",
    "title": "1 injured, 4 pets killed after dog bed sparks Greenbush home fire",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "georgia-flooding-douglas",
+   "title": "This Is Getting Serious! Massive Flooding Sweeps Across Southern California as Emergency Crews Race to Save Residents California",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "georgia-flooding-douglas",
+   "title": "San Jose apartment evacuated as heavy rainfall floods several areas",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "none",
+   "title": "Dhaka-Bhanga Expressway returns to normal",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "georgia-flooding-douglas",
+   "title": "Think your car can handle California floodwaters? Think again",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "local-medical-emergency",
+   "title": "Creepy noise coming from 20ft underground storm drain leads to massive emergency response",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "none",
+   "title": "Fatal sand bin collapse in Alberta leads to sanction against retired Manitoba engineer",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "buzios-boat-accident",
+   "title": "Neymar Sends Private Jet and Helicopter for Teammate's Family",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "buzios-boat-accident",
+   "title": "‘I begged, I pleaded’: Wife of Brazilian footballer killed in tragic crash unleashes on captain",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "buzios-boat-accident",
+   "title": "Wife of tragic Brazilian footballer speaks out after deadly boat crash... as haunting video emerges",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "buzios-boat-accident",
+   "title": "Diógenes Vinicius’ wife recounts fatal boating accident",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "buzios-boat-accident",
+   "title": "Diogenes Vinicius' Wife Shares Heartbreaking Final Photos With Husband, Son After Fatal Boat Tragedy",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "buzios-boat-accident",
+   "title": "25-YO Diogenes Vinicius 'Couldn't Swim', Allegedly Drowned While Trying To Save His 11-Month-Old Son",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "buzios-boat-accident",
+   "title": "'We Didn’t Jump, We Were Thrown Into the Sea': Diogenes Vinicius' Wife Recounts Buzios Boat Accident",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "buzios-boat-accident",
+   "title": "Brazilian goalkeeper Diogenes Vinicius dies in tragic boat accident",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "buzios-boat-accident",
+   "title": "Santos goalkeeper's new video backs claim he could not swim",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "coast-guard-missing-person-search",
+   "title": "Body found in Carmel River as Monterey County sheriff searches for missing woman",
    "us": true
   }
  ],

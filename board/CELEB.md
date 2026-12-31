@@ -1,11 +1,11 @@
-# News board — Fri 01 Jan 00:40 Vilnius
+# News board — Fri 01 Jan 01:09 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## CELEB
-- **55** 🇺🇸 **Death of Peter Walker** — Peter Walker, an original Marlboro Man and actor, has died at the age of 99.
-  - Angle: Original Marlboro Man and Actor Peter Walker Dies at 99 · Show: photos of actor
-  - 36 outlets · first report 22 h ago · [news](https://news.google.com/rss/articles/CBMiakFVX3lxTE5KenhyVzdJLVRxUGRaWFdET25DVm9pTGpRaGpxMW9LeDk2ZHNIWkM0VE4yMHNlUmRJQUxiM01RaEFHYVpRZTkyNE01X3dwNHp1VlZ6R1FIdkFONGdzYnA4cWtEenMxekNaMnc?oc=5)
+- **55** 🇺🇸 **Death of Peter Walker** — Peter Walker, the original Marlboro Man and veteran actor, has died at the age of 99.
+  - Angle: Original 'Marlboro Man' and actor Peter Walker dies at 99 · Show: archival photos
+  - 46 outlets · first report 23 h ago · [news](https://news.google.com/rss/articles/CBMivgFBVV95cUxNcFFNZlV5R1pMVEprZ0ZXdWRxdjZlQ19uS0d6eGF2NkhESFM4MURmUDl2bGR2SGJ4dEJiUEFFODhyZUpMRGlESUNnTUhHNC1sV2J0cHgtYjVPUkpYWXpJWnp1REVpNGRuUGJnXzI3ZXpmUTlMa183WWhfYmJsYjBkLUpBcFNlVk03R19vZkZFaU11M1hBdUlKQ04xVjZfWDNZWkNHeDVMRHpGRmF2eWtZQ2FlWEl0LWx2elVPbUdR?oc=5)
 - **48** 📹 **Seyi Vibez concert tragedy** — Three people died in a stampede at a Seyi Vibez concert in Lagos, leading to a police manhunt for the singer.
   - Angle: Police launch manhunt for Afrobeats star Seyi Vibez after deadly concert · Show: photos · Next: arrest
   - 12 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPYkR5djR0SmY2WURwSmhyd0dxV0JmSF9Vbi1nWWU0NUM1TEtxdXNrTFRZTVBPNUdVTHhCakNqRkxBd0pMRnREV1k2ZVR0T3QzWTFBYmxuUExLZzB5WnA5ZWNpSDFobGRvUzVHUUJVRzJfSUZTTS1JdUlweHBEbFNFbmtvRmkxMjBwa2FCSThRUmpoQXVlOFg5WGp3dVhkbnNjMjYyYk1WOWEzTGJadDVJU0ZQR2FKd280eHNqUDN5cEJ2ejFEZnhCa2dSektOS0hq?oc=5)
