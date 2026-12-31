@@ -1,11 +1,11 @@
-# News board — Thu 31 Dec 13:28 Vilnius
+# News board — Thu 31 Dec 13:57 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## ANIMALS
 - **78** 🇺🇸 🎥 **Louisiana alligator attack** — A 27-year-old man was found dead in a Louisiana canal following a violent alligator attack captured on camera.
   - Angle: Man found dead in Louisiana canal after violent alligator attack caught on camera · Show: alligator attack footage · Next: investigation report
-  - 13 outlets · first report 36 h ago · YT best: WDSU 62K in 22.3h · [news](https://news.google.com/rss/articles/CBMisAFBVV95cUxPSVZkS3FJb0NGMFVlcV9iaWxjNzkzZjdvMTRvM2s5em1uR3JmbEY1dldmNU13MjBDTVIzVXZ1SXRzYnJfb1F4TWdYdkYwaUY0dWs2eG1GNnRERWlVQU1jMU50bFhnb0Z3TmZYaFV3YTF1QnFvcnIyQmx2Y1p4N2RoNWh2TWt2d29TWnJneWtTd1hUdUo1cjRJeF9Zd0tfUVFET3RZSlIwZmxWWFRTdld0NA?oc=5)
+  - 13 outlets · first report 37 h ago · YT best: WDSU 62K in 22.3h · [news](https://news.google.com/rss/articles/CBMisAFBVV95cUxPSVZkS3FJb0NGMFVlcV9iaWxjNzkzZjdvMTRvM2s5em1uR3JmbEY1dldmNU13MjBDTVIzVXZ1SXRzYnJfb1F4TWdYdkYwaUY0dWs2eG1GNnRERWlVQU1jMU50bFhnb0Z3TmZYaFV3YTF1QnFvcnIyQmx2Y1p4N2RoNWh2TWt2d29TWnJneWtTd1hUdUo1cjRJeF9Zd0tfUVFET3RZSlIwZmxWWFRTdld0NA?oc=5)
 - **56** 🇺🇸 🎥 **Florida bear theft** — A Florida bear was caught on camera stealing a 40lb bag of dog food from a front porch.
   - Angle: Florida bear caught on camera stealing dog food · Show: CCTV of bear
   - 3 outlets · first report 30 h ago · [news](https://news.google.com/rss/articles/CBMi1AFBVV95cUxORzRKOXBoSXZuQnVCSlNXTlVXMVFFVGw5U0ItcUtVbWlfblQycUJYVXJEUk01QU14aGZVTDVRaTV2QTBkLVhGcGFzNDE4aUhKNGtkSFpIWDdUM01rdkxCWVpkTFF3dWwxdnd0VjNRVGhNVjRFQWZuai1tUndXa3RDMnhMaHBoeEwyTXRla2ZwOE5EaENMUW4yZ0dfSGNpbDBfUnlsVjJaZXB6YmF5U3lGX3IxUG5KaXljeWRXRVFDNzNhUFhaLTUyc1ZnOFNDclN6RnFXSw?oc=5)

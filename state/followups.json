@@ -2651,6 +2651,29 @@
   "topic": "Boston Logan jet bridge collapse",
   "waves": []
  },
+ "brazil-goalkeeper-boat-tragedy": {
+  "added": "2026-12-31T11:57:39+00:00",
+  "first": "2026-12-30T06:05:06+00:00",
+  "last_check": "2026-12-31T11:57:39+00:00",
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTUlmZm5HSF9ndXFqS3g2bjhuc2dyS184eWhDYUU2ZlNLT3Z6OGZuekI5RG1GT0NYUF9DQkxIeERadDQ1a0N0VGRJY1pkVjF4NmFPSlV2cHJwU0lzRGZQRENtZW1XcUJRQUZoZ29UUF9VWV9YVHlSZ25PanVsUWFrbk5vcndyWDhpdUh2akxlQ2RITU9hekQzOFBmUDN2dWVjdlQxQS03YVVwZw?oc=5",
+  "next": "Official police investigation report on the cause of the capsizing",
+  "next_date": "2027-01-15",
+  "niche": "BOAT",
+  "one_line": "Santos goalkeeper Diógenes Vinicius, his mother, and his son died in a boat capsizing in Brazil.",
+  "topic": "Brazil boat accident",
+  "waves": [
+   {
+    "at": "2026-12-31T11:57:39+00:00",
+    "headline": "Brazilian goalkeeper Diógenes Vinicius, his baby son and mother die in boating accident",
+    "kind": "arrest",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdjNCLThYV25IcWI1d0Vtako2N0dBM2FHQ2I5VWRkbW5pN3RSZXJiakpvX3dHXzFpU19mV2RFc1VoZ2VsOWhhVFN6TjZQUXlzS196Um55Z0xMYTV2OFA0aWJfSm9YcHE4WVozT2FFSVIycmtra3QxcjBGckZiOUJYU1h3Zjhuczd3NmtQUGJsSU1tVGNjUV9CYXhQY2lBQWZIQ2pqNjBwZTFmakdKeG1sYkFfOW5aSmEzdnc?oc=5",
+    "outlets": 8,
+    "size": 8,
+    "tg": "2026-12-31T11:57:39+00:00",
+    "what": "The boat operator involved in the accident that killed Santos goalkeeper Diógenes Vinicius and three others has been arrested."
+   }
+  ]
+ },
  "brazilian-soccer-star-boat-accident": {
   "added": "2026-12-31T11:28:08+00:00",
   "first": "2026-12-30T04:43:00+00:00",
@@ -3515,6 +3538,18 @@
     "what": "Southern California police arrested a suspect following a laser strike incident targeting a police helicopter in the Inland Empire."
    }
   ]
+ },
+ "california-storm-flooding": {
+  "added": "2026-12-31T11:57:39+00:00",
+  "first": "2026-12-31T10:40:00+00:00",
+  "last_check": "2026-12-31T11:57:39+00:00",
+  "link": "https://www.nytimes.com/2026/12/31/climate/california-storm-sierra-snow.html",
+  "next": "peak storm impact",
+  "next_date": "2027-01-01",
+  "niche": "WEATHER",
+  "one_line": "A powerful winter storm is causing widespread flooding and blizzard conditions across California, forcing event postponements.",
+  "topic": "California winter storm",
+  "waves": []
  },
  "california-train-bridge-derailment": {
   "added": "2026-12-30T14:00:25+00:00",
@@ -5979,12 +6014,12 @@
   "added": "2026-12-31T05:08:02+00:00",
   "first": "2026-12-30T02:58:00+00:00",
   "last_check": "2026-12-31T05:08:02+00:00",
-  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxON1kxYTk5akRjUHByczMxWDFjY3dVS2tUZm5SVW1tbVM5ZjE5WDhkZWhjOWw0ZXVtaDFtbi1XT3V3V1p1aDE4djkwRHhtWmswSTZodzdxRHE3NjVPZlZEQjhhZDlWMGpiQmJyNnBHRnhXZXVMcGVnWGFzZmFHeU4tblpvV2hBemo5bFRrbzFNenFMUQ?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTUlmZm5HSF9ndXFqS3g2bjhuc2dyS184eWhDYUU2ZlNLT3Z6OGZuekI5RG1GT0NYUF9DQkxIeERadDQ1a0N0VGRJY1pkVjF4NmFPSlV2cHJwU0lzRGZQRENtZW1XcUJRQUZoZ29UUF9VWV9YVHlSZ25PanVsUWFrbk5vcndyWDhpdUh2akxlQ2RITU9hekQzOFBmUDN2dWVjdlQxQS03YVVwZw?oc=5",
   "next": "Official accident report",
   "next_date": "2027-01-15",
   "niche": "BOAT",
-  "one_line": "Video shows the boat carrying soccer star Diógenes Vinicius struggling in rough waters shortly before a fatal accident that killed his family.",
-  "topic": "Diógenes Vinicius boat accident",
+  "one_line": "Santos goalkeeper Diógenes Vinicius, his mother, and his 11-month-old son died after their boat capsized in Brazil.",
+  "topic": "Diógenes Vinicius boat tragedy",
   "waves": []
  },
  "dmv-nor-easter-outages": {
@@ -6386,7 +6421,7 @@
   "next": "official crash report",
   "next_date": "2027-01-30",
   "niche": "FLIGHT",
-  "one_line": "A military aircraft crashed into buildings near an airport in Ecuador, resulting in multiple fatalities.",
+  "one_line": "A military aircraft crashed into buildings in Ecuador during a landing attempt, resulting in at least two deaths.",
   "topic": "Ecuador military plane crash",
   "waves": [
    {
@@ -10599,12 +10634,12 @@
   "added": "2026-12-31T10:59:04+00:00",
   "first": "2026-12-25T15:58:14+00:00",
   "last_check": "2026-12-31T10:59:04+00:00",
-  "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5MZXZ5VmNzNHczS20wdnNWVUJ5MVpTMDhTemxGOVZOZkU2SFRFWVBNbWk3djF4Q2VRQWMydDhkcWtVb21fZ3MwNUxHMXFlN1JDanFIazlJM2ozdUxXQVE?oc=5",
-  "next": "recovery of bodies",
+  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQeC1kNFkxdDFIUy1kRTNNU3JGbl9ydUxqeUgwQWZBWFlBalMxTkROZ0NONEhTOTJkUU1XajZhdmtOQmVKQzVubHJ6bF9NX24zTVlhZ01Wd0x2YUptODh3amtoQnBId0Fkc3pzWWRSUHRJTXVEaVo3bjFMTm4yXzNWU2l4UVhRQQ?oc=5",
+  "next": "updated death toll",
   "next_date": "2027-01-01",
   "niche": "DISASTER",
-  "one_line": "At least 60 people are feared dead after an avalanche buried a remote village in Indian-administered Kashmir.",
-  "topic": "Kashmir avalanche",
+  "one_line": "An avalanche in Indian Kashmir has buried a remote village, with over 60 people feared dead.",
+  "topic": "Kashmir avalanche tragedy",
   "waves": [
    {
     "at": "2026-12-31T10:59:04+00:00",
@@ -10912,6 +10947,16 @@
   "niche": "ROAD",
   "one_line": "At least 12 people are injured after an LA Metro bus crashes into a utility pole in Silver Lake.",
   "topic": "LA Metro bus utility pole crash",
+  "waves": []
+ },
+ "la-restaurants-forced-to-close": {
+  "added": "2026-12-31T11:57:39+00:00",
+  "first": "2026-12-30T13:58:48+00:00",
+  "last_check": "2026-12-31T11:57:39+00:00",
+  "link": "https://youtu.be/cxnVhbR57_c",
+  "niche": "ENG",
+  "one_line": "Reports indicate that hundreds of restaurants in Los Angeles have been forced to close.",
+  "topic": "LA restaurants forced to close",
   "waves": []
  },
  "lagos-nipco-gas-plant-explosion": {
@@ -13081,12 +13126,12 @@
   "added": "2026-12-28T12:12:16+00:00",
   "first": "2026-12-25T07:43:14+00:00",
   "last_check": "2026-12-31T09:31:41+00:00",
-  "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPMzBKT3JBRWlfQ1VQenRNOGY3bno5RjY2Y0ZkVTdKMkhsTEVRZ3JqaUpPak8tempzWWpXUHpqQnNraHRKa012cVVVcGFiM1FZZUFhbHBGTnpaVVVNdkN1RXpYeHJ6QW11emh1b2NHS2UtSWlBY1J6MmxGbTFsTUloMGtfcWVGSzUwam01WTA4N01BNTZLWi1Sdnl0ODRuQkZPM3N0WFdZNW5WWmM2UVpyODdfcmcydWwxQldkYlJKS015S3BMX040dkVOaVhaM3I2UnJVdWhfX2wzZlZtTjFJ0gHkAUFVX3lxTE5fVEFOanJacFhpSzAzUjNJcWpybDh1YW5Gam90cHJPVTRtQnJYUHNYMEVzY1JsWWlhVU15bUdHa0VsN1hGaFQxQVZxYjZIaWVJOWxRWlBJck93ZTc5YXQxZzU4WDVtaGE3cElNaDIxdkJiNVNtc2QzR3hkdzVYMEhWSjNCUWVkRzBHc3JRMGcwYm45RWMwUDlaNEpibFlDcW14MzZES1U4R1V1RXc4eDZPU181SDRnRlh4cmpfQW9DZEY4ZVdjQmhFbEVGaHBneDgtSkRFRDJRdHNjOVJJNWlNVF9YNw?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBYYUJrN3NjZ2lnYUNhX3A5RE5jbHZGenZWS3VTVUViRS1zcWE1VnZmdFAtd0ZZaEFFZ3F0N0FUVllkSnFxakNxRkVIYjkyd2dJRWtWc1NTUlJqakJDZFE?oc=5",
   "next": "Further arrests and rescue updates",
   "next_date": "2027-01-02",
   "niche": "ENG",
-  "one_line": "The death toll from the Meghalaya coal mine blast has risen to 10 as two more bodies were identified.",
-  "topic": "Meghalaya coal mine blast",
+  "one_line": "The death toll from the Thlangmoui coal mine explosion in Meghalaya has risen to 12 as recovery efforts continue.",
+  "topic": "Meghalaya mine disaster",
   "waves": [
    {
     "at": "2026-12-28T12:41:19+00:00",
@@ -16018,7 +16063,7 @@
  "our-california-levee": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-12-01T00:00:00+00:00",
-  "last_check": "2026-12-31T05:37:30+00:00",
+  "last_check": "2026-12-31T11:57:39+00:00",
   "niche": "ENG",
   "one_line": "California levee broke during the record 2026 El Nino storms",
   "ours": true,
@@ -16079,7 +16124,7 @@
  "our-flagler-biplane": {
   "added": "2026-12-18T16:25:32+00:00",
   "first": "2026-12-01T00:00:00+00:00",
-  "last_check": "2026-12-31T05:37:30+00:00",
+  "last_check": "2026-12-31T11:57:39+00:00",
   "niche": "FLIGHT",
   "one_line": "biplane crashed upside down in the surf at Flagler Beach, Florida",
   "ours": true,
@@ -16243,7 +16288,7 @@
  "our-jeju-air-2216": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2024-12-29T00:00:00+00:00",
-  "last_check": "2026-12-31T05:37:30+00:00",
+  "last_check": "2026-12-31T11:57:39+00:00",
   "niche": "FLIGHT",
   "one_line": "Jeju Air flight 2216 belly landing and mound crash at Muan",
   "ours": true,
@@ -21562,8 +21607,8 @@
   "first": "2026-12-30T23:37:45+00:00",
   "last_check": "2026-12-31T11:28:08+00:00",
   "link": "https://www.foxnews.com/us/hazardous-materials-fire-texas-forces-evacuation-orders-black-smoke-fills-sky",
-  "next": "Official report on the cause of the fire and air quality assessment",
-  "next_date": "2027-01-05",
+  "next": "containment update",
+  "next_date": "2027-01-01",
   "niche": "DISASTER",
   "one_line": "A hazardous materials fire in Texas has forced evacuation orders as thick black smoke fills the sky.",
   "topic": "Texas hazardous materials fire",
@@ -21922,10 +21967,10 @@
   "first": "2026-12-30T20:18:10+00:00",
   "last_check": "2026-12-31T10:29:54+00:00",
   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMVh2ZkZqNXJtdnQzaDAybTAwMExMUGR3Mm5SMlR3Uml2a250TjZEU0tKVzBiUnkwV0RvalpSaFduRWRUZS04NmNYazZQRlFPSEN5amFMRGZmOURnaHpxSzRXNFJNSHItOUF0T1QwSkVPd3ZXbnJ0WGFKVE9ybXQzaHdSbVJXTGJpbmJWankxbC10LXB4Z05ReFBn?oc=5",
-  "next": "NTSB investigation findings",
+  "next": "NTSB preliminary report",
   "next_date": "2027-01-30",
   "niche": "FLIGHT",
-  "one_line": "A passenger was injured after a portable charger caught fire on a United Airlines flight, prompting an NTSB investigation.",
+  "one_line": "A passenger was burned after a charging device caught fire on a United Airlines flight at O'Hare Airport.",
   "topic": "United Airlines device fire",
   "waves": [
    {
