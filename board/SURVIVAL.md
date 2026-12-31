@@ -1,4 +1,4 @@
-# News board — Fri 01 Jan 01:09 Vilnius
+# News board — Fri 01 Jan 01:38 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -8,7 +8,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 4 outlets · first report 35 h ago · YT best: Siren Select 603 in 20.9h · [news](https://news.google.com/rss/articles/CBMif0FVX3lxTE92YldMMGFDbmFHLVpyQThOQVhoTHZUN2V4SndfYVVkT0pGNzRXLVFNOWFGNU9IYlhsNmpGd2NVYmcyY1REcGdtdmc0ZDNVc0docktnUmtDYWdGd2dlOEVodDNGMDNWOXA5ci0wRVhxLU94aEFwSy1zVXhhYVdDdmM?oc=5)
 - **56** 🇺🇸 📹 **American teen mountain rescue** — Three Royal Marines rescued an American teenager trapped on a mountain in Wales after hearing cries for help.
   - Angle: Royal Marines rescue delirious American teen trapped on Welsh mountain · Show: mountain rescue
-  - 7 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMiW0FVX3lxTE02Qy02OGRydmVuVkR6X2dxQ0gwTWxCNkMxc192aGVJemhCZ1RSSDBna3ZsYVQ1VUxCcF9zMExXNGxtcXBiREZfYUl5M2lGSlJIZVhyR1lmTWY2enM?oc=5)
+  - 7 outlets · first report 37 h ago · [news](https://news.google.com/rss/articles/CBMiW0FVX3lxTE02Qy02OGRydmVuVkR6X2dxQ0gwTWxCNkMxc192aGVJemhCZ1RSSDBna3ZsYVQ1VUxCcF9zMExXNGxtcXBiREZfYUl5M2lGSlJIZVhyR1lmTWY2enM?oc=5)
 - **56** 🇺🇸 🎥 **Everglades kayak rescue** — A Florida rescue team successfully hoisted two kayakers to safety after they were separated in the Everglades.
   - Angle: Florida rescue team hoists kayakers to safety in Everglades · Show: rescue footage
   - 4 outlets · first report 35 h ago · [news](https://news.google.com/rss/articles/CBMif0FVX3lxTE92YldMMGFDbmFHLVpyQThOQVhoTHZUN2V4SndfYVVkT0pGNzRXLVFNOWFGNU9IYlhsNmpGd2NVYmcyY1REcGdtdmc0ZDNVc0docktnUmtDYWdGd2dlOEVodDNGMDNWOXA5ci0wRVhxLU94aEFwSy1zVXhhYVdDdmM?oc=5)
@@ -17,22 +17,22 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 3 outlets · first report 41 h ago · [news](https://news.google.com/rss/articles/CBMi-gFBVV95cUxPSGZBbU1hcElXazhzZ0hieElMa2lLcXZUbkI1QWR3S0tnWEpMNHpMZGlLZkVyLXpfdl9qTl9PQVlYNHNKZnZvRjl2OVJ1bEUwb3dSbE1VMG1mSDNQZHkyY2NNcmxTeGFMdlVwbUNHOTVIR1IxMEwtWDBkdTYyZHR5RkNRYUVaX01sNWVzS0FoREVuSzhYNmxLbTN5MDlSaTFMclo5Y1p6WFV3bGNtbW1DYW9RMzA3TFEtaXdJMjVEMlhBVG1jNGZtNFNPQzBVWm5vaVJqYllzZGRQanpxdUxMYTJqU0tNUUVfZjNrZUpyMlNnc1dQaWNoVGVR?oc=5)
 - **56** 🇺🇸 📹 **Mountain rescue** — Off-duty Royal Marines rescued an American teenager trapped on a mountain in Wales.
   - Angle: Royal Marines rescue American teen trapped on Welsh mountain · Show: mountain rescue footage
-  - 6 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMixAFBVV95cUxNYzQ4aTdiUXc0QkZLMXNMWUVLU3AyTE1TaEt6dFRFeDc2MVdtNG5RUzJBc1V4ZTRfTFNCcnNsckNINDdrdmVSNTVlQXlMV1lZdTBrRE44MldrbnNkbVZ2ZHhsTTMzUXNrLXUyNFlPWk91V1BCTU91VmFhV3ZzRXU5bktYWTB1YUFUV204emozbEJacG5ELVRGMWNtdDhvVlhuWGhUOXhjU252NjJfYXJSTEFGUUY3RGhnMWVBSml3Vjl1TTY3?oc=5)
+  - 6 outlets · first report 37 h ago · [news](https://news.google.com/rss/articles/CBMixAFBVV95cUxNYzQ4aTdiUXc0QkZLMXNMWUVLU3AyTE1TaEt6dFRFeDc2MVdtNG5RUzJBc1V4ZTRfTFNCcnNsckNINDdrdmVSNTVlQXlMV1lZdTBrRE44MldrbnNkbVZ2ZHhsTTMzUXNrLXUyNFlPWk91V1BCTU91VmFhV3ZzRXU5bktYWTB1YUFUV204emozbEJacG5ELVRGMWNtdDhvVlhuWGhUOXhjU252NjJfYXJSTEFGUUY3RGhnMWVBSml3Vjl1TTY3?oc=5)
 - **56** 🇺🇸 📹 **American teen rescue Wales** — Off-duty Royal Marines rescued an American teenager who was trapped and delirious on a mountain in Snowdonia, Wales.
   - Angle: Royal Marines rescue American teenager trapped on Welsh mountain · Show: rescue footage
-  - 7 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMixAFBVV95cUxNYzQ4aTdiUXc0QkZLMXNMWUVLU3AyTE1TaEt6dFRFeDc2MVdtNG5RUzJBc1V4ZTRfTFNCcnNsckNINDdrdmVSNTVlQXlMV1lZdTBrRE44MldrbnNkbVZ2ZHhsTTMzUXNrLXUyNFlPWk91V1BCTU91VmFhV3ZzRXU5bktYWTB1YUFUV204emozbEJacG5ELVRGMWNtdDhvVlhuWGhUOXhjU252NjJfYXJSTEFGUUY3RGhnMWVBSml3Vjl1TTY3?oc=5)
+  - 7 outlets · first report 37 h ago · [news](https://news.google.com/rss/articles/CBMixAFBVV95cUxNYzQ4aTdiUXc0QkZLMXNMWUVLU3AyTE1TaEt6dFRFeDc2MVdtNG5RUzJBc1V4ZTRfTFNCcnNsckNINDdrdmVSNTVlQXlMV1lZdTBrRE44MldrbnNkbVZ2ZHhsTTMzUXNrLXUyNFlPWk91V1BCTU91VmFhV3ZzRXU5bktYWTB1YUFUV204emozbEJacG5ELVRGMWNtdDhvVlhuWGhUOXhjU252NjJfYXJSTEFGUUY3RGhnMWVBSml3Vjl1TTY3?oc=5)
 - **56** 🇺🇸 📹 **Tryfan mountain rescue** — Off-duty Royal Marines rescued an American teenager who was trapped and delirious on a mountain in Wales.
   - Angle: Royal Marines rescue American teenager trapped on Welsh mountain · Show: mountain rescue footage
-  - 6 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMixAFBVV95cUxNYzQ4aTdiUXc0QkZLMXNMWUVLU3AyTE1TaEt6dFRFeDc2MVdtNG5RUzJBc1V4ZTRfTFNCcnNsckNINDdrdmVSNTVlQXlMV1lZdTBrRE44MldrbnNkbVZ2ZHhsTTMzUXNrLXUyNFlPWk91V1BCTU91VmFhV3ZzRXU5bktYWTB1YUFUV204emozbEJacG5ELVRGMWNtdDhvVlhuWGhUOXhjU252NjJfYXJSTEFGUUY3RGhnMWVBSml3Vjl1TTY3?oc=5)
+  - 6 outlets · first report 37 h ago · [news](https://news.google.com/rss/articles/CBMixAFBVV95cUxNYzQ4aTdiUXc0QkZLMXNMWUVLU3AyTE1TaEt6dFRFeDc2MVdtNG5RUzJBc1V4ZTRfTFNCcnNsckNINDdrdmVSNTVlQXlMV1lZdTBrRE44MldrbnNkbVZ2ZHhsTTMzUXNrLXUyNFlPWk91V1BCTU91VmFhV3ZzRXU5bktYWTB1YUFUV204emozbEJacG5ELVRGMWNtdDhvVlhuWGhUOXhjU252NjJfYXJSTEFGUUY3RGhnMWVBSml3Vjl1TTY3?oc=5)
 - **51** 🇺🇸 **American teen mountain rescue** — An American teenager was rescued from a mountain in Wales after Royal Marines heard his cries for help.
   - Angle: American teen rescued from Welsh mountain by Royal Marines · Show: mountain rescue photos
-  - 8 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMiW0FVX3lxTE02Qy02OGRydmVuVkR6X2dxQ0gwTWxCNkMxc192aGVJemhCZ1RSSDBna3ZsYVQ1VUxCcF9zMExXNGxtcXBiREZfYUl5M2lGSlJIZVhyR1lmTWY2enM?oc=5)
+  - 8 outlets · first report 37 h ago · [news](https://news.google.com/rss/articles/CBMiW0FVX3lxTE02Qy02OGRydmVuVkR6X2dxQ0gwTWxCNkMxc192aGVJemhCZ1RSSDBna3ZsYVQ1VUxCcF9zMExXNGxtcXBiREZfYUl5M2lGSlJIZVhyR1lmTWY2enM?oc=5)
 - **50** 🇺🇸 📹 **Kayak capsizing rescue** — A father and three children were rescued after their kayaks capsized at sea.
   - Angle: Father and three children rescued after kayaks capsize at sea · Show: rescue footage
   - 2 outlets · first report 41 h ago · [news](https://news.google.com/rss/articles/CBMi_wFBVV95cUxQdnZ1TGhya01GbWhWb0xxT3JsbTBmVHNVMjNqanppNnJzOGluakw4VUdqMDlLZC1RcVlmSmpyLXBNeDEzdExjSHYtazhma2ZiVXlhRHVVQllsN0FBdzdnYTNqSEJlS1hVdGdld3lhRjQ3U3NmaDRqaU9lUXBhd3Y5WmlJa21DanlxVDVzT2gyVEpFYzJEc05hRmI4dHJIMGNiRF8wMDhsd2RFb1dMeGM5ZHNDRXdGTTZqTjFCdFBXeUVpclJIdFpNdUF5T041d2oxNEJYR3JzbEQ0Z0l3Z3FyLXYwaVVDVi1BLWNqamh2cHR1eGlFUUluam1kM3ZXS0XSAYQCQVVfeXFMT0dKQkJJZkpMWnJtdW54TC1MTHE1R2FrX2lSUGl0TFI2LWs0azk3YTlhNEZBeGJSX0dmelNYX0d0aTlJNXpwZ0RubVVmcXp2M0RKTm9mR0hTcWR0TlZjNFFFaDR4V2pKSzRWX25ZOE10ME5yWVFNWFBGSjlKTl9LeGlad1JvME9IWWZLam9kenc0NDVWTFJZaHpIZGVTa04tdGUxSjU0Ui1QM2FGWlViUVdMTl9jY0R5QXoxa0NHV3M5RDN5VVBLMU1FQjhMUVFrU2JLWGljTlJrVXdBNmhmXzkwQUl0TTNBUmc2Y0Z1RTA5YVFZRUFSb0cxU2lmcm9nU0c4V1U?oc=5)
 - **43** **Royal Marines mountain rescue** — Off-duty Royal Marines rescued a trapped American teenager from a mountain in Snowdonia, Wales.
   - Angle: Royal Marines Rescue American Teenager Trapped on Welsh Mountain · Show: rescue photos
-  - 6 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMixAFBVV95cUxNYzQ4aTdiUXc0QkZLMXNMWUVLU3AyTE1TaEt6dFRFeDc2MVdtNG5RUzJBc1V4ZTRfTFNCcnNsckNINDdrdmVSNTVlQXlMV1lZdTBrRE44MldrbnNkbVZ2ZHhsTTMzUXNrLXUyNFlPWk91V1BCTU91VmFhV3ZzRXU5bktYWTB1YUFUV204emozbEJacG5ELVRGMWNtdDhvVlhuWGhUOXhjU252NjJfYXJSTEFGUUY3RGhnMWVBSml3Vjl1TTY3?oc=5)
+  - 6 outlets · first report 37 h ago · [news](https://news.google.com/rss/articles/CBMixAFBVV95cUxNYzQ4aTdiUXc0QkZLMXNMWUVLU3AyTE1TaEt6dFRFeDc2MVdtNG5RUzJBc1V4ZTRfTFNCcnNsckNINDdrdmVSNTVlQXlMV1lZdTBrRE44MldrbnNkbVZ2ZHhsTTMzUXNrLXUyNFlPWk91V1BCTU91VmFhV3ZzRXU5bktYWTB1YUFUV204emozbEJacG5ELVRGMWNtdDhvVlhuWGhUOXhjU252NjJfYXJSTEFGUUY3RGhnMWVBSml3Vjl1TTY3?oc=5)
 - **42** 📹 **Mountain rescue** — Off-duty Royal Marines rescued an American teenager who became trapped and delirious on Tryfan mountain in Wales.
   - Angle: Royal Marines Rescue Trapped American Teenager on Welsh Mountain · Show: mountain rescue scene
-  - 7 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMiW0FVX3lxTE02Qy02OGRydmVuVkR6X2dxQ0gwTWxCNkMxc192aGVJemhCZ1RSSDBna3ZsYVQ1VUxCcF9zMExXNGxtcXBiREZfYUl5M2lGSlJIZVhyR1lmTWY2enM?oc=5)
+  - 7 outlets · first report 37 h ago · [news](https://news.google.com/rss/articles/CBMiW0FVX3lxTE02Qy02OGRydmVuVkR6X2dxQ0gwTWxCNkMxc192aGVJemhCZ1RSSDBna3ZsYVQ1VUxCcF9zMExXNGxtcXBiREZfYUl5M2lGSlJIZVhyR1lmTWY2enM?oc=5)
