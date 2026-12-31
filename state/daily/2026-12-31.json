@@ -1,5 +1,5 @@
 {
- "ai_calls": 92,
+ "ai_calls": 93,
  "alerts": [],
  "blocked": [
   {
@@ -146,6 +146,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Oil tankers in the Hormuz Strait.. Iran announces the collision of 3 ships with mines amid escalating maritime tension"
+  },
+  {
+   "conf": 90,
+   "reason": "Potential military strikes on Iran involve naval assets and regional conflict.",
+   "title": "Trump weighs new strikes on Iran in high-level national security talks"
   }
  ],
  "items": [
