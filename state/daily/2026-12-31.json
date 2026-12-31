@@ -1,5 +1,5 @@
 {
- "ai_calls": 111,
+ "ai_calls": 112,
  "alerts": [],
  "blocked": [
   {
@@ -1993,6 +1993,20 @@
    "score": 65,
    "story": "indonesia-maritime-accidents",
    "title": "Grounded ferry refloated off Lampung, Indonesia; all 300 passengers safe",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "jeju-tanker-spill",
+   "title": "Oil Reaches Jeju's Haengwon-ri, Threatening Water for Olive Flounder Farms",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 70,
+   "story": "parana-bridge-allision",
+   "title": "Bridge Over Parana River Takes Third Barge Hit in Three Months",
    "us": false
   }
  ],

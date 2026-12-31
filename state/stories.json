@@ -1486,34 +1486,6 @@
   "topic": "Capsized diesel tanker tow",
   "us": true
  },
- "cardiff-residential-fire-safety": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -64,
-  "first_seen": "2026-12-24T08:08:39+00:00",
-  "headlines": [
-   "Cardiff Council approves fire safety works for well-known residential development"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-24T08:08:39+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOUTVTSGgzTlBlWm5FaG91ZkFOLTJwMFhZMktQVEpYWmdteXhpYkpjSnhqd01WRXE4V3AtdllIUjZpVGxBcVo2YktEOTlmUzZMX04xTU10TTRKdkRhb3dob3J0dXJ3cUNNX1VDYWR2TEpWd3Y0ZjNKYUZhSzdmUmMtXzFyUFR3QlVBSDlhQ1BMSjdJRjlselo2czlWclZQU0c0cVZ0Y3BxQWhNNmpIVm95OTRWSlMwQ0VkNVdJdzFEWGVFUWFvUWs3Q0NpUlF0Rzl0?oc=5",
-   "published": "2026-12-23T14:29:40+00:00",
-   "title": "Cardiff Council approves fire safety works for well-known residential development"
-  },
-  "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOUTVTSGgzTlBlWm5FaG91ZkFOLTJwMFhZMktQVEpYWmdteXhpYkpjSnhqd01WRXE4V3AtdllIUjZpVGxBcVo2YktEOTlmUzZMX04xTU10TTRKdkRhb3dob3J0dXJ3cUNNX1VDYWR2TEpWd3Y0ZjNKYUZhSzdmUmMtXzFyUFR3QlVBSDlhQ1BMSjdJRjlselo2czlWclZQU0c0cVZ0Y3BxQWhNNmpIVm95OTRWSlMwQ0VkNVdJdzFEWGVFUWFvUWs3Q0NpUlF0Rzl0?oc=5",
-  "names": [],
-  "one_line": "Cardiff Council approved essential fire safety improvement works for a residential development.",
-  "recent": [],
-  "score": 0,
-  "sources": [
-   "Herald.Wales"
-  ],
-  "title": "Cardiff Council approves fire safety works for well-known residential development",
-  "topic": "Cardiff residential fire safety",
-  "us": false
- },
  "cargo-ship-aground-istanbul": {
   "alerted": null,
   "big_sent": false,
@@ -5272,25 +5244,25 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-31T07:05:42+00:00",
+  "brk_at": "2026-12-31T08:13:34+00:00",
   "brk_score": 65,
   "checked_old": null,
   "eff": 65,
   "first_seen": "2026-12-30T12:23:29+00:00",
   "headlines": [
-   "South Korea Allocates 700 Million Won for Tanker Oil Spill Recovery",
    "They Said the Risk of Major Pollution Was Low; Oil from Jindo Hits Jeju Island, About 100 km Away",
    "Jeju races to clear oil before high winds",
    "Interior Ministry to Provide 700 Million Won in Disaster Grants to South Jeolla-Gwangju, Jeju After 'D.L. Amber' Oil Spill",
    "Major Cleanup Effort Underway to Combat Oil Spill on South Korea's Jeju Island, a Popular Vacation Destination",
-   "Ship Collision Oil Spill Spreads to Jeju's Pristine Tourist Island of Udo"
+   "Ship Collision Oil Spill Spreads to Jeju's Pristine Tourist Island of Udo",
+   "Oil Reaches Jeju's Haengwon-ri, Threatening Water for Olive Flounder Farms"
   ],
   "hot": null,
-  "last_seen": "2026-12-31T07:05:42+00:00",
+  "last_seen": "2026-12-31T08:13:34+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE13QmNsMDRVQ201QzJQelBmNEVUNFdVZDNkRDVvYUE2eFNWZW5Gb0lNZW1nUHoyWjNfbnJRQWRXelNLWTRfQ0ZqVFBVaDRVWEpQWUE?oc=5",
-   "published": "2026-12-31T06:53:47+00:00",
-   "title": "Ship Collision Oil Spill Spreads to Jeju's Pristine Tourist Island of Udo"
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1qYkRSeGtlaU9uc3VrNzBfUEE3NEpLVlhVWXAtNHBUaEZuSE0yQnpITXl2VDB4cWdyYWVDUG5iaGlHSWJTNEdyLS1XTFh0VDdqNXBFdEU2Y3A?oc=5",
+   "published": "2026-12-31T07:39:41+00:00",
+   "title": "Oil Reaches Jeju's Haengwon-ri, Threatening Water for Olive Flounder Farms"
   },
   "link": "https://www.marineinsight.com/jeju-oil-spill-washes-ashore-tanker-collision/?utm_source=rss&utm_medium=rss&utm_campaign=jeju-oil-spill-washes-ashore-tanker-collision",
   "names": [
@@ -5306,11 +5278,6 @@
    {
     "published": "2026-12-31T02:10:20+00:00",
     "source": "Yonhap News Agency",
-    "trade": false
-   },
-   {
-    "published": "2026-12-30T19:38:39+00:00",
-    "source": "조선일보",
     "trade": false
    },
    {
@@ -5341,6 +5308,11 @@
    {
     "published": "2026-12-31T06:53:47+00:00",
     "source": "매일경제",
+    "trade": false
+   },
+   {
+    "published": "2026-12-31T07:39:41+00:00",
+    "source": "파이낸셜뉴스",
     "trade": false
    }
   ],
@@ -8224,8 +8196,8 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-29T12:26:18+00:00",
-  "brk_score": 65,
+  "brk_at": "2026-12-31T08:13:34+00:00",
+  "brk_score": 70,
   "checked_old": null,
   "eff": 52,
   "first_seen": "2026-12-28T22:07:33+00:00",
@@ -8233,42 +8205,33 @@
    "Bridge Over Parana River Hit By Barge Tow for Second Time in Three Months",
    "Barge convoy strikes bridge on Paraná River disrupting navigation",
    "56 Vessels Reportedly Stranded In Argentina After Barge Hits Bridge Pier On Paraná River",
-   "Barge Carrying Over 2,900 Tonnes Of Iron Ore Sinks After Convoy Hits Bridge In Paraguay"
+   "Barge Carrying Over 2,900 Tonnes Of Iron Ore Sinks After Convoy Hits Bridge In Paraguay",
+   "Bridge Over Parana River Takes Third Barge Hit in Three Months"
   ],
   "hot": null,
-  "last_seen": "2026-12-29T12:26:18+00:00",
+  "last_seen": "2026-12-31T08:13:34+00:00",
   "latest": {
-   "link": "https://www.marineinsight.com/iron-ore-barge-sinks-paraguay-bridge/?utm_source=rss&utm_medium=rss&utm_campaign=iron-ore-barge-sinks-paraguay-bridge",
-   "published": "2026-12-29T11:40:15+00:00",
-   "title": "Barge Carrying Over 2,900 Tonnes Of Iron Ore Sinks After Convoy Hits Bridge In Paraguay"
+   "link": "https://maritime-executive.com/article/bridge-over-argentina-s-parana-river-takes-third-barge-hit-in-three-months",
+   "published": "2026-12-31T04:06:00+00:00",
+   "title": "Bridge Over Parana River Takes Third Barge Hit in Three Months"
   },
-  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSGZ3cFBkN0lYOWlva204ajItRlJPbnVtZFRJTG8zd3VkRy1mTG5HWmJuSnlWMjVOakhzYllsMGx0UTZGc3U0SlJxeU9tZzZac2dUMXNRNzBDRzVyRkQ2cHFZVkNwLWY3VjNmRkticzgxdU9CckhlOGNyVUxMSS1rR2ZKT21MWmhVSTkyOGl4NW5kNmc?oc=5",
+  "link": "https://maritime-executive.com/article/bridge-over-argentina-s-parana-river-takes-third-barge-hit-in-three-months",
   "names": [],
-  "one_line": "A barge convoy struck a bridge on the Paraná River, disrupting navigation.",
+  "one_line": "A barge has struck a highway bridge over the Parana River for the third time in three months.",
   "recent": [
    {
-    "published": "2026-12-29T11:02:50+00:00",
-    "source": "safety4sea",
-    "trade": false
-   },
-   {
-    "published": "2026-12-29T11:24:07+00:00",
-    "source": "Marine Insight",
-    "trade": false
-   },
-   {
-    "published": "2026-12-29T11:40:15+00:00",
-    "source": "Marine Insight",
+    "published": "2026-12-31T04:06:00+00:00",
+    "source": "The Maritime Executive",
     "trade": true
    }
   ],
-  "score": 65,
+  "score": 70,
   "sources": [
    "The Maritime Executive",
    "safety4sea",
    "Marine Insight"
   ],
-  "title": "Barge convoy strikes bridge on Paraná River disrupting navigation",
+  "title": "Bridge Over Parana River Takes Third Barge Hit in Three Months",
   "topic": "Parana bridge allision",
   "us": false
  },
