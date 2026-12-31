@@ -1,5 +1,5 @@
 {
- "ai_calls": 200,
+ "ai_calls": 202,
  "alerts": [],
  "blocked": [
   {
@@ -296,6 +296,11 @@
    "conf": 100,
    "reason": "Cruise itinerary change directly caused by US military strikes.",
    "title": "MSC Seaside cancels Jamaica call following USA strikes on Cuba"
+  },
+  {
+   "conf": 100,
+   "reason": "Ship is sanctioned by the US and UK due to links with the Russian military and ongoing conflict.",
+   "title": "Sanctioned Russian Cargo Ship Heads into the Med"
   }
  ],
  "items": [
@@ -3119,6 +3124,27 @@
    "story": "aviation-accident-report",
    "title": "NTSB Investigates Charger Fire on United Flight at O’Hare",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "highway-accident",
+   "title": "First Alert Traffic: North, south lanes of I-285 closed due to major vehicle fire",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "history-trivia-list",
+   "title": "New Year's Eve in San Diego 1979",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "history-trivia-list",
+   "title": "The ghost ship that returned from the dead",
+   "us": false
   }
  ],
  "morning_sent": true,
