@@ -2226,15 +2226,15 @@
   "eff": 50,
   "first_seen": "2026-12-28T21:38:16+00:00",
   "headlines": [
-   "Flooding risk lingers, warnings continue",
    "Hawaii Pau Riders await Rose Parade decision amid storm",
    "Big storm is heading toward San Diego. What local spots already have major weather damage",
    "More than 4,500 remain without power in Randolph County",
    "Tracking the Northern California winter storm",
-   "Blizzard conditionas making the Sierra miserable | California Storm"
+   "Blizzard conditionas making the Sierra miserable | California Storm",
+   "TILLAMOOK COUNTY EMERGENCY MANAGEMENT ADVISORY: Coastal Flood Advisory from 04:00AM until 11:00AM Thursday, Dec. 31"
   ],
   "hot": null,
-  "last_seen": "2026-12-31T20:52:26+00:00",
+  "last_seen": "2026-12-31T21:22:14+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaWdmOGozR0UwX3NkUlpNZkVLcGVRR091M2U2ZlVXdGRBYjg5R1A2SVdLV1VFdVVzRlR0XzEwSXFuSEJvaThZWm9KMHJEWjlnQV9ZSW5lbl9CNUlsY0VVWE12R2VfSVRJUFl1S2J2amY0bnhTZHBCNTNPcWtPdzVWMzlfRlpnd0JmZ1N0am5IR3V4N2Nwd1pnTEl1SEpIbXZoTUphcE1lanVvVjQtTWN2Uk9Bc2dBZHVYd3c?oc=5",
    "published": "2026-12-31T19:56:23+00:00",
@@ -4082,20 +4082,20 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-31T20:42:40+00:00",
+  "brk_at": "2026-12-31T21:22:14+00:00",
   "brk_score": 45,
   "eff": 45,
   "first_seen": "2026-12-24T05:32:48+00:00",
   "headlines": [
-   "Carmel marching band will still perform in Rose Bowl Parade despite delays",
    "'Stay at home': Drivers share their experiences on Interstate 80 during blizzard-like conditions",
    "Flooding covers Highway 101 in San Jose",
    "Ferndale Man Dies Following Two-Vehicle Crash on Guide Meridian in Whatcom County",
    "Man killed in single-vehicle crash on northeastern Alberta highway",
-   "Police Seek Dash Cam Footage After Passenger, 27, Dies Hours After Landover Crash; Driver Remains Hospitalized"
+   "Police Seek Dash Cam Footage After Passenger, 27, Dies Hours After Landover Crash; Driver Remains Hospitalized",
+   "Head-on interstate collision kills 2, closes highway for hours in Rutherford County"
   ],
   "hot": null,
-  "last_seen": "2026-12-31T20:42:40+00:00",
+  "last_seen": "2026-12-31T21:22:14+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNMVFDbkI0ZFZSeDFNS2VBbHFfT1VJb19UMzVYYVFfdUFMbWNSeV9iMEtVYlN5RmZqYmZNOGVTTEJpcDd3OE1wdEVoWjFZSnVhZE45dlZYUHBLZF9sSW5tU3M2Ri14YUtyZWNzUEp5bmdvckhoVG5OQnhXYVZXd3JtRHNPWjBubVhWbUxsM0FfS3UyVjdwa2U4bkNaZUFzWVl2V3NmUGtJamQxeXF6NkRTRFh1Q3VmaHp3aVJRaDJVMVNVUHhkdklnNWVNUzF0bUVLUG9PUFdTVzhYenZwUF9iVU9OQjBRaWc?oc=5",
    "published": "2026-12-31T19:36:09+00:00",
@@ -4113,11 +4113,6 @@
     "trade": false
    },
    {
-    "published": "2026-12-31T09:00:00+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   },
-   {
     "published": "2026-12-31T13:50:32+00:00",
     "source": "NewsBreak: Local News & Alerts",
     "trade": false
@@ -4129,6 +4124,11 @@
    },
    {
     "published": "2026-12-31T19:36:09+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   },
+   {
+    "published": "2026-12-31T19:14:14+00:00",
     "source": "NewsBreak: Local News & Alerts",
     "trade": false
    }

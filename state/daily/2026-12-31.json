@@ -1,5 +1,5 @@
 {
- "ai_calls": 270,
+ "ai_calls": 271,
  "alerts": [],
  "blocked": [
   {
@@ -441,6 +441,11 @@
    "conf": 90,
    "reason": "US Navy operations in a conflict-adjacent region",
    "title": "13th MEU | MARCENT Visits USS Makin Island on Christmas [Image 12 of 34]"
+  },
+  {
+   "conf": 90,
+   "reason": "US military strike on Cuba and subsequent regional security warning.",
+   "title": "After Cuba Strike, US Issues Regionwide Warning"
   }
  ],
  "items": [
@@ -3970,6 +3975,20 @@
    "score": 60,
    "story": "schooner-roseway-water-ingress",
    "title": "Coast Guard safely removes oil from Roseway schooner; ship still grounded off Maine coast",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "highway-accident",
+   "title": "Head-on interstate collision kills 2, closes highway for hours in Rutherford County",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "coastal-storm-hampton-roads",
+   "title": "TILLAMOOK COUNTY EMERGENCY MANAGEMENT ADVISORY: Coastal Flood Advisory from 04:00AM until 11:00AM Thursday, Dec. 31",
    "us": true
   }
  ],
