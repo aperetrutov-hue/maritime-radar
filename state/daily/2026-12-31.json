@@ -1,5 +1,5 @@
 {
- "ai_calls": 91,
+ "ai_calls": 92,
  "alerts": [],
  "blocked": [
   {
@@ -1935,7 +1935,7 @@
    "us": false
   }
  ],
- "morning_sent": false,
+ "morning_sent": true,
  "world_sent": [
   "canton-small-plane-crash",
   "ecuador-military-plane-crash",
