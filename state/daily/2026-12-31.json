@@ -1,5 +1,5 @@
 {
- "ai_calls": 224,
+ "ai_calls": 228,
  "alerts": [],
  "blocked": [
   {
@@ -331,6 +331,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Houthis Lay Naval Mines in Southern Red Sea"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Coalition flags new Red Sea hazard as Houthis deploy drifting naval mines"
   }
  ],
  "items": [
