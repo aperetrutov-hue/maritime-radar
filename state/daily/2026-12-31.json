@@ -1,5 +1,5 @@
 {
- "ai_calls": 75,
+ "ai_calls": 76,
  "alerts": [],
  "blocked": [
   {
@@ -131,6 +131,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Vehicle Carrier Struck in Gulf of Oman Hours After UKMTO’s Tanker Report in the Strait of Hormuz"
+  },
+  {
+   "conf": 80,
+   "reason": "Military submarine procurement.",
+   "title": "Hyundai Pitches Hydrogen Transport Tied to Canada Submarine Bid"
   }
  ],
  "items": [
@@ -1686,6 +1691,41 @@
    "score": 30,
    "story": "maritime-tech-research",
    "title": "Samudrayaan Mission",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "jeju-tanker-spill",
+   "title": "They Said the Risk of Major Pollution Was Low; Oil from Jindo Hits Jeju Island, About 100 km Away",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "ancient-shipwreck-discovery",
+   "title": "Nearly 150-Year-Old Shipwreck Found With Its Masts and Rigging Still Intact",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "somali-piracy-resurgence",
+   "title": "Somali pirates hijack fishing vessel off Somalia",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "none",
+   "title": "Danish navy vessel arrives in Lerwick",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "abandoned-ship-wages",
+   "title": "22 crew stranded in Kenya after detention of bulker over fuel debt",
    "us": false
   }
  ],
