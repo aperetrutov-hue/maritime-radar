@@ -1,5 +1,5 @@
 {
- "ai_calls": 116,
+ "ai_calls": 117,
  "alerts": [],
  "blocked": [
   {
@@ -156,6 +156,16 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Excelerate to deploy two FSRUs in succession at Colombia's Puerto Bahia LNG terminal"
+  },
+  {
+   "conf": 100,
+   "reason": "Military strikes in active conflict zone",
+   "title": "At Least 19 Dead After Ukraine Strikes Kursk Region"
+  },
+  {
+   "conf": 100,
+   "reason": "Ongoing military conflict",
+   "title": "New Year truce begins hours after strikes kill 15 in Russia and eight in Ukraine"
   }
  ],
  "items": [
@@ -2012,6 +2022,139 @@
    "score": 70,
    "story": "parana-bridge-allision",
    "title": "Bridge Over Parana River Takes Third Barge Hit in Three Months",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "aviation-accident-report",
+   "title": "When will we know what caused the Gardner, Kansas plane crash? What happens next in the investigation",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "highway-accident",
+   "title": "Car and tanker truck crash on I-80 to I-580 ramp, Albany CA",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "aviation-accident-report",
+   "title": "Series of plane incidents across U.S. cause chaos",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "none",
+   "title": "Why was Gaillard Cut widened to allow two-way ship traffic?",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "buzios-boat-accident",
+   "title": "Santos goalkeeper Diogenes Vinicius dies in tragic boat accident",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 80,
+   "story": "buzios-boat-accident",
+   "title": "Diógenes Vinicius’s wife recounts fatal boating accident: “We were thrown into the sea”",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 80,
+   "story": "buzios-boat-accident",
+   "title": "Wife of Footballer Diogenes Issues Strong Statement After Devastating Boat Crash",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 80,
+   "story": "buzios-boat-accident",
+   "title": "Diogenes' wife describes Buzios accident: we were thrown overboard",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "buzios-boat-accident",
+   "title": "Footballer dead in boat tragedy tried to save baby but didn’t know how to swim",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "murray-river-boat-capsizing",
+   "title": "Why Jarman Impey’s sudden death stings so much",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "buzios-boat-accident",
+   "title": "Real Madrid expresses its sorrow over the tragic death of Diógenes Vinicius da Silva, Santos goalkeeper, and part of his family",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "kairos-tanker-grounding-sozopol",
+   "title": "Emergency salvage of tanker Kairos near Sozopol being prepared (updated)",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "underwater-drone-tech",
+   "title": "ACUA Secures $1M Program to Integrate Counter-Drone Defense on USVs",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "none",
+   "title": "TT-Line Fully Replaces Fossil LNG with Bio-LNG on Two Vessels",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "environmental-pollution-report",
+   "title": "Eyesea Launches Platform Connecting Pollution Monitoring with Action",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "none",
+   "title": "Council: Kandoodhoo chilli supply to Male' dropped from six tonnes to 500kg",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "none",
+   "title": "At least 23 killed, 25 injured in tourist bus accident in Türkiye",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "titanic-historical-reference",
+   "title": "29 Years Later, Titanic Loses Its Top 10 Spot To Marvel's Avengers: Doomsday",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "none",
+   "title": "How many people died in the sinking of the Estonia ferry?",
    "us": false
   }
  ],
