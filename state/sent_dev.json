@@ -8345,5 +8345,35 @@
    "resulting"
   ],
   "what": "A military aircraft crashed into buildings near Cuenca airport in Ecuador, resulting in fatalities and injuries."
+ },
+ {
+  "alts": [],
+  "at": "2026-12-31T03:11:27+00:00",
+  "id": [
+   "canton",
+   "michigan"
+  ],
+  "key": "canton-plane-crash",
+  "kind": "event",
+  "niche": "FLIGHT",
+  "src": "first",
+  "tid": [
+   "canton",
+   "michigan"
+  ],
+  "tk": [
+   "29",
+   "busy",
+   "capturing",
+   "incident",
+   "intersection",
+   "landing",
+   "small",
+   "surveillance",
+   "survived",
+   "video",
+   "year"
+  ],
+  "what": "A 29-year-old pilot survived a small plane crash-landing near a busy intersection in Canton, Michigan, with surveillance video capturing the incident."
  }
 ]
