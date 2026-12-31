@@ -1,5 +1,5 @@
 {
- "ai_calls": 228,
+ "ai_calls": 229,
  "alerts": [],
  "blocked": [
   {
@@ -336,6 +336,21 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Coalition flags new Red Sea hazard as Houthis deploy drifting naval mines"
+  },
+  {
+   "conf": 100,
+   "reason": "Ongoing geopolitical tensions and threat of warfare involving Iran.",
+   "title": "US weighs next steps against Iran, Tehran warns of all-out warfare"
+  },
+  {
+   "conf": 100,
+   "reason": "Testing of combat systems on naval warships.",
+   "title": "Onboard systems pass harbour acceptance tests aboard three Turkish Navy frigates"
+  },
+  {
+   "conf": 100,
+   "reason": "Sanctions-related insurance issues involving Russian energy exports.",
+   "title": "LNG shipowners scramble for insurance cover as UK tightens Russian maritime ban"
   }
  ],
  "items": [
@@ -3453,6 +3468,27 @@
    "story": "none",
    "title": "London police urge safe driving ahead of New Year’s Eve after 3 impaired driving arrests",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "coast-guard-rescue-operation",
+   "title": "Busy 2026 for Bundoran RNLI as volunteer crew aids 12 people across 29 callouts",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "highway-accident",
+   "title": "'Stay at home': Drivers share their experiences on Interstate 80 during blizzard-like conditions",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 40,
+   "story": "local-fire-accident",
+   "title": "Explosion sparks massive oil tank fire, evacuations in Brazos County",
+   "us": true
   }
  ],
  "morning_sent": true,
