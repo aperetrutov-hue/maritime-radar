@@ -1,4 +1,4 @@
-# News board — Thu 31 Dec 16:23 Vilnius
+# News board — Thu 31 Dec 16:52 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -23,16 +23,13 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 3 outlets · first report 12 h ago · [news](https://news.google.com/rss/articles/CBMivgFBVV95cUxQSFlvN0d0TjkwSGR5TmtWVjEzcHFVaV9ScWMyMjFieFVNX2djcW4tRDdDS0NOaXdoNXJ0VUdJMVlKOXdUMkNOUXRRT3lBcVFaQ2p6QnRYLWpFSDhjVXBfcE5XUXROUWdPcl9jNGZWaU9kN2kzTE1NSjVIcHBpVE9MMGZGTUlGNWhxZEVXNkwtbEJqR1JKNTRkb19uUjh5cThmZ3RYWEpXZEhteGhSclJUUDcxblBUUm9SaldMUmN3?oc=5)
 - **54** 🇺🇸 📹 **Town Creek crash** — Two people are dead and four were hospitalized following a three-vehicle crash in Town Creek, Alabama.
   - Angle: 2 dead, 4 injured in multi-vehicle crash in Town Creek · Show: crash scene
-  - 4 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNVIteDhpV1dUMTZOZlM1UVJNcVEzdWhRRG9QcTZjNjNqT1JNVThIMWVyUmp6U0w2eFpBWERuZVBkdnBVakJWODJUb1lwZzJOeVItS0UwSWZJUDhWUTcyRWpNWnhGd1RTRk1kNDdaQ0xIZ2Y5bjN2bXVRZ1BBNW0teEx2djN3VGVM0gGcAUFVX3lxTE1CWm1oUjEzNTNVRS12WGZ3MkFwUnhOb3M2TmtLNlpBb1pYQkpGWlBUU3VFSjFBU185NHNzVXJ5Xy1ubkxQcnVJZUsxc2VyZ0dXdzA3TjJIdHFTOXBqOGRNM0JLQlYtZmtvaGtHSGZueWMySG1tdXVKT3pHbEEwcEwxaGJydVY4VEptSmVaY09oMEotOEZlb1RobmlhRA?oc=5)
+  - 4 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNVIteDhpV1dUMTZOZlM1UVJNcVEzdWhRRG9QcTZjNjNqT1JNVThIMWVyUmp6U0w2eFpBWERuZVBkdnBVakJWODJUb1lwZzJOeVItS0UwSWZJUDhWUTcyRWpNWnhGd1RTRk1kNDdaQ0xIZ2Y5bjN2bXVRZ1BBNW0teEx2djN3VGVM0gGcAUFVX3lxTE1CWm1oUjEzNTNVRS12WGZ3MkFwUnhOb3M2TmtLNlpBb1pYQkpGWlBUU3VFSjFBU185NHNzVXJ5Xy1ubkxQcnVJZUsxc2VyZ0dXdzA3TjJIdHFTOXBqOGRNM0JLQlYtZmtvaGtHSGZueWMySG1tdXVKT3pHbEEwcEwxaGJydVY4VEptSmVaY09oMEotOEZlb1RobmlhRA?oc=5)
 - **53** 🇺🇸 **NHTSA expands Tesla door handle probe to 3.7 million cars** — Federal regulators expanded their investigation involving Tesla door handles to cover 3.7 million Model S, 3, X, Y, and Cybertruck EVs.
   - Angle: NHTSA Expands Tesla Door Handle Investigation to 3.7 Million Vehicles · Show: Tesla vehicles photos · Next: NHTSA updated findings
   - 25 outlets · first report 42 h ago · [news](https://news.google.com/rss/articles/CBMiugFBVV95cUxQaFg3MmFTeUMxU1ZWU2JBUTY2eUFPbWdfcTV0WFJsRXpzTVc3WVk0QjJRWWExcmtBWTVlSnlJdVBYdmVVdXNKMkluc2p2d2tpTFRxLXAzSnVUNFE0allyTzhwa2pNMVlZRFRmYXhLUF9NdVJsTVlQNEJYOW5CLXJNNUxhNnhybWd2MVZKalloZEdiZENlVFlmcHdkNnMtVVlGMEhmd25FREUxU01QQ2V2Y3hidHViQm9aVHc?oc=5)
 - **53** 🇺🇸 **NHTSA expands Tesla door handle probe** — US federal regulators expanded their investigation into Tesla door handles to cover 3.7 million vehicles.
   - Angle: NHTSA Expands Investigation Into Tesla Door Handles to 3.7 Million Vehicles · Show: Tesla door handles · Next: NHTSA defect petition update
-  - 29 outlets · first report 46 h ago · [news](https://news.google.com/rss/articles/CBMiX0FVX3lxTE81T25XSUFKOHNWOWZDcUN0SWRDMTM4SWpwZTlBVHNrMkFDXzJpVFpCaFpZZjdHWEZzOHAxRlU2U3IzVnJ4djJIN21JNWVCRFJvYTNVcHc2c3BORXJHelY0?oc=5)
-- **51** 🇺🇸 **Hyundai and Kia $80 million settlement over engine fires** — Hyundai and Kia agree to an $80 million multi-state settlement over engine defects that could seize or catch fire.
-  - Angle: Hyundai and Kia Agree to $80 Million Settlement Over Engine Fire Risks · Show: recalled vehicles · Next: Settlement payout distribution details
-  - 26 outlets · first report 41 h ago · [news](https://news.google.com/rss/articles/CBMilgFBVV95cUxNT01UUXN1OU1tQ2xvb1RuZkk4M0lPdzVPWjlodHByV0R0YXF1dkt5NW92cGdWM0gxRndlU1NEZEFfdy1OYXFhbG1qZjJ6VlN4bU1pR2U1ZXZEYW5vQ3JLS3NHZWZEUWw3bWpJMmp1RjdMRVNUenhYWTBQZVRnemFTcjBDenVOT2FvajltbHNjMURLZXRoUlE?oc=5)
+  - 29 outlets · first report 47 h ago · [news](https://news.google.com/rss/articles/CBMiX0FVX3lxTE81T25XSUFKOHNWOWZDcUN0SWRDMTM4SWpwZTlBVHNrMkFDXzJpVFpCaFpZZjdHWEZzOHAxRlU2U3IzVnJ4djJIN21JNWVCRFJvYTNVcHc2c3BORXJHelY0?oc=5)
 - **50** 🇺🇸 📹 **Clark County I-70 crash** — A medical helicopter responded to a crash on the I-70 ramp in Clark County.
   - Angle: Medical helicopter lands on I-70 ramp after crash · Show: medical helicopter landing
   - 5 outlets · first report 41 h ago · [news](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWkd5UjhIT0UxbUFqRUZHbDc3RGpaWWs0V1BzaW1nU3g1bDRudTVsV0NweUVETF8yd2xEWVBRb3k0Z3lLUVA5bTd4ZjE0dDI2NWcwTkxQallCT3d6YmZoenhsLXN4VmZVNV9QX1ZjMHl2N2hZbWRQeVZ3NHU1U2swcWZkYXVLLUdUTERIZF9oT1JidjhqUU13eW5kWXdRclFENXpRVDJzdEhhNDhXM0NCUHEwWnBXUzRmOGg00gHPAUFVX3lxTE5ScEI2X3kxYUxSSW5kT0d0NGUtYmNQeFY5TXcxWXNaT2duZ1lUTWZRVzZETDZpUlp5d1JvT0ZuaHRKX3FpdnJXZTBSbWhzZVVhMTR4U2pXZG9nVWUzbEk5WlhFZXczbjU2RkZvYkVYSEVPT1hCMlkwTHVEWGNIQWhZOGpVWTB5a1FldmRyX0JwVF9LQWttZnpzQkViNVU1WTNkUEY4SnhVQUQzRUlnVGJGM2RpNXBHYU1FRzRCZkttenhFeEFqanRlU1o2aUFISQ?oc=5)
@@ -56,7 +53,13 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 5 outlets · first report 23 h ago · [news](https://news.google.com/rss/articles/CBMifkFVX3lxTE5NZW4zYWgzWW5CN2t4WGZrQkl1dy1WbC1wQ2c2Z0RiNlNaVUJLR3dDTG9xTlJNT25HSnFGMkV3N0c2T051dk1NS1Q0SGNCZWxGbDZiNDd4QkdaT183SEx1bXpoOXZRY3hGRi1xaTlqcU9EYWh5SnFQM1VVWTNsZw?oc=5)
 - **49** 🇺🇸 **Winkler-Loving fatal crash** — A fatal crash has closed State Highway 302 near the Winkler-Loving county line.
   - Angle: Fatal crash shuts down State Highway 302 · Show: crash scene photos
-  - 2 outlets · first report 23 h ago · [news](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1iNmNlRU9naFNfdi1qZjNWbHJuSEtheEhQbWw0SFBBR1FUQ0dYU1NhcC1VNkpCWFRubTdySzI0QlRQVFdIUnZFR00ydlp2alN4dGlwZmV6Vkk2ai1FQjZ2V1I4Y9IBaEFVX3lxTE5EaHB4d2l5blJhTUFtODJEZEtzbW1URmR4eDVvSWlJc2RCQlFmWWVMWGNNNkpSOUpyV2gwV2Rab1dlbkR6dUttU09YSVNMUHNkS01FcUdtZW5DVk9IM0U0RnVKdjZtQ01Y?oc=5)
+  - 2 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1iNmNlRU9naFNfdi1qZjNWbHJuSEtheEhQbWw0SFBBR1FUQ0dYU1NhcC1VNkpCWFRubTdySzI0QlRQVFdIUnZFR00ydlp2alN4dGlwZmV6Vkk2ai1FQjZ2V1I4Y9IBaEFVX3lxTE5EaHB4d2l5blJhTUFtODJEZEtzbW1URmR4eDVvSWlJc2RCQlFmWWVMWGNNNkpSOUpyV2gwV2Rab1dlbkR6dUttU09YSVNMUHNkS01FcUdtZW5DVk9IM0U0RnVKdjZtQ01Y?oc=5)
+- **48** 🇺🇸 📹 **New Mexico tanker fire** — A tanker fire has forced the closure of N.M. 516.
+  - Angle: Tanker fire shuts down New Mexico highway · Show: fire aftermath
+  - 2 outlets · first report 21 h ago · [news](https://news.google.com/rss/articles/CBMilgFBVV95cUxPVXNUc1VnWEhWQ1JoaGNTMGJmbHRMaERybzV1ejBGSnpRNjBHWEtvOVk4eG81amZoYTFKNWYyUU1WTGpoZHhMWERNUkhQVHo0Q2pDdXFpNjNpRFZKeTlUNVl0VUQ1TllhZWpBVDZSaTBFVnM1cFZ5Y0NrajQ1dEEtck81NzZXOUViR2g1Q2JLOFh5ZzlaY3c?oc=5)
+- **47** 🇺🇸 **Hyundai and Kia $80 million settlement over engine fires** — Hyundai and Kia agree to an $80 million multi-state settlement over engine defects that could seize or catch fire.
+  - Angle: Hyundai and Kia Agree to $80 Million Settlement Over Engine Fire Risks · Show: recalled vehicles · Next: Settlement payout distribution details
+  - 26 outlets · first report 42 h ago · [news](https://news.google.com/rss/articles/CBMilgFBVV95cUxNT01UUXN1OU1tQ2xvb1RuZkk4M0lPdzVPWjlodHByV0R0YXF1dkt5NW92cGdWM0gxRndlU1NEZEFfdy1OYXFhbG1qZjJ6VlN4bU1pR2U1ZXZEYW5vQ3JLS3NHZWZEUWw3bWpJMmp1RjdMRVNUenhYWTBQZVRnemFTcjBDenVOT2FvajltbHNjMURLZXRoUlE?oc=5)
 - **47** 🎥 **Sydney Harbour Bridge fire** — One person is dead after a car erupted in flames on the Sydney Harbour Bridge, causing significant traffic delays.
   - Angle: Driver dies in fiery crash on Sydney Harbour Bridge · Show: car fire video · Next: police investigation report
   - 14 outlets · first report 41 h ago · [news](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBmWDdCWXlBTWs4a095dXoxSWpSeVJTT2ZzLUhVdVJpT3VGejIzcDJCS2RJUEJQcWozcFdaNGtrMExlYm9qTlQ0Ty1IZlJPVzZ1QVhFakpKNzZRd1k?oc=5)
