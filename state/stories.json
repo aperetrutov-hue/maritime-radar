@@ -308,15 +308,15 @@
   "eff": 40,
   "first_seen": "2026-12-23T03:58:36+00:00",
   "headlines": [
-   "NTSB opens investigation after United passenger burned by electronic device",
    "When will we know what caused the Gardner, Kansas plane crash? What happens next in the investigation",
    "Series of plane incidents across U.S. cause chaos",
    "Cessna Hits Trees After Delayed Go-Around",
    "Pilot killed after plane crash at Gardner Municipal Airport; authorities investigating",
-   "NTSB Investigates Charger Fire on United Flight at O’Hare"
+   "NTSB Investigates Charger Fire on United Flight at O’Hare",
+   "Military plane bursts into flames after veering off runway"
   ],
   "hot": null,
-  "last_seen": "2026-12-31T15:32:05+00:00",
+  "last_seen": "2026-12-31T16:40:08+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1ZM3hGaERkTEdSTHA2b0haUkh3YzJHOVlPaGlfdEhSQ1FQSE5pX2lIZk5jWnhNR3pnOEpIOERyaEwxcmJhNXlGQTdZOXB2aUF2MUFyZEJ6OUE4WEFVRWFpUlN0NHVGOEZQbUZLcTVwR1puXzdwNEhKUkhTVQ?oc=5",
    "published": "2026-12-31T15:21:53+00:00",
@@ -336,11 +336,6 @@
    {
     "published": "2026-12-31T14:09:00+00:00",
     "source": "General Aviation News",
-    "trade": false
-   },
-   {
-    "published": "2026-12-31T04:09:21+00:00",
-    "source": "NewsBreak: Local News & Alerts",
     "trade": false
    },
    {
@@ -999,54 +994,6 @@
   "title": "Produce truck loses load after crashing into Green Street Bridge in Longview",
   "topic": "Bridge strike accident",
   "us": true
- },
- "buenavista-arrest-order": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-23T13:05:05+00:00",
-  "brk_score": 60,
-  "eff": -1,
-  "first_seen": "2026-12-22T12:00:31+00:00",
-  "headlines": [
-   "Corazul’s Buenavista Faces Second Arrest Order",
-   "600 Crew Including About 100 Indians Stuck On Cruise Ship Buenavista As Brazil Orders Second Arrest",
-   "Buenavista faces second arrest order in Brazil amid crew wage and repatriation dispute",
-   "Corazul's ship Buenavista faces second arrest order in Brazil"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-24T16:26:25+00:00",
-  "latest": {
-   "link": "https://www.cruisemapper.com/news/17095-buenavista-faces-second-arrest-order",
-   "published": "2026-12-24T16:26:25+00:00",
-   "title": "Corazul's ship Buenavista faces second arrest order in Brazil"
-  },
-  "link": "https://www.marineinsight.com/cruise-ship-buenavista-crew-second-arrest-brazil/?utm_source=rss&utm_medium=rss&utm_campaign=cruise-ship-buenavista-crew-second-arrest-brazil",
-  "names": [
-   "Buenavista"
-  ],
-  "one_line": "A Brazilian labor court has ordered the second arrest of the cruise ship Buenavista, mandating the payment and repatriation of 600 stranded crew members.",
-  "recent": [
-   {
-    "published": "2026-12-24T12:42:16+00:00",
-    "source": "CruiseMapper cruise news",
-    "trade": true
-   },
-   {
-    "published": "2026-12-24T16:26:25+00:00",
-    "source": "CruiseMapper cruise news",
-    "trade": true
-   }
-  ],
-  "score": 60,
-  "sources": [
-   "Cruise Industry News",
-   "Marine Insight",
-   "CruiseMapper cruise news"
-  ],
-  "title": "600 Crew Including About 100 Indians Stuck On Cruise Ship Buenavista As Brazil Orders Second Arrest",
-  "topic": "Buenavista arrest order",
-  "us": false
  },
  "buzios-boat-accident": {
   "alerted": null,
@@ -3117,24 +3064,24 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-29T11:47:08+00:00",
+  "brk_at": "2026-12-31T16:40:08+00:00",
   "brk_score": 65,
   "eff": 58,
   "first_seen": "2026-12-24T05:32:48+00:00",
   "headlines": [
-   "Spanish authorities seize 1.5 tonnes of cocaine from tug that sailed from Ghana",
    "China Coast Guard finds 230 kilograms of suspected cocaine aboard disabled Malaysian yacht",
    "Gambia-Registered Vessel Seized With 1,500kg Of Cocaine",
    "1,500kg cocaine seizure: Krebs Geo did not load or offload cargo at Takoradi Port – NACOC insists",
    "Now on FilmOn: 1.3 Tonnes of Cocaine Seized Off Pedernales in Caribbean Bust",
-   "Mexican Navy Seizes Cocaine Found Floating in the Pacific on Christmas Day"
+   "Mexican Navy Seizes Cocaine Found Floating in the Pacific on Christmas Day",
+   "Over 3,500 Pounds Of Cocaine Seized, 4 Detained From Suspected Smuggling Vessel"
   ],
   "hot": null,
-  "last_seen": "2026-12-30T01:18:54+00:00",
+  "last_seen": "2026-12-31T16:40:08+00:00",
   "latest": {
-   "link": "https://maritime-executive.com/article/mexican-navy-seizes-cocaine-found-floating-in-the-pacific-on-christmas-day",
-   "published": "2026-12-30T01:09:54+00:00",
-   "title": "Mexican Navy Seizes Cocaine Found Floating in the Pacific on Christmas Day"
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE41bE1yYnJ5SDBaQmxKZWFudVVqbXl1Y09xSThOb3o5aE5pbzRnZVhMZl83TnpPVmk0T1dzMjVHX1hveDhQYVcwTkhlVVNCZEVDSnBWQWRIVmktQlBYcU1kY2ZFX3lXRl9HSXZEUjV0TjRYclBzeUNR?oc=5",
+   "published": "2026-12-31T14:16:25+00:00",
+   "title": "Over 3,500 Pounds Of Cocaine Seized, 4 Detained From Suspected Smuggling Vessel"
   },
   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOYlNwNWVkZkVJam96Mi1Ld3ZYWnlCWFZBRFc3NERBbVpyOFFaZVhCMmxDTVFzQVdxOS1sbmRMRkd0Ri1KbU5YcjRzbm9ZZ1o2eUlIUm9TQnRUWkltUkVJRV9ZN1dHLWRYbU9ZOHpwYnN0d1pHbm5LRE9WOUliV2pJeEpDTFFpMzVnZ3NBSEFJajk5VzIwbTlJTHh6VFJHSTJnaXMyU2NaR1dHWW84MGNrcE8xa1Q2dFJrM3hOTmdBOWx5elNXZ215dUI0Qk5NVDTSAdQBQVVfeXFMTk1ielBSTk1WSWEySUJ3bE5FUXUwOEhWc3FVbkU2ZHRSTWNESlh5clFDdzBENVFXOGpkX1VTRWhSWGNlT1Rzc1Z6M1BCcWRza2xfZlREQmp4c0NVMDF4OE1TbEVXZk1QYm44RzJLdFpGUTJ0WEZ6Z2lTR0NmUWV0VXpRbjBIUENtUHlmXzYwcFRQdHNnWnJzWkk2d0R2MmVCNTlwU2N3OERySTN4X05Zd0Q3aXplOVVGZEpkNnRyLXRiRldsamtKbVBQLTcxWm1rY2VCYWk?oc=5",
   "names": [
@@ -3143,9 +3090,9 @@
   "one_line": "The Mexican Navy seized a large quantity of cocaine in the Pacific Ocean.",
   "recent": [
    {
-    "published": "2026-12-30T01:09:54+00:00",
-    "source": "The Maritime Executive",
-    "trade": true
+    "published": "2026-12-31T14:16:25+00:00",
+    "source": "AOL.ca",
+    "trade": false
    }
   ],
   "score": 65,
@@ -3180,7 +3127,8 @@
    "The Maritime Executive",
    "Baird Maritime",
    "standard.gm",
-   "Shockya"
+   "Shockya",
+   "AOL.ca"
   ],
   "title": "Mexico seizes massive amount of cocaine in Pacific as Sheinbaum steps up crackdown",
   "topic": "Maritime drug seizure",
@@ -5698,6 +5646,41 @@
   ],
   "title": "5 die as bus, rickshaw-van collide in Kushtia",
   "topic": "Bus rickshaw collision",
+  "us": false
+ },
+ "kwun-tong-ferry-fire": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-31T16:40:08+00:00",
+  "brk_score": 70,
+  "first_seen": "2026-12-31T16:40:08+00:00",
+  "headlines": [
+   "14 rescued after vessel engine overheats and catches fire off Kwun Tong Ferry Pier on New Year's Eve"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-31T16:40:08+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQX1QybGkzVHBmeE00Wkc5VDNHS3Y3clkyS0VOTmx6RnlSZkJ0WEdOZ052aWZfMlUtNTZMWllIWk9ueW5vUzA2bnlZX3llX0tPY1BlTG80T1NQbGNlaHNsa1pGNWNYcmZGRFpUbDdISm14SldCWnJKQmx6dVA1SENLb2NES0pRNi1RaWFJaGdyTjd2U3QxZlJzcHJhdHB6NDZISEdSOExFRGdFOWtraW56SGZnbWNaQWdIM1IwaFFPNmFzQW5KNWc?oc=5",
+   "published": "2026-12-31T16:31:27+00:00",
+   "title": "14 rescued after vessel engine overheats and catches fire off Kwun Tong Ferry Pier on New Year's Eve"
+  },
+  "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQX1QybGkzVHBmeE00Wkc5VDNHS3Y3clkyS0VOTmx6RnlSZkJ0WEdOZ052aWZfMlUtNTZMWllIWk9ueW5vUzA2bnlZX3llX0tPY1BlTG80T1NQbGNlaHNsa1pGNWNYcmZGRFpUbDdISm14SldCWnJKQmx6dVA1SENLb2NES0pRNi1RaWFJaGdyTjd2U3QxZlJzcHJhdHB6NDZISEdSOExFRGdFOWtraW56SGZnbWNaQWdIM1IwaFFPNmFzQW5KNWc?oc=5",
+  "names": [],
+  "one_line": "Fourteen people were rescued after a vessel caught fire following an engine overheat off Kwun Tong Ferry Pier.",
+  "recent": [
+   {
+    "published": "2026-12-31T16:31:27+00:00",
+    "source": "Dimsum Daily",
+    "trade": false
+   }
+  ],
+  "score": 70,
+  "sources": [
+   "Dimsum Daily"
+  ],
+  "title": "14 rescued after vessel engine overheats and catches fire off Kwun Tong Ferry Pier on New Year's Eve",
+  "topic": "Ferry fire rescue",
   "us": false
  },
  "lake-erie-ice-explainer": {
@@ -10877,6 +10860,41 @@
   ],
   "title": "Packed tourist speedboat sinks off holiday island after being battered by waves",
   "topic": "Tourist boat sinking",
+  "us": false
+ },
+ "tugboat-capsizes-colonia": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-31T16:40:08+00:00",
+  "brk_score": 65,
+  "first_seen": "2026-12-31T16:40:08+00:00",
+  "headlines": [
+   "Tugboat Capsizes at Port of Colonia, Leaving One Crew Member Dead"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-31T16:40:08+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPb1ZOZmY2ZVpPeEwtYjR0Q0IydjN6eUpDQ3AyUDFhTm1EeEluQnlsVWtuVmhPZDZCSU5NZEV4U0JRbUpkNUZMUkZTQmxDNUxYME9QZmZBWXVtUGNuWm1GTlA0NHN4cVRaZFpMM3RfYXVSSE9HVFhDSkpMYURqOUdRZXBaUktGVFVCeFZ2aWNMMmM1Sy1SNnQ5bDdXWEJ0TTZLRHdzRW1rWlhROEY1R3l6SQ?oc=5",
+   "published": "2026-12-31T16:25:31+00:00",
+   "title": "Tugboat Capsizes at Port of Colonia, Leaving One Crew Member Dead"
+  },
+  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPb1ZOZmY2ZVpPeEwtYjR0Q0IydjN6eUpDQ3AyUDFhTm1EeEluQnlsVWtuVmhPZDZCSU5NZEV4U0JRbUpkNUZMUkZTQmxDNUxYME9QZmZBWXVtUGNuWm1GTlA0NHN4cVRaZFpMM3RfYXVSSE9HVFhDSkpMYURqOUdRZXBaUktGVFVCeFZ2aWNMMmM1Sy1SNnQ5bDdXWEJ0TTZLRHdzRW1rWlhROEY1R3l6SQ?oc=5",
+  "names": [],
+  "one_line": "A tugboat capsized at the Port of Colonia, resulting in the death of one crew member.",
+  "recent": [
+   {
+    "published": "2026-12-31T16:25:31+00:00",
+    "source": "Data Portuaria",
+    "trade": false
+   }
+  ],
+  "score": 65,
+  "sources": [
+   "Data Portuaria"
+  ],
+  "title": "Tugboat Capsizes at Port of Colonia, Leaving One Crew Member Dead",
+  "topic": "Tugboat capsizing fatality",
   "us": false
  },
  "tunisia-migrant-boat-sinking": {

@@ -1,5 +1,5 @@
 {
- "ai_calls": 213,
+ "ai_calls": 214,
  "alerts": [],
  "blocked": [
   {
@@ -3273,6 +3273,34 @@
    "score": 5,
    "story": "sports-news",
    "title": "Six players score in double figures, Wizards down Raptors 138-117",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "tugboat-capsizes-colonia",
+   "title": "Tugboat Capsizes at Port of Colonia, Leaving One Crew Member Dead",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 70,
+   "story": "kwun-tong-ferry-fire",
+   "title": "14 rescued after vessel engine overheats and catches fire off Kwun Tong Ferry Pier on New Year's Eve",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "aviation-accident-report",
+   "title": "Military plane bursts into flames after veering off runway",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 60,
+   "story": "drug-seizure-vessel",
+   "title": "Over 3,500 Pounds Of Cocaine Seized, 4 Detained From Suspected Smuggling Vessel",
    "us": true
   }
  ],
