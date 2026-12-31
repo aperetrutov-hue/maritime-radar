@@ -1,7 +1,13 @@
 {
- "ai_calls": 5,
+ "ai_calls": 6,
  "alerts": [],
- "blocked": [],
+ "blocked": [
+  {
+   "conf": 100,
+   "reason": "Ongoing armed conflict",
+   "title": "Israeli forces killed four Palestinians daily in 2026: B’Tselem report"
+  }
+ ],
  "items": [
   {
    "breaking": true,
@@ -9,6 +15,90 @@
    "story": "highway-accident",
    "title": "One dead, 3 injured in car-bus collision in Amravati",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "local-fire-accident",
+   "title": "Woman, 38, Killed In Hudson Valley House Fire, State Police Say",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "local-fire-accident",
+   "title": "Electrical fire damages West Poplar Street home",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "none",
+   "title": "Milwaukee fatal crash; driver dead, passenger injured",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "local-medical-emergency",
+   "title": "Lansdowne firefighter returns home after cardiac arrest behind wheel of fire engine",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "bayesian-superyacht",
+   "title": "Seven minutes to disaster: Inside Kiwi skipper's Bayesian superyacht tragedy",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "none",
+   "title": "Public IDs man in Gravenhurst grocery store theft: OPP",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "none",
+   "title": "Saskatchewan RCMP seeking public’s help in vehicle theft investigation",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "coast-guard-rescue-operation",
+   "title": "Beverly, Gloucester fishing boats rescued amid Monday's nor’easter",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "tunisia-migrant-boat-sinking",
+   "title": "More than 25 missing after migrant boat hits oil platform off Tunisia, charity says",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "none",
+   "title": "Fatal 2-vehicle collision under investigation in Madison County",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 65,
+   "story": "hms-glasgow-fire-flooding",
+   "title": "Flooding on Royal Navy's new warship that 'almost caused vessel to tip over' was not caused by sabotage",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "coast-guard-report",
+   "title": "Nearly 700K pounds of drugs seized by US Coast Guard since Trump started second term: DHS",
+   "us": true
   }
  ],
  "morning_sent": false,
