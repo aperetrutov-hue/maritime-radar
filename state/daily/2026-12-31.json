@@ -1,5 +1,5 @@
 {
- "ai_calls": 34,
+ "ai_calls": 35,
  "alerts": [],
  "blocked": [
   {
@@ -41,6 +41,11 @@
    "conf": 70,
    "reason": "Migration crisis linked to political instability and potential maritime interdiction.",
    "title": "“Don’t take to the sea”: the U.S. Coast Guard warns Cubans as Washington braces for an exodus"
+  },
+  {
+   "conf": 95,
+   "reason": "Recovery of a military surveillance drone in a contested geopolitical zone.",
+   "title": "Taiwan Recovers Chinese Surveillance Drone on an Island in Taiwan Strait"
   }
  ],
  "items": [
@@ -547,6 +552,55 @@
    "story": "wvdoh-truck-wreck",
    "title": "WVDOH plow truck recovered after wreck on US 33 east of Elkins",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "jeju-tanker-spill",
+   "title": "Oil keeps washing ashore on Jeju coast as minister orders private cleanup firms deployed",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "none",
+   "title": "Imminent building collapse closes Franklin Street",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "murray-river-boat-capsizing",
+   "title": "Big Impey twist as police investigate theory",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "none",
+   "title": "Torquay cricket club launches CCTV appeal after joyriders wreck playing field",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "none",
+   "title": "Beyond the usual cruise stops: MS Europa 2 passengers discover the pristine beauty of Vangaaru",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 35,
+   "story": "none",
+   "title": "Crude oil tanker explosions force emergency evacuations northeast of Bryan, officials say",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "ancient-shipwreck-discovery",
+   "title": "Finds from Japanese ‘hell ship’ in PH offer clues to missing POWs",
+   "us": false
   }
  ],
  "morning_sent": false,
