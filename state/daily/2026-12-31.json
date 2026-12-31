@@ -1,5 +1,5 @@
 {
- "ai_calls": 263,
+ "ai_calls": 265,
  "alerts": [],
  "blocked": [
   {
@@ -3874,6 +3874,20 @@
    "story": "danaos-container-ship-grounded-tugs",
    "title": "Novorossiysk Port Gives Owner One Full Year to Refloat Grounded Freighter",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "coastal-storm-hampton-roads",
+   "title": "Blizzard conditionas making the Sierra miserable | California Storm",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "environmental-pollution-report",
+   "title": "Coast Guard says pollution cleanup finished at sunken schooner in Rockland",
+   "us": true
   }
  ],
  "morning_sent": true,
