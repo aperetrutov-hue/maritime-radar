@@ -1,5 +1,5 @@
 {
- "ai_calls": 199,
+ "ai_calls": 200,
  "alerts": [],
  "blocked": [
   {
@@ -286,6 +286,16 @@
    "conf": 100,
    "reason": "Military strikes on Cuba impacting maritime routes.",
    "title": "USA strikes on Cuba prompt cruise ships to change Caribbean itineraries"
+  },
+  {
+   "conf": 80,
+   "reason": "Involves US maritime interception of migrants linked to geopolitical tensions and policy shifts.",
+   "title": "What will happen to the Cuban rafters intercepted by the U.S. after the suspension of repatriation flights?"
+  },
+  {
+   "conf": 100,
+   "reason": "Cruise itinerary change directly caused by US military strikes.",
+   "title": "MSC Seaside cancels Jamaica call following USA strikes on Cuba"
   }
  ],
  "items": [
@@ -3101,6 +3111,13 @@
    "score": 30,
    "story": "georgia-flooding-douglas",
    "title": "Carmel Valley home washes out as Carmel River rises",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "aviation-accident-report",
+   "title": "NTSB Investigates Charger Fire on United Flight at O’Hare",
    "us": true
   }
  ],
