@@ -1,5 +1,5 @@
 {
- "ai_calls": 150,
+ "ai_calls": 156,
  "alerts": [],
  "blocked": [
   {
@@ -2430,6 +2430,20 @@
    "story": "shipping-logistics-explainer",
    "title": "Panama Canal to Reduce Ship Transits Amid El Niño Drought",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "kairos-tanker-grounding-sozopol",
+   "title": "Initial Inspection Finds Breaches in All Starboard Ballast Tanks on Tanker Kairos",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "pune-tanker-collision",
+   "title": "Tanker Accident Sparks Anger as Youths Vandalise VIO Office in Jos",
+   "us": false
   }
  ],
  "morning_sent": true,

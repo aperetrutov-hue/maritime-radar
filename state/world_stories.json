@@ -1441,7 +1441,7 @@
   "niche": "DISASTER",
   "one_line": "A house exploded following a car crash in Albuquerque, destroying the residence.",
   "outlets": [],
-  "pot": 28,
+  "pot": 24,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -2265,7 +2265,7 @@
   "niche": "CRIME",
   "one_line": "Police are searching for three men involved in a shooting at the American Dream Mall.",
   "outlets": [],
-  "pot": 78,
+  "pot": 74,
   "proven": true,
   "sent": null,
   "size": 9,
@@ -2503,7 +2503,7 @@
    "NBC Sports",
    "USA Today"
   ],
-  "pot": 42,
+  "pot": 38,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -2616,7 +2616,7 @@
    "ESPN",
    "Yahoo Sports"
   ],
-  "pot": 11,
+  "pot": 7,
   "proven": false,
   "sent": null,
   "size": 0,
@@ -4123,7 +4123,7 @@
    "www.thenationalnews.com",
    "شبكة يافا الإخبارية"
   ],
-  "pot": 17,
+  "pot": 13,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -4307,7 +4307,7 @@
    "The Australian",
    "The Mercury"
   ],
-  "pot": 46,
+  "pot": 42,
   "proven": true,
   "sent": "2026-12-27T04:56:40+00:00",
   "size": 8,
@@ -4435,7 +4435,7 @@
    "The Australian",
    "The Mercury"
   ],
-  "pot": 24,
+  "pot": 20,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -5895,7 +5895,7 @@
    "iNFOnews.ca",
    "thecanadianpressnews.ca"
   ],
-  "pot": 48,
+  "pot": 44,
   "proven": true,
   "sent": null,
   "size": 7,
@@ -5954,7 +5954,7 @@
    "saskNOW",
    "thecanadianpressnews.ca"
   ],
-  "pot": 30,
+  "pot": 26,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -6352,34 +6352,6 @@
   "visual_what": "search area photos",
   "war": false
  },
- "biman-flight-emergency-landing": {
-  "angle": "Biman Flight Makes Emergency Landing After Engine Vibration",
-  "event": true,
-  "first": "2026-12-25T18:52:26+00:00",
-  "first_seen": "2026-12-26T11:41:47+00:00",
-  "fresh": true,
-  "last_dev": "2026-12-25T18:52:26+00:00",
-  "last_seen": "2026-12-26T12:10:51+00:00",
-  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRFVCSDgzWDVZYmxOWncyVmgtdnhnOVExYUtKT3hXdmpWbnd4UjJZOVQ3RjVaUWZmNzFEVW05ZUhhMWNfZ2NpS0V6UHhFRDJuYXJyZjZJdHBNYjNLWTdVWGI3WVV0VVB3Z0FWUkpiZENESVVmR3dlcTU0alFpX05IX0Q0eHVqYmszUF9tWlZwNi1zbTB0LUZVSlYtVW5wTjY4VlBleHNVY1RLYVVUc3hDMQ?oc=5",
-  "niche": "FLIGHT",
-  "one_line": "A Biman flight made an emergency landing in Dhaka following engine vibration issues.",
-  "outlets": [
-   "Dhaka Tribune",
-   "RTV News",
-   "The Business Standard",
-   "www.daily-sun.com"
-  ],
-  "pot": 3,
-  "proven": false,
-  "sent": null,
-  "size": 5,
-  "title": "Biman flight makes emergency landing in Dhaka after engine glitch",
-  "topic": "Biman flight emergency landing",
-  "us": 0,
-  "visual": 2,
-  "visual_what": "plane on tarmac",
-  "war": false
- },
  "biman-flight-emergency-landing-dhaka": {
   "angle": "Biman flight makes emergency landing in Dhaka after engine glitch",
   "event": true,
@@ -6750,19 +6722,20 @@
   "war": false
  },
  "boeing-757-wing-cracks": {
-  "angle": "FAA Orders Emergency Inspections of Boeing 757s Over Wing Cracks",
+  "angle": "FAA orders emergency inspections of Boeing 757s over catastrophic wing cracks",
   "event": true,
   "first": "2026-12-30T04:10:49+00:00",
   "first_seen": "2026-12-30T20:50:47+00:00",
   "fresh": true,
   "last_dev": "2026-12-30T04:10:49+00:00",
-  "last_seen": "2026-12-31T11:28:08+00:00",
-  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWF9rQTJtTGpIaE5hS1JDaFk2OHctVkRXTndobU16ZjFJWTBzakU0ODc1V3FUUkNmVDhqTS1VNzJnbVltRDhIeGtqWEtkOTYtZmE3SHlOakJIVnRrUFdYMklWTVJOUzBBaDljNFlVb0MtV3F5dHRNbTJWOERxLUdlLTg5QnR5Z0UtTkgwdk5pZGJEbFZqMUVXY0NSUkhWQzk4bHfSAbcBQVVfeXFMUDlZeGxOVnB1RmNKYU8yLWd5Ymt4dkRPMTQyMG8zWTQ5T2hMVkNWRFVlVUtsV0JYdFZ5YzE0UjY2M1puMUEyNnhFTWhhOVcxRC1CajVNcG1sakRjZ2QwTVBwWHZ6QmtqOWxsVk9jaWtkRV9HclVVV0xLcHI3UFpEV21jT2VXOEhPbUNsTFczckZFMDdFS3BXNjE3QmNXUmtyU0dkdlQxb1RJaWFPN2RQcDNPS0ZTUDRN?oc=5",
-  "next": "inspection results",
+  "last_seen": "2026-12-31T12:26:57+00:00",
+  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQM2loN3ZOLWhUU1YxWC16STZDazVXdnlrc0NrVTIxWXBuUW0wT0w1VldZbGJCakY2Z3l4bEh6ak1pdnE2ZDdlVDF1ZmpKcVMyLXhLaTlXdTVjdkpjOHVRc1BRenFPQjhKUU5CY1ZaVURNYWJxa0tVc1U5SlpCTGVsOWJwb2QwUzRLSUJnQk93?oc=5",
+  "next": "FAA inspection results",
   "next_date": "2027-01-15",
   "niche": "FLIGHT",
-  "one_line": "The FAA has ordered emergency inspections of Boeing 757 jets following reports of potentially catastrophic wing cracks.",
+  "one_line": "The FAA has ordered emergency inspections of Boeing 757 aircraft following reports of potentially catastrophic wing cracks.",
   "outlets": [
+   "AOL.co.uk",
    "AeroTime",
    "Arab News PK",
    "Daily Mail",
@@ -6779,7 +6752,7 @@
   "proven": false,
   "sent": null,
   "size": 7,
-  "title": "Building collapse kills six in eastern Pakistan",
+  "title": "FAA orders emergency inspections of Boeing jets over potentially catastrophic wing cracks",
   "topic": "Boeing 757 wing cracks",
   "us": 2,
   "visual": 1,
@@ -7933,7 +7906,7 @@
    "Howl.link",
    "Reuters"
   ],
-  "pot": 26,
+  "pot": 22,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -7945,18 +7918,18 @@
   "war": false
  },
  "brazil-soccer-star-boat-accident": {
-  "angle": "Brazilian soccer star Diógenes Vinicius dies in boat accident",
+  "angle": "Brazilian goalkeeper and family die in tragic speedboat capsizing",
   "event": true,
   "first": "2026-12-30T08:07:44+00:00",
   "first_seen": "2026-12-30T21:49:04+00:00",
   "fresh": true,
   "last_dev": "2026-12-30T10:04:48+00:00",
-  "last_seen": "2026-12-31T10:59:04+00:00",
-  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOalQ4cmlEbW9Cc3F2SXlwTUdNeW5rUk9PMGFiY21aZTR2MTVqb0dEUkplQk1VOHpmR2N3cWVyb3JENXVwNlJwemN6U21FYnpxbGJCMmdSR1lmWGtGcVU3SDlBZzJnVHJjQWwtMHVvT0ROSWRtMVR6Qmc5d1hIdUZyUTIwbElKYkhvUEdoZW9JOA?oc=5",
-  "next": "investigation results",
+  "last_seen": "2026-12-31T12:26:57+00:00",
+  "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPQWhnc0NSbFJpSk0xMlVSS1JVNUlUa2dHTE94d1lXTy1NbTM0TWxYWEhKTWdJMG0tR0tHT3djdlFUdm9RWjl0b1Azb0J1YlFSbzFueFAtYm9pdEdlZ25hZ3NoazItcVRkYzdsV2lpOEwySjFiSzFlcXhVYTRTQWZWakQ3ek5RcThWTElDakRvTUx6X2J4OUR5c1VZWWZVbVZZNnlsR0NxUjRjbUdCWXR1ZEpjbGtuTDhqcElXX2l0aDhMWDJoNEgycXZoalBQd1k4SDI5dmtaOThUQQ?oc=5",
+  "next": "Police investigation findings",
   "next_date": "2027-01-05",
   "niche": "BOAT",
-  "one_line": "Brazilian soccer star Diógenes Vinicius and his infant son died after their speedboat capsized.",
+  "one_line": "Brazilian goalkeeper Diógenes Vinicius, his infant son, mother, and nanny died after their speedboat capsized.",
   "outlets": [
    "1News.az",
    "AOL.ca",
@@ -7965,9 +7938,11 @@
    "Blueprint Newspapers",
    "Boston 25 News",
    "CBS News",
+   "CTV News",
    "E! News",
    "ESPN",
    "Entrevue.fr",
+   "Facebook",
    "Forbes España",
    "International Business Times",
    "KCRA",
@@ -7997,16 +7972,39 @@
    "صوت الإمارات",
    "懂球帝"
   ],
-  "pot": 64,
-  "proven": false,
+  "pot": 80,
+  "proven": true,
   "sent": null,
   "size": 8,
-  "title": "Boat Operator Arrested After Soccer Star Diógenes Vinicius and His Baby Die When Speedboat Capsizes: Reports",
+  "title": "His 11-month-old son, mother and nanny for his child also died after the boat capsized.",
   "topic": "Diógenes Vinicius boat accident",
   "us": 1,
   "visual": 2,
-  "visual_what": "photos of player",
-  "war": false
+  "visual_what": "photos of victim",
+  "war": false,
+  "yt_best": {
+   "channel": "SBT News",
+   "hours": 23.6,
+   "title": "Corpo de Diógenes, goleiro do Santos, é encontrado em Búzios após acidente | #NewsManhã",
+   "vid": "wbuvHO0yz2w",
+   "views": 516822,
+   "vph": 21853,
+   "x": 0
+  },
+  "ytc": {
+   "best": {
+    "channel": "SBT News",
+    "hours": 23.6,
+    "title": "Corpo de Diógenes, goleiro do Santos, é encontrado em Búzios após acidente | #NewsManhã",
+    "vid": "wbuvHO0yz2w",
+    "views": 516822,
+    "vph": 21853
+   },
+   "best_vph": 21853,
+   "footage": false,
+   "n": 6
+  },
+  "ytc_at": "2026-12-31T12:26:57+00:00"
  },
  "brazilian-soccer-star-boat-accident": {
   "angle": "Brazilian soccer star Diógenes Vinicius and family die in tragic boat accident",
@@ -8930,7 +8928,7 @@
    "cwibc.co.id",
    "wtol.com"
   ],
-  "pot": 52,
+  "pot": 48,
   "proven": true,
   "sent": null,
   "size": 8,
@@ -10292,18 +10290,18 @@
   "ytc_at": "2026-12-29T15:13:09+00:00"
  },
  "canton-township-plane-crash": {
-  "angle": "Video shows plane crash-landing on Michigan road",
+  "angle": "Dashcam captures terrifying moment small plane crash-lands on busy Michigan road",
   "event": true,
   "first": "2026-12-28T23:09:33+00:00",
   "first_seen": "2026-12-28T23:54:54+00:00",
   "fresh": true,
   "last_dev": "2026-12-28T23:09:33+00:00",
-  "last_seen": "2026-12-31T09:31:41+00:00",
-  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNN19ZUDNKTWt6SGtpejBCUmFiN3FRSFljZUZxS3U2bnp4dzVwOHJudGNoOHFTN2tWcFR1UHZWbElDekxNVVgzbnNZVGpxdkhFOWFjSmthZllLRWUycUFxdmxtdi1uOFpTYU1BeElqQXowc1Q2YUVqdnRPRm16cmpGVFRiM0JrU0F1Wng2bHV3?oc=5",
+  "last_seen": "2026-12-31T12:26:57+00:00",
+  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNeENvQnBURWZuM3MtNFBhZEx6NDNQRkZ5Z3FZUERFSnAwbnBPeVVvazJSUTRZT1poQjNhRkNPWG1oRFBKOGhvRXAxOTlDcXB5a2lIcFZ1MVV0VEUzN3ZlZWlqeXN0bUdFYmFXUnhjeTZINTF5ZGl3aEpyNGl3cU5IZFJUZ3UyYjAwX0E?oc=5",
   "next": "NTSB preliminary report",
   "next_date": "2027-01-28",
   "niche": "FLIGHT",
-  "one_line": "A small plane made an emergency crash-landing at a busy intersection in Canton Township, Michigan.",
+  "one_line": "A small plane crash-landed at a busy intersection in Canton Township, Michigan, with dashcam video capturing the incident.",
   "outlets": [
    "AOL.com",
    "Audacy",
@@ -10313,6 +10311,7 @@
    "FOX 2 Detroit",
    "Facebook",
    "Instagram",
+   "Johnson County Post",
    "Metro Detroit News",
    "Modern Ghana",
    "NBC News",
@@ -10323,17 +10322,18 @@
    "WXYZ 7 News Detroit",
    "Yahoo",
    "cbsdetroit.bsky.social",
-   "fox2detroit.bsky.social"
+   "fox2detroit.bsky.social",
+   "johnsoncountypost.bsky.social"
   ],
   "pot": 76,
   "proven": true,
   "sent": null,
   "size": 8,
-  "title": "Small plane crash-lands at Canton Township intersection, police say",
-  "topic": "Canton plane crash",
+  "title": "Pilot dies in small airplane crash at Gardner Airport",
+  "topic": "Canton Township plane crash",
   "us": 2,
   "visual": 3,
-  "visual_what": "dashcam video",
+  "visual_what": "dashcam footage",
   "war": false,
   "yt_best": {
    "channel": "Court TV",
@@ -15159,7 +15159,7 @@
    "매일경제",
    "헤럴드경제"
   ],
-  "pot": 16,
+  "pot": 12,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -15867,7 +15867,7 @@
    "The Star",
    "The Vibes"
   ],
-  "pot": 21,
+  "pot": 17,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -15894,7 +15894,7 @@
    "The Star",
    "The Vibes"
   ],
-  "pot": 10,
+  "pot": 6,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -15922,7 +15922,7 @@
    "The Star",
    "The Vibes"
   ],
-  "pot": 16,
+  "pot": 12,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -16533,18 +16533,18 @@
   }
  },
  "cuenca-military-plane-crash": {
-  "angle": "Ecuadorian military plane crashes into building, caught on camera",
+  "angle": "Ecuadorian Air Force Plane Crashes Into Building",
   "event": true,
   "first": "2026-12-30T21:17:53+00:00",
   "first_seen": "2026-12-31T09:31:41+00:00",
   "fresh": true,
   "last_dev": "2026-12-30T21:17:53+00:00",
-  "last_seen": "2026-12-31T11:57:39+00:00",
+  "last_seen": "2026-12-31T12:26:57+00:00",
   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBuazNPeTNJQ18zbU1fOE1vZ0UtRk1JazZBUTB5NDhNdHdWVUpFVzJNaGN1ZXp6RzdKbE5tam15bG5SM2RqOURoV2lBZHVjV2tzbWhRajc5aVNPRjZpYXh6Znh1S2FSM3lvUXEyc0FjNno?oc=5",
-  "next": "official investigation report",
-  "next_date": "2027-02-01",
+  "next": "investigation report",
+  "next_date": "2027-01-30",
   "niche": "FLIGHT",
-  "one_line": "An Ecuadorian Air Force plane crashed into a building in Cuenca after overrunning the runway, killing at least two people.",
+  "one_line": "An Ecuadorian Air Force King Air crashed into buildings in Cuenca after overrunning the runway.",
   "outlets": [
    "ABP Live English",
    "AOL.co.uk",
@@ -16580,7 +16580,7 @@
   "topic": "Cuenca military plane crash",
   "us": 1,
   "visual": 3,
-  "visual_what": "CCTV of crash",
+  "visual_what": "crash video",
   "war": false,
   "yt_best": {
    "channel": "NotiZAS News",
@@ -16679,7 +16679,7 @@
    "SSBCrack",
    "TechEBlog -"
   ],
-  "pot": 7,
+  "pot": 3,
   "proven": false,
   "sent": null,
   "size": 4,
@@ -17019,7 +17019,7 @@
    "NFL.com",
    "Yahoo Sports"
   ],
-  "pot": 32,
+  "pot": 28,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -17997,7 +17997,7 @@
    "fox9mn.bsky.social",
    "https://deeparrival.com/"
   ],
-  "pot": 46,
+  "pot": 42,
   "proven": true,
   "sent": "2026-12-24T23:16:45+00:00",
   "size": 7,
@@ -18148,7 +18148,7 @@
    "The Sun",
    "The Times of India"
   ],
-  "pot": 33,
+  "pot": 29,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -18178,7 +18178,7 @@
    "The Times of India",
    "www.the-sun.com"
   ],
-  "pot": 43,
+  "pot": 39,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -18251,7 +18251,7 @@
    "seligueaqui.bsky.social",
    "www.the-sun.com"
   ],
-  "pot": 60,
+  "pot": 56,
   "proven": false,
   "sent": "2026-12-28T18:03:37+00:00",
   "size": 8,
@@ -20585,7 +20585,7 @@
    "www.mojkraj.hr",
    "جريدة القدس"
   ],
-  "pot": 26,
+  "pot": 22,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -20635,18 +20635,18 @@
   "war": false
  },
  "ecuador-military-plane-crash": {
-  "angle": "Military aircraft crashes into buildings in Ecuador, fatalities reported",
+  "angle": "Military plane slams into buildings near Ecuador airport, 2 dead",
   "event": true,
   "first": "2026-12-30T07:32:21+00:00",
   "first_seen": "2026-12-31T01:14:14+00:00",
   "fresh": true,
   "last_dev": "2026-12-31T01:14:14+00:00",
-  "last_seen": "2026-12-31T11:57:39+00:00",
-  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOT3ZBekpVVG0xbTlrc0UybVZ2VGtfQjBoc2xjNG5HcGlsTVo1YXBIT1NLcGNBZzYyZ1UxZGV0U3FwdUdfQnFZbHVKWVFBMWE3XzhjekVQelAxaUtVVERFVlg4SGF2bFpxVHRXZlpGOTZYRkgxS09xZlVoaUg1LVZrNVdIczFHdmhlT2pxakpXcWxsSVVIX003bWJLd2xlUmVqTEJBRktNSjdWRjBJVHdpblRuTlNWYWx4UnZR0gHCAUFVX3lxTE5KUlVvak9vSVdwdnVwa2EyQU5tX000NllXcWszSjRJSW5XR2MxR19OLWFIS2tGV1BGcFFrRnRsTE5iOEtjcDFPbkl3LUd2Mks4U1UzMXNva2F4ckF5VkNSc0tReWUwVzhpUF9hZ0RYNXpEQktySzF3dEV2b2hFV05YOGJTTExIdWV4MXdYdnhvb0RTcjZINFRUNTZRYjBCWnpPajlMNllaLTZJdG1xMnRFWjFDSnJSeEs0TlFPMHFCdzRR?oc=5",
-  "next": "official crash report",
+  "last_seen": "2026-12-31T12:26:57+00:00",
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQU3NwTkdfdGIyUVFEdzA0THJfLUx3SXBpQnpjUzhXbG5EZjJQNUJSYjhpbGw4RGY0RVlwMTFhd0tvR0pxTi1WTGxUZklLNXhEM3RIREtYZzZFMW80TUpMZmIyUFI3Z0RWVjRBMVNWY1ZBVzVybUpBdUdUcHBDaDZieGc1RkM4YlNZZWJwV2dzUjU3NE53OFVCM2trY2l0YVlaUlhpMF8yQ3c?oc=5",
+  "next": "Official crash investigation report",
   "next_date": "2027-01-30",
   "niche": "FLIGHT",
-  "one_line": "A military aircraft crashed into buildings in Ecuador during a landing attempt, resulting in at least two deaths.",
+  "one_line": "A military aircraft crashed into buildings near an airport in Ecuador, killing at least two people.",
   "outlets": [
    "95.5 WSB",
    "ABC7 Los Angeles",
@@ -20724,7 +20724,7 @@
   "proven": false,
   "sent": "2026-12-31T02:12:44+00:00",
   "size": 9,
-  "title": "At least two dead in military aircraft crash in Ecuador",
+  "title": "Dramatic video shows military plane slamming into buildings near Ecuador airport",
   "topic": "Ecuador military plane crash",
   "us": 1,
   "visual": 3,
@@ -20859,7 +20859,7 @@
    "thenationalnews.com",
    "شبكة يافا الإخبارية"
   ],
-  "pot": 18,
+  "pot": 14,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -23442,7 +23442,7 @@
    "cwibc.co.id",
    "www.mcgoo.com.au"
   ],
-  "pot": 9,
+  "pot": 5,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -24385,7 +24385,7 @@
   "ytc_at": "2026-12-30T16:56:20+00:00"
  },
  "frontier-flight-bomb-threat": {
-  "angle": "Frontier flight evacuated after bomb threat reported on board",
+  "angle": "Frontier Flight Evacuated After Bomb Threat",
   "cap_skipped": "2026-12-30T06:51:06+00:00",
   "dup_of_sent": true,
   "dup_why": "R2 same event, same news, already sent",
@@ -24394,12 +24394,12 @@
   "first_seen": "2026-12-30T03:25:29+00:00",
   "fresh": true,
   "last_dev": "2026-12-29T22:27:23+00:00",
-  "last_seen": "2026-12-31T10:59:04+00:00",
-  "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxNV2N2OGFHNXZEVnRNalpsazJNejNLV09pN3U0QzZRSmt4V0xQanlCZ1A1dTJDYndCWGdsM080OGhFbk5wVnBXdEN3NFhhRHhrM3hQLWhRdjFiQUg3NkdabnMzb0Z0dm14b0dMT1ppTDZPTHFHVzIzcmJpNU5BUEcyRjhaVkh2czlqaEJKR0VQeXZUWk1GZmZfb3h1dk1SNGJDMzdUWVpoMHR2cXgyangtYzlNR3hGZ2tYRVhTUG1HMmVMdS1qMGpKMmMtLWVMdkZFTmdpb0w1UnNUYjNoZmN1TnowWm95TzhrREVWd1BaM3otRktKWUhvMjR4OVBJVDlhVnhSUlZyWHctNlVVUTNLekZmSk42bThuTjB3Ykkyc3NZNEdCbU5CTkZBdDl0WGhJX3k0WFVB?oc=5",
+  "last_seen": "2026-12-31T12:26:57+00:00",
+  "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxOdUhjdW1KRWFOQWs5R0JCNV9telJMNUtjWEgyWFBwSWlpc3g1WUpSVnJROGZhOURFd25MOWpIZ0htUTRXR0ZYYkJqb2RKdVJTbHZ3eFF6Z3dFVkQtU25lV2w2azdJUDUybmZiREJoSlgyVUp6UkVVck1mTlpIbDBJdTF3V2pob1VOV3NwN3NrS3JzYUx4RnFyczR1OVJ0R21mWE5zUkkzX09BNkFWdVpNY3lyZUdrcG5GWVgxOHVoNGFUR3Jpa2htS3pSOEQ3MF9RRWlRWUV5SkhKOTdGUG9oTVREQkRnenZXMDB5VktVU1EzWmlFWXd4ZFMyLUlNTFhxemtILU5TVm83QUt0V3NyU2ZYdVJvenlidEUtaEZJQVlaWGZPR2RaaTdKWlIwRU9YQWRvaQ?oc=5",
   "next": "investigation results",
   "next_date": "2027-01-05",
   "niche": "FLIGHT",
-  "one_line": "A Frontier flight was evacuated after a caller claimed there were bombs on board.",
+  "one_line": "A Frontier flight was evacuated in New York following a bomb threat that was later determined to be bogus.",
   "outlets": [
    "13WHAM-TV",
    "AOL.co.uk",
@@ -24425,6 +24425,7 @@
    "The Times of India",
    "WCTI",
    "WGXA",
+   "WLOS",
    "WPDE",
    "WSET",
    "WSTM",
@@ -24453,7 +24454,7 @@
   "topic": "Frontier flight bomb threat",
   "us": 2,
   "visual": 2,
-  "visual_what": "airport footage",
+  "visual_what": "evacuation footage",
   "war": false,
   "yt_best": {
    "channel": "NBC New York",
@@ -24755,15 +24756,15 @@
   "war": false
  },
  "gardner-airport-plane-crash": {
-  "angle": "Pilot killed in plane crash at Gardner Municipal Airport in Kansas",
+  "angle": "Pilot Killed in Plane Crash at Gardner Municipal Airport",
   "event": true,
   "first": "2026-12-31T01:02:00+00:00",
   "first_seen": "2026-12-31T03:41:00+00:00",
   "fresh": true,
   "last_dev": "2026-12-31T02:14:49+00:00",
-  "last_seen": "2026-12-31T11:57:39+00:00",
+  "last_seen": "2026-12-31T12:26:57+00:00",
   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUW1WaVFveEdONlc3U0ZVbnJPYXMyU2preVRNb29KWkNFWENHbmVWSVJkUTM2ZlBYbXlMektITXFTTFhkQWJiOEZmT3p2czZxSDlSN1htdXZUOWxmQ2FUSTBWVEpab1JSN2dJeTNaeUZlbEtKUVZGLUZNWUY3bENFeFVGMWc2NTRpVTlnSmlrcEx2MjRyOEdCTTluOXAyZw?oc=5",
-  "next": "NTSB preliminary report",
+  "next": "NTSB investigation update",
   "next_date": "2027-01-30",
   "niche": "FLIGHT",
   "one_line": "A pilot was killed in a plane crash at Gardner Municipal Airport in Kansas.",
@@ -24786,7 +24787,7 @@
   "sent": null,
   "size": 6,
   "title": "Pilot killed in plane crash at Gardner Municipal Airport in Johnson County",
-  "topic": "Gardner Municipal Airport plane crash",
+  "topic": "Gardner airport plane crash",
   "us": 2,
   "visual": 2,
   "visual_what": "crash site photos",
@@ -24950,7 +24951,7 @@
    "WDRB",
    "Yahoo Sports"
   ],
-  "pot": 15,
+  "pot": 11,
   "proven": false,
   "sent": null,
   "size": 0,
@@ -25133,7 +25134,30 @@
   "us": 1,
   "visual": 2,
   "visual_what": "building rubble",
-  "war": false
+  "war": false,
+  "yt_best": {
+   "channel": "Times Now World",
+   "hours": 17.2,
+   "title": "GERMANY HORROR ON CAMERA: Excavators Rip Through Rubble as Rescuers Search Collapsed Building",
+   "vid": "7l2be-7Ubps",
+   "views": 4052,
+   "vph": 235,
+   "x": 0
+  },
+  "ytc": {
+   "best": {
+    "channel": "Times Now World",
+    "hours": 17.2,
+    "title": "GERMANY HORROR ON CAMERA: Excavators Rip Through Rubble as Rescuers Search Collapsed Building",
+    "vid": "7l2be-7Ubps",
+    "views": 4052,
+    "vph": 235
+   },
+   "best_vph": 235,
+   "footage": false,
+   "n": 2
+  },
+  "ytc_at": "2026-12-31T12:26:57+00:00"
  },
  "german-apartment-explosion": {
   "angle": "German apartment building collapses after explosion, murder investigation launched",
@@ -25822,7 +25846,7 @@
    "Reuters",
    "U.S. News & World Report"
   ],
-  "pot": 52,
+  "pot": 48,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -25944,7 +25968,7 @@
    "en.france24.com",
    "wiki-vu.vublox.com"
   ],
-  "pot": 52,
+  "pot": 48,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -26284,7 +26308,7 @@
    "سانا",
    "香港電台新聞網"
   ],
-  "pot": 60,
+  "pot": 56,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -26791,7 +26815,7 @@
    "아시아경제",
    "헤럴드경제"
   ],
-  "pot": 5,
+  "pot": 1,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -26950,7 +26974,7 @@
   "niche": "TECH",
   "one_line": "Global authorities are urging citizens to prepare for potential major infrastructure outages.",
   "outlets": [],
-  "pot": 45,
+  "pot": 41,
   "proven": true,
   "sent": null,
   "size": 7,
@@ -26997,7 +27021,7 @@
   "niche": "TECH",
   "one_line": "Multiple countries have urged citizens to prepare for major infrastructure and power outages amid rising global concerns.",
   "outlets": [],
-  "pot": 45,
+  "pot": 41,
   "proven": true,
   "sent": null,
   "size": 7,
@@ -27624,7 +27648,7 @@
    "CiberCuba",
    "CubaHeadlines"
   ],
-  "pot": 5,
+  "pot": 1,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -29906,7 +29930,7 @@
    "The New Indian Express",
    "The Peninsula Qatar"
   ],
-  "pot": 21,
+  "pot": 17,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -30722,7 +30746,7 @@
    "broadwaybabyto.bsky.social",
    "jucifer.blacksky.app"
   ],
-  "pot": 15,
+  "pot": 11,
   "proven": false,
   "sent": null,
   "size": 4,
@@ -31061,7 +31085,7 @@
    "Firstpost",
    "MLQ.ai"
   ],
-  "pot": 52,
+  "pot": 48,
   "proven": true,
   "sent": null,
   "size": 6,
@@ -32567,7 +32591,7 @@
    "sbsaustralia.nzcow.com",
    "socialnews.xyz"
   ],
-  "pot": 45,
+  "pot": 41,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -33164,7 +33188,7 @@
    "The New Indian Express",
    "The Peninsula Qatar"
   ],
-  "pot": 15,
+  "pot": 11,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -33281,7 +33305,7 @@
    "매일경제",
    "조선일보"
   ],
-  "pot": 42,
+  "pot": 38,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -33909,7 +33933,7 @@
    "CNN",
    "Entertainment Weekly"
   ],
-  "pot": 3,
+  "pot": 0,
   "proven": false,
   "sent": null,
   "size": 2,
@@ -33982,7 +34006,7 @@
    "Sahara Reporters",
    "The Aviation Hub"
   ],
-  "pot": 41,
+  "pot": 37,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -36161,7 +36185,7 @@
    "News24",
    "The Cairns Post"
   ],
-  "pot": 54,
+  "pot": 50,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -36187,7 +36211,7 @@
    "News24",
    "The Cairns Post"
   ],
-  "pot": 39,
+  "pot": 35,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -36214,7 +36238,7 @@
    "News24",
    "The Cairns Post"
   ],
-  "pot": 60,
+  "pot": 56,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -37033,7 +37057,7 @@
    "seMissourian",
    "اسلام تايمز"
   ],
-  "pot": 26,
+  "pot": 22,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -39385,7 +39409,7 @@
    "سانا",
    "巴士的報"
   ],
-  "pot": 64,
+  "pot": 60,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -41226,7 +41250,7 @@
    "WHDH",
    "bsinews.id"
   ],
-  "pot": 52,
+  "pot": 48,
   "proven": true,
   "sent": null,
   "size": 8,
@@ -42243,7 +42267,7 @@
    "shattered.io",
    "www.sixtownsdaily.co.uk"
   ],
-  "pot": 29,
+  "pot": 25,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -42528,7 +42552,7 @@
    "Highland Post",
    "Syllad"
   ],
-  "pot": 20,
+  "pot": 16,
   "proven": false,
   "sent": null,
   "size": 4,
@@ -42999,7 +43023,7 @@
    "NST Online",
    "The Bangladesh Today"
   ],
-  "pot": 25,
+  "pot": 21,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -43092,7 +43116,7 @@
    "Highland Post",
    "Syllad"
   ],
-  "pot": 30,
+  "pot": 26,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -43723,7 +43747,7 @@
    "1News",
    "1newsnz.nzcow.com"
   ],
-  "pot": 34,
+  "pot": 30,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -45545,7 +45569,7 @@
   "niche": "CRIME",
   "one_line": "Annie and Tomasso give their first interview regarding the Nancy Guthrie case.",
   "outlets": [],
-  "pot": 23,
+  "pot": 19,
   "proven": false,
   "sent": null,
   "size": 4,
@@ -45869,7 +45893,7 @@
    "Dunya News",
    "UrduPoint"
   ],
-  "pot": 30,
+  "pot": 26,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -45898,7 +45922,7 @@
    "Dunya News",
    "UrduPoint"
   ],
-  "pot": 30,
+  "pot": 26,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -45937,7 +45961,7 @@
    "Times of Oman",
    "UrduPoint"
   ],
-  "pot": 24,
+  "pot": 20,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -47500,7 +47524,7 @@
    "Українські Національні Новини (УНН)",
    "巴士的報"
   ],
-  "pot": 50,
+  "pot": 46,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -48161,7 +48185,7 @@
    "The South First",
    "The Statesman"
   ],
-  "pot": 10,
+  "pot": 6,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -49075,7 +49099,7 @@
   "niche": "CELEB",
   "one_line": "Longtime New Jersey correspondent Nora Muchanic has passed away.",
   "outlets": [],
-  "pot": 41,
+  "pot": 37,
   "proven": true,
   "sent": null,
   "size": 4,
@@ -49213,7 +49237,7 @@
    "NewsBreak: Local News & Alerts",
    "WFMZ.com"
   ],
-  "pot": 56,
+  "pot": 52,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -50052,7 +50076,7 @@
    "poptvculture.com",
    "upi"
   ],
-  "pot": 72,
+  "pot": 68,
   "proven": true,
   "sent": null,
   "size": 8,
@@ -50282,7 +50306,7 @@
   "first": "2026-12-26T10:10:13+00:00",
   "first_seen": "2026-12-27T04:27:16+00:00",
   "fresh": true,
-  "last_dev": "2026-12-26T10:10:13+00:00",
+  "last_dev": "2026-12-31T12:26:57+00:00",
   "last_seen": "2026-12-27T04:27:16+00:00",
   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQOWNIVnpMZ0xibXBDREJ3Q2ZEcUJLaFZDXzFUWldIVTlGM3h4bkRXd2pKbGxuRjVPeFFJX1NKWm8yWmtjQk9ISURSQjFwX0w0QlM1S0xqSzdWcU5OaUo5Um5DQ1BsT28tTjVqVGRrWEVFeEllM256NURlZUp3cTdDaXB5S0ZOSnVpbjFPZEttcm1iQmhsX2RUbkVhUVZnZkdUVUlfVnlEUG8tWmpFMktqdW1nZW9zTmxHMUtkNzhNb1lOY2RxRTFnWkhKMDFrMGpBNXN6bm1hZ3ZSZDl6dy1Lb2dYTXh0dG1l?oc=5",
   "next": "Landfall and peak impact",
@@ -50412,7 +50436,7 @@
    "NewsBreak: Local News & Alerts",
    "WFMZ.com"
   ],
-  "pot": 56,
+  "pot": 52,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -50590,7 +50614,7 @@
    "Wicked Local",
    "Yahoo"
   ],
-  "pot": 72,
+  "pot": 68,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -53308,46 +53332,6 @@
   },
   "ytc_at": "2026-12-27T13:14:41+00:00"
  },
- "pelita-air-smoke-emergency": {
-  "angle": "Pelita Air Flight Makes Emergency Landing After Smoke in Cabin",
-  "event": true,
-  "first": "2026-12-24T11:38:39+00:00",
-  "first_seen": "2026-12-25T09:01:29+00:00",
-  "fresh": true,
-  "last_dev": "2026-12-24T11:38:39+00:00",
-  "last_seen": "2026-12-26T12:10:51+00:00",
-  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNQnJUVFJIV3NlZkNXeGZRaldBcGI3M0ozZTFxZklUelZuQktEekRkNWVNWGhERy0wWmtuTENwbXVQVXlsUjEzYl9RQk9XdUx2RTFRVmQ4NzMxdDRhTExxaVdJMmhqUC1xRl9NU1BLaGNTRDNTS25vc25hOEZUN21KTlRNVzliMnl6Wi1fUHU0LS04SUttOGs0anlwMEsyckI4aHJ3ei04ell6bVFZQWhIYzIxVGgyVjB0bHBfY1dld2FSa0FRcDVB?oc=5",
-  "niche": "FLIGHT",
-  "one_line": "A Pelita Air flight made an emergency landing in Surabaya after smoke filled the cabin.",
-  "outlets": [
-   "Asianet Newsable",
-   "Free Press Journal",
-   "Lokmat Times",
-   "Republic World",
-   "The Star",
-   "The Straits Times"
-  ],
-  "pot": 7,
-  "proven": true,
-  "sent": null,
-  "size": 5,
-  "title": "Pelita Air flight makes emergency landing after smoke fills cabin",
-  "topic": "Pelita Air smoke emergency",
-  "us": 0,
-  "visual": 3,
-  "visual_what": "plane on tarmac",
-  "war": false,
-  "yt_best": {
-   "channel": "NFL",
-   "comp": false,
-   "hours": 4.5,
-   "title": "CHRISTMAS EVE FOOTBALL GOT CRAZY.. | Texans vs Eagles Week 16 CRAZY Ending",
-   "vid": "R7bBpw--Ikw",
-   "views": 306027,
-   "vph": 67634,
-   "x": 15
-  }
- },
  "pensacola-2026-year-in-review": {
   "angle": "Pensacola's biggest stories of 2026",
   "event": false,
@@ -54311,7 +54295,7 @@
    "Sahara Reporters",
    "The Aviation Hub"
   ],
-  "pot": 41,
+  "pot": 37,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -54339,7 +54323,7 @@
    "AIRLIVE",
    "The Aviation Hub"
   ],
-  "pot": 48,
+  "pot": 44,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -54368,7 +54352,7 @@
    "Sahara Reporters",
    "The Aviation Hub"
   ],
-  "pot": 41,
+  "pot": 37,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -54394,7 +54378,7 @@
    "AIRLIVE",
    "The Aviation Hub"
   ],
-  "pot": 35,
+  "pot": 31,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -54422,7 +54406,7 @@
    "AIRLIVE",
    "Sahara Reporters"
   ],
-  "pot": 41,
+  "pot": 37,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -58141,7 +58125,7 @@
    "Мілітарний",
    "Українська правда"
   ],
-  "pot": 17,
+  "pot": 13,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -58171,7 +58155,7 @@
    "Военное дело",
    "Наша Ніва"
   ],
-  "pot": 34,
+  "pot": 30,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -58551,7 +58535,7 @@
    "The Daily Scrum News",
    "The Weather Channel"
   ],
-  "pot": 46,
+  "pot": 42,
   "proven": true,
   "sent": null,
   "size": 7,
@@ -58856,7 +58840,7 @@
    "Miami Herald",
    "NewsBreak: Local News & Alerts"
   ],
-  "pot": 45,
+  "pot": 41,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -59728,7 +59712,7 @@
    "News24",
    "The Cairns Post"
   ],
-  "pot": 54,
+  "pot": 50,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -59993,12 +59977,12 @@
   "first_seen": "2026-12-30T13:31:32+00:00",
   "fresh": true,
   "last_dev": "2026-12-30T01:14:00+00:00",
-  "last_seen": "2026-12-31T10:29:54+00:00",
+  "last_seen": "2026-12-31T12:26:57+00:00",
   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPR20wMVkwNWRyVWRBV2VMaFRoQnZJSHRPR3czRGVlTXFMVlAtdXF5WlJXaDRYWXlTdklkd3J5ZUxCMnZEMmFUcFAxNWFodE9iZk9mZTMxaXdZX2hQQVVTaTZRVV9wY1F4VFlOSDgxTkZMMThzLUlvODhsSVFUUU1MeUExYmV1N0s3ZzI2SzNQQlg1V3FmU050RzVob19JT1pLZldXU2xXcWZQZ24tY3g3WWtta1FzRXVJaXUwWmNIX00yUQ?oc=5",
-  "next": "NTSB preliminary report",
+  "next": "NTSB investigation update",
   "next_date": "2027-01-30",
   "niche": "RAIL",
-  "one_line": "Cleanup efforts are underway following a freight train derailment in Seneca Falls; no injuries were reported.",
+  "one_line": "A 10-car freight train derailed in Seneca Falls, New York, with no injuries reported.",
   "outlets": [
    "11Alive.com",
    "13WHAM-TV",
@@ -60040,7 +60024,7 @@
   "topic": "Seneca Falls train derailment",
   "us": 2,
   "visual": 3,
-  "visual_what": "derailment aftermath",
+  "visual_what": "aerial cleanup footage",
   "war": false,
   "yt_best": {
    "channel": "News 8 WROC",
@@ -60149,14 +60133,14 @@
   "war": true
  },
  "serbia-defense-plant-explosion": {
-  "angle": "Death toll from Serbian defense plant explosion rises to 21",
+  "angle": "Death toll hits 21 in massive Serbian defense plant explosion",
   "event": true,
   "first": "2026-12-20T08:18:03+00:00",
   "first_seen": "2026-12-21T07:29:52+00:00",
   "fresh": true,
   "last_dev": "2026-12-31T05:37:30+00:00",
-  "last_seen": "2026-12-31T09:31:41+00:00",
-  "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE92cUVTQ041ZTNFWTlwOXNWOFVNU1FPaXd6ekFnUWJ0NWljaUk1OVRrT193OVZMNU1ib1pfdzdWMDJzRGh5dEIxYUM2YmttX0hu?oc=5",
+  "last_seen": "2026-12-31T12:26:57+00:00",
+  "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9tWkgyRUJpZ1Npa01xdlctUXNjUXRhcmhVYkZtdUg5MU91X3Q5S3JRQkZEbGZ2RWdkQ0NBMzRlc3FyMEMtMlJmVjNDdlhfbDA1V2VvR2dqZUIta3RaWGV0SWRjQ0lUZS1JZzk4OQ?oc=5",
   "next": "official investigation report",
   "next_date": "2027-01-25",
   "niche": "DISASTER",
@@ -60176,6 +60160,7 @@
    "KSAT",
    "Khaleej Times",
    "Kyiv Post",
+   "Letters from an American | Heather Cox Richardson",
    "NBC News",
    "Naharnet",
    "Reuters",
@@ -60211,7 +60196,7 @@
   "proven": false,
   "sent": null,
   "size": 9,
-  "title": "Death toll from explosion at Serbian defense plant rises to 21",
+  "title": "December 30, 2026",
   "topic": "Serbian defense plant explosion",
   "us": 1,
   "visual": 3,
@@ -61606,7 +61591,7 @@
    "Arise News",
    "SFG Media"
   ],
-  "pot": 9,
+  "pot": 5,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -61697,7 +61682,7 @@
    "24NewsHD",
    "UrduPoint"
   ],
-  "pot": 17,
+  "pot": 13,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -62662,7 +62647,7 @@
    "Cleveland.com",
    "Newsweek"
   ],
-  "pot": 11,
+  "pot": 7,
   "proven": false,
   "sent": null,
   "size": 4,
@@ -63177,7 +63162,7 @@
    "safety4sea",
    "매일경제"
   ],
-  "pot": 36,
+  "pot": 32,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -65252,7 +65237,7 @@
    "NorthcentralPA.com",
    "PennLive.com"
   ],
-  "pot": 29,
+  "pot": 25,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -65281,7 +65266,7 @@
    "WHP Harrisburg",
    "hbgpalocalnews.bsky.social"
   ],
-  "pot": 34,
+  "pot": 30,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -65308,7 +65293,7 @@
    "NorthcentralPA.com",
    "PennLive.com"
   ],
-  "pot": 40,
+  "pot": 36,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -65872,33 +65857,6 @@
   "visual_what": "tanker fire footage",
   "war": false
  },
- "tanker-fire-saudi-arabia": {
-  "angle": "Tanker Catches Fire After Projectile Strike Off Saudi Arabia",
-  "event": true,
-  "first": "2026-12-25T15:20:36+00:00",
-  "first_seen": "2026-12-26T12:10:51+00:00",
-  "fresh": true,
-  "last_dev": "2026-12-25T15:20:36+00:00",
-  "last_seen": "2026-12-26T12:10:51+00:00",
-  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE92aWFTVnBlZVJVSWZsOVhWZmNhaGZTVDVDdVRWVHNlYkM0eWNtYVJ0VXhuQzZkQTVnNEUwc0FnTjk4RlB3N3FJRHg2NXVZM00zYWc?oc=5",
-  "niche": "BOAT",
-  "one_line": "A tanker caught fire after being hit by a projectile off the coast of Al Jubail, Saudi Arabia.",
-  "outlets": [
-   "Iran International",
-   "PrimeXBT",
-   "The Hans India"
-  ],
-  "pot": 18,
-  "proven": false,
-  "sent": null,
-  "size": 7,
-  "title": "Tanker hit by projectile off Saudi Arabia catches fire, UKMTO says",
-  "topic": "Tanker fire Saudi Arabia",
-  "us": 1,
-  "visual": 2,
-  "visual_what": "tanker fire",
-  "war": true
- },
  "tanker-mt-al-tarf-attack": {
   "angle": "Two Sailors Missing After Tanker Struck Off Oman",
   "event": true,
@@ -66047,32 +66005,6 @@
   "visual_what": "damaged tanker",
   "war": true
  },
- "tanker-struck-oman-missing-sailors": {
-  "angle": "Two Sailors Missing After Oil Tanker Struck Off Oman",
-  "event": true,
-  "first": "2026-12-25T20:19:20+00:00",
-  "first_seen": "2026-12-26T12:10:51+00:00",
-  "fresh": true,
-  "last_dev": "2026-12-25T20:19:20+00:00",
-  "last_seen": "2026-12-26T12:10:51+00:00",
-  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRmRoTm5hbjE2ZHlTMUx1OVpwcEJIWDVlMElFTGVXbEFPZFhvYklxUWRhaGpBU1Q4YkwyLWlEV2dYZkdmWjQwdXlfOXRYRUVQcERRTWNDTWRycndPeFd2WU1TMno2WVhsMzBHZ2lBTEV5aHhqRDY0WG1ZcDdDNXdCQW5nbWY1b3hLT2x1ZUlCamFPR1k?oc=5",
-  "niche": "BOAT",
-  "one_line": "Two Indian sailors are missing after an oil tanker was struck off the coast of Oman.",
-  "outlets": [
-   "Daily Tribune",
-   "The Daily Star Lebanon"
-  ],
-  "pot": 22,
-  "proven": false,
-  "sent": null,
-  "size": 7,
-  "title": "Two Indian sailors missing after tanker struck off Oman",
-  "topic": "Tanker struck Oman missing sailors",
-  "us": 1,
-  "visual": 2,
-  "visual_what": "tanker footage",
-  "war": true
- },
  "tax-law-changes-2027-llc-sales-tax": {
   "angle": "New Tax Changes for 2027: LLC vs S Corp and Sales Tax Updates",
   "event": false,
@@ -66090,7 +66022,7 @@
    "CiberCuba",
    "KSDY Canal 50 San Diego"
   ],
-  "pot": 5,
+  "pot": 1,
   "proven": false,
   "sent": null,
   "size": 3,
@@ -67164,7 +67096,7 @@
    "EWN",
    "eNCA"
   ],
-  "pot": 15,
+  "pot": 11,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -67191,7 +67123,7 @@
    "EWN",
    "eNCA"
   ],
-  "pot": 26,
+  "pot": 22,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -67391,7 +67323,7 @@
    "The New Indian Express",
    "The Peninsula Qatar"
   ],
-  "pot": 27,
+  "pot": 23,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -67421,7 +67353,7 @@
    "Newsd.in",
    "The New Indian Express"
   ],
-  "pot": 15,
+  "pot": 11,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -67449,7 +67381,7 @@
    "The New Indian Express",
    "The Peninsula Qatar"
   ],
-  "pot": 21,
+  "pot": 17,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -67768,7 +67700,7 @@
   "niche": "OTHER",
   "one_line": "Political analysis on Donald Trump facing a new political reality in January.",
   "outlets": [],
-  "pot": 5,
+  "pot": 1,
   "proven": true,
   "sent": null,
   "size": 2,
@@ -68089,18 +68021,18 @@
   "war": false
  },
  "tucson-f16-collision": {
-  "angle": "Two F-16 fighter jets collide and catch fire at Tucson International Airport",
+  "angle": "Two F-16s Catch Fire After Ground Collision in Tucson",
   "event": true,
   "first": "2026-12-29T20:45:00+00:00",
   "first_seen": "2026-12-30T00:59:01+00:00",
   "fresh": true,
   "last_dev": "2026-12-30T18:53:41+00:00",
-  "last_seen": "2026-12-31T11:57:39+00:00",
+  "last_seen": "2026-12-31T12:26:57+00:00",
   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPXzJlMXFfNEpoVnVvclFpSXgtSEtKaE9SdWxVaTlGVkJMNGxzZGxFRGZCZlg3Ync2Z2tBbkZ3WkszTFU5eFlsZUQxSjVrWTliQkdScV82bndrcWV2dnRRVDZjMXhfazN2V0YtQWgxTVBPSVhlbnVFRmdKMkw3N29CWjNxOTVDc0pwRGh6ZmV3VHh5UEtVMTZ6ejlOeWtyZjl5dW5GNG56STZ5bl9sVVNpNERyTUpyOUZwZVkyYzBFb2JjYVV3VTlFRkFvTmVXRWdzVmpzb1VPQjXSAd4BQVVfeXFMUHhpVVVvV0ppMUlkSHVRdzlCcDlOYlhNRmtmenlrX3FibHJ5ZkJyY2FSYUxPcWZRd1hVZWVTNGFFRmpBSmthQnJzWTFJSWd2Q1FLMk11em9GeDgzSC1fQjJNeXhBd3p4RlF1QTl0b2puQlo2N3VyUGtUTFNhWXMyS0VjeDdhWkl5cXBSa3VSazVCRGJtNlhFYVBSSmRYSjZrMDRsalBrMlF5bTJVMmdnWmdqU2xfRDlITzdqVG14RGF0cjlkTUQ4d1pibk4zc01mNjcwQUpya0ZSLVFsOFJB?oc=5",
-  "next": "NTSB preliminary report",
+  "next": "official accident report",
   "next_date": "2027-01-30",
   "niche": "FLIGHT",
-  "one_line": "Two Taiwanese military F-16 jets collided and caught fire on the ground at Tucson International Airport.",
+  "one_line": "Two Taiwanese military F-16 jets caught fire after colliding on the ground at Tucson International Airport.",
   "outlets": [
    "104.5 WOKV",
    "12News",
@@ -68203,11 +68135,11 @@
   "sent": "2026-12-30T00:59:01+00:00",
   "size": 9,
   "title": "F-16 crash: 2 Taiwanese military fighter jets catch fire after colliding on the ground at Tucson, Arizona International Airport",
-  "topic": "Tucson F-16 ground collision",
+  "topic": "Tucson F-16 collision",
   "update_sent": "2026-12-30T18:53:41+00:00",
   "us": 2,
   "visual": 3,
-  "visual_what": "fire and collision footage",
+  "visual_what": "fire and wreckage",
   "war": false,
   "yt_best": {
    "channel": "ABC7 Chicago",
@@ -69577,34 +69509,6 @@
   "visual_what": "flight path map",
   "war": false
  },
- "united-757-flight-control-emergency": {
-  "angle": "United Boeing 757 Declares Emergency Over Flight Control Malfunction",
-  "event": true,
-  "first": "2026-12-25T11:35:00+00:00",
-  "first_seen": "2026-12-26T12:10:51+00:00",
-  "fresh": true,
-  "last_dev": "2026-12-25T11:35:00+00:00",
-  "last_seen": "2026-12-26T12:10:51+00:00",
-  "link": "https://airlive.net/emergency/2026/12/25/united-32-year-old-boeing-757-declares-emergency-over-flight-control-malfunction-on-approach-to-newark/",
-  "next": "NTSB preliminary report",
-  "next_date": "2027-01-26",
-  "niche": "FLIGHT",
-  "one_line": "A 32-year-old United Boeing 757 declared an emergency due to a flight control malfunction near Newark.",
-  "outlets": [
-   "AIRLIVE",
-   "vibewire.bsky.social"
-  ],
-  "pot": 15,
-  "proven": false,
-  "sent": null,
-  "size": 6,
-  "title": "United 32-year-old Boeing 757 declares emergency over flight control malfunction on approach to Newark",
-  "topic": "United 757 flight control emergency",
-  "us": 2,
-  "visual": 1,
-  "visual_what": "plane photo",
-  "war": false
- },
  "united-757-newark-emergency": {
   "angle": "United Boeing 757 declares emergency over flight control malfunction",
   "event": true,
@@ -69664,20 +69568,21 @@
   "war": false
  },
  "united-airlines-device-fire": {
-  "angle": "NTSB investigates after passenger burned by charging device on United flight",
+  "angle": "Passenger Burned After Device Catches Fire on United Flight",
   "event": true,
   "first": "2026-12-30T20:18:10+00:00",
   "first_seen": "2026-12-30T23:46:26+00:00",
   "fresh": true,
   "last_dev": "2026-12-31T10:29:54+00:00",
-  "last_seen": "2026-12-31T11:57:39+00:00",
-  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMVh2ZkZqNXJtdnQzaDAybTAwMExMUGR3Mm5SMlR3Uml2a250TjZEU0tKVzBiUnkwV0RvalpSaFduRWRUZS04NmNYazZQRlFPSEN5amFMRGZmOURnaHpxSzRXNFJNSHItOUF0T1QwSkVPd3ZXbnJ0WGFKVE9ybXQzaHdSbVJXTGJpbmJWankxbC10LXB4Z05ReFBn?oc=5",
+  "last_seen": "2026-12-31T12:26:57+00:00",
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTFBkMi1PYzF6c0RIRzRpMWFnOEtqck8tc1pZZU9BU3ZhSnJGbXBFQzRhOVp0Vk0tdENmZGNDSWJ2WGVBUC1KZU5UUVZSUVl1ZzJQMUdBdFFXLWkycXBVMWVUWm9NOEJTREZqNm1FUUUxUXVFU3FUVkJSUXdobTAwZDZpenB0SmdDOWhnTDU4LVhDa3lKb2JiYWhpZXJ0T3A0eURkStIBqgFBVV95cUxQa08yZmR0R25Ud0xUZEJDdUFxem00aENxV1VWeU5QcXQ3c1N3UzRaQmJJMXhFNGJMX1BlWHlyQk1veXRCTDk2MFJ5SEZvaHNMR21oUDJUT0dqNDk2MktDaEJsNGpqdTgwaTRDbi1kdk5LeDRwdTh3Z0o5RjZXRkNycDFYNWhpQVpmaGozX09tOGxQZXZaZkpuSTFXem92aWhLWExaSGlSS2lHQQ?oc=5",
   "next": "NTSB preliminary report",
   "next_date": "2027-01-30",
   "niche": "FLIGHT",
-  "one_line": "A passenger was burned after a charging device caught fire on a United Airlines flight at O'Hare Airport.",
+  "one_line": "A passenger was burned on a United Airlines flight at O'Hare after a charging device caught fire before takeoff.",
   "outlets": [
    "ABC News - Breaking News, Latest News and Videos",
+   "ABC30 Fresno",
    "ABC7 Chicago",
    "AOL.ca",
    "AOL.com",
@@ -69690,11 +69595,11 @@
   "proven": true,
   "sent": null,
   "size": 6,
-  "title": "NTSB opens investigation after charger catches fire on United Airlines flight at O’Hare",
+  "title": "NTSB opens investigation after United passenger burned by electronic device",
   "topic": "United Airlines device fire",
   "us": 2,
   "visual": 2,
-  "visual_what": "photos of device",
+  "visual_what": "aftermath photos",
   "war": false,
   "yt_best": {
    "channel": "ABC News",
@@ -71319,7 +71224,7 @@
    "The Korea Times",
    "The Washington Post"
   ],
-  "pot": 44,
+  "pot": 40,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -74028,7 +73933,7 @@
    "www.mcgoo.com.au",
    "عرب هاردوير"
   ],
-  "pot": 25,
+  "pot": 21,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -75021,6 +74926,54 @@
    "n": 9
   },
   "ytc_at": "2026-12-29T16:41:01+00:00"
+ },
+ "winter-storm-tahoe-jackson-hole": {
+  "angle": "11 Feet of Snow: Winter Storms Devastate New Year's Plans",
+  "event": true,
+  "first": "2026-12-31T12:10:00+00:00",
+  "first_seen": "2026-12-31T12:26:57+00:00",
+  "fresh": true,
+  "last_dev": "2026-12-31T12:10:00+00:00",
+  "last_seen": "2026-12-31T12:26:57+00:00",
+  "link": "https://blog.palisadestahoe.com/operations/december-29-operations-update/",
+  "next": "storm cleanup and damage reports",
+  "next_date": "2027-01-02",
+  "niche": "WEATHER",
+  "one_line": "Winter storms bring up to 11 feet of snow and 80 mph gusts to Lake Tahoe and Jackson Hole, forcing New Year's Eve cancellations.",
+  "outlets": [
+   "Autoblog",
+   "KUNR",
+   "Palisades Tahoe"
+  ],
+  "pot": 88,
+  "proven": true,
+  "sent": null,
+  "size": 8,
+  "title": "Operations Update: Wednesday, December 30 Mountain Closure",
+  "topic": "Winter storm Tahoe Jackson Hole",
+  "trend": "lake tahoe weather snow",
+  "trend_traffic": 5000,
+  "us": 2,
+  "visual": 3,
+  "visual_what": "blizzard footage",
+  "war": false,
+  "yt_best": {
+   "channel": "Connor Croff",
+   "comp": false,
+   "hours": 10.8,
+   "title": "🔴 Donner Pass Blizzard Coverage | Live Storm Chaser",
+   "vid": "Wygm2MsVKrA",
+   "views": 1207074,
+   "vph": 111623,
+   "x": 21
+  },
+  "ytc": {
+   "best": null,
+   "best_vph": 0,
+   "footage": false,
+   "n": 0
+  },
+  "ytc_at": "2026-12-31T12:26:57+00:00"
  },
  "winterport-boat-fire": {
   "angle": "Man found dead after Christmas Day boat fire in Winterport",
