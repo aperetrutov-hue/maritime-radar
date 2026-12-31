@@ -1,5 +1,5 @@
 {
- "ai_calls": 58,
+ "ai_calls": 59,
  "alerts": [],
  "blocked": [
   {
@@ -1341,6 +1341,13 @@
    "score": 10,
    "story": "none",
    "title": "only in new Orleans",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "uss-lexington-corpus-christi-museum",
+   "title": "A legendary U.S. Navy aircraft carrier ended its lon",
    "us": true
   }
  ],
