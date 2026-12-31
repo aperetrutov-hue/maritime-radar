@@ -1431,57 +1431,6 @@
   "topic": "Capsized diesel tanker tow",
   "us": true
  },
- "cargo-ship-aground-turkish-black-sea": {
-  "alerted": "2026-12-10T06:49:59+00:00",
-  "big_sent": true,
-  "breaking": true,
-  "brk_at": "2026-12-24T18:13:57+00:00",
-  "brk_score": 85,
-  "eff": 25,
-  "first_seen": "2026-12-08T03:59:27+00:00",
-  "headlines": [
-   "Raging Turkish Black Sea storm grounds ship as 15 seafarers rescued",
-   "Turkish Freighter Runs Aground Off Russian Beach Resort",
-   "Turkish cargo ship grounded off Russia’s Black Sea coast amid rough weather",
-   "The end for the 274-meter oil tanker stranded for a year in the Black Sea.",
-   "Romania Searches for Missing Cargo Ship Captain",
-   "An abandoned tanker built to carry about 150,000 tons is stuck on the rocks less than 500 feet from shore on the Black Sea, its owners say they can't move it, and getting it off may mean cutting away the rock before five or more tugboats can pull it free"
-  ],
-  "hot": "cargo-ship-aground-turkish-black-sea",
-  "last_seen": "2026-12-24T18:13:57+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQzhpMVVNOGd3dDlNdkpienFtcnhfeGxHQ0dvX3RFMHdiVFg0d19BQzN6cTlGV0xYZWI5eENEQk5GOHl3N2JMWG92N2xNWmJwSmlUcFRjLVFMdUFFZUF2b0FXZDhrTkZFeThIbDRrWl8wcUlTYWloTlVXa204Y3lJdm03Yw?oc=5",
-   "published": "2026-12-24T16:00:00+00:00",
-   "title": "An abandoned tanker built to carry about 150,000 tons is stuck on the rocks less than 500 feet from shore on the Black Sea, its owners say they can't move it, and getting it off may mean cutting away the rock before five or more tugboats can pull it free"
-  },
-  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQzhpMVVNOGd3dDlNdkpienFtcnhfeGxHQ0dvX3RFMHdiVFg0d19BQzN6cTlGV0xYZWI5eENEQk5GOHl3N2JMWG92N2xNWmJwSmlUcFRjLVFMdUFFZUF2b0FXZDhrTkZFeThIbDRrWl8wcUlTYWloTlVXa204Y3lJdm03Yw?oc=5",
-  "names": [
-   "Omaya",
-   "Oris So"
-  ],
-  "one_line": "An abandoned tanker remains stuck on rocks in the Black Sea, with complex salvage operations required.",
-  "recent": [
-   {
-    "published": "2026-12-24T16:00:00+00:00",
-    "source": "Autonocion.com",
-    "trade": false
-   }
-  ],
-  "score": 85,
-  "sources": [
-   "Data Portuaria",
-   "TradeWinds News",
-   "The Maritime Executive",
-   "Baird Maritime",
-   "Vietnam.vn",
-   "MarineLink",
-   "Autonocion.com"
-  ],
-  "started": null,
-  "title": "An abandoned tanker built to carry about 150,000 tons is stuck on the rocks less than 500 feet from shore on the Black Sea, its owners say they can't move it, and getting it off may mean cutting away the rock before five or more tugboats can pull it free",
-  "topic": "Cargo ship aground Black Sea",
-  "us": false
- },
  "charisma-boat-sinking": {
   "alerted": null,
   "big_sent": false,
@@ -7259,74 +7208,6 @@
   ],
   "title": "Salvaging of MV Barima faces serious “mud” challenges, vehicle retrieved",
   "topic": "MV Barima sinking",
-  "us": false
- },
- "mv-filipinas-jagna-grounding-leyte": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -5,
-  "first_seen": "2026-12-24T01:47:39+00:00",
-  "headlines": [
-   "Marina: Poor maintenance caused vessel flooding; ship line fined P130K",
-   "Double trouble at sea: Chester Cokaliong’s ferry firm fined just P130,000 over electrocution risk, faces fresh MARINA case",
-   "Another ship, another headache: Cokaliong Shipping faces fresh MARINA case",
-   "Marina fines shipping firm over flooding on Cebu-bound passenger vessel",
-   "MARINA fines Cokaliong P130,000 over flooding on MV Filipinas Butuan",
-   "Marina fines Cokaliong Shipping Lines P130,000"
-  ],
-  "hot": "mv-filipinas-jagna-grounding-leyte",
-  "last_seen": "2026-12-24T18:13:57+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPN3pYOXlINjRyUEEzYUt0VkMzcVI4MW5Wakp2ajV5RFJ5ZV9rZUI3VG1LWTZia0JXd0NFRFNQQWxvQWJJT214X2drY2drVW9PZHBRUzZFSEF2TjB2Z2VmNFJnbnZ3WjlBczlJaWNtYkZjWkdtWm1HRGRpSnAtMUx4VDB5U09JeEdn?oc=5",
-   "published": "2026-12-24T17:36:02+00:00",
-   "title": "MARINA fines Cokaliong P130,000 over flooding on MV Filipinas Butuan"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPN3pYOXlINjRyUEEzYUt0VkMzcVI4MW5Wakp2ajV5RFJ5ZV9rZUI3VG1LWTZia0JXd0NFRFNQQWxvQWJJT214X2drY2drVW9PZHBRUzZFSEF2TjB2Z2VmNFJnbnZ3WjlBczlJaWNtYkZjWkdtWm1HRGRpSnAtMUx4VDB5U09JeEdn?oc=5",
-  "names": [
-   "MV Filipinas Butuan"
-  ],
-  "one_line": "MARINA has fined Cokaliong Shipping Lines following a flooding incident on the MV Filipinas Butuan.",
-  "recent": [
-   {
-    "published": "2026-12-24T06:53:10+00:00",
-    "source": "Bilyonaryo Business",
-    "trade": false
-   },
-   {
-    "published": "2026-12-24T09:21:43+00:00",
-    "source": "Politiko.com.ph",
-    "trade": false
-   },
-   {
-    "published": "2026-12-24T08:36:56+00:00",
-    "source": "Manila Bulletin",
-    "trade": false
-   },
-   {
-    "published": "2026-12-24T17:36:02+00:00",
-    "source": "astig.ph",
-    "trade": false
-   },
-   {
-    "published": "2026-12-24T16:00:00+00:00",
-    "source": "Philstar.com",
-    "trade": false
-   }
-  ],
-  "score": 55,
-  "sources": [
-   "Daily Tribune",
-   "Inquirer.net",
-   "Cebu Daily News",
-   "Bilyonaryo Business",
-   "Politiko.com.ph",
-   "Manila Bulletin",
-   "astig.ph",
-   "Philstar.com"
-  ],
-  "title": "MARINA fines Cokaliong P130,000 over flooding on MV Filipinas Butuan",
-  "topic": "Ferry flooding fine",
   "us": false
  },
  "namhae-hadong-fishing-boat-capsizing": {
