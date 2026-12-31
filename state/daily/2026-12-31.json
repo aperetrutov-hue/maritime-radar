@@ -1,5 +1,5 @@
 {
- "ai_calls": 223,
+ "ai_calls": 224,
  "alerts": [],
  "blocked": [
   {
@@ -321,6 +321,16 @@
    "conf": 85,
    "reason": "Shipping disruptions in the region are linked to ongoing regional conflicts affecting maritime trade routes.",
    "title": "India's top LNG importer renews force majeure on gas supplies as shipping disruption persists"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Oil Prices Jump 7% as Trump Considers Additional Strikes on Iran"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Houthis Lay Naval Mines in Southern Red Sea"
   }
  ],
  "items": [
@@ -3409,6 +3419,34 @@
    "score": 50,
    "story": "migrant-boat-sinking",
    "title": "Several dead or missing after Sudanese illegal migrants hit trouble off Libya",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "none",
+   "title": "Man hospitalized with burns after fire on United plane at Chicago O’Hare; NTSB investigating",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 5,
+   "story": "none",
+   "title": "Phoenix to see overnight rain as winter storm moves across Arizona",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 5,
+   "story": "none",
+   "title": "California storm postpones Rose Parade for first time in 137 years",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "none",
+   "title": "London police urge safe driving ahead of New Year’s Eve after 3 impaired driving arrests",
    "us": false
   }
  ],
