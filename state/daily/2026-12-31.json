@@ -1,5 +1,5 @@
 {
- "ai_calls": 271,
+ "ai_calls": 272,
  "alerts": [],
  "blocked": [
   {
@@ -3989,6 +3989,20 @@
    "score": 20,
    "story": "coastal-storm-hampton-roads",
    "title": "TILLAMOOK COUNTY EMERGENCY MANAGEMENT ADVISORY: Coastal Flood Advisory from 04:00AM until 11:00AM Thursday, Dec. 31",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "i-90-truck-crash",
+   "title": "Broward man knowingly left man pinned under truck to buy coffee, cigarettes: BSO",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "billionaire-superyacht-lawsuit",
+   "title": "Billionaires, tech moguls and their superyachts land in St. Barts for New Year’s Eve",
    "us": true
   }
  ],
