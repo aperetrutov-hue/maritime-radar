@@ -24,7 +24,7 @@
  "1880-lake-superior-shipwreck-found": {
   "added": "2026-12-20T09:13:11+00:00",
   "first": "2026-12-19T19:23:00+00:00",
-  "last_check": "2026-12-28T15:07:41+00:00",
+  "last_check": "2026-12-31T15:22:33+00:00",
   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNVdNYkFoSHF6RWdwZzJDY1RBc3JtcUo3ZDZXd25JSFBUZk5DOEZlTFdHNUxycG41ejRJeTE1UXI3Z2xLcmUzTC02ejU2WkZCTFB2RzdZQlVvc3VmdGVKTURaSjZJTmVxcEFHWnhTU0ZHc25rUFJwV25iZVl5WUdyZ2pDc21Idw?oc=5",
   "next": "Archaeological artifact recovery updates",
   "next_date": "2027-01-15",
@@ -129,14 +129,24 @@
  "afl-player-missing-boat": {
   "added": "2026-12-28T16:35:40+00:00",
   "first": "2026-12-28T12:01:00+00:00",
-  "last_check": "2026-12-28T16:35:40+00:00",
+  "last_check": "2026-12-31T15:22:33+00:00",
   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNzNaNXZlTWVxUGw4RlE5ZzdNRl84SzBtejU4enhPaXY0SkZ0QTk1OXdOUVR4VkEwWEdSQkxYRGpQaFBRQTU1ZENBWXo4aWY2aWZKYkZoUGFCSUtxMW1yMHl2dW8xaU1nVC1pd3NqdlNuM0JfN1N6Yldsd0lCQXJCakU5bzNxZmFWVHFtc2t0MVA2a3VVQVdncA?oc=5",
-  "next": "Coroner report",
-  "next_date": "2027-02-01",
+  "next": "Inquest into the cause of death",
+  "next_date": "",
   "niche": "BOAT",
   "one_line": "Rescue operations in County Mayo ended after recovery of a body following a river accident.",
   "topic": "Body recovered in Co Mayo river search operation",
-  "waves": []
+  "waves": [
+   {
+    "at": "2026-12-31T15:22:33+00:00",
+    "headline": "Body found in search for woman missing after falling into river in Co. Mayo",
+    "kind": "other",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcl9RYkRXcjlpaTMwS3ZWT2NVVk9ycWszRWI4VmVPMXdGZGZyNmdwNnhNOUhoQndVbjlzRmlOTHhUVUpPOXptYlc2ZDNUeXE3Tkg3Q1VScnVTR014Wktjak93X19LeEF4YU45Y2VpVUdXcFZRbmwxS2xnLUwwTnMweFctVGNOblVncU9sZF9mQzZyNjZjM3AyWVFSOEhPNi05RnZtUmVIcldDWE5zV2J5SFdR?oc=5",
+    "outlets": 8,
+    "size": 4,
+    "what": "The body of 19-year-old Amber O'Donoghue has been recovered from the river in Co Mayo, concluding the search operation."
+   }
+  ]
  },
  "afton-mountain-rockslide-emergency": {
   "added": "2026-12-18T04:38:29+00:00",
@@ -3492,7 +3502,7 @@
  "california-king-tides-pacifica": {
   "added": "2026-12-28T17:05:09+00:00",
   "first": "2026-12-26T23:59:09+00:00",
-  "last_check": "2026-12-28T17:05:09+00:00",
+  "last_check": "2026-12-31T15:22:33+00:00",
   "link": "https://youtu.be/FFD6yqZkI0E",
   "niche": "WEATHER",
   "one_line": "Extreme king tides battered Pacifica, forcing emergency crews to reinforce crumbling coastal seawalls.",
@@ -3915,14 +3925,24 @@
    "baytown-train-derailment"
   ],
   "first": "2026-12-28T16:19:00+00:00",
-  "last_check": "2026-12-28T18:33:04+00:00",
+  "last_check": "2026-12-31T15:22:33+00:00",
   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE56QzdwRFBpdWJvcFBZY0pzMWt6RTJGaDE2YWVGNy1pbVBjZGlySUpNTERCX0E0ZUVxczBGRE1yU18zU25oa1RFM2s0V1pfM21rTFl1cHRESlB2Y3ZIWGM5UmRabjdKcFpGN0FGeA?oc=5",
-  "next": "NTSB preliminary report",
-  "next_date": "2027-01-28",
+  "next": "NTSB preliminary investigation report",
+  "next_date": "",
   "niche": "RAIL",
   "one_line": "Approximately 21 freight cars derailed in Chambers County, Texas, forcing the closure of SH-146.",
   "topic": "Chambers County train derailment",
-  "waves": []
+  "waves": [
+   {
+    "at": "2026-12-31T15:22:33+00:00",
+    "headline": "Texas 146 reopens after 21-car train derailment in Chambers County, emergency officials say",
+    "kind": "other",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQa3hTWC14WkVpMEt3YlBhTkR4Ylh5SUJ0Q212TE44ZkhaakhuY2dUeFptNXVBbWJSTm1SY3FRMm9CUldOem5oSFdvZlk1REZCdm5WUzFqSjYyWWhhSEdCMGxWTi0wQmptcV9NcVAwa2R0OTJoN1NGWHJEX2hDakZyQXRwbXB4U1NsTm92SElsT24xSFdUeFQ0Z3pnWmNlbHZHODc3bFJsbVBpdw?oc=5",
+    "outlets": 2,
+    "size": 3,
+    "what": "Texas SH-146 has officially reopened following the cleanup of the 21-car Union Pacific train derailment."
+   }
+  ]
  },
  "channelview-lyondellbasell-plant-fire": {
   "added": "2026-12-17T15:10:25+00:00",
@@ -5660,7 +5680,7 @@
  "december-2026-east-coast-noreaster": {
   "added": "2026-12-28T17:05:09+00:00",
   "first": "2026-12-27T18:53:09+00:00",
-  "last_check": "2026-12-28T17:05:09+00:00",
+  "last_check": "2026-12-31T15:22:33+00:00",
   "link": "https://youtu.be/FqLrvTLGQ40",
   "next": "storm landfall and damage reports",
   "next_date": "2026-12-29",
@@ -5920,7 +5940,7 @@
  "delta-near-miss-kansas": {
   "added": "2026-12-28T18:03:37+00:00",
   "first": "2026-12-27T19:05:35+00:00",
-  "last_check": "2026-12-28T18:03:37+00:00",
+  "last_check": "2026-12-31T15:22:33+00:00",
   "link": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxOeWpsUGFKUVBocVNwSGlYc1RpQldxS3M4bmg2YTU4aWpWMlZFbzhXRFpkclpxNDU3U01lRF93ZGRJN0pfV25zMWJiZm1LUGlWN3hZUHdMb25COWpHdWRPRzVZbEMtM1pnQ1c3akhrcUpTLWtfQWZtOGpqQUc5SU11QXBuSE9CMHFoQkxxemRkT2k0MXNkQXhXSXBieVBPczlrSURFYS1MZktrZ2xveEYzTkNyRURvZjJtQ2xHSkdKRXpwZkpZWjNJSmZ5UGJvblZ6VGZ1RE40VzNwa1JkaHN4NFVwTGI4WVZ4alpPd2hSVGRxMjF4Y2dzaTdmZnI2QUZnRzNTNVNCN0NhUVk3VmZaS19ENjRNV05HUmtCd2pJbUhoa1VNc1BHeE81bFdjNklIcVN5Zi00T05yZ0gzSlczNGFGeW5rYVJ2RnB0MEhDVzg?oc=5",
   "next": "FAA investigation report",
   "next_date": "2027-06-29",
@@ -6030,7 +6050,7 @@
   "next": "court appearance",
   "next_date": "2027-01-02",
   "niche": "BOAT",
-  "one_line": "Soccer star Diógenes Vinicius and his baby died after their speedboat capsized, leading to the operator's arrest.",
+  "one_line": "Brazilian soccer star Diógenes Vinicius, his 11-month-old son, mother, and nanny died after their speedboat capsized.",
   "topic": "Diógenes Vinicius boat tragedy",
   "waves": []
  },
@@ -9795,7 +9815,7 @@
  "indonesia-landslide": {
   "added": "2026-12-28T16:35:40+00:00",
   "first": "2026-12-27T18:23:00+00:00",
-  "last_check": "2026-12-28T16:35:40+00:00",
+  "last_check": "2026-12-31T15:22:33+00:00",
   "link": "https://news.google.com/rss/articles/CBMilwNBVV95cUxOcUN1bFR0cE11bDJHUnBST2t3ZFBZeXM0Mlk2TURmelRYaW1lOVhPLXFNTUQ2Z2UxWGlWbm93dU9rdnFKTjk1RnRrSUl2U3FvOXhiVTdiVnBSa1NlMURlOThDbTVTS19TS1F6Q25JWXpxWDhDMDFMQ2loWTcyX2t1ZkFuY2I1b1ptUXh1c2tUM2dvYk5ZTS0yb1FQWXVHTTZ6MnJDdnBtQTliU2ZXY01lZ3pfZmtaU2dqbzFmQk5pdHVIMWxBZzkzSUItUHc3SlBKUUxyTEE0QUdkdzdIZkpRR3lxelpOVDBlNV9SNEVFSDJELWQyNkx5Ymo1RTQxWThvMVRlaTM4T0FCOEt4dlJJODN4dlFQMHp0RTRIbzFQQ01aOVhpektxT3JIQ2ZNMU8xX2dSd21QRE52VWJOcllSR0F3R2hhWDlHR3ZwelBpajRQUjFCQk9KbW9VdzRoMUxKUjRJSWluOGRyd0Y4ME5zSmFVV2dDamU3bEVqRHA1LUZrY0RYTm1zMmdJWGNPcjZRMEtuVlBIbw?oc=5",
   "next": "death toll update",
   "next_date": "2026-12-29",
@@ -10659,8 +10679,8 @@
   "first": "2026-12-26T02:19:03+00:00",
   "last_check": "2026-12-31T14:52:55+00:00",
   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVEwyY1lNS1JBME9KSTEwaUxld3pyejJIMmRaV2JxQm9fdGZBTGhTbGdGSmZ5MlNZWllNU3ZLYVBWWVdfYVZTb1V2bVFNTHE1anloa1dUd0FwZjZLSmtGc090a3pEeXVtc1d1NUJaaVBtS0FZVzZlanUyUHl3aTJ6czIzZDJ5VWUyZ3BYcEpJYXJsWWdHaThIVE5panFIS0pRSzZoMnE5WG9tUQ?oc=5",
-  "next": "Completion of search and rescue operations and final death toll confirmation",
-  "next_date": "2027-01-03",
+  "next": "recovery of missing soldiers",
+  "next_date": "2026-12-29",
   "niche": "DISASTER",
   "one_line": "At least 65 people have been killed following a massive avalanche in a Himalayan village in Kashmir.",
   "topic": "Kashmir avalanche tragedy",
@@ -12598,11 +12618,11 @@
   ],
   "first": "2026-12-28T05:13:33+00:00",
   "last_check": "2026-12-31T04:38:55+00:00",
-  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWElzZTZDOUpjc05XeXdNWXRIbWQ4T1NTMDFuUTFzRXp6X1NvblJZN1Rzck1yNm1yQUd4UWxPc19vM0lDUzQ3bG5YdkdkWXZkbUNPOWFhZFR5OFFNX0VPODlLX3YtcmhqOEFmbm45ME0wRFYtMTRIRDNDSVI4QjdUOGJoMkR5M25CMVZ5bTA1ZUJoODJ3WG5hLVNLY0habU9DXzJvREwwbUFldms5?oc=5",
-  "next": "trial of suspect",
-  "next_date": "2027-01-03",
+  "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPcllqcV9Pc1A5WEpyVW9kR2U5dVlLYVl4Ml9ja0hlOXFsVEdYcUw5TGRVa29XWHVqX2s4aDdTaVdyM2xXMnN6ZFpuS3RuX0t0YU9pR295aU5DdlRCS1d1ekxZMlRQVjNGOG14WGxQcUdBNno2bG1pcFF1V0syUFg4cVpYZHBua1M2b1JXNlJWbGc1cU9sWmV5ZzJjUjhjNm02cEhEOVFiOE5sV3NTNlpXMjVnNVZ4Sy1GeHZiZEZZenBTS3VhdVlJSVNqYThsUHBGdU5zWlE3ZlB5WGxxaUJMQnJZMHRxRVVpNDFKTFIyakpqeExJR2w1S21TU2J5dk5JUVJEaUNtc0lsbDZraU93UUhYbmtjTUc3R25OUA?oc=5",
+  "next": "police investigation update",
+  "next_date": "2027-01-05",
   "niche": "ENG",
-  "one_line": "Eight people were killed in a building collapse in Leverkusen, Germany, with a suspect now in custody.",
+  "one_line": "German police seek to question a hospitalized man following a building collapse that killed 8 people.",
   "topic": "Leverkusen building collapse",
   "waves": [
    {
@@ -12705,7 +12725,7 @@
  "long-beach-small-plane-emergency-landing": {
   "added": "2026-12-28T17:05:09+00:00",
   "first": "2026-12-27T19:37:42+00:00",
-  "last_check": "2026-12-28T17:05:09+00:00",
+  "last_check": "2026-12-31T15:22:33+00:00",
   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeHBjVzgzcGhBTzlmSGluUV9uZVhqMUZ1a0dnRVZTRjNIbVhvVnJ2a3BkVXBBOHM2RzJBZURfcG1TZDRFZlpTWG9lenRUTzcxeF9HWUk1MTJSVFBqLUFaTDI2S21aTlhpNkZTZkZ1SUtxMV9hUDJrTEF5RWxnaW9nekl4cEpUZnQxM2JfUDZveldIX1Etc1pUdzRIZjhBdTNwbTZzSjJn?oc=5",
   "next": "FAA incident report",
   "next_date": "2027-01-27",
@@ -22814,10 +22834,10 @@
  "us-military-planning-cuba": {
   "added": "2026-12-20T10:30:55+00:00",
   "first": "2026-12-19T01:36:55+00:00",
-  "last_check": "2026-12-28T17:05:09+00:00",
+  "last_check": "2026-12-31T15:22:33+00:00",
   "link": "https://youtu.be/9fpFG-76xvQ",
-  "next": "International response and potential Cuban retaliation",
-  "next_date": "2026-12-29",
+  "next": "UN Security Council resolution or statement",
+  "next_date": "2027-01-01",
   "niche": "MILITARY",
   "one_line": "Reports emerge of US military planning and escalating pressure on Cuba as officials weigh potential operations.",
   "topic": "Trump hints at future for Cuba as military tensions rise",
@@ -22839,16 +22859,25 @@
     "outlets": 7,
     "size": 10,
     "what": "President Donald Trump confirmed that US forces conducted a precision strike on a military facility and naval shipyard in Havana, citing the development of drones capable of reaching the US."
+   },
+   {
+    "at": "2026-12-31T15:22:33+00:00",
+    "headline": "Trump’s Cuba Attack Prompts U.N. Security Council Meeting Today—Here’s What To Watch For",
+    "kind": "other",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOa2N4VnFSRFUtTEJQWmpMbElWVzVlY0tIbkREZXRaTE5Icm5lNW5RQnlpckJHNkd3R0ktcHRRV2FLb2tuX2RoTHRrMFgwSUlPb0lCU2RBcXFTQWpRNHZSTHZPdzVYNkpNSlBuMVlGdWlSRW05YXlaLUcyTnFyMEpyRVNpTnY3Xzh1M0dHemdYeVBJQ0RVYTJGVlpaOFd4QlkxaFFvNERBVWxRc2kxZGNDN3dwQWhOMjZDbjFDOE5mLXR0bG9zQXRhQmk4YUNfUW8?oc=5",
+    "outlets": 2,
+    "size": 8,
+    "what": "The United Nations Security Council has convened a meeting to address rising tensions and potential U.S. military action regarding Cuba."
    }
   ]
  },
  "us-nor-easter-storm": {
   "added": "2026-12-28T15:36:54+00:00",
   "first": "2026-12-28T04:43:17+00:00",
-  "last_check": "2026-12-28T15:36:54+00:00",
+  "last_check": "2026-12-31T15:22:33+00:00",
   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSUVJeDhZR2s2ZGZxVnZ0LVE4b0g0V2FhUVBTcWxGVHl3VnNmSjR1eXdNUDRVcUhrU0t3MnpZYWMzb3NaSUw5M0VGV1VKbkV3clJrMWlDXzA4aUJCNWR1d3c2QmdmcGdYdkJJWlAxQzlBNW9zQmE2MkRrZVUxdUJwSVBiWm9SUHZNV29Bb2RvN1h3WGxpcjdCSzk0Nk5mMVl6blNyN09vNGhoazNLNDVDM1prUjdBaWF4SDJv0gHAAUFVX3lxTFB3T0VFZjVwZkFjR2xQTkdNRndjMms1UXM0TmRodUFDY3k2V29Ram9HYWo2UDdocERTUEN0Nmh0TWtTUUlfZ0l6X1pIYTFsT1h3Nk9uYmlid092VnBXY2ZraE9mVEFHTlA0ZW9tZlpNd3JaV0x1bW9Bemw1d2FhN0p3bHdKYTl6Wk1DWWlpb2VDUmUwcWxXRWtYZDdoTEJpdjJEUFJFRm5pRHBiRkRnVHpIX1lHUE9VM2ozb1RPVlBDRw?oc=5",
-  "next": "Power restoration updates",
-  "next_date": "2026-12-29",
+  "next": "Restoration of power to remaining affected areas",
+  "next_date": "2027-01-02",
   "niche": "WEATHER",
   "one_line": "A powerful nor'easter is hitting the US East Coast, leaving over 93,000 homes and businesses without power.",
   "topic": "US East Coast Nor'easter",
@@ -22861,6 +22890,15 @@
     "outlets": 7,
     "size": 7,
     "what": "The power outage count from the Nor'easter has surged to 400,000 customers across the affected region."
+   },
+   {
+    "at": "2026-12-31T15:22:33+00:00",
+    "headline": "Three killed as nor’easter hits US east coast while powerful storms threaten west",
+    "kind": "toll",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZTVkQTVhcDVjMFBHMG5GWEF3VHJsNWVLa3A2dHZYeUVtMi04ZUhNbUlTVS0zSzZXYVRYLXJVMDhpbFFFNTdBbFh5QzlWejVGby1HclpHSDE2dGVRclVvVGloeGRHckx6MW9Jdkh6bW81N0NKTC1MZEVuTWp5WjM2dDVlNHhnUmRranc0ZTdhNA?oc=5",
+    "outlets": 3,
+    "size": 6,
+    "what": "The death toll from the US East Coast nor'easter has risen to at least four people."
    }
   ]
  },

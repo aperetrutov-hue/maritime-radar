@@ -1,5 +1,5 @@
 {
- "ai_calls": 192,
+ "ai_calls": 199,
  "alerts": [],
  "blocked": [
   {
@@ -276,6 +276,16 @@
    "conf": 95,
    "reason": "Sanctions evasion and shadow fleet activity related to the Russia-Ukraine conflict.",
    "title": "Arctic LNG Tanker Heads to Africa for Unprecedented Cargo Transfer Hours Before EU Ban"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "U.S. Intelligence Finds No Evidence to Support Trump’s Claims of Cuban Threat: Drones Lack the Range, No Missiles Found"
+  },
+  {
+   "conf": 100,
+   "reason": "Military strikes on Cuba impacting maritime routes.",
+   "title": "USA strikes on Cuba prompt cruise ships to change Caribbean itineraries"
   }
  ],
  "items": [
@@ -2895,6 +2905,202 @@
    "score": 55,
    "story": "coast-guard-cocaine-seizure-19000",
    "title": "Exclusive | Coast Guard reveals staggering extent of deep-sea drug seizures",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "none",
+   "title": "2026 in Review: 256 Stories and 2 Million Views",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "none",
+   "title": "Did Panama really buy the Panama Canal for $1?",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "buzios-boat-accident",
+   "title": "'I begged him': Widow of Santos goalkeeper Diógenes breaks silence after horror boat accident killed husband and baby son",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 70,
+   "story": "buzios-boat-accident",
+   "title": "Soccer Star Diógenes Vinicius’ Death Details Revealed By Partner",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 70,
+   "story": "buzios-boat-accident",
+   "title": "Diogenes tried to save infant son in ‘act of desperation’ before both died in boat accident",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 70,
+   "story": "buzios-boat-accident",
+   "title": "Diógenes Vinicius' Widow Describes Fatal Boating Accident",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 65,
+   "story": "buzios-boat-accident",
+   "title": "Harrowing details about crash that killed star and family",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 70,
+   "story": "buzios-boat-accident",
+   "title": "Wife who survived speedboat crash that killed footballer husband and 11-month-old son speaks out",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 70,
+   "story": "buzios-boat-accident",
+   "title": "Body of Santos goalkeeper Diógenes found after Brazil boat tragedy",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 65,
+   "story": "buzios-boat-accident",
+   "title": "Brazilian footballer dead at 25 after boating accident that killed his infant, mum",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 70,
+   "story": "buzios-boat-accident",
+   "title": "Brazil footballer, 25, who died in boat tragedy didn’t know how to swim as wife says he tried to make it to son in water",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 70,
+   "story": "buzios-boat-accident",
+   "title": "Diógenes Vinicius's wife: 13 people, one life vest, and a driver who left",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 70,
+   "story": "buzios-boat-accident",
+   "title": "Brazilian Goalkeeper Diogenes Vinicius Killed in Boating Accident With Mom, 11-Month-Old Son and Nanny",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 65,
+   "story": "buzios-boat-accident",
+   "title": "Santos keeper Diogenes dies with son and mother in boat accident",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 65,
+   "story": "buzios-boat-accident",
+   "title": "Santos goalkeeper Diógenes Vinícius da Silva missing after boat crash; three dead",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 70,
+   "story": "buzios-boat-accident",
+   "title": "Santos GK Diógenes Vinícius, 25, dies in Búzios boat capsize; agent says he jumped in to save son",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 70,
+   "story": "buzios-boat-accident",
+   "title": "Diógenes Vinícius body found Dec 30 after Búzios boat tragedy that killed mother, baby and nanny",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 65,
+   "story": "buzios-boat-accident",
+   "title": "Santos goalkeeper Diógenes Vinicius, 25, dies in boat accident that also killed his infant son",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 70,
+   "story": "buzios-boat-accident",
+   "title": "Santos goalkeeper Diógenes found at 12 metres; son, mother and nanny among four dead in Búzios",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "buzios-boat-accident",
+   "title": "Diógenes Vinicius boat tragedy: pilot arrested for four deaths in Búzios",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 65,
+   "story": "buzios-boat-accident",
+   "title": "Soccer star Diógenes Vinicius dies in tragic boat accident alongside his baby son",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 65,
+   "story": "buzios-boat-accident",
+   "title": "Santos goalkeeper Diógenes Vinicius dies in boat accident",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 70,
+   "story": "buzios-boat-accident",
+   "title": "Diógenes Vinicius boat captain arrested after Santos goalkeeper’s death",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 65,
+   "story": "buzios-boat-accident",
+   "title": "Santos goalkeeper Diógenes dies in boat accident along with mother and infant son",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 60,
+   "story": "buzios-boat-accident",
+   "title": "Who Is Maria Clara Coutinho? Diógenes Vinicius' Wife Survives Brazil Boat Tragedy",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 65,
+   "story": "buzios-boat-accident",
+   "title": "Santos Goalkeeper Diógenes Vinicius Dies After Búzios Accident",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "none",
+   "title": "Carmel to still march in Rose Bowl Parade despite severe weather delays",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "georgia-flooding-douglas",
+   "title": "Carmel Valley home washes out as Carmel River rises",
    "us": true
   }
  ],
