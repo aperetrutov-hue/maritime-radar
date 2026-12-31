@@ -1,5 +1,5 @@
 {
- "ai_calls": 217,
+ "ai_calls": 219,
  "alerts": [],
  "blocked": [
   {
@@ -3301,6 +3301,41 @@
    "score": 60,
    "story": "drug-seizure-vessel",
    "title": "Over 3,500 Pounds Of Cocaine Seized, 4 Detained From Suspected Smuggling Vessel",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "christmas-eve-storm-prep",
+   "title": "Rose Parade postponed due to storm",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "coastal-storm-hampton-roads",
+   "title": "More than 4,500 remain without power in Randolph County",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 40,
+   "story": "local-fire-accident",
+   "title": "Quick Hits: Redmond Bear, Tanker Explosion, Semi crash, Kent Takeover",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "aviation-accident-report",
+   "title": "NTSB opens investigation after electronic device fire burns United passenger",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "cruise-news-roundup-dec-2026",
+   "title": "Puerto Rico to receive ~60,000 cruise ship tourists between Dec 29 and Jan 2",
    "us": true
   }
  ],
