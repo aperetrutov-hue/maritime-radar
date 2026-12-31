@@ -1732,42 +1732,6 @@
   "topic": "Cruise ship award",
   "us": true
  },
- "charenton-canal-missing-person": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-24T02:46:18+00:00",
-  "brk_score": 60,
-  "eff": 3,
-  "first_seen": "2026-12-24T02:46:18+00:00",
-  "headlines": [
-   "Baldwin Man Missing After Boat Capsizes in Charenton Canal"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-24T02:46:18+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMXBZbWxESVJEWE9hdFZ5bURFMGxCaU5GLTJzajFsdjZEUllpcnc4THJmWVJtbUsxdTFqM09oa1RKXy1lNE9abUtWM09za3FOZXV5RVkySXViVzVUYUJaVC1jN1lPNjJmemdESHIzVEN3c1hKREJXclFFdmt2alpjXzRBZmtyZllKcjlJYjFFenlUbXczLXZZaks0Y3Q2b0I5aFVDX180VTVZMFFtTkd2MA?oc=5",
-   "published": "2026-12-23T19:03:36+00:00",
-   "title": "Baldwin Man Missing After Boat Capsizes in Charenton Canal"
-  },
-  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMXBZbWxESVJEWE9hdFZ5bURFMGxCaU5GLTJzajFsdjZEUllpcnc4THJmWVJtbUsxdTFqM09oa1RKXy1lNE9abUtWM09za3FOZXV5RVkySXViVzVUYUJaVC1jN1lPNjJmemdESHIzVEN3c1hKREJXclFFdmt2alpjXzRBZmtyZllKcjlJYjFFenlUbXczLXZZaks0Y3Q2b0I5aFVDX180VTVZMFFtTkd2MA?oc=5",
-  "names": [],
-  "one_line": "A man is missing after a boat capsized in the Charenton Canal.",
-  "recent": [
-   {
-    "published": "2026-12-23T19:03:36+00:00",
-    "source": "Hoodline",
-    "trade": false
-   }
-  ],
-  "score": 60,
-  "sources": [
-   "Hoodline"
-  ],
-  "title": "Baldwin Man Missing After Boat Capsizes in Charenton Canal",
-  "topic": "Charenton canal search",
-  "us": true
- },
  "charisma-boat-sinking": {
   "alerted": null,
   "big_sent": false,
@@ -6125,36 +6089,6 @@
   "topic": "Historic schooner discovery",
   "us": true
  },
- "lake-pontchartrain-capsizing": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "eff": 3,
-  "first_seen": "2026-12-24T02:46:18+00:00",
-  "headlines": [
-   "Fisherman Rescued From Capsized Boat On Lake Pontchartrain, Home Safe For The Holidays",
-   "Lake Pontchartrain Fisherman Rescued After Boat Capsizes in Pre-Dawn Christmas Scare"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-24T02:46:18+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ySy1wYzlwMkRRRDFVc1pESW9kQkhyUGVKb1p4N2lobm9NOThlLXBEVVVSUjRIc1NjSlNDSlJaakhoVTVGTks1LTJKZmRGWVVpWk1zNjJZd1Rncmo2SXN1Z0RYSTVCNlZWMnlSWjNR?oc=5",
-   "published": "2026-12-23T13:45:16+00:00",
-   "title": "Fisherman Rescued From Capsized Boat On Lake Pontchartrain, Home Safe For The Holidays"
-  },
-  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ySy1wYzlwMkRRRDFVc1pESW9kQkhyUGVKb1p4N2lobm9NOThlLXBEVVVSUjRIc1NjSlNDSlJaakhoVTVGTks1LTJKZmRGWVVpWk1zNjJZd1Rncmo2SXN1Z0RYSTVCNlZWMnlSWjNR?oc=5",
-  "names": [],
-  "one_line": "A fisherman was rescued from a capsized boat on Lake Pontchartrain.",
-  "recent": [],
-  "score": 60,
-  "sources": [
-   "107 JAMZ",
-   "Hoodline"
-  ],
-  "title": "Fisherman Rescued From Capsized Boat On Lake Pontchartrain, Home Safe For The Holidays",
-  "topic": "Lake Pontchartrain rescue",
-  "us": true
- },
  "lake-superior-wreck-discovery-19th-century": {
   "alerted": null,
   "big_sent": false,
@@ -9539,36 +9473,6 @@
   "topic": "Boat evasion and search",
   "us": true
  },
- "santa-maria-archaeology": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -22,
-  "first_seen": "2026-12-24T02:46:18+00:00",
-  "headlines": [
-   "Explorers thought they'd found Christopher Columbus's lost flagship Santa Maria, until archaeologists examined the evidence."
-  ],
-  "hot": null,
-  "last_seen": "2026-12-24T02:46:18+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPRVdCX2h5NWF2WnE2dVhOd0FvVHc3cmx1SHdQdDRiOVBOYkhsOHlEeDVUTTV5ZXJpeE9TY2hsY2JEMjR6bTdBNTBuNDdDcnBfb0QyWDU0ZUQzWklBaUJsSlYtRzhjNVFqTTh6UGo2UHkwV2M5Z096SVRqbTJkdzAtcHNnRUhHNm45bGJKRm1lQnJFcFdlZFZDMlVMVmRJUG8wY0o0b1pRYVNqeUo0QmFvVDU1Rk1MekxWMWlpMmlpUWpzSWFxZ0pBS3ltbE1oMXh0ZVBhU2U1YnZYQ0EwTXFMSW04S1Q2eW56T0VwM0J0MVZPTTRFRUNqeHJtVkJnaUJiQlBEdkFSOFkzVzJqYk5ES0gwZEQ0dw?oc=5",
-   "published": "2026-12-23T04:24:29+00:00",
-   "title": "Explorers thought they'd found Christopher Columbus's lost flagship Santa Maria, until archaeologists examined the evidence."
-  },
-  "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPRVdCX2h5NWF2WnE2dVhOd0FvVHc3cmx1SHdQdDRiOVBOYkhsOHlEeDVUTTV5ZXJpeE9TY2hsY2JEMjR6bTdBNTBuNDdDcnBfb0QyWDU0ZUQzWklBaUJsSlYtRzhjNVFqTTh6UGo2UHkwV2M5Z096SVRqbTJkdzAtcHNnRUhHNm45bGJKRm1lQnJFcFdlZFZDMlVMVmRJUG8wY0o0b1pRYVNqeUo0QmFvVDU1Rk1MekxWMWlpMmlpUWpzSWFxZ0pBS3ltbE1oMXh0ZVBhU2U1YnZYQ0EwTXFMSW04S1Q2eW56T0VwM0J0MVZPTTRFRUNqeHJtVkJnaUJiQlBEdkFSOFkzVzJqYk5ES0gwZEQ0dw?oc=5",
-  "names": [
-   "Christopher Columbus"
-  ],
-  "one_line": "Archaeologists have debunked claims regarding the discovery of the Santa Maria.",
-  "recent": [],
-  "score": 35,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Explorers thought they'd found Christopher Columbus's lost flagship Santa Maria, until archaeologists examined the evidence.",
-  "topic": "Santa Maria discovery",
-  "us": false
- },
  "scarborough-lng-project": {
   "alerted": null,
   "big_sent": false,
@@ -12355,42 +12259,6 @@
   "topic": "Car carrier rudder failure",
   "us": false
  },
- "viking-shipwreck-cuba": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -22,
-  "first_seen": "2026-12-24T02:46:18+00:00",
-  "headlines": [
-   "A Mysterious Shipwreck Buried Under a Cuban Beach Could Prove Vikings Reached the Caribbean 500 Years Before Columbus"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-24T02:46:18+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5HM216MEkxaGZfMnNXNW13dkMxUVVoMDBQZG9lT2UxZEtWN19jU2t1cVp1djFUb2xUVWRDYzdLYVNhZ3NaWWNGZUFSa1VCVjVxUW9XNHlwQTdGWURERGFXQ2RTT3hmUDJiaEZ3UTc1T0lVY1dUMTNjRFdFcw?oc=5",
-   "published": "2026-12-23T18:15:00+00:00",
-   "title": "A Mysterious Shipwreck Buried Under a Cuban Beach Could Prove Vikings Reached the Caribbean 500 Years Before Columbus"
-  },
-  "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5HM216MEkxaGZfMnNXNW13dkMxUVVoMDBQZG9lT2UxZEtWN19jU2t1cVp1djFUb2xUVWRDYzdLYVNhZ3NaWWNGZUFSa1VCVjVxUW9XNHlwQTdGWURERGFXQ2RTT3hmUDJiaEZ3UTc1T0lVY1dUMTNjRFdFcw?oc=5",
-  "names": [
-   "Christopher Columbus"
-  ],
-  "one_line": "A mysterious shipwreck in Cuba sparks theories about early Viking exploration.",
-  "recent": [
-   {
-    "published": "2026-12-23T18:15:00+00:00",
-    "source": "The Daily Galaxy",
-    "trade": false
-   }
-  ],
-  "score": 35,
-  "sources": [
-   "The Daily Galaxy"
-  ],
-  "title": "A Mysterious Shipwreck Buried Under a Cuban Beach Could Prove Vikings Reached the Caribbean 500 Years Before Columbus",
-  "topic": "Viking shipwreck theory",
-  "us": false
- },
  "viral-animal-video": {
   "alerted": null,
   "big_sent": false,
@@ -12813,36 +12681,6 @@
   "title": "WVDOH plow truck recovered after wreck on US 33 east of Elkins",
   "topic": "WVDOH truck recovery",
   "us": true
- },
- "yacht-fire-sinking-holiday": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "eff": 13,
-  "first_seen": "2026-12-24T02:46:18+00:00",
-  "headlines": [
-   "Terrifying moment luxury boat goes up in flames & sinks in Brit hols hotspot",
-   "Huge plume of BLACK SMOKE as plush boat bursts into flames before sinking"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-24T02:46:18+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9FbVI4TzJCMjVYRkVRaGhDcXpTU1VWUU9WaGxUTnI5S1FIbGpJZmp3dFdlemZhT3dhZlBrb2JsRVZGc24ySzhHaXU1OUVjRGlNNFVYS2k5UnFnajhzQUpPZ3J2V3l2MUU2ZUxwSUVSd1pxWk5BTF83VFJR?oc=5",
-   "published": "2026-12-23T11:22:47+00:00",
-   "title": "Terrifying moment luxury boat goes up in flames & sinks in Brit hols hotspot"
-  },
-  "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9FbVI4TzJCMjVYRkVRaGhDcXpTU1VWUU9WaGxUTnI5S1FIbGpJZmp3dFdlemZhT3dhZlBrb2JsRVZGc24ySzhHaXU1OUVjRGlNNFVYS2k5UnFnajhzQUpPZ3J2V3l2MUU2ZUxwSUVSd1pxWk5BTF83VFJR?oc=5",
-  "names": [],
-  "one_line": "A luxury boat caught fire and sank at a popular holiday destination.",
-  "recent": [],
-  "score": 70,
-  "sources": [
-   "The Sun",
-   "NeedToKnow.co.uk"
-  ],
-  "title": "Terrifying moment luxury boat goes up in flames & sinks in Brit hols hotspot",
-  "topic": "Luxury boat fire",
-  "us": false
  },
  "yacht-hacking-blackmail": {
   "alerted": null,
