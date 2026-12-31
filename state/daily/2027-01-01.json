@@ -1,5 +1,5 @@
 {
- "ai_calls": 17,
+ "ai_calls": 18,
  "alerts": [],
  "blocked": [
   {
@@ -21,6 +21,11 @@
    "conf": 90,
    "reason": "Attack on a commercial vessel in a conflict-prone region.",
    "title": "Projectile Sets Vehicle Carrier Ablaze off UAE’s Fujairah, UKMTO Says"
+  },
+  {
+   "conf": 90,
+   "reason": "Hostage situation involving an armed separatist group (KNF) in Bangladesh.",
+   "title": "BGB making all-out efforts to rescue three hostages held by KNF: DG"
   }
  ],
  "items": [
