@@ -1,5 +1,5 @@
 {
- "ai_calls": 76,
+ "ai_calls": 82,
  "alerts": [],
  "blocked": [
   {
@@ -1726,6 +1726,83 @@
    "score": 55,
    "story": "abandoned-ship-wages",
    "title": "22 crew stranded in Kenya after detention of bulker over fuel debt",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "jeju-tanker-spill",
+   "title": "Jeju races to clear oil before high winds",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "ki-ferry-strike",
+   "title": "Bruny Island tourism boom sparks ferry traffic chaos",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "buzios-boat-accident",
+   "title": "Santos goalkeeper Diogenes Vinicius dies in boat accident; wife recounts captain’s inaction, lack of life jackets",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 70,
+   "story": "buzios-boat-accident",
+   "title": "Tragedy in Brazil: Santos declare 3-day mourning after goalkeeper Diogenes, 25, baby son, mother and nann",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "murray-river-boat-capsizing",
+   "title": "Jarman Impey had planned to bring son on Country, Yorta Yorta elder says",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 70,
+   "story": "buzios-boat-accident",
+   "title": "Santos goalkeeper Diógenes Vinicius da Silva, 25, found dead after Búzios boat accident",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "schooner-roseway-water-ingress",
+   "title": "Coast Guard hires 'Clean Harbors' to prevent pollution from the Roseway schooner",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 65,
+   "story": "hms-glasgow-fire-flooding",
+   "title": "Royal Navy’s HMS Glasgow flooded, revealing deeper problems with British military",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "schooner-roseway-water-ingress",
+   "title": "Coast Guard hires company to prevent pollution from grounded Roseway in Rockland Harbor",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "murray-river-boat-capsizing",
+   "title": "Hawks’ heartfelt promise to keep watch over Impey’s wife and young son",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "buzios-boat-accident",
+   "title": "Santos FC goalkeeper Diógenes Vinicius da Silva found dead in Búzios speedboat tragedy; family left devastated by tragic loss of four lives",
    "us": false
   }
  ],
