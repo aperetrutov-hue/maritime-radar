@@ -1,13 +1,13 @@
-# News board — Thu 31 Dec 03:43 Vilnius
+# News board — Thu 31 Dec 04:12 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## ROAD
 - **76** 🇺🇸 📹 **Tesla door handle investigation** — Federal regulators have expanded their safety investigation into nonfunctional Tesla door handles to cover 3.7 million vehicles.
   - Angle: NHTSA expands Tesla door handle investigation to 3.7 million vehicles · Show: Tesla door handles · Next: NHTSA final report
-  - 70 outlets · first report 39 h ago · YT best: Ryan Shaw 162K in 30.3h · [news](https://news.google.com/rss/articles/CBMiigFBVV95cUxOaXloN0ZRc2xaQjVvWHNHWkV2WWFVeWVOWHpOZ3BDVTRkR1E5cUxDVnAwczhnYVBWUGtONi1TaFgtZU5zbEk3SWtPSVMyX0VSZ0l4eC1JeFlHYjRTZU9DZ0MyeE0tdnNSX2UyUWJsQ1RoNE9EN1VqX2ZDbGZkQzU0NUlLaDJXZGJTdmc?oc=5)
-- **66** 🇺🇸 🎥 **denver-hobby-lobby-crash** — 
-  - Angle: Car Crashes Through Hobby Lobby in Denver Metro Area · Show: CCTV of crash · Next: police report
+  - 70 outlets · first report 40 h ago · YT best: Ryan Shaw 162K in 30.3h · [news](https://news.google.com/rss/articles/CBMiigFBVV95cUxOaXloN0ZRc2xaQjVvWHNHWkV2WWFVeWVOWHpOZ3BDVTRkR1E5cUxDVnAwczhnYVBWUGtONi1TaFgtZU5zbEk3SWtPSVMyX0VSZ0l4eC1JeFlHYjRTZU9DZ0MyeE0tdnNSX2UyUWJsQ1RoNE9EN1VqX2ZDbGZkQzU0NUlLaDJXZGJTdmc?oc=5)
+- **66** 🇺🇸 🎥 **Denver Hobby Lobby crash** — A vehicle crashed through a Hobby Lobby store in the Denver metro area, resulting in multiple injuries.
+  - Angle: Car plows through Hobby Lobby store in Denver metro area · Show: CCTV of crash · Next: police report
   - 3 outlets · first report 11 h ago · [news](https://news.google.com/rss/articles/CBMiswFBVV95cUxQaUdXWERybzdBeWM5V0ZRZ0JHMmthWUE2N05KUkQxM1BiZkd4RE5tZDRrMmNMTzkwVmFGRjlxV2NuTTdQLVFxSmhOckJuZDlmTTRoWFR5YmNpZnNMUkJZY09nZm9MM183N2hwMmJEUWpTSGhHR1hLRUJoYmpWT1RnUDRibW5wSC1HUWQ0MkFNVnVvRGFIdXFhNHcwRkxsZkFrR0ZPVUJDZzh5TzlkMGoybEc0SQ?oc=5)
 - **66** 🇺🇸 🎥 **Hobby Lobby car crash** — A vehicle crashed through a Hobby Lobby store in the Denver metro area, causing extensive damage and multiple injuries.
   - Angle: Car plows through Hobby Lobby store in Denver metro area · Show: CCTV of crash
@@ -32,10 +32,10 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 28 outlets · first report 41 h ago · [news](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQNm9ROHI3X2RZQW00dEliM0tRTEZvREM2a3Z6VnZaU19zTEt0dm45UDZoU3hZY1RmajVjV1NPYjRDMG5QX1BXQ0NCYk9SSGxaZTJWdVRVMTZKNE5Gajh4M2lWSWFrRVBGWHRlUm5rM194OGJGR01md18xOUxRZ2Y4TXliUEVoanZlbk1BYlU0NXQ3ZFlhRWczbFVkNVh0V05WZTBTVnFWMmYzY1JXV1NseHdocXFaZVRaOUZpU0xaem8xbFdMd253Q1NBSTkwSjRNbXBMM1ZoLWhfeU10RU1j0gHkAUFVX3lxTE1qU01fb3BiSDRTNE43T2MtSnhzYWZtckIyb1ZldlNoYThzVk5VY0c4RGZFVk5sOExIeEZPR0JqeWlpc3gwUTZlemRHamF5T2JNOFJsV2hDVktKXzQwRXg4TFdRM3dZRy1xU0UzNXRMampMRjh5Zmp4X0M1MWNLRW5rZE5FNm9BTDF5Tkx5Ul9mbGp6ODg4WFg1VGphSGF4NXhEZFQ4NnpVMkxqWE5IaGptUkJPRXBfQXBVTHZwdjNkQmlxdG9zejUtNTh2YWlDLXBvZkVRcFZSOXh6N2M0SnBBTExPQw?oc=5)
 - **51** 🎥 **Sydney Harbour Bridge fire** — One person is dead after a car erupted in flames on the Sydney Harbour Bridge, causing significant traffic delays.
   - Angle: Driver dies in fiery crash on Sydney Harbour Bridge · Show: car fire video · Next: police investigation report
-  - 14 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBmWDdCWXlBTWs4a095dXoxSWpSeVJTT2ZzLUhVdVJpT3VGejIzcDJCS2RJUEJQcWozcFdaNGtrMExlYm9qTlQ0Ty1IZlJPVzZ1QVhFakpKNzZRd1k?oc=5)
+  - 14 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBmWDdCWXlBTWs4a095dXoxSWpSeVJTT2ZzLUhVdVJpT3VGejIzcDJCS2RJUEJQcWozcFdaNGtrMExlYm9qTlQ0Ty1IZlJPVzZ1QVhFakpKNzZRd1k?oc=5)
 - **51** 🎥 **Sydney Harbour Bridge fire** — One person is dead following a fatal car fire on the Sydney Harbour Bridge that caused significant traffic delays.
   - Angle: Driver dies after car erupts in flames on Sydney Harbour Bridge · Show: car fire video
-  - 14 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBmWDdCWXlBTWs4a095dXoxSWpSeVJTT2ZzLUhVdVJpT3VGejIzcDJCS2RJUEJQcWozcFdaNGtrMExlYm9qTlQ0Ty1IZlJPVzZ1QVhFakpKNzZRd1k?oc=5)
+  - 14 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBmWDdCWXlBTWs4a095dXoxSWpSeVJTT2ZzLUhVdVJpT3VGejIzcDJCS2RJUEJQcWozcFdaNGtrMExlYm9qTlQ0Ty1IZlJPVzZ1QVhFakpKNzZRd1k?oc=5)
 - **50** 🇺🇸 📹 **Petersburg interstate closure** — The Petersburg, VA, fire chief shut down full interstate lanes to protect operating crews during a winter storm.
   - Angle: Virginia fire chief shuts down interstate to protect crews · Show: highway traffic footage
   - 3 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNGcyNzFBSmtpX3ZaVVJsbGx1ZE1SMnNiN3JoN1k5dHFqbWhXdlV0dXYzZXJYLXd6cG1tR3dGLTVkQ0hmTjVYcjMtX3pYSTl0TW11VlBxU2ZidFdCRUVZRzVtMkItaW4tZVg4M3dPampncHdhVExaM01BVW4zSDk3eHh5T3hSZGZRLXk1QktRaXdHZndrRXhGSVctWHE3VlR1dy1lYkFmREtCY3YycllhMHBZcEgwQWZ3dGt0Q0ZaSmNqUlo3dUVuWg?oc=5)
@@ -44,22 +44,22 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 5 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWkd5UjhIT0UxbUFqRUZHbDc3RGpaWWs0V1BzaW1nU3g1bDRudTVsV0NweUVETF8yd2xEWVBRb3k0Z3lLUVA5bTd4ZjE0dDI2NWcwTkxQallCT3d6YmZoenhsLXN4VmZVNV9QX1ZjMHl2N2hZbWRQeVZ3NHU1U2swcWZkYXVLLUdUTERIZF9oT1JidjhqUU13eW5kWXdRclFENXpRVDJzdEhhNDhXM0NCUHEwWnBXUzRmOGg00gHPAUFVX3lxTE5ScEI2X3kxYUxSSW5kT0d0NGUtYmNQeFY5TXcxWXNaT2duZ1lUTWZRVzZETDZpUlp5d1JvT0ZuaHRKX3FpdnJXZTBSbWhzZVVhMTR4U2pXZG9nVWUzbEk5WlhFZXczbjU2RkZvYkVYSEVPT1hCMlkwTHVEWGNIQWhZOGpVWTB5a1FldmRyX0JwVF9LQWttZnpzQkViNVU1WTNkUEY4SnhVQUQzRUlnVGJGM2RpNXBHYU1FRzRCZkttenhFeEFqanRlU1o2aUFISQ?oc=5)
 - **47** 📹 **Nigeria truck accident and plane crash** — At least 41 people are dead in a Nigeria truck accident and a separate plane crash kills four.
   - Angle: At Least 41 Dead in Nigeria Truck Accident and Plane Crash · Show: crash aftermath aerials · Next: NSIB preliminary report
-  - 2 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMipAFBVV95cUxQaXFxbVExZ2o1MVNrR1BtTzB1Y1lTbWlLY1gwaGUzRnNRQzMwUkg2ZzM4SXFDQmlCTm9KX3VORjYzLVd4eGg4MkhMTGNIdFdNNjNUNVRCZU16ODRaSmtVMUpYTjl5OFFEdk1jWTVmS1lqbnB2OWFPdVBTNWpMS0hhNU85QWJxVm5kT3hYeDFWZjAwX1hwOVEtWjBkQzZfVmFJUERGONIBqgFBVV95cUxObXdXUXJZZ3lfNTZPRXh6NExDNm1yMVdnUmtiZGllWWFWb2RTRDROWjN4aER1U19oWnN0bFdFQTBNRllLeVBVcnRoSE5TY2x5Y1ZmdWJfQVN2LVRTZGgyRjR1a1FKSEx3R19mNHFoaTF6Rk1CeWFqVmFKN1ZIQXZpWmE4blhCMmtucmpRMmRrTWpOdXhfVGlKRTVQWEhsWGZNVk83M3h1czJfQQ?oc=5)
+  - 2 outlets · first report 37 h ago · [news](https://news.google.com/rss/articles/CBMipAFBVV95cUxQaXFxbVExZ2o1MVNrR1BtTzB1Y1lTbWlLY1gwaGUzRnNRQzMwUkg2ZzM4SXFDQmlCTm9KX3VORjYzLVd4eGg4MkhMTGNIdFdNNjNUNVRCZU16ODRaSmtVMUpYTjl5OFFEdk1jWTVmS1lqbnB2OWFPdVBTNWpMS0hhNU85QWJxVm5kT3hYeDFWZjAwX1hwOVEtWjBkQzZfVmFJUERGONIBqgFBVV95cUxObXdXUXJZZ3lfNTZPRXh6NExDNm1yMVdnUmtiZGllWWFWb2RTRDROWjN4aER1U19oWnN0bFdFQTBNRllLeVBVcnRoSE5TY2x5Y1ZmdWJfQVN2LVRTZGgyRjR1a1FKSEx3R19mNHFoaTF6Rk1CeWFqVmFKN1ZIQXZpWmE4blhCMmtucmpRMmRrTWpOdXhfVGlKRTVQWEhsWGZNVk83M3h1czJfQQ?oc=5)
 - **47** 📹 **Nigeria truck crash** — An overloaded truck crash in Nigeria has killed 41 people and injured 71.
   - Angle: Overloaded truck crash in Nigeria kills 41 people · Show: crash aftermath
-  - 6 outlets · first report 33 h ago · [news](https://news.google.com/rss/articles/CBMilAFBVV95cUxNcDIwR2xlcG1GM1kyNlJqNEk1c01nVXQ4cUFsV2Z1cUM4OTBxVDNmVUJTN2M2S0xyZ0NVVkVzbnBERWN5eVd0c3ZmR2xLck1WWW5FS1pHVTdzdHI3N09VMFUxbWFCZlI0MkpVQjZXQWtDbFhZUC1SUmtmTTkxR25Bc3FINllRMG4wejhZUlQyVXdvcGdt?oc=5)
+  - 6 outlets · first report 34 h ago · [news](https://news.google.com/rss/articles/CBMilAFBVV95cUxNcDIwR2xlcG1GM1kyNlJqNEk1c01nVXQ4cUFsV2Z1cUM4OTBxVDNmVUJTN2M2S0xyZ0NVVkVzbnBERWN5eVd0c3ZmR2xLck1WWW5FS1pHVTdzdHI3N09VMFUxbWFCZlI0MkpVQjZXQWtDbFhZUC1SUmtmTTkxR25Bc3FINllRMG4wejhZUlQyVXdvcGdt?oc=5)
 - **45** 🇺🇸 **Nissan recall** — Nissan is recalling 196,617 vehicles due to a software fault that can cause rearview cameras to go blank.
   - Angle: Nissan recalls nearly 200,000 vehicles over rearview camera software glitch · Show: car photos
-  - 17 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNm4wUnJiWThVUXlzelNJaUgzUGJBbzZ5NUEzTjB0cHFoR2pHOXNNTmFTYXF3V0wyNEFhcjJqaF8wZzRLZEJSdGRIcld1c05iYUs5MDhvMnZjUWhNYmIxeWdtWGkySlVuNDNTSURyQ3pHQ3lIVE1QdmtpYi10Rk1abU1HdjhtNGI2LVhFVFk0eUNfQk0yWlBZV3M2NjFLdHp6YkhyVFh5VVBoajRQcEstSGZrR1dGR1Y3NHpN?oc=5)
-- **45** 🇺🇸 **Nissan vehicle recall** — Nissan is recalling nearly 197,000 vehicles in the US due to a software fault affecting rearview cameras.
-  - Angle: Nissan recalls 196,000 vehicles over rearview camera software glitch · Show: car photos · Next: recall repair availability
-  - 20 outlets · first report 41 h ago · [news](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNm4wUnJiWThVUXlzelNJaUgzUGJBbzZ5NUEzTjB0cHFoR2pHOXNNTmFTYXF3V0wyNEFhcjJqaF8wZzRLZEJSdGRIcld1c05iYUs5MDhvMnZjUWhNYmIxeWdtWGkySlVuNDNTSURyQ3pHQ3lIVE1QdmtpYi10Rk1abU1HdjhtNGI2LVhFVFk0eUNfQk0yWlBZV3M2NjFLdHp6YkhyVFh5VVBoajRQcEstSGZrR1dGR1Y3NHpN?oc=5)
+  - 17 outlets · first report 37 h ago · [news](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNm4wUnJiWThVUXlzelNJaUgzUGJBbzZ5NUEzTjB0cHFoR2pHOXNNTmFTYXF3V0wyNEFhcjJqaF8wZzRLZEJSdGRIcld1c05iYUs5MDhvMnZjUWhNYmIxeWdtWGkySlVuNDNTSURyQ3pHQ3lIVE1QdmtpYi10Rk1abU1HdjhtNGI2LVhFVFk0eUNfQk0yWlBZV3M2NjFLdHp6YkhyVFh5VVBoajRQcEstSGZrR1dGR1Y3NHpN?oc=5)
 - **45** 🇺🇸 **Nissan recall** — Nissan is recalling nearly 197,000 vehicles due to a rearview camera software glitch.
   - Angle: Nissan Recalls 196,000 Vehicles Over Camera Glitch · Show: car photos
   - 23 outlets · first report 41 h ago · [news](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNm4wUnJiWThVUXlzelNJaUgzUGJBbzZ5NUEzTjB0cHFoR2pHOXNNTmFTYXF3V0wyNEFhcjJqaF8wZzRLZEJSdGRIcld1c05iYUs5MDhvMnZjUWhNYmIxeWdtWGkySlVuNDNTSURyQ3pHQ3lIVE1QdmtpYi10Rk1abU1HdjhtNGI2LVhFVFk0eUNfQk0yWlBZV3M2NjFLdHp6YkhyVFh5VVBoajRQcEstSGZrR1dGR1Y3NHpN?oc=5)
 - **43** 🇺🇸 **North Bay storm road closures** — Multiple road closures and crashes have been reported in the North Bay area due to the ongoing storm.
   - Angle: North Bay Road Closures and Crashes During Tuesday's Storm · Show: road closure signs
-  - 3 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMirAFBVV95cUxOYUk3eFJMS2FValR5MjFzNnIzaFlxT2FJRXAyNXhQNU4wdXFHek1oZmlSRXpCLVljaG9VcVFZUFMyOGRRRlJPc2dHMUlldzA0ZnFsSDZqYnFrakZyajlKQ19GS0N4a25lem50d091MWlpTHFCazVOc253OWpSb1JHbDF1Q3JkeWhOV2VEWVVZcElUNzR3OW9MaGhLemZ6Z19fU1lvMGZJa2IyRkZF?oc=5)
+  - 3 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMirAFBVV95cUxOYUk3eFJMS2FValR5MjFzNnIzaFlxT2FJRXAyNXhQNU4wdXFHek1oZmlSRXpCLVljaG9VcVFZUFMyOGRRRlJPc2dHMUlldzA0ZnFsSDZqYnFrakZyajlKQ19GS0N4a25lem50d091MWlpTHFCazVOc253OWpSb1JHbDF1Q3JkeWhOV2VEWVVZcElUNzR3OW9MaGhLemZ6Z19fU1lvMGZJa2IyRkZF?oc=5)
 - **43** 🇺🇸 **Twin Bridge crash** — The Southbound Twin Bridge has reopened to traffic following a multi-vehicle crash that forced a temporary closure.
   - Angle: Southbound Twin Bridge reopens following multi-vehicle crash · Show: traffic scene
   - 4 outlets · first report 12 h ago · [news](https://news.google.com/rss/articles/CBMikwFBVV95cUxQeUtSOFBpM0JwRkNyRThBNnBCNlV5Z0FfMXF5RmxqOXdnSWZpdkxaUWZ1N0FvaWdCZXFtUkhNWmhIQXl5WVBIaVNGR1U2dmtOTzZRMmljMmxCdUd3UU03R1ZPcC1LdXNsb0FTZ1FLRWtlWHBVMHdJVjhlal9SbEpiTVhONDBVYW1uMDhxYmctS3ZESGs?oc=5)
+- **41** 🇺🇸 **Nissan vehicle recall** — Nissan is recalling nearly 197,000 vehicles in the US due to a software fault affecting rearview cameras.
+  - Angle: Nissan recalls 196,000 vehicles over rearview camera software glitch · Show: car photos · Next: recall repair availability
+  - 20 outlets · first report 42 h ago · [news](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNm4wUnJiWThVUXlzelNJaUgzUGJBbzZ5NUEzTjB0cHFoR2pHOXNNTmFTYXF3V0wyNEFhcjJqaF8wZzRLZEJSdGRIcld1c05iYUs5MDhvMnZjUWhNYmIxeWdtWGkySlVuNDNTSURyQ3pHQ3lIVE1QdmtpYi10Rk1abU1HdjhtNGI2LVhFVFk0eUNfQk0yWlBZV3M2NjFLdHp6YkhyVFh5VVBoajRQcEstSGZrR1dGR1Y3NHpN?oc=5)
