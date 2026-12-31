@@ -1,5 +1,5 @@
 {
- "ai_calls": 157,
+ "ai_calls": 162,
  "alerts": [],
  "blocked": [
   {
@@ -251,6 +251,11 @@
    "conf": 80,
    "reason": "Military naval expansion",
    "title": "China’s Biggest-Ever Carrier Could Outsize US Ford-Class As Satellite Images Show Rapid Progress"
+  },
+  {
+   "conf": 100,
+   "reason": "Cruise ship itinerary change directly linked to US military strikes on Cuba.",
+   "title": "MSC Seaside cancels Jamaica call following US strikes on Cuba"
   }
  ],
  "items": [
@@ -2549,6 +2554,34 @@
    "story": "maritime-tech-research",
    "title": "China Completes 25 MW Offshore Wind Turbine Built To Withstand Category 17 Typhoons",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "local-fire-accident",
+   "title": "Warehouse fire broke out in Fanling with 20 nearby residents evacuated",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "ship-launches-2026",
+   "title": "GSI Launches GNV Jupiter in China, First of Four LNG-Powered Ferries",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "highway-accident",
+   "title": "N3 Durban-bound Closed After Fiery Truck Crash Near Swinburne",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "california-migrant-boat-landing",
+   "title": "US CBP, federal partners intercept boat off Southern California coast, apprehend 31",
+   "us": true
   }
  ],
  "morning_sent": true,
