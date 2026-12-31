@@ -1,5 +1,5 @@
 {
- "ai_calls": 265,
+ "ai_calls": 270,
  "alerts": [],
  "blocked": [
   {
@@ -421,6 +421,26 @@
    "conf": 90,
    "reason": "Linked to international sanctions and military equipment (S-400) related to conflict zones.",
    "title": "Turkey Presses US to Lift Sanctions After Shipping Out Its S-400s"
+  },
+  {
+   "conf": 60,
+   "reason": "humanitarian aid in context of US strikes",
+   "title": "London volunteers pack medical supplies for Cuba amid recent U.S. strikes"
+  },
+  {
+   "conf": 80,
+   "reason": "mentions Iran conflict impact on maritime industry",
+   "title": "Maritime Industry Outlook 2027: Iran Conflict, Panama Canal Water Shortages and U.S. Shipping Ambitions Set the Agenda"
+  },
+  {
+   "conf": 100,
+   "reason": "military strike in ongoing conflict",
+   "title": "Eight police officers killed in yesterday's strike on Lgov in Kursk Oblast"
+  },
+  {
+   "conf": 90,
+   "reason": "US Navy operations in a conflict-adjacent region",
+   "title": "13th MEU | MARCENT Visits USS Makin Island on Christmas [Image 12 of 34]"
   }
  ],
  "items": [
@@ -3887,6 +3907,69 @@
    "score": 30,
    "story": "environmental-pollution-report",
    "title": "Coast Guard says pollution cleanup finished at sunken schooner in Rockland",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "buzios-boat-accident",
+   "title": "Soccer player, 25, and infant son killed in boating accident",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "none",
+   "title": "Rescue teams are battling treacherous winter conditions to reach a remote village in Kashmir after a huge avalanche swept through the area, burying homes beneath tonnes of snow. The settlement had already been isolated for arou...",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "none",
+   "title": "Greenbush homeowner burned trying to save pets after dog bed sparks house fire",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 70,
+   "story": "buzios-boat-accident",
+   "title": "Tragic Details Emerge From Diógenes Vinicius' Final Moments Before Death at 25",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 70,
+   "story": "buzios-boat-accident",
+   "title": "Haunting moment footballer, 25, jumps from boat hours before tragedy",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 80,
+   "story": "buzios-boat-accident",
+   "title": "Soccer star Diógenes Vinicius and his infant son die in speedboat capsizing. Then boat operator is arrested over alleged failure to help",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 70,
+   "story": "buzios-boat-accident",
+   "title": "Diogenes Vinicius' Wife Recalls Desperate Attempt To Save Footballer And Son From Boat Tragedy",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "buzios-boat-accident",
+   "title": "The boat driver swam away after the tragedy where goalkeeper Diogenes died, Daily Mail reveals new details",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 60,
+   "story": "schooner-roseway-water-ingress",
+   "title": "Coast Guard safely removes oil from Roseway schooner; ship still grounded off Maine coast",
    "us": true
   }
  ],
