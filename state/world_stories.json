@@ -1104,7 +1104,7 @@
    "Live and Let's Fly",
    "boardingarea.bsky.social"
   ],
-  "pot": 54,
+  "pot": 50,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -1739,18 +1739,18 @@
   }
  },
  "altona-beach-jet-ski-crash": {
-  "angle": "Police appeal for information on fatal jet-ski crash",
+  "angle": "Police appeal for information after fatal jet-ski crash",
   "event": true,
   "first": "2026-12-28T08:15:03+00:00",
   "first_seen": "2026-12-28T13:10:47+00:00",
   "fresh": true,
-  "last_dev": "2026-12-31T09:31:41+00:00",
-  "last_seen": "2026-12-31T09:31:41+00:00",
+  "last_dev": "2026-12-31T10:00:46+00:00",
+  "last_seen": "2026-12-31T10:00:46+00:00",
   "link": "https://www.dailymail.com/news/article-16403251/jetski-crash-altona-melbourne-police-appeal.html?utm_campaign=mrf-dailymail.co.uk&ito=social-bluesky-dailymail&utm_source=bluesky&utm_medium=social&mrfcid=202612316b353ecf35eecd067547a850",
   "next": "court appearance",
   "next_date": "2026-12-31",
   "niche": "BOAT",
-  "one_line": "Police have launched a fresh appeal regarding a jet-ski crash that killed a 16-year-old girl and a 66-year-old man.",
+  "one_line": "Police are seeking information following a jet-ski crash that killed a 16-year-old girl and a 66-year-old man.",
   "outlets": [
    "1News",
    "1newsnz.nzcow.com",
@@ -1782,7 +1782,7 @@
   "topic": "Altona Beach jet ski crash",
   "us": 1,
   "visual": 2,
-  "visual_what": "photos",
+  "visual_what": "photos of scene",
   "war": false,
   "yt_best": {
    "channel": "ABC News",
@@ -1874,7 +1874,7 @@
    "The Citizen",
    "thepost.co.za"
   ],
-  "pot": 37,
+  "pot": 33,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -1917,7 +1917,7 @@
    "mydurban.co.za",
    "thepost.co.za"
   ],
-  "pot": 40,
+  "pot": 36,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -2509,7 +2509,7 @@
    "TMZ",
    "The Daily Beast"
   ],
-  "pot": 37,
+  "pot": 33,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -2778,33 +2778,6 @@
   "us": 2,
   "visual": 1,
   "visual_what": "Apollo 8 photos",
-  "war": false
- },
- "apollo-8-nuclear-test-photo": {
-  "angle": "Possible 1968 Chinese nuclear test flash spotted in Apollo 8 photo",
-  "event": true,
-  "first": "2026-12-25T10:19:22+00:00",
-  "first_seen": "2026-12-26T09:44:38+00:00",
-  "fresh": true,
-  "last_dev": "2026-12-25T10:19:22+00:00",
-  "last_seen": "2026-12-26T09:44:38+00:00",
-  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQT1pUVERIMUV6Nms1VU1UQ2JLcU1haGM2RHVmSnQwcVc2dHljVFhPNjU3MHp5dzMxdjF5T1FqVjNXZ3hmOFFhMWUzQkJkbENCcDRiRmZHTzhtNXRBcFdVaWM2SERkZEJNSmpkSjVqWUoxV2dYd3lDakw3LUhuR2UxeTJaOW9vajg?oc=5",
-  "niche": "SCIENCE",
-  "one_line": "Researchers have identified a likely 1968 Chinese nuclear test flash in a historical Apollo 8 photograph.",
-  "outlets": [
-   "MLQ.ai",
-   "Pasquale Pillitteri",
-   "The Next Web"
-  ],
-  "pot": 3,
-  "proven": false,
-  "sent": null,
-  "size": 4,
-  "title": "Claude finds a likely 1968 Chinese nuclear test in an Apollo 8 photo",
-  "topic": "Apollo 8 discovery",
-  "us": 2,
-  "visual": 1,
-  "visual_what": "Apollo 8 photo",
   "war": false
  },
  "archaeological-tomb-discovery": {
@@ -3109,7 +3082,7 @@
   "first": "2026-12-19T00:50:17+00:00",
   "first_seen": "2026-12-19T22:48:31+00:00",
   "fresh": true,
-  "last_dev": "2026-12-28T13:40:00+00:00",
+  "last_dev": "2026-12-31T10:00:46+00:00",
   "last_seen": "2026-12-30T02:26:55+00:00",
   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOaGJYRWU5ZnVoUkZOeWY0T2cwckNuaWE4WlNYTzktZ1dsUkpEWnQ3aUZtcFNVQm9FelVCaHptd3Q0R09ya3JrMmVXbC1faEVrV08xWTBfUWJ3ejIxVGJURVczUUpKQld5Q1JXRnFfa2pvSXd6NnZ4SWhZU3FyZFk2V0VDUlh3OUE?oc=5",
   "next": "Rescue and recovery update",
@@ -5051,7 +5024,7 @@
    "shattered.io",
    "www.sixtownsdaily.co.uk"
   ],
-  "pot": 9,
+  "pot": 5,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -5358,36 +5331,36 @@
   "war": false
  },
  "basement-intruder-incident": {
-  "angle": "Single mom finds stranger living in basement below son's room",
+  "angle": "Family discovers stranger living in their basement",
   "event": true,
   "first": "2026-12-30T16:21:10+00:00",
   "first_seen": "2026-12-31T00:45:10+00:00",
   "fresh": true,
   "last_dev": "2026-12-30T16:21:10+00:00",
-  "last_seen": "2026-12-31T00:45:10+00:00",
-  "link": "https://youtu.be/qRAbsD3kjqw",
+  "last_seen": "2026-12-31T10:00:46+00:00",
+  "link": "https://youtu.be/Dm3JYQU46GA",
   "niche": "CRIME",
-  "one_line": "A single mother discovered a stranger living in her basement directly below her son's bedroom.",
+  "one_line": "A family discovered an intruder living in their basement after hearing strange noises.",
   "outlets": [],
   "pot": 65,
   "proven": true,
   "sent": null,
   "size": 6,
-  "title": "Single mom finds stranger living in basement below son's room: \"I'm getting my gun\"",
+  "title": "Mom and children hear noise then find someone has been living in their basement.",
   "topic": "Basement intruder discovery",
   "us": 2,
   "visual": 1,
-  "visual_what": "home security photos",
+  "visual_what": "home footage",
   "war": false,
   "yt_best": {
-   "channel": "ABC7",
+   "channel": "ABC13 Houston",
    "comp": false,
-   "hours": 8.4,
-   "title": "Single mom finds stranger living in basement below son's room: \"I'm getting my gun\"",
-   "vid": "qRAbsD3kjqw",
-   "views": 253654,
-   "vph": 30209,
-   "x": 32
+   "hours": 10.5,
+   "title": "Mom and children hear noise then find someone has been living in their basement.",
+   "vid": "Dm3JYQU46GA",
+   "views": 110485,
+   "vph": 10511,
+   "x": 48
   }
  },
  "bay-area-storm": {
@@ -5465,7 +5438,7 @@
    "Hispanatolia",
    "Informat.ro"
   ],
-  "pot": 12,
+  "pot": 8,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -6294,7 +6267,7 @@
    "The Week",
    "ThePrint"
   ],
-  "pot": 45,
+  "pot": 41,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -6447,34 +6420,6 @@
   "us": 0,
   "visual": 3,
   "visual_what": "CCTV of crash",
-  "war": false
- },
- "biman-flight-emergency": {
-  "angle": "Biman Flight Makes Emergency Landing in Dhaka After Engine Glitch",
-  "event": true,
-  "first": "2026-12-25T18:52:26+00:00",
-  "first_seen": "2026-12-26T09:44:38+00:00",
-  "fresh": true,
-  "last_dev": "2026-12-25T18:52:26+00:00",
-  "last_seen": "2026-12-26T09:44:38+00:00",
-  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRFVCSDgzWDVZYmxOWncyVmgtdnhnOVExYUtKT3hXdmpWbnd4UjJZOVQ3RjVaUWZmNzFEVW05ZUhhMWNfZ2NpS0V6UHhFRDJuYXJyZjZJdHBNYjNLWTdVWGI3WVV0VVB3Z0FWUkpiZENESVVmR3dlcTU0alFpX05IX0Q0eHVqYmszUF9tWlZwNi1zbTB0LUZVSlYtVW5wTjY4VlBleHNVY1RLYVVUc3hDMQ?oc=5",
-  "niche": "FLIGHT",
-  "one_line": "A Sharjah-bound Biman flight made an emergency landing in Dhaka due to engine vibrations.",
-  "outlets": [
-   "Dhaka Tribune",
-   "RTV News",
-   "The Business Standard",
-   "www.daily-sun.com"
-  ],
-  "pot": 0,
-  "proven": false,
-  "sent": null,
-  "size": 5,
-  "title": "Biman flight makes emergency landing in Dhaka after engine glitch",
-  "topic": "Biman flight emergency landing",
-  "us": 0,
-  "visual": 1,
-  "visual_what": "plane on tarmac",
   "war": false
  },
  "biman-flight-emergency-landing": {
@@ -8777,7 +8722,7 @@
    "fish4news.co.uk",
    "gadget.qoo10.co.id"
   ],
-  "pot": 54,
+  "pot": 50,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -8911,7 +8856,7 @@
   "niche": "MONEY",
   "one_line": "Inexpensive and fast-charging Chinese electric vehicles from BYD are raising alarms across the U.S. auto industry.",
   "outlets": [],
-  "pot": 54,
+  "pot": 50,
   "proven": true,
   "sent": null,
   "size": 6,
@@ -9611,18 +9556,18 @@
   "ytc_at": "2026-12-30T11:05:09+00:00"
  },
  "california-winter-storm": {
-  "angle": "California winter storm postpones Rose Parade",
+  "angle": "Powerful storm hits California, causing flooding and travel chaos",
   "event": true,
   "first": "2026-12-26T15:30:47+00:00",
   "first_seen": "2026-12-27T10:18:47+00:00",
   "fresh": true,
   "last_dev": "2026-12-26T15:30:47+00:00",
-  "last_seen": "2026-12-31T07:05:42+00:00",
-  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE56cXl6WjNWMWVZY3c5bmlTM0ZWSDNjdGVOckJlblEyeVM0YTFmVGRGd3dwZFJ6VXBLek03YllRMGJralR2dGg2MzNndGRzVnZoN2hwWm55d0lobTd0MHEyeUlsM2xFZHdlY1dqSERBUQ?oc=5",
+  "last_seen": "2026-12-31T10:00:46+00:00",
+  "link": "https://youtu.be/Rg2cgPHxmR4",
   "next": "storm landfall",
   "next_date": "2026-12-29",
   "niche": "WEATHER",
-  "one_line": "A powerful winter storm in California has caused flooding and forced the postponement of the 2027 Rose Parade.",
+  "one_line": "A powerful winter storm is causing flash flooding and travel disruptions across California.",
   "outlets": [
    "FOX 32 Chicago",
    "NewsBreak: Local News & Alerts",
@@ -9632,21 +9577,21 @@
   "proven": true,
   "sent": null,
   "size": 8,
-  "title": "UPDATE: Weather alert affecting Northern California Wednesday night",
+  "title": "Flash Flood Threat Targets California As Storms Rage Through New Year's Day",
   "topic": "California winter storm",
   "us": 2,
   "visual": 3,
-  "visual_what": "flooding video",
+  "visual_what": "storm footage",
   "war": false,
   "yt_best": {
-   "channel": "NBC News",
+   "channel": "NBC LA",
    "comp": false,
-   "hours": 5.8,
-   "title": "Rose Parade postponed amid severe West Coast weather",
-   "vid": "iiBV26s4zec",
-   "views": 35124,
-   "vph": 6065,
-   "x": 11
+   "hours": 4.7,
+   "title": "Live: Los Angeles River Cam",
+   "vid": "9hlXcB3L-PI",
+   "views": 121633,
+   "vph": 25698,
+   "x": 61
   },
   "ytc": {
    "best": {
@@ -9995,7 +9940,7 @@
    "CEO Magazyn",
    "Firstpost"
   ],
-  "pot": 13,
+  "pot": 9,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -10022,7 +9967,7 @@
    "Boxing News Online",
    "cwibc.co.id"
   ],
-  "pot": 33,
+  "pot": 29,
   "proven": false,
   "sent": null,
   "size": 3,
@@ -10632,33 +10577,6 @@
   },
   "ytc_at": "2026-12-29T16:12:02+00:00"
  },
- "chad-boko-haram-attack": {
-  "angle": "56 Soldiers Killed in Boko Haram Attack in Chad",
-  "event": true,
-  "first": "2026-12-26T04:17:02+00:00",
-  "first_seen": "2026-12-26T09:44:38+00:00",
-  "fresh": true,
-  "last_dev": "2026-12-26T04:17:02+00:00",
-  "last_seen": "2026-12-26T09:44:38+00:00",
-  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOc01XanBzRkhyZ2NlQ3kwenZ6SW90YS1rSWRsTTB5Yy0tU084eXUxQkQyNlZzUTNyTjhLa0pBZkcya1d4b3EyVVZLaWJ4RlJRbGppRUNNWElkdlItSy12SENFbTNxU0ktenRSN3dfM1VtNVhocklnQl9vUWpHcU5ELWlmT25hZkpGMkI4OGJ5akNYOEhoeTR5bThJVUtlX1J1MUpISFI5TnRaalk?oc=5",
-  "niche": "MILITARY",
-  "one_line": "Fifty-six soldiers were killed in a Boko Haram attack on a military patrol near the Chad-Niger border.",
-  "outlets": [
-   "Citizen Digital",
-   "Daily Post Nigeria",
-   "The Defense Post"
-  ],
-  "pot": 20,
-  "proven": false,
-  "sent": null,
-  "size": 6,
-  "title": "Boko Haram attack on military patrol in Chad kills 56 soldiers: army",
-  "topic": "Chad military attack",
-  "us": 1,
-  "visual": 2,
-  "visual_what": "military scene",
-  "war": true
- },
  "chambers-county-train-derailment": {
   "angle": "21 Train Cars Derail in Chambers County, Shutting Down Highway",
   "event": true,
@@ -10742,7 +10660,7 @@
    "Capitol City Now",
    "WAND"
   ],
-  "pot": 37,
+  "pot": 33,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -10768,7 +10686,7 @@
    "Capitol City Now",
    "WAND"
   ],
-  "pot": 31,
+  "pot": 27,
   "proven": false,
   "sent": null,
   "size": 4,
@@ -10794,7 +10712,7 @@
    "Capitol City Now",
    "WAND"
   ],
-  "pot": 37,
+  "pot": 33,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -10820,7 +10738,7 @@
    "Capitol City Now",
    "WAND"
   ],
-  "pot": 31,
+  "pot": 27,
   "proven": false,
   "sent": null,
   "size": 4,
@@ -11222,7 +11140,7 @@
    "WTVC",
    "wtvcfox"
   ],
-  "pot": 42,
+  "pot": 38,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -11599,7 +11517,7 @@
    "gadget.qoo10.co.id",
    "联合早报"
   ],
-  "pot": 31,
+  "pot": 27,
   "proven": true,
   "sent": null,
   "size": 7,
@@ -12376,7 +12294,7 @@
   "niche": "TECH",
   "one_line": "The US auto industry is raising alarms over the arrival of inexpensive, fast-charging Chinese EVs.",
   "outlets": [],
-  "pot": 48,
+  "pot": 44,
   "proven": true,
   "sent": null,
   "size": 5,
@@ -13086,7 +13004,21 @@
    "views": 78095,
    "vph": 1665,
    "x": 13
-  }
+  },
+  "ytc": {
+   "best": {
+    "channel": "ABC7",
+    "hours": 35.2,
+    "title": "At least 5 killed as massive storm slams northeast",
+    "vid": "QITgb2OBXJ8",
+    "views": 15615,
+    "vph": 443
+   },
+   "best_vph": 443,
+   "footage": false,
+   "n": 8
+  },
+  "ytc_at": "2026-12-31T10:00:46+00:00"
  },
  "christmas-2026-noreaster-outages": {
   "angle": "Tens of Thousands Without Power After Christmas Nor'easter",
@@ -14231,7 +14163,21 @@
    "views": 35177,
    "vph": 2336,
    "x": 90
-  }
+  },
+  "ytc": {
+   "best": {
+    "channel": "WQAD News 8",
+    "hours": 36.5,
+    "title": "At least 4 people dead after bomb cyclone nor’easter hits East Coast",
+    "vid": "cbzW4aAy9fQ",
+    "views": 38980,
+    "vph": 1067
+   },
+   "best_vph": 1067,
+   "footage": false,
+   "n": 5
+  },
+  "ytc_at": "2026-12-31T10:00:46+00:00"
  },
  "christmas-teen-kills-father": {
   "angle": "Teen Kills Father in Christmas Fight Over Cell Phone",
@@ -14986,7 +14932,7 @@
    "Yahoo Finance",
    "cwibc.co.id"
   ],
-  "pot": 19,
+  "pot": 15,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -15017,7 +14963,7 @@
    "Yahoo Finance",
    "cwibc.co.id"
   ],
-  "pot": 25,
+  "pot": 21,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -15570,7 +15516,7 @@
    "thechronicle.com.ph",
    "联合早报"
   ],
-  "pot": 28,
+  "pot": 24,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -15627,7 +15573,7 @@
    "Philstar.com",
    "thechronicle.com.ph"
   ],
-  "pot": 19,
+  "pot": 15,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -17271,7 +17217,7 @@
    "Newsday",
    "Newsweek"
   ],
-  "pot": 74,
+  "pot": 70,
   "proven": true,
   "sent": null,
   "size": 7,
@@ -19263,8 +19209,8 @@
    "懂球帝",
    "조선일보"
   ],
-  "pot": 70,
-  "proven": false,
+  "pot": 86,
+  "proven": true,
   "sent": null,
   "size": 8,
   "title": "Brazilian Soccer Star Diógenes Vinicius Dies in Boat Accident With Infant Son, Mom",
@@ -19274,15 +19220,28 @@
   "visual_what": "photos of victim",
   "war": false,
   "yt_best": {
-   "channel": "Scrlpt",
-   "comp": false,
-   "hours": 44.9,
-   "title": "Jarman Impey's Final Videos Emerge Amid Murray River Accident Reports",
-   "vid": "SBSD9KQ9e4k",
-   "views": 20869,
-   "vph": 465,
-   "x": 17
-  }
+   "channel": "SBT News",
+   "hours": 21.2,
+   "title": "Corpo de Diógenes, goleiro do Santos, é encontrado em Búzios após acidente | #NewsManhã",
+   "vid": "wbuvHO0yz2w",
+   "views": 516260,
+   "vph": 24336,
+   "x": 0
+  },
+  "ytc": {
+   "best": {
+    "channel": "SBT News",
+    "hours": 21.2,
+    "title": "Corpo de Diógenes, goleiro do Santos, é encontrado em Búzios após acidente | #NewsManhã",
+    "vid": "wbuvHO0yz2w",
+    "views": 516260,
+    "vph": 24336
+   },
+   "best_vph": 24336,
+   "footage": false,
+   "n": 7
+  },
+  "ytc_at": "2026-12-31T10:00:46+00:00"
  },
  "diogenes-vinicius-boat-death": {
   "angle": "Santos goalkeeper Diógenes Vinicius confirmed dead in boat accident",
@@ -20780,12 +20739,12 @@
   "first_seen": "2026-12-31T01:14:14+00:00",
   "fresh": true,
   "last_dev": "2026-12-31T01:14:14+00:00",
-  "last_seen": "2026-12-31T09:31:41+00:00",
-  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOT3ZBekpVVG0xbTlrc0UybVZ2VGtfQjBoc2xjNG5HcGlsTVo1YXBIT1NLcGNBZzYyZ1UxZGV0U3FwdUdfQnFZbHVKWVFBMWE3XzhjekVQelAxaUtVVERFVlg4SGF2bFpxVHRXZlpGOTZYRkgxS09xZlVoaUg1LVZrNVdIczFHdmhlT2pxakpXcWxsSVVIX003bWJLd2xlUmVqTEJBRktNSjdWRjBJVHdpblRuTlNWYWx4UnZR0gHCAUFVX3lxTE5KUlVvak9vSVdwdnVwa2EyQU5tX000NllXcWszSjRJSW5XR2MxR19OLWFIS2tGV1BGcFFrRnRsTE5iOEtjcDFPbkl3LUd2Mks4U1UzMXNva2F4ckF5VkNSc0tReWUwVzhpUF9hZ0RYNXpEQktySzF3dEV2b2hFV05YOGJTTExIdWV4MXdYdnhvb0RTcjZINFRUNTZRYjBCWnpPajlMNllaLTZJdG1xMnRFWjFDSnJSeEs0TlFPMHFCdzRR?oc=5",
+  "last_seen": "2026-12-31T10:00:46+00:00",
+  "link": "https://www.socialnews.xyz/2026/12/30/ecuador-military-plane-crashes-into-buildings-after-runway-excursion-several-feared-dead/",
   "next": "official casualty report",
   "next_date": "2027-01-01",
   "niche": "FLIGHT",
-  "one_line": "A military aircraft crashed into buildings near an airport in Ecuador, resulting in multiple fatalities.",
+  "one_line": "A military plane crashed into buildings in Ecuador after a runway excursion, resulting in two deaths.",
   "outlets": [
    "95.5 WSB",
    "ABC7 Los Angeles",
@@ -20859,11 +20818,11 @@
   "proven": false,
   "sent": "2026-12-31T02:12:44+00:00",
   "size": 8,
-  "title": "At least two dead in military aircraft crash in Ecuador",
+  "title": "Ecuador military plane crashes into buildings after runway excursion; several feared dead",
   "topic": "Ecuador military plane crash",
   "us": 1,
   "visual": 3,
-  "visual_what": "crash footage",
+  "visual_what": "crash site video",
   "war": false,
   "yt_best": {
    "channel": "First Report News",
@@ -21205,16 +21164,16 @@
   "war": false
  },
  "epstein-zorro-ranch-report": {
-  "angle": "New Mexico Truth Commission Releases Final Epstein Zorro Ranch Report",
+  "angle": "New Mexico Truth Commission releases final report on Epstein's Zorro Ranch",
   "event": true,
   "first": "2026-12-30T21:52:09+00:00",
   "first_seen": "2026-12-31T03:41:00+00:00",
   "fresh": true,
   "last_dev": "2026-12-31T08:04:09+00:00",
-  "last_seen": "2026-12-31T08:04:09+00:00",
+  "last_seen": "2026-12-31T10:00:46+00:00",
   "link": "https://youtu.be/tabbQosJHeY",
-  "niche": "MYSTERY",
-  "one_line": "The New Mexico Truth Commission has released its final investigative report regarding Jeffrey Epstein's Zorro Ranch.",
+  "niche": "OTHER",
+  "one_line": "The New Mexico Truth Commission has released its investigative report regarding Jeffrey Epstein's Zorro Ranch.",
   "outlets": [],
   "pot": 83,
   "proven": true,
@@ -21224,16 +21183,17 @@
   "topic": "Epstein Zorro Ranch report",
   "us": 2,
   "visual": 1,
-  "visual_what": "report documents",
+  "visual_what": "photos of ranch",
   "war": false,
   "yt_best": {
-   "channel": "Brian Tyler Cohen",
-   "hours": 4.5,
-   "title": "“BLOCKBUSTER” UPDATE on Epstein files with TRUMP PAYMENT",
-   "vid": "RpIDICb8sz0",
-   "views": 413878,
-   "vph": 91281,
-   "x": 0
+   "channel": "KOAT",
+   "comp": false,
+   "hours": 12.1,
+   "title": "Jeffrey Epstein Report issued by New Mexico Truth Commission",
+   "vid": "tabbQosJHeY",
+   "views": 223848,
+   "vph": 18508,
+   "x": 76
   },
   "ytc": {
    "best": {
@@ -22014,7 +21974,7 @@
    "Israel Hayom",
    "New York Post"
   ],
-  "pot": 35,
+  "pot": 31,
   "proven": false,
   "sent": null,
   "size": 4,
@@ -23754,7 +23714,7 @@
    "cwibc.co.id",
    "www.mcgoo.com.au"
   ],
-  "pot": 21,
+  "pot": 17,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -24101,7 +24061,7 @@
    "KarloBag.eu",
    "dukagjini.com"
   ],
-  "pot": 7,
+  "pot": 3,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -24131,7 +24091,7 @@
    "KarloBag.eu",
    "dukagjini.com"
   ],
-  "pot": 7,
+  "pot": 3,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -25196,7 +25156,7 @@
    "NewsBreak: Local News & Alerts",
    "WSB-TV"
   ],
-  "pot": 54,
+  "pot": 50,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -26502,7 +26462,7 @@
    "سانا",
    "香港電台新聞網"
   ],
-  "pot": 53,
+  "pot": 49,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -26711,7 +26671,7 @@
    "سانا",
    "香港電台新聞網"
   ],
-  "pot": 60,
+  "pot": 56,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -27508,7 +27468,7 @@
    "The Daily Jagran",
    "The Economic Times"
   ],
-  "pot": 30,
+  "pot": 26,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -27980,7 +27940,7 @@
    "thenationalnews.com",
    "İlke Haber Ajansı"
   ],
-  "pot": 90,
+  "pot": 86,
   "proven": true,
   "sent": null,
   "size": 8,
@@ -30154,7 +30114,7 @@
    "The Aviation Hub",
    "Urban Acres"
   ],
-  "pot": 30,
+  "pot": 26,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -30207,7 +30167,7 @@
    "The Aviation Hub",
    "Urban Acres"
   ],
-  "pot": 27,
+  "pot": 23,
   "proven": false,
   "sent": null,
   "size": 4,
@@ -30989,7 +30949,7 @@
   "niche": "OTHER",
   "one_line": "Demonstrations against Israel's new government turned violent in ongoing civil unrest.",
   "outlets": [],
-  "pot": 39,
+  "pot": 35,
   "proven": true,
   "sent": null,
   "size": 5,
@@ -32043,7 +32003,7 @@
    "NDTV",
    "The Statesman"
   ],
-  "pot": 19,
+  "pot": 15,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -32070,7 +32030,7 @@
    "Kashmir News Observer",
    "The Kashmir Horizon"
   ],
-  "pot": 17,
+  "pot": 13,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -33629,7 +33589,7 @@
    "NDTV",
    "The Statesman"
   ],
-  "pot": 13,
+  "pot": 9,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -33719,7 +33679,7 @@
    "Kashmir News Observer",
    "The Kashmir Horizon"
   ],
-  "pot": 17,
+  "pot": 13,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -33746,7 +33706,7 @@
    "Kashmir News Observer",
    "The Kashmir Horizon"
   ],
-  "pot": 11,
+  "pot": 7,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -33756,6 +33716,41 @@
   "visual": 2,
   "visual_what": "storm aftermath",
   "war": false
+ },
+ "jonesboro-mayor-investigation": {
+  "angle": "Deputies raid home of embattled Jonesboro mayor",
+  "event": false,
+  "first": "2026-12-31T01:00:46+00:00",
+  "first_seen": "2026-12-31T10:00:46+00:00",
+  "fresh": true,
+  "last_dev": "2026-12-31T01:00:46+00:00",
+  "last_seen": "2026-12-31T10:00:46+00:00",
+  "link": "https://youtu.be/S24S3ql_Mx4",
+  "next": "court appearance",
+  "next_date": "2027-01-02",
+  "niche": "CRIME",
+  "one_line": "Deputies search the property of the embattled Jonesboro mayor as she faces felony charges.",
+  "outlets": [],
+  "pot": 53,
+  "proven": true,
+  "sent": null,
+  "size": 4,
+  "title": "Exclusive: Deputies arrive at embattled Jonesboro mayor’s property as she faces felony charges",
+  "topic": "Jonesboro mayor investigation",
+  "us": 2,
+  "visual": 1,
+  "visual_what": "photos of property",
+  "war": false,
+  "yt_best": {
+   "channel": "WSB-TV",
+   "comp": false,
+   "hours": 9.0,
+   "title": "Exclusive: Deputies arrive at embattled Jonesboro mayor’s property as she faces felony charges",
+   "vid": "S24S3ql_Mx4",
+   "views": 141766,
+   "vph": 15808,
+   "x": 216
+  }
  },
  "julian-quinones-wife-death": {
   "angle": "Julián Quiñones’ wife Ana Gabriela passes away",
@@ -33866,48 +33861,6 @@
   "us": 2,
   "visual": 1,
   "visual_what": "red carpet photos",
-  "war": false
- },
- "kaan-fighter-first-flight": {
-  "angle": "Turkey's KAAN stealth fighter completes first production-standard flight",
-  "event": true,
-  "first": "2026-12-24T17:01:22+00:00",
-  "first_seen": "2026-12-25T15:31:54+00:00",
-  "fresh": true,
-  "last_dev": "2026-12-24T17:01:22+00:00",
-  "last_seen": "2026-12-26T09:44:38+00:00",
-  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbzZhNkp1bHRqaWh3SGpSMzVMM0FISjBFODBBUzZUNVNOckJ0ZlJMUEpMRUN6Zl9jd1dSVHJZSlpYc3hKT3ZmVktOVXAzb3ZxVjdKUXNUTzRJQjdhRmRZV2h3SjJHbWJxRmtLVlVRVHNtTmVQUXJjcnItZmtUUTYzRE9CcXptaHZXQWFqOUVZY2E4S0k0a2V5T2xn?oc=5",
-  "niche": "MILITARY",
-  "one_line": "Turkey's fifth-generation KAAN stealth fighter jet successfully completed its first production-standard flight on Christmas Eve.",
-  "outlets": [
-   "Air Data News",
-   "Arab News",
-   "CP24",
-   "Defence Security Asia",
-   "Envanter Medya",
-   "GK Today",
-   "GreekReporter.com",
-   "Howl.link",
-   "Interesting Engineering",
-   "MiGFlug",
-   "Politics Today",
-   "Quwa",
-   "The Aviationist",
-   "The Defence Blog",
-   "The Defense Post",
-   "Zona Militar",
-   "www.suaralandak.co.id",
-   "Мілітарний"
-  ],
-  "pot": 8,
-  "proven": false,
-  "sent": null,
-  "size": 5,
-  "title": "KAAN-1 First Flight: Türkiye’s Production-Standard Fighter Flies",
-  "topic": "KAAN fighter jet",
-  "us": 1,
-  "visual": 3,
-  "visual_what": "flight footage",
   "war": false
  },
  "kaan-fighter-jet-flight": {
@@ -34486,7 +34439,7 @@
    "صوت الإمارات",
    "联合早报"
   ],
-  "pot": 62,
+  "pot": 58,
   "proven": true,
   "sent": null,
   "size": 8,
@@ -34647,7 +34600,7 @@
    "NDTV",
    "The Statesman"
   ],
-  "pot": 19,
+  "pot": 15,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -34675,7 +34628,7 @@
    "NDTV",
    "The Statesman"
   ],
-  "pot": 25,
+  "pot": 21,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -35008,7 +34961,7 @@
    "صوت الإمارات",
    "联合早报"
   ],
-  "pot": 38,
+  "pot": 34,
   "proven": true,
   "sent": null,
   "size": 8,
@@ -35602,7 +35555,7 @@
    "NDTV",
    "The Statesman"
   ],
-  "pot": 7,
+  "pot": 3,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -36440,7 +36393,7 @@
    "thenationalnews.com",
    "Українські Національні Новини (УНН)"
   ],
-  "pot": 84,
+  "pot": 80,
   "proven": true,
   "sent": "2026-12-29T23:01:46+00:00",
   "size": 8,
@@ -36890,7 +36843,7 @@
    "KMPH Fox 26",
    "NewsBreak: Local News & Alerts"
   ],
-  "pot": 38,
+  "pot": 34,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -38423,7 +38376,7 @@
    "AOL.co.uk",
    "nationalenquirer.com"
   ],
-  "pot": 44,
+  "pot": 40,
   "proven": false,
   "sent": null,
   "size": 4,
@@ -38449,7 +38402,7 @@
    "AOL.co.uk",
    "NewsBreak: Local News & Alerts"
   ],
-  "pot": 50,
+  "pot": 46,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -38475,7 +38428,7 @@
    "AOL.co.uk",
    "nationalenquirer.com"
   ],
-  "pot": 50,
+  "pot": 46,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -38501,7 +38454,7 @@
    "AOL.co.uk",
    "nationalenquirer.com"
   ],
-  "pot": 44,
+  "pot": 40,
   "proven": false,
   "sent": null,
   "size": 4,
@@ -39015,18 +38968,18 @@
   "ytc_at": "2026-12-29T17:39:44+00:00"
  },
  "leverkusen-building-collapse": {
-  "angle": "Eight dead in Leverkusen building collapse",
+  "angle": "Crews clear debris after building collapse kills eight in Leverkusen",
   "event": true,
   "first": "2026-12-28T04:54:01+00:00",
   "first_seen": "2026-12-28T05:50:20+00:00",
   "fresh": true,
   "last_dev": "2026-12-31T04:38:55+00:00",
-  "last_seen": "2026-12-31T09:31:41+00:00",
-  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWElzZTZDOUpjc05XeXdNWXRIbWQ4T1NTMDFuUTFzRXp6X1NvblJZN1Rzck1yNm1yQUd4UWxPc19vM0lDUzQ3bG5YdkdkWXZkbUNPOWFhZFR5OFFNX0VPODlLX3YtcmhqOEFmbm45ME0wRFYtMTRIRDNDSVI4QjdUOGJoMkR5M25CMVZ5bTA1ZUJoODJ3WG5hLVNLY0habU9DXzJvREwwbUFldms5?oc=5",
+  "last_seen": "2026-12-31T10:00:46+00:00",
+  "link": "https://ebx.sh/edZuNx",
   "next": "murder trial proceedings",
   "next_date": "2027-01-05",
-  "niche": "ENG",
-  "one_line": "Eight people were killed in a building collapse in Leverkusen, Germany, with a suspect now charged with murder.",
+  "niche": "DISASTER",
+  "one_line": "Eight people were killed in a building collapse in Leverkusen, Germany, with recovery efforts ongoing.",
   "outlets": [
    "1News.az",
    "A News",
@@ -39237,7 +39190,7 @@
   "topic": "Leverkusen building collapse",
   "us": 1,
   "visual": 3,
-  "visual_what": "debris footage",
+  "visual_what": "aerial debris video",
   "war": false
  },
  "leverkusen-building-explosion": {
@@ -39394,7 +39347,7 @@
    "The Sun",
    "This is the Coast"
   ],
-  "pot": 15,
+  "pot": 11,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -39424,7 +39377,7 @@
    "The Sun",
    "This is the Coast"
   ],
-  "pot": 15,
+  "pot": 11,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -40956,7 +40909,7 @@
    "VnExpress International",
    "联合早报"
   ],
-  "pot": 2,
+  "pot": 0,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -40987,7 +40940,7 @@
    "VnExpress International",
    "联合早报"
   ],
-  "pot": 1,
+  "pot": 0,
   "proven": false,
   "sent": null,
   "size": 4,
@@ -42010,7 +41963,7 @@
    "WBZ NewsRadio 1030",
    "Wicked Local"
   ],
-  "pot": 62,
+  "pot": 58,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -42706,7 +42659,7 @@
    "امید رادیو",
    "صوت الإمارات"
   ],
-  "pot": 48,
+  "pot": 64,
   "proven": false,
   "sent": "2026-12-28T11:42:56+00:00",
   "size": 8,
@@ -42781,7 +42734,7 @@
    "The Sentinel - of this Land, for its People",
    "The Sunday Guardian"
   ],
-  "pot": 36,
+  "pot": 32,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -44918,34 +44871,6 @@
   "visual_what": "Mitsubishi Outlander",
   "war": false
  },
- "montana-bear-attack-survivor": {
-  "angle": "Grizzly attack survivor returns home to Montana for Christmas",
-  "event": true,
-  "first": "2026-12-26T02:06:13+00:00",
-  "first_seen": "2026-12-26T09:44:38+00:00",
-  "fresh": true,
-  "last_dev": "2026-12-26T02:06:13+00:00",
-  "last_seen": "2026-12-26T09:44:38+00:00",
-  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWTdlVDhWaEtfclpYcXY2TDJJc2l0U1EtLXNUTWgtMS1udEdlQmVRb0dFOG1Zbml4T0YxcGVlQnhneWY1d2RYT0c1cWVoelhFaUFJaUpWVDk2R0FUSlYxdF9WM3pMWnR3WUlrcl9DbzVKb2QyWDctUE5LZnBNZVVZaDF4Rm9fY2RWR0ZHY1N4TnRsWWxtTVFEU1pqX3V6X001YVhlVS1waw?oc=5",
-  "niche": "ANIMALS",
-  "one_line": "A grizzly bear attack survivor has been released from a Utah hospital and returned home to Montana for the holidays.",
-  "outlets": [
-   "KJZZ",
-   "KUTV",
-   "NBC Montana",
-   "NewsBreak: Local News & Alerts"
-  ],
-  "pot": 18,
-  "proven": false,
-  "sent": null,
-  "size": 5,
-  "title": "'Miracle': Bear attack survivor released from hospital, returns to Montana",
-  "topic": "Bear attack survivor",
-  "us": 2,
-  "visual": 2,
-  "visual_what": "survivor interview",
-  "war": false
- },
  "mother-arrested-baby-in-car": {
   "angle": "Mother arrested after allegedly leaving baby in car for 40 minutes",
   "event": true,
@@ -46338,7 +46263,7 @@
    "cwibc.co.id",
    "gadget.qoo10.co.id"
   ],
-  "pot": 40,
+  "pot": 36,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -46388,7 +46313,7 @@
    "cwibc.co.id",
    "gadget.qoo10.co.id"
   ],
-  "pot": 34,
+  "pot": 30,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -46415,7 +46340,7 @@
    "cwibc.co.id",
    "gadget.qoo10.co.id"
   ],
-  "pot": 28,
+  "pot": 24,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -46876,7 +46801,7 @@
    "The Straits Times",
    "WE News English"
   ],
-  "pot": 20,
+  "pot": 16,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -50678,7 +50603,7 @@
    "gadget.qoo10.co.id",
    "njtoday.news"
   ],
-  "pot": 60,
+  "pot": 76,
   "proven": true,
   "sent": null,
   "size": 7,
@@ -50712,33 +50637,6 @@
    "n": 10
   },
   "ytc_at": "2026-12-28T11:42:56+00:00"
- },
- "northeast-noreaster": {
-  "angle": "Nor'easter brings more rain and flooding to Northeast",
-  "event": true,
-  "first": "2026-12-25T21:23:18+00:00",
-  "first_seen": "2026-12-26T09:44:38+00:00",
-  "fresh": true,
-  "last_dev": "2026-12-25T21:23:18+00:00",
-  "last_seen": "2026-12-26T09:44:38+00:00",
-  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQUlQd0hxMlo5cHFZT2laQkRMTmdHTUU5Q3czN09lOVZuOThhX0Uzam5ydERaTloxQmloNjJ4NklwVnhheVJPMzQ1ekJsbm13NnZoazNTVGxNdVZ2Nzd0V3dkeXhFT2VQV19sSVNaMDVNNHdYSzJsNUF3RVJQZVBVQ1JTWTJpS1ZhY2EzcDFaY2RuMUZQZEYzUk1uOERvTjNkamtuVA?oc=5",
-  "niche": "WEATHER",
-  "one_line": "A Nor'easter is expected to bring additional rain, strong winds, and coastal flooding to the Northeast.",
-  "outlets": [
-   "News12 | Bronx",
-   "News12 | Long Island",
-   "NewsBreak: Local News & Alerts"
-  ],
-  "pot": 30,
-  "proven": false,
-  "sent": null,
-  "size": 7,
-  "title": "STORM WATCH: Nor'easter to bring more rain, strong wind and coastal flooding Monday",
-  "topic": "Northeast storm",
-  "us": 2,
-  "visual": 2,
-  "visual_what": "storm aerials",
-  "war": false
  },
  "northeast-noreaster-dec-2026": {
   "angle": "Nor'easter Slams East Coast: Thousands Without Power",
@@ -51349,33 +51247,6 @@
    "n": 4
   },
   "ytc_at": "2026-12-28T12:41:19+00:00"
- },
- "nyc-rainfall-record": {
-  "angle": "NYC shatters Christmas Eve rainfall record",
-  "event": true,
-  "first": "2026-12-25T14:00:36+00:00",
-  "first_seen": "2026-12-26T09:44:38+00:00",
-  "fresh": true,
-  "last_dev": "2026-12-25T14:00:36+00:00",
-  "last_seen": "2026-12-26T09:44:38+00:00",
-  "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBWbU1WbURVSmdidkR4VEJBTWVfYVpkX3FySVJtNVRkemd2YzM5LUZMWllkc19CRzRkMl9qRmxraVlTRllIdUdveUFnamRYSDg2NGF5N1I0LV9mZ1Fzam1WZXVQVjBfQldOeVVDdjBFZERtVGtBYjZzNQ?oc=5",
-  "niche": "WEATHER",
-  "one_line": "New York City broke its Christmas Eve rainfall record as a storm flooded the region.",
-  "outlets": [
-   "Gothamist",
-   "Peradaban.id",
-   "Vocal"
-  ],
-  "pot": 26,
-  "proven": false,
-  "sent": null,
-  "size": 6,
-  "title": "NYC Flooding Ties Wettest December Record",
-  "topic": "NYC weather record",
-  "us": 2,
-  "visual": 3,
-  "visual_what": "flooded subway station",
-  "war": false
  },
  "oakland-power-outage": {
   "angle": "Oakland outage leaves thousands of PG&E customers without power",
@@ -52106,7 +51977,7 @@
   "war": false
  },
  "owerri-plane-crash": {
-  "angle": "Sole survivor of Nigerian plane crash dies in hospital",
+  "angle": "Co-pilot Benita Ndoms dies in Owerri plane crash",
   "cap_skipped": "2026-12-29T08:51:20+00:00",
   "dup_of_sent": true,
   "event": true,
@@ -52114,12 +51985,12 @@
   "first_seen": "2026-12-29T03:19:52+00:00",
   "fresh": true,
   "last_dev": "2026-12-30T15:57:53+00:00",
-  "last_seen": "2026-12-31T09:31:41+00:00",
-  "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9WSkRmMURxVVBMWTRSdko4UFY1ZTMyU2dybGpxakFyQlliRFhoOVMxb0pUVTNnakI5VUlFM2ZmS1I2OEI5dFU1a1N2OElncXYzR2RiVlFBNWdYNlU?oc=5",
+  "last_seen": "2026-12-31T10:00:46+00:00",
+  "link": "https://www.bbc.co.uk/news/articles/cmgee132pp40o?at_medium=RSS&at_campaign=rss",
   "next": "Official accident report",
   "next_date": "2027-01-30",
   "niche": "FLIGHT",
-  "one_line": "The sole survivor of the XEJet ERJ-145 crash in Owerri, Nigeria, has died, bringing the total death toll to five.",
+  "one_line": "Co-pilot Benita Ndoms has died following a plane crash in Imo State, Nigeria.",
   "outlets": [
    "12News",
    "3News",
@@ -52286,10 +52157,10 @@
   "sent": null,
   "size": 8,
   "title": "Owerri plane crash: Nigerian co-pilot Benita Ndoms dies after Imo crash",
-  "topic": "Owerri plane crash death",
+  "topic": "Owerri plane crash",
   "us": 1,
   "visual": 2,
-  "visual_what": "wreckage footage",
+  "visual_what": "photos of crash",
   "war": false,
   "yt_best": {
    "channel": "Arise News",
@@ -52721,7 +52592,7 @@
    "The Current",
    "The Nation (Pakistan )"
   ],
-  "pot": 7,
+  "pot": 3,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -52923,7 +52794,7 @@
    "The Current",
    "The Nation (Pakistan )"
   ],
-  "pot": 7,
+  "pot": 3,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -54151,7 +54022,7 @@
    "thechronicle.com.ph",
    "联合早报"
   ],
-  "pot": 28,
+  "pot": 24,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -55913,7 +55784,7 @@
    "SILive.com",
    "Yahoo"
   ],
-  "pot": 7,
+  "pot": 3,
   "proven": false,
   "sent": null,
   "size": 4,
@@ -55944,7 +55815,7 @@
    "The Spun",
    "Yahoo Sports"
   ],
-  "pot": 21,
+  "pot": 17,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -66256,33 +66127,6 @@
   "visual_what": "tanker photos",
   "war": true
  },
- "tanker-oman-strike": {
-  "angle": "Two Indian Sailors Missing After Tanker Struck Off Oman",
-  "event": true,
-  "first": "2026-12-25T20:19:20+00:00",
-  "first_seen": "2026-12-26T09:44:38+00:00",
-  "fresh": true,
-  "last_dev": "2026-12-25T20:19:20+00:00",
-  "last_seen": "2026-12-26T09:44:38+00:00",
-  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRmRoTm5hbjE2ZHlTMUx1OVpwcEJIWDVlMElFTGVXbEFPZFhvYklxUWRhaGpBU1Q4YkwyLWlEV2dYZkdmWjQwdXlfOXRYRUVQcERRTWNDTWRycndPeFd2WU1TMno2WVhsMzBHZ2lBTEV5aHhqRDY0WG1ZcDdDNXdCQW5nbWY1b3hLT2x1ZUlCamFPR1k?oc=5",
-  "niche": "BOAT",
-  "one_line": "Two Indian sailors are missing after the oil tanker MT AL TARF was struck off the coast of Oman.",
-  "outlets": [
-   "Daily Tribune",
-   "India Shipping News",
-   "The Daily Star Lebanon"
-  ],
-  "pot": 16,
-  "proven": false,
-  "sent": null,
-  "size": 6,
-  "title": "Two Indian sailors missing after tanker struck off Oman",
-  "topic": "Tanker strike off Oman",
-  "us": 1,
-  "visual": 2,
-  "visual_what": "tanker at sea",
-  "war": true
- },
  "tanker-projectile-strike": {
   "angle": "Tanker Catches Fire After Projectile Strike Off Saudi Arabia",
   "event": true,
@@ -66332,7 +66176,7 @@
    "The Hans India",
    "Türkiye Today"
   ],
-  "pot": 16,
+  "pot": 12,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -67233,6 +67077,32 @@
   "visual_what": "none",
   "war": false
  },
+ "texas-hazardous-materials-fire": {
+  "angle": "Evacuations ordered as hazardous materials fire burns in Texas",
+  "event": true,
+  "first": "2026-12-30T23:37:45+00:00",
+  "first_seen": "2026-12-31T10:00:46+00:00",
+  "fresh": true,
+  "last_dev": "2026-12-30T23:37:45+00:00",
+  "last_seen": "2026-12-31T10:00:46+00:00",
+  "link": "https://www.foxnews.com/us/hazardous-materials-fire-texas-forces-evacuation-orders-black-smoke-fills-sky",
+  "niche": "DISASTER",
+  "one_line": "A hazardous materials fire in Texas has triggered evacuation orders as thick smoke fills the sky.",
+  "outlets": [
+   "foxnews.com.web.brid.gy",
+   "nccwcenter.bsky.social"
+  ],
+  "pot": 60,
+  "proven": false,
+  "sent": null,
+  "size": 6,
+  "title": "Hazardous materials fire in Texas forces evacuation orders as black smoke fills sky",
+  "topic": "Texas hazardous materials fire",
+  "us": 2,
+  "visual": 2,
+  "visual_what": "smoke and fire",
+  "war": false
+ },
  "texas-hazmat-fire": {
   "angle": "Hazardous materials fire in Texas triggers evacuation orders",
   "event": true,
@@ -67474,7 +67344,7 @@
    "Yahoo",
    "cedarnews.net"
   ],
-  "pot": 34,
+  "pot": 30,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -67559,7 +67429,7 @@
    "News24",
    "eNCA"
   ],
-  "pot": 36,
+  "pot": 32,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -67585,7 +67455,7 @@
    "Philstar.com",
    "thechronicle.com.ph"
   ],
-  "pot": 8,
+  "pot": 4,
   "proven": false,
   "sent": null,
   "size": 4,
@@ -71815,7 +71685,7 @@
    "Yahoo",
    "astig.ph"
   ],
-  "pot": 49,
+  "pot": 45,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -72454,7 +72324,7 @@
    "Gulf News",
    "Lokmat Times"
   ],
-  "pot": 64,
+  "pot": 60,
   "proven": true,
   "sent": null,
   "size": 7,
@@ -72832,7 +72702,7 @@
    "snopes.com",
    "wrganews.com"
   ],
-  "pot": 100,
+  "pot": 96,
   "proven": true,
   "sent": null,
   "size": 10,
@@ -72908,7 +72778,7 @@
   "niche": "MILITARY",
   "one_line": "A U.S. Navy warship was spotted off the Cuban coast as tensions escalate.",
   "outlets": [],
-  "pot": 66,
+  "pot": 62,
   "proven": true,
   "sent": null,
   "size": 9,
@@ -73576,6 +73446,39 @@
   "visual": 0,
   "visual_what": "game footage",
   "war": false
+ },
+ "virginia-dog-attack": {
+  "angle": "New details in Christmas Eve dog attack that killed Virginia toddler",
+  "event": true,
+  "first": "2026-12-30T01:06:46+00:00",
+  "first_seen": "2026-12-31T10:00:46+00:00",
+  "fresh": true,
+  "last_dev": "2026-12-30T01:06:46+00:00",
+  "last_seen": "2026-12-31T10:00:46+00:00",
+  "link": "https://youtu.be/laBvmH-CtT4",
+  "niche": "ANIMALS",
+  "one_line": "New details have been released regarding the Christmas Eve dog attack that resulted in the death of a Virginia toddler.",
+  "outlets": [],
+  "pot": 47,
+  "proven": false,
+  "sent": null,
+  "size": 6,
+  "title": "New details released in Christmas Eve dog attack that killed Virginia toddler",
+  "topic": "Virginia toddler dog attack",
+  "us": 2,
+  "visual": 0,
+  "visual_what": "none",
+  "war": false,
+  "yt_best": {
+   "channel": "WSET ABC 13",
+   "comp": false,
+   "hours": 32.9,
+   "title": "New details released in Christmas Eve dog attack that killed Virginia toddler",
+   "vid": "laBvmH-CtT4",
+   "views": 130176,
+   "vph": 3961,
+   "x": 53
+  }
  },
  "virginia-i77-blizzard": {
   "angle": "16 inches of snow traps drivers on I-77 as 211,000 lose power in Virginia",
@@ -75100,7 +75003,7 @@
    "WVVA",
    "Yahoo"
   ],
-  "pot": 54,
+  "pot": 50,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -75160,7 +75063,7 @@
    "WVVA",
    "Yahoo"
   ],
-  "pot": 48,
+  "pot": 44,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -76080,7 +75983,7 @@
    "airdatanews.com",
    "naija247news.bsky.social"
   ],
-  "pot": 50,
+  "pot": 46,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -76426,7 +76329,7 @@
    "cwibc.co.id",
    "socialnews.xyz"
   ],
-  "pot": 37,
+  "pot": 33,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -76502,7 +76405,7 @@
    "NewsCord",
    "cwibc.co.id"
   ],
-  "pot": 37,
+  "pot": 33,
   "proven": false,
   "sent": null,
   "size": 6,

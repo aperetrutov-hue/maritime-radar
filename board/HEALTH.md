@@ -1,4 +1,4 @@
-# News board — Thu 31 Dec 11:31 Vilnius
+# News board — Thu 31 Dec 12:00 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -23,4 +23,4 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 3 outlets · first report 12 h ago · [news](https://www.nbcnews.com/health/cold-and-flu/adenovirus-mystery-virus-cold-flu-season-rcna616971)
 - **41** 🇺🇸 **Cincinnati Children's measles exposure** — Contact tracing is underway after a measles case visited the Cincinnati Children’s Hospital Burnet ER.
   - Angle: Measles exposure reported at Cincinnati Children’s Hospital · Show: none
-  - 6 outlets · first report 30 h ago · [news](https://news.google.com/rss/articles/CBMitgFBVV95cUxOdTNLTTd0N0xKSmY2MXdaZ1FaMHdUTkdOdjNRQ01FTThfS1NFLXoyaEx0blo2dnBuMFRTQkJtSEpzd3ZjdEFpc21FNkpyNE9mZ0dObU9VTl93UTRraXRUa3A1UkVqNzE2dUdzNHk2d1NFeEU3VzVUTlFOX0xPOFBmVk5fR1dBTDBzcE1NVDVSLVFQQ0xnMmtWLWlIWm80TUo2ZkN3WFNRM3g5TkZEaUpfZFNETlpVZw?oc=5)
+  - 6 outlets · first report 31 h ago · [news](https://news.google.com/rss/articles/CBMitgFBVV95cUxOdTNLTTd0N0xKSmY2MXdaZ1FaMHdUTkdOdjNRQ01FTThfS1NFLXoyaEx0blo2dnBuMFRTQkJtSEpzd3ZjdEFpc21FNkpyNE9mZ0dObU9VTl93UTRraXRUa3A1UkVqNzE2dUdzNHk2d1NFeEU3VzVUTlFOX0xPOFBmVk5fR1dBTDBzcE1NVDVSLVFQQ0xnMmtWLWlIWm80TUo2ZkN3WFNRM3g5TkZEaUpfZFNETlpVZw?oc=5)

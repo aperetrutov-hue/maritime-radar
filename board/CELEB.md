@@ -1,4 +1,4 @@
-# News board — Thu 31 Dec 11:31 Vilnius
+# News board — Thu 31 Dec 12:00 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -11,13 +11,13 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 12 outlets · first report 23 h ago · [news](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPYkR5djR0SmY2WURwSmhyd0dxV0JmSF9Vbi1nWWU0NUM1TEtxdXNrTFRZTVBPNUdVTHhCakNqRkxBd0pMRnREV1k2ZVR0T3QzWTFBYmxuUExLZzB5WnA5ZWNpSDFobGRvUzVHUUJVRzJfSUZTTS1JdUlweHBEbFNFbmtvRmkxMjBwa2FCSThRUmpoQXVlOFg5WGp3dVhkbnNjMjYyYk1WOWEzTGJadDVJU0ZQR2FKd280eHNqUDN5cEJ2ejFEZnhCa2dSektOS0hq?oc=5)
 - **47** **Diógenes Vinicius boat death** — Brazilian soccer goalkeeper Diógenes Vinicius has died at age 25 in a boat accident.
   - Angle: Brazilian soccer star Diógenes Vinicius dies in tragic boat accident · Show: photos
-  - 5 outlets · first report 19 h ago · YT best: Scrlpt 21K in 46.8h · [news](https://www.tmz.com/2026/12/30/diogenes-vinicius-dead/)
+  - 5 outlets · first report 20 h ago · YT best: Scrlpt 21K in 46.8h · [news](https://www.tmz.com/2026/12/30/diogenes-vinicius-dead/)
 - **47** 🇺🇸 **Niall Horan tour cancellation** — One Direction alum Niall Horan abruptly canceled five spring 2027 US tour dates via Ticketmaster without specific explanation.
   - Angle: Niall Horan Cancels US Tour Dates via Ticketmaster Sparks Health Worries · Show: tour photos · Next: Official health update from management
-  - 3 outlets · first report 42 h ago · [news](https://www.ctpost.com/entertainment/article/niall-horan-hartford-concert-canceled-22599798.php)
+  - 3 outlets · first report 43 h ago · [news](https://www.ctpost.com/entertainment/article/niall-horan-hartford-concert-canceled-22599798.php)
 - **45** 📹 **Nigeria police launch manhunt for Afrobeats star after concert deaths** — Nigeria police launched a manhunt for an Afrobeats star after 3 people died during concert unrest.
   - Angle: Nigeria Police Launch Manhunt for Afrobeats Star After 3 Die in Concert Unrest · Show: police manhunt and concert scene · Next: suspect arrest
-  - 2 outlets · first report 21 h ago · [news](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPYkR5djR0SmY2WURwSmhyd0dxV0JmSF9Vbi1nWWU0NUM1TEtxdXNrTFRZTVBPNUdVTHhCakNqRkxBd0pMRnREV1k2ZVR0T3QzWTFBYmxuUExLZzB5WnA5ZWNpSDFobGRvUzVHUUJVRzJfSUZTTS1JdUlweHBEbFNFbmtvRmkxMjBwa2FCSThRUmpoQXVlOFg5WGp3dVhkbnNjMjYyYk1WOWEzTGJadDVJU0ZQR2FKd280eHNqUDN5cEJ2ejFEZnhCa2dSektOS0hq?oc=5)
+  - 2 outlets · first report 22 h ago · [news](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPYkR5djR0SmY2WURwSmhyd0dxV0JmSF9Vbi1nWWU0NUM1TEtxdXNrTFRZTVBPNUdVTHhCakNqRkxBd0pMRnREV1k2ZVR0T3QzWTFBYmxuUExLZzB5WnA5ZWNpSDFobGRvUzVHUUJVRzJfSUZTTS1JdUlweHBEbFNFbmtvRmkxMjBwa2FCSThRUmpoQXVlOFg5WGp3dVhkbnNjMjYyYk1WOWEzTGJadDVJU0ZQR2FKd280eHNqUDN5cEJ2ejFEZnhCa2dSektOS0hq?oc=5)
 - **41** 🇺🇸 **Marlin Boots Southerland death** — 'Yellowstone' actor Marlin 'Boots' Southerland has died at age 80 from stomach cancer.
   - Angle: 'Yellowstone' actor Marlin 'Boots' Southerland dies at 80 · Show: actor photos
   - 26 outlets · first report 46 h ago · [news](https://news.google.com/rss/articles/CBMie0FVX3lxTE9MYXRaVnJ3dDZHUUVTQW5xbExLc0xBQ0hKRWlaWk9kVmNpWDdmV1JtTVF0anUzcEo2MEpKR3VzVHBvTTNvV2h3TWx1SVZNOU82cEhUVDVxU2NoWHotQlBKbnlsaVRQcGtOcy1KQVFPeGxNTlptdUt6Yi02WQ?oc=5)

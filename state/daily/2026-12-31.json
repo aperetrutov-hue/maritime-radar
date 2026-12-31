@@ -1,5 +1,5 @@
 {
- "ai_calls": 126,
+ "ai_calls": 129,
  "alerts": [],
  "blocked": [
   {
@@ -171,6 +171,16 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Houthis say they attacked two Saudi ports among four sites"
+  },
+  {
+   "conf": 85,
+   "reason": "Counter-drone defense systems are explicitly designed for military-style threats and security against armed conflict or sabotage.",
+   "title": "UK's Acua Ocean secures funding to equip autonomous SWATH craft with counter-drone defences"
+  },
+  {
+   "conf": 75,
+   "reason": "Protection of subsea infrastructure and inspection of stateless vessels in EEZs is a direct response to current geopolitical tensions and sabotage risks.",
+   "title": "Finland grants border guard new powers to protect subsea infrastructure and intervene in unmanned vehicle operations"
   }
  ],
  "items": [
@@ -2182,6 +2192,20 @@
    "story": "history-trivia-list",
    "title": "This Week in History",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "local-fire-accident",
+   "title": "Kurten oil facility fire mostly contained; some residents cleared to return home",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "orca-ship-attack",
+   "title": "Orcas' complex world of grieving mothers, playful pods",
+   "us": false
   }
  ],
  "morning_sent": true,
