@@ -1,5 +1,5 @@
 {
- "ai_calls": 70,
+ "ai_calls": 75,
  "alerts": [],
  "blocked": [
   {
@@ -1623,6 +1623,69 @@
    "score": 50,
    "story": "murray-river-boat-capsizing",
    "title": "Jarman Impey: Will Day pledges Hawthorn players will care for wife Annabelle and son Zion after tragic death",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "aviation-accident-report",
+   "title": "NTSB opens investigation after United passenger burned by electronic device",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "christmas-eve-storm-prep",
+   "title": "Rose Parade is postponed as giant storm drenches California",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "coast-guard-rescue-operation",
+   "title": "250530-F-HW521-1132",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "wvdoh-truck-wreck",
+   "title": "WVDOH plow truck recovered after wreck on US 33",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "jeju-tanker-spill",
+   "title": "South Korea Allocates 700 Million Won for Tanker Oil Spill Recovery",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "local-fire-accident",
+   "title": "Multiple departments respond to large fire at Osmond co-op",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "local-fire-accident",
+   "title": "Manitoba RCMP lay arson charge after Christmas Eve apartment fire in The Pas",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "titanic-historical-reference",
+   "title": "Titanic Picture Wall: People",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "maritime-tech-research",
+   "title": "Samudrayaan Mission",
    "us": false
   }
  ],
