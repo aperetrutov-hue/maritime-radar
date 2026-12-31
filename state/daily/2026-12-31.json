@@ -1,5 +1,5 @@
 {
- "ai_calls": 256,
+ "ai_calls": 257,
  "alerts": [],
  "blocked": [
   {
@@ -3817,6 +3817,13 @@
    "score": 30,
    "story": "cruise-ship-new-year-gathering",
    "title": "Hong Kong: Three Cruise Ships on New Year’s Eve for First Time",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "local-fire-accident",
+   "title": "Officials give update on massive fire and evacuation orders following multiple crude oil tanker explosions in Brazos County",
    "us": true
   }
  ],
