@@ -1,5 +1,5 @@
 {
- "ai_calls": 144,
+ "ai_calls": 145,
  "alerts": [],
  "blocked": [
   {
@@ -2377,6 +2377,13 @@
    "score": 60,
    "story": "murray-river-boat-capsizing",
    "title": "Jarman Impey dies at 31 after Murray River boating accident as AFL, Hawthorn and Australia pay tribute",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "pune-tanker-collision",
+   "title": "UP: One killed in tanker-truck collision along Prayagraj-Ayodhya highway",
    "us": false
   }
  ],
