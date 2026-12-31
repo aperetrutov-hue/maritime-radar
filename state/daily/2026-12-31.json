@@ -1,5 +1,5 @@
 {
- "ai_calls": 93,
+ "ai_calls": 98,
  "alerts": [],
  "blocked": [
   {
@@ -1937,6 +1937,41 @@
    "score": 45,
    "story": "murray-river-boat-capsizing",
    "title": "Shepparton elder seeks Jarman Impey memorial",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "jeju-tanker-spill",
+   "title": "Ship Collision Oil Spill Spreads to Jeju's Pristine Tourist Island of Udo",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "indonesia-maritime-accidents",
+   "title": "Two Ferries Run Aground off South Sumatra Port in One Week",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "india-mine-blast",
+   "title": "Meghalaya mine blast: Rescue tech shortage compounds search; 5th accused held",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "none",
+   "title": "\"He Was A Very Complex Person\" RVCA Founder Conan Hayes, Dead At 51",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "history-trivia-list",
+   "title": "What happened in Swanage in 2026?",
    "us": false
   }
  ],
