@@ -8416,5 +8416,58 @@
    "toll"
   ],
   "what": "The death toll of the Owerri aircraft crash has increased to six following the death of the sole survivor, First Officer Benita Ndoms."
+ },
+ {
+  "alts": [],
+  "at": "2026-12-31T07:34:40+00:00",
+  "id": [
+   "cuenca",
+   "ecuador",
+   "ecuadorian"
+  ],
+  "key": "ecuador-air-force-crash",
+  "kind": "video",
+  "niche": "FLIGHT",
+  "src": "followup",
+  "tid": [
+   "ecuador"
+  ],
+  "tk": [
+   "airport",
+   "building",
+   "bystander",
+   "cctv",
+   "exact",
+   "footage",
+   "military",
+   "moment"
+  ],
+  "what": "CCTV and bystander footage has been released showing the exact moment the Ecuadorian military aircraft crashed into buildings near the Cuenca airport."
+ },
+ {
+  "alts": [],
+  "at": "2026-12-31T07:34:40+00:00",
+  "id": [
+   "cuenca",
+   "ecuador",
+   "ecuadorian"
+  ],
+  "key": "ecuador-air-force-crash",
+  "kind": "event",
+  "niche": "FLIGHT",
+  "src": "first",
+  "tid": [
+   "ecuador"
+  ],
+  "tk": [
+   "airport",
+   "building",
+   "emergency",
+   "force",
+   "killing",
+   "landing",
+   "least"
+  ],
+  "what": "An Ecuadorian Air Force aircraft crashed into buildings near Cuenca airport during an emergency landing, killing at least two people."
  }
 ]
