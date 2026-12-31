@@ -1,5 +1,5 @@
 {
- "ai_calls": 234,
+ "ai_calls": 240,
  "alerts": [],
  "blocked": [
   {
@@ -351,6 +351,11 @@
    "conf": 100,
    "reason": "Directly related to sanctions and the 'shadow fleet' regarding Russian energy exports.",
    "title": "LNG shipowners scramble for insurance cover as UK tightens Russian maritime ban"
+  },
+  {
+   "conf": 90,
+   "reason": "Cruise ship course changes linked to US military strikes on Cuba.",
+   "title": "Two popular cruise ships change course after US strikes on Cuba"
   }
  ],
  "items": [
@@ -3489,6 +3494,13 @@
    "story": "f16-ground-collision-arizona",
    "title": "US F-16 COLLISION HORROR! Two Fighter Jets Crash On Ground, Both Catch Fire In Arizona",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "french-cargo-ship-rescue",
+   "title": "France Rescues Stranded Ship That Was Drifting Toward Offshore Wind Farm",
+   "us": false
   }
  ],
  "morning_sent": true,

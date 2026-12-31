@@ -3560,6 +3560,41 @@
   "topic": "Flood rescue incident",
   "us": false
  },
+ "french-cargo-ship-rescue": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-31T18:46:36+00:00",
+  "brk_score": 45,
+  "first_seen": "2026-12-31T18:46:36+00:00",
+  "headlines": [
+   "France Rescues Stranded Ship That Was Drifting Toward Offshore Wind Farm"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-31T18:46:36+00:00",
+  "latest": {
+   "link": "https://maritime-executive.com/article/france-rescues-stranded-ship-that-was-drifting-toward-offshore-wind-farm",
+   "published": "2026-12-31T18:34:49+00:00",
+   "title": "France Rescues Stranded Ship That Was Drifting Toward Offshore Wind Farm"
+  },
+  "link": "https://maritime-executive.com/article/france-rescues-stranded-ship-that-was-drifting-toward-offshore-wind-farm",
+  "names": [],
+  "one_line": "French authorities successfully rescued a blacked-out cargo ship drifting toward an offshore wind farm.",
+  "recent": [
+   {
+    "published": "2026-12-31T18:34:49+00:00",
+    "source": "The Maritime Executive",
+    "trade": true
+   }
+  ],
+  "score": 45,
+  "sources": [
+   "The Maritime Executive"
+  ],
+  "title": "France Rescues Stranded Ship That Was Drifting Toward Offshore Wind Farm",
+  "topic": "Cargo ship rescue",
+  "us": false
+ },
  "galeb-museum-opening": {
   "alerted": null,
   "big_sent": false,
