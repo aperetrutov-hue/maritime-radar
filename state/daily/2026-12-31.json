@@ -1,5 +1,5 @@
 {
- "ai_calls": 35,
+ "ai_calls": 39,
  "alerts": [],
  "blocked": [
   {
@@ -46,6 +46,41 @@
    "conf": 95,
    "reason": "Recovery of a military surveillance drone in a contested geopolitical zone.",
    "title": "Taiwan Recovers Chinese Surveillance Drone on an Island in Taiwan Strait"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "One Of World's Largest LNG Carriers Hit By Multiple Unidentified Objects In Hormuz, Crew Safe"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Moscow Blames Kyiv for Deadly Lgov Strike Before New Year Truce"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "'Disruption serves no one': Iran's President Masoud Pezeshkian calls for regional stability around Hormuz"
+  },
+  {
+   "conf": 100,
+   "reason": "Military strike in conflict zone",
+   "title": "18 killed in Ukrainian attack on town of Lgov in Russia's Kursk region"
+  },
+  {
+   "conf": 100,
+   "reason": "Military strike in conflict zone",
+   "title": "Russian governor claims Ukrainian attack on Kursk Oblast killed 18, injured 40"
+  },
+  {
+   "conf": 100,
+   "reason": "Military strike in conflict zone",
+   "title": "Ukrainian strike on Lgov in Kursk kills 15, governor says | Europe News"
+  },
+  {
+   "conf": 100,
+   "reason": "Military strike in conflict zone",
+   "title": "Ten killed in Ukrainian attack on Kursk region"
   }
  ],
  "items": [
@@ -601,9 +636,95 @@
    "story": "ancient-shipwreck-discovery",
    "title": "Finds from Japanese ‘hell ship’ in PH offer clues to missing POWs",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "tunisia-migrant-boat-sinking",
+   "title": "More than 25 feared dead after Mediterranean migrant shipwreck, charity says",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 85,
+   "story": "buzios-boat-accident",
+   "title": "Neymar’s teammate Diógenes Vinícius da Silva dead at 25 after boat crash also kills baby son, mum and nanny",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 70,
+   "story": "murray-river-boat-capsizing",
+   "title": "Mechanical failure may be at play in boating accident that killed AFL star Jarman Impey",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 85,
+   "story": "buzios-boat-accident",
+   "title": "Neymar's Santos teammate Diógenes Vinícius da Silva, 25, dies in boat accident",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "buzios-boat-accident",
+   "title": "Santos goalkeeper Diógenes, 25, found dead after boat accident; Neymar had urged him to \"show up\"",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 80,
+   "story": "buzios-boat-accident",
+   "title": "Santos goalkeeper Diógenes Vinícius missing in Brazil",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 85,
+   "story": "buzios-boat-accident",
+   "title": "Tragic: Brazil goalkeeper dies with infant son after speedboat accident",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "buzios-boat-accident",
+   "title": "Wife of footballer Diógenes Vinícius da Silva breaks silence after fatal boat crash",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 70,
+   "story": "buzios-boat-accident",
+   "title": "Diógenes Vinícius: Video could shed light on his death",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 85,
+   "story": "buzios-boat-accident",
+   "title": "Footballer Diógenes Vinícius da Silva confirmed dead aged 25 after boat crash killed baby son, mum and nanny",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "buzios-boat-accident",
+   "title": "Driver of speedboat could face charges after crash kills footballer Diógenes Vinícius da Silva, his son, mum and nanny",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 70,
+   "story": "buzios-boat-accident",
+   "title": "‘Immeasurable Pain’: Santos Mourns Goalkeeper Diógenes Vinícius After Boat Tragedy",
+   "us": false
   }
  ],
  "morning_sent": false,
- "world_sent": [],
+ "world_sent": [
+  "canton-small-plane-crash"
+ ],
  "yt_searches": 0
 }

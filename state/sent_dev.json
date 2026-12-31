@@ -8120,7 +8120,23 @@
   "what": "Authorities have identified a 56-year-old man as the primary suspect for allegedly creating the blast that caused the building collapse."
  },
  {
-  "alts": [],
+  "alts": [
+   [
+    "16",
+    "airport",
+    "both",
+    "collided",
+    "escaped",
+    "fighter",
+    "fire",
+    "international",
+    "jets",
+    "safely",
+    "sparking",
+    "tarmac",
+    "though"
+   ]
+  ],
   "at": "2026-12-30T00:59:01+00:00",
   "id": [
    "f16",
@@ -8277,5 +8293,33 @@
    "takeoff"
   ],
   "what": "The Ecuadorian Air Force confirmed the crash occurred after the aircraft overran the runway during takeoff, resulting in multiple fatalities and injuries."
+ },
+ {
+  "alts": [],
+  "at": "2026-12-31T01:43:19+00:00",
+  "id": [
+   "canton",
+   "michigan",
+   "township"
+  ],
+  "key": "canton-small-plane-crash",
+  "kind": "event",
+  "niche": "FLIGHT",
+  "src": "first",
+  "tid": [
+   "canton",
+   "michigan"
+  ],
+  "tk": [
+   "busy",
+   "captured",
+   "dashcam",
+   "landed",
+   "moment",
+   "road",
+   "small",
+   "video"
+  ],
+  "what": "Dashcam video captured the moment a small plane crash-landed on a busy road in Canton Township, Michigan."
  }
 ]
