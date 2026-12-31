@@ -1,11 +1,11 @@
-# News board — Thu 31 Dec 02:45 Vilnius
+# News board — Thu 31 Dec 03:14 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## CELEB
-- **52** 📹 **Seyi Vibez concert tragedy** — Three people died and five were injured during a concert stampede in Lagos, leading to a police manhunt for singer Seyi Vibez.
-  - Angle: Manhunt for Afrobeats star after 3 die in concert unrest · Show: concert photos · Next: arrest of suspect
-  - 12 outlets · first report 14 h ago · [news](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPYkR5djR0SmY2WURwSmhyd0dxV0JmSF9Vbi1nWWU0NUM1TEtxdXNrTFRZTVBPNUdVTHhCakNqRkxBd0pMRnREV1k2ZVR0T3QzWTFBYmxuUExLZzB5WnA5ZWNpSDFobGRvUzVHUUJVRzJfSUZTTS1JdUlweHBEbFNFbmtvRmkxMjBwa2FCSThRUmpoQXVlOFg5WGp3dVhkbnNjMjYyYk1WOWEzTGJadDVJU0ZQR2FKd280eHNqUDN5cEJ2ejFEZnhCa2dSektOS0hq?oc=5)
+- **52** 📹 **Seyi Vibez concert tragedy** — Three people died in a stampede at a Seyi Vibez concert in Lagos, leading to a police manhunt for the singer.
+  - Angle: Police launch manhunt for Afrobeats star Seyi Vibez after deadly concert · Show: photos · Next: arrest
+  - 12 outlets · first report 15 h ago · [news](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPYkR5djR0SmY2WURwSmhyd0dxV0JmSF9Vbi1nWWU0NUM1TEtxdXNrTFRZTVBPNUdVTHhCakNqRkxBd0pMRnREV1k2ZVR0T3QzWTFBYmxuUExLZzB5WnA5ZWNpSDFobGRvUzVHUUJVRzJfSUZTTS1JdUlweHBEbFNFbmtvRmkxMjBwa2FCSThRUmpoQXVlOFg5WGp3dVhkbnNjMjYyYk1WOWEzTGJadDVJU0ZQR2FKd280eHNqUDN5cEJ2ejFEZnhCa2dSektOS0hq?oc=5)
 - **51** 🇺🇸 **Niall Horan tour cancellation** — One Direction alum Niall Horan abruptly canceled five spring 2027 US tour dates via Ticketmaster without specific explanation.
   - Angle: Niall Horan Cancels US Tour Dates via Ticketmaster Sparks Health Worries · Show: tour photos · Next: Official health update from management
   - 3 outlets · first report 34 h ago · [news](https://www.ctpost.com/entertainment/article/niall-horan-hartford-concert-canceled-22599798.php)

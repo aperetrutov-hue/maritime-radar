@@ -1,20 +1,20 @@
-# News board — Thu 31 Dec 02:45 Vilnius
+# News board — Thu 31 Dec 03:14 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## HEALTH
 - **51** 🇺🇸 **Indiana measles outbreak** — A third infant has died from measles in Indiana, bringing the state's total death toll to four.
   - Angle: Indiana measles death toll rises to four after third infant death · Show: health department logo
-  - 8 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMingFBVV95cUxNckRNX1VwY2pPNzJJdEw0a19Qb2tJM1NjTEI2cWJiWS1PQ1lHXy1jX21sRk9NUlJDWVhSVUZjYlptREZIS0hMcVhPdTB5U1FsUnVKSm9FQnBPcU9TdHZMdkFWUEVTdWJaZ2pJYmVHV0dUOFdjbEg4YWVOZF81YmRfUVJNNmFfVVpHLWRYclpZdmdfZUdPcVNZWFZNU0puUQ?oc=5)
+  - 8 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMingFBVV95cUxNckRNX1VwY2pPNzJJdEw0a19Qb2tJM1NjTEI2cWJiWS1PQ1lHXy1jX21sRk9NUlJDWVhSVUZjYlptREZIS0hMcVhPdTB5U1FsUnVKSm9FQnBPcU9TdHZMdkFWUEVTdWJaZ2pJYmVHV0dUOFdjbEg4YWVOZF81YmRfUVJNNmFfVVpHLWRYclpZdmdfZUdPcVNZWFZNU0puUQ?oc=5)
 - **51** 🇺🇸 **US measles outbreak** — The US has recorded nearly 10,000 measles cases in 2026, with Wisconsin reporting over 3,000.
   - Angle: US measles cases surge to nearly 10,000 in 2026 · Show: health charts
-  - 24 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMiigFBVV95cUxPZG5GVkJoTFF1aHpmVUZiY2g5a29WNk9qczRHWFJmdlZ3U0luLVRhSTl0a3Q5UzZXSzBoVDF4ZEt4NEoxOUV2ZHduWWRnZS1BTUhlRnZITGFUbDBkcV9jQmJpUE1MX0tLR2ZJdDhlRXJiMkN5SXFXSS1QQ0prenNSdVRkcjBiNGctN0E?oc=5)
+  - 24 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMiigFBVV95cUxPZG5GVkJoTFF1aHpmVUZiY2g5a29WNk9qczRHWFJmdlZ3U0luLVRhSTl0a3Q5UzZXSzBoVDF4ZEt4NEoxOUV2ZHduWWRnZS1BTUhlRnZITGFUbDBkcV9jQmJpUE1MX0tLR2ZJdDhlRXJiMkN5SXFXSS1QQ0prenNSdVRkcjBiNGctN0E?oc=5)
 - **51** 🇺🇸 **Wisconsin measles outbreak** — The measles outbreak in Wisconsin has surpassed 3,000 cases, with 82 individuals hospitalized.
   - Angle: Wisconsin measles outbreak tops 3,000 cases · Show: none
   - 8 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMijgFBVV95cUxQSmM5bFYxLWc3amQ5R01vRlhrRTRrZXJTeVprWGVlbzM4NkE3bE9QQ3RaOERRdjNUSGsza0phZW43aVUwMFZoUy1XMmlQTzVpWkRJQlhBZk1RWVRsaGUzVkp6SXNneXozbVFBXzkweGFpSVVaRGxxMzRQOW1vc29iVk1CY2stdk9ZSVg5WEhB0gGTAUFVX3lxTE5DLWg5TmNJVTFXZExDSGhmSzRmYnZuRXdvNFZTRl81MjcwcHVfellkcDh0NWpBTHlLVXVRNEhldVd6SmdieUFVTHl5bkgyRzU5ZVhqQXBqNXZlUlRZcU4yNjhZdXpGcEpPX1hCdklxRmZrU2IwUVQ1YUVOVmdmRkVhQUQyWFFGNkV6U1R6b2E1UDI4VQ?oc=5)
 - **45** 🇺🇸 **Charlotte measles case** — A child in the Charlotte area has tested positive for measles following international travel.
   - Angle: Child in Charlotte tests positive for measles · Show: health department logo
-  - 4 outlets · first report 2 h ago · [news](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQ2ZWV09YLXQyeV9KalZSd2l5eG9TWS1TQVdMSTNPUG4xYTdPVDF6MHB1d1dwSUQ5Rnh4d2JtSnhaTEZHYVlxbklhX1VyMk9TUHZNMmdRUldSVDNPdHMybmFYenRYVFpHVEhwTU9oRHVhY0pqbkdwd3Uwc1FTN1U4TjFrWTMyYVJsd3JFZzF6VUVEQ0ozbFZGY0x4Sk1MLTJzdENqVGRLS1M3Tlk?oc=5)
+  - 4 outlets · first report 3 h ago · [news](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQ2ZWV09YLXQyeV9KalZSd2l5eG9TWS1TQVdMSTNPUG4xYTdPVDF6MHB1d1dwSUQ5Rnh4d2JtSnhaTEZHYVlxbklhX1VyMk9TUHZNMmdRUldSVDNPdHMybmFYenRYVFpHVEhwTU9oRHVhY0pqbkdwd3Uwc1FTN1U4TjFrWTMyYVJsd3JFZzF6VUVEQ0ozbFZGY0x4Sk1MLTJzdENqVGRLS1M3Tlk?oc=5)
 - **45** 🇺🇸 **Cincinnati Children's measles exposure** — Contact tracing is underway after a measles case visited the Cincinnati Children’s Hospital Burnet ER.
   - Angle: Measles exposure reported at Cincinnati Children’s Hospital · Show: none
   - 6 outlets · first report 22 h ago · [news](https://news.google.com/rss/articles/CBMitgFBVV95cUxOdTNLTTd0N0xKSmY2MXdaZ1FaMHdUTkdOdjNRQ01FTThfS1NFLXoyaEx0blo2dnBuMFRTQkJtSEpzd3ZjdEFpc21FNkpyNE9mZ0dObU9VTl93UTRraXRUa3A1UkVqNzE2dUdzNHk2d1NFeEU3VzVUTlFOX0xPOFBmVk5fR1dBTDBzcE1NVDVSLVFQQ0xnMmtWLWlIWm80TUo2ZkN3WFNRM3g5TkZEaUpfZFNETlpVZw?oc=5)

@@ -8249,5 +8249,33 @@
    "wreckage"
   ],
   "what": "Two F-16 fighter jets collided on the ground at Tucson International Airport, leaving wreckage."
+ },
+ {
+  "alts": [],
+  "at": "2026-12-31T01:14:14+00:00",
+  "id": [
+   "cuenca",
+   "ecuador",
+   "ecuadorian"
+  ],
+  "key": "ecuador-military-plane-crash",
+  "kind": "report",
+  "niche": "FLIGHT",
+  "src": "followup",
+  "tid": [
+   "ecuador"
+  ],
+  "tk": [
+   "fatalitie",
+   "force",
+   "injurie",
+   "multiple",
+   "occurred",
+   "overran",
+   "resulting",
+   "runway",
+   "takeoff"
+  ],
+  "what": "The Ecuadorian Air Force confirmed the crash occurred after the aircraft overran the runway during takeoff, resulting in multiple fatalities and injuries."
  }
 ]
