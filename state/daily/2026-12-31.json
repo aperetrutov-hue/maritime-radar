@@ -1,5 +1,5 @@
 {
- "ai_calls": 105,
+ "ai_calls": 106,
  "alerts": [],
  "blocked": [
   {
@@ -1972,6 +1972,20 @@
    "score": 5,
    "story": "history-trivia-list",
    "title": "What happened in Swanage in 2026?",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "georgia-flooding-douglas",
+   "title": "Rescue crews pulled people from flooded cars and buildings in San Anselmo as water surged through streets and businesses A longtime bike shop owner said he may have to close",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "maritime-tech-research",
+   "title": "Chinese yard launches electric containership with research and training function",
    "us": false
   }
  ],
