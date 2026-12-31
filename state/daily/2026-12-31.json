@@ -1,5 +1,5 @@
 {
- "ai_calls": 86,
+ "ai_calls": 91,
  "alerts": [],
  "blocked": [
   {
@@ -1827,6 +1827,111 @@
    "score": 30,
    "story": "pune-tanker-collision",
    "title": "Bike Crashes into Oil Tanker in Koraput; Two Killed, 2 Injured",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "jeju-tanker-spill",
+   "title": "Interior Ministry to Provide 700 Million Won in Disaster Grants to South Jeolla-Gwangju, Jeju After 'D.L. Amber' Oil Spill",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "jindo-tanker-collision",
+   "title": "Korea provides 40 million won for Jindo oil spill cleanup",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "highway-accident",
+   "title": "SUV hits power pole; occupant not alert, fuel leaking, Atlanta GA",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "f16-ground-collision-arizona",
+   "title": "2 jets collide while taxiing on the ground at Tucson International Airport",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "jeju-tanker-spill",
+   "title": "Major Cleanup Effort Underway to Combat Oil Spill on South Korea's Jeju Island, a Popular Vacation Destination",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "local-fire-accident",
+   "title": "Fire erupts inside Crown Heights apartment building",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "buzios-boat-accident",
+   "title": "Santos Goalkeeper Diogenes Dies in Boat Capsizing Accident",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 60,
+   "story": "buzios-boat-accident",
+   "title": "Diógenes Vinicius’ Wife Shares Heartbreaking Account After Deadly Boat Accident: ‘I Failed’",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "buzios-boat-accident",
+   "title": "Santos goalkeeper Diogenes dies in boat accident with 3 family members",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "buzios-boat-accident",
+   "title": "Diógenes Vinicius, Santos keeper, dies in boat accident",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 60,
+   "story": "buzios-boat-accident",
+   "title": "Santos goalkeeper Diógenes Vinicius da Silva's widow mourns four victims of Búzios boat accident",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 70,
+   "story": "murray-river-boat-capsizing",
+   "title": "'Come on, big guy': Neymar's teammate dies after boat capsize",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "murray-river-boat-capsizing",
+   "title": "Wedding postponed after Impey boating tragedy",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "murray-river-boat-capsizing",
+   "title": "Jarman Impey: Calls grow for Hawthorn to retire No.4 guernsey after star Hawk’s death",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "murray-river-boat-capsizing",
+   "title": "Shepparton elder seeks Jarman Impey memorial",
    "us": false
   }
  ],
