@@ -1,4 +1,4 @@
-# News board — Fri 01 Jan 00:11 Vilnius
+# News board — Fri 01 Jan 00:40 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -8,10 +8,10 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 9 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQVZvRnFMcHJ3cXprbFI0WnJzUS1ITzlCSF94a0pQd2xOTTl2eDlBNjhrSmpuVDJvRGw1VERoaTRwcVlvLVZTT3FpOUs2dnhZeGR0YjlZMEFUWlB5RnhGWW4zS2dyd3hucHFBLThNZHIyN3ZQd00yX2dHLThrZ3NTNkFSM3YzOWZKMDRjTHVhRF9qTDBRejBnRVNsS3BmTkNlRVczRjUwdXp0cHYwNmRHQjR3Q2xIRUZJ0gG-AUFVX3lxTFAzS200ODR2STJaaktZN0xRbkhDeXA2MG5xcEhoZFVKUHN4a19DQk1sMVVZZDRNRndmZF96TExQZmpBSE5td3UtVlM0QnJCX3Zwdl9OakZ5VGlDaU1OWmNEQkhIR3puVnczZ0x1dkRBTWdwX3dKZnJYTElXWE5BN005cXJjcXV5bXNPVDRkN1lwWGo2dTMyZUdmQkVnbkMxeTd2VmJ2cElTSERmb3Mwcjh1ZFp0cFFCQ0xZQzhBdnc?oc=5)
 - **64** 🇺🇸 🎥 **Seneca Falls train derailment** — A 10-car freight train derailed in Seneca Falls, New York, with no injuries reported.
   - Angle: Cleanup underway after freight train derails in Seneca Falls · Show: aerial cleanup footage · Next: NTSB investigation update
-  - 31 outlets · first report 45 h ago · YT best: News 8 WROC 2K in 11.8h · [news](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPR20wMVkwNWRyVWRBV2VMaFRoQnZJSHRPR3czRGVlTXFMVlAtdXF5WlJXaDRYWXlTdklkd3J5ZUxCMnZEMmFUcFAxNWFodE9iZk9mZTMxaXdZX2hQQVVTaTZRVV9wY1F4VFlOSDgxTkZMMThzLUlvODhsSVFUUU1MeUExYmV1N0s3ZzI2SzNQQlg1V3FmU050RzVob19JT1pLZldXU2xXcWZQZ24tY3g3WWtta1FzRXVJaXUwWmNIX00yUQ?oc=5)
+  - 31 outlets · first report 46 h ago · YT best: News 8 WROC 2K in 11.8h · [news](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPR20wMVkwNWRyVWRBV2VMaFRoQnZJSHRPR3czRGVlTXFMVlAtdXF5WlJXaDRYWXlTdklkd3J5ZUxCMnZEMmFUcFAxNWFodE9iZk9mZTMxaXdZX2hQQVVTaTZRVV9wY1F4VFlOSDgxTkZMMThzLUlvODhsSVFUUU1MeUExYmV1N0s3ZzI2SzNQQlg1V3FmU050RzVob19JT1pLZldXU2xXcWZQZ24tY3g3WWtta1FzRXVJaXUwWmNIX00yUQ?oc=5)
 - **56** 🇺🇸 📹 **Fleetwood train derailment** — Two trains struck a car stopped on the tracks in Fleetwood, Pennsylvania, causing one train to derail.
   - Angle: Train Derails After Hitting Car in Fleetwood, PA · Show: derailment scene · Next: NTSB investigation report
-  - 3 outlets · first report 31 h ago · [news](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNdHJuNElVWnFZa1hxbjhCeVF1STMxVDRvNVh2a21sV3BvM1ZwRDM0X1RWbkZGSEhndXFwZDlrOXNEWFNGbE9GdS1kaDRXYzY4eGxjVEJzLV9Dd2s5TFFSN0VtX0ZUY3BsTU1mb0RUUHAySVhyVXdFeXl2VnRsTGdFM2VmNEJZdWpzaTZnVXY5Y1Z3dnA3OHFZNlZyYm5JLWhCREpMamhJV1daYzd6R1RGWTJ1REFYNE1DQ05aUzR6MG9kSTdKWGZxdGlybHNWcnhCc2M0N19jTTRpWkstOXAwd1VB?oc=5)
+  - 3 outlets · first report 32 h ago · [news](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNdHJuNElVWnFZa1hxbjhCeVF1STMxVDRvNVh2a21sV3BvM1ZwRDM0X1RWbkZGSEhndXFwZDlrOXNEWFNGbE9GdS1kaDRXYzY4eGxjVEJzLV9Dd2s5TFFSN0VtX0ZUY3BsTU1mb0RUUHAySVhyVXdFeXl2VnRsTGdFM2VmNEJZdWpzaTZnVXY5Y1Z3dnA3OHFZNlZyYm5JLWhCREpMamhJV1daYzd6R1RGWTJ1REFYNE1DQ05aUzR6MG9kSTdKWGZxdGlybHNWcnhCc2M0N19jTTRpWkstOXAwd1VB?oc=5)
 - **52** 🇺🇸 📹 **Banks County train derailment** — Cleanup crews have worked to clear a Norfolk Southern train derailment in Banks County that blocked a local road.
   - Angle: Crews clear scene after Banks County train derailment · Show: derailment site · Next: NTSB report
   - 10 outlets · first report 42 h ago · [news](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBMcGs3ZFFZNUIzX2pBTWxZMU9PSlJpdnM4V0lKU1A3OFRCRjF1Vlh4R0ZlaDhiSFZacWYyZXRzNm1YM3pQQ2IxTkJjS2NjMlhFajktbFBoQ1dQNGF2WTRfNHlDeFjSAWpBVV95cUxNNm5GbHhrOFIydTFzZm1meEZFbXUzQ01fMW42VW5KcUxxdEl4VWF1UEFuS21UbGxzTDlHODFhQzhaN3NmZl93cUVJRXhmam5kZXlnY1h0VjRNNThKMEZVRVk4NEZoUHFma0h3?oc=5)

@@ -1,5 +1,5 @@
 {
- "ai_calls": 6,
+ "ai_calls": 11,
  "alerts": [],
  "blocked": [
   {
@@ -99,6 +99,48 @@
    "story": "coast-guard-report",
    "title": "Nearly 700K pounds of drugs seized by US Coast Guard since Trump started second term: DHS",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 0,
+   "story": "local-fire-accident",
+   "title": "Crews respond to fire at abandoned home behind Pensacola daycare center",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 0,
+   "story": "local-fire-accident",
+   "title": "Camper fire reported in Weeki Wachee, Hernando County Fire Rescue says",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 0,
+   "story": "none",
+   "title": "First Responders Clearing Debris Flow in Camarillo Heights; Evacuation Orders, Warnings in Place",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 0,
+   "story": "highway-accident",
+   "title": "Crash victims rescued from overturned vehicle after accident near Petersburg",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "none",
+   "title": "Guam dodged 2026’s worst typhoons; Wildfire could be next",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "murray-river-boat-capsizing",
+   "title": "Police probe into beloved Hawks star's tragedy eyes boat issue as details emerge",
+   "us": false
   }
  ],
  "morning_sent": false,
