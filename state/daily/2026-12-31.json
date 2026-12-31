@@ -1,5 +1,5 @@
 {
- "ai_calls": 145,
+ "ai_calls": 146,
  "alerts": [],
  "blocked": [
   {
@@ -206,6 +206,11 @@
    "conf": 100,
    "reason": "Active military conflict",
    "title": "Ukrainian Attack On Russia’s Kursk Region Kills 10, Governor Says"
+  },
+  {
+   "conf": 90,
+   "reason": "Attack on a merchant vessel in a high-risk maritime security zone.",
+   "title": "Vehicle Carrier Hit by Unknown Projectile Off Fujairah"
   }
  ],
  "items": [
@@ -2385,6 +2390,41 @@
    "story": "pune-tanker-collision",
    "title": "UP: One killed in tanker-truck collision along Prayagraj-Ayodhya highway",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "environmental-pollution-report",
+   "title": "How discarded Christmas trees are getting new home on Texas coast",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "coastal-storm-hampton-roads",
+   "title": "Hawaii Pau Riders await Rose Parade decision amid storm",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "local-fire-accident",
+   "title": "Brazos County officials discuss the latest on crude oil fire, explosion",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "georgia-flooding-douglas",
+   "title": "Valley Springs residents describe recurring flooding as water inundates mobile home park",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "shipping-logistics-explainer",
+   "title": "Panama Canal to Reduce Ship Transits Amid El Niño Drought",
+   "us": true
   }
  ],
  "morning_sent": true,
