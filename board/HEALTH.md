@@ -1,11 +1,11 @@
-# News board — Thu 31 Dec 15:25 Vilnius
+# News board — Thu 31 Dec 15:54 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## HEALTH
 - **61** 🇺🇸 **US respiratory virus surge** — Health officials are reporting a surge in flu, COVID-19, and RSV cases across multiple US states.
   - Angle: Tripledemic of flu, COVID, and RSV spreading across the US · Show: health charts
-  - 5 outlets · first report 27 h ago · YT best: NBC News 45K in 2.2h · [news](https://news.google.com/rss/articles/CBMioAFBVV95cUxQWGRZb1pnQ2w0R0VyVGl4NlFhRWwyVmNGN0lJelN4R1NDTWlvTFQybHZnM2FtT1BKWTdESlI4MlpuanR6amJaMDRXM3ZHcVFWcFFnNTVXWWdLbGRFdFBoMWplV3ZrRGhNcmN4dHBiM1hqNzQ2UTdsY3QtbFg3cThqR2NaeWU4NWhqR3paRHN2SlFlRUtfSWRCZzRiZG9YZ1M40gGmAUFVX3lxTE5RbW5yeDYtcUVrWDBMRDZLQUJ0RW9fZ2NOTlIwdzBES1dHMjB3d0pMVGRCM3F3OWdoYzFYVDdKQ0JOS3Z5QTdlV3JjWkpaWGJfUDliYTdHM00wdU9iOWtaeGpKazZMeTFYMFVXNlRVQy05TzJScE1mbVQyVjI1YVMxSGFUN0FObnNwSVROOFQwYzczZ2VPZnlaeG1WNUMwZ1c1LWpOT0E?oc=5)
+  - 5 outlets · first report 28 h ago · YT best: NBC News 45K in 2.2h · [news](https://news.google.com/rss/articles/CBMioAFBVV95cUxQWGRZb1pnQ2w0R0VyVGl4NlFhRWwyVmNGN0lJelN4R1NDTWlvTFQybHZnM2FtT1BKWTdESlI4MlpuanR6amJaMDRXM3ZHcVFWcFFnNTVXWWdLbGRFdFBoMWplV3ZrRGhNcmN4dHBiM1hqNzQ2UTdsY3QtbFg3cThqR2NaeWU4NWhqR3paRHN2SlFlRUtfSWRCZzRiZG9YZ1M40gGmAUFVX3lxTE5RbW5yeDYtcUVrWDBMRDZLQUJ0RW9fZ2NOTlIwdzBES1dHMjB3d0pMVGRCM3F3OWdoYzFYVDdKQ0JOS3Z5QTdlV3JjWkpaWGJfUDliYTdHM00wdU9iOWtaeGpKazZMeTFYMFVXNlRVQy05TzJScE1mbVQyVjI1YVMxSGFUN0FObnNwSVROOFQwYzczZ2VPZnlaeG1WNUMwZ1c1LWpOT0E?oc=5)
 - **51** 🇺🇸 **Indiana measles outbreak** — A third infant has died from measles in Indiana, bringing the state's total death toll to four.
   - Angle: Indiana measles death toll rises to four after third infant death · Show: health department logo
   - 8 outlets · first report 38 h ago · [news](https://news.google.com/rss/articles/CBMingFBVV95cUxNckRNX1VwY2pPNzJJdEw0a19Qb2tJM1NjTEI2cWJiWS1PQ1lHXy1jX21sRk9NUlJDWVhSVUZjYlptREZIS0hMcVhPdTB5U1FsUnVKSm9FQnBPcU9TdHZMdkFWUEVTdWJaZ2pJYmVHV0dUOFdjbEg4YWVOZF81YmRfUVJNNmFfVVpHLWRYclpZdmdfZUdPcVNZWFZNU0puUQ?oc=5)
@@ -21,6 +21,9 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **45** 🇺🇸 **Mystery virus rumors** — Medical experts have clarified that there is no new 'mystery virus' circulating, despite high rates of respiratory illness.
   - Angle: Doctors dispel rumors of new 'mystery virus' as respiratory illness rates climb · Show: none
   - 3 outlets · first report 16 h ago · [news](https://www.nbcnews.com/health/cold-and-flu/adenovirus-mystery-virus-cold-flu-season-rcna616971)
+- **45** 🇺🇸 **Cheese recall** — A nationwide recall has been issued for Point Reyes Farmstead soft-ripened cheese due to potential listeria contamination.
+  - Angle: Point Reyes soft cheese recalled over listeria risk · Show: none
+  - 9 outlets · first report 13 h ago · [news](https://news.google.com/rss/articles/CBMilwFBVV95cUxNMTg2ZURpakp0X0ZSYzhtSzFybFRjblBYY1lUTm94NTRfQmNBSUNIVXRicWlWcjIzRmUzalVTZUZiRW5tVGV5MlRlQzFHS2FzaEhOcWJJSlN6Z0pJbTFFd0VBWUs3bFBST1RLM2tEQUhTQld2a2lwMkZYT05LczMtR1V6ci1KSkQyWjd3dFpHTUt0c3dXRnpV?oc=5)
 - **41** 🇺🇸 **Cincinnati Children's measles exposure** — Contact tracing is underway after a measles case visited the Cincinnati Children’s Hospital Burnet ER.
   - Angle: Measles exposure reported at Cincinnati Children’s Hospital · Show: none
-  - 6 outlets · first report 34 h ago · [news](https://news.google.com/rss/articles/CBMitgFBVV95cUxOdTNLTTd0N0xKSmY2MXdaZ1FaMHdUTkdOdjNRQ01FTThfS1NFLXoyaEx0blo2dnBuMFRTQkJtSEpzd3ZjdEFpc21FNkpyNE9mZ0dObU9VTl93UTRraXRUa3A1UkVqNzE2dUdzNHk2d1NFeEU3VzVUTlFOX0xPOFBmVk5fR1dBTDBzcE1NVDVSLVFQQ0xnMmtWLWlIWm80TUo2ZkN3WFNRM3g5TkZEaUpfZFNETlpVZw?oc=5)
+  - 6 outlets · first report 35 h ago · [news](https://news.google.com/rss/articles/CBMitgFBVV95cUxOdTNLTTd0N0xKSmY2MXdaZ1FaMHdUTkdOdjNRQ01FTThfS1NFLXoyaEx0blo2dnBuMFRTQkJtSEpzd3ZjdEFpc21FNkpyNE9mZ0dObU9VTl93UTRraXRUa3A1UkVqNzE2dUdzNHk2d1NFeEU3VzVUTlFOX0xPOFBmVk5fR1dBTDBzcE1NVDVSLVFQQ0xnMmtWLWlIWm80TUo2ZkN3WFNRM3g5TkZEaUpfZFNETlpVZw?oc=5)
