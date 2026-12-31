@@ -1,5 +1,5 @@
 {
- "ai_calls": 251,
+ "ai_calls": 256,
  "alerts": [],
  "blocked": [
   {
@@ -396,6 +396,31 @@
    "conf": 95,
    "reason": "Involves US Navy operations and military personnel (13th MEU) aboard a warship (USS Makin Island).",
    "title": "13th MEU | MARCENT Visits USS Makin Island on Christmas [Image 34 of 34]"
+  },
+  {
+   "conf": 100,
+   "reason": "Directly linked to the sale of assets seized during the ongoing war in Ukraine.",
+   "title": "Ukraine Continues Efforts to Sell Ragtag Fleet of Seized Ships"
+  },
+  {
+   "conf": 80,
+   "reason": "Security alert linked to regional geopolitical tensions and recent attacks.",
+   "title": "US issues security alert for Americans in the Caribbean following Cuba attack"
+  },
+  {
+   "conf": 95,
+   "reason": "Directly linked to US military strikes on Cuba and the resulting impact on energy shipping.",
+   "title": "Economic Watch: U.S. strikes on Cuba put global energy shipping under fresh uncertainty"
+  },
+  {
+   "conf": 100,
+   "reason": "Directly linked to a military attack in the Kursk region during the ongoing war.",
+   "title": "Russia Says Ukrainian Attack Killed 18 in Kursk Region Town"
+  },
+  {
+   "conf": 90,
+   "reason": "Linked to international sanctions and military equipment (S-400) related to conflict zones.",
+   "title": "Turkey Presses US to Lift Sanctions After Shipping Out Its S-400s"
   }
  ],
  "items": [
@@ -3681,6 +3706,118 @@
    "story": "tugboat-capsizes-colonia",
    "title": "Tug Capsizes at Uruguayan Ferry Terminal, Killing Skipper",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "drug-seizure-vessel",
+   "title": "More than 76 pounds of suspected marijuana, $66K seized in Baton Rouge drug investigation",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "aviation-accident-report",
+   "title": "Airline Battery Fires Injure 3, Trigger Federal Investigation",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "drug-seizure-vessel",
+   "title": "Spanish Authorities Seize Cocaine Hidden in Banana Boxes at Málaga Port",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "coastal-storm-hampton-roads",
+   "title": "Tracking the Northern California winter storm",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "highway-accident",
+   "title": "Man killed in single-vehicle crash on northeastern Alberta highway",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 35,
+   "story": "coast-guard-rescue-operation",
+   "title": "Coast Guard rescues dolphin from illegal fishing net",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 65,
+   "story": "buzios-boat-accident",
+   "title": "Brazilian Star Missing After Fatal Boat Accident",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 60,
+   "story": "buzios-boat-accident",
+   "title": "Diógenes' wife recounts boat tragedy: I couldn't save my son, captain didn't help",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "buzios-boat-accident",
+   "title": "Soccer Tragedy: Shocking New Video Emerges of Diogenes Vinicius’ Fatal Boating Accident",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 60,
+   "story": "buzios-boat-accident",
+   "title": "Soccer star Diogenes' 'desperate' effort to save his son revealed",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "buzios-boat-accident",
+   "title": "Tragic Brazilian soccer star's wife speaks out after deadly boat crash",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "buzios-boat-accident",
+   "title": "Diogenes Vinicius da Silva's fiancée shares final images of late footballer and baby son after boat tragedy",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 70,
+   "story": "buzios-boat-accident",
+   "title": "Boat Operator Arrested in Soccer Star Diógenes Vinicius' Death",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 60,
+   "story": "buzios-boat-accident",
+   "title": "Widow of Brazilian goalkeeper killed in speedboat accident slams captain 'begging' him to turn back",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "schooner-maine-rescue",
+   "title": "Pollution removed from Roseway grounding in Rockland Harbor",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "cruise-ship-new-year-gathering",
+   "title": "Hong Kong: Three Cruise Ships on New Year’s Eve for First Time",
+   "us": true
   }
  ],
  "morning_sent": true,
