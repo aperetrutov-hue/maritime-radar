@@ -1,5 +1,5 @@
 {
- "ai_calls": 182,
+ "ai_calls": 187,
  "alerts": [],
  "blocked": [
   {
@@ -2841,6 +2841,20 @@
    "score": 25,
    "story": "cruise-ship-new-year-gathering",
    "title": "Marella Cruises to celebrate New Year 2027 across 5 ships with 8,500 Champagne glasses",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "georgia-flooding-douglas",
+   "title": "Mission Blvd. in Hayward hit hard by flooding",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "pune-tanker-collision",
+   "title": "'Nothing was working': brigade's tanker fails on way to fire front",
    "us": false
   }
  ],
