@@ -1,5 +1,5 @@
 {
- "ai_calls": 18,
+ "ai_calls": 19,
  "alerts": [],
  "blocked": [
   {
@@ -293,6 +293,20 @@
    "score": 30,
    "story": "coast-guard-missing-person-search",
    "title": "Body found in Carmel River as Monterey County sheriff searches for missing woman",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "billionaire-superyacht-lawsuit",
+   "title": "St Barths Welcomes 174 Superyachts for New Year Celebrations",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "environmental-pollution-report",
+   "title": "Coast Guard removes potential pollutants from schooner that sank off Rockland during nor’easter",
    "us": true
   }
  ],
