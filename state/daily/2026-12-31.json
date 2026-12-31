@@ -1,5 +1,5 @@
 {
- "ai_calls": 277,
+ "ai_calls": 278,
  "alerts": [],
  "blocked": [
   {
@@ -4051,6 +4051,20 @@
    "story": "none",
    "title": "Japan's New Attack Submarines Aren't Nuclear, They're Battery Powered",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "f16-ground-collision-arizona",
+   "title": "How could pilots escape burning F-16 fighters?",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "st-marys-challenger-great-lakes",
+   "title": "Historic Great Lakes Steamer Needs to Find a New Berth",
+   "us": true
   }
  ],
  "morning_sent": true,

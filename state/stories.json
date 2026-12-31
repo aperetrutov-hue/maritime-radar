@@ -3366,15 +3366,15 @@
   "eff": 40,
   "first_seen": "2026-12-31T00:54:46+00:00",
   "headlines": [
-   "Two US F-16 fighter jets collide while taxiing at Arizona airport",
    "Two Taiwan Air Force F-16s Collide While Taxiing at Arizona Training Base",
    "2 jets collide while taxiing on the ground at Tucson International Airport",
    "Traveler 'stuck on plane' at Tucson Airport after two F-16 fighter jets collide",
    "US F-16 COLLISION HORROR! Two Fighter Jets Crash On Ground, Both Catch Fire In Arizona",
-   "Two Air National Guard fighter jets collide in Tucson"
+   "Two Air National Guard fighter jets collide in Tucson",
+   "How could pilots escape burning F-16 fighters?"
   ],
   "hot": null,
-  "last_seen": "2026-12-31T21:41:44+00:00",
+  "last_seen": "2026-12-31T21:51:51+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPaVJkdzFfRUZUYmEwQXUwbDJfVFhxMEg0ZEd2bXNJVjlRTFJYMzVVLTZFNE1RU2RnM3JaVjBzY3FIZ2lsODUxU3JuX0s4YUdDLXYwRktRWlhUb0pvbmxCaE9PV0lpRFpQdjYybm16VXU0OXZfWXJTMXlCSnFXN0NYbHZDRWlIYW9GSlFYZDB1VUx3YThMNHJfYVpaSi1FNXFZa3luaVMtVkVnU3p2QkszS2hBSmNuUlFGQThpWA?oc=5",
    "published": "2026-12-31T06:04:04+00:00",
@@ -9858,6 +9858,41 @@
   "started": "2026-11-06T08:00:00+00:00",
   "title": "Record-holder SS United States goes underwater on Florida's Gulf Coast",
   "topic": "SS United States reefing",
+  "us": true
+ },
+ "st-marys-challenger-great-lakes": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-31T21:51:51+00:00",
+  "headlines": [
+   "Historic Great Lakes Steamer Needs to Find a New Berth"
+  ],
+  "hot": "st-marys-challenger-great-lakes",
+  "last_seen": "2026-12-31T21:51:51+00:00",
+  "latest": {
+   "link": "https://maritime-executive.com/article/historic-great-lakes-steamer-needs-to-find-a-new-berth",
+   "published": "2026-12-31T21:50:50+00:00",
+   "title": "Historic Great Lakes Steamer Needs to Find a New Berth"
+  },
+  "link": "https://maritime-executive.com/article/historic-great-lakes-steamer-needs-to-find-a-new-berth",
+  "names": [
+   "St. Marys Challenger"
+  ],
+  "one_line": "A historic Great Lakes steamer is seeking a new berth after being displaced.",
+  "recent": [
+   {
+    "published": "2026-12-31T21:50:50+00:00",
+    "source": "The Maritime Executive",
+    "trade": true
+   }
+  ],
+  "score": 55,
+  "sources": [
+   "The Maritime Executive"
+  ],
+  "title": "Historic Great Lakes Steamer Needs to Find a New Berth",
+  "topic": "Historic ship berth",
   "us": true
  },
  "star-navigator-weather-damage": {
