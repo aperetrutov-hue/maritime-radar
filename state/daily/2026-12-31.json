@@ -1,5 +1,5 @@
 {
- "ai_calls": 191,
+ "ai_calls": 192,
  "alerts": [],
  "blocked": [
   {
@@ -271,6 +271,11 @@
    "conf": 100,
    "reason": "Economic impact of the US-Iran war on oil sales.",
    "title": "Pezeshkian says oil sales halted, rial falls past 3 million to dollar"
+  },
+  {
+   "conf": 95,
+   "reason": "Sanctions evasion and shadow fleet activity related to the Russia-Ukraine conflict.",
+   "title": "Arctic LNG Tanker Heads to Africa for Unprecedented Cargo Transfer Hours Before EU Ban"
   }
  ],
  "items": [
@@ -2856,6 +2861,41 @@
    "story": "pune-tanker-collision",
    "title": "'Nothing was working': brigade's tanker fails on way to fire front",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "jeju-tanker-spill",
+   "title": "Jeju Oil Spill Cleanup: The Conditions for Compensation Outlined by the Minister",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "billionaire-superyacht-lawsuit",
+   "title": "Paul Allen co-founded Microsoft, yet of all the software on the planet, he had to use his arch rival Apple's program for the two-deck musical clock which to this day plays a tune every 15 minutes aboard his 414-foot, explorer megayacht",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "ancient-shipwreck-discovery",
+   "title": "Why They Don't Want You to See the MS Estonia Wreck",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "shipping-logistics-explainer",
+   "title": "Shanghai Port expands automated container operations with new Yangshan terminal",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "coast-guard-cocaine-seizure-19000",
+   "title": "Exclusive | Coast Guard reveals staggering extent of deep-sea drug seizures",
+   "us": true
   }
  ],
  "morning_sent": true,
