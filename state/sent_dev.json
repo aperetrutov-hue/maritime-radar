@@ -8469,5 +8469,58 @@
    "least"
   ],
   "what": "An Ecuadorian Air Force aircraft crashed into buildings near Cuenca airport during an emergency landing, killing at least two people."
+ },
+ {
+  "alts": [],
+  "at": "2026-12-31T10:59:04+00:00",
+  "id": [
+   "indianadministered",
+   "kashmir"
+  ],
+  "key": "kashmir-avalanche-disaster",
+  "kind": "toll",
+  "niche": "DISASTER",
+  "src": "followup",
+  "tid": [
+   "kashmir"
+  ],
+  "tk": [
+   "65",
+   "affected",
+   "death",
+   "effort",
+   "least",
+   "recovery",
+   "toll",
+   "village"
+  ],
+  "what": "Official recovery efforts have confirmed a death toll of at least 65 people in the affected village."
+ },
+ {
+  "alts": [],
+  "at": "2026-12-31T10:59:04+00:00",
+  "id": [
+   "indianadministered",
+   "kashmir"
+  ],
+  "key": "kashmir-avalanche-disaster",
+  "kind": "event",
+  "niche": "DISASTER",
+  "src": "first",
+  "tid": [
+   "kashmir"
+  ],
+  "tk": [
+   "60",
+   "administered",
+   "avalanche",
+   "buried",
+   "feared",
+   "indian",
+   "least",
+   "remote",
+   "village"
+  ],
+  "what": "At least 60 people are feared dead after an avalanche buried a remote village in Indian-administered Kashmir."
  }
 ]

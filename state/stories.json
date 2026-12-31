@@ -2988,6 +2988,39 @@
   "topic": "Cruise ship review",
   "us": true
  },
+ "cruise-ship-new-year-gathering": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-31T10:59:04+00:00",
+  "headlines": [
+   "Nine Cruise Ships to Gather in Funchal to Welcome 2027"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-31T10:59:04+00:00",
+  "latest": {
+   "link": "https://cruiseindustrynews.com/cruise-news/2026/12/nine-cruise-ships-to-gather-in-funchal-to-welcome-2027/",
+   "published": "2026-12-31T10:32:36+00:00",
+   "title": "Nine Cruise Ships to Gather in Funchal to Welcome 2027"
+  },
+  "link": "https://cruiseindustrynews.com/cruise-news/2026/12/nine-cruise-ships-to-gather-in-funchal-to-welcome-2027/",
+  "names": [],
+  "one_line": "Nine cruise ships are gathering in Funchal to celebrate the arrival of 2027 with a fireworks display.",
+  "recent": [
+   {
+    "published": "2026-12-31T10:32:36+00:00",
+    "source": "Cruise Industry News",
+    "trade": true
+   }
+  ],
+  "score": 40,
+  "sources": [
+   "Cruise Industry News"
+  ],
+  "title": "Nine Cruise Ships to Gather in Funchal to Welcome 2027",
+  "topic": "Cruise ship New Year gathering",
+  "us": false
+ },
  "cruise-ship-wave-strike": {
   "alerted": null,
   "big_sent": false,
@@ -3532,6 +3565,43 @@
   ],
   "title": "Car slips off ferry into river while crossing; driver miraculously survives",
   "topic": "car falls off ferry",
+  "us": false
+ },
+ "ferry-rishel-grounding": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-31T10:59:04+00:00",
+  "brk_score": 55,
+  "first_seen": "2026-12-31T10:59:04+00:00",
+  "headlines": [
+   "Ferry Rishel Runs Aground and Is Refloated off Lampung, Indonesia"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-31T10:59:04+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWkJsMExPcnA3Ml94NUVOOWFtRjd5WUtvbDA2bUZqbDhLMG9TYjM3aWRyN2JfMXVYWFRidUttUVdVLXhhOXdNWEFYVGxsZGd3ZzlhSk90RFhSWWhMTElsU3NzS0NsOFBwZkRuT0Iyd3h1M1BITnh4YTdPcGs1WENSVm4zVV9PMk9WZk1GT3B5aFZiejZ2Sy13a1FDR0hKaUFnZ1hTVlpDMGV1R3oxNXdRaA?oc=5",
+   "published": "2026-12-31T10:45:22+00:00",
+   "title": "Ferry Rishel Runs Aground and Is Refloated off Lampung, Indonesia"
+  },
+  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWkJsMExPcnA3Ml94NUVOOWFtRjd5WUtvbDA2bUZqbDhLMG9TYjM3aWRyN2JfMXVYWFRidUttUVdVLXhhOXdNWEFYVGxsZGd3ZzlhSk90RFhSWWhMTElsU3NzS0NsOFBwZkRuT0Iyd3h1M1BITnh4YTdPcGs1WENSVm4zVV9PMk9WZk1GT3B5aFZiejZ2Sy13a1FDR0hKaUFnZ1hTVlpDMGV1R3oxNXdRaA?oc=5",
+  "names": [
+   "Rishel"
+  ],
+  "one_line": "The ferry Rishel ran aground off the coast of Lampung, Indonesia, and has since been refloated.",
+  "recent": [
+   {
+    "published": "2026-12-31T10:45:22+00:00",
+    "source": "DataPortuaria",
+    "trade": false
+   }
+  ],
+  "score": 55,
+  "sources": [
+   "DataPortuaria"
+  ],
+  "title": "Ferry Rishel Runs Aground and Is Refloated off Lampung, Indonesia",
+  "topic": "Ferry Rishel grounding",
   "us": false
  },
  "filipino-fisherman-search": {

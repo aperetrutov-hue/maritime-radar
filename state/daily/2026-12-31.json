@@ -1,5 +1,5 @@
 {
- "ai_calls": 134,
+ "ai_calls": 139,
  "alerts": [],
  "blocked": [
   {
@@ -186,6 +186,16 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Seven Tankers Catch Fire After Striking Mines in Hormuz, Iran Reports"
+  },
+  {
+   "conf": 70,
+   "reason": "Narco-submarines are often linked to organized crime and paramilitary smuggling networks",
+   "title": "Unmanned narco subs; New regional drug threat"
+  },
+  {
+   "conf": 100,
+   "reason": "Attack on a ship in a conflict zone (Yemen)",
+   "title": "Crew refuses to reboard sanctioned tanker after air attack at Yemeni port"
   }
  ],
  "items": [
@@ -2302,6 +2312,20 @@
    "story": "hms-glasgow-fire-flooding",
    "title": "HMS Glasgow Flooding Threatens Royal Navy Frigate Program",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "cruise-ship-new-year-gathering",
+   "title": "Nine Cruise Ships to Gather in Funchal to Welcome 2027",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "ferry-rishel-grounding",
+   "title": "Ferry Rishel Runs Aground and Is Refloated off Lampung, Indonesia",
+   "us": false
   }
  ],
  "morning_sent": true,
@@ -2309,7 +2333,8 @@
   "canton-small-plane-crash",
   "ecuador-military-plane-crash",
   "canton-plane-crash",
-  "ecuador-air-force-crash"
+  "ecuador-air-force-crash",
+  "kashmir-avalanche-disaster"
  ],
  "yt_searches": 0
 }
