@@ -1,5 +1,5 @@
 {
- "ai_calls": 45,
+ "ai_calls": 52,
  "alerts": [],
  "blocked": [
   {
@@ -86,6 +86,16 @@
    "conf": 95,
    "reason": "Attack on a commercial vessel in a volatile region.",
    "title": "Video: Chinese Car Carrier Hit and Damaged Off Fujairah"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Air Defenses Intercept 38 Cruise Missiles, Two Ballistic Missiles, And 310 Drones Overnight"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Hormuz pulse of global economy: Pezeshkian"
   }
  ],
  "items": [
@@ -773,6 +783,531 @@
    "score": 65,
    "story": "jeju-tanker-spill",
    "title": "Bunker C Oil From Tanker Collision Reaches Jeju Coast",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "f16-ground-collision-arizona",
+   "title": "Two Taiwan Air Force F-16s Collide While Taxiing at Arizona Training Base",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "coastal-storm-hampton-roads",
+   "title": "Flooding risk lingers, warnings continue",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "buzios-boat-accident",
+   "title": "Santos goalkeeper Diogenes Vinicius da Silva dies after fatal speedboat accident in Brazil",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "buzios-boat-accident",
+   "title": "Brazilian soccer player killed in boat crash along with mother, infant son and nanny",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "buzios-boat-accident",
+   "title": "Boat Operator Arrested After Soccer Star Diógenes Vinicius and His Baby Die When Speedboat Capsizes: Reports",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "buzios-boat-accident",
+   "title": "Brazilian goalkeeper Diógenes Vinicius, his baby son and mother die in boating accident",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "buzios-boat-accident",
+   "title": "Brazilian Soccer Star Diógenes Vinicius and His 11-Month-Old Son Among 4 Dead in Boating Accident",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 95,
+   "story": "buzios-boat-accident",
+   "title": "Video Shows Soccer Star Diogenes Vinicius’ Boat Tilting About 20 Minutes Before Fatal Accident",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "buzios-boat-accident",
+   "title": "Santos goalkeeper Diógenes found dead after family boat tragedy in Brazil",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "buzios-boat-accident",
+   "title": "Santos GK Diógenes dies after boating accident that killed 3 others",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "buzios-boat-accident",
+   "title": "Diogenes’ partner reveals harrowing details of tragic accident that killed soccer star, son: ‘I begged’",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "buzios-boat-accident",
+   "title": "Soccer Star Diógenes Vinicius Posted Chilling Photos Aboard Boat Just Hours Before His Death in Tragedy",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 95,
+   "story": "buzios-boat-accident",
+   "title": "Tragic video reveals final moments before boat collapse that killed soccer star Diogenes as driver arrested",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "buzios-boat-accident",
+   "title": "Brazilian Soccer Star Diógenes Vinicius Dies in Boat Accident With Infant Son, Mom",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "buzios-boat-accident",
+   "title": "Brazilian goalkeeper Diógenes Vinicius killed in boating accident along with mother, infant son and nanny",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "buzios-boat-accident",
+   "title": "Brazilian Soccer Player Diógenes Vinicius and His 11-Month-Old Son Killed in Boating Accident",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "buzios-boat-accident",
+   "title": "Santos goalie Diógenes dies with mother, son in Brazil boat accident",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "buzios-boat-accident",
+   "title": "Soccer player Diógenes Vinicius dies alongside his 11-month-old son and mother in boating accident — what we know so far",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "buzios-boat-accident",
+   "title": "Santos keeper Diógenes Vinicius, 25, dies with son and mother in boat crash",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "buzios-boat-accident",
+   "title": "Diógenes Vinicius Posted Chilling Photos Aboard Boat Just Hours Before His Death in Tragedy",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "buzios-boat-accident",
+   "title": "Neymar Leads Tributes for Teammate Found Dead After Boating Accident",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "buzios-boat-accident",
+   "title": "Santos goalkeeper Diógenes missing after boat accident near Rio de Janeiro",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "buzios-boat-accident",
+   "title": "Santos FC goalkeeper Diógenes found dead after boating accident in Brazil",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "buzios-boat-accident",
+   "title": "Santos' Diógenes missing after fatal boat accident in Rio de Janeiro",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "buzios-boat-accident",
+   "title": "Brazilian goalkeeper, 25, dies with family in boating accident",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "buzios-boat-accident",
+   "title": "Santos Goalkeeper Diógenes Dies at 25 in Brazil Boat Accident",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "buzios-boat-accident",
+   "title": "Soccer Star Diógenes Vinicius and His 11-Month-Old Son Among Victims Killed in Speedboat Accident",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "buzios-boat-accident",
+   "title": "Santos goalkeeper Diógenes found dead after boat accident that also killed his mother and infant son",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "buzios-boat-accident",
+   "title": "Brazilian goalkeeper found dead after boat accident that also killed his mother and infant son",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 70,
+   "story": "buzios-boat-accident",
+   "title": "🚨 Official: Diógenes' wife breaks silence after harrowing incident",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 95,
+   "story": "buzios-boat-accident",
+   "title": "Santos keeper Diógenes dies with son and mother after boat accident",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 95,
+   "story": "buzios-boat-accident",
+   "title": "Soccer Star Diógenes Vinicius Shared Intimate Look at Christmas with His Family in Final Post Before Death",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 95,
+   "story": "buzios-boat-accident",
+   "title": "Pro Soccer Player Dies With His Mom, Baby Son In Boating Accident: 'Irreparable Losses'",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 95,
+   "story": "buzios-boat-accident",
+   "title": "4 killed in tragic boating accident identified as pro goalkeeper, his infant son, his mother and the child’s nanny",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 95,
+   "story": "buzios-boat-accident",
+   "title": "Vinicius Diógenes' Wife Shares Heartbreaking Account After Tragic Boat Accident: “I Couldn't Get My Son, I Failed\"",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 95,
+   "story": "buzios-boat-accident",
+   "title": "Soccer Star Diógenes Vinicius, 25, Killed in Boat Accident With 11-Month-Old Son, Shared Final Photo Just Before Tragedy",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 95,
+   "story": "buzios-boat-accident",
+   "title": "Santos star Diógenes dies aged 25 alongside mom and son in speedboat accident",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 95,
+   "story": "buzios-boat-accident",
+   "title": "Neymar’s teammate Diogenes goes missing after fatal boat accident kills his mother, son",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 95,
+   "story": "buzios-boat-accident",
+   "title": "Santos goalkeeper Diógenes dies at age 25 following boating accident in Brazil",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 95,
+   "story": "buzios-boat-accident",
+   "title": "Santos goalkeeper, infant son among 4 killed in Brazil boat accident",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 95,
+   "story": "buzios-boat-accident",
+   "title": "Neymar & Soccer World Mourn the Death of Santos Goalkeeper Diogenes After Rio de Janeiro Accident: ‘Rest in Peace",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 95,
+   "story": "buzios-boat-accident",
+   "title": "Brazilian soccer star Diógenes Vinicius dead at 25 after boating accident that killed his infant, mom",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 95,
+   "story": "buzios-boat-accident",
+   "title": "Brazilian goalkeeper and young family killed in speedboat accident",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 95,
+   "story": "buzios-boat-accident",
+   "title": "Brazilian soccer star Diógenes Vinicius missing after boating accident that killed 3",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 95,
+   "story": "buzios-boat-accident",
+   "title": "Santos goalkeeper Diógenes' cause of death: Neymar's teammate dies tragically at sea",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 95,
+   "story": "buzios-boat-accident",
+   "title": "Diógenes Vinicius death: 25-year-old Santos goalkeeper dies in Brazil boat accident along with infant son",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 95,
+   "story": "buzios-boat-accident",
+   "title": "Neymar’s teammate killed in tragic boat accident",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 95,
+   "story": "buzios-boat-accident",
+   "title": "Who was Diógenes? The Santos goalkeeper who had just become the club's No. 1 before the Búzios boat accident",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 95,
+   "story": "buzios-boat-accident",
+   "title": "Neymar's teammate dies in boat collision along with his mother and son",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 95,
+   "story": "buzios-boat-accident",
+   "title": "Brazilian police confirm death of Santos goalkeeper Diógenes",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 95,
+   "story": "buzios-boat-accident",
+   "title": "Death of Diógenes: heartbreaking photos of his family and loved ones aboard the boat, hours before the tragedy",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 95,
+   "story": "buzios-boat-accident",
+   "title": "Brazilian Soccer Star Diógenes Vinicius, His Baby Die in Boat Accident",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 95,
+   "story": "buzios-boat-accident",
+   "title": "Neymar Prays For Digenes After Santos Goalkeeper Goes Missing In A Boat Accident In Brazil",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 95,
+   "story": "buzios-boat-accident",
+   "title": "Will the boat operator in Diógenes' death be charged? What Brazilian police and the law say",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 95,
+   "story": "buzios-boat-accident",
+   "title": "Boat Accident Leaves Three Dead And Santos Goalkeeper Missing In Búzios: how 51 outlets split",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 95,
+   "story": "buzios-boat-accident",
+   "title": "Neymar makes emotional plea as Santos goalkeeper goes missing in deadly boat accident",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 95,
+   "story": "buzios-boat-accident",
+   "title": "Diogenes' wife releases first statement following tragic death of goalkeeper in boat crash",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 95,
+   "story": "buzios-boat-accident",
+   "title": "Diógenes and three family members die in Búzios accident",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 95,
+   "story": "buzios-boat-accident",
+   "title": "Diógenes Vinicius’ 2-word last post before fatal boat accident sparks reactions",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 95,
+   "story": "buzios-boat-accident",
+   "title": "Santos Goalkeeper Diógenes Vinicius' Final Instagram Stories Show Him Smiling Hours Before Fatal Boat Accident",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "buzios-boat-accident",
+   "title": "Diogenes Vinicius da Silva: Santos goalkeeper one of four dead in speedboat accident",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "buzios-boat-accident",
+   "title": "Where is Neymar’s Santos teammate Diogenes Vinicius? Goalkeeper goes missing after mom, infant son die in boat tragedy",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "buzios-boat-accident",
+   "title": "Brazilian Goalkeeper Diogenes Vinicius Missing After Boat Accident, Neymar Jr. Reacts",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "buzios-boat-accident",
+   "title": "Footballer Diógenes dies aged 25 in tragic speedboat crash which also killed mum and baby son",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 80,
+   "story": "buzios-boat-accident",
+   "title": "Diógenes Vinicius: boat pilot arrested for failing to help victims",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "buzios-boat-accident",
+   "title": "Neymar's Santos Teammate Diogenes Vinicius Dies At 25 In Tragic Boat Accident",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 80,
+   "story": "buzios-boat-accident",
+   "title": "Diógenes missing: Boat driver arrested following tragic accident in Brazil",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "buzios-boat-accident",
+   "title": "Diógenes' wife reveals details of fatal boat accident",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 80,
+   "story": "buzios-boat-accident",
+   "title": "Neymar Takes Major Step to Help Missing Santos Teammate After Tragic Boat Accident",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 80,
+   "story": "buzios-boat-accident",
+   "title": "Neymar appeals for missing Santos goalkeeper after deadly Brazil boat accident",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 80,
+   "story": "buzios-boat-accident",
+   "title": "Tragedy: Santos goalkeeper Diógenes missing after boat accident claims 3 lives",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "buzios-boat-accident",
+   "title": "Santos plans to keep paying Diógenes Vinicius's wife until 2028",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "buzios-boat-accident",
+   "title": "Diógenes Vinicius case: boat driver faces failure-to-aid charge",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 80,
+   "story": "buzios-boat-accident",
+   "title": "Mourning for Neymar's Teammate: Goalkeeper Dies After Boat Accident",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 60,
+   "story": "murray-river-boat-capsizing",
+   "title": "‘This will never feel real’: Heartbroken teammates’ touching tributes to Jarman Impey",
    "us": false
   }
  ],
