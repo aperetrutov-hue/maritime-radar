@@ -1,11 +1,11 @@
-# News board — Thu 31 Dec 05:41 Vilnius
+# News board — Thu 31 Dec 06:09 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## SCIENCE
 - **45** 🇺🇸 **South Atlantic magnetic anomaly** — NASA is tracking a growing anomaly in Earth's magnetic field that poses a potential threat to satellites.
   - Angle: NASA monitors expanding South Atlantic magnetic anomaly · Show: magnetic field map
-  - 5 outlets · first report 40 h ago · [news](https://news.google.com/rss/articles/CBMimwFBVV95cUxPOE40azBWY1V4ZjRBS3lobkFzZU5aN29VZ05IWEdrZlNyYzdubEtPV2dIRk5TUll0N2w1STBMalZsV1NOeTJiTUM4X2xuMjNjWDZPWEZlYVhmYlBPWHBBSE5XeXpRQV94M0ppeExRMER6WFFFSXNlTjRrRmZlenY1V2oyOHc2bmVaTGcxNTIxajdJakg3MG16cFZnSQ?oc=5)
+  - 5 outlets · first report 41 h ago · [news](https://news.google.com/rss/articles/CBMimwFBVV95cUxPOE40azBWY1V4ZjRBS3lobkFzZU5aN29VZ05IWEdrZlNyYzdubEtPV2dIRk5TUll0N2w1STBMalZsV1NOeTJiTUM4X2xuMjNjWDZPWEZlYVhmYlBPWHBBSE5XeXpRQV94M0ppeExRMER6WFFFSXNlTjRrRmZlenY1V2oyOHc2bmVaTGcxNTIxajdJakg3MG16cFZnSQ?oc=5)
 - **42** 📹 **Alexandria tomb discovery** — Archaeologists have discovered ancient couch-shaped tombs dating back to the Ptolemaic and Roman eras in Alexandria, Egypt.
   - Angle: Ancient Ptolemaic and Roman Tombs Unearthed in Alexandria · Show: ancient tombs
   - 9 outlets · first report 32 h ago · [news](https://news.google.com/rss/articles/CBMixAFBVV95cUxPb1IwYTVYRnJsbDJHR3BZNE8tY0x6WHBXZmpONEpBeV9TQXpfVXAxSFlPX202aW5YV3hJSG1UMGdxWUZ0LUxkMF84Ri1zUTB3N0lkR0RodmJ5Y0lNakpjLTM3ajV3SFN2ZmJoTkpkbE5XN1pZaXcyRmQxb0pCaHRzYlJtNWhZckE1cHl3cTRnbU1seGgwQ0ZTUVJZcnFPVFhmMDVyM1dFcU1vRlhHT2ROQ0pwLXZ6S1JmaDhEVzhxeGxQbkNT0gHXAUFVX3lxTE9nVkI4SlJzQ0lNeUU1MlNqZlltNGtVRl9ndUhCRFdpejBxdFZ0aWI4akFkMjdqZnNSdUFsVjdEQ01pcW82VnRKU29FTVlNY0xMQnFySDVQU21tS1dPSEoyeGh0cUl6TmtMU1hhQ1Y5ckY0NkVnN3hFNk9IY3FQY2lDcE1LQV9SeEYySHJ4aWpvVHdDOXpveUx6MHVHYUdkdW83OGRMNlpnd0JmTm1BWUFTbjlGNGtFS0dyRkVKZFJ6UVlzWGdYdENySGw1WWtyQVRTLWxaZzFn?oc=5)

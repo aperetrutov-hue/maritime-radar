@@ -1,4 +1,4 @@
-# News board — Thu 31 Dec 05:41 Vilnius
+# News board — Thu 31 Dec 06:09 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -20,4 +20,4 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 2 outlets · first report 16 h ago · [news](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPYkR5djR0SmY2WURwSmhyd0dxV0JmSF9Vbi1nWWU0NUM1TEtxdXNrTFRZTVBPNUdVTHhCakNqRkxBd0pMRnREV1k2ZVR0T3QzWTFBYmxuUExLZzB5WnA5ZWNpSDFobGRvUzVHUUJVRzJfSUZTTS1JdUlweHBEbFNFbmtvRmkxMjBwa2FCSThRUmpoQXVlOFg5WGp3dVhkbnNjMjYyYk1WOWEzTGJadDVJU0ZQR2FKd280eHNqUDN5cEJ2ejFEZnhCa2dSektOS0hq?oc=5)
 - **43** 🇺🇸 **Peter Walker death** — Peter Walker, the legendary 'Marlboro Man' and actor, has died at age 99.
   - Angle: Marlboro Man legend Peter Walker dies at 99 · Show: photos
-  - 3 outlets · first report 3 h ago · [news](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdk5fRzhBZXVETHdBcHJ0Uy1JVFNzR1hZRUhyMFVjdUoxNENvU3NvTUE0cmtib0dmYnNleHZSRkYzS2xsMEhfa2FnOURfVmZkUDJUSmg2alFDWWpVUm5ndVFLZ3N6bXBDaWtPNndaMFlad191S1BGYU5YTDFYVDNYNF9wNXViRzBqSkhn?oc=5)
+  - 3 outlets · first report 4 h ago · [news](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdk5fRzhBZXVETHdBcHJ0Uy1JVFNzR1hZRUhyMFVjdUoxNENvU3NvTUE0cmtib0dmYnNleHZSRkYzS2xsMEhfa2FnOURfVmZkUDJUSmg2alFDWWpVUm5ndVFLZ3N6bXBDaWtPNndaMFlad191S1BGYU5YTDFYVDNYNF9wNXViRzBqSkhn?oc=5)
