@@ -1,5 +1,5 @@
 {
- "ai_calls": 257,
+ "ai_calls": 258,
  "alerts": [],
  "blocked": [
   {
@@ -3824,6 +3824,20 @@
    "score": 45,
    "story": "local-fire-accident",
    "title": "Officials give update on massive fire and evacuation orders following multiple crude oil tanker explosions in Brazos County",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 5,
+   "story": "none",
+   "title": "Teen riding motorized scooter injured in east Fort Worth crash, police say",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "history-trivia-list",
+   "title": "When Clint Eastwood Hoisted Barbara Eden on Rawhide(720P_HD)",
    "us": true
   }
  ],
