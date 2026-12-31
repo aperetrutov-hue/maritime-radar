@@ -1,5 +1,5 @@
 {
- "ai_calls": 64,
+ "ai_calls": 70,
  "alerts": [],
  "blocked": [
   {
@@ -101,6 +101,31 @@
    "conf": 90,
    "reason": "US military strikes causing travel disruption",
    "title": "Tourists delayed in Cuba after US strikes create travel uncertainty"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Deadly strikes hit Kursk and Kyiv hours before New year truce; Russia reports 18 dead in Lgov as 1,400-prisoner swap begins"
+  },
+  {
+   "conf": 85,
+   "reason": "Attack on a merchant vessel in a volatile region, likely linked to regional conflict.",
+   "title": "Car carrier reportedly struck by projectile at UAE's Fujairah anchorage"
+  },
+  {
+   "conf": 90,
+   "reason": "Military strikes on Iran are directly related to ongoing regional conflict.",
+   "title": "Reports: Trump weighs new strikes on Iran"
+  },
+  {
+   "conf": 85,
+   "reason": "The ship is a Royal Navy warship and the incident involves sabotage fears related to defense infrastructure.",
+   "title": "Royal Navy warship built to hunt Russian submarines hit by major delay after flooding sparks sabotage fears"
+  },
+  {
+   "conf": 100,
+   "reason": "This is a direct military strike in an active conflict zone (Kursk region).",
+   "title": "Ukrainian Strike on Russian Town of Lgov in Kursk Region Leaves 15 Dead"
   }
  ],
  "items": [
@@ -1349,6 +1374,251 @@
    "story": "uss-lexington-corpus-christi-museum",
    "title": "A legendary U.S. Navy aircraft carrier ended its lon",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "somali-piracy-resurgence",
+   "title": "Suspected pirates seize fishing dhow off Somalia's Puntland coast",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "murray-river-boat-capsizing",
+   "title": "Today was meant to be the wedding: Cruel twist as cops wait on Impey boat survivors",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 70,
+   "story": "buzios-boat-accident",
+   "title": "Santos goalkeeper Diogenes dies in boating accident aged 25",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 65,
+   "story": "buzios-boat-accident",
+   "title": "Santos goalkeeper Diogenes Vinicius dies after speedboat accident",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 65,
+   "story": "buzios-boat-accident",
+   "title": "Santos goalkeeper Diogenes and baby son among four killed in speedboat accident",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 65,
+   "story": "buzios-boat-accident",
+   "title": "Santos goalkeeper Diogenes dies aged 25 after speedboat accident in Brazil",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 65,
+   "story": "buzios-boat-accident",
+   "title": "Santos goalkeeper Diogenes Vinicius da Silva among four lost in Brazil boating accident | OutKick",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 60,
+   "story": "buzios-boat-accident",
+   "title": "Diogenes Vinicius' Cause of Death: What Happened to the Santos Goalkeeper?",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 60,
+   "story": "buzios-boat-accident",
+   "title": "Santos goalkeeper and young family killed in fatal speedboat accident",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 65,
+   "story": "buzios-boat-accident",
+   "title": "Brazilian Goalkeeper Diogenes Vinicius Found Dead After Tragic Boat Accident That Also Killed His Mother And Infant Son",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 65,
+   "story": "buzios-boat-accident",
+   "title": "Santos ’keeper Diogenes dies in boat accident with mother and son",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 60,
+   "story": "buzios-boat-accident",
+   "title": "Santos goalkeeper missing as Brazil boat accident leaves 3 dead | Daily Sabah",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 65,
+   "story": "buzios-boat-accident",
+   "title": "Body of Brazilian goalkeeper found after boat crash that also killed mum, baby and family nanny",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 60,
+   "story": "buzios-boat-accident",
+   "title": "Santos Goalkeeper Diogenes Vinicius da Silva Dies in Brazil Boat Accident",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 60,
+   "story": "buzios-boat-accident",
+   "title": "Santos Goalkeeper Diogenes Vinicius Found Dead After Boat Accident",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 60,
+   "story": "buzios-boat-accident",
+   "title": "Santos goalkeeper found dead after tragic Brazil boat accident | Daily Sabah",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 65,
+   "story": "buzios-boat-accident",
+   "title": "Brazilian Goalkeeper Diogenes Vinicius, Who Played With Neymar, Found Dead After Tragic Boat Accident",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 60,
+   "story": "buzios-boat-accident",
+   "title": "Santos goalie Diogenes Vinicius found dead after boat accident",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "buzios-boat-accident",
+   "title": "Boat driver arrested after death of soccer star Diogenes and his baby son as witnesses claim he 'swam away' while athlete and his family drowned",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "buzios-boat-accident",
+   "title": "Despite Neymar's 'Hang in There, Friend' Message, ... Brazil's Santos Goalkeeper Diogenes Dies at 25 in a Boat Accident",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "buzios-boat-accident",
+   "title": "'I begged him to turn back’: Brazilian footballer’s wife slams captain of doomed boat as she breaks silence about horror",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "buzios-boat-accident",
+   "title": "Santos goalkeeper Diogenes missing after deadly Brazil boat accident",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "buzios-boat-accident",
+   "title": "Santos goalkeeper Diogenes, 11-month child, mother die in Brazil boat accident",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "buzios-boat-accident",
+   "title": "Star and baby son killed in boating crash",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "buzios-boat-accident",
+   "title": "Santos goalkeeper Diogenes found dead after boat accident",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "buzios-boat-accident",
+   "title": "Santos goalkeeper Diogenes Vinícius missing after boat tragedy",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "buzios-boat-accident",
+   "title": "Brazilian goalkeeper Diogenes Vinicius da Silva, 25, and 11-month son die in tragic speedboat accident",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "buzios-boat-accident",
+   "title": "Santos goalkeeper Diogenes Vinicius and 3 family members die in boat accident",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "buzios-boat-accident",
+   "title": "Santos confirm goalkeeper Diogenes is missing after fatal Buzios speedboat capsize that killed three during Brazil vacation",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "buzios-boat-accident",
+   "title": "Brazilian footballer Diogenes Vinicius found dead after boat accident kills family",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 60,
+   "story": "murray-river-boat-capsizing",
+   "title": "Jarman Impey crash: New details about AFL star’s fatal boat crash",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 60,
+   "story": "murray-river-boat-capsizing",
+   "title": "‘It was flying’: Witness tells why AFL star Jarman Impey’s boat flipped",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "murray-river-boat-capsizing",
+   "title": "Shepparton's push to immortalise hometown hero Jarman Impey",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "schooner-maine-rescue",
+   "title": "101-year-old ship recently anchored in Maine sinks during nor’easter",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "murray-river-boat-capsizing",
+   "title": "Jarman Impey: Will Day pledges Hawthorn players will care for wife Annabelle and son Zion after tragic death",
+   "us": false
   }
  ],
  "morning_sent": false,
