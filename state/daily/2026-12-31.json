@@ -1,5 +1,5 @@
 {
- "ai_calls": 272,
+ "ai_calls": 277,
  "alerts": [],
  "blocked": [
   {
@@ -446,6 +446,11 @@
    "conf": 90,
    "reason": "US military strike on Cuba and subsequent regional security warning.",
    "title": "After Cuba Strike, US Issues Regionwide Warning"
+  },
+  {
+   "conf": 90,
+   "reason": "Security concerns and shipping diversions due to regional conflict",
+   "title": "Suez Canal to Increase Transit Surcharges in 2027 as Ship Volumes Rise"
   }
  ],
  "items": [
@@ -4004,6 +4009,48 @@
    "story": "billionaire-superyacht-lawsuit",
    "title": "Billionaires, tech moguls and their superyachts land in St. Barts for New Year’s Eve",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "f16-ground-collision-arizona",
+   "title": "Two Air National Guard fighter jets collide in Tucson",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "none",
+   "title": "Prince George declares emergency over unsafe dam",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "none",
+   "title": "Britain scores first submarine reactor dismantling",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "somali-piracy-resurgence",
+   "title": "Somali Pirates Hijack Fishing Vessel",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "us-navy-operations",
+   "title": "Future USS Arkansas attack submarine delivered to U.S. Navy",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "none",
+   "title": "Japan's New Attack Submarines Aren't Nuclear, They're Battery Powered",
+   "us": false
   }
  ],
  "morning_sent": true,
