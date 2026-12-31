@@ -1,5 +1,5 @@
 {
- "ai_calls": 28,
+ "ai_calls": 30,
  "alerts": [],
  "blocked": [
   {
@@ -316,6 +316,237 @@
    "story": "ki-ferry-strike",
    "title": "Tokyo Bay Ferry Cancels Jan. 1 Sunrise Cruise",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "local-medical-emergency",
+   "title": "Man conscious and breathing at North Magnolia Drive, Dolan Springs AZ",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "houseboat-runway-boston",
+   "title": "Houseboat washes up near runway at Boston’s Logan airport after nor’easter",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "brazil-fishing-ship-sinks",
+   "title": "What happened to Santos goalkeeper Diógenes? He died after a speedboat overturned off Búzios, Brazil",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "brazil-fishing-ship-sinks",
+   "title": "Diógenes Vinícius Missing After Fatal Búzios Boat Accident",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "brazil-fishing-ship-sinks",
+   "title": "Brazilian soccer star Diógenes Vinicius posted haunting final selfie before death in boat accident",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "brazil-fishing-ship-sinks",
+   "title": "Brazil arrests boat captain after Santos goalkeeper dies in accident",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "brazil-fishing-ship-sinks",
+   "title": "Neymar's Santos Teammate Diógenes Vinicius Dies at 25 in Boat Tragedy That Also Killed His Infant Son and Mother",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "brazil-fishing-ship-sinks",
+   "title": "Diogenes' partner discharged from hospital after boat accident that killed soccer star, infant son",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "brazil-fishing-ship-sinks",
+   "title": "Missing footballer, Diogenes, found dead after tragic boat accident as statement issued",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "brazil-fishing-ship-sinks",
+   "title": "Missing footballer, 25, found dead after horror speedboat accident killed baby, mum & nanny as club pays tribute",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "brazil-fishing-ship-sinks",
+   "title": "Santos goalkeeper Diógenes Vinicius dies in tragic Brazil speedboat accident",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "brazil-fishing-ship-sinks",
+   "title": "Missing goalkeeper found dead after boat crash killed his baby son and mum",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "brazil-fishing-ship-sinks",
+   "title": "Santos FC goalkeeper Diogenes dies in boat tragedy that killed his son, mother and nanny",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "brazil-fishing-ship-sinks",
+   "title": "Final moments of doomed speedboat before horror accident killed footballer, 25, & family",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "brazil-fishing-ship-sinks",
+   "title": "Isaac Soares: \"Perdi as duas pessoas mais importantes da minha vida\" after Diógenes tragedy",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "pomeroon-river-boat-collision",
+   "title": "Teen missing, two men injured after boats collide in Pomeroon River",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "brazil-fishing-ship-sinks",
+   "title": "Santos goalkeeper Diógenes found dead at 12 metres after Búzios boat capsize",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "brazil-fishing-ship-sinks",
+   "title": "Neymar makes plea with Santos' Diogenes missing after boat accident",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "jet-ski-crash",
+   "title": "Melbourne jet ski crash victim 'loved' as police release pair",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "australia-river-accidents",
+   "title": "It's been a heartbreaking week on Australia's rivers and beaches. Here's everything we know.",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "brazil-fishing-ship-sinks",
+   "title": "Santos goalkeeper missing after boat accident",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 40,
+   "story": "kayaker-rescue-australia",
+   "title": "Family of capsized kayakers rescued after drifting from shore",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "brazil-fishing-ship-sinks",
+   "title": "Santos Goalkeeper Diógenes Dies in Búzios Boat Accident",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 50,
+   "story": "tourist-boat-sinking-waves",
+   "title": "Packed tourist speedboat sinks off holiday island after being battered by waves",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 65,
+   "story": "lake-superior-wreck-discovery-19th-century",
+   "title": "Researchers Find ‘Totally Intact’ Shipwreck in Lake Superior During Search for Missing Air Force Jet",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "brazil-fishing-ship-sinks",
+   "title": "Santos Goalkeeper Diógenes, 25, Dies With His Baby Son and Mother in Brazil Boat Accident",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 40,
+   "story": "f16-ground-collision-arizona",
+   "title": "Two US F-16 fighter jets collide while taxiing at Arizona airport",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "buzios-boat-accident",
+   "title": "Santos Goalkeeper Diógenes Dies After Búzios Boat Accident",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "tunisia-migrant-boat-sinking",
+   "title": "Over 25 migrants missing, feared drowned after boat hits abandoned oil platform off Tunisia, says sea-watch",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 60,
+   "story": "buzios-boat-accident",
+   "title": "Neymar Appeals for Missing Santos Goalkeeper After Buzios Boat Accident",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 60,
+   "story": "buzios-boat-accident",
+   "title": "Santos goalkeeper Diógenes missing after boat accident in Búzios",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 60,
+   "story": "buzios-boat-accident",
+   "title": "Santos goalkeeper Diógenes missing after boat capsizes in Búzios",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "wvdoh-truck-wreck",
+   "title": "WVDOH plow truck recovered after wreck on US 33 east of Elkins",
+   "us": true
   }
  ],
  "morning_sent": false,

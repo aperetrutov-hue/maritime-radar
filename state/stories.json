@@ -295,6 +295,33 @@
   "topic": "Tanker bus collision",
   "us": false
  },
+ "australia-river-accidents": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2026-12-31T00:54:46+00:00",
+  "headlines": [
+   "It's been a heartbreaking week on Australia's rivers and beaches. Here's everything we know."
+  ],
+  "hot": null,
+  "last_seen": "2026-12-31T00:54:46+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBOc2p5STlpbmotYUs0cDZvTHJsQXhZOEV5RE9uX0xLal9EUjZNLWZpQ29tRkJFQTVlQjh2UFYxd2JYQTdseFVxSWIyUDlTWHFPQjB6ZDZGZUdLc016aEhaQTd4LTRsQQ?oc=5",
+   "published": "2026-12-30T05:08:30+00:00",
+   "title": "It's been a heartbreaking week on Australia's rivers and beaches. Here's everything we know."
+  },
+  "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBOc2p5STlpbmotYUs0cDZvTHJsQXhZOEV5RE9uX0xLal9EUjZNLWZpQ29tRkJFQTVlQjh2UFYxd2JYQTdseFVxSWIyUDlTWHFPQjB6ZDZGZUdLc016aEhaQTd4LTRsQQ?oc=5",
+  "names": [],
+  "one_line": "A summary of recent maritime accidents on Australian rivers and beaches.",
+  "recent": [],
+  "score": 35,
+  "sources": [
+   "Mamamia"
+  ],
+  "title": "It's been a heartbreaking week on Australia's rivers and beaches. Here's everything we know.",
+  "topic": "Australia river accidents",
+  "us": false
+ },
  "autorickshaw-success-story": {
   "alerted": null,
   "big_sent": false,
@@ -795,24 +822,112 @@
   "breaking": true,
   "first_seen": "2026-12-30T23:26:49+00:00",
   "headlines": [
-   "Goalkeeper for Brazil's Santos goes missing after shipwreck"
+   "Isaac Soares: \"Perdi as duas pessoas mais importantes da minha vida\" after Diógenes tragedy",
+   "Santos goalkeeper Diógenes found dead at 12 metres after Búzios boat capsize",
+   "Neymar makes plea with Santos' Diogenes missing after boat accident",
+   "Santos goalkeeper missing after boat accident",
+   "Santos Goalkeeper Diógenes Dies in Búzios Boat Accident",
+   "Santos Goalkeeper Diógenes, 25, Dies With His Baby Son and Mother in Brazil Boat Accident"
   ],
   "hot": "brazil-fishing-ship-sinks",
-  "last_seen": "2026-12-30T23:26:49+00:00",
+  "last_seen": "2026-12-31T00:54:46+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5pMkh1c1ZCMmM4ZFdjSE12cDI0cldzNGN3aFNJSEd0LXZXcUR1ZGZCcDZTNTBYZFVJVlc0d21JRGR6QlJyWUQwSEtzTmJ6T25yMlNCQQ?oc=5",
-   "published": "2026-12-30T07:41:00+00:00",
-   "title": "Goalkeeper for Brazil's Santos goes missing after shipwreck"
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4yR1ZfTFV6UTczWTdXU0VWVjJxaEdTVWRzZkJkVV9QbHR0ZkRzRVhPbXYzV3BnNi1FUFc4eHplXzQ5WUlXMlptMXY3Vnl2dUU?oc=5",
+   "published": "2026-12-30T21:17:00+00:00",
+   "title": "Isaac Soares: \"Perdi as duas pessoas mais importantes da minha vida\" after Diógenes tragedy"
   },
-  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5pMkh1c1ZCMmM4ZFdjSE12cDI0cldzNGN3aFNJSEd0LXZXcUR1ZGZCcDZTNTBYZFVJVlc0d21JRGR6QlJyWUQwSEtzTmJ6T25yMlNCQQ?oc=5",
-  "names": [],
-  "one_line": "A professional goalkeeper for the Brazilian club Santos is missing following a shipwreck.",
-  "recent": [],
-  "score": 65,
-  "sources": [
-   "Radar Armenia"
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPN0tUc3hEVXh0N21DODJpZXVIRmIwNjFLSkxtVVJPUE9vckd1NFFZVVRMWnJkcGFuZWw0MDQ4ZTVCbFBVVEhpeFIzZDVzcEZaREtqVENVcFg1WWNoemtCTzU5UW13MW5BVTRlcDUzazVTTlhmcmItcERzSElac0ktRHd0djdzQnAxdVBZS0JFQ0JDMVhpbXQ2SVk3NjdoZ0hUVzdsZnJLUmFpcWs?oc=5",
+  "names": [
+   "Diógenes Vinícius"
   ],
-  "title": "Goalkeeper for Brazil's Santos goes missing after shipwreck",
+  "one_line": "Santos goalkeeper Diógenes Vinícius died after a speedboat capsized off Búzios, Brazil.",
+  "recent": [
+   {
+    "published": "2026-12-30T13:23:41+00:00",
+    "source": "Nacionale",
+    "trade": false
+   },
+   {
+    "published": "2026-12-30T15:18:00+00:00",
+    "source": "New York Post",
+    "trade": false
+   },
+   {
+    "published": "2026-12-30T18:22:00+00:00",
+    "source": "Report.az",
+    "trade": false
+   },
+   {
+    "published": "2026-12-30T17:45:57+00:00",
+    "source": "International Business Times UK",
+    "trade": false
+   },
+   {
+    "published": "2026-12-30T17:44:00+00:00",
+    "source": "New York Post",
+    "trade": false
+   },
+   {
+    "published": "2026-12-30T12:55:47+00:00",
+    "source": "The Mirror",
+    "trade": false
+   },
+   {
+    "published": "2026-12-30T13:09:29+00:00",
+    "source": "Gulf News",
+    "trade": false
+   },
+   {
+    "published": "2026-12-30T15:53:33+00:00",
+    "source": "The Eastleigh Voice",
+    "trade": false
+   },
+   {
+    "published": "2026-12-30T15:41:00+00:00",
+    "source": "The Sun",
+    "trade": false
+   },
+   {
+    "published": "2026-12-30T21:17:00+00:00",
+    "source": "懂球帝",
+    "trade": false
+   },
+   {
+    "published": "2026-12-30T19:47:00+00:00",
+    "source": "懂球帝",
+    "trade": false
+   },
+   {
+    "published": "2026-12-30T13:12:20+00:00",
+    "source": "cwibc.co.id",
+    "trade": false
+   },
+   {
+    "published": "2026-12-30T13:27:32+00:00",
+    "source": "Nigerian Bulletin",
+    "trade": false
+   }
+  ],
+  "score": 75,
+  "sources": [
+   "Radar Armenia",
+   "Nacionale",
+   "dukagjini.com",
+   "New York Post",
+   "Report.az",
+   "International Business Times UK",
+   "The Mirror",
+   "The Sun",
+   "Gulf News",
+   "Metro.co.uk",
+   "The Eastleigh Voice",
+   "懂球帝",
+   "NST Online",
+   "Operativ Media",
+   "cwibc.co.id",
+   "Nigerian Bulletin"
+  ],
+  "title": "What happened to Santos goalkeeper Diógenes? He died after a speedboat overturned off Búzios, Brazil",
   "topic": "Brazil fishing ship sinks",
   "us": false
  },
@@ -968,6 +1083,50 @@
   ],
   "title": "600 Crew Including About 100 Indians Stuck On Cruise Ship Buenavista As Brazil Orders Second Arrest",
   "topic": "Buenavista arrest order",
+  "us": false
+ },
+ "buzios-boat-accident": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-31T00:54:46+00:00",
+  "brk_score": 65,
+  "first_seen": "2026-12-31T00:54:46+00:00",
+  "headlines": [
+   "Santos Goalkeeper Diógenes Dies After Búzios Boat Accident",
+   "Neymar Appeals for Missing Santos Goalkeeper After Buzios Boat Accident",
+   "Santos goalkeeper Diógenes missing after boat accident in Búzios",
+   "Santos goalkeeper Diógenes missing after boat capsizes in Búzios"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-31T00:54:46+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1iRm9VRTNKaFRXeGZaM2Z0dWc5X0hobnlkd0xkMC1tRXc1NFhVZWRPN250YkwzNHR3emVQSGV5alBzWFZMS0RqaFNkb2ZjWjlac3IyS3VhTU85Q0xZWW5qOFJKdlhtekN3b2J0alpn?oc=5",
+   "published": "2026-12-30T13:12:12+00:00",
+   "title": "Santos Goalkeeper Diógenes Dies After Búzios Boat Accident"
+  },
+  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1iRm9VRTNKaFRXeGZaM2Z0dWc5X0hobnlkd0xkMC1tRXc1NFhVZWRPN250YkwzNHR3emVQSGV5alBzWFZMS0RqaFNkb2ZjWjlac3IyS3VhTU85Q0xZWW5qOFJKdlhtekN3b2J0alpn?oc=5",
+  "names": [
+   "Diógenes",
+   "Neymar"
+  ],
+  "one_line": "Santos goalkeeper Diógenes has died following a boat accident in Búzios.",
+  "recent": [
+   {
+    "published": "2026-12-30T13:12:12+00:00",
+    "source": "BeritaJejaring.co.id",
+    "trade": false
+   }
+  ],
+  "score": 65,
+  "sources": [
+   "BeritaJejaring.co.id",
+   "gadget.qoo10.co.id",
+   "Azat TV",
+   "Mix Vale"
+  ],
+  "title": "Santos Goalkeeper Diógenes Dies After Búzios Boat Accident",
+  "topic": "Santos goalkeeper boat accident",
   "us": false
  },
  "cachar-tanker-motorcycle-collision": {
@@ -3435,6 +3594,33 @@
   "topic": "Everglades boat rescue",
   "us": true
  },
+ "f16-ground-collision-arizona": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "first_seen": "2026-12-31T00:54:46+00:00",
+  "headlines": [
+   "Two US F-16 fighter jets collide while taxiing at Arizona airport"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-31T00:54:46+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZE5uSGJBM3FvajdJZ3JMa0V2TFcwV2dfTi1hS1FpR1BySUtpNHlnQ3cwTE4yZjVaOGZRaF8xMXVsU1pkM3Z3ZWlOMkFUSzhEOVZKRU5VRURkWmxyX3B5SUhmazAweVBMVVNDTWhiNlV6ZUcwVFVqS2hUeDlrc1hhaWV2bFJId3E2YzJld0J2MnphZ1dPYnZ5Mm9FTC1vcmIwazZtYzlBMFpMNE93SWdMYWlYOUhXOG1o0gG-AUFVX3lxTE4tM0NsbWRyMGtRbUMxdWtjT1FwMWlzVVdFVFJJcjQtcHpFUVExMEZzUWp0QzJuMkk4Vko5MWtXcTdBMmJ4R2hHM2c0MEZfaUpEUXg2RDdvNzBSN1FQVWZOS2RJV3F1LU5hbm5PVE9VRGhScVh1d3dpSGFTSGlnSnlsMUsxVkpPLXY1QlNwVkpBN2t6aTdqbnhMLWctVHFxdXZWa3lrRERoU1lnRzROV3RrYmoyNHpKNXA5OVFuWlE?oc=5",
+   "published": "2026-12-30T02:37:30+00:00",
+   "title": "Two US F-16 fighter jets collide while taxiing at Arizona airport"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZE5uSGJBM3FvajdJZ3JMa0V2TFcwV2dfTi1hS1FpR1BySUtpNHlnQ3cwTE4yZjVaOGZRaF8xMXVsU1pkM3Z3ZWlOMkFUSzhEOVZKRU5VRURkWmxyX3B5SUhmazAweVBMVVNDTWhiNlV6ZUcwVFVqS2hUeDlrc1hhaWV2bFJId3E2YzJld0J2MnphZ1dPYnZ5Mm9FTC1vcmIwazZtYzlBMFpMNE93SWdMYWlYOUhXOG1o0gG-AUFVX3lxTE4tM0NsbWRyMGtRbUMxdWtjT1FwMWlzVVdFVFJJcjQtcHpFUVExMEZzUWp0QzJuMkk4Vko5MWtXcTdBMmJ4R2hHM2c0MEZfaUpEUXg2RDdvNzBSN1FQVWZOS2RJV3F1LU5hbm5PVE9VRGhScVh1d3dpSGFTSGlnSnlsMUsxVkpPLXY1QlNwVkpBN2t6aTdqbnhMLWctVHFxdXZWa3lrRERoU1lnRzROV3RrYmoyNHpKNXA5OVFuWlE?oc=5",
+  "names": [],
+  "one_line": "Two US F-16 fighter jets collided while taxiing at an airport in Arizona.",
+  "recent": [],
+  "score": 40,
+  "sources": [
+   "Lokmat Times"
+  ],
+  "title": "Two US F-16 fighter jets collide while taxiing at Arizona airport",
+  "topic": "F-16 ground collision",
+  "us": true
+ },
  "ferry-car-accident": {
   "alerted": null,
   "big_sent": false,
@@ -4536,21 +4722,22 @@
   "eff": 65,
   "first_seen": "2026-12-30T00:49:35+00:00",
   "headlines": [
-   "We're not in Marina anymore! A very nice houseboat (or actual house was knocked loose and ended up right next to a runway at Boston Logan.Airport during last night's storm. You definitely don't see this everyday. They need to wait to high tide to try and float i"
+   "We're not in Marina anymore! A very nice houseboat (or actual house was knocked loose and ended up right next to a runway at Boston Logan.Airport during last night's storm. You definitely don't see this everyday. They need to wait to high tide to try and float i",
+   "Houseboat washes up near runway at Boston’s Logan airport after nor’easter"
   ],
   "hot": null,
-  "last_seen": "2026-12-30T00:49:35+00:00",
+  "last_seen": "2026-12-31T00:54:46+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiugNBVV95cUxQRFlQdWFxRnZMNm5jRVpJeDJuTzZueXZpUk1jUXFZcTByNDlMSERZM2FkeUpUUUZhajNXVUJ0MExrV1VDSEdFejFXRGNnaHdYY0FOVTNxRWtTRjNXZGN4MlZSUFNIbDZnV3RZQV9JdDVFbVJSRHVNX19PSm9PczBjVHBjZDllYk1rV1hDZXdSUmZYejl6WWtzeEMyTUw0d2tkSmNFa1djV19qbC10ejc3SW1UVjFPZHFqVERxcnNadG5tUGdtaGJoVnhERmZiLXppVHE0ZW1MWHNHMkpOT01qS1lzTmJQWUdhaS05WklPMjJEVDVxc0ZLRmNKV01VNkZpeUdKVERmaVB2MFowbmU5ZVkwRG1sT0hYbFZZN3Zib1RZaWVlc1FCQTBWbWc0TDRlUHR4OUwyWTB1MTNfZWJxZmpEZ2UweDZNYWdqMk5tc3lIZl93WWJtb1JJTEU4NlNlN3paalpfcWk2QndEdTk1Mk11RjR6RnduNXlQSHJYRUQzR185Vm9WWnIxUE9EMnNyT1o1bXpNcnk5YVNXdmwwSkNvc0ZkdFFlWndRcmd5eG9VYUE0cl82TmFB?oc=5",
-   "published": "2026-12-29T20:43:43+00:00",
-   "title": "We're not in Marina anymore! A very nice houseboat (or actual house was knocked loose and ended up right next to a runway at Boston Logan.Airport during last night's storm. You definitely don't see this everyday. They need to wait to high tide to try and float i"
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZ0hPN2NiUDFZZVFFZTBINzNqWnFXb3BFT1k2aGNYMnNpLTJHTnlPdUhWVDhNU05BSlk3czNma1NCYUhSZ21WUjNVclpRZkN1dy1JX0o4Y3VJXzZRZ2NvemFseDJ5YWw3ZG5VeUJ5d2p0RHRJRFZzRjVMS2g1TEVQMll5b1h2em5yZl90WmFWSWFPQ0NfQXdIYzVjZ0NwSm1wZ0FoQTJnZ0ZVdHdSSmhVRHhhRVdUa29LRzRRN2hBM01mLWVmMEJ6MUIzZGtFVXp2?oc=5",
+   "published": "2026-12-30T21:33:44+00:00",
+   "title": "Houseboat washes up near runway at Boston’s Logan airport after nor’easter"
   },
   "link": "https://news.google.com/rss/articles/CBMiugNBVV95cUxQRFlQdWFxRnZMNm5jRVpJeDJuTzZueXZpUk1jUXFZcTByNDlMSERZM2FkeUpUUUZhajNXVUJ0MExrV1VDSEdFejFXRGNnaHdYY0FOVTNxRWtTRjNXZGN4MlZSUFNIbDZnV3RZQV9JdDVFbVJSRHVNX19PSm9PczBjVHBjZDllYk1rV1hDZXdSUmZYejl6WWtzeEMyTUw0d2tkSmNFa1djV19qbC10ejc3SW1UVjFPZHFqVERxcnNadG5tUGdtaGJoVnhERmZiLXppVHE0ZW1MWHNHMkpOT01qS1lzTmJQWUdhaS05WklPMjJEVDVxc0ZLRmNKV01VNkZpeUdKVERmaVB2MFowbmU5ZVkwRG1sT0hYbFZZN3Zib1RZaWVlc1FCQTBWbWc0TDRlUHR4OUwyWTB1MTNfZWJxZmpEZ2UweDZNYWdqMk5tc3lIZl93WWJtb1JJTEU4NlNlN3paalpfcWk2QndEdTk1Mk11RjR6RnduNXlQSHJYRUQzR185Vm9WWnIxUE9EMnNyT1o1bXpNcnk5YVNXdmwwSkNvc0ZkdFFlWndRcmd5eG9VYUE0cl82TmFB?oc=5",
   "names": [],
   "one_line": "A houseboat was knocked loose by a storm and ended up near a runway at Boston Logan Airport.",
   "recent": [
    {
-    "published": "2026-12-29T20:43:43+00:00",
+    "published": "2026-12-30T21:33:44+00:00",
     "source": "NewsBreak: Local News & Alerts",
     "trade": false
    }
@@ -5304,24 +5491,32 @@
   "eff": 35,
   "first_seen": "2026-12-30T01:18:54+00:00",
   "headlines": [
-   "Man arrested after a woman and teen injured in jet-ski crash"
+   "Man arrested after a woman and teen injured in jet-ski crash",
+   "Melbourne jet ski crash victim 'loved' as police release pair"
   ],
   "hot": null,
-  "last_seen": "2026-12-30T01:18:54+00:00",
+  "last_seen": "2026-12-31T00:54:46+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQUxuRXliWG9wR3Y2aU04RU1YazBocWVXMmJuN1doMHU2MTJfWjhqcWRKWTNmanJPa2tQR3BYcDZfZHJVZS1tQUVPTVRvWHdfV1FwR2lpU3VIM3BjWDRWR2lwejUtME1XMWdLd3dfZURWOER3OW1yV1BXU3RfSlpQY2pMY19xcWxmODdvZXFCdmN1TWxUNlVDVWZmRjFRcUp4RkFTbnJydU9Rc3c?oc=5",
-   "published": "2026-12-29T03:46:00+00:00",
-   "title": "Man arrested after a woman and teen injured in jet-ski crash"
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbUFEM0dGLS1FRGp5Z2J5aDFuQUxZMmhoWFF6c0MzOEYzMmFicXhCMzl4bXdURk9oUTBVU2poR18zZkN2VVlRUDk5TTNadDN5SWJXUXFtaGdlMU1oLThEMzkxazQ3MHJ4cndsWjJaeGJWQWk0RTVqdExoVk1IcmZkc0d1RUVkMUJlRjRTRUlhVG9qZUhxQVN2SDFhQQ?oc=5",
+   "published": "2026-12-30T21:30:21+00:00",
+   "title": "Melbourne jet ski crash victim 'loved' as police release pair"
   },
-  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQUxuRXliWG9wR3Y2aU04RU1YazBocWVXMmJuN1doMHU2MTJfWjhqcWRKWTNmanJPa2tQR3BYcDZfZHJVZS1tQUVPTVRvWHdfV1FwR2lpU3VIM3BjWDRWR2lwejUtME1XMWdLd3dfZURWOER3OW1yV1BXU3RfSlpQY2pMY19xcWxmODdvZXFCdmN1TWxUNlVDVWZmRjFRcUp4RkFTbnJydU9Rc3c?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbUFEM0dGLS1FRGp5Z2J5aDFuQUxZMmhoWFF6c0MzOEYzMmFicXhCMzl4bXdURk9oUTBVU2poR18zZkN2VVlRUDk5TTNadDN5SWJXUXFtaGdlMU1oLThEMzkxazQ3MHJ4cndsWjJaeGJWQWk0RTVqdExoVk1IcmZkc0d1RUVkMUJlRjRTRUlhVG9qZUhxQVN2SDFhQQ?oc=5",
   "names": [],
-  "one_line": "A man was arrested following a jet-ski crash that injured a woman and a teenager.",
-  "recent": [],
-  "score": 35,
-  "sources": [
-   "Daily Mail"
+  "one_line": "Police have released two individuals following a fatal jet ski crash in Melbourne.",
+  "recent": [
+   {
+    "published": "2026-12-30T21:30:21+00:00",
+    "source": "1News",
+    "trade": false
+   }
   ],
-  "title": "Man arrested after a woman and teen injured in jet-ski crash",
+  "score": 40,
+  "sources": [
+   "Daily Mail",
+   "1News"
+  ],
+  "title": "Melbourne jet ski crash victim 'loved' as police release pair",
   "topic": "Jet ski crash",
   "us": false
  },
@@ -5497,6 +5692,33 @@
   "started": null,
   "title": "Tanker Kairos Breaks Anchor and Runs Aground Near Sozopol Amid Strong Winds and Rough Seas",
   "topic": "Kairos tanker grounding Sozopol",
+  "us": false
+ },
+ "kayaker-rescue-australia": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "first_seen": "2026-12-31T00:54:46+00:00",
+  "headlines": [
+   "Family of capsized kayakers rescued after drifting from shore"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-31T00:54:46+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQ1cwdlU0dzhzbjgtQWxUcDVacnJIY2RzVW83alFNWHJrbUI3TW5ibzY5VF9adjFfbmxEOFBBYWpNRmpGT0RJQlkzUjJQNmtrUzl1Ty0zOTlfQTJxdXJkb3FSbWhKYXZieURRN2JWZ3VrdWx4NXRpdVgzWjNHRVNaajN1UzdObzBkU0pQaTkxZWZ1dmtYSzk5UWJhek4tRVBCMEE?oc=5",
+   "published": "2026-12-30T01:59:46+00:00",
+   "title": "Family of capsized kayakers rescued after drifting from shore"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQ1cwdlU0dzhzbjgtQWxUcDVacnJIY2RzVW83alFNWHJrbUI3TW5ibzY5VF9adjFfbmxEOFBBYWpNRmpGT0RJQlkzUjJQNmtrUzl1Ty0zOTlfQTJxdXJkb3FSbWhKYXZieURRN2JWZ3VrdWx4NXRpdVgzWjNHRVNaajN1UzdObzBkU0pQaTkxZWZ1dmtYSzk5UWJhek4tRVBCMEE?oc=5",
+  "names": [],
+  "one_line": "A family of kayakers was rescued after drifting away from the shore.",
+  "recent": [],
+  "score": 40,
+  "sources": [
+   "ABC News & Headlines – Australian Broadcasting Corporation"
+  ],
+  "title": "Family of capsized kayakers rescued after drifting from shore",
+  "topic": "Kayaker rescue",
   "us": false
  },
  "keller-ferry-engine-upgrade": {
@@ -5882,27 +6104,27 @@
   "eff": 40,
   "first_seen": "2026-12-17T18:43:43+00:00",
   "headlines": [
-   "Researchers Looking For A Downed Jet On The Bottom Of Lake Superior Stumbled Upon A 146-Year-Old Shipwreck Instead",
    "Historic Shipwreck Perfectly Preserved After 150 Years Under Lake Superior",
    "NY Times: Sunken Schooner Found Intact and Upright at Lake Superior (Video)",
    "This 19th century schooner was one of Lake Superior’s oldest unsolved shipwrecks",
    "146-Year-Old Sunken Ship Found Nearly Intact in Lake Superior",
-   "A ship carrying 268 Nash cars sank in Lake Michigan in 1929, and the cars are still inside its hull on th"
+   "A ship carrying 268 Nash cars sank in Lake Michigan in 1929, and the cars are still inside its hull on th",
+   "Researchers Find ‘Totally Intact’ Shipwreck in Lake Superior During Search for Missing Air Force Jet"
   ],
   "hot": "lake-superior-wreck-discovery-19th-century",
-  "last_seen": "2026-12-26T05:41:06+00:00",
+  "last_seen": "2026-12-31T00:54:46+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPMl83VDdOU1c4Tnk1d3VPMXJRU21PSWtnenNDeUFCX3JQbTF6S1dTUk8zSlMzd01vOU02T3dzdkMtQ21ESVBBbVRLdHlLZ2RiSzZ6WVVZdjRHVjNKUUhoV1RBUzJuc1RlaGVEckNjNUpFTGxtVzhvSlBIclVCelhJMVlNMEdHRTJxV0RzTjloOU1SenFRbjN1SFMxT3J1b1Q1djRNYlpMS0Y1RjNPWm1zcWlCT2s1aDMxX2hERWlnQXhfNGd6elhLV0RGRlU2RGZQbzlRUGg0ZXBlNkV5OGF2dzd1NkFMSVcwNktNT2ZfMDV6MlE5d3F5OG5BNXdZdzFSWGRiQ0s3czctcl9PNUxXbTdhUzQ4VzRoYXZCT01BWWjSAaYCQVVfeXFMTVQ4U0h5X0RFWjhBdnZXVEE5S3BUMHhWUGtPZzhZN3A1U0VfZV9wcUpaWHhsRVpPOHhCY3BBZmtsQ2g4VHFfa3ZhWDJVY2laX2x3OW1kdG82SEFGSXpVVHBza3lPY2VIVDhRODhUekF6MlBYbDZnZ0RrU2ZvOS1tVVVieDRVTTRCVW9fcXFydGlWemd0MGtOcFlTS3lrUmV1dGNiNUQxa0xqb21TMzg1aWJfelRyQmhNcXR5czRXT0phdmZ3TVBiRUVwVDZGN3YwWXh1T3Z5bmZtVjJDRDd1TmlZVEkxS01LR0JSMUUtMFNmQ1owRWUwYi1SZ3htTXQ0YnR5TjNHWmlLWWxZTTJBVWREZmpRakJZSzBXUW03UUlGZUo1QkJ3?oc=5",
-   "published": "2026-12-25T18:10:00+00:00",
-   "title": "A ship carrying 268 Nash cars sank in Lake Michigan in 1929, and the cars are still inside its hull on th"
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPR2w5ZFFpNVhjX0lHMDFtNS1KT2hUT1JQMzFvV2c1VEhNcnRDRlhZbEUwNGk2aGp3R2JDbmdEYmd2VXZOcjlNSXRISWpEYmxLYXRPS3J1N3FaNGg3RFBocW1tckRfdVRZeHJlWHBiRm1WdThMb2puVjEwVW80aUkzUVdjdlVmY29DcWFGWEhrZVE3WE1vcFE4WkN0anRGMWEwNkh5U2pCMnVOYTUwdTVxUE5DeTl0dzR3YnBmM01WV0JZNTE5RDNJNVY0UW5ZYkdJSjlKcDJnWVhQQQ?oc=5",
+   "published": "2026-12-31T00:43:11+00:00",
+   "title": "Researchers Find ‘Totally Intact’ Shipwreck in Lake Superior During Search for Missing Air Force Jet"
   },
   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcTRiZmpuUVBSbWJ1TmNUc2pZRUFsMno2WVRudDB5RmVoLVNPeDN4WU43YV9EdTFJd2hOR1pfVnE4SHFjeEFuUGlkS3o4OVZlQmR1S2M4RDJUSVA1dkFwWmp4eXY1QkZuNE5WX21tQkxYWE1CS0cxOS1YbDFucmM4NG9PdFlSSEhkaGNN?oc=5",
   "names": [],
   "one_line": "A ship that sank in Lake Superior in 1880 has been found intact and upright.",
   "recent": [
    {
-    "published": "2026-12-25T18:10:00+00:00",
-    "source": "The Times of India",
+    "published": "2026-12-31T00:43:11+00:00",
+    "source": "Breitbart",
     "trade": false
    }
   ],
@@ -5931,7 +6153,8 @@
    "Loose Cannon",
    "Star Tribune",
    "Urban Milwaukee",
-   "The Times of India"
+   "The Times of India",
+   "Breitbart"
   ],
   "title": "Video: Ship That Sank in Lake Superior in 1880 Is Found Intact and Upright",
   "topic": "Lake Superior historic schooner found",
@@ -6365,15 +6588,15 @@
   "eff": 45,
   "first_seen": "2026-12-23T02:21:02+00:00",
   "headlines": [
-   "Puerto Aventuras police confirm dead man on second floor of building",
    "Diver found dead off Fairhaven after reported missing",
    "Person with abdominal pain in front of cafe in Sonora, Sonora CA",
    "Mum dies after New Ferry incident as family pay tribute to 'beautiful queen'",
    "Person experiencing chest pain at Old Wards Ferry Road, Sonora CA",
-   "Outdoor recreation deaths in Banff highest in 20 years"
+   "Outdoor recreation deaths in Banff highest in 20 years",
+   "Man conscious and breathing at North Magnolia Drive, Dolan Springs AZ"
   ],
   "hot": null,
-  "last_seen": "2026-12-31T00:35:15+00:00",
+  "last_seen": "2026-12-31T00:54:46+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbFBtLXNiRUFtZ2tNTENiVW1wMmcwbDlpZ2Q1b1FrWmV4cGxRY1VWR25tbndpdVpYMUF2TDlYX0x5d1lGTlRuSUZXMjl5Q3piQVZqY19WMTBoZ3hNWkxHNHFkMlZvaG02UDdmMDh6RHF4WEd4UXRwN2Y1T0ZuV0ozTkZ6ZUhubnhWdGc4VHk3dnFsQ1JDSDVVZTRQVVFwUXZnbTZtMGVPNUVSclRhZFdNNzV0X2paUWZNZG4yVg?oc=5",
    "published": "2026-12-30T22:04:06+00:00",
@@ -8578,6 +8801,41 @@
   "title": "Modesto, CA – One Killed in Multi-Vehicle Crash on Geer Road Near Fox RoadThe crash was reported at approximately 12:52 p.m. on Geer Road, just north of Fox Road, on December 25, 2026.\n\nStanislaus County, CA – A fatal collision involving a fuel tanker truck and two sedans was reported on Geer Road near Hughson Friday afternoon, according to CHP (https://www.chp.ca.gov/).\n\nThe crash was reported at approximately 12:52 p.m. on Geer Road, just north of Fox Road, on December 25, 2026.\n\nInitial California Highway Patrol dispatch reports described a silver Honda four-door sedan, a red sedan, and a fuel tanker involved in the collision. Multiple injuries were reported.\n\nThe tanker truck remained upright on the right-hand side of the roadway, but its trailer was positioned sideways relative to the cab. The tanker and a Nissan Sentra involved in the crash sustained major damage. A nearby utility pole was also reported completely sheared.\n\nEmergency responders requested a hard road closure while",
   "topic": "Tanker bicycle collision",
   "us": true
+ },
+ "pomeroon-river-boat-collision": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-31T00:54:46+00:00",
+  "brk_score": 55,
+  "first_seen": "2026-12-31T00:54:46+00:00",
+  "headlines": [
+   "Teen missing, two men injured after boats collide in Pomeroon River"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-31T00:54:46+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVmZndmw0ck9hWDR6dDF0SkhtcVVSdEx4NEFDbGdCb0tNeE1YeHFrQmFxUHlYQkhNN2kyNFdOeTdvM0hSMzdTN21TRDQ4UzdIVU1ZZ045Q0lYT0dkYXFqSjkyM1hfa2dBcFkzeFRfTUdMWVd0WVQ0SlNrLTh2bVhCSnBicjZoS240QmtEN3ctX2ZkUEN5SUthZXRJQkhqajQ?oc=5",
+   "published": "2026-12-30T13:23:31+00:00",
+   "title": "Teen missing, two men injured after boats collide in Pomeroon River"
+  },
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVmZndmw0ck9hWDR6dDF0SkhtcVVSdEx4NEFDbGdCb0tNeE1YeHFrQmFxUHlYQkhNN2kyNFdOeTdvM0hSMzdTN21TRDQ4UzdIVU1ZZ045Q0lYT0dkYXFqSjkyM1hfa2dBcFkzeFRfTUdMWVd0WVQ0SlNrLTh2bVhCSnBicjZoS240QmtEN3ctX2ZkUEN5SUthZXRJQkhqajQ?oc=5",
+  "names": [],
+  "one_line": "A teenager is missing and two men are injured following a boat collision in the Pomeroon River.",
+  "recent": [
+   {
+    "published": "2026-12-30T13:23:31+00:00",
+    "source": "News Room Guyana",
+    "trade": false
+   }
+  ],
+  "score": 55,
+  "sources": [
+   "News Room Guyana"
+  ],
+  "title": "Teen missing, two men injured after boats collide in Pomeroon River",
+  "topic": "Pomeroon River collision",
+  "us": false
  },
  "port-tartus-dredging": {
   "alerted": null,
@@ -11373,6 +11631,68 @@
   "topic": "Toronto pedestrian collision",
   "us": false
  },
+ "tourist-boat-sinking-waves": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "first_seen": "2026-12-31T00:54:46+00:00",
+  "headlines": [
+   "Packed tourist speedboat sinks off holiday island after being battered by waves"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-31T00:54:46+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0zMC1TNUcyWmVmZzh2aFplYnRfekJWcjRQcGdQeUM5SzFBZ0RUS0N0SkQwYTlLSHVpRWFUSGcyVDF1bnMtanNCZTNqS1dvZkdWekNBS0dFTHlpQnp3MThaTzZTempmTTRjYnpiSVNOVDBwTlFadm8tM0N1NA?oc=5",
+   "published": "2026-12-30T09:31:27+00:00",
+   "title": "Packed tourist speedboat sinks off holiday island after being battered by waves"
+  },
+  "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0zMC1TNUcyWmVmZzh2aFplYnRfekJWcjRQcGdQeUM5SzFBZ0RUS0N0SkQwYTlLSHVpRWFUSGcyVDF1bnMtanNCZTNqS1dvZkdWekNBS0dFTHlpQnp3MThaTzZTempmTTRjYnpiSVNOVDBwTlFadm8tM0N1NA?oc=5",
+  "names": [],
+  "one_line": "A tourist speedboat sank after being battered by waves.",
+  "recent": [],
+  "score": 50,
+  "sources": [
+   "The Sun"
+  ],
+  "title": "Packed tourist speedboat sinks off holiday island after being battered by waves",
+  "topic": "Tourist boat sinking",
+  "us": false
+ },
+ "tunisia-migrant-boat-sinking": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-31T00:54:46+00:00",
+  "brk_score": 55,
+  "first_seen": "2026-12-31T00:54:46+00:00",
+  "headlines": [
+   "Over 25 migrants missing, feared drowned after boat hits abandoned oil platform off Tunisia, says sea-watch"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-31T00:54:46+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOUkdaM2tQeWY5ZFBkaHIyaVZWUmZjOHh6eGNfdEtMLUdMeDczbmNDVzZmOGh4QUZEczFSWldDZndSV3dkemR4R0VVS1VwckZ3OXI4WWpoQmt0VnltQkZXZUMtcy1RMWZQOHhrVjBmR1o2TlhPdHIzNHZ5N1pNYXJpaU1OWXlyQ3hJby11NEpyV25tc3VjQnJXYXBwMUhzYW1uMGdnRmhzTEh4aFhydWRQOFAwZk40TnRqbFdEcTF0TGlPSm9RRjhqcmNTSGFjMlJBN3MyM1Zn?oc=5",
+   "published": "2026-12-31T00:40:59+00:00",
+   "title": "Over 25 migrants missing, feared drowned after boat hits abandoned oil platform off Tunisia, says sea-watch"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOUkdaM2tQeWY5ZFBkaHIyaVZWUmZjOHh6eGNfdEtMLUdMeDczbmNDVzZmOGh4QUZEczFSWldDZndSV3dkemR4R0VVS1VwckZ3OXI4WWpoQmt0VnltQkZXZUMtcy1RMWZQOHhrVjBmR1o2TlhPdHIzNHZ5N1pNYXJpaU1OWXlyQ3hJby11NEpyV25tc3VjQnJXYXBwMUhzYW1uMGdnRmhzTEh4aFhydWRQOFAwZk40TnRqbFdEcTF0TGlPSm9RRjhqcmNTSGFjMlJBN3MyM1Zn?oc=5",
+  "names": [],
+  "one_line": "Over 25 migrants are missing after their boat struck an abandoned oil platform off the coast of Tunisia.",
+  "recent": [
+   {
+    "published": "2026-12-31T00:40:59+00:00",
+    "source": "Business Upturn",
+    "trade": false
+   }
+  ],
+  "score": 55,
+  "sources": [
+   "Business Upturn"
+  ],
+  "title": "Over 25 migrants missing, feared drowned after boat hits abandoned oil platform off Tunisia, says sea-watch",
+  "topic": "Tunisia migrant boat sinking",
+  "us": false
+ },
  "turkish-port-ban": {
   "alerted": null,
   "big_sent": false,
@@ -12418,6 +12738,41 @@
   ],
   "title": "Jackknifed semi crash causes holiday travel delays in Woodland",
   "topic": "Jackknifed semi crash",
+  "us": true
+ },
+ "wvdoh-truck-wreck": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2026-12-31T00:54:46+00:00",
+  "brk_score": 20,
+  "first_seen": "2026-12-31T00:54:46+00:00",
+  "headlines": [
+   "WVDOH plow truck recovered after wreck on US 33 east of Elkins"
+  ],
+  "hot": null,
+  "last_seen": "2026-12-31T00:54:46+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUmlZSzlFRU9QLXZLQnlWR18zeFZERzcwak82ZVlsQUtMaldaNTdfSnVJZVJuRnd3M0FmZjU3ZlhjSXhHNV9LTFJRS19QdnFBa3FpYXpDSVdqMkxMd183LURzZ2FuYW9FYkxxV0ZuUk1mRGRudWFrUEtzZjlybFpvZEE5a3pCVTVqRVZr0gGQAUFVX3lxTE9tN0ZacVAwNGN4T2hkMXRlZXRSQnpJcW1Tcml4Z2JFcmJEVmdEZXpJQkJ5d3Q5RkJmLVJSRjBPQXVmcnFJd2NfQ1gteGJfMHNzbG1IbEprd0JyNFpLUEdkU1FTb3hvM3Q0VXNzYVJIQ3FCd1NsSkRCOFU2bXk3dHZfSXFkY25MT2pCMzhJSWhxdA?oc=5",
+   "published": "2026-12-30T23:28:41+00:00",
+   "title": "WVDOH plow truck recovered after wreck on US 33 east of Elkins"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUmlZSzlFRU9QLXZLQnlWR18zeFZERzcwak82ZVlsQUtMaldaNTdfSnVJZVJuRnd3M0FmZjU3ZlhjSXhHNV9LTFJRS19QdnFBa3FpYXpDSVdqMkxMd183LURzZ2FuYW9FYkxxV0ZuUk1mRGRudWFrUEtzZjlybFpvZEE5a3pCVTVqRVZr0gGQAUFVX3lxTE9tN0ZacVAwNGN4T2hkMXRlZXRSQnpJcW1Tcml4Z2JFcmJEVmdEZXpJQkJ5d3Q5RkJmLVJSRjBPQXVmcnFJd2NfQ1gteGJfMHNzbG1IbEprd0JyNFpLUEdkU1FTb3hvM3Q0VXNzYVJIQ3FCd1NsSkRCOFU2bXk3dHZfSXFkY25MT2pCMzhJSWhxdA?oc=5",
+  "names": [],
+  "one_line": "A West Virginia Department of Highways plow truck was recovered after a wreck on US 33.",
+  "recent": [
+   {
+    "published": "2026-12-30T23:28:41+00:00",
+    "source": "WBOY.com",
+    "trade": false
+   }
+  ],
+  "score": 20,
+  "sources": [
+   "WBOY.com"
+  ],
+  "title": "WVDOH plow truck recovered after wreck on US 33 east of Elkins",
+  "topic": "WVDOH truck recovery",
   "us": true
  },
  "yacht-fire-sinking-holiday": {
