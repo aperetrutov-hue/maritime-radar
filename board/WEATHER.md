@@ -1,10 +1,10 @@
-# News board — Fri 01 Jan 05:02 Vilnius
+# News board — Fri 01 Jan 05:31 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## WEATHER
-- **100** 🇺🇸 🎥 **Sierra Nevada blizzard** — A massive blizzard hits the Sierra Nevada with forecasts of up to 10 feet of snow.
-  - Angle: Donner Pass blizzard: 10 feet of snow forecasted · Show: blizzard conditions · Next: storm cleanup and travel reopening
+- **100** 🇺🇸 🎥 **Sierra Nevada blizzard** — A massive Sierra Nevada blizzard is forecasted to dump 10 feet of snow, causing travel hazards and flood risks in California.
+  - Angle: 10 feet of snow: Sierra Nevada blizzard creates dangerous travel conditions · Show: blizzard footage · Next: storm landfall
   - 9 outlets · first report 43 h ago · YT best: ABC7 Chicago 77K in 4.2h · [news](https://youtu.be/oDigSQYJII0)
 - **94** 🇺🇸 🎥 **California winter storm flooding** — Heavy rain and flooding hit California during New Year's celebrations.
   - Angle: California New Year's storm brings dangerous flooding · Show: flooded freeway video · Next: storm dissipation
@@ -15,18 +15,18 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **94** 🇺🇸 🎥 **California winter storm** — A major winter storm in California has caused widespread power outages and forced the cancellation of New Year's parades.
   - Angle: California storm forces New Year parade cancellation and leaves thousands without power · Show: flooding and storm damage · Next: Storm impact assessment
   - 2 outlets · first report 16 h ago · YT best: WXChasing 527K in 17.9h · [news](https://news.google.com/rss/articles/CBMixwFBVV95cUxNZ0ZTRDJ0Q2VLOGpXMEV1RWlScG1pUGt2TXlpMFdJYnZQRm8zMUVpOG9hM0lDaHAxWDFvd19oaDNDSW9jd2MwNG1zZVYtSTlDYmNtNFJUYm5BaUwzM0hCMUZkd05jZmVWZ3FVMDZRanJQdmJ4NVVzOEZFeXA5ajdpei1oVi1ZazBPZzlCRi02bk5nUnR2TTBQTEJOTEluU1NSenpZVjV0XzltTjBseHcxMVlHVVUwSjF6bTZfNHAwWE1QNmdZaG04?oc=5)
+- **94** 🇺🇸 🎥 **California winter storm** — A massive winter storm brings blizzard conditions to the Sierra Nevada and flooding to Southern California, forcing evacuations and parade cancellations.
+  - Angle: California Storm: Tornado and Blizzard Conditions Hit SoCal · Show: storm chaser footage · Next: Flood damage assessments
+  - 10 outlets · first report 22 h ago · YT best: ABC7 Chicago 77K in 4.2h · [news](https://news.google.com/rss/articles/CBMifEFVX3lxTE92NVQ0T2ZBek5lYnNxOXotakZkVkt5cmZlVnFtZFFrZVE5dFl2Ym1lWV9uS0dfNWNsMWpqZUcwU2diWnJ2SnFZSDNEM1ozZng5dEgtdlk5X3BfY2loa0JXY044OEFiMnU0Zjhsa2NxOTlRVUZ4MTBUdWZNUTU?oc=5)
 - **88** 🇺🇸 🎥 **Southern California flooding** — An atmospheric river storm has triggered widespread flooding and evacuations across Southern California.
   - Angle: Atmospheric river triggers flooding and evacuations in SoCal · Show: flooding footage
-  - 3 outlets · first report 5 h ago · YT best: ABC10 16K in 3.4h · [news](https://news.google.com/rss/articles/CBMieEFVX3lxTE16YlVVY1dYOVREZ0dnSk92X0hMOHFMbEZXMVhkWDBoUGl4MWY3UmtJT3I5MEFjdzdFRVJhTXhHVkxkZTFLY0VDOXlJeng2bExzOTNKOGp5eDJ4M0hDX2pIZ1JEbk5UVFBiOVp4ZGhSZVlYZWRxWUJMSw?oc=5)
-- **88** 🇺🇸 🎥 **California winter storm** — A massive winter storm has brought blizzard conditions to the mountains and flooding to Southern California.
-  - Angle: Massive winter storm slams California with blizzard and flood conditions · Show: blizzard and flood footage · Next: storm damage assessment
-  - 10 outlets · first report 22 h ago · YT best: ABC7 Chicago 77K in 4.2h · [news](https://news.google.com/rss/articles/CBMifEFVX3lxTE92NVQ0T2ZBek5lYnNxOXotakZkVkt5cmZlVnFtZFFrZVE5dFl2Ym1lWV9uS0dfNWNsMWpqZUcwU2diWnJ2SnFZSDNEM1ozZng5dEgtdlk5X3BfY2loa0JXY044OEFiMnU0Zjhsa2NxOTlRVUZ4MTBUdWZNUTU?oc=5)
+  - 3 outlets · first report 6 h ago · YT best: ABC10 16K in 3.4h · [news](https://news.google.com/rss/articles/CBMieEFVX3lxTE16YlVVY1dYOVREZ0dnSk92X0hMOHFMbEZXMVhkWDBoUGl4MWY3UmtJT3I5MEFjdzdFRVJhTXhHVkxkZTFLY0VDOXlJeng2bExzOTNKOGp5eDJ4M0hDX2pIZ1JEbk5UVFBiOVp4ZGhSZVlYZWRxWUJMSw?oc=5)
 - **88** 🇺🇸 🎥 **Lake Tahoe blizzard conditions** — Blizzard conditions bring whiteout and several feet of snow to Lake Tahoe.
   - Angle: Lake Tahoe buried: 10 feet of snow in massive blizzard · Show: blizzard whiteout footage
-  - 0 outlets · first report 5 h ago · YT best: ABC7 Chicago 89K in 4.7h · [news](https://youtu.be/zYLaHeGVFkQ)
+  - 0 outlets · first report 6 h ago · YT best: ABC7 Chicago 89K in 4.7h · [news](https://youtu.be/zYLaHeGVFkQ)
 - **88** 🇺🇸 🎥 🟢 open field **Winter storm Tahoe Jackson Hole** — Winter storms bring up to 11 feet of snow and 80 mph gusts to Lake Tahoe and Jackson Hole, forcing New Year's Eve cancellations.
   - Angle: 11 Feet of Snow: Winter Storms Devastate New Year's Plans · Show: blizzard footage · Next: storm cleanup and damage reports
-  - 3 outlets · first report 14 h ago · YT best: Connor Croff 1.2M in 10.8h · [news](https://blog.palisadestahoe.com/operations/december-29-operations-update/)
+  - 3 outlets · first report 15 h ago · YT best: Connor Croff 1.2M in 10.8h · [news](https://blog.palisadestahoe.com/operations/december-29-operations-update/)
 - **84** 🇺🇸 🎥 **Northern California winter storm** — A powerful winter storm brought blizzard conditions and flash flooding to Northern California, leaving thousands without power.
   - Angle: Deadly Blizzard Hits Northern California: Thousands Without Power · Show: blizzard conditions, flooding · Next: storm dissipation
   - 3 outlets · first report 37 h ago · YT best: WXChasing 1.4M in 5.5h · [news](https://www.kcra.com/article/northern-california-storm-rain-wind-snow-december-2026/74803287)
@@ -38,13 +38,13 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 2 outlets · first report 16 h ago · YT best: ABC10 16K in 3.4h · [news](https://news.google.com/rss/articles/CBMixwFBVV95cUxNZ0ZTRDJ0Q2VLOGpXMEV1RWlScG1pUGt2TXlpMFdJYnZQRm8zMUVpOG9hM0lDaHAxWDFvd19oaDNDSW9jd2MwNG1zZVYtSTlDYmNtNFJUYm5BaUwzM0hCMUZkd05jZmVWZ3FVMDZRanJQdmJ4NVVzOEZFeXA5ajdpei1oVi1ZazBPZzlCRi02bk5nUnR2TTBQTEJOTEluU1NSenpZVjV0XzltTjBseHcxMVlHVVUwSjF6bTZfNHAwWE1QNmdZaG04?oc=5)
 - **78** 🇺🇸 🎥 **Bay Area storm flooding** — A powerful storm has caused widespread flash flooding, road closures, and power outages across the San Francisco Bay Area.
   - Angle: Bay Area Storm: Widespread Flooding and Power Outages · Show: flooding and rescues
-  - 3 outlets · first report 43 h ago · YT best: ABC7 News Bay Area 82K in 5.3h · [news](https://www.ktvu.com/live-blog/news/bay-area-storm-updates-san-francisco-streets-close-because-flooding)
+  - 3 outlets · first report 44 h ago · YT best: ABC7 News Bay Area 82K in 5.3h · [news](https://www.ktvu.com/live-blog/news/bay-area-storm-updates-san-francisco-streets-close-because-flooding)
 - **72** 🇺🇸 🎥 **Altadena tornado** — The National Weather Service has confirmed that a tornado touched down in Altadena, California, causing damage including flipping an RV.
   - Angle: NWS confirms tornado touched down in Altadena, California · Show: tornado damage · Next: Damage assessment report
   - 7 outlets · first report 4 h ago · [news](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1YMzFyZzY0Um9wd05HSzM4ckFZNV9yUmZIWHJVVjZtbDNaQmViMDUweklUY05EN0NLWFhGTkxWNTZpSWROaEI3NkJGZ1dRV0o5MndhUEZTdERiOEVRZzBFMnpGZXZ1SFdZ?oc=5)
 - **70** 🇺🇸 🎥 **california-bomb-cyclone-storm** — 
   - Angle: California Braces for Historic Bomb Cyclone: 6 Months of Rain in Days · Show: storm chaser footage · Next: landfall and flood damage reports
-  - 3 outlets · first report 46 h ago · YT best: StormCat5 3K in 1.9h · [news](https://weather.com/2026/12/29/forecast/regional/wet-new-year-california-pacific-storms-sierra-snow)
+  - 3 outlets · first report 47 h ago · YT best: StormCat5 3K in 1.9h · [news](https://weather.com/2026/12/29/forecast/regional/wet-new-year-california-pacific-storms-sierra-snow)
 - **66** 🇺🇸 📹 **Altadena possible tornado** — The National Weather Service is investigating a possible tornado in Altadena after an RV was flipped by high winds.
   - Angle: NWS investigates possible tornado after RV flips in Altadena · Show: storm damage · Next: NWS damage assessment report
   - 9 outlets · first report 5 h ago · [news](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1YMzFyZzY0Um9wd05HSzM4ckFZNV9yUmZIWHJVVjZtbDNaQmViMDUweklUY05EN0NLWFhGTkxWNTZpSWROaEI3NkJGZ1dRV0o5MndhUEZTdERiOEVRZzBFMnpGZXZ1SFdZ?oc=5)
@@ -56,19 +56,22 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 11 outlets · first report 33 h ago · YT best: WSET ABC 13 5K in 44.5h · [news](https://news.google.com/rss/articles/CBMiywFBVV95cUxPQzcySTd6OGNGYmFEelRYRWp6dnNtT0xhNlQ1RWFZZTVwTmxuSXFqTlNhbV9raHBRRDRpTnpPZWdqWkM4dkM3MU1rNVNXenVONVlmYS1QMTNoTkpqQnpuQmZLamFTWTV4c0c3VUtMZ3Z3Z2h6VEVUNHJkN0FFcmhTdFJBdDlhRUhZbHhqeHg1cG5RaUtaM3JtWUp3VDFGSEwtelgzOGVtSkRtdXlSMThtRnU1NjBOaFNNMFh4RGtObE1Ja1piVG1USW8tOA?oc=5)
 - **62** 🇺🇸 📹 **East Coast nor'easter power outages** — Thousands of residents in Massachusetts and Virginia remain without power days after a deadly nor'easter.
   - Angle: Thousands remain without power days after deadly East Coast nor'easter · Show: storm aftermath
-  - 8 outlets · first report 33 h ago · YT best: Firstpost 12K in 14.8h · [news](https://news.google.com/rss/articles/CBMinwFBVV95cUxOREJONzJ1ZkJjSDZ5cDh4ZkNwSFJXTk8zQjVLWmZHQ3ZmZExEYXJscFcySUtFcVpLTmI0OFFoN3ViSHVYc1NiRVFTUDB6Rk81Y3dZZlJCRTN3NkdjZTlkVWdPb3Q4MU9RUHdCZWw2MGpaaV9fVGdLSDhDTGZHTVJlamJvUTEtZi11QkVXTHFSSHlxQ2N6NTVDRU5CcFFjamc?oc=5)
+  - 8 outlets · first report 34 h ago · YT best: Firstpost 12K in 14.8h · [news](https://news.google.com/rss/articles/CBMinwFBVV95cUxOREJONzJ1ZkJjSDZ5cDh4ZkNwSFJXTk8zQjVLWmZHQ3ZmZExEYXJscFcySUtFcVpLTmI0OFFoN3ViSHVYc1NiRVFTUDB6Rk81Y3dZZlJCRTN3NkdjZTlkVWdPb3Q4MU9RUHdCZWw2MGpaaV9fVGdLSDhDTGZHTVJlamJvUTEtZi11QkVXTHFSSHlxQ2N6NTVDRU5CcFFjamc?oc=5)
 - **60** 🇺🇸 📹 **Essex County power outages after storm** — Thousands remain without power in Essex County following Monday's severe storm.
   - Angle: Thousands Without Power in Essex County Following Severe Storm · Show: downed power lines · Next: Power restoration updates
-  - 2 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMiigFBVV95cUxOQ1p1S1hKQkIwTXVXVEZnWjhWX1hFUmJiVGM0WHJtMnRTNGdwQm1HaGxBYkhaSkdRSE82THdXVU5MUDM0NVp6aWozNTNuUGtPdy1xTHUxSFpMeUhlZ2pJZEs1bVFpOHlMRzBCejl2QkxUOFRhVHdCZFk4ZFlvT0l1dllyMFFPOUZkU2c?oc=5)
+  - 2 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMiigFBVV95cUxOQ1p1S1hKQkIwTXVXVEZnWjhWX1hFUmJiVGM0WHJtMnRTNGdwQm1HaGxBYkhaSkdRSE82THdXVU5MUDM0NVp6aWozNTNuUGtPdy1xTHUxSFpMeUhlZ2pJZEs1bVFpOHlMRzBCejl2QkxUOFRhVHdCZFk4ZFlvT0l1dllyMFFPOUZkU2c?oc=5)
 - **60** 🇺🇸 📹 **West Virginia winter storm** — Over 27,000 customers remain without power in West Virginia following a severe winter storm.
   - Angle: West Virginia storm: 27,000 remain without power · Show: storm aftermath · Next: power restoration update
-  - 2 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMiywFBVV95cUxPQzcySTd6OGNGYmFEelRYRWp6dnNtT0xhNlQ1RWFZZTVwTmxuSXFqTlNhbV9raHBRRDRpTnpPZWdqWkM4dkM3MU1rNVNXenVONVlmYS1QMTNoTkpqQnpuQmZLamFTWTV4c0c3VUtMZ3Z3Z2h6VEVUNHJkN0FFcmhTdFJBdDlhRUhZbHhqeHg1cG5RaUtaM3JtWUp3VDFGSEwtelgzOGVtSkRtdXlSMThtRnU1NjBOaFNNMFh4RGtObE1Ja1piVG1USW8tOA?oc=5)
+  - 2 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMiywFBVV95cUxPQzcySTd6OGNGYmFEelRYRWp6dnNtT0xhNlQ1RWFZZTVwTmxuSXFqTlNhbV9raHBRRDRpTnpPZWdqWkM4dkM3MU1rNVNXenVONVlmYS1QMTNoTkpqQnpuQmZLamFTWTV4c0c3VUtMZ3Z3Z2h6VEVUNHJkN0FFcmhTdFJBdDlhRUhZbHhqeHg1cG5RaUtaM3JtWUp3VDFGSEwtelgzOGVtSkRtdXlSMThtRnU1NjBOaFNNMFh4RGtObE1Ja1piVG1USW8tOA?oc=5)
 - **60** 🇺🇸 📹 **West Virginia winter storm outages** — More than 27,000 customers remain without power in West Virginia following a winter storm, with the National Guard deployed to assist.
   - Angle: Over 27,000 without power in West Virginia after winter storm · Show: storm damage · Next: Power restoration update
-  - 2 outlets · first report 24 h ago · YT best: WSET ABC 13 5K in 41.1h · [news](https://news.google.com/rss/articles/CBMiywFBVV95cUxPQzcySTd6OGNGYmFEelRYRWp6dnNtT0xhNlQ1RWFZZTVwTmxuSXFqTlNhbV9raHBRRDRpTnpPZWdqWkM4dkM3MU1rNVNXenVONVlmYS1QMTNoTkpqQnpuQmZLamFTWTV4c0c3VUtMZ3Z3Z2h6VEVUNHJkN0FFcmhTdFJBdDlhRUhZbHhqeHg1cG5RaUtaM3JtWUp3VDFGSEwtelgzOGVtSkRtdXlSMThtRnU1NjBOaFNNMFh4RGtObE1Ja1piVG1USW8tOA?oc=5)
+  - 2 outlets · first report 25 h ago · YT best: WSET ABC 13 5K in 41.1h · [news](https://news.google.com/rss/articles/CBMiywFBVV95cUxPQzcySTd6OGNGYmFEelRYRWp6dnNtT0xhNlQ1RWFZZTVwTmxuSXFqTlNhbV9raHBRRDRpTnpPZWdqWkM4dkM3MU1rNVNXenVONVlmYS1QMTNoTkpqQnpuQmZLamFTWTV4c0c3VUtMZ3Z3Z2h6VEVUNHJkN0FFcmhTdFJBdDlhRUhZbHhqeHg1cG5RaUtaM3JtWUp3VDFGSEwtelgzOGVtSkRtdXlSMThtRnU1NjBOaFNNMFh4RGtObE1Ja1piVG1USW8tOA?oc=5)
+- **60** 🇺🇸 📹 **West Virginia power outages** — More than 27,000 customers remain without power in West Virginia nearly four days after a major winter storm.
+  - Angle: 27,000 Still Without Power in West Virginia Days After Winter Storm · Show: storm aftermath · Next: Power restoration update
+  - 3 outlets · first report 14 h ago · [news](https://news.google.com/rss/articles/CBMixwFBVV95cUxPTmU1WFh3SFpSeWd6LTlLeWpzeTVqTHRwSk5uSWplSUttTW9UT2NUVDE2X05Eb2xTQnI2ZVh4VnE2VGM2SjJzQ1NEUmU5S2pnSS1OeXpuRnI4bTJkZkRJcEdaTGhMWlduNXI5UzJlSUxsLUVTdks4a2xvTmI1MVJCN05zeFdjOEp2cHpEYmRGN3FkaEdUN1Q1b0ZWajk5ZU0yc0JyLVlxYjFnclJfMWJUbXBwanBpWTl3cHpSNzYxTi13aWNaa0RR?oc=5)
 - **56** 🇺🇸 📹 **SLO County storm** — Thousands of residents are without power as a strong storm pummels San Luis Obispo County.
   - Angle: Thousands without power as storm hits SLO County · Show: storm aftermath · Next: power restoration update
-  - 2 outlets · first report 34 h ago · [news](https://news.google.com/rss/articles/CBMieEFVX3lxTE1ZQ042NXVEN1QyZ3BaamZ2bnJJTFlRR3dGQWppV2gyUWxqLXBkbEd2aDc2cUVMbDJvQm4zVkk3UWJnMzVxNVlrOXBfSGY1ZlFPMHRtR25TRmUxYmdCRC1RZWFycUdSWDRzaDZ6R0Jrcm1yS3d3X3JrRtIBeEFVX3lxTFBRVTVjRFY0a1cweng2SE9rMHBfbjFwS3VmTmxiNzV1RDZlcmR5WVNfb2lZaXJVUFVkV1UyRl81c21iT2tFTGw2RW9TZnZjNGJaNGY1Wm5GUmRLak5jRUVCZG94NlFWUGFta3hwRHE1QVo2N2d0ZVB1aQ?oc=5)
+  - 2 outlets · first report 35 h ago · [news](https://news.google.com/rss/articles/CBMieEFVX3lxTE1ZQ042NXVEN1QyZ3BaamZ2bnJJTFlRR3dGQWppV2gyUWxqLXBkbEd2aDc2cUVMbDJvQm4zVkk3UWJnMzVxNVlrOXBfSGY1ZlFPMHRtR25TRmUxYmdCRC1RZWFycUdSWDRzaDZ6R0Jrcm1yS3d3X3JrRtIBeEFVX3lxTFBRVTVjRFY0a1cweng2SE9rMHBfbjFwS3VmTmxiNzV1RDZlcmR5WVNfb2lZaXJVUFVkV1UyRl81c21iT2tFTGw2RW9TZnZjNGJaNGY1Wm5GUmRLak5jRUVCZG94NlFWUGFta3hwRHE1QVo2N2d0ZVB1aQ?oc=5)
 - **49** 🇺🇸 **Nor'easter power restoration** — Power has been restored to nearly all customers in Connecticut and Maine following the recent nor'easter.
   - Angle: Power restored to most customers after nor'easter · Show: utility crews
   - 2 outlets · first report 18 h ago · [news](https://news.google.com/rss/articles/CBMihgFBVV95cUxPZ2FWd3piVmJSZ0FteGV3em8tT3cwQjlRWnF4U3JDYUkzalZQaHhuQTg0ODRQUU9LczY2NnFWUXo5MHhQcWNQNGxkZjhLSUQxbzZlVjF3dGZheXlQNXFrWDdPUlRvWC0wZkZOWHE0eFJmanllYmxyQWtSa3A0T3U2OVRQLWVlZw?oc=5)
