@@ -1,5 +1,5 @@
 {
- "ai_calls": 149,
+ "ai_calls": 150,
  "alerts": [],
  "blocked": [
   {
@@ -1479,6 +1479,34 @@
    "story": "murray-river-boat-capsizing",
    "title": "Jarman Impey’s mum Felicia Thomas remembers son as ‘big-hearted free spirit’ after tragic death",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "kashmir-avalanche",
+   "title": "Avalanche in Indian Kashmir kills at least 65, deputy chief minister says",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "porpoise-rescue",
+   "title": "Four divers brave freezing temperatures to carry stranded 110-pound porpoise back to sea",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "orange-county-crash",
+   "title": "One Dead in Orange County Crash on N Powers Drive After Wednesday Night Wreck",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "glass-eel-smuggling",
+   "title": "Two Men Received Prison Sentences in 2024 for Smuggling Glass Eels From Puerto Rico",
+   "us": true
   }
  ],
  "morning_sent": true,

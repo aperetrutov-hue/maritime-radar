@@ -3915,6 +3915,39 @@
   "topic": "Port car fire",
   "us": false
  },
+ "glass-eel-smuggling": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2027-01-01T11:55:26+00:00",
+  "headlines": [
+   "Two Men Received Prison Sentences in 2024 for Smuggling Glass Eels From Puerto Rico"
+  ],
+  "hot": null,
+  "last_seen": "2027-01-01T11:55:26+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUmg4UnhtNmxqaEZ6VjhGUTZVclotODRkUkN0N01VbF9LemlqdnFzUk1ZZl9rblpuQUJoUlo5VC02S29sLV83TlI1a0R1UmxRLTItRDc1V1Nua2IwaW4wNnB3ZUhlVDlwek5pU0wxdEgyNnFYS3htdG1ORW40YngxUzdNRnozel91blROZFljSGlBUkIyaHliN3pyajNYbS15TzUtSzB5cGh3MGFQZWJ4Zjc4Rm1EVWZfU0EtVDhoeHE2QQ?oc=5",
+   "published": "2027-01-01T11:39:03+00:00",
+   "title": "Two Men Received Prison Sentences in 2024 for Smuggling Glass Eels From Puerto Rico"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUmg4UnhtNmxqaEZ6VjhGUTZVclotODRkUkN0N01VbF9LemlqdnFzUk1ZZl9rblpuQUJoUlo5VC02S29sLV83TlI1a0R1UmxRLTItRDc1V1Nua2IwaW4wNnB3ZUhlVDlwek5pU0wxdEgyNnFYS3htdG1ORW40YngxUzdNRnozel91blROZFljSGlBUkIyaHliN3pyajNYbS15TzUtSzB5cGh3MGFQZWJ4Zjc4Rm1EVWZfU0EtVDhoeHE2QQ?oc=5",
+  "names": [],
+  "one_line": "Two men were sentenced for smuggling glass eels from Puerto Rico in 2024.",
+  "recent": [
+   {
+    "published": "2027-01-01T11:39:03+00:00",
+    "source": "Shockya",
+    "trade": false
+   }
+  ],
+  "score": 20,
+  "sources": [
+   "Shockya"
+  ],
+  "title": "Two Men Received Prison Sentences in 2024 for Smuggling Glass Eels From Puerto Rico",
+  "topic": "Glass eel smuggling case",
+  "us": true
+ },
  "gloucestershire-road-collision": {
   "alerted": null,
   "big_sent": false,
@@ -5447,6 +5480,33 @@
   "started": null,
   "title": "Tanker Kairos Breaks Anchor and Runs Aground Near Sozopol Amid Strong Winds and Rough Seas",
   "topic": "Kairos tanker grounding Sozopol",
+  "us": false
+ },
+ "kashmir-avalanche": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "first_seen": "2027-01-01T11:55:26+00:00",
+  "headlines": [
+   "Avalanche in Indian Kashmir kills at least 65, deputy chief minister says"
+  ],
+  "hot": null,
+  "last_seen": "2027-01-01T11:55:26+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTDg3cEJCU2NyNDlMZjJIaVhkZHRXT294Zm5GWUxqMXdWT256ZmVxZzlzMjlNc1VxZDBCRjBOTE9DRGY1VFlLeVFjTC1zdEVJRUtFNUcwU2JtVHhldTdYUHRNdks3ZUlFOHlBVUdkV3U4Rmw1STkyN25DQWhaX1IwY3FBekNiY25OWkt2T0R2V2FsN1pxVTU5a0NMWWdqQ2FlVElra2hIWDMxYWhmMVhIR2tpSmlsUzlOLWtKQWJVcDN2dEhiQkliR2ROOA?oc=5",
+   "published": "2026-12-31T15:50:39+00:00",
+   "title": "Avalanche in Indian Kashmir kills at least 65, deputy chief minister says"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTDg3cEJCU2NyNDlMZjJIaVhkZHRXT294Zm5GWUxqMXdWT256ZmVxZzlzMjlNc1VxZDBCRjBOTE9DRGY1VFlLeVFjTC1zdEVJRUtFNUcwU2JtVHhldTdYUHRNdks3ZUlFOHlBVUdkV3U4Rmw1STkyN25DQWhaX1IwY3FBekNiY25OWkt2T0R2V2FsN1pxVTU5a0NMWWdqQ2FlVElra2hIWDMxYWhmMVhIR2tpSmlsUzlOLWtKQWJVcDN2dEhiQkliR2ROOA?oc=5",
+  "names": [],
+  "one_line": "An avalanche in Indian Kashmir has resulted in at least 65 fatalities.",
+  "recent": [],
+  "score": 10,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Avalanche in Indian Kashmir kills at least 65, deputy chief minister says",
+  "topic": "Kashmir avalanche disaster",
   "us": false
  },
  "kayaker-rescue-australia": {
@@ -7874,6 +7934,33 @@
   "topic": "Oman vessel accident",
   "us": false
  },
+ "orange-county-crash": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "first_seen": "2027-01-01T11:55:26+00:00",
+  "headlines": [
+   "One Dead in Orange County Crash on N Powers Drive After Wednesday Night Wreck"
+  ],
+  "hot": null,
+  "last_seen": "2027-01-01T11:55:26+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZl9yaHhGNlFCeG9GV0VzSkhtUXh5aDZXcG9LUjZ0RlNNVXpjRnJyby1VR1pTYkdxUk5QYkN0TlMweGEyVWlIQVdVS3ZGWmRkNFoyeUVVTEZRMlJNQW10OFZud1hZWlU1UmdxcV9rNTRSaHNQQm45aXh2enhON1RObnRINGZGOFE5Y0w2bk82N0h0eE5YSmgtakV3RkJpUFJJelB1em4xTXlxSlJZX2pjdEZ5d19BTVRLYm16WUh0Yw?oc=5",
+   "published": "2026-12-31T21:19:37+00:00",
+   "title": "One Dead in Orange County Crash on N Powers Drive After Wednesday Night Wreck"
+  },
+  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZl9yaHhGNlFCeG9GV0VzSkhtUXh5aDZXcG9LUjZ0RlNNVXpjRnJyby1VR1pTYkdxUk5QYkN0TlMweGEyVWlIQVdVS3ZGWmRkNFoyeUVVTEZRMlJNQW10OFZud1hZWlU1UmdxcV9rNTRSaHNQQm45aXh2enhON1RObnRINGZGOFE5Y0w2bk82N0h0eE5YSmgtakV3RkJpUFJJelB1em4xTXlxSlJZX2pjdEZ5d19BTVRLYm16WUh0Yw?oc=5",
+  "names": [],
+  "one_line": "A fatal road accident occurred on N Powers Drive in Orange County.",
+  "recent": [],
+  "score": 15,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "One Dead in Orange County Crash on N Powers Drive After Wednesday Night Wreck",
+  "topic": "Orange County road crash",
+  "us": true
+ },
  "orca-ship-attack": {
   "alerted": null,
   "big_sent": false,
@@ -8366,6 +8453,39 @@
   ],
   "title": "Teen missing, two men injured after boats collide in Pomeroon River",
   "topic": "Pomeroon River collision",
+  "us": false
+ },
+ "porpoise-rescue": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2027-01-01T11:55:26+00:00",
+  "headlines": [
+   "Four divers brave freezing temperatures to carry stranded 110-pound porpoise back to sea"
+  ],
+  "hot": null,
+  "last_seen": "2027-01-01T11:55:26+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVUJRb3l0STJLOHVXMWpXUW1Nd0hua2ZPa1NvNmZueHgtR2JFQ0VpOGFvRGlrQlBoVEl4TU11TDE1RkJ6eTdXRndIaU9La3I2NnhwVE9USXloUTF1Yi0xdi1xWWJIcVBNSG9KVmhaa05WOUtnMjNKOUNHQVBYUjBTbGNlbUZCWXB4UkRB?oc=5",
+   "published": "2027-01-01T11:20:00+00:00",
+   "title": "Four divers brave freezing temperatures to carry stranded 110-pound porpoise back to sea"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVUJRb3l0STJLOHVXMWpXUW1Nd0hua2ZPa1NvNmZueHgtR2JFQ0VpOGFvRGlrQlBoVEl4TU11TDE1RkJ6eTdXRndIaU9La3I2NnhwVE9USXloUTF1Yi0xdi1xWWJIcVBNSG9KVmhaa05WOUtnMjNKOUNHQVBYUjBTbGNlbUZCWXB4UkRB?oc=5",
+  "names": [],
+  "one_line": "Divers rescued a stranded 110-pound porpoise by returning it to the sea.",
+  "recent": [
+   {
+    "published": "2027-01-01T11:20:00+00:00",
+    "source": "The Cool Down",
+    "trade": false
+   }
+  ],
+  "score": 25,
+  "sources": [
+   "The Cool Down"
+  ],
+  "title": "Four divers brave freezing temperatures to carry stranded 110-pound porpoise back to sea",
+  "topic": "Porpoise rescue operation",
   "us": false
  },
  "port-tartus-dredging": {
