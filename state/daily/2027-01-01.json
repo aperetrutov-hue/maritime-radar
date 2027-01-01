@@ -1,5 +1,5 @@
 {
- "ai_calls": 174,
+ "ai_calls": 175,
  "alerts": [],
  "blocked": [
   {
@@ -126,6 +126,11 @@
    "conf": 85,
    "reason": "Tanker attacks in the Middle East are typically linked to regional maritime conflict and shadow fleet activities.",
    "title": "New Tanker Attack Reported Off the Coast of Oman"
+  },
+  {
+   "conf": 70,
+   "reason": "Geopolitical trade disruption linked to global maritime shipping tensions.",
+   "title": "Chinese Cosco suspends operations at Panama Canal"
   }
  ],
  "items": [
