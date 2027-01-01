@@ -1,5 +1,5 @@
 {
- "ai_calls": 196,
+ "ai_calls": 198,
  "alerts": [],
  "blocked": [
   {
@@ -1883,6 +1883,34 @@
    "story": "schooner-roseway-water-ingress",
    "title": "Former owner says sinking of historic schooner in Rockland was preventable",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "jeju-tanker-spill",
+   "title": "Oil Cleanup Continues on Jeju Coast Despite Rough-Sea Advisory and Bad Weather",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "none",
+   "title": "Deadly crash closes CR-220 in Clay County",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "buzios-boat-accident",
+   "title": "Diógenes Vinicius: Boat Operator Blamed Widow & Nanny for Deadly Capsizing, Report",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "ancient-shipwreck-discovery",
+   "title": "BBC selected 2026's science discoveries: At the top is a 4,700-year-old shipwreck in Turkey",
+   "us": false
   }
  ],
  "morning_sent": true,
