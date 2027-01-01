@@ -1,5 +1,5 @@
 {
- "ai_calls": 213,
+ "ai_calls": 214,
  "alerts": [],
  "blocked": [
   {
@@ -1974,6 +1974,20 @@
    "story": "buzios-boat-accident",
    "title": "Sri Lanka Latest Breaking News and Headlines - Print Edition Aussie sportsman dies in boat tragedy",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "abandoned-boat-recovery",
+   "title": "Captain of boat being evicted by Charleston talks about ship’s nonprofit operations",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "billionaire-superyacht-lawsuit",
+   "title": "While Jeff Bezos needed a $75 million support yacht for his wife Lauren to land a helicopter, a mystery Swiss billionaire is building a 427-foot sailing yacht that will be bigger, taller, more lavish than Koru and will carry its own helipad",
+   "us": true
   }
  ],
  "morning_sent": true,
