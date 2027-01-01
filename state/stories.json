@@ -4152,24 +4152,24 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2027-01-01T10:57:34+00:00",
+  "brk_at": "2027-01-01T12:53:24+00:00",
   "brk_score": 45,
   "eff": 45,
   "first_seen": "2026-12-24T05:32:48+00:00",
   "headlines": [
-   "Crash victims rescued from overturned vehicle after accident near Petersburg",
-   "Off-duty DeSoto firefighter killed in rollover crash in Dallas",
    "Dump truck destroys highway sign on Loop 202 in Mesa",
    "Fuel truck fire shuts I-285 both ways in Tucker",
    "Diesel fuel spill cleanup underway after transport-truck crash on Route 7",
-   "Single-vehicle crash on I-285 near Paces Ferry, Atlanta GA"
+   "Single-vehicle crash on I-285 near Paces Ferry, Atlanta GA",
+   "Two men, including army man, killed in Vaishali road accident; one critical",
+   "SAPD involved in another accident at the interchange of I-10 and 410"
   ],
   "hot": null,
-  "last_seen": "2027-01-01T10:57:34+00:00",
+  "last_seen": "2027-01-01T12:53:24+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcmJ1VGk4WGZ6YjNuMXo2amFQWFJacHhlS3JrQXBQSjF1Q1ZPaWxBazUxMGkzYlV6R0steGoxNndGQ0lBTkFkUTRmTGFSYmJmTlFZSXRyUlM3SG9aQzNVV0g4WURRZVVqaV9uZURDWG95dXpEZlNCbDBXR19ELTE1U2dNaFcyRnJEaV9fSTgxMDQyaGFzZW8yVVduN0ZNOWJJNlgtRVBwOVFZbFgzZVZHUEJWdE9xWUR3bUE?oc=5",
-   "published": "2027-01-01T10:28:42+00:00",
-   "title": "Single-vehicle crash on I-285 near Paces Ferry, Atlanta GA"
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPeGlNaEtyQ2dUbTVJMTRKR2ppZVhaOE9YX3M0Y3RxRG9Jei1Od2RiWFJ3NVlDNE90M0hxWFl5eUJkYjNrbVBkVHk1VEIwSlNFU3czc3RqODVvWWFFMTZiQlZqOEVKeW1KU2Z3TE52RWxqOFU0Szc3dXcxSjgwR0pQRFRqeVZQOXB2WUdLaDNPM2hFdTRJclRsMGI0WUQ0NTdGbFJiV2Vld2M4cElJWWdZUmFXOEszRDQwQWhram1aSWM3NzB1NVE?oc=5",
+   "published": "2027-01-01T12:45:01+00:00",
+   "title": "Two men, including army man, killed in Vaishali road accident; one critical"
   },
   "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNdER0YWV4ZUJlZjVReTdVRW11a2dkV0c0RGNhaWI3dzdxYWdSU2s4bEVtUllVd0l4UFJLOEJMTXlPM1Y4Y1ZRMmVCUjlZZW51QVhjRzlEV1g3UUJWVVNLRkZBWk1Bdkl0QzJpemxyb19tbjAtaE9VU1VUd3JUU241dmhrb21BVVVjYWVETGcxbTFWNUMzNUtNUFNIbF8tVjNBejVIQVBaVkQ0STJERzFhNExLcWpvbnVWU0daY1c5NVZzZE1CWDdrNE5rX2NIMVZHa0VTNFd1MnltU1J5ZXd3eEpwTGVpQlhSaFUtNkxPamUzOW9tdC05WEV2M2c5VmVPU0xydTk5Tlk0S1lEUjc3RmFRMGFFRlRfekZZUzhBNXlXdGlfVGRjNjU2dUl0Y2hNc2J4dg?oc=5",
   "names": [
@@ -4178,13 +4178,13 @@
   "one_line": "A gas tanker truck erupted into flames following a collision on the Mathura-Gwalior highway.",
   "recent": [
    {
-    "published": "2026-12-31T23:08:05+00:00",
+    "published": "2027-01-01T10:28:42+00:00",
     "source": "NewsBreak: Local News & Alerts",
     "trade": false
    },
    {
-    "published": "2027-01-01T10:28:42+00:00",
-    "source": "NewsBreak: Local News & Alerts",
+    "published": "2027-01-01T12:45:01+00:00",
+    "source": "The Hawk",
     "trade": false
    }
   ],
@@ -7025,6 +7025,37 @@
   "title": "All Mersey Ferries cancelled until further notice",
   "topic": "Missing person search",
   "us": false
+ },
+ "mississippi-river-ship-sinking-rescue": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "first_seen": "2027-01-01T12:53:24+00:00",
+  "headlines": [
+   "'Miracle': All rescued from capsized New Orleans riverboat in tanker collision"
+  ],
+  "hot": "mississippi-river-ship-sinking-rescue",
+  "last_seen": "2027-01-01T12:53:24+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMimglBVV95cUxQakppejBmdlJtLWJ2cExEVU83a1UwaDJBcDVWcS1nRmluTzFOaVFYZDhlNUNtZk1ZODNrX1dGU0pnVzZhNlpoZmNPVm1mQnM0QVQxMkpvYXZmUWp0MGFDUTJZMDF2Y2x6VjE0V2lUWFRUQnVjbWdqYUZBcThkMERzM2xDTWlodVd4M1EyQWdzbEx2VEx4RXVUNjFfcVhURWtual95TzM0ZlRCYjBsM0VPSHZ5aHZfZnJVSE1UNUFFSVRMeDN4OUdqeXRBRVJGR1Y0cHo1QUNtQS1sX25NeS1hZjN6aUJZMGgzNWU5cmU3WHFMR2JrQk4zQm93a2RwLUZEeDY1RmcwbnNqeEdyR0c4Y2U4VDdLVUlxeGVBNzhUVlhIZVpLQ25ZWW5wQW5JR21VSUNPaTFkdFhINUhMN04wWF9WdHhrUjB0cUxYVnJKd1ExM2NNN25BOXdNTXV2MVdrMmMtUUgzZzJQai1OYmh2ZXp5dlNfWmh2QlVzcHNtVUtTREVpZWRkdEFrYlc1eDBUNFA1bzNWd1M1bnh4SS1WZXNvVzRydDR0VHZzR19vQUkyTWxEejhNNjFnQS1qRDV6Y21YMFVRVVRxMTVPeV9YcHlDOHJLVnoxd0w3Z0x2RkpzOTVZa2FXOEZqbXAyV2JTbkdoNS1VSHB4NldQYWNjWllHaTRyc25vRGgzR3VHRlhLS01IbEZ3MFFtZFpxc0pZOWdVaDJkUEQ5bnVwUEdvZ3BZNFUyUTFiX0MtYmpaRkFyVGlDZHpjd2YzTV9nYTVoTWZLekZzWEZhM0JqaVVMb19fci05aFV1V0JRVFVHMm5UMnc0bDJZV2IwSE5xcnQzSUN0SkRjaVJ3SmRrcW9ERUF5NGRWOWtfQU1seUZxc3VXb1FhRkRFOEZkWVIyb0p0Q1Rwd0tOQ0RfdnNsdk1TTTljS3lDRDNwV1hxNkpPSVYtRnEwZW1rTE9iRnJyT2FMaEdPX0p4YzBUQ1pSM0hzLTFpRE9EdFA4TnhaWHQ2bWxvZVNMMGNLYXh2R2JNNFg2cXVNRlgxb2hCbGVnTjBkZGpXTmRFd0V5elJqdlJNT0trd3Z1U04xYjVGVTJMcmZxYkppRTI4cmdRdG5EeDJLSTJJN1ctbHBxSkt2dnFQdGFWbzNfSnJ0V1l2Ny1GcGhfakhmbEFXOEZEMWNQRDg0Y21pN3FKdHNBYzBzTldTekxtdlNZcWQ3M1BsZnA0SzQ3RGEtSGdfc3Y4WFVncWtaNE01bGx0UURNNWUybUZpRVRSMnUwZW9lSS1mRG1WM1NWT2NUVFMzcXFIb1A2MG90OUVMYW83ZzAxd2lFZHZHVGF3dU53VElkdGpFMVdsbTNidVFvbUJBUmtRZlFIWEZMSFJRX0loZVNDeHNnVUlaT0EwODh3SnFuX0EyV0ZKNXRGa2ctZmtWUjc5RVVQWmtISjc1ZFkxSFZwd1FOY3AyWXR1UklXMFJDZFI5djBwSURhRklxdUFkUzcxTGI2RGE4VzBJTmpYLUV5c3NnUkZkQjNUbXo4REdPSG5FdS10MVdyZUEwUHFyem1Ddw?oc=5",
+   "published": "2026-12-31T16:47:03+00:00",
+   "title": "'Miracle': All rescued from capsized New Orleans riverboat in tanker collision"
+  },
+  "link": "https://news.google.com/rss/articles/CBMimglBVV95cUxQakppejBmdlJtLWJ2cExEVU83a1UwaDJBcDVWcS1nRmluTzFOaVFYZDhlNUNtZk1ZODNrX1dGU0pnVzZhNlpoZmNPVm1mQnM0QVQxMkpvYXZmUWp0MGFDUTJZMDF2Y2x6VjE0V2lUWFRUQnVjbWdqYUZBcThkMERzM2xDTWlodVd4M1EyQWdzbEx2VEx4RXVUNjFfcVhURWtual95TzM0ZlRCYjBsM0VPSHZ5aHZfZnJVSE1UNUFFSVRMeDN4OUdqeXRBRVJGR1Y0cHo1QUNtQS1sX25NeS1hZjN6aUJZMGgzNWU5cmU3WHFMR2JrQk4zQm93a2RwLUZEeDY1RmcwbnNqeEdyR0c4Y2U4VDdLVUlxeGVBNzhUVlhIZVpLQ25ZWW5wQW5JR21VSUNPaTFkdFhINUhMN04wWF9WdHhrUjB0cUxYVnJKd1ExM2NNN25BOXdNTXV2MVdrMmMtUUgzZzJQai1OYmh2ZXp5dlNfWmh2QlVzcHNtVUtTREVpZWRkdEFrYlc1eDBUNFA1bzNWd1M1bnh4SS1WZXNvVzRydDR0VHZzR19vQUkyTWxEejhNNjFnQS1qRDV6Y21YMFVRVVRxMTVPeV9YcHlDOHJLVnoxd0w3Z0x2RkpzOTVZa2FXOEZqbXAyV2JTbkdoNS1VSHB4NldQYWNjWllHaTRyc25vRGgzR3VHRlhLS01IbEZ3MFFtZFpxc0pZOWdVaDJkUEQ5bnVwUEdvZ3BZNFUyUTFiX0MtYmpaRkFyVGlDZHpjd2YzTV9nYTVoTWZLekZzWEZhM0JqaVVMb19fci05aFV1V0JRVFVHMm5UMnc0bDJZV2IwSE5xcnQzSUN0SkRjaVJ3SmRrcW9ERUF5NGRWOWtfQU1seUZxc3VXb1FhRkRFOEZkWVIyb0p0Q1Rwd0tOQ0RfdnNsdk1TTTljS3lDRDNwV1hxNkpPSVYtRnEwZW1rTE9iRnJyT2FMaEdPX0p4YzBUQ1pSM0hzLTFpRE9EdFA4TnhaWHQ2bWxvZVNMMGNLYXh2R2JNNFg2cXVNRlgxb2hCbGVnTjBkZGpXTmRFd0V5elJqdlJNT0trd3Z1U04xYjVGVTJMcmZxYkppRTI4cmdRdG5EeDJLSTJJN1ctbHBxSkt2dnFQdGFWbzNfSnJ0V1l2Ny1GcGhfakhmbEFXOEZEMWNQRDg0Y21pN3FKdHNBYzBzTldTekxtdlNZcWQ3M1BsZnA0SzQ3RGEtSGdfc3Y4WFVncWtaNE01bGx0UURNNWUybUZpRVRSMnUwZW9lSS1mRG1WM1NWT2NUVFMzcXFIb1A2MG90OUVMYW83ZzAxd2lFZHZHVGF3dU53VElkdGpFMVdsbTNidVFvbUJBUmtRZlFIWEZMSFJRX0loZVNDeHNnVUlaT0EwODh3SnFuX0EyV0ZKNXRGa2ctZmtWUjc5RVVQWmtISjc1ZFkxSFZwd1FOY3AyWXR1UklXMFJDZFI5djBwSURhRklxdUFkUzcxTGI2RGE4VzBJTmpYLUV5c3NnUkZkQjNUbXo4REdPSG5FdS10MVdyZUEwUHFyem1Ddw?oc=5",
+  "names": [
+   "American Heritage",
+   "Atlantic Asphalt",
+   "Carmel"
+  ],
+  "one_line": "All passengers were rescued after a riverboat capsized following a collision with a tanker on the Mississippi River near New Orleans.",
+  "recent": [],
+  "score": 100,
+  "sources": [
+   "ABC7 Los Angeles"
+  ],
+  "title": "'Miracle': All rescued from capsized New Orleans riverboat in tanker collision",
+  "topic": "New Orleans boat collision",
+  "us": true
  },
  "mississippi-river-tanker-allision": {
   "alerted": null,

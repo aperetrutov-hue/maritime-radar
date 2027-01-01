@@ -1,5 +1,5 @@
 {
- "ai_calls": 159,
+ "ai_calls": 160,
  "alerts": [],
  "blocked": [
   {
@@ -1563,6 +1563,27 @@
    "story": "hms-glasgow-fire-flooding",
    "title": "Major flooding on Royal Navy warship HMS Glasgow was 'not caused by sabotage'",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 100,
+   "story": "mississippi-river-ship-sinking-rescue",
+   "title": "'Miracle': All rescued from capsized New Orleans riverboat in tanker collision",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "highway-accident",
+   "title": "Two men, including army man, killed in Vaishali road accident; one critical",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "highway-accident",
+   "title": "SAPD involved in another accident at the interchange of I-10 and 410",
+   "us": true
   }
  ],
  "morning_sent": true,
