@@ -1,11 +1,11 @@
-# News board — Fri 01 Jan 14:43 Vilnius
+# News board — Fri 01 Jan 15:13 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## CELEB
 - **51** 🇺🇸 **Peter Walker death** — Peter Walker, an original Marlboro Man and actor, has died at age 99.
   - Angle: Peter Walker, Marlboro Man and actor, dies at 99 · Show: photos
-  - 47 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMilAFBVV95cUxOcjlmbDBtWDBVV2FwM2kyaEs4SkN1NmwybDhVWi1yeVEtd0p3aWFkcEJTWWU0UVRMX29GckRYMEd2SlJkaWx2dzc5RXF5M1llVzgySER2VE1sM1o0R0stMjRfQlJUZUtRVkRzdHVlYWx2QzdoMmZGenl1c1dTVlBVN2ZYcUYxa0xOcnZMZVM1ZEZVbHZl?oc=5)
+  - 47 outlets · first report 37 h ago · [news](https://news.google.com/rss/articles/CBMilAFBVV95cUxOcjlmbDBtWDBVV2FwM2kyaEs4SkN1NmwybDhVWi1yeVEtd0p3aWFkcEJTWWU0UVRMX29GckRYMEd2SlJkaWx2dzc5RXF5M1llVzgySER2VE1sM1o0R0stMjRfQlJUZUtRVkRzdHVlYWx2QzdoMmZGenl1c1dTVlBVN2ZYcUYxa0xOcnZMZVM1ZEZVbHZl?oc=5)
 - **43** 🇺🇸 **Death of Terri White** — Broadway star Terri White has died at the age of 78.
   - Angle: Terri White, Theater Stalwart Who Came Back From Homelessness, Has Died · Show: photos
   - 3 outlets · first report 10 h ago · [news](https://www.nytimes.com/2026/12/31/theater/terri-white-dead.html)
