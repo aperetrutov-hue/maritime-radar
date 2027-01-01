@@ -1,5 +1,5 @@
 {
- "ai_calls": 117,
+ "ai_calls": 123,
  "alerts": [],
  "blocked": [
   {
@@ -1141,11 +1141,89 @@
    "story": "murray-river-boat-capsizing",
    "title": "Victoria Police investigate death of Jarman Impey after jet ski capsizes",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "environmental-pollution-report",
+   "title": "Amoco Cadiz Wreck in 1978 Coated 320 Kilometres of French Coastline in Oil",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "jeju-tanker-spill",
+   "title": "Oceans minister visits Jeju oil spill sites on New Year's Day",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "none",
+   "title": "Woman, 61, dies in Pasir Ris accident; man charged with drug driving, Singapore News",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "local-fire-accident",
+   "title": "Osmond fire chief describes Wednesday's blaze",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "none",
+   "title": "Injured Cancun police shoot Haitian man during box cutter street attack",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "history-trivia-list",
+   "title": "UK’s oldest working passenger vessel marks 150 years in Lake District",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "local-fire-accident",
+   "title": "Man accused over city centre shop unit blaze",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "none",
+   "title": "'You want to help your neighbor'",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "none",
+   "title": "Investigation underway after woman dies in central Playa del Carmen street",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "local-medical-emergency",
+   "title": "27-year-old patient unresponsive near Atlanta, Atlanta GA",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "none",
+   "title": "Buried under snow: rescuers search for missing in Kashmir avalanche",
+   "us": false
   }
  ],
  "morning_sent": true,
  "world_sent": [
-  "jarman-impey-death"
+  "jarman-impey-death",
+  "gurez-avalanche-boy-found"
  ],
  "yt_searches": 0
 }

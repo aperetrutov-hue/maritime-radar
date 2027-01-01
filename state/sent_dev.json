@@ -8601,7 +8601,19 @@
   "what": "Victorian authorities are investigating the death of Jarman Impey on the Murray River."
  },
  {
-  "alts": [],
+  "alts": [
+   [
+    "11",
+    "building",
+    "busy",
+    "collapsed",
+    "controlled",
+    "demolition",
+    "highway",
+    "onto",
+    "story"
+   ]
+  ],
   "at": "2027-01-01T08:51:28+00:00",
   "id": [
    "istanbul"
@@ -8625,5 +8637,28 @@
    "onto"
   ],
   "what": "New CCTV footage has been released showing the moment the building collapsed onto the highway during a botched demolition."
+ },
+ {
+  "alts": [],
+  "at": "2027-01-01T09:20:27+00:00",
+  "id": [
+   "gurez",
+   "kashmir"
+  ],
+  "key": "gurez-avalanche-boy-found",
+  "kind": "event",
+  "niche": "DISASTER",
+  "src": "first",
+  "tid": [
+   "gurez"
+  ],
+  "tk": [
+   "31",
+   "alive",
+   "avalanche",
+   "days",
+   "year"
+  ],
+  "what": "A 7-year-old boy was found alive six days after an avalanche killed 31 people in Gurez, Kashmir."
  }
 ]

@@ -1,47 +1,47 @@
-# News board — Fri 01 Jan 10:51 Vilnius
+# News board — Fri 01 Jan 11:20 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## DISASTER
 - **84** 🇺🇸 🎥 🟢 open field **Vermont ice jam flood** — An ice jam broke in Vermont, sending a massive torrent of ice down the river.
   - Angle: Raging torrent of ice breaks jam in Vermont river · Show: ice jam footage
-  - 0 outlets · first report 36 h ago · YT best: AccuWeather 1.0M in 28.6h · [news](https://youtu.be/FliIjzAOPj8)
+  - 0 outlets · first report 37 h ago · YT best: AccuWeather 1.0M in 28.6h · [news](https://youtu.be/FliIjzAOPj8)
 - **82** 🇺🇸 🎥 **Texas hazardous materials fire** — A hazardous materials fire in Texas has forced evacuations as black smoke fills the sky.
   - Angle: Hazardous materials fire forces evacuations in Texas · Show: smoke and fire · Next: containment update
   - 4 outlets · first report 33 h ago · YT best: LiveNOW from FOX 471K in 10.3h · [news](https://news.google.com/rss/articles/CBMivAFBVV95cUxNOWt1N0I0V1pJRlFWc2ZlT0YyeFEzSERrYkhYcVRQdGFrbnBVcEc4M2VCUFgxeWJtWk50aUZwT1VudnVIRjhKakJhRjlTNEhBX28ySUdITjZOWXRxY1BpU1BjUlppcFFQbmxCcDdENS1XMXVVa0RGT2VaTTlKd0xSRjN0RVM3UmdTSUVjWlVoc3RMRjVhZ002YWxwdUhjeVd2cTVNdDhFWWJEbVRQMHZtdlJFMUk3LXNTSVVvVg?oc=5)
 - **78** 🇺🇸 🎥 **Vermont ice jam** — A broken ice jam sends a massive torrent of ice down a Vermont river.
   - Angle: Ice jam breaks, sending raging torrent of ice down Vermont river · Show: ice jam torrent
-  - 0 outlets · first report 36 h ago · YT best: AccuWeather 1.1M in 30.1h · [news](https://youtu.be/FliIjzAOPj8)
+  - 0 outlets · first report 37 h ago · YT best: AccuWeather 1.1M in 30.1h · [news](https://youtu.be/FliIjzAOPj8)
 - **72** 🇺🇸 🎥 **Brazos County oil fire** — An explosion sparked a massive fire at a crude oil facility in Brazos County, Texas, forcing evacuations.
   - Angle: Explosion sparks massive fire at crude oil facility in Brazos County · Show: massive fire footage
-  - 2 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMizgFBVV95cUxNTUFvc3Z0S3lmc3dldF9nUDlCMnpWSTV0THpOZHA5alNwb0NJR0ZubnZUdG5FdHpZNTFpdWdxZWxXdGFWSHJ2dlBwanBRWmN1ZVExZU1pbDVYRXhVdXFMejYxREp4OU12SkFILVBRUzlPSGpvaE1qaW5YX1l6UHkydGxHdUFCQm1SN1BTbTFUcl9WaVlaX3R1YlFTeFhJdHZMcThjSnh1LTFFWWxqbjJUQXd5bFVEM01PcTlMZExRRlgwZkh3NXFaaHlNYXhsdw?oc=5)
+  - 2 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMizgFBVV95cUxNTUFvc3Z0S3lmc3dldF9nUDlCMnpWSTV0THpOZHA5alNwb0NJR0ZubnZUdG5FdHpZNTFpdWdxZWxXdGFWSHJ2dlBwanBRWmN1ZVExZU1pbDVYRXhVdXFMejYxREp4OU12SkFILVBRUzlPSGpvaE1qaW5YX1l6UHkydGxHdUFCQm1SN1BTbTFUcl9WaVlaX3R1YlFTeFhJdHZMcThjSnh1LTFFWWxqbjJUQXd5bFVEM01PcTlMZExRRlgwZkh3NXFaaHlNYXhsdw?oc=5)
+- **72** 🇺🇸 🎥 **Studio City sinkhole** — A large sinkhole opened on a Studio City hillside, forcing rescues and threatening five homes during the Southern California storm.
+  - Angle: Large sinkhole opens on Studio City hillside, threatening homes · Show: sinkhole aerials · Next: geological assessment
+  - 6 outlets · first report 9 h ago · [news](https://news.google.com/rss/articles/CBMijwFBVV95cUxNbkJhbHFYaGEwZEd2aVoxeUM2elRETF9tajdtUGJFelE4NnMtQlozWV9GZHNwTnRUQlIwMEpfVjJRaW5ZWW4yUDBjVWNwb1NvdTRfV0NyS1ExMEtScHBzRDVfVGR3c3k2SjNnRmlKbGE1TGdMX004LXBJaGpfdFFxeEhLM2s3d0hVMGdTcnVVZw?oc=5)
 - **69** 🎥 **Gurez avalanche disaster** — Rescue teams have retrieved 30 bodies and are searching for 26 missing people following an avalanche in Gurez.
   - Angle: 30 dead, 26 missing after massive avalanche in Gurez · Show: avalanche rescue footage · Next: rescue updates
   - 23 outlets · first report 25 h ago · YT best: Aaj Tak 7K in 0.5h · [news](https://news.google.com/rss/articles/CBMikAFBVV95cUxQZ1A2YnFnODBQTEFmMUFNVjdqcHN6Tk43cmtzWXpRZTUzUWJ5dDlNaU1WQ3Y4b0ZBeERKT3dJMnNiOWk2cnpVSHZackNacHM5YkpLVE5nTDFNYU9ic2xVcDRuRVNDZ3FuVC15a3BEUnRCWkstZTE4Y2JzUUN1TnJ4UkJKWURIVXdhRFJDNWp0akU?oc=5)
-- **66** 🇺🇸 🎥 **Studio City sinkhole** — A large sinkhole opened in Studio City, California, impacting five hillside homes following heavy rain.
-  - Angle: Large sinkhole opens in Studio City, threatening homes · Show: sinkhole footage · Next: Geological assessment
-  - 5 outlets · first report 9 h ago · [news](https://news.google.com/rss/articles/CBMijwFBVV95cUxNbkJhbHFYaGEwZEd2aVoxeUM2elRETF9tajdtUGJFelE4NnMtQlozWV9GZHNwTnRUQlIwMEpfVjJRaW5ZWW4yUDBjVWNwb1NvdTRfV0NyS1ExMEtScHBzRDVfVGR3c3k2SjNnRmlKbGE1TGdMX004LXBJaGpfdFFxeEhLM2s3d0hVMGdTcnVVZw?oc=5)
+- **64** 📹 📨 sent **Gurez avalanche survivor** — A 7-year-old boy was found alive six days after an avalanche killed 31 people in Gurez, Kashmir.
+  - Angle: 7-year-old boy found alive 6 days after Kashmir avalanche · Show: rescue footage
+  - 7 outlets · first report 7 h ago · [news](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPOG5zX3gyb2Q1SFY5dW5LVGIzN1V0RWctaDh6WEM1cWFaR0U5N0NfQVc3Y1N4dzB2MGd3dG1PX1RSTHVFd1JrcVdMbVd5YmNSTEtHXzJMTXc3YlhkOExzSXNYeUhZamJKUEpmQTZKbU8xcWhLVUhMZEJvRllOUjlQTmdoTTNYZnRzem5SdDVsSFQ2cU9vbkxKbGdVczVpZl9iTHcwdkM5czQ?oc=5)
 - **64** 📹 **Kashmir avalanche disaster** — An avalanche has buried a remote village in Kashmir, with over 60 people feared dead.
   - Angle: Dozens feared dead as avalanche buries entire Kashmir village · Show: aerial disaster site · Next: official death toll confirmation
-  - 22 outlets · first report 23 h ago · YT best: News18 Bihar Jharkhand 4K in 0.7h · [news](https://news.google.com/rss/articles/CBMiywFBVV95cUxPQ3hRUW9QM1B0Y3JETlRPYkkyYkFranlwaFRWMnYzaGVCM2xkRFlRTHhQTk5BaU9UWmJoOVdDWmVyVDhwSlBVcDhqa1QyNUo0T2ZYWVcyZzkzYmt1MzhGVWhoSkhEbE92Y0lXNXlnOVoxT3dySXpyb09ycmZXN1Mzbl85VmpHZUFlTFBLcGJYVjFwWDUyal9jdEpSZTJKZV90LWMwdk9Ic29nckRWMGFPcXI4N1ItNW56TUg2MDFmZHFyejFZenFaUGt5Zw?oc=5)
-- **64** 📹 **Gurez avalanche survivor** — A 7-year-old boy was found alive six days after an avalanche killed 31 people in Gurez, Kashmir.
-  - Angle: 7-year-old boy found alive 6 days after Kashmir avalanche · Show: rescue footage
-  - 7 outlets · first report 6 h ago · [news](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPOG5zX3gyb2Q1SFY5dW5LVGIzN1V0RWctaDh6WEM1cWFaR0U5N0NfQVc3Y1N4dzB2MGd3dG1PX1RSTHVFd1JrcVdMbVd5YmNSTEtHXzJMTXc3YlhkOExzSXNYeUhZamJKUEpmQTZKbU8xcWhLVUhMZEJvRllOUjlQTmdoTTNYZnRzem5SdDVsSFQ2cU9vbkxKbGdVczVpZl9iTHcwdkM5czQ?oc=5)
+  - 22 outlets · first report 24 h ago · YT best: News18 Bihar Jharkhand 4K in 0.7h · [news](https://news.google.com/rss/articles/CBMiywFBVV95cUxPQ3hRUW9QM1B0Y3JETlRPYkkyYkFranlwaFRWMnYzaGVCM2xkRFlRTHhQTk5BaU9UWmJoOVdDWmVyVDhwSlBVcDhqa1QyNUo0T2ZYWVcyZzkzYmt1MzhGVWhoSkhEbE92Y0lXNXlnOVoxT3dySXpyb09ycmZXN1Mzbl85VmpHZUFlTFBLcGJYVjFwWDUyal9jdEpSZTJKZV90LWMwdk9Ic29nckRWMGFPcXI4N1ItNW56TUg2MDFmZHFyejFZenFaUGt5Zw?oc=5)
 - **62** 🇺🇸 🎥 **Texas hazardous materials fire** — A hazardous materials fire in Texas has forced evacuation orders as thick black smoke fills the sky.
   - Angle: Evacuations ordered as massive hazmat fire burns in Texas · Show: smoke plume · Next: Containment update
   - 5 outlets · first report 33 h ago · YT best: Zach Bitango 27K in 9.6h · [news](https://news.google.com/rss/articles/CBMivAFBVV95cUxNOWt1N0I0V1pJRlFWc2ZlT0YyeFEzSERrYkhYcVRQdGFrbnBVcEc4M2VCUFgxeWJtWk50aUZwT1VudnVIRjhKakJhRjlTNEhBX28ySUdITjZOWXRxY1BpU1BjUlppcFFQbmxCcDdENS1XMXVVa0RGT2VaTTlKd0xSRjN0RVM3UmdTSUVjWlVoc3RMRjVhZ002YWxwdUhjeVd2cTVNdDhFWWJEbVRQMHZtdlJFMUk3LXNTSVVvVg?oc=5)
-- **58** 📹 **Indonesia earthquake** — A 6.8 magnitude earthquake struck off the coast of East Java, Indonesia, causing damage to 11 buildings.
-  - Angle: 6.8 magnitude earthquake strikes off Indonesia's East Java · Show: damaged buildings
-  - 20 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQaVZDTkxDaEVGcVFCTE9GR0pEcVlGWWZvQXpNT1ZKMEtoUDBFeFEwU0lERkZFLXlRbWN3WkdGUFp2aWJFUW9tZFVvQlRLZ2RkczVRQ25qNXQzbGl5MGt4a1lhdXZsTmt1ZlJIdUNiRTlvUXJKWTh5Yi11b2QyRmktZjgxUm9mREszSHhhRURrQ3BvMVFkSDJwVk9MUy1RSktjNXk0QkQ5Z0NaUdIBrwFBVV95cUxPYTQ4OS1MUUswOHRJcWNvNjRmc1lUNXlJVGQzZ0dHamhIZmpiUGw2ai1CRXVBbml3OUU2NVlteHdaZXdqQWRGOV9aWERrajdhTU1jVGhyYnU1N1V6RU1vaXFobnZ2WTlULXZpTnE0MFRHTm5XamhIb0s5cFBYc0lDWi15WXJBRXEtSFZwSTRTXzRtc1lIR2FvTy15TE5McUROM0phZjRzN2MtUkgzajFj?oc=5)
 - **57** 📹 **Gurez Valley avalanche** — A massive avalanche in India's Gurez Valley has left at least 28 people dead and dozens missing.
   - Angle: At least 28 dead as massive avalanche buries remote Gurez Valley village · Show: avalanche aftermath · Next: updated death toll
-  - 3 outlets · first report 22 h ago · [news](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaUZlMy1WTWFNOXZBNW9mVTJFUVFnaFlaeHphYlBHT1NWbDFPYmJIcno5ZDN0OGF6OTk4aHowVEdJU3VUazdidUNCbkcyME9XVkNlYkFGemUybjlYNlB4bEMyZ1RLcExkUzhzZnBsWUItaDV1bmtZa2xuNExQWUM0Y1ZhSHZvWm45bjNqSVNDb0UxcWdmdHRDTWVjT3htZXlUMU1TLXVnZ21kOXZudUhuY21kTEpKRUQ0YTJXVGVSWWU?oc=5)
+  - 3 outlets · first report 23 h ago · [news](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaUZlMy1WTWFNOXZBNW9mVTJFUVFnaFlaeHphYlBHT1NWbDFPYmJIcno5ZDN0OGF6OTk4aHowVEdJU3VUazdidUNCbkcyME9XVkNlYkFGemUybjlYNlB4bEMyZ1RLcExkUzhzZnBsWUItaDV1bmtZa2xuNExQWUM0Y1ZhSHZvWm45bjNqSVNDb0UxcWdmdHRDTWVjT3htZXlUMU1TLXVnZ21kOXZudUhuY21kTEpKRUQ0YTJXVGVSWWU?oc=5)
 - **57** 📹 **India avalanche disaster** — At least 65 people are dead after a massive avalanche buried a remote village in India.
   - Angle: 65 Dead: Massive Avalanche Buries Remote Village · Show: aerial snow footage
   - 2 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMikgFBVV95cUxPQ2ZFRzhrbGtLSUw1MUNfOHRMVkhhb3RyRWsxaTRnbERDbXNzTDhhaFE3Z1FSdjNVSUY3MU9kY0xfVERCZ3N0UTZPMnZzRHlOZFhyY3VCcXpCZ0YxVWt2ZjE1d1FkdnVSSmtxSGdNX0V3cG5VZU5WQXU3WHdPUWM2bVZ5VWdFRm5oOWJqV0RIcXBodw?oc=5)
 - **57** 📹 **India avalanche disaster** — At least 65 people are dead after a massive avalanche buried a remote village in India.
   - Angle: At least 65 dead after massive avalanche buries remote village · Show: avalanche aftermath video
-  - 3 outlets · first report 22 h ago · YT best: WION 2K in 1.8h · [news](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaUZlMy1WTWFNOXZBNW9mVTJFUVFnaFlaeHphYlBHT1NWbDFPYmJIcno5ZDN0OGF6OTk4aHowVEdJU3VUazdidUNCbkcyME9XVkNlYkFGemUybjlYNlB4bEMyZ1RLcExkUzhzZnBsWUItaDV1bmtZa2xuNExQWUM0Y1ZhSHZvWm45bjNqSVNDb0UxcWdmdHRDTWVjT3htZXlUMU1TLXVnZ21kOXZudUhuY21kTEpKRUQ0YTJXVGVSWWU?oc=5)
+  - 3 outlets · first report 23 h ago · YT best: WION 2K in 1.8h · [news](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaUZlMy1WTWFNOXZBNW9mVTJFUVFnaFlaeHphYlBHT1NWbDFPYmJIcno5ZDN0OGF6OTk4aHowVEdJU3VUazdidUNCbkcyME9XVkNlYkFGemUybjlYNlB4bEMyZ1RLcExkUzhzZnBsWUItaDV1bmtZa2xuNExQWUM0Y1ZhSHZvWm45bjNqSVNDb0UxcWdmdHRDTWVjT3htZXlUMU1TLXVnZ21kOXZudUhuY21kTEpKRUQ0YTJXVGVSWWU?oc=5)
+- **54** 📹 **Indonesia earthquake** — A 6.8 magnitude earthquake struck off the coast of East Java, Indonesia, causing damage to 11 buildings.
+  - Angle: 6.8 magnitude earthquake strikes off Indonesia's East Java · Show: damaged buildings
+  - 20 outlets · first report 30 h ago · [news](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQaVZDTkxDaEVGcVFCTE9GR0pEcVlGWWZvQXpNT1ZKMEtoUDBFeFEwU0lERkZFLXlRbWN3WkdGUFp2aWJFUW9tZFVvQlRLZ2RkczVRQ25qNXQzbGl5MGt4a1lhdXZsTmt1ZlJIdUNiRTlvUXJKWTh5Yi11b2QyRmktZjgxUm9mREszSHhhRURrQ3BvMVFkSDJwVk9MUy1RSktjNXk0QkQ5Z0NaUdIBrwFBVV95cUxPYTQ4OS1MUUswOHRJcWNvNjRmc1lUNXlJVGQzZ0dHamhIZmpiUGw2ai1CRXVBbml3OUU2NVlteHdaZXdqQWRGOV9aWERrajdhTU1jVGhyYnU1N1V6RU1vaXFobnZ2WTlULXZpTnE0MFRHTm5XamhIb0s5cFBYc0lDWi15WXJBRXEtSFZwSTRTXzRtc1lIR2FvTy15TE5McUROM0phZjRzN2MtUkgzajFj?oc=5)
 - **54** 📹 **Indonesia earthquake** — A magnitude 6.8 earthquake struck off the coast of East Java, Indonesia, causing building damage and injuries.
   - Angle: Magnitude 6.8 earthquake strikes off Indonesia's East Java coast · Show: aftermath footage · Next: damage assessment report
   - 42 outlets · first report 30 h ago · [news](https://news.google.com/rss/articles/CBMiU0FVX3lxTFA0d25XQXhZU2dQMmppUDJJekxQUWF1c3RvSTZyR2pTLWFNcW1wZ2RFSU8teWN4cVkwUkdTdXhaRUd4QmpvV1Jzcm5odEpzQWVObnFz?oc=5)
@@ -50,7 +50,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 36 outlets · first report 40 h ago · [news](https://news.google.com/rss/articles/CBMisAFBVV95cUxQWkZJNUxQVXVDcU8xNXYwa2NpbW5BZzZLcHlvUFZvWl9Hd1hscjNFTUZaU0w3OTBNWTB4dEhsM1k0cmxFXzVDVHloQ21XM2dCN3FLRlZkTFUwSC1LRUJ6MTNjcjdodE1FVGFTZjg4c0NpVzlvMEJyTW5QSVhDTmFaR3JpN3U0WjV6U0dhVE1lT0Ezbm8wTmROWXRmNkRCX2lQZjBsTkJNbUFMM29YTUMxMQ?oc=5)
 - **51** 📹 **Dobsonville building collapse** — At least two people were killed and six injured in a building collapse in Dobsonville.
   - Angle: Building collapse in Dobsonville leaves at least two dead · Show: collapse aftermath · Next: Rescue operation update
-  - 3 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMinAFBVV95cUxOVGR0R1VwSWFia0pfQUZpRkktd19ycmNzeTRfT3d2UktTRllHYXhRZFhlcHVuTnF5RUNFZVVMUDhEUHRTZlRFSnc2MDctVTVfZGwySEtibUhSd0NLNGUwazIzcUtHOGlJWUdiMVU3RElLX2dXYlM0bjJKN3E1b0hNb1kyekdmdXR1d0h3NXZlSnNQeEd6c0hEMzdrUU0?oc=5)
+  - 3 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMinAFBVV95cUxOVGR0R1VwSWFia0pfQUZpRkktd19ycmNzeTRfT3d2UktTRllHYXhRZFhlcHVuTnF5RUNFZVVMUDhEUHRTZlRFSnc2MDctVTVfZGwySEtibUhSd0NLNGUwazIzcUtHOGlJWUdiMVU3RElLX2dXYlM0bjJKN3E1b0hNb1kyekdmdXR1d0h3NXZlSnNQeEd6c0hEMzdrUU0?oc=5)
 - **51** 📹 **Meghalaya mine blast** — The death toll from the Thlangmoui coal mine blast in Meghalaya, India, has risen to 13 as more bodies are recovered.
   - Angle: Meghalaya coal mine blast death toll rises to 13 · Show: mine rescue site · Next: Rescue status update
   - 46 outlets · first report 41 h ago · [news](https://news.google.com/rss/articles/CBMisAFBVV95cUxQWkZJNUxQVXVDcU8xNXYwa2NpbW5BZzZLcHlvUFZvWl9Hd1hscjNFTUZaU0w3OTBNWTB4dEhsM1k0cmxFXzVDVHloQ21XM2dCN3FLRlZkTFUwSC1LRUJ6MTNjcjdodE1FVGFTZjg4c0NpVzlvMEJyTW5QSVhDTmFaR3JpN3U0WjV6U0dhVE1lT0Ezbm8wTmROWXRmNkRCX2lQZjBsTkJNbUFMM29YTUMxMQ?oc=5)
@@ -62,16 +62,13 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 3 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMirAFBVV95cUxQWXFNQmxkUzExeUIyaVpCVTBWVnpvSlR1U2lyTm9Vbi0xd01VaDZJclo1b2FyODlOdjZXdWRUcUdGRjRyNXloQlNoUEUyMUVvUzhzeDQxWVNxZEZKTE1wS0d6cktoMXk2MUdEbmVVVTl6Skd6ejExczVucXl1TjZKblNKNmFCMmRwREpGemJIWnZLN3oxQ2Y4X0doNko0cGtsZ2JCdnFsMEYyRW15?oc=5)
 - **46** 🇺🇸 📹 **Hawaii fire containment** — Evacuation orders have been lifted for Hawaii brush fires as containment efforts reach 60% in Kona.
   - Angle: Hawaii brush fire evacuations lifted as residents return home · Show: fire aftermath
-  - 13 outlets · first report 42 h ago · [news](https://news.google.com/rss/articles/CBMiogFBVV95cUxNUnppaFd0U3pqWnlsSDZ6aUZzNEk4N0ktTDh4dUtVRndOekpKSm9FMXNHTG1wNE5lRWRtaVdpaUdZZ2t2SW0xVmIyTVJ5RVJOUVVKZ0sxbE5mYUZoWHN1NmF3R2JmcUN3Q0Z2YU00M2xzQlIxQ3ZsRWdZSmRQRF9odVVNRE5YeDNkZGZTT3lIUFFJWDZCbjNjTTdNcEtQUUU2dUE?oc=5)
+  - 13 outlets · first report 43 h ago · [news](https://news.google.com/rss/articles/CBMiogFBVV95cUxNUnppaFd0U3pqWnlsSDZ6aUZzNEk4N0ktTDh4dUtVRndOekpKSm9FMXNHTG1wNE5lRWRtaVdpaUdZZ2t2SW0xVmIyTVJ5RVJOUVVKZ0sxbE5mYUZoWHN1NmF3R2JmcUN3Q0Z2YU00M2xzQlIxQ3ZsRWdZSmRQRF9odVVNRE5YeDNkZGZTT3lIUFFJWDZCbjNjTTdNcEtQUUU2dUE?oc=5)
 - **45** 🎥 **Obuase stage collapse** — Obuase Beverages has accepted responsibility and apologized following a stage collapse at the Obuase Energy Drink Carnival.
   - Angle: Obuase Beverages apologizes after carnival stage collapse · Show: collapse video
-  - 3 outlets · first report 20 h ago · [news](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOT01Fd04zTzdIYUYwaUdfdFdPdXlrM0F5Ny1CVGZtX1Y5dUxicGdPMUIxMUJjSURmTlJFdlJBb0Nyb05PU0Q0MFY2NmxDcnFiTWl3UXEwZzhUYVVTT1lUeWVZS2Y4cTd2T1BKbWdmX3pDXzBxNnduRkpFTDdEd0lQTzM2LXpmUDk4YWhuTkdxMThMVDQ1VnE1d2o5MEtBZjROalFfSkRDZXZCUUN1SDhkTk92WlQwYVFLa195YjRDZ2ZiMUNoNURKVXRaN3BMNi1xdTBKVGxlTE54V0pFUEwtX2FR?oc=5)
+  - 3 outlets · first report 21 h ago · [news](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOT01Fd04zTzdIYUYwaUdfdFdPdXlrM0F5Ny1CVGZtX1Y5dUxicGdPMUIxMUJjSURmTlJFdlJBb0Nyb05PU0Q0MFY2NmxDcnFiTWl3UXEwZzhUYVVTT1lUeWVZS2Y4cTd2T1BKbWdmX3pDXzBxNnduRkpFTDdEd0lQTzM2LXpmUDk4YWhuTkdxMThMVDQ1VnE1d2o5MEtBZjROalFfSkRDZXZCUUN1SDhkTk92WlQwYVFLa195YjRDZ2ZiMUNoNURKVXRaN3BMNi1xdTBKVGxlTE54V0pFUEwtX2FR?oc=5)
 - **42** **Java earthquake** — A magnitude 6.1 earthquake struck off the coast of Java, Indonesia, with no tsunami threat reported.
   - Angle: Magnitude 6.1 earthquake strikes off Java island · Show: seismic maps
   - 27 outlets · first report 30 h ago · YT best: FOX Weather 60K in 19.5h · [news](https://news.google.com/rss/articles/CBMikwFBVV95cUxPb1B1UFlWaW83SFpicW50djlHZW1VbXZad2ZhRXlPTDNuRzNHcDRfbkpESTdNT1BIc1RkVHVZODdoYXoyWGppZlZSa1JaM1o2bi1PNEFyOUk4RlRuZEEtTzZGZXozVjF2aE16MThreGlfY3diZFY1NmxrY1dFbDBHdkNDYWNDdTY4WkZ1cXFBQTA2ZDA?oc=5)
 - **41** 📹 **Thlangmoui mine disaster** — The death toll from the Thlangmoui coal mine blast has risen to 10.
   - Angle: Death toll in Thlangmoui coal mine blast reaches 10 · Show: mine site footage · Next: trial proceedings
-  - 5 outlets · first report 40 h ago · [news](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZHZmVG9YN0NLRlRGV3pzTDVVUF9EU2lucWxyT0NUYVNKSXUxZ2s1SjBBYk01UHFDV1pNV2hGRVJuRU0zUkJJVE43bVdBUGpjU1hYOUlwY3FhbUFzYjZfZHVSbUR3MWw1cFExcFFXQjk4WEo0aDViT1VTaE5NQUVReWxnQUlnTDNBY0Rv?oc=5)
-- **40** **Indonesia earthquake** — A 6.1-magnitude earthquake struck off the coast of Java, Indonesia, with no immediate tsunami threat.
-  - Angle: 6.1-Magnitude Earthquake Strikes Off Indonesia's Java Island · Show: aftermath footage · Next: Damage assessment
-  - 15 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMikwFBVV95cUxPb1B1UFlWaW83SFpicW50djlHZW1VbXZad2ZhRXlPTDNuRzNHcDRfbkpESTdNT1BIc1RkVHVZODdoYXoyWGppZlZSa1JaM1o2bi1PNEFyOUk4RlRuZEEtTzZGZXozVjF2aE16MThreGlfY3diZFY1NmxrY1dFbDBHdkNDYWNDdTY4WkZ1cXFBQTA2ZDA?oc=5)
+  - 5 outlets · first report 41 h ago · [news](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZHZmVG9YN0NLRlRGV3pzTDVVUF9EU2lucWxyT0NUYVNKSXUxZ2s1SjBBYk01UHFDV1pNV2hGRVJuRU0zUkJJVE43bVdBUGpjU1hYOUlwY3FhbUFzYjZfZHVSbUR3MWw1cFExcFFXQjk4WEo0aDViT1VTaE5NQUVReWxnQUlnTDNBY0Rv?oc=5)
