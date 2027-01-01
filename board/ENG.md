@@ -1,4 +1,4 @@
-# News board — Fri 01 Jan 09:24 Vilnius
+# News board — Fri 01 Jan 09:53 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -11,10 +11,10 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 2 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMivAFBVV95cUxQR3hubGRnZVlJMFphRXNCb3RyT3MtNEpndzNVbTFJNENDSklkSm5fN0t5cU5zTExoNkI4ZVlfcVJrdDA0bVZVSTF3VS1JNnBCRkM2ckFlbWdQNTJoZ0VkUmFCUHZRZEF3TldDMFZYekYtd0dpWm55SVBrZmpnbGl2dk9lMi1mTV81OXdCSXhkUllXN2ZzOFBCSTZtRVVjb2VFd1lYY2RaNVVYckFlOTJEbDhEOUpwOTZzTlZqXw?oc=5)
 - **72** 🇺🇸 🎥 **Kurten Texas oil tank explosion** — Crude oil tanks exploded in Kurten, Texas, destroying four structures and prompting evacuations.
   - Angle: Crude oil tanks explode in Kurten, Texas, destroying 4 structures · Show: fire and smoke footage
-  - 2 outlets · first report 24 h ago · YT best: Zach Bitango 27K in 11h · [news](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcmlpdk5ncFQ1T01nT2ItWTRvNWZjeUw2NjBBLWpuMmRhY1lMLUxjMjljekkxY0pqa2dIT3pXdWY4Zy04VzdMNXhwZ1BaRWNZZzFRdkViRFNEOVd0WWNiZnVtLWRoWXVHbFdfbTB4WFJUa0dIMVBNdnI4Mm9IQkp6M1dSZzNiSEgzSV9rSTBMSll5c0JRMkN1dG1jWndvRjIxaHZuUVBiaVo?oc=5)
+  - 2 outlets · first report 25 h ago · YT best: Zach Bitango 27K in 11h · [news](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcmlpdk5ncFQ1T01nT2ItWTRvNWZjeUw2NjBBLWpuMmRhY1lMLUxjMjljekkxY0pqa2dIT3pXdWY4Zy04VzdMNXhwZ1BaRWNZZzFRdkViRFNEOVd0WWNiZnVtLWRoWXVHbFdfbTB4WFJUa0dIMVBNdnI4Mm9IQkp6M1dSZzNiSEgzSV9rSTBMSll5c0JRMkN1dG1jWndvRjIxaHZuUVBiaVo?oc=5)
 - **70** 🎥 **Leverkusen building collapse and explosion** — German police charged a resident with eight counts of murder after an explosion flattened an apartment building in Leverkusen, killing 8 people.
   - Angle: German Police Charge Man With Murder After Explosion Flattens Leverkusen Building Killing 8 · Show: rescue and debris · Next: Murder trial proceedings
-  - 21 outlets · first report 40 h ago · YT best: Emergency-Report.de 64K in 29.4h · [news](https://news.google.com/rss/articles/CBMirAFBVV95cUxPWElzZTZDOUpjc05XeXdNWXRIbWQ4T1NTMDFuUTFzRXp6X1NvblJZN1Rzck1yNm1yQUd4UWxPc19vM0lDUzQ3bG5YdkdkWXZkbUNPOWFhZFR5OFFNX0VPODlLX3YtcmhqOEFmbm45ME0wRFYtMTRIRDNDSVI4QjdUOGJoMkR5M25CMVZ5bTA1ZUJoODJ3WG5hLVNLY0habU9DXzJvREwwbUFldms5?oc=5)
+  - 21 outlets · first report 41 h ago · YT best: Emergency-Report.de 64K in 29.4h · [news](https://news.google.com/rss/articles/CBMirAFBVV95cUxPWElzZTZDOUpjc05XeXdNWXRIbWQ4T1NTMDFuUTFzRXp6X1NvblJZN1Rzck1yNm1yQUd4UWxPc19vM0lDUzQ3bG5YdkdkWXZkbUNPOWFhZFR5OFFNX0VPODlLX3YtcmhqOEFmbm45ME0wRFYtMTRIRDNDSVI4QjdUOGJoMkR5M25CMVZ5bTA1ZUJoODJ3WG5hLVNLY0habU9DXzJvREwwbUFldms5?oc=5)
 - **66** 🇺🇸 🎥 **Fort Worth building fire** — A three-alarm fire at a Fort Worth pool supply company led to a partial building collapse.
   - Angle: 3-alarm fire causes partial building collapse at Fort Worth company · Show: chopper fire video
   - 2 outlets · first report 9 h ago · [news](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQelNaYTkyS3M5eFBBalhjR3ZRY3VoWkt4OHBIMDJKS19meDh3VWZrSzlUSmhONlJJemYwYURYcjJHZHc1TEtpTE1WQmRfY3pUS2xScFFlZHc4a2p5Z1dJT1VTLXRyQzBJVkhqQXd2aXdQZnF6N2x2UUdzMU9iR2FBLWxSSGg1aG5aNlg1YkJIWXctOUhSY1NLVFJGbUs5M1VOWVJuRXFhcUM1UdIBsgFBVV95cUxPeWl0SXd0b0JjOUozWU40R0xvczFsMzJsaGszbWhoanlyZG13VmE3bzRnT3p3alhGd24tQThTSTZ3MHh1RXpJRFRIZ1Zhem05d0hlWTJPeWFuRDhGMTJFcTF2NEMxdE5ncVZfdmpCQzNwVXRPOENaOGRpZnVnajJHVHZHNnNaRDlBc1dtUUtMUzJET1M1TUsyTDZPbFlReDZOaFZyQkdjQzJMaXAzMXNmbkZB?oc=5)
@@ -23,21 +23,24 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 7 outlets · first report 37 h ago · [news](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQY3d5ZlJPNk9yS3ZQbUd2MEtmWnVkZTBqNnlfdjVzRG02SHBqa0NNY0tOSEhrZ1JxTVFVeWVXdjZjaXVNdUgzN0pfRzNNUzgtaFV3SjV0Y3BWcjBzYVZ5dGhzLWE0MXZFMTFTOGJvUW9fWWpNM1JEeFBoZEtIanRFVk9fNHU2eE8xVWZhXzZqZEFIeUZqU1dCU1ItNm41T3JkR2VhNFYwVVFwa25zd3lETk9xQ2JNNmtqLXUxaHFIU0ZBa3VzWFUtR0YweFZhWUU0V0NV?oc=5)
 - **60** 🇺🇸 📹 **Kurten oil tank explosion** — Crude oil tanks exploded in Kurten, Texas, destroying four structures.
   - Angle: Crude oil tanks explode in Kurten, Texas · Show: fire aftermath
-  - 2 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcmlpdk5ncFQ1T01nT2ItWTRvNWZjeUw2NjBBLWpuMmRhY1lMLUxjMjljekkxY0pqa2dIT3pXdWY4Zy04VzdMNXhwZ1BaRWNZZzFRdkViRFNEOVd0WWNiZnVtLWRoWXVHbFdfbTB4WFJUa0dIMVBNdnI4Mm9IQkp6M1dSZzNiSEgzSV9rSTBMSll5c0JRMkN1dG1jWndvRjIxaHZuUVBiaVo?oc=5)
+  - 2 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcmlpdk5ncFQ1T01nT2ItWTRvNWZjeUw2NjBBLWpuMmRhY1lMLUxjMjljekkxY0pqa2dIT3pXdWY4Zy04VzdMNXhwZ1BaRWNZZzFRdkViRFNEOVd0WWNiZnVtLWRoWXVHbFdfbTB4WFJUa0dIMVBNdnI4Mm9IQkp6M1dSZzNiSEgzSV9rSTBMSll5c0JRMkN1dG1jWndvRjIxaHZuUVBiaVo?oc=5)
 - **60** 🇺🇸 📹 **Kurten tank explosion** — Crude oil tanks exploded in Kurten, Texas, destroying four structures.
   - Angle: Crude oil tanks explode in Kurten, Texas · Show: fire aftermath
-  - 2 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcmlpdk5ncFQ1T01nT2ItWTRvNWZjeUw2NjBBLWpuMmRhY1lMLUxjMjljekkxY0pqa2dIT3pXdWY4Zy04VzdMNXhwZ1BaRWNZZzFRdkViRFNEOVd0WWNiZnVtLWRoWXVHbFdfbTB4WFJUa0dIMVBNdnI4Mm9IQkp6M1dSZzNiSEgzSV9rSTBMSll5c0JRMkN1dG1jWndvRjIxaHZuUVBiaVo?oc=5)
+  - 2 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcmlpdk5ncFQ1T01nT2ItWTRvNWZjeUw2NjBBLWpuMmRhY1lMLUxjMjljekkxY0pqa2dIT3pXdWY4Zy04VzdMNXhwZ1BaRWNZZzFRdkViRFNEOVd0WWNiZnVtLWRoWXVHbFdfbTB4WFJUa0dIMVBNdnI4Mm9IQkp6M1dSZzNiSEgzSV9rSTBMSll5c0JRMkN1dG1jWndvRjIxaHZuUVBiaVo?oc=5)
 - **56** 🇺🇸 📹 **Brazos County tanker fire** — Multiple crude oil tanks exploded near Bryan, Texas, forcing emergency evacuations due to hazardous materials.
   - Angle: Crude oil tanker explosions force evacuations in Brazos County · Show: smoke plume · Next: containment update
-  - 2 outlets · first report 31 h ago · YT best: KHOU 11 5K in 3.1h · [news](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVEVQTWpva0gzQy12Z2Vyd0FmcFZnWUJZN2dVWWFLSlRCbDhoeXVhRkp1N3FDNmtaOHpxeUVYY0dudHF2emhjSnQzZ2F5T0dKWFZpV240YzVYcGhuNkpHWXZYaXRUb3ZfdHpMeHhkTVZOMnp3ZEQzMmtMY2FRYi11TFRMa0w1eHRmYkdOWjkzMjF6OXVXNG5md2JmRkNyNm04ZGl5ck1ZbU1WVU96X2lKLUFJUnFuR2Z4SDlJSHVhWGV2UQ?oc=5)
+  - 2 outlets · first report 32 h ago · YT best: KHOU 11 5K in 3.1h · [news](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVEVQTWpva0gzQy12Z2Vyd0FmcFZnWUJZN2dVWWFLSlRCbDhoeXVhRkp1N3FDNmtaOHpxeUVYY0dudHF2emhjSnQzZ2F5T0dKWFZpV240YzVYcGhuNkpHWXZYaXRUb3ZfdHpMeHhkTVZOMnp3ZEQzMmtMY2FRYi11TFRMa0w1eHRmYkdOWjkzMjF6OXVXNG5md2JmRkNyNm04ZGl5ck1ZbU1WVU96X2lKLUFJUnFuR2Z4SDlJSHVhWGV2UQ?oc=5)
 - **56** 📹 **German apartment building collapse** — Eight people were killed in a German apartment building collapse allegedly triggered by a resident.
   - Angle: Resident investigated after eight killed in German building collapse · Show: building rubble · Next: official investigation report
   - 9 outlets · first report 42 h ago · YT best: Times Now World 4K in 17.2h · [news](https://www.bbc.co.uk/news/articles/cxvggedm53j8o?at_medium=RSS&at_campaign=rss)
+- **54** 🇺🇸 📹 **Aurora building collapse** — A building collapse in Aurora, Illinois, has left a local barber shop destroyed.
+  - Angle: Aurora barber shop destroyed in building collapse · Show: aftermath footage
+  - 2 outlets · first report 7 h ago · [news](https://news.google.com/rss/articles/CBMimwFBVV95cUxPdUNCMFl4MFUzSWxkMGUycWxTcVdfdWg1TzM1ampDME1HTUFGMGsxRE1ad18zUG5hakRYbXJRS3lScDVodzlneDVTdUpocTNEdm1iaTRSTS1kUGdDMDdVRmNVZW5md0NvWHZ5Tm1fWHVKVF9BZEJZZEY4alJnV3lCTlh0UVRnRHV1cVVWbDdyRVVYUFlDODJNdG9QWQ?oc=5)
 - **54** 🇺🇸 📹 **Leetsdale plant explosion** — A worker was hospitalized with burns following a minor explosion at a Leetsdale plant.
   - Angle: Worker hospitalized after explosion at Leetsdale plant · Show: photos
   - 3 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBxZ2ZKenprWV9RTW80eER3Y1ZwcWcydDM4VjI1SzZNNG1sZjdZam03QzRoNjBVVGJkVkxWX3BSdHdYWS03eHVSLUd1MUpxOUI0Z3NZd0N3?oc=5)
-- **53** **Chernobyl power outage** — The Chernobyl site has experienced a power outage, triggering an alarm from nuclear watchdogs.
-  - Angle: Chernobyl Hit by Power Outage, Nuclear Watchdog Sounds Alarm · Show: none · Next: power restoration update
+- **53** **Chernobyl power outage** — Chernobyl has been hit by a power outage, prompting concerns from nuclear watchdogs.
+  - Angle: Chernobyl hit by power outage, nuclear watchdog sounds alarm · Show: photos of plant · Next: power restoration update
   - 2 outlets · first report 16 h ago · [news](https://news.google.com/rss/articles/CBMinAFBVV95cUxOVGVCNU1iOGtEUXlHOTR0ZGhBTHRJTHZwVnRSMnNmSG5iVEE0N3NWS3F3Q0pUUG85clh0YUNRSC1EZkktNXJOWUFRM1BuUjViSklvVGpWeU1WZlhuX3hfTkoxekxEMGZpUW1vZmpDUWxYbkdmUFUyS1B6dGlUN2VwU2xkMFVaek5BUkZkTVN4OWp3X0lNRHljM0JUYkQ?oc=5)
 - **53** 🇺🇸 **US power grid emergency** — Emergency orders have been issued for the power grid across 9 U.S. states amid severe weather.
   - Angle: Power grid emergency declared across 9 US states · Show: map of outages
@@ -59,10 +62,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 5 outlets · first report 40 h ago · [news](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOVDhqaEZtNlRnNmcwSmRCS0J6RnBYS3VEZTFrQndHb25fb0NGdkZ5OV9keUVHT3pBOEw1NW81dzlqeGt2cnU2Qk8zbXNpY2E4RUFnT09KcGJIbGV2XzB2RjkwQklCZjVVeVpibGFiUzB3bFBGODJzSU5VcUVXNGZjSWQ1SDNmX1UzRTY3ay1xSU1BZ3FrZHBScGlQbUt4Ymx2YXUwbENCRmFTbVpVeXh5amJZMVRsT0ZncUVYU191OVp5OEJSci13dnJKVlQ4NW5FNEJoMnJHWjBQT29hX2dXc19oWVMzU2c?oc=5)
 - **47** 📹 **German police question suspect in fatal building explosion collapse** — The death toll rises as German police seek to question a hospitalized man regarding the fatal building explosion and collapse that killed eight.
   - Angle: German Police Seek To Question Hospitalized Man Over Explosion And Building Collapse · Show: building collapse site rubble · Next: police interrogation update
-  - 6 outlets · first report 40 h ago · [news](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYXFKZ1I3aEc0aUpzZFpIem9aXzIyQ19zOWVsWmFfZ1dNVmFwOWx4dXJYNjctQzdCTjJaRVg2MjNvNWVUWU05V1BIakNXeXk4ajV0ZTVyRWlhUUhlQ2NmdTc2bFV3QlNwaVNXNXY1WjlvRDh3eHZpaUxuandRVDVRUlR0Q0hDcXlyQkxvSDF3eTBod0pqckJtTlVTWlBicVJ2VEFIMi1leTB5Zw?oc=5)
+  - 6 outlets · first report 41 h ago · [news](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYXFKZ1I3aEc0aUpzZFpIem9aXzIyQ19zOWVsWmFfZ1dNVmFwOWx4dXJYNjctQzdCTjJaRVg2MjNvNWVUWU05V1BIakNXeXk4ajV0ZTVyRWlhUUhlQ2NmdTc2bFV3QlNwaVNXNXY1WjlvRDh3eHZpaUxuandRVDVRUlR0Q0hDcXlyQkxvSDF3eTBod0pqckJtTlVTWlBicVJ2VEFIMi1leTB5Zw?oc=5)
 - **43** 🇺🇸 **Fairfield Street Bridge inspection concerns in Aiken** — Aiken sought a new evaluation for the Fairfield Street Bridge following an inspection that raised collapse concerns.
   - Angle: Aiken Seeks New Evaluation of Fairfield Street Bridge After Inspection Raises Collapse Concerns · Show: bridge structure photos · Next: Bridge engineering report
   - 2 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPZkVSYmp5VHlCazNrZmszRjFVVzlrMGIyMEgzeVhnQ2pCU2V4dlp5U0RDV3hLNWJFb3lSQ2xsNDZPMGRpTFR1RnVmQVB6ZmEwWmhMODFEYjhjQXJGRUUxVTN2NUVUa3dKRkV4WUJnVkJJdE5WTWV1eDNDUmlLalZuMFk5ZkZDbk5LdzlQS3R6MkZnVWVpcDFqMGkxTmdRXzVYdUk1WW4xVU9QTDUzdU5Vb0FNWVE0b29mZThDUnJHLS1mRm45TzFZOXdSVlFSUmRZY3hvNGo0dkZVY1l6MjhDRnpn?oc=5)
-- **43** 🇺🇸 **Aurora building collapse** — A barber shop in Aurora, Illinois, is relocating following a building collapse.
-  - Angle: Barber shop finds new home after building collapse · Show: collapse site photos
-  - 2 outlets · first report 7 h ago · [news](https://news.google.com/rss/articles/CBMimwFBVV95cUxPdUNCMFl4MFUzSWxkMGUycWxTcVdfdWg1TzM1ampDME1HTUFGMGsxRE1ad18zUG5hakRYbXJRS3lScDVodzlneDVTdUpocTNEdm1iaTRSTS1kUGdDMDdVRmNVZW5md0NvWHZ5Tm1fWHVKVF9BZEJZZEY4alJnV3lCTlh0UVRnRHV1cVVWbDdyRVVYUFlDODJNdG9QWQ?oc=5)

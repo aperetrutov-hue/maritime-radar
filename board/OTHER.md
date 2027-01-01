@@ -1,11 +1,11 @@
-# News board — Fri 01 Jan 09:24 Vilnius
+# News board — Fri 01 Jan 09:53 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## OTHER
 - **83** 🇺🇸 **Epstein Zorro Ranch investigation** — The New Mexico Truth Commission has released its final investigative report regarding Jeffrey Epstein's Zorro Ranch.
   - Angle: New Mexico Truth Commission releases final report on Epstein's Zorro Ranch · Show: report documents · Next: Public hearings on report findings
-  - 0 outlets · first report 33 h ago · YT best: KOAT 370K in 30.6h · [news](https://youtu.be/tabbQosJHeY)
+  - 0 outlets · first report 34 h ago · YT best: KOAT 370K in 30.6h · [news](https://youtu.be/tabbQosJHeY)
 - **78** 🇺🇸 📹 **Jeffrey Epstein New Mexico report** — The New Mexico Truth Commission released its final investigative report regarding Jeffrey Epstein's Zorro Ranch.
   - Angle: Jeffrey Epstein Report: New Mexico Commission releases final findings on Zorro Ranch · Show: report press conference
   - 0 outlets · first report 33 h ago · YT best: KOAT 362K in 29.6h · [news](https://youtu.be/tabbQosJHeY)
@@ -17,4 +17,4 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 3 outlets · first report 15 h ago · YT best: Sky News 710K in 3.2h · [news](https://youtu.be/HE_PqF9egwk)
 - **43** 🇺🇸 **Teething toy recall** — Christmas-themed teething toys have been recalled due to a potential choking hazard.
   - Angle: Christmas-themed teething toys recalled over choking hazard · Show: product photos
-  - 11 outlets · first report 13 h ago · [news](https://news.google.com/rss/articles/CBMiogFBVV95cUxNX3JRaHVObm9QcnVaMFFFUERvUnlnb0tqcm9wUmx0REVKTjdrcE1rWUJXbHV2VWlyazhhVE9DUndqQ0liSjl3NEpTUFpOYktJcGdtMkV2N0wwSW9yUW8zZWFraVQ2QTJLSnIxcnhNd1VGOTdBNFBlanZhelYwZmpsWFFvMnJPTk10TUJraE1qUXFtYk9sM0ZFcjR6cHRJWlFkVlE?oc=5)
+  - 11 outlets · first report 14 h ago · [news](https://news.google.com/rss/articles/CBMiogFBVV95cUxNX3JRaHVObm9QcnVaMFFFUERvUnlnb0tqcm9wUmx0REVKTjdrcE1rWUJXbHV2VWlyazhhVE9DUndqQ0liSjl3NEpTUFpOYktJcGdtMkV2N0wwSW9yUW8zZWFraVQ2QTJLSnIxcnhNd1VGOTdBNFBlanZhelYwZmpsWFFvMnJPTk10TUJraE1qUXFtYk9sM0ZFcjR6cHRJWlFkVlE?oc=5)
