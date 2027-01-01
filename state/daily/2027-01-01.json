@@ -1,5 +1,5 @@
 {
- "ai_calls": 78,
+ "ai_calls": 79,
  "alerts": [],
  "blocked": [
   {
@@ -892,6 +892,13 @@
    "score": 55,
    "story": "murray-river-boat-capsizing",
    "title": "Victorian police lead probe into AFL star’s fatal boat crash",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "none",
+   "title": "At least 23 dead, 26 injured after tourist bus plunges off cliff in Turkey",
    "us": false
   }
  ],

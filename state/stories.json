@@ -7489,20 +7489,20 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2027-01-01T04:29:34+00:00",
+  "brk_at": "2027-01-01T05:08:52+00:00",
   "brk_score": 50,
   "eff": 50,
   "first_seen": "2026-12-25T18:08:07+00:00",
   "headlines": [
-   "California extends extra firefighting crews in San Joaquin County as storms approach",
    "3rd suspect in Ogden fatal assault charged",
    "Egypt’s killer roads: Motorists and ministers trade blame over deadly accidents",
    "Turkey Bus Crash: 23 Killed, 25 Injured in Erzurum",
    "Storm delays Rose Parade for first time in more than a century",
-   "Two arrested with 4kg cannabis, domestic weapons in Pirojpur"
+   "Two arrested with 4kg cannabis, domestic weapons in Pirojpur",
+   "At least 23 dead, 26 injured after tourist bus plunges off cliff in Turkey"
   ],
   "hot": null,
-  "last_seen": "2027-01-01T04:29:34+00:00",
+  "last_seen": "2027-01-01T05:08:52+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPdnJ3dWsyM2hmWW1nVVUwSFJMcU83dmpadG9SbzN3bHZycGpORDV2Q0F3dDlJRG1Nejh5T21ETVJ5WTZiaDJOdTg1S2E2NDliM3NGTXZzaEZUQXNiUnhDaXAxZ1JzSS1pOFY0NkZTNmRzODNKc0x2dFVCYmdxV2piei03SkVHUmJKeXlsQVRib09VeU5fUHB3WXU3Sm0tc0Y2YjlKd1lnMF8zWDF2cERVSTlOZlJCQWw5cVo0WkV0N2twUHE3c0lOcmNGbw?oc=5",
    "published": "2027-01-01T04:18:45+00:00",
@@ -7555,11 +7555,6 @@
     "trade": false
    },
    {
-    "published": "2026-12-31T16:46:46+00:00",
-    "source": "DailyDispatch.com",
-    "trade": false
-   },
-   {
     "published": "2026-12-31T18:34:26+00:00",
     "source": "CTV News",
     "trade": false
@@ -7582,6 +7577,11 @@
    {
     "published": "2026-12-31T19:50:00+00:00",
     "source": "theopenpress.in",
+    "trade": false
+   },
+   {
+    "published": "2026-12-31T23:14:02+00:00",
+    "source": "NewsBreak: Local News & Alerts",
     "trade": false
    }
   ],
