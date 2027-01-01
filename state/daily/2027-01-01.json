@@ -1,5 +1,5 @@
 {
- "ai_calls": 237,
+ "ai_calls": 238,
  "alerts": [],
  "blocked": [
   {
@@ -156,6 +156,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Iran's Army, IRGC say four ‘violating’ oil tankers caught fire in Hormuz Strait"
+  },
+  {
+   "conf": 80,
+   "reason": "Military surveillance and regional tensions",
+   "title": "U.S. Drone Photos of Havana Military Complex Confirmed as Genuine by Director"
   }
  ],
  "items": [
@@ -2159,6 +2164,55 @@
    "score": 0,
    "story": "sports-news",
    "title": "Srilanka FC vs Ferry Youth FC live score, H2H and lineups",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "cruise-passenger-behavior",
+   "title": "Cruise Passenger Says She Brushed Her Teeth With Brown Water, but Staff Refused to Test It. ‘It Looks Fine,’ They Allegedly Said Before Offering $700 Credit",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "ancient-shipwreck-discovery",
+   "title": "Franklin expedition wreck dives paused: What it means for the mystery | History",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "shipping-logistics-explainer",
+   "title": "How Long It Takes A Loaded Oil Tanker To Stop",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "cruise-passenger-theft",
+   "title": "73-Year-Old Accused of Stealing $23K Rolex on a Cruise Says He Just Wanted to ‘Show His Wife’",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "titanic-historical-reference",
+   "title": "Exclusive look inside Liverpool's Titanic Exhibition with never-before-seen items",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "ferry-grounding-denmark",
+   "title": "Ferry Runs Aground on Its Way from Denmark to Rostock",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "ancient-shipwreck-discovery",
+   "title": "Ex-army diver who saw bones of drowned sailors from HMS Victory urges MoD to recover their bodies before salvaging wreck and its '£1b' gold hoard | Daily Mail coverage analysed",
    "us": false
   }
  ],
