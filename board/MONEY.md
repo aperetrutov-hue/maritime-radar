@@ -1,4 +1,4 @@
-# News board — Fri 01 Jan 20:03 Vilnius
+# News board — Fri 01 Jan 20:32 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -8,4 +8,4 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 7 outlets · first report 40 h ago · [news](https://news.google.com/rss/articles/CBMilAFBVV95cUxNdFRNWUdKQURGcTY4TjFxTlJwLVBFaUhBeVMyQmlRMXBPZzIyVlVBOHJCVnJsTVhxTF9iSWl5WnFfTFJqa1gySFdOcGo3SFhhU25OeXFOT3RWZUljd3MzbmxDMjdCb3hCMlpDeWRLYkZtaG5UaHRGb1pXU0diUE9pU01yM2d3OVY4V2hnZVdfVU50MGJ2?oc=5)
 - **40** **Bank of Maharashtra server glitch** — A server glitch at the Bank of Maharashtra caused government employee salary accounts to display a zero balance on New Year's Day.
   - Angle: Bank of Maharashtra glitch leaves thousands with zero balance · Show: bank app screenshot
-  - 26 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMixwFBVV95cUxPSFZuWUJ1SXpaMnBlbThqNjBmc3JqdjZ5YzJWWUg5UzVVQVlWSjBqdW5rZVp0ay1fV3dEQlFsNDl0R0lxZzc4VC1SbUd6aUxvaGQtRHdFQ2p2eTRpdmRBcXkxSDVrRnU5bGJmX2RDT2ZsdVpIT213dl96ajM5a1VxSzRjZ1FEemdlR2l2by1zVjZDWkx3REhXMDAyZVNTc25BQ2FJemVRQWJxVExqREVJMFVYZ1JXbk5PZVJOSkxRM09iYllWZ2hr?oc=5)
+  - 26 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMixwFBVV95cUxPSFZuWUJ1SXpaMnBlbThqNjBmc3JqdjZ5YzJWWUg5UzVVQVlWSjBqdW5rZVp0ay1fV3dEQlFsNDl0R0lxZzc4VC1SbUd6aUxvaGQtRHdFQ2p2eTRpdmRBcXkxSDVrRnU5bGJmX2RDT2ZsdVpIT213dl96ajM5a1VxSzRjZ1FEemdlR2l2by1zVjZDWkx3REhXMDAyZVNTc25BQ2FJemVRQWJxVExqREVJMFVYZ1JXbk5PZVJOSkxRM09iYllWZ2hr?oc=5)

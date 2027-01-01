@@ -1,5 +1,5 @@
 {
- "ai_calls": 223,
+ "ai_calls": 229,
  "alerts": [],
  "blocked": [
   {
@@ -146,6 +146,11 @@
    "conf": 90,
    "reason": "Military strike on a facility linked to drone production.",
    "title": "Factory in Havana Targeted by U.S. Strike Was Producing Drones, Says Director"
+  },
+  {
+   "conf": 70,
+   "reason": "Arctic shipping routes are being explored as alternatives due to ongoing global shipping disruptions and geopolitical tensions.",
+   "title": "A Focus on Iceland’s Arctic Infrastructure Projects in 2027"
   }
  ],
  "items": [
@@ -2016,6 +2021,104 @@
    "score": 30,
    "story": "ancient-shipwreck-discovery",
    "title": "In March 1533, a Portuguese ship left Lisbon for India. In 2008, diamond miners in Namibia found 1,845 copper ingots where it sank",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "titanic-historical-reference",
+   "title": "A distinctive eco-park shaped like the Titanic is under construction on a char — measuring roughly 900 metres long and 200 metres wide — along the Shitalakshya River near the Sultana Kamal Bridge in the capital's Demra. Accessible only by boat, the park is",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "highway-accident",
+   "title": "Chennai-based engineer killed as car crashes into CCTV pole",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "hms-glasgow-fire-flooding",
+   "title": "A 6,600-ton British frigate that has never been to sea had about 8 feet of water in one of her machinery rooms the morning after Christmas, and the shipyard finishing her has ruled out sabotage while it works out how all that water got into a brand-new warship",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 40,
+   "story": "kashmir-avalanche",
+   "title": "At least 65 dead after massive avalanche buries Himalayan village, rescue crews search for survivors",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "none",
+   "title": "The most compelling UFO footage ever - The Proof Is Out There: Unexplained Edition",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 60,
+   "story": "buzios-boat-accident",
+   "title": "Santos goalkeeper Diógenes dies in boat accident at 25; friend recalls World Cup prophecy",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 60,
+   "story": "buzios-boat-accident",
+   "title": "Boat driver who ‘left footballer, 25, to drown’ blames accident on wife & nanny",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 60,
+   "story": "buzios-boat-accident",
+   "title": "Santos mourn Diógenes as conflicting accounts emerge in Búzios investigation",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 60,
+   "story": "buzios-boat-accident",
+   "title": "Brother of goalkeeper, 25, killed in boat accident vows to 'continue our dream'",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 60,
+   "story": "buzios-boat-accident",
+   "title": "Maria Clara Boat Accident Rescue... \"Only One Life Jacket Available\"",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 60,
+   "story": "buzios-boat-accident",
+   "title": "Santos goalkeeper Diogenes found dead after speedboat accident",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 60,
+   "story": "buzios-boat-accident",
+   "title": "Heartbroken mourners gather for tragic Brazilian footballer Diogenes Vinicius da Silva's funeral",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "history-trivia-list",
+   "title": "Clint Eastwood’s ashes were to be kept at adviser Howard Bernstein’s Carmel home",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "none",
+   "title": "Crans Montana: Swiss bar fire remembered one year on",
    "us": false
   }
  ],
