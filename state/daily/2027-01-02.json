@@ -1,0 +1,30 @@
+{
+ "ai_calls": 1,
+ "alerts": [],
+ "blocked": [],
+ "items": [
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "none",
+   "title": "Vehicle backs into parked car in driveway, Rome GA",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "local-traffic-stop",
+   "title": "Deputy conducts traffic stop on Trickham Bridge Road, Brandon MS",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "highway-accident",
+   "title": "Baby and four adults seriously injured in A74(M) crash near Lockerbie",
+   "us": false
+  }
+ ],
+ "morning_sent": false,
+ "yt_searches": 0
+}
