@@ -1,5 +1,5 @@
 {
- "ai_calls": 129,
+ "ai_calls": 130,
  "alerts": [],
  "blocked": [
   {
@@ -1271,6 +1271,13 @@
    "score": 65,
    "story": "murray-river-boat-capsizing",
    "title": "Victoria Police Investigate Jarman Impey River Death",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "hong-kong-yacht-fire",
+   "title": "Yacht catches fire in Hong Kong’s Victoria Harbour on New Year’s Eve",
    "us": false
   }
  ],

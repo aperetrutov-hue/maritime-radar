@@ -4507,6 +4507,33 @@
   "topic": "HMS Victory recovery",
   "us": false
  },
+ "hong-kong-yacht-fire": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "first_seen": "2027-01-01T09:59:17+00:00",
+  "headlines": [
+   "Yacht catches fire in Hong Kong’s Victoria Harbour on New Year’s Eve"
+  ],
+  "hot": null,
+  "last_seen": "2027-01-01T09:59:17+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNklOekJVdmN3ZFBfNGVQSkRZMjJzRG9xb3h2bDJxbllhb2JaSWVwUlhvd2hzdlBZeXhuREt6eWgtczB5Qk9ZQ21Tbk0teE1xbEt6Wi0tSHNXeFMwbjJWMjJTMFNWSGxnMFVfVGdKbGxQUzBOTDFtbUZoZWZHLU95RlZaUVRvQVo1cG1VNmk2bEZLelgyT0NQcXdoSzBMdEJxMTFwQnFaTWU?oc=5",
+   "published": "2026-12-31T17:15:19+00:00",
+   "title": "Yacht catches fire in Hong Kong’s Victoria Harbour on New Year’s Eve"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNklOekJVdmN3ZFBfNGVQSkRZMjJzRG9xb3h2bDJxbllhb2JaSWVwUlhvd2hzdlBZeXhuREt6eWgtczB5Qk9ZQ21Tbk0teE1xbEt6Wi0tSHNXeFMwbjJWMjJTMFNWSGxnMFVfVGdKbGxQUzBOTDFtbUZoZWZHLU95RlZaUVRvQVo1cG1VNmk2bEZLelgyT0NQcXdoSzBMdEJxMTFwQnFaTWU?oc=5",
+  "names": [],
+  "one_line": "A yacht caught fire in Hong Kong's Victoria Harbour on New Year's Eve.",
+  "recent": [],
+  "score": 45,
+  "sources": [
+   "South China Morning Post"
+  ],
+  "title": "Yacht catches fire in Hong Kong’s Victoria Harbour on New Year’s Eve",
+  "topic": "Hong Kong yacht fire",
+  "us": false
+ },
  "houseboat-runway-boston": {
   "alerted": null,
   "big_sent": false,
