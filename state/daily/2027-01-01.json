@@ -1,5 +1,5 @@
 {
- "ai_calls": 30,
+ "ai_calls": 36,
  "alerts": [],
  "blocked": [
   {
@@ -420,6 +420,27 @@
    "score": 10,
    "story": "local-fire-accident",
    "title": "Christmas Day fire destroys construction vehicle, threatens nearby home",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "shipyard-fire",
+   "title": "Crews battle fire at old Bollinger Shipyard",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "highway-accident",
+   "title": "Dump truck destroys highway sign on Loop 202 in Mesa",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "local-fire-accident",
+   "title": "Man found dead after house fire in east Phoenix",
    "us": true
   }
  ],
