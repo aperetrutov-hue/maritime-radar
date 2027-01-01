@@ -85,3 +85,4 @@
 {"key": "manhattan-east-village-explosion", "niche": "DISASTER", "size": 8, "pot": 88, "first": "2027-01-01T17:15:23+00:00", "first_seen": "2027-01-01T20:28:27+00:00", "sent": "2027-01-01T20:57:23+00:00", "lag_h": 3.7}
 {"key": "east-village-truck-explosion", "niche": "ROAD", "size": 8, "pot": 88, "first": "2027-01-01T17:19:00+00:00", "first_seen": "2027-01-01T21:26:21+00:00", "sent": "2027-01-01T21:26:21+00:00", "lag_h": 4.1}
 {"key": "jetblue-fort-lauderdale-emergency-landing", "niche": "FLIGHT", "size": 9, "pot": 84, "first": "2027-01-01T22:27:00+00:00", "first_seen": "2027-01-01T22:53:28+00:00", "sent": "2027-01-01T22:53:28+00:00", "lag_h": 0.4}
+{"key": "manhattan-truck-explosion", "niche": "ENG", "size": 8, "pot": 88, "first": "2027-01-01T17:19:22+00:00", "first_seen": "2027-01-01T21:55:22+00:00", "sent": "2027-01-01T23:22:42+00:00", "lag_h": 6.1}
