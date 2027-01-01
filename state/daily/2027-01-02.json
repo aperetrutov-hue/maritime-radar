@@ -1,5 +1,5 @@
 {
- "ai_calls": 6,
+ "ai_calls": 7,
  "alerts": [],
  "blocked": [],
  "items": [
@@ -50,6 +50,69 @@
    "score": 45,
    "story": "murray-river-boat-capsizing",
    "title": "'We will support him': club's pledge to injured groom after fatal boat crash",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "kashmir-avalanche",
+   "title": "Indian-administered Kashmir mourns avalanche victims",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "i-80-crash",
+   "title": "Crash with EMS vehicle and unconscious woman on I-85, Atlanta GA",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "i-80-crash",
+   "title": "Crash on Buford Highway near I-85 southbound exit, Atlanta GA",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "i-80-crash",
+   "title": "Car hits barricade near Georgia World Congress Center, Atlanta GA",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "i-80-crash",
+   "title": "Unit requested back to crash on Interstate 20, Atlanta GA",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "i-80-crash",
+   "title": "Rollover wreck reported at Nichols Rd and Charles Hwy, Rome GA",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "i-80-crash",
+   "title": "Injury crash at Lakewood and Metropolitan, Atlanta GA",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "i-80-crash",
+   "title": "Two-car crash on I-85 southbound near Chamblee Tucker, Atlanta GA",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "kashmir-avalanche",
+   "title": "Helicopter evacuation begins in Drass district to rescue 225 stranded labourers",
    "us": false
   }
  ],
