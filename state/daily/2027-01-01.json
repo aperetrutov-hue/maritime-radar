@@ -1,5 +1,5 @@
 {
- "ai_calls": 133,
+ "ai_calls": 134,
  "alerts": [],
  "blocked": [
   {
@@ -106,6 +106,21 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Iran says two other tankers collided with naval mines in Strait of Hormuz"
+  },
+  {
+   "conf": 60,
+   "reason": "warship construction site incident",
+   "title": "Investigation launched after HMS Glasgow suffers flooding at Scottish shipyard"
+  },
+  {
+   "conf": 60,
+   "reason": "warship construction site incident",
+   "title": "Scots warship designed to hunt Russian subs 'wasn't sabotaged' after flood at Glasgow's BAE Systems shipyard"
+  },
+  {
+   "conf": 60,
+   "reason": "warship construction site incident",
+   "title": "Sabotage ruled out as cause of flooding on warship under construction – MoD"
   }
  ],
  "items": [
@@ -1283,6 +1298,118 @@
    "score": 45,
    "story": "hong-kong-yacht-fire",
    "title": "Yacht catches fire in Hong Kong’s Victoria Harbour on New Year’s Eve",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "none",
+   "title": "Málaga’s 2026 road-death toll could reach 47, its worst in 16 years",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "none",
+   "title": "The world rings in 2027 with fireworks and celebrations",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "none",
+   "title": "Hong Kong rings in 2027 with record fireworks display",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "none",
+   "title": "Ladder blocking lanes on I-695 near I-795, Pikesville MD",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "ferry-woman-death",
+   "title": "Have Merseyside Police Failed Victoria Boyd, 46, Before Her New Ferry Death?",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "none",
+   "title": "Bengals win AFC North",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "none",
+   "title": "Bus crash in eastern Turkiye kills at least 23 people, injures 25",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "none",
+   "title": "Lawsuit filed over Cybertruck explosion at Trump hotel in Las Vegas",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "none",
+   "title": "Avalanche hits remote village in Kashmir",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "local-fire-accident",
+   "title": "3 suspicious fires investigated near Hagerstown",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "none",
+   "title": "San Diego International Airport experiences delays, cancellations ahead of New Year's Day",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "none",
+   "title": "Old Sacramento's New Year's Eve celebration expected to go on despite rain",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "none",
+   "title": "Rose Parade postponed due to weather",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 60,
+   "story": "buzios-boat-accident",
+   "title": "Santos Goalkeeper Diogenes Dies in Boat Accident",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "buzios-boat-accident",
+   "title": "Arrested Speedboat Driver Makes Accusation to Police After Incident That Killed Diogenes",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "none",
+   "title": "Osprey Dives Into Ocean To Catch Fish Near Fisherman",
    "us": false
   }
  ],
