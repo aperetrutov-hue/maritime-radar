@@ -1,5 +1,5 @@
 {
- "ai_calls": 68,
+ "ai_calls": 73,
  "alerts": [],
  "blocked": [
   {
@@ -71,6 +71,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "55 missiles and 350 Shaheds: what Russia used to strike Ukraine"
+  },
+  {
+   "conf": 80,
+   "reason": "The Combined Maritime Forces is a naval partnership involved in regional security and counter-piracy operations in conflict-prone waters.",
+   "title": "Combined Maritime Forces: 47 Navies, No Fixed Mandate, and Pakistan at the Helm 25 Times"
   }
  ],
  "items": [
@@ -779,6 +784,55 @@
    "score": 30,
    "story": "island-photographer-sailing-journey",
    "title": "Yacht fleet stops over in Whangārei at halfway around the world",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 0,
+   "story": "none",
+   "title": "At least 23 people have died and 26 others injured after a tour bus crashed in the mountainous Erzurum region of eastern Turkey. The vehicle was travelling from Diyarbakir towards the Georgian capital of Tbilisi when it reporte...",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 0,
+   "story": "none",
+   "title": "California extends extra firefighting crews in San Joaquin County as storms approach",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 0,
+   "story": "none",
+   "title": "3rd suspect in Ogden fatal assault charged",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "none",
+   "title": "Egypt’s killer roads: Motorists and ministers trade blame over deadly accidents",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 0,
+   "story": "none",
+   "title": "Turkey Bus Crash: 23 Killed, 25 Injured in Erzurum",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 0,
+   "story": "none",
+   "title": "Storm delays Rose Parade for first time in more than a century",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 0,
+   "story": "none",
+   "title": "Two arrested with 4kg cannabis, domestic weapons in Pirojpur",
    "us": false
   }
  ],
