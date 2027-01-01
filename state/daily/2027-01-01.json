@@ -1,5 +1,5 @@
 {
- "ai_calls": 155,
+ "ai_calls": 159,
  "alerts": [],
  "blocked": [
   {
@@ -1520,6 +1520,48 @@
    "score": 30,
    "story": "abandoned-boat-recovery",
    "title": "Bad weather damages dinghies moored in Thinadhoo lagoon",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "dunedin-orca-visit",
+   "title": "Beachgoers Get an Unexpected Surprise When a ‘Very Friendly’ Pod of Orcas Swims Close to Shore",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "jeju-tanker-spill",
+   "title": "Jeju oil spill cleanup zone expanded to Seongsan-ri as authorities brace for prolonged response",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 65,
+   "story": "buzios-boat-accident",
+   "title": "Diógenes Vinicius widow: one life jacket on boat, captain refused to turn back",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 60,
+   "story": "buzios-boat-accident",
+   "title": "Boat driver blames standing passengers for crash that killed Santos goalkeeper",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "none",
+   "title": "Louis Gazzara: Coral Princess 1/9-13/2027",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 70,
+   "story": "hms-glasgow-fire-flooding",
+   "title": "Major flooding on Royal Navy warship HMS Glasgow was 'not caused by sabotage'",
    "us": false
   }
  ],
