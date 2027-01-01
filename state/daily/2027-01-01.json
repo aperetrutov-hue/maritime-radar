@@ -1,5 +1,5 @@
 {
- "ai_calls": 29,
+ "ai_calls": 30,
  "alerts": [],
  "blocked": [
   {
@@ -414,6 +414,13 @@
    "story": "brazil-fishing-ship-sinks",
    "title": "Santos Goalkeeper Diogenes Vinicius, 25, Dies in Brazil Boat Accident Alongside Baby Son and Family Members",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "local-fire-accident",
+   "title": "Christmas Day fire destroys construction vehicle, threatens nearby home",
+   "us": true
   }
  ],
  "morning_sent": false,

@@ -6095,21 +6095,21 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-31T22:40:06+00:00",
+  "brk_at": "2027-01-01T00:16:45+00:00",
   "brk_score": 65,
   "checked_old": null,
   "eff": 65,
   "first_seen": "2026-12-27T10:38:15+00:00",
   "headlines": [
-   "Crews respond to fire at abandoned home behind Pensacola daycare center",
    "Camper fire reported in Weeki Wachee, Hernando County Fire Rescue says",
    "Evacuation orders lifted, roads reopen after Kurten oil facility fire",
    "1 injured, 4 pets killed after dog bed sparks Greenbush home fire",
    "Man found dead in east Phoenix fiery home",
-   "Police investigate suspicious fire at trucking yard in Vaughan"
+   "Police investigate suspicious fire at trucking yard in Vaughan",
+   "Christmas Day fire destroys construction vehicle, threatens nearby home"
   ],
   "hot": null,
-  "last_seen": "2027-01-01T00:07:03+00:00",
+  "last_seen": "2027-01-01T00:16:45+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRVJPWVpodjlYNndGb1dqYVdSM1RqUEkzU1NoR1k4eG5qdTNsaVRBOVM1MFZGSkpmOHhJOGh5a0JmaHdIWHBFSGVlOEEwZS1RRGhXWU9fT1lQZExDM1paVG5XZThVQi1lS3EwOVhra3d2Nms1S1ZoMG5XMGgta3otRmhrZUZ0QnBNWDNzVUFObnMwaUV4OXJGOFp0ZGRjQ1dINGdUZUxuTkRXZjJmb3E0bjFQQjFGdGtRRUtR?oc=5",
    "published": "2026-12-31T21:19:38+00:00",
@@ -6141,6 +6141,11 @@
    },
    {
     "published": "2026-12-31T15:43:09+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   },
+   {
+    "published": "2026-12-31T18:54:20+00:00",
     "source": "NewsBreak: Local News & Alerts",
     "trade": false
    }
