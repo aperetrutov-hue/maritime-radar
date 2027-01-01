@@ -1,4 +1,4 @@
-# News board — Fri 01 Jan 23:26 Vilnius
+# News board — Fri 01 Jan 23:55 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -11,7 +11,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 2 outlets · first report 18 h ago · [news](https://news.google.com/rss/articles/CBMihAFBVV95cUxQT1dxWWFiQWFoNVdfWkxnVkxnamhoSW5SN2FsYzZ4Wmd3ZkMxbzJOSXBOaEsxVnpyR0I0RmxWT2xlTk1sMEZSYVppWjItQklPQ0VWVS1JUUVoV2xvZTdscUZjV0w3a0tpN3lMZGhDdVRYNk8yd1lfcHgyZW40UXVtTUtGZUQ?oc=5)
 - **52** 🇺🇸 📹 **Maine ship sinking** — A 101-year-old ship anchored in Maine sank during the recent nor'easter.
   - Angle: 101-year-old ship sinks in Maine during nor'easter · Show: sunken ship footage
-  - 8 outlets · first report 42 h ago · [news](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQ1NydmgxU0lSTFRYLXJSUkRzMmdSc1VNVkdqa0JPdmJIUWVfa0tsY3N4RzJQbUxRdnExTWFheXNlTk96VElrcU5QbzFORVJpb0RNOVZXV1h1VlVxTl96V0tmWkhITV9Wdk5rbHR6SlZycDJTcjduWldhX3VkRWpZWld5VlpKM29t?oc=5)
+  - 8 outlets · first report 43 h ago · [news](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQ1NydmgxU0lSTFRYLXJSUkRzMmdSc1VNVkdqa0JPdmJIUWVfa0tsY3N4RzJQbUxRdnExTWFheXNlTk96VElrcU5QbzFORVJpb0RNOVZXV1h1VlVxTl96V0tmWkhITV9Wdk5rbHR6SlZycDJTcjduWldhX3VkRWpZWld5VlpKM29t?oc=5)
 - **51** 🎥 **Kwun Tong yacht fire** — Fourteen people were rescued after a yacht caught fire off the Kwun Tong Ferry Pier in Hong Kong.
   - Angle: 14 rescued after yacht catches fire off Hong Kong · Show: yacht on fire
   - 3 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdjRhb28zOHFzWXR6MDJsX2FDS184T1pRVEZDOUhEMHZabnVUQ2ZMNzBMNHBiVk83X2dpa0pzSkJ5ZlBWVG0tVUtFNlRFQ1JzTFdaVnYtT0NiZWpnYTJiWlowX1Fla3FTb0daOXU3Q3J5aTA5M0treWtZRmRCYXdhTkhRb3NEUGwwQ3J3REJpajhSSnNnMk9SZ2dLd3NWWHAtRDBIQmhJOG1vUTdULWRueFhLVnY3RGhlVUVJVWptdjXSAcABQVVfeXFMTWlhQUd0U0FXNDJXLTlEZzI3ckNJS05pZkJUOU9weS1hcFVBRkViMnEzNlUxU2RGM1pTQXZSNVZFQjBsVDNNNmVZaTNsMXV3Ri1aSWxubEROSDA5VUZhZDltNWNCVHRha3lsVktvWE44OXJjdEcwTWdPd0ZWVGRuOGdXc1ItNThEYkVPYTkzenZaNndNakhXUHRfSVB6RDItR3kyb3ZocWJldzNRMjNOVERjT2h1Y0VCWXI1c0loMFFr?oc=5)
@@ -26,7 +26,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 2 outlets · first report 22 h ago · [news](https://news.google.com/rss/articles/CBMitAFBVV95cUxQNlVad1pGbGFsRGNiUTJKWUZrTnl2WkRKdVM5LVJQRGNfZWYtVlhjTjBzNTBiQTR0YnFKSW5UT3RMQkN1dm1IcE5ZY2hxa3ZSbUpISE9LeWRISXNaYlpKUTdUWGZKWXNHX3Fadkh4WW9KWU9qbDFVZ3RxRVU2WnpJTEZ6Rm53Y0g1Yk02cFJUUnE5aXVHX00yMXM1WFh0SDJHOUROc3JwSUZnSFlyMThOdmQwSnk?oc=5)
 - **48** 🇺🇸 📹 **Roseway Rockland Harbor pollution cleanup** — The Coast Guard confirmed that pollution cleanup was finished after the historic schooner Roseway grounded in Rockland Harbor.
   - Angle: Coast Guard Completes Pollution Cleanup After Historic Schooner Grounds in Rockland Harbor · Show: sunken schooner and cleanup vessels
-  - 3 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOUlhnX3pvTmFLb1U0ZjZ0OUNNcldRRjQ5YzNCck51cThCX1gtUW56dE5KSk5IWXRQRFZZdlM2bzlabHFZVFZNc1d1bXJCb0RjMklwNThEeGZMOERydjJKTFV6NWRaUnFXMzJMSXRUNEo4ZHRySjhGYVRDMEhxTGdtb012QS01bS1RVUxNdGE2ekdCelpYU0tRczhXM3U0c2t0RWFzU3UwQXlpVGc4WEc0aUhoTDhJVmJFd2lWbnJwN1J0M0plUTItLW1rLVlZcDNlMFQ4eEJPaw?oc=5)
+  - 3 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOUlhnX3pvTmFLb1U0ZjZ0OUNNcldRRjQ5YzNCck51cThCX1gtUW56dE5KSk5IWXRQRFZZdlM2bzlabHFZVFZNc1d1bXJCb0RjMklwNThEeGZMOERydjJKTFV6NWRaUnFXMzJMSXRUNEo4ZHRySjhGYVRDMEhxTGdtb012QS01bS1RVUxNdGE2ekdCelpYU0tRczhXM3U0c2t0RWFzU3UwQXlpVGc4WEc0aUhoTDhJVmJFd2lWbnJwN1J0M0plUTItLW1rLVlZcDNlMFQ4eEJPaw?oc=5)
 - **47** 📹 **Tunisia migrant boat oil rig crash** — More than 25 people, including children, were feared drowned off Tunisia after a migrant boat struck an offshore oil platform.
   - Angle: At Least 25 Feared Drowned as Migrant Boat Hits Oil Platform Off Tunisia · Show: offshore oil rig and rescue vessels · Next: Search updates from humanitarian charities
   - 2 outlets · first report 31 h ago · [news](https://news.google.com/rss/articles/CBMijgFBVV95cUxOV08ybEVyemRMSm1MekFnOFZwUkdxQnhYYTZqUWJjZmppeF9qTnoyNmc1MnRtYW5RTDFvWURSb0RUOGpQQ0R1TTRWMThnTTBISnd4NTljQzJTcUVhenM3d1lDUTFHWFVEbW9xeGF2bUh0WHlONk9nVjlJcHNxX0F4UFhXQ1lhal9JMkhpdXBB?oc=5)
@@ -42,9 +42,12 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **45** 🎥 **Kwun Tong yacht fire** — Fourteen people were rescued after a yacht caught fire off the Kwun Tong Ferry Pier on New Year's Eve.
   - Angle: 14 rescued as yacht catches fire off Hong Kong pier · Show: fire video
   - 3 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdjRhb28zOHFzWXR6MDJsX2FDS184T1pRVEZDOUhEMHZabnVUQ2ZMNzBMNHBiVk83X2dpa0pzSkJ5ZlBWVG0tVUtFNlRFQ1JzTFdaVnYtT0NiZWpnYTJiWlowX1Fla3FTb0daOXU3Q3J5aTA5M0treWtZRmRCYXdhTkhRb3NEUGwwQ3J3REJpajhSSnNnMk9SZ2dLd3NWWHAtRDBIQmhJOG1vUTdULWRueFhLVnY3RGhlVUVJVWptdjXSAcABQVVfeXFMTWlhQUd0U0FXNDJXLTlEZzI3ckNJS05pZkJUOU9weS1hcFVBRkViMnEzNlUxU2RGM1pTQXZSNVZFQjBsVDNNNmVZaTNsMXV3Ri1aSWxubEROSDA5VUZhZDltNWNCVHRha3lsVktvWE44OXJjdEcwTWdPd0ZWVGRuOGdXc1ItNThEYkVPYTkzenZaNndNakhXUHRfSVB6RDItR3kyb3ZocWJldzNRMjNOVERjT2h1Y0VCWXI1c0loMFFr?oc=5)
+- **40** **Boat capsizing tragedy** — Four people, including three children, died in a boat capsizing on New Year's Day.
+  - Angle: New Year’s Day tragedy: Three children, woman dead after boat capsizes · Show: rescue scene photos
+  - 2 outlets · first report 1 h ago · [news](https://news.google.com/rss/articles/CBMihgFBVV95cUxQUy1sSVpKX3oxMFZ4OTVQRm5BcE9ycDhScWNEZ0VuUkI1b3BXQUo0ejVoZVBwQ0FxNTl4M0pOUkZiMEU5VlpqZU9wVWxkZzhtUmx3WkUxenZmTXlNT01kV2RZT0pZT1F1bjdhVjRMV21TN1Bma3RDdVlTSnppb05WbndBZWxqZw?oc=5)
 - **40** 🇺🇸 📹 **Roseway schooner grounding** — Cleanup crews are working to prevent pollution after the historic Roseway schooner ran aground in Rockland Harbor.
   - Angle: Pollution cleanup begins after historic schooner runs aground · Show: aerial footage
   - 2 outlets · first report 47 h ago · [news](https://news.google.com/rss/articles/CBMihwJBVV95cUxOZHVzM0J1NW5UdnhYbzhsSHRBazBlUlhkeE8yc0dReFRnZGUwMnFCZkwxTGtROVhuTzVJMkdDYmQzREJUM2RGNGRaYnFab0pPNG9zODFDTE9GVUxLODZPV01NXzNXUkk3S2RFZ1p4NEljRWJRMDJYMTNBNVhvZGt0TDRPcFhGWXIzWHlDVlE4QzZvVDNDSmxvVUtWd2FCdlhSb2JYWnA2NHc2aVN3RnRGajMxMGQ3TGZCYmFKVlJfN1NZMWF1bGR4Y25yZnBGSDREZlRWYXR0d2xqZ21hSUw0MktHcHdiNXBZRkxhQUpmUGtuZHhSVUVmN1VUQ2pYSW56R0Z6b2pQcw?oc=5)
-- **40** **Boat capsizing tragedy** — Four people, including three children, died in a boat capsizing on New Year's Day.
-  - Angle: New Year’s Day tragedy: Three children, woman dead after boat capsizes · Show: rescue scene photos
-  - 2 outlets · first report 42 min ago · [news](https://news.google.com/rss/articles/CBMihgFBVV95cUxQUy1sSVpKX3oxMFZ4OTVQRm5BcE9ycDhScWNEZ0VuUkI1b3BXQUo0ejVoZVBwQ0FxNTl4M0pOUkZiMEU5VlpqZU9wVWxkZzhtUmx3WkUxenZmTXlNT01kV2RZT0pZT1F1bjdhVjRMV21TN1Bma3RDdVlTSnppb05WbndBZWxqZw?oc=5)
+- **40** **Boat capsizing tragedy** — Four people, including three children, died after a boat capsized on New Year's Day.
+  - Angle: Four dead, including three children, in New Year's Day boat capsizing · Show: rescue scene
+  - 2 outlets · first report 1 h ago · [news](https://news.google.com/rss/articles/CBMihgFBVV95cUxQUy1sSVpKX3oxMFZ4OTVQRm5BcE9ycDhScWNEZ0VuUkI1b3BXQUo0ejVoZVBwQ0FxNTl4M0pOUkZiMEU5VlpqZU9wVWxkZzhtUmx3WkUxenZmTXlNT01kV2RZT0pZT1F1bjdhVjRMV21TN1Bma3RDdVlTSnppb05WbndBZWxqZw?oc=5)
