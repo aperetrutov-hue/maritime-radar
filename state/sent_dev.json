@@ -8044,6 +8044,7 @@
   "niche": "FLIGHT",
   "src": "first",
   "tid": [
+   "imo",
    "nigeria",
    "xejet"
   ],
@@ -8488,9 +8489,24 @@
   "what": "An Ecuadorian Air Force aircraft crashed into buildings near Cuenca airport during an emergency landing, killing at least two people."
  },
  {
-  "alts": [],
+  "alts": [
+   [
+    "66",
+    "avalanche",
+    "continue",
+    "death",
+    "effort",
+    "least",
+    "rescue",
+    "risen",
+    "severe",
+    "toll",
+    "weather"
+   ]
+  ],
   "at": "2026-12-31T10:59:04+00:00",
   "id": [
+   "drass",
    "indianadministered",
    "kashmir"
   ],
@@ -8679,10 +8695,20 @@
   "what": "A 7-year-old boy was found alive six days after an avalanche killed 31 people in Gurez, Kashmir."
  },
  {
-  "alts": [],
+  "alts": [
+   [
+    "apartment",
+    "building",
+    "charged",
+    "collapse",
+    "connection",
+    "murder"
+   ]
+  ],
   "at": "2027-01-01T11:16:52+00:00",
   "id": [
-   "germany"
+   "germany",
+   "leverkusen"
   ],
   "key": "germany-apartment-collapse",
   "kind": "charges",
@@ -8844,5 +8870,36 @@
    "truck"
   ],
   "what": "A box truck exploded in Manhattan's East Village, leaving at least three people injured and prompting a police investigation."
+ },
+ {
+  "alts": [],
+  "at": "2027-01-01T22:53:28+00:00",
+  "id": [
+   "a320",
+   "airbus",
+   "fort",
+   "jetblue",
+   "lauderdalehollywood"
+  ],
+  "key": "jetblue-fort-lauderdale-emergency-landing",
+  "kind": "event",
+  "niche": "FLIGHT",
+  "src": "first",
+  "tid": [
+   "jetblue"
+  ],
+  "tk": [
+   "141",
+   "airport",
+   "emergency",
+   "gear",
+   "hollywood",
+   "international",
+   "landing",
+   "lauderdale",
+   "nose",
+   "without"
+  ],
+  "what": "A JetBlue Airbus A320 with 141 people on board made an emergency landing without its nose gear at Fort Lauderdale-Hollywood International Airport."
  }
 ]

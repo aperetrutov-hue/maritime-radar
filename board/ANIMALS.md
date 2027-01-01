@@ -1,8 +1,8 @@
-# News board — Sat 02 Jan 00:24 Vilnius
+# News board — Sat 02 Jan 00:53 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## ANIMALS
-- **78** 🇺🇸 🎥 **Louisiana alligator attack** — A 27-year-old man was found dead in a Louisiana canal after surveillance video captured an alligator attack.
-  - Angle: Man found dead after alligator attack caught on camera · Show: surveillance video · Next: autopsy report
-  - 8 outlets · first report 29 h ago · YT best: WRAL 1K in 30.4h · [news](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTXNSYWMtTzhVcWpHS25QcERiODM5NmNwbWRoWmhCNkY1aldkNWtfTm96UlMtbmNIQWVWLTRNR3pBa29ycGxVam9xS3hZRkFhckRKaUVkRUFra3c1U3EtVHVCemVJaEo0d3UzWmU0aFFObHlOT20xOVd5S056ZTdGOGJPalpoTE1CYUc2MEZ0U1ZtckNiVUc3Ti1PUm5hXzlNNlFMdHRxSVMxTEdXTGRKVzd5aTlZTVZnR253SkZlMGhUOU0?oc=5)
+- **74** 🇺🇸 🎥 **Louisiana alligator attack** — A 27-year-old man was found dead in a Louisiana canal after surveillance footage captured an alligator attack.
+  - Angle: Louisiana man found dead after alligator attack caught on camera · Show: surveillance camera footage · Next: autopsy report
+  - 8 outlets · first report 30 h ago · YT best: WRAL 1K in 30.4h · [news](https://news.google.com/rss/articles/CBMitwFBVV95cUxQYUtqcWgtLU4yVlRScFdZS25ITVpCR0s5NUFFc2dwWUlkMFQ3dXA4VWV1OG9Ta3NvOXg0eEs3SjRBNzFRcGl2T3lQbkw0aXRBaWNHU0g3cURwdWp1WU10bTM4TkpTdWUzWmJLZ1Y1UkhCV0VRMjN5RTJ1Qlh5ME90ckQxLXUzRGZURV9oMDN4bV9BZ015YXJEZ3ExMjRzWEpURjQ3WU5pNXRKY2ljM1JwV3FwVi1aQkk?oc=5)

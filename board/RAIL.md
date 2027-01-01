@@ -1,4 +1,4 @@
-# News board — Sat 02 Jan 00:24 Vilnius
+# News board — Sat 02 Jan 00:53 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -11,7 +11,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 56 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMioAJBVV95cUxNUGVZR2t2a0RyY010Q3VqSV9ocmVuZnVHZzNDUkkwMVZSaEh6MjN0WVpjRV9sckc1S296TkhROFN0cElIRFM5eHRLeWNBWUNKaXhXTUt6QlVoN1lsaHlmNUlac21WX0p6amYyTl9CaVNUN0pwY0JKS21hLTczZDB2MHg3dl9pNGJUUUpPQ2xFY3VZeFEwWlFzNWlxdHFOUjZXbzFiUDhaYnAxZGprUnpxenlyWWYwSHpPVUVjUEpCYjBaaW1BUUN4bFBCUFk3bFptZ1p5eFZYc1c1OTdUMXFQdTM5V2R3NVk0VHpmaEV6Y0lZeHlkZ2pzQmpWNW5BX2Q1T0RVSjZ5VnM4X1d4SkR2MUc5NUxCOFQtZmVHemt2QmU?oc=5)
 - **45** 📹 **Jajpur train derailment** — A coal-laden goods train has derailed at Haridaspur station in the Jajpur district.
   - Angle: Coal-laden goods train derails in Jajpur · Show: derailment scene
-  - 3 outlets · first report 9 h ago · [news](https://news.google.com/rss/articles/CBMiYkFVX3lxTE42TGxwajRLOXgzQllHUjk2dWFIQUxRRnlqdWhOb3YyaHBBMmhYNWplb200QXM5Mk5hSExFSGJrMmo4czlpVzJTbjZKQ2hVQW04dm1sblZfbU5TYlJHVnZhT19n?oc=5)
+  - 3 outlets · first report 10 h ago · [news](https://news.google.com/rss/articles/CBMiYkFVX3lxTE42TGxwajRLOXgzQllHUjk2dWFIQUxRRnlqdWhOb3YyaHBBMmhYNWplb200QXM5Mk5hSExFSGJrMmo4czlpVzJTbjZKQ2hVQW04dm1sblZfbU5TYlJHVnZhT19n?oc=5)
 - **45** 🇺🇸 **Norfolk Southern East Palestine settlement** — Norfolk Southern has reached a $165 million settlement with Ohio and Pennsylvania regarding the 2023 East Palestine train derailment.
   - Angle: Norfolk Southern reaches $165 million settlement for East Palestine derailment · Show: press conference
-  - 42 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMiggFBVV95cUxOd1oyUGd5OE04aFROcmVDTHgwRUF3QWFORGVaY1NBOFVRaHNqYmREZm52TzBzWmh1OFE4WTUzYUJ4MHh6TW45OGVIZDdqdkc5ckRWcF9ZbXZfZXdHZlVYQ2dIUkxlMzlmRi1wcFFLS2RUeHFVWlY5SERfUGc4N2didjF3?oc=5)
+  - 42 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMiggFBVV95cUxOd1oyUGd5OE04aFROcmVDTHgwRUF3QWFORGVaY1NBOFVRaHNqYmREZm52TzBzWmh1OFE4WTUzYUJ4MHh6TW45OGVIZDdqdkc5ckRWcF9ZbXZfZXdHZlVYQ2dIUkxlMzlmRi1wcFFLS2RUeHFVWlY5SERfUGc4N2didjF3?oc=5)

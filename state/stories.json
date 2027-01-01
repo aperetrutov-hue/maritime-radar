@@ -3681,6 +3681,41 @@
   "topic": "Fishing boat storm grounding",
   "us": true
  },
+ "fll-airport-accident": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2027-01-01T22:53:28+00:00",
+  "brk_score": 10,
+  "first_seen": "2027-01-01T22:53:28+00:00",
+  "headlines": [
+   "NBC 6. . Fort Lauderdale-Hollywood International Airport is closed until futher notice Friday due to an \"aircraft accident,\" officials said.\n\nDeparting flights to FLL were also grounded, according to the Federal Aviation Administration. The ground stop is scheduled to last until 6:15 p.m., with a possibility of extension.\n\n#Emergency #FLL #Broward #Airport  #Breaking"
+  ],
+  "hot": null,
+  "last_seen": "2027-01-01T22:53:28+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNNnNCdFB3RjBXQTByVzdPX1RNUFBnaGtkSzZPNXVfV3NsalNScV9udDZfU2VrM0tfSXVKM0JBZlZZNU1zeWVBQnpxa2lFWUlYMXB5WENwUXRiMEg4bnB2b3F2UkJDV0JlaUVfTnd0SjBRMmtBd2RCU1hDakFLRDNrcXhIazdOYnhqSFVqTnFPTTRJTkd6cmttcmNKaVhOTjZRS0dpYXZSZGkwclR6czJVMkFMbkxzMXRmTnlTdnRldms4YUxYS3dETWZHakw1MWNtYW5LcUNwUzJiVTBORWVnNQ?oc=5",
+   "published": "2027-01-01T22:45:40+00:00",
+   "title": "NBC 6. . Fort Lauderdale-Hollywood International Airport is closed until futher notice Friday due to an \"aircraft accident,\" officials said.\n\nDeparting flights to FLL were also grounded, according to the Federal Aviation Administration. The ground stop is scheduled to last until 6:15 p.m., with a possibility of extension.\n\n#Emergency #FLL #Broward #Airport  #Breaking"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNNnNCdFB3RjBXQTByVzdPX1RNUFBnaGtkSzZPNXVfV3NsalNScV9udDZfU2VrM0tfSXVKM0JBZlZZNU1zeWVBQnpxa2lFWUlYMXB5WENwUXRiMEg4bnB2b3F2UkJDV0JlaUVfTnd0SjBRMmtBd2RCU1hDakFLRDNrcXhIazdOYnhqSFVqTnFPTTRJTkd6cmttcmNKaVhOTjZRS0dpYXZSZGkwclR6czJVMkFMbkxzMXRmTnlTdnRldms4YUxYS3dETWZHakw1MWNtYW5LcUNwUzJiVTBORWVnNQ?oc=5",
+  "names": [],
+  "one_line": "Fort Lauderdale-Hollywood International Airport is closed following an aircraft accident.",
+  "recent": [
+   {
+    "published": "2027-01-01T22:45:40+00:00",
+    "source": "Facebook",
+    "trade": false
+   }
+  ],
+  "score": 10,
+  "sources": [
+   "Facebook"
+  ],
+  "title": "NBC 6. . Fort Lauderdale-Hollywood International Airport is closed until futher notice Friday due to an \"aircraft accident,\" officials said.\n\nDeparting flights to FLL were also grounded, according to the Federal Aviation Administration. The ground stop is scheduled to last until 6:15 p.m., with a possibility of extension.\n\n#Emergency #FLL #Broward #Airport  #Breaking",
+  "topic": "FLL airport accident",
+  "us": true
+ },
  "flood-rescue-incident": {
   "alerted": null,
   "big_sent": false,

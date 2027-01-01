@@ -1,5 +1,5 @@
 {
- "ai_calls": 7,
+ "ai_calls": 13,
  "alerts": [],
  "blocked": [],
  "items": [
@@ -114,9 +114,18 @@
    "story": "kashmir-avalanche",
    "title": "Helicopter evacuation begins in Drass district to rescue 225 stranded labourers",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "fll-airport-accident",
+   "title": "NBC 6. . Fort Lauderdale-Hollywood International Airport is closed until futher notice Friday due to an \"aircraft accident,\" officials said.\n\nDeparting flights to FLL were also grounded, according to the Federal Aviation Administration. The ground stop is scheduled to last until 6:15 p.m., with a possibility of extension.\n\n#Emergency #FLL #Broward #Airport  #Breaking",
+   "us": true
   }
  ],
  "morning_sent": false,
- "world_sent": [],
+ "world_sent": [
+  "jetblue-fort-lauderdale-emergency-landing"
+ ],
  "yt_searches": 0
 }
