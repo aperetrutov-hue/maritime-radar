@@ -1,7 +1,13 @@
 {
- "ai_calls": 13,
+ "ai_calls": 14,
  "alerts": [],
- "blocked": [],
+ "blocked": [
+  {
+   "conf": 90,
+   "reason": "Military site bombing and drone defense",
+   "title": "Cuba says drones at bombed military site were for defense"
+  }
+ ],
  "items": [
   {
    "breaking": false,
@@ -121,6 +127,34 @@
    "story": "fll-airport-accident",
    "title": "NBC 6. . Fort Lauderdale-Hollywood International Airport is closed until futher notice Friday due to an \"aircraft accident,\" officials said.\n\nDeparting flights to FLL were also grounded, according to the Federal Aviation Administration. The ground stop is scheduled to last until 6:15 p.m., with a possibility of extension.\n\n#Emergency #FLL #Broward #Airport  #Breaking",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "hit-and-run-collision",
+   "title": "Hit-and-run involving white Volkswagen in Atlanta, Atlanta GA",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "hydromover-sinking-singapore",
+   "title": "Singapore-built all-electric cargo vessel sinks in local waters, crew escape unhurt",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 65,
+   "story": "brazil-fishing-ship-sinks",
+   "title": "Santos goalkeeper Diógenes Vinícius dies in boat accident",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "murray-river-boat-capsizing",
+   "title": "Victorian Marine Investigation Unit to head Impey inquiry",
+   "us": false
   }
  ],
  "morning_sent": false,
