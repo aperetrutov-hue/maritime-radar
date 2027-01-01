@@ -3721,6 +3721,41 @@
   "topic": "Cargo ship rescue",
   "us": false
  },
+ "french-navy-narco-sub": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2027-01-01T07:24:34+00:00",
+  "brk_score": 60,
+  "first_seen": "2027-01-01T07:24:34+00:00",
+  "headlines": [
+   "Massive cocaine haul seized in French Navy's largest operation of the year"
+  ],
+  "hot": "french-navy-narco-sub",
+  "last_seen": "2027-01-01T07:24:34+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE14S1ZPR2ZYcU9DSXA1Y0ZsN1lBT3IyRjgxalVPUFg4RUp2dmZCdWkwQmpkeDNpRXQtanZ4VE1OYmdSUmJmS215Q253?oc=5",
+   "published": "2026-12-31T23:48:18+00:00",
+   "title": "Massive cocaine haul seized in French Navy's largest operation of the year"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE14S1ZPR2ZYcU9DSXA1Y0ZsN1lBT3IyRjgxalVPUFg4RUp2dmZCdWkwQmpkeDNpRXQtanZ4VE1OYmdSUmJmS215Q253?oc=5",
+  "names": [],
+  "one_line": "The French Navy has conducted its largest drug seizure of the year, intercepting a massive shipment of cocaine at sea.",
+  "recent": [
+   {
+    "published": "2026-12-31T23:48:18+00:00",
+    "source": "Roya News English",
+    "trade": false
+   }
+  ],
+  "score": 60,
+  "sources": [
+   "Roya News English"
+  ],
+  "title": "Massive cocaine haul seized in French Navy's largest operation of the year",
+  "topic": "French Navy drug seizure",
+  "us": false
+ },
  "georgia-flooding-douglas": {
   "alerted": null,
   "big_sent": false,
@@ -6852,29 +6887,39 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
+  "brk_at": "2027-01-01T07:24:34+00:00",
+  "brk_score": 45,
   "eff": 34,
   "first_seen": "2026-12-31T17:28:36+00:00",
   "headlines": [
-   "Nine Cuban rafters arrive in the Cayman Islands"
+   "Nine Cuban rafters arrive in the Cayman Islands",
+   "Coast Guard interdicts 67 aliens near San Diego"
   ],
   "hot": null,
-  "last_seen": "2026-12-31T17:28:36+00:00",
+  "last_seen": "2027-01-01T07:24:34+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMTJPUmxVNW92dGJHbjJGTWVQRHhNM3VTSWlKNjRKTU9NRFNOM1NubkZFcG5OZUVjU0IyN0VBZk5UMnpYTnduRzdYa2RnOGtrYXFrNDQ3VDJWdFUtY3FzTDBZdDB4cm5Ka0FCVXloQTdCTnB6NFQ1U1RoVzVoNEFwQnFTaUFpVll2TjFsOWRQZWxlVTRrb25DX3M5a0dvVXAtdEFqNWwwTXdFN2xnSndiYzI2WWtBdw?oc=5",
-   "published": "2026-12-30T23:47:58+00:00",
-   "title": "Nine Cuban rafters arrive in the Cayman Islands"
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5HYkp6OGc0eFVOaFVzWXByaXBDX3A0UHJpaGFFX0JER1R3UmNXVU5ndG9FNXV6Vi0ydnFlMHlxZndodF9ERjZrOVkwWkN1MEsyT1hsOGl6Y1BlRHRpZmJCTEhxdkFzVEgyM1BVbEh2bmpqRktlY3c?oc=5",
+   "published": "2027-01-01T06:06:53+00:00",
+   "title": "Coast Guard interdicts 67 aliens near San Diego"
   },
-  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMTJPUmxVNW92dGJHbjJGTWVQRHhNM3VTSWlKNjRKTU9NRFNOM1NubkZFcG5OZUVjU0IyN0VBZk5UMnpYTnduRzdYa2RnOGtrYXFrNDQ3VDJWdFUtY3FzTDBZdDB4cm5Ka0FCVXloQTdCTnB6NFQ1U1RoVzVoNEFwQnFTaUFpVll2TjFsOWRQZWxlVTRrb25DX3M5a0dvVXAtdEFqNWwwTXdFN2xnSndiYzI2WWtBdw?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5HYkp6OGc0eFVOaFVzWXByaXBDX3A0UHJpaGFFX0JER1R3UmNXVU5ndG9FNXV6Vi0ydnFlMHlxZndodF9ERjZrOVkwWkN1MEsyT1hsOGl6Y1BlRHRpZmJCTEhxdkFzVEgyM1BVbEh2bmpqRktlY3c?oc=5",
   "names": [],
-  "one_line": "Nine Cuban rafters have arrived in the Cayman Islands after a sea crossing.",
-  "recent": [],
-  "score": 35,
-  "sources": [
-   "CiberCuba"
+  "one_line": "The US Coast Guard intercepted a vessel carrying 67 migrants near the coast of San Diego.",
+  "recent": [
+   {
+    "published": "2027-01-01T06:06:53+00:00",
+    "source": "United States Coast Guard News (.mil)",
+    "trade": false
+   }
   ],
-  "title": "Nine Cuban rafters arrive in the Cayman Islands",
+  "score": 45,
+  "sources": [
+   "CiberCuba",
+   "United States Coast Guard News (.mil)"
+  ],
+  "title": "Coast Guard interdicts 67 aliens near San Diego",
   "topic": "Migrant boat arrival",
-  "us": false
+  "us": true
  },
  "migrant-boat-sinking": {
   "alerted": null,

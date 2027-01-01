@@ -560,7 +560,7 @@
  "air-france-miami-threat": {
   "added": "2026-12-29T05:38:01+00:00",
   "first": "2026-12-28T19:47:26+00:00",
-  "last_check": "2026-12-29T05:38:01+00:00",
+  "last_check": "2027-01-01T07:24:34+00:00",
   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPVkZfQ1ZBYnRMQThLSUR6S1FTbkZyUWstUHlmakU1d0xXNlR3dk9HLUIyM0VJNmJiMi12NFMtVXpMUU1kYTJmdTVwc2N4OW1KRHMwNy1oa0NwelBYMTJWQ29DeE5mSGVURm9LbHBNV1NSbHlxb0pUeTBPWDZFdHBwSzNqaERBbzNyaVZwUUxZSUQ3R1RrRDBaWjlkWDBhRUVjZGZTQ3pVak15OHRyUG9OMnpSN1lNR1Z3am5wR2RZUUlxcnpO0gHYAUFVX3lxTE1XMExsMFBzX3ZBUUI0djVwZlRKVUNlXzBPWjFkaFdzbHQ2bFlQR1E5Mm9Mam1xcmo0dkk5cmRkRndoQ2FISlJ1NlQtUEdya1g5cVQyVl84QUhsaEtnelJkQk90Um4zc2M2dmFtUi05NzRzVF9FTE05Nk9mZGtMTE8tdG9Tc3lqZXdXQ0lna1VkOFVRSXJ3V1lvS1B2R2FpeEFGTHZMS1VjTzJISDRRM3pMdFlucnlHUnVOVkVpM0RuWWhJNmRUUGlRVkNxd3luc1ROWFpRemZucA?oc=5",
   "next": "FAA investigation report",
   "next_date": "2027-01-29",
@@ -814,6 +814,28 @@
   "one_line": "The National Weather Service is investigating a possible tornado in Altadena after an RV was flipped during a storm.",
   "topic": "Altadena tornado damage",
   "waves": []
+ },
+ "altadena-tornado-storm": {
+  "added": "2027-01-01T07:24:34+00:00",
+  "first": "2027-01-01T00:28:15+00:00",
+  "last_check": "2027-01-01T07:24:34+00:00",
+  "link": "https://youtu.be/ydm0ke63CV0",
+  "next": "Damage assessment report from local authorities",
+  "next_date": "2027-01-03",
+  "niche": "WEATHER",
+  "one_line": "A tornado struck Altadena as a powerful bomb cyclone brought heavy flooding and power outages across Southern California.",
+  "topic": "Altadena tornado and California storm",
+  "waves": [
+   {
+    "at": "2027-01-01T07:24:34+00:00",
+    "headline": "Tornado hits Altadena in Los Angeles as storm upends New Year celebrations",
+    "kind": "report",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0xU3MwNFBNLXZVSU9mMG4tNWNHRm9PV3k4bHFOcHdvb2c5dVM5aUV2Z0RteUpMYks0a3VFVVRwdkp1X1l5SXJUV3loc0hxYS1mUmRKeXM1SThCMms?oc=5",
+    "outlets": 8,
+    "size": 8,
+    "what": "The National Weather Service has officially confirmed that an EF0 tornado touched down in Altadena during the New Year's Eve storm."
+   }
+  ]
  },
  "american-dream-mall-evacuation": {
   "added": "2026-12-27T06:24:19+00:00",
@@ -3769,11 +3791,11 @@
   "added": "2027-01-01T04:29:34+00:00",
   "first": "2026-12-31T07:00:00+00:00",
   "last_check": "2027-01-01T04:29:34+00:00",
-  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaS03amxKWnVsQ1djeldRUHlobXlLNU5uVlBSS1UyOVNmcXhBMVZOV2V2bER0V0lmQzdnZVY0NjRrVGJGTFdxcGFsaXJYZWlJUGkxWncxVUFPMTFBRTVMUk5GSUtGUFlxMVlmMTIxdjVDckw1Zi0tYUo1eTJkNmZVNlJfSnlDY21KbndlRzhDNXl0Qk1BeC1BNzdBd0hJV2h5cmpRc1VZcTJ4cXZnVWVVZUdTNlg?oc=5",
-  "next": "storm damage assessment",
+  "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQQnl6RkFlSEJLZnBtMDZpbVBJRnc1eUlDYlRQazBEdjhSN3NaM1ZRZFE3SnVzQTktVVlnNzBiWmJPZUI4SHphd2tndnlaTnhWMU1LcEg0ZzBfMXoyX0J1ODdTc1BtSlhOWlVVdFRvZ2Q4WGtQM09UNmZKdlRQeWcwYlpBMjZDT2FuX0txLWQzc180aGtZRUxmaF9ocXBleTgzUWlLQlBWVW1qZjJfVWZmZWx3MFAxcjlFSkQyQjlkQnJuZUx4QmZTMUYtQmd4akJ0cWxz?oc=5",
+  "next": "Storm damage assessment",
   "next_date": "2027-01-03",
   "niche": "WEATHER",
-  "one_line": "A massive winter storm has brought blizzard conditions to the mountains and flash flooding to Southern California, leaving thousands without power.",
+  "one_line": "A massive winter storm in California has caused widespread flooding, evacuations, and a tornado in Altadena.",
   "topic": "California winter storm",
   "waves": []
  },
@@ -3996,7 +4018,7 @@
  "cascades-mountain-snow-weekend": {
   "added": "2026-12-20T21:59:07+00:00",
   "first": "2026-12-19T19:47:07+00:00",
-  "last_check": "2026-12-29T04:18:42+00:00",
+  "last_check": "2027-01-01T07:24:34+00:00",
   "link": "https://youtu.be/e4q0C_7u_7A",
   "niche": "WEATHER",
   "one_line": "A heavy snow weekend arrives in the mountains with up to three feet expected in the Cascades.",
@@ -4016,7 +4038,7 @@
  "cascades-snowy-weekend-winter-driving": {
   "added": "2026-12-20T22:28:36+00:00",
   "first": "2026-12-19T19:46:36+00:00",
-  "last_check": "2026-12-29T04:18:42+00:00",
+  "last_check": "2027-01-01T07:24:34+00:00",
   "link": "https://youtu.be/e4q0C_7u_7A",
   "niche": "WEATHER",
   "one_line": "A snowy weekend brings up to 3 feet of snow to the Cascades and hazardous driving conditions.",
@@ -6676,11 +6698,11 @@
   "added": "2026-12-31T01:14:14+00:00",
   "first": "2026-12-30T21:17:53+00:00",
   "last_check": "2026-12-31T01:14:14+00:00",
-  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOalRwTGZGcXNzcFBmXzRpT1M5YjVoMGRQbXRYdm5QN3F1d0N3RjVwUFhWNnVaYnA4ZDBZWmM0Ni1WanVjSTY3WERsNFk1dzJmdzFnSmVOY3F3TUZSelRLYndscXZldTMtZWRkSnRyN1Q5UUZOdUlXMTBVdW1IZ25Ud3cyaUc?oc=5",
-  "next": "NTSB-style investigation report",
+  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9wc29YWG4yUEpRcVpDTWpDdkhLNDgzUlpHNWV6OW5jd2k2UGV5MXktMV9yUzZBekRsbmVGWnJsbUNuYXJfU2JUajdYQ1R2Yzl0VTZHSWR5RmJ6Y0JyRkZlQ253SDVZU3lITzB5VHFPeGl2ZTk3SEc0V2VlLXNsUnM?oc=5",
+  "next": "investigation report",
   "next_date": "2027-02-01",
   "niche": "FLIGHT",
-  "one_line": "Two Ecuadorian Air Force members were killed when their King Air plane crashed into buildings in Cuenca and ignited a fire.",
+  "one_line": "A military aircraft crashed into buildings in Cuenca, Ecuador, resulting in at least 2 deaths and multiple injuries.",
   "topic": "Ecuador military plane crash",
   "waves": [
    {
@@ -6760,7 +6782,7 @@
  "el-seras-shot-dead-livestream": {
   "added": "2026-12-15T00:32:18+00:00",
   "first": "2026-12-14T09:58:11+00:00",
-  "last_check": "2026-12-29T04:18:42+00:00",
+  "last_check": "2027-01-01T07:24:34+00:00",
   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNYm5FdDdtMG95c1RMSUU3OUhiVTN6NVdPZmV2M01rUFFGUzc1dGpGN3U5eVpyLXNTaDg3SlRVc3V0cW0xQWVpVHVUb1Q1TUZqdnVpTTdubzlTRzVFSUIzaDhITU5TU1V0Nnl5T0w1eHpwMnpxTkxxbE1yc05qZWZydEpLd2ZUOU95cER5TVlpQ19GYUI4aG96YXhZV1JEdWJ4SFd5c1h0UVliN0VzVTF1YU9oaEJMaGM2RUJiWjZFWkFsalZtLWJN?oc=5",
   "next": "Court trial",
   "next_date": "2027-01-15",
@@ -8410,7 +8432,7 @@
  "florida-learjet-crash-weather-warning": {
   "added": "2026-12-16T23:49:38+00:00",
   "first": "2026-12-16T20:00:00+00:00",
-  "last_check": "2026-12-29T04:18:42+00:00",
+  "last_check": "2027-01-01T07:24:34+00:00",
   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWTVWeFJuQWZhSUViaGUyZ0xUcXBLcXlHTHppbThVLXJjWWZzenlFcThhcy0tSDdxODMxRk5MdmRSd19tbjZaMGRYZnF2OHJya3V6aHVNNEEtd2RpaHVsaENXMVZaYThRS1RpLWd5TVZYU1E0Z0JFUEY2VnlwZ3pVM1lCejVscTZBNmJIWGczbHc3b2JibnBxMDJDTVNZYjhKZGl0dEUzZllYTFpXbnk4Y9IBtgFBVV95cUxQZktFSHFqT0V1VlNQdnlqeFZRUFA1c0lHT0ZXY0M4SWxDSDBrMHlfR0R1cFBJU1lZNXdFZjJobXZNaEdqQm5PendieWtIdVVISnJUbl9adzVtbmhjQVVYbFhibXJjZVZsVkdkVWdSQTF3LVlfZmdkN2lhOUJEYlNwYldMQ0NwdzdhbEdDeXdwRXktVTBhRWlhc2M5bFJGUEMwbXVDelJ6b0NEQlNsYnlUeFB3aFJNZw?oc=5",
   "next": "NTSB final report",
   "next_date": "2027-12-18",
@@ -10962,11 +10984,11 @@
   "added": "2026-12-31T10:59:04+00:00",
   "first": "2026-12-25T15:58:14+00:00",
   "last_check": "2026-12-31T10:59:04+00:00",
-  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPaG91OFhUVlNPWU01bXR6OVBFYXVoNkxOUnA2MThTQVdjeEpMZTJEOWFNWG11ZEVRZGkya2N4bGlxejNTNnZCMzBMc3JXS2VTLURYRDY1eWpJUmh3MDQ3bm9yT2lMX1pCYmtQbTRYTWFaLWJMcG9mSDRwMXM2dEFIRUpPWG02R0YzczBFSDV6MUQ?oc=5",
-  "next": "Recovery efforts update",
+  "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBBNTdWZnJPejYyNi02TEtUV2h6LWR2TFdsN3g1VS1TaE9mRGhIUVdVZXdBNnFSWC1sVjcxRlpJeF9KejdwSkR4RUNUNUUxMDZaTDRyLTF6a2VLQ2s?oc=5",
+  "next": "search and rescue update",
   "next_date": "2027-01-02",
   "niche": "DISASTER",
-  "one_line": "At least 65 people have been killed after an avalanche buried a remote village in Indian-controlled Kashmir.",
+  "one_line": "An avalanche has buried a remote village in Kashmir, resulting in at least 60 confirmed deaths.",
   "topic": "Kashmir avalanche disaster",
   "waves": [
    {
@@ -14716,7 +14738,7 @@
  "mountains-snowy-weekend-driving-conditions": {
   "added": "2026-12-20T20:22:03+00:00",
   "first": "2026-12-19T19:42:34+00:00",
-  "last_check": "2026-12-29T05:15:35+00:00",
+  "last_check": "2027-01-01T07:24:34+00:00",
   "link": "https://youtu.be/e4q0C_7u_7A",
   "next": "Clearing of the highway and rescue operations report",
   "next_date": "2026-12-23",
@@ -14845,7 +14867,7 @@
   "next": "NTSB preliminary report",
   "next_date": "2027-01-31",
   "niche": "FLIGHT",
-  "one_line": "A medical transport flight crashed off the coast of Nantucket after reporting an electrical issue.",
+  "one_line": "A medical transport plane crashed off the coast of Nantucket after reporting electrical issues.",
   "topic": "Nantucket medical plane crash",
   "waves": []
  },
@@ -15713,7 +15735,7 @@
  "northern-us-christmas-week-winter-storm": {
   "added": "2026-12-20T20:22:03+00:00",
   "first": "2026-12-20T11:58:03+00:00",
-  "last_check": "2026-12-29T05:15:35+00:00",
+  "last_check": "2027-01-01T07:24:34+00:00",
   "link": "https://youtu.be/LrXpt-eKsSQ",
   "next": "storm landfall",
   "next_date": "2026-12-23",
@@ -16797,7 +16819,7 @@
  "our-jfk-el-al-crj": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-12-15T00:00:00+00:00",
-  "last_check": "2027-01-01T01:05:09+00:00",
+  "last_check": "2027-01-01T07:24:34+00:00",
   "niche": "FLIGHT",
   "one_line": "towed El Al 787 struck a Delta Connection CRJ-900 at JFK",
   "ours": true,
@@ -22565,6 +22587,18 @@
   "niche": "ROAD",
   "one_line": "At least 23 people are killed and 26 injured when a tour bus plunges off an icy cliff in eastern Turkey.",
   "topic": "Tour bus plunges off cliff in eastern Turkey",
+  "waves": []
+ },
+ "turkey-tour-bus-crash": {
+  "added": "2027-01-01T07:24:34+00:00",
+  "first": "2026-12-31T02:54:00+00:00",
+  "last_check": "2027-01-01T07:24:34+00:00",
+  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSEZFNHZYTXlpalV3akZJY0gxMEctN1hlbWs4Nm90bjZETXRGSms4OThHU2lsRGVkTTZyQlF6c1RvaTBkRVRQUFZtb2VyME5Ld0tXNi1NN2hDY0p5U0tMSXcxWDRWc2tKd2NzV2tWLXJYYmVXNUpyRWtPdXhVXzVNbWtNSHZDbEtRTHpBT2F3WDVfalRGd0RTa9IBngFBVV95cUxOREhZWnBwV3JBbmo0UkY4ZzRHY3ZudG9wTjVyelRaY1hxT045cDlvaW9Eakc0VV91cmhuMkowLVJySGNwZ2JEMF9QQWE0SDctZlFBaGF6RVJtbmpYTFg3MXhYRHlqb21XSlN5Y09WbmIybEtIR3FaNkhGaFp6eUZGTlRDMHVmVlBla0VYdm5oaXdyLWtDd3hVUlN1T19mdw?oc=5",
+  "next": "Investigation into crash cause",
+  "next_date": "2027-01-05",
+  "niche": "ROAD",
+  "one_line": "A tour bus crash in eastern Turkey has left 23 people dead and 26 injured after the vehicle plunged into a ravine.",
+  "topic": "Turkey tour bus crash",
   "waves": []
  },
  "turkiye-bus-crash": {

@@ -1,5 +1,5 @@
 {
- "ai_calls": 99,
+ "ai_calls": 103,
  "alerts": [],
  "blocked": [
   {
@@ -1042,6 +1042,20 @@
    "score": 45,
    "story": "none",
    "title": "Submarine Cable Fault Affects Internet in Pakistan, Leaving 70% Users Without A Connection",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "migrant-boat-landing",
+   "title": "Coast Guard interdicts 67 aliens near San Diego",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 60,
+   "story": "french-navy-narco-sub",
+   "title": "Massive cocaine haul seized in French Navy's largest operation of the year",
    "us": false
   }
  ],
