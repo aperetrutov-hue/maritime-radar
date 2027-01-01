@@ -1,4 +1,4 @@
-# News board — Fri 01 Jan 08:26 Vilnius
+# News board — Fri 01 Jan 08:55 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -11,10 +11,10 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 21 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMilwFBVV95cUxNMTg2ZURpakp0X0ZSYzhtSzFybFRjblBYY1lUTm94NTRfQmNBSUNIVXRicWlWcjIzRmUzalVTZUZiRW5tVGV5MlRlQzFHS2FzaEhOcWJJSlN6Z0pJbTFFd0VBWUs3bFBST1RLM2tEQUhTQld2a2lwMkZYT05LczMtR1V6ci1KSkQyWjd3dFpHTUt0c3dXRnpV?oc=5)
 - **53** 🇺🇸 **US respiratory virus surge** — Health officials are reporting a surge in flu, COVID-19, and RSV cases across multiple US states.
   - Angle: Tripledemic of flu, COVID, and RSV spreading across the US · Show: health charts
-  - 5 outlets · first report 44 h ago · YT best: NBC News 45K in 2.2h · [news](https://news.google.com/rss/articles/CBMioAFBVV95cUxQWGRZb1pnQ2w0R0VyVGl4NlFhRWwyVmNGN0lJelN4R1NDTWlvTFQybHZnM2FtT1BKWTdESlI4MlpuanR6amJaMDRXM3ZHcVFWcFFnNTVXWWdLbGRFdFBoMWplV3ZrRGhNcmN4dHBiM1hqNzQ2UTdsY3QtbFg3cThqR2NaeWU4NWhqR3paRHN2SlFlRUtfSWRCZzRiZG9YZ1M40gGmAUFVX3lxTE5RbW5yeDYtcUVrWDBMRDZLQUJ0RW9fZ2NOTlIwdzBES1dHMjB3d0pMVGRCM3F3OWdoYzFYVDdKQ0JOS3Z5QTdlV3JjWkpaWGJfUDliYTdHM00wdU9iOWtaeGpKazZMeTFYMFVXNlRVQy05TzJScE1mbVQyVjI1YVMxSGFUN0FObnNwSVROOFQwYzczZ2VPZnlaeG1WNUMwZ1c1LWpOT0E?oc=5)
-- **49** 🇺🇸 **Arkansas bird flu outbreak** — Highly pathogenic avian influenza has been confirmed in Independence and Arkansas counties, affecting over 50,000 birds.
-  - Angle: Bird flu confirmed in two Arkansas counties, 50,000 birds impacted · Show: poultry farm · Next: CDC update
-  - 7 outlets · first report 12 h ago · [news](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNDY2RTc4QTE2bTRMMWZFLTFzRjN0UFY0QlNlbHVTWC1JOGhwR2hIMmtCMUZkZGxYdlFJN2hzQW9nX2FmY3drVXJ5NkhSaU1Kd2hibGhmWFhIYU12ckVuWTZTNmR4eW95UHpHNTZET2pjVzNNa1VFdmdfX3pzaDFaaXFXTjhyakd5RnphaHVzR1U3ZnRLdW5WaC1NMW5TV3AyNjB5Ti1rdjZBdnkwRUxQZW9oNmxrWUo1Qmk2bnFOWGE?oc=5)
+  - 5 outlets · first report 45 h ago · YT best: NBC News 45K in 2.2h · [news](https://news.google.com/rss/articles/CBMioAFBVV95cUxQWGRZb1pnQ2w0R0VyVGl4NlFhRWwyVmNGN0lJelN4R1NDTWlvTFQybHZnM2FtT1BKWTdESlI4MlpuanR6amJaMDRXM3ZHcVFWcFFnNTVXWWdLbGRFdFBoMWplV3ZrRGhNcmN4dHBiM1hqNzQ2UTdsY3QtbFg3cThqR2NaeWU4NWhqR3paRHN2SlFlRUtfSWRCZzRiZG9YZ1M40gGmAUFVX3lxTE5RbW5yeDYtcUVrWDBMRDZLQUJ0RW9fZ2NOTlIwdzBES1dHMjB3d0pMVGRCM3F3OWdoYzFYVDdKQ0JOS3Z5QTdlV3JjWkpaWGJfUDliYTdHM00wdU9iOWtaeGpKazZMeTFYMFVXNlRVQy05TzJScE1mbVQyVjI1YVMxSGFUN0FObnNwSVROOFQwYzczZ2VPZnlaeG1WNUMwZ1c1LWpOT0E?oc=5)
+- **49** 🇺🇸 **Arkansas bird flu outbreak** — Highly pathogenic avian influenza has been confirmed in two Arkansas counties, impacting over 50,000 birds.
+  - Angle: Bird flu confirmed in two Arkansas counties · Show: poultry farm footage · Next: CDC update
+  - 7 outlets · first report 12 h ago · [news](https://news.google.com/rss/articles/CBMiygFBVV95cUxQb0RKQTd3QXFmekJwb3lTWFN1YTNpczJZV1lmeDdDbnRLaGZ0cklUc0RfQ050LXZja05idWdTa2tjd0tSZ3pTRjd3WFVuMER4SDJ3dndtSjdSUnJodWRhdFVZVXNYelpNR21zR3NkU200ZEVxQWZzNHFDZGl1WENnT2R0WmM2U0o0ME12NEsxRHI0OV9Sc2M1bHUyaUtzNVFDcEl0Y0YxZGR5Q0RuaWdyN3d6dGh0bTJBclFFVTFCTjRGTEF2aU4yZVhR?oc=5)
 - **47** 🇺🇸 **Charlotte measles case** — A child in the Charlotte area has tested positive for measles following international travel.
   - Angle: Child in Charlotte tests positive for measles · Show: none · Next: health department exposure update
   - 7 outlets · first report 32 h ago · [news](https://news.google.com/rss/articles/CBMihAFBVV95cUxOdWs3d2l2b1RwUkk2WFpjZUNjSGg5R24tRjRLTVltR2taeFFvLUF2dkxtNDJrbExHVU5JYzlsc0tGanZ1ZUNTTEN3alR4SVVMbXNMZGsyeGtpRjZtc1ZyUS1FWWs5Unl2OHc5cEpCdy1qZ0VnR201YkZqRldtdE50bWgtQko?oc=5)
@@ -24,9 +24,9 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **45** 🇺🇸 **Measles outbreak** — New measles cases have been confirmed in a North Carolina child and a MERS patient's housemate in China.
   - Angle: New measles cases reported in North Carolina and China · Show: health warning
   - 7 outlets · first report 17 h ago · [news](https://news.google.com/rss/articles/CBMimwFBVV95cUxQWDduUU5JLVdfcUtoLUlzMDhibVZ5dHMwdG1RdFRsbnZrSXhsNnNqRFdiaTlXcElpTzUtZDhpVWZWZzEwcjFpVjFWY0JZeVdrdnVBYWd0RUFwWVZ2WGtRcF9ob3Q1c0dScFFuNnAyUnZMT3UxQ3hKeEhEOWpZaE5CT19wNEdmNVI1dTNrVFFWRTVCcHA2NlNURWQ4RQ?oc=5)
-- **45** 🇺🇸 **Nebraska measles outbreak** — Seven cases of measles have been confirmed in a Southwest Nebraska family.
-  - Angle: Seven cases of measles confirmed in Nebraska · Show: health department logo · Next: Health department update
-  - 9 outlets · first report 9 h ago · [news](https://news.google.com/rss/articles/CBMiigFBVV95cUxPS0FGSjRBb08yQUxQQW01VlZDaHFwUG5Od0w1eVpNaExoWWpYVDRlbkNpekdEU1h5d3JQcDU0dm9ydjhCZkpMbWlOeS1GaFBZWWx4akUtN3VqM1ZUQi14Z0dSS0stQm5ZRjVySmh2WjhDVnBtenR2bXNQbnpUS2poSDQwbUVpQi1iMUE?oc=5)
+- **45** 🇺🇸 **Nebraska measles outbreak** — Seven cases of measles have been confirmed in a single family in southwest Nebraska.
+  - Angle: Measles outbreak confirmed in Nebraska: 7 cases reported · Show: health department logo · Next: CDC health advisory
+  - 9 outlets · first report 10 h ago · [news](https://news.google.com/rss/articles/CBMiigFBVV95cUxPS0FGSjRBb08yQUxQQW01VlZDaHFwUG5Od0w1eVpNaExoWWpYVDRlbkNpekdEU1h5d3JQcDU0dm9ydjhCZkpMbWlOeS1GaFBZWWx4akUtN3VqM1ZUQi14Z0dSS0stQm5ZRjVySmh2WjhDVnBtenR2bXNQbnpUS2poSDQwbUVpQi1iMUE?oc=5)
 - **41** 🇺🇸 **Charlotte measles case** — A child in Charlotte, North Carolina, has tested positive for measles following international travel.
   - Angle: Child tests positive for measles in Charlotte after international travel · Show: health warning
   - 4 outlets · first report 32 h ago · [news](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQ2ZWV09YLXQyeV9KalZSd2l5eG9TWS1TQVdMSTNPUG4xYTdPVDF6MHB1d1dwSUQ5Rnh4d2JtSnhaTEZHYVlxbklhX1VyMk9TUHZNMmdRUldSVDNPdHMybmFYenRYVFpHVEhwTU9oRHVhY0pqbkdwd3Uwc1FTN1U4TjFrWTMyYVJsd3JFZzF6VUVEQ0ozbFZGY0x4Sk1MLTJzdENqVGRLS1M3TlnSAbABQVVfeXFMTW1YRnZyU01VWGluUmZSVGhJYnhyeS1RSFJ2SkhTd1dIZDZVdm5qTV9Mc3lqSFZRRHpSVEFPX1NaVDJoaG14MFFQSEZDNjVRdnQ2WkhoUnQ5MXYzWFo5NHAxUDVkUE02SXdGVmZDTmdISjN0dFZIdlJrSlVFYmZkei1ScEJILVBtZGgxT1BURnB4b0stMUR3R250WFEzcGYxTDBMQkUzWEpEQ2FlMzhWU1g?oc=5)
@@ -35,7 +35,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 10 outlets · first report 31 h ago · [news](https://news.google.com/rss/articles/CBMifkFVX3lxTE1aaGRlSGtEeEhTVlRYY2tmR2J6SXlFaGhrR1FDQjhZb2Zza0x1UXFFbFZWZjJJQVYxMnNCeF9FaXkyeFhycUZKaGdxWHhaeFREQ2tKV0NFZ1RibldrbFg3T3djSjFKTUxBd1MyeEJCLXhMM3ZrNHp1SHp6dG5xdw?oc=5)
 - **41** 🇺🇸 **Mystery illness investigation** — Experts suggest that the current 'mystery illness' circulating this winter may be linked to adenovirus.
   - Angle: Is Adenovirus Behind the Winter 'Mystery Illness'? · Show: medical graphics · Next: CDC health update
-  - 9 outlets · first report 30 h ago · [news](https://news.google.com/rss/articles/CBMifkFVX3lxTE1aaGRlSGtEeEhTVlRYY2tmR2J6SXlFaGhrR1FDQjhZb2Zza0x1UXFFbFZWZjJJQVYxMnNCeF9FaXkyeFhycUZKaGdxWHhaeFREQ2tKV0NFZ1RibldrbFg3T3djSjFKTUxBd1MyeEJCLXhMM3ZrNHp1SHp6dG5xdw?oc=5)
+  - 9 outlets · first report 31 h ago · [news](https://news.google.com/rss/articles/CBMifkFVX3lxTE1aaGRlSGtEeEhTVlRYY2tmR2J6SXlFaGhrR1FDQjhZb2Zza0x1UXFFbFZWZjJJQVYxMnNCeF9FaXkyeFhycUZKaGdxWHhaeFREQ2tKV0NFZ1RibldrbFg3T3djSjFKTUxBd1MyeEJCLXhMM3ZrNHp1SHp6dG5xdw?oc=5)
 - **41** 🇺🇸 **Mystery virus rumors** — Medical experts have clarified that there is no new 'mystery virus' circulating, despite high rates of respiratory illness.
   - Angle: Doctors dispel rumors of new 'mystery virus' as respiratory illness rates climb · Show: none
   - 3 outlets · first report 33 h ago · [news](https://www.nbcnews.com/health/cold-and-flu/adenovirus-mystery-virus-cold-flu-season-rcna616971)
