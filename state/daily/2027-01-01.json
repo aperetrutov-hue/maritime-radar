@@ -1,5 +1,5 @@
 {
- "ai_calls": 252,
+ "ai_calls": 253,
  "alerts": [],
  "blocked": [
   {
@@ -176,6 +176,11 @@
    "conf": 85,
    "reason": "Potential hostile attack on a commercial tanker in a high-risk conflict zone",
    "title": "Shafaq News..Unidentified projectile falls near tanker off Oman coast"
+  },
+  {
+   "conf": 85,
+   "reason": "Evacuation of embassy staff from Iran is linked to heightened regional geopolitical tensions and potential conflict.",
+   "title": "UK evacuates its embassy staff from Iran"
   }
  ],
  "items": [
@@ -2355,6 +2360,20 @@
    "story": "ancient-shipwreck-discovery",
    "title": "Huge £1.1bn treasure on sunken HMS Victory could be recovered after 300yrs",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "i-80-crash",
+   "title": "Car accident with vehicle in ditch near Grays Ferry, Philadelphia PA",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "local-fire-accident",
+   "title": "Nor'easter Sends Massive Tree Crashing Into Maryland Home, Trapping Three Inside",
+   "us": true
   }
  ],
  "morning_sent": true,

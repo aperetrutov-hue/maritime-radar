@@ -4766,26 +4766,35 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
+  "brk_at": "2027-01-01T21:07:04+00:00",
+  "brk_score": 20,
   "first_seen": "2027-01-01T19:01:28+00:00",
   "headlines": [
-   "Injury crash on westbound I-80 near I-580 split, Albany CA"
+   "Injury crash on westbound I-80 near I-580 split, Albany CA",
+   "Car accident with vehicle in ditch near Grays Ferry, Philadelphia PA"
   ],
   "hot": null,
-  "last_seen": "2027-01-01T19:01:28+00:00",
+  "last_seen": "2027-01-01T21:07:04+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWlE2N09XRTRDNGFtWVo4RVFpb1B0VHg0WnJ3bWFrT3JwWWZ0S1VzZWNhbXd6Wl9ZUHZUcXlBZFFOa050U1BBZ09fTFdqLVAwMVgyMEJGa0xSaTR3SjBvYm5yU25rLVBzVDRDeW05c2I1Q1pIX01JRGRUTmpzdjR3Y0hsM09VWTF2TW42czdhQlNVVDkwSTAzYWFGOWx1ZGg2NnBlZ0xQdEllNnFLZlZZdUxZalZONGZVOHBR?oc=5",
-   "published": "2026-12-31T20:12:00+00:00",
-   "title": "Injury crash on westbound I-80 near I-580 split, Albany CA"
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQQ05wSXljcE1VQk1iMHBBdTA3VVpMSmNncEY3S3VSVDRweDNQNmdJMm1SZXNZT21uOXVHQl9Zd3R3RkFPUkY1VG4yWS1RczhtUFJLYnhCN1B4ellOTGdaREZWZXpIdFduMjhfWUxkWEN1RjBPY21IYzlIeVpOZzBOeVRPbDNUbDdpcC1hbk9GcldGTjNoRHpkc3RyRmxMTmt2WUVzbnNCMTNTMWx5Y19oQzRFaXlQNzVwWU0xSEVEYkxudlJqV0hN?oc=5",
+   "published": "2027-01-01T09:10:52+00:00",
+   "title": "Car accident with vehicle in ditch near Grays Ferry, Philadelphia PA"
   },
-  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWlE2N09XRTRDNGFtWVo4RVFpb1B0VHg0WnJ3bWFrT3JwWWZ0S1VzZWNhbXd6Wl9ZUHZUcXlBZFFOa050U1BBZ09fTFdqLVAwMVgyMEJGa0xSaTR3SjBvYm5yU25rLVBzVDRDeW05c2I1Q1pIX01JRGRUTmpzdjR3Y0hsM09VWTF2TW42czdhQlNVVDkwSTAzYWFGOWx1ZGg2NnBlZ0xQdEllNnFLZlZZdUxZalZONGZVOHBR?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQQ05wSXljcE1VQk1iMHBBdTA3VVpMSmNncEY3S3VSVDRweDNQNmdJMm1SZXNZT21uOXVHQl9Zd3R3RkFPUkY1VG4yWS1RczhtUFJLYnhCN1B4ellOTGdaREZWZXpIdFduMjhfWUxkWEN1RjBPY21IYzlIeVpOZzBOeVRPbDNUbDdpcC1hbk9GcldGTjNoRHpkc3RyRmxMTmt2WUVzbnNCMTNTMWx5Y19oQzRFaXlQNzVwWU0xSEVEYkxudlJqV0hN?oc=5",
   "names": [],
-  "one_line": "A road traffic accident occurred on I-80 in Albany, California.",
-  "recent": [],
-  "score": 10,
+  "one_line": "A vehicle was found in a ditch near Grays Ferry in Philadelphia.",
+  "recent": [
+   {
+    "published": "2027-01-01T09:10:52+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   }
+  ],
+  "score": 20,
   "sources": [
    "NewsBreak: Local News & Alerts"
   ],
-  "title": "Injury crash on westbound I-80 near I-580 split, Albany CA",
+  "title": "Car accident with vehicle in ditch near Grays Ferry, Philadelphia PA",
   "topic": "I-80 road crash",
   "us": true
  },
@@ -6248,15 +6257,15 @@
   "eff": 65,
   "first_seen": "2026-12-27T10:38:15+00:00",
   "headlines": [
-   "Crude oil tanks explode in Kurten, Texas, destroying 4 structures",
    "Osmond fire chief describes Wednesday's blaze",
    "Man accused over city centre shop unit blaze",
    "Police seek those responsible for Christmas Day fire at mini golf course",
    "3 suspicious fires investigated near Hagerstown",
-   "Small roadside fire out before crews arrived, Dolan Springs AZ"
+   "Small roadside fire out before crews arrived, Dolan Springs AZ",
+   "Nor'easter Sends Massive Tree Crashing Into Maryland Home, Trapping Three Inside"
   ],
   "hot": null,
-  "last_seen": "2027-01-01T13:22:22+00:00",
+  "last_seen": "2027-01-01T21:07:04+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQmdxY3NCS0RHaFl3aW4yWjdWbXNkak45WXBEck1sZlI0WUZ2b0lFTEVrVWJWRmhJRVBaS0hrS09Wa0ZERjdCdDlscERVV0prQ1Nac25XVXpOckRBM0VfNVlkVmNWUUYzb1VUMDZueVg5Tng5SFVnVnpOV1p3TmhPSF9zNXQ1Y2xkWnFFWVdfYW1kVC1fV2I3SzlJY2E1WHA5VWswaUtUZTMtRVhMYldBYmdnbnNxUm5pWDU0?oc=5",
    "published": "2027-01-01T06:29:18+00:00",
@@ -6265,13 +6274,7 @@
   "link": "https://maritime-executive.com/article/fire-damages-oceania-cruise-ship-under-construction-in-italy",
   "names": [],
   "one_line": "A fire broke out on a cruise ship currently under construction at the Fincantieri shipyard in Italy.",
-  "recent": [
-   {
-    "published": "2027-01-01T06:29:18+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
+  "recent": [],
   "score": 65,
   "sources": [
    "NewsBreak: Local News & Alerts",
