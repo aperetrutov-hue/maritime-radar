@@ -1,5 +1,5 @@
 {
- "ai_calls": 255,
+ "ai_calls": 260,
  "alerts": [],
  "blocked": [
   {
@@ -2395,6 +2395,27 @@
    "story": "murray-river-boat-capsizing",
    "title": "Tributes flow as investigation into AFL star’s death continues",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "ferry-grounding-denmark",
+   "title": "Scandlines Ferry Berlin Runs Aground Off Denmark With About 290 Aboard",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "none",
+   "title": "Complaint of fireworks and possible gunshots, Rome GA",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "abandoned-boat-recovery",
+   "title": "A 23-ton wooden speedboat built to race out and pull downed World War II pilots from the sea was towed away from a dock in Washington state four days before police planned to take her, with the two engines she was born with still inside after 82 years",
+   "us": true
   }
  ],
  "morning_sent": true,
@@ -2403,7 +2424,8 @@
   "gurez-avalanche-boy-found",
   "kashmir-avalanche-disaster",
   "ajk-snowfall-avalanche",
-  "manhattan-east-village-explosion"
+  "manhattan-east-village-explosion",
+  "east-village-truck-explosion"
  ],
  "yt_searches": 0
 }

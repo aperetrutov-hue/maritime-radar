@@ -8786,5 +8786,63 @@
    "truck"
   ],
   "what": "A box truck explosion in Manhattan's East Village has left three people injured."
+ },
+ {
+  "alts": [],
+  "at": "2027-01-01T21:26:21+00:00",
+  "id": [
+   "manhattan",
+   "manhattans",
+   "village"
+  ],
+  "key": "manhattan-east-village-explosion",
+  "kind": "toll",
+  "niche": "DISASTER",
+  "src": "followup",
+  "tid": [
+   "manhattan",
+   "village"
+  ],
+  "tk": [
+   "accidental",
+   "appear",
+   "blast",
+   "count",
+   "east",
+   "explosion",
+   "injury",
+   "truck",
+   "updated"
+  ],
+  "what": "The injury count from the East Village box truck explosion has been updated to 8 people, with officials stating the blast appears accidental."
+ },
+ {
+  "alts": [],
+  "at": "2027-01-01T21:26:21+00:00",
+  "id": [
+   "manhattans",
+   "village"
+  ],
+  "key": "east-village-truck-explosion",
+  "kind": "event",
+  "niche": "ROAD",
+  "src": "first",
+  "tid": [
+   "village"
+  ],
+  "tk": [
+   "east",
+   "exploded",
+   "injured",
+   "investigation",
+   "least",
+   "leaving",
+   "manhattan",
+   "police",
+   "prompting",
+   "three",
+   "truck"
+  ],
+  "what": "A box truck exploded in Manhattan's East Village, leaving at least three people injured and prompting a police investigation."
  }
 ]
