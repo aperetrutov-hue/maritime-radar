@@ -1,5 +1,5 @@
 {
- "ai_calls": 65,
+ "ai_calls": 66,
  "alerts": [],
  "blocked": [
   {
@@ -66,6 +66,11 @@
    "conf": 100,
    "reason": "Direct military-linked attack on a tanker in a geopolitical conflict zone.",
    "title": "Iran sets giant oil tanker ablaze off Dubai after Trump warnings"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "55 missiles and 350 Shaheds: what Russia used to strike Ukraine"
   }
  ],
  "items": [
@@ -704,6 +709,76 @@
    "score": 50,
    "story": "coast-guard-rescue-operation",
    "title": "Coast Guard rescued 6 fishermen from sinking boat in St Martin’s",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "local-fire-accident",
+   "title": "Crude oil tanks explode in Kurten, Texas, destroying 4 structures",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "tourist-boat-sinking-waves",
+   "title": "WATCH: Durban families recount injuries, panic and stranded passengers on Portuguese Island",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "buzios-boat-accident",
+   "title": "Santos goalkeeper Diógenes Vinicius killed in boat tragedy as wife recounts accident and captain faces investigation",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 70,
+   "story": "buzios-boat-accident",
+   "title": "Twist in Santos goalkeeper drowning case: boat captain blames wife and nanny",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 70,
+   "story": "buzios-boat-accident",
+   "title": "Boat driver blames soccer star's partner and nanny for tragic accident",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 65,
+   "story": "murray-river-boat-capsizing",
+   "title": "Victorian Marine Investigation Unit take over Impey crash",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "schooner-roseway-water-ingress",
+   "title": "Pollution cleaned from grounded Schooner Roseway",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 65,
+   "story": "murray-river-boat-capsizing",
+   "title": "Shock police move in the Jarman Impey death probe",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "hms-glasgow-fire-flooding",
+   "title": "HMS Glasgow Type 26 frigate: sea trials and build progress",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "island-photographer-sailing-journey",
+   "title": "Yacht fleet stops over in Whangārei at halfway around the world",
    "us": false
   }
  ],
