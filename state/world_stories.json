@@ -1,31 +1,4 @@
 {
- "2004-tsunami-anniversary": {
-  "event": false,
-  "first": "2026-12-26T05:00:00+00:00",
-  "first_seen": "2026-12-26T17:32:45+00:00",
-  "fresh": false,
-  "last_dev": "2026-12-26T05:00:00+00:00",
-  "last_seen": "2026-12-27T02:20:40+00:00",
-  "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQaWI3WGV0YzU2MHNkdXhFSWdyekw4aWNnSk5rTmpudG1tUGFlWlJzSEM2ZGhiaHY2X0oyOWlfaHFZMkR4U2hYaThub1BWZTd1VTVEWFBJSFlwN3dDczJDWUQxZ1NBSURUZzY3YWZEczQ5aXROY2duOGc5N3VSSFhvRlhmcE1lMTNhaUpIZE9ubWw2OUZvS3JFMFV3TXdWYWZFSWZQRDBJQVl5Y3ZoUzNkUC16ODJHYjlsdC1qNzdoUC1OeEpmcndYa25aRG9wbUVET0FDYlQ5THVwbjBzMndLa1NxZlRIVFpMWk44UG5jcW0?oc=5",
-  "niche": "DISASTER",
-  "one_line": "This is a historical look-back at the 2004 Asian tsunami.",
-  "outlets": [
-   "Griffin Daily News",
-   "KTVO",
-   "Terre Haute Tribune-Star",
-   "The Cumberland Times-News",
-   "The Rome News-Tribune"
-  ],
-  "pot": 0,
-  "proven": false,
-  "sent": null,
-  "size": 0,
-  "title": "Today in History: December 26, massive earthquake triggers Asian tsunami",
-  "topic": "2004 tsunami anniversary",
-  "us": 0,
-  "visual": 0,
-  "war": false
- },
  "2024-plane-crash-anniversary": {
   "angle": "PM pledges to uncover truth behind 2024 plane crash",
   "event": false,
@@ -581,20 +554,20 @@
   "war": false
  },
  "afl-player-boat-accident": {
-  "angle": "New details emerge in tragic boat accident involving AFL star Jarman Impey",
+  "angle": "Victorian authorities to investigate Jarman Impey's death on Murray River",
   "cap_skipped": "2026-12-29T13:15:47+00:00",
   "dup_of_sent": true,
   "event": true,
   "first": "2026-12-28T11:57:25+00:00",
   "first_seen": "2026-12-29T02:50:36+00:00",
   "fresh": true,
-  "last_dev": "2026-12-29T22:32:33+00:00",
-  "last_seen": "2026-12-30T10:35:58+00:00",
-  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMWhLVHdVNWhSOUVqTE96M3ZLWVJjRklMa3EzOXkxQ2paYTJMVS1hdGIyeFdHemRpQlNNX2dxTEhVQmFEYnlMN1V5OWtwRWFPT3ptQmU0MnMxNDF1dHU1TEdqQkpRaklDbng2R2c4TTFmYzliSHExSmQ5VVdVUW9VakpXazMtQUM5TTBlTTVsQlN4THRDeEhQUEprdHl2c3PSAaQBQVVfeXFMT3N5c1h1ZUJoMEFQdXdfWnllTTJzNnF1czZfTnVyMWUxRGFUVmRET21CVWxjX2l2VmV6TExjd1N2MTJoSW1ETnhZdmlCZmY3YWxSNEw1ZkRpaDZuc3A1aDNCQk1RUld4cUg0dU8xdDUxbU02U1NNLXdacFR3dUVyeHRQZmJ1d285N2p2dGRycDR2RGE0WG0xNGNpOThaNW1vSC1wRkw?oc=5",
-  "next": "Police maritime accident report",
+  "last_dev": "2027-01-01T02:33:16+00:00",
+  "last_seen": "2027-01-01T02:33:16+00:00",
+  "link": "https://www.abc.net.au/news/2027-01-01/victoria-police-to-lead-jarman-impey-investigation/107549460",
+  "next": "coroner report",
   "next_date": "2027-01-15",
   "niche": "BOAT",
-  "one_line": "New details have emerged regarding the capsized boat accident that claimed the life of AFL star Jarman Impey.",
+  "one_line": "Victorian authorities are investigating the death of AFL player Jarman Impey following a boat accident on the Murray River.",
   "outlets": [
    "1News",
    "1newsnz.nzcow.com",
@@ -664,12 +637,16 @@
    "WAtoday",
    "Yahoo News Australia",
    "Yahoo Sports",
+   "abc-news.bsky.social",
+   "abcnewsbot.bsky.social",
    "blazetrends.bsky.social",
    "britbrif.bsky.social",
    "channelnewsasia.bsky.social",
    "cna-poster.bsky.social",
    "dukagjini.com",
    "https://aapnews.aap.com.au/",
+   "lukefoley.me",
+   "news.abc.net.au",
    "newsfreeofficial.bsky.social",
    "nexa-news.bsky.social",
    "sbs-news-bot.bsky.social",
@@ -680,18 +657,20 @@
    "theage.nzcow.com",
    "theqldr.com.au",
    "thesbhatar.bsky.social",
+   "umlegacypress.com",
    "vincentsworkisdone.bsky.social",
+   "wiki-vu.vublox.com",
    "조선일보"
   ],
-  "pot": 66,
+  "pot": 74,
   "proven": true,
   "sent": null,
   "size": 8,
-  "title": "New details of Jarman Impey’s tragic boat accident emerge",
+  "title": "Breaking: Victorian authorities to investigate Jaman Impey's death on Murray River",
   "topic": "Jarman Impey boat accident",
   "us": 1,
   "visual": 2,
-  "visual_what": "photos of boat",
+  "visual_what": "investigation scene",
   "war": false,
   "yt_best": {
    "channel": "7News Boston",
@@ -974,7 +953,7 @@
    "WTVR.com",
    "Yahoo"
   ],
-  "pot": 32,
+  "pot": 28,
   "proven": false,
   "sent": null,
   "size": 4,
@@ -2300,7 +2279,7 @@
   "niche": "DISASTER",
   "one_line": "Thousands were evacuated from the American Dream mall in New Jersey following an active police situation.",
   "outlets": [],
-  "pot": 72,
+  "pot": 68,
   "proven": true,
   "sent": "2026-12-27T14:42:18+00:00",
   "size": 8,
@@ -3165,7 +3144,7 @@
    "bluewin.ch",
    "collectSPACE.com"
   ],
-  "pot": 40,
+  "pot": 36,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -4656,16 +4635,16 @@
   "war": false
  },
  "aviation-safety-bill": {
-  "angle": "Trump signs landmark aviation safety bill into law",
+  "angle": "Trump signs aviation safety bill based on lessons from DC-area crash",
   "event": true,
   "first": "2026-12-31T12:11:00+00:00",
   "first_seen": "2027-01-01T02:03:33+00:00",
   "fresh": true,
   "last_dev": "2026-12-31T12:11:00+00:00",
-  "last_seen": "2027-01-01T02:03:33+00:00",
-  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQVjlZbkNTOXBxOVhzWWNoTmV6WXcyaHNQLTdsOTZ0ZmNPd0ttQXpvR2tIWnFNalBNNHBVUWpjcHJ5SGd5ZWE4NVRBajFtLXFfdVItSlZQUjFvN3FfQzFsdXVPQXlVdjZaSEZZQWdleGQwTE5LYzR2ZzBZZHJqUTdWd2hhNlVzbHRqMlBPWUM1SQ?oc=5",
+  "last_seen": "2027-01-01T02:33:16+00:00",
+  "link": "https://bit.ly/4ASFLJa",
   "niche": "FLIGHT",
-  "one_line": "President Trump signed an aviation safety bill into law following a deadly midair collision.",
+  "one_line": "President Trump has signed a new aviation safety bill into law following a deadly mid-air crash in the DC area.",
   "outlets": [
    "ABC News - Breaking News, Latest News and Videos",
    "ABC11 News",
@@ -4721,17 +4700,17 @@
   "topic": "Aviation safety law",
   "us": 2,
   "visual": 2,
-  "visual_what": "bill signing footage",
+  "visual_what": "bill signing ceremony",
   "war": false,
   "yt_best": {
-   "channel": "ABC7 Chicago",
+   "channel": "ABC10",
    "comp": false,
-   "hours": 3.5,
-   "title": "Trump signs aviation safety bill based on lessons from DC-area crash",
-   "vid": "DB7eyuLcOSQ",
-   "views": 7507,
-   "vph": 2173,
-   "x": 26
+   "hours": 7.2,
+   "title": "Aviation safety reforms become law after deadly Army helicopter and jet crash",
+   "vid": "PbIxU5FjxAs",
+   "views": 11509,
+   "vph": 1599,
+   "x": 95
   }
  },
  "aviation-safety-bill-potomac": {
@@ -6659,32 +6638,6 @@
   "visual_what": "logo/statement",
   "war": false
  },
- "blackboard-security-outage": {
-  "angle": "Blackboard learning platform goes offline worldwide after security incident",
-  "event": true,
-  "first": "2026-12-26T12:36:26+00:00",
-  "first_seen": "2026-12-27T02:20:40+00:00",
-  "fresh": true,
-  "last_dev": "2026-12-26T12:36:26+00:00",
-  "last_seen": "2026-12-27T02:20:40+00:00",
-  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUVVZNGEtUWY2dDlmYy1ranJaNVJxaUFZWl82ejlpOElxWEp0YkdvamQ0cVNrWE03cW94UU5PQnU0QlJvNHNhQVg3aklDS2d3TV9IbFhGbE9xdlU1dFpEUWF6alBob2lOZHo2ZW9Qa01lWThaR3dvdjZ2UmhzVjFQX19ZVXNwUQ?oc=5",
-  "niche": "TECH",
-  "one_line": "Blackboard took its learning platform offline globally following a security incident.",
-  "outlets": [
-   "Arageek",
-   "CASRAI",
-   "MLQ.ai"
-  ],
-  "pot": 3,
-  "proven": false,
-  "sent": null,
-  "size": 4,
-  "title": "Blackboard takes its learning platform offline worldwide over security incident, cutting off universities",
-  "topic": "Blackboard security incident",
-  "us": 2,
-  "visual": 0,
-  "war": false
- },
  "bmw-fire-recall": {
   "angle": "BMW recalls 2 million vehicles over fire risk",
   "event": true,
@@ -6861,7 +6814,7 @@
    "AOL.co.uk",
    "People.com"
   ],
-  "pot": 22,
+  "pot": 18,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -8903,7 +8856,7 @@
    "Yahoo",
    "cedarnews.net"
   ],
-  "pot": 66,
+  "pot": 62,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -9116,7 +9069,7 @@
    "fish4news.co.uk",
    "gadget.qoo10.co.id"
   ],
-  "pot": 50,
+  "pot": 46,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -10820,7 +10773,7 @@
    "wanderervenom.bsky.social",
    "xpodtech.com"
   ],
-  "pot": 88,
+  "pot": 84,
   "proven": true,
   "sent": "2026-12-31T01:43:19+00:00",
   "size": 8,
@@ -12473,33 +12426,6 @@
   },
   "ytc_at": "2026-12-27T15:11:29+00:00"
  },
- "china-tunnel-fire-26-dead": {
-  "angle": "26 dead in China highway tunnel fire",
-  "event": true,
-  "first": "2026-12-26T05:37:00+00:00",
-  "first_seen": "2026-12-26T14:08:01+00:00",
-  "fresh": true,
-  "last_dev": "2026-12-26T05:37:00+00:00",
-  "last_seen": "2026-12-27T02:20:40+00:00",
-  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdF9LU01YTHdPWjJBb2dmNUhuWlk2LVNaNHVqd1FUMDJ4Q3hKYi0wa05waXg2Vk1jWmhQczlBcHZ2OWliM1JnUlhMSTA3SGRFaHVoNVc0clhzckpVUTJ5UktCWklNSGdpWmxzclRfQ0J5V2QyaW90d2lJWE1JNTFib0dRNjczNnNHMTR4Y0k4Vi1kbnc?oc=5",
-  "niche": "ROAD",
-  "one_line": "A highway tunnel fire in China's Fujian Province killed 26 people and injured 10.",
-  "outlets": [
-   "1News.az",
-   "Operativ Məlumat Mərkəzi",
-   "Report.az"
-  ],
-  "pot": 24,
-  "proven": false,
-  "sent": null,
-  "size": 8,
-  "title": "Fire in a road tunnel in China kills 26 people",
-  "topic": "China tunnel fire",
-  "us": 1,
-  "visual": 2,
-  "visual_what": "tunnel fire aftermath",
-  "war": false
- },
  "china-yacht-cocaine-seizure": {
   "angle": "China Coast Guard seizes 230kg of cocaine from Malaysian yacht",
   "event": true,
@@ -13759,7 +13685,7 @@
    "Yahoo News Singapore",
    "mibolsillo.co"
   ],
-  "pot": 52,
+  "pot": 48,
   "proven": true,
   "sent": null,
   "size": 8,
@@ -15102,7 +15028,7 @@
    "Fox Business",
    "Yahoo Finance"
   ],
-  "pot": 15,
+  "pot": 11,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -15549,7 +15475,7 @@
    "thechronicle.com.ph",
    "联合早报"
   ],
-  "pot": 17,
+  "pot": 13,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -16003,7 +15929,7 @@
    "Times Now",
    "Yahoo Sports"
   ],
-  "pot": 47,
+  "pot": 43,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -17593,7 +17519,7 @@
    "The Hindu",
    "The Times of India"
   ],
-  "pot": 15,
+  "pot": 11,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -21080,7 +21006,7 @@
    "AOL.co.uk",
    "People.com"
   ],
-  "pot": 28,
+  "pot": 24,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -21106,7 +21032,7 @@
    "AOL.co.uk",
    "People.com"
   ],
-  "pot": 13,
+  "pot": 9,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -21134,7 +21060,7 @@
    "AOL.co.uk",
    "People.com"
   ],
-  "pot": 21,
+  "pot": 17,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -21389,7 +21315,7 @@
    "KDVR",
    "Mena FN"
   ],
-  "pot": 48,
+  "pot": 44,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -28290,7 +28216,7 @@
    "The Canberra Times",
    "https://aapnews.aap.com.au/"
   ],
-  "pot": 24,
+  "pot": 20,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -28990,7 +28916,7 @@
    "WMTW",
    "fox23maine.com"
   ],
-  "pot": 58,
+  "pot": 54,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -29406,56 +29332,6 @@
    "x": 13
   }
  },
- "holiday-travel-storm-disruptions": {
-  "angle": "Winter storms cause holiday travel chaos and power outages",
-  "event": true,
-  "first": "2026-12-25T18:50:32+00:00",
-  "first_seen": "2026-12-27T02:20:40+00:00",
-  "fresh": true,
-  "last_dev": "2026-12-25T18:50:32+00:00",
-  "last_seen": "2026-12-27T02:20:40+00:00",
-  "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOdktWd1dwYVdCRVJYbjJnQ3ctVS1oSTgxYWNQbDlwODhtU05KckdydmRVZnlfVExTTGVIT19aSmxldEFUQm02dHlnNHJpbG9RZ3Y1WEM5ZGNHcjE3LTNhQmpqTGkzQkc2TnppM3JOTjFZNTkwOHlQejB2dk9hZmZmZ3FLQnphbWhDY0cwYVRvV29HcGp6YnZzWjF3RXVoUzlwemtrMWlxQVFycVNFV1BMZUxsRDZfY3cxa1BBYldWcWo1Q2NhUWJXbllqUWxiVjY4T2M5LUZBSXhMdUtMOWlZ0gHkAUFVX3lxTFBwNVlPcW9sWUl1cTR4VnpSa0phYk5pcDZrYjlxQXFxamJnMDYwd1lUUHNodHBlcVJYTWpwWmpYQ2JkTUltY2Vxak9sZ1AyVXRPb0dMSllDRko0RWNqakNkMTFUTmNlU1drdUp2bFN0dXhxX0pRR09YZFhqU29jc0JwUUJGNWxkdUJmV1ZOcjVDVGFHa2V3V1dNYVhuMXdDYmdvLTZKRlBPNFhJUW5lTUoweFdRNFpuRF9YSUdHRTFoQUhRS2Nva1hRZ2lvOE5MU0t0V2I0bXROdUhvemw4aWFCbVVERg?oc=5",
-  "next": "power restoration",
-  "niche": "WEATHER",
-  "one_line": "Winter storms have disrupted holiday travel and left thousands without power across the US.",
-  "outlets": [
-   "BBC",
-   "Bernama",
-   "CP24",
-   "CTV News",
-   "Daily Dispatch",
-   "Dosya Haber",
-   "Firstpost",
-   "Hiru News",
-   "MyJoyOnline",
-   "NPR",
-   "The Economic Times",
-   "The National Scot",
-   "The Pioneer",
-   "Vietnam.vn",
-   "teleSUR English"
-  ],
-  "pot": 22,
-  "proven": false,
-  "sent": null,
-  "size": 7,
-  "title": "US storms disrupt holiday travel, leave thousands without power",
-  "topic": "Holiday travel storm disruptions",
-  "us": 2,
-  "visual": 2,
-  "visual_what": "airport chaos",
-  "war": false,
-  "yt_best": {
-   "channel": "WHAS11",
-   "comp": false,
-   "hours": 29.0,
-   "title": "Flooding, power outages, delays derail Christmas plans across U.S.",
-   "vid": "FvAYm6Y2JPE",
-   "views": 21781,
-   "vph": 749,
-   "x": 66
-  }
- },
  "hometown-storm-outages": {
   "angle": "Thousands still without power after Sunday storm",
   "event": true,
@@ -29634,7 +29510,7 @@
    "NewsBreak: Local News & Alerts",
    "latestnews007.bsky.social"
   ],
-  "pot": 26,
+  "pot": 22,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -29660,7 +29536,7 @@
    "NewsBreak: Local News & Alerts",
    "latestnews007.bsky.social"
   ],
-  "pot": 20,
+  "pot": 16,
   "proven": false,
   "sent": null,
   "size": 4,
@@ -29970,7 +29846,7 @@
    "The News",
    "TheCable"
   ],
-  "pot": 36,
+  "pot": 32,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -30813,7 +30689,7 @@
    "The Straits Times",
    "The Times of India"
   ],
-  "pot": 42,
+  "pot": 38,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -31785,7 +31661,7 @@
    "Al Jazeera",
    "Yeni Safak English"
   ],
-  "pot": 8,
+  "pot": 4,
   "proven": false,
   "sent": null,
   "size": 2,
@@ -31849,7 +31725,7 @@
    "Newstrack English",
    "The Sunday Guardian"
   ],
-  "pot": 24,
+  "pot": 20,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -32334,7 +32210,7 @@
    "hispanatoliaen.bsky.social",
    "thenationalnews.com"
   ],
-  "pot": 54,
+  "pot": 50,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -33520,7 +33396,7 @@
    "Seoul Economic Daily",
    "조선일보"
   ],
-  "pot": 41,
+  "pot": 37,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -33552,7 +33428,7 @@
    "매일경제",
    "조선일보"
   ],
-  "pot": 48,
+  "pot": 44,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -33655,7 +33531,7 @@
    "매일경제",
    "조선일보"
   ],
-  "pot": 35,
+  "pot": 31,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -38219,7 +38095,7 @@
    "Voice of Ladakh",
    "informeia.com"
   ],
-  "pot": 22,
+  "pot": 18,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -41809,28 +41685,28 @@
   }
  },
  "man-clings-to-suv": {
-  "angle": "Video: Man clings to SUV after woman he met drove off with his kids",
+  "angle": "Man clings to SUV as woman he met online drives off with his kids",
   "event": true,
   "first": "2026-12-31T21:34:37+00:00",
   "first_seen": "2027-01-01T01:34:37+00:00",
   "fresh": true,
   "last_dev": "2026-12-31T21:34:37+00:00",
-  "last_seen": "2027-01-01T01:34:37+00:00",
+  "last_seen": "2027-01-01T02:33:16+00:00",
   "link": "https://youtu.be/xNs_TwgkhsM",
-  "next": "court appearance",
-  "next_date": "2027-01-03",
+  "next": "arraignment of suspect",
+  "next_date": "2027-01-02",
   "niche": "CRIME",
-  "one_line": "A man clung to an SUV after a woman he met online drove off with his children.",
+  "one_line": "A man clung to the hood of an SUV after a woman he met online drove off with his children; bodycam footage shows her arrest.",
   "outlets": [],
-  "pot": 82,
+  "pot": 88,
   "proven": true,
   "sent": null,
-  "size": 7,
+  "size": 8,
   "title": "Video: Man clings to SUV after woman he met drove off with his kids",
   "topic": "SUV kidnapping incident",
   "us": 2,
   "visual": 3,
-  "visual_what": "bodycam video",
+  "visual_what": "bodycam footage",
   "war": false,
   "yt_best": {
    "channel": "WESH 2 News",
@@ -45438,7 +45314,7 @@
    "MotorBiscuit",
    "openclassactions.com"
   ],
-  "pot": 35,
+  "pot": 31,
   "proven": false,
   "sent": null,
   "size": 4,
@@ -46213,7 +46089,7 @@
    "Tallahassee Democrat",
    "collectSPACE.com"
   ],
-  "pot": 46,
+  "pot": 42,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -46263,7 +46139,7 @@
    "Howl.link",
    "ontariopost.ca"
   ],
-  "pot": 1,
+  "pot": 0,
   "proven": false,
   "sent": null,
   "size": 3,
@@ -46809,7 +46685,7 @@
    "world-wide-news.bsky.social",
    "联合早报"
   ],
-  "pot": 23,
+  "pot": 19,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -47004,7 +46880,7 @@
    "巴士的報",
    "联合早报"
   ],
-  "pot": 68,
+  "pot": 64,
   "proven": true,
   "sent": "2026-12-27T12:44:54+00:00",
   "size": 8,
@@ -47814,7 +47690,7 @@
    "shattered.io",
    "www.suaralandak.co.id"
   ],
-  "pot": 53,
+  "pot": 49,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -48896,7 +48772,7 @@
    "kagstv.com",
    "wtsp.com"
   ],
-  "pot": 43,
+  "pot": 39,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -48980,7 +48856,7 @@
    "The Whistler Newspaper",
    "WWLTV.com"
   ],
-  "pot": 27,
+  "pot": 23,
   "proven": false,
   "sent": null,
   "size": 4,
@@ -49026,7 +48902,7 @@
    "WTVB",
    "wtsp.com"
   ],
-  "pot": 37,
+  "pot": 33,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -49073,7 +48949,7 @@
    "Wiregrass Daily News",
    "wtsp.com"
   ],
-  "pot": 37,
+  "pot": 33,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -49935,7 +49811,7 @@
    "gadget.qoo10.co.id",
    "njtoday.news"
   ],
-  "pot": 64,
+  "pot": 60,
   "proven": true,
   "sent": null,
   "size": 8,
@@ -51999,7 +51875,7 @@
   "niche": "MILITARY",
   "one_line": "Residents in Oklahoma staged protests following the recent U.S. military airstrikes on Cuba.",
   "outlets": [],
-  "pot": 46,
+  "pot": 42,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -53742,7 +53618,7 @@
    "inkl",
    "westsidecurrent.com"
   ],
-  "pot": 72,
+  "pot": 68,
   "proven": true,
   "sent": null,
   "size": 8,
@@ -55038,7 +54914,7 @@
    "The Hill",
    "Наша Ніва"
   ],
-  "pot": 21,
+  "pot": 17,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -55071,7 +54947,7 @@
    "airlive",
    "Наша Ніва"
   ],
-  "pot": 42,
+  "pot": 38,
   "proven": true,
   "sent": null,
   "size": 8,
@@ -58432,7 +58308,7 @@
    "ABC17NEWS",
    "Inkorr"
   ],
-  "pot": 31,
+  "pot": 27,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -58702,7 +58578,7 @@
    "Военное дело",
    "Наша Ніва"
   ],
-  "pot": 32,
+  "pot": 28,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -58987,7 +58863,7 @@
    "airlive",
    "Наша Ніва"
   ],
-  "pot": 15,
+  "pot": 11,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -59743,7 +59619,7 @@
    "Entrevue.fr",
    "The Guardian"
   ],
-  "pot": 43,
+  "pot": 39,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -59895,7 +59771,7 @@
    "UA.NEWS",
    "خبرگزاری اطلس"
   ],
-  "pot": 30,
+  "pot": 26,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -59964,7 +59840,7 @@
    "UA.NEWS",
    "خبرگزاری اطلس"
   ],
-  "pot": 30,
+  "pot": 26,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -59995,7 +59871,7 @@
    "UA.NEWS",
    "خبرگزاری اطلس"
   ],
-  "pot": 30,
+  "pot": 26,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -60030,7 +59906,7 @@
    "US Muslims",
    "خبرگزاری اطلس"
   ],
-  "pot": 30,
+  "pot": 26,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -60074,7 +59950,7 @@
    "UA.NEWS",
    "خبرگزاری اطلس"
   ],
-  "pot": 30,
+  "pot": 26,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -60214,7 +60090,7 @@
    "AOL.ca",
    "AOL.com"
   ],
-  "pot": 52,
+  "pot": 48,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -61397,7 +61273,7 @@
    "RBC-Ukraine",
    "ukranews"
   ],
-  "pot": 13,
+  "pot": 9,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -61423,7 +61299,7 @@
    "RBC-Ukraine",
    "ukraine-magazine.bsky.social"
   ],
-  "pot": 6,
+  "pot": 2,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -62339,18 +62215,18 @@
   "war": true
  },
  "sierra-nevada-blizzard": {
-  "angle": "10 feet of snow: Sierra Nevada blizzard is historic",
+  "angle": "Sierra Nevada blizzard: 10 feet of snow forecasted",
   "event": true,
   "first": "2026-12-30T07:44:15+00:00",
   "first_seen": "2026-12-31T05:37:30+00:00",
   "fresh": true,
   "last_dev": "2027-01-01T01:34:37+00:00",
-  "last_seen": "2027-01-01T02:03:33+00:00",
+  "last_seen": "2027-01-01T02:33:16+00:00",
   "link": "https://youtu.be/oDigSQYJII0",
-  "next": "storm clearing",
+  "next": "storm cleanup and travel reopening",
   "next_date": "2027-01-03",
   "niche": "WEATHER",
-  "one_line": "Sierra Nevada blizzard forecast to dump 10 feet of snow.",
+  "one_line": "A massive blizzard in the Sierra Nevada is forecast to dump 10 feet of snow, causing dangerous travel conditions.",
   "outlets": [
    "ABC10",
    "Active NorCal",
@@ -62370,7 +62246,7 @@
   "topic": "Sierra Nevada blizzard",
   "us": 2,
   "visual": 3,
-  "visual_what": "blizzard storm footage",
+  "visual_what": "whiteout conditions",
   "war": false,
   "yt_best": {
    "channel": "ABC7 Chicago",
@@ -62511,7 +62387,7 @@
    "The Maritime Executive",
    "safety4sea"
   ],
-  "pot": 37,
+  "pot": 33,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -62541,7 +62417,7 @@
    "The Maritime Executive",
    "safety4sea"
   ],
-  "pot": 37,
+  "pot": 33,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -62572,7 +62448,7 @@
    "The Maritime Executive",
    "safety4sea"
   ],
-  "pot": 37,
+  "pot": 33,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -62789,7 +62665,7 @@
    "Apa.az",
    "Dawn"
   ],
-  "pot": 6,
+  "pot": 2,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -62939,7 +62815,7 @@
   "niche": "WEATHER",
   "one_line": "Southern California is bracing for multiple storms bringing heavy rain, snow, and strong winds.",
   "outlets": [],
-  "pot": 52,
+  "pot": 48,
   "proven": true,
   "sent": null,
   "size": 7,
@@ -63187,7 +63063,7 @@
    "AOL.ca",
    "WBTW"
   ],
-  "pot": 52,
+  "pot": 48,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -64045,7 +63921,7 @@
    "www.suaralandak.co.id",
    "국민일보"
   ],
-  "pot": 42,
+  "pot": 38,
   "proven": true,
   "sent": null,
   "size": 10,
@@ -65481,7 +65357,7 @@
    "7NEWS",
    "News24"
   ],
-  "pot": 37,
+  "pot": 33,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -65714,7 +65590,7 @@
    "Taiwan News",
    "联合早报"
   ],
-  "pot": 9,
+  "pot": 5,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -66176,6 +66052,35 @@
   "us": 1,
   "visual": 3,
   "visual_what": "rescue scene",
+  "war": false
+ },
+ "terri-white-death": {
+  "angle": "Terri White, Theater Stalwart Who Came Back From Homelessness, Has Died",
+  "event": true,
+  "first": "2027-01-01T02:20:00+00:00",
+  "first_seen": "2027-01-01T02:33:16+00:00",
+  "fresh": true,
+  "last_dev": "2027-01-01T02:20:00+00:00",
+  "last_seen": "2027-01-01T02:33:16+00:00",
+  "link": "https://www.nytimes.com/2026/12/31/theater/terri-white-dead.html",
+  "niche": "CELEB",
+  "one_line": "Broadway star Terri White has died at the age of 78.",
+  "outlets": [
+   "Flicker Magazine",
+   "Playbill",
+   "The New York Times"
+  ],
+  "pot": 43,
+  "proven": false,
+  "sent": null,
+  "size": 4,
+  "title": "Terri White, Theater Stalwart Who Came Back From Homelessness, Has Died",
+  "topic": "Death of Terri White",
+  "trend": "colman domingo",
+  "trend_traffic": 5000,
+  "us": 2,
+  "visual": 1,
+  "visual_what": "photos",
   "war": false
  },
  "tesla-door-handle-investigation": {
@@ -66943,6 +66848,35 @@
   "us": 0,
   "visual": 1,
   "visual_what": "rescued fishermen photos",
+  "war": false
+ },
+ "tom-holland-box-office": {
+  "angle": "Tom Holland Becomes Highest-Grossing Actor At 30 With $15.6 Billion",
+  "event": false,
+  "first": "2027-01-01T02:20:00+00:00",
+  "first_seen": "2027-01-01T02:33:16+00:00",
+  "fresh": true,
+  "last_dev": "2027-01-01T02:20:00+00:00",
+  "last_seen": "2027-01-01T02:33:16+00:00",
+  "link": "https://www.ndtv.com/entertainment/tom-holland-becomes-highest-grossing-actor-at-30-with-15-6-billion-beats-zoe-saldana-12533650",
+  "niche": "CELEB",
+  "one_line": "Actor Tom Holland has become the highest-grossing actor at age 30 with $15.6 billion in box office earnings.",
+  "outlets": [
+   "NDTV",
+   "The Tribune",
+   "www.mcgoo.com.au"
+  ],
+  "pot": 37,
+  "proven": false,
+  "sent": null,
+  "size": 3,
+  "title": "Tom Holland Becomes Highest-Grossing Actor At 30 With $15.6 Billion, Beats Zoe Saldana",
+  "topic": "Tom Holland box office record",
+  "trend": "tom holland",
+  "trend_traffic": 2000,
+  "us": 2,
+  "visual": 1,
+  "visual_what": "photos",
   "war": false
  },
  "tourist-boat-sinking-coron": {
@@ -68215,7 +68149,7 @@
    "سانا",
    "联合早报"
   ],
-  "pot": 100,
+  "pot": 96,
   "proven": true,
   "sent": null,
   "size": 9,
@@ -68373,7 +68307,7 @@
    "AIRLIVE",
    "Avi-Go"
   ],
-  "pot": 23,
+  "pot": 19,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -69506,7 +69440,7 @@
    "Yahoo News New Zealand",
    "www.suaralandak.co.id"
   ],
-  "pot": 60,
+  "pot": 56,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -69613,7 +69547,7 @@
    "Yahoo",
    "www.suaralandak.co.id"
   ],
-  "pot": 60,
+  "pot": 56,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -69654,7 +69588,7 @@
    "WWCP",
    "www.suaralandak.co.id"
   ],
-  "pot": 49,
+  "pot": 45,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -69690,7 +69624,7 @@
    "Yahoo News New Zealand",
    "www.suaralandak.co.id"
   ],
-  "pot": 55,
+  "pot": 51,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -70770,18 +70704,18 @@
   }
  },
  "us-cuba-tensions": {
-  "angle": "US Military Moves Near Cuba Spark Bipartisan Concern",
+  "angle": "Trump weighs new Iran strikes after military action in Cuba",
   "event": true,
   "first": "2026-12-26T17:05:00+00:00",
   "first_seen": "2026-12-27T06:24:19+00:00",
   "fresh": true,
   "last_dev": "2026-12-28T06:19:16+00:00",
-  "last_seen": "2026-12-28T06:19:16+00:00",
-  "link": "https://youtu.be/RhTYT2LDNls",
-  "next": "Official statement",
+  "last_seen": "2027-01-01T02:33:16+00:00",
+  "link": "https://youtu.be/yIqfrfz9O9E",
+  "next": "further military escalation or diplomatic response",
   "next_date": "2026-12-29",
   "niche": "MILITARY",
-  "one_line": "Lawmakers warn against potential US military action near Cuba as tensions mount.",
+  "one_line": "President Trump is weighing new military strikes following recent actions in Cuba, amid rising tensions with Iran.",
   "outlets": [
    "ANI News",
    "Al Jazeera",
@@ -70794,17 +70728,17 @@
    "The Korea Times",
    "The Washington Post"
   ],
-  "pot": 36,
+  "pot": 48,
   "proven": false,
   "sent": null,
-  "size": 6,
-  "title": "Lawmakers warn Trump against military action in Cuba as U.S. flexes muscle",
-  "topic": "US Cuba military tensions",
+  "size": 8,
+  "title": "Trump weighs new Iran strikes after military action in Cuba",
+  "topic": "US military strikes on Cuba",
   "trend": "cuba donald trump",
   "trend_traffic": 5000,
   "us": 2,
   "visual": 2,
-  "visual_what": "navy ship footage",
+  "visual_what": "military press conference",
   "war": true,
   "yt_best": {
    "channel": "WHAS11",
@@ -71433,7 +71367,7 @@
    "WRNJ Radio",
    "Yahoo"
   ],
-  "pot": 82,
+  "pot": 78,
   "proven": true,
   "sent": null,
   "size": 8,
@@ -72151,7 +72085,7 @@
    "Winnipeg Sun",
    "saskNOW"
   ],
-  "pot": 25,
+  "pot": 21,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -72178,7 +72112,7 @@
    "Winnipeg Sun",
    "saskNOW"
   ],
-  "pot": 36,
+  "pot": 32,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -73318,7 +73252,7 @@
    "عرب هاردوير",
    "아시아경제"
   ],
-  "pot": 11,
+  "pot": 7,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -74219,7 +74153,7 @@
    "The News Insight",
    "The Times of India"
   ],
-  "pot": 15,
+  "pot": 11,
   "proven": false,
   "sent": null,
   "size": 4,
@@ -75338,7 +75272,7 @@
    "tgnews.com.ng",
    "theprimeng.bsky.social"
   ],
-  "pot": 48,
+  "pot": 44,
   "proven": false,
   "sent": null,
   "size": 6,

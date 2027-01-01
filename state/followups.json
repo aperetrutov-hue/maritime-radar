@@ -106,13 +106,16 @@
  },
  "afl-player-boat-accident": {
   "added": "2026-12-29T22:03:02+00:00",
+  "aka": [
+   "jarman-impey-death"
+  ],
   "first": "2026-12-28T11:57:25+00:00",
   "last_check": "2026-12-29T22:32:33+00:00",
-  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMWhLVHdVNWhSOUVqTE96M3ZLWVJjRklMa3EzOXkxQ2paYTJMVS1hdGIyeFdHemRpQlNNX2dxTEhVQmFEYnlMN1V5OWtwRWFPT3ptQmU0MnMxNDF1dHU1TEdqQkpRaklDbng2R2c4TTFmYzliSHExSmQ5VVdVUW9VakpXazMtQUM5TTBlTTVsQlN4THRDeEhQUEprdHl2c3PSAaQBQVVfeXFMT3N5c1h1ZUJoMEFQdXdfWnllTTJzNnF1czZfTnVyMWUxRGFUVmRET21CVWxjX2l2VmV6TExjd1N2MTJoSW1ETnhZdmlCZmY3YWxSNEw1ZkRpaDZuc3A1aDNCQk1RUld4cUg0dU8xdDUxbU02U1NNLXdacFR3dUVyeHRQZmJ1d285N2p2dGRycDR2RGE0WG0xNGNpOThaNW1vSC1wRkw?oc=5",
-  "next": "Police maritime accident report",
+  "link": "https://www.abc.net.au/news/2027-01-01/victoria-police-to-lead-jarman-impey-investigation/107549460",
+  "next": "coroner report",
   "next_date": "2027-01-15",
   "niche": "BOAT",
-  "one_line": "New details have emerged regarding the capsized boat accident that claimed the life of AFL star Jarman Impey.",
+  "one_line": "Victorian authorities are investigating the death of AFL player Jarman Impey following a boat accident on the Murray River.",
   "topic": "Jarman Impey boat accident",
   "waves": [
    {
@@ -799,7 +802,7 @@
  "altadena-tornado": {
   "added": "2027-01-01T02:03:33+00:00",
   "first": "2026-12-31T22:32:32+00:00",
-  "last_check": null,
+  "last_check": "2027-01-01T02:33:16+00:00",
   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1YMzFyZzY0Um9wd05HSzM4ckFZNV9yUmZIWHJVVjZtbDNaQmViMDUweklUY05EN0NLWFhGTkxWNTZpSWROaEI3NkJGZ1dRV0o5MndhUEZTdERiOEVRZzBFMnpGZXZ1SFdZ?oc=5",
   "next": "Damage assessment report",
   "next_date": "2027-01-02",
@@ -20427,10 +20430,10 @@
   "first": "2026-12-30T07:44:15+00:00",
   "last_check": "2026-12-31T07:34:40+00:00",
   "link": "https://youtu.be/oDigSQYJII0",
-  "next": "storm clearing",
+  "next": "storm cleanup and travel reopening",
   "next_date": "2027-01-03",
   "niche": "WEATHER",
-  "one_line": "Sierra Nevada blizzard forecast to dump 10 feet of snow.",
+  "one_line": "A massive blizzard in the Sierra Nevada is forecast to dump 10 feet of snow, causing dangerous travel conditions.",
   "topic": "Sierra Nevada blizzard",
   "waves": []
  },
