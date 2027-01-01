@@ -1,4 +1,4 @@
-# News board — Fri 01 Jan 16:39 Vilnius
+# News board — Fri 01 Jan 17:08 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -14,7 +14,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 10 outlets · first report 13 h ago · [news](https://news.google.com/rss/articles/CBMingFBVV95cUxNSEQ1c3RFaldDYmlwWVYwaVdJdWtZam1Pa3JDbnhXaEcwb21uUEhja0hJaHF1MVp5NUxvNzQ2dzE2MUNrbEM3M2QwRXZQWkdoelUzTXk4MlR4OVhRNjRpYi01ZFZYbWhFZlBtRHdXQjdFTFFmZ19wNXlqR1l5VHo1VFprNVY3aW5YV1lRMVU5UGZuVVJJbzlHZnpSUFBnQQ?oc=5)
 - **54** 🇺🇸 🎥 **NASA astronaut space footage** — NASA astronaut Anil Menon captured footage of Mumbai and Delhi from space to welcome 2027.
   - Angle: NASA astronaut captures India from space on New Year's Eve · Show: space footage of cities
-  - 5 outlets · first report 10 h ago · [news](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNWXpHMktfRHFfZzhLUHM5Z0hyZ1RJbkdnTWV4bldFNllvSGNyUUF6YVRiMV9FeWNPS25WSWlyZmxULWxzeEtteHgzMUpQRnMtdEdjU0psQ1o2NVRkU3BQZ2pQZzZxSnJwT2xJWFBVRGNFdkRwZzJtZ0JwXzB5VlBfSmYydVFnTVBkUE9PMXZvNTQ2YXoxYTBLODR6Q0JzUXpPT1JSSkszUmVQc0pWWjRnSDIzYUJtdUV6NmpTa1NvWjJfN3RLUnQ2bC1GYmhmOEV5bXVSX1dyR2Rwc1RRUFHSAeMBQVVfeXFMTmZhYWlpd0FzT01LcmdpMThsUERSU0trQmV0S1RhN05STUVlRzhIOV9CeHlhOWxZbjlXeFc2MWxrTFZzS0g2WDdHbXRqb2Y3VTZYZzhnSENwbG5vZkRwNlRxX09HWEdBbk1uTFFaNldMb1NmYUFhQjZvcF80M0c2cXJfT2F2Nk84UThzRF9uN0UwRVY2NlFwWFRteUMzV0kybDNsYk42UkQ0RmZlczh3a1VWVnZQWWJDN0lrenc3dmxwTTFxUjJySXRfekNvTmxFT01rb054RFZ2WXl2bTV1NEJoelk?oc=5)
+  - 5 outlets · first report 11 h ago · [news](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNWXpHMktfRHFfZzhLUHM5Z0hyZ1RJbkdnTWV4bldFNllvSGNyUUF6YVRiMV9FeWNPS25WSWlyZmxULWxzeEtteHgzMUpQRnMtdEdjU0psQ1o2NVRkU3BQZ2pQZzZxSnJwT2xJWFBVRGNFdkRwZzJtZ0JwXzB5VlBfSmYydVFnTVBkUE9PMXZvNTQ2YXoxYTBLODR6Q0JzUXpPT1JSSkszUmVQc0pWWjRnSDIzYUJtdUV6NmpTa1NvWjJfN3RLUnQ2bC1GYmhmOEV5bXVSX1dyR2Rwc1RRUFHSAeMBQVVfeXFMTmZhYWlpd0FzT01LcmdpMThsUERSU0trQmV0S1RhN05STUVlRzhIOV9CeHlhOWxZbjlXeFc2MWxrTFZzS0g2WDdHbXRqb2Y3VTZYZzhnSENwbG5vZkRwNlRxX09HWEdBbk1uTFFaNldMb1NmYUFhQjZvcF80M0c2cXJfT2F2Nk84UThzRF9uN0UwRVY2NlFwWFRteUMzV0kybDNsYk42UkQ0RmZlczh3a1VWVnZQWWJDN0lrenc3dmxwTTFxUjJySXRfekNvTmxFT01rb054RFZ2WXl2bTV1NEJoelk?oc=5)
 - **54** 🇺🇸 🎥 **NASA astronaut space footage** — NASA astronaut Anil Menon shared footage of India's cities from the International Space Station to celebrate the New Year.
   - Angle: NASA astronaut captures stunning New Year's Eve view of Earth from space · Show: space footage of earth
   - 10 outlets · first report 13 h ago · [news](https://news.google.com/rss/articles/CBMingFBVV95cUxNSEQ1c3RFaldDYmlwWVYwaVdJdWtZam1Pa3JDbnhXaEcwb21uUEhja0hJaHF1MVp5NUxvNzQ2dzE2MUNrbEM3M2QwRXZQWkdoelUzTXk4MlR4OVhRNjRpYi01ZFZYbWhFZlBtRHdXQjdFTFFmZ19wNXlqR1l5VHo1VFprNVY3aW5YV1lRMVU5UGZuVVJJbzlHZnpSUFBnQQ?oc=5)

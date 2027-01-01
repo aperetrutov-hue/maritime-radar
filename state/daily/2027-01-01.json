@@ -1,5 +1,5 @@
 {
- "ai_calls": 185,
+ "ai_calls": 190,
  "alerts": [],
  "blocked": [
   {
@@ -1686,6 +1686,69 @@
    "score": 30,
    "story": "coast-guard-rescue-operation",
    "title": "UAE National Guard carried out 584 search and rescue operations in 2026",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "shipping-logistics-explainer",
+   "title": "Suez Canal traffic jam seen from space",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "jeju-tanker-spill",
+   "title": "Jindo Oil Spill: 422 Kiloliters Feared, Reaching Jeju and Udo",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "history-trivia-list",
+   "title": "From 'Titanic' to 'Star Wars': 2027's Epic Anniversaries",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "titanic-historical-reference",
+   "title": "Titanic: A Dead Reckoning on Blaze (Freeview): full details and when it's on",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "history-trivia-list",
+   "title": "A plastic card released into the Atlantic in 1976 to study ocean currents after a tanker disaster was fou",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "local-medical-emergency",
+   "title": "Lagos Records 11 Emergency Calls in First Hours of 2027",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "local-reunion-event",
+   "title": "New Year’s at the Needle Rehearsal",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "local-crime-tacoma",
+   "title": "Two people seriously injured in Rexdale shooting: police",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "drug-seizure-vessel",
+   "title": "Two arrested as joint operation uncovers suspected drug-trafficking infrastructure in Region One",
    "us": false
   }
  ],
