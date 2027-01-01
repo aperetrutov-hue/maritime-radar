@@ -1,5 +1,5 @@
 {
- "ai_calls": 112,
+ "ai_calls": 113,
  "alerts": [],
  "blocked": [
   {
@@ -1070,6 +1070,76 @@
    "score": 10,
    "story": "none",
    "title": "Week in wildlife: Rare white humpback whale, courting flamingos and a hungry fox",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "jeju-tanker-spill",
+   "title": "Oil-soaked migratory birds, dying fish farms: minister visits Jeju to assess spill damage",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 70,
+   "story": "buzios-boat-accident",
+   "title": "Arrested speedboat driver makes big accusation to police after incident that killed footballer Diogenes",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 60,
+   "story": "buzios-boat-accident",
+   "title": "Diógenes Vinícius' wife Maria Clara Coutinho: 'Help me bear the pain' after Búzios boat tragedy",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "buzios-boat-accident",
+   "title": "Missing Santos goalkeeper: Neymar offers helicopter, financial support to aid search for Diógenes",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "buzios-boat-accident",
+   "title": "NorthEast United FC Condoles Tragic Demise Of Santos Goalkeeper Diogenes Vinicius",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 65,
+   "story": "murray-river-boat-capsizing",
+   "title": "Major update in Jarman Impey investigation",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 65,
+   "story": "murray-river-boat-capsizing",
+   "title": "Jarman Impey’s speedboat death to be examined by Victoria police’s marine investigation unit",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "schooner-roseway-water-ingress",
+   "title": "Roseway’s Glory Days As A TV Movie Prop: A Reporter Remembers A Gallon Of Wine…",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 65,
+   "story": "murray-river-boat-capsizing",
+   "title": "Victoria police marine unit to investigate Jarman Impey’s death",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 65,
+   "story": "murray-river-boat-capsizing",
+   "title": "Victoria Police investigate death of Jarman Impey after jet ski capsizes",
    "us": false
   }
  ],
