@@ -1,4 +1,4 @@
-# News board — Fri 01 Jan 23:55 Vilnius
+# News board — Sat 02 Jan 00:24 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -15,3 +15,6 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **88** 🇺🇸 🎥 **Times Square ball drop** — One million people gather in New York City for the 2027 Times Square ball drop.
   - Angle: Times Square New Year's Eve 2027: 1 million pack NYC for ball drop · Show: ball drop
   - 0 outlets · first report 22 h ago · YT best: Associated Press 16.1M in 4.1h · [news](https://youtu.be/d-PcfnemEbc)
+- **72** 🇺🇸 🎥 **T-Mobile robbery arrest** — A T-Mobile employee successfully restrained an armed robbery suspect until deputies arrived.
+  - Angle: Caught on camera: T-Mobile employee tackles armed robbery suspect · Show: CCTV of robbery · Next: Arraignment
+  - 3 outlets · first report 13 h ago · [news](https://news.google.com/rss/articles/CBMizgFBVV95cUxNY0oyNVlkV0xDUE5ZcWEtRjJwdVM4VU5uVHV0bnRScTJjUUV6c1FMOGRpTkdDdV9SU0dIRHJKYldqYVpUYWp0MjZRVy1yRUtzV3pEUTNKczhRU3ozX3IzeUZHYWFONkROVnBlUnpqNzNRbHBQUWZOLXZobmtWeHNlWWNGQkN2ZVdycXhTTEYtU09xVktVMlR0akJ1MkU0bEhjRHpGWVFDalFNNVY5dENVV1I5RmlvR3NnUGpGblFILURKT0EtOUwwV0lGaEN5QdIBzgFBVV95cUxNY0oyNVlkV0xDUE5ZcWEtRjJwdVM4VU5uVHV0bnRScTJjUUV6c1FMOGRpTkdDdV9SU0dIRHJKYldqYVpUYWp0MjZRVy1yRUtzV3pEUTNKczhRU3ozX3IzeUZHYWFONkROVnBlUnpqNzNRbHBQUWZOLXZobmtWeHNlWWNGQkN2ZVdycXhTTEYtU09xVktVMlR0akJ1MkU0bEhjRHpGWVFDalFNNVY5dENVV1I5RmlvR3NnUGpGblFILURKT0EtOUwwV0lGaEN5QQ?oc=5)
