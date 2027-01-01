@@ -1,11 +1,8 @@
-# News board — Fri 01 Jan 21:01 Vilnius
+# News board — Fri 01 Jan 21:30 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## RAIL
-- **58** 🇺🇸 🎥 **Mechanicville train derailment** — Five railcars overturned in a freight train derailment in Mechanicville, with drone footage capturing the scene.
-  - Angle: Drone video shows aftermath of freight train derailment in Mechanicville · Show: drone footage of derailment · Next: NTSB preliminary report
-  - 9 outlets · first report 47 h ago · [news](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQVZvRnFMcHJ3cXprbFI0WnJzUS1ITzlCSF94a0pQd2xOTTl2eDlBNjhrSmpuVDJvRGw1VERoaTRwcVlvLVZTT3FpOUs2dnhZeGR0YjlZMEFUWlB5RnhGWW4zS2dyd3hucHFBLThNZHIyN3ZQd00yX2dHLThrZ3NTNkFSM3YzOWZKMDRjTHVhRF9qTDBRejBnRVNsS3BmTkNlRVczRjUwdXp0cHYwNmRHQjR3Q2xIRUZJ0gG-AUFVX3lxTFAzS200ODR2STJaaktZN0xRbkhDeXA2MG5xcEhoZFVKUHN4a19DQk1sMVVZZDRNRndmZF96TExQZmpBSE5td3UtVlM0QnJCX3Zwdl9OakZ5VGlDaU1OWmNEQkhIR3puVnczZ0x1dkRBTWdwX3dKZnJYTElXWE5BN005cXJjcXV5bXNPVDRkN1lwWGo2dTMyZUdmQkVnbkMxeTd2VmJ2cElTSERmb3Mwcjh1ZFp0cFFCQ0xZQzhBdnc?oc=5)
 - **55** 🇺🇸 **East Palestine train derailment settlement** — Norfolk Southern agreed to a $160 million settlement with Ohio and Pennsylvania regarding the 2023 East Palestine train derailment.
   - Angle: Norfolk Southern reaches $160 million settlement over 2023 East Palestine derailment · Show: press conference
   - 59 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPWmpVeGtjanhuTVVzNEU4OVphUXZZX29FbTFYTjh4OUNjQksyU19kNHBNaC1vYXBMSFR4SVlYUDJfZ1FMZmZtSklXSGlnOWVwcWo0SV9UY1V4X3Q1YzhzVVFaV2VSWklOUzBWZW5talBaeS1GdFZwN3FFXzc1cC1rdm5YXzVrZUJ0bk1jUnhiYVBoQmRlTG1EcE1MbnIxWGhMVlpmQjBEenVmQnpoaFpDaEl5ZmpiOUFpVmxwUGozTW1xbU9fLUJpNkpibk5VUjNxNl9LRXcwaXE4amc?oc=5)

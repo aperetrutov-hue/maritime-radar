@@ -577,7 +577,7 @@
    "Inven Global",
    "TMZ"
   ],
-  "pot": 19,
+  "pot": 15,
   "proven": false,
   "sent": null,
   "size": 4,
@@ -3360,7 +3360,7 @@
   "niche": "CRIME",
   "one_line": "A single mother in Arkansas discovered a person living in the basement beneath her son's bedroom.",
   "outlets": [],
-  "pot": 57,
+  "pot": 53,
   "proven": true,
   "sent": null,
   "size": 6,
@@ -5016,7 +5016,7 @@
    "kcentv.com",
    "newscentermaine.com"
   ],
-  "pot": 7,
+  "pot": 3,
   "proven": false,
   "sent": null,
   "size": 0,
@@ -5191,18 +5191,18 @@
   "ytc_at": "2027-01-01T14:10:36+00:00"
  },
  "aviation-safety-bill-signed": {
-  "angle": "Trump Signs ROTOR Act Into Law Following Deadly DC Midair Collision",
+  "angle": "Trump signs aviation safety bill following 2025 Potomac midair collision",
   "event": true,
   "first": "2026-12-31T12:11:00+00:00",
   "first_seen": "2027-01-01T03:31:49+00:00",
   "fresh": true,
   "last_dev": "2026-12-31T13:41:49+00:00",
-  "last_seen": "2027-01-01T19:01:28+00:00",
-  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQVjlZbkNTOXBxOVhzWWNoTmV6WXcyaHNQLTdsOTZ0ZmNPd0ttQXpvR2tIWnFNalBNNHBVUWpjcHJ5SGd5ZWE4NVRBajFtLXFfdVItSlZQUjFvN3FfQzFsdXVPQXlVdjZaSEZZQWdleGQwTE5LYzR2ZzBZZHJqUTdWd2hhNlVzbHRqMlBPWUM1SQ?oc=5",
+  "last_seen": "2027-01-01T19:30:28+00:00",
+  "link": "https://bit.ly/4BixGhU",
   "next": "Implementation of new safety protocols",
-  "next_date": "2027-06-01",
+  "next_date": "2027-02-01",
   "niche": "FLIGHT",
-  "one_line": "President Trump signed the ROTOR Act into law, a safety bill prompted by the 2025 midair collision over the Potomac River that killed 67 people.",
+  "one_line": "President Trump signed a new aviation safety bill into law, prompted by the 2025 midair collision over the Potomac River.",
   "outlets": [
    "10tv.com.web.brid.gy",
    "13WHAM-TV",
@@ -5313,7 +5313,7 @@
   "topic": "Aviation safety bill signed",
   "us": 2,
   "visual": 2,
-  "visual_what": "signing ceremony",
+  "visual_what": "bill signing photos",
   "war": false,
   "yt_best": {
    "channel": "FOX 5 DC",
@@ -5802,7 +5802,7 @@
    "VnExpress International",
    "shattered.io"
   ],
-  "pot": 29,
+  "pot": 25,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -6908,7 +6908,7 @@
    "NewsBreak: Local News & Alerts",
    "cbs8.com"
   ],
-  "pot": 32,
+  "pot": 28,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -7456,7 +7456,7 @@
    "The Business Standard",
    "Times of Suriname"
   ],
-  "pot": 16,
+  "pot": 12,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -10351,59 +10351,6 @@
   },
   "ytc_at": "2026-12-31T16:49:50+00:00"
  },
- "california-pch-landslide": {
-  "angle": "Pacific Coast Highway closed indefinitely after massive landslide near Malibu",
-  "event": true,
-  "first": "2026-12-26T19:00:00+00:00",
-  "first_seen": "2026-12-27T19:06:04+00:00",
-  "fresh": true,
-  "last_dev": "2026-12-26T19:00:00+00:00",
-  "last_seen": "2026-12-27T19:06:04+00:00",
-  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaU9MRzRUQW5NNFBvWkh4QVdreHNkb2M5MmYxUVFpTS16TklNSzNVYXh6RXExZWxyVTUxODZqQkpnN3M2WGhKck9ZRHE3NnRndVBleWFkU0FaTEhRa1pwWm4zNGt0bEhWVzRwME80bmVrTFdaM1IwMDBvTWtwMWpGSnZmUG1pOTBCb1pPSXh0Z2c0RWdfMUNaejZYZmlDQkpZZmgxUk9RSQ?oc=5",
-  "next": "reopening timeline",
-  "niche": "ROAD",
-  "one_line": "A massive landslide has shut down six miles of the Pacific Coast Highway indefinitely.",
-  "outlets": [
-   "AOL.com",
-   "FOX Weather",
-   "Fox News",
-   "The Watchers - Watching the world evolve and transform",
-   "The Weather Channel"
-  ],
-  "pot": 26,
-  "proven": false,
-  "sent": null,
-  "size": 7,
-  "title": "Pacific Coast Highway shut down indefinitely after landslide",
-  "topic": "Pacific Coast Highway landslide",
-  "us": 2,
-  "visual": 2,
-  "visual_what": "aerial landslide video",
-  "war": false,
-  "yt_best": {
-   "channel": "On the Pulse with Silki",
-   "hours": 28.8,
-   "title": "Monster Storm Approaching California — And It’s ALREADY THIS BAD! Malibu Collapse & Violent Floods",
-   "vid": "aJPX_x2irgA",
-   "views": 91885,
-   "vph": 3186,
-   "x": 0
-  },
-  "ytc": {
-   "best": {
-    "channel": "On the Pulse with Silki",
-    "hours": 28.8,
-    "title": "Monster Storm Approaching California — And It’s ALREADY THIS BAD! Malibu Collapse & Violent Floods",
-    "vid": "aJPX_x2irgA",
-    "views": 91885,
-    "vph": 3186
-   },
-   "best_vph": 3186,
-   "footage": false,
-   "n": 9
-  },
-  "ytc_at": "2026-12-28T12:12:16+00:00"
- },
  "california-storm-evacuations": {
   "angle": "California Storms: Residents Return Home After Flooding Evacuations",
   "event": true,
@@ -10687,18 +10634,18 @@
   "war": false
  },
  "california-tornado-storm": {
-  "angle": "Tornado rips through Altadena as Southern California storm intensifies",
+  "angle": "Tornado rips through Altadena neighborhood during California storm",
   "event": true,
   "first": "2026-12-31T23:46:00+00:00",
   "first_seen": "2027-01-01T11:45:46+00:00",
   "fresh": true,
   "last_dev": "2027-01-01T18:03:24+00:00",
-  "last_seen": "2027-01-01T18:03:24+00:00",
-  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1fTTZIX3VMSUpnNW9BMzdveW9ndm4ydHlnTS1WcEZ6OE43Qmx3elY2SFYtclFsUDlBTU4weUxrZ3RLU2NNMm9ieXlidkFHcW5yZDJwdjN1YUJIZFRqb0hheVZBeUdfUllyY3RmZ0pjZw?oc=5",
-  "next": "storm system exit",
+  "last_seen": "2027-01-01T19:30:28+00:00",
+  "link": "https://youtu.be/1WZjJcwUKEc",
+  "next": "Damage assessment reports",
   "next_date": "2027-01-03",
   "niche": "WEATHER",
-  "one_line": "A powerful winter storm brought heavy rain and multiple tornado warnings to Southern California, causing significant damage in Altadena.",
+  "one_line": "A tornado swept through Altadena, California, causing significant damage during a severe winter storm.",
   "outlets": [
    "Action News Now",
    "BeritaJejaring.co.id",
@@ -10712,8 +10659,8 @@
   "proven": true,
   "sent": null,
   "size": 9,
-  "title": "UPDATE: Tornado warning issued for Los Angeles Friday morning - seek safe shelter",
-  "topic": "California winter storm and tornadoes",
+  "title": "Video captures moment tornado swept through neighborhood,",
+  "topic": "Altadena tornado and California storm",
   "trend": "tornado watch",
   "trend_traffic": 10000,
   "us": 2,
@@ -11194,7 +11141,7 @@
    "NBC Boston",
    "WOAY-TV"
   ],
-  "pot": 49,
+  "pot": 45,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -12132,7 +12079,7 @@
    "IOL",
    "cedarnews.net"
   ],
-  "pot": 11,
+  "pot": 7,
   "proven": false,
   "sent": null,
   "size": 4,
@@ -12196,7 +12143,7 @@
    "Moneycontrol.com",
    "NDTV"
   ],
-  "pot": 17,
+  "pot": 13,
   "proven": false,
   "sent": null,
   "size": 3,
@@ -12227,7 +12174,7 @@
    "Moneycontrol.com",
    "NDTV"
   ],
-  "pot": 17,
+  "pot": 13,
   "proven": false,
   "sent": null,
   "size": 3,
@@ -13065,7 +13012,7 @@
    "NewsBytes",
    "The Times of India"
   ],
-  "pot": 31,
+  "pot": 27,
   "proven": false,
   "sent": null,
   "size": 4,
@@ -14561,7 +14508,7 @@
    "wandtv.com",
    "wbbjtv.com"
   ],
-  "pot": 42,
+  "pot": 38,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -15869,7 +15816,7 @@
    "WFAA",
    "kcentv.com"
   ],
-  "pot": 7,
+  "pot": 3,
   "proven": false,
   "sent": null,
   "size": 0,
@@ -16377,7 +16324,7 @@
    "Philstar.com",
    "thechronicle.com.ph"
   ],
-  "pot": 6,
+  "pot": 2,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -16433,7 +16380,7 @@
    "Yahoo Finance",
    "cedarnews.net"
   ],
-  "pot": 17,
+  "pot": 13,
   "proven": false,
   "sent": null,
   "size": 3,
@@ -17254,18 +17201,18 @@
   }
  },
  "cuba-military-escalation": {
-  "angle": "Tanks roll into Havana as Cuba escalates military presence after US strikes",
+  "angle": "Tanks roll into Havana as Cuba escalates military presence following US strikes",
   "event": true,
   "first": "2027-01-01T04:27:24+00:00",
   "first_seen": "2027-01-01T14:39:48+00:00",
   "fresh": true,
   "last_dev": "2027-01-01T04:27:48+00:00",
-  "last_seen": "2027-01-01T18:03:24+00:00",
+  "last_seen": "2027-01-01T19:30:28+00:00",
   "link": "https://youtu.be/MDmLx4Cb_n8",
-  "next": "Further US military response",
+  "next": "US government response",
   "next_date": "2027-01-02",
   "niche": "MILITARY",
-  "one_line": "Tanks have been deployed in Havana as Cuba escalates its military presence following recent US strikes.",
+  "one_line": "Tanks have been deployed in Havana as tensions escalate between Cuba and the United States.",
   "outlets": [],
   "pot": 88,
   "proven": true,
@@ -21554,7 +21501,7 @@
    "upi",
    "سانا"
   ],
-  "pot": 82,
+  "pot": 78,
   "proven": true,
   "sent": "2026-12-31T02:12:44+00:00",
   "size": 9,
@@ -22720,7 +22667,7 @@
    "Cascadia Daily News",
    "My Bellingham Now"
   ],
-  "pot": 27,
+  "pot": 23,
   "proven": false,
   "sent": null,
   "size": 4,
@@ -23256,7 +23203,7 @@
    "Cryptonews.net",
    "Hoodline"
   ],
-  "pot": 33,
+  "pot": 29,
   "proven": false,
   "sent": null,
   "size": 3,
@@ -25387,7 +25334,7 @@
    "joemygod.bsky.social",
    "rockrules.bsky.social"
   ],
-  "pot": 49,
+  "pot": 45,
   "proven": true,
   "sent": null,
   "size": 6,
@@ -25827,7 +25774,7 @@
    "usftb.bsky.social",
    "xpodtech.com"
   ],
-  "pot": 56,
+  "pot": 52,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -25875,7 +25822,7 @@
    "usftb.bsky.social",
    "xpodtech.com"
   ],
-  "pot": 56,
+  "pot": 52,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -25916,7 +25863,7 @@
    "johnsoncountypost.bsky.social",
    "usftb.bsky.social"
   ],
-  "pot": 62,
+  "pot": 58,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -26893,7 +26840,7 @@
    "U.S. News & World Report",
    "blue News"
   ],
-  "pot": 52,
+  "pot": 48,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -29864,7 +29811,7 @@
    "Pro Football Hall of Fame",
    "Yahoo Sports"
   ],
-  "pot": 7,
+  "pot": 3,
   "proven": false,
   "sent": null,
   "size": 0,
@@ -29890,7 +29837,7 @@
   "niche": "CRIME",
   "one_line": "A man is accused of stabbing his wife and children in a horrific holiday massacre.",
   "outlets": [],
-  "pot": 62,
+  "pot": 58,
   "proven": true,
   "sent": null,
   "size": 8,
@@ -32073,7 +32020,7 @@
    "The Times of Israel",
    "i24NEWS"
   ],
-  "pot": 45,
+  "pot": 41,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -38402,7 +38349,7 @@
    "KXXV",
    "NewsBreak: Local News & Alerts"
   ],
-  "pot": 72,
+  "pot": 68,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -40343,7 +40290,7 @@
    "iHeart",
    "wtvcfox"
   ],
-  "pot": 51,
+  "pot": 47,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -42016,7 +41963,7 @@
    "Yahoo",
    "fox23maine.com"
   ],
-  "pot": 44,
+  "pot": 40,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -42104,7 +42051,7 @@
    "Yahoo",
    "fox23maine.com"
   ],
-  "pot": 56,
+  "pot": 52,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -43047,7 +42994,7 @@
    "Baltimore Sun",
    "Capital Gazette"
   ],
-  "pot": 50,
+  "pot": 46,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -43125,7 +43072,7 @@
    "Baltimore Sun",
    "Capital Gazette"
   ],
-  "pot": 44,
+  "pot": 40,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -43196,7 +43143,7 @@
    "WMUR",
    "Yahoo"
   ],
-  "pot": 52,
+  "pot": 48,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -43383,7 +43330,7 @@
    "The Star",
    "shattered.io"
   ],
-  "pot": 21,
+  "pot": 17,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -43413,7 +43360,7 @@
    "The Star",
    "shattered.io"
   ],
-  "pot": 9,
+  "pot": 5,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -43701,7 +43648,7 @@
    "Yahoo News New Zealand",
    "wfmynews2.com"
   ],
-  "pot": 45,
+  "pot": 41,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -45474,7 +45421,7 @@
    "Wide Open Country",
    "Yahoo"
   ],
-  "pot": 13,
+  "pot": 9,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -46505,7 +46452,7 @@
    "umlegacypressltd.bsky.social",
    "wiki-vu.vublox.com"
   ],
-  "pot": 15,
+  "pot": 11,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -47246,7 +47193,7 @@
    "cwibc.co.id",
    "gadget.qoo10.co.id"
   ],
-  "pot": 57,
+  "pot": 53,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -47310,7 +47257,7 @@
    "cwibc.co.id",
    "gadget.qoo10.co.id"
   ],
-  "pot": 51,
+  "pot": 47,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -48957,38 +48904,6 @@
   "visual_what": "crash site footage",
   "war": false
  },
- "nigeria-food-stampede": {
-  "angle": "20 women killed in Nigeria Christmas food distribution stampede",
-  "event": true,
-  "first": "2026-12-26T16:20:44+00:00",
-  "first_seen": "2026-12-26T22:55:33+00:00",
-  "fresh": true,
-  "last_dev": "2026-12-26T16:49:53+00:00",
-  "last_seen": "2026-12-27T19:06:04+00:00",
-  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaXJYUWxGeWhzRHVGNm5fVXVNVDdnZkdnR21kSmhjdmNCNFN3NHBQa09MZWVIaW56OEVCbUZlZDVkSW15SkVRQ184NVBDSjRNZWhjR185cnJnQWxBblQ5dmg5X0VwVU51MkQtVk5tek1BN3RRSGFrMVNRQWd5b3VQU05Md24yZUU1dV9BN0RObjBYd1RISGNhSg?oc=5",
-  "niche": "DISASTER",
-  "one_line": "At least 20 women were killed in a stampede during a Christmas food distribution in Nigeria.",
-  "outlets": [
-   "AP News",
-   "CBS News",
-   "Dosya Haber",
-   "IOL",
-   "Modern Ghana",
-   "NewsBreak: Local News & Alerts",
-   "RTE.ie",
-   "The News International"
-  ],
-  "pot": 18,
-  "proven": false,
-  "sent": null,
-  "size": 7,
-  "title": "20 women killed in second Nigeria stampede during Christmas food distribution, officials say",
-  "topic": "Nigeria food stampede",
-  "us": 1,
-  "visual": 2,
-  "visual_what": "crowd photos",
-  "war": false
- },
  "nigeria-holiday-stampedes": {
   "angle": "Dozens Killed in Back-to-Back Stampedes at Nigeria Holiday Food Distributions",
   "event": true,
@@ -49280,7 +49195,7 @@
    "Yahoo",
    "cedarnews.net"
   ],
-  "pot": 29,
+  "pot": 25,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -50308,7 +50223,7 @@
    "NJ.com",
    "Yahoo"
   ],
-  "pot": 42,
+  "pot": 38,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -50360,7 +50275,7 @@
    "NJ.com",
    "Yahoo"
   ],
-  "pot": 52,
+  "pot": 48,
   "proven": true,
   "sent": null,
   "size": 7,
@@ -51344,7 +51259,7 @@
    "WLOS",
    "wfmynews2.com"
   ],
-  "pot": 39,
+  "pot": 35,
   "proven": false,
   "sent": null,
   "size": 4,
@@ -53717,7 +53632,7 @@
    "Troy Record",
    "Winnipeg Free Press"
   ],
-  "pot": 23,
+  "pot": 19,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -54207,7 +54122,7 @@
    "联合日报",
    "联合早报"
   ],
-  "pot": 12,
+  "pot": 8,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -54433,7 +54348,7 @@
    "pelicandocker.bsky.social",
    "the-chieftan.bsky.social"
   ],
-  "pot": 50,
+  "pot": 46,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -57004,7 +56919,7 @@
    "WMTW",
    "fox23maine.com"
   ],
-  "pot": 56,
+  "pot": 52,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -57960,7 +57875,7 @@
    "Hackney Gazette",
    "Los Angeles Times"
   ],
-  "pot": 31,
+  "pot": 27,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -59838,7 +59753,7 @@
    "WHDH",
    "WMTW"
   ],
-  "pot": 44,
+  "pot": 40,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -59978,7 +59893,7 @@
    "cbs19news.com",
    "cedarnews.net"
   ],
-  "pot": 60,
+  "pot": 56,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -61417,6 +61332,41 @@
   "visual": 1,
   "visual_what": "drone wreckage",
   "war": true
+ },
+ "sergeant-son-crash": {
+  "angle": "Police sergeant discovers his own son dead at a crash scene",
+  "event": true,
+  "first": "2027-01-01T00:36:28+00:00",
+  "first_seen": "2027-01-01T19:30:28+00:00",
+  "fresh": true,
+  "last_dev": "2027-01-01T00:36:28+00:00",
+  "last_seen": "2027-01-01T19:30:28+00:00",
+  "link": "https://youtu.be/hK5t6QqYIJU",
+  "next": "Official accident report",
+  "next_date": "2027-01-15",
+  "niche": "CRIME",
+  "one_line": "A police sergeant in Arizona tragically discovered his own son was the victim of a fatal car crash he responded to.",
+  "outlets": [],
+  "pot": 76,
+  "proven": true,
+  "sent": null,
+  "size": 7,
+  "title": "Sergeant finds own son dead at crash scene | FOX 10 Phoenix",
+  "topic": "Sergeant finds son at crash",
+  "us": 2,
+  "visual": 2,
+  "visual_what": "crash scene",
+  "war": false,
+  "yt_best": {
+   "channel": "FOX 10 Phoenix",
+   "comp": false,
+   "hours": 18.9,
+   "title": "Sergeant finds own son dead at crash scene | FOX 10 Phoenix",
+   "vid": "hK5t6QqYIJU",
+   "views": 195803,
+   "vph": 10367,
+   "x": 76
+  }
  },
  "sergeant-son-crash-scene": {
   "angle": "Sergeant discovers his own son dead at a crash scene",
@@ -64663,18 +64613,18 @@
   "war": false
  },
  "studio-city-sinkhole": {
-  "angle": "Massive sinkhole swallows hillside in Studio City amid California storms",
+  "angle": "Massive sinkhole swallows homes in Studio City as storm continues",
   "event": true,
   "first": "2026-12-31T23:24:27+00:00",
   "first_seen": "2027-01-01T00:36:15+00:00",
   "fresh": true,
   "last_dev": "2026-12-31T23:24:27+00:00",
-  "last_seen": "2027-01-01T18:32:31+00:00",
-  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbkJhbHFYaGEwZEd2aVoxeUM2elRETF9tajdtUGJFelE4NnMtQlozWV9GZHNwTnRUQlIwMEpfVjJRaW5ZWW4yUDBjVWNwb1NvdTRfV0NyS1ExMEtScHBzRDVfVGR3c3k2SjNnRmlKbGE1TGdMX004LXBJaGpfdFFxeEhLM2s3d0hVMGdTcnVVZw?oc=5",
-  "next": "Geological assessment",
-  "next_date": "2027-01-03",
+  "last_seen": "2027-01-01T19:30:28+00:00",
+  "link": "https://youtu.be/TiTSlRb1DL0",
+  "next": "Structural safety inspection",
+  "next_date": "2027-01-02",
   "niche": "DISASTER",
-  "one_line": "A large sinkhole opened in Studio City, California, impacting five homes and requiring emergency rescues during heavy rains.",
+  "one_line": "A large sinkhole impacted residential homes in Studio City, California, following heavy rainfall.",
   "outlets": [
    "CBS News",
    "FOX 11 Los Angeles",
@@ -64688,7 +64638,7 @@
   "proven": true,
   "sent": null,
   "size": 7,
-  "title": "Sinkhole opens up in Studio City; residents and pets rescued in Topanga amid strong storm",
+  "title": "Sinkhole impacts homes in Studio City",
   "topic": "Studio City sinkhole",
   "us": 2,
   "visual": 3,
@@ -65037,7 +64987,7 @@
    "Sports Illustrated",
    "Yahoo Sports"
   ],
-  "pot": 7,
+  "pot": 3,
   "proven": false,
   "sent": null,
   "size": 0,
@@ -67260,7 +67210,7 @@
   "niche": "MONEY",
   "one_line": "President Trump has suspended money transfers from the US to Somalia, citing concerns over fraud.",
   "outlets": [],
-  "pot": 37,
+  "pot": 33,
   "proven": true,
   "sent": null,
   "size": 6,
@@ -68728,7 +68678,7 @@
    "NewsBreak: Local News & Alerts",
    "Yahoo"
   ],
-  "pot": 35,
+  "pot": 31,
   "proven": false,
   "sent": null,
   "size": 4,
@@ -68870,7 +68820,7 @@
    "Los Angeles Times",
    "NBC 7 San Diego"
   ],
-  "pot": 38,
+  "pot": 34,
   "proven": false,
   "sent": null,
   "size": 2,
@@ -71018,7 +70968,7 @@
    "Sharjah24",
    "Taipei Times"
   ],
-  "pot": 36,
+  "pot": 32,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -72169,16 +72119,16 @@
   "war": false
  },
  "vermont-ice-jam": {
-  "angle": "Terrifying moment ice jam breaks and floods Vermont river",
+  "angle": "Raging torrent of ice destroys riverbank after Vermont ice jam breaks",
   "event": true,
   "first": "2026-12-30T19:57:33+00:00",
   "first_seen": "2027-01-01T02:03:33+00:00",
   "fresh": true,
   "last_dev": "2026-12-30T19:57:33+00:00",
-  "last_seen": "2027-01-01T16:36:21+00:00",
+  "last_seen": "2027-01-01T19:30:28+00:00",
   "link": "https://youtu.be/FliIjzAOPj8",
   "niche": "DISASTER",
-  "one_line": "An ice jam broke in Vermont, sending a massive, destructive torrent of ice down the river.",
+  "one_line": "A massive ice jam broke in Vermont, sending a destructive torrent of ice down the river.",
   "outlets": [],
   "pot": 86,
   "proven": true,
@@ -72193,12 +72143,12 @@
   "yt_best": {
    "channel": "AccuWeather",
    "comp": false,
-   "hours": 44.6,
+   "hours": 47.5,
    "title": "Ice Jam Breaks, Sending a Raging Torrent of Ice Down Vermont River",
    "vid": "FliIjzAOPj8",
-   "views": 1347048,
-   "vph": 30204,
-   "x": 15
+   "views": 1394245,
+   "vph": 29352,
+   "x": 16
   },
   "ytc": {
    "best": {
@@ -72676,7 +72626,7 @@
   "niche": "ANIMALS",
   "one_line": "A toddler was killed in a Christmas Eve dog attack in Virginia, with new details released.",
   "outlets": [],
-  "pot": 43,
+  "pot": 39,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -73105,7 +73055,7 @@
   "niche": "ANIMALS",
   "one_line": "New details released regarding the Christmas Eve dog attack that killed a toddler in Virginia.",
   "outlets": [],
-  "pot": 60,
+  "pot": 56,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -75492,7 +75442,7 @@
    "tribuneonline.bsky.social",
    "xpodtech.com"
   ],
-  "pot": 46,
+  "pot": 42,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -76007,7 +75957,7 @@
    "TechloMedia",
    "The Hacker News"
   ],
-  "pot": 47,
+  "pot": 43,
   "proven": false,
   "sent": null,
   "size": 6,
