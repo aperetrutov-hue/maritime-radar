@@ -1,5 +1,5 @@
 {
- "ai_calls": 190,
+ "ai_calls": 192,
  "alerts": [],
  "blocked": [
   {
@@ -1750,6 +1750,139 @@
    "story": "drug-seizure-vessel",
    "title": "Two arrested as joint operation uncovers suspected drug-trafficking infrastructure in Region One",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "highway-accident",
+   "title": "Tire debris blocks lanes near car ferry off-ramp, Milwaukee WI",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "cargo-ship-aground-istanbul",
+   "title": "Tanker captain arrested over cargo ship sinking off Istanbul",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "zimbabwe-ferry-capsizing",
+   "title": "RIDA Kariba boss in court over Mbuya Nehanda ferry tragedy as bail ruling is deferred",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "underwater-drone-tech",
+   "title": "Taiwan-made ROV reaches 1,059m depth for first time",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "coast-guard-report",
+   "title": "The Long Blue Line: Wings over the Waves",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "buzios-boat-accident",
+   "title": "Arrested boat driver blames wife, nanny for accident that killed Brazilian soccer star Diogenes and three others",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "buzios-boat-accident",
+   "title": "Santos goalkeeper Diógenes among four killed in Búzios boat capsize as police investigate operator",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "buzios-boat-accident",
+   "title": "Widow of Santos goalkeeper Diógenes accuses boat operator of abandoning passengers during fatal Búzios tragedy",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "buzios-boat-accident",
+   "title": "From Chapecoense to Santos’ Diógenes, the Accidents That Shook Latin American Football",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "buzios-boat-accident",
+   "title": "Santos FC goalkeeper Diógenes Vinicius killed in boating accident with his mother, infant son and nanny",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 80,
+   "story": "buzios-boat-accident",
+   "title": "Diógenes Vinicius' Widow Says Captain 'Didn't Turn Back' as Footage Emerges of Fatal Speedboat Accident",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "buzios-boat-accident",
+   "title": "Wife of Santos Goalkeeper Describes Accident and Levels Accusations Against Boat Captain",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 70,
+   "story": "buzios-boat-accident",
+   "title": "Brazilian Soccer Player and Infant Son Die in Boat Collision",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 70,
+   "story": "buzios-boat-accident",
+   "title": "Santos goalkeeper dies while saving his child in boat accident.",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "buzios-boat-accident",
+   "title": "Tragedy: Santos Keeper, Mother, 11-month-old Son, Caregiver Die in Boat Accident",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "buzios-boat-accident",
+   "title": "Santos Goalkeeper and His Baby Son Died After Boat Captain Abandoned Passengers",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 60,
+   "story": "buzios-boat-accident",
+   "title": "Mourners gather for tragic Brazilian footballer Diogenes' funeral",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "schooner-roseway-water-ingress",
+   "title": "UPDATED: Cleanup Completed Aboard Sunken Roseway off Rockland's South End",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "schooner-roseway-water-ingress",
+   "title": "Former owner says sinking of historic schooner in Rockland was preventable",
+   "us": true
   }
  ],
  "morning_sent": true,
