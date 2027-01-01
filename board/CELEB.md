@@ -1,4 +1,4 @@
-# News board — Fri 01 Jan 12:18 Vilnius
+# News board — Fri 01 Jan 12:47 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -11,4 +11,4 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 5 outlets · first report 18 h ago · [news](https://news.google.com/rss/articles/CBMinwFBVV95cUxQZnQ3Q3NzTTJRV0s4SDhyNnhzM1lQZjlKdm9Nc2VDdXQ4Uk13aERVeUFDRE5uYms4M3NQcThmOFNUVHdJTzdjeHpkbEQwM05MXzRyME96YjNVM3lxQ0lNTnRCbTZBTG90Yk40Yy1ZU0NMSnB1WEg1cmkyazlpMHVWazBLeG5oak9Ib3IwMWdrLVk2VDhoUW8xTS1kd2ZmR00?oc=5)
 - **43** 🇺🇸 **Death of Terri White** — Broadway star Terri White has died at the age of 78.
   - Angle: Terri White, Theater Stalwart Who Came Back From Homelessness, Has Died · Show: photos
-  - 3 outlets · first report 7 h ago · [news](https://www.nytimes.com/2026/12/31/theater/terri-white-dead.html)
+  - 3 outlets · first report 8 h ago · [news](https://www.nytimes.com/2026/12/31/theater/terri-white-dead.html)

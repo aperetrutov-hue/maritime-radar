@@ -1,5 +1,5 @@
 {
- "ai_calls": 134,
+ "ai_calls": 139,
  "alerts": [],
  "blocked": [
   {
@@ -121,6 +121,11 @@
    "conf": 60,
    "reason": "warship construction site incident",
    "title": "Sabotage ruled out as cause of flooding on warship under construction – MoD"
+  },
+  {
+   "conf": 85,
+   "reason": "Tanker attacks in the Middle East are typically linked to regional maritime conflict and shadow fleet activities.",
+   "title": "New Tanker Attack Reported Off the Coast of Oman"
   }
  ],
  "items": [
@@ -1410,6 +1415,13 @@
    "score": 30,
    "story": "none",
    "title": "Osprey Dives Into Ocean To Catch Fish Near Fisherman",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "mindoro-grounding",
+   "title": "Aground in Mindoro",
    "us": false
   }
  ],

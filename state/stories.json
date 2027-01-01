@@ -6959,6 +6959,41 @@
   "topic": "Migrant boat sinking",
   "us": false
  },
+ "mindoro-grounding": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2027-01-01T10:47:38+00:00",
+  "brk_score": 45,
+  "first_seen": "2027-01-01T10:47:38+00:00",
+  "headlines": [
+   "Aground in Mindoro"
+  ],
+  "hot": null,
+  "last_seen": "2027-01-01T10:47:38+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9zbTVJck11WTBJQ2U3WWtTcVNYZk1TWmhBQU1oTEwtTm9kZG0wQXA2TTJ6NGR6NzZhSzNtbFlxRWZlT214aWdlTEdoZ3JhU2NYdWdSb1M2NHEwUzB3YkxsVUpnaw?oc=5",
+   "published": "2027-01-01T05:17:47+00:00",
+   "title": "Aground in Mindoro"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9zbTVJck11WTBJQ2U3WWtTcVNYZk1TWmhBQU1oTEwtTm9kZG0wQXA2TTJ6NGR6NzZhSzNtbFlxRWZlT214aWdlTEdoZ3JhU2NYdWdSb1M2NHEwUzB3YkxsVUpnaw?oc=5",
+  "names": [],
+  "one_line": "A ship has run aground off the coast of Mindoro.",
+  "recent": [
+   {
+    "published": "2027-01-01T05:17:47+00:00",
+    "source": "Manila Standard",
+    "trade": false
+   }
+  ],
+  "score": 45,
+  "sources": [
+   "Manila Standard"
+  ],
+  "title": "Aground in Mindoro",
+  "topic": "Mindoro ship grounding",
+  "us": false
+ },
  "missing-person-liverpool": {
   "alerted": null,
   "big_sent": false,
@@ -11110,34 +11145,6 @@
   ],
   "title": "A 6,900-ton submarine that hit an undersea mountain at full speed got a new nose from her own sister ship, after a Navy yard in Washington cut more than a million pounds off the front of the retiring boat and lined it up, in places, to within a sixteenth of an inch",
   "topic": "US submarine maintenance",
-  "us": true
- },
- "us-submarine-returns-to-sea": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -28,
-  "first_seen": "2026-12-25T10:39:23+00:00",
-  "headlines": [
-   "American nuke sub back at sea after Scotland pit stop"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-25T10:39:23+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSEV3NWkxVEF6LUo2NEJFUFJjQUdBTlZBRVRpeUoyRWNuZk0tS2Z6TkQzQjY2amhqNmNIUjBKLXVMaXljbEcxREduTlB5aThFZThvMGhZdjJRZXRmLUNTWXBrOFlyVHdTZlRpWnJxY2lsaHlpTTNjRzFmS0hLa2xTNnc1eEZRd2N0WFJ3OEo5SQ?oc=5",
-   "published": "2026-12-24T16:21:52+00:00",
-   "title": "American nuke sub back at sea after Scotland pit stop"
-  },
-  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSEV3NWkxVEF6LUo2NEJFUFJjQUdBTlZBRVRpeUoyRWNuZk0tS2Z6TkQzQjY2amhqNmNIUjBKLXVMaXljbEcxREduTlB5aThFZThvMGhZdjJRZXRmLUNTWXBrOFlyVHdTZlRpWnJxY2lsaHlpTTNjRzFmS0hLa2xTNnc1eEZRd2N0WFJ3OEo5SQ?oc=5",
-  "names": [],
-  "one_line": "A U.S. nuclear submarine has returned to sea following maintenance in Scotland.",
-  "recent": [],
-  "score": 35,
-  "sources": [
-   "UK Defence Journal"
-  ],
-  "title": "American nuke sub back at sea after Scotland pit stop",
-  "topic": "US submarine returns to sea",
   "us": true
  },
  "uss-batfish-muskogee-oklahoma": {
