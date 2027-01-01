@@ -1,5 +1,5 @@
 {
- "ai_calls": 123,
+ "ai_calls": 124,
  "alerts": [],
  "blocked": [
   {
@@ -1218,6 +1218,20 @@
    "story": "none",
    "title": "Buried under snow: rescuers search for missing in Kashmir avalanche",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "jeju-tanker-spill",
+   "title": "Kim Jang Hoon and IVE’s Liz support Jeju oil spill cleanup",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "local-fire-accident",
+   "title": "Police seek those responsible for Christmas Day fire at mini golf course",
+   "us": true
   }
  ],
  "morning_sent": true,
