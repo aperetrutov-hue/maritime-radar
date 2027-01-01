@@ -1,4 +1,4 @@
-# News board — Fri 01 Jan 07:28 Vilnius
+# News board — Fri 01 Jan 07:57 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -11,7 +11,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 21 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMilwFBVV95cUxNMTg2ZURpakp0X0ZSYzhtSzFybFRjblBYY1lUTm94NTRfQmNBSUNIVXRicWlWcjIzRmUzalVTZUZiRW5tVGV5MlRlQzFHS2FzaEhOcWJJSlN6Z0pJbTFFd0VBWUs3bFBST1RLM2tEQUhTQld2a2lwMkZYT05LczMtR1V6ci1KSkQyWjd3dFpHTUt0c3dXRnpV?oc=5)
 - **53** 🇺🇸 **US respiratory virus surge** — Health officials are reporting a surge in flu, COVID-19, and RSV cases across multiple US states.
   - Angle: Tripledemic of flu, COVID, and RSV spreading across the US · Show: health charts
-  - 5 outlets · first report 43 h ago · YT best: NBC News 45K in 2.2h · [news](https://news.google.com/rss/articles/CBMioAFBVV95cUxQWGRZb1pnQ2w0R0VyVGl4NlFhRWwyVmNGN0lJelN4R1NDTWlvTFQybHZnM2FtT1BKWTdESlI4MlpuanR6amJaMDRXM3ZHcVFWcFFnNTVXWWdLbGRFdFBoMWplV3ZrRGhNcmN4dHBiM1hqNzQ2UTdsY3QtbFg3cThqR2NaeWU4NWhqR3paRHN2SlFlRUtfSWRCZzRiZG9YZ1M40gGmAUFVX3lxTE5RbW5yeDYtcUVrWDBMRDZLQUJ0RW9fZ2NOTlIwdzBES1dHMjB3d0pMVGRCM3F3OWdoYzFYVDdKQ0JOS3Z5QTdlV3JjWkpaWGJfUDliYTdHM00wdU9iOWtaeGpKazZMeTFYMFVXNlRVQy05TzJScE1mbVQyVjI1YVMxSGFUN0FObnNwSVROOFQwYzczZ2VPZnlaeG1WNUMwZ1c1LWpOT0E?oc=5)
+  - 5 outlets · first report 44 h ago · YT best: NBC News 45K in 2.2h · [news](https://news.google.com/rss/articles/CBMioAFBVV95cUxQWGRZb1pnQ2w0R0VyVGl4NlFhRWwyVmNGN0lJelN4R1NDTWlvTFQybHZnM2FtT1BKWTdESlI4MlpuanR6amJaMDRXM3ZHcVFWcFFnNTVXWWdLbGRFdFBoMWplV3ZrRGhNcmN4dHBiM1hqNzQ2UTdsY3QtbFg3cThqR2NaeWU4NWhqR3paRHN2SlFlRUtfSWRCZzRiZG9YZ1M40gGmAUFVX3lxTE5RbW5yeDYtcUVrWDBMRDZLQUJ0RW9fZ2NOTlIwdzBES1dHMjB3d0pMVGRCM3F3OWdoYzFYVDdKQ0JOS3Z5QTdlV3JjWkpaWGJfUDliYTdHM00wdU9iOWtaeGpKazZMeTFYMFVXNlRVQy05TzJScE1mbVQyVjI1YVMxSGFUN0FObnNwSVROOFQwYzczZ2VPZnlaeG1WNUMwZ1c1LWpOT0E?oc=5)
 - **49** 🇺🇸 **Arkansas bird flu outbreak** — Highly pathogenic avian influenza has been confirmed in Independence and Arkansas counties, affecting over 50,000 birds.
   - Angle: Bird flu confirmed in two Arkansas counties, 50,000 birds impacted · Show: poultry farm · Next: CDC update
   - 7 outlets · first report 11 h ago · [news](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNDY2RTc4QTE2bTRMMWZFLTFzRjN0UFY0QlNlbHVTWC1JOGhwR2hIMmtCMUZkZGxYdlFJN2hzQW9nX2FmY3drVXJ5NkhSaU1Kd2hibGhmWFhIYU12ckVuWTZTNmR4eW95UHpHNTZET2pjVzNNa1VFdmdfX3pzaDFaaXFXTjhyakd5RnphaHVzR1U3ZnRLdW5WaC1NMW5TV3AyNjB5Ti1rdjZBdnkwRUxQZW9oNmxrWUo1Qmk2bnFOWGE?oc=5)
@@ -24,12 +24,9 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **45** 🇺🇸 **Measles outbreak** — New measles cases have been confirmed in a North Carolina child and a MERS patient's housemate in China.
   - Angle: New measles cases reported in North Carolina and China · Show: health warning
   - 7 outlets · first report 16 h ago · [news](https://news.google.com/rss/articles/CBMimwFBVV95cUxQWDduUU5JLVdfcUtoLUlzMDhibVZ5dHMwdG1RdFRsbnZrSXhsNnNqRFdiaTlXcElpTzUtZDhpVWZWZzEwcjFpVjFWY0JZeVdrdnVBYWd0RUFwWVZ2WGtRcF9ob3Q1c0dScFFuNnAyUnZMT3UxQ3hKeEhEOWpZaE5CT19wNEdmNVI1dTNrVFFWRTVCcHA2NlNURWQ4RQ?oc=5)
-- **45** 🇺🇸 **Mystery illness investigation** — Experts suggest that the current 'mystery illness' circulating this winter may be linked to adenovirus.
-  - Angle: Is Adenovirus Behind the Winter 'Mystery Illness'? · Show: medical graphics · Next: CDC health update
-  - 9 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMifkFVX3lxTE1aaGRlSGtEeEhTVlRYY2tmR2J6SXlFaGhrR1FDQjhZb2Zza0x1UXFFbFZWZjJJQVYxMnNCeF9FaXkyeFhycUZKaGdxWHhaeFREQ2tKV0NFZ1RibldrbFg3T3djSjFKTUxBd1MyeEJCLXhMM3ZrNHp1SHp6dG5xdw?oc=5)
 - **45** 🇺🇸 **Nebraska measles outbreak** — Seven cases of measles have been confirmed in a Southwest Nebraska family.
   - Angle: Seven cases of measles confirmed in Nebraska · Show: health department logo · Next: Health department update
-  - 9 outlets · first report 8 h ago · [news](https://news.google.com/rss/articles/CBMiigFBVV95cUxPS0FGSjRBb08yQUxQQW01VlZDaHFwUG5Od0w1eVpNaExoWWpYVDRlbkNpekdEU1h5d3JQcDU0dm9ydjhCZkpMbWlOeS1GaFBZWWx4akUtN3VqM1ZUQi14Z0dSS0stQm5ZRjVySmh2WjhDVnBtenR2bXNQbnpUS2poSDQwbUVpQi1iMUE?oc=5)
+  - 9 outlets · first report 9 h ago · [news](https://news.google.com/rss/articles/CBMiigFBVV95cUxPS0FGSjRBb08yQUxQQW01VlZDaHFwUG5Od0w1eVpNaExoWWpYVDRlbkNpekdEU1h5d3JQcDU0dm9ydjhCZkpMbWlOeS1GaFBZWWx4akUtN3VqM1ZUQi14Z0dSS0stQm5ZRjVySmh2WjhDVnBtenR2bXNQbnpUS2poSDQwbUVpQi1iMUE?oc=5)
 - **45** 🇺🇸 **Cheese recall** — A nationwide recall has been issued for Point Reyes Farmstead soft-ripened cheese due to potential listeria contamination.
   - Angle: Point Reyes soft cheese recalled over listeria risk · Show: none
   - 9 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMilwFBVV95cUxNMTg2ZURpakp0X0ZSYzhtSzFybFRjblBYY1lUTm94NTRfQmNBSUNIVXRicWlWcjIzRmUzalVTZUZiRW5tVGV5MlRlQzFHS2FzaEhOcWJJSlN6Z0pJbTFFd0VBWUs3bFBST1RLM2tEQUhTQld2a2lwMkZYT05LczMtR1V6ci1KSkQyWjd3dFpHTUt0c3dXRnpV?oc=5)
@@ -39,6 +36,9 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **41** 🇺🇸 **Mystery adenovirus illness** — Health experts suggest that a widespread mystery illness may be linked to adenovirus after patients test negative for flu and COVID.
   - Angle: Experts identify adenovirus as potential cause of current mystery illness · Show: - · Next: CDC official report
   - 10 outlets · first report 30 h ago · [news](https://news.google.com/rss/articles/CBMifkFVX3lxTE1aaGRlSGtEeEhTVlRYY2tmR2J6SXlFaGhrR1FDQjhZb2Zza0x1UXFFbFZWZjJJQVYxMnNCeF9FaXkyeFhycUZKaGdxWHhaeFREQ2tKV0NFZ1RibldrbFg3T3djSjFKTUxBd1MyeEJCLXhMM3ZrNHp1SHp6dG5xdw?oc=5)
+- **41** 🇺🇸 **Mystery illness investigation** — Experts suggest that the current 'mystery illness' circulating this winter may be linked to adenovirus.
+  - Angle: Is Adenovirus Behind the Winter 'Mystery Illness'? · Show: medical graphics · Next: CDC health update
+  - 9 outlets · first report 30 h ago · [news](https://news.google.com/rss/articles/CBMifkFVX3lxTE1aaGRlSGtEeEhTVlRYY2tmR2J6SXlFaGhrR1FDQjhZb2Zza0x1UXFFbFZWZjJJQVYxMnNCeF9FaXkyeFhycUZKaGdxWHhaeFREQ2tKV0NFZ1RibldrbFg3T3djSjFKTUxBd1MyeEJCLXhMM3ZrNHp1SHp6dG5xdw?oc=5)
 - **41** 🇺🇸 **Mystery virus rumors** — Medical experts have clarified that there is no new 'mystery virus' circulating, despite high rates of respiratory illness.
   - Angle: Doctors dispel rumors of new 'mystery virus' as respiratory illness rates climb · Show: none
   - 3 outlets · first report 32 h ago · [news](https://www.nbcnews.com/health/cold-and-flu/adenovirus-mystery-virus-cold-flu-season-rcna616971)
