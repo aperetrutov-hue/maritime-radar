@@ -1,5 +1,5 @@
 {
- "ai_calls": 124,
+ "ai_calls": 125,
  "alerts": [],
  "blocked": [
   {
@@ -96,6 +96,11 @@
    "conf": 90,
    "reason": "Simulated or reported naval combat incident",
    "title": "Submarine sinks American warship in Pacific"
+  },
+  {
+   "conf": 90,
+   "reason": "The Iranian president's statement refers to an ongoing economic war and geopolitical conflict.",
+   "title": "Live: Iranian president says country faces ‘full-scale economic war’"
   }
  ],
  "items": [
@@ -1232,6 +1237,41 @@
    "story": "local-fire-accident",
    "title": "Police seek those responsible for Christmas Day fire at mini golf course",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "buzios-boat-accident",
+   "title": "Boat driver's chilling warning before accident killed footballer, 25, & baby",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 70,
+   "story": "buzios-boat-accident",
+   "title": "Boat driver arrested and blames Diógenes' widow for capsizing",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 70,
+   "story": "murray-river-boat-capsizing",
+   "title": "Major development in investigation into Jarman Impey’s fatal boating accident",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 70,
+   "story": "murray-river-boat-capsizing",
+   "title": "Jarman Impey: Victoria Police to lead investigation into death of beloved AFL star",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 65,
+   "story": "murray-river-boat-capsizing",
+   "title": "Victoria Police Investigate Jarman Impey River Death",
+   "us": false
   }
  ],
  "morning_sent": true,
