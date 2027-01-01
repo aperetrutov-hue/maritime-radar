@@ -1,5 +1,5 @@
 {
- "ai_calls": 253,
+ "ai_calls": 255,
  "alerts": [],
  "blocked": [
   {
@@ -2374,6 +2374,27 @@
    "story": "local-fire-accident",
    "title": "Nor'easter Sends Massive Tree Crashing Into Maryland Home, Trapping Three Inside",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "environmental-pollution-report",
+   "title": "Cargo Ship Wakashio Hit a Mauritius Reef in 2020 and Spilled About 1,000 Tonnes of Oil",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "schooner-roseway-water-ingress",
+   "title": "The Final Days of the Roseway: A Deckhand’s Experience Days Before She Sank",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "murray-river-boat-capsizing",
+   "title": "Tributes flow as investigation into AFL star’s death continues",
+   "us": false
   }
  ],
  "morning_sent": true,
