@@ -1,5 +1,5 @@
 {
- "ai_calls": 139,
+ "ai_calls": 140,
  "alerts": [],
  "blocked": [
   {
@@ -1423,6 +1423,34 @@
    "story": "mindoro-grounding",
    "title": "Aground in Mindoro",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "jeju-tanker-spill",
+   "title": "Kim Jang-hoon Heads to Jeju for Oil Cleanup, Promises Lunch for 200",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "none",
+   "title": "A devastating avalanche has buried GG Sheikh village in Kashmir following days of extreme snowfall, leaving dozens dead and many others missing. Rescue teams are battling dangerous weather and difficult terrain as they race to ...",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 5,
+   "story": "local-medical-emergency",
+   "title": "Patient with breathing difficulty requests hospital transport, Atlanta GA",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 5,
+   "story": "highway-accident",
+   "title": "Single-vehicle crash on I-285 near Paces Ferry, Atlanta GA",
+   "us": true
   }
  ],
  "morning_sent": true,
