@@ -1,4 +1,4 @@
-# News board — Fri 01 Jan 03:34 Vilnius
+# News board — Fri 01 Jan 04:03 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -9,9 +9,6 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **48** 📹 **Seyi Vibez concert tragedy** — Three people died in a stampede at a Seyi Vibez concert in Lagos, leading to a police manhunt for the singer.
   - Angle: Police launch manhunt for Afrobeats star Seyi Vibez after deadly concert · Show: photos · Next: arrest
   - 12 outlets · first report 39 h ago · [news](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPYkR5djR0SmY2WURwSmhyd0dxV0JmSF9Vbi1nWWU0NUM1TEtxdXNrTFRZTVBPNUdVTHhCakNqRkxBd0pMRnREV1k2ZVR0T3QzWTFBYmxuUExLZzB5WnA5ZWNpSDFobGRvUzVHUUJVRzJfSUZTTS1JdUlweHBEbFNFbmtvRmkxMjBwa2FCSThRUmpoQXVlOFg5WGp3dVhkbnNjMjYyYk1WOWEzTGJadDVJU0ZQR2FKd280eHNqUDN5cEJ2ejFEZnhCa2dSektOS0hq?oc=5)
-- **43** **Diógenes Vinicius boat death** — Brazilian soccer goalkeeper Diógenes Vinicius has died at age 25 in a boat accident.
-  - Angle: Brazilian soccer star Diógenes Vinicius dies in tragic boat accident · Show: photos
-  - 5 outlets · first report 35 h ago · YT best: Scrlpt 21K in 46.8h · [news](https://www.tmz.com/2026/12/30/diogenes-vinicius-dead/)
 - **41** 📹 **Nigeria police launch manhunt for Afrobeats star after concert deaths** — Nigeria police launched a manhunt for an Afrobeats star after 3 people died during concert unrest.
   - Angle: Nigeria Police Launch Manhunt for Afrobeats Star After 3 Die in Concert Unrest · Show: police manhunt and concert scene · Next: suspect arrest
-  - 2 outlets · first report 37 h ago · [news](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPYkR5djR0SmY2WURwSmhyd0dxV0JmSF9Vbi1nWWU0NUM1TEtxdXNrTFRZTVBPNUdVTHhCakNqRkxBd0pMRnREV1k2ZVR0T3QzWTFBYmxuUExLZzB5WnA5ZWNpSDFobGRvUzVHUUJVRzJfSUZTTS1JdUlweHBEbFNFbmtvRmkxMjBwa2FCSThRUmpoQXVlOFg5WGp3dVhkbnNjMjYyYk1WOWEzTGJadDVJU0ZQR2FKd280eHNqUDN5cEJ2ejFEZnhCa2dSektOS0hq?oc=5)
+  - 2 outlets · first report 38 h ago · [news](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPYkR5djR0SmY2WURwSmhyd0dxV0JmSF9Vbi1nWWU0NUM1TEtxdXNrTFRZTVBPNUdVTHhCakNqRkxBd0pMRnREV1k2ZVR0T3QzWTFBYmxuUExLZzB5WnA5ZWNpSDFobGRvUzVHUUJVRzJfSUZTTS1JdUlweHBEbFNFbmtvRmkxMjBwa2FCSThRUmpoQXVlOFg5WGp3dVhkbnNjMjYyYk1WOWEzTGJadDVJU0ZQR2FKd280eHNqUDN5cEJ2ejFEZnhCa2dSektOS0hq?oc=5)

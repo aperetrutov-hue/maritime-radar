@@ -796,6 +796,18 @@
   "topic": "Albuquerque house explosion car crash",
   "waves": []
  },
+ "altadena-tornado": {
+  "added": "2027-01-01T02:03:33+00:00",
+  "first": "2026-12-31T22:32:32+00:00",
+  "last_check": null,
+  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1YMzFyZzY0Um9wd05HSzM4ckFZNV9yUmZIWHJVVjZtbDNaQmViMDUweklUY05EN0NLWFhGTkxWNTZpSWROaEI3NkJGZ1dRV0o5MndhUEZTdERiOEVRZzBFMnpGZXZ1SFdZ?oc=5",
+  "next": "Damage assessment report",
+  "next_date": "2027-01-02",
+  "niche": "WEATHER",
+  "one_line": "The National Weather Service has confirmed that a tornado touched down in Altadena, California, causing damage including flipping an RV.",
+  "topic": "Altadena tornado",
+  "waves": []
+ },
  "american-dream-mall-evacuation": {
   "added": "2026-12-27T06:24:19+00:00",
   "first": "2026-12-27T02:42:19+00:00",
@@ -2729,12 +2741,24 @@
  "brazos-county-oil-fire": {
   "added": "2027-01-01T01:34:37+00:00",
   "first": "2026-12-31T04:11:57+00:00",
-  "last_check": null,
+  "last_check": "2027-01-01T02:03:33+00:00",
   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNTUFvc3Z0S3lmc3dldF9nUDlCMnpWSTV0THpOZHA5alNwb0NJR0ZubnZUdG5FdHpZNTFpdWdxZWxXdGFWSHJ2dlBwanBRWmN1ZVExZU1pbDVYRXhVdXFMejYxREp4OU12SkFILVBRUzlPSGpvaE1qaW5YX1l6UHkydGxHdUFCQm1SN1BTbTFUcl9WaVlaX3R1YlFTeFhJdHZMcThjSnh1LTFFWWxqbjJUQXd5bFVEM01PcTlMZExRRlgwZkh3NXFaaHlNYXhsdw?oc=5",
+  "next": "Official investigation report on the cause of the explosion",
+  "next_date": "2027-01-15",
   "niche": "DISASTER",
   "one_line": "An explosion sparked a massive fire at a crude oil facility in Brazos County, Texas, forcing evacuations.",
   "topic": "Brazos County oil fire",
-  "waves": []
+  "waves": [
+   {
+    "at": "2027-01-01T02:03:33+00:00",
+    "headline": "Crews monitor Brazos County oil tank fire site; residents urged to stay alert",
+    "kind": "other",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQTdUbEw1X1M3UTlWeUh2VmJyWnRBV0xoUUppQXJYdTBpek9IZ0lCeXd5a0VkVWdRMk1mSXdVRUtHRWZPMnJhWVhESEJTbWFKVFY0ZElqWmhMRllLMFg0bGVtcy1VazRqSEdIaHNsY0dZOXlmcTRSSm9Qbnl3LXdpTzJfRUM3b082NVFMY0hkU0l5ckhEeEF1MjA0Z0ZkM21hOWRyME5R?oc=5",
+    "outlets": 7,
+    "size": 3,
+    "what": "Local officials have lifted all mandatory evacuation orders and reopened roads following the containment of the crude oil facility fire."
+   }
+  ]
  },
  "brazos-county-tanker-explosion": {
   "added": "2026-12-31T21:11:58+00:00",
@@ -3595,8 +3619,8 @@
   "next": "storm dissipation",
   "next_date": "2027-01-02",
   "niche": "WEATHER",
-  "one_line": "Severe winter storms bring heavy rain, flooding, and power outages across California.",
-  "topic": "California winter storm",
+  "one_line": "Heavy rain and flooding hit California during New Year's celebrations.",
+  "topic": "California winter storm flooding",
   "waves": []
  },
  "california-police-helicopter-laser-strike": {
@@ -6608,11 +6632,11 @@
   "added": "2026-12-31T01:14:14+00:00",
   "first": "2026-12-30T21:17:53+00:00",
   "last_check": "2026-12-31T01:14:14+00:00",
-  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPV1RDT3VNaXg1bzVIbjVOSzYxMGdicXJaNWlhVG9NV0VHVlN2cVE1Z1FrNGNva1B4Y2JUWDJIemJubEIxWDJJWk9iU1N0MU4zMktxV0RsSTRaTExrRjlSamJWVERDeG8wNU5KRUJpMjh6cXBtcGUxRTdCT3d1REdpY3AyVHc0NjFPX2JnYTMyV0VfWEpSVmphS2pnUTFkUVNxNFplY3NZR2lqRTlsUG5ELXdFSHNVN29rU2FSVNIBwgFBVV95cUxNX0NEVmwxT0NXaEFTNXUyZ2pTVnZmc05CS0tTNGVBbW1jMnMyRVhhY1otSGFTMzlYSDV6cTZycHE4cGRwMVJCci15cFRoNmJjcmsxc1h3MVA4NHIwaERkbFctZGNnTWpkUm12ZGxLa29yemhneXNBMVFLLXFFQ0pXTTEzT3ZzOXduUmpOYm9GNUx5WVUwb3FTczFHNkRYNnlBX1h1VkpOYkxZdHNtZDk2UGxxYWtWZmRZa0NKdExqdVg1UQ?oc=5",
-  "next": "NTSB-style investigation report",
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPM2lHLVl5d2phZzVBVGZrNTlwT2d2U3d1Tkx0MGp5cmxXVlhzamtjQzNoeXVva012ZUxCN1BZblNsbktoSXpJRTk1VXdCeUIzSGFadk5YYUdLSDRIamFJV21faTdnYXdZYldQTGJMR0tEck1RNE9NV1h1UjJWeVUxdFkzQUF5OHJudVBaVEpQSUFRNW9TQ3dEd0s5RFRFRDdIaXVNQzhKSdIBrAFBVV95cUxQR2RtbElvSWNwRnZVbm5XZGQxWUtXU3ZBbkJKUzZveTBOX2dURGVESW52U01ZdmZYX2FISmlsX2w0WE0xQzhrQ0MtQlBVTXh1SDA5N29pUHNOTzhUSmZlaTNzQVlGSDZxVU16V1NzRmhxVmZLWTRsQURqMVB6MlhWT0ZaZUQ0RlNEcURxVVBVSG9ITHNuSEtPTThlRi1takYteUNVSGR4bHFhSjB4?oc=5",
+  "next": "Official crash investigation report",
   "next_date": "2027-02-01",
   "niche": "FLIGHT",
-  "one_line": "An Ecuadorian military plane crashed into buildings, resulting in two fatalities.",
+  "one_line": "An Ecuadorian military aircraft crashed into buildings during landing, resulting in multiple fatalities.",
   "topic": "Ecuador military plane crash",
   "waves": [
    {
@@ -6778,6 +6802,16 @@
     "what": "The Department of Justice has officially missed the legal deadlines for releasing the Epstein files and is signaling upcoming court battles."
    }
   ]
+ },
+ "epstein-report-release": {
+  "added": "2027-01-01T02:03:33+00:00",
+  "first": "2026-12-30T21:57:33+00:00",
+  "last_check": null,
+  "link": "https://youtu.be/tabbQosJHeY",
+  "niche": "OTHER",
+  "one_line": "The New Mexico Truth Commission has released its final investigative report regarding Jeffrey Epstein's Zorro Ranch.",
+  "topic": "Jeffrey Epstein investigation report",
+  "waves": []
  },
  "epstein-zorro-ranch-report": {
   "added": "2026-12-31T08:04:09+00:00",
@@ -10869,12 +10903,12 @@
   "added": "2026-12-31T10:59:04+00:00",
   "first": "2026-12-25T15:58:14+00:00",
   "last_check": "2026-12-31T10:59:04+00:00",
-  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQ3hRUW9QM1B0Y3JETlRPYkkyYkFranlwaFRWMnYzaGVCM2xkRFlRTHhQTk5BaU9UWmJoOVdDWmVyVDhwSlBVcDhqa1QyNUo0T2ZYWVcyZzkzYmt1MzhGVWhoSkhEbE92Y0lXNXlnOVoxT3dySXpyb09ycmZXN1Mzbl85VmpHZUFlTFBLcGJYVjFwWDUyal9jdEpSZTJKZV90LWMwdk9Ic29nckRWMGFPcXI4N1ItNW56TUg2MDFmZHFyejFZenFaUGt5Zw?oc=5",
-  "next": "search and rescue update",
+  "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQWWJNWVVyZzBPZWZCMXhZZHNpbTRWSW5BbGFaWm5QZEl1UnFJZWZVZ1JPTDhLYjRVZXFEZDRGMnlCMld4VHFMYTdFeWpoSjJMN0RKTlQ4ZU53MFA1YldHcENObDAyUkpQTHppMjlDRUpMZm9kN0JFRC1nT1dsVUtGa1pYVTl0NXR4M2tUd1NLeEJ0UHRGMG5hQ2lkNzQ4Tk1zSVBmVGpNdnN6NXNOT3lPZmdwMFJYRzRzQzdiNFBKMUlsRzBNSTlreVdIdE4?oc=5",
+  "next": "Search and rescue update",
   "next_date": "2027-01-02",
   "niche": "DISASTER",
-  "one_line": "At least 65 people were killed after an avalanche buried a remote village in Kashmir.",
-  "topic": "Kashmir avalanche disaster",
+  "one_line": "At least 65 people are confirmed dead after a massive avalanche buried a remote village in Indian-controlled Kashmir.",
+  "topic": "Kashmir avalanche",
   "waves": [
    {
     "at": "2026-12-31T10:59:04+00:00",
@@ -11696,6 +11730,16 @@
     "what": "The search for a crashed fighter jet in Lake Superior led to the unexpected discovery of an intact 1880 shipwreck."
    }
   ]
+ },
+ "lake-tahoe-blizzard": {
+  "added": "2027-01-01T02:03:33+00:00",
+  "first": "2026-12-31T21:21:33+00:00",
+  "last_check": null,
+  "link": "https://youtu.be/zYLaHeGVFkQ",
+  "niche": "WEATHER",
+  "one_line": "Blizzard conditions bring whiteout and several feet of snow to Lake Tahoe.",
+  "topic": "Lake Tahoe blizzard conditions",
+  "waves": []
  },
  "lake-tahoe-storm": {
   "added": "2026-12-29T13:15:47+00:00",
@@ -16401,7 +16445,7 @@
  "our-bayesian": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2024-08-19T00:00:00+00:00",
-  "last_check": "2026-12-31T19:44:37+00:00",
+  "last_check": "2027-01-01T02:03:33+00:00",
   "niche": "BOAT",
   "one_line": "superyacht Bayesian sank off Porticello Sicily, 7 dead, MAIB and Italian probe",
   "ours": true,
@@ -16421,7 +16465,7 @@
  "our-carlin-tunnel": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-12-10T00:00:00+00:00",
-  "last_check": "2026-12-31T19:44:37+00:00",
+  "last_check": "2027-01-01T02:03:33+00:00",
   "next": "Official cause determination and final investigation report",
   "next_date": "2027-01-15",
   "niche": "ENG",
@@ -16482,7 +16526,7 @@
  "our-flatbush-collapse": {
   "added": "2026-12-22T14:37:41+00:00",
   "first": "2026-11-11T00:00:00+00:00",
-  "last_check": "2026-12-31T19:44:37+00:00",
+  "last_check": "2027-01-01T02:03:33+00:00",
   "next": "Response from the defendants or updates from the Department of Buildings investigation",
   "next_date": "2027-01-15",
   "niche": "ENG",
@@ -16505,7 +16549,7 @@
  "our-hudson-helicopter": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2025-04-10T00:00:00+00:00",
-  "last_check": "2026-12-31T19:44:37+00:00",
+  "last_check": "2027-01-01T02:03:33+00:00",
   "next": "Final safety recommendations for tour operators",
   "next_date": "2027-02-01",
   "niche": "FLIGHT",
@@ -16537,7 +16581,7 @@
  "our-i64-afton-rockslide": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-12-15T00:00:00+00:00",
-  "last_check": "2026-12-31T19:44:37+00:00",
+  "last_check": "2027-01-01T02:03:33+00:00",
   "next": "Full reopening of I-64",
   "next_date": "2027-01-15",
   "niche": "ENG",
@@ -16986,7 +17030,7 @@
  "our-siloam-springs-tornado": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-12-01T00:00:00+00:00",
-  "last_check": "2026-12-31T19:44:37+00:00",
+  "last_check": "2027-01-01T02:03:33+00:00",
   "next": "National Weather Service damage survey report",
   "next_date": "2026-12-30",
   "niche": "ENG",
@@ -17027,7 +17071,7 @@
    "spacex-starship-sonic-booms"
   ],
   "first": "2026-12-21T00:00:00+00:00",
-  "last_check": "2026-12-31T19:44:37+00:00",
+  "last_check": "2027-01-01T02:03:33+00:00",
   "next": "FAA flight data review and announcement of the next launch window",
   "next_date": "2027-01-15",
   "niche": "SPACE",
@@ -17090,7 +17134,7 @@
  "our-titan-sub": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2023-06-18T00:00:00+00:00",
-  "last_check": "2026-12-31T19:44:37+00:00",
+  "last_check": "2027-01-01T02:03:33+00:00",
   "niche": "BOAT",
   "one_line": "OceanGate Titan submersible implosion, Coast Guard final report",
   "ours": true,
@@ -17103,7 +17147,7 @@
    "1880-lake-superior-shipwreck-found-intact"
   ],
   "first": "2026-12-16T00:00:00+00:00",
-  "last_check": "2026-12-31T19:44:37+00:00",
+  "last_check": "2027-01-01T02:03:33+00:00",
   "next": "Release of underwater survey footage by the GLSHS",
   "next_date": "2027-01-15",
   "niche": "BOAT",
@@ -20386,7 +20430,7 @@
   "next": "storm clearing",
   "next_date": "2027-01-03",
   "niche": "WEATHER",
-  "one_line": "Sierra Nevada blizzard brings whiteout conditions and 10 feet of forecasted snow.",
+  "one_line": "Sierra Nevada blizzard forecast to dump 10 feet of snow.",
   "topic": "Sierra Nevada blizzard",
   "waves": []
  },
@@ -23520,6 +23564,16 @@
   "niche": "FLIGHT",
   "one_line": "A small aircraft made an emergency landing on the field of a Ventura elementary school with no reported injuries.",
   "topic": "Small plane emergency landing Ventura school",
+  "waves": []
+ },
+ "vermont-ice-jam": {
+  "added": "2027-01-01T02:03:33+00:00",
+  "first": "2026-12-30T19:57:33+00:00",
+  "last_check": null,
+  "link": "https://youtu.be/FliIjzAOPj8",
+  "niche": "DISASTER",
+  "one_line": "An ice jam broke in Vermont, sending a massive torrent of ice down the river.",
+  "topic": "Vermont ice jam flood",
   "waves": []
  },
  "vermont-ice-jam-flood": {

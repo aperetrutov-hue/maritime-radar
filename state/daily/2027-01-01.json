@@ -1,5 +1,5 @@
 {
- "ai_calls": 47,
+ "ai_calls": 53,
  "alerts": [],
  "blocked": [
   {
@@ -571,9 +571,67 @@
    "story": "bc-ferries-weather-cancellations",
    "title": "Kitsap County Fast Ferry route shut down due to storm damage",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "none",
+   "title": "Bus crash on highway in eastern Turkiye kills 23 people and injures 26, state media reports",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "buzios-boat-accident",
+   "title": "Maria Clara Coutinho recounts fatal boat accident that killed Diógenes Vinicius and son",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 65,
+   "story": "murray-river-boat-capsizing",
+   "title": "Victorian authorities to investigate Jarman Impey's death on Murray River",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "murray-river-boat-capsizing",
+   "title": "Police to investigate AFL star’s death",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 60,
+   "story": "buzios-boat-accident",
+   "title": "Neymar honours Diógenes with profile photo after goalkeeper dies in Búzios boat accident",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 60,
+   "story": "buzios-boat-accident",
+   "title": "Santos FC Goalkeeper Diógenes Dies in Boat Tragedy | Jeevan Utsah News",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 65,
+   "story": "buzios-boat-accident",
+   "title": "Heartbreaking Testimony of Santos Goalkeeper’s Wife in Brazil Boat Capsize Tragedy",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 60,
+   "story": "buzios-boat-accident",
+   "title": "From Diogo Jota to Diogenes: Football mourns again as Santos goalkeeper, baby son die in boat accident; What exactly happened?",
+   "us": false
   }
  ],
  "morning_sent": false,
- "world_sent": [],
+ "world_sent": [
+  "jarman-impey-death"
+ ],
  "yt_searches": 0
 }
