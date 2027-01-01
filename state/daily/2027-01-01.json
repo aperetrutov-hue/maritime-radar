@@ -1,5 +1,5 @@
 {
- "ai_calls": 179,
+ "ai_calls": 185,
  "alerts": [],
  "blocked": [
   {
@@ -1644,6 +1644,48 @@
    "score": 30,
    "story": "cruise-news-roundup-dec-2026",
    "title": "Pacific World Sets Sail on Peace Boat’s 125th World Voyage",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "coast-guard-rescue-operation",
+   "title": "UAE National Guard Conducts 584 Search And Rescue Operations In 2026",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "drug-seizure-vessel",
+   "title": "Guyana finds two semi-submersibles in suspected Waini River drug operation",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "ancient-shipwreck-discovery",
+   "title": "Diver urges Navy to recover HMS Victory sailors’ remains",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "none",
+   "title": "Heavy smoke reported at South Ferry subway station, New York NY",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "none",
+   "title": "the article clearly has cited report from the leader of this fire",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "coast-guard-rescue-operation",
+   "title": "UAE National Guard carried out 584 search and rescue operations in 2026",
    "us": false
   }
  ],
