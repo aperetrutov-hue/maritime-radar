@@ -1,5 +1,5 @@
 {
- "ai_calls": 144,
+ "ai_calls": 145,
  "alerts": [],
  "blocked": [
   {
@@ -1451,6 +1451,34 @@
    "story": "highway-accident",
    "title": "Single-vehicle crash on I-285 near Paces Ferry, Atlanta GA",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "none",
+   "title": "Mammoth sees 32+ inches of snow in 48 hours, with more on the way",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "buzios-boat-accident",
+   "title": "Santos goalkeeper Diogenes and 3 family members die in boat accident",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 70,
+   "story": "buzios-boat-accident",
+   "title": "Boat captain points fingers after Santos star and baby son die in boat accident",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 65,
+   "story": "murray-river-boat-capsizing",
+   "title": "Jarman Impey’s mum Felicia Thomas remembers son as ‘big-hearted free spirit’ after tragic death",
+   "us": false
   }
  ],
  "morning_sent": true,
