@@ -1,23 +1,23 @@
-# News board — Fri 01 Jan 06:29 Vilnius
+# News board — Fri 01 Jan 06:58 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## DISASTER
 - **84** 🇺🇸 🎥 🟢 open field **Vermont ice jam flood** — An ice jam broke in Vermont, sending a massive torrent of ice down the river.
   - Angle: Raging torrent of ice breaks jam in Vermont river · Show: ice jam footage
-  - 0 outlets · first report 32 h ago · YT best: AccuWeather 1.0M in 28.6h · [news](https://youtu.be/FliIjzAOPj8)
+  - 0 outlets · first report 33 h ago · YT best: AccuWeather 1.0M in 28.6h · [news](https://youtu.be/FliIjzAOPj8)
 - **82** 🇺🇸 🎥 **Texas hazardous materials fire** — A hazardous materials fire in Texas has forced evacuations as black smoke fills the sky.
   - Angle: Hazardous materials fire forces evacuations in Texas · Show: smoke and fire · Next: containment update
-  - 4 outlets · first report 28 h ago · YT best: LiveNOW from FOX 471K in 10.3h · [news](https://news.google.com/rss/articles/CBMivAFBVV95cUxNOWt1N0I0V1pJRlFWc2ZlT0YyeFEzSERrYkhYcVRQdGFrbnBVcEc4M2VCUFgxeWJtWk50aUZwT1VudnVIRjhKakJhRjlTNEhBX28ySUdITjZOWXRxY1BpU1BjUlppcFFQbmxCcDdENS1XMXVVa0RGT2VaTTlKd0xSRjN0RVM3UmdTSUVjWlVoc3RMRjVhZ002YWxwdUhjeVd2cTVNdDhFWWJEbVRQMHZtdlJFMUk3LXNTSVVvVg?oc=5)
+  - 4 outlets · first report 29 h ago · YT best: LiveNOW from FOX 471K in 10.3h · [news](https://news.google.com/rss/articles/CBMivAFBVV95cUxNOWt1N0I0V1pJRlFWc2ZlT0YyeFEzSERrYkhYcVRQdGFrbnBVcEc4M2VCUFgxeWJtWk50aUZwT1VudnVIRjhKakJhRjlTNEhBX28ySUdITjZOWXRxY1BpU1BjUlppcFFQbmxCcDdENS1XMXVVa0RGT2VaTTlKd0xSRjN0RVM3UmdTSUVjWlVoc3RMRjVhZ002YWxwdUhjeVd2cTVNdDhFWWJEbVRQMHZtdlJFMUk3LXNTSVVvVg?oc=5)
 - **78** 🇺🇸 🎥 **Vermont ice jam** — A broken ice jam sends a massive torrent of ice down a Vermont river.
   - Angle: Ice jam breaks, sending raging torrent of ice down Vermont river · Show: ice jam torrent
-  - 0 outlets · first report 32 h ago · YT best: AccuWeather 1.1M in 30.1h · [news](https://youtu.be/FliIjzAOPj8)
+  - 0 outlets · first report 33 h ago · YT best: AccuWeather 1.1M in 30.1h · [news](https://youtu.be/FliIjzAOPj8)
 - **72** 🇺🇸 🎥 **Brazos County oil fire** — An explosion sparked a massive fire at a crude oil facility in Brazos County, Texas, forcing evacuations.
   - Angle: Explosion sparks massive fire at crude oil facility in Brazos County · Show: massive fire footage
   - 2 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMizgFBVV95cUxNTUFvc3Z0S3lmc3dldF9nUDlCMnpWSTV0THpOZHA5alNwb0NJR0ZubnZUdG5FdHpZNTFpdWdxZWxXdGFWSHJ2dlBwanBRWmN1ZVExZU1pbDVYRXhVdXFMejYxREp4OU12SkFILVBRUzlPSGpvaE1qaW5YX1l6UHkydGxHdUFCQm1SN1BTbTFUcl9WaVlaX3R1YlFTeFhJdHZMcThjSnh1LTFFWWxqbjJUQXd5bFVEM01PcTlMZExRRlgwZkh3NXFaaHlNYXhsdw?oc=5)
 - **66** 🇺🇸 🎥 **Texas hazardous materials fire** — A hazardous materials fire in Texas has forced evacuation orders as thick black smoke fills the sky.
   - Angle: Evacuations ordered as massive hazmat fire burns in Texas · Show: smoke plume · Next: Containment update
-  - 5 outlets · first report 28 h ago · YT best: Zach Bitango 27K in 9.6h · [news](https://news.google.com/rss/articles/CBMivAFBVV95cUxNOWt1N0I0V1pJRlFWc2ZlT0YyeFEzSERrYkhYcVRQdGFrbnBVcEc4M2VCUFgxeWJtWk50aUZwT1VudnVIRjhKakJhRjlTNEhBX28ySUdITjZOWXRxY1BpU1BjUlppcFFQbmxCcDdENS1XMXVVa0RGT2VaTTlKd0xSRjN0RVM3UmdTSUVjWlVoc3RMRjVhZ002YWxwdUhjeVd2cTVNdDhFWWJEbVRQMHZtdlJFMUk3LXNTSVVvVg?oc=5)
+  - 5 outlets · first report 29 h ago · YT best: Zach Bitango 27K in 9.6h · [news](https://news.google.com/rss/articles/CBMivAFBVV95cUxNOWt1N0I0V1pJRlFWc2ZlT0YyeFEzSERrYkhYcVRQdGFrbnBVcEc4M2VCUFgxeWJtWk50aUZwT1VudnVIRjhKakJhRjlTNEhBX28ySUdITjZOWXRxY1BpU1BjUlppcFFQbmxCcDdENS1XMXVVa0RGT2VaTTlKd0xSRjN0RVM3UmdTSUVjWlVoc3RMRjVhZ002YWxwdUhjeVd2cTVNdDhFWWJEbVRQMHZtdlJFMUk3LXNTSVVvVg?oc=5)
 - **64** 📹 **Kashmir avalanche disaster** — An avalanche has buried a remote village in Kashmir, with over 60 people feared dead.
   - Angle: Dozens feared dead as avalanche buries entire Kashmir village · Show: aerial disaster site · Next: official death toll confirmation
   - 22 outlets · first report 19 h ago · YT best: News18 Bihar Jharkhand 4K in 0.7h · [news](https://news.google.com/rss/articles/CBMiywFBVV95cUxPQ3hRUW9QM1B0Y3JETlRPYkkyYkFranlwaFRWMnYzaGVCM2xkRFlRTHhQTk5BaU9UWmJoOVdDWmVyVDhwSlBVcDhqa1QyNUo0T2ZYWVcyZzkzYmt1MzhGVWhoSkhEbE92Y0lXNXlnOVoxT3dySXpyb09ycmZXN1Mzbl85VmpHZUFlTFBLcGJYVjFwWDUyal9jdEpSZTJKZV90LWMwdk9Ic29nckRWMGFPcXI4N1ItNW56TUg2MDFmZHFyejFZenFaUGt5Zw?oc=5)
@@ -27,6 +27,9 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **60** 🇺🇸 📹 **Studio City sinkhole** — A large sinkhole has opened in a Studio City neighborhood, threatening five hillside homes.
   - Angle: Large sinkhole opens near five homes in Studio City · Show: sinkhole aerial · Next: Geological assessment
   - 3 outlets · first report 5 h ago · [news](https://news.google.com/rss/articles/CBMinAFBVV95cUxPTWw1NnFRWnRtZWJ4elA1a0ZjSnc4TEtVOUVPY3NidmVyOFEySlctQ2tHLVE2S1Zwdi1LejltZjByUl9qejdEMmJ2cF9ueXpKZmZUSFJ3WjBEbGhDWDBKajJPa1BIV3VyMVMtT2oxUjZ2V1RyU1ZsVXYxT2VXZjlVRElKeFh2djZNMFpnQ0VzSmpwQTlfSmx0ZVd5Q1nSAaQBQVVfeXFMT2VPTEEtajd3TzhiZk93aHNiWWtfVVhHYUVmVDROV2VSUV9yelBBbW1TZzRoRXE0MjNsd1pHc01lbWs5X1poZ1pOQzJ5eldTaDVndEdETEFLS1ZmZlpzRE00SXJzM1NjdnA4TWtUcU4zVzQ3RVRyTm5Dd0hDM3BCSXk5YXdlUlgwTUxtRDhEMHZhYkRPRWhxd0t5WEhhNDFMRGgzNy0?oc=5)
+- **58** 📹 **Indonesia earthquake** — A 6.8-magnitude earthquake struck off Indonesia's East Java, damaging 11 buildings.
+  - Angle: 6.8-magnitude earthquake strikes off Indonesia's East Java · Show: damaged building footage
+  - 39 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMilgFBVV95cUxPQXVvWE4zNkh4LUdYMUY3UjhwTGpkNU5VaVNuLWItWENCUzJYY1dDZFBZYnN1LXNjU3pXbnBzdVNvQkxpczBHaHI3ckthNDVZbmk5cnBwRVU5R2VmN291eU9PY3g0aF90dHM0NWdtbklxMG5EV2xXcHhzb1g1Z1o1SlNqZThCd0c4a29WeFBFeEkzeE9JU1E?oc=5)
 - **57** 📹 **Gurez Valley avalanche** — A massive avalanche in India's Gurez Valley has left at least 28 people dead and dozens missing.
   - Angle: At least 28 dead as massive avalanche buries remote Gurez Valley village · Show: avalanche aftermath · Next: updated death toll
   - 3 outlets · first report 18 h ago · [news](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaUZlMy1WTWFNOXZBNW9mVTJFUVFnaFlaeHphYlBHT1NWbDFPYmJIcno5ZDN0OGF6OTk4aHowVEdJU3VUazdidUNCbkcyME9XVkNlYkFGemUybjlYNlB4bEMyZ1RLcExkUzhzZnBsWUItaDV1bmtZa2xuNExQWUM0Y1ZhSHZvWm45bjNqSVNDb0UxcWdmdHRDTWVjT3htZXlUMU1TLXVnZ21kOXZudUhuY21kTEpKRUQ0YTJXVGVSWWU?oc=5)
@@ -38,22 +41,22 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 3 outlets · first report 18 h ago · YT best: WION 2K in 1.8h · [news](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaUZlMy1WTWFNOXZBNW9mVTJFUVFnaFlaeHphYlBHT1NWbDFPYmJIcno5ZDN0OGF6OTk4aHowVEdJU3VUazdidUNCbkcyME9XVkNlYkFGemUybjlYNlB4bEMyZ1RLcExkUzhzZnBsWUItaDV1bmtZa2xuNExQWUM0Y1ZhSHZvWm45bjNqSVNDb0UxcWdmdHRDTWVjT3htZXlUMU1TLXVnZ21kOXZudUhuY21kTEpKRUQ0YTJXVGVSWWU?oc=5)
 - **51** 📹 **Dobsonville building collapse** — At least two people were killed and six injured in a building collapse in Dobsonville.
   - Angle: Building collapse in Dobsonville leaves at least two dead · Show: collapse aftermath · Next: Rescue operation update
-  - 3 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMinAFBVV95cUxOVGR0R1VwSWFia0pfQUZpRkktd19ycmNzeTRfT3d2UktTRllHYXhRZFhlcHVuTnF5RUNFZVVMUDhEUHRTZlRFSnc2MDctVTVfZGwySEtibUhSd0NLNGUwazIzcUtHOGlJWUdiMVU3RElLX2dXYlM0bjJKN3E1b0hNb1kyekdmdXR1d0h3NXZlSnNQeEd6c0hEMzdrUU0?oc=5)
+  - 3 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMinAFBVV95cUxOVGR0R1VwSWFia0pfQUZpRkktd19ycmNzeTRfT3d2UktTRllHYXhRZFhlcHVuTnF5RUNFZVVMUDhEUHRTZlRFSnc2MDctVTVfZGwySEtibUhSd0NLNGUwazIzcUtHOGlJWUdiMVU3RElLX2dXYlM0bjJKN3E1b0hNb1kyekdmdXR1d0h3NXZlSnNQeEd6c0hEMzdrUU0?oc=5)
 - **51** 📹 **Meghalaya mine blast** — The death toll from the Thlangmoui coal mine blast in Meghalaya, India, has risen to 13 as more bodies are recovered.
   - Angle: Meghalaya coal mine blast death toll rises to 13 · Show: mine rescue site · Next: Rescue status update
-  - 46 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMisAFBVV95cUxQWkZJNUxQVXVDcU8xNXYwa2NpbW5BZzZLcHlvUFZvWl9Hd1hscjNFTUZaU0w3OTBNWTB4dEhsM1k0cmxFXzVDVHloQ21XM2dCN3FLRlZkTFUwSC1LRUJ6MTNjcjdodE1FVGFTZjg4c0NpVzlvMEJyTW5QSVhDTmFaR3JpN3U0WjV6U0dhVE1lT0Ezbm8wTmROWXRmNkRCX2lQZjBsTkJNbUFMM29YTUMxMQ?oc=5)
+  - 46 outlets · first report 37 h ago · [news](https://news.google.com/rss/articles/CBMisAFBVV95cUxQWkZJNUxQVXVDcU8xNXYwa2NpbW5BZzZLcHlvUFZvWl9Hd1hscjNFTUZaU0w3OTBNWTB4dEhsM1k0cmxFXzVDVHloQ21XM2dCN3FLRlZkTFUwSC1LRUJ6MTNjcjdodE1FVGFTZjg4c0NpVzlvMEJyTW5QSVhDTmFaR3JpN3U0WjV6U0dhVE1lT0Ezbm8wTmROWXRmNkRCX2lQZjBsTkJNbUFMM29YTUMxMQ?oc=5)
 - **50** 🇺🇸 📹 **Hawaii fire containment** — Evacuation orders have been lifted for Hawaii brush fires as containment efforts reach 60% in Kona.
   - Angle: Hawaii brush fire evacuations lifted as residents return home · Show: fire aftermath
   - 13 outlets · first report 38 h ago · [news](https://news.google.com/rss/articles/CBMiogFBVV95cUxNUnppaFd0U3pqWnlsSDZ6aUZzNEk4N0ktTDh4dUtVRndOekpKSm9FMXNHTG1wNE5lRWRtaVdpaUdZZ2t2SW0xVmIyTVJ5RVJOUVVKZ0sxbE5mYUZoWHN1NmF3R2JmcUN3Q0Z2YU00M2xzQlIxQ3ZsRWdZSmRQRF9odVVNRE5YeDNkZGZTT3lIUFFJWDZCbjNjTTdNcEtQUUU2dUE?oc=5)
 - **49** 🇺🇸 **Manhattan Beach earthquake** — A magnitude 3.0 earthquake struck off the coast of Manhattan Beach on New Year's Eve.
   - Angle: Magnitude 3.0 Earthquake Strikes Off Manhattan Beach · Show: seismic data map
-  - 9 outlets · first report 23 h ago · [news](https://news.google.com/rss/articles/CBMijAFBVV95cUxNWENFcHRhOUZwdGV6UmI1b1dqSW55UVFIRGVLaUZ0VlpiOWFIMldySURibWtEVXlHZGtmdjNwYWNLUDUtaTBQempVU0dyajUzVGV5ODF2ZnNrMmF1OXgwYjBySzBBa3BwZkV3WTNWWHZ6OFdERG5VTV8wMUJTN3g0Ym90Ym9zbi1SSzRJetIBlAFBVV95cUxQTEtRMlhXVFlTWXQ3NVdUcVhnbnRsTTJzTDc2OHVValpaTkgtbDB0cFRTWWp0RmVJNFRDSkFvcFFjVUV6a2ljTzhzLU90SlAtZjdKelh2QmJNTHNNWExhLWNxdVVxUHM4STZoV08za19JSFJuZUFfZ19zMklJaTRYRDBkWGtGa2xOcU5KVkxJY3BVSzAt?oc=5)
+  - 9 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMijAFBVV95cUxNWENFcHRhOUZwdGV6UmI1b1dqSW55UVFIRGVLaUZ0VlpiOWFIMldySURibWtEVXlHZGtmdjNwYWNLUDUtaTBQempVU0dyajUzVGV5ODF2ZnNrMmF1OXgwYjBySzBBa3BwZkV3WTNWWHZ6OFdERG5VTV8wMUJTN3g0Ym90Ym9zbi1SSzRJetIBlAFBVV95cUxQTEtRMlhXVFlTWXQ3NVdUcVhnbnRsTTJzTDc2OHVValpaTkgtbDB0cFRTWWp0RmVJNFRDSkFvcFFjVUV6a2ljTzhzLU90SlAtZjdKelh2QmJNTHNNWExhLWNxdVVxUHM4STZoV08za19JSFJuZUFfZ19zMklJaTRYRDBkWGtGa2xOcU5KVkxJY3BVSzAt?oc=5)
 - **47** 📹 **Meghalaya coal mine disaster** — The death toll from the Meghalaya coal mine blast has risen to 13 as rescue efforts continue.
   - Angle: Death toll rises to 13 in Meghalaya coal mine blast · Show: rescue operation · Next: recovery of remaining victims
   - 29 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdUwwd2JNX0diamNPSHNVdWZ0ZnZZNFk1UEd5M2dCckVGcUVMdTBLaVgwNWt6dUZlT0ZqampOWXF6SEJfbGZ3SjVORUFGSE1mM3lUeXp1a19pbHprTHNFcHYweVFvWXppNTJXU29hX3ltRllNakI3TVctdWpWVmhJaDVCOHpHeS1QUkVMYTI1NWpEbVVzQ2oxRHJfaXpReGI0bkJKSkh1dlpRTjRPLU1Ld0xRa19mYVBqTTBndVNGRFVXUnNKaWljbENIbTdkNldDX3fSAdcBQVVfeXFMUGxtVkJVVTRFY2pQVWNITXh1UXNRWVdXSTlkVlRqUkp2N2ZfNS1MMEpqZVdSMFdWSzdYbDZ4Q0RWaldEOGdHUDZGb3lBOEEzdHRocXVvdF9BWXdUR2NsM3hHMFAzUnE3MG1nNFpjZTZvMGdfV0p2SHFEV3pWZk0tZE0yeGtVVmdsSWMzSXgxdzZNWGZtdFlSM0F4TnhQV1VVaERaT2p4dTh5a2sxUnlEY2hENzJRQjFjZi11SnNiUE55Rkc5cXJ6YnMxM0o2ZmZEVENVdDB2WjA?oc=5)
 - **46** **Java earthquake** — A magnitude 6.1 earthquake struck off the coast of Java, Indonesia, with no tsunami threat reported.
   - Angle: Magnitude 6.1 earthquake strikes off Java island · Show: seismic maps
-  - 27 outlets · first report 25 h ago · YT best: FOX Weather 60K in 19.5h · [news](https://news.google.com/rss/articles/CBMikwFBVV95cUxPb1B1UFlWaW83SFpicW50djlHZW1VbXZad2ZhRXlPTDNuRzNHcDRfbkpESTdNT1BIc1RkVHVZODdoYXoyWGppZlZSa1JaM1o2bi1PNEFyOUk4RlRuZEEtTzZGZXozVjF2aE16MThreGlfY3diZFY1NmxrY1dFbDBHdkNDYWNDdTY4WkZ1cXFBQTA2ZDA?oc=5)
+  - 27 outlets · first report 26 h ago · YT best: FOX Weather 60K in 19.5h · [news](https://news.google.com/rss/articles/CBMikwFBVV95cUxPb1B1UFlWaW83SFpicW50djlHZW1VbXZad2ZhRXlPTDNuRzNHcDRfbkpESTdNT1BIc1RkVHVZODdoYXoyWGppZlZSa1JaM1o2bi1PNEFyOUk4RlRuZEEtTzZGZXozVjF2aE16MThreGlfY3diZFY1NmxrY1dFbDBHdkNDYWNDdTY4WkZ1cXFBQTA2ZDA?oc=5)
 - **45** 🎥 **Obuase stage collapse** — Obuase Beverages has accepted responsibility and apologized following a stage collapse at the Obuase Energy Drink Carnival.
   - Angle: Obuase Beverages apologizes after carnival stage collapse · Show: collapse video
   - 3 outlets · first report 16 h ago · [news](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOT01Fd04zTzdIYUYwaUdfdFdPdXlrM0F5Ny1CVGZtX1Y5dUxicGdPMUIxMUJjSURmTlJFdlJBb0Nyb05PU0Q0MFY2NmxDcnFiTWl3UXEwZzhUYVVTT1lUeWVZS2Y4cTd2T1BKbWdmX3pDXzBxNnduRkpFTDdEd0lQTzM2LXpmUDk4YWhuTkdxMThMVDQ1VnE1d2o5MEtBZjROalFfSkRDZXZCUUN1SDhkTk92WlQwYVFLa195YjRDZ2ZiMUNoNURKVXRaN3BMNi1xdTBKVGxlTE54V0pFUEwtX2FR?oc=5)
@@ -69,9 +72,6 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **40** **Indonesia 6.8 earthquake** — A 6.8 magnitude earthquake struck off the coast of East Java, Indonesia, with no tsunami threat reported.
   - Angle: 6.8 magnitude earthquake strikes off Indonesia's East Java · Show: seismic map
   - 8 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMiR0FVX3lxTE5EQjRuTjhBUVNVOWVUMVRlY0lISXVXNVhlNzZHNUM1TVhiaDhZZHAzdVh4RGpERHFSR1NuazF2MjZYaGdUNUVV?oc=5)
-- **40** **Java earthquake** — A magnitude 6.1 earthquake struck off the coast of East Java, Indonesia, with no tsunami threat reported.
-  - Angle: Magnitude 6.1 earthquake strikes off Indonesia's Java island · Show: seismic map
-  - 27 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMilAFBVV95cUxOTVlfbU1kNDI3RnJHVXRhek5IOEdJM1dLVXNaeXQwZTB2M3M5NEkzVXNnUDdESzVWNWFHY2VZTEx2WTBfakhNZFdobnZmODJuX2xOZGdoVzZlb2xkOEgzWTE0S3Q4d2JJY05KOTRVV240czVUWG43MTZ1aDJLTWE0bV9TdHAwYWN0NWd0dmptcEctd1dw?oc=5)
 - **40** **Java island earthquake** — A magnitude 6.4 earthquake struck off the coast of Indonesia's Java island, causing serious injury to one person.
   - Angle: Magnitude 6.4 earthquake strikes off Indonesia's Java island · Show: seismic maps
-  - 29 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMikwFBVV95cUxPb1B1UFlWaW83SFpicW50djlHZW1VbXZad2ZhRXlPTDNuRzNHcDRfbkpESTdNT1BIc1RkVHVZODdoYXoyWGppZlZSa1JaM1o2bi1PNEFyOUk4RlRuZEEtTzZGZXozVjF2aE16MThreGlfY3diZFY1NmxrY1dFbDBHdkNDYWNDdTY4WkZ1cXFBQTA2ZDA?oc=5)
+  - 29 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMikwFBVV95cUxPb1B1UFlWaW83SFpicW50djlHZW1VbXZad2ZhRXlPTDNuRzNHcDRfbkpESTdNT1BIc1RkVHVZODdoYXoyWGppZlZSa1JaM1o2bi1PNEFyOUk4RlRuZEEtTzZGZXozVjF2aE16MThreGlfY3diZFY1NmxrY1dFbDBHdkNDYWNDdTY4WkZ1cXFBQTA2ZDA?oc=5)

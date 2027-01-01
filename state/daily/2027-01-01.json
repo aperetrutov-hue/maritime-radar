@@ -1,5 +1,5 @@
 {
- "ai_calls": 74,
+ "ai_calls": 78,
  "alerts": [],
  "blocked": [
   {
@@ -81,6 +81,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Iran claims seven oil tankers struck naval mines in Strait of Hormuz"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Iran says six tankers struck mines in Strait of Hormuz over past day"
   }
  ],
  "items": [

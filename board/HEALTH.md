@@ -1,4 +1,4 @@
-# News board — Fri 01 Jan 06:29 Vilnius
+# News board — Fri 01 Jan 06:58 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -11,7 +11,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 21 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMilwFBVV95cUxNMTg2ZURpakp0X0ZSYzhtSzFybFRjblBYY1lUTm94NTRfQmNBSUNIVXRicWlWcjIzRmUzalVTZUZiRW5tVGV5MlRlQzFHS2FzaEhOcWJJSlN6Z0pJbTFFd0VBWUs3bFBST1RLM2tEQUhTQld2a2lwMkZYT05LczMtR1V6ci1KSkQyWjd3dFpHTUt0c3dXRnpV?oc=5)
 - **53** 🇺🇸 **US respiratory virus surge** — Health officials are reporting a surge in flu, COVID-19, and RSV cases across multiple US states.
   - Angle: Tripledemic of flu, COVID, and RSV spreading across the US · Show: health charts
-  - 5 outlets · first report 42 h ago · YT best: NBC News 45K in 2.2h · [news](https://news.google.com/rss/articles/CBMioAFBVV95cUxQWGRZb1pnQ2w0R0VyVGl4NlFhRWwyVmNGN0lJelN4R1NDTWlvTFQybHZnM2FtT1BKWTdESlI4MlpuanR6amJaMDRXM3ZHcVFWcFFnNTVXWWdLbGRFdFBoMWplV3ZrRGhNcmN4dHBiM1hqNzQ2UTdsY3QtbFg3cThqR2NaeWU4NWhqR3paRHN2SlFlRUtfSWRCZzRiZG9YZ1M40gGmAUFVX3lxTE5RbW5yeDYtcUVrWDBMRDZLQUJ0RW9fZ2NOTlIwdzBES1dHMjB3d0pMVGRCM3F3OWdoYzFYVDdKQ0JOS3Z5QTdlV3JjWkpaWGJfUDliYTdHM00wdU9iOWtaeGpKazZMeTFYMFVXNlRVQy05TzJScE1mbVQyVjI1YVMxSGFUN0FObnNwSVROOFQwYzczZ2VPZnlaeG1WNUMwZ1c1LWpOT0E?oc=5)
+  - 5 outlets · first report 43 h ago · YT best: NBC News 45K in 2.2h · [news](https://news.google.com/rss/articles/CBMioAFBVV95cUxQWGRZb1pnQ2w0R0VyVGl4NlFhRWwyVmNGN0lJelN4R1NDTWlvTFQybHZnM2FtT1BKWTdESlI4MlpuanR6amJaMDRXM3ZHcVFWcFFnNTVXWWdLbGRFdFBoMWplV3ZrRGhNcmN4dHBiM1hqNzQ2UTdsY3QtbFg3cThqR2NaeWU4NWhqR3paRHN2SlFlRUtfSWRCZzRiZG9YZ1M40gGmAUFVX3lxTE5RbW5yeDYtcUVrWDBMRDZLQUJ0RW9fZ2NOTlIwdzBES1dHMjB3d0pMVGRCM3F3OWdoYzFYVDdKQ0JOS3Z5QTdlV3JjWkpaWGJfUDliYTdHM00wdU9iOWtaeGpKazZMeTFYMFVXNlRVQy05TzJScE1mbVQyVjI1YVMxSGFUN0FObnNwSVROOFQwYzczZ2VPZnlaeG1WNUMwZ1c1LWpOT0E?oc=5)
 - **47** 🇺🇸 **Charlotte measles case** — A child in the Charlotte area has tested positive for measles following international travel.
   - Angle: Child in Charlotte tests positive for measles · Show: none · Next: health department exposure update
   - 7 outlets · first report 30 h ago · [news](https://news.google.com/rss/articles/CBMihAFBVV95cUxOdWs3d2l2b1RwUkk2WFpjZUNjSGg5R24tRjRLTVltR2taeFFvLUF2dkxtNDJrbExHVU5JYzlsc0tGanZ1ZUNTTEN3alR4SVVMbXNMZGsyeGtpRjZtc1ZyUS1FWWs5Unl2OHc5cEpCdy1qZ0VnR201YkZqRldtdE50bWgtQko?oc=5)
@@ -29,10 +29,10 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 10 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMifkFVX3lxTE1aaGRlSGtEeEhTVlRYY2tmR2J6SXlFaGhrR1FDQjhZb2Zza0x1UXFFbFZWZjJJQVYxMnNCeF9FaXkyeFhycUZKaGdxWHhaeFREQ2tKV0NFZ1RibldrbFg3T3djSjFKTUxBd1MyeEJCLXhMM3ZrNHp1SHp6dG5xdw?oc=5)
 - **45** 🇺🇸 **Mystery illness investigation** — Experts suggest that the current 'mystery illness' circulating this winter may be linked to adenovirus.
   - Angle: Is Adenovirus Behind the Winter 'Mystery Illness'? · Show: medical graphics · Next: CDC health update
-  - 9 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMifkFVX3lxTE1aaGRlSGtEeEhTVlRYY2tmR2J6SXlFaGhrR1FDQjhZb2Zza0x1UXFFbFZWZjJJQVYxMnNCeF9FaXkyeFhycUZKaGdxWHhaeFREQ2tKV0NFZ1RibldrbFg3T3djSjFKTUxBd1MyeEJCLXhMM3ZrNHp1SHp6dG5xdw?oc=5)
+  - 9 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMifkFVX3lxTE1aaGRlSGtEeEhTVlRYY2tmR2J6SXlFaGhrR1FDQjhZb2Zza0x1UXFFbFZWZjJJQVYxMnNCeF9FaXkyeFhycUZKaGdxWHhaeFREQ2tKV0NFZ1RibldrbFg3T3djSjFKTUxBd1MyeEJCLXhMM3ZrNHp1SHp6dG5xdw?oc=5)
 - **45** 🇺🇸 **Nebraska measles outbreak** — Health officials have confirmed seven cases of measles in a southwest Nebraska family.
   - Angle: Seven measles cases confirmed in southwest Nebraska · Show: health department press conference · Next: Health department update
-  - 9 outlets · first report 7 h ago · [news](https://news.google.com/rss/articles/CBMiekFVX3lxTE1tcnZVU1BJdXU3QlR2QzFVMU5BdjktX3lTU2VOWDUxRjQxY0hqT2c0R2E0NlU0MzVxSmtpQUMzcFNadG94OTlIcm1KdXQ1UEhVZG1kRjFZZFQ3OTZoZ3Y0dllDY3JJTndiclZlV2lPOFhGamZMQVhfU0JR?oc=5)
+  - 9 outlets · first report 8 h ago · [news](https://news.google.com/rss/articles/CBMiekFVX3lxTE1tcnZVU1BJdXU3QlR2QzFVMU5BdjktX3lTU2VOWDUxRjQxY0hqT2c0R2E0NlU0MzVxSmtpQUMzcFNadG94OTlIcm1KdXQ1UEhVZG1kRjFZZFQ3OTZoZ3Y0dllDY3JJTndiclZlV2lPOFhGamZMQVhfU0JR?oc=5)
 - **45** 🇺🇸 **Cheese recall** — A nationwide recall has been issued for Point Reyes Farmstead soft-ripened cheese due to potential listeria contamination.
   - Angle: Point Reyes soft cheese recalled over listeria risk · Show: none
   - 9 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMilwFBVV95cUxNMTg2ZURpakp0X0ZSYzhtSzFybFRjblBYY1lUTm94NTRfQmNBSUNIVXRicWlWcjIzRmUzalVTZUZiRW5tVGV5MlRlQzFHS2FzaEhOcWJJSlN6Z0pJbTFFd0VBWUs3bFBST1RLM2tEQUhTQld2a2lwMkZYT05LczMtR1V6ci1KSkQyWjd3dFpHTUt0c3dXRnpV?oc=5)
