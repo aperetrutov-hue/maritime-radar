@@ -1,5 +1,5 @@
 {
- "ai_calls": 1,
+ "ai_calls": 2,
  "alerts": [],
  "blocked": [],
  "items": [
@@ -22,6 +22,34 @@
    "score": 15,
    "story": "highway-accident",
    "title": "Baby and four adults seriously injured in A74(M) crash near Lockerbie",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "ferry-grounding-denmark",
+   "title": "Ferry carrying 290 people runs aground off coast of Denmark",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "murray-river-boat-capsizing",
+   "title": "'Remarkable man': Mentor's beautiful Impey tribute as police probe into tragedy eyes boat issue",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "murray-river-boat-capsizing",
+   "title": "Twist in investigation into Impey’s death",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "murray-river-boat-capsizing",
+   "title": "'We will support him': club's pledge to injured groom after fatal boat crash",
    "us": false
   }
  ],

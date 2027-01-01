@@ -844,12 +844,12 @@
   "yt": [
    {
     "channel": "SuperYacht & Marine News",
-    "hours": 119,
+    "hours": 120,
     "id": "zHxEZ4s9Vls",
     "published": "2026-12-27T22:00:15+00:00",
     "ratio": 27.7,
     "title": "Superaycht Involved in Multiple Incidents and MASSIVE lawsuit Finally Sold | SY News",
-    "views": 103342
+    "views": 103477
    }
   ]
  },
@@ -2361,12 +2361,12 @@
   "yt": [
    {
     "channel": "Cruise News Today",
-    "hours": 105,
+    "hours": 106,
     "id": "DKNC34FmJxQ",
     "published": "2026-12-28T12:00:21+00:00",
     "ratio": 1.6,
     "title": "Woman Goes Overboard From Princess Cruise Ship, Found Alive",
-    "views": 70489
+    "views": 70551
    }
   ]
  },
@@ -2582,7 +2582,7 @@
     "published": "2026-12-29T20:16:19+00:00",
     "ratio": 2.0,
     "title": "Paid $8,300 for a Cruise to Be Insulted by Crew?!",
-    "views": 178627
+    "views": 179172
    }
   ]
  },
@@ -3392,7 +3392,7 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2027-01-01T21:26:21+00:00",
+  "brk_at": "2027-01-01T22:14:37+00:00",
   "brk_score": 75,
   "checked_old": null,
   "first_seen": "2027-01-01T18:42:11+00:00",
@@ -3401,10 +3401,11 @@
    "Ferry carrying 290 people runs aground off Danish coast",
    "Ferry Runs Aground on Its Way from Denmark to Rostock",
    "Scandlines Ferry Ran Aground January 1: How to Get to Rostock",
-   "Scandlines Ferry Berlin Runs Aground Off Denmark With About 290 Aboard"
+   "Scandlines Ferry Berlin Runs Aground Off Denmark With About 290 Aboard",
+   "Ferry carrying 290 people runs aground off coast of Denmark"
   ],
-  "hot": null,
-  "last_seen": "2027-01-01T21:26:21+00:00",
+  "hot": "ferry-grounding-denmark",
+  "last_seen": "2027-01-01T22:14:37+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMDZIRjBhUFoxYUtYajFRZmx0NU1PWndlQjlMWVlVUm9DcF9tNzFNb1lBREd2Q2l5VDlkQnd3WHMwdEllVnI1azlDbU9Ld2d0OUprQlFndEUyNzNyUm1sZHJMMEZONWJGUUVnblJFbjRQWGg4c0lkMHR0c0FfRWFSUUs0M0EzRmtCR1pBNmktS1ZKRTY1ajFuRVUtZUFDb1d0UkpwTk5rbG1QVEZG?oc=5",
    "published": "2027-01-01T21:21:54+00:00",
@@ -3440,6 +3441,11 @@
     "published": "2027-01-01T21:21:54+00:00",
     "source": "Around Prague",
     "trade": false
+   },
+   {
+    "published": "2027-01-01T17:44:00+00:00",
+    "source": "Operativ Media",
+    "trade": false
    }
   ],
   "score": 75,
@@ -3448,7 +3454,8 @@
    "Apa.az",
    "blue News",
    "https://deeparrival.com/",
-   "Around Prague"
+   "Around Prague",
+   "Operativ Media"
   ],
   "title": "Scandlines Ferry Berlin Runs Aground Off Denmark With About 290 Aboard",
   "topic": "Ferry runs aground",
@@ -7261,15 +7268,15 @@
   "eff": 100,
   "first_seen": "2026-12-28T21:38:16+00:00",
   "headlines": [
-   "Victoria Police investigate death of Jarman Impey after jet ski capsizes",
-   "Major development in investigation into Jarman Impey’s fatal boating accident",
-   "Jarman Impey: Victoria Police to lead investigation into death of beloved AFL star",
    "Victoria Police Investigate Jarman Impey River Death",
    "Jarman Impey’s mum Felicia Thomas remembers son as ‘big-hearted free spirit’ after tragic death",
-   "Tributes flow as investigation into AFL star’s death continues"
+   "Tributes flow as investigation into AFL star’s death continues",
+   "'Remarkable man': Mentor's beautiful Impey tribute as police probe into tragedy eyes boat issue",
+   "Twist in investigation into Impey’s death",
+   "'We will support him': club's pledge to injured groom after fatal boat crash"
   ],
   "hot": "murray-river-boat-capsizing",
-  "last_seen": "2027-01-01T21:16:42+00:00",
+  "last_seen": "2027-01-01T22:14:37+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOLWNzenRIdEZybzVqME5sWEN2bHlNMnJQWjRNZjNZYVFaQ3hzSk1rSW1aT0pSdE1WZzRIaC1pckhDOG9hSXUyRDFBdG9rUnlaVzBkUnUyUlR1V2ZkWEJnX0lJMTBPYXVWVUpfckk1MGZucGFXMFozU3QzMEhBUnoxYjI3cWVCTkFQZVJRVUZzd3E0ZGtPcmwxcTl0WU1wTjJYcHFrOGh3WXI0WHQtaldwNHlWeXBkY2llU2xR?oc=5",
    "published": "2027-01-01T20:47:09+00:00",
@@ -7283,11 +7290,6 @@
   "one_line": "Footage emerges of the speedboat involved in the fatal accident of Jarman Impey.",
   "recent": [
    {
-    "published": "2027-01-01T09:56:00+00:00",
-    "source": "The West Australian",
-    "trade": false
-   },
-   {
     "published": "2027-01-01T20:47:09+00:00",
     "source": "WAtoday",
     "trade": false
@@ -7296,11 +7298,25 @@
     "published": "2027-01-01T20:34:49+00:00",
     "source": "Nine.com.au",
     "trade": false
+   },
+   {
+    "published": "2027-01-01T19:50:21+00:00",
+    "source": "Fox Sports",
+    "trade": false
+   },
+   {
+    "published": "2027-01-01T20:43:48+00:00",
+    "source": "News.com.au",
+    "trade": false
+   },
+   {
+    "published": "2027-01-01T19:08:59+00:00",
+    "source": "The Border Mail",
+    "trade": false
    }
   ],
   "score": 100,
   "sources": [
-   "Social News XYZ",
    "Ticker News",
    "The Age",
    "Antigua News",
@@ -7339,7 +7355,8 @@
    "Fox Sports",
    "The Guardian",
    "dukagjini.com",
-   "www.suaralandak.co.id"
+   "www.suaralandak.co.id",
+   "The Border Mail"
   ],
   "started": "2026-12-28T10:30:00+00:00",
   "title": "Video: Boat of Jarman Impey that was reportedly capsized in Murray River",
@@ -11702,30 +11719,30 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 103,
+    "hours": 104,
     "id": "RqQgmBfKF40",
     "published": "2026-12-28T13:59:58+00:00",
     "ratio": 2.5,
     "title": "Idiots in Boats Caught on Camera | Ep. 41 (Best of 2026)",
-    "views": 197555
+    "views": 199147
    },
    {
     "channel": "Unreal Zone",
-    "hours": 223,
+    "hours": 224,
     "id": "jYRAL80mxBM",
     "published": "2026-12-23T14:00:02+00:00",
     "ratio": 2.5,
     "title": "Boat Ramp Fails Caught on Camera | Ep. 1 (Best of 2026)",
-    "views": 193612
+    "views": 195083
    },
    {
     "channel": "Unreal Zone",
-    "hours": 127,
+    "hours": 128,
     "id": "X8qvuvQkKdo",
     "published": "2026-12-27T14:00:05+00:00",
     "ratio": 1.7,
     "title": "Idiots in Boats Caught on Camera | Ep. 40 (Best of 2026)",
-    "views": 131520
+    "views": 131699
    }
   ]
  },
@@ -11768,12 +11785,12 @@
   "yt": [
    {
     "channel": "The Shiplife ",
-    "hours": 187,
+    "hours": 188,
     "id": "NWgTQuU64BA",
     "published": "2026-12-25T01:37:43+00:00",
     "ratio": 2.3,
     "title": "Reckless Cruise Passengers Don’t Care About Getting Banned ",
-    "views": 146421
+    "views": 146471
    }
   ]
  },
@@ -11820,12 +11837,12 @@
   "yt": [
    {
     "channel": "Embrace Today",
-    "hours": 213,
+    "hours": 214,
     "id": "tvkFqHl82LE",
     "published": "2026-12-23T23:33:34+00:00",
     "ratio": 1.7,
     "title": "What ACTUALLY Happens on a Cruise Ship on Christmas Day",
-    "views": 60073
+    "views": 60095
    }
   ]
  },
@@ -11851,12 +11868,12 @@
   "yt": [
    {
     "channel": "Neu",
-    "hours": 194,
+    "hours": 195,
     "id": "DosKZS2oYWA",
     "published": "2026-12-24T18:45:34+00:00",
     "ratio": 3.3,
     "title": "Why the World’s Biggest Shipping Company Is Buying Planes",
-    "views": 269191
+    "views": 269461
    }
   ]
  },
