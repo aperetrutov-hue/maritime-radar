@@ -1,5 +1,5 @@
 {
- "ai_calls": 46,
+ "ai_calls": 47,
  "alerts": [],
  "blocked": [
   {
@@ -563,6 +563,13 @@
    "score": 55,
    "story": "drug-seizure-vessel",
    "title": "US helps Guyana disrupt major cocaine trafficking operation",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "bc-ferries-weather-cancellations",
+   "title": "Kitsap County Fast Ferry route shut down due to storm damage",
    "us": true
   }
  ],
