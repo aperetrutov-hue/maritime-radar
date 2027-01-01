@@ -1,4 +1,4 @@
-# News board — Fri 01 Jan 11:20 Vilnius
+# News board — Fri 01 Jan 11:49 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -17,4 +17,4 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 3 outlets · first report 17 h ago · YT best: Sky News 710K in 3.2h · [news](https://youtu.be/HE_PqF9egwk)
 - **43** 🇺🇸 **Teething toy recall** — Christmas-themed teething toys have been recalled due to a potential choking hazard.
   - Angle: Christmas-themed teething toys recalled over choking hazard · Show: product photos
-  - 11 outlets · first report 15 h ago · [news](https://news.google.com/rss/articles/CBMiogFBVV95cUxNX3JRaHVObm9QcnVaMFFFUERvUnlnb0tqcm9wUmx0REVKTjdrcE1rWUJXbHV2VWlyazhhVE9DUndqQ0liSjl3NEpTUFpOYktJcGdtMkV2N0wwSW9yUW8zZWFraVQ2QTJLSnIxcnhNd1VGOTdBNFBlanZhelYwZmpsWFFvMnJPTk10TUJraE1qUXFtYk9sM0ZFcjR6cHRJWlFkVlE?oc=5)
+  - 11 outlets · first report 16 h ago · [news](https://news.google.com/rss/articles/CBMiogFBVV95cUxNX3JRaHVObm9QcnVaMFFFUERvUnlnb0tqcm9wUmx0REVKTjdrcE1rWUJXbHV2VWlyazhhVE9DUndqQ0liSjl3NEpTUFpOYktJcGdtMkV2N0wwSW9yUW8zZWFraVQ2QTJLSnIxcnhNd1VGOTdBNFBlanZhelYwZmpsWFFvMnJPTk10TUJraE1qUXFtYk9sM0ZFcjR6cHRJWlFkVlE?oc=5)
