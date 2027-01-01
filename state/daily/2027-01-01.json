@@ -1,5 +1,5 @@
 {
- "ai_calls": 169,
+ "ai_calls": 170,
  "alerts": [],
  "blocked": [
   {
@@ -1584,6 +1584,62 @@
    "story": "highway-accident",
    "title": "SAPD involved in another accident at the interchange of I-10 and 410",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "highway-accident",
+   "title": "Kirkland drivers face delays as exit ramp blocked off I-405 for collision",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "local-fire-accident",
+   "title": "Small roadside fire out before crews arrived, Dolan Springs AZ",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "georgia-flooding-douglas",
+   "title": "A California homeowner showed the extent of flooding inside their Santa Margarita residence, telling CNN it took nearly seven hours to remove most of the water🌟#reallife",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "local-reunion-event",
+   "title": "Munich Airport offers dog-friendly New Year's Eve experience",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "history-trivia-list",
+   "title": "The Coast Guard's Greatest Small Boat Rescue, the SS Pendleton",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "coast-guard-report",
+   "title": "Video: UAE National Guard conducts 584 search and rescue operations in 2026",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "sports-news",
+   "title": "Tennis | United Cup 2027 | Arthur Fery takes on Arthur Fils in titanic clash, Raducanu returns",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "cruise-news-roundup-dec-2026",
+   "title": "Pacific World Sets Sail on Peace Boat’s 125th World Voyage",
+   "us": false
   }
  ],
  "morning_sent": true,
