@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T03:31:49+00:00",
+ "updated": "2027-01-01T04:00:45+00:00",
  "niches": {
   "ENG": [
    {
@@ -912,7 +912,7 @@
    },
    {
     "topic": "Bay Area storm flooding",
-    "pot": 78,
+    "pot": 74,
     "size": 7,
     "us": 2,
     "visual": 3,
@@ -1103,6 +1103,27 @@
     "key": "essex-county-storm-power-outages"
    },
    {
+    "topic": "West Virginia power outages",
+    "pot": 60,
+    "size": 6,
+    "us": 2,
+    "visual": 2,
+    "visual_what": "storm aftermath",
+    "angle": "27,000 Still Without Power in West Virginia Days After Winter Storm",
+    "one_line": "More than 27,000 customers remain without power in West Virginia nearly four days after a major winter storm.",
+    "next": "Power restoration update",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPTmU1WFh3SFpSeWd6LTlLeWpzeTVqTHRwSk5uSWplSUttTW9UT2NUVDE2X05Eb2xTQnI2ZVh4VnE2VGM2SjJzQ1NEUmU5S2pnSS1OeXpuRnI4bTJkZkRJcEdaTGhMWlduNXI5UzJlSUxsLUVTdks4a2xvTmI1MVJCN05zeFdjOEp2cHpEYmRGN3FkaEdUN1Q1b0ZWajk5ZU0yc0JyLVlxYjFnclJfMWJUbXBwanBpWTl3cHpSNzYxTi13aWNaa0RR?oc=5",
+    "title": "UPDATE: More than 26,000 still without power in West Virginia nearly 4 days after winter storm",
+    "outlets": 3,
+    "first_report": "2026-12-31T12:46:25+00:00",
+    "sent_to_telegram": null,
+    "youtube_videos_found": null,
+    "youtube_best": null,
+    "google_searches": null,
+    "open_field": false,
+    "key": "west-virginia-power-outages"
+   },
+   {
     "topic": "West Virginia winter storm",
     "pot": 60,
     "size": 6,
@@ -1149,27 +1170,6 @@
     "google_searches": null,
     "open_field": false,
     "key": "west-virginia-winter-storm-outages"
-   },
-   {
-    "topic": "West Virginia power outages",
-    "pot": 60,
-    "size": 6,
-    "us": 2,
-    "visual": 2,
-    "visual_what": "storm aftermath",
-    "angle": "27,000 Still Without Power in West Virginia Days After Winter Storm",
-    "one_line": "More than 27,000 customers remain without power in West Virginia nearly four days after a major winter storm.",
-    "next": "Power restoration update",
-    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPTmU1WFh3SFpSeWd6LTlLeWpzeTVqTHRwSk5uSWplSUttTW9UT2NUVDE2X05Eb2xTQnI2ZVh4VnE2VGM2SjJzQ1NEUmU5S2pnSS1OeXpuRnI4bTJkZkRJcEdaTGhMWlduNXI5UzJlSUxsLUVTdks4a2xvTmI1MVJCN05zeFdjOEp2cHpEYmRGN3FkaEdUN1Q1b0ZWajk5ZU0yc0JyLVlxYjFnclJfMWJUbXBwanBpWTl3cHpSNzYxTi13aWNaa0RR?oc=5",
-    "title": "UPDATE: More than 26,000 still without power in West Virginia nearly 4 days after winter storm",
-    "outlets": 3,
-    "first_report": "2026-12-31T12:46:25+00:00",
-    "sent_to_telegram": null,
-    "youtube_videos_found": null,
-    "youtube_best": null,
-    "google_searches": null,
-    "open_field": false,
-    "key": "west-virginia-power-outages"
    },
    {
     "topic": "SLO County storm",
@@ -1432,27 +1432,6 @@
     "key": "welsh-mountain-rescue"
    },
    {
-    "topic": "Missing British woman found",
-    "pot": 55,
-    "size": 6,
-    "us": 2,
-    "visual": 1,
-    "visual_what": "photo of missing person",
-    "angle": "Missing British tourist found alive in Los Angeles",
-    "one_line": "A 25-year-old British woman who went missing in Los Angeles on Christmas Eve has been found alive by police.",
-    "next": "",
-    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcUMyRE5Ibl9wMFNuZTNxQkxhVm9Qc3BSM2RpcmhpRUtRWWx3dFBqSHc0Q2Q3Q0ZEM3dxaV8tcVQxV1BWZ1NCdjBRUUNWZVY5TkdlN1FXODM5TEtPTGlJMVk4cWtfMDdSTWdvcFdodUVBMjNyRUhObnY4c1RjRTF2ZEthTVBGTW04UnJpRdIBkgFBVV95cUxOWHhZRWV4eXR3OW1nMjlWUnVyZDZoVENTMWxmbWh4bEkwOE1PcWxSUXNwVVc3RklNMHJyaVR0ZzVuaTQtaW5RNFd2N2dlV0dQdHJQZG01SkFNR0VGVUtabm9RNVdMbjJZbXRzd24wMnRTdnBsbVBqQlpKY3QtM3dTZjZqdHJfYWtmQUp6N0xfaWlHdw?oc=5",
-    "title": "Missing Brit woman, 25, 'found alive' after vanishing on Christmas Eve",
-    "outlets": 7,
-    "first_report": "2026-12-31T02:07:00+00:00",
-    "sent_to_telegram": null,
-    "youtube_videos_found": null,
-    "youtube_best": null,
-    "google_searches": null,
-    "open_field": false,
-    "key": "missing-brit-found-la"
-   },
-   {
     "topic": "British tourist found in LA",
     "pot": 55,
     "size": 6,
@@ -1472,6 +1451,27 @@
     "google_searches": null,
     "open_field": false,
     "key": "british-teen-rescued-la"
+   },
+   {
+    "topic": "Missing British woman found",
+    "pot": 55,
+    "size": 6,
+    "us": 2,
+    "visual": 1,
+    "visual_what": "photo of missing person",
+    "angle": "Missing British tourist found alive in Los Angeles",
+    "one_line": "A 25-year-old British woman who went missing in Los Angeles on Christmas Eve has been found alive by police.",
+    "next": "",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcUMyRE5Ibl9wMFNuZTNxQkxhVm9Qc3BSM2RpcmhpRUtRWWx3dFBqSHc0Q2Q3Q0ZEM3dxaV8tcVQxV1BWZ1NCdjBRUUNWZVY5TkdlN1FXODM5TEtPTGlJMVk4cWtfMDdSTWdvcFdodUVBMjNyRUhObnY4c1RjRTF2ZEthTVBGTW04UnJpRdIBkgFBVV95cUxOWHhZRWV4eXR3OW1nMjlWUnVyZDZoVENTMWxmbWh4bEkwOE1PcWxSUXNwVVc3RklNMHJyaVR0ZzVuaTQtaW5RNFd2N2dlV0dQdHJQZG01SkFNR0VGVUtabm9RNVdMbjJZbXRzd24wMnRTdnBsbVBqQlpKY3QtM3dTZjZqdHJfYWtmQUp6N0xfaWlHdw?oc=5",
+    "title": "Missing Brit woman, 25, 'found alive' after vanishing on Christmas Eve",
+    "outlets": 7,
+    "first_report": "2026-12-31T02:07:00+00:00",
+    "sent_to_telegram": null,
+    "youtube_videos_found": null,
+    "youtube_best": null,
+    "google_searches": null,
+    "open_field": false,
+    "key": "missing-brit-found-la"
    },
    {
     "topic": "Kayak sea rescue",
@@ -1785,6 +1785,33 @@
     "key": "aviation-safety-bill-potomac"
    },
    {
+    "topic": "Aviation safety bill signed",
+    "pot": 66,
+    "size": 7,
+    "us": 2,
+    "visual": 2,
+    "visual_what": "bill signing ceremony",
+    "angle": "President Trump signs landmark aviation safety bill into law",
+    "one_line": "President Trump signs the ROTOR Act into law following the deadly DC midair collision.",
+    "next": "FAA implementation of new safety rules",
+    "link": "https://bit.ly/4DokAAZ",
+    "title": "Trump signs aviation safety bill prompted by DC midair crash",
+    "outlets": 42,
+    "first_report": "2026-12-31T13:41:49+00:00",
+    "sent_to_telegram": null,
+    "youtube_videos_found": null,
+    "youtube_best": {
+     "channel": "ABC10",
+     "title": "Aviation safety reforms become law after deadly Army helicopter and jet crash",
+     "views": 11547,
+     "hours": 8.2,
+     "vid": "PbIxU5FjxAs"
+    },
+    "google_searches": null,
+    "open_field": false,
+    "key": "aviation-safety-bill-signed"
+   },
+   {
     "topic": "Fatal plane crash at Gardner Municipal Airport",
     "pot": 66,
     "size": 7,
@@ -2065,33 +2092,6 @@
     "google_searches": null,
     "open_field": false,
     "key": "united-flight-charger-fire"
-   },
-   {
-    "topic": "Aviation safety bill",
-    "pot": 60,
-    "size": 6,
-    "us": 2,
-    "visual": 2,
-    "visual_what": "bill signing",
-    "angle": "Trump signs new aviation safety law following deadly DC midair collision",
-    "one_line": "President Trump signed a new aviation safety bill into law prompted by the 2025 midair collision over the Potomac River.",
-    "next": "",
-    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQVjlZbkNTOXBxOVhzWWNoTmV6WXcyaHNQLTdsOTZ0ZmNPd0ttQXpvR2tIWnFNalBNNHBVUWpjcHJ5SGd5ZWE4NVRBajFtLXFfdVItSlZQUjFvN3FfQzFsdXVPQXlVdjZaSEZZQWdleGQwTE5LYzR2ZzBZZHJqUTdWd2hhNlVzbHRqMlBPWUM1SQ?oc=5",
-    "title": "Trump signs aviation safety bill prompted by DC midair crash",
-    "outlets": 41,
-    "first_report": "2026-12-31T13:41:49+00:00",
-    "sent_to_telegram": null,
-    "youtube_videos_found": null,
-    "youtube_best": {
-     "channel": "ABC10",
-     "title": "Aviation safety reforms become law after deadly Army helicopter and jet crash",
-     "views": 11547,
-     "hours": 8.2,
-     "vid": "PbIxU5FjxAs"
-    },
-    "google_searches": null,
-    "open_field": false,
-    "key": "aviation-safety-bill-signed"
    },
    {
     "topic": "United Airlines charger fire",
@@ -3248,27 +3248,6 @@
     "google_searches": null,
     "open_field": false,
     "key": "banks-county-train-derailment"
-   },
-   {
-    "topic": "North Georgia train derailment",
-    "pot": 46,
-    "size": 5,
-    "us": 2,
-    "visual": 2,
-    "visual_what": "derailment site footage",
-    "angle": "Train derails in North Georgia; no injuries reported",
-    "one_line": "A train derailed in North Georgia with no injuries reported, according to local authorities.",
-    "next": "",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTFBZM1plX1QyZGp5X0g1cDE5YlMwejFoQ3ZZYkZiOVdPSVg0N2dBNDBtbDNJWXJ6cDl4TFpaalJxZm44VHpMUHJVNWMwOTFpWEw5RGpUNk4xRmxmdG1uRlBoRnhoNmVrOGQ3YWtGSWZWbG5uNWh2T2xGSV9pajdIV3VsRzBob2hDbjFKcDFhUHJHdkFCZm5vbkwyemTSAbABQVVfeXFMTW9RNm1LWEZNcHBPQk5Idm5ZU1VUR0JFR3I2ZW1PdTRiSmVmU0l5bGl2TkNzcy1hTXptREFTYmhkQk4ybkZBNUdSbTRRN0p2ZDJ4X0hFM3BtQVFWWFlXUzZSV1FlcXA2em1BRG01Z1pZVGkwLWZScnZjOU1peEhWUktBQzM4aDY3ZVZhSmJPY0tWWTI3Z290djRheDJCQXRybmZ1SkNaOUx5b0c4dnMtYVY?oc=5",
-    "title": "Train derails in north Georgia",
-    "outlets": 6,
-    "first_report": "2026-12-30T03:57:00+00:00",
-    "sent_to_telegram": null,
-    "youtube_videos_found": null,
-    "youtube_best": null,
-    "google_searches": null,
-    "open_field": false,
-    "key": "georgia-train-derailment"
    },
    {
     "topic": "North Memphis train derailment",
@@ -4981,7 +4960,7 @@
    },
    {
     "topic": "Jeffrey Epstein New Mexico report",
-    "pot": 82,
+    "pot": 78,
     "size": 8,
     "us": 2,
     "visual": 2,
@@ -5034,6 +5013,33 @@
     "key": "epstein-report-release"
    },
    {
+    "topic": "New Year's Eve 2027",
+    "pot": 76,
+    "size": 6,
+    "us": 2,
+    "visual": 3,
+    "visual_what": "fireworks",
+    "angle": "New Year's Eve 2027: Fireworks and celebrations around the world",
+    "one_line": "The world celebrates the arrival of 2027 with fireworks and public events.",
+    "next": "",
+    "link": "https://youtu.be/HE_PqF9egwk",
+    "title": "LIVE: New Year’s Eve celebrations around the world",
+    "outlets": 3,
+    "first_report": "2026-12-31T15:54:38+00:00",
+    "sent_to_telegram": null,
+    "youtube_videos_found": null,
+    "youtube_best": {
+     "channel": "Sky News",
+     "title": "UK welcomes 2027 with spectacular London fireworks show",
+     "views": 710279,
+     "hours": 3.2,
+     "vid": "xTdk07zjml4"
+    },
+    "google_searches": null,
+    "open_field": false,
+    "key": "new-years-eve-2027"
+   },
+   {
     "topic": "Teething toy recall",
     "pot": 43,
     "size": 4,
@@ -5079,7 +5085,7 @@
    },
    {
     "topic": "Florida bear hunt",
-    "pot": 44,
+    "pot": 40,
     "size": 4,
     "us": 2,
     "visual": 2,
@@ -5652,33 +5658,6 @@
     "google_searches": null,
     "open_field": false,
     "key": "times-square-ball-drop"
-   },
-   {
-    "topic": "New Year 2027 celebrations",
-    "pot": 76,
-    "size": 6,
-    "us": 2,
-    "visual": 3,
-    "visual_what": "fireworks footage",
-    "angle": "World Welcomes 2027: Spectacular Fireworks and New Year Celebrations",
-    "one_line": "Cities around the world celebrated the arrival of 2027 with massive fireworks displays and public events.",
-    "next": "",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOaDczQ245N3ZKVEdJQ0VmX29Mck9zQU9iV1A3LXdNZVRaSWR0aEFNYVJJVDNiVFdnM3ZzVHQtMDd1MVN0ZkE5dlNzUmtHZWRTd05IeWllVFYwbjBQX0hMdlRwd1JXcFAwSm9YcEM5bXh5TUlzczItVTJtYy1Sc1RkT2ROai1IOHRkUXJ3UUhBYW11WXY4R1NtWl82WGxacHZIWDdRY1VB?oc=5",
-    "title": "PHOTOS: World greets 2027 with spectacular fireworks and celebrations",
-    "outlets": 3,
-    "first_report": "2026-12-31T15:54:38+00:00",
-    "sent_to_telegram": null,
-    "youtube_videos_found": null,
-    "youtube_best": {
-     "channel": "Sky News",
-     "title": "UK welcomes 2027 with spectacular London fireworks show",
-     "views": 710279,
-     "hours": 3.2,
-     "vid": "xTdk07zjml4"
-    },
-    "google_searches": null,
-    "open_field": false,
-    "key": "new-years-eve-2027"
    }
   ]
  }
