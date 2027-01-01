@@ -1,9 +1,10 @@
-# News board — Fri 01 Jan 01:38 Vilnius
+# News board — Fri 01 Jan 02:07 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 
 ## 🔁 FOLLOW-UPS (last 3 days) — 965 events watched for 12 months
+- **7** ✈️ **XEJet plane crash** — cause: Authorities have officially identified the cause of the Owerri XEJet crash and confirmed the death toll has risen to four crew members. · [news](https://news.google.com/rss/articles/CBMinAFBVV95cUxQYV9UcVpIOXdYQllkTmszYXQwSmI2U2cyRU5TclB6LXB0eUd1VDVPS1VfU2Fkb0dndlItN0NPLTZSdTh0Nkt4X1UxMXFRSk5PMEE3aS1GZ2poMjliNDBrTFgzS0xpQXJMSXpYeF96Q0FldHhRcmNsb2dPeVFwc0xqQjB3S1IzUnUzTXJnQ3hzdEpaR3V2U2duZXg1WF8?oc=5)
 - **4** 🏗 **India coal mine blast death toll rises** — arrest: The death toll from the illegal coal mine explosion in Meghalaya has risen to 13, and a fifth suspect has been arrested. · [news](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZ0hoalhDRDhLVW1EWmpSSWVMT2pKM3FYN0JJWGxWY0ZLN2x3Q3FWZmZ6RjFBdDFyZ2MzVHFmd2p0RkRpWGJpOC1PWEw2VlZCc0JKNy1iVGpOMXQ4cmtuYkhMU1paNS0tUU1OdGFwdTBTR1dUTEZsMXdqRkZnU1Eza0ZNbVZvWXNtWVQ3d25vU2F3YXJWa0RDZXpkTGlxdlpIbS1wc3haQWIxZkYyaVJ4dGpUSGhtV1hmcVhjOUplYktZbDF6MFF4TGM2WVBQeklXeW14bdIB2gFBVV95cUxNRy0xZGluMVUwZEZIemdyN3lHLVZhemRXOUVIYW5ZMVVDb2dYVlkwck9qU3EzRDh4MGhNT3ZDcXlRZGhlZEVTOENGNFY4aC04QkI0YU83dnFiLTZFXzlJUWdvZ1AzTndZVzBfOGF3UnhJcjZqM3RJTVdsTU1CbnNSZ3VYNmFPc1FERlE1RE1nZG1UbFhQR3NFcDMtbEE3WXR5a0hLS0hfOHR5Sk95LUZ1V3VEOUQyeFljWk5jUGhtdGNJQV9xbGFJeGtaQWxJUEN2ZldORFNGTW4wUQ?oc=5)
 - **5** 🌋 **Kilauea volcano eruption** — video: New footage and data confirm a record-setting eruption that hurled lava 650 feet into the air. · [news](https://news.google.com/rss/articles/CBMisAFBVV95cUxOTmkyWXNrdnNTWHZSRXFiTnhiTXVac3FveTJDMVY4cm11cmRpUlZqX3VkZDJ0X0ZmQ2pBNVFWZ0xOdk04Slp2RUxoRDRrU1JDck1GSGRjczg5STlIWE9ibG9QUlRpbTdVdkpyVTJVdm9VMU1uY2pSblIyMWZGbWMtMldxWkFGSWl4ZlNLSFJKYmdmRE15c2pJTUF5TDVhWkxDSVpWU0VNSjJEenVoNnR6Uw?oc=5)
 - **6** 🌋 **Death Toll Rises to 16 in Serbia's Prva Iskra Factory Accident** — toll: The death toll from the Prva Iskra factory explosion has increased from 16 to 21. · [news](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPeUstcU9oOEo5UE8xQjJteThFNU96MGt3Q1dOYXQ3dGdCaHZEYWlneFotS1d2eTN2ME5iU2xjUGNTSjZTaGRWVFVJdE56LUJ2eEJacTUxNnJVVkZPeUpzZHpPWVFOYWpHVXg0RFpaTU1nZUpYbHNQME1maDBHTE14b3J2NkY3TjZBMTlHXzNMaTBWaUU2SW1sSWV0MGx2SGF0UTVSMnlsd0xjU2RaTUZQMW1DQTdPN0tSREZUN0ZDOGp6QXpuNmI3NjhkOHh1Q2RNaGY3VWlKRkRVSGdVSlFIaXBOdw?oc=5)
@@ -28,28 +29,8 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **7** 🌋 **Kashmir avalanche tragedy** — toll: Rescue teams have recovered 31 bodies from the avalanche site, with 25 people still missing and one child found alive. · [news](https://news.google.com/rss/articles/CBMingJBVV95cUxNcWM0Z3ZYMi1uTHhlWFVOVl9nQTdPY2VxUmgtcVNqTklxTnR6WUVHRDFfbl9hejRWTUR0SDlGYWZ1c2twbXlqbERpR2wzUkxjTThaUk54X0JuN3BtdEdvSmV4eld5bUduYVU5UmRveVZzT083RXhRZmdndXg5N3VpTjdEZFl3ajJ6MVlpbkc5N2F6bUhkd3ZrVFdvbnJOaC1IblpTdmV1N3RIc1VWTFRGMFZSNXctTHNfSTBtZDJZbGNncmlJenlVaEZVS1lMVG5JakdqUlRFaWE4Y0Y4dGNvLWwwd00ya2tROS1maWEyTlNWUHpoZzFMS1hVMzhiRDUxTDhKamU2V0ZzQzZLTmkxVFVuWnhYQzItaFBDSjdn0gGjAkFVX3lxTFA1WWtyOGY5UjA3aUt0djlkdzdMQXFjbVhTZjlScmZ5QVdVbEpCcG9iaXFlUGhuQkFoWWdrZ3p5NXNhNW1ta05oYkh6M3V0WGI4M0VFSlA5amlpZlFWLXVzeGFrYWpscjJ4T0hCR2V3NHlOdE5Tcm9lMlJfUENUdHEtRXd5N3VGUUZEdUt3cHVOcFBuLVh1Q1E3c2VveWhVTElHbFNlRUxVWWhoZnlPaDU5UmVqLTI5MjZQckI2ZDJxWG5UN1BSN1VmOEp0S2k1SWpLNEpzM3E3MDJ3NUZwclBaQXZRWURqc3BMWWxTSzAyNzVYdk41Q0h5Nmt3WkZmbnJDVGpLelhSZ1pUQ0xmSVlqT1FMb0xQTlBRMzJnUjhTZzQ5aw?oc=5)
 - **8** 🦈 **Daycare animal attack** — arrest: The daycare owner has been officially arrested following the deadly raccoon attack. · [news](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5kWXozdkowT1VWM0hFLWtzaHJWWHZtTEhFbWpBcVpmNXd0TTR6SnQwcUM1Vm1xMTNaNzhwT2V3bjBVSTZ0VGxiN0xUN1c2Tzlrd0FyX3E4ZjFKaVE3MUw00gFcQVVfeXFMTWRGdGRDNklLNklXWFIxaVZLUW9iQlV2c3BSMFBPSFpzd1hRMmx2czRGYngzX1ZvNlFkSFB1WkIxaUZhLTdOYUJzMmJ0NVpDT3pSSGxFWkM4QXRvckE?oc=5)
 - **3** 🌪 **texas-tornado-jasper-county** — other: Jasper County officials have initiated the process of collecting damage reports to qualify for federal disaster assistance. · [news](https://news.google.com/rss/articles/CBMiogJBVV95cUxOaE1UdFRvdlhzLVh2RzE1M1o0bVZ3bHpIcGg3SGZEMGZjanI4VktlYTBDdjkwcGxZQlM1SENCRmhFd0diZS1sSTdPSDAyS285QmFwZG5hRkljamFfUHFVZ0JETk9CU01KUVZrNjYwNjdGN1ViMlBIbFFvQnpZa0NpUmQ1QUVkdjQ1Z3JBNDZuSmVsMUVweWpGd1dLM2VsWm9LTmttckFKdmp2SHpOb1BpTDJweVpQSE1QX0FTNC1pLXJaU3BlZGtXZUYtUXV4VG5PZlVSQXV4Ynk3U2lvazZJMWwwSEZkbWpYYmg3SV9WdlFUWHBybVRNQzJlYVFNUkFZckZ6NHNiZTBkaHh0azZKSHpsSXM5OE1jUWFzSktPX1Q3dw?oc=5)
-- **8** 🏗 **Leverkusen building collapse and explosion** — charges: German authorities have officially charged a resident with eight counts of murder in connection to the apartment building explosion. · [news](https://news.google.com/rss/articles/CBMilAFBVV95cUxPMDVjMFZWdXNBM185Nnpla3hLLWhyY3NDTUI0cWE5QTIzd19VTmExNUVTbFc3dmdxX2NVWXQ3azFzQkRfcXN4MHF5ZGduTzZkU1o2YkFyX3N2YXRuN1p0LTRvQk5MUUVWLUhRSWtpajE4Q0ZWc0JJVkxKNWs3eDFWcXAtQ3RGYjZLeGR4TzBwOEx0WXRy0gGUAUFVX3lxTE85LThWSmJYX1ZlWmhkMFdBbl9UVmZBakozOVF1U3N2RmVqeEVuLUpOSVhFN0xBU2NfUWh3OExqNTUzdmJyQjB3MElWdFdYVzN1aFFqU1FpSVU0Vl9JcDI5N2tzV2U1TjNEYmhxZzQzNmFoNFI1UWlETERwSkpneUh5aTAteGY0MlFkS1dKRWxpNnd0ZEg?oc=5)
 
 ## 📅 COMING UP (expected next developments)
-- 2026-12-29 · 🌋 **Alberta teen killed in avalanche Golden BC** — Avalanche Canada safety report
-- 2026-12-29 · 🏗 **Chinakuri mine disaster dewatering** — Recovery of remaining bodies
-- 2026-12-29 · 🌪 **California atmospheric river storm** — storm arrival
-- 2026-12-29 · 🌪 **California winter storm** — storm landfall
-- 2026-12-29 · 🌪 **Connecticut Christmas flooding** — Damage assessment reports and state of emergency funding announcements
-- 2026-12-29 · 🌪 **Nor'easter strikes East Coast with high winds** — storm landfall and damage reports
-- 2026-12-29 · 🚗 **Durban tanker explosion** — Highway reopening update
-- 2026-12-29 · 🌪 **East Coast nor'easter storm** — Storm clearing and power restoration updates
-- 2026-12-29 · 🌋 **Indonesia landslide** — death toll update
-- 2026-12-29 · 🌋 **Kashmir avalanche tragedy** — recovery of missing soldiers
-- 2026-12-29 · 🌪 **New Jersey nor'easter emergency** — storm impact report
-- 2026-12-29 · 🌪 **New Jersey nor'easter outages** — power restoration update
-- 2026-12-29 · 🌪 **New Jersey nor'easter storm** — storm landfall and power outage reports
-- 2026-12-29 · 🌪 **Northeast nor'easter storm** — Storm landfall and damage reports
-- 2026-12-29 · 🌪 **Seattle storm 300k without power** — Full restoration of power to all affected customers
-- 2026-12-29 · 📰 **Tel Aviv protests** — Outcome of the meeting between the Prime Minister and the National Security Minister
-- 2026-12-29 · 🌪 **US bomb cyclone threat** — storm landfall
-- 2026-12-29 · 🌪 **US East Coast Nor'easter** — Power restoration updates
-- 2026-12-29 · 🏗 **Washington State winter storm outages** — Restoration timeline for remaining customers
 - 2026-12-30 · 🌪 **Christmas 2026 Nor'easter** — power restoration updates
 - 2026-12-30 · 🌪 **Christmas 2026 Nor'easter** — Power restoration updates
 - 2026-12-30 · 🌪 **Christmas 2026 nor'easter** — power restoration update
@@ -61,28 +42,47 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - 2026-12-30 · 🏗 **Germany apartment building collapse** — Search and rescue updates
 - 2026-12-30 · 🌪 **Lake Tahoe winter storm** — Storm landfall
 - 2026-12-30 · 🌪 **New England storm outages** — power restoration updates
+- 2026-12-30 · 🌪 **December 2026 nor'easter** — power restoration updates
+- 2026-12-30 · 🌪 **East Coast nor'easter** — Restoration of power and updated casualty reports
+- 2026-12-30 · 🌪 **Nor'easter storm power outages** — power restoration updates
+- 2026-12-30 · 🌪 **Northeast nor'easter storm** — power restoration updates
+- 2026-12-30 · 💻 **Jensen Huang affairs scandal** — Official statement from Jensen Huang or legal filings
+- 2026-12-30 · 🏗 **Siloam Springs tornado** — National Weather Service damage survey report
+- 2026-12-30 · 🦠 **Pennsylvania measles outbreak deaths** — Updated CDC guidance or state-level emergency declarations
+- 2026-12-30 · ✈️ **Sea-Tac snowstorm tarmac stranded passengers** — Potential FAA or airline investigation into tarmac delay rules
+- 2026-12-30 · 🌪 **Seattle snow storm** — Full restoration of power to all customers
+- 2026-12-30 · 🌪 **Seattle windstorm power outages** — Restoration of power to remaining customers
+- 2026-12-30 · 🌪 **Seattle winter storm power outages** — Restoration of power to remaining customers
+- 2026-12-30 · 🏗 **Washington State snowstorm power outages** — Full restoration of power to all affected customers
+- 2026-12-30 · 🧗 **SoCal lake ice rescue** — Official statement from local authorities regarding safety warnings for the lake
+- 2026-12-30 · 🚀 **Starship flight 16** — post-flight analysis
+- 2026-12-30 · 🌪 **Buna Texas tornado aftermath** — Final damage assessment report
+- 2026-12-30 · 🌪 **US holiday travel winter storm** — Flight cancellation and delay statistics for the post-holiday travel period
+- 2026-12-30 · 🚗 **Interstate 64 closed indefinitely** — Highway reopening updates
+- 2026-12-30 · 🌪 **Virginia winter storm** — Power restoration update
+- 2026-12-30 · 🌪 **Washington state snowstorms power outages** — Full restoration of power to all affected customers
 
-## 🌪 WEATHER (21) — [all](WEATHER.md)
+## 🌪 WEATHER (22) — [all](WEATHER.md)
 - **94** 🇺🇸 🎥 **California winter storm** — Atmospheric river storms bring heavy rain, flooding, and blizzard conditions to California for New Year's.
   - Angle: California slammed by atmospheric river storm for New Year's · Show: storm and flood footage · Next: storm landfall and flood updates
   - 13 outlets · first report 27 h ago · YT best: FOX Weather 85K in 6.6h · [news](https://youtu.be/lVfY2_XobBI)
 - **94** 🇺🇸 🎥 **California winter storm** — A powerful winter storm is causing widespread flooding and blizzard conditions across California, forcing event postponements.
   - Angle: California storm brings month's worth of rain in days · Show: storm and flood footage · Next: peak storm impact
-  - 3 outlets · first report 12 h ago · YT best: Connor Croff 1.2M in 10.3h · [news](https://www.nytimes.com/2026/12/31/climate/california-storm-sierra-snow.html)
+  - 3 outlets · first report 13 h ago · YT best: Connor Croff 1.2M in 10.3h · [news](https://www.nytimes.com/2026/12/31/climate/california-storm-sierra-snow.html)
 - **94** 🇺🇸 🎥 **California winter storm** — A powerful winter storm in California has caused widespread power outages and the cancellation of the New Year's parade.
   - Angle: Los Angeles cancels New Year parade as storm leaves thousands without power · Show: storm footage
-  - 2 outlets · first report 12 h ago · YT best: WXChasing 527K in 17.9h · [news](https://news.google.com/rss/articles/CBMixwFBVV95cUxNZ0ZTRDJ0Q2VLOGpXMEV1RWlScG1pUGt2TXlpMFdJYnZQRm8zMUVpOG9hM0lDaHAxWDFvd19oaDNDSW9jd2MwNG1zZVYtSTlDYmNtNFJUYm5BaUwzM0hCMUZkd05jZmVWZ3FVMDZRanJQdmJ4NVVzOEZFeXA5ajdpei1oVi1ZazBPZzlCRi02bk5nUnR2TTBQTEJOTEluU1NSenpZVjV0XzltTjBseHcxMVlHVVUwSjF6bTZfNHAwWE1QNmdZaG04?oc=5)
+  - 2 outlets · first report 13 h ago · YT best: WXChasing 527K in 17.9h · [news](https://news.google.com/rss/articles/CBMixwFBVV95cUxNZ0ZTRDJ0Q2VLOGpXMEV1RWlScG1pUGt2TXlpMFdJYnZQRm8zMUVpOG9hM0lDaHAxWDFvd19oaDNDSW9jd2MwNG1zZVYtSTlDYmNtNFJUYm5BaUwzM0hCMUZkd05jZmVWZ3FVMDZRanJQdmJ4NVVzOEZFeXA5ajdpei1oVi1ZazBPZzlCRi02bk5nUnR2TTBQTEJOTEluU1NSenpZVjV0XzltTjBseHcxMVlHVVUwSjF6bTZfNHAwWE1QNmdZaG04?oc=5)
 - **94** 🇺🇸 🎥 **Sierra Nevada blizzard** — Sierra Nevada faces blizzard conditions with up to 10 feet of snow forecasted.
   - Angle: Sierra Nevada blizzard: 10 feet of snow forecasted · Show: blizzard footage · Next: storm impact report
-  - 9 outlets · first report 39 h ago · YT best: FOX 9 90K in 3.7h · [news](https://youtu.be/oDigSQYJII0)
+  - 9 outlets · first report 40 h ago · YT best: FOX 9 90K in 3.7h · [news](https://youtu.be/oDigSQYJII0)
 - **88** 🇺🇸 🎥 🟢 open field **Vermont river ice jam break and flooding** — An ice jam breaks in Vermont, sending a raging torrent of ice and water rushing down the river.
   - Angle: Ice Jam Breaks, Sending Raging Torrent Down Vermont River · Show: drone and river footage · Next: flood monitoring updates
-  - 0 outlets · first report 27 h ago · YT best: AccuWeather 617K in 17.4h · [news](https://youtu.be/FliIjzAOPj8)
+  - 0 outlets · first report 28 h ago · YT best: AccuWeather 617K in 17.4h · [news](https://youtu.be/FliIjzAOPj8)
 
-## 🌋 DISASTER (31) — [all](DISASTER.md)
+## 🌋 DISASTER (30) — [all](DISASTER.md)
 - **88** 🇺🇸 🎥 🟢 open field **Vermont ice jam flood** — A broken ice jam sends a massive torrent of ice down a Vermont river.
   - Angle: Ice jam breaks, sending a raging torrent of ice down Vermont river · Show: ice jam footage
-  - 0 outlets · first report 27 h ago · YT best: AccuWeather 1.0M in 27.6h · [news](https://youtu.be/FliIjzAOPj8)
+  - 0 outlets · first report 28 h ago · YT best: AccuWeather 1.0M in 27.6h · [news](https://youtu.be/FliIjzAOPj8)
 - **82** 🇺🇸 🎥 **Texas hazardous materials fire** — A hazardous materials fire in Texas has forced evacuation orders due to heavy black smoke.
   - Angle: Hazardous materials fire in Texas forces evacuations · Show: smoke and fire · Next: containment update
   - 4 outlets · first report 24 h ago · YT best: LiveNOW from FOX 471K in 10.3h · [news](https://news.google.com/rss/articles/CBMivAFBVV95cUxNOWt1N0I0V1pJRlFWc2ZlT0YyeFEzSERrYkhYcVRQdGFrbnBVcEc4M2VCUFgxeWJtWk50aUZwT1VudnVIRjhKakJhRjlTNEhBX28ySUdITjZOWXRxY1BpU1BjUlppcFFQbmxCcDdENS1XMXVVa0RGT2VaTTlKd0xSRjN0RVM3UmdTSUVjWlVoc3RMRjVhZ002YWxwdUhjeVd2cTVNdDhFWWJEbVRQMHZtdlJFMUk3LXNTSVVvVg?oc=5)
@@ -96,22 +96,22 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - Angle: Massive avalanche in Gurez leaves 28 dead and 40 missing · Show: aerials · Next: rescue updates
   - 19 outlets · first report 16 h ago · YT best: Aaj Tak 7K in 0.5h · [news](https://news.google.com/rss/articles/CBMiugJBVV95cUxOM0ZGMGxHRE80ZXZqVDhPNE1rQkxSUUhKQ2RIT21rUnhUZXZ2RDFRblFPN1k2ekI0YlRuQnNDZTR0aThFWm53SVNjbVQzTHhmSXZjRndpOXgxdlk0Wmhhajc0SjBzekNJekd1ZHdTNnI5LWQyTENkcG9YeXUyWDZNbnNNaVNXcy1KeGVLQndqbTU2VVFNcWIwMnNFWWhOelNsd0ttajZVMVVocVlUclhSU1ZZM3NRR3hpd1pHZ2NySkQ0Z0pldGRnNlRDQUhQa0hmSDJ6blFpd1NmYUtMYjNhaUFSSzNVS051eHJfMlVsVGVuSU8xRlVHOHRJS0JEMmZOZXdUUUpEc3BfR2dFTndwbV9GM0hzTVlnQnpMNVJ4MGc1QzY3M092NkxOTjlfMzVkY1hlMmYtSnVLZw?oc=5)
 
-## ✈️ FLIGHT (48) — [all](FLIGHT.md)
-- **86** 🎥 📨 sent **Ecuador military plane crash** — A military plane crashed into a building in Ecuador, killing at least two airmen.
-  - Angle: Military plane crashes into building in Ecuador, killing two · Show: crash site footage · Next: investigation report
-  - 98 outlets · first report 40 h ago · YT best: ABC13 Houston 287K in 18.8h · [news](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQU3NwTkdfdGIyUVFEdzA0THJfLUx3SXBpQnpjUzhXbG5EZjJQNUJSYjhpbGw4RGY0RVlwMTFhd0tvR0pxTi1WTGxUZklLNXhEM3RIREtYZzZFMW80TUpMZmIyUFI3Z0RWVjRBMVNWY1ZBVzVybUpBdUdUcHBDaDZieGc1RkM4YlNZZWJwV2dzUjU3NE53OFVCM2trY2l0YVlaUlhpMF8yQ3fSAa4BQVVfeXFMT1kxZk4yYU50S2lDcVRNb3JiZ0FHT2JiUHozdVB0U0N0T0ljNmgwU1BaTWI1eFBqc2VGZlZSb1c4anB6UXliVmVHQjRYZ0xlRjNSTENPZF9vN1Jyb2luNHRhYUFwM2lsZ1E0Qnc1aUtCUzIxcVdpVWVRTFRlQmMwMDhKc0hUY1VLUURzMGxtYnlTeHhGZTZPOWF3bjVTSUUxVlJSelNaaVdJTWdMaEJ3?oc=5)
+## ✈️ FLIGHT (50) — [all](FLIGHT.md)
+- **86** 🎥 📨 sent **Ecuador military plane crashes into building** — A military aircraft crashes into buildings near an airport in Cuenca, Ecuador, killing at least two airmen and injuring several others.
+  - Angle: Military plane crashes into building in Ecuador, killing at least 2 airmen · Show: security camera crash footage · Next: Official accident investigation report
+  - 98 outlets · first report 40 h ago · YT best: ABC13 Houston 287K in 18.8h · [news](https://news.google.com/rss/articles/CBMif0FVX3lxTE9wc29YWG4yUEpRcVpDTWpDdkhLNDgzUlpHNWV6OW5jd2k2UGV5MXktMV9yUzZBekRsbmVGWnJsbUNuYXJfU2JUajdYQ1R2Yzl0VTZHSWR5RmJ6Y0JyRkZlQ253SDVZU3lITzB5VHFPeGl2ZTk3SEc0V2VlLXNsUnM?oc=5)
 - **76** 🎥 **Cuenca military plane crash** — An Ecuadorian Air Force King Air crashed into buildings near Cuenca airport, resulting in multiple deaths.
   - Angle: Military plane crashes into buildings in Ecuador, fatalities reported · Show: crash site footage · Next: official crash report
   - 53 outlets · first report 26 h ago · YT best: First Report News 8K in 40.7h · [news](https://news.google.com/rss/articles/CBMihAFBVV95cUxOalRwTGZGcXNzcFBmXzRpT1M5YjVoMGRQbXRYdm5QN3F1d0N3RjVwUFhWNnVaYnA4ZDBZWmM0Ni1WanVjSTY3WERsNFk1dzJmdzFnSmVOY3F3TUZSelRLYndscXZldTMtZWRkSnRyN1Q5UUZOdUlXMTBVdW1IZ25Ud3cyaUc?oc=5)
 - **72** 🇺🇸 🎥 **Michigan road plane crash** — Dashcam video captured the moment a small plane crash-landed on a busy road in Michigan.
   - Angle: Caught on camera: Plane makes emergency crash-landing on busy Michigan road · Show: dashcam of crash · Next: NTSB report
-  - 2 outlets · first report 23 h ago · [news](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBuRlRpT1otQUVwVC1naFZMb2xKaG1oZHZQOEg5YzFZWEN2YUVLNjNkNng3SUZEWDRTS01XdDJySXRONFBNRWJoS3d5WE5zSDB1Zkg2eFZB?oc=5)
+  - 2 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBuRlRpT1otQUVwVC1naFZMb2xKaG1oZHZQOEg5YzFZWEN2YUVLNjNkNng3SUZEWDRTS01XdDJySXRONFBNRWJoS3d5WE5zSDB1Zkg2eFZB?oc=5)
 - **70** 🎥 📨 sent **Ecuador military plane crash** — An Ecuadorian Air Force aircraft crashed into buildings near Cuenca airport during an emergency landing, killing at least two people.
   - Angle: Ecuador Air Force plane crashes into buildings during landing · Show: crash footage · Next: Official crash investigation report
   - 11 outlets · first report 26 h ago · YT best: KCTV5 4K in 5.5h · [news](https://news.google.com/rss/articles/CBMicEFVX3lxTFBuazNPeTNJQ18zbU1fOE1vZ0UtRk1JazZBUTB5NDhNdHdWVUpFVzJNaGN1ZXp6RzdKbE5tam15bG5SM2RqOURoV2lBZHVjV2tzbWhRajc5aVNPRjZpYXh6Znh1S2FSM3lvUXEyc0FjNno?oc=5)
 - **70** 🎥 **Ecuador military aircraft crashes into buildings** — At least two people are killed and several injured when a military aircraft crashes into buildings during a failed landing in Ecuador.
   - Angle: At Least Two Dead As Military Aircraft Crashes Into Buildings In Ecuador · Show: building crash and smoke footage · Next: official military accident investigation report
-  - 8 outlets · first report 21 h ago · YT best: CNN 30K in 10.8h · [news](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOT3ZBekpVVG0xbTlrc0UybVZ2VGtfQjBoc2xjNG5HcGlsTVo1YXBIT1NLcGNBZzYyZ1UxZGV0U3FwdUdfQnFZbHVKWVFBMWE3XzhjekVQelAxaUtVVERFVlg4SGF2bFpxVHRXZlpGOTZYRkgxS09xZlVoaUg1LVZrNVdIczFHdmhlT2pxakpXcWxsSVVIX003bWJLd2xlUmVqTEJBRktNSjdWRjBJVHdpblRuTlNWYWx4UnZR0gHCAUFVX3lxTE5KUlVvak9vSVdwdnVwa2EyQU5tX000NllXcWszSjRJSW5XR2MxR19OLWFIS2tGV1BGcFFrRnRsTE5iOEtjcDFPbkl3LUd2Mks4U1UzMXNva2F4ckF5VkNSc0tReWUwVzhpUF9hZ0RYNXpEQktySzF3dEV2b2hFV05YOGJTTExIdWV4MXdYdnhvb0RTcjZINFRUNTZRYjBCWnpPajlMNllaLTZJdG1xMnRFWjFDSnJSeEs0TlFPMHFCdzRR?oc=5)
+  - 8 outlets · first report 22 h ago · YT best: CNN 30K in 10.8h · [news](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOT3ZBekpVVG0xbTlrc0UybVZ2VGtfQjBoc2xjNG5HcGlsTVo1YXBIT1NLcGNBZzYyZ1UxZGV0U3FwdUdfQnFZbHVKWVFBMWE3XzhjekVQelAxaUtVVERFVlg4SGF2bFpxVHRXZlpGOTZYRkgxS09xZlVoaUg1LVZrNVdIczFHdmhlT2pxakpXcWxsSVVIX003bWJLd2xlUmVqTEJBRktNSjdWRjBJVHdpblRuTlNWYWx4UnZR0gHCAUFVX3lxTE5KUlVvak9vSVdwdnVwa2EyQU5tX000NllXcWszSjRJSW5XR2MxR19OLWFIS2tGV1BGcFFrRnRsTE5iOEtjcDFPbkl3LUd2Mks4U1UzMXNva2F4ckF5VkNSc0tReWUwVzhpUF9hZ0RYNXpEQktySzF3dEV2b2hFV05YOGJTTExIdWV4MXdYdnhvb0RTcjZINFRUNTZRYjBCWnpPajlMNllaLTZJdG1xMnRFWjFDSnJSeEs0TlFPMHFCdzRR?oc=5)
 
 ## 🚗 ROAD (15) — [all](ROAD.md)
 - **82** 🇺🇸 🎥 **Hobby Lobby car crash** — A car crashed into a crowded Hobby Lobby store in Colorado, resulting in injuries to three people.
@@ -119,13 +119,13 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 4 outlets · first report 33 h ago · YT best: DeFranco News Clips 508K in 13.7h · [news](https://news.google.com/rss/articles/CBMivgFBVV95cUxPc2VzUHdySnY4U0lWc0RaY3p0VkRTR2VLdlpGSjVNQ0JLbllqOGZsN0xMZkc1dFp6Y3BsODlyQklEOXJHdzkyWEo0b3hTdUVpVlQ0WkxLY1RpOTJIaGM3UVdmNm84NzJ5TnpvMFc5bXBYSktMeFNnRkdVSEJabmlVdU1ERk56UzVlVVpPWkUtUHRVSjhLcGVnaFNLeDVfcWRmN3JHNGNhTEN0d21WX0RKZWRFS3hLckZybC1wYkNR?oc=5)
 - **70** 🎥 **Turkey bus crash** — A tour bus crash in Turkey has resulted in at least 23 deaths.
   - Angle: Tragedy in Turkey: Tour bus crash kills at least 23 · Show: crash scene footage · Next: Investigation findings
-  - 38 outlets · first report 20 h ago · [news](https://news.google.com/rss/articles/CBMieEFVX3lxTE92RmlxSVNJS2NfMUVUVFM1R2ZuMlpDZXJoOTZ2OFU0bWYwZ3I0SjdpM0I0eE0yX2xTc2JtNnpNc0VsSUMwaUF6NzdIUTJ2Yml3M09SbFZOcW5lYndkWTVDMG9qcnhKbklBUFNTSTV0ekt0YjVDc010Zw?oc=5)
+  - 38 outlets · first report 21 h ago · [news](https://news.google.com/rss/articles/CBMieEFVX3lxTE92RmlxSVNJS2NfMUVUVFM1R2ZuMlpDZXJoOTZ2OFU0bWYwZ3I0SjdpM0I0eE0yX2xTc2JtNnpNc0VsSUMwaUF6NzdIUTJ2Yml3M09SbFZOcW5lYndkWTVDMG9qcnhKbklBUFNTSTV0ekt0YjVDc010Zw?oc=5)
 - **70** 🎥 **Tour bus plunges off cliff in eastern Turkey** — At least 23 people are killed and 26 injured when a tour bus plunges off an icy cliff in eastern Turkey.
   - Angle: At Least 23 Killed After Tour Bus Plunges Off Icy Cliff In Eastern Turkey · Show: cliff crash aftermath footage · Next: official accident report
-  - 8 outlets · first report 20 h ago · YT best: Roya News English 5K in 6.9h · [news](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbTNuR29jOTFmSHZaNzB2UF9XTGFUYjZxZy10UWlvMXp3UkltaUFFRkJoMkVsUnRuekdieWNmVXRqcU9pWVBHNGpodi1QSVBIQVZ0UXV4VkYyLWhJSW56cmpBRnlNekFIQU9XR0U5Sm1PTUU1azVwLXA5YlJqSnhUZDRZWHAxQm1ieVF2ZElldHBmakpwQm5FX3RQRjVLSXI5OVNMU1hCUnpxZw?oc=5)
+  - 8 outlets · first report 21 h ago · YT best: Roya News English 5K in 6.9h · [news](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbTNuR29jOTFmSHZaNzB2UF9XTGFUYjZxZy10UWlvMXp3UkltaUFFRkJoMkVsUnRuekdieWNmVXRqcU9pWVBHNGpodi1QSVBIQVZ0UXV4VkYyLWhJSW56cmpBRnlNekFIQU9XR0U5Sm1PTUU1azVwLXA5YlJqSnhUZDRZWHAxQm1ieVF2ZElldHBmakpwQm5FX3RQRjVLSXI5OVNMU1hCUnpxZw?oc=5)
 - **64** 📹 **Turkey tour bus crash** — A tour bus crash in eastern Turkey has left 23 people dead and 26 injured after the vehicle plunged into a ravine.
   - Angle: 23 killed as tour bus plunges into ravine in eastern Turkey · Show: wreckage aerials · Next: Investigation into crash cause
-  - 40 outlets · first report 20 h ago · YT best: Roya News English 5K in 7.4h · [news](https://news.google.com/rss/articles/CBMimAFBVV95cUxPSEZFNHZYTXlpalV3akZJY0gxMEctN1hlbWs4Nm90bjZETXRGSms4OThHU2lsRGVkTTZyQlF6c1RvaTBkRVRQUFZtb2VyME5Ld0tXNi1NN2hDY0p5U0tMSXcxWDRWc2tKd2NzV2tWLXJYYmVXNUpyRWtPdXhVXzVNbWtNSHZDbEtRTHpBT2F3WDVfalRGd0RTa9IBngFBVV95cUxOREhZWnBwV3JBbmo0UkY4ZzRHY3ZudG9wTjVyelRaY1hxT045cDlvaW9Eakc0VV91cmhuMkowLVJySGNwZ2JEMF9QQWE0SDctZlFBaGF6RVJtbmpYTFg3MXhYRHlqb21XSlN5Y09WbmIybEtIR3FaNkhGaFp6eUZGTlRDMHVmVlBla0VYdm5oaXdyLWtDd3hVUlN1T19mdw?oc=5)
+  - 40 outlets · first report 21 h ago · YT best: Roya News English 5K in 7.4h · [news](https://news.google.com/rss/articles/CBMimAFBVV95cUxPSEZFNHZYTXlpalV3akZJY0gxMEctN1hlbWs4Nm90bjZETXRGSms4OThHU2lsRGVkTTZyQlF6c1RvaTBkRVRQUFZtb2VyME5Ld0tXNi1NN2hDY0p5U0tMSXcxWDRWc2tKd2NzV2tWLXJYYmVXNUpyRWtPdXhVXzVNbWtNSHZDbEtRTHpBT2F3WDVfalRGd0RTa9IBngFBVV95cUxOREhZWnBwV3JBbmo0UkY4ZzRHY3ZudG9wTjVyelRaY1hxT045cDlvaW9Eakc0VV91cmhuMkowLVJySGNwZ2JEMF9QQWE0SDctZlFBaGF6RVJtbmpYTFg3MXhYRHlqb21XSlN5Y09WbmIybEtIR3FaNkhGaFp6eUZGTlRDMHVmVlBla0VYdm5oaXdyLWtDd3hVUlN1T19mdw?oc=5)
 - **62** 🇺🇸 🎥 **Denver Hobby Lobby crash** — A vehicle crashed through a Hobby Lobby store in the Denver metro area, resulting in multiple injuries.
   - Angle: Car plows through Hobby Lobby store in Denver metro area · Show: CCTV of crash · Next: police report
   - 3 outlets · first report 33 h ago · YT best: Fox News 5K in 3.5h · [news](https://news.google.com/rss/articles/CBMiswFBVV95cUxQaUdXWERybzdBeWM5V0ZRZ0JHMmthWUE2N05KUkQxM1BiZkd4RE5tZDRrMmNMTzkwVmFGRjlxV2NuTTdQLVFxSmhOckJuZDlmTTRoWFR5YmNpZnNMUkJZY09nZm9MM183N2hwMmJEUWpTSGhHR1hLRUJoYmpWT1RnUDRibW5wSC1HUWQ0MkFNVnVvRGFIdXFhNHcwRkxsZkFrR0ZPVUJDZzh5TzlkMGoybEc0SQ?oc=5)
@@ -145,18 +145,18 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 10 outlets · first report 43 h ago · [news](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBMcGs3ZFFZNUIzX2pBTWxZMU9PSlJpdnM4V0lKU1A3OFRCRjF1Vlh4R0ZlaDhiSFZacWYyZXRzNm1YM3pQQ2IxTkJjS2NjMlhFajktbFBoQ1dQNGF2WTRfNHlDeFjSAWpBVV95cUxNNm5GbHhrOFIydTFzZm1meEZFbXUzQ01fMW42VW5KcUxxdEl4VWF1UEFuS21UbGxzTDlHODFhQzhaN3NmZl93cUVJRXhmam5kZXlnY1h0VjRNNThKMEZVRVk4NEZoUHFma0h3?oc=5)
 - **48** 🇺🇸 📹 **North Memphis train derailment** — A freight train derailed in North Memphis near Chelsea Avenue with no injuries reported.
   - Angle: Freight train derails in North Memphis, no injuries reported · Show: derailment aftermath · Next: NTSB preliminary report
-  - 3 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYjQ2cjhsUjhUZVM1R1FYZ0lhemZXOGJPT0haSVNaeXhkUDBmQnJCT0d0Zkg4UDMwX3J0cjlNQVNJYkVUZVZweWhlSk5Rdl90dVBwdVZSVy1vNTNtZlFxYWJ5NHFXSXR5WjNLU0lTMkNSSGtnMGhGT3VTb0JTc3RrSzJyMzNBYlY0UzFhVzZJUWItckxqVzcwa0xxamcwTW1IWU1tdlcxcWVVMEFtR0ZEcnFmMEVWQzcyRjJR?oc=5)
+  - 3 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYjQ2cjhsUjhUZVM1R1FYZ0lhemZXOGJPT0haSVNaeXhkUDBmQnJCT0d0Zkg4UDMwX3J0cjlNQVNJYkVUZVZweWhlSk5Rdl90dVBwdVZSVy1vNTNtZlFxYWJ5NHFXSXR5WjNLU0lTMkNSSGtnMGhGT3VTb0JTc3RrSzJyMzNBYlY0UzFhVzZJUWItckxqVzcwa0xxamcwTW1IWU1tdlcxcWVVMEFtR0ZEcnFmMEVWQzcyRjJR?oc=5)
 
-## ⚓ BOAT (39) — [all](BOAT.md)
+## ⚓ BOAT (34) — [all](BOAT.md)
 - **86** 🎥 **Diógenes Vinicius boat tragedy** — Brazilian soccer star Diógenes Vinicius, his 11-month-old son, and his mother died in a speedboat capsizing.
   - Angle: Brazilian soccer star Diógenes Vinicius and baby die in boat accident · Show: photos · Next: investigation report
-  - 81 outlets · first report 42 h ago · YT best: E! News 205K in 22h · [news](https://youtu.be/f1fcLU1LaSo)
-- **82** 🎥 **Diógenes Vinicius boat accident** — Santos goalkeeper Diógenes Vinicius died in a boat accident that left three people dead.
-  - Angle: Santos goalkeeper Diógenes Vinicius dies in boat accident · Show: photos · Next: police investigation
-  - 92 outlets · first report 44 h ago · YT best: E! News 212K in 22.9h · [news](https://news.google.com/rss/articles/CBMirAFBVV95cUxNUFI4NWk1NUd2dy00QkJTbGptUVhfTk10eXowX1BPaHNsTk5sandjTVQ1LXJpbW1wUkZ2SUZDV2liYTdnNWlCcUZ3eC05MVdsNnJrSjkwR1Y3OG5yb0NDOFZCcmRVdVRTS0c2X3F5YlIydFMzWWM5RDR6dUtGazRJZEY1aHhPX3pTeEdsT08wNER0dEdHU2l6bFg3dXBfaU9ucUVydWxxUHNpemtT?oc=5)
+  - 81 outlets · first report 43 h ago · YT best: E! News 205K in 22h · [news](https://youtu.be/f1fcLU1LaSo)
+- **82** 🎥 **Santos goalkeeper Diogenes Vinicius fatal boat accident** — Santos football club goalkeeper Diógenes Vinicius dies in a fatal boating accident, prompting heartbreaking tributes and widow statements.
+  - Angle: Diógenes Vinicius, Santos keeper, dies in boat accident · Show: family photos and rescue search · Next: Police investigation findings
+  - 92 outlets · first report 45 h ago · YT best: E! News 212K in 22.9h · [news](https://news.google.com/rss/articles/CBMirAFBVV95cUxNUFI4NWk1NUd2dy00QkJTbGptUVhfTk10eXowX1BPaHNsTk5sandjTVQ1LXJpbW1wUkZ2SUZDV2liYTdnNWlCcUZ3eC05MVdsNnJrSjkwR1Y3OG5yb0NDOFZCcmRVdVRTS0c2X3F5YlIydFMzWWM5RDR6dUtGazRJZEY1aHhPX3pTeEdsT08wNER0dEdHU2l6bFg3dXBfaU9ucUVydWxxUHNpemtT?oc=5)
 - **80** 📹 **Brazil boat accident** — Santos goalkeeper Diógenes Vinicius, his mother, and his son died in a boat capsizing in Brazil.
   - Angle: Santos goalkeeper Diógenes Vinicius dies in tragic boat accident · Show: aftermath footage
-  - 56 outlets · first report 41 h ago · YT best: CAH NDESO99  1.0M in 24h · [news](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTUlmZm5HSF9ndXFqS3g2bjhuc2dyS184eWhDYUU2ZlNLT3Z6OGZuekI5RG1GT0NYUF9DQkxIeERadDQ1a0N0VGRJY1pkVjF4NmFPSlV2cHJwU0lzRGZQRENtZW1XcUJRQUZoZ29UUF9VWV9YVHlSZ25PanVsUWFrbk5vcndyWDhpdUh2akxlQ2RITU9hekQzOFBmUDN2dWVjdlQxQS03YVVwZw?oc=5)
+  - 56 outlets · first report 42 h ago · YT best: CAH NDESO99  1.0M in 24h · [news](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTUlmZm5HSF9ndXFqS3g2bjhuc2dyS184eWhDYUU2ZlNLT3Z6OGZuekI5RG1GT0NYUF9DQkxIeERadDQ1a0N0VGRJY1pkVjF4NmFPSlV2cHJwU0lzRGZQRENtZW1XcUJRQUZoZ29UUF9VWV9YVHlSZ25PanVsUWFrbk5vcndyWDhpdUh2akxlQ2RITU9hekQzOFBmUDN2dWVjdlQxQS03YVVwZw?oc=5)
 - **80** 🎥 **Diogenes Vinicius boat tragedy** — Soccer star Diogenes Vinicius died in a boat accident while attempting to save his 11-month-old son.
   - Angle: Harrowing details emerge in death of soccer star Diogenes Vinicius · Show: photos of victim · Next: official investigation report
   - 18 outlets · first report 33 h ago · YT best: E! News 215K in 23.4h · [news](https://news.google.com/rss/articles/CBMiO0FVX3lxTE1FampCcXZQN05SenhRNlNfazFXUng1RjNCZHZtcUc2TTVYbFE4eHlVV2JEeWF3ZzQ2ajBz?oc=5)
@@ -170,16 +170,16 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 5 outlets · first report 25 h ago · YT best: KHOU 11 3K in 7h · [news](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVEVQTWpva0gzQy12Z2Vyd0FmcFZnWUJZN2dVWWFLSlRCbDhoeXVhRkp1N3FDNmtaOHpxeUVYY0dudHF2emhjSnQzZ2F5T0dKWFZpV240YzVYcGhuNkpHWXZYaXRUb3ZfdHpMeHhkTVZOMnp3ZEQzMmtMY2FRYi11TFRMa0w1eHRmYkdOWjkzMjF6OXVXNG5md2JmRkNyNm04ZGl5ck1ZbU1WVU96X2lKLUFJUnFuR2Z4SDlJSHVhWGV2UQ?oc=5)
 - **72** 🇺🇸 🎥 **Kurten Texas oil tank explosion** — Crude oil tanks exploded in Kurten, Texas, destroying four structures and prompting evacuations.
   - Angle: Crude oil tanks explode in Kurten, Texas, destroying 4 structures · Show: fire and smoke footage
-  - 2 outlets · first report 16 h ago · YT best: Zach Bitango 27K in 11h · [news](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcmlpdk5ncFQ1T01nT2ItWTRvNWZjeUw2NjBBLWpuMmRhY1lMLUxjMjljekkxY0pqa2dIT3pXdWY4Zy04VzdMNXhwZ1BaRWNZZzFRdkViRFNEOVd0WWNiZnVtLWRoWXVHbFdfbTB4WFJUa0dIMVBNdnI4Mm9IQkp6M1dSZzNiSEgzSV9rSTBMSll5c0JRMkN1dG1jWndvRjIxaHZuUVBiaVo?oc=5)
+  - 2 outlets · first report 17 h ago · YT best: Zach Bitango 27K in 11h · [news](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcmlpdk5ncFQ1T01nT2ItWTRvNWZjeUw2NjBBLWpuMmRhY1lMLUxjMjljekkxY0pqa2dIT3pXdWY4Zy04VzdMNXhwZ1BaRWNZZzFRdkViRFNEOVd0WWNiZnVtLWRoWXVHbFdfbTB4WFJUa0dIMVBNdnI4Mm9IQkp6M1dSZzNiSEgzSV9rSTBMSll5c0JRMkN1dG1jWndvRjIxaHZuUVBiaVo?oc=5)
 - **70** 🎥 **Leverkusen building collapse and explosion** — German police charged a resident with eight counts of murder after an explosion flattened an apartment building in Leverkusen, killing 8 people.
   - Angle: German Police Charge Man With Murder After Explosion Flattens Leverkusen Building Killing 8 · Show: rescue and debris · Next: Murder trial proceedings
-  - 21 outlets · first report 32 h ago · YT best: Emergency-Report.de 64K in 29.4h · [news](https://news.google.com/rss/articles/CBMirAFBVV95cUxPWElzZTZDOUpjc05XeXdNWXRIbWQ4T1NTMDFuUTFzRXp6X1NvblJZN1Rzck1yNm1yQUd4UWxPc19vM0lDUzQ3bG5YdkdkWXZkbUNPOWFhZFR5OFFNX0VPODlLX3YtcmhqOEFmbm45ME0wRFYtMTRIRDNDSVI4QjdUOGJoMkR5M25CMVZ5bTA1ZUJoODJ3WG5hLVNLY0habU9DXzJvREwwbUFldms5?oc=5)
+  - 21 outlets · first report 33 h ago · YT best: Emergency-Report.de 64K in 29.4h · [news](https://news.google.com/rss/articles/CBMirAFBVV95cUxPWElzZTZDOUpjc05XeXdNWXRIbWQ4T1NTMDFuUTFzRXp6X1NvblJZN1Rzck1yNm1yQUd4UWxPc19vM0lDUzQ3bG5YdkdkWXZkbUNPOWFhZFR5OFFNX0VPODlLX3YtcmhqOEFmbm45ME0wRFYtMTRIRDNDSVI4QjdUOGJoMkR5M25CMVZ5bTA1ZUJoODJ3WG5hLVNLY0habU9DXzJvREwwbUFldms5?oc=5)
 - **66** 🇺🇸 📹 **Buffalo building collapse** — Crews in Buffalo were forced to collapse a building on Franklin Street due to structural instability.
   - Angle: Crews force controlled collapse of unstable Buffalo building · Show: demolition footage · Next: official damage report
   - 7 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQY3d5ZlJPNk9yS3ZQbUd2MEtmWnVkZTBqNnlfdjVzRG02SHBqa0NNY0tOSEhrZ1JxTVFVeWVXdjZjaXVNdUgzN0pfRzNNUzgtaFV3SjV0Y3BWcjBzYVZ5dGhzLWE0MXZFMTFTOGJvUW9fWWpNM1JEeFBoZEtIanRFVk9fNHU2eE8xVWZhXzZqZEFIeUZqU1dCU1ItNm41T3JkR2VhNFYwVVFwa25zd3lETk9xQ2JNNmtqLXUxaHFIU0ZBa3VzWFUtR0YweFZhWUU0V0NV?oc=5)
 - **66** 🎥 **Leverkusen building explosion** — A 56-year-old resident has been charged with murder following an explosion that killed eight people in a Leverkusen building.
   - Angle: Resident arrested after explosion kills eight in Leverkusen building · Show: debris scene · Next: Court proceedings
-  - 94 outlets · first report 43 h ago · YT best: WELT Nachrichtensender 178K in 30.4h · [news](https://www.bbc.co.uk/news/articles/cxvggedm53j8o?at_medium=RSS&at_campaign=rss)
+  - 94 outlets · first report 44 h ago · YT best: WELT Nachrichtensender 178K in 30.4h · [news](https://www.bbc.co.uk/news/articles/cxvggedm53j8o?at_medium=RSS&at_campaign=rss)
 
 ## 🚀 SPACE (1) — [all](SPACE.md)
 - **49** 🇺🇸 **Starcloud satellite constellation approval** — The FCC has approved Starcloud's plan to launch 88,000 data center satellites into low Earth orbit.
@@ -206,35 +206,35 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 3 outlets · first report 42 h ago · [news](https://news.google.com/rss/articles/CBMi1AFBVV95cUxORzRKOXBoSXZuQnVCSlNXTlVXMVFFVGw5U0ItcUtVbWlfblQycUJYVXJEUk01QU14aGZVTDVRaTV2QTBkLVhGcGFzNDE4aUhKNGtkSFpIWDdUM01rdkxCWVpkTFF3dWwxdnd0VjNRVGhNVjRFQWZuai1tUndXa3RDMnhMaHBoeEwyTXRla2ZwOE5EaENMUW4yZ0dfSGNpbDBfUnlsVjJaZXB6YmF5U3lGX3IxUG5KaXljeWRXRVFDNzNhUFhaLTUyc1ZnOFNDclN6RnFXSw?oc=5)
 - **44** 🇺🇸 📹 **Florida bear hunt** — The 2026 Florida bear hunt has concluded with 39 bears killed on public lands.
   - Angle: Florida bear hunt ends with 39 bears killed · Show: bear hunt footage
-  - 5 outlets · first report 37 h ago · [news](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPY19VY3NDeE14MnZKaG5ETGxGQXd5eUc4MGFMSFpLWnZKMnBPdVNEck9yODhlWjZ5cS1RME1aX3ZBeldFN3k4THFCenp6VnFNNVR2SmszZkMyRko1UVBCRXBTRmZCcVJqaG1wTnlZR1FXT0k1eTY4eUxqZ202cmtVcm8tcWZQdHdpcnY3QVVSdWw3YWotU0o2b3NGQzR4NVhWUVlPb1phUlA5dFNSY3R4QjZWcFhLM0RMekoyR1M0MlNEYUpNenlkVENTYnZDb3NXeDNPQndB?oc=5)
+  - 5 outlets · first report 38 h ago · [news](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPY19VY3NDeE14MnZKaG5ETGxGQXd5eUc4MGFMSFpLWnZKMnBPdVNEck9yODhlWjZ5cS1RME1aX3ZBeldFN3k4THFCenp6VnFNNVR2SmszZkMyRko1UVBCRXBTRmZCcVJqaG1wTnlZR1FXT0k1eTY4eUxqZ202cmtVcm8tcWZQdHdpcnY3QVVSdWw3YWotU0o2b3NGQzR4NVhWUVlPb1phUlA5dFNSY3R4QjZWcFhLM0RMekoyR1M0MlNEYUpNenlkVENTYnZDb3NXeDNPQndB?oc=5)
 - **40** **Sabarimala elephant attack** — A pilgrim was killed and another injured in a wild elephant attack on a forest route near the Sabarimala temple.
   - Angle: Sabarimala pilgrim killed in wild elephant attack on forest route · Show: photos of site
-  - 24 outlets · first report 15 h ago · [news](https://news.google.com/rss/articles/CBMixwFBVV95cUxQN3ZNdWI0LVkzb3p5YjV5cFdOUkpWb25CbXBPZFlPLWxwbExMUmdjNDJFaHpnSmhQVm1TdVFGalVROGJGUnVZalRiV3VZRDJ3cGEzNldXUkRBQjQtTzBRV0RFWU1iN1J0UFdLUmpGNldaMDNKTi1wRUg1R0V3SlFJb0htaHJ5OWNmMGJqdWhBazVoSDkwTUZ3cVpiN1E1QjJ6TkFTa2ZDLVlFZ0swbXBCOE9DUGRfTS1fd2VMai1YMmZabEx1SjBv?oc=5)
+  - 24 outlets · first report 16 h ago · [news](https://news.google.com/rss/articles/CBMixwFBVV95cUxQN3ZNdWI0LVkzb3p5YjV5cFdOUkpWb25CbXBPZFlPLWxwbExMUmdjNDJFaHpnSmhQVm1TdVFGalVROGJGUnVZalRiV3VZRDJ3cGEzNldXUkRBQjQtTzBRV0RFWU1iN1J0UFdLUmpGNldaMDNKTi1wRUg1R0V3SlFJb0htaHJ5OWNmMGJqdWhBazVoSDkwTUZ3cVpiN1E1QjJ6TkFTa2ZDLVlFZ0swbXBCOE9DUGRfTS1fd2VMai1YMmZabEx1SjBv?oc=5)
 - **40** **Sabarimala pilgrim elephant attack** — A 51-year-old pilgrim was killed and another injured in a wild elephant attack near Sabarimala.
   - Angle: Sabarimala pilgrim killed in wild elephant attack while trekking forest route · Show: photos
-  - 13 outlets · first report 15 h ago · [news](https://news.google.com/rss/articles/CBMirgFBVV95cUxPNHoxUTdhWjBTUlpPRlB5YVRNaE56Y1N5NE5wNnQwWG5nSktNczVrekNKdVFPeGtkMXY3UnFmb0RGajk3ekpqX0FGTFl5eDRxNERMcGFsY3pVOHI0UnB3MXZNNjd0MEZ1NWZEX1N5QkF0NjY4TU0tdG1mVnlGVjJtYllIVy0yLWJHcEYwN3hmdzJsLXRXNlIxYnZzbFh0RFFJTzh3ak91Z2hCdkdId2fSAbsBQVVfeXFMTnN2ZW9iMjU1N0wybVZoWS1IVk8wRERGTnBmYkw1elVwbFdJOHI3SjBvM1R4U19wdV9adnIxbF9MbFFQa1MtWnhCLWsxTnpoMk1hTVp4aDZnT0Jfb0Q1MDJBeUdvVFotUk50dEdXUU4tOHIzNFIzTXhfVnV3SXJtTHQzTXAxTTlic1lRN3NvMF9wVzZScEJXY0t6THNjZjJGT3JyeUNNcmdEdWJjdFdfU1FOZmg1VU9FaHJwNA?oc=5)
+  - 13 outlets · first report 16 h ago · [news](https://news.google.com/rss/articles/CBMirgFBVV95cUxPNHoxUTdhWjBTUlpPRlB5YVRNaE56Y1N5NE5wNnQwWG5nSktNczVrekNKdVFPeGtkMXY3UnFmb0RGajk3ekpqX0FGTFl5eDRxNERMcGFsY3pVOHI0UnB3MXZNNjd0MEZ1NWZEX1N5QkF0NjY4TU0tdG1mVnlGVjJtYllIVy0yLWJHcEYwN3hmdzJsLXRXNlIxYnZzbFh0RFFJTzh3ak91Z2hCdkdId2fSAbsBQVVfeXFMTnN2ZW9iMjU1N0wybVZoWS1IVk8wRERGTnBmYkw1elVwbFdJOHI3SjBvM1R4U19wdV9adnIxbF9MbFFQa1MtWnhCLWsxTnpoMk1hTVp4aDZnT0Jfb0Q1MDJBeUdvVFotUk50dEdXUU4tOHIzNFIzTXhfVnV3SXJtTHQzTXAxTTlic1lRN3NvMF9wVzZScEJXY0t6THNjZjJGT3JyeUNNcmdEdWJjdFdfU1FOZmg1VU9FaHJwNA?oc=5)
 
 ## 🧗 SURVIVAL (11) — [all](SURVIVAL.md)
 - **62** 🇺🇸 🎥 **Everglades kayaker rescue** — A Florida rescue team successfully hoisted two kayakers to safety after they became separated from their group in the Everglades.
   - Angle: Florida rescue team hoists two kayakers to safety in Everglades · Show: helicopter rescue
-  - 4 outlets · first report 35 h ago · YT best: Siren Select 603 in 20.9h · [news](https://news.google.com/rss/articles/CBMif0FVX3lxTE92YldMMGFDbmFHLVpyQThOQVhoTHZUN2V4SndfYVVkT0pGNzRXLVFNOWFGNU9IYlhsNmpGd2NVYmcyY1REcGdtdmc0ZDNVc0docktnUmtDYWdGd2dlOEVodDNGMDNWOXA5ci0wRVhxLU94aEFwSy1zVXhhYVdDdmM?oc=5)
+  - 4 outlets · first report 36 h ago · YT best: Siren Select 603 in 20.9h · [news](https://news.google.com/rss/articles/CBMif0FVX3lxTE92YldMMGFDbmFHLVpyQThOQVhoTHZUN2V4SndfYVVkT0pGNzRXLVFNOWFGNU9IYlhsNmpGd2NVYmcyY1REcGdtdmc0ZDNVc0docktnUmtDYWdGd2dlOEVodDNGMDNWOXA5ci0wRVhxLU94aEFwSy1zVXhhYVdDdmM?oc=5)
 - **56** 🇺🇸 📹 **American teen mountain rescue** — Three Royal Marines rescued an American teenager trapped on a mountain in Wales after hearing cries for help.
   - Angle: Royal Marines rescue delirious American teen trapped on Welsh mountain · Show: mountain rescue
   - 7 outlets · first report 37 h ago · [news](https://news.google.com/rss/articles/CBMiW0FVX3lxTE02Qy02OGRydmVuVkR6X2dxQ0gwTWxCNkMxc192aGVJemhCZ1RSSDBna3ZsYVQ1VUxCcF9zMExXNGxtcXBiREZfYUl5M2lGSlJIZVhyR1lmTWY2enM?oc=5)
 - **56** 🇺🇸 🎥 **Everglades kayak rescue** — A Florida rescue team successfully hoisted two kayakers to safety after they were separated in the Everglades.
   - Angle: Florida rescue team hoists kayakers to safety in Everglades · Show: rescue footage
-  - 4 outlets · first report 35 h ago · [news](https://news.google.com/rss/articles/CBMif0FVX3lxTE92YldMMGFDbmFHLVpyQThOQVhoTHZUN2V4SndfYVVkT0pGNzRXLVFNOWFGNU9IYlhsNmpGd2NVYmcyY1REcGdtdmc0ZDNVc0docktnUmtDYWdGd2dlOEVodDNGMDNWOXA5ci0wRVhxLU94aEFwSy1zVXhhYVdDdmM?oc=5)
-- **56** 🇺🇸 📹 **Kayak sea rescue** — A father and his three children were rescued after their kayaks capsized and were washed out to sea.
-  - Angle: Dad and Three Kids Rescued After Kayaks Wash Out to Sea · Show: rescue footage
-  - 3 outlets · first report 41 h ago · [news](https://news.google.com/rss/articles/CBMi-gFBVV95cUxPSGZBbU1hcElXazhzZ0hieElMa2lLcXZUbkI1QWR3S0tnWEpMNHpMZGlLZkVyLXpfdl9qTl9PQVlYNHNKZnZvRjl2OVJ1bEUwb3dSbE1VMG1mSDNQZHkyY2NNcmxTeGFMdlVwbUNHOTVIR1IxMEwtWDBkdTYyZHR5RkNRYUVaX01sNWVzS0FoREVuSzhYNmxLbTN5MDlSaTFMclo5Y1p6WFV3bGNtbW1DYW9RMzA3TFEtaXdJMjVEMlhBVG1jNGZtNFNPQzBVWm5vaVJqYllzZGRQanpxdUxMYTJqU0tNUUVfZjNrZUpyMlNnc1dQaWNoVGVR?oc=5)
+  - 4 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMif0FVX3lxTE92YldMMGFDbmFHLVpyQThOQVhoTHZUN2V4SndfYVVkT0pGNzRXLVFNOWFGNU9IYlhsNmpGd2NVYmcyY1REcGdtdmc0ZDNVc0docktnUmtDYWdGd2dlOEVodDNGMDNWOXA5ci0wRVhxLU94aEFwSy1zVXhhYVdDdmM?oc=5)
 - **56** 🇺🇸 📹 **Mountain rescue** — Off-duty Royal Marines rescued an American teenager trapped on a mountain in Wales.
   - Angle: Royal Marines rescue American teen trapped on Welsh mountain · Show: mountain rescue footage
   - 6 outlets · first report 37 h ago · [news](https://news.google.com/rss/articles/CBMixAFBVV95cUxNYzQ4aTdiUXc0QkZLMXNMWUVLU3AyTE1TaEt6dFRFeDc2MVdtNG5RUzJBc1V4ZTRfTFNCcnNsckNINDdrdmVSNTVlQXlMV1lZdTBrRE44MldrbnNkbVZ2ZHhsTTMzUXNrLXUyNFlPWk91V1BCTU91VmFhV3ZzRXU5bktYWTB1YUFUV204emozbEJacG5ELVRGMWNtdDhvVlhuWGhUOXhjU252NjJfYXJSTEFGUUY3RGhnMWVBSml3Vjl1TTY3?oc=5)
+- **56** 🇺🇸 📹 **American teen rescue Wales** — Off-duty Royal Marines rescued an American teenager who was trapped and delirious on a mountain in Snowdonia, Wales.
+  - Angle: Royal Marines rescue American teenager trapped on Welsh mountain · Show: rescue footage
+  - 7 outlets · first report 37 h ago · [news](https://news.google.com/rss/articles/CBMixAFBVV95cUxNYzQ4aTdiUXc0QkZLMXNMWUVLU3AyTE1TaEt6dFRFeDc2MVdtNG5RUzJBc1V4ZTRfTFNCcnNsckNINDdrdmVSNTVlQXlMV1lZdTBrRE44MldrbnNkbVZ2ZHhsTTMzUXNrLXUyNFlPWk91V1BCTU91VmFhV3ZzRXU5bktYWTB1YUFUV204emozbEJacG5ELVRGMWNtdDhvVlhuWGhUOXhjU252NjJfYXJSTEFGUUY3RGhnMWVBSml3Vjl1TTY3?oc=5)
 
 ## 💻 TECH (12) — [all](TECH.md)
 - **61** 🇺🇸 **Virginia cyber emergency** — Virginia has declared a state of emergency following a series of AI-fueled cyberattacks on state agencies.
   - Angle: Virginia declares state of emergency over AI-powered cyberattacks · Show: governor press conference · Next: investigation findings
-  - 40 outlets · first report 23 h ago · [news](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNUEdJc3JaSWhXWnk5MWIzOTVMUU5YSFhkdVFERmxlRW5TWXBsRVFKaGlHam84U081U0QybUhIc3FRTFdCNXB3dTYxUUNpNC1UdlcyRV9yUTRYanNVT0ozUnN5T0dXbXNaSi1UTzNHZVFsQWNFY19qOUtKakdRdDNlbUIybnNDMVg5MDk2WHU3YnAtZVQtT1pvTlNKT05veWFlcnp1b1BDRl9lYlhGZkdmbXNsWVloTERzc1F1N3lEc19pbC1XbHZPMTQ5QllmNi1mb3oxMmluOGpGcjd5eWYyWmZnYS1YdDNPcjBDV1dsaFhwQk1JR3F3al9oLUd4QQ?oc=5)
+  - 40 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNUEdJc3JaSWhXWnk5MWIzOTVMUU5YSFhkdVFERmxlRW5TWXBsRVFKaGlHam84U081U0QybUhIc3FRTFdCNXB3dTYxUUNpNC1UdlcyRV9yUTRYanNVT0ozUnN5T0dXbXNaSi1UTzNHZVFsQWNFY19qOUtKakdRdDNlbUIybnNDMVg5MDk2WHU3YnAtZVQtT1pvTlNKT05veWFlcnp1b1BDRl9lYlhGZkdmbXNsWVloTERzc1F1N3lEc19pbC1XbHZPMTQ5QllmNi1mb3oxMmluOGpGcjd5eWYyWmZnYS1YdDNPcjBDV1dsaFhwQk1JR3F3al9oLUd4QQ?oc=5)
 - **53** **France ID agency data breach** — France has suspended online ID services after a data breach reportedly exposed 120 million driver's license records.
   - Angle: France shuts down ID portal after massive data breach · Show: website error screen · Next: service restoration
   - 18 outlets · first report 15 h ago · [news](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQS3J0MXJjSWF2OTZYaU5rdDlscU1iLU9lajh6dUZmbzlPbnd1cVFiNTVaR0NYYTZaOVp4aVRwOUliUTBvUDc2aG5NdGZubWdRREYzUGRsa1B3LWQxd0NZZ1pBVVB2VldGTElOUU1qS0VwYmdVR0RNM1RkYTRjVDc5RXpTWGptc2tuTFpYQnh3bDNZNDNDZGt4blR0NG9DamJQZUk1dGtQbEJ5UQ?oc=5)
@@ -263,7 +263,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 7 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMihAFBVV95cUxOdWs3d2l2b1RwUkk2WFpjZUNjSGg5R24tRjRLTVltR2taeFFvLUF2dkxtNDJrbExHVU5JYzlsc0tGanZ1ZUNTTEN3alR4SVVMbXNMZGsyeGtpRjZtc1ZyUS1FWWs5Unl2OHc5cEpCdy1qZ0VnR201YkZqRldtdE50bWgtQko?oc=5)
 - **45** 🇺🇸 **Arkansas bird flu outbreak** — Highly contagious bird flu has been confirmed in Independence and Arkansas counties.
   - Angle: Highly contagious bird flu confirmed in two Arkansas counties · Show: none · Next: CDC update
-  - 4 outlets · first report 5 h ago · [news](https://news.google.com/rss/articles/CBMimwFBVV95cUxNcHJ5WGE5cDZnY0hNdmtfSDBnN2V0UW5TNzNrX2NqZHlXM2d4dm9ETDdJN2pOYzlpRk9DQW1lREtuVlQ4MC14TjI1MmtfYjVSTDU4dG5WdEYxYko4Z2xwU1FiSERuUlFtVVlzMGNqcEVOcTNuc21uODg5ZU0zdEZoS3Zlay1NRVV5ZUpySEo1d2g1QjNrNWdyVnNzOA?oc=5)
+  - 4 outlets · first report 6 h ago · [news](https://news.google.com/rss/articles/CBMimwFBVV95cUxNcHJ5WGE5cDZnY0hNdmtfSDBnN2V0UW5TNzNrX2NqZHlXM2d4dm9ETDdJN2pOYzlpRk9DQW1lREtuVlQ4MC14TjI1MmtfYjVSTDU4dG5WdEYxYko4Z2xwU1FiSERuUlFtVVlzMGNqcEVOcTNuc21uODg5ZU0zdEZoS3Zlay1NRVV5ZUpySEo1d2g1QjNrNWdyVnNzOA?oc=5)
 
 ## 💰 MONEY (1) — [all](MONEY.md)
 - **47** 🇺🇸 **Hyundai and Kia engine fire settlement** — Hyundai and Kia have agreed to an $80 million settlement over engine fire risks.
@@ -278,4 +278,4 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 ## 📰 OTHER (1) — [all](OTHER.md)
 - **83** 🇺🇸 **Jeffrey Epstein Zorro Ranch report** — New Mexico Truth Commission releases investigative report on Jeffrey Epstein's Zorro Ranch.
   - Angle: New Mexico Truth Commission releases report on Epstein's Zorro Ranch · Show: report documents · Next: further investigation findings
-  - 0 outlets · first report 25 h ago · YT best: WHAS11 25K in 10.3h · [news](https://youtu.be/tabbQosJHeY)
+  - 0 outlets · first report 26 h ago · YT best: WHAS11 25K in 10.3h · [news](https://youtu.be/tabbQosJHeY)

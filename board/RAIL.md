@@ -1,4 +1,4 @@
-# News board — Fri 01 Jan 01:38 Vilnius
+# News board — Fri 01 Jan 02:07 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -17,7 +17,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 10 outlets · first report 43 h ago · [news](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBMcGs3ZFFZNUIzX2pBTWxZMU9PSlJpdnM4V0lKU1A3OFRCRjF1Vlh4R0ZlaDhiSFZacWYyZXRzNm1YM3pQQ2IxTkJjS2NjMlhFajktbFBoQ1dQNGF2WTRfNHlDeFjSAWpBVV95cUxNNm5GbHhrOFIydTFzZm1meEZFbXUzQ01fMW42VW5KcUxxdEl4VWF1UEFuS21UbGxzTDlHODFhQzhaN3NmZl93cUVJRXhmam5kZXlnY1h0VjRNNThKMEZVRVk4NEZoUHFma0h3?oc=5)
 - **48** 🇺🇸 📹 **North Memphis train derailment** — A freight train derailed in North Memphis near Chelsea Avenue with no injuries reported.
   - Angle: Freight train derails in North Memphis, no injuries reported · Show: derailment aftermath · Next: NTSB preliminary report
-  - 3 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYjQ2cjhsUjhUZVM1R1FYZ0lhemZXOGJPT0haSVNaeXhkUDBmQnJCT0d0Zkg4UDMwX3J0cjlNQVNJYkVUZVZweWhlSk5Rdl90dVBwdVZSVy1vNTNtZlFxYWJ5NHFXSXR5WjNLU0lTMkNSSGtnMGhGT3VTb0JTc3RrSzJyMzNBYlY0UzFhVzZJUWItckxqVzcwa0xxamcwTW1IWU1tdlcxcWVVMEFtR0ZEcnFmMEVWQzcyRjJR?oc=5)
+  - 3 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYjQ2cjhsUjhUZVM1R1FYZ0lhemZXOGJPT0haSVNaeXhkUDBmQnJCT0d0Zkg4UDMwX3J0cjlNQVNJYkVUZVZweWhlSk5Rdl90dVBwdVZSVy1vNTNtZlFxYWJ5NHFXSXR5WjNLU0lTMkNSSGtnMGhGT3VTb0JTc3RrSzJyMzNBYlY0UzFhVzZJUWItckxqVzcwa0xxamcwTW1IWU1tdlcxcWVVMEFtR0ZEcnFmMEVWQzcyRjJR?oc=5)
 - **46** 🇺🇸 📹 **North Georgia train derailment** — A train derailed in North Georgia with no injuries reported, according to local authorities.
   - Angle: Train derails in North Georgia; no injuries reported · Show: derailment site footage
-  - 6 outlets · first report 43 h ago · [news](https://news.google.com/rss/articles/CBMinAFBVV95cUxNTFBZM1plX1QyZGp5X0g1cDE5YlMwejFoQ3ZZYkZiOVdPSVg0N2dBNDBtbDNJWXJ6cDl4TFpaalJxZm44VHpMUHJVNWMwOTFpWEw5RGpUNk4xRmxmdG1uRlBoRnhoNmVrOGQ3YWtGSWZWbG5uNWh2T2xGSV9pajdIV3VsRzBob2hDbjFKcDFhUHJHdkFCZm5vbkwyemTSAbABQVVfeXFMTW9RNm1LWEZNcHBPQk5Idm5ZU1VUR0JFR3I2ZW1PdTRiSmVmU0l5bGl2TkNzcy1hTXptREFTYmhkQk4ybkZBNUdSbTRRN0p2ZDJ4X0hFM3BtQVFWWFlXUzZSV1FlcXA2em1BRG01Z1pZVGkwLWZScnZjOU1peEhWUktBQzM4aDY3ZVZhSmJPY0tWWTI3Z290djRheDJCQXRybmZ1SkNaOUx5b0c4dnMtYVY?oc=5)
+  - 6 outlets · first report 44 h ago · [news](https://news.google.com/rss/articles/CBMinAFBVV95cUxNTFBZM1plX1QyZGp5X0g1cDE5YlMwejFoQ3ZZYkZiOVdPSVg0N2dBNDBtbDNJWXJ6cDl4TFpaalJxZm44VHpMUHJVNWMwOTFpWEw5RGpUNk4xRmxmdG1uRlBoRnhoNmVrOGQ3YWtGSWZWbG5uNWh2T2xGSV9pajdIV3VsRzBob2hDbjFKcDFhUHJHdkFCZm5vbkwyemTSAbABQVVfeXFMTW9RNm1LWEZNcHBPQk5Idm5ZU1VUR0JFR3I2ZW1PdTRiSmVmU0l5bGl2TkNzcy1hTXptREFTYmhkQk4ybkZBNUdSbTRRN0p2ZDJ4X0hFM3BtQVFWWFlXUzZSV1FlcXA2em1BRG01Z1pZVGkwLWZScnZjOU1peEhWUktBQzM4aDY3ZVZhSmJPY0tWWTI3Z290djRheDJCQXRybmZ1SkNaOUx5b0c4dnMtYVY?oc=5)

@@ -1,5 +1,5 @@
 {
- "ai_calls": 23,
+ "ai_calls": 29,
  "alerts": [],
  "blocked": [
   {
@@ -26,6 +26,21 @@
    "conf": 90,
    "reason": "Hostage situation involving an armed separatist group (KNF) in Bangladesh.",
    "title": "BGB making all-out efforts to rescue three hostages held by KNF: DG"
+  },
+  {
+   "conf": 100,
+   "reason": "US military strikes on Cuba",
+   "title": "Former Canadian diplomats challenge Trump’s justification for U.S. strikes on Cuba"
+  },
+  {
+   "conf": 100,
+   "reason": "Ongoing war in Ukraine",
+   "title": "Latest news on the war in Ukraine. Ukrainian attack in the Kursk region leaves 18 dead and 40 injured. New Year’s Eve ceasefire begins"
+  },
+  {
+   "conf": 100,
+   "reason": "US Navy operations in a conflict zone",
+   "title": "13th MEU | MARCENT Visits USS Makin Island on Christmas [Image 26 of 34]"
   }
  ],
  "items": [
@@ -308,6 +323,97 @@
    "story": "environmental-pollution-report",
    "title": "Coast Guard removes potential pollutants from schooner that sank off Rockland during nor’easter",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "none",
+   "title": "Collapsing house on Franklin Street demolished",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "schooner-roseway-water-ingress",
+   "title": "Pollution cleanup complete after historic schooner Roseway grounds in Rockland Harbor",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "local-fire-accident",
+   "title": "Man found dead in east Phoenix fiery home",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "nsib-accident-reports-2026",
+   "title": "80333.aspx",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "coast-guard-rescue-operation",
+   "title": "A Whistle Helps Save Two Kayakers Lost In The Florida Everglades",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "highway-accident",
+   "title": "Off-duty DeSoto firefighter killed in rollover crash in Dallas",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "christmas-eve-storm-prep",
+   "title": "Massive winter storm drenches Southern California and blizzard conditions hit the mountains",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "local-fire-accident",
+   "title": "Police investigate suspicious fire at trucking yard in Vaughan",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "history-trivia-list",
+   "title": "Clint Eastwood's Daughter Francesca Shares Last Photo She Took Of Him",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 70,
+   "story": "brazil-fishing-ship-sinks",
+   "title": "\"I begged him and he didn't go back\": Santos goalkeeper's wife recounts painful details of tragic accident",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 70,
+   "story": "brazil-fishing-ship-sinks",
+   "title": "Diogenes Vinicius’ Widow Breaks Her Silence — Claims Boat Captain Left The Scene of Deadly Accident Despite Her Pleading for Help",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 70,
+   "story": "brazil-fishing-ship-sinks",
+   "title": "Brazilian footballer Diogenes dies in boat accident with mother and young child",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 70,
+   "story": "brazil-fishing-ship-sinks",
+   "title": "Santos Goalkeeper Diogenes Vinicius, 25, Dies in Brazil Boat Accident Alongside Baby Son and Family Members",
+   "us": false
   }
  ],
  "morning_sent": false,
