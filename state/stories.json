@@ -3060,24 +3060,24 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-31T17:28:36+00:00",
+  "brk_at": "2027-01-01T01:15:08+00:00",
   "brk_score": 65,
   "eff": 58,
   "first_seen": "2026-12-24T05:32:48+00:00",
   "headlines": [
-   "Over 3,500 Pounds Of Cocaine Seized, 4 Detained From Suspected Smuggling Vessel",
    "Coast Guard seizes boat carrying drugs",
    "Yemeni nationals arrested after boat carrying narcotics seized off Dhofar",
    "Yemeni Nationals arrested in Dhofar with boat carrying drugs",
    "More than 76 pounds of suspected marijuana, $66K seized in Baton Rouge drug investigation",
-   "Spanish Authorities Seize Cocaine Hidden in Banana Boxes at Málaga Port"
+   "Spanish Authorities Seize Cocaine Hidden in Banana Boxes at Málaga Port",
+   "US helps Guyana disrupt major cocaine trafficking operation"
   ],
   "hot": null,
-  "last_seen": "2026-12-31T20:13:38+00:00",
+  "last_seen": "2027-01-01T01:15:08+00:00",
   "latest": {
-   "link": "https://maritime-executive.com/article/spanish-authorities-seize-cocaine-hidden-in-banana-boxes-at-malaga-port",
-   "published": "2026-12-31T19:44:00+00:00",
-   "title": "Spanish Authorities Seize Cocaine Hidden in Banana Boxes at Málaga Port"
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcVN3UlZlUkttSFBpcEx4TkdGQTkyYjgyeU5yVjVtM25PRk8tRDViNGFIWl8wZV8zQ1hQamtCWjF1SEpQTmFfSENfTHNyWGNVWWNBS1VNMW1jSEVaTWFQUlJXbkJ5di1NeFlySmlRVl9STzN0TUdtV0NRbFFjWVh6YXBoSExvdEUzcWh0cmJsUDlkbEx1Znl3MFd0b2RCdw?oc=5",
+   "published": "2026-12-31T22:49:03+00:00",
+   "title": "US helps Guyana disrupt major cocaine trafficking operation"
   },
   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOYlNwNWVkZkVJam96Mi1Ld3ZYWnlCWFZBRFc3NERBbVpyOFFaZVhCMmxDTVFzQVdxOS1sbmRMRkd0Ri1KbU5YcjRzbm9ZZ1o2eUlIUm9TQnRUWkltUkVJRV9ZN1dHLWRYbU9ZOHpwYnN0d1pHbm5LRE9WOUliV2pJeEpDTFFpMzVnZ3NBSEFJajk5VzIwbTlJTHh6VFJHSTJnaXMyU2NaR1dHWW84MGNrcE8xa1Q2dFJrM3hOTmdBOWx5elNXZ215dUI0Qk5NVDTSAdQBQVVfeXFMTk1ielBSTk1WSWEySUJ3bE5FUXUwOEhWc3FVbkU2ZHRSTWNESlh5clFDdzBENVFXOGpkX1VTRWhSWGNlT1Rzc1Z6M1BCcWRza2xfZlREQmp4c0NVMDF4OE1TbEVXZk1QYm44RzJLdFpGUTJ0WEZ6Z2lTR0NmUWV0VXpRbjBIUENtUHlmXzYwcFRQdHNnWnJzWkk2d0R2MmVCNTlwU2N3OERySTN4X05Zd0Q3aXplOVVGZEpkNnRyLXRiRldsamtKbVBQLTcxWm1rY2VCYWk?oc=5",
   "names": [
@@ -3091,11 +3091,6 @@
     "trade": false
    },
    {
-    "published": "2026-12-31T11:15:45+00:00",
-    "source": "Muscat Daily",
-    "trade": false
-   },
-   {
     "published": "2026-12-31T18:52:02+00:00",
     "source": "NewsBreak: Local News & Alerts",
     "trade": false
@@ -3104,6 +3099,11 @@
     "published": "2026-12-31T19:44:00+00:00",
     "source": "The Maritime Executive",
     "trade": true
+   },
+   {
+    "published": "2026-12-31T22:49:03+00:00",
+    "source": "Demerara Waves Online News- Guyana",
+    "trade": false
    }
   ],
   "score": 65,
@@ -3141,7 +3141,8 @@
    "Shockya",
    "AOL.ca",
    "Times of Oman",
-   "Muscat Daily"
+   "Muscat Daily",
+   "Demerara Waves Online News- Guyana"
   ],
   "title": "Mexico seizes massive amount of cocaine in Pacific as Sheinbaum steps up crackdown",
   "topic": "Maritime drug seizure",

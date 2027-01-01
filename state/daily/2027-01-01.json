@@ -1,5 +1,5 @@
 {
- "ai_calls": 41,
+ "ai_calls": 42,
  "alerts": [],
  "blocked": [
   {
@@ -41,6 +41,11 @@
    "conf": 100,
    "reason": "US Navy operations in a conflict zone",
    "title": "13th MEU | MARCENT Visits USS Makin Island on Christmas [Image 26 of 34]"
+  },
+  {
+   "conf": 100,
+   "reason": "Direct report of military strikes and damage to industrial infrastructure.",
+   "title": "Military industrial complex damaged after US strikes, Cuban TV shows"
   }
  ],
  "items": [
@@ -546,6 +551,13 @@
    "score": 55,
    "story": "cruise-ship-new-year-gathering",
    "title": "Photos: Nine Cruise Ships Ring in 2027 in Funchal",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "drug-seizure-vessel",
+   "title": "US helps Guyana disrupt major cocaine trafficking operation",
    "us": true
   }
  ],
