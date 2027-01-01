@@ -1,5 +1,5 @@
 {
- "ai_calls": 107,
+ "ai_calls": 108,
  "alerts": [],
  "blocked": [
   {
@@ -1056,6 +1056,20 @@
    "score": 60,
    "story": "french-navy-narco-sub",
    "title": "Massive cocaine haul seized in French Navy's largest operation of the year",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "environmental-pollution-report",
+   "title": "Report: Crawling Across White Sand in a Snowstorm, the Fight Against Oil Continues on New Year's Day",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "none",
+   "title": "Week in wildlife: Rare white humpback whale, courting flamingos and a hungry fox",
    "us": false
   }
  ],
