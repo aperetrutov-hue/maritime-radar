@@ -181,27 +181,27 @@
   "eff": 50,
   "first_seen": "2026-12-27T21:12:38+00:00",
   "headlines": [
-   "Archaeologists at the Alhambra followed pencil lines on a 1924 plan to the Cerro del Sol and found a possible Nasrid palace of about 41 by 12 meters, built around a sunken garden",
    "Waves Dig Up Hoi An’s Wooden ‘Ghost Ship’ Before Vietnam Can Lift It",
    "Hoi An’s ‘Ghost Ship’ Resurfaces as Experts Split on How to Save It",
    "Finds from Japanese ‘hell ship’ in PH offer clues to missing POWs",
    "Nearly 150-Year-Old Shipwreck Found With Its Masts and Rigging Still Intact",
-   "Why They Don't Want You to See the MS Estonia Wreck"
+   "Why They Don't Want You to See the MS Estonia Wreck",
+   "MoD urged to recover HMS Victory's dead before salvaging the wreck"
   ],
   "hot": null,
-  "last_seen": "2026-12-31T15:02:44+00:00",
+  "last_seen": "2027-01-01T01:05:09+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1JeDF5eHJ0bTZHSmxlUjdWaDhlVW1uTkpzVFZMb2RRTjl4cFVBOXgzbHVFZWFoY1ZUZW5sa2hiOWctWEVvR2pyTDluMkN5aFZmZGpPOUdFUWZLMUZ5?oc=5",
-   "published": "2026-12-31T12:17:08+00:00",
-   "title": "Why They Don't Want You to See the MS Estonia Wreck"
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQUczejhiMHJNcmk1WUlQZkZYby0wdHhIWE9tNnhHd1FPTmJlVUdqVXQ5c2lURkVQeUhJdFJ1SDZpV3FXSml4Snl1MkFQTWFvWWNIUjllSWsyazBPeWtYLU5zeXRJZHJ4RmMxSFYzdTZjSFRtMVRBUkxVU3dGQmdYS21najk3cnhvTjRsaE5JR3B0UlRXSTcw?oc=5",
+   "published": "2027-01-01T00:48:00+00:00",
+   "title": "MoD urged to recover HMS Victory's dead before salvaging the wreck"
   },
   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRnRKSmY1eTBNNFNQSzRHQkNDQUdCMHlqcEoxbTVEYWUyWGd3elZ6a1dMbTQ2Ym04dWU5Z0hTczk1V2xiVjJhdXNSZFB3eUxGMHhoNFQ1TWJYQkpUUzhTQ0JjYkdITmFlS193WF9hYS1GUGtFckVqN3gwY2Nfd1dSZnhiNFFCN2t6YUZtVXc3b1JvcllPRjlGUmhZYXBnakdXSmRQSzNUQlI4M3Y1MkYwcXlDTEF0a0xiRFE?oc=5",
   "names": [],
   "one_line": "Heavy waves in Hoi An have exposed the remains of a centuries-old shipwreck.",
   "recent": [
    {
-    "published": "2026-12-31T12:17:08+00:00",
-    "source": "YouTube",
+    "published": "2027-01-01T00:48:00+00:00",
+    "source": "Daily Mail",
     "trade": false
    }
   ],
@@ -215,7 +215,8 @@
    "Wood Central",
    "Inquirer.net",
    "NewsBreak: Local News & Alerts",
-   "YouTube"
+   "YouTube",
+   "Daily Mail"
   ],
   "title": "Heavy waves expose centuries-old shipwreck in Hoi An",
   "topic": "Ancient shipwreck discovery",
@@ -2772,32 +2773,30 @@
  "cruise-ship-new-year-gathering": {
   "alerted": null,
   "big_sent": false,
-  "breaking": false,
+  "breaking": true,
+  "brk_at": "2027-01-01T01:05:09+00:00",
+  "brk_score": 55,
   "first_seen": "2026-12-31T10:59:04+00:00",
   "headlines": [
    "Nine Cruise Ships to Gather in Funchal to Welcome 2027",
    "Marella Cruises to celebrate New Year 2027 across 5 ships with 8,500 Champagne glasses",
-   "Hong Kong: Three Cruise Ships on New Year’s Eve for First Time"
+   "Hong Kong: Three Cruise Ships on New Year’s Eve for First Time",
+   "Photos: Nine Cruise Ships Ring in 2027 in Funchal"
   ],
   "hot": null,
-  "last_seen": "2026-12-31T20:13:38+00:00",
+  "last_seen": "2027-01-01T01:05:09+00:00",
   "latest": {
-   "link": "https://cruiseindustrynews.com/cruise-news/2026/12/hong-kong-three-cruise-ships-on-new-years-eve-for-first-time/",
-   "published": "2026-12-31T20:09:13+00:00",
-   "title": "Hong Kong: Three Cruise Ships on New Year’s Eve for First Time"
+   "link": "https://cruiseindustrynews.com/cruise-news/2026/12/photos-nine-cruise-ships-ring-in-2027-in-funchal/",
+   "published": "2027-01-01T01:00:09+00:00",
+   "title": "Photos: Nine Cruise Ships Ring in 2027 in Funchal"
   },
-  "link": "https://cruiseindustrynews.com/cruise-news/2026/12/nine-cruise-ships-to-gather-in-funchal-to-welcome-2027/",
+  "link": "https://cruiseindustrynews.com/cruise-news/2026/12/photos-nine-cruise-ships-ring-in-2027-in-funchal/",
   "names": [
    "Adora Flora City",
    "Celebrity Solstice"
   ],
-  "one_line": "Nine cruise ships are gathering in Funchal to celebrate the arrival of 2027 with a fireworks display.",
+  "one_line": "Nine cruise ships gathered in Funchal, Madeira, to celebrate the arrival of 2027.",
   "recent": [
-   {
-    "published": "2026-12-31T10:32:36+00:00",
-    "source": "Cruise Industry News",
-    "trade": true
-   },
    {
     "published": "2026-12-31T14:14:00+00:00",
     "source": "CruiseMapper cruise news",
@@ -2807,14 +2806,19 @@
     "published": "2026-12-31T20:09:13+00:00",
     "source": "Cruise Industry News",
     "trade": true
+   },
+   {
+    "published": "2027-01-01T01:00:09+00:00",
+    "source": "Cruise Industry News",
+    "trade": true
    }
   ],
-  "score": 40,
+  "score": 55,
   "sources": [
    "Cruise Industry News",
    "CruiseMapper cruise news"
   ],
-  "title": "Nine Cruise Ships to Gather in Funchal to Welcome 2027",
+  "title": "Photos: Nine Cruise Ships Ring in 2027 in Funchal",
   "topic": "Cruise ship New Year gathering",
   "us": true
  },
@@ -6048,24 +6052,24 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-31T19:44:37+00:00",
-  "brk_score": 15,
+  "brk_at": "2027-01-01T01:05:09+00:00",
+  "brk_score": 20,
   "eff": 16,
   "first_seen": "2026-12-23T03:58:36+00:00",
   "headlines": [
-   "1 dead, 1 hurt after shooting outside Palm Bay nightclub, police say",
    "2 People Found Dead At Toms River Bus Terminal: Reports",
    "Man Found Shot To Death At Vallejo Apartment Complex",
    "Facebook Marketplace listing leads police to nearly $18K in stolen fire department equipment",
    "Hold and secure at HSC prompted by out-of-country phone threat: Winnipeg police",
-   "One hospitalized, several detained after reports of shots fired in Salt Lake"
+   "One hospitalized, several detained after reports of shots fired in Salt Lake",
+   "100 mph chase ends in downtown Olympia. Deputies arrest suspect ID'd at tow yard"
   ],
   "hot": null,
-  "last_seen": "2026-12-31T19:44:37+00:00",
+  "last_seen": "2027-01-01T01:05:09+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUWkwWlg3UUNfeXpjazI0QVdtS3kwdndLc2lKZElFbE03TloySUFnSXZiLS16WGV3U1BlME9jQS1GU3E1UVFUOFJzNF9YTmVDeHowVlI0aVpiSFZvY2VYZ0tmY25GTzVJdEd1Ml93RWp6a1pNek1FZktMWVZYeVJaTElFOGhtRFpKRVJmVm1uVDBhbDZtU3pMN0RkNXRzSU04WXc3WUlJbDJMYmY2NlltN3lxdE1vMGEwVF9GTA?oc=5",
-   "published": "2026-12-31T16:34:08+00:00",
-   "title": "One hospitalized, several detained after reports of shots fired in Salt Lake"
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOakFHSVpGb01kaTJEVnN0UkRaMzZWcDJHQ0Vzc285eXZDR1UxNXRlME0wX3lqVWRIU3lvN1lDRnBOeFdCbWxRcUtSN2p1MXhCbnI3aUFvVnBWTVRKLW5NV3dQbjh5cmtHLXpialFPQlZhcGY2UVVMclVNMHpJR25Mc0QyNWJPeVRIMGFHUjFNOGI3dGpUQS11WGdPNHRUOG1yQjZya3o2QjJUeWc1QXU5WUFuMnBZUFRrZjJCc3J2MjhhX3k3NHAwOElpa0RrUVV0YmpqUmFNYw?oc=5",
+   "published": "2026-12-31T18:44:46+00:00",
+   "title": "100 mph chase ends in downtown Olympia. Deputies arrest suspect ID'd at tow yard"
   },
   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTlhmcGdKcy1EVzZDOG5IVjZNRmdiZUhLdUJXLTZTV3hoTTZPNEtlR0NmX29weGhVRk9hdDRtYkg5ZDByb1RNSGF1dlBqQU5Jb096eFgza2NSY254eTREYVZJeTFLWmpVSDdjUHFZRVBtbUY1am9TMnpjWXM0TFdFdjNEV1JfWjhRVEtOeW42X1VoRkJENHZGbFk2WllrY3d6SndFWnhNelRjM1VmSWIyS1k4QVUwMXVidEJmV09R?oc=5",
   "names": [
@@ -6075,6 +6079,11 @@
   "recent": [
    {
     "published": "2026-12-31T16:34:08+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   },
+   {
+    "published": "2026-12-31T18:44:46+00:00",
     "source": "NewsBreak: Local News & Alerts",
     "trade": false
    }
@@ -6100,21 +6109,21 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2027-01-01T00:36:15+00:00",
+  "brk_at": "2027-01-01T01:05:09+00:00",
   "brk_score": 65,
   "checked_old": null,
   "eff": 65,
   "first_seen": "2026-12-27T10:38:15+00:00",
   "headlines": [
-   "Evacuation orders lifted, roads reopen after Kurten oil facility fire",
-   "1 injured, 4 pets killed after dog bed sparks Greenbush home fire",
    "Man found dead in east Phoenix fiery home",
    "Police investigate suspicious fire at trucking yard in Vaughan",
    "Christmas Day fire destroys construction vehicle, threatens nearby home",
-   "Man found dead after house fire in east Phoenix"
+   "Man found dead after house fire in east Phoenix",
+   "Formby home set on fire in 'despicable' arson attack",
+   "Bird flu detected at petting zoo in eastern Ontario"
   ],
   "hot": null,
-  "last_seen": "2027-01-01T00:36:15+00:00",
+  "last_seen": "2027-01-01T01:05:09+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRVJPWVpodjlYNndGb1dqYVdSM1RqUEkzU1NoR1k4eG5qdTNsaVRBOVM1MFZGSkpmOHhJOGh5a0JmaHdIWHBFSGVlOEEwZS1RRGhXWU9fT1lQZExDM1paVG5XZThVQi1lS3EwOVhra3d2Nms1S1ZoMG5XMGgta3otRmhrZUZ0QnBNWDNzVUFObnMwaUV4OXJGOFp0ZGRjQ1dINGdUZUxuTkRXZjJmb3E0bjFQQjFGdGtRRUtR?oc=5",
    "published": "2026-12-31T21:19:38+00:00",
@@ -6158,6 +6167,11 @@
     "published": "2026-12-31T15:02:13+00:00",
     "source": "NewsBreak: Local News & Alerts",
     "trade": false
+   },
+   {
+    "published": "2026-12-31T18:05:12+00:00",
+    "source": "Liverpool Echo",
+    "trade": false
    }
   ],
   "score": 65,
@@ -6184,7 +6198,8 @@
    "Fingerlakes1.com",
    "LoudounNow.com",
    "Riviera Maya News",
-   "The Norfolk Daily News"
+   "The Norfolk Daily News",
+   "Liverpool Echo"
   ],
   "title": "Fire Damages Oceania Cruise Ship Under Construction in Italy",
   "topic": "Local fire accident",
@@ -6239,24 +6254,24 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-31T23:09:06+00:00",
+  "brk_at": "2027-01-01T01:05:09+00:00",
   "brk_score": 45,
   "eff": 45,
   "first_seen": "2026-12-23T02:21:02+00:00",
   "headlines": [
-   "Outdoor recreation deaths in Banff highest in 20 years",
    "Man conscious and breathing at North Magnolia Drive, Dolan Springs AZ",
    "Person bleeding at mobile home park in Christiansburg, Christiansburg VA",
    "West Virginia high school teacher dies at 36",
    "Lansdowne firefighter returns home after cardiac arrest behind wheel of fire engine",
-   "Creepy noise coming from 20ft underground storm drain leads to massive emergency response"
+   "Creepy noise coming from 20ft underground storm drain leads to massive emergency response",
+   "Person reported sick at Southwest Boones Ferry Road, Portland OR"
   ],
   "hot": null,
-  "last_seen": "2026-12-31T23:09:06+00:00",
+  "last_seen": "2027-01-01T01:05:09+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNSWpSNkZYRnVXQTZJM0NsR3lualBPemFScENZU2VuN0lKMnd0YkJiT2dYLXFVRjgwVU9GeXQxcE5QRXFrR1pyaHE1ZG1raU5iSjJGWi1rNUlRZFkzejN4S0dtMGo3TzlZdlhCUFM5dHVRY3pZcU43UEprVGFNbUlubGdCc2RteHBtSkR0RGFyWEZueEE1OEUtcnpKd3dsZlFZWkU4NzlsVjB1dUljSTY1bHJHZndHVm9jVFo2eVpMSDBGR052cnYwVGROcnNEck1nVm54NURnNElfa0Q4NjZ4ckpPakhjc2s?oc=5",
-   "published": "2026-12-31T18:40:06+00:00",
-   "title": "Creepy noise coming from 20ft underground storm drain leads to massive emergency response"
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQy1CUkgtTHpIeVBUU2EtbEhiZDNGazNOUUc3anBzNWwxSURMYXE2eUNmWDMxRDlWT0FoQlQwZ1YtcTBsWHV3NGY2RUtXcTY3UVdDV0E3ankycUF6MFpocFBIejVydDZjZFh6RENsQXY4eDI5a1VOYzl6Z2NUVXpuRGc5Y0VCb3FTeEQzZDNTbTR4emVzUWlKY1VoU1JEMEV5MEp1bWp0MzRHc1RRUWNwY1Ayd202MzhhU21ScVJYRzJfT2l1?oc=5",
+   "published": "2027-01-01T00:51:59+00:00",
+   "title": "Person reported sick at Southwest Boones Ferry Road, Portland OR"
   },
   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUHA1dmpseUVtTG1hYWdkc1VGSW9SVWdUZDhYNmRiNU5KNmlLanBtQUZwUmR5cGZkWkpLT3ZqODI0R2JyOWhtc09RVDBlRWRIS1hmSlV3SjZoOHVKM1pSdXo5Vll6SEdnZ1VBQ1p1VkhwU0F6UFZyelQwSXBacFJTYi0wd0c4cU5ZRzRicmZnRDd2ajJMeU5GdDhRVkUxb01PV0YxdldBNGlCbmhPdFAteFBB?oc=5",
   "names": [],
@@ -6269,6 +6284,11 @@
    },
    {
     "published": "2026-12-31T18:40:06+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   },
+   {
+    "published": "2027-01-01T00:51:59+00:00",
     "source": "NewsBreak: Local News & Alerts",
     "trade": false
    }
@@ -6300,28 +6320,33 @@
   "breaking": false,
   "first_seen": "2026-12-31T13:25:16+00:00",
   "headlines": [
-   "Accidental Reunion of Expendables"
+   "Accidental Reunion of Expendables",
+   "Isles of Scilly couple apart at Christmas reunited for new year",
+   "Science Central helps families ring in New Year’s with ‘Countdown to Noon’",
+   "Meet some of the therapy dogs bringing smiles to others inside St. Boniface Hospital"
   ],
   "hot": null,
-  "last_seen": "2026-12-31T13:25:16+00:00",
+  "last_seen": "2027-01-01T01:05:09+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcDVHWFVuY0ZoMFctZktYTmpMZ3ZxMU9tYXZGOFhwbmRZU3BxSFF1dEw5OGFRZTNHR3NoYTh6RWlJeU5XSXZJdmVKS2t5UXdTNWtQbVVaWnU4ZFZybTVjMlIwQm9ENUY2eUI2dEprX2N2ZXBNazBTaDRFR2I5OTJEbzRraEpSbVVMOEhTODh1OHJsT1hnaVhlZDR3QTZnUkFY?oc=5",
-   "published": "2026-12-31T10:43:36+00:00",
-   "title": "Accidental Reunion of Expendables"
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPYmt1SzI3X25zX0w0TGhvendRR05TMFN1SUp5amt6WjBoaTBoTUZ0TmlTZ3h6UTlCVDVLYVlyUlhnS18wOC1GWElRSF9CSXJVbjFXNWh6UDR0S1ItU3FORDBERmVWOG9Ka0ZUT1FmN1RVeUoyOHBPb3RmOVFFOGVtNktqbTc5Q2QyUktnSjZuX2g1em5YSE9ZcGxuV1ZJNWpqNFBPNXRHNm5OQnU1Z0ZZdko0aWxmcU5EczJHQXVnU2puRzJ0Q01GdG9xUGlmOEk?oc=5",
+   "published": "2026-12-31T23:47:40+00:00",
+   "title": "Science Central helps families ring in New Year’s with ‘Countdown to Noon’"
   },
   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcDVHWFVuY0ZoMFctZktYTmpMZ3ZxMU9tYXZGOFhwbmRZU3BxSFF1dEw5OGFRZTNHR3NoYTh6RWlJeU5XSXZJdmVKS2t5UXdTNWtQbVVaWnU4ZFZybTVjMlIwQm9ENUY2eUI2dEprX2N2ZXBNazBTaDRFR2I5OTJEbzRraEpSbVVMOEhTODh1OHJsT1hnaVhlZDR3QTZnUkFY?oc=5",
   "names": [],
   "one_line": "A local reunion event is reported.",
   "recent": [
    {
-    "published": "2026-12-31T10:43:36+00:00",
+    "published": "2026-12-31T23:47:40+00:00",
     "source": "NewsBreak: Local News & Alerts",
     "trade": false
    }
   ],
   "score": 10,
   "sources": [
-   "NewsBreak: Local News & Alerts"
+   "NewsBreak: Local News & Alerts",
+   "BBC",
+   "CTV News"
   ],
   "title": "Accidental Reunion of Expendables",
   "topic": "Local event news",
@@ -7075,25 +7100,25 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-31T06:36:17+00:00",
+  "brk_at": "2027-01-01T01:05:09+00:00",
   "brk_score": 100,
   "checked_old": null,
   "eff": 100,
   "first_seen": "2026-12-28T21:38:16+00:00",
   "headlines": [
-   "Jarman Impey: Calls grow for Hawthorn to retire No.4 guernsey after star Hawk’s death",
-   "Shepparton elder seeks Jarman Impey memorial",
-   "Why Jarman Impey’s sudden death stings so much",
-   "Jarman Impey dies at 31 after Murray River boating accident as AFL, Hawthorn and Australia pay tribute",
    "Jarman Impey should've been ringing in the New Year at mate's wedding",
-   "Police probe into beloved Hawks star's tragedy eyes boat issue as details emerge"
+   "Police probe into beloved Hawks star's tragedy eyes boat issue as details emerge",
+   "Victoria Police to take over investigation into horror boat crash that killed Jarman Impey",
+   "What We Know About Jarman Impey's Death and the Victoria Police Investigation",
+   "Breaking: Victorian authorities to investigate Jaman Impey's death on Murray River",
+   "Victoria Police to investigate Jarman Impey’s death"
   ],
   "hot": "murray-river-boat-capsizing",
-  "last_seen": "2026-12-31T22:40:06+00:00",
+  "last_seen": "2027-01-01T01:05:09+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPb1VhZnYtSU1zSXZFYnZ2eGxxczdBbzd2Vm9fZUxIMy00RHd2bFBQQXpIUm9Ta3VzVllEMU9VYnZqS1BheHdvVUpZT0duMEQ5cks4aTV0ZC1Fam9Ia2Q4YjZ1endaXzBNeHhvc0IzVTdLaWxsMUhYX2NvM2FSdkRYRGFqR1l3bGpabTJMaERWSkRrQzA3YlN4cE5IS2ptdw?oc=5",
-   "published": "2026-12-31T12:46:36+00:00",
-   "title": "Jarman Impey should've been ringing in the New Year at mate's wedding"
+   "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQODZxTjBqM0RzeVJSVTFRTXR5S0dYbHVzLWtOTEtlREFvUnFLWXpGZFc3bXM2VDRJRU8zZG1jUmM1R0lQcmJSZm42Q2pid1VKRW1wV3pGSTVHcnZpT0VtMjQxb3dxUkFUc0ZWTi1oYXJBX1Jjb1ByeWw3OVJVaGJ6T09fSy1oMEdYRnpPck5XZ0lfOWM4dTdMcHhHWlhva1RIMXNhdzFJZ2tObXc4aS1hWURsVFhnbE9IX3pSOVF0S0ViZnU5Q1NSMzZqeDNCS0dMR3lNZFI4U0lBenRvQ2JGVGI5a3lPZ1VRMUhkUDdiS3JCc0tWLTVTZ0VsUkxBRUpzNE0wem8tRUVhNUx5RkVRaDM0ZDhtZVF3Zl8tRC12RlRHQQ?oc=5",
+   "published": "2027-01-01T01:04:16+00:00",
+   "title": "Victoria Police to take over investigation into horror boat crash that killed Jarman Impey"
   },
   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQS05pdVU2VUZnS3ZERzdmTWJmbGxjc1dfMWpDU3FicDd3UERidFRUbzJVcC1odHppMTFxZExrM1VBVEJrbnU2bDBoOTh5WjBkUkhQWG55Q1NEcmR2ZU1qZlNoTHA1UWx2M0djWkdwQWFqNnZpb21qU1lLbHp1ZHRpZ1pIY283TkhLRy15NE8wTWdvNjZNZTBlMjhZTnAydm1qSVpMTXNEemJRSm5NR1hNQUN2aUFrT0RFdjU5SVRSMHU?oc=5",
   "names": [
@@ -7103,8 +7128,23 @@
   "one_line": "Footage emerges of the speedboat involved in the fatal accident of Jarman Impey.",
   "recent": [
    {
-    "published": "2026-12-31T12:46:36+00:00",
-    "source": "Daily Mail",
+    "published": "2027-01-01T01:04:16+00:00",
+    "source": "Herald Sun",
+    "trade": false
+   },
+   {
+    "published": "2027-01-01T00:47:03+00:00",
+    "source": "Around Prague",
+    "trade": false
+   },
+   {
+    "published": "2027-01-01T00:22:30+00:00",
+    "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+    "trade": false
+   },
+   {
+    "published": "2027-01-01T00:35:04+00:00",
+    "source": "SMH.com.au",
     "trade": false
    }
   ],
@@ -8817,15 +8857,15 @@
   "eff": 95,
   "first_seen": "2026-12-22T12:00:31+00:00",
   "headlines": [
-   "Nor'easter leaves schooner Roseway underwater in Maine",
    "Coast Guard rescues three people from historic schooner Roseway grounded, sank off Maine coast during nor’easter",
    "Coast Guard rescues three people aboard grounded schooner off Maine coast",
    "101-year-old ship recently anchored in Maine sinks during nor’easter",
    "Historic schooner Roseway sinks off Maine coast after running aground during nor’easter",
-   "Pollution removed from Roseway grounding in Rockland Harbor"
+   "Pollution removed from Roseway grounding in Rockland Harbor",
+   "101-year-old ship anchored in Maine sinks during nor’easter"
   ],
   "hot": "schooner-maine-rescue",
-  "last_seen": "2026-12-31T20:13:38+00:00",
+  "last_seen": "2027-01-01T01:05:09+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOZWlXQTBXd1ZMNE9wOU1fd1VIMzhXZXZnSzQtQV9ZVjJKQnBhV1NnVWZncGt0MVlkNGFWUEN4S09FTHYxbzM0cEM3TUptUG1aSDkzVDctbGI1QkliNlRGaGVSTnhNU0VlQlYyN2ZrZmJiUDMwbkZIeEZoeV9hWEY2emtEYnN5bWF1T1FGXzQwSFpSVVJmN21aZjJoUjF4eXFHZHZhWjVMRmh6eTktYnpZVVZkOHVTclZ4blcyVnlxZjh2TVhEdlVzVUFoaUFvQmFLZnFmdnN4cGF1NDVuMV8zcmVhVEp5MGROUThCX2tLODA4NDZlNkYzaktnNjF4d2M?oc=5",
    "published": "2026-12-31T20:03:00+00:00",
@@ -10387,19 +10427,19 @@
   "eff": 40,
   "first_seen": "2026-12-22T21:28:04+00:00",
   "headlines": [
-   "Plan to buy ‘Titanic’s little sister’ almost sunk by budget constraints",
    "New Liverpool bar to open alongside permanent Titanic exhibition",
    "Titanic's 29-Year Box Office Streak Has Finally Come to an End Thanks to Avengers: Doomsday",
    "'Avengers: Doomsday' dethrones 'Titanic' from Top 10 domestic box office list after 29 years; Marvel film",
    "Titanic Picture Wall: People",
-   "29 Years Later, Titanic Loses Its Top 10 Spot To Marvel's Avengers: Doomsday"
+   "29 Years Later, Titanic Loses Its Top 10 Spot To Marvel's Avengers: Doomsday",
+   "Titanic: 25 Years Later with James Cameron on National Geographic Channel HD: full details and when it's on"
   ],
   "hot": null,
-  "last_seen": "2026-12-31T08:52:21+00:00",
+  "last_seen": "2027-01-01T01:05:09+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNa0dRT2VKWmk0dGRyajkyUnlNSm95aFJDQ2hzcGpuX0Nud3JVUGdRR1lKNWk3elR2T3RsRnN5Ym5JaHRveDE4RktNY3U0eVFfSzV2X1VWbWpqTjNOQnJ5SXpIcm5yMkJxc1M0eXRiUkMwNDVKdzgxMFdfRVpKVWZ1M2Foalh0aTIzN2lWem5vT3hEUkFjY2JiaDlUMlpSLXZrTmJ5Z3hLMGVJSkJRUTNWcHdMX0F5aF9xZi1vRFF1VkUwbmg5NGQwZg?oc=5",
-   "published": "2026-12-31T08:33:58+00:00",
-   "title": "29 Years Later, Titanic Loses Its Top 10 Spot To Marvel's Avengers: Doomsday"
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcG1QSXJxNlVHdVN0OWFqSkF1cTZ0SVl4b3hRTUR3YXZFXy14NmVHbEpHUVp1OEs5LXo3WFVGZVc1emNSWDJrSFBfZWRweFFrUGtTcXJSRDhOU1JGTEpISDAwdC1RX3FBVEtvYVNaZnQ4TkdhdS1weEhGQlVNT2VScjNOWEFKSTg3YXVKUjRnc0VXWkg1ejVWRjEtZnZQZEdMMldpMnp4a2FTSC1YbWhxRVFUWQ?oc=5",
+   "published": "2026-12-31T19:02:44+00:00",
+   "title": "Titanic: 25 Years Later with James Cameron on National Geographic Channel HD: full details and when it's on"
   },
   "link": "https://news.google.com/rss/articles/CBMitwNBVV95cUxQSGZmWS1Kdnk3ejN6RHRBVlRhRkhuTEZ2eGxUNjdJeWZKWlVSTkNjYVhobV9fcldoMUlhNldfaDZvczQ1U1N5b19yenhWRXNsRkRaVElfcVNxeWJIakxYZnQyTFFnZmxvenV0Q0lBdU1IUkdVUUV1VU1mMEx1OFNyc29EdGtJZXFmWVp1ZXFUWHY3eFNGNVV2TXIxT0pKQi1WV3lJaHBSR1RsbHQ5U0pGQkxxb3F3bWRIams0TXB1XzZ2WDVmT216NWkzV2NhMjFFLUIxMHhueDVpUHc4MmhwaE5fYjNxXzB3YkxrRGVKb3ZoMTdBV2FmT082VG9qc21ycGVjcWVXSXFfVWloSnBRT3B2MW9yUzhwNGVaRzRqbkwzbUFnRDZXRmhIZmZZckt2am5yTkVxeG5sRXVjeFFfeGY2WkNNWWJjbko2UzBqbUFBeTREeEc3cXhycngydWxZZmN5RnlSaHpOTExMSm1JS08yS3o3VTNyU3lxQVF0UGVYTFRGbmR6Vk9RMTZkX3dVY2R1dVh6V1QtNTZpWG8xVlNhWnNLV2NES3Bpcl9sRHFrUmwxVDEw?oc=5",
   "names": [
@@ -10413,23 +10453,8 @@
   "one_line": "A look back at James Cameron's massive production efforts for the 1997 Titanic film.",
   "recent": [
    {
-    "published": "2026-12-31T00:02:57+00:00",
-    "source": "ComicBook.com",
-    "trade": false
-   },
-   {
-    "published": "2026-12-30T23:59:00+00:00",
-    "source": "The Times of India",
-    "trade": false
-   },
-   {
-    "published": "2026-12-31T02:34:22+00:00",
-    "source": "Encyclopedia Titanica",
-    "trade": false
-   },
-   {
-    "published": "2026-12-31T08:33:58+00:00",
-    "source": "NDTV Profit",
+    "published": "2026-12-31T19:02:44+00:00",
+    "source": "TVGuide.co.uk",
     "trade": false
    }
   ],

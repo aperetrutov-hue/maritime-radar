@@ -1,5 +1,5 @@
 {
- "ai_calls": 36,
+ "ai_calls": 41,
  "alerts": [],
  "blocked": [
   {
@@ -441,6 +441,111 @@
    "score": 10,
    "story": "local-fire-accident",
    "title": "Man found dead after house fire in east Phoenix",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "local-reunion-event",
+   "title": "Isles of Scilly couple apart at Christmas reunited for new year",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "local-fire-accident",
+   "title": "Formby home set on fire in 'despicable' arson attack",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "local-medical-emergency",
+   "title": "Person reported sick at Southwest Boones Ferry Road, Portland OR",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "local-reunion-event",
+   "title": "Science Central helps families ring in New Year’s with ‘Countdown to Noon’",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "local-crime-tacoma",
+   "title": "100 mph chase ends in downtown Olympia. Deputies arrest suspect ID'd at tow yard",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "local-reunion-event",
+   "title": "Meet some of the therapy dogs bringing smiles to others inside St. Boniface Hospital",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "local-fire-accident",
+   "title": "Bird flu detected at petting zoo in eastern Ontario",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "titanic-historical-reference",
+   "title": "Titanic: 25 Years Later with James Cameron on National Geographic Channel HD: full details and when it's on",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "murray-river-boat-capsizing",
+   "title": "Victoria Police to take over investigation into horror boat crash that killed Jarman Impey",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "ancient-shipwreck-discovery",
+   "title": "MoD urged to recover HMS Victory's dead before salvaging the wreck",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 70,
+   "story": "murray-river-boat-capsizing",
+   "title": "What We Know About Jarman Impey's Death and the Victoria Police Investigation",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 80,
+   "story": "murray-river-boat-capsizing",
+   "title": "Breaking: Victorian authorities to investigate Jaman Impey's death on Murray River",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 70,
+   "story": "murray-river-boat-capsizing",
+   "title": "Victoria Police to investigate Jarman Impey’s death",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "schooner-maine-rescue",
+   "title": "101-year-old ship anchored in Maine sinks during nor’easter",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "cruise-ship-new-year-gathering",
+   "title": "Photos: Nine Cruise Ships Ring in 2027 in Funchal",
    "us": true
   }
  ],
