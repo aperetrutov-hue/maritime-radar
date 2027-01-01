@@ -1,5 +1,5 @@
 {
- "ai_calls": 202,
+ "ai_calls": 204,
  "alerts": [],
  "blocked": [
   {
@@ -1910,6 +1910,69 @@
    "score": 30,
    "story": "ancient-shipwreck-discovery",
    "title": "BBC selected 2026's science discoveries: At the top is a 4,700-year-old shipwreck in Turkey",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "kashmir-avalanche",
+   "title": "Indian Kashmir: Protesters demand evacuation after avalanche kills 65",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "ancient-shipwreck-discovery",
+   "title": "Franklin expedition wreck dives paused: What it means for the mystery",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "buzios-boat-accident",
+   "title": "Speedboat driver's chilling warning before accident killed footballer, 25, & baby as family's desperate calls revealed",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "buzios-boat-accident",
+   "title": "Neymar's Santos teammate Diógenes dies at 25 in boat accident; wife says only one life jacket on board",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "buzios-boat-accident",
+   "title": "Santos Goalkeeper Diogenes Vinicius da Silva Dies Trying to Save Toddler in Boat Accident",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 70,
+   "story": "buzios-boat-accident",
+   "title": "‘Blame’ Announced For Accident That Killed Brazilian Goalie Diógenes Vinicius",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "buzios-boat-accident",
+   "title": "Santos Goalkeeper Diogenes Dies in Brazil Speedboat Accident",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 75,
+   "story": "buzios-boat-accident",
+   "title": "‘We Were Thrown Into the Sea’: Vinicius's Wife Recounts Fatal Boat Tragedy",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 70,
+   "story": "buzios-boat-accident",
+   "title": "Sri Lanka Latest Breaking News and Headlines - Print Edition Aussie sportsman dies in boat tragedy",
    "us": false
   }
  ],
