@@ -1,11 +1,16 @@
 {
- "ai_calls": 20,
+ "ai_calls": 22,
  "alerts": [],
  "blocked": [
   {
    "conf": 90,
    "reason": "Military site bombing and drone defense",
    "title": "Cuba says drones at bombed military site were for defense"
+  },
+  {
+   "conf": 80,
+   "reason": "Ongoing geopolitical conflict and military activity in Iran.",
+   "title": "Iran Warns of Global Crisis as Blasts Are Heard in Tehran: What We Know"
   }
  ],
  "items": [
@@ -154,6 +159,13 @@
    "score": 45,
    "story": "murray-river-boat-capsizing",
    "title": "Victorian Marine Investigation Unit to head Impey inquiry",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "dunkirk-lifeboat-restoration",
+   "title": "A 35-foot wooden lifeboat that ran soldiers off the beach at Dunkirk and came home with her stern shot up is back on the water, after an English boatbuilder bought her for exactly what Britain's Girl Guides had raised to build her during World War II",
    "us": false
   }
  ],

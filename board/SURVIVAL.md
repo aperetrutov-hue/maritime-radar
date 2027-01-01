@@ -1,4 +1,4 @@
-# News board — Sat 02 Jan 01:22 Vilnius
+# News board — Sat 02 Jan 01:52 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -20,7 +20,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 6 outlets · first report 43 h ago · [news](https://news.google.com/rss/articles/CBMikAFBVV95cUxOTUptUmdTYmpFTlQ2WjRNUmhDb2J4OXZNRmJRMUpkUktoS0ZTZm1BRE4xRTJzTzZWM1M2X29MT2h3bXQzNlFLc1hMRTNfbWtRTEI1aHZEa0dDVktLZTdzTXBNZHpSdVQ4YmlfeFVoVmNaTjlWdVA5NG11cmpHejU0ZENERHNPTmFwU2h1bnJmOWo?oc=5)
 - **48** 📹 **Cairngorms climber death** — A well-known Oldham climber has died following an avalanche in the Cairngorms.
   - Angle: Legendary climber dies in Cairngorms avalanche · Show: climber photo
-  - 20 outlets · first report 35 h ago · YT best: Everest.Live_YT 23K in 47h · [news](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOWm5nQnRHQ0pDQ0dLMmhsd0tQUnVZeXEyM29fbUlwYTNkWFluRTF6bDl2Ymhsc3h5S21wOGFNa21vMHM4eXppTXFjRVBidk5jb2pkZl9wczJCZHpQdno1Z3BUMWtpQUJoZThhME1qYzZCTzZjOGtjajViak1SSE5EdFptLTFvSnRucVZyY3I5OEprUEM1ZzY0cU8tYXFsbFo4blU0TGdvbXRWSl9WVmwwTHFaVXBPQ2tWLWFsSC13M2VadkVlSzZ1dmlQNzA4eUtuaXQ1R282UW1XOWM?oc=5)
+  - 20 outlets · first report 36 h ago · YT best: Everest.Live_YT 23K in 47h · [news](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOWm5nQnRHQ0pDQ0dLMmhsd0tQUnVZeXEyM29fbUlwYTNkWFluRTF6bDl2Ymhsc3h5S21wOGFNa21vMHM4eXppTXFjRVBidk5jb2pkZl9wczJCZHpQdno1Z3BUMWtpQUJoZThhME1qYzZCTzZjOGtjajViak1SSE5EdFptLTFvSnRucVZyY3I5OEprUEM1ZzY0cU8tYXFsbFo4blU0TGdvbXRWSl9WVmwwTHFaVXBPQ2tWLWFsSC13M2VadkVlSzZ1dmlQNzA4eUtuaXQ1R282UW1XOWM?oc=5)
 - **47** 🇺🇸 **Missing British woman found** — A 25-year-old British woman who went missing in Los Angeles on Christmas Eve has been found alive by police.
   - Angle: Missing British tourist found alive in Los Angeles · Show: photo of missing person
   - 7 outlets · first report 45 h ago · [news](https://news.google.com/rss/articles/CBMijAFBVV95cUxPcUMyRE5Ibl9wMFNuZTNxQkxhVm9Qc3BSM2RpcmhpRUtRWWx3dFBqSHc0Q2Q3Q0ZEM3dxaV8tcVQxV1BWZ1NCdjBRUUNWZVY5TkdlN1FXODM5TEtPTGlJMVk4cWtfMDdSTWdvcFdodUVBMjNyRUhObnY4c1RjRTF2ZEthTVBGTW04UnJpRdIBkgFBVV95cUxOWHhZRWV4eXR3OW1nMjlWUnVyZDZoVENTMWxmbWh4bEkwOE1PcWxSUXNwVVc3RklNMHJyaVR0ZzVuaTQtaW5RNFd2N2dlV0dQdHJQZG01SkFNR0VGVUtabm9RNVdMbjJZbXRzd24wMnRTdnBsbVBqQlpKY3QtM3dTZjZqdHJfYWtmQUp6N0xfaWlHdw?oc=5)

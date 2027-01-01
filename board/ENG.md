@@ -1,4 +1,4 @@
-# News board — Sat 02 Jan 01:22 Vilnius
+# News board — Sat 02 Jan 01:52 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -11,7 +11,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 2 outlets · first report 43 h ago · YT best: WFAA 74K in 22.4h · [news](https://news.google.com/rss/articles/CBMivAFBVV95cUxQR3hubGRnZVlJMFphRXNCb3RyT3MtNEpndzNVbTFJNENDSklkSm5fN0t5cU5zTExoNkI4ZVlfcVJrdDA0bVZVSTF3VS1JNnBCRkM2ckFlbWdQNTJoZ0VkUmFCUHZRZEF3TldDMFZYekYtd0dpWm55SVBrZmpnbGl2dk9lMi1mTV81OXdCSXhkUllXN2ZzOFBCSTZtRVVjb2VFd1lYY2RaNVVYckFlOTJEbDhEOUpwOTZzTlZqXw?oc=5)
 - **68** 🇺🇸 🎥 **Kurten Texas oil tank explosion** — Crude oil tanks exploded in Kurten, Texas, destroying four structures and prompting evacuations.
   - Angle: Crude oil tanks explode in Kurten, Texas, destroying 4 structures · Show: fire and smoke footage
-  - 2 outlets · first report 40 h ago · YT best: Zach Bitango 27K in 11h · [news](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcmlpdk5ncFQ1T01nT2ItWTRvNWZjeUw2NjBBLWpuMmRhY1lMLUxjMjljekkxY0pqa2dIT3pXdWY4Zy04VzdMNXhwZ1BaRWNZZzFRdkViRFNEOVd0WWNiZnVtLWRoWXVHbFdfbTB4WFJUa0dIMVBNdnI4Mm9IQkp6M1dSZzNiSEgzSV9rSTBMSll5c0JRMkN1dG1jWndvRjIxaHZuUVBiaVo?oc=5)
+  - 2 outlets · first report 41 h ago · YT best: Zach Bitango 27K in 11h · [news](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcmlpdk5ncFQ1T01nT2ItWTRvNWZjeUw2NjBBLWpuMmRhY1lMLUxjMjljekkxY0pqa2dIT3pXdWY4Zy04VzdMNXhwZ1BaRWNZZzFRdkViRFNEOVd0WWNiZnVtLWRoWXVHbFdfbTB4WFJUa0dIMVBNdnI4Mm9IQkp6M1dSZzNiSEgzSV9rSTBMSll5c0JRMkN1dG1jWndvRjIxaHZuUVBiaVo?oc=5)
 - **66** 🇺🇸 🎥 **Fort Worth building fire** — A three-alarm fire at a Fort Worth pool supply company resulted in a partial building collapse.
   - Angle: 3-alarm fire causes partial building collapse at Fort Worth pool company · Show: chopper footage
   - 2 outlets · first report 25 h ago · YT best: WFAA 15K in 14.7h · [news](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQelNaYTkyS3M5eFBBalhjR3ZRY3VoWkt4OHBIMDJKS19meDh3VWZrSzlUSmhONlJJemYwYURYcjJHZHc1TEtpTE1WQmRfY3pUS2xScFFlZHc4a2p5Z1dJT1VTLXRyQzBJVkhqQXd2aXdQZnF6N2x2UUdzMU9iR2FBLWxSSGg1aG5aNlg1YkJIWXctOUhSY1NLVFJGbUs5M1VOWVJuRXFhcUM1UdIBsgFBVV95cUxPeWl0SXd0b0JjOUozWU40R0xvczFsMzJsaGszbWhoanlyZG13VmE3bzRnT3p3alhGd24tQThTSTZ3MHh1RXpJRFRIZ1Zhem05d0hlWTJPeWFuRDhGMTJFcTF2NEMxdE5ncVZfdmpCQzNwVXRPOENaOGRpZnVnajJHVHZHNnNaRDlBc1dtUUtMUzJET1M1TUsyTDZPbFlReDZOaFZyQkdjQzJMaXAzMXNmbkZB?oc=5)
@@ -32,10 +32,10 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 2 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMiygFBVV95cUxPcG0ybmhValBTbzdLTElzQVFnSE1oRndxNXRmR0ROQ0lmd1h6a1FpekwyVW1vYmJscWN5SnBUS2NQbDNaT2k1TGpQMTNXWWhUOXdVOTVWSXZuUjZraDdYakhHcU9jOXk2SlQyX2FYQmYySmxVVWYxOHMwaUwxTzVXQlZmWmpGVGo0VC1FRFp2clgyYzJEaEllMkJUeXdpUHFDSXpBSW5SaWp2Tk5LbkVkR3M5Mzd6NGs2ZUlqNnhwMzhoYXphZTVvNGV3?oc=5)
 - **56** 🇺🇸 📹 **Kurten oil tank explosion** — Crude oil tanks exploded in Kurten, Texas, destroying four structures.
   - Angle: Crude oil tanks explode in Kurten, Texas · Show: fire aftermath
-  - 2 outlets · first report 40 h ago · [news](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcmlpdk5ncFQ1T01nT2ItWTRvNWZjeUw2NjBBLWpuMmRhY1lMLUxjMjljekkxY0pqa2dIT3pXdWY4Zy04VzdMNXhwZ1BaRWNZZzFRdkViRFNEOVd0WWNiZnVtLWRoWXVHbFdfbTB4WFJUa0dIMVBNdnI4Mm9IQkp6M1dSZzNiSEgzSV9rSTBMSll5c0JRMkN1dG1jWndvRjIxaHZuUVBiaVo?oc=5)
+  - 2 outlets · first report 41 h ago · [news](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcmlpdk5ncFQ1T01nT2ItWTRvNWZjeUw2NjBBLWpuMmRhY1lMLUxjMjljekkxY0pqa2dIT3pXdWY4Zy04VzdMNXhwZ1BaRWNZZzFRdkViRFNEOVd0WWNiZnVtLWRoWXVHbFdfbTB4WFJUa0dIMVBNdnI4Mm9IQkp6M1dSZzNiSEgzSV9rSTBMSll5c0JRMkN1dG1jWndvRjIxaHZuUVBiaVo?oc=5)
 - **56** 🇺🇸 📹 **Kurten tank explosion** — Crude oil tanks exploded in Kurten, Texas, destroying four structures.
   - Angle: Crude oil tanks explode in Kurten, Texas · Show: fire aftermath
-  - 2 outlets · first report 40 h ago · [news](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcmlpdk5ncFQ1T01nT2ItWTRvNWZjeUw2NjBBLWpuMmRhY1lMLUxjMjljekkxY0pqa2dIT3pXdWY4Zy04VzdMNXhwZ1BaRWNZZzFRdkViRFNEOVd0WWNiZnVtLWRoWXVHbFdfbTB4WFJUa0dIMVBNdnI4Mm9IQkp6M1dSZzNiSEgzSV9rSTBMSll5c0JRMkN1dG1jWndvRjIxaHZuUVBiaVo?oc=5)
+  - 2 outlets · first report 41 h ago · [news](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcmlpdk5ncFQ1T01nT2ItWTRvNWZjeUw2NjBBLWpuMmRhY1lMLUxjMjljekkxY0pqa2dIT3pXdWY4Zy04VzdMNXhwZ1BaRWNZZzFRdkViRFNEOVd0WWNiZnVtLWRoWXVHbFdfbTB4WFJUa0dIMVBNdnI4Mm9IQkp6M1dSZzNiSEgzSV9rSTBMSll5c0JRMkN1dG1jWndvRjIxaHZuUVBiaVo?oc=5)
 - **55** 🇺🇸 **Prince George dam emergency** — Prince George County declared an emergency as a dam nears collapse, forcing evacuations.
   - Angle: Prince George County declares emergency as dam nears collapse · Show: dam site photos · Next: dam repair update
   - 2 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMiygFBVV95cUxPcG0ybmhValBTbzdLTElzQVFnSE1oRndxNXRmR0ROQ0lmd1h6a1FpekwyVW1vYmJscWN5SnBUS2NQbDNaT2k1TGpQMTNXWWhUOXdVOTVWSXZuUjZraDdYakhHcU9jOXk2SlQyX2FYQmYySmxVVWYxOHMwaUwxTzVXQlZmWmpGVGo0VC1FRFp2clgyYzJEaEllMkJUeXdpUHFDSXpBSW5SaWp2Tk5LbkVkR3M5Mzd6NGs2ZUlqNnhwMzhoYXphZTVvNGV3?oc=5)
@@ -45,21 +45,18 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **54** 🇺🇸 📹 **Car-Vel Skate Center fire** — The historic Car-Vel Skate Center in Leon Valley was permanently destroyed by a fire on New Year's Day.
   - Angle: Historic Car-Vel Skate Center in Leon Valley destroyed by New Year's Day fire · Show: fire aftermath
   - 2 outlets · first report 6 h ago · [news](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQemNMandMcFduWE1BS3o4bUFxV2Rzc2dzVHp0LUtMVUM4M0lhbWZ3TjVWTzBtU3FnWnp4Q1p5em80U0R6VDlCOS00N3NDcTl0eU5ubHN1TTZQTm5neXBpcWFnUnI4RG5uM1o0T0pGMGExR1Zrdk1LSU5ucFdBUnljdGM3LTVZcHZKTnBfZ3NONHZwWVNHdmpZWk9tVlhPUEFWV2pfaW5CQ1dtanZVb3JWRFJEVlFNcFdBVGttS1NPSTc0Q2hYVTg5cVVSUmx2cDlFUGtRS24tanRYMFZaRXlYUDZqMA?oc=5)
-- **52** 🇺🇸 📹 **Brazos County tanker fire** — Multiple crude oil tanks exploded near Bryan, Texas, forcing emergency evacuations due to hazardous materials.
-  - Angle: Crude oil tanker explosions force evacuations in Brazos County · Show: smoke plume · Next: containment update
-  - 2 outlets · first report 47 h ago · YT best: KHOU 11 5K in 3.1h · [news](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVEVQTWpva0gzQy12Z2Vyd0FmcFZnWUJZN2dVWWFLSlRCbDhoeXVhRkp1N3FDNmtaOHpxeUVYY0dudHF2emhjSnQzZ2F5T0dKWFZpV240YzVYcGhuNkpHWXZYaXRUb3ZfdHpMeHhkTVZOMnp3ZEQzMmtMY2FRYi11TFRMa0w1eHRmYkdOWjkzMjF6OXVXNG5md2JmRkNyNm04ZGl5ck1ZbU1WVU96X2lKLUFJUnFuR2Z4SDlJSHVhWGV2UQ?oc=5)
-- **50** 🇺🇸 📹 **Leetsdale plant explosion** — A worker was hospitalized with burns following a minor explosion at a Leetsdale plant.
-  - Angle: Worker hospitalized after explosion at Leetsdale plant · Show: photos
-  - 3 outlets · first report 42 h ago · [news](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBxZ2ZKenprWV9RTW80eER3Y1ZwcWcydDM4VjI1SzZNNG1sZjdZam03QzRoNjBVVGJkVkxWX3BSdHdYWS03eHVSLUd1MUpxOUI0Z3NZd0N3?oc=5)
 - **49** **Chernobyl power outage** — The Chernobyl nuclear facility experienced a power outage, prompting an alarm from international watchdogs.
   - Angle: Chernobyl Nuclear Power Plant hit by unexpected power outage · Show: none · Next: power restoration update
   - 2 outlets · first report 32 h ago · [news](https://news.google.com/rss/articles/CBMinAFBVV95cUxOVGVCNU1iOGtEUXlHOTR0ZGhBTHRJTHZwVnRSMnNmSG5iVEE0N3NWS3F3Q0pUUG85clh0YUNRSC1EZkktNXJOWUFRM1BuUjViSklvVGpWeU1WZlhuX3hfTkoxekxEMGZpUW1vZmpDUWxYbkdmUFUyS1B6dGlUN2VwU2xkMFVaek5BUkZkTVN4OWp3X0lNRHljM0JUYkQ?oc=5)
 - **49** 🇺🇸 **Fremont plant explosion settlement** — Mothers of girls killed in a Fremont plant explosion have reached settlements with Horizon Biofuels.
   - Angle: Mothers of girls killed in Fremont plant explosion reach settlements · Show: courthouse exterior photos
-  - 5 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMiqgFBVV95cUxObnhjcmlDNjBXOXFtZzdyQzBBTGg1ellEUjJKa3U4YzhjTzBDWmlpZjZLcm9felE1ckk2Uk9mMkp6Q2Y1TjN0Q0tIajhUSTh4NFZUNXJ6dEcxVWdRY2JGNG9CMEZ6RWZHX3Bub3loNWhGNnJPOXZQOTBzeEFDWkhYeFF3TkVoNzR1ME40dmVhaVFWVXg4N2ZuZUVfMUM2YWU4Z25CMzhER0ViQQ?oc=5)
+  - 5 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMiqgFBVV95cUxObnhjcmlDNjBXOXFtZzdyQzBBTGg1ellEUjJKa3U4YzhjTzBDWmlpZjZLcm9felE1ckk2Uk9mMkp6Q2Y1TjN0Q0tIajhUSTh4NFZUNXJ6dEcxVWdRY2JGNG9CMEZ6RWZHX3Bub3loNWhGNnJPOXZQOTBzeEFDWkhYeFF3TkVoNzR1ME40dmVhaVFWVXg4N2ZuZUVfMUM2YWU4Z25CMzhER0ViQQ?oc=5)
 - **47** 📹 **Meghalaya mine blast** — The death toll from the Meghalaya coal mine blast has risen to 13 as another body was recovered.
   - Angle: Meghalaya coal mine blast death toll rises to 13 · Show: mine rescue site
   - 4 outlets · first report 33 h ago · [news](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPYXFWZEpWNTBkakhNcnhnVDJiRzFpTXZQWmpBRHM3VWUxcXdXWkYtcXpnbnlxeG5PMXoyeko2WUdVekVsU0dxaDlscDE5MFR0VVltVU03dXJNZ0t5YktIMlJlLUZVYmwzcklkeWRnRzZ2QmNSQmtQdVRkc2FrVDVPTHkxdk9TSUFKRTBJcVFrZTdpS2ljaHlwTFltcUhFUmYzNENrZldWeFM3OTA3WTNYSHgtMkRQZ0xYWDNHc3dONU9MMndaYzNZMw?oc=5)
+- **46** 🇺🇸 📹 **Leetsdale plant explosion** — A worker was hospitalized with burns following a minor explosion at a Leetsdale plant.
+  - Angle: Worker hospitalized after explosion at Leetsdale plant · Show: photos
+  - 3 outlets · first report 43 h ago · [news](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBxZ2ZKenprWV9RTW80eER3Y1ZwcWcydDM4VjI1SzZNNG1sZjdZam03QzRoNjBVVGJkVkxWX3BSdHdYWS03eHVSLUd1MUpxOUI0Z3NZd0N3?oc=5)
 - **46** 📹 **Substation fire** — A fire at a substation has left 24 homes without power and forced a road closure.
   - Angle: Substation fire leaves 24 homes without power and closes road · Show: fire scene
   - 2 outlets · first report 4 h ago · [news](https://news.google.com/rss/articles/CBMipwFBVV95cUxPUkx0cUdiU2xGWVFkNnBzeGI3NHJzV1A5RnR1VmItc05DaTRHUXM1V05rZVY4X3pPRnd6aG5YOFFpUGZkRkVZMFFqVUtMYlA1S01TX1RWNjNOVms0ejdYTTVWTHFKV2ZnU1pZNVNxYVlqdHZiZTB3UGVVNElVa2ljb0JMN2xfVnVtWVNheEx0eW1PNnNTYTlUSDVaam1SRnhVM0JWQ21YRQ?oc=5)
@@ -68,4 +65,4 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 2 outlets · first report 34 h ago · YT best: KJRH 10K in 7.5h · [news](https://news.google.com/rss/articles/CBMiggFBVV95cUxNZ0s1U29nb0Rza0NscXZTdnhXbl9uLWNXSFFPbnRpR2tjU3Naa2NpMEN5cjdfUGMxU1Y4cnVjT2EtdVlyYmdLZkEyemdqV0I2bkVYWWxEbmVHOE1fQ01rVGZlYkVMX1JWR3hKOHdXSE1GaGFpdkpOcUhxOHI1QTZQdmdn0gGHAUFVX3lxTE9aYS1MZDRhX3psSFVibzROMHc2OXd4eWdVbzhDZkp1QWV2R0lKaEdaZ2JsR2JyR0VKdUxUSzNUUmc2WVF4bVh3bVZDYXRqRkJqWmtQUWZfcEJKMElYalEyNWtNWDdCZjJXZkRmUnhJb3lUSHZNTWtzTF81a04ySFZPbU4xemt2cw?oc=5)
 - **41** 🇺🇸 **Leetsdale plant explosion injury** — One man was hospitalized with burns following a minor industrial explosion at a Leetsdale plant.
   - Angle: Man Hospitalized With Burns Following Minor Explosion at Leetsdale Plant · Show: industrial plant exterior · Next: OSHA safety review
-  - 2 outlets · first report 42 h ago · [news](https://news.google.com/rss/articles/CBMirwFBVV95cUxNZmR1dGdwUklZM1l4TW96dk8tWTUwcDFXMXF6RVRXX3VFM01RTDEydHhLQU82WmFPLWQxOFQyQkFQSjBDdENsaV9kQ2pEWU04WEJ2VE50bk1tR3FvUHZIT3RxTzE0U1c3NjlWYXFPZlZnT2NRUml0MlNhZG9lRDBFdzlkN3E1ZC1EX1RRZVpBaTZRQ3BKNThSdDZKV3c0dG5tMlhnM0NRLVpfNUdNLWQ0?oc=5)
+  - 2 outlets · first report 43 h ago · [news](https://news.google.com/rss/articles/CBMirwFBVV95cUxNZmR1dGdwUklZM1l4TW96dk8tWTUwcDFXMXF6RVRXX3VFM01RTDEydHhLQU82WmFPLWQxOFQyQkFQSjBDdENsaV9kQ2pEWU04WEJ2VE50bk1tR3FvUHZIT3RxTzE0U1c3NjlWYXFPZlZnT2NRUml0MlNhZG9lRDBFdzlkN3E1ZC1EX1RRZVpBaTZRQ3BKNThSdDZKV3c0dG5tMlhnM0NRLVpfNUdNLWQ0?oc=5)

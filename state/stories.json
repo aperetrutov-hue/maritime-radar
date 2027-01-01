@@ -3171,6 +3171,39 @@
   "topic": "Orcas visit Dunedin waters",
   "us": false
  },
+ "dunkirk-lifeboat-restoration": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2027-01-01T23:52:03+00:00",
+  "headlines": [
+   "A 35-foot wooden lifeboat that ran soldiers off the beach at Dunkirk and came home with her stern shot up is back on the water, after an English boatbuilder bought her for exactly what Britain's Girl Guides had raised to build her during World War II"
+  ],
+  "hot": null,
+  "last_seen": "2027-01-01T23:52:03+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNekVIaG0yaldPRGd6Ym4wOVY1UnRFQURWTmpTUjhRSXhaWmJESW1McFEzYjExbk1RVHh0LUJZejF1ZklrWk1WRTRJejEybVlxcDlmRmZtQk16VEF0N2hzVXpvTi1Ia2prcFpmZ1hxTTQ1SmxObDVNX1MzaUlrSG9vZ3o4TWhBT1ZQVy1Ib3lR?oc=5",
+   "published": "2027-01-01T22:00:00+00:00",
+   "title": "A 35-foot wooden lifeboat that ran soldiers off the beach at Dunkirk and came home with her stern shot up is back on the water, after an English boatbuilder bought her for exactly what Britain's Girl Guides had raised to build her during World War II"
+  },
+  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNekVIaG0yaldPRGd6Ym4wOVY1UnRFQURWTmpTUjhRSXhaWmJESW1McFEzYjExbk1RVHh0LUJZejF1ZklrWk1WRTRJejEybVlxcDlmRmZtQk16VEF0N2hzVXpvTi1Ia2prcFpmZ1hxTTQ1SmxObDVNX1MzaUlrSG9vZ3o4TWhBT1ZQVy1Ib3lR?oc=5",
+  "names": [],
+  "one_line": "A historic wooden lifeboat that served at Dunkirk has been restored and returned to the water.",
+  "recent": [
+   {
+    "published": "2027-01-01T22:00:00+00:00",
+    "source": "Autonocion.com",
+    "trade": false
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "Autonocion.com"
+  ],
+  "title": "A 35-foot wooden lifeboat that ran soldiers off the beach at Dunkirk and came home with her stern shot up is back on the water, after an English boatbuilder bought her for exactly what Britain's Girl Guides had raised to build her during World War II",
+  "topic": "Dunkirk lifeboat restoration",
+  "us": false
+ },
  "ecuador-boat-sinking-dec-2026": {
   "alerted": null,
   "big_sent": false,
@@ -11826,58 +11859,6 @@
     "ratio": 2.3,
     "title": "Reckless Cruise Passengers Don’t Care About Getting Banned ",
     "views": 146533
-   }
-  ]
- },
- "yt-cruise-ship-christmas-day": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -9,
-  "first_seen": "2026-12-25T03:50:32+00:00",
-  "headlines": [
-   "Surfing Santa spreads holiday cheer in SoCal",
-   "St. Kitts welcomes four cruise ships on Christmas Eve amid busy holiday season",
-   "Royal Caribbean Cancels Symphony of the Seas’ Christmas Day Visit to Cozumel"
-  ],
-  "hot": null,
-  "kind": "evergreen",
-  "last_seen": "2026-12-25T23:20:15+00:00",
-  "latest": {
-   "link": "https://www.cruisehive.com/royal-caribbean-cancels-symphony-of-the-seas-christmas-day-visit-to-cozumel/228895",
-   "published": "2026-12-25T22:58:56+00:00",
-   "title": "Royal Caribbean Cancels Symphony of the Seas’ Christmas Day Visit to Cozumel"
-  },
-  "link": "https://youtu.be/tvkFqHl82LE",
-  "names": [
-   "Symphony of the Seas"
-  ],
-  "one_line": "This video explains the typical activities and atmosphere on a cruise ship during Christmas Day.",
-  "recent": [
-   {
-    "published": "2026-12-25T22:58:56+00:00",
-    "source": "Cruise Hive",
-    "trade": true
-   }
-  ],
-  "score": 49,
-  "sources": [
-   "NewsBreak: Local News & Alerts",
-   "WIC News",
-   "Cruise Hive"
-  ],
-  "title": "What ACTUALLY Happens on a Cruise Ship on Christmas Day",
-  "topic": "Cruise ship Christmas day",
-  "us": true,
-  "yt": [
-   {
-    "channel": "Embrace Today",
-    "hours": 215,
-    "id": "tvkFqHl82LE",
-    "published": "2026-12-23T23:33:34+00:00",
-    "ratio": 1.7,
-    "title": "What ACTUALLY Happens on a Cruise Ship on Christmas Day",
-    "views": 60134
    }
   ]
  },
