@@ -1353,12 +1353,12 @@
   "added": "2026-12-23T10:19:24+00:00",
   "first": "2026-12-21T20:45:19+00:00",
   "last_check": "2026-12-31T08:04:09+00:00",
-  "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQTHdQNTI1QURDdm4zX0ZuWG1QNDM0QTRnQnpWaVVvTTNaNVFMcnBnSHVEbWV1MjJaLWxiajFINGFuVldDVnFRTHM4ajFqc0gyNWFkNjhqMHZ5V2VFT21lZTBGdmdwOGozOF9MdHVDODBtd3lxbzg1THVnTzBHYmJndWtHeWF2WmI5SjY2aXpfY3hmdmlwcDFmM1ZsdjN5RDlDWjZqTEJXZzRfSS0yLW1IbWlwX0lsODA2STM5ak9tUUFNbzJlazBxTTIzNnRaZEk1TkQzNDJZUWVvcnRKSndBRWtIcGNUOW8?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxONGVnMnpTX01qcmJwQVRiRENwTHFieEZyb0lVUjhWaXlEZ19jWmxNVHZBV3BGM0hrd1hxbWh0Z3dxY1lPanpTUTFISEJDNGhhOFFYZDdxSkVqU1ZZWVhWLVBiaHNkUmxETm5WdTA1QzdpTzh5QUdrMU5GMWV2UHpHamhicHJxcWJJY0Z0Ni1GY2pCZ0FPZHo0RVRYbnBXWTQyYjE4X0pmNkctWHZDc0QxOVFPSXpXS3JkWVZhcVJwSnUxaTYtaXk1RUI2eG5sNGlHQ2lXV9IB2gFBVV95cUxOTUdTT2JJbm5jbzdTTUlKd3NhZ0lFS0taTWFROUdFQXpjSGdFVW40TmRYZ29GdVlfVDU2UGRzSWRqaDFiMWc0QU1pMkRPa3lQRTRPOFdBUFZmRmtxYmNVOVJFRVhYZEFUTFBlN2VlYVVJZ3Jpb25CU2Q5OF95QWlYWHJGR0FkQ0Rva1VvcEtKMzZ0LUhORFBoUUt2dFM5ei1relpkaU1GUnhZeUxtMWhyR2dVMTJlZXQ1TUFCbFctZlZSbExNdXVwSHBuVHlNeUJjUWZhWnFPWjdkQQ?oc=5",
   "next": "final recovery report",
   "next_date": "2027-01-05",
   "niche": "DISASTER",
-  "one_line": "The death toll from the Meghalaya coal mine blast has risen to 13 as rescue teams recover more bodies.",
-  "topic": "Meghalaya coal mine disaster",
+  "one_line": "The death toll in the Meghalaya mine disaster has reached 13 as rescue efforts face toxic gases and waterlogging.",
+  "topic": "Chinakuri mine disaster rescue",
   "waves": [
    {
     "at": "2026-12-23T10:19:24+00:00",
@@ -2726,6 +2726,16 @@
   "topic": "Diógenes Vinicius boat tragedy",
   "waves": []
  },
+ "brazos-county-oil-fire": {
+  "added": "2027-01-01T01:34:37+00:00",
+  "first": "2026-12-31T04:11:57+00:00",
+  "last_check": null,
+  "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNTUFvc3Z0S3lmc3dldF9nUDlCMnpWSTV0THpOZHA5alNwb0NJR0ZubnZUdG5FdHpZNTFpdWdxZWxXdGFWSHJ2dlBwanBRWmN1ZVExZU1pbDVYRXhVdXFMejYxREp4OU12SkFILVBRUzlPSGpvaE1qaW5YX1l6UHkydGxHdUFCQm1SN1BTbTFUcl9WaVlaX3R1YlFTeFhJdHZMcThjSnh1LTFFWWxqbjJUQXd5bFVEM01PcTlMZExRRlgwZkh3NXFaaHlNYXhsdw?oc=5",
+  "niche": "DISASTER",
+  "one_line": "An explosion sparked a massive fire at a crude oil facility in Brazos County, Texas, forcing evacuations.",
+  "topic": "Brazos County oil fire",
+  "waves": []
+ },
  "brazos-county-tanker-explosion": {
   "added": "2026-12-31T21:11:58+00:00",
   "first": "2026-12-30T22:23:00+00:00",
@@ -3582,10 +3592,10 @@
   "first": "2026-12-30T20:35:00+00:00",
   "last_check": "2026-12-31T05:08:02+00:00",
   "link": "https://youtu.be/lVfY2_XobBI",
-  "next": "storm landfall and flood updates",
+  "next": "storm dissipation",
   "next_date": "2027-01-02",
   "niche": "WEATHER",
-  "one_line": "Heavy rain and flooding impact California as winter storms continue through the New Year.",
+  "one_line": "Severe winter storms bring heavy rain, flooding, and power outages across California.",
   "topic": "California winter storm",
   "waves": []
  },
@@ -3652,7 +3662,7 @@
   "next": "storm landfall",
   "next_date": "2027-01-01",
   "niche": "WEATHER",
-  "one_line": "California storm forces the cancellation of New Year's parades and leaves thousands without power.",
+  "one_line": "Los Angeles has canceled its New Year's parade as a major storm leaves thousands without power.",
   "topic": "California storm parade cancellation",
   "waves": [
    {
@@ -3699,6 +3709,18 @@
   "next_date": "2026-12-29",
   "niche": "WEATHER",
   "one_line": "Southern California is bracing for multiple storms bringing heavy rain, snow, and strong winds.",
+  "topic": "California winter storm",
+  "waves": []
+ },
+ "california-winter-storm-new-year": {
+  "added": "2027-01-01T01:34:37+00:00",
+  "first": "2026-12-31T05:01:06+00:00",
+  "last_check": null,
+  "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE92NVQ0T2ZBek5lYnNxOXotakZkVkt5cmZlVnFtZFFrZVE5dFl2Ym1lWV9uS0dfNWNsMWpqZUcwU2diWnJ2SnFZSDNEM1ozZng5dEgtdlk5X3BfY2loa0JXY044OEFiMnU0Zjhsa2NxOTlRVUZ4MTBUdWZNUTU?oc=5",
+  "next": "storm damage assessment",
+  "next_date": "2027-01-03",
+  "niche": "WEATHER",
+  "one_line": "A massive winter storm has brought blizzard conditions to the mountains and flooding to Southern California.",
   "topic": "California winter storm",
   "waves": []
  },
@@ -6151,12 +6173,12 @@
   "added": "2026-12-31T18:46:36+00:00",
   "first": "2026-12-30T14:31:57+00:00",
   "last_check": "2026-12-31T18:46:36+00:00",
-  "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1FampCcXZQN05SenhRNlNfazFXUng1RjNCZHZtcUc2TTVYbFE4eHlVV2JEeWF3ZzQ2ajBz?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUFI4NWk1NUd2dy00QkJTbGptUVhfTk10eXowX1BPaHNsTk5sandjTVQ1LXJpbW1wUkZ2SUZDV2liYTdnNWlCcUZ3eC05MVdsNnJrSjkwR1Y3OG5yb0NDOFZCcmRVdVRTS0c2X3F5YlIydFMzWWM5RDR6dUtGazRJZEY1aHhPX3pTeEdsT08wNER0dEdHU2l6bFg3dXBfaU9ucUVydWxxUHNpemtT?oc=5",
   "next": "official investigation report",
   "next_date": "",
   "niche": "BOAT",
-  "one_line": "Soccer star Diogenes Vinicius died in a boat accident while attempting to save his 11-month-old son.",
-  "topic": "Diogenes Vinicius boat tragedy",
+  "one_line": "Santos goalkeeper Diógenes Vinicius died in a boat accident while attempting to save his 11-month-old son.",
+  "topic": "Diógenes Vinicius boat tragedy",
   "waves": [
    {
     "at": "2026-12-31T18:46:36+00:00",
@@ -6586,11 +6608,11 @@
   "added": "2026-12-31T01:14:14+00:00",
   "first": "2026-12-30T21:17:53+00:00",
   "last_check": "2026-12-31T01:14:14+00:00",
-  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQU3NwTkdfdGIyUVFEdzA0THJfLUx3SXBpQnpjUzhXbG5EZjJQNUJSYjhpbGw4RGY0RVlwMTFhd0tvR0pxTi1WTGxUZklLNXhEM3RIREtYZzZFMW80TUpMZmIyUFI3Z0RWVjRBMVNWY1ZBVzVybUpBdUdUcHBDaDZieGc1RkM4YlNZZWJwV2dzUjU3NE53OFVCM2trY2l0YVlaUlhpMF8yQ3fSAa4BQVVfeXFMT1kxZk4yYU50S2lDcVRNb3JiZ0FHT2JiUHozdVB0U0N0T0ljNmgwU1BaTWI1eFBqc2VGZlZSb1c4anB6UXliVmVHQjRYZ0xlRjNSTENPZF9vN1Jyb2luNHRhYUFwM2lsZ1E0Qnc1aUtCUzIxcVdpVWVRTFRlQmMwMDhKc0hUY1VLUURzMGxtYnlTeHhGZTZPOWF3bjVTSUUxVlJSelNaaVdJTWdMaEJ3?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPV1RDT3VNaXg1bzVIbjVOSzYxMGdicXJaNWlhVG9NV0VHVlN2cVE1Z1FrNGNva1B4Y2JUWDJIemJubEIxWDJJWk9iU1N0MU4zMktxV0RsSTRaTExrRjlSamJWVERDeG8wNU5KRUJpMjh6cXBtcGUxRTdCT3d1REdpY3AyVHc0NjFPX2JnYTMyV0VfWEpSVmphS2pnUTFkUVNxNFplY3NZR2lqRTlsUG5ELXdFSHNVN29rU2FSVNIBwgFBVV95cUxNX0NEVmwxT0NXaEFTNXUyZ2pTVnZmc05CS0tTNGVBbW1jMnMyRVhhY1otSGFTMzlYSDV6cTZycHE4cGRwMVJCci15cFRoNmJjcmsxc1h3MVA4NHIwaERkbFctZGNnTWpkUm12ZGxLa29yemhneXNBMVFLLXFFQ0pXTTEzT3ZzOXduUmpOYm9GNUx5WVUwb3FTczFHNkRYNnlBX1h1VkpOYkxZdHNtZDk2UGxxYWtWZmRZa0NKdExqdVg1UQ?oc=5",
   "next": "NTSB-style investigation report",
   "next_date": "2027-02-01",
   "niche": "FLIGHT",
-  "one_line": "A military plane crashed into buildings near an Ecuador airport, killing at least two people.",
+  "one_line": "An Ecuadorian military plane crashed into buildings, resulting in two fatalities.",
   "topic": "Ecuador military plane crash",
   "waves": [
    {
@@ -8621,7 +8643,7 @@
   "next": "arrest report",
   "next_date": "2027-01-02",
   "niche": "FLIGHT",
-  "one_line": "A Frontier flight was evacuated following a bomb threat reporting multiple devices on board.",
+  "one_line": "A Frontier flight was evacuated after a caller reported multiple bombs on board.",
   "topic": "Frontier flight bomb threat",
   "waves": []
  },
@@ -10847,12 +10869,12 @@
   "added": "2026-12-31T10:59:04+00:00",
   "first": "2026-12-25T15:58:14+00:00",
   "last_check": "2026-12-31T10:59:04+00:00",
-  "link": "https://www.nytimes.com/2026/12/31/world/asia/india-avalanche-kashmir.html",
-  "next": "search and rescue updates",
+  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQ3hRUW9QM1B0Y3JETlRPYkkyYkFranlwaFRWMnYzaGVCM2xkRFlRTHhQTk5BaU9UWmJoOVdDWmVyVDhwSlBVcDhqa1QyNUo0T2ZYWVcyZzkzYmt1MzhGVWhoSkhEbE92Y0lXNXlnOVoxT3dySXpyb09ycmZXN1Mzbl85VmpHZUFlTFBLcGJYVjFwWDUyal9jdEpSZTJKZV90LWMwdk9Ic29nckRWMGFPcXI4N1ItNW56TUg2MDFmZHFyejFZenFaUGt5Zw?oc=5",
+  "next": "search and rescue update",
   "next_date": "2027-01-02",
   "niche": "DISASTER",
-  "one_line": "An avalanche in Kashmir has buried a village, with dozens feared dead.",
-  "topic": "Kashmir avalanche",
+  "one_line": "At least 65 people were killed after an avalanche buried a remote village in Kashmir.",
+  "topic": "Kashmir avalanche disaster",
   "waves": [
    {
     "at": "2026-12-31T10:59:04+00:00",
@@ -16293,7 +16315,7 @@
  "our-alalunga-v": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-12-10T00:00:00+00:00",
-  "last_check": "2026-12-31T19:15:32+00:00",
+  "last_check": "2027-01-01T01:34:37+00:00",
   "next": "Possible recovery operations or international maritime investigation reports",
   "next_date": "2026-12-24",
   "niche": "BOAT",
@@ -16324,7 +16346,7 @@
  "our-amazon-767-miami": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-12-01T00:00:00+00:00",
-  "last_check": "2026-12-31T19:15:32+00:00",
+  "last_check": "2027-01-01T01:34:37+00:00",
   "next": "Release of the NTSB preliminary investigation report",
   "next_date": "2027-01-15",
   "niche": "FLIGHT",
@@ -16346,7 +16368,7 @@
  "our-andrew-mahn-n40812": {
   "added": "2026-12-22T14:37:41+00:00",
   "first": "2026-12-13T00:00:00+00:00",
-  "last_check": "2026-12-31T19:15:32+00:00",
+  "last_check": "2027-01-01T01:34:37+00:00",
   "next": "Official statement from the NTSB or State Department regarding the pilot's status",
   "next_date": "2026-12-27",
   "niche": "FLIGHT",
@@ -16634,7 +16656,7 @@
  "our-key-bridge-dali": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2024-03-26T00:00:00+00:00",
-  "last_check": "2026-12-31T19:15:32+00:00",
+  "last_check": "2027-01-01T01:34:37+00:00",
   "next": "Court proceedings and settlement disbursement updates",
   "next_date": "2027-01-15",
   "niche": "BOAT",
@@ -16657,7 +16679,7 @@
  "our-laguardia-ac8646": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-03-22T00:00:00+00:00",
-  "last_check": "2026-12-31T19:15:32+00:00",
+  "last_check": "2027-01-01T01:34:37+00:00",
   "next": "Federal disciplinary hearings or further NTSB findings",
   "next_date": "2027-01-15",
   "niche": "FLIGHT",
@@ -16785,7 +16807,7 @@
  "our-learjet60-greenacres": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-11-01T00:00:00+00:00",
-  "last_check": "2026-12-31T19:15:32+00:00",
+  "last_check": "2027-01-01T01:34:37+00:00",
   "next": "Final NTSB accident report",
   "next_date": "2027-06-01",
   "niche": "FLIGHT",
@@ -16911,7 +16933,7 @@
  "our-maine-silo": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-12-01T00:00:00+00:00",
-  "last_check": "2026-12-31T19:15:32+00:00",
+  "last_check": "2027-01-01T01:34:37+00:00",
   "niche": "ENG",
   "one_line": "sawdust silo explosion at Robbins Lumber, Searsmont, Maine, 3 dead; OSHA settlement terms and the State Fire Marshal final report still to come",
   "ours": true,
@@ -16921,7 +16943,7 @@
  "our-mh370": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2014-03-08T00:00:00+00:00",
-  "last_check": "2026-12-31T19:15:32+00:00",
+  "last_check": "2027-01-01T01:34:37+00:00",
   "niche": "FLIGHT",
   "one_line": "Malaysia Airlines MH370 new seabed search by Ocean Infinity",
   "ours": true,
@@ -16931,7 +16953,7 @@
  "our-new-orleans-riverboat": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-11-20T00:00:00+00:00",
-  "last_check": "2026-12-31T19:15:32+00:00",
+  "last_check": "2027-01-01T01:34:37+00:00",
   "niche": "BOAT",
   "one_line": "riverboat capsized in New Orleans, cofferdam and airbag salvage",
   "ours": true,
@@ -16941,7 +16963,7 @@
  "our-new-orleans-tanker": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-11-16T00:00:00+00:00",
-  "last_check": "2026-12-31T19:15:32+00:00",
+  "last_check": "2027-01-01T01:34:37+00:00",
   "next": "Release of preliminary NTSB accident report",
   "next_date": "2027-01-15",
   "niche": "BOAT",
@@ -20361,10 +20383,10 @@
   "first": "2026-12-30T07:44:15+00:00",
   "last_check": "2026-12-31T07:34:40+00:00",
   "link": "https://youtu.be/oDigSQYJII0",
-  "next": "storm impact report",
-  "next_date": "2027-01-02",
+  "next": "storm clearing",
+  "next_date": "2027-01-03",
   "niche": "WEATHER",
-  "one_line": "Blizzard conditions bring whiteout and heavy snow to Lake Tahoe with 10 feet forecasted.",
+  "one_line": "Sierra Nevada blizzard brings whiteout conditions and 10 feet of forecasted snow.",
   "topic": "Sierra Nevada blizzard",
   "waves": []
  },
@@ -21989,7 +22011,7 @@
   "next": "containment update",
   "next_date": "2027-01-01",
   "niche": "DISASTER",
-  "one_line": "A hazardous materials fire in Texas has forced evacuation orders due to heavy black smoke.",
+  "one_line": "A hazardous materials fire in Texas has forced evacuations as black smoke fills the sky.",
   "topic": "Texas hazardous materials fire",
   "waves": [
    {
