@@ -790,7 +790,7 @@
  "albuquerque-house-explosion": {
   "added": "2026-12-25T22:51:00+00:00",
   "first": "2026-12-24T18:24:33+00:00",
-  "last_check": "2026-12-29T13:15:47+00:00",
+  "last_check": "2027-01-01T16:36:21+00:00",
   "link": "https://youtu.be/A5al3_MACM0",
   "next": "investigation report",
   "next_date": "2027-01-25",
@@ -845,15 +845,18 @@
   "first": "2026-12-31T22:32:32+00:00",
   "last_check": "2027-01-01T02:33:16+00:00",
   "link": "https://youtu.be/h1EFFsk5ki8",
-  "next": "NWS damage survey results",
-  "next_date": "2027-01-02",
+  "next": "NWS damage assessment report",
+  "next_date": "2027-01-03",
   "niche": "WEATHER",
-  "one_line": "A tornado caused significant damage and sent debris flying through the Altadena neighborhood during a severe winter storm.",
+  "one_line": "A tornado swept through Altadena, California, sending debris flying and prompting emergency warnings.",
   "topic": "Altadena tornado damage",
   "waves": []
  },
  "altadena-tornado-storm": {
   "added": "2027-01-01T07:24:34+00:00",
+  "aka": [
+   "california-tornado-storm"
+  ],
   "first": "2027-01-01T00:28:15+00:00",
   "last_check": "2027-01-01T07:24:34+00:00",
   "link": "https://youtu.be/ydm0ke63CV0",
@@ -3834,12 +3837,12 @@
   "added": "2027-01-01T13:41:39+00:00",
   "first": "2026-12-31T23:46:00+00:00",
   "last_check": "2027-01-01T13:41:39+00:00",
-  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWWNoZFBJcEprNU5wS2Y5RWNOS21rUG9aOGtYTXNHbksxUmM5V0NUckh2S3RhTlFvVkE1M3BqMG9KUHp1Rmt2OFJHSVd4bU9mbEstVTNwYmJYTkRlVTNZV185NDJkUl9sZ2QtVHBYTHRXTXZyVmRFWXpoRG84RTVTTW1lRjRtZTFobms4VXlYOUpZRWZjMGFGWjhrenBXQXd4VWFoWEZESFdLUQ?oc=5",
-  "next": "Damage assessment reports from local emergency management agencies",
+  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1fTTZIX3VMSUpnNW9BMzdveW9ndm4ydHlnTS1WcEZ6OE43Qmx3elY2SFYtclFsUDlBTU4weUxrZ3RLU2NNMm9ieXlidkFHcW5yZDJwdjN1YUJIZFRqb0hheVZBeUdfUllyY3RmZ0pjZw?oc=5",
+  "next": "damage assessment reports",
   "next_date": "2027-01-02",
   "niche": "WEATHER",
-  "one_line": "A powerful winter storm triggered multiple tornado warnings across California, with confirmed damage in Altadena.",
-  "topic": "California winter storm and tornadoes",
+  "one_line": "Tornado warnings issued across Los Angeles and Santa Barbara counties as severe storms strike California.",
+  "topic": "California tornado warnings",
   "waves": [
    {
     "at": "2027-01-01T13:41:39+00:00",
@@ -4207,7 +4210,7 @@
    "drew-taggart-hit-by-drone-concert"
   ],
   "first": "2026-12-20T20:39:37+00:00",
-  "last_check": "2026-12-29T12:46:05+00:00",
+  "last_check": "2027-01-01T16:36:21+00:00",
   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRGt6S0YxaS03eHpiTjg2blV2cHQwUVJ5dFpudjhEaFRtbWRxZzBOMFVKN3ZaWi0tWm5wU2hpZHBtQ0RMZVNEUTd3cS1qemVaWmc4bWl4ejEwMy1jS3o0RlVLQkYtN055SG0tczgzZTZHMzI0VHUtZ3d3Z2lYU3JxYV96UUctQS1aNW1Kejg3NDlUSV9Ka0dVRGJBdWQyVGNzQ3VkdGtwYVdIS3Bjb3psSzFCT0d2YTVTUWJOSmk5Tlhld9IBvgFBVV95cUxOVk9EYnNURGpqU3A4NWNvTGNQZTlVTmdfZVVzcWp4WktJWDhnNU1JVUwtbWRtXzJzamhZb2hTSWgzZ3NHX3BPYlFQZ2VGU1M0OHhmOC1jckNjUWN0b0NmNjFGZGtSUldtNDJGZV9oSnpoQklQV01xZV9oSG1VVWJucDViQmNqZlNHSG1MWi1vX3hKajdSdmRWdXNjODVEYmt4S29BN1lqMkVhbVowV3JzRGx1aHJFd21CNFFJOENB?oc=5",
   "next": "Concert organizer safety response",
   "next_date": "2026-12-24",
@@ -4276,7 +4279,7 @@
  "china-chemical-plant-explosion": {
   "added": "2026-12-24T09:36:26+00:00",
   "first": "2026-12-23T01:07:48+00:00",
-  "last_check": "2026-12-29T13:15:47+00:00",
+  "last_check": "2027-01-01T16:36:21+00:00",
   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZ3VWclZrR20wam1HRGVSV2ZCUS0wWFBzck1uRWFiREZrX2c5TXkyWDdKQjdkeVFJU0t0R3U0b3FZUXFMU3l1cW56UV9kOGYzaFhxNFItVWRhb1pzMEVuaTNwRGRqNFViSDVFemUxcnZWRVRBMVh6a2JfMzNWUHhWUnBwWVVreDVzdlZpdzdfTVZSWndIckxqSjNvemNxZURoVUHSAVpBVV95cUxQWTRWV3EyVXE4T3haX3lwUDVQSFh6TlE0RlFaV3BYM3A3a0kxT0IyRy1jSmhKRUVNcnVvcXVHRnExeDVCVWp6NVlpc3RhODFfUmplTzRpejlIMFE?oc=5",
   "next": "investigation report",
   "next_date": "2027-01-25",
@@ -6441,7 +6444,7 @@
  "dramatic-plane-crash-explosion-footage": {
   "added": "2026-12-19T22:19:10+00:00",
   "first": "2026-12-19T18:16:20+00:00",
-  "last_check": "2026-12-29T12:46:05+00:00",
+  "last_check": "2027-01-01T16:36:21+00:00",
   "link": "https://static.klipy.com/ii/4e7bea9f7a3371424e6c16ebc93252fe/eb/39/dliwS51tc9jrQP.gif?hh=156&ww=320&mp4=lY0iEHLSUeHTmkOOncJ7&webm=GJ7daPhhmCHKyP",
   "next": "NTSB update",
   "next_date": "2027-01-20",
@@ -8700,7 +8703,7 @@
  "florida-severe-weather-tornadoes": {
   "added": "2026-12-15T10:12:44+00:00",
   "first": "2026-12-14T11:24:44+00:00",
-  "last_check": "2026-12-29T12:46:05+00:00",
+  "last_check": "2027-01-01T16:36:21+00:00",
   "link": "https://youtu.be/QMGIoIMdIj8",
   "next": "Flood warning updates",
   "next_date": "2026-12-18",
@@ -11239,7 +11242,8 @@
   "aka": [
    "ajk-snowfall-avalanche",
    "gurez-avalanche-boy-found",
-   "gurez-avalanche-disaster"
+   "gurez-avalanche-disaster",
+   "kashmir-gurez-avalanche"
   ],
   "first": "2026-12-25T15:15:19+00:00",
   "last_check": "2027-01-01T15:08:44+00:00",
@@ -12104,8 +12108,8 @@
   "first": "2026-12-28T22:32:38+00:00",
   "last_check": "2027-01-01T16:07:16+00:00",
   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPSTY5TFZkZ25vaV9IOExiXzBWODQwc0g1TlplYURQVlpTNlhRVE5NUGxhMk1sbUQ4enBJRWJKQmp5Ny1yY0xZUUxNV2JBWF9Vd2xtNS1mY1lVd0o0Sy1DRkxMLUhWd1JrXzkyMDNHb3lWRGpNeExLRXpMU1ZqX2hSSHN2dDBUTDJ4SEJkekk1b0F3YlBZallna21NZkhiRHZRbS1IcEpfd0tBXzladS1qTk5rSDBsNzRjSk9NNnZ0RC05bHJVY3hteUxSN3BhT0ozUnVVRkNIOFVHd2swOUxUVVRBTjk?oc=5",
-  "next": "Wildlife officials' final determination on the alligator's involvement",
-  "next_date": "2027-01-07",
+  "next": "coroner final report",
+  "next_date": "2027-01-15",
   "niche": "ANIMALS",
   "one_line": "A 27-year-old Louisiana man was found dead in a canal following a fatal alligator attack.",
   "topic": "LaPlace alligator attack",
@@ -13944,7 +13948,7 @@
  "microsoft-azure-indigo-outage": {
   "added": "2026-12-14T17:16:54+00:00",
   "first": "2026-12-14T02:13:47+00:00",
-  "last_check": "2026-12-29T12:46:05+00:00",
+  "last_check": "2027-01-01T16:36:21+00:00",
   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOc2pxU0NHRjJvVFVFbGJEblZYZEowMVZqNHNJc1VZUHlNamdZNDhUeU1ZY294NmxpRHI5R3VPNjlESUVHYlZIS2tkWVk0TmdGQzdZTnlXU0tEX0ZzcmNKREduQXZRbTZ2NVdmY0E0VGFZZHV2aVRsNnMwbE1ocl9LSnNCcmptczhmRElkSG1JbFZHZEZ2Yjdpb0RR?oc=5",
   "next": "Aviation authority compliance report",
   "next_date": "2026-12-22",
@@ -21646,7 +21650,7 @@
  "spacex-starship-florida-booster-test": {
   "added": "2026-12-18T09:41:14+00:00",
   "first": "2026-12-17T11:00:00+00:00",
-  "last_check": "2026-12-29T12:46:05+00:00",
+  "last_check": "2027-01-01T16:36:21+00:00",
   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNV0l5TUQ1TzIzNFg1YWRWSzRrUW04ZHVjUjhSM1ZjdXk5eExyQTdyMHMtRDVwOXN4NVJ2RVVKVjR0N3BmZjFjUm1hSThLemRWdnpXdFhiNElfSVU0Tk4xbHhBc2c2OGV5M2N0RVZ3MDNEeXhwTklnZWZ6MF84OEg3Nlh2Z3dtdjFN?oc=5",
   "next": "Propellant test at KSC",
   "next_date": "2026-12-19",
@@ -23364,7 +23368,7 @@
  "us-christmas-storm-travel-power-outages": {
   "added": "2026-12-25T20:54:11+00:00",
   "first": "2026-12-24T21:17:00+00:00",
-  "last_check": "2026-12-29T12:16:22+00:00",
+  "last_check": "2027-01-01T16:36:21+00:00",
   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUGVvZEo4X3VWSExmVXFGWWZPMDJlNWZybW04OTMwSEQzSW4tUVNhb1plV25USzVvRFpfYmUwZGNMSXEwWndVUEZSWWNtUGcyMWFyR3VpRVhWQWhWRFN3ZkhrYmZYZ1VWTnl3QVVUTlJlVlhPdmZGTzZSNkFpbTNucXRDX25HQURvWUJLN2ZvTXVoV2dUNmVwNnBHbWFwd0lQR3o1QkZQY016VXN4XzNKNzBfYjNhZWNKQkVN0gHAAUFVX3lxTE9qZUI5M2RhSExOWmplaEJ4TDY2LVV2YnJtakNFWWh0ZDNDbHJaNWpCbWhBWWQ2eEF4bnZyRDh6YUc4WHFndVZ6aEVVR3hTTWVhWkVRdmpMc3ptWHJrS193SkR1MEM5UE5uSnJ2U3hEc0JiUEtQT0VTTEtYZzNIbDFaeGNOX3hQekNRbXlyd2xfYUlDZlAwZE9lb2NZSi00M0p3ZHpVSVdlZ0tqZFRhbG1WMTZNd0pYUENKVFFyWDlNbg?oc=5",
   "next": "Power restoration update",
   "next_date": "2026-12-27",
@@ -23386,7 +23390,7 @@
  "us-christmas-travel-chaos": {
   "added": "2026-12-25T20:54:11+00:00",
   "first": "2026-12-25T00:54:49+00:00",
-  "last_check": "2026-12-29T12:16:22+00:00",
+  "last_check": "2027-01-01T16:36:21+00:00",
   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNUGk0YTJuZGhGY2ZVLVZkams3Rk5BWm9KSC1ESE1YRVZObmItS2loVlQ0SDNlZnRmVGZjNTNOS2ZtYkRNR1owb2NtdUJ0R0kwbndqeENxeVRTeF8tQ3VKOUFZVVQ5WWpDNndiRmJRM1hqQktfZFJWNlFFNkZaMlE2RjFNTFdUaHdha2lEdklfd2txVEIxLW4ySlNOek1sb3RBcE9hOUhjR2tOTU16RHJtMU9pa1BLNDMwUkRPalc2d0U4b0JsSXVtQUozQjRMTWpJc1ZVX01HNzlWaVRuTjljQ3d2X2NrNFFOMFFNa3ZwNFBsakVn0gH6AUFVX3lxTE4yejNqYXVRRVFHSmt0TmNzVmNNRUsxZXhWa1FDTkJzQjhWUGFRY1kxR0ZEVFNoVDN2SllnZmk5cFF1bXdWaEpyb0lwOWlTVHNMMjhEbkJzQmZFUzV5QUN6ckVsLTBXX1dPU0FCYm1ETlFIc2hUbEZPTlloSWluYzFOREdVNDY3ZnJjc3JTY0xVM0F0THVYQUI3RWp3S2ZEbGloQllRNnEwbWNFQ0VkUnVnNzVER0JDem41WDQ4RzMwWXB5dy1uSjJBYzZvU20xaU9ZQXN4RmlMM213VzE0aUZfa0NlOXRhVXhMbG1ud3ZMSHg1bXNoaWJjbnc?oc=5",
   "niche": "FLIGHT",
   "one_line": "Severe Christmas storms caused 10,000 flight delays and a Delta jet to skid off a taxiway in Minneapolis.",
@@ -24043,8 +24047,8 @@
   "last_check": "2027-01-01T03:02:14+00:00",
   "link": "https://youtu.be/FliIjzAOPj8",
   "niche": "DISASTER",
-  "one_line": "A broken ice jam sends a massive torrent of ice down a Vermont river.",
-  "topic": "Vermont ice jam",
+  "one_line": "An ice jam broke in Vermont, sending a massive, destructive torrent of ice down the river.",
+  "topic": "Vermont ice jam flood",
   "waves": []
  },
  "vermont-ice-jam-flood": {
@@ -24073,12 +24077,12 @@
   "added": "2027-01-01T03:31:49+00:00",
   "first": "2026-12-31T00:00:00+00:00",
   "last_check": "2027-01-01T03:31:49+00:00",
-  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPckMwdlc1U2lSYm9tdi0ybmRjX3lPUW5OMWt5bVNMbndqaVMwdnJwZFpVU3lpc0liZnFDMWlQb1N3T01BUjhxQ0E3bXgtdGNGeFh5SlhmdnZKclZlUVlOeS1vSndrbk9oVjNvRXVuLUVTMElWVTV0MURpS3BBMk9MYg?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVVlEc1ZZTjBnZndfdF9mWFhUdnB6YV94cTJBQ3VLN1lLTlB4VXd6TzFVSERaVTMzRFdYZlNBQ2JzRGx5QWNobWIyLUR0UHU4TUNNZXpYTXNhd1VoQzRrR1FxWmZ4Z1FmelBLMDZKODc2VWF0N0ZQbU5DQnlTQU12TVRGbWJkUzJQcVRCc1czNUo2NFplVE90UzJ3X0otOWRNdGFfcFFpRURNa0VJMFBmTFlPbHJBSjhxWVJ0b3NSeU5TaWF5d0szTg?oc=5",
   "next": "Cybersecurity investigation report",
   "next_date": "2027-01-10",
   "niche": "TECH",
-  "one_line": "Virginia has become the fifth state this month to declare a cyber emergency due to escalating AI-fueled attacks on state systems.",
-  "topic": "Virginia cyber emergency",
+  "one_line": "Virginia Governor Spanberger declared a state of emergency in response to ongoing and escalating cybersecurity threats.",
+  "topic": "Virginia cyberattack emergency",
   "waves": []
  },
  "virginia-cyberattack-emergency": {
@@ -24832,7 +24836,7 @@
  "winter-storm-mountain-snow": {
   "added": "2026-12-21T04:04:38+00:00",
   "first": "2026-12-19T19:46:38+00:00",
-  "last_check": "2026-12-29T12:16:22+00:00",
+  "last_check": "2027-01-01T16:36:21+00:00",
   "link": "https://youtu.be/e4q0C_7u_7A",
   "niche": "WEATHER",
   "one_line": "Winter storms bring heavy snow to mountain passes and metro areas, impacting holiday travel.",
