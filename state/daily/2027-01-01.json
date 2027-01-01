@@ -1,5 +1,5 @@
 {
- "ai_calls": 89,
+ "ai_calls": 93,
  "alerts": [],
  "blocked": [
   {
@@ -991,6 +991,20 @@
    "story": "hms-glasgow-fire-flooding",
    "title": "Sabotage ‘cannot be ruled out' after £1.5bn Royal Navy warship damaged",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "coast-guard-report",
+   "title": "A busy 2026 for Bundoran RNLI volunteer crew",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "cruise-news-roundup-dec-2026",
+   "title": "Disney isn’t on the CDC’s list of cruise ship outbreaks for 2026",
+   "us": true
   }
  ],
  "morning_sent": false,
