@@ -1,5 +1,5 @@
 {
- "ai_calls": 150,
+ "ai_calls": 151,
  "alerts": [],
  "blocked": [
   {
@@ -1507,6 +1507,20 @@
    "story": "glass-eel-smuggling",
    "title": "Two Men Received Prison Sentences in 2024 for Smuggling Glass Eels From Puerto Rico",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "coast-guard-rescue-operation",
+   "title": "Local Surfers Save Five Lives After Boat Capsizes in Port Alfred!",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "abandoned-boat-recovery",
+   "title": "Bad weather damages dinghies moored in Thinadhoo lagoon",
+   "us": false
   }
  ],
  "morning_sent": true,
