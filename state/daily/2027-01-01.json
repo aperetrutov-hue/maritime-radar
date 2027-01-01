@@ -1,5 +1,5 @@
 {
- "ai_calls": 218,
+ "ai_calls": 223,
  "alerts": [],
  "blocked": [
   {
@@ -136,6 +136,16 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Iran Declares Strait of Hormuz Closed as ‘Unauthorised’ Vessel Hit"
+  },
+  {
+   "conf": 100,
+   "reason": "Ongoing conflict involving attacks on tankers in the region.",
+   "title": "Iran Ends 2026 With Spate of Claims of Attacks on Tankers"
+  },
+  {
+   "conf": 90,
+   "reason": "Military strike on a facility linked to drone production.",
+   "title": "Factory in Havana Targeted by U.S. Strike Was Producing Drones, Says Director"
   }
  ],
  "items": [
@@ -1993,6 +2003,20 @@
    "story": "billionaire-superyacht-lawsuit",
    "title": "While Jeff Bezos needed a $75 million support yacht for his wife Lauren to land a helicopter, a mystery Swiss billionaire is building a 427-foot sailing yacht that will be bigger, taller, more lavish than Koru and will carry its own helipad",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "ferry-woman-death",
+   "title": "Vicky Boyd funeral appeal raises more than £11,000",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "ancient-shipwreck-discovery",
+   "title": "In March 1533, a Portuguese ship left Lisbon for India. In 2008, diamond miners in Namibia found 1,845 copper ingots where it sank",
+   "us": false
   }
  ],
  "morning_sent": true,

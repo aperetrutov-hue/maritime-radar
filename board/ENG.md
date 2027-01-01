@@ -1,4 +1,4 @@
-# News board — Fri 01 Jan 19:34 Vilnius
+# News board — Fri 01 Jan 20:03 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -11,7 +11,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 2 outlets · first report 37 h ago · YT best: WFAA 74K in 22.4h · [news](https://news.google.com/rss/articles/CBMivAFBVV95cUxQR3hubGRnZVlJMFphRXNCb3RyT3MtNEpndzNVbTFJNENDSklkSm5fN0t5cU5zTExoNkI4ZVlfcVJrdDA0bVZVSTF3VS1JNnBCRkM2ckFlbWdQNTJoZ0VkUmFCUHZRZEF3TldDMFZYekYtd0dpWm55SVBrZmpnbGl2dk9lMi1mTV81OXdCSXhkUllXN2ZzOFBCSTZtRVVjb2VFd1lYY2RaNVVYckFlOTJEbDhEOUpwOTZzTlZqXw?oc=5)
 - **72** 🇺🇸 🎥 **Kurten Texas oil tank explosion** — Crude oil tanks exploded in Kurten, Texas, destroying four structures and prompting evacuations.
   - Angle: Crude oil tanks explode in Kurten, Texas, destroying 4 structures · Show: fire and smoke footage
-  - 2 outlets · first report 34 h ago · YT best: Zach Bitango 27K in 11h · [news](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcmlpdk5ncFQ1T01nT2ItWTRvNWZjeUw2NjBBLWpuMmRhY1lMLUxjMjljekkxY0pqa2dIT3pXdWY4Zy04VzdMNXhwZ1BaRWNZZzFRdkViRFNEOVd0WWNiZnVtLWRoWXVHbFdfbTB4WFJUa0dIMVBNdnI4Mm9IQkp6M1dSZzNiSEgzSV9rSTBMSll5c0JRMkN1dG1jWndvRjIxaHZuUVBiaVo?oc=5)
+  - 2 outlets · first report 35 h ago · YT best: Zach Bitango 27K in 11h · [news](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcmlpdk5ncFQ1T01nT2ItWTRvNWZjeUw2NjBBLWpuMmRhY1lMLUxjMjljekkxY0pqa2dIT3pXdWY4Zy04VzdMNXhwZ1BaRWNZZzFRdkViRFNEOVd0WWNiZnVtLWRoWXVHbFdfbTB4WFJUa0dIMVBNdnI4Mm9IQkp6M1dSZzNiSEgzSV9rSTBMSll5c0JRMkN1dG1jWndvRjIxaHZuUVBiaVo?oc=5)
 - **66** 🇺🇸 🎥 **Fort Worth building fire** — A three-alarm fire at a Fort Worth pool supply company resulted in a partial building collapse.
   - Angle: 3-alarm fire causes partial building collapse at Fort Worth pool company · Show: chopper footage
   - 2 outlets · first report 19 h ago · YT best: WFAA 15K in 14.7h · [news](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQelNaYTkyS3M5eFBBalhjR3ZRY3VoWkt4OHBIMDJKS19meDh3VWZrSzlUSmhONlJJemYwYURYcjJHZHc1TEtpTE1WQmRfY3pUS2xScFFlZHc4a2p5Z1dJT1VTLXRyQzBJVkhqQXd2aXdQZnF6N2x2UUdzMU9iR2FBLWxSSGg1aG5aNlg1YkJIWXctOUhSY1NLVFJGbUs5M1VOWVJuRXFhcUM1UdIBsgFBVV95cUxPeWl0SXd0b0JjOUozWU40R0xvczFsMzJsaGszbWhoanlyZG13VmE3bzRnT3p3alhGd24tQThTSTZ3MHh1RXpJRFRIZ1Zhem05d0hlWTJPeWFuRDhGMTJFcTF2NEMxdE5ncVZfdmpCQzNwVXRPOENaOGRpZnVnajJHVHZHNnNaRDlBc1dtUUtMUzJET1M1TUsyTDZPbFlReDZOaFZyQkdjQzJMaXAzMXNmbkZB?oc=5)
@@ -24,24 +24,24 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **58** 🇺🇸 📹 **Buffalo building collapse** — Emergency crews in Buffalo, New York, were forced to collapse a building on Franklin Street due to structural instability.
   - Angle: Crews force emergency collapse of Buffalo building · Show: building demolition · Next: official damage report
   - 7 outlets · first report 47 h ago · [news](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQY3d5ZlJPNk9yS3ZQbUd2MEtmWnVkZTBqNnlfdjVzRG02SHBqa0NNY0tOSEhrZ1JxTVFVeWVXdjZjaXVNdUgzN0pfRzNNUzgtaFV3SjV0Y3BWcjBzYVZ5dGhzLWE0MXZFMTFTOGJvUW9fWWpNM1JEeFBoZEtIanRFVk9fNHU2eE8xVWZhXzZqZEFIeUZqU1dCU1ItNm41T3JkR2VhNFYwVVFwa25zd3lETk9xQ2JNNmtqLXUxaHFIU0ZBa3VzWFUtR0YweFZhWUU0V0NV?oc=5)
-- **56** 🇺🇸 📹 **Brazos County tanker fire** — Multiple crude oil tanks exploded near Bryan, Texas, forcing emergency evacuations due to hazardous materials.
-  - Angle: Crude oil tanker explosions force evacuations in Brazos County · Show: smoke plume · Next: containment update
-  - 2 outlets · first report 41 h ago · YT best: KHOU 11 5K in 3.1h · [news](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVEVQTWpva0gzQy12Z2Vyd0FmcFZnWUJZN2dVWWFLSlRCbDhoeXVhRkp1N3FDNmtaOHpxeUVYY0dudHF2emhjSnQzZ2F5T0dKWFZpV240YzVYcGhuNkpHWXZYaXRUb3ZfdHpMeHhkTVZOMnp3ZEQzMmtMY2FRYi11TFRMa0w1eHRmYkdOWjkzMjF6OXVXNG5md2JmRkNyNm04ZGl5ck1ZbU1WVU96X2lKLUFJUnFuR2Z4SDlJSHVhWGV2UQ?oc=5)
 - **56** 🇺🇸 📹 **Kurten oil tank explosion** — Crude oil tanks exploded in Kurten, Texas, destroying four structures.
   - Angle: Crude oil tanks explode in Kurten, Texas · Show: fire aftermath
-  - 2 outlets · first report 34 h ago · [news](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcmlpdk5ncFQ1T01nT2ItWTRvNWZjeUw2NjBBLWpuMmRhY1lMLUxjMjljekkxY0pqa2dIT3pXdWY4Zy04VzdMNXhwZ1BaRWNZZzFRdkViRFNEOVd0WWNiZnVtLWRoWXVHbFdfbTB4WFJUa0dIMVBNdnI4Mm9IQkp6M1dSZzNiSEgzSV9rSTBMSll5c0JRMkN1dG1jWndvRjIxaHZuUVBiaVo?oc=5)
+  - 2 outlets · first report 35 h ago · [news](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcmlpdk5ncFQ1T01nT2ItWTRvNWZjeUw2NjBBLWpuMmRhY1lMLUxjMjljekkxY0pqa2dIT3pXdWY4Zy04VzdMNXhwZ1BaRWNZZzFRdkViRFNEOVd0WWNiZnVtLWRoWXVHbFdfbTB4WFJUa0dIMVBNdnI4Mm9IQkp6M1dSZzNiSEgzSV9rSTBMSll5c0JRMkN1dG1jWndvRjIxaHZuUVBiaVo?oc=5)
 - **56** 🇺🇸 📹 **Kurten tank explosion** — Crude oil tanks exploded in Kurten, Texas, destroying four structures.
   - Angle: Crude oil tanks explode in Kurten, Texas · Show: fire aftermath
-  - 2 outlets · first report 34 h ago · [news](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcmlpdk5ncFQ1T01nT2ItWTRvNWZjeUw2NjBBLWpuMmRhY1lMLUxjMjljekkxY0pqa2dIT3pXdWY4Zy04VzdMNXhwZ1BaRWNZZzFRdkViRFNEOVd0WWNiZnVtLWRoWXVHbFdfbTB4WFJUa0dIMVBNdnI4Mm9IQkp6M1dSZzNiSEgzSV9rSTBMSll5c0JRMkN1dG1jWndvRjIxaHZuUVBiaVo?oc=5)
+  - 2 outlets · first report 35 h ago · [news](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcmlpdk5ncFQ1T01nT2ItWTRvNWZjeUw2NjBBLWpuMmRhY1lMLUxjMjljekkxY0pqa2dIT3pXdWY4Zy04VzdMNXhwZ1BaRWNZZzFRdkViRFNEOVd0WWNiZnVtLWRoWXVHbFdfbTB4WFJUa0dIMVBNdnI4Mm9IQkp6M1dSZzNiSEgzSV9rSTBMSll5c0JRMkN1dG1jWndvRjIxaHZuUVBiaVo?oc=5)
 - **54** 🇺🇸 📹 **Aurora building collapse** — A building collapse in Aurora, Illinois, has left a local barber shop destroyed.
   - Angle: Aurora barber shop destroyed in building collapse · Show: aftermath footage
   - 2 outlets · first report 17 h ago · [news](https://news.google.com/rss/articles/CBMimwFBVV95cUxPdUNCMFl4MFUzSWxkMGUycWxTcVdfdWg1TzM1ampDME1HTUFGMGsxRE1ad18zUG5hakRYbXJRS3lScDVodzlneDVTdUpocTNEdm1iaTRSTS1kUGdDMDdVRmNVZW5md0NvWHZ5Tm1fWHVKVF9BZEJZZEY4alJnV3lCTlh0UVRnRHV1cVVWbDdyRVVYUFlDODJNdG9QWQ?oc=5)
 - **53** **Chernobyl power outage** — The Chernobyl nuclear facility experienced a power outage, prompting an alarm from international watchdogs.
   - Angle: Chernobyl Nuclear Power Plant hit by unexpected power outage · Show: none · Next: power restoration update
-  - 2 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMinAFBVV95cUxOVGVCNU1iOGtEUXlHOTR0ZGhBTHRJTHZwVnRSMnNmSG5iVEE0N3NWS3F3Q0pUUG85clh0YUNRSC1EZkktNXJOWUFRM1BuUjViSklvVGpWeU1WZlhuX3hfTkoxekxEMGZpUW1vZmpDUWxYbkdmUFUyS1B6dGlUN2VwU2xkMFVaek5BUkZkTVN4OWp3X0lNRHljM0JUYkQ?oc=5)
+  - 2 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMinAFBVV95cUxOVGVCNU1iOGtEUXlHOTR0ZGhBTHRJTHZwVnRSMnNmSG5iVEE0N3NWS3F3Q0pUUG85clh0YUNRSC1EZkktNXJOWUFRM1BuUjViSklvVGpWeU1WZlhuX3hfTkoxekxEMGZpUW1vZmpDUWxYbkdmUFUyS1B6dGlUN2VwU2xkMFVaek5BUkZkTVN4OWp3X0lNRHljM0JUYkQ?oc=5)
+- **52** 🇺🇸 📹 **Brazos County tanker fire** — Multiple crude oil tanks exploded near Bryan, Texas, forcing emergency evacuations due to hazardous materials.
+  - Angle: Crude oil tanker explosions force evacuations in Brazos County · Show: smoke plume · Next: containment update
+  - 2 outlets · first report 42 h ago · YT best: KHOU 11 5K in 3.1h · [news](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVEVQTWpva0gzQy12Z2Vyd0FmcFZnWUJZN2dVWWFLSlRCbDhoeXVhRkp1N3FDNmtaOHpxeUVYY0dudHF2emhjSnQzZ2F5T0dKWFZpV240YzVYcGhuNkpHWXZYaXRUb3ZfdHpMeHhkTVZOMnp3ZEQzMmtMY2FRYi11TFRMa0w1eHRmYkdOWjkzMjF6OXVXNG5md2JmRkNyNm04ZGl5ck1ZbU1WVU96X2lKLUFJUnFuR2Z4SDlJSHVhWGV2UQ?oc=5)
 - **51** 📹 **Meghalaya mine blast** — The death toll from the Meghalaya coal mine blast has risen to 13 as another body was recovered.
   - Angle: Meghalaya coal mine blast death toll rises to 13 · Show: mine rescue site
-  - 4 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPYXFWZEpWNTBkakhNcnhnVDJiRzFpTXZQWmpBRHM3VWUxcXdXWkYtcXpnbnlxeG5PMXoyeko2WUdVekVsU0dxaDlscDE5MFR0VVltVU03dXJNZ0t5YktIMlJlLUZVYmwzcklkeWRnRzZ2QmNSQmtQdVRkc2FrVDVPTHkxdk9TSUFKRTBJcVFrZTdpS2ljaHlwTFltcUhFUmYzNENrZldWeFM3OTA3WTNYSHgtMkRQZ0xYWDNHc3dONU9MMndaYzNZMw?oc=5)
+  - 4 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPYXFWZEpWNTBkakhNcnhnVDJiRzFpTXZQWmpBRHM3VWUxcXdXWkYtcXpnbnlxeG5PMXoyeko2WUdVekVsU0dxaDlscDE5MFR0VVltVU03dXJNZ0t5YktIMlJlLUZVYmwzcklkeWRnRzZ2QmNSQmtQdVRkc2FrVDVPTHkxdk9TSUFKRTBJcVFrZTdpS2ljaHlwTFltcUhFUmYzNENrZldWeFM3OTA3WTNYSHgtMkRQZ0xYWDNHc3dONU9MMndaYzNZMw?oc=5)
 - **50** 🇺🇸 📹 **Leetsdale plant explosion** — A worker was hospitalized with burns following a minor explosion at a Leetsdale plant.
   - Angle: Worker hospitalized after explosion at Leetsdale plant · Show: photos
   - 3 outlets · first report 37 h ago · [news](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBxZ2ZKenprWV9RTW80eER3Y1ZwcWcydDM4VjI1SzZNNG1sZjdZam03QzRoNjBVVGJkVkxWX3BSdHdYWS03eHVSLUd1MUpxOUI0Z3NZd0N3?oc=5)
