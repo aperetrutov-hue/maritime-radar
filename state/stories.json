@@ -3371,34 +3371,42 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2027-01-01T18:42:11+00:00",
-  "brk_score": 45,
+  "brk_at": "2027-01-01T19:01:28+00:00",
+  "brk_score": 65,
+  "checked_old": null,
   "first_seen": "2027-01-01T18:42:11+00:00",
   "headlines": [
-   "Ferry travelling from Denmark runs aground as engine fails"
+   "Ferry travelling from Denmark runs aground as engine fails",
+   "Ferry carrying 290 people runs aground off Danish coast"
   ],
   "hot": null,
-  "last_seen": "2027-01-01T18:42:11+00:00",
+  "last_seen": "2027-01-01T19:01:28+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVHJPM2ttOEtIa241bmpuRUhfUXpWSHZRWmxVdTZTRTZvYWJCbHNfbUs1eUV4QWlwSzBBTmxUMHlwSHR0YmNLc2JaX05oUGxDMGVOekhvLU14d2ZBREc2M0lFelc3dDdHZ2doWG9oTGN2MGltMnZ4dFRFYnRkS1hUSEpqMlhTem5HNzY1VmZDQWgxY1dKUHBmeG5R?oc=5",
-   "published": "2027-01-01T18:03:35+00:00",
-   "title": "Ferry travelling from Denmark runs aground as engine fails"
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdENDUnFuSU5rQ2h4Y25JaXh2TDFmYXdOeXZwc0lGUTh5LV9sd0RLV1UwQ2FSWnFNd3o2S0V6MlhYb3JoeHh3NkJFOFJxcFhtaUpIRWN6YUUtazM1aTZTWmptOXhBNTk4d0twbExhNjZJcHZVNDkyNkphZzlLeWo3X2pJSHhLS0lxcFU3c1J2TUc?oc=5",
+   "published": "2027-01-01T18:54:00+00:00",
+   "title": "Ferry carrying 290 people runs aground off Danish coast"
   },
-  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVHJPM2ttOEtIa241bmpuRUhfUXpWSHZRWmxVdTZTRTZvYWJCbHNfbUs1eUV4QWlwSzBBTmxUMHlwSHR0YmNLc2JaX05oUGxDMGVOekhvLU14d2ZBREc2M0lFelc3dDdHZ2doWG9oTGN2MGltMnZ4dFRFYnRkS1hUSEpqMlhTem5HNzY1VmZDQWgxY1dKUHBmeG5R?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdENDUnFuSU5rQ2h4Y25JaXh2TDFmYXdOeXZwc0lGUTh5LV9sd0RLV1UwQ2FSWnFNd3o2S0V6MlhYb3JoeHh3NkJFOFJxcFhtaUpIRWN6YUUtazM1aTZTWmptOXhBNTk4d0twbExhNjZJcHZVNDkyNkphZzlLeWo3X2pJSHhLS0lxcFU3c1J2TUc?oc=5",
   "names": [],
-  "one_line": "A ferry traveling from Denmark ran aground following an engine failure.",
+  "one_line": "A ferry carrying 290 passengers has run aground off the coast of Denmark.",
   "recent": [
    {
     "published": "2027-01-01T18:03:35+00:00",
     "source": "Yahoo",
     "trade": false
+   },
+   {
+    "published": "2027-01-01T18:54:00+00:00",
+    "source": "Apa.az",
+    "trade": false
    }
   ],
-  "score": 45,
+  "score": 65,
   "sources": [
-   "Yahoo"
+   "Yahoo",
+   "Apa.az"
   ],
-  "title": "Ferry travelling from Denmark runs aground as engine fails",
+  "title": "Ferry carrying 290 people runs aground off Danish coast",
   "topic": "Ferry runs aground",
   "us": false
  },
@@ -4714,6 +4722,33 @@
   ],
   "title": "Traffic crash with possible injuries on Lower Boones, Portland OR",
   "topic": "I-5 vehicle hazard",
+  "us": true
+ },
+ "i-80-crash": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "first_seen": "2027-01-01T19:01:28+00:00",
+  "headlines": [
+   "Injury crash on westbound I-80 near I-580 split, Albany CA"
+  ],
+  "hot": null,
+  "last_seen": "2027-01-01T19:01:28+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWlE2N09XRTRDNGFtWVo4RVFpb1B0VHg0WnJ3bWFrT3JwWWZ0S1VzZWNhbXd6Wl9ZUHZUcXlBZFFOa050U1BBZ09fTFdqLVAwMVgyMEJGa0xSaTR3SjBvYm5yU25rLVBzVDRDeW05c2I1Q1pIX01JRGRUTmpzdjR3Y0hsM09VWTF2TW42czdhQlNVVDkwSTAzYWFGOWx1ZGg2NnBlZ0xQdEllNnFLZlZZdUxZalZONGZVOHBR?oc=5",
+   "published": "2026-12-31T20:12:00+00:00",
+   "title": "Injury crash on westbound I-80 near I-580 split, Albany CA"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWlE2N09XRTRDNGFtWVo4RVFpb1B0VHg0WnJ3bWFrT3JwWWZ0S1VzZWNhbXd6Wl9ZUHZUcXlBZFFOa050U1BBZ09fTFdqLVAwMVgyMEJGa0xSaTR3SjBvYm5yU25rLVBzVDRDeW05c2I1Q1pIX01JRGRUTmpzdjR3Y0hsM09VWTF2TW42czdhQlNVVDkwSTAzYWFGOWx1ZGg2NnBlZ0xQdEllNnFLZlZZdUxZalZONGZVOHBR?oc=5",
+  "names": [],
+  "one_line": "A road traffic accident occurred on I-80 in Albany, California.",
+  "recent": [],
+  "score": 10,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "Injury crash on westbound I-80 near I-580 split, Albany CA",
+  "topic": "I-80 road crash",
   "us": true
  },
  "i-90-truck-crash": {
@@ -9766,10 +9801,11 @@
   "first_seen": "2026-12-31T16:20:33+00:00",
   "headlines": [
    "Six players score in double figures, Wizards down Raptors 138-117",
-   "Tennis | United Cup 2027 | Arthur Fery takes on Arthur Fils in titanic clash, Raducanu returns"
+   "Tennis | United Cup 2027 | Arthur Fery takes on Arthur Fils in titanic clash, Raducanu returns",
+   "Srilanka FC vs Ferry Youth FC live score, H2H and lineups"
   ],
   "hot": null,
-  "last_seen": "2027-01-01T13:22:22+00:00",
+  "last_seen": "2027-01-01T19:01:28+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNX3dTUmlKZHpKXzlCbkFORXBVTlBKaWNtLUZmTGIyb0wtR3RHV1E0b3E2MU1BVU5hdEx2YVA1ZHdVVUFFWGFsVnprNy1aZ2lkUjltb0FwQnFwSzhRUUhnRTVFZmEyS2J6TEYwbWlMeFBpUV9KM1N3THBxc2x6dzJPSDZPVTFtSkNGVW0yX1U5N3NzM0JEc2ZlZ2RzMm1OSENvODFqeWt5U2tscmdPZGxkMzhWWExsNHZqc3c?oc=5",
    "published": "2027-01-01T13:05:22+00:00",
@@ -9783,12 +9819,18 @@
     "published": "2027-01-01T13:05:22+00:00",
     "source": "Britwatch Sports",
     "trade": false
+   },
+   {
+    "published": "2027-01-01T08:02:18+00:00",
+    "source": "Sofascore",
+    "trade": false
    }
   ],
   "score": 10,
   "sources": [
    "Washington Times",
-   "Britwatch Sports"
+   "Britwatch Sports",
+   "Sofascore"
   ],
   "title": "Tennis | United Cup 2027 | Arthur Fery takes on Arthur Fils in titanic clash, Raducanu returns",
   "topic": "Basketball game results",

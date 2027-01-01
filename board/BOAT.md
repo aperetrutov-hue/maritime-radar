@@ -1,17 +1,17 @@
-# News board — Fri 01 Jan 20:32 Vilnius
+# News board — Fri 01 Jan 21:01 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## BOAT
 - **60** 🇺🇸 📹 **Tampa boat fire death** — A man was found dead inside a boat during a residential fire in Tampa on New Year's Eve.
-  - Angle: Man found dead inside boat during residential fire in Tampa · Show: fire aftermath · Next: Medical examiner report
-  - 4 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMihAFBVV95cUxQT1dxWWFiQWFoNVdfWkxnVkxnamhoSW5SN2FsYzZ4Wmd3ZkMxbzJOSXBOaEsxVnpyR0I0RmxWT2xlTk1sMEZSYVppWjItQklPQ0VWVS1JUUVoV2xvZTdscUZjV0w3a0tpN3lMZGhDdVRYNk8yd1lfcHgyZW40UXVtTUtGZUQ?oc=5)
+  - Angle: Man found dead inside boat during Tampa house fire · Show: photos of scene · Next: Medical examiner report
+  - 4 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMihAFBVV95cUxQT1dxWWFiQWFoNVdfWkxnVkxnamhoSW5SN2FsYzZ4Wmd3ZkMxbzJOSXBOaEsxVnpyR0I0RmxWT2xlTk1sMEZSYVppWjItQklPQ0VWVS1JUUVoV2xvZTdscUZjV0w3a0tpN3lMZGhDdVRYNk8yd1lfcHgyZW40UXVtTUtGZUQ?oc=5)
 - **60** 🇺🇸 📹 **Tampa boat house fire body found** — A man was found dead inside a boat during a destructive New Year's Eve residential fire in Tampa, Florida.
   - Angle: Man Found Dead Inside Boat During New Year's Eve Residential Fire in Tampa · Show: firefighters battling boat and house fire · Next: Medical examiner cause of death determination
   - 2 outlets · first report 15 h ago · [news](https://news.google.com/rss/articles/CBMihAFBVV95cUxQT1dxWWFiQWFoNVdfWkxnVkxnamhoSW5SN2FsYzZ4Wmd3ZkMxbzJOSXBOaEsxVnpyR0I0RmxWT2xlTk1sMEZSYVppWjItQklPQ0VWVS1JUUVoV2xvZTdscUZjV0w3a0tpN3lMZGhDdVRYNk8yd1lfcHgyZW40UXVtTUtGZUQ?oc=5)
 - **56** 🇺🇸 📹 **Maine ship sinking** — A 101-year-old ship anchored in Maine sank during the recent nor'easter.
   - Angle: 101-year-old ship sinks in Maine during nor'easter · Show: sunken ship footage
-  - 8 outlets · first report 39 h ago · [news](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQ1NydmgxU0lSTFRYLXJSUkRzMmdSc1VNVkdqa0JPdmJIUWVfa0tsY3N4RzJQbUxRdnExTWFheXNlTk96VElrcU5QbzFORVJpb0RNOVZXV1h1VlVxTl96V0tmWkhITV9Wdk5rbHR6SlZycDJTcjduWldhX3VkRWpZWld5VlpKM29t?oc=5)
+  - 8 outlets · first report 40 h ago · [news](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQ1NydmgxU0lSTFRYLXJSUkRzMmdSc1VNVkdqa0JPdmJIUWVfa0tsY3N4RzJQbUxRdnExTWFheXNlTk96VElrcU5QbzFORVJpb0RNOVZXV1h1VlVxTl96V0tmWkhITV9Wdk5rbHR6SlZycDJTcjduWldhX3VkRWpZWld5VlpKM29t?oc=5)
 - **52** 🇺🇸 📹 **Schooner Roseway sinking** — The historic 101-year-old schooner Roseway sank off the Maine coast after running aground during a powerful nor'easter.
   - Angle: Historic 101-year-old schooner Roseway sinks off Maine coast during nor'easter · Show: schooner wreckage
   - 9 outlets · first report 47 h ago · [news](https://news.google.com/rss/articles/CBMiigFBVV95cUxOQ1p1S1hKQkIwTXVXVEZnWjhWX1hFUmJiVGM0WHJtMnRTNGdwQm1HaGxBYkhaSkdRSE82THdXVU5MUDM0NVp6aWozNTNuUGtPdy1xTHUxSFpMeUhlZ2pJZEs1bVFpOHlMRzBCejl2QkxUOFRhVHdCZFk4ZFlvT0l1dllyMFFPOUZkU2c?oc=5)
@@ -35,10 +35,10 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 2 outlets · first report 19 h ago · [news](https://news.google.com/rss/articles/CBMitAFBVV95cUxQNlVad1pGbGFsRGNiUTJKWUZrTnl2WkRKdVM5LVJQRGNfZWYtVlhjTjBzNTBiQTR0YnFKSW5UT3RMQkN1dm1IcE5ZY2hxa3ZSbUpISE9LeWRISXNaYlpKUTdUWGZKWXNHX3Fadkh4WW9KWU9qbDFVZ3RxRVU2WnpJTEZ6Rm53Y0g1Yk02cFJUUnE5aXVHX00yMXM1WFh0SDJHOUROc3JwSUZnSFlyMThOdmQwSnk?oc=5)
 - **48** 🇺🇸 📹 **Roseway Rockland Harbor pollution cleanup** — The Coast Guard confirmed that pollution cleanup was finished after the historic schooner Roseway grounded in Rockland Harbor.
   - Angle: Coast Guard Completes Pollution Cleanup After Historic Schooner Grounds in Rockland Harbor · Show: sunken schooner and cleanup vessels
-  - 3 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOUlhnX3pvTmFLb1U0ZjZ0OUNNcldRRjQ5YzNCck51cThCX1gtUW56dE5KSk5IWXRQRFZZdlM2bzlabHFZVFZNc1d1bXJCb0RjMklwNThEeGZMOERydjJKTFV6NWRaUnFXMzJMSXRUNEo4ZHRySjhGYVRDMEhxTGdtb012QS01bS1RVUxNdGE2ekdCelpYU0tRczhXM3U0c2t0RWFzU3UwQXlpVGc4WEc0aUhoTDhJVmJFd2lWbnJwN1J0M0plUTItLW1rLVlZcDNlMFQ4eEJPaw?oc=5)
+  - 3 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOUlhnX3pvTmFLb1U0ZjZ0OUNNcldRRjQ5YzNCck51cThCX1gtUW56dE5KSk5IWXRQRFZZdlM2bzlabHFZVFZNc1d1bXJCb0RjMklwNThEeGZMOERydjJKTFV6NWRaUnFXMzJMSXRUNEo4ZHRySjhGYVRDMEhxTGdtb012QS01bS1RVUxNdGE2ekdCelpYU0tRczhXM3U0c2t0RWFzU3UwQXlpVGc4WEc0aUhoTDhJVmJFd2lWbnJwN1J0M0plUTItLW1rLVlZcDNlMFQ4eEJPaw?oc=5)
 - **46** **Jarman Impey death police probe** — Victoria Police took over the investigation into the fatal boat incident involving AFL player Jarman Impey.
   - Angle: Victoria Police Take Over Investigation Into Jarman Impey Boat Death · Show: police press conference photos · Next: Police findings announcement
-  - 2 outlets · first report 15 h ago · [news](https://news.google.com/rss/articles/CBMiugFBVV95cUxNaDg4OFFPQUsyeXJxRFZ3X3VpYnJhZm1oWThISjExeWVjazMwaHE3VV95eDZULTVhMmIwcUVnU2IzamF5Yko1Y21BNVFIREZyVWpTTkJqRGtWclgzOXFINlFhRjA0b2x0SjRvbUpXVjYzY0ozNzRfYnpwVzZubXM1bm9ZNmtIV2FUQkI3ZUJmODZZQlBVRGtNRE1DcndfWXlsblhWbVhndUo5VmhNc05QeGh1VVFnWTZNbkE?oc=5)
+  - 2 outlets · first report 16 h ago · [news](https://news.google.com/rss/articles/CBMiugFBVV95cUxNaDg4OFFPQUsyeXJxRFZ3X3VpYnJhZm1oWThISjExeWVjazMwaHE3VV95eDZULTVhMmIwcUVnU2IzamF5Yko1Y21BNVFIREZyVWpTTkJqRGtWclgzOXFINlFhRjA0b2x0SjRvbUpXVjYzY0ozNzRfYnpwVzZubXM1bm9ZNmtIV2FUQkI3ZUJmODZZQlBVRGtNRE1DcndfWXlsblhWbVhndUo5VmhNc05QeGh1VVFnWTZNbkE?oc=5)
 - **45** 🎥 **Kwun Tong boat fire** — Fourteen people were rescued after a vessel caught fire off the Kwun Tong Ferry Pier on New Year's Eve.
   - Angle: 14 rescued after boat catches fire off Kwun Tong pier · Show: fire footage
   - 3 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdjRhb28zOHFzWXR6MDJsX2FDS184T1pRVEZDOUhEMHZabnVUQ2ZMNzBMNHBiVk83X2dpa0pzSkJ5ZlBWVG0tVUtFNlRFQ1JzTFdaVnYtT0NiZWpnYTJiWlowX1Fla3FTb0daOXU3Q3J5aTA5M0treWtZRmRCYXdhTkhRb3NEUGwwQ3J3REJpajhSSnNnMk9SZ2dLd3NWWHAtRDBIQmhJOG1vUTdULWRueFhLVnY3RGhlVUVJVWptdjXSAcABQVVfeXFMTWlhQUd0U0FXNDJXLTlEZzI3ckNJS05pZkJUOU9weS1hcFVBRkViMnEzNlUxU2RGM1pTQXZSNVZFQjBsVDNNNmVZaTNsMXV3Ri1aSWxubEROSDA5VUZhZDltNWNCVHRha3lsVktvWE44OXJjdEcwTWdPd0ZWVGRuOGdXc1ItNThEYkVPYTkzenZaNndNakhXUHRfSVB6RDItR3kyb3ZocWJldzNRMjNOVERjT2h1Y0VCWXI1c0loMFFr?oc=5)

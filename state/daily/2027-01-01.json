@@ -1,5 +1,5 @@
 {
- "ai_calls": 230,
+ "ai_calls": 235,
  "alerts": [],
  "blocked": [
   {
@@ -2139,6 +2139,27 @@
    "story": "us-navy-operations",
    "title": "A 69,000-ton Navy hospital ship that is 106 feet wide will have to squeeze through Panama Canal locks built 110 feet wide, with about 2 feet to spare on each side, to reach Panama, where hundreds of people are waiting to see her doctors",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "i-80-crash",
+   "title": "Injury crash on westbound I-80 near I-580 split, Albany CA",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "ferry-grounding-denmark",
+   "title": "Ferry carrying 290 people runs aground off Danish coast",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "sports-news",
+   "title": "Srilanka FC vs Ferry Youth FC live score, H2H and lineups",
+   "us": false
   }
  ],
  "morning_sent": true,
