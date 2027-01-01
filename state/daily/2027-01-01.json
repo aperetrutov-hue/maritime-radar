@@ -1,5 +1,5 @@
 {
- "ai_calls": 93,
+ "ai_calls": 95,
  "alerts": [],
  "blocked": [
   {
@@ -86,6 +86,16 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Iran says six tankers struck mines in Strait of Hormuz over past day"
+  },
+  {
+   "conf": 80,
+   "reason": "Geopolitical naval competition and military buildup",
+   "title": "America’s $276 Billion Submarine Crisis! China Outbuilds U.S. in Nuke Subs as Virginia & Columbia Slip"
+  },
+  {
+   "conf": 90,
+   "reason": "Simulated or reported naval combat incident",
+   "title": "Submarine sinks American warship in Pacific"
   }
  ],
  "items": [
@@ -1005,9 +1015,37 @@
    "story": "cruise-news-roundup-dec-2026",
    "title": "Disney isn’t on the CDC’s list of cruise ship outbreaks for 2026",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "highway-accident",
+   "title": "Diesel fuel spill cleanup underway after transport-truck crash on Route 7",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "none",
+   "title": "The S-81 submarine 'Isaac Peral' patrols the south of Gran Canaria to protect submarine cables connecting Europe and Africa",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "us-navy-operations",
+   "title": "Navy Receives Arkansas as Bangor Advances Submarine Maintenance",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "none",
+   "title": "Submarine Cable Fault Affects Internet in Pakistan, Leaving 70% Users Without A Connection",
+   "us": false
   }
  ],
- "morning_sent": false,
+ "morning_sent": true,
  "world_sent": [
   "jarman-impey-death"
  ],
