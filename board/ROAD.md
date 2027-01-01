@@ -1,17 +1,17 @@
-# News board — Fri 01 Jan 17:08 Vilnius
+# News board — Fri 01 Jan 17:38 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## ROAD
 - **70** 🎥 🟢 open field **Turkiye bus crash** — Dozens of people were killed after a tour bus plunged down a slope in Turkiye.
   - Angle: Dozens killed after tour bus plunges down slope in Turkiye · Show: crash scene footage · Next: official casualty report
-  - 3 outlets · first report 30 h ago · [news](https://news.google.com/rss/articles/CBMirwFBVV95cUxOYklMNXJiOFRYajJLazdtX052MDh0WHoxZktKUEsxTGRkd292YlpwZU50VXFLb0Q1T2dYa2xMaU8wdng5a0xfU0FaZmJ2dDcwdTdibDVySjl3THJteElxcjgxRmVZYjNCSFZQU1R1RVByb0k3elY5ekM2aTh2Vlktam1RQTVHblQ2WUR0TTViS1pibktoNnFiTzh1dy04WWZsRG84MXV4OExsd3NTdTQ40gG0AUFVX3lxTE4yRTBEOGpKSmRJNHpkSmNiZG5zcHV0Ylg4VHlVdFJ4RlJPQWs1MFgzYXBhQy03OU41akoteUpwSUl4cVNySzZwRTVKR1NQazMxanJweG13TjZvczkwSGdHOGMzaDFVYnhMQkRtTVBZXzQ4SmpFelV4NGJ0V05IUjBNN0cwMGhWa3FpZzFWU0hQTVhkVmU2UmRQUHdoc3pFYnFhN3RaTENMbUVoVFVBVER3YTRtSg?oc=5)
+  - 3 outlets · first report 31 h ago · [news](https://news.google.com/rss/articles/CBMirwFBVV95cUxOYklMNXJiOFRYajJLazdtX052MDh0WHoxZktKUEsxTGRkd292YlpwZU50VXFLb0Q1T2dYa2xMaU8wdng5a0xfU0FaZmJ2dDcwdTdibDVySjl3THJteElxcjgxRmVZYjNCSFZQU1R1RVByb0k3elY5ekM2aTh2Vlktam1RQTVHblQ2WUR0TTViS1pibktoNnFiTzh1dy04WWZsRG84MXV4OExsd3NTdTQ40gG0AUFVX3lxTE4yRTBEOGpKSmRJNHpkSmNiZG5zcHV0Ylg4VHlVdFJ4RlJPQWs1MFgzYXBhQy03OU41akoteUpwSUl4cVNySzZwRTVKR1NQazMxanJweG13TjZvczkwSGdHOGMzaDFVYnhMQkRtTVBZXzQ4SmpFelV4NGJ0V05IUjBNN0cwMGhWa3FpZzFWU0hQTVhkVmU2UmRQUHdoc3pFYnFhN3RaTENMbUVoVFVBVER3YTRtSg?oc=5)
 - **66** 🇺🇸 🎥 **Colorado Hobby Lobby crash** — A car crashed through the front doors of a Colorado Hobby Lobby, injuring 3 people.
   - Angle: Car crashes through Colorado Hobby Lobby, injuring 3 · Show: store damage
   - 2 outlets · first report 24 h ago · YT best: Fox News 37K in 31.7h · [news](https://news.google.com/rss/articles/CBMimgFBVV95cUxONW9BX0xPaUIzREFPcVBwYmctU0pScDRpWE9Db1lOb21NdmcybUFoM1dpWkZyMHMzcTdMaWx4eEVuZ1A0eGRETXJjT1ZYQV9tM2xEVG1OM1k0RTJtclI1OGdyd3Bqd3Qyd2VmODN5QTJ0VGYtWVlScnRQekNRSXdwQ3VlRVkxTlphSHdKTVBOZy1JUXhZeWJRenpn?oc=5)
 - **66** 🎥 **Turkey tour bus crash** — A tour bus crash in eastern Turkey has left 23 people dead and 26 injured.
   - Angle: 23 killed as tour bus flips into ravine in eastern Turkey · Show: bus crash wreckage · Next: Investigation findings
-  - 44 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9JMlpCQnEwUUVvSnZfYWVGbWNzTVlkaFQyNlJfVkthQTdpTmJiRC13YS1wUHVrY2p5Q3NzWHlNdGN5WVVKajdzdS12MUxsZ3FXeGxMdVVDZnM?oc=5)
+  - 44 outlets · first report 36 h ago · YT best: euronews 30K in 26.6h · [news](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9JMlpCQnEwUUVvSnZfYWVGbWNzTVlkaFQyNlJfVkthQTdpTmJiRC13YS1wUHVrY2p5Q3NzWHlNdGN5WVVKajdzdS12MUxsZ3FXeGxMdVVDZnM?oc=5)
 - **66** 🎥 **Tour bus plunges off cliff in eastern Turkey** — At least 23 people are killed and 26 injured when a tour bus plunges off an icy cliff in eastern Turkey.
   - Angle: At Least 23 Killed After Tour Bus Plunges Off Icy Cliff In Eastern Turkey · Show: cliff crash aftermath footage · Next: official accident report
   - 8 outlets · first report 36 h ago · YT best: Roya News English 5K in 6.9h · [news](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbTNuR29jOTFmSHZaNzB2UF9XTGFUYjZxZy10UWlvMXp3UkltaUFFRkJoMkVsUnRuekdieWNmVXRqcU9pWVBHNGpodi1QSVBIQVZ0UXV4VkYyLWhJSW56cmpBRnlNekFIQU9XR0U5Sm1PTUU1azVwLXA5YlJqSnhUZDRZWHAxQm1ieVF2ZElldHBmakpwQm5FX3RQRjVLSXI5OVNMU1hCUnpxZw?oc=5)
@@ -45,9 +45,6 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **41** 🇺🇸 **Mitsubishi Outlander hood recall** — Mitsubishi is recalling 179,000 Outlander SUVs due to a defective hood latch that could cause the hood to fly open while driving.
   - Angle: Mitsubishi Recalls 179,000 Outlanders Over Hood Latch Defect · Show: car photos · Next: Parts availability announcement for hood latch fix
   - 7 outlets · first report 47 h ago · [news](https://news.google.com/rss/articles/CBMilgFBVV95cUxQekZNcXozVkFrcXhROGVkSHM4TEFWS0d1aUxFOW52Nk0yejNGR3RzYkVKQzFreFZxTFg3ZmtobVgwVF80dGNVVlZCbmo5bFpyRi1fNUdnYnplV1dUUWp3SWdqb0VnNmZzaU0tOWE5WG1JRl9jOGNrd2F4Njg2VS1nRmpEWXBvOG04bDNxUUEwQ0xzNlNTM3fSAZsBQVVfeXFMTlZmbG9ZQTFGNlZMTWRkQnowOHNkdTJtb2dxWjZDcUQ3UTFoVmtrQTE4UGc4MHRrSTUyVGpCNWdaV3FZMmxrMHFWMkpZOHJUM256amladXgwRWVMdUNfY2hzZENUSzdpSGZtY0t2enlfUTEtNElOQURldklvU3VvYjNSTndRaURFSDRmWVZRelBLOUtJM1pJd1Q4cTA?oc=5)
-- **41** 🇺🇸 **Nissan recalls nearly 197,000 vehicles for backup camera** — Nissan recalls nearly 197,000 Kicks and Sentra vehicles because rearview cameras may go blank.
-  - Angle: Nissan Recalls Nearly 197,000 Kicks and Sentra Vehicles Over Backup Camera Glitch · Show: recalled nissan models · Next: Dealer repair notification mailings
-  - 5 outlets · first report 47 h ago · [news](https://news.google.com/rss/articles/CBMifkFVX3lxTE5NZW4zYWgzWW5CN2t4WGZrQkl1dy1WbC1wQ2c2Z0RiNlNaVUJLR3dDTG9xTlJNT25HSnFGMkV3N0c2T051dk1NS1Q0SGNCZWxGbDZiNDd4QkdaT183SEx1bXpoOXZRY3hGRi1xaTlqcU9EYWh5SnFQM1VVWTNsZw?oc=5)
 - **40** 🇺🇸 📹 **New Mexico tanker fire** — A tanker fire has forced the closure of N.M. 516.
   - Angle: Tanker fire shuts down New Mexico highway · Show: fire aftermath
   - 2 outlets · first report 46 h ago · [news](https://news.google.com/rss/articles/CBMilgFBVV95cUxPVXNUc1VnWEhWQ1JoaGNTMGJmbHRMaERybzV1ejBGSnpRNjBHWEtvOVk4eG81amZoYTFKNWYyUU1WTGpoZHhMWERNUkhQVHo0Q2pDdXFpNjNpRFZKeTlUNVl0VUQ1TllhZWpBVDZSaTBFVnM1cFZ5Y0NrajQ1dEEtck81NzZXOUViR2g1Q2JLOFh5ZzlaY3c?oc=5)
