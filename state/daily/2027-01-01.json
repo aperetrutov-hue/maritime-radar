@@ -1,5 +1,5 @@
 {
- "ai_calls": 229,
+ "ai_calls": 230,
  "alerts": [],
  "blocked": [
   {
@@ -151,6 +151,11 @@
    "conf": 70,
    "reason": "Arctic shipping routes are being explored as alternatives due to ongoing global shipping disruptions and geopolitical tensions.",
    "title": "A Focus on Iceland’s Arctic Infrastructure Projects in 2027"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Iran's Army, IRGC say four ‘violating’ oil tankers caught fire in Hormuz Strait"
   }
  ],
  "items": [
@@ -2120,6 +2125,20 @@
    "story": "none",
    "title": "Crans Montana: Swiss bar fire remembered one year on",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "ferry-grounding-denmark",
+   "title": "Ferry travelling from Denmark runs aground as engine fails",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "us-navy-operations",
+   "title": "A 69,000-ton Navy hospital ship that is 106 feet wide will have to squeeze through Panama Canal locks built 110 feet wide, with about 2 feet to spare on each side, to reach Panama, where hundreds of people are waiting to see her doctors",
+   "us": true
   }
  ],
  "morning_sent": true,

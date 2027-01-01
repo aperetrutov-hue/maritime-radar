@@ -3367,6 +3367,41 @@
   "topic": "car falls off ferry",
   "us": false
  },
+ "ferry-grounding-denmark": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2027-01-01T18:42:11+00:00",
+  "brk_score": 45,
+  "first_seen": "2027-01-01T18:42:11+00:00",
+  "headlines": [
+   "Ferry travelling from Denmark runs aground as engine fails"
+  ],
+  "hot": null,
+  "last_seen": "2027-01-01T18:42:11+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVHJPM2ttOEtIa241bmpuRUhfUXpWSHZRWmxVdTZTRTZvYWJCbHNfbUs1eUV4QWlwSzBBTmxUMHlwSHR0YmNLc2JaX05oUGxDMGVOekhvLU14d2ZBREc2M0lFelc3dDdHZ2doWG9oTGN2MGltMnZ4dFRFYnRkS1hUSEpqMlhTem5HNzY1VmZDQWgxY1dKUHBmeG5R?oc=5",
+   "published": "2027-01-01T18:03:35+00:00",
+   "title": "Ferry travelling from Denmark runs aground as engine fails"
+  },
+  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVHJPM2ttOEtIa241bmpuRUhfUXpWSHZRWmxVdTZTRTZvYWJCbHNfbUs1eUV4QWlwSzBBTmxUMHlwSHR0YmNLc2JaX05oUGxDMGVOekhvLU14d2ZBREc2M0lFelc3dDdHZ2doWG9oTGN2MGltMnZ4dFRFYnRkS1hUSEpqMlhTem5HNzY1VmZDQWgxY1dKUHBmeG5R?oc=5",
+  "names": [],
+  "one_line": "A ferry traveling from Denmark ran aground following an engine failure.",
+  "recent": [
+   {
+    "published": "2027-01-01T18:03:35+00:00",
+    "source": "Yahoo",
+    "trade": false
+   }
+  ],
+  "score": 45,
+  "sources": [
+   "Yahoo"
+  ],
+  "title": "Ferry travelling from Denmark runs aground as engine fails",
+  "topic": "Ferry runs aground",
+  "us": false
+ },
  "ferry-rishel-grounding": {
   "alerted": null,
   "big_sent": false,
@@ -10933,19 +10968,19 @@
   "eff": 55,
   "first_seen": "2026-12-27T21:12:38+00:00",
   "headlines": [
-   "Republic of Korea Navy retires last two original Ulsan-class frigates and a minehunter",
    "Boxer Amphibious Ready Group Departs Thailand After Port Visit",
    "US shipbuilders tapped for $3.5 billion Navy procurement program",
    "US Navy Amphibious Assault Ship Uses 3D Printing To Make Replacement Parts At Sea",
    "Future USS Arkansas attack submarine delivered to U.S. Navy",
-   "Navy Receives Arkansas as Bangor Advances Submarine Maintenance"
+   "Navy Receives Arkansas as Bangor Advances Submarine Maintenance",
+   "A 69,000-ton Navy hospital ship that is 106 feet wide will have to squeeze through Panama Canal locks built 110 feet wide, with about 2 feet to spare on each side, to reach Panama, where hundreds of people are waiting to see her doctors"
   ],
   "hot": null,
-  "last_seen": "2027-01-01T06:45:44+00:00",
+  "last_seen": "2027-01-01T18:42:11+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1kcnBJQ25aS05GSjNWWnUyRkVYUFZoTGpJMFNIaHM5eko3ZWhZYUVJTzVGMi1vZG15STNMZUZldkRlZVA0aXBJTkM1SGtjQWdWaXJHSHdsSmhhSWJkZVNONlh5NHJQTlpXTzVWWmtYVjg?oc=5",
-   "published": "2027-01-01T00:02:05+00:00",
-   "title": "Navy Receives Arkansas as Bangor Advances Submarine Maintenance"
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSTA5Zy1DdDRlZjNWZVVKYWVUbTBZcUZTZHAyNHgta2E0SlQtUFJDeGs1MGFURmNwajluWmZZUExqWjFvRjlvVkZ5Q3B1RmIyYk5JNk5RTWRiMEdrZDBENGZsQ2JJaHNXSllXU3VlWHVRRmVmSUlhTXJ4cE1GaUtWckNVMXV3c3lPcVpfVw?oc=5",
+   "published": "2027-01-01T18:30:00+00:00",
+   "title": "A 69,000-ton Navy hospital ship that is 106 feet wide will have to squeeze through Panama Canal locks built 110 feet wide, with about 2 feet to spare on each side, to reach Panama, where hundreds of people are waiting to see her doctors"
   },
   "link": "https://www.marineinsight.com/us-navy-amphibious-ship-3d-printing-replacement-parts/?utm_source=rss&utm_medium=rss&utm_campaign=us-navy-amphibious-ship-3d-printing-replacement-parts",
   "names": [
@@ -10955,8 +10990,8 @@
   "one_line": "The USS Makin Island is utilizing 3D printing technology to manufacture replacement parts while at sea.",
   "recent": [
    {
-    "published": "2027-01-01T00:02:05+00:00",
-    "source": "Demokratis.co.id",
+    "published": "2027-01-01T18:30:00+00:00",
+    "source": "Autonocion.com",
     "trade": false
    }
   ],
@@ -10970,7 +11005,8 @@
    "Professional Mariner",
    "Marine Insight",
    "5newsonline.com",
-   "Demokratis.co.id"
+   "Demokratis.co.id",
+   "Autonocion.com"
   ],
   "title": "US Navy Amphibious Assault Ship Uses 3D Printing To Make Replacement Parts At Sea",
   "topic": "US Navy operations",
