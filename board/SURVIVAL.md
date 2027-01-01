@@ -1,4 +1,4 @@
-# News board — Fri 01 Jan 22:28 Vilnius
+# News board — Fri 01 Jan 22:57 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -18,12 +18,9 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **56** 🇺🇸 📹 **British tourist found alive in LA** — A British tourist who went missing in Los Angeles on Christmas Eve has been found alive by police.
   - Angle: British tourist found alive in Los Angeles after vanishing on Christmas Eve · Show: police footage · Next: Police press conference
   - 6 outlets · first report 40 h ago · [news](https://news.google.com/rss/articles/CBMikAFBVV95cUxOTUptUmdTYmpFTlQ2WjRNUmhDb2J4OXZNRmJRMUpkUktoS0ZTZm1BRE4xRTJzTzZWM1M2X29MT2h3bXQzNlFLc1hMRTNfbWtRTEI1aHZEa0dDVktLZTdzTXBNZHpSdVQ4YmlfeFVoVmNaTjlWdVA5NG11cmpHejU0ZENERHNPTmFwU2h1bnJmOWo?oc=5)
-- **48** 📹 **Cairngorms climber death** — A 40-year-old climber has died after falling 150 meters during a snowstorm in the Cairngorms.
-  - Angle: Tragedy in the Cairngorms: Climber Dies in 150-Meter Fall · Show: mountain rescue photos
-  - 18 outlets · first report 32 h ago · [news](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9zMXM0NU1FV3ppWXJad2JRTFZCWlpOaE1zZm1VUUVwM00xbnBvdWVhZE9HeUtnR29kYVdldUxobm1idmgyd254LTRibnBtOGpuRU1xN0IyZEMyTkU?oc=5)
+- **48** 📹 **Cairngorms climber death** — A well-known Oldham climber has died following an avalanche in the Cairngorms.
+  - Angle: Legendary climber dies in Cairngorms avalanche · Show: climber photo
+  - 20 outlets · first report 33 h ago · YT best: Everest.Live_YT 23K in 47h · [news](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOWm5nQnRHQ0pDQ0dLMmhsd0tQUnVZeXEyM29fbUlwYTNkWFluRTF6bDl2Ymhsc3h5S21wOGFNa21vMHM4eXppTXFjRVBidk5jb2pkZl9wczJCZHpQdno1Z3BUMWtpQUJoZThhME1qYzZCTzZjOGtjajViak1SSE5EdFptLTFvSnRucVZyY3I5OEprUEM1ZzY0cU8tYXFsbFo4blU0TGdvbXRWSl9WVmwwTHFaVXBPQ2tWLWFsSC13M2VadkVlSzZ1dmlQNzA4eUtuaXQ1R282UW1XOWM?oc=5)
 - **47** 🇺🇸 **Missing British woman found** — A 25-year-old British woman who went missing in Los Angeles on Christmas Eve has been found alive by police.
   - Angle: Missing British tourist found alive in Los Angeles · Show: photo of missing person
   - 7 outlets · first report 42 h ago · [news](https://news.google.com/rss/articles/CBMijAFBVV95cUxPcUMyRE5Ibl9wMFNuZTNxQkxhVm9Qc3BSM2RpcmhpRUtRWWx3dFBqSHc0Q2Q3Q0ZEM3dxaV8tcVQxV1BWZ1NCdjBRUUNWZVY5TkdlN1FXODM5TEtPTGlJMVk4cWtfMDdSTWdvcFdodUVBMjNyRUhObnY4c1RjRTF2ZEthTVBGTW04UnJpRdIBkgFBVV95cUxOWHhZRWV4eXR3OW1nMjlWUnVyZDZoVENTMWxmbWh4bEkwOE1PcWxSUXNwVVc3RklNMHJyaVR0ZzVuaTQtaW5RNFd2N2dlV0dQdHJQZG01SkFNR0VGVUtabm9RNVdMbjJZbXRzd24wMnRTdnBsbVBqQlpKY3QtM3dTZjZqdHJfYWtmQUp6N0xfaWlHdw?oc=5)
-- **43** 🇺🇸 **Florida hiker rescue** — A missing hiker has been successfully rescued from a Florida wilderness park.
-  - Angle: Missing hiker rescued from Florida wilderness park · Show: rescue photos
-  - 2 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMilgFBVV95cUxQTDJtMFNIOGNrdEhra2pJcGpuSjA3MTZHSlpadkpuZHM2VEctbDZUaFd5blZNaEozXzgwcVA2Z1pzM2kybVF6SUdKUjJkREdNODRxRTd4ZjIwcjhOYXJIV3AzbG8wMzQ2SEUyNjNDYzdxNUMtYm1VUk1EN3NNVzRCTEVRVTE5YUhDbU5KQVZoYTFRZDctdmc?oc=5)

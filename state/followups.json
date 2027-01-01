@@ -844,12 +844,22 @@
   ],
   "first": "2026-12-31T22:32:32+00:00",
   "last_check": "2027-01-01T02:33:16+00:00",
-  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1fTTZIX3VMSUpnNW9BMzdveW9ndm4ydHlnTS1WcEZ6OE43Qmx3elY2SFYtclFsUDlBTU4weUxrZ3RLU2NNMm9ieXlidkFHcW5yZDJwdjN1YUJIZFRqb0hheVZBeUdfUllyY3RmZ0pjZw?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZHNLdmxoNHpkV0JERW9JRTdMRmVpR1BLSDYxNlVCR2JtMjNDcGNEYXlLaDBJQUlKcDhKQ1RTcXVlU2FzOTJfSlZPUzcxczhKZDNmMkticEdzakpvZEtIMkswREVlRnBlSnRHUG1fM2plRzBKd1hRLVVfSkxpUjktX18xaWxsVnZ3V0hjcmFZT2RsZlRkSUIyN1BkT0hyUQ?oc=5",
   "next": "NWS damage assessment report",
   "next_date": "2027-01-03",
   "niche": "WEATHER",
-  "one_line": "A rare tornado struck Altadena, California, causing significant damage to homes and property during a severe winter storm.",
-  "topic": "Altadena tornado",
+  "one_line": "A confirmed tornado has caused significant damage to homes in Altadena, California.",
+  "topic": "Altadena tornado damage",
+  "waves": []
+ },
+ "altadena-tornado-rv": {
+  "added": "2027-01-01T20:57:23+00:00",
+  "first": "2026-12-31T22:26:20+00:00",
+  "last_check": null,
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOGdYbk5EOEFqajBVeDRJWkdiYlNiTG9MUUVRMTg3Sy1TdEZQN1lpd05oTnlmZjRlSTFnX0xPekF1UXdnbm5iRWlvZHk2WDBHOW8ycmlPNl9XRVZPTm11elA5LXBvVGhWUDl6b1NveW9sUDBONkhfT3AyUUh4dVRMVTlGdGtVR0RoV0ZQWUF5em9zeXNsRFR2dW9SZENicHM?oc=5",
+  "niche": "WEATHER",
+  "one_line": "A tornado in Altadena flipped an RV with a survivor of the Eaton fire inside; no injuries were reported.",
+  "topic": "Altadena tornado RV flip",
   "waves": []
  },
  "altadena-tornado-storm": {
@@ -946,10 +956,10 @@
   "first": "2026-12-31T21:40:01+00:00",
   "last_check": "2027-01-01T15:38:06+00:00",
   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSW5xSGVCVlZ4WjFZZl9JdFJLdWpXRm9fMlNHbXhnQkFPWVpua204bWlzaVdBTHQ0VGJfeWkzam1DdG1pNllxdlF0WmUtNjdJYVB0WkJwUlZBQ0pRX3VHU1Q0Q2puT0xqdEI0VDhXTWNNMnZ0aXpoNkhJTWJTVzl4VHlDX0wwMEdY?oc=5",
-  "next": "NTSB preliminary report",
+  "next": "Military investigation report",
   "next_date": "2027-02-01",
   "niche": "FLIGHT",
-  "one_line": "Two F-16 fighter jets collided in a fiery crash at an Arizona airport, with dramatic video capturing the incident.",
+  "one_line": "Two F-16 fighter jets collided in a fiery crash at an Arizona airport, with video capturing the incident.",
   "topic": "Arizona F-16 collision",
   "waves": []
  },
@@ -3843,6 +3853,18 @@
   "topic": "California storm rescues",
   "waves": []
  },
+ "california-tornado-storm": {
+  "added": "2027-01-01T20:57:23+00:00",
+  "first": "2026-12-31T23:46:00+00:00",
+  "last_check": null,
+  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMFgySm9XSlRwVnNHVDB2UFpETGlrcUpJVHBlR0dSdUFzc0tNZ3JPRlJ4T1pCSWxPS2F0NWJkNW84RHhZZnlYSmZha2JBc0pkcVB1MXRKdjYxeVV0VkhDMldRTVBBMVNPNWF0akVxelc1S2JqRUpyUEkxcjJBUkxtR24tMWdOOVQzUkhtV1NIb1ZRQ2Q5MkZqTFowYmcxZjgzNjBLLTNRRHJRZ1JhRFp6Sw?oc=5",
+  "next": "Damage assessment reports",
+  "next_date": "2027-01-03",
+  "niche": "WEATHER",
+  "one_line": "A dangerous storm system has triggered rare tornado warnings across Los Angeles.",
+  "topic": "Los Angeles tornado threat",
+  "waves": []
+ },
  "california-tornado-warnings": {
   "added": "2027-01-01T13:41:39+00:00",
   "first": "2026-12-31T23:46:00+00:00",
@@ -3909,12 +3931,12 @@
   ],
   "first": "2026-12-31T07:00:00+00:00",
   "last_check": "2027-01-01T04:29:34+00:00",
-  "link": "https://youtu.be/xwn4ipME-nk",
-  "next": "Rose Parade rescheduled event",
+  "link": "https://youtu.be/0Pm21SoJHGk",
+  "next": "storm landfall and damage assessment",
   "next_date": "2027-01-02",
   "niche": "WEATHER",
-  "one_line": "A massive winter storm in Southern California has caused widespread flooding, tornado threats, and the postponement of the Rose Parade.",
-  "topic": "California winter storm",
+  "one_line": "A massive winter storm brings life-threatening flooding, tornado watches, and travel hazards to Southern California.",
+  "topic": "California winter storm 2027",
   "waves": []
  },
  "california-winter-storm-new-year": {
@@ -13754,12 +13776,12 @@
   "added": "2027-01-01T20:28:27+00:00",
   "first": "2027-01-01T17:16:27+00:00",
   "last_check": null,
-  "link": "https://youtu.be/N2AfGUCPAVI",
+  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOeThPQlI4Ync2TjdqUVdLdTgyRk92Y3pQUE9WUVJScnJDME1nd3VyWWJtbVZHVm1RcUFJSmJWM0xxNlA5eXpfN21qSEhIRVg5OTFrc0paVnhKcHlOc2hWdDdsY24xenZJcG9pWjhfamUyVVM0eHFqMUFXZHBub0lQR3Y5OVNUT2tyaEJqaEkya1M?oc=5",
   "next": "FDNY investigation report",
-  "next_date": "2027-01-08",
+  "next_date": "2027-01-15",
   "niche": "DISASTER",
-  "one_line": "A vehicle explosion in Manhattan's East Village has left three people injured.",
-  "topic": "Manhattan vehicle explosion",
+  "one_line": "A box truck explosion in Manhattan's East Village has left three people injured.",
+  "topic": "Manhattan East Village explosion",
   "waves": []
  },
  "manhattan-power-plant-explosion": {
@@ -13909,12 +13931,12 @@
   "added": "2026-12-28T12:12:16+00:00",
   "first": "2026-12-25T07:43:14+00:00",
   "last_check": "2026-12-31T09:31:41+00:00",
-  "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZ3NRTkZrN0xpUWFlRURhS2ZGdU1TU2FjYnZTb0NlZjlBcG9xOVJJXzEyWmg0MkVJSkgwQVdIeUt4ZHhaLXJOaFJfbWp4QWNNemVlWi16UzhWcnMwTDh2YUVKVkZ6aXNuSDc3NElhM0g4bnpXM0JCeklBZzg4Tk5VUjZwZTc1bS1ON1hXdnMxeURPb1otOWF1aE1wbjNRU2xnMVlJekZZcHFvaXJ3RngwdDBWejlGVnF1RDhkTXRDNS1rQ2hsSnZ6T3k4cnRuQ2ZJek9LddIB2gFBVV95cUxNVFNwQmF3dWhCa3dHNlVqanFXWXhGNkRNOXBDMkhUSU9NaVJ1ZkV4NERqYUpERDJaLS1kUVpuM2o2LXgzZmk5Y1JsMVFja01fa1BmZHlLXzZyODd1SGtEaHpLTlpua1ZRYl9FeEZ5Y1dVSTBSUHlUelNRN0NFQzhsNHhQa3pVQUpKdEotXzBmakpEa1hOMGJkbVIwbk1manVTLVRJcFo4QWotU0NScmZLRjhoZ2pGZFNWYVkyNWVpbFBvSVhmNVdOZU40QWZEXy1iSGFqT29VZzVxQQ?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPc2tHVjZwVEhLTmR0MGM1TXFUYVlTY3d3dFBHS2FxelJ1cVppbGtwNXVjaFVVamtQSUxFd1JXT2xLWUhWQ2ZVd05iY3JvWkZQenlScGprdE56QW1Jb3hINEM5ekxLY3ZQelJuQlBOcW9xck41R3ZyblZfazBETHNtR25DY0RGZjJNMGZ2QW9pWktzMDhvU3Rxejh6TkxaWlZEX2QxQ3B1NA?oc=5",
   "next": "Final recovery report",
   "next_date": "2027-01-05",
   "niche": "ENG",
-  "one_line": "The death toll from the Meghalaya coal mine blast has risen to 13 following the recovery of three additional bodies.",
-  "topic": "Meghalaya mine disaster",
+  "one_line": "An illegal coal mine blast in Meghalaya's Jaintia Hills has killed 13 people.",
+  "topic": "Meghalaya coal mine blast",
   "waves": [
    {
     "at": "2026-12-28T12:41:19+00:00",
@@ -14051,12 +14073,12 @@
   "added": "2026-12-31T23:38:01+00:00",
   "first": "2026-12-30T23:47:50+00:00",
   "last_check": "2026-12-31T23:38:01+00:00",
-  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBuRlRpT1otQUVwVC1naFZMb2xKaG1oZHZQOEg5YzFZWEN2YUVLNjNkNng3SUZEWDRTS01XdDJySXRONFBNRWJoS3d5WE5zSDB1Zkg2eFZB?oc=5",
-  "next": "NTSB report",
-  "next_date": "2027-01-31",
+  "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQ0FkLUJFTEpjRWN3VzdHSTVtSzNTdjdIRlk4WTQ3cWNlQy00YmhMNzBQUDU2eXpiRGJpY2FxdTNhV0dSSWY0b3JhbTZ0NGJBcGUzNDdiVEt1anZJNUlwckJhQkdqTzZBdzVZbFpBd2wyakNBT0FDR1RHQ0R6RVVDZ1h3?oc=5",
+  "next": "NTSB preliminary report",
+  "next_date": "2027-02-01",
   "niche": "FLIGHT",
-  "one_line": "Dashcam video captured the moment a small plane crash-landed on a busy road in Michigan.",
-  "topic": "Michigan road plane crash",
+  "one_line": "A small plane crash-landed on a Michigan highway, with footage showing the emergency response.",
+  "topic": "Michigan highway plane crash",
   "waves": []
  },
  "microsoft-azure-indigo-outage": {
@@ -16913,7 +16935,7 @@
  "our-bayesian": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2024-08-19T00:00:00+00:00",
-  "last_check": "2027-01-01T14:39:48+00:00",
+  "last_check": "2027-01-01T20:57:23+00:00",
   "niche": "BOAT",
   "one_line": "superyacht Bayesian sank off Porticello Sicily, 7 dead, MAIB and Italian probe",
   "ours": true,
@@ -16933,7 +16955,7 @@
  "our-carlin-tunnel": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-12-10T00:00:00+00:00",
-  "last_check": "2027-01-01T14:39:48+00:00",
+  "last_check": "2027-01-01T20:57:23+00:00",
   "next": "Official cause determination and final investigation report",
   "next_date": "2027-01-15",
   "niche": "ENG",
@@ -16994,7 +17016,7 @@
  "our-flatbush-collapse": {
   "added": "2026-12-22T14:37:41+00:00",
   "first": "2026-11-11T00:00:00+00:00",
-  "last_check": "2027-01-01T14:39:48+00:00",
+  "last_check": "2027-01-01T20:57:23+00:00",
   "next": "Response from the defendants or updates from the Department of Buildings investigation",
   "next_date": "2027-01-15",
   "niche": "ENG",
@@ -17017,7 +17039,7 @@
  "our-hudson-helicopter": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2025-04-10T00:00:00+00:00",
-  "last_check": "2027-01-01T14:39:48+00:00",
+  "last_check": "2027-01-01T20:57:23+00:00",
   "next": "Final safety recommendations for tour operators",
   "next_date": "2027-02-01",
   "niche": "FLIGHT",
@@ -17049,7 +17071,7 @@
  "our-i64-afton-rockslide": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-12-15T00:00:00+00:00",
-  "last_check": "2027-01-01T14:39:48+00:00",
+  "last_check": "2027-01-01T20:57:23+00:00",
   "next": "Full reopening of I-64",
   "next_date": "2027-01-15",
   "niche": "ENG",
@@ -17319,7 +17341,7 @@
  "our-learjet60-greenacres": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-11-01T00:00:00+00:00",
-  "last_check": "2027-01-01T14:10:36+00:00",
+  "last_check": "2027-01-01T20:57:23+00:00",
   "next": "Final NTSB accident report",
   "next_date": "2027-06-01",
   "niche": "FLIGHT",
@@ -17445,7 +17467,7 @@
  "our-maine-silo": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-12-01T00:00:00+00:00",
-  "last_check": "2027-01-01T14:10:36+00:00",
+  "last_check": "2027-01-01T20:57:23+00:00",
   "niche": "ENG",
   "one_line": "sawdust silo explosion at Robbins Lumber, Searsmont, Maine, 3 dead; OSHA settlement terms and the State Fire Marshal final report still to come",
   "ours": true,
@@ -17455,7 +17477,7 @@
  "our-mh370": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2014-03-08T00:00:00+00:00",
-  "last_check": "2027-01-01T14:10:36+00:00",
+  "last_check": "2027-01-01T20:57:23+00:00",
   "niche": "FLIGHT",
   "one_line": "Malaysia Airlines MH370 new seabed search by Ocean Infinity",
   "ours": true,
@@ -17465,7 +17487,7 @@
  "our-new-orleans-riverboat": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-11-20T00:00:00+00:00",
-  "last_check": "2027-01-01T14:10:36+00:00",
+  "last_check": "2027-01-01T20:57:23+00:00",
   "niche": "BOAT",
   "one_line": "riverboat capsized in New Orleans, cofferdam and airbag salvage",
   "ours": true,
@@ -17475,7 +17497,7 @@
  "our-new-orleans-tanker": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-11-16T00:00:00+00:00",
-  "last_check": "2027-01-01T14:10:36+00:00",
+  "last_check": "2027-01-01T20:57:23+00:00",
   "next": "Release of preliminary NTSB accident report",
   "next_date": "2027-01-15",
   "niche": "BOAT",
@@ -22061,11 +22083,11 @@
   "added": "2027-01-01T09:20:27+00:00",
   "first": "2026-12-31T23:24:27+00:00",
   "last_check": "2027-01-01T09:20:27+00:00",
-  "link": "https://youtu.be/TiTSlRb1DL0",
+  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbkJhbHFYaGEwZEd2aVoxeUM2elRETF9tajdtUGJFelE4NnMtQlozWV9GZHNwTnRUQlIwMEpfVjJRaW5ZWW4yUDBjVWNwb1NvdTRfV0NyS1ExMEtScHBzRDVfVGR3c3k2SjNnRmlKbGE1TGdMX004LXBJaGpfdFFxeEhLM2s3d0hVMGdTcnVVZw?oc=5",
   "next": "Structural safety inspection",
   "next_date": "2027-01-02",
   "niche": "DISASTER",
-  "one_line": "A large sinkhole impacted residential homes in Studio City, California, following heavy rainfall.",
+  "one_line": "A large sinkhole has opened on a Studio City hillside, forcing rescues amid heavy Southern California storms.",
   "topic": "Studio City sinkhole",
   "waves": []
  },
@@ -22509,12 +22531,12 @@
   "added": "2027-01-01T17:34:23+00:00",
   "first": "2026-12-31T23:55:08+00:00",
   "last_check": "2027-01-01T17:34:23+00:00",
-  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQV1NvUkNTeUVjUDdZM2FhRlFoNlZFNTFTcU5uQ083SGRHbVpUZmNvWUJ5LWhVNTA0cDlxR2hzNUU1ZEdTT0ZGT2xXb05MVjFKNzZ4Szk5WXhYekFsbUx2QWdmbXFpQXBTMmtUalhDV0FRRjFmYWxWM25ZSVZRVFVJQWZXdG4?oc=5",
-  "next": "NHTSA report",
+  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPaUs0TXAzdHJRSVpjS1ZoUUlTUXctbF9vbGtNY0NaWWpvQUxhUWtPOGE4MFpzemxLWVBHWGJycGZPNXRnSXd0eVlXTVRTaTN1YU8xaHM0Y0U0cTVnZENORENhbEFLWkZ2T0U5UlQ3V04ybjhKYVRzdk5KdF9uT0NFU3pqaUdyVTNRV0RObkdB?oc=5",
+  "next": "NHTSA investigation update",
   "next_date": "2027-02-01",
   "niche": "ROAD",
-  "one_line": "US safety regulators have expanded an investigation into Tesla door handles to 3.7 million vehicles following reports of entrapment and injury.",
-  "topic": "Tesla door investigation",
+  "one_line": "U.S. regulators have expanded an investigation into Tesla door handles to 3.7 million vehicles following reports of entrapment.",
+  "topic": "Tesla door handle investigation",
   "waves": [
    {
     "at": "2027-01-01T17:34:23+00:00",

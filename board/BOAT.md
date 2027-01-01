@@ -1,4 +1,4 @@
-# News board — Fri 01 Jan 22:28 Vilnius
+# News board — Fri 01 Jan 22:57 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -9,9 +9,9 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **60** 🇺🇸 📹 **Tampa boat house fire body found** — A man was found dead inside a boat during a destructive New Year's Eve residential fire in Tampa, Florida.
   - Angle: Man Found Dead Inside Boat During New Year's Eve Residential Fire in Tampa · Show: firefighters battling boat and house fire · Next: Medical examiner cause of death determination
   - 2 outlets · first report 17 h ago · [news](https://news.google.com/rss/articles/CBMihAFBVV95cUxQT1dxWWFiQWFoNVdfWkxnVkxnamhoSW5SN2FsYzZ4Wmd3ZkMxbzJOSXBOaEsxVnpyR0I0RmxWT2xlTk1sMEZSYVppWjItQklPQ0VWVS1JUUVoV2xvZTdscUZjV0w3a0tpN3lMZGhDdVRYNk8yd1lfcHgyZW40UXVtTUtGZUQ?oc=5)
-- **56** 🇺🇸 📹 **Maine ship sinking** — A 101-year-old ship anchored in Maine sank during the recent nor'easter.
+- **52** 🇺🇸 📹 **Maine ship sinking** — A 101-year-old ship anchored in Maine sank during the recent nor'easter.
   - Angle: 101-year-old ship sinks in Maine during nor'easter · Show: sunken ship footage
-  - 8 outlets · first report 41 h ago · [news](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQ1NydmgxU0lSTFRYLXJSUkRzMmdSc1VNVkdqa0JPdmJIUWVfa0tsY3N4RzJQbUxRdnExTWFheXNlTk96VElrcU5QbzFORVJpb0RNOVZXV1h1VlVxTl96V0tmWkhITV9Wdk5rbHR6SlZycDJTcjduWldhX3VkRWpZWld5VlpKM29t?oc=5)
+  - 8 outlets · first report 42 h ago · [news](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQ1NydmgxU0lSTFRYLXJSUkRzMmdSc1VNVkdqa0JPdmJIUWVfa0tsY3N4RzJQbUxRdnExTWFheXNlTk96VElrcU5QbzFORVJpb0RNOVZXV1h1VlVxTl96V0tmWkhITV9Wdk5rbHR6SlZycDJTcjduWldhX3VkRWpZWld5VlpKM29t?oc=5)
 - **51** 🎥 **Kwun Tong yacht fire** — Fourteen people were rescued after a yacht caught fire off the Kwun Tong Ferry Pier in Hong Kong.
   - Angle: 14 rescued after yacht catches fire off Hong Kong · Show: yacht on fire
   - 3 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdjRhb28zOHFzWXR6MDJsX2FDS184T1pRVEZDOUhEMHZabnVUQ2ZMNzBMNHBiVk83X2dpa0pzSkJ5ZlBWVG0tVUtFNlRFQ1JzTFdaVnYtT0NiZWpnYTJiWlowX1Fla3FTb0daOXU3Q3J5aTA5M0treWtZRmRCYXdhTkhRb3NEUGwwQ3J3REJpajhSSnNnMk9SZ2dLd3NWWHAtRDBIQmhJOG1vUTdULWRueFhLVnY3RGhlVUVJVWptdjXSAcABQVVfeXFMTWlhQUd0U0FXNDJXLTlEZzI3ckNJS05pZkJUOU9weS1hcFVBRkViMnEzNlUxU2RGM1pTQXZSNVZFQjBsVDNNNmVZaTNsMXV3Ri1aSWxubEROSDA5VUZhZDltNWNCVHRha3lsVktvWE44OXJjdEcwTWdPd0ZWVGRuOGdXc1ItNThEYkVPYTkzenZaNndNakhXUHRfSVB6RDItR3kyb3ZocWJldzNRMjNOVERjT2h1Y0VCWXI1c0loMFFr?oc=5)
@@ -26,7 +26,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 2 outlets · first report 21 h ago · [news](https://news.google.com/rss/articles/CBMitAFBVV95cUxQNlVad1pGbGFsRGNiUTJKWUZrTnl2WkRKdVM5LVJQRGNfZWYtVlhjTjBzNTBiQTR0YnFKSW5UT3RMQkN1dm1IcE5ZY2hxa3ZSbUpISE9LeWRISXNaYlpKUTdUWGZKWXNHX3Fadkh4WW9KWU9qbDFVZ3RxRVU2WnpJTEZ6Rm53Y0g1Yk02cFJUUnE5aXVHX00yMXM1WFh0SDJHOUROc3JwSUZnSFlyMThOdmQwSnk?oc=5)
 - **48** 🇺🇸 📹 **Roseway Rockland Harbor pollution cleanup** — The Coast Guard confirmed that pollution cleanup was finished after the historic schooner Roseway grounded in Rockland Harbor.
   - Angle: Coast Guard Completes Pollution Cleanup After Historic Schooner Grounds in Rockland Harbor · Show: sunken schooner and cleanup vessels
-  - 3 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOUlhnX3pvTmFLb1U0ZjZ0OUNNcldRRjQ5YzNCck51cThCX1gtUW56dE5KSk5IWXRQRFZZdlM2bzlabHFZVFZNc1d1bXJCb0RjMklwNThEeGZMOERydjJKTFV6NWRaUnFXMzJMSXRUNEo4ZHRySjhGYVRDMEhxTGdtb012QS01bS1RVUxNdGE2ekdCelpYU0tRczhXM3U0c2t0RWFzU3UwQXlpVGc4WEc0aUhoTDhJVmJFd2lWbnJwN1J0M0plUTItLW1rLVlZcDNlMFQ4eEJPaw?oc=5)
+  - 3 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOUlhnX3pvTmFLb1U0ZjZ0OUNNcldRRjQ5YzNCck51cThCX1gtUW56dE5KSk5IWXRQRFZZdlM2bzlabHFZVFZNc1d1bXJCb0RjMklwNThEeGZMOERydjJKTFV6NWRaUnFXMzJMSXRUNEo4ZHRySjhGYVRDMEhxTGdtb012QS01bS1RVUxNdGE2ekdCelpYU0tRczhXM3U0c2t0RWFzU3UwQXlpVGc4WEc0aUhoTDhJVmJFd2lWbnJwN1J0M0plUTItLW1rLVlZcDNlMFQ4eEJPaw?oc=5)
 - **47** 📹 **Tunisia migrant boat oil rig crash** — More than 25 people, including children, were feared drowned off Tunisia after a migrant boat struck an offshore oil platform.
   - Angle: At Least 25 Feared Drowned as Migrant Boat Hits Oil Platform Off Tunisia · Show: offshore oil rig and rescue vessels · Next: Search updates from humanitarian charities
   - 2 outlets · first report 30 h ago · [news](https://news.google.com/rss/articles/CBMijgFBVV95cUxOV08ybEVyemRMSm1MekFnOFZwUkdxQnhYYTZqUWJjZmppeF9qTnoyNmc1MnRtYW5RTDFvWURSb0RUOGpQQ0R1TTRWMThnTTBISnd4NTljQzJTcUVhenM3d1lDUTFHWFVEbW9xeGF2bUh0WHlONk9nVjlJcHNxX0F4UFhXQ1lhal9JMkhpdXBB?oc=5)

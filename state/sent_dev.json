@@ -8028,7 +8028,11 @@
   "what": "Two F-16 fighter jets collided and caught fire on an Arizona airport runway."
  },
  {
-  "alts": [],
+  "alts": [
+   [
+    "four"
+   ]
+  ],
   "at": "2026-12-29T23:01:46+00:00",
   "id": [
    "imo",
@@ -8756,5 +8760,31 @@
    "weather"
   ],
   "what": "Deep snow and severe weather are hindering rescue efforts at a deadly avalanche site in Kashmir."
+ },
+ {
+  "alts": [],
+  "at": "2027-01-01T20:57:23+00:00",
+  "id": [
+   "manhattan",
+   "manhattans",
+   "village"
+  ],
+  "key": "manhattan-east-village-explosion",
+  "kind": "event",
+  "niche": "DISASTER",
+  "src": "first",
+  "tid": [
+   "manhattan",
+   "village"
+  ],
+  "tk": [
+   "east",
+   "explosion",
+   "injured",
+   "left",
+   "three",
+   "truck"
+  ],
+  "what": "A box truck explosion in Manhattan's East Village has left three people injured."
  }
 ]
