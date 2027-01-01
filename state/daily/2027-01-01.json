@@ -1,5 +1,5 @@
 {
- "ai_calls": 53,
+ "ai_calls": 54,
  "alerts": [],
  "blocked": [
   {
@@ -51,6 +51,16 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Saudi Forces Accuse Houthis of Setting Mines Adrift in Red Sea"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Seven tankers hit naval mines in Hormuz overnight, Iran says"
+  },
+  {
+   "conf": 90,
+   "reason": "Investigation into a Royal Navy warship incident.",
+   "title": "Flooding on Royal Navy's new warship was not caused by sabotage"
   }
  ],
  "items": [
@@ -627,6 +637,20 @@
    "story": "buzios-boat-accident",
    "title": "From Diogo Jota to Diogenes: Football mourns again as Santos goalkeeper, baby son die in boat accident; What exactly happened?",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "history-trivia-list",
+   "title": "Sea Empress: 30 years since the grounding that transformed safety in Milford Haven",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "highway-accident",
+   "title": "Fuel truck fire shuts I-285 both ways in Tucker",
+   "us": true
   }
  ],
  "morning_sent": false,
