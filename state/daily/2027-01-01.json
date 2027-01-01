@@ -1,5 +1,5 @@
 {
- "ai_calls": 83,
+ "ai_calls": 84,
  "alerts": [],
  "blocked": [
   {
@@ -899,6 +899,13 @@
    "score": 25,
    "story": "none",
    "title": "At least 23 dead, 26 injured after tourist bus plunges off cliff in Turkey",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 75,
+   "story": "hydromover-sinking-singapore",
+   "title": "Electric Vessel Sinks After Collision With Bunker Barge in Singapore",
    "us": false
   }
  ],

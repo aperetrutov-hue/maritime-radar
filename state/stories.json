@@ -4582,57 +4582,48 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-30T13:41:12+00:00",
-  "brk_score": 70,
+  "brk_at": "2027-01-01T05:38:00+00:00",
+  "brk_score": 75,
   "checked_old": null,
   "eff": 68,
   "first_seen": "2026-12-29T20:35:25+00:00",
   "headlines": [
-   "Video: Electric Supply Boat Sinks off Singapore",
    "Video: Battery-Electric Supply Boat Sinks off Singapore",
    "Electric supply boat sinks in Singapore harbour; all on board evacuated",
    "Electric Vessel Hydromover 002 Sinks in Singapore During Sea Trials",
    "Electric cargo vessel sinks after incident with bunker barge in Singapore",
-   "Singapore’s Fully Electric Supply Vessel Sinks After Incident Involving Bunker Barge"
+   "Singapore’s Fully Electric Supply Vessel Sinks After Incident Involving Bunker Barge",
+   "Electric Vessel Sinks After Collision With Bunker Barge in Singapore"
   ],
   "hot": null,
-  "last_seen": "2026-12-30T13:41:12+00:00",
+  "last_seen": "2027-01-01T05:38:00+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNd0E5bWRHLURMbkl4WTJTYUx3N1lTR1U1UTNGOTU0bjYxenhGZEtwZXhBcHJXcVhqeTdYU0MzX0d2V1BXUktIck11Zll0TWZQUGhrcVFNNGdYa1E2U3ZkbjZQUjQ2YlJIZXFPaGFJNHRfUWdzNkdwTkdENW9aek1URGFqTmhYSEpDUFlRag?oc=5",
-   "published": "2026-12-30T12:22:33+00:00",
-   "title": "Singapore’s Fully Electric Supply Vessel Sinks After Incident Involving Bunker Barge"
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQb3FaYW1SVXRYOGgxZC1DbEZET20yMHpXMFZLU0s5NXQzRjR5Zy1POHlMX0IteGhSZE05MllBSTNrOGh2UURUZ1o0VGRtNjY2akZOVHlINktVTUQ4dnlGMVdoOUxUU092OTRxLVJFMEprMFNXMlVmM1dWS1Q1NWZQdHNVZnVuY0hqYkx6QmF6Sm1WV2U1Y0thejctUDMyb1VnbUFRNXJ2VE5TZjRUenQ0WA?oc=5",
+   "published": "2027-01-01T05:36:38+00:00",
+   "title": "Electric Vessel Sinks After Collision With Bunker Barge in Singapore"
   },
-  "link": "https://maritime-executive.com/article/video-electric-supply-boat-sinks-off-singapore",
+  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQb3FaYW1SVXRYOGgxZC1DbEZET20yMHpXMFZLU0s5NXQzRjR5Zy1POHlMX0IteGhSZE05MllBSTNrOGh2UURUZ1o0VGRtNjY2akZOVHlINktVTUQ4dnlGMVdoOUxUU092OTRxLVJFMEprMFNXMlVmM1dWS1Q1NWZQdHNVZnVuY0hqYkx6QmF6Sm1WV2U1Y0thejctUDMyb1VnbUFRNXJ2VE5TZjRUenQ0WA?oc=5",
   "names": [
    "Hydromover 002"
   ],
   "one_line": "Footage captures the sinking of the electric supply boat Hydromover 002 off Singapore.",
   "recent": [
    {
-    "published": "2026-12-30T02:51:06+00:00",
-    "source": "Baird Maritime",
-    "trade": true
-   },
-   {
-    "published": "2026-12-30T09:06:51+00:00",
-    "source": "safety4sea",
-    "trade": false
-   },
-   {
-    "published": "2026-12-30T12:22:33+00:00",
-    "source": "Marine Insight",
+    "published": "2027-01-01T05:36:38+00:00",
+    "source": "Ship & Bunker",
     "trade": false
    }
   ],
-  "score": 70,
+  "score": 75,
   "sources": [
    "The Maritime Executive",
    "Baird Maritime",
    "Data Portuaria",
    "safety4sea",
-   "Marine Insight"
+   "Marine Insight",
+   "Ship & Bunker"
   ],
-  "title": "Video: Battery-Electric Supply Boat Sinks off Singapore",
+  "title": "Electric Vessel Sinks After Collision With Bunker Barge in Singapore",
   "topic": "Electric boat sinking",
   "us": false
  },
