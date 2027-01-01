@@ -1,5 +1,5 @@
 {
- "ai_calls": 242,
+ "ai_calls": 244,
  "alerts": [],
  "blocked": [
   {
@@ -161,6 +161,16 @@
    "conf": 80,
    "reason": "Military surveillance and regional tensions",
    "title": "U.S. Drone Photos of Havana Military Complex Confirmed as Genuine by Director"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "IRGC Says Two Oil Tankers Hit Mines And Caught Fire Near Hormuz: 5 outlets compared"
+  },
+  {
+   "conf": 95,
+   "reason": "The attack is part of the ongoing regional conflict involving maritime security threats to commercial shipping in the Red Sea/Gulf of Aden area.",
+   "title": "India condemns attack on vessel off Djibouti, urges end to targeting of commercial shipping"
   }
  ],
  "items": [
@@ -2214,6 +2224,118 @@
    "story": "ancient-shipwreck-discovery",
    "title": "Ex-army diver who saw bones of drowned sailors from HMS Victory urges MoD to recover their bodies before salvaging wreck and its '£1b' gold hoard | Daily Mail coverage analysed",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "none",
+   "title": "Suspect arrested in connection to Conyers theater shooting",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "none",
+   "title": "16-year-old suspect arrested in shooting at America’s 2nd largest mall (reports)",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "highway-accident",
+   "title": "Crews give update on crash involving rollover in Horry County",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "none",
+   "title": "Burst sewage pipe in Binfield sparks major Thames Water tanker operation on New Year’s Day",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "none",
+   "title": "Unknown Bike Rider Killed in Road Accident in Lakhimpur",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "container-ship-fog-near-miss",
+   "title": "Motor yacht creates dangerous situation for cargo vessel arriving at port.... wait for it",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "none",
+   "title": "Possible tornado strikes Altadena",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 65,
+   "story": "buzios-boat-accident",
+   "title": "Diógenes Vinicius’ partner recounts final moments of fatal boat accident that claimed four lives",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 65,
+   "story": "buzios-boat-accident",
+   "title": "'Blame' Alleged For Accident That Killed Brazilian Goalie Diógenes Vinicius",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 65,
+   "story": "buzios-boat-accident",
+   "title": "The driver of the boat in which Diogénes died contradicts the Santos goalkeeper's wife's version and blames her for their capsizing",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 65,
+   "story": "buzios-boat-accident",
+   "title": "New Details Emerge in Death of Santos Goalkeeper Diógenes Vinicius",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 65,
+   "story": "buzios-boat-accident",
+   "title": "Diogenes' Wife Blamed For Fatal Boat Mishap? Arrested Driver's Explosive Claim Raises Eyebrows",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "buzios-boat-accident",
+   "title": "The wake of the late Santos goalkeeper brings together Neymar and other club players",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 65,
+   "story": "buzios-boat-accident",
+   "title": "Late Santos goalkeeper's wife reveals painful details about the boat accident: \"I tried to save my son but I failed\"",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 65,
+   "story": "buzios-boat-accident",
+   "title": "“I begged, I pleaded”: Widow of Santos goalkeeper speaks out after deadly boat tragedy",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "ss-united-states-reef",
+   "title": "U.S. Coast Guard member stands in front of the SS United States [Image 1 of 2]",
+   "us": true
   }
  ],
  "morning_sent": true,
