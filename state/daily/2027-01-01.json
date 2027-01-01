@@ -1,5 +1,5 @@
 {
- "ai_calls": 55,
+ "ai_calls": 56,
  "alerts": [],
  "blocked": [
   {
@@ -61,6 +61,11 @@
    "conf": 90,
    "reason": "Investigation into a Royal Navy warship incident.",
    "title": "Flooding on Royal Navy's new warship was not caused by sabotage"
+  },
+  {
+   "conf": 100,
+   "reason": "Direct military-linked attack on a tanker in a geopolitical conflict zone.",
+   "title": "Iran sets giant oil tanker ablaze off Dubai after Trump warnings"
   }
  ],
  "items": [
@@ -650,6 +655,20 @@
    "score": 10,
    "story": "highway-accident",
    "title": "Fuel truck fire shuts I-285 both ways in Tucker",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "local-fire-accident",
+   "title": "A tragic incident occurred on Saturday night when th",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "local-fire-accident",
+   "title": "Worker killed in wall collapse at Attleboro construction site",
    "us": true
   }
  ],
