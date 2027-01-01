@@ -1,5 +1,5 @@
 {
- "ai_calls": 60,
+ "ai_calls": 61,
  "alerts": [],
  "blocked": [
   {
@@ -670,6 +670,41 @@
    "story": "local-fire-accident",
    "title": "Worker killed in wall collapse at Attleboro construction site",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "jeju-tanker-spill",
+   "title": "Bunker-C fuel spills onto eastern coast of Jeju; 683 tons collected by the 30th",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "jeju-tanker-spill",
+   "title": "Oil Clumps Hit Jeju's Gujwa-eup Coast, Village Fishing Grounds and Fish Farms on Alert",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 95,
+   "story": "buzios-boat-accident",
+   "title": "Maria Clara Coutinho begged a speedboat captain to turn back after she was thrown into the sea alongside her footballer husband and their 11-month-old son 💔\n\nMaria has spoken out for the first time after surviving Tuesday's speedboat accident near Praia dos Ossos in Búzios, Brazil.\n\nHer husband, 25-year-old Santos goalkeeper Diogenes Vinicius da Silva, died alongside his mother Vilma Maria Silva, their 11-month-old son Miguel Vinicius and the family's nanny, Katia Regina Nunes 😔\n\nMaria said there was just one life jacket on board when the vessel capsized amid high waves at high speed, throwing 10 passengers into the water.\n\nEmergency services pulled Vilma, baby Miguel and Katia from the sea, but all three later died in hospital.\n\nBoats, divers, drones and helicopters searched for more than 12 hours before divers found Diógenes beneath the water's surface.\n\nRecounting the moment the vessel overturned, Maria said: \"We did not jump. We were thrown into the sea.\"\n\n\"I tried, but I couldn't ",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "abandoned-boat-recovery",
+   "title": "Camper on a float, sinking hulls: Inside Ladysmith’s growing derelict boat problem",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 50,
+   "story": "coast-guard-rescue-operation",
+   "title": "Coast Guard rescued 6 fishermen from sinking boat in St Martin’s",
+   "us": false
   }
  ],
  "morning_sent": false,
