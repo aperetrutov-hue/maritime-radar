@@ -1874,7 +1874,7 @@
  "asansol-coal-mine-explosion-death-toll-50": {
   "added": "2026-12-19T16:18:41+00:00",
   "first": "2026-12-18T17:32:21+00:00",
-  "last_check": "2026-12-29T01:22:45+00:00",
+  "last_check": "2027-01-01T03:02:14+00:00",
   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOV1EwSXVSSHBLcV9EZDJPV3FRdlRCSEVRVDdMREJfWnp3dzc3Yi1MaUsxeGNWQy05aDk3a2FIVmdzR2I2Zmh3eVRRcFpSLWhhUFVJNkZiTzdjWEFBS2F2VjZUY3hMNjlnaWN2eVdyOERhR3NMTzVZN1hnV3RaSnJuU2ln?oc=5",
   "next": "Final recovery operations update",
   "next_date": "2026-12-24",
@@ -2785,6 +2785,28 @@
    }
   ]
  },
+ "brazos-county-tanker-fire": {
+  "added": "2027-01-01T03:02:14+00:00",
+  "first": "2026-12-31T04:11:57+00:00",
+  "last_check": "2027-01-01T03:02:14+00:00",
+  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQR3hubGRnZVlJMFphRXNCb3RyT3MtNEpndzNVbTFJNENDSklkSm5fN0t5cU5zTExoNkI4ZVlfcVJrdDA0bVZVSTF3VS1JNnBCRkM2ckFlbWdQNTJoZ0VkUmFCUHZRZEF3TldDMFZYekYtd0dpWm55SVBrZmpnbGl2dk9lMi1mTV81OXdCSXhkUllXN2ZzOFBCSTZtRVVjb2VFd1lYY2RaNVVYckFlOTJEbDhEOUpwOTZzTlZqXw?oc=5",
+  "next": "Official investigation report into the cause of the fire",
+  "next_date": "2027-01-10",
+  "niche": "ENG",
+  "one_line": "A massive fire at a Brazos County crude oil facility forced mandatory evacuations.",
+  "topic": "Brazos County oil fire",
+  "waves": [
+   {
+    "at": "2027-01-01T03:02:14+00:00",
+    "headline": "Crews monitor Brazos County oil tank fire site; residents urged to stay alert",
+    "kind": "other",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQTdUbEw1X1M3UTlWeUh2VmJyWnRBV0xoUUppQXJYdTBpek9IZ0lCeXd5a0VkVWdRMk1mSXdVRUtHRWZPMnJhWVhESEJTbWFKVFY0ZElqWmhMRllLMFg0bGVtcy1VazRqSEdIaHNsY0dZOXlmcTRSSm9Qbnl3LXdpTzJfRUM3b082NVFMY0hkU0l5ckhEeEF1MjA0Z0ZkM21hOWRyME5R?oc=5",
+    "outlets": 6,
+    "size": 4,
+    "what": "Authorities have officially lifted mandatory evacuation orders for residents following the containment of the crude oil facility fire."
+   }
+  ]
+ },
  "brooklyn-building-collapse": {
   "added": "2026-12-21T00:01:02+00:00",
   "first": "2026-12-20T19:51:35+00:00",
@@ -3403,8 +3425,8 @@
   "next": "Damage assessment and flood recovery efforts",
   "next_date": "2027-01-05",
   "niche": "WEATHER",
-  "one_line": "An atmospheric river storm has caused widespread flooding and evacuations across Southern California.",
-  "topic": "California atmospheric river",
+  "one_line": "An atmospheric river storm has triggered widespread flooding and evacuations across Southern California.",
+  "topic": "Southern California flooding",
   "waves": [
    {
     "at": "2027-01-01T00:36:15+00:00",
@@ -3689,8 +3711,8 @@
   "next": "storm landfall",
   "next_date": "2027-01-01",
   "niche": "WEATHER",
-  "one_line": "Los Angeles has canceled its New Year's parade as a major storm leaves thousands without power.",
-  "topic": "California storm parade cancellation",
+  "one_line": "A powerful atmospheric river storm has caused flooding and power outages in Southern California, forcing the cancellation of a New Year's parade.",
+  "topic": "California storm flooding",
   "waves": [
    {
     "at": "2026-12-31T19:44:37+00:00",
@@ -3742,7 +3764,7 @@
  "california-winter-storm-new-year": {
   "added": "2027-01-01T01:34:37+00:00",
   "first": "2026-12-31T05:01:06+00:00",
-  "last_check": null,
+  "last_check": "2027-01-01T03:02:14+00:00",
   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE92NVQ0T2ZBek5lYnNxOXotakZkVkt5cmZlVnFtZFFrZVE5dFl2Ym1lWV9uS0dfNWNsMWpqZUcwU2diWnJ2SnFZSDNEM1ozZng5dEgtdlk5X3BfY2loa0JXY044OEFiMnU0Zjhsa2NxOTlRVUZ4MTBUdWZNUTU?oc=5",
   "next": "storm damage assessment",
   "next_date": "2027-01-03",
@@ -4891,7 +4913,7 @@
  "christmas-week-storm-northern-us": {
   "added": "2026-12-20T18:53:58+00:00",
   "first": "2026-12-20T11:59:58+00:00",
-  "last_check": "2026-12-29T01:22:45+00:00",
+  "last_check": "2027-01-01T03:02:14+00:00",
   "link": "https://youtu.be/LrXpt-eKsSQ",
   "next": "storm landfall and travel disruptions",
   "next_date": "2026-12-23",
@@ -6192,8 +6214,8 @@
   "next": "Police investigation findings",
   "next_date": "2027-01-10",
   "niche": "BOAT",
-  "one_line": "Santos football club goalkeeper Diógenes Vinicius dies in a fatal boating accident, prompting heartbreaking tributes and widow statements.",
-  "topic": "Santos goalkeeper Diogenes Vinicius fatal boat accident",
+  "one_line": "The boat operator has been arrested following a fatal accident that killed soccer star Diógenes Vinicius and his son.",
+  "topic": "Diógenes Vinicius boat accident",
   "waves": []
  },
  "diogenes-vinicius-boat-tragedy": {
@@ -6635,11 +6657,11 @@
   "added": "2026-12-31T01:14:14+00:00",
   "first": "2026-12-30T21:17:53+00:00",
   "last_check": "2026-12-31T01:14:14+00:00",
-  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPM2lHLVl5d2phZzVBVGZrNTlwT2d2U3d1Tkx0MGp5cmxXVlhzamtjQzNoeXVva012ZUxCN1BZblNsbktoSXpJRTk1VXdCeUIzSGFadk5YYUdLSDRIamFJV21faTdnYXdZYldQTGJMR0tEck1RNE9NV1h1UjJWeVUxdFkzQUF5OHJudVBaVEpQSUFRNW9TQ3dEd0s5RFRFRDdIaXVNQzhKSdIBrAFBVV95cUxQR2RtbElvSWNwRnZVbm5XZGQxWUtXU3ZBbkJKUzZveTBOX2dURGVESW52U01ZdmZYX2FISmlsX2w0WE0xQzhrQ0MtQlBVTXh1SDA5N29pUHNOTzhUSmZlaTNzQVlGSDZxVU16V1NzRmhxVmZLWTRsQURqMVB6MlhWT0ZaZUQ0RlNEcURxVVBVSG9ITHNuSEtPTThlRi1takYteUNVSGR4bHFhSjB4?oc=5",
-  "next": "Official crash investigation report",
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQU3NwTkdfdGIyUVFEdzA0THJfLUx3SXBpQnpjUzhXbG5EZjJQNUJSYjhpbGw4RGY0RVlwMTFhd0tvR0pxTi1WTGxUZklLNXhEM3RIREtYZzZFMW80TUpMZmIyUFI3Z0RWVjRBMVNWY1ZBVzVybUpBdUdUcHBDaDZieGc1RkM4YlNZZWJwV2dzUjU3NE53OFVCM2trY2l0YVlaUlhpMF8yQ3fSAa4BQVVfeXFMT1kxZk4yYU50S2lDcVRNb3JiZ0FHT2JiUHozdVB0U0N0T0ljNmgwU1BaTWI1eFBqc2VGZlZSb1c4anB6UXliVmVHQjRYZ0xlRjNSTENPZF9vN1Jyb2luNHRhYUFwM2lsZ1E0Qnc1aUtCUzIxcVdpVWVRTFRlQmMwMDhKc0hUY1VLUURzMGxtYnlTeHhGZTZPOWF3bjVTSUUxVlJSelNaaVdJTWdMaEJ3?oc=5",
+  "next": "NTSB report",
   "next_date": "2027-02-01",
   "niche": "FLIGHT",
-  "one_line": "An Ecuadorian military aircraft crashed into buildings during landing, resulting in multiple fatalities.",
+  "one_line": "A military plane crashes into buildings near an airport in Cuenca, Ecuador, killing at least two people.",
   "topic": "Ecuador military plane crash",
   "waves": [
    {
@@ -6809,12 +6831,24 @@
  "epstein-report-release": {
   "added": "2027-01-01T02:03:33+00:00",
   "first": "2026-12-30T21:57:33+00:00",
-  "last_check": null,
+  "last_check": "2027-01-01T03:02:14+00:00",
   "link": "https://youtu.be/tabbQosJHeY",
+  "next": "Potential criminal referrals or lawsuits based on the report's findings",
+  "next_date": "2027-01-15",
   "niche": "OTHER",
-  "one_line": "The New Mexico Truth Commission has released its final investigative report regarding Jeffrey Epstein's Zorro Ranch.",
-  "topic": "Jeffrey Epstein investigation report",
-  "waves": []
+  "one_line": "The New Mexico Truth Commission releases its final investigative report on Jeffrey Epstein's Zorro Ranch.",
+  "topic": "Jeffrey Epstein report",
+  "waves": [
+   {
+    "at": "2027-01-01T03:02:14+00:00",
+    "headline": "Institutional failure allowed for Epstein abuse at New Mexico ranch, new report shows - Oregon Public Broadcasting",
+    "kind": "report",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQmlOZTNneUd2TXFEeDBnQXZ6SUYwTTdpV3kzWjF0V0RCUTlUUVRTTjVhaGhtdXNaWGZibml4Zk5WS2NjSVYtRWVrVzRpcDlaeGNMRV9jcFc5UzB4VlNBLXJNRFRsZ2NlbkIybVlHdWJIVko4cVpkSmI5dmtuWl95R1cyZjNGZTl3X3VsUXVhcDJ4TjdfT1F6N0JGSlJvV01o?oc=5",
+    "outlets": 5,
+    "size": 8,
+    "what": "The New Mexico Truth Commission released its final report detailing institutional failures and specific abuse allegations at Jeffrey Epstein's Zorro Ranch."
+   }
+  ]
  },
  "epstein-zorro-ranch-report": {
   "added": "2026-12-31T08:04:09+00:00",
@@ -9094,7 +9128,7 @@
  "hialeah-post-office-confrontation": {
   "added": "2026-12-16T23:20:35+00:00",
   "first": "2026-12-16T17:20:35+00:00",
-  "last_check": "2026-12-29T01:22:45+00:00",
+  "last_check": "2027-01-01T03:02:14+00:00",
   "link": "https://youtu.be/zu0CqfsVpiA",
   "next": "Court appearance or trial date",
   "next_date": "",
@@ -10710,7 +10744,7 @@
    "vance-booed-conservative-conference-americafest"
   ],
   "first": "2026-12-19T22:29:38+00:00",
-  "last_check": "2026-12-29T01:22:45+00:00",
+  "last_check": "2027-01-01T03:02:14+00:00",
   "link": "https://youtu.be/8SG8wttZY3Y",
   "next": "Official statements or further reactions from the White House",
   "next_date": "2026-12-21",
@@ -11737,12 +11771,24 @@
  "lake-tahoe-blizzard": {
   "added": "2027-01-01T02:03:33+00:00",
   "first": "2026-12-31T21:21:33+00:00",
-  "last_check": null,
+  "last_check": "2027-01-01T03:02:14+00:00",
   "link": "https://youtu.be/zYLaHeGVFkQ",
+  "next": "Reopening of ski resorts once weather conditions improve",
+  "next_date": "2027-01-03",
   "niche": "WEATHER",
   "one_line": "Blizzard conditions bring whiteout and several feet of snow to Lake Tahoe.",
   "topic": "Lake Tahoe blizzard conditions",
-  "waves": []
+  "waves": [
+   {
+    "at": "2027-01-01T03:02:14+00:00",
+    "headline": "The Greater Lake Tahoe Area under a blizzard warning until early Saturday morning",
+    "kind": "other",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOcXE0MUJwazFmVmRLMXhaSGVzVnZ2dTlZWUYyMmtJZlpWcUNqd0xScHNuZmY0SVRmSzNRekdlR3ljSWtPS1hjVlFlbjBhR3IxY0ViLWh3eE5VYXY2N1hJdFFQRWpvUzl6bGx5bXZKUjVIQUVQUlMzbDhLM3NBR2U3WlVNZFlESnlLYmVObzliQkdVanNlR2JkS2hDM0hGNldHajBEV0c1VDl6aEh3V1NmX0Y5VVRvbTRxTW9WRnZB?oc=5",
+    "outlets": 5,
+    "size": 6,
+    "what": "Nine major ski resorts in the Lake Tahoe region have been forced to close due to life-threatening blizzard conditions."
+   }
+  ]
  },
  "lake-tahoe-storm": {
   "added": "2026-12-29T13:15:47+00:00",
@@ -12852,11 +12898,11 @@
   ],
   "first": "2026-12-28T05:13:33+00:00",
   "last_check": "2026-12-31T04:38:55+00:00",
-  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdjJDNFFZVEhTeDVlYldQd09PcFZOMldOR1EyNjJFQkNwYk9VYUVDQmMwRU9HYnhjc01mbS14SXlBRkt6STZPSmdOOW5lbGFUN2RFWlR4SHBLSFY4RnpLV3NDY0NGX19DWng0aEJXLXRZMXZyUkpaMFdIUXBBT015VV9DcEZrNHhPeUc4OA?oc=5",
-  "next": "murder trial",
+  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMDVjMFZWdXNBM185Nnpla3hLLWhyY3NDTUI0cWE5QTIzd19VTmExNUVTbFc3dmdxX2NVWXQ3azFzQkRfcXN4MHF5ZGduTzZkU1o2YkFyX3N2YXRuN1p0LTRvQk5MUUVWLUhRSWtpajE4Q0ZWc0JJVkxKNWs3eDFWcXAtQ3RGYjZLeGR4TzBwOEx0WXRy0gGUAUFVX3lxTE85LThWSmJYX1ZlWmhkMFdBbl9UVmZBakozOVF1U3N2RmVqeEVuLUpOSVhFN0xBU2NfUWh3OExqNTUzdmJyQjB3MElWdFdYVzN1aFFqU1FpSVU0Vl9JcDI5N2tzV2U1TjNEYmhxZzQzNmFoNFI1UWlETERwSkpneUh5aTAteGY0MlFkS1dKRWxpNnd0ZEg?oc=5",
+  "next": "trial",
   "next_date": "2027-02-01",
   "niche": "ENG",
-  "one_line": "The death toll from the building collapse in Leverkusen, Germany, has risen to 8, with a man charged with murder.",
+  "one_line": "A man has been charged with eight counts of murder following a building collapse in Leverkusen that left eight people dead.",
   "topic": "Leverkusen building collapse",
   "waves": [
    {
@@ -12976,7 +13022,7 @@
   "next": "autopsy report",
   "next_date": "2027-01-05",
   "niche": "ANIMALS",
-  "one_line": "A 27-year-old Louisiana man was found dead in a canal following an apparent alligator attack captured on security video.",
+  "one_line": "A 27-year-old Louisiana man was found dead after an apparent alligator attack that was captured on security camera video.",
   "topic": "Louisiana alligator attack",
   "waves": [
    {
@@ -20433,7 +20479,7 @@
   "next": "storm cleanup and travel reopening",
   "next_date": "2027-01-03",
   "niche": "WEATHER",
-  "one_line": "A massive blizzard in the Sierra Nevada is forecast to dump 10 feet of snow, causing dangerous travel conditions.",
+  "one_line": "A massive blizzard hits the Sierra Nevada with forecasts of up to 10 feet of snow.",
   "topic": "Sierra Nevada blizzard",
   "waves": []
  },
@@ -22299,6 +22345,16 @@
   "topic": "The Plaza NYC close renovations",
   "waves": []
  },
+ "times-square-ball-drop": {
+  "added": "2027-01-01T03:02:14+00:00",
+  "first": "2026-12-31T23:50:14+00:00",
+  "last_check": "2027-01-01T03:02:14+00:00",
+  "link": "https://youtu.be/d-PcfnemEbc",
+  "niche": "VIRAL",
+  "one_line": "One million people gather in New York City for the 2027 Times Square ball drop.",
+  "topic": "Times Square ball drop",
+  "waves": []
+ },
  "toddler-found-alive-christmas": {
   "added": "2026-12-26T14:08:01+00:00",
   "first": "2026-12-25T15:55:28+00:00",
@@ -22423,12 +22479,12 @@
   "added": "2026-12-31T23:09:06+00:00",
   "first": "2026-12-31T02:54:00+00:00",
   "last_check": "2026-12-31T23:09:06+00:00",
-  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSEZFNHZYTXlpalV3akZJY0gxMEctN1hlbWs4Nm90bjZETXRGSms4OThHU2lsRGVkTTZyQlF6c1RvaTBkRVRQUFZtb2VyME5Ld0tXNi1NN2hDY0p5U0tMSXcxWDRWc2tKd2NzV2tWLXJYYmVXNUpyRWtPdXhVXzVNbWtNSHZDbEtRTHpBT2F3WDVfalRGd0RTa9IBngFBVV95cUxOREhZWnBwV3JBbmo0UkY4ZzRHY3ZudG9wTjVyelRaY1hxT045cDlvaW9Eakc0VV91cmhuMkowLVJySGNwZ2JEMF9QQWE0SDctZlFBaGF6RVJtbmpYTFg3MXhYRHlqb21XSlN5Y09WbmIybEtIR3FaNkhGaFp6eUZGTlRDMHVmVlBla0VYdm5oaXdyLWtDd3hVUlN1T19mdw?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbTNuR29jOTFmSHZaNzB2UF9XTGFUYjZxZy10UWlvMXp3UkltaUFFRkJoMkVsUnRuekdieWNmVXRqcU9pWVBHNGpodi1QSVBIQVZ0UXV4VkYyLWhJSW56cmpBRnlNekFIQU9XR0U5Sm1PTUU1azVwLXA5YlJqSnhUZDRZWHAxQm1ieVF2ZElldHBmakpwQm5FX3RQRjVLSXI5OVNMU1hCUnpxZw?oc=5",
   "next": "Investigation findings",
   "next_date": "2027-01-15",
   "niche": "ROAD",
-  "one_line": "A tour bus crash in eastern Turkey has killed 23 people and injured 26.",
-  "topic": "Turkey tour bus crash",
+  "one_line": "At least 23 people were killed and 25 injured when a tourist bus plunged off an icy cliff in eastern Turkey.",
+  "topic": "Turkey bus crash",
   "waves": []
  },
  "turkey-tour-bus-cliff-crash": {
@@ -23572,11 +23628,11 @@
  "vermont-ice-jam": {
   "added": "2027-01-01T02:03:33+00:00",
   "first": "2026-12-30T19:57:33+00:00",
-  "last_check": null,
+  "last_check": "2027-01-01T03:02:14+00:00",
   "link": "https://youtu.be/FliIjzAOPj8",
   "niche": "DISASTER",
-  "one_line": "An ice jam broke in Vermont, sending a massive torrent of ice down the river.",
-  "topic": "Vermont ice jam flood",
+  "one_line": "A broken ice jam sends a massive torrent of ice down a Vermont river.",
+  "topic": "Vermont ice jam",
   "waves": []
  },
  "vermont-ice-jam-flood": {

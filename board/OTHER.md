@@ -1,11 +1,14 @@
-# News board — Fri 01 Jan 04:33 Vilnius
+# News board — Fri 01 Jan 05:02 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## OTHER
 - **83** 🇺🇸 **Jeffrey Epstein Zorro Ranch report** — The New Mexico Truth Commission has released its investigative report on Jeffrey Epstein's Zorro Ranch.
   - Angle: New Mexico Truth Commission releases Epstein Zorro Ranch report · Show: report documents · Next: Public hearings on report findings
-  - 0 outlets · first report 28 h ago · YT best: WHAS11 25K in 10.3h · [news](https://youtu.be/tabbQosJHeY)
-- **77** 🇺🇸 **Jeffrey Epstein investigation report** — The New Mexico Truth Commission has released its final investigative report regarding Jeffrey Epstein's Zorro Ranch.
-  - Angle: New Mexico Truth Commission releases Epstein report · Show: report documents
-  - 0 outlets · first report 28 h ago · YT best: KOAT 349K in 28.1h · [news](https://youtu.be/tabbQosJHeY)
+  - 0 outlets · first report 29 h ago · YT best: WHAS11 25K in 10.3h · [news](https://youtu.be/tabbQosJHeY)
+- **77** 🇺🇸 **Jeffrey Epstein report** — The New Mexico Truth Commission releases its final investigative report on Jeffrey Epstein's Zorro Ranch.
+  - Angle: New Mexico Truth Commission releases final Jeffrey Epstein report · Show: report documents
+  - 0 outlets · first report 29 h ago · YT best: KOAT 359K in 29.1h · [news](https://youtu.be/tabbQosJHeY)
+- **43** 🇺🇸 **Teething toy recall** — Christmas-themed teething toys have been recalled due to a potential choking hazard.
+  - Angle: Christmas-themed teething toys recalled over choking hazard · Show: product photos
+  - 11 outlets · first report 9 h ago · [news](https://news.google.com/rss/articles/CBMiogFBVV95cUxNX3JRaHVObm9QcnVaMFFFUERvUnlnb0tqcm9wUmx0REVKTjdrcE1rWUJXbHV2VWlyazhhVE9DUndqQ0liSjl3NEpTUFpOYktJcGdtMkV2N0wwSW9yUW8zZWFraVQ2QTJLSnIxcnhNd1VGOTdBNFBlanZhelYwZmpsWFFvMnJPTk10TUJraE1qUXFtYk9sM0ZFcjR6cHRJWlFkVlE?oc=5)
