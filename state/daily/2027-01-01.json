@@ -1,5 +1,5 @@
 {
- "ai_calls": 244,
+ "ai_calls": 248,
  "alerts": [],
  "blocked": [
   {
@@ -171,6 +171,11 @@
    "conf": 95,
    "reason": "The attack is part of the ongoing regional conflict involving maritime security threats to commercial shipping in the Red Sea/Gulf of Aden area.",
    "title": "India condemns attack on vessel off Djibouti, urges end to targeting of commercial shipping"
+  },
+  {
+   "conf": 85,
+   "reason": "Potential hostile attack on a commercial tanker in a high-risk conflict zone",
+   "title": "Shafaq News..Unidentified projectile falls near tanker off Oman coast"
   }
  ],
  "items": [
@@ -2336,6 +2341,20 @@
    "story": "ss-united-states-reef",
    "title": "U.S. Coast Guard member stands in front of the SS United States [Image 1 of 2]",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "ferry-grounding-denmark",
+   "title": "Scandlines Ferry Ran Aground January 1: How to Get to Rostock",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "ancient-shipwreck-discovery",
+   "title": "Huge £1.1bn treasure on sunken HMS Victory could be recovered after 300yrs",
+   "us": false
   }
  ],
  "morning_sent": true,
