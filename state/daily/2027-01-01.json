@@ -1,5 +1,5 @@
 {
- "ai_calls": 73,
+ "ai_calls": 74,
  "alerts": [],
  "blocked": [
   {
@@ -838,6 +838,55 @@
    "score": 0,
    "story": "none",
    "title": "Two arrested with 4kg cannabis, domestic weapons in Pirojpur",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "lagos-tanker-explosion",
+   "title": "Tanker Skids, Explodes In Lagos",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "bloemfontein-n8-crash",
+   "title": "One dead, 11 injured in N8 crash in Bloemfontein",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "container-ship-fog-near-miss",
+   "title": "A Terrifying Near Collision At Sea A Large Container Ship Suddenly Emerges From Thick Fog And Barrels Past The Filming Vessel S Deck At High Speed G #MyFirstScoopz #UnpopularOpinion",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "barge-grounding-mersing",
+   "title": "A barge carrying 311 containers ran aground on a beach near Mersing in Johor",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "buzios-boat-accident",
+   "title": "Diógenes Vinicius' partner shares details of deadly boating accident",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "buzios-boat-accident",
+   "title": "Santos keeper Diógenes Vinícius's widow: \"I couldn't save my son, I failed\" after Búzios capsize",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "murray-river-boat-capsizing",
+   "title": "Victorian police lead probe into AFL star’s fatal boat crash",
    "us": false
   }
  ],

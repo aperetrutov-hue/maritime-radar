@@ -537,6 +537,33 @@
   "topic": "Barge runs aground",
   "us": false
  },
+ "barge-grounding-mersing": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "first_seen": "2027-01-01T04:48:56+00:00",
+  "headlines": [
+   "A barge carrying 311 containers ran aground on a beach near Mersing in Johor"
+  ],
+  "hot": null,
+  "last_seen": "2027-01-01T04:48:56+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRnpBLWN3YjYtblRFai1Ddmt6THhFNDFiSGZJZjV0SkhwY0YzdnIxZW8tVEpaRlE1U01kbVVSdXpQdFBHbUZGQnRrYmdWVThIYzZFOHlmOW9aeTFzeEMwLTZOS0drRUxpWnc0RENTSFNObm5aMjdwU0N1b0lLeHpGcVpZOA?oc=5",
+   "published": "2026-12-31T14:50:00+00:00",
+   "title": "A barge carrying 311 containers ran aground on a beach near Mersing in Johor"
+  },
+  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRnpBLWN3YjYtblRFai1Ddmt6THhFNDFiSGZJZjV0SkhwY0YzdnIxZW8tVEpaRlE1U01kbVVSdXpQdFBHbUZGQnRrYmdWVThIYzZFOHlmOW9aeTFzeEMwLTZOS0drRUxpWnc0RENTSFNObm5aMjdwU0N1b0lLeHpGcVpZOA?oc=5",
+  "names": [],
+  "one_line": "A barge carrying 311 containers ran aground on a beach near Mersing, Johor.",
+  "recent": [],
+  "score": 45,
+  "sources": [
+   "EcoPortal.net"
+  ],
+  "title": "A barge carrying 311 containers ran aground on a beach near Mersing in Johor",
+  "topic": "Barge runs aground",
+  "us": false
+ },
  "bayesian-superyacht": {
   "alerted": null,
   "big_sent": false,
@@ -783,12 +810,12 @@
   "yt": [
    {
     "channel": "SuperYacht & Marine News",
-    "hours": 101,
+    "hours": 102,
     "id": "zHxEZ4s9Vls",
     "published": "2026-12-27T22:00:15+00:00",
     "ratio": 27.2,
     "title": "Superaycht Involved in Multiple Incidents and MASSIVE lawsuit Finally Sold | SY News",
-    "views": 101344
+    "views": 101420
    }
   ]
  },
@@ -823,6 +850,33 @@
   "title": "Black Rhino Wreck Reaches Final Phase as Transport Minister Inspects Douala Port Clearance",
   "topic": "Black Rhino wreck removal",
   "us": true
+ },
+ "bloemfontein-n8-crash": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "first_seen": "2027-01-01T04:48:56+00:00",
+  "headlines": [
+   "One dead, 11 injured in N8 crash in Bloemfontein"
+  ],
+  "hot": null,
+  "last_seen": "2027-01-01T04:48:56+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNWtacGM1aGxaNUhOaHFpVldLQS1LNll6eTR6MlJJU2QxbWlLMUtSWUlxelhTQjlucFo4MGwybGFNMzA4ZEI4MFJzWFpzNVlzSUNrZ2p4NS1uRDlqTzNpUjFhMVVxcW5Yd3gweDdVZk1JeDd5UldzNFhoS1RobUNhWFczV1pWeDNrcmg3d0c3QjlMa3h0clNyNWhrOTBpbE9YZWdWc05acTk?oc=5",
+   "published": "2026-12-31T12:00:11+00:00",
+   "title": "One dead, 11 injured in N8 crash in Bloemfontein"
+  },
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNWtacGM1aGxaNUhOaHFpVldLQS1LNll6eTR6MlJJU2QxbWlLMUtSWUlxelhTQjlucFo4MGwybGFNMzA4ZEI4MFJzWFpzNVlzSUNrZ2p4NS1uRDlqTzNpUjFhMVVxcW5Yd3gweDdVZk1JeDd5UldzNFhoS1RobUNhWFczV1pWeDNrcmg3d0c3QjlMa3h0clNyNWhrOTBpbE9YZWdWc05acTk?oc=5",
+  "names": [],
+  "one_line": "A road crash on the N8 in Bloemfontein resulted in one death and 11 injuries.",
+  "recent": [],
+  "score": 10,
+  "sources": [
+   "TimesLIVE"
+  ],
+  "title": "One dead, 11 injured in N8 crash in Bloemfontein",
+  "topic": "Bloemfontein road crash",
+  "us": false
  },
  "brazil-fishing-ship-sinks": {
   "alerted": null,
@@ -1015,19 +1069,19 @@
   "eff": 95,
   "first_seen": "2026-12-31T00:54:46+00:00",
   "headlines": [
-   "Heartbreaking Testimony of Santos Goalkeeper’s Wife in Brazil Boat Capsize Tragedy",
-   "From Diogo Jota to Diogenes: Football mourns again as Santos goalkeeper, baby son die in boat accident; What exactly happened?",
    "Maria Clara Coutinho begged a speedboat captain to turn back after she was thrown into the sea alongside her footballer husband and their 11-month-old son 💔\n\nMaria has spoken out for the first time after surviving Tuesday's speedboat accident near Praia dos Ossos in Búzios, Brazil.\n\nHer husband, 25-year-old Santos goalkeeper Diogenes Vinicius da Silva, died alongside his mother Vilma Maria Silva, their 11-month-old son Miguel Vinicius and the family's nanny, Katia Regina Nunes 😔\n\nMaria said there was just one life jacket on board when the vessel capsized amid high waves at high speed, throwing 10 passengers into the water.\n\nEmergency services pulled Vilma, baby Miguel and Katia from the sea, but all three later died in hospital.\n\nBoats, divers, drones and helicopters searched for more than 12 hours before divers found Diógenes beneath the water's surface.\n\nRecounting the moment the vessel overturned, Maria said: \"We did not jump. We were thrown into the sea.\"\n\n\"I tried, but I couldn't ",
    "Santos goalkeeper Diógenes Vinicius killed in boat tragedy as wife recounts accident and captain faces investigation",
    "Twist in Santos goalkeeper drowning case: boat captain blames wife and nanny",
-   "Boat driver blames soccer star's partner and nanny for tragic accident"
+   "Boat driver blames soccer star's partner and nanny for tragic accident",
+   "Diógenes Vinicius' partner shares details of deadly boating accident",
+   "Santos keeper Diógenes Vinícius's widow: \"I couldn't save my son, I failed\" after Búzios capsize"
   ],
   "hot": "buzios-boat-accident",
-  "last_seen": "2027-01-01T03:54:10+00:00",
+  "last_seen": "2027-01-01T04:48:56+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9mMGJyaGV4d2tKTWU1VndsRVVvTmRyTENRcDlPY2JlRlhJdENOdWpwVHB4YXE5cUpTdlV1am5pTl90Z3JGLTQzZ1Zzc2FoajhtQU5HM1dDaw?oc=5",
-   "published": "2027-01-01T03:13:00+00:00",
-   "title": "Twist in Santos goalkeeper drowning case: boat captain blames wife and nanny"
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVTNzREFZRWhMZFRsblRfbkh1Nzd3OGZRVmM2RXo4bURObFJmam9pYWRaTktfZldLYm1kTnRpTFNSUVVmNlpfMHVCT0lkbU9VaU0zUThtd1B6X0U3T3lYLTNYZWxUVjJUbjNEZGh2WXhWNlQ3N3B1Y2Z1SU5mNXNFd3VQZGVnOVhOOUdLSlotQ1dEMzBxZmJIclBTQ2xFSE9RUW9zeXBCa0M2R1g1d1M3RU1ta3A2VnVnZWU0cmN4X0JSZw?oc=5",
+   "published": "2027-01-01T04:06:00+00:00",
+   "title": "Diógenes Vinicius' partner shares details of deadly boating accident"
   },
   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxON1kxYTk5akRjUHByczMxWDFjY3dVS2tUZm5SVW1tbVM5ZjE5WDhkZWhjOWw0ZXVtaDFtbi1XT3V3V1p1aDE4djkwRHhtWmswSTZodzdxRHE3NjVPZlZEQjhhZDlWMGpiQmJyNnBHRnhXZXVMcGVnWGFzZmFHeU4tblpvV2hBemo5bFRrbzFNenFMUQ?oc=5",
   "names": [
@@ -1066,21 +1120,6 @@
     "trade": false
    },
    {
-    "published": "2026-12-31T16:36:07+00:00",
-    "source": "Digg",
-    "trade": false
-   },
-   {
-    "published": "2026-12-31T16:29:12+00:00",
-    "source": "Tu Futbolero",
-    "trade": false
-   },
-   {
-    "published": "2026-12-31T16:27:38+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   },
-   {
     "published": "2026-12-31T20:02:36+00:00",
     "source": "NewsBreak: Local News & Alerts",
     "trade": false
@@ -1093,11 +1132,6 @@
    {
     "published": "2026-12-31T22:45:17+00:00",
     "source": "Nine.com.au",
-    "trade": false
-   },
-   {
-    "published": "2026-12-31T16:15:20+00:00",
-    "source": "Heraldo USA",
     "trade": false
    },
    {
@@ -1134,11 +1168,15 @@
     "published": "2027-01-01T03:02:00+00:00",
     "source": "Daily Mail",
     "trade": false
+   },
+   {
+    "published": "2027-01-01T04:06:00+00:00",
+    "source": "USA Today",
+    "trade": false
    }
   ],
   "score": 95,
   "sources": [
-   "The Nightly",
    "Manchester Evening News",
    "Antigua News",
    "News24",
@@ -1177,7 +1215,8 @@
    "Howl.Link",
    "Dailyhunt",
    "Facebook",
-   "KarloBag.eu"
+   "KarloBag.eu",
+   "USA Today"
   ],
   "started": "2026-12-30T02:09:00+00:00",
   "title": "Video Shows Soccer Star Diogenes Vinicius’ Boat Tilting About 20 Minutes Before Fatal Accident",
@@ -1519,12 +1558,12 @@
   "yt": [
    {
     "channel": "Be The Captain",
-    "hours": 179,
+    "hours": 180,
     "id": "j-KZo7zlGlM",
     "published": "2026-12-24T16:49:16+00:00",
     "ratio": 3.3,
     "title": "The Greatest Christmas Rescue in Sailing History | Pete Goss, 1996",
-    "views": 158888
+    "views": 159059
    }
   ]
  },
@@ -2251,6 +2290,33 @@
   "topic": "Coastal storm impact",
   "us": true
  },
+ "container-ship-fog-near-miss": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "first_seen": "2027-01-01T04:48:56+00:00",
+  "headlines": [
+   "A Terrifying Near Collision At Sea A Large Container Ship Suddenly Emerges From Thick Fog And Barrels Past The Filming Vessel S Deck At High Speed G #MyFirstScoopz #UnpopularOpinion"
+  ],
+  "hot": null,
+  "last_seen": "2027-01-01T04:48:56+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxQLV9Dek5PT04wS1BvREVKbXVJa25kelF1UTdCNjdzcVZaZnZzUDFvS3l1RGxRdHVIaklVYzRzYXJLeUFHYlhZV2JpS1NwbkJMa0dLbnRmQnZxSlBBeGFhVHE3RUJPQzVwZ1A1OGNVd25DVDhyZzRqbW1IbHdVNFNZdl82SjlOa29wWUhIM3B0dnJoZ1BSb1dHVGE1OVptRWZ2LW1BUkRfQ284V3hjQTExRGxham1VUHVrZnkybE10XzlYR1ZwQkFLeC1jOVpXVC0tSlpHV0NzWUVDM3RLcERmUG9VN2MxTjN0cUFBQ1E3VUNrSDJucGdJNHlscEo5VTJfQWJmSFNubm1ET1V0d09VU2ZRN2c1d1JuODNfdEJXSm55ZWtXYzhvWEVVb2picklKSTViZURaTjk5dmpXT0JQMmNWWi14MmF0Q2ZPUVN6cGNlMWpHMlU2cXRYTDNJa1dh?oc=5",
+   "published": "2026-12-31T09:25:25+00:00",
+   "title": "A Terrifying Near Collision At Sea A Large Container Ship Suddenly Emerges From Thick Fog And Barrels Past The Filming Vessel S Deck At High Speed G #MyFirstScoopz #UnpopularOpinion"
+  },
+  "link": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxQLV9Dek5PT04wS1BvREVKbXVJa25kelF1UTdCNjdzcVZaZnZzUDFvS3l1RGxRdHVIaklVYzRzYXJLeUFHYlhZV2JpS1NwbkJMa0dLbnRmQnZxSlBBeGFhVHE3RUJPQzVwZ1A1OGNVd25DVDhyZzRqbW1IbHdVNFNZdl82SjlOa29wWUhIM3B0dnJoZ1BSb1dHVGE1OVptRWZ2LW1BUkRfQ284V3hjQTExRGxham1VUHVrZnkybE10XzlYR1ZwQkFLeC1jOVpXVC0tSlpHV0NzWUVDM3RLcERmUG9VN2MxTjN0cUFBQ1E3VUNrSDJucGdJNHlscEo5VTJfQWJmSFNubm1ET1V0d09VU2ZRN2c1d1JuODNfdEJXSm55ZWtXYzhvWEVVb2picklKSTViZURaTjk5dmpXT0JQMmNWWi14MmF0Q2ZPUVN6cGNlMWpHMlU2cXRYTDNJa1dh?oc=5",
+  "names": [],
+  "one_line": "A large container ship emerged from thick fog and passed dangerously close to a smaller vessel.",
+  "recent": [],
+  "score": 65,
+  "sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "title": "A Terrifying Near Collision At Sea A Large Container Ship Suddenly Emerges From Thick Fog And Barrels Past The Filming Vessel S Deck At High Speed G #MyFirstScoopz #UnpopularOpinion",
+  "topic": "Container ship near miss",
+  "us": false
+ },
  "coral-princess-overboard": {
   "alerted": null,
   "big_sent": false,
@@ -2297,12 +2363,12 @@
   "yt": [
    {
     "channel": "Cruise News Today",
-    "hours": 87,
+    "hours": 88,
     "id": "DKNC34FmJxQ",
     "published": "2026-12-28T12:00:21+00:00",
     "ratio": 1.6,
     "title": "Woman Goes Overboard From Princess Cruise Ship, Found Alive",
-    "views": 69852
+    "views": 69903
    }
   ]
  },
@@ -2515,12 +2581,12 @@
   "yt": [
    {
     "channel": "La Lido Loca",
-    "hours": 55,
+    "hours": 56,
     "id": "rthFjHFg244",
     "published": "2026-12-29T20:16:19+00:00",
     "ratio": 1.9,
     "title": "Paid $8,300 for a Cruise to Be Insulted by Crew?!",
-    "views": 172910
+    "views": 173233
    }
   ]
  },
@@ -5594,6 +5660,33 @@
   "topic": "Ferry fire rescue",
   "us": false
  },
+ "lagos-tanker-explosion": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "first_seen": "2027-01-01T04:48:56+00:00",
+  "headlines": [
+   "Tanker Skids, Explodes In Lagos"
+  ],
+  "hot": null,
+  "last_seen": "2027-01-01T04:48:56+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSG5ONHVCbmo4UDRCVXY0RUg2dVh5WTRldEdvR1MxcUdkaVJNeDQyMTNGU1ZRVVNsNTRfcWx1X2ZQbHZXNTFvNUlHSXBtTVlodVVHb19EZzBCOVZibTBVbHE3RGREbEItc3Vkd01XUFhadUdSTUtzazdPbmdkZVlMck1wdw?oc=5",
+   "published": "2026-12-31T15:30:20+00:00",
+   "title": "Tanker Skids, Explodes In Lagos"
+  },
+  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSG5ONHVCbmo4UDRCVXY0RUg2dVh5WTRldEdvR1MxcUdkaVJNeDQyMTNGU1ZRVVNsNTRfcWx1X2ZQbHZXNTFvNUlHSXBtTVlodVVHb19EZzBCOVZibTBVbHE3RGREbEItc3Vkd01XUFhadUdSTUtzazdPbmdkZVlMck1wdw?oc=5",
+  "names": [],
+  "one_line": "A tanker skidded and exploded in Lagos, Nigeria.",
+  "recent": [],
+  "score": 30,
+  "sources": [
+   "Galaxy Television"
+  ],
+  "title": "Tanker Skids, Explodes In Lagos",
+  "topic": "Lagos tanker explosion",
+  "us": false
+ },
  "lake-erie-ice-explainer": {
   "alerted": null,
   "big_sent": false,
@@ -6996,19 +7089,19 @@
   "eff": 100,
   "first_seen": "2026-12-28T21:38:16+00:00",
   "headlines": [
-   "Breaking: Victorian authorities to investigate Jaman Impey's death on Murray River",
    "Victoria Police to investigate Jarman Impey’s death",
    "Victorian authorities to investigate Jarman Impey's death on Murray River",
    "Police to investigate AFL star’s death",
    "Victorian Marine Investigation Unit take over Impey crash",
-   "Shock police move in the Jarman Impey death probe"
+   "Shock police move in the Jarman Impey death probe",
+   "Victorian police lead probe into AFL star’s fatal boat crash"
   ],
   "hot": "murray-river-boat-capsizing",
-  "last_seen": "2027-01-01T03:54:10+00:00",
+  "last_seen": "2027-01-01T04:48:56+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNaDg4OFFPQUsyeXJxRFZ3X3VpYnJhZm1oWThISjExeWVjazMwaHE3VV95eDZULTVhMmIwcUVnU2IzamF5Yko1Y21BNVFIREZyVWpTTkJqRGtWclgzOXFINlFhRjA0b2x0SjRvbUpXVjYzY0ozNzRfYnpwVzZubXM1bm9ZNmtIV2FUQkI3ZUJmODZZQlBVRGtNRE1DcndfWXlsblhWbVhndUo5VmhNc05QeGh1VVFnWTZNbkE?oc=5",
-   "published": "2027-01-01T03:34:00+00:00",
-   "title": "Shock police move in the Jarman Impey death probe"
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNcTdWdjdOTWIxSHJZSmFWdFlwQWJtcEZHbDcxc09PWktTU0pzUllKeHhPLUxGSlM4NFZMeTBXNlhnbVFULVA1RUkyRDZ4by1QZWNzM3FRdUpkVVhNT25JNmxzeXlYVTBLN3FEYWFBLXl2MDJ0Z3FHTkJXd1NVaENFVHFPdjhlNVBPc1YtN3VsTHFCNEFZOVFITG1DQUd0Q19la0tZc0g4RTN1eUtxNmhnUlJMYThCYUw4ZFdjajkxc1lfR01UbGwwT0c4TGRKdjBGUmYwRDlVOEQ3cUs2WWVGNmpEckkwV01KYm5QTg?oc=5",
+   "published": "2027-01-01T04:33:41+00:00",
+   "title": "Victorian police lead probe into AFL star’s fatal boat crash"
   },
   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQS05pdVU2VUZnS3ZERzdmTWJmbGxjc1dfMWpDU3FicDd3UERidFRUbzJVcC1odHppMTFxZExrM1VBVEJrbnU2bDBoOTh5WjBkUkhQWG55Q1NEcmR2ZU1qZlNoTHA1UWx2M0djWkdwQWFqNnZpb21qU1lLbHp1ZHRpZ1pIY283TkhLRy15NE8wTWdvNjZNZTBlMjhZTnAydm1qSVpMTXNEemJRSm5NR1hNQUN2aUFrT0RFdjU5SVRSMHU?oc=5",
   "names": [
@@ -7055,6 +7148,11 @@
    {
     "published": "2027-01-01T03:34:00+00:00",
     "source": "Daily Mail",
+    "trade": false
+   },
+   {
+    "published": "2027-01-01T04:33:41+00:00",
+    "source": "The Australian",
     "trade": false
    }
   ],
@@ -11754,12 +11852,12 @@
   "yt": [
    {
     "channel": "Neu",
-    "hours": 227,
+    "hours": 228,
     "id": "AxQ_LYImTjA",
     "published": "2026-12-22T16:13:46+00:00",
     "ratio": 4.5,
     "title": "Why A Bank Is Buying Oil Tankers",
-    "views": 374339
+    "views": 374546
    }
   ]
  },
@@ -11798,21 +11896,21 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 85,
+    "hours": 86,
     "id": "RqQgmBfKF40",
     "published": "2026-12-28T13:59:58+00:00",
     "ratio": 2.2,
     "title": "Idiots in Boats Caught on Camera | Ep. 41 (Best of 2026)",
-    "views": 173260
+    "views": 173789
    },
    {
     "channel": "Unreal Zone",
-    "hours": 109,
+    "hours": 110,
     "id": "X8qvuvQkKdo",
     "published": "2026-12-27T14:00:05+00:00",
     "ratio": 1.6,
     "title": "Idiots in Boats Caught on Camera | Ep. 40 (Best of 2026)",
-    "views": 128441
+    "views": 128618
    }
   ]
  },
@@ -11855,12 +11953,12 @@
   "yt": [
    {
     "channel": "The Shiplife ",
-    "hours": 170,
+    "hours": 171,
     "id": "NWgTQuU64BA",
     "published": "2026-12-25T01:37:43+00:00",
     "ratio": 2.3,
     "title": "Reckless Cruise Passengers Don’t Care About Getting Banned ",
-    "views": 145680
+    "views": 145732
    }
   ]
  },
@@ -11907,12 +12005,12 @@
   "yt": [
    {
     "channel": "Embrace Today",
-    "hours": 196,
+    "hours": 197,
     "id": "tvkFqHl82LE",
     "published": "2026-12-23T23:33:34+00:00",
     "ratio": 1.7,
     "title": "What ACTUALLY Happens on a Cruise Ship on Christmas Day",
-    "views": 59783
+    "views": 59819
    }
   ]
  },
@@ -11938,12 +12036,12 @@
   "yt": [
    {
     "channel": "Neu",
-    "hours": 177,
+    "hours": 178,
     "id": "DosKZS2oYWA",
     "published": "2026-12-24T18:45:34+00:00",
     "ratio": 3.2,
     "title": "Why the World’s Biggest Shipping Company Is Buying Planes",
-    "views": 263791
+    "views": 264040
    }
   ]
  }
