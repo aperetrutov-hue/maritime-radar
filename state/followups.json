@@ -844,11 +844,11 @@
   ],
   "first": "2026-12-31T22:32:32+00:00",
   "last_check": "2027-01-01T02:33:16+00:00",
-  "link": "https://youtu.be/h1EFFsk5ki8",
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQc2JFRS1JbFp1Q2o5MTdEX01QbDgycWVZV09nQ01YUjFsaTBzWFVSbWw0N3B3ZkYwVUhvTElyWVp4bmtmNzN2cnRwb3N4VFhEQ3U1QzJSZFpzV1l1SE9Wd0tnTFhKTy1LMmlDMVVIYkRGaE41SjNNdHNsMWQ0T1ViYlVDbXA5SDF6dndJcnp4N3NxSVlkMEJ6eFd0Uy1QWm8?oc=5",
   "next": "NWS damage assessment report",
   "next_date": "2027-01-03",
   "niche": "WEATHER",
-  "one_line": "A tornado swept through Altadena, California, sending debris flying and prompting emergency warnings.",
+  "one_line": "A tornado struck Altadena, California, causing significant damage to neighborhoods and destroying an RV.",
   "topic": "Altadena tornado damage",
   "waves": []
  },
@@ -946,10 +946,10 @@
   "first": "2026-12-31T21:40:01+00:00",
   "last_check": "2027-01-01T15:38:06+00:00",
   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSW5xSGVCVlZ4WjFZZl9JdFJLdWpXRm9fMlNHbXhnQkFPWVpua204bWlzaVdBTHQ0VGJfeWkzam1DdG1pNllxdlF0WmUtNjdJYVB0WkJwUlZBQ0pRX3VHU1Q0Q2puT0xqdEI0VDhXTWNNMnZ0aXpoNkhJTWJTVzl4VHlDX0wwMEdY?oc=5",
-  "next": "Air Force investigation findings",
-  "next_date": "2027-06-01",
+  "next": "Military investigation findings",
+  "next_date": "2027-02-01",
   "niche": "FLIGHT",
-  "one_line": "Two F-16 fighter jets collided in a fiery crash at an Arizona airport, with footage showing the incident.",
+  "one_line": "Two F-16 fighter jets collided in a fiery crash at an Arizona airport.",
   "topic": "Arizona F-16 collision",
   "waves": []
  },
@@ -1910,7 +1910,7 @@
  "asansol-coal-mine-explosion-death-toll-42-2": {
   "added": "2026-12-18T11:38:59+00:00",
   "first": "2026-12-17T17:13:01+00:00",
-  "last_check": "2026-12-29T14:14:24+00:00",
+  "last_check": "2027-01-01T17:05:27+00:00",
   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUkZHaVZjY01pUS1Wbi13aHJ4aGRzM3FHR1VEMkY3UnJ6YTc5X0VidkZacENzZ3dDaVZ5ZU9FMUNpdUhwZTFCNzlLMTZDUlRPTW0ySU5ZemRpS0NCV3N4S08tMnF3LUhINEQ3V2V4NmNVV3ZyVW5HMWJmcHB0SXNzQVRvSUlWSWNDdVd3SnN0MmtmcTg1NHEtWWVWd2RwSEtidDRqVGRn?oc=5",
   "next": "Completion of the official safety investigation report",
   "next_date": "2027-01-15",
@@ -3337,7 +3337,7 @@
    "small-plane-parachute-landing-buckingham"
   ],
   "first": "2026-12-20T19:54:41+00:00",
-  "last_check": "2026-12-29T13:45:05+00:00",
+  "last_check": "2027-01-01T17:05:27+00:00",
   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5PRW5hUWdfclpsdkNJZDZrQXhWNTQ1ZXdYWUZRZUQtaU94TXJNTXM4QWF6Q0c4LXJTSlNUVTE1WlNSUEJ2RmxLd0h3ZHU?oc=5",
   "next": "NTSB preliminary report",
   "next_date": "2027-01-20",
@@ -3829,8 +3829,8 @@
   "next": "Damage assessment reports",
   "next_date": "2027-01-03",
   "niche": "WEATHER",
-  "one_line": "California storm triggers widespread flooding, forcing emergency rescues and airlifts of stranded residents.",
-  "topic": "California storm flooding and rescues",
+  "one_line": "Severe storms in California have triggered flooding, leading to dramatic rescues of families and stranded individuals.",
+  "topic": "California storm rescues",
   "waves": []
  },
  "california-tornado-warnings": {
@@ -3959,6 +3959,28 @@
     "outlets": 7,
     "size": 6,
     "what": "The prime minister's office of Cameroon officially confirmed that at least 21 people were killed in the crowd crush at the Tiakola concert."
+   }
+  ]
+ },
+ "canton-plane-crash": {
+  "added": "2027-01-01T17:05:27+00:00",
+  "first": "2026-12-28T23:09:33+00:00",
+  "last_check": "2027-01-01T17:05:27+00:00",
+  "link": "https://elizabethsworld24.blogspot.com/2026/12/pilot-survives-canton-crash-landing.html",
+  "next": "NTSB preliminary investigation report",
+  "next_date": "2027-01-15",
+  "niche": "FLIGHT",
+  "one_line": "A pilot survived a plane crash landing near a busy roadway in Canton.",
+  "topic": "Canton plane crash",
+  "waves": [
+   {
+    "at": "2027-01-01T17:05:27+00:00",
+    "headline": "Video shows a small plane crash-landing near a busy Canton intersection Monday evening.",
+    "kind": "video",
+    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOS09fdDViOVRGMkVvdUJuLWhRTXpBeWoyMmp1NnFNX2RSMnFEaGF5TFMxR0tUc19KN3dzN0RWbXZrV0ZOYVJsYVQ5RU1YWTctekpxQVc5MlNNMDg3TEl5UHRQYmI2WFc2OU04b2xGS21kWXJ1cVNtZ1VjLXloMC1DeTdxREp0bG1ZV2RiYzFOMzFCeW5PWXdFZ3BKS1NmbjJvWEpaRkZhM1Y5R1p1d1ZyNWZuaHJEVnpxb3liWmIzSHdSNHpXeDU2SVZGeWNiTVl5RURPc0dwTHB5SmlaaTNB?oc=5",
+    "outlets": 1,
+    "size": 4,
+    "what": "New CCTV footage has been released showing the moment the small plane crash-landed near a busy intersection in Canton."
    }
   ]
  },
@@ -4525,7 +4547,7 @@
  "chp-shooting-10-freeway-rosemead": {
   "added": "2026-12-15T12:57:09+00:00",
   "first": "2026-12-15T02:00:00+00:00",
-  "last_check": "2026-12-29T13:15:47+00:00",
+  "last_check": "2027-01-01T17:05:27+00:00",
   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWldrZHZvMUthbGprd1RFOEJkUXl1dkZ3OWVhYXl0Ykkwa1BGSkJneHVLc2xYRWtVcVpBTTVvUWVOWDJHMzZaZkZaMEEtSE9scjBweC1nVDMxZHF6R0JCSmN5QV9oTFdudVlfWGE0Vmh6Q1A5UjZSMUpUU3k2eXhOVnB3d1NYc2ZxY0ZmLUZ3Ri02bTl2YmZNSHo0bjhHVXhv0gGmAUFVX3lxTE5BTjJ1WHNHaEVSMlNVZmtBdmVFbHFmcDMwWEdTSUJnNnV2SmhzdGxLbzU4WjZsb1o0TjhoTF9zNzl0aWdFZGpiel9FOG1kX2d4cTY2bUFpSGgzVXpTYUF3Ml9xZ3B1cmJCelp2UkEyNXhhaS1VZC1QcVIwVFMyNm9Oc2Z5bkt0MjQ5d2FhZFl4bkZWQTQycnhSeEZvTF94RWw5WXJZUXc?oc=5",
   "next": "Release of bodycam footage or the official investigation report",
   "next_date": "2027-01-15",
@@ -6817,7 +6839,7 @@
   "next": "Official crash investigation report",
   "next_date": "2027-02-01",
   "niche": "FLIGHT",
-  "one_line": "An Ecuadorian Air Force plane crashed into buildings near Cuenca airport, killing two crew members.",
+  "one_line": "An Ecuador Air Force plane crashed into buildings near an airport, killing at least two people.",
   "topic": "Ecuador military plane crash",
   "waves": [
    {
@@ -6938,7 +6960,7 @@
  "epstein-files-bill-veto-override": {
   "added": "2026-12-17T20:00:57+00:00",
   "first": "2026-12-17T15:40:00+00:00",
-  "last_check": "2026-12-29T13:15:47+00:00",
+  "last_check": "2027-01-01T17:05:27+00:00",
   "link": "https://youtu.be/iso7jt111EY",
   "next": "Court ruling on the DOJ's refusal to release documents",
   "next_date": "2027-01-15",
@@ -8319,7 +8341,7 @@
  "florida-learjet-crash-ntsb-preliminary": {
   "added": "2026-12-17T01:46:07+00:00",
   "first": "2026-12-16T23:34:43+00:00",
-  "last_check": "2026-12-29T13:15:47+00:00",
+  "last_check": "2027-01-01T17:05:27+00:00",
   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNOWF0b3l3WDl6a1NpanlwVERQRTdUVjhoSUtQbnNpaEZNMlQ2eTRreVd1enhDN1dDektLUTNfNFBFbzY4ejA0Z2ZVbExSb09DZGtqQXM4NnBNVkFZQnVHN0VMZ0tndVNoZnY4bXZVaGllaHhfTTZtSHNGVjMzY1JxSVkyZDhZdGVnZHduMk5xdmRTa0xPdlJTXw?oc=5",
   "next": "NTSB preliminary report follow-up",
   "next_date": "2027-01-17",
@@ -9579,6 +9601,9 @@
  },
  "hobby-lobby-car-crash": {
   "added": "2026-12-31T10:59:04+00:00",
+  "aka": [
+   "colorado-hobby-lobby-crash"
+  ],
   "first": "2026-12-30T14:17:59+00:00",
   "last_check": "2026-12-31T10:59:04+00:00",
   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPc2VzUHdySnY4U0lWc0RaY3p0VkRTR2VLdlpGSjVNQ0JLbllqOGZsN0xMZkc1dFp6Y3BsODlyQklEOXJHdzkyWEo0b3hTdUVpVlQ0WkxLY1RpOTJIaGM3UVdmNm84NzJ5TnpvMFc5bXBYSktMeFNnRkdVSEJabmlVdU1ERk56UzVlVVpPWkUtUHRVSjhLcGVnaFNLeDVfcWRmN3JHNGNhTEN0d21WX0RKZWRFS3hLckZybC1wYkNR?oc=5",
@@ -11822,7 +11847,7 @@
  "lake-superior-1880-shipwreck-discovered": {
   "added": "2026-12-17T19:32:03+00:00",
   "first": "2026-12-16T22:15:47+00:00",
-  "last_check": "2026-12-29T13:45:05+00:00",
+  "last_check": "2027-01-01T17:05:27+00:00",
   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdjRoY09MRzBnUmVEbWhlenlEYlNiZEthSFg3NFhQOGFmRUx5U1MyQ2lxSmVQS2J5LWllN2JIWEt6NU5wcXd2OHdUeWVrdjJqYnJFRHNJVUhTNU9mQWhISHFHcXQ5bmFDb3U0SnRUSW5xN2p1RE56NDlPOUhheHRPdlZYX3liRDdUZ1BaNnM3dWhmT2FKR3o4RTBUMnAzMjB5OGk2akFjb0RhVmhxNExLTk5ETkYxbm04UVJxYlJR?oc=5",
   "next": "archaeological survey report",
   "next_date": "2027-01-17",
@@ -12032,14 +12057,24 @@
  "lake-tahoe-storm": {
   "added": "2026-12-29T13:15:47+00:00",
   "first": "2026-12-29T02:50:00+00:00",
-  "last_check": "2026-12-29T13:15:47+00:00",
+  "last_check": "2027-01-01T17:05:27+00:00",
   "link": "https://www.autoblog.com/news/winter-storm-watches-up-to-11-feet-of-snow-and-100-mph-gusts-starting-tuesday",
-  "next": "Storm landfall",
-  "next_date": "2026-12-30",
+  "next": "Updated snowfall totals and resort reopening announcements",
+  "next_date": "2027-01-02",
   "niche": "WEATHER",
   "one_line": "Winter storm watches for Lake Tahoe warn of up to 11 feet of snow and 100 mph gusts.",
   "topic": "Lake Tahoe winter storm",
-  "waves": []
+  "waves": [
+   {
+    "at": "2027-01-01T17:05:27+00:00",
+    "headline": "2 Lake Tahoe ski resort announce ongoing closures into New Year's Eve",
+    "kind": "other",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9iN3B2LXVGV3lmVnZiWkZfenNfcW1vRnAtWkFmbnpFWE1xQ05WOFBhRHNGTVp6NHc4THhubzlELVpleVh4Vkk4YVlJMzdTRnZVNHdUVzI1RmxQVGx4QlZxWDZKMFZwRWZw?oc=5",
+    "outlets": 5,
+    "size": 5,
+    "what": "Multiple major Lake Tahoe ski resorts have officially announced ongoing closures due to the severe blizzard conditions."
+   }
+  ]
  },
  "lamar-odom-dui-arrest": {
   "added": "2026-12-25T13:24:57+00:00",
@@ -15205,7 +15240,7 @@
  "new-england-storm-outages": {
   "added": "2026-12-29T13:45:05+00:00",
   "first": "2026-12-28T20:55:00+00:00",
-  "last_check": "2026-12-29T13:45:05+00:00",
+  "last_check": "2027-01-01T17:05:27+00:00",
   "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOMjR6QlJodzZpNndTR0hxRnowOU5WRzFpUTBycExmVGNRRmtjU29qX1RSNU5ROUF5d2pTSG1HQ1J1NGVGQTZaN2JUYjZhM2tHZjV2V01melkxZkpsT3pkZUNzcHlUUmZxc3U4RnNtb1BpQld0UU5nMmlQMTlCV3U5NUxXd0QtSVo4cmktS01LcVNyRkVadkw2X3hPTkNxc3ZScXF3WW5BZnh1bF9OMjRERzVDOGFrYzMtNnBxQUJtamRlNWk3akpiUHl6a1o0WnJHQmZmc0JwbzRCRlVmU1l6NHpCMUhGSWhFTTdZRXRsaEtyU1RYYmo1S0s1Y3ZqQUpZa3pIYXIyNEN1S2VYaFBZ?oc=5",
   "next": "power restoration updates",
   "next_date": "2026-12-30",
@@ -19182,7 +19217,7 @@
    "seatac-airport-snow-runway-closure"
   ],
   "first": "2026-12-21T02:08:38+00:00",
-  "last_check": "2026-12-29T13:45:05+00:00",
+  "last_check": "2027-01-01T17:05:27+00:00",
   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUDFpVGNna192d2U3WUZCU1BaT1BGdVNlWU5ld2RWY0ZrWTh5SGtFd3RlX3ZPWEN3Wk5rYS1ndXN4RUFQa0FibnhvcEZ5aEhvQ3o1SEN3S1hjTi1xT0lrcS1Xd1N3bFRYY0x1bEJ2ckFOTm1zMXBIRWctTlFiVFhLV1RkWTdqYnA2N0FEdEdiRGNaZVZCdHNfdlJxU1luLTVqSUtFXzBnd2MyYnRFZ25FSE9ZUHY1Y1dmb0V1Ug?oc=5",
   "next": "Airport reopening update",
   "next_date": "2026-12-22",
@@ -21901,7 +21936,7 @@
   "next": "Geological assessment",
   "next_date": "2027-01-03",
   "niche": "DISASTER",
-  "one_line": "A large sinkhole opened on a Studio City hillside, forcing rescues and impacting five homes during heavy Southern California rains.",
+  "one_line": "A large sinkhole has opened on a Studio City hillside, impacting five homes during a severe Southern California storm.",
   "topic": "Studio City sinkhole",
   "waves": []
  },
@@ -24077,12 +24112,12 @@
   "added": "2027-01-01T03:31:49+00:00",
   "first": "2026-12-31T00:00:00+00:00",
   "last_check": "2027-01-01T03:31:49+00:00",
-  "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVVlEc1ZZTjBnZndfdF9mWFhUdnB6YV94cTJBQ3VLN1lLTlB4VXd6TzFVSERaVTMzRFdYZlNBQ2JzRGx5QWNobWIyLUR0UHU4TUNNZXpYTXNhd1VoQzRrR1FxWmZ4Z1FmelBLMDZKODc2VWF0N0ZQbU5DQnlTQU12TVRGbWJkUzJQcVRCc1czNUo2NFplVE90UzJ3X0otOWRNdGFfcFFpRURNa0VJMFBmTFlPbHJBSjhxWVJ0b3NSeU5TaWF5d0szTg?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPckMwdlc1U2lSYm9tdi0ybmRjX3lPUW5OMWt5bVNMbndqaVMwdnJwZFpVU3lpc0liZnFDMWlQb1N3T01BUjhxQ0E3bXgtdGNGeFh5SlhmdnZKclZlUVlOeS1vSndrbk9oVjNvRXVuLUVTMElWVTV0MURpS3BBMk9MYg?oc=5",
   "next": "Cybersecurity investigation report",
   "next_date": "2027-01-10",
   "niche": "TECH",
-  "one_line": "Virginia Governor Spanberger declared a state of emergency in response to ongoing and escalating cybersecurity threats.",
-  "topic": "Virginia cyberattack emergency",
+  "one_line": "Virginia has become the fifth state to declare a cyber emergency this month due to escalating AI-powered attacks.",
+  "topic": "Virginia cyber emergency",
   "waves": []
  },
  "virginia-cyberattack-emergency": {

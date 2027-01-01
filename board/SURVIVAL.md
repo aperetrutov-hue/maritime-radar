@@ -1,4 +1,4 @@
-# News board — Fri 01 Jan 18:36 Vilnius
+# News board — Fri 01 Jan 19:05 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -23,4 +23,4 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 7 outlets · first report 38 h ago · [news](https://news.google.com/rss/articles/CBMijAFBVV95cUxPcUMyRE5Ibl9wMFNuZTNxQkxhVm9Qc3BSM2RpcmhpRUtRWWx3dFBqSHc0Q2Q3Q0ZEM3dxaV8tcVQxV1BWZ1NCdjBRUUNWZVY5TkdlN1FXODM5TEtPTGlJMVk4cWtfMDdSTWdvcFdodUVBMjNyRUhObnY4c1RjRTF2ZEthTVBGTW04UnJpRdIBkgFBVV95cUxOWHhZRWV4eXR3OW1nMjlWUnVyZDZoVENTMWxmbWh4bEkwOE1PcWxSUXNwVVc3RklNMHJyaVR0ZzVuaTQtaW5RNFd2N2dlV0dQdHJQZG01SkFNR0VGVUtabm9RNVdMbjJZbXRzd24wMnRTdnBsbVBqQlpKY3QtM3dTZjZqdHJfYWtmQUp6N0xfaWlHdw?oc=5)
 - **43** 🇺🇸 **Florida hiker rescue** — A missing hiker has been successfully rescued from a Florida wilderness park.
   - Angle: Missing hiker rescued from Florida wilderness park · Show: rescue photos
-  - 2 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMilgFBVV95cUxQTDJtMFNIOGNrdEhra2pJcGpuSjA3MTZHSlpadkpuZHM2VEctbDZUaFd5blZNaEozXzgwcVA2Z1pzM2kybVF6SUdKUjJkREdNODRxRTd4ZjIwcjhOYXJIV3AzbG8wMzQ2SEUyNjNDYzdxNUMtYm1VUk1EN3NNVzRCTEVRVTE5YUhDbU5KQVZoYTFRZDctdmc?oc=5)
+  - 2 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMilgFBVV95cUxQTDJtMFNIOGNrdEhra2pJcGpuSjA3MTZHSlpadkpuZHM2VEctbDZUaFd5blZNaEozXzgwcVA2Z1pzM2kybVF6SUdKUjJkREdNODRxRTd4ZjIwcjhOYXJIV3AzbG8wMzQ2SEUyNjNDYzdxNUMtYm1VUk1EN3NNVzRCTEVRVTE5YUhDbU5KQVZoYTFRZDctdmc?oc=5)
