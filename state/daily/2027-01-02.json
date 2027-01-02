@@ -1,5 +1,5 @@
 {
- "ai_calls": 117,
+ "ai_calls": 118,
  "alerts": [],
  "blocked": [
   {
@@ -883,6 +883,13 @@
    "score": 15,
    "story": "flood-rescue-incident",
    "title": "Intense flooding of Escondido creek",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 0,
+   "story": "none",
+   "title": "Manhattan Truck Explosion Injures Five on New Year's Day",
    "us": true
   }
  ],
