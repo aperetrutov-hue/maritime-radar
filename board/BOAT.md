@@ -1,17 +1,17 @@
-# News board — Sat 02 Jan 11:13 Vilnius
+# News board — Sat 02 Jan 11:42 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## BOAT
-- **60** 🇺🇸 📹 **Tampa boat fire death** — A man was found dead inside a boat during a residential fire in Tampa on New Year's Eve.
-  - Angle: Man Found Dead Inside Boat During New Year's Eve Fire in Tampa · Show: scene photos · Next: Medical examiner report
-  - 5 outlets · first report 40 h ago · [news](https://news.google.com/rss/articles/CBMihAFBVV95cUxQT1dxWWFiQWFoNVdfWkxnVkxnamhoSW5SN2FsYzZ4Wmd3ZkMxbzJOSXBOaEsxVnpyR0I0RmxWT2xlTk1sMEZSYVppWjItQklPQ0VWVS1JUUVoV2xvZTdscUZjV0w3a0tpN3lMZGhDdVRYNk8yd1lfcHgyZW40UXVtTUtGZUQ?oc=5)
-- **60** 🇺🇸 📹 **Tampa boat house fire body found** — A man was found dead inside a boat during a destructive New Year's Eve residential fire in Tampa, Florida.
-  - Angle: Man Found Dead Inside Boat During New Year's Eve Residential Fire in Tampa · Show: firefighters battling boat and house fire · Next: Medical examiner cause of death determination
-  - 2 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMihAFBVV95cUxQT1dxWWFiQWFoNVdfWkxnVkxnamhoSW5SN2FsYzZ4Wmd3ZkMxbzJOSXBOaEsxVnpyR0I0RmxWT2xlTk1sMEZSYVppWjItQklPQ0VWVS1JUUVoV2xvZTdscUZjV0w3a0tpN3lMZGhDdVRYNk8yd1lfcHgyZW40UXVtTUtGZUQ?oc=5)
 - **59** **Boat capsizing tragedy** — A boat capsized on New Year's Day, resulting in the deaths of four people, including three children.
   - Angle: Four dead including three children in New Year's Day boat capsizing · Show: rescue scene photos · Next: Official investigation report
   - 2 outlets · first report 12 h ago · [news](https://news.google.com/rss/articles/CBMipAFBVV95cUxORDlWV21wM3FBVThYNlFOUXFTN2steGdHYWdjWTdhQnhVTlpZcXd5dWhvWnpvNlJfdEFBZXB6Qm0ySV9pa2VVcU1fa21qbWs2S3FGNkFRQkYtOFFWTnhTRERmY0VZRXp3cVhLbG03NXE4N1dKaldlV1RPNEN4SGY2Z2E2RU9VYXVPQUh4RTBPUS14b1N5aFRZeWllek5iaUVtMjJtVw?oc=5)
+- **56** 🇺🇸 📹 **Tampa boat fire death** — A man was found dead inside a boat during a residential fire in Tampa on New Year's Eve.
+  - Angle: Man Found Dead Inside Boat During New Year's Eve Fire in Tampa · Show: scene photos · Next: Medical examiner report
+  - 5 outlets · first report 40 h ago · [news](https://news.google.com/rss/articles/CBMihAFBVV95cUxQT1dxWWFiQWFoNVdfWkxnVkxnamhoSW5SN2FsYzZ4Wmd3ZkMxbzJOSXBOaEsxVnpyR0I0RmxWT2xlTk1sMEZSYVppWjItQklPQ0VWVS1JUUVoV2xvZTdscUZjV0w3a0tpN3lMZGhDdVRYNk8yd1lfcHgyZW40UXVtTUtGZUQ?oc=5)
+- **56** 🇺🇸 📹 **Tampa boat house fire body found** — A man was found dead inside a boat during a destructive New Year's Eve residential fire in Tampa, Florida.
+  - Angle: Man Found Dead Inside Boat During New Year's Eve Residential Fire in Tampa · Show: firefighters battling boat and house fire · Next: Medical examiner cause of death determination
+  - 2 outlets · first report 30 h ago · [news](https://news.google.com/rss/articles/CBMihAFBVV95cUxQT1dxWWFiQWFoNVdfWkxnVkxnamhoSW5SN2FsYzZ4Wmd3ZkMxbzJOSXBOaEsxVnpyR0I0RmxWT2xlTk1sMEZSYVppWjItQklPQ0VWVS1JUUVoV2xvZTdscUZjV0w3a0tpN3lMZGhDdVRYNk8yd1lfcHgyZW40UXVtTUtGZUQ?oc=5)
 - **47** 🎥 **Kwun Tong yacht fire** — Fourteen people were rescued after a yacht caught fire off the Kwun Tong Ferry Pier in Hong Kong.
   - Angle: 14 rescued after yacht catches fire off Hong Kong · Show: yacht on fire
   - 3 outlets · first report 41 h ago · [news](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdjRhb28zOHFzWXR6MDJsX2FDS184T1pRVEZDOUhEMHZabnVUQ2ZMNzBMNHBiVk83X2dpa0pzSkJ5ZlBWVG0tVUtFNlRFQ1JzTFdaVnYtT0NiZWpnYTJiWlowX1Fla3FTb0daOXU3Q3J5aTA5M0treWtZRmRCYXdhTkhRb3NEUGwwQ3J3REJpajhSSnNnMk9SZ2dLd3NWWHAtRDBIQmhJOG1vUTdULWRueFhLVnY3RGhlVUVJVWptdjXSAcABQVVfeXFMTWlhQUd0U0FXNDJXLTlEZzI3ckNJS05pZkJUOU9weS1hcFVBRkViMnEzNlUxU2RGM1pTQXZSNVZFQjBsVDNNNmVZaTNsMXV3Ri1aSWxubEROSDA5VUZhZDltNWNCVHRha3lsVktvWE44OXJjdEcwTWdPd0ZWVGRuOGdXc1ItNThEYkVPYTkzenZaNndNakhXUHRfSVB6RDItR3kyb3ZocWJldzNRMjNOVERjT2h1Y0VCWXI1c0loMFFr?oc=5)
@@ -20,7 +20,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 3 outlets · first report 41 h ago · [news](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdjRhb28zOHFzWXR6MDJsX2FDS184T1pRVEZDOUhEMHZabnVUQ2ZMNzBMNHBiVk83X2dpa0pzSkJ5ZlBWVG0tVUtFNlRFQ1JzTFdaVnYtT0NiZWpnYTJiWlowX1Fla3FTb0daOXU3Q3J5aTA5M0treWtZRmRCYXdhTkhRb3NEUGwwQ3J3REJpajhSSnNnMk9SZ2dLd3NWWHAtRDBIQmhJOG1vUTdULWRueFhLVnY3RGhlVUVJVWptdjXSAcABQVVfeXFMTWlhQUd0U0FXNDJXLTlEZzI3ckNJS05pZkJUOU9weS1hcFVBRkViMnEzNlUxU2RGM1pTQXZSNVZFQjBsVDNNNmVZaTNsMXV3Ri1aSWxubEROSDA5VUZhZDltNWNCVHRha3lsVktvWE44OXJjdEcwTWdPd0ZWVGRuOGdXc1ItNThEYkVPYTkzenZaNndNakhXUHRfSVB6RDItR3kyb3ZocWJldzNRMjNOVERjT2h1Y0VCWXI1c0loMFFr?oc=5)
 - **47** 📹 **Senegal Mauritania migrant boat sinking** — More than 100 migrants were feared dead after a boat carrying approximately 100 people sank off Senegal and Mauritania.
   - Angle: Dozens Missing and Feared Dead After Migrant Boat Sinks Off West Africa · Show: coast guard rescue operations · Next: Search and rescue updates
-  - 2 outlets · first report 37 h ago · [news](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNUzhZTmZCUHZRSnVqYzBCcWMtbVlucHNZZDJFdk5TQUl0NEFyMXBFVGtqVkU5bkR4OEhCUzZLc3luVm1sYzdKVFl5aDlqZmNsdUI4dDJJNTMzaHoyN2IxT0Nqd20xdkxYNUZJWjZBS2k2WjE3aDNNc2RGbWtBVFZVSEtZTFRJZHAtSjZvMWVqRDVDemU4cGhlRGdOcUxqT2I4VndQbmxzTldsUEU2Q1U3WHRnMnpVa2kyR0ItMzI0YXZxM29RTzROaA?oc=5)
+  - 2 outlets · first report 38 h ago · [news](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNUzhZTmZCUHZRSnVqYzBCcWMtbVlucHNZZDJFdk5TQUl0NEFyMXBFVGtqVkU5bkR4OEhCUzZLc3luVm1sYzdKVFl5aDlqZmNsdUI4dDJJNTMzaHoyN2IxT0Nqd20xdkxYNUZJWjZBS2k2WjE3aDNNc2RGbWtBVFZVSEtZTFRJZHAtSjZvMWVqRDVDemU4cGhlRGdOcUxqT2I4VndQbmxzTldsUEU2Q1U3WHRnMnpVa2kyR0ItMzI0YXZxM29RTzROaA?oc=5)
 - **45** 🇺🇸 **Lake Tawakoni drowning** — Dive teams recovered the body of a missing boater from Lake Tawakoni following a two-day search.
   - Angle: Body of missing boater recovered from Lake Tawakoni after two-day search · Show: recovery scene
   - 6 outlets · first report 34 h ago · [news](https://news.google.com/rss/articles/CBMilAFBVV95cUxONTJBTDZmQ3UtWWNTRnI4NTVCVU9xWkd3NU1JWWJ2ZTJxVEFucVNMbXZJVWtnUThSN3lLcW03cTBULVByTm5wOGhNTjFYbGdzOGZJbkFtUUlDMXNHdzRPVkw0TkpEd1d5SDc4N3NKdVdEQ3Z5UXJjX0NqRGlQejVyaWoyNTYxY3hGVHlFX2NaMG1YSjMx0gGcAUFVX3lxTE1TTktQODFGT1B5eFkxUHRiWkJNTUQtc2hKRU51RFQ4NTN6MEZadGJsRG85WXZLUjN4ZkFyMkpSZmdpcy1tSTdzZHZ3c2VwZnBfcXhTZDRVZV9qRThCTlV5XzNtem43Y3k2dnBKTGJ0czR5MW5MOHBPb0YzRlJCNFltOWtOd0QxckpHN05YWE1JOEtpamc0aDZVN0Q4Xw?oc=5)
@@ -45,3 +45,6 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **40** **Boat capsizing tragedy** — Four people, including three children, died in a boat capsizing on New Year's Day.
   - Angle: New Year’s Day tragedy: Three children, woman dead after boat capsizes · Show: rescue scene photos
   - 2 outlets · first report 12 h ago · [news](https://news.google.com/rss/articles/CBMihgFBVV95cUxQUy1sSVpKX3oxMFZ4OTVQRm5BcE9ycDhScWNEZ0VuUkI1b3BXQUo0ejVoZVBwQ0FxNTl4M0pOUkZiMEU5VlpqZU9wVWxkZzhtUmx3WkUxenZmTXlNT01kV2RZT0pZT1F1bjdhVjRMV21TN1Bma3RDdVlTSnppb05WbndBZWxqZw?oc=5)
+- **40** **Comoros boat capsizing** — A migrant boat capsized off the coast of Comoros, resulting in four confirmed deaths and at least 14 people missing.
+  - Angle: Migrant boat capsizes off Comoros, leaving at least 17 missing · Show: rescue scene · Next: Search and rescue update
+  - 2 outlets · first report 11 h ago · [news](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZDdzS2EtZDJ1X01LaEVRWmhPdTVHWTJsS3V5aC1mQjJuWUxNcmlwYnRHbGI0UGlzZlVQd0huSlctR2VBdHBueFN4MXY3cktQWW91ZDZPVEZpajNxYXB3aGN2dmJHcVNZb0Y3X0cyZGtyaktuUEQ5UW9EbmVHaDNRSGJxckRISFNUQ2VR?oc=5)

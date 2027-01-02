@@ -1,4 +1,4 @@
-# News board — Sat 02 Jan 11:13 Vilnius
+# News board — Sat 02 Jan 11:42 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -11,7 +11,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 18 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMijAFBVV95cUxPcUpkb0ZJcUM2UDB3cXpPRWpndDRRV29RMUlUb29zQVZvTEFBRmtrai15SWhTWGRLNkxLYlMyTlo2bXVoY2pKRkgyNWVXQ3lfNlhPeDNxSTNWVUdwamhMMlN5VmtCSW5EcnR4aVNIbUpvRlBNdVpleHV0dVRSYnpsdWtVU3NRcWpBTG1tTw?oc=5)
 - **55** 🇺🇸 **Death of Terri White** — Broadway actress Terri White, known for her roles in 'Chicago' and 'Ain't Misbehavin'', has died at age 73.
   - Angle: Broadway star Terri White dies at 73 · Show: photos
-  - 9 outlets · first report 30 h ago · [news](https://news.google.com/rss/articles/CBMioAFBVV95cUxNRFFiQlpZN3ZoWjNiaGFlWThGYUdUcTFleHFtUVZSR0E4bTZKTjRrY2VKeVVFQlRaZ1JVVjdUZzE2dERZVW5tVUJsTnlaOVZ5eWwwQjVPX2EzOHdlakxuUGFxdXA0a0NoNlBPaDVoZFRVZVU1QzZvT3pqemtXZDJud0tXWkVNOVZtNXdfWTd2LTNGM0dBcV9Xam5NT0psaTVu?oc=5)
+  - 9 outlets · first report 31 h ago · [news](https://news.google.com/rss/articles/CBMioAFBVV95cUxNRFFiQlpZN3ZoWjNiaGFlWThGYUdUcTFleHFtUVZSR0E4bTZKTjRrY2VKeVVFQlRaZ1JVVjdUZzE2dERZVW5tVUJsTnlaOVZ5eWwwQjVPX2EzOHdlakxuUGFxdXA0a0NoNlBPaDVoZFRVZVU1QzZvT3pqemtXZDJud0tXWkVNOVZtNXdfWTd2LTNGM0dBcV9Xam5NT0psaTVu?oc=5)
 - **51** 🇺🇸 **Kiefer Sutherland assault charges** — Actor Kiefer Sutherland faces three misdemeanor charges following an alleged assault on an Uber driver.
   - Angle: Kiefer Sutherland charged with assault in Uber driver incident · Show: mugshot or photos · Next: Court arraignment
   - 21 outlets · first report 35 h ago · [news](https://news.google.com/rss/articles/CBMirgFBVV95cUxNNVZNdlJZMWJqZ0w1NFBBQmVXRTRnV08taEw3STVOSHNERXp4RldLS0NuZEFIbDJmenNua1hMUkpWT1YtTVVDbExRRzFVRWdqdzV0RmxnX044amp0dzd2OGp5UV9hWXpYa3JuZ2RaeEZfeGpwLVpnQnN5aGdLdEJzREVNRkhpdjlRUFc0bjlWQkdUd2xoOWN1Vnl6RjJGN3pWYUlfbkpTVjJiN0NoNHc?oc=5)

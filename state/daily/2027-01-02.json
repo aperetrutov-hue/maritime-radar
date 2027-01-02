@@ -1,5 +1,5 @@
 {
- "ai_calls": 119,
+ "ai_calls": 124,
  "alerts": [],
  "blocked": [
   {
@@ -953,6 +953,13 @@
    "story": "milwaukee-clipper-relocation",
    "title": "Oldest US Passenger Steamship On The Great Lakes Asked To Leave Its Michigan Berth",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "environmental-pollution-report",
+   "title": "The 2021 Sinking of the X-Press Pearl Spread Plastic Pellets Along Sri Lanka’s Coast",
+   "us": false
   }
  ],
  "morning_sent": true,
