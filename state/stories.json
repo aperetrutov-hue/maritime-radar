@@ -5106,15 +5106,15 @@
   "eff": 65,
   "first_seen": "2026-12-30T12:23:29+00:00",
   "headlines": [
-   "Kim Jang-hoon Heads to Jeju for Oil Cleanup, Promises Lunch for 200",
    "Jeju oil spill cleanup zone expanded to Seongsan-ri as authorities brace for prolonged response",
    "Jindo Oil Spill: 422 Kiloliters Feared, Reaching Jeju and Udo",
    "Oil Cleanup Continues on Jeju Coast Despite Rough-Sea Advisory and Bad Weather",
    "Jeju Oil Spill Cleanup Zone Expands From Gujwa-eup to Seongsan-eup in Seogwipo",
-   "Oil Hits Jeju Beach, Clumps Beneath Sand Despite Its Normal-Looking Surface"
+   "Oil Hits Jeju Beach, Clumps Beneath Sand Despite Its Normal-Looking Surface",
+   "Singer Kim Jang-hoon joins Jeju oil spill cleanup, pledges 200 lunches for volunteers"
   ],
   "hot": null,
-  "last_seen": "2027-01-02T04:42:36+00:00",
+  "last_seen": "2027-01-02T07:17:24+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9PczktZGpvMk1zNDJCT3diaVZtQ1hKT1RFZVJxVW92UE12Z2ZGaG5IVDdNRFIybzFHVWNvS0ZrMEF1VktkWXZkakhkdURPQk5VcUIzSC1R?oc=5",
    "published": "2027-01-02T04:26:13+00:00",
@@ -11077,34 +11077,6 @@
   "topic": "Volcano eruption footage",
   "us": false
  },
- "waldorf-hotel-incident": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "eff": -65,
-  "first_seen": "2026-12-26T07:08:54+00:00",
-  "headlines": [
-   "Man Found Asleep On Waldorf Holiday Inn Express Lobby Floor Accused Of Cursing At Officers, Returning After Being Told To Leave"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-26T07:08:54+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNMTYwOXJpVThTTTZwZUF4VUFxVlBFSjVaZ2VzaFUwQzd5UFgySUluX2JCTkllaFdVdFEybnQzaXRIWk1PRWNRMEljZ0VmMXNUeEdkMnc3VTJ0NFdrWW9BVDdNNVJjb1I5Rk1yamNKV0o5UjhicHkyR1ZwMnpob1k5ZXZvM29WNVo0akdjREpjYWxIRUVoNVdlclFVN3FkdXhpYUFuWTU0MTBSN3N3UENCOXhyQmxPeVNvU3BLeU9iczFwMldyWE43NV9zM2w0bDNsNEozalpEMjNHOWNQY2J0ZTgwdjJqWkQ5Q0c5czc2cDBFSHB2QUtoeDQzVE1WM0Zq?oc=5",
-   "published": "2026-12-25T11:59:55+00:00",
-   "title": "Man Found Asleep On Waldorf Holiday Inn Express Lobby Floor Accused Of Cursing At Officers, Returning After Being Told To Leave"
-  },
-  "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNMTYwOXJpVThTTTZwZUF4VUFxVlBFSjVaZ2VzaFUwQzd5UFgySUluX2JCTkllaFdVdFEybnQzaXRIWk1PRWNRMEljZ0VmMXNUeEdkMnc3VTJ0NFdrWW9BVDdNNVJjb1I5Rk1yamNKV0o5UjhicHkyR1ZwMnpob1k5ZXZvM29WNVo0akdjREpjYWxIRUVoNVdlclFVN3FkdXhpYUFuWTU0MTBSN3N3UENCOXhyQmxPeVNvU3BLeU9iczFwMldyWE43NV9zM2w0bDNsNEozalpEMjNHOWNQY2J0ZTgwdjJqWkQ5Q0c5czc2cDBFSHB2QUtoeDQzVE1WM0Zq?oc=5",
-  "names": [],
-  "one_line": "A man was arrested after being found asleep in a Waldorf hotel lobby and cursing at officers.",
-  "recent": [],
-  "score": 0,
-  "sources": [
-   "NewsBreak: Local News & Alerts"
-  ],
-  "title": "Man Found Asleep On Waldorf Holiday Inn Express Lobby Floor Accused Of Cursing At Officers, Returning After Being Told To Leave",
-  "topic": "Hotel lobby disturbance",
-  "us": true
- },
  "water-taxi-capsizing-st-kitts": {
   "alerted": null,
   "big_sent": false,
@@ -11312,42 +11284,6 @@
   ],
   "title": "‘Best Christmas present ever’: How sailor defied 150km/h winds in epic rescue",
   "topic": "Winter storm rescue",
-  "us": true
- },
- "woodland-semi-crash": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-26T07:08:54+00:00",
-  "brk_score": 10,
-  "eff": -55,
-  "first_seen": "2026-12-26T07:08:54+00:00",
-  "headlines": [
-   "Jackknifed semi crash causes holiday travel delays in Woodland"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-26T07:08:54+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNakxyNDJ3OGRwU0J4Q25oNmhSRzhjMW5JR1I0dVFrX3Blcmw2M2puVWw2OXpNLXBvUXVodTU1VkJoZXZWeV9uX2RXMVhoVnVxUUNURVBJVmJsbWMzeHl1QnM5RHJCcmVDYXFYZ2VlLVpMWFNydGJIVTlDa0Y5UDJvTnd6UkQ0WHJXb3VyaWxoemN4TWNjRkRQblMzanF5cUpXeXByY2JLYTY2UF9FN3ZrR0ViRDREUTctZDctSdIB0AFBVV95cUxPbm1adEl1QnFQRkNHOG9SZk01RFUxMFVTZ2xtUzVHYTFvZldEWTFBNnM4R2ktLXprNXktdzVrYUlLcG1OMXE0ZDFmZWM3N3pzeDBnOE9TdW1sMkI1UWdkR2dZYmJhNGZpVVVIRUJNQnJxeDQ3MWlTTkppN0FoM0NhenNDdDhsY25PRk14c3RaamIwazV4YndiMmQ4WXBmTVV5NjFCREdZT0toQURyRW9Zb3h3Y2lYTk94b0RFeFR6Zmd3ak1rN09zRGYxTUxTRmxy?oc=5",
-   "published": "2026-12-26T02:12:00+00:00",
-   "title": "Jackknifed semi crash causes holiday travel delays in Woodland"
-  },
-  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNakxyNDJ3OGRwU0J4Q25oNmhSRzhjMW5JR1I0dVFrX3Blcmw2M2puVWw2OXpNLXBvUXVodTU1VkJoZXZWeV9uX2RXMVhoVnVxUUNURVBJVmJsbWMzeHl1QnM5RHJCcmVDYXFYZ2VlLVpMWFNydGJIVTlDa0Y5UDJvTnd6UkQ0WHJXb3VyaWxoemN4TWNjRkRQblMzanF5cUpXeXByY2JLYTY2UF9FN3ZrR0ViRDREUTctZDctSdIB0AFBVV95cUxPbm1adEl1QnFQRkNHOG9SZk01RFUxMFVTZ2xtUzVHYTFvZldEWTFBNnM4R2ktLXprNXktdzVrYUlLcG1OMXE0ZDFmZWM3N3pzeDBnOE9TdW1sMkI1UWdkR2dZYmJhNGZpVVVIRUJNQnJxeDQ3MWlTTkppN0FoM0NhenNDdDhsY25PRk14c3RaamIwazV4YndiMmQ4WXBmTVV5NjFCREdZT0toQURyRW9Zb3h3Y2lYTk94b0RFeFR6Zmd3ak1rN09zRGYxTUxTRmxy?oc=5",
-  "names": [],
-  "one_line": "A jackknifed semi crash caused holiday travel delays in Woodland.",
-  "recent": [
-   {
-    "published": "2026-12-26T02:12:00+00:00",
-    "source": "KIRO 7 News Seattle",
-    "trade": false
-   }
-  ],
-  "score": 10,
-  "sources": [
-   "KIRO 7 News Seattle"
-  ],
-  "title": "Jackknifed semi crash causes holiday travel delays in Woodland",
-  "topic": "Jackknifed semi crash",
   "us": true
  },
  "wvdoh-truck-wreck": {

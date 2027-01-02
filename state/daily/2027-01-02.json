@@ -1,5 +1,5 @@
 {
- "ai_calls": 97,
+ "ai_calls": 98,
  "alerts": [],
  "blocked": [
   {
@@ -736,6 +736,13 @@
    "story": "aviation-accident-report",
    "title": "USAF plane slides on ice,the skate of the year",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "jeju-tanker-spill",
+   "title": "Singer Kim Jang-hoon joins Jeju oil spill cleanup, pledges 200 lunches for volunteers",
+   "us": false
   }
  ],
  "morning_sent": true,
