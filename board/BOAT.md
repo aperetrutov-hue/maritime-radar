@@ -1,4 +1,4 @@
-# News board — Sat 02 Jan 06:13 Vilnius
+# News board — Sat 02 Jan 06:42 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -8,7 +8,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 5 outlets · first report 35 h ago · [news](https://news.google.com/rss/articles/CBMihAFBVV95cUxQT1dxWWFiQWFoNVdfWkxnVkxnamhoSW5SN2FsYzZ4Wmd3ZkMxbzJOSXBOaEsxVnpyR0I0RmxWT2xlTk1sMEZSYVppWjItQklPQ0VWVS1JUUVoV2xvZTdscUZjV0w3a0tpN3lMZGhDdVRYNk8yd1lfcHgyZW40UXVtTUtGZUQ?oc=5)
 - **60** 🇺🇸 📹 **Tampa boat house fire body found** — A man was found dead inside a boat during a destructive New Year's Eve residential fire in Tampa, Florida.
   - Angle: Man Found Dead Inside Boat During New Year's Eve Residential Fire in Tampa · Show: firefighters battling boat and house fire · Next: Medical examiner cause of death determination
-  - 2 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMihAFBVV95cUxQT1dxWWFiQWFoNVdfWkxnVkxnamhoSW5SN2FsYzZ4Wmd3ZkMxbzJOSXBOaEsxVnpyR0I0RmxWT2xlTk1sMEZSYVppWjItQklPQ0VWVS1JUUVoV2xvZTdscUZjV0w3a0tpN3lMZGhDdVRYNk8yd1lfcHgyZW40UXVtTUtGZUQ?oc=5)
+  - 2 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMihAFBVV95cUxQT1dxWWFiQWFoNVdfWkxnVkxnamhoSW5SN2FsYzZ4Wmd3ZkMxbzJOSXBOaEsxVnpyR0I0RmxWT2xlTk1sMEZSYVppWjItQklPQ0VWVS1JUUVoV2xvZTdscUZjV0w3a0tpN3lMZGhDdVRYNk8yd1lfcHgyZW40UXVtTUtGZUQ?oc=5)
 - **59** **Boat capsizing tragedy** — A boat capsized resulting in the deaths of four people, including three children.
   - Angle: Four dead, including three children, in boat capsizing tragedy · Show: rescue scene · Next: Official investigation report
   - 2 outlets · first report 7 h ago · [news](https://news.google.com/rss/articles/CBMipAFBVV95cUxORDlWV21wM3FBVThYNlFOUXFTN2steGdHYWdjWTdhQnhVTlpZcXd5dWhvWnpvNlJfdEFBZXB6Qm0ySV9pa2VVcU1fa21qbWs2S3FGNkFRQkYtOFFWTnhTRERmY0VZRXp3cVhLbG03NXE4N1dKaldlV1RPNEN4SGY2Z2E2RU9VYXVPQUh4RTBPUS14b1N5aFRZeWllek5iaUVtMjJtVw?oc=5)
@@ -23,7 +23,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 3 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdjRhb28zOHFzWXR6MDJsX2FDS184T1pRVEZDOUhEMHZabnVUQ2ZMNzBMNHBiVk83X2dpa0pzSkJ5ZlBWVG0tVUtFNlRFQ1JzTFdaVnYtT0NiZWpnYTJiWlowX1Fla3FTb0daOXU3Q3J5aTA5M0treWtZRmRCYXdhTkhRb3NEUGwwQ3J3REJpajhSSnNnMk9SZ2dLd3NWWHAtRDBIQmhJOG1vUTdULWRueFhLVnY3RGhlVUVJVWptdjXSAcABQVVfeXFMTWlhQUd0U0FXNDJXLTlEZzI3ckNJS05pZkJUOU9weS1hcFVBRkViMnEzNlUxU2RGM1pTQXZSNVZFQjBsVDNNNmVZaTNsMXV3Ri1aSWxubEROSDA5VUZhZDltNWNCVHRha3lsVktvWE44OXJjdEcwTWdPd0ZWVGRuOGdXc1ItNThEYkVPYTkzenZaNndNakhXUHRfSVB6RDItR3kyb3ZocWJldzNRMjNOVERjT2h1Y0VCWXI1c0loMFFr?oc=5)
 - **47** 📹 **Senegal Mauritania migrant boat sinking** — More than 100 migrants were feared dead after a boat carrying approximately 100 people sank off Senegal and Mauritania.
   - Angle: Dozens Missing and Feared Dead After Migrant Boat Sinks Off West Africa · Show: coast guard rescue operations · Next: Search and rescue updates
-  - 2 outlets · first report 32 h ago · [news](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNUzhZTmZCUHZRSnVqYzBCcWMtbVlucHNZZDJFdk5TQUl0NEFyMXBFVGtqVkU5bkR4OEhCUzZLc3luVm1sYzdKVFl5aDlqZmNsdUI4dDJJNTMzaHoyN2IxT0Nqd20xdkxYNUZJWjZBS2k2WjE3aDNNc2RGbWtBVFZVSEtZTFRJZHAtSjZvMWVqRDVDemU4cGhlRGdOcUxqT2I4VndQbmxzTldsUEU2Q1U3WHRnMnpVa2kyR0ItMzI0YXZxM29RTzROaA?oc=5)
+  - 2 outlets · first report 33 h ago · [news](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNUzhZTmZCUHZRSnVqYzBCcWMtbVlucHNZZDJFdk5TQUl0NEFyMXBFVGtqVkU5bkR4OEhCUzZLc3luVm1sYzdKVFl5aDlqZmNsdUI4dDJJNTMzaHoyN2IxT0Nqd20xdkxYNUZJWjZBS2k2WjE3aDNNc2RGbWtBVFZVSEtZTFRJZHAtSjZvMWVqRDVDemU4cGhlRGdOcUxqT2I4VndQbmxzTldsUEU2Q1U3WHRnMnpVa2kyR0ItMzI0YXZxM29RTzROaA?oc=5)
 - **47** 📹 **Tunisia migrant boat oil rig crash** — More than 25 people, including children, were feared drowned off Tunisia after a migrant boat struck an offshore oil platform.
   - Angle: At Least 25 Feared Drowned as Migrant Boat Hits Oil Platform Off Tunisia · Show: offshore oil rig and rescue vessels · Next: Search updates from humanitarian charities
   - 2 outlets · first report 38 h ago · [news](https://news.google.com/rss/articles/CBMijgFBVV95cUxOV08ybEVyemRMSm1MekFnOFZwUkdxQnhYYTZqUWJjZmppeF9qTnoyNmc1MnRtYW5RTDFvWURSb0RUOGpQQ0R1TTRWMThnTTBISnd4NTljQzJTcUVhenM3d1lDUTFHWFVEbW9xeGF2bUh0WHlONk9nVjlJcHNxX0F4UFhXQ1lhal9JMkhpdXBB?oc=5)

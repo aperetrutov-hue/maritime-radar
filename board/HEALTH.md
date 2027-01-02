@@ -1,4 +1,4 @@
-# News board — Sat 02 Jan 06:13 Vilnius
+# News board — Sat 02 Jan 06:42 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -11,7 +11,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 7 outlets · first report 34 h ago · [news](https://news.google.com/rss/articles/CBMiygFBVV95cUxQb0RKQTd3QXFmekJwb3lTWFN1YTNpczJZV1lmeDdDbnRLaGZ0cklUc0RfQ050LXZja05idWdTa2tjd0tSZ3pTRjd3WFVuMER4SDJ3dndtSjdSUnJodWRhdFVZVXNYelpNR21zR3NkU200ZEVxQWZzNHFDZGl1WENnT2R0WmM2U0o0ME12NEsxRHI0OV9Sc2M1bHUyaUtzNVFDcEl0Y0YxZGR5Q0RuaWdyN3d6dGh0bTJBclFFVTFCTjRGTEF2aU4yZVhR?oc=5)
 - **43** **Global measles outbreak** — The global measles outbreak has reached a death toll of 1,510, with three more children dying in the last 24 hours.
   - Angle: Measles outbreak death toll hits 1,510 as cases rise · Show: medical charts · Next: WHO health update
-  - 9 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBpblluOExROVNBOUJXTGhyNHJqZDhNZ0g1LWVzYUFQQjliT1Iwa1pTWW9IQnl0QkxTSUNaTnJvMGdnN0dVSi1MWS1JNVdYYzFsNExhZThLcHBVVGp1UXJ0OWtZWnlPUzlw?oc=5)
+  - 9 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBpblluOExROVNBOUJXTGhyNHJqZDhNZ0g1LWVzYUFQQjliT1Iwa1pTWW9IQnl0QkxTSUNaTnJvMGdnN0dVSi1MWS1JNVdYYzFsNExhZThLcHBVVGp1UXJ0OWtZWnlPUzlw?oc=5)
 - **41** 🇺🇸 **Arkansas bird flu outbreak** — Highly pathogenic avian influenza has been confirmed in Independence and Arkansas counties, impacting over 50,000 birds.
   - Angle: Highly pathogenic bird flu confirmed in two Arkansas counties · Show: poultry farm · Next: USDA containment report
   - 5 outlets · first report 34 h ago · [news](https://news.google.com/rss/articles/CBMiygFBVV95cUxQb0RKQTd3QXFmekJwb3lTWFN1YTNpczJZV1lmeDdDbnRLaGZ0cklUc0RfQ050LXZja05idWdTa2tjd0tSZ3pTRjd3WFVuMER4SDJ3dndtSjdSUnJodWRhdFVZVXNYelpNR21zR3NkU200ZEVxQWZzNHFDZGl1WENnT2R0WmM2U0o0ME12NEsxRHI0OV9Sc2M1bHUyaUtzNVFDcEl0Y0YxZGR5Q0RuaWdyN3d6dGh0bTJBclFFVTFCTjRGTEF2aU4yZVhR?oc=5)

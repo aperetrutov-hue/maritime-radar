@@ -1,5 +1,5 @@
 {
- "ai_calls": 65,
+ "ai_calls": 70,
  "alerts": [],
  "blocked": [
   {
@@ -420,13 +420,49 @@
    "story": "none",
    "title": "The 10 Best Ocean Cruises In Asia",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "drug-seizure-vessel",
+   "title": "5 suspected cigarette smugglers nabbed",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "drug-seizure-vessel",
+   "title": "PCG seizes 61 cartons of illicit tobacco abandoned on Davao Occidental shore",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "pune-tanker-collision",
+   "title": "At least 3 killed as exploding diesel tanker sets dhaba, shop, house, bus ablaze in Maharashtra's Kolhapu",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "jeju-tanker-spill",
+   "title": "Oil Hits Jeju Beach, Clumps Beneath Sand Despite Its Normal-Looking Surface",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "flood-rescue-incident",
+   "title": "Cars stall in floodwaters as storms soak Southern California",
+   "us": true
   }
  ],
  "morning_sent": false,
  "world_sent": [
   "jetblue-fort-lauderdale-emergency-landing",
   "manhattan-truck-explosion",
-  "nyc-truck-explosion"
+  "nyc-truck-explosion",
+  "nyc-east-village-truck-explosion"
  ],
  "yt_searches": 0
 }

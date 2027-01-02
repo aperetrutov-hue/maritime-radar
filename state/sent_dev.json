@@ -8981,5 +8981,29 @@
    "truck"
   ],
   "what": "Police have charged a man with reckless endangerment after determining the explosion was caused by him cooking inside the box truck."
+ },
+ {
+  "alts": [],
+  "at": "2027-01-02T04:42:36+00:00",
+  "id": [
+   "village",
+   "york"
+  ],
+  "key": "nyc-east-village-truck-explosion",
+  "kind": "event",
+  "niche": "ROAD",
+  "src": "first",
+  "tid": [
+   "village"
+  ],
+  "tk": [
+   "city",
+   "east",
+   "exploded",
+   "injured",
+   "least",
+   "truck"
+  ],
+  "what": "At least 8 people were injured after a box truck exploded in New York City's East Village."
  }
 ]
