@@ -1,5 +1,5 @@
 {
- "ai_calls": 47,
+ "ai_calls": 48,
  "alerts": [],
  "blocked": [
   {
@@ -256,6 +256,83 @@
    "story": "tourist-boat-sinking-waves",
    "title": "Pleasure boat sinks in Kalymnos",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "highway-accident",
+   "title": "Unconfirmed crash alert on Southwest Barnes Road, Portland OR",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "migrant-boat-landing",
+   "title": "Coast Guard interdicts 67 suspected aliens near San Diego",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "brazil-fishing-ship-sinks",
+   "title": "Soccer star's body was 'entangled in nets' as cause of death emerges",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "buzios-boat-accident",
+   "title": "Diogenes Drama: The Speedboat Pilot Accuses His Wife and Nanny",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "murray-river-boat-capsizing",
+   "title": "‘He had a big heart’: Mum’s emotional tribute to Jarman Impey",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 5,
+   "story": "local-medical-emergency",
+   "title": "Medical alarm triggered at Bakers Ferry Road SW, Atlanta GA",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 5,
+   "story": "local-medical-emergency",
+   "title": "Person fell and cut forehead, needs hospital transport, Atlanta GA",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "none",
+   "title": "Binfield Burst Sewage Pipe Sparks Major Tanker Operation",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "thornbury-collision",
+   "title": "Warwickshire Fatal Crash: Teenager Dies and Five Arrested",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "local-fire-accident",
+   "title": "2 killed in deadly New Year’s Day fire in Monetta",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "coast-guard-report",
+   "title": "261205-G-FK377-1214",
+   "us": true
   }
  ],
  "morning_sent": false,
