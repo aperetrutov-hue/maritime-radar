@@ -1,5 +1,5 @@
 {
- "ai_calls": 91,
+ "ai_calls": 92,
  "alerts": [],
  "blocked": [
   {
@@ -640,7 +640,7 @@
    "us": false
   }
  ],
- "morning_sent": false,
+ "morning_sent": true,
  "world_sent": [
   "jetblue-fort-lauderdale-emergency-landing",
   "manhattan-truck-explosion",
