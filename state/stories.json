@@ -764,7 +764,7 @@
   "yt": [
    {
     "channel": "SuperYacht & Marine News",
-    "hours": 127,
+    "hours": 128,
     "id": "zHxEZ4s9Vls",
     "published": "2026-12-27T22:00:15+00:00",
     "ratio": 27.9,
@@ -966,25 +966,25 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-31T20:13:38+00:00",
+  "brk_at": "2027-01-02T06:00:23+00:00",
   "brk_score": 95,
   "checked_old": null,
   "eff": 95,
   "first_seen": "2026-12-31T00:54:46+00:00",
   "headlines": [
-   "Late Santos goalkeeper's wife reveals painful details about the boat accident: \"I tried to save my son but I failed\"",
    "“I begged, I pleaded”: Widow of Santos goalkeeper speaks out after deadly boat tragedy",
    "After Búzios boat deaths, police and Navy examine rescue and safety",
    "Boat Operator Blames Diogenes Vinicius' Wife And Nanny For Accident, Witnesses Dispute His Claim",
    "Tragedy in Brazil: Santos declare 3-day mourning after goalkeeper Diogenes, 25, his baby son and mother d",
-   "Diogenes Drama: The Speedboat Pilot Accuses His Wife and Nanny"
+   "Diogenes Drama: The Speedboat Pilot Accuses His Wife and Nanny",
+   "Santos goalkeeper Diogenes and baby son among four killed in boat accident"
   ],
   "hot": "buzios-boat-accident",
-  "last_seen": "2027-01-02T02:26:44+00:00",
+  "last_seen": "2027-01-02T06:00:23+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRjlncC1KRjFxNEM0VllEeVNuNFBmbHFuZ0VrRW5UNXEybEk3dEdhVlpYcmdDMjYyeUNkOU1vc2QtNEJQckVHaTRvWnJtRWloWmk5RGtscHBZZkN3emZlXzBzdjdtQTFBRTlnanpsOHJuZHh4WW41MXNrTlljeGM2TGZCeXhyeEM3eERNU05YQWl5clRnN2tZVUtKRXhRMjBTclU0VXhn?oc=5",
-   "published": "2027-01-02T00:06:55+00:00",
-   "title": "After Búzios boat deaths, police and Navy examine rescue and safety"
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNGpveGNwMExVRk1VV0N2cnEySnp2bGZxVDdfTmNzTGh6Y1FWbVl0eS1ibGZxMk9teWpPOUNhUVk5b2dOWjZTWmJGQmg2cFRiV0ZyV09pZlBCcGpVUlFhLUhpemJUUmxqUl9KbDJZMGg1bWJaLUdwZHdkOW1kS1Q1bjlyU3JZZV9hV3NiSlMxSjEySWtEeUdzdDdLLUtaOWc?oc=5",
+   "published": "2027-01-02T05:00:00+00:00",
+   "title": "Santos goalkeeper Diogenes and baby son among four killed in boat accident"
   },
   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxON1kxYTk5akRjUHByczMxWDFjY3dVS2tUZm5SVW1tbVM5ZjE5WDhkZWhjOWw0ZXVtaDFtbi1XT3V3V1p1aDE4djkwRHhtWmswSTZodzdxRHE3NjVPZlZEQjhhZDlWMGpiQmJyNnBHRnhXZXVMcGVnWGFzZmFHeU4tblpvV2hBemo5bFRrbzFNenFMUQ?oc=5",
   "names": [
@@ -997,46 +997,6 @@
   ],
   "one_line": "Santos goalkeeper Diógenes Vinícius da Silva and three family members died in a tragic speedboat accident.",
   "recent": [
-   {
-    "published": "2027-01-01T15:00:03+00:00",
-    "source": "Daily Mail",
-    "trade": false
-   },
-   {
-    "published": "2027-01-01T15:28:57+00:00",
-    "source": "TMZ",
-    "trade": false
-   },
-   {
-    "published": "2027-01-01T15:29:37+00:00",
-    "source": "Fanatik",
-    "trade": false
-   },
-   {
-    "published": "2027-01-01T16:04:59+00:00",
-    "source": "The Spun",
-    "trade": false
-   },
-   {
-    "published": "2027-01-01T16:23:01+00:00",
-    "source": "www.dukagjini.com",
-    "trade": false
-   },
-   {
-    "published": "2027-01-01T16:48:25+00:00",
-    "source": "www.the-sun.com",
-    "trade": false
-   },
-   {
-    "published": "2027-01-01T17:22:00+00:00",
-    "source": "jadwallive.com",
-    "trade": false
-   },
-   {
-    "published": "2027-01-01T15:00:03+00:00",
-    "source": "Daily Mail",
-    "trade": false
-   },
    {
     "published": "2027-01-01T18:24:15+00:00",
     "source": "TheGrio",
@@ -1068,11 +1028,6 @@
     "trade": false
    },
    {
-    "published": "2027-01-01T17:59:26+00:00",
-    "source": "Elbotola",
-    "trade": false
-   },
-   {
     "published": "2027-01-01T20:00:00+00:00",
     "source": "Lente Desportiva",
     "trade": false
@@ -1088,19 +1043,13 @@
     "trade": false
    },
    {
-    "published": "2027-01-01T17:43:00+00:00",
-    "source": "The Times of India",
-    "trade": false
-   },
-   {
-    "published": "2027-01-01T17:49:02+00:00",
-    "source": "QS Quotidiano Sportivo",
+    "published": "2027-01-02T05:00:00+00:00",
+    "source": "https://novanews.co.za/",
     "trade": false
    }
   ],
   "score": 95,
   "sources": [
-   "USA Today",
    "TNX Africa",
    "GiveMeSport",
    "Blueprint Newspapers",
@@ -1139,7 +1088,8 @@
    "Lente Desportiva",
    "dukagjini.com",
    "BollywoodShaadis",
-   "QS Quotidiano Sportivo"
+   "QS Quotidiano Sportivo",
+   "https://novanews.co.za/"
   ],
   "started": "2026-12-30T02:09:00+00:00",
   "title": "Video Shows Soccer Star Diogenes Vinicius’ Boat Tilting About 20 Minutes Before Fatal Accident",
@@ -2260,12 +2210,12 @@
   "yt": [
    {
     "channel": "Cruise News Today",
-    "hours": 113,
+    "hours": 114,
     "id": "DKNC34FmJxQ",
     "published": "2026-12-28T12:00:21+00:00",
     "ratio": 1.6,
     "title": "Woman Goes Overboard From Princess Cruise Ship, Found Alive",
-    "views": 70781
+    "views": 70917
    }
   ]
  },
@@ -2473,12 +2423,12 @@
   "yt": [
    {
     "channel": "La Lido Loca",
-    "hours": 80,
+    "hours": 81,
     "id": "rthFjHFg244",
     "published": "2026-12-29T20:16:19+00:00",
     "ratio": 2.0,
     "title": "Paid $8,300 for a Cruise to Be Insulted by Crew?!",
-    "views": 181038
+    "views": 181210
    }
   ]
  },
@@ -3571,20 +3521,21 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2027-01-02T04:52:17+00:00",
+  "brk_at": "2027-01-02T06:00:23+00:00",
   "brk_score": 45,
   "eff": 39,
   "first_seen": "2026-12-31T17:28:36+00:00",
   "headlines": [
    "10 Fishermen Rescued from Bandits in the Sundarbans; Weapons and Boats Seized",
-   "Successfully rescued 16 fishermen in offshore fishing boat fire"
+   "Successfully rescued 16 fishermen in offshore fishing boat fire",
+   "Sixteen fishermen rescued from burning boat off Trường Sa"
   ],
   "hot": null,
-  "last_seen": "2027-01-02T04:52:17+00:00",
+  "last_seen": "2027-01-02T06:00:23+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVnFRR2lyeFRmV3JLU2xJSVdZQjVxcU5sLUJ0ZlBORVFOUS1RbS1JckhBelNFUDFkMHNqOEZ4Zjltd3p5SzgtOTlTNnJld2g0Z2d6ZHZEWndzOGMtV2RjQ2o3ZVhnSVdsOEREYllEb0ZYMmxqVUNoU3Q5Q2xBM3FGNmVqS01LX3gyV3RaWU9CZFFHd05XbngtaE1qc1VpNmpwUVE?oc=5",
-   "published": "2027-01-02T04:33:39+00:00",
-   "title": "Successfully rescued 16 fishermen in offshore fishing boat fire"
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVmYwVHJTNVJJWGh4R1B1TC1UTXl5c0Qwc2tRVzFPVGxfaW8wOXFhM0FaM1dZdXFhUnY4X29xalNvZy1fNklET2JzMnRlTzN4VXo1LVlIWktPcDUwc09zQU9ZbXR0bUFDR1h3enNhTWNIRlJmaWx0Qm5hbG1uMEpkRVd4VWpaUzdjU3JmV3hfR3I4dFhnTDNQX0ZHMjJ4eVpqNGZn?oc=5",
+   "published": "2027-01-02T05:41:00+00:00",
+   "title": "Sixteen fishermen rescued from burning boat off Trường Sa"
   },
   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVnFRR2lyeFRmV3JLU2xJSVdZQjVxcU5sLUJ0ZlBORVFOUS1RbS1JckhBelNFUDFkMHNqOEZ4Zjltd3p5SzgtOTlTNnJld2g0Z2d6ZHZEWndzOGMtV2RjQ2o3ZVhnSVdsOEREYllEb0ZYMmxqVUNoU3Q5Q2xBM3FGNmVqS01LX3gyV3RaWU9CZFFHd05XbngtaE1qc1VpNmpwUVE?oc=5",
   "names": [],
@@ -3594,12 +3545,18 @@
     "published": "2027-01-02T04:33:39+00:00",
     "source": "Laodong.vn",
     "trade": false
+   },
+   {
+    "published": "2027-01-02T05:41:00+00:00",
+    "source": "vietnamnews.vn",
+    "trade": false
    }
   ],
   "score": 45,
   "sources": [
    "The daily morning glory",
-   "Laodong.vn"
+   "Laodong.vn",
+   "vietnamnews.vn"
   ],
   "title": "Successfully rescued 16 fishermen in offshore fishing boat fire",
   "topic": "Fishermen rescue",
@@ -7222,19 +7179,19 @@
   "eff": 100,
   "first_seen": "2026-12-28T21:38:16+00:00",
   "headlines": [
-   "'Remarkable man': Mentor's beautiful Impey tribute as police probe into tragedy eyes boat issue",
    "Twist in investigation into Impey’s death",
    "'We will support him': club's pledge to injured groom after fatal boat crash",
    "Victorian Marine Investigation Unit to head Impey inquiry",
    "Change revealed in Jarman Impey boating incident investigation",
-   "‘He had a big heart’: Mum’s emotional tribute to Jarman Impey"
+   "‘He had a big heart’: Mum’s emotional tribute to Jarman Impey",
+   "‘Amazingly brave’: Friends rally around Impey’s widow after star Hawk’s tragic death"
   ],
   "hot": "murray-river-boat-capsizing",
-  "last_seen": "2027-01-02T02:26:44+00:00",
+  "last_seen": "2027-01-02T06:00:23+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOLTN3RVJ2M29haWxXa29uMWhpY2c4ZUhSMHRCeENweUVoYkhBdzRLN1JFQUo3QTA5cHBYSmZtTEZSNldjREUzRzJvOER0RmJMUkE1dVZ0UGQzWWNpNlltdlllQmpKZndKS0lOMjVpMk9nNVZYSDY5dW9iVXBFMHo2b3JhTjlFN0J5a1ZENnVvMmxJeTJndXZGekF6YmRidw?oc=5",
-   "published": "2027-01-01T22:25:29+00:00",
-   "title": "Change revealed in Jarman Impey boating incident investigation"
+   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQS09Gam5vODd3Y2NhdE5CelJjeW9ybmRhdnU4TFB0TmNnVHY5MG9xRlVDNUh4Nno4QTlJS1R4cHJLSnI3b3FIOWF2Q1Iwdlp4YTBGVDliZDNCb094NjJvejdHbXJZYl9WVnlBcGZUUVdXcW4wSDZ3T0Npb25rcW80UkV4X1J5RmJFa0dicndacWp5TVlySEgxS0lmWEh5ZVA4MUE3Z2FDYWxuekFWUmtVUncxd0pRRWVUemdXc1g3aVcyYnF3WkRYLW0wOWVzR29pbnZ1OHdGSmhvZEZRS1BldlMwdWxjN29GMTl1WVEzUnVOZC1Gcm8wVXI4TQ?oc=5",
+   "published": "2027-01-02T05:35:50+00:00",
+   "title": "‘Amazingly brave’: Friends rally around Impey’s widow after star Hawk’s tragic death"
   },
   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQS05pdVU2VUZnS3ZERzdmTWJmbGxjc1dfMWpDU3FicDd3UERidFRUbzJVcC1odHppMTFxZExrM1VBVEJrbnU2bDBoOTh5WjBkUkhQWG55Q1NEcmR2ZU1qZlNoTHA1UWx2M0djWkdwQWFqNnZpb21qU1lLbHp1ZHRpZ1pIY283TkhLRy15NE8wTWdvNjZNZTBlMjhZTnAydm1qSVpMTXNEemJRSm5NR1hNQUN2aUFrT0RFdjU5SVRSMHU?oc=5",
   "names": [
@@ -7271,6 +7228,11 @@
    {
     "published": "2027-01-01T22:25:29+00:00",
     "source": "Zero Hanger",
+    "trade": false
+   },
+   {
+    "published": "2027-01-02T05:35:50+00:00",
+    "source": "Herald Sun",
     "trade": false
    }
   ],
@@ -7607,20 +7569,20 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2027-01-02T02:26:44+00:00",
+  "brk_at": "2027-01-02T06:00:23+00:00",
   "brk_score": 50,
   "eff": 50,
   "first_seen": "2026-12-25T18:08:07+00:00",
   "headlines": [
-   "Roblox: Attack on Titan Revolution Redeem Codes – January 2027",
    "So Ji-sub Earns First SBS Grand Prize for \"Agent Kim Reactivated\" at 2026 Drama Awards",
    "Tom Pidcock stuns with incredible sub-15-minute 5km run to end 2026 in Girona",
    "Titan Quest II 1.0: 19 Jan 2027, PS5 S$76.90",
    "ICC Men's T20 World Cup Asia Sub Regional Qualifier A 2026 Points Table",
-   "Tom Pidcock Runs Sub 15 Minute 5K in Girona"
+   "Tom Pidcock Runs Sub 15 Minute 5K in Girona",
+   "At least 6 killed in Brussels building fire"
   ],
   "hot": null,
-  "last_seen": "2027-01-02T05:50:30+00:00",
+  "last_seen": "2027-01-02T06:00:23+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0taW00YjJNSmVBczkzMWQ1cWtWOV82TmxEdm9LZ21zdnllLWhtQjg2OTR1R01OQTlxYTd5MHVCcDdlbHlRUmFHaFpBb2Q5R1BkRjA5OUlkek0xa05yOEVSUl8wc2pnUENwclBNOFRvUEljVlI2U012VEtsdHY?oc=5",
    "published": "2027-01-02T03:59:52+00:00",
@@ -7671,11 +7633,15 @@
     "published": "2027-01-01T19:33:16+00:00",
     "source": "MMO Culture",
     "trade": false
+   },
+   {
+    "published": "2027-01-01T22:29:58+00:00",
+    "source": "Washington Times",
+    "trade": false
    }
   ],
   "score": 50,
   "sources": [
-   "The Maritime Executive",
    "OnlineKhabar English News",
    "LOOSE CANNON | Peter Swanson",
    "Loose Cannon",
@@ -7714,7 +7680,8 @@
    "CyclingUpToDate.com",
    "GameTrader.SG",
    "Cricbuzz",
-   "Demokratis.co.id"
+   "Demokratis.co.id",
+   "Washington Times"
   ],
   "title": "Pirate group seizes fishing dhow off Somalia in new threat for shipping",
   "topic": "Warhammer game news",
@@ -11591,30 +11558,30 @@
   "yt": [
    {
     "channel": "Unreal Zone",
-    "hours": 111,
+    "hours": 112,
     "id": "RqQgmBfKF40",
     "published": "2026-12-28T13:59:58+00:00",
     "ratio": 2.6,
     "title": "Idiots in Boats Caught on Camera | Ep. 41 (Best of 2026)",
-    "views": 205990
+    "views": 206253
    },
    {
     "channel": "Unreal Zone",
-    "hours": 231,
+    "hours": 232,
     "id": "jYRAL80mxBM",
     "published": "2026-12-23T14:00:02+00:00",
     "ratio": 2.6,
     "title": "Boat Ramp Fails Caught on Camera | Ep. 1 (Best of 2026)",
-    "views": 201885
+    "views": 202543
    },
    {
     "channel": "Unreal Zone",
-    "hours": 135,
+    "hours": 136,
     "id": "X8qvuvQkKdo",
     "published": "2026-12-27T14:00:05+00:00",
     "ratio": 1.7,
     "title": "Idiots in Boats Caught on Camera | Ep. 40 (Best of 2026)",
-    "views": 132766
+    "views": 132925
    }
   ]
  },
@@ -11657,12 +11624,12 @@
   "yt": [
    {
     "channel": "The Shiplife ",
-    "hours": 195,
+    "hours": 196,
     "id": "NWgTQuU64BA",
     "published": "2026-12-25T01:37:43+00:00",
     "ratio": 2.3,
     "title": "Reckless Cruise Passengers Don’t Care About Getting Banned ",
-    "views": 146922
+    "views": 146975
    }
   ]
  },

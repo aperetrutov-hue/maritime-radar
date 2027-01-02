@@ -1,5 +1,5 @@
 {
- "ai_calls": 82,
+ "ai_calls": 83,
  "alerts": [],
  "blocked": [
   {
@@ -589,6 +589,34 @@
    "story": "msc-seascape-homicide-galveston",
    "title": "Man in custody in connection with woman's death on MSC Seascape ship, officials confirm",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "fishermen-rescue-bandits",
+   "title": "Sixteen fishermen rescued from burning boat off Trường Sa",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "buzios-boat-accident",
+   "title": "Santos goalkeeper Diogenes and baby son among four killed in boat accident",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "murray-river-boat-capsizing",
+   "title": "‘Amazingly brave’: Friends rally around Impey’s widow after star Hawk’s tragic death",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "none",
+   "title": "At least 6 killed in Brussels building fire",
+   "us": false
   }
  ],
  "morning_sent": false,
