@@ -1,5 +1,5 @@
 {
- "ai_calls": 113,
+ "ai_calls": 117,
  "alerts": [],
  "blocked": [
   {
@@ -863,6 +863,27 @@
    "story": "hydromover-sinking-singapore",
    "title": "Electric harbour craft sinks after making contact with bunker barge in S’pore; no injuries reported",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "local-fire-accident",
+   "title": "House fire reported on Bells Ferry Road, Marietta GA",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 5,
+   "story": "local-medical-emergency",
+   "title": "Welfare check after 911 call from child caller, Rome GA",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "flood-rescue-incident",
+   "title": "Intense flooding of Escondido creek",
+   "us": true
   }
  ],
  "morning_sent": true,

@@ -3540,21 +3540,22 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2027-01-02T03:05:44+00:00",
+  "brk_at": "2027-01-02T09:13:42+00:00",
   "brk_score": 45,
   "eff": 45,
   "first_seen": "2026-12-31T16:20:33+00:00",
   "headlines": [
    "Woman And Friends Spot Something Struggling In Floodwaters During Fishing Trip Before Stepping In",
    "Woman hoisted to safety from raging floodwater",
-   "Cars stall in floodwaters as storms soak Southern California"
+   "Cars stall in floodwaters as storms soak Southern California",
+   "Intense flooding of Escondido creek"
   ],
   "hot": null,
-  "last_seen": "2027-01-02T04:42:36+00:00",
+  "last_seen": "2027-01-02T09:13:42+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZlA4NVA2ZTVpN3FPSkJsQmp1UXFiaHJocnV6Sk9GLWRoMjFOaDNScVFmU1RMck43c0dMQkN3SnVxQmtBX2QwWkUzZHliZTZYWmJaLVZrR3RISHNjcXdCNW1BMzFPRFd3S3NYZnFMVFhEbnJGTGY4LTN5dnkybzBPM09Ya3g3azEtY1VFRk1UeW1sQU56VDkwdTZvZFJwX3RPOVI4UzJWS1VSREE?oc=5",
-   "published": "2027-01-02T00:39:33+00:00",
-   "title": "Woman hoisted to safety from raging floodwater"
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeEFIY1VRYjc2dkxOSENjSjdtMmVRSHZ3Z3ZBcG9wblMtQ2p3ZGdpb3c5TzRZSzlRcGtzczdSd3N0cl9UOEc3aXZVc3ZDNk9pWDBJdy10bE1OWld0SkY1Q0ktWGVWZm9HZzlLZTNKNHFpeUpRTjBQZ2ZSanhlMzVfOUs5N0MyWHlJSEFjNjBBdnViaVcwVllkY3A2SkNDSTZU?oc=5",
+   "published": "2027-01-02T01:06:30+00:00",
+   "title": "Intense flooding of Escondido creek"
   },
   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZlA4NVA2ZTVpN3FPSkJsQmp1UXFiaHJocnV6Sk9GLWRoMjFOaDNScVFmU1RMck43c0dMQkN3SnVxQmtBX2QwWkUzZHliZTZYWmJaLVZrR3RISHNjcXdCNW1BMzFPRFd3S3NYZnFMVFhEbnJGTGY4LTN5dnkybzBPM09Ya3g3azEtY1VFRk1UeW1sQU56VDkwdTZvZFJwX3RPOVI4UzJWS1VSREE?oc=5",
   "names": [],
@@ -3562,6 +3563,11 @@
   "recent": [
    {
     "published": "2027-01-02T00:39:33+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   },
+   {
+    "published": "2027-01-02T01:06:30+00:00",
     "source": "NewsBreak: Local News & Alerts",
     "trade": false
    }
@@ -5995,15 +6001,15 @@
   "eff": 65,
   "first_seen": "2026-12-27T10:38:15+00:00",
   "headlines": [
-   "Nor'easter Sends Massive Tree Crashing Into Maryland Home, Trapping Three Inside",
    "Dog dies in Lenoir City house fire on New Year’s Eve, fire department says",
    "2 killed in deadly New Year’s Day fire in Monetta",
    "Box truck explodes in NYC",
    "Scene video: Huntsville Fire & Rescue at Marguerite Dr. fire",
-   "Active fire alarm at hospital under investigation, Sandy Springs GA"
+   "Active fire alarm at hospital under investigation, Sandy Springs GA",
+   "House fire reported on Bells Ferry Road, Marietta GA"
   ],
   "hot": null,
-  "last_seen": "2027-01-02T06:58:04+00:00",
+  "last_seen": "2027-01-02T09:13:42+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZFJPLW1WMlBPTEw2OTZ5dTRDX2R5SXJlTzZCOTVRWFFZUndXUnZSLXFtUlRWd0pXWXJTRmRFM1A2aGNfUlFDT0ItN3BnTXZfazBiUWhmQWo2cFZibEtDaUpNV0ZDUUFKTXoxNTFfREZNbDQ3VkRfajNVZUtUZmVoLVRaZy0?oc=5",
    "published": "2027-01-02T04:05:25+00:00",
@@ -6020,11 +6026,6 @@
    },
    {
     "published": "2027-01-02T04:05:25+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   },
-   {
-    "published": "2027-01-01T20:45:01+00:00",
     "source": "NewsBreak: Local News & Alerts",
     "trade": false
    }
@@ -6117,15 +6118,15 @@
   "eff": 45,
   "first_seen": "2026-12-23T02:21:02+00:00",
   "headlines": [
-   "27-year-old patient unresponsive near Atlanta, Atlanta GA",
    "Patient with breathing difficulty requests hospital transport, Atlanta GA",
    "Lagos Records 11 Emergency Calls in First Hours of 2027",
    "Medical alarm triggered at Bakers Ferry Road SW, Atlanta GA",
    "Person fell and cut forehead, needs hospital transport, Atlanta GA",
-   "Woman with breathing difficulty and low oxygen near Southwest Allen Street, Portland OR"
+   "Woman with breathing difficulty and low oxygen near Southwest Allen Street, Portland OR",
+   "Welfare check after 911 call from child caller, Rome GA"
   ],
   "hot": null,
-  "last_seen": "2027-01-02T08:15:52+00:00",
+  "last_seen": "2027-01-02T09:13:42+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQR284LWNXSUE1Rmk5YWs3TFUtMTA5ZWY0TGt6RHR1a21hSTNfN0U2Sk9ZSkFlZWE2LXAxengwdHpodC0zdndPa3RYa0xUUTNlaGVDYXFUaFVQcU1vYmI5Tm1nSFJ0eUtZQWNNZEtveGFWQlpQb3J2WlFsamRwVVN0OWpKMERRcDJOZXZWUFZMMWFQZS1LLTBybkVJd1RyamxiOFNaZ1J1U0dCczY5Z0lSTHp5V2xFSmc3UDFpT29fNUQ4QnBUVU11Nk56cExYR2tBUk1qcTZvT2lDeUk2eFpmSjZpMA?oc=5",
    "published": "2027-01-02T07:03:50+00:00",
