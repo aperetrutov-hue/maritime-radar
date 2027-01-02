@@ -1,5 +1,5 @@
 {
- "ai_calls": 61,
+ "ai_calls": 65,
  "alerts": [],
  "blocked": [
   {
@@ -21,6 +21,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Iran says 7 oil tankers hit mines, caught fire in Strait of Hormuz"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "BREAKING: Iran sends BARRAGE of missiles into Israel in response to strikes"
   }
  ],
  "items": [
