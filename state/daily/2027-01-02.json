@@ -1,5 +1,5 @@
 {
- "ai_calls": 153,
+ "ai_calls": 159,
  "alerts": [],
  "blocked": [
   {
@@ -96,6 +96,11 @@
    "conf": 100,
    "reason": "Military strike on Iran involving US weaponry.",
    "title": "Axios: US uses bomb dubbed “mother of all bombs” in strike on Iran"
+  },
+  {
+   "conf": 90,
+   "reason": "Ongoing regional conflict in Iraq involving military activity.",
+   "title": "Explosions heard in Iraqi capital Baghdad"
   }
  ],
  "items": [
@@ -1190,6 +1195,20 @@
    "story": "titanic-historical-reference",
    "title": "‘Ghostbusters II’ Fans Spotted Another Titanic Connection",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "jeju-tanker-spill",
+   "title": "South Korea steps up Jeju oil spill response and worker-safety checks",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "jeju-tanker-spill",
+   "title": "Jeju Oil Spill Unlike Taean as Toxicity Concerns and Resentment Toward Fishing Cooperatives Slow Public Participation",
+   "us": false
   }
  ],
  "morning_sent": true,

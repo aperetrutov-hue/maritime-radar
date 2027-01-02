@@ -2462,54 +2462,6 @@
   "topic": "Cruise ship theft",
   "us": true
  },
- "cruise-ship-comparison": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -32,
-  "first_seen": "2026-12-24T14:19:36+00:00",
-  "headlines": [
-   "I sailed on Royal Caribbean's oldest megaship. I was surprised by how it compares to its newest ships",
-   "Trip Log Day 3: 14-Night Panama Canal Cruise on Disney Magic – Cabo San Lucas – November 8, 2026",
-   "Carnival Sunshine Completes 30 Years of Service",
-   "MSC Fantasia Kicks Off Season in the Canaries After Drydock"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-26T12:59:55+00:00",
-  "latest": {
-   "link": "https://cruiseindustrynews.com/cruise-news/2026/12/msc-fantasia-kicks-off-season-in-the-canaries-after-drydock/",
-   "published": "2026-12-26T12:20:46+00:00",
-   "title": "MSC Fantasia Kicks Off Season in the Canaries After Drydock"
-  },
-  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSEpUZkdBbk1wUmxZU1pvcDFWcHNUMTM5QnE5eTJxdUpoTDNNTU5oZFl0Qk51UHRiZjlWclY4bkstZzNyZ0FfMVowMmZQUWE0djBuc0ZtZ2VKVGt3M1JxZzN6RVF4ekpJM3V3OVZjMmNpZ0luSmVsSUZjUElodURaWGNpeUY5XzgxNlduaXZxaXlxYUkzc3hDRXhBdVJERU0?oc=5",
-  "names": [
-   "Disney Magic",
-   "Carnival Sunshine",
-   "MSC Fantasia"
-  ],
-  "one_line": "A travel blogger compares the experience on Royal Caribbean's oldest megaship to its modern fleet.",
-  "recent": [
-   {
-    "published": "2026-12-26T11:19:01+00:00",
-    "source": "Cruise Industry News",
-    "trade": true
-   },
-   {
-    "published": "2026-12-26T12:20:46+00:00",
-    "source": "Cruise Industry News",
-    "trade": true
-   }
-  ],
-  "score": 30,
-  "sources": [
-   "Royal Caribbean Blog",
-   "The Disney Cruise Line Blog",
-   "Cruise Industry News"
-  ],
-  "title": "I sailed on Royal Caribbean's oldest megaship. I was surprised by how it compares to its newest ships",
-  "topic": "Cruise ship review",
-  "us": true
- },
  "cruise-ship-new-year-gathering": {
   "alerted": null,
   "big_sent": false,
@@ -4999,19 +4951,19 @@
   "eff": 65,
   "first_seen": "2026-12-30T12:23:29+00:00",
   "headlines": [
-   "Jeju Oil Spill Cleanup Zone Expands From Gujwa-eup to Seongsan-eup in Seogwipo",
-   "Oil Hits Jeju Beach, Clumps Beneath Sand Despite Its Normal-Looking Surface",
    "Singer Kim Jang-hoon joins Jeju oil spill cleanup, pledges 200 lunches for volunteers",
    "Han Jun-ho Heads to Oil Spill-Hit Jeju on First Field Visit of New Year, Says 'Will Spare No Support'",
    "Oil Spill Damage Spreads to Eastern Jeju, 21 Village Fishing Grounds and 3,544 Hectares Polluted",
-   "Oil Reaches 21 Jeju Fishing Grounds: Disaster Aid Weighed Before Shipowner Compensation"
+   "Oil Reaches 21 Jeju Fishing Grounds: Disaster Aid Weighed Before Shipowner Compensation",
+   "South Korea steps up Jeju oil spill response and worker-safety checks",
+   "Jeju Oil Spill Unlike Taean as Toxicity Concerns and Resentment Toward Fishing Cooperatives Slow Public Participation"
   ],
   "hot": null,
-  "last_seen": "2027-01-02T10:40:35+00:00",
+  "last_seen": "2027-01-02T13:06:03+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBsTVpaQWRZZzJ1c2JNRmE4ZWcySEhDSTlsN2x4dnNEeXlCalRPZmZycG9tZWw3eTNzWGJNM2txdDZqczF2Z01va3A3T0FxaVVSQ25QTG5VTWU?oc=5",
-   "published": "2027-01-02T10:01:46+00:00",
-   "title": "Oil Reaches 21 Jeju Fishing Grounds: Disaster Aid Weighed Before Shipowner Compensation"
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTHZFWW5pSjFpaGlkbmtjNFEwR2FZMU5fV2J2ZzF0SHl0aXcybUVKWnp6Vmx1Vml4d3BTTUhuemhGbjZqN2gyLTM0Nm5ueFBUVXh5RWJ5S2RxanppZlQ3NHMxOEJkS0hLU3h4ZWlCem1jQ01wenNMQ09aVld3ZnZGdHQ3UXhmajJqcndBUFpjZmlLWGdlOXg5enJ0ZVVUUHlk?oc=5",
+   "published": "2027-01-02T12:46:03+00:00",
+   "title": "South Korea steps up Jeju oil spill response and worker-safety checks"
   },
   "link": "https://www.marineinsight.com/jeju-oil-spill-washes-ashore-tanker-collision/?utm_source=rss&utm_medium=rss&utm_campaign=jeju-oil-spill-washes-ashore-tanker-collision",
   "names": [
@@ -5021,11 +4973,6 @@
   ],
   "one_line": "Oil from a recent tanker collision has reached the shores of Jeju Island, triggering a massive multi-agency cleanup operation.",
   "recent": [
-   {
-    "published": "2027-01-02T00:39:55+00:00",
-    "source": "뉴스1",
-    "trade": false
-   },
    {
     "published": "2027-01-02T04:26:13+00:00",
     "source": "뉴스1",
@@ -5044,6 +4991,16 @@
    {
     "published": "2027-01-02T10:01:46+00:00",
     "source": "파이낸셜뉴스",
+    "trade": false
+   },
+   {
+    "published": "2027-01-02T12:46:03+00:00",
+    "source": "London Daily News",
+    "trade": false
+   },
+   {
+    "published": "2027-01-02T11:57:09+00:00",
+    "source": "아시아경제",
     "trade": false
    }
   ],
@@ -5064,7 +5021,8 @@
    "재경일보",
    "Chosunbiz",
    "www.diarypoint.com",
-   "국민일보"
+   "국민일보",
+   "London Daily News"
   ],
   "title": "Oil From South Korean Tanker Collision Washes Ashore On Jeju Island Four Days After The Accident",
   "topic": "tanker oil spill",

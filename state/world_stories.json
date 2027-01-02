@@ -3547,9 +3547,9 @@
   "first_seen": "2027-01-01T19:01:28+00:00",
   "fresh": true,
   "last_dev": "2027-01-01T16:55:00+00:00",
-  "last_seen": "2027-01-02T11:38:47+00:00",
+  "last_seen": "2027-01-02T13:06:03+00:00",
   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUElWRDFFbDg2S2NYTHV1Q1dYV3Q0OFpYZFkwMkxVQlhDRWt6ck13Qkp3cjVIQnVUQ1A5UjUwVGM2MUp1MXY1MzVadENoSWtKU1FhaUdaNnM5NVZDZUJyZUdQdEo4d1JZalpCVWdWemRoLWFXdlNad1Q0c2Y5cTVycGFzaVA?oc=5",
-  "niche": "CELEB",
+  "niche": "SPORTS",
   "one_line": "Brazilian soccer star Arthur Sales has died at age 24 following a head injury sustained during a training collision.",
   "outlets": [
    "AOL.co.uk",
@@ -3580,7 +3580,7 @@
   "topic": "Death of Arthur Sales",
   "us": 1,
   "visual": 1,
-  "visual_what": "photos",
+  "visual_what": "photos of player",
   "war": false
  },
  "asansol-chinakuri-coal-mine-blast": {
@@ -4605,7 +4605,7 @@
    "NewsBytes",
    "WION"
   ],
-  "pot": 48,
+  "pot": 44,
   "proven": false,
   "sent": null,
   "size": 4,
@@ -6622,18 +6622,18 @@
   "war": false
  },
  "bengal-mine-disaster": {
-  "angle": "Dewatering efforts continue at Bengal mine disaster site",
+  "angle": "19 feared trapped as dewatering continues at Bengal mine",
   "event": true,
   "first": "2026-12-28T11:32:13+00:00",
   "first_seen": "2026-12-29T02:50:36+00:00",
   "fresh": true,
   "last_dev": "2027-01-02T08:06:11+00:00",
-  "last_seen": "2027-01-02T11:38:47+00:00",
+  "last_seen": "2027-01-02T13:06:03+00:00",
   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUThYcTFfY1owLVJDQndNY0Y4cDFNdnd1NXFnMl80anFBMHVNTUF2WTBhemdoTVBRazQzNDIyMk9OU3ZhZ0tJOHFzbzFNdUhBWF9TTFA4ZXgxMVlSZl8wWjJ5ZGRlSmlPVEpPMlFpclNrRkJhT3RNaUVzeFg3a0JQWExKd2g5aUY1MGRzMHJPLXVjcmFKZXpHN0g5YXRIaWZ5TVR1N1QxVXFfRVB4UnZpZGpR0gG2AUFVX3lxTE5xcVVQSmZPZzljcU1aR2NyWHRzdlVwaXZWak01Y2xlZmdkVktMbzNfMms4QjY1UHNGRVAtbERDaUdoY19fQ1hQakZsd0pkd0JFSXVWVnZtcS1HWmVxR3JSUUN3UVRJUFVxLWFaX194cWVqdGN5UjVlUmxhZGZuaUUzZW53bko1ZUtuemx1UkU0ekd2eGNMeWE1WmZ1MnlqUlBQSzNnMVJta29jYjlpVmdmVDJ3cHp3?oc=5",
   "next": "recovery of trapped miners",
   "next_date": "2027-01-04",
   "niche": "ENG",
-  "one_line": "Rescue teams are continuing dewatering operations at a Bengal mine where 19 people remain trapped following a blast.",
+  "one_line": "Dewatering efforts continue at a Bengal mine disaster site where 19 people remain trapped.",
   "outlets": [
    "Deccan Herald",
    "FlipItMoney",
@@ -6656,7 +6656,7 @@
   "topic": "Bengal mine rescue",
   "us": 0,
   "visual": 2,
-  "visual_what": "rescue site",
+  "visual_what": "dewatering rescue footage",
   "war": false
  },
  "benita-ndoms-death": {
@@ -8718,7 +8718,7 @@
    "The CW Columbus",
    "WSYX"
   ],
-  "pot": 52,
+  "pot": 48,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -10283,29 +10283,28 @@
   "visual_what": "storm and tornado footage",
   "war": false,
   "yt_best": {
-   "channel": "KTLA 5",
-   "comp": false,
-   "hours": 3.7,
-   "title": "Southern California storm: Heavy rain, tornado threat on New Year's Day",
-   "vid": "xwn4ipME-nk",
-   "views": 128710,
-   "vph": 35030,
-   "x": 67
+   "channel": "Tornado Paigeyy🌪️",
+   "hours": 11.2,
+   "title": "High Risk Flash Flooding California | Southern California Flooding | Live Storm Chase",
+   "vid": "dtbFUEevnC4",
+   "views": 447775,
+   "vph": 39903,
+   "x": 0
   },
   "ytc": {
    "best": {
-    "channel": "Storm Chaser Brandon Copic",
-    "hours": 8.4,
-    "title": "🔴LIVE – California Blizzard Coverage - I-80 CLOSED at Donner Summit",
-    "vid": "cMvfatlnJCE",
-    "views": 1235180,
-    "vph": 147749
+    "channel": "Tornado Paigeyy🌪️",
+    "hours": 11.2,
+    "title": "High Risk Flash Flooding California | Southern California Flooding | Live Storm Chase",
+    "vid": "dtbFUEevnC4",
+    "views": 447775,
+    "vph": 39903
    },
-   "best_vph": 147749,
-   "footage": false,
+   "best_vph": 39903,
+   "footage": true,
    "n": 9
   },
-  "ytc_at": "2027-01-01T11:45:46+00:00"
+  "ytc_at": "2027-01-02T13:06:03+00:00"
  },
  "california-tornado-warnings": {
   "angle": "Tornado warnings issued across Southern California as storm intensifies",
@@ -10568,18 +10567,18 @@
   "ytc_at": "2026-12-28T15:36:54+00:00"
  },
  "california-winter-storm-2027": {
-  "angle": "California storm causes levee failures and mass power outages",
+  "angle": "Powerful storm batters California, causing levee failures and mass power outages",
   "event": true,
   "first": "2026-12-31T07:00:00+00:00",
   "first_seen": "2027-01-01T04:00:45+00:00",
   "fresh": true,
   "last_dev": "2027-01-02T08:06:11+00:00",
-  "last_seen": "2027-01-02T11:38:47+00:00",
-  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYXVaOUdQMTRBOVhRaE5scHVvbFlsN3dfTEljdTR3TUhYLU1XVUVqd0JCX3o2cXhDWnNlNkFsMnhiVk1fQmRLTUxhZ2RaeU40b1czRGNGNV9rbUczWmlEOWJQdWRMVGpRRm9sZEdUVWZJVzlfMWNIVlNhb1dSUDdEWDdnbzc4aVhLRTBsQ2xKRHF0MnNOb3dpUHE5bWlBNnd6VlZaMVJpS0JjX3JHclpNZVlxdEM?oc=5",
-  "next": "Storm landfall update",
-  "next_date": "2027-01-03",
+  "last_seen": "2027-01-02T13:06:03+00:00",
+  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVFczSm04RV9LcXB6YV91LTFBenR2UW1sd2p5Uno2aTd6bVB5cVhNX21uRUdmOTRBM1JVc2ZTSl9MMUF3YzFlRHRpRnhpdVFBakJYYkpabmNFY2ExSWYyRFZEbXIxSElnTDJvbjllRU5NNXFiUnNWYmhRSGF5Q0xVN01TTQ?oc=5",
+  "next": "Storm dissipation",
+  "next_date": "2027-01-05",
   "niche": "WEATHER",
-  "one_line": "A powerful atmospheric river storm has caused levee failures, mobile home destruction, and widespread power outages across Southern California.",
+  "one_line": "A severe winter storm in California has caused levee failures, flash flooding, and power outages for tens of thousands of residents.",
   "outlets": [
    "13WMAZ",
    "ABC News - Breaking News, Latest News and Videos",
@@ -10621,12 +10620,12 @@
   "sent": null,
   "size": 9,
   "title": "Tens of thousands left without power as extremely dangerous storm batters California",
-  "topic": "California atmospheric river storm",
+  "topic": "California winter storm",
   "trend": "tornado watch",
   "trend_traffic": 10000,
   "us": 2,
   "visual": 3,
-  "visual_what": "flooding and storm damage",
+  "visual_what": "flooding and rescues",
   "war": false,
   "yt_best": {
    "channel": "ABC7",
@@ -10640,18 +10639,18 @@
   },
   "ytc": {
    "best": {
-    "channel": "Storm Chaser Brandon Copic",
-    "hours": 5.9,
-    "title": "🔴LIVE – California Blizzard Coverage - I-80 CLOSED at Donner Summit",
-    "vid": "cMvfatlnJCE",
-    "views": 1232765,
-    "vph": 207610
+    "channel": "Max Velocity - Severe Weather Center",
+    "hours": 11.6,
+    "title": "🔴 BREAKING FLASH FLOOD DISASTER IN CALIFORNIA & TORNADOES, WINTER STORM With LIVE Storm Chasers...",
+    "vid": "6hAnoQYsH88",
+    "views": 1411257,
+    "vph": 121147
    },
-   "best_vph": 207610,
+   "best_vph": 121147,
    "footage": false,
-   "n": 9
+   "n": 5
   },
-  "ytc_at": "2027-01-01T09:20:27+00:00"
+  "ytc_at": "2027-01-02T13:06:03+00:00"
  },
  "california-winter-storm-blizzard": {
   "angle": "10 feet of snow forecasted as blizzard hits Sierra Nevada",
@@ -10846,7 +10845,7 @@
    "Africanews",
    "NewVision.co.ug"
   ],
-  "pot": 36,
+  "pot": 32,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -14933,7 +14932,7 @@
    "KPBS",
    "NBC 7 San Diego"
   ],
-  "pot": 27,
+  "pot": 23,
   "proven": false,
   "sent": null,
   "size": 4,
@@ -14988,7 +14987,7 @@
    "Action Network",
    "USA Today"
   ],
-  "pot": 25,
+  "pot": 21,
   "proven": false,
   "sent": null,
   "size": 3,
@@ -15142,21 +15141,24 @@
   "ytc_at": "2027-01-01T14:39:48+00:00"
  },
  "comoros-boat-capsizing": {
-  "angle": "Migrant boat capsizes off Comoros, leaving at least 17 missing",
+  "angle": "4 dead, 14 missing after migrant boat capsizes off Comoros",
   "event": true,
   "first": "2027-01-01T22:04:41+00:00",
   "first_seen": "2027-01-02T09:42:42+00:00",
   "fresh": true,
   "last_dev": "2027-01-01T22:04:41+00:00",
-  "last_seen": "2027-01-02T09:42:42+00:00",
+  "last_seen": "2027-01-02T13:06:03+00:00",
   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZDdzS2EtZDJ1X01LaEVRWmhPdTVHWTJsS3V5aC1mQjJuWUxNcmlwYnRHbGI0UGlzZlVQd0huSlctR2VBdHBueFN4MXY3cktQWW91ZDZPVEZpajNxYXB3aGN2dmJHcVNZb0Y3X0cyZGtyaktuUEQ5UW9EbmVHaDNRSGJxckRISFNUQ2VR?oc=5",
   "next": "Search and rescue update",
   "next_date": "2027-01-04",
   "niche": "BOAT",
-  "one_line": "A migrant boat capsized off the coast of Comoros, resulting in four confirmed deaths and at least 14 people missing.",
+  "one_line": "A boat capsized off the coast of Comoros, leaving 4 dead and 14 missing.",
   "outlets": [
+   "Antigua News",
    "Macau Business",
-   "https://novanews.co.za/"
+   "NewsBytes",
+   "https://novanews.co.za/",
+   "thehindu.com"
   ],
   "pot": 40,
   "proven": false,
@@ -15166,7 +15168,7 @@
   "topic": "Comoros boat capsizing",
   "us": 0,
   "visual": 1,
-  "visual_what": "rescue scene",
+  "visual_what": "search area photos",
   "war": false
  },
  "concord-i85-crash": {
@@ -15634,7 +15636,7 @@
    "oregonlive.com.web.brid.gy",
    "silive.com"
   ],
-  "pot": 33,
+  "pot": 29,
   "proven": false,
   "sent": null,
   "size": 3,
@@ -15660,7 +15662,7 @@
    "NewsBreak: Local News & Alerts",
    "PennLive.com"
   ],
-  "pot": 33,
+  "pot": 29,
   "proven": false,
   "sent": null,
   "size": 3,
@@ -16529,7 +16531,7 @@
    "KOB 4",
    "WHEC.com"
   ],
-  "pot": 43,
+  "pot": 39,
   "proven": true,
   "sent": null,
   "size": 7,
@@ -17283,7 +17285,7 @@
    "cwibc.co.id",
    "njtoday.news"
   ],
-  "pot": 46,
+  "pot": 42,
   "proven": true,
   "sent": null,
   "size": 8,
@@ -17579,7 +17581,7 @@
    "Times Now",
    "airlive"
   ],
-  "pot": 25,
+  "pot": 21,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -18905,7 +18907,7 @@
    "queensicez.bsky.social",
    "懂球帝"
   ],
-  "pot": 82,
+  "pot": 78,
   "proven": true,
   "sent": null,
   "size": 8,
@@ -19753,18 +19755,18 @@
   "war": false
  },
  "east-village-truck-explosion": {
-  "angle": "Surveillance video captures terrifying moment NYC box truck explodes",
+  "angle": "Terrifying surveillance video captures moment NYC box truck explodes",
   "event": true,
   "first": "2027-01-01T17:19:00+00:00",
   "first_seen": "2027-01-01T21:26:21+00:00",
   "fresh": true,
   "last_dev": "2027-01-01T17:19:00+00:00",
-  "last_seen": "2027-01-02T12:36:53+00:00",
-  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSTJqMHQtVVV6aDJUQ3I1d1VkZWdzc2xxeWJ4MGhlTzRIR1RHeERJekRIb05JZkYzRXpPMkg0ajdwNXp1d3ZRb2FkakhteElFMG00cU5jSm92am1UM0k1aWxEU25KaW9EVG1LZlJNdkZLc2dNU0hpcENkVHhXYVpxZEgwZ1kzRE05V2NXS2ZB?oc=5",
+  "last_seen": "2027-01-02T13:06:03+00:00",
+  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOOEhFLVVlM0xQbmZUSUpvQ09pN0U5ZElrWGdnTzU3ZFRyWk1MZGtGZjVrWnluV0FGd1Y2bzM0Mm4xLUNJZDc1SE16cVVsMmlSX0NoQVBsR2F4M3JNaVctS1lVZHRrVHV3dGcxSWVLTDRDamhmZTdpQXVjbGJpTENBa1JMVXM0bERwNU0xaS1xcVdTdnFKVkt4Sjln0gGsAUFVX3lxTE01ZVFvWUUwcW9Qb1l4Sk9lc0JHTkZPdl9rcm5XZ1NtSngyUHBRLVF2QVFiVnJqWFFkQ0gycXhaMTFmMEtVblYwTnpzTE9abzF5dzcwWUNEN21uNXBScnktV0F1Z2prd0hkVWZWdnhqU3BQbkdndFhfTXNjengyNm5QSFZWTldLODlBRUl4c3U0LU1QWHRxWFlBVWM2YTR4ekxRUks2RUQ1eUlVOXE?oc=5",
   "next": "Arraignment of suspect",
-  "next_date": "2027-01-03",
+  "next_date": "2027-01-04",
   "niche": "ENG",
-  "one_line": "A box truck exploded in New York City's East Village, injuring at least 8 people.",
+  "one_line": "A box truck exploded in New York City's East Village, injuring at least 8 people and prompting a police investigation.",
   "outlets": [
    "ABC7 New York",
    "BeritaJejaring.co.id",
@@ -19800,7 +19802,7 @@
   "proven": true,
   "sent": "2027-01-01T21:26:21+00:00",
   "size": 8,
-  "title": "Raw video shows scene of NYC box truck explosion",
+  "title": "Truck explosion in New York injures at least 8",
   "topic": "East Village truck explosion",
   "us": 2,
   "visual": 3,
@@ -22492,7 +22494,7 @@
    "vespernews.bsky.social",
    "willallchorn.bsky.social"
   ],
-  "pot": 49,
+  "pot": 45,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -23267,12 +23269,12 @@
   "first_seen": "2027-01-01T21:55:22+00:00",
   "fresh": true,
   "last_dev": "2027-01-01T20:06:00+00:00",
-  "last_seen": "2027-01-02T12:07:45+00:00",
+  "last_seen": "2027-01-02T13:06:03+00:00",
   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBDdzcxWWlzWmJYQ1dOcEt3RXRZSldiSE1UR0VYS05BSHBlNG40RVg5TFprZm5nNXZrRUxESHBKbXlyR0dubERaWTRQTEU3TV9yU3dmaUp0ZE8xZGE5Ym5HeQ?oc=5",
   "next": "repair timeline",
   "next_date": "2027-01-10",
   "niche": "ENG",
-  "one_line": "A pedestrian bridge in Fort Wayne's Foster Park collapsed after a log jam built up against the structure.",
+  "one_line": "A pedestrian bridge in Fort Wayne's Foster Park collapsed due to a log jam; no injuries were reported.",
   "outlets": [
    "BeritaJejaring.co.id",
    "Peradaban.id",
@@ -23290,7 +23292,7 @@
   "topic": "Foster Park bridge collapse",
   "us": 2,
   "visual": 2,
-  "visual_what": "collapsed bridge",
+  "visual_what": "collapsed bridge footage",
   "war": false
  },
  "france-cobb-county-man-swept-into-ocean": {
@@ -24445,7 +24447,7 @@
    "BBC",
    "Sky Sports"
   ],
-  "pot": 4,
+  "pot": 0,
   "proven": false,
   "sent": null,
   "size": 2,
@@ -27079,7 +27081,7 @@
    "Kotaku",
    "Yahoo"
   ],
-  "pot": 15,
+  "pot": 11,
   "proven": false,
   "sent": null,
   "size": 4,
@@ -27275,7 +27277,7 @@
   "war": false
  },
  "gurez-avalanche-disaster": {
-  "angle": "Army intensifies rescue efforts in avalanche-hit Gurez valley",
+  "angle": "Massive rescue operation underway after avalanche hits Gurez",
   "cap_skipped": "2026-12-31T09:31:41+00:00",
   "dup_of_sent": true,
   "event": true,
@@ -27283,12 +27285,12 @@
   "first_seen": "2026-12-31T08:32:57+00:00",
   "fresh": true,
   "last_dev": "2027-01-01T23:22:42+00:00",
-  "last_seen": "2027-01-02T11:38:47+00:00",
-  "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQSXo2QkNBQUNXYWNPTlctSHJKb29KVWt1WkdjXzRiQW5jeWZ3bEpZbUVHckxEenpNTm9GUS1Eam5rQTJxS0Ezb0pWampGMGJ5S1hEX3BWbnY4UHdjTEZwSzdOSW9KdjJKemNRY3NQNTNyYkJOM3lsNjNVNEdVb1JRMVg2MnFIMmw5R0cwRk1kMFVGQzZISmFjX3NBbExaWlJHWHZTX3QzTll6cFlKRTBXNGVnODh0NzJUUFY4TUZyNi1JMFdXclJrUHdfclNnNUpIeWNsZ9IB2gFBVV95cUxQT3otd181NnFTdFVPVzk1UmN6eW02bUktOTJsVm9pa0xRa2RQTXV1Zk9YMndBMVNKT2RpdjA3bmRaWG9vUFZMUGdXbDlFQlZ6Rmx4RWRsY0tDd2ZmSmx5c3lQa250ZXMtR3V0ZFJUZjcwZmlPaXUwaEg1VWZxZXdXVFpucWp0NWRsR2lrWEpPU0NTMUxJN0FJVHdKbGZHY3VIdjdFa2lOT0VrZjVEamQ2QjlfbzZCdmkteVFUUDBJbFYyQWF3VE1nOHBRa05rYmlpMlJOQjBiRWlhUQ?oc=5",
+  "last_seen": "2027-01-02T13:06:03+00:00",
+  "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNRUU3SjdoY2RKS2ZyekozcERzdFMyNUVkczVfeVQtdlgzajhxNk56OGRHVk45YXp5TkVJYlNNNjQ3aWRYMksyQUwxbEhIb19oZVJJNzA0ai1WcEp5eFB2WjIwUGY1Y09WOHItclg0bXdXbWhPQml2dFNSaVdfQmVBVUlvVFJCMlotb2tLSVMzXzNRcVJiS0FvNGZEdzJTb013Tll5TGNqcXh1WDhZajBLTGtjQmJ0MkhtdERibElKdlRXTXVHdVdseTl2X1RKclJEOUdUQlBwYzluaVp0Sk45VXhWcW1aNE9C0gHuAUFVX3lxTE5LTVZpWUVlWUxYNkZVb080RE1YLXc1anNKcXdtN1lORFMyeXQ2YVkxVFhUVG5DSlR4amZfM0dqb3hyQkVjYlg1SFZOTTk4b3dTZzJ6TExXRlRuR1Z1VUJlQWJsem9PUjVTd0ctMXVLLW5VRmFvLW1wY0pxWWN2b0NZWkd1YUJGLTFwa0wwZXI4VmdNMXUwS3JHOFh5akpPSkxtOVVvSjhta3VQRjZHQUNUMnBkclBfT1hfcmppVFZHbFVyb2luN0swcmFmUUFicmNVbXVFZnE4cTRfeHEyMkJaUEJncGdyTC1ZOTg3LXc?oc=5",
   "next": "Final casualty count",
   "next_date": "2027-01-04",
   "niche": "DISASTER",
-  "one_line": "Rescue operations continue in Gurez, Kashmir, as the military deploys helicopters to search for 10 missing people following a massive avalanche.",
+  "one_line": "Rescue operations continue in Gurez, Kashmir, after an avalanche left 10 people missing.",
   "outlets": [
    "ABP Live English",
    "AP News",
@@ -27312,6 +27314,7 @@
    "Hindusthan Samachar English",
    "India Today",
    "Kashmir Convener",
+   "Kashmir Despatch",
    "Kashmir Independent Media Service",
    "Kashmir Indepth",
    "Kashmir Life",
@@ -27354,11 +27357,11 @@
   "proven": false,
   "sent": null,
   "size": 9,
-  "title": "Gurez avalanche: Army steps up search for 10 missing, plans mass evacuation",
+  "title": "Gurez avalanche: Army steps up rescue operations in Kashmir valley, deploys helicopters",
   "topic": "Gurez avalanche rescue",
   "us": 1,
   "visual": 3,
-  "visual_what": "rescue operations",
+  "visual_what": "rescue operation footage",
   "war": false,
   "yt_best": {
    "channel": "Aaj Tak",
@@ -27477,7 +27480,7 @@
    "The Daily Jagran",
    "The Economic Times"
   ],
-  "pot": 63,
+  "pot": 59,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -30437,7 +30440,7 @@
    "Sports Illustrated",
    "We Ain't Got No History"
   ],
-  "pot": 4,
+  "pot": 0,
   "proven": false,
   "sent": null,
   "size": 2,
@@ -32335,7 +32338,7 @@
    "Chosunbiz",
    "Modern Ghana"
   ],
-  "pot": 24,
+  "pot": 20,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -32363,7 +32366,7 @@
    "Chosunbiz",
    "Modern Ghana"
   ],
-  "pot": 42,
+  "pot": 38,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -32519,7 +32522,7 @@
    "매일경제",
    "조선일보"
   ],
-  "pot": 20,
+  "pot": 16,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -32676,6 +32679,57 @@
   "visual": 2,
   "visual_what": "damaged jet bridge",
   "war": false
+ },
+ "jetblue-emergency-fll": {
+  "angle": "JetBlue flight makes emergency nose-gear-up landing in Fort Lauderdale",
+  "event": true,
+  "first": "2027-01-02T00:30:00+00:00",
+  "first_seen": "2027-01-02T13:06:03+00:00",
+  "fresh": true,
+  "last_dev": "2027-01-02T00:30:00+00:00",
+  "last_seen": "2027-01-02T13:06:03+00:00",
+  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORW13ZHhCUHpjUWZsVEk3RVRxVmtlU2s0VFhmV0VoQmQ4TEJOQWNNRENGRTFoSjFSWGZ2OWQwbTVrMWZwTTFkNnpSSms0d1dsU0pNSzVPXzlwU1JVRHFXYzZzcWJ1SlRqbVYtQWdBbmVUTjB5M3JiTjBiN210MS1JSnRXOGl2UF9fWTdZYlJ2Ukk?oc=5",
+  "next": "NTSB preliminary report",
+  "next_date": "2027-02-02",
+  "niche": "FLIGHT",
+  "one_line": "A JetBlue flight made an emergency landing at Fort Lauderdale-Hollywood International Airport with its nose gear retracted, resulting in 5 hospitalizations.",
+  "outlets": [
+   "Gulf Coast News and Weather",
+   "WCVB"
+  ],
+  "pot": 94,
+  "proven": true,
+  "sent": null,
+  "size": 8,
+  "title": "5 hospitalized after JetBlue declares emergency at a South Florida airport",
+  "topic": "JetBlue emergency landing",
+  "us": 2,
+  "visual": 3,
+  "visual_what": "nose gear landing",
+  "war": false,
+  "yt_best": {
+   "channel": "CNN",
+   "hours": 13.8,
+   "title": "JetBlue flight lands without front landing gear",
+   "vid": "-JqvtFeIrqw",
+   "views": 711730,
+   "vph": 51688,
+   "x": 0
+  },
+  "ytc": {
+   "best": {
+    "channel": "CNN",
+    "hours": 13.8,
+    "title": "JetBlue flight lands without front landing gear",
+    "vid": "-JqvtFeIrqw",
+    "views": 711730,
+    "vph": 51688
+   },
+   "best_vph": 51688,
+   "footage": false,
+   "n": 9
+  },
+  "ytc_at": "2027-01-02T13:06:03+00:00"
  },
  "jetblue-fll-emergency": {
   "angle": "JetBlue flight lands with nose gear up at Fort Lauderdale airport",
@@ -32992,24 +33046,26 @@
   "ytc_at": "2027-01-02T08:39:06+00:00"
  },
  "jetblue-fll-nose-gear-landing": {
-  "angle": "JetBlue plane makes emergency nose-gear-up landing at Fort Lauderdale",
+  "angle": "JetBlue plane makes emergency nose-gear-up landing at FLL",
   "dup_of_sent": true,
   "event": true,
   "first": "2027-01-02T00:42:00+00:00",
   "first_seen": "2027-01-02T10:40:35+00:00",
   "fresh": true,
-  "last_dev": "2027-01-02T01:27:57+00:00",
-  "last_seen": "2027-01-02T11:38:47+00:00",
-  "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQc3FlZkE4MEVLSTFNRVZzNHlvQUFBOWM5Qk44cFZhUkhCMXB6Q0lQVkxhYnZtb1prc2lMYlhmVnRDOVRQZFNqM0xUQjJva0Z6YVc2c0huSkVYejEtRm5lMENVVlJFcnhTejV0M0FRYktYRVlKTmdHMWtfeExHZHFDTGtyb2JHWVhUWHZEUGJ0TmxRYUVXTXRRTDYyMjg4TFMtZllzU3h1SjdTa0lKaC1UV2llMWNWR0R1OVJmR2hGTWdPRFNoUjVfLTVPVnlLTFZZbDBfZkFJRXNUdmVkVVEtQTNYZVA1SGVmVzZ2OUlMVlc1Zw?oc=5",
+  "last_dev": "2027-01-02T13:06:03+00:00",
+  "last_seen": "2027-01-02T13:06:03+00:00",
+  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVDBzcFBZMmgwbnFmOXBxOU8xb2w5VTNvcmNldlhzZVhwWWx0TnF3ZnFkNnIyUUpNR0xiZDk5STQ0LVM2enJ1cEdBaVdQWjNfUkNYMmc3a1lxcFluNW1PTjl0ZkRVYVVreE5iRFFlcEtsbExuN29TdzVqVDZ3b29qbnFwb3JSTldiNjVNSFFOX3I5NXdoa3lGdzhJbUdqaGZ0RUh4Xzh3elpHUFJia2lJdTdlMUlhUlJlWHM4?oc=5",
   "next": "NTSB preliminary report",
   "next_date": "2027-02-02",
   "niche": "FLIGHT",
-  "one_line": "A JetBlue flight made an emergency nose-gear-up landing at Fort Lauderdale-Hollywood International Airport, prompting an evacuation and temporary airport closure.",
+  "one_line": "A JetBlue flight made an emergency landing at Fort Lauderdale-Hollywood International Airport with its nose gear collapsed.",
   "outlets": [
+   "Air Data News",
    "Manchester Evening News",
    "New York Post",
    "PYOK",
    "WPEC",
+   "airdatanews.com",
    "boardingarea.bsky.social",
    "manchestereveningnews.co.uk.web.brid.gy",
    "nypost.com",
@@ -33019,21 +33075,21 @@
   "proven": true,
   "sent": null,
   "size": 8,
-  "title": "JetBlue plane that slid down Florida runway on its nose was also involved in famous fiery 2005 landing",
-  "topic": "JetBlue emergency landing at FLL",
+  "title": "JetBlue A320 involved in famous 2005 emergency landing lands without nose gear in Florida",
+  "topic": "JetBlue emergency landing in Florida",
   "us": 2,
   "visual": 3,
-  "visual_what": "nose-down landing",
+  "visual_what": "nose gear landing video",
   "war": false,
   "yt_best": {
    "channel": "Flight Follower",
    "comp": false,
-   "hours": 11.9,
+   "hours": 13.3,
    "title": "Breaking: JetBlue NOSE GEAR UP LANDING | Smoke in the Cockpit + EVACUATION!",
    "vid": "bX-n3-VviN0",
-   "views": 157021,
-   "vph": 13239,
-   "x": 65
+   "views": 162614,
+   "vph": 12213,
+   "x": 71
   },
   "ytc": {
    "best": {
@@ -33394,19 +33450,19 @@
   "ytc_at": "2027-01-02T11:10:13+00:00"
  },
  "jetblue-nose-gear-landing": {
-  "angle": "JetBlue flight makes emergency nose-gear-up landing at Fort Lauderdale",
+  "angle": "JetBlue flight makes emergency nose gear up landing at Fort Lauderdale",
   "dup_of_sent": true,
   "event": true,
   "first": "2027-01-01T23:49:00+00:00",
   "first_seen": "2027-01-02T08:06:11+00:00",
   "fresh": true,
   "last_dev": "2027-01-02T12:36:53+00:00",
-  "last_seen": "2027-01-02T12:36:53+00:00",
-  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQcWR0VnJNWG1kUmpNaWhKT0l5QUFCSTR5UFl4OWtzRFBsUWRxQVlSd0tpVHVwWGs4MWs0VGhvYno5NTlUOTN3UHprMThwakZMc1Itd3FMeUY5bm9lSFVUQXRDdnQ1bVV2Y00wQk5vNWNVbmRDVTBNNlhqUTJuWVVadllEajQ?oc=5",
+  "last_seen": "2027-01-02T13:06:03+00:00",
+  "link": "https://youtu.be/CbnqWeCvg4A",
   "next": "NTSB preliminary report",
   "next_date": "2027-02-02",
   "niche": "FLIGHT",
-  "one_line": "A JetBlue flight made an emergency landing at Fort Lauderdale-Hollywood International Airport with its nose gear collapsed, forcing an evacuation and temporary airport closure.",
+  "one_line": "A JetBlue flight made an emergency landing at Fort Lauderdale-Hollywood International Airport with its nose gear retracted.",
   "outlets": [
    "AZ Family",
    "Breitbart",
@@ -33434,7 +33490,7 @@
   "proven": true,
   "sent": null,
   "size": 8,
-  "title": "JetBlue Plane Evacuated in Florida After Landing With Its Nose Gear Up",
+  "title": "LIVE: Fort Lauderdale airport closed after JetBlue plane lands with nose gear up",
   "topic": "JetBlue emergency landing",
   "us": 2,
   "visual": 3,
@@ -34095,7 +34151,7 @@
    "Travel And Tour World",
    "airlive"
   ],
-  "pot": 19,
+  "pot": 15,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -35990,7 +36046,7 @@
    "That Grape Juice",
    "VICE"
   ],
-  "pot": 58,
+  "pot": 54,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -36128,7 +36184,7 @@
    "WDRB",
    "Yahoo Sports"
   ],
-  "pot": 37,
+  "pot": 33,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -37097,7 +37153,7 @@
    "Radio Royal",
    "The New York Times"
   ],
-  "pot": 44,
+  "pot": 40,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -37360,6 +37416,32 @@
   "visual_what": "blackout and rescue footage",
   "war": true
  },
+ "kurram-mine-explosion": {
+  "angle": "Coal mine explosion in Kurram leaves 1 dead, 12 injured",
+  "event": true,
+  "first": "2027-01-02T11:30:35+00:00",
+  "first_seen": "2027-01-02T13:06:03+00:00",
+  "fresh": true,
+  "last_dev": "2027-01-02T11:30:35+00:00",
+  "last_seen": "2027-01-02T13:06:03+00:00",
+  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNGhnZHZNakR5RDd2Z1lZZGpDa0pEU0JrM1JTM1ZNXzEwZmxqLWxlRmExYmp4SEloVGt2ZmFLd2MydklobnZsS1A5Q3ZERFpmbk9pYTBxR0dfMFRmeWpfQ0NsTXpCVDJTVzg2YTRmNEZlQjg1ZnR5RFNnWGRzeWpBdnYybkV6MVl4NkpyVlRhaHc3RVEy?oc=5",
+  "niche": "ENG",
+  "one_line": "A coal mine explosion in Kurram resulted in 1 death and 12 injuries.",
+  "outlets": [
+   "MenaFN",
+   "Tribal News Network"
+  ],
+  "pot": 34,
+  "proven": false,
+  "sent": null,
+  "size": 5,
+  "title": "One Miner Killed, 12 Injured In Coal Mine Explosion In Kurram",
+  "topic": "Kurram coal mine explosion",
+  "us": 0,
+  "visual": 1,
+  "visual_what": "mine site photos",
+  "war": false
+ },
  "kurten-oil-tank-explosion": {
   "angle": "Crude oil tanks explode in Kurten, Texas",
   "event": true,
@@ -37375,7 +37457,7 @@
    "KXXV",
    "NewsBreak: Local News & Alerts"
   ],
-  "pot": 52,
+  "pot": 48,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -37401,7 +37483,7 @@
    "KXXV",
    "NewsBreak: Local News & Alerts"
   ],
-  "pot": 52,
+  "pot": 48,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -39176,7 +39258,7 @@
    "Houston Chronicle",
    "The Business Journals"
   ],
-  "pot": 20,
+  "pot": 16,
   "proven": false,
   "sent": null,
   "size": 4,
@@ -39393,30 +39475,6 @@
   "us": 2,
   "visual": 0,
   "visual_what": "none",
-  "war": false
- },
- "local-tribute-story": {
-  "event": false,
-  "first": "2026-12-28T03:18:55+00:00",
-  "first_seen": "2026-12-28T12:41:19+00:00",
-  "fresh": false,
-  "last_dev": "2026-12-28T03:18:55+00:00",
-  "last_seen": "2026-12-28T12:41:19+00:00",
-  "link": "https://www.theadvocate.com.au/story/9414542/adrian-slater-remembered-as-family-man-following-his-death/?src=rss&utm_source=Bluesky&utm_medium=Post",
-  "niche": "OTHER",
-  "one_line": "A local tribute story regarding a deceased individual.",
-  "outlets": [
-   "launcestonexaminer.bsky.social",
-   "theadvocatetas.bsky.social"
-  ],
-  "pot": 0,
-  "proven": false,
-  "sent": null,
-  "size": 0,
-  "title": "Niece pays tribute to family man who taught her to drive and play darts",
-  "topic": "Local tribute story",
-  "us": 2,
-  "visual": 0,
   "war": false
  },
  "logan-airport-jet-bridge-collapse": {
@@ -40159,16 +40217,16 @@
   "war": false
  },
  "louie-perez-death": {
-  "angle": "Los Lobos Co-Founder and 'La Bamba' Writer Louie Pérez Dies at 73",
+  "angle": "Los Lobos co-founder and 'La Bamba' songwriter Louie Pérez dies at 73",
   "event": true,
   "first": "2027-01-01T05:09:00+00:00",
   "first_seen": "2027-01-01T17:34:23+00:00",
   "fresh": true,
   "last_dev": "2027-01-01T05:09:00+00:00",
-  "last_seen": "2027-01-02T10:11:38+00:00",
+  "last_seen": "2027-01-02T13:06:03+00:00",
   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcUpkb0ZJcUM2UDB3cXpPRWpndDRRV29RMUlUb29zQVZvTEFBRmtrai15SWhTWGRLNkxLYlMyTlo2bXVoY2pKRkgyNWVXQ3lfNlhPeDNxSTNWVUdwamhMMlN5VmtCSW5EcnR4aVNIbUpvRlBNdVpleHV0dVRSYnpsdWtVU3NRcWpBTG1tTw?oc=5",
   "niche": "CELEB",
-  "one_line": "Louie Pérez, the Los Lobos co-founder known for writing 'La Bamba,' has died at age 73.",
+  "one_line": "Louie Pérez, the Los Lobos co-founder and songwriter behind 'La Bamba', has died at the age of 73.",
   "outlets": [
    "ABC News - Breaking News, Latest News and Videos",
    "AOL.co.uk",
@@ -40473,10 +40531,10 @@
   "first_seen": "2027-01-02T11:10:13+00:00",
   "fresh": true,
   "last_dev": "2027-01-02T07:19:23+00:00",
-  "last_seen": "2027-01-02T12:07:45+00:00",
+  "last_seen": "2027-01-02T13:06:03+00:00",
   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOR0Z5Z1RGYlFQS2VhaEh4d2RPQW5JVGpJVHlINWxWZk1WcVptM01ycVNaYUd6Z3p4Wl9ZR2duZEJzNmJ5aGpscDI1M0ZFeEw3YkRWSHh3c2F4X0dMV21INU9tTkU5S0x3UFpGSEZGOXBjaTlZYkZIb3dfNlI2WTdWMEdFMnNGbUdpMkktTEZ6S3ZIWkxQeHVzQ3JGT0ZkVGxPVmR3dlh0RlFLNUgzUlFXM2dmTWxLeFXSAb4BQVVfeXFMUEtBSWhwN2NVWFR1Uy1jOUVrRDZ6Ynk2R01GR1dMakNDUFd3SXhPX29vVHRWSWFCbWV0anNSaDZyNkdURDBQdjFNUVduWmlYWW0wc1RoLXdBS09lR2FfdlRpT3hUU3lBZGkyU2JHYVBTdkttd3JGVG9rTW1nMUJ4NnRUQW1mUkttTG5wSTlZbnJ1UmNvS2RaWmttclhXZHpwcUpFME9MbE5hQll2OU9TQzliZ3lUR1drUGpzUzc0UQ?oc=5",
   "niche": "ROAD",
-  "one_line": "Four people died when a diesel tanker overturned and ignited in Maharashtra, India.",
+  "one_line": "An overturned diesel tanker in Maharashtra triggered a massive fire, resulting in four deaths.",
   "outlets": [
    "India Today",
    "The Chenab Times",
@@ -40490,7 +40548,7 @@
   "topic": "Maharashtra tanker fire",
   "us": 0,
   "visual": 2,
-  "visual_what": "burnt tanker",
+  "visual_what": "fire aftermath",
   "war": false
  },
  "maine-2026-viral-videos": {
@@ -41187,7 +41245,7 @@
    "Sky Sports",
    "Sports Illustrated"
   ],
-  "pot": 4,
+  "pot": 0,
   "proven": false,
   "sent": null,
   "size": 2,
@@ -41201,30 +41259,30 @@
   "war": false
  },
  "mancherial-mine-gas-leak": {
-  "angle": "Gas leak at Srirampur coal mine triggers emergency evacuation",
+  "angle": "Miners evacuated after toxic gas leak at Srirampur underground mine",
   "event": true,
   "first": "2027-01-02T07:28:41+00:00",
   "first_seen": "2027-01-02T11:10:13+00:00",
   "fresh": true,
   "last_dev": "2027-01-02T07:28:41+00:00",
-  "last_seen": "2027-01-02T11:38:47+00:00",
+  "last_seen": "2027-01-02T13:06:03+00:00",
   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQOVY0TnN2YUdHWHZxY3FDWkdrQU1nVXhVNm1YZndHTXVGQmtSbDJnODNkenFvNXo0cFRhdXh6MDhrR1ljOHdQSHBodzVUdEFQbC1LMllIdldOV0MwdUhYNFNMWFRFbW5YNzFpMzlDdU5malF0VUFSZG80TWx4MXhmRG1BemF6TVEzRmI0UlRPakNvWFZBUzdzRDMwQ3NqTmlYMnBSQzA4anEwWUgtS29qYl8tVUs1THFyZ3p1Q0ZJV1JhN2N6TDFTZ1ZzeXo1OUg0bmdiSVRub3U1OW0xTzFJNVQwcENaVHcyVW1B0gHyAUFVX3lxTE04c2d2MTktTlV3cG5KTUp0a0JlS3RNdkxoc0NING9YcVBGQmNKOGowVHZfNjZpd3AzVzE0YV9jZVdxbXpqa3Rja05TNU9CVjBDQmFKT2JVWWFWeU5fN1BoRzFnOFIxRWxYZ0JfUEx2NFBxYjZiaEdYZ1hvd3dhb0NHRnJaaWJTSlMwWFh2YUZtaTA0WHh4amxDeExTSlhVRHlYZ0JEelJ6RkxuS3FxSGxQZFdsdW5ycWJnNXhxSmlVYmdZR3NRZUZNRTBFd0xZZ25uaTdvcTNxUDJUcG51RGs4c2xjdFJNTHkzVmVrbFdUYVVR?oc=5",
   "niche": "ENG",
-  "one_line": "Workers were evacuated after a gas leak at the Srirampur RK-7 underground coal mine in Mancherial, India.",
+  "one_line": "Workers were evacuated from the Srirampur RK-7 underground mine in Telangana following a toxic gas leak.",
   "outlets": [
    "Deccan Chronicle",
    "Telangana Today",
    "The Hindu"
   ],
-  "pot": 24,
+  "pot": 28,
   "proven": false,
   "sent": null,
   "size": 4,
   "title": "Gas leak suspected at underground coal mine in Telangana’s Mancherial, workers evacuated",
-  "topic": "Mancherial coal mine gas leak",
+  "topic": "Mancherial mine gas leak",
   "us": 0,
-  "visual": 0,
-  "visual_what": "mine site",
+  "visual": 1,
+  "visual_what": "mine site photos",
   "war": false
  },
  "manhattan-beach-earthquake": {
@@ -41506,7 +41564,7 @@
    "NewsBreak: Local News & Alerts",
    "Yahoo"
   ],
-  "pot": 7,
+  "pot": 3,
   "proven": false,
   "sent": null,
   "size": 4,
@@ -41532,7 +41590,7 @@
    "Hoodline",
    "KTVU"
   ],
-  "pot": 7,
+  "pot": 3,
   "proven": false,
   "sent": null,
   "size": 4,
@@ -41561,7 +41619,7 @@
    "KTVU",
    "Yahoo"
   ],
-  "pot": 18,
+  "pot": 14,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -43389,7 +43447,7 @@
   "war": false
  },
  "meghalaya-mine-disaster": {
-  "angle": "Meghalaya Coal Mine Disaster: Rescue Operations Called Off with 13 Dead",
+  "angle": "Rescue operations called off at Meghalaya coal mine disaster site; 13 dead",
   "cap_skipped": "2027-01-02T08:35:10+00:00",
   "dup_of_sent": true,
   "event": true,
@@ -43397,11 +43455,11 @@
   "first_seen": "2026-12-31T10:29:54+00:00",
   "fresh": true,
   "last_dev": "2027-01-02T10:11:38+00:00",
-  "last_seen": "2027-01-02T12:36:53+00:00",
+  "last_seen": "2027-01-02T13:06:03+00:00",
   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNM3hPSWZDNUxfcktxMFdfaGlUZ2RkRlVCby16aDcxRE9xUV9oTlFZMkczWEM2bDlwU2xpbTVNaDlxUzNWcTV6aTJOTHhsQm4zXzluVnBXekxXdXNUZzhEaGo3WVpaZUN5S2VGUVpqOTNjWXdRcVVnNVVUQkkwa3BUY1FEUW1JUXB6S3BXUGJQbzI5TVN4S0xIb2FhMXlPRnRXdUZ4dVpKMmY2Q3MtNGfSAbMBQVVfeXFMUGNvd0VULVNHY29IWkd0UXBidThOX05XaDd3V1RtbzBoTGFPMDBiZXozR3otbWFLT1I5d2RVbmtFWjdLUEhJUnVING5fZlZ1UllELUNKMk1PY1Rhd2V6NFRJb0ttTFBTdjJUdzBkdnhiOW1JdzN1R1JkZExnYzRPT3pwSWVLNExOZElwWVNfbjJ4emRiQk5NcHdDSWNGbE5sOGtYU1VBbGJZcXZjTkVGVHZqd3M?oc=5",
   "next": "recovery of trapped miners",
   "next_date": "2027-01-04",
-  "niche": "ENG",
+  "niche": "DISASTER",
   "one_line": "Rescue operations have been called off at a Meghalaya coal mine following a blast that killed 13 people.",
   "outlets": [
    "ANI News",
@@ -43480,7 +43538,7 @@
   "topic": "Meghalaya mine disaster",
   "us": 0,
   "visual": 2,
-  "visual_what": "rescue site",
+  "visual_what": "rescue site aerials",
   "war": false
  },
  "melbourne-jet-ski-crash": {
@@ -43529,7 +43587,7 @@
    "Yahoo",
    "localmemphis.com"
   ],
-  "pot": 36,
+  "pot": 32,
   "proven": false,
   "sent": null,
   "size": 4,
@@ -43951,32 +44009,6 @@
   "visual_what": "documents",
   "war": false
  },
- "miami-flight-reroutes": {
-  "angle": "FAA reroutes Miami flights for 'special operations' amid Cuba strikes",
-  "event": true,
-  "first": "2026-12-27T19:08:00+00:00",
-  "first_seen": "2026-12-28T12:41:19+00:00",
-  "fresh": true,
-  "last_dev": "2026-12-27T19:08:00+00:00",
-  "last_seen": "2026-12-28T12:41:19+00:00",
-  "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1xQnMwZHp1cXh6RHNNTWFudi1zemFjQ2ZoQm4ta1ltQ3VFSE5tMUZaNFFZcENvS2pNTDBpcFFxQTZLcS1BeHFfMHI1dU1abnVDMUh6SmdORUptdUlEU1Q0a1h3?oc=5",
-  "niche": "FLIGHT",
-  "one_line": "The FAA has rerouted Miami flights via the Bahamas due to ongoing military special operations.",
-  "outlets": [
-   "Aviation Nepal",
-   "UKNIP"
-  ],
-  "pot": 15,
-  "proven": false,
-  "sent": null,
-  "size": 6,
-  "title": "FAA Miami Flight Reroutes Extended for ‘Special Operations’",
-  "topic": "Miami flight reroutes",
-  "us": 2,
-  "visual": 0,
-  "visual_what": "flight path maps",
-  "war": true
- },
  "michigan-road-plane-crash": {
   "angle": "Small plane makes emergency landing on Michigan highway",
   "event": true,
@@ -44371,7 +44403,7 @@
    "The Statesman",
    "The Weekend Leader"
   ],
-  "pot": 29,
+  "pot": 25,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -44399,7 +44431,7 @@
    "The Statesman",
    "The Weekend Leader"
   ],
-  "pot": 29,
+  "pot": 25,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -44671,22 +44703,24 @@
   "war": false
  },
  "mojave-river-flooding": {
-  "angle": "Flash Flood Emergency: Mojave River Overtops Levees in Victorville",
+  "angle": "Flash flood emergency declared as Mojave River overtops levees",
   "event": true,
   "first": "2027-01-01T12:11:08+00:00",
   "first_seen": "2027-01-02T04:42:36+00:00",
   "fresh": true,
   "last_dev": "2027-01-02T08:35:10+00:00",
-  "last_seen": "2027-01-02T10:11:38+00:00",
+  "last_seen": "2027-01-02T13:06:03+00:00",
   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxON1BMUGxsQnhTZFRlY29GSnVTTzJoQk5xa29jRldXUTdhdjFHUEF0WFhvVC1NX0ZzeHhQT2xqOGlwdEh2cUdISkJmNVo0VnRnREJfMHh2SXVXbExwc21rc0V4cURYdWhOR3RpaUhiQ0RzZ21JU25JbGRmNU1nNTBGMFB5RlhPdGVMclVOeGZ0ZWpCVGpZSlJKMjA3TTFtMHZPZFFIdGNseFFucUFlZExuWGhuQmxucEtGMUxrV19oTFU?oc=5",
   "niche": "WEATHER",
-  "one_line": "A flash flood emergency has been declared in Victorville and Hesperia as the Mojave River overtops levees.",
+  "one_line": "A flash flood emergency has been declared in Victorville, California, as the Mojave River overtops its levees.",
   "outlets": [
    "ABC7 Los Angeles",
    "Around Prague",
    "Digital Boom",
    "Instagram",
    "NBC Los Angeles",
+   "NewsCord",
+   "Peradaban.id",
    "VVNG",
    "Victorville Daily Press",
    "www.razonysaber.com"
@@ -44699,7 +44733,7 @@
   "topic": "Mojave River levee failure",
   "us": 2,
   "visual": 3,
-  "visual_what": "flooded riverbanks",
+  "visual_what": "aerial flood video",
   "war": false,
   "yt_best": {
    "channel": "CBS LA",
@@ -45672,7 +45706,7 @@
    "WKRN News 2",
    "www.lawofficer.com"
   ],
-  "pot": 60,
+  "pot": 56,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -49964,7 +49998,7 @@
    "cwibc.co.id",
    "gadget.qoo10.co.id"
   ],
-  "pot": 30,
+  "pot": 26,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -50275,6 +50309,33 @@
   "visual_what": "explosion footage",
   "war": true
  },
+ "novomoskovsk-chemical-plant-explosion": {
+  "angle": "Massive explosion rocks chemical plant in Novomoskovsk",
+  "event": true,
+  "first": "2027-01-02T11:03:51+00:00",
+  "first_seen": "2027-01-02T13:06:03+00:00",
+  "fresh": true,
+  "last_dev": "2027-01-02T11:03:51+00:00",
+  "last_seen": "2027-01-02T13:06:03+00:00",
+  "link": "https://youtube.com/watch?v=iO9u1vOmhyk&is=UaVI07ovDOyu02Uz",
+  "niche": "ENG",
+  "one_line": "A massive explosion hit a chemical plant in Novomoskovsk, Ukraine.",
+  "outlets": [
+   "corq.bsky.social",
+   "dagodfather59.bsky.social",
+   "mikapeltokorpi.bsky.social"
+  ],
+  "pot": 45,
+  "proven": false,
+  "sent": null,
+  "size": 6,
+  "title": "Massive explosion lights up the night sky over Novomoskovsk as Ukraine hit key chemical plant",
+  "topic": "Novomoskovsk chemical plant explosion",
+  "us": 0,
+  "visual": 2,
+  "visual_what": "explosion aftermath",
+  "war": true
+ },
  "novomoskovsk-plant-explosion": {
   "angle": "Massive explosion hits chemical plant in Novomoskovsk",
   "event": true,
@@ -50539,54 +50600,6 @@
    "vph": 12900,
    "x": 114
   }
- },
- "nyc-noreaster-december-2026": {
-  "angle": "NYC Nor'easter: 50mph gusts and flooding expected",
-  "event": true,
-  "first": "2026-12-27T18:53:19+00:00",
-  "first_seen": "2026-12-28T12:41:19+00:00",
-  "fresh": true,
-  "last_dev": "2026-12-27T18:53:19+00:00",
-  "last_seen": "2026-12-28T12:41:19+00:00",
-  "link": "https://youtu.be/FqLrvTLGQ40",
-  "next": "storm landfall",
-  "next_date": "2026-12-28",
-  "niche": "WEATHER",
-  "one_line": "",
-  "outlets": [],
-  "pot": 40,
-  "proven": true,
-  "sent": null,
-  "size": 7,
-  "title": "When to expect tonight's nor'easter to strike NYC; 50+ mph wind gusts likely | NBC New York",
-  "topic": "nyc-noreaster-december-2026",
-  "us": 2,
-  "visual": 2,
-  "visual_what": "storm footage",
-  "war": false,
-  "yt_best": {
-   "channel": "Eyewitness News ABC7NY",
-   "hours": 14.0,
-   "title": "NYC nor'easter: High wind warnings, 60 mph gusts, flooding rain",
-   "vid": "4lGkRSBLJ-s",
-   "views": 142487,
-   "vph": 10170,
-   "x": 0
-  },
-  "ytc": {
-   "best": {
-    "channel": "Eyewitness News ABC7NY",
-    "hours": 14.0,
-    "title": "NYC nor'easter: High wind warnings, 60 mph gusts, flooding rain",
-    "vid": "4lGkRSBLJ-s",
-    "views": 142487,
-    "vph": 10170
-   },
-   "best_vph": 10170,
-   "footage": false,
-   "n": 4
-  },
-  "ytc_at": "2026-12-28T12:41:19+00:00"
  },
  "nyc-truck-explosion": {
   "angle": "Terrifying Moment: NYC Box Truck Explodes in East Village",
@@ -51210,7 +51223,7 @@
    "gadget.qoo10.co.id",
    "www.mcgoo.com.au"
   ],
-  "pot": 66,
+  "pot": 62,
   "proven": true,
   "sent": null,
   "size": 7,
@@ -51311,7 +51324,7 @@
    "cwibc.co.id",
    "tribuneonline.bsky.social"
   ],
-  "pot": 56,
+  "pot": 52,
   "proven": false,
   "sent": "2026-12-29T03:48:59+00:00",
   "size": 8,
@@ -51642,7 +51655,7 @@
    "Punch Newspapers",
    "TVC News"
   ],
-  "pot": 18,
+  "pot": 14,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -53666,7 +53679,7 @@
    "Sky & Telescope",
    "The Scotsman"
   ],
-  "pot": 13,
+  "pot": 9,
   "proven": false,
   "sent": null,
   "size": 3,
@@ -54216,7 +54229,7 @@
    "VICE",
    "Yahoo"
   ],
-  "pot": 56,
+  "pot": 52,
   "proven": true,
   "sent": null,
   "size": 6,
@@ -57062,11 +57075,11 @@
   "first_seen": "2027-01-02T08:39:06+00:00",
   "fresh": true,
   "last_dev": "2027-01-01T19:30:00+00:00",
-  "last_seen": "2027-01-02T11:38:47+00:00",
+  "last_seen": "2027-01-02T13:06:03+00:00",
   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMDZIRjBhUFoxYUtYajFRZmx0NU1PWndlQjlMWVlVUm9DcF9tNzFNb1lBREd2Q2l5VDlkQnd3WHMwdEllVnI1azlDbU9Ld2d0OUprQlFndEUyNzNyUm1sZHJMMEZONWJGUUVnblJFbjRQWGg4c0lkMHR0c0FfRWFSUUs0M0EzRmtCR1pBNmktS1ZKRTY1ajFuRVUtZUFDb1d0UkpwTk5rbG1QVEZG?oc=5",
   "next": "passenger evacuation report",
   "niche": "BOAT",
-  "one_line": "A Scandlines ferry ran aground off the coast of Denmark while en route to Rostock with approximately 290 passengers on board.",
+  "one_line": "A Scandlines ferry carrying approximately 290 people ran aground off the coast of Denmark.",
   "outlets": [
    "Around Prague",
    "blue News",
@@ -57080,7 +57093,7 @@
   "topic": "Scandlines ferry grounding",
   "us": 0,
   "visual": 2,
-  "visual_what": "ferry photos",
+  "visual_what": "ferry aground footage",
   "war": false
  },
  "scandlines-ferry-grounding": {
@@ -59042,7 +59055,7 @@
   "niche": "ROAD",
   "one_line": "A multicar pileup unfolded live on dashcam in front of a couple driving on Washington’s Snoqualmie Pass during severe winter weather.",
   "outlets": [],
-  "pot": 66,
+  "pot": 62,
   "proven": true,
   "sent": null,
   "size": 8,
@@ -59088,7 +59101,7 @@
   "niche": "ROAD",
   "one_line": "A massive multicar pileup occurred on Washington's Snoqualmie Pass during winter storm conditions.",
   "outlets": [],
-  "pot": 60,
+  "pot": 56,
   "proven": true,
   "sent": "2026-12-29T05:28:04+00:00",
   "size": 8,
@@ -59288,18 +59301,18 @@
   "ytc_at": "2027-01-02T09:42:42+00:00"
  },
  "socal-winter-storm": {
-  "angle": "Powerful storm destroys homes and causes levee failures in Southern California",
+  "angle": "Powerful storm causes levee failures and flooding in Southern California",
   "event": true,
   "first": "2026-12-31T12:45:20+00:00",
   "first_seen": "2027-01-01T08:22:31+00:00",
   "fresh": true,
   "last_dev": "2027-01-01T08:22:31+00:00",
-  "last_seen": "2027-01-02T12:07:45+00:00",
+  "last_seen": "2027-01-02T13:06:03+00:00",
   "link": "https://youtu.be/raEskDAh0m4",
-  "next": "Additional rainfall and flood warnings",
-  "next_date": "2027-01-03",
+  "next": "Storm dissipation",
+  "next_date": "2027-01-04",
   "niche": "WEATHER",
-  "one_line": "A powerful winter storm is causing severe flooding, mudslides, and levee failures across Southern California.",
+  "one_line": "A powerful winter storm in Southern California has caused levee failures, washed out highways, and swept away mobile homes.",
   "outlets": [
    "Belfast Telegraph",
    "Benzie County Record Patriot",
@@ -59317,7 +59330,7 @@
   "trend_traffic": 5000,
   "us": 2,
   "visual": 3,
-  "visual_what": "flooding, mudslides",
+  "visual_what": "flooding and damage",
   "war": false,
   "yt_best": {
    "channel": "ABC7",
@@ -59507,7 +59520,7 @@
    "NDTV",
    "The News Mill"
   ],
-  "pot": 20,
+  "pot": 16,
   "proven": false,
   "sent": null,
   "size": 4,
@@ -60240,7 +60253,7 @@
    "TimesLIVE",
    "bigeasybookz.bsky.social"
   ],
-  "pot": 31,
+  "pot": 27,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -60267,7 +60280,7 @@
    "AASTOCKS.com",
    "AeroTime"
   ],
-  "pot": 17,
+  "pot": 13,
   "proven": false,
   "sent": null,
   "size": 3,
@@ -60294,7 +60307,7 @@
    "AASTOCKS.com",
    "AeroTime"
   ],
-  "pot": 23,
+  "pot": 19,
   "proven": false,
   "sent": null,
   "size": 4,
@@ -60321,7 +60334,7 @@
    "AeroTime",
    "Mashable SEA"
   ],
-  "pot": 17,
+  "pot": 13,
   "proven": false,
   "sent": null,
   "size": 3,
@@ -61296,16 +61309,16 @@
   "war": false
  },
  "storm-eric-france": {
-  "angle": "Storm Eric leaves 550,000 without power in France",
+  "angle": "Storm Eric leaves 550,000 without power across France",
   "event": true,
   "first": "2027-01-01T08:30:59+00:00",
   "first_seen": "2027-01-01T19:01:28+00:00",
   "fresh": true,
   "last_dev": "2027-01-01T11:59:23+00:00",
-  "last_seen": "2027-01-02T11:38:47+00:00",
+  "last_seen": "2027-01-02T13:06:03+00:00",
   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTHNIa2I2N2ZDMk02WTJnVEt3YkM5Zk9UbW9vYlNZM0lmQ3Q1d2FMSklUNDVjcHV4VVM0QldDQWdCXzNMc1dvZzJTOVBPX19MazctSXRDUmFsbUhiWll4a2sxQlBzTFlhbFpxSUdMaFl3YTNUNzNCVFNuUTlDOTRzXzdiNEJWa1ZFOXVQT2RTZW0tU25mUlJ5Y2FkZi1MOEdXbzFqNGFFdlluU2sx0gGyAUFVX3lxTE1qSkE0VmNPUnB1aDVmUFg0ZWNYV2pNTEVacmMxVEpDZG5pY284RlVfWm81Wm5jQmxYWllPZS1za3FpcjEzbWd2Y2trcDAtTl9remh2SzZCTzUwQ1V1OVFucDVUeXlid3JFdU1HMVVEUkx1S2ViTEJidVoySTNYT3R4QkpDTXFTOGdTcXZ0WHJqOGVYeTdUVWRldTNtQ050eld6S25wbGtjbHNaaU96VWRTVHc?oc=5",
   "niche": "WEATHER",
-  "one_line": "Storm Eric has caused widespread power outages for 550,000 households in France and left three people injured.",
+  "one_line": "Storm Eric has caused widespread power outages for 550,000 homes and left three people injured in France.",
   "outlets": [
    "Al Jazeera",
    "Daily Mail",
@@ -61338,7 +61351,7 @@
   "topic": "Storm Eric in France",
   "us": 1,
   "visual": 2,
-  "visual_what": "storm damage",
+  "visual_what": "storm aftermath",
   "war": false
  },
  "storm-eric-france-explosion": {
@@ -63126,7 +63139,7 @@
    "The Tribune",
    "ThePrint"
   ],
-  "pot": 20,
+  "pot": 16,
   "proven": false,
   "sent": null,
   "size": 4,
@@ -63152,7 +63165,7 @@
    "DT Next",
    "ThePrint"
   ],
-  "pot": 20,
+  "pot": 16,
   "proven": false,
   "sent": null,
   "size": 4,
@@ -64302,7 +64315,7 @@
    "سانا",
    "联合早报"
   ],
-  "pot": 82,
+  "pot": 78,
   "proven": true,
   "sent": "2026-12-30T00:59:01+00:00",
   "size": 9,
@@ -66762,7 +66775,7 @@
    "WSJ",
    "airlive"
   ],
-  "pot": 76,
+  "pot": 72,
   "proven": true,
   "sent": null,
   "size": 10,
@@ -66879,7 +66892,7 @@
    "KPBS",
    "NBC 7 San Diego"
   ],
-  "pot": 27,
+  "pot": 23,
   "proven": false,
   "sent": null,
   "size": 4,
@@ -66905,7 +66918,7 @@
    "KPBS",
    "NBC 7 San Diego"
   ],
-  "pot": 21,
+  "pot": 17,
   "proven": false,
   "sent": null,
   "size": 3,
@@ -67057,7 +67070,7 @@
    "AP News",
    "WHEC.com"
   ],
-  "pot": 17,
+  "pot": 13,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -67442,18 +67455,18 @@
   }
  },
  "us-israel-iran-strikes": {
-  "angle": "US and Israel launch major joint strikes on Iran as conflict escalates",
+  "angle": "US and Israel launch major joint military campaign against Iran",
   "event": true,
   "first": "2027-01-01T13:11:49+00:00",
   "first_seen": "2027-01-02T01:18:34+00:00",
   "fresh": true,
   "last_dev": "2027-01-02T12:36:53+00:00",
-  "last_seen": "2027-01-02T12:36:53+00:00",
+  "last_seen": "2027-01-02T13:06:03+00:00",
   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPSHNEd2pPTFNhcTZ2aFNrV192RktBcEc1clZmMVBYUFBFcl8tYWwyeU1XX1pVR3c0SWRaaEpTT2FybTl4OG9paUZyMEZuaUxRWmhKdnVJUncwU1hyRTRDVWlzcV9yX3o4QUg0ZjVOUm5BR1lSZW4zSnZvcEhhcDk5c3hKMFItWXVNWDF2X0Jtdmc1NWFORFFnVG0wY2RneG1JSS1va1VvTXd3bldSSjRzYklGdXBFS21ucWNROXlOdVBaWW11QWx4N1dzR0R1UGc?oc=5",
-  "next": "Iranian retaliatory response",
+  "next": "Retaliatory response",
   "next_date": "2027-01-03",
   "niche": "MILITARY",
-  "one_line": "The US and Israel have launched a joint campaign of airstrikes against Iran, with reports of high-level Iranian officials killed and retaliatory missile fire.",
+  "one_line": "The US and Israel have launched a major joint military campaign against Iran, with reports of high-level casualties and missile exchanges.",
   "outlets": [
    "BBC",
    "Click2Houston",
@@ -68489,7 +68502,7 @@
    "KRON4",
    "NewsBreak: Local News & Alerts"
   ],
-  "pot": 16,
+  "pot": 12,
   "proven": false,
   "sent": null,
   "size": 4,
@@ -68515,7 +68528,7 @@
    "KRON4",
    "NewsBreak: Local News & Alerts"
   ],
-  "pot": 11,
+  "pot": 7,
   "proven": false,
   "sent": null,
   "size": 4,
@@ -70097,7 +70110,7 @@
   "niche": "ROAD",
   "one_line": "A massive multicar pileup occurred on Washington's Snoqualmie Pass during winter storm conditions.",
   "outlets": [],
-  "pot": 60,
+  "pot": 56,
   "proven": true,
   "sent": null,
   "size": 7,
@@ -70144,7 +70157,7 @@
   "niche": "ROAD",
   "one_line": "A massive multicar pileup was captured on dashcam video during winter conditions on Washington's Snoqualmie Pass.",
   "outlets": [],
-  "pot": 66,
+  "pot": 62,
   "proven": true,
   "sent": null,
   "size": 8,
@@ -70197,7 +70210,7 @@
    "Howl.Link",
    "NewsRadio WFLA"
   ],
-  "pot": 40,
+  "pot": 36,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -71538,7 +71551,7 @@
    "remio",
    "wyomingnewsnow.tv"
   ],
-  "pot": 41,
+  "pot": 37,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -72329,7 +72342,7 @@
    "People.com",
    "TMZ"
   ],
-  "pot": 21,
+  "pot": 17,
   "proven": false,
   "sent": null,
   "size": 5,
