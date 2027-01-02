@@ -1,5 +1,5 @@
 {
- "ai_calls": 189,
+ "ai_calls": 190,
  "alerts": [],
  "blocked": [
   {
@@ -1336,6 +1336,55 @@
    "story": "whale-safari-encounter",
    "title": "6 places across America to see whales in the wild and the best months to go",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 65,
+   "story": "ferry-rishel-grounding",
+   "title": "Indonesian ferry KMP Rishel refloated after 19-hour grounding, 300 passengers evacuated",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 65,
+   "story": "brazil-fishing-ship-sinks",
+   "title": "Boat Operator Blames Diógenes Vinicius’ Widow and Nanny for Fatal Accident as Brother Disputes His Account",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "brazil-fishing-ship-sinks",
+   "title": "Santos honor Diogenes Vinicius' contract through 2028 and name him an Eternal Idol",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 65,
+   "story": "brazil-fishing-ship-sinks",
+   "title": "Diógenes boat tragedy: captain Elialdo Paes da Silva says wife and nanny caused capsize",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 60,
+   "story": "brazil-fishing-ship-sinks",
+   "title": "Brazilian footballer dies in boat accident alongside mother, young child",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "history-trivia-list",
+   "title": "Australia's Heritage Theaters Hide a Circus Water Tank and a U-Boat Engine",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "hms-glasgow-fire-flooding",
+   "title": "Sabotage ruled out in HMS Glasgow flooding as damage assessment continues",
+   "us": false
   }
  ],
  "morning_sent": true,
