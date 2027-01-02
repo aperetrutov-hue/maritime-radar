@@ -1,4 +1,4 @@
-# News board — Sat 02 Jan 09:36 Vilnius
+# News board — Sat 02 Jan 10:06 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -14,7 +14,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 2 outlets · first report 32 h ago · YT best: Extreme Weather Central 184K in 10.1h · [news](https://news.google.com/rss/articles/CBMimgFBVV95cUxPWjBlU3pSUFVoNU41cWtWVnFYdi11RFkwUUlGWko0ZTBQUkFLNzFDNVl3Z0lKdXdoVTVpbnZRdzZJM3VONldNQnBMNHNKNzFTeHRDLU5ZRTJQRDRRT1h1enNBalB1UGF3cFVZNjJHSURXZ3hqVzJRdFdjLXg1WDhVZW1BZ1kzUmtjOEp6eE83WHFrUDJZamx6Y3Rn?oc=5)
 - **59** 🇺🇸 **British tourist rescue** — A British woman who went missing in Los Angeles on Christmas Eve has been found alive by police.
   - Angle: British tourist who vanished in Los Angeles found alive · Show: photos of tourist
-  - 3 outlets · first report 45 h ago · YT best: XR Now 5K in 18.5h · [news](https://news.google.com/rss/articles/CBMikAFBVV95cUxOTUptUmdTYmpFTlQ2WjRNUmhDb2J4OXZNRmJRMUpkUktoS0ZTZm1BRE4xRTJzTzZWM1M2X29MT2h3bXQzNlFLc1hMRTNfbWtRTEI1aHZEa0dDVktLZTdzTXBNZHpSdVQ4YmlfeFVoVmNaTjlWdVA5NG11cmpHejU0ZENERHNPTmFwU2h1bnJmOWo?oc=5)
+  - 3 outlets · first report 46 h ago · YT best: XR Now 5K in 18.5h · [news](https://news.google.com/rss/articles/CBMikAFBVV95cUxOTUptUmdTYmpFTlQ2WjRNUmhDb2J4OXZNRmJRMUpkUktoS0ZTZm1BRE4xRTJzTzZWM1M2X29MT2h3bXQzNlFLc1hMRTNfbWtRTEI1aHZEa0dDVktLZTdzTXBNZHpSdVQ4YmlfeFVoVmNaTjlWdVA5NG11cmpHejU0ZENERHNPTmFwU2h1bnJmOWo?oc=5)
 - **57** 📹 **Gurez avalanche survival** — A 17-year-old boy was pulled alive from snow in Gurez after being buried for five days.
   - Angle: Miracle in Gurez: Teen found alive after 5 days buried in snow · Show: rescue photos · Next: Final casualty count
   - 16 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMivgFBVV95cUxNX0dMX0dkcTRfNU9XRzhKWXZRUEdxT3RJcmhLbmVpcldNdkdRazZNUVkya0JrYk9iRnRRcmNWZ2gwQjg1VWV6QjZXYzB1bWNYTzUxclZvUUJaTnFrMWtWem1XLXkzanJqNU5oZW1rTUwtUE84Sld6bWxpc3NNLUlyUk9wQ3RFanhUcGJCT3A5RFBxUVVXZTlQblNsNGZlMXlVSUg0ZXVkOFRfZDVlYTRoR3NJV2JvTlNhSDFfZW5B0gHCAUFVX3lxTE8tdDZFMml0UGt3X2NQN0RfUHJ0SmhxcHJZdTlwcTRVd05mZFlrVWk3UFEtTG9tanY3YXptT3FsWFl5ODZpUWZPVzJSLWhtRzR1US1wV29ZNW16ZFRHT1RhYVJTZTZ3VklpTEt6bFpPM3RYeUxNQXRrOExCV280Nm5nSEhtUjB6SVBwVllXS29yeU5jVWFmME5PWlRsanZJVmhsWTRSZ0pjWWZmUWNFVndHN1QxLWxpR1BzcG83RjlHNUxn?oc=5)
