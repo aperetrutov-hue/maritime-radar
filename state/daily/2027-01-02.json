@@ -1,5 +1,5 @@
 {
- "ai_calls": 51,
+ "ai_calls": 52,
  "alerts": [],
  "blocked": [
   {
@@ -332,6 +332,20 @@
    "score": 20,
    "story": "coast-guard-report",
    "title": "261205-G-FK377-1214",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "flood-rescue-incident",
+   "title": "Woman hoisted to safety from raging floodwater",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "coast-guard-rescue-operation",
+   "title": "70-year-old hiker rescued after a week missing on Michigan island",
    "us": true
   }
  ],
