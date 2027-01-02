@@ -1876,15 +1876,15 @@
   "eff": 65,
   "first_seen": "2026-12-28T23:45:12+00:00",
   "headlines": [
-   "Coast Guard rescued 6 fishermen from sinking boat in St Martin’s",
    "Local Surfers Save Five Lives After Boat Capsizes in Port Alfred!",
    "UAE National Guard Conducts 584 Search And Rescue Operations In 2026",
    "UAE National Guard carried out 584 search and rescue operations in 2026",
    "70-year-old hiker rescued after a week missing on Michigan island",
-   "Naval Region 4 coordinated the rescue of 16 fishermen on a burning fishing vessel."
+   "Naval Region 4 coordinated the rescue of 16 fishermen on a burning fishing vessel.",
+   "Fishing vessel with 7 crew rescued off Barren Island"
   ],
   "hot": null,
-  "last_seen": "2027-01-02T05:50:30+00:00",
+  "last_seen": "2027-01-02T13:25:41+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdUNmQWNOR29qWTZ5c3puTDBwelUyQV9YTS1fMzFpTGxuRlJPTzBLSWhXZk9hVkpGN2dJbnZNME5pY0c0Mi1UY3FnaGowRnhOV3U5T2JPcVdGMjBfLTRWTFpMd1BfX0pVTlc5QWE2VkVld012NXZuUjdrZG5WeXFhVFNpb3hqTF9CejB0NVR3?oc=5",
    "published": "2027-01-02T05:29:23+00:00",
@@ -1894,11 +1894,6 @@
   "names": [],
   "one_line": "Footage shows a rescue mission being conducted by emergency responders.",
   "recent": [
-   {
-    "published": "2027-01-02T00:23:00+00:00",
-    "source": "ABC7 Los Angeles",
-    "trade": false
-   },
    {
     "published": "2027-01-02T05:29:23+00:00",
     "source": "Vietnam.vn",
@@ -1924,7 +1919,8 @@
    "MenaFN",
    "Gulf News",
    "ABC7 Los Angeles",
-   "Vietnam.vn"
+   "Vietnam.vn",
+   "ANDAMAN SHEEKHA"
   ],
   "title": "watch this rescue mission",
   "topic": "Coast Guard rescue",
@@ -2994,40 +2990,6 @@
   ],
   "title": "Boat sinks off northern Ecuador, leaving at least 6 dead, 3 missing",
   "topic": "Ecuador boat sinking",
-  "us": false
- },
- "elka-cosmos-seafarer-death": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -37,
-  "first_seen": "2026-12-26T13:19:24+00:00",
-  "headlines": [
-   "DMW assures assistance to family of deceased M/T Elka Cosmos seafarer"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-26T13:19:24+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRTNfS1BPUXlXWHlYX3RLdkh5aV9YSlVQZVJkUHVDRldiQm9UcjRkUHl1cDdVZVRyOWpyVVozMHU5NlkxVlJ6VE5kQUhqMjFUM1N4NUhIZ09rY1F3YVlva0NjMmtPWEtsdzVpNmV1ZnJvcXh6QjlGb3FyTmQza2oyUTZxbEZBRjJIU0t1WDFfTlNHZ0pOd2pEbjlzalpxV2c?oc=5",
-   "published": "2026-12-26T09:01:03+00:00",
-   "title": "DMW assures assistance to family of deceased M/T Elka Cosmos seafarer"
-  },
-  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRTNfS1BPUXlXWHlYX3RLdkh5aV9YSlVQZVJkUHVDRldiQm9UcjRkUHl1cDdVZVRyOWpyVVozMHU5NlkxVlJ6VE5kQUhqMjFUM1N4NUhIZ09rY1F3YVlva0NjMmtPWEtsdzVpNmV1ZnJvcXh6QjlGb3FyTmQza2oyUTZxbEZBRjJIU0t1WDFfTlNHZ0pOd2pEbjlzalpxV2c?oc=5",
-  "names": [],
-  "one_line": "The Department of Migrant Workers is providing assistance to the family of a deceased seafarer from the vessel Elka Cosmos.",
-  "recent": [
-   {
-    "published": "2026-12-26T09:01:03+00:00",
-    "source": "thechronicle.com.ph",
-    "trade": false
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "thechronicle.com.ph"
-  ],
-  "title": "DMW assures assistance to family of deceased M/T Elka Cosmos seafarer",
-  "topic": "Seafarer death assistance",
   "us": false
  },
  "environmental-pollution-report": {
@@ -9698,45 +9660,6 @@
   "topic": "Steamboat museum relocation",
   "us": true
  },
- "stena-scandinavica-overboard": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-26T13:09:35+00:00",
-  "brk_score": 75,
-  "checked_old": null,
-  "eff": 13,
-  "first_seen": "2026-12-26T13:09:35+00:00",
-  "headlines": [
-   "31-yo Dutch woman missing after falling overboard from Stena Scandinavica ferry"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-26T13:09:35+00:00",
-  "latest": {
-   "link": "https://www.cruisemapper.com/news/17103-dutch-woman-falling-overboard-from-stena-scandinavica-ferry",
-   "published": "2026-12-26T13:09:35+00:00",
-   "title": "31-yo Dutch woman missing after falling overboard from Stena Scandinavica ferry"
-  },
-  "link": "https://www.cruisemapper.com/news/17103-dutch-woman-falling-overboard-from-stena-scandinavica-ferry",
-  "names": [
-   "Stena Scandinavica"
-  ],
-  "one_line": "A 31-year-old Dutch woman is missing after falling overboard from the Stena Scandinavica ferry.",
-  "recent": [
-   {
-    "published": "2026-12-26T13:09:35+00:00",
-    "source": "CruiseMapper cruise news",
-    "trade": true
-   }
-  ],
-  "score": 75,
-  "sources": [
-   "CruiseMapper cruise news"
-  ],
-  "title": "31-yo Dutch woman missing after falling overboard from Stena Scandinavica ferry",
-  "topic": "Ferry passenger overboard",
-  "us": false
- },
  "submarine-tech-explainer": {
   "alerted": null,
   "big_sent": false,
@@ -10862,37 +10785,6 @@
   ],
   "title": "USS New Jersey Hull Found Half as Thick in Areas After 33 Years Afloat",
   "topic": "USS New Jersey hull",
-  "us": true
- },
- "victory-ships-maintenance": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -37,
-  "first_seen": "2026-12-26T13:09:35+00:00",
-  "headlines": [
-   "Victory Ships Undergo Drydock and Maintenance"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-26T13:09:35+00:00",
-  "latest": {
-   "link": "https://cruiseindustrynews.com/cruise-news/2026/12/victory-cruise-lines-ships-undergo-drydock-and-maintenance/",
-   "published": "2026-12-25T15:30:16+00:00",
-   "title": "Victory Ships Undergo Drydock and Maintenance"
-  },
-  "link": "https://cruiseindustrynews.com/cruise-news/2026/12/victory-cruise-lines-ships-undergo-drydock-and-maintenance/",
-  "names": [
-   "Victory I",
-   "Victory II"
-  ],
-  "one_line": "Victory Cruise Lines' vessels are undergoing routine drydock and maintenance at a shipyard in Jacksonville, Florida.",
-  "recent": [],
-  "score": 25,
-  "sources": [
-   "Cruise Industry News"
-  ],
-  "title": "Victory Ships Undergo Drydock and Maintenance",
-  "topic": "Victory ships maintenance",
   "us": true
  },
  "volcano-eruption-guatemala": {

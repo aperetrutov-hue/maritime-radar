@@ -1,5 +1,5 @@
 {
- "ai_calls": 159,
+ "ai_calls": 160,
  "alerts": [],
  "blocked": [
   {
@@ -101,6 +101,11 @@
    "conf": 90,
    "reason": "Ongoing regional conflict in Iraq involving military activity.",
    "title": "Explosions heard in Iraqi capital Baghdad"
+  },
+  {
+   "conf": 100,
+   "reason": "Ongoing attacks on commercial shipping in the Red Sea and Iran-related conflict zones.",
+   "title": "Tanker attacks in the Iran war and the Red Sea: ships hit, with sources"
   }
  ],
  "items": [
@@ -1208,6 +1213,13 @@
    "score": 50,
    "story": "jeju-tanker-spill",
    "title": "Jeju Oil Spill Unlike Taean as Toxicity Concerns and Resentment Toward Fishing Cooperatives Slow Public Participation",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "coast-guard-rescue-operation",
+   "title": "Fishing vessel with 7 crew rescued off Barren Island",
    "us": false
   }
  ],
