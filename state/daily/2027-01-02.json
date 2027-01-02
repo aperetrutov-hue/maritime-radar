@@ -1,5 +1,5 @@
 {
- "ai_calls": 37,
+ "ai_calls": 39,
  "alerts": [],
  "blocked": [
   {
@@ -193,6 +193,48 @@
    "story": "titanic-historical-reference",
    "title": "Spotlight: Finding Titanic. Da Vinci Center explores real mission of Dr. Robert Ballard",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "buzios-boat-accident",
+   "title": "After Búzios boat deaths, police and Navy examine rescue and safety",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "buzios-boat-accident",
+   "title": "Boat Operator Blames Diogenes Vinicius' Wife And Nanny For Accident, Witnesses Dispute His Claim",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 60,
+   "story": "buzios-boat-accident",
+   "title": "Tragedy in Brazil: Santos declare 3-day mourning after goalkeeper Diogenes, 25, his baby son and mother d",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "murray-river-boat-capsizing",
+   "title": "Change revealed in Jarman Impey boating incident investigation",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 35,
+   "story": "cruise-news-roundup-dec-2026",
+   "title": "MSC Seaside Drops Port of Call Due to Cuba Situation",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 40,
+   "story": "jeju-tanker-spill",
+   "title": "Jeju Oil Spill Cleanup Zone Expands From Gujwa-eup to Seongsan-eup in Seogwipo",
+   "us": false
   }
  ],
  "morning_sent": false,
