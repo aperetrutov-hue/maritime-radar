@@ -1,5 +1,5 @@
 {
- "ai_calls": 22,
+ "ai_calls": 23,
  "alerts": [],
  "blocked": [
   {
@@ -166,6 +166,20 @@
    "score": 30,
    "story": "dunkirk-lifeboat-restoration",
    "title": "A 35-foot wooden lifeboat that ran soldiers off the beach at Dunkirk and came home with her stern shot up is back on the water, after an English boatbuilder bought her for exactly what Britain's Girl Guides had raised to build her during World War II",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "local-fire-accident",
+   "title": "Dog dies in Lenoir City house fire on New Year’s Eve, fire department says",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "highway-accident",
+   "title": "Burnley fatal collision: Pedestrian, 80, dies on New Year’s Eve",
    "us": false
   }
  ],
