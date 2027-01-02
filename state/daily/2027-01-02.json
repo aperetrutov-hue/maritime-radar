@@ -1,5 +1,5 @@
 {
- "ai_calls": 42,
+ "ai_calls": 43,
  "alerts": [],
  "blocked": [
   {
@@ -234,6 +234,27 @@
    "score": 40,
    "story": "jeju-tanker-spill",
    "title": "Jeju Oil Spill Cleanup Zone Expands From Gujwa-eup to Seongsan-eup in Seogwipo",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "none",
+   "title": "570 passengers await ferry trips at Balanacan port",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "drug-seizure-vessel",
+   "title": "Guyana finds two vessels in suspected Waini River drug operation",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "tourist-boat-sinking-waves",
+   "title": "Pleasure boat sinks in Kalymnos",
    "us": false
   }
  ],
