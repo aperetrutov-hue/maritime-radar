@@ -8872,11 +8872,26 @@
   "what": "A box truck exploded in Manhattan's East Village, leaving at least three people injured and prompting a police investigation."
  },
  {
-  "alts": [],
+  "alts": [
+   [
+    "airport",
+    "closure",
+    "gear",
+    "hollywood",
+    "injurie",
+    "international",
+    "landed",
+    "lauderdale",
+    "nose",
+    "resulting",
+    "temporary"
+   ]
+  ],
   "at": "2027-01-01T22:53:28+00:00",
   "id": [
    "a320",
    "airbus",
+   "fll",
    "fort",
    "jetblue",
    "lauderdalehollywood"
@@ -8886,6 +8901,7 @@
   "niche": "FLIGHT",
   "src": "first",
   "tid": [
+   "fll",
    "jetblue"
   ],
   "tk": [
@@ -9005,5 +9021,31 @@
    "truck"
   ],
   "what": "At least 8 people were injured after a box truck exploded in New York City's East Village."
+ },
+ {
+  "alts": [],
+  "at": "2027-01-02T10:40:35+00:00",
+  "id": [
+   "manhattan",
+   "manhattans",
+   "village"
+  ],
+  "key": "manhattan-east-village-truck-explosion",
+  "kind": "event",
+  "niche": "ROAD",
+  "src": "first",
+  "tid": [
+   "manhattan"
+  ],
+  "tk": [
+   "debri",
+   "east",
+   "exploded",
+   "injurie",
+   "resulting",
+   "significant",
+   "truck"
+  ],
+  "what": "A box truck exploded in Manhattan's East Village, resulting in 8 injuries and significant debris."
  }
 ]
