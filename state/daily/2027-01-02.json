@@ -1,5 +1,5 @@
 {
- "ai_calls": 118,
+ "ai_calls": 119,
  "alerts": [],
  "blocked": [
   {
@@ -56,6 +56,26 @@
    "conf": 100,
    "reason": "Threats to maritime oil infrastructure in a conflict zone",
    "title": "Iran’s Revolutionary Guard threatens oil terminals in Persian and Oman gulfs"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "2 Indian Seafarers Among 3 Missing After Supertanker Struck Near Strait Of Hormuz"
+  },
+  {
+   "conf": 90,
+   "reason": "Military naval expansion and drills in a contested region.",
+   "title": "China Unveils New 64-Cell Type 052D Destroyer Jiujiang After Yellow Sea Drills"
+  },
+  {
+   "conf": 100,
+   "reason": "Active military strikes and naval deployment in a conflict zone.",
+   "title": "US Resumes Strikes On Iran With Two Aircraft Carriers In The Region"
+  },
+  {
+   "conf": 70,
+   "reason": "Tanker fire involving a vessel bound for a country under heavy international sanctions.",
+   "title": "Tanker Bound For Russia Catches Fire Off Denmark, Crew Evacuated By Helicopter"
   }
  ],
  "items": [
@@ -890,6 +910,48 @@
    "score": 0,
    "story": "none",
    "title": "Manhattan Truck Explosion Injures Five on New Year's Day",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "abandoned-boat-recovery",
+   "title": "US Coast Guard Removes 925 Gallons Of Oily Water From 101-Year-Old Grounded Schooner",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "indonesia-maritime-accidents",
+   "title": "300 Passengers Evacuated From Ferry Stranded Off Indonesia For Nearly 19 Hours",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 65,
+   "story": "tugboat-capsizes-colonia",
+   "title": "Tugboat Captain Dies After Vessel Capsizes While Assisting Passenger Ferry In Uruguay",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "hms-glasgow-fire-flooding",
+   "title": "UK’s First Type 26 Frigate HMS Glasgow Was Not Flooded By Sabotage As BAE Systems Probes The Cause",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "ancient-shipwreck-discovery",
+   "title": "World’s Oldest Known Shipwreck Found Off Turkey Leads BBC List Of 2026’s Biggest Discoveries",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "milwaukee-clipper-relocation",
+   "title": "Oldest US Passenger Steamship On The Great Lakes Asked To Leave Its Michigan Berth",
    "us": true
   }
  ],
