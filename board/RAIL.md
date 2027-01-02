@@ -1,4 +1,4 @@
-# News board — Sat 02 Jan 04:17 Vilnius
+# News board — Sat 02 Jan 04:46 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -11,7 +11,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 62 outlets · first report 32 h ago · [news](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPWmpVeGtjanhuTVVzNEU4OVphUXZZX29FbTFYTjh4OUNjQksyU19kNHBNaC1vYXBMSFR4SVlYUDJfZ1FMZmZtSklXSGlnOWVwcWo0SV9UY1V4X3Q1YzhzVVFaV2VSWklOUzBWZW5talBaeS1GdFZwN3FFXzc1cC1rdm5YXzVrZUJ0bk1jUnhiYVBoQmRlTG1EcE1MbnIxWGhMVlpmQjBEenVmQnpoaFpDaEl5ZmpiOUFpVmxwUGozTW1xbU9fLUJpNkpibk5VUjNxNl9LRXcwaXE4amc?oc=5)
 - **45** 📹 **Jajpur train derailment** — A coal-laden goods train has derailed at Haridaspur station in the Jajpur district.
   - Angle: Coal-laden goods train derails in Jajpur · Show: derailment scene
-  - 3 outlets · first report 13 h ago · [news](https://news.google.com/rss/articles/CBMiYkFVX3lxTE42TGxwajRLOXgzQllHUjk2dWFIQUxRRnlqdWhOb3YyaHBBMmhYNWplb200QXM5Mk5hSExFSGJrMmo4czlpVzJTbjZKQ2hVQW04dm1sblZfbU5TYlJHVnZhT19n?oc=5)
+  - 3 outlets · first report 14 h ago · [news](https://news.google.com/rss/articles/CBMiYkFVX3lxTE42TGxwajRLOXgzQllHUjk2dWFIQUxRRnlqdWhOb3YyaHBBMmhYNWplb200QXM5Mk5hSExFSGJrMmo4czlpVzJTbjZKQ2hVQW04dm1sblZfbU5TYlJHVnZhT19n?oc=5)
 - **45** 🇺🇸 **Norfolk Southern East Palestine settlement** — Norfolk Southern has reached a $165 million settlement with Ohio and Pennsylvania regarding the 2023 East Palestine train derailment.
   - Angle: Norfolk Southern reaches $165 million settlement for East Palestine derailment · Show: press conference
   - 42 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMiggFBVV95cUxOd1oyUGd5OE04aFROcmVDTHgwRUF3QWFORGVaY1NBOFVRaHNqYmREZm52TzBzWmh1OFE4WTUzYUJ4MHh6TW45OGVIZDdqdkc5ckRWcF9ZbXZfZXdHZlVYQ2dIUkxlMzlmRi1wcFFLS2RUeHFVWlY5SERfUGc4N2didjF3?oc=5)

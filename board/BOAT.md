@@ -1,4 +1,4 @@
-# News board — Sat 02 Jan 04:17 Vilnius
+# News board — Sat 02 Jan 04:46 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -8,13 +8,10 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 5 outlets · first report 33 h ago · [news](https://news.google.com/rss/articles/CBMihAFBVV95cUxQT1dxWWFiQWFoNVdfWkxnVkxnamhoSW5SN2FsYzZ4Wmd3ZkMxbzJOSXBOaEsxVnpyR0I0RmxWT2xlTk1sMEZSYVppWjItQklPQ0VWVS1JUUVoV2xvZTdscUZjV0w3a0tpN3lMZGhDdVRYNk8yd1lfcHgyZW40UXVtTUtGZUQ?oc=5)
 - **60** 🇺🇸 📹 **Tampa boat house fire body found** — A man was found dead inside a boat during a destructive New Year's Eve residential fire in Tampa, Florida.
   - Angle: Man Found Dead Inside Boat During New Year's Eve Residential Fire in Tampa · Show: firefighters battling boat and house fire · Next: Medical examiner cause of death determination
-  - 2 outlets · first report 22 h ago · [news](https://news.google.com/rss/articles/CBMihAFBVV95cUxQT1dxWWFiQWFoNVdfWkxnVkxnamhoSW5SN2FsYzZ4Wmd3ZkMxbzJOSXBOaEsxVnpyR0I0RmxWT2xlTk1sMEZSYVppWjItQklPQ0VWVS1JUUVoV2xvZTdscUZjV0w3a0tpN3lMZGhDdVRYNk8yd1lfcHgyZW40UXVtTUtGZUQ?oc=5)
+  - 2 outlets · first report 23 h ago · [news](https://news.google.com/rss/articles/CBMihAFBVV95cUxQT1dxWWFiQWFoNVdfWkxnVkxnamhoSW5SN2FsYzZ4Wmd3ZkMxbzJOSXBOaEsxVnpyR0I0RmxWT2xlTk1sMEZSYVppWjItQklPQ0VWVS1JUUVoV2xvZTdscUZjV0w3a0tpN3lMZGhDdVRYNk8yd1lfcHgyZW40UXVtTUtGZUQ?oc=5)
 - **59** **Boat capsizing tragedy** — A boat capsized resulting in the deaths of four people, including three children.
   - Angle: Four dead, including three children, in boat capsizing tragedy · Show: rescue scene · Next: Official investigation report
-  - 2 outlets · first report 5 h ago · [news](https://news.google.com/rss/articles/CBMipAFBVV95cUxORDlWV21wM3FBVThYNlFOUXFTN2steGdHYWdjWTdhQnhVTlpZcXd5dWhvWnpvNlJfdEFBZXB6Qm0ySV9pa2VVcU1fa21qbWs2S3FGNkFRQkYtOFFWTnhTRERmY0VZRXp3cVhLbG03NXE4N1dKaldlV1RPNEN4SGY2Z2E2RU9VYXVPQUh4RTBPUS14b1N5aFRZeWllek5iaUVtMjJtVw?oc=5)
-- **52** 🇺🇸 📹 **Maine ship sinking** — A 101-year-old ship anchored in Maine sank during the recent nor'easter.
-  - Angle: 101-year-old ship sinks in Maine during nor'easter · Show: sunken ship footage
-  - 8 outlets · first report 47 h ago · [news](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQ1NydmgxU0lSTFRYLXJSUkRzMmdSc1VNVkdqa0JPdmJIUWVfa0tsY3N4RzJQbUxRdnExTWFheXNlTk96VElrcU5QbzFORVJpb0RNOVZXV1h1VlVxTl96V0tmWkhITV9Wdk5rbHR6SlZycDJTcjduWldhX3VkRWpZWld5VlpKM29t?oc=5)
+  - 2 outlets · first report 6 h ago · [news](https://news.google.com/rss/articles/CBMipAFBVV95cUxORDlWV21wM3FBVThYNlFOUXFTN2steGdHYWdjWTdhQnhVTlpZcXd5dWhvWnpvNlJfdEFBZXB6Qm0ySV9pa2VVcU1fa21qbWs2S3FGNkFRQkYtOFFWTnhTRERmY0VZRXp3cVhLbG03NXE4N1dKaldlV1RPNEN4SGY2Z2E2RU9VYXVPQUh4RTBPUS14b1N5aFRZeWllek5iaUVtMjJtVw?oc=5)
 - **49** 🇺🇸 **Lake Tawakoni boater recovery** — The body of a missing boater has been recovered from Lake Tawakoni.
   - Angle: Body of Missing Boater Recovered from Lake Tawakoni · Show: recovery scene
   - 5 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMitAFBVV95cUxQNlVad1pGbGFsRGNiUTJKWUZrTnl2WkRKdVM5LVJQRGNfZWYtVlhjTjBzNTBiQTR0YnFKSW5UT3RMQkN1dm1IcE5ZY2hxa3ZSbUpISE9LeWRISXNaYlpKUTdUWGZKWXNHX3Fadkh4WW9KWU9qbDFVZ3RxRVU2WnpJTEZ6Rm53Y0g1Yk02cFJUUnE5aXVHX00yMXM1WFh0SDJHOUROc3JwSUZnSFlyMThOdmQwSnk?oc=5)
@@ -26,7 +23,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 3 outlets · first report 34 h ago · [news](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdjRhb28zOHFzWXR6MDJsX2FDS184T1pRVEZDOUhEMHZabnVUQ2ZMNzBMNHBiVk83X2dpa0pzSkJ5ZlBWVG0tVUtFNlRFQ1JzTFdaVnYtT0NiZWpnYTJiWlowX1Fla3FTb0daOXU3Q3J5aTA5M0treWtZRmRCYXdhTkhRb3NEUGwwQ3J3REJpajhSSnNnMk9SZ2dLd3NWWHAtRDBIQmhJOG1vUTdULWRueFhLVnY3RGhlVUVJVWptdjXSAcABQVVfeXFMTWlhQUd0U0FXNDJXLTlEZzI3ckNJS05pZkJUOU9weS1hcFVBRkViMnEzNlUxU2RGM1pTQXZSNVZFQjBsVDNNNmVZaTNsMXV3Ri1aSWxubEROSDA5VUZhZDltNWNCVHRha3lsVktvWE44OXJjdEcwTWdPd0ZWVGRuOGdXc1ItNThEYkVPYTkzenZaNndNakhXUHRfSVB6RDItR3kyb3ZocWJldzNRMjNOVERjT2h1Y0VCWXI1c0loMFFr?oc=5)
 - **47** 📹 **Senegal Mauritania migrant boat sinking** — More than 100 migrants were feared dead after a boat carrying approximately 100 people sank off Senegal and Mauritania.
   - Angle: Dozens Missing and Feared Dead After Migrant Boat Sinks Off West Africa · Show: coast guard rescue operations · Next: Search and rescue updates
-  - 2 outlets · first report 30 h ago · [news](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNUzhZTmZCUHZRSnVqYzBCcWMtbVlucHNZZDJFdk5TQUl0NEFyMXBFVGtqVkU5bkR4OEhCUzZLc3luVm1sYzdKVFl5aDlqZmNsdUI4dDJJNTMzaHoyN2IxT0Nqd20xdkxYNUZJWjZBS2k2WjE3aDNNc2RGbWtBVFZVSEtZTFRJZHAtSjZvMWVqRDVDemU4cGhlRGdOcUxqT2I4VndQbmxzTldsUEU2Q1U3WHRnMnpVa2kyR0ItMzI0YXZxM29RTzROaA?oc=5)
+  - 2 outlets · first report 31 h ago · [news](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNUzhZTmZCUHZRSnVqYzBCcWMtbVlucHNZZDJFdk5TQUl0NEFyMXBFVGtqVkU5bkR4OEhCUzZLc3luVm1sYzdKVFl5aDlqZmNsdUI4dDJJNTMzaHoyN2IxT0Nqd20xdkxYNUZJWjZBS2k2WjE3aDNNc2RGbWtBVFZVSEtZTFRJZHAtSjZvMWVqRDVDemU4cGhlRGdOcUxqT2I4VndQbmxzTldsUEU2Q1U3WHRnMnpVa2kyR0ItMzI0YXZxM29RTzROaA?oc=5)
 - **47** 📹 **Tunisia migrant boat oil rig crash** — More than 25 people, including children, were feared drowned off Tunisia after a migrant boat struck an offshore oil platform.
   - Angle: At Least 25 Feared Drowned as Migrant Boat Hits Oil Platform Off Tunisia · Show: offshore oil rig and rescue vessels · Next: Search updates from humanitarian charities
   - 2 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMijgFBVV95cUxOV08ybEVyemRMSm1MekFnOFZwUkdxQnhYYTZqUWJjZmppeF9qTnoyNmc1MnRtYW5RTDFvWURSb0RUOGpQQ0R1TTRWMThnTTBISnd4NTljQzJTcUVhenM3d1lDUTFHWFVEbW9xeGF2bUh0WHlONk9nVjlJcHNxX0F4UFhXQ1lhal9JMkhpdXBB?oc=5)
@@ -47,4 +44,4 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 3 outlets · first report 34 h ago · [news](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdjRhb28zOHFzWXR6MDJsX2FDS184T1pRVEZDOUhEMHZabnVUQ2ZMNzBMNHBiVk83X2dpa0pzSkJ5ZlBWVG0tVUtFNlRFQ1JzTFdaVnYtT0NiZWpnYTJiWlowX1Fla3FTb0daOXU3Q3J5aTA5M0treWtZRmRCYXdhTkhRb3NEUGwwQ3J3REJpajhSSnNnMk9SZ2dLd3NWWHAtRDBIQmhJOG1vUTdULWRueFhLVnY3RGhlVUVJVWptdjXSAcABQVVfeXFMTWlhQUd0U0FXNDJXLTlEZzI3ckNJS05pZkJUOU9weS1hcFVBRkViMnEzNlUxU2RGM1pTQXZSNVZFQjBsVDNNNmVZaTNsMXV3Ri1aSWxubEROSDA5VUZhZDltNWNCVHRha3lsVktvWE44OXJjdEcwTWdPd0ZWVGRuOGdXc1ItNThEYkVPYTkzenZaNndNakhXUHRfSVB6RDItR3kyb3ZocWJldzNRMjNOVERjT2h1Y0VCWXI1c0loMFFr?oc=5)
 - **40** **Boat capsizing tragedy** — Four people, including three children, died in a boat capsizing on New Year's Day.
   - Angle: New Year’s Day tragedy: Three children, woman dead after boat capsizes · Show: rescue scene photos
-  - 2 outlets · first report 5 h ago · [news](https://news.google.com/rss/articles/CBMihgFBVV95cUxQUy1sSVpKX3oxMFZ4OTVQRm5BcE9ycDhScWNEZ0VuUkI1b3BXQUo0ejVoZVBwQ0FxNTl4M0pOUkZiMEU5VlpqZU9wVWxkZzhtUmx3WkUxenZmTXlNT01kV2RZT0pZT1F1bjdhVjRMV21TN1Bma3RDdVlTSnppb05WbndBZWxqZw?oc=5)
+  - 2 outlets · first report 6 h ago · [news](https://news.google.com/rss/articles/CBMihgFBVV95cUxQUy1sSVpKX3oxMFZ4OTVQRm5BcE9ycDhScWNEZ0VuUkI1b3BXQUo0ejVoZVBwQ0FxNTl4M0pOUkZiMEU5VlpqZU9wVWxkZzhtUmx3WkUxenZmTXlNT01kV2RZT0pZT1F1bjdhVjRMV21TN1Bma3RDdVlTSnppb05WbndBZWxqZw?oc=5)

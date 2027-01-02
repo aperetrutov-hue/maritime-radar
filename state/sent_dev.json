@@ -8929,5 +8929,29 @@
    "truck"
   ],
   "what": "A box truck explosion in Manhattan's East Village injured eight people and left the street covered in debris."
+ },
+ {
+  "alts": [],
+  "at": "2027-01-02T02:46:05+00:00",
+  "id": [
+   "nyc",
+   "york"
+  ],
+  "key": "nyc-truck-explosion",
+  "kind": "event",
+  "niche": "DISASTER",
+  "src": "first",
+  "tid": [
+   "nyc"
+  ],
+  "tk": [
+   "city",
+   "exploded",
+   "injurie",
+   "least",
+   "resulting",
+   "truck"
+  ],
+  "what": "A box truck exploded in New York City, resulting in at least 8 injuries."
  }
 ]
