@@ -547,7 +547,7 @@
  "air-france-miami-security-threat": {
   "added": "2026-12-30T09:17:31+00:00",
   "first": "2026-12-29T00:11:56+00:00",
-  "last_check": "2026-12-30T10:06:27+00:00",
+  "last_check": "2027-01-02T01:18:34+00:00",
   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPVkZfQ1ZBYnRMQThLSUR6S1FTbkZyUWstUHlmakU1d0xXNlR3dk9HLUIyM0VJNmJiMi12NFMtVXpMUU1kYTJmdTVwc2N4OW1KRHMwNy1oa0NwelBYMTJWQ29DeE5mSGVURm9LbHBNV1NSbHlxb0pUeTBPWDZFdHBwSzNqaERBbzNyaVZwUUxZSUQ3R1RrRDBaWjlkWDBhRUVjZGZTQ3pVak15OHRyUG9OMnpSN1lNR1Z3am5wR2RZUUlxcnpO0gHYAUFVX3lxTE1XMExsMFBzX3ZBUUI0djVwZlRKVUNlXzBPWjFkaFdzbHQ2bFlQR1E5Mm9Mam1xcmo0dkk5cmRkRndoQ2FISlJ1NlQtUEdya1g5cVQyVl84QUhsaEtnelJkQk90Um4zc2M2dmFtUi05NzRzVF9FTE05Nk9mZGtMTE8tdG9Tc3lqZXdXQ0lna1VkOFVRSXJ3V1lvS1B2R2FpeEFGTHZMS1VjTzJISDRRM3pMdFlucnlHUnVOVkVpM0RuWWhJNmRUUGlRVkNxd3luc1ROWFpRemZucA?oc=5",
   "next": "official security report",
   "next_date": "2027-01-30",
@@ -2611,10 +2611,10 @@
  "bay-area-storm": {
   "added": "2026-12-30T09:33:02+00:00",
   "first": "2026-12-30T07:30:00+00:00",
-  "last_check": "2026-12-30T09:33:02+00:00",
+  "last_check": "2027-01-02T01:18:34+00:00",
   "link": "https://www.ktvu.com/live-blog/news/bay-area-storm-updates-san-francisco-streets-close-because-flooding",
-  "next": "Damage assessment and power restoration reports",
-  "next_date": "2026-12-31",
+  "next": "Updated casualty count and containment status of floodwaters",
+  "next_date": "2027-01-03",
   "niche": "WEATHER",
   "one_line": "A powerful storm has caused widespread flash flooding, road closures, and power outages across the San Francisco Bay Area.",
   "topic": "Bay Area storm flooding",
@@ -2627,6 +2627,15 @@
     "outlets": 7,
     "size": 7,
     "what": "The National Weather Service has issued a flash flood warning for the Bay Area extending through early Wednesday due to ongoing heavy rainfall."
+   },
+   {
+    "at": "2027-01-02T01:18:34+00:00",
+    "headline": "Heavy rain, snow and flooding: Videos show Northern California winter storm impacts",
+    "kind": "other",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRkZrLVVMUU5yS1M3N0hCQ3owS2F1LVY4WU94bWhtNjl5QXpMUm9oaThsZWZONnVOZHh3LUxCbGJid0tid1pyV2NEYjVpV2gzQ0lrQWpWUlZMOFZlN2diT3ZPakVuYkxrRUlrRnpZWWhkZkMzV2hUQWlLYTZlRFlkcGJ4WU1aU0NyX08wV3BjaUhBOVVUc0FJ?oc=5",
+    "outlets": 4,
+    "size": 6,
+    "what": "Authorities have recovered a body and issued new evacuation orders due to ongoing flooding in the Bay Area."
    }
   ]
  },
@@ -2731,7 +2740,7 @@
  "bomb-cyclone-impact": {
   "added": "2026-12-30T11:34:33+00:00",
   "first": "2026-12-29T16:28:00+00:00",
-  "last_check": "2026-12-30T11:34:33+00:00",
+  "last_check": "2027-01-02T01:18:34+00:00",
   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ZVGRlUTFnVVEwSk9IbWRqVGx2LVA0VC14dzQwYkE2TzJuOUFxeXUwX05LZXJBaHhtNHl4UDlPckxqRWFkSllQT2JSYVVBYk9WNTg2WVMzckxCOXN2b3VSdXpvSEpFSkhBV0F3M1MySk5HSEVpcUNseUNTVnV0VFk?oc=5",
   "next": "Updated casualty figures and power restoration timelines",
   "next_date": "2026-12-31",
@@ -3862,6 +3871,28 @@
   "one_line": "A powerful California storm has triggered flooding, leading to dramatic rescues and the airlift of a stranded man.",
   "topic": "California storm rescues",
   "waves": []
+ },
+ "california-storm-tornado": {
+  "added": "2027-01-02T01:18:34+00:00",
+  "first": "2027-01-01T21:46:42+00:00",
+  "last_check": "2027-01-02T01:18:34+00:00",
+  "link": "https://youtu.be/0Pm21SoJHGk",
+  "next": "Damage assessment reports and total cost of destruction",
+  "next_date": "2027-01-05",
+  "niche": "WEATHER",
+  "one_line": "A powerful atmospheric river has caused severe flooding and a tornado in Southern California.",
+  "topic": "California storm and tornado",
+  "waves": [
+   {
+    "at": "2027-01-02T01:18:34+00:00",
+    "headline": "Winter storm batters California, spawns tornadoes, cuts power as flooding threatens",
+    "kind": "report",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVzBpNlVldndpQU0wUC00WFNjbERZOWh4VjNJbjlkcVZJblJWYmFtQks4aTc0U1Z3SUo5ekU4VVYtVmkxU3c2NEFWWGgzWjdaQXBoc3UyU2JYYU9SMEllNk4tUXQ3UkpYREVROTRNLXBVaFYtQ1Y0MWpQLTY2ajFHcWhSTkVUeGtBZVk2bW9FQXBwM1Bod0thQ0htMGFtbmVuM3RzX2hnaWRNVmhXZnNvRzVpVQ?oc=5",
+    "outlets": 7,
+    "size": 8,
+    "what": "The National Weather Service has officially confirmed that a tornado touched down in Altadena during the severe storm."
+   }
+  ]
  },
  "california-tornado-storm": {
   "added": "2027-01-01T20:57:23+00:00",
@@ -6452,12 +6483,12 @@
   "added": "2026-12-31T05:08:02+00:00",
   "first": "2026-12-30T02:58:00+00:00",
   "last_check": "2026-12-31T05:08:02+00:00",
-  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQREVjeEZIT1RYNF8zTlE3cjdnOVRZdnNDX240Qjc4SmwzUlJETGpvYzNSYmo1NVdpUHU5QUlndjE5NldtWkQ4NzVTUmlrWGZ6OEVzSTk3S0xKS3VyUDdLcTBQSDdCX21KbkNCRjB5bGgtZ1Q3U3pfa21lUmNXbFJFaWxnR3ZPM2hacTRVSjRuS0M2WEdma3pSdUgxcUwzVFdJbmdIT0pJMUhxWkNVb0Y5S3FNRQ?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSG1PbmtOYm1VNXQtWEJRdk9xYldCdkZYcHJMUnRGVm1yNzVSTEJVNW5vWFJfSjg0S1kxdi1Dc0xpbHgyLVFMWVFxSEdoS2JBY3IwQ0xtUG55cVQ4aEs5MmU2R3Bha191c3hFQXYzX1BGODhReFdnZkdLVUlxUkk3N0J3TlhEanZZR0pvem41Slp1WFVjRTB1NEVfZw?oc=5",
   "next": "Court hearing",
   "next_date": "2027-01-03",
   "niche": "BOAT",
-  "one_line": "The boat driver involved in the fatal accident that killed Brazilian soccer star Diógenes Vinicius and three others is blaming the victim's partner and nanny.",
-  "topic": "Diógenes Vinicius boat tragedy",
+  "one_line": "New reports allege blame in the boating accident that killed Brazilian goalkeeper Diógenes Vinicius.",
+  "topic": "Diógenes Vinicius boat accident",
   "waves": []
  },
  "diogenes-vinicius-boat-tragedy": {
@@ -9368,11 +9399,11 @@
   "added": "2027-01-01T23:22:42+00:00",
   "first": "2026-12-31T07:28:38+00:00",
   "last_check": "2027-01-01T23:22:42+00:00",
-  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQY09UR2EyQWY1dWdLbzJ3UXdWSlNJTk1HV19sR3I5czFPMUEyT1lRRVJXNnU5SEMxUjJsTlVvbENzWWhMbTlfU2x6QVYxOVFtc2lxMnNOYjJyUEpjaDVSMzdLelQ0RjN4SUlIRjkwS192bW96TTNaWkRvV3oxSUJrSWlrY1FURlQtcmV1SUd3cXI2MXREbVhHbnFWVXNobmNqaVZDZVk5NkpNSFVCX2VJMw?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNQk90cmY1eWE1R1RpdXRzUGxya3ZCUjdac0dKNi11YnF5dVBJNVN2M1otZkRuTDZrdzdmRWN2S0RtVndPUG9RTG1MaGNVT2h4SmxOZUtnSzZteHZTX1ZyT0FlcnRxOFR6QzBmaHYteXBvWHktWFJ5dENabDdTTlR0NmtRaTZNWEIwTzhxMUh6UDJIOEhybzhRcEltVVhEY2c0Sm9kclRJak13bmJkbVJRUm1ndk5uZ29DZnZxZEVfRDdaTFd0ejZMalc0d9IB0AFBVV95cUxNQXdOdVV5ZkYzbmR0Z1lmaVlDSmtpWXNTR1NaS0d0YnoxVWg3MXk5T01nM3dqX2ZYWnhPeGNISUY5OVA3RlI2dUdpR2trakNac2gzc2JXb0NBS2xOc3VJWVQ5MV9ZaEJSd1pPZnlKU3RfbjIwNlI0VHhDM1BZclRWZjY1X0NlOXlMX0hTT3laczJJeExRVDl4OWlqTW9iZDVqSTZBcmQ4aUZScTR4MDZ4RWxBR1pfdFRCU1JsRFlSLXpXNko2eWNfcmNjT0hHbmxa?oc=5",
   "next": "Final death toll confirmation",
   "next_date": "2027-01-05",
   "niche": "DISASTER",
-  "one_line": "The death toll from the Gurez avalanche has risen to 72, with a 7-year-old boy miraculously found alive after being buried for days.",
+  "one_line": "The death toll from the Gurez avalanche has climbed to 72, with 10 people still missing as rescue operations continue.",
   "topic": "Gurez avalanche disaster",
   "waves": [
    {
@@ -11627,7 +11658,7 @@
  "kilauea-volcano-eruption-2026": {
   "added": "2026-12-30T07:20:19+00:00",
   "first": "2026-12-29T08:52:53+00:00",
-  "last_check": "2026-12-30T07:20:19+00:00",
+  "last_check": "2027-01-02T01:18:34+00:00",
   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSXZ5VEVkWlBwUkxON0ZzeFlHNUxpUTdLZFRwV3RxcWpxNjFLTExBU3FpZURMOWtEWWV0YlJDODdnLXk4UVpUVzZkNVNSdm1mYkxPQUpDVkhrdlpFekZWUk04STNlMnBYT2REUXFPN1lORElLc0JTSXRtUTVDQzM4LU5DSjdHNlFxNklBLVY2NnE2YzhXWk0welhOU2pBNWIzR2w0OGU5bEhLU2RCZ1gzUDZJck0?oc=5",
   "next": "USGS eruption update",
   "next_date": "2026-12-31",
@@ -15016,7 +15047,7 @@
  "mississippi-sound-plane-crash": {
   "added": "2026-12-18T13:35:33+00:00",
   "first": "2026-12-17T21:47:00+00:00",
-  "last_check": "2026-12-30T00:59:01+00:00",
+  "last_check": "2027-01-02T01:18:34+00:00",
   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRWdqd3NiSURoSkg1bHdQNGNLQVR0Zk9RVVRPaXRjT0dmc05PcHd4aDBTV0ktQ3JrTUJkMUV5eFJiQS1yQWJudFAzOEpfMlhRdDJ4cXo5MGlLbTJUc256eUltMzJvTXFlSXd2UXJvdmZRaDMweUxYdmZoeEZlalFQNDJpbGlpcFhKbjFuWWJqM0I2YjdmM0E?oc=5",
   "next": "NTSB update",
   "next_date": "2027-01-18",
@@ -16138,7 +16169,7 @@
  "northeast-nor-easter-power-outages": {
   "added": "2026-12-30T06:21:20+00:00",
   "first": "2026-12-29T12:23:00+00:00",
-  "last_check": "2026-12-30T06:21:20+00:00",
+  "last_check": "2027-01-02T01:18:34+00:00",
   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVHBKU1pPLXQtVWQwU0RucVVuaTFsT3EwTXZfM2ZHaFpMazZhT2h6a0NWZVdVdGNQZGlCbkxKam5HWHVtX1JITE9fX1NGSjRKejV4c2tNOU9XRUxMdWo4cWdkaVk5VER1bklOZFVkX241d1dNeWpZVF9vNGp2VTBUWFFnSU9sQnZkMkdmZEp2Rl9rbE9nOW02QXUwN08?oc=5",
   "next": "power restoration updates",
   "next_date": "2026-12-31",
@@ -16207,7 +16238,7 @@
  "northeast-noreaster-power-outages": {
   "added": "2026-12-30T09:17:31+00:00",
   "first": "2026-12-29T10:11:52+00:00",
-  "last_check": "2026-12-30T10:06:27+00:00",
+  "last_check": "2027-01-02T01:18:34+00:00",
   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWnpWOHJoSFFGX2s4azdNWWZfZXFSQlhDclVtUXVkR1V1MGQxXzFWejVqOGpjTHNWV2UtQXhGR24tTlB5R2psRkZNb29uTzl0SVBLOWRyc2pod25EZGVsTjUyV09UOWhUYVdxM2tHcUNyNHUzYXRzNWpZZzJXdkFNNldQUk9lRVptdXJ3enFwWV9VbXhYZk5teVdR?oc=5",
   "next": "Full power restoration timeline",
   "next_date": "2027-01-02",
@@ -16586,8 +16617,8 @@
   "first": "2027-01-01T17:19:00+00:00",
   "last_check": "2027-01-02T00:49:37+00:00",
   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPM2hRVkE1ZnNQWEVLZDVURVc0NDlFbTI0OVJVZ3RWbXdKTHNhVENSckV5Zi05emxHSHJaMjRPQ1dZSURUajN5bDQzUGRaaFVEQ0JSaENtakxyRHlWUGZYR3ZqMHU1TDNPSi1ZSURyMC1hM3ExZU5wYWdHeHFVQVpZam1OVEJlVmVfWW1xcNIBjAFBVV95cUxPM2hRVkE1ZnNQWEVLZDVURVc0NDlFbTI0OVJVZ3RWbXdKTHNhVENSckV5Zi05emxHSHJaMjRPQ1dZSURUajN5bDQzUGRaaFVEQ0JSaENtakxyRHlWUGZYR3ZqMHU1TDNPSi1ZSURyMC1hM3ExZU5wYWdHeHFVQVpZam1OVEJlVmVfWW1xcA?oc=5",
-  "next": "Formal criminal charges filed against the operator",
-  "next_date": "2027-01-05",
+  "next": "FDNY investigation report",
+  "next_date": "2027-01-09",
   "niche": "ROAD",
   "one_line": "At least 8 people were injured after a box truck exploded in New York City's East Village.",
   "topic": "East Village truck explosion",
@@ -16619,12 +16650,12 @@
   "added": "2027-01-02T00:49:37+00:00",
   "first": "2027-01-01T18:22:00+00:00",
   "last_check": "2027-01-02T00:49:37+00:00",
-  "link": "https://youtu.be/Mxwv33SZIxo",
-  "next": "Formal criminal charges filed against the operator",
-  "next_date": "2027-01-05",
+  "link": "https://youtu.be/j5hTSI8Ftus",
+  "next": "FDNY investigation report",
+  "next_date": "2027-01-09",
   "niche": "DISASTER",
-  "one_line": "At least 8 people were injured after a box truck exploded in New York City's East Village.",
-  "topic": "East Village truck explosion",
+  "one_line": "At least 8 people were injured after a box truck exploded in New York City.",
+  "topic": "NYC box truck explosion",
   "waves": [
    {
     "at": "2027-01-02T00:49:37+00:00",
@@ -19314,7 +19345,7 @@
    "schooner-roseway-sinking"
   ],
   "first": "2026-12-29T11:24:00+00:00",
-  "last_check": "2026-12-30T10:06:27+00:00",
+  "last_check": "2027-01-02T01:18:34+00:00",
   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdXRhVThCUm9POTRLVlN0dV9wZFlxcktPeWI4YXBqNHZwMnE5TGpkMUNZakdRb0MzSFprdHZDTEdBRU45MEFhM0FqVTNEZmRXV3g0ZnBzcW5ZNEVLdi1DSUxsZGlsRW9jY05MLUVkQ0cwYVpaZTRoNFY1VEhGMTNqVXpyZUw3eC15emJTelNPcw?oc=5",
   "next": "Salvage and wreck removal report",
   "next_date": "2027-01-10",
@@ -19914,7 +19945,7 @@
  "seattle-metro-snow-storm-traffic": {
   "added": "2026-12-21T15:48:31+00:00",
   "first": "2026-12-21T00:54:31+00:00",
-  "last_check": "2026-12-30T00:29:34+00:00",
+  "last_check": "2027-01-02T01:18:34+00:00",
   "link": "https://youtu.be/9Q7nTmKsGLU",
   "niche": "WEATHER",
   "one_line": "Snow swept over the Seattle metro area during a winter storm, severely impacting traffic and airport travel.",
