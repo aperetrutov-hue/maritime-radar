@@ -1,5 +1,5 @@
 {
- "ai_calls": 124,
+ "ai_calls": 128,
  "alerts": [],
  "blocked": [
   {
@@ -76,6 +76,11 @@
    "conf": 70,
    "reason": "Tanker fire involving a vessel bound for a country under heavy international sanctions.",
    "title": "Tanker Bound For Russia Catches Fire Off Denmark, Crew Evacuated By Helicopter"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "The £38m superyacht decaying on a London quayside due to Putin’s war"
   }
  ],
  "items": [
@@ -960,6 +965,34 @@
    "story": "environmental-pollution-report",
    "title": "The 2021 Sinking of the X-Press Pearl Spread Plastic Pellets Along Sri Lanka’s Coast",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "buzios-boat-accident",
+   "title": "Last words of footballer, 25, killed in boat accident as cause of death revealed",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "history-trivia-list",
+   "title": "Deutsche Luft Hansa 1926: How the First Lufthansa Began",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "sports-news",
+   "title": "Richmond vs. Port Adelaide - Game Summary - May 2, 2027",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "local-fire-accident",
+   "title": "Wood stove fire contained at Milo home on Ferry Road, Milo ME",
+   "us": true
   }
  ],
  "morning_sent": true,
