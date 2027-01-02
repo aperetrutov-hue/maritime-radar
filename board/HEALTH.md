@@ -1,17 +1,14 @@
-# News board — Sat 02 Jan 16:33 Vilnius
+# News board — Sat 02 Jan 17:03 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## HEALTH
 - **51** 🇺🇸 **Point Reyes cheese recall** — Point Reyes Farmstead Cheese Company has issued a nationwide recall for multiple soft cheeses due to a listeria outbreak that has hospitalized two people.
   - Angle: Nationwide cheese recall issued over listeria outbreak · Show: product photos · Next: CDC update on illnesses
-  - 13 outlets · first report 33 h ago · [news](https://news.google.com/rss/articles/CBMiywFBVV95cUxQT1FxYWxMV0d0Tk41QkZOTGdVYnVPbXhRY2dYQlc3VS0zLTN3QVpvb1A5SGVxSzVtSXZjYWxVLUJpMEdJVFdwY1ZkYkRpcEJGRHFyWE5zWjk1VFA1cllEZUp3Q3NpMkxra1R4Yk42UHVBbGFTNnFGOXRYZzBFYXFNam1LZGVxbFZnckpLTlB3S1VxSXUyZW8zS254VDNpbEhTNWVXZTh0akFWTjNrNmQxNEtkSmVYRWlncFpFRGlZbW9VbXJ3RG9WR3pPdw?oc=5)
+  - 13 outlets · first report 34 h ago · [news](https://news.google.com/rss/articles/CBMiywFBVV95cUxQT1FxYWxMV0d0Tk41QkZOTGdVYnVPbXhRY2dYQlc3VS0zLTN3QVpvb1A5SGVxSzVtSXZjYWxVLUJpMEdJVFdwY1ZkYkRpcEJGRHFyWE5zWjk1VFA1cllEZUp3Q3NpMkxra1R4Yk42UHVBbGFTNnFGOXRYZzBFYXFNam1LZGVxbFZnckpLTlB3S1VxSXUyZW8zS254VDNpbEhTNWVXZTh0akFWTjNrNmQxNEtkSmVYRWlncFpFRGlZbW9VbXJ3RG9WR3pPdw?oc=5)
 - **45** 🇺🇸 **Bird flu outbreak** — Bird flu has been confirmed at commercial and backyard poultry operations in Arkansas.
   - Angle: Bird flu confirmed at Arkansas poultry operations · Show: none
-  - 5 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPWHItT3cwc296dk1RUzc4VVFvWmdoQjJDN0x3aW45TTlFZXdWaHBtYjF3LS1CM2d0ckc1WS1CYTUxekxIelVQQVpWdk5XZVZXNkRUVFNIcWZGOUdGc1lNM21PQjdJX2VlSXo3Uk5NQ19lQVJsNUsyMjFBaEVIT3IxTFFFb1ZsY2F0TG1yb0w4dE5JVEYycmVVTVRqdnFkTkRpRVVxaHp3X1AzbkpJMDBycEN1bUtEUmE4SVR3SVdRNm1GLTJva0pMbzFXWE1JTFJEV2VF?oc=5)
+  - 5 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPWHItT3cwc296dk1RUzc4VVFvWmdoQjJDN0x3aW45TTlFZXdWaHBtYjF3LS1CM2d0ckc1WS1CYTUxekxIelVQQVpWdk5XZVZXNkRUVFNIcWZGOUdGc1lNM21PQjdJX2VlSXo3Uk5NQ19lQVJsNUsyMjFBaEVIT3IxTFFFb1ZsY2F0TG1yb0w4dE5JVEYycmVVTVRqdnFkTkRpRVVxaHp3X1AzbkpJMDBycEN1bUtEUmE4SVR3SVdRNm1GLTJva0pMbzFXWE1JTFJEV2VF?oc=5)
 - **41** 🇺🇸 **Arkansas bird flu outbreak** — Highly pathogenic avian influenza has been confirmed in two Arkansas counties, impacting over 50,000 birds.
   - Angle: Bird flu confirmed in two Arkansas counties · Show: poultry farm footage · Next: CDC update
-  - 7 outlets · first report 44 h ago · [news](https://news.google.com/rss/articles/CBMiygFBVV95cUxQb0RKQTd3QXFmekJwb3lTWFN1YTNpczJZV1lmeDdDbnRLaGZ0cklUc0RfQ050LXZja05idWdTa2tjd0tSZ3pTRjd3WFVuMER4SDJ3dndtSjdSUnJodWRhdFVZVXNYelpNR21zR3NkU200ZEVxQWZzNHFDZGl1WENnT2R0WmM2U0o0ME12NEsxRHI0OV9Sc2M1bHUyaUtzNVFDcEl0Y0YxZGR5Q0RuaWdyN3d6dGh0bTJBclFFVTFCTjRGTEF2aU4yZVhR?oc=5)
-- **41** 🇺🇸 **Nebraska measles outbreak** — Health officials have confirmed seven cases of measles in a southwest Nebraska family.
-  - Angle: Seven measles cases confirmed in southwest Nebraska · Show: none · Next: CDC health advisory
-  - 15 outlets · first report 41 h ago · [news](https://news.google.com/rss/articles/CBMiigFBVV95cUxPS0FGSjRBb08yQUxQQW01VlZDaHFwUG5Od0w1eVpNaExoWWpYVDRlbkNpekdEU1h5d3JQcDU0dm9ydjhCZkpMbWlOeS1GaFBZWWx4akUtN3VqM1ZUQi14Z0dSS0stQm5ZRjVySmh2WjhDVnBtenR2bXNQbnpUS2poSDQwbUVpQi1iMUE?oc=5)
+  - 7 outlets · first report 45 h ago · [news](https://news.google.com/rss/articles/CBMiygFBVV95cUxQb0RKQTd3QXFmekJwb3lTWFN1YTNpczJZV1lmeDdDbnRLaGZ0cklUc0RfQ050LXZja05idWdTa2tjd0tSZ3pTRjd3WFVuMER4SDJ3dndtSjdSUnJodWRhdFVZVXNYelpNR21zR3NkU200ZEVxQWZzNHFDZGl1WENnT2R0WmM2U0o0ME12NEsxRHI0OV9Sc2M1bHUyaUtzNVFDcEl0Y0YxZGR5Q0RuaWdyN3d6dGh0bTJBclFFVTFCTjRGTEF2aU4yZVhR?oc=5)
