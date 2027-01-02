@@ -1,5 +1,5 @@
 {
- "ai_calls": 180,
+ "ai_calls": 181,
  "alerts": [],
  "blocked": [
   {
@@ -111,6 +111,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "Iran's Islamic Revolutionary Guard Corps (IRGC): “Tankers Barred from Docking in the Persian Gulf and the Gulf of Oman” [U.S.-Iran War Resumes]"
+  },
+  {
+   "conf": 100,
+   "reason": "Escalating military tensions and threats to maritime oil infrastructure in the Persian Gulf.",
+   "title": "Gulf Shipping Crisis Enters Dangerous New Phase as U.S. Resumes Iran Offensive"
   }
  ],
  "items": [
@@ -1289,6 +1294,48 @@
    "story": "ferry-grounding-denmark",
    "title": "Scandlines ferry Berlin runs aground off Denmark with 290 people on board",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "highway-accident",
+   "title": "Crash sends car into pillar at central Lincoln gas station",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "jetblue-landing-gear-collapse",
+   "title": "JetBlue plane slides partially off runway during emergency landing in Fort Lauderdale, 2 injured",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "ancient-shipwreck-discovery",
+   "title": "The hunt for 1589 shipwreck full of 23 tonnes of gold and silver buried off European coast",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "local-fire-accident",
+   "title": "Heat and smoke at Northside Parkway fire alarm, Atlanta GA",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "local-fire-accident",
+   "title": "Fireworks reported before brush fire in Maui’s Iao Valley",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "whale-safari-encounter",
+   "title": "6 places across America to see whales in the wild and the best months to go",
+   "us": true
   }
  ],
  "morning_sent": true,
