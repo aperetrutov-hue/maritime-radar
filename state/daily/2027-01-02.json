@@ -1,5 +1,5 @@
 {
- "ai_calls": 55,
+ "ai_calls": 56,
  "alerts": [],
  "blocked": [
   {
@@ -352,6 +352,13 @@
    "story": "coast-guard-rescue-operation",
    "title": "70-year-old hiker rescued after a week missing on Michigan island",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "prestige-oil-spill-settlement",
+   "title": "Sinking of the Prestige Tanker in 2002 Contaminated Coasts in Spain and France",
+   "us": false
   }
  ],
  "morning_sent": false,
