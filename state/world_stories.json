@@ -1863,7 +1863,7 @@
    "bsinews.id",
    "cwibc.co.id"
   ],
-  "pot": 78,
+  "pot": 74,
   "proven": true,
   "sent": null,
   "size": 7,
@@ -2151,7 +2151,7 @@
    "wiki-vu.vublox.com",
    "www.mltzm.com"
   ],
-  "pot": 54,
+  "pot": 50,
   "proven": true,
   "sent": null,
   "size": 6,
@@ -2330,7 +2330,7 @@
    "People.com",
    "TMZ"
   ],
-  "pot": 31,
+  "pot": 27,
   "proven": false,
   "sent": null,
   "size": 4,
@@ -3220,7 +3220,7 @@
    "People.com",
    "TotalProSports"
   ],
-  "pot": 90,
+  "pot": 86,
   "proven": true,
   "sent": null,
   "size": 9,
@@ -3800,7 +3800,7 @@
    "امید رادیو",
    "联合早报"
   ],
-  "pot": 68,
+  "pot": 64,
   "proven": false,
   "sent": null,
   "size": 9,
@@ -10266,7 +10266,7 @@
    "cedarnews.net",
    "cwibc.co.id"
   ],
-  "pot": 88,
+  "pot": 94,
   "proven": true,
   "sent": null,
   "size": 8,
@@ -10277,29 +10277,28 @@
   "visual_what": "storm clouds and damage",
   "war": false,
   "yt_best": {
-   "channel": "CBS LA",
-   "comp": false,
-   "hours": 4.0,
-   "title": "Watch Live: Storm prompts flooding and tornado watch in Southern California",
-   "vid": "MFLtNvBTG74",
-   "views": 71753,
-   "vph": 17867,
-   "x": 56
+   "channel": "Tornado Paigeyy🌪️",
+   "hours": 14.1,
+   "title": "High Risk Flash Flooding California | Southern California Flooding | Live Storm Chase",
+   "vid": "dtbFUEevnC4",
+   "views": 438349,
+   "vph": 31005,
+   "x": 0
   },
   "ytc": {
    "best": {
-    "channel": "KTLA 5",
-    "hours": 19.3,
-    "title": "Severe storm hits Southern California - Thursday 10 a.m. update",
-    "vid": "SrPQRO-Abrw",
-    "views": 125240,
-    "vph": 6480
+    "channel": "Tornado Paigeyy🌪️",
+    "hours": 14.1,
+    "title": "High Risk Flash Flooding California | Southern California Flooding | Live Storm Chase",
+    "vid": "dtbFUEevnC4",
+    "views": 438349,
+    "vph": 31005
    },
-   "best_vph": 6480,
+   "best_vph": 31005,
    "footage": false,
-   "n": 9
+   "n": 8
   },
-  "ytc_at": "2027-01-01T13:41:39+00:00"
+  "ytc_at": "2027-01-02T16:01:02+00:00"
  },
  "california-train-bridge-derailment": {
   "angle": "High winds blow freight train cars off Northern California bridge",
@@ -10500,18 +10499,18 @@
   "ytc_at": "2026-12-28T15:36:54+00:00"
  },
  "california-winter-storm-2027": {
-  "angle": "California storm: Mobile homes swept away as flash floods hit Southern California",
+  "angle": "Southern California pounded by historic storm, levees fail",
   "event": true,
   "first": "2026-12-31T07:00:00+00:00",
   "first_seen": "2027-01-01T04:00:45+00:00",
   "fresh": true,
   "last_dev": "2027-01-02T08:06:11+00:00",
-  "last_seen": "2027-01-02T14:33:51+00:00",
-  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSzQ3Tk4tZXdsX0diUDZ0MWZTeS1vZ1BwbGlBWjBTVzNpdjZ4X3Iwc0JBY2ozcXNPTC10MFVSMWpJRnhja2xzRzMwaDZMemtVLUlfUlY4SDlSUEV0T1owMkxmbEdkQmlXcFhpZWQ5Rmkya050akRvdWVPck5mZzFTM0dDeXRaUWh6Nk5aZnhqTVJ1SmQ1dmg5eHJVMU5OTzNtcVp5U21vUy1jNk5LSEozTHJQcGpYUDQ?oc=5",
-  "next": "Additional rainfall and flood warnings",
+  "last_seen": "2027-01-02T16:01:02+00:00",
+  "link": "https://youtu.be/raEskDAh0m4",
+  "next": "Damage assessment and weather update",
   "next_date": "2027-01-03",
   "niche": "WEATHER",
-  "one_line": "A powerful winter storm is causing flash floods, levee failures, and blizzard conditions across California.",
+  "one_line": "A powerful winter storm in Southern California has caused levee failures, mudslides, and the destruction of mobile homes.",
   "outlets": [
    "13WMAZ",
    "ABC News - Breaking News, Latest News and Videos",
@@ -10554,13 +10553,13 @@
   "proven": true,
   "sent": null,
   "size": 9,
-  "title": "New Year’s storm batters California with more drenching rains and a blizzard in the mountains",
+  "title": "Mobile homes swept away and levees fail as powerful storm pounds SoCal. Watch team coverage",
   "topic": "California winter storm",
   "trend": "tornado watch",
   "trend_traffic": 10000,
   "us": 2,
   "visual": 3,
-  "visual_what": "flooding and storm damage",
+  "visual_what": "flooding and mudslides",
   "war": false,
   "yt_best": {
    "channel": "ABC7",
@@ -13629,7 +13628,7 @@
    "WQAD",
    "WSFA"
   ],
-  "pot": 52,
+  "pot": 48,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -15580,7 +15579,7 @@
    "NewsBreak: Local News & Alerts",
    "Royal Caribbean Blog"
   ],
-  "pot": 48,
+  "pot": 44,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -15867,7 +15866,7 @@
    "Crew Center",
    "Royal Caribbean Blog"
   ],
-  "pot": 42,
+  "pot": 38,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -15901,7 +15900,7 @@
    "NewsBreak: Local News & Alerts",
    "Royal Caribbean Blog"
   ],
-  "pot": 36,
+  "pot": 32,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -15927,7 +15926,7 @@
    "Crew Center",
    "Royal Caribbean Blog"
   ],
-  "pot": 42,
+  "pot": 38,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -15977,7 +15976,7 @@
    "NewsBreak: Local News & Alerts",
    "Royal Caribbean Blog"
   ],
-  "pot": 36,
+  "pot": 32,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -18579,7 +18578,7 @@
    "懂球帝",
    "조선일보"
   ],
-  "pot": 66,
+  "pot": 86,
   "proven": true,
   "sent": null,
   "size": 8,
@@ -19431,7 +19430,7 @@
    "marketscreener.com",
    "巴士的報"
   ],
-  "pot": 51,
+  "pot": 47,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -19524,7 +19523,7 @@
    "thedailystar.com",
    "timesdaily.com"
   ],
-  "pot": 51,
+  "pot": 47,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -19584,18 +19583,18 @@
   }
  },
  "east-village-truck-explosion": {
-  "angle": "Surveillance Video Captures Terrifying Moment NYC Box Truck Explodes",
+  "angle": "Terrifying CCTV captures box truck explosion in NYC",
   "event": true,
   "first": "2027-01-01T17:19:00+00:00",
   "first_seen": "2027-01-01T21:26:21+00:00",
   "fresh": true,
   "last_dev": "2027-01-02T14:33:51+00:00",
-  "last_seen": "2027-01-02T15:32:09+00:00",
-  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOOEhFLVVlM0xQbmZUSUpvQ09pN0U5ZElrWGdnTzU3ZFRyWk1MZGtGZjVrWnluV0FGd1Y2bzM0Mm4xLUNJZDc1SE16cVVsMmlSX0NoQVBsR2F4M3JNaVctS1lVZHRrVHV3dGcxSWVLTDRDamhmZTdpQXVjbGJpTENBa1JMVXM0bERwNU0xaS1xcVdTdnFKVkt4Sjln0gGsAUFVX3lxTE01ZVFvWUUwcW9Qb1l4Sk9lc0JHTkZPdl9rcm5XZ1NtSngyUHBRLVF2QVFiVnJqWFFkQ0gycXhaMTFmMEtVblYwTnpzTE9abzF5dzcwWUNEN21uNXBScnktV0F1Z2prd0hkVWZWdnhqU3BQbkdndFhfTXNjengyNm5QSFZWTldLODlBRUl4c3U0LU1QWHRxWFlBVWM2YTR4ekxRUks2RUQ1eUlVOXE?oc=5",
-  "next": "Arraignment of suspect",
-  "next_date": "2027-01-04",
-  "niche": "ENG",
-  "one_line": "At least 8 people were injured after a box truck exploded in New York City's East Village, with surveillance video capturing the blast.",
+  "last_seen": "2027-01-02T16:01:02+00:00",
+  "link": "https://youtu.be/067NKWphs3o",
+  "next": "FDNY investigation report",
+  "next_date": "2027-01-05",
+  "niche": "DISASTER",
+  "one_line": "At least 8 people were injured after a box truck exploded in New York City's East Village.",
   "outlets": [
    "ABC7 New York",
    "Atlanta News First",
@@ -19632,7 +19631,7 @@
   "proven": true,
   "sent": "2027-01-01T21:26:21+00:00",
   "size": 8,
-  "title": "Truck explosion in New York injures at least 8",
+  "title": "Exclusive Surveillance Video Captures TERRIFYING Moment NYC Box Truck Explodes in East Village",
   "topic": "East Village truck explosion",
   "update_sent": "2027-01-02T14:33:51+00:00",
   "us": 2,
@@ -19642,12 +19641,12 @@
   "yt_best": {
    "channel": "FOX 5 New York",
    "comp": false,
-   "hours": 2.2,
+   "hours": 2.7,
    "title": "U.S., Israel launch strikes on Iran; suspect in custody after East Village truck blast | TOP STORIES",
    "vid": "aIlpHpaUARU",
-   "views": 229739,
-   "vph": 104427,
-   "x": 166
+   "views": 777787,
+   "vph": 290078,
+   "x": 333
   }
  },
  "ecuador-air-force-crash": {
@@ -20268,7 +20267,7 @@
   "niche": "CRIME",
   "one_line": "A New Mexico commission has released its investigative report detailing alleged abuse and systemic failures at Jeffrey Epstein's Zorro Ranch.",
   "outlets": [],
-  "pot": 49,
+  "pot": 45,
   "proven": true,
   "sent": null,
   "size": 6,
@@ -20303,7 +20302,7 @@
   "niche": "CRIME",
   "one_line": "The New Mexico Truth Commission issues a new investigative report shedding light on Jeffrey Epstein's secluded Zorro Ranch.",
   "outlets": [],
-  "pot": 64,
+  "pot": 60,
   "proven": true,
   "sent": null,
   "size": 7,
@@ -20336,7 +20335,7 @@
   "niche": "CRIME",
   "one_line": "The New Mexico Truth Commission issued a final investigative report detailing systemic failures and abuse at the Zorro Ranch.",
   "outlets": [],
-  "pot": 53,
+  "pot": 49,
   "proven": true,
   "sent": null,
   "size": 6,
@@ -20369,7 +20368,7 @@
   "niche": "OTHER",
   "one_line": "The New Mexico Truth Commission released a final investigative report detailing alleged abuse and systemic failures at Jeffrey Epstein's Zorro Ranch.",
   "outlets": [],
-  "pot": 76,
+  "pot": 72,
   "proven": true,
   "sent": null,
   "size": 8,
@@ -21426,7 +21425,7 @@
    "NewsRadio WFLA",
    "WUSF"
   ],
-  "pot": 32,
+  "pot": 28,
   "proven": false,
   "sent": null,
   "size": 4,
@@ -22875,7 +22874,21 @@
    "views": 282902,
    "vph": 16615,
    "x": 307
-  }
+  },
+  "ytc": {
+   "best": {
+    "channel": "Gulf Coast News",
+    "hours": 17.5,
+    "title": "Hundreds of sea pork blobs cover Fort Myers Beach, surprising visitors",
+    "vid": "c7SwKpx8pK4",
+    "views": 284953,
+    "vph": 16276
+   },
+   "best_vph": 16276,
+   "footage": false,
+   "n": 3
+  },
+  "ytc_at": "2027-01-02T16:01:02+00:00"
  },
  "fort-wayne-bridge-collapse": {
   "angle": "Log jam causes pedestrian bridge collapse in Fort Wayne",
@@ -24616,7 +24629,7 @@
    "WJCL",
    "wtwcfox"
   ],
-  "pot": 56,
+  "pot": 52,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -25184,7 +25197,7 @@
    "سانا",
    "香港電台新聞網"
   ],
-  "pot": 40,
+  "pot": 36,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -27382,7 +27395,7 @@
    "Free Press Journal",
    "NDTV"
   ],
-  "pot": 57,
+  "pot": 53,
   "proven": false,
   "sent": null,
   "size": 8,
@@ -29151,7 +29164,7 @@
    "Machine Maker",
    "The Defense Post"
   ],
-  "pot": 17,
+  "pot": 13,
   "proven": false,
   "sent": null,
   "size": 4,
@@ -33392,19 +33405,19 @@
   "ytc_at": "2027-01-02T11:10:13+00:00"
  },
  "jetblue-nose-gear-landing": {
-  "angle": "JetBlue flight lands with nose gear up in Fort Lauderdale",
+  "angle": "JetBlue flight makes emergency nose-gear-up landing in Florida",
   "dup_of_sent": true,
   "event": true,
   "first": "2027-01-01T23:49:00+00:00",
   "first_seen": "2027-01-02T08:06:11+00:00",
   "fresh": true,
   "last_dev": "2027-01-02T14:33:51+00:00",
-  "last_seen": "2027-01-02T14:33:51+00:00",
-  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVDBzcFBZMmgwbnFmOXBxOU8xb2w5VTNvcmNldlhzZVhwWWx0TnF3ZnFkNnIyUUpNR0xiZDk5STQ0LVM2enJ1cEdBaVdQWjNfUkNYMmc3a1lxcFluNW1PTjl0ZkRVYVVreE5iRFFlcEtsbExuN29TdzVqVDZ3b29qbnFwb3JSTldiNjVNSFFOX3I5NXdoa3lGdzhJbUdqaGZ0RUh4Xzh3elpHUFJia2lJdTdlMUlhUlJlWHM4?oc=5",
+  "last_seen": "2027-01-02T16:01:02+00:00",
+  "link": "https://www.cbsnews.com/miami/news/fort-lauderdale-airport-jetblue-flight-emergency-landing-jan-1-2027/",
   "next": "NTSB preliminary report",
-  "next_date": "2027-02-02",
+  "next_date": "2027-02-01",
   "niche": "FLIGHT",
-  "one_line": "A JetBlue aircraft made an emergency landing at Fort Lauderdale-Hollywood International Airport with its nose gear up.",
+  "one_line": "A JetBlue flight made an emergency landing at Fort Lauderdale-Hollywood International Airport with its nose gear up.",
   "outlets": [
    "AZ Family",
    "Air Data News",
@@ -33425,8 +33438,11 @@
    "bayarea.bsky.social",
    "boardingarea.bsky.social",
    "bsfavourite.bsky.social",
+   "byteseu.bsky.social",
    "nbcwashington.com",
+   "newsanalysis.com",
    "nypost.com",
+   "swalexander.bsky.social",
    "vought.bsky.social",
    "wsbt22.bsky.social"
   ],
@@ -33434,11 +33450,11 @@
   "proven": true,
   "sent": null,
   "size": 8,
-  "title": "JetBlue A320 involved in famous 2005 emergency landing lands without nose gear in Florida",
+  "title": "JetBlue flight makes emergency landing at Fort Lauderdale airport sliding partially off runway",
   "topic": "JetBlue emergency landing",
   "us": 2,
   "visual": 3,
-  "visual_what": "nose-down aircraft",
+  "visual_what": "nose gear up landing",
   "war": false,
   "yt_best": {
    "channel": "WHAS11",
@@ -33713,7 +33729,7 @@
    "매일경제",
    "조선일보"
   ],
-  "pot": 17,
+  "pot": 13,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -34954,7 +34970,7 @@
    "NewsBreak: Local News & Alerts",
    "Rediff.com"
   ],
-  "pot": 31,
+  "pot": 27,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -36269,7 +36285,7 @@
    "Yahoo",
    "조선일보"
   ],
-  "pot": 51,
+  "pot": 47,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -38344,7 +38360,7 @@
    "NewsBreak: Local News & Alerts",
    "lehighvalleylive"
   ],
-  "pot": 21,
+  "pot": 17,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -38371,7 +38387,7 @@
    "NewsBreak: Local News & Alerts",
    "lehighvalleylive"
   ],
-  "pot": 17,
+  "pot": 13,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -38397,7 +38413,7 @@
    "LehighValleyLive.com",
    "NewsBreak: Local News & Alerts"
   ],
-  "pot": 21,
+  "pot": 17,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -40880,7 +40896,7 @@
    "Newswav",
    "TRP | The Rakyat Post"
   ],
-  "pot": 20,
+  "pot": 16,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -41018,7 +41034,7 @@
   "niche": "CRIME",
   "one_line": "A man clings to an SUV after a woman he met online drives off with his children.",
   "outlets": [],
-  "pot": 84,
+  "pot": 80,
   "proven": true,
   "sent": null,
   "size": 8,
@@ -41038,6 +41054,32 @@
    "vph": 26644,
    "x": 80
   }
+ },
+ "man-utd-tunnel-incident": {
+  "angle": "Man Utd boss confronted in tunnel",
+  "event": false,
+  "first": "2027-01-02T16:01:02+00:00",
+  "first_seen": "2027-01-02T16:01:02+00:00",
+  "fresh": true,
+  "last_dev": "2027-01-02T16:01:02+00:00",
+  "last_seen": "2027-01-02T16:01:02+00:00",
+  "link": "https://umlegacypressqsefc.com/man-utd-boss-called-out-as-behaviour-in-brighton-tunnel-caught-on-camera/?utm_source=bluesky&utm_medium=jetpack_social",
+  "niche": "SPORTS",
+  "one_line": "The Manchester United manager was involved in a confrontation in the tunnel at Brighton.",
+  "outlets": [
+   "umlegacypress.com",
+   "umlegacypressltd.bsky.social"
+  ],
+  "pot": 27,
+  "proven": false,
+  "sent": null,
+  "size": 2,
+  "title": "Man Utd boss called out as behaviour in Brighton tunnel caught on camera",
+  "topic": "Man Utd tunnel incident",
+  "us": 0,
+  "visual": 3,
+  "visual_what": "tunnel camera",
+  "war": false
  },
  "man-utd-vs-sunderland-match": {
   "angle": "Manchester United vs Sunderland Premier League preview and team news",
@@ -43879,7 +43921,7 @@
    "shattered.io",
    "매일경제"
   ],
-  "pot": 27,
+  "pot": 23,
   "proven": false,
   "sent": null,
   "size": 4,
@@ -45713,7 +45755,7 @@
    "KSNB",
    "Rural Radio Network"
   ],
-  "pot": 9,
+  "pot": 5,
   "proven": false,
   "sent": null,
   "size": 1,
@@ -48906,7 +48948,7 @@
    "seMissourian",
    "thedailystar.com"
   ],
-  "pot": 41,
+  "pot": 37,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -48996,7 +49038,7 @@
    "seMissourian",
    "timesdaily.com"
   ],
-  "pot": 51,
+  "pot": 47,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -49023,7 +49065,7 @@
    "Sonoma Index-Tribune",
    "The Press Democrat"
   ],
-  "pot": 23,
+  "pot": 19,
   "proven": false,
   "sent": null,
   "size": 4,
@@ -52281,46 +52323,6 @@
   "visual_what": "product photos",
   "war": false
  },
- "poland-drone-crash": {
-  "angle": "Russian drone with warhead crashes in Poland",
-  "event": true,
-  "first": "2026-12-26T20:09:00+00:00",
-  "first_seen": "2026-12-26T21:27:15+00:00",
-  "fresh": true,
-  "last_dev": "2026-12-26T20:49:20+00:00",
-  "last_seen": "2026-12-28T15:36:54+00:00",
-  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNOURyUVBCLVRRWmI5U2xpMkNyUmdheTJzWG9fOUR4ckhyYzNKS2FZdl8yNmtKUXlhR0x2VkVyQXd1R2YxbWlscHYwcHdYMTNQZDY0T195QTZLMTZzYldoNnlFSkl4cmhWbXlWdUNWVF9QYUppSl9jcW1IcFViajZMZkRrZVdBSnF0dVNMRFdHUlBqbFk?oc=5",
-  "next": "official military investigation",
-  "next_date": "2026-12-30",
-  "niche": "FLIGHT",
-  "one_line": "A suspected Russian Geran-5 jet-powered drone carrying a warhead crashed in eastern Poland.",
-  "outlets": [
-   "AIRLIVE",
-   "BGNES",
-   "KOCO",
-   "LIGA.net",
-   "NewsBytes",
-   "Newsweek",
-   "Reuters",
-   "The Korea Times",
-   "The Times",
-   "UA.NEWS",
-   "airlive",
-   "Военное дело",
-   "Наша Ніва",
-   "Українська правда"
-  ],
-  "pot": 11,
-  "proven": false,
-  "sent": null,
-  "size": 8,
-  "title": "Russian Drone Entered Poland Carrying Warhead: Officials",
-  "topic": "Russian drone crash in Poland",
-  "us": 1,
-  "visual": 1,
-  "visual_what": "drone wreckage photos",
-  "war": true
- },
  "police-ambush-shootings": {
   "angle": "New bodycam footage released of police ambush shootings",
   "event": true,
@@ -52850,7 +52852,7 @@
    "Yahoo News Australia",
    "www.mcgoo.com.au"
   ],
-  "pot": 9,
+  "pot": 5,
   "proven": false,
   "sent": null,
   "size": 3,
@@ -53732,7 +53734,7 @@
    "am0rica.bsky.social",
    "chicagotribune.com"
   ],
-  "pot": 23,
+  "pot": 19,
   "proven": false,
   "sent": null,
   "size": 2,
@@ -57900,7 +57902,7 @@
    "NewsBreak: Local News & Alerts",
    "fox56.com"
   ],
-  "pot": 17,
+  "pot": 13,
   "proven": false,
   "sent": null,
   "size": 3,
@@ -61241,7 +61243,7 @@
   "niche": "CRIME",
   "one_line": "A man clung to an SUV as a woman he met online drove off with his children; bodycam video shows her arrest.",
   "outlets": [],
-  "pot": 84,
+  "pot": 80,
   "proven": true,
   "sent": null,
   "size": 8,
@@ -61547,7 +61549,7 @@
    "San Francisco Chronicle",
    "SnowBrains"
   ],
-  "pot": 40,
+  "pot": 36,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -62773,17 +62775,17 @@
   "ytc": {
    "best": {
     "channel": "Associated Press",
-    "hours": 3.6,
+    "hours": 34.2,
     "title": "New Year’s countdown 2027: LIVE ball drop and fireworks in New York",
     "vid": "1pfJJ2zwwmg",
-    "views": 15760923,
-    "vph": 4414035
+    "views": 16623118,
+    "vph": 485387
    },
-   "best_vph": 4414035,
+   "best_vph": 485387,
    "footage": true,
-   "n": 10
+   "n": 9
   },
-  "ytc_at": "2027-01-01T09:20:27+00:00"
+  "ytc_at": "2027-01-02T16:01:02+00:00"
  },
  "tmobile-robbery-arrest": {
   "angle": "Caught on camera: T-Mobile employee tackles armed robbery suspect",
@@ -63564,7 +63566,7 @@
    "TheBanker.com",
    "Upstox"
   ],
-  "pot": 20,
+  "pot": 16,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -66867,18 +66869,18 @@
   }
  },
  "us-israel-iran-strikes": {
-  "angle": "US and Israel Launch Major Joint Strikes Against Iran",
+  "angle": "US and Israel launch massive joint strikes on Iran",
   "event": true,
   "first": "2027-01-01T13:11:49+00:00",
   "first_seen": "2027-01-02T01:18:34+00:00",
   "fresh": true,
   "last_dev": "2027-01-02T15:32:09+00:00",
-  "last_seen": "2027-01-02T15:32:09+00:00",
-  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPT0FueTBZSHJkRmkzOTNXQ1BYRDVhck1PNzJWRU93OGFEWFhNWnlheF9jS3RIVmIwYy1pYnJJR0ZVeDFyUnNEQl9LTGo4RnpHRW1wWEliVDVZR2xnMzk3OW1PYVJ3WnlWQXA3Y0hnTko0WFVrMnVwbm5VbmQ4MTlCMUNNWkdyUnhpcXAtQXBNMA?oc=5",
-  "next": "Retaliation developments",
+  "last_seen": "2027-01-02T16:01:02+00:00",
+  "link": "https://youtu.be/9kS-RZ-5OsA",
+  "next": "Retaliatory strikes or official casualty report",
   "next_date": "2027-01-03",
   "niche": "MILITARY",
-  "one_line": "The US and Israel launched a joint campaign of strikes against Iran, leading to retaliatory missile fire across the Middle East.",
+  "one_line": "The US and Israel have launched a major joint military campaign against Iran, involving hundreds of aircraft and missile strikes.",
   "outlets": [
    "BBC",
    "Bloomberg",
@@ -66907,13 +66909,13 @@
   "proven": true,
   "sent": null,
   "size": 10,
-  "title": "Tehran retaliates with strikes across Middle East after US, Israel launch new strikes",
+  "title": "United States and Israel launch joint campaign against Iran",
   "topic": "US-Israel strikes on Iran",
   "trend": "chuck schumer",
   "trend_traffic": 5000,
   "us": 2,
   "visual": 3,
-  "visual_what": "missiles over city",
+  "visual_what": "missile strikes",
   "war": true,
   "yt_best": {
    "channel": "FOX 5 DC",
@@ -67277,57 +67279,6 @@
    "n": 10
   },
   "ytc_at": "2026-12-29T14:43:38+00:00"
- },
- "us-nor-easter-storm": {
-  "angle": "Nor'easter slams East Coast with 50+ mph wind gusts",
-  "event": true,
-  "first": "2026-12-28T04:43:17+00:00",
-  "first_seen": "2026-12-28T15:36:54+00:00",
-  "fresh": true,
-  "last_dev": "2026-12-31T15:22:33+00:00",
-  "last_seen": "2026-12-28T15:36:54+00:00",
-  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSUVJeDhZR2s2ZGZxVnZ0LVE4b0g0V2FhUVBTcWxGVHl3VnNmSjR1eXdNUDRVcUhrU0t3MnpZYWMzb3NaSUw5M0VGV1VKbkV3clJrMWlDXzA4aUJCNWR1d3c2QmdmcGdYdkJJWlAxQzlBNW9zQmE2MkRrZVUxdUJwSVBiWm9SUHZNV29Bb2RvN1h3WGxpcjdCSzk0Nk5mMVl6blNyN09vNGhoazNLNDVDM1prUjdBaWF4SDJv0gHAAUFVX3lxTFB3T0VFZjVwZkFjR2xQTkdNRndjMms1UXM0TmRodUFDY3k2V29Ram9HYWo2UDdocERTUEN0Nmh0TWtTUUlfZ0l6X1pIYTFsT1h3Nk9uYmlid092VnBXY2ZraE9mVEFHTlA0ZW9tZlpNd3JaV0x1bW9Bemw1d2FhN0p3bHdKYTl6Wk1DWWlpb2VDUmUwcWxXRWtYZDdoTEJpdjJEUFJFRm5pRHBiRkRnVHpIX1lHUE9VM2ozb1RPVlBDRw?oc=5",
-  "next": "Power restoration updates",
-  "next_date": "2026-12-29",
-  "niche": "WEATHER",
-  "one_line": "A powerful nor'easter is hitting the US East Coast, leaving over 93,000 homes and businesses without power.",
-  "outlets": [
-   "Gulf News",
-   "Lokmat Times"
-  ],
-  "pot": 68,
-  "proven": true,
-  "sent": null,
-  "size": 7,
-  "title": "US storm threat grows, over 93,000 homes and businesses without power",
-  "topic": "US East Coast Nor'easter",
-  "us": 2,
-  "visual": 2,
-  "visual_what": "storm conditions",
-  "war": false,
-  "yt_best": {
-   "channel": "Direct Weather",
-   "hours": 16.3,
-   "title": "This BOMB CYCLONE Just Took A MAJOR Turn...",
-   "vid": "pt1KQfYBIW8",
-   "views": 263702,
-   "vph": 16205,
-   "x": 0
-  },
-  "ytc": {
-   "best": {
-    "channel": "Direct Weather",
-    "hours": 16.3,
-    "title": "This BOMB CYCLONE Just Took A MAJOR Turn...",
-    "vid": "pt1KQfYBIW8",
-    "views": 263702,
-    "vph": 16205
-   },
-   "best_vph": 16205,
-   "footage": false,
-   "n": 9
-  },
-  "ytc_at": "2026-12-28T15:36:54+00:00"
  },
  "us-power-grid-emergency": {
   "angle": "Power grid emergency declared across 9 U.S. states",
@@ -68129,7 +68080,7 @@
    "SMH.com.au",
    "The Age"
   ],
-  "pot": 25,
+  "pot": 21,
   "proven": false,
   "sent": null,
   "size": 6,
@@ -68156,7 +68107,7 @@
    "SMH.com.au",
    "The Age"
   ],
-  "pot": 14,
+  "pot": 10,
   "proven": false,
   "sent": null,
   "size": 5,
@@ -70729,7 +70680,7 @@
    "remio",
    "www.mcgoo.com.au"
   ],
-  "pot": 41,
+  "pot": 37,
   "proven": false,
   "sent": null,
   "size": 7,
@@ -71472,7 +71423,7 @@
    "Newswav",
    "TRP | The Rakyat Post"
   ],
-  "pot": 2,
+  "pot": 0,
   "proven": false,
   "sent": null,
   "size": 5,
