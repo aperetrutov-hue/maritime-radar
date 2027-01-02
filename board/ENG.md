@@ -1,4 +1,4 @@
-# News board — Sat 02 Jan 10:35 Vilnius
+# News board — Sat 02 Jan 10:39 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -21,8 +21,8 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **60** 🇺🇸 📹 **Foster Park bridge collapse** — A pedestrian bridge at Foster Park in Fort Wayne collapsed due to a log jam, with no injuries reported.
   - Angle: Pedestrian bridge collapses in Fort Wayne after log jam · Show: collapsed bridge · Next: City structural safety report
   - 7 outlets · first report 12 h ago · [news](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBDdzcxWWlzWmJYQ1dOcEt3RXRZSldiSE1UR0VYS05BSHBlNG40RVg5TFprZm5nNXZrRUxESHBKbXlyR0dubERaWTRQTEU3TV9yU3dmaUp0ZE8xZGE5Ym5HeQ?oc=5)
-- **60** 🇺🇸 📹 **Foster Park bridge collapse** — A pedestrian bridge in Fort Wayne's Foster Park collapsed after a log jam caused structural failure.
-  - Angle: Pedestrian bridge collapses in Fort Wayne after log jam · Show: bridge debris · Next: Structural safety report
+- **60** 🇺🇸 📹 **Foster Park bridge collapse** — A pedestrian bridge at Foster Park in Fort Wayne collapsed due to a log jam, with no injuries reported.
+  - Angle: Pedestrian Bridge Collapses in Fort Wayne After Log Jam · Show: collapsed bridge photos · Next: Structural safety report
   - 7 outlets · first report 12 h ago · [news](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBDdzcxWWlzWmJYQ1dOcEt3RXRZSldiSE1UR0VYS05BSHBlNG40RVg5TFprZm5nNXZrRUxESHBKbXlyR0dubERaWTRQTEU3TV9yU3dmaUp0ZE8xZGE5Ym5HeQ?oc=5)
 - **56** 🇺🇸 📹 **Prince George County dam emergency** — Prince George County declares emergency as a dam nears collapse, forcing home evacuations.
   - Angle: Emergency declared as dam nears collapse in Prince George County · Show: aerial dam footage · Next: Evacuation update

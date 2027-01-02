@@ -3711,40 +3711,6 @@
   "topic": "Georgia flooding emergency",
   "us": true
  },
- "german-pier-damage": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -24,
-  "first_seen": "2026-12-26T08:26:58+00:00",
-  "headlines": [
-   "Marshall Islands-Flagged Ship Barred From Sailing After Damaging 30 Metres Of German Pier"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-26T08:26:58+00:00",
-  "latest": {
-   "link": "https://www.marineinsight.com/ship-sailing-ban-brake-pier-damage/?utm_source=rss&utm_medium=rss&utm_campaign=ship-sailing-ban-brake-pier-damage",
-   "published": "2026-12-26T08:15:54+00:00",
-   "title": "Marshall Islands-Flagged Ship Barred From Sailing After Damaging 30 Metres Of German Pier"
-  },
-  "link": "https://www.marineinsight.com/ship-sailing-ban-brake-pier-damage/?utm_source=rss&utm_medium=rss&utm_campaign=ship-sailing-ban-brake-pier-damage",
-  "names": [],
-  "one_line": "A Marshall Islands-flagged ship is detained in Germany after causing significant damage to a pier.",
-  "recent": [
-   {
-    "published": "2026-12-26T08:15:54+00:00",
-    "source": "Marine Insight",
-    "trade": true
-   }
-  ],
-  "score": 40,
-  "sources": [
-   "Marine Insight"
-  ],
-  "title": "Marshall Islands-Flagged Ship Barred From Sailing After Damaging 30 Metres Of German Pier",
-  "topic": "Ship pier collision",
-  "us": false
- },
  "ghana-cocaine-tug": {
   "alerted": null,
   "big_sent": false,
@@ -4014,15 +3980,15 @@
   "eff": 45,
   "first_seen": "2026-12-24T05:32:48+00:00",
   "headlines": [
-   "Burnley fatal collision: Pedestrian, 80, dies on New Year’s Eve",
    "Unconfirmed crash alert on Southwest Barnes Road, Portland OR",
    "M40 Warwickshire Crash: Driver Arrested Over Drink and Drug Driving",
    "Army Soldier Among Two Killed As Car Rams Into Parked Truck While Trying To Avoid Nilgai In Bihar",
    "Crash reported on Custer Avenue in Atlanta, Atlanta GA",
-   "Overturned vehicle blocks ramp to I 20 westbound, Atlanta GA"
+   "Overturned vehicle blocks ramp to I 20 westbound, Atlanta GA",
+   "Truck explosion in Manhattan leaves 8 people hurt, including 2 with severe injuries"
   ],
   "hot": null,
-  "last_seen": "2027-01-02T06:58:04+00:00",
+  "last_seen": "2027-01-02T08:39:06+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVWVXVUlzU1pxYjA5WGRMaGc0bHFyQmZsdXc0V3R6SWd2azJVcFFEMUFtZ205VjJzWEkxOEpZU0g1ajV2UWhPRFBRQklXVlRKSy1QMy1QN1FORVlyWENUeWZBcjFjRkQwRUM4TUFnWlFWdFI0RGV3aTU2cU1CQUpiS0ZIRjhxYmRzNHBYVHk4cG52SzNvNUV4WXBJVXhld19vOTZzOUtHbVNnYUZ3ZDhKbTgweVdBUQ?oc=5",
    "published": "2027-01-02T06:30:04+00:00",
@@ -4056,6 +4022,11 @@
    },
    {
     "published": "2027-01-02T06:28:47+00:00",
+    "source": "NewsBreak: Local News & Alerts",
+    "trade": false
+   },
+   {
+    "published": "2027-01-01T23:12:08+00:00",
     "source": "NewsBreak: Local News & Alerts",
     "trade": false
    }
@@ -5045,19 +5016,19 @@
   "eff": 65,
   "first_seen": "2026-12-30T12:23:29+00:00",
   "headlines": [
-   "Jindo Oil Spill: 422 Kiloliters Feared, Reaching Jeju and Udo",
    "Oil Cleanup Continues on Jeju Coast Despite Rough-Sea Advisory and Bad Weather",
    "Jeju Oil Spill Cleanup Zone Expands From Gujwa-eup to Seongsan-eup in Seogwipo",
    "Oil Hits Jeju Beach, Clumps Beneath Sand Despite Its Normal-Looking Surface",
    "Singer Kim Jang-hoon joins Jeju oil spill cleanup, pledges 200 lunches for volunteers",
-   "Han Jun-ho Heads to Oil Spill-Hit Jeju on First Field Visit of New Year, Says 'Will Spare No Support'"
+   "Han Jun-ho Heads to Oil Spill-Hit Jeju on First Field Visit of New Year, Says 'Will Spare No Support'",
+   "Oil Spill Damage Spreads to Eastern Jeju, 21 Village Fishing Grounds and 3,544 Hectares Polluted"
   ],
   "hot": null,
-  "last_seen": "2027-01-02T08:15:52+00:00",
+  "last_seen": "2027-01-02T08:39:06+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1IM0doZWtuUXBENzZuRlBHYXp1T04tMWQtdjZPNkhfc0VzdmJCdTl4aHdhcE84V29sRnAwc3lxQURWZXVRbmFIWlJuQ21TMFFDQjJ6VFB3?oc=5",
-   "published": "2027-01-02T07:07:06+00:00",
-   "title": "Han Jun-ho Heads to Oil Spill-Hit Jeju on First Field Visit of New Year, Says 'Will Spare No Support'"
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4wQ1pmblByUnZvdnRqeldZblN6Y3ZVbWlvZG1DNnJSWHZiMlFuVHI2Zy1PcjF4NUNDb2V0ejVKYUNLX1lFRHhvNVRPdk9kaE5sb1FhdUV3?oc=5",
+   "published": "2027-01-02T08:27:45+00:00",
+   "title": "Oil Spill Damage Spreads to Eastern Jeju, 21 Village Fishing Grounds and 3,544 Hectares Polluted"
   },
   "link": "https://www.marineinsight.com/jeju-oil-spill-washes-ashore-tanker-collision/?utm_source=rss&utm_medium=rss&utm_campaign=jeju-oil-spill-washes-ashore-tanker-collision",
   "names": [
@@ -5079,6 +5050,11 @@
    },
    {
     "published": "2027-01-02T07:07:06+00:00",
+    "source": "뉴스1",
+    "trade": false
+   },
+   {
+    "published": "2027-01-02T08:27:45+00:00",
     "source": "뉴스1",
     "trade": false
    }
@@ -6736,14 +6712,15 @@
   "headlines": [
    "Nine Cuban rafters arrive in the Cayman Islands",
    "Coast Guard interdicts 67 aliens near San Diego",
-   "Coast Guard interdicts 67 suspected aliens near San Diego"
+   "Coast Guard interdicts 67 suspected aliens near San Diego",
+   "Turkish Coast Guard intercepts nearly 10,000 migrants in 2026"
   ],
   "hot": null,
-  "last_seen": "2027-01-02T02:26:44+00:00",
+  "last_seen": "2027-01-02T08:39:06+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdjRGWXZxUXdMTzh5MDFfM3RuSmpOa2UzUUVBc1l3STQwbmhFMm1MdmtBY19paUIwNkFnUElHRVo3ZWY4eUZ1TVFCOGtMb25pS0F4OWFUOHZmSS1qV195eERtOEx0OExtT2kxeWcwYlQyTXQtMlBMUzNiMmQ5M0Mwang3Vmc0TUl1ZVpfNzdMblNQZ0VrVHZRcFdtXzlKSnVBZlZFaHlZUVIzdUV3R1V0STZZNm5TQQ?oc=5",
-   "published": "2027-01-02T02:00:48+00:00",
-   "title": "Coast Guard interdicts 67 suspected aliens near San Diego"
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMWRqdFFweXZ4U0lOLUQzWXYyYVNxTWhyUlI2eDZSbTc1OVZlMVNfQlBkM09YYkpZa2pqdVJFYmdtZk1RYnJROWd2dzFOdFRDXzM0M3Fzd3J2TkpJODdDTVhTcU8xcjdadXhQUWZfaC15b0NzRHBJUnpmd0RYaWF1NF9zbVM5OWk0OFMzbF9lWUVQeVpKT1d4QXE1RzRKaHBOVUhiRA?oc=5",
+   "published": "2027-01-02T03:10:15+00:00",
+   "title": "Turkish Coast Guard intercepts nearly 10,000 migrants in 2026"
   },
   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5HYkp6OGc0eFVOaFVzWXByaXBDX3A0UHJpaGFFX0JER1R3UmNXVU5ndG9FNXV6Vi0ydnFlMHlxZndodF9ERjZrOVkwWkN1MEsyT1hsOGl6Y1BlRHRpZmJCTEhxdkFzVEgyM1BVbEh2bmpqRktlY3c?oc=5",
   "names": [],
@@ -6753,12 +6730,18 @@
     "published": "2027-01-02T02:00:48+00:00",
     "source": "United States Coast Guard News (.mil)",
     "trade": false
+   },
+   {
+    "published": "2027-01-02T03:10:15+00:00",
+    "source": "Hürriyet Daily News",
+    "trade": false
    }
   ],
   "score": 45,
   "sources": [
    "CiberCuba",
-   "United States Coast Guard News (.mil)"
+   "United States Coast Guard News (.mil)",
+   "Hürriyet Daily News"
   ],
   "title": "Coast Guard interdicts 67 aliens near San Diego",
   "topic": "Migrant boat arrival",
@@ -10930,44 +10913,6 @@
   "title": "Victory Ships Undergo Drydock and Maintenance",
   "topic": "Victory ships maintenance",
   "us": true
- },
- "viking-queen-rudder-failure": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": true,
-  "brk_at": "2026-12-26T08:26:58+00:00",
-  "brk_score": 60,
-  "eff": -4,
-  "first_seen": "2026-12-26T08:26:58+00:00",
-  "headlines": [
-   "199-Metre Car Carrier Stops Just Metres From Türkiye’s Coast After Reported Rudder Jam"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-26T08:26:58+00:00",
-  "latest": {
-   "link": "https://www.marineinsight.com/car-carrier-viking-queen-near-miss-turkiye/?utm_source=rss&utm_medium=rss&utm_campaign=car-carrier-viking-queen-near-miss-turkiye",
-   "published": "2026-12-26T08:18:37+00:00",
-   "title": "199-Metre Car Carrier Stops Just Metres From Türkiye’s Coast After Reported Rudder Jam"
-  },
-  "link": "https://www.marineinsight.com/car-carrier-viking-queen-near-miss-turkiye/?utm_source=rss&utm_medium=rss&utm_campaign=car-carrier-viking-queen-near-miss-turkiye",
-  "names": [
-   "Viking Queen"
-  ],
-  "one_line": "A large car carrier narrowly avoided grounding off the Turkish coast after a rudder jam.",
-  "recent": [
-   {
-    "published": "2026-12-26T08:18:37+00:00",
-    "source": "Marine Insight",
-    "trade": true
-   }
-  ],
-  "score": 60,
-  "sources": [
-   "Marine Insight"
-  ],
-  "title": "199-Metre Car Carrier Stops Just Metres From Türkiye’s Coast After Reported Rudder Jam",
-  "topic": "Car carrier rudder failure",
-  "us": false
  },
  "volcano-eruption-guatemala": {
   "alerted": null,

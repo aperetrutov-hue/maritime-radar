@@ -1,4 +1,4 @@
-# News board — Sat 02 Jan 10:35 Vilnius
+# News board — Sat 02 Jan 10:39 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -54,9 +54,6 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **82** 🇺🇸 🎥 **California winter storm** — A powerful winter storm has triggered flash flood warnings, levee failures, and hail across Southern California.
   - Angle: Severe storms bring hail and flash flooding to Los Angeles County · Show: flooding and hail
   - 6 outlets · first report 23 h ago · YT best: ABC7 1.2M in 4.8h · [news](https://news.google.com/rss/articles/CBMib0FVX3lxTE1UbG9Lb24wMFgxcWM4MW5CU3hGZHFtbGF2Vy1UM3VPYzdROC1FdEdDTlhHQklIcEdkU0JqQ3ZXamRKZXc0NzNKQ0o3cngxUUszX3d4RHZUM2w2aEU2MkhnVjZad1FId2JSYnJWZ2lINA?oc=5)
-- **82** 🇺🇸 🎥 **Mojave River flooding** — A flash flood emergency has been declared in Victorville as the Mojave River overtops its levees.
-  - Angle: Flash flood emergency: Mojave River overtops levees near Victorville · Show: aerial flood footage
-  - 6 outlets · first report 8 h ago · YT best: CBS LA 303K in 6.4h · [news](https://news.google.com/rss/articles/CBMiywFBVV95cUxOSVdSQlVGRjVBTmRHWTZLRDBBNk5zVTk5cDNCME9xYlVndHdtMUFmWl9wU25XZWNHQy1Qc3pOdkQ0dWhocExQTzdjNmVNamZ1UVYzZFZIZmo1RWZmZnRHWUtBcGFYVG1ZTEtEWU9OcjI1bHp2X2lIRi1jRVVQc1o3ZFR5dWtGcnZlRUhXS2xtd3V6c2xmNE5GNlo0aHUzMVhmMGNNaF9xa1JFSXp5NTJja0JnRnA3dWRRU2VObnFKaXl3bmFyRmR5UFFGVdIB0wFBVV95cUxOV3BvVXRVVGwwd3FTalBzVWVCdC02OEFzUk1fNDlpQm5UUUhqb0xXV25NV1dkanZkVm1CRXlVREs0c2M1eWVZT3NSR0FmM2VqZmRtWDNjNXNSZERyRVFzcExFZU1HZHlQdkdMNmh5bzdCdFFqSm9KcmlvblBua01Od2VsTE5rREduOHhzRVV1MFJsemJkYUI2X3RPc2drLS04TW1Rb3duR0dFWUtDNmFiNzkzYjhjM2xyXzVWaUVIUXV6RklteUNoRGZkYTVYM0FSVTVF?oc=5)
 - **80** 🇺🇸 🎥 🟢 open field **Winter storm Tahoe Jackson Hole** — Winter storms bring up to 11 feet of snow and 80 mph gusts to Lake Tahoe and Jackson Hole, forcing New Year's Eve cancellations.
   - Angle: 11 Feet of Snow: Winter Storms Devastate New Year's Plans · Show: blizzard footage · Next: storm cleanup and damage reports
   - 3 outlets · first report 44 h ago · YT best: Connor Croff 1.2M in 10.8h · [news](https://blog.palisadestahoe.com/operations/december-29-operations-update/)
@@ -78,18 +75,15 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **58** 🇺🇸 📹 **East Coast nor'easter outages** — Thousands of residents in Massachusetts and Virginia remain without power following a deadly nor'easter that killed at least six people.
   - Angle: Thousands remain without power days after deadly East Coast nor'easter · Show: storm aftermath footage
   - 5 outlets · first report 44 h ago · YT best: Firstpost 14K in 18.4h · [news](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNWnVkUE02U0wydDg5dW9CSUlIMGdCWWdOYWxRdHUwRkJGaXRNUFE3NWEyY2ZyN0R1VlkwQTYyb2JOb2w0dTJIeDRPZHl6X0xWNVk4VGtzS1FzTDlNWGNXa1owOUtUTnZsd2daUmFwak5VeU16Uk9kcTY2LURjdVhwRW5OMS00S19kazRvcEZZcXBZOWthNGtRT09VQ3RtZUlQM1QzUjZacFdpWVJ5MDhqT1dZRUE1SGtYS3FLLTlFWHlsbTFiczdVT1NZb1dGOU5XYVEyOGtyaUNIUQ?oc=5)
-- **58** 📹 **Storm Eric in France** — Storm Eric has caused widespread power outages for 550,000 households across France.
-  - Angle: Storm Eric leaves 550,000 without power in France · Show: storm aftermath · Next: power restoration updates
-  - 12 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMiWEFVX3lxTE8wYkRyUWRFYTB4STVTQTd2VnBvdWlsTjdJVXp2X0dNSWdaMXNtT00zZWtIZ19XZW40NHBKZVVXVUZZU2RTNUlZclBhQ2JtcnJNeU4xUjJZb2g?oc=5)
+- **58** 📹 **Storm Eric in France** — Storm Eric has left 550,000 households without power across France.
+  - Angle: Storm Eric leaves 550,000 without power in France · Show: storm damage · Next: power restoration updates
+  - 12 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMirAFBVV95cUxQTHNIa2I2N2ZDMk02WTJnVEt3YkM5Zk9UbW9vYlNZM0lmQ3Q1d2FMSklUNDVjcHV4VVM0QldDQWdCXzNMc1dvZzJTOVBPX19MazctSXRDUmFsbUhiWll4a2sxQlBzTFlhbFpxSUdMaFl3YTNUNzNCVFNuUTlDOTRzXzdiNEJWa1ZFOXVQT2RTZW0tU25mUlJ5Y2FkZi1MOEdXbzFqNGFFdlluU2sx0gGyAUFVX3lxTE1qSkE0VmNPUnB1aDVmUFg0ZWNYV2pNTEVacmMxVEpDZG5pY284RlVfWm81Wm5jQmxYWllPZS1za3FpcjEzbWd2Y2trcDAtTl9remh2SzZCTzUwQ1V1OVFucDVUeXlid3JFdU1HMVVEUkx1S2ViTEJidVoySTNYT3R4QkpDTXFTOGdTcXZ0WHJqOGVYeTdUVWRldTNtQ050eld6S25wbGtjbHNaaU96VWRTVHc?oc=5)
 - **58** 📹 **Storm Eric in France** — Storm Eric has caused widespread power outages and transport disruptions across France.
-  - Angle: Storm Eric Leaves Thousands Without Power in France · Show: storm damage
+  - Angle: Storm Eric Batters France: Hundreds of Thousands Without Power · Show: storm damage footage
   - 14 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMisgFBVV95cUxQNW9qRXdNQVdDNWpwTjc0ZFc2a05ZdERldEY4UUF5eGhjbzZiX0tZUUN2cUtBM1BLOVZBZGhqMEwwTldmWkZpZXJIQWdIZXhtWFNRbnN0NWxkS1A3LWIxbllhYmRaYzVvZkNOYmstQlN1bXlZek81ZEUxS1ZZaUstN1p5VEwyTVpxYm9xb0FHSmpsQXhvRkwxWnpERUlUdGZxTnpvbVJrY1R1dWhuaGU0ZEx3?oc=5)
 - **56** 🇺🇸 📹 **Georgia flooding emergency** — Governor Kemp has extended the state of emergency for Georgia flooding through January 10.
   - Angle: Georgia extends flooding state of emergency · Show: flood aftermath
   - 4 outlets · first report 34 h ago · [news](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWUZudFVkQW90STF6XzZDX2VwNHNZLW9qd2JvdkNMcmR5dlJZNEZvckVUX05EeDNLNXg3eXZwUGlTNXMtbUhzQUswRWU1VV9kMlZBVXA1T2picW1pamdVbUhaMmd1U3lOZC1RU0lXdDYwSl93LXVuU29leVdNbUdIWXdsdTVqS1FWTUxwQm5BbGZ5VXJ0enZreUR3bzU5SnJSa1BJX1NWcVZZMGc?oc=5)
-- **52** 🇺🇸 📹 **California storm flooding** — Residents in San Luis Obispo and Eureka are returning home following evacuations caused by recent California winter storms.
-  - Angle: California Storms: Residents Return Home After Flooding Evacuations · Show: flooding aerials
-  - 3 outlets · first report 47 h ago · YT best: ABC10 22K in 6.3h · [news](https://news.google.com/rss/articles/CBMirAFBVV95cUxQWXFNQmxkUzExeUIyaVpCVTBWVnpvSlR1U2lyTm9Vbi0xd01VaDZJclo1b2FyODlOdjZXdWRUcUdGRjRyNXloQlNoUEUyMUVvUzhzeDQxWVNxZEZKTE1wS0d6cktoMXk2MUdEbmVVVTl6Skd6ejExczVucXl1TjZKblNKNmFCMmRwREpGemJIWnZLN3oxQ2Y4X0doNko0cGtsZ2JCdnFsMEYyRW15?oc=5)
 - **52** 📹 **Storm Eric in France** — Storm Eric has left 400,000 homes without power across France and caused a bonfire explosion that injured over 20 people.
   - Angle: Storm Eric leaves 400,000 homes without power in France · Show: storm damage
   - 5 outlets · first report 22 h ago · [news](https://news.google.com/rss/articles/CBMiWEFVX3lxTE8wYkRyUWRFYTB4STVTQTd2VnBvdWlsTjdJVXp2X0dNSWdaMXNtT00zZWtIZ19XZW40NHBKZVVXVUZZU2RTNUlZclBhQ2JtcnJNeU4xUjJZb2g?oc=5)

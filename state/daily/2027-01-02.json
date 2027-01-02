@@ -800,6 +800,27 @@
    "story": "coast-guard-report",
    "title": "Southern Border - United States Coast Guard News",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "migrant-boat-landing",
+   "title": "Turkish Coast Guard intercepts nearly 10,000 migrants in 2026",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "jeju-tanker-spill",
+   "title": "Oil Spill Damage Spreads to Eastern Jeju, 21 Village Fishing Grounds and 3,544 Hectares Polluted",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "highway-accident",
+   "title": "Truck explosion in Manhattan leaves 8 people hurt, including 2 with severe injuries",
+   "us": true
   }
  ],
  "morning_sent": true,

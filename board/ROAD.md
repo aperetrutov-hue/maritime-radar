@@ -1,10 +1,10 @@
-# News board — Sat 02 Jan 10:35 Vilnius
+# News board — Sat 02 Jan 10:39 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## ROAD
 - **88** 🇺🇸 🎥 📨 sent **East Village truck explosion** — A box truck exploded in New York City's East Village, injuring at least eight people.
-  - Angle: Surveillance video captures terrifying moment box truck explodes in NYC · Show: CCTV of explosion · Next: investigation results
+  - Angle: Surveillance video captures terrifying East Village truck explosion · Show: CCTV of explosion · Next: investigation results
   - 21 outlets · first report 15 h ago · YT best: NBC New York 89K in 8.6h · [news](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcDE5bExFdWZfczFpeWVHaEJuaDZjQ1RUY3FGOE9ja3hvaDhBM0ZMMmVDQ3ZkM3ZYWDQzVWc3UURwV0RTWS1OQzZPYm92OTlxLXZMVGJmcXR5SEtwdnFnMFNHdnhyd0Q2bmZXTEFNV2pSNmVDVnN3N2cyWDdOYkRzUWNrM05XNVlIcnNDRWFSZEIxUGJER0l5bmdMb0lsQUJLdi1EczB6WXZqQQ?oc=5)
 - **88** 🇺🇸 🎥 📨 sent **East Village truck explosion** — At least 8 people were injured after a box truck exploded in New York City's East Village.
   - Angle: 8 Injured in NYC East Village Box Truck Explosion · Show: explosion aftermath · Next: FDNY investigation report
@@ -18,9 +18,9 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **72** 🇺🇸 🎥 **Phoenix fire truck crash** — Newly released body camera footage shows the aftermath of a crash involving a Phoenix fire truck that caused significant damage.
   - Angle: Bodycam footage shows aftermath of Phoenix fire truck crash · Show: bodycam footage
   - 3 outlets · first report 27 h ago · YT best: WISN 12 News 41K in 17.1h · [news](https://news.google.com/rss/articles/CBMitwJBVV95cUxNY1U4TGNvX0Zrc05QRkF1cWNWVTFHRmpKVlBhaU9SOTZsSVh3OXJINVhVMC1rNS1hRVVyNWp0RTEzS0lOWEk2ZDlGYk13U2dJa05aRmdNNEV0eU1Fay0yZUtUZHZGUURXRmYtelM5bGlVSW1iWHFmZWh0eGVfTnFtelUtckNWSFFQNHZ2cENVcnJnSVphV0UzbmhlU19mOVhEX3d1LWpsN2QxWFdJTlFTN3FsQUs0MzhzdDJsRlVJYUIxLUdnWklFZ2dJSHg5YkRlb25YY1ViWi1SckJuWnFWb18zNlFuNHduN201V01jal9rRXhNTXpDdkVsOVVTV1MyN1Y1T185TW1ZNV9pcTJmVlk1dnZ5Rm0zRnlES2xUSkEzTG44SzRLMl8zeHQ4SkcxbTZjWmtOaw?oc=5)
-- **63** 🎥 **Andhra Pradesh highway crash** — Seven people, including two children, were burnt alive in a four-vehicle highway crash in Andhra Pradesh.
-  - Angle: Seven killed in fiery four-vehicle crash in Andhra Pradesh · Show: crash scene video · Next: Official accident report
-  - 6 outlets · first report 16 h ago · [news](https://news.google.com/rss/articles/CBMivwFBVV95cUxPbUJteWt6Nm9aeEZneWkwbUJ6TjZQSTdSU2FRUGFmOUtCSHFvRUYzVzYzVEljS3YxVVpBSnVuOWRVRmh0QUhhSzFqNmRYY3VCQ3lydWRHc0hmVWJsZzJpTThNRzZuOG9TUzZkekFNSG9fejBDQXg1M2ViTmdCSExvX214aERCTDBaVWV1aENkcWRLeG9rY1pUaTctZmlrR2ZNUjJtLXBLSm9CeWEzUzBRSlhrLWdLNjI0Nko5cVA1UQ?oc=5)
+- **63** 🎥 **Andhra Pradesh highway truck crash** — Seven people were killed when a container truck rammed into cars on an Andhra Pradesh highway, triggering a massive fire.
+  - Angle: 7 killed in fiery highway crash in Andhra Pradesh · Show: highway crash footage · Next: Official accident report
+  - 6 outlets · first report 16 h ago · [news](https://news.google.com/rss/articles/CBMizAFBVV95cUxOekRPbTVuOF9XYVhsSlRSRVBCQmc4dk9fR3FjcFlrMWVueVk3RE1DWFlRZFZtaDF3Yjc5eXktaEFvRV81Z1R4VlZMMVNGSlowUmRXWG54b2kwMjBBODdReTB0ckFBOVlwNG9wZkRnUmt3cjhRejNUWEE0aVNxd25od1NjV3owVHFUeWFjaW9oalZFaUVvTEFoQlVxT2dJN1B1Z3dla2RMM2tTXzctMVd4VEpwcEptUXIwYk5QbEYtWEVTRkY1WGhocUk1dC3SAdIBQVVfeXFMTmNWZDBaQm5VQTVhaFBtTjM5ei1VUU5PRFp3X0dUeUlMTVR0dktKeGgzWEoyUm9wZ3J1d3BxWFZWbW9ST0c4WkdMc25lUlFZb2liX2xzV2pWMXlOVGg5c2xkalZDdXZ1OUFlTVlZSjdZRGktSjNscmkwLTJMTXJPWm9rM1pYaER2aVNRcXBOSFFPeW5ZNDJTMjFmM3FBbzhBalU1OEQ2MjBXSGdHZ0lVbkx4WVBnX00xV1pPN3dvUXd1dUotcWhtZ1pMY2Q0VnI1cTNR?oc=5)
 - **56** 🇺🇸 📹 **Mesa Loop 202 crash** — A dump truck bed hit an overhead sign on Loop 202 in Mesa, causing it to crash onto the freeway.
   - Angle: Dump truck hits overhead sign on Loop 202 in Mesa · Show: crash aftermath
   - 4 outlets · first report 39 h ago · [news](https://news.google.com/rss/articles/CBMirgFBVV95cUxPeEEzYzhrTWQyRU1ab1BCbVp5YjhWZTVnQzR4bk94VE14THMyTG9vYmh0blpQc0UtcWpFa1hLNTUyZVNsY2oyMW1tZkNVN2tpcDNLU3I3dXEtVzBwalM3Mmw2UlNLWTNMWW9TNGFQZk1mZHA5SEFjcmppdzJ4ZTZneEtyaW9qbEZ6Z1R4OXBsMEdtT3VLQkR0MXEta2pRaUFSQjFHTEh0VzJhaGhxUFHSAcIBQVVfeXFMTk1OOHJ0UXlJRE05WW9TRmwydUtoTHZDXzFTeW1DTEFBdVFPaDdrWGliTmJpR0ZWRkE1bnl1VFVVRzNEZUpXdUUzc3pUX3MyU2JOU1VXWXFzZ3N3cVpITVNYOU9zZXVRZ0c5QWVRbG5GUWF0WEgwNUVwSVpVelloVDlKX3pYYkVLOGZnTkwxUGVYR0tVcE9hVzg3dmtFQklGMVJrX0gtSmZCY2hzVVpBSXhTUnl1bFZjc1FnRXlVTnJ1U0E?oc=5)
@@ -48,9 +48,9 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **45** 📹 **Andhra Pradesh highway crash** — Seven pilgrims were killed when a container truck rammed into cars on an Andhra Pradesh highway, triggering a massive fire.
   - Angle: 7 killed in fiery highway crash in Andhra Pradesh · Show: aftermath footage
   - 3 outlets · first report 15 h ago · [news](https://news.google.com/rss/articles/CBMizAFBVV95cUxOekRPbTVuOF9XYVhsSlRSRVBCQmc4dk9fR3FjcFlrMWVueVk3RE1DWFlRZFZtaDF3Yjc5eXktaEFvRV81Z1R4VlZMMVNGSlowUmRXWG54b2kwMjBBODdReTB0ckFBOVlwNG9wZkRnUmt3cjhRejNUWEE0aVNxd25od1NjV3owVHFUeWFjaW9oalZFaUVvTEFoQlVxT2dJN1B1Z3dla2RMM2tTXzctMVd4VEpwcEptUXIwYk5QbEYtWEVTRkY1WGhocUk1dC3SAdIBQVVfeXFMTmNWZDBaQm5VQTVhaFBtTjM5ei1VUU5PRFp3X0dUeUlMTVR0dktKeGgzWEoyUm9wZ3J1d3BxWFZWbW9ST0c4WkdMc25lUlFZb2liX2xzV2pWMXlOVGg5c2xkalZDdXZ1OUFlTVlZSjdZRGktSjNscmkwLTJMTXJPWm9rM1pYaER2aVNRcXBOSFFPeW5ZNDJTMjFmM3FBbzhBalU1OEQ2MjBXSGdHZ0lVbkx4WVBnX00xV1pPN3dvUXd1dUotcWhtZ1pMY2Q0VnI1cTNR?oc=5)
-- **43** **Auto recall in China** — BMW, Toyota, and Mercedes-Benz are recalling over 900,000 vehicles in China due to fire and braking risks.
-  - Angle: BMW, Toyota, and Mercedes recall 900,000 vehicles in China · Show: car photos
-  - 10 outlets · first report 38 h ago · [news](https://news.google.com/rss/articles/CBMivgFBVV95cUxOb2V5a2pGNDJYVzVuWklGcDY0eHo0Y2sxOXZDZDBTU0paR2traVJIZE95bmR4dkJnZjl6NjRsQVlqX2tEMTJpSjlEQUkzQzVzVmJ5QnJLajFCT0R1M1lGUDBkY0hIbHhBZFlXWGZ0ZXp6R2ROMTJia0RFSjVrOGlZT3VRV1h3MlRJc2dWb1FJSFIzQUJJX0hyTzdXMWNFYTgtcVFvRHp5VUVNbHFSRXQzcWNaRmR2NzFHSk15dUhn?oc=5)
+- **43** **China auto recall** — BMW, Toyota, and Mercedes-Benz are recalling over 900,000 vehicles in China due to fire and braking safety risks.
+  - Angle: BMW, Toyota, and Mercedes-Benz recall 900,000 vehicles in China · Show: car photos
+  - 12 outlets · first report 38 h ago · [news](https://news.google.com/rss/articles/CBMivgFBVV95cUxOb2V5a2pGNDJYVzVuWklGcDY0eHo0Y2sxOXZDZDBTU0paR2traVJIZE95bmR4dkJnZjl6NjRsQVlqX2tEMTJpSjlEQUkzQzVzVmJ5QnJLajFCT0R1M1lGUDBkY0hIbHhBZFlXWGZ0ZXp6R2ROMTJia0RFSjVrOGlZT3VRV1h3MlRJc2dWb1FJSFIzQUJJX0hyTzdXMWNFYTgtcVFvRHp5VUVNbHFSRXQzcWNaRmR2NzFHSk15dUhn?oc=5)
 - **41** **Major auto recall in China** — BMW, Toyota, and Mercedes-Benz are recalling more than 900,000 vehicles in China due to fire and braking risks.
   - Angle: BMW, Toyota, and Mercedes-Benz recall over 900,000 vehicles in China · Show: car photos
   - 9 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMivgFBVV95cUxOb2V5a2pGNDJYVzVuWklGcDY0eHo0Y2sxOXZDZDBTU0paR2traVJIZE95bmR4dkJnZjl6NjRsQVlqX2tEMTJpSjlEQUkzQzVzVmJ5QnJLajFCT0R1M1lGUDBkY0hIbHhBZFlXWGZ0ZXp6R2ROMTJia0RFSjVrOGlZT3VRV1h3MlRJc2dWb1FJSFIzQUJJX0hyTzdXMWNFYTgtcVFvRHp5VUVNbHFSRXQzcWNaRmR2NzFHSk15dUhn?oc=5)

@@ -1,4 +1,4 @@
-# News board — Sat 02 Jan 10:35 Vilnius
+# News board — Sat 02 Jan 10:39 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -62,7 +62,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - 2027-01-02 · 🌪 **Altadena possible tornado** — NWS damage assessment report
 - 2027-01-02 · 🏗 **Meghalaya illegal coal mine blast** — Rescue and recovery update
 
-## 🌪 WEATHER (35) — [all](WEATHER.md)
+## 🌪 WEATHER (33) — [all](WEATHER.md)
 - **100** 🇺🇸 🎥 **California atmospheric river storm** — A powerful atmospheric river has triggered severe flooding, evacuations, and a tornado in Southern California.
   - Angle: California Storm: Tornado Touches Down in Oxnard · Show: tornado and flood footage · Next: Damage assessment and flood updates
   - 0 outlets · first report 10 h ago · YT best: ABC7 1.4M in 5.7h · [news](https://youtu.be/0Pm21SoJHGk)
@@ -102,10 +102,10 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 38 outlets · first report 10 h ago · YT best: CNN 652K in 8.8h · [news](https://news.google.com/rss/articles/CBMipgFBVV95cUxOS1l0NTNGLS0zODdIdkpCamZoajZTZUhYRmRKa25FY05GNmJlLUNpQU04ZzF1enp5R3ZhN0ZjZ2V3UTNCS1pzZkJFTHRENXY0VThHYW1ZekF3czZFeWRJLVU3TXhIa0VZSXFSUWEzMXFHd3NfMjQtSTUzZXFQVTRSNlBEYzZDRVhOZmRhSTdJOWliX3RYQ0VONElFbWRoMEpRc0FTblBR?oc=5)
 - **94** 🇺🇸 🎥 **JetBlue emergency landing** — A JetBlue flight with 141 passengers landed without its nose gear in Fort Lauderdale, resulting in injuries and airport closure.
   - Angle: JetBlue flight lands with nose gear up at Fort Lauderdale airport · Show: plane on runway, evacuation · Next: NTSB preliminary report
-  - 21 outlets · first report 9 h ago · YT best: CNN 660K in 9.3h · [news](https://news.google.com/rss/articles/CBMihAFBVV95cUxQcWR0VnJNWG1kUmpNaWhKT0l5QUFCSTR5UFl4OWtzRFBsUWRxQVlSd0tpVHVwWGs4MWs0VGhvYno5NTlUOTN3UHprMThwakZMc1Itd3FMeUY5bm9lSFVUQXRDdnQ1bVV2Y00wQk5vNWNVbmRDVTBNNlhqUTJuWVVadllEajQ?oc=5)
-- **94** 🇺🇸 🎥 **JetBlue emergency landing FLL** — A JetBlue flight made an emergency landing at Fort Lauderdale-Hollywood International Airport with its nose gear collapsed, causing a temporary airport closure.
-  - Angle: JetBlue flight makes emergency nose-gear-up landing in Fort Lauderdale · Show: nose gear collapse · Next: NTSB preliminary report
-  - 115 outlets · first report 30 h ago · YT best: CNN 660K in 9.3h · [news](https://news.google.com/rss/articles/CBMipwFBVV95cUxQNEV3ODJRYWpKa085ZjVHTERVWHVNVEFOSGVWMlRmTmplank5cjc3a0NIbEJsNEk0Z0lrSzFuMXhJUXRLR29xZ0wxMEpyb29CcnZIZjh5WVZsNlhXVkNvMnVZR2szRVk0c21zR001MTdacEhLdHc0UTBVY3RTUWVSS3Jpa3lfb1hHa2FEcDRrOUlFOWJhR29QSUpPZUtEOW5kaWJvZEdHc9IBuwFBVV95cUxQWkh6NHQ3dzhoZ29JQnBpSXRfV0h4blFyVnhlbGdlakNrdXBVOUVqSGhQcTI5cVlNb2NTTE11YllyNi1uZnM2anBjTENBc0Y3QUVoQ0N1Z2RsN1NvMFhKTUpkY0RPV3VkbWxpZzZhTDFRQWpIdWc3cG9sWl96TGlLb2hfcTBVSDVYTWlBOTN5NkJ2NnNGUW5Yb1YwQU42QlRVUTZfbXZDR1lxQUJ2Rml6bi1tQzJTX2pXMzlB?oc=5)
+  - 21 outlets · first report 10 h ago · YT best: CNN 660K in 9.3h · [news](https://news.google.com/rss/articles/CBMihAFBVV95cUxQcWR0VnJNWG1kUmpNaWhKT0l5QUFCSTR5UFl4OWtzRFBsUWRxQVlSd0tpVHVwWGs4MWs0VGhvYno5NTlUOTN3UHprMThwakZMc1Itd3FMeUY5bm9lSFVUQXRDdnQ1bVV2Y00wQk5vNWNVbmRDVTBNNlhqUTJuWVVadllEajQ?oc=5)
+- **94** 🇺🇸 🎥 **JetBlue emergency landing FLL** — A JetBlue flight made an emergency landing at Fort Lauderdale airport with its nose gear collapsed, forcing an evacuation and temporary airport closure.
+  - Angle: JetBlue Flight Emergency Landing: Nose Gear Fails at Fort Lauderdale · Show: nose-down landing footage · Next: NTSB preliminary report
+  - 119 outlets · first report 30 h ago · YT best: CNN 660K in 9.3h · [news](https://news.google.com/rss/articles/CBMizwFBVV95cUxNZzJFOEpjX3E0akJuY09xVE9EcGlXbVhzN1EydjMxLVpUTy1wZUd0SkptaDRpMUlPYzFyWTVYX0VvLWFPcFVmZGFNR2s2MktZM3AzRmxjLXNXeTd0dkxON3Jyc0ZCRmtWd2YxTTdtWGg4OEpRV1V1bXJHeDNCbGxTNmQyWG54SjNDaXNhYVIzUFl6bkt2a0s4MU5aZHVMVmxMS1EwbV9mT2toX1BvOTc4b2N6ejI0d29QcFlqWFkyTTFGWkdIdlNvN0hDaUVoNXc?oc=5)
 - **94** 🇺🇸 🎥 **JetBlue FLL nose gear collapse** — A JetBlue flight landed with its nose gear up at Fort Lauderdale-Hollywood International Airport, resulting in 3 injuries and a temporary airport closure.
   - Angle: JetBlue flight lands with nose gear up at Fort Lauderdale · Show: nose gear landing · Next: NTSB preliminary report
   - 21 outlets · first report 9 h ago · YT best: CNN 660K in 9.3h · [news](https://news.google.com/rss/articles/CBMipgFBVV95cUxQTWxXXzFvRlVWSW5qRm4tNXJmY1NpZmVIM0FTVTctTW5nM2ZPNFpTUV9WZllHdEhDSjR6ZTJqemlOTzZrYVh4Qm9TY0xzQ25iZW5SX3lVR0d5SUgtT2hKNTZGTmwzQnFta1QwSTNyVWl1RFhTdXZaOS1fdldjUm5yWVEyYk1pS0JHZDBrc1JiTFpnRjY4eGlqQTBCejJSTUxkZjhKQ2pB0gG6AUFVX3lxTFBUc292UGlYM2FNWk91RkcxYTVrNTl6S1paUkNTeWwwV2JJY29YR3VYdkk0SDdsOHY5N0VlWm5qOWJ6X0U3aXJXdnZpT0ktTlg5TzFybk9WVWIwNklDdjBZSExHLXdQbmhfS3c2aXFWYmF5NkFlZ2dMb3BlYXVYUDdrNjFadzB3UU5BRGo5VTRLZWZyWkdfbjVBVjlWX3ZVMm5jVm1fX1ZwT1M0aVIwLUlsanJaYmUySUV1Zw?oc=5)
@@ -115,7 +115,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 
 ## 🚗 ROAD (17) — [all](ROAD.md)
 - **88** 🇺🇸 🎥 📨 sent **East Village truck explosion** — A box truck exploded in New York City's East Village, injuring at least eight people.
-  - Angle: Surveillance video captures terrifying moment box truck explodes in NYC · Show: CCTV of explosion · Next: investigation results
+  - Angle: Surveillance video captures terrifying East Village truck explosion · Show: CCTV of explosion · Next: investigation results
   - 21 outlets · first report 15 h ago · YT best: NBC New York 89K in 8.6h · [news](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcDE5bExFdWZfczFpeWVHaEJuaDZjQ1RUY3FGOE9ja3hvaDhBM0ZMMmVDQ3ZkM3ZYWDQzVWc3UURwV0RTWS1OQzZPYm92OTlxLXZMVGJmcXR5SEtwdnFnMFNHdnhyd0Q2bmZXTEFNV2pSNmVDVnN3N2cyWDdOYkRzUWNrM05XNVlIcnNDRWFSZEIxUGJER0l5bmdMb0lsQUJLdi1EczB6WXZqQQ?oc=5)
 - **88** 🇺🇸 🎥 📨 sent **East Village truck explosion** — At least 8 people were injured after a box truck exploded in New York City's East Village.
   - Angle: 8 Injured in NYC East Village Box Truck Explosion · Show: explosion aftermath · Next: FDNY investigation report
@@ -151,8 +151,8 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **60** 🇺🇸 📹 **Tampa boat house fire body found** — A man was found dead inside a boat during a destructive New Year's Eve residential fire in Tampa, Florida.
   - Angle: Man Found Dead Inside Boat During New Year's Eve Residential Fire in Tampa · Show: firefighters battling boat and house fire · Next: Medical examiner cause of death determination
   - 2 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMihAFBVV95cUxQT1dxWWFiQWFoNVdfWkxnVkxnamhoSW5SN2FsYzZ4Wmd3ZkMxbzJOSXBOaEsxVnpyR0I0RmxWT2xlTk1sMEZSYVppWjItQklPQ0VWVS1JUUVoV2xvZTdscUZjV0w3a0tpN3lMZGhDdVRYNk8yd1lfcHgyZW40UXVtTUtGZUQ?oc=5)
-- **59** **Boat capsizing tragedy** — A boat capsized on New Year's Day, resulting in the deaths of four people, including three children.
-  - Angle: Four dead including three children in New Year's Day boat capsizing · Show: rescue scene photos · Next: Official investigation report
+- **59** **Boat capsizing tragedy** — A boat capsizing on New Year's Day resulted in the deaths of four people, including three children.
+  - Angle: Four Dead, Including Three Children, in Boat Capsizing · Show: rescue scene · Next: Official investigation report
   - 2 outlets · first report 11 h ago · [news](https://news.google.com/rss/articles/CBMipAFBVV95cUxORDlWV21wM3FBVThYNlFOUXFTN2steGdHYWdjWTdhQnhVTlpZcXd5dWhvWnpvNlJfdEFBZXB6Qm0ySV9pa2VVcU1fa21qbWs2S3FGNkFRQkYtOFFWTnhTRERmY0VZRXp3cVhLbG03NXE4N1dKaldlV1RPNEN4SGY2Z2E2RU9VYXVPQUh4RTBPUS14b1N5aFRZeWllek5iaUVtMjJtVw?oc=5)
 - **47** 🎥 **Kwun Tong yacht fire** — Fourteen people were rescued after a yacht caught fire off the Kwun Tong Ferry Pier in Hong Kong.
   - Angle: 14 rescued after yacht catches fire off Hong Kong · Show: yacht on fire
@@ -195,10 +195,13 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - Angle: NASA Astronaut Anil Menon Captures Stunning New Year's Eve View of India from Space · Show: space footage
   - 12 outlets · first report 31 h ago · [news](https://news.google.com/rss/articles/CBMingFBVV95cUxNSEQ1c3RFaldDYmlwWVYwaVdJdWtZam1Pa3JDbnhXaEcwb21uUEhja0hJaHF1MVp5NUxvNzQ2dzE2MUNrbEM3M2QwRXZQWkdoelUzTXk4MlR4OVhRNjRpYi01ZFZYbWhFZlBtRHdXQjdFTFFmZ19wNXlqR1l5VHo1VFprNVY3aW5YV1lRMVU5UGZuVVJJbzlHZnpSUFBnQQ?oc=5)
 
-## ⭐ CELEB (7) — [all](CELEB.md)
-- **55** 🇺🇸 **Death of Louie Pérez** — Los Lobos co-founder and 'La Bamba' songwriter Louie Pérez has died at age 73 following a stroke.
-  - Angle: Los Lobos co-founder Louie Pérez dies at 73 · Show: photos of artist
-  - 18 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMijAFBVV95cUxPcUpkb0ZJcUM2UDB3cXpPRWpndDRRV29RMUlUb29zQVZvTEFBRmtrai15SWhTWGRLNkxLYlMyTlo2bXVoY2pKRkgyNWVXQ3lfNlhPeDNxSTNWVUdwamhMMlN5VmtCSW5EcnR4aVNIbUpvRlBNdVpleHV0dVRSYnpsdWtVU3NRcWpBTG1tTw?oc=5)
+## ⭐ CELEB (8) — [all](CELEB.md)
+- **59** **Death of Arthur Sales** — Brazilian soccer player Arthur Sales has died at age 24 following a head injury sustained during a training collision.
+  - Angle: Brazilian soccer star Arthur Sales dies at 24 after training collision · Show: photos
+  - 17 outlets · first report 15 h ago · [news](https://news.google.com/rss/articles/CBMihAFBVV95cUxQUElWRDFFbDg2S2NYTHV1Q1dYV3Q0OFpYZFkwMkxVQlhDRWt6ck13Qkp3cjVIQnVUQ1A5UjUwVGM2MUp1MXY1MzVadENoSWtKU1FhaUdaNnM5NVZDZUJyZUdQdEo4d1JZalpCVWdWemRoLWFXdlNad1Q0c2Y5cTVycGFzaVA?oc=5)
+- **55** 🇺🇸 **Death of Louie Pérez** — Los Lobos co-founder Louie Pérez, known for his work on 'La Bamba', has died at age 73.
+  - Angle: Los Lobos co-founder and 'La Bamba' songwriter Louie Pérez dies at 73 · Show: photos
+  - 17 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMijAFBVV95cUxPcUpkb0ZJcUM2UDB3cXpPRWpndDRRV29RMUlUb29zQVZvTEFBRmtrai15SWhTWGRLNkxLYlMyTlo2bXVoY2pKRkgyNWVXQ3lfNlhPeDNxSTNWVUdwamhMMlN5VmtCSW5EcnR4aVNIbUpvRlBNdVpleHV0dVRSYnpsdWtVU3NRcWpBTG1tTw?oc=5)
 - **55** 🇺🇸 **Death of Terri White** — Broadway actress Terri White, known for her roles in 'Chicago' and 'Ain't Misbehavin'', has died at age 73.
   - Angle: Broadway star Terri White dies at 73 · Show: photos
   - 9 outlets · first report 30 h ago · [news](https://news.google.com/rss/articles/CBMioAFBVV95cUxNRFFiQlpZN3ZoWjNiaGFlWThGYUdUcTFleHFtUVZSR0E4bTZKTjRrY2VKeVVFQlRaZ1JVVjdUZzE2dERZVW5tVUJsTnlaOVZ5eWwwQjVPX2EzOHdlakxuUGFxdXA0a0NoNlBPaDVoZFRVZVU1QzZvT3pqemtXZDJud0tXWkVNOVZtNXdfWTd2LTNGM0dBcV9Xam5NT0psaTVu?oc=5)
@@ -269,8 +272,8 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 4 outlets · first report 39 h ago · [news](https://news.google.com/rss/articles/CBMiogFBVV95cUxQQklZR1ppMlVEZUNwSGRaOTJnYlNBbnREQldHRFRzVlE3U09OcGhjZXYyT2ZDVGNqWmVhYzkxa3pweEhwTjVuWnZtV3o2V1VyTVRVa3RTMDJsSWtzQ1ZrdnhJLUJtNHp6QUJOQ08xT2U3UzE1R2ltVHdZXzhnYVRGTXFJYjY5YXJkaWZFSVVPNzdfVVdpUE9iWjFOWkQ0QjRRZ2c?oc=5)
 
 ## 🦠 HEALTH (6) — [all](HEALTH.md)
-- **55** 🇺🇸 **Point Reyes cheese recall** — Point Reyes Farmstead Cheese Company has issued a nationwide recall for multiple products linked to a listeria outbreak that has hospitalized two people.
-  - Angle: Nationwide cheese recall issued over listeria outbreak · Show: product photos · Next: CDC update on illness count
+- **55** 🇺🇸 **Point Reyes cheese recall** — Point Reyes Farmstead Cheese Company has issued a nationwide recall for soft cheeses linked to a listeria outbreak that has hospitalized two people.
+  - Angle: Nationwide cheese recall issued over listeria outbreak; 2 hospitalized · Show: product photos · Next: CDC update on illness count
   - 13 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMiywFBVV95cUxQT1FxYWxMV0d0Tk41QkZOTGdVYnVPbXhRY2dYQlc3VS0zLTN3QVpvb1A5SGVxSzVtSXZjYWxVLUJpMEdJVFdwY1ZkYkRpcEJGRHFyWE5zWjk1VFA1cllEZUp3Q3NpMkxra1R4Yk42UHVBbGFTNnFGOXRYZzBFYXFNam1LZGVxbFZnckpLTlB3S1VxSXUyZW8zS254VDNpbEhTNWVXZTh0akFWTjNrNmQxNEtkSmVYRWlncFpFRGlZbW9VbXJ3RG9WR3pPdw?oc=5)
 - **45** 🇺🇸 **Arkansas bird flu outbreak** — Highly pathogenic avian influenza has been confirmed in two Arkansas counties, impacting over 50,000 birds.
   - Angle: Bird flu confirmed in two Arkansas counties · Show: poultry farm footage · Next: CDC update

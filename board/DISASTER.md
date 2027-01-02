@@ -1,4 +1,4 @@
-# News board — Sat 02 Jan 10:35 Vilnius
+# News board — Sat 02 Jan 10:39 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -27,6 +27,9 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **60** 📹 📨 sent **Gurez avalanche survivor** — A 7-year-old boy was found alive six days after an avalanche killed 31 people in Gurez, Kashmir.
   - Angle: 7-year-old boy found alive 6 days after Kashmir avalanche · Show: rescue footage
   - 7 outlets · first report 30 h ago · [news](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPOG5zX3gyb2Q1SFY5dW5LVGIzN1V0RWctaDh6WEM1cWFaR0U5N0NfQVc3Y1N4dzB2MGd3dG1PX1RSTHVFd1JrcVdMbVd5YmNSTEtHXzJMTXc3YlhkOExzSXNYeUhZamJKUEpmQTZKbU8xcWhLVUhMZEJvRllOUjlQTmdoTTNYZnRzem5SdDVsSFQ2cU9vbkxKbGdVczVpZl9iTHcwdkM5czQ?oc=5)
+- **60** 🇺🇸 📹 **Victorville flooding** — The Mojave River crested during a New Year's Day storm, flooding homes and shutting down railroad operations in Old Town Victorville.
+  - Angle: Mojave River crests, flooding homes in Old Town Victorville · Show: flooded homes
+  - 2 outlets · first report 8 h ago · [news](https://news.google.com/rss/articles/CBMitgFBVV95cUxQdE9Gb3VKbzRPT01uQUFjNXlfR0VTWnZONXYwR09OeTFwQWxYVVh1cnI5aXA3UThBbVZTc0ZBSTVzdVRScGUycS1zWXZmZ2FjNGJfNHNZYU42NmJxX1VjcTV3ajJhLWc3N2I3aWhPc0lQVXk4SldXSFVqNVI4OGpBTFJNWlN6aXpRZkdTeVJkQUtidmREQ295ZUxRTDRTb2RYWUNyMGg4cmhHeW5IZEdFc1ZZMmFZUQ?oc=5)
 - **57** 📹 **Gurez avalanche disaster** — The death toll from the Gurez avalanche has climbed to 72, with rescue operations continuing for 10 missing individuals.
   - Angle: Death Toll Rises to 72 in Gurez Avalanche · Show: rescue footage
   - 3 outlets · first report 22 h ago · [news](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdWJYb2xzRlJoQ2VrMUx3cVlZVDR4THNtRWE2QS04dGhaQm51VXFwd1JiYU1xNGFDcUVQUjl1ek1fTzBRcWFwakUyempSMmFKa29ocUxXR05wWnVUVXhfWW1BTWxScmxUSGdiYWxkX1pNeC12OXdaaWx4OXZFMl91TGRTTWpHTTJMM1Z1TkhjRFppbXdMUS1lUVRGZ2Z5ZnRUZG1BZFl4U2JuMFRXNGozOEtDdGpCVTZiNnNyY2ppNTFmQdIBxwFBVV95cUxQRGY3MThEYmdTelV0Q2lYa3VKdUNYX2s5VlNsdExiMGhmOHpjM3l6Y3YyTFB1aFU3ajQ0ZUhiYW5USVVPcldJV1QycW94SVBESDRPN1Q3bnlCdUdRR3VTVDUyQU1PVUdVX3ZrTlU4Ni1CZ0FHQm8xOF9lMDFuQWNYTkh3TDIweDRpVzRObDdHSXhvTjNnTjAyMmRmdnBUYVl4aE9yQUxJTUt2WmtsMm5iNmhORkpsVHptZE9VNjdUbVhpa3ZVejRZ?oc=5)
@@ -36,9 +39,9 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **52** 📹 **Sulawesi flash floods** — Flash floods on Indonesia's Sulawesi island have resulted in at least 5 deaths and 12 people missing.
   - Angle: Flash Floods in Indonesia Leave 5 Dead and 12 Missing · Show: aftermath footage · Next: search and rescue updates
   - 36 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPb2M2Njc3NHJpMXcxLWJDMkQ4a3JrR3BSeERhYjNmbHI1TVgtRDNoMl9tYUxQWUZZQXJWSVNvVUE0NFZfTmdPdGFuQnhKTHJRTlVGcTVQTHlMUGxEY3BPYlpaQ2ZvakJ0ekxUT1JWcDBVdlpMZUJMWEotc0swUlJHZzUwX01IcnFVZ3ZCQXMwNnVLZ1g3a3NhLWRJamNRYjJiR3RRLVRWN1lkSkdRVkJtZVBPd3RFdnllWEpJeWRBSnY?oc=5)
-- **52** 📹 **Indonesia flash floods** — Flash floods on Indonesia's Sulawesi island have killed at least 5 people with 12 still missing.
-  - Angle: Flash floods in Indonesia leave at least 5 dead and 12 missing · Show: flood aftermath footage · Next: Search and rescue update
-  - 37 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMiogFBVV95cUxPdTVzak9iZDM4SEVUa1VPaWNoQ3J6clhWOU9BY3gwX2NnamJ1b3RTTjVaRFZxRnhySXZOR21SWGZ6VGtpcUgzdmV6VldVcXhicmJjV0w4MXc5Y21URkVBNFFTUFEwNTVyYXB6SnBMQkRFQ2s1ZWF6OWZaRVRlMld1bVIzc1hUOU54ekNSYVdyZEdZSVlMbEpMd3hRNXliNVFyTXc?oc=5)
+- **52** 📹 **Indonesia flash floods** — Flash floods in Indonesia's Sulawesi island have killed at least 4 people with 13 missing.
+  - Angle: Flash floods in Indonesia leave at least 4 dead · Show: flood aftermath · Next: updated death toll
+  - 37 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMigAJBVV95cUxPWm1idWh1OGowazRwbnkwb2FEb0dLeWJTeDdnZzJBSmNiT3daYng5VnBvdFJzTldpYlNvOEFtbzVnUXQxLW10NlV4TWZkMHExNWF4eDVHdGpVR05RYnd0LURGN29UOGJiQW52bnRjX001WGEtQlRaZnE5RGloS1laWDZXQlRXRmdtbUlZT1gyYndtWnlUSEMtcWtOdTl2ZU03ZUt6SFN1dEtBbW14Y0gwUEE4Zm9PeHk5cUVCN1p4XzhVOUQ3dlJSbDYxSzNNS0RXQmVZSGxBUUx0eFNZVVl6S1FOWk9tWGczQ1ZjQm00ZWt5U2FZY3g4X05FclE3UjBw?oc=5)
 - **51** 🎥 **Storm Eric and bonfire explosion** — Storm Eric has left 500,000 without power in France, while a separate New Year's bonfire explosion in Montataire injured 20 people.
   - Angle: Storm Eric leaves half a million without power in France; 20 injured in bonfire explosion · Show: bonfire explosion video
   - 8 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMiWEFVX3lxTE8wYkRyUWRFYTB4STVTQTd2VnBvdWlsTjdJVXp2X0dNSWdaMXNtT00zZWtIZ19XZW40NHBKZVVXVUZZU2RTNUlZclBhQ2JtcnJNeU4xUjJZb2g?oc=5)
@@ -57,6 +60,3 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **45** 📹 **Central Sulawesi flash flood** — Flash floods in Indonesia's Central Sulawesi region have resulted in at least five deaths and 12 people reported missing.
   - Angle: Flash floods in Central Sulawesi leave five dead and 12 missing · Show: flood aftermath · Next: Search and rescue updates
   - 21 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMW03Tmc3NjlOQUtQTDdWaTVyR3pSUlBfemFSeW15UlZSOGZaanJxY3ZrLUNXUmwxZUpTeURSbUdndzJEeUxzbzRKVHE0WkRXQ0VVS2RKcFI3ZTMzck1uWVl4bDJSeFI2cnB5SVVCNTFuT1JEd2xpa01EbnRnNTM0cE1MWi1yWjZrUGhjN1RvbHIybnVvRVpkNi1MTDk2UkFUakNJeWd0M3BrQdIBqgFBVV95cUxQMW03Tmc3NjlOQUtQTDdWaTVyR3pSUlBfemFSeW15UlZSOGZaanJxY3ZrLUNXUmwxZUpTeURSbUdndzJEeUxzbzRKVHE0WkRXQ0VVS2RKcFI3ZTMzck1uWVl4bDJSeFI2cnB5SVVCNTFuT1JEd2xpa01EbnRnNTM0cE1MWi1yWjZrUGhjN1RvbHIybnVvRVpkNi1MTDk2UkFUakNJeWd0M3BrQQ?oc=5)
-- **40** 🇺🇸 📹 **San Luis Obispo flooding** — Residents in San Luis Obispo are returning home after flooding forced evacuations.
-  - Angle: San Luis Obispo residents return home after flooding evacuations · Show: flooded homes
-  - 3 outlets · first report 47 h ago · [news](https://news.google.com/rss/articles/CBMirAFBVV95cUxQWXFNQmxkUzExeUIyaVpCVTBWVnpvSlR1U2lyTm9Vbi0xd01VaDZJclo1b2FyODlOdjZXdWRUcUdGRjRyNXloQlNoUEUyMUVvUzhzeDQxWVNxZEZKTE1wS0d6cktoMXk2MUdEbmVVVTl6Skd6ejExczVucXl1TjZKblNKNmFCMmRwREpGemJIWnZLN3oxQ2Y4X0doNko0cGtsZ2JCdnFsMEYyRW15?oc=5)

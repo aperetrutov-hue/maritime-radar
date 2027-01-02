@@ -1,10 +1,10 @@
-# News board — Sat 02 Jan 10:35 Vilnius
+# News board — Sat 02 Jan 10:39 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## HEALTH
-- **55** 🇺🇸 **Point Reyes cheese recall** — Point Reyes Farmstead Cheese Company has issued a nationwide recall for multiple products linked to a listeria outbreak that has hospitalized two people.
-  - Angle: Nationwide cheese recall issued over listeria outbreak · Show: product photos · Next: CDC update on illness count
+- **55** 🇺🇸 **Point Reyes cheese recall** — Point Reyes Farmstead Cheese Company has issued a nationwide recall for soft cheeses linked to a listeria outbreak that has hospitalized two people.
+  - Angle: Nationwide cheese recall issued over listeria outbreak; 2 hospitalized · Show: product photos · Next: CDC update on illness count
   - 13 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMiywFBVV95cUxQT1FxYWxMV0d0Tk41QkZOTGdVYnVPbXhRY2dYQlc3VS0zLTN3QVpvb1A5SGVxSzVtSXZjYWxVLUJpMEdJVFdwY1ZkYkRpcEJGRHFyWE5zWjk1VFA1cllEZUp3Q3NpMkxra1R4Yk42UHVBbGFTNnFGOXRYZzBFYXFNam1LZGVxbFZnckpLTlB3S1VxSXUyZW8zS254VDNpbEhTNWVXZTh0akFWTjNrNmQxNEtkSmVYRWlncFpFRGlZbW9VbXJ3RG9WR3pPdw?oc=5)
 - **45** 🇺🇸 **Arkansas bird flu outbreak** — Highly pathogenic avian influenza has been confirmed in two Arkansas counties, impacting over 50,000 birds.
   - Angle: Bird flu confirmed in two Arkansas counties · Show: poultry farm footage · Next: CDC update
