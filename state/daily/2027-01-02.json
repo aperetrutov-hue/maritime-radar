@@ -1,5 +1,5 @@
 {
- "ai_calls": 92,
+ "ai_calls": 93,
  "alerts": [],
  "blocked": [
   {
@@ -638,6 +638,104 @@
    "story": "fishermen-rescue-bandits",
    "title": "16 fishermen rescued after fishing boat catches fire off Truong Sa",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "fll-airport-accident",
+   "title": "JetBlue flight lands with collapsed nose gear at Fort Lauderdale airport; passengers evacuated",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "highway-accident",
+   "title": "Army Soldier Among Two Killed As Car Rams Into Parked Truck While Trying To Avoid Nilgai In Bihar",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "local-traffic-stop",
+   "title": "Traffic stop on white Infiniti at West Paces Ferry, Atlanta GA",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 5,
+   "story": "highway-accident",
+   "title": "Crash reported on Custer Avenue in Atlanta, Atlanta GA",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 5,
+   "story": "highway-accident",
+   "title": "Overturned vehicle blocks ramp to I 20 westbound, Atlanta GA",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 5,
+   "story": "local-fire-accident",
+   "title": "Active fire alarm at hospital under investigation, Sandy Springs GA",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "sports-news",
+   "title": "World Darts Championship results: Luke Littler beats Rob Cross, will play Luke Humphries in semi-final",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "drug-seizure-vessel",
+   "title": "The Pacific Highway: How international drug syndicates are targeting NZ",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "thornbury-collision",
+   "title": "Driver’s outrageous claim after crash kills star and child",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "none",
+   "title": "Footballer Arthur Sales dies aged just 24 – as wife shares heartbreaking statement",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "buzios-boat-accident",
+   "title": "‘I Couldn’t Get Hold of My Son’: Santos Goalkeeper’s Widow Recounts Tragedy",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 0,
+   "story": "none",
+   "title": "In his final days, from the depths of his Berlin bun",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 50,
+   "story": "hms-glasgow-fire-flooding",
+   "title": "BAE Systems (LSE:BA.) Says HMS Glasgow Flooding Was An Internal Error",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 15,
+   "story": "aviation-accident-report",
+   "title": "USAF plane slides on ice,the skate of the year",
+   "us": true
   }
  ],
  "morning_sent": true,
