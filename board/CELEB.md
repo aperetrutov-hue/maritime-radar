@@ -1,4 +1,4 @@
-# News board — Sat 02 Jan 08:09 Vilnius
+# News board — Sat 02 Jan 08:38 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -8,7 +8,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 17 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMijAFBVV95cUxPcUpkb0ZJcUM2UDB3cXpPRWpndDRRV29RMUlUb29zQVZvTEFBRmtrai15SWhTWGRLNkxLYlMyTlo2bXVoY2pKRkgyNWVXQ3lfNlhPeDNxSTNWVUdwamhMMlN5VmtCSW5EcnR4aVNIbUpvRlBNdVpleHV0dVRSYnpsdWtVU3NRcWpBTG1tTw?oc=5)
 - **55** 🇺🇸 **Death of Terri White** — Broadway star Terri White, known for her roles in 'Chicago' and 'Ain't Misbehavin'', has died at age 73.
   - Angle: Broadway star Terri White of 'Chicago' dies at 73 · Show: photos of actress
-  - 9 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMioAFBVV95cUxNRFFiQlpZN3ZoWjNiaGFlWThGYUdUcTFleHFtUVZSR0E4bTZKTjRrY2VKeVVFQlRaZ1JVVjdUZzE2dERZVW5tVUJsTnlaOVZ5eWwwQjVPX2EzOHdlakxuUGFxdXA0a0NoNlBPaDVoZFRVZVU1QzZvT3pqemtXZDJud0tXWkVNOVZtNXdfWTd2LTNGM0dBcV9Xam5NT0psaTVu?oc=5)
+  - 9 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMioAFBVV95cUxNRFFiQlpZN3ZoWjNiaGFlWThGYUdUcTFleHFtUVZSR0E4bTZKTjRrY2VKeVVFQlRaZ1JVVjdUZzE2dERZVW5tVUJsTnlaOVZ5eWwwQjVPX2EzOHdlakxuUGFxdXA0a0NoNlBPaDVoZFRVZVU1QzZvT3pqemtXZDJud0tXWkVNOVZtNXdfWTd2LTNGM0dBcV9Xam5NT0psaTVu?oc=5)
 - **51** 🇺🇸 **Kiefer Sutherland assault charges** — Actor Kiefer Sutherland faces three misdemeanor charges following an alleged assault on an Uber driver.
   - Angle: Kiefer Sutherland charged with assault in Uber driver incident · Show: mugshot or photos · Next: Court arraignment
   - 21 outlets · first report 32 h ago · [news](https://news.google.com/rss/articles/CBMirgFBVV95cUxNNVZNdlJZMWJqZ0w1NFBBQmVXRTRnV08taEw3STVOSHNERXp4RldLS0NuZEFIbDJmenNua1hMUkpWT1YtTVVDbExRRzFVRWdqdzV0RmxnX044amp0dzd2OGp5UV9hWXpYa3JuZ2RaeEZfeGpwLVpnQnN5aGdLdEJzREVNRkhpdjlRUFc0bjlWQkdUd2xoOWN1Vnl6RjJGN3pWYUlfbkpTVjJiN0NoNHc?oc=5)
@@ -21,9 +21,9 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
 - **45** 🇺🇸 **Kiefer Sutherland assault charges** — Actor Kiefer Sutherland faces three misdemeanor charges for an alleged assault on an Uber driver.
   - Angle: Kiefer Sutherland Charged With Misdemeanor Assault in Uber Incident · Show: photos of actor · Next: court appearance
   - 15 outlets · first report 31 h ago · [news](https://news.google.com/rss/articles/CBMijgFBVV95cUxOY192ZFJpYWVvMFo4NGNuMlBEcEl4WWZHWEo1Q2lXMjVUeVBJUEJVaUFHTktXQjhhamJ6SFRDZDBLa1NXeUpzUHFPU21DWmpINThwTndPQ0ZtOUc0SzR2Q3REN0tWeHRBbk5HUGx4bDlJMG5nTEFlcGpkd3VDRGIwUXdaT0dfamZwTXN2SDFR?oc=5)
-- **43** 🇺🇸 **Death of Patty Mullen** — Patty Mullen, known for her role in the cult classic 'Frankenhooker', has died at age 60.
-  - Angle: Frankenhooker Star Patty Mullen Dead at 60 · Show: photos of actress
-  - 6 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBZa1J4cV9ZcXlzTVNHeDFHR0NpUEhBU0FScExIaFJVdlRCaUdybC1pTml5Wmk0bjN4LXNYZ3hDV3FDcXBTRWZGaHZJQ3BrZEtkVEZoai1hNzFhT2htOGc?oc=5)
 - **43** 🇺🇸 **GloRilla drug indictment** — Rapper GloRilla has been indicted on a felony drug possession charge in Georgia.
   - Angle: Rapper GloRilla indicted on felony drug charges · Show: mugshot · Next: Court appearance
   - 5 outlets · first report 22 h ago · [news](https://news.google.com/rss/articles/CBMilwFBVV95cUxNVlREcFlsVkxzS1hOZVRoRzV5a0dabTZKakRiOWdIZkx0clBPRWJibkV5VXJEbVZmOFpYZkllazk5Qzl3dEs3QnBXR2ROaUhEWFg5ZlQ5WG1VSkdFRDJ4Y0JlRnA4QkRUT09Rb18xb0t6ZTRRc2ZGbUhMYkZZcUxKYVRVZFE3Ny15Q1laRHNqYWZUNDdYZTcw0gGXAUFVX3lxTE1WVERwWWxWTHNLWE5lVGhHNXlrR1ptNkpqRGI5Z0hmTHRyUE9FYmJuRXlVckRtVmY4WlhmSWVrOTlDOXd0SzdCcFdHZE5pSERYWDlmVDlYbVVKR0VEMnhjQmVGcDhCRFRPT1FvXzFvS3plNFFzZkZtSExiRllxTEphVFVkUTc3LXlDWVpEc2phZlQ0N1hlNzA?oc=5)
+- **43** 🇺🇸 **Death of Patty Mullen** — Patty Mullen, known for her role in the cult classic 'Frankenhooker', has died at age 60.
+  - Angle: Frankenhooker Star Patty Mullen Dead at 60 · Show: photos of actress
+  - 6 outlets · first report 29 h ago · [news](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBZa1J4cV9ZcXlzTVNHeDFHR0NpUEhBU0FScExIaFJVdlRCaUdybC1pTml5Wmk0bjN4LXNYZ3hDV3FDcXBTRWZGaHZJQ3BrZEtkVEZoai1hNzFhT2htOGc?oc=5)

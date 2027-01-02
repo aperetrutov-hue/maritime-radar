@@ -1,4 +1,4 @@
-# News board — Sat 02 Jan 08:09 Vilnius
+# News board — Sat 02 Jan 08:38 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -23,4 +23,4 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 15 outlets · first report 33 h ago · [news](https://news.google.com/rss/articles/CBMiigFBVV95cUxPS0FGSjRBb08yQUxQQW01VlZDaHFwUG5Od0w1eVpNaExoWWpYVDRlbkNpekdEU1h5d3JQcDU0dm9ydjhCZkpMbWlOeS1GaFBZWWx4akUtN3VqM1ZUQi14Z0dSS0stQm5ZRjVySmh2WjhDVnBtenR2bXNQbnpUS2poSDQwbUVpQi1iMUE?oc=5)
 - **41** 🇺🇸 **North Carolina mystery illness** — CDC data shows a rise in respiratory illness in North Carolina, potentially linked to adenovirus.
   - Angle: CDC investigates rising respiratory illness in North Carolina · Show: CDC data charts · Next: CDC updated report
-  - 6 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMifkFVX3lxTE1aaGRlSGtEeEhTVlRYY2tmR2J6SXlFaGhrR1FDQjhZb2Zza0x1UXFFbFZWZjJJQVYxMnNCeF9FaXkyeFhycUZKaGdxWHhaeFREQ2tKV0NFZ1RibldrbFg3T3djSjFKTUxBd1MyeEJCLXhMM3ZrNHp1SHp6dG5xdw?oc=5)
+  - 6 outlets · first report 37 h ago · [news](https://news.google.com/rss/articles/CBMifkFVX3lxTE1aaGRlSGtEeEhTVlRYY2tmR2J6SXlFaGhrR1FDQjhZb2Zza0x1UXFFbFZWZjJJQVYxMnNCeF9FaXkyeFhycUZKaGdxWHhaeFREQ2tKV0NFZ1RibldrbFg3T3djSjFKTUxBd1MyeEJCLXhMM3ZrNHp1SHp6dG5xdw?oc=5)

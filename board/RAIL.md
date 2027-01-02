@@ -1,11 +1,11 @@
-# News board — Sat 02 Jan 08:09 Vilnius
+# News board — Sat 02 Jan 08:38 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## RAIL
-- **51** 🇺🇸 **East Palestine settlement** — Norfolk Southern has agreed to pay $165 million in settlements to Ohio and Pennsylvania following the 2023 East Palestine train derailment.
-  - Angle: Norfolk Southern reaches $165M settlement over East Palestine derailment · Show: legal documents
-  - 68 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPWmpVeGtjanhuTVVzNEU4OVphUXZZX29FbTFYTjh4OUNjQksyU19kNHBNaC1vYXBMSFR4SVlYUDJfZ1FMZmZtSklXSGlnOWVwcWo0SV9UY1V4X3Q1YzhzVVFaV2VSWklOUzBWZW5talBaeS1GdFZwN3FFXzc1cC1rdm5YXzVrZUJ0bk1jUnhiYVBoQmRlTG1EcE1MbnIxWGhMVlpmQjBEenVmQnpoaFpDaEl5ZmpiOUFpVmxwUGozTW1xbU9fLUJpNkpibk5VUjNxNl9LRXcwaXE4amc?oc=5)
+- **51** 🇺🇸 **Norfolk Southern settlement** — Norfolk Southern has agreed to pay $160 million to settle claims related to the 2023 East Palestine train derailment.
+  - Angle: Norfolk Southern reaches $160 million settlement over 2023 East Palestine derailment · Show: legal documents
+  - 69 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPWmpVeGtjanhuTVVzNEU4OVphUXZZX29FbTFYTjh4OUNjQksyU19kNHBNaC1vYXBMSFR4SVlYUDJfZ1FMZmZtSklXSGlnOWVwcWo0SV9UY1V4X3Q1YzhzVVFaV2VSWklOUzBWZW5talBaeS1GdFZwN3FFXzc1cC1rdm5YXzVrZUJ0bk1jUnhiYVBoQmRlTG1EcE1MbnIxWGhMVlpmQjBEenVmQnpoaFpDaEl5ZmpiOUFpVmxwUGozTW1xbU9fLUJpNkpibk5VUjNxNl9LRXcwaXE4amc?oc=5)
 - **51** 🇺🇸 **East Palestine train derailment settlement** — Norfolk Southern has agreed to a $160 million settlement with Ohio and Pennsylvania regarding the 2023 East Palestine train derailment.
   - Angle: Norfolk Southern reaches $160M settlement for East Palestine derailment · Show: legal documents
   - 62 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPWmpVeGtjanhuTVVzNEU4OVphUXZZX29FbTFYTjh4OUNjQksyU19kNHBNaC1vYXBMSFR4SVlYUDJfZ1FMZmZtSklXSGlnOWVwcWo0SV9UY1V4X3Q1YzhzVVFaV2VSWklOUzBWZW5talBaeS1GdFZwN3FFXzc1cC1rdm5YXzVrZUJ0bk1jUnhiYVBoQmRlTG1EcE1MbnIxWGhMVlpmQjBEenVmQnpoaFpDaEl5ZmpiOUFpVmxwUGozTW1xbU9fLUJpNkpibk5VUjNxNl9LRXcwaXE4amc?oc=5)
