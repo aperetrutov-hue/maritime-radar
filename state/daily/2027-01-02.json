@@ -1,5 +1,5 @@
 {
- "ai_calls": 98,
+ "ai_calls": 99,
  "alerts": [],
  "blocked": [
   {
@@ -743,6 +743,20 @@
    "story": "jeju-tanker-spill",
    "title": "Singer Kim Jang-hoon joins Jeju oil spill cleanup, pledges 200 lunches for volunteers",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "pune-tanker-collision",
+   "title": "Diesel tanker overturns in Maharashtra, triggers massive fire, 3 burnt to death",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "local-traffic-stop",
+   "title": "Body camera footage captures aftermath of crash involving Phoenix fire truck",
+   "us": true
   }
  ],
  "morning_sent": true,
