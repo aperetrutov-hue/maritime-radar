@@ -1,11 +1,14 @@
-# News board — Sat 02 Jan 13:10 Vilnius
+# News board — Sat 02 Jan 13:38 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## CELEB
+- **59** **Death of Arthur Sales** — Brazilian soccer star Arthur Sales has died at age 24 following a head injury sustained during a training collision.
+  - Angle: Brazilian soccer star Arthur Sales dies at 24 after training collision · Show: photos
+  - 19 outlets · first report 18 h ago · [news](https://news.google.com/rss/articles/CBMihAFBVV95cUxQUElWRDFFbDg2S2NYTHV1Q1dYV3Q0OFpYZFkwMkxVQlhDRWt6ck13Qkp3cjVIQnVUQ1A5UjUwVGM2MUp1MXY1MzVadENoSWtKU1FhaUdaNnM5NVZDZUJyZUdQdEo4d1JZalpCVWdWemRoLWFXdlNad1Q0c2Y5cTVycGFzaVA?oc=5)
 - **55** 🇺🇸 **Death of Terri White** — Broadway actress Terri White, known for her roles in 'Chicago' and 'Ain't Misbehavin'', has died at age 73.
   - Angle: Broadway star Terri White dies at 73 · Show: photos
-  - 9 outlets · first report 32 h ago · [news](https://news.google.com/rss/articles/CBMioAFBVV95cUxNRFFiQlpZN3ZoWjNiaGFlWThGYUdUcTFleHFtUVZSR0E4bTZKTjRrY2VKeVVFQlRaZ1JVVjdUZzE2dERZVW5tVUJsTnlaOVZ5eWwwQjVPX2EzOHdlakxuUGFxdXA0a0NoNlBPaDVoZFRVZVU1QzZvT3pqemtXZDJud0tXWkVNOVZtNXdfWTd2LTNGM0dBcV9Xam5NT0psaTVu?oc=5)
+  - 9 outlets · first report 33 h ago · [news](https://news.google.com/rss/articles/CBMioAFBVV95cUxNRFFiQlpZN3ZoWjNiaGFlWThGYUdUcTFleHFtUVZSR0E4bTZKTjRrY2VKeVVFQlRaZ1JVVjdUZzE2dERZVW5tVUJsTnlaOVZ5eWwwQjVPX2EzOHdlakxuUGFxdXA0a0NoNlBPaDVoZFRVZVU1QzZvT3pqemtXZDJud0tXWkVNOVZtNXdfWTd2LTNGM0dBcV9Xam5NT0psaTVu?oc=5)
 - **51** 🇺🇸 **Kiefer Sutherland assault charges** — Actor Kiefer Sutherland faces three misdemeanor charges following an alleged assault on an Uber driver.
   - Angle: Kiefer Sutherland charged with assault in Uber driver incident · Show: mugshot or photos · Next: Court arraignment
   - 21 outlets · first report 37 h ago · [news](https://news.google.com/rss/articles/CBMirgFBVV95cUxNNVZNdlJZMWJqZ0w1NFBBQmVXRTRnV08taEw3STVOSHNERXp4RldLS0NuZEFIbDJmenNua1hMUkpWT1YtTVVDbExRRzFVRWdqdzV0RmxnX044amp0dzd2OGp5UV9hWXpYa3JuZ2RaeEZfeGpwLVpnQnN5aGdLdEJzREVNRkhpdjlRUFc0bjlWQkdUd2xoOWN1Vnl6RjJGN3pWYUlfbkpTVjJiN0NoNHc?oc=5)
