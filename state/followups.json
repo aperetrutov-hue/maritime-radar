@@ -868,7 +868,7 @@
   "last_check": "2027-01-01T21:26:21+00:00",
   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZ2tWWF9SV2lqcHhvU3Q2emxqUnRnRXF3SEpFRk5sVFEzN2QxSmtRalV4US1nQkxWR0ZWUzFnenpiV0N5aTkybU1zeGNJSkhhbUdwZ3ZDOVNEcXdRMUtnTVpQU3BoSWhHY29kR2lmSl9LZEtyaWRHcXJIVHdRWExQRDloZ3lzZExMWEl5MGtpbw?oc=5",
   "niche": "WEATHER",
-  "one_line": "A tornado in Altadena flipped an RV belonging to an Eaton Fire survivor, though no injuries were reported.",
+  "one_line": "A tornado in Altadena destroyed the trailer of an Eaton Fire survivor, though no injuries were reported.",
   "topic": "Altadena tornado damage",
   "waves": []
  },
@@ -3571,11 +3571,11 @@
   ],
   "first": "2026-12-29T20:27:03+00:00",
   "last_check": "2026-12-30T17:55:19+00:00",
-  "link": "https://youtu.be/MFLtNvBTG74",
+  "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBabGFhMkxJUGM5Mmo1ZkVUQy1EZmEzZ2s1QjZlVndONzlVVUpOb1djMjduVzkxb1RyWGptVTdwaGZ5XzRNQ3N6QjQza2pTcS1vYzdqalptcUpHM216Z3p3cS1uZWNfdw?oc=5",
   "next": "Damage assessment reports",
   "next_date": "2027-01-03",
   "niche": "WEATHER",
-  "one_line": "A powerful atmospheric river has caused widespread flooding, levee failures, and tornado damage across Southern California.",
+  "one_line": "A powerful atmospheric river storm is causing flash flooding, mudslides, and tornado warnings across Southern California.",
   "topic": "California atmospheric river storm",
   "waves": [
    {
@@ -10157,7 +10157,7 @@
  "i64-afton-mountain-rockslide": {
   "added": "2026-12-18T13:35:33+00:00",
   "first": "2026-12-17T15:32:48+00:00",
-  "last_check": "2026-12-30T02:26:55+00:00",
+  "last_check": "2027-01-02T03:44:27+00:00",
   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOOEJvOTgyQ3p3N0RHODlrQV92UXFKRUpfbk9Oay16Vk00OU1sRHk4Q2RzMF9xaDRrOFlibzl1X1JSdGxkZC1ybldSRlVtNzFaaVZDenRzTG96MzhZZjF4ajVuTC0taDQ2MzdDVEROc0lMOWdtcVJJQ0Mta1BucVRLUFoxSk03ODZMVkNIX0lWZHNwalU2R2pSNTRCMXJtTlBRUC1MUVZUb01iSTluQmx5ZXhPOXhjd284eUpZa3Q3VHc5V05BVTZv?oc=5",
   "next": "Interstate reopening schedule",
   "next_date": "2026-12-25",
@@ -15434,7 +15434,7 @@
  "nantucket-ocean-air-ambulance-crash": {
   "added": "2026-12-21T17:55:04+00:00",
   "first": "2026-12-20T18:18:12+00:00",
-  "last_check": "2026-12-30T02:56:32+00:00",
+  "last_check": "2027-01-02T03:44:27+00:00",
   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBIWkItbG4zUk9iZ2J4dmJWZjF5RXM2VlRFS1RWcFZSWHVjRzd6UWVfMzNjdFU5VjBDWFZZdkhMWjF6azlkVkVhYUF5V2FNdDZMbGNRd1A0ZEY4VVdxbHAxZUtGR0xtbGNtcUpqRS0xWQ?oc=5",
   "next": "TSB preliminary report",
   "next_date": "2027-01-21",
@@ -16542,6 +16542,29 @@
     "size": 7,
     "tg": "2026-12-24T16:55:47+00:00",
     "what": "The operator of the boat involved in the fatal New York Harbor capsizing has entered a guilty plea."
+   }
+  ]
+ },
+ "nyc-box-truck-explosion": {
+  "added": "2027-01-02T03:44:27+00:00",
+  "first": "2027-01-01T18:22:00+00:00",
+  "last_check": "2027-01-02T03:44:27+00:00",
+  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSTJqMHQtVVV6aDJUQ3I1d1VkZWdzc2xxeWJ4MGhlTzRIR1RHeERJekRIb05JZkYzRXpPMkg0ajdwNXp1d3ZRb2FkakhteElFMG00cU5jSm92am1UM0k1aWxEU25KaW9EVG1LZlJNdkZLc2dNU0hpcENkVHhXYVpxZEgwZ1kzRE05V2NXS2ZB?oc=5",
+  "next": "Court appearance and formal indictment of the suspect",
+  "next_date": "2027-01-05",
+  "niche": "ROAD",
+  "one_line": "At least 8 people were injured after a box truck exploded in New York City.",
+  "topic": "NYC box truck explosion",
+  "waves": [
+   {
+    "at": "2027-01-02T03:44:27+00:00",
+    "headline": "East Village box truck explosion injures 8 on East 10th Street",
+    "kind": "charges",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTVVNM1ZYNnNXUldaeG0wYVU4UGNsaWdNUjBDeDRxY1VrZGwzcmF4bU9qeFlIcnpVQ3N0Y2k1MWI4ZDBZVW1ZRDRQeXdMOXVIV09vNmVrcGR0R1BvMHY2azRHdGRvSXdRMGZGWVdQSEZaR1hoVEdmUi1JT2lRQTZCVVNaTXZoY0Q5alBFekUyc3l2UdIBlwFBVV95cUxQWnBiZkc1TlppQXhXUHk0el8ySXhpLTljODdKVXpOcXc5aDBlWUZOdENEWnBNNTJuYnpqbHpWZjlUTUdNZEVyb0drRzVrc05DVDlfdXFBMTBDV1h4Q3QyWUoxa1FpdXloLTE0aWstdlVqZlU1UlJoY19LbkZqcE1yRExzY1lUazZSb2w1dm1kX3NGdkVSSWln?oc=5",
+    "outlets": 8,
+    "size": 8,
+    "tg": "2027-01-02T03:44:27+00:00",
+    "what": "Police have charged a man with reckless endangerment after determining the explosion was caused by him cooking inside the box truck."
    }
   ]
  },
@@ -17765,7 +17788,7 @@
  "our-siloam-springs-tornado": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-12-01T00:00:00+00:00",
-  "last_check": "2027-01-01T21:26:21+00:00",
+  "last_check": "2027-01-02T03:44:27+00:00",
   "next": "National Weather Service damage survey report",
   "next_date": "2026-12-30",
   "niche": "ENG",
@@ -17806,7 +17829,7 @@
    "spacex-starship-sonic-booms"
   ],
   "first": "2026-12-21T00:00:00+00:00",
-  "last_check": "2027-01-01T21:26:21+00:00",
+  "last_check": "2027-01-02T03:44:27+00:00",
   "next": "FAA flight data review and announcement of the next launch window",
   "next_date": "2027-01-15",
   "niche": "SPACE",
@@ -17869,7 +17892,7 @@
  "our-titan-sub": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2023-06-18T00:00:00+00:00",
-  "last_check": "2027-01-01T21:26:21+00:00",
+  "last_check": "2027-01-02T03:44:27+00:00",
   "niche": "BOAT",
   "one_line": "OceanGate Titan submersible implosion, Coast Guard final report",
   "ours": true,
@@ -17882,7 +17905,7 @@
    "1880-lake-superior-shipwreck-found-intact"
   ],
   "first": "2026-12-16T00:00:00+00:00",
-  "last_check": "2027-01-01T21:26:21+00:00",
+  "last_check": "2027-01-02T03:44:27+00:00",
   "next": "Official survey report and historical verification by the Great Lakes Shipwreck Historical Society",
   "next_date": "2027-01-15",
   "niche": "BOAT",
@@ -19855,7 +19878,7 @@
  "seattle-airport-snow-runway-closure": {
   "added": "2026-12-21T16:47:10+00:00",
   "first": "2026-12-20T23:27:01+00:00",
-  "last_check": "2026-12-30T02:26:55+00:00",
+  "last_check": "2027-01-02T03:44:27+00:00",
   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMEVNOVhNeFNkZ0dlRWZYcmwzc3JQRTRZY0NWT0hycjJHQVNtOE45WXFTdWZjMlh1ZzNKWEc3WEpxMWNRNWI1Y3B0TWNxU053NFF5aGFVTkJyamZhU0lTcGxYUEo1a2RhOUFDTHFBQUZ1bUxIdURlNlA4N1gtaC14T1JzM3drTV93OWVJYW1RVmdSYVN3Z0g0dFdHQWstSVBNQnpPbkZiUElFQ1ZUOWJjQk45QkZSZw?oc=5",
   "next": "Airport operations normalisation and flight delay updates",
   "next_date": "2026-12-22",
@@ -20050,7 +20073,7 @@
  "seattle-police-chief-mall-crash-hit-run": {
   "added": "2026-12-18T15:03:28+00:00",
   "first": "2026-12-18T02:41:00+00:00",
-  "last_check": "2026-12-30T02:26:55+00:00",
+  "last_check": "2027-01-02T03:44:27+00:00",
   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPWm9zcEVUY1ZEaklxX3VBN1FaMXNsamFJbHkxbGRhV0NiT18xMmhrZHJoampJU01ieXU5OFpUNm5pc2NpdjVXLVlVbEU5QjJZNW1QRWNVQU92dFBVSUllc3hydkc0bDQzMHFsUFI3S0lIWnJwaUxuVi1fSkx6YmIxN1d4NWxncWNkUnBNb1gyY0ctNTZCZGllckhTYWl2ZXh2bW1JN1JUMFh1TXFMS05yaWlLaC1wSUpXM3JuY3puTGN1RkZ2NDJiaUxUSEtDQQ?oc=5",
   "next": "Court arraignment",
   "next_date": "2026-12-21",
@@ -23281,7 +23304,7 @@
    "jd-vance-heckled-tpusa-americafest"
   ],
   "first": "2026-12-20T02:10:24+00:00",
-  "last_check": "2026-12-30T02:26:55+00:00",
+  "last_check": "2027-01-02T03:44:27+00:00",
   "link": "https://youtu.be/J1UZ77TMeik",
   "next": "Official confirmation of candidate intentions for the 2028 election cycle",
   "next_date": "",

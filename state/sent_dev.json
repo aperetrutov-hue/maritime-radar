@@ -8953,5 +8953,33 @@
    "truck"
   ],
   "what": "A box truck exploded in New York City, resulting in at least 8 injuries."
+ },
+ {
+  "alts": [],
+  "at": "2027-01-02T03:44:27+00:00",
+  "id": [
+   "nyc",
+   "york"
+  ],
+  "key": "nyc-box-truck-explosion",
+  "kind": "charges",
+  "niche": "ROAD",
+  "src": "followup",
+  "tid": [
+   "nyc"
+  ],
+  "tk": [
+   "caused",
+   "charged",
+   "cooking",
+   "determining",
+   "endangerment",
+   "explosion",
+   "inside",
+   "police",
+   "reckless",
+   "truck"
+  ],
+  "what": "Police have charged a man with reckless endangerment after determining the explosion was caused by him cooking inside the box truck."
  }
 ]

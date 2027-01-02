@@ -1,4 +1,4 @@
-# News board — Sat 02 Jan 05:15 Vilnius
+# News board — Sat 02 Jan 05:44 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -8,7 +8,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 15 outlets · first report 22 h ago · [news](https://news.google.com/rss/articles/CBMijAFBVV95cUxPcUpkb0ZJcUM2UDB3cXpPRWpndDRRV29RMUlUb29zQVZvTEFBRmtrai15SWhTWGRLNkxLYlMyTlo2bXVoY2pKRkgyNWVXQ3lfNlhPeDNxSTNWVUdwamhMMlN5VmtCSW5EcnR4aVNIbUpvRlBNdVpleHV0dVRSYnpsdWtVU3NRcWpBTG1tTw?oc=5)
 - **55** 🇺🇸 **Death of Terri White** — Broadway actress Terri White, known for her role in 'Chicago', has died at age 73.
   - Angle: Broadway Star Terri White Dies at 73 · Show: photos of actress
-  - 9 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMioAFBVV95cUxNRFFiQlpZN3ZoWjNiaGFlWThGYUdUcTFleHFtUVZSR0E4bTZKTjRrY2VKeVVFQlRaZ1JVVjdUZzE2dERZVW5tVUJsTnlaOVZ5eWwwQjVPX2EzOHdlakxuUGFxdXA0a0NoNlBPaDVoZFRVZVU1QzZvT3pqemtXZDJud0tXWkVNOVZtNXdfWTd2LTNGM0dBcV9Xam5NT0psaTVu?oc=5)
+  - 9 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMioAFBVV95cUxNRFFiQlpZN3ZoWjNiaGFlWThGYUdUcTFleHFtUVZSR0E4bTZKTjRrY2VKeVVFQlRaZ1JVVjdUZzE2dERZVW5tVUJsTnlaOVZ5eWwwQjVPX2EzOHdlakxuUGFxdXA0a0NoNlBPaDVoZFRVZVU1QzZvT3pqemtXZDJud0tXWkVNOVZtNXdfWTd2LTNGM0dBcV9Xam5NT0psaTVu?oc=5)
 - **49** 🇺🇸 **Kiefer Sutherland assault charges** — Actor Kiefer Sutherland faces three misdemeanor charges for an alleged assault on an Uber driver.
   - Angle: Kiefer Sutherland Charged With Misdemeanor Assault in Uber Incident · Show: photos of actor · Next: court appearance
   - 15 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMijgFBVV95cUxOY192ZFJpYWVvMFo4NGNuMlBEcEl4WWZHWEo1Q2lXMjVUeVBJUEJVaUFHTktXQjhhamJ6SFRDZDBLa1NXeUpzUHFPU21DWmpINThwTndPQ0ZtOUc0SzR2Q3REN0tWeHRBbk5HUGx4bDlJMG5nTEFlcGpkd3VDRGIwUXdaT0dfamZwTXN2SDFR?oc=5)
