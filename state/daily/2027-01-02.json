@@ -1,5 +1,5 @@
 {
- "ai_calls": 148,
+ "ai_calls": 149,
  "alerts": [],
  "blocked": [
   {
@@ -91,6 +91,11 @@
    "conf": 90,
    "reason": "Geopolitical tensions and military threats involving Iran.",
    "title": "Pezeshkian warns of 'crushing' response to any aggression against Iran, says nation remains unbreakable"
+  },
+  {
+   "conf": 100,
+   "reason": "Military strike on Iran involving US weaponry.",
+   "title": "Axios: US uses bomb dubbed “mother of all bombs” in strike on Iran"
   }
  ],
  "items": [
@@ -1129,6 +1134,62 @@
    "story": "murray-river-boat-capsizing",
    "title": "Impey’s widow ‘numb’ following tragic death",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "pune-tanker-collision",
+   "title": "Water tanker kills food seller, leaves another fighting for life at Ofankor",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "jetblue-landing-gear-collapse",
+   "title": "JetBlue nose landing gear fails to deploy, halting flights at Fort Lauderdale; one runway reopens",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "jetblue-landing-gear-collapse",
+   "title": "‘Smoke in the cockpit’: JetBlue plane evacuated at Fort Lauderdale airport",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "aviation-accident-report",
+   "title": "NTSB: Simulated Engine Failure Preceded Plane Crash Near Arcadia",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "cruise-passenger-behavior",
+   "title": "Family Cruise Turns Into Nightmare After Grandmother Is Arrested In The Bahamas",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "flood-rescue-incident",
+   "title": "Palm Springs firefighters prepare for potential water rescues as New Year’s Day storm moves through",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "coast-guard-medevac-cruise-ship",
+   "title": "Cruise ship passenger's medical evacuation near Tofino, BC costs $4,394 an hour: So, who foots this bill?",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 15,
+   "story": "titanic-historical-reference",
+   "title": "‘Ghostbusters II’ Fans Spotted Another Titanic Connection",
+   "us": true
   }
  ],
  "morning_sent": true,
