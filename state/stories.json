@@ -3536,35 +3536,37 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-31T17:28:36+00:00",
-  "brk_score": 40,
+  "brk_at": "2027-01-02T04:52:17+00:00",
+  "brk_score": 45,
   "eff": 39,
   "first_seen": "2026-12-31T17:28:36+00:00",
   "headlines": [
-   "10 Fishermen Rescued from Bandits in the Sundarbans; Weapons and Boats Seized"
+   "10 Fishermen Rescued from Bandits in the Sundarbans; Weapons and Boats Seized",
+   "Successfully rescued 16 fishermen in offshore fishing boat fire"
   ],
   "hot": null,
-  "last_seen": "2026-12-31T17:28:36+00:00",
+  "last_seen": "2027-01-02T04:52:17+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUUxrdzljamd2ckZsT0JIUmFzU1RWLXN4VjhYVHdjbDNHQ3VVVHV6WGg3MFhXN1NzZUI4M09TWjg3VUtBamszZ2tSRG1CRENlS3dwX3JJYV9VYVhjNVZlNDFGQ3o3S1cyWjhDUnFScmFIQnZjVEFyangwSWNRMXI5NlRqTzllWGVZRkh3RDVRTmhLU2M3TV9DQ2ZkajNBNzJCZ1p4aVFhSDNUNldGQVE0?oc=5",
-   "published": "2026-12-31T12:43:20+00:00",
-   "title": "10 Fishermen Rescued from Bandits in the Sundarbans; Weapons and Boats Seized"
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVnFRR2lyeFRmV3JLU2xJSVdZQjVxcU5sLUJ0ZlBORVFOUS1RbS1JckhBelNFUDFkMHNqOEZ4Zjltd3p5SzgtOTlTNnJld2g0Z2d6ZHZEWndzOGMtV2RjQ2o3ZVhnSVdsOEREYllEb0ZYMmxqVUNoU3Q5Q2xBM3FGNmVqS01LX3gyV3RaWU9CZFFHd05XbngtaE1qc1VpNmpwUVE?oc=5",
+   "published": "2027-01-02T04:33:39+00:00",
+   "title": "Successfully rescued 16 fishermen in offshore fishing boat fire"
   },
-  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUUxrdzljamd2ckZsT0JIUmFzU1RWLXN4VjhYVHdjbDNHQ3VVVHV6WGg3MFhXN1NzZUI4M09TWjg3VUtBamszZ2tSRG1CRENlS3dwX3JJYV9VYVhjNVZlNDFGQ3o3S1cyWjhDUnFScmFIQnZjVEFyangwSWNRMXI5NlRqTzllWGVZRkh3RDVRTmhLU2M3TV9DQ2ZkajNBNzJCZ1p4aVFhSDNUNldGQVE0?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVnFRR2lyeFRmV3JLU2xJSVdZQjVxcU5sLUJ0ZlBORVFOUS1RbS1JckhBelNFUDFkMHNqOEZ4Zjltd3p5SzgtOTlTNnJld2g0Z2d6ZHZEWndzOGMtV2RjQ2o3ZVhnSVdsOEREYllEb0ZYMmxqVUNoU3Q5Q2xBM3FGNmVqS01LX3gyV3RaWU9CZFFHd05XbngtaE1qc1VpNmpwUVE?oc=5",
   "names": [],
-  "one_line": "Ten fishermen were rescued from bandits in the Sundarbans, with authorities seizing weapons and boats during the operation.",
+  "one_line": "Sixteen fishermen were rescued after their boat caught fire offshore.",
   "recent": [
    {
-    "published": "2026-12-31T12:43:20+00:00",
-    "source": "The daily morning glory",
+    "published": "2027-01-02T04:33:39+00:00",
+    "source": "Laodong.vn",
     "trade": false
    }
   ],
-  "score": 40,
+  "score": 45,
   "sources": [
-   "The daily morning glory"
+   "The daily morning glory",
+   "Laodong.vn"
   ],
-  "title": "10 Fishermen Rescued from Bandits in the Sundarbans; Weapons and Boats Seized",
+  "title": "Successfully rescued 16 fishermen in offshore fishing boat fire",
   "topic": "Fishermen rescue",
   "us": false
  },
@@ -10647,31 +10649,27 @@
    "Over 25 migrants missing, feared drowned after boat hits abandoned oil platform off Tunisia, says sea-watch",
    "More than 25 feared dead after Mediterranean migrant shipwreck, charity says",
    "Migrant Boat Sinks in Mediterranean; Over 25 Missing",
-   "More than 25 missing after migrant boat hits oil platform off Tunisia, charity says"
+   "More than 25 missing after migrant boat hits oil platform off Tunisia, charity says",
+   "At least 25 feared drowned off Tunisia, children among them, as migrant boat hits rig"
   ],
-  "hot": null,
-  "last_seen": "2026-12-31T22:30:23+00:00",
+  "hot": "tunisia-migrant-boat-sinking",
+  "last_seen": "2027-01-02T04:52:17+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOV08ybEVyemRMSm1MekFnOFZwUkdxQnhYYTZqUWJjZmppeF9qTnoyNmc1MnRtYW5RTDFvWURSb0RUOGpQQ0R1TTRWMThnTTBISnd4NTljQzJTcUVhenM3d1lDUTFHWFVEbW9xeGF2bUh0WHlONk9nVjlJcHNxX0F4UFhXQ1lhal9JMkhpdXBB?oc=5",
-   "published": "2026-12-31T14:12:32+00:00",
-   "title": "More than 25 missing after migrant boat hits oil platform off Tunisia, charity says"
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYjNYdEk2SkozYjR2Z1VXNUdKR25sMDhleWt6bzFxd29ieG0zZTlzdEpVWlF1LThYXzdraG1GVzF0OGlUeEVZR2RzX3k3WVpnaG1aOFg1U3hGWlRkRUE0ZHkxS21oZmtYVUE4OWlkbWpYbEFfQWNjRjQyT0JCRW9wSF9hM2F5MkNh?oc=5",
+   "published": "2027-01-01T12:30:04+00:00",
+   "title": "At least 25 feared drowned off Tunisia, children among them, as migrant boat hits rig"
   },
   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOV08ybEVyemRMSm1MekFnOFZwUkdxQnhYYTZqUWJjZmppeF9qTnoyNmc1MnRtYW5RTDFvWURSb0RUOGpQQ0R1TTRWMThnTTBISnd4NTljQzJTcUVhenM3d1lDUTFHWFVEbW9xeGF2bUh0WHlONk9nVjlJcHNxX0F4UFhXQ1lhal9JMkhpdXBB?oc=5",
   "names": [],
   "one_line": "Over 25 people are missing after a migrant boat struck an oil platform off the coast of Tunisia.",
-  "recent": [
-   {
-    "published": "2026-12-31T14:12:32+00:00",
-    "source": "Antigua News",
-    "trade": false
-   }
-  ],
+  "recent": [],
   "score": 75,
   "sources": [
    "Business Upturn",
    "Internazionale",
    "The Daily Inqilab",
-   "Antigua News"
+   "Antigua News",
+   "Il Politico Web"
   ],
   "title": "More than 25 missing after migrant boat hits oil platform off Tunisia, charity says",
   "topic": "Tunisia migrant boat sinking",

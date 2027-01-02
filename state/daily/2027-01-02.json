@@ -1,5 +1,5 @@
 {
- "ai_calls": 70,
+ "ai_calls": 71,
  "alerts": [],
  "blocked": [
   {
@@ -455,6 +455,20 @@
    "story": "flood-rescue-incident",
    "title": "Cars stall in floodwaters as storms soak Southern California",
    "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "fishermen-rescue-bandits",
+   "title": "Successfully rescued 16 fishermen in offshore fishing boat fire",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 70,
+   "story": "tunisia-migrant-boat-sinking",
+   "title": "At least 25 feared drowned off Tunisia, children among them, as migrant boat hits rig",
+   "us": false
   }
  ],
  "morning_sent": false,
