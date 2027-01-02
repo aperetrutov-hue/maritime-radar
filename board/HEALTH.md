@@ -1,10 +1,10 @@
-# News board — Sat 02 Jan 10:06 Vilnius
+# News board — Sat 02 Jan 10:35 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## HEALTH
-- **55** 🇺🇸 **Point Reyes cheese recall** — Point Reyes Farmstead Cheese Company has issued a nationwide recall for multiple products linked to a listeria outbreak that has hospitalized 2 people.
-  - Angle: Nationwide cheese recall issued due to listeria outbreak · Show: product photos · Next: CDC update on illness count
+- **55** 🇺🇸 **Point Reyes cheese recall** — Point Reyes Farmstead Cheese Company has issued a nationwide recall for multiple products linked to a listeria outbreak that has hospitalized two people.
+  - Angle: Nationwide cheese recall issued over listeria outbreak · Show: product photos · Next: CDC update on illness count
   - 13 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMiywFBVV95cUxQT1FxYWxMV0d0Tk41QkZOTGdVYnVPbXhRY2dYQlc3VS0zLTN3QVpvb1A5SGVxSzVtSXZjYWxVLUJpMEdJVFdwY1ZkYkRpcEJGRHFyWE5zWjk1VFA1cllEZUp3Q3NpMkxra1R4Yk42UHVBbGFTNnFGOXRYZzBFYXFNam1LZGVxbFZnckpLTlB3S1VxSXUyZW8zS254VDNpbEhTNWVXZTh0akFWTjNrNmQxNEtkSmVYRWlncFpFRGlZbW9VbXJ3RG9WR3pPdw?oc=5)
 - **45** 🇺🇸 **Arkansas bird flu outbreak** — Highly pathogenic avian influenza has been confirmed in two Arkansas counties, impacting over 50,000 birds.
   - Angle: Bird flu confirmed in two Arkansas counties · Show: poultry farm footage · Next: CDC update
@@ -20,4 +20,4 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 15 outlets · first report 35 h ago · [news](https://news.google.com/rss/articles/CBMiigFBVV95cUxPS0FGSjRBb08yQUxQQW01VlZDaHFwUG5Od0w1eVpNaExoWWpYVDRlbkNpekdEU1h5d3JQcDU0dm9ydjhCZkpMbWlOeS1GaFBZWWx4akUtN3VqM1ZUQi14Z0dSS0stQm5ZRjVySmh2WjhDVnBtenR2bXNQbnpUS2poSDQwbUVpQi1iMUE?oc=5)
 - **41** 🇺🇸 **North Carolina mystery illness** — CDC data shows a rise in respiratory illness in North Carolina, potentially linked to adenovirus.
   - Angle: CDC investigates rising respiratory illness in North Carolina · Show: CDC data charts · Next: CDC updated report
-  - 6 outlets · first report 38 h ago · [news](https://news.google.com/rss/articles/CBMifkFVX3lxTE1aaGRlSGtEeEhTVlRYY2tmR2J6SXlFaGhrR1FDQjhZb2Zza0x1UXFFbFZWZjJJQVYxMnNCeF9FaXkyeFhycUZKaGdxWHhaeFREQ2tKV0NFZ1RibldrbFg3T3djSjFKTUxBd1MyeEJCLXhMM3ZrNHp1SHp6dG5xdw?oc=5)
+  - 6 outlets · first report 39 h ago · [news](https://news.google.com/rss/articles/CBMifkFVX3lxTE1aaGRlSGtEeEhTVlRYY2tmR2J6SXlFaGhrR1FDQjhZb2Zza0x1UXFFbFZWZjJJQVYxMnNCeF9FaXkyeFhycUZKaGdxWHhaeFREQ2tKV0NFZ1RibldrbFg3T3djSjFKTUxBd1MyeEJCLXhMM3ZrNHp1SHp6dG5xdw?oc=5)
