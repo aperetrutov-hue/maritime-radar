@@ -1,5 +1,5 @@
 {
- "ai_calls": 137,
+ "ai_calls": 138,
  "alerts": [],
  "blocked": [
   {
@@ -81,6 +81,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "The £38m superyacht decaying on a London quayside due to Putin’s war"
+  },
+  {
+   "conf": 80,
+   "reason": "Military action in Cuba affecting cruise operations.",
+   "title": "Carnival Posts Travel Update on Cuba"
   }
  ],
  "items": [
@@ -1021,6 +1026,48 @@
    "story": "past-story",
    "title": "Best pictures of 2026 from the ECHO's award-winning photographers",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "pune-tanker-collision",
+   "title": "Tanker truck carrying gasoline suspected of losing brakes crashes into grocery store in Dak Lak",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "sports-news",
+   "title": "Brazilian star Arthur Sales tragically dies at 24 after suffering head injury in training",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 55,
+   "story": "buzios-boat-accident",
+   "title": "New details emerge about the sea accident that killed Santos goalkeeper Diógenes",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "kayaker-rescue-australia",
+   "title": "Pro kayaker Nathan Anderson took on the 77-foot drop that is Paterson Great Falls last month and posted videos to prove it. 🫣 Nathan’s a pro, one of the few kayakers in the world who could pull this off. He also had a support t...",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 20,
+   "story": "jetblue-landing-gear-collapse",
+   "title": "JetBlue aircraft makes emergency landing at Fort Lauderdale airport with nose gear raised",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "local-medical-emergency",
+   "title": "Injured female from fall near South Setauket, Centereach NY",
+   "us": true
   }
  ],
  "morning_sent": true,
