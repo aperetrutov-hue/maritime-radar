@@ -1,5 +1,5 @@
 {
- "ai_calls": 27,
+ "ai_calls": 33,
  "alerts": [],
  "blocked": [
   {
@@ -11,6 +11,11 @@
    "conf": 80,
    "reason": "Ongoing geopolitical conflict and military activity in Iran.",
    "title": "Iran Warns of Global Crisis as Blasts Are Heard in Tehran: What We Know"
+  },
+  {
+   "conf": 70,
+   "reason": "Discusses geopolitical conflict involving Israel and Iran, which frequently impacts maritime security in the Red Sea and Persian Gulf.",
+   "title": "Israel fights against Tehran, but Washington looks toward Beijing"
   }
  ],
  "items": [
@@ -181,6 +186,13 @@
    "story": "highway-accident",
    "title": "Burnley fatal collision: Pedestrian, 80, dies on New Year’s Eve",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "titanic-historical-reference",
+   "title": "Spotlight: Finding Titanic. Da Vinci Center explores real mission of Dr. Robert Ballard",
+   "us": true
   }
  ],
  "morning_sent": false,

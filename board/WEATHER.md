@@ -1,11 +1,11 @@
-# News board — Sat 02 Jan 02:20 Vilnius
+# News board — Sat 02 Jan 02:49 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
 ## WEATHER
 - **100** 🇺🇸 🎥 **Los Angeles tornado threat** — A dangerous storm system has triggered rare tornado warnings across Los Angeles.
   - Angle: Rare tornado threat hits Los Angeles as storm intensifies · Show: storm and tornado footage · Next: Damage assessment reports
-  - 10 outlets · first report 24 h ago · YT best: KTLA 5 129K in 3.7h · [news](https://news.google.com/rss/articles/CBMisAFBVV95cUxPMFgySm9XSlRwVnNHVDB2UFpETGlrcUpJVHBlR0dSdUFzc0tNZ3JPRlJ4T1pCSWxPS2F0NWJkNW84RHhZZnlYSmZha2JBc0pkcVB1MXRKdjYxeVV0VkhDMldRTVBBMVNPNWF0akVxelc1S2JqRUpyUEkxcjJBUkxtR24tMWdOOVQzUkhtV1NIb1ZRQ2Q5MkZqTFowYmcxZjgzNjBLLTNRRHJRZ1JhRFp6Sw?oc=5)
+  - 10 outlets · first report 25 h ago · YT best: KTLA 5 129K in 3.7h · [news](https://news.google.com/rss/articles/CBMisAFBVV95cUxPMFgySm9XSlRwVnNHVDB2UFpETGlrcUpJVHBlR0dSdUFzc0tNZ3JPRlJ4T1pCSWxPS2F0NWJkNW84RHhZZnlYSmZha2JBc0pkcVB1MXRKdjYxeVV0VkhDMldRTVBBMVNPNWF0akVxelc1S2JqRUpyUEkxcjJBUkxtR24tMWdOOVQzUkhtV1NIb1ZRQ2Q5MkZqTFowYmcxZjgzNjBLLTNRRHJRZ1JhRFp6Sw?oc=5)
 - **100** 🇺🇸 🎥 **California winter storm and flooding** — A massive winter storm in California has triggered tornado warnings, blizzard conditions, and widespread evacuations.
   - Angle: California storm disaster: Tornadoes, blizzards, and mass evacuations · Show: flooding and blizzard footage · Next: Storm damage assessment
   - 29 outlets · first report 41 h ago · YT best: ABC7 503K in 1.6h · [news](https://youtu.be/0Pm21SoJHGk)
@@ -14,28 +14,28 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 10 outlets · first report 43 h ago · YT best: Storm Chaser Brandon Copic 1.2M in 5h · [news](https://news.google.com/rss/articles/CBMifEFVX3lxTE92NVQ0T2ZBek5lYnNxOXotakZkVkt5cmZlVnFtZFFrZVE5dFl2Ym1lWV9uS0dfNWNsMWpqZUcwU2diWnJ2SnFZSDNEM1ozZng5dEgtdlk5X3BfY2loa0JXY044OEFiMnU0Zjhsa2NxOTlRVUZ4MTBUdWZNUTU?oc=5)
 - **94** 🇺🇸 🎥 **Altadena tornado damage** — A confirmed tornado struck Altadena, California, causing widespread damage to neighborhoods and flipping an RV.
   - Angle: Tornado touches down in Altadena, California, causing significant damage · Show: tornado damage · Next: NWS damage assessment report
-  - 16 outlets · first report 25 h ago · YT best: ABC7 434K in 0.6h · [news](https://news.google.com/rss/articles/CBMingFBVV95cUxNZHNLdmxoNHpkV0JERW9JRTdMRmVpR1BLSDYxNlVCR2JtMjNDcGNEYXlLaDBJQUlKcDhKQ1RTcXVlU2FzOTJfSlZPUzcxczhKZDNmMkticEdzakpvZEtIMkswREVlRnBlSnRHUG1fM2plRzBKd1hRLVVfSkxpUjktX18xaWxsVnZ3V0hjcmFZT2RsZlRkSUIyN1BkT0hyUQ?oc=5)
+  - 16 outlets · first report 26 h ago · YT best: ABC7 434K in 0.6h · [news](https://news.google.com/rss/articles/CBMingFBVV95cUxNZHNLdmxoNHpkV0JERW9JRTdMRmVpR1BLSDYxNlVCR2JtMjNDcGNEYXlLaDBJQUlKcDhKQ1RTcXVlU2FzOTJfSlZPUzcxczhKZDNmMkticEdzakpvZEtIMkswREVlRnBlSnRHUG1fM2plRzBKd1hRLVVfSkxpUjktX18xaWxsVnZ3V0hjcmFZT2RsZlRkSUIyN1BkT0hyUQ?oc=5)
 - **94** 🇺🇸 🎥 **Altadena tornado and California storm** — A tornado struck Altadena during a powerful bomb cyclone that is causing widespread flooding and power outages across Southern California.
   - Angle: Tornado rips through Altadena as massive bomb cyclone hits California · Show: tornado debris video · Next: NWS damage assessment report
-  - 0 outlets · first report 23 h ago · YT best: ABC7 811K in 6.9h · [news](https://youtu.be/ydm0ke63CV0)
+  - 0 outlets · first report 24 h ago · YT best: ABC7 811K in 6.9h · [news](https://youtu.be/ydm0ke63CV0)
 - **94** 🇺🇸 🎥 **Southern California flooding** — An atmospheric river storm has triggered widespread flooding and evacuations across Southern California.
   - Angle: Atmospheric river triggers flooding and evacuations in SoCal · Show: flooding footage
-  - 3 outlets · first report 26 h ago · YT best: CBS LA 118K in 3.6h · [news](https://news.google.com/rss/articles/CBMieEFVX3lxTE16YlVVY1dYOVREZ0dnSk92X0hMOHFMbEZXMVhkWDBoUGl4MWY3UmtJT3I5MEFjdzdFRVJhTXhHVkxkZTFLY0VDOXlJeng2bExzOTNKOGp5eDJ4M0hDX2pIZ1JEbk5UVFBiOVp4ZGhSZVlYZWRxWUJMSw?oc=5)
+  - 3 outlets · first report 27 h ago · YT best: CBS LA 118K in 3.6h · [news](https://news.google.com/rss/articles/CBMieEFVX3lxTE16YlVVY1dYOVREZ0dnSk92X0hMOHFMbEZXMVhkWDBoUGl4MWY3UmtJT3I5MEFjdzdFRVJhTXhHVkxkZTFLY0VDOXlJeng2bExzOTNKOGp5eDJ4M0hDX2pIZ1JEbk5UVFBiOVp4ZGhSZVlYZWRxWUJMSw?oc=5)
 - **94** 🇺🇸 🎥 **California storm rescues** — A powerful California storm has triggered flooding, leading to dramatic rescues and the airlift of a stranded man.
   - Angle: California storm sparks dramatic rescues as crews airlift stranded man · Show: flood rescue · Next: Damage assessment reports
   - 2 outlets · first report 20 h ago · YT best: ABC7 434K in 0.6h · [news](https://news.google.com/rss/articles/CBMi-AFBVV95cUxPdjluNktTLXRES0hJUjZGbGhLeWVKMnBkeDUxS0lQMEwxMDM2bU9xeEt2ZDVhZjRPZkU0UTFyNVpHVG1zQVFaN25xaTVYck5aM0FENFVLSnctSlZqZGx0dzY5WFM0OEtGc0lYYWFhdTVYbDRVS29PVTFhT3VOYW8zZjJmNTJNSmRhT1RwbnpVMXpEV00taDEwRzBDY0xBN0FOQXlqQlRIOUdyNXlyNk1La3k2RW5xSngwZ0lQZ0xhbEx3UDZLcW1fNmQxQ05yVk9pd3l5VS1XalE3ZkhtdlFGcE5ZMFlHNnE4UWJqZmt6TUx4ck9hckc2UA?oc=5)
 - **94** 🇺🇸 🎥 **Southern California storm and tornado** — A severe atmospheric river storm caused flooding and a tornado touchdown in Oxnard, California.
   - Angle: Tornado Touches Down in Oxnard as Atmospheric River Slams SoCal · Show: tornado and flooding · Next: Damage assessment reports
-  - 0 outlets · first report 2 h ago · YT best: ABC7 503K in 1.6h · [news](https://youtu.be/0Pm21SoJHGk)
+  - 0 outlets · first report 3 h ago · YT best: ABC7 503K in 1.6h · [news](https://youtu.be/0Pm21SoJHGk)
 - **94** 🇺🇸 🎥 **California winter storm blizzard** — A massive winter storm is bringing blizzard conditions and up to 10 feet of snow to the Sierra Nevada mountains.
   - Angle: 10 feet of snow forecasted as blizzard hits Sierra Nevada · Show: blizzard conditions · Next: Storm clearing and travel reopening
-  - 4 outlets · first report 27 h ago · YT best: Storm Chaser Brandon Copic 1.2M in 9.8h · [news](https://news.google.com/rss/articles/CBMitAFBVV95cUxQaS03amxKWnVsQ1djeldRUHlobXlLNU5uVlBSS1UyOVNmcXhBMVZOV2V2bER0V0lmQzdnZVY0NjRrVGJGTFdxcGFsaXJYZWlJUGkxWncxVUFPMTFBRTVMUk5GSUtGUFlxMVlmMTIxdjVDckw1Zi0tYUo1eTJkNmZVNlJfSnlDY21KbndlRzhDNXl0Qk1BeC1BNzdBd0hJV2h5cmpRc1VZcTJ4cXZnVWVVZUdTNlg?oc=5)
+  - 4 outlets · first report 28 h ago · YT best: Storm Chaser Brandon Copic 1.2M in 9.8h · [news](https://news.google.com/rss/articles/CBMitAFBVV95cUxQaS03amxKWnVsQ1djeldRUHlobXlLNU5uVlBSS1UyOVNmcXhBMVZOV2V2bER0V0lmQzdnZVY0NjRrVGJGTFdxcGFsaXJYZWlJUGkxWncxVUFPMTFBRTVMUk5GSUtGUFlxMVlmMTIxdjVDckw1Zi0tYUo1eTJkNmZVNlJfSnlDY21KbndlRzhDNXl0Qk1BeC1BNzdBd0hJV2h5cmpRc1VZcTJ4cXZnVWVVZUdTNlg?oc=5)
 - **94** 🇺🇸 🎥 **Lake Tahoe blizzard conditions** — Blizzard conditions bring whiteout and several feet of snow to Lake Tahoe.
   - Angle: Lake Tahoe buried: 10 feet of snow in massive blizzard · Show: blizzard whiteout footage
-  - 0 outlets · first report 26 h ago · YT best: Storm Chaser Jarod Vogel 147K in 0.6h · [news](https://youtu.be/zYLaHeGVFkQ)
+  - 0 outlets · first report 27 h ago · YT best: Storm Chaser Jarod Vogel 147K in 0.6h · [news](https://youtu.be/zYLaHeGVFkQ)
 - **94** 🇺🇸 🎥 **Southern California winter storm** — A massive atmospheric river storm has caused flooding, evacuations, and blizzard conditions across Southern California.
   - Angle: Atmospheric river storm floods Southern California · Show: storm and flood footage · Next: storm dissipation
-  - 5 outlets · first report 35 h ago · YT best: Storm Chaser Brandon Copic 1.2M in 5.9h · [news](https://news.google.com/rss/articles/CBMifEFVX3lxTE92NVQ0T2ZBek5lYnNxOXotakZkVkt5cmZlVnFtZFFrZVE5dFl2Ym1lWV9uS0dfNWNsMWpqZUcwU2diWnJ2SnFZSDNEM1ozZng5dEgtdlk5X3BfY2loa0JXY044OEFiMnU0Zjhsa2NxOTlRVUZ4MTBUdWZNUTU?oc=5)
+  - 5 outlets · first report 36 h ago · YT best: Storm Chaser Brandon Copic 1.2M in 5.9h · [news](https://news.google.com/rss/articles/CBMifEFVX3lxTE92NVQ0T2ZBek5lYnNxOXotakZkVkt5cmZlVnFtZFFrZVE5dFl2Ym1lWV9uS0dfNWNsMWpqZUcwU2diWnJ2SnFZSDNEM1ozZng5dEgtdlk5X3BfY2loa0JXY044OEFiMnU0Zjhsa2NxOTlRVUZ4MTBUdWZNUTU?oc=5)
 - **90** 🇺🇸 🎥 **California winter storm** — A major winter storm in California has caused widespread power outages and forced the cancellation of New Year's parades.
   - Angle: California storm forces New Year parade cancellation and leaves thousands without power · Show: flooding and storm damage · Next: Storm impact assessment
   - 2 outlets · first report 37 h ago · YT best: WXChasing 527K in 17.9h · [news](https://news.google.com/rss/articles/CBMixwFBVV95cUxNZ0ZTRDJ0Q2VLOGpXMEV1RWlScG1pUGt2TXlpMFdJYnZQRm8zMUVpOG9hM0lDaHAxWDFvd19oaDNDSW9jd2MwNG1zZVYtSTlDYmNtNFJUYm5BaUwzM0hCMUZkd05jZmVWZ3FVMDZRanJQdmJ4NVVzOEZFeXA5ajdpei1oVi1ZazBPZzlCRi02bk5nUnR2TTBQTEJOTEluU1NSenpZVjV0XzltTjBseHcxMVlHVVUwSjF6bTZfNHAwWE1QNmdZaG04?oc=5)
@@ -44,28 +44,28 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 2 outlets · first report 37 h ago · YT best: DeFranco News Clips 574K in 17.8h · [news](https://news.google.com/rss/articles/CBMixwFBVV95cUxNZ0ZTRDJ0Q2VLOGpXMEV1RWlScG1pUGt2TXlpMFdJYnZQRm8zMUVpOG9hM0lDaHAxWDFvd19oaDNDSW9jd2MwNG1zZVYtSTlDYmNtNFJUYm5BaUwzM0hCMUZkd05jZmVWZ3FVMDZRanJQdmJ4NVVzOEZFeXA5ajdpei1oVi1ZazBPZzlCRi02bk5nUnR2TTBQTEJOTEluU1NSenpZVjV0XzltTjBseHcxMVlHVVUwSjF6bTZfNHAwWE1QNmdZaG04?oc=5)
 - **88** 🇺🇸 🎥 **California tornado warnings** — Multiple tornado warnings were issued across Southern California as severe weather moved through the region.
   - Angle: Tornado warnings issued across Southern California as storm intensifies · Show: storm clouds and damage · Next: Damage assessment
-  - 12 outlets · first report 24 h ago · YT best: CBS LA 72K in 4h · [news](https://news.google.com/rss/articles/CBMic0FVX3lxTE5YZFQ1dkdGSWJUNlExQ0FESmxJUnBQU056VHpueVZPUFFSTHdwQVItRFNXMWJXM3E0QXFkdEcwa1lEQ3IxODVhNlhQXzNRY25jSl9jVFRUZkRzSFBWMzN0WTZHUWFsVjNNVHVKazctMU9mUWs?oc=5)
+  - 12 outlets · first report 25 h ago · YT best: CBS LA 72K in 4h · [news](https://news.google.com/rss/articles/CBMic0FVX3lxTE5YZFQ1dkdGSWJUNlExQ0FESmxJUnBQU056VHpueVZPUFFSTHdwQVItRFNXMWJXM3E0QXFkdEcwa1lEQ3IxODVhNlhQXzNRY25jSl9jVFRUZkRzSFBWMzN0WTZHUWFsVjNNVHVKazctMU9mUWs?oc=5)
 - **88** 🇺🇸 🎥 **Southern California atmospheric river** — An atmospheric river storm has triggered flooding and evacuations across Southern California.
   - Angle: Atmospheric River Triggers Widespread Flooding Across Southern California · Show: flood and storm footage
-  - 3 outlets · first report 26 h ago · YT best: ABC7 1.0M in 11.8h · [news](https://news.google.com/rss/articles/CBMieEFVX3lxTE16YlVVY1dYOVREZ0dnSk92X0hMOHFMbEZXMVhkWDBoUGl4MWY3UmtJT3I5MEFjdzdFRVJhTXhHVkxkZTFLY0VDOXlJeng2bExzOTNKOGp5eDJ4M0hDX2pIZ1JEbk5UVFBiOVp4ZGhSZVlYZWRxWUJMSw?oc=5)
-- **88** 🇺🇸 🎥 **Southern California storm and tornado** — A powerful winter storm caused severe flooding in Southern California and a tornado touchdown in Oxnard.
-  - Angle: Tornado touches down in Oxnard as massive storm floods Southern California · Show: flooding and tornado · Next: damage assessment reports
-  - 0 outlets · first report 2 h ago · YT best: KTLA 5 395K in 4.5h · [news](https://youtu.be/0Pm21SoJHGk)
+  - 3 outlets · first report 27 h ago · YT best: ABC7 1.0M in 11.8h · [news](https://news.google.com/rss/articles/CBMieEFVX3lxTE16YlVVY1dYOVREZ0dnSk92X0hMOHFMbEZXMVhkWDBoUGl4MWY3UmtJT3I5MEFjdzdFRVJhTXhHVkxkZTFLY0VDOXlJeng2bExzOTNKOGp5eDJ4M0hDX2pIZ1JEbk5UVFBiOVp4ZGhSZVlYZWRxWUJMSw?oc=5)
+- **88** 🇺🇸 🎥 **Southern California storm and tornado** — Severe storms and a tornado caused flooding and damage across Southern California.
+  - Angle: Tornado touches down in Oxnard as severe storms hit Southern California · Show: tornado and flood footage · Next: Damage assessment reports
+  - 0 outlets · first report 3 h ago · YT best: KTLA 5 395K in 4.5h · [news](https://youtu.be/0Pm21SoJHGk)
 - **84** 🇺🇸 🎥 🟢 open field **Winter storm Tahoe Jackson Hole** — Winter storms bring up to 11 feet of snow and 80 mph gusts to Lake Tahoe and Jackson Hole, forcing New Year's Eve cancellations.
   - Angle: 11 Feet of Snow: Winter Storms Devastate New Year's Plans · Show: blizzard footage · Next: storm cleanup and damage reports
   - 3 outlets · first report 36 h ago · YT best: Connor Croff 1.2M in 10.8h · [news](https://blog.palisadestahoe.com/operations/december-29-operations-update/)
 - **82** 🇺🇸 📹 **Altadena possible tornado** — The National Weather Service is investigating a possible tornado in Altadena after an RV was flipped by high winds.
   - Angle: NWS investigates possible tornado after RV flips in Altadena · Show: storm damage · Next: NWS damage assessment report
-  - 9 outlets · first report 26 h ago · YT best: ABC7 1.0M in 13.7h · [news](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1YMzFyZzY0Um9wd05HSzM4ckFZNV9yUmZIWHJVVjZtbDNaQmViMDUweklUY05EN0NLWFhGTkxWNTZpSWROaEI3NkJGZ1dRV0o5MndhUEZTdERiOEVRZzBFMnpGZXZ1SFdZ?oc=5)
+  - 9 outlets · first report 27 h ago · YT best: ABC7 1.0M in 13.7h · [news](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1YMzFyZzY0Um9wd05HSzM4ckFZNV9yUmZIWHJVVjZtbDNaQmViMDUweklUY05EN0NLWFhGTkxWNTZpSWROaEI3NkJGZ1dRV0o5MndhUEZTdERiOEVRZzBFMnpGZXZ1SFdZ?oc=5)
 - **76** 🇺🇸 📹 **Altadena tornado RV flip** — A tornado in Altadena flipped the RV of an Eaton Fire survivor, destroying the home of a wildfire victim.
   - Angle: Eaton Fire Survivor's RV Destroyed by Altadena Tornado · Show: destroyed RV
-  - 8 outlets · first report 25 h ago · YT best: ABC7 514K in 2.5h · [news](https://news.google.com/rss/articles/CBMiugFBVV95cUxOZGJyRUVxTnpGd0NLUHFlWU95ZGc5OGdYUkttVVJybWhwRkF6bWd2a0tzenFtRnl0dHpNOU9BUU1naU80OUlOMUFVOFh2SXZsUTd5S2lmYUg5TEo0V0JrYXhDVk1TUk1uMjU0RlVuYS1vY1o4dUJydnN3RzdnWEpDdmxkaHZjU2Z1bno2d1RLR2RwZ0NSVEo4MUNXQ0tvNVl5NW5RVmhiTGJnU2NVMV9LZFBwcGNlSnJTSmc?oc=5)
+  - 8 outlets · first report 26 h ago · YT best: ABC7 514K in 2.5h · [news](https://news.google.com/rss/articles/CBMiugFBVV95cUxOZGJyRUVxTnpGd0NLUHFlWU95ZGc5OGdYUkttVVJybWhwRkF6bWd2a0tzenFtRnl0dHpNOU9BUU1naU80OUlOMUFVOFh2SXZsUTd5S2lmYUg5TEo0V0JrYXhDVk1TUk1uMjU0RlVuYS1vY1o4dUJydnN3RzdnWEpDdmxkaHZjU2Z1bno2d1RLR2RwZ0NSVEo4MUNXQ0tvNVl5NW5RVmhiTGJnU2NVMV9LZFBwcGNlSnJTSmc?oc=5)
 - **76** 🇺🇸 🎥 **California hail storm** — Thunderstorms brought quarter-sized hail to Southern California as part of a larger storm system.
   - Angle: Quarter-sized hail hits Southern California · Show: hail footage
-  - 7 outlets · first report 23 h ago · YT best: ABC7 366K in 10.7h · [news](https://news.google.com/rss/articles/CBMic0FVX3lxTE0tQzhkX2N4MHUzSGlxd0lrWEV4SGoyb1RFS1JDNWhXUHVHeU5PR0k0MjF4aWpSV3NTeXVlRzVGUVRfQkdQYkJIQmdDZGJSRklfNHJXU2o1dmZkZDU1Sk42ODc1dVBzejExX1VfT3U0b0d2RDg?oc=5)
+  - 7 outlets · first report 24 h ago · YT best: ABC7 366K in 10.7h · [news](https://news.google.com/rss/articles/CBMic0FVX3lxTE0tQzhkX2N4MHUzSGlxd0lrWEV4SGoyb1RFS1JDNWhXUHVHeU5PR0k0MjF4aWpSV3NTeXVlRzVGUVRfQkdQYkJIQmdDZGJSRklfNHJXU2o1dmZkZDU1Sk42ODc1dVBzejExX1VfT3U0b0d2RDg?oc=5)
 - **71** 🇺🇸 **Rose Bowl weather postponement** — The 2027 Rose Bowl between Texas and Wake Forest has been postponed due to severe weather conditions.
   - Angle: 2027 Rose Bowl Postponed: Weather Forces Delay of Texas vs Wake Forest · Show: stadium photos · Next: rescheduled game date
-  - 3 outlets · first report 5 h ago · [news](https://tournamentofroses.com/weather-updates/)
+  - 3 outlets · first report 6 h ago · [news](https://tournamentofroses.com/weather-updates/)
 - **66** 🇺🇸 📹 **New Year storm power outages** — Thousands remain without power following a wild storm that struck on New Year's Day.
   - Angle: Thousands without power as wild New Year's storm hits · Show: storm damage footage · Next: Power restoration update
   - 2 outlets · first report 23 h ago · YT best: KJRH 12K in 28.8h · [news](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQnItRmZKQ2xlamVleUhBdmpoeGowODBFaHUxOXpGY0pGVVZRNVJqWlBBN3BfbWo4Q2Z5d0g1YkVqSUhXdDU3QlRKZzYzX1l4RERSNm1WVjItQU1ydGhNMHlEalJuUW9rdVRsZ2JYeVhFbTZpSjNXUDJvSUxqMWk3RzR2SS1zQ2lMQlNkUWc2czJCYXZBaWw1Rk5iSmgxSTZpZnY2OTU4bjg4aGc?oc=5)
@@ -74,31 +74,31 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 5 outlets · first report 36 h ago · YT best: Firstpost 14K in 18.4h · [news](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNWnVkUE02U0wydDg5dW9CSUlIMGdCWWdOYWxRdHUwRkJGaXRNUFE3NWEyY2ZyN0R1VlkwQTYyb2JOb2w0dTJIeDRPZHl6X0xWNVk4VGtzS1FzTDlNWGNXa1owOUtUTnZsd2daUmFwak5VeU16Uk9kcTY2LURjdVhwRW5OMS00S19kazRvcEZZcXBZOWthNGtRT09VQ3RtZUlQM1QzUjZacFdpWVJ5MDhqT1dZRUE1SGtYS3FLLTlFWHlsbTFiczdVT1NZb1dGOU5XYVEyOGtyaUNIUQ?oc=5)
 - **60** 🇺🇸 📹 **Georgia flooding emergency** — Governor Kemp has extended the state of emergency for Georgia flooding through January 10.
   - Angle: Georgia extends flooding state of emergency · Show: flood aftermath
-  - 4 outlets · first report 26 h ago · [news](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWUZudFVkQW90STF6XzZDX2VwNHNZLW9qd2JvdkNMcmR5dlJZNEZvckVUX05EeDNLNXg3eXZwUGlTNXMtbUhzQUswRWU1VV9kMlZBVXA1T2picW1pamdVbUhaMmd1U3lOZC1RU0lXdDYwSl93LXVuU29leVdNbUdIWXdsdTVqS1FWTUxwQm5BbGZ5VXJ0enZreUR3bzU5SnJSa1BJX1NWcVZZMGc?oc=5)
+  - 4 outlets · first report 27 h ago · [news](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWUZudFVkQW90STF6XzZDX2VwNHNZLW9qd2JvdkNMcmR5dlJZNEZvckVUX05EeDNLNXg3eXZwUGlTNXMtbUhzQUswRWU1VV9kMlZBVXA1T2picW1pamdVbUhaMmd1U3lOZC1RU0lXdDYwSl93LXVuU29leVdNbUdIWXdsdTVqS1FWTUxwQm5BbGZ5VXJ0enZreUR3bzU5SnJSa1BJX1NWcVZZMGc?oc=5)
 - **58** 📹 **Storm Eric in France** — Storm Eric has left 400,000 customers without power and caused travel disruptions across France.
   - Angle: Storm Eric leaves 400,000 without power across France · Show: storm damage footage
-  - 6 outlets · first report 15 h ago · [news](https://news.google.com/rss/articles/CBMiWEFVX3lxTE8wYkRyUWRFYTB4STVTQTd2VnBvdWlsTjdJVXp2X0dNSWdaMXNtT00zZWtIZ19XZW40NHBKZVVXVUZZU2RTNUlZclBhQ2JtcnJNeU4xUjJZb2g?oc=5)
-- **58** 🇺🇸 📹 **Rose Parade postponement** — A powerful winter storm has forced the postponement of the Rose Parade for the first time in 137 years.
-  - Angle: Historic: California storm forces first Rose Parade postponement in 137 years · Show: storm aftermath footage · Next: Rescheduled parade date
-  - 3 outlets · first report 47 h ago · YT best: 13WMAZ 47K in 18.2h · [news](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdXl1Z0cycDFXWUkwOUhhV29lQ21iZmZZWWc3SnJEQ0VVXzlpMnhIT0xoNEg5ay1BaDhtNDFLNjAwWjBLM18xUmd5SDFTZVJSQUMxQzloTzJYMzZRLWhJbkw1YVhhTzJPM3QyQVVMMFFibXloekpQOTBSWHNEbl9QNUFiNkhYdWxCbTdudkJpUmNQMFNtUkQyTFhNMEZQelJMd3h3bW8tTDkyNWtyaHVhbmVTZXEzZXVsem9jOFNESnnSAdMBQVVfeXFMT3NPY1A1SHgzbnlqN00xWGktYmJ6cUFWcjZxTU5FYUhjMW01eFRDOHFHdDN5bExTRl8zSEZtQzFnRGc4eWNDV3NVdk92Uk16b1NNbFJwSTdocjczNHlKRjV1ZlB0Y2xaekpzdFh0LV96WHBFV1p1TEtVaDRfTWhkTjVzQ2tqSFV0UjcyNWh6TDB2czZNbU9YVUtkX2tab2M4eWZhU3dGSlRZeTcybUh5STdjZVVpMHhSZThWdnB2ZG5WeXZVbnNZX2JpY042LW9RbDd5OA?oc=5)
+  - 6 outlets · first report 16 h ago · [news](https://news.google.com/rss/articles/CBMiWEFVX3lxTE8wYkRyUWRFYTB4STVTQTd2VnBvdWlsTjdJVXp2X0dNSWdaMXNtT00zZWtIZ19XZW40NHBKZVVXVUZZU2RTNUlZclBhQ2JtcnJNeU4xUjJZb2g?oc=5)
 - **58** 📹 **Storm Eric power outages** — Storm Eric has left 400,000 homes without power across France.
   - Angle: Storm Eric leaves 400,000 without power in France · Show: storm damage
-  - 9 outlets · first report 15 h ago · [news](https://news.google.com/rss/articles/CBMiWEFVX3lxTE8wYkRyUWRFYTB4STVTQTd2VnBvdWlsTjdJVXp2X0dNSWdaMXNtT00zZWtIZ19XZW40NHBKZVVXVUZZU2RTNUlZclBhQ2JtcnJNeU4xUjJZb2g?oc=5)
+  - 9 outlets · first report 16 h ago · [news](https://news.google.com/rss/articles/CBMiWEFVX3lxTE8wYkRyUWRFYTB4STVTQTd2VnBvdWlsTjdJVXp2X0dNSWdaMXNtT00zZWtIZ19XZW40NHBKZVVXVUZZU2RTNUlZclBhQ2JtcnJNeU4xUjJZb2g?oc=5)
 - **56** 🇺🇸 📹 **California storm flooding** — Residents in San Luis Obispo and Eureka are returning home following evacuations caused by recent California winter storms.
   - Angle: California Storms: Residents Return Home After Flooding Evacuations · Show: flooding aerials
-  - 3 outlets · first report 39 h ago · YT best: ABC10 22K in 6.3h · [news](https://news.google.com/rss/articles/CBMirAFBVV95cUxQWXFNQmxkUzExeUIyaVpCVTBWVnpvSlR1U2lyTm9Vbi0xd01VaDZJclo1b2FyODlOdjZXdWRUcUdGRjRyNXloQlNoUEUyMUVvUzhzeDQxWVNxZEZKTE1wS0d6cktoMXk2MUdEbmVVVTl6Skd6ejExczVucXl1TjZKblNKNmFCMmRwREpGemJIWnZLN3oxQ2Y4X0doNko0cGtsZ2JCdnFsMEYyRW15?oc=5)
+  - 3 outlets · first report 40 h ago · YT best: ABC10 22K in 6.3h · [news](https://news.google.com/rss/articles/CBMirAFBVV95cUxQWXFNQmxkUzExeUIyaVpCVTBWVnpvSlR1U2lyTm9Vbi0xd01VaDZJclo1b2FyODlOdjZXdWRUcUdGRjRyNXloQlNoUEUyMUVvUzhzeDQxWVNxZEZKTE1wS0d6cktoMXk2MUdEbmVVVTl6Skd6ejExczVucXl1TjZKblNKNmFCMmRwREpGemJIWnZLN3oxQ2Y4X0doNko0cGtsZ2JCdnFsMEYyRW15?oc=5)
 - **56** 🇺🇸 📹 **West Virginia power outages** — More than 26,000 residents remain without power in West Virginia four days after a winter storm.
   - Angle: 26,000 still without power in West Virginia days after storm · Show: storm aftermath · Next: restoration update
-  - 4 outlets · first report 35 h ago · [news](https://news.google.com/rss/articles/CBMixwFBVV95cUxPTmU1WFh3SFpSeWd6LTlLeWpzeTVqTHRwSk5uSWplSUttTW9UT2NUVDE2X05Eb2xTQnI2ZVh4VnE2VGM2SjJzQ1NEUmU5S2pnSS1OeXpuRnI4bTJkZkRJcEdaTGhMWlduNXI5UzJlSUxsLUVTdks4a2xvTmI1MVJCN05zeFdjOEp2cHpEYmRGN3FkaEdUN1Q1b0ZWajk5ZU0yc0JyLVlxYjFnclJfMWJUbXBwanBpWTl3cHpSNzYxTi13aWNaa0RR?oc=5)
+  - 4 outlets · first report 36 h ago · [news](https://news.google.com/rss/articles/CBMixwFBVV95cUxPTmU1WFh3SFpSeWd6LTlLeWpzeTVqTHRwSk5uSWplSUttTW9UT2NUVDE2X05Eb2xTQnI2ZVh4VnE2VGM2SjJzQ1NEUmU5S2pnSS1OeXpuRnI4bTJkZkRJcEdaTGhMWlduNXI5UzJlSUxsLUVTdks4a2xvTmI1MVJCN05zeFdjOEp2cHpEYmRGN3FkaEdUN1Q1b0ZWajk5ZU0yc0JyLVlxYjFnclJfMWJUbXBwanBpWTl3cHpSNzYxTi13aWNaa0RR?oc=5)
 - **55** 🇺🇸 **California tornado warning** — The National Weather Service issued a tornado warning for Shasta and Tehama counties in California.
   - Angle: Tornado warning issued for Shasta and Tehama counties · Show: weather radar
-  - 6 outlets · first report 24 h ago · [news](https://news.google.com/rss/articles/CBMic0FVX3lxTE5YZFQ1dkdGSWJUNlExQ0FESmxJUnBQU056VHpueVZPUFFSTHdwQVItRFNXMWJXM3E0QXFkdEcwa1lEQ3IxODVhNlhQXzNRY25jSl9jVFRUZkRzSFBWMzN0WTZHUWFsVjNNVHVKazctMU9mUWs?oc=5)
+  - 6 outlets · first report 25 h ago · [news](https://news.google.com/rss/articles/CBMic0FVX3lxTE5YZFQ1dkdGSWJUNlExQ0FESmxJUnBQU056VHpueVZPUFFSTHdwQVItRFNXMWJXM3E0QXFkdEcwa1lEQ3IxODVhNlhQXzNRY25jSl9jVFRUZkRzSFBWMzN0WTZHUWFsVjNNVHVKazctMU9mUWs?oc=5)
 - **52** 🇺🇸 📹 **West Virginia winter storm** — Over 27,000 customers remain without power in West Virginia following a severe winter storm.
   - Angle: West Virginia storm: 27,000 remain without power · Show: storm aftermath · Next: power restoration update
   - 2 outlets · first report 46 h ago · [news](https://news.google.com/rss/articles/CBMiywFBVV95cUxPQzcySTd6OGNGYmFEelRYRWp6dnNtT0xhNlQ1RWFZZTVwTmxuSXFqTlNhbV9raHBRRDRpTnpPZWdqWkM4dkM3MU1rNVNXenVONVlmYS1QMTNoTkpqQnpuQmZLamFTWTV4c0c3VUtMZ3Z3Z2h6VEVUNHJkN0FFcmhTdFJBdDlhRUhZbHhqeHg1cG5RaUtaM3JtWUp3VDFGSEwtelgzOGVtSkRtdXlSMThtRnU1NjBOaFNNMFh4RGtObE1Ja1piVG1USW8tOA?oc=5)
 - **52** 🇺🇸 📹 **West Virginia winter storm power outages** — Over 26,000 customers remain without power in West Virginia four days after a winter storm.
   - Angle: 26,000 still without power in West Virginia days after winter storm · Show: storm aftermath · Next: Power restoration update
   - 4 outlets · first report 46 h ago · YT best: WSET ABC 13 5K in 41.1h · [news](https://news.google.com/rss/articles/CBMixwFBVV95cUxPTmU1WFh3SFpSeWd6LTlLeWpzeTVqTHRwSk5uSWplSUttTW9UT2NUVDE2X05Eb2xTQnI2ZVh4VnE2VGM2SjJzQ1NEUmU5S2pnSS1OeXpuRnI4bTJkZkRJcEdaTGhMWlduNXI5UzJlSUxsLUVTdks4a2xvTmI1MVJCN05zeFdjOEp2cHpEYmRGN3FkaEdUN1Q1b0ZWajk5ZU0yc0JyLVlxYjFnclJfMWJUbXBwanBpWTl3cHpSNzYxTi13aWNaa0RR?oc=5)
+- **52** 📹 **Storm Eric in France** — Storm Eric has left 400,000 homes without power across France and caused a bonfire explosion that injured over 20 people.
+  - Angle: Storm Eric leaves 400,000 homes without power in France · Show: storm damage
+  - 5 outlets · first report 14 h ago · [news](https://news.google.com/rss/articles/CBMiWEFVX3lxTE8wYkRyUWRFYTB4STVTQTd2VnBvdWlsTjdJVXp2X0dNSWdaMXNtT00zZWtIZ19XZW40NHBKZVVXVUZZU2RTNUlZclBhQ2JtcnJNeU4xUjJZb2g?oc=5)
 - **50** 🇺🇸 📹 **Valley Springs flooding** — Severe flooding in Valley Springs, California, has forced evacuations at a mobile home park and triggered power shutoffs.
   - Angle: California Storm: Valley Springs Residents Evacuate After Severe Flooding · Show: flooded mobile home park
   - 4 outlets · first report 41 h ago · [news](https://news.google.com/rss/articles/CBMilgFBVV95cUxPZHlUQTZKWmlBZEdJazktVkNhUTc2ZnFHWG1vdXc2WHJpR1BsbWRjOWtSSVFkQXlnLWpiaHNhWjZNcVViV3FhMGl3SjIwdjFPOFVZUDA5dUhkcjlodXB5TF90WThBbkNnVlVSNW1QYVI0YWpyOGdUSzZCalJHYzRuMFhqX1BZLWozeFNnalF4OV93UUhSRGc?oc=5)
