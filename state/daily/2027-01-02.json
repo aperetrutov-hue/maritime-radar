@@ -1,5 +1,5 @@
 {
- "ai_calls": 87,
+ "ai_calls": 88,
  "alerts": [],
  "blocked": [
   {
@@ -616,6 +616,27 @@
    "score": 20,
    "story": "none",
    "title": "At least 6 killed in Brussels building fire",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "local-fire-accident",
+   "title": "Box truck explodes in NYC",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "local-fire-accident",
+   "title": "Scene video: Huntsville Fire & Rescue at Marguerite Dr. fire",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "fishermen-rescue-bandits",
+   "title": "16 fishermen rescued after fishing boat catches fire off Truong Sa",
    "us": false
   }
  ],
