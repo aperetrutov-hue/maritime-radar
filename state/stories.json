@@ -6930,6 +6930,41 @@
   "topic": "Missing person search",
   "us": false
  },
+ "mississippi-river-barge-bridge-strike": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": true,
+  "brk_at": "2027-01-02T07:36:59+00:00",
+  "brk_score": 85,
+  "first_seen": "2027-01-02T07:36:59+00:00",
+  "headlines": [
+   "Officials: Barge strikes I-155 Mississippi River Bridge, sinks"
+  ],
+  "hot": null,
+  "last_seen": "2027-01-02T07:36:59+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObW05eEdXdzBLNG9QOTRwSUhOVFJ4VC1XN2xQbW9MVXpyRnJnZXlkTTNmT3hocVlEMGdhT2tWUTBDeHc3a1NBdmljMXJQWnhrOExJeUJGZTNwNTlPVEFQYjhTU0taSXFVVGp6NGpJdjJtQnliRTRQc0lxc3RVLVZKNFJ0VmNiMlpSTDRRd0E2MFZXSDFQcXFfSGxNV2YzX1VNZk1jV05PZTc0ZThWOFpZ?oc=5",
+   "published": "2027-01-02T03:12:00+00:00",
+   "title": "Officials: Barge strikes I-155 Mississippi River Bridge, sinks"
+  },
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObW05eEdXdzBLNG9QOTRwSUhOVFJ4VC1XN2xQbW9MVXpyRnJnZXlkTTNmT3hocVlEMGdhT2tWUTBDeHc3a1NBdmljMXJQWnhrOExJeUJGZTNwNTlPVEFQYjhTU0taSXFVVGp6NGpJdjJtQnliRTRQc0lxc3RVLVZKNFJ0VmNiMlpSTDRRd0E2MFZXSDFQcXFfSGxNV2YzX1VNZk1jV05PZTc0ZThWOFpZ?oc=5",
+  "names": [],
+  "one_line": "A barge struck the I-155 Mississippi River Bridge and subsequently sank.",
+  "recent": [
+   {
+    "published": "2027-01-02T03:12:00+00:00",
+    "source": "KFVS12",
+    "trade": false
+   }
+  ],
+  "score": 85,
+  "sources": [
+   "KFVS12"
+  ],
+  "title": "Officials: Barge strikes I-155 Mississippi River Bridge, sinks",
+  "topic": "Barge strikes bridge",
+  "us": true
+ },
  "mississippi-river-ship-sinking-rescue": {
   "alerted": null,
   "big_sent": false,
@@ -9007,6 +9042,41 @@
   "started": "2026-12-23T10:00:00+00:00",
   "title": "South Korea Battles Oil Spill After Two Tankers Collide",
   "topic": "Ship collision oil spill",
+  "us": false
+ },
+ "sewol-ferry-recovery": {
+  "alerted": null,
+  "big_sent": false,
+  "breaking": false,
+  "first_seen": "2027-01-02T07:36:59+00:00",
+  "headlines": [
+   "South Korea: sunken Sewol ferry pulled up"
+  ],
+  "hot": null,
+  "last_seen": "2027-01-02T07:36:59+00:00",
+  "latest": {
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1DY2ZaWkJnclhmLVh0b18xMFpWeXByb0ttT2RacnhMMGFEaVJMQXRKei1yVDFJYU1rallodDRTTEtpam9BQ2d1NW5EYTBqeFNmQnR2dGx1STFDdGkzRzVwczhlR1dzVUNHdldfMVhnbE5mUk93bVRNXzVwVkVVdw?oc=5",
+   "published": "2027-01-02T02:45:45+00:00",
+   "title": "South Korea: sunken Sewol ferry pulled up"
+  },
+  "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1DY2ZaWkJnclhmLVh0b18xMFpWeXByb0ttT2RacnhMMGFEaVJMQXRKei1yVDFJYU1rallodDRTTEtpam9BQ2d1NW5EYTBqeFNmQnR2dGx1STFDdGkzRzVwczhlR1dzVUNHdldfMVhnbE5mUk93bVRNXzVwVkVVdw?oc=5",
+  "names": [
+   "Sewol"
+  ],
+  "one_line": "The sunken Sewol ferry was raised from the seabed in a long-planned recovery operation.",
+  "recent": [
+   {
+    "published": "2027-01-02T02:45:45+00:00",
+    "source": "DW.com",
+    "trade": false
+   }
+  ],
+  "score": 30,
+  "sources": [
+   "DW.com"
+  ],
+  "title": "South Korea: sunken Sewol ferry pulled up",
+  "topic": "Sewol ferry recovery",
   "us": false
  },
  "shark-sighting-australia": {

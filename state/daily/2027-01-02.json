@@ -1,5 +1,5 @@
 {
- "ai_calls": 99,
+ "ai_calls": 104,
  "alerts": [],
  "blocked": [
   {
@@ -749,6 +749,20 @@
    "score": 25,
    "story": "pune-tanker-collision",
    "title": "Diesel tanker overturns in Maharashtra, triggers massive fire, 3 burnt to death",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "mississippi-river-barge-bridge-strike",
+   "title": "Officials: Barge strikes I-155 Mississippi River Bridge, sinks",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "sewol-ferry-recovery",
+   "title": "South Korea: sunken Sewol ferry pulled up",
    "us": false
   }
  ],
