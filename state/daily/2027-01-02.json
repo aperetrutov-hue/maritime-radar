@@ -1,5 +1,5 @@
 {
- "ai_calls": 112,
+ "ai_calls": 113,
  "alerts": [],
  "blocked": [
   {
@@ -821,6 +821,48 @@
    "story": "highway-accident",
    "title": "Truck explosion in Manhattan leaves 8 people hurt, including 2 with severe injuries",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "whale-safari-encounter",
+   "title": "An incredible close encounter with a humpback whale repeatedly pec-slapping right alongside a safari raft.",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "panama-canal-transit",
+   "title": "Biggest ship to date traverses the Panama Canal",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "ungoofaaru-box-incident",
+   "title": "No danger from mysterious box washed ashore in Ungoofaaru: MNDF",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 40,
+   "story": "jetblue-landing-gear-collapse",
+   "title": "Video: JetBlue passengers evacuate after plane landing gear collapse",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 40,
+   "story": "buzios-boat-accident",
+   "title": "Diógenes' widow Maria Clara Coutinho pays tribute as Santos goalkeeper and son Miguel mourned",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 65,
+   "story": "hydromover-sinking-singapore",
+   "title": "Electric harbour craft sinks after making contact with bunker barge in S’pore; no injuries reported",
+   "us": false
   }
  ],
  "morning_sent": true,
