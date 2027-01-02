@@ -9047,5 +9047,32 @@
    "truck"
   ],
   "what": "A box truck exploded in Manhattan's East Village, resulting in 8 injuries and significant debris."
+ },
+ {
+  "alts": [],
+  "at": "2027-01-02T13:35:44+00:00",
+  "id": [
+   "florida",
+   "learjet"
+  ],
+  "key": "learjet-florida-crash-50000-feet-minute",
+  "kind": "report",
+  "niche": "FLIGHT",
+  "src": "followup",
+  "tid": [
+   "florida",
+   "learjet"
+  ],
+  "tk": [
+   "50000",
+   "confirming",
+   "descent",
+   "experienced",
+   "extreme",
+   "feet",
+   "minute",
+   "rate"
+  ],
+  "what": "The NTSB released a preliminary report confirming the Learjet experienced an extreme descent rate of 50,000 feet per minute prior to the crash."
  }
 ]
