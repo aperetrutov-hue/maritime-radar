@@ -1,5 +1,5 @@
 {
- "ai_calls": 107,
+ "ai_calls": 108,
  "alerts": [],
  "blocked": [
   {
@@ -41,6 +41,21 @@
    "conf": 80,
    "reason": "Military procurement for combat readiness",
    "title": "India eyes sealing fighter jet, submarine deals in 2027 to bolster combat prowess"
+  },
+  {
+   "conf": 100,
+   "reason": "Regional armed conflict and military strikes",
+   "title": "Pakistan rejects India's criticism of Afghanistan strikes, questions silence on Reko Diq attack"
+  },
+  {
+   "conf": 100,
+   "reason": "Ongoing war in Ukraine",
+   "title": "Ukraine Strike Kills 23 in Russia's Kursk Region"
+  },
+  {
+   "conf": 100,
+   "reason": "Threats to maritime oil infrastructure in a conflict zone",
+   "title": "Iran’s Revolutionary Guard threatens oil terminals in Persian and Oman gulfs"
   }
  ],
  "items": [
@@ -764,6 +779,27 @@
    "story": "sewol-ferry-recovery",
    "title": "South Korea: sunken Sewol ferry pulled up",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 45,
+   "story": "jeju-tanker-spill",
+   "title": "Han Jun-ho Heads to Oil Spill-Hit Jeju on First Field Visit of New Year, Says 'Will Spare No Support'",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 10,
+   "story": "local-medical-emergency",
+   "title": "Woman with breathing difficulty and low oxygen near Southwest Allen Street, Portland OR",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "coast-guard-report",
+   "title": "Southern Border - United States Coast Guard News",
+   "us": true
   }
  ],
  "morning_sent": true,
