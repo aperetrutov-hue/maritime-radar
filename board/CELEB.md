@@ -1,4 +1,4 @@
-# News board — Sat 02 Jan 03:18 Vilnius
+# News board — Sat 02 Jan 03:47 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -11,7 +11,7 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 15 outlets · first report 20 h ago · [news](https://news.google.com/rss/articles/CBMijAFBVV95cUxPcUpkb0ZJcUM2UDB3cXpPRWpndDRRV29RMUlUb29zQVZvTEFBRmtrai15SWhTWGRLNkxLYlMyTlo2bXVoY2pKRkgyNWVXQ3lfNlhPeDNxSTNWVUdwamhMMlN5VmtCSW5EcnR4aVNIbUpvRlBNdVpleHV0dVRSYnpsdWtVU3NRcWpBTG1tTw?oc=5)
 - **55** 🇺🇸 **Death of Terri White** — Broadway star Terri White, known for her roles in 'Chicago' and 'Ain't Misbehavin'', has died at age 73.
   - Angle: Broadway star Terri White dies at 73 · Show: photos of actress
-  - 7 outlets · first report 22 h ago · [news](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBxVnd2b1lYRWtkQV9kbWIwcExGUi1SU3FLZHR5bm5zeHZpSHpVSU9RWHZqbFpQMW9lY1oxMGQ4VVNXS28xcHNBWkhzaE5XUWpJOVlabGtFc21kYVpHQzdUS2ZhUFp6blg0?oc=5)
+  - 7 outlets · first report 23 h ago · [news](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBxVnd2b1lYRWtkQV9kbWIwcExGUi1SU3FLZHR5bm5zeHZpSHpVSU9RWHZqbFpQMW9lY1oxMGQ4VVNXS28xcHNBWkhzaE5XUWpJOVlabGtFc21kYVpHQzdUS2ZhUFp6blg0?oc=5)
 - **49** 🇺🇸 **Death of Caroline Thompson** — Caroline Thompson, the screenwriter behind 'Edward Scissorhands' and 'The Nightmare Before Christmas', has died at 70.
   - Angle: Screenwriter Caroline Thompson dies at 70 · Show: photos
   - 3 outlets · first report 28 h ago · [news](https://news.google.com/rss/articles/CBMirwFBVV95cUxQNDlRdkg5N0VENTRfTGo0MFhhYkJQVjRIbkFBdi03RGotbnY3SmliQUhWcndXdnFDXzRYR0h4d0RmRVhaUkdNdk1wN0J3YVNSN2R4bUFiNjlUUlBTeVhWVWJqa1Z3azRMb1JYMUQza0R3MXlDSnkwRVVsZGI3ODhOVWNlTWdNVmdSYk9zRzJVMkNuZmFsQmZ6VXowekVzclRicjlwdHR5Um8zcXNnbTBV?oc=5)
