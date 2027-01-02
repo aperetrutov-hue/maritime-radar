@@ -1,5 +1,5 @@
 {
- "ai_calls": 171,
+ "ai_calls": 176,
  "alerts": [],
  "blocked": [
   {
@@ -1275,6 +1275,20 @@
    "story": "local-fire-accident",
    "title": "Elk Mountain Ski Resort closes on Friday after small underground explosion cuts power to ski lifts",
    "us": true
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "ancient-shipwreck-discovery",
+   "title": "Battle Ignites Over German U-Boat After 106 Years On The Ocean Floor",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "ferry-grounding-denmark",
+   "title": "Scandlines ferry Berlin runs aground off Denmark with 290 people on board",
+   "us": false
   }
  ],
  "morning_sent": true,
@@ -1283,7 +1297,8 @@
   "manhattan-truck-explosion",
   "nyc-truck-explosion",
   "nyc-east-village-truck-explosion",
-  "manhattan-east-village-truck-explosion"
+  "manhattan-east-village-truck-explosion",
+  "east-village-truck-explosion"
  ],
  "yt_searches": 0
 }

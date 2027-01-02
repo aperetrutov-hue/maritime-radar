@@ -1,4 +1,4 @@
-# News board — Sat 02 Jan 16:04 Vilnius
+# News board — Sat 02 Jan 16:33 Vilnius
 
 YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, proven demand). 🟢 open field = big story, few YouTube videos yet. Updated every 30 min.
 
@@ -8,19 +8,19 @@ YouTube potential 0-100 (size, 🇺🇸 US, 🎥 raw footage / 📹 news video, 
   - 4 outlets · first report 29 h ago · YT best: Ryan Shaw 325K in 22.5h · [news](https://news.google.com/rss/articles/CBMiekFVX3lxTE5EMW8yeTZsUkRLVU9qUkpKU1ZiWlRiczJZUHJwb3RiaXhaVDNzZ2dOX2tUcldxSWJjRGNjazJMamF4bllUM1BQNTZNZzkxZ2JnWmFPZXZGdktBelJDZDU2WmFFaFFQT1QzT0xpdjBRZEVmS2ZFZE9YTU1B?oc=5)
 - **72** 🇺🇸 📹 **Virginia cyberattack emergency** — Virginia Governor Spanberger declared a state of emergency and deployed the National Guard to combat a wave of AI-powered cyberattacks.
   - Angle: Virginia declares state of emergency over AI-powered cyberattacks · Show: official statement · Next: Official investigation report
-  - 39 outlets · first report 43 h ago · YT best: FOX 5 DC 34K in 12.9h · [news](https://news.google.com/rss/articles/CBMikwFBVV95cUxNV0gxTWJCTzVYelRFRTcwSjhOTWprSVpNTE5NUmV2UDdfTUZCRC1EaHpBMWZUNDJ3b1ZVNjA3YU81UEhvTlBWZ3RqQW1uZnl4a3JOdzl2VnhXU1FMVUQtNnNxVEZaLVlfd1hLTmo5OTBtd0tKZjRJZ2lXbkxoeWhESkVIV2JJaEE2cjdpU3BrQkZWbkE?oc=5)
+  - 39 outlets · first report 44 h ago · YT best: FOX 5 DC 34K in 12.9h · [news](https://news.google.com/rss/articles/CBMikwFBVV95cUxNV0gxTWJCTzVYelRFRTcwSjhOTWprSVpNTE5NUmV2UDdfTUZCRC1EaHpBMWZUNDJ3b1ZVNjA3YU81UEhvTlBWZ3RqQW1uZnl4a3JOdzl2VnhXU1FMVUQtNnNxVEZaLVlfd1hLTmo5OTBtd0tKZjRJZ2lXbkxoeWhESkVIV2JJaEE2cjdpU3BrQkZWbkE?oc=5)
 - **71** 🇺🇸 **Tesla door handle probe** — US regulators have expanded an investigation into Tesla door handles to 3.7 million vehicles following reports of entrapment and injury.
   - Angle: US regulators expand Tesla door investigation to 3.7 million vehicles · Show: Tesla vehicle photos · Next: NHTSA final report
   - 8 outlets · first report 38 h ago · YT best: Ryan Shaw 131K in 26.1h · [news](https://news.google.com/rss/articles/CBMihAFBVV95cUxQV1NvUkNTeUVjUDdZM2FhRlFoNlZFNTFTcU5uQ083SGRHbVpUZmNvWUJ5LWhVNTA0cDlxR2hzNUU1ZEdTT0ZGT2xXb05MVjFKNzZ4Szk5WXhYekFsbUx2QWdmbXFpQXBTMmtUalhDV0FRRjFmYWxWM25ZSVZRVFVJQWZXdG4?oc=5)
-- **65** 🇺🇸 **AI cyberattack state of emergency** — Five US states have declared states of emergency in response to a wave of AI-powered cyberattacks targeting government systems.
-  - Angle: Five states declare emergency over AI-powered cyberattacks · Show: official statements · Next: Federal cybersecurity task force report
-  - 59 outlets · first report 46 h ago · YT best: NBC News 155K in 9.5h · [news](https://news.google.com/rss/articles/CBMilAFBVV95cUxQWXNYNUhNWUNxY1hTWkpOdUlBOGRhaUJlOVFIM2d0U1N3b0xMSGdEeElLMUtMSEE5YXY1RDBEek9WcWNBd204WTJwM1hUQVphUGltVWRIdHhKUG91VHRPNzJub2l1bERXZTJHNm00TUp3SGhpdGthME9UVzg2YmlFdVp1QXZpbU9BOC00RkhRWXBMbDhU?oc=5)
+- **65** 🇺🇸 **AI cyberattack state of emergency** — Five US states have declared a state of emergency in response to widespread AI-powered cyberattacks affecting government systems.
+  - Angle: Five states declare state of emergency over AI-powered cyberattacks · Show: official statements · Next: Federal cybersecurity task force report
+  - 60 outlets · first report 46 h ago · YT best: NBC News 155K in 9.5h · [news](https://news.google.com/rss/articles/CBMikwFBVV95cUxNV0gxTWJCTzVYelRFRTcwSjhOTWprSVpNTE5NUmV2UDdfTUZCRC1EaHpBMWZUNDJ3b1ZVNjA3YU81UEhvTlBWZ3RqQW1uZnl4a3JOdzl2VnhXU1FMVUQtNnNxVEZaLVlfd1hLTmo5OTBtd0tKZjRJZ2lXbkxoeWhESkVIV2JJaEE2cjdpU3BrQkZWbkE?oc=5)
 - **55** 🇺🇸 **Tesla door handle investigation** — US regulators have expanded an investigation into Tesla door handles to 3.7 million vehicles following reports of entrapment.
   - Angle: Tesla door handle investigation expands to 3.7 million vehicles · Show: Tesla vehicles · Next: Official recall notice
-  - 6 outlets · first report 22 h ago · YT best: Ryan Shaw 145K in 43.7h · [news](https://news.google.com/rss/articles/CBMijgFBVV95cUxPaUs0TXAzdHJRSVpjS1ZoUUlTUXctbF9vbGtNY0NaWWpvQUxhUWtPOGE4MFpzemxLWVBHWGJycGZPNXRnSXd0eVlXTVRTaTN1YU8xaHM0Y0U0cTVnZENORENhbEFLWkZ2T0U5UlQ3V04ybjhKYVRzdk5KdF9uT0NFU3pqaUdyVTNRV0RObkdB?oc=5)
+  - 6 outlets · first report 23 h ago · YT best: Ryan Shaw 145K in 43.7h · [news](https://news.google.com/rss/articles/CBMijgFBVV95cUxPaUs0TXAzdHJRSVpjS1ZoUUlTUXctbF9vbGtNY0NaWWpvQUxhUWtPOGE4MFpzemxLWVBHWGJycGZPNXRnSXd0eVlXTVRTaTN1YU8xaHM0Y0U0cTVnZENORENhbEFLWkZ2T0U5UlQ3V04ybjhKYVRzdk5KdF9uT0NFU3pqaUdyVTNRV0RObkdB?oc=5)
 - **49** 🇺🇸 **Major data breaches** — A data breach at Baylor Scott & White Health has exposed the personal information of 8.78 million people.
   - Angle: Baylor Scott & White breach exposes 8.78 million Social Security numbers · Show: none
-  - 4 outlets · first report 44 h ago · [news](https://news.google.com/rss/articles/CBMiogFBVV95cUxQQklZR1ppMlVEZUNwSGRaOTJnYlNBbnREQldHRFRzVlE3U09OcGhjZXYyT2ZDVGNqWmVhYzkxa3pweEhwTjVuWnZtV3o2V1VyTVRVa3RTMDJsSWtzQ1ZrdnhJLUJtNHp6QUJOQ08xT2U3UzE1R2ltVHdZXzhnYVRGTXFJYjY5YXJkaWZFSVVPNzdfVVdpUE9iWjFOWkQ0QjRRZ2c?oc=5)
+  - 4 outlets · first report 45 h ago · [news](https://news.google.com/rss/articles/CBMiogFBVV95cUxQQklZR1ppMlVEZUNwSGRaOTJnYlNBbnREQldHRFRzVlE3U09OcGhjZXYyT2ZDVGNqWmVhYzkxa3pweEhwTjVuWnZtV3o2V1VyTVRVa3RTMDJsSWtzQ1ZrdnhJLUJtNHp6QUJOQ08xT2U3UzE1R2ltVHdZXzhnYVRGTXFJYjY5YXJkaWZFSVVPNzdfVVdpUE9iWjFOWkQ0QjRRZ2c?oc=5)
 - **45** **France ID website cyberattack** — France suspended its passport and ID website after a major data breach and cyberattack.
   - Angle: France shuts down national ID website after massive data breach · Show: website error screens · Next: government security report
   - 13 outlets · first report 46 h ago · [news](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQS3J0MXJjSWF2OTZYaU5rdDlscU1iLU9lajh6dUZmbzlPbnd1cVFiNTVaR0NYYTZaOVp4aVRwOUliUTBvUDc2aG5NdGZubWdRREYzUGRsa1B3LWQxd0NZZ1pBVVB2VldGTElOUU1qS0VwYmdVR0RNM1RkYTRjVDc5RXpTWGptc2tuTFpYQnh3bDNZNDNDZGt4blR0NG9DamJQZUk1dGtQbEJ5UQ?oc=5)
