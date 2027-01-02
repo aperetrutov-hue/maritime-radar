@@ -1,5 +1,5 @@
 {
- "ai_calls": 71,
+ "ai_calls": 76,
  "alerts": [],
  "blocked": [
   {
@@ -26,6 +26,11 @@
    "conf": 100,
    "reason": "conflict word (safety layer)",
    "title": "BREAKING: Iran sends BARRAGE of missiles into Israel in response to strikes"
+  },
+  {
+   "conf": 80,
+   "reason": "Cruise ship itinerary change due to US military strikes in Havana",
+   "title": "Cruise News Today: MSC Seaside Skips Jamaica, Explora Scam Warning, Beachcomber Arrives"
   }
  ],
  "items": [
