@@ -3877,11 +3877,11 @@
   "first": "2027-01-01T21:46:42+00:00",
   "last_check": "2027-01-02T01:18:34+00:00",
   "link": "https://youtu.be/0Pm21SoJHGk",
-  "next": "Damage assessment reports",
+  "next": "Damage assessment and flood updates",
   "next_date": "2027-01-03",
   "niche": "WEATHER",
-  "one_line": "Severe storms and a tornado in Oxnard cause widespread flooding and damage across Southern California.",
-  "topic": "California storm and tornado",
+  "one_line": "A powerful atmospheric river has triggered severe flooding, evacuations, and a tornado in Southern California.",
+  "topic": "California atmospheric river storm",
   "waves": [
    {
     "at": "2027-01-02T01:18:34+00:00",
@@ -3976,7 +3976,7 @@
   "next": "storm damage assessment",
   "next_date": "2027-01-05",
   "niche": "WEATHER",
-  "one_line": "Severe winter storm causes flooding, power outages, and tornado warnings across Southern California.",
+  "one_line": "A powerful winter storm in California has caused widespread flooding, blizzard conditions, and power outages for tens of thousands.",
   "topic": "California winter storm",
   "waves": []
  },
@@ -11241,6 +11241,7 @@
   "aka": [
    "jetblue-fll-emergency",
    "jetblue-fll-emergency-landing",
+   "jetblue-fort-lauderdale-emergency",
    "jetblue-fort-lauderdale-landing-gear-failure",
    "jetblue-nose-gear-failure"
   ],
@@ -12875,7 +12876,7 @@
  "learjet-crash-palm-beach-ntsb-report": {
   "added": "2026-12-18T16:07:37+00:00",
   "first": "2026-12-17T16:28:01+00:00",
-  "last_check": "2026-12-30T01:57:45+00:00",
+  "last_check": "2027-01-02T02:17:04+00:00",
   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdGg4aG5YZ2ZOSHpzbU54ekU3Vlc3b0NkN3dqQWhpNl80Y1g4d1BfUTJJZklIQXVRSDhSUEpzWW9rQUQ2TW1QaXNvb21qT3BsTjRrcGFfanp0Ylo4dF9rVFJPOUtTSlBwQjRMc2dVQVhLQ2MzLWI0ZGNOcUVSbzNCT3NXOFhEaWJ2dGlpang5ZWZFTzBIQnVUcmxjUHZqSFhNQlF3NFRn0gGrAUFVX3lxTFB3LVhISDZlZkRKQ2hhc05xbm1KR2NRcHpXTmRFNFdrY1BmZ2Z2WTRMRDhWMS1zNWdvMVJ0MklmV1FlWkY4SzBCXzI4QnJUdWJhOURRZERzX0FKbTlxd1A3V0NkTjBlMG9vbWVvVUJ0Yi1zckdHV2J0M0lxMjRIVXFUQTVhZ05jaGRQMFFKYlNYTmlXUi1lSlZoWThBQlRpTFliOTBQQ01LUm16NA?oc=5",
   "next": "NTSB investigative updates",
   "next_date": "2027-01-18",
@@ -15349,7 +15350,7 @@
  "na-pali-coast-helicopter-wreckage-recovered": {
   "added": "2026-12-18T15:03:28+00:00",
   "first": "2026-12-18T00:52:32+00:00",
-  "last_check": "2026-12-30T01:28:34+00:00",
+  "last_check": "2027-01-02T02:17:04+00:00",
   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQMFFvNGhqRHlXcGc2Mk5tTjBkU2E4RUlKLXI5dU9HS0dWUW94ZktnakVieFl3QjJmSzZWeHllN05xV2w5cFY4VlVYSUpiekFsWGswaW9vWFRjZXJPRGt4cU5iMmhONjlhZ01lTXJKNDRDOUdXeWc2UXZ3amMtemEwTy1LcEdtbG9faEtBRHN4Nkp6ZDBCSXZ1ckNaVWVHQTNUSm11YlNfS3dWSktpVnV1TE5pbW9hbjNpQkt4Z3Juc2NOUlg3M2xDQmE5cjlLaDlKUWIxelRGTTVVZkpSa2pWOUR6UQ?oc=5",
   "next": "Investigation findings",
   "next_date": "2027-01-18",
@@ -16354,7 +16355,7 @@
  "norwegian-cruise-ship-rescues-drifting-boat": {
   "added": "2026-12-18T15:03:28+00:00",
   "first": "2026-12-17T16:43:00+00:00",
-  "last_check": "2026-12-30T01:57:45+00:00",
+  "last_check": "2027-01-02T02:17:04+00:00",
   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFByNEl4SUVJUUlsbnd0dUNPVFdwQWRQZHRwSjZFWFEzRWRLalM1QlZYWFRabFRCNjA2ZTBIZHdURF9jbjhWUkJrREZ5UzZ1QXo0S1VKM1NTQ2h0VTZOVF9xRWFwQkJ5NzlJaDZ3Wlcxdllxdw?oc=5",
   "niche": "BOAT",
   "one_line": "A Norwegian cruise ship successfully rescues a person from a boat drifting at sea.",
@@ -16650,7 +16651,7 @@
   "added": "2027-01-02T00:49:37+00:00",
   "first": "2027-01-01T18:22:00+00:00",
   "last_check": "2027-01-02T00:49:37+00:00",
-  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSTJqMHQtVVV6aDJUQ3I1d1VkZWdzc2xxeWJ4MGhlTzRIR1RHeERJekRIb05JZkYzRXpPMkg0ajdwNXp1d3ZRb2FkakhteElFMG00cU5jSm92am1UM0k1aWxEU25KaW9EVG1LZlJNdkZLc2dNU0hpcENkVHhXYVpxZEgwZ1kzRE05V2NXS2ZB?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPM2hRVkE1ZnNQWEVLZDVURVc0NDlFbTI0OVJVZ3RWbXdKTHNhVENSckV5Zi05emxHSHJaMjRPQ1dZSURUajN5bDQzUGRaaFVEQ0JSaENtakxyRHlWUGZYR3ZqMHU1TDNPSi1ZSURyMC1hM3ExZU5wYWdHeHFVQVpZam1OVEJlVmVfWW1xcNIBjAFBVV95cUxPM2hRVkE1ZnNQWEVLZDVURVc0NDlFbTI0OVJVZ3RWbXdKTHNhVENSckV5Zi05emxHSHJaMjRPQ1dZSURUajN5bDQzUGRaaFVEQ0JSaENtakxyRHlWUGZYR3ZqMHU1TDNPSi1ZSURyMC1hM3ExZU5wYWdHeHFVQVpZam1OVEJlVmVfWW1xcA?oc=5",
   "next": "FDNY investigation report",
   "next_date": "2027-01-09",
   "niche": "DISASTER",
@@ -17420,7 +17421,7 @@
  "our-jfk-el-al-crj": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-12-15T00:00:00+00:00",
-  "last_check": "2027-01-01T19:59:38+00:00",
+  "last_check": "2027-01-02T02:17:04+00:00",
   "niche": "FLIGHT",
   "one_line": "towed El Al 787 struck a Delta Connection CRJ-900 at JFK",
   "ours": true,
@@ -18031,7 +18032,7 @@
    "oregon-washington-winter-storm-power-outages"
   ],
   "first": "2026-12-21T03:21:27+00:00",
-  "last_check": "2026-12-30T01:57:45+00:00",
+  "last_check": "2027-01-02T02:17:04+00:00",
   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBETzRMLUVSdXJfempMV0JOZVlQYTlZcVlHdGVmS1FGc1FyeVAtUlI2cGFVa1JPYlFWM1ozSVBhZF9mcWp2Z3pLb3pMNWVzNlRMUG4wVDZ6M2pEbms?oc=5",
   "next": "Storm system moves across the US",
   "next_date": "2026-12-24",
@@ -18064,7 +18065,7 @@
  "palm-beach-learjet-50000-fpm-descent": {
   "added": "2026-12-18T15:03:28+00:00",
   "first": "2026-12-17T18:09:12+00:00",
-  "last_check": "2026-12-30T01:57:45+00:00",
+  "last_check": "2027-01-02T02:17:04+00:00",
   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPWTcwNTMxaThpUThrWEZJbVdwLXp2blpGTGppcjI4UzNpRVIzVVJsTzdTaWZmYTR0dlRieHRmNHMwTTl4b3lWNi0weUxwNFJDV1RfV3RxSWN4Zk1uTnIycEdsOEczR3pZdXpmWFAyY0hBN2habEtzUTVHcFNuUWRuU3VvbDAtUdIBiwFBVV95cUxQVkpkRjZSZVJpWUs0dGNkaHNYSEVCR3ZnUUxpbDM2RzA5dVk5N2Q1djRLcTRuNjZyRGY3aUlOWEs3LVAtQUJFQW1wRm11UllLSDBFMi1PdzZya3dKLVBBeE1sdFJNMjdwbktSNzNzVmhuTG50a1Y5NG94bjlSd082bWN1M1dvSDZkMFpB?oc=5",
   "next": "NTSB preliminary report",
   "next_date": "2027-01-18",
@@ -18087,7 +18088,7 @@
  "palm-beach-learjet-crash-lawsuit": {
   "added": "2026-12-18T15:03:28+00:00",
   "first": "2026-12-18T03:20:02+00:00",
-  "last_check": "2026-12-30T01:57:45+00:00",
+  "last_check": "2027-01-02T02:17:04+00:00",
   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPOVBwTERIQl9ZaUNRWXUzNUVVcmwxb1R1NU9maFNqU2M5N3ZZOEFuWW1tSEZkc0tpZUlnUmJNRjhxelhnRUhfVVhfUVQwRDdFZWNZQXlVR084OTI1NmhLNDQ1SUsyQUFTbWdELTV3R2p6SWZ2cXpTeWJVOXBZMkR2TGs5Zzh0SksyY0ZHLWFfNTXSAZYBQVVfeXFMUHlwNXVuZ2JVVFE0eU9sOW9CVWtMVDJ1UmlYTU5SbEZhVGgtelNTczZRNmI1X2RHc3k1Um9QRjlYTzZFZDZBaU9nODhsVmt6NjhiUVJpXy10WmozcjV2T2MzYTJWV0kzZ3NzbmMtbjNzMzRDZHFTY1RLVWgyd3pKZ3U3QnpHWHZGa0RTYUppSk14MkQ4MzRR?oc=5",
   "next": "NTSB preliminary report",
   "next_date": "2027-01-18",
@@ -18164,7 +18165,7 @@
  "palm-beach-learjet-crash-ntsb-weather": {
   "added": "2026-12-18T15:03:28+00:00",
   "first": "2026-12-17T18:05:19+00:00",
-  "last_check": "2026-12-30T01:57:45+00:00",
+  "last_check": "2027-01-02T02:17:04+00:00",
   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNdjl4RmlFOEhqYV9faXljNVdreVFkYW1TaE50a1N0TmVTZHJrTGhQb2M4Sk5MYktBR1FwaGdrOGh5LU5JQnJVRXdqWjd1bWc3RVFTRjVsOHhhbUtzbEV1NndNSlRlbmJZdnZnOWtWdXk3bG8zUnVUX21TV2puenYydksta3dKNkFUbU4zSWZFQm10RFI1TlI2MFdGRl9sSi1mM0lWRl9Kc2FHOV9aQ1lucjRQNGlBTk1aYzZqa2FUZzBqT3YzalE?oc=5",
   "next": "NTSB preliminary report",
   "next_date": "2027-01-18",
@@ -18187,7 +18188,7 @@
  "palm-beach-learjet-midair-breakup-ntsb": {
   "added": "2026-12-18T15:03:28+00:00",
   "first": "2026-12-18T05:46:11+00:00",
-  "last_check": "2026-12-30T01:57:45+00:00",
+  "last_check": "2027-01-02T02:17:04+00:00",
   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPdVFUUGQ0blowUmVESHp4ZHFLTUdzRjFrbEFMMU0wa1ZCTkhLT252NUhMQVhFOWZCeFoxaDB1dXN3dDFQMDFnV216a1BsZGxRQmViMWRxZEx0ZzFKMFpPTzU4dnlzSW1mVEMzM0lnWk1zaFpmODFZRnotOEVqM2FESGZucXh2cm1DbDFKcGY5bFhpdXVsT0tjb1FUNlN4U1QtaG9xQTczWDVMRHotV2ZlbEJhN3JwZklOMURkVm9zOVJKWjZ0QTVXa0dXVW9BMlBlYzRGYnhaN3EzdFpGQVdfanBQZFlMS29VQ3hoVk9SUjI3aUE?oc=5",
   "next": "NTSB preliminary report",
   "next_date": "2027-01-18",
@@ -18219,7 +18220,7 @@
  "palm-beach-learjet-ntsb-preliminary-report": {
   "added": "2026-12-18T14:33:50+00:00",
   "first": "2026-12-17T15:05:28+00:00",
-  "last_check": "2026-12-30T01:28:34+00:00",
+  "last_check": "2027-01-02T02:17:04+00:00",
   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdGg4aG5YZ2ZOSHpzbU54ekU3Vlc3b0NkN3dqQWhpNl80Y1g4d1BfUTJJZklIQXVRSDhSUEpzWW9rQUQ2TW1QaXNvb21qT3BsTjRrcGFfanp0Ylo4dF9rVFJPOUtTSlBwQjRMc2dVQVhLQ2MzLWI0ZGNOcUVSbzNCT3NXOFhEaWJ2dGlpang5ZWZFTzBIQnVUcmxjUHZqSFhNQlF3NFRn0gGrAUFVX3lxTFB3LVhISDZlZkRKQ2hhc05xbm1KR2NRcHpXTmRFNFdrY1BmZ2Z2WTRMRDhWMS1zNWdvMVJ0MklmV1FlWkY4SzBCXzI4QnJUdWJhOURRZERzX0FKbTlxd1A3V0NkTjBlMG9vbWVvVUJ0Yi1zckdHV2J0M0lxMjRIVXFUQTVhZ05jaGRQMFFKYlNYTmlXUi1lSlZoWThBQlRpTFliOTBQQ01LUm16NA?oc=5",
   "next": "NTSB investigative update",
   "next_date": "2027-01-18",
