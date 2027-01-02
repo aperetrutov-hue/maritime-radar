@@ -2819,7 +2819,7 @@
    "super-el-nino-noreaster"
   ],
   "first": "2026-12-26T16:14:37+00:00",
-  "last_check": "2026-12-31T04:38:55+00:00",
+  "last_check": "2027-01-02T15:32:09+00:00",
   "link": "https://youtu.be/KwhvqtwYiWk",
   "next": "landfall",
   "next_date": "2026-12-28",
@@ -3824,7 +3824,7 @@
    "california-storm-outages"
   ],
   "first": "2026-12-30T20:35:00+00:00",
-  "last_check": "2026-12-31T05:08:02+00:00",
+  "last_check": "2027-01-02T15:32:09+00:00",
   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOLURDNGlMOENFV3huanlpSE03VU1EbHJRU2Y5cnpTQ1FPbDlYRWtobS1DNk0xcjdzRk9PYkJoYWdVMTN2dzBBRmVMZzR0WDhVaWowVHZuZkxtS2lZdHNYOHJhaldCT0pwRy1Tc2ZVQ05nS3Ric0o3czlxVUpkRWdBbzE1X3ZNNHV0ZzJ4SEZCbzN2cERtR1dVblJNQUZmNFNJb2tGYl9Qd2tTaVJCbkhFc0x1cnltVHNoSjlsNm9LTkZlcWtuZVkzMFhhbmw1VjJPU2N6Z0IxMVpnZ1hwZmxnMFpXTUdiSndZanEwMWRJOA?oc=5",
   "next": "storm dissipation",
   "next_date": "2027-01-02",
@@ -6564,14 +6564,25 @@
  "diogenes-vinicius-boat-accident": {
   "added": "2026-12-31T05:08:02+00:00",
   "first": "2026-12-30T02:58:00+00:00",
-  "last_check": "2026-12-31T05:08:02+00:00",
+  "last_check": "2027-01-02T15:32:09+00:00",
   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSG1PbmtOYm1VNXQtWEJRdk9xYldCdkZYcHJMUnRGVm1yNzVSTEJVNW5vWFJfSjg0S1kxdi1Dc0xpbHgyLVFMWVFxSEdoS2JBY3IwQ0xtUG55cVQ4aEs5MmU2R3Bha191c3hFQXYzX1BGODhReFdnZkdLVUlxUkk3N0J3TlhEanZZR0pvem41Slp1WFVjRTB1NEVfZw?oc=5",
-  "next": "Court hearing",
-  "next_date": "2027-01-03",
+  "next": "Court hearing or formal charges",
+  "next_date": "2027-01-05",
   "niche": "BOAT",
   "one_line": "New reports allege blame in the boating accident that killed Brazilian goalkeeper Diógenes Vinicius.",
   "topic": "Diógenes Vinicius boat accident",
-  "waves": []
+  "waves": [
+   {
+    "at": "2027-01-02T15:32:09+00:00",
+    "dup": "R5 same kind, nearly the same sentence",
+    "headline": "Diógenes Vinicius: Boat Operator Blamed Widow & Nanny for Deadly Capsizing, Report",
+    "kind": "arrest",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5uV0pfbjJiNnF2TWlEdjVuNmNkR0N2bDIteERBYjJQRjgwRnpXZkVyV3Z4UnVwYUk3bEN1dXhvNjlQNExYbG5Hc0JzRWd2dlJqR0hVbGc3R3kxRUVaVG0xV0lEQnZRZ3JhNE9vTVp3MWJmbFRxaTFidFA3NWJERGc?oc=5",
+    "outlets": 3,
+    "size": 7,
+    "what": "The boat operator involved in the fatal capsizing that killed Diógenes Vinicius has been arrested."
+   }
+  ]
  },
  "diogenes-vinicius-boat-tragedy": {
   "added": "2026-12-31T18:46:36+00:00",
@@ -6882,11 +6893,11 @@
   ],
   "first": "2027-01-01T17:19:00+00:00",
   "last_check": "2027-01-01T21:26:21+00:00",
-  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQX3Q4UTYtZlZRMTRxMTVvRlV1ZVFYa1IzX2dqc29WRkNhRWFMZ1A3aGZDbU0zYWJFcHFjMXdwek5GY1EtX2g0NlBPQloxRmZjSjVaYURBaXhFc0NHWXRVa1lMNlY1Mi1NYlRMaVl0U3hHS0JiWDF4aWlwbXh3TVpMampOTFh6cWla0gGcAUFVX3lxTFBXVENRZjZSMkZpYUg3dVZ3S01RUlB0VmJSMjk3cXlLQW5CVy02S2RsLWpOTVg1UmZ4c2pnUkg5eS1XMmtXbHpoU2ZqeUFXUnlWSWszNEJpLURWdjlVTTZSb0pQMlRNcjFJOFdJdFBiS0IwMllEdHdFcVp0dWhqLTFsdmI0RnBaUVdCZVFMTTBoMWRYdHdRUFhmUGx0bQ?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOOEhFLVVlM0xQbmZUSUpvQ09pN0U5ZElrWGdnTzU3ZFRyWk1MZGtGZjVrWnluV0FGd1Y2bzM0Mm4xLUNJZDc1SE16cVVsMmlSX0NoQVBsR2F4M3JNaVctS1lVZHRrVHV3dGcxSWVLTDRDamhmZTdpQXVjbGJpTENBa1JMVXM0bERwNU0xaS1xcVdTdnFKVkt4Sjln0gGsAUFVX3lxTE01ZVFvWUUwcW9Qb1l4Sk9lc0JHTkZPdl9rcm5XZ1NtSngyUHBRLVF2QVFiVnJqWFFkQ0gycXhaMTFmMEtVblYwTnpzTE9abzF5dzcwWUNEN21uNXBScnktV0F1Z2prd0hkVWZWdnhqU3BQbkdndFhfTXNjengyNm5QSFZWTldLODlBRUl4c3U0LU1QWHRxWFlBVWM2YTR4ekxRUks2RUQ1eUlVOXE?oc=5",
   "next": "Arraignment of suspect",
   "next_date": "2027-01-04",
   "niche": "ROAD",
-  "one_line": "A box truck exploded in New York City's East Village, injuring eight people; a suspect is in custody.",
+  "one_line": "At least 8 people were injured after a box truck exploded in New York City's East Village, with surveillance video capturing the blast.",
   "topic": "East Village truck explosion",
   "waves": []
  },
@@ -7035,7 +7046,7 @@
  "ecuador-military-plane-crash": {
   "added": "2026-12-31T01:14:14+00:00",
   "first": "2026-12-30T21:17:53+00:00",
-  "last_check": "2026-12-31T01:14:14+00:00",
+  "last_check": "2027-01-02T15:32:09+00:00",
   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9wc29YWG4yUEpRcVpDTWpDdkhLNDgzUlpHNWV6OW5jd2k2UGV5MXktMV9yUzZBekRsbmVGWnJsbUNuYXJfU2JUajdYQ1R2Yzl0VTZHSWR5RmJ6Y0JyRkZlQ253SDVZU3lITzB5VHFPeGl2ZTk3SEc0V2VlLXNsUnM?oc=5",
   "next": "Official crash investigation report",
   "next_date": "2027-02-01",
@@ -11335,6 +11346,7 @@
  "jetblue-fort-lauderdale-crash": {
   "added": "2027-01-01T23:22:42+00:00",
   "aka": [
+   "fort-lauderdale-jetblue-nose-gear-landing",
    "jetblue-emergency-fll",
    "jetblue-fll-emergency",
    "jetblue-fll-emergency-landing",
@@ -13548,7 +13560,7 @@
    "leverkusen-apartment-building-collapse"
   ],
   "first": "2026-12-28T05:13:33+00:00",
-  "last_check": "2026-12-31T04:38:55+00:00",
+  "last_check": "2027-01-02T15:32:09+00:00",
   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdjJDNFFZVEhTeDVlYldQd09PcFZOMldOR1EyNjJFQkNwYk9VYUVDQmMwRU9HYnhjc01mbS14SXlBRkt6STZPSmdOOW5lbGFUN2RFWlR4SHBLSFY4RnpLV3NDY0NGX19DWng0aEJXLXRZMXZyUkpaMFdIUXBBT015VV9DcEZrNHhPeUc4OA?oc=5",
   "next": "trial",
   "next_date": "2027-02-01",
@@ -13678,7 +13690,7 @@
  "louisiana-alligator-attack": {
   "added": "2026-12-30T22:47:42+00:00",
   "first": "2026-12-29T22:53:51+00:00",
-  "last_check": "2026-12-30T22:47:42+00:00",
+  "last_check": "2027-01-02T15:32:09+00:00",
   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQYUtqcWgtLU4yVlRScFdZS25ITVpCR0s5NUFFc2dwWUlkMFQ3dXA4VWV1OG9Ta3NvOXg0eEs3SjRBNzFRcGl2T3lQbkw0aXRBaWNHU0g3cURwdWp1WU10bTM4TkpTdWUzWmJLZ1Y1UkhCV0VRMjN5RTJ1Qlh5ME90ckQxLXUzRGZURV9oMDN4bV9BZ015YXJEZ3ExMjRzWEpURjQ3WU5pNXRKY2ljM1JwV3FwVi1aQkk?oc=5",
   "next": "coroner report",
   "next_date": "2027-01-05",
@@ -15307,11 +15319,11 @@
   ],
   "first": "2027-01-02T00:29:25+00:00",
   "last_check": "2027-01-02T08:35:10+00:00",
-  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxON1BMUGxsQnhTZFRlY29GSnVTTzJoQk5xa29jRldXUTdhdjFHUEF0WFhvVC1NX0ZzeHhQT2xqOGlwdEh2cUdISkJmNVo0VnRnREJfMHh2SXVXbExwc21rc0V4cURYdWhOR3RpaUhiQ0RzZ21JU25JbGRmNU1nNTBGMFB5RlhPdGVMclVOeGZ0ZWpCVGpZSlJKMjA3TTFtMHZPZFFIdGNseFFucUFlZExuWGhuQmxucEtGMUxrV19oTFU?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBZX2E4dUVBUXJZbXczZWNtOWxVR0tWa1huRm1wZzFRZmMzMElfempwUDU2bUVXWEd4c1J4WVNZeUpJbE5iZVBTc1ZkTTBUQUYxV3VYMEhNZGlfajMyd3AtUWNvd1hNS00?oc=5",
   "next": "Confirmation of the missing person's status or recovery",
   "next_date": "2027-01-03",
   "niche": "WEATHER",
-  "one_line": "A flash flood emergency has been declared in Victorville, California, as the Mojave River overtops its levees.",
+  "one_line": "A flash flood emergency was declared in Southern California as the Mojave River overtopped levees, causing severe flooding and evacuations in Victorville.",
   "topic": "Mojave River levee failure",
   "waves": [
    {
@@ -17300,7 +17312,7 @@
  "our-alalunga-v": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-12-10T00:00:00+00:00",
-  "last_check": "2027-01-02T09:13:42+00:00",
+  "last_check": "2027-01-02T15:32:09+00:00",
   "next": "Possible recovery operations or international maritime investigation reports",
   "next_date": "2026-12-24",
   "niche": "BOAT",
@@ -17331,7 +17343,7 @@
  "our-amazon-767-miami": {
   "added": "2026-12-16T22:22:25+00:00",
   "first": "2026-12-01T00:00:00+00:00",
-  "last_check": "2027-01-02T09:13:42+00:00",
+  "last_check": "2027-01-02T15:32:09+00:00",
   "next": "Release of the NTSB preliminary investigation report",
   "next_date": "2027-01-15",
   "niche": "FLIGHT",
@@ -22043,6 +22055,18 @@
    }
   ]
  },
+ "southern-california-winter-storm-flooding": {
+  "added": "2027-01-02T15:32:09+00:00",
+  "first": "2027-01-01T16:32:09+00:00",
+  "last_check": "2027-01-02T15:32:09+00:00",
+  "link": "https://youtu.be/raEskDAh0m4",
+  "next": "Flood warning updates",
+  "next_date": "2027-01-03",
+  "niche": "WEATHER",
+  "one_line": "Powerful storms pounded Southern California, washing away mobile homes, causing levee failures, and flooding highways.",
+  "topic": "SoCal winter storm flooding",
+  "waves": []
+ },
  "spacex-classified-space-force-mission-california": {
   "added": "2026-12-18T07:53:19+00:00",
   "aka": [
@@ -22569,6 +22593,18 @@
     "what": "New Hampshire officials have opened an emergency center in Moultonborough to assist residents still without power following the recent winter storm."
    }
   ]
+ },
+ "storm-eric-france-power-outages": {
+  "added": "2027-01-02T15:32:09+00:00",
+  "first": "2027-01-01T17:12:18+00:00",
+  "last_check": "2027-01-02T15:32:09+00:00",
+  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTHNIa2I2N2ZDMk02WTJnVEt3YkM5Zk9UbW9vYlNZM0lmQ3Q1d2FMSklUNDVjcHV4VVM0QldDQWdCXzNMc1dvZzJTOVBPX19MazctSXRDUmFsbUhiWll4a2sxQlBzTFlhbFpxSUdMaFl3YTNUNzNCVFNuUTlDOTRzXzdiNEJWa1ZFOXVQT2RTZW0tU25mUlJ5Y2FkZi1MOEdXbzFqNGFFdlluU2sx0gGyAUFVX3lxTE1qSkE0VmNPUnB1aDVmUFg0ZWNYV2pNTEVacmMxVEpDZG5pY284RlVfWm81Wm5jQmxYWllPZS1za3FpcjEzbWd2Y2trcDAtTl9remh2SzZCTzUwQ1V1OVFucDVUeXlid3JFdU1HMVVEUkx1S2ViTEJidVoySTNYT3R4QkpDTXFTOGdTcXZ0WHJqOGVYeTdUVWRldTNtQ050eld6S25wbGtjbHNaaU96VWRTVHc?oc=5",
+  "next": "Power restoration updates",
+  "next_date": "2027-01-04",
+  "niche": "WEATHER",
+  "one_line": "Unprecedented Storm Eric battered France, leaving 550,000 homes without electricity and three people injured.",
+  "topic": "Storm Eric France power outages",
+  "waves": []
  },
  "stranger-stops-domestic-abuse": {
   "added": "2026-12-25T03:11:05+00:00",
