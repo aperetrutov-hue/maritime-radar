@@ -1,5 +1,5 @@
 {
- "ai_calls": 81,
+ "ai_calls": 82,
  "alerts": [],
  "blocked": [
   {
@@ -31,6 +31,16 @@
    "conf": 80,
    "reason": "Cruise ship itinerary change due to US military strikes in Havana",
    "title": "Cruise News Today: MSC Seaside Skips Jamaica, Explora Scam Warning, Beachcomber Arrives"
+  },
+  {
+   "conf": 60,
+   "reason": "Chinese Coast Guard activity in contested waters",
+   "title": "Crew on Chinese Coast Guard vessel holds flag-raising ceremony to welcome new year"
+  },
+  {
+   "conf": 80,
+   "reason": "Military procurement for combat readiness",
+   "title": "India eyes sealing fighter jet, submarine deals in 2027 to bolster combat prowess"
   }
  ],
  "items": [
@@ -474,6 +484,111 @@
    "story": "tunisia-migrant-boat-sinking",
    "title": "At least 25 feared drowned off Tunisia, children among them, as migrant boat hits rig",
    "us": false
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "highway-accident",
+   "title": "M40 Warwickshire Crash: Driver Arrested Over Drink and Drug Driving",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "us-navy-operations",
+   "title": "Portland Harbour plays key role in Royal Navy’s groundbreaking mine disposal project",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 55,
+   "story": "coast-guard-rescue-operation",
+   "title": "Naval Region 4 coordinated the rescue of 16 fishermen on a burning fishing vessel.",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 30,
+   "story": "titanic-historical-reference",
+   "title": "This lost midget submarine might have struck a mortal blow at Pearl Harbor",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "none",
+   "title": "Tom Pidcock Ran a Sub-15 Minute 5K. That's Sickeningly Fast.",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "none",
+   "title": "Roblox: Attack on Titan Revolution Redeem Codes – January 2027",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "none",
+   "title": "So Ji-sub Earns First SBS Grand Prize for \"Agent Kim Reactivated\" at 2026 Drama Awards",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "none",
+   "title": "Tom Pidcock stuns with incredible sub-15-minute 5km run to end 2026 in Girona",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "none",
+   "title": "Titan Quest II 1.0: 19 Jan 2027, PS5 S$76.90",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "none",
+   "title": "ICC Men's T20 World Cup Asia Sub Regional Qualifier A 2026 Points Table",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "deep-sea-fishing-operations",
+   "title": "Tanzania begins deep-sea operations, new vessel lands 10 tonnes",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 25,
+   "story": "deep-sea-fishing-operations",
+   "title": "First deep-sea fishing vessel opens new chapter",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 35,
+   "story": "us-navy-operations",
+   "title": "Diesel 'Black Hole' Submarine's Time Is Up: Russia's Kilo-Class Submarine Might Soon Be Retired by India's Navy in Large Chunks",
+   "us": false
+  },
+  {
+   "breaking": false,
+   "score": 5,
+   "story": "none",
+   "title": "Tom Pidcock Runs Sub 15 Minute 5K in Girona",
+   "us": false
+  },
+  {
+   "breaking": true,
+   "score": 95,
+   "story": "msc-seascape-homicide-galveston",
+   "title": "Man in custody in connection with woman's death on MSC Seascape ship, officials confirm",
+   "us": true
   }
  ],
  "morning_sent": false,
