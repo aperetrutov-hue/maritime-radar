@@ -353,31 +353,37 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2026-12-31T16:59:38+00:00",
+  "brk_at": "2027-01-02T14:04:18+00:00",
   "brk_score": 40,
   "eff": 31,
   "first_seen": "2026-12-23T03:58:36+00:00",
   "headlines": [
-   "NTSB Investigates Charger Fire on United Flight at O’Hare",
    "Military plane bursts into flames after veering off runway",
    "NTSB opens investigation after electronic device fire burns United passenger",
    "Airline Battery Fires Injure 3, Trigger Federal Investigation",
    "USAF plane slides on ice,the skate of the year",
-   "NTSB: Simulated Engine Failure Preceded Plane Crash Near Arcadia"
+   "NTSB: Simulated Engine Failure Preceded Plane Crash Near Arcadia",
+   "Pilot Crashes Into Hangar While Attempting to Start 182’s Engine"
   ],
   "hot": null,
-  "last_seen": "2027-01-02T12:27:23+00:00",
+  "last_seen": "2027-01-02T14:04:18+00:00",
   "latest": {
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNY1FJYUp3Y2h5U0dycnIxTG5ud0p0LUdyU2IyNzZ3T2RqQTlFTC1LOExzLU1rUEduQTJhWVFkSkFtMlNyeVJySHduakZYbTFYV0xmYnBWeFo1V2RwWWdOUm9kN3NIZzZpaTlJbG5tUUVkdmYyd0dCMTl0b0NPV01rYUh6ejRrV256YWJGZTVXd0FOd0dVUVQxS05Yb1hMdENhSHFVZ3ZvVFdCRDh4djBBTnpvd9IBswFBVV95cUxNY1FJYUp3Y2h5U0dycnIxTG5ud0p0LUdyU2IyNzZ3T2RqQTlFTC1LOExzLU1rUEduQTJhWVFkSkFtMlNyeVJySHduakZYbTFYV0xmYnBWeFo1V2RwWWdOUm9kN3NIZzZpaTlJbG5tUUVkdmYyd0dCMTl0b0NPV01rYUh6ejRrV256YWJGZTVXd0FOd0dVUVQxS05Yb1hMdENhSHFVZ3ZvVFdCRDh4djBBTnpvdw?oc=5",
-   "published": "2027-01-01T18:15:08+00:00",
-   "title": "NTSB: Simulated Engine Failure Preceded Plane Crash Near Arcadia"
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQLUFtUWpiSHU2aGFUMl9Ua25HanJFcm5oRGdkSUIyNzVaQzlIWG1IUTREMVRJNHByRmRQVHBxQkZ3X0dxeGJCVnQ2RDkwQ1RCODNTSVF0Q2F5UkItdzlqXzV3N2NndFVuNF9CdVN1Zm9OX0ZWc0NWWHduWV9RSzEtYVlLNHE2NjFrdWZSRm1jeVJKTm8zZnlIQUhiWlY3dmhsX0hMeHVDXzVhSXM?oc=5",
+   "published": "2027-01-02T14:00:00+00:00",
+   "title": "Pilot Crashes Into Hangar While Attempting to Start 182’s Engine"
   },
   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB6U2Fqd3p5a0tSdk5CdXFxX3QxMW9zdnluNndxUHNSeTFVblJ3dUM5LVNWSkw1MEE5VlJ0UTVxRFlwNHRYQ2lQSjV3dHMwWW5yOU1VQ1pzc09QNF92WW43QmtCSm4?oc=5",
   "names": [
    "Timothy G Tarris"
   ],
   "one_line": "The FAA is investigating a near-midair collision involving a Delta flight and a private jet.",
-  "recent": [],
+  "recent": [
+   {
+    "published": "2027-01-02T14:00:00+00:00",
+    "source": "General Aviation News",
+    "trade": false
+   }
+  ],
   "score": 40,
   "sources": [
    "Avi-Go",
@@ -3480,10 +3486,11 @@
    "Woman hoisted to safety from raging floodwater",
    "Cars stall in floodwaters as storms soak Southern California",
    "Intense flooding of Escondido creek",
-   "Palm Springs firefighters prepare for potential water rescues as New Year’s Day storm moves through"
+   "Palm Springs firefighters prepare for potential water rescues as New Year’s Day storm moves through",
+   "2 mobile homes fall into raging water in Santa Clarita"
   ],
   "hot": null,
-  "last_seen": "2027-01-02T12:27:23+00:00",
+  "last_seen": "2027-01-02T14:04:18+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeEFIY1VRYjc2dkxOSENjSjdtMmVRSHZ3Z3ZBcG9wblMtQ2p3ZGdpb3c5TzRZSzlRcGtzczdSd3N0cl9UOEc3aXZVc3ZDNk9pWDBJdy10bE1OWld0SkY1Q0ktWGVWZm9HZzlLZTNKNHFpeUpRTjBQZ2ZSanhlMzVfOUs5N0MyWHlJSEFjNjBBdnViaVcwVllkY3A2SkNDSTZU?oc=5",
    "published": "2027-01-02T01:06:30+00:00",
@@ -3492,18 +3499,7 @@
   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZlA4NVA2ZTVpN3FPSkJsQmp1UXFiaHJocnV6Sk9GLWRoMjFOaDNScVFmU1RMck43c0dMQkN3SnVxQmtBX2QwWkUzZHliZTZYWmJaLVZrR3RISHNjcXdCNW1BMzFPRFd3S3NYZnFMVFhEbnJGTGY4LTN5dnkybzBPM09Ya3g3azEtY1VFRk1UeW1sQU56VDkwdTZvZFJwX3RPOVI4UzJWS1VSREE?oc=5",
   "names": [],
   "one_line": "A woman was hoisted to safety by emergency responders during a severe flooding event.",
-  "recent": [
-   {
-    "published": "2027-01-02T00:39:33+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   },
-   {
-    "published": "2027-01-02T01:06:30+00:00",
-    "source": "NewsBreak: Local News & Alerts",
-    "trade": false
-   }
-  ],
+  "recent": [],
   "score": 45,
   "sources": [
    "NewsBreak: Local News & Alerts"
@@ -5317,40 +5313,6 @@
   ],
   "title": "Family of capsized kayakers rescued after drifting from shore",
   "topic": "Kayaker rescue",
-  "us": true
- },
- "kelleys-island-ferry-winter": {
-  "alerted": null,
-  "big_sent": false,
-  "breaking": false,
-  "eff": -37,
-  "first_seen": "2026-12-26T13:58:16+00:00",
-  "headlines": [
-   "What Happens To Kelleys Island When The Ferries Stop For Winter"
-  ],
-  "hot": null,
-  "last_seen": "2026-12-26T13:58:16+00:00",
-  "latest": {
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOeTFzWm5IbzM0QzNZRlBVV2pIWUswSko4blFPdG9xemEyS0Jtd2tiOWY5UU5fMV9oYUN6ekswMjJmaTNpdGR3THdDQjZwb2ZoOXlDLTQ3UGlkNGJrTFJSb29uazBsMW8ybkpaSXUtZ2swcjktRm1sX3lEejBkajRkMW5tOXpNcC10V0FENnZtTWl2VHU1SE9SUk93dlFWV0IwdHNMWnJn?oc=5",
-   "published": "2026-12-26T13:30:00+00:00",
-   "title": "What Happens To Kelleys Island When The Ferries Stop For Winter"
-  },
-  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOeTFzWm5IbzM0QzNZRlBVV2pIWUswSko4blFPdG9xemEyS0Jtd2tiOWY5UU5fMV9oYUN6ekswMjJmaTNpdGR3THdDQjZwb2ZoOXlDLTQ3UGlkNGJrTFJSb29uazBsMW8ybkpaSXUtZ2swcjktRm1sX3lEejBkajRkMW5tOXpNcC10V0FENnZtTWl2VHU1SE9SUk93dlFWV0IwdHNMWnJn?oc=5",
-  "names": [],
-  "one_line": "A look at how Kelleys Island residents manage transportation when ferry services cease for the winter season.",
-  "recent": [
-   {
-    "published": "2026-12-26T13:30:00+00:00",
-    "source": "WorldAtlas",
-    "trade": false
-   }
-  ],
-  "score": 25,
-  "sources": [
-   "WorldAtlas"
-  ],
-  "title": "What Happens To Kelleys Island When The Ferries Stop For Winter",
-  "topic": "Kelleys Island ferry winter",
   "us": true
  },
  "ki-ferry-strike": {
@@ -7384,20 +7346,20 @@
   "alerted": null,
   "big_sent": false,
   "breaking": true,
-  "brk_at": "2027-01-02T06:00:23+00:00",
+  "brk_at": "2027-01-02T14:04:18+00:00",
   "brk_score": 50,
   "eff": 50,
   "first_seen": "2026-12-25T18:08:07+00:00",
   "headlines": [
-   "ICC Men's T20 World Cup Asia Sub Regional Qualifier A 2026 Points Table",
    "Tom Pidcock Runs Sub 15 Minute 5K in Girona",
    "At least 6 killed in Brussels building fire",
    "Footballer Arthur Sales dies aged just 24 – as wife shares heartbreaking statement",
    "In his final days, from the depths of his Berlin bun",
-   "Manhattan Truck Explosion Injures Five on New Year's Day"
+   "Manhattan Truck Explosion Injures Five on New Year's Day",
+   "Multiple people injured in East Village vehicle explosion: FDNY"
   ],
   "hot": null,
-  "last_seen": "2027-01-02T09:23:22+00:00",
+  "last_seen": "2027-01-02T14:04:18+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0taW00YjJNSmVBczkzMWQ1cWtWOV82TmxEdm9LZ21zdnllLWhtQjg2OTR1R01OQTlxYTd5MHVCcDdlbHlRUmFHaFpBb2Q5R1BkRjA5OUlkek0xa05yOEVSUl8wc2pnUENwclBNOFRvUEljVlI2U012VEtsdHY?oc=5",
    "published": "2027-01-02T03:59:52+00:00",
@@ -7415,23 +7377,13 @@
   "one_line": "A pirate group has seized a fishing dhow off the coast of Somalia.",
   "recent": [
    {
-    "published": "2027-01-02T01:37:26+00:00",
-    "source": "Daily Tribune",
-    "trade": false
-   },
-   {
     "published": "2027-01-02T03:59:52+00:00",
     "source": "BeritaJejaring.co.id",
     "trade": false
    },
    {
-    "published": "2027-01-02T01:57:48+00:00",
-    "source": "https://deeparrival.com/",
-    "trade": false
-   },
-   {
-    "published": "2027-01-01T22:29:58+00:00",
-    "source": "Washington Times",
+    "published": "2027-01-02T03:20:27+00:00",
+    "source": "NewsBreak: Local News & Alerts",
     "trade": false
    }
   ],
@@ -7815,13 +7767,14 @@
  "panama-canal-transit": {
   "alerted": null,
   "big_sent": false,
-  "breaking": false,
+  "breaking": true,
   "first_seen": "2027-01-02T08:54:25+00:00",
   "headlines": [
-   "Biggest ship to date traverses the Panama Canal"
+   "Biggest ship to date traverses the Panama Canal",
+   "Suez Canal: $10 billion in goods stuck in waterway"
   ],
   "hot": null,
-  "last_seen": "2027-01-02T08:54:25+00:00",
+  "last_seen": "2027-01-02T14:04:18+00:00",
   "latest": {
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMm1qVVViWXlyODlpSHdta3M0XzZ4RW5OaEtnSjZVT2hDVHBHX05Ycy1xVmNFY2oxYTJJQ3NfWUpOYWREdVBkZzlnQzY2dDh5Mm1fczRNc2tUcF83SzU5UzJMY3Y3SGtrejJzTjdiMW1pTWlwMHBSOUswRU9aYzRYdVVWdVFKUjg?oc=5",
    "published": "2027-01-01T23:34:07+00:00",
@@ -7830,13 +7783,7 @@
   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMm1qVVViWXlyODlpSHdta3M0XzZ4RW5OaEtnSjZVT2hDVHBHX05Ycy1xVmNFY2oxYTJJQ3NfWUpOYWREdVBkZzlnQzY2dDh5Mm1fczRNc2tUcF83SzU5UzJMY3Y3SGtrejJzTjdiMW1pTWlwMHBSOUswRU9aYzRYdVVWdVFKUjg?oc=5",
   "names": [],
   "one_line": "The largest ship to date has successfully traversed the Panama Canal.",
-  "recent": [
-   {
-    "published": "2027-01-01T23:34:07+00:00",
-    "source": "DW.com",
-    "trade": false
-   }
-  ],
+  "recent": [],
   "score": 45,
   "sources": [
    "DW.com"

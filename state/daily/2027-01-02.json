@@ -1,5 +1,5 @@
 {
- "ai_calls": 163,
+ "ai_calls": 168,
  "alerts": [],
  "blocked": [
   {
@@ -1226,6 +1226,34 @@
    "story": "coast-guard-rescue-operation",
    "title": "Fishing vessel with 7 crew rescued off Barren Island",
    "us": false
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "flood-rescue-incident",
+   "title": "2 mobile homes fall into raging water in Santa Clarita",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 45,
+   "story": "panama-canal-transit",
+   "title": "Suez Canal: $10 billion in goods stuck in waterway",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 25,
+   "story": "aviation-accident-report",
+   "title": "Pilot Crashes Into Hangar While Attempting to Start 182’s Engine",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 20,
+   "story": "none",
+   "title": "Multiple people injured in East Village vehicle explosion: FDNY",
+   "us": true
   }
  ],
  "morning_sent": true,
