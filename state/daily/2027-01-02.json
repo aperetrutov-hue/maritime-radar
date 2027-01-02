@@ -1,5 +1,5 @@
 {
- "ai_calls": 168,
+ "ai_calls": 171,
  "alerts": [],
  "blocked": [
   {
@@ -1253,6 +1253,27 @@
    "score": 20,
    "story": "none",
    "title": "Multiple people injured in East Village vehicle explosion: FDNY",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 85,
+   "story": "mississippi-river-barge-bridge-strike",
+   "title": "Towing Vessel Hits Mississippi River Bridge, 2 Barges Sink",
+   "us": true
+  },
+  {
+   "breaking": true,
+   "score": 30,
+   "story": "jetblue-landing-gear-collapse",
+   "title": "JetBlue flight makes emergency landing after hydraulic issue",
+   "us": true
+  },
+  {
+   "breaking": false,
+   "score": 10,
+   "story": "local-fire-accident",
+   "title": "Elk Mountain Ski Resort closes on Friday after small underground explosion cuts power to ski lifts",
    "us": true
   }
  ],
