@@ -1,5 +1,5 @@
 {
- "ai_calls": 52,
+ "ai_calls": 55,
  "alerts": [],
  "blocked": [
   {
@@ -16,6 +16,11 @@
    "conf": 70,
    "reason": "Discusses geopolitical conflict involving Israel and Iran, which frequently impacts maritime security in the Red Sea and Persian Gulf.",
    "title": "Israel fights against Tehran, but Washington looks toward Beijing"
+  },
+  {
+   "conf": 100,
+   "reason": "conflict word (safety layer)",
+   "title": "Iran says 7 oil tankers hit mines, caught fire in Strait of Hormuz"
   }
  ],
  "items": [
